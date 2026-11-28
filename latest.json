@@ -1,34 +1,34 @@
 {
   "list": {
     "count": 27,
-    "from": "2026-11-28T20:18:58.154198Z",
-    "path": "data/new-packages-2026-11-28T21-19-47-708958Z.csv",
-    "to": "2026-11-28T21:19:47.708958Z"
+    "from": "2026-11-28T21:19:47.708958Z",
+    "path": "data/new-packages-2026-11-28T22-21-14-599105Z.csv",
+    "to": "2026-11-28T22:21:14.599105Z"
   },
   "pending": [
     {
-      "attempts": 4,
-      "created_at": "2026-11-28T17:40:30Z",
-      "package": "dicetoolbox",
-      "since": "2026-11-28T17:20:31.928755Z",
-      "version": null
-    },
-    {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-11-28T20:31:58Z",
       "package": "epft",
       "since": "2026-11-28T20:18:58.154198Z",
       "version": "0.0.1"
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-11-28T20:26:29Z",
       "package": "fin-wiki",
       "since": "2026-11-28T20:18:58.154198Z",
       "version": "0.3.0"
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-11-28T21:25:16Z",
+      "package": "ordo-tasks",
+      "since": "2026-11-28T21:19:47.708958Z",
+      "version": "0.1.0"
     }
   ],
-  "serial": 44308774,
+  "serial": 44310160,
   "source_truncated": false,
-  "window": "2026-11-28T21:19:47.708958Z"
+  "window": "2026-11-28T22:21:14.599105Z"
 }

@@ -1,0 +1,28 @@
+created_at,package,version,author,license,size,summary
+2026-11-28T21:20:17Z,fleaspring,0.1.0,VanillaMeow <leah.catgirlnyah@gmail.com>,,1225663,"Closed-form damped spring motion, with optional Python bindings"
+2026-11-28T21:22:18Z,agoralar-extractor-ffprobe,0.1.0,,MIT,5594,"ffprobe как extractor: длительность, разрешение, кодек — в оси AxisLar"
+2026-11-28T21:24:15Z,calculatrice-gloria,1.0.0,Gloria Akamba,,3063,Un package des operations arithmetiques
+2026-11-28T21:25:17Z,nucladb,0.3.0,,MIT,56754,"Python client for NuclaDB, a vector search engine"
+2026-11-28T21:26:40Z,eqn,0.1.0,Ord Research <git@ord.sh>,MIT,4240,Equational base package.
+2026-11-28T21:28:11Z,python-vaultwarden2,0.1.0,Georges Toth <sim0n@trypill.org>,Apache-2.0,275367,Python client library for Vaultwarden
+2026-11-28T21:31:14Z,notex-cli,0.1.0,Piotr Krzysztof <piotr@codextechnologies.org>,GPL-3.0-only,116847,"Dated note folders for university terms, optionally started from LaTeX templates."
+2026-11-28T21:34:14Z,litellm-datacircle,0.1.0,,MIT,27881,LiteLLM tools for the Datacircle API: find the best GTM APIs
+2026-11-28T21:35:27Z,pr-preflight,0.1.0,Dip Pansuriya,MIT,70961,"Check a repository's contribution rules (CONTRIBUTING, AGENTS.md, PR templates) before you open a pull request."
+2026-11-28T21:40:01Z,llm-toolcall-check,0.1.0,Dip Pansuriya,MIT,35114,Check whether an OpenAI-compatible LLM server handles tool calling correctly
+2026-11-28T21:42:29Z,orbital-client,0.2.0,,GPL-3.0-or-later,74504,"Command-line interface for Orbital, for terminals, CI pipelines and agents"
+2026-11-28T21:47:37Z,universal-log-ts,7.6.0,Zackary Drasse-Ménard (FindPrint),MIT,167220,"UNIVERSAL_LOG — Domain-agnostic threshold detection, multi-channel structural breaks, and falsification"
+2026-11-28T21:50:22Z,odcr-db2,0.3.0,"sulfibashy, odcr contributors",Apache-2.0,2852,odcr connector for IBM Db2: installs odcr with the db2 driver.
+2026-11-28T21:50:23Z,odcr-oracle,0.3.0,"sulfibashy, odcr contributors",Apache-2.0,2882,odcr connector for Oracle Database: installs odcr with the oracle driver.
+2026-11-28T21:50:38Z,odcr-fabric,0.3.0,"sulfibashy, odcr contributors",Apache-2.0,2912,odcr connector for Microsoft Fabric Warehouse: installs odcr with the fabric driver.
+2026-11-28T21:52:10Z,dokima-core,0.0.0,,MIT,3454,"Reserved for Dokima, an open-source lab-data analysis assistant (not usable yet)."
+2026-11-28T21:55:42Z,cranepm,0.0.0,,BSD-3-Clause,3517,Purpose-driven project management and execution
+2026-11-28T21:58:57Z,lumen-hue,1.1.0,Pierre Sylla,GPL-3.0-or-later,317239,"Desktop control for Philips Hue (Wayland/Hyprland) via the local CLIP v2 API, with screen-sync ambilight"
+2026-11-28T22:03:19Z,llm-lab-runtime,0.2.0,,,57293,Run jobs on rented Vast.ai instances and manage their lifecycle.
+2026-11-28T22:07:20Z,doseframe,0.2.0,Simon Bernbeck,MIT,118713,"A transparent, unit-safe dose calculation framework for perfusors. Not a medical device."
+2026-11-28T22:07:49Z,pepa-workers,0.9.0,,MIT,756755,"Standalone tools that augment academic work: read and condense literature, map a field, find gaps, and outline an argument."
+2026-11-28T22:09:09Z,ma-calco-NGUEYEP,1.0.0,NGUEYEP NANA,,4187,Un package de mathématiques simples
+2026-11-28T22:12:32Z,fluidus,1.0.0,,MIT,138187,LAN based end-to-end encrypted messenger with a TUI
+2026-11-28T22:12:34Z,pyswisseph3,0.0.1,Astrodienst AG,,3246,"Official Python wrapper for Swiss Ephemeris 3, maintained by Astrodienst"
+2026-11-28T22:13:20Z,package-yimga-tadja,0.1.0,Yimga Tadja,,3796,Calculatrice simple (TP Python)
+2026-11-28T22:14:32Z,CompilerDirectives,1.0.0,Nick Causton <Development@AssociatedData.co.uk>,MIT,12727,Python pre-proccess compiler directives
+2026-11-28T22:17:33Z,steady-jobs,0.1.0,bzucker4,LGPL-3.0-or-later,347281,"Reliable background jobs for Python: crash-safe workers, retries, unique jobs, rate limits, cron, batches and a dashboard."

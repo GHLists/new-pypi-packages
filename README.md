@@ -8,38 +8,38 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-28 21:19 UTC
+## Latest list — 2026-11-28 22:21 UTC
 
-New packages created between 2026-11-28 20:18 UTC and 2026-11-28 21:19 UTC.
+New packages created between 2026-11-28 21:19 UTC and 2026-11-28 22:21 UTC.
 
-[Full CSV](data/new-packages-2026-11-28T21-19-47-708958Z.csv)
+[Full CSV](data/new-packages-2026-11-28T22-21-14-599105Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-11-28 20:19:46 | [clice](https://pypi.org/project/clice/) | 1.0.0.2 | clice | 160.5 MB | a C/C++ language server built on LLVM/Clang |
-| 2026-11-28 20:20:35 | [pytextprep-hm25](https://pypi.org/project/pytextprep-hm25/) | 0.1.0 |  | 46.7 kB | A pure Python text preprocessing library |
-| 2026-11-28 20:21:30 | [pytest-agent-bdd](https://pypi.org/project/pytest-agent-bdd/) | 0.1.0.dev1 | Bernard Paques | 90.6 kB | Behavioral acceptance testing for AI agents with Gherkin and pytest-bdd. |
-| 2026-11-28 20:24:13 | [retrieving-machine](https://pypi.org/project/retrieving-machine/) | 0.0.1 | Machina Ratiocinatrix <machin… | 49.8 kB | A machine that retrieves what had been stored or saved. |
-| 2026-11-28 20:25:21 | [hailstorm-loadgen](https://pypi.org/project/hailstorm-loadgen/) | 0.1.0 | Karunakar Raunak | 21.4 kB | A standalone asyncio-based HTTP load-generation engine |
-| 2026-11-28 20:26:30 | [journey-asd](https://pypi.org/project/journey-asd/) | 6.0.0 |  | 7.6 MB | Maestro — Fleet Command System: AI-powered multi-agent Claude Code orchestratio… |
-| 2026-11-28 20:28:25 | [mutlof](https://pypi.org/project/mutlof/) | 1.0.1 |  | 51.4 MB | Continuous LoF scores from a reference DNA FASTA and a MutCode table. |
-| 2026-11-28 20:32:33 | [storing-machine](https://pypi.org/project/storing-machine/) | 0.0.1 | Machina Ratiocinatrix <machin… | 49.6 kB | A machine that stores information in the form of texts. |
-| 2026-11-28 20:33:13 | [pyrebound](https://pypi.org/project/pyrebound/) | 0.3.0 | Siddharth Pandey | 14.5 kB | Brick-breaker game for terminal |
-| 2026-11-28 20:35:22 | [aidiagram](https://pypi.org/project/aidiagram/) | 0.1.0 | PraisonAI | 112.1 kB | Turn supported Mermaid flowcharts and sequence diagrams into interactive, offli… |
-| 2026-11-28 20:40:25 | [saving-machine](https://pypi.org/project/saving-machine/) | 0.0.1 | Machina Ratiocinatrix <machin… | 49.6 kB | A machine that saves meanings from disappearance into oblivion. |
-| 2026-11-28 20:40:52 | [plotroom](https://pypi.org/project/plotroom/) | 0.1.0 |  | 3.0 MB | Orchestration control plane for multi-session coding work |
-| 2026-11-28 20:50:23 | [agentpnl](https://pypi.org/project/agentpnl/) | 0.1.0 | AgentPnL <hello@agentpnl.ai> | 70.5 kB | Management accounting for autonomous AI agents — P&L reporting, cost allocation… |
-| 2026-11-28 20:50:42 | [ibmrpa-sdk](https://pypi.org/project/ibmrpa-sdk/) | 0.1.0 | Rodrigo Vitorino | 31.9 kB | Unofficial Python SDK for the IBM RPA SaaS REST APIs |
-| 2026-11-28 20:51:38 | [vs-ephemeris](https://pypi.org/project/vs-ephemeris/) | 1.1.0 |  | 2.0 MB | Planetary ephemeris API backed by the VirgoStars Rust core |
-| 2026-11-28 20:52:30 | [deferd](https://pypi.org/project/deferd/) | 0.0.1 | Pranav Tyagi <pranavww@gmail.… | 577.6 kB | Delayed jobs for Python services on Kubernetes. No broker, no polling, no new i… |
-| 2026-11-28 20:56:14 | [reamer-research-gui](https://pypi.org/project/reamer-research-gui/) | 0.1.0 | Reamer Labs | 147.5 kB | LLM-driven quant research and algorithmic trading workstation in your browser,… |
-| 2026-11-28 20:57:05 | [codetheory](https://pypi.org/project/codetheory/) | 0.1.0 | Guru Hemanth | 96.6 kB | Zero-dependency, multi-provider CLI AI agent with local GPU optimization, subag… |
-| 2026-11-28 20:57:44 | [seledamap](https://pypi.org/project/seledamap/) | 1.0.0 | SeledaMap Platform Team | 5.8 kB | Official Python SDK for SeledaMap — Routing, Distance Matrix, Geocoding, H3, Bi… |
-| 2026-11-28 21:11:13 | [tripletrail](https://pypi.org/project/tripletrail/) | 0.2.0 | MatData BV <info@matdata.eu> | 118.7 MB | TripleTrail in Python: a knowledge graph store with GeoSPARQL, PostGIS-style ST… |
-| 2026-11-28 21:12:23 | [pjmespath](https://pypi.org/project/pjmespath/) | 0.1.0 |  | 2.7 MB | Fast JMESPath JSON query engine for Python |
-| 2026-11-28 21:12:31 | [pdateutil](https://pypi.org/project/pdateutil/) | 0.1.0 | gateway12 <gateway12@laindex.… | 2.1 MB | Fast drop-in replacement for python-dateutil in Python |
-| 2026-11-28 21:13:09 | [cell-terrain](https://pypi.org/project/cell-terrain/) | 0.1.0 | Giuseppe Zileni | 27.3 kB | Terrain, land cover and geology per cell of a grid: slope, aspect and curvature… |
-| 2026-11-28 21:13:15 | [regional-raingauges](https://pypi.org/project/regional-raingauges/) | 0.1.0 | Giuseppe Zileni | 38.4 kB | The hourly rain measured by Italian regional rain gauges (ARPA Lombardia, Meteo… |
-| 2026-11-28 21:13:50 | [ghostai-cli](https://pypi.org/project/ghostai-cli/) | 0.0.1 | Dymium, Inc. | 3.0 kB | Name reservation for the GhostAI project by Dymium, Inc. |
-| 2026-11-28 21:14:05 | [pdksetup](https://pypi.org/project/pdksetup/) | 0.3.0 | Levant Labs <info@levant-labs… | 92.6 kB | CLI for installing and managing open-source Process Design Kits (PDKs) for IC d… |
-| 2026-11-28 21:18:06 | [ph11-rs](https://pypi.org/project/ph11-rs/) | 0.1.0 |  | 2.4 MB | Fast drop-in replacement for h11 HTTP/1.1 protocol parser |
+| 2026-11-28 21:20:17 | [fleaspring](https://pypi.org/project/fleaspring/) | 0.1.0 | VanillaMeow <leah.catgirlnyah… | 1.2 MB | Closed-form damped spring motion, with optional Python bindings |
+| 2026-11-28 21:22:18 | [agoralar-extractor-ffprobe](https://pypi.org/project/agoralar-extractor-ffprobe/) | 0.1.0 |  | 5.6 kB | ffprobe как extractor: длительность, разрешение, кодек — в оси AxisLar |
+| 2026-11-28 21:24:15 | [calculatrice-gloria](https://pypi.org/project/calculatrice-gloria/) | 1.0.0 | Gloria Akamba | 3.1 kB | Un package des operations arithmetiques |
+| 2026-11-28 21:25:17 | [nucladb](https://pypi.org/project/nucladb/) | 0.3.0 |  | 56.8 kB | Python client for NuclaDB, a vector search engine |
+| 2026-11-28 21:26:40 | [eqn](https://pypi.org/project/eqn/) | 0.1.0 | Ord Research <git@ord.sh> | 4.2 kB | Equational base package. |
+| 2026-11-28 21:28:11 | [python-vaultwarden2](https://pypi.org/project/python-vaultwarden2/) | 0.1.0 | Georges Toth <sim0n@trypill.o… | 275.4 kB | Python client library for Vaultwarden |
+| 2026-11-28 21:31:14 | [notex-cli](https://pypi.org/project/notex-cli/) | 0.1.0 | Piotr Krzysztof <piotr@codext… | 116.8 kB | Dated note folders for university terms, optionally started from LaTeX template… |
+| 2026-11-28 21:34:14 | [litellm-datacircle](https://pypi.org/project/litellm-datacircle/) | 0.1.0 |  | 27.9 kB | LiteLLM tools for the Datacircle API: find the best GTM APIs |
+| 2026-11-28 21:35:27 | [pr-preflight](https://pypi.org/project/pr-preflight/) | 0.1.0 | Dip Pansuriya | 71.0 kB | Check a repository's contribution rules (CONTRIBUTING, AGENTS.md, PR templates)… |
+| 2026-11-28 21:40:01 | [llm-toolcall-check](https://pypi.org/project/llm-toolcall-check/) | 0.1.0 | Dip Pansuriya | 35.1 kB | Check whether an OpenAI-compatible LLM server handles tool calling correctly |
+| 2026-11-28 21:42:29 | [orbital-client](https://pypi.org/project/orbital-client/) | 0.2.0 |  | 74.5 kB | Command-line interface for Orbital, for terminals, CI pipelines and agents |
+| 2026-11-28 21:47:37 | [universal-log-ts](https://pypi.org/project/universal-log-ts/) | 7.6.0 | Zackary Drasse-Ménard (FindPr… | 167.2 kB | UNIVERSAL_LOG — Domain-agnostic threshold detection, multi-channel structural b… |
+| 2026-11-28 21:50:22 | [odcr-db2](https://pypi.org/project/odcr-db2/) | 0.3.0 | sulfibashy, odcr contributors | 2.9 kB | odcr connector for IBM Db2: installs odcr with the db2 driver. |
+| 2026-11-28 21:50:23 | [odcr-oracle](https://pypi.org/project/odcr-oracle/) | 0.3.0 | sulfibashy, odcr contributors | 2.9 kB | odcr connector for Oracle Database: installs odcr with the oracle driver. |
+| 2026-11-28 21:50:38 | [odcr-fabric](https://pypi.org/project/odcr-fabric/) | 0.3.0 | sulfibashy, odcr contributors | 2.9 kB | odcr connector for Microsoft Fabric Warehouse: installs odcr with the fabric dr… |
+| 2026-11-28 21:52:10 | [dokima-core](https://pypi.org/project/dokima-core/) | 0.0.0 |  | 3.5 kB | Reserved for Dokima, an open-source lab-data analysis assistant (not usable yet… |
+| 2026-11-28 21:55:42 | [cranepm](https://pypi.org/project/cranepm/) | 0.0.0 |  | 3.5 kB | Purpose-driven project management and execution |
+| 2026-11-28 21:58:57 | [lumen-hue](https://pypi.org/project/lumen-hue/) | 1.1.0 | Pierre Sylla | 317.2 kB | Desktop control for Philips Hue (Wayland/Hyprland) via the local CLIP v2 API, w… |
+| 2026-11-28 22:03:19 | [llm-lab-runtime](https://pypi.org/project/llm-lab-runtime/) | 0.2.0 |  | 57.3 kB | Run jobs on rented Vast.ai instances and manage their lifecycle. |
+| 2026-11-28 22:07:20 | [doseframe](https://pypi.org/project/doseframe/) | 0.2.0 | Simon Bernbeck | 118.7 kB | A transparent, unit-safe dose calculation framework for perfusors. Not a medica… |
+| 2026-11-28 22:07:49 | [pepa-workers](https://pypi.org/project/pepa-workers/) | 0.9.0 |  | 756.8 kB | Standalone tools that augment academic work: read and condense literature, map… |
+| 2026-11-28 22:09:09 | [ma-calco-NGUEYEP](https://pypi.org/project/ma-calco-NGUEYEP/) | 1.0.0 | NGUEYEP NANA | 4.2 kB | Un package de mathématiques simples |
+| 2026-11-28 22:12:32 | [fluidus](https://pypi.org/project/fluidus/) | 1.0.0 |  | 138.2 kB | LAN based end-to-end encrypted messenger with a TUI |
+| 2026-11-28 22:12:34 | [pyswisseph3](https://pypi.org/project/pyswisseph3/) | 0.0.1 | Astrodienst AG | 3.2 kB | Official Python wrapper for Swiss Ephemeris 3, maintained by Astrodienst |
+| 2026-11-28 22:13:20 | [package-yimga-tadja](https://pypi.org/project/package-yimga-tadja/) | 0.1.0 | Yimga Tadja | 3.8 kB | Calculatrice simple (TP Python) |
+| 2026-11-28 22:14:32 | [CompilerDirectives](https://pypi.org/project/CompilerDirectives/) | 1.0.0 | Nick Causton <Development@Ass… | 12.7 kB | Python pre-proccess compiler directives |
+| 2026-11-28 22:17:33 | [steady-jobs](https://pypi.org/project/steady-jobs/) | 0.1.0 | bzucker4 | 347.3 kB | Reliable background jobs for Python: crash-safe workers, retries, unique jobs,… |
