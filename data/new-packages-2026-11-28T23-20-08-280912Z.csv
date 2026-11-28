@@ -1,0 +1,36 @@
+created_at,package,version,author,license,size,summary
+2026-11-28T22:22:14Z,openai-datacircle,0.1.0,,MIT,29958,Tools for the OpenAI Python library on the Datacircle API: find the best GTM APIs
+2026-11-28T22:23:45Z,nocad,1.0,"Dániel Leitold, Ágnes Vathy-Fogarassy",MIT,621915,"Network-based observability and controllability analysis of dynamical systems: maximum matching, driver and sensor nodes, structural controllability, relative degree, sensor placement and visualizati…"
+2026-11-28T22:26:04Z,turbine-tech-assist,5.0.0,Adz1DoubleD,MIT,231270,"Telegram bot for wind turbine technicians: fault codes, spare parts and reference content behind approval-based access."
+2026-11-28T22:26:28Z,darwin-shell,0.1.0,,MIT,146693,"Reusable Bash mechanics: logging, locking, scheduling, checkpoints and notification plumbing"
+2026-11-28T22:34:10Z,thechosen,0.1.0,thechosen maintainers,MIT,125411398,Lightweight Python utility for bundling and accessing static package resources
+2026-11-28T22:36:25Z,nanofoams,0.1.1,"Nicolás Vazquez von Bibow, Carlos J. Ruestes",MIT,272297,"Generation of periodic stochastic bicontinuous (nanoporous) atomistic samples, after Soyarslan et al. (2018)."
+2026-11-28T22:40:36Z,mycelium-network,0.3.1,Gordon Knot <a.edmark@gmail.com>,MIT,416695,"Biological AI core (semantic drag, ATP, neurochemistry, SomaticBudget, Halcyon memory) and specialized fruiting bodies (Lichen, Muscaria, Spore)."
+2026-11-28T22:41:08Z,basejump-llama-index-embeddings-bedrock,0.5.0.post1,Your Name <you@example.com>,MIT,15119,llama-index embeddings bedrock integration
+2026-11-28T22:41:25Z,qzip,1.2.1,Elliott Hankinson,GPL-3.0-or-later,22607070,"Verified lossless compression: mcm-class text, much smaller CSVs, and a local drag-and-drop web app"
+2026-11-28T22:42:02Z,oathburn,2.2.0rc1,"Philipp Emanuel Weidmann, Oathbreaker (Formacha LLC)",AGPL-3.0-or-later,207755,"Automatic abliteration and refusal removal for LLMs. A maintained fork of Heretic, by Oathbreaker."
+2026-11-28T22:43:23Z,graphclust,1.0,Ágnes Vathy-Fogarassy,MIT,382170,"Graph-based clustering and data visualization: topology representing networks, MST and hybrid MST-Gath-Geva clustering, fuzzy neighborhood similarity, HDBSCAN*, TRNMap, Isotop, CDA, UMAP and mapping…"
+2026-11-28T22:43:34Z,sane-mcp,0.1.0,ispb88,MIT,23507,"MCP server for scanning (SANE), with previews and short-lived download links (S3-compatible storage), for any MCP client"
+2026-11-28T22:43:35Z,cups-mcp,0.1.0,ispb88,MIT,24480,"MCP server for printing (CUPS) and file uploads (S3-compatible storage), for any MCP client"
+2026-11-28T22:47:04Z,maproom,0.2.0,Chris Worland,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",1242821,Look at the AWS and Azure instances you already run and name a safe type to move to
+2026-11-28T22:47:25Z,orriven,0.1.1,,MIT,2868908,Self-evolving multi-agent orchestration workbench
+2026-11-28T22:47:25Z,pyread-cli,0.1.0,,MIT,104279,A terminal-based reading tool.
+2026-11-28T22:48:12Z,adk-neomundi,0.1.0,NeoMundi,Apache-2.0,24560,"Measure a Google ADK agent's model calls with NeoMundi, over OpenTelemetry"
+2026-11-28T22:49:02Z,intentsignal,0.1.0,IntentSignal,MIT,10264,"Check a domain's email setup from the command line: MX, SPF, DKIM, DMARC and blacklists, plus reverse IP lookup. By IntentSignal, a cold email agency."
+2026-11-28T22:52:02Z,pyjuzhen,0.1.0,,GPL-3.0-or-later,186570854,"Python interface to Juzhen, a small and readable C++ matrix and neural network library"
+2026-11-28T22:57:37Z,pipsy-py,0.1.0,alphaa-pixel <309249434+alphaa-pixel@users.noreply.github.com>,MIT OR Apache-2.0,169431,"Big, friendly SVG illustrations for Python, Flask and Django — zero runtime dependencies."
+2026-11-28T22:58:39Z,velloengine,0.2.0,Islam Arifi,Apache-2.0 OR MIT,27063610,"GPU vector graphics, maps and video for Python, built on the Vello renderer"
+2026-11-28T22:59:39Z,dual-model-airlock,2.0.0,Trishula Software <trishulasoftware@gmail.com>,MIT,42167,"Sovereign Framework-Free IPC & REST Bridge Between Google Gemini, Claude Code CLI, Codex, and Aider."
+2026-11-28T23:00:07Z,paraviz,0.2.8,,MIT OR Apache-2.0,4674549,ParaViz — ParaView rewritten in Rust + WebGPU. Includes a paraview.simple-compatible Python API (import paraview.simple).
+2026-11-28T23:03:55Z,remvest,0.1.0,,,21512,Local-first memory layer for AI agents
+2026-11-28T23:04:00Z,benchmark-disclosure,0.1.0,Krishna Balusu,Apache-2.0,229732,Turn Inspect eval logs and OpenTelemetry GenAI traces into a disclosure report against a published benchmark-review rubric.
+2026-11-28T23:04:08Z,genewire,0.1.0a1,,Apache-2.0,6693330,Experimental Rust-backed regional byte streams for Python
+2026-11-28T23:04:34Z,tcc-ironl,0.1.0,"Linus Nwankwo, Elmar Rueckert",CC-BY-4.0,56222,TCC-IRoNL toolkit: the ROS-free language layer of 'The Conversation is the Command' (HRI '24)
+2026-11-28T23:07:41Z,tnldev,0.1.0,,BSD-3-Clause,85378651,tunnels for local apps and private services.
+2026-11-28T23:08:55Z,clavel,1.0.0,courchef,MIT,126347,"CLI tool that dynamically tracks two sparring boxers on a ring (YOLO11-Pose + ByteTrack), crops smoothly, and extracts highlights."
+2026-11-28T23:11:54Z,pp-doclayoutv4,0.1.0,OmniDoc,Apache-2.0,43780,"PP-DocLayoutV4 document layout analysis on CPUs and GPUs from several makers: ONNX Runtime, OpenVINO or PaddlePaddle; 25 classes, four-point boxes, reading order"
+2026-11-28T23:12:02Z,gr00t-bonsai,0.1.0,gr00t-bonsai contributors,Apache-2.0,396690,"Fine-tune NVIDIA Isaac-GR00T N1.7 on a single 24 GB GPU — LowMemAdamW (about 7 bytes/param), online multi-noise flow matching, Lance streaming from S3/GCS, and Spot resume that restores the data orde…"
+2026-11-28T23:13:05Z,latebind,0.0.1,Frey Waid <logophage1@gmail.com>,MIT,12958,"Argument injection, composition and surjection at call time"
+2026-11-28T23:13:54Z,trishula-secret-sentinel,1.0.0,Trishula Software <trishulasoftware@gmail.com>,MIT,36266,"Air-gapped secret scanner. 34 patterns, Shannon entropy analysis, SHA3-512 Merkle attestation. Zero dependencies."
+2026-11-28T23:16:06Z,lookahead-agent,0.1.0a1,Lookahead contributors,Apache-2.0,718831,"Speculative execution, prediction and caching for AI coding agents"
+2026-11-28T23:17:26Z,livr-to-pydantic,0.1.0,Maksym Hryshkov,MIT,93509,Convert LIVR (Language Independent Validation Rules) JSON schemas into Pydantic v2 models
