@@ -1,0 +1,28 @@
+created_at,package,version,author,license,size,summary
+2026-11-28T20:19:46Z,clice,1.0.0.2,clice,Apache-2.0,160528112,a C/C++ language server built on LLVM/Clang
+2026-11-28T20:20:35Z,pytextprep-hm25,0.1.0,,"MIT License Copyright (c) 2026 Haneen Elbasiony Permission is hereby granted, free of charge, to an…",46688,A pure Python text preprocessing library
+2026-11-28T20:21:30Z,pytest-agent-bdd,0.1.0.dev1,Bernard Paques,MIT,90623,Behavioral acceptance testing for AI agents with Gherkin and pytest-bdd.
+2026-11-28T20:24:13Z,retrieving-machine,0.0.1,"Machina Ratiocinatrix <machina.ratio@gmail.com>, Alexander Fedotov <alex.fedotov@aol.com>",,49805,A machine that retrieves what had been stored or saved.
+2026-11-28T20:25:21Z,hailstorm-loadgen,0.1.0,Karunakar Raunak,MIT,21371,A standalone asyncio-based HTTP load-generation engine
+2026-11-28T20:26:30Z,journey-asd,6.0.0,,Proprietary,7643615,Maestro — Fleet Command System: AI-powered multi-agent Claude Code orchestration framework
+2026-11-28T20:28:25Z,mutlof,1.0.1,,,51439560,Continuous LoF scores from a reference DNA FASTA and a MutCode table.
+2026-11-28T20:32:33Z,storing-machine,0.0.1,"Machina Ratiocinatrix <machina.ratio@gmail.com>, Alexander Fedotov <alex.fedotov@aol.com>",,49568,A machine that stores information in the form of texts.
+2026-11-28T20:33:13Z,pyrebound,0.3.0,Siddharth Pandey,MIT,14489,Brick-breaker game for terminal
+2026-11-28T20:35:22Z,aidiagram,0.1.0,PraisonAI,Apache-2.0,112068,"Turn supported Mermaid flowcharts and sequence diagrams into interactive, offline animated walkthroughs."
+2026-11-28T20:40:25Z,saving-machine,0.0.1,"Machina Ratiocinatrix <machina.ratio@gmail.com>, Alexander Fedotov <alex.fedotov@aol.com>",,49564,A machine that saves meanings from disappearance into oblivion.
+2026-11-28T20:40:52Z,plotroom,0.1.0,,MIT,2954390,Orchestration control plane for multi-session coding work
+2026-11-28T20:50:23Z,agentpnl,0.1.0,AgentPnL <hello@agentpnl.ai>,MIT,70492,"Management accounting for autonomous AI agents — P&L reporting, cost allocation, and unit economics."
+2026-11-28T20:50:42Z,ibmrpa-sdk,0.1.0,Rodrigo Vitorino,MIT,31910,Unofficial Python SDK for the IBM RPA SaaS REST APIs
+2026-11-28T20:51:38Z,vs-ephemeris,1.1.0,,,2033065,Planetary ephemeris API backed by the VirgoStars Rust core
+2026-11-28T20:52:30Z,deferd,0.0.1,Pranav Tyagi <pranavww@gmail.com>,MIT,577566,"Delayed jobs for Python services on Kubernetes. No broker, no polling, no new infrastructure."
+2026-11-28T20:56:14Z,reamer-research-gui,0.1.0,Reamer Labs,LicenseRef-Reamer-Research,147545,"LLM-driven quant research and algorithmic trading workstation in your browser, on the Reamer Research native C++ engine."
+2026-11-28T20:57:05Z,codetheory,0.1.0,Guru Hemanth,MIT,96607,"Zero-dependency, multi-provider CLI AI agent with local GPU optimization, subagents, and safety guardrails."
+2026-11-28T20:57:44Z,seledamap,1.0.0,SeledaMap Platform Team,MIT,5828,"Official Python SDK for SeledaMap — Routing, Distance Matrix, Geocoding, H3, Bipartite Matching & LSTM Tensors"
+2026-11-28T21:11:13Z,tripletrail,0.2.0,MatData BV <info@matdata.eu>,Apache-2.0,118672006,"TripleTrail in Python: a knowledge graph store with GeoSPARQL, PostGIS-style ST_* functions and pgRouting-style routing, built on Oxigraph"
+2026-11-28T21:12:23Z,pjmespath,0.1.0,,MIT,2651194,Fast JMESPath JSON query engine for Python
+2026-11-28T21:12:31Z,pdateutil,0.1.0,gateway12 <gateway12@laindex.net>,MIT OR Apache-2.0,2103680,Fast drop-in replacement for python-dateutil in Python
+2026-11-28T21:13:09Z,cell-terrain,0.1.0,Giuseppe Zileni,Apache-2.0,27295,"Terrain, land cover and geology per cell of a grid: slope, aspect and curvature from a DEM, the dominant CORINE class, the lithology and the distance from faults"
+2026-11-28T21:13:15Z,regional-raingauges,0.1.0,Giuseppe Zileni,Apache-2.0,38377,"The hourly rain measured by Italian regional rain gauges (ARPA Lombardia, Meteotrentino), read from their open data"
+2026-11-28T21:13:50Z,ghostai-cli,0.0.1,"Dymium, Inc.",,2959,"Name reservation for the GhostAI project by Dymium, Inc."
+2026-11-28T21:14:05Z,pdksetup,0.3.0,Levant Labs <info@levant-labs.com>,Apache-2.0,92571,CLI for installing and managing open-source Process Design Kits (PDKs) for IC design
+2026-11-28T21:18:06Z,ph11-rs,0.1.0,,MIT,2423805,Fast drop-in replacement for h11 HTTP/1.1 protocol parser
