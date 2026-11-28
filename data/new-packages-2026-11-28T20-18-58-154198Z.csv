@@ -1,0 +1,39 @@
+created_at,package,version,author,license,size,summary
+2026-11-28T19:20:57Z,veriq-quantum,0.1.2,Yosef Noorani,Apache-2.0,304642,"A neutral truth layer for AI-written quantum code: formal equivalence, transpile integrity and statistical checks."
+2026-11-28T19:21:16Z,orangebox-sdk,0.1.0,Eldor Digital Advisory <hello@eldor.lu>,MIT,9758,"Record what your AI agents decide, why, and who allowed it. The black box for AI agents."
+2026-11-28T19:22:03Z,microgoose,0.1.1,voodoomods,Apache-2.0,100959,"Run Goose language programs on microcontrollers: ESP32, ESP32-S3 and STM32H7."
+2026-11-28T19:22:35Z,nav2-doctor,0.8.0,darshmenon,Apache-2.0,83150,Attach to a running Nav2 stack and say why the robot is not moving.
+2026-11-28T19:24:34Z,racer2d,0.1.1,ErnestBeckham,"MIT License Copyright (c) 2024 ErnestBeckham Permission is hereby granted, free of charge, to any p…",721906,"A human-playable 2D top-down racing game, a behavior-cloning data logger, and a Gymnasium environment wrapping the same simulation."
+2026-11-28T19:25:17Z,rlsparity,0.1.0,driftwright,MIT,42441,Pytest plugin that checks Django views against PostgreSQL row-level security: finds endpoints that would leak rows if RLS were off.
+2026-11-28T19:25:34Z,pytest-sciapi,0.0.1,,,8234,Record in pytest's JUnit XML file which requirements of a SciAPI contract each test covers.
+2026-11-28T19:27:19Z,gyldan-viewer,0.0.1a1,,GPL-3.0-only,53366272,Open a Gyld project stored in a Gyldan catalog in a web browser
+2026-11-28T19:28:46Z,webcheck-toolkit,0.1.0,Aqsa Younas,MIT,8885,A Python toolkit for website health checking and analysis
+2026-11-28T19:29:41Z,precious-api,0.1.0,,MIT,11265,"Typed, standard-library client for Precious API"
+2026-11-28T19:32:00Z,mareike,0.0.0,Arcifact,LicenseRef-Proprietary,3102,"Mareike, by Arcifact. Not released yet."
+2026-11-28T19:32:19Z,agent-register,0.1.0,Grapine Intelligence <hello@grapine.ai>,MIT,4758,Agent Register — official audit register for AI agent activity
+2026-11-28T19:32:22Z,tarnsformers,0.0.1,campaign,MIT,1275,Benign dependency-free N3 install-time-exec proof carrier
+2026-11-28T19:33:24Z,geolattice,0.3.49,Zia Ahmed,MIT,48022110,"One Python library for geospatial analysis: vector and raster data, spatial analysis, spatial statistics, geostatistics, spatial databases, web and cloud GIS, distributed computing and remote sensing…"
+2026-11-28T19:34:55Z,dealport,0.1.7,Dealport <support@dealport.com>,MIT,92798,"Official Dealport Python SDK, CLI, and AI agent tool adapters: the SMB knowledge layer for agents and humans."
+2026-11-28T19:35:02Z,ironhide-html-to-pdf,1.0.0,Oxbloom Software LLC,Ironhide Personal & Commercial Dual License (see LICENSE-PERSONAL.md and LICENSE-COMMERCIAL.md),5627098,Idiomatic Python SDK for the Ironhide HTML-to-PDF native engine (C ABI v1)
+2026-11-28T19:37:14Z,dp-prac,0.1.0,,,11304,Export seven beginner Data Privacy practicals as Python scripts
+2026-11-28T19:37:15Z,h-seftom,2.4,Hseftom,MIT,74432,五平台统一视频下载器：央视频 / 微信公众号 / 哔哩哔哩 / 快手 / 抖音，含未知站点通用嗅探，一律输出可直接播放的 MP4
+2026-11-28T19:40:02Z,fpythons,0.1.0,,,163543,"React (FSD) practical slips: slip-wise code, guides and solved projects"
+2026-11-28T19:41:24Z,dap-database,0.4.1,"Rafał Łagowski, Daniel Łagowski",MIT,14742,Shared SQLAlchemy engine + session factories for DAP (SQLite WAL / PostgreSQL)
+2026-11-28T19:44:06Z,agent-record,0.1.0,Grapine Intelligence <hello@grapine.ai>,MIT,4698,Agent Record — tamper-evident flight recorder for AI agent runs
+2026-11-28T19:44:39Z,agent-permit,0.1.0,Grapine Intelligence <hello@grapine.ai>,MIT,4726,Agent Permit — policy enforcement at every agent door
+2026-11-28T19:45:12Z,agent-learn-skills,1.1.0,Kauã Oliveira,MIT,129018,"Open-source catalog of SKILL.md Agent Skills for active learning, offline Editorial Notebook HTML study pages, and MP4 video lessons."
+2026-11-28T19:45:15Z,es-spdx-check,0.1.0,,BSD-2-Clause,4259528,Utility to scan source files for valid SPDX license expressions.
+2026-11-28T19:48:59Z,otynx,0.1.0,Vaibhav Tiwari,MIT,59604,Sniff out the keys your AI agent could grab: an offline scanner for secrets and risky AI-agent settings.
+2026-11-28T19:50:16Z,ai-paladin,0.3.0,ℂacheℝefresh (CacheRefresh),Apache-2.0,311938,"Keeps protected work on-prem: a router whose gates are enforced in code, not asked of a model."
+2026-11-28T19:50:47Z,mplib2,0.3.0,"Minghua Liu <minghua@ucsd.edu>, Jiayuan Gu <jigu@ucsd.edu>, Kolin Guo <ruguo@ucsd.edu>, Xinsong Lin…",MIT,44846093,A lightweight motion planning library (actively maintained fork of MPlib)
+2026-11-28T19:55:20Z,rcloc,0.1.0,,GPL-3.0-or-later,23200791,A fast Rust re-implementation of cloc (count lines of code) with an ncdu-like interactive tree browser
+2026-11-28T19:57:15Z,printyful,1.1,Jefferson,,9143,A Python library for terminal customization.
+2026-11-28T19:58:48Z,otrch,0.0.1,campaign-n3,MIT,2061,Benign dependency-free stub for an authorized typosquat/name-claim proof
+2026-11-28T19:59:25Z,acceelrate,0.0.1,campaign-n3,MIT,2068,Benign dependency-free stub for an authorized typosquat/name-claim proof
+2026-11-28T19:59:29Z,gardio,0.0.1,campaign-n3,MIT,2062,Benign dependency-free stub for an authorized typosquat/name-claim proof
+2026-11-28T20:00:01Z,8-bit-human,0.1.0,Yuvraj Singh <yuvraj.work28@gmail.com>,MIT,68385,A satirical terminal survival roguelike where RAM is the last human resource.
+2026-11-28T20:06:58Z,optio-chat-hub,0.1.0,Kristof Csillag <kristof.csillag@deai-labs.com>,Apache-2.0,395145,"The optio agent chat hub: an MQTT 5 broker keeping its state in MongoDB, run inside an optio engine or on its own (optio-chat-hub)"
+2026-11-28T20:14:23Z,manystead,1.0.0,Manystead <help@manystead.com>,MIT AND CC-BY-4.0,31941,"Four worked test cases for resuming shared agent work after a restart, with an offline fixture. From Manystead."
+2026-11-28T20:16:13Z,agent-link-mcp,0.1.0,,GPL-3.0-or-later,84309,MCP server that lets coding agents on different computers work on one repo together
+2026-11-28T20:17:02Z,crewsaidarr,0.1.0,,,5603939,we also can't pronounce cecli
+2026-11-28T20:18:14Z,fastaxi,0.1.0,Nerd Smith <32527006+nerd-smith@users.noreply.github.com>,MIT,224017,Build AXI (Agent eXperience Interface) CLIs from typed Python functions
