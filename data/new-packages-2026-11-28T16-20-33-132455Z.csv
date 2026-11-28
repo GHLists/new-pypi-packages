@@ -1,0 +1,41 @@
+created_at,package,version,author,license,size,summary
+2026-11-28T15:22:13Z,progon,0.6.25,rebaseandpanic,MIT,408888,Run a project's tests on shared test VMs with one command; built for AI coding agents.
+2026-11-28T15:22:33Z,xsel2,0.6.0,MateusGPe,MIT,138940455,"High-performance HTML/XML scraping, multi-pattern text search, and JSON transformation engine"
+2026-11-28T15:24:24Z,MitigateYourBias,0.2.1,"Ilias Driouich <ilias.driouich@amadeus.com>, Hongliu Cao <hongliu.cao@amadeus.com>",Apache-2.0,88221,"Find bias in model decisions, reduce it, and write the EU AI Act evidence report"
+2026-11-28T15:28:05Z,alertiny,0.1.0,,Apache-2.0,18283,Client Python pour l'API Alertiny
+2026-11-28T15:28:53Z,off-load,0.3.0,Stefan Pernes,MIT,37200,"Loaders for 43 hate speech and offensive language datasets in 18 languages, as lists of {'text', 'label'}"
+2026-11-28T15:30:28Z,netgear-mcp,0.1.0,,MIT,263146,"MCP server for Netgear routers: read and change router settings via Claude, catalog-driven across models."
+2026-11-28T15:30:28Z,piazzi,0.1.0a1,CAI4CAI,Apache-2.0,175381,"Deterministic PyTorch solvers for nonlinear fitting problems: L-BFGS with Armijo line search, Gauss-Newton, Levenberg-Marquardt."
+2026-11-28T15:31:43Z,pertlens,0.1.0,,,44152,Generalizable transcriptional response prediction with PertLens
+2026-11-28T15:35:17Z,django-critiqs,0.5.0,,MIT,475762,"Critiqs for Django: reviewers comment directly on a running prototype, discuss feedback, and find its context."
+2026-11-28T15:37:37Z,tradesigns,1.0.1,zzionz,MIT,436442,"Trade classification rules, benchmarked against exchange aggressor-side ground truth."
+2026-11-28T15:40:49Z,flask-critiqs,0.5.0,,MIT,476220,"Critiqs for Flask: reviewers comment directly on a running prototype, discuss feedback, and find its context."
+2026-11-28T15:41:40Z,pjson-rs,0.1.1,,MIT,2103488,Fast streaming partial JSON parser for LLM outputs in Python
+2026-11-28T15:42:26Z,storq,0.1.0,,Apache-2.0,31942284,Python SDK for Storq database reliability tooling
+2026-11-28T15:46:29Z,faved-mcp,0.1.0,bc1pzzfnxl,MIT,41834,"MCP server for Faved, the open-source bookmark manager"
+2026-11-28T15:48:02Z,cutcaption,0.1.0,cutcaption contributors,MIT,59773,Fast local CLI/TUI for generating styled burned-in captions for videos.
+2026-11-28T15:50:06Z,evoloop-cli,0.1.2,Nacho Brito,Apache-2.0,262312,Minimalistic CLI to install and update Evoloop skills in .agents/skills.
+2026-11-28T15:51:46Z,contextplate,0.1.0,ContextPlate contributors,MIT,124821,"Boilerplate for agent context. Declare it once. Render it for Claude Code, Codex, Copilot, Cursor, Gemini CLI, and any AGENTS.md tool."
+2026-11-28T15:51:58Z,khp-secure,0.1.0,KHP Studio,,15128,Session-based authentication library for Python applications
+2026-11-28T15:55:14Z,ddsqlmodel,0.0.1,davyddd,MIT,47490,"SQLModel helpers: a base model with naming conventions, filter and update contracts, keyset pagination"
+2026-11-28T15:56:21Z,strig-auth,0.10.0,Hadson Ramalho,MIT,14182944,Strig authorization engine for Python: the same engine and the same JSON spec as the Rust and JavaScript APIs.
+2026-11-28T16:00:00Z,memtex,0.0.0a1,,Apache-2.0,2726,"In-memory textures for OpenUSD, Hydra and MaterialX. Not released yet: this placeholder has no functionality."
+2026-11-28T16:00:01Z,prismrt,0.0.0a1,,Apache-2.0,2824,"Python bindings of PrismRT, a physically based path tracer for USD, glTF and OBJ scenes on the CPU and the GPU. Not released yet: this placeholder has no functionality."
+2026-11-28T16:00:34Z,termhub,0.1.0,nanaelie,MIT,23104,"Chat texte pour réseau local, dans le terminal. Zéro dépendance."
+2026-11-28T16:00:47Z,unlatch,0.2.0,Mike Hill,MIT,129419,"See which processes hold a file or folder on Windows, and free it."
+2026-11-28T16:01:05Z,hermitbox,0.0.1,,AGPL-3.0-only,1485,"Hermitbox: isolated sandboxes for AI agents, on hosts you own"
+2026-11-28T16:01:42Z,virgostars-planetary,1.1.0,,,1803843,Planetary ephemeris API backed by the VirgoStars Rust core
+2026-11-28T16:01:43Z,mojo-http-asgi,0.0.4,,Apache-2.0 WITH LLVM-exception,5060635,"Serve an ASGI application (FastAPI, Starlette, ...) with mojo-http, from its own Python environment"
+2026-11-28T16:03:38Z,propagation,1.0.0,Kanishka,,3911434,My FOML lab codes (Labs 2-13) one import away: import propagation as pg
+2026-11-28T16:07:50Z,nightlane,3.0.0,Ayberk Baytok,"MIT License Copyright (c) 2026 Ayberk Baytok Permission is hereby granted, free of charge, to any p…",523835,"Run coding agents unattended overnight through bounded cycles, and wake up to progress git can prove."
+2026-11-28T16:08:40Z,pgshrink,0.1.0,,Apache-2.0,314071,"Measure how much smaller your pgvector embeddings can get on your own data, and get the SQL to do it."
+2026-11-28T16:09:50Z,devpoler,0.1.0,,,16613,A terminal-based developer discovery and portfolio platform
+2026-11-28T16:10:46Z,grepsec,0.1.1,,,23972,AI-powered security scanner
+2026-11-28T16:12:22Z,auto-mas-maaend-adapter,0.1.0,AUTO-MAS Team,AGPL-3.0-or-later,605201,MaaEnd specialized script adapter for AUTO-MAS
+2026-11-28T16:12:49Z,flashgdn,0.1.0,Michelangelo Di Nicola,MIT,84266,"Gated DeltaNet written from scratch in C and CUDA: recurrent and chunked forms, forward and backward"
+2026-11-28T16:13:44Z,pgdorm,0.1.0,Jan Wergula <jan.wergula@posteo.de>,MIT,5492755,"A 100%-PostgreSQL (18+) typed Python 3.15+ ORM powered by Rust, PyO3 (abi3t), wire pipelining, and Arrow."
+2026-11-28T16:14:55Z,searxng-serpapi,1.0.0,Veirt <veirt@duck.com>,AGPL-3.0-or-later,82401,External SearXNG plugin for SerpAPI-backed Google web and image results
+2026-11-28T16:16:10Z,platybus,0.1.0,Yaroslav Ozerov,MIT,1803176,"A compact data platform in one command: S3 object storage, lakehouse tables, ETL and dashboards."
+2026-11-28T16:16:11Z,platybus-assistant,0.1.0,Yaroslav Ozerov,MIT,10149,"Platybus plugin: LLM providers (Anthropic, OpenAI-compatible, Ollama) for the project assistant."
+2026-11-28T16:16:12Z,platybus-clickhouse,0.1.0,Yaroslav Ozerov,MIT,15631,"Platybus plugin: ClickHouse connector (clickhouse-connect, Arrow over HTTP)."
+2026-11-28T16:16:13Z,platybus-dashboards,0.1.0,Yaroslav Ozerov,MIT,19106,Platybus plugin: dashboards as code (YAML + SQL) rendered by the Platybus UI.
