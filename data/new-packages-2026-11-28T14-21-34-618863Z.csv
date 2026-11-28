@@ -1,0 +1,44 @@
+created_at,package,version,author,license,size,summary
+2026-11-28T12:29:36Z,craftground-runtime-mc263,0.1.0,,Copyright (c) 2023 All rights reserved.,577289,CraftGround Fabric mod runtime assets for Minecraft 26.3
+2026-11-28T13:23:16Z,slack-as-markdown,0.1.0,Takashi Iwamoto,MIT,52013,"Read a Slack message as Markdown, from its rich_text and other blocks, its attachments, or its mrkdwn text"
+2026-11-28T13:24:43Z,tokstats,0.2.0,Arthur Muradyan,MIT,78057,"Keep and combine your Claude Code stats from all your computers and accounts: merged PRs, active days, exact tokens, and an SVG card."
+2026-11-28T13:25:27Z,aegis-brain-qwen,2.0.0,,,2921,Aegis AI Security - Qwen 0.5B Fine-Tuned MicroBrain Neural Engine
+2026-11-28T13:25:46Z,aegis-brain-qwen-part1,2.0.0,,,73115891,Aegis AI Security - Qwen 0.5B Model Shard 1/5
+2026-11-28T13:26:08Z,aegis-brain-qwen-part2,2.0.0,,,75527737,Aegis AI Security - Qwen 0.5B Model Shard 2/5
+2026-11-28T13:26:19Z,anser-mail,0.2.0,,MIT,43280,The SDK for 鸿雁 / Anser Mail: send and receive email through its HTTP API
+2026-11-28T13:26:34Z,aegis-brain-qwen-part3,2.0.0,,,79687812,Aegis AI Security - Qwen 0.5B Model Shard 3/5
+2026-11-28T13:28:48Z,exponax-spde,0.2.0,Georgios Vourvachakis,MIT,241514,Stochastic PDE solvers built on top of Exponax.
+2026-11-28T13:29:13Z,galon,1.0.0,,MIT,191568,"Official Galon Cloud SDK for Python: Mail, AI, Geo, Search, Storage, Backend, Compute, Deploy, Domains, Functions."
+2026-11-28T13:32:09Z,archscan-mcp,0.1.1,NeuroMomentum DOO,MIT,10113,MCP server for NeuroScan: analyze and fix Python projects from an agent.
+2026-11-28T13:33:41Z,nonebot-plugin-efthelper,0.1.1,xL1gHTx <light@l1ght.xyz>,MIT,176206,查询《逃离塔科夫》服务器状态、玩家资料与邪教圈献祭推荐
+2026-11-28T13:34:35Z,llmguard-ci,0.3.0,,MIT,947204,A local-first regression testing framework for AI systems.
+2026-11-28T13:39:41Z,quantcheck,0.0.2,,Apache-2.0,1043444,Find the cheapest quantized version of an open model that still passes your own tests.
+2026-11-28T13:41:34Z,upcheck,0.1.1,pydev88 <pydev88@proton.me>,MIT,33964,"Check whether your dependencies install on a target Python version, ABI and platform."
+2026-11-28T13:41:45Z,seclog-lite,0.2.0,,,15437,Offline SSH authentication log analysis
+2026-11-28T13:42:47Z,transaksikita-sdk,1.1.0,TransaksiKita <transaksikitaa@gmail.com>,MIT,27632,"Python SDK for TransaksiKita: QRIS, Virtual Account, e-wallet and signed webhooks. Zero runtime dependencies."
+2026-11-28T13:44:37Z,sequence-cloud,0.67.0,General Sequences,LicenseRef-Proprietary,40963230,GS's client for its platform: the commands it adds to seq and the names it adds to sequence_ai.
+2026-11-28T13:46:05Z,openhorizon-studio,0.1.1,OpenHorizon Labs,LicenseRef-OpenHorizon-Personal-Use-1.0,4260789,"OpenHorizon Studio's client: a team's robots and their takes, read and marked through OpenHorizon's relay with an API key."
+2026-11-28T13:47:28Z,ebtp,0.4.0,4thel00z,MIT OR Apache-2.0,11245929,"Python client for ebtp: content-defined chunking, chunk-level dedup and byte-range reads over HTTP(S)"
+2026-11-28T13:49:43Z,ventro-minecraft-status,1.0.0,VentroHosting <info@ventrohosting.com>,MIT,8419,"Minecraft Java server status (online, players, version, MOTD, latency) from the free VentroHosting API. No dependencies."
+2026-11-28T13:51:32Z,pacrunner,0.5.1,Shahriar Iravanian,MIT,598554,"pyAmpliCol's LC recurrence programs as UMAMI libraries for MadGraph7/MadSpace (CPU, CUDA), from Python"
+2026-11-28T13:51:53Z,oarepo-sensitive-common,0.1.0,CESNET z.s.p.o.,MIT,29179,"What the sensitive-data parts must do the same way: signed messages, their format, configuration helpers"
+2026-11-28T13:52:48Z,rogue-ai-bench,0.1.0,ROGUE-AI Bench contributors,MIT,2404029,"A benchmark of real rogue-AI incidents: offline replications of LLM-agent failures, each beside a matched control, harm read from the environment's state"
+2026-11-28T13:54:27Z,cdx-code-booster,1.5.0,Cantor Labs <support@cdxengine.com>,Commercial / 30-Day Zero-Key Full Trial (See EULA.md),11224481,"30-Day Free Trial ($5/mo Launch Promo): Save ~40%-50% of overall AI coding quota (Internal Benchmark) with AST smart reads, Intra/Cross-File CoT Anchors, causal log slimming & auto-compacting 5-IDE m…"
+2026-11-28T13:54:31Z,littlepress-ui-foundation,1.0.0,,Apache-2.0,629739,Portable contracts and UI foundation for LittlePress
+2026-11-28T13:55:08Z,stratabox,0.1.0,veralbor <openstrata@gmail.com>,MIT OR Apache-2.0,176827,Unified async and sync Python SDK for StrataBox elastic sandboxes
+2026-11-28T14:03:00Z,snaprag,0.1.0,,MIT,54811,"Local, CPU-only RAG with two core calls: index() and retrieve()."
+2026-11-28T14:03:19Z,snaprag-model,1.0.0,,MIT,122421650,Bundled bge-small-en-v1.5 (quantized ONNX) model files for snaprag.
+2026-11-28T14:03:48Z,mintterm,0.2.0,Your Name,MIT,62084,"A block-based terminal for Linux, built with pygame. Real bash, with safer and clearer output."
+2026-11-28T14:04:25Z,py-phone-caller,1.1.0,Jorge Carlos Franco & py-phone-caller contributors,BSD-3-Clause,1297257,"Sovereign Asterisk 22 voice alerting, offline neural TTS, and SMS/SIP notification platform"
+2026-11-28T14:06:03Z,milora,0.1.0a1,,Apache-2.0,269898,Milora's Python SDK: one API for trading many prediction-market exchanges
+2026-11-28T14:06:50Z,bagel-robotics,0.2.0,The Bagel-Robotics-1 Authors,MIT AND Apache-2.0,14608546,Bagel Labs’ world-action model for bimanual robot manipulation
+2026-11-28T14:09:19Z,amz-adlift,0.2.0,AMZ Adlift Econometrics Team <engineering@amz-adlift.dev>,MIT,187506,"Zero-OAuth, local-first Python econometric package and FastMCP server quantifying the causal Amazon Paid-to-Organic Search Flywheel."
+2026-11-28T14:09:53Z,velora-agent,2.0.0,Ajay Bharathi A,MIT,467698,"Restructure, document and verify Python projects with a token-frugal AI agent."
+2026-11-28T14:10:20Z,codeveto,0.1.0,The CodeVeto authors,MIT,1566267,"Strict, deterministic-first code review for Git changes, with optional verified AI review."
+2026-11-28T14:12:24Z,roune-agent-memory,0.2.0,,PolyForm-Noncommercial-1.0.0,256789,"File coding-agent sessions and git history, keep only what a person approves, and index that."
+2026-11-28T14:15:47Z,prose-tools,1.0.0,,MIT,35972386,"Format prose, predict line breaks, and train formatting models."
+2026-11-28T14:16:36Z,gootoken,1.0.0,Asinerum Conlang Project,MIT,6361,Google Token JSON File Generator
+2026-11-28T14:16:38Z,ik-analyzer-py,1.3.1,ik-analyzer-rs contributors,Apache-2.0,9644425,"A high-performance Chinese tokenizer in Rust, following the analysis-ik baseline with an opt-in IK Analyzer 2012_u6 parity contract."
+2026-11-28T14:18:42Z,tfbrief,0.1.0,infroware,MIT,24000,"TfBrief — human-readable formatter for terraform show -json in CI logs, with optional apply gating"
+2026-11-28T14:19:13Z,frontera-runner,0.2.0,Platino Labs,MIT,118458,"One composite run of four frontier instruments, one deterministic receipt, one Markdown check per pull request"
+2026-11-28T14:19:50Z,boorux,0.1.0,itsDersty,MIT,50395,"Modern, async, strictly-typed Python API client for Booru imageboards (Danbooru, Moebooru, Gelbooru)"
