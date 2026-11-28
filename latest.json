@@ -1,20 +1,20 @@
 {
   "list": {
-    "count": 45,
-    "from": "2026-11-28T17:20:31.928755Z",
-    "path": "data/new-packages-2026-11-28T18-19-06-870984Z.csv",
-    "to": "2026-11-28T18:19:06.870984Z"
+    "count": 49,
+    "from": "2026-11-28T18:19:06.870984Z",
+    "path": "data/new-packages-2026-11-28T19-19-06-474166Z.csv",
+    "to": "2026-11-28T19:19:06.474166Z"
   },
   "pending": [
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-11-28T17:40:30Z",
       "package": "dicetoolbox",
       "since": "2026-11-28T17:20:31.928755Z",
       "version": null
     }
   ],
-  "serial": 44304117,
+  "serial": 44305742,
   "source_truncated": false,
-  "window": "2026-11-28T18:19:06.870984Z"
+  "window": "2026-11-28T19:19:06.474166Z"
 }
