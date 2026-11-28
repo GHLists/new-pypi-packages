@@ -1,0 +1,46 @@
+created_at,package,version,author,license,size,summary
+2026-11-28T17:15:01Z,erp-login,0.2.1,Krishna Singha <krishnasingha.dev@gmail.com>,Apache-2.0,36625,"Unofficial headless login for the IIT Kharagpur ERP: handles password, security question and emailed Gmail OTP, then prints the session as JSON."
+2026-11-28T17:21:24Z,MathsAry,1.0.1,ETSOMBO KRISTY ARIANNA,,4447,Mon premier package Python
+2026-11-28T17:22:10Z,swarms-datacircle,0.1.0,,MIT,20332,swarms tools for the Datacircle API: find the best GTM APIs
+2026-11-28T17:25:32Z,clinexplain,0.1.0,Fahad Ahmed <fahadusa147@gmail.com>,MIT,36907,Counterfactual explanations with clinical constraints for multimodal medical ML models
+2026-11-28T17:25:46Z,cplx-torch,0.4.0,,Apache-2.0,281500,"IEEE-safe C++20/CUDA complex arithmetic, fused CUDA neural/domain ops, and zero-copy PyTorch complex layers"
+2026-11-28T17:25:50Z,ebm-rs,0.1.0,Jérémy Lugand,MIT,16227680,"Fast inference for InterpretML Explainable Boosting Machines, written in Rust"
+2026-11-28T17:26:14Z,mcp-export,1.0.1,mcp-export,MIT,70091,"Export FastMCP tools, resources and prompts to OpenAPI 3.x or MCP JSON documents for gateway import."
+2026-11-28T17:32:34Z,auto-mas-baah-adapter,0.1.0,AUTO-MAS Team,AGPL-3.0-or-later,329174,BAAH specialized script adapter for AUTO-MAS
+2026-11-28T17:33:18Z,khopesh-sec,1.2.1,Andro Nagy <andronagy48@gmail.com>,MIT,245731,"Multi-engine security & network vulnerability scanner: IPv4/IPv6 port/service CVE scanner, CISA KEV/EPSS prioritization, SAST, Secrets, SCA, CycloneDX SBOM, GitHub Actions CI/CD, Config, PCAP forensi…"
+2026-11-28T17:34:09Z,gitstory-cli,0.2.2,"""Calas Automations Inc."" <office@calasautomations.com>",MIT,76102,"""Why is this code like this"" narrative assembler: blame + commit messages + linked PRs/issues in one command."
+2026-11-28T17:36:29Z,multi-sigma,1.0.0,Ahmed E. Abdou,MIT,40741,"Multi Sigma, multiple imputation for preserving subgroup variance"
+2026-11-28T17:45:37Z,skateboarderr-password,1.0.0,,,3143,A simple popup password lock made with Turtle
+2026-11-28T17:47:56Z,django-observe-kit,0.1.0,Wiphoo (Terng) Methachawalit,MIT,265673,Drop-in observability toolkit for Django/DRF/Wagtail
+2026-11-28T17:48:49Z,speedpulse,0.1.3,SpeedPulse contributors,MIT,114753,Cross-platform internet speed monitor for your system tray: live throughput plus on-demand speed tests.
+2026-11-28T17:55:26Z,nlm-cuda,1.2.1,,MIT,150630,Bitwise-exact GPU (CuPy) drop-in replacement for skimage.restoration.denoise_nl_means
+2026-11-28T17:58:51Z,femtologging,0.2.0b1,Payton McIntosh <pmcintosh@df12.net>,ISC,54434583,Python logging that hands formatting and I/O to Rust worker threads
+2026-11-28T17:59:02Z,aws_sdk_sagemaker_featurestore_runtime,0.0.0,,Apache-2.0,2344,Placeholder reserving the aws_sdk_sagemaker_featurestore_runtime name. Not yet functional.
+2026-11-28T17:59:16Z,aws_sdk_data_pipeline,0.0.0,,Apache-2.0,2166,Placeholder reserving the aws_sdk_data_pipeline name. Not yet functional.
+2026-11-28T17:59:31Z,aws_sdk_drs,0.0.0,,Apache-2.0,2053,Placeholder reserving the aws_sdk_drs name. Not yet functional.
+2026-11-28T17:59:44Z,aws_sdk_inspector,0.0.0,,Apache-2.0,2123,Placeholder reserving the aws_sdk_inspector name. Not yet functional.
+2026-11-28T17:59:50Z,crawlora-mlb,0.1.0,Crawlora,MIT,175079,"Crawlora MLB API client with 66 endpoints for game schedules and details, box scores, standings, player and team statistics, news, and league discovery"
+2026-11-28T18:01:00Z,aws_sdk_devops_guru,0.0.0,,Apache-2.0,2009,Placeholder reserving the aws_sdk_devops_guru name. Not yet functional.
+2026-11-28T18:01:17Z,aws_sdk_workmailmessageflow,0.0.0,,Apache-2.0,2080,Placeholder reserving the aws_sdk_workmailmessageflow name. Not yet functional.
+2026-11-28T18:01:29Z,aws_sdk_route53_recovery_cluster,0.0.0,,Apache-2.0,2144,Placeholder reserving the aws_sdk_route53_recovery_cluster name. Not yet functional.
+2026-11-28T18:01:43Z,aws_sdk_machine_learning,0.0.0,,Apache-2.0,2055,Placeholder reserving the aws_sdk_machine_learning name. Not yet functional.
+2026-11-28T18:01:44Z,dpythons,0.2.0,,,331054,"Django practical slips: slip-wise code, guides and solved projects"
+2026-11-28T18:02:19Z,avqa,0.1.0,Opera,MIT,17558,"Audio/video quality gate for automated video pipelines: catches silent dropouts, loudness drift, and dead black frames before you publish."
+2026-11-28T18:02:19Z,tokenslim-langgraph,0.1.0,Kamal Mosadegh,MIT,24130,"TokenSlim integration for LangGraph and LangChain: trim tool outputs before they re-enter the context, without breaking the tool-calling protocol."
+2026-11-28T18:02:58Z,aws_sdk_mediastore,0.0.0,,Apache-2.0,1998,Placeholder reserving the aws_sdk_mediastore name. Not yet functional.
+2026-11-28T18:03:14Z,aws_sdk_iottwinmaker,0.0.0,,Apache-2.0,2025,Placeholder reserving the aws_sdk_iottwinmaker name. Not yet functional.
+2026-11-28T18:03:25Z,aws_sdk_databrew,0.0.0,,Apache-2.0,1976,Placeholder reserving the aws_sdk_databrew name. Not yet functional.
+2026-11-28T18:03:35Z,aws_sdk_route53_recovery_control_config,0.0.0,,Apache-2.0,2275,Placeholder reserving the aws_sdk_route53_recovery_control_config name. Not yet functional.
+2026-11-28T18:05:01Z,ddfastapi,0.0.1,davyddd,MIT,28122,"FastAPI helpers: dddesign error handlers and ASGI middlewares for log properties, request logging and Sentry tags"
+2026-11-28T18:06:26Z,tuxfan-finder,0.1.0,,,32565,Preview and apply macOS Finder folder views recursively
+2026-11-28T18:07:36Z,crawlora-yahoo-sports,0.1.0,Crawlora,MIT,88972,"Crawlora Yahoo Sports API client with 53 endpoints for league, team, player, game, schedule, standings, rankings, and fantasy sports data"
+2026-11-28T18:07:47Z,serpwright,0.1.0,Antoine Paix,MIT,43836,"Scrape Google search results (link, title, description, site name, favicon) with a stealth browser."
+2026-11-28T18:07:55Z,py-print-extended,0.0.2,,,2033,"A package, that extends output posibilities. Similar to 'rich' in some point"
+2026-11-28T18:11:47Z,solvepass,0.1.0,Solvepass,UNLICENSED,5629,Zero-dependency Python client for the Solvepass captcha-solving API.
+2026-11-28T18:12:56Z,ki-supply,1.0.1,,MIT,255697,"Parça numarasından Mouser, Digi-Key, Farnell ve LCSC verisini çekip KiCad sembol kütüphanesine ekleyen arayüz ve MCP sunucusu."
+2026-11-28T18:15:11Z,soundmcp,2.5.1,Plagnito,MIT,109644837,"Local MCP server for instrumental music, sound effects, and ambience"
+2026-11-28T18:15:25Z,ascend-catlass,2.3.0,Ascend CATLASS Python Contributors,,385834144,"Ascend CATLASS Python (Tla IR / Python catlass), nested under the CATLASS repository."
+2026-11-28T18:16:08Z,pypi-code,0.1.0,Shiv Mondal <shivmondal0132@gmail.com>,,4088,Unique work Python library
+2026-11-28T18:17:09Z,modeldrift,0.4.0,"""Calas Automations Inc."" <calasdan-sketch@users.noreply.github.com>",MIT,108478,"Provider-side model drift monitor — fixed probe set + fixed evals against provider models, alert when outputs shift beyond threshold, with the diff"
+2026-11-28T18:17:53Z,hotdogdm,0.1.0,,BSD-3-Clause,35359,Ten-cell progress bars for Python loops and distributed MPI jobs
+2026-11-28T18:18:33Z,teefoml,0.1.1,Naitik Donda,MIT,212023,Nine machine-learning lab notebooks for interactive display and export
