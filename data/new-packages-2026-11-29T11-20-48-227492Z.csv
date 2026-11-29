@@ -1,0 +1,41 @@
+created_at,package,version,author,license,size,summary
+2026-11-29T10:21:13Z,ork-cli,0.0.0,Ork <ork@orkbox.com>,Apache-2.0,2178,"Placeholder: terminal client for Ork, not released yet."
+2026-11-29T10:21:15Z,orkbox,0.0.0,Ork <ork@orkbox.com>,Apache-2.0,2085,Placeholder: reserved name of the Ork project (orkbox.com).
+2026-11-29T10:22:25Z,protonpass-tray,0.2.0,Etienne Reichenbach,MIT,114355,Unofficial tray icon and unlock prompt for the Proton Pass CLI session lock
+2026-11-29T10:24:58Z,mcp-dispatch,0.1.1,Reto Stamm <reto@retostamm.com>,MIT,203112,"A few MCP tools with paths behind them: plugins publish actions and skills, help comes from signatures and docstrings, and a check keeps what an assistant reads in order."
+2026-11-29T10:26:26Z,vektra-connect,0.1.0,Vektra <support@vektra.games>,LicenseRef-Vektra-Proprietary,20833,CLI for deploying and operating a self-hosted Vektra Connect bot
+2026-11-29T10:26:32Z,vektra-lite,0.1.0,Vektra <support@vektra.games>,MIT,48950,Open-source self-hosted A&R demo intake and support bot for Discord labels
+2026-11-29T10:29:37Z,inkstone-viz,0.4.0,La-Theresa <12511803@mail.sustech.edu.cn>,Apache-2.0,645668,Editable pen-and-ink scientific plates
+2026-11-29T10:29:59Z,japansearchbench,0.1.0,JapanSearchBench contributors,Apache-2.0,52233,Reproducible retrieval benchmarks for Japanese business names
+2026-11-29T10:32:02Z,ffmit,0.1.1,,Apache-2.0,50203,Exact noise absorption for free-fermion (matchgate) circuits under learned Pauli-Lindblad noise
+2026-11-29T10:33:52Z,auto-mas-virtual-display,0.1.0b1,AUTO-MAS Team,"GNU AFFERO GENERAL PUBLIC LICENSE Version 3, 19 November 2007 Copyright (C) 2007 Free Software Foun…",68101,AUTO-MAS virtual display ExtensionPlugin
+2026-11-29T10:33:55Z,auto-mas-obs-replay,0.1.0b1,AUTO-MAS Team,"GNU AFFERO GENERAL PUBLIC LICENSE Version 3, 19 November 2007 Copyright (C) 2007 Free Software Foun…",67033,AUTO-MAS OBS failure replay ExtensionPlugin
+2026-11-29T10:34:20Z,ghostai-acp-proxy,0.0.1,"Dymium, Inc.",,3067,"Name reservation for the GhostAI project by Dymium, Inc."
+2026-11-29T10:36:33Z,ferrojt,0.1.0,Juergen Riegel,MIT OR Apache-2.0,2644844,"Read OpenJT (JT) and glTF files, and write glTF, USD and OpenJT."
+2026-11-29T10:37:41Z,django-subdomains-ng,0.1.1,,MIT,22976,Subdomain-based URL routing and reversing for Django.
+2026-11-29T10:38:48Z,django-wagtail-icon-chooser,0.1.0,Aymane Nahji <aymanenahjidev@gmail.com>,MIT,265174,Searchable Lucide icon chooser for Wagtail admin fields and StreamFields
+2026-11-29T10:39:52Z,django-wagtail-blocks-exchange,0.1.0,Aymane Nahji <aymanenahjidev@gmail.com>,MIT,104298,Copy Wagtail StreamField blocks between pages from the admin page editor
+2026-11-29T10:41:46Z,fhs-market-risk,0.1.0,benjamin-di,MIT,138755,"Zero-network Filtered Historical Simulation (EWMA FHS), exact additive Expected Shortfall, causal walk-forward Kupiec/Christoffersen VaR backtesting, and base-currency FX translation sensitivity"
+2026-11-29T10:43:07Z,lupine-sdk,0.1.0,Zeyad Al-Najjar,MIT,156328,Programmatic USB control SDK for Sony Alpha cameras (ILCE-7M3 / A7 III) over Windows WPD and Linux/macOS libusb PTP
+2026-11-29T10:43:54Z,aildv,1.0.0,,MIT,140262,AI-Assisted Local Development and Verification
+2026-11-29T10:45:19Z,fabriek,1.0.0a2,Luke Wilson,Apache-2.0,1905013,"The code factory: gated, sandboxed, resumable agent loops over your codebase."
+2026-11-29T10:45:28Z,agentic-observability-aws,0.1.0,agentic-observability-aws contributors,MIT,315300,"AWS-first, OpenTelemetry-native telemetry reconciliation, validation and reliability toolkit for agentic AI."
+2026-11-29T10:47:15Z,openai-agents-kosa8,0.1.0,kosa8,MIT,53461,kosa8 Cloud microVM sandboxes for the OpenAI Agents SDK
+2026-11-29T10:48:11Z,deephedgefund,0.0.1,DeepHedgeFund <support@deephedgefund.com>,MIT,1781,DeepHedgeFund. Name reserved for the DeepHedgeFund project: https://deephedgefund.com
+2026-11-29T10:51:04Z,tradingterminal,0.0.1,,MIT,1636,Placeholder for TradingTerminal (https://tradingterminal.io).
+2026-11-29T10:52:43Z,tool-harvest,0.1.0,Gwendal Minguy-Pèlerin <gwendalminguy@outlook.fr>,"MIT License Copyright (c) 2026 Gwendal Minguy-Pèlerin Permission is hereby granted, free of charge,…",25208,Data acquisition and extraction tool.
+2026-11-29T10:53:48Z,profexpo-gbt,0.1.1,r.lazarev,,11341,Event web control panel for Geoscan rovers
+2026-11-29T10:54:04Z,adbtools-cli,0.1.0,Aditya Pidurkar <adityapidurkar01@gmail.com>,MIT,15941,Advanced Android Debug Bridge CLI suite for zero-config wireless debugging.
+2026-11-29T10:55:42Z,behave-fire,0.1.0,Behave Development Team,MIT AND BSD-3-Clause,9477674,Vectorized Python port of the USFS BEHAVE wildfire fire-behavior modeling system
+2026-11-29T10:59:47Z,zmos,0.0.1,Z-Mall Incorporated,MIT,912039,"ZMOS 2.0 — the Z-Mall Operating System · an offline, generative terminal OS"
+2026-11-29T11:01:47Z,konomanoasa-tree-sitter-npmrc,0.2.0,,MIT,18830,Tree-sitter grammar for npm CLI configuration files.
+2026-11-29T11:03:57Z,django-asyncio,6.2.0,Oliver Haas,BSD-3-Clause,19466829,A fork of Django with a native async ORM and request cycle.
+2026-11-29T11:05:20Z,adblab,0.1.0,Aditya Pidurkar <adityapidurkar01@gmail.com>,MIT,15991,"All-in-one Android Debug Bridge (ADB) toolkit for wireless debugging, device management, and diagnostics."
+2026-11-29T11:05:26Z,monaka,0.1.0,Hiroaki Ozaki (Monaka.AI),BSD-3-Clause,174140,A Japanese parser (including support for historical Japanese)
+2026-11-29T11:06:50Z,captionkit,0.1.0,Muhammad Abubakar,MIT,411310,"Local-first CLI that makes accurate captions for any video or audio in 90+ languages with Whisper — no cloud, no paid APIs."
+2026-11-29T11:12:20Z,ens-tables,0.1.0,yuanx749,BSD-3-Clause,156275,"Ensembl gene annotation, cross-references and homologs as pandas DataFrames, read from Ensembl's bulk files and cached locally"
+2026-11-29T11:13:16Z,dhivehin-num,0.1.0,Ahmed Ghilmaan,,2723,Convert numbers into Dhivehi text
+2026-11-29T11:14:17Z,todooit,1.0.0,Georg Slamanig <georgslamanig@gmail.com>,MIT,493322,"A beautiful, versatile todo app in your terminal for a keyboard based workflow."
+2026-11-29T11:15:28Z,tokengrill,0.1.5,,GPL-3.0-or-later,367816,"Usage limits of AI coding services, served over D-Bus to the Token Grill GNOME Shell extension"
+2026-11-29T11:17:12Z,pydantic-jsonpointer,0.1.0b1,Codemageddon <dev@codemageddon.me>,MIT License,3025605,JSONPointer (RFC6901) implementation for Pydantic
+2026-11-29T11:18:28Z,forkbridge,0.3.0,,Apache-2.0,34643,Evidence-first contract verification for Git forks and upstream updates
