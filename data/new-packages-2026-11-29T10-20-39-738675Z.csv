@@ -1,0 +1,49 @@
+created_at,package,version,author,license,size,summary
+2026-11-29T09:20:44Z,linml,0.6.2,Mesilim LLC <cloud@trackdub.com>,MIT,31331,Linux ONNX Runtime inference integration layer and client library
+2026-11-29T09:24:50Z,everynow,0.4.0,Vikas Patel,MIT,37511,"Modern everyday Python utilities — config, retry (sync+async), terminal, cache, HTTP, rate limiting, timing, validation, logging & files. Lightweight and zero hard dependencies."
+2026-11-29T09:25:17Z,envexample-guard,0.1.0,,MIT,12595,"Detect drift between your .env and .env.example files. Zero dependencies, CI-friendly exit codes."
+2026-11-29T09:25:18Z,req-pincheck,0.1.0,,MIT,14214,"Lint requirements.txt files for unpinned or loosely pinned dependencies, with CI-friendly exit codes."
+2026-11-29T09:26:06Z,mina-voice-assistant,0.1.0.dev11,,,5083,Lightweight core for a multilingual home voice assistant.
+2026-11-29T09:27:22Z,aas-smt-verification,1.0.0rc1,Marko Ristin <marko@ristin.ch>,MIT,30172,Run a battery of checks on an AAS Submodel Template.
+2026-11-29T09:27:39Z,butterfly-change-intelligence,0.5.0b1,Project Butterfly contributors,Apache-2.0,470911,"Local-first software change intelligence: semantic diffs, consequence graphs and evidence."
+2026-11-29T09:30:28Z,motif-viewer,0.1.0,,Apache-2.0,94536,데코레이터만 붙이면 에이전트 구조 그래프를 보여 주는 표준 라이브러리 전용 뷰어
+2026-11-29T09:31:43Z,agoralar-ui,0.2.0,authorlarciss <author.larciss@gmail.com>,MIT,44382,Отдельный интерфейс AgoraLar: статика поверх API v1
+2026-11-29T09:33:48Z,textray,0.1.1,MLResearch42 <MLResearch42@users.noreply.github.com>,MIT,200989,Interactive diagnostic visualizations and leakage auditing for binary text classification.
+2026-11-29T09:35:01Z,evaladem,0.1.0,"Ümit Mert Çağlar, Alptekin Temizel",MIT,34801,ADEM: training-free prediction of whether adding a candidate image set to a trusted training set will improve a downstream model
+2026-11-29T09:35:24Z,eiga-player,0.1.9,,,294460,"Standalone URL player: VLC, mpv and a dedicated player-window fallback"
+2026-11-29T09:35:32Z,expressir,2.5.1,,MIT,3697441,"Python runtime for Expressir: schema parse, remark attach, format, check, and the Part 21 population through the expressir-rs C ABI"
+2026-11-29T09:35:44Z,optocalib-lab,0.1.0,,,7288,Lightweight ArUco-locked perspective alignment and Delta-E76 colorimetric calibration for scientific and industrial computer vision.
+2026-11-29T09:37:39Z,blupay-sdk,0.1.1,,"MIT License Copyright (c) 2026 BluPay Permission is hereby granted, free of charge, to any person o…",13000,Server-side BluPay REST API client
+2026-11-29T09:38:03Z,mmit-clitheme,0.15.0,Michael Mitterer <office@MangoLila.at>,EUPL-1.2,207284,"Shared CLI theme for Python, Bash and Make: read the theme file, rich styles and spacing"
+2026-11-29T09:38:04Z,nsstools-dr4,0.0.1,"P. Panuzzo, N. Leclerc, K. S. Dsilva, F. Arenou, S. Faes, C. Babusiaux, B. Holl",CC-BY-NC-SA-4.0,4368,Placeholder - tools to visualize and analyse Gaia DR4 Non-Single Star (NSS) solutions (coming soon)
+2026-11-29T09:38:10Z,opencontracting-nutcracker,0.0.1,Open Contracting Partnership <data@open-contracting.org>,BSD-3-Clause,57842,"Convert tender documents, including archives and scans, to text"
+2026-11-29T09:38:46Z,gguf-radar,0.1.3,Root0ne,"MIT License Copyright (c) 2026 @Root0ne Permission is hereby granted, free of charge, to any person…",124208,"Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files."
+2026-11-29T09:38:56Z,easy-etl-pg,0.1.0,"ItsM0rty, Ojash Adhikari",Apache-2.0,132351,YAML-configured ETL and data-migration tool for PostgreSQL to PostgreSQL.
+2026-11-29T09:39:03Z,gestion-etudiant-gloria,1.0.0,Gloria Akamba,,5141,Un package simple de gestion des etudiants
+2026-11-29T09:40:29Z,bangla-ai-eval,0.1.0,Mohammed Hossain,MIT,47120,Open benchmark for how well AI models handle Bangla and everyday Bangladeshi tasks.
+2026-11-29T09:40:36Z,basescale,0.0.1,,,2063,basescale
+2026-11-29T09:40:55Z,spectar,0.0.1,,,2015,spectar
+2026-11-29T09:40:59Z,easyiec,1.0,János Abonyi <janos@abonyilab.com>,MIT,398814,"Interactive evolutionary computation with human, simulated and AI evaluators: interactive GA/ES/CMA-ES/PSO/DE, quality-diversity, preferential Bayesian optimization, LLM/VLM judges, panels, risk-cont…"
+2026-11-29T09:44:46Z,ladl-py,0.1.0,,MIT,17464,MN 112 labeling engine (Python port of ladl)
+2026-11-29T09:45:29Z,loopsandbox,0.1.0,,Apache-2.0,54695,Python SDK for LoopScale code sandboxes: run untrusted code in an isolated sandbox.
+2026-11-29T09:47:52Z,marina-etudiants,1.0.0,Marina,,8056,Package Python de gestion des étudiants
+2026-11-29T09:49:48Z,lovo-package,1.0.0,Nalongo Lovert Mosaka,,1931,Un package de mathématiques simples
+2026-11-29T09:50:26Z,limen-ml,0.1.1,Giuseppe Zileni,Apache-2.0,41174,"The machine learning of Limen: train, calibrate, monitor and serve hazard models on spatial folds"
+2026-11-29T09:53:01Z,jupyterlab-cell-queue,0.1.1,quietuseful,"BSD 3-Clause License Copyright (c) 2026, jupyterlab-cell-queue contributors All rights reserved. Re…",32810,"See, remove and stop the cells waiting to run in a JupyterLab notebook."
+2026-11-29T09:53:15Z,django-wagtail-ai-generation,0.1.0,Aymane Nahji <aymanenahjidev@gmail.com>,MIT,170740,Wagtail admin AI assistant for StreamField bodies (copy/paste and optional in-app LLM)
+2026-11-29T09:58:09Z,omnirank,0.5.0,S M Moshiur Rahman <moshiur@ticonsys.com>,MIT,1257864,"Open-source SEO, AEO and GEO CLI: sweep a site, preview fixes, generate llms.txt and facts.json."
+2026-11-29T09:58:58Z,pocket-press,0.1.0,Michael Borck,MIT,32613,"Markdown in, print-and-fold pocket books and card decks out."
+2026-11-29T10:01:11Z,odecide,0.0.0,sgyaqing,Apache-2.0,2054,"oDecide: a high-performance serving engine for System One decision models, and its Python SDK"
+2026-11-29T10:02:52Z,kaleidl,0.1.1,,MIT,17472,MN 112 labeling engine (Python port of kaleidl)
+2026-11-29T10:03:23Z,edge-optimize-onnx,0.1.0,Aman Bhawsar,MIT,14702,One-command ONNX model optimizer: audit + INT8 quantize + measured before/after benchmark.
+2026-11-29T10:03:29Z,sql-explain-advisor,0.1.0,Aman Bhawsar,MIT,14579,Parse PostgreSQL EXPLAIN (ANALYZE) output and suggest missing indexes + query fixes. Zero-dependency.
+2026-11-29T10:04:11Z,somestuff-husqvarnaapi,0.1.1,Henning Thieß <ht@xomox.cc>,,66464,"Strictly typed client for the Husqvarna Automower Connect API: REST plus the WebSocket event stream, with OAuth2 client-credentials handling and pydantic models"
+2026-11-29T10:06:39Z,tanny,0.1.0,Ju Lin <soasme@gmail.com>,MIT,8001305,"Check Python's temporal typing: a model checker for temporal-typing specifications, in Rust, on Manyan."
+2026-11-29T10:07:14Z,konomanoasa-tree-sitter-javascript,0.1.0,,MIT,1971012,Tree-sitter grammar for JavaScript.
+2026-11-29T10:08:25Z,wakesight,0.0.1,,MIT,1531,"Local-first audit, replay and cost tool for AI coding agents (placeholder, work in progress)"
+2026-11-29T10:14:35Z,showprojects,0.1.1,,MIT,44437,"List your project folders with a one-line description, stack, last-modified and full path."
+2026-11-29T10:15:43Z,caliperx,0.1.0,K02 KPMP ScRNA Validation,MIT,33416,CALIPER-X: predicting and certifying cross-cohort replicability of single-cell differential expression findings
+2026-11-29T10:16:01Z,hermeval,0.7.0,Bharat Sikka,Apache-2.0,3655610,"Hermetic LLM evaluation: pinned engines, models, prompts and settings"
+2026-11-29T10:17:47Z,menddata,0.1.0,"Group 4 (DS2C): Ferolino, Coniendo, Jusol, Obrador",MIT,64379,"A beginner-friendly data cleaning library for pandas: scan, fix, score and explain every change in plain English."
+2026-11-29T10:17:55Z,png2svg-hexagons,0.1.0,,,945190,Convert low-resolution PNG hexagon patterns into scalable SVG graphics.
+2026-11-29T10:19:47Z,qulomb,0.1.0a1,"UEDA, Koki",Qulomb original code: Apache-2.0. Bundled third-party components retain their own terms; see LICENS…,25744364,Vendor-neutral GPU acceleration for quantum circuit simulation

@@ -8,47 +8,59 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 09:18 UTC
+## Latest list — 2026-11-29 10:20 UTC
 
-New packages created between 2026-11-29 08:18 UTC and 2026-11-29 09:18 UTC.
+New packages created between 2026-11-29 09:18 UTC and 2026-11-29 10:20 UTC.
 
-[Full CSV](data/new-packages-2026-11-29T09-18-34-905292Z.csv)
+[Full CSV](data/new-packages-2026-11-29T10-20-39-738675Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-11-29 08:18:44 | [novel-translation-mcp](https://pypi.org/project/novel-translation-mcp/) | 0.1.0 | Tobias Fong | 63.5 kB | Targeted manuscript access for novel translation: chapters, glossary, notes and… |
-| 2026-11-29 08:18:48 | [character-panel-mcp](https://pypi.org/project/character-panel-mcp/) | 2.3.0 | Tobias Fong | 254.6 kB | Character bible, new poses and finished panels for comics and manga videos, ren… |
-| 2026-11-29 08:18:48 | [visual-novel-mcp](https://pypi.org/project/visual-novel-mcp/) | 0.1.0 | Tobias Fong | 118.4 kB | Branching visual-novel production for Ren'Py: scene database, branch-graph vali… |
-| 2026-11-29 08:19:35 | [maas-cli](https://pypi.org/project/maas-cli/) | 3.8.0 | Jibu Chacko <jibsonline@gmail… | 86.6 kB | Unofficial MAAS client CLI (the `maas` command) packaged from canonical/maas re… |
-| 2026-11-29 08:22:39 | [anime-production-mcp](https://pypi.org/project/anime-production-mcp/) | 3.6.0 | Tobias Fong | 226.2 kB | Turn finished illustrations into an animated video cut to music with local LTX… |
-| 2026-11-29 08:22:42 | [music-generation-mcp](https://pypi.org/project/music-generation-mcp/) | 0.4.0 | Tobias Fong | 98.2 kB | Local song and background-music generation with ACE-Step on your own GPU throug… |
-| 2026-11-29 08:22:44 | [webcomic-background-mcp](https://pypi.org/project/webcomic-background-mcp/) | 3.1.0 | Tobias Fong | 119.4 kB | Comic-panel backgrounds and a consistent world bible, rendered with FLUX 3 Klei… |
-| 2026-11-29 08:23:10 | [cujpegxl](https://pypi.org/project/cujpegxl/) | 0.0.1 | Martino Pilia | 4.5 MB | CUDA GPU-accelerated JPEG XL encoder |
-| 2026-11-29 08:24:19 | [mvtsa](https://pypi.org/project/mvtsa/) | 1.0.1 | János Abonyi <janos@abonyilab… | 1.8 MB | Multivariate time series analysis: segmentation (PCA, dynamic PCA, recursive PC… |
-| 2026-11-29 08:25:12 | [webcomic-toolkit](https://pypi.org/project/webcomic-toolkit/) | 0.1.0 | Tobias Fong | 10.0 kB | Every MCP server in the webcomic toolkit in one install, plus a command that re… |
-| 2026-11-29 08:27:20 | [pyhivelms-core](https://pypi.org/project/pyhivelms-core/) | 3.10.2 | "Michael K. Steinberg" <m.kup… | 91.4 kB | PyHive core: the Hive LMS client, transport and pyhive CLI (install PyHiveLMS f… |
-| 2026-11-29 08:31:02 | [pyhivelms-backend-gen1](https://pypi.org/project/pyhivelms-backend-gen1/) | 3.10.2 | "Michael K. Steinberg" <m.kup… | 91.5 kB | PyHive backend serving Hive 5.11.1, 5.12.0, 6.0.1: the models and API client |
-| 2026-11-29 08:31:04 | [hardlabor](https://pypi.org/project/hardlabor/) | 0.0.1 | HardLabor <support@hardlabor.… | 1.8 kB | HardLabor. Name reserved for the HardLabor project: https://hardlabor.io |
-| 2026-11-29 08:33:19 | [arvex.ai](https://pypi.org/project/arvex.ai/) | 0.1.2 |  | 27.3 kB | A Python foundation for project-local AI agents |
-| 2026-11-29 08:34:04 | [pyhivelms-backend-gen2](https://pypi.org/project/pyhivelms-backend-gen2/) | 3.10.2 | "Michael K. Steinberg" <m.kup… | 92.1 kB | PyHive backend serving Hive 6.1.1, 6.2.0, 6.3.0, 6.4.0: the models and API clie… |
-| 2026-11-29 08:37:07 | [pyhivelms-backend-gen3](https://pypi.org/project/pyhivelms-backend-gen3/) | 3.10.2 | "Michael K. Steinberg" <m.kup… | 98.4 kB | PyHive backend serving Hive 7.0.1, 7.1.0, 7.2.0, 7.3.0: the models and API clie… |
-| 2026-11-29 08:39:21 | [mp3-cover-adder](https://pypi.org/project/mp3-cover-adder/) | 0.1.0 | Sherotree <sherotree@users.no… | 15.8 kB | Python library to embed MP3 album art and edit ID3 tags |
-| 2026-11-29 08:39:22 | [module-instalable](https://pypi.org/project/module-instalable/) | 1.0 | Gueguim Raidel | 3.3 kB | Un package de mathématiques simples |
-| 2026-11-29 08:42:42 | [defacto-eval](https://pypi.org/project/defacto-eval/) | 0.2.0 | Sigma Jahan <sigma.jahan1@gma… | 93.8 kB | Checks whether an LLM evaluation result is true. Detects benchmark leakage, mea… |
-| 2026-11-29 08:42:53 | [pyhivelms-backend-gen4](https://pypi.org/project/pyhivelms-backend-gen4/) | 3.10.2 | "Michael K. Steinberg" <m.kup… | 105.4 kB | PyHive backend serving Hive 8.0.4: the models and API client |
-| 2026-11-29 08:47:13 | [qoptkit](https://pypi.org/project/qoptkit/) | 0.0.1 | 吴汉钦 (Louis) | 3.1 kB | Quantum-enhanced optimization toolkit (placeholder, early development) |
-| 2026-11-29 08:50:58 | [drums-core](https://pypi.org/project/drums-core/) | 0.0.1 |  | 2.1 kB | Held by Drums-Labs so nobody publishes a look-alike. The Drums engine is drumsd… |
-| 2026-11-29 08:51:01 | [drums-engine](https://pypi.org/project/drums-engine/) | 0.0.1 |  | 2.1 kB | Held by Drums-Labs so nobody publishes a look-alike. The Drums engine is drumsd… |
-| 2026-11-29 08:53:02 | [rhoella](https://pypi.org/project/rhoella/) | 0.1.0 | Metanorma | 67.7 kB | Rhoella — a minimal Fluent (FTL) engine for Metanorma (from the Greek rhoia: th… |
-| 2026-11-29 08:53:48 | [nex-trace](https://pypi.org/project/nex-trace/) | 0.1.0 | The Trinity <inquiries@houseo… | 26.7 kB | Polyglot AST Cartographer & Deep System Introspection Engine for Autonomous AI… |
-| 2026-11-29 08:54:46 | [qraft-cli](https://pypi.org/project/qraft-cli/) | 0.1.0 |  | 11.1 kB | A customizable QR code generator built with Python. |
-| 2026-11-29 08:55:27 | [lazyrate](https://pypi.org/project/lazyrate/) | 0.1.0 | Willi Richert | 9.2 MB | Terminal UI to rate thousands of images fast and keep only the best |
-| 2026-11-29 08:55:57 | [coolie](https://pypi.org/project/coolie/) | 0.0.1 |  | 1.6 kB | Reserved for Coolie |
-| 2026-11-29 08:55:59 | [darwin-symbols](https://pypi.org/project/darwin-symbols/) | 0.1.0 | darwinalpha | 31.8 kB | cache-backed symbol directory for CN, US and HK markets |
-| 2026-11-29 08:57:49 | [netinfra-phtayagame-docker-hu-rlr3k](https://pypi.org/project/netinfra-phtayagame-docker-hu-rlr3k/) | 1.0.0 | Autonomous Infrastructure Lab… | 50.7 kB | Technical network verification and high-availability endpoint registry for Phta… |
-| 2026-11-29 09:04:25 | [actions-cache-doctor](https://pypi.org/project/actions-cache-doctor/) | 0.1.0 | agniagnia | 35.2 kB | Analyze GitHub Actions cache configuration for correctness, efficiency, and sec… |
-| 2026-11-29 09:07:25 | [cfsolve-python](https://pypi.org/project/cfsolve-python/) | 0.1.0 |  | 34.6 MB | Python bindings for cfsolve-python, solving Cloudflare Turnstile and challenge… |
-| 2026-11-29 09:12:51 | [pytoexe-gui](https://pypi.org/project/pytoexe-gui/) | 1.1.0 | ETC <et2416444244@outlook.com> | 284.7 kB | 把 Python 脚本或项目压缩包打包成可执行程序的中文图形工具：全自动虚拟环境与依赖安装、依赖闸门、程序属性/版权/证书校验与签名、打包后分发，by ETC |
-| 2026-11-29 09:13:41 | [tskel](https://pypi.org/project/tskel/) | 0.90 |  | 520.9 kB | Generate source outlines and class diagrams with Tree-sitter. |
-| 2026-11-29 09:18:04 | [sct-python](https://pypi.org/project/sct-python/) | 0.1.0a2 | Bowen Man <owenman27@126.com> | 317.8 kB | SCTransform normalization for Python with optional GPU fitting |
-| 2026-11-29 09:18:28 | [gkgnet](https://pypi.org/project/gkgnet/) | 1.0 | Tímea Czvetkó, Attila Ficsor,… | 7.2 MB | Networks of news attention from the GDELT Global Knowledge Graph on Google BigQ… |
+| 2026-11-29 09:20:44 | [linml](https://pypi.org/project/linml/) | 0.6.2 | Mesilim LLC <cloud@trackdub.c… | 31.3 kB | Linux ONNX Runtime inference integration layer and client library |
+| 2026-11-29 09:24:50 | [everynow](https://pypi.org/project/everynow/) | 0.4.0 | Vikas Patel | 37.5 kB | Modern everyday Python utilities — config, retry (sync+async), terminal, cache,… |
+| 2026-11-29 09:25:17 | [envexample-guard](https://pypi.org/project/envexample-guard/) | 0.1.0 |  | 12.6 kB | Detect drift between your .env and .env.example files. Zero dependencies, CI-fr… |
+| 2026-11-29 09:25:18 | [req-pincheck](https://pypi.org/project/req-pincheck/) | 0.1.0 |  | 14.2 kB | Lint requirements.txt files for unpinned or loosely pinned dependencies, with C… |
+| 2026-11-29 09:26:06 | [mina-voice-assistant](https://pypi.org/project/mina-voice-assistant/) | 0.1.0.dev11 |  | 5.1 kB | Lightweight core for a multilingual home voice assistant. |
+| 2026-11-29 09:27:22 | [aas-smt-verification](https://pypi.org/project/aas-smt-verification/) | 1.0.0rc1 | Marko Ristin <marko@ristin.ch> | 30.2 kB | Run a battery of checks on an AAS Submodel Template. |
+| 2026-11-29 09:27:39 | [butterfly-change-intelligence](https://pypi.org/project/butterfly-change-intelligence/) | 0.5.0b1 | Project Butterfly contributors | 470.9 kB | Local-first software change intelligence: semantic diffs, consequence graphs an… |
+| 2026-11-29 09:30:28 | [motif-viewer](https://pypi.org/project/motif-viewer/) | 0.1.0 |  | 94.5 kB | 데코레이터만 붙이면 에이전트 구조 그래프를 보여 주는 표준 라이브러리 전용 뷰어 |
+| 2026-11-29 09:31:43 | [agoralar-ui](https://pypi.org/project/agoralar-ui/) | 0.2.0 | authorlarciss <author.larciss… | 44.4 kB | Отдельный интерфейс AgoraLar: статика поверх API v1 |
+| 2026-11-29 09:33:48 | [textray](https://pypi.org/project/textray/) | 0.1.1 | MLResearch42 <MLResearch42@us… | 201.0 kB | Interactive diagnostic visualizations and leakage auditing for binary text clas… |
+| 2026-11-29 09:35:01 | [evaladem](https://pypi.org/project/evaladem/) | 0.1.0 | Ümit Mert Çağlar, Alptekin Te… | 34.8 kB | ADEM: training-free prediction of whether adding a candidate image set to a tru… |
+| 2026-11-29 09:35:24 | [eiga-player](https://pypi.org/project/eiga-player/) | 0.1.9 |  | 294.5 kB | Standalone URL player: VLC, mpv and a dedicated player-window fallback |
+| 2026-11-29 09:35:32 | [expressir](https://pypi.org/project/expressir/) | 2.5.1 |  | 3.7 MB | Python runtime for Expressir: schema parse, remark attach, format, check, and t… |
+| 2026-11-29 09:35:44 | [optocalib-lab](https://pypi.org/project/optocalib-lab/) | 0.1.0 |  | 7.3 kB | Lightweight ArUco-locked perspective alignment and Delta-E76 colorimetric calib… |
+| 2026-11-29 09:37:39 | [blupay-sdk](https://pypi.org/project/blupay-sdk/) | 0.1.1 |  | 13.0 kB | Server-side BluPay REST API client |
+| 2026-11-29 09:38:03 | [mmit-clitheme](https://pypi.org/project/mmit-clitheme/) | 0.15.0 | Michael Mitterer <office@Mang… | 207.3 kB | Shared CLI theme for Python, Bash and Make: read the theme file, rich styles an… |
+| 2026-11-29 09:38:04 | [nsstools-dr4](https://pypi.org/project/nsstools-dr4/) | 0.0.1 | P. Panuzzo, N. Leclerc, K. S.… | 4.4 kB | Placeholder - tools to visualize and analyse Gaia DR4 Non-Single Star (NSS) sol… |
+| 2026-11-29 09:38:10 | [opencontracting-nutcracker](https://pypi.org/project/opencontracting-nutcracker/) | 0.0.1 | Open Contracting Partnership… | 57.8 kB | Convert tender documents, including archives and scans, to text |
+| 2026-11-29 09:38:46 | [gguf-radar](https://pypi.org/project/gguf-radar/) | 0.1.3 | Root0ne | 124.2 kB | Checks LLM model files for hidden malware and poisoned chat templates without r… |
+| 2026-11-29 09:38:56 | [easy-etl-pg](https://pypi.org/project/easy-etl-pg/) | 0.1.0 | ItsM0rty, Ojash Adhikari | 132.4 kB | YAML-configured ETL and data-migration tool for PostgreSQL to PostgreSQL. |
+| 2026-11-29 09:39:03 | [gestion-etudiant-gloria](https://pypi.org/project/gestion-etudiant-gloria/) | 1.0.0 | Gloria Akamba | 5.1 kB | Un package simple de gestion des etudiants |
+| 2026-11-29 09:40:29 | [bangla-ai-eval](https://pypi.org/project/bangla-ai-eval/) | 0.1.0 | Mohammed Hossain | 47.1 kB | Open benchmark for how well AI models handle Bangla and everyday Bangladeshi ta… |
+| 2026-11-29 09:40:36 | [basescale](https://pypi.org/project/basescale/) | 0.0.1 |  | 2.1 kB | basescale |
+| 2026-11-29 09:40:55 | [spectar](https://pypi.org/project/spectar/) | 0.0.1 |  | 2.0 kB | spectar |
+| 2026-11-29 09:40:59 | [easyiec](https://pypi.org/project/easyiec/) | 1.0 | János Abonyi <janos@abonyilab… | 398.8 kB | Interactive evolutionary computation with human, simulated and AI evaluators: i… |
+| 2026-11-29 09:44:46 | [ladl-py](https://pypi.org/project/ladl-py/) | 0.1.0 |  | 17.5 kB | MN 112 labeling engine (Python port of ladl) |
+| 2026-11-29 09:45:29 | [loopsandbox](https://pypi.org/project/loopsandbox/) | 0.1.0 |  | 54.7 kB | Python SDK for LoopScale code sandboxes: run untrusted code in an isolated sand… |
+| 2026-11-29 09:47:52 | [marina-etudiants](https://pypi.org/project/marina-etudiants/) | 1.0.0 | Marina | 8.1 kB | Package Python de gestion des étudiants |
+| 2026-11-29 09:49:48 | [lovo-package](https://pypi.org/project/lovo-package/) | 1.0.0 | Nalongo Lovert Mosaka | 1.9 kB | Un package de mathématiques simples |
+| 2026-11-29 09:50:26 | [limen-ml](https://pypi.org/project/limen-ml/) | 0.1.1 | Giuseppe Zileni | 41.2 kB | The machine learning of Limen: train, calibrate, monitor and serve hazard model… |
+| 2026-11-29 09:53:01 | [jupyterlab-cell-queue](https://pypi.org/project/jupyterlab-cell-queue/) | 0.1.1 | quietuseful | 32.8 kB | See, remove and stop the cells waiting to run in a JupyterLab notebook. |
+| 2026-11-29 09:53:15 | [django-wagtail-ai-generation](https://pypi.org/project/django-wagtail-ai-generation/) | 0.1.0 | Aymane Nahji <aymanenahjidev@… | 170.7 kB | Wagtail admin AI assistant for StreamField bodies (copy/paste and optional in-a… |
+| 2026-11-29 09:58:09 | [omnirank](https://pypi.org/project/omnirank/) | 0.5.0 | S M Moshiur Rahman <moshiur@t… | 1.3 MB | Open-source SEO, AEO and GEO CLI: sweep a site, preview fixes, generate llms.tx… |
+| 2026-11-29 09:58:58 | [pocket-press](https://pypi.org/project/pocket-press/) | 0.1.0 | Michael Borck | 32.6 kB | Markdown in, print-and-fold pocket books and card decks out. |
+| 2026-11-29 10:01:11 | [odecide](https://pypi.org/project/odecide/) | 0.0.0 | sgyaqing | 2.1 kB | oDecide: a high-performance serving engine for System One decision models, and… |
+| 2026-11-29 10:02:52 | [kaleidl](https://pypi.org/project/kaleidl/) | 0.1.1 |  | 17.5 kB | MN 112 labeling engine (Python port of kaleidl) |
+| 2026-11-29 10:03:23 | [edge-optimize-onnx](https://pypi.org/project/edge-optimize-onnx/) | 0.1.0 | Aman Bhawsar | 14.7 kB | One-command ONNX model optimizer: audit + INT8 quantize + measured before/after… |
+| 2026-11-29 10:03:29 | [sql-explain-advisor](https://pypi.org/project/sql-explain-advisor/) | 0.1.0 | Aman Bhawsar | 14.6 kB | Parse PostgreSQL EXPLAIN (ANALYZE) output and suggest missing indexes + query f… |
+| 2026-11-29 10:04:11 | [somestuff-husqvarnaapi](https://pypi.org/project/somestuff-husqvarnaapi/) | 0.1.1 | Henning Thieß <ht@xomox.cc> | 66.5 kB | Strictly typed client for the Husqvarna Automower Connect API: REST plus the We… |
+| 2026-11-29 10:06:39 | [tanny](https://pypi.org/project/tanny/) | 0.1.0 | Ju Lin <soasme@gmail.com> | 8.0 MB | Check Python's temporal typing: a model checker for temporal-typing specificati… |
+| 2026-11-29 10:07:14 | [konomanoasa-tree-sitter-javascript](https://pypi.org/project/konomanoasa-tree-sitter-javascript/) | 0.1.0 |  | 2.0 MB | Tree-sitter grammar for JavaScript. |
+| 2026-11-29 10:08:25 | [wakesight](https://pypi.org/project/wakesight/) | 0.0.1 |  | 1.5 kB | Local-first audit, replay and cost tool for AI coding agents (placeholder, work… |
+| 2026-11-29 10:14:35 | [showprojects](https://pypi.org/project/showprojects/) | 0.1.1 |  | 44.4 kB | List your project folders with a one-line description, stack, last-modified and… |
+| 2026-11-29 10:15:43 | [caliperx](https://pypi.org/project/caliperx/) | 0.1.0 | K02 KPMP ScRNA Validation | 33.4 kB | CALIPER-X: predicting and certifying cross-cohort replicability of single-cell… |
+| 2026-11-29 10:16:01 | [hermeval](https://pypi.org/project/hermeval/) | 0.7.0 | Bharat Sikka | 3.7 MB | Hermetic LLM evaluation: pinned engines, models, prompts and settings |
+| 2026-11-29 10:17:47 | [menddata](https://pypi.org/project/menddata/) | 0.1.0 | Group 4 (DS2C): Ferolino, Con… | 64.4 kB | A beginner-friendly data cleaning library for pandas: scan, fix, score and expl… |
+| 2026-11-29 10:17:55 | [png2svg-hexagons](https://pypi.org/project/png2svg-hexagons/) | 0.1.0 |  | 945.2 kB | Convert low-resolution PNG hexagon patterns into scalable SVG graphics. |
+| 2026-11-29 10:19:47 | [qulomb](https://pypi.org/project/qulomb/) | 0.1.0a1 | UEDA, Koki | 25.7 MB | Vendor-neutral GPU acceleration for quantum circuit simulation |
