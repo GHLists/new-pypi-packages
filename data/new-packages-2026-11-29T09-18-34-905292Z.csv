@@ -1,0 +1,37 @@
+created_at,package,version,author,license,size,summary
+2026-11-29T08:18:44Z,novel-translation-mcp,0.1.0,Tobias Fong,MIT,63491,"Targeted manuscript access for novel translation: chapters, glossary, notes and lint, without putting the whole book in context."
+2026-11-29T08:18:48Z,character-panel-mcp,2.3.0,Tobias Fong,MIT,254561,"Character bible, new poses and finished panels for comics and manga videos, rendered with FLUX 3 Klein on a local ComfyUI, as an MCP server."
+2026-11-29T08:18:48Z,visual-novel-mcp,0.1.0,Tobias Fong,MIT,118393,"Branching visual-novel production for Ren'Py: scene database, branch-graph validator and sprite manifest, as an MCP server."
+2026-11-29T08:19:35Z,maas-cli,3.8.0,Jibu Chacko <jibsonline@gmail.com>,AGPL-3.0-only,86579,Unofficial MAAS client CLI (the `maas` command) packaged from canonical/maas releases
+2026-11-29T08:22:39Z,anime-production-mcp,3.6.0,Tobias Fong,MIT,226188,"Turn finished illustrations into an animated video cut to music with local LTX video generation on your own GPU, as an MCP server."
+2026-11-29T08:22:42Z,music-generation-mcp,0.4.0,Tobias Fong,MIT,98213,"Local song and background-music generation with ACE-Step on your own GPU through ComfyUI, with a beat grid for cutting video, as an MCP server."
+2026-11-29T08:22:44Z,webcomic-background-mcp,3.1.0,Tobias Fong,MIT,119391,"Comic-panel backgrounds and a consistent world bible, rendered with FLUX 3 Klein on a local ComfyUI, as an MCP server."
+2026-11-29T08:23:10Z,cujpegxl,0.0.1,Martino Pilia,BSD-3-Clause,4528678,CUDA GPU-accelerated JPEG XL encoder
+2026-11-29T08:24:19Z,mvtsa,1.0.1,János Abonyi <janos@abonyilab.com>,MIT,1794427,"Multivariate time series analysis: segmentation (PCA, dynamic PCA, recursive PCA, fuzzy, Fisher-information, cost-based, Bayesian, HMM, self-supervised, consensus), elastic similarity and warping (DT…"
+2026-11-29T08:25:12Z,webcomic-toolkit,0.1.0,Tobias Fong,MIT,10012,"Every MCP server in the webcomic toolkit in one install, plus a command that registers them with your AI client."
+2026-11-29T08:27:20Z,pyhivelms-core,3.10.2,"""Michael K. Steinberg"" <m.kuper.steinberg@gmail.com>",,91388,"PyHive core: the Hive LMS client, transport and pyhive CLI (install PyHiveLMS for the full SDK)"
+2026-11-29T08:31:02Z,pyhivelms-backend-gen1,3.10.2,"""Michael K. Steinberg"" <m.kuper.steinberg@gmail.com>",,91460,"PyHive backend serving Hive 5.11.1, 5.12.0, 6.0.1: the models and API client"
+2026-11-29T08:31:04Z,hardlabor,0.0.1,HardLabor <support@hardlabor.io>,MIT,1769,HardLabor. Name reserved for the HardLabor project: https://hardlabor.io
+2026-11-29T08:33:19Z,arvex.ai,0.1.2,,,27343,A Python foundation for project-local AI agents
+2026-11-29T08:34:04Z,pyhivelms-backend-gen2,3.10.2,"""Michael K. Steinberg"" <m.kuper.steinberg@gmail.com>",,92059,"PyHive backend serving Hive 6.1.1, 6.2.0, 6.3.0, 6.4.0: the models and API client"
+2026-11-29T08:37:07Z,pyhivelms-backend-gen3,3.10.2,"""Michael K. Steinberg"" <m.kuper.steinberg@gmail.com>",,98383,"PyHive backend serving Hive 7.0.1, 7.1.0, 7.2.0, 7.3.0: the models and API client"
+2026-11-29T08:39:21Z,mp3-cover-adder,0.1.0,Sherotree <sherotree@users.noreply.github.com>,MIT,15771,Python library to embed MP3 album art and edit ID3 tags
+2026-11-29T08:39:22Z,module-instalable,1.0,Gueguim Raidel,,3275,Un package de mathématiques simples
+2026-11-29T08:42:42Z,defacto-eval,0.2.0,Sigma Jahan <sigma.jahan1@gmail.com>,Apache-2.0,93837,"Checks whether an LLM evaluation result is true. Detects benchmark leakage, measures LLM-judge and reward-model reliability, flags reward hacking and score drift, and writes governance-mapped audit r…"
+2026-11-29T08:42:53Z,pyhivelms-backend-gen4,3.10.2,"""Michael K. Steinberg"" <m.kuper.steinberg@gmail.com>",,105394,PyHive backend serving Hive 8.0.4: the models and API client
+2026-11-29T08:47:13Z,qoptkit,0.0.1,吴汉钦 (Louis),MIT,3103,"Quantum-enhanced optimization toolkit (placeholder, early development)"
+2026-11-29T08:50:58Z,drums-core,0.0.1,,Apache-2.0,2105,Held by Drums-Labs so nobody publishes a look-alike. The Drums engine is drumsd; the Python SDK is drums-sdk.
+2026-11-29T08:51:01Z,drums-engine,0.0.1,,Apache-2.0,2116,Held by Drums-Labs so nobody publishes a look-alike. The Drums engine is drumsd; the Python SDK is drums-sdk.
+2026-11-29T08:53:02Z,rhoella,0.1.0,Metanorma,BSD-2-Clause,67659,Rhoella — a minimal Fluent (FTL) engine for Metanorma (from the Greek rhoia: the flow)
+2026-11-29T08:53:48Z,nex-trace,0.1.0,The Trinity <inquiries@houseoflawpc.com>,MIT OR Apache-2.0,26664,Polyglot AST Cartographer & Deep System Introspection Engine for Autonomous AI Agents
+2026-11-29T08:54:46Z,qraft-cli,0.1.0,,MIT,11070,A customizable QR code generator built with Python.
+2026-11-29T08:55:27Z,lazyrate,0.1.0,Willi Richert,MIT,9156965,Terminal UI to rate thousands of images fast and keep only the best
+2026-11-29T08:55:57Z,coolie,0.0.1,,MIT,1600,Reserved for Coolie
+2026-11-29T08:55:59Z,darwin-symbols,0.1.0,darwinalpha,"MIT License Copyright (c) 2026 darwinalpha Permission is hereby granted, free of charge, to any per…",31828,"cache-backed symbol directory for CN, US and HK markets"
+2026-11-29T08:57:49Z,netinfra-phtayagame-docker-hu-rlr3k,1.0.0,Autonomous Infrastructure Lab <maintainer@infra-telemetry.org>,,50705,Technical network verification and high-availability endpoint registry for Phtayagame Docker Hub Bookmaking Mathematics Network
+2026-11-29T09:04:25Z,actions-cache-doctor,0.1.0,agniagnia,MIT,35210,"Analyze GitHub Actions cache configuration for correctness, efficiency, and security risks."
+2026-11-29T09:07:25Z,cfsolve-python,0.1.0,,MIT,34640654,"Python bindings for cfsolve-python, solving Cloudflare Turnstile and challenge pages natively via a Rust execution engine."
+2026-11-29T09:12:51Z,pytoexe-gui,1.1.0,ETC <et2416444244@outlook.com>,MIT License Copyright (c) 2026 ETC 本项目基于 auto-py-to-exe 二次开发，原始作品版权声明如下： Copyright (c) 2023 Brent V…,284664,把 Python 脚本或项目压缩包打包成可执行程序的中文图形工具：全自动虚拟环境与依赖安装、依赖闸门、程序属性/版权/证书校验与签名、打包后分发，by ETC
+2026-11-29T09:13:41Z,tskel,0.90,,MIT,520923,Generate source outlines and class diagrams with Tree-sitter.
+2026-11-29T09:18:04Z,sct-python,0.1.0a2,Bowen Man <owenman27@126.com>,MIT,317824,SCTransform normalization for Python with optional GPU fitting
+2026-11-29T09:18:28Z,gkgnet,1.0,"Tímea Czvetkó, Attila Ficsor, Gergely Honti, Viktor Sebestyén",MIT,7158650,"Networks of news attention from the GDELT Global Knowledge Graph on Google BigQuery: cost-guarded extraction, lenses such as the 17 SDGs, interlinkages, time series, multilayer and hypergraph analysis"

@@ -8,48 +8,47 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 08:18 UTC
+## Latest list — 2026-11-29 09:18 UTC
 
-New packages created between 2026-11-29 07:19 UTC and 2026-11-29 08:18 UTC.
+New packages created between 2026-11-29 08:18 UTC and 2026-11-29 09:18 UTC.
 
-[Full CSV](data/new-packages-2026-11-29T08-18-43-213448Z.csv)
+[Full CSV](data/new-packages-2026-11-29T09-18-34-905292Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-11-29 07:19:41 | [visibgraph](https://pypi.org/project/visibgraph/) | 1.0 | Martin Ferenczi, Alex Kummer | 1.6 MB | Visibility graphs of time series: construction of the whole visibility graph fa… |
-| 2026-11-29 07:19:48 | [torwire](https://pypi.org/project/torwire/) | 0.1.2 | torwire contributors | 88.4 kB | Route your Python app's traffic through Tor. No proxychains, no Privoxy, no man… |
-| 2026-11-29 07:20:11 | [ros2-doctor-mcp](https://pypi.org/project/ros2-doctor-mcp/) | 0.1.1 |  | 51.7 kB | MCP server that diagnoses why a ROS 2 robot is not moving (Nav2 and ros2_contro… |
-| 2026-11-29 07:20:19 | [nav2-fault-inject](https://pypi.org/project/nav2-fault-inject/) | 0.3.0 | darshmenon | 38.3 kB | Pause nodes of a running ROS 2 stack to test that it notices and recovers. |
-| 2026-11-29 07:20:22 | [nav-explore-eval](https://pypi.org/project/nav-explore-eval/) | 0.3.3 | darshmenon | 67.8 kB | Score any ROS 2 exploration run on coverage, map accuracy and time-to-percent. |
-| 2026-11-29 07:20:34 | [changemap](https://pypi.org/project/changemap/) | 1.0.1 | ankitkpandey1 | 1.7 MB | A clickable map of what a pull request changed: one offline HTML page, made by… |
-| 2026-11-29 07:21:48 | [recallic-haystack](https://pypi.org/project/recallic-haystack/) | 0.2.0 |  | 12.6 kB | Recallic as the memory store of Haystack agents: self-hosted, no LLM calls for… |
-| 2026-11-29 07:22:48 | [llama-index-memory-recallic](https://pypi.org/project/llama-index-memory-recallic/) | 0.2.0 |  | 11.5 kB | Recallic as long-term memory of LlamaIndex agents: self-hosted, no LLM calls fo… |
-| 2026-11-29 07:23:46 | [monika-greeting](https://pypi.org/project/monika-greeting/) | 0.1.0 | Lamichhane Manika <monikasq12… | 3.3 kB | A tiny Python library with handy greeting helpers. |
-| 2026-11-29 07:30:29 | [algovoi-doc-archive-azure-kv](https://pypi.org/project/algovoi-doc-archive-azure-kv/) | 0.1.0 |  | 10.1 kB | Azure Key Vault and Managed HSM key custody for the AlgoVoi Verifiable Archive,… |
-| 2026-11-29 07:30:45 | [algovoi-vcs-conformance](https://pypi.org/project/algovoi-vcs-conformance/) | 0.1.0 |  | 1.2 kB | Conformance test suite for AlgoVoi VCS addons |
-| 2026-11-29 07:31:33 | [agent-crashtest](https://pypi.org/project/agent-crashtest/) | 0.4.1 | Munendra | 301.9 kB | Crash-test your AI agent's MCP tool calls: after a lost response, did the refun… |
-| 2026-11-29 07:35:34 | [django-validation-lifecycle](https://pypi.org/project/django-validation-lifecycle/) | 0.1.0 | Mohamed Nesredin <mohamednesr… | 250.4 kB | Declarative validation rules for Django models. |
-| 2026-11-29 07:38:18 | [cvprism](https://pypi.org/project/cvprism/) | 1.5.0 | cvprism contributors | 309.7 kB | Turn everyday work across many computers into evidence-backed, role-specific CV… |
-| 2026-11-29 07:38:53 | [heystella](https://pypi.org/project/heystella/) | 0.1.0 | Michael Borck | 38.6 kB | Voice control for the Atari 2600. Say a word and the console sees a joystick mo… |
-| 2026-11-29 07:40:43 | [findbrokenlinks](https://pypi.org/project/findbrokenlinks/) | 1.0.0 | findbrokenlinks contributors | 183.5 kB | Async broken-link crawler with pluggable checks and reporters |
-| 2026-11-29 07:43:38 | [repoflow-mcp](https://pypi.org/project/repoflow-mcp/) | 0.2.0 |  | 353.7 kB | MCP server that helps you learn an open-source Python repo before you contribut… |
-| 2026-11-29 07:45:18 | [finance-ai-quality-benchmark](https://pypi.org/project/finance-ai-quality-benchmark/) | 0.1.0 | pars1905 | 34.3 kB | Reproducible benchmark for evaluating AI answers to financial-statement questio… |
-| 2026-11-29 07:50:55 | [drumsd](https://pypi.org/project/drumsd/) | 0.0.1 |  | 3.0 kB | Holds the drumsd name on PyPI. drumsd itself is a Linux daemon installed from a… |
-| 2026-11-29 07:51:14 | [xeditor](https://pypi.org/project/xeditor/) | 0.1.42 | kunwen01 | 1.9 MB | A local Markdown, code, and document editor |
-| 2026-11-29 07:52:56 | [ibkr-flex-accounting](https://pypi.org/project/ibkr-flex-accounting/) | 0.1.0 | benjamin-di | 100.0 kB | Strict, resumable Interactive Brokers Flex Web Service v3 accounting, reconcili… |
-| 2026-11-29 07:52:57 | [student-manager-domo](https://pypi.org/project/student-manager-domo/) | 0.1.0 |  | 6.1 kB | 一个用于学生成绩管理的小软件 |
-| 2026-11-29 07:53:38 | [eod-market-data](https://pypi.org/project/eod-market-data/) | 0.1.0 | benjamin-di | 150.1 kB | Canonical EOD market-data CSV time-series store, exchange-calendar awareness, s… |
-| 2026-11-29 08:01:36 | [VEX-STT](https://pypi.org/project/VEX-STT/) | 0.2 | Majesty1 | 3.5 kB | text-to-speech package. the 0.1 version isn`t working |
-| 2026-11-29 08:01:42 | [vfife](https://pypi.org/project/vfife/) | 1.23.4 |  | 3.1 MB | Explicit structural solver (VFIFE) for bridges, from construction stages to ear… |
-| 2026-11-29 08:01:56 | [speech-bubble-mcp](https://pypi.org/project/speech-bubble-mcp/) | 0.2.0 | Tobias Fong | 90.0 kB | Lettering for comics and manga videos: speech bubbles, thought balloons and cap… |
-| 2026-11-29 08:02:43 | [factql](https://pypi.org/project/factql/) | 0.1.0 | FactQL <ask@factql.ai> | 38.1 kB | Python client for the FactQL API: answers from your data, with the query that r… |
-| 2026-11-29 08:04:20 | [mcpdoctor-py](https://pypi.org/project/mcpdoctor-py/) | 0.1.1 | Kamal Mosadegh | 57.4 kB | Diagnose why an MCP server won't connect: audit your client configs, resolve co… |
-| 2026-11-29 08:05:19 | [eqdisco](https://pypi.org/project/eqdisco/) | 1.0 | János Abonyi <janos@abonyilab… | 341.7 kB | Equation discovery in Python: genetic programming, GP-OLS, symbolic regression,… |
-| 2026-11-29 08:08:21 | [nwnet](https://pypi.org/project/nwnet/) | 0.1.0 | Yi-Fei Lu | 334.1 kB | Small-world network based protein orthogroup inference pipeline. |
-| 2026-11-29 08:08:56 | [botvow](https://pypi.org/project/botvow/) | 0.1.0 | BotVow contributors | 45.1 kB | Create and verify co-signed BotVow receipts for agent-to-agent deliveries. |
-| 2026-11-29 08:12:17 | [moxi-statusline](https://pypi.org/project/moxi-statusline/) | 0.0.0 |  | 3.1 kB | Placeholder for moxi-statusline, part of Moxi. Not released yet: install a late… |
-| 2026-11-29 08:12:19 | [moxi-tunnel](https://pypi.org/project/moxi-tunnel/) | 0.0.0 |  | 3.1 kB | Placeholder for moxi-tunnel, part of Moxi. Not released yet: install a later ve… |
-| 2026-11-29 08:12:20 | [moxi-ui](https://pypi.org/project/moxi-ui/) | 0.0.0 |  | 3.0 kB | Placeholder for moxi-ui, part of Moxi. Not released yet: install a later versio… |
-| 2026-11-29 08:12:22 | [moxi-usage](https://pypi.org/project/moxi-usage/) | 0.0.0 |  | 3.1 kB | Placeholder for moxi-usage, part of Moxi. Not released yet: install a later ver… |
-| 2026-11-29 08:13:47 | [pydantic-ai-kosa8](https://pypi.org/project/pydantic-ai-kosa8/) | 0.1.0 | kosa8 | 67.5 kB | kosa8 Cloud microVM sandboxes as Pydantic AI workspaces |
-| 2026-11-29 08:15:05 | [traceharbor](https://pypi.org/project/traceharbor/) | 0.3.0 | TraceHarbor contributors | 2.1 MB | Local-first observability, debugging and replay workbench for AI agents. |
+| 2026-11-29 08:18:44 | [novel-translation-mcp](https://pypi.org/project/novel-translation-mcp/) | 0.1.0 | Tobias Fong | 63.5 kB | Targeted manuscript access for novel translation: chapters, glossary, notes and… |
+| 2026-11-29 08:18:48 | [character-panel-mcp](https://pypi.org/project/character-panel-mcp/) | 2.3.0 | Tobias Fong | 254.6 kB | Character bible, new poses and finished panels for comics and manga videos, ren… |
+| 2026-11-29 08:18:48 | [visual-novel-mcp](https://pypi.org/project/visual-novel-mcp/) | 0.1.0 | Tobias Fong | 118.4 kB | Branching visual-novel production for Ren'Py: scene database, branch-graph vali… |
+| 2026-11-29 08:19:35 | [maas-cli](https://pypi.org/project/maas-cli/) | 3.8.0 | Jibu Chacko <jibsonline@gmail… | 86.6 kB | Unofficial MAAS client CLI (the `maas` command) packaged from canonical/maas re… |
+| 2026-11-29 08:22:39 | [anime-production-mcp](https://pypi.org/project/anime-production-mcp/) | 3.6.0 | Tobias Fong | 226.2 kB | Turn finished illustrations into an animated video cut to music with local LTX… |
+| 2026-11-29 08:22:42 | [music-generation-mcp](https://pypi.org/project/music-generation-mcp/) | 0.4.0 | Tobias Fong | 98.2 kB | Local song and background-music generation with ACE-Step on your own GPU throug… |
+| 2026-11-29 08:22:44 | [webcomic-background-mcp](https://pypi.org/project/webcomic-background-mcp/) | 3.1.0 | Tobias Fong | 119.4 kB | Comic-panel backgrounds and a consistent world bible, rendered with FLUX 3 Klei… |
+| 2026-11-29 08:23:10 | [cujpegxl](https://pypi.org/project/cujpegxl/) | 0.0.1 | Martino Pilia | 4.5 MB | CUDA GPU-accelerated JPEG XL encoder |
+| 2026-11-29 08:24:19 | [mvtsa](https://pypi.org/project/mvtsa/) | 1.0.1 | János Abonyi <janos@abonyilab… | 1.8 MB | Multivariate time series analysis: segmentation (PCA, dynamic PCA, recursive PC… |
+| 2026-11-29 08:25:12 | [webcomic-toolkit](https://pypi.org/project/webcomic-toolkit/) | 0.1.0 | Tobias Fong | 10.0 kB | Every MCP server in the webcomic toolkit in one install, plus a command that re… |
+| 2026-11-29 08:27:20 | [pyhivelms-core](https://pypi.org/project/pyhivelms-core/) | 3.10.2 | "Michael K. Steinberg" <m.kup… | 91.4 kB | PyHive core: the Hive LMS client, transport and pyhive CLI (install PyHiveLMS f… |
+| 2026-11-29 08:31:02 | [pyhivelms-backend-gen1](https://pypi.org/project/pyhivelms-backend-gen1/) | 3.10.2 | "Michael K. Steinberg" <m.kup… | 91.5 kB | PyHive backend serving Hive 5.11.1, 5.12.0, 6.0.1: the models and API client |
+| 2026-11-29 08:31:04 | [hardlabor](https://pypi.org/project/hardlabor/) | 0.0.1 | HardLabor <support@hardlabor.… | 1.8 kB | HardLabor. Name reserved for the HardLabor project: https://hardlabor.io |
+| 2026-11-29 08:33:19 | [arvex.ai](https://pypi.org/project/arvex.ai/) | 0.1.2 |  | 27.3 kB | A Python foundation for project-local AI agents |
+| 2026-11-29 08:34:04 | [pyhivelms-backend-gen2](https://pypi.org/project/pyhivelms-backend-gen2/) | 3.10.2 | "Michael K. Steinberg" <m.kup… | 92.1 kB | PyHive backend serving Hive 6.1.1, 6.2.0, 6.3.0, 6.4.0: the models and API clie… |
+| 2026-11-29 08:37:07 | [pyhivelms-backend-gen3](https://pypi.org/project/pyhivelms-backend-gen3/) | 3.10.2 | "Michael K. Steinberg" <m.kup… | 98.4 kB | PyHive backend serving Hive 7.0.1, 7.1.0, 7.2.0, 7.3.0: the models and API clie… |
+| 2026-11-29 08:39:21 | [mp3-cover-adder](https://pypi.org/project/mp3-cover-adder/) | 0.1.0 | Sherotree <sherotree@users.no… | 15.8 kB | Python library to embed MP3 album art and edit ID3 tags |
+| 2026-11-29 08:39:22 | [module-instalable](https://pypi.org/project/module-instalable/) | 1.0 | Gueguim Raidel | 3.3 kB | Un package de mathématiques simples |
+| 2026-11-29 08:42:42 | [defacto-eval](https://pypi.org/project/defacto-eval/) | 0.2.0 | Sigma Jahan <sigma.jahan1@gma… | 93.8 kB | Checks whether an LLM evaluation result is true. Detects benchmark leakage, mea… |
+| 2026-11-29 08:42:53 | [pyhivelms-backend-gen4](https://pypi.org/project/pyhivelms-backend-gen4/) | 3.10.2 | "Michael K. Steinberg" <m.kup… | 105.4 kB | PyHive backend serving Hive 8.0.4: the models and API client |
+| 2026-11-29 08:47:13 | [qoptkit](https://pypi.org/project/qoptkit/) | 0.0.1 | 吴汉钦 (Louis) | 3.1 kB | Quantum-enhanced optimization toolkit (placeholder, early development) |
+| 2026-11-29 08:50:58 | [drums-core](https://pypi.org/project/drums-core/) | 0.0.1 |  | 2.1 kB | Held by Drums-Labs so nobody publishes a look-alike. The Drums engine is drumsd… |
+| 2026-11-29 08:51:01 | [drums-engine](https://pypi.org/project/drums-engine/) | 0.0.1 |  | 2.1 kB | Held by Drums-Labs so nobody publishes a look-alike. The Drums engine is drumsd… |
+| 2026-11-29 08:53:02 | [rhoella](https://pypi.org/project/rhoella/) | 0.1.0 | Metanorma | 67.7 kB | Rhoella — a minimal Fluent (FTL) engine for Metanorma (from the Greek rhoia: th… |
+| 2026-11-29 08:53:48 | [nex-trace](https://pypi.org/project/nex-trace/) | 0.1.0 | The Trinity <inquiries@houseo… | 26.7 kB | Polyglot AST Cartographer & Deep System Introspection Engine for Autonomous AI… |
+| 2026-11-29 08:54:46 | [qraft-cli](https://pypi.org/project/qraft-cli/) | 0.1.0 |  | 11.1 kB | A customizable QR code generator built with Python. |
+| 2026-11-29 08:55:27 | [lazyrate](https://pypi.org/project/lazyrate/) | 0.1.0 | Willi Richert | 9.2 MB | Terminal UI to rate thousands of images fast and keep only the best |
+| 2026-11-29 08:55:57 | [coolie](https://pypi.org/project/coolie/) | 0.0.1 |  | 1.6 kB | Reserved for Coolie |
+| 2026-11-29 08:55:59 | [darwin-symbols](https://pypi.org/project/darwin-symbols/) | 0.1.0 | darwinalpha | 31.8 kB | cache-backed symbol directory for CN, US and HK markets |
+| 2026-11-29 08:57:49 | [netinfra-phtayagame-docker-hu-rlr3k](https://pypi.org/project/netinfra-phtayagame-docker-hu-rlr3k/) | 1.0.0 | Autonomous Infrastructure Lab… | 50.7 kB | Technical network verification and high-availability endpoint registry for Phta… |
+| 2026-11-29 09:04:25 | [actions-cache-doctor](https://pypi.org/project/actions-cache-doctor/) | 0.1.0 | agniagnia | 35.2 kB | Analyze GitHub Actions cache configuration for correctness, efficiency, and sec… |
+| 2026-11-29 09:07:25 | [cfsolve-python](https://pypi.org/project/cfsolve-python/) | 0.1.0 |  | 34.6 MB | Python bindings for cfsolve-python, solving Cloudflare Turnstile and challenge… |
+| 2026-11-29 09:12:51 | [pytoexe-gui](https://pypi.org/project/pytoexe-gui/) | 1.1.0 | ETC <et2416444244@outlook.com> | 284.7 kB | 把 Python 脚本或项目压缩包打包成可执行程序的中文图形工具：全自动虚拟环境与依赖安装、依赖闸门、程序属性/版权/证书校验与签名、打包后分发，by ETC |
+| 2026-11-29 09:13:41 | [tskel](https://pypi.org/project/tskel/) | 0.90 |  | 520.9 kB | Generate source outlines and class diagrams with Tree-sitter. |
+| 2026-11-29 09:18:04 | [sct-python](https://pypi.org/project/sct-python/) | 0.1.0a2 | Bowen Man <owenman27@126.com> | 317.8 kB | SCTransform normalization for Python with optional GPU fitting |
+| 2026-11-29 09:18:28 | [gkgnet](https://pypi.org/project/gkgnet/) | 1.0 | Tímea Czvetkó, Attila Ficsor,… | 7.2 MB | Networks of news attention from the GDELT Global Knowledge Graph on Google BigQ… |
