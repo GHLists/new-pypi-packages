@@ -1,0 +1,32 @@
+created_at,package,version,author,license,size,summary
+2026-11-29T03:21:17Z,dex-connector-webflow,0.1.0,,MIT,86980,Webflow connector for Dex Flows
+2026-11-29T03:22:48Z,dex-connector-woocommerce,0.1.0,,MIT,87433,WooCommerce connector for Dex Flows
+2026-11-29T03:24:20Z,dex-connector-xero,0.2.1,,MIT,193479,Dex-native Xero Accounting connector
+2026-11-29T03:25:46Z,metaformat,0.1.0a1,Saya <saya@mindey.com>,Apache-2.0,21999,Experimental locus/relation engine for attributable semantic facts over heterogeneous records
+2026-11-29T03:25:55Z,nexhdl,0.1.1,Yassine <yassinz.you@gmail.com>,MIT,160494,A Python-based Hardware Description Language that compiles to SystemVerilog via CIRCT
+2026-11-29T03:29:22Z,armdoctor,0.1.0,Sam Ko,Apache-2.0,84837,"Fault detection for MuJoCo-modelled robot arms: a self-test trajectory, residuals against a nominal twin, a health report (evaluated in simulation only)"
+2026-11-29T03:31:08Z,uracle-oracle,0.1.2,,,446757,Research-only self-evolving Monte Carlo market oracle and historical backtester
+2026-11-29T03:32:36Z,coraltree,0.0.1,Coraltree,,2340,Python SDK for Coraltree: inference that learns from your traffic. Coming soon.
+2026-11-29T03:38:04Z,pyxis-harness-launcher,0.1.1.dev9,Onenightcarnival,MIT,43306,"PyxisHarness launcher: the pyh command, the profile's uv project and environments, the supervisor"
+2026-11-29T03:41:12Z,pyssh2age,1.0.0,Ivan Krasilnikov,MIT,46981,Convert SSH Ed25519 keys to age keys (pure-Python port of ssh-to-age)
+2026-11-29T03:42:21Z,perchance-chat-api,0.1.1,Enginestein,MIT,71346,Local REST API for Perchance-style character chat
+2026-11-29T03:44:59Z,fontpkg-biryani,1.4,,OFL-1.1,558078,"Biryani font family, packaged for Python by fontpkg"
+2026-11-29T03:45:01Z,fontpkg-pt-mono,1.1,,OFL-1.1,107867,"PT Mono font family, packaged for Python by fontpkg"
+2026-11-29T03:45:03Z,fontpkg-jura,5.106,,OFL-1.1,109225,"Jura font family, packaged for Python by fontpkg"
+2026-11-29T03:45:04Z,fontpkg-forum,1.0,,OFL-1.1,138747,"Forum font family, packaged for Python by fontpkg"
+2026-11-29T03:46:13Z,terminal-trip,0.2.2,vhoudoverdov,MIT,80938,"A retro 90s/2000s music visualizer that runs at 60 FPS right inside your terminal—inspired by Winamp's Geiss / MilkDrop, Windows Media Player's Bars and Waves, and classic demoscene visualizations"
+2026-11-29T03:49:31Z,euets-calculator,1.0.3,,MIT,67370,"EU ETS, FuelEU Maritime and CII compliance calculator for shipowners"
+2026-11-29T03:51:42Z,spmviz,1.0,László Bántay,MIT,557282,"Mining and visualization of frequent sequential patterns: network-based NBVFS maps, prefix trees, sunbursts, Sankey and transition diagrams, matrix views, lattices, sequence plots, MDL summaries and…"
+2026-11-29T03:54:20Z,rankbounds,0.3.0,,MIT,99659,Finite-universe binary retrieval metric compatibility intervals
+2026-11-29T03:54:22Z,resumecheck,0.2.1,Anish Pentyala,MIT,187571,Verify that checkpoint-and-resume training matches uninterrupted training
+2026-11-29T03:54:24Z,pooledbounds,0.2.0,,MIT,39486,"Bounds, not interpolated guesses, for pooled unequal-bin histograms"
+2026-11-29T03:54:53Z,batchscope,0.1.0,,MIT,48988,Inspect exact finite sample coverage under explicitly declared loading plans
+2026-11-29T03:57:44Z,pytest-business-days,0.1.0,Plainfold <plainfoldhq@proton.me>,MIT,25547,"pytest plugin: parametrize tests over holidays, the days around them, month ends and early closes (US federal, NYSE, Fed, 9 exchanges). Offline, MIT."
+2026-11-29T04:02:14Z,coreocr,4.3,,,86868828,CoreOCR native CPU inference SDK
+2026-11-29T04:02:20Z,stapel-posts,0.1.0,,MIT,121431,Short posts with optional status tracking for the Stapel framework
+2026-11-29T04:03:47Z,luci-mr,0.1.0,LUCI-MR Contributors,MIT,23445,"LD-unbiased conditional inference (LUCI), sex-stratified 2SMR, and multi-evidence drug target prioritization (MR-Tx, CHAIN_LD, MEET)"
+2026-11-29T04:03:48Z,pocketdex-mcp,0.2.3,Sujal Kumar,MIT,32448,"A tiny local code index served over MCP, built on SQLite FTS5"
+2026-11-29T04:04:24Z,spellbook-engine,0.1.0,,AGPL-3.0-only,320243,"The SpellBlock syntax engine, for Python."
+2026-11-29T04:13:32Z,fdmguard,0.1.0,Sam Ko,Apache-2.0,321943,"Function-first checks for 3D-printed parts: insertion-path sweep, thin necks, thin strips, hole fits, bed-contact stability, and an option trade-off table."
+2026-11-29T04:17:20Z,dupla-vla,0.1.0,DUPLA Contributors,Apache-2.0,190863,Local SDK for DUPLA demonstration data and benchmark assets
+2026-11-29T04:18:59Z,cyberclaw,0.1.1,"CyberClaw contributors, UncleC (original VulnClaw author)",MIT,3736727,AI-powered penetration testing CLI tool for cybersecurity professionals

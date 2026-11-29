@@ -8,39 +8,42 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 03:21 UTC
+## Latest list — 2026-11-29 04:20 UTC
 
-New packages created between 2026-11-29 02:19 UTC and 2026-11-29 03:21 UTC.
+New packages created between 2026-11-29 03:21 UTC and 2026-11-29 04:20 UTC.
 
-[Full CSV](data/new-packages-2026-11-29T03-21-03-941325Z.csv)
+[Full CSV](data/new-packages-2026-11-29T04-20-59-293348Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-11-29 02:24:51 | [webde-readonly-imap](https://pypi.org/project/webde-readonly-imap/) | 1.0.0 | WEB.DE read-only adapter cont… | 16.2 kB | Read-only WEB.DE IMAP CLI and MCP adapter |
-| 2026-11-29 02:25:28 | [biwsantang-skillkit](https://pypi.org/project/biwsantang-skillkit/) | 0.7.0b3 | biwsantang | 662.5 kB | Create, check, and evaluate agent skills and plugin marketplaces. |
-| 2026-11-29 02:27:23 | [listract](https://pypi.org/project/listract/) | 0.1.0 | isesword | 3.8 MB | Cross-language structural list extraction with a shared JSON model |
-| 2026-11-29 02:29:58 | [uniprotff](https://pypi.org/project/uniprotff/) | 0.3.0 |  | 9.9 MB | Structure-aware ORCA workflows for force-field development |
-| 2026-11-29 02:30:18 | [python-dbsync](https://pypi.org/project/python-dbsync/) | 0.3.1 | George Butiri <george@iseestu… | 116.9 kB | Selective Dropbox folder sync for Linux and Windows: the folders you choose, on… |
-| 2026-11-29 02:31:11 | [foml-toolkit](https://pypi.org/project/foml-toolkit/) | 0.2.0 | Your Name <you@example.com> | 61.0 kB | All FOML lab code (Labs 1-14) with run("pca") and help() code lookup, plus clus… |
-| 2026-11-29 02:31:39 | [data-finder-specs](https://pypi.org/project/data-finder-specs/) | 0.1.24 |  | 137.8 kB | Language neutral specs for data-finder: example models, mappings, data and find… |
-| 2026-11-29 02:36:22 | [p2pmesh](https://pypi.org/project/p2pmesh/) | 0.5.2 | wangzi5151 | 250.8 kB | 个人 AI 网格：把文件、能力、算力统一到一张网里，产物自动增量分发到各机器（零第三方依赖） |
-| 2026-11-29 02:38:33 | [kalanos-tracking](https://pypi.org/project/kalanos-tracking/) | 0.1.1 | KalanosAI | 43.2 kB | Attach Kalanos dataset assessments to existing experiment runs |
-| 2026-11-29 02:45:56 | [sandscale](https://pypi.org/project/sandscale/) | 1.0.0 | Neural Inverse | 228.8 kB | Sandscale Python SDK: sandboxes, workspaces and build hosts over the Sandscale… |
-| 2026-11-29 02:46:24 | [caerulea](https://pypi.org/project/caerulea/) | 0.1.0 | Kattni | 110.8 kB | An asyncio Bluetooth Low Energy central library with backends for every platfor… |
-| 2026-11-29 02:46:42 | [kailash-client](https://pypi.org/project/kailash-client/) | 0.9.3 | Yiting Qiang | 171.4 kB | Kailash test-resource service Python client (full codegen: apis+models+runtime,… |
-| 2026-11-29 02:52:26 | [iceframex](https://pypi.org/project/iceframex/) | 0.1.0 | iceframex maintainers <mainta… | 63.2 kB | Unified DataFrame-like API for Apache Iceberg, Delta Lake, and Apache Hemi with… |
-| 2026-11-29 02:52:39 | [aprslib-aprsd](https://pypi.org/project/aprslib-aprsd/) | 0.8.0 | Rossen Georgiev | 90.3 kB | Module for accessing APRS-IS and parsing APRS packets (aprsd fork) |
-| 2026-11-29 02:53:05 | [cerulea](https://pypi.org/project/cerulea/) | 1.0.0 | Kattni | 2.7 kB | Did you mean caerulea? This package installs caerulea. |
-| 2026-11-29 02:53:13 | [ghostai-acp](https://pypi.org/project/ghostai-acp/) | 0.0.1 | Dymium, Inc. | 3.0 kB | Name reservation for the GhostAI project by Dymium, Inc. |
-| 2026-11-29 02:59:56 | [pytest-api-framework-alpha](https://pypi.org/project/pytest-api-framework-alpha/) | 1.0.5 | alpha | 228.2 kB | 基于 pytest 的 API 自动化测试框架，YAML 驱动，集成 Allure 报告 |
-| 2026-11-29 03:01:45 | [ffwf-tau-acp](https://pypi.org/project/ffwf-tau-acp/) | 0.1.0 |  | 119.9 kB | Bridge between editors speaking the Agent Client Protocol and a τ session |
-| 2026-11-29 03:02:01 | [marina-calcul](https://pypi.org/project/marina-calcul/) | 1.0.1 | Marina | 3.1 kB | Module de calcul mathematique |
-| 2026-11-29 03:04:27 | [marina-maths](https://pypi.org/project/marina-maths/) | 1.0.0 | Marina | 5.2 kB | Package de calcul mathematique avec menu interactif |
-| 2026-11-29 03:04:33 | [calcul-djomou](https://pypi.org/project/calcul-djomou/) | 1.0 | DJOMOU VERA | 3.7 kB | Un package de calculs simples |
-| 2026-11-29 03:11:31 | [acps-essay-writing-coach](https://pypi.org/project/acps-essay-writing-coach/) | 1.0.0 | ACPs Essay Coach Engineering… | 91.1 kB | ACPs-orchestrated multi-agent writing studio for high-stakes English prose: an… |
-| 2026-11-29 03:12:04 | [yaml2qemu](https://pypi.org/project/yaml2qemu/) | 0.1.0 |  | 24.5 kB | Translate a YAML VM description into a QEMU command line. |
-| 2026-11-29 03:12:26 | [buildMyGPT](https://pypi.org/project/buildMyGPT/) | 1.20261129.1105647 | Yuan-Yi Chang | 270.6 kB | Build your own small GPT: swap in your data, pretrain, fine-tune it for a task… |
-| 2026-11-29 03:12:58 | [langchain-eigenscope](https://pypi.org/project/langchain-eigenscope/) | 0.2.19 | Aikhomu L F Okoedion | 37.0 kB | EigenScope Two-Axis RAG Gate Document Compressor and Contextual Retriever for L… |
-| 2026-11-29 03:12:59 | [llama-index-postprocessor-eigenscope](https://pypi.org/project/llama-index-postprocessor-eigenscope/) | 0.2.19 | Aikhomu L F Okoedion | 36.2 kB | EigenScope Two-Axis RAG Shield Node Postprocessor for LlamaIndex |
-| 2026-11-29 03:12:59 | [sauron-vault](https://pypi.org/project/sauron-vault/) | 0.2.1 | Yousif Nazhat | 86.6 kB | The tradecraft vault that compounds — and the discipline layer your agents are… |
-| 2026-11-29 03:13:00 | [eigenscope-haystack](https://pypi.org/project/eigenscope-haystack/) | 0.2.19 | Aikhomu L F Okoedion | 35.5 kB | EigenScope Two-Axis RAG Document Filter Component for Haystack 2.x |
+| 2026-11-29 03:21:17 | [dex-connector-webflow](https://pypi.org/project/dex-connector-webflow/) | 0.1.0 |  | 87.0 kB | Webflow connector for Dex Flows |
+| 2026-11-29 03:22:48 | [dex-connector-woocommerce](https://pypi.org/project/dex-connector-woocommerce/) | 0.1.0 |  | 87.4 kB | WooCommerce connector for Dex Flows |
+| 2026-11-29 03:24:20 | [dex-connector-xero](https://pypi.org/project/dex-connector-xero/) | 0.2.1 |  | 193.5 kB | Dex-native Xero Accounting connector |
+| 2026-11-29 03:25:46 | [metaformat](https://pypi.org/project/metaformat/) | 0.1.0a1 | Saya <saya@mindey.com> | 22.0 kB | Experimental locus/relation engine for attributable semantic facts over heterog… |
+| 2026-11-29 03:25:55 | [nexhdl](https://pypi.org/project/nexhdl/) | 0.1.1 | Yassine <yassinz.you@gmail.co… | 160.5 kB | A Python-based Hardware Description Language that compiles to SystemVerilog via… |
+| 2026-11-29 03:29:22 | [armdoctor](https://pypi.org/project/armdoctor/) | 0.1.0 | Sam Ko | 84.8 kB | Fault detection for MuJoCo-modelled robot arms: a self-test trajectory, residua… |
+| 2026-11-29 03:31:08 | [uracle-oracle](https://pypi.org/project/uracle-oracle/) | 0.1.2 |  | 446.8 kB | Research-only self-evolving Monte Carlo market oracle and historical backtester |
+| 2026-11-29 03:32:36 | [coraltree](https://pypi.org/project/coraltree/) | 0.0.1 | Coraltree | 2.3 kB | Python SDK for Coraltree: inference that learns from your traffic. Coming soon. |
+| 2026-11-29 03:38:04 | [pyxis-harness-launcher](https://pypi.org/project/pyxis-harness-launcher/) | 0.1.1.dev9 | Onenightcarnival | 43.3 kB | PyxisHarness launcher: the pyh command, the profile's uv project and environmen… |
+| 2026-11-29 03:41:12 | [pyssh2age](https://pypi.org/project/pyssh2age/) | 1.0.0 | Ivan Krasilnikov | 47.0 kB | Convert SSH Ed25519 keys to age keys (pure-Python port of ssh-to-age) |
+| 2026-11-29 03:42:21 | [perchance-chat-api](https://pypi.org/project/perchance-chat-api/) | 0.1.1 | Enginestein | 71.3 kB | Local REST API for Perchance-style character chat |
+| 2026-11-29 03:44:59 | [fontpkg-biryani](https://pypi.org/project/fontpkg-biryani/) | 1.4 |  | 558.1 kB | Biryani font family, packaged for Python by fontpkg |
+| 2026-11-29 03:45:01 | [fontpkg-pt-mono](https://pypi.org/project/fontpkg-pt-mono/) | 1.1 |  | 107.9 kB | PT Mono font family, packaged for Python by fontpkg |
+| 2026-11-29 03:45:03 | [fontpkg-jura](https://pypi.org/project/fontpkg-jura/) | 5.106 |  | 109.2 kB | Jura font family, packaged for Python by fontpkg |
+| 2026-11-29 03:45:04 | [fontpkg-forum](https://pypi.org/project/fontpkg-forum/) | 1.0 |  | 138.7 kB | Forum font family, packaged for Python by fontpkg |
+| 2026-11-29 03:46:13 | [terminal-trip](https://pypi.org/project/terminal-trip/) | 0.2.2 | vhoudoverdov | 80.9 kB | A retro 90s/2000s music visualizer that runs at 60 FPS right inside your termin… |
+| 2026-11-29 03:49:31 | [euets-calculator](https://pypi.org/project/euets-calculator/) | 1.0.3 |  | 67.4 kB | EU ETS, FuelEU Maritime and CII compliance calculator for shipowners |
+| 2026-11-29 03:51:42 | [spmviz](https://pypi.org/project/spmviz/) | 1.0 | László Bántay | 557.3 kB | Mining and visualization of frequent sequential patterns: network-based NBVFS m… |
+| 2026-11-29 03:54:20 | [rankbounds](https://pypi.org/project/rankbounds/) | 0.3.0 |  | 99.7 kB | Finite-universe binary retrieval metric compatibility intervals |
+| 2026-11-29 03:54:22 | [resumecheck](https://pypi.org/project/resumecheck/) | 0.2.1 | Anish Pentyala | 187.6 kB | Verify that checkpoint-and-resume training matches uninterrupted training |
+| 2026-11-29 03:54:24 | [pooledbounds](https://pypi.org/project/pooledbounds/) | 0.2.0 |  | 39.5 kB | Bounds, not interpolated guesses, for pooled unequal-bin histograms |
+| 2026-11-29 03:54:53 | [batchscope](https://pypi.org/project/batchscope/) | 0.1.0 |  | 49.0 kB | Inspect exact finite sample coverage under explicitly declared loading plans |
+| 2026-11-29 03:57:44 | [pytest-business-days](https://pypi.org/project/pytest-business-days/) | 0.1.0 | Plainfold <plainfoldhq@proton… | 25.5 kB | pytest plugin: parametrize tests over holidays, the days around them, month end… |
+| 2026-11-29 04:02:14 | [coreocr](https://pypi.org/project/coreocr/) | 4.3 |  | 86.9 MB | CoreOCR native CPU inference SDK |
+| 2026-11-29 04:02:20 | [stapel-posts](https://pypi.org/project/stapel-posts/) | 0.1.0 |  | 121.4 kB | Short posts with optional status tracking for the Stapel framework |
+| 2026-11-29 04:03:47 | [luci-mr](https://pypi.org/project/luci-mr/) | 0.1.0 | LUCI-MR Contributors | 23.4 kB | LD-unbiased conditional inference (LUCI), sex-stratified 2SMR, and multi-eviden… |
+| 2026-11-29 04:03:48 | [pocketdex-mcp](https://pypi.org/project/pocketdex-mcp/) | 0.2.3 | Sujal Kumar | 32.4 kB | A tiny local code index served over MCP, built on SQLite FTS5 |
+| 2026-11-29 04:04:24 | [spellbook-engine](https://pypi.org/project/spellbook-engine/) | 0.1.0 |  | 320.2 kB | The SpellBlock syntax engine, for Python. |
+| 2026-11-29 04:13:32 | [fdmguard](https://pypi.org/project/fdmguard/) | 0.1.0 | Sam Ko | 321.9 kB | Function-first checks for 3D-printed parts: insertion-path sweep, thin necks, t… |
+| 2026-11-29 04:17:20 | [dupla-vla](https://pypi.org/project/dupla-vla/) | 0.1.0 | DUPLA Contributors | 190.9 kB | Local SDK for DUPLA demonstration data and benchmark assets |
+| 2026-11-29 04:18:59 | [cyberclaw](https://pypi.org/project/cyberclaw/) | 0.1.1 | CyberClaw contributors, Uncle… | 3.7 MB | AI-powered penetration testing CLI tool for cybersecurity professionals |
