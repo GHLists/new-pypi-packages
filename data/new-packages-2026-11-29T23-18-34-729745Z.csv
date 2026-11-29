@@ -1,0 +1,24 @@
+created_at,package,version,author,license,size,summary
+2026-11-29T22:10:38Z,introspection-transform,0.2.0,,Apache-2.0,62798,"GenAI spans to a Harbor ATIF trajectory and to introspection.training/v1 examples, and an ATIF trajectory to the AG-UI messages that open a run"
+2026-11-29T22:19:27Z,notasbr,0.4.2,Leandro Prado,MIT,3655155,"Auditoria offline e motor de emissão de documentos fiscais brasileiros (NF-e, NFC-e, CT-e, NFS-e Nacional)"
+2026-11-29T22:24:44Z,decoyhouse,0.0.1,Taofeek,Apache-2.0,19612,"A decoy home that tests whether AI agents can be tricked, before attackers try."
+2026-11-29T22:25:24Z,divinatory,0.1.0,John M Reynolds <zandev@gmail.com>,MIT,246319,An MCP server providing AI agents with an entropy source modelled on traditional divination
+2026-11-29T22:27:36Z,bracelet.py,2.0.0,"""LeAndre C."" <leandre@lecanact.me>",MIT,6195,A Python Wrapper For The Bracelet API
+2026-11-29T22:28:02Z,caveat-lang,1.5.1,OumuamuaWalt,MIT,12778028,"CAVEAT Language for Python: a decision ledger for agents that keeps an AI's reasons in a record you can check. Values carry their evidence and caveats, decisions keep the grounds they were made on, a…"
+2026-11-29T22:30:57Z,memory-cli,0.1.0,Mili-ssm,MIT,1260682,The memory engine: the `mem` command and its background entries
+2026-11-29T22:32:05Z,hanafubuki-extension,0.4.16,,,31381,Python SDK for Hanafubuki extension backends
+2026-11-29T22:33:44Z,ClaudeMCPGuard,0.1.0,Nawfel,MIT,16398,Resilience middleware for FastMCP
+2026-11-29T22:34:19Z,roccoro,0.1.1,Sergey Plis,MIT,125833,Native ROCm/HIP Kokoro-82M TTS engine (~245x real-time on AMD Strix Halo / RDNA3+ with zero PyTorch or ONNX Runtime at inference).
+2026-11-29T22:35:18Z,mumblebee,0.1.0,Sergey Plis,MIT,138723,"Turn messy PDFs, EPUBs, and OCR'd books into clean, chaptered, cover-tagged local audiobooks using local LLMs and fast local TTS (roccoro HIP / ONNX)."
+2026-11-29T22:36:36Z,eletechsup-modbus-library,0.1.0,Sergey Astakhov,MIT,42415,"Async Modbus RTU library for Eletechsup relay, IO, PWM and measurement modules"
+2026-11-29T22:40:58Z,x402-payee-guard,0.1.2,Veriql,MIT,17545,"Screen the payee before your x402 agent pays: blocks sanctioned, drainer and stablecoin-frozen addresses with one line on x402Client."
+2026-11-29T22:42:00Z,fromscratch-pycpu,0.1.0,Rob Cox,MIT,774918,An educational computer simulated from NAND gates in Python
+2026-11-29T22:42:51Z,hydrogen-mcp-server,0.3.2,Randy Northrup,MIT,378935,"Local MCP server for the Hydrogen drum machine: live OSC control, song and drumkit editing, MIDI import and export, and audio rendering"
+2026-11-29T22:45:23Z,cypher2sql,0.1.0,Rémy Sanchez <remy.sanchez@hyperthese.net>,Apache-2.0,591797,Write Cypher graph patterns against your existing PostgreSQL schema; get back plain SQL that selects the matching primary keys.
+2026-11-29T22:46:33Z,crucible-verify,0.1.1,Sandeep Kumar,MIT,396150,Deterministic AI security verification MCP server with cryptographic evidence chains
+2026-11-29T22:52:21Z,capre,0.3.0,Andrew Wilson <wilson.stats@gmail.com>,MIT,86724,"CAPRE: Causal Price-Elastic Recourse via DAG gating, SuperLearner stacking, SCM propagation, and effort-warped surfaces"
+2026-11-29T22:55:02Z,doppelcode,0.7.0b5.post1,DoppelCode <doppelcode.license@gmail.com>,PolyForm-Noncommercial-1.0.0,339084,"A private twin of your code for AI agents: the AI works on the twin, its edits merge back into the original"
+2026-11-29T22:59:03Z,ungrave,0.1.0,Jérôme Hénin,GPL-3.0-or-later,170368,"Convert vector PDF scores to MusicXML by reading glyphs and paths (no OCR); Encore, MuseScore, Finale, Sibelius and Capella backends"
+2026-11-29T23:02:53Z,dz23arsenal,1.7.0,Leandro Prado <lmprado@users.noreply.github.com>,"MIT License Copyright (c) 2026 LMPrado-DZ23 Permission is hereby granted, free of charge, to any pe…",2146056,"DZ23 Arsenal — skills, MCP e verificadores para agentes de IA, com evidência e limites declarados."
+2026-11-29T23:07:21Z,pnps,0.2.0,Christian Brahms,GPL-3.0-or-later,1284031,Forward model of PNPS pulse-measurement traces in bulk media
+2026-11-29T23:11:59Z,sqlingpl,0.1.0,"Data Design Group, Inc.",MIT,2098614,"Run Oracle PL/SQL without Oracle: an interpreter over SQLite, DuckDB, Postgres and MariaDB"
