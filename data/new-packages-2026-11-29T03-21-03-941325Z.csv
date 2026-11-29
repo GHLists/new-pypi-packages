@@ -1,0 +1,29 @@
+created_at,package,version,author,license,size,summary
+2026-11-29T02:24:51Z,webde-readonly-imap,1.0.0,WEB.DE read-only adapter contributors,MIT,16224,Read-only WEB.DE IMAP CLI and MCP adapter
+2026-11-29T02:25:28Z,biwsantang-skillkit,0.7.0b3,biwsantang,Apache-2.0,662474,"Create, check, and evaluate agent skills and plugin marketplaces."
+2026-11-29T02:27:23Z,listract,0.1.0,isesword,MIT,3792466,Cross-language structural list extraction with a shared JSON model
+2026-11-29T02:29:58Z,uniprotff,0.3.0,,,9861298,Structure-aware ORCA workflows for force-field development
+2026-11-29T02:30:18Z,python-dbsync,0.3.1,George Butiri <george@iseestudios.com>,MIT,116933,"Selective Dropbox folder sync for Linux and Windows: the folders you choose, one per running copy, with git underneath, rev-checked uploads that never overwrite a newer file, kept conflicts, a mass-d…"
+2026-11-29T02:31:11Z,foml-toolkit,0.2.0,Your Name <you@example.com>,MIT,61035,"All FOML lab code (Labs 1-14) with run(""pca"") and help() code lookup, plus clustering and regression helpers."
+2026-11-29T02:31:39Z,data-finder-specs,0.1.24,,Apache-2.0,137754,"Language neutral specs for data-finder: example models, mappings, data and finder specs"
+2026-11-29T02:36:22Z,p2pmesh,0.5.2,wangzi5151,MIT,250802,个人 AI 网格：把文件、能力、算力统一到一张网里，产物自动增量分发到各机器（零第三方依赖）
+2026-11-29T02:38:33Z,kalanos-tracking,0.1.1,KalanosAI,Apache-2.0,43184,Attach Kalanos dataset assessments to existing experiment runs
+2026-11-29T02:45:56Z,sandscale,1.0.0,Neural Inverse,Apache-2.0,228754,"Sandscale Python SDK: sandboxes, workspaces and build hosts over the Sandscale API"
+2026-11-29T02:46:24Z,caerulea,0.1.0,Kattni,BSD-3-Clause,110759,"An asyncio Bluetooth Low Energy central library with backends for every platform, Android included."
+2026-11-29T02:46:42Z,kailash-client,0.9.3,Yiting Qiang,MIT,171448,"Kailash test-resource service Python client (full codegen: apis+models+runtime, plus wrapper facade)"
+2026-11-29T02:52:26Z,iceframex,0.1.0,iceframex maintainers <maintainers@iceframex.dev>,Apache-2.0,63217,"Unified DataFrame-like API for Apache Iceberg, Delta Lake, and Apache Hemi with distributed execution and a read-write MCP server"
+2026-11-29T02:52:39Z,aprslib-aprsd,0.8.0,Rossen Georgiev,GPLv2,90265,Module for accessing APRS-IS and parsing APRS packets (aprsd fork)
+2026-11-29T02:53:05Z,cerulea,1.0.0,Kattni,BSD-3-Clause,2671,Did you mean caerulea? This package installs caerulea.
+2026-11-29T02:53:13Z,ghostai-acp,0.0.1,"Dymium, Inc.",,2954,"Name reservation for the GhostAI project by Dymium, Inc."
+2026-11-29T02:59:56Z,pytest-api-framework-alpha,1.0.5,alpha,MIT,228183,基于 pytest 的 API 自动化测试框架，YAML 驱动，集成 Allure 报告
+2026-11-29T03:01:45Z,ffwf-tau-acp,0.1.0,,MIT,119934,Bridge between editors speaking the Agent Client Protocol and a τ session
+2026-11-29T03:02:01Z,marina-calcul,1.0.1,Marina,,3124,Module de calcul mathematique
+2026-11-29T03:04:27Z,marina-maths,1.0.0,Marina,,5196,Package de calcul mathematique avec menu interactif
+2026-11-29T03:04:33Z,calcul-djomou,1.0,DJOMOU VERA,,3690,Un package de calculs simples
+2026-11-29T03:11:31Z,acps-essay-writing-coach,1.0.0,ACPs Essay Coach Engineering <team@acps-essay-coach.dev>,MIT,91080,"ACPs-orchestrated multi-agent writing studio for high-stakes English prose: an eagle-eyed Critic, a lexical Style editor and a discourse-level Structure architect review IELTS/TOEFL essays, study-abr…"
+2026-11-29T03:12:04Z,yaml2qemu,0.1.0,,MIT,24462,Translate a YAML VM description into a QEMU command line.
+2026-11-29T03:12:26Z,buildMyGPT,1.20261129.1105647,Yuan-Yi Chang,MIT,270636,"Build your own small GPT: swap in your data, pretrain, fine-tune it for a task (e.g. article → title), evaluate against classic baselines — on a Mac or a Colab A100, with a bundled Claude Code skill."
+2026-11-29T03:12:58Z,langchain-eigenscope,0.2.19,Aikhomu L F Okoedion,Apache-2.0,37020,EigenScope Two-Axis RAG Gate Document Compressor and Contextual Retriever for LangChain
+2026-11-29T03:12:59Z,llama-index-postprocessor-eigenscope,0.2.19,Aikhomu L F Okoedion,Apache-2.0,36211,EigenScope Two-Axis RAG Shield Node Postprocessor for LlamaIndex
+2026-11-29T03:12:59Z,sauron-vault,0.2.1,Yousif Nazhat,Apache-2.0,86599,The tradecraft vault that compounds — and the discipline layer your agents are missing. Executor-agnostic knowledge + authorization-gate tooling for security researchers.
+2026-11-29T03:13:00Z,eigenscope-haystack,0.2.19,Aikhomu L F Okoedion,Apache-2.0,35542,EigenScope Two-Axis RAG Document Filter Component for Haystack 2.x
