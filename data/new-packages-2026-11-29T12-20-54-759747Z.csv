@@ -1,0 +1,35 @@
+created_at,package,version,author,license,size,summary
+2026-11-29T11:21:16Z,sesscred,0.1.1,Juan D. Martin,GPL-3.0-or-later,238883,Session-scoped credential store for Linux: credentials on demand for any program
+2026-11-29T11:21:50Z,konomanoasa-tree-sitter-css,0.2.0,,MIT,550600,Tree-sitter grammar for CSS.
+2026-11-29T11:23:21Z,fuzzymemo,0.4.1,Ashutosh,MIT,113621,"Adaptive 4-layer numeric accelerator with Live Drift Auditing, Async Singleflight, Background CPU/RAM Governor, and Prometheus observability."
+2026-11-29T11:25:47Z,milvus-lite-rust,0.9.0rc2,,Apache-2.0,39971044,Unofficial Rust implementation of milvus-lite; not affiliated with Milvus or Zilliz.
+2026-11-29T11:37:21Z,hypercolumn,0.0.1.dev0,Johannes Theodoridis <Jo.Theodoridis@googlemail.com>,Apache-2.0,3984,Hypercolumn: Pure-PyTorch Dense Localization & Backbone Probing Sandbox
+2026-11-29T11:37:29Z,omp-memory,0.2.1,alfar1zi <f.alfarizii10@gmail.com>,MIT,775847,"Local-first SQLite memory for coding agents: capture, search, reinforce, recap."
+2026-11-29T11:38:18Z,pysteps-nwp-importers,1.1.1,pySTEPS developers,BSD-3-Clause,40090,Pysteps plugin to import a variety of NWP rainfall forecasts
+2026-11-29T11:41:25Z,tcal-tui,0.1.0,Georg Slamanig,MIT,267656,"A minimal, keyboard-based TUI calendar that syncs with iCloud."
+2026-11-29T11:44:39Z,igaming-market-sdk,1.0.0,2WinPower Engineering Team <info@2wpower.com>,"MIT License Copyright (c) 2026 2WinPower Permission is hereby granted, free of charge, to any perso…",17408,"Python SDK and CLI for the 2WinPower iGaming Market Compliance, Payment Rails, Slot Metadata & Wagering API."
+2026-11-29T11:46:21Z,pumpfun-toolkit,0.1.1,abidihassanreza12-svg,MIT,82366,"Read-only Python tools for the Pump.fun program on Solana: event decoding, bonding curve math, mint inspection and heuristic risk checks."
+2026-11-29T11:48:15Z,aiogram-screens,0.1.0,DmitryDavis,MIT,37619,"Declarative, frozen message screens for aiogram 3 bots"
+2026-11-29T11:49:43Z,pyrehearse,2.3.0,Shreyas Mene <shreyasmene06@gmail.com>,MIT,145093,Rehearse Python upgrades and manage Python versions
+2026-11-29T11:50:25Z,pymolsym,1.0,Ole Hüter,MIT,155241,Analytic point group algebra for molecular symmetry operations.
+2026-11-29T11:53:11Z,tradingplan-cli,0.1.0,,,21104,"Read-only trading journal CLI for agents. Query Trading Plan pre-market plans, node analysis, daily reviews, trades, and discipline records."
+2026-11-29T11:55:17Z,socketrade,0.1.0,Socketrade <support@socketrade.com>,"MIT License Copyright (c) 2026 Socketrade Permission is hereby granted, free of charge, to any pers…",8944,Minimal Python client for the Socketrade MT5 API
+2026-11-29T11:55:21Z,skt-axiom,0.0.0,SKT AXIOM,Proprietary,3394,SKT AXIOM SDK — placeholder. Install the SDK from your AXIOM Cloud Console package index.
+2026-11-29T11:56:47Z,auto-mas-running-overview,0.1.0,,AGPL-3.0-or-later,295291,Preview running emulators and the connected desktop session in AUTO-MAS Tools
+2026-11-29T11:59:15Z,hisn-waf,1.0.0,Ahmed Abuelmagd,MIT,65718,"Lightweight regex-based WAF for Python: WSGI middleware and standalone reverse proxy with decoding of URL/Base64/hex/entity evasions, SQLite logging and a built-in benchmark."
+2026-11-29T11:59:20Z,soundsynth,1.6.0,blal1,,10752385,"Procedural and physically informed sound synthesis: DSP, modal bodies, waveguides, particles, fluids, voices, environments and acoustics."
+2026-11-29T11:59:40Z,nfiforge,1.1.11,,MIT,1298907,"Real-time dashboard for freqtrade bots, with NostalgiaForInfinity extras"
+2026-11-29T11:59:49Z,fastgpt-sdk,0.0.1,FastGPT <C121914YJL@gmail.com>,Apache-2.0,2304,Official Python SDK for FastGPT OpenAPI
+2026-11-29T11:59:59Z,fastgpt-client,0.0.1,FastGPT <C121914YJL@gmail.com>,Apache-2.0,2342,Official Python client for FastGPT OpenAPI
+2026-11-29T12:02:20Z,allium-sandbox,0.1.0,Danar Prakosa,Apache-2.0,187906,A sandbox for autonomous coding agents
+2026-11-29T12:03:30Z,evoduce,0.1.0,,MIT,22782,"Python client for the Evoduce API: decisions answered by your rules first and a model when needed, and proof-checked changes to your vocabulary"
+2026-11-29T12:07:14Z,b11313051,0.1.0,b11313051,MIT,5074,A simple fuel cost calculator
+2026-11-29T12:07:53Z,video-scribe,0.2.0,Aaron,Apache-2.0,6024859,High-fidelity structured document extraction from arbitrary-duration screen-recording videos
+2026-11-29T12:09:16Z,yolf,1.0.0,Priyangshu Mukherjee <priyangshumukherjee07@gmail.com>,PolyForm-Noncommercial-1.0.0,6253791,Training-free adaptive small-object detection for high-resolution imagery
+2026-11-29T12:09:28Z,pe-doctor,1.0.4,gem3match-dev,MIT,39468,"Diagnose and restore broken PE/DLL files: XOR encryption, wiped export tables, bad entry points, truncated sections."
+2026-11-29T12:09:57Z,rankmodels,0.0.1,RektPunk <rektpunk@gmail.com>,,1395906,Probabilistic ranking models and statistical methods.
+2026-11-29T12:09:59Z,tracereceipt,0.3.0,TraceReceipt <sales@tracereceipt.com>,Apache-2.0,20462,TraceReceipt client: issue every recipient a uniquely marked copy of a file and trace a leaked copy back. Standard library only.
+2026-11-29T12:10:34Z,matchboxrss,0.1.0,Michał Rydz <kontakt@mrydz.eu>,GPL-3.0-or-later,43379,TUI RSS reader for podcasts
+2026-11-29T12:12:59Z,livekit-plugins-sophon,0.1.0,Adventists AI,Apache-2.0,8933,"Agent Framework plugin for Sophon-Realtime, a self-hosted full-duplex speech-to-speech model"
+2026-11-29T12:14:07Z,synauta,0.1.0a1,Synauta contributors,Apache-2.0,19928,Initialize and validate shared project configurations for AI agent collaboration.
+2026-11-29T12:14:18Z,calmido,0.1.0,,MIT,21536,"Client for the Calmido phone number lookup API: who is calling from a Dutch, Belgian or Luxembourgish number, and is it reported as spam."

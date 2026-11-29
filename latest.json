@@ -1,20 +1,20 @@
 {
   "list": {
-    "count": 40,
-    "from": "2026-11-29T10:20:39.738675Z",
-    "path": "data/new-packages-2026-11-29T11-20-48-227492Z.csv",
-    "to": "2026-11-29T11:20:48.227492Z"
+    "count": 34,
+    "from": "2026-11-29T11:20:48.227492Z",
+    "path": "data/new-packages-2026-11-29T12-20-54-759747Z.csv",
+    "to": "2026-11-29T12:20:54.759747Z"
   },
   "pending": [
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-11-29T09:36:58Z",
       "package": "kiru-op",
       "since": "2026-11-29T09:18:34.905292Z",
       "version": null
     }
   ],
-  "serial": 44327253,
+  "serial": 44328686,
   "source_truncated": false,
-  "window": "2026-11-29T11:20:48.227492Z"
+  "window": "2026-11-29T12:20:54.759747Z"
 }
