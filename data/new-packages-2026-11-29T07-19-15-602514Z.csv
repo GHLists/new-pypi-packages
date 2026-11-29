@@ -1,0 +1,39 @@
+created_at,package,version,author,license,size,summary
+2026-11-29T06:22:05Z,meridianos,0.2.1,kapish505,MIT,280164,"Git for AI memory: persistent, signed, replayable memory for AI agents."
+2026-11-29T06:23:45Z,guidal-cli,0.0.0,,,1206,Reserved for Guidal AI. Not a release.
+2026-11-29T06:23:47Z,guidal-cloud,0.0.0,,,1223,Reserved for Guidal AI. Not a release.
+2026-11-29T06:23:48Z,guidal-mcp,0.0.0,,,1205,Reserved for Guidal AI. Not a release.
+2026-11-29T06:25:36Z,personalized-song-gift,0.1.0,Personalized Song Gift <support@personalized-song-gift.com>,MIT,11246,"A personalized song gift with their name in the chorus, written from your story. Python brief validator, deep-link builder, and live free-preview quota client."
+2026-11-29T06:26:11Z,sus-mathtools,0.1.0,Gaire Sushil <sushilgaire401@gmail.com>,,3139,A tiny Python library with handy math helpers
+2026-11-29T06:26:34Z,alcyone-fig-qa,0.1.0,Alcyone <alcyonecraft@users.noreply.github.com>,MIT,11752,"Zero-dependency CLI to calibrate journal print font sizes (>=7 pt), check PNG effective DPI (>=300), and catch Type 3 bitmap fonts in PDF figures."
+2026-11-29T06:26:37Z,alcyone-cite-audit,0.1.0,Alcyone <alcyonecraft@users.noreply.github.com>,MIT,12335,Zero-dependency CLI for 5-state academic DOI & BibTeX verification against Crossref to catch AI citation hallucinations and retractions.
+2026-11-29T06:27:33Z,agentic-rag-mcp,0.1.0,Muhammad Farooqi,"MIT License Copyright (c) 2026 Muhammad Farooqi Permission is hereby granted, free of charge, to an…",159127,"Agentic RAG over your own documents, served as an MCP server, with a measured comparison against single-shot retrieval"
+2026-11-29T06:33:35Z,semantic-kinematics,0.1.0,Tanner Harms,MIT,209359,"Video to flow physics: object detection, tracking, and Lagrangian gradient regression for measuring dynamic flow features in groups of tracked objects."
+2026-11-29T06:34:24Z,saleslumen,0.1.1,,,475193,Python-first voice flow SDK for Saleslumen workflows on Pipecat.
+2026-11-29T06:36:24Z,entelia-coding,0.0.0,,,1235,"Name reserved for entelia; development releases are on GitHub, PyPI releases start at 0.1.0"
+2026-11-29T06:36:25Z,entelia,0.0.0,,,1211,"Name reserved for entelia; development releases are on GitHub, PyPI releases start at 0.1.0"
+2026-11-29T06:36:26Z,entelia-mcp,0.0.0,,,2511,"Name reserved for entelia; development releases are on GitHub, PyPI releases start at 0.1.0"
+2026-11-29T06:36:27Z,entelia-agentic,0.0.0,,,1328,"Name reserved for entelia; development releases are on GitHub, PyPI releases start at 0.1.0"
+2026-11-29T06:37:32Z,pilotrag,0.1.0,Praveenkumar B,MIT,277239,"Markdown-first, local-first Retrieval-Augmented Generation for Python developers."
+2026-11-29T06:43:07Z,depinfeed-mcp,0.1.0,,,3042,MCP server for DePINFeed x402 multi-chain telemetry and gas routing paid in USDC on Base
+2026-11-29T06:46:22Z,code-mode-for-zotero,0.1.0,"Loïc Talignani, Thierry Valéro",MIT,316862,"A local MCP server that lets an AI assistant read your Zotero library by writing short Python scripts, run in a sandbox, with page-level passage search."
+2026-11-29T06:48:11Z,naginoki-core,0.0.0,Naginoki LLC,Proprietary,1853,Name reservation only. Not the real package.
+2026-11-29T06:50:01Z,armdoc,0.6.1,darshmenon,Apache-2.0,75853,Attach to a running ros2_control / MoveIt 2 arm and say why it is not moving.
+2026-11-29T06:50:10Z,armchaos,0.3.1,darshmenon,Apache-2.0,44400,"Break a ros2_control arm on purpose (frozen, late, noisy, NaN or spoofed joint states, a deactivated controller) and restore it."
+2026-11-29T06:50:20Z,slam-doctor,0.2.1,darshmenon,Apache-2.0,40242,Runtime health monitor for any ROS 2 SLAM.
+2026-11-29T06:50:31Z,mpesa-daraja-core,0.9.0,mpesa-sdk maintainers,MIT,177981,M-Pesa Daraja SDK for Python — one hardened core shared with Go and TypeScript under a single executable wire contract.
+2026-11-29T06:53:29Z,fxcue,0.1.0,Anal Kanti Roy,MIT,37553,"Turn a video into a timestamped, explained effects plan (zooms, transitions, shakes, whooshes) for beginner-friendly editing apps."
+2026-11-29T06:55:52Z,elicitor,0.1.0,,MIT,257041,An LLM agent that chooses clarifying questions by expected information gain.
+2026-11-29T06:56:42Z,zifu-memory,0.1.0,,Apache-2.0,45241,"Zifu Memory: verifiable, replayable, scope-aware memory service for AI agents (MCP)"
+2026-11-29T07:00:56Z,vos-mcp,1.1.1,,MIT,4793,VOS3000 语音外呼平台自动化 MCP 服务器 · 官方安装启动器（首次运行自动下载闭源引擎核心）
+2026-11-29T07:01:34Z,spythons,0.1.0,,,157415,"Selenium (Software Testing) practical slips: slip-wise code, guides and solved Maven projects"
+2026-11-29T07:02:44Z,solix,1.0.0,Assem Kadirova,GPL-3.0-or-later,3898869,A Python library for solar observation labeling and indexing
+2026-11-29T07:04:10Z,sqlit-provider-redis,0.1.0,,MIT,25207,Redis and Valkey command console provider for sqlit
+2026-11-29T07:04:13Z,sqlit-provider-querypie,0.1.0,,MIT,71552,QueryPie provider for sqlit with automatic WebView authentication
+2026-11-29T07:10:24Z,ros2-snapshot,0.1.0,fitzyracing1,MIT,48862,"Save a live ROS 2 system (nodes, topics, QoS, parameters) to one YAML file and diff two snapshots."
+2026-11-29T07:11:32Z,alogrithms,1.0.0,Kirik,MIT,29847,A simple Python library
+2026-11-29T07:17:12Z,chaincompiler-market,0.4.0,,MIT,31670,"ChainCompiler's marketplace: the exchange (several skill trees under one master), the reports queue, and the registry with its trust levels, contribution gate and federation walk"
+2026-11-29T07:17:19Z,veridical,0.0.1,,,2707,Placeholder for a research software package in preparation.
+2026-11-29T07:17:57Z,patrakit,0.1.0,patrakit contributors,Apache-2.0,90962,"Describe a report once in Python or JSON. Save it as Word, PDF, PowerPoint or Excel."
+2026-11-29T07:18:29Z,recallic-adk,0.2.0,,Apache-2.0,10897,"Recallic as the memory service of Google ADK agents: self-hosted, no LLM calls for memory, says when it has no record."
+2026-11-29T07:18:31Z,scqcsets,0.0.1,Yishen Miao,GPL-3.0-or-later,28845,Single-cell quality-control gene lists for each reference genome.
