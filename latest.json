@@ -1,41 +1,48 @@
 {
   "list": {
-    "count": 35,
-    "from": "2026-11-28T22:21:14.599105Z",
-    "path": "data/new-packages-2026-11-28T23-20-08-280912Z.csv",
-    "to": "2026-11-28T23:20:08.280912Z"
+    "count": 27,
+    "from": "2026-11-28T23:20:08.280912Z",
+    "path": "data/new-packages-2026-11-29T00-21-03-611594Z.csv",
+    "to": "2026-11-29T00:21:03.611594Z"
   },
   "pending": [
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-11-28T22:26:52Z",
       "package": "asset-bundle",
       "since": "2026-11-28T22:21:14.599105Z",
       "version": "0.1.0"
     },
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-11-28T20:31:58Z",
       "package": "epft",
       "since": "2026-11-28T20:18:58.154198Z",
       "version": "0.0.1"
     },
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-11-28T20:26:29Z",
       "package": "fin-wiki",
       "since": "2026-11-28T20:18:58.154198Z",
       "version": "0.3.0"
     },
     {
-      "attempts": 2,
+      "attempts": 1,
+      "created_at": "2026-11-29T00:05:56Z",
+      "package": "n3-marker-ea3b1c",
+      "since": "2026-11-28T23:20:08.280912Z",
+      "version": "0.0.1"
+    },
+    {
+      "attempts": 3,
       "created_at": "2026-11-28T21:25:16Z",
       "package": "ordo-tasks",
       "since": "2026-11-28T21:19:47.708958Z",
       "version": "0.1.0"
     }
   ],
-  "serial": 44311523,
+  "serial": 44313002,
   "source_truncated": false,
-  "window": "2026-11-28T23:20:08.280912Z"
+  "window": "2026-11-29T00:21:03.611594Z"
 }
