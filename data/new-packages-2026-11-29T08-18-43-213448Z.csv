@@ -1,0 +1,38 @@
+created_at,package,version,author,license,size,summary
+2026-11-29T07:19:41Z,visibgraph,1.0,"Martin Ferenczi, Alex Kummer",MIT,1641300,"Visibility graphs of time series: construction of the whole visibility graph family, exact reference results, measures, SPC-labelled graphs (Western Electric and Nelson rules), segmentation (includin…"
+2026-11-29T07:19:48Z,torwire,0.1.2,torwire contributors,MIT,88375,"Route your Python app's traffic through Tor. No proxychains, no Privoxy, no manual setup."
+2026-11-29T07:20:11Z,ros2-doctor-mcp,0.1.1,,Apache-2.0,51740,MCP server that diagnoses why a ROS 2 robot is not moving (Nav2 and ros2_control arms). Read-only.
+2026-11-29T07:20:19Z,nav2-fault-inject,0.3.0,darshmenon,Apache-2.0,38331,Pause nodes of a running ROS 2 stack to test that it notices and recovers.
+2026-11-29T07:20:22Z,nav-explore-eval,0.3.3,darshmenon,Apache-2.0,67775,"Score any ROS 2 exploration run on coverage, map accuracy and time-to-percent."
+2026-11-29T07:20:34Z,changemap,1.0.1,ankitkpandey1,Apache-2.0,1719423,"A clickable map of what a pull request changed: one offline HTML page, made by a script, no model."
+2026-11-29T07:21:48Z,recallic-haystack,0.2.0,,Apache-2.0,12649,"Recallic as the memory store of Haystack agents: self-hosted, no LLM calls for memory, says when it has no record."
+2026-11-29T07:22:48Z,llama-index-memory-recallic,0.2.0,,Apache-2.0,11468,"Recallic as long-term memory of LlamaIndex agents: self-hosted, no LLM calls for memory, says when it has no record."
+2026-11-29T07:23:46Z,monika-greeting,0.1.0,Lamichhane Manika <monikasq12@gmail.com>,,3289,A tiny Python library with handy greeting helpers.
+2026-11-29T07:30:29Z,algovoi-doc-archive-azure-kv,0.1.0,,Apache-2.0,10076,"Azure Key Vault and Managed HSM key custody for the AlgoVoi Verifiable Archive, using an envelope-wrapped Falcon-1024 signing key"
+2026-11-29T07:30:45Z,algovoi-vcs-conformance,0.1.0,,Apache-2.0,1231,Conformance test suite for AlgoVoi VCS addons
+2026-11-29T07:31:33Z,agent-crashtest,0.4.1,Munendra,MIT,301870,"Crash-test your AI agent's MCP tool calls: after a lost response, did the refund happen once, twice, or not at all?"
+2026-11-29T07:35:34Z,django-validation-lifecycle,0.1.0,Mohamed Nesredin <mohamednesredin19@hotmail.com>,MIT,250448,Declarative validation rules for Django models.
+2026-11-29T07:38:18Z,cvprism,1.5.0,cvprism contributors,Apache-2.0,309694,"Turn everyday work across many computers into evidence-backed, role-specific CVs."
+2026-11-29T07:38:53Z,heystella,0.1.0,Michael Borck,MIT,38583,Voice control for the Atari 2600. Say a word and the console sees a joystick move.
+2026-11-29T07:40:43Z,findbrokenlinks,1.0.0,findbrokenlinks contributors,MIT,183487,Async broken-link crawler with pluggable checks and reporters
+2026-11-29T07:43:38Z,repoflow-mcp,0.2.0,,MIT,353703,"MCP server that helps you learn an open-source Python repo before you contribute: understand the code, follow its rules, run its tests safely, and learn from real bugs."
+2026-11-29T07:45:18Z,finance-ai-quality-benchmark,0.1.0,pars1905,MIT,34294,Reproducible benchmark for evaluating AI answers to financial-statement questions: numeric accuracy and exact source traceability.
+2026-11-29T07:50:55Z,drumsd,0.0.1,,Apache-2.0,2968,Holds the drumsd name on PyPI. drumsd itself is a Linux daemon installed from a signed release; the Python SDK is drums-sdk.
+2026-11-29T07:51:14Z,xeditor,0.1.42,kunwen01,MIT,1890177,"A local Markdown, code, and document editor"
+2026-11-29T07:52:56Z,ibkr-flex-accounting,0.1.0,benjamin-di,MIT,99968,"Strict, resumable Interactive Brokers Flex Web Service v3 accounting, reconciliation, and market-projection engine"
+2026-11-29T07:52:57Z,student-manager-domo,0.1.0,,MIT,6145,一个用于学生成绩管理的小软件
+2026-11-29T07:53:38Z,eod-market-data,0.1.0,benjamin-di,MIT,150087,"Canonical EOD market-data CSV time-series store, exchange-calendar awareness, split-boundary guards, and pluggable multi-source price/FX/rate feeds"
+2026-11-29T08:01:36Z,VEX-STT,0.2,Majesty1,,3454,text-to-speech package. the 0.1 version isn`t working
+2026-11-29T08:01:42Z,vfife,1.23.4,,MIT,3095453,"Explicit structural solver (VFIFE) for bridges, from construction stages to earthquake and collapse"
+2026-11-29T08:01:56Z,speech-bubble-mcp,0.2.0,Tobias Fong,MIT,89954,"Lettering for comics and manga videos: speech bubbles, thought balloons and captions on stills or video, as an MCP server."
+2026-11-29T08:02:43Z,factql,0.1.0,FactQL <ask@factql.ai>,MIT,38074,"Python client for the FactQL API: answers from your data, with the query that ran, the rows and the lineage, or a decline with a reason."
+2026-11-29T08:04:20Z,mcpdoctor-py,0.1.1,Kamal Mosadegh,MIT,57376,"Diagnose why an MCP server won't connect: audit your client configs, resolve commands the way GUI apps see them, run the real handshake, and get the exact cause and fix."
+2026-11-29T08:05:19Z,eqdisco,1.0,János Abonyi <janos@abonyilab.com>,MIT,341729,"Equation discovery in Python: genetic programming, GP-OLS, symbolic regression, sparse and Bayesian structure identification, SINDy and NARX models, physical units and shape constraints, simplificati…"
+2026-11-29T08:08:21Z,nwnet,0.1.0,Yi-Fei Lu,GPL-3.0-or-later,334116,Small-world network based protein orthogroup inference pipeline.
+2026-11-29T08:08:56Z,botvow,0.1.0,BotVow contributors,MIT,45103,Create and verify co-signed BotVow receipts for agent-to-agent deliveries.
+2026-11-29T08:12:17Z,moxi-statusline,0.0.0,,MIT,3111,"Placeholder for moxi-statusline, part of Moxi. Not released yet: install a later version."
+2026-11-29T08:12:19Z,moxi-tunnel,0.0.0,,MIT,3071,"Placeholder for moxi-tunnel, part of Moxi. Not released yet: install a later version."
+2026-11-29T08:12:20Z,moxi-ui,0.0.0,,MIT,3024,"Placeholder for moxi-ui, part of Moxi. Not released yet: install a later version."
+2026-11-29T08:12:22Z,moxi-usage,0.0.0,,MIT,3060,"Placeholder for moxi-usage, part of Moxi. Not released yet: install a later version."
+2026-11-29T08:13:47Z,pydantic-ai-kosa8,0.1.0,kosa8,MIT,67466,kosa8 Cloud microVM sandboxes as Pydantic AI workspaces
+2026-11-29T08:15:05Z,traceharbor,0.3.0,TraceHarbor contributors,MIT,2114640,"Local-first observability, debugging and replay workbench for AI agents."

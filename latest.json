@@ -1,27 +1,27 @@
 {
   "list": {
-    "count": 38,
-    "from": "2026-11-29T06:21:01.490395Z",
-    "path": "data/new-packages-2026-11-29T07-19-15-602514Z.csv",
-    "to": "2026-11-29T07:19:15.602514Z"
+    "count": 37,
+    "from": "2026-11-29T07:19:15.602514Z",
+    "path": "data/new-packages-2026-11-29T08-18-43-213448Z.csv",
+    "to": "2026-11-29T08:18:43.213448Z"
   },
   "pending": [
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-11-29T07:08:31Z",
       "package": "DeepSeek-AgentDesk",
       "since": "2026-11-29T06:21:01.490395Z",
       "version": null
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-11-29T06:33:21Z",
       "package": "max-contrib",
       "since": "2026-11-29T06:21:01.490395Z",
       "version": null
     }
   ],
-  "serial": 44321657,
+  "serial": 44322823,
   "source_truncated": false,
-  "window": "2026-11-29T07:19:15.602514Z"
+  "window": "2026-11-29T08:18:43.213448Z"
 }
