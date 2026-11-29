@@ -1,0 +1,48 @@
+created_at,package,version,author,license,size,summary
+2026-11-29T17:19:54Z,reviewloop-ai,0.1.0,tpham1467,AGPL-3.0-only,4144500,"AI code review in your own CI with your own agent CLI (Claude Code, Codex or Cursor) for GitHub, GitLab and Bitbucket."
+2026-11-29T17:19:57Z,eznfs,1.0.0,markmental <marky611@gmail.com>,MIT,132091,Safely manage Linux NFS entries in /etc/fstab
+2026-11-29T17:22:17Z,promptledger-openai-compatible,0.1.0,PromptLedger Contributors,MIT,17152,Optional OpenAI-compatible text evaluation provider for PromptLedger
+2026-11-29T17:23:21Z,pyxil-framework,0.1.3,1x1 Studio,MIT,5892783,A Python framework for game development
+2026-11-29T17:23:32Z,alibabacloud-qwenb2bchat20261127,1.0.0,Alibaba Cloud SDK,Apache License 2.0,62885,Alibaba Cloud QwenB2BChat (20261127) SDK Library for Python
+2026-11-29T17:23:44Z,sidelatch,0.1.0,,MIT,9805,Sidelatch API client: an API for portals that never had one.
+2026-11-29T17:23:52Z,caldav-event-writer,0.1.0,,,9010,
+2026-11-29T17:24:07Z,n1scan,0.1.0,,MIT,7534,Find N+1 queries by watching your app's PostgreSQL traffic. Launcher for the official n1scan binary.
+2026-11-29T17:24:08Z,apx-aws-amplify,1.0.0,Action Platform <cloud@actionplatform.io>,Apache-2.0,45565,"AWS Amplify Hosting for Action Platform: the aws/amplify deploy target, built on the platform and published as a manual deployment per scope."
+2026-11-29T17:25:28Z,pisak2,2.0.0,BrainTech <pisak@braintech.pl>,GPL-3.0-or-later,36273916,Polish Integrative System of Alternative Communication
+2026-11-29T17:25:44Z,dowr,0.0.1,Dowr <contact@dowr.dev>,MIT,6461,"Command-line tool for Dowr, the end-to-end AI documentation service. Early development release."
+2026-11-29T17:30:57Z,entirius-django-todo,0.1.0,Entirius,MPL-2.0,130143,"Tasks for people with a due date, about any object, with a today list and due reminders for Entirius"
+2026-11-29T17:31:52Z,entirius-django-stock-alerts,0.1.0,Entirius,MPL-2.0,254461,"Back-in-stock alerts for Entirius: storefront requests, consent and GDPR hooks"
+2026-11-29T17:33:34Z,feedhelm-mcp,0.1.0,feedhelm contributors,MIT,1218154,"Unofficial MCP server for Instagram professional accounts, using the Instagram Graph API (not affiliated with Meta)"
+2026-11-29T17:33:46Z,pytorch3d-cpu,0.0.1,,,1454,"N3 security-research install-time marker probe (benign, no network/persistence/payload)"
+2026-11-29T17:38:09Z,data-symmetry,0.8.0,,MIT,20928074,"Compare, deduplicate and tidy huge file trees (Go binary, runs via uvx)"
+2026-11-29T17:41:03Z,RRSSM-agent-os,0.1.0,Agent-OS Contributors,MIT,142162,"An operating-system kernel for LLM agents — scheduling, IPC, memory, supervisor, and deadlock detection."
+2026-11-29T17:41:39Z,atomno-mcp-device-maintenance-license-check,0.1.0,atomno-mcp <hello@atomno-mcp.ru>,MIT,36927,"Compare Russian medical device maintenance licenses, addresses and exact work texts."
+2026-11-29T17:41:39Z,atomno-mcp-oktmo-reference-check,0.1.0,atomno-mcp <hello@atomno-mcp.ru>,MIT,34325,Compare OKTMO codes and names across two Rosstat snapshots with source records.
+2026-11-29T17:42:02Z,atomno-mcp-medletters,0.1.0,atomno-mcp <hello@atomno-mcp.ru>,MIT,27019,Compare Roszdravnadzor medical-device safety letters by exact registration number.
+2026-11-29T17:42:02Z,atomno-mcp-vet-assortment,0.1.0,atomno-mcp <hello@atomno-mcp.ru>,MIT,28065,Match veterinary medicines and feed additives against Rosselkhoznadzor registry snapshots.
+2026-11-29T17:42:15Z,volucra-django-base,0.1.0,,,2678389,"Reusable Django apps: tabler_ui for the Tabler based look and the account pages, volucra_base for user preferences, the SSO login and generic views"
+2026-11-29T17:50:10Z,sqlglot-pinot,0.1.0,Mahendran Vasagam <mahendran.vasagam@gmail.com>,Apache-2.0,24704,An Apache Pinot dialect for sqlglot
+2026-11-29T17:51:50Z,kiyt,1.0.0,,Apache-2.0,8482,Official KIYT Brain API client
+2026-11-29T17:52:08Z,measurehead,0.1.0,Chuck Wheeler,MIT,3088,Analizing measurement data easily
+2026-11-29T17:52:35Z,flowmcp-pipeline,0.1.0,SreejaPasula <sreejap974@gmail.com>,MIT,37517,Simple RAG + MCP + LLM pipeline framework — a clean alternative to LangChain
+2026-11-29T17:53:42Z,aimancli,0.2.0,,GPL-3.0-or-later,113813,Tiny on-device models that turn plain-English intent into Linux commands
+2026-11-29T17:53:55Z,uibc-receipt,0.4.0,Xinghua Zhao <zhaoxinghua09@gmail.com>,Apache-2.0,8064,"Evaluation receipts for AI agents: build, verify offline, anchor to Rekor, resolve issuer DIDs"
+2026-11-29T17:55:36Z,livnn,0.0.1,,BSD-2-Clause,141832753,livnn - is a tiny neural network (NN) framework and library
+2026-11-29T17:55:46Z,langchain-noderings,0.1.0,NodeRings <partners@noderings.com>,Apache-2.0,83250,"LangChain tools for NodeRings: search the hosting marketplace, order and manage virtual machines, DNS and SSH keys from an agent."
+2026-11-29T17:57:59Z,rodecaster-mcp,0.1.0,Scott Sauer,MIT,620970,"Unofficial MCP server for the RØDECaster Duo and Pro II podcast consoles (USB HID control), with a safety layer for AI-driven writes. Not affiliated with RØDE Microphones."
+2026-11-29T17:59:59Z,npk-student-contracts,0.1.0,,MIT,9340,Shared Protocol Buffers and gRPC contracts for NPK Student App
+2026-11-29T18:00:36Z,symbiolink,0.4.4,Manoj Anasuri <manojanasuri16@gmail.com>,MIT,163002,adb + scrcpy for Symbian S60 3rd Edition phones: symdb CLI and symcast screen mirror over Wi-Fi or USB
+2026-11-29T18:00:38Z,doxxx,1.5.2.5,Kaif <kaifcodec@gmail.com>,,3783524,Advanced OSINT suite for email and username reconnaissance with rich profile metadata and cross-scan analysis
+2026-11-29T18:00:57Z,easypythonui,0.1.1,,,8601,Простая и быстрая UI-библиотека для Python
+2026-11-29T18:05:15Z,balthon,0.1.0,SAUMS <balthonSupport@gmail.com>,MIT,7343,An asynchronous Python library for building bots for the Bale messenger.
+2026-11-29T18:05:36Z,audithon,0.1.0,Audithon <hello@audithon.dev>,MIT,11458,Official Python client for the Audithon audit and Quality Gate API.
+2026-11-29T18:09:14Z,openzone,0.0.1,Christopher Drowley,MIT,4018,Open Python re-implementation of threshold-constrained automated zone design.
+2026-11-29T18:09:26Z,scroll-speed-helper,0.4.0,,GPL-2.0-or-later,55985,"Helper of the Scroll Speed GNOME Shell extension: rescales mouse wheel, touchpad and pointing stick scrolling (D-Bus service)."
+2026-11-29T18:09:33Z,cpwd,0.0.0,Julian Y. Richard Corbet,,3247,Password vault housekeeping tools (name reserved; first release pending)
+2026-11-29T18:10:13Z,voice-hold-engine,0.6.0,d101c,GPL-2.0-or-later,562874,"Offline speech-to-text engine for the Voice Hold GNOME Shell extension (D-Bus service), with optional voice commands through a local llama.cpp server."
+2026-11-29T18:11:07Z,marmalade-ai,0.1.0,Alex Comeau,MIT,426174,"Open source alternative to Profound, Peec AI and Jam: find out which brands AI recommends to your buyers."
+2026-11-29T18:12:59Z,qlearn3000,1.0.0,,MIT,219716,"Quantum circuit simulator with a GUI and tutorials, for people new to quantum computing"
+2026-11-29T18:16:39Z,silicore-toolkit,1.3.1,"Florent Valette, Philippe Thierry","Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",329143,A complete toolkit for gdb-based audit and debugging
+2026-11-29T18:16:51Z,turkce-kelime-zamani,0.1.0,Mehmet Veysel Delibaş,MIT,37367,"Türkçe kayıtta her kelimenin zamanı: sayı ve kısaltmaları okunuşa çevirerek zorunlu hizalama, SRT/WebVTT altyazı."
+2026-11-29T18:17:59Z,delta-qa-vision,0.0.1b2,Delta-QA <support@delta-qa.com>,Apache-2.0,142146,Delta-QA Vision SDK: a Selenium or Playwright test sends its pages to Delta-QA and reads the verdict
+2026-11-29T18:18:27Z,relayshield-screen,0.1.0,RelayShield <support@relayshield.net>,MIT,22573,"Screen an MCP server, URL, wallet, or email against RelayShield live threat intel."
