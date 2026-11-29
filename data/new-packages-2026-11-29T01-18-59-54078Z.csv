@@ -1,0 +1,32 @@
+created_at,package,version,author,license,size,summary
+2026-11-29T00:21:49Z,acppool,0.1.0,Maksim Lunochkin <maksim@lunochkin.com>,MIT,102564,"A worker pool for coding agents (Claude Code, Codex, any ACP agent), steered by a human."
+2026-11-29T00:25:42Z,pygsi-cs2,0.1.1,Parkkeo1,MIT,17533,A Python library to interface with CS2's Game State Integration
+2026-11-29T00:26:04Z,aer-metal,0.2.0a1,Alexis Kirke,Apache-2.0,558608,"Qiskit Aer's statevector simulator ported to Apple Metal (Apple Silicon GPU, complex64)"
+2026-11-29T00:27:11Z,symphony-agent,0.11.0,,AGPL-3.0-only,4043217,AI-powered ticket orchestration daemon
+2026-11-29T00:29:08Z,jchat,0.2.0,,MIT,87098,"Decentralized signal & notification bus for coordinating AI agents (Python API, CLI, MCP)."
+2026-11-29T00:31:04Z,ce-tagger,0.1.0,Chechen Language <chechen-language@proton.me>,MIT,15393327,Find the words of a Chechen text that are not Chechen: Russian speech and loans the dictionaries do not attest
+2026-11-29T00:31:21Z,rapp,0.1.0,Jan K. Griffioen-Järfalk,MIT,8290106,"Fast, forgiving RSS, Atom, RDF and JSON Feed parser for Python, written in Rust"
+2026-11-29T00:35:39Z,netgen-mesher-radia,6.2.2608.post137,The Netgen team,LGPL-2.1-only,13150137,Netgen mesh generator
+2026-11-29T00:40:57Z,ngsolve-radia,6.2.2608.post493,The NGSolve team,LGPL-2.1-only,51165475,NGSolve finite element library
+2026-11-29T00:41:24Z,horo-teamkit,0.2.1,istale,MIT,137965,"Run a team of Hermes profiles on one kanban board, with a harness-run completion gate, anti-silencing, strategy checkpoints and audit."
+2026-11-29T00:49:55Z,awport,0.1.0,,Apache-2.0,53090,"Leased, firewall-gated, end-to-end encrypted TCP/UDP port forwarding for AitherMesh and AitherNet"
+2026-11-29T00:50:09Z,darwin-calendar,0.1.0,Hong,,26917,Trading-calendar and date utilities for Darwin data tools
+2026-11-29T00:50:40Z,forgetproof,0.2.0,StellarMinds,MIT,257643,"Detect and erase deleted records left on disk by the memory stores AI agents keep — Chroma, mem0, Qdrant local, LanceDB, SQLite, Postgres/pgvector, text files — with signed receipts, an MCP server, a…"
+2026-11-29T00:55:57Z,cadbuildr-gridfinity,0.2.0,CADbuildr Team,MIT,3290525,"The Gridfinity modular storage system on CADbuildr: bins, baseplates (plain/magnet/weighted/screw, fit to a drawer), hex-bit / hole / cut-out inserts and lids, placed by connect"
+2026-11-29T00:56:42Z,pyjuzhen-cu12,0.1.1,,GPL-3.0-or-later,96370692,"Python interface to Juzhen, a small and readable C++ matrix and neural network library"
+2026-11-29T00:59:33Z,pyanova-ble,0.1.0,Ian Foster,MIT,21722,Control the original Bluetooth Anova Precision Cooker
+2026-11-29T01:00:03Z,python-sedekahje,0.1.0,Zubir Jamal,MIT,18764,Asynchronous Python client for the Sedekah.je API
+2026-11-29T01:00:55Z,aipass-core,0.0.1,AIPass,MIT,2169,"Reserved for the AIPass project: core, as a standalone package. Code arrives with 0.1.0."
+2026-11-29T01:02:05Z,dup-presenter,0.1.8,Uladzimir Dabranski (DUP Labs),MIT,133278,Declarative 3D Product Presentation Engine (DUP Labs) with local studio console and MCP 2025-11-25 stdio server.
+2026-11-29T01:02:39Z,cadbuildr-flatpack,0.1.0,CADbuildr Team,,98726,"Laser-cut and CNC-routed sheet construction: panels, kerf-compensated joints, box generators, flat DXF/SVG export with nesting"
+2026-11-29T01:03:04Z,cadbuildr-architecture,0.1.0,CADbuildr Team,MIT,186739,"Buildings as code: grids and levels, layered walls with IRC stud framing, doors and windows, stairs, slabs and footings, columns and beams, roofs, guards, rooms and floor plans, with building-code ch…"
+2026-11-29T01:03:08Z,cadbuildr-piping,0.1.0,CADbuildr Team,MIT,134517,"Process piping as real hollow geometry: ASME/EN/copper/PVC pipe, B16.9 butt-weld fittings, B16.5 flanges with gaskets and stud bolts, B16.11 forged fittings with NPT, B16.10 valve envelopes, and poly…"
+2026-11-29T01:04:07Z,dj-mercury,0.1.0,,AGPL-3.0-only,70188,"Counts what a Django test costs in trips to the database, and fails it when that cost is a bug."
+2026-11-29T01:07:23Z,lumvar,0.3.0,Veer Shah,AGPL-3.0-or-later,13444960,Lumvar: a language for LLM agents whose compiler proves prompt-injection safety and KV-cache budgets before anything runs.
+2026-11-29T01:07:57Z,ai-chat-ad-intent,0.1.0,Visor Research,MIT,13093,Load the Visor AI Chat Monetization Dataset v1 and benchmark commercial-intent and ad-eligibility models for AI chat.
+2026-11-29T01:13:18Z,diplo,0.1.0rc1,,MIT,346736,Transit vetting toolkit from the Transit Trials project: search a TESS star for repeating dips and run the vetting tests
+2026-11-29T01:13:44Z,rustradiomics,1.1.0,"Joseph Sandoval, Alfredo Sandoval Jr.",Apache-2.0 AND Apache-2.0 WITH LLVM-exception AND MIT AND BSD-2-Clause AND BSD-3-Clause AND Zlib AN…,11739134,Extract radiomics features and voxel maps from images and masks on the CPU with Rust and NumPy
+2026-11-29T01:14:07Z,tileupscale,0.6.0,tileupscale,MIT,247180,"Local AI image upscaler: chained Real-ESRGAN passes to any scale, seam-free feather-blended tiles"
+2026-11-29T01:14:35Z,magen,0.1.0,Yaroslava Tkachuk,MIT OR Apache-2.0,68579,"A shield for your AI agent's permissions: see, understand and clean up what Claude is allowed to do."
+2026-11-29T01:15:35Z,pyrind-cryptography,0.1.0,,Apache-2.0 OR ISC OR MIT-0,87622,"pyca/cryptography's hazmat API on rind, a pure-Rust library, for what rind covers"
+2026-11-29T01:16:02Z,sett-framework,0.15.1,Eduardo Daniel Viñales,MIT,6588821,Scalable Expert-based Task Topology: A multi-agent AI development framework
