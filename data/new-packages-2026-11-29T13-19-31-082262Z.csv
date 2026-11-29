@@ -1,0 +1,38 @@
+created_at,package,version,author,license,size,summary
+2026-11-29T12:21:12Z,headwaters-ai,0.1.0,"""Headwaters Lab Inc."" <source@headwaters.ai>",MIT,180582,"The Headwaters Python SDK: states, Maestro, chat, faces, compiling, models, account reads and API keys"
+2026-11-29T12:23:22Z,tp-package-verdrime,1.0.0,Verdrime tene,,3525,Un package de fonctions mathématique simple
+2026-11-29T12:24:45Z,py-datacents,0.1.0,Derek Stearns,MIT,33094,A library for Home Assistant to help people make money from their data.
+2026-11-29T12:25:16Z,codewatch-scan,0.1.0,,MIT,2352337,"Security and quality checks for Python web apps (Django, Flask, FastAPI) and the JavaScript they ship"
+2026-11-29T12:25:52Z,prijsprofeet,0.1.0,,MIT,21421,"Dunne Python-client voor de PrijsProfeet supermarkt-API (aanbiedingen en schapprijzen NL, BE, DE)"
+2026-11-29T12:28:58Z,gestion-etudiants-yimga,0.0.0,,,4018,
+2026-11-29T12:34:32Z,gographctx,0.1.0,,MIT,95897402,"AST call graph & blast radius intelligence MCP server for Python, TypeScript, and Go."
+2026-11-29T12:36:53Z,icloud-caldav-adapter,1.0.0,iCloud CalDAV adapter contributors,MIT,16738,"iCloud CalDAV CLI and MCP adapter: list, create and update events, never delete"
+2026-11-29T12:38:18Z,orca-board,0.1.0,ClemenceChee,MIT,317413,"A read-only live board for Orca orchestration runs: task tree, workers, gates and messages in the browser."
+2026-11-29T12:39:33Z,labelproof,0.1.0,Wenbo Teng,MIT,14121,"ZPL validator and ZPL linter CLI for Zebra barcode labels, via the LabelProof API (GS1-128, barcodes that will not scan)."
+2026-11-29T12:39:51Z,dex-connector-zendesk-support,0.1.0,,MIT,116440,Dex-native Zendesk Support ticket connector
+2026-11-29T12:42:26Z,cordis-meta,0.1.0rc1,Shigma,MIT,68347,Meta-framework of spatiotemporal composability
+2026-11-29T12:44:46Z,bilibili-watch-mcp,0.1.0,,MIT,33338,"MCP server that turns Bilibili videos into agent-readable materials: subtitle text, danmaku, keyframe contact sheets, hi-res frames"
+2026-11-29T12:45:48Z,jobdraft,0.1.0,Gopi K Aitham,MIT,177727,Paste a job. Get an honest draft in Gmail. You press Send.
+2026-11-29T12:47:41Z,github-ai-mcp,1.0.2,,,340171,Policy-enforced GitHub development with one changed path per commit
+2026-11-29T12:49:21Z,Module-De-Gestion-Etudiant-Berryl,1.0.0,Djeugia kolinta berryl manuel,,2734,Un package de gestion d étudiants simple
+2026-11-29T12:50:59Z,neurogen,0.1.0,Felix Noble <felix.noble@ngenesis.co.uk>,Apache-2.0,641065,CLI driven pytorch framework with local/modal execution
+2026-11-29T12:51:15Z,my-codes01,0.1.1,yashuus2817,MIT,19723,Retrieve indexed Python code snippets from the my-codes repository.
+2026-11-29T12:53:17Z,idia,0.3.0,Christopher Siegfried <160437306+CRSiegfried@users.noreply.github.com>,MIT,888330,"Ask judgement models many closed questions about one input, packed into calls within each provider's limits, and get their probabilities back, with retries, limits and provenance handled once."
+2026-11-29T12:54:46Z,airsoft-defense-connector,0.1.0,Airsoft Defence Ltd.,MIT,47751,Python SDK for the Airsoft Defence API
+2026-11-29T12:55:08Z,dicetxxls,1.0.3,vdbma <vandenbossche.marc@hotmail.com>,,38504,Rolls dice and produce compute probabilities!
+2026-11-29T12:55:55Z,kikolib,0.3.1,Peter Kokosharov <peter.kokosharov@gmail.com>,MIT,125214,"Standard-library-only toolkit for small Python servers: threaded HTTP server, pooled HTTP client, SSE, WebSocket, TOML writer, .env, OS secret stores."
+2026-11-29T13:00:07Z,agoralar-analyzer-hashing,0.1.0,,MIT,10829,Детерминированный hashing-эмбеддер для поиска похожих (плагин AgoraLar)
+2026-11-29T13:00:28Z,revertx,0.2.0,,MIT,301650,"Deterministic Execution Safety, Policy Enforcement, and Recovery Layer for AI Agents"
+2026-11-29T13:00:46Z,dea-toolkit,0.1.0,Ethan Wang <15940618608@163.com>,MIT,219451,Data envelopment analysis (DEA) toolkit with 21 command-line models
+2026-11-29T13:01:56Z,autonoma-qa,0.5.1,Khalil Ait-Haddout,Apache-2.0,85662,"Autonomous QA agent: run web test goals with or without an LLM, get verdicts, evidence and findings."
+2026-11-29T13:02:44Z,agoralar-analyzer-image,0.1.0,,MIT,10570,Превью изображений как артефакт AxisLar (плагин AgoraLar)
+2026-11-29T13:04:21Z,vibe-engine,0.1.0,,MIT,332582,可复用的检查引擎：让 AI 写的代码在每个仓里都过同一套确定性检查
+2026-11-29T13:06:11Z,chrome-screen-mirror,0.1.0,Rohaib Razzaq <129880535+RohaibRazzaq@users.noreply.github.com>,MIT,76618,"Interactive remote Chrome screen mirroring over WebSocket using SeleniumBase UC, Patchright/CDP screencast, and FastAPI."
+2026-11-29T13:07:40Z,supplytrace,0.1.0,Vishnu,MIT,195271,"Validate supplier XML invoices offline: deterministic rules with line numbers, duplicate detection and an experimental risk score."
+2026-11-29T13:07:46Z,deepbell,0.1.0,Vishnu,MIT,84103,"Self-monitoring for Python services: watches its own CPU and memory, learns a baseline, opens incidents with time-to-detect and time-to-recover. One-line FastAPI integration."
+2026-11-29T13:09:46Z,pentest-agent,0.1.0,Priyojit Chakraborty,Apache-2.0,5028337,"Autonomous, guard-railed web security scanner agent (pure-Python DAST/SAST, Docker-free sandbox) orchestrated with LangGraph + Groq. For use ONLY against targets you own or are explicitly authorized…"
+2026-11-29T13:12:57Z,foxfetch,0.1.0,,"MIT License Copyright (c) 2026 foxfetch contributors Permission is hereby granted, free of charge,…",64349,"Fetch pages through a real Firefox engine (ruyijs) for AI agents: pass bot checks, run the page's own JavaScript, then hand the identity to Chromium when a screenshot is needed."
+2026-11-29T13:13:38Z,archlens-cli,1.1.0,Vishnu,MIT,157534,"Engineering health scores (0-100) for public GitHub repositories, with a dependency check against OSV.dev. Command line tool."
+2026-11-29T13:15:44Z,callable-bond-analytics,0.1.0,benjamin-di,MIT,62479,"Zero-network QuantLib callable & perpetual AT1 bond analytics: ACT/ACT ICMA cashflows, YTC, YTP/YTW with post-call reset stubs, Modified Duration, DV01, and par-swap I-spread / Treasury G-spread inte…"
+2026-11-29T13:15:45Z,portfolio-twr,0.1.0,benjamin-di,MIT,27138,"Zero-dependency Time-Weighted Return (TWR) linking, geometric contribution attribution, Portfolio-Performance-aligned risk/drawdown/benchmark statistics, and reconciled Modified Dietz"
+2026-11-29T13:17:32Z,leanq,0.1.0,leanq contributors,MIT,50129,"W4A8 quantization for LoRA fine-tuning and on-device inference on consumer GPUs (Ampere, no FP8 needed)"
