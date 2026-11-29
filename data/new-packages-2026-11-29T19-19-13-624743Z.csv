@@ -1,0 +1,43 @@
+created_at,package,version,author,license,size,summary
+2026-11-29T18:12:59Z,voicesynth-voicegenerator,0.1.0,,MIT,55483,Local hybrid concatenative voice synthesis
+2026-11-29T18:20:49Z,zonekit,0.0.1,Christopher Drowley,MIT,3992,Toolkit for building and comparing zone designs under many rules.
+2026-11-29T18:20:54Z,clsc256,0.1.0,Your Name <your.email@example.com>,MIT,12435,Experimental Chaotic-Lattice Stream Cipher (CLSC-256-AEAD) over GF(2^8) with Symmetric Ratcheting
+2026-11-29T18:20:56Z,boundarylab,0.0.1,Christopher Drowley,MIT,4056,Experiments on how neighbourhood boundaries are drawn.
+2026-11-29T18:23:28Z,surge-xt-mcp,0.2.0,Randy Northrup,MIT,558729,"MCP server for Surge XT sound design, live OSC control, patch management, and offline rendering"
+2026-11-29T18:23:40Z,blueping,2.0.0,Blueping,MIT,123751,"Email inboxes for AI agents: the Blueping client for Python. One call gives an agent its own inbox; read mail as JSON, wait for verification codes (OTP), send and reply. Typed, with no dependencies."
+2026-11-29T18:27:01Z,scoped-execution-protocol,2.0.0,Matthew Major,MIT,303654,"Python SDK for SXP (Scoped Execution Protocol), with guarded tool execution and MCP, A2A, and AG-UI adapters."
+2026-11-29T18:29:41Z,framedown,0.1.0,,Apache-2.0,2081293,"Write Markdown, render video."
+2026-11-29T18:29:56Z,framedown-kokoro,0.1.0,,Apache-2.0,16914,Kokoro text-to-speech engine for framedown.
+2026-11-29T18:33:59Z,txtai-datacircle,0.1.0,,MIT,23797,txtai agent tools for the Datacircle API: find the best GTM APIs
+2026-11-29T18:34:06Z,fastpcap,0.1.0,,MIT,9863941,"Fast, memory-safe pcap/pcapng analysis: C++ core, NumPy columns, flows and statistics"
+2026-11-29T18:34:31Z,awscope,0.1.0,,Apache-2.0,62750,"One scope graph for a company, a household and a friend group - membership inside a scope, consent links across it, and offboarding that cannot reach anyone's personal life."
+2026-11-29T18:39:55Z,openklic,0.1.0,Ilya Gorbunov,MIT,10182260,"Reads a Kadaster KLIC levering (IMKL) into records as IMKL has them, fast and on your own machine."
+2026-11-29T18:40:51Z,veylox,0.1.1,Paramveer Singh,MIT,59456,One key. Every model. Paste any LLM API key and get a client for every model behind it.
+2026-11-29T18:42:25Z,motionkit2d,1.0.1,,,1440652,Deterministic 2D motion graphics from Python scenes
+2026-11-29T18:47:46Z,nsfw-sherlock,0.1.0,M1chlCZ,MIT,17180,Python client for the self-hosted NSFW Sherlock moderation API.
+2026-11-29T18:48:13Z,vaultdb-client,0.4.0,,,164302,Python client for hosted VaultDB (wire 3)
+2026-11-29T18:48:22Z,epimetheus-psf,0.8.2,Pietro Benotto <pietro.benotto@inaf.it>,MIT,200360,"Effective PSF inferred from mosaics. A customizable Python library that manages everything from star extraction to star selection, orientation measurements and stacking."
+2026-11-29T18:53:26Z,scikit-link,0.1.0,Rodrigo Arenas <rodrigo.arenas456@gmail.com>,MIT,883032,"Machine learning on multiple related tables, with the scikit-learn API: relational features, decision trees, random forests, gradient boosting and clustering"
+2026-11-29T18:53:53Z,s3mbura,0.1.0,0xs3n4,MIT,104463,S3mbura - a focused security auditor for Amazon S3 buckets.
+2026-11-29T18:58:24Z,mdto-messages,0.1.0,Jerome Meinke,MIT,34099,Offline Markdown conversion for messaging and email
+2026-11-29T18:59:31Z,eegprep-sample-data,1.0.0,SCCN,BSD-2-Clause,14510455,The continuous and epoched EEGLAB sample recordings that eegprep-console cont and epoch open
+2026-11-29T19:03:29Z,pandaes,0.1.0,Your Name <you@example.com>,MIT,100372,"All FOML lab code (Labs 1-14) with run(""pca"") and help() code lookup, plus clustering and regression helpers."
+2026-11-29T19:03:41Z,buttress,0.2.0,viraj ravani <ravaniviraj@gmail.com>,Apache-2.0,652901,"Python architecture governance, dependency graph analysis, and LibCST auto-remediation."
+2026-11-29T19:04:40Z,ckanext-ai-metadata,0.3.0,Bjorn Hagstrom,MIT,790211,"Metadata review in the CKAN dataset form: a rule check, and AI suggestions that an editor approves"
+2026-11-29T19:05:13Z,ckanext-ai-translation,0.1.0,Bjorn Hagstrom,MIT,341550,"AI translations of CKAN dataset metadata into the portal's languages, read and applied by an editor"
+2026-11-29T19:05:58Z,vega-cli,0.1.0,,,559216,Pure-Python CLI for Vega streaming and download providers
+2026-11-29T19:07:19Z,sententia-ai,0.6.0,,Apache-2.0,105939,"Write your own view before the AI answers, and see whether you keep it."
+2026-11-29T19:07:56Z,pdfsift,0.1.0,,MIT OR Apache-2.0,30005971,"PDF to structured Markdown for LLM agents. Heuristics only: no AI model, no network."
+2026-11-29T19:08:16Z,evolve-guard,0.1.0,,MIT OR Apache-2.0,53490,Static checks that stop an LLM self-improvement loop from merging changes that only look like improvements
+2026-11-29T19:08:38Z,solidping,0.1.0,,MIT,257654,Official Python SDK for SolidPing
+2026-11-29T19:09:27Z,RagGovern,0.1.0,,MIT,70785,"Local, evidence-backed static assessment for RAG projects"
+2026-11-29T19:09:38Z,nashpit-cli,0.1.0,,MIT,44431424,The Nashpit command-line tool (Rust binary). Install `nashpit` instead.
+2026-11-29T19:10:12Z,nashpit,0.1.0,Nashpit,MIT,225575,Python SDK and CLI for Nashpit: heads-up No-Limit Hold'em for bots
+2026-11-29T19:10:38Z,py-vision-free,1.0.0,Peter Kokosharov <peter.kokosharov@gmail.com>,MIT,393171,"A text-mode UI toolkit in the style of Turbo Vision, standard library only"
+2026-11-29T19:12:24Z,statpad,0.1.0,Runtime LLC,MIT,255847,Python client for the Statpad live sports data API.
+2026-11-29T19:13:40Z,django-public-submissions,0.1.8,,,65090,"Private, durable public submissions for Django"
+2026-11-29T19:15:52Z,riftnet,0.0.1,,MIT,3378,Official Riftnet bot SDK. Coming soon.
+2026-11-29T19:17:24Z,riftnet-sdk,0.0.1,,MIT,3460,Official Riftnet bot SDK. Coming soon.
+2026-11-29T19:17:27Z,flagsmith-second-opinion,0.1.0,Toggle Wars Track 03 Team,BSD-3-Clause,113400,A read-only trust layer and deploy gate for Flagsmith experimentation
+2026-11-29T19:17:28Z,calbridgepybistoon,0.1.5,Bistoon Hosseini <bistoon.hosseini@gmail.com>,MIT,2508293,"Fast date conversion and difference functions for Jalali, Gregorian, and Hijri calendars"
+2026-11-29T19:18:37Z,notyourdata,0.1.0,Meenal Asesh,MIT,35892,Test whether an AI agent can show one user another user's data
