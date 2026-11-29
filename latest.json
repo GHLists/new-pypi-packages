@@ -1,27 +1,41 @@
 {
   "list": {
-    "count": 42,
-    "from": "2026-11-29T18:19:03.752473Z",
-    "path": "data/new-packages-2026-11-29T19-19-13-624743Z.csv",
-    "to": "2026-11-29T19:19:13.624743Z"
+    "count": 55,
+    "from": "2026-11-29T19:19:13.624743Z",
+    "path": "data/new-packages-2026-11-29T20-18-36-77033Z.csv",
+    "to": "2026-11-29T20:18:36.77033Z"
   },
   "pending": [
     {
-      "attempts": 3,
+      "attempts": 1,
+      "created_at": "2026-11-29T19:22:27Z",
+      "package": "calbridge2",
+      "since": "2026-11-29T19:19:13.624743Z",
+      "version": "0.1.6"
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-11-29T19:23:27Z",
+      "package": "calbridgepy",
+      "since": "2026-11-29T19:19:13.624743Z",
+      "version": "0.1.0"
+    },
+    {
+      "attempts": 4,
       "created_at": "2026-11-29T17:18:41Z",
       "package": "delta-qa-com",
       "since": "2026-11-29T16:19:50.295729Z",
       "version": null
     },
     {
-      "attempts": 4,
-      "created_at": "2026-11-29T15:39:44Z",
-      "package": "unofficial-atmos-energy-client",
-      "since": "2026-11-29T15:19:37.504703Z",
-      "version": "0.1.0"
+      "attempts": 1,
+      "created_at": "2026-11-29T19:55:49Z",
+      "package": "jamjet-guardrails-injection",
+      "since": "2026-11-29T19:19:13.624743Z",
+      "version": null
     }
   ],
-  "serial": 44342221,
+  "serial": 44344679,
   "source_truncated": false,
-  "window": "2026-11-29T19:19:13.624743Z"
+  "window": "2026-11-29T20:18:36.77033Z"
 }

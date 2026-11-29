@@ -8,53 +8,66 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 19:19 UTC
+## Latest list — 2026-11-29 20:18 UTC
 
-New packages created between 2026-11-29 18:19 UTC and 2026-11-29 19:19 UTC.
+New packages created between 2026-11-29 19:19 UTC and 2026-11-29 20:18 UTC.
 
-[Full CSV](data/new-packages-2026-11-29T19-19-13-624743Z.csv)
+[Full CSV](data/new-packages-2026-11-29T20-18-36-77033Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-11-29 18:12:59 | [voicesynth-voicegenerator](https://pypi.org/project/voicesynth-voicegenerator/) | 0.1.0 |  | 55.5 kB | Local hybrid concatenative voice synthesis |
-| 2026-11-29 18:20:49 | [zonekit](https://pypi.org/project/zonekit/) | 0.0.1 | Christopher Drowley | 4.0 kB | Toolkit for building and comparing zone designs under many rules. |
-| 2026-11-29 18:20:54 | [clsc256](https://pypi.org/project/clsc256/) | 0.1.0 | Your Name <your.email@example… | 12.4 kB | Experimental Chaotic-Lattice Stream Cipher (CLSC-256-AEAD) over GF(2^8) with Sy… |
-| 2026-11-29 18:20:56 | [boundarylab](https://pypi.org/project/boundarylab/) | 0.0.1 | Christopher Drowley | 4.1 kB | Experiments on how neighbourhood boundaries are drawn. |
-| 2026-11-29 18:23:28 | [surge-xt-mcp](https://pypi.org/project/surge-xt-mcp/) | 0.2.0 | Randy Northrup | 558.7 kB | MCP server for Surge XT sound design, live OSC control, patch management, and o… |
-| 2026-11-29 18:23:40 | [blueping](https://pypi.org/project/blueping/) | 2.0.0 | Blueping | 123.8 kB | Email inboxes for AI agents: the Blueping client for Python. One call gives an… |
-| 2026-11-29 18:27:01 | [scoped-execution-protocol](https://pypi.org/project/scoped-execution-protocol/) | 2.0.0 | Matthew Major | 303.7 kB | Python SDK for SXP (Scoped Execution Protocol), with guarded tool execution and… |
-| 2026-11-29 18:29:41 | [framedown](https://pypi.org/project/framedown/) | 0.1.0 |  | 2.1 MB | Write Markdown, render video. |
-| 2026-11-29 18:29:56 | [framedown-kokoro](https://pypi.org/project/framedown-kokoro/) | 0.1.0 |  | 16.9 kB | Kokoro text-to-speech engine for framedown. |
-| 2026-11-29 18:33:59 | [txtai-datacircle](https://pypi.org/project/txtai-datacircle/) | 0.1.0 |  | 23.8 kB | txtai agent tools for the Datacircle API: find the best GTM APIs |
-| 2026-11-29 18:34:06 | [fastpcap](https://pypi.org/project/fastpcap/) | 0.1.0 |  | 9.9 MB | Fast, memory-safe pcap/pcapng analysis: C++ core, NumPy columns, flows and stat… |
-| 2026-11-29 18:34:31 | [awscope](https://pypi.org/project/awscope/) | 0.1.0 |  | 62.8 kB | One scope graph for a company, a household and a friend group - membership insi… |
-| 2026-11-29 18:39:55 | [openklic](https://pypi.org/project/openklic/) | 0.1.0 | Ilya Gorbunov | 10.2 MB | Reads a Kadaster KLIC levering (IMKL) into records as IMKL has them, fast and o… |
-| 2026-11-29 18:40:51 | [veylox](https://pypi.org/project/veylox/) | 0.1.1 | Paramveer Singh | 59.5 kB | One key. Every model. Paste any LLM API key and get a client for every model be… |
-| 2026-11-29 18:42:25 | [motionkit2d](https://pypi.org/project/motionkit2d/) | 1.0.1 |  | 1.4 MB | Deterministic 2D motion graphics from Python scenes |
-| 2026-11-29 18:47:46 | [nsfw-sherlock](https://pypi.org/project/nsfw-sherlock/) | 0.1.0 | M1chlCZ | 17.2 kB | Python client for the self-hosted NSFW Sherlock moderation API. |
-| 2026-11-29 18:48:13 | [vaultdb-client](https://pypi.org/project/vaultdb-client/) | 0.4.0 |  | 164.3 kB | Python client for hosted VaultDB (wire 3) |
-| 2026-11-29 18:48:22 | [epimetheus-psf](https://pypi.org/project/epimetheus-psf/) | 0.8.2 | Pietro Benotto <pietro.benott… | 200.4 kB | Effective PSF inferred from mosaics. A customizable Python library that manages… |
-| 2026-11-29 18:53:26 | [scikit-link](https://pypi.org/project/scikit-link/) | 0.1.0 | Rodrigo Arenas <rodrigo.arena… | 883.0 kB | Machine learning on multiple related tables, with the scikit-learn API: relatio… |
-| 2026-11-29 18:53:53 | [s3mbura](https://pypi.org/project/s3mbura/) | 0.1.0 | 0xs3n4 | 104.5 kB | S3mbura - a focused security auditor for Amazon S3 buckets. |
-| 2026-11-29 18:58:24 | [mdto-messages](https://pypi.org/project/mdto-messages/) | 0.1.0 | Jerome Meinke | 34.1 kB | Offline Markdown conversion for messaging and email |
-| 2026-11-29 18:59:31 | [eegprep-sample-data](https://pypi.org/project/eegprep-sample-data/) | 1.0.0 | SCCN | 14.5 MB | The continuous and epoched EEGLAB sample recordings that eegprep-console cont a… |
-| 2026-11-29 19:03:29 | [pandaes](https://pypi.org/project/pandaes/) | 0.1.0 | Your Name <you@example.com> | 100.4 kB | All FOML lab code (Labs 1-14) with run("pca") and help() code lookup, plus clus… |
-| 2026-11-29 19:03:41 | [buttress](https://pypi.org/project/buttress/) | 0.2.0 | viraj ravani <ravaniviraj@gma… | 652.9 kB | Python architecture governance, dependency graph analysis, and LibCST auto-reme… |
-| 2026-11-29 19:04:40 | [ckanext-ai-metadata](https://pypi.org/project/ckanext-ai-metadata/) | 0.3.0 | Bjorn Hagstrom | 790.2 kB | Metadata review in the CKAN dataset form: a rule check, and AI suggestions that… |
-| 2026-11-29 19:05:13 | [ckanext-ai-translation](https://pypi.org/project/ckanext-ai-translation/) | 0.1.0 | Bjorn Hagstrom | 341.6 kB | AI translations of CKAN dataset metadata into the portal's languages, read and… |
-| 2026-11-29 19:05:58 | [vega-cli](https://pypi.org/project/vega-cli/) | 0.1.0 |  | 559.2 kB | Pure-Python CLI for Vega streaming and download providers |
-| 2026-11-29 19:07:19 | [sententia-ai](https://pypi.org/project/sententia-ai/) | 0.6.0 |  | 105.9 kB | Write your own view before the AI answers, and see whether you keep it. |
-| 2026-11-29 19:07:56 | [pdfsift](https://pypi.org/project/pdfsift/) | 0.1.0 |  | 30.0 MB | PDF to structured Markdown for LLM agents. Heuristics only: no AI model, no net… |
-| 2026-11-29 19:08:16 | [evolve-guard](https://pypi.org/project/evolve-guard/) | 0.1.0 |  | 53.5 kB | Static checks that stop an LLM self-improvement loop from merging changes that… |
-| 2026-11-29 19:08:38 | [solidping](https://pypi.org/project/solidping/) | 0.1.0 |  | 257.7 kB | Official Python SDK for SolidPing |
-| 2026-11-29 19:09:27 | [RagGovern](https://pypi.org/project/RagGovern/) | 0.1.0 |  | 70.8 kB | Local, evidence-backed static assessment for RAG projects |
-| 2026-11-29 19:09:38 | [nashpit-cli](https://pypi.org/project/nashpit-cli/) | 0.1.0 |  | 44.4 MB | The Nashpit command-line tool (Rust binary). Install `nashpit` instead. |
-| 2026-11-29 19:10:12 | [nashpit](https://pypi.org/project/nashpit/) | 0.1.0 | Nashpit | 225.6 kB | Python SDK and CLI for Nashpit: heads-up No-Limit Hold'em for bots |
-| 2026-11-29 19:10:38 | [py-vision-free](https://pypi.org/project/py-vision-free/) | 1.0.0 | Peter Kokosharov <peter.kokos… | 393.2 kB | A text-mode UI toolkit in the style of Turbo Vision, standard library only |
-| 2026-11-29 19:12:24 | [statpad](https://pypi.org/project/statpad/) | 0.1.0 | Runtime LLC | 255.8 kB | Python client for the Statpad live sports data API. |
-| 2026-11-29 19:13:40 | [django-public-submissions](https://pypi.org/project/django-public-submissions/) | 0.1.8 |  | 65.1 kB | Private, durable public submissions for Django |
-| 2026-11-29 19:15:52 | [riftnet](https://pypi.org/project/riftnet/) | 0.0.1 |  | 3.4 kB | Official Riftnet bot SDK. Coming soon. |
-| 2026-11-29 19:17:24 | [riftnet-sdk](https://pypi.org/project/riftnet-sdk/) | 0.0.1 |  | 3.5 kB | Official Riftnet bot SDK. Coming soon. |
-| 2026-11-29 19:17:27 | [flagsmith-second-opinion](https://pypi.org/project/flagsmith-second-opinion/) | 0.1.0 | Toggle Wars Track 03 Team | 113.4 kB | A read-only trust layer and deploy gate for Flagsmith experimentation |
-| 2026-11-29 19:17:28 | [calbridgepybistoon](https://pypi.org/project/calbridgepybistoon/) | 0.1.5 | Bistoon Hosseini <bistoon.hos… | 2.5 MB | Fast date conversion and difference functions for Jalali, Gregorian, and Hijri… |
-| 2026-11-29 19:18:37 | [notyourdata](https://pypi.org/project/notyourdata/) | 0.1.0 | Meenal Asesh | 35.9 kB | Test whether an AI agent can show one user another user's data |
+| 2026-11-29 19:22:16 | [yowasp-silixel](https://pypi.org/project/yowasp-silixel/) | 1.0.post707 | sylefeb <sylefeb@antexel.com>… | 787.3 kB | silixel simulator |
+| 2026-11-29 19:26:28 | [mismiy](https://pypi.org/project/mismiy/) | 0.3.0 | Damian Cugley | 81.2 kB | Yet another static site generator. |
+| 2026-11-29 19:26:54 | [pakdata](https://pypi.org/project/pakdata/) | 0.1.0 |  | 5.8 MB | Real, open, Pakistan-specific datasets for machine learning, with a scikit-lear… |
+| 2026-11-29 19:27:17 | [jaconv-rs](https://pypi.org/project/jaconv-rs/) | 0.1.0 | Hiroaki Yamamoto | 2.7 MB | Rust port of jaconv: Japanese kana / width converter (hiragana, katakana, hanka… |
+| 2026-11-29 19:27:17 | [voight-check](https://pypi.org/project/voight-check/) | 0.1.0 | Voight | 32.8 kB | Check whether a model behind any OpenAI-compatible endpoint is ready for coding… |
+| 2026-11-29 19:28:59 | [more-transformations](https://pypi.org/project/more-transformations/) | 1.0.0 | Enio Krizman | 2.0 MB | Coordinate frame and attitude transformations for marine robotics (Fossen conve… |
+| 2026-11-29 19:29:10 | [owasp-openshield](https://pypi.org/project/owasp-openshield/) | 0.4.0 |  | 618.8 kB | OpenShield Azure security posture scanner CLI |
+| 2026-11-29 19:29:16 | [vaanix](https://pypi.org/project/vaanix/) | 0.2.1 | Telugu AI Speech Lab | 1.1 MB | Self-hosted low-memory Telugu speech-to-text and text-to-speech API. |
+| 2026-11-29 19:29:39 | [scoperail](https://pypi.org/project/scoperail/) | 0.3.0 | Hanpu Li | 396.7 kB | Scoped local execution for MCP clients, with explicit workspace capabilities, p… |
+| 2026-11-29 19:31:29 | [nextleg-client](https://pypi.org/project/nextleg-client/) | 0.2.0 |  | 20.9 kB | Local MCP bridge and CLI for Next Leg: end-to-end encrypted handoffs between co… |
+| 2026-11-29 19:32:24 | [harbor-pumpkin](https://pypi.org/project/harbor-pumpkin/) | 0.1.1 |  | 48.9 kB | Run native Pumpkin workflows from Harbor: `harbor run -e pumpkin -a pumpkin[:<a… |
+| 2026-11-29 19:32:42 | [agent-rulebook](https://pypi.org/project/agent-rulebook/) | 0.1.0 | Grapine Intelligence <hello@g… | 4.8 kB | Agent Rulebook — house rules for AI agents: author, approve, and prove coverage |
+| 2026-11-29 19:32:59 | [talksign](https://pypi.org/project/talksign/) | 0.2.0 | Talksign | 79.6 kB | Official Python SDK for the Talksign API: speech and text to sign language vide… |
+| 2026-11-29 19:33:07 | [pipecat-talksign](https://pypi.org/project/pipecat-talksign/) | 0.1.0 | Talksign | 23.4 kB | Talksign sign language avatar for Pipecat: an Echo 2.0 avatar signs your bot's… |
+| 2026-11-29 19:33:11 | [livekit-plugins-talksign](https://pypi.org/project/livekit-plugins-talksign/) | 0.1.0 | Talksign | 20.9 kB | Agent Framework plugin for Talksign sign language avatars |
+| 2026-11-29 19:33:14 | [vision-agents-plugins-talksign](https://pypi.org/project/vision-agents-plugins-talksign/) | 0.1.0 | Talksign | 17.5 kB | Talksign sign language avatar plugin for Vision Agents |
+| 2026-11-29 19:33:39 | [matcore](https://pypi.org/project/matcore/) | 0.1.0 |  | 582.5 kB | Tools for MatCore metadata records of computational materials science datasets |
+| 2026-11-29 19:33:55 | [brittorch](https://pypi.org/project/brittorch/) | 0.1.0 | BritTorch contributors | 24.4 kB | Deep Learning for His Majesty: a British-themed PyTorch wrapper |
+| 2026-11-29 19:34:27 | [zulip-nod](https://pypi.org/project/zulip-nod/) | 0.1.1 |  | 13.0 kB | Small non-interactive JSON CLI for Zulip |
+| 2026-11-29 19:36:44 | [shirdal-sentinel](https://pypi.org/project/shirdal-sentinel/) | 1.2.0 | Alireza Soltani | 578.9 kB | Agentic browser testing: write test cards in plain English, Claude compiles the… |
+| 2026-11-29 19:37:17 | [snarlik](https://pypi.org/project/snarlik/) | 0.2.0 | Jan K. Griffioen-Järfalk | 1.0 MB | Every pair of near-identical strings, with the scores PostgreSQL's pg_trgm gives |
+| 2026-11-29 19:38:14 | [quran-word-align](https://pypi.org/project/quran-word-align/) | 0.3.0 | Voltaro Studio <support@volta… | 2.5 MB | Word-by-word timings for Quran recitations, by CTC forced alignment on quran-as… |
+| 2026-11-29 19:40:13 | [davidchimbueze-linkedin-mcp](https://pypi.org/project/davidchimbueze-linkedin-mcp/) | 0.2.0 |  | 192.4 kB | Universal LinkedIn MCP Server operating strictly within an authenticated user's… |
+| 2026-11-29 19:41:24 | [fog-dungeon](https://pypi.org/project/fog-dungeon/) | 3.5.9 | Parthiv Maheshwari | 36.4 kB | A cross-platform terminal Fog-of-War dungeon crawler and 2-player split-screen… |
+| 2026-11-29 19:41:34 | [flowpdf](https://pypi.org/project/flowpdf/) | 1.1.7 | Edwin Abreu, Felix R. Benzan,… | 7.7 MB | Open-source report generation library made in the Dominican Republic. Universal… |
+| 2026-11-29 19:43:00 | [abintegro](https://pypi.org/project/abintegro/) | 0.1.0 | AB Software LTD | 442.1 kB | The ABIntegro runner SDK: connectors, tasks, policies and embedded AI for deter… |
+| 2026-11-29 19:43:50 | [evalpen](https://pypi.org/project/evalpen/) | 0.0.1 | Emmanuelle Ruimy | 90.7 kB | LLM evaluation you can trust: compare prompts, catch hallucinations, and calibr… |
+| 2026-11-29 19:43:59 | [django-media-bucket](https://pypi.org/project/django-media-bucket/) | 0.1.5 |  | 30.9 kB | Bounded private media transfer primitives |
+| 2026-11-29 19:49:19 | [taoswap](https://pypi.org/project/taoswap/) | 0.0.0 | KUSANAGI | 3.6 kB | Placeholder for the Python client of Taoswap's free Bittensor data API; the fir… |
+| 2026-11-29 19:50:03 | [supermodel-ml](https://pypi.org/project/supermodel-ml/) | 0.1.0 |  | 557.0 kB | An agent-driven ML workspace: gives any coding agent the tooling and structure… |
+| 2026-11-29 19:50:58 | [lb-ds](https://pypi.org/project/lb-ds/) | 0.1.0 | Luiz Anísio Vieira Batitucci | 1.5 MB | Extração estruturada em lote com LLMs, comparação multi-métrica de JSONs (frequ… |
+| 2026-11-29 19:51:59 | [py-portpeek](https://pypi.org/project/py-portpeek/) | 1.3.4 | Arien Tschemeris | 80.9 kB | Ultra-fast all-in-one port, process, TLS & network inspector for developers (st… |
+| 2026-11-29 19:55:09 | [wikivectors](https://pypi.org/project/wikivectors/) | 0.1.0 | WikiVectors | 14.1 kB | Fresh English Wikipedia for AI apps: search, answers, pages, facts and a change… |
+| 2026-11-29 19:57:02 | [novatensor](https://pypi.org/project/novatensor/) | 0.1.0 | skareef47 | 159.4 kB | Automatic, verified training-configuration discovery for PyTorch |
+| 2026-11-29 19:58:21 | [python-getdoa](https://pypi.org/project/python-getdoa/) | 0.1.0 | Zubir Jamal | 12.7 kB | Asynchronous Python client for GetDoa (getdoa.com) Islamic supplications API |
+| 2026-11-29 19:58:42 | [python-steronix](https://pypi.org/project/python-steronix/) | 0.1.0 | EVO Lab | 46.8 kB | Async Python client of the Steronix integrations API: read a Steronix device an… |
+| 2026-11-29 19:58:54 | [aldryn-timed](https://pypi.org/project/aldryn-timed/) | 0.0.0.dev0 | Divio AG | 756 B | Not currently available on PyPI. Placeholder registered by Divio AG. |
+| 2026-11-29 19:59:04 | [django-siteinfo](https://pypi.org/project/django-siteinfo/) | 0.0.0.dev0 | Divio AG | 754 B | Not currently available on PyPI. Placeholder registered by Divio AG. |
+| 2026-11-29 19:59:41 | [llm-free-pool](https://pypi.org/project/llm-free-pool/) | 0.1.0 |  | 29.6 kB | One chat call across several free LLM tiers, with Retry-After cooldowns, used-u… |
+| 2026-11-29 20:00:28 | [fejkdata](https://pypi.org/project/fejkdata/) | 0.9.0 | Larv IT AB | 111.4 MB | Fake data for tests. Related values match, like a postcode and its city. |
+| 2026-11-29 20:00:37 | [viewport-core](https://pypi.org/project/viewport-core/) | 0.1.0 | Viewport <hello@getviewport.c… | 291.3 kB | The shared runtime under Viewport Evals, HITL and Context: trajectory schemas a… |
+| 2026-11-29 20:00:45 | [viewport-context](https://pypi.org/project/viewport-context/) | 0.1.0 | Viewport <hello@getviewport.c… | 237.3 kB | Progressive skill and context loading for agents: a skills registry, tools boun… |
+| 2026-11-29 20:00:52 | [viewport-hitl](https://pypi.org/project/viewport-hitl/) | 0.1.0 | Viewport | 485.6 kB | Human approval and policy gates before agent side effects: declarative policies… |
+| 2026-11-29 20:00:59 | [viewport-evals](https://pypi.org/project/viewport-evals/) | 0.1.0 | Viewport <hello@getviewport.c… | 1.2 MB | Viewport Evals: declarative trajectory tests for AI agents. Record once, replay… |
+| 2026-11-29 20:02:04 | [langchain-raglineage](https://pypi.org/project/langchain-raglineage/) | 0.1.0 | Pranav Motarwar | 50.7 kB | LangChain retriever for RAGLineage with preserved provenance and opt-in LangSmi… |
+| 2026-11-29 20:04:28 | [rekor_monitor_nmt8347](https://pypi.org/project/rekor_monitor_nmt8347/) | 0.1.0 | Neil Thakur | 24.4 kB | This is the rekor monitor library developed for assignments 1, 2, and 4 of NYU… |
+| 2026-11-29 20:04:58 | [langchain-flagsmith](https://pypi.org/project/langchain-flagsmith/) | 0.1.0 |  | 118.0 kB | Flagsmith integration for LangChain: control an agent's model, prompt, tools an… |
+| 2026-11-29 20:05:41 | [checkout-capsule](https://pypi.org/project/checkout-capsule/) | 0.1.0 |  | 15.5 kB | Carry a Git commit, its pinned submodules, and LFS files in one verifiable offl… |
+| 2026-11-29 20:06:33 | [narabi-orm](https://pypi.org/project/narabi-orm/) | 0.1.0 |  | 281.7 kB | An asynchronous Active Record ORM for Python. |
+| 2026-11-29 20:06:38 | [bloodport](https://pypi.org/project/bloodport/) | 0.1.0 |  | 309.8 kB | Local-first converter from NIHBT Hanoi blood donor result PDFs to FHIR R4B, NDJ… |
+| 2026-11-29 20:06:39 | [geodms-mcp](https://pypi.org/project/geodms-mcp/) | 20.30.0 |  | 27.1 kB | An MCP server that gives AI agents GeoDMS as typed tools: load a configuration,… |
+| 2026-11-29 20:11:52 | [xdsl-quantum](https://pypi.org/project/xdsl-quantum/) | 0.1.0 | Sasha Lopoukhine <sasha@lopou… | 119.6 kB | Utilities for quantum compilers. |
+| 2026-11-29 20:11:53 | [bearscan](https://pypi.org/project/bearscan/) | 0.1.0 | Cristhian Zanforlin Lousa | 337.8 kB | Defensive AppSec scanner for code and staging environments you own, mapped to O… |
+| 2026-11-29 20:12:27 | [pressjet](https://pypi.org/project/pressjet/) | 0.1.0b2 | Tony Santana | 19.2 MB | Official Python SDK for Pressjet, an open PDF rendering service. |
+| 2026-11-29 20:16:05 | [aix-mcp](https://pypi.org/project/aix-mcp/) | 0.2.0 | The aix-mcp authors | 428.8 kB | Read-only MCP server for the AIX guest OS: storage, multipath, VIOS and perform… |
