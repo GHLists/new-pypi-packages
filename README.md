@@ -8,39 +8,42 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 05:19 UTC
+## Latest list — 2026-11-29 06:21 UTC
 
-New packages created between 2026-11-29 04:20 UTC and 2026-11-29 05:19 UTC.
+New packages created between 2026-11-29 05:19 UTC and 2026-11-29 06:21 UTC.
 
-[Full CSV](data/new-packages-2026-11-29T05-19-20-791473Z.csv)
+[Full CSV](data/new-packages-2026-11-29T06-21-01-490395Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-11-29 04:20:57 | [pyamcos](https://pypi.org/project/pyamcos/) | 1.0.0 | Martial Ren | 12.0 MB | American option pricing and implied volatility by the COS method, with discrete… |
-| 2026-11-29 04:21:04 | [student-heart-study](https://pypi.org/project/student-heart-study/) | 1.0.0 | student-heart-study | 22.1 kB | 基于 ACPs-SDK 的学业压力双智能体：StudyPressureAgent 与学生文字对话并记录，发现考前焦虑/拖延/学习内耗等心理问题后，通过 AIP… |
-| 2026-11-29 04:23:06 | [ftern](https://pypi.org/project/ftern/) | 0.1.0 | Arsalan Pardesi | 125.8 MB | An exact finance engine for FP&A: dimensional driver models, ledger, three stat… |
-| 2026-11-29 04:26:09 | [hazardfuse](https://pypi.org/project/hazardfuse/) | 0.1.0 | Salman Karim <salmankarim@vt.… | 51.6 kB | Hazard-index-guided band attention and spatial embedding fusion for mapping lea… |
-| 2026-11-29 04:30:47 | [lagrangian-gradient-regression](https://pypi.org/project/lagrangian-gradient-regression/) | 0.1.0 | Tanner Harms | 514.8 kB | Lagrangian Gradient Regression for the detection of Lagrangian Coherent Structu… |
-| 2026-11-29 04:39:43 | [telescopic](https://pypi.org/project/telescopic/) | 0.1.0 | Joshua S. Speagle | 467.1 kB | Unbiased Markov chain Monte Carlo with coupled chains and telescoping sums |
-| 2026-11-29 04:46:38 | [ingush-text](https://pypi.org/project/ingush-text/) | 0.1.0 | Yunus Akhilgov | 107.8 kB | Text normalization, palochka repair, tokenization, alphabet utilities, translit… |
-| 2026-11-29 04:47:34 | [aetherflow-ai](https://pypi.org/project/aetherflow-ai/) | 0.2.0 |  | 3.7 MB | 统一深度学习基础设施：统一前端 IR + 可插拔后端插件 |
-| 2026-11-29 04:47:56 | [fragment-uz](https://pypi.org/project/fragment-uz/) | 1.0.1 | Fragment API | 5.2 kB | Renamed to fragment-api. Installing this package installs fragment-api. |
-| 2026-11-29 04:48:37 | [kweo](https://pypi.org/project/kweo/) | 5.0.0.post1 | kweo.ai | 33.0 kB | Drive your real, signed-in kweo browser and use your own AI from Python — pages… |
-| 2026-11-29 04:48:53 | [aipass-agent](https://pypi.org/project/aipass-agent/) | 0.0.1 | AIPass | 2.2 kB | Reserved for the AIPass project: agent, as a standalone package. Code arrives w… |
-| 2026-11-29 04:49:35 | [fragment-api](https://pypi.org/project/fragment-api/) | 1.0.0 | Fragment API | 28.9 kB | Python client for the Fragment API (fragment-api.uz): buy Telegram Stars and Pr… |
-| 2026-11-29 04:50:18 | [calculatrice-tamdjo](https://pypi.org/project/calculatrice-tamdjo/) | 1.0.0 | Tamdjo Sob Franck | 7.7 kB | calculatrice et fonction mathématiques simples |
-| 2026-11-29 04:50:30 | [aipass-playground](https://pypi.org/project/aipass-playground/) | 0.0.1 | AIPass | 2.1 kB | Reserved for the AIPass project. Code arrives with 0.1.0. |
-| 2026-11-29 04:51:09 | [jdai](https://pypi.org/project/jdai/) | 0.1.0 | Qianqian Fang | 18.1 MB | Fast JSON, BJData, UBJSON and MessagePack I/O with JData annotations (numpy arr… |
-| 2026-11-29 04:51:13 | [wifi-server](https://pypi.org/project/wifi-server/) | 1.0.0 | Aquilesinho | 13.8 kB | Simple LAN communication for Python multiplayer projects |
-| 2026-11-29 04:55:18 | [dataspoof-mlpilot-agents](https://pypi.org/project/dataspoof-mlpilot-agents/) | 2.4.0 |  | 3.1 kB | MLPilot agents: LLM-assisted goals, narratives and categorical fixes (Claude) |
-| 2026-11-29 04:55:19 | [dataspoof-mlpilot-audio](https://pypi.org/project/dataspoof-mlpilot-audio/) | 2.4.0 |  | 3.1 kB | MLPilot audio: Audio: FLAC / OGG / MP3 decoding (WAV is built in), quality, fea… |
-| 2026-11-29 04:55:20 | [dataspoof-mlpilot-core](https://pypi.org/project/dataspoof-mlpilot-core/) | 2.4.0 |  | 3.1 kB | MLPilot core: Pipelines, cleaning steps, data quality, contracts, registry, lin… |
-| 2026-11-29 04:55:21 | [dataspoof-mlpilot-hub](https://pypi.org/project/dataspoof-mlpilot-hub/) | 2.4.0 |  | 3.0 kB | MLPilot hub: The MLPilot Hub / Command Center web platform |
-| 2026-11-29 04:56:59 | [fireman](https://pypi.org/project/fireman/) | 0.1.0 | Jayant Raizada | 179.5 kB | Find shadowed, redundant, correlated and generalizing rules in firewall policie… |
-| 2026-11-29 05:02:31 | [stagehands](https://pypi.org/project/stagehands/) | 0.2.0 |  | 275.0 kB | Manage coding agents across repositories and resume their native conversations. |
-| 2026-11-29 05:06:16 | [ledgercrossing](https://pypi.org/project/ledgercrossing/) | 0.1.0 | LedgerCrossing (EFFIQUEST, LL… | 26.2 kB | QuickBooks Desktop API client: send qbXML to QuickBooks Desktop over HTTP throu… |
-| 2026-11-29 05:06:59 | [req-tfidf](https://pypi.org/project/req-tfidf/) | 0.1.1 | Umer Tanveer <umertanveer@exa… | 25.7 kB | A Domain-Adapted TF-IDF Vectorizer for Software Requirements Engineering ground… |
-| 2026-11-29 05:14:08 | [ontral-boundary-mcp](https://pypi.org/project/ontral-boundary-mcp/) | 1.0.0 | Ontral Boundary contributors | 3.6 MB | Environment-integrity MCP server and CLI for agentic RL and evaluation environm… |
-| 2026-11-29 05:14:11 | [fragment-api-sdk](https://pypi.org/project/fragment-api-sdk/) | 0.1.0 | MBOX Community | 15.9 kB | Fragment API Python SDK — Telegram Stars & Premium with local signing (your see… |
-| 2026-11-29 05:16:20 | [schooldistrictrfp](https://pypi.org/project/schooldistrictrfp/) | 1.0.0 | Alpha Quantum | 51.5 kB | Python client for the SchoolDistrictRFP.com REST API with school district contr… |
-| 2026-11-29 05:18:58 | [agent-semantic-layer](https://pypi.org/project/agent-semantic-layer/) | 0.0.1 |  | 2.4 MB | A semantic layer that connects business knowledge to structured, controlled dat… |
+| 2026-11-29 05:21:08 | [rag-ingestion-preflight](https://pypi.org/project/rag-ingestion-preflight/) | 0.1.0 | Shyam Sundar Domakonda | 199.4 kB | Validate RAG source completeness, embeddings, and safe document re-ingestion |
+| 2026-11-29 05:22:13 | [codapact-jira](https://pypi.org/project/codapact-jira/) | 0.1.0 | Mike Hill | 1.6 MB | Typed Python client and `codapact-jira` CLI for the Jira Cloud platform REST AP… |
+| 2026-11-29 05:22:50 | [gxtb-rs-python](https://pypi.org/project/gxtb-rs-python/) | 0.5.2 | ss0832 <highlighty876@gmail.c… | 41.1 MB | Python bindings and CLI for gxtb-rs, an independent Rust implementation of the… |
+| 2026-11-29 05:24:40 | [shapeof](https://pypi.org/project/shapeof/) | 0.0.1 |  | 3.7 kB | An architecture view of a codebase, for people who do not read its code. Early… |
+| 2026-11-29 05:28:54 | [agent-handbook](https://pypi.org/project/agent-handbook/) | 1.6.0 | Xwh630 <hi@xwh630.dev> | 424.0 kB | AI Agent 实战手册命令行工具：一行命令给任何 Agent 项目做 Harness 五支柱体检 + 31 章全文检索 + 项目脚手架 |
+| 2026-11-29 05:29:16 | [rhscope](https://pypi.org/project/rhscope/) | 0.1.0 | rhscope contributors | 315.4 kB | Activation probes for reward hacking in LLM RL post-training. |
+| 2026-11-29 05:29:31 | [toolspotter](https://pypi.org/project/toolspotter/) | 0.1.0 | Akshraj Chavda | 319.7 kB | Intelligent tool router: filters a large enterprise tool catalog down to a smal… |
+| 2026-11-29 05:31:37 | [budgetdex](https://pypi.org/project/budgetdex/) | 0.0.2 |  | 408.3 kB | Local, LLM-free index over personal documents that returns search results packe… |
+| 2026-11-29 05:34:14 | [mcp-toolcall-policy](https://pypi.org/project/mcp-toolcall-policy/) | 0.1.0 |  | 60.4 kB | An execution-free policy decision engine for MCP tool calls, with a Claude Code… |
+| 2026-11-29 05:35:20 | [mcp-toolcall-policy-mcp](https://pypi.org/project/mcp-toolcall-policy-mcp/) | 0.1.0 |  | 14.5 kB | An MCP server for authoring and testing mcp-toolcall-policy policies from paste… |
+| 2026-11-29 05:42:48 | [pentrep](https://pypi.org/project/pentrep/) | 0.1.0 | Rayhan212 | 1.7 MB | Turn findings.yaml into professional pentest reports (HTML, PDF, Markdown) with… |
+| 2026-11-29 05:46:29 | [eggfuse](https://pypi.org/project/eggfuse/) | 0.2.1 |  | 95.5 kB | Native-verified e-graph saturation with PyTorch Cell Completion |
+| 2026-11-29 05:49:19 | [py-l5x](https://pypi.org/project/py-l5x/) | 0.5.2 |  | 603.2 kB | Parse Rockwell Automation L5X project files into a hierarchical Python object m… |
+| 2026-11-29 05:51:15 | [carnatic-practice](https://pypi.org/project/carnatic-practice/) | 0.1.1 | Baiju Muthukadan | 48.6 kB | An offline pitch-practice companion for Carnatic music learners |
+| 2026-11-29 05:51:22 | [langchain-verdo](https://pypi.org/project/langchain-verdo/) | 0.1.0 | Verdo | 31.0 kB | LangChain tools for Verdo: structured team decisions with deadlines, routing an… |
+| 2026-11-29 05:52:24 | [autogen-verdo](https://pypi.org/project/autogen-verdo/) | 0.1.0 | Verdo | 18.4 kB | AutoGen tools for Verdo: structured team decisions with deadlines, routing and… |
+| 2026-11-29 05:53:18 | [tfbrief](https://pypi.org/project/tfbrief/) | 0.1.4 | infroware | 26.0 kB | Human-readable Terraform plan output for CI — format terraform show -json into… |
+| 2026-11-29 05:54:59 | [iqd2rad](https://pypi.org/project/iqd2rad/) | 0.1.0 |  | 422.9 kB | Intrinsic Quantization Difficulty analysis and Ranking-Aware Distillation for m… |
+| 2026-11-29 05:55:14 | [tet-nha-ba-hoan](https://pypi.org/project/tet-nha-ba-hoan/) | 1.2.33 |  | 5.9 kB | Phat video mau sac that tren Windows CMD |
+| 2026-11-29 06:03:48 | [host-headroom](https://pypi.org/project/host-headroom/) | 1.2.0 |  | 151.3 kB | Is there room for another AI coding agent on this machine? Read-only. |
+| 2026-11-29 06:04:44 | [alcyone-prose-lint](https://pypi.org/project/alcyone-prose-lint/) | 0.1.1 | Alcyone <alcyonecraft@users.n… | 10.0 kB | Zero-dependency deterministic CLI to catch LLM prose clichés, leftover placehol… |
+| 2026-11-29 06:05:39 | [multisig](https://pypi.org/project/multisig/) | 0.1.0 | multisig contributors | 217.0 kB | Offline multisig escrow for Bitcoin, EVM, and Monero |
+| 2026-11-29 06:07:51 | [keln-sdk](https://pypi.org/project/keln-sdk/) | 0.1.0 | Keln <support@keln.ai> | 174.5 kB | The Keln SDK for Python: inference, web search and isolated Linux sandboxes, sy… |
+| 2026-11-29 06:08:40 | [lfx-acedatacloud-acemusic](https://pypi.org/project/lfx-acedatacloud-acemusic/) | 0.1.5 | Ace Data Cloud <dev@acedata.c… | 45.5 kB | ACE Music by Ace Data Cloud: generation and same-task retrieval for Langflow |
+| 2026-11-29 06:10:55 | [deppeek](https://pypi.org/project/deppeek/) | 0.20261129.1 | ieymse | 9.1 kB | Peek into package manifests and print a dependency summary. |
+| 2026-11-29 06:15:33 | [sparephone](https://pypi.org/project/sparephone/) | 0.0.1 | sparephone contributors | 2.4 kB | Give your spare phone to your agent. Placeholder; the first release is in prepa… |
+| 2026-11-29 06:15:38 | [sparephone-mcp](https://pypi.org/project/sparephone-mcp/) | 0.0.1 | sparephone contributors | 2.5 kB | Give your spare phone to your agent. Placeholder; the first release is in prepa… |
+| 2026-11-29 06:16:31 | [nextpyp-client](https://pypi.org/project/nextpyp-client/) | 2.2.0 | Jeff Martin <jeff@cuchazinter… | 293.8 kB | Python client for the nextPYP cryo-EM/ET website: projects, sessions, and real-… |
+| 2026-11-29 06:17:52 | [nextpyp-mcp](https://pypi.org/project/nextpyp-mcp/) | 0.1.0 |  | 134.9 kB | MCP server for nextPYP: let AI assistants check, change, and run your cryo-EM/E… |
+| 2026-11-29 06:18:31 | [interlock-ai](https://pypi.org/project/interlock-ai/) | 0.1.1 |  | 436.8 kB | Interlock SDK and CLI: capture OpenAI and Anthropic calls with one command. |
+| 2026-11-29 06:20:48 | [querygate-spark](https://pypi.org/project/querygate-spark/) | 0.4.3 | Vishal Chaurasia | 95.6 kB | Check Spark SQL before it runs: a SQLGlot parser, deterministic rules for runti… |
