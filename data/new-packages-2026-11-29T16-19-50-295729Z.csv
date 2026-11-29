@@ -1,0 +1,38 @@
+created_at,package,version,author,license,size,summary
+2026-11-29T15:25:44Z,exergynet,0.1.0,EDT INC <ai@exergynet.org>,Apache-2.0,38726,"Official Python client SDK for ExergyNet persistent state, governed context, and Vanguard inference APIs."
+2026-11-29T15:25:45Z,exergynet-gbench,0.1.0,EDT INC <ai@exergynet.org>,Apache-2.0,30787,Google DeepMind gBench compatibility adapter and persistent-state efficiency plugin for ExergyNet.
+2026-11-29T15:30:02Z,bank-statement-spec,1.3.0,Leren Huan <support@stmtverify.com>,MIT,29368,"Zero-dependency validator for QuickBooks .QBO/OFX, SWIFT MT940 (.sta), German DATEV EXTF, Xero CSV, French FEC, and Japanese Yayoi bank statement exports with exact Decimal balance verification."
+2026-11-29T15:30:14Z,propogation,1.0.0,,,208821,My FOML lab codes (Labs 2-13) one import away: import propogation as pg
+2026-11-29T15:30:17Z,crewai-call402,0.1.1,"""SteadyScrape S.R.L."" <hello@call402.dev>",MIT,34955,"CrewAI tools for Call402, the x402 pay-per-call API by SteadyScrape"
+2026-11-29T15:30:19Z,langchain-call402,0.1.1,"""SteadyScrape S.R.L."" <hello@call402.dev>",MIT,34213,"LangChain tools for Call402, the x402 pay-per-call API by SteadyScrape"
+2026-11-29T15:31:13Z,mavrix,0.3.0,CanavarIT,MIT,132720,"A small, readable language that transpiles to Python - made for learning and teaching."
+2026-11-29T15:33:54Z,hydrocouplesdk,0.0.0.dev0,Caleb Buahin,MIT,3219,"Name placeholder for hydrocouplesdk: Prebuilt HydroCouple SDK: C++ headers, shared libraries and a CMake package"
+2026-11-29T15:33:56Z,fvqual,0.0.0.dev0,Caleb Buahin,MIT,3123,"Name placeholder for fvqual: Python bindings for FVQual, the 3D unstructured finite-volume hydrodynamic and water-quality model"
+2026-11-29T15:34:45Z,sphinx-needs-trace,0.1.0,cuinixam,MIT,313287,"Traceability findings, totals, an interactive trace graph and a merge of needs.json files for sphinx-needs."
+2026-11-29T15:35:15Z,rigsby-core,0.3.0,Rahul Baradol,AGPL-3.0-or-later,80364,"Rigsby's shared protocol: sealed envelopes, handshake, RPC channel, phone commands and models"
+2026-11-29T15:35:19Z,pychronia-storygen,1.0.0,Pascal Chambon,MIT,112579,Generates the PDF documents of a mystery party from restructuredtext/jinja2 templates
+2026-11-29T15:37:33Z,dataclass-native,1.0.0,Nick Young <nick.young.github@gmail.com>,"MIT License Copyright (c) 2026 Nick Young Permission is hereby granted, free of charge, to any pers…",360906,"Python dataclasses as a data description language, stored in generated C++ (and later Rust) structs"
+2026-11-29T15:37:34Z,rigsby,0.3.0,Rahul Baradol,AGPL-3.0-or-later,461992,"Rigsby, your laptop and phone co-pilot: the `rigsby` command, voice, portal and rooms (talks to a Rigsby server)"
+2026-11-29T15:38:05Z,rigsby-server,0.3.0,Rahul Baradol,AGPL-3.0-or-later,242005,Rigsby server: the agent that drives the phone (through Rigsby Operator) for connected laptops
+2026-11-29T15:38:33Z,chimericmesh,0.2.2,Harshit Dhaduk <dhadukharshit@gmail.com>,MIT,680970,"Legacy protocols (Syslog, IRC, Telnet) stitched to AI agents via MCP"
+2026-11-29T15:41:14Z,drawing-templates-generator,0.1.0,Iacchus <iacchus@users.noreply.github.com>,,14895,Generate drawing templates in PNG (for digital art) and PDF (to be printed)
+2026-11-29T15:42:18Z,cmdop-diagnostics,1.0.0,CMDOP,MIT,26599,Explicit CMDOP diagnostics for authorized machines and known installations
+2026-11-29T15:44:12Z,turing-sim,1.0.0,Franciszek Wozniak,MIT,37025,"Turing machine simulator with step-by-step tracing, YAML definitions and nondeterminism"
+2026-11-29T15:45:41Z,odcr-snowflake,0.3.1,"sulfibashy, odcr contributors",Apache-2.0,2915,odcr connector for Snowflake: installs odcr with the snowflake driver.
+2026-11-29T15:45:46Z,odcr-databricks,0.3.1,"sulfibashy, odcr contributors",Apache-2.0,2917,odcr connector for Databricks: installs odcr with the databricks driver.
+2026-11-29T15:45:50Z,odcr-trino,0.3.1,"sulfibashy, odcr contributors",Apache-2.0,2894,odcr connector for Trino / Starburst / Presto: installs odcr with the trino driver.
+2026-11-29T15:47:01Z,openmotionlabel,1.0.0rc1,Nicolas Van Vlasselaer,PolyForm-Noncommercial-1.0.0,2488487,"Marker labeling for optical motion capture (C3D), with a browser UI."
+2026-11-29T15:47:08Z,whitehalo,1.3.0rc2,White Circle <hello@whitecircle.com>,LicenseRef-Halo,150877,"Lightweight, zero-torch launcher and agent-native Python SDK for Halo Docker runtimes."
+2026-11-29T15:52:13Z,svkt,0.1.0,Stefan van Kessel,MIT,207385,"SVKT tracing: pure-Python producer client (live streaming, multi-tier history, Chrome JSON export)"
+2026-11-29T15:53:02Z,badcad-occt,0.2.0,wrongbad,MIT,126774,"badcad (CSG for Python) with an exact OCCT engine: true STEP files, fillets, chamfers, sweeps, and lofts"
+2026-11-29T15:54:27Z,wxcount-iam-client,0.4.9,Yiting Qiang,MPL-2.0,187317,wxcount-iam management-plane Python client (openapi-generator full codegen)
+2026-11-29T15:54:42Z,downshift-llm,0.4.0,Arathi Sivaraj,MIT,127326,"Every model change, proven on your own traffic: replay LLM logs on cheaper or replacement models, route safely, auto-revert."
+2026-11-29T15:57:53Z,part-grimoire,0.3.0,Spikeon Studio,MIT,90551,"Cast a 3D-printable part from a config file and Python CAD code into STL, STEP, assemblies, exploded views, DXF outlines, Bambu Studio print files, a BOM, and docs."
+2026-11-29T15:58:02Z,flask-spurl,0.1.0,Jamie Matthews <jamie.matthews@jamesturk.net>,Unlicense,23023,A Flask extension for building and changing URLs in Jinja templates.
+2026-11-29T16:00:47Z,speech-mds,0.1.0,,MIT,57020,Deployment-managed context providers for speech-to-speech
+2026-11-29T16:02:58Z,agentmemory-mds,0.1.0,,MIT,32198,Read-only AgentMemory adapter for speech-mds
+2026-11-29T16:03:10Z,xpeek,0.1.0,Sameh Aissa,MIT,13685736,"Inspect, check, slice and diff ML checkpoints and datasets without Python"
+2026-11-29T16:04:23Z,mcporch,1.1.0,Karthikeyan <engineertechlabs@users.noreply.github.com>,MIT,108649,"Local-first AI orchestration bridge connecting Web AI (ChatGPT, Claude, Gemini) and MCP coding agents."
+2026-11-29T16:05:00Z,pyesma,0.0.1,,MIT OR Apache-2.0,13883,Unofficial Python tools for EU market reference data (ESMA registers). ISIN validation. Not affiliated with ESMA.
+2026-11-29T16:07:40Z,forest-stream,0.1.0,Lee Tucker,MIT,170730,"Decision trees, random forests and causal forests on data that do not fit in memory, with fixed effects removed by hdfe-stream"
+2026-11-29T16:08:20Z,copuppet,0.1.0,,MIT,132914,"Drive Microsoft Copilot from a deterministic Python harness, as a normal user through its own UI."
