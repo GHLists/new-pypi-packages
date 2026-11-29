@@ -1,0 +1,29 @@
+created_at,package,version,author,license,size,summary
+2026-11-29T04:20:57Z,pyamcos,1.0.0,Martial Ren,MIT,11986294,"American option pricing and implied volatility by the COS method, with discrete dividends (Cython)"
+2026-11-29T04:21:04Z,student-heart-study,1.0.0,student-heart-study,MIT,22057,基于 ACPs-SDK 的学业压力双智能体：StudyPressureAgent 与学生文字对话并记录，发现考前焦虑/拖延/学习内耗等心理问题后，通过 AIP RPC 移交 AnxietyReliefAgent 做呼吸调节、担忧清单梳理与简单建议
+2026-11-29T04:23:06Z,ftern,0.1.0,Arsalan Pardesi,,125802637,"An exact finance engine for FP&A: dimensional driver models, ledger, three statements, FX and consolidation."
+2026-11-29T04:26:09Z,hazardfuse,0.1.0,Salman Karim <salmankarim@vt.edu>,MIT,51565,Hazard-index-guided band attention and spatial embedding fusion for mapping leached-metal-associated hazard from satellite and geospatial data
+2026-11-29T04:30:47Z,lagrangian-gradient-regression,0.1.0,Tanner Harms,MIT,514831,Lagrangian Gradient Regression for the detection of Lagrangian Coherent Structures from sparse trajectory data.
+2026-11-29T04:39:43Z,telescopic,0.1.0,Joshua S. Speagle,MIT,467078,Unbiased Markov chain Monte Carlo with coupled chains and telescoping sums
+2026-11-29T04:46:38Z,ingush-text,0.1.0,Yunus Akhilgov,MIT,107813,"Text normalization, palochka repair, tokenization, alphabet utilities, transliteration, and vigesimal numerals for Ingush (inh)"
+2026-11-29T04:47:34Z,aetherflow-ai,0.2.0,,Apache-2.0,3677902,统一深度学习基础设施：统一前端 IR + 可插拔后端插件
+2026-11-29T04:47:56Z,fragment-uz,1.0.1,Fragment API,MIT,5188,Renamed to fragment-api. Installing this package installs fragment-api.
+2026-11-29T04:48:37Z,kweo,5.0.0.post1,kweo.ai,Apache-2.0,33010,"Drive your real, signed-in kweo browser and use your own AI from Python — pages, forms, agents, an OpenAI-compatible endpoint, LangChain tools."
+2026-11-29T04:48:53Z,aipass-agent,0.0.1,AIPass,MIT,2179,"Reserved for the AIPass project: agent, as a standalone package. Code arrives with 0.1.0."
+2026-11-29T04:49:35Z,fragment-api,1.0.0,Fragment API,MIT,28866,Python client for the Fragment API (fragment-api.uz): buy Telegram Stars and Premium from your bot.
+2026-11-29T04:50:18Z,calculatrice-tamdjo,1.0.0,Tamdjo Sob Franck,MIT,7695,calculatrice et fonction mathématiques simples
+2026-11-29T04:50:30Z,aipass-playground,0.0.1,AIPass,MIT,2114,Reserved for the AIPass project. Code arrives with 0.1.0.
+2026-11-29T04:51:09Z,jdai,0.1.0,Qianqian Fang,BSD-3-Clause OR GPL-3.0-or-later,18133263,"Fast JSON, BJData, UBJSON and MessagePack I/O with JData annotations (numpy arrays, compression)"
+2026-11-29T04:51:13Z,wifi-server,1.0.0,Aquilesinho,MIT,13768,Simple LAN communication for Python multiplayer projects
+2026-11-29T04:55:18Z,dataspoof-mlpilot-agents,2.4.0,,MIT,3052,"MLPilot agents: LLM-assisted goals, narratives and categorical fixes (Claude)"
+2026-11-29T04:55:19Z,dataspoof-mlpilot-audio,2.4.0,,MIT,3056,"MLPilot audio: Audio: FLAC / OGG / MP3 decoding (WAV is built in), quality, features"
+2026-11-29T04:55:20Z,dataspoof-mlpilot-core,2.4.0,,MIT,3065,"MLPilot core: Pipelines, cleaning steps, data quality, contracts, registry, lineage, orchestration engine, domain intelligence"
+2026-11-29T04:55:21Z,dataspoof-mlpilot-hub,2.4.0,,MIT,2976,MLPilot hub: The MLPilot Hub / Command Center web platform
+2026-11-29T04:56:59Z,fireman,0.1.0,Jayant Raizada,AGPL-3.0-only,179539,"Find shadowed, redundant, correlated and generalizing rules in firewall policies, and where new rules belong. Based on the FIREMAN paper."
+2026-11-29T05:02:31Z,stagehands,0.2.0,,MIT,275019,Manage coding agents across repositories and resume their native conversations.
+2026-11-29T05:06:16Z,ledgercrossing,0.1.0,"LedgerCrossing (EFFIQUEST, LLC)",MIT,26222,"QuickBooks Desktop API client: send qbXML to QuickBooks Desktop over HTTP through LedgerCrossing, with no Web Connector."
+2026-11-29T05:06:59Z,req-tfidf,0.1.1,Umer Tanveer <umertanveer@example.com>,MIT,25722,A Domain-Adapted TF-IDF Vectorizer for Software Requirements Engineering grounded in ISO/IEC 25010
+2026-11-29T05:14:08Z,ontral-boundary-mcp,1.0.0,Ontral Boundary contributors,Apache-2.0,3588007,Environment-integrity MCP server and CLI for agentic RL and evaluation environments
+2026-11-29T05:14:11Z,fragment-api-sdk,0.1.0,MBOX Community,MIT,15942,Fragment API Python SDK — Telegram Stars & Premium with local signing (your seed never leaves your server)
+2026-11-29T05:16:20Z,schooldistrictrfp,1.0.0,Alpha Quantum,MIT,51538,"Python client for the SchoolDistrictRFP.com REST API with school district contract items, renewal dates, Form 1295 certificates, suppliers, districts and board agendas."
+2026-11-29T05:18:58Z,agent-semantic-layer,0.0.1,,MIT,2426801,"A semantic layer that connects business knowledge to structured, controlled data access for AI agents and applications."
