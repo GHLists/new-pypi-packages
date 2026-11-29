@@ -1,0 +1,44 @@
+created_at,package,version,author,license,size,summary
+2026-11-29T21:19:20Z,meanflux,0.0.1,MeanFlux contributors,MIT,10141,A PyTorch library for mean field games of supply chains and the shortage risk they imply.
+2026-11-29T21:19:38Z,research-sources,0.2.0,Samuel Zhang,MIT,257311,"Read-only research sources (X, Reddit, Hacker News, YouTube, LinkedIn and App Store reviews) for agents, as one JSON CLI"
+2026-11-29T21:19:51Z,pytest-regsmart,0.9.3,leticosta4 <leticiacostaoa@gmail.com>,GPL-2.0-or-later,166130,A Pytest plugin for faster fault detection via regression test prioritization and selection.
+2026-11-29T21:20:18Z,bbgt-qec,1.0.0,Matthias Asare-Darko <drl@darkonresearch.org>,MIT,28224,"[[120, 8, 3]] Chiral Double-Cover (2 x A_5 = I*) QEC Engine, TTB3-Bridge (5ns RTL), q=0.5 Instanton Predictor & PennyLane Backend"
+2026-11-29T21:21:18Z,ansicell,0.0.1,Lon Lundgren,Apache-2.0,14755,Initial project package for ansicell while the production libraries are prepared.
+2026-11-29T21:22:29Z,skimp,0.1.1,,Apache-2.0,365059,"Local, privacy-first CLI profiler for OpenTelemetry and MLflow AI agent traces."
+2026-11-29T21:23:50Z,uk-open-data,0.2.0a1,,Apache-2.0,510707,"UK open data in Python for civil society, from charities and community groups to researchers and students"
+2026-11-29T21:24:02Z,rgsaddle,0.7.0,Rohit Goswami <rgoswami@ieee.org>,MIT,127111658,ASE image surface and the rgsaddle status map.
+2026-11-29T21:24:45Z,pyxoms,0.1.2,Enzo Drovandi,MIT OR Apache-2.0,17507847,Unofficial Rust-powered Python market data client compatible with Primary API / xOMS.
+2026-11-29T21:26:47Z,bbgt-guarded-cnn,1.0.0,Matthias Asare-Darko <drl@darkonresearch.org>,MIT,5255,Guarded 3D-CNN Pre-Decoding: Topological Safety Framework & Gross-Pitaevskii Phase-Stiffness Bounds
+2026-11-29T21:26:55Z,bbgt-gem-maxwell-vlbi-pipeline,1.0.0,Matthias Asare-Darko <drl@darkonresearch.org>,MIT,24578,BBGT Gravitoelectromagnetic (GEM) Maxwell-VLBI Observables & Ring-Shadow Pipeline
+2026-11-29T21:27:04Z,ttb-qos-qpu,1.0.0,Matthias Asare-Darko <drl@darkonresearch.org>,MIT,4427,Ternary-Threaded Binary (TTB) Quantum Operating System & QPU Control Runtime
+2026-11-29T21:29:44Z,lionchief-ble,2.0.1,"Jordan Maxwell, Nat Wilson",MIT,25801,"Control Lionel LionChief Bluetooth locomotives (async, bleak)"
+2026-11-29T21:29:53Z,ulag,0.1.0a0,,Apache-2.0,538847,"Türkçe çift yönlü sesli asistan: sözü kesmeyen, araya girilebilen, konuşurken dinleyen (tek dizüstü, 8 GB GPU)"
+2026-11-29T21:30:05Z,ulag-piper,0.1.0a0,,GPL-3.0-only,37617,ulag için Piper TTS eklentisi (ayrı süreç)
+2026-11-29T21:31:57Z,py-gui-free,1.0.0,Peter Kokosharov <peter.kokosharov@gmail.com>,MIT,58964,"A small Qt (PySide6) application framework in the Turbo Vision style: application, desktop, menus, status line, dialogs, commands, panels"
+2026-11-29T21:34:52Z,skimproof,0.8.0,Bruno Volpato,MIT,686256,"Condense long technical reading into a brief that keeps its proof: every sentence is anchored, every omission is listed."
+2026-11-29T21:37:15Z,rwml,1.0.0,Yassine Baghoussi,Apache-2.0,411990,"Read-Write Machine Learning: models that change their weights and their training data together, in one training run"
+2026-11-29T21:39:13Z,pyraddose-3d-elsepa,1.0.0,Josh Dickerson <jdickerson@berkeley.edu>,AGPL-3.0-only,51928245,"ELSEPA's electron angular tables, to 20 keV for Z = 1 to 94 and to 300 keV for Z = 1 to 52, for pyRADDOSE-3D's Monte Carlo subprograms"
+2026-11-29T21:41:39Z,ownpast,0.6.0,robert.kovacs,BUSL-1.1,895991,"Ownpast: not just an agent, an agent with a past."
+2026-11-29T21:41:57Z,dserver-token-generator-plugin-oauth2,0.1.1,"Lars Pastewka <lars.pastewka@imtek.uni-freiburg.de>, ""Johannes L. Hörmann"" <johannes.laurin@gmail.c…",,52587,OAuth 2.0 token generator plugin for dserver
+2026-11-29T21:43:47Z,stablecoin-freeze-check,0.1.0,Veriql,MIT,19747,"Check if an address is frozen (blacklisted) by Tether or Circle: USDT on Ethereum and Tron, native USDC on six EVM chains. Reads the token contracts directly. Standard library only, no API key."
+2026-11-29T21:44:29Z,unboringspec,0.5.0,unboringspec contributors,MIT,7212806,Specs your brain actually wants to review. A human review experience for Spec-Driven Development.
+2026-11-29T21:44:49Z,mcmaster-epg,1.0.1,Maciej Kochanowski <maciej.kochanowski@piwet.pulawy.pl>,MIT,601472,"Eggs per gram for the McMaster method, for samples and herds: exact confidence limits, correction for egg loss, detection limits, herd fractions above EPG thresholds and survey size, with method prof…"
+2026-11-29T21:45:30Z,power-system-noise-statistics,0.1.0,,MIT,27189,Reproducible stochastic power-system waveform analysis and transient detection
+2026-11-29T21:50:00Z,callyourai-mcp,0.1.0,"""callyour.ai"" <support@callyour.ai>",MIT,92873,"MCP server for callyour.ai: let your coding agent sign up, buy credits, create talking avatars and render avatar videos"
+2026-11-29T21:50:27Z,dserver-signed-url-plugin,0.1.0,Lars Pastewka <lars.pastewka@imtek.uni-freiburg.de>,MIT,44486,dserver plugin for generating signed URLs for dataset access
+2026-11-29T21:51:34Z,pyRADDOSE-3D,0.1.0,Josh Dickerson <jdickerson@berkeley.edu>,AGPL-3.0-only,2327261,"A Python port of RADDOSE-3D, differentiable with PyTorch where installed"
+2026-11-29T21:52:56Z,punchrelay,0.1.0,PunchRelay,MIT,53423,"Client for the PunchRelay API: attendance from ZKTeco devices, devices, employees, locations, webhooks and webhook signature verification."
+2026-11-29T21:54:37Z,short-video-studio,0.2.3,ilteriskeskin,MIT,77942,"Tools for producing Reels, Shorts and TikToks from real footage: HDR to SDR, sharpest frames, safe zones, text cards, covers, rep counter, stats log."
+2026-11-29T21:58:37Z,gridpin-orchestrators,0.1.0,,Apache-2.0,19329,"Offline geocoding steps for Airflow, Dagster and Prefect with GridPin: a CSV in, the same CSV with answer columns out, no API key, no network"
+2026-11-29T21:58:48Z,us-rn-labor-market,1.0.0,Nesra Vomigarbi <data@roundlyhq.com>,MIT AND CC-BY-4.0,172360,"US registered nurse (RN) wages, employment and job outlook by state and metro area, from BLS OEWS May 2025 and 2024-34 state projections. Offline, typed, no dependencies."
+2026-11-29T22:00:10Z,gridpin-photos,0.1.0,,Apache-2.0,23171,"Captions of place for a folder of photos, offline: the GPS point in each photo, the nearest address on a GridPin file, a CSV and optional .xmp beside the photos"
+2026-11-29T22:00:26Z,calibration-proba,0.1.0,Maksim Tyurikov,MIT,103196,Probability calibration for binary and multiclass models with a scikit-learn style API.
+2026-11-29T22:01:12Z,poma-bio,1.0.0,Aurelien Pelissier <aurelien.pelissier.38@gmail.com>,MIT,288676,POMA: Probabilistic Output-Space Multimodal Alignment for Biological Foundation Models
+2026-11-29T22:01:24Z,offline-address-check,0.1.0,,Apache-2.0,24162,"Check whether a street address exists, offline: yes, maybe or no with a reason, from one file per country (no API key, no network call)"
+2026-11-29T22:01:38Z,orbitspace-sdk,0.1.0,OrbitSpace,Apache-2.0,1455111,OrbitSpace sync and async REST/SSE application SDK
+2026-11-29T22:03:03Z,sealedplan,0.1.0,Ricky Brar,Apache-2.0,96311,Reference runtime for the sealedplan plan/approve/apply/compensate contract for agent actions
+2026-11-29T22:06:04Z,moolabs-py,0.4.0,,Apache-2.0,366390,Moolabs Python SDK (moolabs-py)
+2026-11-29T22:08:26Z,sealedplan-openai-agents,0.1.0,Ricky Brar,Apache-2.0,20239,"Gate OpenAI Agents SDK tools on sealedplan: the run pauses on the plan, approval comes from the store"
+2026-11-29T22:08:42Z,openkl,0.1.0,"Aksel Aghajanyan, Aqwel AI Team",Apache-2.0,4650621,Hardware-accelerated columnar data engine
+2026-11-29T22:10:56Z,sealedplan-mcp,0.1.0,Ricky Brar,Apache-2.0,31075,"Serve sealedplan actions as MCP tools: plan, approve the plan hash, drift check, apply"
+2026-11-29T22:14:26Z,sealedplan-langgraph,0.1.0,Ricky Brar,Apache-2.0,19643,"Gate LangGraph tools on sealedplan: the plan is the interrupt, resume needs its hash"
