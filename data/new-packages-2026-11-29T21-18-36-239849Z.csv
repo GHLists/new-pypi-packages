@@ -1,0 +1,33 @@
+created_at,package,version,author,license,size,summary
+2026-11-29T20:19:49Z,autopythia,0.0.0.dev0,,Apache-2.0,2280,autopythia
+2026-11-29T20:21:10Z,boa-engine,1.0.0rc1,,GPL-3.0-only,159407,A Python game engine built on pygame-ce and SDL2
+2026-11-29T20:21:23Z,bardiyamap-sdk,0.1.0,Bardiya Map,Apache-2.0,63379,"Official Bardiya Map SDK for Python: Places, Geocoding, Directions, Matrix, Tracking and Realtime."
+2026-11-29T20:23:39Z,defender-kanbanboard,0.1.0b1,,MIT,310147,Local Kanban board that runs coding agents on tickets
+2026-11-29T20:26:19Z,panddu,1.5,,,1212504,-
+2026-11-29T20:26:48Z,redvis,0.0.1a1,Alain Mosnier <alain@wanamoon.net>,AGPL-3.0-or-later,28854,"Plain text accounting in Python, with country packs (Sweden first)."
+2026-11-29T20:26:59Z,LastPNGImagePlugin,0.1.0,,MIT,3260924,"A vibe-coded, blazingly fast PNG compressor for Pillow"
+2026-11-29T20:29:13Z,tenish-techne,0.20.0,tenish,MIT,4264648,Agentic memory and knowledge system for AI coding agents
+2026-11-29T20:32:37Z,crypto-scanner-bot,2.0.0,Adz1DoubleD,MIT,180331,"Self-hosted Telegram bot that watches new crypto tokens, audits them and can trade them from your own wallet."
+2026-11-29T20:32:38Z,tenish-liminal,0.12.0,tenish,MIT,492122,"MCP gateway — one MCP connection per agent, many backend handlers behind it"
+2026-11-29T20:32:41Z,tenish-cabal,0.5.2,tenish,MIT,1203259,Self-hosted personal agent orchestration platform
+2026-11-29T20:32:44Z,tenish-daedalus,0.10.0,tenish,MIT,860196,Agent construction kit — an agent is a directory.
+2026-11-29T20:33:26Z,mdrn-sdk,0.4.0,,MIT,64726,"The MDRN SDK for Python: SQLite, Postgres, Objects, Mail and Auth from your app's backend or a Python Worker, standard library only"
+2026-11-29T20:35:09Z,hse-lms-mcp,0.1.0,Alexey Shalaev,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",72081,"Unofficial SDK, CLI and MCP server for HSE SmartLMS (edu.hse.ru): courses, deadlines, grades, files, submissions"
+2026-11-29T20:37:47Z,slabitz,0.0.1,Jon Wright,MIT,5288549,GPU bitshuffle-ZSTD and bitshuffle-LZ4 decoder and encoder for HDF5 filter 32008
+2026-11-29T20:38:10Z,fd-workspace-mcp,0.1.2,FindDataTechnology,MIT,17594,"Collaborative dev workspace: POSIX-atomic claim/lease + shared fact tree, exposed as CLI and MCP tools."
+2026-11-29T20:38:40Z,napari-volkcell,0.1.0,VolkCell <support@volkcell.com>,MIT,11817,Count cells in the image open in napari with VolkCell; the cells come back as a labels layer
+2026-11-29T20:40:45Z,forehear,0.1.0,sagarthegreat,Apache-2.0,110741,"Look-ahead retrieval for voice agents: start RAG while the user is still talking, and measure whether it pays off."
+2026-11-29T20:43:49Z,vimod,0.1.1,Luke,Apache-2.0,23141,A minimal collection of Vision Modules
+2026-11-29T20:45:50Z,powerpoint-squircles,0.1.0,Malte Weinberg,MIT,41002,Curvature-continuous (G2) squircles for PowerPoint - the corner geometry roundRect should have had.
+2026-11-29T20:49:28Z,pcapmbo,0.0.0,,Apache-2.0,1639404,Decode raw exchange packet captures (pcap / pcap.zst) into standard market-by-order (MBO) events
+2026-11-29T20:49:43Z,pos-connect,0.1.3,Jerzy Skiba <sales@neonai.shop>,Apache-2.0,47118,Client plugin that puts an AI agent tool behind a Proof-of-Silence gate (fail-closed).
+2026-11-29T20:50:34Z,idee-fixe,0.0.1,"Machina Ratiocinatrix <machina.ratio@gmail.com>, Alexander Fedotov <alex.fedotov@aol.com>",,49130,idée fixe
+2026-11-29T20:52:27Z,ratersheet,0.1.0,Sumesh Bharathi Ramasamy,MIT,239598,"Blinded, balanced rating sheets for human evaluation of AI-generated text: assignment, a committed unblinding key, validated returns, and a methods paragraph."
+2026-11-29T20:56:20Z,np6,1.0,,,85016,
+2026-11-29T21:00:25Z,pkgtest-probe-9f3a,0.0.1,,MIT,1305,Token permission probe. Safe to ignore.
+2026-11-29T21:06:12Z,canon-cli,0.1.0,canon contributors,MIT,121809,"The rulebook, compiled: scoped, verifiable repository rules for AI agents."
+2026-11-29T21:07:20Z,corpus-callosum-ai,0.4.1,Corpus Callosum Contributors,MIT,248757,"A neuro-inspired bilateral collaboration protocol, daemon, MCP server, and plugin suite enabling two LLMs or coding agents to collaborate like two brain hemispheres."
+2026-11-29T21:09:22Z,hazelnut-gb-emu,0.1.0,,MIT,112696,A Game Boy and Game Boy Color emulator written in pure Python.
+2026-11-29T21:10:15Z,lab1-tests-polito,0.3.0,,GPL-3.0-or-later,136830,"Learn black-box and white-box testing with pytest by playing: test the Gremlin's releases from their spec, then from their code"
+2026-11-29T21:12:47Z,vulkann,0.1.0,Vinay B,LGPL-3.0-only,10249866,Vendor-agnostic deep learning on pure Vulkan compute
+2026-11-29T21:16:40Z,veloxpdf,0.1.0,,Apache-2.0,45983578,Python bindings for the VeloxPDF HTML-to-PDF renderer
