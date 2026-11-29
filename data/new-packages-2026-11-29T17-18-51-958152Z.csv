@@ -1,0 +1,48 @@
+created_at,package,version,author,license,size,summary
+2026-11-29T15:39:13Z,gossamer-browser,0.2.1,,MIT OR Apache-2.0,91586263,Optional browser_oxide renderer sidecar for gossamer
+2026-11-29T16:20:21Z,kitty-game-composer,0.2.0,Enzo Vezzaro,MIT,148133,"Kitty, the game composer: declare a retro game session in one gamecomposer.yml and run it on the local Kiri runtime"
+2026-11-29T16:20:54Z,tsrules,0.1.0,Dylan E.,LicenseRef-Proprietary,11605,Time-series boolean rule discovery engine
+2026-11-29T16:21:43Z,betterDisplay,1.0.0,SimplyWanderer,MIT,6000,A python package to add customisation to the print.
+2026-11-29T16:23:23Z,arc56-generated-mitch-31dd88dc,1.2.2026072010,mitchhall16,,60947,Generated ARC-56 Algorand smart-contract clients for mitchhall16/2birds-open.
+2026-11-29T16:24:27Z,arc56-generated-mitud-e50fdcce,1.2.2026072010,MitudruDutta,,304254,Generated ARC-56 Algorand smart-contract clients for MitudruDutta/Marlin.
+2026-11-29T16:24:55Z,chakra-convai,0.0.1,Chakra Labs,Proprietary,1272,Placeholder. This package is distributed privately by Chakra Labs.
+2026-11-29T16:25:11Z,quilletcms,1.0.0,,MIT,108014,Python SDK for the Quillet CMS delivery API.
+2026-11-29T16:25:24Z,nrumpy,0.1.0,Jayadithya Dhurwey <jayadithya.dhurwey@gmail.com>,,3934381,Strassen matrix multiplication for NumPy arrays and nested lists
+2026-11-29T16:25:31Z,arc56-generated-moch-4a770da9,1.2.2026072010,Moch-Iqbaal,,14857,Generated ARC-56 Algorand smart-contract clients for Moch-Iqbaal/E-voting_DApp.
+2026-11-29T16:25:44Z,chakra-ivr-core,0.0.1,Chakra Labs,Proprietary,1296,Placeholder. This package is distributed privately by Chakra Labs.
+2026-11-29T16:25:56Z,aas-client3.2,1.0.0rc1,Marko Ristin <marko@ristin.ch>,MIT,611070,Interact with AAS V3.2 servers over HTTP using Python.
+2026-11-29T16:26:06Z,belfirm,0.1.0,Belfirm <info@belfirm.be>,MIT,13288,"Belgian company data API (KBO/BCE): look up and search companies, and get webhooks on bankruptcy, address and other changes."
+2026-11-29T16:26:07Z,aas-testing-client3.2,1.0.0rc1,Marko Ristin <marko@ristin.ch>,MIT,221865,Test AAS V3.2 servers over HTTP against the specification using Python.
+2026-11-29T16:26:35Z,arc56-generated-moham-3d29ab1d,1.2.2026072010,mohamedevweb,,28340,Generated ARC-56 Algorand smart-contract clients for mohamedevweb/hackathon-trustai.
+2026-11-29T16:27:32Z,groundanchor,0.1.0,groundanchor Contributors,MIT,43470,Deterministic factual grounding and hallucination verification engine for AI agents and RAG
+2026-11-29T16:30:38Z,qaechi-parser,2.0.0,Taeyong Kang,Apache-2.0,99095,Evidence-first document extraction engine: every value comes with its quote and page.
+2026-11-29T16:33:17Z,simrun-bin,0.4.0,Matthias König <konigmatt@googlemail.com>,MIT,100939156,The Rust binaries of simrun: the harness of the pods and the local service.
+2026-11-29T16:34:07Z,sfsec,0.3.1,sfsec contributors,MIT,227804,Read-only Salesforce org security scanner
+2026-11-29T16:41:34Z,envchain-sops,2.0.0,Grégoire Compagnon,MIT,40160,Portable SOPS-backed environment profiles for Linux and Windows
+2026-11-29T16:44:07Z,python-pironman,0.2.0,Christoph Komenda,MIT,26659,Async Python client for the SunFounder Pironman REST API
+2026-11-29T16:44:26Z,liebreich,1.0.0,Liebreich Software <support@liebreichsoftware.com>,MIT,56632,"Zero-bloat Python SDK, CLI, and AI Agent Tool Adapters (OpenAI, Anthropic, LangChain, CrewAI) for Liebreich Software's deterministic B2B enrichment, EU compliance, and Ed25519 proof-carrying attestat…"
+2026-11-29T16:46:22Z,sound-utility,0.1.0,,,9013,Кроссплатформенный модуль для проигрывания аудиофайлов и генерации звуковых сигналов
+2026-11-29T16:50:22Z,octopus-live-wire,1.3.0,Katamba Martin,MIT,322403,OCTOPUS Live Engine - Zero-Dependency In-Memory Synchronous Workflow Runtime & Visualizer
+2026-11-29T16:56:59Z,uc30,0.1.0,Xinghua Zhao,MIT,207021,"Record-level evidence profile for a medical-device lifecycle (check, chain, export, MCP)."
+2026-11-29T16:58:00Z,mgram,0.1.0,Jonas Remmert <j.remmert@mailbox.org>,Apache-2.0,353877,"Diagrams from text files on a grid: hydraulic plans and more, with readability checks"
+2026-11-29T16:58:30Z,ninshubur,0.3.0,,AGPL-3.0-or-later,958718,"Policy-first intelligence crawler: trusted sources, declared extraction, timed suggestions."
+2026-11-29T17:01:39Z,stayset,0.1.1,Mike Hill,MIT,377937,"Windows settings that stay set: declarative, self-healing, reversible, private."
+2026-11-29T17:03:19Z,bujang,0.1.1,,MIT,795389,"Slurm job management (jobs, pipelines, scheduled jobs, agent activity) as a reusable library"
+2026-11-29T17:03:19Z,bujang-mila,0.1.1,,MIT,91414,bujang plugin: Mila cluster configuration
+2026-11-29T17:03:22Z,rigsby-atlas,0.3.0,Rahul Baradol,AGPL-3.0-or-later,331211,"Atlas: a personal, deterministic engine for road familiarity, route memory and familiarity-aware navigation (part of Rigsby)"
+2026-11-29T17:03:49Z,opencode-unlimited,0.1.0,Mithun Gowda B <mithungowda.b7411@gmail.com>,MIT License Copyright (c) 2026 Mithun Gowda B (mithungowda.b7411@gmail.com) Permission is hereby gr…,144507,"Local HTTP/HTTPS proxy for OpenCode with Tor, WARP, and direct egress lanes and automatic failover."
+2026-11-29T17:05:18Z,wipboard,0.1.0,Aayush Pokhrel,MIT,44822,A board for the repos you forgot about. Derives project state from git instead of asking you to type it.
+2026-11-29T17:06:05Z,peobf,1.0.0,gem3match-dev,MIT,20080,"Detect XOR-style obfuscation in PE sections by disassembly coverage, because Shannon entropy is blind to bijections."
+2026-11-29T17:06:11Z,playscan,0.1.0,PlayScan,MIT,21362,Python client for the PlayScan API: turn photos and PDFs of printed sheet music into MusicXML or MIDI.
+2026-11-29T17:07:05Z,loopcircuit,0.1.0,loopcircuit Contributors,MIT,33169,"Autonomous agent loop governor, circuit-breaker, and anti-thrashing engine for AI agents"
+2026-11-29T17:09:02Z,dvara-ai,0.1.0,Prasad Thorve,Apache-2.0,210974,"Lightweight AI gateway for Python: tracing, cost tracking and a local dashboard for LLM calls."
+2026-11-29T17:12:06Z,auto-mas-hsr-adapter,0.1.0,AUTO-MAS Team,AGPL-3.0-or-later,1177584,崩坏：星穹铁道的 AUTO-MAS 账号托管与双引擎编排
+2026-11-29T17:12:06Z,crawlora-yahoo-finance,0.1.0,Crawlora,MIT,68091,"Crawlora Yahoo Finance API client with 39 endpoints for quotes, market data, company information, financial statements, calendars, and chart history"
+2026-11-29T17:13:28Z,auto-mas-hsr-m7a,0.1.0,AUTO-MAS Team,AGPL-3.0-or-later,883567,三月七 engine for AUTO-MAS HSR accounts
+2026-11-29T17:13:34Z,auto-mas-hsr-sra,0.1.0,AUTO-MAS Team,AGPL-3.0-or-later,865603,SRA engine for AUTO-MAS HSR accounts
+2026-11-29T17:13:38Z,crawlora-draftkings,0.1.0,Crawlora,MIT,66021,"Crawlora DraftKings API client with 31 endpoints for public sportsbook, racing, daily fantasy, Pick6, casino, and prediction-market catalogues"
+2026-11-29T17:15:19Z,forecast-anything,0.2.0,,Apache-2.0,3972637,"Timestral, from your assistant: local time-series forecasts over MCP, with evidence you can check."
+2026-11-29T17:15:37Z,unipram,0.1.0,Lilian Aveneau,MIT,66734,"Write PRAM algorithms once; check them on a simulator, run them on threads or a GPU"
+2026-11-29T17:15:50Z,glibiq-mcp,1.0.0,Glibiq,# Glibiq Original Asset License 0.1 (DRAFT — pending legal review) - Free tier: the Stroke Rounded…,802983,Glibiq icons MCP server: let AI agents search icons and get SVG or JSX.
+2026-11-29T17:15:54Z,glibiq,1.0.0,Glibiq,# Glibiq Original Asset License 0.1 (DRAFT — pending legal review) - Free tier: the Stroke Rounded…,800527,"Glibiq icons from the command line: search 3,441 free icons and get SVG."
+2026-11-29T17:16:55Z,loongpos,0.1.1,,,169782072,"LOONG GNSS project management, native processing and result visualization"
