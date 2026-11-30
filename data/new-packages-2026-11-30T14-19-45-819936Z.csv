@@ -1,0 +1,59 @@
+created_at,package,version,author,license,size,summary
+2026-11-30T12:17:52Z,odoo-addon-mrp-production-inherit-lot,19.0.1.0.0.3,"Dixmit,Odoo Community Association (OCA)",AGPL-3,26072,Inherit the same lot on extra products
+2026-11-30T13:18:24Z,ismatch,0.1.2,,MIT,70904,Match Arabic names across spellings and scripts (محمد = Mohammed = Muhammad = מוחמד). Zero dependencies.
+2026-11-30T13:18:50Z,samename,0.1.3,,MIT,98636,"Match East Slavic personal names (Ukrainian, Russian, Belarusian) across Cyrillic, Latin romanizations and languages. Zero dependencies."
+2026-11-30T13:19:06Z,treemem-agent,0.1.2,Akshat Rai,MIT,667813,"Hierarchical, agent-writable memory for LLM agents exposed as an MCP server with an X-ray dashboard"
+2026-11-30T13:19:18Z,tradename,0.1.2,tradename contributors,MIT,142395,"Match company names across spellings, legal forms (Ltd, LLC, GmbH, S.A., ذ.م.م), abbreviations, word order and scripts. Zero dependencies."
+2026-11-30T13:20:20Z,secraft,0.1.0,guaidao2,MIT,235009,"secraft simplifies the security workflow: port scans, banners, web probing, DNS recon and credential checks as single function calls"
+2026-11-30T13:24:49Z,RePPA,0.2.0,Moloch0,MIT,1728026,Representative Partitioning with Pairwise Admissibility
+2026-11-30T13:27:52Z,minaki,0.1.0,MinakiLabs,Apache-2.0,53661,MinakiLabs command-line tools. v0.1 ships one plugin: a read-only GRUB config check (minaki grub check).
+2026-11-30T13:28:47Z,spelledout,0.2.2,,MIT,130152,"Numbers and money amounts written out in words for cheques, invoices and contracts, with the grammar right (English, Arabic). Zero dependencies."
+2026-11-30T13:28:49Z,wrongkeys,0.1.2,wrongkeys contributors,MIT,128196,"Detect and repair text typed with the wrong keyboard layout (English with Arabic, Hebrew, Russian, Ukrainian, Greek)."
+2026-11-30T13:29:02Z,blackbar-redact,0.1.2,blackbar contributors,MIT,112144,"Reversible redaction of sensitive values in text: mask before you paste, unmask the answer."
+2026-11-30T13:30:51Z,ghostglyph,0.1.2,ghostglyph contributors,MIT,101487,"Linter that finds invisible and deceptive Unicode in source code, documentation, configuration and prompt files."
+2026-11-30T13:30:59Z,quantar-enhanced,2.0.0,,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",2704033,A Python toolkit for quantum computing and physics simulations with binary/unary and built-in gate operators.
+2026-11-30T13:31:03Z,cellsafe,0.1.2,cellsafe contributors,MIT,100884,Write and check CSV files so that spreadsheet programs open them without damaging or misusing the data.
+2026-11-30T13:31:05Z,portguard-ais,1.0.0,Irmina Durlik,"MIT License Copyright (c) 2026 Irmina Durlik and Tymoteusz Miller Permission is hereby granted, fre…",99515,Explainable collision-risk alerts and vessel-encounter analytics for restricted port waters.
+2026-11-30T13:31:06Z,onelook,0.1.2,onelook contributors,MIT,103793,"Seal a blind test set, record the one run made against it, and check later whether a published number still corresponds to that code and that data."
+2026-11-30T13:32:20Z,ma-mpris-bridge,0.4.1,,MIT,61708,"Expose Music Assistant players as MPRIS media players on the Linux desktop (KDE Plasma, GNOME, …)"
+2026-11-30T13:32:21Z,ais-passage-gates,0.1.0a1,Irmina Durlik,MIT,17801,Offline virtual gate passage reconstruction from decoded AIS tracks
+2026-11-30T13:32:33Z,domdrift,0.1.0,Kite <192934406+ByKite@users.noreply.github.com>,MIT,64714,Fail-closed HTML and JSON structural contract guard with soft-block detection and <2KB redacted drift snapshots for CLI and MCP agents.
+2026-11-30T13:38:48Z,speech-denoise,1.2.1,gem3match-dev,Free for personal use; commercial licence USD 19,18163,"Remove mains hum, fan noise and hiss from speech recordings. Free for personal use. Measured on real speech: hum band drops 23.6 dB, speech band moves only 0.6 dB, overall SNR 5.0 to 14.7 dB. Tells y…"
+2026-11-30T13:42:06Z,predyce-cdo,0.1.1,Ali Jahanirahaei <ali.jahanirahaei@polito.it>,CC-BY-NC-ND-4.0,164971,Reproducible climate-indicator workflows for Euro-CORDEX and ERA5-Land data
+2026-11-30T13:42:27Z,infire,0.0.1,,,2191,Name reservation.
+2026-11-30T13:45:33Z,odoo-addon-l10n-it-edi-extension-sale,18.0.1.0.0.7,"Nextev Srl, Odoo Community Association (OCA)",AGPL-3,37045,Italy - E-invoicing - Integrazione vendite
+2026-11-30T13:45:39Z,TaxonLabel,0.0.0,Taylor Nicole Thompson,,2187,"Species-agnostic taxonomic labeling: parse, adjudicate and verify official taxonomic labels against a supplied authority. Name reservation; implementation forthcoming."
+2026-11-30T13:46:14Z,odoo-addon-dms-action,17.0.1.0.0.2,"CreuBlanca,Odoo Community Association (OCA)",AGPL-3,42215,Allow to add actions on DMS
+2026-11-30T13:46:53Z,acps-interview-simulator,1.0.0,ACPs Interview Simulator Engineering,MIT,83254,"Protocol-native multi-agent English interview simulations for global hiring and visa preparation. HR, Tech Lead and Feedback agents collaborate through AIP v2 to deliver STAR probing, role-specific f…"
+2026-11-30T13:48:00Z,septa-api,0.1.0,zackwag,MIT,361345,"Python API client for SEPTA real-time data, alerts, and schedules"
+2026-11-30T13:48:28Z,aitranscribe,0.1.0,MervinPraison,LicenseRef-Proprietary,20170,"Transcribe audio locally. The same options work from Python, the command line, and YAML."
+2026-11-30T13:48:54Z,dlccore,0.0.1,The DeepLabCut team <admin@deeplabcut.org>,LGPL-3.0-only,71266,Shared core of the DeepLabCut stack
+2026-11-30T13:49:04Z,aishorts,0.1.0,MervinPraison,LicenseRef-Proprietary,260341,"Assemble and auto-edit short-form video: footage plus separately recorded audio, images placed by anchor, text and captions burned in, and a prompt that can decide the edit"
+2026-11-30T13:49:06Z,aisocial,0.1.0,PraisonAI,LicenseRef-Proprietary,8308,Turn a YAML campaign brief into local social drafts.
+2026-11-30T13:49:36Z,sauna-planner,1.0.0,DIVELUX Inc.,MIT,73209,"Plan a sauna session: rounds, minutes per round, cool-downs and water, from the sauna type, temperature, experience and time available. No dependencies."
+2026-11-30T13:49:51Z,chrome-fingerprint-http,0.4.0,childclm,,11686390,Native HTTP client with measured ordinary Chrome Stable TLS and HTTP/2 profiles
+2026-11-30T13:52:34Z,tenet-lab,0.1.0,Andrey Isachenko,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",812100,"Tenet Lab (Small Model Lab & Tenet family): end-to-end LLM systems & applied research lab — Transformer pretraining, Lancet subspace surgery, Unslop GRPO, and FP8 survival."
+2026-11-30T13:52:40Z,triggerdev,0.1.0,Mehmet Karaoglu <mehmetkaraoglu2022@gmail.com>,MIT,35164,The first fully typed Python SDK for the Trigger.dev management API
+2026-11-30T13:53:12Z,dj-spellbook,0.1.0,,AGPL-3.0-only,54609,Render spellbook syntax on Django templates and create custom Spellblocks. Turn complex HTML into simple Markdown anyone can edit.
+2026-11-30T13:53:50Z,wakechart,0.2.0,Alex Pérez,MIT,88554,"Phase roadmaps reconstructed from git history, with an interactive Gantt viewer that AI agents keep up to date."
+2026-11-30T13:54:07Z,MacrocycleWizard,0.1.0,Qiushi Feng,MIT,151115,A comprehensive toolkit for macrocycle analysis
+2026-11-30T13:54:35Z,caught-you-looking,0.1.0,Samuel Freundel,MIT,28168,Automatic monitor focusing based on head orientation for Hyprland.
+2026-11-30T13:54:50Z,vcf-audit,0.1.1,Samson A. Olofinsae,MIT,95475,A transparent and reproducible framework for integrated quality auditing of Variant Call Format files.
+2026-11-30T13:56:05Z,fl1rd,0.5,Rene Preusker <rene.preusker@gmail.com>,BSD-3-Clause,92843,fl1rd - FCI L1c ReaDer: pure-functional toolkit for EUMETSAT MTG-FCI Level 1C rectified radiance data (numpy/scipy/netCDF4 only)
+2026-11-30T13:58:02Z,robotpy-tempo,0.9.0,,MIT OR Apache-2.0,14062202,Tempo path planning for RobotPy robot projects
+2026-11-30T13:58:44Z,konomanoasa-tree-sitter-lua,0.3.0,,MIT,41406,Tree-sitter grammar for Lua.
+2026-11-30T13:58:58Z,grippo,0.1.0,,Apache-2.0,9805826,"Parse, match and scrub data at scale: Python binding for grippo."
+2026-11-30T13:59:04Z,runapi-gpt-image-2.6,0.2.0,RunAPI <contact@runapi.ai>,Apache-2.0,17658,"RunAPI GPT Image 2.6 SDK for text-to-image and image editing workflows in JavaScript, Python, Ruby, Go, Java, and PHP"
+2026-11-30T14:02:54Z,steer-ml,0.1.0,,,24322,Live control of ML training runs
+2026-11-30T14:04:56Z,aiidalab-qe-muon,1.4.0,Miki Bonacci <miki.bonacci@psi.ch>,,153000,AiiDAlab QE plugin for muon spectroscopies.
+2026-11-30T14:06:57Z,abelfeed-coinglass,0.1.0,,MIT,8701,"Lightweight Python client & CLI for CoinGlass crypto derivatives data (Funding Rates, Open Interest, Liquidations, Long/Short, Spot RSI, Bitcoin ETFs) via Apify."
+2026-11-30T14:07:01Z,abelfeed-clickbank,0.1.0,,MIT,9249,"Lightweight Python client & CLI for ClickBank Marketplace offers (Gravity, Net EPC, Avg $/Sale, Rebill, Return Rate, Categories) via Apify."
+2026-11-30T14:07:16Z,abelfeed-jobright,0.1.0,,MIT,9490,"Lightweight Python client & CLI for Jobright.ai job listings (Salaries, Work Models, H1B Status, Apply Links, Company Funding) via Apify."
+2026-11-30T14:08:17Z,nuva-core,2.0.0b1,Syadem <developers@mesvaccins.net>,MIT,28612,"Python SDK for NUVA, the unified vaccine nomenclature"
+2026-11-30T14:12:08Z,audial-live,0.1.8,Audial <contact@audialmusic.ai>,Apache-2.0,619801,"Audial for Ableton Live: a fast MCP server that controls Ableton Live — tracks, clips, notes, devices, mixer, browser, plus audio and MIDI import and export."
+2026-11-30T14:12:20Z,WaLSAlib,1.1.0,WaLSA Team,Apache-2.0 AND GPL-3.0-only,251295,WaLSA auxiliary routines for spectroscopy and solar feature tracking.
+2026-11-30T14:12:36Z,runhealth,1.0.0,Michael Jähn,BSD-3-Clause,540993,System-health reports for HPC batch job logs
+2026-11-30T14:12:47Z,patchkori,0.1.1,Jubayer,MIT,8154540,Modular open-source bioinformatics platform for large-scale pyramidal biological imaging
+2026-11-30T14:16:54Z,pr-perfguard,0.2.0,Bekzat <intelect23235@gmail.com>,MIT,39694,CLI and GitHub Action for automated API performance regression testing in Pull Requests.
+2026-11-30T14:17:25Z,png2hexsvg,0.1.0,Salwa Azariouh <salwa.azariouh@centrale.centralelille.fr>,,526012,Convert a png picture into a hexagonal svg
+2026-11-30T14:18:41Z,konomanoasa-tree-sitter-c,0.3.0,,MIT,3113203,Tree-sitter grammar for C.
