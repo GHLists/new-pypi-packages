@@ -1,0 +1,43 @@
+created_at,package,version,author,license,size,summary
+2026-11-30T06:20:45Z,aiofindpop,0.1.0,,"MIT License Copyright (c) 2025 Gene Hand Permission is hereby granted, free of charge, to any perso…",41300,Async client for FindPop / KBD CL441 curtain lights over the local network
+2026-11-30T06:25:58Z,tdx-tw,0.1.2,Nolan,MIT,251254,臺灣運輸資料流通服務平臺（TDX）的 Python SDK
+2026-11-30T06:29:44Z,doxtr-epub-theme-aubergine,0.1.0,Jens Frey,,12725,Aubergine Sphinx EPUB3 theme featuring light/dark Aubergine palettes and seamless doxtr-theme-core integration.
+2026-11-30T06:32:06Z,mcp-jenkins-client,0.1.0,,MIT,232188,MCP server for Jenkins CI/CD integration via python-jenkins
+2026-11-30T06:34:17Z,mundi-game-sdk,0.1.4,,,48334,Run Mundi JavaScript games and Gymnasium environments from Python
+2026-11-30T06:34:48Z,waferbow,0.3.0,Kai Shek (Clayton) Qwah,Apache-2.0,274831,Multilayer thin-film stress and wafer bow prediction (Stoney and exact laminated-plate solutions)
+2026-11-30T06:36:53Z,text-to-ascii-directory,0.1.0,mhafiz87,MIT,34428,Turn plain-text path lists (or a real folder) into fancy ASCII directory trees
+2026-11-30T06:39:31Z,dataspoof-mlpilot-integrations,2.4.0,,MIT,3127,"MLPilot integrations: MLflow, DVC, Feast, AWS and Azure bridges"
+2026-11-30T06:40:11Z,groundsql,0.2.2,Aryan Sinha <aryan.sinha1212@gmail.com>,MIT,73044,"Schema-grounded, read-only Text-to-SQL agent for SQLite and PostgreSQL: repair loop, layered SQL safety, execution-accuracy evals (incl. Spider), MCP server."
+2026-11-30T06:40:17Z,dataspoof-mlpilot-multimodal,2.4.0,,MIT,3105,"MLPilot multimodal: Multimodal fusion over tables, text, images, audio and video"
+2026-11-30T06:40:27Z,ifit-ble,0.1.0,Donavan Becker,GPL-3.0-or-later,58258,"Read telemetry from iFIT (ProForm, NordicTrack) treadmills over Bluetooth LE"
+2026-11-30T06:40:55Z,dataspoof-mlpilot-serving,2.4.0,,MIT,3098,"MLPilot serving: Production serving: WSGI servers, ONNX export, safe formats, model signing"
+2026-11-30T06:41:16Z,shadpay,1.2.0,ShadPay,MIT,18494,Official Python client library for the ShadPay merchant API (/v1). All amounts are integer Rial.
+2026-11-30T06:41:36Z,dataspoof-mlpilot-tabular,2.4.0,,MIT,3118,"MLPilot tabular: Tabular data science: ingestion connectors, EDA dashboard, AutoML model families, SHAP"
+2026-11-30T06:42:08Z,vcs-cli-rajarshi,1.0.0,Rajarshi Datta,MIT,24175,A minimal Git-like version control system
+2026-11-30T06:46:43Z,rexlib-py,0.9.0a1,Peter Kokosharov <peter.kokosharov@gmail.com>,MIT,246375,"Stdlib-only building blocks for AI apps: messages, tools, providers, loop, model gateway"
+2026-11-30T06:47:05Z,vllm-sglang-tool-call-parser-debugger,0.1.0,,Apache-2.0,157164,"Find why vLLM and SGLang tool-call parsers break your AI agent's tool calls, and what to fix."
+2026-11-30T06:48:32Z,ferrynotes,1.0.11,Ferry,Proprietary,392133299,"Your Ferry sticky notes for AI agents and the command line: read, write and format notes, checklists, pictures and files from Claude, ChatGPT, Cursor, VS Code or a terminal, through MCP or the ferry…"
+2026-11-30T06:50:28Z,hfim-cli,1.15.6,HI-REST,MIT,2123194,"HFIM fault-injection controller. Drives packaged simulators (QEMU, gem5) against instrumented benchmarks and classifies the outcomes."
+2026-11-30T06:53:52Z,emberpool,0.1.0a1,Samarjit Debnath,MIT,214118,"Firecracker microVM sandboxes for AI agent code, with deny-by-default egress and a host-side audit trail that the sandboxed code cannot alter."
+2026-11-30T06:55:47Z,antelope-build,1.5,zhanhui.lu,Apache-2.0,756441,小巧敏捷的编译链接工具。专注于编译各类 c/c++ 项目，以生成静态库、共享库、可执行程序。
+2026-11-30T06:55:57Z,sesamcp,0.2.1,Marcel Bruckner,AGPL-3.0-only,297232,"An MCP server with real sign-in in front of any API: each person signs in as themselves, through your identity provider or with their own key"
+2026-11-30T06:56:33Z,rust_reverse,0.2.0,zt1901,MIT,729458,"Universal Pure-Rust JSVMP Bytecode Deobfuscator, Symbolic VM Solver & Dynamic Browser Fingerprint Template Pool (with built-in .skill() Agent Skill exporter)"
+2026-11-30T06:58:39Z,claude-command-center,0.1.0,Ratul Sikder,MIT,2603960,Multi-project terminal command center for Claude Code background agents
+2026-11-30T06:59:07Z,jepa-od,0.6.2,Kishor Datta Gupta,BSD-2-Clause,536727,"Joint-Embedding Predictive Architectures for outlier detection (PyOD-compatible, tabular and time series)"
+2026-11-30T06:59:47Z,nugen-sdk,2026.11.4,Nugen Intelligence,MIT,279620,A client library for accessing Nugen Intelligence API
+2026-11-30T07:01:16Z,myopenfund-market-data,0.1.0,Marc Jeulin,MIT,488174,Market-data producer for MyOpenFund: pluggable source adapters writing into open-data-store.
+2026-11-30T07:01:27Z,pamdays,0.1.0,Soham,MIT,152055,Subject-wise practical-code library for TY B.Tech AI & DS students
+2026-11-30T07:03:07Z,kanscope,0.1.0,Marco Fronzi,BSD-3-Clause,149577,"Gauge-invariant interpretability of Kolmogorov-Arnold networks: canonical form, identifiability, exact Sobol indices, solution basins, units, symbolic forms with uncertainty"
+2026-11-30T07:06:29Z,pisak,2.0.0,BrainTech <pisak@braintech.pl>,GPL-3.0-or-later,36299996,Polish Integrative System of Alternative Communication
+2026-11-30T07:06:48Z,vfinance,0.1.0,Thanh Ba Nguyen,MIT,113621,Fetch Vietnam stock market data from public sources
+2026-11-30T07:08:14Z,integrity-killswitch,0.3.0,BlackBadHope,MIT,149619,"OS process-tree killswitch, 1-command hook auto-installer, Cloud PANIC sync, and OS network/ACL/freeze cutoff for autonomous AI coding agents."
+2026-11-30T07:08:17Z,integrity-evidence-gate,0.1.0,BlackBadHope,MIT,40775,Digest-bound test execution cache and rate-limited monitor gate for autonomous AI coding agents.
+2026-11-30T07:08:20Z,agent-token-forensics,0.1.0,BlackBadHope,MIT,42472,"Read-only JSONL token & prompt-cache burn forensics for Claude Code, Codex CLI, Cursor, Gemini, and Antigravity."
+2026-11-30T07:08:38Z,pwformer,0.1.0,Xavier Du Heaume,,2454782,"A tool to generate random, memorable passwords"
+2026-11-30T07:09:25Z,morph-jax,0.1.0,,,72818,Morph probability density approximation and sampling with JAX
+2026-11-30T07:11:16Z,humanityai,0.0.1,,MIT,1583,Official Humanity AI SDK. Placeholder: the real release is coming.
+2026-11-30T07:11:37Z,incenar,0.2.0,,,14165,Official Python client for the InceNar API.
+2026-11-30T07:12:41Z,lightrest,0.0.1,LightRest Technologies,Apache-2.0,10874,LightRest for Python. The Python SDK is not released yet.
+2026-11-30T07:16:38Z,pypi-sample-message-dependent,0.1.0,,MIT,2820,A sample PyPI package that prints a message from pypi-sample-message.
+2026-11-30T07:17:47Z,memshare-nlp,0.1.0,Travis Zhang,,34638,日语 NLP：GiNZA + 对齐规则引擎（标准 tokens/chunks）
+2026-11-30T07:18:17Z,jk_java_properties,0.2026.11.30,Jürgen Knauth <pubsrc@binary-overflow.de>,,26332,A python module for reading and writing Java properties files.
