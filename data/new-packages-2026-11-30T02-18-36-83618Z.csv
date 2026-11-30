@@ -1,0 +1,41 @@
+created_at,package,version,author,license,size,summary
+2026-11-30T00:56:25Z,library-txt-casing-fixup,1.0.0a3,Nicola Clark,MIT,17041,Fix incorrectly-cased filenames in X-Plane 12 scenery `library.txt` files.
+2026-11-30T01:19:51Z,alr-emit,0.1.0,Kochab Agentics LLC,Apache-2.0,2770946,Reference emitter for OpenALR Agent Labor Records (alr/0.1).
+2026-11-30T01:21:42Z,datadouble-http,0.0.0,,MIT,1413,Reserved for the Datadouble project. The first real release is coming.
+2026-11-30T01:21:44Z,datadouble-conformance,0.0.0,,MIT,1471,Reserved for the Datadouble project. The first real release is coming.
+2026-11-30T01:21:46Z,datadouble-github-actions,0.0.0,,MIT,1499,Reserved for the Datadouble project. The first real release is coming.
+2026-11-30T01:21:48Z,datadouble-gitlab,0.0.0,,MIT,1430,Reserved for the Datadouble project. The first real release is coming.
+2026-11-30T01:23:11Z,corebase,1.0.0,Corebase,MIT,255026,"Corebase client for Python: database, auth, realtime, storage and functions. Drop-in replacement for supabase-py."
+2026-11-30T01:25:30Z,redwood-trillim,0.0.1,Vineet-V <vineetv314@gmail.com>,LicenseRef-Redwood-Attribution,30856482,The Fastest Local AI Inference Engine
+2026-11-30T01:27:40Z,gpridge,0.0.0,,MIT,2168,Gaussian process ridge walking for saddle point searches. Placeholder: the first release is 1.0.0.
+2026-11-30T01:28:51Z,PyFuck,0.1.0,,,4387,A brainfuck interpreter for Python
+2026-11-30T01:30:19Z,aipass-standards,0.0.1,AIPass,MIT,2229,"Reserved for the AIPass project: standards, as a standalone package. Code arrives with 0.1.0."
+2026-11-30T01:31:42Z,organum-backup,0.4.0,Jihoon Jeong,MIT,193748,"Encrypted, restorable snapshots of the places agent state lives - a careful wrapper around restic and your own rclone remote."
+2026-11-30T01:32:00Z,organum-wisdom,0.4.2,Jihoon Jeong,MIT,144895,"Local-first knowledge graph, Obsidian wiki renderer, and zero-server cross-village bridge protocol."
+2026-11-30T01:34:41Z,signdeal,0.3.0,,MIT,87219,싸인딜(SignDeal) 전자계약 API Python SDK — 발송·계약 조회·체결본·웹훅 검증
+2026-11-30T01:35:17Z,nutanix-prism-common,0.7.0,Mustafa Bayramov <spyroot@gmail.com>,MIT,519534,Nutanix Prism Central client library and the nutanixctl command.
+2026-11-30T01:36:21Z,fiscal-tributario-brasil,0.3.1,,MIT,4877,
+2026-11-30T01:43:30Z,sudosudo,0.1.0,sudosudo.dev,,29577,"CLI for sudosudo.dev: monitoring + autonomous triage agents, built for operators and AI agents"
+2026-11-30T01:43:53Z,tesseractboost,0.2.0,Pedro Passos Farias,,23359,Experimental gradient boosting with functional tensor units
+2026-11-30T01:46:10Z,livephoto-to-gif,0.1.0,Sherotree <sherotree@users.noreply.github.com>,MIT,21558,Python library to convert Live Photo videos into animated GIFs
+2026-11-30T01:46:11Z,gif-to-livephoto,0.1.0,Sherotree <sherotree@users.noreply.github.com>,MIT,25321,Python library to convert GIF to iPhone Live Photo (.livp)
+2026-11-30T01:46:33Z,livephoto-to-photo,0.1.0,Sherotree <sherotree@users.noreply.github.com>,MIT,22477,Python library to extract a still JPEG from a Live Photo
+2026-11-30T01:46:45Z,agent-jit-runtime,0.1.0,,Apache-2.0,253532,A tracing-JIT runtime for tool-using LLM agents
+2026-11-30T01:47:42Z,genlava-sdk,0.1.0,,MIT,11142,Genlava API v1 client for Python
+2026-11-30T01:49:46Z,measfmt,0.1.0,Darwin Rescorla,MIT,21497,"Format real and complex measurements with uncertainties, SI prefixes, and correct rounding."
+2026-11-30T01:50:48Z,fugacity,0.0.1,Cody Hickerson,Apache-2.0,11593,Agent Flight Recorder: tamper-evident records of AI agent actions (early development)
+2026-11-30T01:50:55Z,solana-launch-check,0.1.0,Veriql,MIT,23346,"Check a Solana or pump.fun token before your bot buys: 0-100 launch score, penalty drivers, and the creator's earlier launches. Plus a new-launches feed poller."
+2026-11-30T01:51:01Z,tinker-inspect,0.4.0,Bruno Stefoni,MIT,204676,Zero-dependency CLI and single-file HTML diagnostics viewer for Tinker RL runs and evaluation diffs.
+2026-11-30T01:51:21Z,resticbackups3,0.1.0,,MIT,62522,"restic + S3-compatible storage (Cloudflare R2 first): init once, then back up from cron"
+2026-11-30T01:51:37Z,ferritex-mcp,0.1.0,Rauhan Ahmed Siddiqui <hello@rauhanahmed.in>,MIT,10953,Model Context Protocol server exposing FerriTeX LaTeX-to-PDF compilation to AI agents.
+2026-11-30T01:51:39Z,ferritex-tectonic,0.1.0,Rauhan Ahmed Siddiqui <hello@rauhanahmed.in>,MIT,99738357,"Optional native TeX engine for FerriTeX, powered by Tectonic."
+2026-11-30T01:52:37Z,repoport,1.3.0,Oleg Chekirov,MIT,224607,Генератор контекста проекта для AI
+2026-11-30T01:55:02Z,samt,0.1.0,Omar Fahad,MIT,1615792,Your coding agent says it is done. samt checks whether it really is.
+2026-11-30T01:57:44Z,qaechi-contracts,1.0.0,Taeyong Kang,Apache-2.0,29709,Message and API contracts shared by Qaechi modules: Python models and JSON Schemas.
+2026-11-30T01:59:50Z,netk-cli,0.2.0,netk contributors,MIT,105093,单文件、零依赖的网络诊断：给人和 agent 同一份 JSON 契约
+2026-11-30T02:01:12Z,ectbn,0.1.0,Pranav Tikkawar <146786935+Shadowknight9284@users.noreply.github.com>,BSD-3-Clause,185503,Coupled continuous-time Markov chains with event-triggered enriched state: exact simulation and estimation
+2026-11-30T02:03:31Z,qaechi-sink,1.0.0,Taeyong Kang,Apache-2.0,43096,"Load finished Qaechi jobs, values and evidence into PostgreSQL, Supabase, MySQL, MongoDB or a webhook."
+2026-11-30T02:03:59Z,segmentflow,0.1.0,Segmentflow,MIT,315031,Send email from your server with Segmentflow
+2026-11-30T02:12:11Z,aipass-memory,0.0.1,AIPass,MIT,2196,"Reserved for the AIPass project: memory, as a standalone package. Code arrives with 0.1.0."
+2026-11-30T02:16:17Z,alibabacloud-aiad20261022,1.0.0,Alibaba Cloud SDK,Apache License 2.0,48701,Alibaba Cloud Aiad (20261022) SDK Library for Python
+2026-11-30T02:16:44Z,agent-cost-guard,0.6.0,Rolando Wachtendorff <rolando@wachtendorff.cl>,MIT,79942,"Zero-dependency Python cost caps, loop detection, MCP stdio proxy, and tool guardrails for AI agents"
