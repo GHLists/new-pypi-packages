@@ -1,76 +1,20 @@
 {
   "list": {
-    "count": 32,
-    "from": "2026-11-29T23:18:34.729745Z",
-    "path": "data/new-packages-2026-11-30T00-19-47-756918Z.csv",
-    "to": "2026-11-30T00:19:47.756918Z"
+    "count": 38,
+    "from": "2026-11-30T00:19:47.756918Z",
+    "path": "data/new-packages-2026-11-30T01-19-47-547184Z.csv",
+    "to": "2026-11-30T01:19:47.547184Z"
   },
   "pending": [
     {
-      "attempts": 4,
-      "created_at": "2026-11-29T20:59:03Z",
-      "package": "corpus-callosum-pypi",
-      "since": "2026-11-29T20:18:36.77033Z",
-      "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-11-29T20:39:18Z",
-      "package": "retico-clip-zeroshot",
-      "since": "2026-11-29T20:18:36.77033Z",
-      "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-11-29T20:40:06Z",
-      "package": "retico-cozmoagent",
-      "since": "2026-11-29T20:18:36.77033Z",
-      "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-11-29T20:40:53Z",
-      "package": "retico-objectfeatures",
-      "since": "2026-11-29T20:18:36.77033Z",
-      "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-11-29T20:43:01Z",
-      "package": "retico-scenegraph",
-      "since": "2026-11-29T20:18:36.77033Z",
-      "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-11-29T20:41:33Z",
-      "package": "retico-smolagent",
-      "since": "2026-11-29T20:18:36.77033Z",
-      "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-11-29T20:28:51Z",
-      "package": "retico-speakerdiarization",
-      "since": "2026-11-29T20:18:36.77033Z",
-      "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-11-29T20:30:27Z",
-      "package": "retico-wacnlu",
-      "since": "2026-11-29T20:18:36.77033Z",
-      "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-11-29T20:31:29Z",
-      "package": "retico-zmq",
-      "since": "2026-11-29T20:18:36.77033Z",
-      "version": null
+      "attempts": 1,
+      "created_at": "2026-11-30T00:56:25Z",
+      "package": "library-txt-casing-fixup",
+      "since": "2026-11-30T00:19:47.756918Z",
+      "version": "0.0.1"
     }
   ],
-  "serial": 44351559,
+  "serial": 44353371,
   "source_truncated": false,
-  "window": "2026-11-30T00:19:47.756918Z"
+  "window": "2026-11-30T01:19:47.547184Z"
 }

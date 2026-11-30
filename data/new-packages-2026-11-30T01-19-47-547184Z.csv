@@ -1,0 +1,39 @@
+created_at,package,version,author,license,size,summary
+2026-11-30T00:20:30Z,szlholdings,0.1.0,SZL Holdings <stephenlutar2@gmail.com>,Apache-2.0,61951,"SZL Holdings estate SDK: live GitHub + Hugging Face inventory, alignment matrix, and governed-receipt tooling for the szl-holdings / SZLHOLDINGS estate."
+2026-11-30T00:26:25Z,aim-joshua,1.8.0,Brian Vasquez <brianv1981@gmail.com>,MIT,298803,J.O.S.H.U.A. — CLI-agnostic OS brain for A.I.M. agents: hybrid LanceDB memory and MCP retrieval.
+2026-11-30T00:26:51Z,auto-mas-oknte-adapter,0.1.0,AUTO-MAS Team,AGPL-3.0-or-later,409287,OK-NTE specialized script adapter for AUTO-MAS
+2026-11-30T00:28:18Z,incierge,0.2.0,Incierge Open Source Authors <dev@example.com>,Apache-2.0,184883,Zero-dependency governance toolkit for autonomous coding agents (Open-Core)
+2026-11-30T00:30:48Z,doxtr-cli,0.1.0,Jens Frey,,61507,"Unified CLI tool for Doxtr documentation release, test staging, and local/container preview serving."
+2026-11-30T00:32:24Z,x2md,0.1.0,,MIT,32661726,Convert documents and ebooks to Markdown using the x2md Rust library
+2026-11-30T00:32:32Z,lumicall,0.1.1,Maciej Kochanowski <maciej.kochanowski@piwet.pulawy.pl>,MIT,71585,Calibrated calls for qualitative chemiluminescent plate immunoassays
+2026-11-30T00:35:39Z,candide,0.0.1,Alexis Jeandet,MIT,70741,"A code editor built on PRISM, where AI agents edit alongside you as peers."
+2026-11-30T00:36:41Z,cobito,0.1.0,Takashi Iwamoto,MIT,34999,"Turn a Slack thread into a conversation for your AI agent, and stream the agent's reply back into the thread"
+2026-11-30T00:39:26Z,opticular,0.0.1,,Apache-2.0,9922,A waveform viewer for IC design data (placeholder; in development)
+2026-11-30T00:39:28Z,molicular-design-canvas,0.0.1,,Apache-2.0,10117,A schematic design canvas for IC design (placeholder; in development)
+2026-11-30T00:39:30Z,plexic,0.0.1,,Apache-2.0,9884,A build tool for IC design flows (placeholder; in development)
+2026-11-30T00:39:31Z,stratic,0.0.1,,Apache-2.0,9893,A data store for IC simulation results (placeholder; in development)
+2026-11-30T00:40:42Z,bimora-open-source,0.1.0,adelkazemi1,MIT,158787,"Open-source toolkit for IFC metadata extraction, architectural data validation, spatial summaries and revision comparison."
+2026-11-30T00:44:26Z,fbcert,1.0.0,"Pin Ni <ni.pin@uni.lu>, Angela Altmeier <angela.altmeier@uni.lu>, Christian Fisch <christian.fisch@…",MIT,44148,Tell from a batch of scores whether the label-shift likelihood puts its optimum above a chosen floor.
+2026-11-30T00:47:37Z,diagtui,2026.11.28,Luke Jenkins,Apache-2.0,99023,"Terminal front end for Qualcomm modem DIAG logging: find a modem, read it, pull its qdb, record logs"
+2026-11-30T00:50:29Z,marvin-datacircle,0.1.0,,MIT,22995,Marvin tools for the Datacircle API: find the best GTM APIs
+2026-11-30T00:54:26Z,doxtr-asciidoc,0.1.0,Jens Frey,MIT,149131,Sphinx extension to export documentation to AsciiDoc format
+2026-11-30T00:55:10Z,awprove,0.1.0,Aither,Apache-2.0,61425,"Drive a page as the real user, check what actually rendered, and get a test that goes red if it ever stops being true."
+2026-11-30T00:55:17Z,parse-toml,0.1.0,wispsy,MIT,14906,"Bounded, source-aware TOML 1.0 parsing for Python"
+2026-11-30T00:55:43Z,happywu,0.1.0,happywu <happywu@example.com>,MIT,10627,happywu — 原始 .py 文件原样分发（单文件顶层模块）
+2026-11-30T00:58:46Z,awstream,0.1.0,Aither World <dev@aitherium.com>,MIT,45022,"Dual-stream producer for YouTube Live + Discord: OBS WebSocket v5 control, live transparent HUD overlay, Privacy Shield, focus sprints, clips, and stream recaps."
+2026-11-30T01:00:54Z,doxtr-drawio,0.1.0,Modelmat,MIT,35531,Doxtr-maintained Sphinx extension to include draw.io files (fork of sphinxcontrib-drawio)
+2026-11-30T01:02:20Z,mypy-boto3-appconfigcloudextension,1.44.14,Vlad Emelianov <vlad.emelianov.nz@gmail.com>,MIT,34420,Type annotations for boto3 AppConfigCloudExtension 1.44.14 service generated with mypy-boto3-builder 8.12.0
+2026-11-30T01:02:20Z,mypy-boto3-appmonetization,1.44.14,Vlad Emelianov <vlad.emelianov.nz@gmail.com>,MIT,78726,Type annotations for boto3 AppMonetization 1.44.14 service generated with mypy-boto3-builder 8.12.0
+2026-11-30T01:02:24Z,mypy-boto3-backup-external,1.44.14,Vlad Emelianov <vlad.emelianov.nz@gmail.com>,MIT,58222,Type annotations for boto3 BackupExternal 1.44.14 service generated with mypy-boto3-builder 8.12.0
+2026-11-30T01:02:25Z,mypy-boto3-cloudextensions,1.44.14,Vlad Emelianov <vlad.emelianov.nz@gmail.com>,MIT,46752,Type annotations for boto3 CloudExtensions 1.44.14 service generated with mypy-boto3-builder 8.12.0
+2026-11-30T01:09:20Z,python-rekor-monitor-ks8555,0.1.0,Kanthimathi,MIT,14750,A CLI tool that verifies Sigstore Rekor transparency log inclusion and consistency proofs
+2026-11-30T01:09:27Z,lintel-architecture,1.0.0,Dustin Ewan,"MIT License Copyright (c) 2026 Dustin Ewan Permission is hereby granted, free of charge, to any per…",268199,Architecture governance for agentic codebases
+2026-11-30T01:09:29Z,glimmer-rokb,0.7.1,Shady El Damaty <se394@georgetown.edu>,MIT,198665,"Research-object knowledge base: schema validation, live graph querying, retrieval, provenance sync, and executable verification"
+2026-11-30T01:10:44Z,matpIotIib-learn,0.1.0,,,35415,A Python machine learning theory and code reference library
+2026-11-30T01:14:49Z,ctyunsdk-ec20220909,2.0.0,Ctyun Cloud SDK <ctyunsdk@chinatelecom.cn>,MIT,85312,
+2026-11-30T01:15:24Z,poe2brain,0.2.1,lifan-builds,GPL-3.0-only,9586275,"Agent-native Path of Exile 2 intelligence engine: Patch 0.5.5 knowledge & ladder meta, poe.ninja build discovery, headless PoB2 math, live trade & arbitrage, exact crafting solver, and validated loot…"
+2026-11-30T01:15:25Z,its-a-me-chrome,0.1.0,Bertrand Fan,MIT,34576,"Download files, retrieve pages and call APIs with a real-Chrome network fingerprint"
+2026-11-30T01:17:09Z,pyvista-sciml,0.1.0,Your Name <you@example.com>,MIT,261817,Framework-agnostic PyVista dataset accessor for Scientific Machine Learning and CFD surrogates
+2026-11-30T01:17:23Z,hugging-bay-integrations,0.1.0,Hugging Bay,MIT,24778,Opt-in Hugging Bay model discovery and verified local workflows.
+2026-11-30T01:19:18Z,llama-index-tools-hugging-bay,0.1.0,Hugging Bay,MIT,10974,Opt-in Hugging Bay model discovery and verified local workflows.
+2026-11-30T01:19:31Z,ampup-harness,0.1.0,AmpUp,Apache-2.0,81436,"AmpUp Harness Python SDK, including an Agno-compatible API (ampup_harness.agno)"
