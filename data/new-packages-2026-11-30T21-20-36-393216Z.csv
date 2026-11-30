@@ -1,0 +1,71 @@
+created_at,package,version,author,license,size,summary
+2026-11-30T20:20:36Z,comitia,0.1.1,Ivan Viragine,MIT,589348,"Know what's fixed, what's still open and what's new before your agent builds."
+2026-11-30T20:20:49Z,arc56-generated-mohit-bd6b3c0e,1.2.2026072010,mohit-1710,,61845,Generated ARC-56 Algorand smart-contract clients for mohit-1710/AlgoArena.
+2026-11-30T20:21:10Z,rover-photogrammetry,1.0.6,Christian Tate <ctate7163@gmail.com>,Apache-2.0,8358604,"Mars rover PDS images to true-scale, multi-station 3D: masking, camera models and bundle adjustment for COLMAP, Metashape and Nerfstudio"
+2026-11-30T20:21:53Z,arc56-generated-mohit-84b63e97,1.2.2026072010,mohit-1710,,31560,Generated ARC-56 Algorand smart-contract clients for mohit-1710/algorand_smart_contract.
+2026-11-30T20:22:57Z,arc56-generated-mohit-6b4d1cee,1.2.2026072010,mohit230723,,39100,Generated ARC-56 Algorand smart-contract clients for mohit230723/EggsFor02.
+2026-11-30T20:23:23Z,metarelay,0.1.0,MetaRelay contributors,BSD-3-Clause,437709,"A backend-agnostic Python interface for writing NWB metadata to electronic lab notebooks, GitHub, and local disk."
+2026-11-30T20:24:01Z,arc56-generated-mohit-8ecf976e,1.2.2026072010,mohith257,,19545,Generated ARC-56 Algorand smart-contract clients for mohith257/Ozark-sentinental.
+2026-11-30T20:24:46Z,companystack,0.1.0,CompanyStack Limited <support@companystack.co.uk>,MIT,212842,"Python client for the CompanyStack API: UK company data from Companies House (profiles, officers, PSCs, filings, financials, health scores, KYB, change feed, lists)."
+2026-11-30T20:25:31Z,copiaecola,0.2.0,clauwebmartins,MIT,23312,"Gere e valide o PIX copia e cola (BR Code) em Python, sem dependências."
+2026-11-30T20:25:45Z,plato-maps,0.1.0,Brendan Chatt,MIT,47664,"Clean, minimal closed-form Plato's Key maps for cross-model LLM representation transfer."
+2026-11-30T20:25:55Z,wizelens,0.1.0a1,WizeWorks LLC <hello@wizelens.com>,MIT,41632,"WizeLens for Python: OpenTelemetry auto-instrumentation with WizeLens defaults, plus SQL parameters, request bodies, and logs."
+2026-11-30T20:26:15Z,tenish-bab,0.4.29,tenish,MIT,398797,"bab (باب, door): actor → action → object guardrails for agent fleets, on OpenFGA"
+2026-11-30T20:26:19Z,flowgentic,0.7.1,"Javier Dominguez <jdominguez.ieu2023@student.ie.edu>, Yousef Amirghofran <yamirghofran.ieu2023@stud…",MIT,320738,"Flowgentic runs LLM agents on HPC resources with the RADICAL stack: as AsyncFlow workflow tasks, and as agents at scale, on its own agent loop and OpenAI-compatible model servers, whose tools run as…"
+2026-11-30T20:26:41Z,tenish-gojira,1.3.1,tenish,AGPL-3.0-or-later,412267,Opinionated GKE deploy platform. It tramples your hand-rolled YAML.
+2026-11-30T20:26:55Z,tenish-noto,0.3.0,tenish,MIT,713216,"Noto - the observability arm of gojira. Takes a deployment from zero to a full open-source observability platform, automatically."
+2026-11-30T20:27:00Z,nx-xdata,0.0.2,nx-xdata Project,Proprietary - all rights reserved,2959,nx-xdata: planning tools for transportation networks (name reserved; first release to come).
+2026-11-30T20:27:06Z,tenish-sero,0.1.3,tenish,MIT,434750,Open-source secrets and vault management built on OpenBao
+2026-11-30T20:27:17Z,tenish-kobo,0.3.86,tenish,MIT,2429178,Kobo API — the agent assembly room backend
+2026-11-30T20:27:38Z,hybopt,0.1.0,"Brooke Soobrian, Harshit Verma, Zhe Li, Kouroche Bouchiat",MIT,118383,Embed trained ReLU and tanh neural networks in optimization models and benchmark solution methods.
+2026-11-30T20:28:31Z,composio-companystack,0.1.0,CompanyStack Limited <support@companystack.co.uk>,MIT,17164,"A Composio local toolkit for the CompanyStack API: search UK companies and read company profiles, officers and persons with significant control from the Companies House register."
+2026-11-30T20:28:34Z,langchain-companystack,0.1.0,CompanyStack Limited <support@companystack.co.uk>,MIT,19216,"LangChain tools for the CompanyStack API: search UK companies and read company profiles, officers and persons with significant control from the Companies House register."
+2026-11-30T20:29:04Z,crewai-companystack,0.1.0,CompanyStack Limited <support@companystack.co.uk>,MIT,17304,"CrewAI tools for the CompanyStack API: search UK companies and read company profiles, officers and persons with significant control from the Companies House register."
+2026-11-30T20:29:34Z,btx-otel,0.0.1,,,61650,Export existing OpenTelemetry traces to BTX
+2026-11-30T20:30:32Z,bjs-gas-price-client,0.3.0,,MIT,9234,Async client for BJ's official fuel prices
+2026-11-30T20:31:20Z,msearchy,2.0.0,Adarsh,Apache-2.0,91522,"Async Python metasearch library and CLI querying DuckDuckGo, Bing, Wikipedia, and Brave in parallel."
+2026-11-30T20:34:48Z,hixumo-hive,0.0.1,Hixumo,LicenseRef-Proprietary,59623,"Hixumo Hive for Python: your app's environment values, without a .env file."
+2026-11-30T20:35:22Z,certbot-dns-site-eu,1.0.0,,Apache-2.0,20539,"Certbot DNS plugin for Site.eu, Site.nl, Site.de, Site.fr and Site.es: Let's Encrypt certificates with a DNS-01 check, wildcards included."
+2026-11-30T20:35:33Z,centroid-partition,1.0.0,Yakau Bubnou <ybubnou@gmail.com>,,600182,SIMD-accelerated centroid clustering
+2026-11-30T20:37:26Z,evenmoe,0.0.0a0,NVIDIA Kitmaker Team,Apache-2.0,1054,Zero version placeholder for evenmoe
+2026-11-30T20:38:38Z,pipeline-smith,0.2.3,Library,MIT,13144,A portable Python toolkit for data pipeline development on Palantir Foundry
+2026-11-30T20:40:55Z,stacktape,4.0.1,Stacktape team,MIT,9028,Deploy your app to your own AWS account. Installs and runs the open-source Stacktape CLI.
+2026-11-30T20:40:55Z,vibe-check-ml,0.1.0,Isaac Malsky <isaacmalsky@gmail.com>,"MIT License Copyright (c) 2026 Isaac Malsky Permission is hereby granted, free of charge, to any pe…",614773,Reliability checks for machine-learning surrogates in scientific software.
+2026-11-30T20:41:55Z,n8n-on-aws,261130,Bernard Paques,MIT,472072,"One YAML file, every shade of n8n on AWS: configuration-driven CDK deployment of n8n on ECS or EKS."
+2026-11-30T20:45:57Z,private-mail-notice-worker,0.1.2,,,11615,Read one reserved IMAP message and send a short preview directly to Zulip
+2026-11-30T20:48:47Z,forgemath,0.0.2,,,5656,Placeholder release for forgemath (currently in planning).
+2026-11-30T20:49:23Z,tux-armory,0.2.1,,MIT,145227,"Cross-distro Linux power profiles, GPU switching, and hardware controls for gaming laptops"
+2026-11-30T20:53:11Z,ovos-PHAL-plugin-home,0.1.0a1,emkay-voice,Apache-2.0,43356,"OpenVoiceOS PHAL plugin: one home for OVOS - lights, heat, sensors, scenes and events from IKEA, Hue, Shelly, Home Assistant and more behind one bus contract, all in the house"
+2026-11-30T20:54:03Z,analytical-astro-prop,0.1.0,Ian Mackey,MIT,22790,"Satellite orbit propagation with the equations of motion generated symbolically in SymPy, ready for auto-optimal-control"
+2026-11-30T20:54:29Z,ovos-home-plugin-demo,0.1.0a1,emkay-voice,Apache-2.0,20314,"A demo house for ovos-PHAL-plugin-home: lights, heat, blinds, sensors, buttons and scenes that aren't there - for tests, the control panel, Emkay Dev and skill makers"
+2026-11-30T20:55:06Z,format-input,0.1.0,GabbaTK <gabiteok+pypi@gmail.com>,MIT,13911,A Python library for dynamically formatting and processing input
+2026-11-30T20:58:04Z,pyanyeval,0.1.0,Mateusz Trochanowski <matrochanowski@gmail.com>,"MIT License Copyright (c) 2026 Mateusz Aleksander Trochanowski Permission is hereby granted, free o…",19847,Framework for organized and fast evaluation of machine learning models.
+2026-11-30T20:59:15Z,eden-client,0.6.1,,Apache-2.0,108598,"Python client for the Eden context partner: report agent events, collect injections, ask. Standard library only; fails open."
+2026-11-30T20:59:27Z,apiverve-audiotranscription,1.2.7,APIVerve <hello@apiverve.com>,MIT,23505,"Audio Transcription converts speech in an audio or video file into text. Upload the file or send a public URL and get the full transcript, timed segments with start and end seconds, and the spoken la…"
+2026-11-30T20:59:31Z,apiverve-animallookup,1.2.7,APIVerve <hello@apiverve.com>,MIT,23492,"Animal Lookup finds a species by common or scientific name and returns its English names, taxonomy from kingdom to genus and IUCN conservation status. Paid plans add maximum recorded lifespan, adult…"
+2026-11-30T20:59:37Z,apiverve-catbreeds,1.2.7,APIVerve <hello@apiverve.com>,MIT,22116,"Cat Breeds returns breed records by name or alternate name, or filtered by country of origin, size, coat type and lower-allergen status. Every plan gets the breed name, other names, origin, registry…"
+2026-11-30T21:00:08Z,apiverve-commodityprices,1.2.7,APIVerve <hello@apiverve.com>,MIT,21844,"Commodity Prices returns the World Bank Pink Sheet's monthly average price for 58 agricultural, fertilizer and base metal commodities: copper, aluminum, nickel, zinc, tin, iron ore, wheat, maize, ric…"
+2026-11-30T21:02:00Z,aws_sdk_iotfleetwise,0.0.0,,Apache-2.0,2013,Placeholder reserving the aws_sdk_iotfleetwise name. Not yet functional.
+2026-11-30T21:02:13Z,aws_sdk_mgn,0.0.0,,Apache-2.0,1916,Placeholder reserving the aws_sdk_mgn name. Not yet functional.
+2026-11-30T21:02:22Z,aws_sdk_resiliencehub,0.0.0,,Apache-2.0,2020,Placeholder reserving the aws_sdk_resiliencehub name. Not yet functional.
+2026-11-30T21:02:36Z,aws_sdk_sagemaker_a2i_runtime,0.0.0,,Apache-2.0,2114,Placeholder reserving the aws_sdk_sagemaker_a2i_runtime name. Not yet functional.
+2026-11-30T21:03:15Z,psychopy-pyomotion,1.0.0,ulasdilek <ulas.dilek@bilkent.edu.tr>,MIT,338195,PyoMotion: a Biological Motion component for PsychoPy Builder that plays point-light stimuli from motion-capture data
+2026-11-30T21:04:52Z,aws_sdk_iotdeviceadvisor,0.0.0,,Apache-2.0,2050,Placeholder reserving the aws_sdk_iotdeviceadvisor name. Not yet functional.
+2026-11-30T21:05:09Z,aws_sdk_iotthingsgraph,0.0.0,,Apache-2.0,2029,Placeholder reserving the aws_sdk_iotthingsgraph name. Not yet functional.
+2026-11-30T21:05:28Z,aws_sdk_marketplace_commerce_analytics,0.0.0,,Apache-2.0,2199,Placeholder reserving the aws_sdk_marketplace_commerce_analytics name. Not yet functional.
+2026-11-30T21:05:38Z,aws_sdk_mediastore_data,0.0.0,,Apache-2.0,2043,Placeholder reserving the aws_sdk_mediastore_data name. Not yet functional.
+2026-11-30T21:06:03Z,cryptography-suite-gcp-kms,4.0.0b2,Mojtaba Zaferanloo,MIT,19515,"Google Cloud KMS key provider, including ML-KEM and X-Wing keys, for cryptography-suite v4 envelope encryption (pre-release; not independently audited)."
+2026-11-30T21:06:04Z,cryptography-suite-azure-keyvault,4.0.0b2,Mojtaba Zaferanloo,MIT,14962,Azure Key Vault and Managed HSM key provider for cryptography-suite v4 envelope encryption (pre-release; not independently audited).
+2026-11-30T21:06:11Z,cryptography-suite-aws-kms,4.0.0b2,Mojtaba Zaferanloo,MIT,14009,AWS KMS key provider for cryptography-suite v4 envelope encryption (pre-release; not independently audited).
+2026-11-30T21:07:08Z,pytest-modal,0.0.1,Modal Labs,Apache-2.0,71878,Run a pytest session's tests across Modal sandboxes
+2026-11-30T21:08:05Z,pionlite,1.1.6,,Apache-2.0,8996016,"The Pion engine in your process, behind redis-py: Redis semantics with per-command durability and no server"
+2026-11-30T21:08:39Z,cutup,0.0.1,"Jason R. Stevens, CFA",MIT,4191,"A placeholder for cutup's Python package, a portfolio allocation library. Not released yet."
+2026-11-30T21:09:40Z,gcode-emulator,2.3.0,"Nick Garfield <nick.garfield@composites.maine.edu>, Britt Helten <britt.helten@composites.maine.edu>",Apache-2.0,527660,"Parse, analyze, and emulate G-code for CNC and additive manufacturing workflows"
+2026-11-30T21:10:23Z,tchef-cli,1.0.0,,,9513,"A lightweight terminal-based alternative to CyberChef for encoding, decoding, and XOR operations."
+2026-11-30T21:13:22Z,rapidpro-server,0.0.0.dev0,Divio AG,,753,Not currently available on PyPI. Placeholder registered by Divio AG.
+2026-11-30T21:13:31Z,virus-scanner-integration,0.0.0.dev0,Divio AG,,768,Not currently available on PyPI. Placeholder registered by Divio AG.
+2026-11-30T21:13:59Z,cryptography-suite-hashicorp-vault,4.0.0b2,Mojtaba Zaferanloo,MIT,13917,HashiCorp Vault Transit key provider for cryptography-suite v4 envelope encryption (pre-release; not independently audited).
+2026-11-30T21:14:05Z,cryptography-suite-opentelemetry,4.0.0b2,Mojtaba Zaferanloo,MIT,8290,OpenTelemetry metrics and span events for cryptography-suite v4 envelope encryption (pre-release; not independently audited).
+2026-11-30T21:14:40Z,pywmenu,1.0.0,,,26665,Custom menu for pywebview
+2026-11-30T21:16:18Z,yet-another-council,1.3.0,Alp,MIT,154778,"Yet Another Council (YAC): multi-LLM debates on the AI CLIs you already have. No API keys, real web UI, REST API and MCP server."
+2026-11-30T21:19:06Z,box-cli,0.1.0,,MIT,133375,"Read, check and export a Souvenance Box (.mem) as an RO-Crate"
