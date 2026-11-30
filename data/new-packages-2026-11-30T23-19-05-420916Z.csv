@@ -1,0 +1,29 @@
+created_at,package,version,author,license,size,summary
+2026-11-30T22:24:09Z,crawlora-linkedin,0.1.0,Crawlora,MIT,45183,Crawlora LinkedIn API client with 5 endpoints for public company and product catalogue data
+2026-11-30T22:24:56Z,keras-mlx-nightly,0.0.1.dev202611302222,Keras team <keras-users@googlegroups.com>,Apache License 2.0,174240,MLX backend for Keras
+2026-11-30T22:25:06Z,hyrax-alerts,0.1,LINCC Frameworks <awoldag@uw.edu>,MIT,187919,
+2026-11-30T22:25:27Z,crawlora-instagram,0.2.0,Crawlora,MIT,46495,"Crawlora Instagram API client with 5 endpoints for public profile, post, comment, and Reels data"
+2026-11-30T22:28:42Z,okoli-property-manager,0.1.0,Henry Okoli,,19928,"A command line tool for manager rental property, tenants and leases."
+2026-11-30T22:30:57Z,aio-dl-manager,0.1.2,Amine EL AZZOUZI <simo.20052011@gmail.com>,MIT,128047,"Universal asynchronous download manager for HTTP, Torrents, YouTube, Google Drive, Mega, Gofile, Buzzheavier, Pixeldrain, MediaFire, and more — with Rich CLI and JSON-RPC 2.0 daemon."
+2026-11-30T22:32:16Z,lancedb-tools,0.42.0,,Apache-2.0,193045075,"Command-line client for LanceDB SQL, profiles, and authentication"
+2026-11-30T22:32:44Z,pulumi-unifi,0.1.0,,Apache-2.0,402832,"Manage UniFi Network (networks, Wi-Fi, firewall, ACLs, DNS, QoS, ...) with Pulumi."
+2026-11-30T22:35:23Z,qm-etdac-calculator,1.2.1,"""Carlos A. Ortiz-Mahecha"" <ortizmahecha@proton.me>",GPL-3.0-or-later,98734,X-ray Absorption Spectroscopy (XAS) program that calculates excited-state charge transfer as a core-electron transition decomposition analysis
+2026-11-30T22:35:51Z,jelq,0.3.0,,MIT OR Apache-2.0,54457,A small streaming pipeline language for NDJSON with exact decimal arithmetic
+2026-11-30T22:36:06Z,axveritas,0.1.0,Axveritas <support@axveritas.com>,MIT,25498,"Know if a website will block your AI agent before it fetches, and get clean pages ~90% smaller. Python client, one-line retrofit, LangChain and CrewAI tools."
+2026-11-30T22:37:02Z,vlbi,0.1.0,Dmitry Duev,MIT,87618468,"VLBI delays, Doppler, pointings and uvw for spacecraft tracking: the Python package doppio with the programs doppio and crema"
+2026-11-30T22:37:29Z,causewise,0.0.1,Arturo Esquerra,MIT,1890,"Geo-experimentation and incrementality measurement, from the creator of GeoLift. Python package coming soon."
+2026-11-30T22:42:42Z,deephaven-massive,0.1.0rc6,Chip Kent <chipkent@deephaven.io>,Apache-2.0,4359753,Live and static Deephaven tables for Massive.com (formerly Polygon.io) market data.
+2026-11-30T22:43:17Z,thesaurus-artifacts,0.2.0,"GIA-UH, SYALIA S.R.L.",MIT,151085,Offline compiler for multilingual lexical search artifacts.
+2026-11-30T22:43:44Z,thesaurus-ai,0.2.0,"GIA-UH, SYALIA S.R.L.",MIT,151003,Offline compiler for multilingual lexical search artifacts.
+2026-11-30T22:46:30Z,dataguard-drift,0.1.0,Ayush Varma <ayushvarma404@gmail.com>,MIT,57800,"Data Quality Framework with Schema Drift Detection, Validation Engine & Lineage Tracking"
+2026-11-30T22:49:46Z,jcarve,0.1.0,Michael Yushchuk,MIT,63698,Fix recovered photos that are grey below the top part: reassembles fragmented JPEGs that PhotoRec only partially recovers.
+2026-11-30T22:55:33Z,ufosym,0.1.0,Dyer F. Cardenas,BSD-3-Clause,30591,Automatic Abelian rephasing symmetry reconstruction for UFO particle physics models
+2026-11-30T22:58:26Z,sql-guardrails,0.1.0,Basejump AI,MIT,177391,"Check LLM-written SQL before it runs: value grounding, read-only enforcement and predicate-level lineage."
+2026-11-30T22:59:58Z,berd,0.1.0,Sigge Labor,GPL-3.0-or-later,511393,"Render Blender scenes into videos on Modal, driven from an AI client"
+2026-11-30T23:00:04Z,iam-lint,0.1.0,Bimbo,MIT,14605,"Static analysis for AWS IAM policy documents. Catches wildcard grants, unrestricted PassRole, and other least-privilege violations before they reach production."
+2026-11-30T23:00:37Z,autonmi-py,0.1.1,RADICAL-Cybertools Team <matteo.turilli@gmail.com>,MIT,196764,"AUTONMI: populations of agents at HPC scale on Flowgentic, AsyncFlow, RHAPSODY, RaDEX and Dragon"
+2026-11-30T23:03:40Z,things-applescript-mcp,0.1.0,Rune Botten,MIT,67045,"MCP server for Things 3 that uses only AppleScript/JXA, so it needs no Full Disk Access"
+2026-11-30T23:05:31Z,synirmos,0.2.1,,MIT,929540,Synirmos: evidence-backed temporal repository-history analysis
+2026-11-30T23:14:12Z,quantum-chess-sdk,1.0.0,Quantum Realm Games LLC,MIT,49494,"Quantum Chess (Rules 1.0) positions to search and learn on, for AI research, driving the Node Quantum Chess SDK"
+2026-11-30T23:14:27Z,leisearchpro,0.1.0,LEISearchPro,MIT,13587,"LEI lookup, search, corporate groups and sanctions screening (OFAC, EU, UN, UK) with the LEISearchPro API"
+2026-11-30T23:17:55Z,best-ai-humanizer,0.1.0,Daniel Mercer,MIT,90040,"Best AI Humanizer (December 2026): 24 Tools Tested Across 600 Documents vs Turnitin v4.11, Pangram 4.1, GPTZero 5.0b & Claude Watermarks"
