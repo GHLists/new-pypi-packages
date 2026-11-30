@@ -1,0 +1,68 @@
+created_at,package,version,author,license,size,summary
+2026-11-30T15:21:27Z,mdcompass,1.1.2,"Roy González Alemán <roy.gonzalez.aleman@gmail.com>, Sneha Bheemireddy <sbheemireddy@coh.org>, Yasa…",BSD-3-Clause,75779527,Communication pathway analysis within protein-nucleic acid complexes from MD simulations
+2026-11-30T15:21:51Z,ghost-word-probe,1.0.0,Westfield Innovations LLC,LicenseRef-Westfield-Ghost-Probe-Terms,20708,Reader for the Ghost Probe. The words are read from https://azus.ai/tools/ghost-probe/ each time; none ship in this package.
+2026-11-30T15:21:51Z,open-process-intelligence,0.1.0,Shahrukh Khan,AGPL-3.0-or-later,44100,"Open-source, local-first process intelligence for everyone."
+2026-11-30T15:22:13Z,firmasett,1.3.0,Moocommerce AS,MIT,34983,"Norwegian company data for AI agents: search and enrich Norwegian companies, financials, and managing directors' e-mail, mobile and LinkedIn."
+2026-11-30T15:23:34Z,naboo-py,0.1.0,Henrique Domiciano <henriquedomiciano@yahoo.com>,MIT,8693,An python support lib for the Naboo SCPI Device
+2026-11-30T15:24:39Z,plesty-ni-usb-daq,0.1.0,Yunshuang Yuan <yunshuang.yuan@fkp.uni-hannover.de>,LGPL-3.0-or-later,247416,A plesty device for National Instruments USB DAQ hardware (NI-DAQmx).
+2026-11-30T15:26:25Z,baskapy,0.1.0,,,5080,"Simple Python aliases for built-ins, lists and random"
+2026-11-30T15:27:32Z,radionuclide-data,0.1.0,,LGPL-3.0-only,30645254,"Radionuclide decay data (ICRP 107, ENSDF, DDEP) in one JSON format, with a Python API"
+2026-11-30T15:31:52Z,yacal,0.1.0,,,97808,Yet Another CALculator
+2026-11-30T15:37:13Z,analysis-workflow-viewer,0.1.0,quadbio,"MIT License Copyright (c) 2026, quadbio Permission is hereby granted, free of charge, to any person…",429871,An interactive viewer for the lineage that analysis-workflow records.
+2026-11-30T15:39:49Z,agent-lyra,0.3.0,Lyra,MIT,14633,"Python SDK for local AgentLyra agents, skills, workflows, and retrieval"
+2026-11-30T15:39:55Z,marimo-molab-mcp,0.1.0,,,148138,An MCP server for Molab workspaces and paired marimo notebooks
+2026-11-30T15:40:06Z,mcp-time-server-hsy,0.1.0,hsy,MIT,7884,An MCP Server that provides a tool to get the current time with an optional IANA timezone.
+2026-11-30T15:41:53Z,torchoef,0.1.0,Haloroute,MIT,47477,Differentiable parallel One-Euro filter for PyTorch using fixed-point iteration and associative scans.
+2026-11-30T15:43:37Z,clean-csv-he202613093066,0.1.0,He Jiarui <3239878452@qq.com>,MIT,11027,A lightweight CSV cleaning toolkit for Python course experiment
+2026-11-30T15:43:50Z,findbib,0.1.0,"Marc Van Droogenbroeck, Renaud Vandeghen",AGPL-3.0-or-later,317836,"Find a BibTeX entry in your own .bib files, or fetch a clean one from its DOI (successor of doi2bib)"
+2026-11-30T15:45:54Z,hypercube_sim,0.1.0,,,7381625,
+2026-11-30T15:46:59Z,phy-std-base-tokenizer,0.1.0rc1,alfred-du <ihearmywords@hotmail.com>,MIT,1575806,Base tokenizer for phy project extracted from python 3.14 builtin tokenize module
+2026-11-30T15:50:57Z,bulkit,0.1.0,Bulkit <support@bulkit.io>,MIT,170192,Official Python SDK for bulkit.io — schedule and publish social media posts programmatically.
+2026-11-30T15:51:59Z,hana-mp,1.0.0,tderk <usvu.tech@gmail.com>,MIT,264442,"Hana-MP - a 24/7 East Asian AI companion with time-beat initiative, llama.cpp + DeepSeek brains, persistent memory, and a natural neural voice."
+2026-11-30T15:52:11Z,oxcrypto,0.5.0,Oceanus <295322314+oceanus403@users.noreply.github.com>,Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND ISC AND MIT AND Unicode-3.0 AND Unlicense,250847306,Rust-based cryptographic infrastructure for Python
+2026-11-30T15:52:22Z,wagtail-gunsnprices,0.1.0,GunsNPrices <app@gunsnprices.com>,MIT,32231,"Wagtail StreamField blocks for gun and ammo content: caliber tables, cost per round, firearm spec tables and a caliber field."
+2026-11-30T15:53:43Z,free-doc-translate,0.1.0,,,5603,"Free document translation by OmniDoc: translate PDF, Word, PowerPoint and LaTeX into 38 languages with the layout kept. A companion tool of OmniDoc, the powerful AI document suite. Official site: htt…"
+2026-11-30T15:54:21Z,zibanu-django-mcp,1.0.0,Mario Cerón <mario.ceron@cqinversiones.co>,GPL-3.0-or-later,192129,Zibanu MCP (Model Context Protocol) package for django projects
+2026-11-30T15:54:41Z,krrood-rustworkx-utils,26.11.0,Abdelrhman Bassiouny <abassiou@uni-bremen.de>,LGPL-3.0-only,78080,Trees and graph visualization on rustworkx graphs.
+2026-11-30T15:55:06Z,krrood-planning,26.11.0,Abdelrhman Bassiouny <abassiou@uni-bremen.de>,LGPL-3.0-only,30757,Planning over entity queries.
+2026-11-30T15:55:18Z,krrood-symbolic-math,26.11.0,Simon Stelter <stelter@uni-bremen.de>,LGPL-3.0-only,62438,Symbolic mathematics on CasADi expressions.
+2026-11-30T15:55:23Z,napari-personalized-song-gift,0.1.0,Personalized Song Gift <support@personalized-song-gift.com>,MIT,8839,"A personalized song gift with their name in the chorus, written from your story. Format song-gift briefs and check live free-preview quota inside napari."
+2026-11-30T15:55:41Z,krrood-eql,26.11.0,Abdelrhman Bassiouny <abassiou@uni-bremen.de>,LGPL-3.0-only,798629,The entity query language.
+2026-11-30T15:57:46Z,krrood-probabilistic,26.11.0,"Tom Schierenbeck <tom_sch@uni-bremen.de>, Naren Vasantakumaar <naren@uni-bremen.de>, David Prüser <…",LGPL-3.0-only,115750,Probabilistic queries and feature extraction over entity queries.
+2026-11-30T15:57:47Z,krrood-ormatic,26.11.0,Tom Schierenbeck <tom_sch@uni-bremen.de>,LGPL-3.0-only,196822,"ORMatic: SQLAlchemy interfaces generated from dataclasses, queried with EQL."
+2026-11-30T15:57:48Z,krrood-rdr,26.11.0,Abdelrhman Bassiouny <abassiou@uni-bremen.de>,LGPL-3.0-only,151171,Ripple down rules.
+2026-11-30T15:58:32Z,krrood-ontomatic,26.11.0,"Abdelrhman Bassiouny <abassiou@uni-bremen.de>, Sorin Arion <sorin@uni-bremen.de>",LGPL-3.0-only,56177,Ontomatic: dataclasses generated from OWL ontologies.
+2026-11-30T15:58:52Z,shieldaai-agent-guard,0.1.0.dev0,,Apache-2.0,44058,"Python client for the Agent Guard decision server: ask before every AI agent tool call, run it, report back. LangChain, LangGraph and CrewAI helpers. No runtime dependencies."
+2026-11-30T15:59:45Z,khmerpdf,0.1.0,,Apache-2.0,3342025,"Clean Khmer text out of PDFs that copy-paste mangles (Markdown, text or JSON)"
+2026-11-30T16:00:55Z,veryMADpy,0.1.0,Thomas Sirchi <thomasirchi@gmail.com>,MIT,58284,Explicit MAD quality-control annotation for Python and scverse
+2026-11-30T16:03:02Z,krrood-development-tools,26.11.0,"Abdelrhman Bassiouny <abassiou@uni-bremen.de>, Tom Schierenbeck <tom_sch@uni-bremen.de>",LGPL-3.0-only,138778,"The krrood command: formatting, rule checks and generated agent instructions, and the CI test jobs a change needs."
+2026-11-30T16:04:48Z,gpu-kdtree,0.8.0,Asier Lambarri,GPL-3.0-only,265335,"Exact k-d trees on NVIDIA GPUs for Python, @njit functions and CUDA kernels, with numba-kdtree and scikit-learn interfaces"
+2026-11-30T16:04:56Z,vayu-ai-router,1.0.0,Akshay Rawate <akshayrawate@gmail.com>,Apache-2.0,315950,"Sub-6ms, zero-egress LLM routing, prompt-injection defense, and tool dispatch gateway."
+2026-11-30T16:05:14Z,neurocad-dev,0.1.0,aleksmir <aleksmir@list.ru>,MIT,110221,Thin FastAPI scaffold for building modular applications
+2026-11-30T16:06:04Z,gh-contrib-report,0.1.0,Charles Lima,"MIT License Copyright (c) 2026 Charles Lima Permission is hereby granted, free of charge, to any pe…",27171,Generate structured Markdown and PDF contribution reports with charts from any GitHub repository.
+2026-11-30T16:06:24Z,nex-arrow,0.1.0,The Trinity <inquiries@houseoflawpc.com>,AGPL-3.0-or-later,36010,Zero-Copy Shared-Memory PyArrow IPC & Pyroaring Filter Fabric for Multi-Agent Swarms.
+2026-11-30T16:06:37Z,rfopt,0.1.0,Marco Leonesio,MIT,50175,"Scalable approximate optimisation of random forests under polyhedral constraints, with optimality certificate"
+2026-11-30T16:06:45Z,paive,0.1.0,Kacper Kaliński,MIT AND 0BSD AND OFL-1.1,1063268,Opinionated server-rendered htmx frontends for haiway/Starlette applications.
+2026-11-30T16:06:58Z,odcr-redshift,0.3.2,"sulfibashy, odcr contributors",Apache-2.0,2909,odcr connector for Amazon Redshift: installs odcr with the redshift driver.
+2026-11-30T16:07:05Z,odcr-duckdb,0.3.2,"sulfibashy, odcr contributors",Apache-2.0,2886,odcr connector for DuckDB: installs odcr with the duckdb driver.
+2026-11-30T16:07:16Z,odcr-bigquery,0.3.2,"sulfibashy, odcr contributors",Apache-2.0,2918,odcr connector for Google BigQuery: installs odcr with the bigquery driver.
+2026-11-30T16:09:27Z,wechat-draft-editor,0.6.0,,MIT,30869,Edit and preview WeChat Official Account drafts through Microsoft Edge and MCP on Windows.
+2026-11-30T16:09:33Z,ifit-console,0.1.0,Donavan Becker,GPL-3.0-or-later,38400,"Read live telemetry from iFIT (ProForm, NordicTrack) treadmill consoles over Wi-Fi, via QZ Companion"
+2026-11-30T16:09:47Z,dagger-clients-core,0.0.0.dev0,,,2465,Add your description here
+2026-11-30T16:10:17Z,clonefile,0.0.1a1,,MPL-2.0,12869,Copy-on-write file and directory clones on macOS and Linux (early test release)
+2026-11-30T16:10:19Z,clonetree,0.0.1a1,,MPL-2.0,12859,Create and manage copy-on-write clones of a project directory (early test release)
+2026-11-30T16:11:34Z,coffee-tag,0.44.2,"Toralba Thibault <thibault.toralba@ensta.fr>, Clément Laroudie <clement.laroudie@ensta.fr>, Adrien…",GPL-3.0,364844,
+2026-11-30T16:12:34Z,paybrake,0.1.0,Muhammad Hassan,Apache-2.0,3195230,Brakes for AI agent payments: checks a store right before an AI agent pays.
+2026-11-30T16:12:36Z,cutaudiobook,0.4.0,,MIT,276771,有声书批处理：自动剪掉每个文件的片头片尾和主播插话，文件名和格式不变；可选拼成带章节的 m4b（全程本机离线）
+2026-11-30T16:12:38Z,sylla-lyrics,0.1.0,caioax,GPL-3.0-only,76956,"Lyrics of whatever is playing, word by word, in giant pixel letters in your terminal"
+2026-11-30T16:14:11Z,fair-bioheaders-tools,0.1.0,FAIR-bioHeaders contributors,MPL-2.0,25359518,FAIR-bioHeaders read/validate/verify engine (Rust) for Python
+2026-11-30T16:15:15Z,plesty-anc350,0.1.0,Yunshuang Yuan <yuanyunshuang@163.com>,LGPL-3.0-or-later,273029,"Plesty Attocube ANC350 three-axis piezo positioner controller (USB, vendor DLL)."
+2026-11-30T16:17:14Z,tuiharness,0.1.0,TUIHarness Core Team <core@edgemind.dev>,MIT,80843,"High-performance Terminal UI, Shimmer Wave & Cybernetic Cockpit for Autonomous AI Agents."
+2026-11-30T16:17:30Z,abelfeed-bidnetdirect,0.1.0,Abelfeed,MIT,11145,"Python SDK, CLI, and MCP client for US Government Solicitations on BidNet Direct (powered by Abelfeed on Apify)"
+2026-11-30T16:18:01Z,napari-aft,0.1.0,Jesko Wagner <35219306+jeskowagner@users.noreply.github.com>,MIT,2720389,"AFT (Alignment by Fourier Transform) in napari: local fiber orientation and the order parameter per cell or per image, length-scale search and folder batch"
+2026-11-30T16:18:36Z,fastenough,0.0.1,Arif Widi Nugroho <arif@sainsmograf.com>,GPL-3.0-only,71986,A web browser written in Python
+2026-11-30T16:18:48Z,pbs-survey-analysis,0.1.0,Khalid Khurshid Siddiqui,MIT,23456,"Reusable tools for analysing Pakistan Bureau of Statistics household survey data (independent, not an official PBS product)"
+2026-11-30T16:18:54Z,isorailkit,0.1.0,Aldrine Einsteen,Apache-2.0,355574,"Independent developer toolkit derived from the ISO 20022 financial messaging standard: safe parsing, base XSD validation, readable errors, identifier checks and MT103 to pacs.008 translation."
+2026-11-30T16:20:35Z,rasen,0.1.0a1,Mohammad Saad <hello@kanamesec.com>,AGPL-3.0-only,69469,"Rasen: an experimental two-strand (double-helix) hybrid post-quantum KEM and signature. ML-KEM-768 + X25519, ML-DSA-65 + Ed25519. Research code, not for production."
+2026-11-30T16:21:25Z,tinysdkbyRSKT,0.4.0,Tarun,MIT,2768,A tiny example Python SDK
+2026-11-30T16:21:45Z,tuneweights,0.1.0,,MIT,154976,"Check fine-tuning datasets before you train. From Tuneweights, fine-tuning for open-weight models."
