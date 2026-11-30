@@ -1,69 +1,55 @@
 {
   "list": {
-    "count": 37,
-    "from": "2026-11-30T17:22:19.783399Z",
-    "path": "data/new-packages-2026-11-30T18-22-40-260424Z.csv",
-    "to": "2026-11-30T18:22:40.260424Z"
+    "count": 29,
+    "from": "2026-11-30T18:22:40.260424Z",
+    "path": "data/new-packages-2026-11-30T19-20-01-088124Z.csv",
+    "to": "2026-11-30T19:20:01.088124Z"
   },
   "pending": [
     {
-      "attempts": 4,
-      "created_at": "2026-11-30T14:31:25Z",
-      "package": "aamarva-adk",
-      "since": "2026-11-30T14:19:45.819936Z",
-      "version": "2.0.0"
-    },
-    {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-11-30T17:18:44Z",
       "package": "astral-dev-toolchain-git",
       "since": "2026-11-30T16:22:07.717215Z",
       "version": null
     },
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-11-30T16:08:06Z",
       "package": "cudf-polars-quent",
       "since": "2026-11-30T15:18:35.780918Z",
       "version": null
     },
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-11-30T16:08:22Z",
       "package": "cudf-polars-quent-cu12",
       "since": "2026-11-30T15:18:35.780918Z",
       "version": null
     },
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-11-30T16:08:45Z",
       "package": "cudf-polars-quent-cu13",
       "since": "2026-11-30T15:18:35.780918Z",
       "version": null
     },
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-11-30T16:07:17Z",
       "package": "odoo-addon-hr-holidays-accrual-by-tag",
       "since": "2026-11-30T15:18:35.780918Z",
       "version": null
     },
     {
-      "attempts": 4,
-      "created_at": "2026-11-30T14:50:01Z",
-      "package": "py-taiga-cli",
-      "since": "2026-11-30T14:19:45.819936Z",
-      "version": null
-    },
-    {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-11-30T17:55:25Z",
       "package": "syspi",
       "since": "2026-11-30T17:22:19.783399Z",
       "version": null
     }
   ],
-  "serial": 44388317,
+  "serial": 44390401,
   "source_truncated": false,
-  "window": "2026-11-30T18:22:40.260424Z"
+  "window": "2026-11-30T19:20:01.088124Z"
 }
