@@ -1,0 +1,28 @@
+created_at,package,version,author,license,size,summary
+2026-11-30T12:16:50Z,odoo-addon-product-tag-multi-company,19.0.1.0.0.2,"ForgeFlow, Odoo Community Association (OCA)",AGPL-3,24553,This module add multi-company management to product tag
+2026-11-30T12:21:01Z,agentplaykit,0.1.0,AgentPlay contributors,MIT,202636,"A framework for putting AI agents into worlds, letting them act and talk, and scoring and logging what happens."
+2026-11-30T12:23:56Z,pyontapi,0.0.0,Robert Schmitt,LicenseRef-Proprietary,1652,Name reserved by the maintainer. Not for public use.
+2026-11-30T12:26:40Z,checkjson-repair,0.1.0a2,Himanshu Tripathi,MIT,200890,Repairs broken LLM tool calls before they reach your tools.
+2026-11-30T12:32:46Z,transcript,0.4.0,Marcin Kallas <marcin.kallas@gmail.com>,MIT,111419,"Python DSL for composing HTML, Jinja2, SCSS and JavaScript with << / >> data-flow operators"
+2026-11-30T12:41:00Z,perf-labs,0.2.1,Kris Jusiak <kris@jusiak.net>,MIT,904434,profile -> benchmark -> analyze -> optimize
+2026-11-30T12:44:12Z,comptine,0.1.0,Société atlantique des sciences du logiciel <contact@atlantique-logiciel.fr>,MIT,185965,Unofficial Python client and CLI for the Urssaf 'Tierce Déclaration Pajemploi' API
+2026-11-30T12:44:47Z,jupyterlab-dictation-extension,0.8.61,Stellars Henson <konrad.jelen@gmail.com>,BSD-3-Clause,933089,"Dictation for JupyterLab: speech to text from the audio extension's microphone, with a button in its status bar section, a toggle key binding and an on-screen cue"
+2026-11-30T12:46:10Z,inferyx-codegate,2.0.1,Inferyx,Proprietary,1358452,"Multi-user browser VS Code (code-server) on one server: password and AWS IAM Identity Center (SSO) login, per-user Docker workspaces and an admin portal."
+2026-11-30T12:46:34Z,domusvox,0.0.1,DomusVox contributors,Apache-2.0,10988,"DomusVox: open-source digital twin of the home. Homes speak human. Placeholder, no functionality yet."
+2026-11-30T12:46:55Z,acps-translation-forge,1.0.0,ACPs Translation Forge Engineering,MIT,48229,"Protocol-native multi-agent contrastive translation studio for CATTI preparation, commercial contracts and business correspondence. A Literal Agent exposes grammatical and lexical transfer faults, a…"
+2026-11-30T12:54:59Z,astrostack,1.0.0,Theivaprakasham Hari <Theivaprakasham@users.noreply.github.com>,MIT,123947,"Automated astrophotography FITS stacking, calibration, alignment, stretching, and editing tool for Seestar S50 and similar telescopes."
+2026-11-30T12:55:44Z,gracer,1.0.0,Aretas Gaspariūnas <aretas.gaspariunas@alchemab.com>,MIT,818688,"Numbering of antibody, TCR, VHH, and VNAR sequences with AIRR-style output"
+2026-11-30T12:57:16Z,fitcdf,0.5.0,fitcdf Contributors,,270991,Standalone Python library for domain-agnostic tabular analysis and probability distribution fitting
+2026-11-30T12:58:14Z,harmolab,0.0.1,Fahdilou Ouro-Yendou <fahdilou.ouro-yendou@univ-cotedazur.fr>,MIT,461389,HarmoLab — a Python MoM/CMA electromagnetic solver
+2026-11-30T13:02:40Z,openerz-api-async,0.1.0,nielstron <n.muendler@posteo.de>,,12697,Asynchronous client for the OpenERZ waste collection calendar API
+2026-11-30T13:03:04Z,nbxsync-zabbix8,1.0.5,Opensource ICT Solutions <info@oicts.com>,"GNU AFFERO GENERAL PUBLIC LICENSE Version 3, 19 November 2007 Copyright (C) 2007 Free Software Foun…",650745,NBXSync fork for NetBox integration with Zabbix 8
+2026-11-30T13:04:35Z,aegvanta-scopeguard,0.1.0,,MIT,10351,Offline deny-by-default IP scope policy helper
+2026-11-30T13:07:12Z,ctx-profiler,0.1.0,Soural D,MIT,102355,"Token economics and context-window profiler for coding agents (Claude Code, Codex, Cline, OpenClaw, OpenAI traces)."
+2026-11-30T13:07:33Z,b2e,0.0.4,Gael Le Bec <lebec@esrf.fr>,,11342,B2E: synchrotron radiation computations from magnetic field data
+2026-11-30T13:09:48Z,baabaa,0.0.1,code-stillalive,Apache-2.0,13519,"A self-hosted store and mirror that keeps Home Assistant households installing and updating their integrations, whatever happens."
+2026-11-30T13:09:53Z,seeu-computeruse,1.9.0,@Mr_Bingoo,MIT,2712484,"Background computer use for your own computer: an MCP server that lets AI see app windows, click, type and scroll without taking your mouse."
+2026-11-30T13:12:25Z,llavrag,0.3.0,LLav Lab,Apache-2.0,351388,"llavRAG local: self-hosted multi-hop document search. A 4B evidence judge scores every candidate over three evidence-conditioned retrieval rounds (BM25 + dense). CLI, Python API and MCP server"
+2026-11-30T13:13:35Z,tialink-mcp,0.1.0,"""hubwiz.com"" <service@hubwiz.com>",MIT,22982,"stdio to Streamable HTTP bridge for TiaLink, the TIA Portal MCP gateway by hubwiz.com"
+2026-11-30T13:16:02Z,urban-dmn,0.1.0,urban-dmn contributors,Apache-2.0,17743716,"DMN decision editor web component (<urban-dmn>), served from FastAPI / Starlette"
+2026-11-30T13:17:05Z,aiui-code,0.1.0,Mervin Praison,MIT,81787,Multi-agent coding workspace Web UI plugin for PraisonAIUI (aiui)
+2026-11-30T13:17:30Z,pickymate,0.1.1,,BSD-3-Clause,321939,"Tomogram particle picking and triage, ranked by embedding similarity"
