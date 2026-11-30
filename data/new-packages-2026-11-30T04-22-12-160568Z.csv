@@ -1,0 +1,33 @@
+created_at,package,version,author,license,size,summary
+2026-11-30T03:21:06Z,cos-attention-v9,0.0.0,,,80246,
+2026-11-30T03:22:17Z,docintake,0.1.0,José Antonio Arenas Vergara,Apache-2.0,613981,"Convert documents (PDF, DOCX, XLSX, PPTX, email, HTML, CSV, images) to Markdown with provenance."
+2026-11-30T03:22:51Z,bibliotheque,0.1.27,D Yiapanis,MIT,144547,"Multimodal local search over documents and media — pdf, office files, notes, images, audio and subtitles — from any MCP-capable agent."
+2026-11-30T03:26:35Z,assemblytrace,1.1.0,Maciej Kochanowski <maciej.kochanowski@piwet.pulawy.pl>,MIT,666666,"Assembly-version compatibility, seqcol identity, reconstructable differences, annotation transfer, PROV and RO-Crate exports"
+2026-11-30T03:28:20Z,fermentanyl,0.2.0,fermentanyl contributors,MIT,251098,"A CTF-oriented crypto toolkit for RSA, AES, ECC, DH, hashes and PRNG attacks"
+2026-11-30T03:28:30Z,obscuravm,0.2.0,,GPL-3.0-or-later,155733,"Deterministic framework for ARM64 obfuscation recovery: layered core, hot-pluggable vendor profiles, byte-level evidence."
+2026-11-30T03:29:38Z,aim-mailbox,0.3.5,Brian Vasquez,MIT,209562,"A-Mail (amail / aim-mail): Zero-daemon, zero-LLM local Maildir post office and cross-OS wake dispatcher for AI coding agents"
+2026-11-30T03:30:44Z,wesley-python,0.1.0a1,flyingrobots,Apache-2.0,43205,A generic Wesley target that emits standard-library Python TypedDicts from Wesley IR.
+2026-11-30T03:32:58Z,celerp-qbw,0.3.0,Nathan Riley,Apache-2.0,4076963,"QuickBooks .qbw file reader for Python, based on OpenQBW (Apache-2.0)"
+2026-11-30T03:36:05Z,bibleome,0.2.0,The Bibleome Authors,Apache-2.0,351934,"Open-source multilingual computational Bible engine: original Hebrew/Greek genomics, pluggable Translation Packs, optional semantic search, and vendor-neutral OIA study schema."
+2026-11-30T03:37:53Z,urbanscapes,0.0.2,Alexander Shelkovskiy,MIT,4087,Spatial signatures of cities from open global data: urban morphometrics + landscape metrics (placeholder release)
+2026-11-30T03:40:39Z,itk-rtk-cuda118,3.0.0,RTK Consortium <simon.rit@creatis.insa-lyon.fr>,"Apache License Version 2.0, January 2004 https://www.apache.org/licenses/ TERMS AND CONDITIONS FOR…",222928885,The Reconstruction Toolkit (RTK) for fast circular cone-beam CT reconstruction
+2026-11-30T03:40:58Z,jj-mcp-mysql,0.1.0,,,15233,Read-only MySQL MCP server with multi-connection profiles
+2026-11-30T03:40:59Z,itk-rtk-cuda128,3.0.0,RTK Consortium <simon.rit@creatis.insa-lyon.fr>,"Apache License Version 2.0, January 2004 https://www.apache.org/licenses/ TERMS AND CONDITIONS FOR…",149254458,The Reconstruction Toolkit (RTK) for fast circular cone-beam CT reconstruction
+2026-11-30T03:41:15Z,itk-rtk-cuda130,3.0.0,RTK Consortium <simon.rit@creatis.insa-lyon.fr>,"Apache License Version 2.0, January 2004 https://www.apache.org/licenses/ TERMS AND CONDITIONS FOR…",36895193,The Reconstruction Toolkit (RTK) for fast circular cone-beam CT reconstruction
+2026-11-30T03:46:04Z,kwt,0.10.0,Kenn Software LLC,Apache-2.0,53016689,Git worktree and remote workspace manager
+2026-11-30T03:52:35Z,aweb-naapp-journey-support,0.1.0,"""aweb.ai"" <hello@aweb.ai>",MIT,26909,The aw journey helper the Secrets team journey and the servers deployment journey drive
+2026-11-30T03:52:51Z,sldx-mcp,1.2.0,SLDX Tech <api@sldx.com.br>,MIT,7446,MCP server for Brazilian B3 market data (stdio bridge to the SLDX API remote server)
+2026-11-30T03:57:47Z,surveypy,0.1.0,Ben Schneider <Benjamin.Julius.Schneider@gmail.com>,Apache-2.0,15361033,Design-based analysis of complex survey data
+2026-11-30T03:57:55Z,mintmatter,0.1.0,Ben Blaiszik,MIT,1176645,"Journal-grade materials and chemistry figures for agents and scientists, built on mintfig: data-carrying panels, computed facts, a domain audit, and exact-millimetre plates."
+2026-11-30T04:08:22Z,infralens-mcp,0.2.0,,MIT,1157121,"Vendor-neutral platform layer that lets any AI agent discover cloud cost savings and catch reliability issues early, across any cloud, through MCP."
+2026-11-30T04:11:49Z,agebudget,0.1.0,,MIT,47124,Audit declared source-age bounds through finite residence and rejection-gate graphs
+2026-11-30T04:11:51Z,copyshape,0.1.0,,MIT,36375,Read-only hardlink expansion and dense-copy capacity models
+2026-11-30T04:11:54Z,segrobust,0.1.1,Anish Pentyala,Apache-2.0,390803,"Natural-corruption robustness evaluation for segmentation models: deterministic ImageNet-C corruptions, mask-geometry handling, mIoU reporting."
+2026-11-30T04:11:56Z,grammarguard,0.1.0,Anish Pentyala,MIT,61916,"Offline preflight checks for regex constraints used in guided/structured generation (vLLM/SGLang structured outputs, outlines, JSON Schema pattern fields)"
+2026-11-30T04:13:26Z,smartxray,0.0.1,,,2282,"Knowledge bases AI agents navigate, search and cite, from lecture, talk, demo and tutorial videos. Not released yet."
+2026-11-30T04:14:04Z,modelsieve,0.1.0,Redveil Industry,MIT,92215,"Static security scanner for GGUF / Hugging Face / MLX model artifacts: chat-template SSTI and prompt injection, parser attacks, pickle and remote-code hooks, weight anomalies. Parses, never loads."
+2026-11-30T04:14:21Z,fontpkg-alex-brush,1.111,,OFL-1.1,70302,"Alex Brush font family, packaged for Python by fontpkg"
+2026-11-30T04:14:23Z,fontpkg-yeseva-one,2.0,,OFL-1.1,55268,"Yeseva One font family, packaged for Python by fontpkg"
+2026-11-30T04:14:24Z,fontpkg-vazirmatn,33.3,,OFL-1.1,144534,"Vazirmatn font family, packaged for Python by fontpkg"
+2026-11-30T04:14:26Z,fontpkg-chelsea-market,1.0,,OFL-1.1,89158,"Chelsea Market font family, packaged for Python by fontpkg"
+2026-11-30T04:19:57Z,sha4,1.0.0,,MIT,12717,A possible SHA4 implementation carefully designed
