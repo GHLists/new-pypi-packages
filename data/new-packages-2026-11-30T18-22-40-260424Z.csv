@@ -1,0 +1,38 @@
+created_at,package,version,author,license,size,summary
+2026-11-30T13:42:34Z,odoo-addon-edi-exchange-deduplicate-payload-oca,19.0.1.0.0.2,"Camptocamp, Odoo Community Association (OCA)",LGPL-3,30138,"Do not send payloads already exported, mark them as obsolete"
+2026-11-30T17:24:33Z,dantron-etl-tools,0.11.1,DanTron Inc,Apache-2.0,3238186,"Data pipelines written as YAML files, built from a fixed set of tools, with every step's rows open to inspection."
+2026-11-30T17:25:04Z,mypackage-blekthsety52,0.1.6,You <you@example.com>,MIT,10920,A sample Python package initialized with modern tooling.
+2026-11-30T17:27:08Z,entmatch,0.3.0rc1,CreAI-mx,Apache-2.0,655251,"Typed, calibrated, auditable entity matching and comparison library."
+2026-11-30T17:28:05Z,indieward,0.1.1,,MIT,6343463,"Anti-clone toolkit for indie game developers: signed timestamped proof, watermarks, trap markers, plagiarism checks and takedown drafts. Runs locally; never sends anything."
+2026-11-30T17:32:50Z,rill-gnn,0.1.0,,MIT OR Apache-2.0,2179666,Rust-backed neighbor sampling for PyTorch with zero-copy DLPack batch handoff
+2026-11-30T17:33:01Z,tridant-id,0.0.0,"Tridant, Inc.",Proprietary,1988,Placeholder. The tridant id SDK is not distributed on PyPI.
+2026-11-30T17:34:27Z,bdew-api,0.1.1,Project SimCyberGrid <simcybergrid@haw-hamburg.de>,Apache-2.0,50832,BDEW API as part of communication in German energy sytem
+2026-11-30T17:34:27Z,crewai-helmswap,0.1.0,Summit Private Credit LLC,MIT,14760,CrewAI tools for HelmSwap: quote and build unsigned swap transactions. The agent's wallet signs and sends. Never holds keys.
+2026-11-30T17:35:40Z,plexembler,0.5.0rc1,Jacques Serizay,MIT,4695431,"Reference genomes, gene annotations, Hi-C maps and expression tables for every species of a pool, from per-species nanopore reads and pooled Hi-C, WGS and RNA-seq"
+2026-11-30T17:38:14Z,oxidize-safe,0.3.0,Ahmed Elalfy,MIT,48820,"Move a slow Python function to Rust, and prove it still behaves the same, including on the edge cases a recorded run never hits."
+2026-11-30T17:39:23Z,tgcn,0.0.1,,MIT,568583,Parse NASA GCN Circulars into typed Python models.
+2026-11-30T17:40:30Z,agentslicer,0.1.3,Jason Cronje,AGPL-3.0-only,141331,"Let AI agents slice with OrcaSlicer, see the result, and run a Bambu Lab printer over LAN, via MCP"
+2026-11-30T17:44:03Z,envloom,0.0.1,envloom contributors,Apache-2.0,74844,"Create and select RL environments for software-engineering agents on demand, at the policy's learning frontier."
+2026-11-30T17:44:28Z,mfem-mpich,4.10.0.2rc7,MFEM development team,BSD-3-Clause,514309277,MPICH parallel binary add-on for PyMFEM
+2026-11-30T17:44:37Z,causal-cli,0.0.0,Ruocheng Guo,MIT,3492,One command-line entry point for coding agents to run causal discovery and effect estimation across open-source packages.
+2026-11-30T17:50:21Z,formacad,0.2.5,,Apache-2.0,356857,"OpenCAD geometry, modelling agent, and HTTP backend in one distribution"
+2026-11-30T17:52:34Z,ocultalo,1.1.0,Equipo OCULTALO,MIT,74523,"OCULTALO: librería Python para detectar, enmascarar y auditar PII en memoria."
+2026-11-30T17:53:06Z,searchharnes,0.1.0,SearchHarnes Core Team <core@edgemind.dev>,MIT,42523,"Subscription-Free Web Search, Firecrawl-Killer Markdown Scraper & GroundAnchor Audit Engine for AI Agents."
+2026-11-30T17:57:08Z,cbomly,0.2.0,Cbomly <team@cbomly.com>,Apache-2.0,137638,"Find the cryptography in your software, write a CycloneDX CBOM, and check it is quantum-safe."
+2026-11-30T17:59:12Z,fighter1107a,0.1.0,,,19223,Print AI in Software Engineering lab assignment codes in the terminal
+2026-11-30T18:01:07Z,ErisPulse-MatrixMetaBot,0.8.0,Mike Wang <diamochang@yeah.net>,LGPL-3.0-or-later,190843,为 Matrix 实例准备的 ErisPulse 元机器人模块。
+2026-11-30T18:02:46Z,proofsku-upc-tools,0.1.0,,MIT,11966,"Check UPC, EAN and GTIN codes: check digits, lost leading zeros from Excel, scientific notation, UPC-E and GTIN to UPC conversion."
+2026-11-30T18:05:38Z,lexsi-mason,2.0.0,Lexsi Labs,LicenseRef-LSAL-2.0,230152,"The coding harness that makes open models ship, with every step on the record. In your terminal, VS Code and the SDK."
+2026-11-30T18:07:31Z,fivesocket,0.1.0,FiveSocket <hello@fivesocket.com>,MIT,13413,"Zero-dependency Python client for MetaTrader 5 over FiveSocket's hosted REST API. Works on macOS, Linux, Docker, and Windows."
+2026-11-30T18:07:40Z,open-privacy-protocol,0.1.0a2,The Open Privacy Protocol Authors,Apache-2.0,75092,"Open Privacy Protocol (OPP) for Python: validate privacy models, resolve sharing rules for PII redaction and confidential AI, and call OPP Engine."
+2026-11-30T18:09:27Z,open-privacy-protocol-engine,0.1.0a1,The Open Privacy Protocol Authors,Apache-2.0,1053713,OPP Engine: generate Open Privacy Protocol privacy models from any data source and serve them to agents over HTTP and MCP
+2026-11-30T18:09:54Z,short-term-api-service-warehouse-models,0.0.2,,MIT,4289,Reserved name placeholder - not a functional package.
+2026-11-30T18:11:55Z,azure-mgmt-guestconfigurationinventory,0.0.0b1,Microsoft Corporation <azuresdkengsysadmins@microsoft.com>,MIT,3438,This package will be released in the near future. Stay tuned!
+2026-11-30T18:11:58Z,wfMiniAPI,0.3.0,RADICAL-Cybertools Team <info@radical-cybertools.org>,MIT,64097,Emulation kernels and building blocks for RADICAL workflow mini-apps
+2026-11-30T18:12:07Z,costlint,0.3.0,Madhav,MIT,82922,CostLint — Pre-merge AI token cost & loop safety linter for Python
+2026-11-30T18:14:02Z,afterimage-gdpr,0.1.0,Farid Kosarifard,Apache-2.0,136790,"Find every place a data subject can still be recovered in an Apache Iceberg lakehouse after a DELETE, and produce erasure evidence."
+2026-11-30T18:17:29Z,bnb-chainkit,0.1.0,Peter Nzomo <pmzomo@gmail.com>,Apache-2.0,132867,"Measure exactly when a BNB Smart Chain token can be sold after it is bought, on the chain's real 0.45 second clock. Simulation only: no keys, no wallet, nothing sent."
+2026-11-30T18:17:40Z,proxdecay,0.1.1,,MIT,8959,Exponential distance-decay proximity score for geographic coordinates
+2026-11-30T18:19:38Z,hyperapi-sdk,0.7.1,HyperAPI <research@hyperbots.com>,Apache-2.0,197791,"HyperAPI Python SDK - Document intelligence APIs (parse, extract, classify, split, redact)"
+2026-11-30T18:19:51Z,openneurofs,0.1.0rc1,,"MIT License Copyright (c) 2026 neuroscales Permission is hereby granted, free of charge, to any per…",20819,An fsspec filesystem for OpenNeuro
+2026-11-30T18:21:25Z,vcomputer,0.1.0,Александр Бахшиев <palexab@gmail.com>,MIT,181006,"Учебный виртуальный компьютер: видеопамять, текст и графика, клавиатура, мышь, звук и диск для первых игр на Python"
