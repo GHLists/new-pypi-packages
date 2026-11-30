@@ -1,0 +1,21 @@
+created_at,package,version,author,license,size,summary
+2026-11-30T05:19:12Z,chenchen-health-tool,1.0,chenchen,,5447,健康生活计算工具：BMI评估与理想体重查询
+2026-11-30T05:21:09Z,docx-book-typeset,1.0.0,Alessandro Catorcini <alessandro@catorcini.com>,Apache-2.0,94599,Turn a Word manuscript into a retail EPUB 3 and a print-ready PDF
+2026-11-30T05:25:21Z,cx-ifc-engine-test,0.0.2,,Proprietary,33610,Feasibility test package for a compiled engine. No functionality.
+2026-11-30T05:33:24Z,assert-cpp-definition-is-used,20261130055651,10U Labs <dev@10ulabs.com>,Apache-2.0,74096,CLI tool to assert that every C++ definition in a tree is reached from a root of the program
+2026-11-30T05:33:36Z,pictograph-local-engine,0.1.0,Pictograph,Proprietary,2651196,"The Pictograph local engine for macOS (Apple silicon): a deployment or a workflow run on this Mac, offline."
+2026-11-30T05:37:42Z,uid-generator-mcp,0.1.0,,Apache-2.0,18926,"Standalone snowflake unique-ID issuing MCP server (pure Python, no JVM)."
+2026-11-30T05:40:43Z,everydaydevops-luff,3.0.1,Mark C Allen <mark@markcallen.com>,MIT,171230,Engineering tooling for Flutter applications
+2026-11-30T05:43:08Z,magentic-datacircle,0.1.0,,MIT,23442,magentic functions for the Datacircle API: find the best GTM APIs
+2026-11-30T05:55:02Z,intfile,0.0.5a1,Alt House,Apache-2.0,122125,"Create, version and query self-contained INT files"
+2026-11-30T05:55:40Z,tanze,0.1.1,tanbopiao,MIT,21399,探赜 tanze — 轻量深研算子：规划→检索→成稿，纯标准库零依赖，内存几十 MB（提炼自 deer-flow 编排思路）
+2026-11-30T05:55:51Z,pialuo,0.1.1,tanbopiao,MIT,32740,爬罗剔抉 pialuo — 轻量网页抓取与结构化提取算子：纯标准库零依赖，内存个位数 MB（提炼自 Crawl4AI 核心思路）
+2026-11-30T06:00:45Z,sphinx-cjk-aware,0.1.0,Yufei Li <yufeiminds@gmail.com>,MIT,92286,CJK-aware inline spacing for Sphinx: remove artificial spaces around inline markup in Chinese and Japanese text
+2026-11-30T06:10:01Z,smartsearch-ai,4.7.0,Weblink Technologies,SmartSearch AI SDK and Examples License Copyright (c) 2026 Weblink Technologies LLC. All rights res…,72466,"Python SDK for SmartSearch AI project search, Workplace and user provisioning"
+2026-11-30T06:11:04Z,cheap-tts-mcp,0.1.0,Cheap TTS,MIT,18646,"Text-to-speech MCP server for Claude, Cursor, VS Code and other AI assistants: natural Vietnamese and multilingual voices, generated locally"
+2026-11-30T06:13:43Z,mish-cuda,0.0.1,campaign-n3,MIT,1681,Benign dependency-free stub for an authorized name-claim proof
+2026-11-30T06:15:36Z,doxtr-epub-theme-core,0.1.0,Jens Frey,,37326,Core accessible Sphinx EPUB3 theme powered by doxtr-theme-core with WCAG contrast and light/dark mode support.
+2026-11-30T06:15:55Z,supergravity-mcp,0.1.1,B站IM榴莲 (IMLIULIAN),Apache-2.0,146558,"Bring your paid web AI subscription perks (Google AI Ultra: Colab Pro+, Flow, Flow Music, Whisk, NotebookLM, Gemini Deep Research) into Antigravity, Claude Code, Gemini CLI, and OpenAI Codex via one…"
+2026-11-30T06:19:08Z,langextract-sarvam,0.1.0,,Apache-2.0,22184,Sarvam AI provider plugin for LangExtract: grounded extraction with Sarvam-105B and Sarvam open-weight models
+2026-11-30T06:19:49Z,mcpstat-sdk,0.1.0,MCPStat,MIT,19973,Python SDK for MCPStat telemetry
+2026-11-30T06:19:55Z,mistralai-datacircle,0.1.0,,MIT,30174,Mistral tools for the Datacircle API: find the best GTM APIs

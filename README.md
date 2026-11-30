@@ -8,28 +8,31 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 05:18 UTC
+## Latest list — 2026-11-30 06:21 UTC
 
-New packages created between 2026-11-30 04:22 UTC and 2026-11-30 05:18 UTC.
+New packages created between 2026-11-30 05:18 UTC and 2026-11-30 06:21 UTC.
 
-[Full CSV](data/new-packages-2026-11-30T05-18-53-919426Z.csv)
+[Full CSV](data/new-packages-2026-11-30T06-21-40-583571Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-11-30 04:24:08 | [kapso-python](https://pypi.org/project/kapso-python/) | 0.1.0a2 | Elier Fajardo | 27.6 kB | Unofficial Python SDK for Kapso (WhatsApp Business): webhooks, typed payloads a… |
-| 2026-11-30 04:26:59 | [triplane](https://pypi.org/project/triplane/) | 0.1.0 | Jack Lu | 218.7 kB | Three-plane isolated Python runtime framework for persistent-connection apps (G… |
-| 2026-11-30 04:30:05 | [h7-shared](https://pypi.org/project/h7-shared/) | 0.1.1 | Hash7 <dev@hash7.io> | 39.5 kB | Shared protocols for Hash7: wallet, transport, price |
-| 2026-11-30 04:33:07 | [modelpolis](https://pypi.org/project/modelpolis/) | 0.1.0 | Tan Lab | 136.2 kB | Run sequence-to-function models through one model-agnostic API, each in its own… |
-| 2026-11-30 04:34:49 | [kotha](https://pypi.org/project/kotha/) | 0.2.0rc1 | Tatsuki Onishi | 65.2 kB | RCT-anchored conditional borrowing of external aggregate evidence with recorded… |
-| 2026-11-30 04:43:21 | [kdomainbench](https://pypi.org/project/kdomainbench/) | 0.1.0 |  | 160.5 kB | Benchmark of spatial-domain number (k) estimation methods with one interface |
-| 2026-11-30 04:47:02 | [eeipu](https://pypi.org/project/eeipu/) | 1.0.0 | Ridwan Salahuddeen <ridzy619@… | 73.0 kB | Memoization- and Cost-Aware Bayesian Optimization (EEIPU) for Multi-Stage ML Pi… |
-| 2026-11-30 04:50:07 | [aipass-hooks](https://pypi.org/project/aipass-hooks/) | 0.0.1 | AIPass | 2.2 kB | Reserved for the AIPass project: hooks, as a standalone package. Code arrives w… |
-| 2026-11-30 04:50:46 | [graphql-core-speedups](https://pypi.org/project/graphql-core-speedups/) | 0.1.0 |  | 1.1 MB | Optional Rust accelerator for graphql-core execution. |
-| 2026-11-30 04:52:53 | [aipass-mail](https://pypi.org/project/aipass-mail/) | 0.0.1 | AIPass | 2.2 kB | Reserved for the AIPass project: mail, as a standalone package. Code arrives wi… |
-| 2026-11-30 04:53:55 | [true-level-replication](https://pypi.org/project/true-level-replication/) | 0.10.4 | True Level: Playblast maintai… | 56.6 kB | True Level: Playblast fork of the replication object replication library |
-| 2026-11-30 04:54:37 | [step-printer](https://pypi.org/project/step-printer/) | 0.1.0 | Yosua Yerikho <yosua.yerikho1… | 7.5 kB | Reusable colored step logger powered by Rich |
-| 2026-11-30 04:54:51 | [furiosa-tcl](https://pypi.org/project/furiosa-tcl/) | 2026.6.0b0 | "FuriosaAI, Inc." <pkg@furios… | 390.3 kB | Tensor Contraction Language (TCL) for FuriosaAI NPU |
-| 2026-11-30 04:57:38 | [vina-metal](https://pypi.org/project/vina-metal/) | 0.0.1 |  | 198.8 kB | Apple Silicon Metal-accelerated AutoDock Vina |
-| 2026-11-30 04:58:20 | [ozdenui-jupyter](https://pypi.org/project/ozdenui-jupyter/) | 0.1.0 | Bugra Ozden | 2.8 MB | Modern apps in the output of a notebook cell, in plain Python: the objects and… |
-| 2026-11-30 05:00:22 | [shopee-beeai-agent-runtime](https://pypi.org/project/shopee-beeai-agent-runtime/) | 0.0.0 | sc | 2.5 kB | A small example package |
-| 2026-11-30 05:13:53 | [pyquantumkit-run](https://pypi.org/project/pyquantumkit-run/) | 0.1.0 | Wei Sun <sunwei@ihep.ac.cn>,… | 36.6 kB | A cross-platform executor for quantum circuits and programs written by PyQuantu… |
+| 2026-11-30 05:19:12 | [chenchen-health-tool](https://pypi.org/project/chenchen-health-tool/) | 1.0 | chenchen | 5.4 kB | 健康生活计算工具：BMI评估与理想体重查询 |
+| 2026-11-30 05:21:09 | [docx-book-typeset](https://pypi.org/project/docx-book-typeset/) | 1.0.0 | Alessandro Catorcini <alessan… | 94.6 kB | Turn a Word manuscript into a retail EPUB 3 and a print-ready PDF |
+| 2026-11-30 05:25:21 | [cx-ifc-engine-test](https://pypi.org/project/cx-ifc-engine-test/) | 0.0.2 |  | 33.6 kB | Feasibility test package for a compiled engine. No functionality. |
+| 2026-11-30 05:33:24 | [assert-cpp-definition-is-used](https://pypi.org/project/assert-cpp-definition-is-used/) | 20261130055651 | 10U Labs <dev@10ulabs.com> | 74.1 kB | CLI tool to assert that every C++ definition in a tree is reached from a root o… |
+| 2026-11-30 05:33:36 | [pictograph-local-engine](https://pypi.org/project/pictograph-local-engine/) | 0.1.0 | Pictograph | 2.7 MB | The Pictograph local engine for macOS (Apple silicon): a deployment or a workfl… |
+| 2026-11-30 05:37:42 | [uid-generator-mcp](https://pypi.org/project/uid-generator-mcp/) | 0.1.0 |  | 18.9 kB | Standalone snowflake unique-ID issuing MCP server (pure Python, no JVM). |
+| 2026-11-30 05:40:43 | [everydaydevops-luff](https://pypi.org/project/everydaydevops-luff/) | 3.0.1 | Mark C Allen <mark@markcallen… | 171.2 kB | Engineering tooling for Flutter applications |
+| 2026-11-30 05:43:08 | [magentic-datacircle](https://pypi.org/project/magentic-datacircle/) | 0.1.0 |  | 23.4 kB | magentic functions for the Datacircle API: find the best GTM APIs |
+| 2026-11-30 05:55:02 | [intfile](https://pypi.org/project/intfile/) | 0.0.5a1 | Alt House | 122.1 kB | Create, version and query self-contained INT files |
+| 2026-11-30 05:55:40 | [tanze](https://pypi.org/project/tanze/) | 0.1.1 | tanbopiao | 21.4 kB | 探赜 tanze — 轻量深研算子：规划→检索→成稿，纯标准库零依赖，内存几十 MB（提炼自 deer-flow 编排思路） |
+| 2026-11-30 05:55:51 | [pialuo](https://pypi.org/project/pialuo/) | 0.1.1 | tanbopiao | 32.7 kB | 爬罗剔抉 pialuo — 轻量网页抓取与结构化提取算子：纯标准库零依赖，内存个位数 MB（提炼自 Crawl4AI 核心思路） |
+| 2026-11-30 06:00:45 | [sphinx-cjk-aware](https://pypi.org/project/sphinx-cjk-aware/) | 0.1.0 | Yufei Li <yufeiminds@gmail.co… | 92.3 kB | CJK-aware inline spacing for Sphinx: remove artificial spaces around inline mar… |
+| 2026-11-30 06:10:01 | [smartsearch-ai](https://pypi.org/project/smartsearch-ai/) | 4.7.0 | Weblink Technologies | 72.5 kB | Python SDK for SmartSearch AI project search, Workplace and user provisioning |
+| 2026-11-30 06:11:04 | [cheap-tts-mcp](https://pypi.org/project/cheap-tts-mcp/) | 0.1.0 | Cheap TTS | 18.6 kB | Text-to-speech MCP server for Claude, Cursor, VS Code and other AI assistants:… |
+| 2026-11-30 06:13:43 | [mish-cuda](https://pypi.org/project/mish-cuda/) | 0.0.1 | campaign-n3 | 1.7 kB | Benign dependency-free stub for an authorized name-claim proof |
+| 2026-11-30 06:15:36 | [doxtr-epub-theme-core](https://pypi.org/project/doxtr-epub-theme-core/) | 0.1.0 | Jens Frey | 37.3 kB | Core accessible Sphinx EPUB3 theme powered by doxtr-theme-core with WCAG contra… |
+| 2026-11-30 06:15:55 | [supergravity-mcp](https://pypi.org/project/supergravity-mcp/) | 0.1.1 | B站IM榴莲 (IMLIULIAN) | 146.6 kB | Bring your paid web AI subscription perks (Google AI Ultra: Colab Pro+, Flow, F… |
+| 2026-11-30 06:19:08 | [langextract-sarvam](https://pypi.org/project/langextract-sarvam/) | 0.1.0 |  | 22.2 kB | Sarvam AI provider plugin for LangExtract: grounded extraction with Sarvam-105B… |
+| 2026-11-30 06:19:49 | [mcpstat-sdk](https://pypi.org/project/mcpstat-sdk/) | 0.1.0 | MCPStat | 20.0 kB | Python SDK for MCPStat telemetry |
+| 2026-11-30 06:19:55 | [mistralai-datacircle](https://pypi.org/project/mistralai-datacircle/) | 0.1.0 |  | 30.2 kB | Mistral tools for the Datacircle API: find the best GTM APIs |
