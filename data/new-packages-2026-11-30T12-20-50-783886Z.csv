@@ -1,0 +1,49 @@
+created_at,package,version,author,license,size,summary
+2026-11-30T11:21:31Z,runtimeconditions-aws-sqs,0.2.0,,,90138,"Use this extension when your workload uses Amazon SQS, the message queue service from AWS."
+2026-11-30T11:21:43Z,soneboost-api,0.1.0,SoneBoost Studio <support@soneboost.com>,MIT,8219,Official Python client for the SoneBoost REST API v2 with Idempotency-Key support.
+2026-11-30T11:21:45Z,fajfield-reports,0.1.0,Fajfield,MIT,13391,"Render invoices and multi-page reports from Fajfield templates (.fjt) to PDF from Python, through a self-hosted Fajfield report server. RDLC-style reports without Windows."
+2026-11-30T11:22:01Z,modora,0.1.0,Bytesraw,Apache-2.0,1763999,Open-source Python framework for modular business applications
+2026-11-30T11:23:55Z,decal-ccc,0.2.0,K03 Senescence_Comm,MIT,21978,decal: decoy-calibrated identifiability audit for differential cell-cell communication
+2026-11-30T11:25:01Z,melodai,1.5.0,MelodAI <hello@melodai.ai>,MIT,123880,"Official Python client for the MelodAI Public API: generate songs, split stems, transcribe tabs."
+2026-11-30T11:25:03Z,lattab,0.2.0,Jianqi Huang <jianqi_huang@outlook.com>,MIT,228276,Convert DataFrames and regression results to LaTeX tables in multiple formats
+2026-11-30T11:25:36Z,minimindslab-json-scalar-group-counts,0.1.0,MiniMindsLab,MIT,8029,"Count scalar values for one selected key across a JSON object with records, returning a deterministic frequency map that treats null and missing consistently."
+2026-11-30T11:25:45Z,yt-clipper,0.2.0,Soham,MIT,43555,"100% Free, Local AI YouTube Video Highlight Finder, Shorts/TikTok Maker & Clipper powered by Ollama and FFmpeg"
+2026-11-30T11:26:15Z,protectbayes,0.1.0.dev1,"Selim Yaman <selimyaman26@gmail.com>, Yasir Atalan <ayasiratalan@gmail.com>, Jeff Gill <jgill@ameri…",MIT,150798,"Bayesian partially protected Lasso and elastic net regression for Gaussian, Bernoulli and Poisson outcomes"
+2026-11-30T11:26:54Z,movedby,0.1.0,nnfuzzy,MIT,101895,"What moved the decision: SHAP- and LIME-style attribution for typed decision models (Jev, OpenAI Decisions, Kairos), with a noise floor, a budget and a ledger"
+2026-11-30T11:29:02Z,wfm-app,0.0.1,Bogdan Putintsev,,3172,"WFM (works for me): one local app for AI-assisted development. Placeholder release, the app is not built yet."
+2026-11-30T11:31:51Z,newspilot,0.1.0,NewsPilotAI,AGPL-3.0-only,570582,"NewsPilot AI engine: human-approved, source-cited news automation"
+2026-11-30T11:32:41Z,sandboxplease,0.1.0,SandboxPlease,MIT,60327,"One API key, every agent sandbox provider: create sandboxes on E2B, Daytona, Modal, Vercel and more, with routing and fallbacks. Python client for SandboxPlease."
+2026-11-30T11:33:34Z,blaym-notebook-types,0.1.0a2,,Apache-2.0,171890,Shared Blaym Jupyter contracts: Pydantic models and JSON Schema
+2026-11-30T11:34:59Z,blaym-notebook,0.1.0a1,,Apache-2.0,436509,"Editor-neutral core of Blaym for notebooks: history, store, service and recording"
+2026-11-30T11:35:19Z,blaym-jupyter,0.1.0a1,Gary Pate <engineseer40@gmail.com>,Apache-2.0,233038,"History, replay and branching for Jupyter notebooks"
+2026-11-30T11:35:41Z,nex-airgap,0.1.0,The Trinity <inquiries@houseoflawpc.com>,AGPL-3.0-or-later,31620,Cognitive Air-Gap Virtual Filesystem & Token Firewall for Multi-Megabyte Ingestion
+2026-11-30T11:36:40Z,num2words-mg,1.0.0,Maniry Antonio,MIT,18644,Conversion de nombres et de montants en Ariary en toutes lettres malagasy.
+2026-11-30T11:36:49Z,eighthnail,0.0.1,EighthNail <ops@eighthnail.com>,MIT,6334,Deterministic guardrails and containment harness for autonomous AI agents.
+2026-11-30T11:38:53Z,acps-listening-trainer,1.0.0,ACPs Listening Trainer Engineering,MIT,31942,"Protocol-native multi-agent dictation review for BBC, VOA and TOEFL TPO listening practice. A Transcriber Agent aligns omissions and mishearings, a Phonetics Agent diagnoses linking, weak forms and e…"
+2026-11-30T11:40:39Z,rhoella-cldr,0.1.0,Metanorma,BSD-2-Clause,33881,"rhoella-cldr — the sealed CLDR locale data for the rhoella Fluent engine: checksum-sealed JSON artifacts (plural rules, RBNF spellout/ordinal rule sets, gregorian calendar symbol tables, list pattern…"
+2026-11-30T11:44:49Z,agent402-worker-functions,0.1.0,"""Cardhavok LLC (doing business as Havok Holdings LLC)"" <mike@agent402.tools>",MIT,32115,"Agent402 worker and functions for use with the GAME framework's Python SDK (the applied layer of Agentic Finance): search, find and call Agent402's 500+ pay-per-call tools (x402 or MPP), plus the fla…"
+2026-11-30T11:47:10Z,keta-cve-scan,0.1.0,,,85291,keta-cve-scan: generic CLI + MCP dependency CVE scanner built on cliyard
+2026-11-30T11:49:05Z,fastqq,0.1.1,zetsr,,115711,基于 Windows UI Automation 的零注入 QQNT 桌面网关，提供严格兼容 OneBot v11 的 WebSocket 接口。
+2026-11-30T11:49:17Z,vmsp-sdk,0.0.1,APIMatic Developer <developer@apimatic.io>,,262782,SDK for Shell VMSP API
+2026-11-30T11:49:29Z,nuntio,0.1.0,,MIT,5109,Domain objects and interfaces for MQTT clients
+2026-11-30T11:49:30Z,nuntio-paho,0.1.0,,MIT,4671,paho-mqtt provider for nuntio
+2026-11-30T11:49:31Z,nuntio-sqlite,0.1.0,,MIT,5121,SQLite message store for the nuntio monitor
+2026-11-30T11:49:33Z,nuntio-app,0.1.0,,MIT,8780,Application services shared by nuntio-web and nuntio-cli
+2026-11-30T11:51:53Z,lerobot-robot-cyberbeast,0.1.0,CyberBeast,MIT,57283,LeRobot robot plugin for CyberBeast joint modules (robot_mc / N32H473 FOC firmware)
+2026-11-30T11:52:05Z,se-jobmarket-mcp,0.1.0,,MIT,89603,"MCP server for skill trends in Swedish Data/IT job ads (JobTech, 2016 onwards)"
+2026-11-30T11:56:36Z,routly,0.1.1,Abdulbosit Alijonov <me@alijonov.uz>,MIT,54728,"A lightweight, modern Python microframework for Web & REST APIs"
+2026-11-30T11:58:18Z,memshare-transcript,0.1.0,Travis Zhang,,13236,本地 whisper.cpp 转写（CLI + HTTP）
+2026-11-30T11:58:31Z,sheezy-dl,0.1,,,20775,Sheezy.art downloader
+2026-11-30T12:01:36Z,tickerq-sdk,0.1.0,Arcenox,,87937,Run Python jobs on a TickerQ scheduler over gRPC
+2026-11-30T12:02:55Z,iris-safety-evals,0.1.0,,Apache-2.0,37327,IRIS safety evaluations for Inspect AI
+2026-11-30T12:03:26Z,tokfuse,0.1.0,Kite <192934406+ByKite@users.noreply.github.com>,MIT,57355,Fail-closed spend pre-reservation proxy and tool-loop circuit breaker for CLI and MCP AI agents.
+2026-11-30T12:04:47Z,pmfrancisco-devkit,0.4.0,,MIT,30259,"Cross-platform CLI tools to keep many git repos in sync at once: status, pull, push, prune, switch and clean"
+2026-11-30T12:05:34Z,endurasolution-rob,1.0.0,"EnduraSolution (Alappuzha, Kerala, India)",MIT,27283,"ROB (Run On Background) by EnduraSolution - Python SDK and CLI for the ROB process manager: logs, crash reports, auto-restart, cron jobs, timers, health checks and an optional web dashboard."
+2026-11-30T12:06:59Z,weaviate-client-web,4.25.1rc0,Weaviate <hello@weaviate.io>,BSD-3-Clause,19334,grpc-web / WASM (Pyodide) transport for the Weaviate Python client
+2026-11-30T12:09:06Z,outerlimit-governance-genkit,0.0.0rc6,Outerlimit,Apache-2.0,11505,Outerlimit agent governance for Genkit. Placeholder.
+2026-11-30T12:13:05Z,media-classifier,0.2.0,,MIT,4052745,Offline multimodal content-safety classifier (pre-upload filter and moderator triage aid)
+2026-11-30T12:13:30Z,driftmind,1.1.0,"""Thingbook.io"" <roman.f@thingbook.io>",MIT,66091,Python client and demo utilities for DriftMind forecasting API
+2026-11-30T12:16:08Z,grep-mcp-tools,0.1.0,Peng Qian,MIT,77412,"Proxy-layer MCP server: downstream sees search/invoke/status, upstream tools are indexed as plain JSONL and searched on demand"
+2026-11-30T12:18:00Z,microworker,1.0.0,Microworker.app <contact@microworker.app>,MIT,30170,"Official Python client for the Microworker.app micro-task API: post and fund tasks, review submissions, verify webhooks."
+2026-11-30T12:19:25Z,framera,1.0.0,Framera AI,MIT,69069,"Framera API for Python: AI films, avatar videos, UGC ads, images, audio, tools and swaps from your own app."
+2026-11-30T12:19:48Z,llmgw,0.1.7,,,52977,小型 LLM 网关：透明转发 + SSE 逐帧留痕 + 断流归因 + 排查面板
