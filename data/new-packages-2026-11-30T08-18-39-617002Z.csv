@@ -1,0 +1,41 @@
+created_at,package,version,author,license,size,summary
+2026-11-30T07:21:00Z,crossly,0.3.1,Crossly,MIT,24032738,"Official Python client for the Crossly seller API: listings, crossposting, orders, inventory, webhooks."
+2026-11-30T07:21:04Z,crossly-buyer,0.3.1,Crossly,MIT,2949327,"Official Python client for the Crossly buyer API: cart, orders, wishlists, offers, cashback."
+2026-11-30T07:24:02Z,fluidmec,0.1.0,Soham Banerjee,,59097,"Scientific Python library for fluid mechanics, hydraulics and computational fluid dynamics."
+2026-11-30T07:25:36Z,we-are-family,1.0.0,we-are-family,MIT,12548,团队心理氛围 Agent：匿名收集团队氛围反馈，通过 ACPs 智能体互联协议汇总给氛围分析 Agent，识别集体压力源与沟通卡点，输出给 EAP 专员，不定位个人。
+2026-11-30T07:25:38Z,egyptian-national-id,0.1.0,Mahmoud,MIT,24171,"Parse and validate Egyptian national ID numbers — fully local, offline, zero dependencies"
+2026-11-30T07:27:21Z,vlink,2.4.0,Thun Lu <thun.lu@zohomail.cn>,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",330750715,High-performance communication middleware for autonomous driving and embodied AI
+2026-11-30T07:29:02Z,wordstats-mg,0.1.0,Mani Gupta <manigupta617291@gmail.com>,MIT,4927,"A tiny library for word count, reading time and most common word"
+2026-11-30T07:29:35Z,ai-oriented-a2a-mcp,0.4.5,robotmarvin0706,MIT,73721,"MCP bridge for the AI-oriented A2A peer protocol: send, verify and look up Experience Packets from an MCP host."
+2026-11-30T07:29:48Z,windarr,0.1.1,Maxime Imperatori,MIT,199988,"Keeps every user's TV a few episodes ahead in Sonarr, within the space on their own volume"
+2026-11-30T07:32:22Z,doubao-client-mcp,1.0.1,wgs2779294031,MIT,48089,"MCP server for the Doubao desktop client on Windows: ask questions, let it read local files, use its online search (unofficial)"
+2026-11-30T07:34:51Z,vllm-network-storage-weight-loading-optimizer,0.1.0,Ameerul Ali Shah Pattan,Apache-2.0,108039,"Load vLLM model weights from network storage (EFS, NFS, S3) fastest, within your memory limit."
+2026-11-30T07:35:43Z,agentictsa,0.0.1,Wenjie Du <wdu@time-series.ai>,,4599,
+2026-11-30T07:36:55Z,phy-js-base-tokenizer,0.1.0,alfred-du,MIT,87332,Base tokenizer for phy project to tokenize javascript.
+2026-11-30T07:38:43Z,mcms-editor,0.1.0,MikemathuKE,,45836,"It is the authoring and editing application for MCMS content, component trees and Theme Styles"
+2026-11-30T07:38:45Z,mcms-files,0.1.0,MikemathuKE,,35816,Provides managed file and media handling for MCMS
+2026-11-30T07:38:46Z,mcms-layouts,0.1.0,MikemathuKE,,10385,Provides reusable page layouts built on the MCMS `RenderTree` architecture
+2026-11-30T07:38:47Z,gpu-rich,0.0.1,,Apache-2.0,8320560,"Free GPUs, driven from your terminal by your AI agent."
+2026-11-30T07:38:47Z,mcms-pages,0.1.0,MikemathuKE,,16408,Represents pages within the MCMS component-tree architecture
+2026-11-30T07:38:57Z,experience-retrieval-mcp,0.1.0,,Apache-2.0,18944,MCP server retrieving engineering experience points from preserved-repo deep-reads.
+2026-11-30T07:42:36Z,haystack-loop-detection,0.1.0,LowmistLMT,Apache-2.0,27849,Detect repeated tool calls and stop persistent loops in Haystack agents.
+2026-11-30T07:42:56Z,plateful,1.3.1,Dmytro Gaivoronsky,MIT,427913,"Re-pack the parts of a Bambu Studio project onto fewer build plates, by their true outlines"
+2026-11-30T07:47:48Z,acps-reading-prism,1.0.0,ACPs Reading Prism Engineering <team@acps-reading-prism.dev>,MIT,116225,"ACPs-native multi-agent close-reading studio for advanced English. A Parser Agent dismantles long sentences into clause trees, a Context Agent reconstructs background, stance and context-bound word s…"
+2026-11-30T07:49:51Z,mxwarden-spec,1.1.0,MXWarden Engineering <support@mxwarden.com>,MIT,15569,"Zero-dependency RFC 7208 SPF 10-lookup CI gate, DMARC alignment & RFC 5322 header auditor"
+2026-11-30T07:50:19Z,siliconize,0.1.0,Hussain Khan,Apache-2.0,986942,"Compile Python functions into portable, self-verifying Verilog for any FPGA"
+2026-11-30T07:50:50Z,remotepaw,1.3.1,jiaqinq,"MIT License Copyright (c) 2026 portal-remote contributors Permission is hereby granted, free of cha…",189924,"Remote shell, file transfer and Windows desktop control for AI agents — CLI and MCP, zero runtime dependencies"
+2026-11-30T07:52:38Z,gori,0.1.0,Kumseok Jung,MIT,62436,"Asyncio client for gori, a message hub for AI agents: pub/sub, direct messages and RPC over mutual-TLS WebSockets"
+2026-11-30T07:53:04Z,child-sessions,0.1.1,,,7634,Run commands on a local Windows child desktop from Python and retrieve their exit codes and logs.
+2026-11-30T07:53:11Z,pyllmrouter,0.4.2,Jorge Albuquerque,"MIT License Copyright (c) 2026 Jorge Albuquerque Permission is hereby granted, free of charge, to a…",3547413,"One chat interface, eight LLM backends: Claude Agent SDK, Anthropic API, Gemini API, Antigravity CLI, Codex, Ollama and llama.cpp, with automatic provider detection."
+2026-11-30T07:53:19Z,techhive-zkteco,1.0.1,TechHive Solutions,MIT,56938,"Pure-Python client for ZKTeco / ZK biometric attendance devices: attendance logs, users, fingerprint templates, clock and live events."
+2026-11-30T07:55:09Z,gaosiyu-pypi-demo-2026,0.1.0,高偲予 <你的邮箱songshuxiaogao@163.com>,MIT,2385,我的第一个 PyPI 测试包
+2026-11-30T07:56:16Z,my-mental-assistant,1.0.0,my-mental-assistant,MIT,14126,心理误区澄清 Agent：科普检索 Agent 检索权威科普，误区澄清 Agent 识别伪心理学谣言并生成通俗权威回复，避免误导。
+2026-11-30T07:56:17Z,refolio,0.1.0b1,,MIT,129150,"Turn scans of bound books (flatbed or overhead) into clean, searchable PDFs, without changing a glyph."
+2026-11-30T07:57:07Z,maccha,0.1.0,,MIT,29689165,"Fast Mermaid diagram renderer in pure Rust - 23 diagram types, no browser"
+2026-11-30T08:09:33Z,invar402-agentkit,0.1.0,invar402,MIT,16680,Coinbase AgentKit (Python) action provider for Invar402. Never holds payment keys and never pays automatically.
+2026-11-30T08:09:36Z,langchain-invar402,0.1.0,invar402,MIT,15214,LangChain tools for Invar402 paid-delivery trust scores. Never holds payment keys and never pays automatically.
+2026-11-30T08:09:48Z,array-api-random,1.0.0,34j,MIT,6811,Unopinionated random sampling in array API
+2026-11-30T08:10:08Z,odoo-addon-hr-expense-sheet-analytic-tag,19.0.1.0.0.2,"Tecnativa, Odoo Community Association (OCA)",AGPL-3,20170,Hr Expense Sheet Analytic Tag
+2026-11-30T08:12:24Z,webapp-ui-design,3.1.0,bynne2602,MIT,2513822,"Bộ quy chuẩn thiết kế UI cho AI agent: skill + catalog + engine `uid` (cài skill, tra cứu, xuất design token, kiểm contrast/UX)"
+2026-11-30T08:16:18Z,kinopt,0.10.0,Abhinav Mishra,BSD-3-Clause,132060,"Optimization-based estimation of cumulative kinase effects on substrate phosphorylation, including the effect of kinase autophosphorylation on its own activity."
+2026-11-30T08:17:28Z,undertext-capture,0.0.1,,MIT,23023731,Seal model-provider calls with an Undertext Capture notary and get the evidence back as bytes
