@@ -1,0 +1,44 @@
+created_at,package,version,author,license,size,summary
+2026-11-30T21:20:42Z,applescript-tools,3.0.0,pberba,MIT,791188,"Tools for analyzing AppleScript malware: decompiler, disassembler, emulator"
+2026-11-30T21:21:43Z,pyclab,1.0.0,"""Haroldo V. Ribeiro"" <hvribeiro@uem.br>",MIT AND LicenseRef-AGPL-3.0-with-URW-font-exception,627431,Everyday tools for data analysis and publication-quality plotting with matplotlib.
+2026-11-30T21:23:12Z,pydantic-jsonpatcher,0.1.0b1,Codemageddon <dev@codemageddon.me>,MIT License,121733,JSON Patch (RFC6902) implementation for Pydantic
+2026-11-30T21:24:27Z,freemusicvideo,0.1.0,FreeMusicVideo <support@freemusicvideo.ai>,MIT,10909,"Free music video maker for your own songs: upload your track and lyrics, watch every word sync on beat, and post it to YouTube, Shorts or TikTok tonight."
+2026-11-30T21:27:08Z,homomorphic,0.95,MatManSky <matmansky@yandex.ru>,MIT,103945,"Homomorphic image filtering in arbitrary-precision arithmetic (MPFR 256-bit): grayscale and color photos, white balance, bilateral denoising, Butterworth/Chebyshev/Gaussian frequency filters."
+2026-11-30T21:27:22Z,shxtoolkit,1.0.0,Tibor Váncza,MPL-2.0,491746,Reads AutoCAD .shx fonts and measures glyphs and text the way AutoCAD 2026 does.
+2026-11-30T21:31:45Z,filedashboard-mcp,1.0.0,Hessam Mamagani <hessam.mamagani@gmail.com>,AGPL-3.0-only,135455,"Privacy-first Excel, CSV, PDF & Word visual comparison, ML anomaly & DuckDB SQL SEP-1865 MCP App"
+2026-11-30T21:35:03Z,repodna-engine,1.0.1,Cihan Akalın <250541107@firat.edu.tr>,MIT,1580359,"RepoDNA — Developer Repository Intelligence Platform for AI agent context packing, architectural graph analysis, deep code intelligence, and live architecture monitoring."
+2026-11-30T21:36:26Z,entrylib-pages,0.1.0,EntryLib,Apache-2.0,205329,"EntryLib's pages for a claimset: the paper view and the record, as entrylib.org shows them"
+2026-11-30T21:37:03Z,eurofilings,0.1.0,Jan Miskiewicz,MIT,44179,"Income statement, balance sheet and cash flow of European listed companies as pandas DataFrames, from their ESEF annual reports."
+2026-11-30T21:39:10Z,ovos-home-plugin-dirigera,0.1.0a1,emkay-voice,Apache-2.0,26812,"IKEA DIRIGERA as a brand of ovos-PHAL-plugin-home: IKEA lights, outlets, blinds, air purifiers, sensors, remotes, rooms and scenes in the one home - paired with the hub's button, all in the house. Ma…"
+2026-11-30T21:39:12Z,ovos-home-plugin-homeassistant,0.1.0a1,emkay-voice,Apache-2.0,31232,"Home Assistant as a brand of ovos-PHAL-plugin-home: what Home Assistant exposes to voice assistants, its areas and aliases, in the one home - with the login the device already has. Made for Emkay."
+2026-11-30T21:40:26Z,ovos-skill-home,0.1.0a1,emkay-voice,Apache-2.0,296526,"OVOS skill: your home by voice - lights, heat, blinds and what's happening in the house, every brand in one home through ovos-PHAL-plugin-home, all in the house. Made for Emkay."
+2026-11-30T21:40:39Z,designopt,0.1.0,Eduardo Rodrigues Della Noce,MIT OR Apache-2.0,12978,Installs both DesignOpt implementations: DesignOptPy and the DesignOptRs Python interface
+2026-11-30T21:40:42Z,designoptpy,0.1.0,Eduardo Rodrigues Della Noce,MIT OR Apache-2.0,75254,Engineering optimization algorithms and applications
+2026-11-30T21:40:44Z,designoptpy-core,0.1.0,Eduardo Rodrigues Della Noce,MIT OR Apache-2.0,933798,"Shared DesignOptPy algorithms, geometry, numerical methods, and data interfaces"
+2026-11-30T21:40:48Z,designoptpy-point,0.1.0,Eduardo Rodrigues Della Noce,MIT OR Apache-2.0,2263665,DesignOptPy point algorithms and utilities
+2026-11-30T21:40:51Z,sontris-xunit2pdf,0.1.3,,LGPL-3.0-or-later,198812,Generate configurable PDF reports from JUnit XML test results.
+2026-11-30T21:40:56Z,kazesynth,0.1.0a0,Vardë <ichunjo.le.terrible@gmail.com>,EUPL-1.2,203787,A terminal UI and CLI to queue and run VapourSynth encodes.
+2026-11-30T21:41:12Z,agents-framework,0.3.0,,AGPL-3.0-or-later,629267,"Framework for small, single-purpose pain-signal / lead-finding agents."
+2026-11-30T21:42:13Z,langchain-relevan,0.1.0,Wisdom Omons,Apache-2.0,37322,"LangChain retriever for Relevan search, with feedback built in."
+2026-11-30T21:42:22Z,hyper-admin,1.0.0,Yevhenii Dehtiar <yevhenii.dehtiar@gmail.com>,MIT,15823073,"The Django-admin experience for FastAPI, generated from your Pydantic, SQLModel or SQLAlchemy models."
+2026-11-30T21:43:00Z,ferroseq,0.1.0,ferroseq contributors,MIT,25136357,"Fast, vectorised biological sequence analysis for Polars and pandas, powered by Rust."
+2026-11-30T21:44:02Z,irmy-common,1.0.0,"""Bendyna V. S.R.L."" <info@irmy.tech>",MIT,54510,"Common building blocks for IRMy Python services: config, logging, Redis client, JWT auth and FastAPI error handling"
+2026-11-30T21:44:11Z,ovos-home-plugin-hue,0.1.0a1,emkay-voice,Apache-2.0,24382,"Philips Hue as a brand of ovos-PHAL-plugin-home: Hue lights, rooms, scenes, sensors and switches in the one home, over the bridge's own local API - paired with the bridge's button, all in the house.…"
+2026-11-30T21:44:18Z,crawlora-rottentomatoes,0.1.0,Crawlora,MIT,72366,"Crawlora Rotten Tomatoes API client with 29 endpoints for movie and TV discovery, browse filters, critic profiles, reviews, and title details"
+2026-11-30T21:44:42Z,crawlora-x,0.1.0,Crawlora,MIT,46864,"Crawlora X API client with 8 endpoints for post search and details, profile information, highlights, and public timeline data"
+2026-11-30T21:45:22Z,ovos-home-plugin-shelly,0.1.0a1,emkay-voice,Apache-2.0,23838,"Shelly as a brand of ovos-PHAL-plugin-home: Shelly relays, plugs, dimmers, covers and sensors in the one home, over their own local API - found on the network, no cloud, all in the house. Made for Em…"
+2026-11-30T21:48:41Z,irmy-events,1.0.0,"""Bendyna V. S.R.L."" <info@irmy.tech>",MIT,125245,"Pydantic models, routing keys and registry for IRMy RabbitMQ events"
+2026-11-30T21:48:49Z,simbridge-cad-mujoco,0.3.0,,MIT,712093,Compile STEP assemblies and explicit articulation into validated MuJoCo models
+2026-11-30T21:50:58Z,irmy-messaging,1.0.0,"""Bendyna V. S.R.L."" <info@irmy.tech>",MIT,36853,Asynchronous RabbitMQ messaging for IRMy services: HMAC-signed events over quorum queues
+2026-11-30T21:51:52Z,langchain-sqlguardllm,0.1.0a2,,Apache-2.0,11384,LangChain tools and wrappers that only run SQL made safe by sqlguardllm.
+2026-11-30T21:53:11Z,irmy-db,1.0.0,"""Bendyna V. S.R.L."" <info@irmy.tech>",MIT,12844,Async PostgreSQL (SQLAlchemy + asyncpg) access with healthcheck and Prometheus metrics for IRMy services
+2026-11-30T21:54:47Z,irmy-sdk,1.0.0,"""Bendyna V. S.R.L."" <info@irmy.tech>",MIT,133749,SDK for building IRMy plugins
+2026-11-30T21:57:41Z,icechunk-stac,0.0.0,,,1248,
+2026-11-30T21:58:21Z,mimiry-serverless,0.7.0,Mimiry ApS,Apache-2.0,25969,"Run Python functions on Mimiry GPUs: @function, .remote(), .map() and run()"
+2026-11-30T22:04:14Z,entropost,0.1.0,Entro314,MIT,30109,"Client for the Entropost transactional email API: send mail, read the send log, verify webhooks."
+2026-11-30T22:06:06Z,marketing,0.1.0,,LicenseRef-Marketing-NonCommercial,9038,Python tools for marketing analytics: Conjointly CBC model matrix importer
+2026-11-30T22:12:59Z,buntuu,0.3.0,,Apache-2.0,14029237,"buNtu AI gateway, started for you from Python (embedded binary)"
+2026-11-30T22:13:05Z,qjarcode,1.0.0,Muhammed (ThT0AltayHR),QJarCode Proprietary License Copyright (c) 2026 Muhammed (GitHub: ThT0AltayHR). All rights reserved…,1204446,"QJar~Coder (QJC) — your AI terminal companion: agentic coding TUI, cloud + mobile sync, BrainKit skills, and train-your-own GGUF models."
+2026-11-30T22:14:42Z,refcheck-all,0.1.0,referencesource.org,CC0-1.0,35667,"One CI step instead of five: run every referencesource.org stale-reference checker over a repository — retired AI model ids, runtimes past end of support, deprecated cryptography, withdrawn ISO editi…"
+2026-11-30T22:19:14Z,collective.lancedb,1.0.0b3,collective.lancedb contributors,GPL-2.0-only,570211,"LanceDB-backed full-text search for Plone, with optional vector and hybrid search: replaces the SearchableText index of portal_catalog."
+2026-11-30T22:19:24Z,keras-openvino-nightly,0.0.1.dev202611302217,Keras team <keras-users@googlegroups.com>,Apache License 2.0,238145,OpenVINO backend for Keras
