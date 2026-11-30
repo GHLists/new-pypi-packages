@@ -8,34 +8,43 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 23:18 UTC
+## Latest list — 2026-11-30 00:19 UTC
 
-New packages created between 2026-11-29 22:19 UTC and 2026-11-29 23:18 UTC.
+New packages created between 2026-11-29 23:18 UTC and 2026-11-30 00:19 UTC.
 
-[Full CSV](data/new-packages-2026-11-29T23-18-34-729745Z.csv)
+[Full CSV](data/new-packages-2026-11-30T00-19-47-756918Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-11-29 22:10:38 | [introspection-transform](https://pypi.org/project/introspection-transform/) | 0.2.0 |  | 62.8 kB | GenAI spans to a Harbor ATIF trajectory and to introspection.training/v1 exampl… |
-| 2026-11-29 22:19:27 | [notasbr](https://pypi.org/project/notasbr/) | 0.4.2 | Leandro Prado | 3.7 MB | Auditoria offline e motor de emissão de documentos fiscais brasileiros (NF-e, N… |
-| 2026-11-29 22:24:44 | [decoyhouse](https://pypi.org/project/decoyhouse/) | 0.0.1 | Taofeek | 19.6 kB | A decoy home that tests whether AI agents can be tricked, before attackers try. |
-| 2026-11-29 22:25:24 | [divinatory](https://pypi.org/project/divinatory/) | 0.1.0 | John M Reynolds <zandev@gmail… | 246.3 kB | An MCP server providing AI agents with an entropy source modelled on traditiona… |
-| 2026-11-29 22:27:36 | [bracelet.py](https://pypi.org/project/bracelet.py/) | 2.0.0 | "LeAndre C." <leandre@lecanac… | 6.2 kB | A Python Wrapper For The Bracelet API |
-| 2026-11-29 22:28:02 | [caveat-lang](https://pypi.org/project/caveat-lang/) | 1.5.1 | OumuamuaWalt | 12.8 MB | CAVEAT Language for Python: a decision ledger for agents that keeps an AI's rea… |
-| 2026-11-29 22:30:57 | [memory-cli](https://pypi.org/project/memory-cli/) | 0.1.0 | Mili-ssm | 1.3 MB | The memory engine: the `mem` command and its background entries |
-| 2026-11-29 22:32:05 | [hanafubuki-extension](https://pypi.org/project/hanafubuki-extension/) | 0.4.16 |  | 31.4 kB | Python SDK for Hanafubuki extension backends |
-| 2026-11-29 22:33:44 | [ClaudeMCPGuard](https://pypi.org/project/ClaudeMCPGuard/) | 0.1.0 | Nawfel | 16.4 kB | Resilience middleware for FastMCP |
-| 2026-11-29 22:34:19 | [roccoro](https://pypi.org/project/roccoro/) | 0.1.1 | Sergey Plis | 125.8 kB | Native ROCm/HIP Kokoro-82M TTS engine (~245x real-time on AMD Strix Halo / RDNA… |
-| 2026-11-29 22:35:18 | [mumblebee](https://pypi.org/project/mumblebee/) | 0.1.0 | Sergey Plis | 138.7 kB | Turn messy PDFs, EPUBs, and OCR'd books into clean, chaptered, cover-tagged loc… |
-| 2026-11-29 22:36:36 | [eletechsup-modbus-library](https://pypi.org/project/eletechsup-modbus-library/) | 0.1.0 | Sergey Astakhov | 42.4 kB | Async Modbus RTU library for Eletechsup relay, IO, PWM and measurement modules |
-| 2026-11-29 22:40:58 | [x402-payee-guard](https://pypi.org/project/x402-payee-guard/) | 0.1.2 | Veriql | 17.5 kB | Screen the payee before your x402 agent pays: blocks sanctioned, drainer and st… |
-| 2026-11-29 22:42:00 | [fromscratch-pycpu](https://pypi.org/project/fromscratch-pycpu/) | 0.1.0 | Rob Cox | 774.9 kB | An educational computer simulated from NAND gates in Python |
-| 2026-11-29 22:42:51 | [hydrogen-mcp-server](https://pypi.org/project/hydrogen-mcp-server/) | 0.3.2 | Randy Northrup | 378.9 kB | Local MCP server for the Hydrogen drum machine: live OSC control, song and drum… |
-| 2026-11-29 22:45:23 | [cypher2sql](https://pypi.org/project/cypher2sql/) | 0.1.0 | Rémy Sanchez <remy.sanchez@hy… | 591.8 kB | Write Cypher graph patterns against your existing PostgreSQL schema; get back p… |
-| 2026-11-29 22:46:33 | [crucible-verify](https://pypi.org/project/crucible-verify/) | 0.1.1 | Sandeep Kumar | 396.1 kB | Deterministic AI security verification MCP server with cryptographic evidence c… |
-| 2026-11-29 22:52:21 | [capre](https://pypi.org/project/capre/) | 0.3.0 | Andrew Wilson <wilson.stats@g… | 86.7 kB | CAPRE: Causal Price-Elastic Recourse via DAG gating, SuperLearner stacking, SCM… |
-| 2026-11-29 22:55:02 | [doppelcode](https://pypi.org/project/doppelcode/) | 0.7.0b5.post1 | DoppelCode <doppelcode.licens… | 339.1 kB | A private twin of your code for AI agents: the AI works on the twin, its edits… |
-| 2026-11-29 22:59:03 | [ungrave](https://pypi.org/project/ungrave/) | 0.1.0 | Jérôme Hénin | 170.4 kB | Convert vector PDF scores to MusicXML by reading glyphs and paths (no OCR); Enc… |
-| 2026-11-29 23:02:53 | [dz23arsenal](https://pypi.org/project/dz23arsenal/) | 1.7.0 | Leandro Prado <lmprado@users.… | 2.1 MB | DZ23 Arsenal — skills, MCP e verificadores para agentes de IA, com evidência e… |
-| 2026-11-29 23:07:21 | [pnps](https://pypi.org/project/pnps/) | 0.2.0 | Christian Brahms | 1.3 MB | Forward model of PNPS pulse-measurement traces in bulk media |
-| 2026-11-29 23:11:59 | [sqlingpl](https://pypi.org/project/sqlingpl/) | 0.1.0 | Data Design Group, Inc. | 2.1 MB | Run Oracle PL/SQL without Oracle: an interpreter over SQLite, DuckDB, Postgres… |
+| 2026-11-29 23:19:31 | [qrvc](https://pypi.org/project/qrvc/) | 0.1.0 |  | 110.8 kB | Lightweight OpenQASM 2/3 -> RISC-V quantum custom-extension compiler with a bui… |
+| 2026-11-29 23:21:43 | [duort](https://pypi.org/project/duort/) | 0.1.0 |  | 5.0 MB | Fast serving engine for System 1 + System 2 robot policies |
+| 2026-11-29 23:27:02 | [brdata](https://pypi.org/project/brdata/) | 1.0.0 | Herbert Blay Mainoth <Mainoth… | 16.9 kB | Zero-dependency toolkit for Brazilian data: CPF, CNPJ, CEP, phone numbers, PIX… |
+| 2026-11-29 23:30:25 | [bio-steward](https://pypi.org/project/bio-steward/) | 1.0.1 | Muiz Khan | 9.9 MB | Bio-STEWARD (Scientific Toolkit for Engineering, Workflow Assurance, Reproducib… |
+| 2026-11-29 23:30:43 | [pytunium](https://pypi.org/project/pytunium/) | 0.4 | Karl Stroetmann | 88.2 kB | A simulator for programs written in the JVM assembler language of pytunia |
+| 2026-11-29 23:31:55 | [optimize-llm-judge](https://pypi.org/project/optimize-llm-judge/) | 0.1.0 | Indranil Halder, Annesya Bane… | 197.0 kB | Optimize best-of-k selection with LLM judges: exact error vs number of samples,… |
+| 2026-11-29 23:37:28 | [esr-client-sdk](https://pypi.org/project/esr-client-sdk/) | 1.0.1 |  | 36.4 kB | env-plane settings: typed configuration and secrets from the local esr agent |
+| 2026-11-29 23:38:34 | [toolfile](https://pypi.org/project/toolfile/) | 0.1.0 |  | 12.4 kB | Reads the .toolfile settings for a directory, merged so that the nearest file w… |
+| 2026-11-29 23:39:55 | [doxtr-theme-core](https://pypi.org/project/doxtr-theme-core/) | 0.1.0 | Jens Frey | 3.1 MB | Universal theme core foundation (palettes, color DSL, dark mode, fonts, stylebo… |
+| 2026-11-29 23:40:00 | [sm-revocation](https://pypi.org/project/sm-revocation/) | 0.1.1 | StellarMinds <hello@stellarmi… | 108.3 kB | Freshness-bounded revocation feeds for agent meshes on intermittent links: REVO… |
+| 2026-11-29 23:41:50 | [pyte-cli](https://pypi.org/project/pyte-cli/) | 0.2.0 |  | 2.1 MB |  |
+| 2026-11-29 23:42:06 | [doxtr-theme-aubergine](https://pypi.org/project/doxtr-theme-aubergine/) | 0.1.0 | Jens Frey | 10.1 kB | Aubergine brand theme specification for Doxtr (black/blue/orange/violet light &… |
+| 2026-11-29 23:42:34 | [doxtr-html-theme-core](https://pypi.org/project/doxtr-html-theme-core/) | 0.1.0 | Jens Frey | 64.7 kB | Core accessible Sphinx HTML theme powered by doxtr-theme-core and modern web st… |
+| 2026-11-29 23:43:08 | [irimi-server](https://pypi.org/project/irimi-server/) | 0.2.0 |  | 45.1 kB | The irimi server: takes recorded runs in and answers the reads. Installed by ir… |
+| 2026-11-29 23:45:46 | [vardic-uk-vehicle-data](https://pypi.org/project/vardic-uk-vehicle-data/) | 1.0.2 | Vardic <hello@vardic.dev> | 18.3 kB | UK vehicle data API client: DVLA vehicle enquiry and DVSA MOT history in one ca… |
+| 2026-11-29 23:45:48 | [vardic-uk-business-check](https://pypi.org/project/vardic-uk-business-check/) | 1.1.2 | Vardic <hello@vardic.dev> | 19.2 kB | UK business check API client: Companies House status and filings, charity statu… |
+| 2026-11-29 23:50:11 | [symrs](https://pypi.org/project/symrs/) | 0.0.1 |  | 13.7 kB | SymRs: a fast, verifiable computer algebra system in Rust with a SymPy-compatib… |
+| 2026-11-29 23:51:52 | [kasakir-agent-sync](https://pypi.org/project/kasakir-agent-sync/) | 0.11.0 |  | 515.7 kB | Keep AI coding agents in step (Claude Code, Codex, Cursor, Gemini CLI, Antigrav… |
+| 2026-11-29 23:53:07 | [hitherto](https://pypi.org/project/hitherto/) | 0.2.0 | Tave La Rocque | 117.4 kB | A typed language for time-series feature pipelines whose compiler refuses look-… |
+| 2026-11-29 23:54:53 | [vardic](https://pypi.org/project/vardic/) | 1.0.0 | Vardic <hello@vardic.dev> | 36.1 kB | Official Vardic SDK for Python: UK vehicle data (DVLA and MOT), company checks,… |
+| 2026-11-29 23:55:08 | [doxtr-html-theme-aubergine](https://pypi.org/project/doxtr-html-theme-aubergine/) | 0.1.0 | Jens Frey | 56.0 kB | Default Aubergine Sphinx HTML theme (black/blue/orange/violet, PyData-inspired… |
+| 2026-11-29 23:56:11 | [pywa-cloud-cli](https://pypi.org/project/pywa-cloud-cli/) | 0.1.0 | David Lev | 79.8 kB | CLI for Pywa Cloud - deploy and manage pywa WhatsApp bots |
+| 2026-11-29 23:57:39 | [plasma-mcp](https://pypi.org/project/plasma-mcp/) | 0.2.0 | RJCogburn | 51.2 kB | Safely control KDE Plasma 6 desktops from MCP agents |
+| 2026-11-30 00:01:50 | [omni-experiments](https://pypi.org/project/omni-experiments/) | 1.0.0 | Amazon Web Services | 567.0 kB | Run an agent over a dataset, score it with Amazon Bedrock AgentCore evaluators,… |
+| 2026-11-30 00:02:34 | [sinapsis-infra](https://pypi.org/project/sinapsis-infra/) | 0.1.0 | Ariel Ruiz-Garcia <ariel@sina… | 208.9 kB | Hardware-aware runtime installation and infrastructure provisioning for Sinapsi… |
+| 2026-11-30 00:03:11 | [cnovatech-datapharma](https://pypi.org/project/cnovatech-datapharma/) | 0.3.0 | Cnovatech <suporte@cnovatech.… | 142.5 kB | Official Python SDK for the Cnovatech Data Pharma API: price, availability and… |
+| 2026-11-30 00:06:03 | [qthemer](https://pypi.org/project/qthemer/) | 0.2.0 | Nicolás Vera Castillo | 208.6 kB | Runtime dynamic PySide6 theme manager for custom apps. |
+| 2026-11-30 00:09:06 | [aa-desktop-bridge](https://pypi.org/project/aa-desktop-bridge/) | 0.2.0 |  | 38.8 kB | Alliance Auth plugin that exposes the AA Desktop bridge API. |
+| 2026-11-30 00:16:10 | [claude-mcp-swarm](https://pypi.org/project/claude-mcp-swarm/) | 0.1.0 | TKasperczyk | 61.2 kB | Parallel Claude Code MCP server with live task monitoring, batch wait, worktree… |
+| 2026-11-30 00:16:19 | [doxtr-pdf-theme-aubergine](https://pypi.org/project/doxtr-pdf-theme-aubergine/) | 0.1.0 | Jens Frey | 19.5 kB | A warm, professional PDF theme for Doxtr featuring aubergine and orange tones w… |
+| 2026-11-30 00:17:00 | [prism-gui](https://pypi.org/project/prism-gui/) | 0.1.0 | PRISM Contributors | 216.4 MB | PRISM - Persistent Rendering & Interactive Scene Model |
+| 2026-11-30 00:18:30 | [sagamento](https://pypi.org/project/sagamento/) | 0.1.0 |  | 113.7 kB | The Sagamento API for Python: one client for every resource. |

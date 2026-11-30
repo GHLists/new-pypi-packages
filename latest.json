@@ -1,27 +1,13 @@
 {
   "list": {
-    "count": 23,
-    "from": "2026-11-29T22:19:17.942268Z",
-    "path": "data/new-packages-2026-11-29T23-18-34-729745Z.csv",
-    "to": "2026-11-29T23:18:34.729745Z"
+    "count": 32,
+    "from": "2026-11-29T23:18:34.729745Z",
+    "path": "data/new-packages-2026-11-30T00-19-47-756918Z.csv",
+    "to": "2026-11-30T00:19:47.756918Z"
   },
   "pending": [
     {
       "attempts": 4,
-      "created_at": "2026-11-29T19:22:27Z",
-      "package": "calbridge2",
-      "since": "2026-11-29T19:19:13.624743Z",
-      "version": "0.1.6"
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-11-29T19:23:27Z",
-      "package": "calbridgepy",
-      "since": "2026-11-29T19:19:13.624743Z",
-      "version": "0.1.0"
-    },
-    {
-      "attempts": 3,
       "created_at": "2026-11-29T20:59:03Z",
       "package": "corpus-callosum-pypi",
       "since": "2026-11-29T20:18:36.77033Z",
@@ -29,69 +15,62 @@
     },
     {
       "attempts": 4,
-      "created_at": "2026-11-29T19:55:49Z",
-      "package": "jamjet-guardrails-injection",
-      "since": "2026-11-29T19:19:13.624743Z",
-      "version": null
-    },
-    {
-      "attempts": 3,
       "created_at": "2026-11-29T20:39:18Z",
       "package": "retico-clip-zeroshot",
       "since": "2026-11-29T20:18:36.77033Z",
       "version": null
     },
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-11-29T20:40:06Z",
       "package": "retico-cozmoagent",
       "since": "2026-11-29T20:18:36.77033Z",
       "version": null
     },
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-11-29T20:40:53Z",
       "package": "retico-objectfeatures",
       "since": "2026-11-29T20:18:36.77033Z",
       "version": null
     },
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-11-29T20:43:01Z",
       "package": "retico-scenegraph",
       "since": "2026-11-29T20:18:36.77033Z",
       "version": null
     },
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-11-29T20:41:33Z",
       "package": "retico-smolagent",
       "since": "2026-11-29T20:18:36.77033Z",
       "version": null
     },
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-11-29T20:28:51Z",
       "package": "retico-speakerdiarization",
       "since": "2026-11-29T20:18:36.77033Z",
       "version": null
     },
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-11-29T20:30:27Z",
       "package": "retico-wacnlu",
       "since": "2026-11-29T20:18:36.77033Z",
       "version": null
     },
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-11-29T20:31:29Z",
       "package": "retico-zmq",
       "since": "2026-11-29T20:18:36.77033Z",
       "version": null
     }
   ],
-  "serial": 44350220,
+  "serial": 44351559,
   "source_truncated": false,
-  "window": "2026-11-29T23:18:34.729745Z"
+  "window": "2026-11-30T00:19:47.756918Z"
 }

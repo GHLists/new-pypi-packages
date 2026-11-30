@@ -1,0 +1,33 @@
+created_at,package,version,author,license,size,summary
+2026-11-29T23:19:31Z,qrvc,0.1.0,,MIT,110759,Lightweight OpenQASM 2/3 -> RISC-V quantum custom-extension compiler with a built-in verifier
+2026-11-29T23:21:43Z,duort,0.1.0,,Apache-2.0,4997282,Fast serving engine for System 1 + System 2 robot policies
+2026-11-29T23:27:02Z,brdata,1.0.0,Herbert Blay Mainoth <Mainoth@sabertechia.com.br>,MIT,16934,"Zero-dependency toolkit for Brazilian data: CPF, CNPJ, CEP, phone numbers, PIX BR Code, boleto and holidays."
+2026-11-29T23:30:25Z,bio-steward,1.0.1,Muiz Khan,MIT,9924859,"Bio-STEWARD (Scientific Toolkit for Engineering, Workflow Assurance, Reproducibility, and Development): the engineering and integrity layer for agentic computational biology."
+2026-11-29T23:30:43Z,pytunium,0.4,Karl Stroetmann,BSD-3-Clause,88177,A simulator for programs written in the JVM assembler language of pytunia
+2026-11-29T23:31:55Z,optimize-llm-judge,0.1.0,"Indranil Halder, Annesya Banerjee",MIT,196988,"Optimize best-of-k selection with LLM judges: exact error vs number of samples, selection temperature and judge weights, from one pool of samples."
+2026-11-29T23:37:28Z,esr-client-sdk,1.0.1,,MIT,36437,env-plane settings: typed configuration and secrets from the local esr agent
+2026-11-29T23:38:34Z,toolfile,0.1.0,,Apache-2.0,12432,"Reads the .toolfile settings for a directory, merged so that the nearest file wins."
+2026-11-29T23:39:55Z,doxtr-theme-core,0.1.0,Jens Frey,,3108086,"Universal theme core foundation (palettes, color DSL, dark mode, fonts, stylebox, brand orchestration) across HTML, PDF, and future renderers."
+2026-11-29T23:40:00Z,sm-revocation,0.1.1,StellarMinds <hello@stellarminds.ai>,MIT,108298,"Freshness-bounded revocation feeds for agent meshes on intermittent links: REVOKED, NOT_REVOKED(as_of) or UNKNOWN, from signed feeds any carrier can forward."
+2026-11-29T23:41:50Z,pyte-cli,0.2.0,,"Pyte License 1.0 Copyright (c) 2026 Rajveer Jadhav ""Software"" means pyte: its source code and docum…",2075323,
+2026-11-29T23:42:06Z,doxtr-theme-aubergine,0.1.0,Jens Frey,,10123,"Aubergine brand theme specification for Doxtr (black/blue/orange/violet light & dark palettes, Ubuntu typography, and multi-renderer orchestration)."
+2026-11-29T23:42:34Z,doxtr-html-theme-core,0.1.0,Jens Frey,,64674,Core accessible Sphinx HTML theme powered by doxtr-theme-core and modern web standards.
+2026-11-29T23:43:08Z,irimi-server,0.2.0,,Apache-2.0,45106,The irimi server: takes recorded runs in and answers the reads. Installed by irimi.
+2026-11-29T23:45:46Z,vardic-uk-vehicle-data,1.0.2,Vardic <hello@vardic.dev>,MIT,18272,"UK vehicle data API client: DVLA vehicle enquiry and DVSA MOT history in one call, with ULEZ estimate, mileage checks and expiry webhooks."
+2026-11-29T23:45:48Z,vardic-uk-business-check,1.1.2,Vardic <hello@vardic.dev>,MIT,19242,"UK business check API client: Companies House status and filings, charity status and EORI checks in one call, with risk flags."
+2026-11-29T23:50:11Z,symrs,0.0.1,,MIT OR Apache-2.0 OR BSD-3-Clause,13682,"SymRs: a fast, verifiable computer algebra system in Rust with a SymPy-compatible Python API (pre-release placeholder)"
+2026-11-29T23:51:52Z,kasakir-agent-sync,0.11.0,,MIT,515731,"Keep AI coding agents in step (Claude Code, Codex, Cursor, Gemini CLI, Antigravity): skill packages, agents, model roles, MCP servers and CLI updates."
+2026-11-29T23:53:07Z,hitherto,0.2.0,Tave La Rocque,MIT,117370,A typed language for time-series feature pipelines whose compiler refuses look-ahead and emits pandas
+2026-11-29T23:54:53Z,vardic,1.0.0,Vardic <hello@vardic.dev>,MIT,36082,"Official Vardic SDK for Python: UK vehicle data (DVLA and MOT), company checks, sanctions screening, company monitoring, postcodes and fuel prices on one API key."
+2026-11-29T23:55:08Z,doxtr-html-theme-aubergine,0.1.0,Jens Frey,,56018,"Default Aubergine Sphinx HTML theme (black/blue/orange/violet, PyData-inspired reading layout, and smart positional DevonTHINK-like search)."
+2026-11-29T23:56:11Z,pywa-cloud-cli,0.1.0,David Lev,MIT,79761,CLI for Pywa Cloud - deploy and manage pywa WhatsApp bots
+2026-11-29T23:57:39Z,plasma-mcp,0.2.0,RJCogburn,MIT,51223,Safely control KDE Plasma 6 desktops from MCP agents
+2026-11-30T00:01:50Z,omni-experiments,1.0.0,Amazon Web Services,Apache-2.0,566999,"Run an agent over a dataset, score it with Amazon Bedrock AgentCore evaluators, and record the run in Amazon CloudWatch Omni Experiments."
+2026-11-30T00:02:34Z,sinapsis-infra,0.1.0,Ariel Ruiz-Garcia <ariel@sinapsis.tech>,MIT OR Apache-2.0,208925,Hardware-aware runtime installation and infrastructure provisioning for Sinapsis.
+2026-11-30T00:03:11Z,cnovatech-datapharma,0.3.0,Cnovatech <suporte@cnovatech.com.br>,MIT,142453,"Official Python SDK for the Cnovatech Data Pharma API: price, availability and assortment intelligence for the online channel of Brazilian pharmacies."
+2026-11-30T00:06:03Z,qthemer,0.2.0,Nicolás Vera Castillo,MIT,208570,Runtime dynamic PySide6 theme manager for custom apps.
+2026-11-30T00:09:06Z,aa-desktop-bridge,0.2.0,,,38792,Alliance Auth plugin that exposes the AA Desktop bridge API.
+2026-11-30T00:16:10Z,claude-mcp-swarm,0.1.0,TKasperczyk,MIT,61165,"Parallel Claude Code MCP server with live task monitoring, batch wait, worktree isolation, and MCP Tasks support"
+2026-11-30T00:16:19Z,doxtr-pdf-theme-aubergine,0.1.0,Jens Frey,,19548,"A warm, professional PDF theme for Doxtr featuring aubergine and orange tones with the Ubuntu font family."
+2026-11-30T00:17:00Z,prism-gui,0.1.0,PRISM Contributors,MIT,216426298,PRISM - Persistent Rendering & Interactive Scene Model
+2026-11-30T00:18:30Z,sagamento,0.1.0,,Apache-2.0,113697,The Sagamento API for Python: one client for every resource.
