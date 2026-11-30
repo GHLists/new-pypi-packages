@@ -1,20 +1,20 @@
 {
   "list": {
-    "count": 57,
-    "from": "2026-11-30T09:19:29.612114Z",
-    "path": "data/new-packages-2026-11-30T10-21-45-870345Z.csv",
-    "to": "2026-11-30T10:21:45.870345Z"
+    "count": 35,
+    "from": "2026-11-30T10:21:45.870345Z",
+    "path": "data/new-packages-2026-11-30T11-20-07-722445Z.csv",
+    "to": "2026-11-30T11:20:07.722445Z"
   },
   "pending": [
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-11-30T08:44:38Z",
       "package": "awslabs.amazon-cloudwatch-mcp-server",
       "since": "2026-11-30T08:18:39.617002Z",
       "version": "0.0.1"
     },
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-11-30T09:17:17Z",
       "package": "awslabs.cloudformation-mcp-server",
       "since": "2026-11-30T08:18:39.617002Z",
@@ -22,13 +22,27 @@
     },
     {
       "attempts": 1,
+      "created_at": "2026-11-30T11:11:43Z",
+      "package": "spaproject",
+      "since": "2026-11-30T10:21:45.870345Z",
+      "version": "0.3.4"
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-11-30T10:45:24Z",
+      "package": "tracecanvas",
+      "since": "2026-11-30T10:21:45.870345Z",
+      "version": "0.1.0"
+    },
+    {
+      "attempts": 2,
       "created_at": "2026-11-30T09:31:54Z",
       "package": "wifi-exporter",
       "since": "2026-11-30T09:19:29.612114Z",
       "version": "0.1.0"
     }
   ],
-  "serial": 44368609,
+  "serial": 44371098,
   "source_truncated": false,
-  "window": "2026-11-30T10:21:45.870345Z"
+  "window": "2026-11-30T11:20:07.722445Z"
 }
