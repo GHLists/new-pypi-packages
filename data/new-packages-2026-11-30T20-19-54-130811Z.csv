@@ -1,0 +1,50 @@
+created_at,package,version,author,license,size,summary
+2026-11-30T19:23:21Z,sasvi,0.1.0,SAS Institute Inc.,Apache-2.0,4294207,Python SDK and CLI for SAS Visual Investigator: task-oriented services over the REST APIs.
+2026-11-30T19:26:05Z,datetimemachine,0.0.5,aligero,MIT,25147,Immutable date value-object over datetime with parsing and formatting — stdlib only
+2026-11-30T19:27:08Z,aws_sdk_connectcampaigns,0.0.0,,Apache-2.0,2187,Placeholder reserving the aws_sdk_connectcampaigns name. Not yet functional.
+2026-11-30T19:27:23Z,aws_sdk_proton,0.0.0,,Apache-2.0,2082,Placeholder reserving the aws_sdk_proton name. Not yet functional.
+2026-11-30T19:27:31Z,exa-dmrg-cu12,0.1.0b1,Algorithmiq Development Team <aurora@algorithmiq.fi>,Apache-2.0,26350454,GPU-accelerated DMRG solver and PySCF integration
+2026-11-30T19:27:32Z,exa-dmrg-cu13,0.1.0b1,Algorithmiq Development Team <aurora@algorithmiq.fi>,Apache-2.0,26333246,GPU-accelerated DMRG solver and PySCF integration
+2026-11-30T19:27:35Z,aws_sdk_cloudhsm,0.0.0,,Apache-2.0,2109,Placeholder reserving the aws_sdk_cloudhsm name. Not yet functional.
+2026-11-30T19:27:50Z,aws_sdk_wisdom,0.0.0,,Apache-2.0,2082,Placeholder reserving the aws_sdk_wisdom name. Not yet functional.
+2026-11-30T19:28:14Z,lauelab,0.2.0,Advanced Photon Source,LicenseRef-UChicago-Argonne-BSD AND Minpack AND LicenseRef-HDF5 AND LicenseRef-HDF5-LBNL AND (GPL-3…,11433390,A package for Laue diffraction analysis including indexing and reconstruction
+2026-11-30T19:28:39Z,grayling,0.1.1,Grayling contributors,AGPL-3.0-only,19020072,"Word suggestions as you type, in about 200 languages, on your own computer: the engine of Grayling for Python."
+2026-11-30T19:28:56Z,trujaman,0.1.0,Edgar Villarreal,AGPL-3.0-only,604120,Select text anywhere on GNOME and get an offline translation and Spanish spell check.
+2026-11-30T19:29:02Z,aws_sdk_forecastquery,0.0.0,,Apache-2.0,2022,Placeholder reserving the aws_sdk_forecastquery name. Not yet functional.
+2026-11-30T19:29:14Z,aws_sdk_lookoutequipment,0.0.0,,Apache-2.0,2050,Placeholder reserving the aws_sdk_lookoutequipment name. Not yet functional.
+2026-11-30T19:29:22Z,kosmeo,0.0.1,,Apache-2.0,11135,"Graph layout engine: few crossings, clear spacing, 2D and 3D (early placeholder, in development)"
+2026-11-30T19:29:43Z,aws_sdk_cloudtrail_data,0.0.0,,Apache-2.0,2047,Placeholder reserving the aws_sdk_cloudtrail_data name. Not yet functional.
+2026-11-30T19:30:24Z,aws_sdk_pinpoint_sms_voice,0.0.0,,Apache-2.0,2079,Placeholder reserving the aws_sdk_pinpoint_sms_voice name. Not yet functional.
+2026-11-30T19:31:48Z,cuaboss,0.1.0,Rajarshi Datta,MIT,27321,"One server, three assistants: let ChatGPT, Claude and Gemini use your desktop."
+2026-11-30T19:31:53Z,python-gopro,0.1.1,Hudson Brendon <contato.hudsonbrendon@gmail.com>,MIT,56809,"Async local client for GoPro cameras (HTTPS over Camera-on-Home-Network + BLE), built from reverse engineering the MAX2 firmware"
+2026-11-30T19:31:57Z,aws_sdk_greengrass,0.0.0,,Apache-2.0,2000,Placeholder reserving the aws_sdk_greengrass name. Not yet functional.
+2026-11-30T19:32:01Z,green-ai-advisor,0.1.0,Green AI Advisor Contributors,MIT,2139150,"An open-source, local-first AI energy intelligence platform for measurement, prediction, and Pareto optimization."
+2026-11-30T19:32:14Z,aws_sdk_license_manager_user_subscriptions,0.0.0,,Apache-2.0,2290,Placeholder reserving the aws_sdk_license_manager_user_subscriptions name. Not yet functional.
+2026-11-30T19:32:25Z,aws_sdk_groundstation,0.0.0,,Apache-2.0,2031,Placeholder reserving the aws_sdk_groundstation name. Not yet functional.
+2026-11-30T19:32:38Z,aws_sdk_sagemaker_geospatial,0.0.0,,Apache-2.0,2108,Placeholder reserving the aws_sdk_sagemaker_geospatial name. Not yet functional.
+2026-11-30T19:32:38Z,calbridgepy,0.2.0,Bistoon Hosseini <bistoon.hosseini@gmail.com>,MIT,2508517,"Fast date conversion and difference functions for Jalali, Gregorian, and Hijri calendars"
+2026-11-30T19:33:33Z,acesi,0.1.0,acesi-ide,,3031,"ACEsi - a full IDE agent that builds, fixes and guides development workflows."
+2026-11-30T19:38:39Z,cyengine,0.1.0,,MIT,26139976,Async HTTP framework for Python with a Cython core
+2026-11-30T19:38:41Z,ovos-tts-plugin-browser,0.1.0a1,emkay-voice,Apache-2.0,16205,"OpenVoiceOS TTS plugin: the browser's own voices (Web Speech API, speechSynthesis)"
+2026-11-30T19:40:05Z,circuit-quantization,0.1.0,Eli Weissler,GPL-3.0-only,307614,Symbolic quantization of superconducting circuits
+2026-11-30T19:43:35Z,digestore,0.2.2,,MIT,25226,A content-addressed store keyed by the sha256 of the stored bytes
+2026-11-30T19:46:46Z,motherduck-pg-cdc-flight,0.1.0,Carlin Eng,Apache-2.0,885929,Bounded PostgreSQL CDC ingestion into MotherDuck
+2026-11-30T19:49:31Z,magoo-pr,0.1.0,Ivan Viragine,MIT,457679,"Adversarial code review across AI tools and models, powered by Crossby."
+2026-11-30T19:49:34Z,nicia-ai,0.1.0,,MIT,50463,Typed sync and async Python SDK for the Nicia API
+2026-11-30T19:52:13Z,rustfy,0.1.0,,MIT,39891,Compile typed Python loops to Rust with a decorator and optional shadow checks.
+2026-11-30T19:53:07Z,langchain-serpbit,0.1.0,Serpbit <support@serpbit.com>,MIT,12864,"Google Search for LangChain through Serpbit: GoogleSearchAPIWrapper's tools, on after Google's Custom Search API closes."
+2026-11-30T19:53:08Z,llama-index-tools-serpbit,0.1.0,Serpbit <support@serpbit.com>,MIT,10351,"Google Search for LlamaIndex through Serpbit: GoogleSearchToolSpec's tool, on after Google's Custom Search API closes."
+2026-11-30T19:53:33Z,ccnv,1.2.0,Matthias De Smet,AGPL-3.0-or-later,6822249,Copy-number analysis for whole-genome sequencing
+2026-11-30T19:53:50Z,llama-cpp-python-datacircle,0.1.0,,MIT,27259,llama-cpp-python tools for the Datacircle API: find the best GTM APIs
+2026-11-30T19:54:42Z,euroncal-olcay,0.1.1,sudhanhsu,,3583,A simple calculator package
+2026-11-30T19:55:47Z,warmui,0.1.0,Nico,MIT,7481,A simple Python Windows Forms module.
+2026-11-30T19:59:29Z,langchain-morse,0.1.0,Morse,MIT,13861,An integration package connecting Morse and LangChain
+2026-11-30T20:01:54Z,cmk-appliance-client,0.1.0.dev0,Checkmk GmbH,Apache-2.0,107329,Client library and CLI for the REST API of the Checkmk appliance
+2026-11-30T20:02:17Z,disco-behavior-discovery,0.1.0,Google DeepMind <noreply@google.com>,Apache-2.0,2063423,DISCO: Reliable Behavior Discovery via False Discovery Rate Control
+2026-11-30T20:03:11Z,goaly-looper-cookbook,0.1.0b1,,Apache-2.0,348588,"Looper's cookbook: training loops, recipes and data helpers written over Looper's SDK."
+2026-11-30T20:07:19Z,argus-utils,0.2.0,The ARGUS authors,MIT,145452,"Record every model call (what the model saw, what it said) of an agent run in one unified JSONL format, for any inference library."
+2026-11-30T20:09:19Z,prompt2gerber,0.1.1,Jean-Pierre GERVASONI,# Project Licenses This project is licensed under a dual open-source framework tailored for open-so…,239399,CLI-first Python toolchain and AI-agent scaffolder turning prompts into KiCad PCB Gerbers
+2026-11-30T20:15:09Z,knowyouragenticai-mcp-audit,0.1.0,Orume Dominic Uririe <dominicrume@gmail.com>,"MIT License Copyright (c) 2026 Dominic Rume Permission is hereby granted, free of charge, to any pe…",19878,"Know Your AgenticAI: grades what an MCP server declares (tools/list) and produces (tools/call), checking schema honesty, overclaiming descriptions, hidden failures, undeclared scope, and secret leaka…"
+2026-11-30T20:15:19Z,omelchuk-igor-ivanovich-calc,0.1.0,Омельчук Игорь Иванович,,11154,"Инженерные расчёты расхода воздуха, уклона, отклонения координат и линейных измерительных каналов"
+2026-11-30T20:17:02Z,python-env-contract,0.1.0,winplaybox,MIT,20948,"Typed, declarative environment configuration that fails fast with aggregated errors and never leaks secrets."
+2026-11-30T20:17:10Z,devsllm,1.0.0,Adarshukumar <adarshukumar@users.noreply.github.com>,Apache-2.0,597307,"DevsLLM — 38 text providers behind one OpenAI-compatible interface, with honest failover."
