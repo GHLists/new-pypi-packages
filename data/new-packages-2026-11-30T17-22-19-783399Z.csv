@@ -1,0 +1,49 @@
+created_at,package,version,author,license,size,summary
+2026-11-30T16:22:38Z,FeedbackMachine,0.1.1,Pierre Jouannais <jouannais.pierre@gmail.com>,"BSD 3-Clause License Copyright (c) 2026, Pierre Jouannais and INRAE. All rights reserved. Redistrib…",208808,"Model environmental feedback loops in Life Cycle Assessment, dynamically and prospectively, on top of Brightway, bw_timex and premise."
+2026-11-30T16:22:51Z,convcheck,0.1.0,"Bingyixuan Dong, Ziyang Chen",MIT,36079,"Tells you which of a project's conventions a change may have missed, from the repository's own history and code."
+2026-11-30T16:25:18Z,harlequin-multi,0.1.0,,MIT,27151,"Harlequin adapter: many database connections, organized in folders, in one Harlequin window."
+2026-11-30T16:27:41Z,dspy-side-questions,0.1.0,Drew Breunig <hello@cmpnd.ai>,MIT,68838,A DSPy optimizer that adds learned yes/no side questions to decision-model programs.
+2026-11-30T16:27:41Z,py-plt-styler,0.0.14,Bela Vogler,,14629,A collection of stylesheets and default values for Python matplotlib figures.
+2026-11-30T16:28:33Z,supabase_typegen,3.0.0a1,Leonardo Santiago,MIT,48675,Generates the typed tables and functions of a Supabase database for supabase-py.
+2026-11-30T16:29:09Z,agent-framework-recallic,0.1.0,,Apache-2.0,21578,"Recallic as long-term memory for Microsoft Agent Framework agents: self-hosted, no LLM calls for memory, says when it has no record."
+2026-11-30T16:29:18Z,recallic-pydantic-ai,0.1.0,,Apache-2.0,22698,"Recallic as long-term memory for Pydantic AI agents: self-hosted, no LLM calls for memory, says when it has no record."
+2026-11-30T16:29:27Z,crewai-recallic,0.1.0,,Apache-2.0,21209,"Recallic memory tools for CrewAI agents: self-hosted, no LLM calls for memory, says when it has no record."
+2026-11-30T16:29:36Z,langflow-recallic,0.1.0,,Apache-2.0,26562,"Recallic memory components for Langflow: self-hosted, no LLM calls for memory, says when it has no record."
+2026-11-30T16:31:15Z,pydantic-addons,1.0.0,Nick Young <nick.young.github@gmail.com>,"MIT License Copyright (c) 2026 Nick Young Permission is hereby granted, free of charge, to any pers…",52850,"Annotations which pydantic reads and writes, without depending on it: DiscriminatedUnion and Shared"
+2026-11-30T16:35:06Z,shapformer,1.0.0,Matthias Hertel,MIT,105393,Explainable time-series forecasting with sampling-free SHAP for Transformers
+2026-11-30T16:35:50Z,tfopt,0.2.0,"Philomina Lillie Normann, Abhinav Mishra",BSD-3-Clause,312896,"Optimization-based estimation of transcription-factor contributions to mRNA time-series expression, with TF activity built from TF protein and phosphosite series."
+2026-11-30T16:35:56Z,fuqit,0.1.0,"Tabby Lickman, Ben Hancock, Diyaco Shwany",MIT,84635,"An educational quantum circuit simulator, with a GUI, for people who know quantum mechanics."
+2026-11-30T16:35:56Z,splat-lens-mcp,0.1.0,Nils Collins,MIT,380739,Local-first FastMCP server giving coding agents dual-channel spatial perception (exact 3D geometry + multi-view contact sheets + MuJoCo plausibility + inline WebGL Gaussian Splat viewer) over 3DGS .p…
+2026-11-30T16:37:48Z,pycapacity-cpp,0.1.0,Antun Skuric,MIT,61600839,"Compiled (C++) polytope algorithms for pycapacity: HPSM, VEPOLI2 and ICHM"
+2026-11-30T16:37:50Z,npk-student-grpc,0.1.1,,MIT,8389,Shared gRPC client infrastructure for NPK Student App
+2026-11-30T16:41:54Z,lucubra,1.0.0b1,,Apache-2.0,30112903,Local-first study engine for students using any AI assistant
+2026-11-30T16:45:16Z,unifokal,0.8.0,,Apache-2.0,251800,"SDK oficial da UNIFOKAL para Python: cria sessao e link hospedado de verificacao, lista e reenvia webhooks, le capabilities e confere a assinatura dos webhooks."
+2026-11-30T16:45:46Z,piconum,0.1.0,XMT23,MIT,15321,"A modular, readable and easy to use library for numerical methods"
+2026-11-30T16:47:11Z,greenware,0.0.0,,,1870,Reserved for a future release.
+2026-11-30T16:47:54Z,gatehouse-issuer,0.1.0,Nick George <nick@nickgeorgeai.com>,MIT,798801,"A token issuer for mcp-gatehouse and any JWT validator: short-lived, narrowly scoped ES256 access tokens, validated offline through a public JWKS."
+2026-11-30T16:48:17Z,trustship,0.1.0,,MIT,349034,"Base-anchored offline gates, independent cross-provider review, and sandboxed workflows for AI coding agents."
+2026-11-30T16:49:34Z,pyuniplu,0.1.0,"Daniel Conceição do Nascimento <daniel_nascimento_eng@outlook.com>, Filipe Carvalho Lemos <filipe_c…",MIT,32620,"Acesso, filtragem e visualização dos dados pluviométricos do UNIPLU-BR"
+2026-11-30T16:50:09Z,benchbox-datagen,0.1.0,,MIT,42547131,"Deterministic, high-throughput benchmark data generation for BenchBox"
+2026-11-30T16:52:05Z,amanecer-native,0.2.0a0,,GPL-3.0-or-later,10344,Optional compiled kernels for amanecer: installs the amanecer_native module
+2026-11-30T16:52:06Z,amanecer,0.2.0a0,amanecer maintainer,GPL-3.0-or-later,3096623,"Recover data inside damaged or deleted containers: fragmented deleted VHDX/VHD/VMDK files, counterfeit-capacity drive images, PST/OST files with a destroyed header."
+2026-11-30T16:53:47Z,r3kapig-ad-infra-sdk,0.4.1,r3kapig,,48170,"Python client, batch workflows and standalone Submitter runtime for r3kapig Infra"
+2026-11-30T16:55:27Z,agent-cold-start,0.2.0,Ariiies <luisaries1998@gmail.com>,MIT,102603,"Fast, language-agnostic AI agent cold-start evaluation CLI and skill"
+2026-11-30T16:56:33Z,jcontext,0.1.2,,,4810,The way configs where always supposed to work. Simple and opinionated config and env management.
+2026-11-30T16:58:20Z,sbgecom-decoder,0.1.0,,"MIT License Copyright (c) 2026 sbgecom-decoder contributors Permission is hereby granted, free of c…",129715,Python decoder for the SBG Systems sbgECom binary protocol
+2026-11-30T16:59:09Z,keeenv,0.7.1,scross01,MIT,181469,Set local environments variables from Keepass
+2026-11-30T17:01:47Z,portpulse-cli,0.1.0,StackPulse Lab <360556499+stackpulse-lab@users.noreply.github.com>,MIT,46232,"Zero-dependency Linux listening-port inventory, process attribution and baseline drift checks"
+2026-11-30T17:01:57Z,devdoor,0.1.0,Dipak Rathod,MIT,173118,"Open-source local HTTPS domain proxy, streaming tunnel client, and TUI inspector"
+2026-11-30T17:02:25Z,fiscalfixtures-br,0.1.0,FiscalFixtures BR Contributors,MIT,108814,"Brazilian Fiscal Documents Testing Toolkit — fictional XML fixtures, NF-e generator, and secure XML validator."
+2026-11-30T17:02:35Z,skopik-sdk,0.1.0,Skaler Labs,MIT,126790,"The Python SDK for Skopik Platform: Databases, Buckets, Queues, Topics, Sandboxes, Workers and Email."
+2026-11-30T17:03:01Z,kesa,0.1.0,Glenn,MIT,1104846,"Batch Lightning payouts from your own wallet: a list of recipients in, each one paid. Open source, runs on your computer."
+2026-11-30T17:03:06Z,mist-sdk,0.1.0a1,Neonexia,LicenseRef-Mist-Evaluation,135105,"The Mist Python SDK and the mist command: shared workspaces and lakes for AI agents, with one identity, one set of access rules and one record of who did what."
+2026-11-30T17:03:29Z,mist-mcp,0.1.0a1,Neonexia,LicenseRef-Mist-Evaluation,34465,"The Mist MCP server: tools for an AI agent's shared workspaces and lakes, for any MCP client."
+2026-11-30T17:05:11Z,deltaw,0.1.0,,Apache-2.0,109112,"Version control for model weights: lossless tensor deltas, git-style history, tensor diffs and merges, sparse hot patches."
+2026-11-30T17:06:19Z,typer-scion,0.1.0,Tucker Beck,,19321,Enable typer subcommands to inherit common options from their parent commands.
+2026-11-30T17:06:27Z,rssn,0.3.0,The rssn developers,Apache-2.0,250277986,"Python bindings for rssn: symbolic, numeric and simulation kernels through one API"
+2026-11-30T17:06:32Z,SiGhs,0.0.2,WhitneySloneker,>=3.13.5,51221,A package for determining whether the difference between two graphs are significant
+2026-11-30T17:10:35Z,nutriscan,0.1.0,NutriScan <support@nutriscan.app>,MIT,12852,"Python client for the NutriScan food recognition and nutrition API: meal photo, nutrition label or text to calories, macros and NutriScore."
+2026-11-30T17:10:52Z,hr2d,0.1.0,Roey Yadgar,GPL-3.0-or-later,485828,Hartigan 2D classification for cryo-EM with RELION-style pose search (PyTorch/GPU)
+2026-11-30T17:12:02Z,fico-cli,0.0.1,FICO,Apache-2.0,69687436,Official CLI for the FICO® platform.
+2026-11-30T17:15:49Z,flakewatch,0.1.0,ItzConsit,MIT,44755,Find flaky tests by tracking JUnit XML results across CI runs.
+2026-11-30T17:21:50Z,uqcalibrate,0.1.0,Carol Gudumotu,MIT,54289,"Check whether a regression model's uncertainty is honest, and fix it when it is not."
