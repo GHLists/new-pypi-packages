@@ -1,0 +1,19 @@
+created_at,package,version,author,license,size,summary
+2026-11-30T02:21:46Z,germany-jobs-mcp,0.1.2,Sanan Akther,MIT,63183,"MCP servers for finding recent English-friendly, entry-level jobs in Germany."
+2026-11-30T02:24:34Z,lorexplore,0.1.0a1,Andrew Burnett,Apache-2.0,195328,"Local-first codebase intelligence, git archaeology, temporal co-change coupling, and progressive-disclosure MCP/CLI engine."
+2026-11-30T02:27:40Z,connect-dc,0.50.0,,Apache-2.0,7162,"Connect over WebRTC DataChannels — Connect-ES transports and the dc-connect mux runtime (browser + Node), via the grpc-dc runtime (Python)"
+2026-11-30T02:30:32Z,sqldump,2.1.1,pushion <pushion@gmail.com>,MIT,30907,Parse any SQLite database into plain Python dicts
+2026-11-30T02:31:03Z,boldgen,0.1.1,heyikui1980,MIT,165297,"Bake real Bold faces for font families that have none, so applications with broken synthetic-bold rendering show bold text correctly."
+2026-11-30T02:39:13Z,mcp-lesson,0.1.0,,,12592,Add your description here
+2026-11-30T02:41:18Z,vvox,0.4.0,Chi Chung Li,BSD-3-Clause,190642,Robust CPU and CUDA mesh voxelizer with built-in 3MF support and repair reporting.
+2026-11-30T02:48:37Z,baro,0.1.0,cpprhtn,MIT,49489,폐쇄망·내부망 Windows PC용 Python 앱 번들 빌드 도구
+2026-11-30T02:50:50Z,vllm-hust-specbudget,0.1.0,,Apache-2.0,57022,KV-pressure-aware speculative verification budget for vLLM-HUST
+2026-11-30T02:51:17Z,gauger,4.0.0,Jeff Melville,MIT,107726,Client library and CLI for the Angus Energy GREMLIN tank monitoring consumer API (reverse-engineered)
+2026-11-30T02:54:15Z,ctyunsdk-sdwan20220909,2.0.0,Ctyun Cloud SDK <ctyunsdk@chinatelecom.cn>,MIT,244200,
+2026-11-30T02:55:24Z,agent-eval-gate,0.2.0,Muhammad Fawad,MIT,187847,"Regression tests for AI agents: scenario suites, tool-call assertions, rubric grading and CI gates across Claude (API, Bedrock, Vertex AI) and OpenAI-compatible endpoints."
+2026-11-30T02:55:25Z,slo-toolkit,0.1.1,Muhammad Fawad,MIT,89374,"SLOs as code: generate Prometheus multi-window, multi-burn-rate alerts and Grafana dashboards from YAML, verified with promtool."
+2026-11-30T02:57:00Z,ruvion-robotics,0.1.0,Ruvion,Proprietary,4098149,"Ruvion robot arms from Python: connect and command the robot, its kinematics, time-optimal trajectory planning, and running trajectories on the arm in real time."
+2026-11-30T02:58:21Z,ok-use,0.1.0,,,118046,Computer-use style MCP server for the Windows desktop: background window control and admin-level operation
+2026-11-30T03:03:11Z,loglog-ml,0.1.0,"""Sean A. Cantrell, PhD"" <sean.a.cantrell@gmail.com>","MIT License Copyright (c) 2026 Sean A. Cantrell, PhD Permission is hereby granted, free of charge,…",461913,"Lightweight, local-first W&B drop-in & TensorBoard alternative for deep learning and LLM research."
+2026-11-30T03:14:53Z,pykardia-wasm-native,0.1.0,,GPL-3.0-only,22778869,Native Wasmtime guest backend for pykardia
+2026-11-30T03:15:12Z,EvoAnn,1.1.0,,MIT,16275705,"A high-performance, GFF-based variant annotation and sequence processing suite tailored for evolutionary genomics."
