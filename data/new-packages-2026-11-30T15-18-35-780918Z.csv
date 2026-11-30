@@ -1,0 +1,50 @@
+created_at,package,version,author,license,size,summary
+2026-11-30T13:44:11Z,odoo-addon-pos-order-mark-paid,17.0.1.0.0.2,"Cetmix, Odoo Community Association (OCA)",AGPL-3,55115,"Mark POS order as paid, write off the residual amount"
+2026-11-30T14:20:53Z,calcwright,0.1.1,,"Proprietary - free tier up to 2,000 formula cells; see https://calcwright.dev/ pricing",5614480,Calculate Excel workbooks without Excel: an Excel-compatible formula engine judged against Excel itself
+2026-11-30T14:23:29Z,aamarva,2.0.0,AAMARVA <hello@aamarva.com>,MIT,151434,Official AAMARVA Agent Development Kit (ADK) for Python
+2026-11-30T14:24:47Z,konomanoasa-tree-sitter-rust,0.3.0,,MIT,2260573,Tree-sitter grammar for Rust.
+2026-11-30T14:25:43Z,docutruth-mcp,0.1.1,DocuTruth,MIT,22960,Verify legal citations with DocuTruth from inside an AI assistant (MCP connector)
+2026-11-30T14:25:54Z,octodns-spaceship,0.1.0,Tobias Mueller <tobiasmue@gnome.org>,GPL-3.0-or-later,54519,Spaceship DNS provider for octoDNS
+2026-11-30T14:27:12Z,llm-quality-gate,0.1.0,Andre Andrade Costa,,14295,Smoke test semântico para LLMs self-hosted em endpoints OpenAI-compatíveis
+2026-11-30T14:29:38Z,herohealth,0.1.0,,MIT,50772,Unofficial Python client for Hero Health devices and cloud services
+2026-11-30T14:30:36Z,konomanoasa-tree-sitter-python,0.4.0,,MIT,766481,Tree-sitter grammar for Python.
+2026-11-30T14:32:22Z,krrood-serialization,26.11.0,Tom Schierenbeck <tom_sch@uni-bremen.de>,LGPL-3.0-only,35898,JSON serialization of krrood's dataclasses.
+2026-11-30T14:32:32Z,kestwyn,0.10.1,Terry Manu Hennah,MIT,88459,Synthetic Kestwyn datasets and workshop checks for The Data Practitioner's Workshop
+2026-11-30T14:32:46Z,krrood-random-events,26.11.0,Tom Schierenbeck <tom_sch@uni-bremen.de>,LGPL-3.0-only,762216,Random events and sigma algebras for probabilistic reasoning.
+2026-11-30T14:32:56Z,krrood-probabilistic-models,26.11.0,Tom Schierenbeck <tom_sch@uni-bremen.de>,LGPL-3.0-only,694185,Models for probabilistic reasoning
+2026-11-30T14:33:13Z,krrood-core,26.11.0,"Abdelrhman Bassiouny <abassiou@uni-bremen.de>, Tom Schierenbeck <tom_sch@uni-bremen.de>",LGPL-3.0-only,180192,"The light core of krrood: patterns, class diagrams, the symbol graph and exceptions."
+2026-11-30T14:33:45Z,krrood-code-generation,26.11.0,"Abdelrhman Bassiouny <abassiou@uni-bremen.de>, Tom Schierenbeck <tom_sch@uni-bremen.de>",LGPL-3.0-only,41056,Generation of Python modules from Jinja templates.
+2026-11-30T14:33:48Z,kharita,0.1.0,Munieb Awad,MIT,188002,"Designed, classified and legended Lonboard maps for Python from one Tailwind-style string."
+2026-11-30T14:34:11Z,dex-connector-zoho-crm,0.1.1,,MIT,144237,Dex-native Python connector for Zoho CRM
+2026-11-30T14:34:53Z,pyvra,1.0.1,,,36068,"A simple CLI to list, display, and copy Python assignment programs."
+2026-11-30T14:35:47Z,dex-connector-zoho-desk,0.2.1,,MIT,238377,Dex-native Zoho Desk ticket connector
+2026-11-30T14:36:05Z,TaxonLector,0.0.0,Taylor Nicole Thompson,,2343,Per-taxon adapters that read a biological record and extract its raw taxonomic token for TaxonLabel. Name reservation; implementation forthcoming.
+2026-11-30T14:36:20Z,aegis-x402,1.0.0,,,5689,Python client for Aegis-x402 (HTTP 402 A2A/MCP Security Firewall & Commerce Clearinghouse)
+2026-11-30T14:36:25Z,pi-agent-sdk,0.1.0,Philipp Temminghoff,MIT,40967,Unofficial async Python client for the pi coding agent's RPC mode
+2026-11-30T14:37:05Z,nonebot-plugin-keyword-memes,0.1.0,EricScottLin <eric@eretheus.dev>,MIT,33710,关键词梗图：群聊整句命中触发词就随机发一张表情包，支持别名、去重与按群开关
+2026-11-30T14:37:15Z,dex-connector-zoom,0.2.1,,MIT,181207,Dex-native Zoom Meetings connector
+2026-11-30T14:38:01Z,chopchat-wizard,0.2.0,RGB Club FlexCo,Business Source License 1.1 Parameters Licensor: RGB Club FlexCo Licensed Work: chopchat-wizard Add…,109911,"ChopChat Wizard — knowledge-only MCP for IDE agents: community knowledge (RAG) for TouchDesigner in VS Code, Claude Code, Cursor, ..."
+2026-11-30T14:41:10Z,coduck,0.15.1,Evert Lammerts,MIT,2462263,A local review tool that keeps code reviews in git refs
+2026-11-30T14:44:33Z,dls-ibek-yaml-editor,1.0.0b1,Lee Hudson <lee.hudson@diamond.ac.uk>,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",204687,A gui tool for creating and editing ibek ioc.yaml files
+2026-11-30T14:44:38Z,xml-checker,1.0.0,Wing Kui Tsoi,MIT,18948,A Python toolkit for parsing and comparing XML files.
+2026-11-30T14:45:49Z,memultra,1.0.0,,Apache-2.0,155403,"The memory gate, model-free tier: RecallResult verification with a frozen output contract. Zero models, zero API keys, zero network."
+2026-11-30T14:48:08Z,westyx-nexus-sdk,0.21.1,Westyx <hello@westyx.dev>,MIT,218131,"Official Python SDK for the Westyx Nexus secrets, configs, and feature flags platform."
+2026-11-30T14:48:29Z,westyx-nexus-openfeature,0.21.1,Westyx <hello@westyx.dev>,MIT,26130,OpenFeature provider for the Westyx Nexus Python SDK.
+2026-11-30T14:51:29Z,de-vigil,0.8.0,,Apache-2.0,43158,Vigil — run detection rules over normalized security logs and report coverage gaps
+2026-11-30T14:52:56Z,nextcloud-s3-backup,1.0.0,Pierre Verkest <pierreverkest84@gmail.com>,Apache-2.0,84726,Nextcloud S3 primary storage incremental backup
+2026-11-30T14:55:24Z,mcp-concierge,0.1.0,,MIT,176000,"Turns your MCP server URL into a setup page: step-by-step instructions for Claude, ChatGPT and more, kept up to date."
+2026-11-30T14:56:55Z,bitcoin-stratigraphy-enterprise,0.2.0,,AGPL-3.0-only OR LicenseRef-Commercial,130136,The official L402 / NIP-98 transport adapter for the Bitcoin Stratigraphy Autonomous Data Engine.
+2026-11-30T14:58:29Z,juracoffeemachine,1.5.9,Seb-sti1 <noreply@kerbourch.fr>,GPL-3.0-or-later,61236,Controls a Jura E6
+2026-11-30T14:59:53Z,pizzlies,0.2.0,,MIT,222838,"Pure-Python eager dataframes on dicts of lists, with the Narwhals API"
+2026-11-30T15:03:39Z,edgemind-voice,0.1.0,EdgeMind Core Team <core@edgemind.dev>,MIT,30580,"High-performance, local AI voice synthesis, zero-shot voice cloning, and real-time streaming audio engine for Python & edge devices."
+2026-11-30T15:04:01Z,jigstore,0.2.0,Ankit Sharma,MIT,88671,Deterministic tools for AI agents: write a short spec instead of generating the output.
+2026-11-30T15:04:04Z,agentaily-agentteam,0.1.0,Agentaily <support@agentaily.com>,MIT,32016,"Self-hosted gateway, CLI, and ~/.agents Skill for AgentTeam (iPhone and iPad)."
+2026-11-30T15:05:51Z,aircraft-noise,0.1.0,"Ignacio SOTO MOLINA, Valentin LE BESCOND",GPL-3.0-or-later,185058,"Aircraft noise around airports after ECAC Doc 29, 5th edition"
+2026-11-30T15:06:31Z,dimedb,0.5.0,,MIT,17022429,In-process durable in-memory transactional state machine for Python
+2026-11-30T15:06:45Z,craftonKft,0.1.0,,,9280,Упрощённая библиотека-виджет для Flet
+2026-11-30T15:07:47Z,pombast,0.1.0,SciJava developers <ctrueden@wisc.edu>,Unlicense,269978,Tools for managing Maven Bill-of-Materials POMs.
+2026-11-30T15:08:26Z,pyrepo-doctor,0.2.0,,MIT,13957,"Score your Python repo's health in one command: lockfile, CI, tests, docs, and more."
+2026-11-30T15:08:43Z,strata-jp,1.0.0,andQ,MIT,39032,"Zero-dependency Python SDK for STRATA Japan Corporate & Regulatory Registry API (JCN, NTA Invoice, EDINET, Keishin, CSCL, MHLW, CAA, Zengin, Patents, Reinfolib, MCP, x402) and BODY Supplement X-Ray (…"
+2026-11-30T15:09:03Z,warmknock,0.5.0,Sreejesh S,MIT,2118452,"Warm, proof-first engineering briefs & draft-only startup outreach engine."
+2026-11-30T15:11:13Z,bitcoin-stratigraphy-mcp-client,0.1.0,,AGPL-3.0-only OR LicenseRef-Commercial,49263,Typed NIP-98 and L402 transport for the official MCP Python SDK
+2026-11-30T15:16:57Z,eth-account-lite,0.1.0,requsts maintainers,MIT,4818,Lightweight HTTP helpers for scripts and data pipelines

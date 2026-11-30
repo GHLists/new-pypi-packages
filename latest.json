@@ -1,34 +1,41 @@
 {
   "list": {
-    "count": 58,
-    "from": "2026-11-30T13:19:00.833899Z",
-    "path": "data/new-packages-2026-11-30T14-19-45-819936Z.csv",
-    "to": "2026-11-30T14:19:45.819936Z"
+    "count": 49,
+    "from": "2026-11-30T14:19:45.819936Z",
+    "path": "data/new-packages-2026-11-30T15-18-35-780918Z.csv",
+    "to": "2026-11-30T15:18:35.780918Z"
   },
   "pending": [
     {
       "attempts": 1,
+      "created_at": "2026-11-30T14:31:25Z",
+      "package": "aamarva-adk",
+      "since": "2026-11-30T14:19:45.819936Z",
+      "version": "2.0.0"
+    },
+    {
+      "attempts": 2,
       "created_at": "2026-11-30T13:37:16Z",
       "package": "d42-core-app-saas",
       "since": "2026-11-30T13:19:00.833899Z",
       "version": "99.0.0"
     },
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-11-30T11:22:45Z",
       "package": "moevdby",
       "since": "2026-11-30T11:20:07.722445Z",
       "version": null
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-11-30T13:42:34Z",
       "package": "odoo_addon_edi_exchange_deduplicate_payload_oca",
       "since": "2026-11-30T13:19:00.833899Z",
       "version": null
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-11-30T13:40:55Z",
       "package": "odoo_addon_payment_payphone",
       "since": "2026-11-30T13:19:00.833899Z",
@@ -36,34 +43,20 @@
     },
     {
       "attempts": 1,
-      "created_at": "2026-11-30T13:44:11Z",
-      "package": "odoo_addon_pos_order_mark_paid",
-      "since": "2026-11-30T13:19:00.833899Z",
+      "created_at": "2026-11-30T14:50:01Z",
+      "package": "py-taiga-cli",
+      "since": "2026-11-30T14:19:45.819936Z",
       "version": null
     },
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-11-30T12:14:20Z",
       "package": "seiner",
       "since": "2026-11-30T11:20:07.722445Z",
       "version": "0.0.0"
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-11-30T11:11:43Z",
-      "package": "spaproject",
-      "since": "2026-11-30T10:21:45.870345Z",
-      "version": "0.3.4"
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-11-30T10:45:24Z",
-      "package": "tracecanvas",
-      "since": "2026-11-30T10:21:45.870345Z",
-      "version": "0.1.0"
     }
   ],
-  "serial": 44378225,
+  "serial": 44380724,
   "source_truncated": false,
-  "window": "2026-11-30T14:19:45.819936Z"
+  "window": "2026-11-30T15:18:35.780918Z"
 }
