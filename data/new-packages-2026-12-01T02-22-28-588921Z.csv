@@ -1,0 +1,30 @@
+created_at,package,version,author,license,size,summary
+2026-12-01T01:21:28Z,plysec,0.1.0,PlySec Security,Apache-2.0,53636,Zero-Trust CBOM & Post-Quantum Crypto-Agility Scanner + Policy-Driven Matryoshka AEAD Vault SDK
+2026-12-01T01:21:46Z,spotultra,0.1.6,Joshua Pitzer,LicenseRef-PolyForm-Shield-1.0.0,2507516,SpotUltra CLI provides local development capabilities for your AI assistant. It uses SpotUltra MCP when Microsoft connectivity is needed.
+2026-12-01T01:22:11Z,stipend-sh,0.47.0,stipend.sh,MIT,281212,"A non-custodial USDC wallet on Base that an AI agent can set up itself, with spending limits enforced in the signing path rather than in a prompt."
+2026-12-01T01:27:20Z,grail-sampler,0.14.0,David Torcivia,MIT,214170,Model-agnostic geometric logit-space sampler (GRAIL & GRAIL-SC) for long-horizon LLM prose.
+2026-12-01T01:30:35Z,aipass-plans,0.0.1,AIPass,MIT,2181,"Reserved for the AIPass project: plans, as a standalone package. Code arrives with 0.1.0."
+2026-12-01T01:33:01Z,alang-dsl,0.13.0,"""Tiandesheng (田德盛)"" <tiandesheng475@gmail.com>",MIT,165224,"A-Lang: a Python-embedded internal DSL unifying agent registration, evaluation, fault-injection stress testing, and diagnosis."
+2026-12-01T01:34:34Z,docx-substitute,0.1.1,,,4954025,Token substitution and if/elif/else conditional sections for .docx templates
+2026-12-01T01:35:49Z,tesela,0.0.1,Cristian Camilo Robledo Cuellar <cristiancamilorobledo@gmail.com>,Apache-2.0,6500547,"Fast document OCR and ONNX inference on ordinary CPUs, written in Rust (Python extension)"
+2026-12-01T01:41:04Z,wpiper,1.2.0,,,19222336,"Windows-native Piper (VITS) voice trainer, ONNX synthesizer, TTS server and audiobook maker, with an Australian English (en-AU) espeak voice."
+2026-12-01T01:44:28Z,doc-converter-libre,0.1.0,ferdinand <gongjpa@gmail.com>,,43331,公共文档转换能力（LibreOffice 转换、格式策略、MHTML 处理）
+2026-12-01T01:44:30Z,mineru-router,0.1.0,ferdinand <gongjpa@gmail.com>,,118460,MinerU 异步解析任务路由组件（任务编排 / 多 Server 调度 / 结果归档 API）
+2026-12-01T01:45:06Z,python-repl-mcp,0.2.5,,MIT,126641,Persistent Python REPL MCP server for OpenCode chats
+2026-12-01T01:48:02Z,ovo-lab,0.4.1,,MIT,319256,"OVO Lab shared contracts, acceptance, content knowledge and research registry"
+2026-12-01T01:50:19Z,torch-supa,2.14.0.dev1,"Shanghai Biren Technology Co., Ltd",BSD-3,577907023,Biren GPGPU Plugin for PyTorch--> build_metadata:811.4296.0640dad5.20261125140541
+2026-12-01T01:50:27Z,cx-ifc-engine,0.1.0b2,BCA CORENET X BIM Team <ho_kah_chun@bca.gov.sg>,Proprietary - Building and Construction Authority (BCA). All rights reserved.,3407560,TEST MODEL QC CHECK Tools (BETA release) - BCA. Proprietary; for authorised pilot use only.
+2026-12-01T01:55:32Z,ramki-mcp,0.1.1,,MIT,124146,Ramki（RemNote 式大纲闪卡 Anki 插件）的 AI 接入：让 Claude 等 AI 通过 MCP 读写你的大纲
+2026-12-01T01:55:59Z,frequency-detector,0.1.0,Sherotree <sherotree@users.noreply.github.com>,MIT,28059,Estimate fundamental frequency in Hz from audio buffers or files.
+2026-12-01T01:56:02Z,vocal-range-test,0.1.0,Sherotree <sherotree@users.noreply.github.com>,MIT,36170,"Estimate vocal range and voice type from pitch, notes, or audio takes."
+2026-12-01T01:58:37Z,gpubox-cli,0.1.0,,Apache-2.0,3230247,Agent-driven ML deploys into your own AWS account
+2026-12-01T02:01:24Z,casekit,0.9.1,,MIT,57892,"Building blocks for evidence-backed security case tools: schema, scoring breakdowns, citation checks, untrusted-text neutralizing, capped responses, append-only decision logs, atomic exports and boun…"
+2026-12-01T02:01:41Z,zalo-py,0.1.0,tbtn123,MIT,26354,Async Python wrapper for the Zalo Bot API
+2026-12-01T02:07:29Z,tidy-arabic,0.1.0,Mahmoud Fakhry <Prof027@gmail.com>,MIT,16374,Small library and CLI for cleaning and normalizing Arabic text.
+2026-12-01T02:10:15Z,novus-rag,11.9.154,JSNavas,MIT,1174823,"The brain and the memory for your AI agents: a structural map of your projects, served over MCP."
+2026-12-01T02:10:55Z,voicemaildetector,0.1.0,Voicemail Detector <contact@voicemaildetector.com>,Apache-2.0,36670,Python client for the Voicemail Detector API: answering machine detection for live calls and recordings.
+2026-12-01T02:13:12Z,aipass-logging,0.0.1,AIPass,MIT,2209,"Reserved for the AIPass project: logging, as a standalone package. Code arrives with 0.1.0."
+2026-12-01T02:14:18Z,tinyevals,0.1.0,Shivshashaang Haribhaskar,MIT,28994,"Small, typed evals for functions and LLMs: cases, graders, and a runner."
+2026-12-01T02:15:15Z,lattice-polars,0.1.0,,MIT,180082,"Thin, dependency-minimal semantic dataframe ops over Polars. No platform."
+2026-12-01T02:17:05Z,phono3py-gpu,1.0.0,,BSD-3-Clause,135598,GPU plugin for phono3py
+2026-12-01T02:17:14Z,mate-llm,0.1.0,,Apache-2.0,3738425,"MATE (Memory-Aligned Trellis Engine): CPTC-TQIR trellis quantization, Trellis-QLoRA training, and compressed KV/MoE kernels in Mojo and CUDA"
