@@ -1,0 +1,58 @@
+created_at,package,version,author,license,size,summary
+2026-12-01T19:22:15Z,qcuncertainty-sigma,1.0.0,,Apache-2.0,806825,Uncertainty propagation and set-valued arithmetic for C++ and Python
+2026-12-01T19:22:25Z,playced,0.0.1,Zeflrur,AGPL-3.0-or-later,2247,PlayCED — an FDIP Engine (zero-dependency layout and packing simulator)
+2026-12-01T19:23:18Z,lastpng,0.2.1,,MIT,11912784,"A vibe-coded, blazingly fast PNG compressor for Pillow"
+2026-12-01T19:23:26Z,cupdlpx-cu12,0.4.1,"Haihao Lu, Zedong Peng, Jinwen Yang, Bo Tang",Apache-2.0,48460766,"CUDA 12 backend for cuPDLPx, for NVIDIA drivers older than CUDA 13 and GPUs older than Turing"
+2026-12-01T19:23:35Z,langchain-intersystems,1.0.0,InterSystems Corporation <support@intersystems.com>,LicenseRef-InterSystems-External-Repository,19705,LangChain Integration for InterSystems IRIS
+2026-12-01T19:26:12Z,isenlib,0.9.0,isenlib contributors,MIT,49844,Throttled ISEN-Ouest WebAurion client with cached group timetable dumps
+2026-12-01T19:26:35Z,rerunnable,1.0.0,Shivam Maheshwari,Apache-2.0,302438,Reproducibility auditor for scientific Python projects.
+2026-12-01T19:26:37Z,judgeproof,0.1.0,Woq <hello@woq.si>,MIT,90949,"Checks for your evals: prove your LLM judge agrees with your humans and sees what it needs, and fail CI when it doesn't."
+2026-12-01T19:26:45Z,adafruit-circuitpython-vl53l7cx,1.0.0,Adafruit Industries <circuitpython@adafruit.com>,MIT,185052,CircuitPython driver for the Adafruit VL53L7CX Time-of-Flight Distance 8x8 Pixel Camera - STEMMA QT / Qwiic
+2026-12-01T19:28:17Z,watchbook,0.1.0a2,Coefficient Systems Ltd,BSD-3-Clause,737931,"Living research registers: typed, linked tables kept current by agents, with every change cited, quote-checked and accepted by a person."
+2026-12-01T19:30:29Z,noisiq,0.3.0,"David Saxum, Teddy Jones, Giovanni Castorina","MIT License Copyright (c) 2026 David Saxum, Teddy Jones, Giovanni Castorina, UCLA. Permission is he…",241841,Noise-aware quantum circuit simulation and visualization: see where errors happen and how they spread.
+2026-12-01T19:31:25Z,netbox-canvas,0.6.0,Jasper Claus,Apache-2.0,1879495,"Interactive canvas for NetBox: services, hosts, networks, VIPs and circuits, how they connect and what breaks if one fails. Fork of netbox-service-canvas."
+2026-12-01T19:33:41Z,nrmsd-short-align,0.1.0,,Apache-2.0,4882955,"RMSD, nRMSD-short, and ordered/gapless short-chain alignment"
+2026-12-01T19:34:05Z,hartmax,2.0.0,Rogerio Jorge,MIT,503369,"JAX-native inductionless MHD toolkit for research, benchmarking, and differentiable simulation"
+2026-12-01T19:34:10Z,base-bcd-kit,0.1.0,Farhan Adil,MIT,6895,"Lightweight Python utilities for Binary, Decimal, Hex, 4-bit BCD, and 8-bit ASCII conversions."
+2026-12-01T19:35:07Z,battlemap-mcp,1.5.0,thekannen,MIT,815996,MCP server bridging an LLM to a running Dungeondraft instance via its modding API
+2026-12-01T19:37:11Z,ccflow-fsspec,0.0.0,Tim Paine <t.paine154@gmail.com>,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",6446,ccflow-fsspec
+2026-12-01T19:37:11Z,fsspec-ccflow,0.0.0,Tim Paine <t.paine154@gmail.com>,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",6446,fsspec-ccflow
+2026-12-01T19:37:24Z,tradekart-notify,0.1.0,Vikalp Varshney,,22770,"Delivers TradeKart alerts: event envelope, SNS producer and channel consumers"
+2026-12-01T19:40:48Z,boostlocroc,0.1.0,Sofiane Sifaoui,GPL-3.0-only,19451879,Detection of loss and return of consciousness from electro-encephalograms during general anesthesia
+2026-12-01T19:40:58Z,riseup,0.1.0a1,"Filippo Corponi, Bryan M. Li, Giona Calcinari",CC-BY-4.0,5262620,RISE UP: Rest-activity Insights for Scalable Early-intervention Using Pre-trained models. A one-stop platform for analysing wearable data in health research. Funded by Wellcome Mental Health Data Pri…
+2026-12-01T19:42:52Z,atommatch,0.1.0,Zeyu Deng,GPL-3.0-or-later,5779338,"Fast structure matching for crystals and molecules, with a Rust core: pairwise fit, de-duplication and database queries."
+2026-12-01T19:44:14Z,cautionum-analytics,0.0.0,,,1202,Name reserved by Luzern Risk. Not distributed on PyPI.
+2026-12-01T19:44:15Z,cautionum-dashboards,0.0.0,,,1211,Name reserved by Luzern Risk. Not distributed on PyPI.
+2026-12-01T19:44:16Z,cautionum-domains,0.0.0,,,1186,Name reserved by Luzern Risk. Not distributed on PyPI.
+2026-12-01T19:44:16Z,cautionum-domains-querybus,0.0.0,,,1269,Name reserved by Luzern Risk. Not distributed on PyPI.
+2026-12-01T19:45:07Z,llm-breaker,0.1.0,Hassan Ali <hassanali93r@gmail.com>,"MIT License Copyright (c) 2026 Hassan Ali Permission is hereby granted, free of charge, to any pers…",253340,A circuit breaker and token budget guard for LLM agents.
+2026-12-01T19:45:40Z,kontech-turkce,0.1.0,K-On Tech Group,MIT,17593,"Türkçe metin, sayıyı yazıya çevirme ve TCKN/VKN/IBAN/telefon doğrulama araçları. Sıfır bağımlılık."
+2026-12-01T19:46:58Z,claritynet,1.0.0,Oshan Pitigala,Apache-2.0,551681,"See every device on your network and know which one is which. Private: no account, no cloud."
+2026-12-01T19:48:52Z,alchemy-python,0.1.0,,Apache-2.0,234767,Generated Python client for the Alchemy API
+2026-12-01T19:50:03Z,ml-practicals-kit,1.0.0,,MIT,39793,Generate university ML practical Jupyter notebooks (.ipynb) into a Desktop folder named after your university roll number.
+2026-12-01T19:50:26Z,fb2cal-fork,2.0.1,Alessandro Digilio,GPL-3.0-or-later,69238,Maintained fork of fb2cal for exporting Facebook birthdays to calendar and contact files
+2026-12-01T19:50:42Z,ehrdyn-icu,2.4.2,,MIT,671212,EHRDyn benchmark workflows for offline reinforcement learning from EHRs
+2026-12-01T19:51:33Z,openfe-analysis,0.6.0.post1,The OpenFE developers <openfe@omsf.io>,MIT,2475293,Trajectory analysis of free energy calculations.
+2026-12-01T19:52:11Z,meta-agent-bridge,0.1.0,Rana Muhammad Umar Javed,MIT,136284,"Agentic-first omnichannel Meta messaging SDK (WhatsApp Cloud API, Messenger, Instagram)"
+2026-12-01T19:52:42Z,specgrid-eu-compliance,1.6.0,,MIT,12704,"Zero-dependency Python 3 client for the SpecGrid EU e-Invoicing & Regulatory Compliance API (AEAT VeriFactu, Peppol EN 16931, Facturae, SEPA EPC QR, EU GPSR, IBAN/NIF)."
+2026-12-01T19:54:34Z,pipecat-specstream,0.2.0,SpecStream <support@specstream.ai>,BSD-2-Clause,40357,"SpecStream for Pipecat agents: live web search, page reading, Deep Search lists and research reports as function-calling tools."
+2026-12-01T19:54:40Z,gptme-specstream,0.1.0,SpecStream <support@specstream.ai>,MIT,144763,"SpecStream for gptme: a plugin with live web search (Search API, $5 per 1,000 searches of up to 10 results) and page reading (Extract API, $0.80 per 1,000 pages)."
+2026-12-01T19:54:43Z,griptape-specstream,0.1.0,SpecStream <support@specstream.ai>,MIT,17169,"SpecStream drivers for Griptape: a web search driver (Search API, $5 per 1,000 searches of up to 10 results, $1 on the fast tier) and a web scraper driver (Extract API, $0.80 per 1,000 pages)."
+2026-12-01T19:54:45Z,praisonai-specstream,0.1.0,SpecStream <support@specstream.ai>,MIT,176679,"SpecStream web search provider for PraisonAI: the Search API ($5 per 1,000 searches of up to 10 results, $1 on the fast tier) and the Extract API ($0.80 per 1,000 pages)."
+2026-12-01T19:55:08Z,veilcrypt,2.0.0,,Apache-2.0,35546,Authenticated encryption container with Argon2id and AES-256-GCM
+2026-12-01T19:56:40Z,hindsight-stash,0.1.0,Hindsight,MIT,45152,A Hindsight memory bank as a Strands Stash source: its knowledge pages and its observations.
+2026-12-01T19:57:14Z,password-entropy-kit,0.1.0,Farhan Adil,MIT,11011,"Zero-dependency Python password entropy analyzer, GPU crack-time estimator, and cryptographic generator."
+2026-12-01T20:01:08Z,omnipython-apps,0.1.4.dev8,Brad Barnett,MIT,1287565,"Every app for Home, with everything the apps need"
+2026-12-01T20:04:07Z,pw-entropy-kit,0.1.0,Farhan Adil,MIT,11066,"Zero-dependency Python password entropy analyzer, GPU crack-time estimator, and cryptographic generator."
+2026-12-01T20:06:45Z,pytortractor,2.2.0,Herzallah Alharazin,MIT,220959,Hadronic correlation functions in the distillation (LapH) framework with PyTorch
+2026-12-01T20:07:38Z,justcode,1.0.0,Ваше Имя <you@example.com>,,17650,"Библиотека мини-проектов: калькулятор, тетрис, змейка, генератор паролей"
+2026-12-01T20:08:26Z,b3-prosaic-memory-castle,0.1.1,,MIT,39741,Optional scoped Castle memory reads for Prosaic Runtime
+2026-12-01T20:08:31Z,prosaic-castle,4.0.0,,MIT,6371334,"Prosaic Castle — independent read-only LanceDB memory provider, FTS-first by default."
+2026-12-01T20:10:02Z,swarm-provenance-cli,0.13.0,,MIT,453622,A CLI toolkit for wrapping data and uploading to Swarm.
+2026-12-01T20:10:38Z,splitstree,6.11.1.0,Daniel H. Huson,GPL-3.0-or-later,31132640,"Phylogenetic trees and networks: the SplitsTree algorithms, from Python"
+2026-12-01T20:11:12Z,telemejon-client,0.6.0,Purdue Space Program,MIT,101430,"Read, upload and organize rocket-test telemetry on a telemejon server: a Python API and the `telemejon` command"
+2026-12-01T20:12:04Z,ml-bias-detector,0.1.0,"""Juan J. Cisneros"" <juancisneros355@gmail.com>","MIT License Copyright (c) 2026 JJC Permission is hereby granted, free of charge, to any person obta…",28997,A fairness auditing tool for binary classification ML models
+2026-12-01T20:15:12Z,cloudthreat-agent,1.0.0,warzazate,Apache-2.0,268750,"Verified attack paths and validated detections from Azure Terraform, before deployment."
+2026-12-01T20:16:58Z,taxachitra,0.1.0,Dev Patel,BSD-3-Clause,181906,"Check taxonomic profiler reports against their own numbers, and draw them as one interactive offline HTML chart."
+2026-12-01T20:17:07Z,pdf2ovr,0.6.0,akdecrypt8,MIT,178339,"Experimental toolkit for inspecting and editing selected ERDAS HFA/EANT overlays, with PDF extraction and GeoPDF georeferencing"
+2026-12-01T20:18:33Z,rs-retrace,0.0.1,,MPL-2.0,3337079,Retrace R8 and ProGuard obfuscated JVM and Android stack traces

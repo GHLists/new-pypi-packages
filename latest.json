@@ -1,34 +1,20 @@
 {
   "list": {
-    "count": 34,
-    "from": "2026-12-01T18:21:37.269196Z",
-    "path": "data/new-packages-2026-12-01T19-20-23-270485Z.csv",
-    "to": "2026-12-01T19:20:23.270485Z"
+    "count": 57,
+    "from": "2026-12-01T19:20:23.270485Z",
+    "path": "data/new-packages-2026-12-01T20-19-12-049449Z.csv",
+    "to": "2026-12-01T20:19:12.049449Z"
   },
   "pending": [
     {
       "attempts": 4,
-      "created_at": "2026-12-01T15:54:15Z",
-      "package": "computeharbor",
-      "since": "2026-12-01T15:21:49.546636Z",
-      "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-01T15:30:34Z",
-      "package": "initvenv",
-      "since": "2026-12-01T15:21:49.546636Z",
-      "version": null
-    },
-    {
-      "attempts": 3,
       "created_at": "2026-12-01T16:46:46Z",
       "package": "ps-discovery",
       "since": "2026-12-01T16:19:05.872781Z",
       "version": null
     }
   ],
-  "serial": 44442327,
+  "serial": 44445553,
   "source_truncated": false,
-  "window": "2026-12-01T19:20:23.270485Z"
+  "window": "2026-12-01T20:19:12.049449Z"
 }
