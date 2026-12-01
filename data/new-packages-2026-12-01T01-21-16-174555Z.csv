@@ -1,0 +1,24 @@
+created_at,package,version,author,license,size,summary
+2026-12-01T00:27:25Z,bangladesh-sdk,0.1.0,Bangladesh Contributors,MIT,38312,Synchronous and asynchronous Python clients for Bangladesh data APIs.
+2026-12-01T00:33:12Z,wireshape,0.1.0,croese,MIT,36967,"Strongly typed HTTP calls on top of requests, with pydantic models and TOML field overrides"
+2026-12-01T00:34:00Z,dj-figpack-codecs,0.3.0,DataJoint <info@datajoint.com>,Apache-2.0,31258,DataJoint codec for storing figpack visualizations in schema-addressed OAS
+2026-12-01T00:34:54Z,symnmf-modpca,0.1.0,Ananya Nandula,MIT AND BSD-3-Clause,78515,Symmetric NMF-based modPCA
+2026-12-01T00:36:42Z,rowport,0.1.0,Alex Geblea,MIT,460680,"Spreadsheet imports for your product: map the columns, see every bad cell, fix them, get clean typed rows."
+2026-12-01T00:37:44Z,metervee,0.3.0,Alex Geblea,MIT,195811,"Consumption you can audit, from meter readings you cannot trust."
+2026-12-01T00:38:48Z,rowmatch,0.1.0,Alex Geblea,MIT,4032019,"Find the rows that describe the same real-world thing: fast, explainable entity resolution"
+2026-12-01T00:40:38Z,sql-ground,0.1.0,Basejump AI,MIT,178892,"Check LLM-written SQL before it runs: value grounding, read-only enforcement and predicate-level lineage."
+2026-12-01T00:44:44Z,legereocr,0.3.0,Cristian Camilo Robledo Cuellar <cristiancamilorobledo@gmail.com>,Apache-2.0 AND MIT,4047018,"General-purpose multilingual OCR on ONNX Runtime, with text, table and searchable-PDF outputs"
+2026-12-01T00:44:45Z,openwist,0.1.0,Openwist,Apache-2.0,34071,"One client for the Exa API, Openwist's open-weight models, datasets and developer tools."
+2026-12-01T00:44:46Z,talosbrowser,0.2.0,Cristian Camilo Robledo Cuellar <cristiancamilorobledo@gmail.com>,Apache-2.0,3188622,"Browser automation for scraping and verification: JSON recipes with a deterministic runtime, an extraction ladder (optional LLM), text captcha solving, a shared browser/HTTP session and verifiable ev…"
+2026-12-01T00:46:39Z,dj-photon-codecs,0.1.0,"Dimitri Yatsenko <dimitri@datajoint.com>, Davis Bennett <davis.v.bennett@gmail.com>",Apache-2.0,210866,DataJoint codec for photon-limited movies with Anscombe transformation and compression
+2026-12-01T00:53:07Z,agy-scripts,0.1.0,,MIT,32306,"Cross-platform CLI utilities for managing Google Antigravity instances, MCP configs/profiles, and session search"
+2026-12-01T00:55:17Z,langchain-crossly,0.1.0,Crossly <support@crossly.net>,MIT,37738,"LangChain tools for Crossly: search, crosspost and delist listings, manage inventory, ship orders, answer offers and read sales across eBay, Poshmark, Mercari, Depop and more."
+2026-12-01T00:59:23Z,md-doc-converter,1.0.0,Patrick Creighton,MIT,443654,"Convert Word, Excel and CSV documents to Markdown, and render Markdown to HTML and PDF"
+2026-12-01T01:00:04Z,archil-api-types,0.0.109,"Archil, Inc.","MIT License Copyright (c) 2026 Archil, Inc. Permission is hereby granted, free of charge, to any pe…",517950,Generated Python types and client for the Archil control-plane API and process protocol
+2026-12-01T01:00:11Z,typp,0.0.1.dev1,,MIT,146624,typ.wasm and a Python host that sends it one request
+2026-12-01T01:05:23Z,crewai-crossly,0.1.0,Crossly <support@crossly.net>,MIT,33539,"CrewAI tools for Crossly: search, crosspost and delist listings, manage inventory, ship orders, answer offers and read sales across eBay, Poshmark, Mercari, Depop and more."
+2026-12-01T01:06:51Z,ceexp,0.3.2,Nicolás León Parra <leonparranicolas@gmail.com>,MIT,39591,"Interval-certified Engel, Pierce, Luroth, and continued-fraction expansions and precision benchmarks"
+2026-12-01T01:09:00Z,camtensor,0.1.0,Adalberto Zambrini,Apache-2.0,28628718,"Camera streams to inference-ready tensors: RTSP ingest, NVDEC decode and fused GPU preprocessing"
+2026-12-01T01:09:46Z,btcturk-global,0.1.0,Sinan Erdinç,MIT,161521,Async Python client (REST + WebSocket) and MCP server for the BtcTurk Global API
+2026-12-01T01:16:35Z,topit-mcp,0.1.0,Topit AI LLC <hello@mytopit.com>,Proprietary,31639,"Topit local companion: rank, de-duplicate and export the photos in a folder with your Topit taste, from Claude, Claude Code or Amp."
+2026-12-01T01:19:51Z,exprts-ai,0.1.0,Exprts.ai,Apache-2.0,37132,Exprts.ai robotics connectivity SDK
