@@ -1,0 +1,61 @@
+created_at,package,version,author,license,size,summary
+2026-12-01T09:20:27Z,synop-rs,0.0.1,SynOP Contributors,MIT OR Apache-2.0,1194707,Pure Rust-native multi-hardware (GPU/TPU/NPU) deep learning framework
+2026-12-01T09:20:49Z,clap-compiler,0.35.2,CLAP contributors,MIT,113133,"Zero-setup C/C++ compiler frontend for Windows, education, and automation"
+2026-12-01T09:22:12Z,agent2dashboard,0.2.0,,Apache-2.0,353950,"Agent-built, governed dashboards rendered with A2UI inside a conversation."
+2026-12-01T09:23:34Z,diffgames,0.1.0,Danish Khan,"MIT License Copyright (c) 2026 Danish Khan Permission is hereby granted, free of charge, to any per…",16365,Gradient-based optimization algorithms for continuous two-player zero-sum differentiable games in PyTorch.
+2026-12-01T09:24:00Z,evupdf,0.1.0,EvuPDF contributors,MIT,44305,"Extract text, layout, and metadata from digital PDFs into typed JSON."
+2026-12-01T09:26:16Z,type-guard-venus,0.1.0,,,3557,Typeguard paketi
+2026-12-01T09:27:00Z,presidio-fr,0.1.1,Matthieu Crédou,MIT,23098,"French business identifier recognizers for Presidio: SIREN, SIRET, VAT number, RNA."
+2026-12-01T09:27:06Z,dragoman-server,0.1.1,FauZaPespi,MIT,31072,"Self-hosted API that translates Markdown and moderates comments with a small local model (llama.cpp), on CPU, without API keys"
+2026-12-01T09:28:09Z,mergewise,0.1.0a1,mergewise contributors,MIT,272501,"Automatic, learning code review for GitHub pull requests and GitLab merge requests, driven by Claude Code."
+2026-12-01T09:29:33Z,fajfield-einvoice,0.1.0,Fajfield,MIT,50640,"Build, check and read UAE e-invoices (Peppol PINT AE). Clear errors, logging and debug helpers. No dependencies."
+2026-12-01T09:30:35Z,traybake,0.1.0,Anna Laws <a.laws2@exeter.ac.uk>,MIT,29319,Map shapes to grids with large cells where each cell could contain many shapes.
+2026-12-01T09:35:36Z,mailferret,0.1.0,DocGerd,MIT,447335,A read-only-by-default IMAP MCP server and Claude Code plugin
+2026-12-01T09:35:54Z,naturalis-lca,1.0.0,Naturalis Biodiversity Center,Apache-2.0,295912,Lowest Common Ancestor (LCA) and best-hit taxonomic assignment of BLAST-style sequence search results.
+2026-12-01T09:37:47Z,vps-forge,0.1.0,yangdw2024,MIT,182942,"Idempotent, rollback-safe VPS provisioning framework (Ansible + Python CLI)"
+2026-12-01T09:41:10Z,gguf-fit,1.0.0,Yuanqiang Leng <hello@lyq705.com>,MIT,81311,"Zero-download GGUF v2/v3 header parser, exact KV-cache VRAM fit calculator (GQA/MLA/SWA/MoE), local LLM runtime doctor, and MCP server."
+2026-12-01T09:43:15Z,spectra-flight,0.2.0,Daniel Lilintal,MIT,1350392,"PX4 flight log analysis: saved checks, findings with evidence, and an identified vehicle model"
+2026-12-01T09:43:27Z,kcai-data-sampling-timeseries,0.8.2,Safenai <support@safenai.io>,Apache-2.0,54908,No-model time-series transformations for kcai data-sampling
+2026-12-01T09:43:56Z,webiq-adapters,0.1.0,Microsoft <webiqsdk@microsoft.com>,MIT,46645,WebIQ SDK companion adapters for model tool formats and bounded evidence.
+2026-12-01T09:44:39Z,dji-thermal-measurement,1.0,,,247237,SDK-free radiometry measurement for DJI R-JPEG thermal images
+2026-12-01T09:44:42Z,odoo-addon-shopinvader-product-new,18.0.1.0.0.2,Akretion,AGPL-3,14966,Shopinvader product new
+2026-12-01T09:46:19Z,unlimited-svg-mlx,0.1.0,Anionex,MIT,34952,Convert images to editable SVGs locally on Apple Silicon with BF16 or Q8 MLX inference
+2026-12-01T09:49:03Z,ffmpeg-python-ng,0.3.0,Karl Kroening <karlk@kralnet.us>,Apache-2.0,65110,Python bindings for FFmpeg - with complex filtering support
+2026-12-01T09:49:07Z,lmdb-json,0.2.1,CC <3204604858@qq.com>,"The OpenLDAP Public License Version 2.8, 17 August 2003 Redistribution and use of this software and…",3535640,lmdb 自定义封装
+2026-12-01T09:50:28Z,btgamma,0.1.0,,MIT,281700,Local signing proxy for Bittensor gamma-paid subnet services
+2026-12-01T09:53:39Z,lfx-acedatacloud-flux,0.1.8,Ace Data Cloud <dev@acedata.cloud>,MIT,43945,Flux Image by Ace Data Cloud: generation and same-task retrieval for Langflow
+2026-12-01T09:54:08Z,kontolupe,0.2.0,nicococo,MIT,390611,"The open-source replacement for Finanzguru's analysis: spending, fixed costs, anomalies and FIRE from your bank's CSV exports, on your own computer."
+2026-12-01T09:54:52Z,pyfastk,0.1.0,Jim Downie <jd42@sanger.ac.uk>,,57430120,Python bindings for FASTK
+2026-12-01T09:55:27Z,spawnbox-sdk,0.1.0,,Apache-2.0,18876,Official Python SDK for the self-hosted Spawnbox microVM sandbox runtime
+2026-12-01T09:56:36Z,llav-gate,0.1.0,LLav Lab,Apache-2.0,14289815,"Local approval gate for coding agents: works out what a shell command will really run on your machine, then llav 4B judges it locally. Claude Code and Codex hooks"
+2026-12-01T09:57:39Z,win-planner,1.0.3,bogpolt,,8123,Регистрация задач в Планировщике задач Windows с наивысшими доступными правами и кастомным именем
+2026-12-01T09:59:14Z,anytau,0.1.0,,MIT,2104237,A Python implementation of a minimalist Pi-style coding-agent harness.
+2026-12-01T10:02:43Z,ssb-libtest23,0.0.1,Heidi Mork,MIT,9499,SSB Libtest23
+2026-12-01T10:02:59Z,ssb-libtest24,0.0.1,Knut Viljar Hilstad,MIT,9517,SSB Libtest24
+2026-12-01T10:03:42Z,ssb-libtest21,0.0.1,Arne Sørli,MIT,9595,SSB Libtest21
+2026-12-01T10:03:47Z,ssb-libtest25,0.0.1,Carla Schenker,MIT,9510,SSB Libtest25
+2026-12-01T10:03:54Z,ssb-libtest22,0.0.2,Inger Grünbeck,MIT,9513,SSB Libtest22
+2026-12-01T10:04:04Z,runapi-ltx-video,0.1.0,RunAPI <contact@runapi.ai>,Apache-2.0,17477,"RunAPI LTX Video SDK for text, image, and audio-to-video generation in JavaScript, Python, Ruby, Go, Java, and PHP"
+2026-12-01T10:04:04Z,runapi-muse-video,0.3.0,RunAPI <contact@runapi.ai>,Apache-2.0,5756,"RunAPI Muse Video SDK for text-to-video and single-image-to-video workflows in JavaScript, Python, Ruby, Go, and Java"
+2026-12-01T10:04:04Z,runapi-nemotron,0.1.1,RunAPI <contact@runapi.ai>,Apache-2.0,8010,RunAPI Nemotron SDK for speech-to-text integration
+2026-12-01T10:06:00Z,collex,0.1.0,,,969143,"Ordered, identity-based and case-folded containers and read-only views"
+2026-12-01T10:06:36Z,xllama-remote,0.11.2,Gianluca Mazza <info@gianlucamazza.it>,MIT,967539,Thin remote CLI (xlr) for the xllama LAN API on Xbox Series X|S
+2026-12-01T10:06:58Z,openthai2.0-nlp-core-lite,0.2.1,"OpenThai, iApp Technology Co., Ltd.",Apache-2.0 AND CC-BY-SA-4.0 AND Unicode-DFS-2016,23089191,"All core Thai NLP tasks on the CPU from one small model: sentences, clauses, words, POS tags, named entities and parse trees"
+2026-12-01T10:07:13Z,platybus-postgres,0.1.1,Yaroslav Ozerov,MIT,22672,Platybus plugin: PostgreSQL connector (DuckDB postgres extension).
+2026-12-01T10:07:15Z,platybus-redash,0.1.1,Yaroslav Ozerov,MIT,11608,Platybus plugin: Redash dashboards embedded as a web view.
+2026-12-01T10:07:17Z,platybus-samples,0.1.1,Yaroslav Ozerov,MIT,28871,"Platybus plugin: sample datasets (TPC-H, jaffle shop, web events, taxi trips) generated locally."
+2026-12-01T10:07:19Z,platybus-skills,0.1.1,Yaroslav Ozerov,MIT,20338,"Platybus plugin: bundled assistant skills (SQL analysis, dashboards, data quality, pipelines, dbt)."
+2026-12-01T10:11:48Z,siwpan-agent,1.0.2,,MIT No Attribution,152811,四仓分工的总控入口：选路与契约校验，不持有事实、不做判据
+2026-12-01T10:12:38Z,energyir-mtw-client,0.1.0,,,26366,"Zero-IP thin CLI, MCP forwarder, and PySpark batch client for hosted EnergyIR MTW"
+2026-12-01T10:12:43Z,CarlaBEV,0.9.0,,,1913646,Bird's-eye-view Gymnasium simulator for autonomous-driving RL research
+2026-12-01T10:14:21Z,gotify-client,0.1.0,EzraX21,MIT,30492,轻量级 Gotify 消息推送 Python 客户端与命令行工具
+2026-12-01T10:14:30Z,ai-eval-platform,1.0.0,AssertThat,Apache-2.0,41566,Python SDK and `ai-eval` CI quality-gate CLI for the AI Evaluation Platform
+2026-12-01T10:15:53Z,diffscore,0.1.0,Tej Hagargi,MIT,865889,"Pre-deploy regression tests for LLM prompts, with scoring you can verify."
+2026-12-01T10:19:01Z,moxi-memory,0.0.0,,MIT,3063,"Placeholder for moxi-memory, part of Moxi. Not released yet: install a later version."
+2026-12-01T10:19:02Z,moxi-rounds,0.0.0,,MIT,3069,"Placeholder for moxi-rounds, part of Moxi. Not released yet: install a later version."
+2026-12-01T10:19:04Z,moxi-secrets,0.0.0,,MIT,3079,"Placeholder for moxi-secrets, part of Moxi. Not released yet: install a later version."
+2026-12-01T10:19:06Z,moxi-services,0.0.0,,MIT,3092,"Placeholder for moxi-services, part of Moxi. Not released yet: install a later version."
+2026-12-01T10:19:12Z,bns-remnant-classifier,1.0.0,Anna Puecher <anna.puecher@ligo.org>,MIT,37939443,Classifier for predicting the remnant of binary neutron star mergers from inspiral parameters posteriors and low-latency gravitational-wave data
+2026-12-01T10:19:19Z,notepad-search,0.2.1,Dustin Darcy <6962246+djdarcy@users.noreply.github.com>,GPL-3.0-or-later,102532,"Search the text of every open Windows 11 Notepad window and tab, and jump to the match."
+2026-12-01T10:20:25Z,stpythons,0.1.0,,,184050,"Software Testing practical slips: slip-wise Selenium code, guides and Maven projects"
+2026-12-01T10:20:42Z,tac-cli,0.1.0a1,,MIT,197819,Declarative YAML compiler and validator for Tableau data sources.
