@@ -1,0 +1,55 @@
+created_at,package,version,author,license,size,summary
+2026-12-01T13:23:50Z,harbor-otel-genai,0.1.0,Sushant Gautam,Apache-2.0,60677,Harbor plugin: push Terminal-Bench / Harbor trial trajectories to any OTLP endpoint as OpenTelemetry GenAI-semconv spans.
+2026-12-01T13:23:54Z,merulabs,0.3.0,MERU Labs,Apache-2.0,92785,"Meru — one API for Earth observation. Name a place, a date, and what you want."
+2026-12-01T13:24:26Z,shaperules,0.1.1,sofeikov,MIT,217323,"NumPy's shape and dtype rules as a pure-Python library: the shape and dtype of a call without running it, with symbolic sizes and no dependencies."
+2026-12-01T13:25:45Z,wardenloop,0.1.0,,MIT,16959,"Human oversight for AI agents — guard, approve, and audit agent actions."
+2026-12-01T13:25:49Z,digitopo,0.1.0,Alain Lebret,CECILL-2.1,4663639,"Digital topology for Python, in Rust: simple points, homotopic thinnings, skeletons, topological watershed, Euler characteristic and skeleton measurements"
+2026-12-01T13:26:54Z,biobb-mddb,5.4.0,Biobb developers,,83551,Biobb_mddb is a set of tools to work with MD simulations for and from MDDB sources.
+2026-12-01T13:29:37Z,elifant-py,0.2.0,Steve Kingsley <steve@mediagato.com>,MIT,27663,Python client for @mediagato/elifant: talks to a local Elifantic substrate over its loopback HTTP API. Stdlib only; no third-party runtime deps.
+2026-12-01T13:29:37Z,parsimonious-native,0.1.0,Gabriel Ferrate,MIT,1002009,"A native matching engine for the parsimonious PEG parser, switched on at runtime"
+2026-12-01T13:29:41Z,ru-pii-guard,0.1.0,dx0t1011,MIT,59684,"Find, validate, normalize and reversibly mask Russian PII (INN, SNILS, OGRN, cards, phones) before sending text to an LLM."
+2026-12-01T13:29:55Z,pysmart-mahdi-bahrami,0.1.0,Mahdi Bahrami,,7261,A useful Python utility library
+2026-12-01T13:31:36Z,lunete,0.6.0,,AGPL-3.0-or-later,2060415,"A local-only live view of your coding workflow: files, commands, Git and AI steps, with hover explanations."
+2026-12-01T13:32:52Z,ai-sec-gate,0.2.2,Ramona C. Truta,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",78806,"Zero-dependency security posture verifier, semantic crypto/auth analyzer, behavioral KDF test helpers, and active hook prover."
+2026-12-01T13:33:01Z,yandex-bg-ticket-flow,66.0.3,Yandex,,1177,A package to prevent Dependency Confusion attacks against Yandex.
+2026-12-01T13:34:05Z,aegis-brain-qwen-part4,2.0.1,,,79585274,Aegis AI Security - Qwen 0.5B Model Shard 4/5
+2026-12-01T13:34:34Z,aegis-brain-qwen-part5,2.0.1,,,77577479,Aegis AI Security - Qwen 0.5B Model Shard 5/5
+2026-12-01T13:35:37Z,gaurab-simpleinterest,0.1.0,Bohara Gaurab,,3218,A tiny Python library for calculating simple interest
+2026-12-01T13:36:03Z,wapcas,1.8.6,,,76382,An implementation of the [Web Annotation Protocol](https://www.w3.org/TR/annotation-protocol/) backed by a MongoDB as storage.
+2026-12-01T13:36:32Z,verilays,0.0.1,,Apache-2.0,182252,Catch agent actions that report success but didn't happen
+2026-12-01T13:36:40Z,lapctl,0.1.1,,MIT,94388,Open-source laptop remote control agent via Telegram
+2026-12-01T13:36:42Z,driftanchor,0.1.0,,MIT,377477,Multi-turn epistemic drift & session contamination guard for long-horizon AI agents.
+2026-12-01T13:36:44Z,codechisel,0.1.0,,MIT,942194,"Single-Pass AST Firewall, Context Distiller, and Output Compressor for AI Coding Agents"
+2026-12-01T13:37:06Z,acpw,0.0.2,,MIT,106005,"ACP session-keeping proxy: one session for the client, swappable ACP backends with context rebuild"
+2026-12-01T13:37:14Z,pytest-admission,0.1.0,,"MIT License Copyright (c) 2026 Daniel Lassiter Permission is hereby granted, free of charge, to any…",51041,Project-configured admission checks for pytest
+2026-12-01T13:37:47Z,getplantain,0.1.0,Plantain <hello@getplantain.com>,"MIT License Copyright (c) 2026 Plantain Permission is hereby granted, free of charge, to any person…",27529,Python SDK for Plantain — generate Nano Banana 2.1 images and 4–8s video clips with sound.
+2026-12-01T13:38:19Z,mulla-payments,0.1.0,Mulla,MIT,114301,Official Python SDK for Mulla: MTN MoMo and Airtel Money payments in Rwanda.
+2026-12-01T13:38:42Z,flong,0.0.1.dev4,,MIT,147410,flong.wasm and a Python host that sends it one request
+2026-12-01T13:43:01Z,glasschain,2.1.1,Victor Ashioya,MIT,143901,"GlassChain: Mechanistic interpretability library, CLI, and benchmark for Chain-of-Thought faithfulness"
+2026-12-01T13:47:30Z,airboxhq,0.1.0,,MIT,8604,Python SDK for the Airbox API: WhatsApp and Instagram messages through one REST API.
+2026-12-01T13:48:40Z,keepout-ca,1.0.1,Patryk Niczke,MIT,969357,"Spacecraft conjunction assessment: screening, CDM ingest and generation, probability of collision, risk trends, a synthetic operator, a command line and avoidance manoeuvre planning."
+2026-12-01T13:49:32Z,haryx,0.3.3,,MIT,39158510,"A unified control center for AI coding accounts, usage and sessions"
+2026-12-01T13:50:29Z,micrax,0.2.1,DANIEL ARRIBAS VELASCO <100429522@alumnos.uc3m.es>,,38214,"Differentiable, GPU-accelerated Microscopy & Metrology Framework in JAX"
+2026-12-01T13:50:35Z,trosat-base,0.9.8,Hartwig Deneke <deneke@tropos.de>,GPL-3.0-or-later,9464345,"Base package of the TROPOS Satellite Tools, containing basic functionality for satellite data processing"
+2026-12-01T13:51:29Z,acps-academic-writer,1.0.0,ACPs Academic Writer Engineering <team@acps-academic-writer.dev>,MIT,96037,"ACPs-orchestrated multi-agent academic writing studio: a Structure architect turns a research topic into an IMRaD outline, a Citation steward audits APA/MLA/IEEE references and supplies academic phra…"
+2026-12-01T13:52:10Z,droidlock,0.3.0,Andrés Rodríguez Vázquez,Apache-2.0,722813,Lease shared devices and emulators to parallel coding agents on one machine.
+2026-12-01T13:52:21Z,ruleproof,1.0.0rc3,Dinesh karthick B,MIT,3588053,"Witnessed and certified assurance for Sigma detection content: dead rules, change impact, exclusion evasion, certified refutations and evidence-scored repairs."
+2026-12-01T13:52:36Z,aws-continuum-supply-chain-firewall,0.9.0,AWS Continuum,Apache-2.0,57401082,Continuum For Software Supply Chain blocks malicious packages at install time.
+2026-12-01T13:53:33Z,quantmodeling,0.1.0,,MIT,14367,"NumPy transforms for returns, realized variance, rolling volatility and robust scaling"
+2026-12-01T13:54:09Z,repo-insight-mcp,0.7.0,Sakethram,MIT,701831,"Graph-RAG code map: a summarized knowledge graph of a codebase, served to coding agents over MCP"
+2026-12-01T13:55:38Z,l5xlint,0.0.1,AJ (AnythingOT),GPL-3.0-only,54672,Lint for Rockwell Studio 5000 L5X exports: the L5X Lint rules for CI/CD and generated logic.
+2026-12-01T14:02:32Z,fastdxf,0.1.0rc1,,,765570,An ezdxf-compatible Python interface with Rust-accelerated geometry extraction
+2026-12-01T14:03:56Z,entra-mcp,0.1.0,,MIT,110506,"Approval-gated MCP server for Microsoft Entra ID and Intune over Microsoft Graph: 7 reads, 7 identity writes behind human approval, 2 device actions"
+2026-12-01T14:04:44Z,my-package-alexfuen,0.0.1,alexfuen <lebaronimmortel@gmail.com>,MIT,4666,A small example package
+2026-12-01T14:05:43Z,abitechdev-antibot-django,0.1.0,Abimael Fernandez,MIT,25621,"Protege los formularios de Django contra bots con Turnstile o reCAPTCHA, validando el token en el servidor"
+2026-12-01T14:06:29Z,gonogox,0.1.0,GoNoGo Contributors,MIT,97402,生产变更起飞前检查单：用确定性规则给变更定级，LLM 只负责抽取与解释
+2026-12-01T14:07:09Z,naughtynodes,0.1.1,t3tra <t3tra-dev@users.noreply.github.com>,MIT,25534114,General-purpose automata compiler infrastructure
+2026-12-01T14:12:56Z,weftai-testing,0.8.0,REX Technologies,MIT,13878,Test helpers and a pytest plugin for weftai operations and plans.
+2026-12-01T14:13:28Z,preflight-review-mcp,0.2.0,Muhammad Q Farooqi,MIT,68332,"Launch-readiness reviews for AI agents and automations: blocker-first checks, recorded evidence, human sign-off and a client brief, over MCP"
+2026-12-01T14:15:58Z,oversee-agentai,0.0.0,,,1788,Name reserved by Oversee to prevent dependency confusion. Not for use.
+2026-12-01T14:16:06Z,oversee-v2-intent-detection,0.0.0,,,1914,Name reserved by Oversee to prevent dependency confusion. Not for use.
+2026-12-01T14:16:31Z,pyttd-engine,15.3.0,,GPL-2.0-only,62415754,"OpenTTD built as a Python extension module, for pyttd"
+2026-12-01T14:18:34Z,magmaviscolab,1.1,Gabriele Lanzafame,GPL-3.0-only,100310,MagmaViscoLab: silicate melt and multiphase magma viscosity calculations
+2026-12-01T14:18:39Z,vellura,0.0.1,Pascal Horton <horton.pascal@gmail.com>,All rights reserved,4505,"A lightweight Python map engine for stacking, styling and rendering geospatial layers (under development)."
+2026-12-01T14:18:47Z,jupyterlab-redis-theme,0.1.0,Nic Gibson <nic.gibson@redis.com>,"BSD 3-Clause License Copyright (c) 2026, Redis Ltd. All rights reserved. Redistribution and use in…",660226,Redis-branded Light and Dark themes for JupyterLab
+2026-12-01T14:18:55Z,catethon,1.46.1,CatGram / the cat project,MIT,1604520,Python client for Cat Messenger (The Cat): a Telethon fork that speaks to Cat Messenger's own MTProto servers
