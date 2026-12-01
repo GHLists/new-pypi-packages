@@ -1,0 +1,43 @@
+created_at,package,version,author,license,size,summary
+2026-12-01T21:20:31Z,thermorna,0.1.0,Chimdindu Denalex Orakwue,MIT,65636,"Pure-Rust Turner-2004 7-state RNA partition-function engine, cold-chain hydrolysis model, and Pareto mRNA codon designer."
+2026-12-01T21:21:18Z,ripplediff,0.5.0,Yurii Abramenko,Apache-2.0,38809252,"Interactive behavioral diff for pull requests: change impact, value flow and before/after scenarios for Python, without running the code."
+2026-12-01T21:21:53Z,forecastforge,0.5.0,ForecastForge Contributors,MIT,880887,"ForecastForge: an open-source time-series forecasting library with leakage-safe features, walk-forward evaluation, and a reproducible benchmark."
+2026-12-01T21:23:27Z,agent-gate-hook,0.1.0,"Eric G. Suchanek, PhD",MIT,66163,A Claude Code PreToolUse hook that gates agent actions against a mandate and the Laws of Agents
+2026-12-01T21:26:57Z,packsim-crystal,0.0.1,"Luka Mucko, Alston Lo, Austin H. Cheng",MIT,12908388,Fast and open crystal alignment
+2026-12-01T21:27:01Z,subtitle-translate,0.3.0,Maksym Kozlenko,,119284,Command line utility for translating subtitle files
+2026-12-01T21:28:06Z,zenchip,0.0.1,Sai Krishna <277346923+emeskai@users.noreply.github.com>,Apache-2.0,12050,"An early placeholder for ZenChip, an open-source multi-agent orchestrator for ASIC design."
+2026-12-01T21:29:50Z,tokenops,0.2.2,"Susheem Koul, Tisha Chawla",MIT,53793,"Which prompts ate your Claude Code limit, and why? Read from your own session logs."
+2026-12-01T21:32:31Z,dbt-contrast,0.1.1,,MIT,25604,dbt Core adapter for the Contrast warehouse API
+2026-12-01T21:34:02Z,hadley,0.5.0,Hadley contributors,MIT,106347,Run a tree of AI coding agents (Mother + specialists) from one portable YAML file. Survives reboots and usage-limit windows.
+2026-12-01T21:35:45Z,fastliteral,0.1.1,Julius Benjamin Zahn,MIT OR Apache-2.0,10263686,"Fast, drop-in replacement for Python's ast.literal_eval, written in Rust."
+2026-12-01T21:36:00Z,app-service-functions-custom-middleware,1.0.0,,,71361,Building blocks for agents hosted behind an EasyAuth-fronted App Service.
+2026-12-01T21:37:32Z,uppercut-agent-dashboard,1.0.0,Uppercut Labs <packages@uppercut-labs.com>,MIT,46357,"Render an agent's status.json as STATUS.md and an escaped HTML page that polls for changes, and check that a served dashboard is the one expected."
+2026-12-01T21:38:14Z,mylatex,0.1.0,Fazley Alahi,MIT,1364071,MyLaTeX: edit and build LaTeX projects on Windows with MiKTeX.
+2026-12-01T21:38:51Z,migrationguard,0.1.0,IrvinSegura,MIT,246271,"Detect PostgreSQL migrations that lock tables, rewrite them or break running code."
+2026-12-01T21:40:07Z,asmrsh,0.4.0,,MIT,21589,"Zero-server, self-hosted assembly package manager written in pure x86_64 assembly"
+2026-12-01T21:42:13Z,upbot-discord-bot-monitoring,0.2.0,Upbot,Business Source License 1.1 Parameters Licensor: upbothq Licensed Work: upbot-discord-bot-monitorin…,72293,"Upbot monitoring for discord.py bots: uptime, shards, commands, traces, rate limits and memory"
+2026-12-01T21:45:15Z,deephaven-plugin-tick-heatmap,0.1.0,Mike Bender,,20199,"Deephaven Tick Heatmap Plugin - see how every grid is ticking, not just what it shows"
+2026-12-01T21:45:56Z,pangea-mcp,0.1.0,"""OND Inc."" <info@ond-inc.com>",MIT,246714,Official MCP server and CLI client for Pangea
+2026-12-01T21:48:58Z,geoaiubiquity-setup,0.1.0,,,5183,Install the GeologicAI Ubiquity client from Azure Artifacts.
+2026-12-01T21:50:06Z,cogniform,0.2.0,,MIT,52652,"Learn, inspect, transfer and evaluate decision policies from expert demonstrations."
+2026-12-01T21:50:49Z,django-ai-gateway,0.0.1,terminalkitten,BSD-3-Clause,6066,One URL and one key for every model. The LLM gateway for django-ai-sdk.
+2026-12-01T21:50:50Z,fastairtable,0.1.0,Nathan Cooper <nathanacooper@proton.me>,Apache-2.0,42587,Schema-aware Airtable client and PySkill built on fastspec
+2026-12-01T21:51:06Z,laborchestra,0.1.0a1,,Apache-2.0,113094,"Python SDK, scripting client and device worker of LabOrchestra: one control layer for the instruments of an experiment"
+2026-12-01T21:55:10Z,deephaven-plugin-alerts,0.1.0,Mike Bender,,21354,Deephaven Alerts Plugin - watch rules and notifications for ticking tables
+2026-12-01T21:57:17Z,traceyard-cli,0.1.0,Zaniar Shokati,MIT,34310,Traceyard local repository and agent collector CLI
+2026-12-01T21:59:04Z,thepia,0.5.0,,MIT OR Apache-2.0,9478580,Thepia command line for nurturing local AI agents
+2026-12-01T21:59:27Z,junk-cleaner,0.3.0,Chris Morrison,GPL-3.0-or-later,442814,"Detect junk and temporary files by name, and remove directory trees that contain nothing else"
+2026-12-01T21:59:48Z,touchop,0.1.0,Saran Siva,"MIT License Copyright (c) 2026 Saran Siva Permission is hereby granted, free of charge, to any pers…",1066766,"Touch ID-gated 1Password CLI bridge for remote VMs, containers, AI coding agents, and secondary machines over Tailscale or SSH."
+2026-12-01T22:00:24Z,designoptrs,0.1.0,Eduardo Rodrigues Della Noce,MIT OR Apache-2.0,251482488,DesignOptRs native numerical workflows with checked NumPy interfaces
+2026-12-01T22:02:37Z,hs-code-tariff,0.1.0,,MIT,16000,"Zero-dependency offline Harmonized System (HS 2022) 97-chapter & 21-section classifier, HS/CN/HTS code validator, normalizer, and keyword search CLI."
+2026-12-01T22:03:04Z,selenium-netwire,0.1.0,Tugay Abdullazade,MIT,89451,"Capture and modify the browser's network traffic in Selenium. A maintained, drop-in successor to selenium-wire, built on the browser's DevTools protocol instead of a proxy."
+2026-12-01T22:03:59Z,designoptpy-sso,0.1.0,Eduardo Rodrigues Della Noce,MIT OR Apache-2.0,2277738,DesignOptPy sso algorithms and utilities
+2026-12-01T22:04:25Z,designoptpy-surrogate,0.1.0,Eduardo Rodrigues Della Noce,MIT OR Apache-2.0,995562,DesignOptPy surrogate algorithms and utilities
+2026-12-01T22:04:48Z,designoptpy-truss,0.1.0,Eduardo Rodrigues Della Noce,MIT OR Apache-2.0,293123,DesignOptPy truss algorithms and utilities
+2026-12-01T22:07:07Z,epi-recorder-mcp,4.12.1,Mohd Ibrahim Afridi <mohdibrahim@epilabs.org>,Apache-2.0,5075,"EPI decision-record MCP server, packaged so an MCP client can start it with one command."
+2026-12-01T22:07:33Z,ovos-skill-exercise-coach,0.1.0a1,emkay-voice,Apache-2.0,98097,"Guided exercises at home, by voice and with moving pictures: chair exercises, an exercise band, balance by a chair, and calm breathing. No gym needed. Runs on the device."
+2026-12-01T22:11:01Z,soyokaze,0.7.0,,MIT,14223404,"Python bindings for soyokaze, an HTTP/1, HTTP/2 and HTTP/3 library"
+2026-12-01T22:11:20Z,bananapic,0.1.0,,MIT,48099,"BananaPic Python SDK and CLI for images, GIFs, video, batches, and offline metadata cleanup"
+2026-12-01T22:11:21Z,jlj-treasury,1.0.0,,MIT,9465,"Zero-dependency Python 3 SDK for JLJ Treasury API (AEB Norma 43, SEPA Creditor ID AT-02, ISO 20022 pain.001/pain.008/camt.053 & Deterministic Invoice Reconciliation)."
+2026-12-01T22:12:34Z,plainshark,0.1.0,Aashish Thapa,Apache-2.0,43461,"Turn plain English into Wireshark/tshark display filters, offline"
+2026-12-01T22:12:40Z,misato,0.1.0,Juan Pablo Carrillo Hortua,MIT,476690,"Exploratory data analysis, statistical tests and model diagnostics for pandas DataFrames."
