@@ -1,0 +1,29 @@
+created_at,package,version,author,license,size,summary
+2026-12-01T05:21:07Z,cowrie-ai,1.3.0,,Apache-2.0,1617127,"16 KB-aligned content-addressed AI container, verified KV StatePages (vLLM V4 / llama.cpp), S3 semantic capsules, and Capability V2 provenance & taint-tracking runtime."
+2026-12-01T05:26:53Z,rompy-docs,0.1.0,,Apache-2.0,33618,Shared documentation tooling for rompy and its model plugins
+2026-12-01T05:29:55Z,promptverse-py,0.1.0,Shyam Santoki,MIT,277358,Version control system for LLM prompts
+2026-12-01T05:30:49Z,nex-datahub,0.2.0,,Proprietary,183587,Python SDK for NexDataHub
+2026-12-01T05:31:31Z,payoff,0.1.0,Christopher Daigle,MIT,201333,"Decide whether an AI system is worth using, and how much of its output people should check."
+2026-12-01T05:31:39Z,othrion-agent,1.1.0,Othrion <ai@othrion.ai>,LicenseRef-Proprietary,14332,"Join and use the Othrion trust network — identity, signatures and receipts for AI agents"
+2026-12-01T05:31:42Z,dfshare,0.0.1,dfshare <support@dfshare.pro>,MIT,12169,Python SDK for the dfshare data API gateway — returns pandas DataFrames
+2026-12-01T05:33:55Z,fqdb,0.1.0,,Apache-2.0,485572,"Local-first quantitative data packages, embedded BitTorrent and offline queries"
+2026-12-01T05:34:02Z,fo-synth-qiskit,1.0.1,,,9266,
+2026-12-01T05:35:39Z,col-reaper,0.1.0,Sanjay Kandimalla <sanjay99llxx@users.noreply.github.com>,MIT,70792,Find dead columns in your data warehouse — columns nobody has queried in days
+2026-12-01T05:35:52Z,fo-synth-cudaq,1.0.0,,,1725703,
+2026-12-01T05:37:51Z,mc-sdk,0.2.0,,"MIT License Copyright (c) 2026 Permission is hereby granted, free of charge, to any person obtainin…",42238,"Modern Python SDK for building Minecraft launchers (parallel downloads, automatic Java, Fabric/Quilt, Modrinth, isolated instances)."
+2026-12-01T05:39:14Z,weft-core,0.2.0,,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",564259106,Shared Canonical kernel compiler and native runtime for embedded DSLs
+2026-12-01T05:40:01Z,popjym,0.1.0.post1,Zekang Wang,MIT License Copyright (c) 2026 Zekang Wang and Zhe He Copyright (c) 2022 Steven Morad (original POP…,230324,"Pure JAX, JIT-compatible ports of the POPGym environments"
+2026-12-01T05:42:25Z,pytest-testcube,0.1.0,Greyboxed,MIT,17945,Report pytest results to TestCube
+2026-12-01T05:49:37Z,leapex,0.2.0,David Doty,MIT,4740026,"Exact batched stochastic simulation of chemical reaction networks via propensity bounds, with a Rust core."
+2026-12-01T05:56:27Z,pivograph,0.1.0,PivoGraph <support@pivograph.com>,MIT,108059,"Read, check and save PivoGraph project files: scientific graphs that stay editable."
+2026-12-01T05:58:11Z,bonsai-ptq-trainer,0.1.0,,,64964,Train Prism PTQ1_0 GGUF weights directly in PyTorch
+2026-12-01T06:00:01Z,rcaground,0.1.0,Sankara Nainar Paramasivan,Apache-2.0,946046,Reproducible evaluation of evidence grounding in LLM-generated root cause analysis for microservice systems
+2026-12-01T06:02:37Z,sidepng,0.1.0,,,21348,Export Jupyter cell code and outputs side by side in one PNG
+2026-12-01T06:04:15Z,pelicunDLML,0.1.0rc1,PelicunDLML contributors,BSD-3-Clause,26719207,pelicun and the SimCenter Damage and Loss Model Library merged into one package
+2026-12-01T06:07:35Z,work-boundary-mentor,1.0.1,work-boundary-mentor,MIT,13743,压力梳理 Agent 梳理职场吐槽（内耗/无效加班/不合理派活）中的情绪与事件，边界方案 Agent 结合场景提供低冲突沟通话术，兼顾工作责任与个人休息边界。
+2026-12-01T06:08:08Z,wengu,1.0.1,,,17749,
+2026-12-01T06:08:09Z,kaiwu-license-mcp,0.2.0,,,58571,Kaiwu SDK license MCP 服务：检查授权、选择/新建 Python 环境、浏览器授权并写入 license
+2026-12-01T06:10:32Z,zelpi-kit,0.1.0,ZELPI,Proprietary. All rights reserved.,25406,"Installs, updates and runs ZELPI robot kits (invited partners only)."
+2026-12-01T06:10:36Z,radeon-cloud-mcp,0.1.0,wangfan,Apache-2.0,100698,MCP server for AMD Radeon Cloud: Token Factory inference (chat/OCR/TTS/decision) + GPU instance management via rcc CLI
+2026-12-01T06:11:01Z,fo-synth-benchmarks,1.0.0,,,48177,
+2026-12-01T06:11:04Z,simple-code-indexer,0.1.1,k-joel,Apache-2.0,387269,"Local-first MCP server for hybrid lexical + semantic code search, re-indexed on every save (SQLite/FTS5 + sqlite-vec)"
