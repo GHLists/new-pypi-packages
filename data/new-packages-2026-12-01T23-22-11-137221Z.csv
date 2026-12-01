@@ -1,0 +1,30 @@
+created_at,package,version,author,license,size,summary
+2026-12-01T22:21:09Z,tenasig,0.4.0,Yeabsira,MIT,344955,"Simple, tested biosignal processing (ECG, HRV) for students and low-resource clinics"
+2026-12-01T22:21:42Z,mtn-momo-collection,0.1.0,G2on61,MIT,24369,"Unofficial Python SDK for the MTN Mobile Money (MoMo) API, with verified callbacks and reconciliation."
+2026-12-01T22:26:46Z,unkernel-rs,0.6.0,Nils Jannasch,MIT OR Apache-2.0,21970813,"Embeddable Linux 7.x micro-VM sandbox on WebAssembly (Wasmtime) — zero Docker, zero KVM, zero root, with CoW branching, Freeze-on-Ask, and Level-3 VMI TLS inspection"
+2026-12-01T22:30:26Z,regwright-kernel,0.1.0,ALGD LTD,MIT,49989,"Jupyter kernel for Stata syntax, powered by the Regwright engine (no Stata required)"
+2026-12-01T22:32:20Z,best-ai-porn-generator,0.1.0,Alex Mercer <alex.mercer.dev@proton.me>,MIT,33479,"Best AI Porn Generators & Uncensored NSFW AI Sites (Dec 2026 / 2027): Free Images, Video & AI Girlfriend Chat Tested"
+2026-12-01T22:36:11Z,treebo,0.1.0b1,Carlos Ortega Absil,MPL-2.0,391261,"Prototyping framework for combinatorial tree searches (beam search, lazy-race tree search, branch and bound) with single- and multi-objective comparisons."
+2026-12-01T22:38:21Z,pyLogAndOrder,1.0.0,Nedomkull Mathematical Modeling,MIT,71270,Entra-authenticated Azure Monitor Logs Ingestion client and bounded logging handler
+2026-12-01T22:45:30Z,mgmradar,0.36.0,MGM Radar,Proprietary,5232503,Calibrated MGM radar composite API with explicit confidence and a durable archive
+2026-12-01T22:45:52Z,mgmradar-mcp,0.36.0,MGM Radar,Proprietary,3883,Local stdio MCP server for MGM Radar
+2026-12-01T22:46:06Z,calpads-to-nsc,1.1.0,Waterfoot Analytics,MIT,219920,Prepare StudentTracker for High Schools graduates files from certified CALPADS reports.
+2026-12-01T22:46:29Z,localecho,0.2.0,,BSL-1.0,51456,"Run ssh, et or any interactive command with mosh-style predictive local echo"
+2026-12-01T22:46:44Z,best-ai-girlfriend,0.1.0,Alex Mercer <alex.mercer.dev@proton.me>,MIT,30316,"Best AI Girlfriend Apps & Uncensored NSFW AI Chat (Dec 2026 / 2027): Realistic Roleplay, Voice, Photos & Video Tested"
+2026-12-01T22:47:16Z,rc-shepherd,0.6.1,,MIT,97469,"Keep Claude Code Remote Control servers running for your projects (unofficial), so you can pick them up from the Claude app at any time."
+2026-12-01T22:51:19Z,sparknh-reader,0.1.0,,LGPL-3.0-only,263393,Read spark profiles (spark.lucko.me) of GT New Horizons servers and clients as text reports and in a desktop UI
+2026-12-01T22:51:50Z,best-nsfw-ai-video-generator,0.1.0,Alex Mercer <alex.mercer.dev@proton.me>,MIT,22057,"Best NSFW AI Video Generators & Uncensored Image-to-Video Tools (Dec 2026 / 2027): Smooth Motion, Free Trials & Benchmarks"
+2026-12-01T22:52:55Z,gitgatekeeper,0.1.1,robertofilho0,MIT,346643,"Local-first Git automation agent: watches repos and writes safe, specific commits"
+2026-12-01T22:53:21Z,refusectomy,0.2.0,"Sebastian S. Cocioba, Binomica Labs",MIT,161490,"Find, explain and live-monitor model refusals in CLI coding agents (Claude Code, and any agent through a local proxy)."
+2026-12-01T22:54:03Z,pyqairt,0.0.0,"""Qualcomm Technologies, Inc."" <support@qualcomm.com>",Qualcomm Proprietary,1745,Python bindings for Qualcomm AI Runtime (QAIRT) C++ API
+2026-12-01T22:54:28Z,evidence-citations,0.9.0.post6,Türkay Kaya,AGPL-3.0-only,1030943,Verify numerical claims against physical cells in born-digital PDF tables.
+2026-12-01T22:57:11Z,xaiop,0.17.0,XAIOP Contributors,MIT,188762,XAIOP Python SDK — official product SDK (wire 0.7.0 Frozen)
+2026-12-01T22:59:45Z,handlehaul,0.1.0,"""HandleHaul (Oxynlabs, LLC)"" <support@handlehaul.com>",MIT,97686,"Official Python client for the HandleHaul API: public Instagram and TikTok data as JSON. Profiles, newest-first followers and following, posts, reels, stories, comments, TikTok videos, transcripts an…"
+2026-12-01T23:00:48Z,logit-encode,0.1.0,Corey Rayburn Yung <coreyrayburnyung@gmail.com>,Apache-2.0,496164,"Encode categorical features with coefficients, marginal effects, or log odds from a logit model"
+2026-12-01T23:03:06Z,elabftw-toolkit,0.1.1,Takahiro Matsumoto <matumot@jasri.jp>,Apache-2.0,333045,A Python toolkit for automating and standardizing eLabFTW API workflows
+2026-12-01T23:04:32Z,isoglyc,0.0.1,,Apache-2.0,121434,Research and education toolkit for hybrid closed loop insulin delivery simulation and diabetes data analysis. Not a medical device.
+2026-12-01T23:07:12Z,veltrex-meteora,0.1.0,VELTREX contributors,Apache-2.0,116502,"Read-only Meteora DLMM data, bin math and paper LP research simulator. No trading, no keys."
+2026-12-01T23:12:44Z,freshkey,0.1.0,Wellocution Inc. (BoldVoice),FSL-1.1-ALv2,719256,"Rotate credentials with overlap: mint, verify, propagate to the secret store, revoke on evidence of disuse."
+2026-12-01T23:15:48Z,CodonKit,1.0.0,Naveen Duhan <naveen.duhan@sdstate.edu>,MIT,922048,"Codon usage, host adaptation, evolutionary analysis, phylogenetics, and sequence design"
+2026-12-01T23:16:02Z,mycelium-io,3.1.0,Cisco ETI <eti@cisco.com>,Apache-2.0,1375862,"Python library for Mycelium: rooms, tasks and memory for teams of agents"
+2026-12-01T23:20:46Z,open-arg,0.0.2,Johannes <johannes.programming@gmail.com>,MIT,6480,Open arg that is a file.
