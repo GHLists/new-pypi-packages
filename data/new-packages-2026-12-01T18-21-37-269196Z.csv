@@ -1,0 +1,38 @@
+created_at,package,version,author,license,size,summary
+2026-12-01T17:23:19Z,watchlight-deepagents,0.1.2,Watchlight AI <team@watchlight.ai>,Apache-2.0,93189,"Watchlight governance middleware for DeepAgents agents: authorize every tool and filesystem call and gate sub-agent spawns, fail-closed. Model turns are not authorized one by one. Independent plugin,…"
+2026-12-01T17:24:46Z,cmi-python,1.0.0,Ishak Zail,MIT,146706,"Framework-agnostic CMI payment gateway SDK (Centre Monétique Interbancaire, Morocco) with built-in security for Python"
+2026-12-01T17:24:51Z,roslurk,0.1.2,mn297 <mn297@users.noreply.github.com>,Apache-2.0 AND BSD-3-Clause AND EPL-2.0 AND ISC AND MIT,1953435,"See the live graph of a running ROS 2 system in the terminal or a browser, without joining it as a node."
+2026-12-01T17:34:18Z,runearc,0.1.0,,MIT,60316,"Official Runearc SDK for Python: send and schedule email, read agent inboxes, manage domains, verify webhooks."
+2026-12-01T17:36:05Z,rstatspython,0.1.0,Rstats contributors,MIT,120107,Familiar commands. Complete statistical reports.
+2026-12-01T17:38:21Z,samuellm,0.1.0,Ömür Bera Işık,MIT,40177,"Train your own gradient-free, table-based (non-neural) language model on your own text or code."
+2026-12-01T17:38:30Z,qintel-safeai,0.0.1,,,5120,Core utilities for the Q Intelligence ecosystem
+2026-12-01T17:38:37Z,qintel-redact,0.0.1,,,5097,Core utilities for the Q Intelligence ecosystem
+2026-12-01T17:38:38Z,watchlight-agent-sdk-testing,0.1.0,Watchlight AI <team@watchlight.ai>,Apache-2.0,103384,Test doubles and the conformance runner for Watchlight Agent SDK plugins (tests only)
+2026-12-01T17:43:38Z,loom-port,0.1.0,,,4203196,"Port GGUF models to Loom with the package generator alone, and stop where it can't be trusted."
+2026-12-01T17:47:50Z,raven-core,1.0.1,RAVEN Security Team <security@raven-ai.dev>,MIT,162363,RAVEN FastAPI control plane
+2026-12-01T17:49:11Z,theaipanel,0.1.0,,MIT,338863,"Kendi CLI aboneliklerinizle çalışan, yalıtılmış hakemli çok modelli inceleme paneli."
+2026-12-01T17:52:08Z,prefix-safe-json-langchain,0.1.0,,MIT OR Apache-2.0,27539,Fail-closed cutoff guard for LangChain and LangGraph streamed tool calls
+2026-12-01T17:52:49Z,mlql,0.1.1,Bilge,,7485,Machine Learning Quality of Life Library
+2026-12-01T17:53:52Z,lakehouse-doctor,0.7.1,tolgerx <tlge@mail.ustc.edu.cn>,MIT,188989,"Zero-cluster offline SQL static auditor, column-level lineage analyzer, and AI Agent toolkit for Apache Doris, StarRocks, Apache Paimon, and Flink SQL."
+2026-12-01T17:57:03Z,brasil-data-sdk,0.2.0,,MIT,17461,A lightweight Python client for Brazilian public data APIs
+2026-12-01T17:57:03Z,flux7-supervisor,0.1.0,,Apache-2.0,131513,Standalone supervisor agent for flux7-mesh — L1 evaluation with pluggable LLM providers
+2026-12-01T17:57:10Z,hgam,0.1.0,Jonathan Crawford,GPL-2.0-or-later,491692,"Hierarchical generalized additive models in Python: a GPL port of the hierarchical-GAM core of R's mgcv, tested against mgcv itself."
+2026-12-01T17:58:50Z,raven-shield,1.0.1,RAVEN Open Source Contributors,MIT,59024,"Deterministic, fail-closed runtime policy gateway and security guardrails for LLM tool calling"
+2026-12-01T18:01:33Z,raven-test,1.0.1,RAVEN Security Team <security@raven-ai.dev>,MIT,89962,Autonomous Security Regression & Remediation Assurance CLI for LLM Applications and Agents
+2026-12-01T18:01:39Z,odoo-addon-mail-message-import,18.0.1.0.0.2,"Binhex, Odoo Community Association (OCA)",AGPL-3,108080,"Receive messages by several channels, identify their senders and group them in conversations"
+2026-12-01T18:04:05Z,unnotebook,0.1.0,William Martin,MIT,5125665,Deterministic static analysis and refactoring for data-science code.
+2026-12-01T18:05:15Z,pyinfra-nginx,0.1.0,Adrien Mannocci,Apache-2.0,43742,"Install and uninstall a high-performance, flexible nginx with pyinfra, with helpers to add/remove vhosts."
+2026-12-01T18:06:01Z,quill-and-dice,0.1.1,reveler-hub,MIT,384902,"A single-player fantasy roleplaying game in your terminal, with Claude or Gemini as the Game Master."
+2026-12-01T18:07:15Z,flashstream-host-volumes-server,0.1.0,,,18546,Cross-platform host service for Flashstream removable drive management
+2026-12-01T18:11:21Z,mistralai-capabilities-backend-agents,0.1.88,,Apache-2.0,24481,Agents capability: assembles the app agent from the files its installed capabilities contribute.
+2026-12-01T18:12:03Z,logic-arrows-lac,0.1.0,,,53545,Python blueprint builder and headless simulation interface for Logic Arrows 3D
+2026-12-01T18:12:13Z,whatships,0.1.0,Alex Geblea,MIT,474059,"What ships with this promotion: the pull requests, database migrations, infrastructure changes and new settings between staging and production."
+2026-12-01T18:13:06Z,mcp-server-asvs-security-assistant,0.1.0,Saeed Yari,Apache-2.0,245205,"Independent, community-maintained MCP server for querying OWASP ASVS 5.0.0 and checking applications against it."
+2026-12-01T18:13:18Z,pyjwt-aws-kms,0.2.0,Neil Smith <neil@nsmith.net>,MIT,24585,Sign JWTs with PyJWT using asymmetric keys held in AWS KMS
+2026-12-01T18:15:38Z,deephaven-plugin-query-graph,0.1.0,Mike Bender,,29687,Deephaven Query Graph Plugin - a live map of table lineage and update cost
+2026-12-01T18:16:00Z,turkic-mwe,0.1.0,Hajorda,Apache-2.0,95118,"Find idioms, proverbs and set phrases in running Turkic text, in any inflected form"
+2026-12-01T18:16:16Z,jupyter-monokai-theme,0.1.0,,BSD-3-Clause,15353,Monokai theme for JupyterLab and JupyterLite
+2026-12-01T18:16:23Z,brutor-runtime-hooks,0.2.0,Brutor AI Ltd.,LicenseRef-Brutor-Enterprise-SDK,121006,"Agent Hooks interceptor for Brutor Agent Control: governs the tool calls, prompts and answers an agent handles in its own process"
+2026-12-01T18:16:32Z,pyperspec,0.7.1,Rustam Guliev,MIT,95591,Tools for Spectroscopy
+2026-12-01T18:16:35Z,jupyter-codemirror-extras,0.1.0,,BSD-3-Clause,42914,Extra CodeMirror editor features for JupyterLab and JupyterLite
+2026-12-01T18:17:56Z,docs4context,0.1.0,,MIT,304229,Create and validate company documentation in Git
