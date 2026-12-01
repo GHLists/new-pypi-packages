@@ -1,0 +1,53 @@
+created_at,package,version,author,license,size,summary
+2026-12-01T14:20:25Z,kasm-sdk,0.1.188,Kasm Technologies,Apache-2.0,470913,"Kasm Workspaces API client for Python, generated from the official OpenAPI spec"
+2026-12-01T14:22:27Z,mtex2gmsh,1.0.0,Dorian Depriester,MIT,78554,Generate conforming 2D/3D meshes from EBSD data processed with the Python port of MTEX (mtex) and Gmsh
+2026-12-01T14:24:37Z,pyiraspa,0.1.0,"David Dubbeldam, Jocelyne Vreede, Sofia Calero, Thijs J.H. Vlugt",MIT,216249,Jupyter frontend for iRASPA-WebGPU (WebGPU crystallographic viewer)
+2026-12-01T14:24:46Z,runtimeconditions-observability,0.2.0,,,22802,"Use this extension to say how the platform can see what your workload is doing: its traces, metrics and logs."
+2026-12-01T14:30:18Z,trproof,0.1.1,,MIT,75981,Read-only CLI security assessment tool for on-premises AD and Microsoft Entra ID identity attack surfaces.
+2026-12-01T14:30:48Z,runtimeconditions-rabbitmq-service,0.2.0,,,23058,Use this extension when your workload sends or receives messages with RabbitMQ.
+2026-12-01T14:30:55Z,dilni-python-tools-2501635,0.1.0,,,2814,A small Python library created for a university assignment
+2026-12-01T14:31:03Z,redturtle.sesmailer,1.0.0a0,RedTurtle <sviluppo@redturtle.it>,"GNU GENERAL PUBLIC LICENSE Version 2, June 1991 Copyright (C) 1989, 1991 Free Software Foundation,…",62895,Send Plone MailHost emails through the Amazon SES v2 API instead of SMTP
+2026-12-01T14:32:39Z,proxmox-backup-client-installer,0.1.0.dev1,Roger Smith,GPL-3.0-only,41397,Install the statically-linked proxmox-backup-client on non-Debian platforms.
+2026-12-01T14:34:08Z,codersforge,0.0.1,Jacob Stauffer,Apache-2.0,232283,"A gated, multi-agent product team for Claude Code"
+2026-12-01T14:34:35Z,smartiespy,1.0.0,"Magdy Morshed <magdy.morshed@fe.infn.it>, Camille Demay <camille.demay@unife.it>, ""Alexandre E. Adl…","MIT License Copyright (c) 2024-2026 Simons Observatory, and individual contributors Permission is h…",54201268,Map-based systematics simulation package for CMB experiments
+2026-12-01T14:35:10Z,altus,0.0.1,,Apache-2.0,9908,An event-driven system-level simulator for mixed-signal IC design (placeholder; in development)
+2026-12-01T14:35:32Z,typeguard-jhones,0.1.0,,,5027,A small decorator that checks keyword arguments against their type annotations at call time.
+2026-12-01T14:37:02Z,typeguard-1923,0.0.1,Team 1923,"MIT License Copyright (c) 2026 Team 1923 Permission is hereby granted, free of charge, to any perso…",8941,A decorator for runtime type checking with function annotations.
+2026-12-01T14:37:18Z,herbievtx,0.1.0a1,Jeff Gregory <jeffrey.s.gregory@icloud.com>,MIT,118677,Herbie weather data with HEC-Vortex via JPype
+2026-12-01T14:37:21Z,runtimeconditions-gpu,0.2.0,,,18542,"Use this extension when your workload needs one or more GPUs, for example to run a machine learning model."
+2026-12-01T14:38:23Z,strewth,0.0.1,newdave,,2454,"Portable, minimal-loading, multi-LLM developer environment manager (name reserved; not yet released)"
+2026-12-01T14:38:25Z,mobius-lancador,0.1.1,Jose Joabio Bezerra Paiva,,13686,"Adaptador de midia, agendamento e fila de lancamento com ativacao e GUI Tkinter."
+2026-12-01T14:39:15Z,opendde-kernel,1.0.0,Aureka Research <ai@aureka.com>,Apache-2.0,20926314,GPU kernels and inference acceleration for OpenDDE biomolecular structure prediction
+2026-12-01T14:39:26Z,fireemu-testing,0.2.0,Fireemu contributors,Apache-2.0,16507,Lightweight Python & pytest Test World wrapper for Fireemu
+2026-12-01T14:40:20Z,scanpy-v1-plotting,1.0.0,Philipp A.,"BSD 3-Clause License Copyright (c) 2026, Philipp A. All rights reserved. Redistribution and use in…",288998,Scanpy’s legacy (v1) matplotlib plotting API
+2026-12-01T14:40:35Z,runtimeconditions-aws-secrets-manager,0.1.0,,,27342,Declares the AWS Secrets Manager API operations a workload needs to call.
+2026-12-01T14:43:12Z,konomanoasa-tree-sitter-html,0.2.1,,MIT,723497,Tree-sitter grammar for HTML.
+2026-12-01T14:43:18Z,flask-mcp-native,0.1.0,nazil561,Apache-2.0,17906,Expose Flask routes as MCP tools with one line.
+2026-12-01T14:44:11Z,runtimeconditions-cql,0.1.0,,,13794,Declares access to one existing keyspace through Cassandra Query Language (CQL).
+2026-12-01T14:45:12Z,fipy-stubs,4.0.3.0,,MIT,163302,"Type stubs for FiPy, the finite-volume PDE solver of NIST"
+2026-12-01T14:45:44Z,parsy-otsl-grid,0.1.0,Aleph Alpha,Apache-2.0,24652,vLLM Model Runner V2 logits processor enforcing rectangular OTSL tables with MTP speculative decoding support
+2026-12-01T14:45:49Z,flamapy-cudd,0.1.0,David Fernández-Amorós,"flamapy-cudd is distributed under the BSD 3-Clause License. It bundles the components below, each w…",35908826,Native BDD construction for flamapy: Logic2BDD on David Fernández-Amorós's CUDD
+2026-12-01T14:47:58Z,qubitz,0.0.3,Bayram Kotan,MIT,53687,"Learn how quantum computers work — an interactive, beginner-friendly quantum simulator (GUI + CLI)"
+2026-12-01T14:48:15Z,runtimeconditions-file-system,0.2.0,,,27681,"Use this extension when your workload needs a folder from the file system to be there when it starts, for example a folder for its data, a folder for temporary files, or a folder of configuration fil…"
+2026-12-01T14:50:46Z,anything2mcp,0.1.0,,MIT,107577483,"Turn existing software and systems into deterministic, verified MCP tools: the anything2mcp program and a thin Python client of its local engine."
+2026-12-01T14:51:48Z,runtimeconditions-kafka-service,0.2.0,,,22961,Use this extension when your workload talks to Kafka.
+2026-12-01T14:53:07Z,reelith,0.0.1,Mahdi Alikhah,MIT,1262044,Local MCP film recommender for your Letterboxd history
+2026-12-01T14:53:18Z,wp9520,0.1.1,,,13797,Bluetooth LE client for the VSON WP9520 thermal printer
+2026-12-01T14:54:41Z,grayskull-client,0.3.0,,Apache-2.0,109295,"Python client SDK for Grayskull secrets: reads, refresh hooks and heartbeats"
+2026-12-01T14:55:10Z,cattgcalls,3.0.1.2,Lauren Iraci <iraci.lauren@gmail.com>,,157473,Async client API for Cat Messenger calls (a fork of py-tgcalls).
+2026-12-01T15:01:50Z,duelbench,0.1.0,cyyyp100,MIT,390936,"Compare AI models head-to-head on the same items, with paired statistics that say who really wins: LLMs (local or API), vision models, embeddings, agents, small specialised networks."
+2026-12-01T15:02:46Z,paddock-browser,0.1.1,,MIT,571602,"Private, multi-agent browser control for coding agents: drive your real Chrome over CDP with no telemetry and no page footprint."
+2026-12-01T15:03:04Z,atomeye-widget,3.1.0,"Ju Li, Futoshi Shimizu, James Kermode",MIT,1130485,"AtomEye, the atomistic configuration viewer by Ju Li, as a WebAssembly notebook widget for marimo and Jupyter"
+2026-12-01T15:03:18Z,canonical.lib,0.2.0,Cochise Ruhulessin,,68118,Standardized application development library.
+2026-12-01T15:05:12Z,atomeye,3.1.0,"Ju Li, Futoshi Shimizu, James Kermode",MIT,70113979,"AtomEye, the atomistic configuration viewer by Ju Li, with a Python interface that works with ASE"
+2026-12-01T15:05:20Z,grpc-optimizer-client,0.1.2,,Apache-2.0,42657,Solve Pyomo linear and convex quadratic models through grpc-optimizer
+2026-12-01T15:07:04Z,brainfilter,0.1.0rc1,Yael Balbastre <y.balbastre@ucl.ac.uk>,"MIT License Copyright (c) 2025 Yaël Balbastre Permission is hereby granted, free of charge, to any…",635688,"Build, read and filter BIDS trees on any storage backend"
+2026-12-01T15:12:46Z,xplan3d,0.2.0,,Apache-2.0,271588,Planning law and city models in 3D: XPlanGML envelopes and AdV LoD2 CityGML -> auditable OGC 3D Tiles 1.1
+2026-12-01T15:12:53Z,elesync,1.24.81,Alphanymous,Proprietary,3068919,"Local-first AI project workspace — a private vault where approved assistants share context, knowledge, and tasks."
+2026-12-01T15:13:32Z,pdftran,0.2.0,codemee,GPL-3.0-or-later,2495237,PDF to Traditional Chinese AsciiDoc translator with side-by-side viewer
+2026-12-01T15:13:56Z,clearcaption-reddit,0.1.0,ClearCaption,MIT,10557,"Search all of Reddit by keyword from Python, without a Reddit account or API key. A post matching several queries is returned once."
+2026-12-01T15:16:18Z,featuremesh-adbc,0.1.0,FeatureMesh,LicenseRef-Proprietary,34576,"Run FeatureQL through ADBC: the FeatureMesh registry translates, your database's ADBC driver executes."
+2026-12-01T15:16:31Z,keylet-py,0.1.0,,MIT,1099678,Python SDK for the Keylet macOS wallet app
+2026-12-01T15:16:38Z,agent-rac,0.2.0,Agent RAC Contributors,Apache-2.0,330604,"Apache-2.0 RDF/Oxigraph permission graph, Zanzibar-style access control, and boundary scanner for AI agents"
+2026-12-01T15:21:38Z,abecra,0.1.0,,,85114,"abecra: the command line for Abecra, built for people and agents"
+2026-12-01T15:21:46Z,tekst-markup,1.0.0,Breno Rodrigues Alves,GPL-3.0-or-later,167163,"An ultralight markup language joining Markdown cleanness with Texinfo technical semantics, built 100% from scratch in pure Python."
