@@ -1,0 +1,34 @@
+created_at,package,version,author,license,size,summary
+2026-12-01T06:19:32Z,rocky-workbench,0.3.1,linyu19872008,"MIT License Copyright (c) 2026 linyu19872008 Permission is hereby granted, free of charge, to any p…",527190,Local repo workbench that switches to target branches and fast-forwards only
+2026-12-01T06:21:32Z,chromium-web-audit-toolkit,0.2.3,,MIT,672408,Local evidence-led public web app audits through Chromium browsers and MCP clients
+2026-12-01T06:21:42Z,readytoship,0.5.0,Mayuresh Raut,Apache-2.0,211567,"Find what the app stores will refuse in your Android or iOS build, before you upload it."
+2026-12-01T06:22:36Z,l5x-mcp,0.4.0,,MIT,221807,An MCP server for interacting with L5X files
+2026-12-01T06:23:29Z,bambutler,0.1.0,,MIT,727552,CLI + MCP server for Bambu Lab printers on the LAN and Bambu Studio CLI slicing
+2026-12-01T06:23:48Z,ngtstore,0.1.0,Masajiro Iwasaki,Apache-2.0,125493569,NGT-backed vector store with metadata filtering for LlamaIndex
+2026-12-01T06:23:48Z,treepos,0.0.1,Will Meagher,Apache-2.0,398852,"Declarative, delegated management of GitHub organizations as a tree of repos."
+2026-12-01T06:23:59Z,slotledger,0.1.0,GG111222,MIT,28648,"Run a side-effecting step at most once per slot and once per key, enforced by SQLite constraints."
+2026-12-01T06:28:19Z,keep-sdk,0.1.0,,Apache-2.0,12080,Python HTTP client SDK for Keep (Memory + Knowledge)
+2026-12-01T06:30:20Z,get-evidence-summary,1.0.0,6vi7ms,,17305,Add your description here
+2026-12-01T06:36:01Z,ascend-deepep,1.0.0,,,27689371,DeepEP for Ascend: native runtime and optional communication/GMM operators
+2026-12-01T06:36:16Z,capstan-rl,0.1.0,,Apache-2.0,77815,"Measure, verify, and speed up the rollout step of RL post-training for flow and diffusion models."
+2026-12-01T06:45:36Z,barry-scanner,1.0.0,,MIT,30006349,Python records and ctypes bridge for the Rust Barry scanner
+2026-12-01T06:48:05Z,aril,1.0.1,,,310102,Lossless text compression with a byte-level language model
+2026-12-01T06:50:53Z,Inkfish-Sepia,0.3.0,iancullinane06,,19918,Reusable Python flowchart model with SVG and PNG rendering
+2026-12-01T06:50:55Z,macrofit,0.1.1,Sahil Raaj Kapur,MIT,7691,Search for significant ARIMA models on a time series
+2026-12-01T06:52:35Z,ctxtree,0.1.0,CodeWheel,Apache-2.0,43603,"Pick up a Claude Code session from a folded, lossless view of its history, instead of re-caching its whole window"
+2026-12-01T06:53:03Z,depyore,0.1.0,,MIT,16608,Recover historical Python and Node dependency environments
+2026-12-01T06:55:17Z,caelix-lang,2.1.0,,MIT,111481,"Caelix: a small interpreted programming language written in C (display, ask, classes, modules, REPL)."
+2026-12-01T06:55:44Z,ft-sample-1201,0.1.1,Test Author <test@example.com>,MIT,3452,A sample Python package for testing PyPI publishing.
+2026-12-01T06:56:35Z,specnest,1.0.0,A42SS,MIT,71923,Reusable spec-driven workflow CLI
+2026-12-01T06:59:13Z,aibx,1.0.0,XingYuOu <ouxingyueee@163.com>,MIT,109744,"A pure, lightweight AI model bridge for Python 3.7+ with custom relay and multi-file support."
+2026-12-01T07:00:12Z,hchb-uisynthesizer-client,0.0.0a0,"Element5, Inc.",Proprietary,1650,"Name reserved by Element5, Inc. to prevent dependency confusion. Not a real package; installing it does nothing."
+2026-12-01T07:02:40Z,flowai-studio-notes,0.1.0,Flow AI Studio <support@flowai.studio>,MIT,4870,"Short notes on browser-based text-to-video workflows, published by Flow AI Studio (https://flowai.studio)."
+2026-12-01T07:03:18Z,cafest,0.1.0,Evseniia Komarova,BSD-3-Clause,43328,"Frequency-shift (Doppler) estimation from the cross-ambiguity function: methods, Cramér–Rao bounds, signals"
+2026-12-01T07:07:44Z,deepKernel-mask,0.0.52,pz,GPL-3.0-only,55092,deepKernel 的 Mask 与 MaskGUI 扩展包
+2026-12-01T07:12:00Z,chiruta-lab,0.1.1,Eshanthsai Vanam,MIT,1059413,"An honest quant research workflow for Claude Code: pre-registration, a hash-pinned backtest engine, a bias battery, planted-fault guards, luck and decay checks. Not a strategy."
+2026-12-01T07:13:10Z,mcp-schema-bridge,0.1.0,The mcp-schema-bridge Authors,Apache-2.0,169764,"Normalize MCP tool schemas for Gemini, OpenAI and Anthropic, with a lossiness report and argument round-trip."
+2026-12-01T07:16:12Z,sap-aegis,1.0.0,SAP SE <ospo@sap.com>,Apache-2.0,884633,"Guardrails for AI Systems. Validate what goes in, sanitize what comes out."
+2026-12-01T07:17:26Z,ratha-tools,0.1.0,,,5570,A small example of an installable Python package
+2026-12-01T07:17:37Z,ls3d,0.1.0,Vasken Houdoverdov,MIT,64753,List files in three dimensions — a command-line tool analogous to ls that renders any directory as an interactive 3D spatial room directly inside your terminal
+2026-12-01T07:17:51Z,assistvoxflow,1.0.0b0,,GPL-3.0-only,112064,Typed Python SDK for the AssistVoxFlow local speech and audio runtime
+2026-12-01T07:19:00Z,praxis2,0.1.2,,AGPL-3.0-only,3811781,A local workspace for AI teams that keep working across sessions
