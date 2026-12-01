@@ -1,0 +1,45 @@
+created_at,package,version,author,license,size,summary
+2026-12-01T12:21:38Z,ganymede-flow,0.8.2,The Ganymede contributors,MIT,247545,"Ganymede: typed agent workflows, written in their own small language, that can pause for a human and resume after a crash."
+2026-12-01T12:26:07Z,zerocord,2.5.2,,MIT,1232650,Async Python library for the ZeroCord API
+2026-12-01T12:26:38Z,ganymede-flow-cli,0.8.2,The Ganymede contributors,MIT,58480,"The gmd command line, HTTP server and language server for Ganymede agent workflows."
+2026-12-01T12:28:50Z,brutor-agent-auth,0.2.0,Brutor AI Ltd.,Apache-2.0,84308,"Workload identity for agents calling Brutor Agent Control: a short-lived token from the platform the agent runs on, bound to a key (DPoP) or presented over mutual TLS"
+2026-12-01T12:31:25Z,strands-chart-tool,0.1.1,,Apache-2.0,21112,Create charts from structured data for Strands agents
+2026-12-01T12:33:14Z,aa-doctrinehub,1.0.3,Maddog Broekman,"MIT License Copyright (c) 2026 Machiel Broekman Permission is hereby granted, free of charge, to an…",420689,"Doctrines, fittings and member compliance for Alliance Auth"
+2026-12-01T12:34:09Z,cachesurgeon,0.1.0,Jonathan Sumpter <licenses@cachesurgeon.com>,MIT,125197,"CacheSurgeon — Active AI Agent Prefix-Cache Surgeon, Net-Savings TTL Warmer, Reversible Secret Vault, and Tool-Call Firewall."
+2026-12-01T12:34:13Z,dramatiq-mssql,0.2.0rc1,dramatiq-mssql contributors,MIT,47713,Transactional SQL Server and Azure SQL broker and result backend for Dramatiq
+2026-12-01T12:34:22Z,ciscopktrewind,0.2.0,djhizon,MIT,115025,"Snapshots and verified rollback for Cisco IOS configs, for labs where a typo shouldn't cost an afternoon."
+2026-12-01T12:35:28Z,hibayes,1.0.1,UK AI Security Institute,MIT,269211,Hierarchical Bayesian modelling for AI evaluation statistics
+2026-12-01T12:36:05Z,dghuuloc-hello-world,0.1.0,dghuuloc <dghuuloc@gmail.com>,,2489,My first Python library
+2026-12-01T12:37:59Z,perceptra-train,0.3.0,Tannous Geagea <tannousgeagea@hotmail.com>,Apache-2.0,127509,"Generate training data (YOLO / COCO, detection / segmentation) from combinations of models"
+2026-12-01T12:40:00Z,nuntio-cli,0.1.0,,MIT,10261,Terminal client for the nuntio monitor
+2026-12-01T12:44:57Z,spice-tools,0.0.1,Paul Hallett <phalt@users.noreply.github.com>,MIT,4295,Publish the apps you build with AI agents. The CLI and MCP server for spice.tools.
+2026-12-01T12:46:48Z,azatai,0.0.1,Azat,,25250,Python client for AzatAI Sandbox
+2026-12-01T12:49:36Z,exempt,0.0.0.dev0,The EXEMPT contributors,AGPL-3.0-only,2233,"Placeholder for EXEMPT, the EXtensible ElectroMagnetic Physics Toolkit; first release planned December 2026 to March 2027."
+2026-12-01T12:49:37Z,exempt-engine-cpu,0.0.0.dev0,The EXEMPT contributors,AGPL-3.0-only,2362,"Placeholder for EXEMPT, the EXtensible ElectroMagnetic Physics Toolkit; first release planned December 2026 to March 2027."
+2026-12-01T12:49:38Z,exempt-engine-cuda,0.0.0.dev0,The EXEMPT contributors,AGPL-3.0-only,2374,"Placeholder for EXEMPT, the EXtensible ElectroMagnetic Physics Toolkit; first release planned December 2026 to March 2027."
+2026-12-01T12:50:52Z,wagtail-jira-support,0.1.0,,MIT,97122,Submit Jira Service Management support requests directly from the Wagtail admin interface.
+2026-12-01T12:52:37Z,praylib,0.8.1,,MIT AND Zlib AND BSD-3-Clause,20164985,python bindings for raylib
+2026-12-01T12:53:56Z,redact-intl,0.1.0,alfathir27 <admin@alfathir.id>,"MIT License Copyright (c) 2026 alfathir27 Permission is hereby granted, free of charge, to any pers…",21078,"Detect and redact national identifiers (id, br, pl, in) plus emails and phone numbers"
+2026-12-01T12:55:16Z,cavitas,0.3.1,,MIT,5184232,Periodic cavity detection and deterministic rigid-guest insertion
+2026-12-01T12:56:56Z,mailset,0.7.0,Intenseloop,"Mailset SDK License Copyright (c) 2026 Intenseloop. All rights reserved. You may use this software,…",288391,"Mailset's official Python SDK: send mail from your product, verify webhooks, and run every Mailset command."
+2026-12-01T12:58:59Z,aiowinet,0.1.0,"DrZoid, Voluzi",MIT,89572,Async client for pellet stoves with a WiNET Control Wi-Fi module
+2026-12-01T12:59:52Z,foresto,1.0.0,j4rviscmd,MIT,31961,CLI tool for creating isolated working copies for parallel AI-assisted development
+2026-12-01T12:59:58Z,structfea,0.12.4,"""Saullo G. P. Castro"" <S.G.P.Castro@tudelft.nl>",BSD-3-Clause,134672270,General-purpose finite element solver for structural analysis and optimization based on Python and Cython
+2026-12-01T13:00:20Z,zerotok,0.4.0,Irfan Demir,Apache-2.0,4715714,"100% pure Mojo, zero-copy, SIMD-accelerated BPE tokenizer with native Python bindings"
+2026-12-01T13:02:13Z,pocketregister,0.1.0,,Apache-2.0,2748036,Fast rigid registration of unordered three-dimensional point sets
+2026-12-01T13:04:35Z,cleave-ctx,1.0.0,,MIT,10705,Zero-GPU polyglot code localization and token-budgeted context management powered by Cleave
+2026-12-01T13:04:59Z,smartmemory-connectors,2.0.17,,"SmartMemory Lite Runtime License Version 1.0, September 2026 Copyright (c) 2025-2026 SmartMemory. A…",2733304,"SmartMemory source connectors (plugins): the connector protocol, error table and credential kinds"
+2026-12-01T13:05:25Z,acps-grammar-tree,1.0.0,ACPs Grammar Tree Engineering,MIT,51951,"Protocol-native English grammar diagnostics for systematic gap analysis and Chinglish correction. Syntax, Error Tracer and Exercise agents collaborate over acps-sdk AIP v2 to turn sentence trees into…"
+2026-12-01T13:06:21Z,redact-audit,0.1.0,redact-audit,MIT,388121,"Audit LLM redaction gateways: detection accuracy, integrity, round-trip, chunk safety, placeholder-rewrite resilience"
+2026-12-01T13:06:39Z,zensical-academic,0.1.0,Alan Guedes <a.guedes@reading.ac.uk>,MIT,56315,"Reusable academic page templates, theme, and LaTeX CV generator for Zensical"
+2026-12-01T13:07:23Z,thinkerwave-metis,0.1.0,,Apache-2.0,267571,"Metis by ThinkerWave: measure, improve and prove the instructions your AI agent runs on."
+2026-12-01T13:08:17Z,pylinearcapr,0.1.0,Martin Larralde <martin.larralde@idiap.ch>,MIT,5669314,"Cython bindings and Python interface to LinearCapR, a fast method to compute structural-context probabilities for RNA nucleotides."
+2026-12-01T13:08:31Z,chaste-sbml,0.0.1,"Kwabena Amponsah, James Osborne",BSD-3-Clause,610433,Chaste C++ code generation from SBML
+2026-12-01T13:11:01Z,forebay,0.1.0rc1,,Apache-2.0,1667413,"Fast, framework-agnostic multimodal data loading for GPU training."
+2026-12-01T13:11:11Z,fd-line-auth,0.1.1,,MIT,13486,"Offline verification of FindData per-line (gate K) tokens, shared by every line"
+2026-12-01T13:14:13Z,ample-receipts-client,0.2.0rc3,ISRM Labs AB,Apache-2.0,381340,Ample receipts client library: an httpx transport tee that records each call for a receipt.
+2026-12-01T13:14:15Z,ample-receipts-verifier,0.2.0rc3,ISRM Labs AB,Apache-2.0,269843,Ample receipts verifier: checks receipt bundles offline with the Python standard library alone.
+2026-12-01T13:14:42Z,fao-geoid,0.1.0,FAO GeoID Team,Apache-2.0,48512,"Compute GeoID identifiers offline, and resolve or register them through the GeoID API."
+2026-12-01T13:17:07Z,aimusic,0.1.0,PraisonAI,LicenseRef-Proprietary,5394,Render a short original melody from notes and rhythm expressed in YAML.
+2026-12-01T13:19:01Z,ckanext-aiembeddings,1.0.0,Matthias Büschelberger,AGPL-3.0-or-later,86218,CKAN extension that chunks and embeds documents and stores the vectors in Milvus for AI applications
+2026-12-01T13:21:49Z,py-file-dialog,0.0.6,Bela Vogler,,9480,A small collection of quality-of-life methods using Python tkinter to interface with the windows file explorer.
