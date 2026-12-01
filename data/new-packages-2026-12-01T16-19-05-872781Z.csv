@@ -1,0 +1,50 @@
+created_at,package,version,author,license,size,summary
+2026-12-01T15:23:08Z,tharavu-labs,0.4.0,Jerome Eliezer <jeromeeliezer@zynxtech.in>,MIT,1706935,"A local AI data analyst: a sandboxed agent on a local or cloud model, an encrypted source vault, a semantic layer, a knowledge base, and deliverables (Power BI, decks, documents, workbooks) from a we…"
+2026-12-01T15:23:40Z,kvmctl,0.1.1,,MIT,82641,"Look at and drive a computer through a network KVM, without a browser"
+2026-12-01T15:24:04Z,ctx-notes,0.1.0,,MIT,249372,"Distributed context for AI coding agents, kept outside the repo"
+2026-12-01T15:24:09Z,opendex,1.0.1,OpenDEX,MIT,2986079,OpenDEX REST and realtime SDK
+2026-12-01T15:25:27Z,cawn-etalon,0.1.1,,Apache-2.0,949156,"Where every word and every letter of a known text begins and ends in its sound. No model, no training: numpy only."
+2026-12-01T15:26:23Z,claudify,0.1.0,Tasos Daris,MIT,48567,"Peer-to-peer messaging between coding agents (handoffs, questions, change requests) over MCP."
+2026-12-01T15:26:33Z,kiln-render,0.1.0,Martin Panknin,Apache-2.0,19423,Jupyter widget for Kiln: stream and explore large OME-Zarr volumes in your notebook with WebGPU.
+2026-12-01T15:27:30Z,sanjay-compinterest,0.1.0,Sanjay Belbase,,3413,A small Python package for computing compound interest and final balances
+2026-12-01T15:27:35Z,xpoudy-free-tools,1.1.0,Xpoudy,MIT,727320,"Open-source email deliverability, DNS, and CSV browser tools with local server (MIT)."
+2026-12-01T15:28:31Z,probebox,1.0.0,Shunyang Liu,MIT,659531,"Local security toolkit for AI agents: deterministic red-team scan, fail-closed MCP audit proxy, Skill auditor, read-only discovery"
+2026-12-01T15:29:16Z,talonic,0.1.0,Talonic GmbH <info@talonic.ai>,MIT,279485,"Official Talonic SDK for Python. Extract structured, schema-validated data from any document."
+2026-12-01T15:30:12Z,saucelabs-playwright,1.0.0b1,Vinit Tomar,Apache-2.0,101269,Runs pytest-playwright tests on Sauce Labs browsers.
+2026-12-01T15:31:14Z,nmos2d,0.2.0,,,306802,Two-dimensional drift-diffusion simulation of planar silicon NMOS devices
+2026-12-01T15:31:26Z,PyArtifactory2,0.2.2,JSChronicles,MIT,76628,"Modern, typed Python client for JFrog Artifactory and Access APIs."
+2026-12-01T15:31:37Z,buoyancy-potential-energy,0.1.0,,GPL-3.0-only,43368,Compute buoyancy potential energy and barrier layer insulation from ocean profiles.
+2026-12-01T15:32:16Z,mixi-cut,0.3.3,Fabrizio Salmi,MIT,89233,Open-source DVS timecode generator for vinyl lathe cutting
+2026-12-01T15:36:06Z,vcbot,0.1.0,,,106252,Discord voice selfbot with local Whisper streaming transcription and TTS playback.
+2026-12-01T15:36:45Z,pubint,0.20.0,David Schryer <schryer@gmail.com>,Apache-2.0,187744,"The registry of every outside service our code calls, and the check that keeps it true."
+2026-12-01T15:37:05Z,davidkhala.cf,0.0.0,,,1994,cloudflare
+2026-12-01T15:37:32Z,tracelumo,0.1.0,,MIT,34071,"Connect Python apps to TraceLumo: traces, database and HTTP calls, errors, logs and system metrics, with no code changes"
+2026-12-01T15:37:56Z,permiscope,2.2.0,Shubham Sharma,MIT,6120,Dependency-free Python client for the Permiscope governance sidecar
+2026-12-01T15:42:56Z,fastpipo,0.1.0,Panyapat Wongdee,MIT,999754,Fast pre/post-processing for deployed vision models: merging of tiled detections.
+2026-12-01T15:43:41Z,qascade,0.1.0rc1,Suman Poola <spoola@imsa.edu>,Apache-2.0,196847,"Gradient boosting of small quantum convolutional neural networks, with a scikit-learn API on Qiskit primitives."
+2026-12-01T15:44:54Z,stackparity,1.0.0,StackParity Contributors,Apache-2.0,1432316,"CLI-first, local-first software supply-chain security platform with reviewed remediation and an optional localhost dashboard."
+2026-12-01T15:44:58Z,swarmboard,0.2.0,,MIT,76218,"CLI-first kanban board for agent swarms: one board, a live change feed, and multiple agents at once."
+2026-12-01T15:44:59Z,coalns,0.1.0,Mikele Gajda,PolyForm-Noncommercial-1.0.0,1811590,CoALNS: Cooperative Adaptive Large Neighborhood Search in Python with Rust-accelerated structural kernels
+2026-12-01T15:46:06Z,prettynb,0.13.0,prettynb,MIT,313286,"Python tools for parsing and querying wiki-linked, tagged Markdown notebooks."
+2026-12-01T15:46:23Z,diff-to-test,0.0.1,Mehmet Akif,MIT,330708,"Diff-driven, style-cloning, self-healing unit test generator (CLI & Composite GitHub Action)"
+2026-12-01T15:47:52Z,pangloss-core,0.1.0,Richard Hadden,MIT,24867,Pangloss settings and the pieces shared by every Pangloss package
+2026-12-01T15:47:55Z,pangloss-learn,0.1.0,Richard Hadden,MIT,15446,"Fitting a weighted model from people's decisions for Pangloss: a logistic regression in numpy, with no database in it"
+2026-12-01T15:47:58Z,pangloss-models,0.1.0,Richard Hadden <richard.hadden@oeaw.ac.at>,MIT,849709,"Pangloss models: declare research data as Python classes, and generate their create, update and view models"
+2026-12-01T15:48:01Z,pangloss-users,0.1.0,Richard Hadden,MIT,51227,"Users, passwords and personal access tokens for Pangloss"
+2026-12-01T15:48:17Z,nonebot-plugin-dancefengbot,2026.12.3,DanceFengBot,,180990,为舞立方玩家提供高效便捷的数据查询服务
+2026-12-01T15:48:26Z,aivideowatch,1.0.0,AIVideoWatch Research,MIT,8325,"Zero-dependency Python SDK & CLI for live AI video generation pricing, cost-per-usable-clip budgets, and cross-platform model arbitrage from AIVideoWatch.com (CC BY 4.0)."
+2026-12-01T15:49:19Z,tap-developability,2.0.1,"Matthew I. J. Raybould, Charlotte M. Deane",BSD-3-Clause,88003,TAP: the Therapeutic Antibody Profiler.
+2026-12-01T15:52:12Z,pipecat-deapi,0.1.0,"""deAPI Inc."" <support@deapi.ai>",BSD-2-Clause,137588,"deAPI services for Pipecat: LLM, speech-to-text and text-to-speech"
+2026-12-01T15:54:58Z,licanius,0.1.0,,MIT,4662052,Rust-first strict validation for compatible Arrow data
+2026-12-01T15:56:35Z,myths-connector-system-info,0.1.0,,,5647,Read-only local and authorized SSH system inventory connector for MYTHS
+2026-12-01T15:57:12Z,academic-studio,0.1.0,Academic Studio contributors,Apache-2.0,1076083,Free open-source academic intelligence (CLI + MCP + scrapers + campaign). Global Faculty Intelligence catalog sold separately.
+2026-12-01T15:59:55Z,odoo-addon-list-write-date,20.0.1.0.0.2,"Akretion, Odoo Community Association (OCA)",AGPL-3,22893,"Add write_date column to all list views, hidden by default"
+2026-12-01T16:06:19Z,protgauge,1.1.0,,,396887,
+2026-12-01T16:06:23Z,mqi-client,0.6.0,Munich Quantum Instruments GmbH,MIT,812249,"Python client for the MQI lab backend: BiasBox control, live current stream and history"
+2026-12-01T16:10:40Z,ev-charge-planner-cn,0.3.0,,,78963,"EV charging simulation, occupancy forecasting, and interactive charging planning"
+2026-12-01T16:12:31Z,disruptapi,0.2.0,Digital Envision LLC,MIT,87716,"Official Python client for DisruptAPI, the travel disruption intelligence API."
+2026-12-01T16:13:37Z,django-reststroke,0.1.0a1,tryph0n,Apache-2.0,260294,"Accept or refuse each tool call of an AI agent before it goes out, by a rule or by a person, in Django, and audit every decision."
+2026-12-01T16:15:13Z,frontieragent,0.1.0,Vikas Patel <VikasPatel22@users.noreply.github.com>,MIT,215867,"Sovereign, hallucination-verified, multi-model autonomous coding & research AI agent built on the Frontier stack."
+2026-12-01T16:17:30Z,netherframe.providers.cloudflare.cloudflare,5.29.0,,MIT,2848463,NF provider for cloudflare/cloudflare
+2026-12-01T16:17:33Z,netherframe.providers.integrations.github,6.13.0,,MIT,545339,NF provider for integrations/github
+2026-12-01T16:17:35Z,qintel-core,0.0.1,,,5184,Core utilities for the Q Intelligence ecosystem
