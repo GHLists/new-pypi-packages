@@ -1,0 +1,66 @@
+created_at,package,version,author,license,size,summary
+2026-12-01T11:23:43Z,salca-bd,2.0.0,vanakenm,,557483,SALCA-BD: biodiversity indicators from agricultural practices (extracted from agroscope-ch/salca)
+2026-12-01T11:24:52Z,ztoken-keyring,0.1.0,,,4868,Keyring backend that reads tokens using ztoken
+2026-12-01T11:25:24Z,prism-corpus,0.1.0a1,Terry Brett <trrybrett@yahoo.co.uk>,MIT,13923,"PRISM (Procedural Research Inventory for Synthetic Messaging): Deterministic, defanged synthetic message and benign-twin corpus generator for security ML and HCI research."
+2026-12-01T11:25:41Z,skillgauge,0.2.0,"Advanced Micro Devices, Inc.",MIT,576693,Routing and behavioral test harness for agent skills.
+2026-12-01T11:27:18Z,driftseer,0.0.1,Avtaar Labs,,48332,"Capture an agent run's shape and economics into a local runs file, with an opt-in cloud upload"
+2026-12-01T11:28:47Z,neuroplex,0.0.1,Murillo Yamamoto,MIT,4856,A plug-and-play brain for your AI: turns any codebase into a knowledge graph served through a built-in MCP server. Work in progress.
+2026-12-01T11:29:34Z,specbench-cli,0.1.0,Merve Noyan <merveenoyan@gmail.com>,Apache-2.0,136243,"Benchmark llama.cpp speculative decoding token acceptance rates, speedup, and memory overhead across draft lengths and task suites."
+2026-12-01T11:31:34Z,modernfltk,0.1.1,JunjieDuan,,11988854,A modern cross-platform Python desktop GUI framework powered by Rust fltk-rs and PyO3
+2026-12-01T11:32:05Z,oracle-agent,0.2.0,,,25693,Store every coding-agent conversation in Oracle AI Database through Oracle AI Agent Memory.
+2026-12-01T11:33:09Z,aamio-ollama,0.1.0,AI SENSE AS,MIT,60289,"A local Ollama model as an aamio partner: known keys ask over a sealed transport, the model on this machine answers, and a queue in SQLite makes sure no question is answered twice."
+2026-12-01T11:33:15Z,mypy-boto3-amplifygen3,1.44.16,Vlad Emelianov <vlad.emelianov.nz@gmail.com>,MIT,101133,Type annotations for boto3 AmplifyGen3 1.44.16 service generated with mypy-boto3-builder 8.12.0
+2026-12-01T11:34:40Z,irbem-elpaso,1.0.0,IRBEM-LIB development team,LGPL-3.0-or-later AND LGPL-3.0-only,1716829,GFZ fork of the IRBEM radiation belt and magnetic field library: Fortran sources with the EL_PASO Python wrapper
+2026-12-01T11:35:12Z,agent-test-kit,0.0.1,,Apache-2.0,81192,An agent test kit: test coding agents on the work they really did
+2026-12-01T11:35:57Z,graphlava,0.1.0a3,,MIT OR Apache-2.0,36780333,"A mutable, single-file metagraph database for agent memory (Python binding)"
+2026-12-01T11:36:09Z,whilor-sdk,0.1.0,,,26572,Synchronous Python client for Whilor AI tools
+2026-12-01T11:36:17Z,graftkit,0.1.0,Northbridge Capital,MIT,202162,"Root-aware CLI framework and agent-skill distribution: one core, each repository grafts on its own commands and skills, for every coding-agent harness."
+2026-12-01T11:36:28Z,mllm-token-visualiser,0.7.1,Rafkat Galeev,Apache-2.0,125320,Token analysis and visualisation for multimodal language models
+2026-12-01T11:36:58Z,beadlink,0.0.1,xiao ao,PolyForm-Noncommercial-1.0.0,2700,"BeadLink (珠联) placeholder package. Source-open, noncommercial."
+2026-12-01T11:37:24Z,powerflow-linux,0.2.2,,MIT,146229,"Cross-distro Linux power profiles, GPU switching, and hardware controls for gaming laptops"
+2026-12-01T11:39:00Z,edstem-mcp,0.1.0,,,37867,Read-only MCP server for EdStem courses and discussion threads
+2026-12-01T11:39:36Z,surewrite,0.1.0,InsertCart,MIT,25727,Atomic file writes that also work on Windows while other programs are reading the file. No dependencies.
+2026-12-01T11:39:57Z,alibabacloud-qwenb2bmed20261201,1.0.0,Alibaba Cloud SDK,Apache License 2.0,44321,Alibaba Cloud QwenB2BMed (20261201) SDK Library for Python
+2026-12-01T11:43:46Z,forgottenvaultkeys,0.2.0,DevSpecOps,MIT,41342,Stopping & remediating Idiot-in-the-Middle (IitM) leaks before and after push
+2026-12-01T11:44:00Z,patchproof-core,0.3.1,PatchProof Team,Apache-2.0,215485,Deterministic code-patch verification and reliability engine for AI-assisted engineering
+2026-12-01T11:44:58Z,h-rots,0.1.0,H-ROTS contributors,Apache-2.0,71361,Deterministic structural inference and semantic serialization of complex HTML tables for RAG
+2026-12-01T11:46:45Z,rd0-fence,0.1.0,Harshul Jain,MIT,43822,"Fence: flags the parts of an agent PR that go beyond what its issue asked for. The third tool in rd0, a toolkit for review debt."
+2026-12-01T11:46:58Z,failslice,0.1.1,Saeed Mahdian <saeed.mahdian@gmail.com>,MIT,868647,"Shrink multi-table data to a small, FK-consistent, verified reproducer of a data bug."
+2026-12-01T11:47:25Z,fontpkg-lustria,1.1,,OFL-1.1,25236,"Lustria font family, packaged for Python by fontpkg"
+2026-12-01T11:47:26Z,fontpkg-pathway-gothic-one,1.3,,OFL-1.1,33582,"Pathway Gothic One font family, packaged for Python by fontpkg"
+2026-12-01T11:47:28Z,fontpkg-rubik-mono-one,2.0,,OFL-1.1,52540,"Rubik Mono One font family, packaged for Python by fontpkg"
+2026-12-01T11:47:29Z,fontpkg-playball,1.10,,OFL-1.1,99048,"Playball font family, packaged for Python by fontpkg"
+2026-12-01T11:47:35Z,failslice-mcp,0.1.1,Saeed Mahdian <saeed.mahdian@gmail.com>,MIT,7619,"MCP server for FailSlice: shrink multi-table data to a small, verified reproducer of a data bug."
+2026-12-01T11:49:55Z,secguard-cli,1.1.0,Ömer Yiğit Hardal,MIT,193211,Hybrid AI-assisted SAST CLI tool for source code and dependencies
+2026-12-01T11:50:28Z,mumbai-atlas,0.1.0,Naijil Aji / Urbionic,MIT,24432,"Python library for the Mumbai Data Atlas - open, validated geospatial and suburban railway timetable datasets for the Mumbai Metropolitan Region (a project under Urbionic)."
+2026-12-01T11:50:44Z,simplibs-guide,0.1.0,"""Dalibor Sova (Sudip2708)"" <daliborsova@seznam.cz>",MIT,356625,"The guides, templates and tools for building a library of the simplibs system: set up a new library and check it before the upload."
+2026-12-01T11:50:52Z,pyMoove,0.1.1,,MIT,212028,Tools for analysing and predicting cow feeding displacement events
+2026-12-01T11:51:03Z,agnost-evals,0.1.0,Agnost AI <founders@agnost.ai>,MIT,44813,Runs your AI agent on an Agnost experiment's dataset and reports each answer back for scoring.
+2026-12-01T11:51:12Z,iot-fixturekit,0.1.0a2,,Apache-2.0,53622,"Local-first, schema-driven IoT diagnostic fixture tooling"
+2026-12-01T11:51:42Z,riskengine-var,1.0.0,,MIT,37169,"Open-source portfolio market-risk engine: VaR/ES, EVT, factor risk, stress tests, limits, backtests"
+2026-12-01T11:51:55Z,actuarialnam,0.3.0,Patrick J. Laub,MIT,103803,Actuarial Neural Additive Model: an interpretable deep learning model for insurance pricing
+2026-12-01T11:52:40Z,pypi-provenance-policy,0.1.0,winplaybox,MIT,58760,"Enforce publisher, workflow, ref and environment policies on PEP 740 PyPI attestations. Fails closed."
+2026-12-01T11:53:40Z,tk-hebrew-fix,0.5.0,sgbmzm,,25124,"Correct Hebrew (right-to-left) text in tkinter programs on Windows and Linux - one file, no dependencies"
+2026-12-01T11:53:47Z,jabara,0.2.1,Tatsuki Okada,MIT,295528,A unified library for compressing LLM training checkpoints: weights and optimizer state
+2026-12-01T11:55:31Z,traceforge-observability,0.1.0,,Apache-2.0,22029,TraceForge zero-code OpenTelemetry instrumentation for Python
+2026-12-01T11:58:04Z,django-q2-sentry,0.1.7,"Christo Goosen <christogoosen@gmail.com>, Daniel Welch <dwelch2102@gmail.com>, Rauli Laine <rauli.l…",MIT,22668,Bringing Sentry error tracking to Django Q2
+2026-12-01T11:58:41Z,nikhi-adhara-sutra,1.0.1,Nikhil Vijayakumar,MIT,255969,A CLI-first Python application framework
+2026-12-01T12:01:34Z,depcooldown-lite,0.1.0,Alessio Auretto,MIT,14911,Dependency cooldown check: fail CI when a pinned PyPI or npm package is newer than N days.
+2026-12-01T12:01:43Z,pthguard-lite,0.1.0,Alessio Auretto,MIT,16951,Scan Python site-packages for malicious .pth files and startup backdoors.
+2026-12-01T12:01:48Z,agenttrail-scrub-lite,0.1.0,Alessio Auretto,MIT,17523,Claude Code secret scanner: find API keys and tokens leaked in AI agent transcripts.
+2026-12-01T12:02:50Z,derivpricer,0.3.1,Krish-PiTheta (Pi-Theta Analytics & Consulting LLP),MIT,153789,"Validated multi-engine derivatives pricer: FX & equity options, OIS multi-curve, Indian (NSE/CCIL) market conventions"
+2026-12-01T12:02:57Z,json-contents-checker,0.0.1,Samuel Risner,AGPL-3.0,33255,Python library that makes checking user arguments easy
+2026-12-01T12:05:02Z,nuntio-web,0.1.0,,MIT,135625,browser MQTT monitor with optional server-side SQLite history
+2026-12-01T12:05:31Z,loophalt,1.4.0,Muhamad Raza Haider,MIT,278704,"Zero-dependency static security scanner for JS/TS, Python, Go, PHP, Ruby, Terraform, Kubernetes and Dockerfiles - 99 rules, priority scores, taint tracking, SARIF output."
+2026-12-01T12:05:44Z,cronsentry-lite,0.1.0,Alessio Auretto,MIT,22318,"Audit crontab silent failures: missing final newline, CRLF and unescaped %. Read-only, stdlib only."
+2026-12-01T12:05:50Z,portexpose-lite,0.1.0,Alessio Auretto,MIT,24729,Find Docker Compose ports that publish past UFW: 0.0.0.0 bindings and exposed databases. Read-only.
+2026-12-01T12:05:56Z,sbom-snapshot-lite,0.1.0,Alessio Auretto,MIT,17234,"Snapshot installed Python packages to a CycloneDX 1.5 SBOM. Offline, standard library only."
+2026-12-01T12:07:33Z,imvs,0.0.1,Abhilaksh Singh Reen <abhilakshsinghreen@gmail.com>,Apache-2.0,23794,"Interactive Medical Volume Segmentation with test-time adaptation. Pre-alpha: placeholder outputs, no models yet."
+2026-12-01T12:08:08Z,harnessbridge,0.1.0,The harnessbridge Authors,Apache-2.0,338655,Typed Python bridge around coding harness CLIs.
+2026-12-01T12:11:31Z,pg-cdc-doctor,0.1.0,Basant Bhattarai,Apache-2.0,198114,"Read-only checker: is this PostgreSQL database ready for logical-replication CDC, and what will break."
+2026-12-01T12:12:48Z,appliflo,0.1.0,Globaly Pty Ltd,MIT,74480,"Typed Python client for the AppliFlo API: documents, envelopes, templates, embed sessions, retries, idempotency keys and webhook verification."
+2026-12-01T12:13:16Z,batonai,0.3.0,Ozan Orfa,MIT,296484,"Local-first AI coding orchestrator: a deterministic planner → coder → reviewer pipeline over Claude Code, Codex and other AI coding CLIs"
+2026-12-01T12:13:39Z,terml-spawner,0.1.1,,,41750,YAML based spawner for Terminator
+2026-12-01T12:16:15Z,avtonet-scraper,0.1.0,Buğrahan Saka,MIT,31217,"Scrape Avto.net car listings (price, year, mileage, engine, dealer) and listing specs and equipment with Python, past Cloudflare."
+2026-12-01T12:17:18Z,e-law,0.2.0,,MIT,16327050,Checks a project against its law
+2026-12-01T12:19:58Z,rulemma,0.5.2,"Коршиков Дмитрий (Dmitry Korshikov), Gemini",MIT,22811330,"Быстрый лемматизатор русского языка и e-commerce запросов на Go с нативными Python-биндингами (CGO), дедупликацией ключей, морфоанализом и склонением"
