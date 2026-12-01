@@ -1,0 +1,50 @@
+created_at,package,version,author,license,size,summary
+2026-12-01T06:34:29Z,lmcache-client,0.5.9rc3,LMCache Team <lmcacheteam@gmail.com>,Apache-2.0,40297095,"LMCache client for inference workers: engine integrations, SDK and client transport."
+2026-12-01T07:05:58Z,opensomem,0.1.1,Kavya,MIT,144295,Independent open implementation of SoMem: LLM agents organize their own evidence-linked Markdown memory
+2026-12-01T07:20:01Z,splunk-ssrf-py,0.6.2,,Apache-2.0,5467775,Splunk SSRF URL validation library (native C++ backend)
+2026-12-01T07:20:13Z,rikune,2.3.3,Last-emo-boy,MIT,913262,"Verified reverse-engineering core engine: static analysis, call-graph slicing, multi-backend decompilation, and micro-emulation/symbolic verification via CLI and MCP."
+2026-12-01T07:21:07Z,wezend,0.1.0,WeZend,MIT,20306,"WeZend API client: safe retries, Idempotency-Key, cursor paging, one error class, webhook verification. No dependencies."
+2026-12-01T07:23:00Z,splunk-ssrf,0.6.2,,Apache-2.0,222204,Splunk SSRF URL validation library
+2026-12-01T07:24:03Z,zhijing,1.3.0,,MIT,47045,Zhijing (织经): zero-dependency two-tier shared knowledge & skill hub for AI agents over MCP
+2026-12-01T07:25:52Z,swiftapi-kernel,0.1.0,SwiftAPI,Apache-2.0,600487,异步微服务工程内核：Pydantic 契约、显式 DI、用例层事务、Outbox、多方言、多租户
+2026-12-01T07:28:42Z,kibotos,0.2.0,Kibotos,MIT,87247,Official Python SDK for the Kibotos v1 API
+2026-12-01T07:28:49Z,ct-engine,0.2.0,ct-engine contributors,MIT,5972425,"High-performance deterministic Pokémon TCG rules, replay & CT-Bench research engine (Rust + PyO3)"
+2026-12-01T07:29:47Z,svlang-lint,0.7.0,Mayur Kubavat <mkubavat01@gmail.com>,Apache-2.0,44430,Python Plugin SDK for svlang-lint Static Linter
+2026-12-01T07:32:39Z,svlang-sdk,0.7.0,Mayur Kubavat <mkubavat01@gmail.com>,Apache-2.0,32794,Zero-build-dependency Python bindings for the svlang EDA Compiler SDK (ctypes + Apache Arrow PyCapsule Interface)
+2026-12-01T07:32:43Z,typeguard_ay,0.1.1,CemAyyildiz,MIT,6725,Keyword argument type checking decorator
+2026-12-01T07:32:58Z,huggingface-hub-datacircle,0.1.0,,MIT,28199,Hugging Face InferenceClient tools for the Datacircle API: find the best GTM APIs
+2026-12-01T07:33:20Z,typeguard-gunes,0.1.0,Beytullah,,4983,Fonksiyon argümanlarının tiplerini kontrol eden TypeGuard decorator'ı
+2026-12-01T07:35:26Z,faststream-sqs-sns,0.1.0,,Apache-2.0,145669,Amazon SQS broker with SNS fan-out publishing for FastStream
+2026-12-01T07:35:30Z,medomni,0.0.1,,Apache-2.0,11168,"Placeholder for MedOmni, open infrastructure for medical AI on many data modalities. Not usable yet."
+2026-12-01T07:36:05Z,farthershore-backend,0.1.0,Farther Shore,MIT,191009,The Farther Shore backend SDK: verify gateway-signed requests and report usage from your own API.
+2026-12-01T07:36:56Z,oxtail-html-to-pdf,1.5.0,Oxbloom Software LLC,Oxtail Personal & Commercial Dual License (see LICENSE-PERSONAL.md and LICENSE-COMMERCIAL.md),11803792,Idiomatic Python SDK for the Oxtail HTML-to-PDF native engine (C ABI v1)
+2026-12-01T07:39:03Z,altered-consciousness,2.2.0,Philipp Emanuel Weidmann,AGPL-3.0-or-later,159153,Training-free language model modification
+2026-12-01T07:41:24Z,duyi-utils-demo,0.1.6,,,4563,一个用于学习 Python 公共库构建和发布的示例工程
+2026-12-01T07:42:23Z,typeguard-kubilay,0.1.0,Kubilay,MIT,7811,Fonksiyon argümanlarını tip açıklamalarına göre denetleyen basit bir dekoratör
+2026-12-01T07:42:24Z,read-evidence-logs,0.1.0,6vi7ms,,8704,Add your description here
+2026-12-01T07:42:56Z,agentguard-seatbelt,1.0.1,Tipper Truck Solutions Pty Ltd,Apache-2.0,20143,"Zero-dependency runtime guardrails for AI agents: loop detection, dollar velocity caps, allowlists, and approval gates."
+2026-12-01T07:45:45Z,lintje-zensical,0.1.0,h11t-labs,EUPL-1.2,3655368,"Een Zensical-thema gebouwd met de elementen van Lintje, het design system van de Rijkshuisstijl"
+2026-12-01T07:46:12Z,typeguard-jupiter,0.1.0,,MIT,8879,Simple runtime type-checking decorator compatible with Python 2 and Python 3.
+2026-12-01T07:47:11Z,reway,0.1.0,Re:WayAI,MIT,13332,Python client and `reway` command line tool for Re:WayAI GPU pods
+2026-12-01T07:47:32Z,pined-django-settings,0.3.0,"citrux <369565@gmail.com>, illaech <illaech@gmail.com>",MIT,55712,"Django settings as typed pydantic models: composed per concern, read from the environment, validated at start-up"
+2026-12-01T07:48:43Z,pined-django-pydantic-field,0.3.0,"citrux <369565@gmail.com>, illaech <illaech@gmail.com>",MIT,58208,"A Django model field for pydantic models, with the data migrations a change of shape needs"
+2026-12-01T07:49:06Z,pined-django-autodetector,0.3.0,"citrux <369565@gmail.com>, illaech <illaech@gmail.com>",MIT,25469,"Migration operations of your own for a Django field type, from Django's own makemigrations"
+2026-12-01T07:49:23Z,pined-django-commands,0.3.0,"citrux <369565@gmail.com>, illaech <illaech@gmail.com>",MIT,30324,"Management commands for the start-up sequence of a Django project: chain, create_admin, uptime"
+2026-12-01T07:49:28Z,gcc-env,0.3.2,Yu Lianjie,MIT,247420,Cross-platform GCC/C++ toolchain manager built on conda-forge and uv
+2026-12-01T07:49:35Z,envbridge,0.1.0,,MIT,14096,"Convert Python notebooks between Colab, Kaggle, Jupyter and VS Code"
+2026-12-01T07:49:41Z,pined-django-utils,0.3.0,"citrux <369565@gmail.com>, illaech <illaech@gmail.com>",MIT,19616,"Small Django helpers: a logger worth grepping, admin widgets, a JSON encoder, nested lookups"
+2026-12-01T07:50:18Z,niceextract,0.1.0a1,CharlieKyan,Apache-2.0,1663655,Extract observations from research text and tables into JSON with source-linked evidence.
+2026-12-01T07:56:08Z,blunt,0.0.2,trevor@trevorgrayson.com,,107730,Automating the Blunt end of the office.
+2026-12-01T07:57:07Z,longcall,0.1.0,Sri Krishna Lingamaneni,MIT,39561,"Fix MCP tool calls that time out (""MCP error -32001: Request timed out"", Claude Desktop's 4-minute limit): a stdio proxy for any MCP server that answers slow calls with a job id and lets the model fe…"
+2026-12-01T07:57:47Z,xai-sdk-datacircle,0.1.0,,MIT,25912,xAI Python SDK tools for the Datacircle API: find the best GTM APIs
+2026-12-01T08:00:42Z,dls-bakeout-aa-viewer,1.0.0b1,Lee Hudson <lee.hudson@diamond.ac.uk>,Apache-2.0,82228,A tool for viewing archived PVs associated with diamond deb bakeout racks
+2026-12-01T08:02:27Z,brainware,0.1.0,Jihyeok Jeong,MIT,355634,Second Brain 문서를 읽기만 하며 뇌 지도로 잇고 복습하게 하는 도구
+2026-12-01T08:08:14Z,aixwalk,0.1.1,Rajyavardhan Handa,Apache-2.0,74218,"Crosswalk between AI security frameworks: OWASP LLM Top 10, OWASP Agentic Top 10, MITRE ATLAS, NIST AI RMF and ISO/IEC 42001."
+2026-12-01T08:08:19Z,modelbom,0.1.1,Rajyavardhan Handa,Apache-2.0,137772,"Find unsafe model loading, poisoned artifacts and unpinned AI dependencies, and emit a CycloneDX AI-BOM. Zero dependencies; never loads what it scans."
+2026-12-01T08:08:22Z,rulebound,0.1.0,Rajyavardhan Handa,Apache-2.0,134920,"Rules of engagement for AI security agents: scope, autonomy levels, approvals, kill switch and a tamper-evident audit trail, enforced at the tool-call boundary."
+2026-12-01T08:09:27Z,parcelgr,0.1.0,Konstantinos Georgiou,MIT,38099,"Track a parcel with Greek couriers (Speedex, Taxydema, ACS) from the tracking number alone, with no browser, API key or account"
+2026-12-01T08:09:45Z,redloop,0.1.1,Rajyavardhan Handa,Apache-2.0,218504,"Continuous AI red teaming as code: threat model, adaptive adversarial tests, resilience maturity scoring, audit-ready evidence and a CI gate. Zero dependencies."
+2026-12-01T08:11:26Z,azucout,0.0.1,Kazekawa-azusa,"# MIT License Copyright (c) 2026 Kazekawa Azusa / Azustock Co., Phy. Permission is hereby granted,…",26608,"Zero-dependency structured console output, CJK-aligned tables, reminders, and timers for Python CLI tools."
+2026-12-01T08:12:37Z,idleasync,0.0.0,CoolCat467 <CoolCat467@duck.com>,"GNU GENERAL PUBLIC LICENSE Version 3, 29 June 2007 Copyright (C) 2007 Free Software Foundation, Inc…",110757,Provide functionality to run Trio-flavored async functions for Python IDLE
+2026-12-01T08:16:09Z,vision-metrology,0.2.0,,MIT OR Apache-2.0,7450662,"Industrial machine-vision metrology: subpixel edges, shape-based matching, calipers, bead tracking, laser stripe extraction, robust fitting, pixel-to-millimetre calibration, image warping and cross-c…"
+2026-12-01T08:16:40Z,BeatKeeper,0.1.0,Heo Yongseon,,77320,표준 라이브러리만 사용하는 로컬 시간 cron 스케줄링 워커
