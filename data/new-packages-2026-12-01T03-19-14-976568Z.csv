@@ -1,0 +1,25 @@
+created_at,package,version,author,license,size,summary
+2026-12-01T02:22:44Z,pdc-protocol,1.1.0,Paulo Freitas,MIT,40965,PDC (Continuity Point / Ponto de Continuidade) reference implementation: verifiable continuity of conversations across AIs and devices
+2026-12-01T02:30:26Z,factpack,0.1.0,FactPack contributors,Apache-2.0,371042,"Your personal daily news briefing agent. Reads 400+ sources overnight and sends one short, checked brief with links to Discord, Telegram or WhatsApp. Self-hosted, under $1 a day."
+2026-12-01T02:32:46Z,nova-kiosk,0.1.0,eagleye-china <zdt168@sina.cn>,MIT,40984,Nova OS: industrial Qt Quick Kiosk runtime and data-plane gateway (P0)
+2026-12-01T02:33:15Z,pyjuzhen-rocm7,0.1.2,,GPL-3.0-or-later,40894595,"Python interface to Juzhen, a small and readable C++ matrix and neural network library"
+2026-12-01T02:36:18Z,wbsvg,0.3.0,Andrew Wingate,MIT,1065408,"Read, query and check .wb.svg wire bond diagrams: SVG pictures that are also the data"
+2026-12-01T02:36:45Z,section-anything-haystack,0.1.0,The Section Anything Authors,Apache-2.0,39870,"Haystack converter for Section Anything: one Document per PDF section, with its heading path, pages and character span."
+2026-12-01T02:36:47Z,wirebond,0.3.0,Andrew Wingate,MIT,3037,"Another name for wbsvg: read, query and check .wb.svg wire bond diagrams"
+2026-12-01T02:38:11Z,fluxpathsim,1.1.1,Paul Turnbull,Apache-2.0,936398,"Permanent-magnet motor design aid: nonlinear magnetic equivalent circuit (MEC) for torque, power and efficiency prediction"
+2026-12-01T02:40:49Z,ocpp-test-suite,0.1.0,DDOSoft,Apache-2.0,443615,Run YAML OCPP test scenarios against a charging-station simulator through pluggable adapters.
+2026-12-01T02:42:50Z,UC-AutoMaiL,0.4.1a2,,MIT,405429,Compare machine learning models and report uncertainty in their evaluation
+2026-12-01T02:45:04Z,shamy-hijri,0.1.0,Omar Elshamy,MIT,12115,"Umm al-Qura (Hijri) date conversion, dependency-free. By Omar Elshamy."
+2026-12-01T02:45:06Z,shamy-arabic-nlp,0.1.0,Omar Elshamy,MIT,25410,"Arabic normalizer, Arabizi to Arabic converter and dialect classifier baseline. Pure Python. By Omar Elshamy."
+2026-12-01T02:45:53Z,paceapi,0.0.1,Rushil Srivastava,MIT,7630,"Rate limiting, caching and traffic management for Starlette and FastAPI."
+2026-12-01T02:46:05Z,minchin.md-it.beancount,1.0.0,William Minchin <w_minchin@hotmail.com>,MIT,27491,"Beancount fenced blocks as registers, for Markdown-It-Py"
+2026-12-01T02:53:17Z,runpapers,0.1.0,RunPapers contributors,MIT,591023,"Verified, agent-ready packs that let any AI agent reproduce a paper's figures and answer new questions with its data."
+2026-12-01T03:01:23Z,ssc-guardian,1.0.2,Thomas C. Burns,Apache-2.0,277213,Software Supply Chain Guardian: checks Python environments and GitHub Actions against supply-chain rules.
+2026-12-01T03:03:32Z,tersely,0.0.1,Lynth-KR <70673809+Lynth-KR@users.noreply.github.com>,MIT,102361,"Terse, unambiguous English for technical docs and code comments: Vale rules, tree-sitter comment linter, and agent skills."
+2026-12-01T03:08:14Z,steamctypes,0.1.0,,Apache-2.0,239769,"Auto-generated, pure-Python Steamworks bindings."
+2026-12-01T03:12:45Z,tripod-ai-mcp,0.2.1,Black Swan Causal Labs,Apache-2.0,363550,"MCP server operationalizing the TRIPOD+AI reporting guideline (Collins et al., BMJ 2024) as a deterministic, provenanced scoring engine for clinical prediction model studies"
+2026-12-01T03:14:18Z,fleetdeck,0.3.0,Ratul Sikder,MIT,3384872,"Terminal mission control for coding agents: run, watch and steer Claude Code and Codex agents across all your projects"
+2026-12-01T03:15:27Z,pyoko-py,0.3.1,,MIT OR Apache-2.0,5206053,"Python bindings for pyoko — CPU-only PCM-driven lip-sync and character performance for Mandarin, Japanese, and English"
+2026-12-01T03:16:36Z,portfetch,2.3.0,Ethan Brown,MIT,61625,"Your photo as an ASCII portrait in a neofetch-style GitHub profile card, rendered as animated SVG."
+2026-12-01T03:17:00Z,my-other-half,1.0.0,my-other-half,MIT,12550,倾听 Agent：记录情侣双方倾诉内容并总结，交共情 Agent 协助双方看见彼此诉求，不做裁判、不判定谁对谁错。
+2026-12-01T03:19:11Z,ppcopen,0.0.1,PPCOpen,AGPL-3.0-or-later,4257,PPCOpen - Open-Source Amazon PPC Strategy Engine & AI Agent MCP Hub

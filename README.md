@@ -8,40 +8,35 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 02:22 UTC
+## Latest list — 2026-12-01 03:19 UTC
 
-New packages created between 2026-12-01 01:21 UTC and 2026-12-01 02:22 UTC.
+New packages created between 2026-12-01 02:22 UTC and 2026-12-01 03:19 UTC.
 
-[Full CSV](data/new-packages-2026-12-01T02-22-28-588921Z.csv)
+[Full CSV](data/new-packages-2026-12-01T03-19-14-976568Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-12-01 01:21:28 | [plysec](https://pypi.org/project/plysec/) | 0.1.0 | PlySec Security | 53.6 kB | Zero-Trust CBOM & Post-Quantum Crypto-Agility Scanner + Policy-Driven Matryoshk… |
-| 2026-12-01 01:21:46 | [spotultra](https://pypi.org/project/spotultra/) | 0.1.6 | Joshua Pitzer | 2.5 MB | SpotUltra CLI provides local development capabilities for your AI assistant. It… |
-| 2026-12-01 01:22:11 | [stipend-sh](https://pypi.org/project/stipend-sh/) | 0.47.0 | stipend.sh | 281.2 kB | A non-custodial USDC wallet on Base that an AI agent can set up itself, with sp… |
-| 2026-12-01 01:27:20 | [grail-sampler](https://pypi.org/project/grail-sampler/) | 0.14.0 | David Torcivia | 214.2 kB | Model-agnostic geometric logit-space sampler (GRAIL & GRAIL-SC) for long-horizo… |
-| 2026-12-01 01:30:35 | [aipass-plans](https://pypi.org/project/aipass-plans/) | 0.0.1 | AIPass | 2.2 kB | Reserved for the AIPass project: plans, as a standalone package. Code arrives w… |
-| 2026-12-01 01:33:01 | [alang-dsl](https://pypi.org/project/alang-dsl/) | 0.13.0 | "Tiandesheng (田德盛)" <tiandesh… | 165.2 kB | A-Lang: a Python-embedded internal DSL unifying agent registration, evaluation,… |
-| 2026-12-01 01:34:34 | [docx-substitute](https://pypi.org/project/docx-substitute/) | 0.1.1 |  | 5.0 MB | Token substitution and if/elif/else conditional sections for .docx templates |
-| 2026-12-01 01:35:49 | [tesela](https://pypi.org/project/tesela/) | 0.0.1 | Cristian Camilo Robledo Cuell… | 6.5 MB | Fast document OCR and ONNX inference on ordinary CPUs, written in Rust (Python… |
-| 2026-12-01 01:41:04 | [wpiper](https://pypi.org/project/wpiper/) | 1.2.0 |  | 19.2 MB | Windows-native Piper (VITS) voice trainer, ONNX synthesizer, TTS server and aud… |
-| 2026-12-01 01:44:28 | [doc-converter-libre](https://pypi.org/project/doc-converter-libre/) | 0.1.0 | ferdinand <gongjpa@gmail.com> | 43.3 kB | 公共文档转换能力（LibreOffice 转换、格式策略、MHTML 处理） |
-| 2026-12-01 01:44:30 | [mineru-router](https://pypi.org/project/mineru-router/) | 0.1.0 | ferdinand <gongjpa@gmail.com> | 118.5 kB | MinerU 异步解析任务路由组件（任务编排 / 多 Server 调度 / 结果归档 API） |
-| 2026-12-01 01:45:06 | [python-repl-mcp](https://pypi.org/project/python-repl-mcp/) | 0.2.5 |  | 126.6 kB | Persistent Python REPL MCP server for OpenCode chats |
-| 2026-12-01 01:48:02 | [ovo-lab](https://pypi.org/project/ovo-lab/) | 0.4.1 |  | 319.3 kB | OVO Lab shared contracts, acceptance, content knowledge and research registry |
-| 2026-12-01 01:50:19 | [torch-supa](https://pypi.org/project/torch-supa/) | 2.14.0.dev1 | Shanghai Biren Technology Co.… | 577.9 MB | Biren GPGPU Plugin for PyTorch--> build_metadata:811.4296.0640dad5.202611251405… |
-| 2026-12-01 01:50:27 | [cx-ifc-engine](https://pypi.org/project/cx-ifc-engine/) | 0.1.0b2 | BCA CORENET X BIM Team <ho_ka… | 3.4 MB | TEST MODEL QC CHECK Tools (BETA release) - BCA. Proprietary; for authorised pil… |
-| 2026-12-01 01:55:32 | [ramki-mcp](https://pypi.org/project/ramki-mcp/) | 0.1.1 |  | 124.1 kB | Ramki（RemNote 式大纲闪卡 Anki 插件）的 AI 接入：让 Claude 等 AI 通过 MCP 读写你的大纲 |
-| 2026-12-01 01:55:59 | [frequency-detector](https://pypi.org/project/frequency-detector/) | 0.1.0 | Sherotree <sherotree@users.no… | 28.1 kB | Estimate fundamental frequency in Hz from audio buffers or files. |
-| 2026-12-01 01:56:02 | [vocal-range-test](https://pypi.org/project/vocal-range-test/) | 0.1.0 | Sherotree <sherotree@users.no… | 36.2 kB | Estimate vocal range and voice type from pitch, notes, or audio takes. |
-| 2026-12-01 01:58:37 | [gpubox-cli](https://pypi.org/project/gpubox-cli/) | 0.1.0 |  | 3.2 MB | Agent-driven ML deploys into your own AWS account |
-| 2026-12-01 02:01:24 | [casekit](https://pypi.org/project/casekit/) | 0.9.1 |  | 57.9 kB | Building blocks for evidence-backed security case tools: schema, scoring breakd… |
-| 2026-12-01 02:01:41 | [zalo-py](https://pypi.org/project/zalo-py/) | 0.1.0 | tbtn123 | 26.4 kB | Async Python wrapper for the Zalo Bot API |
-| 2026-12-01 02:07:29 | [tidy-arabic](https://pypi.org/project/tidy-arabic/) | 0.1.0 | Mahmoud Fakhry <Prof027@gmail… | 16.4 kB | Small library and CLI for cleaning and normalizing Arabic text. |
-| 2026-12-01 02:10:15 | [novus-rag](https://pypi.org/project/novus-rag/) | 11.9.154 | JSNavas | 1.2 MB | The brain and the memory for your AI agents: a structural map of your projects,… |
-| 2026-12-01 02:10:55 | [voicemaildetector](https://pypi.org/project/voicemaildetector/) | 0.1.0 | Voicemail Detector <contact@v… | 36.7 kB | Python client for the Voicemail Detector API: answering machine detection for l… |
-| 2026-12-01 02:13:12 | [aipass-logging](https://pypi.org/project/aipass-logging/) | 0.0.1 | AIPass | 2.2 kB | Reserved for the AIPass project: logging, as a standalone package. Code arrives… |
-| 2026-12-01 02:14:18 | [tinyevals](https://pypi.org/project/tinyevals/) | 0.1.0 | Shivshashaang Haribhaskar | 29.0 kB | Small, typed evals for functions and LLMs: cases, graders, and a runner. |
-| 2026-12-01 02:15:15 | [lattice-polars](https://pypi.org/project/lattice-polars/) | 0.1.0 |  | 180.1 kB | Thin, dependency-minimal semantic dataframe ops over Polars. No platform. |
-| 2026-12-01 02:17:05 | [phono3py-gpu](https://pypi.org/project/phono3py-gpu/) | 1.0.0 |  | 135.6 kB | GPU plugin for phono3py |
-| 2026-12-01 02:17:14 | [mate-llm](https://pypi.org/project/mate-llm/) | 0.1.0 |  | 3.7 MB | MATE (Memory-Aligned Trellis Engine): CPTC-TQIR trellis quantization, Trellis-Q… |
+| 2026-12-01 02:22:44 | [pdc-protocol](https://pypi.org/project/pdc-protocol/) | 1.1.0 | Paulo Freitas | 41.0 kB | PDC (Continuity Point / Ponto de Continuidade) reference implementation: verifi… |
+| 2026-12-01 02:30:26 | [factpack](https://pypi.org/project/factpack/) | 0.1.0 | FactPack contributors | 371.0 kB | Your personal daily news briefing agent. Reads 400+ sources overnight and sends… |
+| 2026-12-01 02:32:46 | [nova-kiosk](https://pypi.org/project/nova-kiosk/) | 0.1.0 | eagleye-china <zdt168@sina.cn> | 41.0 kB | Nova OS: industrial Qt Quick Kiosk runtime and data-plane gateway (P0) |
+| 2026-12-01 02:33:15 | [pyjuzhen-rocm7](https://pypi.org/project/pyjuzhen-rocm7/) | 0.1.2 |  | 40.9 MB | Python interface to Juzhen, a small and readable C++ matrix and neural network… |
+| 2026-12-01 02:36:18 | [wbsvg](https://pypi.org/project/wbsvg/) | 0.3.0 | Andrew Wingate | 1.1 MB | Read, query and check .wb.svg wire bond diagrams: SVG pictures that are also th… |
+| 2026-12-01 02:36:45 | [section-anything-haystack](https://pypi.org/project/section-anything-haystack/) | 0.1.0 | The Section Anything Authors | 39.9 kB | Haystack converter for Section Anything: one Document per PDF section, with its… |
+| 2026-12-01 02:36:47 | [wirebond](https://pypi.org/project/wirebond/) | 0.3.0 | Andrew Wingate | 3.0 kB | Another name for wbsvg: read, query and check .wb.svg wire bond diagrams |
+| 2026-12-01 02:38:11 | [fluxpathsim](https://pypi.org/project/fluxpathsim/) | 1.1.1 | Paul Turnbull | 936.4 kB | Permanent-magnet motor design aid: nonlinear magnetic equivalent circuit (MEC)… |
+| 2026-12-01 02:40:49 | [ocpp-test-suite](https://pypi.org/project/ocpp-test-suite/) | 0.1.0 | DDOSoft | 443.6 kB | Run YAML OCPP test scenarios against a charging-station simulator through plugg… |
+| 2026-12-01 02:42:50 | [UC-AutoMaiL](https://pypi.org/project/UC-AutoMaiL/) | 0.4.1a2 |  | 405.4 kB | Compare machine learning models and report uncertainty in their evaluation |
+| 2026-12-01 02:45:04 | [shamy-hijri](https://pypi.org/project/shamy-hijri/) | 0.1.0 | Omar Elshamy | 12.1 kB | Umm al-Qura (Hijri) date conversion, dependency-free. By Omar Elshamy. |
+| 2026-12-01 02:45:06 | [shamy-arabic-nlp](https://pypi.org/project/shamy-arabic-nlp/) | 0.1.0 | Omar Elshamy | 25.4 kB | Arabic normalizer, Arabizi to Arabic converter and dialect classifier baseline.… |
+| 2026-12-01 02:45:53 | [paceapi](https://pypi.org/project/paceapi/) | 0.0.1 | Rushil Srivastava | 7.6 kB | Rate limiting, caching and traffic management for Starlette and FastAPI. |
+| 2026-12-01 02:46:05 | [minchin.md-it.beancount](https://pypi.org/project/minchin.md-it.beancount/) | 1.0.0 | William Minchin <w_minchin@ho… | 27.5 kB | Beancount fenced blocks as registers, for Markdown-It-Py |
+| 2026-12-01 02:53:17 | [runpapers](https://pypi.org/project/runpapers/) | 0.1.0 | RunPapers contributors | 591.0 kB | Verified, agent-ready packs that let any AI agent reproduce a paper's figures a… |
+| 2026-12-01 03:01:23 | [ssc-guardian](https://pypi.org/project/ssc-guardian/) | 1.0.2 | Thomas C. Burns | 277.2 kB | Software Supply Chain Guardian: checks Python environments and GitHub Actions a… |
+| 2026-12-01 03:03:32 | [tersely](https://pypi.org/project/tersely/) | 0.0.1 | Lynth-KR <70673809+Lynth-KR@u… | 102.4 kB | Terse, unambiguous English for technical docs and code comments: Vale rules, tr… |
+| 2026-12-01 03:08:14 | [steamctypes](https://pypi.org/project/steamctypes/) | 0.1.0 |  | 239.8 kB | Auto-generated, pure-Python Steamworks bindings. |
+| 2026-12-01 03:12:45 | [tripod-ai-mcp](https://pypi.org/project/tripod-ai-mcp/) | 0.2.1 | Black Swan Causal Labs | 363.6 kB | MCP server operationalizing the TRIPOD+AI reporting guideline (Collins et al.,… |
+| 2026-12-01 03:14:18 | [fleetdeck](https://pypi.org/project/fleetdeck/) | 0.3.0 | Ratul Sikder | 3.4 MB | Terminal mission control for coding agents: run, watch and steer Claude Code an… |
+| 2026-12-01 03:15:27 | [pyoko-py](https://pypi.org/project/pyoko-py/) | 0.3.1 |  | 5.2 MB | Python bindings for pyoko — CPU-only PCM-driven lip-sync and character performa… |
+| 2026-12-01 03:16:36 | [portfetch](https://pypi.org/project/portfetch/) | 2.3.0 | Ethan Brown | 61.6 kB | Your photo as an ASCII portrait in a neofetch-style GitHub profile card, render… |
+| 2026-12-01 03:17:00 | [my-other-half](https://pypi.org/project/my-other-half/) | 1.0.0 | my-other-half | 12.6 kB | 倾听 Agent：记录情侣双方倾诉内容并总结，交共情 Agent 协助双方看见彼此诉求，不做裁判、不判定谁对谁错。 |
+| 2026-12-01 03:19:11 | [ppcopen](https://pypi.org/project/ppcopen/) | 0.0.1 | PPCOpen | 4.3 kB | PPCOpen - Open-Source Amazon PPC Strategy Engine & AI Agent MCP Hub |
