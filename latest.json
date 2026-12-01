@@ -1,41 +1,48 @@
 {
   "list": {
-    "count": 49,
-    "from": "2026-12-01T15:21:49.546636Z",
-    "path": "data/new-packages-2026-12-01T16-19-05-872781Z.csv",
-    "to": "2026-12-01T16:19:05.872781Z"
+    "count": 64,
+    "from": "2026-12-01T16:19:05.872781Z",
+    "path": "data/new-packages-2026-12-01T17-21-50-730468Z.csv",
+    "to": "2026-12-01T17:21:50.730468Z"
   },
   "pending": [
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-01T15:54:15Z",
       "package": "computeharbor",
       "since": "2026-12-01T15:21:49.546636Z",
       "version": null
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-01T15:30:34Z",
       "package": "initvenv",
       "since": "2026-12-01T15:21:49.546636Z",
       "version": null
     },
     {
-      "attempts": 2,
+      "attempts": 1,
+      "created_at": "2026-12-01T16:46:46Z",
+      "package": "ps-discovery",
+      "since": "2026-12-01T16:19:05.872781Z",
+      "version": null
+    },
+    {
+      "attempts": 3,
       "created_at": "2026-12-01T15:16:31Z",
       "package": "python-artifactory2",
       "since": "2026-12-01T14:19:13.532417Z",
       "version": null
     },
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-01T14:04:52Z",
       "package": "zen-do-cli",
       "since": "2026-12-01T13:22:45.161024Z",
       "version": null
     }
   ],
-  "serial": 44435185,
+  "serial": 44437811,
   "source_truncated": false,
-  "window": "2026-12-01T16:19:05.872781Z"
+  "window": "2026-12-01T17:21:50.730468Z"
 }

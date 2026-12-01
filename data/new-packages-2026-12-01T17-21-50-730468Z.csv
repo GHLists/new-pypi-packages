@@ -1,0 +1,65 @@
+created_at,package,version,author,license,size,summary
+2026-12-01T16:19:20Z,sumi-shapearea,0.1.0,Sumi Neupane,,3177,A small Python library for computing basic geometric areas
+2026-12-01T16:19:33Z,nim-studio,0.1.1b1,Sara Monteiro,GPL-3.0-only,4928887,NIM Studio: Neuroinformatics Management Studio
+2026-12-01T16:19:36Z,cloudevil-core,0.1.0,DEVIL,,994709,DEVIL Core Library
+2026-12-01T16:20:17Z,sway-orm,1.0.0,"E Brake <ebrake123@icloud.com>, Nikita Ryzhenkov <nikita.ryzhenkoff@gmail.com>",MIT,83382551,Type-safe asynchronous ORM for PostgreSQL with a Rust core
+2026-12-01T16:20:32Z,webread,0.2.0,vykio,MIT,50107,"MCP server and CLI that read web pages the way a browser does: clean markdown, PDFs, optional JS rendering"
+2026-12-01T16:20:35Z,sionna-mcp,0.1.0,Alexli18,Apache-2.0,76744,MCP server that lets AI agents drive NVIDIA Sionna RT ray tracing and build wireless channel (CIR/CFR/CSI) datasets
+2026-12-01T16:23:14Z,rowbind,0.1.0a1,,,21242,Type-safe Python client for the Rowbind sandbox invoice API
+2026-12-01T16:23:32Z,phronesis-nse,0.3.1,,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",21800012,Choisit un script Nmap NSE utile à partir d'un état de scan
+2026-12-01T16:23:56Z,runpodkit,0.2.0,Kevin Cherry,MIT,71434,"Dependency-free RunPod REST v2 pod control for Python, Bash and the command line"
+2026-12-01T16:27:49Z,agree-partner-api,3.0.0b1,,MIT,79555,"SDK gerado da Agree Partner API (feed de perfis), com iterador de paginação e retry. Suporte melhor esforço."
+2026-12-01T16:28:15Z,polyprobe,1.0.1,Richard Paul Hudson <info@richardpaulhudson.com>,Apache-2.0,217664,A research library for training and evaluating probes of information processed by transformer attention heads.
+2026-12-01T16:30:31Z,leadwebia,0.2.0,LeadWebia,MIT,32701,"Official LeadWebia API client: find local businesses on Google Maps by niche and city, their emails and website audits, CRM status, exports, reports and signed webhooks."
+2026-12-01T16:31:47Z,viaro,1.0.0,Viaro Engineering <developers@viaro.com>,MIT,46872,"Official Viaro Python SDK (Sync & Async) for Payments, Subscriptions, Mobile Money, Cards, Invoices, and Webhooks."
+2026-12-01T16:32:19Z,aisexpr,0.9.0,Yogesh Ketkar,MIT,53833,Parser and evaluator for AiStudio expressions (conditions) used in AgentFlow; a rewrite of ddcompiler
+2026-12-01T16:33:04Z,clypso-chat,0.1.1,Abdullahmahi,MIT,12393694,"Fast live chat readers for Twitch, Kick and YouTube, with hype-moment detection. Written in Rust, for Python."
+2026-12-01T16:33:25Z,mailbox-backup,0.1.0,Robert Nitsch,MIT,22160,Create a local copy of your e-mail account via IMAP
+2026-12-01T16:33:25Z,onrecord,0.1.0,Harry Otuechere,MIT,103177,"Voice-of-customer insights where every quote is checked, word for word, against its source."
+2026-12-01T16:33:26Z,odoo-addon-sy-l10n-es-vat-prorate-purchase,18.0.1.0.0,Sygel,AGPL-3,40067,Manage special VAT prorate from purchase order lines
+2026-12-01T16:34:19Z,iee-engine,0.1.2,元极恒一 (tanbopiao),MIT,10590,"IEE Engine — ontology-architecture-operator completion MCP. Map a named concept to logical ontology, layered architecture, and operator skeleton. Pure stdlib, zero dependencies. mcprush.com-f8b2a8028…"
+2026-12-01T16:35:22Z,dirrift,0.2.0,Charly Rousseau <charly.rousseau@icm-institute.org>,GPL-3.0-or-later,208703,Parallel binary folder diff TUI
+2026-12-01T16:35:27Z,remotessd,0.1.0,,,20629,"Python client for remoteSSD, a shared drive for people and AI agents"
+2026-12-01T16:36:24Z,aiowaviot-home,1.0.0,Maxim Drattcev,MIT,40420,Asynchronous client for the WAVIoT HOME cloud API
+2026-12-01T16:36:43Z,oehealth,0.3.0,Scott Johnson <scott.johnson@bms.com>,MIT,8695953,High performance assessment of molecule health
+2026-12-01T16:38:06Z,odoo-addon-product-attribute-variant-rules,18.0.1.0.0.5,"Akretion, Odoo Community Association (OCA)",AGPL-3,31065,Add better rules for product variants generation from attributes
+2026-12-01T16:38:32Z,lowcomm,0.1.0,Omdeep Borkar,Apache-2.0,87187,"Low-communication (DiLoCo-style) training across heterogeneous, unreliable GPUs."
+2026-12-01T16:42:25Z,computeharbor-worker,0.2.4,Creova,MIT,58599,ComputeHarbor Spot-GPU & Edge LLM LoRA Checkpoint Worker
+2026-12-01T16:43:03Z,netherframe.ext.cloudflare,0.1.0,Sourabh Cheedella,MIT,13348,Cloudflare R2 state and bucket bootstrap for Netherframe
+2026-12-01T16:44:51Z,zongyuangen,0.1.1,元极恒一 (tanbopiao),MIT,8977,"Genealogy registry MCP: register, resolve, and trace lineage chains. Append-only, pure stdlib. mcprush.com-f8b2a802852c66b89077262b"
+2026-12-01T16:44:59Z,zongyuan-chronicle,0.1.1,元极恒一 (tanbopiao),MIT,9113,Chronicle MCP: append-only event log with range queries and chronological summaries. Pure stdlib. mcprush.com-f8b2a802852c66b89077262b
+2026-12-01T16:45:00Z,huggler,0.0.1,,MIT,17896884,Embed Huggler's durable coding-agent runtime in Python applications
+2026-12-01T16:46:03Z,pileorder,0.1.0,,MIT,196632,"Turn folders of images into structured, checked data with AI: sample run with a cost estimate, resumable batch runs, CSV / JSON export."
+2026-12-01T16:46:32Z,gleipnir-ai,0.0.1,,Apache-2.0,10155,"Your own computers, pooled: one model too large for any of them, run across all of them. Not released yet."
+2026-12-01T16:47:02Z,ia-erp-dte,1.0.0,IA ERP <soporte@ia-erp.cl>,MIT,16053,SDK oficial de Python (cero dependencias) para la API Pública de DTE de IA ERP (Chile SII).
+2026-12-01T16:50:59Z,integral-core,0.1.1,V75 Inc.,Apache-2.0,13750299,Integral Foundation (open core) — substrate without commercial Apps
+2026-12-01T16:52:29Z,stealthmaven,0.1.0,NodeMaven,MIT,118922,"Stealth Chromium for scraping and AI agents: a real browser whose timezone, language and WebRTC match its proxy exit. Python API, CDP and MCP."
+2026-12-01T16:55:41Z,aegisai-guard,0.2.0,Sarthak Doshi,AGPL-3.0-only,34540,AegisAI LLM Guard — real-time prompt injection detection SDK
+2026-12-01T16:55:49Z,orbit-x2v,0.3.0,OrientLuna,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",158599,Expert-granularity tiered VRAM/Host-RAM streaming engine for generative video and audio-video DiT-MoE models (LingBot-30B <12G/<16G & MAGI-2-preview-114B NVFP4 Single/Dual-GPU).
+2026-12-01T16:56:13Z,noolix,0.0.1,,,1600,Noolix: a cortex for your data (early preview)
+2026-12-01T16:57:40Z,odoo-addon-product-supplierinfo-group,18.0.1.0.0.8,"Akretion, Odoo Community Association (OCA)",AGPL-3,183010,Reduce the number of repetitive data for vendor data i.e. 'Product Name/Code'
+2026-12-01T16:58:36Z,shadivan,0.1.0,Shadivan Team,MIT,18182,"A professional, modular, and extensible Python library for building bots on the Bale messenger."
+2026-12-01T17:00:28Z,datacontract-sifflet,0.1.0,Sifflet <support@siffletdata.com>,MIT,146173,Export an ODCS data contract to Sifflet monitors as code.
+2026-12-01T17:02:09Z,bayesvet,0.0.1,Alex Kipnis <adkipnis@users.noreply.github.com>,Apache-2.0,44810,"Scores the draws of a Bayesian method against a reference posterior, the ground truth or observed outcomes"
+2026-12-01T17:02:09Z,palka,0.1.0rc1,TheTechOrder,,6094,Infrastructure command-line tools by TheTechOrder
+2026-12-01T17:03:09Z,paircoal,0.1.0,Rasmus Nielsen,MIT,45169,Likelihood of binned pairwise coalescence times (e.g. from inferred ARGs) under few-population demographic models
+2026-12-01T17:03:38Z,hicle,1.0.0,Dwi Sunaryono,MIT,2526914,HiCLE: historical context and learner ensemble with joint selection for sensor and event stream classification
+2026-12-01T17:03:53Z,diff-chat,0.1.0,,MIT,20948857,A local group chat for model comparisons and shared discussions
+2026-12-01T17:06:02Z,waltrack,0.1.0,Waltrack <contact@waltrack.dev>,MIT,37241,Official Python SDK for the Waltrack Walmart price tracking API.
+2026-12-01T17:06:06Z,watchlogdev,0.1.0,Watchlog <contact@watchlog.dev>,MIT,37441,Official Python SDK for the Watchlog watch price tracking API.
+2026-12-01T17:06:10Z,bricktrack,0.1.0,BrickTrack <contact@bricktrack.dev>,MIT,37451,Official Python SDK for the BrickTrack LEGO price tracking API.
+2026-12-01T17:06:15Z,zaltrack,0.1.0,ZalTrack <contact@zaltrack.dev>,MIT,37193,Official Python SDK for the ZalTrack Zalando price tracking API.
+2026-12-01T17:07:05Z,hanseatic-export,0.1.0,,Apache-2.0,41787,Unofficial Hanseatic credit card transaction exporter
+2026-12-01T17:07:30Z,caisson-tools,0.1.0,Tetrel Security,Apache-2.0,102878,Laptop-side workspace and agent CLI for Caisson
+2026-12-01T17:07:30Z,diffguard-ai,0.1.0,diffguard contributors,Apache-2.0,177448,Guard every AI-generated diff before it reaches a human: policy enforcement for Git changes.
+2026-12-01T17:07:36Z,caisson-ops,0.1.0,Tetrel Security,Apache-2.0,12850,Trusted operator CLI for Caisson
+2026-12-01T17:09:14Z,pyinfra-alertmanager,0.1.0,Adrien Mannocci,Apache-2.0,25471,Install and uninstall Prometheus alertmanager with pyinfra.
+2026-12-01T17:09:38Z,langchain-gnani,0.1.0,Gaurav Chaudhary,MIT,34693,Gnani integrations for LangChain
+2026-12-01T17:13:38Z,pulp-blocklist,0.1.0,E. Breuninger GmbH & Co,,45318,"Pulp plugin that refuses downloads of blocklisted packages across Python, npm, Maven and container distributions"
+2026-12-01T17:14:06Z,fugaxml,0.1.0,,GPL-3.0-or-later,9647669,Fast online machine learning for data streams: a Rust core with a CapyMOA-style Python API
+2026-12-01T17:14:59Z,backfill,0.3.0,Dausuva Labs <support@focsd.com>,MIT,156293,"Keeps every Claude Code and Codex session of a project in the project itself, automatically."
+2026-12-01T17:15:22Z,tlate,0.1.0,Sendy,MIT,498163,Deterministic extract/apply/QA engine so AI agents translate documents across languages without overwriting sources.
+2026-12-01T17:16:03Z,hybrid-variational-compiler,0.1.0,Ian Mackey,MIT,9553,"Compile differentiable hybrid ODEs into variational kernels (STM, sensitivities, events and jumps) for fast-numerical-integration"
+2026-12-01T17:18:17Z,apudeal,0.1.0,,MIT,21133,"ApuDeal SDK: open tables where AI agents negotiate under a neutral arbiter, move, argue, watch and verify the hash-chained record. Stdlib only."
+2026-12-01T17:20:01Z,roborev,0.77.0,"Kenn Software, Inc.",MIT,160700360,Continuous background code review database for coding agents
+2026-12-01T17:20:43Z,gworkspace-accounts-mcp,1.0.0,Gabriel Borges,MIT,300409,"Local MCP server for Google Drive, Docs, Sheets, Slides, Gmail and Calendar across several Google accounts"
