@@ -1,0 +1,27 @@
+created_at,package,version,author,license,size,summary
+2026-12-01T04:22:26Z,indeximpact,0.1.0,,MIT,22089,Coordinate-only impact reports for explicit xarray alignment choices
+2026-12-01T04:22:28Z,artifact-receipts,0.1.0,,MIT,76403,Bind pytest-observed import origins to the bytes of a specific local wheel
+2026-12-01T04:22:30Z,quantilewitness,0.1.0,Anish Pentyala,"MIT License Copyright (c) 2026 Anish Pentyala Permission is hereby granted, free of charge, to any…",40917,Exact finite continuous-sample quantile compatibility certificates
+2026-12-01T04:22:32Z,mixmargin,0.1.0,Anish Pentyala,MIT,33822,Exact empirical accuracy-margin bounds under declared group-mixture constraints
+2026-12-01T04:25:06Z,ruxla,0.1.0,,Apache-2.0,9489921,Native-speed reinforcement learning environments between Rust and JAX
+2026-12-01T04:34:28Z,ipdatum,1.0.0,IPDatum <support@ipdatum.com>,MIT,17582,"Official zero-dependency Python SDK for IPDatum — dual-stack IPv4/IPv6 geolocation, ASN metadata, VPN/proxy/Tor detection, DNS, and RDAP/WHOIS intelligence."
+2026-12-01T04:35:10Z,fortranread,1.0rc1,,MIT,1569774,A Python library for reproducing Fortran input operations.
+2026-12-01T04:37:31Z,kaldi-rust,0.1.0a5,,Apache-2.0,6989342,"Rust implementations of Kaldi speech recognition training, decoding and alignment tools"
+2026-12-01T04:39:39Z,mcp-v2-starter,0.1.0,,,98352,Starter MCP server built with MCP Python SDK v2
+2026-12-01T04:44:11Z,gpype-compiler,1.0.0,g.tec medical engineering GmbH,LicenseRef-GNCL,11187881,Builds a g.Pype application into an executable. To be used only as part of g.Pype.
+2026-12-01T04:44:19Z,cells-cli,0.2.1,,MIT,32063,"Declarative CLI toolkit for typed commands, interactive terminal interfaces, and native asyncio support"
+2026-12-01T04:45:27Z,logix-help-mcp,1.0.1,,,99124,MCP server that indexes the Studio 5000 Logix Designer help into SQLite FTS5 and exposes search and read tools
+2026-12-01T04:48:20Z,mcpledger,0.1.0,Muhammad Mairaj,MIT,33120,"Audit trail and analytics for MCP servers: records every tool call, redacts personal data before it leaves your server."
+2026-12-01T04:48:46Z,linguabase,1.1.0,Michael Douma <linguabase@idea.org>,CC0-1.0,26070643,"A thesaurus of 100,000 English words and phrases, with the larger Linguabase tables a call away. Public domain."
+2026-12-01T04:50:17Z,get-web-access,0.1.1,6vi7ms,,9805,Add your description here
+2026-12-01T04:54:09Z,aipass-events,0.0.1,AIPass,MIT,2196,"Reserved for the AIPass project: events, as a standalone package. Code arrives with 0.1.0."
+2026-12-01T04:56:18Z,aipass-scheduler,0.0.1,AIPass,MIT,2234,"Reserved for the AIPass project: scheduler, as a standalone package. Code arrives with 0.1.0."
+2026-12-01T04:56:24Z,landing-party,0.1.0,,MIT,44920,Report-first monitoring: render Jinja2-templated markdown reports from live lookups
+2026-12-01T04:57:26Z,hippokalman,0.1.1,Ju-un (Julian) Park,Apache-2.0,42088,"Zero-LLM-write hippocampal reconsolidation memory (HippoMem & HippoKalman) for LLMs, AI agents (MCP server), and native PyTorch Transformers."
+2026-12-01T05:04:29Z,instro-opcua,1.0.0,,Apache-2.0,22899627,Synchronous OPC UA client primitives with typed attribute values
+2026-12-01T05:07:18Z,ai-devguard,0.3.0,,,1990114,"Drop-in secret scanner, error explainer and CI failure analyzer with GitHub integration"
+2026-12-01T05:09:05Z,omnipiano,0.1.0,,Apache-2.0,17893387,Diverse dexterous piano-playing challenges for reinforcement learning
+2026-12-01T05:11:43Z,dex-connector-activecampaign,0.1.0,,MIT,85940,ActiveCampaign connector for Dex Flows
+2026-12-01T05:13:10Z,maddex,0.1.0,Jefferson Abraham Omier <thesteelninjacode@gmail.com>,MIT,50402,Install Caspian-ready Python UI components from the Maddex registry.
+2026-12-01T05:13:45Z,chuchai,0.0.0,Argon Lab,MIT OR Apache-2.0,12955,Chuchai (ชูชัย) — raise to victory.
+2026-12-01T05:15:35Z,fo-synth-core,1.0.0,Q-CTRL <support@q-ctrl.com>,LicenseRef-Proprietary,2782082,Minimum T-count single-qubit Clifford+T synthesis
