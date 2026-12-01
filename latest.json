@@ -1,20 +1,41 @@
 {
   "list": {
-    "count": 57,
-    "from": "2026-12-01T19:20:23.270485Z",
-    "path": "data/new-packages-2026-12-01T20-19-12-049449Z.csv",
-    "to": "2026-12-01T20:19:12.049449Z"
+    "count": 51,
+    "from": "2026-12-01T20:19:12.049449Z",
+    "path": "data/new-packages-2026-12-01T21-20-28-983519Z.csv",
+    "to": "2026-12-01T21:20:28.983519Z"
   },
   "pending": [
     {
-      "attempts": 4,
-      "created_at": "2026-12-01T16:46:46Z",
-      "package": "ps-discovery",
-      "since": "2026-12-01T16:19:05.872781Z",
+      "attempts": 1,
+      "created_at": "2026-12-01T21:01:59Z",
+      "package": "apache-airflow-providers-hamilton",
+      "since": "2026-12-01T20:19:12.049449Z",
+      "version": null
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-01T20:52:29Z",
+      "package": "gradio_components",
+      "since": "2026-12-01T20:19:12.049449Z",
+      "version": null
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-01T20:25:39Z",
+      "package": "pennylane2",
+      "since": "2026-12-01T20:19:12.049449Z",
+      "version": "0.0.0"
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-01T21:03:23Z",
+      "package": "streamcast-client",
+      "since": "2026-12-01T20:19:12.049449Z",
       "version": null
     }
   ],
-  "serial": 44445553,
+  "serial": 44448024,
   "source_truncated": false,
-  "window": "2026-12-01T20:19:12.049449Z"
+  "window": "2026-12-01T21:20:28.983519Z"
 }

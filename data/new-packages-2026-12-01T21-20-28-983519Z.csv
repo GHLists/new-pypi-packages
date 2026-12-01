@@ -1,0 +1,52 @@
+created_at,package,version,author,license,size,summary
+2026-12-01T20:20:05Z,chocolate-ice-cream,0.1.0,,,14573,"8 AIML lab programs you can show, copy or save"
+2026-12-01T20:20:53Z,cloud-keepalive-mcp,1.0.2,Anand Tripathi <anandtripathiiiofficial@gmail.com>,MIT,28840,"Universal MCP server and CLI tool that keeps Render, Fly.io, Glitch, Koyeb, Railway, and Vercel apps awake without burning free-tier quotas."
+2026-12-01T20:22:05Z,placecontext,0.3.0,PlaceContext,MIT,27325,Code-first jobs and workflows for PlaceContext
+2026-12-01T20:24:51Z,exprcore,0.0.1,Tilo Reneau-Cardoso,BSD-3-Clause,1564610,An early prototype of a symbolic manipulation core for computer algebra
+2026-12-01T20:25:05Z,anoscore,0.1.0,foretide,MIT,240967,Quantile-forecast anomaly scoring for multivariate time series
+2026-12-01T20:27:32Z,hrns-tui,0.0.30,,MIT,41079108,Native Ratatui client for Agent Client Protocol
+2026-12-01T20:28:50Z,tencoin,0.2.0,Tencoin Development Team,MIT,619784,"Python SDK for the Tencoin network: full node, P2P and JSON-RPC."
+2026-12-01T20:29:42Z,loop-ai-data,2026.12.1,,MIT AND CC-BY-4.0,179076,"Official LLM API prices and AI subscription plans as data, with a few lookup and cost helpers."
+2026-12-01T20:33:12Z,dissident,0.2.0,Ashwin Sreedhar,MIT,323577,"Reproducible bf16 refusal-direction abliteration, mechanistic verification, and local safety evaluation"
+2026-12-01T20:34:29Z,gateoracle,0.4.0,Sarosh Quraishi,MIT,155322,Runtime authorization test harness for AI agents
+2026-12-01T20:36:51Z,solarview,1.0.0,,Beerware,100211,"Real-time SolarEdge inverter and battery monitoring desktop app: Modbus TCP, live charts, no cloud required"
+2026-12-01T20:36:53Z,solveDaCube,1.0.0,,"MIT License Copyright (c) 2025 Daneyand Permission is hereby granted, free of charge, to any person…",61275,An interactive ASCII terminal Rubik's Cube solver — From the minds of IBM Bob & Daneyand
+2026-12-01T20:39:51Z,aind-diagnostics,0.2.0,Allen Institute for Neural Dynamics,MIT,140595,Structured diagnostics for scientific data processing
+2026-12-01T20:40:34Z,pqc-sweep,0.2.0,James Balderson,Apache-2.0,92588,"Config-time PQC sweep for Python data pipelines: taint-tracked CBOM, DDL migration, ML-KEM-768 envelope rewrite."
+2026-12-01T20:40:58Z,toolpreflight,0.1.0,Open Source Contributors,MIT,51646,"Zero-dependency pre-flight linter, token auditor, cross-provider schema checker, and live stdio smoke-tester for MCP servers and AI agent tools."
+2026-12-01T20:41:35Z,arvin,0.2.1,,MIT,2282299,"A staged cutoff for agent runs, where a run keeps its tools, budget, and sandbox only while it keeps proving progress. Three triggers move the stage, an operator pull, a budget ceiling, and missed pr…"
+2026-12-01T20:47:38Z,cliha,1.0.0rc1,Pavel Kulyov <kulyov.pavel@gmail.com>,MIT,109256,CLIck Hybrid Autocompletion
+2026-12-01T20:50:36Z,keras-tensorc,0.1.0,,,22259,Experimental Keras backend powered by TensorC
+2026-12-01T20:52:03Z,anka-ontologia-mercado,2026.12.2,Anka Tech,Apache-2.0,536504,Servidor MCP da Anka Ontologia de Mercado
+2026-12-01T20:54:13Z,conqrd,0.1.0,,Apache-2.0,47026,Standardizes clinical measurements and observations with heterogeneous formats
+2026-12-01T20:56:12Z,cursemx,0.1.0,,Apache-2.0,26447,Typed transactional email messages and templates for CurseMX Relay
+2026-12-01T20:57:30Z,calorie-api,0.1.0,BusyBody FIT LTD,MIT,32569,"Calorie API client for Python. Nutrition API for food search, barcode lookup, nutrient data, macro targets, portions and recipe nutrition across 6.8M+ foods."
+2026-12-01T20:58:17Z,tokenspeed-mooncake-rocm,0.0.0,lightseek-bot,CC0-1.0,2043,Placeholder distribution; no runtime implementation.
+2026-12-01T20:58:18Z,tokenspeed-mooncake-npu,0.0.0,lightseek-bot,CC0-1.0,2029,Placeholder distribution; no runtime implementation.
+2026-12-01T20:58:28Z,pymol-hyperpowers,0.2.0,,,139026,MCP server and PyMOL plugin that let agents control any open PyMOL session.
+2026-12-01T21:00:36Z,markdotserver,0.1.1,Alexey Agafonov <128855676+lucir13@users.noreply.github.com>,MIT,101007,"Lightweight, read-only HTTP viewer for Markdown and Graphviz documentation"
+2026-12-01T21:03:18Z,interlude-sdk,0.2.0,,MIT,46440,"Official Python SDK for Interlude: tables, storage, end users and projects"
+2026-12-01T21:03:35Z,healthsql,0.1.2,dkBuilds LLC <contact@dkbuilds.co>,MIT,38376,Apple Health as a local SQLite database for AI agents: query it with SQL from a shell or over MCP. Reads the files the HealthSQL iPhone app writes to iCloud Drive.
+2026-12-01T21:06:19Z,pyvista-vector,0.1.0,The PyVista developers <info@pyvista.org>,MIT,3575976,Export 3D PyVista meshes and scalar contours to compact pure-vector SVG and PDF.
+2026-12-01T21:07:23Z,gastarbeiter,0.0.1,Gastarbeiter,MIT,3914,Reserved name for the official Gastarbeiter SDK. Does nothing yet.
+2026-12-01T21:07:33Z,argus-leaks,0.1.0,,,8606,"Git geçmişinde unutulmuş API anahtarlarını ve şifreleri bulan, hâlâ aktif olup olmadığını gösteren güvenlik aracı"
+2026-12-01T21:07:56Z,autoslide,0.1.0,NablaChem,MIT,182603,"Presentation slides and posters in markdown, rendered to PDF via LaTeX Beamer"
+2026-12-01T21:08:33Z,rankzero,0.0.0,Warmwind,,1493,Reserved for an upcoming Warmwind project.
+2026-12-01T21:09:25Z,znepro,1.0.4,ZNEPro <info@znepro.com>,Apache-2.0,1311748,Official Python client and multi-hardware calibration SDK for ZNEPro
+2026-12-01T21:09:26Z,types-boto3-assurance,1.44.17,Vlad Emelianov <vlad.emelianov.nz@gmail.com>,MIT,101684,Type annotations for boto3 Assurance 1.44.17 service generated with mypy-boto3-builder 8.12.0
+2026-12-01T21:09:33Z,types-boto3-context,1.44.17,Vlad Emelianov <vlad.emelianov.nz@gmail.com>,MIT,86246,Type annotations for boto3 Context 1.44.17 service generated with mypy-boto3-builder 8.12.0
+2026-12-01T21:10:33Z,doxtr-theme-solarized,0.1.0,Jens Frey,,1626380,"Solarized Light & Dark color-scheme brand specification for Doxtr (altercation/solarized palette, IBM Plex typography, and multi-renderer orchestration on Aubergine layouts)."
+2026-12-01T21:10:40Z,svkt-viewer,0.1.1,Stefan van Kessel,MIT AND Zlib AND Apache-2.0,4400962,"SVKT trace viewer (svkt_viewer) and command-line tool (svkt), prebuilt for Windows and Linux"
+2026-12-01T21:10:49Z,superdex-recorder-fp64,1.1.0,SuperDex Team,Apache-2.0,26476731,FP64 recorder extension for SuperDex
+2026-12-01T21:10:55Z,superdex-recorder,1.1.0,SuperDex Team,Apache-2.0,26514445,Episode recording to Rerun RRD files for SuperDex
+2026-12-01T21:11:24Z,thermoidp,0.1.0,Chimdindu Denalex Orakwue,MIT,85766,Zero-parameter statistical-mechanical free-energy scoring and zero-shot pLM fusion for intrinsically disordered proteins and amyloid nucleation.
+2026-12-01T21:11:33Z,thermoab,0.1.0,Chimdindu Denalex Orakwue,MIT,74293,First-principles 1D/3D biophysical and physics-gated developability engine for therapeutic antibodies.
+2026-12-01T21:11:37Z,knodes,0.1.0,,MIT,51819,Network oriented detection and selection of key nodes.
+2026-12-01T21:13:03Z,cohere-datacircle,0.1.0,,MIT,29253,Four tools for Cohere's Python SDK on the Datacircle API: find the best GTM APIs
+2026-12-01T21:13:10Z,ojas,1.2.1,Logan Schmidt,CC0-1.0,159788,"A local decision engine: a fast, honest yes, no, or label, with its confidence, on any machine."
+2026-12-01T21:13:12Z,baseten-loops-wire-types,0.1.0,,,2166316,"The Baseten Loops wire types, backed by the Rust loops-wire-types crate"
+2026-12-01T21:13:48Z,uppercut-ps2-disc-logo,1.0.0,Uppercut Labs <packages@uppercut-labs.com>,MIT,12482,"Read, check and write the PlayStation 2 boot logo that a licensed PS2 disc stores, encrypted with its serial's key, in sectors 0-11."
+2026-12-01T21:14:31Z,pretix-orderchangelog,0.1.0,et15 <et15@users.noreply.github.com>,Apache-2.0,68161,Readable detail changes and staff notes in the order history
+2026-12-01T21:14:31Z,thermoidp-rs,0.1.0,Chimdindu Denalex Orakwue,MIT,1781530,Native Rust statistical-mechanical accelerator and CALVADOS-2 coarse-grained Langevin MD/FEP engine for ThermoIDP.
+2026-12-01T21:16:30Z,csrsrs,0.1.0rc2,Taylor Denouden <taylor.denouden@hakai.org>,MIT,21083744,"ITRF/NAD83CSRS coordinate transforms in Python, backed by Rust and PROJ"
+2026-12-01T21:18:46Z,thermorna-rs,0.1.0,Chimdindu Denalex Orakwue,MIT,1643469,"Pure-Rust Turner-2004 7-state RNA partition-function engine, cold-chain hydrolysis model, and Pareto mRNA codon designer."
