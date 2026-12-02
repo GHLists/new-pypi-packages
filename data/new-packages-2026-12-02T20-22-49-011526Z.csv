@@ -1,0 +1,66 @@
+created_at,package,version,author,license,size,summary
+2026-12-02T19:20:07Z,kill-watchdog,1.0.0,Your Name,MIT,10357,"Watchdog, который отслеживает процессы и завершает их при обнаружении"
+2026-12-02T19:20:19Z,proxyrack,0.1.1,Michel Ace,MIT,57522,API wrapper and CLI client for the Proxyrack proxy service
+2026-12-02T19:22:59Z,runpod-llm-starter,0.1.0,Kevin Cherry,MIT,954921,Deploy a private LLM on RunPod and manage it from a desktop console.
+2026-12-02T19:23:13Z,leafant,0.2.0a1,,,1018619,Leaf Ant Flash by PlutoAI - lightweight typed decisions with adaptive option-set attention
+2026-12-02T19:23:34Z,volkom-mesh,0.1.0,Volkom,Apache-2.0,103595,"Command line for Volkom Mesh: runs, failures, AI spend, alerts, agents, workflows, keys and people of your workspace."
+2026-12-02T19:24:14Z,tinca-tag,0.1.0,Auri Labs <hello@aurilabs.tech>,Apache-2.0,71605,"Scan-to-connect QR codes for ROS 2 robots, for the Tinca app."
+2026-12-02T19:25:26Z,bowtie-mcp,0.2.0,,MIT,170362,"MCP server for Bowtie: deploy a controller in your own cloud, connect a computer, and manage who can reach what"
+2026-12-02T19:25:55Z,popmix,1.0.0,Alaina Hardie,MIT AND BSD-3-Clause,13579361,Population genetics F-statistics and admixture analysis toolkit
+2026-12-02T19:26:19Z,divan-cli,0.2.2,Tim Nunamaker,Apache-2.0,162520,Search and write several markdown knowledge-base repos from one command.
+2026-12-02T19:27:22Z,romeways-nats-queue,0.1.1,Marco Sievers de Almeida Ximit Gaia <im.ximit@gmail.com>,Apache-2.0,10038,NATS JetStream queue connector for romeways
+2026-12-02T19:28:39Z,proxy302,0.1.0,Proxy302,MIT,45587,"Official Proxy302 SDK for Python: add residential proxies to your own product (accounts, prices, dynamic proxies, static IPs, renewals, usage)."
+2026-12-02T19:29:12Z,blip-outpost,1.0.0,Stefan Lüthi,MIT,160430,"Send the traces, logs and actions of your target to blip from a Python script"
+2026-12-02T19:29:23Z,django-datacircle,0.1.0,,MIT,25299,Datacircle's open API in a Django project: find the best go-to-market (GTM) APIs
+2026-12-02T19:31:47Z,tiltas,0.1.1,,MIT,41036686,"Put one program on a Tiltas private Network: serve, and call Devices and Services by name, without the app or root."
+2026-12-02T19:33:02Z,highpairformer,0.2.0,,Apache-2.0,221087,"Drop-in Apple Silicon Metal/MLX replacement for cuEquivariance triangle operations across JAX, PyTorch, and MLX."
+2026-12-02T19:33:34Z,spine-prod,1.0.0,DeepLearnPhysics Collaboration,MIT,1784858,SPINE production configuration and HPC workflow orchestration
+2026-12-02T19:35:13Z,urun-pipecat,0.1.0,"Urun Platform, Inc","BSD 2-Clause License Copyright (c) 2026, Urun Platform, Inc Redistribution and use in source and bi…",285287,"uRun LLM, speech-to-text, and speech-synthesis services for Pipecat — OpenAI-compatible chat completions with reasoning streamed as thought frames, realtime transcription, and speech synthesis on the…"
+2026-12-02T19:35:23Z,urun-livekit,0.1.0,"Urun Platform, Inc","BSD 2-Clause License Copyright (c) 2026, Urun Platform, Inc Redistribution and use in source and bi…",90368,uRun realtime voice models and streaming speech-to-text for LiveKit Agents
+2026-12-02T19:40:46Z,odt2xml,1.1.0,marc <vandenbossche.marc@hotmail.com>,,701859,Add your description here
+2026-12-02T19:42:27Z,smolagents-kosa8,0.1.0,kosa8,MIT,20757,kosa8 Cloud microVM sandboxes as a remote Python executor for Hugging Face smolagents
+2026-12-02T19:43:17Z,crewai-kosa8,0.1.0,kosa8,MIT,30025,"kosa8 Cloud microVM sandboxes as CrewAI tools: shell exec, Python and files"
+2026-12-02T19:43:25Z,mentat-wiki,0.1.1,,MIT,181283,"Project continuity for LLM coding agents, kept in a local Markdown wiki."
+2026-12-02T19:43:39Z,agent-framework-kosa8,0.1.0,kosa8,MIT,41519,"kosa8 Cloud microVM sandboxes for Microsoft Agent Framework: a ShellExecutor plus shell, Python and file tools"
+2026-12-02T19:44:40Z,lunad,0.2.0,"""Luna Space Ltd."" <info@lunaspace.eu>",MPL-2.0,1437662,"lunad: forward-mode automatic differentiation by dual numbers, in C++ (host and CUDA) and Python"
+2026-12-02T19:45:58Z,miniinfer-engine,0.1.0,,Apache-2.0,298082,GPU-first Qwen2.5 inference with replica-local scheduling
+2026-12-02T19:46:00Z,fixtureodds,0.1.0,FixtureOdds,MIT,32149,"Official Python client for the FixtureOdds API: football stat-market odds (fouls, offsides, shots, corners, cards) and their price history."
+2026-12-02T19:47:06Z,rhs,0.0.2,Patrick Holthaus <patrick.holthaus@googlemail.com>,BSD-2-Clause,14420,Sensor poll using REST API
+2026-12-02T19:47:22Z,ledgerclean,3.0.0,LedgerClean Studio,MIT,2177,"Deterministic offline bank CSV/OFX running-balance verifier, deduplicator, and SaaS spend normalizer."
+2026-12-02T19:47:23Z,payout-reconciler,3.0.0,LedgerClean Studio,MIT,1476,"3-pass Stripe, Shopify, PayPal, and Polar.sh payout-to-bank CSV deposit reconciliation CLI."
+2026-12-02T19:48:11Z,sanitism,0.1.0,Chase Yakaboski,MIT,39837,"One repository for a paper, its talks and what they share: `uvx sanitism init` sets up document-sanity and presentation-sanity side by side, with a shared manifest both import from."
+2026-12-02T19:48:14Z,ktdata,0.0.0,Andreas V. Copan,MIT,6594,
+2026-12-02T19:50:12Z,cinema-shared-core,0.1.0,,,30575,
+2026-12-02T19:52:33Z,flask-datacircle,0.1.0,,MIT,26669,Datacircle's open API in a Flask app: find the best go-to-market (GTM) APIs
+2026-12-02T19:52:39Z,mcp-intent,0.1.0,Vindler Solutions <contact@vindler.solutions>,Apache-2.0,260604,Intent-first entry tool and intent analytics for MCP servers
+2026-12-02T19:57:12Z,pycontainer-build,0.4.0,pycontainer contributors,MIT,925645,"Experimental .NET-style native OCI image builder for Python projects (no Docker daemon, no Dockerfile)."
+2026-12-02T19:57:23Z,unhoard-cli,0.1.0,deven367,MIT,207130,"Unhoard your Notion Twitter/X bookmarks — Readwise-style daily review dashboard, Fri-Sat-Sun push email digest, >30m video summaries, and local MCP server"
+2026-12-02T19:57:32Z,adsspy,0.1.0,AdsSpy Contributors,MIT,16222,See what ads your competitors run on Meta: official Ad Library API client + competitor analysis in pure Python.
+2026-12-02T19:58:28Z,variantgate,0.9.0,,MIT,99818,Ask a person before your agent acts: a small client and a command-line tool for the VariantGate approvals API.
+2026-12-02T19:59:49Z,prontuno,0.1.0,Prontuno Team <support@prontuno.com>,MIT,79284,Official Python SDK for the Prontuno email API
+2026-12-02T20:02:07Z,openenv-kosa8,0.1.0,kosa8,MIT,34602,kosa8 Cloud microVM sandboxes as an OpenEnv container provider: run OpenEnv environment servers for RL
+2026-12-02T20:02:45Z,bkp-registry-client,0.11.0,AIBS Informatics Group,LicenseRef-Allen-Institute-Software-License,1075348,Typed Python client for the Brain Knowledge Platform (BKP) Registry GraphQL service.
+2026-12-02T20:02:58Z,bitfinex-api,0.0.3,Murabei Data Science,BSD-3-Clause License,51604,Python API to interact with Bitfinex endpoints
+2026-12-02T20:04:16Z,abbas-booklib,0.1,,,2967,
+2026-12-02T20:05:25Z,minigraph-book,0.1.0,Stefano Bragaglia,MIT,144287,"A small property-graph database in pure Python, built one subsystem at a time in an accompanying book"
+2026-12-02T20:05:31Z,odcr-teradata,0.5.0,"sulfibashy, odcr contributors",Apache-2.0,2909,odcr connector for Teradata Vantage: installs odcr with the teradata driver.
+2026-12-02T20:05:44Z,odcr-kafka,0.5.0,"sulfibashy, odcr contributors",Apache-2.0,2873,odcr connector for Apache Kafka: installs odcr with the kafka driver.
+2026-12-02T20:05:52Z,odcr-eventhubs,0.5.0,"sulfibashy, odcr contributors",Apache-2.0,2934,odcr connector for Azure Event Hubs: installs odcr with the eventhubs driver.
+2026-12-02T20:06:16Z,temporal-specstream,0.1.0,SpecStream <support@specstream.ai>,MIT,18501,"SpecStream for Temporal: live web search and page reading as durable Activities, in one Plugin."
+2026-12-02T20:06:19Z,specstream-claude-browser,0.1.0,SpecStream <support@specstream.ai>,BSD-2-Clause,28303,A driver for the browser toolset of the Claude SDK that runs on SpecStream browser sessions.
+2026-12-02T20:06:21Z,specstream-claude-toolset,0.1.0,SpecStream <support@specstream.ai>,BSD-2-Clause,39289,"A SpecStream driver for the Claude SDK's browser toolset: Claude works in a real browser that SpecStream hosts, at $0.10 an hour."
+2026-12-02T20:06:23Z,autotherm,0.0.0,Andreas V. Copan,MIT,6673,
+2026-12-02T20:06:25Z,llvm-cov,23.1.6,The LLVM project,Apache-2.0 WITH LLVM-exception,24424602,"llvm-cov and llvm-profdata, LLVM's code coverage tools, packaged as Python wheels"
+2026-12-02T20:06:40Z,pkgshield,0.0.0,CONQER Systems,LicenseRef-Proprietary,1788,Name reserved by CONQER Systems for an upcoming product. Not yet released.
+2026-12-02T20:06:41Z,swarmlock,0.0.0,CONQER Systems,LicenseRef-Proprietary,1786,Name reserved by CONQER Systems for an upcoming product. Not yet released.
+2026-12-02T20:08:19Z,cinema-shared-postgres,0.1.0,,,8106,
+2026-12-02T20:08:49Z,ssmdkmeans,1.1.0,Xiaohua Douglas Zhang <douglas.zhang@uky.edu>,MIT,107795,"SSMD k-means: discovering separable subgroups and their number, with a report (figure and tables) for your own data"
+2026-12-02T20:11:04Z,imbi-swarm,2.71.0,"""Gavin M. Roy"" <gavinr@aweber.com>",BSD-3-Clause,363074,Swarm engine: runs one workflow.toml definition for Imbi projects (ADR 0029)
+2026-12-02T20:12:43Z,gh-repopulse,1.0.0,efenlbnt,MIT,1154937,"Measure the pulse of any GitHub repository: activity metrics, health reports and AI summaries."
+2026-12-02T20:13:36Z,claveunica-sdk,0.1.0,,Apache-2.0,17573497,"Server-side ClaveÚnica authentication, implemented once in Rust"
+2026-12-02T20:17:21Z,foreglass-open-data-mcp,0.1.0,Comuvia LLC <info@comuvia.com>,MIT,16634,"Public read-only Model Context Protocol (MCP) server for ForeGlass direct-originator open economic datasets (DuckDB + Apache Parquet, zero API keys, zero FRED clickwrap)."
+2026-12-02T20:19:20Z,tm1py-extended,0.1.0,Cubewise CODE,MIT,84782,"TM1py TM1Service extras: config files, verbose TI errors, PAW OAuth sign-in and concurrent calls"
+2026-12-02T20:21:17Z,qlix,0.1.0,,MIT,458476,"CLI-centric Qlik Sense Engine API client, script manager, and declarative frontend DSL"
+2026-12-02T20:21:25Z,spendbrake,0.1.0,Grapine Intelligence <hello@grapine.ai>,MIT,4690,SpendBrake — runtime cost governance for AI agents
+2026-12-02T20:21:45Z,agent-spendbrake,0.1.0,Grapine Intelligence <hello@grapine.ai>,MIT,4971,Agent SpendBrake — agent-suite alias for runtime cost governance
+2026-12-02T20:22:44Z,meno-trader,0.1.0,Charles Costello,,4373,Quantitative Portfolio Management
