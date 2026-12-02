@@ -1,0 +1,50 @@
+created_at,package,version,author,license,size,summary
+2026-12-02T10:16:39Z,branch-sim-core,1.0.0,"Juho-Petteri Yliuntinen, Laura Jaakkola, Urho Niemelä, Ari-Antti Tervonen, Tapani Stylman",,51277,LUKE branching simulator core
+2026-12-02T10:19:50Z,wsldu,1.1.0,Koffi Joel,MIT,144204,"Find what fills your WSL disk, clean it up, and give the space back to Windows (compact ext4.vhdx)."
+2026-12-02T10:20:44Z,krantzy-project-utils,0.1.0,krantzy,MIT,6601,"Small, reusable helpers shared across krantzy's Python projects."
+2026-12-02T10:22:24Z,chargecheck,0.2.0,Martin Mahner <martin@mahner.org>,MIT,26728,Show what a USB-C charger negotiated with a Mac and what power actually arrives
+2026-12-02T10:26:02Z,skillstacklab,0.2.1,,MIT,281462,Measure how agent skills perform alone and in combination.
+2026-12-02T10:26:53Z,mediagist,3.0.0rc1,HongjieRen,MIT,488422,Evidence-grounded learning material from long videos
+2026-12-02T10:27:04Z,qq-bot-notifier,0.1.0,,,17134,Send QQ bot notifications and extract recipient OpenIDs.
+2026-12-02T10:28:15Z,pipecat-moses,0.1.0,Moses AI,BSD-2-Clause,32141,"Moses realtime speech-to-text (25 European languages) and text-to-speech for Pipecat: hosted in Germany, nothing stored."
+2026-12-02T10:28:32Z,ashare-hots,0.1.0,,,80030,Python SDK for aggregating A-share hot stock rankings across eight platforms
+2026-12-02T10:28:58Z,livekit-plugins-moses,0.1.0,Moses AI,Apache-2.0,35895,"Moses realtime speech-to-text (25 European languages) and text-to-speech for LiveKit Agents: hosted in Germany, nothing stored."
+2026-12-02T10:29:03Z,indar,1.1.0,Felipe Ponce-Vanegas,MIT AND (Apache-2.0 OR BSD-2-Clause),188873,Resources for the analysis of vibrations.
+2026-12-02T10:30:53Z,sendfern,0.1.1,Sendfern <support@sendfern.com>,MIT,16341,Official Python client for the Sendfern email API
+2026-12-02T10:31:28Z,hpilot,0.60.7,crzidea,,999038,Harness Pilot runs and verifies staged AI development workflows
+2026-12-02T10:33:01Z,protea-mv2,0.0.1,Memvid Inc.,Apache-2.0,51630972,"Offline fork of memvid-sdk 2.0.160 for Protea: no capacity tiers, tickets, control-plane calls or telemetry."
+2026-12-02T10:35:27Z,foxapis-haystack,0.1.0,,MIT,15220,"Haystack Toolset for FoxAPIs: sourced company, person, funding, layoff and executive-change records."
+2026-12-02T10:35:31Z,llama-index-tools-foxapis,0.1.0,,MIT,11773,"LlamaIndex tool spec for FoxAPIs: company, person, funding, layoff and executive-change records."
+2026-12-02T10:38:12Z,microsoft-copilot-studio-metadata-mcp,0.1.1,Tim Dries,MIT,991242,Ask any question about your Microsoft Copilot Studio agents: an MCP server that knows the Dataverse data model behind them.
+2026-12-02T10:40:08Z,jingra,0.0.0,Your Name <you@example.com>,,1136,Dummy jingra package for PyPI
+2026-12-02T10:41:29Z,whenthen,0.0.3,Thor Whalen,MIT,186116,"When a condition holds, then run a task: one light interface for one-off and recurring commands over the OS scheduler, made to be driven by AI agents."
+2026-12-02T10:43:51Z,tempergraph,0.7.1,Yevhenii Dubrovskyi,Apache-2.0,2536625,Tempered rails for AI workflows: an opinionated LangGraph-based workflow engine
+2026-12-02T10:43:55Z,textstat-ttlab,0.7.12.post1,"Shivam Bansal, Chaitanya Aggarwal",MIT,332592,textstat fork with German easy-word list
+2026-12-02T10:45:23Z,lfx-acedatacloud-minimax-h3,0.1.9,Ace Data Cloud <dev@acedata.cloud>,MIT,44418,MiniMax H3 by Ace Data Cloud: generation and same-task retrieval for Langflow
+2026-12-02T10:47:03Z,digitalhub-installer,0.16.1b4,"Fondazione Bruno Kessler <digitalhub@fbk.eu>, Matteo Martini <mmartini@fbk.eu>","Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",22552,Meta-package for installing the Digitalhub SDK and runtimes
+2026-12-02T10:47:16Z,lfx-acedatacloud-kling,0.1.9,Ace Data Cloud <dev@acedata.cloud>,MIT,43943,Kling by Ace Data Cloud: generation and same-task retrieval for Langflow
+2026-12-02T10:48:28Z,rbc-oxy,0.1.1,Panagiotis N. Chatzinikolaou,MIT,90033,"Mathematical models and simulations of erythrocyte oxygen metabolism, hemoglobin-oxygen dissociation, oxygen transport capacity, and capillary transit."
+2026-12-02T10:49:24Z,lfx-acedatacloud-midjourney,0.1.9,Ace Data Cloud <dev@acedata.cloud>,MIT,45019,Midjourney by Ace Data Cloud: generation and same-task retrieval for Langflow. Requires existing Midjourney API access.
+2026-12-02T10:49:49Z,swmod,0.0.1,Ruben Calje,MIT,533239,Couple lumped surface water network models with MODFLOW 6 via modflowapi and FloPy.
+2026-12-02T10:50:11Z,offgit,0.1.0,offgit contributors,MIT,202224,Versioned synchronization for files Git ignores.
+2026-12-02T10:50:31Z,pdf-invoice-extractor,0.1.0,,MIT,6106,"Python SDK for extracting structured JSON data from PDF invoices, receipts, and URLs via RapidAPI."
+2026-12-02T10:50:33Z,termrecall,0.1.0,,GPL-3.0-or-later,406979,Reopen saved coding conversations and captured terminal workspaces on Linux.
+2026-12-02T10:50:55Z,mmhsi,0.1.1,Jayant <jayant.07124@gmail.com>,Apache-2.0,78859,OpenMMLab-style Hyperspectral Imaging Toolbox based on MMEngine
+2026-12-02T10:52:49Z,email-lead-hygiene,0.1.0,,MIT,5266,"Python SDK for verifying emails, detecting typos, and cleaning B2B lead lists via RapidAPI."
+2026-12-02T10:57:22Z,msgine,1.0.0,,,25099,Python client for the MsGine messaging API
+2026-12-02T10:57:45Z,agent-memory-mini,0.2.0,Xylos Labs <hello@xyloslabs.com>,MIT,39485,"Tiny file-based session memory for coding agents: remember, recall, list, summarise. No server, no API key, no GPU."
+2026-12-02T10:58:06Z,llama-index-tools-acemusic-acedatacloud,0.2.0,Ace Data Cloud <dev@acedata.cloud>,MIT,11107,ACE Music by Ace Data Cloud: native LlamaIndex music generation and task retrieval tools
+2026-12-02T10:58:31Z,swishrjobs,0.1.0,,MIT,53308,"Buy a verified deliverable from SwishrJobs in one call: x402 payment, polling and framework adapters, no dependencies."
+2026-12-02T10:59:52Z,agno-photon,0.1.0,Photon,Apache-2.0,129434,"Photon messaging for Agno agents: iMessage, SMS, WhatsApp, email and Telegram tools, inbound replies, and an AgentOS interface."
+2026-12-02T11:01:43Z,fusion-channel,0.1.8,dahai80,Apache-2.0,177936,"Fusion-Channel — unified messaging channel access layer for the Fusion ecosystem (webhook verification, outbox, dedup, cards, identity mapping)"
+2026-12-02T11:02:16Z,polyg2p,0.1.0,,Apache-2.0,19324704,"Fast multilingual grapheme-to-phoneme for TTS (en, es, it, de in Rust; he, ru, yi routed), espeak-compatible output, Apache-2.0"
+2026-12-02T11:02:18Z,volumesource-magnetics-mcp,1.2.0,Volume Source Electronics <yhp@volumesz.com.cn>,MIT,95540,"Zero-dependency MCP server & deterministic DC/DC copper-loss/Isat inductor sizer for 1,447 Volume Source Electronics magnetic components + 812 verified cross-references"
+2026-12-02T11:03:20Z,dune-foamgrid,2.12.0.4,"Oliver Sander, Timo Koch and others",,65619,"Grid manager for one- and two-dimensional grids in a physical space of arbitrary dimension, including non-manifold grids such as networks and foams"
+2026-12-02T11:05:19Z,bikram-sambat-date,0.1.0,Asmit Dhakal <mail@asmitdhakal.com.np>,MIT,37358,"Bikram Sambat date, datetime, and calendar library for Python (BS 1970-2100), compatible with nepali-datetime."
+2026-12-02T11:06:13Z,microoflow,0.1.0,Avishek Sharma <avisheksharmacoder@gmail.com>,MIT,255545,Lightweight pure-Python visual workflow runtime and zero-bundler Studio for Pydantic nodes.
+2026-12-02T11:07:46Z,fuck-data-brokers,1.0.0.post202612021111,The fuck_data_brokers contributors,MIT,335899,"Make data brokers delete you: legal deletion letters, form help, reply reading and chasing. One file, no dependencies."
+2026-12-02T11:08:52Z,lima-plugin-webrtc,0.1.0,,,114238,H264/WebRTC video streaming plugin for the LimaCCDs Tango device server
+2026-12-02T11:09:09Z,mapping-scanhelper,0.1.0,,,14984,Base for the BLISS scan_helper called by the daiquiri imageviewer actors
+2026-12-02T11:13:24Z,kaleidoswap,0.17.0,KaleidoSwap,MIT,29904339,KaleidoSwap swap SDK — client-side atomic swaps (Boltz protocol)
+2026-12-02T11:17:07Z,tydo,0.1.0,ZiceWang,MIT,289367,Convert Typst documents to editable Word files with a conversion audit
+2026-12-02T11:20:38Z,tradebird-sdk,0.2.0,,MIT,2796783,Typed independent Tradebird Python SDK
