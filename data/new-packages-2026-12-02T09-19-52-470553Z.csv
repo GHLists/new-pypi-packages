@@ -1,0 +1,51 @@
+created_at,package,version,author,license,size,summary
+2026-12-02T08:21:34Z,repo-summary-mcp,0.1.0,Muhammad Luqman,MIT,14694,MCP server that gives AI assistants the context to summarize any public GitHub repo.
+2026-12-02T08:22:53Z,piyapi-langchain,0.1.1,PiyAPI Team <care.piyapi@outlook.com>,MIT,30746,LangChain VectorStore adapter for PiyAPI Memory
+2026-12-02T08:22:55Z,piyapi-langgraph,0.1.1,PiyAPI Team <care.piyapi@outlook.com>,MIT,40546,LangGraph long-term memory store (BaseStore) on PiyAPI memory files
+2026-12-02T08:22:56Z,piyapi-llamaindex,0.1.1,PiyAPI Team <care.piyapi@outlook.com>,MIT,28152,"LlamaIndex Memory block backed by PiyAPI (recall with /ask, store with conversation ingest)"
+2026-12-02T08:23:24Z,scholaros-paper-core,0.2.2,,,21988,"Offline paper computation for scholarOS: parse, cite, check"
+2026-12-02T08:23:38Z,mcp-server-pci-dss-compliance-assistant,1.1.0,Saeed Yari,Apache-2.0,487617,"Independent, community-maintained MCP server for checking code/configs and querying a locally built PCI DSS v4.0.1 knowledge base."
+2026-12-02T08:26:36Z,keyrings-systemd-creds,0.0.1,Andrew Udvare <audvare@gmail.com>,MIT,15388,Keyring backend for systemd service credentials.
+2026-12-02T08:27:18Z,feyn-sdk,0.1.1,Feyn <hello@feyn.ai>,Apache-2.0,105417,Python SDK for the Feyn platform: traces and scores (feyn.trace) and LoRA training (feyn.tune)
+2026-12-02T08:27:19Z,unreached,0.1.0,William Martin,MIT,33084041,"Find Python code that nothing reaches: unused functions, classes, methods, Protocol members, imports and more."
+2026-12-02T08:29:36Z,vexlari-proving-ground,0.1.0,VEXLARI Digital,Apache-2.0,301861,"Reproducible evaluation harness for agentic and embodied AI: run an agent against versioned suites, get a Scorecard."
+2026-12-02T08:29:37Z,quviz,0.0.1,Francisco Moreno Cano <francisco.moreno@uco.es>,,24882,Quick data visualization.
+2026-12-02T08:31:05Z,antarsight,0.0.1,The Antarsight Authors,MIT,5480,Antarsight command-line tools (early placeholder release).
+2026-12-02T08:31:12Z,langchain-pilldrops,0.1.0,,MIT,7351,PillDrops sandbox integration for Deep Agents
+2026-12-02T08:31:13Z,openai-agents-pilldrops,0.1.0,,MIT,12223,PillDrops sandboxes for the OpenAI Agents SDK
+2026-12-02T08:31:14Z,smolagents-pilldrops,0.1.1,,MIT,9834,PillDrops sandboxes for smolagents CodeAgent
+2026-12-02T08:31:49Z,openrois-adapter-mmdagent-ex,0.1.0.dev1,"Coarobo GK, OpenRoIS Community",Apache-2.0,52753,OpenRoIS adapter for MMDAgent-EX: RoIS components for a virtual avatar
+2026-12-02T08:32:04Z,cn-command-kit,0.1.0,GHOST,,11045,Computer Networks lab programs command line library
+2026-12-02T08:34:04Z,livingproof,2.2.8,,Apache-2.0,213688,Living Proof Labs command home for installed capability plugins
+2026-12-02T08:35:06Z,chartaudit,0.1.0,Anmol Adhikari <anmoladhikari03@gmail.com>,MIT,32085,"Catch misleading charts and misleading statistics: Tufte's lie factor and data-ink ratio for matplotlib, plus Anscombe-style checks on your data."
+2026-12-02T08:35:57Z,algoday,1.0.0,,,246244,"AlgoDay Market: build, test and upload your trading bot"
+2026-12-02T08:36:03Z,allmarkdown,0.0.2,Ayden Wang,AGPL-3.0-or-later,170252,"A CLI tool and Python library that converts docx, pdf, xlsx, xls, and txt files to Markdown, with heading-level inference from numbering and layout cues."
+2026-12-02T08:37:39Z,dhub-client,0.1.0a1,,Apache-2.0,42968,Upload datasets to a dataset-hub control plane
+2026-12-02T08:46:24Z,livingproof-capability-report,5.0.6,,Apache-2.0,16270191,Portable evidence and capability reports for Living Proof Labs
+2026-12-02T08:46:42Z,tradingmcp,1.0.0,Atila Ahmettaner,,137958,"MCP server that gives AI assistants market analysis: quotes, options, smart-money analysis, walk-forward backtests and news sentiment for stocks, crypto, FX and metals (13 tools)"
+2026-12-02T08:46:51Z,nex-heal-rs,0.2.0,,,5656521,
+2026-12-02T08:47:20Z,phishlens,0.1.0,Arpita Haque <arpitakaiser@gmail.com>,MIT,55575,"Explainable, offline phishing email analyzer: SPF/DKIM/DMARC, look-alike domains, link tricks, risky attachments and pressure language, with a plain-English risk report."
+2026-12-02T08:48:24Z,memquira,0.1.0,,Apache-2.0,42408,Python client for the Memquira memory API
+2026-12-02T08:51:02Z,cyclic-cypher-compressor,0.2.0,50shades0fGraei,MIT,12498,Universal keyboard cyclic cypher and side-by-side constant/moving alignment sum compressor.
+2026-12-02T08:51:36Z,prenomen,2.0.0,Olivier Philippe,MIT,118569,"Infer gender from a personal name, combining name-gender dictionaries with a language model."
+2026-12-02T08:51:59Z,setsig-sdk,1.0.0,setsig Developer Relations <dev@setsig.com>,Apache-2.0,27331,"Official Python SDK for setsig.com, Proof of Physical Presence and Verification Infrastructure"
+2026-12-02T08:53:15Z,camera-claim-audit,0.1.0,,MIT,18069,Offline static audit of documented local device image intake
+2026-12-02T08:53:24Z,printer-claim-audit,0.1.0,,MIT,20188,Static audit of local hardcopy job submission claims
+2026-12-02T08:53:32Z,speaker-claim-audit,0.1.0,,MIT,19503,Offline static audit of documented local sound emission
+2026-12-02T08:53:40Z,bluetooth-claim-audit,0.1.0,,MIT,18806,Offline static audit of wireless device documentation against source
+2026-12-02T08:55:11Z,leylinedb,0.1.0,,Apache-2.0,581241,Python client for the Leyline graph database API.
+2026-12-02T08:57:43Z,bytegigs-daraja,0.2.0,Daniel Giathi (ByteGigs Labs),Apache-2.0,40687,"A typed client for Safaricom's Daraja (M-PESA) API: STK Push, C2B, B2C, B2B, reversal, status, balance and Dynamic QR."
+2026-12-02T09:00:40Z,langchain-foxapis,1.0.0,,MIT,9245,"FoxAPIs people and company intelligence as LangChain tools: enrich a person, find a work email, search the UK company register."
+2026-12-02T09:01:53Z,geoannot,0.3.0,Anthony Larcher <anthony.larcher@univ-lemans.fr>,LGPL-3.0-or-later,374704,"Web viewer and annotation tool for raster landforms: draw, propose, review and export landform outlines on any GeoTIFF corpus"
+2026-12-02T09:02:32Z,example12344321,0.1.0,x,,4826,Example PyPI (Python Package Index) Package
+2026-12-02T09:03:57Z,simpsonscan,0.1.0,Anmol Adhikari <anmoladhikari03@gmail.com>,MIT,31130,Find Simpson's paradoxes hiding in your pandas data: trends and rates that reverse when you split the data into groups.
+2026-12-02T09:04:30Z,star-emoji,0.1.0,BinarKa,MIT,7753,A Python module for star-themed text graphics and fun facts about stars.
+2026-12-02T09:04:36Z,craftground-runtime-mc1165,0.1.0,,Copyright (c) 2023 All rights reserved.,515700,CraftGround Fabric mod runtime assets for Minecraft 1.16.5
+2026-12-02T09:06:52Z,curva-ai,0.1.0,Tarkova Private Limited,LicenseRef-Curva-Free-License,40876397,Typed decisions with calibrated probabilities from any LLM: Python client and bundled Curva server
+2026-12-02T09:08:31Z,vmfstream,0.1.0,Manuel Couto Pintos,Apache-2.0,438005,Online story discovery with a memory of von Mises-Fisher nodes: no training while it reads.
+2026-12-02T09:11:11Z,mcp_application,0.1.0,"""N.Sunny"" <n.sunny277@gmail.com>",,5321,An MCP whcih adds termincal capabilities to an agent
+2026-12-02T09:13:22Z,erato-mcp,0.2.4,Erato <dev@erato.hr>,MIT,52282,Erato MCP analytics SDK — Sentry-style tool-call observability with agent intent (context) capture.
+2026-12-02T09:15:37Z,azure-mgmt-monitoridentityaccess,0.0.0b1,Microsoft Corporation <azuresdkengsysadmins@microsoft.com>,MIT,3343,This package will be released in the near future. Stay tuned!
+2026-12-02T09:15:46Z,paname,0.0.1.dev0,"ANSSI, CNIL, Inria",MIT,521068,Assess self-conformity of ML models by running extraction techniques.
+2026-12-02T09:18:05Z,convenience-toolkit,0.0.1,Revision-Extra,MIT,131735,一组开箱即用的便利工具：文件变化检测、文件监听、响应式引擎、SQLite 连接池、有限状态机。
+2026-12-02T09:18:37Z,workspace-storage-guard,0.1.0,,MIT,26117,Local MCP server for checking workspace storage and reclaiming generated files
