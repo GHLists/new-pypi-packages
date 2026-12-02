@@ -1,0 +1,72 @@
+created_at,package,version,author,license,size,summary
+2026-12-02T15:23:04Z,solana-termux-bots,0.1.3,,MIT,15543,"Pure-Python Solana dip-sniper, DCA, copy-trading and trailing-stop bots for Android Termux and Linux (via Jupiter)"
+2026-12-02T15:23:11Z,capo-amplifygen3,0.1.0,,,799726,"Typed, async Python SDK for AWS Amplifygen3."
+2026-12-02T15:24:31Z,mcp-gate-proxy,0.2.2,Suyash Adhikari,"MIT License Copyright (c) 2026 Suyash Adhikari Permission is hereby granted, free of charge, to any…",603435,"Zero-trust, protocol-layer security reverse proxy and stdio sidecar for the Model Context Protocol (MCP)"
+2026-12-02T15:24:33Z,capo-apiportal,0.1.0,,,480056,"Typed, async Python SDK for AWS Apiportal."
+2026-12-02T15:25:55Z,tracing-logger,0.1.1,0xfe,MIT,2638530,"Thread-safe, asynchronous-friendly structured logger with a Rust core"
+2026-12-02T15:26:24Z,emojifics,0.3.0,,MIT,74470,Context-to-sign pictures: emoji-sized Unicode words from tags or short text.
+2026-12-02T15:29:18Z,topolab-tda,0.1.0,topolab <dev@topolab.ai>,MIT AND BSL-1.0,9820402,"Topological data analysis in Rust: persistent homology of Rips, alpha, Čech, Delaunay–Čech, witness, k-fold cover, ellipsoid, wing, box and cubical complexes, zigzag persistence, vineyards, two-param…"
+2026-12-02T15:29:31Z,topolab-ot,0.1.0,topolab <dev@topolab.ai>,MIT AND BSL-1.0 AND SunPro,2485741,"Optimal transport: exact transport by network simplex, Sinkhorn and its divergence, 1-D and sliced Wasserstein, unbalanced transport, barycenters, Gromov-Wasserstein, and distances between persistenc…"
+2026-12-02T15:30:16Z,karachay-shazam,2.0.0,thetemirbolatov <mirajestory@gmail.com>,MIT,31570,AI-powered Karachay-Balkar music recognition library.
+2026-12-02T15:30:52Z,ethicaldilkhush-code-context-mcp,0.1.1,ethicaldilkhush,MIT,149385,"A Code Context MCP server: structural indexing, hybrid semantic/keyword code search, relationship exploration and persistent codebase notes for AI coding assistants."
+2026-12-02T15:31:28Z,discordbots-sdk,1.0.7,DiscordBots,MIT,44017,"Official DiscordBots.in SDK for Bot API, public directory, discord.py integration, and webhooks"
+2026-12-02T15:33:08Z,urson,0.3.0,"""Geothermal Energy and Geofluids Group, ETH Zurich"" <chad.baker@eaps.ethz.ch>",Apache-2.0,497527,Finite element simulator for coupled fluid flow and heat transport in geologic reservoirs
+2026-12-02T15:33:33Z,capo-appconfigcloudextension,0.1.0,,,160784,"Typed, async Python SDK for AWS Appconfigcloudextension."
+2026-12-02T15:33:44Z,entrove-sdk,0.2.0,Entrove,Apache-2.0,62818,Python client for the Entrove Agent API
+2026-12-02T15:35:13Z,capo-appmonetization,0.1.0,,,676546,"Typed, async Python SDK for AWS Appmonetization."
+2026-12-02T15:36:45Z,capo-assurance,0.1.0,,,876291,"Typed, async Python SDK for AWS Assurance."
+2026-12-02T15:37:08Z,panelist,0.1.0,Andrea Ivan Costantino,MIT,559642,"Layout documents for multi-panel matplotlib figures, compiled to plain matplotlib."
+2026-12-02T15:37:20Z,pyinfra-node-exporter,0.1.0,Adrien Mannocci,Apache-2.0,20905,Install and uninstall Prometheus node_exporter with pyinfra.
+2026-12-02T15:37:29Z,cisco-audit-tool,0.1.1,Mohammed Agmih,MIT,49527,"Read-only audit toolkit for Cisco Catalyst Center (DNA Center) and Cisco ISE: inventory, audit rules, Excel/PDF reports, dashboard."
+2026-12-02T15:39:24Z,capo-backup-external,0.1.0,,,390295,"Typed, async Python SDK for AWS Backup External."
+2026-12-02T15:39:32Z,permissionproof,0.1.0.dev1,Unique Open Sources,MIT,6163,Python bridge to the local PermissionProof Node.js CLI
+2026-12-02T15:40:50Z,equibles-mcp,0.1.0,Equibles <social@equibles.com>,MIT,12708,"Local MCP server for Equibles stock market data: prices, options, financial statements, filings, earnings calls, 13F and insider holdings, short interest."
+2026-12-02T15:41:27Z,capo-cloudextensions,0.1.0,,,301926,"Typed, async Python SDK for AWS Cloudextensions."
+2026-12-02T15:42:01Z,capo-context,0.1.0,,,833375,"Typed, async Python SDK for AWS Context."
+2026-12-02T15:42:28Z,youtubetranscript-net,0.1.0,,MIT,33109,Python client for the YouTubeTranscript.net API: YouTube transcripts with timestamps.
+2026-12-02T15:42:28Z,cellscreen,0.1.0,CellScreen Contributors,Apache-2.0,124840,Run in silico perturbation screens with CellGemma E4B on Apple MLX or a vLLM GPU server
+2026-12-02T15:42:41Z,boxshift,0.1.0,,MIT,37765,Zero-dependency streaming computer vision annotation converter & visualizer
+2026-12-02T15:43:09Z,osslens,0.1.0,,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",144399,Checks whether a project complies with coding best practices
+2026-12-02T15:43:26Z,capo-credentialbroker,0.1.0,,,172571,"Typed, async Python SDK for AWS Credentialbroker."
+2026-12-02T15:44:34Z,capo-credentialbroker-control,0.1.0,,,343487,"Typed, async Python SDK for AWS Credentialbroker Control."
+2026-12-02T15:44:44Z,capo-elb-proxy,0.1.0,,,299008,"Typed, async Python SDK for AWS Elb Proxy."
+2026-12-02T15:44:45Z,greenaihack,0.0.1,,,38407,Student CLI for Green AI Hack
+2026-12-02T15:44:58Z,GHIElectronics.Endpoint.Devices.Sai,0.5.6,"""GHI Electronics, LLC"" <support@ghielectronics.com>",MIT,5138,"Live audio on an SAI (I2S and TDM) for GHI Electronics Endpoint: SaiPlayback and SaiRecording, the same API as .NET's GHIElectronics.Endpoint.Devices.Sai."
+2026-12-02T15:45:02Z,privacyscrubber,2.5.6,Ilya Sibiryakov <ilya@brandmeweb.com>,Proprietary - Dual Community & Commercial License (see LICENSE),8310,Official PrivacyScrubber Python package & CLI wrapper for Zero-Trust Data Sanitization (ZTDS) — 100% local in-RAM PII and secrets firewall for AI workflows.
+2026-12-02T15:45:18Z,cambridgeaudio-rs232,0.1.0,Fernando Arias,MIT,28638,Async library to control a Cambridge Audio Azur 640R AV receiver over RS232
+2026-12-02T15:45:22Z,GHIElectronics.Endpoint.Drivers.Everest.ES7210,0.5.6,"""GHI Electronics, LLC"" <support@ghielectronics.com>",Apache-2.0,4998,Everest Semiconductor ES7210 4-channel microphone ADC driver for Endpoint (I2C setup; audio over the SAI). Mirrors the .NET driver API.
+2026-12-02T15:45:25Z,GHIElectronics.Endpoint.Drivers.Everest.ES8311,0.5.6,"""GHI Electronics, LLC"" <support@ghielectronics.com>",Apache-2.0,6593,Everest Semiconductor ES8311 mono audio codec driver for Endpoint (I2C setup; audio over the SAI). Mirrors the .NET driver API.
+2026-12-02T15:45:31Z,GHIElectronics.Endpoint.Drivers.HDMI,0.5.6,"""GHI Electronics, LLC"" <support@ghielectronics.com>",MIT,3447,HDMI framebuffer (/dev/fb0) display driver for Endpoint (Raspberry Pi today). Mirrors the .NET driver API.
+2026-12-02T15:45:42Z,tuik,0.1.0,Arda Eren Canpolat,MIT,45144,Unofficial Python client for TÜİK (Turkish Statistical Institute) population and migration data
+2026-12-02T15:45:55Z,capo-payments,0.1.0,,,230055,"Typed, async Python SDK for AWS Payments."
+2026-12-02T15:47:49Z,capo-sagemaker-gateway-runtime,0.1.0,,,160781,"Typed, async Python SDK for AWS Sagemaker Gateway Runtime."
+2026-12-02T15:49:29Z,omnilector,1.1.0,Slax97 <saul.laxp@gmail.com>,AGPL-3.0-or-later,359302,"Extracts the text of any file (images, PDF, Office, OpenDocument, HTML, email, Outlook, EPUB, ZIP) picking the right OCR for each situation. Runs on CPU."
+2026-12-02T15:50:24Z,soliplex-a2ui,0.1.0,Enfold,MIT,22190,A2UI surfaces over AG-UI for pydantic-ai agents
+2026-12-02T15:51:56Z,postyard,0.1.0,Postyard,MIT,53319,Python SDK for Postyard: email on your own domains for people and AI agents
+2026-12-02T15:54:52Z,langchain-postyard,0.1.0,Postyard,MIT,15367,"LangChain tools for Postyard: email on your own domains, with drafts a person reviews"
+2026-12-02T15:55:11Z,elpv-crack,0.1.0,,MIT AND CC-BY-NC-SA-4.0,163078,"Crack detection in solar-cell electroluminescence images with classical numerical methods (spline busbar fill, LoG, DBSCAN); non-commercial use"
+2026-12-02T15:56:15Z,smerkil,0.11.2,SMERKIL Technologies,Apache-2.0,126288,"SMERKIL Agent — a production harness for building, evaluating and operating autonomous AI agents."
+2026-12-02T15:56:19Z,aceclient-p2p,0.1.0,donmerendolo,GPL-3.0-or-later,183554,"Minimal Ace Stream live client: content id to MPEG-TS, no official engine"
+2026-12-02T15:56:54Z,ttlab-coh-metrix,0.8.1,"Text Technology Lab, Goethe University Frankfurt",AGPL-3.0-only,8254040,Coh-Metrix indices of text cohesion and readability for German and English
+2026-12-02T15:57:39Z,giftsniper,1.0.2,GiftSniper,MIT,14700,"Python client for the GiftSniper API: Telegram NFT gifts data from Portals, MRKT, Telegram market, Fragment, Getgems"
+2026-12-02T15:57:45Z,loyaltex,0.1.0,Swarag Thaikkandi,GPL-3.0-only,252967,"Convert LaTeX papers to Word (.docx) with native, editable equations and clickable citations - fully offline, zero runtime dependencies."
+2026-12-02T15:59:42Z,splinecloud,2.0.0,Vadym Pasko <vadym@splinecloud.com>,"MIT License Copyright (c) 2024 Vadym Pasko Permission is hereby granted, free of charge, to any per…",119163,SplineCloud client for Python: load and evaluate spline models and data.
+2026-12-02T15:59:54Z,cord-mcp,0.1.0,Rayakame <github.android206@passmail.net>,MIT,975508,"High-performance Discord Bot MCP server with Gateway state cache, SQLite FTS5 message search, and a streamlined Discord API v10 engine."
+2026-12-02T16:00:21Z,tbank-api,0.1.0a1,anijackich,MIT,109719,Unofficial async client for the T-Bank mobile banking API
+2026-12-02T16:00:50Z,docker-sentinel,0.1.0,Jairam Hegde,MIT,113653,"Lightweight local tool that detects, diagnoses and recovers failing Docker containers."
+2026-12-02T16:01:04Z,stuccoer,0.1.0,,,214719,Interactive particle visualization alongside swiftsimio and SWIFTGalaxy
+2026-12-02T16:07:33Z,blue-noise-shuffle,0.2.0,Antyss77,MIT,70286,"Open-source Python library for artist dispersion, harmonic playlist sequencing and intelligent music shuffling."
+2026-12-02T16:08:05Z,medre-adapter-telegram,0.3.1,,MIT,37541,Telegram presentation adapter for MEDRE
+2026-12-02T16:08:42Z,medre-adapter-bitchat,0.3.1,,MIT,137454,bitchat public-mesh transport adapter for MEDRE
+2026-12-02T16:10:58Z,verifiableplanformat,0.1.0,,Apache-2.0,42468,"Read, check and show plans in the Verifiable Plan Format (VPF)."
+2026-12-02T16:11:14Z,medre-adapter-discord,0.3.1,,MIT,38838,Discord presentation adapter for MEDRE
+2026-12-02T16:12:47Z,groundbox-harbor,0.1.0,Groundbox <contact@groundbox.dev>,MIT,43934,Run Harbor agent evals (Terminal-Bench and more) in Groundbox sandboxes
+2026-12-02T16:12:48Z,heaven-sdk,0.1.0,,Apache-2.0,87655,A client for Heaven's HTTPS command API
+2026-12-02T16:12:52Z,pydantic-ai-groundbox,0.1.0,Groundbox <contact@groundbox.dev>,MIT,53038,"Groundbox sandboxes for Pydantic AI agents: a WorkspaceBackend and capability, like the E2B and Daytona ones"
+2026-12-02T16:13:25Z,jupyterlab-vault-extension,1.2.17,Stellars Henson <konrad.jelen+github@gmail.com>,BSD-3-Clause,2042110,"JupyterLab extension that gives the terminal, scripts, CLIs and AI agents on the Jupyter server the passkeys of the user's browser or operating system, moves secrets between the browser and local pro…"
+2026-12-02T16:15:13Z,peekmem,0.1.0,,MIT,160588,"Fast external process memory library, written in Rust"
+2026-12-02T16:16:30Z,mageml-airflow,0.1.0,,Apache-2.0,25203,"Airflow operator that runs pipelines of MageML services: idempotent runs, logs in the task log, outputs as XCom, deferrable"
+2026-12-02T16:16:38Z,mageml-mlflow-ibm-cos,0.1.0,,Apache-2.0,17484,"MLflow artifact store on IBM Cloud Object Storage with IAM API keys, trusted profiles or HMAC keys, on plain boto3"
+2026-12-02T16:16:40Z,aiwarden-sdk,0.1.0,aiwarden,MIT,95937,"Official Python client for aiwarden — AI governance, threat detection, and agent oversight"
+2026-12-02T16:17:37Z,joule-mcp,0.1.1,Fractalworks,MIT,44563,MCP server that lets AI agents inspect and manage Joule use cases through the Guardian REST API
+2026-12-02T16:18:12Z,passwork-bridge,0.1.0,Passwork <support@passwork.pro>,AGPL-3.0-only,64646,"Command-line client for Passwork Bridge: share a secret as a one-time, end-to-end encrypted link."
