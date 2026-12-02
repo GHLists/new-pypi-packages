@@ -1,0 +1,40 @@
+created_at,package,version,author,license,size,summary
+2026-12-02T15:36:02Z,mistralai-blokhus-core,0.359.1796215479,Mistral AI,Apache-2.0,39673733,Native engine of the Blokhus Python SDK
+2026-12-02T16:21:53Z,deepbatch,0.2.0,,,53323,Measure batch effects and their impact on biological contrasts across molecular assays
+2026-12-02T16:23:22Z,tesmin,0.0.0,,,2651,"Forthcoming package from escapace, in active development. No functionality yet."
+2026-12-02T16:26:20Z,kvtsjl,0.1.1,Ahmed Mahran,Apache-2.0,2413266,"A typed, composable Python facade for key-value storage. Decouples domain schemas from persistence backends with orthogonal scope partitioning and layered wrappers (fallback, mirror, tiering). Featur…"
+2026-12-02T16:27:28Z,citbi,0.4.0,Giovanni Trujillo,MIT,92319,"Utilidades de BI para Python: conexión homologada a SQL Server / PostgreSQL, bitácora de ejecución de scripts y log diario en archivo."
+2026-12-02T16:28:45Z,levich-sdk,1.0.0,Coffenova Research Group <licensing@coffenova.com>,Apache-2.0,31600,"Thin Apache-2.0 Python orchestration SDK for LEVICH (.lev builder, CLI/Slurm runner, and .levsig provenance verifier — zero solver physics)"
+2026-12-02T16:30:23Z,nornir-sot,0.1.0,Pedro Damasceno <pedro.damasceno19@gmail.com>,MIT,514320,"Discover network devices with Nornir and sync them into a source of truth (NetBox, Infrahub, or your own sink)"
+2026-12-02T16:31:47Z,flux-engine-agentic,0.0.0,Agentics Transformation Ltd,Apache-2.0,1954,Name held for the optional model-assisted add-on of flux-sim-engine. Not released yet; this release contains no code.
+2026-12-02T16:33:49Z,ai-agent-utils,0.4.0,Ramona C. Truta,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",179610,Workspace bootstrapper for human-agent repositories with git-hook guardrails and Level-4 ai-sec-gate verification out of the box.
+2026-12-02T16:34:11Z,crossmodal-deviation,0.1.0a1,"Anton D. Lautrup, Francesco De Luca, Muhammad Rajabinasab, Connor Simpson, Mads Benjamin Nielsen, D…",,38218,"A package for evaluating inter-dataset cross-modal deviation, i.e., quantifying the adherence to cross-modal patterns in comparison of multimodal datasets regardless of modalities."
+2026-12-02T16:38:01Z,causal-toolkit-bevan,0.1.0,Alex Bevan <alouisebevan@gmail.com>,MIT,15802,"A Python package for causal inference methods including ATE estimation, propensity score methods, and meta-learners"
+2026-12-02T16:38:18Z,nexusvisualizer,0.1.0,Hector Perez Ponce <hector.perez_ponce@helmholtz-berlin.de>,Apache-2.0,33404,Server side of the NeXus/HDF5 viewer: h5py reading and FastAPI routes
+2026-12-02T16:38:45Z,nexusvalidator,0.1.0,Hector Perez Ponce <hector.perez_ponce@helmholtz-berlin.de>,Apache-2.0,1434649,Validate NeXus files and definitions against NXDL application definitions and base classes
+2026-12-02T16:38:50Z,kaz-morph,0.1.0,,,2165486,Rule-based morphological analyzer for Kazakh
+2026-12-02T16:39:03Z,nexuseditor,0.1.0,Hector Perez Ponce <hector.perez_ponce@helmholtz-berlin.de>,Apache-2.0,65893,Edit NeXus files to fix what NeXusValidator reports
+2026-12-02T16:40:45Z,torcha-cli,0.6.2,Alberto Linares,GPL-3.0-or-later,364648,Bootstrap a team of Pi coding agents in Herdr workspaces
+2026-12-02T16:42:01Z,ovos-skill-dance-teacher,0.1.0a3,emkay-voice,Apache-2.0,237823,"Learn to dance at home, by voice: footprints that light up on the beat, a dancing figure, dance counts and the jam band playing along. Waltz, cha-cha, swing, line dance, lanciers and square dance wit…"
+2026-12-02T16:43:12Z,basic-math-calc,0.1.0,,,2074,A simple Python calculator package
+2026-12-02T16:49:19Z,keyladder,0.1.2,Keyladder contributors,Apache-2.0,2358269,"One local address for all your AI API keys: when one free key runs out, Keyladder tries the next, and it never spends money you did not approve."
+2026-12-02T16:50:37Z,ewoksclsdemo,1.0.0,ESRF <dau-pydev@esrf.fr>,MIT,28950,"Ewoks workflows with Orange-Spectroscopy, ewoksxas and est for the Canadian Light Source"
+2026-12-02T16:50:46Z,geoworld,0.1.0,Andres Marquez,MIT,32107,"Thin client for the World GeoJSON administrative boundaries: read the versioned index, download on demand, cache and verify."
+2026-12-02T16:55:25Z,sportsreflector-telemetry,1.0.0,SportsReflector Inc.,MIT,61321,Offline Python SDK for the 162-metric Open AR Sports Telemetry taxonomy (32 sports + Posture) and Draft 2020-12 JSON Schema validator.
+2026-12-02T16:56:40Z,zaneduscv,0.3.0,Mert Ali Dağ,MIT,63535,"Eğik bölmeli ve lineer yapraklı, sıfırdan yazılmış bir gradient boosting algoritması"
+2026-12-02T17:00:29Z,appinitdev-core,8.0.0,,MIT,6145,11 local scalar AppInitDev functions
+2026-12-02T17:00:41Z,appinitdev-cli,7.0.0,,MIT,8431,
+2026-12-02T17:00:48Z,appinitdev-process-client,6.0.0,,MIT,5137,Cliente para AppInitDev Processing API
+2026-12-02T17:01:14Z,synthesio,0.1.0,Hugo Chargois,MIT,31211,Synthesio API SDK
+2026-12-02T17:01:45Z,doridata,0.2.0,DorisLab,Apache-2.0,169746,Auditable multi-source market data for mainland Chinese stocks and ETFs
+2026-12-02T17:08:00Z,gribx,0.1.0,Qianye Su <suqianye2000@gmail.com>,Apache-2.0,28231480,"Pure-Rust GRIB1/GRIB2 reader, GRIB2 writer, and zero-lock xarray backend"
+2026-12-02T17:08:48Z,kshri,0.1.1,Rishabh <rishabh@example.com>,MIT,9779,"Kshri: A fun, lightweight array and dataframe library with personality."
+2026-12-02T17:09:26Z,fafo,0.1.0,,Apache-2.0,848319,"Read-only observer of AI coding agents, local LLM servers and CI runners."
+2026-12-02T17:10:44Z,poascan,0.1.0,Jake Gallen,MIT,50950,"Python SDK for POAScan and POASwap: read-only Proof of Agent explorer and swap book, with webhook signature checks."
+2026-12-02T17:12:11Z,rendor,1.0.0,Rendor contributors,MIT,230414,"Rendor server SDK for Python: server-driven UI documents, ops, sections, progressive documents, live channels, and an ASGI adapter."
+2026-12-02T17:13:12Z,vamrv,0.1.0,Olivier Chabot,MIT,53579,"Terminal viewer for AMReX plotfiles: braille/block rendering, vim-like keys, works over SSH"
+2026-12-02T17:16:12Z,pythonimporttree,0.1.0,Vincent Nys,,4186,Add your description here
+2026-12-02T17:18:14Z,spatialchunk,0.1.0,Maxime Dion <maxdion@gmail.com>,Apache-2.0,298727966,"SQL queries, spatial functions and spatial joins on zarr, icechunk and geoparquet data"
+2026-12-02T17:18:42Z,nex-fin,0.1.0,The Trinity <inquiries@houseoflawpc.com>,MIT OR Apache-2.0,32969,"Credential-Isolated Financial Data Ingress, Point-in-Time Causal Gate & Convention Armor for Autonomous AI Agents."
+2026-12-02T17:19:31Z,lomap2,3.3.0.post1,Gaetano Calabro and David Mobley,MIT,428027,Lead Optimization Mapper 2
+2026-12-02T17:20:32Z,flowreel,0.1.1,Farhan Sayed,MIT,84029,"Replay a packet capture in the terminal and see which application each flow belongs to, using nDPI."

@@ -1,20 +1,20 @@
 {
   "list": {
-    "count": 71,
-    "from": "2026-12-02T15:22:44.93977Z",
-    "path": "data/new-packages-2026-12-02T16-21-22-189612Z.csv",
-    "to": "2026-12-02T16:21:22.189612Z"
+    "count": 39,
+    "from": "2026-12-02T16:21:22.189612Z",
+    "path": "data/new-packages-2026-12-02T17-21-48-179538Z.csv",
+    "to": "2026-12-02T17:21:48.179538Z"
   },
   "pending": [
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-02T13:46:43Z",
       "package": "2026-assignement2-expense-tracker-prova",
       "since": "2026-12-02T13:18:59.312114Z",
       "version": "0.1.0"
     },
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-02T14:41:23Z",
       "package": "Rushvx",
       "since": "2026-12-02T14:21:35.064393Z",
@@ -22,34 +22,34 @@
     },
     {
       "attempts": 1,
-      "created_at": "2026-12-02T15:36:02Z",
-      "package": "mistralai-blokhus-core",
-      "since": "2026-12-02T15:22:44.93977Z",
+      "created_at": "2026-12-02T17:10:49Z",
+      "package": "basal-engine",
+      "since": "2026-12-02T16:21:22.189612Z",
       "version": null
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-02T15:26:31Z",
       "package": "repolens-mcp",
       "since": "2026-12-02T15:22:44.93977Z",
       "version": "0.1.0"
     },
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-02T14:36:34Z",
       "package": "sajag-turnstile-solver",
       "since": "2026-12-02T14:21:35.064393Z",
       "version": "1.0.0"
     },
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-02T14:52:27Z",
       "package": "streamprobe",
       "since": "2026-12-02T14:21:35.064393Z",
       "version": "0.3.0"
     }
   ],
-  "serial": 44486716,
+  "serial": 44488877,
   "source_truncated": false,
-  "window": "2026-12-02T16:21:22.189612Z"
+  "window": "2026-12-02T17:21:48.179538Z"
 }
