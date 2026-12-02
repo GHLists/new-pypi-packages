@@ -8,73 +8,47 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-02 22:20 UTC
+## Latest list — 2026-12-02 23:20 UTC
 
-New packages created between 2026-12-02 21:19 UTC and 2026-12-02 22:20 UTC.
+New packages created between 2026-12-02 22:20 UTC and 2026-12-02 23:20 UTC.
 
-[Full CSV](data/new-packages-2026-12-02T22-20-22-191069Z.csv)
+[Full CSV](data/new-packages-2026-12-02T23-20-51-948262Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-12-02 21:19:56 | [hone-drive](https://pypi.org/project/hone-drive/) | 0.1.0 | Bahman Shadmehr <info@bshadme… | 1.1 MB | A storage dashboard for AI developers: drives and their links, model stores and… |
-| 2026-12-02 21:21:13 | [kroos](https://pypi.org/project/kroos/) | 0.1.0 |  | 11.8 kB | Kroos for Python servers: end-user tokens, context providers, webhook verificat… |
-| 2026-12-02 21:24:44 | [trendsfetch](https://pypi.org/project/trendsfetch/) | 1.3.0 | Laptime | 141.2 kB | Google Trends for Python: a maintained, drop-in pytrends replacement (interest… |
-| 2026-12-02 21:25:45 | [turkce-kit](https://pypi.org/project/turkce-kit/) | 0.1.0 | CoshkaX | 21.8 kB | Türkçe metin araçları (doğru İ/ı dönüşümü, alfabetik sıralama, slug, sayı ve tu… |
-| 2026-12-02 21:27:41 | [hone-music-video](https://pypi.org/project/hone-music-video/) | 0.1.0 | Bahman Shadmehr <info@bshadme… | 1.8 MB | Song in, music video out: timed lyrics, a planned cast and shot list, consisten… |
-| 2026-12-02 21:27:53 | [candle-embed](https://pypi.org/project/candle-embed/) | 0.1.0 | Mike Macpherson | 12.9 MB | Lightweight pure-Rust BERT sentence embeddings for Python via Candle (abi3 whee… |
-| 2026-12-02 21:28:02 | [robocooking](https://pypi.org/project/robocooking/) | 0.1.0a1 | RoboCooking <support@robocook… | 13.1 kB | Offline CookGraph inspection SDK and CLI for RoboCooking |
-| 2026-12-02 21:32:49 | [raso](https://pypi.org/project/raso/) | 0.2.0 | Mike Macpherson | 3.2 MB | Pure-Rust dimensionality reduction and density clustering for Python (abi3 whee… |
-| 2026-12-02 21:32:53 | [openrobotics-sdk](https://pypi.org/project/openrobotics-sdk/) | 0.1.0 | OpenRobotics | 48.4 kB | Python client and CLI for the OpenRobotics API: robot policies, world models, p… |
-| 2026-12-02 21:32:56 | [eden-api](https://pypi.org/project/eden-api/) | 0.1.0 | Eden | 26.0 kB | The Eden API for Python: transcripts, posts, creators, and ads from seven platf… |
-| 2026-12-02 21:33:01 | [lpaport](https://pypi.org/project/lpaport/) | 0.1.0 | Hasan Djidu | 18.3 kB | Dependency-free scorer for latent profile (Gaussian mixture) models exported fr… |
-| 2026-12-02 21:33:07 | [auto-bing-rewards](https://pypi.org/project/auto-bing-rewards/) | 3.3.1 | involvex | 315.8 kB | Perform automated Bing Rewards searches |
-| 2026-12-02 21:33:08 | [ovos-media-provider-ha-music](https://pypi.org/project/ovos-media-provider-ha-music/) | 0.1.0a4 | emkay-voice | 67.8 kB | Music Assistant through Home Assistant for OpenVoiceOS: "play Kim Larsen in the… |
-| 2026-12-02 21:35:00 | [basal-sdk](https://pypi.org/project/basal-sdk/) | 3.0.3 |  | 53.8 kB | Python client for basal-serve: typed decisions (choice / yes-no / score) with c… |
-| 2026-12-02 21:35:03 | [PyGithub-asyncio](https://pypi.org/project/PyGithub-asyncio/) | 3.0.0b1 | Vincent Jacques <vincent@vinc… | 3.2 MB | Use the full Github API v3 |
-| 2026-12-02 21:35:34 | [anyconv-structured-text-basic](https://pypi.org/project/anyconv-structured-text-basic/) | 1.0.1 | AnyConv | 7.7 kB | AnyConv basic JSON, YAML, XML, HTML, CSV and TSV conversion module |
-| 2026-12-02 21:36:05 | [anyconv-subtitle-basic](https://pypi.org/project/anyconv-subtitle-basic/) | 1.0.1 | AnyConv | 6.3 kB | AnyConv basic SRT and WebVTT subtitle conversion module |
-| 2026-12-02 21:36:37 | [anyconv-table-basic](https://pypi.org/project/anyconv-table-basic/) | 1.0.1 | AnyConv | 7.4 kB | AnyConv basic XLSX, ODS, CSV, TSV and JSON table conversion module |
-| 2026-12-02 21:37:09 | [anyconv-video-basic](https://pypi.org/project/anyconv-video-basic/) | 1.0.1 | AnyConv | 9.5 kB | AnyConv basic video module: MP4, WebM, MKV, MOV, AVI and audio extraction |
-| 2026-12-02 21:40:20 | [spintropy-lite](https://pypi.org/project/spintropy-lite/) | 2.13.0 | "Angus J. Robertson" <angus.r… | 22.2 MB | Python spin dynamics simulation library — a translation of MATLAB Spinach (code… |
-| 2026-12-02 21:40:40 | [spintropy-demodata-systems](https://pypi.org/project/spintropy-demodata-systems/) | 2.13.0 | "Angus J. Robertson" <angus.r… | 23.2 MB | Spintropy demonstration data: spin systems, molecular structures and tables |
-| 2026-12-02 21:40:57 | [spintropy-demodata-gaussian](https://pypi.org/project/spintropy-demodata-gaussian/) | 2.13.0 | "Angus J. Robertson" <angus.r… | 21.2 MB | Spintropy demonstration data: Gaussian 09/16 output files |
-| 2026-12-02 21:45:08 | [spintropy-demodata-spectra](https://pypi.org/project/spintropy-demodata-spectra/) | 2.13.0 | "Angus J. Robertson" <angus.r… | 49.4 MB | Spintropy demonstration data: recorded experimental spectra |
-| 2026-12-02 21:45:26 | [spintropy-demodata-trajectories](https://pypi.org/project/spintropy-demodata-trajectories/) | 2.13.0 | "Angus J. Robertson" <angus.r… | 59.4 MB | Spintropy demonstration data: MD trajectories and spatial densities |
-| 2026-12-02 21:45:48 | [spintropy-demodata](https://pypi.org/project/spintropy-demodata/) | 2.13.0 | "Angus J. Robertson" <angus.r… | 8.7 kB | Spintropy demonstration data — all groups (metapackage) |
-| 2026-12-02 21:47:45 | [spintropy](https://pypi.org/project/spintropy/) | 2.13.0 | "Angus J. Robertson" <angus.r… | 8.8 kB | Python spin dynamics simulation library — a translation of MATLAB Spinach |
-| 2026-12-02 21:49:40 | [flet-3d](https://pypi.org/project/flet-3d/) | 0.1.0 | Osama Mohammed <osamalzabidi@… | 39.5 kB | A vectorized 3D software rendering engine for Flet v1.0 powered by NumPy and Fl… |
-| 2026-12-02 21:49:52 | [plumbcheck](https://pypi.org/project/plumbcheck/) | 1.3.0 |  | 154.1 kB | Test what your AI automation does before it does it. Local tool-call contracts,… |
-| 2026-12-02 21:49:55 | [aws_sdk_migrationhub_config](https://pypi.org/project/aws_sdk_migrationhub_config/) | 0.0.0 |  | 2.2 kB | Placeholder reserving the aws_sdk_migrationhub_config name. Not yet functional. |
-| 2026-12-02 21:50:15 | [aws_sdk_workspaces_web](https://pypi.org/project/aws_sdk_workspaces_web/) | 0.0.0 |  | 2.2 kB | Placeholder reserving the aws_sdk_workspaces_web name. Not yet functional. |
-| 2026-12-02 21:50:42 | [aws_sdk_snowball](https://pypi.org/project/aws_sdk_snowball/) | 0.0.0 |  | 2.1 kB | Placeholder reserving the aws_sdk_snowball name. Not yet functional. |
-| 2026-12-02 21:51:02 | [aws_sdk_migrationhubstrategy](https://pypi.org/project/aws_sdk_migrationhubstrategy/) | 0.0.0 |  | 2.2 kB | Placeholder reserving the aws_sdk_migrationhubstrategy name. Not yet functional. |
-| 2026-12-02 21:51:54 | [aws_sdk_migration_hub_refactor_spaces](https://pypi.org/project/aws_sdk_migration_hub_refactor_spaces/) | 0.0.0 |  | 2.2 kB | Placeholder reserving the aws_sdk_migration_hub_refactor_spaces name. Not yet f… |
-| 2026-12-02 21:52:48 | [mcp-tennis](https://pypi.org/project/mcp-tennis/) | 0.1.0 |  | 77.1 kB | MCP Server for ATP and WTA match, player, and tournament data. |
-| 2026-12-02 21:55:24 | [core-markets](https://pypi.org/project/core-markets/) | 0.0.0 | Alejandro Cora González | 8.8 kB | Market utilities (hours, calendars, indicators) and clients for market data pro… |
-| 2026-12-02 21:55:33 | [everything-voidtools](https://pypi.org/project/everything-voidtools/) | 0.1.2 | Nicholas | 112.2 kB | A packaged version of a nice everything interface. |
-| 2026-12-02 21:56:13 | [aws_sdk_snow_device_management](https://pypi.org/project/aws_sdk_snow_device_management/) | 0.0.0 |  | 2.1 kB | Placeholder reserving the aws_sdk_snow_device_management name. Not yet function… |
-| 2026-12-02 21:56:29 | [aws_sdk_sagemaker_edge](https://pypi.org/project/aws_sdk_sagemaker_edge/) | 0.0.0 |  | 2.0 kB | Placeholder reserving the aws_sdk_sagemaker_edge name. Not yet functional. |
-| 2026-12-02 21:56:46 | [aws_sdk_m2](https://pypi.org/project/aws_sdk_m2/) | 0.0.0 |  | 1.9 kB | Placeholder reserving the aws_sdk_m2 name. Not yet functional. |
-| 2026-12-02 21:57:06 | [sayitpy](https://pypi.org/project/sayitpy/) | 0.1.0 |  | 283.0 kB | Spoken practice in Claude Code: an English trainer voiced as Teacher, You and P… |
-| 2026-12-02 21:57:10 | [datap-0.3](https://pypi.org/project/datap-0.3/) | 0.3.0 | Jake Daul | 106.8 kB | Data manipulation for pandas DataFrames, with a new datap object type |
-| 2026-12-02 21:58:18 | [aws_sdk_support_app](https://pypi.org/project/aws_sdk_support_app/) | 0.0.0 |  | 2.0 kB | Placeholder reserving the aws_sdk_support_app name. Not yet functional. |
-| 2026-12-02 21:58:42 | [aws_sdk_ssm_sap](https://pypi.org/project/aws_sdk_ssm_sap/) | 0.0.0 |  | 2.0 kB | Placeholder reserving the aws_sdk_ssm_sap name. Not yet functional. |
-| 2026-12-02 21:59:05 | [aws_sdk_migrationhuborchestrator](https://pypi.org/project/aws_sdk_migrationhuborchestrator/) | 0.0.0 |  | 2.1 kB | Placeholder reserving the aws_sdk_migrationhuborchestrator name. Not yet functi… |
-| 2026-12-02 21:59:22 | [aws_sdk_license_manager_linux_subscriptions](https://pypi.org/project/aws_sdk_license_manager_linux_subscriptions/) | 0.0.0 |  | 2.3 kB | Placeholder reserving the aws_sdk_license_manager_linux_subscriptions name. Not… |
-| 2026-12-02 22:01:19 | [sonarr-lang-checker](https://pypi.org/project/sonarr-lang-checker/) | 0.1.0 |  | 28.5 kB | Controlla le discrepanze linguistiche tra episodi e stagioni in Sonarr |
-| 2026-12-02 22:02:17 | [askdir](https://pypi.org/project/askdir/) | 0.1.0 | Sanoj Doddapaneni | 160.2 kB | Local, private RAG for any folder of documents. Nothing leaves your machine unl… |
-| 2026-12-02 22:02:33 | [trusteed-verifier](https://pypi.org/project/trusteed-verifier/) | 1.2.0 | Trusteed | 123.7 kB | Official Trusteed Trust Receipt verifier (Python): v1.0-FINAL, v1.1 platform pr… |
-| 2026-12-02 22:02:36 | [datap-0.4](https://pypi.org/project/datap-0.4/) | 0.4.3 | Marc Partensky | 117.4 kB | Shell over a Bluetooth speaker's audio codec: run commands without an SSH server |
-| 2026-12-02 22:03:25 | [adolos](https://pypi.org/project/adolos/) | 0.1.0 | Rodrigo Simon | 28.7 kB | Small, local AI models that detect phishing web pages. |
-| 2026-12-02 22:05:35 | [heidisql-settings-export-parser](https://pypi.org/project/heidisql-settings-export-parser/) | 0.1.0 |  | 12.9 kB | Parse and inspect HeidiSQL settings exports |
-| 2026-12-02 22:05:37 | [h388x-cli](https://pypi.org/project/h388x-cli/) | 0.2.2 | Alessandro Digilio | 206.6 kB | Command-line interface for the TIM HUB+ ZTE H388X modem/router |
-| 2026-12-02 22:08:54 | [dex-connector-amazon-dynamodb](https://pypi.org/project/dex-connector-amazon-dynamodb/) | 0.1.0 |  | 86.7 kB | Amazon DynamoDB connector for Dex Flows |
-| 2026-12-02 22:09:40 | [delivery-lens](https://pypi.org/project/delivery-lens/) | 0.5.0 | Brian Vetter <bvetter@gmail.c… | 11.2 MB | Stop value leaks in your software delivery pipeline. |
-| 2026-12-02 22:11:42 | [docker-mcp-guardian](https://pypi.org/project/docker-mcp-guardian/) | 0.1.1 | Siva Sai Krishna Suryadevara | 27.7 kB | Read-only-by-default Docker MCP server: inspect, logs and gated restarts with s… |
-| 2026-12-02 22:14:40 | [biohub-cli](https://pypi.org/project/biohub-cli/) | 1.0.0 |  | 152.2 kB | Command-line tool and Python SDK for Biohub Platform tools |
-| 2026-12-02 22:14:56 | [pyMachDM](https://pypi.org/project/pyMachDM/) | 0.1.0 | Deepanshu Yadav | 86.4 MB | A Python library for machine-based decision-making in multi-objective optimizat… |
-| 2026-12-02 22:15:02 | [designoptpy-xray](https://pypi.org/project/designoptpy-xray/) | 0.1.0 | Eduardo Rodrigues Della Noce | 437.6 kB | Interactive Qt and Matplotlib application for DesignOptPy X-Ray sessions |
-| 2026-12-02 22:15:36 | [PyRGameBA](https://pypi.org/project/PyRGameBA/) | 0.1.0 | PyRGameBA contributors | 10.9 MB | Pygame-ce bundle with a 16-bit custom RGBA framebuffer |
-| 2026-12-02 22:16:31 | [viacomplex](https://pypi.org/project/viacomplex/) | 2.0.0 | João Cavalcante, Mauro A. A.… | 5.0 MB | Gene-set statistics and expression / topological-overlap landscapes of gene net… |
-| 2026-12-02 22:17:49 | [evalframe](https://pypi.org/project/evalframe/) | 0.1.0 | Theivaprakasham Hari | 45.8 kB | Reusable reproducibility, time-series validation, benchmarking, and publication… |
-| 2026-12-02 22:20:08 | [mcp-otobo](https://pypi.org/project/mcp-otobo/) | 1.0.0 | Dominik Nussbaum | 153.1 kB | MCP server for Otobo ticket system — search, create, update, and manage tickets… |
+| 2026-12-02 22:20:33 | [tarjim](https://pypi.org/project/tarjim/) | 2.0.0rc1 | Wael Khalifa | 86.7 kB | Arabic-first video + subtitle downloader — CLI, TUI and a local Web UI. |
+| 2026-12-02 22:21:52 | [lgpd-guard](https://pypi.org/project/lgpd-guard/) | 0.2.0 |  | 87.2 kB | Reversible masking of Brazilian PII for LLM calls, with streaming restore and a… |
+| 2026-12-02 22:23:43 | [django-quickset](https://pypi.org/project/django-quickset/) | 0.1.0 | Yasser Shkeir | 250.3 kB | Serve a Django-Bolt read route from SQL captured once, in Python or from Rust,… |
+| 2026-12-02 22:25:42 | [hornet-cpl](https://pypi.org/project/hornet-cpl/) | 1.0.0 | HORNET CPL contributors | 186.6 kB | Coordinate Provenance Layer - Model-agnostic, verifiable output attribution |
+| 2026-12-02 22:27:58 | [attrix-providers](https://pypi.org/project/attrix-providers/) | 5.3.0 | Prism Insights | 55.2 kB | Risk-model data readers (QES files on S3 or disk, Prism ClickHouse / Iceberg /… |
+| 2026-12-02 22:28:16 | [railid-native](https://pypi.org/project/railid-native/) | 4.4.0 | Nekomakura | 23.5 kB | Dependency-free Python bindings for RailID via the railid-capi C ABI |
+| 2026-12-02 22:28:29 | [kanjio](https://pypi.org/project/kanjio/) | 0.1.0 | Hariansh Vashisht | 96.6 kB | Terminal-based Japanese kanji learning agent with grounded dictionary facts and… |
+| 2026-12-02 22:34:56 | [prueba-dr](https://pypi.org/project/prueba-dr/) | 1.0.0 |  | 1.9 MB | Le das una orden en tu idioma y monta el embudo entero en GoHighLevel: brief, i… |
+| 2026-12-02 22:35:03 | [fingerprintscan](https://pypi.org/project/fingerprintscan/) | 3.598 | Phil Scordis | 12.7 MB | Python bindings for FingerPRINTScan, the PRINTS motifs search tool |
+| 2026-12-02 22:37:48 | [attrix-base](https://pypi.org/project/attrix-base/) | 1.0.0 | Prism Insights | 31.4 kB | The open foundation of attrix: the provider protocol, caching and routing middl… |
+| 2026-12-02 22:38:56 | [django-native](https://pypi.org/project/django-native/) | 0.2.0 | Django Native Contributors | 65.3 kB | Build Django. Compile. Package. Distribute. |
+| 2026-12-02 22:39:30 | [clusterio](https://pypi.org/project/clusterio/) | 0.1.0 | Ju Lin | 66.3 kB | Build distributed applications with Python's dict, list and open, replicated wi… |
+| 2026-12-02 22:40:17 | [cosmic-client](https://pypi.org/project/cosmic-client/) | 0.5.0 |  | 56.4 kB | Python SDK for the Cosmic platform API |
+| 2026-12-02 22:40:47 | [oaio-ai](https://pypi.org/project/oaio-ai/) | 1.0.0 |  | 12.7 kB | Python SDK for OAIO — free, keyless 0-100 market sentiment scores for stocks an… |
+| 2026-12-02 22:42:48 | [meds-algorithm-eic-ar](https://pypi.org/project/meds-algorithm-eic-ar/) | 0.1.0 | Florent Pollet <flo1.raymond@… | 171.7 kB | MEDS Everything-is-code autoregressive model (MEDS_EIC_AR) with zero-shot mater… |
+| 2026-12-02 22:44:47 | [qeda-mcp](https://pypi.org/project/qeda-mcp/) | 0.1.0 | Qeda | 135.8 kB | Official MCP server for Qeda Cloud: let AI agents deploy, run and manage apps o… |
+| 2026-12-02 22:45:15 | [jupyter-tables](https://pypi.org/project/jupyter-tables/) | 0.2.0 | Yarden Hasenfrats | 43.0 kB | Visual Markdown table editor with LaTeX quick-insert helpers and RTL support fo… |
+| 2026-12-02 22:46:09 | [minillama](https://pypi.org/project/minillama/) | 0.2.1 |  | 1.9 MB | A private local AI workspace for llama.cpp, ComfyUI media studios, and LAN/PWA… |
+| 2026-12-02 22:47:04 | [parallel-imaris-writer](https://pypi.org/project/parallel-imaris-writer/) | 1.2.0 | Matthew Mueller | 126.3 MB | Write Imaris (.ims) files from TIFF and Zarr volumes, in parallel |
+| 2026-12-02 22:48:12 | [post-analytics-python](https://pypi.org/project/post-analytics-python/) | 0.1.0 | CredVault | 9.4 kB | First-party Post Analytics SDK for Python |
+| 2026-12-02 22:48:14 | [career-copilot-fr](https://pypi.org/project/career-copilot-fr/) | 5.4.0 | Career Copilot Contributors | 6.5 MB | Copilote universel français de recherche de stages, alternances et jobs étudian… |
+| 2026-12-02 22:49:11 | [foxlogin](https://pypi.org/project/foxlogin/) | 0.3.1 | METANETSOFT | 35.2 kB | Fox Login SDK for Python: sign-up, sign-in, sessions, token verification and th… |
+| 2026-12-02 22:49:46 | [archolith-menhir-client](https://pypi.org/project/archolith-menhir-client/) | 0.1.0 | Archolith <contact@archolith.… | 29.3 kB | Small async client for a running Menhir server: recall, context, memory and tod… |
+| 2026-12-02 22:50:52 | [aws_sdk_migration_hub](https://pypi.org/project/aws_sdk_migration_hub/) | 0.0.0 |  | 2.0 kB | Placeholder reserving the aws_sdk_migration_hub name. Not yet functional. |
+| 2026-12-02 23:00:48 | [romanian-cnp-validator](https://pypi.org/project/romanian-cnp-validator/) | 1.0.0 | Andrei-Florin Opriș | 19.7 kB | Validate, parse and generate Romanian personal numeric codes (CNP). Zero depend… |
+| 2026-12-02 23:02:04 | [xsiampy](https://pypi.org/project/xsiampy/) | 0.1.0.dev0 | xsiampy contributors | 970.1 kB | Unofficial, typed Python client (sync + async) for the Palo Alto Networks Corte… |
+| 2026-12-02 23:03:37 | [retriewell](https://pypi.org/project/retriewell/) | 0.5.0 | Raghav Kachroo | 196.6 kB | Honest error bars for retrieval evaluation: queries grouped by item, seed-aware… |
+| 2026-12-02 23:05:32 | [share-check](https://pypi.org/project/share-check/) | 0.1.0 | ConductScience Foundation | 39.6 kB | Pre-deposit scientific dataset linter and SHARE 2.0 (0-100) readiness auditor w… |
+| 2026-12-02 23:05:34 | [conducttraining](https://pypi.org/project/conducttraining/) | 0.3.0 | Shuhan He | 158.5 kB | Insert any CSV, JSONL, TXT, or image folder -> auto-label & blind LLM jury -> 3… |
+| 2026-12-02 23:05:36 | [share-framework](https://pypi.org/project/share-framework/) | 0.3.0 | Yijian Henry He, Louise Corsc… | 60.6 kB | SHARE Framework: A universal metric for scientific data sharing quality |
+| 2026-12-02 23:07:56 | [antifake-kit](https://pypi.org/project/antifake-kit/) | 1.8.1 | anti-fake-kit | 128.6 kB | Verificador universal contra mocks, dados falsos e erros escondidos - com harne… |
+| 2026-12-02 23:12:38 | [strangecalc](https://pypi.org/project/strangecalc/) | 11.0.1 | Wim Cosyn, Tamara Corthals, L… | 61.3 MB | Python interface to the Ghent strangecalc kaon and pion photo/electroproduction… |
+| 2026-12-02 23:13:20 | [cs-ref-audit](https://pypi.org/project/cs-ref-audit/) | 0.1.0 | ConductScience Foundation | 33.5 kB | Manuscript citation, hallucinated-DOI, metadata-mismatch, and retraction audito… |
+| 2026-12-02 23:14:33 | [ocean-metrics](https://pypi.org/project/ocean-metrics/) | 0.1.0 | Kristen Thyng <kristen.thyng@… | 4.3 MB | Model–data validation for ocean models: align model output with observations, c… |
+| 2026-12-02 23:17:50 | [vraxxa-runtime](https://pypi.org/project/vraxxa-runtime/) | 2.0.0 | Vraxxa Defenses <contact@vrax… | 23.6 kB | Deterministic, fail-closed pre-execution guardrails, egress DLP, and Ed25519 au… |
+| 2026-12-02 23:19:22 | [clockwork-sci](https://pypi.org/project/clockwork-sci/) | 0.1.0 | Nicholas Petersen | 1.3 MB | Analysis of Drosophila Activity Monitor (DAM) data: circadian period, sleep, sl… |

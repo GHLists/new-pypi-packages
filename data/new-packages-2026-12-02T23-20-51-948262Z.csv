@@ -1,0 +1,37 @@
+created_at,package,version,author,license,size,summary
+2026-12-02T22:20:33Z,tarjim,2.0.0rc1,Wael Khalifa,Apache-2.0,86714,"Arabic-first video + subtitle downloader — CLI, TUI and a local Web UI."
+2026-12-02T22:21:52Z,lgpd-guard,0.2.0,,Apache-2.0,87167,"Reversible masking of Brazilian PII for LLM calls, with streaming restore and a LiteLLM guardrail."
+2026-12-02T22:23:43Z,django-quickset,0.1.0,Yasser Shkeir,MIT,250303,"Serve a Django-Bolt read route from SQL captured once, in Python or from Rust, with the same response as before."
+2026-12-02T22:25:42Z,hornet-cpl,1.0.0,HORNET CPL contributors,Apache-2.0,186631,"Coordinate Provenance Layer - Model-agnostic, verifiable output attribution"
+2026-12-02T22:27:58Z,attrix-providers,5.3.0,Prism Insights,Apache-2.0,55171,"Risk-model data readers (QES files on S3 or disk, Prism ClickHouse / Iceberg / risk-api) shaped into the attrix provider protocol — open, pure Python"
+2026-12-02T22:28:16Z,railid-native,4.4.0,Nekomakura,MIT,23495,Dependency-free Python bindings for RailID via the railid-capi C ABI
+2026-12-02T22:28:29Z,kanjio,0.1.0,Hariansh Vashisht,Apache-2.0,96583,Terminal-based Japanese kanji learning agent with grounded dictionary facts and flashcards.
+2026-12-02T22:34:56Z,prueba-dr,1.0.0,,Proprietary,1861609,"Le das una orden en tu idioma y monta el embudo entero en GoHighLevel: brief, investigación de mercado, y despliegue de etiquetas, campos, pipeline, landing y workflow."
+2026-12-02T22:35:03Z,fingerprintscan,3.598,Phil Scordis,GPL-2.0-or-later,12670972,"Python bindings for FingerPRINTScan, the PRINTS motifs search tool"
+2026-12-02T22:37:48Z,attrix-base,1.0.0,Prism Insights,Apache-2.0,31386,"The open foundation of attrix: the provider protocol, caching and routing middleware, trading calendar, identifier mapping, holdings roll-forward and look-through"
+2026-12-02T22:38:56Z,django-native,0.2.0,Django Native Contributors,MIT,65317,Build Django. Compile. Package. Distribute.
+2026-12-02T22:39:30Z,clusterio,0.1.0,Ju Lin,MIT AND CC-BY-NC-SA-4.0,66278,"Build distributed applications with Python's dict, list and open, replicated with Raft on SQLite."
+2026-12-02T22:40:17Z,cosmic-client,0.5.0,,MIT,56360,Python SDK for the Cosmic platform API
+2026-12-02T22:40:47Z,oaio-ai,1.0.0,,MIT,12732,"Python SDK for OAIO — free, keyless 0-100 market sentiment scores for stocks and crypto."
+2026-12-02T22:42:48Z,meds-algorithm-eic-ar,0.1.0,Florent Pollet <flo1.raymond@gmail.com>,MIT,171697,"MEDS Everything-is-code autoregressive model (MEDS_EIC_AR) with zero-shot materialized trajectories and discriminative supervised, finetune and probe heads."
+2026-12-02T22:44:47Z,qeda-mcp,0.1.0,Qeda,Apache-2.0,135765,"Official MCP server for Qeda Cloud: let AI agents deploy, run and manage apps on Qeda."
+2026-12-02T22:45:15Z,jupyter-tables,0.2.0,Yarden Hasenfrats,"BSD 3-Clause License Copyright (c) 2026, yarden-has Redistribution and use in source and binary for…",43044,Visual Markdown table editor with LaTeX quick-insert helpers and RTL support for JupyterLab 4 and Notebook 7
+2026-12-02T22:46:09Z,minillama,0.2.1,,MIT,1937753,"A private local AI workspace for llama.cpp, ComfyUI media studios, and LAN/PWA access"
+2026-12-02T22:47:04Z,parallel-imaris-writer,1.2.0,Matthew Mueller,Apache-2.0,126275381,"Write Imaris (.ims) files from TIFF and Zarr volumes, in parallel"
+2026-12-02T22:48:12Z,post-analytics-python,0.1.0,CredVault,LicenseRef-CredVault-Post-Analytics-SDK,9404,First-party Post Analytics SDK for Python
+2026-12-02T22:48:14Z,career-copilot-fr,5.4.0,Career Copilot Contributors,AGPL-3.0-or-later,6482701,"Copilote universel français de recherche de stages, alternances et jobs étudiants (FastAPI, SQLite WAL, zero-PII)."
+2026-12-02T22:49:11Z,foxlogin,0.3.1,METANETSOFT,MIT,35179,"Fox Login SDK for Python: sign-up, sign-in, sessions, token verification and the Management API. User data stays in its own region (EU, TR)."
+2026-12-02T22:49:46Z,archolith-menhir-client,0.1.0,Archolith <contact@archolith.dev>,Apache-2.0,29271,"Small async client for a running Menhir server: recall, context, memory and todos."
+2026-12-02T22:50:52Z,aws_sdk_migration_hub,0.0.0,,Apache-2.0,2023,Placeholder reserving the aws_sdk_migration_hub name. Not yet functional.
+2026-12-02T23:00:48Z,romanian-cnp-validator,1.0.0,Andrei-Florin Opriș,MIT,19690,"Validate, parse and generate Romanian personal numeric codes (CNP). Zero dependencies, typed, rules backed by official sources."
+2026-12-02T23:02:04Z,xsiampy,0.1.0.dev0,xsiampy contributors,MIT,970146,"Unofficial, typed Python client (sync + async) for the Palo Alto Networks Cortex XSIAM REST APIs."
+2026-12-02T23:03:37Z,retriewell,0.5.0,Raghav Kachroo,MIT,196630,"Honest error bars for retrieval evaluation: queries grouped by item, seed-aware intervals, experiment planning."
+2026-12-02T23:05:32Z,share-check,0.1.0,ConductScience Foundation,MIT,39578,Pre-deposit scientific dataset linter and SHARE 2.0 (0-100) readiness auditor with zero runtime dependencies.
+2026-12-02T23:05:34Z,conducttraining,0.3.0,Shuhan He,MIT,158494,"Insert any CSV, JSONL, TXT, or image folder -> auto-label & blind LLM jury -> 3-second flashcard UI -> kappa receipt & Colab trainer."
+2026-12-02T23:05:36Z,share-framework,0.3.0,"Yijian Henry He, Louise Corscadden",Apache-2.0,60649,SHARE Framework: A universal metric for scientific data sharing quality
+2026-12-02T23:07:56Z,antifake-kit,1.8.1,anti-fake-kit,,128587,"Verificador universal contra mocks, dados falsos e erros escondidos - com harness multi-agente para planejamento de desenvolvimento"
+2026-12-02T23:12:38Z,strangecalc,11.0.1,"Wim Cosyn, Tamara Corthals, Lesley De Cruz, Dave Ireland, Stijn Janssen, Pieter Vancraeyveld, Tom V…",GPL-2.0-or-later,61334552,"Python interface to the Ghent strangecalc kaon and pion photo/electroproduction models (RPR-2007/2011, VR-2014)"
+2026-12-02T23:13:20Z,cs-ref-audit,0.1.0,ConductScience Foundation,MIT,33521,"Manuscript citation, hallucinated-DOI, metadata-mismatch, and retraction auditor for .bib, .tex, .md, and .docx files (zero runtime dependencies)."
+2026-12-02T23:14:33Z,ocean-metrics,0.1.0,Kristen Thyng <kristen.thyng@cworthy.org>,Apache-2.0,4310509,"Model–data validation for ocean models: align model output with observations, compute skill metrics, and plot the comparison."
+2026-12-02T23:17:50Z,vraxxa-runtime,2.0.0,Vraxxa Defenses <contact@vraxxadefenses.com>,Apache-2.0,23620,"Deterministic, fail-closed pre-execution guardrails, egress DLP, and Ed25519 audit receipts for autonomous AI agents."
+2026-12-02T23:19:22Z,clockwork-sci,0.1.0,Nicholas Petersen,GPL-3.0-or-later,1283766,"Analysis of Drosophila Activity Monitor (DAM) data: circadian period, sleep, sleep states, phase shifts and sleep deprivation."
