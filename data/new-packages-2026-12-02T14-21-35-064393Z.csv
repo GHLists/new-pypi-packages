@@ -1,0 +1,59 @@
+created_at,package,version,author,license,size,summary
+2026-12-02T13:22:10Z,tilesig,0.1.0.dev0,,MIT,756290,"Fast, memory-efficient heatmaps for large datasets with annotations and native PNG, SVG and PDF export"
+2026-12-02T13:22:14Z,isac,0.1.0,Pietro Bozzo,GPL-3.0-or-later,23689,Python port of ISAC
+2026-12-02T13:22:32Z,sockwave,0.1.0,Amir Shavit,MIT,15274,A lightweight TCP proxy and relay
+2026-12-02T13:24:34Z,2026-assignment2-expense-tracker-pipeline,1.0.1,,,14684,Expense Tracker Release (SPD course)
+2026-12-02T13:26:16Z,domain-gate,3.0.0,ChewbaccaRoars,MIT,199312,"Check whether an online store's domain looks safe to buy from: registration age, TLS and mail-auth evidence, as a CLI and an MCP server."
+2026-12-02T13:26:36Z,sumoocr,1.0.0,Docsumo,Apache-2.0,3084411,SumoOCR tiny: a 1M-parameter CPU OCR pipeline for business documents in Latin-script languages
+2026-12-02T13:27:08Z,UCAgent,2.0.0,XS-MLVP <unitychip@bosc.ac.cn>,Apache-2.0,24744288,UnityChip Verification Agent - AI-powered hardware verification tool
+2026-12-02T13:28:24Z,obdeect-shower,0.11.0,obdeect contributors,BSD-3-Clause,3410221,Fast simulation of Cherenkov light from gamma-ray air showers
+2026-12-02T13:28:27Z,obdeect-camera,0.11.0,obdeect contributors,BSD-3-Clause,4530462,"Camera response, electronics and triggers of Cherenkov telescopes"
+2026-12-02T13:29:09Z,purple-idiot,0.2.0,Purple Idiot,MIT,307332,Purple Idiot modular development framework
+2026-12-02T13:29:12Z,pfdha,0.3.0,"""Yuxiang (Gideon) Tang | 唐玉翔"" <yuxiang.tang@unimelb.edu.au>",AGPL-3.0-or-later,7907061,"Python framework for probabilistic fault displacement hazard analysis (PFDHA), including published displacement models, logic trees, hazard curves/maps, disaggregation, and uncertainty propagation."
+2026-12-02T13:30:30Z,yolo-dataset-toolkit,0.3.0,Caozheng-lab,MIT,72288,YOLO 数据集体检、格式转换与防泄漏切分：训练前先知道数据哪里坏了
+2026-12-02T13:31:28Z,meerkat-monitor,0.2.0,Benjamin Bloss,MIT,17077,Monitor CPU and RAM usage of a Python process between start and stop
+2026-12-02T13:32:48Z,crew-agentic,0.9.0,CREW contributors,MIT,387917,"Local-first AI development orchestration CLI: plan, implement, review and evaluate changes with approval gates."
+2026-12-02T13:33:16Z,pypowsybl-to-energnn,0.1.0,"Balthazar DONON <balthazar.donon@rte-france.com>, Geoffroy JAMGOTCHIAN <geoffroy.jamgotchian@rte-fr…",,239292,Data conversion pipeline from pypowsybl networks to energnn graphs.
+2026-12-02T13:34:06Z,iwym-mcp,0.2.0,cyetstar,MIT,67928,MCP server for iwym catalog (assets/instruments/tokens) and radar opportunity queries
+2026-12-02T13:36:05Z,php-vuln-check,0.2.0,Ethoic Inc,MIT,72908,"PHP vulnerability checker for PHP2Shell (CVE-2026-109618, CVE-2026-109619): audits servers, Docker images and CI. Backport-aware, zero dependencies."
+2026-12-02T13:37:12Z,guoji,0.1.0,sukiop,MIT,39403,Sandbox for AI agents: snapshot a project and roll changes back
+2026-12-02T13:40:42Z,gear5-compressor,1.0.0,,,3224,A simple Python image compression package created by mikey for testing purpose date:02-12-26(07:07) naliki visual basic exam iruku mameyy
+2026-12-02T13:41:23Z,verbox,0.2.0,Akshat Gupta,MIT,10716,"Behavioral governance, policy-as-code guardrails, and telemetry SDK for autonomous AI agents."
+2026-12-02T13:41:30Z,bambu-status,0.1.2,,,62137,Standalone terminal monitor for Bambu Lab printers on the local network
+2026-12-02T13:43:56Z,py-jsync,0.2.31,Vladimir Grebenshchikov <vova@zote.me>,,29031,Tool to run rsync utility in parallel
+2026-12-02T13:45:29Z,difftensors,0.1.0,An Long,BSD-3-Clause,43471,"Store safetensors models as diffs against their parent, and load them like full files"
+2026-12-02T13:46:43Z,23step,0.3.0,23step,Apache-2.0,36554553,"Open-source local replay server, CLI capture daemon, and OpenTelemetry hooks for AI coding agents"
+2026-12-02T13:50:01Z,xmloom,0.1.0,,MIT,8061830,"XSLT 3.0, XPath 3.1 and Schematron (incl. EN 16931 / Peppol e-invoice validation) in pure Rust — no Java"
+2026-12-02T13:50:19Z,livingproof-sim-gazebo,1.0.25,,Apache-2.0,205680,Bounded native Gazebo physics evidence
+2026-12-02T13:53:09Z,xmarks,0.2.0,Thomas Michelat <thomas.michelat@gmail.com>,MIT,129545,Backend-independent scientific plot annotations for xarray objects
+2026-12-02T13:53:46Z,seedance3ai,0.1.0,Liber Nor,MIT,6683,"Pointer package for Seedance 3.0, a browser-based AI video generator at https://seedance3ai.com/"
+2026-12-02T13:57:43Z,ceynox-sandbox,0.1.0a1,CeyNova Labs <support@ceynovahq.com>,Apache-2.0,463747,"(alpha, invite-only) Python SDK for CeyNox Sandbox, hosted sandboxes for AI agents and any untrusted code, forked from the E2B Python SDK"
+2026-12-02T13:59:09Z,cmem-plugin-calendar,0.5.2,eccenca GmbH,Apache-2.0,133565,Generate calendar reference graphs and annotate them with holidays and working days
+2026-12-02T13:59:50Z,xrf-mosaic,0.1.0,Alessandro Bombini,MIT,238353,MA-XRF multi-scan mosaicing with count-conserving spectral harmonization
+2026-12-02T14:01:34Z,neuro-coolc,2.1.0,,,60362,Three-phase sparse continual fine-tuning for PyTorch
+2026-12-02T14:02:16Z,nbx-code,0.1.0,,Apache-2.0,12596971,"NBX Code: a coding agent for your terminal, for open models served on your own hardware."
+2026-12-02T14:02:20Z,kelcode-tooley,0.1.0,,Apache-2.0,27252,Official Python SDK for the Tooley commercial API
+2026-12-02T14:02:48Z,nibux,0.1.0,,Apache-2.0,7509,"nibux, the command of NBX Code: this package installs nbx-code, which carries it."
+2026-12-02T14:03:36Z,2026-assignment2-expense-tracker-pipeline,1.0.1,,,14684,Expense Tracker Release (SPD course)
+2026-12-02T14:04:16Z,minicpc,0.1.0,Maxime Poli,,153275,Minimal implementation of CPC training
+2026-12-02T14:05:27Z,runbell,0.0.1,Runbell,Apache-2.0,12272,"Python client for Runbell: cron job and data pipeline monitoring, hosted in the EU."
+2026-12-02T14:05:45Z,TenseLytics,0.1.1,Demo IT Vala,MIT,59928,My first Python package
+2026-12-02T14:06:30Z,ssb-tools,1.0.0,Bjørnar Øvstedal,,43208,CLI med kommandoer for skjemautvikling
+2026-12-02T14:08:41Z,gear5,1.1.0,,,2924,A simple Python image compression package
+2026-12-02T14:09:06Z,complexity-range,0.0.5,Daniele Gregori <dangregori@gmail.com>,MIT,12403,Generate ranges of numbers bounded and sorted by complexity
+2026-12-02T14:09:11Z,dmr-controller-group,0.0.1,Demin Vadim <demin02vadim@gmail.com>,,161285,Route decorators for django-modern-rest controller methods
+2026-12-02T14:09:17Z,composeready,0.1.4,José Luis Segura Yuste,MIT,25490,"Comprueba, antes de 'docker compose up', si el host real cumple lo que el compose asume: rutas de bind-mount, puertos libres y GPU/NVIDIA runtime."
+2026-12-02T14:09:29Z,checkforge,0.1.8,José Luis Segura Yuste,MIT,53817,"Agregador de auditorías de repositorios: dependencias, secretos, código muerto, hotspots de git — un informe, arquitectura de plugins."
+2026-12-02T14:09:33Z,quietfail-sh,0.2.5,José Luis Segura Yuste,MIT,36415,"Encuentra scripts, unidades systemd, crontabs y workflows de CI que registran un error pero igualmente terminan en éxito (exit 0)."
+2026-12-02T14:09:34Z,mcp-server-privacy-compliance-assistant,0.1.0,Saeed Yari,Apache-2.0,290121,"Independent, community-maintained MCP server for multi-region data privacy compliance: GDPR, UK GDPR, CCPA/CPRA, LGPD, PIPL, DPDP and US state laws."
+2026-12-02T14:11:33Z,depweight,0.1.5,José Luis Segura Yuste,MIT,23809,"No solo el grafo de dependencias: cuanto se usa realmente cada una, para saber si de verdad la necesitas entera."
+2026-12-02T14:11:40Z,changewhy,0.1.6,José Luis Segura Yuste,MIT,29939,"Genera un changelog real comparando dos versiones: diff de API pública Python, cambios de dependencias, y comandos CLI añadidos/eliminados -- no solo mensajes de commit."
+2026-12-02T14:11:54Z,filewhy,0.2.6,José Luis Segura Yuste,MIT,35217,"Agregador de señales de riesgo entre formatos de fichero (identidad real vs extensión, riesgos de ZIP/JAR/APK, riesgos de PDF) en un solo informe -- sin ejecutar ni abrir nada peligroso."
+2026-12-02T14:13:55Z,depexplain,0.1.4,José Luis Segura Yuste,MIT,25956,"Traduce ImportError/ModuleNotFoundError a un diagnóstico claro: qué tienes instalado, qué pide el proyecto, y el comando exacto para arreglarlo."
+2026-12-02T14:13:59Z,pushward,0.2.6,José Luis Segura Yuste,MIT,49967,"Escáner pre-commit/pre-push de secretos y datos reales (IPs, nombres, entidades) antes de que lleguen a un repo — arquitectura de plugins."
+2026-12-02T14:14:09Z,diskwhy,0.1.7,José Luis Segura Yuste,MIT,31250,"Explica por qué una carpeta pesa tanto y qué es seguro borrar: node_modules/venvs regenerables, entornos huérfanos, lockfiles duplicados, espacio reclamable de Docker."
+2026-12-02T14:15:59Z,staleif,0.1.5,José Luis Segura Yuste,MIT,25690,"Encuentra bloques 'if sys.version_info < (X, Y)' que ya son codigo muerto porque el requires-python del proyecto ya no soporta versiones tan viejas -- con contexto de git blame de cuando se anadieron."
+2026-12-02T14:16:14Z,mcp-guard-lite,0.1.0,Kotcherla Murali Krishna,MIT,46700,"Zero-dependency Model Context Protocol (MCP) security SDK for AI agents. Enforce tool policies, require approval, and redact sensitive results."
+2026-12-02T14:17:32Z,spechatch,0.47.1,Carlo Tasca,MIT,475932,"Spec-Driven Development (SDD) CLI, Native MCP Server & Multi-Project Incubator Server for human + AI agent teams."
+2026-12-02T14:19:14Z,riskbound,0.1.1,,Apache-2.0,31418,"Ask Riskbound before an AI agent acts, then carry out the answer."
+2026-12-02T14:20:26Z,xpdfsuite-ID11,1.0.0,Nicolas Ratel-Ramond,MIT,260999,Python toolkit for X-ray pair distribution function (xPDF) analysis from ID11 data
