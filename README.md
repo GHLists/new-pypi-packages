@@ -8,46 +8,46 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-02 06:19 UTC
+## Latest list — 2026-12-02 07:18 UTC
 
-New packages created between 2026-12-02 05:19 UTC and 2026-12-02 06:19 UTC.
+New packages created between 2026-12-02 06:19 UTC and 2026-12-02 07:18 UTC.
 
-[Full CSV](data/new-packages-2026-12-02T06-19-36-099342Z.csv)
+[Full CSV](data/new-packages-2026-12-02T07-18-59-467219Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-12-02 05:20:23 | [ctxbook](https://pypi.org/project/ctxbook/) | 0.1.0 | Gupta Mayank | 372.6 kB | Local-first shared memory for MCP clients, with versioned facts. |
-| 2026-12-02 05:20:45 | [nom-de-broom](https://pypi.org/project/nom-de-broom/) | 0.3.0 | Gaurav Sood | 64.0 kB | Clean, parse, and deduplicate lists of dirty human names |
-| 2026-12-02 05:21:04 | [kurdpdf](https://pypi.org/project/kurdpdf/) | 0.1.0 | Dolan H. | 1.1 MB | Convert Central Kurdish (Sorani) PDFs to text, Markdown, DOCX and JSON, with Ha… |
-| 2026-12-02 05:21:42 | [bylines](https://pypi.org/project/bylines/) | 0.3.0 | kaamura | 50.5 kB | Verify that an AI agent's submitted work was really written in its session: rep… |
-| 2026-12-02 05:24:59 | [terraworkbench](https://pypi.org/project/terraworkbench/) | 1.2.0 | Jordan Zavaleta | 1.0 MB | QGIS-independent scientific kernels for TerraWorkbench |
-| 2026-12-02 05:25:05 | [mwa-giant-squid](https://pypi.org/project/mwa-giant-squid/) | 3.0.0 | Greg Sleap <greg.sleap@curtin… | 11.6 MB | Python bindings for giant-squid, a client for the MWA ASVO |
-| 2026-12-02 05:26:05 | [paretorium](https://pypi.org/project/paretorium/) | 0.1.1 |  | 137.0 kB | Author and run modular systems engineering trade studies |
-| 2026-12-02 05:28:22 | [agentopia-trust-sdk](https://pypi.org/project/agentopia-trust-sdk/) | 0.2.0 |  | 23.1 kB | Async Python client for Agentopia MCP trust scores |
-| 2026-12-02 05:29:24 | [livingproof-health](https://pypi.org/project/livingproof-health/) | 1.5.4 |  | 579.3 kB | Robot wellness and health observation CLI plugin for Living Proof Labs. |
-| 2026-12-02 05:29:34 | [kratosid](https://pypi.org/project/kratosid/) | 2.0.0 | KratosID <support@kratosid.co… | 58.7 kB | Python SDK for KratosID passwordless authentication |
-| 2026-12-02 05:33:52 | [aipass-watchdog](https://pypi.org/project/aipass-watchdog/) | 0.0.1 | AIPass | 2.1 kB | Reserved for the AIPass project. Code arrives with 0.1.0. |
-| 2026-12-02 05:33:59 | [aipass-git](https://pypi.org/project/aipass-git/) | 0.0.1 | AIPass | 2.0 kB | Reserved for the AIPass project. Code arrives with 0.1.0. |
-| 2026-12-02 05:37:06 | [graphic-pic](https://pypi.org/project/graphic-pic/) | 1.0.0 | Angus Muffatti | 2.4 MB | GraPHIC (Graph-Captured Plasma Hybrid-Implicit Code): Sub-nanosecond GPU-native… |
-| 2026-12-02 05:37:41 | [fern-memory](https://pypi.org/project/fern-memory/) | 0.1.0 |  | 75.9 kB | Local long-memory MCP server for coding agents, powered by the Fern-LS1 model |
-| 2026-12-02 05:39:47 | [millrace-evolve](https://pypi.org/project/millrace-evolve/) | 0.1.0 |  | 27.0 kB | Local comparison of two citation rules on controlled evidence |
-| 2026-12-02 05:41:38 | [fallowcrew](https://pypi.org/project/fallowcrew/) | 0.0.0 |  | 3.0 kB | Runs a company's AI agent staff on its GitLab projects, on model capacity that… |
-| 2026-12-02 05:44:38 | [pytinydiffsim-cubins](https://pypi.org/project/pytinydiffsim-cubins/) | 0.9.14 | Eric Heiden, David Millard, E… | 5.5 MB | The CUDA kernels of pytinydiffsim's path tracer, compiled for each GPU architec… |
-| 2026-12-02 05:45:47 | [gpic-desktop](https://pypi.org/project/gpic-desktop/) | 0.3.0 | Debakar Roy | 157.1 kB | Python tool to push pics and videos to Google Photos |
-| 2026-12-02 05:48:53 | [doclife](https://pypi.org/project/doclife/) | 0.1.0 |  | 75.4 kB | Frontmatter checks for docs in git, with modified dates stamped by a hook and a… |
-| 2026-12-02 05:53:30 | [shiny-carbonite](https://pypi.org/project/shiny-carbonite/) | 0.1.0 | Evan Brand | 2.7 MB | IBM's Carbon Design System for Shiny for Python |
-| 2026-12-02 05:55:11 | [roke-buddy](https://pypi.org/project/roke-buddy/) | 0.0.2 | Roke | 736.2 kB | RokeBuddy: a Model Context Protocol server for Roke enterprise services |
-| 2026-12-02 05:58:05 | [pylithium](https://pypi.org/project/pylithium/) | 0.0.2 |  | 23.3 kB | Dependency-free electrical and lithium-battery calculations: Ohm's law, power,… |
-| 2026-12-02 05:58:46 | [paulicert](https://pypi.org/project/paulicert/) | 0.1.0 | A Muh Mufqi Zuhudi <moefqy@ro… | 156.3 kB | Qiskit-native certification of the Pauli Twirl Approximation, minimal selective… |
-| 2026-12-02 06:00:08 | [ezceq](https://pypi.org/project/ezceq/) | 0.1.0 |  | 2.4 MB | BE-Bridge Ver.7.0 CEQ record reader with a Rust core |
-| 2026-12-02 06:03:04 | [dash-carbonite](https://pypi.org/project/dash-carbonite/) | 0.1.0 | Evan Brand | 2.9 MB | IBM's Carbon Design System for Dash |
-| 2026-12-02 06:03:28 | [zenofmcp](https://pypi.org/project/zenofmcp/) | 0.1.0 | Anuj Sadani <anuj.sadani3@gma… | 22.2 kB | The Zen of MCP: principles for designing tools that models can use well. Printe… |
-| 2026-12-02 06:03:34 | [zenofagents](https://pypi.org/project/zenofagents/) | 0.1.0 | Anuj Sadani <anuj.sadani3@gma… | 20.1 kB | The Zen of Agents: principles for deciding what an AI agent may do on its own.… |
-| 2026-12-02 06:03:35 | [zenofcontext](https://pypi.org/project/zenofcontext/) | 0.1.0 | Anuj Sadani <anuj.sadani3@gma… | 20.2 kB | The Zen of Context: principles for deciding what goes into a model's context wi… |
-| 2026-12-02 06:05:54 | [zenofharness](https://pypi.org/project/zenofharness/) | 0.1.0 | Anuj Sadani <anuj.sadani3@gma… | 20.9 kB | The Zen of Harness: principles for the code around a model: the loop, tool exec… |
-| 2026-12-02 06:05:55 | [zenofevals](https://pypi.org/project/zenofevals/) | 0.1.0 | Anuj Sadani <anuj.sadani3@gma… | 20.4 kB | The Zen of Evals: principles for measuring whether an AI system actually works.… |
-| 2026-12-02 06:05:57 | [zenofskills](https://pypi.org/project/zenofskills/) | 0.1.0 | Anuj Sadani <anuj.sadani3@gma… | 20.0 kB | The Zen of Skills: principles for writing agent skills: packaged instructions,… |
-| 2026-12-02 06:08:31 | [hil-attest](https://pypi.org/project/hil-attest/) | 0.1.0 | Jay Panchal | 29.2 kB | Create reproducible in-toto test attestations for embedded hardware-in-the-loop… |
-| 2026-12-02 06:13:38 | [leapgraph](https://pypi.org/project/leapgraph/) | 0.6.0 | xiaoyu-hue | 120.4 kB | 从经验数据中学习概念关联、执行概率跳跃与闭环检测的 Python 算法库，核心零依赖、扩散可选加速 |
-| 2026-12-02 06:18:24 | [kekkai-ai](https://pypi.org/project/kekkai-ai/) | 0.1.0 | Shineos Inc. | 18.7 kB | Thin synchronous client for Kekkai-AI, an on-premises AI guardrail engine |
-| 2026-12-02 06:18:51 | [latent-image](https://pypi.org/project/latent-image/) | 0.3.0 |  | 89.4 kB | Agent-friendly, non-destructive photo develop engine: JSON params in, rendered… |
+| 2026-12-02 05:51:28 | [svalinn-probe](https://pypi.org/project/svalinn-probe/) | 0.1.0 | Suchit Chopade | 62.4 kB | Test-mode adapter for Svalinn grey-box probes. Inert unless every safety gate p… |
+| 2026-12-02 06:19:40 | [agent-tool-call-gate](https://pypi.org/project/agent-tool-call-gate/) | 0.1.0 | Waseem Mushtaq <waseemmushtaq… | 76.3 kB | Deterministic policy enforcement for agent tool calls |
+| 2026-12-02 06:21:02 | [swarm-provenance-mcp](https://pypi.org/project/swarm-provenance-mcp/) | 0.3.0 | Datafund | 344.3 kB | MCP server that lets AI agents store, sign, anchor and verify data provenance o… |
+| 2026-12-02 06:21:49 | [ailc](https://pypi.org/project/ailc/) | 0.1.1 |  | 5.6 kB | Demo installer: one convention-writer agent and two skills, showing the AI-DLC… |
+| 2026-12-02 06:26:53 | [forgetsafe](https://pypi.org/project/forgetsafe/) | 0.1.0 |  | 357.2 kB | Lineage-complete deletion for AI agent memory, with verifiable deletion certifi… |
+| 2026-12-02 06:28:28 | [custlytics](https://pypi.org/project/custlytics/) | 0.2.0 | Murat Öztürkmen | 27.9 kB | Lightweight customer analytics (RFM, cohorts, lifetimes-style summaries) for pa… |
+| 2026-12-02 06:32:10 | [aa-fenrir](https://pypi.org/project/aa-fenrir/) | 1.0.0 | Geuthur <devgeuthur@gmail.com> | 2.5 MB | Here is your description |
+| 2026-12-02 06:32:46 | [rcfp](https://pypi.org/project/rcfp/) | 1.0.0rc2 |  | 423.0 MB | RCFP raster tile server with a shared Rust core |
+| 2026-12-02 06:33:03 | [bsuml](https://pypi.org/project/bsuml/) | 0.1.0 |  | 45.4 kB | Run User Mode Linux guests on simulation time with Virtio devices |
+| 2026-12-02 06:33:46 | [alphakiln](https://pypi.org/project/alphakiln/) | 0.3.0 |  | 4.3 MB | Agent-ready quantitative factor research harness |
+| 2026-12-02 06:35:13 | [svalinn-scan](https://pypi.org/project/svalinn-scan/) | 0.1.0 | Suchit Chopade | 399.5 kB | Evidence-first security regression testing for Python AI agents. Deterministic:… |
+| 2026-12-02 06:36:58 | [unified-query](https://pypi.org/project/unified-query/) | 2.1.0 |  | 435.1 kB | Python SDK for querying Doris, ClickHouse, MySQL, PostgreSQL and Hive |
+| 2026-12-02 06:37:35 | [findort](https://pypi.org/project/findort/) | 1.0.2 | Kramer Multimedia Solutions | 13.2 kB | Geocoding and address search on OpenStreetMap. Tiny client for the Findort API. |
+| 2026-12-02 06:39:36 | [dengueriskcdmx](https://pypi.org/project/dengueriskcdmx/) | 0.1.0 | Fabian Correa-Morales, Heron… | 1.9 MB | Data, rasters and model-evaluation tools (classification metrics, TOPSIS, Taylo… |
+| 2026-12-02 06:43:26 | [tsap-compute-sdk](https://pypi.org/project/tsap-compute-sdk/) | 0.1.0 |  | 62.1 kB | Python tenant client for Tsap Compute Infrastructure |
+| 2026-12-02 06:44:17 | [rdf2geojson](https://pypi.org/project/rdf2geojson/) | 0.10.1 | Ashley Sommer | 98.1 kB | A Python package that converts any RDF to GeoJSON |
+| 2026-12-02 06:44:51 | [study-anxiety-tamer](https://pypi.org/project/study-anxiety-tamer/) | 1.0.1 | study-anxiety-tamer | 13.4 kB | 备考心态安抚与进度校准 Agent：安抚 Agent 接纳焦虑、减少自我攻击；校准 Agent 调整目标、拆分轻量任务、搭配正向鼓励节奏。 |
+| 2026-12-02 06:45:22 | [omop-semantic-projection](https://pypi.org/project/omop-semantic-projection/) | 0.1.0 |  | 26.6 kB | Projects source records into OMOP CDM row fragments through Groundworkers. |
+| 2026-12-02 06:46:08 | [edit-core-comm](https://pypi.org/project/edit-core-comm/) | 0.1.1 | Sanskrit Coders <sanskrit-pro… | 83.9 kB | Focused editor for विश्वास-प्रस्तुतिः and selected commentary blocks across vis… |
+| 2026-12-02 06:47:19 | [jiushu-governance](https://pypi.org/project/jiushu-governance/) | 0.1.3 | tanbopiao | 172.2 kB | Nine-pivot governance runtime: long-task dispatch with checkpoints, event-strea… |
+| 2026-12-02 06:47:51 | [improve-skills-loop-system](https://pypi.org/project/improve-skills-loop-system/) | 0.1.4 |  | 152.3 kB | Project-local skill learning, shared trials and replay evidence |
+| 2026-12-02 06:50:56 | [henfoil](https://pypi.org/project/henfoil/) | 0.3.6 | HENDOI TECHNOLOGIES PRIVATE L… | 32.9 kB | Official HENFOIL Python SDK (HF-SDK-001) — production section client: polars, T… |
+| 2026-12-02 06:54:25 | [cg-code](https://pypi.org/project/cg-code/) | 0.1.2 | Deepu Mondal <deepu143w@gmail… | 71.5 kB | Unique work Python library |
+| 2026-12-02 06:57:42 | [self-compassion-coach](https://pypi.org/project/self-compassion-coach/) | 1.0.1 | self-compassion-coach | 12.6 kB | 自我批评捕捉与自我关怀 Agent：捕捉 Agent 识别严苛自我批判；关怀 Agent 引导换视角看待失误、练习善待自己、降低持续内耗。 |
+| 2026-12-02 06:58:13 | [flukt](https://pypi.org/project/flukt/) | 0.1.0 | cstausland | 132.7 MB | Simulation of flying rigid bodies: rockets, aircraft and orbits, set up in JSON |
+| 2026-12-02 06:58:57 | [intimacy-connect-guide](https://pypi.org/project/intimacy-connect-guide/) | 1.0.1 | intimacy-connect-guide | 25.8 kB | 情侣沟通辅助：感受翻译 Agent + 冲突预警 Agent，基于 acps-sdk (ACPs) 智能体互联协议实现多 Agent 协作。 |
+| 2026-12-02 07:00:58 | [kanok](https://pypi.org/project/kanok/) | 0.1.0 |  | 4.9 MB | Fast retrieval and classic ML algorithms, written from scratch in Rust, with Py… |
+| 2026-12-02 07:03:42 | [wagmipro](https://pypi.org/project/wagmipro/) | 0.0.1 | WAGMI.PRO | 2.4 kB | WAGMI.PRO Python SDK. Coming soon |
+| 2026-12-02 07:09:22 | [hensynth](https://pypi.org/project/hensynth/) | 0.1.0 | HENDOI TECHNOLOGIES PRIVATE L… | 13.4 kB | Official HENSYNTH Python SDK (HS-SDK-001) — aircraft / mission synthesis: proje… |
+| 2026-12-02 07:09:25 | [henmesh](https://pypi.org/project/henmesh/) | 0.1.0 | HENDOI TECHNOLOGIES PRIVATE L… | 13.3 kB | Official HENMESH Python SDK (HM-SDK-001) — mesh / Δs1 prep: 2-D airfoil/section… |
+| 2026-12-02 07:09:28 | [henflow](https://pypi.org/project/henflow/) | 0.1.0 | HENDOI TECHNOLOGIES PRIVATE L… | 13.3 kB | Official HENFLOW Python SDK (HFLOW-SDK-001) — viscous / Euler / NS screening CF… |
+| 2026-12-02 07:09:59 | [marauder-register](https://pypi.org/project/marauder-register/) | 1.2.0 | Marauder Maintainer, esynr3z | 107.1 kB | Control and status register (CSR) map generator for HDL projects |
+| 2026-12-02 07:14:04 | [vnlogos](https://pypi.org/project/vnlogos/) | 0.5.2 |  | 19.9 MB | Vietnamese bank and merchant logos, dishes, line icons and statement matching |
+| 2026-12-02 07:14:56 | [einstein-harness](https://pypi.org/project/einstein-harness/) | 0.3.0 | Einstein-OS <1124545056@qq.co… | 373.5 kB | 组织化 AI 智能体运行框架 — Einstein-Harness（六层架构 + 生态接入 + 通讯通道 + 接口层） |
+| 2026-12-02 07:15:33 | [social-phobia-nav](https://pypi.org/project/social-phobia-nav/) | 1.0.1 | social-phobia-nav | 12.6 kB | 社交预案与安全感调节 Agent：预案 Agent 提前沟通流程、准备应对话术；调节 Agent 预判紧张节点、配套呼吸放松引导、逐步建立社交安全感。 |

@@ -1,0 +1,36 @@
+created_at,package,version,author,license,size,summary
+2026-12-02T05:51:28Z,svalinn-probe,0.1.0,Suchit Chopade,Apache-2.0,62381,Test-mode adapter for Svalinn grey-box probes. Inert unless every safety gate passes; never install in production.
+2026-12-02T06:19:40Z,agent-tool-call-gate,0.1.0,Waseem Mushtaq <waseemmushtaq045@gmail.com>,MIT,76254,Deterministic policy enforcement for agent tool calls
+2026-12-02T06:21:02Z,swarm-provenance-mcp,0.3.0,Datafund,MIT,344315,"MCP server that lets AI agents store, sign, anchor and verify data provenance on Swarm."
+2026-12-02T06:21:49Z,ailc,0.1.1,,,5568,"Demo installer: one convention-writer agent and two skills, showing the AI-DLC packaging flow."
+2026-12-02T06:26:53Z,forgetsafe,0.1.0,,MIT,357170,"Lineage-complete deletion for AI agent memory, with verifiable deletion certificates."
+2026-12-02T06:28:28Z,custlytics,0.2.0,Murat Öztürkmen,MIT,27867,"Lightweight customer analytics (RFM, cohorts, lifetimes-style summaries) for pandas and polars."
+2026-12-02T06:32:10Z,aa-fenrir,1.0.0,Geuthur <devgeuthur@gmail.com>,"GNU GENERAL PUBLIC LICENSE Version 3, 29 June 2007 Copyright (C) 2007 Free Software Foundation, Inc…",2492101,Here is your description
+2026-12-02T06:32:46Z,rcfp,1.0.0rc2,,"MIT License Copyright (c) 2018 DHI GRAS Permission is hereby granted, free of charge, to any person…",422983941,RCFP raster tile server with a shared Rust core
+2026-12-02T06:33:03Z,bsuml,0.1.0,,Apache-2.0,45361,Run User Mode Linux guests on simulation time with Virtio devices
+2026-12-02T06:33:46Z,alphakiln,0.3.0,,Apache-2.0,4324485,Agent-ready quantitative factor research harness
+2026-12-02T06:35:13Z,svalinn-scan,0.1.0,Suchit Chopade,Apache-2.0 AND CC-BY-SA-4.0,399491,Evidence-first security regression testing for Python AI agents. Deterministic: no generative AI decides anything.
+2026-12-02T06:36:58Z,unified-query,2.1.0,,Apache-2.0,435069,"Python SDK for querying Doris, ClickHouse, MySQL, PostgreSQL and Hive"
+2026-12-02T06:37:35Z,findort,1.0.2,Kramer Multimedia Solutions,MIT,13189,Geocoding and address search on OpenStreetMap. Tiny client for the Findort API.
+2026-12-02T06:39:36Z,dengueriskcdmx,0.1.0,"Fabian Correa-Morales, Heron Huerta, María D. Mejía-Guevara, Héctor Gómez-Dantés, Eduardo Dávalos B…",MIT,1926941,"Data, rasters and model-evaluation tools (classification metrics, TOPSIS, Taylor diagram) for the dengue transmission risk map of the Mexico City Metropolitan Area (Python version of the R package de…"
+2026-12-02T06:43:26Z,tsap-compute-sdk,0.1.0,,,62056,Python tenant client for Tsap Compute Infrastructure
+2026-12-02T06:44:17Z,rdf2geojson,0.10.1,Ashley Sommer,BSD-3-Clause,98069,A Python package that converts any RDF to GeoJSON
+2026-12-02T06:44:51Z,study-anxiety-tamer,1.0.1,study-anxiety-tamer,MIT,13391,备考心态安抚与进度校准 Agent：安抚 Agent 接纳焦虑、减少自我攻击；校准 Agent 调整目标、拆分轻量任务、搭配正向鼓励节奏。
+2026-12-02T06:45:22Z,omop-semantic-projection,0.1.0,,,26586,Projects source records into OMOP CDM row fragments through Groundworkers.
+2026-12-02T06:46:08Z,edit-core-comm,0.1.1,Sanskrit Coders <sanskrit-programmers@googlegroups.com>,MIT,83899,Focused editor for विश्वास-प्रस्तुतिः and selected commentary blocks across vishvAsa Markdown corpora with prefill sync and local-diff-san links
+2026-12-02T06:47:19Z,jiushu-governance,0.1.3,tanbopiao,MIT,172210,"Nine-pivot governance runtime: long-task dispatch with checkpoints, event-stream memory machine, three Axiom gates, MCP server shell over stdio."
+2026-12-02T06:47:51Z,improve-skills-loop-system,0.1.4,,MIT,152280,"Project-local skill learning, shared trials and replay evidence"
+2026-12-02T06:50:56Z,henfoil,0.3.6,HENDOI TECHNOLOGIES PRIVATE LIMITED <support@hendoi.com>,LicenseRef-Proprietary,32924,"Official HENFOIL Python SDK (HF-SDK-001) — production section client: polars, Trust, suite, wing PIPE, 2-D RANS, batch/select, icing/erosion, meters."
+2026-12-02T06:54:25Z,cg-code,0.1.2,Deepu Mondal <deepu143w@gmail.com>,,71480,Unique work Python library
+2026-12-02T06:57:42Z,self-compassion-coach,1.0.1,self-compassion-coach,MIT,12576,自我批评捕捉与自我关怀 Agent：捕捉 Agent 识别严苛自我批判；关怀 Agent 引导换视角看待失误、练习善待自己、降低持续内耗。
+2026-12-02T06:58:13Z,flukt,0.1.0,cstausland,MIT,132690238,"Simulation of flying rigid bodies: rockets, aircraft and orbits, set up in JSON"
+2026-12-02T06:58:57Z,intimacy-connect-guide,1.0.1,intimacy-connect-guide,MIT,25769,情侣沟通辅助：感受翻译 Agent + 冲突预警 Agent，基于 acps-sdk (ACPs) 智能体互联协议实现多 Agent 协作。
+2026-12-02T07:00:58Z,kanok,0.1.0,,MIT OR Apache-2.0,4852777,"Fast retrieval and classic ML algorithms, written from scratch in Rust, with Python bindings."
+2026-12-02T07:03:42Z,wagmipro,0.0.1,WAGMI.PRO,,2389,WAGMI.PRO Python SDK. Coming soon
+2026-12-02T07:09:22Z,hensynth,0.1.0,HENDOI TECHNOLOGIES PRIVATE LIMITED <support@hendoi.com>,LicenseRef-Proprietary,13441,"Official HENSYNTH Python SDK (HS-SDK-001) — aircraft / mission synthesis: projects, synthesize, analyze, mission, optimize, trade-study."
+2026-12-02T07:09:25Z,henmesh,0.1.0,HENDOI TECHNOLOGIES PRIVATE LIMITED <support@hendoi.com>,LicenseRef-Proprietary,13268,"Official HENMESH Python SDK (HM-SDK-001) — mesh / Δs1 prep: 2-D airfoil/section, 3-D wing, quality, independence, FSI map."
+2026-12-02T07:09:28Z,henflow,0.1.0,HENDOI TECHNOLOGIES PRIVATE LIMITED <support@hendoi.com>,LicenseRef-Proprietary,13309,"Official HENFLOW Python SDK (HFLOW-SDK-001) — viscous / Euler / NS screening CFD: panel, viscous, Euler, NS-SA/SST/RKE/RSM, 3-D wing."
+2026-12-02T07:09:59Z,marauder-register,1.2.0,"Marauder Maintainer, esynr3z",MIT,107146,Control and status register (CSR) map generator for HDL projects
+2026-12-02T07:14:04Z,vnlogos,0.5.2,,MIT,19897322,"Vietnamese bank and merchant logos, dishes, line icons and statement matching"
+2026-12-02T07:14:56Z,einstein-harness,0.3.0,Einstein-OS <1124545056@qq.com>,MIT,373508,组织化 AI 智能体运行框架 — Einstein-Harness（六层架构 + 生态接入 + 通讯通道 + 接口层）
+2026-12-02T07:15:33Z,social-phobia-nav,1.0.1,social-phobia-nav,MIT,12630,社交预案与安全感调节 Agent：预案 Agent 提前沟通流程、准备应对话术；调节 Agent 预判紧张节点、配套呼吸放松引导、逐步建立社交安全感。
