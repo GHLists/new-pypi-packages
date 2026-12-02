@@ -8,38 +8,32 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-02 03:19 UTC
+## Latest list — 2026-12-02 04:20 UTC
 
-New packages created between 2026-12-02 02:19 UTC and 2026-12-02 03:19 UTC.
+New packages created between 2026-12-02 03:19 UTC and 2026-12-02 04:20 UTC.
 
-[Full CSV](data/new-packages-2026-12-02T03-19-02-460826Z.csv)
+[Full CSV](data/new-packages-2026-12-02T04-20-33-056599Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-12-02 02:19:17 | [anchorgate](https://pypi.org/project/anchorgate/) | 0.1.0 | Manuel Ricardo Perez Reyes <m… | 155.5 kB | An evaluation protocol with a gate: anchoring, fold auditing and seed-resolved… |
-| 2026-12-02 02:22:55 | [branddrive-python-sdk](https://pypi.org/project/branddrive-python-sdk/) | 0.1.1 | Ogenna Israel | 86.4 kB | Official Python SDK for the BrandDrive API |
-| 2026-12-02 02:24:45 | [puzzle-sdk-internal](https://pypi.org/project/puzzle-sdk-internal/) | 0.0.0 | Puzzle Electronics <support@p… | 1.1 kB | Name reserved by Puzzle Electronics. Not a public package; install puzzle-sdk. |
-| 2026-12-02 02:29:13 | [django-table-expressions](https://pypi.org/project/django-table-expressions/) | 0.3.0 |  | 73.8 kB | Queryset and table-function sources for Django queries |
-| 2026-12-02 02:32:44 | [saearth](https://pypi.org/project/saearth/) | 0.1.1 |  | 10.2 MB | Sparse, interpretable Earth embeddings: sparse autoencoders and LLM-agent inter… |
-| 2026-12-02 02:33:19 | [korean-nlp](https://pypi.org/project/korean-nlp/) | 0.1.1 | K-NLP contributors | 3.4 MB | K-Morph Korean morphological analysis, native POS tagging, and surface generati… |
-| 2026-12-02 02:33:45 | [aliris-agent](https://pypi.org/project/aliris-agent/) | 0.0.1 | Aliris | 2.0 kB | Reserved by Aliris. Install Aliris from https://aliris.com |
-| 2026-12-02 02:33:46 | [aliris-cli](https://pypi.org/project/aliris-cli/) | 0.0.1 | Aliris | 2.0 kB | Reserved by Aliris. Install Aliris from https://aliris.com |
-| 2026-12-02 02:33:47 | [aliris](https://pypi.org/project/aliris/) | 0.0.1 | Aliris | 1.9 kB | Reserved by Aliris. Install Aliris from https://aliris.com |
-| 2026-12-02 02:35:32 | [firefox-custom](https://pypi.org/project/firefox-custom/) | 0.1.3 |  | 102.3 kB | Make Firefox feel like Chrome: an extensible, reversible customization installe… |
-| 2026-12-02 02:36:59 | [hfaf](https://pypi.org/project/hfaf/) | 0.1.0 | Spartan-293 | 70.0 kB | Hardware & Firmware Assisted Forge — IA local con aprobación humana |
-| 2026-12-02 02:38:23 | [llm-output-guard-lite](https://pypi.org/project/llm-output-guard-lite/) | 0.1.0 |  | 40.3 kB | Local heuristic output guardrails for LLM applications |
-| 2026-12-02 02:40:53 | [vs2convert](https://pypi.org/project/vs2convert/) | 0.2.1 | Andrew Miller | 119.1 kB | Convert Shadertoy, ISF and GLSLSandbox shaders to VS 2 .frag files |
-| 2026-12-02 02:45:43 | [pydartsnut-scratch](https://pypi.org/project/pydartsnut-scratch/) | 0.1.0 |  | 108.3 kB | Scratch 3 interpreter for the Dartsnut panel |
-| 2026-12-02 02:47:35 | [cyclic-text-compressor](https://pypi.org/project/cyclic-text-compressor/) | 0.1.0 | Randall Lujan | 74.5 kB | Lossless UTF-8 text encoding with cyclic alignment tracks |
-| 2026-12-02 02:49:27 | [artex-ai](https://pypi.org/project/artex-ai/) | 1.2.0 |  | 4.7 kB | ARTEX AI - Windows Desktop AI Assistant |
-| 2026-12-02 02:53:45 | [aipass-compass](https://pypi.org/project/aipass-compass/) | 0.0.1 | AIPass | 2.1 kB | Reserved for the AIPass project. Code arrives with 0.1.0. |
-| 2026-12-02 02:57:03 | [langchain-popcorn](https://pypi.org/project/langchain-popcorn/) | 0.1.0 | Violet Herod <violet@briarwoo… | 16.4 kB | LangChain tools for POPCORN, the witness service at 767-2676.com run by Violet… |
-| 2026-12-02 02:57:32 | [open-daytona](https://pypi.org/project/open-daytona/) | 0.1.0 |  | 28.3 kB | Clients for open-daytona, a self-hosted Daytona-compatible sandbox pool (rootle… |
-| 2026-12-02 03:00:01 | [osa-voxcpm](https://pypi.org/project/osa-voxcpm/) | 0.1.12 |  | 30.5 kB | VoxCPM2 TTS engine extension for OpenSpeechAPI (voice cloning, voice design, 30… |
-| 2026-12-02 03:00:18 | [osa-spark-tts](https://pypi.org/project/osa-spark-tts/) | 0.1.11 |  | 40.1 kB | Spark-TTS engine extension for OpenSpeechAPI (zero-shot voice cloning + control… |
-| 2026-12-02 03:00:24 | [osa-qwen3-asr](https://pypi.org/project/osa-qwen3-asr/) | 0.1.5 |  | 25.7 kB | Qwen3-ASR engine extension for OpenSpeechAPI |
-| 2026-12-02 03:01:54 | [conformo-face](https://pypi.org/project/conformo-face/) | 0.2.0 |  | 12.7 kB | Cliente Python oficial para a API REST Conformo Face (v1). |
-| 2026-12-02 03:02:34 | [osa-extension-index](https://pypi.org/project/osa-extension-index/) | 2026.12.2 |  | 3.9 kB | The official extension index of OpenSpeechAPI (data only: index.yaml + its sign… |
-| 2026-12-02 03:09:50 | [gamma-wadati](https://pypi.org/project/gamma-wadati/) | 0.1.0.dev1 |  | 67.8 kB | Earthquake phase association and location as a Bayesian Gaussian mixture on the… |
-| 2026-12-02 03:14:33 | [build-unit](https://pypi.org/project/build-unit/) | 1.1.1 |  | 192.8 kB | Deterministic, repeatable and auditable builds, run concurrently across hosts a… |
-| 2026-12-02 03:17:29 | [zestdb-py](https://pypi.org/project/zestdb-py/) | 0.1.0 | Adam Benahmed | 3.9 kB | Official Python client for ZestDB, a disk-persistent key-value database written… |
+| 2026-12-02 03:19:57 | [autp](https://pypi.org/project/autp/) | 0.1.0a1 | AUTP Contributors | 19.5 kB | Agent UI Tree Protocol (AUTP) v0.1 — Semantic UI tree data models, Compact DSL… |
+| 2026-12-02 03:23:53 | [toneperfect](https://pypi.org/project/toneperfect/) | 0.3.0 | TonePerfect <nik@toneperfect.… | 35.8 kB | Pronunciation assessment API client: sentence, word and phoneme scores in 10 la… |
+| 2026-12-02 03:25:24 | [lh-padlink](https://pypi.org/project/lh-padlink/) | 2.4.0 |  | 77.2 kB | LH-PadLink / Pico HID mouse automation client and .mouse DSL compiler |
+| 2026-12-02 03:26:34 | [tritonq](https://pypi.org/project/tritonq/) | 0.1.0a1 |  | 21.0 kB | Triton-Quantum: quantum simulation kernels extracted from FlagQuantum |
+| 2026-12-02 03:28:22 | [yomicchi](https://pypi.org/project/yomicchi/) | 0.1.0 |  | 1.3 MB | Yomitan-style popup dictionary for your whole Mac: hold Shift over Japanese tex… |
+| 2026-12-02 03:30:56 | [debunk](https://pypi.org/project/debunk/) | 0.1.1 | iamwizzyg | 107.3 kB | Re-test AI pentest agent findings before you trust them. |
+| 2026-12-02 03:32:32 | [ripmd](https://pypi.org/project/ripmd/) | 0.1.0 | darhnoel | 25.5 MB | Fast document-to-Markdown conversion (PDF, DOCX, PPTX, XLSX, HTML, ...) powered… |
+| 2026-12-02 03:33:02 | [fieldbench-sdk](https://pypi.org/project/fieldbench-sdk/) | 0.2.1 | ALGD LTD <support@fieldbench.… | 38.1 kB | Typed Python SDK for the Fieldbench CAN/CAN-FD/UDS/STL bus engineering platform |
+| 2026-12-02 03:33:16 | [xgeni](https://pypi.org/project/xgeni/) | 0.1.0 |  | 20.2 kB | Sync and async clients for the Xgeni CAA API v1 |
+| 2026-12-02 03:36:04 | [imagent-cli](https://pypi.org/project/imagent-cli/) | 0.1.0 | Divakar Mahanthi <divakarnaid… | 439.1 kB | Local image indexing and search tool: private, offline, and cross-platform. |
+| 2026-12-02 03:41:34 | [mershtrust](https://pypi.org/project/mershtrust/) | 0.1.0 | MershLab | 189.5 kB | Trusted inference for any ML model — XAI, zero-knowledge proofs, federated lear… |
+| 2026-12-02 03:42:03 | [cli-svckit](https://pypi.org/project/cli-svckit/) | 0.1.2 | ejlevin1 | 208.0 kB | Toolkit for CLIs that ship local services: lifecycle, CLI install, a JSON contr… |
+| 2026-12-02 03:43:52 | [maplibre-native-ffi-runtime-mingw](https://pypi.org/project/maplibre-native-ffi-runtime-mingw/) | 0.202612.0 |  | 20.9 MB | MinGW native runtime for the maplibre-native-ffi Python binding |
+| 2026-12-02 03:43:58 | [maplibre-native-ffi-runtime](https://pypi.org/project/maplibre-native-ffi-runtime/) | 0.202612.0 |  | 114.8 MB | Native runtime for the maplibre-native-ffi Python binding |
+| 2026-12-02 03:45:07 | [hoie-database-client](https://pypi.org/project/hoie-database-client/) | 0.1.0 |  | 123.5 kB | The Python client for the database server |
+| 2026-12-02 03:47:31 | [jipm](https://pypi.org/project/jipm/) | 0.1.1 |  | 352.0 kB | Joint interpretation of paired perturbation measurements for pathway ordering,… |
+| 2026-12-02 03:49:29 | [calculates](https://pypi.org/project/calculates/) | 1.0.1 | Kirik | 22.8 kB | Python arithmetic helpers, command-line utilities, and data-transfer helpers |
+| 2026-12-02 03:58:24 | [openreplica](https://pypi.org/project/openreplica/) | 1.0.0 | Miguel | 108.4 kB | Rebuild any app's functionality clean-room with gated opencode skills and a dep… |
+| 2026-12-02 03:58:30 | [count-ts-window-selector](https://pypi.org/project/count-ts-window-selector/) | 0.2.0 | Rajiv Sambasivan | 33.4 kB | Select Poisson-compatible time windows for higher-event-rate count time series. |
+| 2026-12-02 04:02:16 | [kotan-audit](https://pypi.org/project/kotan-audit/) | 0.1.0 | kotan-audit contributors | 246.5 kB | Open-source SDK and CLI for programmatic ad-tech yield leakage auditing across… |
+| 2026-12-02 04:14:41 | [doorkeeper](https://pypi.org/project/doorkeeper/) | 0.3.0 | John | 170.7 kB | AI agent security gateway for LLM tool use: per-agent allowlists, rate limits,… |
