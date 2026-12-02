@@ -1,83 +1,76 @@
 {
   "list": {
-    "count": 65,
-    "from": "2026-12-02T19:19:36.127427Z",
-    "path": "data/new-packages-2026-12-02T20-22-49-011526Z.csv",
-    "to": "2026-12-02T20:22:49.011526Z"
+    "count": 37,
+    "from": "2026-12-02T20:22:49.011526Z",
+    "path": "data/new-packages-2026-12-02T21-19-30-711476Z.csv",
+    "to": "2026-12-02T21:19:30.711476Z"
   },
   "pending": [
     {
-      "attempts": 4,
-      "created_at": "2026-12-02T17:10:49Z",
-      "package": "basal-engine",
-      "since": "2026-12-02T16:21:22.189612Z",
+      "attempts": 1,
+      "created_at": "2026-12-02T20:25:39Z",
+      "package": "kenn-kata",
+      "since": "2026-12-02T20:22:49.011526Z",
       "version": null
     },
     {
-      "attempts": 1,
-      "created_at": "2026-12-02T20:13:57Z",
-      "package": "claveunica-asgi",
-      "since": "2026-12-02T19:19:36.127427Z",
-      "version": null
-    },
-    {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-02T19:54:21Z",
       "package": "pyagent-daemon",
       "since": "2026-12-02T19:19:36.127427Z",
       "version": null
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-02T19:49:48Z",
       "package": "pyagent-fabric",
       "since": "2026-12-02T19:19:36.127427Z",
       "version": null
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-02T19:49:23Z",
       "package": "pyagent-graph",
       "since": "2026-12-02T19:19:36.127427Z",
       "version": null
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-02T19:48:26Z",
       "package": "pyagent-loom",
       "since": "2026-12-02T19:19:36.127427Z",
       "version": null
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-02T19:51:32Z",
       "package": "pyagent-spawn",
       "since": "2026-12-02T19:19:36.127427Z",
       "version": null
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-02T19:47:58Z",
       "package": "pyagent-swarm",
       "since": "2026-12-02T19:19:36.127427Z",
       "version": null
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-02T19:48:13Z",
       "package": "pyagent-tree",
       "since": "2026-12-02T19:19:36.127427Z",
       "version": null
     },
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-02T18:23:08Z",
       "package": "xenorchestra-generated-sdk",
       "since": "2026-12-02T18:21:25.033031Z",
       "version": null
     }
   ],
-  "serial": 44495768,
+  "serial": 44498180,
   "source_truncated": false,
-  "window": "2026-12-02T20:22:49.011526Z"
+  "window": "2026-12-02T21:19:30.711476Z"
 }
