@@ -1,0 +1,42 @@
+created_at,package,version,author,license,size,summary
+2026-12-02T11:24:16Z,livingproof-evaluator,1.16.5,,Apache-2.0,342377,"Evaluator contract schemas and examples, plus plainly fake mock evaluators for demos."
+2026-12-02T11:24:21Z,odcs-sdk,2.0.0,Anirudha Puthraya,Apache-2.0,408037,"Python SDK for the Open Digital Continuity Standard, including Star and Haven language tooling."
+2026-12-02T11:25:11Z,instinct-reranker,0.1.0,"Siqiao Xue, Zexian Zhang, Ning Hu",Apache-2.0,36186,Instinct-Reranker: From Ranking to Decisions in Retrieval
+2026-12-02T11:25:54Z,minimindslab-csv-empty-to-null,0.1.0,MiniMindsLab,MIT,7442,"Normalize CSV cell values by converting configurable empty-like strings to None or another sentinel, with optional whitespace trimming."
+2026-12-02T11:29:09Z,protonotary,0.1.0a1,Jörn Krenzer,AGPL-3.0-only,261021,"Keeps project records as data and renders them into documents, incrementally and deterministically."
+2026-12-02T11:30:17Z,rhoella-dictionaries,0.1.0,Metanorma,BSD-2-Clause,7142,"rhoella-dictionaries — the sealed dictionaries data package for the rhoella fleet: the audited number-profile vocabulary as checksum-sealed YAML (the neutral structure root, the language profiles, th…"
+2026-12-02T11:30:39Z,ebay-sniper,0.2.1,Vincenzo Imperati,MIT,31907,"eBay sniper: set your maximum, it bids once so late that nobody can bid back, and you pay the lowest price eBay allows"
+2026-12-02T11:31:44Z,licht-auth,0.1.0,Neurosia <contato@neurosia.com.br>,GPL-3.0-or-later,80239,"Keycloak-backed multi-tenant authentication, roles, tenant management and OpenTelemetry for Django + DRF."
+2026-12-02T11:32:10Z,bale-xyz,1.0.0,bale xyz contributors,MIT,1060897,"Complete async Python client for the Bale messenger: user sessions, bot tokens, voice-first conferences, and all 683 internal RPCs."
+2026-12-02T11:34:37Z,crawlora-boardgamegeek,0.3.0,Crawlora,MIT,63532,"Crawlora BoardGameGeek API client with 20 endpoints for public game, geeklist, review, thread, and taxonomy data"
+2026-12-02T11:34:55Z,django-cerber,0.1.1,Tomasz Drobiszewski <tdrobiszewski@gmail.com>,MIT,46045,"Login anomaly detection for Django: country changes, Tor and session revocation."
+2026-12-02T11:36:40Z,crawlora-booksy,0.3.0,Crawlora,MIT,50585,"Crawlora Booksy API client with 7 endpoints for public business search, categories, services, and reviews"
+2026-12-02T11:38:26Z,crawlora-fever,0.3.0,Crawlora,MIT,48897,"Crawlora Fever API client with 8 endpoints for public event and experience discovery, cities, and venues"
+2026-12-02T11:38:32Z,inframatic,0.0.1,Kevin Deldycke,,2374,Name reserved for a project in development
+2026-12-02T11:38:58Z,nablapo,0.1.0,The NablaPO Authors,Apache-2.0,541201,NablaPO: first-order policy optimization through exact differentiable simulators (JAX)
+2026-12-02T11:40:19Z,crawlora-klook,0.2.0,Crawlora,MIT,56229,"Crawlora Klook API client with 19 endpoints for public activity and attraction discovery, destinations, and reviews"
+2026-12-02T11:41:05Z,matra-lint,0.1.0,Raktim Chandra <raktimchandra26@gmail.com>,MIT,29696,"Find code that breaks text written in Indian scripts: shattered words, rejected names, split syllables."
+2026-12-02T11:41:17Z,upi-lab,0.1.0,Raktim Chandra <raktimchandra26@gmail.com>,MIT,86531,A local UPI and agent-payments simulator for developers and AI agents
+2026-12-02T11:41:32Z,vs-event-ephemeris-data-ancient,1.1.0,,CC-BY-4.0,82400905,"VirgoStars TT event and aspect data, ancient partition"
+2026-12-02T11:42:58Z,geo2glb,0.1.0,Sutan Mufti,MIT,170227,Compile GeoJSON / GeoPackage features into a 3D .glb for three.js
+2026-12-02T11:44:01Z,vs-event-ephemeris-data-modern,1.1.0,,CC-BY-4.0,83178097,"VirgoStars TT event and aspect data, modern partition"
+2026-12-02T11:46:49Z,os-optics-lens,0.1.0,,MIT,43712580,"Local retrieval of native os-optics lens Projects from a bundled, indexed prescription collection."
+2026-12-02T11:47:45Z,celestial-rhapsody,0.1.1,Jam Sadiq <jamlucky.qau@gmail.com>,BSD-3-Clause,26189,"Configurable N-body gravitational simulation: input file in, animation out."
+2026-12-02T11:49:12Z,predsync,0.1.0rc4,,MIT,1063782,"Python bindings for predsync, a deterministic low-bandwidth state sync protocol"
+2026-12-02T11:49:43Z,andvari,0.1.0,unpunnyfuns,MIT,23857,"Deterministic diff of two versions of a JSON Schema, and Pydantic models from one"
+2026-12-02T11:51:07Z,nishan,0.1.0,Aslan Satary Dizaji <aslansatary@gmail.com>,Apache-2.0,139880,"Air-gapped biomedical, neuroimaging, microscopy, and EEG triage workstation powered by local Gemma models"
+2026-12-02T11:52:38Z,deadhop-client,0.1.0,deadhop,MIT,48852,Python client for deadhop: create on-chain bitcoin invoices over ContextVM (MCP over Nostr) and follow them until paid.
+2026-12-02T11:55:31Z,ceiloclass,0.2.0,Simo Tukiainen <simo.tukiainen@fmi.fi>,,697063,"Cloud, aerosol and precipitation classification from ceilometer backscatter"
+2026-12-02T11:55:58Z,datahub-cli,0.2.0,Tyler Ungerman,MIT,171659,Local data catalog and hardware-aware model discovery
+2026-12-02T11:57:22Z,imci-landscape,1.0.0,Domenic Merenda,LicenseRef-BNA-1.0,12398190,Batch-oriented stationary-point discovery for mathematical landscapes
+2026-12-02T11:57:32Z,iya-pep,0.1.0,"Iya CyberSecurity Solutions, LLC",MIT,199592,"The iya-sts remote Policy Enforcement Point, embedded in a Python application."
+2026-12-02T11:57:47Z,session-board,0.1.0,Maxime U Garcia,MIT,41128,Local browser view of Claude Code and opencode sessions
+2026-12-02T11:58:32Z,tmkr-sdk,0.0.0,,,1514,Where to install the TMKR SDK from: TMKR's package registry
+2026-12-02T11:58:39Z,speechline-sdk,2612.0,,Apache-2.0,160713,"Speechline's API: transcription, translation and speech, live and from files"
+2026-12-02T11:59:09Z,gapnet,0.1.1,Anmol Adhikari <anmoladhikari03@gmail.com>,MIT,59402,"An interpretable neural network that finds how feature effects differ between groups (Keras 3: TensorFlow, PyTorch or JAX)."
+2026-12-02T12:11:30Z,jaano,1.3.0,,MIT,22989,Official Jaano Enterprise Developer API v1 SDK for Python
+2026-12-02T12:13:38Z,rekor-monitor-app7633,0.1.0,Atharva Pravin Pawar,MIT,15212,"Rekor Transparency Log Verifier: Checks Signatures, Inclusion and Consistency Proofs"
+2026-12-02T12:17:04Z,aionixone-client-core,0.3.0b3,,Apache-2.0,52768,AionixOne generated Python SDK package
+2026-12-02T12:17:09Z,aionixone-client-types,0.3.0b3,,Apache-2.0,146234,AionixOne generated Python SDK package
+2026-12-02T12:17:13Z,aionixone-client-agent,0.3.0b3,,Apache-2.0,36125,AionixOne generated Python SDK package
+2026-12-02T12:17:16Z,aionixone-client-aionixfn,0.3.0b3,,Apache-2.0,26935,AionixOne generated Python SDK package
