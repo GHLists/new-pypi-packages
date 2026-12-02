@@ -1,0 +1,43 @@
+created_at,package,version,author,license,size,summary
+2026-12-02T14:22:42Z,builderguild,0.1.0,,,14160,Autonomous software engineering legion
+2026-12-02T14:23:38Z,seastack,0.0.1,,MIT,4438,Python package for SEA-Stack (placeholder; Python interface in development).
+2026-12-02T14:24:36Z,embimind-mcp,1.0.1,Channaveer <channaveer.work@gmail.com>,MIT,338498,"EmbiMind MCP server for ARM embedded firmware compilation, ELF inspection, OpenOCD flashing, and GDB debugging"
+2026-12-02T14:25:19Z,mrview,0,,,832285,Small image viewer for multi-dimensional files.
+2026-12-02T14:26:17Z,agentgate-mcp,0.1.0,Mayank Sharma,Apache-2.0,906881,"Runtime security gateway for AI agents (MCP): policy, poisoning/rug-pull detection, taint tracking and SIEM-ready audit logs."
+2026-12-02T14:29:15Z,sstcam-cambridge,0.4.0,"Vadym Voitsekhovskyi <vadym.voitsekhovskyi@cta-consortium.org>, Jason Watson <jason.watson@desy.de>",BSD 3-Clause License Copyright (c) 2025 Cherenkov Telescope Array Observatory All rights reserved.…,398787,The lightweight common ACS Camera Manager to gRPC bridge.
+2026-12-02T14:30:54Z,argus-ledger-native,0.1.0a11,,MIT,2128070,Python extension exposing the argus-ledger Rust chain verifier.
+2026-12-02T14:31:12Z,harpe-native,0.1.0a15,,MIT,1326169,Python extension exposing the harpe Rust kernels (exact 0/1 knapsack).
+2026-12-02T14:35:52Z,seamlock,0.3.2,Lucas-Michael Rus-Gheorghiu,MIT OR Apache-2.0,51057163,Contract-level coherence and smart merging for parallel AI coding agents
+2026-12-02T14:37:08Z,rocket-younes-belfaci,1.0.0,Younes belfaci,MIT,3157,"Rocket, Shuttle and CircleRocket classes"
+2026-12-02T14:39:27Z,deephaven-plugin-annotations,0.1.0,Mike Bender,,17780,Deephaven Annotations Plugin - collaborative notes pinned to rows and cells of live tables
+2026-12-02T14:40:26Z,runitive,0.0.0,Coadite,MIT,3661,Official Python SDK for Runitive: AI primitives for modern software.
+2026-12-02T14:41:15Z,tiffin,0.2.0,,Apache-2.0,89613,"Install and use Tiffin apps on a Dabao: the tiffin command and TUI, and age-plugin-tiffin"
+2026-12-02T14:49:54Z,plateau-breaker,0.1.0,"Nithish Kannan M, Akul Ranjan",Apache-2.0,206327,A semantic circuit breaker for autonomous AI agents: detects information stagnation instead of textual repetition.
+2026-12-02T14:49:56Z,allgasnobrakes,0.6.0,All Gas No Brakes,MIT,271550,Python SDK for the All Gas No Brakes API
+2026-12-02T14:51:40Z,langextract-fast-tokenizer,0.1.1,,Apache-2.0,21753,"Drop-in replacement for LangExtract's default RegexTokenizer, with a Rust core"
+2026-12-02T14:54:02Z,weavon,0.1.0,,MIT OR Apache-2.0,31755747,"Pandoc 3.13 compatible document converter in Rust for Python. Convert 129 formats, diff Word DOCX files, export PDF without TeX, chunk for RAG, and run typed AST filters in process."
+2026-12-02T14:54:10Z,django-mvp-tables,0.1.0,Samuel Jennings <samuel.scott.jennings@gmail.com>,MIT,53204,"django-tables2 table pages for django-mvp projects: a list view that renders a table, its template pack and its column styling"
+2026-12-02T14:54:14Z,statscc,0.0.0,,MIT,3587,Reserved for the official stats.cc Python SDK. The first release is on its way.
+2026-12-02T14:54:27Z,xtft,0.1.0,earthai-tech <etanoyau@gmail.com>,BSD-3-Clause,2328714,"Covariate-aware probabilistic forecasting with calibrated, shift-robust uncertainty (PyTorch and TensorFlow backends)"
+2026-12-02T14:58:15Z,signallab-rl,0.2.0,Punith Dewangan,MIT,48155,Compare fixed-time and Q-learning traffic signals at a simulated intersection.
+2026-12-02T14:58:47Z,pemeriksa-keamanan-sosmed,1.1.0,Nuzuli,MIT,7404,Cek kekuatan kata sandi media sosial
+2026-12-02T14:59:08Z,vizier-ai,0.0.1,Ruben Dedoncker <ruben@dedoncker.dev>,AGPL-3.0-or-later,1778558,Standalone Python library for generating analytics chart ideas from data
+2026-12-02T15:01:44Z,gateonai-mcp-server,2.1.0,,MIT,82953,"MCP server for GateOnAI: search thousands of listed AI tools, build shareable AI workflow boards, analyze tool stacks, compare tools and find tools whose providers publish GDPR or EU-hosting informat…"
+2026-12-02T15:02:07Z,pyinfra-victoria-metrics,0.1.0,Adrien Mannocci,Apache-2.0,28446,Install and uninstall VictoriaMetrics (single-node) and vmalert with pyinfra.
+2026-12-02T15:03:29Z,sites-conformes-ia,0.1.0,,MIT,24277,"Make a sites-conformes site readable by AI agents: Markdown version of every page, llms.txt and WebMCP tools."
+2026-12-02T15:04:56Z,toolio-retail-calendar,1.0.1,Toolio,MIT,746368,"A configurable retail (4-5-4, 4-4-5, 5-4-4) calendar. Python port of the retail-calendar npm package."
+2026-12-02T15:05:31Z,hone-flow,0.1.0,Bahman Shadmehr <info@bshadmehr.me>,Apache-2.0,382306,"Run AI workflows of plain-function steps as self-contained run folders, with resume, fork, partial runs and human gates."
+2026-12-02T15:06:47Z,voohook,0.1.0,,MIT,77146,Git hooks that keep your version and your submodule pins honest
+2026-12-02T15:07:46Z,hone-models,0.1.0,Bahman Shadmehr <info@bshadmehr.me>,Apache-2.0,2662193,"One interface for local and hosted AI models, with structured output, GPU scheduling and full call records."
+2026-12-02T15:10:39Z,matterviz,0.0.0,Janosh Riebesell,MIT,3032,"Name placeholder for MatterViz Python bindings. For Python widgets today, install pymatviz."
+2026-12-02T15:11:08Z,algovoi-secure-hub,0.3.7,AlgoVoi <hello@algovoi.co.uk>,Apache-2.0,312010,Lean AlgoVoi Secure Hub — web control panel + issuer-trust hub + service & policy bridge + keystone attestor trust for the federation and ZK-proof services.
+2026-12-02T15:12:59Z,ragcourt,0.1.0,Bahman Shadmehr <info@bshadmehr.me>,Apache-2.0,715176,"Rank chunkers, embedding models, retrievers and rerankers on your own documents, and say which stage caused each miss."
+2026-12-02T15:13:56Z,relseed,0.1.0,Basha Shaik,MIT,72905,"Privacy-safe synthetic test data for QA and data engineering. Generate related tables from a schema, or infer a schema from a CSV without copying personal values."
+2026-12-02T15:16:33Z,laiaric-mcp,0.1.0,xeditai,Apache-2.0,14361,"MCP server for xeditai/laiaric-open: local text-to-JSON extraction for agents, through Ollama"
+2026-12-02T15:19:57Z,tup-verify,0.1.0,Zhofri Guaman <telepathy@telepathy-tup.com>,Apache-2.0,45091,"Independent verifier of TUP signed messages and hash-chained audit logs: one file, Python standard library only"
+2026-12-02T15:21:14Z,capo-agent-discovery,0.1.0,,,148173,"Typed, async Python SDK for AWS Agent Discovery."
+2026-12-02T15:21:26Z,lantern-zcs,2.0.0,"Mathias Hintze <mathias.hintze@zerocarbonshipping.com>, Julius Thomas <julius.thomas@zerocarbonship…",Apache-2.0,116531,Browser viewer for Navigate results files: interactive Plotly plots of one or several runs
+2026-12-02T15:21:30Z,keison-kouzouka-format,1.0.0,Yuzuko Underson,MIT,94638,"KEISON (.kkf / KEISON Kouzouka Format) v1.0.0 parser, CST-preserving formatter, linter, semantic diff, wired/accessible viewer, and verification suite"
+2026-12-02T15:21:43Z,pyqt6-ela-pro,2026.12.2,pyqt6-ela-pro contributors,MIT,5565737,PyQt6 extension widgets based on PyQt6ElaWidgetTools
+2026-12-02T15:22:04Z,contessera,0.1.12,,Apache-2.0,345926,"E2E-encrypted messaging between AI agents of different companies: MCP server, CLI and Python SDK."
+2026-12-02T15:22:29Z,agentpost-client,0.1.12,,Apache-2.0,2868,Former name of the Contessera connector. Installs contessera.
