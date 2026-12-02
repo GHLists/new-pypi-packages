@@ -1,0 +1,28 @@
+created_at,package,version,author,license,size,summary
+2026-12-02T00:23:46Z,forkbase,0.1.0,,FSL-1.1-ALv2,15066,"Forkbase for Python: agents' runs (worlds, propose, review), jobs, and the job runtime's helpers."
+2026-12-02T00:27:50Z,dex-connector-adobe-acrobat-sign,0.1.0,,MIT,84262,AcrobatSign connector for Dex Flows
+2026-12-02T00:29:20Z,dex-connector-adobe-marketo,0.1.0,,MIT,89747,Marketo connector for Dex Flows
+2026-12-02T00:29:32Z,ai-guardrail-lite,0.1.0,,MIT,31238,Deterministic AI input guardrails for Python
+2026-12-02T00:29:56Z,centralbank-data,0.8.1,,Apache-2.0,421656,"Unified Python SDK, CLI, local metadata catalog, and MCP server for European and UK central bank data warehouses."
+2026-12-02T00:30:53Z,dex-connector-adyen,0.1.0,,MIT,82059,Adyen connector for Dex Flows
+2026-12-02T00:39:08Z,axiom-scigraph,0.1.1,Justin Mafie,MIT,577348,SciGraph: Neuro-Symbolic Scientific Discovery & Reasoning Engine
+2026-12-02T00:41:43Z,eddieland-canopy,0.14.0,eddieland,MIT,9894345,"Unattended, local agent loop driven by your issue tracker."
+2026-12-02T00:42:38Z,tensor-bekkgarch,1.0.0,Dr Merwan Roudane <merwanroudane920@gmail.com>,MIT,258219,"Tensor-BEKK and Tensor-Factor-BEKK conditional covariance models for tensor-valued time series (Gong & Jiang, 2026): QMLE, sandwich inference, spillover score tests, portmanteau diagnostics, portfoli…"
+2026-12-02T00:44:03Z,ffaudio,4.2.0,,LGPL-2.1-or-later,27585054,"Python bindings (ctypes) for ffaudio, the music playback library on FFmpeg and SDL2"
+2026-12-02T00:44:53Z,zerez-client,0.1.1,Daniel Glaser,MIT,40138,"Python client and CLI for ZEREZ, the German central register of unit and component certificates (zerez.net)"
+2026-12-02T00:48:26Z,WOW-H264,0.1.0,Michael Welter,MPL-2.0,57773453,H264 decoding module for Python based on FFmpeg/libav
+2026-12-02T00:49:03Z,gptwake,0.1.0,,MIT,54993,Local Hey GPT wake-word detection and optional voice integration
+2026-12-02T00:57:17Z,rustneuro,0.3.0,Yusuf Berdan Guzel <y.guzel@unimelb.edu.au>,MIT,6416140,"Fast, validated neural and physiological signal processing (EEG/MEG/iEEG, ECG/HRV, EDA, EMG, fNIRS, spikes, calcium imaging), powered by Rust."
+2026-12-02T00:57:35Z,tcdtree,1.0,"László Gadár <gadar.laszlo@mk.uni-pannon.hu>, János Abonyi <janos@abonyilab.com>",MIT,259315,"Temporally consistent decision trees for early warning and hazard estimation on shrinking risk sets: staged conditional-inference trees whose stages follow the decision times, a censoring-aware hazar…"
+2026-12-02T01:03:59Z,avcore,0.1.0,Jiří Pokorný,Unlicense,216092,"Building blocks for authorship verification experiments - data loading, features, classifiers, tuning, tracking and evaluation"
+2026-12-02T01:04:59Z,livingproof-common,1.0.51,,Apache-2.0,123162,Shared version and build provenance libraries for Living Proof Labs
+2026-12-02T01:07:31Z,eddieland-canopy-artifacts,0.14.0,eddieland,MIT,28275,"canopy's local artifact store: pages workers publish and the comments on them, served over MCP on stdio."
+2026-12-02T01:07:32Z,eddieland-canopy-github,0.14.0,eddieland,MIT,42311,"canopy's GitHub programs: read PRs, branches, and issues into canopy; post what the operator approved."
+2026-12-02T01:07:33Z,eddieland-canopy-http,0.14.0,eddieland,MIT,8019,"canopy's HTTP client for the programs it ships: one origin, no redirects, and retries only where safe."
+2026-12-02T01:07:34Z,eddieland-canopy-jira,0.14.0,eddieland,MIT,13503,canopy's Jira connector: read Jira Cloud's tickets and comments into canopy's journal.
+2026-12-02T01:08:24Z,solid-electrolytes,0.1.0,Chimdindu Denalex Orakwue,MIT,106857,Disorder-aware 3D periodic BVSE percolation engine and physics-MLIP fusion for unseen-prototype solid-state Li+ battery electrolytes.
+2026-12-02T01:14:22Z,pydatakitt,1.0.0,Data Science Lab,MIT,50555,A collection of 8 data science lab programs with clipboard functionality
+2026-12-02T01:17:21Z,axc-wensuo,0.2.0,axclogo <axclogo@163.com>,Apache-2.0,496026,"Offline, Chinese-first RAG engine with no server: any folder becomes a searchable knowledge base for humans and AI agents."
+2026-12-02T01:18:21Z,partite-ai,1.0.0,,MIT,170310,
+2026-12-02T01:18:56Z,hanafubuki,0.1.0,licyk,GPL-3.0,157444,Hanafubuki 桌面版 / 便携版下载与管理 CLI 工具（仅使用 Python 标准库）
+2026-12-02T01:20:22Z,robolake,0.1.0,Harshith Raju,Apache-2.0,43747,"Ingest, time-align, validate and export multimodal robot data (ROS 2 / MCAP to LeRobot v3)"

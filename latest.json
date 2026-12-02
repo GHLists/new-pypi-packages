@@ -1,62 +1,34 @@
 {
   "list": {
-    "count": 28,
-    "from": "2026-12-01T23:22:11.137221Z",
-    "path": "data/new-packages-2026-12-02T00-20-06-162364Z.csv",
-    "to": "2026-12-02T00:20:06.162364Z"
+    "count": 27,
+    "from": "2026-12-02T00:20:06.162364Z",
+    "path": "data/new-packages-2026-12-02T01-20-48-488295Z.csv",
+    "to": "2026-12-02T01:20:48.488295Z"
   },
   "pending": [
     {
-      "attempts": 4,
-      "created_at": "2026-12-01T21:01:59Z",
-      "package": "apache-airflow-providers-hamilton",
-      "since": "2026-12-01T20:19:12.049449Z",
-      "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-01T20:52:29Z",
-      "package": "gradio_components",
-      "since": "2026-12-01T20:19:12.049449Z",
-      "version": null
-    },
-    {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-01T22:48:46Z",
       "package": "hoie-database",
       "since": "2026-12-01T22:19:11.051733Z",
       "version": null
     },
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-01T21:20:58Z",
       "package": "intent-router",
       "since": "2026-12-01T21:20:28.983519Z",
       "version": null
     },
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-01T23:04:12Z",
       "package": "jobrake",
       "since": "2026-12-01T22:19:11.051733Z",
       "version": "0.38.1"
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-01T20:25:39Z",
-      "package": "pennylane2",
-      "since": "2026-12-01T20:19:12.049449Z",
-      "version": "0.0.0"
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-01T21:03:23Z",
-      "package": "streamcast-client",
-      "since": "2026-12-01T20:19:12.049449Z",
-      "version": null
     }
   ],
-  "serial": 44454461,
+  "serial": 44456220,
   "source_truncated": false,
-  "window": "2026-12-02T00:20:06.162364Z"
+  "window": "2026-12-02T01:20:48.488295Z"
 }
