@@ -1,0 +1,35 @@
+created_at,package,version,author,license,size,summary
+2026-12-02T07:20:37Z,lynxteds,0.1.0,Sibisrinivas B,Apache-2.0,13283,"TEDS and TEDS-S for table recognition: the official scores to the last bit, 78 to 724 times faster"
+2026-12-02T07:22:43Z,aashay-aac,0.1.2,,CC-BY-NC-SA-4.0,21617694,"AASHAY, an open AAC board for Indic languages, e.g., Hindi, Marathi and Gujarati (easy to extend to other Indic languages)"
+2026-12-02T07:27:44Z,tysirai,0.0.1,Salah Eddine Bekhouche,Apache-2.0,113900,"One framework for the datasets and models of a field: load, evaluate, train, compose."
+2026-12-02T07:28:05Z,unified-kg-rag-on-aws,0.4.0,"Amazon.com, Inc. or its affiliates",Apache-2.0,4165515,"AWS-native Knowledge Graph RAG on Bedrock, Neptune & OpenSearch: GraphRAG, LightRAG, HippoRAG 2 and RAPTOR over one ingestion, indexing and hybrid-search stack, chosen per query."
+2026-12-02T07:29:24Z,dalheimdall,1.0.717,"Lucas Tavares, Leonardo Carvalho, Rodrigo Machado, Diego Carvalho, Esther Pacitti, Fabio Porto, Edu…",MIT,274159,Drift Adaptable Models (Python port of the R heimdall package)
+2026-12-02T07:29:46Z,skyhop,0.1.0,,MIT,4315,Agentic cloud migration toolkit
+2026-12-02T07:32:45Z,coakka-runtime-python,3.3.1,,Apache-2.0,23590,CoAkka Runtime Python connector
+2026-12-02T07:34:44Z,faker-pet-names,0.1.0,copyleftdev,MIT,153864,Seeded dog and cat names for Faker from a screened public-domain Seattle dataset
+2026-12-02T07:35:00Z,clangd-nav,0.1.0,Jérémy Dumoulin,MIT,24383,clangd for navigation only: an LSP proxy for coding agents that drops diagnostics and finds the right clangd and compile database
+2026-12-02T07:38:49Z,zerodrive,0.2.0,ZeroDrive,MIT,56807,"Zero-dependency Python SDK for ZeroDrive App Storage, OAuth 2.0 + PKCE, and REST APIs"
+2026-12-02T07:38:53Z,pickle-bridge,0.1.0,Declan,MIT,36214,피클(Pickle) 모바일 AI 비서를 터미널과 AI 에이전트에서 호출하는 CLI 브리지
+2026-12-02T07:43:22Z,endofmodel,0.1.0,endofmodel contributors,Apache-2.0,60985,"Know before your LLM model dies: warnings, CI checks and silent-redirect detection for deprecated OpenAI, Anthropic and Gemini models."
+2026-12-02T07:44:56Z,op-mcp,1.0.0,LS Instruments AG,MIT,233122,A Model Context Protocol (MCP) server for OpenProject API v3 integration
+2026-12-02T07:45:30Z,deepfetch,1.0.0,Jesse,MIT,4335849,Fetch single files out of large archives and forensic disk images in S3 without downloading them
+2026-12-02T07:47:35Z,homing-pigeon-executa,0.2.0,,Proprietary,19535,Anna Executa that wakes the installed Homing Pigeon runner for one bounded poll cycle.
+2026-12-02T07:49:30Z,vishvAsa-pada-svara,0.1.0,Sanskrit Coders <sanskrit-programmers@googlegroups.com>,MIT,138205,FastAPI review GUI and scanner for Vedic padapāṭha and विश्वास-प्रस्तुतिः accent fix suggestions
+2026-12-02T07:49:51Z,antimatter-rocm,0.3.0,"""Liang Chenxu (ASYS Tech)"" <lcx1479632@gmail.com>",MIT,210380,"Antimatter: 面向 AMD Radeon Pro W7900 (48GB VRAM, RDNA 3 / gfx1100) 的极限显存 Triton 算子自动调优、Roofline 带宽压测与 Wave32 跨架构差分模糊测试引擎"
+2026-12-02T07:50:13Z,element-mcp,0.1.0,Bradley Probert <bradprobert96@gmail.com>,Apache-2.0,27153,Sub-10ms local UI vision MCP stdio server for Android & iOS agents. Powered by ONNX Runtime and clean-room YOLOv8-nano.
+2026-12-02T07:51:52Z,lineputscript,1.1.0,LinePutScript Contributors,MIT,105944,Python SDK for the LinePutScript (LPS) data format
+2026-12-02T07:54:01Z,udp-openfeature,0.1.0,UDP,Apache-2.0,136795,"OpenFeature provider for UDP server keys in Python: in-process evaluation, SSE sync, and per-request ff labels"
+2026-12-02T07:57:42Z,vjf,4.0.2,NetEssX,AGPL-3.0,33041561,VijosFramework - a framework for building web applications
+2026-12-02T07:57:57Z,urban-sequence,0.1.0,urban-sequence contributors,MIT,824553,"Sequence diagram editor web component (<urban-sequence>), served from FastAPI / Starlette"
+2026-12-02T07:58:45Z,dolphin-config,0.1.2,,MIT,63108,DolphinScheduler 调度对象批量管理：按 YAML 配置管理项目 / 工作流 / 任务
+2026-12-02T07:59:54Z,pandas-mergeguard,0.1.0,Anmol Adhikari <anmoladhikari03@gmail.com>,MIT,34569,"Catch bad pandas merges before they silently corrupt your data: row explosions, unmatched keys, NaN-to-NaN joins and near-miss keys."
+2026-12-02T08:00:39Z,opami-protect,0.1.0,Opami,MIT,130178,Python client for the Opami Protect API.
+2026-12-02T08:01:03Z,agrotwin,0.1.0,,Apache-2.0,244320732,Declarative agronomic digital twin
+2026-12-02T08:08:58Z,retem-wire,0.2.0,Andrey Isachenko,MIT,671160,"Zero-dependency L7 Guard Proxy, Transactional Sandbox & FinOps Control Plane for Coding Agents (OpenCode, Cline, Roo Code, Aider, Codex)."
+2026-12-02T08:09:02Z,meter-scan,0.1.0,Andrey Isachenko,MIT,15331,"Lighthouse-style Agent Web Readiness scanner: audits robots.txt AI policies, llms.txt, sitemaps, semantic DOM, and interactive affordances."
+2026-12-02T08:09:07Z,ereme-box,0.1.0,Andrey Isachenko,MIT,11626,Zero-dependency ephemeral git worktree & macOS Seatbelt sandbox runner for AI coding agents.
+2026-12-02T08:12:29Z,templify-core,0.1.0,aaltatan,GPL-3.0-or-later,51162,"Fill Word, text, Markdown, HTML and JSON templates with data: the core behind templify-cli and the web app."
+2026-12-02T08:13:03Z,samnour-driver,0.4.0,,,43449,Local terminal and workspace driver for Samnour coding labs
+2026-12-02T08:15:12Z,rigoreval,0.2.0,fanmm01,MIT,53323,"Fixed-checkpoint inference for bounded, paired evaluations"
+2026-12-02T08:19:33Z,proleak,0.1.0,,AGPL-3.0-only,283562,"The plugin API of ProLeak, the mod loader for Legion TD 2, and a client of its leak stream."
+2026-12-02T08:19:39Z,edere-eval,0.1.0,Andrey Isachenko,MIT,11319,"Zero-dependency patch AST verifier, outcome grader & DPO/SFT record emitter for AI coding agents."
