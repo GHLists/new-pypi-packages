@@ -1,48 +1,34 @@
 {
   "list": {
-    "count": 38,
-    "from": "2026-12-02T17:21:48.179538Z",
-    "path": "data/new-packages-2026-12-02T18-21-25-033031Z.csv",
-    "to": "2026-12-02T18:21:25.033031Z"
+    "count": 47,
+    "from": "2026-12-02T18:21:25.033031Z",
+    "path": "data/new-packages-2026-12-02T19-19-36-127427Z.csv",
+    "to": "2026-12-02T19:19:36.127427Z"
   },
   "pending": [
     {
-      "attempts": 4,
-      "created_at": "2026-12-02T14:41:23Z",
-      "package": "Rushvx",
-      "since": "2026-12-02T14:21:35.064393Z",
-      "version": "1.0.2"
-    },
-    {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-02T17:10:49Z",
       "package": "basal-engine",
       "since": "2026-12-02T16:21:22.189612Z",
       "version": null
     },
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-02T15:26:31Z",
       "package": "repolens-mcp",
       "since": "2026-12-02T15:22:44.93977Z",
       "version": "0.1.0"
     },
     {
-      "attempts": 4,
-      "created_at": "2026-12-02T14:36:34Z",
-      "package": "sajag-turnstile-solver",
-      "since": "2026-12-02T14:21:35.064393Z",
-      "version": "1.0.0"
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-02T14:52:27Z",
-      "package": "streamprobe",
-      "since": "2026-12-02T14:21:35.064393Z",
-      "version": "0.3.0"
+      "attempts": 1,
+      "created_at": "2026-12-02T18:23:08Z",
+      "package": "xenorchestra-generated-sdk",
+      "since": "2026-12-02T18:21:25.033031Z",
+      "version": null
     }
   ],
-  "serial": 44490801,
+  "serial": 44492636,
   "source_truncated": false,
-  "window": "2026-12-02T18:21:25.033031Z"
+  "window": "2026-12-02T19:19:36.127427Z"
 }

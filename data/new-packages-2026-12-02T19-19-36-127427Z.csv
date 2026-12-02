@@ -1,0 +1,48 @@
+created_at,package,version,author,license,size,summary
+2026-12-02T18:21:46Z,mrdk,0.1.0,Nicholas Pankow,Apache-2.0,242914,"MicroResonator Design Kit: physics targets -> layout -> device manifest, built on GDSFactory."
+2026-12-02T18:22:13Z,imejis,0.1.0,imejis <support@imejis.io>,MIT,39181,"Official imejis SDK for Python: list designs, read their editable fields and render images (bytes, public URLs, signed URLs, every size at once)."
+2026-12-02T18:23:26Z,mage-integrations,0.2.1,,,1176940,"Data source and destination connectors for MageML, based on Mage."
+2026-12-02T18:23:28Z,mageml-singer-python,5.13.0.post3,,Apache-2.0,24628,Singer protocol utilities used by Mage connectors.
+2026-12-02T18:23:47Z,helios-cloudera,0.3.0,Helios Team,Apache-2.0,37229,Helios plugins for Cloudera: the Impala engine and the Atlas catalog
+2026-12-02T18:23:49Z,helios-mcp,0.3.0,Helios Team,Apache-2.0,22992,"Helios tools over MCP on stdio, for one developer's local agent (Claude Code, Cursor, goose, Mistral Vibe)"
+2026-12-02T18:23:51Z,helios-serve,0.3.0,Helios Team,Apache-2.0,77206,"Helios tools: list, describe, compile and query published semantic models, as plain Python functions"
+2026-12-02T18:24:32Z,pydantic-ai-nestdaddy,0.1.0,NestDaddy <hello@nestdaddy.com>,MIT,16124,"NestDaddy capability for Pydantic AI: give your agent today's internet with live web search, real-time news and page reading."
+2026-12-02T18:25:51Z,pyhsp,0.1.0rc1,Tom Fletcher,MIT,59616,Hansen Solubility Parameter (HSP) fitting.
+2026-12-02T18:29:03Z,umbod-sdk,0.1.0b2,,,152467,Public connector authoring and discovery SDK for Umbod
+2026-12-02T18:32:47Z,danmakucurve,1.1.0,Alex Chen <alexchen2027@u.northwestern.edu>,"MIT License Copyright (c) 2026 DanmakuCurve contributors Permission is hereby granted, free of char…",220976,"Time-aligned emotion curves, soft-probability labeling, cross-platform adapters, proportion calibration, and CSS validation tooling."
+2026-12-02T18:33:45Z,pretalx-room-feedback,2026.2.1,Florian Mösch <florian@moesch.org>,Apache-2.0,124801,Room links to feedback for the last presentation.
+2026-12-02T18:35:52Z,distributed-resource-optimization,0.1.0,Rico Schrage,MIT,206195,"Distributed resource optimization algorithms — COHDA, ADMM, and averaging consensus"
+2026-12-02T18:37:25Z,lughofer-interpretability-audit,0.1.0,Paulo Vitor de Campos Souza,GPL-3.0-only,306625,Evidence-aware interpretability audits for fuzzy rule-based models
+2026-12-02T18:39:25Z,pacific-cli,0.1.0,Pacific,Apache-2.0,157991,"The pacific command: upload documents with policy metadata, and write, list and attach access policies, against a Pacific server's public API"
+2026-12-02T18:41:06Z,proxygmn,0.1.0,,MIT,23944,"Local HTTP proxy and TUI manager for Google Gemini CLI with key rotation, auto-fallback, and rate limiting."
+2026-12-02T18:44:36Z,datap,0.1.3,Marc Partensky,MIT,104456,Shell over a Bluetooth speaker's audio codec: run commands without an SSH server
+2026-12-02T18:49:57Z,hfinterop,0.1.0,,AGPL-3.0-only,292180,Offline interoperability kits for open radio modems
+2026-12-02T18:51:05Z,fortell,0.1.0,,MIT,27153,Python client for the Fortell agents REST API (an alternative to the Fortell MCP).
+2026-12-02T18:51:36Z,baitshop,1.0.0,"""Michael J. Deines"" <michaeljdeines@gmail.com>",BSD-3-Clause,32051,A package for designing encoding probes for MERFISH.
+2026-12-02T18:52:27Z,aegara,1.0.0,,MIT AND MPL-2.0,201831,
+2026-12-02T18:54:05Z,antigravity-studio,0.2.1,Qualixar,MIT License Copyright (c) 2026 Qualixar (Independent AI Reliability Engineering Research Initiative…,884808,"Verified AI film, movie and Shorts studio for Google Antigravity, Gemini and Claude: MCP server + CLI + 7 fail-closed reliability gates over Google Flow, Flow Music, Genie, Stitch, HyperFrames and FF…"
+2026-12-02T18:54:46Z,talus-checker,0.0.0,TalusBound,Apache-2.0,1620,Open-source exact checker for TalusBound certificates. Placeholder: the first release is pending.
+2026-12-02T18:54:47Z,talus-license-agent,0.0.0,TalusBound,Apache-2.0,1670,Open-source license agent for TalusBound. Placeholder: the first release is pending.
+2026-12-02T18:54:48Z,talusbound,0.0.0,TalusBound,,1541,TalusBound optimization solver. Placeholder: the first release is pending.
+2026-12-02T18:56:14Z,atjson-py,0.1.0b0,Jay Thompson <eyemyth@users.noreply.github.com>,MIT,767639,ATJSON bindings for Python
+2026-12-02T18:56:35Z,longtail-cli,0.2.0,Longtail,MIT,656101,"The longtail command: build, test and sell your own model from a terminal"
+2026-12-02T18:57:55Z,motorsportreg,0.1.1,Detroit Region SCCA,MIT,29584,"A small, dependency-free Python client for the MotorsportReg REST API"
+2026-12-02T18:59:36Z,fastapi-datacircle,0.1.0,,MIT,21120,Datacircle's open API in a FastAPI app: find the best GTM APIs
+2026-12-02T18:59:49Z,noe-math-package,1.0.0,Noe,,5564,Un package de calculs mathematiques et statistiques
+2026-12-02T19:00:06Z,figstyle,1.5.0,qcb,MIT,525031,"Lightweight, configurable Matplotlib styles for scientific figures"
+2026-12-02T19:01:13Z,metriq,0.1.0,lnzeta,AGPL-3.0-only,299356,"Fast, numpy-first financial performance statistics with strict validation and optional compatibility adapters."
+2026-12-02T19:02:29Z,velto-cli,0.1.0,Neuri,MIT,331796,"The official developer CLI and project orchestrator for the Velto framework ecosystem. Scaffold, develop, build, package, and sign cross-platform Python applications."
+2026-12-02T19:02:52Z,scRefine,1.0.0,"""Michael J. Deines"" <deines@purdue.edu>",BSD-3-Clause,50666,A package for iterative clustering based on CONCORD and weighted t-tests.
+2026-12-02T19:03:50Z,calculs-noumsi,0.1.0,Ton nom,MIT,3913,Un package Python pour effectuer des opérations mathématiques.
+2026-12-02T19:04:40Z,zaion-agent-network,1.0.0a3,,,641865,Zaion v1 Lean 4 formal-verification agent network
+2026-12-02T19:09:30Z,cvassist,0.1.0,Abdul Rahman Azam,,2064994,"Offline OpenCV / computer-vision study assistant: theory answers, MCQs, step-by-step plans and code from a lab-manual knowledge base."
+2026-12-02T19:12:27Z,method-security-sdk,0.35.0,Method Security,,106427,Python SDK for the Method API.
+2026-12-02T19:12:52Z,lsdb-gaia,0.0.4,LINCC Frameworks <lincc-frameworks-team@lists.lsst.org>,MIT,78393,Utilities for connecting Gaia DR4 with LSDB
+2026-12-02T19:13:35Z,learning-sdk,0.0.1,CopilotKit,MIT,13996,Validate Learning collector events and issue trajectory capture grants from a Python server.
+2026-12-02T19:15:02Z,qcmr.adfkf,0.1,Mariusz Radon <mariusz.radon@uj.edu.pl>,MIT,719409,Read formatted Keyed File (KF) from ADF
+2026-12-02T19:16:29Z,evalradar,0.2.1,EvalVitals Team,PolyForm-Noncommercial-1.0.0,100619,"EvalRadar: understand your AI at inference time. Proxy, SDK, output checks and a self-hosted agent that runs activation monitors beside your model."
+2026-12-02T19:17:26Z,aws_sdk_rbin,0.0.0,,Apache-2.0,1926,Placeholder reserving the aws_sdk_rbin name. Not yet functional.
+2026-12-02T19:17:35Z,aws_sdk_ssm_contacts,0.0.0,,Apache-2.0,2018,Placeholder reserving the aws_sdk_ssm_contacts name. Not yet functional.
+2026-12-02T19:17:45Z,aws_sdk_workdocs,0.0.0,,Apache-2.0,1969,Placeholder reserving the aws_sdk_workdocs name. Not yet functional.
+2026-12-02T19:19:18Z,tailscalekit,0.1.0,Kevin Cherry,MIT,56648,"Dependency-free Tailscale API control for Python, Bash and the CLI: devices, single-use auth keys, container join"
+2026-12-02T19:19:34Z,alibabacloud-dataphin-public20261130,1.0.0,Alibaba Cloud SDK,Apache License 2.0,12652,Alibaba Cloud dataphin-public (20261130) SDK Library for Python
