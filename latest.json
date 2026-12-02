@@ -1,13 +1,20 @@
 {
   "list": {
-    "count": 27,
-    "from": "2026-12-02T00:20:06.162364Z",
-    "path": "data/new-packages-2026-12-02T01-20-48-488295Z.csv",
-    "to": "2026-12-02T01:20:48.488295Z"
+    "count": 35,
+    "from": "2026-12-02T01:20:48.488295Z",
+    "path": "data/new-packages-2026-12-02T02-19-44-020656Z.csv",
+    "to": "2026-12-02T02:19:44.020656Z"
   },
   "pending": [
     {
-      "attempts": 3,
+      "attempts": 1,
+      "created_at": "2026-12-02T02:19:17Z",
+      "package": "anchorgate",
+      "since": "2026-12-02T01:20:48.488295Z",
+      "version": "0.1.0"
+    },
+    {
+      "attempts": 4,
       "created_at": "2026-12-01T22:48:46Z",
       "package": "hoie-database",
       "since": "2026-12-01T22:19:11.051733Z",
@@ -15,20 +22,13 @@
     },
     {
       "attempts": 4,
-      "created_at": "2026-12-01T21:20:58Z",
-      "package": "intent-router",
-      "since": "2026-12-01T21:20:28.983519Z",
-      "version": null
-    },
-    {
-      "attempts": 3,
       "created_at": "2026-12-01T23:04:12Z",
       "package": "jobrake",
       "since": "2026-12-01T22:19:11.051733Z",
       "version": "0.38.1"
     }
   ],
-  "serial": 44456220,
+  "serial": 44457944,
   "source_truncated": false,
-  "window": "2026-12-02T01:20:48.488295Z"
+  "window": "2026-12-02T02:19:44.020656Z"
 }

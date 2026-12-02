@@ -8,38 +8,46 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-02 01:20 UTC
+## Latest list — 2026-12-02 02:19 UTC
 
-New packages created between 2026-12-02 00:20 UTC and 2026-12-02 01:20 UTC.
+New packages created between 2026-12-02 01:20 UTC and 2026-12-02 02:19 UTC.
 
-[Full CSV](data/new-packages-2026-12-02T01-20-48-488295Z.csv)
+[Full CSV](data/new-packages-2026-12-02T02-19-44-020656Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-12-02 00:23:46 | [forkbase](https://pypi.org/project/forkbase/) | 0.1.0 |  | 15.1 kB | Forkbase for Python: agents' runs (worlds, propose, review), jobs, and the job… |
-| 2026-12-02 00:27:50 | [dex-connector-adobe-acrobat-sign](https://pypi.org/project/dex-connector-adobe-acrobat-sign/) | 0.1.0 |  | 84.3 kB | AcrobatSign connector for Dex Flows |
-| 2026-12-02 00:29:20 | [dex-connector-adobe-marketo](https://pypi.org/project/dex-connector-adobe-marketo/) | 0.1.0 |  | 89.7 kB | Marketo connector for Dex Flows |
-| 2026-12-02 00:29:32 | [ai-guardrail-lite](https://pypi.org/project/ai-guardrail-lite/) | 0.1.0 |  | 31.2 kB | Deterministic AI input guardrails for Python |
-| 2026-12-02 00:29:56 | [centralbank-data](https://pypi.org/project/centralbank-data/) | 0.8.1 |  | 421.7 kB | Unified Python SDK, CLI, local metadata catalog, and MCP server for European an… |
-| 2026-12-02 00:30:53 | [dex-connector-adyen](https://pypi.org/project/dex-connector-adyen/) | 0.1.0 |  | 82.1 kB | Adyen connector for Dex Flows |
-| 2026-12-02 00:39:08 | [axiom-scigraph](https://pypi.org/project/axiom-scigraph/) | 0.1.1 | Justin Mafie | 577.3 kB | SciGraph: Neuro-Symbolic Scientific Discovery & Reasoning Engine |
-| 2026-12-02 00:41:43 | [eddieland-canopy](https://pypi.org/project/eddieland-canopy/) | 0.14.0 | eddieland | 9.9 MB | Unattended, local agent loop driven by your issue tracker. |
-| 2026-12-02 00:42:38 | [tensor-bekkgarch](https://pypi.org/project/tensor-bekkgarch/) | 1.0.0 | Dr Merwan Roudane <merwanroud… | 258.2 kB | Tensor-BEKK and Tensor-Factor-BEKK conditional covariance models for tensor-val… |
-| 2026-12-02 00:44:03 | [ffaudio](https://pypi.org/project/ffaudio/) | 4.2.0 |  | 27.6 MB | Python bindings (ctypes) for ffaudio, the music playback library on FFmpeg and… |
-| 2026-12-02 00:44:53 | [zerez-client](https://pypi.org/project/zerez-client/) | 0.1.1 | Daniel Glaser | 40.1 kB | Python client and CLI for ZEREZ, the German central register of unit and compon… |
-| 2026-12-02 00:48:26 | [WOW-H264](https://pypi.org/project/WOW-H264/) | 0.1.0 | Michael Welter | 57.8 MB | H264 decoding module for Python based on FFmpeg/libav |
-| 2026-12-02 00:49:03 | [gptwake](https://pypi.org/project/gptwake/) | 0.1.0 |  | 55.0 kB | Local Hey GPT wake-word detection and optional voice integration |
-| 2026-12-02 00:57:17 | [rustneuro](https://pypi.org/project/rustneuro/) | 0.3.0 | Yusuf Berdan Guzel <y.guzel@u… | 6.4 MB | Fast, validated neural and physiological signal processing (EEG/MEG/iEEG, ECG/H… |
-| 2026-12-02 00:57:35 | [tcdtree](https://pypi.org/project/tcdtree/) | 1.0 | László Gadár <gadar.laszlo@mk… | 259.3 kB | Temporally consistent decision trees for early warning and hazard estimation on… |
-| 2026-12-02 01:03:59 | [avcore](https://pypi.org/project/avcore/) | 0.1.0 | Jiří Pokorný | 216.1 kB | Building blocks for authorship verification experiments - data loading, feature… |
-| 2026-12-02 01:04:59 | [livingproof-common](https://pypi.org/project/livingproof-common/) | 1.0.51 |  | 123.2 kB | Shared version and build provenance libraries for Living Proof Labs |
-| 2026-12-02 01:07:31 | [eddieland-canopy-artifacts](https://pypi.org/project/eddieland-canopy-artifacts/) | 0.14.0 | eddieland | 28.3 kB | canopy's local artifact store: pages workers publish and the comments on them,… |
-| 2026-12-02 01:07:32 | [eddieland-canopy-github](https://pypi.org/project/eddieland-canopy-github/) | 0.14.0 | eddieland | 42.3 kB | canopy's GitHub programs: read PRs, branches, and issues into canopy; post what… |
-| 2026-12-02 01:07:33 | [eddieland-canopy-http](https://pypi.org/project/eddieland-canopy-http/) | 0.14.0 | eddieland | 8.0 kB | canopy's HTTP client for the programs it ships: one origin, no redirects, and r… |
-| 2026-12-02 01:07:34 | [eddieland-canopy-jira](https://pypi.org/project/eddieland-canopy-jira/) | 0.14.0 | eddieland | 13.5 kB | canopy's Jira connector: read Jira Cloud's tickets and comments into canopy's j… |
-| 2026-12-02 01:08:24 | [solid-electrolytes](https://pypi.org/project/solid-electrolytes/) | 0.1.0 | Chimdindu Denalex Orakwue | 106.9 kB | Disorder-aware 3D periodic BVSE percolation engine and physics-MLIP fusion for… |
-| 2026-12-02 01:14:22 | [pydatakitt](https://pypi.org/project/pydatakitt/) | 1.0.0 | Data Science Lab | 50.6 kB | A collection of 8 data science lab programs with clipboard functionality |
-| 2026-12-02 01:17:21 | [axc-wensuo](https://pypi.org/project/axc-wensuo/) | 0.2.0 | axclogo <axclogo@163.com> | 496.0 kB | Offline, Chinese-first RAG engine with no server: any folder becomes a searchab… |
-| 2026-12-02 01:18:21 | [partite-ai](https://pypi.org/project/partite-ai/) | 1.0.0 |  | 170.3 kB |  |
-| 2026-12-02 01:18:56 | [hanafubuki](https://pypi.org/project/hanafubuki/) | 0.1.0 | licyk | 157.4 kB | Hanafubuki 桌面版 / 便携版下载与管理 CLI 工具（仅使用 Python 标准库） |
-| 2026-12-02 01:20:22 | [robolake](https://pypi.org/project/robolake/) | 0.1.0 | Harshith Raju | 43.7 kB | Ingest, time-align, validate and export multimodal robot data (ROS 2 / MCAP to… |
+| 2026-12-02 01:21:35 | [hungernetbot](https://pypi.org/project/hungernetbot/) | 1.0.dev1 | iFamished | 80.3 kB | HungerNet's official Discord bot. |
+| 2026-12-02 01:22:31 | [horosa-skill](https://pypi.org/project/horosa-skill/) | 0.53.1 |  | 20.9 MB | GitHub-first Horosa AI skill distribution with CLI, MCP, and local structured m… |
+| 2026-12-02 01:23:30 | [justeat-mcp](https://pypi.org/project/justeat-mcp/) | 0.1.0 |  | 236.8 kB | Unofficial MCP server for Just Eat Italy |
+| 2026-12-02 01:23:40 | [shopping-calculator](https://pypi.org/project/shopping-calculator/) | 0.1.0 | Your Name <you@example.com> | 12.6 kB | 购物消费计算工具：计算商品折扣后的应付金额与优惠金额，并汇总多件商品 |
+| 2026-12-02 01:23:44 | [abacist](https://pypi.org/project/abacist/) | 0.1.0 |  | 245.9 kB | A deterministic reasoning ledger for AI agents: record facts with their evidenc… |
+| 2026-12-02 01:24:12 | [agent-goalie](https://pypi.org/project/agent-goalie/) | 0.4.7 |  | 184.8 kB | Check AI agent skills, MCP servers and tools before you load them, and guard th… |
+| 2026-12-02 01:25:30 | [epochmatic](https://pypi.org/project/epochmatic/) | 0.1.0a6 |  | 102.9 kB | A persistent, agent-friendly controller for resumable training across GPU provi… |
+| 2026-12-02 01:25:41 | [testPublish-niko-test](https://pypi.org/project/testPublish-niko-test/) | 0.0.1 | Niko <niko_test@163.com> | 3.1 kB | 这是学习过程中第一次对外发布的模块，测试 |
+| 2026-12-02 01:25:43 | [ada-pip-esign](https://pypi.org/project/ada-pip-esign/) | 0.0.0 | STRITZ | 717 B | Name reserved for an internal STRITZ package. Not installable. |
+| 2026-12-02 01:25:44 | [ada-pip-mobile-optin](https://pypi.org/project/ada-pip-mobile-optin/) | 0.0.0 | STRITZ | 733 B | Name reserved for an internal STRITZ package. Not installable. |
+| 2026-12-02 01:25:45 | [ada-pip-pharos](https://pypi.org/project/ada-pip-pharos/) | 0.0.0 | STRITZ | 720 B | Name reserved for an internal STRITZ package. Not installable. |
+| 2026-12-02 01:26:18 | [ada-pip-helpers](https://pypi.org/project/ada-pip-helpers/) | 0.0.0 | STRITZ | 722 B | Name reserved for an internal STRITZ package. Not installable. |
+| 2026-12-02 01:28:02 | [defoe](https://pypi.org/project/defoe/) | 0.0.1 | Defoe Limited <hello@defoe.ai> | 3.0 kB | Defoe — verbatim personal and institutional AI memory SDK & CLI (early access). |
+| 2026-12-02 01:28:04 | [defoe-mcp](https://pypi.org/project/defoe-mcp/) | 0.0.1 | Defoe Limited <hello@defoe.ai> | 3.0 kB | Defoe Model Context Protocol (MCP) server for personal and institutional AI mem… |
+| 2026-12-02 01:28:05 | [defoe-ai](https://pypi.org/project/defoe-ai/) | 0.0.1 | Defoe Limited <hello@defoe.ai> | 2.9 kB | Defoe AI SDK and Python client tools (early access). |
+| 2026-12-02 01:29:21 | [ilyrics](https://pypi.org/project/ilyrics/) | 1.4.0 |  | 3.7 MB | Lyrics videos of the iPhone Music Lyrics screen, with on-device synchronization |
+| 2026-12-02 01:32:10 | [aipass-meeting](https://pypi.org/project/aipass-meeting/) | 0.0.1 | AIPass | 2.1 kB | Reserved for the AIPass project. Code arrives with 0.1.0. |
+| 2026-12-02 01:34:56 | [neco-atproto](https://pypi.org/project/neco-atproto/) | 0.1.0 |  | 2.1 MB | AT Protocol Lexicon types, codecs, DRISL/CAR, permission sets, and goal catalog… |
+| 2026-12-02 01:37:51 | [so-energy](https://pypi.org/project/so-energy/) | 0.1.0 | Kieran Roper | 7.5 kB | Async Python client for the So Energy customer API (unofficial, reverse-enginee… |
+| 2026-12-02 01:43:01 | [openadmet-physics](https://pypi.org/project/openadmet-physics/) | 0.1.0 | Chimdindu Denalex Orakwue | 167.7 kB | Zero-leakage (0/0/0 InChIKey-14) physics-grounded ADMET drug safety & metabolis… |
+| 2026-12-02 01:44:24 | [antimata](https://pypi.org/project/antimata/) | 0.1.0 |  | 29.9 kB | Alat pertahanan privasi: cek indikasi stalkerware di Android, audit izin aplika… |
+| 2026-12-02 01:49:13 | [momo-mcp](https://pypi.org/project/momo-mcp/) | 0.1.0 | Gedeon ONDELE <gedeon@ondele.… | 18.7 kB | MTN Mobile Money sandbox tools for AI agents, exposed over MCP. |
+| 2026-12-02 02:01:36 | [cloudydays](https://pypi.org/project/cloudydays/) | 1.0.0 | Yasmeen Shalabi | 5.0 kB | Weather forecast data |
+| 2026-12-02 02:02:38 | [unstrip](https://pypi.org/project/unstrip/) | 2.2.0 | Riven Labs <mohamed@riven-lab… | 5.3 MB | Recover symbols, types, and method signatures from stripped Go binaries. |
+| 2026-12-02 02:04:28 | [punt-service](https://pypi.org/project/punt-service/) | 0.35.0 | Punt Labs | 46.1 kB | Product-neutral daemon management for launchd and systemd. |
+| 2026-12-02 02:05:20 | [miragea-shorts](https://pypi.org/project/miragea-shorts/) | 0.1.0 | miragea-shorts contributors | 75.0 kB | Open-source faceless video maker and MCP server: turn a scene script into a voi… |
+| 2026-12-02 02:07:37 | [mmd2pptx](https://pypi.org/project/mmd2pptx/) | 0.1.0 | Chandller | 164.0 kB | 将 Mermaid 图表（.mmd）转换为原生可编辑的 PowerPoint 演示文稿（.pptx）：流程图、时序图、甘特图与时间线 |
+| 2026-12-02 02:11:27 | [nativewrap](https://pypi.org/project/nativewrap/) | 0.0.1 |  | 2.1 kB | nativewrap package |
+| 2026-12-02 02:14:15 | [vds-metric](https://pypi.org/project/vds-metric/) | 0.1.0 | Mohan Bhandari <mail2mohanbha… | 1.7 MB | Vector Displacement Similarity (VDS): a direction-aware metric for comparing bi… |
+| 2026-12-02 02:14:26 | [puzzle-sdk](https://pypi.org/project/puzzle-sdk/) | 0.30.10 | Puzzle Electronics <support@p… | 599.9 kB | Python SDK for Puzzle systems |
+| 2026-12-02 02:14:51 | [video-digest-cli](https://pypi.org/project/video-digest-cli/) | 0.1.0 | Scott Havird | 53.2 kB | Turn a screen recording into a digest an LLM can read in one pass: change-detec… |
+| 2026-12-02 02:16:24 | [tcl-iot-cloud](https://pypi.org/project/tcl-iot-cloud/) | 0.1.0 | TCL Eagle Lab | 58.0 kB | Async aiohttp client for TCL Smart Home account and IoT OpenClaw APIs |
+| 2026-12-02 02:16:36 | [wesley-parley-vous](https://pypi.org/project/wesley-parley-vous/) | 0.1.0a1 |  | 25.4 kB | Parley-vous's message types as standard-library Python TypedDicts, rendered fro… |
+| 2026-12-02 02:16:45 | [apptainer4agents](https://pypi.org/project/apptainer4agents/) | 0.1.2 |  | 127.7 kB | Sandboxed pi inside Apptainer, with host herdr and Ovis integration |
+| 2026-12-02 02:18:26 | [ppio-sandbox-global](https://pypi.org/project/ppio-sandbox-global/) | 0.0.1a1 | PPIO | 1.3 MB | PPIO Sandbox SDK (Global/Overseas edition) - Python library for PPIO Agent Sand… |

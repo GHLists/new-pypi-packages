@@ -1,0 +1,36 @@
+created_at,package,version,author,license,size,summary
+2026-12-02T01:21:35Z,hungernetbot,1.0.dev1,iFamished,MIT,80328,HungerNet's official Discord bot.
+2026-12-02T01:22:31Z,horosa-skill,0.53.1,,AGPL-3.0-only,20949178,"GitHub-first Horosa AI skill distribution with CLI, MCP, and local structured memory."
+2026-12-02T01:23:30Z,justeat-mcp,0.1.0,,,236831,Unofficial MCP server for Just Eat Italy
+2026-12-02T01:23:40Z,shopping-calculator,0.1.0,Your Name <you@example.com>,MIT,12581,购物消费计算工具：计算商品折扣后的应付金额与优惠金额，并汇总多件商品
+2026-12-02T01:23:44Z,abacist,0.1.0,,Apache-2.0,245918,"A deterministic reasoning ledger for AI agents: record facts with their evidence, then ask what is reachable, what is missing, and what an answer rests on."
+2026-12-02T01:24:12Z,agent-goalie,0.4.7,,MIT,184750,"Check AI agent skills, MCP servers and tools before you load them, and guard them while they run."
+2026-12-02T01:25:30Z,epochmatic,0.1.0a6,,Apache-2.0,102917,"A persistent, agent-friendly controller for resumable training across GPU providers."
+2026-12-02T01:25:41Z,testPublish-niko-test,0.0.1,Niko <niko_test@163.com>,,3131,这是学习过程中第一次对外发布的模块，测试
+2026-12-02T01:25:43Z,ada-pip-esign,0.0.0,STRITZ,Proprietary,717,Name reserved for an internal STRITZ package. Not installable.
+2026-12-02T01:25:44Z,ada-pip-mobile-optin,0.0.0,STRITZ,Proprietary,733,Name reserved for an internal STRITZ package. Not installable.
+2026-12-02T01:25:45Z,ada-pip-pharos,0.0.0,STRITZ,Proprietary,720,Name reserved for an internal STRITZ package. Not installable.
+2026-12-02T01:26:18Z,ada-pip-helpers,0.0.0,STRITZ,Proprietary,722,Name reserved for an internal STRITZ package. Not installable.
+2026-12-02T01:28:02Z,defoe,0.0.1,Defoe Limited <hello@defoe.ai>,MIT,3029,Defoe — verbatim personal and institutional AI memory SDK & CLI (early access).
+2026-12-02T01:28:04Z,defoe-mcp,0.0.1,Defoe Limited <hello@defoe.ai>,MIT,2989,Defoe Model Context Protocol (MCP) server for personal and institutional AI memory (early access).
+2026-12-02T01:28:05Z,defoe-ai,0.0.1,Defoe Limited <hello@defoe.ai>,MIT,2882,Defoe AI SDK and Python client tools (early access).
+2026-12-02T01:29:21Z,ilyrics,1.4.0,,Apache-2.0,3696340,"Lyrics videos of the iPhone Music Lyrics screen, with on-device synchronization"
+2026-12-02T01:32:10Z,aipass-meeting,0.0.1,AIPass,MIT,2074,Reserved for the AIPass project. Code arrives with 0.1.0.
+2026-12-02T01:34:56Z,neco-atproto,0.1.0,,MIT,2145878,"AT Protocol Lexicon types, codecs, DRISL/CAR, permission sets, and goal catalog for Python"
+2026-12-02T01:37:51Z,so-energy,0.1.0,Kieran Roper,MIT,7515,"Async Python client for the So Energy customer API (unofficial, reverse-engineered)"
+2026-12-02T01:43:01Z,openadmet-physics,0.1.0,Chimdindu Denalex Orakwue,MIT,167699,"Zero-leakage (0/0/0 InChIKey-14) physics-grounded ADMET drug safety & metabolism engine (GFN2-xTB, 3D Vina docking, Hill-calibrated CYP)."
+2026-12-02T01:44:24Z,antimata,0.1.0,,MIT,29861,"Alat pertahanan privasi: cek indikasi stalkerware di Android, audit izin aplikasi, bersihkan metadata foto dan dokumen, plus daftar periksa keamanan"
+2026-12-02T01:49:13Z,momo-mcp,0.1.0,Gedeon ONDELE <gedeon@ondele.fr>,MIT,18665,"MTN Mobile Money sandbox tools for AI agents, exposed over MCP."
+2026-12-02T02:01:36Z,cloudydays,1.0.0,Yasmeen Shalabi,MIT,4963,Weather forecast data
+2026-12-02T02:02:38Z,unstrip,2.2.0,Riven Labs <mohamed@riven-labs.com>,MIT OR Apache-2.0,5324081,"Recover symbols, types, and method signatures from stripped Go binaries."
+2026-12-02T02:04:28Z,punt-service,0.35.0,Punt Labs,MIT,46098,Product-neutral daemon management for launchd and systemd.
+2026-12-02T02:05:20Z,miragea-shorts,0.1.0,miragea-shorts contributors,MIT,75019,"Open-source faceless video maker and MCP server: turn a scene script into a voiced, captioned 9:16 short (MP4 + SRT) for YouTube Shorts, TikTok and Reels. No GPU, no stock-footage key. Voiced by Mira…"
+2026-12-02T02:07:37Z,mmd2pptx,0.1.0,Chandller,,164010,将 Mermaid 图表（.mmd）转换为原生可编辑的 PowerPoint 演示文稿（.pptx）：流程图、时序图、甘特图与时间线
+2026-12-02T02:11:27Z,nativewrap,0.0.1,,,2129,nativewrap package
+2026-12-02T02:14:15Z,vds-metric,0.1.0,Mohan Bhandari <mail2mohanbhandari@gmail.com>,MIT,1665556,Vector Displacement Similarity (VDS): a direction-aware metric for comparing binary segmentation masks.
+2026-12-02T02:14:26Z,puzzle-sdk,0.30.10,Puzzle Electronics <support@puzzleelectronics.com>,LicenseRef-Proprietary,599922,Python SDK for Puzzle systems
+2026-12-02T02:14:51Z,video-digest-cli,0.1.0,Scott Havird,MIT,53196,"Turn a screen recording into a digest an LLM can read in one pass: change-detected key frames, transient states, inferred clicks, OCR and a Markdown timeline. Runs locally."
+2026-12-02T02:16:24Z,tcl-iot-cloud,0.1.0,TCL Eagle Lab,MIT,58049,Async aiohttp client for TCL Smart Home account and IoT OpenClaw APIs
+2026-12-02T02:16:36Z,wesley-parley-vous,0.1.0a1,,Apache-2.0,25370,"Parley-vous's message types as standard-library Python TypedDicts, rendered from the wesley-parley-vous model."
+2026-12-02T02:16:45Z,apptainer4agents,0.1.2,,"GNU GENERAL PUBLIC LICENSE Version 3, 29 June 2007 Copyright (C) 2007 Free Software Foundation, Inc…",127703,"Sandboxed pi inside Apptainer, with host herdr and Ovis integration"
+2026-12-02T02:18:26Z,ppio-sandbox-global,0.0.1a1,PPIO,MIT,1277228,PPIO Sandbox SDK (Global/Overseas edition) - Python library for PPIO Agent Sandbox
