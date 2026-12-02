@@ -1,0 +1,24 @@
+created_at,package,version,author,license,size,summary
+2026-12-02T04:25:05Z,arc56-generated-algor-f66c749d,1.1.2026120204,algorandfoundation,,583615,Generated ARC-56 Algorand smart-contract clients for algorandfoundation/algokit-py.
+2026-12-02T04:26:34Z,decaloguex,0.3.0,christiangemayell,MIT,461806,Crash Doctor: finds and fixes the security and crash bugs AI coding tools leave behind.
+2026-12-02T04:29:06Z,triton-weft,0.2.0,,MIT AND Apache-2.0,1143422,CPU vector and matrix kernel frontend and runtime built on weft-core
+2026-12-02T04:29:15Z,intentdsl-bench,0.3.0,,Apache-2.0,1166318,Extensible operator correctness and performance comparisons
+2026-12-02T04:29:59Z,lockprofile,0.1.1,,MIT,52293,Find pylock entry-selection changes across every declared feature subset
+2026-12-02T04:30:01Z,metapreserve,0.1.2,,MIT,65769,Audit declared sdist-to-wheel metadata preservation without building or installing
+2026-12-02T04:30:03Z,explodeforecast,0.1.0,,MIT,33527,Count declared dependent JSON array expansions before building product rows
+2026-12-02T04:32:47Z,arc56-generated-monoj-f8eb64a5,1.2.2026072010,monojitgoswami69,,27016,Generated ARC-56 Algorand smart-contract clients for monojitgoswami69/FundMySkill.
+2026-12-02T04:33:51Z,arc56-generated-mrcoi-ed01dd21,1.2.2026072010,mrcointreau,,92746,Generated ARC-56 Algorand smart-contract clients for mrcointreau/algokit-utils-luca-py.
+2026-12-02T04:34:10Z,beaver-hep,0.1.0,Trevin Lee <trl008@ucsd.edu>,MIT,348562,Better Weaver - HEP ML training framework
+2026-12-02T04:34:13Z,beaver-hep-native,0.1.0,Trevin Lee <trl008@ucsd.edu>,MIT,30871282,Parallel Rust kernels for beaver (fused standardize/pad/stack)
+2026-12-02T04:34:55Z,arc56-generated-mtank-f6868e77,1.2.2026072010,mtank0205,,19558,Generated ARC-56 Algorand smart-contract clients for mtank0205/Money-Muling-Detection.
+2026-12-02T04:35:51Z,lexicon-kb,0.1.0,not-so-fat,MIT,294174,Lexicon engine: local Markdown knowledge base for agents
+2026-12-02T04:43:50Z,monarchagents,0.1.2,Hux Chen,MIT,14487210,"MonarchAgents — you are the monarch, they are the agents. Local-first multi-agent collaboration platform."
+2026-12-02T04:45:09Z,android-camera-mcp,0.5.0,sinhsac,MIT,85797,"Turn any Android 10+ phone into a private, LAN-first remote camera for AI agents via MCP"
+2026-12-02T04:48:33Z,ai-edge-litert-sdk-nvidia-nightly,2.5.0.dev20261201,Google AI Edge Authors,Apache 2.0,8258,NVIDIA TensorRT-RTX SDK for AI Edge LiteRT
+2026-12-02T04:49:00Z,pypdftomd,0.4.0,Matthew Betancourt <me@mattbetancourt.com>,AGPL-3.0-or-later,728624,pypdftomd: local PDF text and table extraction to Markdown
+2026-12-02T04:55:24Z,pypims-subgrid-cuda12,0.1.0,Xilin Xia,GPLv3,15400530,Subgrid-scale flood modelling extension of pypims/HiPIMS
+2026-12-02T04:55:26Z,pypims-subgrid,0.1.0,Xilin Xia,GPLv3,12283200,Subgrid-scale flood modelling extension of pypims/HiPIMS
+2026-12-02T05:01:59Z,eyeo,0.1.0,gigaroai,Apache-2.0,134847,"Keep individual secrets hidden inside ordinary JSON files, so that tools and AI agents do not read them by accident"
+2026-12-02T05:07:39Z,portable-skill-learning,0.1.1,,MIT,119635,Locally scoped skill trials and replay evidence
+2026-12-02T05:10:47Z,acps-pronunciation-coach,1.0.0,ACPs Pronunciation Coach Engineering <team@acps-pronunciation-coach.dev>,MIT,78808,"Multi-agent English pronunciation studio on ACPs. A Phoneme Agent pinpoints mispronounced vowels and consonants with IPA minimal-pair drills; a Prosody Agent repairs stress, rhythm and intonation; a…"
+2026-12-02T05:17:30Z,moyu-zhihu,0.1.0,Gazee0,MIT,189135,知乎终端客户端：在终端里刷热榜、推荐、回答和评论
