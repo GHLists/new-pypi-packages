@@ -1,0 +1,36 @@
+created_at,package,version,author,license,size,summary
+2026-12-02T05:20:23Z,ctxbook,0.1.0,Gupta Mayank,MIT,372571,"Local-first shared memory for MCP clients, with versioned facts."
+2026-12-02T05:20:45Z,nom-de-broom,0.3.0,Gaurav Sood,MIT,64036,"Clean, parse, and deduplicate lists of dirty human names"
+2026-12-02T05:21:04Z,kurdpdf,0.1.0,Dolan H.,GPL-3.0-or-later,1132611,"Convert Central Kurdish (Sorani) PDFs to text, Markdown, DOCX and JSON, with HarfBuzz glyph recovery"
+2026-12-02T05:21:42Z,bylines,0.3.0,kaamura,MIT,50524,"Verify that an AI agent's submitted work was really written in its session: replay transcripts, classify every line by first appearance, and check authorship, time-window and revision rules."
+2026-12-02T05:24:59Z,terraworkbench,1.2.0,Jordan Zavaleta,GPL-3.0-or-later,1003155,QGIS-independent scientific kernels for TerraWorkbench
+2026-12-02T05:25:05Z,mwa-giant-squid,3.0.0,"Greg Sleap <greg.sleap@curtin.edu.au>, Dev Null <dev.null@curtin.edu.au>, ""Christopher H. Jordan"" <…",MPL-2.0,11567419,"Python bindings for giant-squid, a client for the MWA ASVO"
+2026-12-02T05:26:05Z,paretorium,0.1.1,,MIT,136974,Author and run modular systems engineering trade studies
+2026-12-02T05:28:22Z,agentopia-trust-sdk,0.2.0,,Apache-2.0,23087,Async Python client for Agentopia MCP trust scores
+2026-12-02T05:29:24Z,livingproof-health,1.5.4,,Apache-2.0,579333,Robot wellness and health observation CLI plugin for Living Proof Labs.
+2026-12-02T05:29:34Z,kratosid,2.0.0,KratosID <support@kratosid.com>,Apache-2.0,58743,Python SDK for KratosID passwordless authentication
+2026-12-02T05:33:52Z,aipass-watchdog,0.0.1,AIPass,MIT,2092,Reserved for the AIPass project. Code arrives with 0.1.0.
+2026-12-02T05:33:59Z,aipass-git,0.0.1,AIPass,MIT,2028,Reserved for the AIPass project. Code arrives with 0.1.0.
+2026-12-02T05:37:06Z,graphic-pic,1.0.0,Angus Muffatti,MIT,2376722,GraPHIC (Graph-Captured Plasma Hybrid-Implicit Code): Sub-nanosecond GPU-native kinetic plasma simulator for electric propulsion
+2026-12-02T05:37:41Z,fern-memory,0.1.0,,Apache-2.0,75948,"Local long-memory MCP server for coding agents, powered by the Fern-LS1 model"
+2026-12-02T05:39:47Z,millrace-evolve,0.1.0,,Apache-2.0,27034,Local comparison of two citation rules on controlled evidence
+2026-12-02T05:41:38Z,fallowcrew,0.0.0,,LicenseRef-Proprietary,3020,"Runs a company's AI agent staff on its GitLab projects, on model capacity that would otherwise sit idle."
+2026-12-02T05:44:38Z,pytinydiffsim-cubins,0.9.14,"Eric Heiden, David Millard, Erwin Coumans",Apache License 2.0,5489517,"The CUDA kernels of pytinydiffsim's path tracer, compiled for each GPU architecture (cubins)"
+2026-12-02T05:45:47Z,gpic-desktop,0.3.0,Debakar Roy,MIT,157117,Python tool to push pics and videos to Google Photos
+2026-12-02T05:48:53Z,doclife,0.1.0,,GPL-3.0-or-later,75442,"Frontmatter checks for docs in git, with modified dates stamped by a hook and a report of documents due for review"
+2026-12-02T05:53:30Z,shiny-carbonite,0.1.0,Evan Brand,MIT AND Apache-2.0 AND BSD-3-Clause AND OFL-1.1,2710882,IBM's Carbon Design System for Shiny for Python
+2026-12-02T05:55:11Z,roke-buddy,0.0.2,Roke,LGPL-3.0-only,736203,RokeBuddy: a Model Context Protocol server for Roke enterprise services
+2026-12-02T05:58:05Z,pylithium,0.0.2,,MIT,23272,"Dependency-free electrical and lithium-battery calculations: Ohm's law, power, capacity, C-rate, state of charge and unit conversion."
+2026-12-02T05:58:46Z,paulicert,0.1.0,A Muh Mufqi Zuhudi <moefqy@rocketmail.com>,Apache-2.0,156342,"Qiskit-native certification of the Pauli Twirl Approximation, minimal selective twirling, and exact logical channels for stabilizer and qLDPC codes."
+2026-12-02T06:00:08Z,ezceq,0.1.0,,MIT,2433209,BE-Bridge Ver.7.0 CEQ record reader with a Rust core
+2026-12-02T06:03:04Z,dash-carbonite,0.1.0,Evan Brand,MIT AND Apache-2.0 AND BSD-3-Clause AND OFL-1.1 AND ISC,2880356,IBM's Carbon Design System for Dash
+2026-12-02T06:03:28Z,zenofmcp,0.1.0,Anuj Sadani <anuj.sadani3@gmail.com>,MIT,22226,The Zen of MCP: principles for designing tools that models can use well. Printed on import.
+2026-12-02T06:03:34Z,zenofagents,0.1.0,Anuj Sadani <anuj.sadani3@gmail.com>,MIT,20118,The Zen of Agents: principles for deciding what an AI agent may do on its own. Printed on import.
+2026-12-02T06:03:35Z,zenofcontext,0.1.0,Anuj Sadani <anuj.sadani3@gmail.com>,MIT,20185,The Zen of Context: principles for deciding what goes into a model's context window. Printed on import.
+2026-12-02T06:05:54Z,zenofharness,0.1.0,Anuj Sadani <anuj.sadani3@gmail.com>,MIT,20870,"The Zen of Harness: principles for the code around a model: the loop, tool execution, permissions, memory and tracing. Printed on import."
+2026-12-02T06:05:55Z,zenofevals,0.1.0,Anuj Sadani <anuj.sadani3@gmail.com>,MIT,20363,The Zen of Evals: principles for measuring whether an AI system actually works. Printed on import.
+2026-12-02T06:05:57Z,zenofskills,0.1.0,Anuj Sadani <anuj.sadani3@gmail.com>,MIT,19965,"The Zen of Skills: principles for writing agent skills: packaged instructions, scripts and resources an agent loads on demand. Printed on import."
+2026-12-02T06:08:31Z,hil-attest,0.1.0,Jay Panchal,"MIT License Copyright (c) 2026 Jay Panchal Permission is hereby granted, free of charge, to any per…",29153,Create reproducible in-toto test attestations for embedded hardware-in-the-loop runs
+2026-12-02T06:13:38Z,leapgraph,0.6.0,xiaoyu-hue,PolyForm-Noncommercial-1.0.0,120436,从经验数据中学习概念关联、执行概率跳跃与闭环检测的 Python 算法库，核心零依赖、扩散可选加速
+2026-12-02T06:18:24Z,kekkai-ai,0.1.0,Shineos Inc.,MIT,18723,"Thin synchronous client for Kekkai-AI, an on-premises AI guardrail engine"
+2026-12-02T06:18:51Z,latent-image,0.3.0,,MIT,89445,"Agent-friendly, non-destructive photo develop engine: JSON params in, rendered image out"
