@@ -1,0 +1,50 @@
+created_at,package,version,author,license,size,summary
+2026-12-02T11:40:47Z,chano-htmx,0.1.0,,Apache-2.0,24214,First-class HTMX support for Chano
+2026-12-02T12:19:59Z,xactflow-rtlgen,0.1.0,,LGPL-3.0-only,109395,XactFlow exporter plugin that generates a SystemVerilog top-level module from an IP-XACT design.
+2026-12-02T12:21:30Z,wariguai,1.3.0,Wariguai,MIT,10875,"Bibliothèque officielle Wariguai pour Python : Payin (encaissements), Payout (retraits), liens de paiement, API SMS et webhooks signés."
+2026-12-02T12:23:21Z,wxexport,0.2.5,axiao-boy,MIT,171878,本地导出微信 3.x/4.x 聊天记录为 JSON/JSONL
+2026-12-02T12:25:21Z,oracle-orbits,0.1.0b1,,BSD-3-Clause AND OFL-1.1 AND LicenseRef-Oracle-Artwork,12274037,Orbital fits by MCMC (Hervé Beust and Antoine Lacquement): prepares and follows the Fortran
+2026-12-02T12:27:01Z,mergeable-pca,0.1.0,Benoît Martin <bmartin@cea.fr>,MIT,90626,A PCA that merges.
+2026-12-02T12:27:34Z,python-arus,0.1.0,Zubir Jamal,MIT,20341,"Asynchronous Python client for ARUS flood forecasting, JKM InfoBencana PPS relief centers, and METMalaysia weather warnings"
+2026-12-02T12:27:35Z,wargline,0.1.0,wargline contributors,Apache-2.0,490279,Linux server hardening audit and safe remediation tool.
+2026-12-02T12:29:21Z,zetaapi,0.1.0,Alle-AI <support@zetaapi.cloud>,MIT,58964,"Official Python client for the Zeta API: cloud MetaTrader 4/5 over REST, SSE and WebSocket."
+2026-12-02T12:31:04Z,pasteless,0.0.1,,,1990,Placeholder. No release yet.
+2026-12-02T12:31:36Z,couldyou,0.0.1,,,1988,Placeholder. No release yet.
+2026-12-02T12:33:25Z,sara-workflows,0.1.0,Equinor ASA <fg_robots_dev@equinor.com>,MIT,82394,Shared helpers for SARA analysis workflows
+2026-12-02T12:36:15Z,talkfell,0.1.2,geaxaefell,GPL-3.0-or-later,29059,An asynchronous message routing library.
+2026-12-02T12:36:21Z,diptracelib,0.1.0,,MIT,50958397,"A library for reading, editing, and converting DipTrace designs"
+2026-12-02T12:37:45Z,devadmin,0.1.0,Ulugbek Narzillayev,MIT,262957,A reusable developer admin panel for FastAPI projects
+2026-12-02T12:39:40Z,scadora,0.1.0,Scadora,MIT,12272,"Client for the Scadora SCADA REST API: read and write tags, query history and alarms"
+2026-12-02T12:41:07Z,tokzip,1.0.0,Islom0111,MIT,83844,"Offline text, chat, source code, and directory compression for AI prompts"
+2026-12-02T12:45:12Z,tazavibe,0.1.1,,MIT,622307,"Keep your vibe taza: finds leaked API keys, cleans project and Docker junk, shows AI spend"
+2026-12-02T12:46:11Z,tamamo,0.1.0,,MIT,36293129,"HTTP client that sends requests like real browsers and apps: TLS, HTTP/2, HTTP/3/QUIC fingerprints and headers, with sync and asyncio APIs"
+2026-12-02T12:47:23Z,academic-mathtype-engine,1.0.0,,Apache-2.0,68683,Generate embedded MathType-compatible equation objects in Word documents from LaTeX
+2026-12-02T12:47:27Z,to-hakka,0.1.0,HakkaCL Contributors,MIT,692465,"Standardized Chinese-to-Hakka romanization (Standard Huiyang Hakka, HPS-Ext & IPA) with word-level disambiguation."
+2026-12-02T12:48:07Z,PyHakka,0.1.0,HakkaCL Contributors,MIT,28032766,"Computational linguistics and dialectology toolkit for Hakka Chinese: phonetic conversion (HPS-Ext / IPA / Guangdong / HKILANG), lexicon lookup across 229 varieties, and tone sandhi."
+2026-12-02T12:51:08Z,prajtools,0.1.0,Prajval,,33225,A Python library for reusable notes and tools
+2026-12-02T12:52:06Z,pyhom-micromech,0.1.0,Nicolas Olive-Leriche <nicolo67160@gmail.com>,MIT,22258,"Homogenization of heterogeneous materials (Hill tensor, Mori-Tanaka, self-consistent)"
+2026-12-02T12:52:28Z,pb-knowledge-base,0.2.0,,Proprietary (free to use with KDCube),31168164,"Built PB Knowledge programs (project-viewer, knowledge, experiment), their package data and console, for Project Board clients."
+2026-12-02T12:55:00Z,vaultimem0,0.1.0a1,,,8628,Python client for the VaultiMem API
+2026-12-02T12:55:26Z,allblue,0.1.0,,MIT,1916156,Cross-platform byte-stream SDK for ALLBlue
+2026-12-02T12:55:27Z,nacheck,0.1.0,Anmol Adhikari <anmoladhikari03@gmail.com>,MIT,54181,"Find every missing value in a pandas DataFrame, including hidden ones like -999 and ""N/A"", see where and why, and get the right fix for each column."
+2026-12-02T12:55:32Z,allblue-hid,0.1.0,,MIT,807346,Discrete HID report SDK for ALLBlue
+2026-12-02T12:57:09Z,k8sholmes,0.1.0,Bahman Shadmehr <info@bshadmehr.me>,Apache-2.0,509842,"A self-hosted platform for investigating Kubernetes environments: gated investigative capabilities, evidence with coverage, findings that cite it, organizational knowledge and accepted exceptions, re…"
+2026-12-02T13:01:18Z,shopee-skynet-dw-bin-mismatch-mock,0.0.0,sc,BSD License,2653,A small example package
+2026-12-02T13:02:10Z,predoza,1.0.0,Predoza <dev@predoza.com>,MIT,77121,Predoza auto sign-in: sign your site's logged-in members in to embedded Predoza games
+2026-12-02T13:03:19Z,human-guided-evolving-fuzzy-systems,0.1.0a3,Paulo Vitor de Campos Souza,GPL-3.0-only,235023,Research prototype for human feedback and knowledge preservation in evolving fuzzy systems
+2026-12-02T13:03:31Z,paper-figure-kit,0.2.2,Caozheng-lab,MIT,47906,"Publication-ready matplotlib figures: CJK font autodetection, journal-correct physical sizes, 8 plot templates"
+2026-12-02T13:03:37Z,outpost-airgap,0.1.0,,MIT,663732,"Air-gapped infrastructure from your laptop: fetch what your projects need, serve it from one sealed Gitea, and run Docker, Swarm or k3s on servers that never touch the internet."
+2026-12-02T13:04:03Z,neurz,0.0.2,Bayram Kotan,MIT,2266517,"See RNN, LSTM, GRU and CNN work step by step: an educational neural network visualiser with play, pause, step and scrub."
+2026-12-02T13:04:33Z,sayback,0.1.0,Sayback Contributors,MIT,93335,"Accessible, code-aware, multi-language voice reader (MCP server + CLI controller) for AI coding agents."
+2026-12-02T13:04:45Z,plankit,0.0.1,pybass,MIT,3133,"A private, local store of plans and notes for AI-agent-driven development"
+2026-12-02T13:07:17Z,szl-ledger,0.1.0,Stephen Lutar,Apache-2.0,1587,Estate ledger primitives for the szl-holdings repositories; placeholder reservation pending full release.
+2026-12-02T13:07:20Z,szl-receipt,0.1.0,Stephen Lutar,Apache-2.0,1605,Estate receipt primitives for the szl-holdings repositories; placeholder reservation pending full release.
+2026-12-02T13:07:22Z,szl-attestation,0.1.0,Stephen Lutar,Apache-2.0,1677,Estate attestation primitives for the szl-holdings repositories; placeholder reservation pending full release.
+2026-12-02T13:07:25Z,szl-block-kv,0.1.0,Stephen Lutar,Apache-2.0,1637,Estate block key-value primitives for the szl-holdings repositories; placeholder reservation pending full release.
+2026-12-02T13:11:15Z,scbix,0.1.0,"Gregor Lueg <gregorlueg@me.com>, Thomas Sirchi <thomasirchi@gmail.com>",MIT,8901677,"Rust implementations of single cell methods for AnnData: UMAP and t-SNE via manifolds-rs, NEBULA via edge-rs, Sanity and Bonsai via bonsai-rs, and scDblFinder and SEACells via Bixverse."
+2026-12-02T13:12:06Z,aishenas1,1.0.0,محمد تهرانی,,6449,Professional toolkit for ai.shenas1
+2026-12-02T13:12:20Z,radarhound,0.1.0,Mohammedsaif Kordia,MIT,590323,Radarhound: a local code reviewer that investigates the repository and learns from feedback
+2026-12-02T13:16:28Z,imodfile,0.2.3,imodfile contributors,MIT,1656341,"Read, write, and inspect IMOD model files — binary & ASCII, with Python bindings"
+2026-12-02T13:18:22Z,pisa-client,1.0.0,,MIT OR Apache-2.0,22053657,"Python client for pisa, a server that checks Lean 4 code"
+2026-12-02T13:18:37Z,produck,0.1.0,HasanCagriGungor,MIT,19815,"Satış Kiti API istemcisi, CLI ve MCP sunucusu: ürün linkinden rakip fiyatı, müşteri sesi ve listing metni."
+2026-12-02T13:18:50Z,necropy,0.1.0,necropy contributors,MIT,19117,کتابخانه بات سازی در پیامرسان نکرو
