@@ -1,34 +1,27 @@
 {
   "list": {
-    "count": 44,
-    "from": "2026-12-03T11:21:06.733597Z",
-    "path": "data/new-packages-2026-12-03T12-22-45-612078Z.csv",
-    "to": "2026-12-03T12:22:45.612078Z"
+    "count": 58,
+    "from": "2026-12-03T12:22:45.612078Z",
+    "path": "data/new-packages-2026-12-03T13-20-49-214963Z.csv",
+    "to": "2026-12-03T13:20:49.214963Z"
   },
   "pending": [
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-03T12:16:46Z",
       "package": "BolMcp",
       "since": "2026-12-03T11:21:06.733597Z",
       "version": null
     },
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-03T10:00:35Z",
       "package": "update-packages",
       "since": "2026-12-03T09:20:16.257883Z",
       "version": "1.0.1"
-    },
-    {
-      "attempts": 1,
-      "created_at": "2026-12-03T12:22:32Z",
-      "package": "zarpa",
-      "since": "2026-12-03T11:21:06.733597Z",
-      "version": "0.1.0"
     }
   ],
-  "serial": 44528298,
+  "serial": 44530686,
   "source_truncated": false,
-  "window": "2026-12-03T12:22:45.612078Z"
+  "window": "2026-12-03T13:20:49.214963Z"
 }

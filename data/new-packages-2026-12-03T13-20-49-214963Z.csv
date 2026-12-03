@@ -1,0 +1,59 @@
+created_at,package,version,author,license,size,summary
+2026-12-03T12:22:32Z,zarpa,0.2.0,mihzuk,MIT,132393,"Librería de Python para crear bots de AltAmino: API, chat y websocket, síncrona y asíncrona."
+2026-12-03T12:23:58Z,rb2-db,0.0.1rc1,,MIT,998301,Embedded storage for ragbits agent servers: a redb file with module-namespaced tables
+2026-12-03T12:23:59Z,rb2,0.0.1rc1,,MIT,939618,"Wrap an agent, serve it over AG-UI — the ragbits core (rb2.serve + rb2.history)"
+2026-12-03T12:24:01Z,rb2-adapters-langgraph,0.0.1rc1,,MIT,6183,LangGraph adapter for ragbits
+2026-12-03T12:24:02Z,rb2-adapters-pi,0.0.1rc1,,MIT,25640,Pi coding agent adapter for the ragbits AG-UI serving layer — imports as rb2.adapters.pi
+2026-12-03T12:24:28Z,epgu-api,0.6.0,yellow444 <yellow444@gmail.com>,Apache-2.0,171743,"Python-клиент API Госуслуг (ЕПГУ/ЕСИА): подача заявлений, статусы, файлы - для граждан и организаций"
+2026-12-03T12:26:00Z,opensnitch-tui,0.1.0,,GPL-3.0-only,125474,"Terminal UI for the OpenSnitch application firewall, for use over SSH"
+2026-12-03T12:26:12Z,python-qecx,0.1.0,Haiqu Inc.,Apache-2.0,866758,"Python reference implementation of the Quantum Error Correction eXchange format (QECX). Load, parse, validate, edit and create QECX files"
+2026-12-03T12:33:18Z,infection_propagation,0.1.0,DTAlemayehu01,GPL-3.0-or-later,11546,Infection Propagation on Networks with Random Edges and Edge Weights
+2026-12-03T12:35:15Z,zoom-g6-mcp,0.1.0,emapasq,MIT,101328,Unofficial MCP server to control the ZOOM G6 guitar multi-effects pedal over USB MIDI (firmware 2.00)
+2026-12-03T12:38:01Z,vectali,0.3.1,Vectali,Apache-2.0,24263,Vectali API client for image vectorization and vector downloads
+2026-12-03T12:38:42Z,vkvideo-dlp,1.0.1,,Unlicense,13667,yt-dlp plugin: download VK Video by /live-<owner>_<id> URLs
+2026-12-03T12:40:59Z,livingproof-evaluator-scenario,1.10.0,,Apache-2.0,1081478,Deterministic scenario evaluator for Living Proof Labs robot capability verification.
+2026-12-03T12:41:09Z,chantey,0.0.2,Thor Whalen,MIT,54762,"Control your listening from Claude: list, play, pause, seek, skip and speed for a web player you are signed in to, over MCP or a CLI, with pluggable sources and no audio links handed to the model."
+2026-12-03T12:43:07Z,data-provenance-protocol,0.1.0,,GPL-3.0-or-later,108803,"Data Provenance Protocol reference CLI (init, add, sign, verify, report)"
+2026-12-03T12:43:11Z,nexde,0.9.3,,MIT,12429438,NeXDE physics-informed neural solvers for differential equations
+2026-12-03T12:45:07Z,minilo,1.0.0,,MIT,24341,"Official Minilo API client: short links, bulk creation, analytics and webhook verification."
+2026-12-03T12:45:39Z,flaky-anything,0.1.0,Yasas,MIT,693789,"Your flaky test isn't random. Find why it fails, get a deterministic repro, and a verified fix."
+2026-12-03T12:47:10Z,livingproof-evaluator-health,1.7.1,,Apache-2.0,761126,Deterministic recorded-trial Health observations.
+2026-12-03T12:47:17Z,slabify,0.6.1,Ricardo Diogo Righetto <ricardo.righetto@unibas.ch>,,28658,lamella slab segmentation for cryo-et
+2026-12-03T12:48:15Z,recteon,0.0.1.dev0,,MIT,2813,Rendered for humans. Structured for agents. (Pre-release placeholder)
+2026-12-03T12:50:36Z,firmseed,0.0.1,,MIT,3279,Build and run AI firms.
+2026-12-03T12:50:37Z,formless,0.0.1,,MIT,3389,Define yourself.
+2026-12-03T12:51:07Z,juart-cli,0.1.0,,,133033,Interactive JTAG UART terminal with direct and buffered transmission
+2026-12-03T12:51:34Z,factory-floor,0.1.0,Gilad Wein,Apache-2.0,423544,"A local code factory: AI agents plan, code, review and open draft PRs across your repos, and stop wherever a person should decide"
+2026-12-03T12:51:55Z,varizet,0.2.0,Varizet,MIT,57539,"Official Python SDK for the Varizet (واریزت) card-to-card payment API: orders, refunds, webhooks, sandbox."
+2026-12-03T12:53:58Z,abapr,0.2.0,,,6443,Code snippets via Shift+Tab
+2026-12-03T12:54:50Z,acps-math-multisolver,1.0.0,ACPs Math MultiSolver Engineering,MIT,54574,An acps-sdk 2.1.0 multi-agent workspace for exploring one mathematics problem through complementary paths. Algebra and Geometry agents solve in parallel; a Socratic agent turns both traces into progr…
+2026-12-03T12:56:42Z,unique-chat-history-search,2026.50.0.dev1,Sadique Sheik,Proprietary,28522,ChatHistorySearch tool: search and read the user's earlier chats in Unique AI (today: those of the current project).
+2026-12-03T12:57:02Z,biasda,0.1.1,Andrea Nóvoa <a.novoa@imperial.ac.uk>,MIT,346307,"Bias-aware data assimilation for any forecast model: variational and sequential state, parameter and bias estimation"
+2026-12-03T12:57:27Z,ring-mcp,0.1.2,,MIT,117082,"Unofficial read-only MCP server for Ring (ring.ir), Iran's classifieds app: search ads, read details, find the cheapest and best-value ads, appraise prices."
+2026-12-03T12:58:01Z,hstream-3d,0.1.0,,,43989,"3D model viewers for HStream apps (Google <model-viewer> and Babylon.js Viewer v2), with click picking and annotations."
+2026-12-03T12:58:02Z,hstream-webawesome,0.1.0,,,145314,"Every Web Awesome component for HStream apps, as hs.wa.* (generated from Web Awesome's custom-elements.json)."
+2026-12-03T12:58:24Z,seivings,0.1.0,Ismaelnrj,FSL-1.1-ALv2,271636,"Transform screenshots, scans, PDFs and documents into compact text or code that keeps the whole picture, so LLMs spend fewer tokens."
+2026-12-03T12:58:30Z,dappyr,0.1.0,Curtis Schlak,MIT,28793,A python micro ORM inspired by the nuget package Dapper
+2026-12-03T12:59:51Z,repo-steward,0.1.0,datenwissenschaften,MIT,207124,"An AI maintainer that runs your repository: requests from Discord, plans worked one pull request at a time, two models reviewing each other, CI deciding"
+2026-12-03T13:04:13Z,verimath,0.1.0rc59,,Apache-2.0,12118148,"Rust-native mathematical answer verification for model evaluation and training, with exact grading and structured diagnostics"
+2026-12-03T13:04:38Z,prognos,0.1.0,The prognos authors,Apache-2.0,15841798,Patient-level prediction on the OMOP Common Data Model
+2026-12-03T13:04:46Z,infrahub-git-credential-helper,0.3.1,OpsMill,Apache-2.0,14201444,"Git credential helpers for Infrahub, distributed as standalone binaries"
+2026-12-03T13:06:47Z,facescope,0.2.0,,MIT,224646,Face-aware widescreen video reframing with verified crop-plan replay.
+2026-12-03T13:07:41Z,pithio-sdk,0.1.0,,,24240003,"Shorter context for AI applications, without losing the answer: local, recoverable, measured."
+2026-12-03T13:07:42Z,pithio,0.1.0,,,31923611,"Shorter tool output for AI coding agents, without losing the answer"
+2026-12-03T13:09:21Z,precis-static,0.1.0,Reto Stamm <reto@retostamm.com>,GPL-3.0-or-later,309462,"Stateless tools for an assistant, as plugins of mcp-dispatch: a calculator (sympy, pint), a clock, a slug minter, names of words for ids and chemical identities (rdkit). Distilled from precis-mcp."
+2026-12-03T13:09:39Z,ollama-monitor,0.1.0,,"MIT License Copyright (c) 2026 Sreeshanth Reddy Permission is hereby granted, free of charge, to an…",47680,"Real-time CPU, RAM, GPU, VRAM, and token throughput monitor for local Ollama models."
+2026-12-03T13:11:14Z,marktplaats-bot,2.0.0,marktplaats-bot contributors,MIT,4751692,"Free Marktplaats bot: alerts (meldingen) within seconds of new Marktplaats, 2dehands and 2ememain listings on Telegram, Discord, ntfy or email, with a price tracker, a web dashboard and an optional A…"
+2026-12-03T13:12:13Z,modelsniff,0.1.1,modelsniff contributors,MIT,118181,"Sniff AI model files before you load them: real format, appended payloads, malicious pickles and suspicious GGUF chat templates."
+2026-12-03T13:12:18Z,loraspec,1.0.0,loraspec contributors,Apache-2.0,3207507,"LoRA Subspace Auditor (KnOTS) & Per-Token Top-k MoLoRA Triton Studio — pre-flight Grassmann/SVD collision SARIF auditor, factorized KnOTS alignment merger, and @triton.jit Arrow-SGMV multi-LoRA servi…"
+2026-12-03T13:12:50Z,livingproof-sim-mujoco,3.10.2,,Apache-2.0,617517,Bounded native MuJoCo model loading and headless physics stepping
+2026-12-03T13:13:33Z,dq-pipeline,1.0.0,Behindokht Alipour,MIT,351894,"Profile, validate, clean and document a spreadsheet or CSV, with an AI summary that may not type a number."
+2026-12-03T13:13:44Z,alibabacloud-ats20261111,1.0.0,Alibaba Cloud SDK,Apache License 2.0,171402,Alibaba Cloud ATS (20261111) SDK Library for Python
+2026-12-03T13:14:05Z,did-djcore,1.0.0rc1,Wilfred Pine,MIT,324224,"ConfiRed’s secure, environment-driven Django foundation for reusable project settings and authentication."
+2026-12-03T13:14:54Z,precis-pcb,0.0.1,Reto Stamm <reto@retostamm.com>,GPL-3.0-or-later,28783,"Printed circuit board design for an assistant: netlist, placement, routing, checks and fabrication output. A module of precis on mcp-dispatch; the code moves here from precis-mcp."
+2026-12-03T13:15:11Z,precis-web,0.0.1,Reto Stamm <reto@retostamm.com>,GPL-3.0-or-later,28695,"The web frame of precis: login, layout, navigation and the shared browse page, where modules register their own pages. The code moves here from precis-mcp."
+2026-12-03T13:15:13Z,precis-lookups,0.0.1,Reto Stamm <reto@retostamm.com>,GPL-3.0-or-later,28901,"Outside lookups for an assistant, as plugins of mcp-dispatch: web search, research answers, Wolfram Alpha, video transcripts, encyclopedia articles, web pages and news behind one cache. The code move…"
+2026-12-03T13:16:38Z,pyparserdecode,3.3.3,Paul McGuire <ptmcg.gm+pyparsing@gmail.com>,MIT,9197890,pyparsing - Classes and methods to define and execute parsing grammars
+2026-12-03T13:18:58Z,graphon-stt,0.0.1,,MIT OR Apache-2.0,1947,Placeholder. Graphon speech to text ships in the ptts package: pip install ptts.
+2026-12-03T13:19:12Z,phonon-tts,0.0.1,,MIT OR Apache-2.0,1932,Placeholder. Phonon text to speech ships in the ptts package: pip install ptts.
+2026-12-03T13:19:43Z,agent-eval-dashboard,0.1.0,,MIT,54860,"Test your AI agent on many cases, models and repeats, and see what passes, fails or is flaky on a local dashboard."
