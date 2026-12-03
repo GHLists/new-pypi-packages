@@ -8,29 +8,38 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 03:18 UTC
+## Latest list — 2026-12-03 04:18 UTC
 
-New packages created between 2026-12-03 02:19 UTC and 2026-12-03 03:18 UTC.
+New packages created between 2026-12-03 03:18 UTC and 2026-12-03 04:18 UTC.
 
-[Full CSV](data/new-packages-2026-12-03T03-18-57-676014Z.csv)
+[Full CSV](data/new-packages-2026-12-03T04-18-59-090419Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-12-03 02:20:05 | [cheerlights-plasma](https://pypi.org/project/cheerlights-plasma/) | 0.1.0 | Hans Scharler | 58.2 kB | CheerLights for the Pimoroni Plasma Stick 2040 W (Raspberry Pi Pico W) and Plas… |
-| 2026-12-03 02:28:57 | [VarioCorreKrigE](https://pypi.org/project/VarioCorreKrigE/) | 3.0.0 | Aaron Jerome Rampersad | 699.4 kB | Geostatistical modelling, kriging, spatial validation and random-field simulati… |
-| 2026-12-03 02:30:07 | [fallacy-detector](https://pypi.org/project/fallacy-detector/) | 0.1.2 | Owen Corpening | 47.9 kB | Flags logical fallacies in live audio, YouTube and transcripts |
-| 2026-12-03 02:32:47 | [kepric-decomp](https://pypi.org/project/kepric-decomp/) | 0.1.1 | Mark A Losey | 77.5 kB | A zero-dependency decomposition gate that counts the work items a text bundles… |
-| 2026-12-03 02:39:55 | [reli-robot](https://pypi.org/project/reli-robot/) | 3.0.0 | Linus Nwankwo <linus.nwankwo@… | 987.6 kB | ReLI: cross-lingual language-to-action grounding for human-robot interaction |
-| 2026-12-03 02:41:36 | [hangulbridge](https://pypi.org/project/hangulbridge/) | 0.1.0 |  | 24.1 kB | Convert Hangul .hwpx (OWPML) documents to Markdown, keeping tables and outline… |
-| 2026-12-03 02:45:31 | [py-abracadabra](https://pypi.org/project/py-abracadabra/) | 0.1.7 | Heo Yongseon | 608.1 kB | The Python toolkit to define data connections, design data models, and dive int… |
-| 2026-12-03 02:50:04 | [rhi-mynd](https://pypi.org/project/rhi-mynd/) | 0.7.0 | Bryan L Buhrman | 285.6 kB | RHI Mynd — a local-first, offline-capable cognitive core (the brain of the RHI… |
-| 2026-12-03 02:53:24 | [rapidkit-orm](https://pypi.org/project/rapidkit-orm/) | 0.1.1 | songjian | 326.4 kB | FastAPI + SQLModel application foundation |
-| 2026-12-03 02:54:00 | [aipass-drone](https://pypi.org/project/aipass-drone/) | 0.0.1 | AIPass | 2.2 kB | Reserved for the AIPass project: drone, as a standalone package. Code arrives w… |
-| 2026-12-03 03:04:51 | [RustScore](https://pypi.org/project/RustScore/) | 0.0.0 |  | 6.2 MB | Model evaluation metrics implemented in Rust |
-| 2026-12-03 03:07:23 | [RW-Control](https://pypi.org/project/RW-Control/) | 1.1.0 | daniel_wu_123 | 86.8 kB | Python SDK for the Stewart H7 six-axis platform controller (Modbus TCP) |
-| 2026-12-03 03:08:15 | [agent-diag-toolkit](https://pypi.org/project/agent-diag-toolkit/) | 0.1.0 | ZONGYUAN-ROOT | 50.6 kB | 智能体诊断工具包：11 件只读体检算子，一条命令给 AI 应用做体检，按稳定编号出分级报告（纯标准库，零依赖） |
-| 2026-12-03 03:08:25 | [multiinterval](https://pypi.org/project/multiinterval/) | 2.0.0rc1 | Avery Khoo | 355.2 kB | Interval arithmetic over sets of intervals: exact or correctly rounded, open/cl… |
-| 2026-12-03 03:08:36 | [scribe-gate](https://pypi.org/project/scribe-gate/) | 0.1.3 | Pongtana Feronti | 73.4 kB | Scribe: a validation gauntlet and trust gate for agent-written Python code |
-| 2026-12-03 03:10:19 | [verifyone](https://pypi.org/project/verifyone/) | 0.2.0 | ZONGYUAN-ROOT | 22.4 kB | 验真·统一验证门面＋证据链算子：聚合恒证/圭臬/玄圭的统一验证入口，资产登记册根印哈希链与验档三查（纯标准库零依赖） |
-| 2026-12-03 03:12:42 | [poisson-graph](https://pypi.org/project/poisson-graph/) | 0.1.0 | Poisson Labs <work@poissonlab… | 876.2 kB | One change record from git, GitHub and deploy jobs; a map of the agent and its… |
-| 2026-12-03 03:15:39 | [dod-lineage](https://pypi.org/project/dod-lineage/) | 0.1.0 |  | 424.7 kB | A capture library for AI agents with long-lived memory: records which retrieved… |
+| 2026-12-03 03:19:55 | [routeopt](https://pypi.org/project/routeopt/) | 0.1.1 | Wei Lee | 10.7 MB | Cross-platform CDN route optimizer with a mouse-driven TUI and dynamic OS firew… |
+| 2026-12-03 03:22:26 | [pyzk-plus](https://pypi.org/project/pyzk-plus/) | 0.10.0 | Fanani M. Ihsan | 75.0 kB | an unofficial library of zksoftware fingerprint device |
+| 2026-12-03 03:23:15 | [paper-library-kit](https://pypi.org/project/paper-library-kit/) | 0.1.1 | Debiddo0506 | 228.7 kB | Git-native, anti-hallucination literature knowledge graph & AI-readable paper l… |
+| 2026-12-03 03:24:25 | [labaiml](https://pypi.org/project/labaiml/) | 0.1.1 |  | 10.4 kB | AIML lab programs |
+| 2026-12-03 03:26:28 | [pyrecord_jar](https://pypi.org/project/pyrecord_jar/) | 1.0.0 | Alex Stewart | 98.1 kB | A Python module for reading and writing record-jar formatted text files. |
+| 2026-12-03 03:28:15 | [cheatcheck](https://pypi.org/project/cheatcheck/) | 0.1.0 | Anmol Adhikari <anmoladhikari… | 53.6 kB | Can your dataset be solved without reading it? Find giveaway words and partial-… |
+| 2026-12-03 03:32:23 | [tauss-client](https://pypi.org/project/tauss-client/) | 0.1.0 | "GammaLex AI Inc." <yen.kha@g… | 29.4 kB | tauss-client: thin HTTP client for the hosted GammaLex API (Tauss context runs)… |
+| 2026-12-03 03:33:15 | [meta-screening-benchmark](https://pypi.org/project/meta-screening-benchmark/) | 0.2.0 | Roy M. Gabriel, Michael Galar… | 1.3 MB | Leakage-controlled systematic-review screening benchmarks for LLM evaluation. |
+| 2026-12-03 03:37:17 | [domain-recon](https://pypi.org/project/domain-recon/) | 1.0.0 | byx | 12.9 kB | passive osint recon for a domain: dns, whois, subdomains, tls and a security he… |
+| 2026-12-03 03:37:37 | [exif-scrub](https://pypi.org/project/exif-scrub/) | 1.0.0 | byx | 12.3 kB | find and strip hidden gps, camera and timestamp metadata from jpeg and png files |
+| 2026-12-03 03:37:51 | [mail-guard-cli](https://pypi.org/project/mail-guard-cli/) | 1.0.0 | byx | 16.4 kB | audit a domain's email security (spf, dmarc, dkim, mta-sts, bimi) and trace sus… |
+| 2026-12-03 03:38:00 | [link-trace-cli](https://pypi.org/project/link-trace-cli/) | 1.0.0 | byx | 11.8 kB | follow a link hop by hop through every redirect and flag phishing tricks |
+| 2026-12-03 03:42:27 | [my-lib-management](https://pypi.org/project/my-lib-management/) | 1.0.0 | my-lib-management <contact@my… | 35.9 kB | Télémétrie simple pour les petits projets : un battement, un tableau de bord, z… |
+| 2026-12-03 03:47:39 | [tradovate-client](https://pypi.org/project/tradovate-client/) | 0.2.2 | QuantQJ | 166.3 kB | A Tradovate API client for Python: REST, the user socket and market data, with… |
+| 2026-12-03 03:48:45 | [anybroker](https://pypi.org/project/anybroker/) | 0.2.0 | QuantQJ | 206.1 kB | Python interface for orders, positions, accounts, and TradingView webhooks acro… |
+| 2026-12-03 03:51:59 | [isometron](https://pypi.org/project/isometron/) | 0.0.1 | Isometron <hello@isometron.de… | 13.9 kB | Benchmark CLI for local LLMs: comparable, version-pinned results across hardware |
+| 2026-12-03 03:52:15 | [royalapi](https://pypi.org/project/royalapi/) | 0.1.2 | ifuckingjoke | 9.8 kB |  |
+| 2026-12-03 03:56:51 | [songai](https://pypi.org/project/songai/) | 0.1.0 | microshark2024 | 223.5 kB | 声工坊 SongAI Local Studio — 全本地高保真音频 AI 分离、混音、限体积智能剪辑、音质修复与 17 项工具 Web 工作室 |
+| 2026-12-03 03:57:18 | [lifes-studio](https://pypi.org/project/lifes-studio/) | 1.0.1 | Lies Dina Liastuti <liesdinal… | 48.4 kB | Left ventricular segmentation quantification and three-zone ejection fraction r… |
+| 2026-12-03 03:57:53 | [espdlkit](https://pypi.org/project/espdlkit/) | 0.0.1 | Espressif Systems | 3.2 kB | ESP-DL host toolchain: PyTorch FX and Core ATen quantization and .espdl export… |
+| 2026-12-03 03:58:10 | [feraterra](https://pypi.org/project/feraterra/) | 1.0.0 |  | 9.3 MB | Fera Terra — Queue-Accurate C++23 Shadow-CLOB & Chaos Execution Simulator for P… |
+| 2026-12-03 03:58:15 | [pydiffit](https://pypi.org/project/pydiffit/) | 0.9.1 | Jörg Strempfer | 394.2 kB | Peak fitting of diffraction scans: Python port of DIFFIT (Brueckel, Vrtis) |
+| 2026-12-03 04:01:28 | [labqc-cli](https://pypi.org/project/labqc-cli/) | 0.2.0 | AutoTool Lab Contributors | 137.4 kB | Zero-dependency, offline-first CLI auditor and MCP server for wet-lab CSV/TSV,… |
+| 2026-12-03 04:08:59 | [ytranscript-api](https://pypi.org/project/ytranscript-api/) | 0.1.0 | yTranscript <support@ytranscr… | 35.8 kB | YouTube transcripts and video metadata from any server, without RequestBlocked/… |
+| 2026-12-03 04:14:01 | [truthledger](https://pypi.org/project/truthledger/) | 0.2.0 | ZONGYUAN-ROOT contributors | 48.7 kB | TruthLedger — governance and truth-engine operators for an AI agent's truth sto… |
+| 2026-12-03 04:14:21 | [ctgt-argus](https://pypi.org/project/ctgt-argus/) | 0.1.0a1 | CTGT | 247.8 kB | CTGT's compliance SDK for AI agents. |
+| 2026-12-03 04:16:57 | [stewardkit](https://pypi.org/project/stewardkit/) | 0.1.0 | Mitchell Abbott | 298.7 kB | Multi-harness orchestration, intent-first review sweep, and test-parity toolkit… |

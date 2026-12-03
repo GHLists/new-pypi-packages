@@ -1,0 +1,28 @@
+created_at,package,version,author,license,size,summary
+2026-12-03T03:19:55Z,routeopt,0.1.1,Wei Lee,MIT,10720783,Cross-platform CDN route optimizer with a mouse-driven TUI and dynamic OS firewall blocking
+2026-12-03T03:22:26Z,pyzk-plus,0.10.0,Fanani M. Ihsan,GPL-2.0-only,75026,an unofficial library of zksoftware fingerprint device
+2026-12-03T03:23:15Z,paper-library-kit,0.1.1,Debiddo0506,"MIT License Copyright (c) 2026 Debiddo0506 Permission is hereby granted, free of charge, to any per…",228709,"Git-native, anti-hallucination literature knowledge graph & AI-readable paper library toolkit for AI coding agents."
+2026-12-03T03:24:25Z,labaiml,0.1.1,,,10380,AIML lab programs
+2026-12-03T03:26:28Z,pyrecord_jar,1.0.0,Alex Stewart,MIT,98133,A Python module for reading and writing record-jar formatted text files.
+2026-12-03T03:28:15Z,cheatcheck,0.1.0,Anmol Adhikari <anmoladhikari03@gmail.com>,MIT,53577,"Can your dataset be solved without reading it? Find giveaway words and partial-input shortcuts in labelled text datasets, with proper statistics."
+2026-12-03T03:32:23Z,tauss-client,0.1.0,"""GammaLex AI Inc."" <yen.kha@gammalex.com>",Apache-2.0,29440,tauss-client: thin HTTP client for the hosted GammaLex API (Tauss context runs). No engine code.
+2026-12-03T03:33:15Z,meta-screening-benchmark,0.2.0,"Roy M. Gabriel, Michael Galarnyk, Pranesh Sathish Kumar, Nattakorn Kittisut, Abanoub E. Abdelmalak,…",CC-BY-4.0,1268778,Leakage-controlled systematic-review screening benchmarks for LLM evaluation.
+2026-12-03T03:37:17Z,domain-recon,1.0.0,byx,MIT,12862,"passive osint recon for a domain: dns, whois, subdomains, tls and a security header grade"
+2026-12-03T03:37:37Z,exif-scrub,1.0.0,byx,MIT,12345,"find and strip hidden gps, camera and timestamp metadata from jpeg and png files"
+2026-12-03T03:37:51Z,mail-guard-cli,1.0.0,byx,MIT,16430,"audit a domain's email security (spf, dmarc, dkim, mta-sts, bimi) and trace suspicious email headers"
+2026-12-03T03:38:00Z,link-trace-cli,1.0.0,byx,MIT,11832,follow a link hop by hop through every redirect and flag phishing tricks
+2026-12-03T03:42:27Z,my-lib-management,1.0.0,my-lib-management <contact@my-lib-management.com>,MIT,35945,"Télémétrie simple pour les petits projets : un battement, un tableau de bord, zéro dépendance."
+2026-12-03T03:47:39Z,tradovate-client,0.2.2,QuantQJ,"MIT License Copyright (c) 2026 QuantQJ Permission is hereby granted, free of charge, to any person…",166260,"A Tradovate API client for Python: REST, the user socket and market data, with token renewal and reconnection."
+2026-12-03T03:48:45Z,anybroker,0.2.0,QuantQJ,"MIT License Copyright (c) 2026 QuantQJ Permission is hereby granted, free of charge, to any person…",206107,"Python interface for orders, positions, accounts, and TradingView webhooks across IBKR, Tradovate, Alpaca, and CCXT."
+2026-12-03T03:51:59Z,isometron,0.0.1,Isometron <hello@isometron.dev>,Apache-2.0,13899,"Benchmark CLI for local LLMs: comparable, version-pinned results across hardware"
+2026-12-03T03:52:15Z,royalapi,0.1.2,ifuckingjoke,,9822,
+2026-12-03T03:56:51Z,songai,0.1.0,microshark2024,"MIT License Copyright (c) 2026 microshark2024 Permission is hereby granted, free of charge, to any…",223455,声工坊 SongAI Local Studio — 全本地高保真音频 AI 分离、混音、限体积智能剪辑、音质修复与 17 项工具 Web 工作室
+2026-12-03T03:57:18Z,lifes-studio,1.0.1,"Lies Dina Liastuti <liesdinaliastuti@gmail.com>, Averina Geffanie Suwana <averinasuwana8@gmail.com>…",MIT,48417,Left ventricular segmentation quantification and three-zone ejection fraction reporting for echocardiography research
+2026-12-03T03:57:53Z,espdlkit,0.0.1,Espressif Systems,Apache-2.0,3193,ESP-DL host toolchain: PyTorch FX and Core ATen quantization and .espdl export for ESP-DL
+2026-12-03T03:58:10Z,feraterra,1.0.0,,Proprietary,9323443,"Fera Terra — Queue-Accurate C++23 Shadow-CLOB & Chaos Execution Simulator for Polymarket, Hyperliquid, and Crypto Bots"
+2026-12-03T03:58:15Z,pydiffit,0.9.1,Jörg Strempfer,CC-BY-4.0,394170,"Peak fitting of diffraction scans: Python port of DIFFIT (Brueckel, Vrtis)"
+2026-12-03T04:01:28Z,labqc-cli,0.2.0,AutoTool Lab Contributors,MIT,137359,"Zero-dependency, offline-first CLI auditor and MCP server for wet-lab CSV/TSV, qPCR, calibration curves, and Excel gene-name date corruption."
+2026-12-03T04:08:59Z,ytranscript-api,0.1.0,yTranscript <support@ytranscript.com>,MIT,35839,"YouTube transcripts and video metadata from any server, without RequestBlocked/IpBlocked errors. Official Python client for the yTranscript API, with AI transcription for videos without captions."
+2026-12-03T04:14:01Z,truthledger,0.2.0,ZONGYUAN-ROOT contributors,Apache-2.0,48713,"TruthLedger — governance and truth-engine operators for an AI agent's truth store: whitelist firewall, provenance audit, immortality guard, governance loop, three-level compression, Merkle-DAG confir…"
+2026-12-03T04:14:21Z,ctgt-argus,0.1.0a1,CTGT,Apache-2.0,247785,CTGT's compliance SDK for AI agents.
+2026-12-03T04:16:57Z,stewardkit,0.1.0,Mitchell Abbott,MIT,298686,"Multi-harness orchestration, intent-first review sweep, and test-parity toolkit for AI coding agents."
