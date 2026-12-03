@@ -1,0 +1,55 @@
+created_at,package,version,author,license,size,summary
+2026-12-03T13:22:41Z,precis-se,0.0.1,Reto Stamm <reto@retostamm.com>,GPL-3.0-or-later,28918,"Structural envelope: mechanical and molecular designs for an assistant, as trees of blocks with ports and connections, with checks and fabrication output. A module of precis on mcp-dispatch; the code…"
+2026-12-03T13:22:50Z,simulancer,0.1.0.dev0,Gustavo Furtado,MIT,6680,"SimuLancer from Python: run and compare discrete event simulation models, and design production lines."
+2026-12-03T13:23:02Z,precis-papers,0.0.1,Reto Stamm <reto@retostamm.com>,GPL-3.0-or-later,28780,"Scientific papers for an assistant: ingest, passages, citations, drafts and patents. A module of precis on mcp-dispatch; the code moves here from precis-mcp."
+2026-12-03T13:23:38Z,ovos-PHAL-plugin-sync,0.0.1a4,emkay-voice,Apache-2.0,116353,"OpenVoiceOS PHAL plugin: several devices that are one assistant - settings, skills and skills' memory shared through a storage you choose, sealed with a secret only your devices know"
+2026-12-03T13:23:47Z,ovos-skill-my-devices,0.0.1a1,emkay-voice,Apache-2.0,96341,"OpenVoiceOS skill: ask the assistant about the other devices it shares with (ovos-PHAL-plugin-sync) - sync now, when it last did, and which devices it is together with"
+2026-12-03T13:25:02Z,202613093058M-text-tool,0.1.0,奉原也 <3537630000@qq.com>,,4665,一个简单的文本清理工具
+2026-12-03T13:25:30Z,writeskew,0.1.0,The writeskew authors,Apache-2.0,484865,"Find data-corruption bugs that only appear when requests arrive at the same moment, and prove them against the real database."
+2026-12-03T13:26:25Z,spacedplan,0.1.0,Pratik Kafle,MIT,4687,Plan spaced revision sessions before an exam
+2026-12-03T13:27:07Z,goldenhoop,0.1.0b1,,Apache-2.0,34606,Synchronous and asynchronous clients for GoldenHoop agent sandboxes
+2026-12-03T13:27:43Z,shashank-utils,0.1.0,Shashank Yamme <yammeshashank@gmail.com>,MIT,31002,A small collection of beginner-friendly Python utilities.
+2026-12-03T13:28:30Z,celery-keepalive,0.1.0,Kevin Carrogan,MIT,23417,Keeps ECS from stopping a Celery worker while it is running a job.
+2026-12-03T13:30:28Z,grandma-phylo,2.6.4,Ronen Shtein,GPL-3.0-or-later,486036,Gene Reconciliation Algorithms for Nested Detection of Multiple Allopolyploidizations
+2026-12-03T13:31:20Z,zman,0.1,zman contributors,MIT,32295,A Python man-page viewer for z/OS UNIX with zotman fallback
+2026-12-03T13:32:11Z,pontive,0.1.0,Pontive,MIT,136137,"Pontive SDK for Python: protect APIs and MCP servers with Pontive access tokens, and keep server-side sessions for web apps."
+2026-12-03T13:33:53Z,zhist,0.1,"""Lionel B. Dyck"" <lbdyck@gmail.com>",MIT,19128,Interactive terminal browser for shell history
+2026-12-03T13:33:53Z,zyazi,1.1.5,Lionel B. Dyck,MIT,48547,A Yazi-inspired terminal file manager for z/OS UNIX
+2026-12-03T13:33:54Z,zeza,1.7.0,"""Lionel B. Dyck"" <lbdyck@gmail.com>",MIT,71822,Modern eza-inspired file listing utility for IBM z/OS USS
+2026-12-03T13:34:26Z,agentic-data-analyst,0.4.0,,MIT,68942,"One assistant for your data and your docs: reviewed read-only SQL over DuckDB, cited full-text search over Markdown, guards that cap the cost"
+2026-12-03T13:36:37Z,motoml,0.1.0,Samuel Ibarra <ing.samuelibarra@gmail.com>,Apache-2.0,1776676,"Fast, spec-compliant TOML 1.1 parser, lazy view, and serializer for Mojo and Python."
+2026-12-03T13:37:29Z,elua-sdk,0.1.0,691alpha,MIT OR Apache-2.0,37594,"Sign in with elua, licences and feedback, for apps published on elua (Windows)."
+2026-12-03T13:37:30Z,fcbuild,0.0.1,,,62296,Declarative build tool for FreeCAD models
+2026-12-03T13:37:44Z,elua-ui,0.1.0,691alpha,MIT OR Apache-2.0,157613,"One look for every elua app, in Python: the palette and themes, glass surfaces, springs, type, the controls and the frameless window on Windows 11's Mica or Acrylic, drawn with Qt (PySide6)."
+2026-12-03T13:37:53Z,hostdev,0.2.1,Giovanni Porcari,Apache-2.0,38395,"Serve local development servers at https://<name>.localhost and on the LAN, through Caddy."
+2026-12-03T13:38:30Z,datafactor-reverse-engineering,0.4.0,Zainal Nuzuli,MIT,19946,"Python CLI and library for basic file inspection: SHA-256 hash, file size, and header bytes."
+2026-12-03T13:39:53Z,elua-design,0.1.0,691alpha,MIT OR Apache-2.0,73229,"Everything an elua app is drawn with, in Python: ready-made Qt components and a whole window, each in a style you pick (Elua's liquid glass by default, or Apple, Flat, Neumorphism, Glassmorphism, or…"
+2026-12-03T13:39:54Z,mail163-community,0.3.0,mail163-community contributors,MIT,150990,"Mail163 Community: MCP server for a NetEase 163 mailbox; read-only by default, opt-in sending and mailbox organization"
+2026-12-03T13:40:31Z,textkeep,0.1.0,,MIT,82696,"Edit text files without changing their encoding, BOM, or line endings (CP932-aware, atomic, Windows-safe)."
+2026-12-03T13:40:38Z,mojifix,0.1.0,,MIT,97769,"Repair Japanese mojibake (文字化け) strictly: undo wrong-codec reads like 縺薙ｓ縺ｫ縺｡縺ｯ → こんにちは, fix garbled file and ZIP member names."
+2026-12-03T13:41:57Z,cloud-metadata,1.1.0,Sean Marlow,GPL-3.0-or-later,120751,One metadata command and Python API for every public cloud
+2026-12-03T13:43:30Z,korpress,0.1.0a1,3d3n-pyc,MIT,2366114,"A fast HTML, CSS and JS minifier for Python, written in Rust."
+2026-12-03T13:47:16Z,dflowfm-io,0.1.0.dev1,Deltares,LGPL-2.1-or-later,1750054,Python bindings for the shared D-FlowFM IO library (dflowfm_io_api).
+2026-12-03T13:47:31Z,ovos-PHAL-plugin-peers,0.0.1a3,emkay-voice,Apache-2.0,105884,"OpenVoiceOS PHAL plugin: devices that each think for themselves but borrow from each other what they can't do - the home's lights, a MIDI keyboard - over the LAN only, between your own devices"
+2026-12-03T13:49:16Z,precis-geom,0.0.1,Reto Stamm <reto@retostamm.com>,GPL-3.0-or-later,28992,"Geometry for an assistant's design work: analytic solids, booleans, fields, meshes and export, 3D rendering and sheet cutting. A module of precis on mcp-dispatch; the code moves here from precis-mcp."
+2026-12-03T13:50:01Z,miguelrjm-hello,1.0.0,miguelrjm,MIT,4348,Pacote de exemplo: uma saudação simples.
+2026-12-03T13:52:01Z,notificador-fuerte,0.1.0,Pablo Ventura <pablogventura@gmail.com>,,20019,Envía notificaciones de GNOME desde la consola
+2026-12-03T13:52:11Z,pytest-waves,0.1.0,fixizer,MIT,68950,"Ordered stages for pytest, with parallel groups inside each stage"
+2026-12-03T13:53:33Z,pangloss-dates,0.1.0,Richard Hadden,MIT,150396,"Optional dates for Pangloss: uncertain dates, ranges, periods and repeated events in the Julian or Gregorian calendar"
+2026-12-03T13:53:37Z,pangloss-interface,0.1.0,Richard Hadden,MIT,1524982,"The Pangloss web interface: a Solid 2.0 application, its component library, and the commands and endpoints it needs"
+2026-12-03T13:53:40Z,pangloss-sdk,0.1.0,Richard Hadden,MIT,62949,"Use a Pangloss project's models from outside it, as requests to its API (client, login, errors)"
+2026-12-03T13:53:43Z,pangloss-api,0.1.0,Richard Hadden,MIT,447539,The Pangloss REST API
+2026-12-03T13:54:54Z,pqt-cli,1.0.0,Ruben Serradas,MPL-2.0,105711,Paquita is a quite useful information app
+2026-12-03T13:55:15Z,phono-sdk,0.1.0,,MIT,31525,"Phono : appels, messages et vocaux pour vos agents — le transport, pas la voix."
+2026-12-03T13:56:15Z,bodywave,0.0.1,,Apache-2.0,16273312,Invert teleseismic body waves for earthquake sources with the Kikuchi-Kanamori method
+2026-12-03T13:56:37Z,podpack-altcha,0.1.1,Steve Holden,MIT,119280,"Proof-of-work bot defence for podpack sites, installed as an app"
+2026-12-03T13:59:52Z,insira-datafeed-api-client,1.0.1,cortellislabs,MIT,18887,A client interface and sample code for Insira's Data Feed-API and the available content sets.
+2026-12-03T14:00:19Z,shopee-skynet-selleroperation-submittest,0.0.0,sc,BSD License,2760,A small example package
+2026-12-03T14:04:45Z,atmorouter,0.1.0,AtmoRouter <admin@atmorouter.dev>,MIT,21155,"Small Python client for the AtmoRouter OpenAI-compatible API (sync + async, streaming, model pricing helpers)."
+2026-12-03T14:07:23Z,samco-observe-sdk,0.1.0,Samco Middleware Team,Proprietary,53020,"Samco OpenTelemetry distro: standard OpenTelemetry auto-instrumentation for API and AI (agents, LLM calls, tools) with Samco defaults, redaction and log correlation."
+2026-12-03T14:08:33Z,bqguard,0.4.0,Ahmed Gomaa,MIT,134191,"BigQuery-first, metadata-aware SQL & dbt FinOps guardrail (with Snowflake and Databricks AST support)."
+2026-12-03T14:10:53Z,fullstack-lab,0.1.0,Manthan Singh,MIT,64674,"16 Full Stack Development (React, Node, MongoDB) lab programs with a CLI to view and extract them"
+2026-12-03T14:13:23Z,keelmodel,0.1.0,Dat Giang,MIT,165863,"A strict, sync-first data SDK for business applications"
+2026-12-03T14:15:38Z,cil57,0.1.0,,,16285,CIL57 Machine Learning Lab short programs (7-12) as a pip-installable library
+2026-12-03T14:16:11Z,blocksim,0.1.0,Bruno Garbe,,345802,"Hybrid dynamical system (block diagram) simulation: continuous ODEs, multi-rate discrete clocks, zero-crossing events and algebraic loops in one model"
+2026-12-03T14:18:17Z,zoneless,0.1.0,Zoneless,Apache-2.0,432070,Python SDK for the Zoneless API
