@@ -1,0 +1,42 @@
+created_at,package,version,author,license,size,summary
+2026-12-03T17:20:13Z,paramfarm,0.1.0,Mason Peterson <mbpeterson70@gmail.com>,MIT,24572,Python package for loading overridable YAML params into strictly type-checked dataclasses.
+2026-12-03T17:23:21Z,shorline,0.1.0,shorline contributors,Apache-2.0,297255,"Find every RSA and elliptic-curve dependency in your code, configs, keys and servers, then fix them."
+2026-12-03T17:27:18Z,kingp,0.2.0,,MIT,24833,"CIL57 machine learning lab programs 7 to 12, runnable from the terminal."
+2026-12-03T17:28:09Z,neurolens-interp,0.1.0,Akshit Srivastava,Apache-2.0,76050,Hook-free mechanistic interpretability harness built on graph rewriting
+2026-12-03T17:32:41Z,flakeprobe,0.1.0,Basha Shaik,MIT,59536,"Find flaky tests from the JUnit XML reports your CI already produces. Ranks tests that both pass and fail on the same commit, pass on retry, or flip across runs."
+2026-12-03T17:33:22Z,ar-macro-mcp,0.1.1,Diego Mora <morabdiego@gmail.com>,MIT,175716,MCP server for official Argentine macroeconomic & financial data from BCRA (v4.0) and INDEC
+2026-12-03T17:34:44Z,recovery-clock,0.1.0,Sunggat Alimbetov,MIT,121603,"Physics lower bound on how fast each defender could get goal-side after a possession loss, and how much time they gave away"
+2026-12-03T17:34:58Z,dlq-recovery-mcp,0.1.1,,,12418,Read-only MCP inspection of retained BullMQ failures
+2026-12-03T17:36:36Z,livegym,0.1.0,Jacob Li <jacobli@mit.edu>,MIT,61477,Run Gymnasium environments without pausing simulation time while an agent thinks.
+2026-12-03T17:37:39Z,worktreeport,0.1.0,Sanoj Doddapaneni,MIT,121503,"Stable, collision-resistant dev-server ports for git worktrees and clones. Zero dependencies."
+2026-12-03T17:38:27Z,runout,0.1.0,Axial Compute,Apache-2.0,945558,"FP64-exact GPU CAD assembly clearance, continuous swept disassembly, wall-thickness verification, and zero-copy MuJoCo Warp contact on NVIDIA Warp."
+2026-12-03T17:39:00Z,snakemake-executor-plugin-worktree,0.1.1,Jiameng Wu <jiameng.wu@gmail.com>,,120910,"Snakemake executor that runs each job in a throwaway git worktree, for parallel datalad run"
+2026-12-03T17:39:12Z,teaimforge,0.19.0,Jacob Stauffer,Apache-2.0,217427,"The core for AI team plugins for Claude Code: event log, workflows, gates, roles and walls"
+2026-12-03T17:41:50Z,redirect-check-lite,0.1.1,Tidy Byte Tools,MIT,37569,Test a site-move redirect map: does every old URL end on the right new page? CLI and MCP server.
+2026-12-03T17:41:58Z,schema-guess-lite,0.1.0,Tidy Byte Tools,MIT,31472,"Turn sample JSON, JSON Lines or CSV into a JSON Schema, Pydantic and TypedDict. CLI and MCP server. Runs locally."
+2026-12-03T17:44:35Z,pixzarr,0.0.1,Adam Glaser,MIT,4930,"Placeholder for pixzarr, a multiscale MIP volume renderer for very large OME-Zarr images (not installable from PyPI yet)"
+2026-12-03T17:45:37Z,fiderail,2.3.1,FideRail Contributors <founder@fiderail.com>,MIT,45328,"Non-custodial AI Agent payment control plane, pre-flight firewall, anti-sybil cloud client, and concurrent SQLite edge ledger (zero dependencies)."
+2026-12-03T17:49:44Z,ai-recap,0.1.0,,MIT,133085,"Your year of AI coding, wrapped."
+2026-12-03T17:50:24Z,rawdata-client,3.2.0,,Apache-2.0,161854992,"Rawdata client for Python: ordered streams of raw data on S3, GCS, a file system or PostgreSQL, through the rawdata bridge"
+2026-12-03T17:50:27Z,hpcpy-course,1.0.0,Pablo Antolin,BSD-3-Clause,397529,Tools and reference code for the course High-Performance Python for Scientists (EUROfusion FuEL)
+2026-12-03T17:51:38Z,agent-supply-chain-auditor,0.6.0,,MIT,1190515,"Find the API keys, unpinned MCP servers and risky settings your AI agents left on your machine, in one command."
+2026-12-03T17:52:00Z,borderless,0.1.1,Deven Mistry,MIT,69251,Evaluate profile evidence for US and international talent/skilled-migration visas
+2026-12-03T17:52:07Z,buckwheat,0.1.1,Mykhailo Stasiuk,MIT,61806,A multi-framework agent harness library for Python.
+2026-12-03T17:52:20Z,filesweep-cli,3.0.0,Emmanuelaudu,MIT,72774,"Safe, reversible Windows command-line file organiser."
+2026-12-03T17:52:20Z,overture-osm,1.0.0,Overture Maps Foundation,MIT,84514,Common OSM-to-Overture SQL helpers shared across theme packages
+2026-12-03T17:53:34Z,langchain-floo,0.1.0,floo,MIT,10079,Load floo application deployment and hosting tools into a LangChain agent.
+2026-12-03T17:54:14Z,subtitry,0.1.0,Андрей Петров,MIT,14211,"Субтитры SRT и WebVTT: конвертация, текст без таймкодов и проверка тайминга"
+2026-12-03T17:54:32Z,lunalink,0.1.0,,MIT,60560,"LunaLink node (edge side) for Python: reliable, ordered tag telemetry to a LunaLink master"
+2026-12-03T17:55:00Z,schemagate-mcp,1.22.1,Ashish Sinha,Apache-2.0,11780,One-command install of the schemagate MCP server (schemagate with its MCP extra).
+2026-12-03T17:57:25Z,recallic-engine,0.1.0,,FSL-1.1-ALv2,365848,"Recallic's LLM-free memory pipeline in your own Python process (LocalMemory): no server, no torch"
+2026-12-03T17:57:55Z,askcrawl,0.2.2,AskCrawl <support@askcrawl.com>,MIT,24869,"Python client for AskCrawl: collect real answers and sources from AI platforms, with repeated samples and saved evidence."
+2026-12-03T18:00:39Z,assistant-sandbox,0.3.4,,PolyForm-Noncommercial-1.0.0,2084637,Python SDK for the Assistant Sandbox Rust runtime
+2026-12-03T18:00:54Z,leashgate,0.1.0,,MIT,4970,The firewall for AI agents: check every agent action against your rules before it runs.
+2026-12-03T18:03:32Z,onecli-sdk,0.1.0,OneCLI,MIT,176187,"Official Python SDK for OneCLI: manage vaults, items and agents, and let an agent see what it can use."
+2026-12-03T18:11:17Z,exploderino,1.0.1,Chicken Works,Apache-2.0,194111,"Explode Office, OpenDocument, EPUB and XPS documents into directories of readable XML, and implode them back."
+2026-12-03T18:11:26Z,donelog,0.1.1,pham2006-ux,MIT,96574,"Automatically record what your AI coding agent did as tasks, and search them later."
+2026-12-03T18:11:34Z,missinglab-workbench,0.1.0,"Ghina El Sabbagh, Clarita Daou",MIT,104697,"An offline desktop workbench for missingness simulation, analysis-aware evaluation, and imputation benchmarking"
+2026-12-03T18:11:43Z,citefilm,0.1.0,Masum Jia,Apache-2.0,1385270,"Sourced explainer videos from a YAML spec: local narration, word-synced captions, maps, fact cards and 3D scenes."
+2026-12-03T18:12:51Z,haps-invocation,0.2.1,,MIT,20357,Library for HAPS service invocation and data exchange
+2026-12-03T18:13:30Z,mini-swarm,0.1.0,,MIT,83697,"mini-swe-agent, but with more agents: a minimal agent swarm"
+2026-12-03T18:13:30Z,xgtd-compiler,0.2.1,,MIT,152629,"Multi-backend, multi-target compiler for generating integration artifacts from XGTD descriptions"
