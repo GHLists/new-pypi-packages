@@ -1,0 +1,29 @@
+created_at,package,version,author,license,size,summary
+2026-12-02T23:21:37Z,eac-sdk,0.0.2,,Apache-2.0,55649,Evals as code
+2026-12-02T23:23:07Z,datap-0.5,0.5.2,Marc Partensky,MIT,132241,Shell over a Bluetooth speaker's audio codec: run commands without an SSH server
+2026-12-02T23:23:53Z,resprint,1.3.0,,Apache-2.0,5366729,Prepare Jira sprint reviews by highlighting unfinished issues with Tempo time spent.
+2026-12-02T23:24:32Z,virtual-uav-camera,0.2.0,Iaroslav Shvets,Apache-2.0,906196,"A synthetic downward-looking camera for simulated UAV flights, drawn from dated aerial imagery and terrain along a waypoint route."
+2026-12-02T23:24:35Z,wundercorp-agentvm,0.14.17,WunderCorp,Apache-2.0,30946,"First-party Python SDK for AgentVM managed computers, Shared Sandboxes and Data Relay"
+2026-12-02T23:26:06Z,flukt-rigg,0.1.0,cstausland,MIT,82314102,"Sets up Flukt simulations from templates: ordinary Flukt files, from the tables you already have"
+2026-12-02T23:31:10Z,fusion-factory-ai,0.1.0,dahai80,Apache-2.0,40589811,"Factory-ai — local delivery-pipeline control plane daemon (intake, dispatch, outbound, reports); pairs with dahai80/fusion-console"
+2026-12-02T23:35:04Z,setnet,0.0.1rc1,Brian Farrell <brian.farrell@me.com>,AGPL-3.0-or-later,31569,setnet creates blacklist/whitelist sets for nftables
+2026-12-02T23:39:43Z,curbi-openai-agents,0.1.0,,MIT,85011,Curbi output guardrail for the OpenAI Agents SDK: checks the agent's reply against your policy and returns a verdict.
+2026-12-02T23:41:48Z,pyrig-webapp-db,0.2.0,Winipedia,MIT,12115,A pyrig-webapp plugin that adds database functionality.
+2026-12-02T23:42:23Z,wefti,0.3.1,,(MIT OR Apache-2.0) AND BSD-3-Clause,98815814,"Faster drop-in CMake 4.5.1 replacement in safe Rust, with a formatter, a linter, and a language server"
+2026-12-02T23:43:02Z,wefti-cmake,0.3.1,,MIT OR Apache-2.0,43213,"cmake, ctest, cpack, and ccmake commands that run Wefti, a faster drop-in CMake 4.5.1 replacement in Rust"
+2026-12-02T23:45:27Z,autographos,0.0.1,,MIT,16072,Python client for the AutographOS Verify API
+2026-12-02T23:46:14Z,agentvms,0.14.18,WunderCorp,Apache-2.0,32066,"First-party Python SDK for AgentVM managed computers, Shared Sandboxes and Data Relay"
+2026-12-02T23:48:06Z,imci-cluster,1.0.0,Domenic Merenda,LicenseRef-BNA-1.0,11674635,Quantum-inspired clustering and potential analysis
+2026-12-02T23:49:07Z,git-janitor,0.1.0,Jay Qi,MIT,68699,"Gather evidence on whether local git branches and worktrees are merged on GitHub, and clean up the ones that are"
+2026-12-02T23:50:56Z,imci-scientific,1.0.0,Domenic Merenda,LicenseRef-BNA-1.0,15920,Numerical libraries for mathematical exploration and scientific computing
+2026-12-02T23:50:57Z,attrix,5.3.1,Prism Insights,LicenseRef-Proprietary,56783071,Factor-model risk and return attribution for portfolios
+2026-12-02T23:55:20Z,crucible-postprocessing,0.1.0,,MIT,441887,Postprocessing pipelines for the Crucible Data Platform
+2026-12-02T23:56:28Z,ish-harness,0.1.0,Harish Mashetty,Apache-2.0,45229109,Isolated State Harness: A lightweight agent runtime with built-in SQLite persistence and zero graph overhead.
+2026-12-02T23:56:54Z,x402-warden,1.0.0,x402-warden contributors,MIT,103142,Local payment policy and reservation accounting for the official x402 Python SDK
+2026-12-03T00:05:21Z,llm-forecast,0.1.0,Ankit Chopra,MIT,1479285,"Forecast LLM tokens and spend through model turnover, compare against standard methods on your own history, and check whether your pricing keeps its margin."
+2026-12-03T00:07:06Z,agentsims,0.1.0,muyuhuatang (Fan),MIT,69278,Time-stepped multi-agent simulation engine powered by LLMs
+2026-12-03T00:07:46Z,ests-mcp,0.1.0,Sergey Shkarin <kouki.sergey@gmail.com>,MIT,145927,MCP server for esTS: statistics of Spanish texts as tools for LLM agents
+2026-12-03T00:08:16Z,nexalware-agentos,0.1.0a1,Nexalware,Apache-2.0,54733378,"Python SDK for Nexalware AgentOS, the open-source agent OS."
+2026-12-03T00:10:48Z,coworktree,0.1.0,"Bhushan, Arvind, Prem",MIT,393485,"Run many coding agents on one repo: copy-on-write workspaces, conflict detection and safe merges."
+2026-12-03T00:10:52Z,bioio-tomocube-tiff,0.3.0,bioio-devs <brian.whitney@alleninstitute.org>,BSD-3-Clause,27395,A BioIO reader plugin for Tomocube HTX ProcessingServer TIFF exports.
+2026-12-03T00:15:23Z,basinkv,0.1.0,Zellige AI,Apache-2.0,851183,"Bounded-VRAM sparse KV serving (SphereIndex, WHT-INT4, tiered RAM/NVMe prefix caches, and 1-hop successor co-fetch) for llama.cpp, SGLang, and vLLM V1"
