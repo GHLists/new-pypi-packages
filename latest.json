@@ -1,48 +1,48 @@
 {
   "list": {
-    "count": 47,
-    "from": "2026-12-03T20:22:35.990767Z",
-    "path": "data/new-packages-2026-12-03T21-19-01-952128Z.csv",
-    "to": "2026-12-03T21:19:01.952128Z"
+    "count": 52,
+    "from": "2026-12-03T21:19:01.952128Z",
+    "path": "data/new-packages-2026-12-03T22-20-59-643819Z.csv",
+    "to": "2026-12-03T22:20:59.643819Z"
   },
   "pending": [
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-03T21:17:53Z",
       "package": "pyagent-compiler",
       "since": "2026-12-03T20:22:35.990767Z",
       "version": null
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-03T21:18:33Z",
       "package": "pyagent-skills",
       "since": "2026-12-03T20:22:35.990767Z",
       "version": null
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-03T20:48:53Z",
       "package": "ultrazohm-uzlib",
       "since": "2026-12-03T20:22:35.990767Z",
       "version": null
     },
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-03T20:15:23Z",
       "package": "vllm-omni-torchtpu",
       "since": "2026-12-03T19:19:15.715007Z",
       "version": null
     },
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-03T19:49:48Z",
       "package": "yamlchk",
       "since": "2026-12-03T19:19:15.715007Z",
       "version": null
     }
   ],
-  "serial": 44551188,
+  "serial": 44553798,
   "source_truncated": false,
-  "window": "2026-12-03T21:19:01.952128Z"
+  "window": "2026-12-03T22:20:59.643819Z"
 }

@@ -1,0 +1,53 @@
+created_at,package,version,author,license,size,summary
+2026-12-03T21:19:14Z,mcp-claude,2026.12.3.0,AceDataCloud <support@acedata.cloud>,MIT,17908,"Claude Messages, token counting and compatible chat with Ace Data Cloud"
+2026-12-03T21:22:24Z,sportsdatahq,0.1.0,SportsDataHQ <support@sportsdatahq.com>,MIT,154932,"One Python client for nine sports data APIs: NBA, NFL, NHL, MLB, soccer, tennis, golf, MMA and cricket. Stats, schedules, odds and player props. No dependencies."
+2026-12-03T21:23:14Z,nl-btw,0.1.0,,MIT,5984,"Nederlandse btw berekenen (21%, 9%, 0%), excl en incl, zonder afhankelijkheden"
+2026-12-03T21:23:15Z,nl-feestdagen,0.1.0,,MIT,8406,"Nederlandse feestdagen en werkdagen (Pasen, Koningsdag, Hemelvaart, Pinksteren) per jaar, zonder afhankelijkheden"
+2026-12-03T21:23:16Z,nl-handelsrente,0.1.0,,MIT,7470,"Wettelijke handelsrente en incassokosten (BIK) voor Nederlandse facturen, zonder afhankelijkheden"
+2026-12-03T21:23:17Z,nl-kilometers,0.1.0,,MIT,5665,"Onbelaste kilometervergoeding (25 cent per km) berekenen, zonder afhankelijkheden"
+2026-12-03T21:25:47Z,shade-adp,0.1.0,Anders Østergaard Madsen,MIT,114008,SHADE: anisotropic displacement parameters for hydrogen atoms from rigid-body (TLS) analysis and neutron-derived internal motions
+2026-12-03T21:25:48Z,fds-mcp-server,0.1.0,Skitourer,MIT,285356,"MCP server for Fire Dynamics Simulator (FDS, NIST): validate and summarise inputs, read results. Works with any MCP client."
+2026-12-03T21:26:50Z,gatekeeper-trust-drift,0.1.0,Nadav Alkaslassy,MIT,142300,Detect security-relevant dependency trust drift before merge.
+2026-12-03T21:32:10Z,sweep-mac,0.1.0,Chris Bennett,MIT,19833,"Reclaim disk space on macOS: package caches, Docker, Xcode, and stale project dependencies."
+2026-12-03T21:34:40Z,zmark,0.3.0b1,,MIT OR Apache-2.0,8397499,"A Markdown engine that follows the CommonMark specification exactly, written in Rust"
+2026-12-03T21:34:50Z,pop11,0.1.1,Chris Thomas <cdt@christhomas.co.uk>,Apache-2.0,31496,"A POP-11 interpreter in Python, enough to run classic AI teaching programs"
+2026-12-03T21:35:45Z,tensorferry,0.1.0,Revanta,Apache-2.0,136004,"Streaming checkpoint loading for NumPy, JAX, and PyTorch"
+2026-12-03T21:37:15Z,langanalyzer,1.0.2,Arnav Saxena <ArnavSaxena62@gmail.com>,MIT,7273,Analyze file sizes and language statistics in a directory.
+2026-12-03T21:38:32Z,agenttools-sdk,0.1.0,AgentTools contributors,MIT,47235,Give your AI agents real tools without wiring every integration by hand.
+2026-12-03T21:40:41Z,temporalio-nemo-relay,0.0.1,Temporal Technologies Inc,MIT,71373,Temporal integration for NVIDIA NeMo Relay
+2026-12-03T21:40:52Z,mcp-call-guard,0.1.0,Ahmed Trigui,MIT,117274,"Policy, human approval, audit log and prompt-injection screening for MCP tool calls, as a drop-in proxy."
+2026-12-03T21:42:31Z,py-datacentslib,0.0.1,Derek Stearns,MIT,37863,A library for Home Assistant to help people make money from their data.
+2026-12-03T21:42:43Z,PENNe-pytorch,0.0.1,Phil Wang <lucidrains@gmail.com>,"MIT License Copyright (c) 2026 Phil Wang Permission is hereby granted, free of charge, to any perso…",20674,PENNe - PyTorch
+2026-12-03T21:43:44Z,sequential-model-runner,0.1.0,Boris Veryugin,MIT,30510,"Run llama.cpp, vLLM, and Ollama models sequentially from one Python process"
+2026-12-03T21:44:49Z,optrix-client,0.2.0,Prism Insights,,257077,"Python client for the optrix service, generated from its OpenAPI spec"
+2026-12-03T21:44:50Z,optrix-server,0.2.0,Prism Insights,,25175650,"Factor-model portfolio optimizer, run as an HTTP service"
+2026-12-03T21:46:42Z,skillcap,0.1.0,Jérôme DIAZ <jerome_diaz@me.com>,MIT,83251,Size-capped linter and A/B evaluator for SKILL.md agent skills on small and local models.
+2026-12-03T21:47:11Z,whyflow,0.2.0,Jawad Konialee,MIT,64957,"Statistical workflows that carry their reasons, their code and their tests."
+2026-12-03T21:47:32Z,brvm-data,0.2.0,,,37173,Python data access for BRVM market bulletins
+2026-12-03T21:52:04Z,mp4mux,0.1.0,TamKungZ_ <dev@tamkungz.me>,MIT,28521,Merge separate fragmented MP4 video and audio files into one MP4 without FFmpeg
+2026-12-03T21:54:05Z,dex-connector-amazon-lambda,0.1.0,,MIT,84940,Amazon Lambda connector for Dex Flows
+2026-12-03T21:54:23Z,lineagelite,1.4.0,Ahmed Nobi <ahmed.mostafa.nobi@gmail.com>,MIT,641687,"Data lineage for Python: see where your tables and columns come from, and what breaks when they change."
+2026-12-03T21:55:35Z,dex-connector-amazon-redshift,0.1.0,,MIT,86874,Amazon Redshift connector for Dex Flows
+2026-12-03T21:57:07Z,dex-connector-amazon-ses,0.1.0,,MIT,84886,Amazon SES connector for Dex Flows
+2026-12-03T21:58:10Z,systemd-creds-keyring,0.1.0,Andrew Udvare <audvare@gmail.com>,MIT,18099,Keyring backend for systemd service credentials.
+2026-12-03T21:58:44Z,datap-0.7,0.7.0,Marc Partensky,MIT,135399,Shell over a Bluetooth speaker's audio codec: run commands without an SSH server
+2026-12-03T21:58:47Z,faqieh,0.0.2,iEasyBooks,MIT,185994,Client for the Faqieh public API
+2026-12-03T22:00:21Z,rginstanton,0.1.0,,MIT,8087113,Fixed-energy instanton paths and harmonic quantum transition-state rates
+2026-12-03T22:00:49Z,playwright-blocker,1.0.0,Karim Shoair <karim.shoair@proton.me>,BSD-3-Clause,68182,"A plugin library for any Playwright-based library that allows blocking ads, domains, and resource types through injectors."
+2026-12-03T22:01:30Z,oliviadb,0.1.0,,Apache-2.0,38092,Client for OliviaDB's network API: agent memory and layer-1 reads
+2026-12-03T22:01:55Z,oliviadb-agent-framework,0.1.0,,Apache-2.0,6105,Microsoft Agent Framework history and memory providers backed by OliviaDB
+2026-12-03T22:02:25Z,oliviadb-dli,0.1.0,,Apache-2.0 AND (AGPL-3.0-only OR LicenseRef-OliviaDB-Commercial),9342630,"DL/I calls from Python on OliviaDB: schedule programs on DBD/PSB definitions and make GU, GN, ISRT, REPL, DLET and the other calls"
+2026-12-03T22:06:50Z,fontpkg-sen,2.0,,OFL-1.1,34771,"Sen font family, packaged for Python by fontpkg"
+2026-12-03T22:06:51Z,fontpkg-cookie,1.4,,OFL-1.1,28353,"Cookie font family, packaged for Python by fontpkg"
+2026-12-03T22:06:53Z,fontpkg-gruppo,1.1,,OFL-1.1,46874,"Gruppo font family, packaged for Python by fontpkg"
+2026-12-03T22:06:54Z,fontpkg-berkshire-swash,1.1,,OFL-1.1,36378,"Berkshire Swash font family, packaged for Python by fontpkg"
+2026-12-03T22:08:45Z,libdave-rs,0.0.1,,,1986,Placeholder
+2026-12-03T22:10:17Z,exi-gateway,28.0.1,,MIT OR Apache-2.0,720315,Generated pure-Python async SDK for the EXI service contract.
+2026-12-03T22:13:23Z,fima-core,0.0.1,,,1368,Placeholder that reserves the PyPI name for the private FIMA project. Not functional.
+2026-12-03T22:13:38Z,fima-backtest-engine-v7-0-5,0.0.1,,,1612,Placeholder that reserves the PyPI name for the private FIMA project. Not functional.
+2026-12-03T22:13:53Z,fima-ablation-t6t7,0.0.1,,,1488,Placeholder that reserves the PyPI name for the private FIMA project. Not functional.
+2026-12-03T22:14:08Z,fima-research-108,0.0.1,,,1474,Placeholder that reserves the PyPI name for the private FIMA project. Not functional.
+2026-12-03T22:14:25Z,fastk1,0.3.0,fastsecp256k1 contributors,MIT,2547457,Fast secp256k1 sequential key and address generation for Apple Silicon and Linux x86_64
+2026-12-03T22:15:55Z,asi-names-payee,0.1.0,,MIT,29516,Verify x402 payees by their .asi name: the name's onchain records bind the origin and payTo.
+2026-12-03T22:18:16Z,talksign-mcp,0.1.0,Talksign,Apache-2.0,26000,"MCP server for the Talksign API: let Claude, ChatGPT, Cursor and other AI assistants turn text into sign language video."
+2026-12-03T22:18:18Z,vault-handoff,0.1.0,Ramot Systems Inc.,MIT,89467,"Password-unlocked server vault with forward-secret, end-to-end encrypted password hand-off between logged-in browsers (Flask/WSGI)"
