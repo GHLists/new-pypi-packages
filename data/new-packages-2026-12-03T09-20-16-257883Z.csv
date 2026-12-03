@@ -1,0 +1,48 @@
+created_at,package,version,author,license,size,summary
+2026-12-03T08:19:41Z,glineage,0.2.0rc1,,Apache-2.0,1283573,OpenLineage evidence and agreement reconciliation
+2026-12-03T08:23:03Z,artistrybase-sdk,2026.1203.1,"""Vignesh T.V"" <vignesh@algoshred.com>",Copyright (c) 2025 Headshot Marketing Private Limited (Burdenoff Group). All rights reserved. This…,26889,Official Python SDK for Artistrybase — thin shell over burdenoff-sdk-libs
+2026-12-03T08:23:28Z,serve-runner,1.0.0,ellainng,MIT,193295,A general-purpose Python service runtime and subprocess supervisor.
+2026-12-03T08:25:55Z,yvonnepdf,0.0.1,,,27518,
+2026-12-03T08:27:47Z,serve-gateway,1.0.0,ellainng,MIT,252712,"Transport-independent peers, sessions, channels and bounded messaging."
+2026-12-03T08:27:49Z,serve-asgi,1.0.0,ellainng,MIT,116888,A composable ASGI application server with explicit protocol and resource guarantees.
+2026-12-03T08:28:30Z,cleanjepa,0.1.0,,"MIT License Copyright (c) 2026 CleanJepa Contributors Permission is hereby granted, free of charge,…",155963,"Clean, minimal, composable PyTorch implementations of JEPA & latent world models."
+2026-12-03T08:29:47Z,cognitivfusion,0.2.0,CognitivFusion <engineering@cognitivfusion.com>,MIT,18419,Zero-dependency Python SDK for the CognitivFusion HR AI Governance API.
+2026-12-03T08:30:35Z,unisupermimic,0.1.0,UniSuperMimic Authors,Apache-2.0,191941,"SuperMimic for UniLab: one differentiable world model, trained on any task that provides the contract"
+2026-12-03T08:30:38Z,azure-mgmt-marketplaceprofessionalservice,0.0.0b1,Microsoft Corporation <azuresdkengsysadmins@microsoft.com>,MIT,3474,This package will be released in the near future. Stay tuned!
+2026-12-03T08:31:15Z,azure-mgmt-marketplacesaas,0.0.0b1,Microsoft Corporation <azuresdkengsysadmins@microsoft.com>,MIT,3227,This package will be released in the near future. Stay tuned!
+2026-12-03T08:31:51Z,survivalpfn,0.1.0,"Shi-ang Qi <shiang.qi7@gmail.com>, Vahid Balazadeh <balazadehvahid@gmail.com>",Apache-2.0,201094,Prior-data fitted network for right-censored survival prediction.
+2026-12-03T08:32:23Z,verdyx,0.1.0,,MIT,19619,Verdyx malware and URL scanning: Python SDK
+2026-12-03T08:34:41Z,iqm-public-experiments,1.1.0,IQM Quantum Computers Oyj <info@iqm.tech>,Apache-2.0,428191,Public experiments
+2026-12-03T08:35:01Z,iqm-qecs,0.1.0,IQM Quantum Computers Oyj <developers@iqm.tech>,Apache-2.0,585129,Quantum Error Correction Software for IQM's Quantum Computers
+2026-12-03T08:35:48Z,ion-estimator,1.9.0,Harshit Verma <hvarma2@gmail.com>,MIT,2389942,"Resource estimator for fault-tolerant circuits on trapped-ion (QCCD) hardware, built on an explicit schedule of surface-code patches."
+2026-12-03T08:38:02Z,diffox,0.0.0.dev0,,Apache-2.0,10503,"diffox, an open-source code review agent. Not released on PyPI yet; this name is held for its first release."
+2026-12-03T08:47:10Z,student-grader-kanchan-2026,0.1.0,,,3291,"A simple library to calculate student totals, averages, letter grades, and pass/fail status."
+2026-12-03T08:47:55Z,acps-math-visualizer,1.0.0,ACPs Math Visualizer Engineering,MIT,62612,"An ACPs multi-agent studio that turns abstract formulas into inspectable motion for secondary-school functions and university calculus. A Plotter Agent builds curves, data and animations; a Transform…"
+2026-12-03T08:48:57Z,django-bkvision-sdk,1.2.4,Tencent BlueKing,MIT,14201,bkvision's python sdk of django for dashboard embed scene
+2026-12-03T08:51:55Z,langchain-quickrouter,0.1.0,,MIT,11244,QuickRouter Chat Completions integration for LangChain Python.
+2026-12-03T08:52:28Z,dbterd-diff,0.1.0,,,2299675,Show what changed between two dbterd ERDs
+2026-12-03T08:53:19Z,errorcalculus,0.1.0,Victor Rabiet,BSD-3-Clause,166419,Bouleau's error calculus for Python: error variances (Γ) and biases (A) propagated through computations
+2026-12-03T08:53:43Z,fjotur,0.0.1,,Apache-2.0,1788,Fjotur: pool the computers you already own to run a model none of them can run alone. Not released yet; this reserves the name.
+2026-12-03T08:53:54Z,jnisleuth-mcp,0.4.0,Aman Kumar (@nighthawkk),Apache-2.0,220997,"Automated Android JNI RegisterNatives Recovery, Stripped ARM64 .so Emulation & Type Reconstruction, OLLVM Deobfuscation, JNISleuth Studio UI, and Unified MCP Server."
+2026-12-03T08:54:46Z,tabir-interp,0.1.0,Aslan Satary Dizaji <aslansatary@gmail.com>,Apache-2.0,277954,On-device causal mechanistic interpretability workstation for Gemma and Gemma Scope 2
+2026-12-03T08:55:08Z,mpyaml,0.1.0,Andy Harrison,MIT,13440,"A minimal YAML subset parser for MicroPython config files: block dicts and lists, strings, ints, booleans, null, comments. Pure Python; runs on boards and on CPython."
+2026-12-03T08:57:43Z,cwgboost,0.1.0,Daniele Ballinari,BSD-3-Clause,29085,Component-wise gradient boosting for additive models with P-spline and tree-stump base learners
+2026-12-03T08:57:52Z,amin-ml,0.1.0,Mohammad Amin Sadeghzadeh,"MIT License Copyright (c) 2026 Mohammad Amin Sadeghzadeh Permission is hereby granted, free of char…",12398,A simple machine learning toolkit for tabular and text classification.
+2026-12-03T08:58:14Z,peek-kv,0.1.0,"Bing Xie, Zhipeng Wang, Masahiro Tanaka, Zhen Zheng",Apache-2.0,329506,"PEEK's native core: an incremental radix tree of the waiting queue, walked against a mirror of the KV cache"
+2026-12-03T09:00:27Z,shopee-skynet-selleroperation-test2,0.0.0,sc,BSD License,2652,A small example package
+2026-12-03T09:00:56Z,shopee-skynet-selleroperation-submit-test2,0.0.0,sc,BSD License,2760,A small example package
+2026-12-03T09:07:09Z,arc56-generated-munav-bd072c6d,1.2.2026072010,munavathvijay00-spec,,12044,Generated ARC-56 Algorand smart-contract clients for munavathvijay00-spec/TokenizeRWATemplate-main.
+2026-12-03T09:07:22Z,funnelscript,1.0.0,FunnelScript Contributors,MIT,484609,Declarative DSL and Stochastic Agent-Based Simulation Runtime for Marketing Systems Engineering
+2026-12-03T09:07:42Z,squatwatch-cli,1.0.0,byx,MIT,16572,"find lookalike domains of yours that someone already registered: typos, homoglyphs, bitflips and tld swaps"
+2026-12-03T09:07:51Z,asn-lens-cli,1.0.0,byx,MIT,14882,"who owns an ip or domain: asn, prefix, network, abuse contact and reverse dns in one command"
+2026-12-03T09:07:56Z,ct-scout-cli,1.0.0,byx,MIT,15478,"map a domain's subdomains from certificate transparency logs, see what is live, expiring and new"
+2026-12-03T09:08:12Z,arc56-generated-murat-46b3d10c,1.2.2026072010,murat48,,105161,Generated ARC-56 Algorand smart-contract clients for murat48/AlgoRiver.
+2026-12-03T09:09:16Z,arc56-generated-murat-f662da0b,1.2.2026072010,murat48,,34563,Generated ARC-56 Algorand smart-contract clients for murat48/PayLinkAlgo.
+2026-12-03T09:09:49Z,quest-verse-cli,0.1.0.dev47074141568001,,,46800,Native Quest Verse CLI and standard-library Python client
+2026-12-03T09:10:20Z,arc56-generated-musab-c97d3e57,1.2.2026072010,MusabYK,,11277,Generated ARC-56 Algorand smart-contract clients for MusabYK/OwnershipTransfer.
+2026-12-03T09:12:50Z,vsycopg,5.0.2,Daniele Varrazzo <daniele.varrazzo@gmail.com>,LGPL-3.0-only,254092,PostgreSQL database adapter for Python
+2026-12-03T09:12:57Z,vsycopg-binary,5.0.2,Daniele Varrazzo <daniele.varrazzo@gmail.com>,LGPL-3.0-only,13694333,PostgreSQL database adapter for Python -- C optimisation distribution
+2026-12-03T09:13:14Z,vsycopg-pool,5.0.2,Daniele Varrazzo <daniele.varrazzo@gmail.com>,LGPL-3.0-only,40421,Connection Pool for Vsycopg
+2026-12-03T09:18:25Z,huaweicloudsdkaics,3.1.225,HuaweiCloud SDK <hwcloudsdk@huawei.com>,Apache-2.0,373931,AICS
+2026-12-03T09:18:44Z,badana-mcp-sdk,0.2.0,,MIT,63123,Framework-independent Python SDK for secure MCP product integrations
+2026-12-03T09:19:17Z,huaweicloudsdkcodeartsmodeling,3.1.225,HuaweiCloud SDK <hwcloudsdk@huawei.com>,Apache-2.0,13159,CodeArtsModeling
