@@ -1,0 +1,41 @@
+created_at,package,version,author,license,size,summary
+2026-12-03T17:34:46Z,dme-app,1.0.4,,,325141,DME predicts bacterial drug-metabolizing genes in the draft and complete genomes.
+2026-12-03T18:19:36Z,wosb-ai-cli,1.0.2,WOSB,,17959,Автономный консольный ИИ-агент для разработки и доступа к нейросетям (WOSB AI)
+2026-12-03T18:22:47Z,image-triage,0.0.0,pamagister,,19707591,"Analyze photos, group similar shots, rate them and export the best ones"
+2026-12-03T18:24:49Z,sqlfluff-templater-dbt2,4.6.0,,MIT,63845,Experimental dbt v2 render-trace templater for SQLFluff
+2026-12-03T18:27:33Z,griot-sdk,0.2.0,Griot Data Technologies <brackly@griotdata.com>,Proprietary,578520,Griot control client and Arrow Flight SQL data client
+2026-12-03T18:27:44Z,blablaia,0.1.1,CodinCloud <support@codincloud.com>,MIT,274929,"Official Python SDK for the BlaBlaIA API: n8n workflows, executions, AI agents, credentials, projects, dashboard, the BlaBlaIA assistant, Studio IA and the A2A endpoint."
+2026-12-03T18:28:25Z,geoagro-smooth,0.1.0,,MIT,1317325,Topology-preserving smoothing of polygon coverages from classified rasters (WGS84)
+2026-12-03T18:29:57Z,gupt-mcp,0.1.0,parthagni22,MIT,143912,"Gupt (गुप्त): a privacy firewall for AI. MCP server + CLI that detects, redacts and restores PII, PHI and secrets: 125+ entity types, India-first, zero dependencies beyond MCP."
+2026-12-03T18:31:05Z,heelele,0.4.1,Trid147,MIT,21968,Async OSINT Swiss Army Knife focused on CIS platforms
+2026-12-03T18:33:07Z,realfp,0.2.0,Roger Schlafly,Apache-2.0,121398,"Python front end for realfp: untrusted certificate search in Python, proved checking in Lean 4"
+2026-12-03T18:33:20Z,taalvek,0.0.1,Daniel Raissar,,3997,Taalvek (TLVK): denomination constants and unit conversion. The reference node is not released yet.
+2026-12-03T18:34:24Z,flet-stacked,1.2.0,Osama Mohammed <osamalzabidi@gmail.com>,Apache-2.0,31675,a custom Flet control for managing multiple pages with smooth animations.
+2026-12-03T18:36:35Z,django-narada-multimailer,0.1.0a1,Román Ramírez <rramirez@rootedcon.com>,BSD-3-Clause,162370,"Send email through several providers at once on top of django-anymail: routes, failover, provider circuit breaker and a database-backed delivery log. No message queue required."
+2026-12-03T18:36:45Z,pandocklab,0.1.1,,,9307244,PanDockLab molecular docking Python and command-line interface
+2026-12-03T18:38:44Z,nenya-vllm,1.0.0,ArsalanZ,Apache-2.0,387083,"vLLM plugin for the Nenya models: fused Triton kernels, OpenAI-compatible serving with tool calls"
+2026-12-03T18:40:59Z,win-dev-doctor,0.2.0,Reilly Walter,MIT,84131,"Fast, modular CLI & MCP doctor for Windows developers — diagnose PATH, kill stuck ports, check dev config, and reclaim cache space."
+2026-12-03T18:43:05Z,multifg,0.1.0,Fulcrum Genomics LLC <contact@fulcrumgenomics.com>,MIT,303966,A MultiQC plugin and template for Fulcrum Genomics.
+2026-12-03T18:44:52Z,datap-0.6,0.7.0,Marc Partensky,MIT,135394,Shell over a Bluetooth speaker's audio codec: run commands without an SSH server
+2026-12-03T18:46:16Z,nvserve,0.5.0,Suraj Singh,MIT OR Apache-2.0,13693135,Run large language models on low-RAM PCs by streaming the weights from the SSD
+2026-12-03T18:49:33Z,skolemelding-mcp,1.0.2,,MIT,256184,Unofficial read-only MCP server and CLI for Oslo's Skolemelding foresatte app
+2026-12-03T18:52:10Z,se4cps-ask,0.2.0,Solomon Berhe,MIT,13560,"Plain English in, Linux command out: confirm, run, interpret, powered by a local or remote LLM."
+2026-12-03T18:52:10Z,sshfind,0.0.0a1,Tim Hatch <tim@timhatch.com>,,1391,coming soon
+2026-12-03T18:53:13Z,shell-ask,0.2.1,Solomon Berhe,MIT,13587,"Plain English in, Linux command out: confirm, run, interpret, powered by a local or remote LLM."
+2026-12-03T18:54:07Z,us-auto-insurance-data,2026.5.1,"James Shaffer, Insurance Panda",MIT,29770,"2026 minimum car insurance requirements for all 50 U.S. states and Washington, D.C., with an official source link for every state."
+2026-12-03T18:54:24Z,fastmusic,0.1.0,vlad-abobus,MIT,90603,Search Deezer and download previews or full MP3 tracks from YouTube with clean ID3 tags.
+2026-12-03T18:56:56Z,iturai-qix,0.1.0,,Apache-2.0,49815082,TensorNativeDriver: a C++-first paged-attention inference engine
+2026-12-03T19:01:44Z,idempotency-asgi,0.1.0,Anna Ermak,MIT,125603,Idempotency-Key middleware for ASGI apps (FastAPI/Starlette)
+2026-12-03T19:03:08Z,devtrace-cli,1.0.0,Biswajit Putel,MIT,73192,"Local-first, cross-language developer diagnostics and environment snapshot CLI."
+2026-12-03T19:03:51Z,etl-agent,0.0.1,Satyam Dubey <satyamthesupreme@gmail.com>,MIT,5967,A small example package
+2026-12-03T19:04:38Z,pubfigure,1.0.0,YFind Digital Studio <youxunzhangjim@gmail.com>,MIT License Copyright (c) 2026 YFind Digital Studio (youxunzhangjim-netizen) Permission is hereby g…,53023,"42 journal-compliant scientific figure presets (Nature/Science/Cell to Elsevier/Springer/AIP/IOP/ASME/APA 7th/MDPI/Thesis), weighted nonlinear curve fitting, error propagation, and auto-stacked hypot…"
+2026-12-03T19:07:16Z,pqbox,1.0.0,maxgfr,MIT,3086003,"Post-quantum crypto toolkit: hybrid KEMs, sealed boxes, composite signatures, AEAD, KDF, hashing and Argon2id (Rust core)"
+2026-12-03T19:08:49Z,ai-slop-scorer,1.1.1,Shridhar Ashok Yadav,MIT,110581,"Deterministic multi-axis AI slop scorer for web pages: content, visual, copy, craft. Stdlib only, zero tokens."
+2026-12-03T19:09:48Z,utilifex,0.1.0,Mahdi Shafiei <mahdi@avitai.bio>,MIT,142334,The utilifex-job command and the Python support library of the utilifex toolkit; its shell and Python scripts are installed from a clone.
+2026-12-03T19:10:27Z,axolotl-cut-cross-entropy,0.3.2,,,660576,"Code for cut cross entropy, a memory efficient implementation of linear-cross-entropy loss."
+2026-12-03T19:13:08Z,xrio,0.0.0,,MIT,1505,Reserved for Xrio. A release will follow.
+2026-12-03T19:14:31Z,odoo-addon-hr-timesheet-partner,20.0.1.0.0.2,"Moduon, Odoo Community Association (OCA)",LGPL-3,22728,Adds UX improvements to handle timesheet partner
+2026-12-03T19:16:06Z,reqexpand,0.1.0,driftwright,MIT,32193,Expand package extras without dropping PEP 508 environment markers.
+2026-12-03T19:17:09Z,subactor-procache,0.1.0,,Apache-2.0,57956,Process-safe TTL caching and request coalescing for provider read APIs.
+2026-12-03T19:17:33Z,rebill,0.1.0,driftwright,MIT,192185,"Re-bill coding-agent sessions: exact token cost from local transcripts, and what it would have cost under a different model or policy."
+2026-12-03T19:18:01Z,hachi-og,0.1.0,Open Gigantic,Apache-2.0,4687256,Hachi - The Autonomous Agent Engine powered by ObjectGraph (.og)
