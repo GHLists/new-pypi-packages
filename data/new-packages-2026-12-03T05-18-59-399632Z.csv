@@ -1,0 +1,23 @@
+created_at,package,version,author,license,size,summary
+2026-12-03T04:20:16Z,hwntools,0.2.0,Reflex Hardware Security,MIT,194594,"pwntools for hardware: a scripting toolkit for authorized hardware security assessments (UART, U-Boot, JTAG/OpenOCD, SPI flash, firmware)."
+2026-12-03T04:21:32Z,pyxis-harness-html,0.1.1.dev11,Onenightcarnival,MIT,73275,"PyxisHarness plugin: HTML documents shown as live pages, edited in place and exported"
+2026-12-03T04:21:53Z,mppg,0.1.0,,MIT,9600,대화형 파이썬 프로젝트 생성기
+2026-12-03T04:21:59Z,rag-evaluation-framework,0.1.0,BuhoZurdo Team,MIT,30226,"A modular Python framework for evaluating, benchmarking, and regression-testing Retrieval-Augmented Generation systems."
+2026-12-03T04:24:39Z,data-to-decision-copilot,0.0.1,Mojtaba Arvin <ArvinDevDay@gmail.com>,MIT,375007,"Evidence-backed, read-only natural-language analytics and decision support"
+2026-12-03T04:24:58Z,lookcheck,0.1.0,Anmol Adhikari <anmoladhikari03@gmail.com>,MIT,58588,"Is your image model looking at the right thing? Find Clever Hans shortcuts (watermarks, fixed spots, backgrounds, texture) in any image classifier, with proper statistical controls."
+2026-12-03T04:26:57Z,times-colab-helpers,0.2.0,TimeLordRaps,MIT,203086,"Reusable model training, dataset judging, ranking, RL and bounded recursive improvement workflows."
+2026-12-03T04:28:03Z,recast-woof-ocean,0.1.0,ArWen contributors,Apache-2.0,2671786,"Experimental differentiable ocean and sea-ice model on the GPU, with its tangent-linear and adjoint"
+2026-12-03T04:33:04Z,pxclip-ai,0.1.0,PxClip AI <support@pxclip.com>,MIT,4206,"PxClip AI: Image to Image AI from your text prompt. Free guest image-to-image and AI image editor, no sign-up required."
+2026-12-03T04:35:39Z,gasbench,1.0.0,Joseph Amponsah,MIT,2548435,A leave-one-study-out benchmark for predicting syngas composition from biomass gasification experiments
+2026-12-03T04:36:15Z,hanbrush-board-controller,0.1.0,Hapty,MIT,83961,han-brush ESP32 센서 보드를 Windows/macOS/Linux 에서 자동으로 찾아 연결하고 데이터를 읽는 패키지
+2026-12-03T04:43:20Z,azure-mgmt-windows365serviceconnector,0.0.0b1,Microsoft Corporation <azuresdkengsysadmins@microsoft.com>,MIT,3436,This package will be released in the near future. Stay tuned!
+2026-12-03T04:45:23Z,chromesync,0.2.0,Martin Monperrus,MIT,134009,"A Chrome Sync protocol client: read and change the saved passwords of a Google account, server side"
+2026-12-03T04:46:06Z,teploy-observe,0.1.0,Observe,MIT,60686,"Python SDK for Observe — self-hosted analytics, errors, logs, traces."
+2026-12-03T04:48:48Z,braid-ai,0.1.0,,MIT,199575,模型边界层：消息协议、流式事件与 Provider 适配
+2026-12-03T04:50:40Z,flowa-browser-mcp,2.0.0,Flowa Labs,Apache-2.0,157580,"MCP server and CLI that lets AI agents control a browser as text: reads pages as a numbered accessibility tree, without screenshots, with safety checks."
+2026-12-03T04:55:00Z,mcp-solopro,0.5.1,,Proprietary,811620,"Le das una orden en tu idioma y monta el embudo entero en GoHighLevel: brief, investigación de mercado, y despliegue de etiquetas, campos, pipeline, landing y workflow."
+2026-12-03T04:55:57Z,mcp-key-rotator,0.2.0,MCP Key Rotator contributors,MIT,202837,Guided provider-agnostic API-key rotation for stdio and HTTP MCP servers
+2026-12-03T04:56:36Z,braid-agent,0.1.0,,MIT,86316,Agent 内核：回合状态机、工具执行、有状态 Agent
+2026-12-03T05:00:14Z,nlp-rit-exam,0.1.0,Rohith <rohithlab2026@gmail.com>,MIT,27707,"A beginner-friendly collection of 11 NLTK/classic NLP demo programs, downloadable with pip."
+2026-12-03T05:00:35Z,bookish-qa,0.1.0,tigerbeef,MIT,267692,"Local-first, read-only quality assurance for digital products, templates, ebooks and downloadable bundles."
+2026-12-03T05:12:42Z,jigoro,1.0.0,,,24090,A Python library that interfaces with the Kano Coding Kits
