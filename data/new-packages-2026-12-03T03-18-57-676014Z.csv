@@ -1,0 +1,19 @@
+created_at,package,version,author,license,size,summary
+2026-12-03T02:20:05Z,cheerlights-plasma,0.1.0,Hans Scharler,MIT,58234,CheerLights for the Pimoroni Plasma Stick 2040 W (Raspberry Pi Pico W) and Plasma 2350 W: guided terminal setup and a MicroPython program with effects for NeoPixel (WS2812) LED string lights
+2026-12-03T02:28:57Z,VarioCorreKrigE,3.0.0,Aaron Jerome Rampersad,Apache-2.0,699427,"Geostatistical modelling, kriging, spatial validation and random-field simulation"
+2026-12-03T02:30:07Z,fallacy-detector,0.1.2,Owen Corpening,MIT,47859,"Flags logical fallacies in live audio, YouTube and transcripts"
+2026-12-03T02:32:47Z,kepric-decomp,0.1.1,Mark A Losey,MIT,77463,A zero-dependency decomposition gate that counts the work items a text bundles and refuses the fat ones doctrine-shaped.
+2026-12-03T02:39:55Z,reli-robot,3.0.0,Linus Nwankwo <linus.nwankwo@unileoben.ac.at>,MIT,987559,ReLI: cross-lingual language-to-action grounding for human-robot interaction
+2026-12-03T02:41:36Z,hangulbridge,0.1.0,,"MIT License Copyright (c) 2026 Hangul Bridge (Project 100, team T07) Permission is hereby granted,…",24074,"Convert Hangul .hwpx (OWPML) documents to Markdown, keeping tables and outline levels."
+2026-12-03T02:45:31Z,py-abracadabra,0.1.7,Heo Yongseon,,608114,"The Python toolkit to define data connections, design data models, and dive into your data"
+2026-12-03T02:50:04Z,rhi-mynd,0.7.0,Bryan L Buhrman,MPL-2.0,285556,"RHI Mynd — a local-first, offline-capable cognitive core (the brain of the RHI Mynd/RCAP/15D trio). Pure stdlib Python, zero LLM tokens."
+2026-12-03T02:53:24Z,rapidkit-orm,0.1.1,songjian,MIT,326408,FastAPI + SQLModel application foundation
+2026-12-03T02:54:00Z,aipass-drone,0.0.1,AIPass,MIT,2181,"Reserved for the AIPass project: drone, as a standalone package. Code arrives with 0.1.0."
+2026-12-03T03:04:51Z,RustScore,0.0.0,,MIT,6158704,Model evaluation metrics implemented in Rust
+2026-12-03T03:07:23Z,RW-Control,1.1.0,daniel_wu_123,MIT,86777,Python SDK for the Stewart H7 six-axis platform controller (Modbus TCP)
+2026-12-03T03:08:15Z,agent-diag-toolkit,0.1.0,ZONGYUAN-ROOT,MIT,50642,智能体诊断工具包：11 件只读体检算子，一条命令给 AI 应用做体检，按稳定编号出分级报告（纯标准库，零依赖）
+2026-12-03T03:08:25Z,multiinterval,2.0.0rc1,Avery Khoo,MIT,355224,"Interval arithmetic over sets of intervals: exact or correctly rounded, open/closed ends, set algebra, no libm"
+2026-12-03T03:08:36Z,scribe-gate,0.1.3,Pongtana Feronti,MIT,73435,Scribe: a validation gauntlet and trust gate for agent-written Python code
+2026-12-03T03:10:19Z,verifyone,0.2.0,ZONGYUAN-ROOT,MIT,22448,验真·统一验证门面＋证据链算子：聚合恒证/圭臬/玄圭的统一验证入口，资产登记册根印哈希链与验档三查（纯标准库零依赖）
+2026-12-03T03:12:42Z,poisson-graph,0.1.0,Poisson Labs <work@poissonlabs.ai>,MIT,876168,"One change record from git, GitHub and deploy jobs; a map of the agent and its services; what is downstream of a change."
+2026-12-03T03:15:39Z,dod-lineage,0.1.0,,Apache-2.0,424718,"A capture library for AI agents with long-lived memory: records which retrieved items were in context at every memory write, turning agent memory into a traceable lineage graph."
