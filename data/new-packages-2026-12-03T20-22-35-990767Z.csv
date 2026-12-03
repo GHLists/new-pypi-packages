@@ -1,0 +1,43 @@
+created_at,package,version,author,license,size,summary
+2026-12-03T19:20:55Z,oncer,0.0.1,,Apache-2.0,1741,"Exactly-once, honestly reported actions for AI agents. Coming soon."
+2026-12-03T19:21:30Z,notificator-sdk,0.1.0,,MIT,33177,Официальный SDK Notificator для Python: отправка сообщений WhatsApp через API и проверка подписи вебхуков
+2026-12-03T19:21:54Z,liveclue,0.0.1,,MIT,1582,Reserved for LiveClue.
+2026-12-03T19:21:55Z,sessionlessio,0.0.1,,MIT,1623,Reserved for Sessionless.
+2026-12-03T19:21:57Z,nosession,0.0.1,,MIT,1588,Reserved for NoSession.
+2026-12-03T19:22:11Z,uritime-urtlog,0.4.2,,Apache-2.0,733282,"Unified temporal event database, prefix-tree logic index, Liquid D1 advisor, MCP/REST/CLI & SDK for uritime, monag, diagit, reflex, dockuri, paxlet, taskand, polycell, forge, and Heyasa."
+2026-12-03T19:23:08Z,tunesync-cli,0.1.1,tunesync,MIT,207387,Synchronize music playlists between services in both directions
+2026-12-03T19:25:05Z,modelsure,0.0.1a0,ModelSure <hello@modelsure.dev>,MIT,7096,"The right model for your workload, proven on your own traffic. Neutral, auditable LLM migration evaluation and adherence bench."
+2026-12-03T19:25:22Z,pradle,0.1.0,,,18235690,CLI tool with 19 simplified Deep Learning practical codes and bundled datasets
+2026-12-03T19:25:57Z,openEMS,0.0.0,Thorsten Liebig <Thorsten.Liebig@gmx.de>,GPL-3.0-or-later,1931,Not on PyPI yet: this release only holds the name. Install openEMS from source.
+2026-12-03T19:27:05Z,lfx-acedatacloud-hailuo,0.1.11,Ace Data Cloud <dev@acedata.cloud>,MIT,48195,Hailuo by Ace Data Cloud: generation and same-task retrieval for Langflow
+2026-12-03T19:27:51Z,pyepa-ng,0.1.0,Matthias Blum,AGPL-3.0-or-later,14628086,Python bindings for EPA-ng: massively parallel maximum-likelihood phylogenetic placement.
+2026-12-03T19:29:24Z,mirea-mcp,0.2.1,Vladimir Valekzhanin <valdemarcheck@yandex.ru>,AGPL-3.0-or-later,242415,MCP-сервер для данных РТУ МИРЭА: СДО (Moodle) и Пульс (pulse.mirea.ru)
+2026-12-03T19:29:35Z,pneuma-pagescan,0.1.0,Pneuma Solutions,MIT,2580175,"Scan pages from flatbed and feeder scanners on Windows (WIA), macOS (ImageCaptureCore) and Linux (SANE)"
+2026-12-03T19:30:52Z,realui-framework,0.0.1,"""HOUNVIDE Ulrich (H_DEV)"" <hounvideulrich@gmail.com>",MIT,2384,"A local-first, zero-dependency universal UI framework for Python."
+2026-12-03T19:35:15Z,modeltri,0.2.2,,MIT,70449,Convert textured GLB models to multicolor 3MF for 3D printing.
+2026-12-03T19:39:21Z,aportuguesador,0.0.1a2,JarbasAi <jarbasai@mailfence.com>,Apache-2.0,87555,Attested Portuguese spellings and pronunciation respellings of foreign words
+2026-12-03T19:41:12Z,post-on-telegram,0.1.1,Sourav B. Roy,MIT,44854,"Send messages and documents to Telegram chats through a bot. Designed for long-running programs: never crashes the caller, never leaks the bot token."
+2026-12-03T19:42:27Z,keyrings.prego,0.1.0,,Apache-2.0,16031,Keyring backend that gets Prego tokens for Python packages from the prego CLI
+2026-12-03T19:42:43Z,pplab,0.1.1,,,12142,Python lab programs for machine learning and search algorithms
+2026-12-03T19:45:59Z,reguard,0.1.0,Reguard,MIT,87397,"Reguard for your Python server: one WSGI or ASGI middleware serves /_s/*, adds the script tag, verifies verdicts and sends request summaries (hashes and shapes only)."
+2026-12-03T19:45:59Z,vistom,0.1.0,Anna Sekuła,MIT,18689,Convert tomograms into an input file for Mol* Viewer.
+2026-12-03T19:47:57Z,facedyn,1.1.0,Timothy Murphy,MIT,2339758,"Interpretable, leakage-aware classification of facial action unit time series."
+2026-12-03T19:48:39Z,indy-indentation,0.2.0,David Mercier,,2658817,"Python tools for indentation, pop-ins, mechanical maps and slip transfer"
+2026-12-03T19:48:59Z,realui,0.0.1,"""HOUNVIDE Ulrich (H_DEV)"" <hounvideulrich@gmail.com>",MIT,2732,"A local-first, zero-dependency universal UI framework for Python."
+2026-12-03T19:52:23Z,nrptorch,0.1.0,Vladimir Starostin,MIT,75301,GPU-native nonreversible parallel tempering in PyTorch
+2026-12-03T19:52:43Z,tollgate-litellm,0.3.0,Timothy Andrus,Apache-2.0,74008,"Taint tracking + tool-call policy for AI agents, as a LiteLLM guardrail. Blocks tool-poisoning and prompt-injection exfiltration."
+2026-12-03T19:58:17Z,latedays,0.0.1,,,1266,A held name. There is no code here and it does not install.
+2026-12-03T19:58:20Z,latedyas,0.0.1,,,1269,A held name. There is no code here and it does not install.
+2026-12-03T19:58:22Z,tallybnad,0.0.1,,,1281,A held name. There is no code here and it does not install.
+2026-12-03T19:58:24Z,tennantpath,0.0.1,,,1288,A held name. There is no code here and it does not install.
+2026-12-03T20:00:41Z,bvmac-data,0.1.0,Kadjah Ngango,Apache-2.0,61033,Python data access for BVMAC official market bulletins
+2026-12-03T20:00:57Z,nxopenkit,1.0.0,Shashi Kant Singh,MIT,5308333,Python toolkit for Siemens NXOpen
+2026-12-03T20:07:57Z,desr,3.0.0,"Richard Tanburn, Silviana Amethyst",Apache-2.0,560470,Simplify ordinary differential equations by finding scaling symmetries.
+2026-12-03T20:10:21Z,pyortb,1.0.0,ortb.in,MIT,410196,"OpenRTB 2.5/2.6 bid request validator, explainer, converter, and supply chain checker"
+2026-12-03T20:12:26Z,indexwatch,0.1.0,Piotr Krzysztof <piotr@codextechnologies.org>,MIT,497487,"Shows which pages of your websites Google and Bing have indexed, and what is wrong with their HTML"
+2026-12-03T20:12:44Z,article-to-kindle,0.2.0,deven367,,47344,Convert live pages and archive.today snapshots into Kindle-ready EPUBs
+2026-12-03T20:13:00Z,mcp-dreamina,2026.12.2.0,AceDataCloud <support@acedata.cloud>,MIT,14687,Dreamina portrait and audio video generation with Ace Data Cloud
+2026-12-03T20:16:23Z,edialog,0.4.5,,Apache-2.0,138865,Auditable natural-language dialogue plans and illustrative affect simulation
+2026-12-03T20:18:53Z,ccdesk,0.3.1,Sara Benel,MIT,537627,"Desktop control for Claude Code on Linux: an MCP server for screenshots, mouse, keyboard and windows."
+2026-12-03T20:21:16Z,clangd-bin,22.1.8,The LLVM project,Apache-2.0 WITH LLVM-exception,99372513,"clangd, the C and C++ language server from LLVM, packaged as Python wheels"
+2026-12-03T20:21:52Z,yapbot,0.1.0,foreski,AGPL-3.0-only,60108,"Yap bots: a real bot account, its token, the gateway and REST without protobuf."
