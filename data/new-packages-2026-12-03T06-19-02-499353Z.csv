@@ -1,0 +1,32 @@
+created_at,package,version,author,license,size,summary
+2026-12-03T01:54:11Z,CumulOps,0.20.0,kufeng76,Apache-2.0,312886,"Agentic delivery, operations & operational memory - a small toolkit driven by code agents"
+2026-12-03T05:26:08Z,htp-wiki-mcp,0.1.0,,MIT,372791,HTP Wiki MCP Server - 为 AI Agent 提供合泰周边器件 IC 选型与知识检索
+2026-12-03T05:28:05Z,tfworker-console,1.0.0rc1,Richard Maynard <richard.maynard@gmail.com>,Apache-2.0,294304,"A console for terraform-worker runs, plans and locks"
+2026-12-03T05:34:37Z,ed-game-pyglet,4.0.0.post1,qq-name <your@qq.com>,MIT,11235,Earth Defense Game
+2026-12-03T05:35:07Z,aipass-flow,0.0.1,AIPass,MIT,2169,"Reserved for the AIPass project: flow, as a standalone package. Code arrives with 0.1.0."
+2026-12-03T05:35:14Z,aipass-trigger,0.0.1,AIPass,MIT,2210,"Reserved for the AIPass project: trigger, as a standalone package. Code arrives with 0.1.0."
+2026-12-03T05:40:53Z,agentreeve-client,2.4.0,,MIT,13422,"Crypto market data for agents and scripts, paid per call in USDC on Base over x402: no account, no API key."
+2026-12-03T05:41:29Z,parcha-agentrun-connector,0.1.11,,Apache-2.0,239819,AgentRun connector: explicit coding-agent observation and opt-in remote native execution
+2026-12-03T05:43:07Z,cuqml,0.1.0,,Apache-2.0,572095,"A CUDA-Q simulation backend optimised for QML, with a batched adjoint gradient and torch interop"
+2026-12-03T05:43:21Z,crewai-scrapeit,0.1.0,,MIT,14736,ScrapeIt tools for CrewAI agents: scrape any web page and search Google through the ScrapeIt API.
+2026-12-03T05:43:22Z,langchain-scrapeit,0.1.0,,MIT,23739,"LangChain integration for ScrapeIt: load web pages and whole sites as Documents, scrape and search Google from agents."
+2026-12-03T05:43:23Z,llama-index-readers-scrapeit,0.1.0,ScrapeIt,MIT,16462,llama-index readers scrapeit integration: web pages and whole sites as Documents through the ScrapeIt Web Scraping API.
+2026-12-03T05:43:31Z,simms-gpu,1.0.0,Tornike Onoprishvili,MIT,89749,Faster Similarity for Mass Spec on GPU
+2026-12-03T05:44:25Z,charteval,0.1.0,aryski,,43377,Charteval project that allows for MLLM evaluations in chart understanding
+2026-12-03T05:47:26Z,zenodofs,3.2.0,David Völgyes,AGPL-3.0-only,27546,Mount Zenodo records as a read-only filesystem; installs the zenodofs command of zenodo-get
+2026-12-03T05:48:32Z,djlaunch,0.3.1,Rian <dev@rianbarriga.com>,MIT,176328,"Generate production-ready, API-only Django projects."
+2026-12-03T05:50:24Z,templr,0.1.0,Sebastian Marat Urdanegui Bisalaya,MIT,44499,Official Python SDK for the Templr REST API.
+2026-12-03T05:52:03Z,vcti-viewer-protocol,0.3.0,Visual Collaboration Technologies Inc.,LicenseRef-Proprietary,190687,"The viewer's server–client protocol: Pydantic contract models, a transport-neutral message catalog (JSON Schema) with its protocol bindings, fixture scenarios, a mock server for client testing, and t…"
+2026-12-03T05:53:46Z,atonode-sdk,0.3.0,Atonode,Apache-2.0,84933,"Atonode robot connectivity, recording and data SDK"
+2026-12-03T05:54:50Z,streamwright-console,0.3.0,Karthick Jaganathan <kjaganathan.sde@gmail.com>,Apache-2.0,377367,"A web console over many clients' StreamWright job state, attached as `sw console`."
+2026-12-03T05:55:47Z,alphaio-quote,0.2.0,AlphaIO <support@alphaio.vip>,MIT,37527,Asyncio TCP client for AlphaIO quote-relay (aligned with @alphaio/quote-client).
+2026-12-03T05:59:24Z,braid-mcp,0.1.0,,MIT,90306,MCP 客户端：JSON-RPC 2.0、initialize 握手、tools/list、tools/call
+2026-12-03T06:02:28Z,vease,4.0.0,Geode-solutions <team-web@geode-solutions.com>,,71006,"Drive the Vease app from Python: install, launch, load, style, snapshot"
+2026-12-03T06:06:13Z,epicycle,0.1.0,,MIT,17460,Agentic development with the human outside the loop: runs a project's pinned epicycle kit.
+2026-12-03T06:06:36Z,ecy,0.1.0,,MIT,4838,The short name of epicycle: installs the epicycle package and its ecy command.
+2026-12-03T06:09:48Z,mostra,0.2.0,Samuel Ibarra <ing.samuelibarra@gmail.com>,Apache-2.0,840539,Series/Parallel Runner on top of mojo asyncrt
+2026-12-03T06:12:11Z,braid-tui,0.1.0,,MIT,46883,差分渲染终端 UI：行 diff、ANSI 宽度、宽字符、resize 与光标定位
+2026-12-03T06:12:11Z,mtpspec,0.1.0,mycomputercrashsalot,MIT,28576,greedy-exact speculative decoding off a model's own MTP head
+2026-12-03T06:12:11Z,weping,0.4.1,,,12362,Send text and image task notifications to your paired WeChat account
+2026-12-03T06:12:56Z,forseti-rf,0.1.0a1,PierreGode,,235468,"Passive Wi-Fi transmitter fingerprinting by carrier frequency offset. You can clone a MAC, but not a crystal."
+2026-12-03T06:15:50Z,factorframe,0.1.1,chung-ejy,MIT,39907,Equity factor research framework on pandas DataFrames.
