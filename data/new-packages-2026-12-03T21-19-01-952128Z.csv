@@ -1,0 +1,48 @@
+created_at,package,version,author,license,size,summary
+2026-12-03T20:22:58Z,iotpay-mcp,0.9.5,,MIT,6342,"Zero-retention EU Compliance MCP stdio-to-HTTP bridge for iotpay.eu (EN 16931, Sanctions, GDPR PII, EUDAMED, DORA, EnWG 14a). Free Technical Preview."
+2026-12-03T20:26:24Z,nexdevit-nexpdf,1.1.1,,LicenseRef-Proprietary,82974130,"NexPDF: render, edit, convert, sign and validate PDF documents (native engine via ctypes)"
+2026-12-03T20:26:43Z,nexpdf-cloud,1.1.1,,LicenseRef-Proprietary,57920,"Client for the NexPDF Cloud API: convert, OCR, merge, extract and build PDFs over HTTP."
+2026-12-03T20:26:56Z,nablum,0.1.0,Fabian Kondela,Apache-2.0,25996,An open-source deep learning library built on PyTorch.
+2026-12-03T20:27:50Z,skill-lookup,0.2.0,,BSD-3-Clause,24175,Read installed Markdown skills in batches and find sections with SQLite FTS5.
+2026-12-03T20:29:13Z,vllm-weight-snapshot,0.1.0,,Apache-2.0,40947,"Fast vLLM restarts: snapshot post-processed weights once, restore them in seconds"
+2026-12-03T20:31:31Z,meds-eval,0.1.0,Florent Pollet,,107760,A module for evaluating the predictions of the models trained on MEDS datasets.
+2026-12-03T20:32:32Z,class-forcedalign,0.3.4,sabatb72,Apache-2.0,228508,Utterance- and word-level forced alignment for classroom speech (wav2vec2 + Parakeet + Qwen3-ASR + WhisperX consensus)
+2026-12-03T20:32:33Z,voscus-cli,0.2.0,,Apache-2.0,1353949,"Runtime trust infrastructure for autonomous agents: policy decisions, human approvals, and a tamper-evident audit trail."
+2026-12-03T20:32:38Z,kestrel-connector,0.7.3,"""Aidan Timson (Timmo)"" <aidan@timmo.dev>",Apache-2.0,39170,"Talks to a Kestrel server: its cameras, events, controls and recordings"
+2026-12-03T20:32:59Z,mcp-localization,2026.12.1.0,AceDataCloud <support@acedata.cloud>,MIT,20487,MCP server for AceDataCloud Localization translation API
+2026-12-03T20:33:54Z,FraudFlame,0.1.0,"Group 3 — MAIS 202 (Tony, Michael, Oscar, Aly)",,399909,Standalone account-takeover fraud detection module for PaySim money transfers
+2026-12-03T20:35:20Z,truenorth-sdk,0.1.0,,MIT,43473,"TrueNorth (NORTH) for Python: P2QRH addresses and keys, transactions, payment links, and clients for the explorer, Electrum servers and payment webhooks."
+2026-12-03T20:35:58Z,ovstorage-usd-resolver,0.0.0a0,NVIDIA Kitmaker Team,Apache-2.0,1077,Zero version placeholder for ovstorage_usd_resolver
+2026-12-03T20:37:42Z,procyon-worker,0.1.1,Wouter Deconinck,Apache-2.0,953405,"Autonomous worker for eic/Procyon: launches AI coding agents that implement, repair and review ePIC analysis workflows"
+2026-12-03T20:39:30Z,bokjoy,0.0.1,,,2676,Placeholder for the Bok Joy SDK. The real SDK is coming soon; see https://bokjoy.dev.
+2026-12-03T20:40:33Z,paal-autoload,0.0.0,wrmsr,,2448,Placeholder
+2026-12-03T20:43:23Z,nvidia-physicsnemo-core,0.0.0a0,NVIDIA Kitmaker Team,Apache-2.0,1079,Zero version placeholder for nvidia_physicsnemo_core
+2026-12-03T20:43:55Z,willset,0.1.0,,MIT,34300,"Typed SQLite settings with authenticated CLI, SQL and URI transports"
+2026-12-03T20:44:07Z,pqc-compass,0.1.1,"Forex Robotics Co., Ltd.",AGPL-3.0-or-later,90635,"Post-quantum cryptography inventory scanner: finds quantum-vulnerable and lattice-only crypto, emits a CycloneDX CBOM."
+2026-12-03T20:45:42Z,physicsnemo-core,0.0.0a0,NVIDIA Kitmaker Team,Apache-2.0,1072,Zero version placeholder for physicsnemo_core
+2026-12-03T20:46:10Z,lschedaemon,17.11.15,Michael A Hultquist,Apache-2.0,289929,A Slurm-style local resource scheduler for AI agents sharing one machine (proof of concept; Ollama adapter)
+2026-12-03T20:46:54Z,desloppify-community,1.0,Peter O'Malley <pom@banodoco.ai>,OSNL-0.2,2948737,Multi-language codebase health scanner and technical debt tracker
+2026-12-03T20:47:00Z,mozsec-sentry,1.0.0,Mozilla Fuzzing Team,MPL 2.0,22548,Common config for Sentry for Fuzzing tools
+2026-12-03T20:48:03Z,astrolinedata,0.2.2,Christian Rab,MIT,336498,"Download, cache and convert molecular line data (HITRAN, ExoMol) and NLTE data (LAMDA, EMAA, CHIANTI) for astrophysical codes"
+2026-12-03T20:49:41Z,spiralarms,1.0.0,Aryana Haghjoo,"GNU GENERAL PUBLIC LICENSE Version 3, 29 June 2007 Copyright (C) 2007 Free Software Foundation, Inc…",99406,Gas dynamics of galactic spiral arms: a 2D isothermal finite-volume solver with driven (quasi-static) and self-gravitating (transient) arms
+2026-12-03T20:53:56Z,nvidia-physicsnemo-mesh,0.0.0a0,NVIDIA Kitmaker Team,Apache-2.0,1068,Zero version placeholder for nvidia_physicsnemo_mesh
+2026-12-03T20:57:27Z,reinogent,0.1.0,,,38125,"Official Python SDK & CLI for discovering, downloading, and running AI Models, MCP Servers, and Agents from ReinoGent"
+2026-12-03T20:58:30Z,math-magic-tricks,0.1.0,,MIT,4548,A Python package for mathematical tricks and puzzles
+2026-12-03T21:00:38Z,watchlight-adk,0.4.4,Watchlight AI <team@watchlight.ai>,Apache-2.0,217230,"Governed Google ADK agents with Watchlight: authorize every tool call, model turn, built-in tool and sub-agent spawn before it runs, fail-closed. Independent plugin, not affiliated with Google."
+2026-12-03T21:01:38Z,ovid-core,0.1.0,Galtozzy,MIT,356736,"Shared compatibility, configuration, runtime, and extension layer for Ovid applications"
+2026-12-03T21:02:36Z,walls,0.1.17,Your Name <your@email.com>,MIT,546644,Wall in Claude Code agents to the current folder using Apptainer/Singularity containers
+2026-12-03T21:03:12Z,hicelltek-tac,1.0.0,TAKWA SEBAI <takwa.sebai@hicelltek.com>,MIT,22313,"Official zero-dependency Python client for the HiCellTek IMEI & TAC Intelligence REST API (GSMA TS.06 RBI validation, 4G/5G bands, CA combos, eSIM, VoLTE & 2G/3G sunset readiness)."
+2026-12-03T21:03:31Z,ran-3gpp-calc,0.1.0,Takwa Sebai,MIT,21323,"Deterministic 3GPP RAN & RF engineering calculators: LTE TS 36.213 PA/PB CRS EPRE, LTE/5G NR PCI Mod 3/4/30 auditor, 5G NSA TR 38.913 latency budget, and RRC/NAS timers."
+2026-12-03T21:05:40Z,anatractpy,0.6.0,Marvin Penault,BSD-3-Clause,511477,"Tractography Analysis in Python. Python/C++ library for diffusion MRI, streamline processing, tractography and structural connectivity analysis."
+2026-12-03T21:08:15Z,google-cse-migrator,1.0.0,SpecStream <support@specstream.ai>,MIT,19558,"Find Google Custom Search JSON API calls before the January 1, 2027 shutdown and move them to a drop in endpoint that returns the same JSON."
+2026-12-03T21:08:17Z,open-backlink-checker,1.0.0,SpecStream <support@specstream.ai>,MIT,34865,"Bulk Domain Authority, backlinks, anchor texts and live authority badges from your terminal, on the SpecStream Link Graph API (223.9M scored domains)."
+2026-12-03T21:08:42Z,crewai-veille,0.1.0,Veille <contact@veille.io>,MIT,13940,"CrewAI tools for Veille: check emails, domains, IP addresses, phone numbers, EU VAT numbers and IBANs for fraud and validity."
+2026-12-03T21:08:51Z,langchain-huntapi,0.1.0,HuntAPI <contact@huntapi.com>,MIT,15932,LangChain tools for HuntAPI: read the metadata of public videos and download them as video or audio.
+2026-12-03T21:08:58Z,langchain-veille,0.1.0,Veille <contact@veille.io>,MIT,15246,"LangChain tools for Veille: check emails, domains, IP addresses, phone numbers, EU VAT numbers and IBANs for fraud and validity."
+2026-12-03T21:10:43Z,ator,0.1.1,AToR contributors,Apache-2.0,5098,AToR Agent-to-Runtime command-line launcher
+2026-12-03T21:12:41Z,ovid-native,0.1.0,Galtozzy <galtozzy+git@gmail.com>,MIT,59029892,Complete native Rust operations and Ovid tool integrations for Ovid applications
+2026-12-03T21:13:46Z,history-guard,0.1.0,Ahmed Trigui,MIT,260002,LangChain 1.x middleware that keeps agent message histories valid for Anthropic and Amazon Bedrock.
+2026-12-03T21:14:29Z,wayback-gap-detector,0.2.0,nabikita3974,AGPL-3.0-or-later,130817,Find which URLs on a specific domain are missing from the Wayback Machine by comparing a local list with CDX data.
+2026-12-03T21:14:30Z,solvelink,0.0.10,Jeremy Howard <github@jhoward.fastmail.fm>,Apache-2.0,26196,Lightweight Chrome DevTools Protocol (CDP) and macOS AppleScript client for Solveit
+2026-12-03T21:15:18Z,os-optics-lc,0.1.0,OpenSci contributors,MIT,141692,"Liquid-crystal cell physics for reflective phase modulators: 1D nematic director solver, polarized reflective round trip (Jones and Berreman 4x4), drive look-up tables, stroke fits and an optional os…"
+2026-12-03T21:18:42Z,bantham,0.1.0,Tim Dodwell,Apache-2.0,150282,"Bantham: digiLab's small probabilistic forecasters for engineering and physical time series. Joint sample paths that respect hard constraints, served from ONNX."
