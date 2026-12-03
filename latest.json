@@ -1,34 +1,20 @@
 {
   "list": {
-    "count": 55,
-    "from": "2026-12-03T14:19:22.272568Z",
-    "path": "data/new-packages-2026-12-03T15-22-37-217523Z.csv",
-    "to": "2026-12-03T15:22:37.217523Z"
+    "count": 42,
+    "from": "2026-12-03T15:22:37.217523Z",
+    "path": "data/new-packages-2026-12-03T16-20-49-500921Z.csv",
+    "to": "2026-12-03T16:20:49.500921Z"
   },
   "pending": [
     {
-      "attempts": 4,
-      "created_at": "2026-12-03T12:16:46Z",
-      "package": "BolMcp",
-      "since": "2026-12-03T11:21:06.733597Z",
-      "version": null
-    },
-    {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-03T15:15:13Z",
       "package": "data-infrastructure",
       "since": "2026-12-03T14:19:22.272568Z",
       "version": null
     },
     {
-      "attempts": 1,
-      "created_at": "2026-12-03T15:22:23Z",
-      "package": "epc_CAT",
-      "since": "2026-12-03T14:19:22.272568Z",
-      "version": null
-    },
-    {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-03T14:15:55Z",
       "package": "execution-plane",
       "since": "2026-12-03T13:20:49.214963Z",
@@ -36,13 +22,27 @@
     },
     {
       "attempts": 1,
-      "created_at": "2026-12-03T15:22:36Z",
-      "package": "noveltoc",
-      "since": "2026-12-03T14:19:22.272568Z",
+      "created_at": "2026-12-03T16:13:10Z",
+      "package": "gg-ds-cli",
+      "since": "2026-12-03T15:22:37.217523Z",
+      "version": null
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-03T15:58:05Z",
+      "package": "itur-qix",
+      "since": "2026-12-03T15:22:37.217523Z",
+      "version": null
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-03T15:36:54Z",
+      "package": "rwikitext",
+      "since": "2026-12-03T15:22:37.217523Z",
       "version": null
     }
   ],
-  "serial": 44536077,
+  "serial": 44538602,
   "source_truncated": false,
-  "window": "2026-12-03T15:22:37.217523Z"
+  "window": "2026-12-03T16:20:49.500921Z"
 }

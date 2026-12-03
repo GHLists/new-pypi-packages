@@ -1,0 +1,43 @@
+created_at,package,version,author,license,size,summary
+2026-12-03T15:22:23Z,epc-CAT,1.0.1,"Jose Manuel Broto, Gerard Mor",EUPL-1.2,56160,"Python library to obtain the Catalan certificates of energy efficiency of buildings, HVAC (Heating, Ventilation, and Air Conditioning) and data joined with external attributes."
+2026-12-03T15:22:36Z,noveltoc,0.1.0,interset-wq,MIT,122864,"Extract chapter trees from Chinese web-novel txt files and export to Markdown, HTML and EPUB."
+2026-12-03T15:23:19Z,containedin,0.0.1,Ben Hall <ben@benhall.me.uk>,LicenseRef-Proprietary,3125,ContainedIn SDK
+2026-12-03T15:24:30Z,huntsman-sdk,0.1.0,,Apache-2.0,18123,Python HTTP client SDK for Huntsman
+2026-12-03T15:26:38Z,tillerman,0.0.1,,,3094,Multiwavelength archival data discovery and coverage for sky positions and catalogues
+2026-12-03T15:27:04Z,doruva-seo-mcp,1.0.0,Doruva,GPL-2.0-or-later,154391,"SEO analysis tools for AI assistants: an MCP server for page audits, crawling, schema, robots.txt, sitemaps, PageSpeed and Search Console."
+2026-12-03T15:27:11Z,hotset,0.1.1,Abd Alrahman Hajjar,MIT OR Apache-2.0,3949398,Profile-guided expert placement for MoE inference: simulator and planner.
+2026-12-03T15:27:59Z,containeddev,0.0.1,Ben Hall <ben@benhall.me.uk>,LicenseRef-Proprietary,2930,"Alias for containedsdk, the Contained.dev SDK"
+2026-12-03T15:28:41Z,stockscenario,0.1.0,StockScenario Contributors,MIT,115929,ERP Disruption Testing & Business Scenario Validation Toolkit
+2026-12-03T15:29:21Z,sizerin,0.0.0,,MIT,1884,Name reserved for a building energy simulation engine. No usable release yet.
+2026-12-03T15:30:02Z,neuroroute,0.17.0,NeuroRoute,MIT,50909,Traffic controller for AI models — route each request to the right tier.
+2026-12-03T15:30:36Z,openqdata,0.3.0,Hans Buehler,PolyForm-Noncommercial-1.0.0,437883,Systematic access to cached quantitative market data for academic research
+2026-12-03T15:31:11Z,datainfra,0.7.1,AbigailWilliams1692 <alfred.xy1020@gmail.com>,MIT,244200,"One pipeline for every data source: transport, auth, paging and decoding behind a single interface"
+2026-12-03T15:34:27Z,agent-blackbox-cli,0.3.0,Puja Sridhar,MIT,217076,"Structured analytics for a single agent run, from the trace file it already writes. No SDK, no vendor, no model calls."
+2026-12-03T15:34:36Z,vana-pipecat,0.1.0,Chaitanya Kalluri,Apache-2.0,27818,"Send per-turn latency, transcripts and cost from any Pipecat voice bot to vAna, the open-source voice agent analytics app."
+2026-12-03T15:35:59Z,progress-cli,0.10.0,,Apache-2.0,71562,"Progress Platform operations CLI — install, back up, restore, and run a dev environment"
+2026-12-03T15:37:21Z,ledger-verify,0.1.0,Aben Consulting <info@aben.ch>,Apache-2.0,22859,"Tamper-evident hash-chain audit trail verifier: a tiny hash-chained append-only log, a verifier that names the first broken entry, and a crypto-shredding demo."
+2026-12-03T15:39:53Z,fastmcp-token-guard,0.1.1,CamiloDevPy,MIT,25082,ASGI authentication middleware for FastMCP servers
+2026-12-03T15:40:11Z,abt-core,0.0.1,GetYourGuide,Apache-2.0,3446655,Declarative markdown-driven agent framework with pluggable tools and MCP integrations
+2026-12-03T15:43:12Z,mettr,0.1.0,mettr,MIT,146620,"Live analytics for websites and SaaS products: mettr for Python, with Django, FastAPI, Starlette and Flask middleware"
+2026-12-03T15:49:40Z,coviso,0.0.1.dev0,,,2103,A new Python library currently under active development.
+2026-12-03T15:51:54Z,diotp,1.0.0,Diorbit Technologies LLP <otp-support@diorbit.com>,MIT,43573,Official Python client for the DiOTP OTP API: send and verify one-time passwords by SMS or WhatsApp.
+2026-12-03T15:53:34Z,ghostcaptcha,0.1.0,GhostCAPTCHA,UNLICENSED,12301,幽灵验证码服务端 SDK：校验票据、查用量、错误码翻译（fail-closed）
+2026-12-03T15:55:23Z,metaxy-world,0.3.0,Krino Matrix <support@krinomatrix.com>,Apache-2.0,20792,Python client for the Metaxy API: AI characters that remember you
+2026-12-03T15:55:33Z,tw-dashboard,0.1.0,Littlecommandcat,MIT,169475,Typed asynchronous Python client for the dashboard.tw API
+2026-12-03T15:55:54Z,jarbin-c-coding-style,2.0.0,NathanAMARAGGI <nathan.amaraggi@epitech.eu>,GPL-3.0-or-later,646994,"Check that C sources follow the Epitech C Coding Style (or your own rules), and fix the safe cases."
+2026-12-03T15:55:59Z,bria-workflow,0.1.0,Bria.ai,MIT,41494,"A lazy, chainable graph (DAG) over the Bria.ai Python SDK"
+2026-12-03T15:58:11Z,siopechat-backend,1.0.0,TahsinCr,GPL-3.0-only,153715,Pure-asyncio application backend for SiopeChat powered by WebAI Provider
+2026-12-03T15:58:36Z,qscope,1.3.0,Raunak Kumar Gupta,,873217,"QScope: Python quantum simulation, circuit debugging, QSVT, NISQ error mitigation, and QML toolkit (state-vector, MPS, stabilizer, density-matrix)."
+2026-12-03T15:58:38Z,torchdecide,0.1.0a1,The TorchDecide authors,Apache-2.0,5108840,Decisions at the speed of thought: an inference engine for decision models
+2026-12-03T16:03:51Z,blip-speedtest,0.2.0,Soumitri Pattnaik,MIT,62756,Zero-dependency terminal bandwidth & latency monitor
+2026-12-03T16:04:09Z,spm-client,0.2.0,"Veridical Tech, Inc.",LicenseRef-Proprietary,30107,"SPM client: evidence-gated memory (ingest, recall, read, receipts) and the compatible Gateway."
+2026-12-03T16:07:06Z,inv-k8s,0.1.0,INV-K8S,MIT,32690,Topology-aware invariant validator for Kubernetes manifests
+2026-12-03T16:09:00Z,controliux,0.1.0,controliux contributors,MIT,114717,"Lightweight, dependency-free Linux server monitoring agent: disk, CPU, RAM, GPU, network, logins and alerts via e-mail or webhook."
+2026-12-03T16:10:32Z,proofpig,0.0.1,ProofPig <security@blackmynt.com>,,2613,ProofPig — High-speed detection frontier model for blended agentic and legacy security.
+2026-12-03T16:11:39Z,can-they-work-it-out,0.1.0,Amanda Hattaway,MIT,133422,Check whether a data release lets readers reconstruct the small groups you meant to hide.
+2026-12-03T16:12:08Z,repostal,0.1.0.dev0,Ujjwal Singh Rao,MIT,16888,"Address parser: text in, labelled address parts out (ONNX Runtime on CPU)"
+2026-12-03T16:12:46Z,taudem-fast,0.1.1,,GPL-3.0-only,31385462,Fast Rust port of TauDEM terrain analysis and watershed delineation (taudem-fast executable)
+2026-12-03T16:13:24Z,reflection-method,0.3.0,Jochym,GPL-3.0-or-later,95486,Eclipsing binary minimum finder using the reflection method
+2026-12-03T16:17:48Z,fugu-ocr,0.1.0,,# Licence: Fugu OCR models and code (fugu-ai) You may use everything in this repository under **eit…,7081777,"OCR for PDFs and scans, built for financial documents. Small enough to self-host."
+2026-12-03T16:19:04Z,nw-kanseitou,0.2.1,,MIT,293748,ネットワーク・インフラ部署のための、OSS の合成フレームワーク
+2026-12-03T16:19:10Z,cinematicket-org-mcp,0.1.0,,MIT,90696,"Unofficial read-only MCP server for Cinematicket (cinematicket.org), Iran's cinema ticketing site: search movies, showtimes by city and cinema, seat availability, ratings, audience review digests, po…"
