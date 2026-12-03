@@ -1,0 +1,56 @@
+created_at,package,version,author,license,size,summary
+2026-12-03T13:57:01Z,mobe,0.0.0,Hyprial Tech,Apache-2.0,3503,"Placeholder for mobe, an AI-era network where humans and AI agents connect as equal beings. Not released on PyPI yet."
+2026-12-03T14:21:03Z,margin-fine-print,0.1.0,Waddah Ali,MIT,82287,"Reads a contract, lease, offer, or policy and puts plain-English notes in the margin."
+2026-12-03T14:21:25Z,margin-secret-leaks,0.1.0,Waddah Ali,MIT,54121,"Scans workspace files and git history for hardcoded secrets, API keys, private keys, and credentials."
+2026-12-03T14:22:02Z,furystream,1.0.0,Anežka Křenková <support@furystream.com>,MIT,23939,"Embed FuryStream videos and read your files, stats and balance from Python."
+2026-12-03T14:25:14Z,lawdiver,0.1.0,LawDiver <support@lawdiver.com>,MIT,16201,"Official Python SDK for the LawDiver Legal Research API — U.S. case law, statutes, cite-checking, tax, trademark, and immigration."
+2026-12-03T14:26:32Z,poc-harness,0.4.0,Artex09,MIT,184758,Scope-enforced AI-assisted web security testing with evidence capture and human approvals.
+2026-12-03T14:27:35Z,qaechi-batch,0.2.0,Taeyong Kang,Apache-2.0,122532,"Run qaechi document extraction over thousands of files: runs, progress, retries and reports."
+2026-12-03T14:27:50Z,prof-assistant-ibrahim-musa,0.1.0,Ibrahim Musa,MIT,4678,A CLI professor assistant for generating exams from a question bank
+2026-12-03T14:27:59Z,flowsdk-ffi,0.8.4,"""EMQ Technologies Co., Ltd."" <contact@emqx.io>",Apache-2.0,3472037,Python bindings for FlowSDK utilizing Uniffi
+2026-12-03T14:29:02Z,h2o-secure,0.0.0.dev0,,,2242,"H2O-3 Secure (placeholder, do not install)"
+2026-12-03T14:29:57Z,langchain-oathbreaker,0.1.0,"""Oathbreaker (Formacha LLC)"" <support@oathbreaker.ai>",MIT,64506,"LangChain chat model for Oathbreaker AI: abliterated GLM, DeepSeek and Kimi models through a prepaid, OpenAI-compatible API."
+2026-12-03T14:30:22Z,llama-index-llms-oathbreaker,0.1.0,"""Oathbreaker (Formacha LLC)"" <support@oathbreaker.ai>",MIT,51405,"LlamaIndex LLM for Oathbreaker AI: abliterated GLM, DeepSeek and Kimi models through a prepaid, OpenAI-compatible API."
+2026-12-03T14:35:00Z,truebound,0.1.0,,,186345,Check what a B2B software product sends to outside companies against its published subprocessor list.
+2026-12-03T14:35:38Z,mybridge-connect,0.1.0,myBridge,Proprietary,46327,Python SDK for myBridge Connect: Sign in with myBridge (OAuth 2 / OpenID Connect) and myBridge Meet for partner apps.
+2026-12-03T14:36:13Z,rspl,0.3.2,,MIT,7631,RSPL (redSBA's Programming Language) — простой язык для начинающих
+2026-12-03T14:37:18Z,fsl-lab,1.0.0,Manthan Singh,MIT,62471,"Full Stack Lab programs 1-16 (React, Node.js, MongoDB). Type: fsl 14"
+2026-12-03T14:37:52Z,bilby-batched,0.1.0,Osvaldo Gramaxo Freitas,"MIT License Copyright (c) 2026 Osvaldo Gramaxo Freitas Permission is hereby granted, free of charge…",43946,"Batched bilby gravitational-wave likelihoods in torch (CPU/GPU), with time, distance and orbital-phase marginalisation, for nessai and pocoMC"
+2026-12-03T14:39:56Z,pangolin-client,0.1.2,Simon Maillard <simon@ogesta.fr>,MIT,34967,Python client and CLI for the Pangolin Integration API
+2026-12-03T14:40:29Z,rhizotrace,0.1.1,Ritesh Chowdhry,MPL-2.0,6029775,2D root phenotyping from minirhizotron images: per-root traits and branching
+2026-12-03T14:40:40Z,devport-doctor,0.2.0,Jerome Prince <jeromeprince777@gmail.com>,MIT,177746,"Diagnose local development ports, processes, and connectivity issues with CLI and MCP support."
+2026-12-03T14:42:36Z,soundgen,1.7.0,blal1,,10751180,"Procedural and physically informed sound synthesis: DSP, modal bodies, waveguides, particles, fluids, voices, environments and acoustics."
+2026-12-03T14:43:05Z,vicecut,0.1.0,"""Khang Q. Bui"" <khangbuiquoc203@gmail.com>",MIT,20579718,"Self-hosted tool for the Vietnamese market: finds GTA 6 moments from Vietnamese YouTube livestreams, renders 9:16 captioned clips and can publish them to TikTok."
+2026-12-03T14:44:25Z,livingproof-evaluator-run,1.13.0,,Apache-2.0,96318,Evaluates run infrastructure and evidence suitability for judging robot capabilities.
+2026-12-03T14:45:07Z,everycode,1.0.0,Everycode contributors,MIT,54449,A friendly collection of everyday Python helper commands
+2026-12-03T14:46:51Z,nats-service,0.1.0,Casper Beyer,MIT,16041,NATS service framework for Python (ADR-32)
+2026-12-03T14:47:02Z,keypadml,0.3.2,Said Ohamouddou,Apache-2.0,3062979,"Run and benchmark PyTorch CNNs on old Java ME feature phones: export to a .jar, run it on the phone, check it against PyTorch."
+2026-12-03T14:48:29Z,scalable-htr,0.1.0,"Adrián Carrascosa, Mariona Coll Ardanuy",MIT,874191,"Line segmentation, transcription and reading-order pipeline for historical manuscripts, built on Kraken"
+2026-12-03T14:53:15Z,kiwi-source-locator-obs-plugin,11.1.29,Marcus Schäfer,GPL-3.0-or-later,36036,KIWI - Source locator plugin for the Open Build Service
+2026-12-03T14:53:39Z,livingproof-unitree-go1,2.4.0,,Apache-2.0,248211,"Unitree Go1 robot package: pinned model, published controller and configuration profiles"
+2026-12-03T14:53:51Z,archlens-ml,0.1.0,Akshat Porwal,MIT,6526921,"Local-first visual analyzer, profiler, paper-figure generator and bidirectional editor for PyTorch architectures."
+2026-12-03T14:55:21Z,samannot,0.6.0,Gergely Dinya,MIT,,"A memory-efficient, local interactive video instance segmentation annotation tool based on SAM 2"
+2026-12-03T14:55:40Z,easye4-python,1.0.1,Dennis Ulijn,MIT,37606,Python interface for the Eaton easyE4 JSON API
+2026-12-03T14:56:15Z,urml-lerobot-runtime,0.5.5,URML Maintainers,BUSL-1.1,88989,"LeRobot arms for URML, starting with the SO-101: inverse kinematics, zero ROS."
+2026-12-03T14:56:18Z,urml-os,0.5.5,URML Maintainers,BUSL-1.1,191947,URML OS: a robot substrate where no command reaches a motor without an accepted URML verdict. No ROS.
+2026-12-03T14:57:07Z,judge-calibrate,0.1.0,erich-w,MIT,194568,"How much should you trust your LLM-as-judge? Agreement with humans vs the human ceiling, bias probes, and a one-page Judge Card."
+2026-12-03T14:57:16Z,ras-commander-fast-mesh,0.1.0,,MIT,13000980,Standalone Rust mesh generation engine for HEC-RAS 7.x 2D flow areas (research stage)
+2026-12-03T15:01:24Z,cad3d-ir-fusion,0.1.0,neka-nat,MIT,62979,Autodesk Fusion design (F3D / F3Z) importer for cad3d-ir through buildf3d and cq-acis
+2026-12-03T15:03:05Z,pion-reader,2.0.0,"Sam Green, Jonathan Mackey, Arun Mathew",BSD-3-Clause,65531,Read and plot the Silo snapshot files of the PION (radiation-)MHD code
+2026-12-03T15:03:25Z,unity-ui-agent-mcp,0.3.0,Marc Agüera Garcia <magueracoras@gmail.com>,MIT,187744,MCP server that lets AI agents build and inspect uGUI layouts in the Unity Editor.
+2026-12-03T15:04:13Z,greenshadow,1.2.2,"Jose Manuel Broto, Gerard Mor",EUPL-1.2,1290345,Python library for environmental shading analysis using LiDAR data and hillshade algorithms with maximum detail for rural and urban areas.
+2026-12-03T15:05:41Z,py-intl-temporal,0.2.0,FormatJS Team,BSD-3-Clause,3776005,"TC39 Temporal date, time, duration, calendar, and time-zone primitives backed by FormatJS Rust"
+2026-12-03T15:05:42Z,pgchangeling,0.2.0,Pushkal Gupta,Apache-2.0,197912,"Prove a port behaves like the original: record real calls, replay them on the new code, group what differs."
+2026-12-03T15:06:38Z,knowapi-langchain,0.1.0,,MIT,7567,"Official records for AI agents, with the source on every answer. KnowAPI tools for LangChain and LangGraph."
+2026-12-03T15:06:42Z,kd-migrate,0.1.0,Robert Trad,MIT,15250,Declarative PostgreSQL schema migrations: diff a live database against a schema.sql file and apply the changes
+2026-12-03T15:08:31Z,conrich2,1.0.0.dev0,Leo Wu,MIT,124003,Unofficial pure Python client for the Concords Securities / Futures trading API (not released by Concords).
+2026-12-03T15:08:59Z,shushu-open-api,0.1.0,,,5144,Python client for the Shushu Open Platform API
+2026-12-03T15:09:25Z,rocket-compiler,0.1.0,,Apache-2.0 WITH LLVM-exception,94407352,IREE model compiler with the Rockchip RK3588 NPU (Rocket) target
+2026-12-03T15:12:59Z,duotape,0.1.0,Zvi Baratz,Apache-2.0,758984,"Start-anytime local meeting recorder for Linux: one toggle, separate speaker tracks, local transcripts"
+2026-12-03T15:15:44Z,swissdocai-mcp,0.1.0,SwissDocAI,Apache-2.0,43476,"MCP server for SwissDocAI: OCR, classification, extraction, layout and redaction of local documents, processed in Switzerland"
+2026-12-03T15:18:23Z,django-tasks-db-pool,0.0.2,tcely,BSD-3-Clause,46782,"A multi-process, multi-threaded worker pool for django-tasks-db"
+2026-12-03T15:18:50Z,afhamxproxies,1.0.0,,,15755,"Official Python SDK for AfhamXProxies (Residential, Mobile, and Datacenter proxy routing)."
+2026-12-03T15:19:09Z,farzin-utils,0.1.0,CIL57 ML Lab,MIT,23620,Standalone Python source programs and study helper for CIL57 Machine Learning Lab (Programs 07-12).
+2026-12-03T15:20:12Z,otm33a,0.1.0,Dominik Brunner,MIT,39127,Python implementation of the US EPA OTM 33A Point Source Gaussian method
+2026-12-03T15:21:36Z,recsys-audit,0.1.1,erich-w,MIT,213957,Audit sequential recommender evaluation setups for common methodological pitfalls.
+2026-12-03T15:21:44Z,lazystr,1.0.0,Tomas Roun <tomas.roun8@gmail.com>,MIT,21164,Lazy strings for Python

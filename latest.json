@@ -1,13 +1,13 @@
 {
   "list": {
-    "count": 54,
-    "from": "2026-12-03T13:20:49.214963Z",
-    "path": "data/new-packages-2026-12-03T14-19-22-272568Z.csv",
-    "to": "2026-12-03T14:19:22.272568Z"
+    "count": 55,
+    "from": "2026-12-03T14:19:22.272568Z",
+    "path": "data/new-packages-2026-12-03T15-22-37-217523Z.csv",
+    "to": "2026-12-03T15:22:37.217523Z"
   },
   "pending": [
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-03T12:16:46Z",
       "package": "BolMcp",
       "since": "2026-12-03T11:21:06.733597Z",
@@ -15,6 +15,20 @@
     },
     {
       "attempts": 1,
+      "created_at": "2026-12-03T15:15:13Z",
+      "package": "data-infrastructure",
+      "since": "2026-12-03T14:19:22.272568Z",
+      "version": null
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-03T15:22:23Z",
+      "package": "epc_CAT",
+      "since": "2026-12-03T14:19:22.272568Z",
+      "version": null
+    },
+    {
+      "attempts": 2,
       "created_at": "2026-12-03T14:15:55Z",
       "package": "execution-plane",
       "since": "2026-12-03T13:20:49.214963Z",
@@ -22,13 +36,13 @@
     },
     {
       "attempts": 1,
-      "created_at": "2026-12-03T13:57:01Z",
-      "package": "mobe",
-      "since": "2026-12-03T13:20:49.214963Z",
+      "created_at": "2026-12-03T15:22:36Z",
+      "package": "noveltoc",
+      "since": "2026-12-03T14:19:22.272568Z",
       "version": null
     }
   ],
-  "serial": 44533183,
+  "serial": 44536077,
   "source_truncated": false,
-  "window": "2026-12-03T14:19:22.272568Z"
+  "window": "2026-12-03T15:22:37.217523Z"
 }
