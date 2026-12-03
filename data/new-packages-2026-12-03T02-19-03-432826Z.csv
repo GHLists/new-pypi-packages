@@ -1,0 +1,34 @@
+created_at,package,version,author,license,size,summary
+2026-12-02T22:03:47Z,openhound-aws,0.5.0,"""jdreijer@specterops.io"" <jdreijer@specterops.io>",,6048947,OpenGraph collector for AWS using OpenHound
+2026-12-03T01:19:50Z,pre-commit-manager,0.2.0,David Völgyes,BSD-3-Clause,109010,"Assemble .pre-commit-config.yaml from layered central, project, and local hook directories"
+2026-12-03T01:20:03Z,burundi-m,1.0.1,Blixy4,CC-BY-3.0-IGO,42981,"Burundi provinces, communes, zones, collines and quartiers: find a place by name or GPS position."
+2026-12-03T01:21:47Z,streamlit-datacircle,0.1.1,,MIT,21912,Datacircle's open API in Streamlit apps: find the best go-to-market (GTM) APIs
+2026-12-03T01:23:52Z,qm-graph-featurizer,0.1.0,"""Carlos A. Ortiz-Mahecha"" <carlos.mahecha@tuhh.de>, ""Carlos A. Ortiz-Mahecha"" <ortizmahecha@proton.…",AGPL-3.0-or-later,52327,"Graph features of interacting amino-acid pairs from their structures and the ETDAC matrices of X-ray absorption calculations, written in HDF5 for graph neural networks"
+2026-12-03T01:27:02Z,noise-gating,0.2.0,James Marcus Hughes,MIT,4662485,Noise gating of image sequences (DeForest 2017) with a fast Rust backend
+2026-12-03T01:28:16Z,zeebra,0.4.0a1,,MIT,25537763,"Gröbner bases and polynomial system solving over finite fields, including BN254 and BLS12-381"
+2026-12-03T01:32:31Z,aipass-prax,0.0.1,AIPass,MIT,2168,"Reserved for the AIPass project: prax, as a standalone package. Code arrives with 0.1.0."
+2026-12-03T01:33:19Z,aortamesh,0.1.1,Brandon Hardy,,47044,"Package to create patient-specific fluid meshes for healthy aortas using exports from 3D Slicer. Note that anything topologically homeomorphic to a healthy aorta is supported (coarctation, aneurysm,…"
+2026-12-03T01:33:34Z,milkflow,0.1.0,André Leite <leite@castlab.org>,MIT OR Apache-2.0,9198640,"Simplified flow maps in the style of a metro map: aggregate, filter, route origin-destination flows through shared corridors, draw SVG"
+2026-12-03T01:34:51Z,kirby-arsenal,0.1.0,,MIT,40978,"Real modern and frontier weapons and armor for HERO System 6E, every number derived by a stated rule."
+2026-12-03T01:35:35Z,d3v3,0.1.0,,,14089,"Library used inside the D3V3 Playground notebooks to explore data, validate and submit models"
+2026-12-03T01:39:05Z,bolanossa,7.5.1,André Arruda <kazzttor@gmail.com>,MIT,298055,"Scrape, enrich, and publish football championship data (Bola Nossa)."
+2026-12-03T01:41:05Z,tracine-eval-kit,0.3.0,Anthony Ledesma,Apache-2.0,62612,"Did the eval get better, or is that noise? Welch's and paired t-tests, exact power analysis, and a verdict CLI that says 'can't tell yet' when the data can't support a call. Beta."
+2026-12-03T01:41:23Z,jfiles,0.1.0,,MIT,32838,"Read jBASE hashed files (J3, J4, JP and JR) without jBASE"
+2026-12-03T01:41:41Z,opticflow,0.1.1,Farhan Sayed,MIT,83406,"Watch one device's network flows live in the terminal, from flow snapshots, with an optional capture of that device."
+2026-12-03T01:43:20Z,acps-scenario-buddy,1.0.0,ACPs Scenario Buddy Engineering,MIT,83088,"An ACPs multi-agent companion for real-world English. A scenario NPC (waiter, hotel receptionist, doctor, passer-by) role-plays immersive dialogue; a Guide Agent supplies idiomatic rescue phrases the…"
+2026-12-03T01:44:05Z,xubin-duyi-utils,0.1.3,,,7417,一个用于学习 Python 公共库构建和发布的示例工程
+2026-12-03T01:50:03Z,python-rekor-monitor-juj2005,0.1.0,Asia95,MIT,15602,Command-line tool that verifies entries in the Sigstore Rekor transparency log
+2026-12-03T01:50:05Z,genomescope-py,0.1.0,h4444433333 <h4444433333@163.com>,Apache-2.0,36434,Robust Python rewrite of GenomeScope v1 with auto-ploidy detection and anomaly diagnostics
+2026-12-03T01:51:40Z,benchdog,0.1.0,Joe Gaudet <joe@joegaudet.com>,MIT,94554,"Feature flags for Python: gates, rollouts, variants and audit."
+2026-12-03T01:51:44Z,benchdog-django,0.1.0,Joe Gaudet <joe@joegaudet.com>,MIT,823698,"Feature flags for Django: the Benchdog app, admin API, dashboard and template tags."
+2026-12-03T01:53:15Z,baozi3d,0.1.0,Mingzhen Zhuang <superfrankie621@gmail.com>,MIT OR Apache-2.0,22859169,"Import, condition, evaluate, and export 3D assets with Baozi"
+2026-12-03T01:54:13Z,cool-helper-protocol,0.0.0,STRITZ,Proprietary,730,Name reserved for an internal STRITZ package. Not installable.
+2026-12-03T01:54:23Z,prefdiff,0.3.0,Mate Jojua,MIT,19881927,Find exact preference reversals between dataset revisions.
+2026-12-03T01:56:36Z,turnstile-select,0.1.0,,,24031,Run only the tests a pull request can affect. pytest plugin and map builder for Turnstile Select.
+2026-12-03T01:56:55Z,onceover-kumo,0.1.0,,MIT,190624969,In-process Kumo Tabular anomaly scoring for Polars DataFrames
+2026-12-03T02:13:05Z,osrsclans,1.15.1,,MIT,1000238,"A typed client for the OSRS Clans public API and Clan Owner API: the clan directory, the forums, the game cache data and images, Loot Rates and the clan token routes."
+2026-12-03T02:14:08Z,simputils-basics,0.2.1,PandaHugMonster,MIT,15510,Just some basic entities and helpers
+2026-12-03T02:14:33Z,colab-dev,0.1.0,Boffee,Apache-2.0,70161,"Turn Google Colab runtimes into seamless, local-feeling dev environments for humans and coding agents."
+2026-12-03T02:14:41Z,winfetch-win,0.2.0,,MIT,9172,Neofetch para Windows: detecta Windows 7/10/11 y dibuja su logo con los colores de esa version
+2026-12-03T02:17:09Z,ucloud-managed-agents,1.0.0a1,,Proprietary,560006,Generated Managed Agents Python SDK
+2026-12-03T02:18:05Z,integrity-web-gate,0.2.0,Integrity Web Gate Contributors,MIT,290293,"The Safe 3-Tier Web Driver & Execution Firewall MCP for AI Agents, DevOps & Legacy Web UIs"

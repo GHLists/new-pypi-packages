@@ -1,34 +1,34 @@
 {
   "list": {
-    "count": 16,
-    "from": "2026-12-03T00:19:46.031629Z",
-    "path": "data/new-packages-2026-12-03T01-19-33-763622Z.csv",
-    "to": "2026-12-03T01:19:33.763622Z"
+    "count": 33,
+    "from": "2026-12-03T01:19:33.763622Z",
+    "path": "data/new-packages-2026-12-03T02-19-03-432826Z.csv",
+    "to": "2026-12-03T02:19:03.432826Z"
   },
   "pending": [
     {
-      "attempts": 4,
-      "created_at": "2026-12-02T21:35:21Z",
-      "package": "FirePFN",
-      "since": "2026-12-02T21:19:30.711476Z",
-      "version": "1.0.0.dev0"
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-02T22:03:47Z",
-      "package": "openhound-aws",
-      "since": "2026-12-02T21:19:30.711476Z",
+      "attempts": 1,
+      "created_at": "2026-12-03T01:54:11Z",
+      "package": "CumulOps",
+      "since": "2026-12-03T01:19:33.763622Z",
       "version": null
     },
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-02T22:41:09Z",
       "package": "symphony-server",
       "since": "2026-12-02T22:20:22.191069Z",
       "version": null
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-03T01:33:53Z",
+      "package": "watchlight-langchain",
+      "since": "2026-12-03T01:19:33.763622Z",
+      "version": null
     }
   ],
-  "serial": 44506291,
+  "serial": 44508062,
   "source_truncated": false,
-  "window": "2026-12-03T01:19:33.763622Z"
+  "window": "2026-12-03T02:19:03.432826Z"
 }
