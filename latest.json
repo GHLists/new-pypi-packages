@@ -1,12 +1,27 @@
 {
   "list": {
-    "count": 47,
-    "from": "2026-12-03T08:19:00.260018Z",
-    "path": "data/new-packages-2026-12-03T09-20-16-257883Z.csv",
-    "to": "2026-12-03T09:20:16.257883Z"
+    "count": 39,
+    "from": "2026-12-03T09:20:16.257883Z",
+    "path": "data/new-packages-2026-12-03T10-20-26-699998Z.csv",
+    "to": "2026-12-03T10:20:26.699998Z"
   },
-  "pending": [],
-  "serial": 44520854,
+  "pending": [
+    {
+      "attempts": 1,
+      "created_at": "2026-12-03T10:08:11Z",
+      "package": "adaptive-local",
+      "since": "2026-12-03T09:20:16.257883Z",
+      "version": null
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-03T10:00:35Z",
+      "package": "update-packages",
+      "since": "2026-12-03T09:20:16.257883Z",
+      "version": "1.0.1"
+    }
+  ],
+  "serial": 44523462,
   "source_truncated": false,
-  "window": "2026-12-03T09:20:16.257883Z"
+  "window": "2026-12-03T10:20:26.699998Z"
 }

@@ -1,0 +1,40 @@
+created_at,package,version,author,license,size,summary
+2026-12-03T09:27:43Z,paperbrief,0.1.0,Kanav Gupta <kanav@nus.edu.sg>,Apache-2.0,166258,"Daily AI briefs of new research papers from journals, arXiv, bioRxiv and more, for any field."
+2026-12-03T09:30:55Z,subrng,0.1.0,kdqed,,4086,List subdomains from Google's index by recursive negation
+2026-12-03T09:32:07Z,slopthreshold,2.1.0.dev23,Hassan Mohamed Ragai,MIT,225859,"SlopThreshold - the threshold slop doesn't cross. zh CLI: style-guide tag validation, package health gate, Sonar drift and metrics for the ZhEaIsNsAaBn house rules."
+2026-12-03T09:32:32Z,zheaisnsaabn,2.1.0.dev23,Hassan Mohamed Ragai,MIT,3526,"ZhEaIsNsAaBn - house tools for .NET and frontend development. Meta-package: installs SlopThreshold, the code-quality enforcement system."
+2026-12-03T09:32:40Z,abyss-db-cli,0.1.0,Brown Beckley <brownbeckley94@gmail.com>,MIT,20844620,Command-line interface for querying the ABYSS Acinetobacter baumannii genomic surveillance database
+2026-12-03T09:32:54Z,study-emotion-guide,1.0.1,study-emotion-guide,MIT,12645,学习情绪与学习陪伴 Agent：情绪 Agent 感知刷题焦虑/厌学烦躁并跟进状态波动；陪伴 Agent 不催进度，先共情安抚，再调整计划、拆分任务，按波动切换鼓励节奏。
+2026-12-03T09:35:30Z,jq-docs-mcp,2.0.0,Jimmer <130927472+jimmer-code@users.noreply.github.com>,MIT,5188414,聚宽（JoinQuant）公开 API 文档 MCP Server — 覆盖 20 个公开文档页、参数默认值、未来函数与避坑提示、数据表字段反查，零登录依赖
+2026-12-03T09:38:36Z,tensorload,0.1.0,,MIT,82146,"Load GGUF, safetensors, PyTorch (.pt) and NumPy (.npz) weights, download from Hugging Face, and run LLaMA-family models with a pure-NumPy engine."
+2026-12-03T09:39:23Z,cc-ghostty,0.1.0,Toilal,MIT,239805,"Claude Code in Ghostty: restore crashed sessions as tabs, one repository per session"
+2026-12-03T09:40:27Z,jwtscope,1.0.0,Dejan Gregor,MIT,421543,"Decode, inspect and verify JSON Web Tokens from the command line or an MCP client."
+2026-12-03T09:41:07Z,janpa-py,0.1.0,JANPA contributors,MIT,174562,Python rewrite of JANPA: Natural Population Analysis and electronic structure tools
+2026-12-03T09:41:53Z,radvinshad,1.2.0,radvin,MIT,1021617,Self-contained Shad client (Telethon-like API) + attendance
+2026-12-03T09:48:56Z,richview-charts,0.1.0,,MIT,45007510,Build and display RichView charts from Python.
+2026-12-03T09:49:48Z,operational-event-insights-mcp-server,1.0.0,Operational Event Insights MCP Team,MIT-0,77239,Read-only sample MCP server for querying AWS Health events and service status
+2026-12-03T09:49:57Z,work-burnout-care,1.0.1,work-burnout-care,MIT,13958,职场压力与职场疏导 Agent：压力 Agent 捕捉加班/任务堆积的疲惫与自我否定、监测压力趋势；疏导 Agent 梳理优先级、区分可拒绝事项、给温和话术、建立工作边界，缓解职业倦怠。
+2026-12-03T09:53:31Z,toolframe-graph-relate,0.1.1,byfb <62798989+byfb@users.noreply.github.com>,,268886,Persistent local graph storage for Toolframe plugins using Relate and parameterized Cypher
+2026-12-03T09:57:03Z,pyinfra-gitlab-kit,0.1.1,Simon Maillard <simon@ogesta.fr>,MIT,39072,"GitLab automation with pyinfra — runners, CI variables, protected branches, deploy tokens"
+2026-12-03T09:57:37Z,cautionum-domains-state,0.0.0,,,2223,Name reserved by Luzern Risk. Not distributed on PyPI.
+2026-12-03T09:57:41Z,qazaq-tili,1.0.0,Azamat Tugelbay <tugelbaev.1997@gmail.com>,"MIT License Copyright (c) 2026 Azamat Tugelbay Permission is hereby granted, free of charge, to any…",20289,"Kazakh language utility for inflecting, detecting, and matching grammatical cases (septik) and plurals (koptik)."
+2026-12-03T09:57:53Z,cautionum-domains-types,0.0.0,,,2220,Name reserved by Luzern Risk. Not distributed on PyPI.
+2026-12-03T09:57:59Z,mntr,0.2.0,Idhant Gulati,MIT,1144970,"Activation capture from a running vLLM server, monitors over it, and a hub that streams their verdicts"
+2026-12-03T09:58:09Z,cautionum-graphql,0.0.0,,,2168,Name reserved by Luzern Risk. Not distributed on PyPI.
+2026-12-03T09:58:19Z,cautionum-mcp-apps,0.0.0,,,2172,Name reserved by Luzern Risk. Not distributed on PyPI.
+2026-12-03T09:59:48Z,intent-classify,0.2.1,Shubhankar Saket,Apache-2.0,194106,"Conversation-aware intent classification, guardrails and query planning for LLM assistants. Intents in YAML, evals built in."
+2026-12-03T09:59:51Z,spinseed,0.1.0,Paulina Duda,BSD-3-Clause,18173,"Small, reproducible 1D Lorentzian spectrum demos with CSV and SVG export"
+2026-12-03T09:59:52Z,invariex,0.1.0,sudo-py-dev,Apache-2.0,683582,"An open-source neurosymbolic bug hunter: infer intent, model it, bounded-check it, and prove every finding with a real failing test."
+2026-12-03T10:00:08Z,leastward,0.0.1,,Apache-2.0,1982,Placeholder for Leastward; no code yet
+2026-12-03T10:00:10Z,leastward-gateway,0.0.1,,Apache-2.0,2075,Placeholder for Leastward; no code yet
+2026-12-03T10:00:12Z,leastward-issuer,0.0.1,,Apache-2.0,2063,Placeholder for Leastward; no code yet
+2026-12-03T10:00:23Z,aiostreamsdk,0.1.0,nyxdis,MIT,149201,"Async client for the local HTTP API of StreamUnlimited StreamSDK audio devices (Teufel, Fosi, VSSL, Arcam, ...)"
+2026-12-03T10:02:45Z,qs3n,0.1.0,Phi Hung,LicenseRef-QS3N-Proprietary,56759934,"Quantum Selective State-Space Networks: PyTorch/CUDA recurrent quantum layers, hardware noise simulators, OpenQASM 3.0 compilation, and benchmark suites"
+2026-12-03T10:07:59Z,dls-rga-process-tool,1.0.0b1,Lee Hudson <lee.hudson@diamond.ac.uk>,Apache-2.0,166868,Tool for scanning RGAs
+2026-12-03T10:09:20Z,eliana-asr,1.0.0,Nguyen Nhat Hoang,CC-BY-NC-SA-4.0,76382,"Eliana-ASR: Vietnamese speech recognition, offline and live streaming with one set of weights"
+2026-12-03T10:10:22Z,pygnmi-ng,0.10.0,Anton Karneliuk <anton@karneliuk.com>,BSD-3-Clause,110465,Pure Python gNMI client to manage network functions and collect telemetry. Maintained successor to pygnmi.
+2026-12-03T10:10:59Z,pqguard,0.1.0,Samir Baladi,CC-BY-4.0,2258560,A Measurement-Driven Research Framework for Post-Quantum Cryptographic Transition
+2026-12-03T10:11:36Z,py-erp-bridge,0.1.0,py-erp-bridge contributors,MIT,252118,"One typed, async-first Python SDK for ten ERP systems"
+2026-12-03T10:13:15Z,pg-language-integrated,0.3.0rc2,,,525924,PG semantic programming language and integrated SDK (community preview)
+2026-12-03T10:13:35Z,docler-rs,0.1.1,,MIT,93444329,"Async Python bindings for docler document conversion with real page, slide, and sheet boundaries"
+2026-12-03T10:15:10Z,layerdistill-kit,0.3.1,Sivatech24,MIT,178663,"Distil attention layers of open LLMs into Mamba (SSM) layers: crash-safe CLI trainer for NVIDIA, AMD, Intel and Apple GPUs"
