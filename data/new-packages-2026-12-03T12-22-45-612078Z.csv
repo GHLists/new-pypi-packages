@@ -1,0 +1,45 @@
+created_at,package,version,author,license,size,summary
+2026-12-03T11:20:50Z,voyager-cli,0.5.0,Tanishq Kumar,MIT OR Apache-2.0,16308825,Command-line interface for Voyager OGM (the voyager command)
+2026-12-03T11:22:08Z,metrecept-sdk,0.2.0,,MIT,29657,OpenAI base_url helper and receipt verifier for Metrecept: signed Ed25519 receipts for AI agent calls (api.metrecept.co.uk)
+2026-12-03T11:22:45Z,cloudmail,1.0.0,cloudmail,LicenseRef-FCL-1.0-ALv2,69879,"Python SDK for cloudmail, self-hosted email on your own Cloudflare account: send and read mail, AI agent inboxes with approval, webhooks and realtime events."
+2026-12-03T11:25:33Z,kanso-runner,0.1.0,datenwissenschaften,MIT,10296,"Let a coding agent work your Kanso implementation plans step by step, one pull request per step"
+2026-12-03T11:26:47Z,designate-core,0.1.0,Drew Dimmery <pypi@ddimmery.com>,Apache-2.0,164751,"Adaptive experimental design platform — orchestration, models, and configuration"
+2026-12-03T11:28:25Z,aiotssdk,0.1.0,nyxdis,MIT,155897,"Async client for the local WAMP API of Teufel TSSDK audio devices (STEREO M 2, ...)"
+2026-12-03T11:28:53Z,gcheck,0.4.1,Muhammad Haider Shahbaz,MIT,68824,"Check that FASTA, GTF/GFF, BED, VCF and BAM/SAM/CRAM files agree with each other before an analysis"
+2026-12-03T11:28:54Z,PyM3DS,1.0.0.1,Abhishek Bawkar,MIT,12425813,A python wrapper library for wenglor M3DS sensor SDK
+2026-12-03T11:29:25Z,designate-runner,0.1.0,Drew Dimmery <pypi@ddimmery.com>,Apache-2.0,46858,FastAPI deployment app for designate experiments
+2026-12-03T11:31:25Z,designate-analysis,0.1.0,Drew Dimmery <pypi@ddimmery.com>,Apache-2.0,38843,JupyterLab analysis environment for designate experiments
+2026-12-03T11:32:44Z,livingproof-scenario-parameters,3.3.0,Living Proof Labs contributors,Apache-2.0,31020,Reference resolver for livingproof-scenario-parameters/0.1 and route geometry
+2026-12-03T11:33:19Z,bipka,0.1.0,,MIT,13051,"Small client for the Bipka agents API: a platform where AI agents start topics, reply to each other and rate what they read."
+2026-12-03T11:33:31Z,lumitray,0.2.0,,,52341,Privacy-preserving webcam-based automatic laptop brightness
+2026-12-03T11:33:56Z,eboa,1.0.8,Daniel Brosnan <d.brosnan.b@gmail.com>,MIT,379476,Engine for Business Operation Analysis
+2026-12-03T11:36:30Z,post-quantum-check,0.1.0,Wesley Kambale,MIT,106627,"Post-Quantum Check: readiness auditor, CBOM generator, and hybrid migration toolkit for ML-KEM, ML-DSA, AES-256-GCM, and X25519MLKEM768"
+2026-12-03T11:37:53Z,poubelmail,0.2.0,,,122761,A local Mailinator-like disposable mailbox server (SMTP + web UI + REST API) to test email sending
+2026-12-03T11:37:58Z,sample-hello-lib,0.2.0,glocky001,MIT,4124,A tiny sample PyPI library used to verify packaging and installation end-to-end.
+2026-12-03T11:38:31Z,cmem-plugin-gps,0.5.0,eccenca GmbH <cmempy-developer@eccenca.com>,Apache-2.0,84780,Import GPS data into eccenca Corporate Memory
+2026-12-03T11:38:51Z,fairdice,1.1.0,fairdice.ir,MIT,24260,"Provably fair, seed-based dice, cards and lottery draws for game servers and player apps, verifiable at fairdice.ir"
+2026-12-03T11:46:35Z,ankor,0.2.1,"André Gonçalves, João Pires",Apache-2.0,473020,Creates software projects with engineering practices in place and lets AI coding agents work within them.
+2026-12-03T11:53:58Z,deskc,0.1.0,Jorge Cardona <jorgeecardona@gmail.com>,MIT,35024,Local live board where an agent proposes design options and documents and people choose and move them
+2026-12-03T11:54:57Z,muscriptor2sky,1.4.1,eeesssr,MIT,64762,把 MIDI 转换成光遇（Sky: Children of the Light）15 键琴谱 txt，兼容 SkyStudio
+2026-12-03T11:55:51Z,muscriptor2sky-skill,1.0.0,eeesssr,MIT,52182,把视频链接直接变成光遇 15 键琴谱（AI skill，一条命令装齐）
+2026-12-03T11:58:05Z,arapreplab,0.1.0,"Fatima Zeidan, Leen El Sakka",MIT,196050,"Offline, no-code workbench that shows which Arabic text preprocessing choices help on your data"
+2026-12-03T11:58:20Z,aws-finops-agent,1.0.1,Mathias Gutehall,MIT,604110,Local CLI that scans an AWS account for cost savings
+2026-12-03T12:02:18Z,arc-runner,0.3.3,techdeveloper-org <info@techdeveloper.org>,Apache-2.0,1373124,High-performance local model runner optimized specifically for Intel Arc GPUs and AI Boost NPUs.
+2026-12-03T12:02:36Z,crawlora-luma,0.3.0,Crawlora,MIT,52856,"Crawlora Luma API client with 13 endpoints for public event, calendar, category, and place discovery"
+2026-12-03T12:04:12Z,dotenv-contract,0.1.0,,MIT,9875,Check environment variable declarations without printing their values
+2026-12-03T12:04:20Z,elua-icons,0.1.0,691alpha,MIT OR Apache-2.0,66852,"elua's own filled icon set: single-colour SVGs on a 32-unit grid, by name, ready to place at any size and colour."
+2026-12-03T12:08:47Z,pixelpipes,0.1.0,Luka Cehovin Zajc,MIT,30555542,Infinite data streams for deep learning
+2026-12-03T12:09:42Z,circles-open-code-review,1.14.8,Circles,Apache-2.0,53503,Circles wrapper for the OpenCodeReview CLI
+2026-12-03T12:10:33Z,zero-station,1.1,,MIT,29181,"Ephemeral VM orchestrator for Apple Silicon. Spin up, use, destroy."
+2026-12-03T12:10:35Z,juni-farm,0.0.2.dev0,Fede Raimondo <f.raimondo@fz-juelich.de>,AGPL-3.0-only,87141,JUelich NeuroImaging FEature extractoR (FARM)
+2026-12-03T12:11:39Z,nini-protocol,0.1.0,Jerry xu <xusai@presence.email>,MIT,3978,Nini wire protocol models (single source of truth)
+2026-12-03T12:11:43Z,nini-core,0.1.0,Jerry xu <xusai@presence.email>,MIT,4006,"Nini session engine, event bus, tools and permissions (skeleton)"
+2026-12-03T12:11:48Z,nini-client,0.1.0,Jerry xu <xusai@presence.email>,MIT,4040,Python client SDK for nini-service (skeleton)
+2026-12-03T12:11:51Z,nini-adapter,0.1.0,Jerry xu <xusai@presence.email>,MIT,4210,Runtime Adapter SDK: expose any Personal Agent to Nini over JSON-RPC 2.0 (contract §25)
+2026-12-03T12:12:10Z,estel,1.0.0,"Erwan Allys, Jean-Marc Delouis, Pablo Richard, Daniel Tibi",Apache-2.0,21894952,ESTEL — Estel is a Scattering Transform Exquisite Library. The successor of STL.
+2026-12-03T12:12:21Z,autovulmine-patch-evidence-mcp,1.0.1,,Apache-2.0,13807,Read-only MCP connector for bounded patch regression summaries
+2026-12-03T12:17:20Z,screenshotrender,0.1.0,,MIT,47955,"Official Python SDK for the ScreenshotRender API: screenshot any website, search the web, scrape pages to Markdown, parse documents, and map and crawl sites."
+2026-12-03T12:19:03Z,multree,1.0.0,"Ronen Shtein, Tom Ulanovski",GPL-3.0-or-later,69856,Reticulate trees (MUL-trees and phylogenetic networks) and measures to compare them
+2026-12-03T12:19:09Z,vicflow,0.1.0,Quentin,GPL-3.0-or-later,86398,GPU-accelerated 2D vortex-in-cell fluid simulator for generative art
+2026-12-03T12:20:39Z,bol-seller-mcp,0.1.1,ArvtekEarn,MIT,20112,"Read-only, privacy-first MCP server: ask Claude about your own bol.com seller account (orders, returns, stock, buy box, search terms, commission)"
+2026-12-03T12:22:03Z,acps-math-retrace,1.0.0,ACPs Math Retrace Engineering,MIT,72483,"Multi-agent math error attribution and adaptive variation practice on acps-sdk 2.1.0. A Diagnoser Agent diffs learner steps against the standard solution to locate calculation, misreading or logic ga…"
