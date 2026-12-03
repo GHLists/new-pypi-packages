@@ -1,13 +1,13 @@
 {
   "list": {
-    "count": 28,
-    "from": "2026-12-02T23:20:51.948262Z",
-    "path": "data/new-packages-2026-12-03T00-19-46-031629Z.csv",
-    "to": "2026-12-03T00:19:46.031629Z"
+    "count": 16,
+    "from": "2026-12-03T00:19:46.031629Z",
+    "path": "data/new-packages-2026-12-03T01-19-33-763622Z.csv",
+    "to": "2026-12-03T01:19:33.763622Z"
   },
   "pending": [
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-02T21:35:21Z",
       "package": "FirePFN",
       "since": "2026-12-02T21:19:30.711476Z",
@@ -15,27 +15,20 @@
     },
     {
       "attempts": 4,
-      "created_at": "2026-12-02T20:25:39Z",
-      "package": "kenn-kata",
-      "since": "2026-12-02T20:22:49.011526Z",
-      "version": null
-    },
-    {
-      "attempts": 3,
       "created_at": "2026-12-02T22:03:47Z",
       "package": "openhound-aws",
       "since": "2026-12-02T21:19:30.711476Z",
       "version": null
     },
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-02T22:41:09Z",
       "package": "symphony-server",
       "since": "2026-12-02T22:20:22.191069Z",
       "version": null
     }
   ],
-  "serial": 44504744,
+  "serial": 44506291,
   "source_truncated": false,
-  "window": "2026-12-03T00:19:46.031629Z"
+  "window": "2026-12-03T01:19:33.763622Z"
 }

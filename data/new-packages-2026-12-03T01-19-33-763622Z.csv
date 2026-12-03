@@ -1,0 +1,17 @@
+created_at,package,version,author,license,size,summary
+2026-12-03T00:32:11Z,physhorizon,0.19.0,PhysHorizon contributors,Apache-2.0,644533,"Formal physical modeling, verified horizon links, and composable evidence"
+2026-12-03T00:35:29Z,maxxab-agent-runner,0.1.0rc7,,MIT AND BSD-3-Clause,810252,Project-owned foreground task runner with explicit operator approval
+2026-12-03T00:36:13Z,backcountry-loader,0.2.1,Shivam Garg,Apache-2.0,2669785,Runs backcountry results in an MLX app: mark one function with @backcountry.tune and it uses the verified faster kernels and loops stored beside it
+2026-12-03T00:37:26Z,webrev,0.2.0,webrev contributors,MIT,40054,"Toolkit for reverse-engineering the hidden APIs behind web pages: find endpoints and crypto constants in JS bundles, decrypt payloads, handle token flows, replay requests, and mine HAR captures. Opti…"
+2026-12-03T00:40:07Z,flexik,0.1.0,,MIT,2681743,"Fast and flexible whole-body inverse kinematics library written in Rust, with Python and C++ bindings"
+2026-12-03T00:40:27Z,azar-run-flow,0.4.0,azhir,MIT,59563,"Robust, reproducible experiment tracking and scheduling for research code (Hydra + MLflow)."
+2026-12-03T00:41:02Z,warui,0.1.0a1,,Apache-2.0,16064,WarUI theme stylesheets for Python web applications
+2026-12-03T00:46:07Z,pipecat-stork,0.1.0,Stork <support@stork.ai>,Apache-2.0,19377,"Stork Live avatars for Pipecat: a talking avatar the browser draws itself, with no API key and no per-minute charge"
+2026-12-03T00:48:35Z,epicl,0.1.0,Sacha Braun,BSD-3-Clause AND Apache-2.0,487316,EpICL: tabular in-context regression with a joint predictive law and an epistemic / aleatoric split
+2026-12-03T01:00:47Z,sqlalchemy-cf-analytics-engine,0.0.1,"Prithvi Seran, Eva Abdul, Dibya Jyoti Goswami, Jonathan Manuel",Apache-2.0,43999,Read-only DBAPI driver and SQLAlchemy dialect for Cloudflare Workers Analytics Engine
+2026-12-03T01:04:09Z,eustace,2.4.0,,,832671,"Office-work AI agent for the Windows console: local files, Word, Excel, PowerPoint, PDF, and Outlook"
+2026-12-03T01:08:47Z,niio,0.1.0,codingfisch,MIT,4455437,Fast NIfTI and DICOM loading (Zig core)
+2026-12-03T01:09:55Z,structured-stochastics,0.1.0,GrayJou,MIT,65651,"Experimental library for addressed, composable structured stochastic generation."
+2026-12-03T01:10:03Z,jelou-world,0.1.0,Mario <marquezmario106@gmail.com>,MIT,4100,Añade una funcion HelloWorld() que hace lo mismo que print.
+2026-12-03T01:12:27Z,gguf-template-check,0.2.0,Vanshaj Kakkar,MIT,48118,Check whether a GGUF file's chat template matches the official one from its base model.
+2026-12-03T01:13:42Z,memrail-dsl,0.1.0,Memrail <oss@memrail.com>,Apache-2.0,4693411,"Reference parser, evaluator, and analyzer for the Memrail trigger DSL"
