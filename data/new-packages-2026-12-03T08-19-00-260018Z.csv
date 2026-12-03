@@ -1,0 +1,35 @@
+created_at,package,version,author,license,size,summary
+2026-12-03T07:21:30Z,zilapi,0.5.0,ZilAPI <support@zilapi.com>,MIT,91081,"Typed sync and async Python clients for the ZilAPI media AI API (background removal, audio cleanup)"
+2026-12-03T07:25:04Z,biopsy,0.0.2,alex <alexanderlazarev0@gmail.com>,MIT,27641424,A Rust-backed foundation for checking Python code
+2026-12-03T07:25:16Z,langchain-floo-sandbox,0.0.1,,MIT,170005,floo sandbox integration for Deep Agents
+2026-12-03T07:25:34Z,harlequin-sqlite-ssh,0.1.0,lexo13,MIT,96854,"A Harlequin adapter for SQLite databases, on this machine or on remote hosts over SSH."
+2026-12-03T07:27:35Z,ashwinpdf,0.1.0,,,3007,
+2026-12-03T07:29:19Z,webrouter-haystack,1.0.0,deepset GmbH <info@deepset.ai>,Apache-2.0,28445,Haystack integration for WebRouter web search and page fetching
+2026-12-03T07:30:14Z,ynet-sdk-python,0.0.2,张吉健 <zhangjj2@belink.com>,Apache-2.0,92046,Ynet 数据中心开放平台 SDK —— 支持 MD5 / HMAC_SHA256 / RSA2 的请求签名与验签（与 Java 版逐字节一致）
+2026-12-03T07:32:06Z,openai-agents-floo,0.1.0,floo,MIT,9637,Run OpenAI Agents SDK sandbox sessions on floo.
+2026-12-03T07:35:54Z,quietrobot-sandboxes,0.2.0,,Apache-2.0,74079,Python client and command-line tool for Quiet Robot Sandboxes: governed sandboxes for AI agents
+2026-12-03T07:36:13Z,flowmask,0.1.1,Farhan Sayed,MIT,143735,"Replace client IP addresses and device names with dummies in a text log and its capture file, using one mapping for both."
+2026-12-03T07:38:03Z,jackline,0.1.0a2,,MIT,9986009,"A safety line for AI agents: budgets, permissions, data-flow policy and a replayable journal."
+2026-12-03T07:38:10Z,torblock,1.0.1,V. Alex Brennen,Unlicense,18307,Tor exit node blocking code generator.
+2026-12-03T07:38:11Z,log-redaction,0.1.3,Eunkwang Shin <gracefullight.dev@gmail.com>,MIT,23370,Credential redaction for structlog and standard-library logs
+2026-12-03T07:38:35Z,vacpn,0.0.1.dev0,,MIT,4556,vacpn — initial development placeholder release.
+2026-12-03T07:39:27Z,oscar-solidcraft,0.1.0,OriginShape <hello@originshape.design>,Apache-2.0,371857,Oscar for SolidCraft: OriginShape's CAD assistant as an Agent Client Protocol agent for SolidCraft
+2026-12-03T07:40:26Z,overdub-installer,0.4.1rc1,,BSD-2-Clause AND BSD-3-Clause AND Unlicense AND Apache-2.0 WITH LLVM-exception,3775013,"Install overdub on an unlocked Echo, over adb"
+2026-12-03T07:43:29Z,hone-taste,0.1.0,Bahman Shadmehr <info@bshadmehr.me>,Apache-2.0,286609,"Stand-in scorers for human judgment: taste models, human-likeness checks, audience panels, personal taste."
+2026-12-03T07:46:23Z,caesura-tts,0.1.0,,Apache-2.0,53752,"Text-to-speech that sounds like a person talking: fillers, pauses and liveliness on a dial."
+2026-12-03T07:46:29Z,atengk-mcp-server-api-client,0.1.0,Ateng,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",312706,面向 AI Agent 的零配置通用 API 联调客户端 MCP Server：支持 HTTP/HTTPS、GraphQL、命名内存会话 ApiSession、SSE 流式响应与 WebSocket 全双工通信
+2026-12-03T07:47:45Z,twitterviewer,0.1.0,TwitterViewer <support@twitterviewer.ai>,MIT,46095,"Python SDK for the TwitterViewer API: read public X (Twitter) posts, threads, profiles and replies."
+2026-12-03T07:51:38Z,sqlite-recover,0.1.0,Niels Mündler,MIT,17166865,"Recover data from corrupt SQLite databases from Python, using SQLite's own recovery extension (the engine behind the shell's .recover)"
+2026-12-03T07:56:10Z,dashscope-agent-tools,0.1.0,DashScope,Apache-2.0,253082,"DashScope/Bailian capabilities (embeddings, rerank, image, speech TTS/ASR, video) as MCP tools for agent hosts, built on the official dashscope SDK"
+2026-12-03T08:00:52Z,tiphys,2.1.0,Tiphys Team <support@tiphys.xyz>,MIT,116979,"Tiphys Python SDK — Cross-CRS GIS spatial analysis, 80+ spectral indices, remote sensing scientific models (RSEI/FVC/LST), and ArcGIS Pro notebook bridge."
+2026-12-03T08:04:00Z,PurePythonWebSocket,0.0.1,Maurice Lambert,GPL-3.0 License,42524,Standard-library-only implementation of a WebSocket server and client.
+2026-12-03T08:04:56Z,ghraphy,1.0.2,Kirik,MIT,24206,"Python arithmetic helpers, command-line utilities, and data-transfer helpers"
+2026-12-03T08:06:40Z,bloaty-wheel,1.0.0,"""Google (original)"" <opensource@google.com>, Tumuer Zunong <muerzunong.tu@gmail.com>",Apache-2.0,21166513,Python wheel distribution of Google Bloaty McBloatface - a size profiler for binaries
+2026-12-03T08:07:09Z,smartmove,0.4.0,Leonardo Puccio <me@leonardopuccio.dev>,MIT,192479,"Move files like mv, also across filesystems, keeping hardlinks; sources are deleted only after a flushed copy"
+2026-12-03T08:11:17Z,mpexec,0.1.0,Andy Harrison,MIT,34703,"Run work off the asyncio loop on the best lane a MicroPython board offers: core 1 on rp2, a thread elsewhere, or cooperatively."
+2026-12-03T08:12:33Z,summarycodec,0.1.0,Tatsuki Onishi,MIT,80980,Machine-verifiable recoverability contracts for scientific figures and tables
+2026-12-03T08:13:14Z,agentize-bridge,0.2.0,ewoaoo,MIT,69038,一个轻量级框架，用于通过 HTTP、CLI 和 MCP 暴露现有的 Python 应用程序命令。
+2026-12-03T08:14:34Z,coresignal,0.1.0rc1,Coresignal,MIT,117027,Python SDK for the Coresignal API
+2026-12-03T08:16:23Z,dataflint,0.0.0.dev0,DataFlint,,1876,Reserved by DataFlint. Contains no code. Install dataflint-sdk instead.
+2026-12-03T08:16:23Z,dataflint-sdk,0.0.0.dev0,DataFlint,,1736,DataFlint Python SDK. This release is a placeholder that reserves the name and contains no code.
+2026-12-03T08:17:51Z,upgrade-anything,0.1.0,,MIT OR Apache-2.0,18351755,

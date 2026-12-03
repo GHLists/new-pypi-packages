@@ -8,33 +8,45 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 07:20 UTC
+## Latest list — 2026-12-03 08:19 UTC
 
-New packages created between 2026-12-03 06:19 UTC and 2026-12-03 07:20 UTC.
+New packages created between 2026-12-03 07:20 UTC and 2026-12-03 08:19 UTC.
 
-[Full CSV](data/new-packages-2026-12-03T07-20-16-769617Z.csv)
+[Full CSV](data/new-packages-2026-12-03T08-19-00-260018Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-12-03 06:22:09 | [aiortc-radical](https://pypi.org/project/aiortc-radical/) | 1.17.2.1 | Kim Minjong | 1.3 MB | A fork of aiortc, an implementation of WebRTC and ORTC, with changes not merged… |
-| 2026-12-03 06:22:21 | [lesson-memory](https://pypi.org/project/lesson-memory/) | 0.1.0 | Huligesh D Hosamani Pavar | 26.6 kB | Verified lesson memory for coding agents: store the cause, not the code. |
-| 2026-12-03 06:22:44 | [eqdesk](https://pypi.org/project/eqdesk/) | 0.1.1 | chung-ejy | 67.2 kB | Run factor strategies as paper books: strategies, paper broker, book checks. |
-| 2026-12-03 06:23:35 | [diffvid](https://pypi.org/project/diffvid/) | 1.0.1 | Hassen F. Chouchene | 427.1 kB | A git diff for robot runs: teach from a few good runs and check new rollouts (o… |
-| 2026-12-03 06:25:36 | [braid-coding-agent](https://pypi.org/project/braid-coding-agent/) | 0.1.0 |  | 1.5 MB | 产品组装层：会话、编码工具、提示词与命令行入口 |
-| 2026-12-03 06:27:13 | [evoseed](https://pypi.org/project/evoseed/) | 0.0.1 | EvoSeed AI <hello@evoseed.ai> | 11.2 kB | Official Python package of EvoSeed AI: foundation models for life science. |
-| 2026-12-03 06:27:29 | [evoseed-ai](https://pypi.org/project/evoseed-ai/) | 0.0.1 | EvoSeed AI <hello@evoseed.ai> | 10.8 kB | Alias of the evoseed package, the official Python package of EvoSeed AI. |
-| 2026-12-03 06:33:00 | [hone-select](https://pypi.org/project/hone-select/) | 0.1.0 | Bahman Shadmehr <info@bshadme… | 435.7 kB | Generate, score and select the best of N candidates with pluggable code or prom… |
-| 2026-12-03 06:33:54 | [wreqx](https://pypi.org/project/wreqx/) | 0.13.0 | 0x676e67 <gngppz@gmail.com> | 4.4 MB | An ergonomic, privacy-aware Python HTTP Client |
-| 2026-12-03 06:46:23 | [grief-light-companion](https://pypi.org/project/grief-light-companion/) | 1.0.1 | grief-light-companion | 12.1 kB | 情绪承接与节奏守护 Agent：承接 Agent 安静陪伴、允许悲伤表达、感知情绪强度；守护 Agent 不强行劝想开点，情绪过载时引导放缓、避免二次伤害。 |
-| 2026-12-03 06:51:51 | [choice-ambivalence-resolve](https://pypi.org/project/choice-ambivalence-resolve/) | 1.0.1 | choice-ambivalence-resolve | 12.7 kB | 想法拆解与价值对齐 Agent：拆解 Agent 列出选项背后的顾虑；对齐 Agent 帮用户看清真正在意的价值，不替用户做决定，减少反复纠结。 |
-| 2026-12-03 07:00:18 | [shopee-beeai-ws-contract](https://pypi.org/project/shopee-beeai-ws-contract/) | 0.0.0 | sc | 2.5 kB | A small example package |
-| 2026-12-03 07:00:41 | [metal-top](https://pypi.org/project/metal-top/) | 0.1.0 |  | 712.7 kB | Real-time Apple Silicon GPU, memory, temperature and fan monitoring with the nv… |
-| 2026-12-03 07:01:20 | [hinase-toki](https://pypi.org/project/hinase-toki/) | 14.2.2 | Hinase Toki Project | 486.3 kB | Hinase Toki: a Japanese singing voice (DiffSinger ONNX) as a Python library and… |
-| 2026-12-03 07:02:16 | [ai-porn-videos-free-tools-and-platforms-compared-nwz2hx](https://pypi.org/project/ai-porn-videos-free-tools-and-platforms-compared-nwz2hx/) | 0.1.0 | AI Tools Hub | 3.3 kB | AI PORN VIDEOS with Video Generators 2026: Frame Consistency, Motion Synthesis… |
-| 2026-12-03 07:03:10 | [flowfile-yxdb](https://pypi.org/project/flowfile-yxdb/) | 0.1.0 | Edward van Eechoud <evaneecho… | 11.0 MB | Read Alteryx .yxdb files (classic and AMP engine) into Polars, strictly: a reco… |
-| 2026-12-03 07:10:22 | [doxtr-data-core](https://pypi.org/project/doxtr-data-core/) | 0.1.0 | Jens Frey | 89.3 kB | Shared data foundation for Doxtr extensions (multi-format tabular readers, dyna… |
-| 2026-12-03 07:12:26 | [doxtr-smart-table](https://pypi.org/project/doxtr-smart-table/) | 0.1.0 | Jens Frey | 77.8 kB | Unified Sphinx smart-table extension supporting grid, simple, list, CSV, XLSX,… |
-| 2026-12-03 07:13:01 | [franklinwh-modbus-bridge](https://pypi.org/project/franklinwh-modbus-bridge/) | 0.2.74 | david2069 <david2069@users.no… | 2.2 MB | FranklinWH aGate Modbus TCP bridge — polls SunSpec data and publishes HA entiti… |
-| 2026-12-03 07:14:44 | [blitz-music-downloader](https://pypi.org/project/blitz-music-downloader/) | 2.2.0 | PhyoeBlitz | 186.7 kB | Download YouTube Music songs as MP3/M4A with album covers, one folder per artis… |
-| 2026-12-03 07:16:18 | [appport-sdk](https://pypi.org/project/appport-sdk/) | 0.1.0 | AppPort contributors | 53.2 kB | Define once, expose twice: turn one Python tool definition into an MCP server a… |
-| 2026-12-03 07:16:34 | [appport-bridge](https://pypi.org/project/appport-bridge/) | 0.4.0 | RookieApe | 224.9 kB | 给没有 API 的 Windows 桌面软件开一个 MCP 端口：UIA → ToolDefinition → MCP/CLI 双出口 |
+| 2026-12-03 07:21:30 | [zilapi](https://pypi.org/project/zilapi/) | 0.5.0 | ZilAPI <support@zilapi.com> | 91.1 kB | Typed sync and async Python clients for the ZilAPI media AI API (background rem… |
+| 2026-12-03 07:25:04 | [biopsy](https://pypi.org/project/biopsy/) | 0.0.2 | alex <alexanderlazarev0@gmail… | 27.6 MB | A Rust-backed foundation for checking Python code |
+| 2026-12-03 07:25:16 | [langchain-floo-sandbox](https://pypi.org/project/langchain-floo-sandbox/) | 0.0.1 |  | 170.0 kB | floo sandbox integration for Deep Agents |
+| 2026-12-03 07:25:34 | [harlequin-sqlite-ssh](https://pypi.org/project/harlequin-sqlite-ssh/) | 0.1.0 | lexo13 | 96.9 kB | A Harlequin adapter for SQLite databases, on this machine or on remote hosts ov… |
+| 2026-12-03 07:27:35 | [ashwinpdf](https://pypi.org/project/ashwinpdf/) | 0.1.0 |  | 3.0 kB |  |
+| 2026-12-03 07:29:19 | [webrouter-haystack](https://pypi.org/project/webrouter-haystack/) | 1.0.0 | deepset GmbH <info@deepset.ai> | 28.4 kB | Haystack integration for WebRouter web search and page fetching |
+| 2026-12-03 07:30:14 | [ynet-sdk-python](https://pypi.org/project/ynet-sdk-python/) | 0.0.2 | 张吉健 <zhangjj2@belink.com> | 92.0 kB | Ynet 数据中心开放平台 SDK —— 支持 MD5 / HMAC_SHA256 / RSA2 的请求签名与验签（与 Java 版逐字节一致） |
+| 2026-12-03 07:32:06 | [openai-agents-floo](https://pypi.org/project/openai-agents-floo/) | 0.1.0 | floo | 9.6 kB | Run OpenAI Agents SDK sandbox sessions on floo. |
+| 2026-12-03 07:35:54 | [quietrobot-sandboxes](https://pypi.org/project/quietrobot-sandboxes/) | 0.2.0 |  | 74.1 kB | Python client and command-line tool for Quiet Robot Sandboxes: governed sandbox… |
+| 2026-12-03 07:36:13 | [flowmask](https://pypi.org/project/flowmask/) | 0.1.1 | Farhan Sayed | 143.7 kB | Replace client IP addresses and device names with dummies in a text log and its… |
+| 2026-12-03 07:38:03 | [jackline](https://pypi.org/project/jackline/) | 0.1.0a2 |  | 10.0 MB | A safety line for AI agents: budgets, permissions, data-flow policy and a repla… |
+| 2026-12-03 07:38:10 | [torblock](https://pypi.org/project/torblock/) | 1.0.1 | V. Alex Brennen | 18.3 kB | Tor exit node blocking code generator. |
+| 2026-12-03 07:38:11 | [log-redaction](https://pypi.org/project/log-redaction/) | 0.1.3 | Eunkwang Shin <gracefullight.… | 23.4 kB | Credential redaction for structlog and standard-library logs |
+| 2026-12-03 07:38:35 | [vacpn](https://pypi.org/project/vacpn/) | 0.0.1.dev0 |  | 4.6 kB | vacpn — initial development placeholder release. |
+| 2026-12-03 07:39:27 | [oscar-solidcraft](https://pypi.org/project/oscar-solidcraft/) | 0.1.0 | OriginShape <hello@originshap… | 371.9 kB | Oscar for SolidCraft: OriginShape's CAD assistant as an Agent Client Protocol a… |
+| 2026-12-03 07:40:26 | [overdub-installer](https://pypi.org/project/overdub-installer/) | 0.4.1rc1 |  | 3.8 MB | Install overdub on an unlocked Echo, over adb |
+| 2026-12-03 07:43:29 | [hone-taste](https://pypi.org/project/hone-taste/) | 0.1.0 | Bahman Shadmehr <info@bshadme… | 286.6 kB | Stand-in scorers for human judgment: taste models, human-likeness checks, audie… |
+| 2026-12-03 07:46:23 | [caesura-tts](https://pypi.org/project/caesura-tts/) | 0.1.0 |  | 53.8 kB | Text-to-speech that sounds like a person talking: fillers, pauses and livelines… |
+| 2026-12-03 07:46:29 | [atengk-mcp-server-api-client](https://pypi.org/project/atengk-mcp-server-api-client/) | 0.1.0 | Ateng | 312.7 kB | 面向 AI Agent 的零配置通用 API 联调客户端 MCP Server：支持 HTTP/HTTPS、GraphQL、命名内存会话 ApiSession… |
+| 2026-12-03 07:47:45 | [twitterviewer](https://pypi.org/project/twitterviewer/) | 0.1.0 | TwitterViewer <support@twitte… | 46.1 kB | Python SDK for the TwitterViewer API: read public X (Twitter) posts, threads, p… |
+| 2026-12-03 07:51:38 | [sqlite-recover](https://pypi.org/project/sqlite-recover/) | 0.1.0 | Niels Mündler | 17.2 MB | Recover data from corrupt SQLite databases from Python, using SQLite's own reco… |
+| 2026-12-03 07:56:10 | [dashscope-agent-tools](https://pypi.org/project/dashscope-agent-tools/) | 0.1.0 | DashScope | 253.1 kB | DashScope/Bailian capabilities (embeddings, rerank, image, speech TTS/ASR, vide… |
+| 2026-12-03 08:00:52 | [tiphys](https://pypi.org/project/tiphys/) | 2.1.0 | Tiphys Team <support@tiphys.x… | 117.0 kB | Tiphys Python SDK — Cross-CRS GIS spatial analysis, 80+ spectral indices, remot… |
+| 2026-12-03 08:04:00 | [PurePythonWebSocket](https://pypi.org/project/PurePythonWebSocket/) | 0.0.1 | Maurice Lambert | 42.5 kB | Standard-library-only implementation of a WebSocket server and client. |
+| 2026-12-03 08:04:56 | [ghraphy](https://pypi.org/project/ghraphy/) | 1.0.2 | Kirik | 24.2 kB | Python arithmetic helpers, command-line utilities, and data-transfer helpers |
+| 2026-12-03 08:06:40 | [bloaty-wheel](https://pypi.org/project/bloaty-wheel/) | 1.0.0 | "Google (original)" <opensour… | 21.2 MB | Python wheel distribution of Google Bloaty McBloatface - a size profiler for bi… |
+| 2026-12-03 08:07:09 | [smartmove](https://pypi.org/project/smartmove/) | 0.4.0 | Leonardo Puccio <me@leonardop… | 192.5 kB | Move files like mv, also across filesystems, keeping hardlinks; sources are del… |
+| 2026-12-03 08:11:17 | [mpexec](https://pypi.org/project/mpexec/) | 0.1.0 | Andy Harrison | 34.7 kB | Run work off the asyncio loop on the best lane a MicroPython board offers: core… |
+| 2026-12-03 08:12:33 | [summarycodec](https://pypi.org/project/summarycodec/) | 0.1.0 | Tatsuki Onishi | 81.0 kB | Machine-verifiable recoverability contracts for scientific figures and tables |
+| 2026-12-03 08:13:14 | [agentize-bridge](https://pypi.org/project/agentize-bridge/) | 0.2.0 | ewoaoo | 69.0 kB | 一个轻量级框架，用于通过 HTTP、CLI 和 MCP 暴露现有的 Python 应用程序命令。 |
+| 2026-12-03 08:14:34 | [coresignal](https://pypi.org/project/coresignal/) | 0.1.0rc1 | Coresignal | 117.0 kB | Python SDK for the Coresignal API |
+| 2026-12-03 08:16:23 | [dataflint](https://pypi.org/project/dataflint/) | 0.0.0.dev0 | DataFlint | 1.9 kB | Reserved by DataFlint. Contains no code. Install dataflint-sdk instead. |
+| 2026-12-03 08:16:23 | [dataflint-sdk](https://pypi.org/project/dataflint-sdk/) | 0.0.0.dev0 | DataFlint | 1.7 kB | DataFlint Python SDK. This release is a placeholder that reserves the name and… |
+| 2026-12-03 08:17:51 | [upgrade-anything](https://pypi.org/project/upgrade-anything/) | 0.1.0 |  | 18.4 MB |  |

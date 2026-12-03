@@ -1,20 +1,12 @@
 {
   "list": {
-    "count": 22,
-    "from": "2026-12-03T06:19:02.499353Z",
-    "path": "data/new-packages-2026-12-03T07-20-16-769617Z.csv",
-    "to": "2026-12-03T07:20:16.769617Z"
+    "count": 34,
+    "from": "2026-12-03T07:20:16.769617Z",
+    "path": "data/new-packages-2026-12-03T08-19-00-260018Z.csv",
+    "to": "2026-12-03T08:19:00.260018Z"
   },
-  "pending": [
-    {
-      "attempts": 4,
-      "created_at": "2026-12-03T03:19:11Z",
-      "package": "sanvaya",
-      "since": "2026-12-03T03:18:57.676014Z",
-      "version": null
-    }
-  ],
-  "serial": 44516787,
+  "pending": [],
+  "serial": 44518422,
   "source_truncated": false,
-  "window": "2026-12-03T07:20:16.769617Z"
+  "window": "2026-12-03T08:19:00.260018Z"
 }
