@@ -1,0 +1,55 @@
+created_at,package,version,author,license,size,summary
+2026-12-04T17:19:02Z,szl-khipu-kernels,0.1.0,Stephen Lutar <stephen@szlholdings.com>,Apache-2.0,2952,Khipu kernel (torch extension) companion package of the szl-khipu repository; placeholder reservation pending full release.
+2026-12-04T17:19:23Z,mcp-group-chat,0.2.2,,"MIT License Copyright (c) 2026 Jerry Permission is hereby granted, free of charge, to any person ob…",76777,将 group-chat 服务封装为供 AI Agent 调用的 MCP 工具集
+2026-12-04T17:21:26Z,cmdbscore,0.1.0,Basha Shaik,MIT,96613,"Score the health of a CMDB export: completeness, duplicates, staleness, orphans, correctness and optional CSDM alignment, with a list of failing CIs to fix."
+2026-12-04T17:22:17Z,airflow-provider-configurator-charmlib,0.1.0,,Apache-2.0,38481,Common charm lib for the provider and requirer of the airflow_provider_configuration relation interface.
+2026-12-04T17:23:23Z,conix,0.0.1a0,Shunqiang Mao <maoshq@mail2.sysu.edu.cn>,MIT,1924,Conix early pre-alpha release.
+2026-12-04T17:23:28Z,stackir,0.3.0,Christian Nelle,MIT,922588,"An interactive panel for stacked infrared spectra (PerkinElmer .sp, OMNIC .spa, JCAMP-DX, CSV)."
+2026-12-04T17:23:43Z,keyfathom,0.5.0b47,,Apache-2.0,210747,Use API keys stored in the KeyFathom app from Python without the key ever entering your code.
+2026-12-04T17:30:16Z,emeans-langchain,0.1.1,ogaude,MIT,104714,"LangChain document transformers and a diversity compressor built on e-means k-means (CPU, optional ROCm/CUDA GPU)"
+2026-12-04T17:31:38Z,hep-columns,1.1.0,Derek Grove <derek.william.grove@cern.ch>,MIT,5044872,"Deterministic columnar operations on HEP event and jagged arrays (kinematics, delta R, filtering, reductions, combinatorics, histograms, cutflows) for NumPy, Awkward Array, and PyArrow."
+2026-12-04T17:32:51Z,detection-dataset-contract,1.0.1,Buckanov Nikita,MIT,12695,Published detection dataset CSV and bundle format v1
+2026-12-04T17:35:17Z,voxprep,0.1.0.dev0,LL333111,MIT,2398384,"Get any audio or video into an AI model, and the results back on the original timeline. No PyTorch, no system FFmpeg."
+2026-12-04T17:35:51Z,kemprobe,0.4.1,Mhammad Ali Dirany,Apache-2.0,66627,"Post-quantum readiness inventory for IT and OT: ML-KEM on TLS/SSH/SMTP/MQTT/Modbus-TLS, OPC UA security policies, certificate chains, migration plan."
+2026-12-04T17:37:07Z,thumbgen-cli,0.1.8,,Apache-2.0,28474611,Fast VFX thumbnail generation and image inspection with ThumbGen
+2026-12-04T17:37:20Z,ovos-PHAL-plugin-calendar,0.1.0a1,emkay-voice,Apache-2.0,46204,"OpenVoiceOS PHAL plugin: one calendar and one set of lists for OVOS - yours on every device of yours, the house's shared, from ovos-skill-alerts, calendar addresses, Home Assistant and more behind on…"
+2026-12-04T17:37:29Z,sevensegment,1.0.0,Ermia Khanzadeh,,1911,Seven Segment Library
+2026-12-04T17:38:55Z,ovos-calendar-plugin-ics,0.1.0a1,emkay-voice,Apache-2.0,18114,"Calendar addresses (ICS, webcal) for ovos-PHAL-plugin-calendar: the school's, the sports club's, the bin collection, the holidays - read only, kept for when the network is away"
+2026-12-04T17:38:57Z,ovos-calendar-plugin-sync,0.1.0a1,emkay-voice,Apache-2.0,16320,"Your own calendars, schedules and lists on every device of yours: ovos-PHAL-plugin-calendar's my source kept with ovos-PHAL-plugin-sync, no server"
+2026-12-04T17:44:46Z,cognix-agent-sdk,0.11.0,Cognix API,Apache-2.0,432787,The official Python library for the cognix-api API
+2026-12-04T17:46:23Z,shtrih-print-emulator,1.0.2,,MIT,109819,ШТРИХ-ПРИНТ scale emulator for Ethernet and RS-232C
+2026-12-04T17:46:45Z,inspecao,0.1.0,Diego Belarmino,MIT,25378,Inspeção e armazenamento de peças com regras declarativas em Python
+2026-12-04T17:47:51Z,symfonic-team,0.1.1,,Apache-2.0,1625642,Reusable multi-agent software development team powered by symfonic-core
+2026-12-04T17:47:57Z,ovos-skill-lists,0.1.0a1,emkay-voice,Apache-2.0,116774,"The shopping list and any other list by voice: put things on, hear what's on it, take things off - yours on all your devices, or the family's shared one"
+2026-12-04T17:49:34Z,sfaa,0.2.0,Skills for All AI contributors,Apache-2.0,897996,"Offline-first Python SDK, CLI, skills catalog, and specialist agents for Skills for All AI"
+2026-12-04T17:50:07Z,mysqlslowlog,0.2.2,Pavel Z <pwlonw@gmail.com>,BSD-3-Clause,18150,Read and process MySQL slow query logs
+2026-12-04T17:54:36Z,datap-0.9,0.9.1,Marc Partensky,MIT,163141,A pandas extension data type for time series: timestamps with a declared interval
+2026-12-04T17:55:18Z,pycraftbox-core,4.0.0,,,9445,Dependency-free core utilities for pycraftbox
+2026-12-04T17:55:40Z,pycraftbox-serialization,4.0.0,,,18033,Object and dataclass serialization utilities for pycraftbox
+2026-12-04T17:55:42Z,nvspool,0.1.0,Jason Cho,Apache-2.0,326785,NVMe-spooled MoE inference for Apple Silicon — run 26B–56B language models in 6–10 GB RAM.
+2026-12-04T17:56:14Z,dgt-cli,0.1.0,DGT CLI contributors,MIT,157498,"CLI en JSON para consultar datos públicos de la DGT: etiqueta ambiental, tráfico, cámaras, paneles, radares y ZBE"
+2026-12-04T17:57:26Z,rawfeed,0.1.0,Rawfeed <contact@rawfeed.io>,MIT,47253,Python client for the Rawfeed API: market news and SEC EDGAR filings.
+2026-12-04T17:57:54Z,tempmailo,0.1.0,WOWLINK LTD,MIT,30970,Temporary email addresses for tests and apps: a small client for the TempMailo API v2.
+2026-12-04T17:59:55Z,genome-refinery,0.2.2,Pedro Olivares <pedrohumberto.olivareschauvet@helmholtz-hiri.de>,MIT,120323,"Reference refinery: raw genomes/GTFs in, refined + indexed + content-addressed references out. Execution-agnostic, dependency-light."
+2026-12-04T18:00:18Z,r1-emulator,0.1.0,,MIT,399377,Emulator for the Rice University R1 computer (1961)
+2026-12-04T18:00:23Z,pycraftbox,4.0.0,,,3197,Meta-package exposing the independently installable pycraftbox distributions
+2026-12-04T18:03:17Z,datacoder,0.2.1,Clouditia <contact@clouditia.com>,MIT,10750,Python SDK for DataCoder — AI Data Analyst Platform (RAG API)
+2026-12-04T18:03:34Z,cveta2,0.33.0,Buckanov Nikita,MIT,923087,CVAT project annotation utilities
+2026-12-04T18:03:39Z,warebase,0.0.1,"Adytum Labs, Inc.",Apache-2.0,10706,Warebase by Adytum Labs. Coming soon.
+2026-12-04T18:05:05Z,chat-audit-mcp,0.2.0,,,357540,Read-only local chat export parser exposed as MCP tools
+2026-12-04T18:05:53Z,nodehop,0.2.0,,MIT,174281,"Close your laptop, your agents keep working: hand off Claude Code sessions and training jobs between your machines."
+2026-12-04T18:06:19Z,treering,0.0.2,jiwoomap <jiwoomap@gmail.com>,Apache-2.0,336734,"Least-knowledge security layer for LLM agents: prompt-injection isolation, provenance tags, human-in-the-loop approval, tamper-evident audit log."
+2026-12-04T18:07:39Z,pycraftbox-secrets,4.0.0,,,5386,GPG-backed secret file utilities for pycraftbox
+2026-12-04T18:08:00Z,pycraftbox-dataframe,4.0.0,,,38251,"Pandas, CSV and tabular conversion utilities for pycraftbox"
+2026-12-04T18:08:01Z,pycraftbox-excel,4.0.0,,,19735,Excel file utilities for pycraftbox
+2026-12-04T18:08:12Z,ctxloop,0.3.0,,Apache-2.0,220212,"Token-saving layer on top of Graphify: symbol-level code slicing, context packs, a savings ledger with an honest baseline, hooks and MCP for Claude Code, Copilot and Codex."
+2026-12-04T18:08:21Z,agent-sql-fence,0.1.0,Revanth Potluri,Apache-2.0,22045,"Static guardrails for LLM-generated SQL: read-only enforcement, allowlists and row caps."
+2026-12-04T18:09:10Z,gapfuzz,0.1.1,Andrew Long,Apache-2.0,149767,Map a prompt-injection guardrail's blind spots: payloads that work but are not flagged
+2026-12-04T18:09:58Z,offline-rag-lite,0.1.0,Kotcherla Murali Krishna,MIT,48646,"Zero-runtime-dependency hybrid BM25 + Int8 vector RAG engine for offline mobile chat, PWAs, and local-first apps with portable .rag snapshots."
+2026-12-04T18:11:53Z,mandelbench,0.1.0,Pascal Thomet,MIT,6190375,"How fast can Python and your computer be? Six ways to draw a Mandelbrot set, from plain Python to the GPU."
+2026-12-04T18:13:43Z,idi-fulfillengine-sdk,0.1.0,Bradley Reynolds,MIT,12455,Fulfill Engine SDK
+2026-12-04T18:17:37Z,ovos-skill-schedule,0.1.0a1,emkay-voice,Apache-2.0,81235,"Schedules by voice: the school week, work shifts, training - what does Emil have tomorrow, when does he start, when is he done"
+2026-12-04T18:17:38Z,s2gate,0.5.0,Emanuele Meazzo,MIT,220333,System 1 -> Decision Model -> System 2 coding orchestrator that cuts frontier API spend by routing easy tasks locally.
+2026-12-04T18:17:45Z,testsurfer,0.5.0,Frane Bandov <frane.bandov@gmail.com>,Apache-2.0,183408,"End-to-end tests for the web in Python, with Playwright's locators and web-first assertions, on the web view the OS already ships (via vibesurfer)."
+2026-12-04T18:17:50Z,ovos-skill-calendar,0.1.0a1,emkay-voice,Apache-2.0,130264,"The calendar by voice: what are we doing today or this weekend, put an appointment in, when is it, cancel it - one answer from yours, the family's and any calendar address"
+2026-12-04T18:19:08Z,lydite,0.1.0,,MIT,322391,"Local-first, anchor-verified memory kernel and MCP server for AI coding agents."
