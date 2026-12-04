@@ -8,38 +8,38 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 01:29 UTC
+## Latest list — 2026-12-04 02:18 UTC
 
-New packages created between 2026-12-04 00:21 UTC and 2026-12-04 01:29 UTC.
+New packages created between 2026-12-04 01:29 UTC and 2026-12-04 02:18 UTC.
 
-[Full CSV](data/new-packages-2026-12-04T01-29-44-852319Z.csv)
+[Full CSV](data/new-packages-2026-12-04T02-18-34-359049Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-12-04 00:23:08 | [linkml-phenopackets](https://pypi.org/project/linkml-phenopackets/) | 0.1.0 | Chris Mungall | 234.3 kB | A LinkML rendering of the GA4GH Phenopacket Schema: the schema, Python dataclas… |
-| 2026-12-04 00:25:50 | [beacon-attraction](https://pypi.org/project/beacon-attraction/) | 0.1.0 | Leandro Casuso Montero | 125.8 kB | Beacon attraction in geometric graphs: attracted sets, kernels and covers, with… |
-| 2026-12-04 00:26:41 | [kitani-cli](https://pypi.org/project/kitani-cli/) | 0.2.0 |  | 61.2 kB | Python SDK and agent-first CLI for Kitani inference and prepaid billing |
-| 2026-12-04 00:29:04 | [kitani](https://pypi.org/project/kitani/) | 0.2.1 |  | 61.4 kB | Python SDK and agent-first CLI for Kitani inference and prepaid billing |
-| 2026-12-04 00:36:50 | [nullform](https://pypi.org/project/nullform/) | 0.0.1 |  | 1.8 kB | Placeholder for the upcoming Nullform SDK. No functionality yet. |
-| 2026-12-04 00:42:55 | [growbud-ha-core](https://pypi.org/project/growbud-ha-core/) | 5.5.1 |  | 1.4 MB | Compiled protocol core for the Growbud Home Assistant integration |
-| 2026-12-04 00:45:09 | [agent-letterbox-mcp](https://pypi.org/project/agent-letterbox-mcp/) | 0.1.0 |  | 45.2 kB | MCP tools for reading and handling Agent Letterbox letters. |
-| 2026-12-04 00:48:46 | [md4kb](https://pypi.org/project/md4kb/) | 0.1.0 | Peter Stein | 468.3 kB | Turn documents into Markdown files next to them, for people and agents to searc… |
-| 2026-12-04 00:48:51 | [sgci](https://pypi.org/project/sgci/) | 0.2.0 | Ziran Peng, Siyuan Xia, Huiqi… | 108.6 kB | Structure-guided counterfactual invariance for sequential classification and fo… |
-| 2026-12-04 00:48:57 | [pz-unpacker](https://pypi.org/project/pz-unpacker/) | 1.0.1 | SimKDT | 1.8 MB | PZ Unpacker provides a utility tool to unpack Project Zomboid texture packs. Or… |
-| 2026-12-04 01:02:27 | [postia](https://pypi.org/project/postia/) | 1.1.0 |  | 24.1 kB | Official Python SDK for the Postia API — write, schedule, and publish social me… |
-| 2026-12-04 01:03:40 | [dkf-r](https://pypi.org/project/dkf-r/) | 0.1.2 |  | 53.1 kB | dkf 期货数据只读层：本地 Parquet 扁平布局 + rqdatac 兼容接口（仅日线） |
-| 2026-12-04 01:06:34 | [jigworks](https://pypi.org/project/jigworks/) | 0.2.0 | Jonathan Beri | 342.2 kB | Purpose-built CI/CD for embedded software: plans, stations, hardware tests and… |
-| 2026-12-04 01:09:59 | [piper-loader](https://pypi.org/project/piper-loader/) | 0.1.0rc1 |  | 1.1 MB | End-to-end Rust-backed weight loader, 3-tier host/NVMe cache, GPU streamer, and… |
-| 2026-12-04 01:10:41 | [langchain-verda](https://pypi.org/project/langchain-verda/) | 0.1.0 | Verda | 11.8 kB | LangChain chat models for Verda Inference |
-| 2026-12-04 01:11:11 | [anyformat-audio](https://pypi.org/project/anyformat-audio/) | 0.0.0 |  | 892 B | Placeholder for anyformat-audio. Releases are published from GitHub Actions. |
-| 2026-12-04 01:11:12 | [anyformat-font](https://pypi.org/project/anyformat-font/) | 0.0.0 |  | 894 B | Placeholder for anyformat-font. Releases are published from GitHub Actions. |
-| 2026-12-04 01:11:13 | [anyformat-image](https://pypi.org/project/anyformat-image/) | 0.0.0 |  | 892 B | Placeholder for anyformat-image. Releases are published from GitHub Actions. |
-| 2026-12-04 01:11:13 | [anyformat-office](https://pypi.org/project/anyformat-office/) | 0.0.0 |  | 897 B | Placeholder for anyformat-office. Releases are published from GitHub Actions. |
-| 2026-12-04 01:11:16 | [hack-the-mirror](https://pypi.org/project/hack-the-mirror/) | 0.3.0 | HACK-THE-MIRROR contributors | 3.0 MB | Defensive, operator-controlled read-only assessment MCP for declarative simulat… |
-| 2026-12-04 01:14:46 | [socket-tarpit](https://pypi.org/project/socket-tarpit/) | 0.1.0 | Kenan Masinde | 26.2 kB | Live socket-takeover tarpit: repurposing the zero-downtime deployment handoff (… |
-| 2026-12-04 01:17:56 | [framx](https://pypi.org/project/framx/) | 0.3.1 |  | 925.7 kB | An editing bench for AI agents: a local word-timed index, contact sheets, music… |
-| 2026-12-04 01:24:40 | [httpx-clearway](https://pypi.org/project/httpx-clearway/) | 0.1.0 |  | 153.7 kB | Extensible HTTPX transport and resolver framework |
-| 2026-12-04 01:24:40 | [vyron](https://pypi.org/project/vyron/) | 1.0.0 | HeshamZegoo | 36.8 MB | VYRON — a desktop AI agent with voice, tools, memory, and a customizable visual… |
-| 2026-12-04 01:27:40 | [fujistuff](https://pypi.org/project/fujistuff/) | 0.1.0 | Fabian Baumgartner | 145.6 kB | Back up, version and edit Fujifilm custom settings (C1–C7) and film simulation… |
-| 2026-12-04 01:27:52 | [coc-autolabeling](https://pypi.org/project/coc-autolabeling/) | 2.0.0 |  | 1.0 MB | Chain-of-Causation and Reasoning Scene Graph Autolabeling Pipeline. |
-| 2026-12-04 01:27:56 | [deepzide-contable](https://pypi.org/project/deepzide-contable/) | 1.0.0rc1 | Roger Díaz Viamonte | 53.9 kB | Cliente de Python del conector del Servicio de Contabilidad DeepZide (contrato… |
+| 2026-12-04 01:31:19 | [northstar-kit](https://pypi.org/project/northstar-kit/) | 0.1.0 | Synaptic AI Consulting | 51.3 kB | Workshop data, bounded access, and setup commands for the Northstar Components… |
+| 2026-12-04 01:31:46 | [reelkit](https://pypi.org/project/reelkit/) | 0.1.0 | difyz9 | 107.0 kB | Command-line client for Metaso MiniMax H3 / Seedance video, H3-Image and KIE im… |
+| 2026-12-04 01:35:00 | [siopechat](https://pypi.org/project/siopechat/) | 2.0.0 | TahsinCr | 422.8 kB | Textual split-pane terminal workspace for SiopeChat powered by siopechat-backend |
+| 2026-12-04 01:37:51 | [ssh2gui](https://pypi.org/project/ssh2gui/) | 0.1.0 | rezakj | 64.1 kB | SSH Folder Browser, a desktop SFTP client for SSH servers. |
+| 2026-12-04 01:38:45 | [cleverhabits](https://pypi.org/project/cleverhabits/) | 0.0.1 |  | 1.9 kB | Compact open-weights models and bounded test-time compute utilities. |
+| 2026-12-04 01:39:26 | [keysh](https://pypi.org/project/keysh/) | 1.1.0 | dmckean44 | 1.0 MB | The musical key of a song, its opening and its close, with how sure it is. Smal… |
+| 2026-12-04 01:39:55 | [datashoal](https://pypi.org/project/datashoal/) | 0.1.0 |  | 171.1 kB | Cache-first datasets and model artifacts with native Xet transfers |
+| 2026-12-04 01:41:53 | [calc-tools-yubraj717](https://pypi.org/project/calc-tools-yubraj717/) | 0.1.0 | Mainali Yubraj <yubr717@gmail… | 5.4 kB | A small Python library for basic calculations |
+| 2026-12-04 01:41:56 | [vrm-viewer](https://pypi.org/project/vrm-viewer/) | 1.0.0 | FarazNAC | 35.0 kB | A lightweight decoupled 3D VRM avatar rendering engine and modular framework fo… |
+| 2026-12-04 01:43:29 | [mcp-geonode](https://pypi.org/project/mcp-geonode/) | 0.2.0 | Pacific Community (SPC), Thom… | 68.1 kB | Model Context Protocol server for GeoNode API |
+| 2026-12-04 01:46:33 | [pyhivelms-backend-gen5](https://pypi.org/project/pyhivelms-backend-gen5/) | 3.11.0 | "Michael K. Steinberg" <m.kup… | 98.9 kB | PyHive backend serving Hive 7.4.0, 7.5.0: the models and API client |
+| 2026-12-04 01:49:03 | [bacnet-mstp](https://pypi.org/project/bacnet-mstp/) | 1.8.0rc2 | BACnet Stack contributors | 255.8 kB | Python ctypes client for BACnet MS/TP built on the BACnet Stack |
+| 2026-12-04 01:50:43 | [prop-mc](https://pypi.org/project/prop-mc/) | 1.0.0 | hontie | 788.7 kB | Monte Carlo evaluation survival, trailing-drawdown ruin, and net-EV simulator f… |
+| 2026-12-04 01:50:53 | [oliviadb-crewai](https://pypi.org/project/oliviadb-crewai/) | 0.1.1 |  | 10.0 kB | CrewAI memory storage backed by OliviaDB |
+| 2026-12-04 01:51:02 | [proprioceptive-mcp](https://pypi.org/project/proprioceptive-mcp/) | 0.1.0 | Proprioceptive AI <logan@prop… | 15.2 kB | MCP server for Claude Code, Cursor and other agents: ask your local model (Olla… |
+| 2026-12-04 01:51:03 | [proprioceptive-confidence](https://pypi.org/project/proprioceptive-confidence/) | 0.1.0 | Proprioceptive AI <logan@prop… | 34.5 kB | See how sure a language model was about every word: confidence reports from tok… |
+| 2026-12-04 01:51:04 | [pytest-llm-confidence](https://pypi.org/project/pytest-llm-confidence/) | 0.1.0 | Proprioceptive AI <logan@prop… | 16.4 kB | pytest plugin that fails a test when a language model wasn't sure of its answer… |
+| 2026-12-04 01:51:25 | [oliviadb-langgraph](https://pypi.org/project/oliviadb-langgraph/) | 0.1.1 |  | 16.0 kB | LangGraph checkpointer and store backed by OliviaDB |
+| 2026-12-04 01:51:47 | [oliviadb-llamaindex](https://pypi.org/project/oliviadb-llamaindex/) | 0.1.1 |  | 10.3 kB | LlamaIndex Memory backed by OliviaDB: a chat store and a long-term memory block |
+| 2026-12-04 01:52:31 | [warlockcode-wartools-ai](https://pypi.org/project/warlockcode-wartools-ai/) | 0.1.2 | WarlockCode | 104.3 kB | Modular, Default-Off tool runtime and MCP server for AI agents. |
+| 2026-12-04 01:55:56 | [auditbacktest](https://pypi.org/project/auditbacktest/) | 1.0.0 | hontie | 552.0 kB | Ten-check leakage, overfitting, sequential decay, and cost-stress auditor for t… |
+| 2026-12-04 02:00:17 | [polarcrawl](https://pypi.org/project/polarcrawl/) | 0.1.0 | PolarCrawl <hello@polarcrawl.… | 6.6 kB | Run PolarCrawl's ready-made scrapers (WhatsApp, Telegram, jobs, Instagram, Airb… |
+| 2026-12-04 02:00:27 | [dorico-bridge](https://pypi.org/project/dorico-bridge/) | 0.3.1 |  | 200.2 kB | Read, analyse and edit Dorico projects, drive a running Dorico, and learn new D… |
+| 2026-12-04 02:02:56 | [vouch-mcp-signer](https://pypi.org/project/vouch-mcp-signer/) | 4.0.0 | Ramprasad Gaddam | 16.1 kB | Model Context Protocol server that issues and verifies Vouch Protocol credentia… |
+| 2026-12-04 02:05:40 | [xjdpj](https://pypi.org/project/xjdpj/) | 0.1.0 | Benny <benny.think@gmail.com> | 6.6 kB | Command-line uploader for XinJiangDaPanJi |
+| 2026-12-04 02:06:31 | [vuka](https://pypi.org/project/vuka/) | 0.1.0 | vuka-lang | 129.8 MB | Live pages from Python, served by a Go engine: sockets, rendering, diffing, sta… |
+| 2026-12-04 02:09:58 | [joel-ml-lab](https://pypi.org/project/joel-ml-lab/) | 0.1.0 |  | 11.5 kB | ML lab programs 7-12 (logistic regression, kNN, decision tree, EM, ensembles, p… |
