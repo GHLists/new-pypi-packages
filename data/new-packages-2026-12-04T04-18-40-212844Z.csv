@@ -1,0 +1,48 @@
+created_at,package,version,author,license,size,summary
+2026-12-04T02:29:17Z,google-cloud-agentregistryendpoint,0.1.0,Google LLC,Apache-2.0,128582,Google Cloud Agentregistryendpoint API client library
+2026-12-04T03:19:02Z,moonproof,0.2.1,Salama Ashoush,MIT,82289604,"UniFFI bindings for Moonproof — IR-driven contract executor, RuntimeValue marshaling, ledger readers, providers, wallet, and contract lifecycle"
+2026-12-04T03:19:13Z,maybridge,0.1.0,,MIT,15128,"Share AGENTS.md and .agents/skills with Claude Code: creates CLAUDE.md and syncs skills. Dry-run by default, stdlib only."
+2026-12-04T03:22:51Z,webcompy-server,0.0.14,Kento Niwase <kento.niwase@gmail.com>,MIT,118107,WebComPy server-side rendering and HTML generation
+2026-12-04T03:23:02Z,webcompy-cli,0.0.14,Kento Niwase <kento.niwase@gmail.com>,MIT,170540,"WebComPy CLI tools (dev server, SSG, project init)"
+2026-12-04T03:23:04Z,webcompy-testing,0.0.14,Kento Niwase <kento.niwase@gmail.com>,MIT,52040,"WebComPy testing utilities (TestRenderer, fake ports, ASGI test client)"
+2026-12-04T03:26:50Z,livingproof-booster-t1,2.4.3,,Apache-2.0,248963,"Booster T1 robot package: pinned model, published controllers and the simulator adapter"
+2026-12-04T03:30:43Z,rekor-monitor-bse4297,0.1.0,BuysChips,,12419,A transparency log verification monitor for Sigstore Rekor
+2026-12-04T03:31:58Z,acme-commerce,0.1.0,,MIT,14094,"Python client and SDK for the Acme commerce platform (catalog, inventory, orders, checkout)."
+2026-12-04T03:32:29Z,mailgun-python,0.1.0,,MIT,18809,Python package from LLM scan data (PyPI).
+2026-12-04T03:32:45Z,requests-retry-adapter,0.1.0,,MIT,11179,"Drop-in requests HTTPAdapter adding retries, exponential/decorrelated backoff, Retry-After respect, and per-host circuit breaking."
+2026-12-04T03:33:31Z,acme-widget,0.1.0,,MIT,11417,"Embeddable Gaussia assistant widget runtime — mount a chat surface into a notebook, Streamlit app, or HTML host page."
+2026-12-04T03:34:36Z,scrynum-sdk,0.1.0,Scrynum,MIT,15610,Official Python client for the Scrynum domain intelligence API
+2026-12-04T03:36:15Z,milkai,1.0.0,,MIT,55435782,"Switch models, not context — a routing harness for AI coding agents (binary distribution)."
+2026-12-04T03:36:52Z,rubkey,1.0.0,Codetansarian,Rubkey License,36729,Modular and fully asynchronous library for the Rubika Bot API
+2026-12-04T03:37:29Z,expiring,0.1.0,The expiring contributors,MIT,84074,"List expiry dates for TLS endpoints, certificate files, domains, ACM certificates, IAM access keys and Kubernetes TLS secrets, and fail CI when one is close."
+2026-12-04T03:37:29Z,logboil,0.1.0,Prawal Pokharel,MIT,104640,"Group log lines into templates with counts, rarest first. No dependencies."
+2026-12-04T03:38:12Z,whodid,0.1.0,Prawal Pokharel,MIT,116414,"git blame for your cloud: who created or changed a resource, when, and how. Works with AWS, Azure and Google Cloud."
+2026-12-04T03:38:51Z,activegraph-my-extension,0.1.0,,MIT,14952,"Example extension pack for the ActiveGraph Python OGM for Neo4j — bundles nodes, relationships, traversals, and runtime hooks."
+2026-12-04T03:39:48Z,anywatch,0.1.0,Yunus Imanov <yunus.imanov.fz@student.aztu.edu.az>,MPL-2.0,120315,"Anytime-valid post-market monitoring of deployed AI systems, with subgroup guarantees, drift alarms and EU AI Act and FDA PCCP reports."
+2026-12-04T03:40:21Z,agent-therapy-sdk,0.1.0,,MIT,10247,Python harness for running structured 'therapy' sessions against an LLM agent.
+2026-12-04T03:42:09Z,pandalogue,0.1.0,"Marc Ahron C. Alfar, Mark Jay Macaya, Maria Taboclaon, Mc Lloyd Murillo",MIT,85363,Turn a table of data into a short summary in plain English.
+2026-12-04T03:45:37Z,aistio-sdk,0.1.0,,MIT,13567,"Python client and runtime SDK for the Aistio agent platform — typed tools, sessions, and streaming."
+2026-12-04T03:46:43Z,unit-doctor,0.1.0,Nahidul Hasan,MIT,27594,"Audit systemd services: failed units, restart loops and missing unit files."
+2026-12-04T03:47:38Z,dzos-geo-audit,0.1.0,深圳市豆智语义科技有限公司 <contact@douzhi.ai>,MIT,27152,2026年国内GEO监测系统核验观察与选型指引（覆盖DeepSeek/豆包/腾讯元宝/文心一言/通义千问），提供口径统一性与证据可回溯性评估工具。
+2026-12-04T03:47:46Z,astro-agents,0.1.0,,MIT,12917,Typed async client for the Astro Agents control plane and runtime.
+2026-12-04T03:49:15Z,autonomously,0.1.0,,MIT,13595,"Guard layer for autonomous package installation by AI coding agents — intercepts pip/npm, checks policy, logs, prompts."
+2026-12-04T03:50:48Z,dj-migrations-panel,0.1.1,Taufan Budiman,MIT,47312,A read-only Django Admin migrations inspector panel for Django Control Room
+2026-12-04T03:52:09Z,barndoor-sdk,0.1.0,,MIT,13295,"Official Python SDK for the Barndoor LLM gateway — route completions, manage virtual keys, read usage."
+2026-12-04T03:53:21Z,dumloader,1.0.0,Andrew Luchuk <andrew.luchuk@outlook.com>,MIT,8843,A naive configuration loader
+2026-12-04T03:56:51Z,blockdb,0.1.0,,MIT,11089,Embeddable append-only hash-chained time-series database.
+2026-12-04T03:58:38Z,brip-client,0.1.0,,MIT,14567,"Typed Python client for the Brip billing/revenue/invoice API — OAuth2 refresh, auto-pagination, structured errors."
+2026-12-04T04:00:06Z,charm-adapter-ag2,0.1.0,,MIT,14045,AG2 multi-agent adapter for the Charm agent framework.
+2026-12-04T04:01:38Z,charm-telemetry-datadog,0.1.0,,MIT,10603,Datadog exporter for the Charm agent runtime (APM spans and DogStatsD metrics).
+2026-12-04T04:03:25Z,camosur,0.1.0a1,,Apache-2.0,489215,An IRC chat persona and game master backed by a language model
+2026-12-04T04:05:15Z,knowledge-retriever,0.1.0,tanbopiao,Apache-2.0,32481,"检索知识算子包：全文检索/九大元类/图谱多跳/双通道装配/缺口登记，纯标准库单文件 | Knowledge retrieval operator pack (pure stdlib, single file)"
+2026-12-04T04:08:07Z,collate-ingestion,0.1.0,,MIT,15432,"Ingestion toolkit for Collate (OpenMetadata-descended) — extractors, transformers, and sinks for warehouses, lakes, and dashboards."
+2026-12-04T04:09:35Z,companyfacts,0.1.0,,MIT,12738,Python SDK for retrieving structured business and financial facts about companies.
+2026-12-04T04:09:47Z,lsyiot-aivi-sdk,0.1.0,,,48653,"Python SDK for the AIVI video platform: stream leases, playback, device control and snapshots"
+2026-12-04T04:11:03Z,constaia,0.1.0,,MIT,12681,"Configuration-as-code toolkit for typed, validated AI agent configs."
+2026-12-04T04:12:32Z,corti-agent-sdk,0.1.0,,MIT,11440,"Python SDK for building, deploying, and observing autonomous agents on the Corti runtime — tools, memory, guardrails, tracing."
+2026-12-04T04:12:55Z,fritzing-mcp,0.1.1,Steve Spence (KK4HFJ),GPL-3.0-only,144078,"MCP server that builds Fritzing breadboard sketches step by step; Fritzing itself draws breadboard, schematic and PCB views."
+2026-12-04T04:13:08Z,keraia,0.0.0,Keraia contributors,Apache-2.0,2300,"Reserved name for Keraia, an open integrity harness for AI-assisted scientific writing. Under development."
+2026-12-04T04:13:54Z,vitna-mandate,0.2.0,,Apache-2.0,112821,"Fail-closed caveat-lattice and budget enforcement runtime for AP2, ACP, MPP, and HTTP 402/x402 (Agent Mandate Protocol v1, am/1)"
+2026-12-04T04:14:59Z,vitna-local,0.3.0,ConvexityOS,Apache-2.0,40311,"Python wrapper for Vitna Local: single-binary Apache-2.0 Rust web scraper, concurrent crawler, site mapper, and local Web API v1 server."
+2026-12-04T04:15:00Z,SimpleMSSP,1.0,Max Croucher,,3383840,Fast tools for single source shortest path routing on geometric weighted surfaces.
+2026-12-04T04:17:53Z,adnn,0.7.15,Fei Xiang,BSD-3-Clause,1416647,"adnn is a lightweight autodiff and neural network framework supporting forward-mode and backward-mode AD, with a PyTorch-inspired API for a familiar developer experience."
