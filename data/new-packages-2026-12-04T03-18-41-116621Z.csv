@@ -1,0 +1,35 @@
+created_at,package,version,author,license,size,summary
+2026-12-04T02:25:30Z,mcp-file-bridge,0.3.1,liuyurong,Apache-2.0,52942,"Give external MCP servers a signed, expiring link to user files - no base64, no shared volumes."
+2026-12-04T02:27:51Z,rollstitch,1.0.0,hontie,MIT,315428,"DST-safe futures session calendars, causal continuous contract stitching, and roll-distortion audits in Polars."
+2026-12-04T02:32:39Z,mini-carla,0.9.2,,MIT,2034935,"A CARLA-compatible (LibCarla ue58-dev protocol) traffic simulator without rendering, for typesafe_carla"
+2026-12-04T02:36:33Z,livingproof-verifier,6.3.3,,Apache-2.0,272143,Fixture reference verifier; not robot safety certification
+2026-12-04T02:37:35Z,axiomweave,1.1.0,Doosik Kim,Apache-2.0,858267,A Python-based formal mathematical proof language with a small trusted kernel
+2026-12-04T02:41:09Z,vcst-ng,0.1.0rc1,James Price <jpwice100@gmail.com>,MIT,130760,VUnit and cocotb smashed together: run cocotb tests from a VUnit run script
+2026-12-04T02:41:15Z,ferrousdb,0.1.0rc4,,MIT,19459,Python bindings (ctypes) over FerrousDB's stable C-ABI (ferrous_ffi).
+2026-12-04T02:42:02Z,ys-file-sdk,0.1.0,,,178537,YS File 的 Python SDK：业务后端调用文件服务 /v1 接口
+2026-12-04T02:44:21Z,laiye-adp-sdk,2.0.0,,LicenseRef-Laiye-Commercial,79695,Python client for the Laiye ADP OpenAPI
+2026-12-04T02:47:09Z,mecar,1.0.0,Asad Prodhan <prodhan82@gmail.com>,GPL-3.0-only,557583,MECAR CLI and GUI package for the packaged Nextflow workflow
+2026-12-04T02:47:12Z,logseq-todo,0.5.0,,,12299813,"A task manager for Logseq Markdown graphs, and an MCP server for them"
+2026-12-04T02:48:59Z,friend-conflict-mediate,1.0.1,friend-conflict-mediate,MIT,13727,朋友矛盾调解双 Agent：情绪感知 Agent 接收用户与朋友闹矛盾后的委屈、生气情绪并持续捕捉情绪起伏；交友调解 Agent 客观梳理双方矛盾点、避开主观指责，按情绪反馈调整语气，提供沟通思路，引导理性沟通、修复友谊。
+2026-12-04T02:50:41Z,aipass-spawn,0.0.1,AIPass,MIT,2181,"Reserved for the AIPass project: spawn, as a standalone package. Code arrives with 0.1.0."
+2026-12-04T02:51:19Z,zo-cloud,0.1.0,,MIT,734944,"Zo Cloud API Python client: typed sync/async invocation, local CLI auth, SQL decoding, and catalog codegen."
+2026-12-04T02:53:42Z,athenaeum-witness,0.2.0rc1,Kromatic Innovation <open-source@kromatic.com>,Apache-2.0,452806,"A tamper-evident, hash-chained ledger that witnesses the prompts an LLM harness receives"
+2026-12-04T02:55:24Z,llm-research-lab,0.1.0,,Apache-2.0,165947,Reproducible local tooling for small language-model research
+2026-12-04T02:55:34Z,aipass-dev,0.0.1,AIPass,MIT,2028,Reserved for the AIPass project. Code arrives with 0.1.0.
+2026-12-04T02:55:49Z,parent-child-mood-bridge,1.0.1,parent-child-mood-bridge,MIT,13357,亲子情绪桥接双 Agent：亲子情绪 Agent 识别孩子抵触沟通、压抑、逆反的信号并实时反馈情绪变化；亲子陪伴 Agent 转换平等视角、设计轻松聊天话题、避开容易引发争吵的话术，引导孩子表达想法，减少亲子对抗、拉近彼此距离。
+2026-12-04T02:56:51Z,marathon-mac,0.1.2,,Apache-2.0,4261,"Keep your Mac awake while AI agents and local models work. The marathon command, prebuilt."
+2026-12-04T02:57:03Z,gradepal-student,0.1.0,YOUR NAME <you@example.com>,MIT,9450,"A tiny toolkit for students: GPA, final-exam grade calculator, study planner, flashcards."
+2026-12-04T03:00:31Z,codemeticulous,0.1.0,,GPL-3.0-or-later,375372,Validate and convert software metadata with Pydantic
+2026-12-04T03:02:37Z,toolairlock,0.3.0,Eidan Ansari,MIT,428607,"Preview, approve, dedupe, cap and audit every side effect an AI agent takes."
+2026-12-04T03:03:14Z,kicad-smartnote,0.4.1,KiCadSmartNote Contributors,MIT,666516,Parametric engineering calculation and rich-text annotation widget system for KiCad 9/10
+2026-12-04T03:04:23Z,pysemvar,0.1.0,Isaac Kerley,,3851,Add your description here
+2026-12-04T03:08:09Z,speechtrace,0.1.0,,MIT,35357,"Transcribe audio and video files with Speechtrace: punctuation, word timestamps and speaker labels. A command-line tool and an MCP server for AI assistants."
+2026-12-04T03:10:14Z,allgreen-sdk-beans,0.0.1,Anton Itskovich <itskovichae@gmail.com>,MIT,2257714,"Allgreen SDK for a FastAPI service: health, alerts, files, and the admin UI"
+2026-12-04T03:10:28Z,ragleap-phone,0.1.0,Antony <antony@ragleap.com>,MIT,81016,"Media layer for phone calls over RTP (G.711): frames, resampling, RTP packets and a one-call UDP endpoint. Pre-alpha: no SIP signalling, never tried against a real PBX or trunk."
+2026-12-04T03:11:38Z,atomsim,0.1.0,SU3 Labs,MIT,18862949,"Rust-native simulation engine for MEMS: structural mechanics, electrostatics and pull-in, piezoelectricity, heat, acoustics and damping on GPUs, with a Python API"
+2026-12-04T03:12:17Z,antweft,0.1.1,,PolyForm-Noncommercial-1.0.0,20118474,"Put Python, Rust, C, C++ and Go files in one folder and run them as one program"
+2026-12-04T03:13:08Z,miaochu-engine,1.0.1,,Proprietary,748648,秒出视频 · 本机出片引擎（配音/程序化画面/配乐/硬字幕/质检）
+2026-12-04T03:13:13Z,electronsim,0.1.0,SU3 Labs,MIT,11828874,"Rust-native SPICE circuit simulator: netlists, device models, DC, AC, transient and noise analyses, Monte Carlo, with a Python API"
+2026-12-04T03:14:48Z,lightsim,0.1.0,SU3 Labs,MIT,41079820,"Rust-native simulation engine for photonic chips: FDTD on GPUs, mode solvers, eigenmode expansion, finite elements, circuits, inverse design and quantum light, with a Python API"
+2026-12-04T03:15:51Z,qcert,0.1.0,Goutham Reddy Aenugu,Apache-2.0,112987,"Bidirectional OpenQASM 3 / Qiskit / Cirq <-> Google DeepMind Lean 4 (formal-quantum-computation) compiler, tail-risk analyzer, and kernel certificate verifier."
+2026-12-04T03:16:42Z,griip-onboarding-app,0.0.1.dev31657,VentionCo,Proprietary,543948,"GRIIP onboarding: the cell setup UI and its MachineMotion routes, run on the MachineMotion as a MachineCode app."

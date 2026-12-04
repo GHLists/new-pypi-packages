@@ -8,38 +8,45 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 02:18 UTC
+## Latest list — 2026-12-04 03:18 UTC
 
-New packages created between 2026-12-04 01:29 UTC and 2026-12-04 02:18 UTC.
+New packages created between 2026-12-04 02:18 UTC and 2026-12-04 03:18 UTC.
 
-[Full CSV](data/new-packages-2026-12-04T02-18-34-359049Z.csv)
+[Full CSV](data/new-packages-2026-12-04T03-18-41-116621Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-12-04 01:31:19 | [northstar-kit](https://pypi.org/project/northstar-kit/) | 0.1.0 | Synaptic AI Consulting | 51.3 kB | Workshop data, bounded access, and setup commands for the Northstar Components… |
-| 2026-12-04 01:31:46 | [reelkit](https://pypi.org/project/reelkit/) | 0.1.0 | difyz9 | 107.0 kB | Command-line client for Metaso MiniMax H3 / Seedance video, H3-Image and KIE im… |
-| 2026-12-04 01:35:00 | [siopechat](https://pypi.org/project/siopechat/) | 2.0.0 | TahsinCr | 422.8 kB | Textual split-pane terminal workspace for SiopeChat powered by siopechat-backend |
-| 2026-12-04 01:37:51 | [ssh2gui](https://pypi.org/project/ssh2gui/) | 0.1.0 | rezakj | 64.1 kB | SSH Folder Browser, a desktop SFTP client for SSH servers. |
-| 2026-12-04 01:38:45 | [cleverhabits](https://pypi.org/project/cleverhabits/) | 0.0.1 |  | 1.9 kB | Compact open-weights models and bounded test-time compute utilities. |
-| 2026-12-04 01:39:26 | [keysh](https://pypi.org/project/keysh/) | 1.1.0 | dmckean44 | 1.0 MB | The musical key of a song, its opening and its close, with how sure it is. Smal… |
-| 2026-12-04 01:39:55 | [datashoal](https://pypi.org/project/datashoal/) | 0.1.0 |  | 171.1 kB | Cache-first datasets and model artifacts with native Xet transfers |
-| 2026-12-04 01:41:53 | [calc-tools-yubraj717](https://pypi.org/project/calc-tools-yubraj717/) | 0.1.0 | Mainali Yubraj <yubr717@gmail… | 5.4 kB | A small Python library for basic calculations |
-| 2026-12-04 01:41:56 | [vrm-viewer](https://pypi.org/project/vrm-viewer/) | 1.0.0 | FarazNAC | 35.0 kB | A lightweight decoupled 3D VRM avatar rendering engine and modular framework fo… |
-| 2026-12-04 01:43:29 | [mcp-geonode](https://pypi.org/project/mcp-geonode/) | 0.2.0 | Pacific Community (SPC), Thom… | 68.1 kB | Model Context Protocol server for GeoNode API |
-| 2026-12-04 01:46:33 | [pyhivelms-backend-gen5](https://pypi.org/project/pyhivelms-backend-gen5/) | 3.11.0 | "Michael K. Steinberg" <m.kup… | 98.9 kB | PyHive backend serving Hive 7.4.0, 7.5.0: the models and API client |
-| 2026-12-04 01:49:03 | [bacnet-mstp](https://pypi.org/project/bacnet-mstp/) | 1.8.0rc2 | BACnet Stack contributors | 255.8 kB | Python ctypes client for BACnet MS/TP built on the BACnet Stack |
-| 2026-12-04 01:50:43 | [prop-mc](https://pypi.org/project/prop-mc/) | 1.0.0 | hontie | 788.7 kB | Monte Carlo evaluation survival, trailing-drawdown ruin, and net-EV simulator f… |
-| 2026-12-04 01:50:53 | [oliviadb-crewai](https://pypi.org/project/oliviadb-crewai/) | 0.1.1 |  | 10.0 kB | CrewAI memory storage backed by OliviaDB |
-| 2026-12-04 01:51:02 | [proprioceptive-mcp](https://pypi.org/project/proprioceptive-mcp/) | 0.1.0 | Proprioceptive AI <logan@prop… | 15.2 kB | MCP server for Claude Code, Cursor and other agents: ask your local model (Olla… |
-| 2026-12-04 01:51:03 | [proprioceptive-confidence](https://pypi.org/project/proprioceptive-confidence/) | 0.1.0 | Proprioceptive AI <logan@prop… | 34.5 kB | See how sure a language model was about every word: confidence reports from tok… |
-| 2026-12-04 01:51:04 | [pytest-llm-confidence](https://pypi.org/project/pytest-llm-confidence/) | 0.1.0 | Proprioceptive AI <logan@prop… | 16.4 kB | pytest plugin that fails a test when a language model wasn't sure of its answer… |
-| 2026-12-04 01:51:25 | [oliviadb-langgraph](https://pypi.org/project/oliviadb-langgraph/) | 0.1.1 |  | 16.0 kB | LangGraph checkpointer and store backed by OliviaDB |
-| 2026-12-04 01:51:47 | [oliviadb-llamaindex](https://pypi.org/project/oliviadb-llamaindex/) | 0.1.1 |  | 10.3 kB | LlamaIndex Memory backed by OliviaDB: a chat store and a long-term memory block |
-| 2026-12-04 01:52:31 | [warlockcode-wartools-ai](https://pypi.org/project/warlockcode-wartools-ai/) | 0.1.2 | WarlockCode | 104.3 kB | Modular, Default-Off tool runtime and MCP server for AI agents. |
-| 2026-12-04 01:55:56 | [auditbacktest](https://pypi.org/project/auditbacktest/) | 1.0.0 | hontie | 552.0 kB | Ten-check leakage, overfitting, sequential decay, and cost-stress auditor for t… |
-| 2026-12-04 02:00:17 | [polarcrawl](https://pypi.org/project/polarcrawl/) | 0.1.0 | PolarCrawl <hello@polarcrawl.… | 6.6 kB | Run PolarCrawl's ready-made scrapers (WhatsApp, Telegram, jobs, Instagram, Airb… |
-| 2026-12-04 02:00:27 | [dorico-bridge](https://pypi.org/project/dorico-bridge/) | 0.3.1 |  | 200.2 kB | Read, analyse and edit Dorico projects, drive a running Dorico, and learn new D… |
-| 2026-12-04 02:02:56 | [vouch-mcp-signer](https://pypi.org/project/vouch-mcp-signer/) | 4.0.0 | Ramprasad Gaddam | 16.1 kB | Model Context Protocol server that issues and verifies Vouch Protocol credentia… |
-| 2026-12-04 02:05:40 | [xjdpj](https://pypi.org/project/xjdpj/) | 0.1.0 | Benny <benny.think@gmail.com> | 6.6 kB | Command-line uploader for XinJiangDaPanJi |
-| 2026-12-04 02:06:31 | [vuka](https://pypi.org/project/vuka/) | 0.1.0 | vuka-lang | 129.8 MB | Live pages from Python, served by a Go engine: sockets, rendering, diffing, sta… |
-| 2026-12-04 02:09:58 | [joel-ml-lab](https://pypi.org/project/joel-ml-lab/) | 0.1.0 |  | 11.5 kB | ML lab programs 7-12 (logistic regression, kNN, decision tree, EM, ensembles, p… |
+| 2026-12-04 02:25:30 | [mcp-file-bridge](https://pypi.org/project/mcp-file-bridge/) | 0.3.1 | liuyurong | 52.9 kB | Give external MCP servers a signed, expiring link to user files - no base64, no… |
+| 2026-12-04 02:27:51 | [rollstitch](https://pypi.org/project/rollstitch/) | 1.0.0 | hontie | 315.4 kB | DST-safe futures session calendars, causal continuous contract stitching, and r… |
+| 2026-12-04 02:32:39 | [mini-carla](https://pypi.org/project/mini-carla/) | 0.9.2 |  | 2.0 MB | A CARLA-compatible (LibCarla ue58-dev protocol) traffic simulator without rende… |
+| 2026-12-04 02:36:33 | [livingproof-verifier](https://pypi.org/project/livingproof-verifier/) | 6.3.3 |  | 272.1 kB | Fixture reference verifier; not robot safety certification |
+| 2026-12-04 02:37:35 | [axiomweave](https://pypi.org/project/axiomweave/) | 1.1.0 | Doosik Kim | 858.3 kB | A Python-based formal mathematical proof language with a small trusted kernel |
+| 2026-12-04 02:41:09 | [vcst-ng](https://pypi.org/project/vcst-ng/) | 0.1.0rc1 | James Price <jpwice100@gmail.… | 130.8 kB | VUnit and cocotb smashed together: run cocotb tests from a VUnit run script |
+| 2026-12-04 02:41:15 | [ferrousdb](https://pypi.org/project/ferrousdb/) | 0.1.0rc4 |  | 19.5 kB | Python bindings (ctypes) over FerrousDB's stable C-ABI (ferrous_ffi). |
+| 2026-12-04 02:42:02 | [ys-file-sdk](https://pypi.org/project/ys-file-sdk/) | 0.1.0 |  | 178.5 kB | YS File 的 Python SDK：业务后端调用文件服务 /v1 接口 |
+| 2026-12-04 02:44:21 | [laiye-adp-sdk](https://pypi.org/project/laiye-adp-sdk/) | 2.0.0 |  | 79.7 kB | Python client for the Laiye ADP OpenAPI |
+| 2026-12-04 02:47:09 | [mecar](https://pypi.org/project/mecar/) | 1.0.0 | Asad Prodhan <prodhan82@gmail… | 557.6 kB | MECAR CLI and GUI package for the packaged Nextflow workflow |
+| 2026-12-04 02:47:12 | [logseq-todo](https://pypi.org/project/logseq-todo/) | 0.5.0 |  | 12.3 MB | A task manager for Logseq Markdown graphs, and an MCP server for them |
+| 2026-12-04 02:48:59 | [friend-conflict-mediate](https://pypi.org/project/friend-conflict-mediate/) | 1.0.1 | friend-conflict-mediate | 13.7 kB | 朋友矛盾调解双 Agent：情绪感知 Agent 接收用户与朋友闹矛盾后的委屈、生气情绪并持续捕捉情绪起伏；交友调解 Agent 客观梳理双方矛盾点、避开主观… |
+| 2026-12-04 02:50:41 | [aipass-spawn](https://pypi.org/project/aipass-spawn/) | 0.0.1 | AIPass | 2.2 kB | Reserved for the AIPass project: spawn, as a standalone package. Code arrives w… |
+| 2026-12-04 02:51:19 | [zo-cloud](https://pypi.org/project/zo-cloud/) | 0.1.0 |  | 734.9 kB | Zo Cloud API Python client: typed sync/async invocation, local CLI auth, SQL de… |
+| 2026-12-04 02:53:42 | [athenaeum-witness](https://pypi.org/project/athenaeum-witness/) | 0.2.0rc1 | Kromatic Innovation <open-sou… | 452.8 kB | A tamper-evident, hash-chained ledger that witnesses the prompts an LLM harness… |
+| 2026-12-04 02:55:24 | [llm-research-lab](https://pypi.org/project/llm-research-lab/) | 0.1.0 |  | 165.9 kB | Reproducible local tooling for small language-model research |
+| 2026-12-04 02:55:34 | [aipass-dev](https://pypi.org/project/aipass-dev/) | 0.0.1 | AIPass | 2.0 kB | Reserved for the AIPass project. Code arrives with 0.1.0. |
+| 2026-12-04 02:55:49 | [parent-child-mood-bridge](https://pypi.org/project/parent-child-mood-bridge/) | 1.0.1 | parent-child-mood-bridge | 13.4 kB | 亲子情绪桥接双 Agent：亲子情绪 Agent 识别孩子抵触沟通、压抑、逆反的信号并实时反馈情绪变化；亲子陪伴 Agent 转换平等视角、设计轻松聊天话题、… |
+| 2026-12-04 02:56:51 | [marathon-mac](https://pypi.org/project/marathon-mac/) | 0.1.2 |  | 4.3 kB | Keep your Mac awake while AI agents and local models work. The marathon command… |
+| 2026-12-04 02:57:03 | [gradepal-student](https://pypi.org/project/gradepal-student/) | 0.1.0 | YOUR NAME <you@example.com> | 9.4 kB | A tiny toolkit for students: GPA, final-exam grade calculator, study planner, f… |
+| 2026-12-04 03:00:31 | [codemeticulous](https://pypi.org/project/codemeticulous/) | 0.1.0 |  | 375.4 kB | Validate and convert software metadata with Pydantic |
+| 2026-12-04 03:02:37 | [toolairlock](https://pypi.org/project/toolairlock/) | 0.3.0 | Eidan Ansari | 428.6 kB | Preview, approve, dedupe, cap and audit every side effect an AI agent takes. |
+| 2026-12-04 03:03:14 | [kicad-smartnote](https://pypi.org/project/kicad-smartnote/) | 0.4.1 | KiCadSmartNote Contributors | 666.5 kB | Parametric engineering calculation and rich-text annotation widget system for K… |
+| 2026-12-04 03:04:23 | [pysemvar](https://pypi.org/project/pysemvar/) | 0.1.0 | Isaac Kerley | 3.9 kB | Add your description here |
+| 2026-12-04 03:08:09 | [speechtrace](https://pypi.org/project/speechtrace/) | 0.1.0 |  | 35.4 kB | Transcribe audio and video files with Speechtrace: punctuation, word timestamps… |
+| 2026-12-04 03:10:14 | [allgreen-sdk-beans](https://pypi.org/project/allgreen-sdk-beans/) | 0.0.1 | Anton Itskovich <itskovichae@… | 2.3 MB | Allgreen SDK for a FastAPI service: health, alerts, files, and the admin UI |
+| 2026-12-04 03:10:28 | [ragleap-phone](https://pypi.org/project/ragleap-phone/) | 0.1.0 | Antony <antony@ragleap.com> | 81.0 kB | Media layer for phone calls over RTP (G.711): frames, resampling, RTP packets a… |
+| 2026-12-04 03:11:38 | [atomsim](https://pypi.org/project/atomsim/) | 0.1.0 | SU3 Labs | 18.9 MB | Rust-native simulation engine for MEMS: structural mechanics, electrostatics an… |
+| 2026-12-04 03:12:17 | [antweft](https://pypi.org/project/antweft/) | 0.1.1 |  | 20.1 MB | Put Python, Rust, C, C++ and Go files in one folder and run them as one program |
+| 2026-12-04 03:13:08 | [miaochu-engine](https://pypi.org/project/miaochu-engine/) | 1.0.1 |  | 748.6 kB | 秒出视频 · 本机出片引擎（配音/程序化画面/配乐/硬字幕/质检） |
+| 2026-12-04 03:13:13 | [electronsim](https://pypi.org/project/electronsim/) | 0.1.0 | SU3 Labs | 11.8 MB | Rust-native SPICE circuit simulator: netlists, device models, DC, AC, transient… |
+| 2026-12-04 03:14:48 | [lightsim](https://pypi.org/project/lightsim/) | 0.1.0 | SU3 Labs | 41.1 MB | Rust-native simulation engine for photonic chips: FDTD on GPUs, mode solvers, e… |
+| 2026-12-04 03:15:51 | [qcert](https://pypi.org/project/qcert/) | 0.1.0 | Goutham Reddy Aenugu | 113.0 kB | Bidirectional OpenQASM 3 / Qiskit / Cirq <-> Google DeepMind Lean 4 (formal-qua… |
+| 2026-12-04 03:16:42 | [griip-onboarding-app](https://pypi.org/project/griip-onboarding-app/) | 0.0.1.dev31657 | VentionCo | 543.9 kB | GRIIP onboarding: the cell setup UI and its MachineMotion routes, run on the Ma… |

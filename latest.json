@@ -1,34 +1,41 @@
 {
   "list": {
-    "count": 27,
-    "from": "2026-12-04T01:29:44.852319Z",
-    "path": "data/new-packages-2026-12-04T02-18-34-359049Z.csv",
-    "to": "2026-12-04T02:18:34.359049Z"
+    "count": 34,
+    "from": "2026-12-04T02:18:34.359049Z",
+    "path": "data/new-packages-2026-12-04T03-18-41-116621Z.csv",
+    "to": "2026-12-04T03:18:41.116621Z"
   },
   "pending": [
     {
-      "attempts": 4,
-      "created_at": "2026-12-03T23:04:11Z",
-      "package": "open-payments-sdk",
-      "since": "2026-12-03T22:20:59.643819Z",
+      "attempts": 1,
+      "created_at": "2026-12-04T02:29:17Z",
+      "package": "google-cloud-agentregistryendpoint",
+      "since": "2026-12-04T02:18:34.359049Z",
       "version": null
     },
     {
-      "attempts": 3,
+      "attempts": 1,
+      "created_at": "2026-12-04T03:12:55Z",
+      "package": "moz-agent-tools",
+      "since": "2026-12-04T02:18:34.359049Z",
+      "version": null
+    },
+    {
+      "attempts": 4,
       "created_at": "2026-12-03T23:30:03Z",
       "package": "rna_draw",
       "since": "2026-12-03T23:22:08.837398Z",
       "version": null
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-04T01:43:21Z",
       "package": "tml-inference",
       "since": "2026-12-04T01:29:44.852319Z",
       "version": null
     }
   ],
-  "serial": 44561899,
+  "serial": 44563915,
   "source_truncated": false,
-  "window": "2026-12-04T02:18:34.359049Z"
+  "window": "2026-12-04T03:18:41.116621Z"
 }
