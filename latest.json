@@ -1,20 +1,20 @@
 {
   "list": {
-    "count": 44,
-    "from": "2026-12-04T12:18:35.522326Z",
-    "path": "data/new-packages-2026-12-04T13-19-47-513686Z.csv",
-    "to": "2026-12-04T13:19:47.513686Z"
+    "count": 47,
+    "from": "2026-12-04T13:19:47.513686Z",
+    "path": "data/new-packages-2026-12-04T14-21-51-575893Z.csv",
+    "to": "2026-12-04T14:21:51.575893Z"
   },
   "pending": [
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-04T11:20:43Z",
       "package": "airbox-python",
       "since": "2026-12-04T11:18:30.922087Z",
       "version": null
     }
   ],
-  "serial": 44583928,
+  "serial": 44587273,
   "source_truncated": false,
-  "window": "2026-12-04T13:19:47.513686Z"
+  "window": "2026-12-04T14:21:51.575893Z"
 }

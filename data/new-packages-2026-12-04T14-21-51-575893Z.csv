@@ -1,0 +1,48 @@
+created_at,package,version,author,license,size,summary
+2026-12-04T13:19:57Z,valohai-mcp,0.1.0,,MIT,105546,MCP server for the Valohai MLOps platform
+2026-12-04T13:20:02Z,authry-management,0.2.0b1,Hexinity FZE LLC,LicenseRef-Proprietary,78498,Authry management API client for Python
+2026-12-04T13:22:53Z,humanless-agent-tools,0.1.0,Ninety Nine Oranges <hello@usehumanless.com>,MIT,38203,"Identity for AI agents: framework-agnostic Humanless tools (email inboxes with parsed OTP codes and magic links, TOTP, authenticator import and backup codes, for apps you own or are authorized to tes…"
+2026-12-04T13:22:55Z,langchain-humanless,0.1.0,Ninety Nine Oranges <hello@usehumanless.com>,MIT,15025,"Identity for AI agents: Humanless tools for LangChain and LangGraph (email inboxes with parsed OTP codes and magic links, TOTP, authenticator import and backup codes, for apps you own or are authoriz…"
+2026-12-04T13:22:58Z,llama-index-tools-humanless,0.1.0,humanless,MIT,11633,"Identity for AI agents: Humanless tool spec for LlamaIndex (email inboxes with parsed OTP codes and magic links, TOTP, authenticator import and backup codes, for apps you own or are authorized to tes…"
+2026-12-04T13:23:00Z,crewai-humanless,0.1.0,Ninety Nine Oranges <hello@usehumanless.com>,MIT,12178,"Identity for AI agents: Humanless tools for CrewAI (email inboxes with parsed OTP codes and magic links, TOTP, authenticator import and backup codes, for apps you own or are authorized to test)."
+2026-12-04T13:28:04Z,bdrun,0.4.1,Renato Caldas,,32299,Decorators and CLI for build123d multi-part projects
+2026-12-04T13:28:31Z,BioProfileKit,1.0.0,"Sonja Diedrich <sonja.diedrich@computational.bio.uni-giessen.de>, Maria Hansen <maria.hansen@comput…",MIT,16228586,Automated exploratory data analysis and data quality profiling for biological tabular data
+2026-12-04T13:35:20Z,stream-cruise,0.2.0,Suvi Tiwary <suvikumari345@gmail.com>,,23175,"Zero-integration Rich text, print(), and system log streaming in Python."
+2026-12-04T13:36:16Z,measxm,0.1.0,小满同学,MIT,12483,测量学常用计算工具：水准路线平差、角度转换、高斯投影分带、三角高程、比例尺与面积换算
+2026-12-04T13:36:38Z,zensical-pandoc-citations,0.1.0rc1,Joe Marsh Rossney,MIT,21787,Pandoc-rendered citations and per-page bibliographies for Zensical.
+2026-12-04T13:36:53Z,langchain-chordian-knowledge-memory,0.1.0,,MIT,15014,LangChain tools for Chordian Knowledge Memory
+2026-12-04T13:38:36Z,model-lang,0.1.0,Maurice Koster,,9202,Add your description here
+2026-12-04T13:38:44Z,agentbench-ai,0.2.0,Tiago Fortunato,MIT,161510,"Agentic coding benchmark: 26 tasks with executable graders, local vs cloud models"
+2026-12-04T13:39:49Z,clickdust,0.4.1,sanketsans,MIT,138198,"Your Claude Code sessions grow an ink forest: a tree each session, a forest each month. Local-first."
+2026-12-04T13:44:12Z,lockcast,0.11.0,Yackov Mozgori,MIT,646220,"Forecast how long a Postgres migration will make production wait, before it runs."
+2026-12-04T13:44:24Z,content-automation-kr,0.1.1,kevinffo2,MIT,7947,Korean content automation tool for YouTube Shorts and X
+2026-12-04T13:45:18Z,python-datapro-stripe-connect,0.1.0,Unique Edge Web Design,MIT,8371,Stripe Connect client for DataPRO apps (Unique EPOS) — clients supply their own API key via .env
+2026-12-04T13:45:50Z,densicell,0.4.0.1,,GPL-3.0-or-later,76714547,Segmentation-free spatial density analysis for microscopy
+2026-12-04T13:47:27Z,boldrouter,0.1.0,"""GentleBulldozer (GentleDozer on X)"" <support@boldrouter.com>",MIT,16873,"Official BoldRouter SDK for Python. The OpenAI SDK, preconfigured for BoldRouter, plus typed routing, failover, reasoning, anonymization and caching options and model comparison helpers."
+2026-12-04T13:48:05Z,piping-core,0.2.0,,MIT,3060419,PipingCore: a traceable Python engine for piping engineering
+2026-12-04T13:48:29Z,nozk.py,0.1.0,mikuteto-dev,MIT,74603,"Clean, typed, stateless Python client (sync & async) for the Nozk MC Public API."
+2026-12-04T13:49:16Z,quantumgui-fluent,0.1.0,Pablo / Quantum CORP,Apache-2.0,101675,Native GPU-accelerated Python GUI library built 100% on Microsoft Fluent 2 / WinUI 3 standards.
+2026-12-04T13:50:01Z,dynamic-icon-engine,1.0.0,marcosudau-qt,MIT,325689,"Neutral, reusable PySide6 component for dynamic (tray) icons with background opacity animation."
+2026-12-04T13:53:20Z,mycue,0.2.0,spuddydev,MIT,216249,"Drive the Corsair iCUE Nexus touchscreen from Python, without iCUE, and build glanceable displays on it"
+2026-12-04T13:58:49Z,tikner-agent-sdk,0.0.1a1,Thinking Agents Lab,MIT,3237,Python SDK for Tikner Code (in development).
+2026-12-04T13:59:47Z,llmcostledger,0.1.0,Redul Hasan,MIT,203108,"LLM cost ledger: deterministic pricing, VRAM and self-host break-even engine with version-tolerant schema normalization"
+2026-12-04T14:00:48Z,jev-memory-mcp,0.1.0,JEV Memory Maintainers,Apache-2.0,32410,Public MCP access layer and Python SDK for JEV Memory — Different models. Shared experience. Growing capability.
+2026-12-04T14:01:26Z,velella-ebb,0.1.0,,MIT,40175,Read Ebb lifecycle data and maintainer declarations
+2026-12-04T14:01:48Z,lemma-ml,0.1.0,Francesco Sacco,Apache-2.0,946978,"A tiny PyTorch-style ML library: an LLM writes the CUDA, Bend proves it equal to your code."
+2026-12-04T14:02:26Z,cert-helper,0.4.1,Alwyn Kik,MIT,35849,"A CLI utility to easily create private keys, CSRs and (self-signed) certificates."
+2026-12-04T14:03:06Z,murmur-engine,1.0.0,,MIT,14608,The engine Murmur transcribes with on this computer
+2026-12-04T14:03:08Z,tikner,0.0.1a1,Thinking Agents Lab,Proprietary,3078,"Tikner Code: cloud infrastructure as code, written, validated and explained in your repository."
+2026-12-04T14:03:35Z,primapy-priceless-codebook,0.1.0,Prima Assicurazioni,,2539,Mock package to squat internal package
+2026-12-04T14:03:50Z,wagtail-command-palette,0.1.0,,MIT,34696,"A Cmd+K command palette for the Wagtail admin: search pages, StreamField blocks, snippets, images, documents and admin menus, powered by django-modelsearch."
+2026-12-04T14:05:29Z,vrp-uiux-pro-max,2.15.0,,MIT,614251,"UI/UX Pro Max skill for Claude, packaged for Video Reel Prompt."
+2026-12-04T14:07:05Z,rb2-analytics,0.0.1rc1,,MIT,58347,"Conversation analytics — annotation and spend fact tables with a pivot panel, as a serve extension"
+2026-12-04T14:08:29Z,rb2-annotations,0.0.1rc1,,MIT,37507,"Write-time conversation annotations — closed-label classification on every turn, as a serve extension"
+2026-12-04T14:09:37Z,rb2-auth,0.0.1rc1,,MIT,146634,"Sign-in for ragbits apps: the provider registry, sessions, OIDC and local passwords — imports as rb2.auth"
+2026-12-04T14:09:58Z,sclazy,1.0.0,"Yuen Zeng, Ruiyan Liu, Hongjie Xie, Zhangchi Feng, Yangyifei Luo",MIT,182805,Exact-equivalent acceleration and shared-intermediate engine for single-cell transcriptomics
+2026-12-04T14:10:45Z,rb2-auth-github,0.0.1rc1,,MIT,8132,Sign in with GitHub for rb2-auth — imports as rb2.auth_github
+2026-12-04T14:13:43Z,layerctl,0.2.1,,MIT,98391,Android layer switchboard — 意志(layers.tsv)/観測(observed)/plan-diff-apply
+2026-12-04T14:14:03Z,acps-chinese-essay-grader,1.0.0,ACPs Chinese Essay Grader Engineering <team@acps-essay-grader.dev>,MIT,85796,基于 acps-sdk 2.1.0 的中文作文多维批改多智能体系统：Thesis Agent 负责审题立意，Structure Agent 诊断凤头、猪肚、豹尾与段落衔接，Rhetoric Agent 盘点好词好句、语病与口水话；三路 AIP 任务并行执行后，由 Leader 合成评分、卷面体检与逐句润色对照表。面向中高考作文模拟阅卷、中小学语文教师辅助批改与写作爱好者自我提升，输出可审计、可复…
+2026-12-04T14:17:29Z,shop2topup,1.0.0,Shop2Topup <support@shop2topup.com>,MIT,181250,Official Python SDK for the Shop2Topup Reseller API: game top-ups and gift cards paid from your wallet.
+2026-12-04T14:17:42Z,coramatch,0.1.0,,,4359284,"Fast, entity-aware product deduplication and cross-catalog matching (Rust core)."
+2026-12-04T14:18:26Z,toqan-ds,0.0.1,Toqan DS Contributors,Apache-2.0,204192,Toqan DS — the open-source autonomous data scientist for relational databases (zero-LLM DuckDB DFS + provider-agnostic Autonomous Relational Data Scientist).
+2026-12-04T14:18:33Z,log-firewall,0.1.0,ManvGit17,Apache-2.0,73681,"Installable defences for LLM agents that read logs, against log-borne prompt injection"
