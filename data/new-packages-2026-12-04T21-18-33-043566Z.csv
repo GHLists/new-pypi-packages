@@ -1,0 +1,44 @@
+created_at,package,version,author,license,size,summary
+2026-12-04T20:19:51Z,cheby-xva,0.1.0,,MIT OR Apache-2.0,984412,"Fast CPU-native XVA, CVA, DVA, FVA, MVA, and PFE acceleration using certified Chebyshev interpolation, Smolyak sparse grids, and oversampled TT-Cross with Dafny 4 formal proofs."
+2026-12-04T20:22:41Z,aws_sdk_codeconnections,0.0.0,,Apache-2.0,2038,Placeholder reserving the aws_sdk_codeconnections name. Not yet functional.
+2026-12-04T20:22:52Z,aws_sdk_partnercentral_benefits,0.0.0,,Apache-2.0,2122,Placeholder reserving the aws_sdk_partnercentral_benefits name. Not yet functional.
+2026-12-04T20:22:52Z,gamacua,0.1.1,,MIT,7954,Verified desktop actions with a receipt for every click (MCP server over the HC daemon)
+2026-12-04T20:23:06Z,aws_sdk_internetmonitor,0.0.0,,Apache-2.0,2044,Placeholder reserving the aws_sdk_internetmonitor name. Not yet functional.
+2026-12-04T20:23:21Z,aws_sdk_partnercentral_channel,0.0.0,,Apache-2.0,2114,Placeholder reserving the aws_sdk_partnercentral_channel name. Not yet functional.
+2026-12-04T20:25:17Z,ravenrepo-agent-guard,0.3.2,The agent-guard Authors,Apache-2.0,152764,"Guardrails for AI coding agents: refuse shortcuts at edit time, gate 'all tests pass' claims on real checks, and prove behaviour for guarded builds."
+2026-12-04T20:26:00Z,circleflake,0.1.3,Circle Flake,"MIT License Copyright (c) 2026 Circle Flake Permission is hereby granted, free of charge, to any pe…",21466,Agent execution tracing SDK for Circle Flake
+2026-12-04T20:28:08Z,fiscalbase,1.0.1,,Apache-2.0,301878,Cliente Python de la API de facturación electrónica de Fiscalbase
+2026-12-04T20:30:22Z,clipfarmer,2.1.0,Your Name <you@example.com>,MIT,45892,AI-assisted short-form video clip farming from the terminal
+2026-12-04T20:30:32Z,temperature-index,0.3.1,Irakli Janiashvili <irakli.janiashvili@gmail.com>,,12028,Temperature index for news media coverage
+2026-12-04T20:31:36Z,agent-hub-local,0.2.0,,MIT,11537275,"Local-first, sandboxed goal runner that orchestrates your AI agents, CLI tools, skills, and MCP servers with reviewable plans, permission gates, and full audit trails."
+2026-12-04T20:31:40Z,hermes-incident-commander,2.10.0,Lethe044,MIT,230479,"Autonomous SRE agent that detects, diagnoses, heals, and learns from production incidents - with a standalone real-host watchdog that needs no Hermes install, just an Anthropic API key."
+2026-12-04T20:32:24Z,aioepisode,0.1.1,shr00mie,MIT,29811,Async TCP JSON client for Episode EA-RSP multi-zone amplifiers
+2026-12-04T20:32:39Z,mohammad-saeed-nahlous,0.1.0,Mohammad Saeed Nahlous <mohammad.saeed.nahlous@motopp.nl>,"Copyright 2026 Mohammad Saeed Nahlous Redistribution and use in source and binary forms, with or wi…",6998,My first package!
+2026-12-04T20:34:08Z,neutralino-python,0.1.0rc1,neutralino-python contributors,MIT,5770834,"Desktop apps in Python on the unmodified Neutralinojs runtime: typed native SDK, Python-only UI toolkit, RPC bridge, packaging and updates"
+2026-12-04T20:36:10Z,screen-relay,0.1.6,,Apache-2.0,21066,Run the screen-relay CLI from Python tools such as uvx and pipx.
+2026-12-04T20:36:34Z,bujo-journal-ing1,0.1.1,"Manohisoa MBELO NDRIAMANAMPY, Joseph KOUTO-MESSAN, Shems BOUDJEBINA",MIT,67436,Bibliothèque Python de gestion d'un Bullet Journal (méthode Ryder Carroll).
+2026-12-04T20:40:43Z,torchdoctor,0.1.0,,MIT,61518,Training diagnostics and health monitoring for PyTorch models
+2026-12-04T20:44:28Z,at7282-rekor-monitor,0.1.0,Andy Then,MIT,10966,A command-line verifier for entries in the Sigstore Rekor transparency log.
+2026-12-04T20:44:55Z,ramap,1.0.0,,,3178,Utility library
+2026-12-04T20:48:08Z,envdb,0.3.0,Mario,MIT,52961,"MCP server and terminal viewer for the databases in your project's .env (PostgreSQL, MySQL, SQLite)"
+2026-12-04T20:48:35Z,amiberry-mcp-server,1.1.1,midwan,GPL-3.0-or-later,428300,MCP server for controlling the Amiberry Amiga emulator from any MCP-compatible AI assistant
+2026-12-04T20:49:39Z,focus-day-tui,1.0.0,,,144218,Terminal UI for the OSPSD Team 4 product service: plan and book a focus day.
+2026-12-04T20:50:53Z,gt-cyber,0.1.0,Diego Santos <santosdiegoreyes@gmail.com>,MIT,10917,Lightweight Python library and CLI for cyber threat intelligence and indicator validation.
+2026-12-04T20:51:05Z,atlas-governed,0.1.0,MuhammadAiez,MIT,241408,"A governed, dependency-free agent orchestrator, shipping a catalogue of 40 agent systems: L0/L1/L2 hierarchy, policy gate, audit trail, tiered memory."
+2026-12-04T20:52:55Z,n47lens,0.1.0,Alessandro Tulli (N47Lab),MIT,138084,"Monitor the online presence of research outputs across GitHub, Zenodo, PyPI and OpenAlex."
+2026-12-04T20:58:17Z,dxrp-mcp,1.0.0,,MIT,462296,MCP server and typed client for the DXRP network API
+2026-12-04T20:59:19Z,localnet-lite,0.1.0,Juwonlo,MIT,259691,"Test Bittensor subnets on a laptop: a lightweight simulated chain, a remote real chain, and a parity check between them."
+2026-12-04T21:00:35Z,physicsnemo-mesh,0.0.0a0,NVIDIA Kitmaker Team,Apache-2.0,1064,Zero version placeholder for physicsnemo_mesh
+2026-12-04T21:01:14Z,antidetect,2.1.0,MaestroOfAutomation,MIT,1333168,"Antidetect Chrome profiles with their own proxy, location and storage: a GUI app and a Python library"
+2026-12-04T21:01:14Z,multivendor-netconf-mcp,0.3.1,,MIT,79580,"An MCP server for routers over NETCONF (Junos, IOS XE, IOS XR): router-checked dry runs, changes as model paths, confirmed commits"
+2026-12-04T21:04:04Z,git-ferret,0.1.0,Fran,GPL-3.0-only,158630,Read-only reporting tool for auditing many local git repositories
+2026-12-04T21:04:33Z,peertube-cli,18,Tobias Mueller <tobiasmue@gnome.org>,AGPL-3.0-or-later,74488,"A Python command-line client for PeerTube video uploading, bulk scheduling, and channel management"
+2026-12-04T21:07:02Z,kaonjson,0.1.0,Dave (davedx),MIT,177961,"Ultra-fast strict RFC 8259 JSON parser, serializer, and streaming engine for Python (C11 + ARM64 NEON/PMULL)"
+2026-12-04T21:08:38Z,tda-sparse-vr,0.1.1,Jan Aerts,MIT,32367,Thin out Vietoris-Rips graphs
+2026-12-04T21:08:43Z,pashe,0.1.0,Eugene Liukin,MIT,551425,"Caching for Python services, sync and async: stale results, no stampedes, tags, near caches, locks and rate limits over Redis, Postgres, memcached, SQLite or memory"
+2026-12-04T21:11:41Z,af3-faster,0.4.0,,Apache-2.0,53229673,"Fast mode for an existing AlphaFold 3 install: FlashPairformer + Pallas levers, exact-math extra levers, per-GPU profiles"
+2026-12-04T21:12:32Z,reel-lens-mcp,0.1.0,,MIT,824356,"Local MCP server that lets Claude watch videos: download with yt-dlp, still frames, Whisper transcript."
+2026-12-04T21:16:55Z,mp-hdc-inference,0.2.0,,PolyForm-Noncommercial-1.0.0,41028,MP-HDC inference runtime and P1/P2 MTEB adapter
+2026-12-04T21:17:14Z,karaslang,1.0.0,,,8468,"Karas (.kg) interpreter with math, numvarutils, and Graph/Scelastapa mode"
+2026-12-04T21:17:52Z,surveynator,0.1.0,,,2728,Official Surveynator CLI for synthetic surveys
+2026-12-04T21:18:16Z,mcp-gate-firewall,0.1.0,mcp-gate contributors,MIT,131345,"Lightweight, 100% local runtime security proxy and policy firewall for MCP servers"
