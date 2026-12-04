@@ -1,27 +1,20 @@
 {
   "list": {
-    "count": 58,
-    "from": "2026-12-04T11:18:30.922087Z",
-    "path": "data/new-packages-2026-12-04T12-18-35-522326Z.csv",
-    "to": "2026-12-04T12:18:35.522326Z"
+    "count": 44,
+    "from": "2026-12-04T12:18:35.522326Z",
+    "path": "data/new-packages-2026-12-04T13-19-47-513686Z.csv",
+    "to": "2026-12-04T13:19:47.513686Z"
   },
   "pending": [
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-04T11:20:43Z",
       "package": "airbox-python",
       "since": "2026-12-04T11:18:30.922087Z",
       "version": null
-    },
-    {
-      "attempts": 3,
-      "created_at": "2026-12-04T09:56:15Z",
-      "package": "django-sidekit",
-      "since": "2026-12-04T09:18:39.690056Z",
-      "version": null
     }
   ],
-  "serial": 44581722,
+  "serial": 44583928,
   "source_truncated": false,
-  "window": "2026-12-04T12:18:35.522326Z"
+  "window": "2026-12-04T13:19:47.513686Z"
 }
