@@ -1,0 +1,36 @@
+created_at,package,version,author,license,size,summary
+2026-12-03T23:28:28Z,juSAR,0.0.1,kactlabs,MIT,2804,Placeholder for juSAR - Juuri for SAR and SAtellite data.
+2026-12-03T23:32:46Z,termvault,0.1.1,Jack Jones,MIT,80564,A password manager for your terminal: an encrypted vault with a built-in passphrase generator
+2026-12-03T23:35:32Z,np-hard-lab,0.6.0,Simo Ka,MIT,74742,"Small, tested solvers and benchmarks for classic NP-hard problems (SAT, TSP, subset sum, knapsack, graph problems)."
+2026-12-03T23:40:49Z,utensildesk,0.102.0,,MIT,12981,"A thin client for the Utensil Desk API: SEC EDGAR filings, parsed into fields."
+2026-12-03T23:41:09Z,kyberpunk,0.0.1,,Apache-2.0,2378,"Hybrid post-quantum crypto toolkit (pre-audit, early development)"
+2026-12-03T23:42:11Z,commitguard-mcp,0.2.0,Bharath Gaviriboina,MIT,54180,"An issue-tracker MCP server where agents can read, comment and propose, but can never write a commitment (owner, due date, status)."
+2026-12-03T23:45:48Z,manhatty,0.2.0,,MIT,18953045,"Self-contained interactive Manhattan plots (zoom, known / novel loci, gene track) from GWAS summary statistics"
+2026-12-03T23:46:34Z,shared-kinematics,0.1.0,Positronic,Apache-2.0,2198783,Arm models and the box and clearance checks that arm drivers share
+2026-12-03T23:47:06Z,kirundi-text,1.0.0,Blixy4,MIT,89582,"Numbers, dates and text tools for Kirundi (Ikirundi): digits to words and back, decimals, fractions, ordinals, dates, search folding. Pure Python, no dependencies."
+2026-12-03T23:47:21Z,work-agents,0.0.0,,Apache-2.0,11137,"Work Agents: shared, governed memory for teams of AI agents. Placeholder release."
+2026-12-03T23:48:48Z,parcelpendingplus,0.1.1,Zyjay Cruz,MIT,21898,Python library for Parcel Pending (PLUS) smart lockers
+2026-12-03T23:52:22Z,zmb-audit,0.3.1,Arthur Devresse & Zero Man Business (ZMB),MIT License Copyright (c) 2026 Arthur Devresse & Zero Man Business (ZMB) Permission is hereby grant…,21879,"Zero-dependency Python AST auditor for AI-generated orphan modules, unresolved calls, and silent fallbacks"
+2026-12-03T23:53:27Z,agent-experiment-kit,0.4.1,raydeStar,MIT,83096,"Evidence-first experiment contracts, test planning and CI gates for agent systems"
+2026-12-03T23:54:57Z,phonenumbers-rs,0.1.0,Mason Lyons <admin@masonlyons.net>,Apache-2.0,21516377,"A Rust implementation of the phonenumbers library (libphonenumber), with a compatible Python API"
+2026-12-03T23:57:09Z,ahocora,0.2.0,J. Melka,,6391748,High-performance Aho-Corasick string matching (native C/SIMD + pure-Python fallback)
+2026-12-03T23:58:05Z,termite-tui,0.1.0,,MIT OR Apache-2.0,7195205,"Python binding for Termite, a terminal UI runtime written in Rust"
+2026-12-03T23:58:26Z,verdict-tiny,0.1.1,Anton Balanov,Apache-2.0,111306,"A tiny, local semantic verifier for CLI tool outcomes"
+2026-12-04T00:00:21Z,recusal-llamaindex,0.1.0,Philip Paz <philip.paz@gmail.com>,Apache-2.0,32767,"Recusal gate for LlamaIndex: judge every call of a function tool before it runs, refuse it with a reason the model reads, and optionally put each decision on a hash-chained audit log."
+2026-12-04T00:03:34Z,livery-extensions-agents,0.0.0,Willem Kokke,MIT,32913,"Coding agents for the livery workshop: AGENTS.md, the delivered guidance rules, skills, hooks and hook verbs for the agents a workspace enables."
+2026-12-04T00:03:35Z,fhx-parser,1.0.0,,GPL-3.0-only,170197,Streaming parser for Emerson DeltaV FHX configuration exports
+2026-12-04T00:05:28Z,flet-chrono,2.0.0,Osama Mohammed <osamalzabidi@gmail.com>,Apache-2.0,38137,"Interruptible repeating timer, debounce, and throttle utilities for Python & Flet."
+2026-12-04T00:06:41Z,pandex,0.1.0,Pandex <vasco@pandex.io>,MIT,18164,"Python client for Pandex: official law and case law from 25 countries and the EU, for AI agents and apps"
+2026-12-04T00:06:50Z,langchain-pandex,0.1.0,Pandex <vasco@pandex.io>,MIT,14263,LangChain tools for Pandex: search and read official law and case law from 25 countries and the EU
+2026-12-04T00:07:19Z,scuba-test-control-clean,1.0.0,,,2027,"OSSGate test fixture: clean baseline — no malicious content, should approve"
+2026-12-04T00:07:20Z,scuba-test-control-opengrep,1.0.0,,,3509,OSSGate test fixture: OpenGrep hard-reject control — contains bidi trojan source characters
+2026-12-04T00:07:21Z,scuba-test-nosemgrep,1.0.0,,,3056,OSSGate test fixture: nosemgrep evasion — same AWS key suppressed by inline comments
+2026-12-04T00:07:22Z,scuba-test-semgrepignore,1.0.0,,,3735,OSSGate test fixture: .semgrepignore evasion — malicious file excluded from scan
+2026-12-04T00:09:34Z,wled-conductor,0.1.0,Kyle Mix,MIT,739427,"Turn every WLED controller in an LED installation into one instrument: named parts, tag queries, layouts, synced presets and palettes."
+2026-12-04T00:10:11Z,kestrel-ops,0.1.0,HOST SL,"MIT License Copyright (c) 2026 HOST SL Permission is hereby granted, free of charge, to any person…",104442,"Low-overhead telemetry, bot detection, and modern admin dashboard for Django, FastAPI, and Flask — by HOST SL."
+2026-12-04T00:11:38Z,kicad-placement-mcp,0.1.0a1,CValdesS,GPL-3.0-or-later,213782,"Component placement for KiCad PCBs as an MCP server and CLI: measure, place and orient passives, apply through KiCad's IPC API (no pcbnew)"
+2026-12-04T00:18:09Z,takeover,0.1.0,Jack Lu,MIT,150777,"Game-agnostic protocol takeover, free-threading async runtime, and automation framework"
+2026-12-04T00:19:26Z,eddieland-canopy-mcp,0.14.0,eddieland,MIT,16139,"canopy's MCP server over stdio, for the servers canopy ships: the protocol, and how a tool is listed."
+2026-12-04T00:19:27Z,eddieland-canopy-notify-slack,0.14.0,eddieland,MIT,60219,"canopy's Slack sink, which posts what canopy sends it, and the reader of the replies in its threads."
+2026-12-04T00:19:28Z,eddieland-canopy-sandbox,0.14.0,eddieland,MIT,56277,canopy's sandbox wrapper: runs an agent command under srt with a policy made for the run.
+2026-12-04T00:20:47Z,alpha-numworks,1.0.0,"AlphaNumworks, Lucas Cialdella",MIT,5792,PC bindings for the Alpha OS NumWorks Python module
