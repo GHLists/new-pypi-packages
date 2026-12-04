@@ -1,0 +1,41 @@
+created_at,package,version,author,license,size,summary
+2026-12-04T19:20:30Z,doggy-diamondz,1.2.2,Doggy Diamondz,MIT,15451,"Python SDK for the Doggy Diamondz API: live vault baskets, wallet positions, token safety checks, DEX prices and partner deposits."
+2026-12-04T19:22:41Z,beanbankrules,0.1.1,Couchguy Labs,MIT,31961,Bank rules for Beancount: categorize imported transactions with rules kept in the ledger
+2026-12-04T19:24:26Z,beancron,0.1.1,Couchguy Labs,MIT,35572,A crontab that lives in your Beancount ledger
+2026-12-04T19:25:07Z,beanbuckets,0.1.1,Couchguy Labs,MIT,28237,"Buckets for Beancount: split an account into sub-accounts in memory, from metadata"
+2026-12-04T19:28:23Z,pypsa-bmi,0.1.0,Northline Hydrology <info@northlinehydrology.com>,MIT,231548,"PyPSA networks through the Basic Model Interface (BMI 2.0), as a rolling-window dispatch component whose energy balance closes"
+2026-12-04T19:29:31Z,musicxml-instruments,0.1.0,Tomer Mayost,MIT,51154,"Clean-room MIT Python library for MusicXML 4.0 instrument resolution, multilingual score labels, transposition inference, and Section Strings emission."
+2026-12-04T19:30:34Z,sisyphus-agent,0.1.2,,MIT,135673,"Autonomous GitHub issue resolver: reproduces a bug, fixes it in a Docker sandbox, and verifies the fix with tests."
+2026-12-04T19:34:06Z,dataprep-mcp,0.1.0,Nadun Sooriyaarachchi <nadunbiz27@gmail.com>,MIT,140120,MCP server for agent-driven dataset analysis with human-in-the-loop preprocessing
+2026-12-04T19:34:17Z,odoo-addon-fleet-vehicle-category-analytic,18.0.1.0.0.3,"Arnaud Layec, Akretion, Odoo Community Association (OCA)",AGPL-3,32665,Define Analytic Account per vehicle category
+2026-12-04T19:35:52Z,tokenizer-tax,0.2.0,Anri Lombard,MIT,68517,How many more tokens and dollars the same text costs across 222 languages and 9 LLM tokenizers.
+2026-12-04T19:36:42Z,esp32-firmware-framework,0.1.0,,,17285,"Scaffold, build, package, and flash PlatformIO ESP32 Arduino sketches."
+2026-12-04T19:37:42Z,qodalis-cli-server-plugin-docker,1.0.0b39,Nicolae Lupei <nicolae.lupei@qodalis.com>,MIT,576886,"Docker containers, images, stacks, volumes and networks plugin for Qodalis CLI servers: commands, API, MCP, exec socket and Console page"
+2026-12-04T19:37:45Z,online-explorer,0.1.261205.1,eleksbai,Apache-2.0,150646,"A colorful local file explorer in your browser - a batteries-included replacement for `python -m http.server`, with preview, editing and upload."
+2026-12-04T19:39:20Z,tabula-memory,0.1.0,parthagni22,MIT,104542,"Tabula: governed memory for AI agents. MCP server + CLI that never stores personal data in clear text and proves it forgot a person, including everything inferred from them."
+2026-12-04T19:42:39Z,boos-webfetch,0.1.1,BOOS-WEBFETCH,LicenseRef-Proprietary,49760,A Python website source-fetching module with a command-line interface
+2026-12-04T19:44:07Z,digital-metrics,0.12.0,Wasil Kas,MIT,201713,"Object detection evaluation library: precision, recall, mAP50/75/50-95, F1, Cohen's kappa, confidence intervals."
+2026-12-04T19:44:52Z,hushfang,0.1.0,,,37538,Redact registered Pydantic secret values in formatted Python logs
+2026-12-04T19:46:17Z,openform-core,0.1.0,OpenForm / FireForm contributors,"MIT License Copyright (c) 2026 FireForm Permission is hereby granted, free of charge, to any person…",211816,"Headless PDF form discovery, AI extraction, and port-agnostic LLM/audio provider core."
+2026-12-04T19:47:10Z,loadtracer,0.9.1,Connor Ferster <connor@structuralpython.com>,,73569,LoadTracer is a package that converts JSON output from papermodels
+2026-12-04T19:48:53Z,aws_sdk_devops_agent,0.0.0,,Apache-2.0,2014,Placeholder reserving the aws_sdk_devops_agent name. Not yet functional.
+2026-12-04T19:49:17Z,aws_sdk_mailmanager,0.0.0,,Apache-2.0,1998,Placeholder reserving the aws_sdk_mailmanager name. Not yet functional.
+2026-12-04T19:52:20Z,rigload,0.1.0,Yusuf Bedri Bitiren,MIT OR Apache-2.0,6700651,"Fast, calibration-aware multi-modal (RGB-D) data loader with a Rust core"
+2026-12-04T19:52:39Z,fitsgl,0.2.0,Hollis Akins,MIT,578309,Convert FITS mosaics into multi-resolution fpacked FITS pyramids for HTTP range-request browser rendering
+2026-12-04T19:52:45Z,disclosary,0.1.0,,Apache-2.0,100534,"Python client for the Disclosary API: Content Credentials signing, watermarks and provenance verification."
+2026-12-04T19:53:09Z,meta-analysis-screen,0.2.1,"Roy M. Gabriel, Michael Galarnyk, Pranesh Sathish Kumar, Nattakorn Kittisut, Abanoub E. Abdelmalak,…",CC-BY-4.0,1270321,"Full-text, section-aware literature screening for systematic reviews and meta-analyses."
+2026-12-04T19:56:52Z,4Token,0.1.0,Ant,MIT,12323,"Lightweight, zero-dependency SQLite login token addon for Python"
+2026-12-04T19:58:08Z,mpy-workbench,0.2.1,,MIT,52105,"Run, upload and debug MicroPython on a board over USB, from the terminal or any MCP client (Claude Code, Cursor…)."
+2026-12-04T19:58:50Z,whitakerlib,0.4.1,,EUPL-1.2 AND LicenseRef-Whitaker-WORDS,23976746,Takes a Latin word and returns the readings William Whitaker's WORDS would give it. Offline and self-contained.
+2026-12-04T19:59:17Z,truvon,0.1.0,,MIT,20735,"Find, check and act on U.S. businesses from any agent, with every fact's source and date, and report how it went."
+2026-12-04T20:01:37Z,watchlight-bedrock,0.4.0,Watchlight AI <team@watchlight.ai>,Apache-2.0,228208,"Fail-closed Watchlight authorization for AWS Bedrock: governed bedrock-runtime and bedrock-agent-runtime clients, Bedrock Agents hosted capabilities, and an action-group Lambda decorator (independent…"
+2026-12-04T20:01:41Z,ai-research-orchestrator,0.1.0,,MIT,38872,"Local-first, model-independent coordination and review tracking for research"
+2026-12-04T20:02:34Z,party-atr,0.2,Benjamin Kiessling <mittagessen@l.unchti.me>,Apache-2.0,211555,Page-wise Recognition of Text-y: line transcription without bounding polygons
+2026-12-04T20:05:21Z,anyspan,0.0.1,,Apache-2.0,3346,"Spans, sinks, and telemetry adapters for async and blocking Python"
+2026-12-04T20:06:21Z,aws_sdk_mediapackagev2,0.0.0,,Apache-2.0,2025,Placeholder reserving the aws_sdk_mediapackagev2 name. Not yet functional.
+2026-12-04T20:10:31Z,reorderkit,0.1.0,Ejielo Maluibe Ogbuefi,Apache-2.0,58234,"Demand forecasting and reorder planning for small manufacturers and distributors, from a spreadsheet, without a data team."
+2026-12-04T20:10:41Z,holon-om,0.0.25,,MIT,5512044,In-process Python bindings for holon-sh/om via WebAssembly (compile and serve OpenAPI & GraphQL APIs as MCP servers without subprocesses).
+2026-12-04T20:12:45Z,genopick,0.3.0,Joash Joshua Ayo,MIT,355664,Genomic Selection Model Benchmarking CLI for Plant Breeding
+2026-12-04T20:14:38Z,decidio-verify,0.23.0,OmniTwin Technologies Inc.,Apache-2.0,43517,"Standalone offline verifier for Decidio Authority Receipts (W3C VC, eddsa-jcs-2022, Ed25519 did:key). Verify a sealed receipt's signature, content binding and chain order with no Decidio account and…"
+2026-12-04T20:15:57Z,aws_sdk_neptune_graph,0.0.0,,Apache-2.0,2026,Placeholder reserving the aws_sdk_neptune_graph name. Not yet functional.
+2026-12-04T20:16:42Z,detection-graph,0.1.2,Andrew Dotson,MIT,115896,Interactive MITRE ATT&CK detection coverage graph for Microsoft security products
