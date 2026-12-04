@@ -1,0 +1,59 @@
+created_at,package,version,author,license,size,summary
+2026-12-04T11:19:39Z,wagtail-simple-seo,0.1.2,Donald Ushman,MIT,28661,Lightweight SEO metadata and social sharing support for Wagtail.
+2026-12-04T11:19:43Z,qmml,1.1.0,"Seung-Jae Shin, Hwayeon Kim, Kara D. Fong, Aron Walsh",MIT,121327,"Constant-potential QM/ML simulations of electrochemical interfaces: DFT training-data preparation, cube tools, Poisson solver and the LAMMPS+CP2K driver"
+2026-12-04T11:20:28Z,inflowave-agent,0.1.0,,MIT,19752,"SDK for Inflowave code agents (beta). Read input, push results, ask the buyer, charge for results."
+2026-12-04T11:20:30Z,inflowave-cli,0.1.0,,MIT,44907,"The `inflowave` command line for building, testing and pushing code agents (beta)."
+2026-12-04T11:20:39Z,dex-connector-amazon-sns,0.1.0,,MIT,85537,Amazon SNS connector for Dex Flows
+2026-12-04T11:22:18Z,livingproof-unitree-g1,2.6.1,,Apache-2.0,71838,"Unitree G1 robot package: pinned model, published controllers and the MuJoCo adapter"
+2026-12-04T11:25:03Z,moria-lci,1.0.0,"Jonas Klimt, CML, Leiden University",,209269,"Open-source, Python-based parametrized model for generating life cycle inventories of mineral supply chains."
+2026-12-04T11:25:30Z,tk-native-win,0.1.0,bvb6417 and TkWebUI contributors,MIT,3129499,Isolated Windows x64 Tcl/Tk 8.6 runtime with synchronous Win32 native painting for Tkinter
+2026-12-04T11:25:54Z,platybus-spark,0.1.1,Yaroslav Ozerov,MIT,33470,"Platybus plugin: Apache Spark connector (Spark Connect, Arrow results) and a sandbox Spark."
+2026-12-04T11:25:56Z,platybus-sqlite,0.1.1,Yaroslav Ozerov,MIT,8992,Platybus plugin: SQLite connector (DuckDB sqlite extension).
+2026-12-04T11:25:58Z,platybus-sqlmodels,0.1.1,Yaroslav Ozerov,MIT,21978,"Platybus plugin: lightweight SQL + Jinja model engine (ref, source, config, incremental)."
+2026-12-04T11:26:00Z,platybus-superset,0.1.1,Yaroslav Ozerov,MIT,11087,Platybus plugin: Apache Superset dashboards embedded as a web view.
+2026-12-04T11:26:47Z,minimindslab-yaml-front-matter-split,0.1.0,MiniMindsLab,MIT,7534,"Split a text blob into optional YAML front matter and body text, returning deterministic structure without parsing YAML."
+2026-12-04T11:28:01Z,sqlprove,0.3.0,,MIT,179793,"Proof-carrying SQL cost optimizer for BigQuery, Snowflake, and dbt using Z3 SMT and DuckDB verification"
+2026-12-04T11:28:06Z,minimindslab-record-field-intersection,0.1.0,MiniMindsLab,MIT,8031,"Compute which fields are present in every record, present in any record, and missing per record for a deterministic {records:[objects]} input shape."
+2026-12-04T11:28:40Z,urdido,0.1.0,Alexandre Oliveira,Apache-2.0,596337,"Build a narrated video from a declaration: timeline, cuts, mix, cards, captions and export."
+2026-12-04T11:29:17Z,vhromejs,0.1.1,vhromejs contributors,MIT,38000960,"Chromium's V8 and a Chrome browser surface for Python, with no browser, renderer, CDP or Node"
+2026-12-04T11:33:51Z,tlscheck,0.2.3,Andreas Jung,,50598,"Textual TUI that audits TLS versions, ciphers, key exchange and post-quantum readiness of hosts listed in domains.ini"
+2026-12-04T11:34:53Z,hdp-core-py,0.1.0,Helixar AI,Apache-2.0,21230,Python signing and verification for HDP protocol versions 0.1 and 0.2
+2026-12-04T11:36:48Z,ovos-skill-house-persona,0.0.1a1,emkay-voice,Apache-2.0,51158,"OpenVoiceOS skill: when the device doesn't know, ask the house's assistant - a larger model the house lends through ovos-PHAL-plugin-peers (ovos.persona). Off until turned on"
+2026-12-04T11:37:03Z,llmctl-cli,0.5.0,Ana Alonso,MIT,154682,"Cross-platform CLI to manage llama-server router presets, Hugging Face GGUF models, hardware probes, skills, and local/remote services."
+2026-12-04T11:38:13Z,ship-gh,1.0.0,Shesanth,MIT,13266,Check and publish project to github with just one command.
+2026-12-04T11:39:43Z,gitvouch,0.1.0,Jake Zhang,MIT,60623,"Zero-daemon, Git-native acceptance-criteria locking, evidence-gated verification, and auditable repo memory for AI coding agents."
+2026-12-04T11:39:48Z,actual-to-firefly,0.1.0,Jake Zhang,MIT,41431,"Idempotent, balance-verified migration CLI from an Actual Budget SQLite database to Firefly III."
+2026-12-04T11:40:02Z,tradinglookup,0.1.0,TradingLookup,MIT,26882,"Zero-API-key Python SDK for TradingLookup CC BY 4.0 open financial datasets, REST API endpoints and MCP tools."
+2026-12-04T11:42:45Z,common-agent,0.1.0,,,691995,企业级智能体配置化交付层：AgentScope 官方平台之上的部门 starter
+2026-12-04T11:44:31Z,therag,0.9.0,,,25188,Therag - RAG as API client
+2026-12-04T11:45:19Z,grootveil,2.0.0,,,56290,"Find PII (scan), change it (protect) and put it back (restore), with the GrootVeil fine-tuned model and rules."
+2026-12-04T11:48:28Z,unittest-live-report,0.1.0,Vsoapmac <49892459+Vsoapmac@users.noreply.github.com>,MIT,85913,A unittest result that writes its HTML report while your tests are still running
+2026-12-04T11:49:03Z,saucisson-gabarit,0.1.0,Alban Linard,MIT,190517,"The protocol drivers of the template, one package behind one CLI (ADR-0018)."
+2026-12-04T11:50:20Z,django-dishka,0.1.0,Sergei Aleshin,Apache-2.0,18042,"Dishka dependency injection integration for Django, Django REST Framework, Django Ninja, and Django Modern Rest."
+2026-12-04T11:55:27Z,chillffi,0.1.0a1,miruji <miruji@protonmail.com>,,2254445,A simple isolated dynamic FFI framework for Python
+2026-12-04T11:55:41Z,tontaube-client,0.3.0,,MIT,22922,Python SDK for the Tontaube text-to-speech API
+2026-12-04T11:55:50Z,avrel,0.1.0,Avrel,Apache-2.0,48489,"Python client for Avrel, the release authority for autonomous hardware"
+2026-12-04T11:56:40Z,futuresearch-btf,0.5.4,,Apache-2.0,86544,"Offline research tools for BTF-3 open: BM25 search and paged reading over a question's frozen open corpus, an MCP server, a reference agent and a scorer."
+2026-12-04T11:57:22Z,aistockradars,0.1.0,AIR Stock Discovery,MIT,27890,"Python client for the AIR Stock Discovery API: Discovery Gap bands, AIR Scores and SEC filing facts for US small and mid caps. Research, not tips."
+2026-12-04T11:57:51Z,ASIPNG,0.1.2,,,2319,My custom Python package
+2026-12-04T11:58:22Z,django-runtime-settings,0.1.0,kelsoncm,MIT,45267,"Django settings editable at runtime: JSON Schema validation, change history, cache, optional admin and REST API"
+2026-12-04T11:59:12Z,hafzalbz-pdf-password-remover,0.1.0,HafzalBZ,MIT,3854,Unlock authorized PDFs locally with a supplied password.
+2026-12-04T11:59:22Z,logicguard,0.1.0,Avi Narain <founder@logicguard.me>,MIT,316151,Diff-aware static + LLM reasoning engine for business-logic flaws
+2026-12-04T11:59:30Z,zgyfast,0.1.0,,MIT AND BSD-3-Clause,7453140,Fast ZGY reader/writer (Rust) with a pyzgy-like API
+2026-12-04T11:59:55Z,mcp-dispatch-oauth,0.0.1,Reto Stamm <reto@retostamm.com>,MIT,5910,"Sign-in for MCP servers built on mcp-dispatch: an OAuth 2.1 authorization server with self-registering clients, an allowlist of client hosts and per-user grants. A service package; the host supplies…"
+2026-12-04T12:00:35Z,rtmcc-pose,1.1.0,Clinton Mwangi <clintonmwangi17@gmail.com>,Apache-2.0,242744729,Real-time CPU 2D Human Pose Estimation
+2026-12-04T12:02:58Z,scrapeak-mcp,0.2.0,,MIT,22727,"MCP server for Scrapeak: Zillow, Google Maps, Furnished Finder and People Search data for AI assistants"
+2026-12-04T12:03:00Z,datacteur,0.16.0,Mathis (MoonCodePyth),MIT,65887,Détecte les données personnelles dans vos données et prépare votre registre des traitements RGPD.
+2026-12-04T12:07:15Z,shinapi,0.1.0,,MIT,12180,Search what high-authority Japanese sites say now. The Python client of ShinAPI.
+2026-12-04T12:09:56Z,einbuergerungstest-deutschland,1.0.0,Nesra Vomigarbi,CC-BY-4.0,245290,Official Einbürgerungstest / Leben in Deutschland question catalogue (460 questions) and Destatis naturalisation statistics 2025 as CSV.
+2026-12-04T12:11:55Z,wardmap,1.1.0,Breaktrough,Apache-2.0,19145,"Map what one compromised CI credential can reach: GitHub Actions secrets and AWS, Azure and GCP roles via OIDC (runs the signed Wardmap binary)"
+2026-12-04T12:12:08Z,dpdpward,0.1.0,Breaktrough,Apache-2.0,19152,"Map personal data in code for India's DPDP Act: data map, ROPA, Rule 6 safeguards evidence and breach clocks (runs the signed dpdpward binary)"
+2026-12-04T12:12:34Z,niyam-cli,0.1.0,Breaktrough,Apache-2.0,19124,"CERT-In Directions and SEBI CSCRF evidence scanner for cloud exports, hosts and repositories (runs the signed niyam binary)"
+2026-12-04T12:13:55Z,license-gate,0.1.0,Jacob Stewart <jacob@swarmauri.com>,Apache-2.0,28932,Check installed Python dependency licenses through pytest
+2026-12-04T12:13:57Z,lineward,0.1.0,Breaktrough,Apache-2.0,19041,"Find the AI-assisted lines in a pull request, enforce path-scoped human review, and emit in-toto evidence (runs the signed lineward binary)"
+2026-12-04T12:13:57Z,pigeonai,1.0.1,PigeonAI contributors,MIT,23136,"Send tasks from Slack to Claude Code agent teams running in tmux, and get results back."
+2026-12-04T12:14:15Z,appward,0.1.0,Breaktrough,Apache-2.0,19028,"Find the keys and backends shipped inside web, Android and iOS apps, and what each one can reach (runs the signed appward binary)"
+2026-12-04T12:14:31Z,peerward,0.1.0,Breaktrough,Apache-2.0,19064,"Sign, verify, audit and pin A2A Agent Cards, and fail CI when a peer agent drifts (runs the signed peerward binary)"
+2026-12-04T12:15:00Z,Molecularis,0.1.0,,Apache-2.0,777776,A modular Python scientific-computing workbench for molecular and life-science workflows
+2026-12-04T12:16:28Z,re3val-client,0.6.0,,Apache-2.0,43890,"Re3val reference reader: verified reads of the wire, the as-of rule, and a read-only MCP adapter"
+2026-12-04T12:17:14Z,vrp-kokoro-model,1.0.0,,Apache-2.0,63052001,Kokoro-82M v1.0 int8 ONNX voice model for Video Reel Prompt.
