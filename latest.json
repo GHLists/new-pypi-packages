@@ -1,27 +1,20 @@
 {
   "list": {
-    "count": 48,
-    "from": "2026-12-04T09:18:39.690056Z",
-    "path": "data/new-packages-2026-12-04T10-20-42-660352Z.csv",
-    "to": "2026-12-04T10:20:42.660352Z"
+    "count": 42,
+    "from": "2026-12-04T10:20:42.660352Z",
+    "path": "data/new-packages-2026-12-04T11-18-30-922087Z.csv",
+    "to": "2026-12-04T11:18:30.922087Z"
   },
   "pending": [
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-04T09:56:15Z",
       "package": "django-sidekit",
       "since": "2026-12-04T09:18:39.690056Z",
       "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-04T07:06:18Z",
-      "package": "satyrn-pi",
-      "since": "2026-12-04T06:20:56.388302Z",
-      "version": null
     }
   ],
-  "serial": 44577537,
+  "serial": 44579588,
   "source_truncated": false,
-  "window": "2026-12-04T10:20:42.660352Z"
+  "window": "2026-12-04T11:18:30.922087Z"
 }

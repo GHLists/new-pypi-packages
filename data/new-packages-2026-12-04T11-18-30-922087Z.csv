@@ -1,0 +1,43 @@
+created_at,package,version,author,license,size,summary
+2026-12-04T10:23:46Z,work-address-hermes,0.1.0,,MIT,8226,Fail-open Hermes observer bridge to the Work Address npm collector
+2026-12-04T10:23:49Z,django-admin-oauth-mcp,0.1.0,,MIT,117414,An MCP server for Django that reads and changes exactly what the admin allows.
+2026-12-04T10:24:35Z,lynkeus,0.1.1,Pierre Wilke,MIT,38949,"Summarize the differences between two PDF files: hashes, then text, then pixels"
+2026-12-04T10:26:41Z,pyinfra-incus-kit,0.2.0,Simon Maillard <simon@ogesta.fr>,MIT,39839,"Incus connectors, operations, facts, and server deploy for pyinfra"
+2026-12-04T10:27:52Z,calc-tool-pack,0.1.0,Your Name <you@example.com>,MIT,11457,贷款计算器：支持等额本息/等额本金，含参数校验、交互模式与命令行模式
+2026-12-04T10:28:05Z,clare,0.2.0,xxwang <78023776@qq.com>,MIT,53874,日常开发工具库
+2026-12-04T10:28:26Z,handyhank,1.0.0,Handy Hank contributors,MIT,176761,Your coding agent draws the plans; Hank does the work — a local LLM executes tasks inside a sandbox while the foreman designs and inspects.
+2026-12-04T10:29:09Z,100xprompt,0.1.175,100XPrompt,,218310,"Python SDK for 100XPrompt: a fully-typed sync and async client for the 100xprompt engine, plus a launcher for `100xprompt serve`."
+2026-12-04T10:29:20Z,blastdiff,0.1.1,KatsuragiCSL,"MIT License Copyright (c) 2026 BlastDiff Contributors Permission is hereby granted, free of charge,…",196869,Local-first AI diff review and blast-radius workbench with coverage proof and agent repair loops.
+2026-12-04T10:31:14Z,astro-data-lake,0.10.0,Sotiria Fotopoulou,MIT,1225063,Astronomy data lake: wide multi-survey catalogs (HATS-style Parquet) + galaxy cutout stacks (Zarr v3)
+2026-12-04T10:32:01Z,asgi-gemini,0.1.0,Humberto Alves,MIT,19738,"ASGI server for the Gemini protocol, built on Jetforce"
+2026-12-04T10:33:38Z,easy-aoss,0.1.0,,,32178,A simple wrapper for SenseTime AOSS object storage
+2026-12-04T10:35:26Z,rot8,1.0.0,"Andrea Pellegrini <andrea.pellegrini15@unibo.it>, Paolo Righi <paolo.righi@unibo.it>, Andrea Mazzan…",MIT,4741061,Automated Rotational Barrier Search
+2026-12-04T10:36:01Z,research-hub,0.1.0,Vineeth S Subramanyam,MIT,2171494,"Run tracking and collaboration for people and AI agents: metrics, per-sample evaluation, research notes, chat and review"
+2026-12-04T10:36:19Z,indian-options-analytics,0.1.0,,MIT,26652,"European option pricing, strategy payoffs, and portfolio risk"
+2026-12-04T10:38:05Z,pyinfra-cargowall-kit,0.1.0,Simon Maillard <simon@ogesta.fr>,MIT,25261,Reusable pyinfra helpers to manage the CargoWall eBPF egress firewall
+2026-12-04T10:38:05Z,quote-vetter,0.1.0,,MIT,35581,"Vet a quote or poem before you publish it: public-domain check, known misattributions, Wikiquote source check and a credit line. CLI, MCP server and Claude Code skill."
+2026-12-04T10:38:07Z,ruminex,1.2.4,ruminex contributors,Apache-2.0,88860010,"Local-first, Rust-backed tiered agentic memory and hybrid retrieval engine"
+2026-12-04T10:40:58Z,neuroresp,0.1.0,Shane Lindsay,MIT,382611,Open-source Python toolkit for measuring and modelling human breathing in neuroimaging and physiology
+2026-12-04T10:41:33Z,beantensor,1.0.0rc2,GreenBean,MIT,6037367,"C++23 ML framework with CPU (AVX2/AVX-512), CUDA, and HIP backends"
+2026-12-04T10:42:15Z,thermodynamic-reactions,0.1.1,,GPL-3.0-or-later,723279,Thermodynamically consistent reaction source terms for chromatography and reactor models
+2026-12-04T10:43:16Z,saconfidence,0.0.1,,,325629,How many model runs do Sobol sensitivity indices need? Estimated from a small pilot sample with SALib.
+2026-12-04T10:43:32Z,ctkmvc,0.1.0,Ivan Kirov,,13396,Active MVC building blocks for CustomTkinter applications
+2026-12-04T10:44:42Z,silence-is-golden,0.1.2,,MIT,133126,Save money when using agents by telling your tools to shut up: run noisy commands with one line of output and the rest in a log.
+2026-12-04T10:51:58Z,redactllm,0.1.1,Agentdrops,Apache-2.0,148713,"Keep personal data out of LLM APIs and put it back in the answer. Streaming-safe, one line, no models. India-first IDs (Aadhaar, PAN, GSTIN, UPI)."
+2026-12-04T10:52:10Z,ninfer-rtx4090,0.1.10,,Apache-2.0,16417,Native SM89 NInfer release launcher for RTX 4090
+2026-12-04T10:54:13Z,flopy-surrogate,0.1.0,,MIT,66567,Surrogate simulators for MODFLOW-based groundwater models with error-rebasing
+2026-12-04T10:56:07Z,efficientai-sdk,0.1.0,EfficientAI,MIT,99843,"Python SDK for EfficientAI: live traces, simulations and evaluations for voice and chat agents."
+2026-12-04T10:57:42Z,stratigraphic-amenity,0.1.0,Stratigraphic Amenity maintainers,MIT,335033,"Composable geologic-map processing, georeferencing, knowledge, and MCP services."
+2026-12-04T11:01:05Z,shopee-skynet-ui-agent-dw-mcp,0.0.0,sc,BSD License,2579,A small example package
+2026-12-04T11:03:22Z,ser2netweb-can,0.1.0,Halis KILIÇ <mail@haliskilic.com.tr>,MIT,147585,"Client for the CAN buses of a ser2netweb server: library, CLI (candump-like dump, send, pcapng for Wireshark), python-can interface, vcan and Kvaser virtual channel bridges"
+2026-12-04T11:04:46Z,papilio-tasks,3.0.0,,MIT,524369,Background jobs and schedules with Taskiq for modular Python applications
+2026-12-04T11:05:12Z,strut-fea,0.1.0,Nathanael Rea,LicenseRef-UC-Regents-OpenSees AND LicenseRef-MAX-Platform-Software-License AND TCL AND BSD-3-Clause,15722297,Fast OpenSeesPy-compatible finite element solver written in Mojo
+2026-12-04T11:06:01Z,roshi-signal-mcp,0.2.0,RIAEvangelist (Roshi),MIT,119928,"Roshi's Signal MCP — Local-only Signal Desktop 7.x/8.x MCP server, Antigravity/Claude/Codex plugin, and CLI for search, crash-safe media export, lockable ignore lists & redaction, watch triggers, and…"
+2026-12-04T11:06:06Z,invincibleai-sdk,0.1.0,,MIT,41837,"CLI and Python SDK for Invincible model repositories: upload, list and download model files"
+2026-12-04T11:07:20Z,datadog-cisco-ise,0.0.1,,,796,
+2026-12-04T11:07:24Z,afrihex,0.1.0,AfriHex <hello@afrihex.com>,MIT,80629,"The AfriHex API for Python: GhanaPostGPS codes, landmark directions, routing, delivery tracking, cash on delivery and pricing for Ghana"
+2026-12-04T11:09:47Z,datadog-tensorrt-llm,0.0.1,,,820,
+2026-12-04T11:10:41Z,pwt-python,0.4.1,Fred Mukonda,MIT,5339079,"The Penn World Table (PWT 11.0 and 10.0) as pandas DataFrames, with quick charts"
+2026-12-04T11:13:09Z,screenbird,1.0.0,,MIT,79508,"Python SDK for the Screenbird digital signage API: screens, content, designs, playlists, schedules, scenes, feeds, webhooks. Standard library only."
+2026-12-04T11:13:25Z,oxyaml,1.0.0,,MIT OR Apache-2.0,35141756,"Fast YAML language server and checker in Rust. Drop-in replacement for yaml-language-server: same settings, no Node.js."
+2026-12-04T11:16:23Z,pqc-org-triage,0.1.0,Denise Case,MIT,32726,Parallel GitHub organization & account scanner for Post-Quantum Cryptography (PQC) readiness and CI runtime auditing.
