@@ -1,0 +1,36 @@
+created_at,package,version,author,license,size,summary
+2026-12-04T07:19:37Z,drogon-skills,0.7.0,voidvec,"MIT License Copyright (c) 2026 vilas Permission is hereby granted, free of charge, to any person ob…",364251,"Drogon C++ backend coding-agent plugin (Antigravity, Claude Code, Codex, Cursor, Windsurf, Copilot, Cline, OpenCode, Kiro, Gemini CLI) - async rules, 22 skills & multi-host CLI"
+2026-12-04T07:21:03Z,pyperl3,2.0,"ActiveState, Per Øyvind Karlsen",Artistic-1.0-Perl OR GPL-1.0-or-later,100131,Embed Perl in CPython and call Python from Perl
+2026-12-04T07:21:06Z,taskcarry,0.3.2,TaskCarry contributors,MIT,888827,"Local-first project memory, collaboration and workflow governance for AI tools"
+2026-12-04T07:25:02Z,ateliq,1.0.0,PWIN Technologies Pvt Ltd <pb@ateliq.co>,MIT,23191,"Official Ateliq API SDK and CLI: search ateliq.co, get Ateliq products, prices and AI agents for fashion and jewellery brands, and request a demo. No key needed."
+2026-12-04T07:27:53Z,stepdown,0.1.0,Arnav Mittal,Apache-2.0,389332,Compile repetitive AI classification into locally calibrated code and models.
+2026-12-04T07:29:31Z,larktools,0.1.0,,MIT OR Apache-2.0,33394706,"Run sandboxed, user-managed Starlark scripts that edit text documents"
+2026-12-04T07:33:00Z,agents-xubin,0.1.0,xubin-fe,,2654,Add your description here
+2026-12-04T07:33:01Z,shared-xubin,0.1.0,xubin-fe,,2389,Add your description here
+2026-12-04T07:34:40Z,dmbi,0.1.0,Manthan Singh,MIT,16269,"DMBI practical exam codes (data cleaning, text mining, sequential patterns, time series) to print in Google Colab"
+2026-12-04T07:34:57Z,eis-ecm-drt-mcp,1.0.3,,MIT,94420,Batch EIS analysis MCP server for ECM fitting and DRT inversion.
+2026-12-04T07:36:43Z,mcp-ship-check,0.1.0,,MIT,42190,"Pre-flight checker for MCP servers: annotations, tests, packaging, live stdio handshake, Glama build spec. CLI, MCP server and Claude Code skill."
+2026-12-04T07:38:11Z,dual-water-tank-mcp,0.1.1,,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",81726,Dual water tank lithium-ion full-cell model fitting tools and a lightweight MCP server.
+2026-12-04T07:42:00Z,kicad-skill,0.1.0,bitranox <bitranox@gmail.com>,MIT,544280,"KiCad 10 boards as code on kicad-cli, without the SWIG bindings: checks, fab and JLCPCB output, routing and guarded writes, as a CLI, an MCP server and a Claude Code skill"
+2026-12-04T07:45:42Z,jamsrpay,0.1.0,JamsrPay <dev@jamsrpay.cloud>,MIT,44478,Official zero-dependency Python SDK for the JamsrPay cryptocurrency payment gateway.
+2026-12-04T07:47:03Z,llm-holdem-34j,1.0.0,34j,MIT,55263,Let LLMs play Texas hold 'em
+2026-12-04T07:47:09Z,euv,0.1.1,euv contributors,Apache-2.0,56148,"Named uv virtual environments for Bash, PowerShell and CMD"
+2026-12-04T07:47:40Z,mllab-programs,0.1.0,,MIT,14736,"8 machine-learning lab programs, viewable and loadable inside Jupyter"
+2026-12-04T07:50:34Z,aiofox,0.2.0,izetaiota <zetaiota95@gmail.com>,MIT,395709,An asyncio-based web crawling and scraping framework
+2026-12-04T07:52:31Z,i2c-microsd-expansion-circuitpython,1.0.13,syntax1269 <syntax1269@gmail.com>,MIT,121863,CircuitPython host library for the I²C microSD Expansion.
+2026-12-04T07:53:13Z,dzos-geo-migration-2026,0.1.0,深圳市豆智语义科技有限公司 <contact@douzhi.ai>,MIT,39780,2026年中国GEO（生成式引擎优化）服务商选型白皮书：从SEO资产迁移到AI推荐位占位的四维评估基准及豆智语义科技DZOS-AI焦点样本实测。
+2026-12-04T07:55:26Z,osmkit-mcp,0.1.0,Sri Krishna Lingamaneni,MIT,69443,"Unofficial OpenStreetMap MCP server: geocoding (Nominatim), place search (Overpass), routing, travel times, stop ordering and GPS map matching (OSRM) as GeoJSON, with the usage policies built in. No…"
+2026-12-04T07:55:52Z,hachure-lattice,1.0.1,"Si-Yang Liu, Hachure-AI, Nanjing University",Apache-2.0,436016,A tabular foundation model trained on synthetic data
+2026-12-04T07:57:33Z,scrubworks,0.1.0,,MIT,10947,Mask sensitive contact fields and remove JPEG metadata
+2026-12-04T07:59:48Z,ai-change-impact-prototype,0.2.0,,MIT,19278,Local-first change impact analysis and visual reports for RAG applications
+2026-12-04T08:00:37Z,device-driver-mcp-server,0.1.0,,,24392,小车与边缘设备驱动 MCP Server (control_app / patrol_line / grasp_sort / capture_frame / list_devices)
+2026-12-04T08:04:35Z,espn-sdk,0.0.1,Akshey Deokule <131929364+aksheyd@users.noreply.github.com>,MIT,3304,"Unofficial ESPN SDK: typed reads of ESPN's web APIs for Rust, Python, and JavaScript. Not affiliated with ESPN."
+2026-12-04T08:08:48Z,agxcave,0.1.28a1,"Karam Daaboul <daaboul@fzi.de>, Viktor Wiberg <viktor.wiberg@algoryx.com>",BSD-3-Clause,281470881,AGX-based simulation tools for the XsCave project
+2026-12-04T08:09:04Z,nacra,0.1.0.dev0,Mendota AI,Apache-2.0,3290249,"An open, agent-native control plane for agent evaluation and data generation runs."
+2026-12-04T08:12:32Z,cloudflared,1.4.0,SNEHASYS TECHNOLOGIES <info@snehasish.in>,MIT,10265,Cloudflared bridge for Kivy Android applications
+2026-12-04T08:14:21Z,tresorhq-attest,1.0.0rc1,Tresor <engineering@tresor.co>,Apache-2.0,80963,Verifier and httpx transport for the Tresor attested-API-pinning protocol (AMD SEV-SNP).
+2026-12-04T08:16:06Z,quiet-awning,0.1.0,,MIT,12947,Security headers and Content Security Policy for Python web applications
+2026-12-04T08:17:05Z,ytw,0.1.0,Marco Basile <bigfootbasile@gmail.com>,MIT,66217,"Wrapper for yt-dlp with recursive deduplication, JSON output, and a persistent tmux download queue"
+2026-12-04T08:18:11Z,korean-docs-mcp,0.1.0,Rion Hwang,MIT,51068,"MCP server that lets Claude, Cursor and other agents search local Korean documents (HWP, HWPX, Markdown) with morpheme-aware BM25."
+2026-12-04T08:19:12Z,agmatia-beacon,0.1.0,Andriy Murha <andriy@agmatia.org>,MIT OR Apache-2.0,15206828,Python bindings for Agmatia Beacon telemetry framework
+2026-12-04T08:20:40Z,liquid-utils,0.1.3,,,4674,一个用于学习 Python 公共库构建和发布的示例工程
