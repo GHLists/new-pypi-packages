@@ -1,0 +1,31 @@
+created_at,package,version,author,license,size,summary
+2026-12-04T22:19:07Z,blocksize-agent-tools,0.1.0,Blocksize Capital,MIT,9390,"Blocksize live market data tools for LangChain, LlamaIndex and OpenAI Agents SDK agents, with x402 pay-per-call."
+2026-12-04T22:21:11Z,pymetrology,0.1.0,Miguel F. Ferrer Pareja,MIT,16780,"GUM-compliant metrological characterisation of low-cost data acquisition chains: ADC noise, calibration, sampling and drift."
+2026-12-04T22:21:34Z,pyfopid,0.1.0,Miguel F. Ferrer Pareja,BSD-3-Clause,126724,"Fractional-order modelling and control in Python: Grünwald-Letnikov operators, Oustaloup approximations and FOPID controllers."
+2026-12-04T22:24:20Z,hep-combine,1.2.2,Derek Grove <derek.william.grove@cern.ch>,MIT,15943816,"Python bindings for hep-combine: pure-Rust CMS Combine statistical analysis and combination engine (fits, AsymptoticLimits, impacts, MultiDimFit, RooMultiPdf, HS3/pyhf)."
+2026-12-04T22:25:11Z,fibcheck,0.3.0,zeyad4231,MIT,68738,FibCheck: catch your coding agent's fibs. Verifies what a coding agent claimed against the session transcript and git diff.
+2026-12-04T22:27:06Z,agx-py,0.5.0,brevity1swos,MIT OR Apache-2.0,2522499,Python bindings for agx-core — load and inspect AI agent traces from Python.
+2026-12-04T22:28:03Z,ovos-skill-science-practice,0.1.0a1,emkay-voice,Apache-2.0,833839,"Science practice - the periodic table, the planets, physical constants, atoms, electricity and magnetism, density, sound and light, motion and force, energy and temperature: facts, teaching and quizz…"
+2026-12-04T22:28:17Z,ovos-skill-trivia-quiz,0.1.0a1,emkay-voice,Apache-2.0,451421,"Trivia quiz - a game of general knowledge: art, books, music, geography, nature and more, with three options per question. Fully offline."
+2026-12-04T22:28:44Z,svol,0.1.0,,MIT OR Apache-2.0,2206494,"Zero-dependency, single-pass streaming XML 1.0 (Fifth Edition) + Namespaces in XML 1.0 linter, formatter, and LSP server"
+2026-12-04T22:35:32Z,bioinfoclassroom,0.1.0,Clabe Wekesa,,6451,Educational bioinformatics and computational biology tools for students and researchers
+2026-12-04T22:37:50Z,mailreturn,0.1.0,Stamatios Stamou Jr <bushier.outsets.0c@icloud.com>,MIT,19278,Signed VERP return addresses and DSN/ARF report parsing.
+2026-12-04T22:37:54Z,keykeeper,0.1.1,Gmak001,MIT,35737,Encrypt text with named keys you can rotate and revoke.
+2026-12-04T22:38:56Z,ovos-MoS,0.0.6a1,jarbasai <jarbasai@mailfence.com>,MIT,12778,Mixture of Solvers for OpenVoiceOS
+2026-12-04T22:40:00Z,sandctl,0.0.1,depetrol,,1746,Sandbox Control Plane
+2026-12-04T22:40:22Z,hep-fig,0.5.0,Derek Grove <derek.william.grove@cern.ch>,MIT AND OFL-1.1 AND LPPL-1.3c+ AND APAFML,19466454,"Analysis-agnostic, cross-experiment (CMS, ATLAS, LHCb, ALICE, DUNE) publication figures for HEP workflows, without ROOT"
+2026-12-04T22:42:51Z,corymbium-celeriac,0.1.0a2,Andriy Kovalchuk,MIT,31759,Lightweight event bridge for Celery
+2026-12-04T22:43:37Z,sandlet,0.0.1,depetrol,,1697,
+2026-12-04T22:46:28Z,langchain-clipcloud,0.1.0,ClipLabs,MIT,46422,"LangChain tools for ClipCloud: text to image in 35 styles, with a free daily quota."
+2026-12-04T22:47:41Z,linckia,0.0.1,Ben Cacic,,2533,Automatic failure triage and data audits for Airflow pipelines. Early development.
+2026-12-04T22:51:30Z,scrubimail,0.1.0,ScrubiMail,MIT,43166,Official Python SDK for the ScrubiMail email validation and sending API.
+2026-12-04T22:54:25Z,namecheap-agent-cli,0.2.0,R-Varun,MIT,1415773,"Namecheap DNS CLI for AI agents and scripts: JSON output, dry runs, guarded writes, live DNS checks, and recovery."
+2026-12-04T22:56:03Z,veyra-recsys,0.1.0,"Shashishekhar Ramagundam, Niharika Karne",Apache-2.0,292500,"Production-grade, domain-agnostic, sub-30ms cold-to-warm recommendation engine."
+2026-12-04T22:57:46Z,yoriai,0.16.0,"Yakumo Co., Ltd.",Apache-2.0,534218,"How many independent judgements does a panel of AI judges hold? The YORIAI reference implementation, its conformance vectors, and checkers for its signed records."
+2026-12-04T22:59:57Z,api2skill,0.8.0rc4,angpysha,MIT,44414593,"Turn an OpenAPI/Swagger document into a Claude Agent Skill (Native AOT build, no .NET runtime needed)."
+2026-12-04T23:00:47Z,langchain-breachspider,0.1.0,CITED Relevance LLC <joshua@citedrelevance.com>,MIT,14961,"LangChain tools for BreachSpider: find the CVEs that affect ICS/OT and IT devices at their exact firmware version, with vendor fixes."
+2026-12-04T23:13:55Z,kr-dart-mcp,0.1.0,Kim Taeyun,"MIT License Copyright (c) 2026 Kim Taeyun Permission is hereby granted, free of charge, to any pers…",36979,"MCP server for Korean DART disclosures, financial statements and major shareholders."
+2026-12-04T23:14:00Z,paper-radar-mcp,0.1.0,Kim Taeyun,"MIT License Copyright (c) 2026 Kim Taeyun Permission is hereby granted, free of charge, to any pers…",42290,"MCP server that searches arXiv, bioRxiv and PubMed together, with digests and Markdown export."
+2026-12-04T23:14:02Z,mcp-token-guard,0.1.0,Kim Taeyun,"MIT License Copyright (c) 2026 Kim Taeyun Permission is hereby granted, free of charge, to any pers…",48036,Compress MCP tool results and measure the tokens saved — a stdio proxy and a CLI.
+2026-12-04T23:16:42Z,picoinference,1.0.0,Picovoice,,7966342,picoInference engine.
+2026-12-04T23:18:25Z,agenttrace-mcp,0.1.0,Alex Omra,MIT,68874,"MCP-native observability for AI agents: trace LLM calls, tools and LangGraph nodes with OpenTelemetry, then let an AI agent debug the runs over MCP."
