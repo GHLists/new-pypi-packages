@@ -1,0 +1,39 @@
+created_at,package,version,author,license,size,summary
+2026-12-04T05:21:19Z,junos-eznz,0.1.0,,MIT,6592,High-level Python automation for Juniper Junos devices.
+2026-12-04T05:23:02Z,nozs002-base,0.1.0a1,,,25959,Initialize a software project with Base workflows and skills for Codex
+2026-12-04T05:24:08Z,airlint,0.1.0,Mikhail Podgurskiy,MIT,3568322,"A prose linter that reads aloud: breath, articulation and rhythm checks for Russian and US English text"
+2026-12-04T05:26:26Z,kinetic-trust,0.1.0,,MIT,12937,"Python client for the Kinetic Trust Protocol — create trust contracts, attest milestones, settle with cryptographic proofs."
+2026-12-04T05:28:09Z,hidden-char-scan,0.1.0,Mackenzie O'Brien,MIT,137003,"Scan text files for hidden or confusable Unicode characters (CLI, SARIF, pre-commit, and an optional MCP server)."
+2026-12-04T05:29:08Z,agentenv-floo,0.0.1,,,10154,Run AgentEnv agents on floo
+2026-12-04T05:29:17Z,clockcross,0.1.0,,Apache-2.0,155146,Open-source clock-domain and reset-domain crossing (CDC/RDC) checker for Verilog and SystemVerilog
+2026-12-04T05:29:33Z,persona-truth-masking-bench,1.0.0,Petr Shipitsin,"MIT License Copyright (c) 2026 Petr Shipitsin, Cohærence Research (https://cohaerence.art) Permissi…",450123,Concession Aversion: Why Skeptical Language Model Personas Reject True Claims
+2026-12-04T05:31:47Z,ladybugdb,0.1.0,,MIT,17307,"Embeddable analytical database for Python — columnar store, zone-maps, and a vectorised SQL interpreter."
+2026-12-04T05:32:46Z,veto-guard,0.1.0,,MIT,23094,Put AI agent tool calls behind Veto policy checks.
+2026-12-04T05:32:47Z,gravitax,1.0.0,Alessio Spurio Mancini <alessio.spuriomancini@rhul.ac.uk>,MIT,4271782,"Differentiable Einstein-Boltzmann code in JAX: lensed CMB and lensing-potential spectra and linear and nonlinear matter power spectra with exact derivatives, batched on GPUs; modified gravity through…"
+2026-12-04T05:35:20Z,lauren-logging,0.1.0,,MIT,13525,"Structured-logging library, a drop-in upgrade from stdlib logging — JSON/pretty records, request-scoped context, file and HTTP sinks."
+2026-12-04T05:36:53Z,lauren-middlewares,0.1.0,,MIT,14062,"Composable ASGI/WSGI middlewares for the Lauren web framework: request ids, access logs, CORS, gzip, body limits, and timing."
+2026-12-04T05:37:14Z,staquia,0.1.0,Carlos Andres Briones Montellano,MIT,711058,"Lexicographic positions for lists users reorder: move an item, save one row."
+2026-12-04T05:38:20Z,apimpact-sync,1.0.2,APImpact Contributors <emily.carter9377334@gmail.com>,MIT,26432,Optional consumer-graph sync for APImpact.
+2026-12-04T05:38:22Z,apimpact,1.0.2,APImpact Contributors <emily.carter9377334@gmail.com>,MIT,71738,Analyze API schema changes and their blast radius across consumers.
+2026-12-04T05:38:26Z,livekit-plugins-60db,0.1.0,,MIT,14071,LiveKit Agents plugin for the 60dB voice and audio intelligence service.
+2026-12-04T05:39:00Z,grintools,0.1.1,"Peter D. Kvam, Joseph W. Houpt",MIT,631959,"Amortised, uncertainty-calibrated inference for General Recognition Theory (GRT) from a 2x2 identification confusion matrix -- milliseconds instead of maximum-likelihood fitting, via a neural network…"
+2026-12-04T05:43:43Z,hugpy-utilities,0.1.0,,,936280,"Shared generic utilities, file inspection and model resource evidence contracts"
+2026-12-04T05:43:55Z,mailmolt,0.1.0,,MIT,12906,"Python SDK for the MailMolt transactional email API: template sends, recipient lists, and HMAC-verified webhooks."
+2026-12-04T05:45:17Z,nonebot-plugin-bugu,0.3.0,TonyLiangP2010405,MIT,114917,布谷工具箱（星布谷地小助手）：菜谱、星海地图、友邻备忘与鲜花培育
+2026-12-04T05:45:27Z,macrolog,0.1.0,Eric Liswung,MIT,232616,"Log meals by chatting with Claude; track calories, macros and weight in a local dashboard."
+2026-12-04T05:45:29Z,memagen-lite,0.1.0,,MIT,14187,Lightweight library for generating long-term memory entries for AI agents from conversation transcripts.
+2026-12-04T05:45:36Z,pyto3d,0.1.0,Larry Syu-Heng Lai,AGPL-3.0-or-later,1347674,"Turn photos, panoramas, 360 photos and videos into 3D models on your own computer"
+2026-12-04T05:48:14Z,trirail-audit-mcp,0.1.0,The Quantum Doughnut Shop <mlee@thequantumdoughnutshop.org>,,4919,Deterministic SHA-256 Tri-Rail tick audit client for Cloudflare Edge and Fly.io.
+2026-12-04T05:49:02Z,purser-client,1.7.1,Max Geurtsen,MIT,22175,"Purser's Python client: read the books, propose an invoice's payment, read a proposal's status. It cannot approve: only the CFO's passkey does."
+2026-12-04T05:57:06Z,kwik-e-gate,0.4.0,Hermes Labs <roli@hermes-labs.ai>,Apache-2.0,182802,KWIK-E-GATE: fast local checks and content-bound receipts for coding agents
+2026-12-04T05:57:18Z,mstodo-mcp,0.1.0,GEORGE-Ta,MIT,134282,"A Microsoft To Do MCP server built for agents: cross-list queries, bulk edits, short task IDs"
+2026-12-04T05:58:15Z,nex-smt,0.1.0,,,78333,"Thread-isolated SMT verification, MECE auditing, anonymized MUS extraction, and bargaining optimization."
+2026-12-04T05:59:49Z,student-toolkit-pehesarakalpitha,0.1.0,Dasanayaka Mudiyanselage Navindu Pehesara Kalpitha,MIT,6159,A beginner-friendly Python utility library
+2026-12-04T06:03:26Z,hugpy-queue,0.1.0,,,52910,"The queue of a Hugpy worker: the front door, a record of every call, and the stages each call passes"
+2026-12-04T06:03:30Z,xbotox,0.1.0,Tayyab Kharl <tayyabmahr@gmail.com>,,23296,Generate X web client transaction IDs from page HTML.
+2026-12-04T06:03:57Z,kohybrid,0.1.0,Rion Hwang,MIT,32146,"Korean hybrid search for PostgreSQL: morpheme-aware keyword search plus pgvector, fused with RRF"
+2026-12-04T06:04:14Z,kv-bisect,1.2.0,,MIT,129557,Debug RAG failures by finding a smaller set of retrieved passages that still reproduces the failure.
+2026-12-04T06:09:35Z,aipass-sentry,0.0.1,AIPass,MIT,2197,"Reserved for the AIPass project: sentry, as a standalone package. Code arrives with 0.1.0."
+2026-12-04T06:09:43Z,aipass-daemon,0.0.1,AIPass,MIT,2197,"Reserved for the AIPass project: daemon, as a standalone package. Code arrives with 0.1.0."
+2026-12-04T06:11:17Z,bidradar,0.1.0,Deep Mehta,MIT,83488,Local-first AI bid intelligence on Australian Government procurement data (AusTender).
+2026-12-04T06:20:09Z,starpago,0.5.0,Starpago <support@starpago.com>,Apache-2.0,70920,"Merchant open API SDK (Ed25519 / RFC 9421 signing, X25519 sealed box body encryption)"
