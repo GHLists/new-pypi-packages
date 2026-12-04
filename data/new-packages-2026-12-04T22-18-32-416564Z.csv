@@ -1,0 +1,48 @@
+created_at,package,version,author,license,size,summary
+2026-12-04T21:19:51Z,machinedb,0.3.0,"""MachineDB, Inc."" <hello@machinedb.ai>",Apache-2.0,51329,Official zero-dependency Python SDK for MachineDB Agent Memory API v1 & v2
+2026-12-04T21:20:10Z,bopp,0.1.0rc0,Brian McFee,ISC,569808,Bounded Observation Payload Protocol
+2026-12-04T21:21:12Z,py3d-python,0.1,,,3811,"A lightweight, class-free 3D game helper library built on Ursina."
+2026-12-04T21:22:13Z,formfill-broker,0.1.1,Renato Šuster <renato@gamatrade.ba>,MIT,20767,"Isolated browser for form filling, with a stdio MCP server over open/fill/verify/OTP"
+2026-12-04T21:23:09Z,umbruch-matplotlib,0.2.1,,MIT,58282,"Matplotlib backend that renders PDF, text and math through umbruch"
+2026-12-04T21:23:23Z,cattlelog-model,0.1.0,Bovi-Analytics,Apache-2.0,60514,The model contract for CattleLog: check a model before it is trained federated on dairy farm data.
+2026-12-04T21:23:31Z,readers-digest-opstoil-bot,0.25.0,,MIT,521097,"A daily digest of your open tickets, new mail and Teams chats, triaged by a language model of your choice, read without changing a thing"
+2026-12-04T21:25:30Z,bztsplit,2.0.0,BearZillaTech,GPL-3.0-or-later,54631,BZTSplit: HJSplit-compatible file splitter and joiner
+2026-12-04T21:29:10Z,veneerkit,0.1.0a1,,Veneer pre-release license (veneerkit 0.1.x) Copyright (c) 2026 DynamusDev. All rights reserved. Pe…,58521,Reads your OpenAPI contract and serves a generated web app (PWA) next to your API. Pre-release.
+2026-12-04T21:30:02Z,flowcast-ai,0.1.0,Devji <dev@dwayo.ai>,MIT,63084,Forecast the cost and latency of an AI workflow before you deploy it.
+2026-12-04T21:31:13Z,happy-eval,0.2.3,Thomas van Gurp,MIT,3403265,"Fast, dependency-free pure-Rust replacement for hap.py and rtg vcfeval variant benchmarking"
+2026-12-04T21:31:22Z,pqtrace-jwt,0.1.0,,MIT OR Apache-2.0,13654,"Drop-in dual-signing RFC 9964 (ML-DSA-65 + ES384) JWT bridge with overlapping JWKS rotation, strict alg-confusion shield, and private-key sanitizer."
+2026-12-04T21:32:03Z,verimetry,1.0.1,,Apache-2.0,186918,"Local-first, evidence-gated Windows Internals telemetry assurance with DSSE Ed25519 receipts"
+2026-12-04T21:32:17Z,glitchmuseum,0.3.0,,Apache-2.0,15071,Python interface to the GlitchMuseum evaluator
+2026-12-04T21:33:28Z,anypart,0.1.0,,MIT,12932,
+2026-12-04T21:34:16Z,kedai,0.2.1,Kedai,MIT,,Read a published Kedai dashboard or call a published Kedai endpoint from Python.
+2026-12-04T21:35:13Z,terraform-state-visualizer,0.2.0,,,47839,Browser-based dependency graph for Terraform state files
+2026-12-04T21:36:50Z,plogic,0.1.1,Chris Thomas <cdt@christhomas.co.uk>,Apache-2.0,92048,"A small, dependency-free Prolog and Datalog engine for Python, built as an exact verifier"
+2026-12-04T21:37:19Z,qcompose-visualizer,3.0.0,Qendra,MIT,1336482,"Pulse sequence visualizer, with a server that serves local sequence files to it over the ICON socket.io API"
+2026-12-04T21:37:52Z,treespeak,0.8.5,Niv Dvir,,46590,"Treespeak draws a git repository as a growing plant: the live viewer, as a command."
+2026-12-04T21:38:35Z,cofork,0.1.0a0,CoFork Contributors,Apache-2.0,105017,"Git-like branching, rewinding, cross-branch context mounting, and trajectory DAG IR for LLM execution."
+2026-12-04T21:38:49Z,pygoose,0.1.0,,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",51065083,Python bindings for the embedded Goose SQL engine
+2026-12-04T21:39:54Z,bian-mapper,0.1.1,Goutham Karthik Ramasamy,Apache-2.0,3379572,Map free-text banking requirements to BIAN v14 Service Domains with a fine-tuned small language model
+2026-12-04T21:40:11Z,stromae,1.0.0rc0,"Haozhe Qi, Valentin Gabef, Sacha Khosrowshahi, Andy Bonnetto",CC-BY-NC-4.0,259245,"Flexible multimodal StroMAE fine-tuning framework (MammAlps, EPFL-Smart-Kitchen-30)"
+2026-12-04T21:43:02Z,verifier-mcp,0.2.0,Arash Omranpour,MIT,163314,"An MCP server that lets any LLM check its own work: symbolic math, sandboxed code, SQL, JSON-Schema, units and regex verification."
+2026-12-04T21:43:38Z,sphinx-live-refresh,0.1.0,"NB-TUDelft, K.Zabłocki (Zamkorus)",MIT,25856,Quietly reload open Sphinx and Jupyter Book HTML pages when a new build is published.
+2026-12-04T21:44:11Z,column-fingerprints,0.1.0,Arthur Keen,Apache-2.0,54774,"Recognise standard identifiers, codes and formats (IBAN, ISIN, VIN, ISO country codes, UUIDs, ...) from a column's sampled values, with check digits where the standard has them."
+2026-12-04T21:44:45Z,prettynb-web,0.1.0,,MIT,3521648,Installable web publisher for Pretty Notebook
+2026-12-04T21:46:00Z,pretix-sequential-ids,1.0.0,Leny1337,Apache-2.0,145538,"Consecutive, human-readable ticket numbers (e.g. A-001, 2026/0042) for pretix."
+2026-12-04T21:47:42Z,paperly,0.1.2,cristianbcer27@gmail.com,,38861,Visual editor for customizable printable paper templates.
+2026-12-04T21:48:27Z,lob-ballistics,0.16.0,Joel Benway,GPL-3.0-or-later,397777,Exterior ballistics calculation library
+2026-12-04T21:50:21Z,bsonic,0.1.0,Carl Oscar Aaro <hello@carloscar.com>,MIT,323694929,"A typed, async MongoDB ORM for Python with a Rust core."
+2026-12-04T21:51:04Z,falseok,0.2.0,Benchmarked,MIT,85456,Catch the 200 OK that isn't: spot block pages and silently broken scraped data.
+2026-12-04T21:52:17Z,geocrc,0.1.0,"Xiayin Lou, Ying Jin",MIT,313752,"GeoCRC: conformal risk control calibrated within geographic regions, with time-forward evaluation"
+2026-12-04T21:53:07Z,scilang-logical,2026.12.0,René Chenard <rene.chenard.1@ulaval.ca>,MIT,23725463,"LogicAL — a header-only, constexpr C++20 library for discrete and logical problems: satisfiability, graphs, finite sets and relations, terms and resolution, finite-domain constraints"
+2026-12-04T21:55:06Z,konomanoasa-tree-sitter-diagnostic-dash,0.2.0,,MIT,46137,Tree-sitter grammar for diagnostics of dash.
+2026-12-04T21:55:18Z,dfc-core,2.1.0,CinderSocket,GPL-2.0-or-later,11937876,Python bindings for dfc-core
+2026-12-04T21:56:23Z,chartmuseumcli,0.1.0,,MIT,56311,"Interactive CLI to browse, preview, pull, delete and upload Helm charts in a ChartMuseum repository."
+2026-12-04T22:04:42Z,niitrous,0.1.1,niitrous contributors,MIT,15270542,"Fast DICOM to NIfTI conversion, written in Rust"
+2026-12-04T22:05:59Z,emeans-core,0.1.0,Olivier Gaude <ogaude.code@proton.me>,MIT,90342,"Framework-free e-means clustering backend and near-duplicate removal shared by the emeans-* integrations (CPU, optional ROCm/CUDA GPU)"
+2026-12-04T22:06:04Z,SciFile-Core,0.0.1,,,80964,Shared foundation of the SciFile file-format packages
+2026-12-04T22:07:59Z,turkiye-secim-mcp,0.1.0,Kemal (KarıncaAI),MIT,83105,"MCP server for Turkish election results from the YSK Open Data API: results, comparison, district rankings. No data bundled."
+2026-12-04T22:09:39Z,mcp-snowflake-quiet,1.4.2.post1,"Carlos Serrano, Jason Summer, Tyler White",,230271,Unofficial fork of snowflake-labs-mcp 1.4.2 without startup queries and query tag
+2026-12-04T22:12:55Z,imci-assign,1.0.0,Domenic Merenda,LicenseRef-BNA-1.0,10439871,Sparse capacitated assignment and migration-budget optimization
+2026-12-04T22:12:59Z,cs2sh,0.1.0,cs2.sh,MIT,143083,Official Python client for the cs2.sh CS2 skin-pricing data API (https://api.cs2.sh).
+2026-12-04T22:14:08Z,dexmond-sdk,3.2.0,Dexmond Technologies Ltd <support@dexmond.com>,MIT,11786,"Official zero-dependency Python SDK for the Dexmond Commercial API Platform (62-detector DLP + entropy, Prompt Guard v2, 29.7k+ live malware IOCs, SQL/RLS auditor, EU GDPR/AI Act screener & DevSecOps…"
+2026-12-04T22:17:03Z,nl-schoolvakanties,0.1.0,,MIT,10102,"Nederlandse schoolvakanties per regio (noord, midden, zuid) 2026-2030, zonder afhankelijkheden"

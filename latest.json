@@ -1,69 +1,62 @@
 {
   "list": {
-    "count": 43,
-    "from": "2026-12-04T20:18:30.580587Z",
-    "path": "data/new-packages-2026-12-04T21-18-33-043566Z.csv",
-    "to": "2026-12-04T21:18:33.043566Z"
+    "count": 47,
+    "from": "2026-12-04T21:18:33.043566Z",
+    "path": "data/new-packages-2026-12-04T22-18-32-416564Z.csv",
+    "to": "2026-12-04T22:18:32.416564Z"
   },
   "pending": [
     {
-      "attempts": 4,
-      "created_at": "2026-12-04T17:57:53Z",
-      "package": "datacoder-sdk",
-      "since": "2026-12-04T17:18:33.229524Z",
-      "version": "0.1.1"
-    },
-    {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-04T19:44:29Z",
       "package": "digital-report-generator",
       "since": "2026-12-04T19:20:26.637722Z",
       "version": null
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-04T20:35:37Z",
       "package": "empiroar",
       "since": "2026-12-04T20:18:30.580587Z",
       "version": null
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-04T20:39:22Z",
       "package": "empiroar-simulation",
       "since": "2026-12-04T20:18:30.580587Z",
       "version": null
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-04T20:38:58Z",
       "package": "empiroar-viz",
       "since": "2026-12-04T20:18:30.580587Z",
       "version": null
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-04T20:39:12Z",
       "package": "empiroar-workflows",
       "since": "2026-12-04T20:18:30.580587Z",
       "version": null
     },
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-04T19:47:41Z",
       "package": "exec-api",
       "since": "2026-12-04T19:20:26.637722Z",
       "version": "0.1.0"
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-04T20:28:09Z",
       "package": "include-what-you-use",
       "since": "2026-12-04T20:18:30.580587Z",
       "version": null
     }
   ],
-  "serial": 44606010,
+  "serial": 44608985,
   "source_truncated": false,
-  "window": "2026-12-04T21:18:33.043566Z"
+  "window": "2026-12-04T22:18:32.416564Z"
 }
