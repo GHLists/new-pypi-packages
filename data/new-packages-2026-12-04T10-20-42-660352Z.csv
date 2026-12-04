@@ -1,0 +1,49 @@
+created_at,package,version,author,license,size,summary
+2026-12-04T09:17:55Z,pretix-epay,0.1.0,ByteServ,Apache-2.0,56399,"pretix payment provider plugin for epay.eu (card payment, Apple Pay, Google Pay)"
+2026-12-04T09:19:28Z,guardian-cli,1.0.0,Kheper,,8352,Real-time global risk monitoring in your terminal
+2026-12-04T09:19:31Z,guardian-mcp,1.0.0,Kheper,,6724,MCP server for the Guardian global risk monitoring API
+2026-12-04T09:20:26Z,reading-guide-assist,1.0.1,reading-guide-assist,MIT,12115,阅读导读双 Agent：阅读感知 Agent 记录用户阅读速度、难点标记与疑惑点并跟踪理解状态；导读辅助 Agent 不直接剧透，针对卡点补充背景、梳理脉络，并按理解状态调整讲解深浅，适配用户节奏，提升阅读收获。
+2026-12-04T09:21:43Z,omskill,0.1.1,ooooofish <ooooofish@126.com>,MIT License,4303,omskill
+2026-12-04T09:23:29Z,magi-artifacts,0.1.0,Magitech <opensource@magitech.ai>,Apache-2.0,54934,"Canonical public Magitech artifacts: agents-home template, OKF catalog, deterministic releases, installer."
+2026-12-04T09:31:27Z,odoo-addon-mail-composer-template-search,18.0.1.0.0.2,"Heliconia Solutions Pvt. Ltd., Odoo Community Association (OCA)",AGPL-3,22173,Adds an inline search bar to the mail composer template selector dropdown
+2026-12-04T09:33:23Z,praide-sdk,0.5.0,,MIT,55865,Python SDK and mock host for Praide workflows
+2026-12-04T09:34:23Z,apm-local-client,0.1.3,,,21779,Python client for the APM macOS app
+2026-12-04T09:36:13Z,play-downloader,0.1.0,Sheth jenil,,262295,Pure Python implementation of Google Play Store
+2026-12-04T09:38:48Z,portolan-core,0.10.0,Nissim Lebovits <nlebovits@pm.me>,Apache-2.0,158949,The Portolan library without the CLI or the geospatial stack
+2026-12-04T09:39:44Z,psse-sav-to-rawx,1.0.0,Devaraj E <devaraj.19ee008@cambridge.edu.in>,MIT,85732,Pure-Python PSS/E binary .sav (v32.1 & v33-v36) to .rawx converter (zero Siemens DLL/EXE dependencies)
+2026-12-04T09:41:18Z,securityscorer,0.1.0,,,3263351,SafeSof Security Scorer Backend
+2026-12-04T09:41:43Z,anito-vali-ui,1.1.0,Anito / Eyal Laros,MIT,34101,VALI - a lightweight Python desktop UI framework
+2026-12-04T09:42:07Z,swaywmctl,0.0.1,Iacchus <iacchus@users.noreply.github.com>,,13792,Controls swaywm
+2026-12-04T09:46:34Z,prismashow-sdk,0.0.1,,,2489,"PRISMA media server plugin SDK (name reserved, first release coming)"
+2026-12-04T09:46:43Z,mystrtools-2131030295,0.1.0,2131030295 <your_email@example.com>,MIT,6496,简单的字符串处理工具包
+2026-12-04T09:50:12Z,flashtopk,0.1.0,Tencent Hunyuan,Apache-2.0,236792,"Fast, exact, deterministic fused top-k selection for learned sparse attention"
+2026-12-04T09:50:37Z,commitwarden,0.1.1,Rrezart Prebreza,MIT,43129,"Catch secrets before they're committed. Local, zero-config, no network, no telemetry."
+2026-12-04T09:52:12Z,suken-sync,0.1.0,suken,MIT,58377,"Đồng bộ hai chiều một thư mục từ máy Linux (qua SSH) về máy macOS hoặc Linux khác bằng Unison: file nặng không đồng bộ mà để file bóng, chạy nền tự nối lại, hook SessionStart dặn Claude Code chạy lện…"
+2026-12-04T09:53:23Z,receiptdb,1.0.0rc1,Counterfoil Labs,FSL-1.1-ALv2,2380538,"Provenance-native storage for AI-derived data: receipts, label inheritance, cascading retraction and policy-filtered retrieval on PostgreSQL."
+2026-12-04T09:54:48Z,kuro-net,1.0.0,alulattukasa26,MIT,16037,"An asynchronous networking library for Python with a built-in GUI panel, command parser, and brute-force protection."
+2026-12-04T09:55:55Z,codemode-mcp,0.2.0,roy-shivam164,MIT,111128,"Code Mode for MCP: give LLMs every tool of every MCP server as a sandboxed Python API, for a fraction of the tokens."
+2026-12-04T09:57:29Z,spongebob-cli,0.3.2,Vinay Bandla,,158019,"Spongebob — Terminal Network Impairment Simulator for delay, jitter, and packet loss."
+2026-12-04T09:57:38Z,palingenesis,0.3.0,palingenesis contributors,Apache-2.0,3875175,Fire-and-forget LLM fine-tuning with state-of-the-art defaults.
+2026-12-04T09:58:07Z,farna-control,0.3.335,Duncan Tait <admin@modulo.run>,BUSL-1.1,20024873,Agent governance for your agentic SDLC
+2026-12-04T09:59:48Z,vali-ui,1.1.0,Eyal Laros,MIT,36005,VALI - a lightweight Python desktop UI framework
+2026-12-04T10:00:30Z,korpg,0.1.0,Maxime Lefevre,MIT,5646770,An async Postgres driver for Python with a Rust core that does no I/O
+2026-12-04T10:01:52Z,systolic-drift,1.1.1,Bhargav Kumar Nath,MIT,351675,"Numerical reliability and diagnostics for LLM execution: systolic-array arithmetic simulation, block-scaled formats (MXFP4, MXFP8, NVFP4), paper-derived accumulator models, model-level numerical impa…"
+2026-12-04T10:02:03Z,cautionum-mcp-server,0.0.0,,,2197,Name reserved by Luzern Risk. Not distributed on PyPI.
+2026-12-04T10:02:18Z,odoo-addon-l10n-it-account-date-warning,18.0.1.0.0.2,"Marco Colombo <info@phi.technology>, Odoo Community Association (OCA)",AGPL-3,24663,Show a warning when the accounting date is before the bill date
+2026-12-04T10:02:21Z,cautionum-python,0.0.0,,,2143,Name reserved by Luzern Risk. Not distributed on PyPI.
+2026-12-04T10:03:40Z,consenso-agent-sdk,0.0.1,,,2866,Name reserved. Not for public use.
+2026-12-04T10:06:45Z,nomad-nmr-schema,0.1.8,Andrea Albino <andrea.albino@physik.hu-berlin.de>,"The MIT License (MIT) Copyright (c) 2025 Andrea Albino Permission is hereby granted, free of charge…",136373,Schema plugin containing shared classes for NMR metadata
+2026-12-04T10:06:48Z,mygreet-krish,0.1.0,,,1396,
+2026-12-04T10:07:56Z,bec-material-icons,0.1.0,,BSD-3-Clause AND Apache-2.0,2538213,Google Material Symbols icons as palette-aware QIcons for Qt (qtpy) applications
+2026-12-04T10:08:28Z,payloom,0.1.2,,MIT,37461,"Reusable plug-and-play Razorpay checkout, webhook, invoice, refund, and order management SDK for FastAPI + SQLAlchemy."
+2026-12-04T10:08:40Z,dicomfs,0.1.3,,BSD-3-Clause,9934596,FUSE filesystem that shows the content of a DICOM server.
+2026-12-04T10:08:53Z,softforge,1.0.0,浩正,MIT,38771,把 Python 项目锻造成可执行的 Windows 软件：一条命令产出带图标、版本信息的 exe
+2026-12-04T10:11:18Z,vllm-tp-replication,0.3.0,Alberto Massidda,Apache-2.0,345521,TP block replication for vLLM: keep chosen blocks whole on every TP rank to skip their all-reduce on slow links
+2026-12-04T10:11:43Z,luxsin-common,0.1.0,,,34987,Add your description here
+2026-12-04T10:11:44Z,vis-modelledger,0.0.1,VISCONSULT,MIT,5021,"Records and measures AI review runs. Early release, the measuring core follows."
+2026-12-04T10:11:46Z,luxsin-mcp,0.1.0,,,14264,"MCP server for Luxsin B9, X8 and X9 devices"
+2026-12-04T10:14:05Z,readdata,0.1.0,Marcos Duarte <duartexyz@gmail.com>,MIT,30316,"Read files and structured data releases locally, over HTTP, from GitHub/Zenodo, or in the browser"
+2026-12-04T10:14:54Z,modelprimer,0.0.1,VISCONSULT,MIT,4872,Prepares AI coding agents with the lessons from measured review runs. Early release.
+2026-12-04T10:18:19Z,secsf,0.3.0,"Adrien Poiré, Quentin Picard, Eric Clerc",MIT,8253,Ground filtering using a cloth simulation that models the cloth's links as springs
+2026-12-04T10:20:27Z,shopee-dqa,0.0.0,sc,BSD License,2353,A small example package
+2026-12-04T10:20:28Z,phallic-noise,0.1.1,,0BSD,11433,Seeded 2D Perlin terrain with a strong bias toward phallic landforms
