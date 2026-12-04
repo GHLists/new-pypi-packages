@@ -1,0 +1,28 @@
+created_at,package,version,author,license,size,summary
+2026-12-04T00:23:08Z,linkml-phenopackets,0.1.0,Chris Mungall,BSD-3-Clause,234276,"A LinkML rendering of the GA4GH Phenopacket Schema: the schema, Python dataclasses, Pydantic models and JSON Schema. This is not the official GA4GH phenopackets library."
+2026-12-04T00:25:50Z,beacon-attraction,0.1.0,Leandro Casuso Montero,MIT,125798,"Beacon attraction in geometric graphs: attracted sets, kernels and covers, with exact integer predicates."
+2026-12-04T00:26:41Z,kitani-cli,0.2.0,,,61235,Python SDK and agent-first CLI for Kitani inference and prepaid billing
+2026-12-04T00:29:04Z,kitani,0.2.1,,,61379,Python SDK and agent-first CLI for Kitani inference and prepaid billing
+2026-12-04T00:36:50Z,nullform,0.0.1,,,1827,Placeholder for the upcoming Nullform SDK. No functionality yet.
+2026-12-04T00:42:55Z,growbud-ha-core,5.5.1,,Proprietary,1369823,Compiled protocol core for the Growbud Home Assistant integration
+2026-12-04T00:45:09Z,agent-letterbox-mcp,0.1.0,,"MIT License Copyright (c) 2026 Simon Mallas Permission is hereby granted, free of charge, to any pe…",45216,MCP tools for reading and handling Agent Letterbox letters.
+2026-12-04T00:48:46Z,md4kb,0.1.0,Peter Stein,MIT,468257,"Turn documents into Markdown files next to them, for people and agents to search and read"
+2026-12-04T00:48:51Z,sgci,0.2.0,"Ziran Peng, Siyuan Xia, Huiqin Xiao",MIT,108632,Structure-guided counterfactual invariance for sequential classification and forecasting
+2026-12-04T00:48:57Z,pz-unpacker,1.0.1,SimKDT,MIT,1819151,"PZ Unpacker provides a utility tool to unpack Project Zomboid texture packs. Original script from pzmap2dzi, modified for simplicity."
+2026-12-04T01:02:27Z,postia,1.1.0,,MIT,24142,"Official Python SDK for the Postia API — write, schedule, and publish social media posts."
+2026-12-04T01:03:40Z,dkf-r,0.1.2,,,53085,dkf 期货数据只读层：本地 Parquet 扁平布局 + rqdatac 兼容接口（仅日线）
+2026-12-04T01:06:34Z,jigworks,0.2.0,Jonathan Beri,Apache-2.0,342246,"Purpose-built CI/CD for embedded software: plans, stations, hardware tests and reports"
+2026-12-04T01:09:59Z,piper-loader,0.1.0rc1,,Apache-2.0,1074645,"End-to-end Rust-backed weight loader, 3-tier host/NVMe cache, GPU streamer, and MoE slab pool for Piper Engine."
+2026-12-04T01:10:41Z,langchain-verda,0.1.0,Verda,MIT,11800,LangChain chat models for Verda Inference
+2026-12-04T01:11:11Z,anyformat-audio,0.0.0,,Apache-2.0,892,Placeholder for anyformat-audio. Releases are published from GitHub Actions.
+2026-12-04T01:11:12Z,anyformat-font,0.0.0,,Apache-2.0,894,Placeholder for anyformat-font. Releases are published from GitHub Actions.
+2026-12-04T01:11:13Z,anyformat-image,0.0.0,,Apache-2.0,892,Placeholder for anyformat-image. Releases are published from GitHub Actions.
+2026-12-04T01:11:13Z,anyformat-office,0.0.0,,Apache-2.0,897,Placeholder for anyformat-office. Releases are published from GitHub Actions.
+2026-12-04T01:11:16Z,hack-the-mirror,0.3.0,HACK-THE-MIRROR contributors,MIT,3000785,"Defensive, operator-controlled read-only assessment MCP for declarative simulation twins and operator-supplied offline evidence; bounded authorized live reads, curated knowledge, and public CVE metad…"
+2026-12-04T01:14:46Z,socket-tarpit,0.1.0,Kenan Masinde,MIT,26191,"Live socket-takeover tarpit: repurposing the zero-downtime deployment handoff (SCM_RIGHTS) to divert a flagged connection onto a decoy, mid-session, without the client noticing."
+2026-12-04T01:17:56Z,framx,0.3.1,,Apache-2.0,925745,"An editing bench for AI agents: a local word-timed index, contact sheets, music analysis, exact timeline rendering, sound and caption checks, and an app, as an MCP server and a CLI (macOS on Apple si…"
+2026-12-04T01:24:40Z,httpx-clearway,0.1.0,,MIT,153734,Extensible HTTPX transport and resolver framework
+2026-12-04T01:24:40Z,vyron,1.0.0,HeshamZegoo,LicenseRef-VYRON-Proprietary,36767481,"VYRON — a desktop AI agent with voice, tools, memory, and a customizable visual companion."
+2026-12-04T01:27:40Z,fujistuff,0.1.0,Fabian Baumgartner,MIT,145585,"Back up, version and edit Fujifilm custom settings (C1–C7) and film simulation recipes: X-T3 read and write, X100VI, X-T5, X-T2 and more read-only"
+2026-12-04T01:27:52Z,coc-autolabeling,2.0.0,,Apache-2.0,1017560,Chain-of-Causation and Reasoning Scene Graph Autolabeling Pipeline.
+2026-12-04T01:27:56Z,deepzide-contable,1.0.0rc1,Roger Díaz Viamonte,Apache-2.0,53928,Cliente de Python del conector del Servicio de Contabilidad DeepZide (contrato contable-conector-v1).

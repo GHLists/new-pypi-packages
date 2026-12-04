@@ -1,48 +1,27 @@
 {
   "list": {
-    "count": 35,
-    "from": "2026-12-03T23:22:08.837398Z",
-    "path": "data/new-packages-2026-12-04T00-21-47-444014Z.csv",
-    "to": "2026-12-04T00:21:47.444014Z"
+    "count": 27,
+    "from": "2026-12-04T00:21:47.444014Z",
+    "path": "data/new-packages-2026-12-04T01-29-44-852319Z.csv",
+    "to": "2026-12-04T01:29:44.852319Z"
   },
   "pending": [
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-03T23:04:11Z",
       "package": "open-payments-sdk",
       "since": "2026-12-03T22:20:59.643819Z",
       "version": null
     },
     {
-      "attempts": 4,
-      "created_at": "2026-12-03T21:17:53Z",
-      "package": "pyagent-compiler",
-      "since": "2026-12-03T20:22:35.990767Z",
-      "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-03T21:18:33Z",
-      "package": "pyagent-skills",
-      "since": "2026-12-03T20:22:35.990767Z",
-      "version": null
-    },
-    {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-03T23:30:03Z",
       "package": "rna_draw",
       "since": "2026-12-03T23:22:08.837398Z",
       "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-03T20:48:53Z",
-      "package": "ultrazohm-uzlib",
-      "since": "2026-12-03T20:22:35.990767Z",
-      "version": null
     }
   ],
-  "serial": 44558201,
+  "serial": 44560079,
   "source_truncated": false,
-  "window": "2026-12-04T00:21:47.444014Z"
+  "window": "2026-12-04T01:29:44.852319Z"
 }
