@@ -1,0 +1,54 @@
+created_at,package,version,author,license,size,summary
+2026-12-04T14:22:53Z,dedup-search-cv,0.1.0,Your Name,BSD-3-Clause,30226,"A drop-in, dependency-light replacement for scikit-learn's RandomizedSearchCV that skips evaluating duplicate sampled hyperparameter combinations."
+2026-12-04T14:24:47Z,treg-sdk,0.1.0,,Apache-2.0,19825,"treg SDK: call the tool catalog and your own tools, and let your customers connect their accounts and call tools as them."
+2026-12-04T14:26:36Z,tikner-code,0.0.1a1,Thinking Agents Lab,Proprietary,3154,"Tikner Code: cloud infrastructure as code, written, validated and explained in your repository."
+2026-12-04T14:27:07Z,hltdot,0.1.0,Palani-SN,,56187,"HLT-DOT client: the model generates locally, a registry server reads and stores it."
+2026-12-04T14:28:15Z,prostor,1.0.0,Sergey Scat <py.unicaps@gmail.com>,MIT,845420,PROSTOR (PROxy STring ORchestrator) — Universal rotating proxy adapter and connection engine for Python.
+2026-12-04T14:29:02Z,ztok,0.2.0,,,31441,Lossless file compression with language model token ranks and zstd
+2026-12-04T14:29:04Z,geosnap-southafrica,0.12.0,Dylan Snyders,MIT,224745,"South Africa connector for geosnap: ward-level Stats SA census data, suburbs and a modelled yearly series"
+2026-12-04T14:30:29Z,quantakit,1.0.0,Alaganu Enterprise,Apache-2.0,87518,"QuantaKit SDK — build, simulate and run quantum circuits. Book Edition 1.0: stable API, offline local simulator."
+2026-12-04T14:32:38Z,concept-bridge-mcp,0.1.0a1,ConceptBridge contributors,MIT,42658,A local-first MCP server bridging personal knowledge bases and seminal research.
+2026-12-04T14:32:56Z,blastradius-skill,1.0.1,amitkumar-ak-55 <sahooamitkumar2004@gmail.com>,MIT,378782,Call-graph and blast-radius analysis skill for coding agents
+2026-12-04T14:36:18Z,pgmicrograd,0.1.0,Pushkal Gupta,MIT,23478,"A scalar autograd engine (Value) with a small neural network library (Neuron, Layer, MLP)."
+2026-12-04T14:44:07Z,auditwright,0.1.1,Prayash Bikram Shah,Apache-2.0,709270,"Security audit that thinks like an attacker: taint-tracked code analysis, secrets (including git history), vulnerable and malicious dependencies, CI/Docker/Kubernetes/Terraform misconfigurations, AI/…"
+2026-12-04T14:44:47Z,neurophic,0.1.0,Neurophic <info@neurophic.ai>,MIT,41160,Python client for the Neurophic memory API
+2026-12-04T14:44:54Z,telegram-always-online,2.0.3,Aleksei Macintosh <alekseimacintosh@gmail.com>,MIT,41634,"держит акк в телеге онлайн по расписанию, логин в терминале, без api_id и api_hash"
+2026-12-04T14:44:55Z,methall,0.0.1,,,1743,Placeholder for methall. Real release coming soon.
+2026-12-04T14:44:55Z,smoldot-jam,0.1.0,JAMdot Technologies <devops@jamdot.tech>,Apache-2.0,65453772,Embedded Graypaper 0.8.1 JAM light client for Python
+2026-12-04T14:49:12Z,dcmarket,0.1.0,dongchuang,,28081,Sync and asyncio Python clients for the DC Market video and image APIs
+2026-12-04T14:51:07Z,soc-practicals,0.1.0,,MIT,30329,"SOC (Security Operations Center) practical lab notes: encryption, traffic analysis, Snort, syslog, Splunk, ELK, Graylog."
+2026-12-04T14:51:22Z,bdlab-isl75,1.0.3,,,16204893,"ISL75 Big Data Lab: MapReduce, Spark and Pig programs with datasets, an auto-runner and a Hadoop/Spark/Pig installer"
+2026-12-04T14:52:29Z,doepe,0.1.0,"André Leite <leite@castlab.org>, Marcos Wasiliew <marcos.wasiliew@gmail.com>, Hugo Vasconcelos <hug…",MIT,27514,"Unofficial client for the public search of the Official Gazette of the State of Pernambuco, Brazil"
+2026-12-04T14:53:43Z,pdfconversionapi,0.1.0,Zeel Shekhaliya,MIT,84595,"Official Python client for the PDF Conversion API: convert documents, images and PDFs with one call."
+2026-12-04T14:56:17Z,malpedia,1.0.0,Steffen Enders,Apache-2.0,58129,Python client and command-line interface for the Malpedia REST API
+2026-12-04T14:58:00Z,archiver-get,1.0.0,Goetz Pfeiffer <goetzpf@googlemail.com>,"GNU GENERAL PUBLIC LICENSE Version 3, 29 June 2007 Copyright (C) 2007 Free Software Foundation, Inc…",415690,"Download PV data from an EPICS Archiver Appliance in camonitor, table, CSV, or JSON format"
+2026-12-04T14:59:28Z,watchlight-msaf,0.1.1,Watchlight AI <team@watchlight.ai>,Apache-2.0,54212,Translate Microsoft Agent Framework lifecycle events into Watchlight lineage events (no enforcement)
+2026-12-04T15:00:23Z,pydesk-studio,3.7.0,Holiday,LicenseRef-Holiday-Proprietary,2202525,PyDesk Studio desktop form designer and offline VS Code extension installer
+2026-12-04T15:00:38Z,mnemo-protocol-mcp,3.2.0,Mnemo LLC,LicenseRef-Mnemo-SDK-2.0,9397,Mnemo Protocol MCP: a local stdio MCP server for the Mnemo API. Verify whether an embedding vector resolves to an object registered to your own account.
+2026-12-04T15:00:38Z,pyalnor,0.1.0,Alnor Systemy Wentylacji Sp. z o.o.,MIT,67408,Asynchronous Modbus TCP client for Alnor BRDG gateways
+2026-12-04T15:00:48Z,compoaudit,0.12.0,"Wen-Jie Cai, Kaixin Li",MIT,50909,Audit cell-composition claims against study-level technical variation
+2026-12-04T15:03:37Z,cwaves,2026.12.4,Antoine Grouazel <antoine.grouazel@ifremer.fr>,MIT,3599118,lib python to compute CWAVE parameters from SAR ocean cross-spectra (Schulz-Stellenfleth et al. 2007)
+2026-12-04T15:04:35Z,movienight-app,1.1.0,Noah Bomers,MIT,270492,"Self-hosted movie-night voting app for friend groups: propose films, swipe, vote, watch."
+2026-12-04T15:04:36Z,yugui,0.1.0,,Apache-2.0,6544498,"Native desktop GUIs in Python, with the Elm architecture, on top of iced"
+2026-12-04T15:05:06Z,vindex-dfir,0.1.0rc2,Vindex Contributors,GPL-3.0-only,416575,"Database scanner with Sigma, YARA, and IOC support for incident response"
+2026-12-04T15:05:11Z,fnsga-selector,0.1.0,Erin Fortin and contributors,MIT,49430,Pareto feature selection with improved FNSGA for custom and scikit-learn models
+2026-12-04T15:05:27Z,langchain-readanydoc,0.1.0,Arpit Patel <arpit@readanydoc.com>,Apache-2.0,16631,"LangChain document loader for ReadAnyDoc: PDFs, scans, photos and Office files to Markdown, one Document per page, with page numbers and block positions"
+2026-12-04T15:06:18Z,cellpy-connectors,0.1.0,Jan Petter Maehlen <jepe@ife.no>,MIT,163916,Pluggable connectors for cellpy.
+2026-12-04T15:07:23Z,ovos-peer-persona-plugin,0.0.1a1,emkay-voice,Apache-2.0,25107,"OpenVoiceOS: a persona another device lends (ovos-PHAL-plugin-peers) as a persona of your own - a solver for ovos-persona that asks it, and a PHAL plugin that adds it while it is lent"
+2026-12-04T15:07:52Z,capinaut-sec,0.1.0,Capinaut contributors <hello@capinaut.com>,Apache-2.0,376797,Capinaut SEC: the free reference Data Provider for US SEC EDGAR data (Capinaut Data Provider Protocol 0.1.0)
+2026-12-04T15:08:11Z,asciilibx,0.1.0,Nikita K,MIT,60720,"ASCII-art loading animations for Python entry points, with a built-in image/GIF to ASCII generator."
+2026-12-04T15:10:11Z,memhub-sdk,0.1.0,Team Nexus,Apache-2.0,159986,MemHub CLI and Python SDK: git-aware memory for AI coding agents
+2026-12-04T15:10:52Z,batchgate,0.2.0,Muhammad Kashif Irshad,MIT,40516,"Block bad data batches on broken rules, not on ordinary change"
+2026-12-04T15:13:08Z,xmc-metrics,1.3.0,XMC Team,Apache-2.0,64736,XMC Python SDK for Metrics Collection & Management
+2026-12-04T15:14:01Z,firebox,0.1.0,,Apache-2.0,78282,"A small kernel for Python applications made of plugins: services, typed events, groups, and a deployment as a YAML file"
+2026-12-04T15:14:12Z,blueskyagent-ai-client,1.49.0,,,994846,Typed client for the BlueSky API. Generated from its OpenAPI document.
+2026-12-04T15:16:49Z,rust2-std,0.1.0,,MIT OR Apache-2.0,8894,"rust2-std's Python types, which every rust2 export's Python module shares"
+2026-12-04T15:17:00Z,polar-mcp,0.5.0,Marco Antonio Gonzalez Junior,MIT,47938,"MCP server for the Polar AccessLink API: let Claude (or any MCP client) read your Polar workouts, sleep, Nightly Recharge, HRV and daily activity."
+2026-12-04T15:17:00Z,rac4os,0.2.16,Adrian Montag,EUPL-1.2,1199416,Retrieval-augmented classification of free text into hierarchical statistical taxonomies
+2026-12-04T15:18:07Z,sinkroute,0.1.0,Daniel Gaskins <hello@danielgaskins.com>,MIT,1134970,Co-evolving Dual-LoRA and Mixture-of-Experts (MoE) Sink-Expert gradient routing to stop RLVR / GRPO reward hacking without capability collapse.
+2026-12-04T15:18:13Z,fastapi-standard-responses,0.1.0,fastapi-standard-responses authors,MIT,66204,"One error catalog and one response envelope for FastAPI + Pydantic v2, shared by runtime errors and the OpenAPI docs."
+2026-12-04T15:18:55Z,hookstride-cli,1.0.0,,Proprietary,53111,"Manage webhook delivery, monitor events, and automate Hookstride workflows from your terminal."
+2026-12-04T15:19:51Z,opsairlock,0.1.0,,Apache-2.0,87299,"60-second zero-trust access airlock, OS sandbox, and Slack-first control plane for AI Agents and freelancers."
+2026-12-04T15:19:57Z,scenesonar-mcp,0.1.0,PaveltPhP,MIT,29140,SceneSonar MCP - geometry telemetry for AI agents in Unity
+2026-12-04T15:20:02Z,x2pdf,1.0,Nicolas Ratel-Ramond,,91344,Interactive PDF extraction from X-ray scattering data
+2026-12-04T15:20:54Z,alexandr-mikhov-greeter,0.2.0,Alexander Mikhov,,4737,Учебный проект по упаковке Python-пакетов
