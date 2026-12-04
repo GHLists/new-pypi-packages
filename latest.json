@@ -1,20 +1,27 @@
 {
   "list": {
-    "count": 35,
-    "from": "2026-12-04T07:18:40.644452Z",
-    "path": "data/new-packages-2026-12-04T08-21-49-693497Z.csv",
-    "to": "2026-12-04T08:21:49.693497Z"
+    "count": 46,
+    "from": "2026-12-04T08:21:49.693497Z",
+    "path": "data/new-packages-2026-12-04T09-18-39-690056Z.csv",
+    "to": "2026-12-04T09:18:39.690056Z"
   },
   "pending": [
     {
-      "attempts": 2,
+      "attempts": 1,
+      "created_at": "2026-12-04T09:17:55Z",
+      "package": "pretix-epay",
+      "since": "2026-12-04T08:21:49.693497Z",
+      "version": "0.1.0"
+    },
+    {
+      "attempts": 3,
       "created_at": "2026-12-04T07:06:18Z",
       "package": "satyrn-pi",
       "since": "2026-12-04T06:20:56.388302Z",
       "version": null
     }
   ],
-  "serial": 44573183,
+  "serial": 44575164,
   "source_truncated": false,
-  "window": "2026-12-04T08:21:49.693497Z"
+  "window": "2026-12-04T09:18:39.690056Z"
 }
