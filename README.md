@@ -8,48 +8,48 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 04:20 UTC
+## Latest list — 2026-12-05 05:18 UTC
 
-New packages created between 2026-12-05 03:20 UTC and 2026-12-05 04:20 UTC.
+New packages created between 2026-12-05 04:20 UTC and 2026-12-05 05:18 UTC.
 
-[Full CSV](data/new-packages-2026-12-05T04-20-56-054793Z.csv)
+[Full CSV](data/new-packages-2026-12-05T05-18-32-221832Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-12-05 03:22:30 | [envreads](https://pypi.org/project/envreads/) | 0.1.0 |  | 22.9 kB | Compare the environment variables your code reads with the files that document… |
-| 2026-12-05 03:27:18 | [harbor-tui](https://pypi.org/project/harbor-tui/) | 0.1.1 | Ian Johnson | 68.8 kB | One-key terminal UI for Boat sandboxes and their agents |
-| 2026-12-05 03:28:27 | [tellstrip](https://pypi.org/project/tellstrip/) | 0.1.0 |  | 116.9 kB | Find and remove AI-generated artifacts from Python code. Offline, stdlib only. |
-| 2026-12-05 03:32:52 | [kinetifact](https://pypi.org/project/kinetifact/) | 0.1.0 |  | 1.6 MB | Compile URDF mechanisms into GLB assets with embedded joint behavior. |
-| 2026-12-05 03:34:29 | [inputflow](https://pypi.org/project/inputflow/) | 0.1.0 | hyperoot | 32.9 kB | Interactive text prompts and single- and multiple-choice pickers for Python CLI… |
-| 2026-12-05 03:35:14 | [aipass-permissions](https://pypi.org/project/aipass-permissions/) | 0.0.1 | AIPass | 2.1 kB | Reserved for the AIPass project. Code arrives with 0.1.0. |
-| 2026-12-05 03:35:22 | [aipass-skills](https://pypi.org/project/aipass-skills/) | 0.0.1 | AIPass | 2.2 kB | Reserved for the AIPass project: skills, as a standalone package. Code arrives… |
-| 2026-12-05 03:37:32 | [req2deck](https://pypi.org/project/req2deck/) | 1.1.1 | hyx114514 | 1.5 MB | Turn a requirement into an HTML preview and a standards-compliant PPTX deck fro… |
-| 2026-12-05 03:38:24 | [lizoo-my-project](https://pypi.org/project/lizoo-my-project/) | 0.1.0 | liliquid | 2.6 kB | Add your description here |
-| 2026-12-05 03:38:40 | [scp-backup-server](https://pypi.org/project/scp-backup-server/) | 1.0.2 | Scenario Creator Plus | 79.2 kB | SCP 备份服务器（Plague Inc 场景编辑器云端备份） |
-| 2026-12-05 03:40:58 | [ship-gates](https://pypi.org/project/ship-gates/) | 0.1.2 | TJ Nova Labs contributors | 27.3 kB | Pre-ship checks for static websites: favicon set, placeholder icons, robots.txt… |
-| 2026-12-05 03:41:01 | [paipan](https://pypi.org/project/paipan/) | 0.1.2 | TJ Nova Labs contributors | 486.9 kB | Chinese metaphysics charting CLI: BaZi, Zi Wei Dou Shu, Liu Yao, Mei Hua, Da Li… |
-| 2026-12-05 03:41:10 | [roughcut](https://pypi.org/project/roughcut/) | 0.1.0 | TJ Nova Labs contributors | 86.5 kB | Turn a folder of AI-generated shots into a finished cut: dialogue-safe trims, J… |
-| 2026-12-05 03:41:32 | [diffmax](https://pypi.org/project/diffmax/) | 0.2.1 | dengzhaowork@gmail.com | 53.8 kB | α-Diffmax: sparse power-law normalizing operator for attention (0 < α < 1) |
-| 2026-12-05 03:45:17 | [vin-decoder-iso3779](https://pypi.org/project/vin-decoder-iso3779/) | 0.1.0 |  | 13.6 kB | Zero-dependency offline ISO 3779 VIN validator, check-digit verifier, WMI manuf… |
-| 2026-12-05 03:48:36 | [xapbug](https://pypi.org/project/xapbug/) | 1.0.0 | XapBug <hello@xapbug.com> | 4.1 kB | Zero-cloud resource-leak, null-deref, and async bug detector (ΣQ=0 invariant) |
-| 2026-12-05 03:51:06 | [envlocker](https://pypi.org/project/envlocker/) | 0.1.0 | Moussa Diallo | 27.3 kB | Encrypt your .env secrets with AES-256-GCM and share the key with your team usi… |
-| 2026-12-05 03:53:04 | [trashtruck](https://pypi.org/project/trashtruck/) | 2026.12.3 | Babble Baz <dev@babblebaz.com> | 78.3 kB | Taking Out the Computational Trash — a vendor-neutral optimization toolkit: gen… |
-| 2026-12-05 03:57:50 | [tideline-django](https://pypi.org/project/tideline-django/) | 0.1.0 |  | 32.3 kB | Django adapter for the tideline sync protocol. |
-| 2026-12-05 03:59:31 | [nichika-scorer](https://pypi.org/project/nichika-scorer/) | 0.1.0 | sh-sunfaded | 67.7 kB | (bit)同一のゲージ評価器。焼きなましのスコア計算を(C++)で置き換える。 |
-| 2026-12-05 04:01:34 | [model-file-guard](https://pypi.org/project/model-file-guard/) | 0.1.0 | Muhammad Ahmad Zia <muhammad.… | 150.1 kB | Check machine learning model files (pickle, joblib, PyTorch, Keras, GGUF, ONNX,… |
-| 2026-12-05 04:02:45 | [llm-cost-shield](https://pypi.org/project/llm-cost-shield/) | 0.1.0 | Muhammad Ahmad Zia <muhammad.… | 41.4 kB | Stop surprise AI bills: per-user and daily budgets reserved before each call, l… |
-| 2026-12-05 04:02:57 | [shopbot-shield](https://pypi.org/project/shopbot-shield/) | 0.1.0 | Muhammad Ahmad Zia <muhammad.… | 49.8 kB | Prompt injection guard for store chatbots and AI shopping assistants: blocks in… |
-| 2026-12-05 04:04:49 | [rag-content-guard](https://pypi.org/project/rag-content-guard/) | 0.1.0 | Muhammad Ahmad Zia <muhammad.… | 165.3 kB | Find hidden instructions, poisoned documents and AI lures in content before it… |
-| 2026-12-05 04:05:20 | [green-batch-ai](https://pypi.org/project/green-batch-ai/) | 0.1.0 | Muhammad Ahmad Zia <muhammad.… | 43.8 kB | Run bulk AI jobs cleaner and cheaper: find the lowest-carbon time (and place) t… |
-| 2026-12-05 04:08:29 | [tabular-model-robustness](https://pypi.org/project/tabular-model-robustness/) | 0.1.0 | Muhammad Ahmad Zia <muhammad.… | 41.7 kB | How cheaply can an attacker get past your fraud, bot or abuse model? Cost-aware… |
-| 2026-12-05 04:08:38 | [prismlauncheroldmcsnaps](https://pypi.org/project/prismlauncheroldmcsnaps/) | 0.2.0 | OpenAPI Clients Factory | 64.1 kB | PrismLauncher Old Minecraft Snapshots |
-| 2026-12-05 04:10:02 | [simple-kb](https://pypi.org/project/simple-kb/) | 0.1.0 | Srijith Kartha | 397.7 kB | Turn documents into knowledge bases any agent can use, over MCP, A2A, llms.txt… |
-| 2026-12-05 04:10:27 | [nini-service](https://pypi.org/project/nini-service/) | 0.4.2 | Jerry xu <jerryxu521@gmail.co… | 253.6 kB | Nini daemon: the single source of truth for sessions, events and tools |
-| 2026-12-05 04:10:33 | [nini-relay](https://pypi.org/project/nini-relay/) | 0.4.2 | Jerry xu <jerryxu521@gmail.co… | 98.7 kB | Stateless public relay for NAT traversal (skeleton) |
-| 2026-12-05 04:10:37 | [nini-cli](https://pypi.org/project/nini-cli/) | 0.4.2 | Jerry xu <jerryxu521@gmail.co… | 541.1 kB | Nini command line interface: start the daemon, stream a session, answer approva… |
-| 2026-12-05 04:10:44 | [nini](https://pypi.org/project/nini/) | 0.4.2 | Jerry xu <jerryxu521@gmail.co… | 4.7 kB | Nini — remote control for coding agents (CLI + local daemon in one install) |
-| 2026-12-05 04:14:41 | [pboot-view](https://pypi.org/project/pboot-view/) | 3.1.6.1 | pboot-org | 310.4 kB | The template engine that ships with pboot — a Jinja2 3.1.6 fork. |
-| 2026-12-05 04:16:46 | [hermes-access-client](https://pypi.org/project/hermes-access-client/) | 0.1.0 |  | 74.1 kB | Read-only client for hermes-access: fast in-process RBAC/ABAC decisions for Her… |
-| 2026-12-05 04:16:56 | [pathotrain](https://pypi.org/project/pathotrain/) | 0.1.0 | twpkevin06222 <tengwaipokevin… | 728.4 kB | Training on whole slide images, built on patchology. |
-| 2026-12-05 04:17:18 | [hermes-access-admin](https://pypi.org/project/hermes-access-admin/) | 0.1.0 |  | 75.8 kB | Admin services for hermes-access: store, validation, impact reports, snapshot p… |
-| 2026-12-05 04:19:21 | [litkeio](https://pypi.org/project/litkeio/) | 0.1.0 | Dragos Rezeanu <DRezeanu@uw.e… | 61.3 kB | A .bin file reader/writer for raw files from Litke multi-electrode arrays. |
+| 2026-12-05 04:21:05 | [fontpkg-volkhov](https://pypi.org/project/fontpkg-volkhov/) | 1.10 |  | 218.1 kB | Volkhov font family, packaged for Python by fontpkg |
+| 2026-12-05 04:21:07 | [fontpkg-unica-one](https://pypi.org/project/fontpkg-unica-one/) | 2.0 |  | 39.5 kB | Unica One font family, packaged for Python by fontpkg |
+| 2026-12-05 04:21:09 | [fontpkg-istok-web](https://pypi.org/project/fontpkg-istok-web/) | 1.0 |  | 401.9 kB | Istok Web font family, packaged for Python by fontpkg |
+| 2026-12-05 04:21:11 | [fontpkg-asap-condensed](https://pypi.org/project/fontpkg-asap-condensed/) | 3.1 |  | 853.0 kB | Asap Condensed font family, packaged for Python by fontpkg |
+| 2026-12-05 04:22:15 | [agent-iphone](https://pypi.org/project/agent-iphone/) | 0.1.6 | minpeter | 341.0 kB | Linux-native CLI & MCP server for controlling physical iOS 27+ iPhones over USB… |
+| 2026-12-05 04:22:42 | [snipstax](https://pypi.org/project/snipstax/) | 2.0.2 | johnjg75dev | 91.7 kB | Background Windows system tray screenshot, virtual paste-stack, and open-weight… |
+| 2026-12-05 04:23:18 | [arkhe-auth](https://pypi.org/project/arkhe-auth/) | 1.1.1 | ARKHE-ZERO | 18.5 kB | Post-Quantum Human-AI Attribution Protocol |
+| 2026-12-05 04:23:28 | [yandexdisk](https://pypi.org/project/yandexdisk/) | 0.0.2 | Bayram Kotan | 105.8 kB | System tray control center for the Yandex Disk console client on Linux |
+| 2026-12-05 04:25:53 | [pathoinfer](https://pypi.org/project/pathoinfer/) | 0.2.0 | twpkevin06222 <tengwaipokevin… | 507.9 kB | Whole slide image inference for pathotrain models, built on patchology. |
+| 2026-12-05 04:28:04 | [imfeel](https://pypi.org/project/imfeel/) | 0.1.0 | Walter Reel | 320.5 kB | A consistent look and feel for Dear ImGui apps: conventions, not a framework |
+| 2026-12-05 04:28:36 | [radix-transfer-plugins](https://pypi.org/project/radix-transfer-plugins/) | 0.0.1 | AI Research Team <Ai-model@ex… | 7.9 kB | A professional-grade AI utility for automated data synchronization and backend… |
+| 2026-12-05 04:29:49 | [pyapplauncher](https://pypi.org/project/pyapplauncher/) | 2026.12.4.3 | "Travis L. Seymour, PhD" <nog… | 41.4 kB | Python module to add or remove a Python application from the system's app launc… |
+| 2026-12-05 04:30:46 | [trustregistry](https://pypi.org/project/trustregistry/) | 0.1.0 |  | 6.2 kB | TrustRegistry Business Verification API client |
+| 2026-12-05 04:34:40 | [mindz](https://pypi.org/project/mindz/) | 0.0.2 | Bayram Kotan | 2.8 MB | Learn AI by watching it think: 17 step-by-step lessons from linear regression t… |
+| 2026-12-05 04:36:47 | [vidleaf-mcp](https://pypi.org/project/vidleaf-mcp/) | 1.1.0 | Vidleaf <support@vidleaf.app> | 45.1 kB | MCP server & CLI to read timestamped YouTube, Bilibili, TikTok, Vimeo, Douyin,… |
+| 2026-12-05 04:42:38 | [pboot-validator](https://pypi.org/project/pboot-validator/) | 1.0.2 | pboot-org | 1.3 MB | The validation layer that ships with pboot — a Pydantic 2.14.4 fork. |
+| 2026-12-05 04:43:11 | [numpandaspy](https://pypi.org/project/numpandaspy/) | 0.3.0 |  | 130.4 kB | data science framework |
+| 2026-12-05 04:43:55 | [pyrighter](https://pypi.org/project/pyrighter/) | 0.0.1 |  | 2.7 kB | More right than pyright. A stricter basedpyright fork that makes agents write h… |
+| 2026-12-05 04:49:02 | [pymodeflow](https://pypi.org/project/pymodeflow/) | 0.1.2 | Ekwonu Michael Chukwuemeka | 104.0 kB | Python framework for Snapshot POD, spectral POD (SPOD, Welch's method) and Dyna… |
+| 2026-12-05 04:51:06 | [pboot-kernel](https://pypi.org/project/pboot-kernel/) | 1.10.0.1 | pboot-org | 214.6 kB | The ASGI kernel that ships with pboot — a Starlette 1.10.0 fork. |
+| 2026-12-05 04:53:40 | [pwsolve](https://pypi.org/project/pwsolve/) | 0.1.0 | pwsolve contributors | 556.7 kB | Native Anubis proof-of-work solver with a configurable worker pool and input qu… |
+| 2026-12-05 04:56:31 | [envkeep](https://pypi.org/project/envkeep/) | 0.1.1 | Avishka Chamod | 59.4 kB | Check, sync, and document your .env files against .env.example |
+| 2026-12-05 04:56:33 | [markov-ts](https://pypi.org/project/markov-ts/) | 0.4.0 | Derrode Stéphane <stephane.de… | 472.9 kB | AI agent (MCP server) for hidden, pairwise and triplet Markov chains on signals… |
+| 2026-12-05 04:56:54 | [dataguard-quality-auditor](https://pypi.org/project/dataguard-quality-auditor/) | 0.1.0 | Good Looking Digital <hello@g… | 109.0 kB | Check spreadsheets, data files and live databases for data quality problems, wi… |
+| 2026-12-05 04:57:31 | [conjugo](https://pypi.org/project/conjugo/) | 0.2.1 | Guilherme D. Garcia | 110.2 kB | Conjugo: terminal verb conjugator for French, Italian, Spanish, Portuguese, Eng… |
+| 2026-12-05 04:58:36 | [dart-asof](https://pypi.org/project/dart-asof/) | 0.1.0 | Rion Hwang | 13.4 kB | Resolve Korean filing and attachment versions as of a cutoff using local eviden… |
+| 2026-12-05 04:58:38 | [pdf-cell-links](https://pypi.org/project/pdf-cell-links/) | 0.1.0 | Rion Hwang | 13.2 kB | Link multi-page PDF tables while preserving verifiable page-local cell citation… |
+| 2026-12-05 04:58:40 | [mcp-page-probe](https://pypi.org/project/mcp-page-probe/) | 0.1.0 | Rion Hwang | 10.2 kB | Test MCP client discovery and invocation of tools beyond the first page. |
+| 2026-12-05 04:59:01 | [eca-leiden](https://pypi.org/project/eca-leiden/) | 0.1.0 |  | 3.4 MB | Leiden clustering (modularity with a resolution parameter) in multithreaded C++… |
+| 2026-12-05 05:01:26 | [llmswap-cli](https://pypi.org/project/llmswap-cli/) | 1.0.0 | Richard Lao | 1.9 MB | One account switcher for Claude Code, Codex and Gemini CLI: usage, rotation bef… |
+| 2026-12-05 05:04:43 | [pypi-oidc-canary-e84987ce](https://pypi.org/project/pypi-oidc-canary-e84987ce/) | 0.0.1 |  | 2.3 kB | lab canary: proves the PyPI upload half of the OIDC/publish chain |
+| 2026-12-05 05:06:13 | [aihub-code](https://pypi.org/project/aihub-code/) | 0.2.1 |  | 36.6 kB | AI Hub Code para Termux: cliente de terminal (chat, tarefas, memória, projetos)… |
+| 2026-12-05 05:06:56 | [pqqr](https://pypi.org/project/pqqr/) | 0.1.1 | Abhinav Gautam <abhinav@codeb… | 2.1 MB | Post-quantum signed QR codes that still scan: make and verify QR codes signed w… |
+| 2026-12-05 05:08:15 | [sangaolite](https://pypi.org/project/sangaolite/) | 0.1.1 | hcwangh | 22.9 kB | 三告65g 量价三阶段方法论开源实现：阶段①放量主升筛选 + 阶段②③验证 + 双路径买点触发 + 缠论交叉验证 |
+| 2026-12-05 05:12:53 | [sshline](https://pypi.org/project/sshline/) | 0.1.0 |  | 9.5 MB | SSHv2 and SFTP client for Python backed by Rust. |
+| 2026-12-05 05:13:57 | [silentengine](https://pypi.org/project/silentengine/) | 1.1.0 | rIleria | 23.2 MB | Offline chess analyzer |
+| 2026-12-05 05:17:07 | [pdfline](https://pypi.org/project/pdfline/) | 0.1.0 |  | 10.9 MB | Programmatic PDF builder for Python backed by krilla and parley. |

@@ -1,0 +1,38 @@
+created_at,package,version,author,license,size,summary
+2026-12-05T04:21:05Z,fontpkg-volkhov,1.10,,OFL-1.1,218112,"Volkhov font family, packaged for Python by fontpkg"
+2026-12-05T04:21:07Z,fontpkg-unica-one,2.0,,OFL-1.1,39509,"Unica One font family, packaged for Python by fontpkg"
+2026-12-05T04:21:09Z,fontpkg-istok-web,1.0,,OFL-1.1,401925,"Istok Web font family, packaged for Python by fontpkg"
+2026-12-05T04:21:11Z,fontpkg-asap-condensed,3.1,,OFL-1.1,853018,"Asap Condensed font family, packaged for Python by fontpkg"
+2026-12-05T04:22:15Z,agent-iphone,0.1.6,minpeter,MIT,341005,"Linux-native CLI & MCP server for controlling physical iOS 27+ iPhones over USB or no-root Wi-Fi CoreDevice — no Mac, Xcode, WebDriverAgent, or root required."
+2026-12-05T04:22:42Z,snipstax,2.0.2,johnjg75dev,MIT,91659,"Background Windows system tray screenshot, virtual paste-stack, and open-weight OCR tool"
+2026-12-05T04:23:18Z,arkhe-auth,1.1.1,ARKHE-ZERO,MIT,18488,Post-Quantum Human-AI Attribution Protocol
+2026-12-05T04:23:28Z,yandexdisk,0.0.2,Bayram Kotan,MIT,105801,System tray control center for the Yandex Disk console client on Linux
+2026-12-05T04:25:53Z,pathoinfer,0.2.0,twpkevin06222 <tengwaipokevin@gmail.com>,Apache-2.0,507874,"Whole slide image inference for pathotrain models, built on patchology."
+2026-12-05T04:28:04Z,imfeel,0.1.0,Walter Reel,MIT,320494,"A consistent look and feel for Dear ImGui apps: conventions, not a framework"
+2026-12-05T04:28:36Z,radix-transfer-plugins,0.0.1,AI Research Team <Ai-model@example.com>,,7873,A professional-grade AI utility for automated data synchronization and backend management.
+2026-12-05T04:29:49Z,pyapplauncher,2026.12.4.3,"""Travis L. Seymour, PhD"" <nogard@ucsc.edu>",GPL-3.0-or-later,41358,"Python module to add or remove a Python application from the system's app launcher on Windows, Linux and macOS."
+2026-12-05T04:30:46Z,trustregistry,0.1.0,,,6150,TrustRegistry Business Verification API client
+2026-12-05T04:34:40Z,mindz,0.0.2,Bayram Kotan,MIT,2768668,"Learn AI by watching it think: 17 step-by-step lessons from linear regression to Transformers, Q-learning and diffusion, with play, pause and scrub, in ten languages."
+2026-12-05T04:36:47Z,vidleaf-mcp,1.1.0,Vidleaf <support@vidleaf.app>,MIT,45051,"MCP server & CLI to read timestamped YouTube, Bilibili, TikTok, Vimeo, Douyin, Xiaohongshu, Facebook, and X video transcripts or jump to Vidleaf deep-reading."
+2026-12-05T04:42:38Z,pboot-validator,1.0.2,pboot-org,MIT,1291633,The validation layer that ships with pboot — a Pydantic 2.14.4 fork.
+2026-12-05T04:43:11Z,numpandaspy,0.3.0,,,130419,data science framework
+2026-12-05T04:43:55Z,pyrighter,0.0.1,,MIT,2717,More right than pyright. A stricter basedpyright fork that makes agents write higher-quality Python.
+2026-12-05T04:49:02Z,pymodeflow,0.1.2,Ekwonu Michael Chukwuemeka,"MIT License Copyright (c) 2026 Ekwonu Michael Chukwuemeka Permission is hereby granted, free of cha…",104021,"Python framework for Snapshot POD, spectral POD (SPOD, Welch's method) and Dynamic Mode Decomposition (DMD) of time-resolved experimental and schlieren imaging data"
+2026-12-05T04:51:06Z,pboot-kernel,1.10.0.1,pboot-org,BSD-3-Clause,214631,The ASGI kernel that ships with pboot — a Starlette 1.10.0 fork.
+2026-12-05T04:53:40Z,pwsolve,0.1.0,pwsolve contributors,MIT,556702,Native Anubis proof-of-work solver with a configurable worker pool and input queue
+2026-12-05T04:56:31Z,envkeep,0.1.1,Avishka Chamod,MIT,59432,"Check, sync, and document your .env files against .env.example"
+2026-12-05T04:56:33Z,markov-ts,0.4.0,Derrode Stéphane <stephane.derrode@ec-lyon.fr>,AGPL-3.0-or-later,472867,"AI agent (MCP server) for hidden, pairwise and triplet Markov chains on signals and time series: the Markov libraries as tools for assistants such as Claude."
+2026-12-05T04:56:54Z,dataguard-quality-auditor,0.1.0,Good Looking Digital <hello@goodlookingdigital.com>,Elastic-2.0,109030,"Check spreadsheets, data files and live databases for data quality problems, with CI quality gates."
+2026-12-05T04:57:31Z,conjugo,0.2.1,Guilherme D. Garcia,MIT,110232,"Conjugo: terminal verb conjugator for French, Italian, Spanish, Portuguese, English, German and Russian, built on open Wiktionary data"
+2026-12-05T04:58:36Z,dart-asof,0.1.0,Rion Hwang,MIT,13403,Resolve Korean filing and attachment versions as of a cutoff using local evidence.
+2026-12-05T04:58:38Z,pdf-cell-links,0.1.0,Rion Hwang,MIT,13176,Link multi-page PDF tables while preserving verifiable page-local cell citations.
+2026-12-05T04:58:40Z,mcp-page-probe,0.1.0,Rion Hwang,MIT,10189,Test MCP client discovery and invocation of tools beyond the first page.
+2026-12-05T04:59:01Z,eca-leiden,0.1.0,,BSD-3-Clause,3354003,"Leiden clustering (modularity with a resolution parameter) in multithreaded C++, with a deterministic mode: the same labels for a seed on any number of threads and any CPU"
+2026-12-05T05:01:26Z,llmswap-cli,1.0.0,Richard Lao,MIT,1856345,"One account switcher for Claude Code, Codex and Gemini CLI: usage, rotation before limits, and warm-up pings"
+2026-12-05T05:04:43Z,pypi-oidc-canary-e84987ce,0.0.1,,,2333,lab canary: proves the PyPI upload half of the OIDC/publish chain
+2026-12-05T05:06:13Z,aihub-code,0.2.1,,Proprietary,36582,"AI Hub Code para Termux: cliente de terminal (chat, tarefas, memória, projetos) do backend AI Hub"
+2026-12-05T05:06:56Z,pqqr,0.1.1,Abhinav Gautam <abhinav@codebuckets.in>,Apache-2.0,2066778,Post-quantum signed QR codes that still scan: make and verify QR codes signed with ML-DSA-44 through a transparency log.
+2026-12-05T05:08:15Z,sangaolite,0.1.1,hcwangh,MIT,22933,三告65g 量价三阶段方法论开源实现：阶段①放量主升筛选 + 阶段②③验证 + 双路径买点触发 + 缠论交叉验证
+2026-12-05T05:12:53Z,sshline,0.1.0,,MIT OR Apache-2.0,9536909,SSHv2 and SFTP client for Python backed by Rust.
+2026-12-05T05:13:57Z,silentengine,1.1.0,rIleria,GPL-3.0-or-later,23189053,Offline chess analyzer
+2026-12-05T05:17:07Z,pdfline,0.1.0,,MIT OR Apache-2.0,10860358,Programmatic PDF builder for Python backed by krilla and parley.
