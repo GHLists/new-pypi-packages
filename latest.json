@@ -1,20 +1,34 @@
 {
   "list": {
-    "count": 35,
-    "from": "2026-12-05T12:21:41.180877Z",
-    "path": "data/new-packages-2026-12-05T13-21-03-488696Z.csv",
-    "to": "2026-12-05T13:21:03.488696Z"
+    "count": 28,
+    "from": "2026-12-05T13:21:03.488696Z",
+    "path": "data/new-packages-2026-12-05T14-22-09-796179Z.csv",
+    "to": "2026-12-05T14:22:09.796179Z"
   },
   "pending": [
     {
       "attempts": 1,
+      "created_at": "2026-12-05T13:37:51Z",
+      "package": "Clause-contracts-mcp",
+      "since": "2026-12-05T13:21:03.488696Z",
+      "version": null
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-05T13:40:02Z",
+      "package": "klyvo",
+      "since": "2026-12-05T13:21:03.488696Z",
+      "version": "0.2.0"
+    },
+    {
+      "attempts": 2,
       "created_at": "2026-12-05T12:57:58Z",
       "package": "nox-ember",
       "since": "2026-12-05T12:21:41.180877Z",
       "version": null
     }
   ],
-  "serial": 44633573,
+  "serial": 44635232,
   "source_truncated": false,
-  "window": "2026-12-05T13:21:03.488696Z"
+  "window": "2026-12-05T14:22:09.796179Z"
 }

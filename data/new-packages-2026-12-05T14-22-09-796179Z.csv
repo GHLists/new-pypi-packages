@@ -1,0 +1,29 @@
+created_at,package,version,author,license,size,summary
+2026-12-05T13:21:36Z,fillscore-metrics,1.0.0,,MIT,22097,"Execution-quality metrics of FillScore: effective and realized spread, price impact, implementation shortfall, fee rates. Pure Python, no dependencies."
+2026-12-05T13:21:43Z,lightjunction,0.5.2,,LicenseRef-AUL-1.0-draft.1,295957,Public-key export and local age and OpenPGP file encryption.
+2026-12-05T13:24:37Z,lumantir,0.1.0,Lumantir <contact@lumantir.com>,MIT,43309,"The world, live, from your terminal: risk, regions, forecasts and what-ifs from Lumantir."
+2026-12-05T13:26:28Z,skud,0.1.0,Skud contributors,MIT,1354584,"Mirror your YouTube playlists and download them as MP3, built for DJs. Skips what you already own in Rekordbox."
+2026-12-05T13:27:02Z,funcref,1.0.0,Hoàng Long,MIT,6770,A tiny package that gives a function a reference to itself.
+2026-12-05T13:27:04Z,pywails,0.1.1,remarkwork <krit.serv@gmail.com>,MIT,29535,"Package a folder of HTML, CSS and JS as a native desktop app, powered by Wails"
+2026-12-05T13:27:06Z,git-harness,1.0.0,,MIT,636514,Deterministic CLI for local coding agent sessions
+2026-12-05T13:28:17Z,pngt,0.1.0,Ashwin Natarajan,MIT,36957,Reader for .pngt lap telemetry files recorded by Pits n' Giggles
+2026-12-05T13:31:25Z,invenio-search-paradedb,0.2.0,Front Matter <info@front-matter.de>,MIT,254889,ParadeDB (PostgreSQL pg_search) search backend for Invenio/InvenioRDM.
+2026-12-05T13:34:08Z,eztfas,0.1.0a1,,MIT,2596751,"Read sheets, 2D entities, pipe and duct ports, and raw records from CADWe'll Tfas drawings"
+2026-12-05T13:39:55Z,geoset,1.1.0,YCS Tech · 上海赢钞帅科技有限公司,MIT,50200,GeoSet：基于 GEO Optimizer 的中文本机 CLI、Skill 与 MCP
+2026-12-05T13:41:12Z,stintlock,0.1.0,Jerome Prince,"MIT License Copyright (c) 2026 Jerome Prince Permission is hereby granted, free of charge, to any p…",423334,"Local-first, Git-aware checkpoint and handoff system for transferring unfinished engineering tasks between AI coding agents."
+2026-12-05T13:43:38Z,bing-ai-visibility-mcp,0.1.2,ArvtekEarn,MIT,38147,"Read-only MCP server for Bing Webmaster Tools plus Copilot / Bing AI citations: ask Claude which pages Microsoft's AI cites, for which grounding queries, and how that compares with your Bing search c…"
+2026-12-05T13:45:33Z,nexml,1.0.1,Sam <sam.sahoos20050@gmail.com>,MIT,89367,"NEXML v1.0.1 'Aegis': Nonlinear Evolutionary eXtensible Mathematical Learning — model-agnostic ML failure diagnosis, label quality analysis, and validated recovery for classification and regression."
+2026-12-05T13:46:10Z,aamio-serial,0.1.0,AI SENSE AS,MIT,40060,"aamio transport under contract 3 for serial modems with ordered legacy replies or ID-matched replies. Supports LoRa, Zigbee and ESP-NOW modems, plus direct links over cables or transparent radio modu…"
+2026-12-05T13:53:36Z,pboot-validator-core,2.50.5,"Samuel Colvin <s@muelcolvin.com>, Adrian Garcia Badaracco <1755071+adriangb@users.noreply.github.co…",MIT,55788882,The Rust validation core behind pboot-validator — a pydantic-core 2.50.5 fork.
+2026-12-05T13:54:26Z,managebac-mcp,0.2.0,Acharya Sukarth,MIT,114846,"MCP server that gives AI assistants access to ManageBac (read-only by default): classes, tasks, calendar, files, grades, CAS and more."
+2026-12-05T13:58:43Z,notices,0.0.2,Thor Whalen,MIT,155555,"One small interface for notifications and reminders over many channels (ntfy, Apple Reminders and Calendar, macOS, Slack, Google Calendar): send, schedule, update, retract, and read back what the per…"
+2026-12-05T14:01:28Z,trc-agon,0.0.1,,,471,Reserved name.
+2026-12-05T14:01:29Z,trc-policy-io,0.0.1,,,475,Reserved name.
+2026-12-05T14:01:30Z,roshi-speech-mcp,0.1.0,RIAEvangelist (Roshi),MIT,107036,"Roshi's Speech MCP — 100% local fast (Kokoro-82M) & high-quality GPU (Qwen3-TTS) speech output, voice design/cloning, audio generation, procedural chimes, Antigravity attention hooks, and local HTTP/…"
+2026-12-05T14:02:05Z,vcm,0.1.0,,LicenseRef-Proprietary,4848454,Python bindings for VCM storage and versioning
+2026-12-05T14:07:30Z,nestapi-framework,0.1.0,Shakib <dev.shakib6@gmail.com>,MIT,85889,"An enterprise-grade, NestJS-inspired OOP framework built on top of FastAPI with IoC Dependency Injection, modular architecture, Prisma ORM, and AOP lifecycle hooks."
+2026-12-05T14:08:14Z,lagsim,0.1.0,Sascha Haupt <sascha.j.haupt+lagsim@posteo.de>,"Copyright 2026 Sascha Haupt Redistribution and use in source and binary forms, with or without modi…",41254,A simulator for quantum circuits over odd-prime dimensional systems (qupits).
+2026-12-05T14:11:31Z,qaechi-outbox,1.0.0,Taeyong Kang,Apache-2.0,31784,Transactional outbox for qaechi: request parse jobs in your own PostgreSQL or MySQL transaction.
+2026-12-05T14:15:48Z,dscc-remote-toolkit,0.2.0,Anirudh,MIT,38880,PyPI-ready Python package bundling and running DSCC Java lab programs (Questions 1-10)
+2026-12-05T14:16:10Z,kpf432-shield,1.2.0,Ihor Dietochevskyi (OMNISAVALON),Apache-2.0,65324,"Zero-dependency PQC algorithm diversity auditor (CycloneDX CBOM, SARIF 2.1.0, ASN.1 DER X.509, OpenSSH, TLS), tiered crypto-agility ratchet, and dual-orthogonal SHAKE256 signer."
+2026-12-05T14:18:01Z,pwrot,0.3.0,pwrot contributors,MIT,166081,"Assisted CSV password-rotation agent: browser login, email OTP/link, verification"
