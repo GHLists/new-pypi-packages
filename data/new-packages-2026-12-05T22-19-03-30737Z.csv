@@ -1,0 +1,49 @@
+created_at,package,version,author,license,size,summary
+2026-12-05T21:19:50Z,applecal-mcp,0.5.1,Oğuz Kağan Göçmez,MIT,573908,MCP server that lets Claude read and manage Apple Calendar and Reminders on macOS via EventKit
+2026-12-05T21:22:15Z,evechain-sdk,0.2.0,,MIT OR Apache-2.0,34806,Official Python SDK for Evechain and Vector Language (.vx / .vdx).
+2026-12-05T21:23:29Z,evechain-native,0.2.0,,MIT OR Apache-2.0,1443172,Optional native Rust acceleration binding for Evechain SDK Python client.
+2026-12-05T21:26:48Z,rodmena-bloomfilter,1.0.0,Rodmena Limited,Apache-2.0,5943551,"Fast Bloom filter family (classic, blocked, counting, scalable) with a C core and zero runtime dependencies"
+2026-12-05T21:27:49Z,django-security-check,0.1.0,rezasalehidev <rezasalehidev@gmail.com>,MIT,58963,"AST-powered security auditor & auto-fixer for Django & Django REST Framework — detects raw SQLi, mark_safe XSS, @csrf_exempt, DRF AllowAny, insecure settings.py, template |safe, and hardcoded secrets…"
+2026-12-05T21:28:03Z,exsl,0.3.1,Yulu Gan,Apache-2.0,328899,ExSL: the document is the model.
+2026-12-05T21:29:19Z,squint-ai,0.0.1,,Apache-2.0,758748,"Know whether a change made your agent better, and why, before and after you ship."
+2026-12-05T21:29:22Z,python2rust,0.1.0,BMS Suisse,MIT,1213493,"Typed-Python to Rust transpiler built to be driven by AI agents: machine-readable diagnostics, loud TODOs, a validation loop."
+2026-12-05T21:30:52Z,django-migrate-doctor,0.1.0,rezasalehidev <rezasalehidev@gmail.com>,MIT,48392,"Zero-downtime & AST-powered Django migration linter — catches table-locking AddField/AlterField, non-concurrent indexes, destructive drops/renames, direct model imports, and merge conflicts without a…"
+2026-12-05T21:31:29Z,pyclishot,1.0.0,Martial Puygrenier <mpgn@pm.me>,BSD-2-Clause AND Bitstream-Vera,1607501,"Run a command and get a clean PNG screenshot of its terminal output, colors included."
+2026-12-05T21:31:43Z,trustframe,0.1.1,trustframe contributors,MIT,105134,"Trustworthy data analysis: catch silent dataframe bugs, leakage and bad data, explain metric changes, estimate causal effects, check backend parity, quantify uncertainty and write reports whose numbe…"
+2026-12-05T21:38:29Z,depz-camera-sdk-slam,0.0.1,DEPZ,Apache-2.0,11501,Placeholder: reserved name of the DEPZ camera SDK's SLAM (simultaneous localisation and mapping) package; not yet available.
+2026-12-05T21:38:32Z,depz-camera-sdk-3d-scanning,0.0.1,DEPZ,Apache-2.0,11613,Placeholder: reserved name of the DEPZ camera SDK's 3D scanning of objects and rooms package; not yet available.
+2026-12-05T21:38:32Z,depz-camera-sdk-human-pose,0.0.1,DEPZ,Apache-2.0,11564,Placeholder: reserved name of the DEPZ camera SDK's human pose package; not yet available.
+2026-12-05T21:40:34Z,cat-herdr,0.1.0,,MIT,1849569,A terminal dashboard for Claude Code and Codex sessions in tmux
+2026-12-05T21:40:50Z,apkweb,0.1.0,e5310012,MIT,11050,Run an Android APK in your browser in two lines of Python (via adb).
+2026-12-05T21:42:20Z,depz-camera-sdk-object-pose,0.0.1,DEPZ,Apache-2.0,11577,Placeholder: reserved name of the DEPZ camera SDK's 6D object pose package; not yet available.
+2026-12-05T21:43:57Z,xzc-study-abroad-audit,1.0.0,"""XZC Academic (Chongqing Xingzhichen Overseas Study Consulting Service Co., Ltd.)"" <xzcoffer@xzcgoa…",MIT,11982,"2026-2027 China study abroad agency (留学中介) fee benchmarks, official PRC verification registries & 10-point contract audit CLI/dataset."
+2026-12-05T21:44:12Z,depz-camera-sdk-face-auth,0.0.1,DEPZ,Apache-2.0,11630,Placeholder: reserved name of the DEPZ camera SDK's face authentication with stereo-depth liveness (anti-spoofing) package; not yet available.
+2026-12-05T21:44:19Z,vongole,0.1.0a3,"""Neil D. Lawrence"" <lawrennd@gmail.com>",MIT,195244,Verified assessment compute registry for the lynguine DOA stack.
+2026-12-05T21:47:08Z,khors,0.1.0,,MIT,143034,"A markdown document editor drawer for a Flask host (vyrii, alkonost): Save as md / odt / odp in a theme. Standard library + Flask."
+2026-12-05T21:50:03Z,flatbread-dataviewer,0.1.0,"""L.C. Vriend"" <vanboefer@gmail.com>",GPL-3.0-or-later,36080,Pandas extension for viewing DataFrames with the flatbread data-viewer web component
+2026-12-05T21:51:30Z,b3iq,0.0.1.dev0,,Apache-2.0,1855,B3IQ Platform Python SDK
+2026-12-05T21:51:32Z,b3iq-langchain,0.0.1.dev0,,Apache-2.0,1976,LangChain integrations for B3IQ Platform
+2026-12-05T21:51:45Z,ekagu,0.1.0,Rik Huygen <rik.huygen@me.com>,MIT,62500,A todo list that helps you get going instead of working against you.
+2026-12-05T21:52:38Z,atomvine,0.1.0,Konsta Kiirikki <konsta.kiirikki@aalto.fi>,MIT,10779118,"Fast vine copulas from exponential-family pair copulas with tail atoms, with a pyvinecopulib-compatible API"
+2026-12-05T21:54:31Z,raynsis-concierge,0.1.0,,Apache-2.0,38437,"Run Claude Code from your home directory: no project folder to pick. Prompt routing, memory recall and guard rails as plain Python hooks."
+2026-12-05T21:54:40Z,spindle-lidar,1.0.0,Holger Caesar,Apache-2.0,521135,"Spindle, a lidar codec for spinning lidars: every point within a bound, in its order, with all channels."
+2026-12-05T21:56:09Z,raynsis-governor,0.1.0,,Apache-2.0,20072,"One heavy job at a time on a small machine: a machine-wide queue for builds, browser tests and encodes started by coding agents."
+2026-12-05T21:56:36Z,raynsis-shift,0.1.0,,Apache-2.0,22916,Timed work orders for Claude Code: 'keep working until 17:30' stays in force until 17:30.
+2026-12-05T21:56:38Z,ovperf-runner,0.1.6,Aloys Baillet,Apache-2.0,134010,OV Libraries Performance Testing runner
+2026-12-05T21:57:34Z,raynsis-footprint,0.1.0,RAYNSIS AI Workforce,Apache-2.0,40683,"Measure, trim and cap the startup context of a Claude Code install."
+2026-12-05T21:58:19Z,regioncp,0.1.0,Peng Luo,MIT,47141,"Uncertainty at the places a map selects: selection-conditional conformal calibration, audit planning and project-total bounds for rank-based geographic decisions"
+2026-12-05T22:00:02Z,ftfy-rs,0.1.0,Brixton Pham <117471232+brixtonpham@users.noreply.github.com>,Apache-2.0,3312807,"Zero-dependency, pure-Rust drop-in replacement for Python ftfy"
+2026-12-05T22:00:02Z,rsqlparse,0.1.0,Brixton Pham <117471232+brixtonpham@users.noreply.github.com>,BSD-3-Clause,2741252,"Zero-dependency, ReDoS-immune O(n) Rust drop-in replacement for sqlparse"
+2026-12-05T22:00:04Z,json-repair-rs,0.1.0,Brixton Pham <117471232+brixtonpham@users.noreply.github.com>,MIT,2550679,"Fast, zero-dependency Rust drop-in replacement for json-repair"
+2026-12-05T22:05:30Z,mcp-server-feraterra,1.0.3,Fera Terra <engineering@feraterra.app>,MIT,21557,Model Context Protocol (MCP) stdio server for Fera Terra C++23 L3 FIFO Polymarket & Hyperliquid order-book backtesting
+2026-12-05T22:06:46Z,ovos-skill-fallback-learn,0.1.0a1,emkay-voice,Apache-2.0,227760,"Teach the assistant answers: it asks about what it couldn't answer, and remembers what you tell it - on all your devices. Made for Emkay, works on any OpenVoiceOS."
+2026-12-05T22:06:57Z,ovos-skill-adventure,0.1.0a1,emkay-voice,Apache-2.0,303627,"Voice adventures: explore, pick things up and solve puzzles by voice, with pictures and music. Adventures are plugins. Made for Emkay, works on any OpenVoiceOS."
+2026-12-05T22:10:33Z,osimos-memory,0.1.118,,,487393,Osimos Memory Palace service
+2026-12-05T22:11:03Z,kontiki-ai,0.5.0,Kontiki contributors,Apache-2.0,12763,Kontiki service: LLM runs for the mesh.
+2026-12-05T22:11:52Z,solvemoor,0.1.0,,MIT,62791,Official Python SDK (sync & async) for the Solvemoor Client API.
+2026-12-05T22:11:54Z,rvisor,0.0.1.dev0,Motivic AI,Apache-2.0,2061,Python SDK for rvisor — fast userspace Linux kernel and KVM microVM sandboxes (pre-release placeholder)
+2026-12-05T22:12:54Z,dsqlite,0.1.0,James Abel,MIT,58686,Row-level last-write-wins sync of a local SQLite database through an S3 bucket
+2026-12-05T22:13:26Z,GPyc,0.1.0a12,Neil Lawrence,MIT,100728609,Light Python façade over SheffieldML GPc (CIP-001D)
+2026-12-05T22:15:29Z,magura,0.1.0,,MIT,181190,"The image of a term across a code base, without a build: a glossary term, the code names that carry it (a svitovyd map), the files that define and use them — and task text to files through those imag…"
+2026-12-05T22:16:31Z,slack-bulk-deactivate,0.1.0,sgoodm,AGPL-3.0-or-later,74869,"Bulk-deactivate Slack members from a CSV by driving the admin page in your browser, for plans without SCIM"
+2026-12-05T22:17:57Z,p256check,0.2.0,Muhammad Faiq Khan,MIT,798717,"Will Chrome, Edge or Windows stop trusting your site in 2027? P-256 CA chain check, post-quantum readiness scanner (CBOM) and MCP server. No dependencies."

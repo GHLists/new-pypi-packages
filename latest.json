@@ -1,20 +1,34 @@
 {
   "list": {
-    "count": 35,
-    "from": "2026-12-05T20:19:03.896708Z",
-    "path": "data/new-packages-2026-12-05T21-18-58-900838Z.csv",
-    "to": "2026-12-05T21:18:58.900838Z"
+    "count": 48,
+    "from": "2026-12-05T21:18:58.900838Z",
+    "path": "data/new-packages-2026-12-05T22-19-03-30737Z.csv",
+    "to": "2026-12-05T22:19:03.30737Z"
   },
   "pending": [
     {
-      "attempts": 3,
+      "attempts": 1,
+      "created_at": "2026-12-05T22:12:53Z",
+      "package": "maracluster",
+      "since": "2026-12-05T21:18:58.900838Z",
+      "version": null
+    },
+    {
+      "attempts": 4,
       "created_at": "2026-12-05T18:31:52Z",
       "package": "mfactory-sdk",
       "since": "2026-12-05T18:21:58.748123Z",
       "version": null
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-05T22:06:55Z",
+      "package": "ovos-adventure-plugin-sunken-ship",
+      "since": "2026-12-05T21:18:58.900838Z",
+      "version": null
     }
   ],
-  "serial": 44650067,
+  "serial": 44651881,
   "source_truncated": false,
-  "window": "2026-12-05T21:18:58.900838Z"
+  "window": "2026-12-05T22:19:03.30737Z"
 }

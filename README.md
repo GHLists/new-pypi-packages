@@ -8,46 +8,59 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 21:18 UTC
+## Latest list — 2026-12-05 22:19 UTC
 
-New packages created between 2026-12-05 20:19 UTC and 2026-12-05 21:18 UTC.
+New packages created between 2026-12-05 21:18 UTC and 2026-12-05 22:19 UTC.
 
-[Full CSV](data/new-packages-2026-12-05T21-18-58-900838Z.csv)
+[Full CSV](data/new-packages-2026-12-05T22-19-03-30737Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-12-05 20:20:00 | [pgttl](https://pypi.org/project/pgttl/) | 0.1.0 | Grant Jenks | 34.6 kB | Python bindings for the PostgreSQL TTL extension |
-| 2026-12-05 20:23:21 | [propermesh](https://pypi.org/project/propermesh/) | 0.1.0 |  | 28.8 kB | Python client for the Propermesh 3D printing analysis API |
-| 2026-12-05 20:25:23 | [ctok-rs](https://pypi.org/project/ctok-rs/) | 0.1.1 | StevenTran0410 | 6.5 MB | Exact Rust port of ctok's offline Claude token counter: the same counts, much f… |
-| 2026-12-05 20:25:35 | [veribulk](https://pypi.org/project/veribulk/) | 0.1.0 | VeriBulk <support@veribulk.co… | 28.8 kB | Python SDK and CLI for the VeriBulk email verification API: single checks, bulk… |
-| 2026-12-05 20:26:37 | [renewables](https://pypi.org/project/renewables/) | 0.3.0 | hupe1980 | 7.6 MB | PV and wind power from weather and plant data, checked against pvlib, bsrn, pva… |
-| 2026-12-05 20:28:04 | [jr5349-rekor-monitor](https://pypi.org/project/jr5349-rekor-monitor/) | 0.1.0 | Jeffrey Rathgeber | 15.3 kB | Rekor transparency log verifier |
-| 2026-12-05 20:30:23 | [agents-md-guard](https://pypi.org/project/agents-md-guard/) | 0.1.0 | GAMA <info@gamai.io> | 26.3 kB | Block silent weakening of AGENTS.md / CLAUDE.md rules, plus an MCP server to li… |
-| 2026-12-05 20:30:36 | [canexplorer-full](https://pypi.org/project/canexplorer-full/) | 1.13.0 | AKJ7 <akj123429@gmail.com> | 33.1 MB | Monitor, analyse, diagnose, simulate and test CAN, CAN FD and LIN buses |
-| 2026-12-05 20:35:36 | [tricklepy](https://pypi.org/project/tricklepy/) | 0.1.1 |  | 36.6 kB | Memory-efficient JSONL streaming, composable data pipelines, and model-agnostic… |
-| 2026-12-05 20:35:57 | [uppercut-bizhawk-driver](https://pypi.org/project/uppercut-bizhawk-driver/) | 1.0.0 | Uppercut Labs <packages@upper… | 49.5 kB | Drive BizHawk from Python: a pinned, checked install, a private config copy for… |
-| 2026-12-05 20:36:16 | [uppercut-wave-gate](https://pypi.org/project/uppercut-wave-gate/) | 1.0.0 | Uppercut Labs <packages@upper… | 36.4 kB | Run one prompt over many pieces with a pluggable model runner, count only outpu… |
-| 2026-12-05 20:37:32 | [uppercut-rom-headers](https://pypi.org/project/uppercut-rom-headers/) | 1.0.0 | Uppercut Labs <packages@upper… | 19.5 kB | Compute, fix and verify the header checksums of Nintendo 64, Mega Drive and 32X… |
-| 2026-12-05 20:38:34 | [uppercut-chiptune-synth](https://pypi.org/project/uppercut-chiptune-synth/) | 1.0.0 | Uppercut Labs <packages@upper… | 35.0 kB | Deterministic chiptune and procedural audio for console homebrew: square, trian… |
-| 2026-12-05 20:41:23 | [coldmemory](https://pypi.org/project/coldmemory/) | 0.3.6 | ColdStack | 490.2 kB | Local-first AI agent memory with live file:line disk grounding, Keyed Decision… |
-| 2026-12-05 20:41:38 | [glitch-ascii](https://pypi.org/project/glitch-ascii/) | 1.3.0 | Prakash Kumar | 70.5 kB | Turn any image into ASCII art in your terminal or browser: drag, paste a path o… |
-| 2026-12-05 20:41:39 | [shorsight](https://pypi.org/project/shorsight/) | 0.3.0 | Beyond Shor <beyond-shor@pm.m… | 730.0 kB | Cryptography inventory & post-quantum readiness: scan code, certs, configs, key… |
-| 2026-12-05 20:42:17 | [salvatore](https://pypi.org/project/salvatore/) | 0.2.0 |  | 2.3 MB | Fast tensor network contraction path optimizer, written in Rust |
-| 2026-12-05 20:42:46 | [ades-sign](https://pypi.org/project/ades-sign/) | 0.4.0 | Mario Juric | 44.1 kB | Signatures embedded in ADES PSV files (X-ADES-SIG): Ed25519, ML-DSA-65 and RFC… |
-| 2026-12-05 20:44:51 | [smolbrain](https://pypi.org/project/smolbrain/) | 0.1.0 | JonGaius | 725.8 kB | A tiny deep learning library that reads like a book. Small brain, low RAM. |
-| 2026-12-05 20:45:52 | [ziphy](https://pypi.org/project/ziphy/) | 0.1.0 | Simon Boardman <simonboardman… | 327.8 kB | Animate meteorological Zarr, Icechunk, and virtual Zarr datastores into GIFs ac… |
-| 2026-12-05 20:46:18 | [toolfence-crypto](https://pypi.org/project/toolfence-crypto/) | 0.3.0 | ToolFence contributors | 72.3 kB | ToolFence Crypto — free crypto checkup for repos (PQC debt, weak crypto, keys,… |
-| 2026-12-05 20:47:08 | [modelcall](https://pypi.org/project/modelcall/) | 0.1.0 |  | 542.3 kB | AI functions for PostgreSQL: classify, extract, check and reconcile data in SQL… |
-| 2026-12-05 20:49:39 | [seglint](https://pypi.org/project/seglint/) | 0.2.0 | Serdar Dedebas | 321.0 kB | A model-free health check for segmentation masks: flags masks that look broken… |
-| 2026-12-05 20:49:48 | [selfping](https://pypi.org/project/selfping/) | 1.0.0 | Brett Schneider | 22.3 kB | Text yourself from your code or your terminal. One function, one key, texts go… |
-| 2026-12-05 20:51:47 | [docx2pdf-libre](https://pypi.org/project/docx2pdf-libre/) | 0.1.0 | Clayton Fraga <claytonfraga@g… | 35.2 kB | Zero-dependency Python library for converting DOCX and Office documents to PDF… |
-| 2026-12-05 20:53:36 | [hey-agent](https://pypi.org/project/hey-agent/) | 0.1.0 | Harsh Dabas | 1.0 MB | Voice-first 'Jarvis' for your terminal: say 'Hey Claude', 'Hey Codex' or 'Hey G… |
-| 2026-12-05 20:56:09 | [subpermits](https://pypi.org/project/subpermits/) | 1.0.0 | BUILDTM LLC <support@subpermi… | 21.7 kB | Official Python client for the SubPermits API: commercial building permits matc… |
-| 2026-12-05 20:57:25 | [hep-rjr](https://pypi.org/project/hep-rjr/) | 0.1.0 | Derek Grove <derek.william.gr… | 3.5 MB | Fast, deterministic, inspectable Recursive Jigsaw Reconstruction (RJR) in pure… |
-| 2026-12-05 20:59:25 | [pyobfuscatortoolkit](https://pypi.org/project/pyobfuscatortoolkit/) | 1.0.0 | hlee100 | 30.1 kB | A toolkit for Python file obfuscations using pyarmor and AST/1shot for deobfusc… |
-| 2026-12-05 21:03:00 | [nit-tools](https://pypi.org/project/nit-tools/) | 0.1.0 | deltaaa00 | 111.7 kB | Python client for the NIT school diary |
-| 2026-12-05 21:03:38 | [codis](https://pypi.org/project/codis/) | 1.1.1 | KillovSky | 7.0 MB | Editor de código moderno, 100% Python + Tkinter - sem Electron, sem Node, sem d… |
-| 2026-12-05 21:04:05 | [propermesh-mcp](https://pypi.org/project/propermesh-mcp/) | 0.1.0 |  | 126.9 kB | MCP server that lets AI agents run Propermesh 3D-printing checks on local meshes |
-| 2026-12-05 21:04:06 | [cfgcommander](https://pypi.org/project/cfgcommander/) | 0.1.0 | sha0coder | 88.2 kB | Retro DOS file-commander style TUI that builds itself at runtime from a TOML/JS… |
-| 2026-12-05 21:05:54 | [pyrefman-arxiv](https://pypi.org/project/pyrefman-arxiv/) | 0.1.0a1 |  | 9.0 kB | arXiv resolver plugin for pyrefman |
-| 2026-12-05 21:10:22 | [Neuralink-Ssammy](https://pypi.org/project/Neuralink-Ssammy/) | 0.1.0 |  | 44.1 kB | Framework modular de redes neuronales en NumPy puro |
+| 2026-12-05 21:19:50 | [applecal-mcp](https://pypi.org/project/applecal-mcp/) | 0.5.1 | Oğuz Kağan Göçmez | 573.9 kB | MCP server that lets Claude read and manage Apple Calendar and Reminders on mac… |
+| 2026-12-05 21:22:15 | [evechain-sdk](https://pypi.org/project/evechain-sdk/) | 0.2.0 |  | 34.8 kB | Official Python SDK for Evechain and Vector Language (.vx / .vdx). |
+| 2026-12-05 21:23:29 | [evechain-native](https://pypi.org/project/evechain-native/) | 0.2.0 |  | 1.4 MB | Optional native Rust acceleration binding for Evechain SDK Python client. |
+| 2026-12-05 21:26:48 | [rodmena-bloomfilter](https://pypi.org/project/rodmena-bloomfilter/) | 1.0.0 | Rodmena Limited | 5.9 MB | Fast Bloom filter family (classic, blocked, counting, scalable) with a C core a… |
+| 2026-12-05 21:27:49 | [django-security-check](https://pypi.org/project/django-security-check/) | 0.1.0 | rezasalehidev <rezasalehidev@… | 59.0 kB | AST-powered security auditor & auto-fixer for Django & Django REST Framework —… |
+| 2026-12-05 21:28:03 | [exsl](https://pypi.org/project/exsl/) | 0.3.1 | Yulu Gan | 328.9 kB | ExSL: the document is the model. |
+| 2026-12-05 21:29:19 | [squint-ai](https://pypi.org/project/squint-ai/) | 0.0.1 |  | 758.7 kB | Know whether a change made your agent better, and why, before and after you shi… |
+| 2026-12-05 21:29:22 | [python2rust](https://pypi.org/project/python2rust/) | 0.1.0 | BMS Suisse | 1.2 MB | Typed-Python to Rust transpiler built to be driven by AI agents: machine-readab… |
+| 2026-12-05 21:30:52 | [django-migrate-doctor](https://pypi.org/project/django-migrate-doctor/) | 0.1.0 | rezasalehidev <rezasalehidev@… | 48.4 kB | Zero-downtime & AST-powered Django migration linter — catches table-locking Add… |
+| 2026-12-05 21:31:29 | [pyclishot](https://pypi.org/project/pyclishot/) | 1.0.0 | Martial Puygrenier <mpgn@pm.m… | 1.6 MB | Run a command and get a clean PNG screenshot of its terminal output, colors inc… |
+| 2026-12-05 21:31:43 | [trustframe](https://pypi.org/project/trustframe/) | 0.1.1 | trustframe contributors | 105.1 kB | Trustworthy data analysis: catch silent dataframe bugs, leakage and bad data, e… |
+| 2026-12-05 21:38:29 | [depz-camera-sdk-slam](https://pypi.org/project/depz-camera-sdk-slam/) | 0.0.1 | DEPZ | 11.5 kB | Placeholder: reserved name of the DEPZ camera SDK's SLAM (simultaneous localisa… |
+| 2026-12-05 21:38:32 | [depz-camera-sdk-3d-scanning](https://pypi.org/project/depz-camera-sdk-3d-scanning/) | 0.0.1 | DEPZ | 11.6 kB | Placeholder: reserved name of the DEPZ camera SDK's 3D scanning of objects and… |
+| 2026-12-05 21:38:32 | [depz-camera-sdk-human-pose](https://pypi.org/project/depz-camera-sdk-human-pose/) | 0.0.1 | DEPZ | 11.6 kB | Placeholder: reserved name of the DEPZ camera SDK's human pose package; not yet… |
+| 2026-12-05 21:40:34 | [cat-herdr](https://pypi.org/project/cat-herdr/) | 0.1.0 |  | 1.8 MB | A terminal dashboard for Claude Code and Codex sessions in tmux |
+| 2026-12-05 21:40:50 | [apkweb](https://pypi.org/project/apkweb/) | 0.1.0 | e5310012 | 11.1 kB | Run an Android APK in your browser in two lines of Python (via adb). |
+| 2026-12-05 21:42:20 | [depz-camera-sdk-object-pose](https://pypi.org/project/depz-camera-sdk-object-pose/) | 0.0.1 | DEPZ | 11.6 kB | Placeholder: reserved name of the DEPZ camera SDK's 6D object pose package; not… |
+| 2026-12-05 21:43:57 | [xzc-study-abroad-audit](https://pypi.org/project/xzc-study-abroad-audit/) | 1.0.0 | "XZC Academic (Chongqing Xing… | 12.0 kB | 2026-2027 China study abroad agency (留学中介) fee benchmarks, official PRC verific… |
+| 2026-12-05 21:44:12 | [depz-camera-sdk-face-auth](https://pypi.org/project/depz-camera-sdk-face-auth/) | 0.0.1 | DEPZ | 11.6 kB | Placeholder: reserved name of the DEPZ camera SDK's face authentication with st… |
+| 2026-12-05 21:44:19 | [vongole](https://pypi.org/project/vongole/) | 0.1.0a3 | "Neil D. Lawrence" <lawrennd@… | 195.2 kB | Verified assessment compute registry for the lynguine DOA stack. |
+| 2026-12-05 21:47:08 | [khors](https://pypi.org/project/khors/) | 0.1.0 |  | 143.0 kB | A markdown document editor drawer for a Flask host (vyrii, alkonost): Save as m… |
+| 2026-12-05 21:50:03 | [flatbread-dataviewer](https://pypi.org/project/flatbread-dataviewer/) | 0.1.0 | "L.C. Vriend" <vanboefer@gmai… | 36.1 kB | Pandas extension for viewing DataFrames with the flatbread data-viewer web comp… |
+| 2026-12-05 21:51:30 | [b3iq](https://pypi.org/project/b3iq/) | 0.0.1.dev0 |  | 1.9 kB | B3IQ Platform Python SDK |
+| 2026-12-05 21:51:32 | [b3iq-langchain](https://pypi.org/project/b3iq-langchain/) | 0.0.1.dev0 |  | 2.0 kB | LangChain integrations for B3IQ Platform |
+| 2026-12-05 21:51:45 | [ekagu](https://pypi.org/project/ekagu/) | 0.1.0 | Rik Huygen <rik.huygen@me.com> | 62.5 kB | A todo list that helps you get going instead of working against you. |
+| 2026-12-05 21:52:38 | [atomvine](https://pypi.org/project/atomvine/) | 0.1.0 | Konsta Kiirikki <konsta.kiiri… | 10.8 MB | Fast vine copulas from exponential-family pair copulas with tail atoms, with a… |
+| 2026-12-05 21:54:31 | [raynsis-concierge](https://pypi.org/project/raynsis-concierge/) | 0.1.0 |  | 38.4 kB | Run Claude Code from your home directory: no project folder to pick. Prompt rou… |
+| 2026-12-05 21:54:40 | [spindle-lidar](https://pypi.org/project/spindle-lidar/) | 1.0.0 | Holger Caesar | 521.1 kB | Spindle, a lidar codec for spinning lidars: every point within a bound, in its… |
+| 2026-12-05 21:56:09 | [raynsis-governor](https://pypi.org/project/raynsis-governor/) | 0.1.0 |  | 20.1 kB | One heavy job at a time on a small machine: a machine-wide queue for builds, br… |
+| 2026-12-05 21:56:36 | [raynsis-shift](https://pypi.org/project/raynsis-shift/) | 0.1.0 |  | 22.9 kB | Timed work orders for Claude Code: 'keep working until 17:30' stays in force un… |
+| 2026-12-05 21:56:38 | [ovperf-runner](https://pypi.org/project/ovperf-runner/) | 0.1.6 | Aloys Baillet | 134.0 kB | OV Libraries Performance Testing runner |
+| 2026-12-05 21:57:34 | [raynsis-footprint](https://pypi.org/project/raynsis-footprint/) | 0.1.0 | RAYNSIS AI Workforce | 40.7 kB | Measure, trim and cap the startup context of a Claude Code install. |
+| 2026-12-05 21:58:19 | [regioncp](https://pypi.org/project/regioncp/) | 0.1.0 | Peng Luo | 47.1 kB | Uncertainty at the places a map selects: selection-conditional conformal calibr… |
+| 2026-12-05 22:00:02 | [ftfy-rs](https://pypi.org/project/ftfy-rs/) | 0.1.0 | Brixton Pham <117471232+brixt… | 3.3 MB | Zero-dependency, pure-Rust drop-in replacement for Python ftfy |
+| 2026-12-05 22:00:02 | [rsqlparse](https://pypi.org/project/rsqlparse/) | 0.1.0 | Brixton Pham <117471232+brixt… | 2.7 MB | Zero-dependency, ReDoS-immune O(n) Rust drop-in replacement for sqlparse |
+| 2026-12-05 22:00:04 | [json-repair-rs](https://pypi.org/project/json-repair-rs/) | 0.1.0 | Brixton Pham <117471232+brixt… | 2.6 MB | Fast, zero-dependency Rust drop-in replacement for json-repair |
+| 2026-12-05 22:05:30 | [mcp-server-feraterra](https://pypi.org/project/mcp-server-feraterra/) | 1.0.3 | Fera Terra <engineering@ferat… | 21.6 kB | Model Context Protocol (MCP) stdio server for Fera Terra C++23 L3 FIFO Polymark… |
+| 2026-12-05 22:06:46 | [ovos-skill-fallback-learn](https://pypi.org/project/ovos-skill-fallback-learn/) | 0.1.0a1 | emkay-voice | 227.8 kB | Teach the assistant answers: it asks about what it couldn't answer, and remembe… |
+| 2026-12-05 22:06:57 | [ovos-skill-adventure](https://pypi.org/project/ovos-skill-adventure/) | 0.1.0a1 | emkay-voice | 303.6 kB | Voice adventures: explore, pick things up and solve puzzles by voice, with pict… |
+| 2026-12-05 22:10:33 | [osimos-memory](https://pypi.org/project/osimos-memory/) | 0.1.118 |  | 487.4 kB | Osimos Memory Palace service |
+| 2026-12-05 22:11:03 | [kontiki-ai](https://pypi.org/project/kontiki-ai/) | 0.5.0 | Kontiki contributors | 12.8 kB | Kontiki service: LLM runs for the mesh. |
+| 2026-12-05 22:11:52 | [solvemoor](https://pypi.org/project/solvemoor/) | 0.1.0 |  | 62.8 kB | Official Python SDK (sync & async) for the Solvemoor Client API. |
+| 2026-12-05 22:11:54 | [rvisor](https://pypi.org/project/rvisor/) | 0.0.1.dev0 | Motivic AI | 2.1 kB | Python SDK for rvisor — fast userspace Linux kernel and KVM microVM sandboxes (… |
+| 2026-12-05 22:12:54 | [dsqlite](https://pypi.org/project/dsqlite/) | 0.1.0 | James Abel | 58.7 kB | Row-level last-write-wins sync of a local SQLite database through an S3 bucket |
+| 2026-12-05 22:13:26 | [GPyc](https://pypi.org/project/GPyc/) | 0.1.0a12 | Neil Lawrence | 100.7 MB | Light Python façade over SheffieldML GPc (CIP-001D) |
+| 2026-12-05 22:15:29 | [magura](https://pypi.org/project/magura/) | 0.1.0 |  | 181.2 kB | The image of a term across a code base, without a build: a glossary term, the c… |
+| 2026-12-05 22:16:31 | [slack-bulk-deactivate](https://pypi.org/project/slack-bulk-deactivate/) | 0.1.0 | sgoodm | 74.9 kB | Bulk-deactivate Slack members from a CSV by driving the admin page in your brow… |
+| 2026-12-05 22:17:57 | [p256check](https://pypi.org/project/p256check/) | 0.2.0 | Muhammad Faiq Khan | 798.7 kB | Will Chrome, Edge or Windows stop trusting your site in 2027? P-256 CA chain ch… |
