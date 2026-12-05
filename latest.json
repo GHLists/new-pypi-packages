@@ -1,27 +1,34 @@
 {
   "list": {
-    "count": 33,
-    "from": "2026-12-05T05:18:32.221832Z",
-    "path": "data/new-packages-2026-12-05T06-19-58-715746Z.csv",
-    "to": "2026-12-05T06:19:58.715746Z"
+    "count": 31,
+    "from": "2026-12-05T06:19:58.715746Z",
+    "path": "data/new-packages-2026-12-05T07-19-17-61414Z.csv",
+    "to": "2026-12-05T07:19:17.61414Z"
   },
   "pending": [
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-05T04:17:11Z",
       "package": "msgvault",
       "since": "2026-12-05T03:20:04.299619Z",
       "version": null
     },
     {
-      "attempts": 3,
+      "attempts": 1,
+      "created_at": "2026-12-05T07:18:48Z",
+      "package": "pylibtextcat3",
+      "since": "2026-12-05T06:19:58.715746Z",
+      "version": "1.0.0"
+    },
+    {
+      "attempts": 4,
       "created_at": "2026-12-05T04:13:57Z",
       "package": "ragleap-video",
       "since": "2026-12-05T03:20:04.299619Z",
       "version": null
     }
   ],
-  "serial": 44622072,
+  "serial": 44623609,
   "source_truncated": false,
-  "window": "2026-12-05T06:19:58.715746Z"
+  "window": "2026-12-05T07:19:17.61414Z"
 }
