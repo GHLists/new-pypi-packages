@@ -1,0 +1,38 @@
+created_at,package,version,author,license,size,summary
+2026-12-05T03:22:30Z,envreads,0.1.0,,MIT,22911,Compare the environment variables your code reads with the files that document them.
+2026-12-05T03:27:18Z,harbor-tui,0.1.1,Ian Johnson,MIT,68834,One-key terminal UI for Boat sandboxes and their agents
+2026-12-05T03:28:27Z,tellstrip,0.1.0,,MIT,116919,"Find and remove AI-generated artifacts from Python code. Offline, stdlib only."
+2026-12-05T03:32:52Z,kinetifact,0.1.0,,Apache-2.0 AND BSD-3-Clause AND MIT AND Zlib,1551245,Compile URDF mechanisms into GLB assets with embedded joint behavior.
+2026-12-05T03:34:29Z,inputflow,0.1.0,hyperoot,MIT,32874,Interactive text prompts and single- and multiple-choice pickers for Python CLIs.
+2026-12-05T03:35:14Z,aipass-permissions,0.0.1,AIPass,MIT,2116,Reserved for the AIPass project. Code arrives with 0.1.0.
+2026-12-05T03:35:22Z,aipass-skills,0.0.1,AIPass,MIT,2198,"Reserved for the AIPass project: skills, as a standalone package. Code arrives with 0.1.0."
+2026-12-05T03:37:32Z,req2deck,1.1.1,hyx114514,MIT,1542499,Turn a requirement into an HTML preview and a standards-compliant PPTX deck from one shared display list.
+2026-12-05T03:38:24Z,lizoo-my-project,0.1.0,liliquid,,2605,Add your description here
+2026-12-05T03:38:40Z,scp-backup-server,1.0.2,Scenario Creator Plus,,79191,SCP 备份服务器（Plague Inc 场景编辑器云端备份）
+2026-12-05T03:40:58Z,ship-gates,0.1.2,TJ Nova Labs contributors,MIT,27325,"Pre-ship checks for static websites: favicon set, placeholder icons, robots.txt pitfalls, broken local links, leaked files (calibrated live probe), dead buttons."
+2026-12-05T03:41:01Z,paipan,0.1.2,TJ Nova Labs contributors,MIT,486927,"Chinese metaphysics charting CLI: BaZi, Zi Wei Dou Shu, Liu Yao, Mei Hua, Da Liu Ren, Qi Men Dun Jia, Tai Yi, Qi Zheng Si Yu, Huangli, Feng Shui. Pure Python, zero dependencies, golden-tested."
+2026-12-05T03:41:10Z,roughcut,0.1.0,TJ Nova Labs contributors,MIT,86500,"Turn a folder of AI-generated shots into a finished cut: dialogue-safe trims, J/L cuts, sound crossfades, music ducking, -14 LUFS mastering and a QC report. ffmpeg only."
+2026-12-05T03:41:32Z,diffmax,0.2.1,dengzhaowork@gmail.com,MIT,53753,α-Diffmax: sparse power-law normalizing operator for attention (0 < α < 1)
+2026-12-05T03:45:17Z,vin-decoder-iso3779,0.1.0,,MIT,13589,"Zero-dependency offline ISO 3779 VIN validator, check-digit verifier, WMI manufacturer/region/country & model-year decoder with CLI."
+2026-12-05T03:48:36Z,xapbug,1.0.0,XapBug <hello@xapbug.com>,MIT,4064,"Zero-cloud resource-leak, null-deref, and async bug detector (ΣQ=0 invariant)"
+2026-12-05T03:51:06Z,envlocker,0.1.0,Moussa Diallo,"MIT License Copyright (c) 2025 Moussa DIALLO Permission is hereby granted, free of charge, to any p…",27339,Encrypt your .env secrets with AES-256-GCM and share the key with your team using RSA.
+2026-12-05T03:53:04Z,trashtruck,2026.12.3,Babble Baz <dev@babblebaz.com>,MIT,78308,"Taking Out the Computational Trash — a vendor-neutral optimization toolkit: genetic algorithms, random search, and exact Knapsack solvers with standardized results."
+2026-12-05T03:57:50Z,tideline-django,0.1.0,,MIT,32340,Django adapter for the tideline sync protocol.
+2026-12-05T03:59:31Z,nichika-scorer,0.1.0,sh-sunfaded,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",67749,(bit)同一のゲージ評価器。焼きなましのスコア計算を(C++)で置き換える。
+2026-12-05T04:01:34Z,model-file-guard,0.1.0,Muhammad Ahmad Zia <muhammad.zia@cs.uol.edu.pk>,MIT,150052,"Check machine learning model files (pickle, joblib, PyTorch, Keras, GGUF, ONNX, safetensors, NumPy) for hidden code before you load them. Allowlist-based, reads without importing anything, no depende…"
+2026-12-05T04:02:45Z,llm-cost-shield,0.1.0,Muhammad Ahmad Zia <muhammad.zia@cs.uol.edu.pk>,MIT,41374,"Stop surprise AI bills: per-user and daily budgets reserved before each call, loop guard, rate limits, a per-user response cache and cheap-model routing for OpenAI, Anthropic, Gemini, Bedrock, OpenRo…"
+2026-12-05T04:02:57Z,shopbot-shield,0.1.0,Muhammad Ahmad Zia <muhammad.zia@cs.uol.edu.pk>,MIT,49784,"Prompt injection guard for store chatbots and AI shopping assistants: blocks instruction overrides, fake discounts, refund tool abuse and data theft, finds indirect injection in reviews and emails, s…"
+2026-12-05T04:04:49Z,rag-content-guard,0.1.0,Muhammad Ahmad Zia <muhammad.zia@cs.uol.edu.pk>,MIT,165324,"Find hidden instructions, poisoned documents and AI lures in content before it reaches a RAG index or AI agent: white-text and CSS-hidden prompts in HTML, Word and PDF, invisible Unicode, fake chat d…"
+2026-12-05T04:05:20Z,green-batch-ai,0.1.0,Muhammad Ahmad Zia <muhammad.zia@cs.uol.edu.pk>,MIT,43807,"Run bulk AI jobs cleaner and cheaper: find the lowest-carbon time (and place) to run them from grid forecasts, write OpenAI, Anthropic and Gemini batch files at half price, and plan concurrency under…"
+2026-12-05T04:08:29Z,tabular-model-robustness,0.1.0,Muhammad Ahmad Zia <muhammad.zia@cs.uol.edu.pk>,MIT,41693,"How cheaply can an attacker get past your fraud, bot or abuse model? Cost-aware evasion tests for XGBoost, LightGBM and scikit-learn models with realistic attacker constraints, plus hardening (advers…"
+2026-12-05T04:08:38Z,prismlauncheroldmcsnaps,0.2.0,OpenAPI Clients Factory,MIT,64058,PrismLauncher Old Minecraft Snapshots
+2026-12-05T04:10:02Z,simple-kb,0.1.0,Srijith Kartha,swarmkit-knowledge License Copyright (c) 2026 DELIVSTAT TECHNOLOGY SOLUTIONS LLP. All rights reserv…,397710,"Turn documents into knowledge bases any agent can use, over MCP, A2A, llms.txt and OpenAI-compatible search. SwarmKit is its engine for model work."
+2026-12-05T04:10:27Z,nini-service,0.4.2,Jerry xu <jerryxu521@gmail.com>,MIT,253564,"Nini daemon: the single source of truth for sessions, events and tools"
+2026-12-05T04:10:33Z,nini-relay,0.4.2,Jerry xu <jerryxu521@gmail.com>,MIT,98723,Stateless public relay for NAT traversal (skeleton)
+2026-12-05T04:10:37Z,nini-cli,0.4.2,Jerry xu <jerryxu521@gmail.com>,MIT,541127,"Nini command line interface: start the daemon, stream a session, answer approvals"
+2026-12-05T04:10:44Z,nini,0.4.2,Jerry xu <jerryxu521@gmail.com>,MIT,4737,Nini — remote control for coding agents (CLI + local daemon in one install)
+2026-12-05T04:14:41Z,pboot-view,3.1.6.1,pboot-org,BSD-3-Clause,310386,The template engine that ships with pboot — a Jinja2 3.1.6 fork.
+2026-12-05T04:16:46Z,hermes-access-client,0.1.0,,MIT,74136,Read-only client for hermes-access: fast in-process RBAC/ABAC decisions for Hermes apps.
+2026-12-05T04:16:56Z,pathotrain,0.1.0,twpkevin06222 <tengwaipokevin@gmail.com>,Apache-2.0,728361,"Training on whole slide images, built on patchology."
+2026-12-05T04:17:18Z,hermes-access-admin,0.1.0,,MIT,75819,"Admin services for hermes-access: store, validation, impact reports, snapshot publishing, audit."
+2026-12-05T04:19:21Z,litkeio,0.1.0,Dragos Rezeanu <DRezeanu@uw.edu>,MIT,61278,A .bin file reader/writer for raw files from Litke multi-electrode arrays.
