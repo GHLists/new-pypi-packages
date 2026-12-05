@@ -1,48 +1,20 @@
 {
   "list": {
-    "count": 33,
-    "from": "2026-12-04T23:18:32.362128Z",
-    "path": "data/new-packages-2026-12-05T00-18-51-926201Z.csv",
-    "to": "2026-12-05T00:18:51.926201Z"
+    "count": 42,
+    "from": "2026-12-05T00:18:51.926201Z",
+    "path": "data/new-packages-2026-12-05T01-21-11-225317Z.csv",
+    "to": "2026-12-05T01:21:11.225317Z"
   },
   "pending": [
     {
-      "attempts": 4,
-      "created_at": "2026-12-04T20:35:37Z",
-      "package": "empiroar",
-      "since": "2026-12-04T20:18:30.580587Z",
-      "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-04T20:39:22Z",
-      "package": "empiroar-simulation",
-      "since": "2026-12-04T20:18:30.580587Z",
-      "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-04T20:38:58Z",
-      "package": "empiroar-viz",
-      "since": "2026-12-04T20:18:30.580587Z",
-      "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-04T20:39:12Z",
-      "package": "empiroar-workflows",
-      "since": "2026-12-04T20:18:30.580587Z",
-      "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-04T20:28:09Z",
-      "package": "include-what-you-use",
-      "since": "2026-12-04T20:18:30.580587Z",
+      "attempts": 1,
+      "created_at": "2026-12-05T01:14:18Z",
+      "package": "rekor_monitor_wjl9629",
+      "since": "2026-12-05T00:18:51.926201Z",
       "version": null
     }
   ],
-  "serial": 44612438,
+  "serial": 44614245,
   "source_truncated": false,
-  "window": "2026-12-05T00:18:51.926201Z"
+  "window": "2026-12-05T01:21:11.225317Z"
 }

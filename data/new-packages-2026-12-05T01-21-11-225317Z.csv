@@ -1,0 +1,43 @@
+created_at,package,version,author,license,size,summary
+2026-12-05T00:21:52Z,pyrolyze-tk,0.1.0rc2,,LGPL-2.1-or-later,231865,Pyrolyze tk backend
+2026-12-05T00:24:21Z,spotquote,0.0.0,,Apache-2.0,2537,"Python client for spotquote, which serves spot prices for GPUs from AWS, GCP, Azure, and Nebius."
+2026-12-05T00:24:47Z,xenocodec,0.4.0,Romain Abdel-Aal,MIT,164113,"XENO lossless compression for AI weights: BF16 at ~75%, bit-exact, 100 GB/s-class SIMD decode"
+2026-12-05T00:25:09Z,aws_sdk_marketplace_discovery,0.0.0,,Apache-2.0,2245,Placeholder reserving the aws_sdk_marketplace_discovery name. Not yet functional.
+2026-12-05T00:25:26Z,aws_sdk_payment_cryptography_data,0.0.0,,Apache-2.0,2293,Placeholder reserving the aws_sdk_payment_cryptography_data name. Not yet functional.
+2026-12-05T00:26:13Z,aws_sdk_securityagent,0.0.0,,Apache-2.0,2160,Placeholder reserving the aws_sdk_securityagent name. Not yet functional.
+2026-12-05T00:26:29Z,aws_sdk_route53profiles,0.0.0,,Apache-2.0,2184,Placeholder reserving the aws_sdk_route53profiles name. Not yet functional.
+2026-12-05T00:29:04Z,fenwick-mmd,0.3.0,ARelaxedScholar,MIT OR Apache-2.0,1074968,Sub-quadratic minimax-optimal kernel two-sample testing (MMD) via compressed multidimensional Fenwick trees
+2026-12-05T00:30:54Z,aws_sdk_payment_cryptography,0.0.0,,Apache-2.0,2098,Placeholder reserving the aws_sdk_payment_cryptography name. Not yet functional.
+2026-12-05T00:31:26Z,aws_sdk_codestar_connections,0.0.0,,Apache-2.0,2093,Placeholder reserving the aws_sdk_codestar_connections name. Not yet functional.
+2026-12-05T00:31:44Z,exact-max-rectangle,0.2.0,Daniel Goodstein,"MIT License Copyright (c) 2026 Daniel Goodstein Permission is hereby granted, free of charge, to an…",304575497,"Exact maximum-area inscribed rectangle in a simple polygon (Choi, Lee, and Ahn algorithm)"
+2026-12-05T00:32:16Z,lex4,0.4.4,Lex4 Contributors,Apache-2.0,340755,The sub-4-bit inference engine & .lex4 format for desktop frontier AI (Blackwell SM121a + NVMe O_DIRECT paging).
+2026-12-05T00:32:20Z,aws_sdk_trustedadvisor,0.0.0,,Apache-2.0,2031,Placeholder reserving the aws_sdk_trustedadvisor name. Not yet functional.
+2026-12-05T00:32:53Z,flet-wcolors,2.0.0,Osama Mohammed <osamalzabidi@gmail.com>,Apache-2.0,58453,"A friendly, dependency-free color toolkit for Flet — use named colors, generate palettes, and check WCAG contrast without remembering hex codes."
+2026-12-05T00:33:01Z,aws_sdk_pricing_plan_manager,0.0.0,,Apache-2.0,2101,Placeholder reserving the aws_sdk_pricing_plan_manager name. Not yet functional.
+2026-12-05T00:34:28Z,gama-fastpath,0.1.3,GAMA,Apache-2.0,17279,Deterministic 0-LLM pre-LLM gate: blocks destructive shell/SQL requests and answers money math offline.
+2026-12-05T00:35:44Z,aicomm-benchmark,0.5.1,"Musa Cim <musaoguzhancim@gmail.com>, Kaushik Velusamy <kaushikvelusamy@gmail.com>",,610629,Distributed GPU Communication Benchmarking Framework for Deep Learning
+2026-12-05T00:36:39Z,aws_sdk_connectcampaignsv2,0.0.0,,Apache-2.0,2082,Placeholder reserving the aws_sdk_connectcampaignsv2 name. Not yet functional.
+2026-12-05T00:37:07Z,episteme-memory,0.40.0,Kenno,MIT,370029,Agentic memory and knowledge vault: an MCP server that serves an Obsidian-compatible Markdown vault as persistent project documentation and memory.
+2026-12-05T00:37:12Z,aws_sdk_medical_imaging,0.0.0,,Apache-2.0,2056,Placeholder reserving the aws_sdk_medical_imaging name. Not yet functional.
+2026-12-05T00:37:40Z,clipdex,0.2.0,Brais Revaldería,MIT,29147,AI-powered footage search for filmmakers: index your video library with local vision models and search it in plain language.
+2026-12-05T00:37:50Z,aws_sdk_deadline,0.0.0,,Apache-2.0,1980,Placeholder reserving the aws_sdk_deadline name. Not yet functional.
+2026-12-05T00:38:22Z,aws_sdk_osis,0.0.0,,Apache-2.0,1936,Placeholder reserving the aws_sdk_osis name. Not yet functional.
+2026-12-05T00:39:09Z,moteml,0.1.0,MoteML <sriram@vigilguard.com>,Apache-2.0,24666,"Small open models that do one data job on a laptop CPU. First model: spend, a purchase-line classifier"
+2026-12-05T00:41:23Z,basstler-recommender,4.17.0,Abdelrhman Bassiouny <bido.bassuny@gmail.com>,Apache-2.0,27653,Ranking what to work on next by the owner's priority policy.
+2026-12-05T00:50:17Z,otpcuba,0.1.0,,"MIT License Copyright (c) 2026 OTPCuba Permission is hereby granted, free of charge, to any person…",23899,"Official Python SDK for the OTPCuba API v2: send and verify OTP codes, send SMS and campaigns."
+2026-12-05T00:52:58Z,visualci-gallery,0.1.0,,Apache-2.0,53991,"A screenshots page from VisualCI's public gallery, rendered in Python and hydrated by the visualci-gallery script."
+2026-12-05T00:54:15Z,paragon-ultimate-tester,1.0.0,Doby Baxter,MIT,3352716,"A calm, multi-method testing tool for Python projects, with plain-English reports."
+2026-12-05T00:55:39Z,moprecont,0.1.0,Kwabratseur,MIT,256218,"Model predictive control for building heating: thermal RC model, nightly fit, 36 h optimiser and 7-day outlook (the engine behind HeatMind for Home Assistant)"
+2026-12-05T00:57:40Z,tensmath,0.1.0,,MIT OR Apache-2.0,2225449,"GGUF's block formats (Q4_K, Q6_K, IQ4_XS, ...) quantised and decoded on NumPy arrays, to the bytes and values ggml gives."
+2026-12-05T00:58:29Z,mnemo-cortex,4.29.1,Guy Hutchins <guy@projectsparks.ai>,MIT,1035329,Don't Fear the /new! Cognitive coprocessor with active memory for AI agents. SQLite-backed total recall.
+2026-12-05T00:58:57Z,continuum-task-server-openrouter,1.0.1,,,126766,OpenRouter plugin for Continuum task server hosts
+2026-12-05T01:00:44Z,ucde,0.2.0,Muhammad Q Farooqi,Apache-2.0,138077,Local experimental evidence memory with repeatable historical search
+2026-12-05T01:05:58Z,code-council,1.0.0,Filip Dimitrijević,MIT,72458,"Multi-agent code review. Several LLM reviewers, one merged report. Review mode and diff mode, CLI and local web UI."
+2026-12-05T01:08:33Z,flexpydcm,0.0.1,takuizum,MIT,993759,"Diagnostic classification models (cognitive diagnosis models) in Python, built on JAX."
+2026-12-05T01:11:35Z,vanna-sqlguardllm,0.1.0a1,,Apache-2.0,8570,A Vanna 2.x SQL runner and run_sql tool that only run SQL made safe by sqlguardllm.
+2026-12-05T01:11:37Z,llama-index-tools-sqlguardllm,0.1.0a1,,Apache-2.0,10155,LlamaIndex SQLDatabase and tool spec that only run SQL made safe by sqlguardllm.
+2026-12-05T01:14:07Z,anyformat-pdf,0.1.0,,Apache-2.0,1288152,High-performance PDF processing for Python
+2026-12-05T01:14:09Z,anyformat-video,0.1.0,,Apache-2.0,1455875,High-performance video processing for Python
+2026-12-05T01:15:00Z,listing-intel,0.1.0,listing-intel contributors,BSD-3-Clause,119070,RESO-native listing intelligence: photo-derived facts and anchor-based floor plans.
+2026-12-05T01:18:58Z,types-boto3-partnercentral-analytics,1.44.19,Vlad Emelianov <vlad.emelianov.nz@gmail.com>,MIT,40380,Type annotations for boto3 PartnerCentralAnalytics 1.44.19 service generated with mypy-boto3-builder 8.12.0
+2026-12-05T01:19:19Z,rsam,1.0.0,Martanto,MIT,70043,Real-time Seismic Amplitude Measurement (RSAM)
