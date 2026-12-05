@@ -1,0 +1,47 @@
+created_at,package,version,author,license,size,summary
+2026-12-05T15:20:53Z,phrenic,0.1.0,Shane Lindsay,MIT,91591,"Mechanistic lung, chest-wall, and multi-sensor modelling of human breathing in Python"
+2026-12-05T15:24:27Z,promptforge-video,0.9.1,PromptForge Contributors,MIT,142843,"Local-first AI video storyboard generator with optional multi-provider LLM enhancement (Grok, OpenAI, Claude, Gemini, DeepSeek, OpenRouter, custom OpenAI-compatible endpoints), batch project-file mod…"
+2026-12-05T15:25:52Z,doc-chipper,0.2.0,Open Source Legal,MIT,895144,"Stateless, containerized document parsing service and framework (PDF, DOCX, TXT, Markdown) extracted from OpenContracts."
+2026-12-05T15:27:44Z,elh-trends,0.1.0,"""Amano Hands Studio (ELH)"" <support@easylifehub.net>",MIT,8703,"Python client for the ELH Taiwan Trending Topics API: what Taiwan media are reporting on, ranked and charted."
+2026-12-05T15:31:15Z,grapheye,0.1.1,GraphEye contributors,MIT,1201460,"Interactive networkx graph visualization in the browser: physics, editing, 2D/3D"
+2026-12-05T15:32:13Z,galore-sdk,0.1.3,Galore <mehekbuilds@gmail.com>,MIT,15831,"Galore AI trading guardrails API for Python (trygalore.com): check every AI agent trade against a person's rules before it reaches the brokerage. Hosted practice API, no key."
+2026-12-05T15:33:07Z,fescape,0.1.0,Takuto Ohmura,MIT,436605,"Molecular dynamics and reaction free-energy sampling with MM, ML, and ML/MM Hamiltonians"
+2026-12-05T15:34:39Z,cubecut,0.2.0,psh,MIT,625802,"Cut videos with code: a draft of tracks and shots renders to MP4, and an existing video tears down into one"
+2026-12-05T15:35:58Z,robodata-workbench,0.18.0,MaHongHao <Mahonghao11@outlook.com>,MIT,8712600,"Pre-delivery quality gate, LeRobot converter, and local workbench for embodied AI robotics datasets"
+2026-12-05T15:37:20Z,se-bibliography,0.1.0,Denise Case,MIT,42039,"Structural exploration, analysis, visualization and publication of scholarly bibliography collections."
+2026-12-05T15:37:24Z,yontu-english,0.1.0,senrecep,MIT,94144,"Offline English writing linter: AI tells, style and wordy phrasing, each finding with an evidence label."
+2026-12-05T15:38:53Z,tex-ai-cli,0.2.0,,Apache-2.0,8127913,The command line for Tex's API
+2026-12-05T15:40:08Z,gemini-agriculture-research-assistant,0.4.0,Hastimal Jangid,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",2465576,"Evidence-grounded crop research assistant built with Gemini, Google ADK, Google Search grounding, and trusted agricultural sources."
+2026-12-05T15:41:05Z,mcpcheck-cli,0.1.0,,,52231,MCP server configuration probe
+2026-12-05T15:44:19Z,packleader,0.0.1,,MIT,49929,Packleader: a delivery pipeline for Claude Code
+2026-12-05T15:45:23Z,paysafe-tz,0.1.0,PaySafe,MIT,83209,"Official Python SDK for the PaySafe payments API (Tanzania mobile money, refunds, control numbers, payment links, transfers, webhooks)"
+2026-12-05T15:46:52Z,sctidy,0.3.2,ScTidy contributors,GPL-3.0-or-later,91042855,Tidy scientific analysis facades for native AnnData workflows
+2026-12-05T15:46:58Z,erstream,0.1.1,Xiaoyun Yu,LGPL-3.0-or-later AND Apache-2.0 AND MIT,2338728,Tiled single- and multi-GPU execution of long-range machine-learning interatomic potentials with learned charges
+2026-12-05T15:48:11Z,synth-code,0.0.1,,,7578893,"A terminal coding agent: Inkling works in your workspace, and every file change waits for your approval."
+2026-12-05T15:54:03Z,rossellforge-configward,0.2.0,RossellForge,MIT,12663,Local-first configuration linter for AI coding agents and MCP
+2026-12-05T15:54:43Z,dailybriefing,0.1.0,Dave Brownell,MIT,7682,Generate a daily briefing based on personal interests for offline consumption.
+2026-12-05T15:57:19Z,wasi-perl,0.1.0,Clay Gendron,Apache-2.0 AND (Artistic-1.0-Perl OR GPL-1.0-or-later),25963730,"A secure Perl 5 sandbox for agent-generated code, compiled to WebAssembly as one static binary."
+2026-12-05T15:58:37Z,trueflac,0.1.1,Opale,MIT,43719,"Tells whether a FLAC (or WAV, AIFF) file was made from a lossy source: MP3, AAC, Opus, Vorbis."
+2026-12-05T16:00:57Z,twse-audit,0.1.0,liangyiK,MIT,26142,Offline TWSE daily OHLCV CSV auditing against a supplied market calendar
+2026-12-05T16:01:22Z,consulta-amigable,0.4.1,"Michael Salvador Suárez Patilongo, Jhon Flores Rojas",,51463,Add your description here
+2026-12-05T16:01:54Z,swissroom,0.1.0,btraven,GPL-3.0-or-later,131954,Run coding agents in a sealed bubblewrap room and keep the evidence of what they did
+2026-12-05T16:03:36Z,kodama-sim,0.3.0.dev0,,Apache-2.0,427610,"GPU-accelerated, array-native acoustic simulator for robot learning"
+2026-12-05T16:03:45Z,dhdyn,1.0.0,DHDyn authors,MIT,90214,"Symbolic dynamic modeling, documentation and simulation of robotic manipulators under the Craig (modified) Denavit-Hartenberg convention"
+2026-12-05T16:05:14Z,intelligent-trading-bot,0.8.0,Alexandr Savinov <savinov@conceptoriented.org>,MIT,230312,Intelligent Trading Bot: Automatically generating signals and trading based on machine learning and feature engineering
+2026-12-05T16:06:42Z,piqrypt-langchain,0.1.0,PiQrypt <contact@piqrypt.com>,Apache-2.0,11900,Short install name for the PiQrypt LangChain bridge
+2026-12-05T16:06:51Z,piqrypt-crewai,0.1.0,PiQrypt <contact@piqrypt.com>,Apache-2.0,11858,Short install name for the PiQrypt CrewAI bridge
+2026-12-05T16:06:59Z,piqrypt-autogen,0.1.0,PiQrypt <contact@piqrypt.com>,Apache-2.0,12025,Short install name for the PiQrypt AutoGen bridge
+2026-12-05T16:07:09Z,piqrypt-openclaw,0.1.0,PiQrypt <contact@piqrypt.com>,Apache-2.0,11873,Short install name for the PiQrypt OpenClaw bridge
+2026-12-05T16:07:22Z,prakob,0.1.0,,,3387769,"Rule-based Khmer syllable decomposition, phonetic spelling template engine (ប្រកប), and TTS pipeline."
+2026-12-05T16:07:28Z,resource-engine,0.1.0,,Apache-2.0,631633,"Declarative resource engine for business backends: resources, lifecycle hooks, state machines, ports."
+2026-12-05T16:07:36Z,aiotwit,3.34.0,Twittor,MIT,1744755,Modern and fully asynchronous framework for the Twittor Bot API
+2026-12-05T16:08:51Z,midimap,1.0.0,Benjamin Bojko,MIT,1126464,"MIDI controller mapping: one Python core for TouchDesigner, the browser (Pyodide) and headless tests"
+2026-12-05T16:09:37Z,movebench,1.0.0rc1,,,700047,MoveBench
+2026-12-05T16:11:35Z,metalcharts,0.1.1,MetalCharts <support@metalcharts.org>,MIT,33818,"Python client for the MetalCharts API: live and historical gold, silver, platinum, palladium, copper and base metal prices, plus COMEX, LBMA, Shanghai and CFTC data."
+2026-12-05T16:11:37Z,jj2cli,0.6.0b1,Manolis Stamatogiannakis,BSD-2-Clause,29267,Juiced Jinja2 command-line tool
+2026-12-05T16:13:23Z,crashcapsule,0.1.0,Larom4ik,MIT,108752,"Zero-dependency LLM-native crash capsules for Python with secret redaction, AST-focused variable capture, token budgeting, pytest/ASGI/WSGI integrations, and an MCP server."
+2026-12-05T16:14:58Z,ingatan,0.1.0,,Apache-2.0,915081,"Local-first shared memory for AI agents, served over MCP."
+2026-12-05T16:16:36Z,docugen-client,0.1.0,Fibtec Limited,Apache-2.0,194012,Python library and command-line client for Fibtec's DocuGen key API (docugen.fibtec.co.uk)
+2026-12-05T16:17:03Z,twdata,1.0.0,"""ELH — EasyLifeHub (Amano Hands Studio)"" <support@easylifehub.net>",MIT,13751,"Official client for the Taiwan Company Data API: company registry, officers, filings, change history and relationship graph. API keys, RapidAPI and x402 pay-per-call."
+2026-12-05T16:17:46Z,agentgate-ci,0.1.0,,MIT,451375,"CI/CD release gate for LLM agents: blocks a merge when quality, safety, cost or latency regress significantly"
+2026-12-05T16:19:01Z,visitcheck,0.1.0,Vlasios Mangidis,MIT,30657,"Check whether phenology dates recorded on field visits run late, and train on the gap between visits when they do"
