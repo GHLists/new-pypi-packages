@@ -1,0 +1,36 @@
+created_at,package,version,author,license,size,summary
+2026-12-05T20:20:00Z,pgttl,0.1.0,Grant Jenks,,34615,Python bindings for the PostgreSQL TTL extension
+2026-12-05T20:23:21Z,propermesh,0.1.0,,MIT,28829,Python client for the Propermesh 3D printing analysis API
+2026-12-05T20:25:23Z,ctok-rs,0.1.1,StevenTran0410,MIT,6527234,"Exact Rust port of ctok's offline Claude token counter: the same counts, much faster, no worker pool."
+2026-12-05T20:25:35Z,veribulk,0.1.0,VeriBulk <support@veribulk.com>,MIT,28795,"Python SDK and CLI for the VeriBulk email verification API: single checks, bulk jobs, catch-all detection and signed webhooks"
+2026-12-05T20:26:37Z,renewables,0.3.0,hupe1980,MIT OR Apache-2.0,7612706,"PV and wind power from weather and plant data, checked against pvlib, bsrn, pvanalytics, windpowerlib and OpenOA"
+2026-12-05T20:28:04Z,jr5349-rekor-monitor,0.1.0,Jeffrey Rathgeber,MIT,15297,Rekor transparency log verifier
+2026-12-05T20:30:23Z,agents-md-guard,0.1.0,GAMA <info@gamai.io>,MIT,26323,"Block silent weakening of AGENTS.md / CLAUDE.md rules, plus an MCP server to lint them."
+2026-12-05T20:30:36Z,canexplorer-full,1.13.0,AKJ7 <akj123429@gmail.com>,MIT,33081867,"Monitor, analyse, diagnose, simulate and test CAN, CAN FD and LIN buses"
+2026-12-05T20:35:36Z,tricklepy,0.1.1,,,36584,"Memory-efficient JSONL streaming, composable data pipelines, and model-agnostic batch inference with zero runtime dependencies."
+2026-12-05T20:35:57Z,uppercut-bizhawk-driver,1.0.0,Uppercut Labs <packages@uppercut-labs.com>,MIT,49503,"Drive BizHawk from Python: a pinned, checked install, a private config copy for each run, Lua table configs, a launch that stops only its own process, and a wait for the script's .done or .err file."
+2026-12-05T20:36:16Z,uppercut-wave-gate,1.0.0,Uppercut Labs <packages@uppercut-labs.com>,MIT,36443,"Run one prompt over many pieces with a pluggable model runner, count only output that passes a gate command, and refuse to start unless the gate rejects a known-bad sample."
+2026-12-05T20:37:32Z,uppercut-rom-headers,1.0.0,Uppercut Labs <packages@uppercut-labs.com>,MIT,19528,"Compute, fix and verify the header checksums of Nintendo 64, Mega Drive and 32X, and Game Boy Advance ROM images."
+2026-12-05T20:38:34Z,uppercut-chiptune-synth,1.0.0,Uppercut Labs <packages@uppercut-labs.com>,MIT,35022,"Deterministic chiptune and procedural audio for console homebrew: square, triangle and noise voices, envelopes, step sequencing, WAV and raw PCM output."
+2026-12-05T20:41:23Z,coldmemory,0.3.6,ColdStack,Apache-2.0,490222,"Local-first AI agent memory with live file:line disk grounding, Keyed Decision Ledger, and local MCP — pure Python stdlib."
+2026-12-05T20:41:38Z,glitch-ascii,1.3.0,Prakash Kumar,MIT,70461,"Turn any image into ASCII art in your terminal or browser: drag, paste a path or a web address"
+2026-12-05T20:41:39Z,shorsight,0.3.0,Beyond Shor <beyond-shor@pm.me>,Apache-2.0,729992,"Cryptography inventory & post-quantum readiness: scan code, certs, configs, keystores, container images and network captures into a CycloneDX CBOM, with compliance, risk and maturity governance."
+2026-12-05T20:42:17Z,salvatore,0.2.0,,MIT,2294905,"Fast tensor network contraction path optimizer, written in Rust"
+2026-12-05T20:42:46Z,ades-sign,0.4.0,Mario Juric,BSD-3-Clause,44148,"Signatures embedded in ADES PSV files (X-ADES-SIG): Ed25519, ML-DSA-65 and RFC 10073's composite"
+2026-12-05T20:44:51Z,smolbrain,0.1.0,JonGaius,MIT,725801,"A tiny deep learning library that reads like a book. Small brain, low RAM."
+2026-12-05T20:45:52Z,ziphy,0.1.0,Simon Boardman <simonboardman@gmail.com>,MIT,327812,"Animate meteorological Zarr, Icechunk, and virtual Zarr datastores into GIFs across time, parameters, and ensemble realizations."
+2026-12-05T20:46:18Z,toolfence-crypto,0.3.0,ToolFence contributors,MIT,72263,"ToolFence Crypto — free crypto checkup for repos (PQC debt, weak crypto, keys, deps)"
+2026-12-05T20:47:08Z,modelcall,0.1.0,,Apache-2.0,542324,"AI functions for PostgreSQL: classify, extract, check and reconcile data in SQL with the model you choose"
+2026-12-05T20:49:39Z,seglint,0.2.0,Serdar Dedebas,MIT,321035,A model-free health check for segmentation masks: flags masks that look broken and duplicate images before training.
+2026-12-05T20:49:48Z,selfping,1.0.0,Brett Schneider,MIT,22302,"Text yourself from your code or your terminal. One function, one key, texts go only to your own verified phone number."
+2026-12-05T20:51:47Z,docx2pdf-libre,0.1.0,Clayton Fraga <claytonfraga@gmail.com>,Apache-2.0,35246,Zero-dependency Python library for converting DOCX and Office documents to PDF via headless LibreOffice.
+2026-12-05T20:53:36Z,hey-agent,0.1.0,Harsh Dabas,MIT,1020297,"Voice-first 'Jarvis' for your terminal: say 'Hey Claude', 'Hey Codex' or 'Hey Gemini' and talk to your AI agents."
+2026-12-05T20:56:09Z,subpermits,1.0.0,BUILDTM LLC <support@subpermits.com>,MIT,21671,Official Python client for the SubPermits API: commercial building permits matched to specialty trades
+2026-12-05T20:57:25Z,hep-rjr,0.1.0,Derek Grove <derek.william.grove@cern.ch>,MIT,3532249,"Fast, deterministic, inspectable Recursive Jigsaw Reconstruction (RJR) in pure Rust, numerically matching RestFrames for NumPy, Awkward Array, and PyArrow."
+2026-12-05T20:59:25Z,pyobfuscatortoolkit,1.0.0,hlee100,MIT,30060,A toolkit for Python file obfuscations using pyarmor and AST/1shot for deobfuscations
+2026-12-05T21:03:00Z,nit-tools,0.1.0,deltaaa00,Apache-2.0,111710,Python client for the NIT school diary
+2026-12-05T21:03:38Z,codis,1.1.1,KillovSky,MIT,6986115,"Editor de código moderno, 100% Python + Tkinter - sem Electron, sem Node, sem dependências obrigatórias."
+2026-12-05T21:04:05Z,propermesh-mcp,0.1.0,,MIT,126923,MCP server that lets AI agents run Propermesh 3D-printing checks on local meshes
+2026-12-05T21:04:06Z,cfgcommander,0.1.0,sha0coder,Apache-2.0,88221,Retro DOS file-commander style TUI that builds itself at runtime from a TOML/JSON/YAML/INI config file
+2026-12-05T21:05:54Z,pyrefman-arxiv,0.1.0a1,,MIT,8972,arXiv resolver plugin for pyrefman
+2026-12-05T21:10:22Z,Neuralink-Ssammy,0.1.0,,,44103,Framework modular de redes neuronales en NumPy puro
