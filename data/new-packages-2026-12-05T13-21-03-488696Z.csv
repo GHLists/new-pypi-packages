@@ -1,0 +1,36 @@
+created_at,package,version,author,license,size,summary
+2026-12-05T12:24:45Z,nox-prism,2.0.0.post1,Melih Burak Memis,MIT,1794223,"Native Python bindings (CPython 3.15+ abi3t, free-threaded) for Prism color & image codec utilities"
+2026-12-05T12:27:59Z,nox-feather,0.4.0.post1,Melih Burak Memis,MIT,1510642,"Native Python bindings (CPython 3.15+ abi3t, free-threaded) for Feather SQL query & error utilities"
+2026-12-05T12:28:11Z,benchbook,0.1.0,,Apache-2.0,2084065,"A Postgres ledger for agent swarms: subagents write results to the database instead of the lead's context, and the lead reads them back by SQL."
+2026-12-05T12:28:47Z,chatcc-app,0.1.0,bilibiliUID1480494301,"MIT License Copyright (c) 2026 bilibiliUID1480494301 Permission is hereby granted, free of charge,…",918127,面向 C 端用户的聊天计费产品：多模型、两条通道计费、按消息结算（独立于 relay-hub）
+2026-12-05T12:29:24Z,xontrib-brexp,0.1.0,Alex <Aleksandr.V69@gmail.com>,"MIT License Permission is hereby granted, free of charge, to any person obtaining a copy of this so…",33355,Brace expansion for xonsh
+2026-12-05T12:31:01Z,nox-chronos,1.0.0.post1,Melih Burak Memis,MIT,1358750,"Native Python bindings (CPython 3.15+ abi3t, free-threaded) for Chronos cron & job policy utilities"
+2026-12-05T12:35:18Z,vibrante-node-runtime,2.5.1,"""Mahmoud Kamal (KamalTD)"" <m.kamalvfx@gmail.com>",LicenseRef-Vibrante-Node-Hybrid,2420836,"Shared Qt-free runtime layer for Vibrante-Node (MCP server, semantic tools, DCC bridge)"
+2026-12-05T12:36:33Z,nox-atlas,2.0.0rc1.post1,Melih Burak Memis,MIT,1342265,"Native Python bindings (CPython 3.15+ abi3t, free-threaded) for Atlas checked numeric & datetime primitives"
+2026-12-05T12:36:51Z,vibrante-node,2.5.1,"""Mahmoud Kamal (KamalTD)"" <m.kamalvfx@gmail.com>",LicenseRef-Vibrante-Node-Hybrid,13452809,"VFX pipeline visual node editor — build, connect, and run DCC workflows without writing pipeline code"
+2026-12-05T12:37:30Z,linux-health-mcp,0.1.0,afsarctg,MIT,33310,"Read-only Linux health tools for AI agents (MCP), with fixture hosts, tests and a sandbox"
+2026-12-05T12:38:54Z,vibrante-mcp,2.5.1,"""Mahmoud Kamal (KamalTD)"" <m.kamalvfx@gmail.com>",LicenseRef-Vibrante-Node-Hybrid,91970,Standalone MCP stdio server for Vibrante-Node (no Qt/GUI dependency)
+2026-12-05T12:49:03Z,filing-guard,0.1.0,hoyeon71,MIT,15924,매수 전 최근 악재 공시(DART·SEC EDGAR)를 확인하는 작은 파이썬 모듈
+2026-12-05T12:49:39Z,kenryu,0.3.0,,,155332,A node editor for Python functions (prototype)
+2026-12-05T12:49:53Z,nexml,1.0.0,Sam <sam.sahoos20050@gmail.com>,MIT,86605,"NEXML v1.0.0 'Aegis': Nonlinear Evolutionary eXtensible Mathematical Learning — model-agnostic ML failure diagnosis, label quality analysis, and validated recovery for classification and regression."
+2026-12-05T12:51:59Z,omnicore,0.0.1,Lokendra Kushwaha,Proprietary,4975,OmniCore Systems: Autonomous Tabular AI Engine and Zero-Downtime Self-Healing MLOps Infrastructure.
+2026-12-05T12:53:14Z,civicmetric,0.2.1,Muhammad Nizar,MIT,81708,"Open-source mathematical toolkit for public fiscal auditing, technocratic competency scoring, policy outcome evaluation, and conflict-of-interest network analysis."
+2026-12-05T12:54:43Z,Sabnam,0.1.0,Md Safarujjaman,"MIT License Copyright (c) 2026 Md Safarujjaman Permission is hereby granted, free of charge, to any…",55068,Experimental mathematical tools for studying continuous and reversible geometric-algebraic transformations.
+2026-12-05T12:55:03Z,urllib3-pqc-monitor,0.1.0.dev0,Mikail Kocak,MIT AND CC0-1.0,16138,Extension for urllib3 for monitoring post-quantum safety of a project.
+2026-12-05T12:56:29Z,anyformat-core,0.2.0,,Apache-2.0,1590901,"Detects the format of any file that anyformat supports, for Python"
+2026-12-05T12:59:15Z,speex-codec,1.0.0,willheisenberg,BSD-3-Clause,1010053,"Speex speech codec (encoder and decoder) for Python, with libspeex built in"
+2026-12-05T12:59:20Z,kumu,0.2.0,,MIT AND Apache-2.0 AND BSD-3-Clause AND (MIT OR NCSA) AND Apache-2.0 WITH LLVM-exception AND MPL-2.…,153468884,Compile declarative slide JSON into local SVG/WebP/HTML and Google Slides
+2026-12-05T12:59:48Z,cardiac-coordinates,0.1.0,Henrik Finsberg <henriknf@simula.no>,Apache-2.0,994548,Biventricular cardiac coordinates (a dolfinx port of Cobiveco and CobivecoX)
+2026-12-05T13:00:29Z,davixlabs-h2i,1.2.1,Davix Labs <h2i-support@davixlabs.io>,"Davix H2I SDK License Copyright (c) 2026 Davix Labs. All rights reserved. You may install, copy and…",982047,"Official Python SDK for the Davix H2I API: images, PDFs, documents, data and AI tools."
+2026-12-05T13:01:53Z,overfit-audit,0.1.0,The overfit-audit authors,MIT,131581,"Statistical checks for backtest overfitting: deflated Sharpe, PBO, SPA/StepM, purged walk-forward, look-ahead audits and null-model calibration."
+2026-12-05T13:03:01Z,kenkyu,0.1.2,,Apache-2.0,8292,Installer for kenkyu: downloads the kenkyu binary for your system from GitHub Releases and runs it
+2026-12-05T13:04:26Z,structko,1.0.0,Sifullah Mahmud <mahmudsifullah0@gmail.com>,"MIT License Copyright (c) 2026 Sifullah Mahmud Permission is hereby granted, free of charge, to any…",594458,Repair-conditioned AlphaFold2 structural modeling for CRISPR/Cas9 functional knockout penetrance prediction
+2026-12-05T13:06:53Z,logerhub-client,0.1.0,,MIT,87080,"Stream structured logs to a LogerHUB gateway: batched, spooled to disk, redacted before they leave the process."
+2026-12-05T13:07:04Z,pricebell,0.1.0,PriceBell <contact@pricebell.dev>,MIT,40999,Official Python SDK for the PriceBell Google Shopping price tracking API.
+2026-12-05T13:07:08Z,ohspotted,0.1.0,OhSpotted <contact@ohspotted.com>,MIT,34918,Official Python SDK for the OhSpotted LinkedIn change tracking API.
+2026-12-05T13:08:17Z,urban-class,0.1.0,urban-class contributors,MIT,824119,"Class and entity-relationship diagram editor web component (<urban-class>), served from FastAPI / Starlette"
+2026-12-05T13:15:21Z,jinwu-lf,0.4.0,,GPL-3.0-or-later,196255,Luminosity-function simulations and high-redshift detectability for JinWu.
+2026-12-05T13:16:31Z,le-sus,1.9.0,Jan Tursky,MIT,238574,"Investigate untrusted code, packages and files without running or installing anything."
+2026-12-05T13:16:36Z,gardeshpay-sdk,0.1.0,GardeshPay,MIT,20907,"Official Python SDK for the GardeshPay Merchant API — create/verify payments, HMAC auth, webhook signature helpers."
+2026-12-05T13:17:28Z,segd-lang,0.1.0,Samiyyan Alam Mridha,MIT,37336,Super Easy Game Development - a beginner-friendly language for HTML5 games
+2026-12-05T13:17:58Z,smart-ui-tester,0.1.9,Jeorge Concepcion <jeorge.concepcion@gmail.com>,MIT,72352,"Label, text, attribute, and fallback-driven UI automation wrapper for Playwright and Pytest."

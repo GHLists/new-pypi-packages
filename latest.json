@@ -1,12 +1,20 @@
 {
   "list": {
-    "count": 46,
-    "from": "2026-12-05T11:18:32.595371Z",
-    "path": "data/new-packages-2026-12-05T12-21-41-180877Z.csv",
-    "to": "2026-12-05T12:21:41.180877Z"
+    "count": 35,
+    "from": "2026-12-05T12:21:41.180877Z",
+    "path": "data/new-packages-2026-12-05T13-21-03-488696Z.csv",
+    "to": "2026-12-05T13:21:03.488696Z"
   },
-  "pending": [],
-  "serial": 44631930,
+  "pending": [
+    {
+      "attempts": 1,
+      "created_at": "2026-12-05T12:57:58Z",
+      "package": "nox-ember",
+      "since": "2026-12-05T12:21:41.180877Z",
+      "version": null
+    }
+  ],
+  "serial": 44633573,
   "source_truncated": false,
-  "window": "2026-12-05T12:21:41.180877Z"
+  "window": "2026-12-05T13:21:03.488696Z"
 }
