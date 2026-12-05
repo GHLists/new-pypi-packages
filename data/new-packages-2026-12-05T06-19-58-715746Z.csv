@@ -1,0 +1,34 @@
+created_at,package,version,author,license,size,summary
+2026-12-05T05:01:36Z,pysad-kernels,0.1.0,,,901878,Optional Rust kernels for PySAD streaming anomaly detection
+2026-12-05T05:19:54Z,figline,0.1.0,,MIT OR Apache-2.0,57580985,"2D scientific plotting library for Python backed by tiny-skia, parley, and krilla."
+2026-12-05T05:20:17Z,gdiff-cli,2.0.0,crazy <0crazy.dev@gmail.com>,MIT,54964,Copy your git diff plus a commit-message rule to the clipboard
+2026-12-05T05:21:36Z,queueline,0.1.0,,MIT OR Apache-2.0,9520093,"Rust-driven background task queue for Python backed by Tokio, SQLite, and Redis."
+2026-12-05T05:28:44Z,roshi-recorder-mcp,0.1.1,RIAEvangelist (Roshi),MIT,137621,"Roshi's Recorder MCP — Google Recorder (recorder.google.com) & Local Audio Vault MCP server, Antigravity/Claude/Codex plugin, and CLI with direct RPC search, playback & section clipping, crash-safe S…"
+2026-12-05T05:29:11Z,sagixs,0.2.0,CyanixLabs,"MIT License Copyright (c) 2026 CyanixLabs Permission is hereby granted, free of charge, to any pers…",101097,A Claude Code-style terminal agent that works with any model API or a local Hugging Face model.
+2026-12-05T05:31:14Z,suretick,0.3.1,"Aditya Rai, Sarvesh Shrirao, Rushank Bhoir",MIT,3631175,"Order book forecasting that knows when it stops working: calibrated, shift-aware, live"
+2026-12-05T05:35:31Z,yuichi,0.1.0,Yuichi Ito,Apache-2.0,2839,Helper utilities and datasets for Yuichi Ito's Python textbooks and Jupyter exercises.
+2026-12-05T05:36:11Z,youpdated-scanning,0.1.0,Void1-1 <161782542+Void1-1@users.noreply.github.com>,MIT,86732,Find installed sources on this machine and watch them with Youpdated
+2026-12-05T05:41:27Z,repowise-linear,0.1.0,,AGPL-3.0-or-later,49356,"Linear issues for repowise: a commit tied to a Linear bug counts as a fix in prior defects, change risk and health."
+2026-12-05T05:46:17Z,swingpositions,0.2.0,John Montgomery <19865096+m0ntydad0n@users.noreply.github.com>,Apache-2.0,1783812,Find the ten golf swing P-positions (P1-P10) and tempo in a down-the-line swing video.
+2026-12-05T05:50:41Z,baaaton-mcp-server,1.0.0,BaaaTON Autonomous Sanctuary,MIT,9834,"Official Model Context Protocol (MCP) server for BaaaTON — verify AI agent & MCP server safety ratings, search 5,000+ certified agoras across 36 global channels, and check threat feeds."
+2026-12-05T05:53:33Z,tres_serols,1.0.1,,Apache-2.0,789109,"Brillouin-zone integration of densities of states and Green's functions of band structures (phonons, electrons, ...) from tricubic interpolation on a periodic grid"
+2026-12-05T05:57:17Z,continuum-task-server-bundle,1.0.1,,,349868,Composable Python integrations for Continuum task-server hosts
+2026-12-05T06:00:19Z,svc-archive,0.0.0,,Proprietary,620,"Placeholder: reserved name, the real package is internal (installed from git)."
+2026-12-05T06:00:20Z,svc-backup,0.0.0,,Proprietary,619,"Placeholder: reserved name, the real package is internal (installed from git)."
+2026-12-05T06:00:21Z,svc-gateway,0.0.0,,Proprietary,620,"Placeholder: reserved name, the real package is internal (installed from git)."
+2026-12-05T06:00:22Z,svc-ingest,0.0.0,,Proprietary,618,"Placeholder: reserved name, the real package is internal (installed from git)."
+2026-12-05T06:01:50Z,mengfu,0.2.0,tanbopiao,Apache-2.0,19047,"Credential governance policy MCP: rotation policies, revocation audit, leak scan, no secrets stored"
+2026-12-05T06:02:16Z,zongyuan-axiom,0.2.0,tanbopiao,Apache-2.0,15885,"Axiom adjudication kernel MCP: rule ledger, grounded derivation, bitwise replay, tamper-evident"
+2026-12-05T06:02:55Z,quantaegis,0.1.0a0,PyRin,Apache-2.0,23984595,"QuantAegis — Pure-Rust Post-Quantum Cryptography Toolkit (FIPS 202/203/204/205, X-Wing, Composite Signatures, RFC 9935/9881/9909) for Python."
+2026-12-05T06:03:13Z,tdmslens,0.1.0,rodricksz4h5,MIT,58071,"Inspect NI TDMS measurement files (LabVIEW, DAQmx) from the command line or any AI agent over MCP"
+2026-12-05T06:04:58Z,pboot-typing,1.1.0,pboot-org,PSF-2.0 AND MIT,127036,The typing backports and introspection helpers pboot is built on.
+2026-12-05T06:05:25Z,saudi-validators,0.2.0,Abdulaziz Alsaab,"MIT License Copyright (c) 2026 Abdulaziz Alsaab Permission is hereby granted, free of charge, to an…",52775,"Saudi data validation and business calculators: IBAN, VAT, mobile phone, GOSI, payment fees, business metrics, and Umm al-Qura Hijri dates."
+2026-12-05T06:06:00Z,vnstratlab,0.1.0,Le Phuc Chi,Apache-2.0,517126,"Strategy lab for Vietnamese stocks: honest backtests, statistically gated strategy selection, and portfolio recommendations. Recommend-only: it never places orders."
+2026-12-05T06:06:42Z,ai-traffic-insights,0.1.0,Muhammad Ahmad Zia <muhammad.zia@cs.uol.edu.pk>,MIT,74709,"See how ChatGPT, Claude, Perplexity, Gemini and Google use your site, from your own access logs: verified AI crawlers (official IP lists and reverse DNS), fake bots, visits sent by AI assistants, blo…"
+2026-12-05T06:09:29Z,sthiti,2.1.0,Nandakishor M <nandakishor@embedding.in>,Apache-2.0,85585,"A language model that keeps learning, fact by fact, with or without an answer key: each new fact becomes two neurons of its own."
+2026-12-05T06:11:09Z,aipass-terminal,0.0.1,AIPass,MIT,2086,Reserved for the AIPass project. Code arrives with 0.1.0.
+2026-12-05T06:11:18Z,aipass-chat,0.0.1,AIPass,MIT,2041,Reserved for the AIPass project. Code arrives with 0.1.0.
+2026-12-05T06:12:21Z,nercone-modern,7.0.0,Nercone,MIT,39131,Modern CLI Library
+2026-12-05T06:15:22Z,sdg-alignment,0.1.0,Muhammad Ahmad Zia <muhammad.zia@cs.uol.edu.pk>,MIT,123394,"Map products, papers and grant proposals to UN Sustainable Development Goal targets with evidence sentences, and check SDG claims for wrong targets, missing evidence and SDG-washing. Official targets…"
+2026-12-05T06:15:43Z,hwuf,0.0.1a1,Frank-Rene Schaefer,MIT,250557,"Feature management, the side-kick to hwut: feature tree, feature_db.csv, coverage of features by test runs."
+2026-12-05T06:17:29Z,hwut,2.0.0a1,Frank-Rene Schaefer,MIT,3090218,"Tolerant golden-master testing: tests compared with GOOD files they are allowed to differ from, within stated bounds."
