@@ -1,20 +1,20 @@
 {
   "list": {
-    "count": 17,
-    "from": "2026-12-05T01:21:11.225317Z",
-    "path": "data/new-packages-2026-12-05T02-19-12-512404Z.csv",
-    "to": "2026-12-05T02:19:12.512404Z"
+    "count": 26,
+    "from": "2026-12-05T02:19:12.512404Z",
+    "path": "data/new-packages-2026-12-05T03-20-04-299619Z.csv",
+    "to": "2026-12-05T03:20:04.299619Z"
   },
   "pending": [
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-05T01:46:25Z",
       "package": "falcon-correlate",
       "since": "2026-12-05T01:21:11.225317Z",
       "version": null
     }
   ],
-  "serial": 44616372,
+  "serial": 44617959,
   "source_truncated": false,
-  "window": "2026-12-05T02:19:12.512404Z"
+  "window": "2026-12-05T03:20:04.299619Z"
 }

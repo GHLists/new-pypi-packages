@@ -1,0 +1,27 @@
+created_at,package,version,author,license,size,summary
+2026-12-05T02:21:16Z,acu-scan,1.0.0,antEaterGabut,MIT,78494,Sistem Inferensi Skrining Medis (CLI) berbasis Python dan SQLite
+2026-12-05T02:22:16Z,mona-biodata,0.4.1,,MIT,552136,A declarative package manager for biological reference data and sequencing reads
+2026-12-05T02:26:50Z,survml,1.0,Róbert Csalódi,MIT,156672,"Integrated survival analysis and machine learning: cluster-weighted Weibull mixtures with fuzzy rules, itemset- and sequence-based time-dependent rules for competing risks, Fine-Gray regression, pseu…"
+2026-12-05T02:31:00Z,easy-tdx-rust,0.1.0,,,24230274,"Rust core for the easy-tdx protocol, with pandas bindings"
+2026-12-05T02:33:26Z,solomon-sdk,0.8.4,"""VIntercept, Inc."" <support@vintercept.ai>",Apache-2.0,636497,Python SDK for the Solomon Sovereign AI Security Platform by VIntercept
+2026-12-05T02:33:37Z,suzent-identity,0.1.0,,MIT OR Apache-2.0,65583,"Verify Suzent Identity: recovery phrases, attestation chains and signed device rosters"
+2026-12-05T02:33:57Z,sql-agent-mcp,0.2.0,Ignacio Duque Sandoval,MIT,126233,An MCP server for natural-language SQL that measures whether its answers are right.
+2026-12-05T02:36:31Z,ai-context-hub,4.6.0,muxinyide,"Proprietary (personal-use license, see LICENSE)",122165,"Personal Markdown context vault for AI agents - traceable, editable, rollback-safe notes with source tracing, query, update, delete, merge and conflict arbitration"
+2026-12-05T02:36:49Z,outofsample,1.1.0,Caleb Dame,BSD-3-Clause,290899,Out-of-sample prediction wrappers for scikit-learn estimators
+2026-12-05T02:39:02Z,isarith,0.0.1,"Isarith, Inc.",Proprietary,2854,"Reserved for Isarith, Inc."
+2026-12-05T02:39:04Z,isarithdb,0.0.1,"Isarith, Inc.",Proprietary,2935,"Reserved for IsarithDB, by Isarith, Inc."
+2026-12-05T02:41:19Z,langchain-apimart,0.1.0,,MIT,13214,APIMart chat models for LangChain Python.
+2026-12-05T02:44:10Z,kernhood,0.0.1,,,2392,"Kernhood — where your agents work, watched. Reserved; real CLI ships as @kernhood/cli equivalent later."
+2026-12-05T02:44:28Z,dex-connector-amplitude,0.2.0,,MIT,106640,Amplitude connector for Dex Flows
+2026-12-05T02:46:03Z,dex-connector-ashby,0.2.0,,MIT,163490,Ashby connector for Dex Flows
+2026-12-05T02:47:32Z,dex-connector-aweber,0.2.1,,MIT,91541,AWeber connector for Dex Flows
+2026-12-05T02:49:16Z,shopwaive,1.0.1,Shopwaive <support@shopwaive.com>,LicenseRef-Shopwaive-Proprietary,48872,"The official Python SDK for the Shopwaive API 2026-11: Shopwaive balances, their ledger, units, programs and Shopify store credit reads, with exact amounts, short-lived access tokens and safe retries."
+2026-12-05T02:57:45Z,my-agent-sdk,0.0.0,,,2220,Placeholder for the My Agent SDK. Not released yet.
+2026-12-05T02:59:11Z,pymutualinfo,0.3.0,Caleb Dame,BSD-3-Clause,83219,"Fast mutual information estimation and MI-based feature selection (mRMR, CMIM, JMI) for tabular data"
+2026-12-05T03:02:01Z,feriados-municipais-brasil,0.1.0,,MIT,14858,"Feriados municipais do Brasil por código IBGE, com a lei de cada feriado como fonte. Calcula feriados e dias úteis."
+2026-12-05T03:05:20Z,ovperf-profile-generator,0.1.10,,Apache-2.0,302328,Standalone Nsight capture to profile viewer bundle generator
+2026-12-05T03:06:18Z,news-module-engine,1.0.1,Devansh Bajpai,,27852,Reusable asynchronous news persistence and lifecycle package
+2026-12-05T03:06:21Z,py-parsedecode,3.3.4,Paul McGuire <ptmcg.gm+pyparsing@gmail.com>,MIT,9198133,pyparsing - Classes and methods to define and execute parsing grammars
+2026-12-05T03:06:37Z,oxint,1.0.2,,,6743,OXINT API v1 Python client · t.me/thatonearyan
+2026-12-05T03:07:52Z,owl-uml-class-diagram,0.0.2,,MIT,26626558,UML class neighbourhood diagrams from OWL/RDF
+2026-12-05T03:16:20Z,mgram-sdk,1.0.0,MGRAM <support@mgram.biz>,MIT,152708,Monetize Telegram bots with MGRAM: sponsor force-subscribe tasks and Reply Ads for aiogram 3 and python-telegram-bot

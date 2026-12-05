@@ -8,28 +8,37 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 02:19 UTC
+## Latest list — 2026-12-05 03:20 UTC
 
-New packages created between 2026-12-05 01:21 UTC and 2026-12-05 02:19 UTC.
+New packages created between 2026-12-05 02:19 UTC and 2026-12-05 03:20 UTC.
 
-[Full CSV](data/new-packages-2026-12-05T02-19-12-512404Z.csv)
+[Full CSV](data/new-packages-2026-12-05T03-20-04-299619Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-12-05 01:14:18 | [rekor-monitor-wjl9629](https://pypi.org/project/rekor-monitor-wjl9629/) | 0.1.0 | willjliu02 | 12.6 kB | Homework Assignment for NYU CS-GY 9223 Software Supply Chain Security |
-| 2026-12-05 01:25:14 | [gramscii-semantic-chapters](https://pypi.org/project/gramscii-semantic-chapters/) | 0.3.0 | Gramscii | 45.0 kB | Group document passages and search verified summaries with source traceability. |
-| 2026-12-05 01:26:38 | [tokeneff](https://pypi.org/project/tokeneff/) | 0.1.0 |  | 124.4 kB | Provider-keyed LLM tier routing (tokeneff.md) and cross-conversation file locki… |
-| 2026-12-05 01:32:39 | [lz0-dec](https://pypi.org/project/lz0-dec/) | 0.9.0 | seb3773 | 9.7 kB | Zero-dependency pure-Python reference decoder and stream inspector for LZ0 v0.1 |
-| 2026-12-05 01:36:00 | [eca-umap](https://pypi.org/project/eca-umap/) | 0.1.0 |  | 1.7 MB | UMAP layouts after umap-learn 0.6 (recursive initialization + Adam), multithrea… |
-| 2026-12-05 01:37:59 | [auth-crypto](https://pypi.org/project/auth-crypto/) | 0.1.0 | ellainng | 45.5 kB | Zero-dependency authentication and integrity primitives for Python. |
-| 2026-12-05 01:40:46 | [jax-qsgs](https://pypi.org/project/jax-qsgs/) | 0.1.0 | Piyush Pradhan <pradhanpiyush… | 121.1 kB | Multi-device JAX implementation of the LIETS-QSGS granular porous-media generat… |
-| 2026-12-05 01:41:05 | [statement-fetch](https://pypi.org/project/statement-fetch/) | 0.5.1 | benjamin-di | 111.1 kB | Zero-LLM async fetcher, structural validator, and pluggable sink runner for sta… |
-| 2026-12-05 01:45:36 | [rigol-mcp](https://pypi.org/project/rigol-mcp/) | 0.1.0 |  | 264.3 kB | MCP server for controlling Rigol oscilloscopes over USB or Ethernet |
-| 2026-12-05 01:46:33 | [ductbank-opt](https://pypi.org/project/ductbank-opt/) | 0.1.0 | ARelaxedScholar | 949.5 kB | Formally verified Neher-McGrath / IEC 60287 underground duct-bank slot and ampa… |
-| 2026-12-05 01:55:58 | [evechainbots](https://pypi.org/project/evechainbots/) | 0.0.1 | Evechain | 10.4 kB | Evechain Web4 Entity and Agent SDK |
-| 2026-12-05 01:56:36 | [hwpxrefs](https://pypi.org/project/hwpxrefs/) | 0.1.0 | Rion Hwang | 10.6 kB | Trace HWPX table values to versioned source cells, including merged and nested… |
-| 2026-12-05 01:56:36 | [sheetclaim](https://pypi.org/project/sheetclaim/) | 0.1.0 | Rion Hwang | 13.5 kB | Verify the period, scale and source cells of numeric claims against local Excel… |
-| 2026-12-05 01:56:47 | [pyfigtool](https://pypi.org/project/pyfigtool/) | 0.1.0 | Your Name <you@example.com> | 6.0 kB | A tiny CLI wrapper around pyfiglet for ASCII art text |
-| 2026-12-05 01:57:06 | [skillshuttle](https://pypi.org/project/skillshuttle/) | 1.0.0 | Albert <yxdwind@126.com> | 330.7 kB | Skillshuttle - cross-platform skill manager for 14 domestic AI agent products (… |
-| 2026-12-05 02:08:30 | [tradegate-firewall](https://pypi.org/project/tradegate-firewall/) | 0.1.0 | Harsh Kedia <harshkedia600@gm… | 235.8 kB | Deterministic pre-trade execution firewall, hash-chained audit log, and MCP ser… |
-| 2026-12-05 02:09:49 | [berea-community](https://pypi.org/project/berea-community/) | 0.1.0a1 | MRVL Technologies | 131.4 kB | Berea Core community edition: local, evidence-first static verification for sou… |
+| 2026-12-05 02:21:16 | [acu-scan](https://pypi.org/project/acu-scan/) | 1.0.0 | antEaterGabut | 78.5 kB | Sistem Inferensi Skrining Medis (CLI) berbasis Python dan SQLite |
+| 2026-12-05 02:22:16 | [mona-biodata](https://pypi.org/project/mona-biodata/) | 0.4.1 |  | 552.1 kB | A declarative package manager for biological reference data and sequencing reads |
+| 2026-12-05 02:26:50 | [survml](https://pypi.org/project/survml/) | 1.0 | Róbert Csalódi | 156.7 kB | Integrated survival analysis and machine learning: cluster-weighted Weibull mix… |
+| 2026-12-05 02:31:00 | [easy-tdx-rust](https://pypi.org/project/easy-tdx-rust/) | 0.1.0 |  | 24.2 MB | Rust core for the easy-tdx protocol, with pandas bindings |
+| 2026-12-05 02:33:26 | [solomon-sdk](https://pypi.org/project/solomon-sdk/) | 0.8.4 | "VIntercept, Inc." <support@v… | 636.5 kB | Python SDK for the Solomon Sovereign AI Security Platform by VIntercept |
+| 2026-12-05 02:33:37 | [suzent-identity](https://pypi.org/project/suzent-identity/) | 0.1.0 |  | 65.6 kB | Verify Suzent Identity: recovery phrases, attestation chains and signed device… |
+| 2026-12-05 02:33:57 | [sql-agent-mcp](https://pypi.org/project/sql-agent-mcp/) | 0.2.0 | Ignacio Duque Sandoval | 126.2 kB | An MCP server for natural-language SQL that measures whether its answers are ri… |
+| 2026-12-05 02:36:31 | [ai-context-hub](https://pypi.org/project/ai-context-hub/) | 4.6.0 | muxinyide | 122.2 kB | Personal Markdown context vault for AI agents - traceable, editable, rollback-s… |
+| 2026-12-05 02:36:49 | [outofsample](https://pypi.org/project/outofsample/) | 1.1.0 | Caleb Dame | 290.9 kB | Out-of-sample prediction wrappers for scikit-learn estimators |
+| 2026-12-05 02:39:02 | [isarith](https://pypi.org/project/isarith/) | 0.0.1 | Isarith, Inc. | 2.9 kB | Reserved for Isarith, Inc. |
+| 2026-12-05 02:39:04 | [isarithdb](https://pypi.org/project/isarithdb/) | 0.0.1 | Isarith, Inc. | 2.9 kB | Reserved for IsarithDB, by Isarith, Inc. |
+| 2026-12-05 02:41:19 | [langchain-apimart](https://pypi.org/project/langchain-apimart/) | 0.1.0 |  | 13.2 kB | APIMart chat models for LangChain Python. |
+| 2026-12-05 02:44:10 | [kernhood](https://pypi.org/project/kernhood/) | 0.0.1 |  | 2.4 kB | Kernhood — where your agents work, watched. Reserved; real CLI ships as @kernho… |
+| 2026-12-05 02:44:28 | [dex-connector-amplitude](https://pypi.org/project/dex-connector-amplitude/) | 0.2.0 |  | 106.6 kB | Amplitude connector for Dex Flows |
+| 2026-12-05 02:46:03 | [dex-connector-ashby](https://pypi.org/project/dex-connector-ashby/) | 0.2.0 |  | 163.5 kB | Ashby connector for Dex Flows |
+| 2026-12-05 02:47:32 | [dex-connector-aweber](https://pypi.org/project/dex-connector-aweber/) | 0.2.1 |  | 91.5 kB | AWeber connector for Dex Flows |
+| 2026-12-05 02:49:16 | [shopwaive](https://pypi.org/project/shopwaive/) | 1.0.1 | Shopwaive <support@shopwaive.… | 48.9 kB | The official Python SDK for the Shopwaive API 2026-11: Shopwaive balances, thei… |
+| 2026-12-05 02:57:45 | [my-agent-sdk](https://pypi.org/project/my-agent-sdk/) | 0.0.0 |  | 2.2 kB | Placeholder for the My Agent SDK. Not released yet. |
+| 2026-12-05 02:59:11 | [pymutualinfo](https://pypi.org/project/pymutualinfo/) | 0.3.0 | Caleb Dame | 83.2 kB | Fast mutual information estimation and MI-based feature selection (mRMR, CMIM,… |
+| 2026-12-05 03:02:01 | [feriados-municipais-brasil](https://pypi.org/project/feriados-municipais-brasil/) | 0.1.0 |  | 14.9 kB | Feriados municipais do Brasil por código IBGE, com a lei de cada feriado como f… |
+| 2026-12-05 03:05:20 | [ovperf-profile-generator](https://pypi.org/project/ovperf-profile-generator/) | 0.1.10 |  | 302.3 kB | Standalone Nsight capture to profile viewer bundle generator |
+| 2026-12-05 03:06:18 | [news-module-engine](https://pypi.org/project/news-module-engine/) | 1.0.1 | Devansh Bajpai | 27.9 kB | Reusable asynchronous news persistence and lifecycle package |
+| 2026-12-05 03:06:21 | [py-parsedecode](https://pypi.org/project/py-parsedecode/) | 3.3.4 | Paul McGuire <ptmcg.gm+pypars… | 9.2 MB | pyparsing - Classes and methods to define and execute parsing grammars |
+| 2026-12-05 03:06:37 | [oxint](https://pypi.org/project/oxint/) | 1.0.2 |  | 6.7 kB | OXINT API v1 Python client · t.me/thatonearyan |
+| 2026-12-05 03:07:52 | [owl-uml-class-diagram](https://pypi.org/project/owl-uml-class-diagram/) | 0.0.2 |  | 26.6 MB | UML class neighbourhood diagrams from OWL/RDF |
+| 2026-12-05 03:16:20 | [mgram-sdk](https://pypi.org/project/mgram-sdk/) | 1.0.0 | MGRAM <support@mgram.biz> | 152.7 kB | Monetize Telegram bots with MGRAM: sponsor force-subscribe tasks and Reply Ads… |
