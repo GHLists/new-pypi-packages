@@ -1,0 +1,47 @@
+created_at,package,version,author,license,size,summary
+2026-12-05T11:22:40Z,pare-ci,0.1.3,Pare,MIT AND LicenseRef-Pare-Commercial,139563,"Find and fix wasted GitHub Actions spend, priced from your real run history."
+2026-12-05T11:25:13Z,tigrbl-ops-ltap,0.4.6.dev1,,Apache-2.0,28514,Read-only lake table and snapshot operations for Tigrbl
+2026-12-05T11:27:08Z,tba-runtime-oidc-provider-logout,0.4.0.dev0,Jacob Stewart,Apache-2.0,24549,Transport-neutral OpenID Provider end-session lifecycle.
+2026-12-05T11:27:33Z,scietex.hal.signal-generator,0.1.0,Anton Bondarenko <bond.anton@gmail.com>,MIT,86440,Async HAL driver for signal generators: Uni-T UTG4162A over VXI-11 (SCPI)
+2026-12-05T11:28:40Z,pg-migration-lint,0.1.0,Anna Ermak,MIT,28739,Static analyzer that detects unsafe PostgreSQL migrations in Alembic projects
+2026-12-05T11:31:31Z,hadathana-mcp,0.2.0,Abdo Kamar,MIT,50079,MCP server over the Hadathna API: Sahih al-Bukhari hadiths and their narrators
+2026-12-05T11:34:15Z,uru-sdk,0.7.0rc2,Metallo Systems,MIT,1505180,Python client for the Uru API
+2026-12-05T11:35:32Z,ascii-arter,1.1,Danil Merkushev,,7968,A library for converting images and video into ASCII art
+2026-12-05T11:37:41Z,tba-provider-secret-hashing-pbkdf2,0.1.0.dev1,Jacob Stewart,Apache-2.0,29416,PBKDF2-SHA256 shared-secret hashing and verification for encoded legacy records.
+2026-12-05T11:41:30Z,tabwright,0.1.0,MostlyHarmless-AI,MIT,274276,"Browser session manager: windows, tab groups, tabs and extensions as a browser-neutral model"
+2026-12-05T11:44:00Z,hermes-access-cli,0.1.0,,MIT,43930,The hermes-access command: manage and validate Hermes access control.
+2026-12-05T11:44:43Z,pyplayground-cli,0.1.0,Your Name <you@example.com>,MIT,14039,A menu-driven CLI collection of five beginner-friendly Python programs.
+2026-12-05T11:45:02Z,tba-provider-security-proof-dns-domain,0.1.0,Jacob Stewart,Apache-2.0,19869,Exact DNS TXT ownership proof and CNAME target verification.
+2026-12-05T11:45:36Z,statsinference,0.1.4,Your Name,BSD-3-Clause-Clear,41084,"Maximum-likelihood fitting of univariate distributions, AIC/BIC model selection, diagnostic plots and simulation."
+2026-12-05T11:47:54Z,nox-noxen,0.12.1,,,1928927,"Native Python bindings (CPython 3.15+ abi3t, free-threaded) for Noxen validation"
+2026-12-05T11:48:04Z,ictdesigntools,0.1.0,Eron Lloyd,MIT,82379,"Calculations and reference data for ICT design: pathways, cabling, optical links and networks."
+2026-12-05T11:49:53Z,reflexlm,0.2.0,NIZAMUDHEEN_T_I <33263597+nizamudheenti@users.noreply.github.com>,Apache-2.0,191995,"Unified pretraining, continual pretraining (CPT), SFT, and reference-free post-training (SimPO/ORPO/DPO/System-1 distillation) toolkit for Small Language Models (SLMs) and fast System-1 inference."
+2026-12-05T11:52:14Z,abdullah-unknown-world,0.1.0,Abdullah Bajwa,MIT,30108,Student SDK and examples for The Unknown World autonomous exploration challenge.
+2026-12-05T11:53:18Z,okaytosend,0.1.0,,MIT,27809,The pre-send check for AI-written email. Check a marketing email against your own pages and files from the command line or from code.
+2026-12-05T11:55:03Z,usepaperpilot,0.8.2,,,38190586,High-performance pure-Rust PDF & RAG engine for Python
+2026-12-05T11:55:09Z,scietex.hal.dmm,0.1.0,Anton Bondarenko <bond.anton@gmail.com>,MIT,106728,Scietex digital multimeter HAL package
+2026-12-05T11:55:19Z,nox-cipher,1.2.0,,,1185019,"Native Python bindings (CPython 3.15+ abi3t, free-threaded) for Cipher encoding and crypto utilities"
+2026-12-05T11:56:06Z,textstats-demo-student,1.0.0,Student,MIT,8193,A lightweight English text statistics analysis package
+2026-12-05T11:57:47Z,tripverify,0.1.0,VelVet8418,Apache-2.0,136394,Verdict semantics for travel itinerary constraint checking
+2026-12-05T11:59:06Z,tedagents,0.0.0.dev1,Purple Rain Labs,,2384,Name held by Purple Rain Labs for the Ted project; working releases to follow.
+2026-12-05T11:59:08Z,tedagents-sdk,0.0.0.dev1,Purple Rain Labs,,2430,Name held by Purple Rain Labs for the Ted project; working releases to follow.
+2026-12-05T11:59:10Z,tedagents-tools,0.0.0.dev1,Purple Rain Labs,,2451,Name held by Purple Rain Labs for the Ted project; working releases to follow.
+2026-12-05T11:59:12Z,tedagents-workspace,0.0.0.dev1,Purple Rain Labs,,2500,Name held by Purple Rain Labs for the Ted project; working releases to follow.
+2026-12-05T12:03:28Z,django-websocket-peli,0.1,Antti Hautaniemi <antti.hautaniemi@me.com>,MIT,38817,Abstrakti Django/Websocket-verkkopelialusta
+2026-12-05T12:04:47Z,nox-nova,0.8.0,,,1440057,"Native Python bindings (CPython 3.15+ abi3t, free-threaded) for Nova HTTP utilities"
+2026-12-05T12:05:38Z,spiderfootplus-client,0.1.0,,Apache-2.0,20271,Python client for the Spiderfootplus REST API (spiderfootplus serve)
+2026-12-05T12:06:12Z,patchloop,0.2.0,Ayush Kumar Singh,MIT,202417,"Fix vulnerable dependencies in Python and JavaScript projects: upgrade, test, rescan, one PR."
+2026-12-05T12:07:57Z,tba-runtime-hosted-authorization-continuation,0.4.0.dev1,Jacob Stewart,Apache-2.0,29232,Issuer-bound authorization continuation through interactive account verification and enrollment.
+2026-12-05T12:08:13Z,xrechnung-pruefer,0.1.0,Nuh Taspinar,,18865,"XRechnung / ZUGFeRD (EN 16931) invoice XML validator — CLI and Python client, no dependencies"
+2026-12-05T12:08:14Z,nox-pulse,0.2.0,,,1672060,"Native Python bindings (CPython 3.15+ abi3t, free-threaded) for Pulse observability primitives"
+2026-12-05T12:11:13Z,nox-rune,2.1.0,,,1500721,"Native Python bindings (CPython 3.15+ abi3t, free-threaded) for Rune terminal & ANSI utilities"
+2026-12-05T12:11:47Z,tbterm,0.5.0,,,74261,A live terminal viewer for TensorBoard scalar metrics
+2026-12-05T12:13:26Z,tba-runtime-mfa-lifecycle,0.4.0.dev1,Jacob Stewart,Apache-2.0,32084,"Carrier-neutral multi-factor enrollment, replacement, replay protection, and step-up lifecycle."
+2026-12-05T12:15:28Z,agos-tools,1.5.0,"""AGOS (Applied General Operations & Systems)"" <apgenosys@gmail.com>",MIT,24414,"Official zero-dependency Python client SDK for AGOS (https://api.agos.tools) — 30 deterministic EU, UK & Swiss compliance, tax, VAT, accounting, and operations engines."
+2026-12-05T12:16:25Z,tigrbl-engine-iceberg,0.4.6.dev1,,Apache-2.0,28011,PyIceberg provider for Tigrbl LTAP snapshot reads
+2026-12-05T12:16:34Z,silicon-ocr,0.1.0,mattheliu,Apache-2.0 AND MIT AND BSD-3-Clause AND IJG AND Zlib,1281786,Independent Apple Silicon (ANE + GPU + CPU) PP-OCRv6 engine with RapidOCR/PaddleOCR-compatible call styles; not affiliated with RapidAI or PaddlePaddle
+2026-12-05T12:16:39Z,tba-tests-interop-jose,0.1.0,Jacob Stewart,Apache-2.0,30752,Bidirectional compact JWE interoperability tests for TbA and Swarmauri
+2026-12-05T12:18:42Z,sqlverify,0.1.0,Relational Development LLC,Apache-2.0,355134,Verify a database migration by running its views and functions on both engines over the same rows.
+2026-12-05T12:19:00Z,thingspeak-mcp,0.1.0,bai603,,4498,Add your description here
+2026-12-05T12:19:04Z,inmanta-nfv-test-api-client,2.11.0,Inmanta,Apache-2.0,40786,Sync and async python client of the nfv-test-api.
+2026-12-05T12:20:12Z,craftground-runtime-mc1112,0.1.0,,Copyright (c) 2023 All rights reserved.,321654,CraftGround Legacy Fabric mod runtime assets for Minecraft 1.11.2
