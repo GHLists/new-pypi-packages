@@ -1,0 +1,45 @@
+created_at,package,version,author,license,size,summary
+2026-12-05T17:09:56Z,boardtape,0.1.0a1,The Boardtape contributors,AGPL-3.0-or-later,855188,"Open-source archive for live performances: DJ sets, concerts, festival streams"
+2026-12-05T17:17:13Z,resource-engine-devtools,0.1.0,,Apache-2.0,383618,"Functional documentation, inspection and verification CLI for Resource Engine."
+2026-12-05T17:19:34Z,oqi-py,0.2.0,,MIT OR Apache-2.0,14314365,"Compile, run and sample OpenQASM 3 programs on state-vector, stabilizer and matrix-product-state simulators"
+2026-12-05T17:21:07Z,boardtape-sdk,0.1.0a1,The Boardtape contributors,AGPL-3.0-or-later,77588,"Plugin SDK for Boardtape, the open-source live-performance archive"
+2026-12-05T17:23:51Z,job-lens-mcp,0.1.0,,,121758,"Local job discovery, sponsorship evidence, and application tracker MCP server"
+2026-12-05T17:24:36Z,pm-center,2026.12.5.1712,,Proprietary (free to use with KDCube),40227312,"Built PM Center programs (project-viewer, knowledge, experiment), their package data and console, for Project Board clients."
+2026-12-05T17:24:49Z,tplay,0.1.0,,MIT,4734,Python API for accessing TPlay features and resources.
+2026-12-05T17:25:20Z,mcp-win-stdio-terminal,0.5.7,Mohan Kumar Indala,MIT,30169,"Windows-optimized Workspace Terminal MCP server: multi-shell execution, session-isolated workspace context, sequential steps, and bounded process lifecycle."
+2026-12-05T17:30:04Z,pyscsi-ng,0.1.0,Itamar Juwiler,MIT,147403,"Build SCSI CDBs, execute them, and parse the responses (SPC-5, SBC-4), in the spirit of scapy"
+2026-12-05T17:30:19Z,db-health-mcp,0.2.1,,MIT,40517,"An MCP server that gives your AI agent a stethoscope for MySQL (and PostgreSQL): one-call health report with a score, plus slow queries, missing indexes, fragmentation/bloat, and unused indexes."
+2026-12-05T17:31:22Z,vitogram-bot-api,1.0.0,Ali Naimi <alinaimi489@gmail.com>,,3401,کتابخانه پایتون برای ساخت ربات در پیام‌رسان ویتوگرام
+2026-12-05T17:34:43Z,channellast,0.1.0,tuan2k33,Apache-2.0,126486,"Channels-last rewrite of the ONNX ops fixed to NCHW (Conv, pools, norms...) for TensorRT: standard ops + AOT NVRTC plugins"
+2026-12-05T17:36:14Z,neuroverse,0.2.0,NEUROVERSE contributors,MIT,932057,"Read-only software repository intelligence, relationship discovery, and 3D architecture visualization."
+2026-12-05T17:36:42Z,deadweight-cli,1.0.2,DeadWeight contributors,MIT,32821,Find and clean heavy build artifacts and virtual environments across your projects.
+2026-12-05T17:38:53Z,ai-librarian,0.2.0,,MIT,395065,Two-phase library discovery index for AI coding agents: search_library + fetch_symbol_source
+2026-12-05T17:39:01Z,forersi,0.0.1,,Apache-2.0,62950892,"An RSI framework for agent teams that explore, execute, and improve through feedback."
+2026-12-05T17:41:06Z,calc-flow-studio,2026.12.6,,Apache-2.0,408107,Local web studio for building and running Calc Flow projects
+2026-12-05T17:44:06Z,plancaliber-cad,1.0.0,PlanCaliber,MIT,7051,"US imperial IRC clearance, roof pitch rafter, ANSI Z765 GLA, and AutoCAD R12 (AC1009) DXF geometry helpers from PlanCaliber."
+2026-12-05T17:46:00Z,apex-flow-web-scraper,0.13.2,Apex Flow Labs,"Business Source License 1.1 License text copyright (c) 2017 MariaDB Corporation Ab, All Rights Rese…",11307848,"Apex Flow Web Scraper: web pages, PDFs and DOCX to clean Markdown; hosted API client, MCP server and self-hosted engine. Firecrawl-compatible when you change the base URL."
+2026-12-05T17:47:36Z,tandem-kit,0.0.0,leppyoss,MIT,1652,"Reserved for Tandem, a framework for embedding agents as co-editors in any app. Not yet released."
+2026-12-05T17:51:48Z,cyclic-thermal,0.1.0,ARelaxedScholar,MIT OR Apache-2.0,869215,Formally certified IEC 60853 cyclic and transient thermal bounds for buried cables under soil uncertainty
+2026-12-05T17:53:43Z,secdiagram,0.5.0,secdiagram maintainers,MIT,1053114,"Deterministic architecture, relationship, and security analysis for polyglot repositories."
+2026-12-05T17:55:33Z,pymcms,26.12.0,Antonin Blot <antonin.blot@crick.ac.uk>,MIT,76672,Python wrapper for the MCMS API
+2026-12-05T17:57:01Z,deckkit,0.1.0,,MIT AND OFL-1.1,3069512,Declarative presentation views compiled to backend-independent scenes
+2026-12-05T17:57:16Z,orebit-geoatlas-mcp,1.0.0,Orebit,GPL-3.0-only,397265,"Local stdio MCP server for Orebit GeoAtlas: Indonesian regional geology units, with confidence flags"
+2026-12-05T17:57:19Z,pitopt,1.1.0,,AGPL-3.0-only,2431353,"Open-pit ultimate pit optimisation (maximum closure) with nested RAF shells, pushbacks, scheduling, sensitivity and DXF/CSV/Excel/PDF output"
+2026-12-05T17:58:10Z,neuronlab,0.1.1,Sina Arab Ahmadi,,13327,A small PyTorch tool for testing neuron ablation and visualizing its effect on model accuracy.
+2026-12-05T17:58:36Z,grafenodb,0.1.0,,MIT OR Apache-2.0,106033,Python client for the Grafeno graph database
+2026-12-05T18:00:35Z,distube,0.1.0,ChillatoOfficial,MIT License Copyright (c) 2020 Skick and the DisTube contributors Copyright (c) 2026 DisTube-Python…,73780,"Asynchronous Discord music framework with queues, events, filters, and yt-dlp support"
+2026-12-05T18:03:56Z,vietsvg,0.1.0,Chiêu,MIT,26849,"Vietnamese-safe finishing toolkit for AI-generated SVGs: tight auto-crop, diacritic risk scan, confirmed text fixes, render proofs."
+2026-12-05T18:06:32Z,secpol-audit,1.0.0,Anshika Lamba,MIT,494118,"Deterministic, fail-closed static and runtime security-policy auditor for QNX Neutrino 8.0"
+2026-12-05T18:06:49Z,godot-affected-checks,0.1.0,,MIT,80145,"Run only the Godot tests a change can reach: GDScript dependency graph, headless runner for plain checks, GUT and gdUnit4."
+2026-12-05T18:08:34Z,ingot-postgresql,0.1.0,Aliaksandr Karotki,Apache-2.0,17230,PostgreSQL for Ingots: the backend of ingot-sql on psycopg 3.
+2026-12-05T18:08:49Z,qphy,0.1.0,Deepu George Kurian <deepugeorgekurian@gmail.com>,MIT,25285,Numerical tools for simulating quantum dynamics on a finite dynamical toral phase space.
+2026-12-05T18:11:17Z,pyshieldnet,1.0.0,BlackShield LDA,Apache-2.0,10379533,"Python bindings for ShieldNet devices (libshieldnet-client, libshieldnet)"
+2026-12-05T18:12:27Z,ode-alfa,0.1.0.dev0,Yury Cavalcante,Apache-2.0,27121,Offline CPF and CNPJ (numeric and alphanumeric) check-digit validation
+2026-12-05T18:12:34Z,dew-lm,1.0.0,Olaverse,Apache-2.0,51646,Dew: hybrid Gated DeltaNet + attention LM architecture with the Nap thinker and doorman looping
+2026-12-05T18:13:03Z,aispendbook,0.1.0,AI Spendbook,MIT,91874,"AI Spendbook tracking SDK: attribute OpenAI, Anthropic, Google Gemini, Bedrock, Vertex, Azure OpenAI and LiteLLM token usage to customers, users and features."
+2026-12-05T18:14:27Z,pqdrill,0.3.1,Sunil Kumar Vadlamani,Apache-2.0,65576,Cryptographic chaos engineering and post-quantum migration testing
+2026-12-05T18:17:02Z,yellowmist,0.1.0,Olaverse,Apache-2.0,91013,"Tiny on-device text models for every language your users type: punctuation, language of every word, word segmentation."
+2026-12-05T18:17:19Z,omokage,0.1.0,,AGPL-3.0-only,1228005,Local image interrogation with tags and streaming captions
+2026-12-05T18:18:43Z,geodesk-gol,2.5.6,Clarisma / GeoDesk,AGPL-3.0-only,4263648,"Geo-Object Librarian: build, query and manage GeoDesk libraries of OpenStreetMap data"
+2026-12-05T18:19:36Z,skillattest,0.2.1,SkillAttest Authors,SkillAttest Source-Available License 1.0 ======================================= Copyright (c) 2026…,206345,"CI and trust layer for AI agent skills: security scanning, sandboxed functional testing, signed certificates and verifiable badges."
+2026-12-05T18:20:11Z,keycensus,0.22.0,Flavio Domingos,Apache-2.0,805128,"Cryptographic inventory (CBOM) and key-hygiene scanner for HSMs, KMSs, Vault, AD CS, certificates, TLS and SSH endpoints, with network and cloud discovery"
