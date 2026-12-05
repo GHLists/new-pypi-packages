@@ -1,0 +1,30 @@
+created_at,package,version,author,license,size,summary
+2026-12-05T08:18:36Z,nanohex,2.0.1,Ashutosh Acharya,"MIT License Copyright (c) 2026 NanoHex contributors Permission is hereby granted, free of charge, t…",19883,A lightweight palette-based image format using hexadecimal pixel indices and row-wise run-length encoding
+2026-12-05T08:21:17Z,swarmauri_metric_hausdorff,0.1.0,Jacob Stewart,Apache-2.0,21554,Symmetric Hausdorff distance on finite point sets.
+2026-12-05T08:23:43Z,swarmauri_metric_discrete_frechet,0.1.0,Jacob Stewart,Apache-2.0,28284,Order-sensitive discrete Fréchet distance on finite traces.
+2026-12-05T08:24:02Z,wow-state,1.1.0,Brian Sunter,MIT,75077,"Read, query, and archive World of Warcraft character state snapshots exported by WoWState"
+2026-12-05T08:25:42Z,wippen,0.1.0b1,,Apache-2.0,232423,A terminal coding agent harness
+2026-12-05T08:25:58Z,swarmauri_geostore_postgis,0.1.0,Jacob Stewart,Apache-2.0,20817,PostGIS-backed geographic point storage.
+2026-12-05T08:28:00Z,swarmauri_embedding_workspace,0.1.0,Jacob Stewart,Apache-2.0,22162,"Concatenated hierarchy, ordinal, and content vectors."
+2026-12-05T08:30:24Z,swarmauri_imagestore_filesystem,0.1.0,Jacob Stewart,Apache-2.0,19993,Persistent image storage through the filesystem storage adapter.
+2026-12-05T08:31:24Z,pqlock,0.1.0,Motiontic,Apache-2.0,87653,"UNAUDITED PREVIEW, not for production data until audited. PQL (Post Quantum Lock) post-quantum SDK for Python"
+2026-12-05T08:32:39Z,swarmauri_tool_signimage,0.1.0,Jacob Stewart,Apache-2.0,24749,Sign generated images and configured metadata through MediaSigner.
+2026-12-05T08:32:41Z,ordstate,1.0.0,Joaquin Bejar,MIT,1893772,"Deterministic, fixed-point order state machine for Python (backed by ordstate-core)"
+2026-12-05T08:34:48Z,swarmauri_geostore_memory,0.1.0,Jacob Stewart,Apache-2.0,19389,Reference in-memory geographic point search.
+2026-12-05T08:36:08Z,pyscribe-app,2.0.0,Tobias Würth,MIT,205537,"Record microphones and system audio, transcribe meetings on your own machine, summarize with Claude."
+2026-12-05T08:37:02Z,swarmauri_geostore_sqlite,0.1.0,Jacob Stewart,Apache-2.0,20667,Persistent geographic point storage using SQLite.
+2026-12-05T08:39:21Z,swarmauri_vectorstore_workspace,0.1.0,Jacob Stewart,Apache-2.0,22790,Workspace file revisions and source-aware vector retrieval.
+2026-12-05T08:39:51Z,deskew-sdk,0.1.0,Deskew,MIT,83969,Official Python SDK for the Deskew document extraction API.
+2026-12-05T08:42:03Z,swarmauri_toolkit_image,0.1.0,Jacob Stewart,Apache-2.0,21000,Compose image generation and enforce the configured signing policy.
+2026-12-05T08:44:25Z,swarmauri_agent_image_tool,0.1.0,Jacob Stewart,Apache-2.0,22345,Generate and sign images through an SDK tool-step model.
+2026-12-05T08:45:19Z,onlinewebdirectory-site,1.0.0,Online Web Directory,MIT,45549,"Connect a Python site to Online Web Directory: see whether AI agents can get in, confirm your free listing, and count the AI agents that request your pages."
+2026-12-05T08:47:15Z,swarmauri_agent_image_skill,0.1.0,Jacob Stewart,Apache-2.0,21145,Select packaged image generation and signing skills and run their tools.
+2026-12-05T08:48:41Z,amberlib,0.1.0,Anibal Angulo,MIT,145810,Model-agnostic GPU daemon (amberd) and continual compiler CLI (amber) for coding agents optimizing custom LLM inference engines
+2026-12-05T08:52:02Z,MC-UUID-WMCL,0.3.0,s12af,,4930,Minecraft 离线 UUID 生成库
+2026-12-05T08:54:27Z,feedtricheck-scanner-mcp,1.0.0,无穷之外科技 <waveletbobo@gmail.com>,Proprietary,177185,"FeedTriCheck Scanner MCP server: scan Shopify/WooCommerce stores for AI-search readiness (structured data, GTIN, price/stock consistency)."
+2026-12-05T08:54:50Z,ratifypoint,3.0.4,RatifyPoint,Apache-2.0,151064,One knowledge base for a project and every AI coding agent that works on it.
+2026-12-05T08:58:25Z,orderbook-py,0.16.0,Joaquin Bejar <jb@taunais.com>,MIT,3283994,"High-performance, lock-free limit order book for Python (backed by OrderBook-rs)"
+2026-12-05T08:59:05Z,brain-recall,0.3.0,Haitao Zheng,MIT,72740,"Long memory, short context: redacted search over every coding agent's past sessions and memory files"
+2026-12-05T09:06:00Z,certdiag,2.7.3,ihadimh,MIT,251869,Windows code-signing and certificate-chain diagnostics: turn Authenticode errors into actionable root causes
+2026-12-05T09:11:55Z,lensbench-mcp,0.4.0,OpticChat <support@optic.chat>,MIT,17562,"MCP server launcher for LensBench: text-first optical lens design, Zemax .zmx interoperability, ray tracing, tolerancing and optimization (Windows 10/11 x64)."
+2026-12-05T09:14:23Z,bytelog,0.1.0,nichtnichtjemand,MIT,6990,A lightweight logging library.
