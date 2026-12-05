@@ -8,53 +8,49 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 19:19 UTC
+## Latest list — 2026-12-05 20:19 UTC
 
-New packages created between 2026-12-05 18:21 UTC and 2026-12-05 19:19 UTC.
+New packages created between 2026-12-05 19:19 UTC and 2026-12-05 20:19 UTC.
 
-[Full CSV](data/new-packages-2026-12-05T19-19-00-338322Z.csv)
+[Full CSV](data/new-packages-2026-12-05T20-19-03-896708Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-12-05 18:22:35 | [codev-mcp](https://pypi.org/project/codev-mcp/) | 0.1.0 | The CodeV-mcp Authors | 224.1 kB | codev-mcp for CODE V: an unofficial MCP server that drives your licensed CODE V… |
-| 2026-12-05 18:23:08 | [sdd-scaffolder](https://pypi.org/project/sdd-scaffolder/) | 1.1.0 | Kniball4726 | 88.9 kB | Automatización en Python para generar, extender y auditar proyectos de Spec-Dri… |
-| 2026-12-05 18:23:47 | [supermemory-livekit](https://pypi.org/project/supermemory-livekit/) | 0.2.0 | Supermemory <support@supermem… | 32.5 kB | Supermemory integration for LiveKit Agents — persistent memory for voice AI |
-| 2026-12-05 18:23:54 | [IndiaTradeCost](https://pypi.org/project/IndiaTradeCost/) | 0.1.0 | HERCULES | 73.7 kB | What a trade really costs on the Indian market: published charges, plus a sprea… |
-| 2026-12-05 18:25:56 | [rastas](https://pypi.org/project/rastas/) | 0.1.0 | Marko Rastas | 11.2 kB | A tiny, zero-dependency ASCII thrush (rastas) that speaks your messages in the… |
-| 2026-12-05 18:26:02 | [costmap](https://pypi.org/project/costmap/) | 0.1.0 | Yash Lohade <yashlohade2502@g… | 83.2 kB | Per-endpoint cloud cost attribution. Map every dollar of your cloud bill back t… |
-| 2026-12-05 18:26:52 | [verdict-mobile](https://pypi.org/project/verdict-mobile/) | 0.1.0 | Divy Dwivedi | 241.2 kB | Agentic mobile testing platform for Android and iOS |
-| 2026-12-05 18:28:28 | [holddown](https://pypi.org/project/holddown/) | 0.18.0 |  | 224.1 kB | A deterministic change firewall between AI agents and network devices |
-| 2026-12-05 18:28:37 | [vyra-code](https://pypi.org/project/vyra-code/) | 0.2.40 |  | 196.8 kB | Vyra Code: assistente de IA no terminal (Termux, Linux, macOS e Windows) (chat… |
-| 2026-12-05 18:31:08 | [flexiznam](https://pypi.org/project/flexiznam/) | 26.12.0 | Znamenskiy lab <antonin.blot@… | 261.6 kB | Handle Znamenskiy lab database |
-| 2026-12-05 18:33:51 | [langchain-feedmcp](https://pypi.org/project/langchain-feedmcp/) | 0.1.0 | FeedMCP <support@feedmcp.com> | 135.7 kB | LangChain & LangGraph tools for FeedMCP: public social media, creator marketing… |
-| 2026-12-05 18:36:11 | [sqlite3ttl](https://pypi.org/project/sqlite3ttl/) | 0.2.0 | Grant Jenks | 452.0 kB | Automatic row expiration for ordinary SQLite tables |
-| 2026-12-05 18:39:13 | [dexsect](https://pypi.org/project/dexsect/) | 4.1.0 | 0xMohammad (Al-Azzi) | 368.0 kB | Cross-Platform Android APK/Bundle Unpacking, Catalog-Driven Static Inspection &… |
-| 2026-12-05 18:42:24 | [flpit-stoop](https://pypi.org/project/flpit-stoop/) | 0.1.0 |  | 162.2 kB | FastAPI-style web framework on the flpit Task runtime, served by Granian with l… |
-| 2026-12-05 18:42:26 | [uiautomator2-manina](https://pypi.org/project/uiautomator2-manina/) | 0.1.0 | Manina AI | 18.2 kB | Find and tap Android elements in uiautomator2 by describing them in plain langu… |
-| 2026-12-05 18:43:20 | [bangla-tools-mcp](https://pypi.org/project/bangla-tools-mcp/) | 0.1.0 | Mohammed Hossain | 15.6 kB | MCP server with Bangla tools for AI assistants: number words, Bangladeshi Bangl… |
-| 2026-12-05 18:43:23 | [exitproof](https://pypi.org/project/exitproof/) | 0.3.0 |  | 33.0 kB | Receipts for test runs: your coding agent can't say 'all tests pass' unless the… |
-| 2026-12-05 18:46:50 | [feedmcp-mcp](https://pypi.org/project/feedmcp-mcp/) | 0.1.1 | FeedMCP <support@feedmcp.com> | 12.8 kB | FeedMCP stdio MCP bridge for Claude Desktop, Cursor, Cherry Studio, Cline, Wind… |
-| 2026-12-05 18:47:01 | [tree-sitter-sql-polyglot-dialect-athena](https://pypi.org/project/tree-sitter-sql-polyglot-dialect-athena/) | 0.0.1 |  | 1.2 kB | Name reservation. Internal component of tree-sitter-sql-polyglot; do not instal… |
-| 2026-12-05 18:47:02 | [tree-sitter-sql-polyglot-dialect-bigquery](https://pypi.org/project/tree-sitter-sql-polyglot-dialect-bigquery/) | 0.0.1 |  | 1.2 kB | Name reservation. Internal component of tree-sitter-sql-polyglot; do not instal… |
-| 2026-12-05 18:47:04 | [tree-sitter-sql-polyglot-dialect-clickhouse](https://pypi.org/project/tree-sitter-sql-polyglot-dialect-clickhouse/) | 0.0.1 |  | 1.2 kB | Name reservation. Internal component of tree-sitter-sql-polyglot; do not instal… |
-| 2026-12-05 18:47:06 | [tree-sitter-sql-polyglot-dialect-cockroachdb](https://pypi.org/project/tree-sitter-sql-polyglot-dialect-cockroachdb/) | 0.0.1 |  | 1.2 kB | Name reservation. Internal component of tree-sitter-sql-polyglot; do not instal… |
-| 2026-12-05 18:47:33 | [ketab-ocr](https://pypi.org/project/ketab-ocr/) | 1.0.0 | iw4p | 132.6 kB | Fast, accurate OCR for printed Persian text lines (ONNX, CPU) |
-| 2026-12-05 18:47:42 | [mocklet-pytest](https://pypi.org/project/mocklet-pytest/) | 0.1.0 |  | 14.7 kB | HAR replay and response-drift assertions for pytest |
-| 2026-12-05 18:48:47 | [hsmmkit](https://pypi.org/project/hsmmkit/) | 0.5.0 | hsmmkit contributors | 2.1 MB | Domain-neutral JAX framework for hidden semi-Markov models: regime detection, d… |
-| 2026-12-05 18:50:55 | [shuup2](https://pypi.org/project/shuup2/) | 3.2.27 | "Shuup Commerce Inc." <shuup@… | 55.4 MB | E-Commerce Platform |
-| 2026-12-05 18:51:03 | [cloudsprite](https://pypi.org/project/cloudsprite/) | 0.11.0 | CloudSprite <support@cloudspr… | 360.6 kB | CloudSprite Python SDK — programmatic access to RF & T&M data |
-| 2026-12-05 18:52:01 | [lobsta](https://pypi.org/project/lobsta/) | 0.3.0 |  | 98.0 kB | Your own AI assistant on Telegram, with any OpenAI-compatible model: web search… |
-| 2026-12-05 18:52:01 | [range-curate](https://pypi.org/project/range-curate/) | 0.1.0a29 | Brian Ferrell | 31.2 MB | Label text with include and exclude phrase rules, with Python and Arrow inputs. |
-| 2026-12-05 18:52:55 | [texwatch](https://pypi.org/project/texwatch/) | 1.0.2 | Arif | 42.8 kB | Terminal-based Overleaf-like LaTeX watcher: recompiles pdflatex on file change… |
-| 2026-12-05 18:53:01 | [saatpilot-botanical-synonyms](https://pypi.org/project/saatpilot-botanical-synonyms/) | 1.0.0 | "SaatPilot (Steffen Bauer)" <… | 335.3 kB | Botanical synonyms (Catalogue of Life) and English common names (GBIF) for scie… |
-| 2026-12-05 18:56:03 | [knuckles-cli](https://pypi.org/project/knuckles-cli/) | 0.2.0 | Garrett Sooter <garrett.soote… | 64.3 kB | Operator CLI for the Knuckles identity service |
-| 2026-12-05 18:56:12 | [hive-metastore-mcp](https://pypi.org/project/hive-metastore-mcp/) | 0.1.0 | Mahendran Vasagam <mahendran.… | 457.4 kB | A read-only MCP server for the Apache Hive Metastore (HMS), the catalog behind… |
-| 2026-12-05 18:57:38 | [lattice-grid](https://pypi.org/project/lattice-grid/) | 0.1.0 | Joe Gaudet <joe@joegaudet.com> | 2.3 MB | The Lattice grid wire protocol for Python servers: a parser, a SQLAlchemy query… |
-| 2026-12-05 18:58:23 | [knuckles-mcp](https://pypi.org/project/knuckles-mcp/) | 0.1.0 | Garrett Sooter <garrett.soote… | 33.6 kB | MCP server that lets coding agents set up Knuckles sign-in |
-| 2026-12-05 18:58:33 | [ovos-skill-hygge](https://pypi.org/project/ovos-skill-hygge/) | 0.1.0a2 | emkay-voice | 878.1 kB | Hygge on the screen when nothing else is going on: xfishtank's fish, a candle,… |
-| 2026-12-05 19:05:42 | [garmin-athlete-mcp](https://pypi.org/project/garmin-athlete-mcp/) | 0.1.0 |  | 88.7 kB | MCP server for your Garmin data plus the training science Garmin's API leaves o… |
-| 2026-12-05 19:06:10 | [minimal-agent-harness](https://pypi.org/project/minimal-agent-harness/) | 0.1.0 |  | 12.2 kB | Run one model-guided task with a local shell tool. |
-| 2026-12-05 19:08:04 | [public-ai-python](https://pypi.org/project/public-ai-python/) | 0.0.86 | CodyTVWeber | 3.6 kB | Download the public AI pack |
-| 2026-12-05 19:12:00 | [pypldamixture](https://pypi.org/project/pypldamixture/) | 0.1.3 | Jiaming Zhang | 148.0 kB | Python port of pldamixture: A mixture modeling framework for secondary analysis… |
-| 2026-12-05 19:12:08 | [msimkins-fabric-deployer](https://pypi.org/project/msimkins-fabric-deployer/) | 0.1.0 |  | 233.2 kB | Reusable Fabric deployment tasks for Django-style applications |
-| 2026-12-05 19:13:21 | [pinga](https://pypi.org/project/pinga/) | 0.0.0 | Pinga <dev@pinga.api.br> | 1.8 kB | SDK oficial do Pinga — API de email transacional (pinga.api.br) |
+| 2026-12-05 19:18:59 | [bilarem](https://pypi.org/project/bilarem/) | 0.5.0 |  | 5.4 MB | Redispatch 2.0 lost energy (Ausfallarbeit) after BilAReM (BNetzA BK6-23-241), e… |
+| 2026-12-05 19:23:22 | [petri-decide](https://pypi.org/project/petri-decide/) | 0.6.1 | Benyamine Mazouni <bmazouni@b… | 724.9 kB | Verifiable agent orchestration: Petri-net control flow proven before execution,… |
+| 2026-12-05 19:27:07 | [OmniDBMS](https://pypi.org/project/OmniDBMS/) | 0.3.0 | SamWorks Studios | 51.6 kB | A Python database toolkit with pluggable web services, database handlers, and R… |
+| 2026-12-05 19:31:52 | [currens](https://pypi.org/project/currens/) | 0.1.0 | Nikos Paximadakis | 66.4 kB | A local SQLite cache of official ECB and Riksbank exchange rates, used in-proce… |
+| 2026-12-05 19:32:03 | [mikeian](https://pypi.org/project/mikeian/) | 0.1.2 |  | 673.2 kB | Deterministic, budgeted orchestration for AI-assisted software migrations |
+| 2026-12-05 19:32:31 | [diff-renewal-network](https://pypi.org/project/diff-renewal-network/) | 1.0.1 | Aurélien Pélissier | 142.4 kB | Differentiable Renewal Networks: exact marked-race compilation, sensitivity-awa… |
+| 2026-12-05 19:34:33 | [streamcast-watch](https://pypi.org/project/streamcast-watch/) | 0.33.0 | Nico Bautista Hobin | 152.5 kB | Alert on rules over streamcast streams: a subscriber that keeps a bounded cache… |
+| 2026-12-05 19:34:39 | [missr](https://pypi.org/project/missr/) | 2.1.0 | Noah William Trelawny Hellen… | 1.7 MB | Test missing data mechanisms (MCAR, MAR, MNAR) with plain-English verdicts. |
+| 2026-12-05 19:35:17 | [dex-connector-basecamp](https://pypi.org/project/dex-connector-basecamp/) | 0.1.0 |  | 90.3 kB | Basecamp connector for Dex Flows |
+| 2026-12-05 19:39:18 | [tinyzpii](https://pypi.org/project/tinyzpii/) | 0.1.1 | Carlo Moro | 16.5 MB | Blazing-fast, GPU-free, tokenizer-free PII detection and redaction (EN + PT-BR)… |
+| 2026-12-05 19:41:45 | [talk-notes](https://pypi.org/project/talk-notes/) | 0.1.0 | Manuel Carullo | 197.8 kB | Turn a recorded tech talk into a transcript aligned with its slides, plus an LL… |
+| 2026-12-05 19:44:56 | [data-finder-specs-sql-oracle](https://pypi.org/project/data-finder-specs-sql-oracle/) | 0.1.25 |  | 68.5 kB | The SQL that data-finder sends to Oracle for each of its specs, and the DDL of… |
+| 2026-12-05 19:44:57 | [data-finder-specs-sql-spark](https://pypi.org/project/data-finder-specs-sql-spark/) | 0.1.25 |  | 65.6 kB | The SQL that data-finder sends to Spark for each of its specs, and the DDL of i… |
+| 2026-12-05 19:44:58 | [data-finder-specs-sql-postgres](https://pypi.org/project/data-finder-specs-sql-postgres/) | 0.1.25 |  | 66.7 kB | The SQL that data-finder sends to PostgreSQL for each of its specs, and the DDL… |
+| 2026-12-05 19:44:59 | [data-finder-specs-sql-duckdb](https://pypi.org/project/data-finder-specs-sql-duckdb/) | 0.1.25 |  | 65.6 kB | The SQL that data-finder sends to DuckDB for each of its specs, and the DDL of… |
+| 2026-12-05 19:45:51 | [mpi-theme](https://pypi.org/project/mpi-theme/) | 0.2.0 |  | 1.2 MB | Shared MPI presentation assets and renderer adapters |
+| 2026-12-05 19:46:34 | [pytest-uv](https://pypi.org/project/pytest-uv/) | 0.1.0 | Jiri Kuncar <jiri.kuncar@gmai… | 113.8 kB | Multi-version Python testing with uv and pytest-xdist |
+| 2026-12-05 19:47:09 | [speechplotlib](https://pypi.org/project/speechplotlib/) | 0.1.0 | Sugumar S <ssugumar2001@gmail… | 125.6 kB | Screen-reader-friendly text descriptions of data science charts, computed from… |
+| 2026-12-05 19:49:42 | [pipecat-bodhan-tts](https://pypi.org/project/pipecat-bodhan-tts/) | 0.1.0 | Shridhar7-8 <shridharkur@gmai… | 187.7 kB | Bodhan AI text-to-speech (indic-speak) service for Pipecat |
+| 2026-12-05 19:51:43 | [largeload-screen](https://pypi.org/project/largeload-screen/) | 0.1.0 | Shaibu Ibrahim, P.E. | 199.4 kB | Interconnection screening for large loads such as data centers: site strength,… |
+| 2026-12-05 19:53:13 | [codebaton](https://pypi.org/project/codebaton/) | 0.1.0 | aaajjjj | 130.7 kB | Keep coding when an AI agent hits its usage limit: opens the real Claude Code,… |
+| 2026-12-05 19:54:43 | [data-finder-specs-sql-clickhouse](https://pypi.org/project/data-finder-specs-sql-clickhouse/) | 0.1.25 |  | 67.7 kB | The SQL that data-finder sends to ClickHouse for each of its specs, and the DDL… |
+| 2026-12-05 19:55:53 | [mekia-connect](https://pypi.org/project/mekia-connect/) | 1.1.0a1 | Metakron Labs | 1.5 MB | MEKIA Connect — Cerebro Local/Híbrido (Escudo Políglota 11 lenguajes + MCP + Pr… |
+| 2026-12-05 19:56:47 | [pyrefman](https://pypi.org/project/pyrefman/) | 0.1.0a1 |  | 74.9 kB | Reference management as a Python library |
+| 2026-12-05 19:56:54 | [pyrefman-crossref](https://pypi.org/project/pyrefman-crossref/) | 0.1.0a1 |  | 10.3 kB | Crossref resolver plugin for pyrefman |
+| 2026-12-05 19:57:03 | [disksage](https://pypi.org/project/disksage/) | 0.2.1 | Ekaansh Jain | 127.1 kB | Developer disk cleaner for macOS that explains every folder it finds and never… |
+| 2026-12-05 20:00:26 | [modelsys](https://pypi.org/project/modelsys/) | 0.0.1 |  | 10.6 kB | ModelSys |
+| 2026-12-05 20:00:30 | [crypto-fx-converter](https://pypi.org/project/crypto-fx-converter/) | 1.0.0 | HoldWins | 13.8 kB | Zero-dependency Decimal calculator for crypto-to-fiat (USD/EUR/GBP/CNY) convers… |
+| 2026-12-05 20:05:35 | [scadtest](https://pypi.org/project/scadtest/) | 0.1.0 |  | 73.7 kB | A native test framework for OpenSCAD: values, expected failures and measured ge… |
+| 2026-12-05 20:07:08 | [compress-template](https://pypi.org/project/compress-template/) | 0.4.6 | Jonathan Hartley | 9.4 kB | Cross-platform colored terminal text |
+| 2026-12-05 20:07:25 | [sabis](https://pypi.org/project/sabis/) | 0.0.1 |  | 75.1 kB | A Python SDK for interacting with the SABIS Digital Platform. |
+| 2026-12-05 20:09:33 | [pipecat-bodhan-stt](https://pypi.org/project/pipecat-bodhan-stt/) | 0.1.0 | Shridhar7-8 <shridharkur@gmai… | 262.6 kB | Bodhan AI speech-to-text (indic-transcribe) service for Pipecat |
+| 2026-12-05 20:11:10 | [memdyn](https://pypi.org/project/memdyn/) | 0.1.0 | Aurélien Pélissier <aurelien.… | 225.5 kB | MemDyn (Memory-augmented Dynamics): continuous-time interacting network dynamic… |
+| 2026-12-05 20:12:54 | [merge-vscode-cspell-words](https://pypi.org/project/merge-vscode-cspell-words/) | 0.1.0 | Brett Tolbert <bretttolbert@g… | 13.4 kB | Merge cSpell words from VS Code settings files |
+| 2026-12-05 20:14:07 | [mufold](https://pypi.org/project/mufold/) | 0.1.0 | Revanta | 2.3 MB | Biomolecular structure prediction, co-folding, protein design, affinity scoring… |
+| 2026-12-05 20:17:02 | [bazaar-ti](https://pypi.org/project/bazaar-ti/) | 0.1.0 | Marc R. | 155.9 kB | Full async/sync client and CLI for the abuse.ch APIs (MalwareBazaar, URLhaus, T… |
+| 2026-12-05 20:17:18 | [taptype](https://pypi.org/project/taptype/) | 1.2.0 | taptype | 290.9 kB | Terminal typing dojo (LEARN) & minimal speed test (PRACTICE) with zero runtime… |
+| 2026-12-05 20:17:48 | [permissionn-sdk](https://pypi.org/project/permissionn-sdk/) | 2.9.0 | Permissionn | 100.2 kB | Permissionn SDK: verify AI agents and the permissions people give them, and act… |
