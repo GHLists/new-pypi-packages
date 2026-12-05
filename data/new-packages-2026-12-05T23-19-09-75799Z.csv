@@ -1,0 +1,45 @@
+created_at,package,version,author,license,size,summary
+2026-12-05T22:06:55Z,ovos-adventure-plugin-sunken-ship,0.1.0a2,emkay-voice,GPL-3.0-or-later,353752,"The sunken ship: a voice adventure for ovos-skill-adventure - trapped in a wreck, find a way out. Based on Åke Forslund's Underwater Adventure. Made for Emkay."
+2026-12-05T22:12:53Z,maracluster,1.5.1,,Apache-2.0,9381722,MaRaCluster: fragment rarity metric for clustering fragment spectra in shotgun proteomics (command line program)
+2026-12-05T22:20:36Z,simplesolver,1.0.0,offtheshore,Apache-2.0,8405,"lightweight, local, reCaptcha solver"
+2026-12-05T22:24:35Z,workflowmd,0.1.0,Ryan Barker,MIT,19133,Generate docs with examples for GitHub reusable workflows
+2026-12-05T22:24:43Z,visual-access-contract,0.2.1,,Apache-2.0,63154,CI checks for role-specific visibility of synthetic data
+2026-12-05T22:26:11Z,ridgehop,0.1.0,Joaquín Cuevas,MIT,56667,"Will your LoRa link reach? If not, where to hop. MCP server with real terrain (Copernicus GLO-30) and ITM."
+2026-12-05T22:30:29Z,pauth-sdk,0.1.0,,MIT,20277,"Verify pAuth tokens, sign users in from server-rendered apps, and call pAuth's management API."
+2026-12-05T22:32:23Z,rb5189_sscs_assignment,0.1.2,Bezbakri,MIT,13968,Assignment work for NYU CS-GY 9223
+2026-12-05T22:33:03Z,fast-text-splitter,0.1.0,aarav-agarwal331,MIT,21665706,"Drop-in C++ replacement for LangChain's RecursiveCharacterTextSplitter. Same chunks, much faster."
+2026-12-05T22:33:18Z,kontiki-observer,0.2.0,Kontiki contributors,Apache-2.0,17074,Kontiki service: mesh readings and notes.
+2026-12-05T22:33:46Z,firstlight,0.1.0,,Apache-2.0 AND CC-BY-4.0,233630,Check a compiled looped model in two iterations.
+2026-12-05T22:34:57Z,flexibility,0.6.0,hupe1980,MIT OR Apache-2.0,24666530,"Grid flexibility as exact, replayable arithmetic: limits, baselines, UFTP-exact settlement with verifiable receipts, and UFTP, OpenADR 3 and S2 messages"
+2026-12-05T22:34:57Z,gotsimplified,0.1.0,Got Simplified LLC,Apache-2.0,67944,"Python client for Got Simplified: notes, files, data lake, ML and graphs. Ask in plain words with your own model, see every step, and approve every change."
+2026-12-05T22:35:39Z,pySigma-backend-athena,0.2.0,Neil Smith,MIT,28903,pySigma athena backend
+2026-12-05T22:36:01Z,celltwin,0.3.0,CellTwin contributors,MIT,3525144,Calibrated lithium-ion battery equivalent-circuit models from experimental cycling data.
+2026-12-05T22:37:28Z,magimoire,0.3.0,,,1379197,Magimoire: Composable Agent Runtime by Magitech
+2026-12-05T22:37:58Z,magiplace,0.1.1,,,118131,NiceGUI Web and Desktop hosts for Magimoire
+2026-12-05T22:37:58Z,magirunes,0.3.0,Magitech <dev@magitech.ai>,,896532,Official portable components and marketplace catalog for Magimoire
+2026-12-05T22:39:16Z,sapyl,0.6.0,"Leonardo Nogueira Aucar, Renata Aquino, Fernanda Moura",AGPL-3.0-only,382262,SAPyL: Raspador do Sistema de Apoio Legislativo
+2026-12-05T22:41:20Z,quantatlas,0.2.0,Quant Atlas,BSD-3-Clause,29613,QuantAtlas regression and forecasting library featuring Consona
+2026-12-05T22:42:16Z,lumoz-utils,0.1.0,,,247798,Shared Python utilities for Lumoz
+2026-12-05T22:44:08Z,usbguard-mcp,0.1.0,0x5t4l1n,MIT,1852047,Intelligent USB security through the Model Context Protocol.
+2026-12-05T22:44:43Z,ndxl,1.0.7,Ethan Codron,GPL-3.0-or-later,784989,Python wrapper package for Network Dynamics eXperimentation Library
+2026-12-05T22:48:15Z,agent-skills-fw-ip,0.1.0,Matthew Ballance,Apache-2.0,78021,"Agent skills for onboarding Verilog IP into Featherweight-IP: fw-hdl implementation, software model, PSS verification and PPA characterization"
+2026-12-05T22:48:48Z,openanonymizer,0.1.0,,BUSL-1.1 AND LGPL-2.1-or-later,34342516,Rules-first PII detection and redaction (Rust engine)
+2026-12-05T22:48:59Z,rusty-lang,0.1.0,mohtasham-kali,MIT,2809617,"Rusty hybrid programming language CLI, runtime, and Python import hook (*.rusty)"
+2026-12-05T22:49:55Z,sscs-assignment1,0.1.2,ghuang2222,,13171,
+2026-12-05T22:52:42Z,pySigma-backend-tenzir,0.1.0,Hendrik Baecker,MIT,30314,pySigma tenzir backend
+2026-12-05T22:53:21Z,crossdep-audit,0.3.0,ProTechSean,MIT,33754,Cross-platform dependency auditor: scans manifests and lockfiles for known vulnerabilities and outdated libraries
+2026-12-05T22:54:15Z,parse-rtf,0.1.0,wispsy,MIT,22312,"Bounded, source-aware Rich Text Format parsing for Python"
+2026-12-05T22:55:23Z,prettynb-tui,0.1.0a1,,MIT,13695,Terminal workbench alpha for Pretty Notebook
+2026-12-05T22:55:52Z,evalvcr,0.1.1,evalvcr contributors,MIT,74371,Local-first AI-agent & MCP evaluation and deterministic VCR cassette testing suite
+2026-12-05T22:56:12Z,extrafemi-seal,0.1.1,,MIT,20157,"Check seals made by Seal, certificates, batch receipts and transparency log checkpoints."
+2026-12-05T22:56:48Z,semantic-context-engine,0.3.0a1,Thallys Soares,Apache-2.0,349129,Reusable semantic context catalogs for data applications and AI agents
+2026-12-05T22:58:53Z,pySigma-pipeline-ossem,0.1.0,Thomas Patzke,LGPL-3.0-only,9140,pySigma OSSEM pipeline
+2026-12-05T22:59:15Z,curgen,0.4.0rc1,,Apache-2.0,1567302,Synthetic AWS Cost and Usage Report generator for FinOps/cost-tooling development and testing
+2026-12-05T23:02:32Z,fast-chat-server,0.1.0,,Apache-2.0,484343,"A Matrix homeserver packaged as a mountable FastAPI sub-application, with Pydantic AI agents."
+2026-12-05T23:06:50Z,anyconv,0.1.0,,MIT,41350,Convert between almost any file formats with one function call or command.
+2026-12-05T23:06:57Z,mowave,0.0.1,MOWAVE TECNOLOGIA LTDA,MIT,1741,"Reserved name for MoWave, the official client is coming soon"
+2026-12-05T23:06:58Z,mowaveone,0.0.1,MOWAVE TECNOLOGIA LTDA,MIT,1766,"Reserved name for MoWave, the official client is coming soon"
+2026-12-05T23:15:06Z,ovos-adventure-plugin-colossal-cave,0.1.0a1,emkay-voice,BSD-2-Clause,327998,"Colossal Cave: the first text adventure of them all, by Will Crowther and Don Woods, as a voice adventure for ovos-skill-adventure - with pictures and music. Made for Emkay."
+2026-12-05T23:15:17Z,ovos-adventure-plugin-emkay-in-space,0.1.0a1,emkay-voice,Apache-2.0,310834,"Emkay in space: a voice adventure for ovos-skill-adventure - wake up alone on a spaceship whose computer will not let you leave, and find Emkay. Made for Emkay."
+2026-12-05T23:15:20Z,ovos-adventure-plugin-cloak-of-darkness,0.1.0a1,emkay-voice,Apache-2.0,178871,"Cloak of Darkness: the classic little adventure in an opera house, for ovos-skill-adventure - and an example to make your own from. After Roger Firth. Made for Emkay."
+2026-12-05T23:15:39Z,airflow-provider-coalesce,0.1.0,Kyle Taylor,Apache-2.0,65109,Community Apache Airflow provider for Coalesce: start Coalesce jobs and report the Snowflake tables they build to OpenLineage.
