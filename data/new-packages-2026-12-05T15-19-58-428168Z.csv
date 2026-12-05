@@ -1,0 +1,64 @@
+created_at,package,version,author,license,size,summary
+2026-12-05T14:23:05Z,depz-camera-metadata-codec,0.3.0,DEPZ,LicenseRef-Proprietary,3130752,"DEPZ camera metadata codec (depzcal): the camera's name and the calibration stored in its flash, and the read procedures of base calibrations and corrections. Used by the DEPZ Camera SDK's reference…"
+2026-12-05T14:23:12Z,depz-camera-sdk-base,0.3.0,DEPZ,LicenseRef-Proprietary,63466915,"DEPZ Camera SDK, the base: capture from DEPZ stereo / mono cameras, the calibration and rectification, online recalibration, MKV recording and replay, the pipeline. Models and engines: depz-camera-sd…"
+2026-12-05T14:23:52Z,flashtraj,0.1.0,,MIT,11495093,"High-performance, crash-safe, asynchronous binary MD trajectory storage engine"
+2026-12-05T14:24:06Z,depz-camera-tools,0.3.0,DEPZ,LicenseRef-Proprietary,14941774,"DEPZ camera tools: calibration from a board, firmware update (depzflash), calibration writers, recording migration. Compiled; used by the DEPZ Camera Viewer and the production program."
+2026-12-05T14:26:25Z,depz-camera-sdk-inference,0.3.0,DEPZ,LicenseRef-Proprietary,30421240,"DEPZ Camera SDK, inference: the model catalog and downloads, the inference engines (ONNX Runtime, OpenVINO, TensorRT, RKNN, MNN) and what this computer runs."
+2026-12-05T14:27:17Z,depz-camera-sdk-depth,0.3.0,DEPZ,LicenseRef-Proprietary,9375809,"DEPZ Camera SDK, depth: the depth models (stereo networks, monocular depth, the classical SGBM and StereoBM), DepthStage, the region of interest, the filters and the post-processing."
+2026-12-05T14:27:44Z,ovos-PHAL-plugin-media-output,0.1.0a1,emkay-voice,Apache-2.0,59118,"OpenVoiceOS PHAL plugin: the house's speakers, room by room - ""play it in the living room"" on a Chromecast, a DLNA renderer, a Snapcast group or a Home Assistant media player, behind one bus contract"
+2026-12-05T14:27:50Z,ovos-media-output-plugin-cast,0.1.0a1,emkay-voice,Apache-2.0,27510,"Chromecasts and DLNA renderers as the house's speakers for OpenVoiceOS (ovos-PHAL-plugin-media-output): found on the network, ""play it in the living room"""
+2026-12-05T14:28:11Z,ovos-media-output-plugin-snapcast,0.1.0a1,emkay-voice,Apache-2.0,20907,"A Snapcast server's groups as the house's speakers for OpenVoiceOS (ovos-PHAL-plugin-media-output): ""play it in the kitchen"", in sync in one room or many"
+2026-12-05T14:31:15Z,superslice,0.1.0,,MIT,66949,Official Python library for the Superslice API
+2026-12-05T14:31:28Z,dobby-subagent-mcp,0.2.0,Avery Levitt,MIT,825073,Local stdio MCP server that delegates scoped tasks to Codex or Gemini (Antigravity) worker subagents
+2026-12-05T14:31:40Z,freescraperapi,0.1.0,Seongil Park,MIT,457307,"One router for the free tiers of web extract, search and social data APIs: CLI, HTTP API, MCP server and Python SDK."
+2026-12-05T14:32:27Z,paper2agent-lolalign-mcp,0.1.0,Paper2Agent (packager),GPL-3.0-only,62019,"Unofficial MCP server wrapper for LoL-align (Foldseek) protein structure alignment, packaged by Paper2Agent"
+2026-12-05T14:34:03Z,innernet-agent-sdk,1.0.0rc13,,,15254,"Client-encrypted data exchange, memory, approvals and proofs for autonomous agents."
+2026-12-05T14:35:20Z,sektron-gate,0.1.3,João Víctor Oliveira Santos (sektronium),Apache-2.0,37393,"Zero-dependency, fail-closed 5-stage policy gate for AI agent tool calls."
+2026-12-05T14:35:28Z,connekt,0.1.0,,MIT,25594,Zero-dependency Python client and Sidecar SDK for connekt-daemon
+2026-12-05T14:36:06Z,gamecrafters-agents,0.0.1,GameCrafters,,68595,
+2026-12-05T14:36:36Z,open-postgres-checkpointer,1.0.0rc2,David Allada <davidanilallada@gmail.com>,Apache-2.0,158006,A LangGraph Postgres checkpointer that stores changed values as small patches on upstream's own tables.
+2026-12-05T14:36:58Z,celomem,1.0.1,Celal Türkmen,MIT,105569,"End-to-end encrypted file sharing through your own server: share links, upload links, a file-manager mount"
+2026-12-05T14:37:16Z,omniguard,0.1.0,Nizamudheen T I <33263597+nizamudheenti@users.noreply.github.com>,Apache-2.0,128551,"Universal sub-millisecond AI guardrails for every LLM, SLM, streaming pipeline, RAG system, and Agent/MCP tool call."
+2026-12-05T14:38:35Z,ovos-media-output-plugin-ha,0.1.0a1,emkay-voice,Apache-2.0,17597,"Home Assistant's media players as the house's speakers for OpenVoiceOS (ovos-PHAL-plugin-media-output), in their areas, through the link to Home Assistant"
+2026-12-05T14:42:29Z,realcore,0.0.1,HOUNVIDE Ulrich <ton.email@exemple.com>,MIT,1962,RealCore - Le moteur Full-Stack de l'écosystème Real
+2026-12-05T14:42:33Z,civis-agent,0.1.6,,,33432960,LinkedIn lead-generation agent.
+2026-12-05T14:43:52Z,pyquickxorhash,0.1.0,OwOb,MIT,954279,"QuickXorHash, the file hash used by OneDrive, with a hashlib-style interface"
+2026-12-05T14:45:19Z,inferust,0.1.0,,MIT,1073068,"Python bindings for inferust: statsmodels-style regression, GLM, and hypothesis tests in Rust."
+2026-12-05T14:47:35Z,digital-report-generator,0.7.1,,MIT,141928,Excel reports that compare a new and a production model from two metrics files
+2026-12-05T14:48:28Z,cryptotab,1.0.0,Asinerum Conlang Project,MIT,14439,Crypto Comparison Universal Toolkit
+2026-12-05T14:50:01Z,realend,0.0.1,HOUNVIDE Ulrich <ton.email@exemple.com>,MIT,1929,Real End - Backend déclaratif et sécurisé pour l'écosystème Real
+2026-12-05T14:50:25Z,SpectralHarmonicRouting,0.1.0,SpectralRouting Authors,MIT,55598,"Spectral Head Routing (SHR): Mechanistic interpretability, causal signal flow, and acoustic causal flow graphs for Vision and Audio Transformers."
+2026-12-05T14:50:47Z,tiiny-runtime-base,0.1.0,Tiiny Inc <dev@tiiny.ai>,End User License Agreement -------------------------- HOUMO.AI Software License Agreement. Last upd…,9129882,Lightweight Python runtime bindings for Tiiny Pocket (aarch64)
+2026-12-05T14:51:25Z,leoauth,0.1.0rc1,LeoManage <hello@leomanage.com>,LicenseRef-LeoAuth-Proprietary,38481,Standard TOTP and customizable LeoAuth RAK authentication.
+2026-12-05T14:52:21Z,qwikipay,1.0.0,,MIT,9249,QwikiPay payments for Python servers
+2026-12-05T14:55:03Z,docloc,0.1.0,Fanyixu <fanmm666@qq.com>,MIT,66348,Document parsing and structure-aware chunking with original source locators
+2026-12-05T14:55:58Z,dscc-remote-toolkit-q1,0.3.0,Anirudh,MIT,6329,Question 1: Server Calculator using RPC (Datagram)
+2026-12-05T14:55:59Z,dscc-remote-toolkit-q10,0.3.0,Anirudh,MIT,5441,Question 10: Bully Election Algorithm
+2026-12-05T14:56:00Z,dscc-remote-toolkit-q11,0.3.0,Anirudh,MIT,5993,Question 11: BDAV Assignment 6: Pig Latin Operations & Script
+2026-12-05T14:59:44Z,realmetry,0.1.0,RealMetry <hello@realmetry.co>,MIT,35965,Python SDK and CLI for RealMetry: generate sim-ready USD scenes for Isaac Sim / Isaac Lab.
+2026-12-05T15:00:34Z,metalcv,0.1.0,Ruijia Zhang <ruijiazhang76@gmail.com>,"MIT License Copyright (c) 2026 Ruijia Zhang Permission is hereby granted, free of charge, to any pe…",1085981,Zero-dependency Apple Silicon zero-copy video decoding and fused Metal preprocessing engine
+2026-12-05T15:01:08Z,score-tool-fjz666,0.1.0,,,7731,
+2026-12-05T15:02:53Z,taflor-protocol,0.1.0,,MPL-2.0,128414,"Taflor's wire protocol, plugin manifest and sheet protocol as JSON Schemas, plus the conformance scenarios"
+2026-12-05T15:02:56Z,osc7577,1.0.0,"""Y. Siva Sai Krishna"" <sivasaikrishnassk@gmail.com>",MIT,34010,"Tell the terminal how to resume your program, with OSC 7577 (Program Resume Protocol)."
+2026-12-05T15:02:57Z,taflor-server,0.1.0,,GPL-3.0-or-later AND MPL-2.0 AND MIT AND OFL-1.1 AND Apache-2.0 AND CC0-1.0,4129455,"Taflor, a self-hosted, plugin-based virtual tabletop: server and client"
+2026-12-05T15:03:01Z,dist-precheck,1.0.0,"""Y. Siva Sai Krishna"" <sivasaikrishnassk@gmail.com>",MIT,65360,"Fail a Python release before upload if PyPI would reject it: archive format problems, or a first-upload name that is taken, a stdlib module, or too similar to an existing project."
+2026-12-05T15:03:01Z,taflor,0.1.0,,GPL-3.0-or-later,26141,"Taflor, a self-hosted, plugin-based virtual tabletop. This package installs taflor-server."
+2026-12-05T15:04:05Z,plazos-es,0.1.0,Félix Corcoran,MIT,73873,"Legal deadlines in Spain: business days, months and years under Ley 39/2015 and the LEC, with the official calendars and an explanation of every step."
+2026-12-05T15:05:07Z,secondstrike-envs,0.2.0,Kyle Clouthier <kyle@simgen.dev>,MIT,45514,"SECOND STRIKE, a multi-agent world war for AI models, as TextArena, Gymnasium and PettingZoo environments (live game, or seeded lab-grade wars on the hosted server)."
+2026-12-05T15:05:29Z,rb2-auth-google,0.0.1rc1,,MIT,7030,Google sign-in for rb2-auth — imports as rb2.auth_google
+2026-12-05T15:06:52Z,rb2-auth-slack,0.0.1rc1,,MIT,4076,Sign in with Slack for rb2-auth — imports as rb2.auth_slack
+2026-12-05T15:07:48Z,nudaq,0.1.0,Yongseok Yoo <yyoo@ssu.ac.kr>,MIT,31447,"A small numpy simulator that copies a subset of the CUDA-Q Python API, for running and testing CUDA-Q style code without CUDA-Q"
+2026-12-05T15:08:15Z,rb2-breakdown,0.0.1rc1,,MIT,45102,"Break a larger piece of work into sections on a canvas beside the chat, each worked in a nested deep dive"
+2026-12-05T15:09:23Z,rb2-bugreports,0.0.1rc1,,MIT,69144,User-filed bug reports for the ragbits serving layer — a serve extension
+2026-12-05T15:09:45Z,gofd,0.2.7,,Apache-2.0,80028223,复用 Go OFD 转换引擎的 Python 接口
+2026-12-05T15:10:14Z,roshi-google-messages-mcp,0.1.0,RIAEvangelist (Roshi),MIT,140200,"Roshi's Google Messages MCP — Local-first SMS, MMS & RCS MCP server, Antigravity/Claude/Codex plugin, and CLI for messages.google.com/web with SHA-256 SQLite FTS5 vault, SMS Backup & Restore XML impo…"
+2026-12-05T15:11:05Z,blitzscout,0.1.0,,MIT,8181,"Client for the Blitzscout API: which MCP servers for online commerce are reachable, how reliable they have been, and what changed."
+2026-12-05T15:12:39Z,pydiffbind,0.3.0,abdullahalmohit <mohit.jami825@gmail.com>,MIT,62581,"Differential binding analysis and ChIPseeker-style annotation of ChIP-seq data in Python, inspired by R/Bioconductor DiffBind and ChIPseeker"
+2026-12-05T15:13:29Z,retiformai,0.0.1,Guan <guan@retiform.dev>,Proprietary,2585,Name reserved for Retiform Labs LLC against namespace collision. Agentic memory and MCP infrastructure. See https://retiform.dev
+2026-12-05T15:13:48Z,astragal,0.0.1,croese,MIT,4800,"Dice rolling with an extensible formula grammar, game-system packs and verifiable roll records"
+2026-12-05T15:16:06Z,shoofai,1.0.0,Shoof AI <support@shoofai.com>,MIT,25074,"The official Python client for the Shoof AI API: AI search, answers and recommendations for online stores and content sites, in Arabic and English."
+2026-12-05T15:16:14Z,retiform,0.0.1,Guan <guan@retiform.dev>,Proprietary,2565,Name reserved for Retiform Labs LLC against namespace collision. Agentic memory and MCP infrastructure. See https://retiform.dev
+2026-12-05T15:16:21Z,retiformlabs,0.0.1,Guan <guan@retiform.dev>,Proprietary,2599,Name reserved for Retiform Labs LLC against namespace collision. Agentic memory and MCP infrastructure. See https://retiform.dev
+2026-12-05T15:17:25Z,hoppers,0.1.0,Nima Iji,,202288,Library for fast multi-agent software
+2026-12-05T15:17:34Z,md2site-cli,0.2.0,Jayfraggs,MIT,4233819,"Compile a folder of Markdown into a static, offline-capable HTML docs site."
+2026-12-05T15:19:30Z,alpine-package-monitor,0.9.9,fcolista <fcolista@example.com>,MIT,42778,Monitor Alpine Linux aports packages for new upstream versions
