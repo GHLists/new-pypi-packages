@@ -1,0 +1,39 @@
+created_at,package,version,author,license,size,summary
+2026-12-05T10:24:55Z,taskmaster-api,0.3.0,Naren Sengodan,MIT,18489,Client for the Taskmaster Computer agent
+2026-12-05T10:25:22Z,qguard,0.1.0,Wasa,MIT,164691,"Quantum-safe scanner and wrappers: audit code, servers, TLS/SSH endpoints, keys, certificates and software signatures for post-quantum readiness, and migrate with ML-KEM / ML-DSA / liboqs wrappers."
+2026-12-05T10:26:46Z,quantum-scan,0.1.0,quantum-scan contributors,Apache-2.0,241141,"Find quantum-vulnerable cryptography (RSA, ECC, DH) in your code and get a post-quantum migration plan. Free, local, zero config."
+2026-12-05T10:27:46Z,micro-otter,1.47.0,Christian Perwass <christian@perwass.de>,GPL-3.0-only,5326370,Node-based editor for designing MicroPython firmware for ESP32 boards
+2026-12-05T10:33:12Z,deltascribe,0.1.0,Sunil K Sundaram,MIT OR Apache-2.0,9527150,"Format-aware, bit-exact lossless document delta and Git-like versioning library for PDF, Office, ODF, images, 2D, and 3D files"
+2026-12-05T10:33:49Z,textinimage-canvas,0.1.0,Ethan Brooks <ethanbrooks5827@gmail.com>,MIT,8117,"Client-side HTML5 Canvas typography math: 4K offscreen scaling, curved circle-text arc geometry, speech-bubble layout, and DSEG7 date stamp formatting."
+2026-12-05T10:34:28Z,pypkg-factory,0.1.0,Martin TOUZOT <mtouzot@proton.me>,MIT,73148,Cookiecutter template for a Python package
+2026-12-05T10:37:12Z,ratexp,0.1.1,Hikmet Beyoglu,LicenseRef-RateXp-Source-Available-1.0,23800,"RateXp SDK: qualify your agent with human evals, asked where the run happened."
+2026-12-05T10:38:32Z,sancho-observer,0.2.0,Sancho contributors,Apache-2.0,83329,Sancho SDK for Python: analytics and observability for MCP servers
+2026-12-05T10:39:55Z,agent-letterbox,0.7.5,Simon Mallas,"MIT License Copyright (c) 2026 Simon Mallas Permission is hereby granted, free of charge, to any pe…",22169642,Install one released edition of Agent Letterbox.
+2026-12-05T10:40:23Z,llm-noise-bias-audit,0.1.0,Darian Vöster,MIT,316258,"Measure noise and bias of LLM judgments across isolated context windows (inspired by Kahneman, Sibony & Sunstein's 'Noise')."
+2026-12-05T10:41:04Z,geoimpact-ci,1.2.1,Soroush Karahrodi,MIT,50293,Deterministic spatial change evidence for GeoJSON
+2026-12-05T10:43:11Z,django-gemini,0.1.0,Humberto Alves,MIT,62353,"Serve an existing Django site over the Gemini protocol, next to HTTP"
+2026-12-05T10:44:45Z,ovos-PHAL-plugin-media-lender,0.1.0a1,emkay-voice,Apache-2.0,29148,"OpenVoiceOS PHAL plugin: a search of this OVOS's media - local files, a NAS, radio, YouTube, SoundCloud - for other devices to play, each result at an address of its own a browser can play"
+2026-12-05T10:45:25Z,adbcentral,1.0.0,Naveen Daniel Kennedy,GPL-3.0-only,78161852,"ADB Central — Android ADB + scrcpy device toolkit for automotive/embedded (Android Automotive OS / IVI) & general Android: Python API, CLI, and a full PySide6 (Qt 6) GUI."
+2026-12-05T10:47:01Z,slipway-exchange,1.1.0,Slipway <hello@slipway.exchange>,MIT,56645,"Trade on Slipway from a bot or an AI agent: practice exchange kit (fake money, real order books), with a CCXT-style client. No dependencies."
+2026-12-05T10:48:08Z,context-coherence,0.1.0,"""Bhanuj.AI"" <contact@bhanuj.ai>",Apache-2.0,14806787,Dependency-aware context validity and selective recomputation for AI agents and long-running computational workflows.
+2026-12-05T10:51:39Z,mbexe,0.1.0,,MIT,10647,MB Execute: a safe bridge that lets JavaScript talk to Python on your computer
+2026-12-05T10:52:28Z,ovos-media-provider-peer,0.1.0a1,emkay-voice,Apache-2.0,20214,"OpenVoiceOS media provider: the house's media - its NAS, radio, YouTube, SoundCloud - as this device's own results, borrowed with peers and played here"
+2026-12-05T10:54:15Z,paymos-langchain,1.0.0,Paymos Labs <support@paymos.io>,MIT,42005,"Official Paymos AI agent tools and LangChain toolkit for stablecoin payments, channels, refunds, and payouts"
+2026-12-05T10:55:02Z,bitaqa,0.1.0,Mahmoud El-Beheiry,MIT,591447,"Turn Arabic text into beautiful, shareable image cards — correct Arabic shaping and RTL layout, ready for social media"
+2026-12-05T10:55:25Z,0gm-memory,0.1.0,0G Foundation,MIT,130617,"Long-term memory for coding agents, stored in 0GM-2.0's in-model memory (0GM-CMSA). MCP server, CLI and agent hooks."
+2026-12-05T10:57:52Z,statscrutiny,0.1.0,Nihat Garibli,MIT,72549,"Conservative consistency checks for reported statistics: p-values from test statistics, GRIM, GRIMMER, percentages, sums, sample sizes, confidence intervals and 2x2 tables"
+2026-12-05T11:00:18Z,logiqs,1.0.0,Sandeep,,10055440,Client-facing SDK for writing trading strategies against AlgoTest indicator data.
+2026-12-05T11:01:31Z,appthreat-nyxstone,0.3.0,"AppThreat <cloud@appthreat.com>, ""emproof B.V."" <oss@emproof.com>",MIT AND BSD-3-Clause AND BSD-2-Clause AND Apache-2.0 WITH LLVM-exception AND NCSA AND Spencer-94 AN…,345396175,"Python bindings for the nyxstone assembler and disassembler, with structured disassembly. A fork by AppThreat."
+2026-12-05T11:02:48Z,mempr,0.1.0,,MIT,174740,"Pull requests for agent memory: review every change to a shared Markdown graph as graph facts, with Relate."
+2026-12-05T11:09:39Z,agy-gemini-notebook-plugin,1.5.2,Souryan Augé,MIT,298803,"Open-source Tri-Engine Official-First MCP server, CLI, and multi-harness plugin (Antigravity 2, VS Code, Cursor, Claude Code, Codex) for Gemini Notebooks (NotebookLM & NotebookLM Enterprise)"
+2026-12-05T11:11:42Z,cmdbind,0.4.5,,,15762,Expose executables from registered directories to a Linux account
+2026-12-05T11:11:43Z,tenstag,0.4.1,Nick Reynolds (goldnode),MIT OR Apache-2.0,116489,"Finds language and image models on disk, wherever programs keep them, and keeps a cache of what programs worked out about them, by their contents."
+2026-12-05T11:11:48Z,crf-reborn,1.0.1,Lucas Beyer,,3496962,Repack of pydensecrf for aarch64/CPython 3.12; import path stays pydensecrf.
+2026-12-05T11:11:59Z,mtl-manga,0.1.1,Jeff,GPL-3.0,576097,"Manga translation pipeline: detect / ocr / translate / inpaint / render (aarch64, GB10-friendly)"
+2026-12-05T11:12:42Z,md-outline,0.2.0,Go Nakamaru,MIT,13443,Print a Markdown file's heading outline with the line range of each section.
+2026-12-05T11:12:56Z,veripay-upi,1.0.0,,MIT,13013,"Verify UPI payments from a Gmail inbox over IMAP, or through the hosted veripay-upi API"
+2026-12-05T11:12:59Z,kashi-persian,0.1.1,Sepanta Pouya,MIT,51353,"Persian/Iranian validators for the server, identical to the Kashi design system front end: national ID, card (Luhn + bank), IBAN/Sheba, mobile, postal code, bills, Jalali dates, number to words. Djan…"
+2026-12-05T11:13:57Z,motherlode,0.1.0,Brendan van Rooyen,AGPL-3.0-only,681905,"Open-pit mine scheduling with stockpiles and a processing network, and a page to draw and solve problems"
+2026-12-05T11:15:38Z,scpipe,0.1.0,Micha Johannes Birklbauer,MIT,10149,Add your description here
+2026-12-05T11:15:49Z,slskd-mcp,0.1.0,Ellexandrei Esponilla,MIT,291253,"MCP server that finds Releases on Soulseek through slskd, tags them from MusicBrainz and files them into a music Library"
+2026-12-05T11:18:14Z,akikaze,0.1.0,,,79437,A FastAPI-like web framework built on Soyokaze.
