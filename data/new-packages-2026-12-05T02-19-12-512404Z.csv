@@ -1,0 +1,18 @@
+created_at,package,version,author,license,size,summary
+2026-12-05T01:14:18Z,rekor-monitor-wjl9629,0.1.0,willjliu02,,12558,Homework Assignment for NYU CS-GY 9223 Software Supply Chain Security
+2026-12-05T01:25:14Z,gramscii-semantic-chapters,0.3.0,Gramscii,MIT,44972,Group document passages and search verified summaries with source traceability.
+2026-12-05T01:26:38Z,tokeneff,0.1.0,,MIT,124413,Provider-keyed LLM tier routing (tokeneff.md) and cross-conversation file locking for AI coding workflows
+2026-12-05T01:32:39Z,lz0-dec,0.9.0,seb3773,MIT,9673,Zero-dependency pure-Python reference decoder and stream inspector for LZ0 v0.1
+2026-12-05T01:36:00Z,eca-umap,0.1.0,,BSD-3-Clause,1667153,"UMAP layouts after umap-learn 0.6 (recursive initialization + Adam), multithreaded C++ on the CPU"
+2026-12-05T01:37:59Z,auth-crypto,0.1.0,ellainng,MIT,45497,Zero-dependency authentication and integrity primitives for Python.
+2026-12-05T01:40:46Z,jax-qsgs,0.1.0,Piyush Pradhan <pradhanpiyush687@gmail.com>,,121124,Multi-device JAX implementation of the LIETS-QSGS granular porous-media generator
+2026-12-05T01:41:05Z,statement-fetch,0.5.1,benjamin-di,MIT,111118,"Zero-LLM async fetcher, structural validator, and pluggable sink runner for statements, invoices, and documents from authenticated web portals."
+2026-12-05T01:45:36Z,rigol-mcp,0.1.0,,MIT,264306,MCP server for controlling Rigol oscilloscopes over USB or Ethernet
+2026-12-05T01:46:33Z,ductbank-opt,0.1.0,ARelaxedScholar,MIT OR Apache-2.0,949500,Formally verified Neher-McGrath / IEC 60287 underground duct-bank slot and ampacity optimizer
+2026-12-05T01:55:58Z,evechainbots,0.0.1,Evechain,MIT,10377,Evechain Web4 Entity and Agent SDK
+2026-12-05T01:56:36Z,hwpxrefs,0.1.0,Rion Hwang,MIT,10564,"Trace HWPX table values to versioned source cells, including merged and nested tables."
+2026-12-05T01:56:36Z,sheetclaim,0.1.0,Rion Hwang,MIT,13546,"Verify the period, scale and source cells of numeric claims against local Excel workbooks."
+2026-12-05T01:56:47Z,pyfigtool,0.1.0,Your Name <you@example.com>,MIT,6024,A tiny CLI wrapper around pyfiglet for ASCII art text
+2026-12-05T01:57:06Z,skillshuttle,1.0.0,Albert <yxdwind@126.com>,MIT,330671,"Skillshuttle - cross-platform skill manager for 14 domestic AI agent products (command: skillshuttle, legacy alias: askill; formerly cn-skill-sync)"
+2026-12-05T02:08:30Z,tradegate-firewall,0.1.0,Harsh Kedia <harshkedia600@gmail.com>,MIT,235769,"Deterministic pre-trade execution firewall, hash-chained audit log, and MCP server for AI trading agents"
+2026-12-05T02:09:49Z,berea-community,0.1.0a1,MRVL Technologies,Apache-2.0,131361,"Berea Core community edition: local, evidence-first static verification for source repositories"

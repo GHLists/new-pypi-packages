@@ -1,20 +1,20 @@
 {
   "list": {
-    "count": 42,
-    "from": "2026-12-05T00:18:51.926201Z",
-    "path": "data/new-packages-2026-12-05T01-21-11-225317Z.csv",
-    "to": "2026-12-05T01:21:11.225317Z"
+    "count": 17,
+    "from": "2026-12-05T01:21:11.225317Z",
+    "path": "data/new-packages-2026-12-05T02-19-12-512404Z.csv",
+    "to": "2026-12-05T02:19:12.512404Z"
   },
   "pending": [
     {
       "attempts": 1,
-      "created_at": "2026-12-05T01:14:18Z",
-      "package": "rekor_monitor_wjl9629",
-      "since": "2026-12-05T00:18:51.926201Z",
+      "created_at": "2026-12-05T01:46:25Z",
+      "package": "falcon-correlate",
+      "since": "2026-12-05T01:21:11.225317Z",
       "version": null
     }
   ],
-  "serial": 44614245,
+  "serial": 44616372,
   "source_truncated": false,
-  "window": "2026-12-05T01:21:11.225317Z"
+  "window": "2026-12-05T02:19:12.512404Z"
 }
