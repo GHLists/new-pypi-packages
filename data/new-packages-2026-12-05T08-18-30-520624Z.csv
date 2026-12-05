@@ -1,0 +1,35 @@
+created_at,package,version,author,license,size,summary
+2026-12-05T07:18:48Z,pylibtextcat3,1.0.0,Per Øyvind Karlsen <proyvind@moondrake.org>,BSD-3-Clause,5482117,Python bindings for libexttextcat language identification
+2026-12-05T07:21:00Z,devsweep-cli,0.3.0,Vũ Lộc <vuloc668165@gmail.com>,MIT,77409,"CLI tool to scan and safely clean developer build artifacts, dependencies, caches, and unused Docker resources."
+2026-12-05T07:23:44Z,syra-syr,0.1.2,Kayque / SyraDevOps,MIT,397316,Motor de inferência ultraleve com kernels AVX2 e adaptadores modulares LYR
+2026-12-05T07:23:52Z,nercone-fastget,10.0.0,Nercone,MIT,24521,High-speed File Downloading Tool
+2026-12-05T07:26:33Z,ninetwos,0.1.0rc1,NINETWO,MIT,86324,Pre-release Python SDK for the NINETWO inference API (DE-00A qualified contract).
+2026-12-05T07:26:43Z,mygraph-krish,0.1.0,,,1597,
+2026-12-05T07:27:26Z,facebook-social-network-admin,0.0.3b5126,Circles,MIT,19082,PyPI facebook-social-network-admin Python Package owned by Circlez.ai
+2026-12-05T07:30:00Z,depsense,0.1.1,Yogvid Wankhede,MIT,646722,"Detect the Python version and exact library versions a script needs, then run it."
+2026-12-05T07:35:25Z,sphinxcontrib-docx,0.1.0,amedama41,MIT,168088,Sphinx docx builder extension
+2026-12-05T07:37:33Z,swarmauri_tests_lean_proof,0.1.0,Jacob Stewart,Apache-2.0,25387,Pytest plugin for Lean theorem audits and packaged proof sources.
+2026-12-05T07:37:57Z,prior-sdk,0.1.0,Tobi Omotade,MIT,444601,Time-honest memory for trading agents. The frozen tracemind checklist still ships in this distribution.
+2026-12-05T07:40:00Z,faithcheck,0.1.1,misformal-bench contributors,Apache-2.0,48792,Flag Lean 4 theorem statements that may not say what their English says
+2026-12-05T07:40:52Z,fima-ks-abc,0.0.1,,,1399,Placeholder that reserves the PyPI name for the private FIMA project. Not functional.
+2026-12-05T07:40:56Z,fima-kdj-runs,0.0.1,,,1426,Placeholder that reserves the PyPI name for the private FIMA project. Not functional.
+2026-12-05T07:41:48Z,hotfish,0.9.2rc1,David Turner,Apache-2.0,78528621,Hotfish engine Python bindings
+2026-12-05T07:43:31Z,swarmauri_skill_image_generation,0.1.0,Jacob Stewart,Apache-2.0,19659,Package the Agent Skill for generating images with GenerateImageTool.
+2026-12-05T07:48:39Z,swarmauri_skill_image_signing,0.1.0,Jacob Stewart,Apache-2.0,19568,Package the Agent Skill for signing generated images with SignImageTool.
+2026-12-05T07:51:00Z,swarmauri_tool_generateimage,0.1.0,Jacob Stewart,Apache-2.0,24379,Generate and store images from an injected SDK image model.
+2026-12-05T07:53:15Z,flowvane,0.25.0,APStack,Apache-2.0,1364597,FlowVane — AI-Perceivable Distributed Orchestration
+2026-12-05T07:54:49Z,sshcentral,1.0.0,SSH Central contributors,GPL-3.0-only,167891643,"SSH / serial / SFTP toolkit for automotive & embedded work — a Python library, a CLI, and a Qt (PySide6) GUI with a real VT100 terminal. Native serial-over-RDP and offline OpenSSH install included."
+2026-12-05T07:58:33Z,evidence-atlas,0.1.0,Sumit Jadhav,MIT,1334329,Capture source evidence and verify citations in agent-written reports.
+2026-12-05T07:58:54Z,swarmauri_toolkit_mcpclient,0.1.0,Jacob Stewart,Apache-2.0,30984,Discover and call Model Context Protocol server tools from Swarmauri agents.
+2026-12-05T07:59:20Z,pingu-epubforge,0.1.0,Angel Daniel Sanchez Castillo <angeldaniel.sanchezcastillo@gmail.com>,MIT,175314,"Modular Python library and CLI for creating, cleaning, compressing, validating, and repairing EPUB files."
+2026-12-05T08:03:00Z,pokerlm,0.1.0,Joffray Braga,Apache-2.0,814814,"A small poker language model (transformer written from scratch) with its data pipeline, probes and an interactive table"
+2026-12-05T08:03:05Z,immich-triage,1.0.0,Booyaka101 <cbosch101@gmail.com>,MIT,767390,"Local RTX 4090 companion web app and CLI for ranking Immich burst duplicates and triaging blurry, dark, and meme/screenshot photos via Immich REST API."
+2026-12-05T08:05:15Z,evuedit-client,0.1.0,evaevilp <shubham.iit17@gmail.com>,MIT,21883,Python client for the Evuedit media processing server
+2026-12-05T08:08:27Z,inglehob-sdk,0.10.0,IngleHob,MIT,12943,Python SDK for IngleHob — verifiable identity for autonomous AI agents
+2026-12-05T08:09:13Z,swarmauri_metric_haversine,0.1.0,Jacob Stewart,Apache-2.0,23497,Great-circle distances on a configurable sphere.
+2026-12-05T08:09:29Z,openwrt-ubus-mcp,0.1.0,Steve Spence (KK4HFJ),MIT,67264,"MCP server for OpenWrt over ubus: no SSH, router-enforced ACL, and changes that roll back on their own if they break access."
+2026-12-05T08:12:48Z,swarmauri_imagestore_memory,0.1.0,Jacob Stewart,Apache-2.0,18657,In-memory image payload and metadata storage.
+2026-12-05T08:12:54Z,quireai,0.1.0,jwuthri-cloud,MIT,11179491,A notebook where Claude is a cell.
+2026-12-05T08:13:07Z,mysr,0.3.1,Mingyu Tao,Apache-2.0,1032612,General-purpose symbolic regression with a Python frontend and Julia core
+2026-12-05T08:15:20Z,swarmauri_metric_wgs84,0.1.0,Jacob Stewart,Apache-2.0,31305,Point-to-point distance on the WGS84 ellipsoid.
+2026-12-05T08:18:15Z,swarmauri_metric_angular,0.1.0,Jacob Stewart,Apache-2.0,20370,Angular distance on the unit sphere of real vectors.
