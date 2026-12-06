@@ -1,0 +1,27 @@
+created_at,package,version,author,license,size,summary
+2026-12-06T02:19:09Z,dicemint,1.0.0,Alex <muffinprod@proton.me>,MIT,430550,Offline Diceware passphrase generator with a Tkinter GUI
+2026-12-06T02:21:54Z,esports-odds-mcp,1.0.0,esports-odds <contact@esports-odds.com>,MIT,8288,"MCP server for esports betting odds from many bookmakers (esports-odds.com), for MCP clients that only run local (stdio) servers."
+2026-12-06T02:24:49Z,vouchdoc,0.0.1,CloudSharkLabs,Apache-2.0,14380,Extract invoice and receipt data with evidence and deterministic verification (pre-alpha placeholder).
+2026-12-06T02:26:48Z,cython-sphinx-plugin,1.0.0,Mikhail Terekhov <termim@gmail.com>,BSD-2-Clause,56404,Sphinx documentation support for Cython declarations
+2026-12-06T02:29:48Z,mobium,0.1.0rc2,Lana Begunova,Apache-2.0,70455,"Drive mobile apps on Android emulators, Android phones, iOS simulators and iPhones. No dependencies."
+2026-12-06T02:31:56Z,parleml-fe,0.9.0,ParleML <support@parleml.com>,LicenseRef-ParleML-Terms,49022997,"ParleML's feature engineering: plan once, fit per set of rows, transform; candidate generation and selection"
+2026-12-06T02:33:51Z,mat3ra-notebooks,2026.12.6.post0,,,819567,"Mat3ra notebooks as Markdown, with search."
+2026-12-06T02:37:05Z,ovos-adventure-plugin-night-watch,0.1.0a1,emkay-voice,Apache-2.0,458097,"The Night Watch: a voice adventure for ovos-skill-adventure - your first night as a museum guard, and at midnight the exhibits wake up. Fourteen halls, two ways to calm each, and things that run out.…"
+2026-12-06T02:38:01Z,langextract-core,0.3.0,,Apache-2.0,683742,"150x faster zero-unsafe Rust grounding, chunking, and multilingual alignment engine for google/langextract"
+2026-12-06T02:39:56Z,ains-brain,0.1.0b1,,MIT,91504,Official Python client for the AINS Brain API: dated long-term memory for AI agents.
+2026-12-06T02:40:39Z,podcast-rss-md,0.0.1,Paul E Cooley <paul@shadowpublications.com>,MIT,13186,Reads an RSS feed with enclosures and creates Hugo static markdown files with their content.
+2026-12-06T02:47:01Z,zrb-sdlc-skill,1.0.0,,,367208,Deterministic SDLC CLI engine and thin AI coding skills
+2026-12-06T02:54:50Z,pytest-mdlit,0.1.1,mdlit contributors,MIT,3308117,Run pytest modules written as Markdown
+2026-12-06T02:56:30Z,ytsled,0.4.1,ChinmayShanbhag,Apache-2.0,16505845,High-speed Rust sidecar and post-processor for yt-dlp with SQLite archiving and parallel subtitle cleaning
+2026-12-06T02:57:05Z,ovos-skill-pixman,0.1.0a1,emkay-voice,Apache-2.0,340428,"Pixman: a maze game by voice - eat the golden dots, flee the ghosts, turn by turn. With pictures and music. Made for Emkay, works on any OpenVoiceOS."
+2026-12-06T02:58:17Z,rektrush-delivery-audit,0.2.0rc2,Thomas Phillips,MIT,25096,"Audit webhook deliveries offline for missing, repeated or conflicting events"
+2026-12-06T03:03:16Z,nonebot-plugin-gh-automation,0.1.0,,GPL-3.0-only,51651,Mirror GitHub Release assets to QQ group folders via NapCat
+2026-12-06T03:05:04Z,logsafe-redact,0.4.0,Chengxiang Tang (唐承翔),MIT,67776,Redact secrets from logs and command output before you paste them.
+2026-12-06T03:05:21Z,marionette-redteam,0.1.0,Marionette,MIT,30009,"Independent, model-agnostic LLM prompt-injection / red-team testing. Canary-scored, OWASP LLM Top-10 mapped, CI-native."
+2026-12-06T03:06:03Z,gitea-pulse,0.1.0,Rachit Asthana,PolyForm-Noncommercial-1.0.0,9098515,"Insights into Gitea Actions CI: flaky jobs, slow steps, failure causes, pass rates and runner load, from the CLI, a local dashboard or an MCP server."
+2026-12-06T03:09:02Z,lucid-bias,0.1.0,Ultra Deep Tech <avi@ultradeep.tech>,MIT,74307,Detect cognitive biases in AI-generated text. The first open-source cognitive bias detection library for LLM outputs.
+2026-12-06T03:10:16Z,pymusr,0.1.1,Benjamin Frandsen,MIT,82018,"Pure-Python muSR data reduction and fitting: file reading, asymmetry, ZF/LF/TF models, global fits, model selection and systematics"
+2026-12-06T03:10:55Z,scorchpy,0.1.0,Bobby Yan <bobbyy@cs.stanford.edu>,MIT,3081511,A sparse tensor compiler for PyTorch
+2026-12-06T03:11:12Z,pyrefman-pdf,0.1.0a1,,MIT,10888,"PDF importer plugin for pyrefman: XMP and DocInfo, read locally"
+2026-12-06T03:14:35Z,sofars,0.1.0,,,6128239,High-performance Python bindings for sofars (pure-Rust IAU SOFA) with Rayon-parallel NumPy batch operations
+2026-12-06T03:15:53Z,predict-then-compile,0.1.0,Sudheer Kumar Vallandas <vallandassudheer@gmail.com>,Apache-2.0,72933,"Deterministic policy compilation for auditable, policy-swappable guardrails on AI agent actions."
