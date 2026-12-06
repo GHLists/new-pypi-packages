@@ -1,34 +1,27 @@
 {
   "list": {
-    "count": 30,
-    "from": "2026-12-06T07:19:24.323798Z",
-    "path": "data/new-packages-2026-12-06T08-19-42-579634Z.csv",
-    "to": "2026-12-06T08:19:42.579634Z"
+    "count": 55,
+    "from": "2026-12-06T08:19:42.579634Z",
+    "path": "data/new-packages-2026-12-06T09-21-44-93465Z.csv",
+    "to": "2026-12-06T09:21:44.93465Z"
   },
   "pending": [
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-06T07:40:58Z",
       "package": "Quik-Clip",
       "since": "2026-12-06T07:19:24.323798Z",
       "version": null
     },
     {
-      "attempts": 4,
-      "created_at": "2026-12-06T04:42:20Z",
-      "package": "ai-edge-litert-sdk-apple-coreai-nightly",
-      "since": "2026-12-06T04:20:40.719442Z",
-      "version": null
-    },
-    {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-06T06:55:02Z",
       "package": "library-uz",
       "since": "2026-12-06T06:21:25.664079Z",
       "version": "0.0.1.post1"
     }
   ],
-  "serial": 44665846,
+  "serial": 44667613,
   "source_truncated": false,
-  "window": "2026-12-06T08:19:42.579634Z"
+  "window": "2026-12-06T09:21:44.93465Z"
 }

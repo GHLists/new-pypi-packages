@@ -1,0 +1,56 @@
+created_at,package,version,author,license,size,summary
+2026-12-06T08:21:19Z,open-xlsx,0.1.0,,MIT OR Apache-2.0,23879166,Let AI agents edit existing Excel (.xlsx) files safely (Lumeo Office)
+2026-12-06T08:29:39Z,clidea,0.0.1.dev1,Clidea Studio,MIT,2134,clidea — CLI + IDE workspace by Clidea Studio.
+2026-12-06T08:31:06Z,immich-icloud-sync,0.1.1,,MIT,151897,"One-way sync from iCloud Photos to Immich and Noodle Gallery, built around the iCloud Shared Photo Library."
+2026-12-06T08:34:11Z,poster-tile-planner,0.1.0,js-upup,MIT,7694,"Plan poster printing across sheets using physical dimensions, margins, and overlap."
+2026-12-06T08:35:39Z,markat-compiler,0.3.0,Athrva Pandhare <athrva98@gmail.com>,Apache-2.0,516147,"Algebraic, symbolic, structural, and target-aware PyTorch-to-ONNX/QDQ model simplifier for Robotics & AV"
+2026-12-06T08:37:15Z,worthlesscarebears-allianceauth-buyback-program,3.0.0,Ikarus Cesaille <contact@eve-linknet.com>,MIT,242773,Buyback program plugin app for Alliance Auth.
+2026-12-06T08:37:45Z,telepulse,0.1.0,aivideosuz46-creator,MIT,13538,"Zero-dependency rate-limiting, anti-flood, and generation-guarded scoped timer toolkit for Python Telegram bots."
+2026-12-06T08:38:57Z,hybrid-code-rag-mcp,0.26.0,Jakub Stuglik,Apache-2.0,868542,Local hybrid (dense + BM25) code search MCP server with AST-aware chunking
+2026-12-06T08:40:12Z,haru-speech-llama,0.2.0,higurashi,Apache-2.0,49080,"Haru with its language model in llama.cpp: experts in host memory, the rest on the GPU"
+2026-12-06T08:40:14Z,smokedrift,0.1.0,,MIT,7672,"Tiny dependency-free text cleaner: apostrophes, quotes, invisible characters, whitespace (Uzbek-friendly)."
+2026-12-06T08:40:15Z,pycodevault,1.0.1,PyCodeVault,MIT,559468,"A collection of Python programs, AI/ML implementations, NLP models and development projects."
+2026-12-06T08:40:24Z,llm-scrapingrabbit,0.1.0,ScrapingRabbit,MIT,15875,"ScrapingRabbit for LLM: load YouTube, TikTok and X transcripts as fragments, give models 31 web data tools (social profiles, Amazon and Walmart products, Google results, SEO data) and call any endpoi…"
+2026-12-06T08:40:26Z,scrapingrabbit-haystack,0.1.0,ScrapingRabbit,MIT,17655,"ScrapingRabbit for Haystack: one Tool per endpoint for Agents (video transcripts, social profiles, Amazon and Walmart products, Google results, SEO data) and a YouTube transcript fetcher that returns…"
+2026-12-06T08:41:30Z,mcpwarden-gate,1.1.0,"Tim Gelzleichter, A+43 Studios",MIT,995726,"Policy gateway for the Model Context Protocol: tool pinning, least privilege, egress allowlist, Rule of Two, approvals, and audit log."
+2026-12-06T08:41:32Z,mcpwarden-ui,1.1.0,"Tim Gelzleichter, A+43 Studios",MIT,1213579,"Local dashboard for mcpwarden-gate: visualise audit logs, edit policy, and manage approval requests."
+2026-12-06T08:44:14Z,prasasti,0.1.0,,MIT OR Apache-2.0,2965016,"Fast text extraction from documents (PDF, plain text) with a Rust core"
+2026-12-06T08:44:28Z,invisimark,0.2.0,Adam Gibbons,Apache-2.0,621934,"Invisible watermarks for images and video: trace which copy leaked, or mark AI-generated output for anyone to check."
+2026-12-06T08:44:31Z,mailcatchr,1.0.0,mailcatchr <support@mailcatchr.com>,MIT,13875,Client for the mailcatchr API: catchall test inboxes for automated email testing.
+2026-12-06T08:45:25Z,rstx,0.0.0,,MIT OR Apache-2.0,1877,"Placeholder: name reserved for rstx, a reStructuredText parser and converter in development"
+2026-12-06T08:45:46Z,credit-survival,0.2.0,Dongsoo Jung <jds068888@gmail.com>,MIT,52207,"Dependency-light survival analysis for corporate credit risk: Cox PH, AFT, Random Survival Forest, C-index and IPCW Brier score in pure numpy/scipy"
+2026-12-06T08:46:02Z,real-estate-hedonic,0.2.0,Dongsoo Jung <jds068888@gmail.com>,MIT,80660,MOLIT 실거래가 수집부터 공간계량 헤도닉 모형(OLS·SLM·SEM·SDM)까지 — Korean apartment hedonic pricing with spatial econometrics
+2026-12-06T08:46:02Z,uspatial,0.2.0,Dongsoo Jung <jds068888@gmail.com>,MIT,92128,"Spatial econometric models for urban policy evaluation: spatial weights, Moran/LISA/LM diagnostics, OLS/SLM/SEM/SDM/GWR, LeSage-Pace impacts, publication tables"
+2026-12-06T08:47:25Z,casetrace,0.2.0,CaseTrace contributors,Apache-2.0,232782,Flight recorder for multi-agent AI systems: deterministic root-cause attribution for agent failures
+2026-12-06T08:47:35Z,voicemint,0.3.1,Alpha AI Service Pvt Ltd <developers@alphaaiservice.com>,MIT,109047,Official Python SDK for the VoiceMint public API
+2026-12-06T08:48:17Z,deepplv,1.0.0,Dede Kurniawan,,166380,A hybrid deep learning and hallmark-guided PLV identification tool for eukaryotic genomes
+2026-12-06T08:48:24Z,airport-di,0.2.0,Dongsoo Jung <jds068888@gmail.com>,MIT,55843,"Difference-in-differences toolkit for airport relocation studies: TWFE, event study, Callaway-Sant'Anna, Goodman-Bacon decomposition and synthetic control"
+2026-12-06T08:50:08Z,pyatools,0.1.0,Yan-Rong Li,MIT,434638,Python Astronomical Tools
+2026-12-06T08:53:19Z,maruvan-schemas,0.1.1,Maruvan contributors,MIT OR Apache-2.0,57849,"JSON Schemas of Maruvan formats: project file, capture manifest, entity and its extra fields, detection result, events, describe output"
+2026-12-06T08:53:24Z,segmentation-claim-audit,0.1.0,,MIT,18024,Offline audit of documented pixel-region capabilities against Python source
+2026-12-06T08:53:29Z,maruvan-core,0.1.1,Maruvan contributors,MIT OR Apache-2.0,215620,"Maruvan core: data model, project format, plugin API, application services"
+2026-12-06T08:53:32Z,maruvan-strategies,0.1.1,Maruvan contributors,MIT OR Apache-2.0,627483,Built-in archiving strategies of Maruvan
+2026-12-06T08:53:33Z,detection-claim-audit,0.1.0,,MIT,19178,Offline audit of documented box-level vision assertions
+2026-12-06T08:53:41Z,classification-claim-audit,0.1.0,,MIT,19671,Offline audit of documented whole-picture labelling assertions
+2026-12-06T08:53:42Z,maruvan,0.1.1,Maruvan contributors,MIT OR Apache-2.0,53266,"Maruvan command line tool: archive websites, channels, cloud folders and other resources"
+2026-12-06T08:53:49Z,tracking-claim-audit,0.1.0,,MIT,20071,Offline audit of documented cross-frame following capabilities
+2026-12-06T08:55:03Z,kyn-vm,1.1.5,,MPL-2.0,19089,Zero-dependency Python host bridge for Kyn (.ksnap) continuations
+2026-12-06T08:57:21Z,agenthat,0.0.1,AgentHat <hello@agenthat.dev>,MIT,6363,"AgentHat — Put a hat on your AI agent. Role permissions, tools, and sandbox limits for any AI agent."
+2026-12-06T08:59:33Z,brickai,4.0.0,BrickAITools Contributors,MIT,594523,BrickAITools v4.0.0 — AI Engineering & Creative Studio OS (CLI + MCP Control Plane + Local Web UI)
+2026-12-06T09:01:56Z,spool-sdk,0.2.0,,Apache-2.0,68932,"Python SDK for Spool, a durable execution engine for AI agents"
+2026-12-06T09:02:08Z,biffo-fleet,0.1.0,,MIT,2569402,Event-driven fleet of Claude agents that works GitHub issues and pull requests.
+2026-12-06T09:03:50Z,huangcy-mcp-weather-sse,0.1.0,,,7621,Add your description here
+2026-12-06T09:05:19Z,smart-align,0.2.0,John-Sebastian Eden,GPL-3.0-or-later,839671,Codon-aware partitioned viral genome multiple sequence aligner
+2026-12-06T09:06:00Z,lumeo-docx,0.1.0,,MIT OR Apache-2.0,11737097,Let AI agents edit existing Word (.docx) files safely (Lumeo Office)
+2026-12-06T09:06:27Z,lumeo-xlsx,0.1.0,,MIT OR Apache-2.0,23879730,Let AI agents edit existing Excel (.xlsx) files safely (Lumeo Office)
+2026-12-06T09:06:36Z,lumeo-pptx,0.1.0,,MIT OR Apache-2.0,10206896,Let AI agents edit existing PowerPoint (.pptx) files safely (Lumeo Office)
+2026-12-06T09:07:19Z,clauseguard,1.0.0,Teyfik Öz <teyfikoz@yahoo.com>,MIT,7913,Contract clause type detection & risk auditing — CUAD-trained ONNX model
+2026-12-06T09:08:59Z,doc-cli-test,0.2.3,,Apache-2.0,71269,Test CLI programs as you document them (doctest for CLI)
+2026-12-06T09:09:44Z,repopulse-ml,1.0.0,Teyfik Öz <teyfikoz@yahoo.com>,MIT,8501,GitHub tech debt & bug hotspot predictor — ML-powered repo analysis
+2026-12-06T09:10:21Z,lamina-green,0.1.0a1,Christopher R. Gubbin,MIT OR Apache-2.0,690371,Continuous factorised radiation operators for layered electromagnetic media
+2026-12-06T09:11:27Z,queryopt,1.0.0,Teyfik Öz <teyfikoz@yahoo.com>,MIT,8995,"SQL slow query risk estimator and index advisor — ONNX model, MCP server, zero config"
+2026-12-06T09:11:38Z,musabid,0.1.0,MusaBiD developers,MIT,35893,"MusaBiD: identify head-to-head (bidirectional-promoter) gene pairs in plant genomes, tuned for banana (Musa)."
+2026-12-06T09:11:42Z,tey-logsentinel,1.0.0,Teyfik Öz <teyfikoz@yahoo.com>,MIT,9397,"Log anomaly detection & root cause engine — ONNX model, MCP server, zero config"
+2026-12-06T09:12:27Z,pbatis-core,0.1.0,,MIT,5874109,pbatis 的原生快通道：查询结果直出 JSON bytes，不构造 Python 对象
+2026-12-06T09:15:57Z,assur,0.1.0,,MIT OR Apache-2.0,247110,Rigid-body assembly constraints for CAD and kinematics
+2026-12-06T09:18:59Z,relavect,0.3.0a1,RELAVECT contributors,Apache-2.0,128433,RELAVECT: experimental framework for structural knowledge evolution and future-task learning
