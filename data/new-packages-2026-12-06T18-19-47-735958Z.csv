@@ -1,0 +1,53 @@
+created_at,package,version,author,license,size,summary
+2026-12-06T17:22:08Z,fake-sg,0.1.0,,,114170952,A better mockgun. Emulator for Shotgun / ShotGrid / Flow Production Tracking server.
+2026-12-06T17:22:47Z,synveda-sdk,0.1.0rc1,,Apache-2.0,54452,Typed client for the Synveda public API
+2026-12-06T17:23:29Z,tsls,0.1.0a1,Tskit Developers <admin@tskit.dev>,MIT,6500385,The Li and Stephens HMM on a tree sequence.
+2026-12-06T17:23:36Z,nextpyp-cli,0.7.4,,BSD-3-Clause,3830702,Command-line tools of nextPYP for cryo-EM and cryo-ET data processing
+2026-12-06T17:23:49Z,save-token-harness,0.1.0,Token Harness contributors,Apache-2.0,75444,"Token minimization harness, stdio MCP server, cache-safe proxy, and benchmark suite for coding agents."
+2026-12-06T17:24:12Z,engram-bridge,0.2.3,manelrv,MIT,181676,Route selected Engram projects to a second Engram store and cloud (unofficial companion tool).
+2026-12-06T17:24:52Z,douftp-server,0.1.0,Douftp Team,MIT,24793,基于 pyftpdlib 的图形界面 FTP 服务器：虚拟用户、被动端口范围、匿名访问开关
+2026-12-06T17:29:31Z,echorelay,0.1.0,,MIT,15008,Lightweight Python client for the EchoRelay data path.
+2026-12-06T17:29:35Z,myths,0.1.1,,,54066,MYTHS Core Framework for Hardware & System Connectors
+2026-12-06T17:29:47Z,missionplanner-mcp,0.4.1,JACOO-17,GPL-3.0-only,443059,"MCP server that gives AI assistants Mission Planner-style control of ArduPilot vehicles: telemetry, parameters, missions, guided control, preflight checks, onboard files and DataFlash log diagnosis"
+2026-12-06T17:30:56Z,claude-bedrock-mcp-server,1.1.1,Code Ninety Engineering <engineering@codeninety.com>,MIT,81981,"Governed Claude on AWS Bedrock MCP server with Decimal cost budgets, guardrails, and RAG faithfulness evaluation."
+2026-12-06T17:31:10Z,foxyrust,0.1.0,,MPL-2.0,39924193,"A Firefox-shaped, browserless JavaScript runtime for Python"
+2026-12-06T17:34:04Z,arabic-rag-bench,0.1.0,Abdelwahab Gharib,MIT,22544,"Reproducible, offline evaluation for Arabic retrieval-augmented generation systems"
+2026-12-06T17:34:58Z,otaship,0.1.0,otaship contributors,MIT,105526,"Self-hosted update server for Expo apps (expo-updates protocol) with staged rollouts, auto-rollback and a built-in dashboard."
+2026-12-06T17:35:34Z,ovos-skill-four-in-a-row,0.1.0a1,emkay-voice,Apache-2.0,406034,"Four in a row against Emkay, by voice"
+2026-12-06T17:35:39Z,ovos-skill-yatzy,0.1.0a2,emkay-voice,Apache-2.0,430076,"Yatzy with Emkay, by voice - with real dice or Emkay's"
+2026-12-06T17:35:40Z,ovos-skill-reversi,0.1.0a1,emkay-voice,Apache-2.0,352091,"Reversi against Emkay, by voice"
+2026-12-06T17:36:18Z,proxyverge-utils,1.0.0,ProxyVerge <support@proxyverge.com>,MIT,14689,"Zero-dependency proxy string parser, format converter (requests, httpx, Playwright, cURL), and exit IP/header leak checker."
+2026-12-06T17:36:52Z,wiqa,0.1.0,Wiqa <wiqa@shift-agency.net>,Apache-2.0,28536,"In-app security layer for FastAPI + MongoDB: stops NoSQL injection and ReDoS, explains attacks in Arabic and English"
+2026-12-06T17:42:29Z,ovos-skill-snakes-and-ladders,0.1.0a2,emkay-voice,Apache-2.0,652688,"Snakes and ladders with Emkay, by voice"
+2026-12-06T17:42:33Z,ovos-skill-backgammon,0.1.0a1,emkay-voice,Apache-2.0,644280,"Backgammon against Emkay, by voice"
+2026-12-06T17:42:53Z,onmynod,0.1.0,,,19602,"Command line for OnMyNod: upload videos and post them to YouTube, Instagram, Facebook and TikTok"
+2026-12-06T17:43:19Z,arc56-generated-navee-f4f779da,1.2.2026072010,naveen-2111-dev,,48419,Generated ARC-56 Algorand smart-contract clients for naveen-2111-dev/PeerZero-Contract-AlgoHack.
+2026-12-06T17:44:24Z,arc56-generated-nickt-64803530,1.2.2026072010,nickthelegend,,25272,Generated ARC-56 Algorand smart-contract clients for nickthelegend/algorand-rock-paper-scissors-smart-contracts.
+2026-12-06T17:44:35Z,gannet-observability,0.0.1,,Proprietary. All rights reserved. See the LICENSE file.,48525,"Observability for data lakes on AWS, from names, counts and schemas only. Early stage."
+2026-12-06T17:45:09Z,git-archaeology-mcp,0.2.0,,MIT,45054,"An MCP server that lets your AI agent do git archaeology: answer 'why is this code written this way?' by tracing blame, file history, commit stories, code ownership, hotspots, and co-change coupling…"
+2026-12-06T17:45:28Z,arc56-generated-nickt-f7eb87a9,1.2.2026072010,nickthelegend,,79971,Generated ARC-56 Algorand smart-contract clients for nickthelegend/irion-contracts.
+2026-12-06T17:46:13Z,geepz-pkg,0.1.0,Fykio,,2832,A simple demo app for Python wheel packaging
+2026-12-06T17:47:10Z,textloom-kg,0.1.0,Elcio Abrahão,Apache-2.0,1313517,"Ontology-guided knowledge extraction from documents, served over MCP with a guided workflow."
+2026-12-06T17:47:53Z,shamy-tashih,0.2.0,Omar Elshamy,MIT,48619,"Recover text typed on the wrong keyboard layout, between any two layouts, and clean Arabic typos. Pure Python."
+2026-12-06T17:48:23Z,hwprint,0.2.0,Stefan Larson,MIT,28260,Classify word crops on document pages as handwritten or printed
+2026-12-06T17:48:57Z,shamy-arqam,0.2.0,Omar Elshamy,MIT,37230,"Digits and numbers in any of the world's scripts, with Arabic separators and Egyptian Arabic number words. Pure Python."
+2026-12-06T17:49:04Z,shamy-tarqim,0.1.0,Omar Elshamy,MIT,19095,"Arabic punctuation and the spacing around it: convert the marks next to Arabic text, tidy the spaces, and report what is wrong. Pure Python."
+2026-12-06T17:49:11Z,shamy-huruf,0.1.0,Omar Elshamy,MIT,18349,"Fold Arabic spellings into one shape and build search keys: hamza forms, alef maqsura, ta marbuta, ligatures, diacritics and tatweel. Pure Python."
+2026-12-06T17:49:25Z,axor-openrouter,0.2.0,,MIT,92049,"OpenAI-compatible backend adapter for axor-core: OpenRouter, DeepSeek, Kimi, Qwen, GLM, MiniMax, Mistral, xAI, Groq, Together, Fireworks, Ollama, vLLM, LM Studio"
+2026-12-06T17:51:25Z,tenorquant,0.1.0,Nnamdi Olisaeloka <nnamdi@sigmafieldlabs.com>,MIT OR Apache-2.0,38026721,"Derivatives pricing, calibration, risk, and analytics in Rust."
+2026-12-06T17:52:20Z,babyreqs,0.2.1,babyreqs contributors,MIT,168117,"Git-backed YAML requirements editor with Markdown, math and PlantUML support"
+2026-12-06T17:53:26Z,conda-lite,0.2.1,Your Name <you@example.com>,,11787,A library containing utility functions that can return their own source code.
+2026-12-06T17:54:59Z,sovereign-pii,2.0.0,Rushin Kamani <rushinkamani26@gmail.com>,Apache-2.0,37581,"Air-Gapped, High-Speed Indian PII Defense & AI Token Gateway for DPDP Act Compliance"
+2026-12-06T17:55:32Z,streetframe,0.0.1,,,158897,Provider-neutral street-level imagery as GeoDataFrames (prototype; schema provisional)
+2026-12-06T17:57:13Z,wow-ask,0.0.1,,GPL-3.0-only AND LicenseRef-wask-mixed-data,28066210,"와스크(Wask, Wow Ask): WoW Forever 인게임 질문 도우미(애드온 + 로컬 claude -p 백엔드 + 로컬 DB/위키)"
+2026-12-06T17:57:45Z,gow,0.3.0,KINETIC,MIT,3392363,A modular agent SDK for the KINETIC coding agent.
+2026-12-06T18:03:02Z,local-ai-doctor,0.2.1,,MIT,66262,"Read-only diagnostics for local AI on Windows, Linux and macOS"
+2026-12-06T18:05:46Z,complead-transaction-fraud-monitoring,0.1.0rc4,OpenAPI Generator community,Apache-2.0,326701,complead TransactionFraudMonitoring API (v3) client for Python with OAuth client credentials built in
+2026-12-06T18:09:05Z,coretrace,1.0.0,,,21628859,Local-first Observability & HITL Interceptor for AI Agents
+2026-12-06T18:09:31Z,python-backend-server,0.1.0,Platform Team,MIT,453783,Reusable FastAPI backend framework for SaaS microservices.
+2026-12-06T18:11:12Z,mealytest,0.2.0,Scheherazade <contact.kaxtr@gmail.com>,Apache-2.0,82988,FSM conformance testing with k-complete test suites (W/Wp/HSI methods) for Mealy machines
+2026-12-06T18:15:07Z,bormotograf,0.1.0,,Apache-2.0,135194,"Распознавание и синтез русской речи на своём компьютере: голосовой разговор с агентом, расшифровка звонков и файлов"
+2026-12-06T18:16:23Z,withangel,0.1.0,,MIT,10700,Mask and restore text with Angel's masking API. Standard library only.
+2026-12-06T18:17:36Z,tack-dataset,0.8.0,"Kitware, Inc.",BSD-3-Clause,2830934,"Tack — datasets, the algorithms of scientific visualization, and field expressions"
+2026-12-06T18:19:10Z,heed-map,0.1.0,"""Heed (Digital Development International LLC)"" <hello@takeheed.ai>",MIT,189412,"Draw your AI agents' work as a transit map, from the logs already on your computer."
+2026-12-06T18:19:18Z,czb-cli,0.2.2,,,25665,CZB 算力租用：命令行工具 czb 和 Python SDK
