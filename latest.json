@@ -1,34 +1,27 @@
 {
   "list": {
-    "count": 39,
-    "from": "2026-12-06T11:20:05.919425Z",
-    "path": "data/new-packages-2026-12-06T12-19-01-205899Z.csv",
-    "to": "2026-12-06T12:19:01.205899Z"
+    "count": 43,
+    "from": "2026-12-06T12:19:01.205899Z",
+    "path": "data/new-packages-2026-12-06T13-19-00-831014Z.csv",
+    "to": "2026-12-06T13:19:00.831014Z"
   },
   "pending": [
     {
       "attempts": 1,
+      "created_at": "2026-12-06T12:28:18Z",
+      "package": "Traceveil-PY",
+      "since": "2026-12-06T12:19:01.205899Z",
+      "version": null
+    },
+    {
+      "attempts": 2,
       "created_at": "2026-12-06T11:55:11Z",
       "package": "tide-ide",
       "since": "2026-12-06T11:20:05.919425Z",
       "version": null
-    },
-    {
-      "attempts": 1,
-      "created_at": "2026-12-06T12:17:01Z",
-      "package": "tigrbl-cron",
-      "since": "2026-12-06T11:20:05.919425Z",
-      "version": "0.3.0.dev0"
-    },
-    {
-      "attempts": 1,
-      "created_at": "2026-12-06T12:18:42Z",
-      "package": "tigrdt",
-      "since": "2026-12-06T11:20:05.919425Z",
-      "version": "0.1.0"
     }
   ],
-  "serial": 44673687,
+  "serial": 44675315,
   "source_truncated": false,
-  "window": "2026-12-06T12:19:01.205899Z"
+  "window": "2026-12-06T13:19:00.831014Z"
 }

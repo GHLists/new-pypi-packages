@@ -1,0 +1,44 @@
+created_at,package,version,author,license,size,summary
+2026-12-06T12:17:01Z,tigrbl-cron,0.3.0.dev0,Jacob Stewart,Apache-2.0,35478,"Portable Tigrbl scheduling, webhook ingress and operation callbacks."
+2026-12-06T12:18:42Z,tigrdt,0.1.0,,,151609,Tigrbl scalar kind registry and support metadata.
+2026-12-06T12:19:14Z,tigrstore,0.1.0,,Apache-2.0,388276,Storage primitives and public interfaces for Tigrstore.
+2026-12-06T12:20:21Z,skillrack-automation,1.0.1,Vinoth,Apache-2.0,82705,"Autonomous Skillrack coding challenge solver powered by Kimi WebBridge, OCR CAPTCHA solving, and multi-provider LLM fallback."
+2026-12-06T12:22:30Z,aegis-testing,2.1.0,,"MIT License Copyright (c) 2026 Artify24 Permission is hereby granted, free of charge, to any person…",320424,Aegis AI Security & Governance SDK — local MicroBrain defense-in-depth for AI agents
+2026-12-06T12:25:50Z,olonghon-sdk,0.2.0a2,,"MIT License Copyright (c) 2026 Olonghon contributors Permission is hereby granted, free of charge,…",17584246,Python client for the Olonghon developer preview
+2026-12-06T12:28:39Z,atoms-md,1.0.1,Christian Engel <chris@christianengel.dev>,MIT,344788,GPU-accelerated molecular dynamics engine in NVIDIA Warp with machine-checked Lean 4 force-field specifications and certified numerical error bounds
+2026-12-06T12:29:26Z,minbit,3.2.0,NeiH4207,"MIT License Copyright (c) 2026 NeiH4207 Permission is hereby granted, free of charge, to any person…",1911385,"Cross-platform minimum-bit lossless compression library (Bitwise Context Mixing, format v3)"
+2026-12-06T12:33:09Z,dotcolors,1.0,Suitne7,MIT,7636,"An easy to use, dot-notation color library for Python"
+2026-12-06T12:34:17Z,perception-sdk,0.1.0,Metacog Labs,MIT,58995,A Python client and command line for the Perception console API
+2026-12-06T12:37:56Z,episodely-envcheck,0.1.0,episodely,MIT,11658,Lint .env files and compare them with .env.example. Values are never printed.
+2026-12-06T12:38:23Z,vibesecure,0.1.0,V1Adait,LicenseRef-Proprietary,2314734,Your security companion that runs entirely on your Claude Code subscription
+2026-12-06T12:40:20Z,bookinfo,1.0.0,,MIT,18607,"Python client for the free shlf.bid book API: books, authors, series, ISBNs and covers"
+2026-12-06T12:41:00Z,railtheway,0.2.0,,MIT,25796,Typed success and failure results with optional exception tracebacks.
+2026-12-06T12:41:06Z,tiangang-hu,0.1.0,元极恒一 (tanbopiao),MIT,8834,"Refinement crucible MCP: multi-pass refinement with full provenance. Pure stdlib, zero deps."
+2026-12-06T12:42:03Z,ddigraph-core,0.6.0,Philippe Bisson,MIT,10283245,The optional Rust engine of ddigraph: reads DDI XML files into ddigraph's graph IR
+2026-12-06T12:42:11Z,gleamwall,0.1.0,GleamWall,MIT,21320,昭楹 GleamWall 数据接口 Python 客户端：13F 机构持仓、内部人交易、财报和因子，取来就是 DataFrame
+2026-12-06T12:42:59Z,pebbenote-cli,1.6.0,Grzegorz Koperwas,AGPL-3.0-only,79299,Command line client for pebbenote
+2026-12-06T12:43:17Z,mailadapter,0.1.0.dev1,KarstCoding,MIT,22343,"A lightweight, typed Python email client."
+2026-12-06T12:46:17Z,szl-governed-norm,0.2.0,"SZL Holdings, Stephen Lutar",Apache-2.0,40991,Governed normalization kernels (RMSNorm/LayerNorm) for the Hugging Face Kernel Hub — a pure-PyTorch universal kernel with an optional hash-chained audit-receipt path.
+2026-12-06T12:46:23Z,epixyz,0.0.0,,,2937,
+2026-12-06T12:46:23Z,governed-inference-meter,0.3.0,Stephen Lutar <stephenlutar2@gmail.com>,Apache-2.0,58695,"Energy-metered, governed inference receipts: NVML joules, tokens/joule, an advisory policy gate, and a tamper-evident SHA-256 hash-chained receipt. Honest by design — MEASURED only with NVML."
+2026-12-06T12:46:55Z,manuscript-stats-check,0.1.0,QKCLAW Team <hello@qkclaw.com>,MIT,22378,"Zero-dependency deterministic checker for OR/HR/RR, 95% confidence intervals, and P-value consistency in academic manuscripts (Altman-Bland method)."
+2026-12-06T12:46:59Z,gbt7714-2025-check,0.1.0,QKCLAW Team <hello@qkclaw.com>,MIT,18087,Zero-dependency GB/T 7714-2025 reference format linter and Crossref DOI / retraction verifier for academic manuscripts.
+2026-12-06T12:47:12Z,pyfred-client,0.2.0,Hugo Morão <132693995+hmorao95@users.noreply.github.com>,MIT,67241,"Python wrapper for the St. Louis Fed's FRED and ALFRED API: economic time series, their revisions and vintages, searches, categories, releases and tags as typed pandas or polars DataFrames."
+2026-12-06T12:48:58Z,bpstat-pt-api,0.6.0,Hugo Morão <132693995+hmorao95@users.noreply.github.com>,MIT,70514,A typed Python wrapper for the Banco de Portugal BPstat statistics API.
+2026-12-06T12:49:31Z,daims-validation,0.1.0a1,"Ramtin Zargari Marandi, Anne Svane Frahm, Maja Milojevic",MIT,29046,Validate and document datasets for biomedical and clinical machine learning
+2026-12-06T12:50:39Z,squidlor,0.1.0,squidlor-python contributors,MIT,53459,"Python client for the Squidlor oracle REST API: on-chain price feeds, history, audit trails, provider scorecards, realtime prices and the daily price book."
+2026-12-06T12:51:30Z,generativeaikit,0.1.0a1,Charles Poli <cpoli374@gmail.com>,MIT,11228024,"An educational toolkit for language models and generative AI, built from scratch in NumPy: history, mathematics, tiny models and gallery experiments."
+2026-12-06T12:51:55Z,ttkps6,0.0.1,gwood <engineergipbili@163.com>,,12767,"This library simplifies PySide6 and extends the functionality of Tkinter. You can write code in the Tkinter style to create native PySide6 GUI windows, allowing you to avoid the default appearance of…"
+2026-12-06T12:54:10Z,major-chat,0.2.0,,GPL-3.0-or-later,42961,"Full-screen terminal chat for Major, a tiny language model (sign-in required)."
+2026-12-06T12:55:57Z,kaupler,0.0.0,,MIT,1676,"Kaupler: placeholder, the first release of the Python SDK follows soon."
+2026-12-06T12:58:13Z,papilio-db,6.0.0,,MIT,415506,Typed relational database tools for modular Python applications
+2026-12-06T13:00:29Z,roonctl,1.0.0,roonctl contributors,MIT,431422,"Control Roon from the command line or an AI agent: zones, playback, volume, browsing and live events."
+2026-12-06T13:01:45Z,hearthwatch,0.3.0,Hearthwatch,Apache-2.0,107190,"Check code before you install it, find live keys in git history, and watch a Linux server's packages. Reports only; never blocks or deletes."
+2026-12-06T13:04:19Z,secure-my-env,0.1.0,Incode BD <contact@incodebd.com>,MIT,957014,Encrypted .env sharing and smart diff/merge CLI powered by Rust
+2026-12-06T13:04:44Z,kavach-ai-sdk,0.4.0,,Apache-2.0,80401,Official Python SDK for the Kavach governed agent platform (preview).
+2026-12-06T13:10:59Z,historecon,0.2.0,Historecon contributors,MIT,111285,Explainable diagnostics for industrial time-series data
+2026-12-06T13:11:18Z,pyxtviz,0.0.1,Frederick Kahindo,MIT,1024125,"Panel-data visualisation in Python: from a declared panel to a finished figure in one line, with full control of the result. Companion of pyxtpanel."
+2026-12-06T13:11:23Z,comes,0.3.0,Calin-Adrian Comes <calin.comes@umfst.ro>,MIT,262980,"COMES - COx with MEmory via Stable subordinators: recurrent events with memory, regression on an operational clock"
+2026-12-06T13:12:14Z,time-format-converter,0.1.0,Nivedh Govil,MIT,6419,A lightweight utility to convert 12-hour (AM/PM) time strings into 24-hour format.
+2026-12-06T13:13:17Z,ecc-surrogate,3.0.0,Alok Pandey,MIT,215992,Fast eccentric multi-mode surrogates (aligned-spin and precessing) and residual-eccentricity PE tools for TEOBResumS-Dali and SEOBNRv5EHM
+2026-12-06T13:14:07Z,security-gate,5.7.0,Vitor,MIT,135425,Portão de segurança para código: roda vários scanners e decide PASSOU/REPROVOU.
