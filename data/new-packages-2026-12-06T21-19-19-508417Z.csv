@@ -1,0 +1,41 @@
+created_at,package,version,author,license,size,summary
+2026-12-06T20:20:24Z,jevy,0.2.0,Sang Doan,MIT,1722152,Statically checked decision flows: explicit rules paired with system-1 decision models.
+2026-12-06T20:24:28Z,donsoft-connect,1.0.1,,MIT,14475,"Donsoft Connect server SDK: public REST API client, webhook signature check, identity userHash. Standard library only."
+2026-12-06T20:26:38Z,delemin,0.1.0,delemin.tech_ ApS,MIT,95033,"Python SDK for deleminAPI – official data on Danish companies (CVR, annual reports, owners, capital, notices, properties)."
+2026-12-06T20:29:07Z,primateface,1.0.0,"Felipe Parodi <fparodi@upenn.edu>, Jordan Matelsky <jmatelsky@upenn.edu>",MIT,500706,A Machine Learning Resource for Automated Face Analysis in Human and Non-human Primates
+2026-12-06T20:30:01Z,gitbills,0.1.2,Fitz Doud,MIT,123398,"Offline PR security X-Ray (14 rules), anti-slop and AGENTS.md policy preflight, queue triage and contributor standing for GitHub pull requests. Standard library only."
+2026-12-06T20:30:49Z,uk-school-term-dates,2026.12.0,Juan Garcia Alvite,Apache-2.0 AND CC-BY-4.0,727976,"State-school term dates for every UK education authority, plus UK bank holidays, from official sources."
+2026-12-06T20:33:18Z,kalamos,0.1.0,nashid,MIT AND Apache-2.0,87949,"PDF to markdown that checks its own work: proven layout engines, verified page by page against the PDF text layer."
+2026-12-06T20:35:08Z,gram-frame,0.1.8,,MIT,2147634,"The gram frame: a flat table of elements lowered from gram text, with diagnostics"
+2026-12-06T20:35:30Z,ask-or-act,1.0.0,Sam Adarsh,MIT,465553,Tells you when an AI's decisions can be trusted and when to escalate to a human.
+2026-12-06T20:36:30Z,langchain-lowrefusal,0.1.0,LowRefusal <support@lowrefusal.com>,MIT,7087,LowRefusal chat models for LangChain
+2026-12-06T20:39:07Z,stackdoctor-cli,1.0.1,Hussein Haidar Ahmad,Apache-2.0,249553,AI-powered integration validation and root cause analysis for containerized applications.
+2026-12-06T20:40:06Z,kjsitgenai1,0.1.2,Neel Parekh,,15176,A python library with pre-written GENAI codes and examples
+2026-12-06T20:47:49Z,glossapp,0.1.0,Odysseas Chlapanis,MIT,135378,"Η ΓΛΩΣΣΑ του σχολείου σε Python, Jupyter και Google Colab, με μηνύματα λάθους στα ελληνικά"
+2026-12-06T20:58:04Z,pwd-client,3.0.0,viraj-sh,MIT,53727,"Download Notes, DPPs and Quizes from pw.live"
+2026-12-06T20:58:28Z,anyvoice-rs,0.2.0,,MIT,18417243,"Async Rust-backed Text-to-Speech for Python (Edge TTS, OpenAI, ElevenLabs, word timings, disk cache)"
+2026-12-06T20:58:42Z,amark,0.1.0,Wolfberry AB,MIT,70330,A lightweight metadata layer for making repositories self-describing
+2026-12-06T21:01:29Z,datacut-native,0.1.0,Benjamín Ubilla <benjamin.ubilla@uc.cl>,MIT,5841654,The Rust core of DataCut: SVG parsing and per-frame geometry
+2026-12-06T21:01:46Z,datacut,0.1.0,Benjamín Ubilla,MIT,1909594,"Programmatic animated video, on the desktop and in the browser"
+2026-12-06T21:04:18Z,engtest,0.1.0,,MIT,15492,A Python test runner
+2026-12-06T21:04:43Z,zero-vllm,0.1.0,hychen11,Apache-2.0,431673,"A small, test-driven vLLM-inspired inference engine for Qwen3 models"
+2026-12-06T21:05:02Z,django-fetchlens,0.1.0,Ivo Donchev,MIT,21284,Spot N+1 queries and over-fetched model fields in your Django views.
+2026-12-06T21:05:02Z,pyrefman-bibtex,0.1.0a1,,MIT,15880,BibTeX importer and exporter plugin for pyrefman
+2026-12-06T21:05:08Z,pyrefman-csl,0.1.0a1,,MIT,11256,CSL-JSON importer and exporter plugin for pyrefman
+2026-12-06T21:06:39Z,kicad-forge,0.1.0,Albert Cornelissen,MIT,986399,"KiCad boards from idea to fab, driven by a coding agent: headless schematic, layout, routing and fab output, with gates that refuse known mistakes"
+2026-12-06T21:06:49Z,eve-core-lib,0.1.1,,MIT,1736762,"Reusable building blocks for EVE Online third-party apps: ESI client, EVE SSO, static data, and a dogma fitting engine, and game math for skills, industry, reprocessing, trading and travel."
+2026-12-06T21:10:33Z,web-sentinel,3.2.0,Angga Pratama,MIT,229540,Modular Web Reconnaissance & Vulnerability Audit Toolkit in Pure Python (zero dependencies)
+2026-12-06T21:11:22Z,zsort,0.1.0,Matthew Scheifer,MIT,9593,An auto-formatter for large Python literals
+2026-12-06T21:12:05Z,ssrobot,0.1.0,Siddhartha Srinivasa,MIT,1490912,"A small simulator-neutral robot interface for planning, policies, and real-world execution."
+2026-12-06T21:12:32Z,citebot,1.0.0,,Apache-2.0,588965,"Name the held EU, Swiss, UK or US article, with its version date and source. Not a compliance opinion."
+2026-12-06T21:12:48Z,vkcascade,0.1.0a2,Billy Blackburn,MIT,28388267,"Learn how Machine Learning, Feature Selection, and Deep Learning work on the GPU you already own via Vulkan — no ROCm or modern CUDA GPU required"
+2026-12-06T21:13:54Z,ferrigments,2.21.0.post2,Bugsink,BSD-2-Clause AND MIT AND CNRI-Python,18408059,Pygments with in-process regex budgets for syntax highlighting.
+2026-12-06T21:15:20Z,smolagents-specstream,0.1.0,SpecStream <support@specstream.ai>,MIT,21056,"SpecStream live web search, 4.6M+ buyable datasets, subprocessor intelligence, and SEC Form ADV private funds tools for Hugging Face smolagents. $2 free API credit on signup, no card required."
+2026-12-06T21:15:24Z,autogen-specstream,0.1.0,SpecStream <support@specstream.ai>,MIT,21007,"SpecStream live web search, 4.6M+ buyable datasets, subprocessor intelligence, and SEC Form ADV private funds tools for Microsoft AutoGen. $2 free API credit on signup, no card required."
+2026-12-06T21:15:28Z,dspy-specstream,0.1.0,SpecStream <support@specstream.ai>,MIT,21421,"SpecStream live web search, 4.6M+ buyable datasets, subprocessor intelligence, and SEC Form ADV private funds tools for Stanford DSPy. $2 free API credit on signup, no card required."
+2026-12-06T21:15:31Z,agno-specstream,0.1.0,SpecStream <support@specstream.ai>,MIT,20916,"SpecStream live web search, 4.6M+ buyable datasets, subprocessor intelligence, and SEC Form ADV private funds tools for Agno Agents. $2 free API credit on signup, no card required."
+2026-12-06T21:15:33Z,dns-hygiene-checker,2.0.0,Errant Solutions <hello@errant.solutions>,MIT,73136,"Find dangling DNS records and subdomain-takeover setups, plus CAA and DNSSEC checks, via DoH"
+2026-12-06T21:15:41Z,aws-waste-finder,1.3.1,Errant Solutions <hello@support.errant.solutions>,MIT,53356,Read-only AWS cost-drain scanner across regions with estimated monthly savings
+2026-12-06T21:15:45Z,cert-transparency-watcher,1.4.0,Errant Solutions <hello@errant.solutions>,MIT,47184,"Watch Certificate Transparency logs for new certificates, unexpected issuers and subdomains"
+2026-12-06T21:15:50Z,cron-sanity-checker,1.3.0,Errant Solutions <hello@errant.solutions>,MIT,47465,"Lint cron schedules: impossible dates, typos, DOM/DOW OR gotcha, DST gaps, plain-English descriptions"
+2026-12-06T21:19:10Z,tokstress,0.1.2,Nikos Kyriazis,Apache-2.0,7139218,"Streaming load tester for OpenAI-compatible LLM inference servers: TTFT, TPOT, ITL and goodput"
