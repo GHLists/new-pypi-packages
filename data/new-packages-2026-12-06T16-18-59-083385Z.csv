@@ -1,0 +1,40 @@
+created_at,package,version,author,license,size,summary
+2026-12-06T15:23:40Z,faberlang,1.32.0,,MIT OR Apache-2.0,98278162,Faber programming language compiler and build tool
+2026-12-06T15:24:01Z,gemini-chat-sync,1.1.0,David Kracht <david.kracht@mail.de>,MIT,80276,"Incremental backup, overview indexing, and bidirectional sync for Google Gemini Web chats (CLI + Agent Skill)"
+2026-12-06T15:26:15Z,mansio-core,0.3.0,Oaklight <oaklight@gmx.com>,MIT,72095,"Shared wire types, contracts and the Transport protocol for MANSIO."
+2026-12-06T15:28:07Z,equilibrator-estimator,0.1.0b1,Elad Noor <elad.noor@weizmann.ac.il>,MIT,47831281,"Estimates of the standard Gibbs energy, entropy and enthalpy of biochemical reactions"
+2026-12-06T15:28:59Z,mazin-mes,3.6.1,Mazin,"MIT License Copyright (c) 2026 Mazin Permission is hereby granted, free of charge, to any person ob…",636233,"Mazin Engineering Standard (MES) & Workbench: spec-driven lifecycle, quality gates (G1-G10), stack detection, security audit, and bounded multi-provider AI coding agent."
+2026-12-06T15:30:06Z,privyscope-llm-api,0.2.0,privyscope,Apache-2.0,50400,"Verify privyscope detections with an online LLM (OpenAI, Gemini, Claude); API keys are stored encrypted"
+2026-12-06T15:30:15Z,privyscope-llm-local,0.2.0,privyscope,Apache-2.0,45450,"Connect privyscope to a local LLM you already run: single-pass logprob scoring of PII candidates, no generation"
+2026-12-06T15:32:42Z,toggle-sdk,0.1.0,x1991 Labs,MIT,152848,"Toggle feature flags for Python servers: local evaluation, identical to the TypeScript engine."
+2026-12-06T15:32:45Z,py-tdx-mcp,1.0.6,,,193754,Python TDX MCP Server
+2026-12-06T15:34:48Z,pcfetch,0.1.0,Brown Dog Software LLC,MIT,115283,Keep a shared folder of USPTO Patent Center's Applications and Correspondence XML exports current.
+2026-12-06T15:34:54Z,cs-temporal,0.2.1,ConductScience Foundation,Apache-2.0,42901,"Zero-dependency bitemporal meta-analysis geometry, autonomous changepoint detection (Max-Q_cp), live retraction purge, and W3C SPARQL 1.1 Rule_H0f export."
+2026-12-06T15:37:29Z,seaview,0.6.0,Bror Jonsson <brorfred@gmail.com>,MIT,4967474,Cruise support package for generating oceanographic map tiles
+2026-12-06T15:38:49Z,redu-sandbox-sdk,0.1.1,redu.cloud,Apache-2.0,266813,"Python client for the redu.cloud API: sandboxes, isolated machines for running commands."
+2026-12-06T15:39:44Z,synthvisa,0.1.0,,Apache-2.0,43151,Python SDK: C2PA Content Credentials for AI-generated images and evidence for AI-generated text
+2026-12-06T15:39:47Z,libur-indonesia,0.1.0,alanarethusa-dev,MIT,13227,"Indonesian national holidays and cuti bersama, from the official SKB 3 Menteri"
+2026-12-06T15:39:51Z,penfold,0.0.1,Steve Abraham,MIT,4034,A static site generator for personal websites.
+2026-12-06T15:39:53Z,puzzleworks,0.1.4,Chris Hanscom,MIT,245070,Generate printable and interactive puzzles with Python.
+2026-12-06T15:41:31Z,ovos-skill-chess,0.1.0a2,emkay-voice,Apache-2.0,385861,"Chess against Emkay, by voice"
+2026-12-06T15:43:16Z,registryhound,0.1.0,Opimus LLC,MIT,9163,"Zero-dependency client for RegistryHound: US federal public registries (FMCSA, FAA, SEC, NPI, OFAC, FDIC and more) with change detection"
+2026-12-06T15:43:39Z,tgext.scheduler,2.0,TurboGears Team <turbogears@groups.google.com>,MIT,19021,Background task scheduler for TurboGears2
+2026-12-06T15:43:49Z,grnmetrics,0.1.0rc4,José Eduardo Henriques da Silva,,81567,Evaluation metrics for gene regulatory network inference
+2026-12-06T15:43:49Z,yapping-ansirithm,0.1.0,Patrick Ghetea <ghetea_patrick@outlook.com>,,26162,
+2026-12-06T15:43:58Z,lfit-python,0.1.0,Stuart Littlefair,,1933603,Hierarchical MCMC fitting of cataclysmic variable eclipse lightcurves with lfit_rs
+2026-12-06T15:46:53Z,yapping-debugrithm,0.1.0,Patrick Ghetea <ghetea_patrick@outlook.com>,,17229,
+2026-12-06T15:49:38Z,claude-quota-mcp,0.2.1,Pavol,"MIT License Copyright (c) 2026 Pavol (github.com/PavolKum) Permission is hereby granted, free of ch…",51776,MCP server that lets an AI agent check its own Claude usage limits and plan long-running work around resets.
+2026-12-06T15:50:52Z,yapping-filorithm,0.1.0,Patrick Ghetea <ghetea_patrick@outlook.com>,,29400,
+2026-12-06T15:51:49Z,maestro7it-trainer,1.7.0,Школа программирования Maestro7IT,LicenseRef-Maestro7IT-Commercial-1.0,258218,"Maestro7IT Code Coach — интерактивный тренажёр Python в вашем терминале: 31 урок (основы, SQL, алгоритмы), 100 задач с автопроверкой, XP, подсказки, достижения"
+2026-12-06T15:55:08Z,yapping-murf,0.1.0,Patrick Ghetea <ghetea_patrick@outlook.com>,,60758,
+2026-12-06T15:57:24Z,scraping-pipeline,1.6.4,Eric Chastan,,192585,scraping pipeline framework
+2026-12-06T16:02:24Z,cernisdata,0.1.0,,,52941,"Python SDK for Cernis Data: people, company, contact, signal and web data behind one API key."
+2026-12-06T16:02:29Z,rb2-connections,0.0.1rc1,,MIT,80482,"Connected tools for the ragbits serving layer — declared connections, credential resolvers, and the SDK-neutral tool builder, as a serve extension"
+2026-12-06T16:03:52Z,rb2-adapters-claude,0.0.1rc1,,MIT,21493,Claude Agent SDK adapter for the ragbits AG-UI serving layer — imports as rb2.adapters.claude
+2026-12-06T16:04:24Z,orchetto,0.1.0,Brython Caley-Davies,MIT,3189914,"A local-first, notebook-native pipeline runner."
+2026-12-06T16:05:16Z,rb2-adapters-openai,0.0.1rc1,,MIT,19619,OpenAI adapter for the ragbits AG-UI serving layer — imports as rb2.adapters.openai
+2026-12-06T16:06:24Z,rb2-adapters-pydantic,0.0.1rc1,,MIT,45770,Pydantic AI adapter for the ragbits AG-UI serving layer — imports as rb2.adapters.pydantic
+2026-12-06T16:14:34Z,mlx-littlebit,0.6.0,,MIT AND CC-BY-NC-4.0,149650,Run Samsung Labs LittleBit sub-1-bit quantized models with MLX / mlx-lm
+2026-12-06T16:15:41Z,flide-d1-typed,0.1.0,,LicenseRef-LFM-Open-License-1.0,59032,Typed questions of LiquidAI's d1 decision models for Flide
+2026-12-06T16:16:11Z,byebuild,0.2.0,,MIT,85071,"Find and delete node_modules, .venv, target/ and other dev junk to free disk space."
+2026-12-06T16:18:37Z,bauson,1.7.0,SAUMS <BausonSupport@gmail.com>,MIT,52245,An asynchronous Python library for building bots for the Bale messenger.
