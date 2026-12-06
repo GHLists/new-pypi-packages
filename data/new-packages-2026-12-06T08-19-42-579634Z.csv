@@ -1,0 +1,31 @@
+created_at,package,version,author,license,size,summary
+2026-12-06T07:22:58Z,tortoise-orm-studio,1.0.0,Aldane <aldanehutchinson5@gmail.com>,MIT,2626523,"A browser-based data viewer/editor for Tortoise ORM, with adapters for any framework."
+2026-12-06T07:29:08Z,flash-l2sca,0.1.0,flash-l2sca Contributors,MIT,66150,"Zero-Java, GPU/MPS-batched Python implementation of Lu (2010)'s L2 Syntactic Complexity Analyzer powered by Stanford Stanza."
+2026-12-06T07:29:40Z,no-more-cn-in-ko,0.1.0,,MIT,4279028,한국어 앱에 섞인 한자를 한국 한자음으로 변환하는 경량 라이브러리
+2026-12-06T07:32:08Z,cyclic-constraint-engine,0.1.0,,,30777,Experimental cyclic alignment constraint-ledger prototype
+2026-12-06T07:32:29Z,math-problem-solve,0.2.1,,MIT,25533,Dependency-free client for a self-hosted one-shot OpenAI text and photo solver
+2026-12-06T07:37:20Z,birdingbuddy-mcp,0.2.2,,MIT,95097,BirdingBuddy public MCP stdio bridge and offline demo
+2026-12-06T07:37:53Z,daecore,0.3.0,Tuan Hoang,Apache-2.0,7347984,"One memory for all your AI agents, stored locally and encrypted."
+2026-12-06T07:37:56Z,sm-signing,0.3.1,Sharath (Stellarminds),MIT,173203,"Algorithm-agile signing for agent attestations: Ed25519 and ML-DSA (FIPS 204) behind one seam, plus a hybrid profile carrying both. Zero runtime dependencies."
+2026-12-06T07:40:09Z,nini-acp-bridge,0.4.7,,MIT,55744,Bridge the Nini Runtime Adapter contract (§25) onto the Agent Client Protocol (ACP)
+2026-12-06T07:41:26Z,molecule-mcp,0.1.1,,Apache-2.0,66611,"Molecule Lineage MCP stdio-to-HTTPS bridge, receipt verifier, and air-gapped snapshot reader"
+2026-12-06T07:43:52Z,quik-clip-mcp,3.2.0,Kyr-69,MIT,1467849,"QuiK-Clip — Packaged local-first & remote MCP server and CLI for automated 16:9 to 9:16 stream clipping with YOLOv11 tracking, karaoke captions, Publish Kits, and NVENC"
+2026-12-06T07:49:44Z,langchain-scrapingrabbit,0.1.0,,MIT,12776,"LangChain tools and document loader for the ScrapingRabbit web data API: YouTube transcripts and comments, TikTok, Instagram, X, Amazon, Google and SEO data for agents and RAG."
+2026-12-06T07:50:08Z,llama-index-tools-scrapingrabbit,0.1.0,,MIT,11219,"LlamaIndex tool spec for the ScrapingRabbit web data API: YouTube transcripts and comments, TikTok, Instagram, X, Amazon, Google and SEO data for agents."
+2026-12-06T07:50:11Z,crewai-scrapingrabbit,0.1.0,,MIT,11147,"CrewAI tools for the ScrapingRabbit web data API: YouTube transcripts and comments, TikTok, Instagram, X, Amazon, Google and SEO data for your crews."
+2026-12-06T07:50:39Z,uzpay,0.1.0,,MIT,43717,"Click and Payme merchant APIs for Python: checkout links, webhook handling, Django integration. No dependencies."
+2026-12-06T07:51:06Z,odkn,0.5.0,Andres Chirinos,Apache-2.0,248128,"Open Data Knowledge Network (ODKN) hexagonal Python SDK, validator, offline Ed25519 DSSE verifier, profiler, and MCP stdio server over OKF v0.3."
+2026-12-06T07:51:46Z,gaep,0.1.0.dev0,Open T Labs LLC <hello@opentlabs.com>,Apache-2.0,11480,Governed Action Execution Protocol by Open T Labs (placeholder; first release coming soon)
+2026-12-06T07:53:28Z,maildrop-cx-easy-wrapper,0.2.0,adhad,MIT,24154,maildrop.cx の非公式クライアント（CLI・同期・非同期）
+2026-12-06T07:58:57Z,breakpoint-scan,1.0.0,Harshitraiii2005,MIT,63840,"Local, zero-dependency full-stack bug scanner and release gate: code, secrets, API contract, deployment, CVEs, live probing."
+2026-12-06T08:02:23Z,quantplan,0.1.0,Samir Baladi,MIT,63951,QuantPlan: Migration Decision Stability under Joint Temporal and Operational Uncertainty
+2026-12-06T08:02:31Z,labelpin,0.1.0,Taeyun Kim <taeyun.kim03@outlook.com>,BSD-3-Clause,992746,"Draggable, persistent cluster labels for single-cell UMAP plots"
+2026-12-06T08:03:05Z,whileitruns,0.1.0,Dhairya Maradiya,,84532,"Connect Claude Code to WhileItRuns: alerts when your agent is done, cards while it works. Not affiliated with Anthropic."
+2026-12-06T08:03:15Z,fast2dev-platform,1.0.0,M7XLab <support@fast2.dev>,MIT,2180480,"fast2.dev installer: deploy the open-source data platform to Kubernetes on GKE, EKS or your own cluster."
+2026-12-06T08:04:58Z,tannhauser,0.2.0,,"MIT License Copyright (c) 2026 Tannhauser Contributors Permission is hereby granted, free of charge…",55309,"A persistent, self-certifying cryptographic passport for AI."
+2026-12-06T08:05:34Z,declarative-diagram,0.1.0a0,declarative-diagram contributors,Apache-2.0,270577,"Declarative flowcharts and ER diagrams: describe the model, get a routed SVG."
+2026-12-06T08:10:19Z,agentid-mcp,0.1.0,AgentID Contributors,MIT,12606,Drop-in MCP middleware that verifies AgentID passports and enforces tool-level authorization.
+2026-12-06T08:10:23Z,agentid-core,0.1.0,AgentID Contributors,MIT,30938,Vendor-neutral cryptographic identity and delegation for AI agents (MCP & A2A).
+2026-12-06T08:11:07Z,variate,0.1.0,Armin Banaei,Apache-2.0,118639303,"Python-like dynamic typing and NumPy-style N-dimensional tensors, with an information-theory and gradient-boosting layer."
+2026-12-06T08:11:11Z,prism-search,0.2.0,Prism Search Contributors,MIT,848831,"Verify up to 50 URLs into a compact fact table, or give local agents free keyless web search."
+2026-12-06T08:16:46Z,datalayer-docs,0.0.0,Datalayer,MIT,3509,Datalayer Docs: rich documents with live Jupyter cells (placeholder release; the package ships from 0.0.1)
