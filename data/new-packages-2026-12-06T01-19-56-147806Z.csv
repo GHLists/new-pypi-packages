@@ -1,0 +1,28 @@
+created_at,package,version,author,license,size,summary
+2026-12-06T00:22:03Z,qor,0.3.0,,Apache-2.0,10424,Ϙ Alias package for qor-harness — a TUI-first Python agent harness
+2026-12-06T00:22:27Z,jj2,0.7.0b1,Manolis Stamatogiannakis,BSD-2-Clause,36085,Juiced Jinja2 command-line tool
+2026-12-06T00:23:25Z,relf-agent,0.1.0a21,RalfNick,Apache-2.0,9198652,Relf-Agent: reliable and extensible lifecycle framework for intelligent agents
+2026-12-06T00:23:57Z,meill,0.1.0,image-mcp-server contributors,MIT,23993,"MEILL: local MCP server to generate & edit images (Z-Image-Turbo, FLUX Kontext). No cloud or keys."
+2026-12-06T00:24:54Z,event-trading-system,1.0.0,Alex Chidera Umeasalugo,MIT,469903,"A causal, event-driven backtesting engine with risk management, realistic execution and rich performance analytics."
+2026-12-06T00:29:09Z,infoblox-audit,1.0.0,jpesqueda,,59820,"Auditoría de solo lectura de Infoblox NIOS vía WAPI: estructura del Grid, IPAM, DHCP, DNS, búsqueda y reportes HTML/JSON/CSV."
+2026-12-06T00:30:01Z,sqlalchemy-abstractions,0.1.1,Winipedia,MIT,10661,Reusable utilities for SQLAlchemy.
+2026-12-06T00:32:11Z,safechunk,0.2.0,,MIT,24219,"Intelligent text chunking for Telegram, Discord, and LLMs with Markdown, HTML, and Unicode safety"
+2026-12-06T00:38:41Z,python-rekor-monitor-al9581,0.1.0,AadarshLN,MIT,17582,CLI tool to verify inclusion and consistency proofs from Sigstore Rekor transparency log
+2026-12-06T00:40:27Z,ganch,0.0.1,Azamat E. Zakirovich,MIT,202966,A multilayer perceptron library built from scratch with NumPy
+2026-12-06T00:41:20Z,latexcheck-2e5,1.3.1,"Alex Dainiak <dainiak@gmail.com>, Mingye Wang <arthur200126@gmail.com>",,71441,LaTeX linter
+2026-12-06T00:42:35Z,humanless-browser-use,0.1.0,Ninety Nine Oranges <hello@usehumanless.com>,MIT,21919,"Identity for AI agents: Humanless custom actions for browser-use 1.0. A real email inbox, parsed OTP codes and magic links, and TOTP 2FA for apps you own or are authorized to test."
+2026-12-06T00:42:42Z,humanless-skyvern-bridge,0.1.0,Ninety Nine Oranges <hello@usehumanless.com>,MIT,20003,"Identity for AI agents: a Skyvern totp_url bridge backed by Humanless. It serves emailed OTP codes, magic links and authenticator (TOTP) codes to Skyvern tasks, for apps you own or are authorized to…"
+2026-12-06T00:44:36Z,ovperf-remote,0.1.3,,Apache-2.0,135694,Remote execution transport layer for ovperf
+2026-12-06T00:47:59Z,robotraconteur-mini-training-sim-assets,0.1.0,"Wason Technology, LLC",Apache-2.0 AND MIT AND BSD-3-Clause,6952166,Web assets (three.js panel and UR5e scene) for the Robot Raconteur mini training simulator
+2026-12-06T00:51:04Z,ovperf-multinode,0.1.3,,Apache-2.0,377198,"Multi-node benchmark sessions, telemetry reduction and span lanes for ovperf"
+2026-12-06T00:51:34Z,hostcap-screen,0.1.0,"Shaibu Ibrahim, P.E.",GPL-3.0-or-later,132445,"Screening of transmission injection capability (hosting capacity) for new generation, with N-1 thermal and voltage checks"
+2026-12-06T00:51:36Z,dyffr,0.0.1,The dyffr project authors,All Rights Reserved,4684,"Stateless state-sync SDK for decoupled, concurrent callers over stdio and JSON-RPC (CLI + MCP transports). Name-reservation placeholder release; see the repository."
+2026-12-06T00:52:30Z,hackforge,0.1.0,,,223318,"H4CK1NG suite on local models: scan, discover, sandbox-reproduce attacks, report. CLI + stdio MCP server, 7 forge_* tools."
+2026-12-06T00:56:26Z,robotraconteur-mini-training-sim,0.1.0,"Wason Technology, LLC",Apache-2.0,36287,"Desktop simulator with a UR5e robot, vacuum gripper and camera using the Robot Raconteur standard types"
+2026-12-06T01:00:08Z,caselinker,0.5.0,Mrinaal Ramachandran,MIT,6077478,Turn public ICAC case reports into cited case records and knowledge graphs.
+2026-12-06T01:01:49Z,sqlm,0.1.0,,MIT,7115718,"Modular Postgres SQL compiler, type-checker, code generator, and language server"
+2026-12-06T01:05:43Z,odoo-addon-l10n-br-account-payment-term-business-day,18.0.1.0.0.2,"KMEE,Odoo Community Association (OCA)",AGPL-3,29989,Move a due date to the previous or next banking business day.
+2026-12-06T01:06:21Z,tup-trust,0.1.0,Zhofri Guaman <telepathy@telepathy-tup.com>,Apache-2.0,59553,"Ed25519-signed messages with pinned keys, anti-replay, key revocation and a signed SHA-256 hash-chained audit log: the security core of TUP"
+2026-12-06T01:18:23Z,proto-bio,0.1.0,"Proto Team, Ben Viggiano, Daniel Guo, Lucas Brennan-Almaraz, Brian Hie, Aditi Merchant",MIT,29392225,A unified library of computational and AI tools for biology
+2026-12-06T01:18:39Z,facelab,0.1.0,Mohamed Shoeib,MIT,9691220,"Face detection, face recognition and facial expression recognition on OpenCV"
+2026-12-06T01:18:39Z,napshield,0.1.0,Jagadeesh Selvaraj <dr.jagadeeshselvaraj@nextgentpl.com>,MIT,36572,Reference implementation of NAP-Shield: layered containment for AI-agent hijacking (agentnap)

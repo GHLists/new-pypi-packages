@@ -8,45 +8,38 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 00:19 UTC
+## Latest list — 2026-12-06 01:19 UTC
 
-New packages created between 2026-12-05 23:19 UTC and 2026-12-06 00:19 UTC.
+New packages created between 2026-12-06 00:19 UTC and 2026-12-06 01:19 UTC.
 
-[Full CSV](data/new-packages-2026-12-06T00-19-24-4487Z.csv)
+[Full CSV](data/new-packages-2026-12-06T01-19-56-147806Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-12-05 23:19:14 | [quixote-engine](https://pypi.org/project/quixote-engine/) | 0.2.0 | Kenn Software, Inc. | 59.9 MB | Query Arrow data and Parquet files from Python or C++ |
-| 2026-12-05 23:20:46 | [viva-mcp](https://pypi.org/project/viva-mcp/) | 0.1.1 | Vivarium Collective | 115.0 kB | An MCP server fronting compose-api: run process-bigraph composites (run/status/… |
-| 2026-12-05 23:21:30 | [agent-build-coordinator](https://pypi.org/project/agent-build-coordinator/) | 0.3.2 | csiprivate | 640.1 kB | Provider-neutral 24/7 multi-agent build coordinator, lease manager, and review… |
-| 2026-12-05 23:25:11 | [peyro-summarizer](https://pypi.org/project/peyro-summarizer/) | 0.1.2 | Jarvis <jarviskrost2000@gmail… | 5.7 kB | An AI powered document summarization |
-| 2026-12-05 23:25:38 | [benchmark-disclosure-audit](https://pypi.org/project/benchmark-disclosure-audit/) | 1.0.0 |  | 5.9 MB | Run the Which Count Settles It? reviewer demo locally and verify its exported r… |
-| 2026-12-05 23:32:05 | [logifos](https://pypi.org/project/logifos/) | 0.1.0 | "Ribose Inc." <open.source@ri… | 10.9 MB | Python runtime for the logifos math formula renderer |
-| 2026-12-05 23:34:42 | [cl1norm](https://pypi.org/project/cl1norm/) | 2.1.0 | Jan Zwiener | 349.2 kB | Fast constrained L1 (least absolute deviations) solver: Barrodale-Roberts simpl… |
-| 2026-12-05 23:37:13 | [wrapkit](https://pypi.org/project/wrapkit/) | 0.4.0 | Hugo Morão <132693995+hmorao9… | 175.7 kB | Shared infrastructure for data-API wrappers: logging with secret redaction, a d… |
-| 2026-12-05 23:37:14 | [nonebot-plugin-spg](https://pypi.org/project/nonebot-plugin-spg/) | 0.1.0 | aknyzsd | 85.5 kB | 私聊匹配「卫戍协议」联合模拟队友的 NoneBot 插件 |
-| 2026-12-05 23:37:47 | [plurto](https://pypi.org/project/plurto/) | 0.0.1 | Plurto | 2.6 kB | Official Python library for building Plurto bots. Reserved name; the full libra… |
-| 2026-12-05 23:38:29 | [openbooktranslation](https://pypi.org/project/openbooktranslation/) | 0.1.0 | Veloso | 4.7 MB | Local-first, open-source pipelines for translating whole books with LLMs you al… |
-| 2026-12-05 23:39:18 | [phaxi](https://pypi.org/project/phaxi/) | 0.1.0 | Clivern <hello@clivern.com> | 12.5 kB | Talk to an Arduino from a Raspberry Pi over serial, one JSON message per line. |
-| 2026-12-05 23:39:45 | [bootlint](https://pypi.org/project/bootlint/) | 0.1.0 | Reflex Hardware Security | 4.4 MB | Boot-chain security auditor for embedded Linux: U-Boot environment, FIT images,… |
-| 2026-12-05 23:40:09 | [baudhound](https://pypi.org/project/baudhound/) | 0.1.0 | Reflex Hardware Security | 5.2 MB | Find UART pins, baud rate and frame format in logic-analyzer captures, and deco… |
-| 2026-12-05 23:40:38 | [fwsift](https://pypi.org/project/fwsift/) | 0.1.0 | Reflex Hardware Security | 15.0 MB | Offline quick-check scanner for extracted embedded/IoT firmware: credentials, k… |
-| 2026-12-05 23:42:02 | [ovos-adventure-plugin-hatchery](https://pypi.org/project/ovos-adventure-plugin-hatchery/) | 0.1.0a1 | emkay-voice | 206.8 kB | The Hatchery: a voice adventure for ovos-skill-adventure - hatch as a brand new… |
-| 2026-12-05 23:42:47 | [anonslide](https://pypi.org/project/anonslide/) | 0.1.0b1 | Nikhil Ravikumar | 2.8 MB | Pseudonymize whole-slide images without rescanning |
-| 2026-12-05 23:43:33 | [sqlglot-flink](https://pypi.org/project/sqlglot-flink/) | 0.2.0 | Mahendran Vasagam <mahendran.… | 57.1 kB | sqlglot-flink, a Flink SQL dialect for sqlglot |
-| 2026-12-05 23:46:45 | [sori-mp3](https://pypi.org/project/sori-mp3/) | 0.1.0 | Jeff (p14jeffwest) | 3.5 MB | MP3 encoder (LAME-level, pure Rust) and decoder for Python: PCM to MP3 and back… |
-| 2026-12-05 23:47:36 | [hwntools-mcpwarden](https://pypi.org/project/hwntools-mcpwarden/) | 0.1.0 | Reflex Hardware Security | 7.9 MB | Heuristic security linter for MCP (Model Context Protocol) client configs, tool… |
-| 2026-12-05 23:54:02 | [parse-py3](https://pypi.org/project/parse-py3/) | 0.1.0 |  | 10.2 kB | Typed tokens, syntax trees, and import sites for Python source |
-| 2026-12-05 23:56:11 | [ovos-adventure-plugin-egg-hunt](https://pypi.org/project/ovos-adventure-plugin-egg-hunt/) | 0.1.0a1 | emkay-voice | 213.9 kB | The Great Egg Hunt: a voice adventure for ovos-skill-adventure - get the golden… |
-| 2026-12-05 23:56:21 | [boyan](https://pypi.org/project/boyan/) | 0.1.0 |  | 199.7 kB | The project's own vocabulary, learned from its files and its tasks: the names t… |
-| 2026-12-06 00:00:01 | [tuihost](https://pypi.org/project/tuihost/) | 0.2.0 | gomesjj | 118.6 kB | Run any TUI in a native desktop window, and bundle it as a macOS/Windows app |
-| 2026-12-06 00:02:39 | [doxtr-secops](https://pypi.org/project/doxtr-secops/) | 0.1.0 | Jens Frey | 123.5 kB | Multi-team security advisory, CVE, bug bounty, risk, and incident remediation t… |
-| 2026-12-06 00:03:47 | [matched-randtest](https://pypi.org/project/matched-randtest/) | 0.1.0 | matched-randtest contributors | 49.4 kB | Exact one-sided randomization tests for matched binary outcomes |
-| 2026-12-06 00:04:04 | [slopless](https://pypi.org/project/slopless/) | 0.0.1 |  | 1.1 kB |  |
-| 2026-12-06 00:05:18 | [evok-build](https://pypi.org/project/evok-build/) | 0.1.0 |  | 27.9 kB | Programmable Python build backend for Evok |
-| 2026-12-06 00:05:40 | [anemones](https://pypi.org/project/anemones/) | 0.1.1 | ellainng | 61.4 kB | First-party multi-mode remote access over serve-gateway. |
-| 2026-12-06 00:07:35 | [zimrose](https://pypi.org/project/zimrose/) | 0.3.0 |  | 228.9 kB | Cultivate ZIM files made by mwoffliner and zimit: hydrate, graft, prune, brace… |
-| 2026-12-06 00:08:12 | [ovos-adventure-plugin-dragons-egg](https://pypi.org/project/ovos-adventure-plugin-dragons-egg/) | 0.1.0a1 | emkay-voice | 198.3 kB | The Dragon's Egg: a voice adventure for ovos-skill-adventure - find the glass,… |
-| 2026-12-06 00:10:12 | [gamai-preflight](https://pypi.org/project/gamai-preflight/) | 0.1.0 | GAMA <info@gamai.io> | 36.3 kB | One preflight gate for agent ingress: prompt-injection text check (gamai-guard)… |
-| 2026-12-06 00:11:31 | [ardlflex](https://pypi.org/project/ardlflex/) | 1.0.0 | "Samuel Asumadu Sarkodie, Ph.… | 94.0 kB | Unified Time-Series, Panel, Nonlinear, IV, and Spatial ARDL Econometric Suite |
-| 2026-12-06 00:11:45 | [geo-lint-ai](https://pypi.org/project/geo-lint-ai/) | 0.0.1 | Xia | 12.8 kB | Deterministic linter for AI readability (GEO): catches CSR shells, low signal-t… |
+| 2026-12-06 00:22:03 | [qor](https://pypi.org/project/qor/) | 0.3.0 |  | 10.4 kB | Ϙ Alias package for qor-harness — a TUI-first Python agent harness |
+| 2026-12-06 00:22:27 | [jj2](https://pypi.org/project/jj2/) | 0.7.0b1 | Manolis Stamatogiannakis | 36.1 kB | Juiced Jinja2 command-line tool |
+| 2026-12-06 00:23:25 | [relf-agent](https://pypi.org/project/relf-agent/) | 0.1.0a21 | RalfNick | 9.2 MB | Relf-Agent: reliable and extensible lifecycle framework for intelligent agents |
+| 2026-12-06 00:23:57 | [meill](https://pypi.org/project/meill/) | 0.1.0 | image-mcp-server contributors | 24.0 kB | MEILL: local MCP server to generate & edit images (Z-Image-Turbo, FLUX Kontext)… |
+| 2026-12-06 00:24:54 | [event-trading-system](https://pypi.org/project/event-trading-system/) | 1.0.0 | Alex Chidera Umeasalugo | 469.9 kB | A causal, event-driven backtesting engine with risk management, realistic execu… |
+| 2026-12-06 00:29:09 | [infoblox-audit](https://pypi.org/project/infoblox-audit/) | 1.0.0 | jpesqueda | 59.8 kB | Auditoría de solo lectura de Infoblox NIOS vía WAPI: estructura del Grid, IPAM,… |
+| 2026-12-06 00:30:01 | [sqlalchemy-abstractions](https://pypi.org/project/sqlalchemy-abstractions/) | 0.1.1 | Winipedia | 10.7 kB | Reusable utilities for SQLAlchemy. |
+| 2026-12-06 00:32:11 | [safechunk](https://pypi.org/project/safechunk/) | 0.2.0 |  | 24.2 kB | Intelligent text chunking for Telegram, Discord, and LLMs with Markdown, HTML,… |
+| 2026-12-06 00:38:41 | [python-rekor-monitor-al9581](https://pypi.org/project/python-rekor-monitor-al9581/) | 0.1.0 | AadarshLN | 17.6 kB | CLI tool to verify inclusion and consistency proofs from Sigstore Rekor transpa… |
+| 2026-12-06 00:40:27 | [ganch](https://pypi.org/project/ganch/) | 0.0.1 | Azamat E. Zakirovich | 203.0 kB | A multilayer perceptron library built from scratch with NumPy |
+| 2026-12-06 00:41:20 | [latexcheck-2e5](https://pypi.org/project/latexcheck-2e5/) | 1.3.1 | Alex Dainiak <dainiak@gmail.c… | 71.4 kB | LaTeX linter |
+| 2026-12-06 00:42:35 | [humanless-browser-use](https://pypi.org/project/humanless-browser-use/) | 0.1.0 | Ninety Nine Oranges <hello@us… | 21.9 kB | Identity for AI agents: Humanless custom actions for browser-use 1.0. A real em… |
+| 2026-12-06 00:42:42 | [humanless-skyvern-bridge](https://pypi.org/project/humanless-skyvern-bridge/) | 0.1.0 | Ninety Nine Oranges <hello@us… | 20.0 kB | Identity for AI agents: a Skyvern totp_url bridge backed by Humanless. It serve… |
+| 2026-12-06 00:44:36 | [ovperf-remote](https://pypi.org/project/ovperf-remote/) | 0.1.3 |  | 135.7 kB | Remote execution transport layer for ovperf |
+| 2026-12-06 00:47:59 | [robotraconteur-mini-training-sim-assets](https://pypi.org/project/robotraconteur-mini-training-sim-assets/) | 0.1.0 | Wason Technology, LLC | 7.0 MB | Web assets (three.js panel and UR5e scene) for the Robot Raconteur mini trainin… |
+| 2026-12-06 00:51:04 | [ovperf-multinode](https://pypi.org/project/ovperf-multinode/) | 0.1.3 |  | 377.2 kB | Multi-node benchmark sessions, telemetry reduction and span lanes for ovperf |
+| 2026-12-06 00:51:34 | [hostcap-screen](https://pypi.org/project/hostcap-screen/) | 0.1.0 | Shaibu Ibrahim, P.E. | 132.4 kB | Screening of transmission injection capability (hosting capacity) for new gener… |
+| 2026-12-06 00:51:36 | [dyffr](https://pypi.org/project/dyffr/) | 0.0.1 | The dyffr project authors | 4.7 kB | Stateless state-sync SDK for decoupled, concurrent callers over stdio and JSON-… |
+| 2026-12-06 00:52:30 | [hackforge](https://pypi.org/project/hackforge/) | 0.1.0 |  | 223.3 kB | H4CK1NG suite on local models: scan, discover, sandbox-reproduce attacks, repor… |
+| 2026-12-06 00:56:26 | [robotraconteur-mini-training-sim](https://pypi.org/project/robotraconteur-mini-training-sim/) | 0.1.0 | Wason Technology, LLC | 36.3 kB | Desktop simulator with a UR5e robot, vacuum gripper and camera using the Robot… |
+| 2026-12-06 01:00:08 | [caselinker](https://pypi.org/project/caselinker/) | 0.5.0 | Mrinaal Ramachandran | 6.1 MB | Turn public ICAC case reports into cited case records and knowledge graphs. |
+| 2026-12-06 01:01:49 | [sqlm](https://pypi.org/project/sqlm/) | 0.1.0 |  | 7.1 MB | Modular Postgres SQL compiler, type-checker, code generator, and language server |
+| 2026-12-06 01:05:43 | [odoo-addon-l10n-br-account-payment-term-business-day](https://pypi.org/project/odoo-addon-l10n-br-account-payment-term-business-day/) | 18.0.1.0.0.2 | KMEE,Odoo Community Associati… | 30.0 kB | Move a due date to the previous or next banking business day. |
+| 2026-12-06 01:06:21 | [tup-trust](https://pypi.org/project/tup-trust/) | 0.1.0 | Zhofri Guaman <telepathy@tele… | 59.6 kB | Ed25519-signed messages with pinned keys, anti-replay, key revocation and a sig… |
+| 2026-12-06 01:18:23 | [proto-bio](https://pypi.org/project/proto-bio/) | 0.1.0 | Proto Team, Ben Viggiano, Dan… | 29.4 MB | A unified library of computational and AI tools for biology |
+| 2026-12-06 01:18:39 | [facelab](https://pypi.org/project/facelab/) | 0.1.0 | Mohamed Shoeib | 9.7 MB | Face detection, face recognition and facial expression recognition on OpenCV |
+| 2026-12-06 01:18:39 | [napshield](https://pypi.org/project/napshield/) | 0.1.0 | Jagadeesh Selvaraj <dr.jagade… | 36.6 kB | Reference implementation of NAP-Shield: layered containment for AI-agent hijack… |
