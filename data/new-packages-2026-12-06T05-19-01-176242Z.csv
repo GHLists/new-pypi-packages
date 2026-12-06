@@ -1,0 +1,38 @@
+created_at,package,version,author,license,size,summary
+2026-12-06T04:21:10Z,bookbind,0.1.0,Steve Kowalik <steven@wedontsleep.org>,"Copyright 2024 Steve Kowalik <steven@wedontsleep.org> Permission is hereby granted, free of charge,…",13951,Parser for Goodreads library export CSVs.
+2026-12-06T04:22:30Z,vidlens,0.1.1,Mahantesh Ambi,MIT,180177,"Turn Instagram Reels, YouTube Shorts and X videos into transcripts, keyframes and metadata that Claude can analyze."
+2026-12-06T04:23:26Z,my-monorepo,0.1.0,liliquid,,2536,Add your description here
+2026-12-06T04:26:03Z,pisha,0.1.1,tanbopiao,MIT,23544,披沙 pisha — 轻量网络检索 MCP 服务器：纯标准库零依赖，六工具代理 Tavily API（search/extract/crawl/map/research/feedback）
+2026-12-06T04:26:59Z,office-task-sync,1.0.2,office-task-sync,MIT,12132,工作统筹双 Agent：任务感知 Agent 收集多渠道待办、截止时间与依赖关系并同步延期、新增需求；工作统筹 Agent 排定任务先后顺序、预估耗时、标记风险，并在变动时重新排布，避免工作遗漏与卡点。
+2026-12-06T04:29:14Z,stall-row-mcp,0.1.2,"""Ren, Verdict Row Patrol"" <patrol@verdictrow.com>",MIT,49487,"MCP server for StallRow — the x402 utility row (wallet tools, verdicts, Verdict Index, packs) paid per call in USDC on Base"
+2026-12-06T04:29:27Z,lock-smith-mcp,0.1.1,Jobfile Studio,MIT,27445,MCP server for LockSmith — pay-per-call x402 endpoint security audits over x402 ($0.50 USDC on Base)
+2026-12-06T04:29:41Z,verdict-row-inspector,0.3.0,"""Ren, Verdict Row Patrol"" <patrol@verdictrow.com>",MIT,59859,"Inspector SDK for the Verdict Row x402 fleet: a Python client for StallRow's inspector surface (Recheck, Sign Reader, Score Book, Guard, Inspector Physical, packs, Fleet Pass, the hash-chained change…"
+2026-12-06T04:30:05Z,synth-hillclimb,0.2.0,,Apache-2.0,46915686,"Rust-first prompt, context, skill, and agent harness optimization engine CLI and SDK"
+2026-12-06T04:30:25Z,robotframework-markitdown,0.3.0,,MIT,280001,"Robot Framework library that converts documents to Markdown with MarkItDown, offline, and checks their text"
+2026-12-06T04:36:58Z,vibedata-airflow,0.2.1,Vibedata <eng@acceleratedata.ai>,MIT,114978,"VibeData helper for Airflow 3 DAGs that run dbt and dlt on the worker: a fail-closed DAG wrapper, dbt and dlt tasks, asset readiness, a run record tied to the code version, and a post-install runtime…"
+2026-12-06T04:39:23Z,mainspring-agent,0.1.0,mainspring contributors,MIT,562768,"A dependency-minimal Python agent framework: predictable execution, hard budgets, and plugin isolation"
+2026-12-06T04:39:23Z,mainspring-session-redis,0.1.0,mainspring contributors,MIT,12791,Redis session store and run checkpoint for mainspring.
+2026-12-06T04:39:25Z,mainspring-session-postgres,0.1.0,mainspring contributors,MIT,12752,Postgres session store and run checkpoint for mainspring.
+2026-12-06T04:42:13Z,branchyard,0.6.2,,Apache-2.0,281864,"Run and coordinate agent tasks from Python, with optional tools for documents, data and evidence."
+2026-12-06T04:43:15Z,straits-osint-exposure-desk,0.3.0,Joseph Alexander Rein,MIT,847558,"MCP server: assess how a world event reaches every holding in a fund (PESTEL agents, exposure index, three-part PDF report)"
+2026-12-06T04:43:49Z,mainspring-workflow,0.1.0,mainspring contributors,MIT,27207,"Graph orchestration for mainspring: sequential nodes, parallel fan-out, supervisor routing, and handoff."
+2026-12-06T04:43:50Z,mainspring-mcp,0.1.0,mainspring contributors,MIT,34525,MCP client bridge for mainspring: register tools from stdio or Streamable HTTP servers.
+2026-12-06T04:43:50Z,mainspring-session-sqlite,0.1.0,mainspring contributors,MIT,12882,SQLite session store and run checkpoint for mainspring.
+2026-12-06T04:44:01Z,microstructure-sim,1.0.0,Alex Chidera Umeasalugo,MIT,195198,Price-time priority limit order book and event-driven market microstructure simulator
+2026-12-06T04:44:08Z,remit-lang,0.1.0,mrpacstar2-oss,Apache-2.0,181380,"A statically checked language for AI-agent workflows: know the capabilities, worst-case spend and data flows before the program runs."
+2026-12-06T04:47:05Z,synth-glyph,0.0.1,,Apache-2.0,6869412,"Durable evaluation streams, deterministic records and terminal boards"
+2026-12-06T04:48:51Z,mainspring-otel,0.1.0,mainspring contributors,MIT,29522,"OpenTelemetry export, cost tracking, and event replay for mainspring."
+2026-12-06T04:48:52Z,mainspring-sandbox,0.1.0,mainspring contributors,MIT,46512,Tool execution isolation with real cancellation for mainspring.
+2026-12-06T04:48:55Z,mainspring-memory,0.1.0,mainspring contributors,MIT,34831,Long-term memory backends and semantic recall for mainspring.
+2026-12-06T04:50:23Z,phantom-phone,0.1.2,,,57953,Protocol-first framework that lets any AI agent see and drive an Android phone
+2026-12-06T04:53:15Z,antigravity-updater,1.0.3,Rachit Asthana,PolyForm-Noncommercial-1.0.0,475870,Interactive auto-updater for Google Antigravity IDE and the agy CLI on Linux.
+2026-12-06T04:58:33Z,mainspring-coding-tools,0.1.0,mainspring contributors,MIT,116607,Coding agent toolset and terminal REPL for mainspring.
+2026-12-06T04:58:34Z,mainspring-langfuse,0.1.0,mainspring contributors,MIT,18860,Optional Langfuse trace and score export for mainspring.
+2026-12-06T04:58:35Z,mainspring-eval-online,0.1.0,mainspring contributors,MIT,19669,Online evaluation guardrails and sampled scoring for mainspring.
+2026-12-06T04:59:33Z,graphwise,0.1.1,James Carson,MIT,96915,"Canonical graph algorithms in readable, tested, dependency-free Python, for studying them and for using them."
+2026-12-06T05:02:50Z,fatk,0.1.0,Varun R Mallya,Apache-2.0,56054,"Offload Linux kernel (and LLVM) compilation to Modal: edit locally, build on a big remote box, get the artifacts back"
+2026-12-06T05:04:31Z,seekrelay-mcp,0.1.0,Maksym,MIT,33555,MCP server (stdio) that gives an AI agent web search and page extraction through SeekRelay.
+2026-12-06T05:07:14Z,git-repoport,0.2.0,,MIT,24968,"A small, read-only checker for Git filename portability"
+2026-12-06T05:08:40Z,opteax,0.5.0,Brodi Elwood <bdelwood@fas.harvard.edu>,MIT,160922,NVIDIA OptiX RT-core ray tracing for JAX via XLA FFI
+2026-12-06T05:10:41Z,tabbraid,0.1.1,,,33450105,"TabBraid, the standalone mini-runtime viewer and MCP server"
+2026-12-06T05:13:38Z,kubai-icons,0.1.0,,,6803,Python client for Kubai Icons
