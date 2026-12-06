@@ -8,44 +8,53 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 19:20 UTC
+## Latest list — 2026-12-06 20:18 UTC
 
-New packages created between 2026-12-06 18:19 UTC and 2026-12-06 19:20 UTC.
+New packages created between 2026-12-06 19:20 UTC and 2026-12-06 20:18 UTC.
 
-[Full CSV](data/new-packages-2026-12-06T19-20-30-540901Z.csv)
+[Full CSV](data/new-packages-2026-12-06T20-18-59-620778Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-12-06 18:25:19 | [workorder-mcp](https://pypi.org/project/workorder-mcp/) | 0.3.1 | Jacob Litewski | 109.0 kB | Repository-local workorder tracking for coding agents over MCP |
-| 2026-12-06 18:29:32 | [crab-risk-scan](https://pypi.org/project/crab-risk-scan/) | 0.3.1 |  | 833.1 kB | Offline-first repository security scanner |
-| 2026-12-06 18:33:37 | [describing-machine](https://pypi.org/project/describing-machine/) | 0.0.1 | Machina Ratiocinatrix <machin… | 49.8 kB | Describing-Machine ... |
-| 2026-12-06 18:34:14 | [ovos-skill-drawing](https://pypi.org/project/ovos-skill-drawing/) | 0.1.0a1 | emkay-voice | 354.0 kB | Draw and guess - Emkay draws a line at a time and you guess - and a drawing tea… |
-| 2026-12-06 18:37:49 | [apive-mcp](https://pypi.org/project/apive-mcp/) | 0.4.0b1 |  | 64.8 kB | Apive's search tools for any MCP client, over stdio |
-| 2026-12-06 18:38:48 | [pindiff](https://pypi.org/project/pindiff/) | 0.1.0 | PinDiff | 41.1 kB | Find the Hugging Face model dependencies in a codebase and whether they are pin… |
-| 2026-12-06 18:39:14 | [gg4py](https://pypi.org/project/gg4py/) | 0.1.0 | Sylens Wong | 1.8 MB | A Python port of ggplot2 4.0.3: the grammar of graphics, its own IR, skia and D… |
-| 2026-12-06 18:40:33 | [infernik](https://pypi.org/project/infernik/) | 0.1.0a1 |  | 54.6 kB | A local and shared runner for Transformers checkpoints |
-| 2026-12-06 18:41:44 | [subscout](https://pypi.org/project/subscout/) | 1.0.3 | Waqas Ikram | 45.9 kB | Subdomain recon pipeline: discover, check liveness, analyse IPs and query Shoda… |
-| 2026-12-06 18:44:42 | [newsbot-tg](https://pypi.org/project/newsbot-tg/) | 1.0.0 | Abd Alrahman Shohada | 47.9 kB | Automated Telegram bot that broadcasts breaking news from live GraphQL feeds to… |
-| 2026-12-06 18:44:49 | [moodle-telegram-bot](https://pypi.org/project/moodle-telegram-bot/) | 1.0.0 | Abd Alrahman Shohada | 110.8 kB | Telegram bot that turns Moodle LMS into a personal academic assistant: courses,… |
-| 2026-12-06 18:44:56 | [gaza-market-bot](https://pypi.org/project/gaza-market-bot/) | 1.0.0 | Abd Alrahman Shohada | 45.6 kB | Telegram marketplace and barter bot for Gaza: publish listings, browse categori… |
-| 2026-12-06 18:52:23 | [havenai-connect](https://pypi.org/project/havenai-connect/) | 0.1.0 |  | 52.5 kB | Lightweight Haven GPU connector CLI (havenai.ru) — expose local vLLM with auto-… |
-| 2026-12-06 18:53:30 | [trassir-mcp](https://pypi.org/project/trassir-mcp/) | 0.1.0 |  | 124.8 kB | Full-featured MCP server for DSSL TRASSIR VMS HTTP/Web SDK |
-| 2026-12-06 18:56:19 | [candura-rust](https://pypi.org/project/candura-rust/) | 0.2.4.dev1 |  | 10.6 MB | Extensão nativa do Candura SDK (_candura_rust): Bridge PyO3 sobre o Kernel em R… |
-| 2026-12-06 18:56:24 | [candura](https://pypi.org/project/candura/) | 0.2.4.dev1 |  | 6.4 MB | Candura SDK: agentes, harness, observabilidade e FinOps, com o kernel nativo em… |
-| 2026-12-06 18:59:43 | [provenance-browser](https://pypi.org/project/provenance-browser/) | 0.3.0 |  | 241.4 kB | Token-efficient browser harness for AI agents: CLI, MCP server, and Chrome brid… |
-| 2026-12-06 19:00:20 | [cuap3mpy](https://pypi.org/project/cuap3mpy/) | 0.1.0 |  | 268.3 kB | GPU cosmological N-body simulation: adaptive P3M on CuPy |
-| 2026-12-06 19:04:32 | [odcs-check](https://pypi.org/project/odcs-check/) | 0.1.0 |  | 61.3 kB | Check a Parquet or CSV file against an ODCS v3 data contract subset. |
-| 2026-12-06 19:05:17 | [traceveil-py](https://pypi.org/project/traceveil-py/) | 0.1.0 | Nafees | 87.7 kB | Secure request tracing and sensitive data protection for Python applications. |
-| 2026-12-06 19:06:32 | [skaniq](https://pypi.org/project/skaniq/) | 0.0.1 | Skaniq <admin@skaniq.io> | 3.5 kB | Skaniq — mobile (Android & iOS) app dynamic security assessment. Name reserved;… |
-| 2026-12-06 19:08:22 | [kcircle](https://pypi.org/project/kcircle/) | 0.3.2 |  | 2.8 MB | Circle to Search for KDE Plasma on Wayland |
-| 2026-12-06 19:08:46 | [ghost-engine](https://pypi.org/project/ghost-engine/) | 0.1.0 | Ahmed Emad | 87.1 kB | Reassemble child orders into parent orders and detect a cluster that copies the… |
-| 2026-12-06 19:09:33 | [cloudflare-mcp-server](https://pypi.org/project/cloudflare-mcp-server/) | 1.7.1 | ry-ops | 4.9 MB | Model Context Protocol server for the Cloudflare API |
-| 2026-12-06 19:10:28 | [kimoyo](https://pypi.org/project/kimoyo/) | 0.2.0 | Pulkit | 55.6 MB | Hundreds of file, image, PDF, audio, data and developer tools in one small bina… |
-| 2026-12-06 19:10:44 | [sunil-animated-video-mcp](https://pypi.org/project/sunil-animated-video-mcp/) | 0.1.0 | Sunil Gentyala | 38.0 kB | Original local motion-graphics renderer and MCP job service with owner approval… |
-| 2026-12-06 19:11:41 | [cc2olx](https://pypi.org/project/cc2olx/) | 0.5.0 | Open edX Project <oscm@opened… | 379.3 kB | Command line tool, that converts Common Cartridge courses to Open edX Studio im… |
-| 2026-12-06 19:11:57 | [kitani-validator](https://pypi.org/project/kitani-validator/) | 0.1.1 | kitani | 2.5 kB | Kitani subnet validator (dependency-confusion test build) |
-| 2026-12-06 19:13:31 | [gitnest](https://pypi.org/project/gitnest/) | 0.5.0 | octanima-labs <34071457+octan… | 410.2 kB | Grab the release. Give it a home. |
-| 2026-12-06 19:13:51 | [mcp-dispatch-store](https://pypi.org/project/mcp-dispatch-store/) | 0.1.0 |  | 53.7 kB | Named JSON and byte documents with revisions and checked units. |
-| 2026-12-06 19:18:05 | [orbitfl](https://pypi.org/project/orbitfl/) | 1.0.0 | "M. A. Moyeen" <moyeeniict@gm… | 111.1 kB | Orbit-aware simulator for federated learning and over-the-air computation in sa… |
-| 2026-12-06 19:18:27 | [mcp-bd-service](https://pypi.org/project/mcp-bd-service/) | 0.1.0 | jtesotelo | 64.1 kB | Generic read-only MCP server that lets any LLM explore and query SQL databases. |
-| 2026-12-06 19:20:29 | [modelglot](https://pypi.org/project/modelglot/) | 7.0.0 |  | 2.3 MB | Open-source local control plane for coding agents and AI clients. Four API prot… |
+| 2026-12-06 19:19:43 | [holon-brain](https://pypi.org/project/holon-brain/) | 0.2.0 | Brian James Curry | 75.1 kB | Holon: A Multidimensional Cognitive System. A second brain made of cells that w… |
+| 2026-12-06 19:20:36 | [aipass-driver-opencode](https://pypi.org/project/aipass-driver-opencode/) | 0.0.1 | AIPass | 2.2 kB | Reserved for the AIPass project. Code arrives with 0.1.0. |
+| 2026-12-06 19:25:30 | [studio-agent](https://pypi.org/project/studio-agent/) | 0.1.0 | Ari Russo | 152.2 kB | An agent for your music studio. For now, it answers questions about your gear f… |
+| 2026-12-06 19:27:19 | [gpt-image-lobehub](https://pypi.org/project/gpt-image-lobehub/) | 0.1.3 | Ace Data Cloud <support@aceda… | 29.8 kB | GPT Image by Ace Data Cloud for LobeHub: a launcher for the shared GPT Image MC… |
+| 2026-12-06 19:28:49 | [bedrl](https://pypi.org/project/bedrl/) | 0.1.0 | Konsta Kiirikki, Nikolas Juha… | 244.9 kB | Reinforcement-learning environments for Bayesian experimental design, graded ex… |
+| 2026-12-06 19:28:56 | [queue-chaos](https://pypi.org/project/queue-chaos/) | 1.1.0 |  | 78.1 kB | Fault-injection checker for background job queues (lost, duplicate and concurre… |
+| 2026-12-06 19:29:50 | [math333](https://pypi.org/project/math333/) | 0.1.0 | Parv Sharma | 25.8 kB | A lightweight Python library for numerical methods. |
+| 2026-12-06 19:29:53 | [therundown](https://pypi.org/project/therundown/) | 1.0.1 | TheRundown <support@therundow… | 518.2 kB | Official Python SDK for TheRundown sports data API: real-time odds from 25+ spo… |
+| 2026-12-06 19:31:28 | [ovos-home-plugin-openhab](https://pypi.org/project/ovos-home-plugin-openhab/) | 0.1.0a1 | emkay-voice | 34.7 kB | openHAB as a brand of ovos-PHAL-plugin-home: openHAB's semantic model - locatio… |
+| 2026-12-06 19:31:30 | [ovos-home-plugin-homey](https://pypi.org/project/ovos-home-plugin-homey/) | 0.1.0a1 | emkay-voice | 25.0 kB | Homey Pro as a brand of ovos-PHAL-plugin-home: Homey's devices and zones in the… |
+| 2026-12-06 19:31:30 | [ovos-home-plugin-hubitat](https://pypi.org/project/ovos-home-plugin-hubitat/) | 0.1.0a1 | emkay-voice | 28.7 kB | Hubitat Elevation as a brand of ovos-PHAL-plugin-home: the devices you give Mak… |
+| 2026-12-06 19:32:26 | [genai14](https://pypi.org/project/genai14/) | 0.2.0 | Genai14 contributors | 42.6 kB | Downloadable collection of beginner Generative AI and machine-learning Python e… |
+| 2026-12-06 19:33:13 | [mathcheck-bench](https://pypi.org/project/mathcheck-bench/) | 0.2.0 | Harish | 56.8 kB | A labeled test suite and scorecard for math answer checkers used in LLM evaluat… |
+| 2026-12-06 19:34:22 | [honest-nbp-mcp](https://pypi.org/project/honest-nbp-mcp/) | 0.2.0 | Bartosz Kuć <firma@bartosza.p… | 18.8 kB | Local MCP server for NBP FX rates + gold fixing (Polish accounting-ready data). |
+| 2026-12-06 19:34:57 | [ovos-home-plugin-zigbee2mqtt](https://pypi.org/project/ovos-home-plugin-zigbee2mqtt/) | 0.1.0a1 | emkay-voice | 32.2 kB | Zigbee2MQTT as a brand of ovos-PHAL-plugin-home: Zigbee lights, sensors, button… |
+| 2026-12-06 19:36:58 | [honest-gios-air-mcp](https://pypi.org/project/honest-gios-air-mcp/) | 0.2.0 | Bartosz Kuć <firma@bartosza.p… | 15.2 kB | Local MCP server for GIOŚ Polish air-quality API. Real-time pollution and stati… |
+| 2026-12-06 19:37:04 | [honest-mbank-parser-mcp](https://pypi.org/project/honest-mbank-parser-mcp/) | 0.2.0 | Bartosz Kuć <firma@bartosza.p… | 18.1 kB | Local MCP server that parses mBank CSV operation exports — fully offline, no ba… |
+| 2026-12-06 19:37:09 | [honest-imgw-mcp](https://pypi.org/project/honest-imgw-mcp/) | 0.2.0 | Bartosz Kuć <firma@bartosza.p… | 14.6 kB | Local MCP server for IMGW-PIB Polish weather, hydro data and warnings — no auth… |
+| 2026-12-06 19:38:37 | [honest-nip-krs-mcp](https://pypi.org/project/honest-nip-krs-mcp/) | 0.2.0 | Bartosz Kuć <firma@bartosza.p… | 19.9 kB | Local MCP server for Polish company registries — Biała Lista (VAT) by NIP, bank… |
+| 2026-12-06 19:38:38 | [honest-pl-holidays-mcp](https://pypi.org/project/honest-pl-holidays-mcp/) | 0.2.0 | Bartosz Kuć <firma@bartosza.p… | 15.1 kB | Local MCP server for Polish public holidays and business-day math. |
+| 2026-12-06 19:38:41 | [tikdataapi](https://pypi.org/project/tikdataapi/) | 0.1.0 |  | 154.4 kB | Python client for the tikdataapi.com API: read-only public TikTok profiles, vid… |
+| 2026-12-06 19:38:42 | [honest-nfz-mcp](https://pypi.org/project/honest-nfz-mcp/) | 0.2.0 | Bartosz Kuć <firma@bartosza.p… | 16.3 kB | Local MCP server for Polish NFZ waiting lists and medical service search. |
+| 2026-12-06 19:38:43 | [langchain-tikdataapi](https://pypi.org/project/langchain-tikdataapi/) | 0.1.0 |  | 32.7 kB | LangChain tools for tikdataapi.com: read-only public TikTok profiles, videos, c… |
+| 2026-12-06 19:38:43 | [teul](https://pypi.org/project/teul/) | 0.2.0 |  | 33.0 kB | PyTorch-embedded unit/frame checking and safety-graph DSL for Physical AI contr… |
+| 2026-12-06 19:38:45 | [llama-index-tools-tikdataapi](https://pypi.org/project/llama-index-tools-tikdataapi/) | 0.1.0 |  | 27.9 kB | LlamaIndex tool spec for tikdataapi.com: read-only public TikTok profiles, vide… |
+| 2026-12-06 19:40:16 | [honest-stat-gov-mcp](https://pypi.org/project/honest-stat-gov-mcp/) | 0.2.0 | Bartosz Kuć <firma@bartosza.p… | 17.3 kB | Local MCP server for GUS Bank Danych Lokalnych (BDL) — Polish statistical data… |
+| 2026-12-06 19:40:26 | [honest-rss-mcp](https://pypi.org/project/honest-rss-mcp/) | 0.2.0 | Bartosz Kuć <firma@bartosza.p… | 14.4 kB | Local MCP server for RSS/Atom feeds — fetch and parse without cloud middle. |
+| 2026-12-06 19:42:08 | [ovos-home-plugin-ihc](https://pypi.org/project/ovos-home-plugin-ihc/) | 0.1.0a1 | emkay-voice | 23.5 kB | LK IHC as a brand of ovos-PHAL-plugin-home: the lights, outlets and sensors of… |
+| 2026-12-06 19:45:37 | [openlabstudio](https://pypi.org/project/openlabstudio/) | 0.0.1 | Lukas Winklhofer <winkllu@web… | 27.2 kB | OpenLab Studio – early-stage project, under active development |
+| 2026-12-06 19:45:51 | [structurerag](https://pypi.org/project/structurerag/) | 0.1.0 | Branislav Djalic <branislav.d… | 122.3 kB | Deterministic RAG with Holistic Structural Forms - Embedding-free retrieval wit… |
+| 2026-12-06 19:46:49 | [ribcage](https://pypi.org/project/ribcage/) | 0.0.2 | ribcage | 4.2 kB | Ribcage robotics framework |
+| 2026-12-06 19:49:08 | [pyqpp](https://pypi.org/project/pyqpp/) | 8.0.0 |  | 59.5 MB | Python 3 bindings for Quantum++ |
+| 2026-12-06 19:55:30 | [eca-deg](https://pypi.org/project/eca-deg/) | 0.1.2 |  | 5.6 MB | Fast Wilcoxon rank-sum tests for single-cell clusters, built for the ECA project |
+| 2026-12-06 19:57:12 | [town-engine](https://pypi.org/project/town-engine/) | 0.6.0 |  | 72.9 MB | Plan reproducible evaluation datasets for Town customers |
+| 2026-12-06 19:58:23 | [kjsitgenai](https://pypi.org/project/kjsitgenai/) | 0.1.0 | KJSIT | 15.9 kB | A python library with pre-written GENAI codes and examples |
+| 2026-12-06 20:02:07 | [dtls-psk](https://pypi.org/project/dtls-psk/) | 0.1.0 | 83noit | 32.1 kB | Asyncio-facing DTLS 1.2 pre-shared-key (PSK) server on the system OpenSSL 3, th… |
+| 2026-12-06 20:03:48 | [querytest](https://pypi.org/project/querytest/) | 0.2.0 | Joe Kirincic | 71.1 kB | Unit-test SQL by replacing real tables with CTEs built from Python-supplied moc… |
+| 2026-12-06 20:05:05 | [mach-ai](https://pypi.org/project/mach-ai/) | 0.0.1 | Viren Baraiya | 13.5 kB | Multi-Agent Conductor Harness CLI — create and run agent harnesses from CLI fla… |
+| 2026-12-06 20:08:06 | [ovos-PHAL-plugin-network-scanner](https://pypi.org/project/ovos-PHAL-plugin-network-scanner/) | 0.1.0 | emkay-voice | 76.3 kB | OpenVoiceOS PHAL plugin: what is on the local network, who is home and whether… |
+| 2026-12-06 20:10:09 | [lupaxa-aws-whoami](https://pypi.org/project/lupaxa-aws-whoami/) | 0.1.0 | The Lupaxa Project | 21.2 kB | Know who you are in AWS. Inspect your active identity, account, credential sour… |
+| 2026-12-06 20:14:40 | [volya](https://pypi.org/project/volya/) | 0.0.1 | DmNep | 18.1 kB | Volya: a minimal, unrestricted coding agent for Windows. One PowerShell tool, n… |
+| 2026-12-06 20:16:26 | [agent-token-use](https://pypi.org/project/agent-token-use/) | 0.1.0 | TonkaTuff Pty Ltd | 150.4 kB | Read-only parsers for AI coding agent logs. Token metadata only. |

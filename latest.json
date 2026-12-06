@@ -1,27 +1,20 @@
 {
   "list": {
-    "count": 33,
-    "from": "2026-12-06T18:19:47.735958Z",
-    "path": "data/new-packages-2026-12-06T19-20-30-540901Z.csv",
-    "to": "2026-12-06T19:20:30.540901Z"
+    "count": 42,
+    "from": "2026-12-06T19:20:30.540901Z",
+    "path": "data/new-packages-2026-12-06T20-18-59-620778Z.csv",
+    "to": "2026-12-06T20:18:59.620778Z"
   },
   "pending": [
     {
-      "attempts": 1,
-      "created_at": "2026-12-06T19:19:43Z",
-      "package": "holon-brain",
-      "since": "2026-12-06T18:19:47.735958Z",
-      "version": "0.2.0"
-    },
-    {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-06T18:54:27Z",
       "package": "pymetrix-fiscal",
       "since": "2026-12-06T18:19:47.735958Z",
       "version": null
     }
   ],
-  "serial": 44687798,
+  "serial": 44689716,
   "source_truncated": false,
-  "window": "2026-12-06T19:20:30.540901Z"
+  "window": "2026-12-06T20:18:59.620778Z"
 }

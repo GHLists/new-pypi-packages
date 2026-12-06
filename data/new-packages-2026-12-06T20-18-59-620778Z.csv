@@ -1,0 +1,43 @@
+created_at,package,version,author,license,size,summary
+2026-12-06T19:19:43Z,holon-brain,0.2.0,Brian James Curry,Apache-2.0,75125,Holon: A Multidimensional Cognitive System. A second brain made of cells that wake on demand and reorganize only when a sealed test says it helped.
+2026-12-06T19:20:36Z,aipass-driver-opencode,0.0.1,AIPass,MIT,2172,Reserved for the AIPass project. Code arrives with 0.1.0.
+2026-12-06T19:25:30Z,studio-agent,0.1.0,Ari Russo,AGPL-3.0-or-later,152155,"An agent for your music studio. For now, it answers questions about your gear from its manuals and cabling, with citations."
+2026-12-06T19:27:19Z,gpt-image-lobehub,0.1.3,Ace Data Cloud <support@acedata.cloud>,MIT,29818,GPT Image by Ace Data Cloud for LobeHub: a launcher for the shared GPT Image MCP profile
+2026-12-06T19:28:49Z,bedrl,0.1.0,"Konsta Kiirikki, Nikolas Juhava, Qilun Li, Atte Laakso",MIT,244882,"Reinforcement-learning environments for Bayesian experimental design, graded exactly against the true model"
+2026-12-06T19:28:56Z,queue-chaos,1.1.0,,MIT OR Apache-2.0,78067,"Fault-injection checker for background job queues (lost, duplicate and concurrent job execution)"
+2026-12-06T19:29:50Z,math333,0.1.0,Parv Sharma,Apache-2.0,25778,A lightweight Python library for numerical methods.
+2026-12-06T19:29:53Z,therundown,1.0.1,TheRundown <support@therundown.io>,MIT,518155,"Official Python SDK for TheRundown sports data API: real-time odds from 25+ sportsbooks, scores, schedules, player props and a live WebSocket stream."
+2026-12-06T19:31:28Z,ovos-home-plugin-openhab,0.1.0a1,emkay-voice,Apache-2.0,34716,"openHAB as a brand of ovos-PHAL-plugin-home: openHAB's semantic model - locations, equipment and points - in the one home, over openHAB's own REST API and event stream, all in the house. Made for Emk…"
+2026-12-06T19:31:30Z,ovos-home-plugin-homey,0.1.0a1,emkay-voice,Apache-2.0,25048,"Homey Pro as a brand of ovos-PHAL-plugin-home: Homey's devices and zones in the one home, over Homey Pro's local Web API with an API key, all in the house. Made for Emkay."
+2026-12-06T19:31:30Z,ovos-home-plugin-hubitat,0.1.0a1,emkay-voice,Apache-2.0,28741,"Hubitat Elevation as a brand of ovos-PHAL-plugin-home: the devices you give Maker API, with their rooms, in the one home, over the hub's local API and event socket, all in the house. Made for Emkay."
+2026-12-06T19:32:26Z,genai14,0.2.0,Genai14 contributors,All rights reserved,42563,Downloadable collection of beginner Generative AI and machine-learning Python examples
+2026-12-06T19:33:13Z,mathcheck-bench,0.2.0,Harish,Apache-2.0,56793,A labeled test suite and scorecard for math answer checkers used in LLM evaluation.
+2026-12-06T19:34:22Z,honest-nbp-mcp,0.2.0,Bartosz Kuć <firma@bartosza.pl>,MIT,18763,Local MCP server for NBP FX rates + gold fixing (Polish accounting-ready data).
+2026-12-06T19:34:57Z,ovos-home-plugin-zigbee2mqtt,0.1.0a1,emkay-voice,Apache-2.0,32163,"Zigbee2MQTT as a brand of ovos-PHAL-plugin-home: Zigbee lights, sensors, buttons and group scenes in the one home, over your own MQTT broker, all in the house. Made for Emkay."
+2026-12-06T19:36:58Z,honest-gios-air-mcp,0.2.0,Bartosz Kuć <firma@bartosza.pl>,MIT,15233,Local MCP server for GIOŚ Polish air-quality API. Real-time pollution and station data.
+2026-12-06T19:37:04Z,honest-mbank-parser-mcp,0.2.0,Bartosz Kuć <firma@bartosza.pl>,MIT,18105,"Local MCP server that parses mBank CSV operation exports — fully offline, no bank connection."
+2026-12-06T19:37:09Z,honest-imgw-mcp,0.2.0,Bartosz Kuć <firma@bartosza.pl>,MIT,14634,"Local MCP server for IMGW-PIB Polish weather, hydro data and warnings — no auth, no cloud middle."
+2026-12-06T19:38:37Z,honest-nip-krs-mcp,0.2.0,Bartosz Kuć <firma@bartosza.pl>,MIT,19858,"Local MCP server for Polish company registries — Biała Lista (VAT) by NIP, bank-account check, and KRS by KRS number. Sole-trader data minimised (GDPR)."
+2026-12-06T19:38:38Z,honest-pl-holidays-mcp,0.2.0,Bartosz Kuć <firma@bartosza.pl>,MIT,15141,Local MCP server for Polish public holidays and business-day math.
+2026-12-06T19:38:41Z,tikdataapi,0.1.0,,MIT,154384,"Python client for the tikdataapi.com API: read-only public TikTok profiles, videos, comments, hashtags, sounds, playlists, reposts, related and trending videos, transcripts, live state, video, accoun…"
+2026-12-06T19:38:42Z,honest-nfz-mcp,0.2.0,Bartosz Kuć <firma@bartosza.pl>,MIT,16315,Local MCP server for Polish NFZ waiting lists and medical service search.
+2026-12-06T19:38:43Z,langchain-tikdataapi,0.1.0,,MIT,32670,"LangChain tools for tikdataapi.com: read-only public TikTok profiles, videos, comments, replies, hashtags, sounds, playlists, reposts, related and trending videos, transcripts, live state, video, acc…"
+2026-12-06T19:38:43Z,teul,0.2.0,,Apache-2.0,32999,PyTorch-embedded unit/frame checking and safety-graph DSL for Physical AI controllers
+2026-12-06T19:38:45Z,llama-index-tools-tikdataapi,0.1.0,,MIT,27886,"LlamaIndex tool spec for tikdataapi.com: read-only public TikTok profiles, videos, comments, replies, hashtags, sounds, playlists, reposts, related and trending videos, transcripts, live state, video…"
+2026-12-06T19:40:16Z,honest-stat-gov-mcp,0.2.0,Bartosz Kuć <firma@bartosza.pl>,MIT,17303,Local MCP server for GUS Bank Danych Lokalnych (BDL) — Polish statistical data at regional level.
+2026-12-06T19:40:26Z,honest-rss-mcp,0.2.0,Bartosz Kuć <firma@bartosza.pl>,MIT,14448,Local MCP server for RSS/Atom feeds — fetch and parse without cloud middle.
+2026-12-06T19:42:08Z,ovos-home-plugin-ihc,0.1.0a1,emkay-voice,Apache-2.0,23465,"LK IHC as a brand of ovos-PHAL-plugin-home: the lights, outlets and sensors of an IHC installation, with the project's rooms, in the one home, over the controller's own local API, all in the house. M…"
+2026-12-06T19:45:37Z,openlabstudio,0.0.1,Lukas Winklhofer <winkllu@web.de>,GPL-3.0-or-later,27152,"OpenLab Studio – early-stage project, under active development"
+2026-12-06T19:45:51Z,structurerag,0.1.0,Branislav Djalic <branislav.djalic@gmail.com>,MIT,122335,Deterministic RAG with Holistic Structural Forms - Embedding-free retrieval with full traceability
+2026-12-06T19:46:49Z,ribcage,0.0.2,ribcage,MIT,4180,Ribcage robotics framework
+2026-12-06T19:49:08Z,pyqpp,8.0.0,,MIT,59505663,Python 3 bindings for Quantum++
+2026-12-06T19:55:30Z,eca-deg,0.1.2,,BSD-3-Clause,5571158,"Fast Wilcoxon rank-sum tests for single-cell clusters, built for the ECA project"
+2026-12-06T19:57:12Z,town-engine,0.6.0,,Proprietary,72860872,Plan reproducible evaluation datasets for Town customers
+2026-12-06T19:58:23Z,kjsitgenai,0.1.0,KJSIT,,15875,A python library with pre-written GENAI codes and examples
+2026-12-06T20:02:07Z,dtls-psk,0.1.0,83noit,MIT,32102,"Asyncio-facing DTLS 1.2 pre-shared-key (PSK) server on the system OpenSSL 3, through cffi"
+2026-12-06T20:03:48Z,querytest,0.2.0,Joe Kirincic,MIT,71071,Unit-test SQL by replacing real tables with CTEs built from Python-supplied mock data.
+2026-12-06T20:05:05Z,mach-ai,0.0.1,Viren Baraiya,Apache-2.0,13504,Multi-Agent Conductor Harness CLI — create and run agent harnesses from CLI flags or JSON configuration.
+2026-12-06T20:08:06Z,ovos-PHAL-plugin-network-scanner,0.1.0,emkay-voice,Apache-2.0,76324,"OpenVoiceOS PHAL plugin: what is on the local network, who is home and whether the internet works - found on your own network, no setup, nothing sent out"
+2026-12-06T20:10:09Z,lupaxa-aws-whoami,0.1.0,The Lupaxa Project,MIT,21160,"Know who you are in AWS. Inspect your active identity, account, credential source, and session expiration from the terminal."
+2026-12-06T20:14:40Z,volya,0.0.1,DmNep,MIT,18134,"Volya: a minimal, unrestricted coding agent for Windows. One PowerShell tool, no guardrails, stdlib only."
+2026-12-06T20:16:26Z,agent-token-use,0.1.0,TonkaTuff Pty Ltd,MIT,150351,Read-only parsers for AI coding agent logs. Token metadata only.
