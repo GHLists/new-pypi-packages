@@ -1,0 +1,38 @@
+created_at,package,version,author,license,size,summary
+2026-12-06T13:21:12Z,ngris,0.2.0,Ngris <sdk@ngris.io>,MIT,152675,Python SDK for the Ngris edge gateway platform
+2026-12-06T13:24:07Z,clinic-dispatch-marl-env,0.1.0,Similoluwa Okunowo,Apache-2.0,64140,PettingZoo environments and tools for learning generalizable cooperation in multi-agent reinforcement learning.
+2026-12-06T13:26:22Z,xharmless,0.1.0,kunwen01,MIT,32119,"Capture project constraints in one sentence and sync them to Codex, Claude Code, Trae, Copilot and Cursor rule files"
+2026-12-06T13:27:31Z,magpiedb,0.1.0,,Apache-2.0,19165228,"Magpie: an embedded trace store for AI agents. Full-text search, whole-trace queries and sums in one engine."
+2026-12-06T13:27:57Z,pome-verify,0.2.0,PoME contributors,Apache-2.0,1134649,"Proof of Model Execution: verifiable LLM inference protocol, single-pass O(L) verifier SDK, and CUDA-graph-safe vLLM/SGLang capture plugins"
+2026-12-06T13:32:04Z,pyecb-client,0.2.0,Hugo Morão <132693995+hmorao95@users.noreply.github.com>,MIT,65170,"Python wrapper for the ECB Data Portal (SDMX 2.1): exchange rates, interest rates, HICP and the rest of the European Central Bank's statistics as typed or tidy time series."
+2026-12-06T13:32:32Z,eurostat-client,0.3.0,Hugo Morão <132693995+hmorao95@users.noreply.github.com>,MIT,63611,Python client for the Eurostat dissemination API: any dataset's JSON-stat response unpacked into tidy rows with codes and labels.
+2026-12-06T13:32:33Z,pyqns,0.4.0,,MIT,187018,Discrete-event simulator for queueing systems and queueing networks
+2026-12-06T13:35:44Z,routesim,0.0.1,Romatrix Labs,Apache-2.0,169614,A high-fidelity nginx routing simulator: predict how a request flows through an nginx config without deploying it.
+2026-12-06T13:36:33Z,liqsonar,0.0.1,LiqSonar Team <hello@liqsonar.com>,MIT,2481,"LiqSonar: whale, liquidation and pump alerts for crypto futures. This package only reserves the name."
+2026-12-06T13:42:35Z,scriniolum,0.0.1,,MIT,3355,SQLite-backed knowledge vault with model-curated context
+2026-12-06T13:45:02Z,asciify-graphic,1.2.3,Ahmad Hazem Al-Damisi,MIT,62900,"A powerful tool to convert any picture or video file into an ASCII code picture, animation video, or interactive terminal playback."
+2026-12-06T13:45:26Z,fairyside,0.1.0,Coda Cave,,11359,FairySide - FEE-rical interface
+2026-12-06T13:45:46Z,rotless,0.2.1,rotless contributors,MIT,174874,"Zero-key, anti-rot local memory and cross-agent handoff CLI."
+2026-12-06T13:46:38Z,pipeloom-dagster,1.5.0,Emanuel Luis <emanuel.filho08@gmail.com>,Apache-2.0,23741,Dagster integration for pipeloom: a compiled plan as one multi_asset per unit.
+2026-12-06T13:49:19Z,mimosynth,0.1.0,Holger Nahrstaedt <nahrstaedt@gmail.com>,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",79284,A request-centric Python client for Xiaomi MiMo text-to-speech
+2026-12-06T13:49:24Z,soul-loop-soul,0.2.0,Soul Loop Soul Contributors,"MIT License Copyright (c) 2026 Soul Loop Soul Contributors Permission is hereby granted, free of ch…",231684,Soul Loop Soul（自循環降靈）程式語言 0.1 核心引擎與 CLI — Give intelligence a structure. Give structure a life.
+2026-12-06T13:57:04Z,flashctc,0.7.0,"Kensho Technologies, LLC., Yehor Smoliakov",Apache-2.0,123834,"CTC beam search decoder for speech recognition, with an optional flashlight-text C++ backend."
+2026-12-06T13:57:06Z,detectocloud-sdk,1.3.0,DetectoCloud,LicenseRef-Proprietary,63007599,Proprietary cross-platform client library for DetectoCloud
+2026-12-06T13:57:29Z,device-check-app,0.1.0,pkshettypy,Apache-2.0,127150,"Finds outdated and vulnerable software on macOS, Windows and Ubuntu, suggests what to fix first, and upgrades or uninstalls it only after you approve."
+2026-12-06T13:58:21Z,evallabs-sdk,0.2.0,Eval Labs,Apache-2.0,93183,"Eval Labs SDK: record the tools an AI agent really calls, so Eval Labs can test and monitor it."
+2026-12-06T14:01:37Z,moat-link-save,0.1.0,Matthias Urlichs <matthias@urlichs.de>,,80326,"Save MoaT-Link state to files: the format, rotation, and a remote recorder"
+2026-12-06T14:03:56Z,kernvigil,1.0.0rc2,Stalin-143,MIT,50081,Linux endpoint telemetry agent for KernVigil
+2026-12-06T14:04:19Z,pressure-vessel-core,0.1.0,,MIT,79663,Selected ASME VIII-1 (2017) calculation and evidence checks
+2026-12-06T14:07:36Z,fidem-x402,0.1.0,Fidem <hola@fidemcheck.com>,MIT,12329,"x402 pre-payment guard: before the x402 Python client signs, check which company runs the seller's domain at Fidem and abort unless it is verified."
+2026-12-06T14:07:36Z,nomem-mcp,0.5.0,Saswat Tulo <tulosaswat@gmail.com>,Apache-2.0,5297,"NoMem as an MCP server: LLM-free, local, token-budgeted memory for Claude, Cursor and any MCP client. Run with `uvx nomem-mcp`."
+2026-12-06T14:08:03Z,bookamate,0.1.0,Daniel Wagner,Apache-2.0,94488,"Unofficial typed Python client for the bookamat API, async with a generated sync variant"
+2026-12-06T14:08:05Z,tokenreach,0.5.0,,MIT,49194,"Claude Code token usage analyzer: reads your local logs and shows where your tokens go, split by the kind of token-saving tool (caveman, RTK, ...) that works on each part, so you can measure before y…"
+2026-12-06T14:08:20Z,sellernotice,0.3.0,,MIT,131768,"Free open-source checker: scans a sales page (URL or file) and reports, item by item, which required seller disclosures it shows. Japan tokushoho (特定商取引法に基づく表記), German Impressum (DDG 5), EU/UK withd…"
+2026-12-06T14:11:01Z,keystone-sfm,0.2.0,"Sithu Aung, Viktor Kocur, Yaqing Ding, Torsten Sattler, Zuzana Kukelova",MIT,197547,Keystone: refinement of camera reconstructions from any initialization by triangulation and bundle adjustment
+2026-12-06T14:11:40Z,heelo,0.2.0,helo-ai,MIT,63252,"The official Python client for the heelo API: tools, balance, and the partner API."
+2026-12-06T14:16:08Z,dynamics365-mcp-server,1.0.0,Code Ninety Engineering <engineering@codeninety.com>,MIT,54423,"Governed, read-only-by-default Model Context Protocol (MCP) server for Microsoft Dynamics 365 Business Central OData v4 with Entra ID OAuth, PII redaction, and regional fiscal tax validation."
+2026-12-06T14:16:23Z,mulasharp,0.1.0,REDX Contributors,MIT,53093,"Open banking sync SDK for Python: connections, normalized transactions, dedupe, and incremental sync"
+2026-12-06T14:16:29Z,betyebo,0.1.0,REDX Contributors,MIT,30270,"Unified webhook verification, parsing, and testing for Python"
+2026-12-06T14:16:34Z,snoopsharp,0.1.0,REDX Contributors,MIT,22045,Python SDK for SEC EDGAR company filings and XBRL facts
+2026-12-06T14:16:39Z,grindsharp,0.1.0,REDX Contributors,MIT,41828,SQLite-first background jobs for Python. No Redis required.
+2026-12-06T14:17:56Z,ghostless,0.1.0,Harsh Kedia <harshkedia600@gmail.com>,MIT,99846,"Zero ghost jobs — direct ATS job radar, original first_published freshness filter, referral matcher, and safe autofill"
