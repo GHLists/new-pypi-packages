@@ -8,38 +8,27 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 01:19 UTC
+## Latest list — 2026-12-06 02:19 UTC
 
-New packages created between 2026-12-06 00:19 UTC and 2026-12-06 01:19 UTC.
+New packages created between 2026-12-06 01:19 UTC and 2026-12-06 02:19 UTC.
 
-[Full CSV](data/new-packages-2026-12-06T01-19-56-147806Z.csv)
+[Full CSV](data/new-packages-2026-12-06T02-19-01-506428Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-12-06 00:22:03 | [qor](https://pypi.org/project/qor/) | 0.3.0 |  | 10.4 kB | Ϙ Alias package for qor-harness — a TUI-first Python agent harness |
-| 2026-12-06 00:22:27 | [jj2](https://pypi.org/project/jj2/) | 0.7.0b1 | Manolis Stamatogiannakis | 36.1 kB | Juiced Jinja2 command-line tool |
-| 2026-12-06 00:23:25 | [relf-agent](https://pypi.org/project/relf-agent/) | 0.1.0a21 | RalfNick | 9.2 MB | Relf-Agent: reliable and extensible lifecycle framework for intelligent agents |
-| 2026-12-06 00:23:57 | [meill](https://pypi.org/project/meill/) | 0.1.0 | image-mcp-server contributors | 24.0 kB | MEILL: local MCP server to generate & edit images (Z-Image-Turbo, FLUX Kontext)… |
-| 2026-12-06 00:24:54 | [event-trading-system](https://pypi.org/project/event-trading-system/) | 1.0.0 | Alex Chidera Umeasalugo | 469.9 kB | A causal, event-driven backtesting engine with risk management, realistic execu… |
-| 2026-12-06 00:29:09 | [infoblox-audit](https://pypi.org/project/infoblox-audit/) | 1.0.0 | jpesqueda | 59.8 kB | Auditoría de solo lectura de Infoblox NIOS vía WAPI: estructura del Grid, IPAM,… |
-| 2026-12-06 00:30:01 | [sqlalchemy-abstractions](https://pypi.org/project/sqlalchemy-abstractions/) | 0.1.1 | Winipedia | 10.7 kB | Reusable utilities for SQLAlchemy. |
-| 2026-12-06 00:32:11 | [safechunk](https://pypi.org/project/safechunk/) | 0.2.0 |  | 24.2 kB | Intelligent text chunking for Telegram, Discord, and LLMs with Markdown, HTML,… |
-| 2026-12-06 00:38:41 | [python-rekor-monitor-al9581](https://pypi.org/project/python-rekor-monitor-al9581/) | 0.1.0 | AadarshLN | 17.6 kB | CLI tool to verify inclusion and consistency proofs from Sigstore Rekor transpa… |
-| 2026-12-06 00:40:27 | [ganch](https://pypi.org/project/ganch/) | 0.0.1 | Azamat E. Zakirovich | 203.0 kB | A multilayer perceptron library built from scratch with NumPy |
-| 2026-12-06 00:41:20 | [latexcheck-2e5](https://pypi.org/project/latexcheck-2e5/) | 1.3.1 | Alex Dainiak <dainiak@gmail.c… | 71.4 kB | LaTeX linter |
-| 2026-12-06 00:42:35 | [humanless-browser-use](https://pypi.org/project/humanless-browser-use/) | 0.1.0 | Ninety Nine Oranges <hello@us… | 21.9 kB | Identity for AI agents: Humanless custom actions for browser-use 1.0. A real em… |
-| 2026-12-06 00:42:42 | [humanless-skyvern-bridge](https://pypi.org/project/humanless-skyvern-bridge/) | 0.1.0 | Ninety Nine Oranges <hello@us… | 20.0 kB | Identity for AI agents: a Skyvern totp_url bridge backed by Humanless. It serve… |
-| 2026-12-06 00:44:36 | [ovperf-remote](https://pypi.org/project/ovperf-remote/) | 0.1.3 |  | 135.7 kB | Remote execution transport layer for ovperf |
-| 2026-12-06 00:47:59 | [robotraconteur-mini-training-sim-assets](https://pypi.org/project/robotraconteur-mini-training-sim-assets/) | 0.1.0 | Wason Technology, LLC | 7.0 MB | Web assets (three.js panel and UR5e scene) for the Robot Raconteur mini trainin… |
-| 2026-12-06 00:51:04 | [ovperf-multinode](https://pypi.org/project/ovperf-multinode/) | 0.1.3 |  | 377.2 kB | Multi-node benchmark sessions, telemetry reduction and span lanes for ovperf |
-| 2026-12-06 00:51:34 | [hostcap-screen](https://pypi.org/project/hostcap-screen/) | 0.1.0 | Shaibu Ibrahim, P.E. | 132.4 kB | Screening of transmission injection capability (hosting capacity) for new gener… |
-| 2026-12-06 00:51:36 | [dyffr](https://pypi.org/project/dyffr/) | 0.0.1 | The dyffr project authors | 4.7 kB | Stateless state-sync SDK for decoupled, concurrent callers over stdio and JSON-… |
-| 2026-12-06 00:52:30 | [hackforge](https://pypi.org/project/hackforge/) | 0.1.0 |  | 223.3 kB | H4CK1NG suite on local models: scan, discover, sandbox-reproduce attacks, repor… |
-| 2026-12-06 00:56:26 | [robotraconteur-mini-training-sim](https://pypi.org/project/robotraconteur-mini-training-sim/) | 0.1.0 | Wason Technology, LLC | 36.3 kB | Desktop simulator with a UR5e robot, vacuum gripper and camera using the Robot… |
-| 2026-12-06 01:00:08 | [caselinker](https://pypi.org/project/caselinker/) | 0.5.0 | Mrinaal Ramachandran | 6.1 MB | Turn public ICAC case reports into cited case records and knowledge graphs. |
-| 2026-12-06 01:01:49 | [sqlm](https://pypi.org/project/sqlm/) | 0.1.0 |  | 7.1 MB | Modular Postgres SQL compiler, type-checker, code generator, and language server |
-| 2026-12-06 01:05:43 | [odoo-addon-l10n-br-account-payment-term-business-day](https://pypi.org/project/odoo-addon-l10n-br-account-payment-term-business-day/) | 18.0.1.0.0.2 | KMEE,Odoo Community Associati… | 30.0 kB | Move a due date to the previous or next banking business day. |
-| 2026-12-06 01:06:21 | [tup-trust](https://pypi.org/project/tup-trust/) | 0.1.0 | Zhofri Guaman <telepathy@tele… | 59.6 kB | Ed25519-signed messages with pinned keys, anti-replay, key revocation and a sig… |
-| 2026-12-06 01:18:23 | [proto-bio](https://pypi.org/project/proto-bio/) | 0.1.0 | Proto Team, Ben Viggiano, Dan… | 29.4 MB | A unified library of computational and AI tools for biology |
-| 2026-12-06 01:18:39 | [facelab](https://pypi.org/project/facelab/) | 0.1.0 | Mohamed Shoeib | 9.7 MB | Face detection, face recognition and facial expression recognition on OpenCV |
-| 2026-12-06 01:18:39 | [napshield](https://pypi.org/project/napshield/) | 0.1.0 | Jagadeesh Selvaraj <dr.jagade… | 36.6 kB | Reference implementation of NAP-Shield: layered containment for AI-agent hijack… |
+| 2026-12-06 01:24:00 | [gongshi-gold](https://pypi.org/project/gongshi-gold/) | 0.1.2 | Gongshi Mingdan <service@gong… | 20.0 kB | Python client for the Gongshi Mingdan gold-edge research API |
+| 2026-12-06 01:27:10 | [tup-mcp-server](https://pypi.org/project/tup-mcp-server/) | 0.5.0 | Zhofri Guaman <telepathy@tele… | 160.6 kB | MCP Server for Telepathy Universal Protocol (TUP): Ed25519-signed messages with… |
+| 2026-12-06 01:31:28 | [fitness-auto-adjust](https://pypi.org/project/fitness-auto-adjust/) | 1.0.1 | fitness-auto-adjust | 12.0 kB | 训练自适应双 Agent：身体状态 Agent 采集运动后的疲惫程度、心率反馈与伤病提醒并持续反馈身体感受；训练规划 Agent 修改训练强度、更换动作、安排… |
+| 2026-12-06 01:34:40 | [pet-care-coord](https://pypi.org/project/pet-care-coord/) | 1.0.1 | pet-care-coord | 11.9 kB | 宠物养护双 Agent：宠物监测 Agent 记录喂食、排便、精神状态与疫苗周期并发现异常信号；养护规划 Agent 生成喂食表、驱虫提醒与互动方案，并按异常… |
+| 2026-12-06 01:36:39 | [pytempkit](https://pypi.org/project/pytempkit/) | 0.1.0 | T1fy | 6.2 kB | An Easy-to-use Python Library To Convert Temperatures. |
+| 2026-12-06 01:41:11 | [runmackerel](https://pypi.org/project/runmackerel/) | 0.1.0 | Mackerel <founders@runmackere… | 86.7 kB | Python SDK, hydrators, and agent middleware for Mackerel pre-turn context routi… |
+| 2026-12-06 01:44:02 | [finwiki-extract](https://pypi.org/project/finwiki-extract/) | 0.1.0 | Yin Kang <13767758705@163.com> | 15.1 kB | Chinese annual-report financial field extraction: candidate-row windows, strict… |
+| 2026-12-06 01:50:14 | [MOVER-MEDS](https://pypi.org/project/MOVER-MEDS/) | 0.1.0 | Haoyu Gong <haoyu.gong@duke.e… | 284.7 kB | An ETL to extract the MOVER (Medical Informatics Operating Room Vitals and Even… |
+| 2026-12-06 01:52:18 | [ovos-adventure-plugin-emkays-quest](https://pypi.org/project/ovos-adventure-plugin-emkays-quest/) | 0.1.0a1 | emkay-voice | 793.7 kB | Emkay's Quest: a big fairy-tale voice adventure for ovos-skill-adventure - help… |
+| 2026-12-06 02:00:15 | [memo-cross](https://pypi.org/project/memo-cross/) | 0.1.0 | Takuto Ohmura | 534.8 kB | Shared memory for AI agents across projects |
+| 2026-12-06 02:02:26 | [pgwhatif](https://pypi.org/project/pgwhatif/) | 0.1.0 |  | 32.4 MB | Experiment with PostgreSQL query plans in a private catalog |
+| 2026-12-06 02:02:27 | [emx-tokenizer-cgen](https://pypi.org/project/emx-tokenizer-cgen/) | 0.1.0 |  | 860.3 kB | Hugging Face tokenizer.json to C code generator |
+| 2026-12-06 02:03:20 | [doodla](https://pypi.org/project/doodla/) | 0.1.0 | Stimma <stimmant@stimma.ai> | 50.1 MB | A drawing library for agents: p5-style verbs, real materials, a full filter set. |
+| 2026-12-06 02:05:14 | [rechnungapi](https://pypi.org/project/rechnungapi/) | 1.2.0 | RechnungAPI <support@quantwor… | 8.0 kB | Python SDK for German XRechnung 3.0.2 (UBL 2.1), ZUGFeRD 2.x / Factur-X (PDF/A-… |
+| 2026-12-06 02:12:58 | [scrapingrabbit](https://pypi.org/project/scrapingrabbit/) | 0.1.0 |  | 19.9 kB | Python client for the ScrapingRabbit web data API: YouTube transcripts and comm… |
+| 2026-12-06 02:16:38 | [lawspec](https://pypi.org/project/lawspec/) | 0.36.5 |  | 231.2 MB | Portable executable laws |
