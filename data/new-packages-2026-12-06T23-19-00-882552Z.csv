@@ -1,0 +1,27 @@
+created_at,package,version,author,license,size,summary
+2026-12-06T22:19:45Z,d9d-kernel,0.30.0,Maksim Afanasev,Apache-2.0,12053,"GPU kernels for training in PyTorch, from the d9d training framework"
+2026-12-06T22:22:59Z,ddi2sdmx,0.0.1,pbisson44 <pbisson44@users.noreply.github.com>,MIT,4287886,Convert DDI-Lifecycle 3.x metadata into valid SDMX-ML 3.0 Data Structure Definitions
+2026-12-06T22:23:24Z,curegex,0.1.0,Enrico Shippole,,2156,Add your description here
+2026-12-06T22:27:23Z,luneby,0.1.0,,MIT,44965,Random lyric snippets from Spotify/YouTube playlists for Discord bots
+2026-12-06T22:29:05Z,midstate,0.0.1,Walter Vargas,MIT,6078,"Declarative state for TrueNAS SCALE: describe it, plan the changes, apply them."
+2026-12-06T22:30:56Z,bookamate-mcp,0.1.0,Daniel Wagner,Apache-2.0,26555,"Unofficial local MCP server for the bookamat API, built on bookamate"
+2026-12-06T22:33:33Z,morningdaw-update,0.1.0,Lackluster Opsec,MIT,85886,Unattended updater for MorningDAW (Morningdew Media AB)
+2026-12-06T22:37:57Z,ringnce,0.1.0,Enrico Shippole,,2154,Add your description here
+2026-12-06T22:40:17Z,feistel-rs,1.0.0,Samuel Giffard <samuel@giffard.co>,MIT,271520,Reversible integer identifier encoding with a Rust extension
+2026-12-06T22:41:35Z,ordnung,0.1.0,Eugene Liukin,MIT,120895,Puts the members of Python modules and classes in the order you configure: a check and a fix
+2026-12-06T22:47:00Z,ddi2sdmx-core,0.0.1,pbisson44 <pbisson44@users.noreply.github.com>,MIT,3425250,Fast DDI-Lifecycle reader for ddi2sdmx (Rust)
+2026-12-06T22:51:58Z,bash32-lint,0.1.0,,MIT,64755,"Find bash constructs that break on macOS's /bin/bash 3.2, and run scripts under a real bash 3.2."
+2026-12-06T22:53:14Z,texfleet,0.1.1,Xiaoguang Wang,MIT,1680091,"A lightweight web editor for LaTeX papers on your local and remote machines: browse projects, edit, compile and preview with SyncTeX, over ssh or Tailscale."
+2026-12-06T22:56:25Z,dedup-format,0.1.0,adapt-to-it,MIT OR Apache-2.0,2497251,"deDUP: a compact binary format for transferring structured data, with deduplication of keys, shapes and values"
+2026-12-06T22:58:44Z,slurme,0.1.0,Shenhan Qian <shenhan.qian@tum.de>,MIT,27356,"Terminal UI for Slurm: jobs, GPUs, history and logs"
+2026-12-06T23:02:37Z,ffbridge,26.12.6,chirick,MIT,291932,"A simple bridge between ffmpeg and Python: call ffmpeg from Python exactly as from the console, with a rich progress bar."
+2026-12-06T23:04:52Z,pboot-web,7.0.0,pboot-org,BSD-3-Clause,550308,An ASGI/RSGI web framework with a Flask-style API and a FastAPI-style typed layer.
+2026-12-06T23:07:58Z,stdiorpc,0.1.0,Philipp Temminghoff <philipptemminghoff@googlemail.com>,MIT,10501933,Fast Rust-backed framed stdio (NDJSON & Content-Length) and zero-copy JSON-RPC 2.0 core for Python
+2026-12-06T23:10:04Z,saxson,0.0.0,Matt Wilson,BSD-3-Clause,12582,"SAX-like, streaming, event-driven JSON parser, for Python"
+2026-12-06T23:12:42Z,lessiswise,0.1.0,,Apache-2.0,244245,"Traceable, verbatim extractive text pruning for LLM & RAG pipelines powered by Decider models."
+2026-12-06T23:13:52Z,silent-rag,0.2.0,,,430068,"Label-free monitoring of retrieval quality in RAG, and the benchmark behind it"
+2026-12-06T23:14:49Z,partnerme-ai-agent-framework,0.0.1,PartnerMe AI,Apache-2.0,12317,Open-source Python framework for always-on AI agents and multi-agent ecosystems. By PartnerMe AI.
+2026-12-06T23:14:57Z,mozg-eval,0.2.2,,Apache-2.0,1248595,Vendor-neutral evals for coding-agent plugins and skills
+2026-12-06T23:15:10Z,desk-automator,0.1.0,AlexNottaBen,,5802,"Tools for automating actions with keyboard, mouse and screen."
+2026-12-06T23:16:56Z,freepvr,0.2.0,FreePVR Contributors,Apache-2.0,217732,Clean-room PowerVR Volcanic GPU ISA & command-stream validators for Pixel 10/11
+2026-12-06T23:17:42Z,fadenstack-sdk,0.3.2rc2,"""Emagin8 UG (haftungsbeschränkt)"" <support@fadenstack.com>",Apache-2.0,2295218,"The Fadenstack SDK for Python: the server connection, the governed agent runtime, MCP, skills and content provenance"
