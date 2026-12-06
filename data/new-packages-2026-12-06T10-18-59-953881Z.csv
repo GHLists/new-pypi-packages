@@ -1,0 +1,51 @@
+created_at,package,version,author,license,size,summary
+2026-12-06T09:23:48Z,adre-cli,0.1.0,,Apache-2.0,323117,Architecture Drift Review Engine: learn a repository's architecture and flag pull requests that drift from it.
+2026-12-06T09:25:59Z,intrusion-monitor-workbench,0.1.0a1,Gokul Krishna,MIT,4465596,A local dashboard for explainable NSL-KDD connection scoring and web-log inspection
+2026-12-06T09:26:10Z,ed-agent-cli,0.1.0,Seto Elkahfi,MIT OR Apache-2.0,55969686,"Ed, a coding agent for your terminal and your editor."
+2026-12-06T09:31:02Z,tossinvest-client,0.1.0,hoyeon71,MIT,19561,토스증권 Open API 비공식 파이썬 클라이언트 (Unofficial Toss Securities Open API client)
+2026-12-06T09:31:18Z,dex-connector-box,0.2.0,,MIT,138828,Dex-native Box connector
+2026-12-06T09:31:39Z,hermes-second-brain,0.1.0,Çağdaş Pullu,MIT,246812,"Local-first retrieval over Markdown notes with cited evidence (SQLite FTS5, standard library only)."
+2026-12-06T09:32:04Z,dex-connector-braintree,0.2.0,,MIT,151087,Braintree connector for Dex Flows
+2026-12-06T09:32:13Z,skillchecker,0.2.0,,Apache-2.0,113946,A data-driven linter for agent skill files (SKILL.md) and agent context files.
+2026-12-06T09:33:40Z,dex-connector-braze,0.2.0,,MIT,106100,Braze connector for Dex Flows
+2026-12-06T09:34:07Z,docstate,0.2.4,The docstate authors,MIT,67317,Generate Markdown blocks from JSON facts and fail when the document drifts
+2026-12-06T09:34:40Z,kaobian-cli,0.1.1,kaobian,MIT,12483,kaobian —— 查询公务员、事业单位、央国企、教师等稳定工作公开招聘信息的命令行工具
+2026-12-06T09:35:11Z,django-vite-kit,0.2.1,Ta3lem Team,MIT,53558,Django connector for Tailwind CSS v4 and modern JavaScript powered by Vite
+2026-12-06T09:38:44Z,relay-bench,0.1.0,kuku-momo,MIT,4946,测 AI / API 中转站的可用率与延迟：并发请求 /v1/models，输出状态码与中位延迟表格，可存 JSON 接监控
+2026-12-06T09:39:15Z,ttapi-relay-bench,0.1.0,kuku-momo,MIT,9446,测 AI / API 中转站的可用率与延迟：并发请求 /v1/models，输出状态码与中位延迟表格，可存 JSON 接监控
+2026-12-06T09:39:16Z,ttapi-relay-switch,0.1.0,kuku-momo,MIT,8304,一键把 AI API 中转站配置写进 Claude Code / Codex / OpenAI 兼容客户端，并自动校正 base_url 该不该带 /v1
+2026-12-06T09:39:35Z,fast2dev,1.0.0,M7XLab <support@fast2.dev>,Apache-2.0,2191063,"fast2.dev installer: deploy the open-source data platform to Kubernetes on GKE, EKS or your own cluster."
+2026-12-06T09:39:45Z,integrationspruefung-oesterreich,1.0.0,Nesra Vomigarbi,CC-BY-4.0,149634,"Austrian naturalisation statistics (Statistik Austria, 1946-2026), ÖIF integration exam A2/B1 pass rates and Staatsbürgerschaftstest rules as CSV."
+2026-12-06T09:39:54Z,inburgering-examen-nederland,1.0.0,Nesra Vomigarbi,CC-BY-4.0,481678,"Dutch naturalisation statistics (CBS 1985-2025, IND 2021-2026), inburgeringsexamen and Staatsexamen NT2 pass rates, DUO Wi2013/Wi2021 progress data and naturalisation rules as CSV."
+2026-12-06T09:42:37Z,nvpersist,1.0.0,Muhammad Khubaib Ahmad <khubaib.ahmad@inference-lab.org>,MIT,56645,Cross-compartment transcriptomic modeling of post-washout neuronal injury and human microvascular/BBB dysfunction
+2026-12-06T09:42:49Z,targa-lookalike,0.1.0,Targa,MIT,403677,"Detect look-alike names and domains: Unicode confusables, homoglyphs and mixed scripts (UTS #39)."
+2026-12-06T09:44:23Z,roleforge-core,0.2.2,,,79110988,
+2026-12-06T09:46:39Z,konomanoasa-tree-sitter-corpus,0.1.0,,MIT,90843,Tree-sitter grammar for Tree-sitter test corpus files.
+2026-12-06T09:47:01Z,arsnt,0.7.0,,GPL-3.0-or-later,1184662,"The reservoir simulation workflow on open-source software (OPM Flow, NeqSim) and custom logic, orchestrated by agentic AI"
+2026-12-06T09:48:45Z,direitos-br,0.17.0,vstiago,MIT,1098473,"Motor determinístico, zero-PII e servidor MCP (SDK v2) para direitos sociais, trabalhistas, previdenciários, rurais, do consumidor e de saúde (SUS) do Brasil"
+2026-12-06T09:49:04Z,jumbl,0.2.1.dev1,Jacob Stewart,Apache-2.0,152201,"Parse, render, and serialize Swarmauri JAML configuration files"
+2026-12-06T09:49:31Z,zongyuan-kernel-mcp,1.0.0,tanbopiao,MIT,13597,"MCP server wrapping the ZONGYUAN-ROOT autonomous kernel REST API (10 tools, stdio, stdlib-only)"
+2026-12-06T09:54:10Z,vexel-cli,0.1.0,,MIT,19575,Deterministic context pruning for LLM agent loops — zero API dependencies
+2026-12-06T09:58:27Z,lardva,2.0.1,,MIT,232329,"Portable, provider-neutral engineering kit for AI coding agents"
+2026-12-06T10:01:02Z,hats-rs,0.1.0,José Sánchez-Gallego <gallegoj@uw.edu>,BSD-3-Clause,252822628,"Tools to convert catalogues to HATS collections and handle them, with a Rust core."
+2026-12-06T10:01:26Z,witforge,0.12.1,,Apache-2.0 OR MIT,20629168,"WIT-first contract compiler for Rust, protobuf, JSON Schema, TypeScript, Python, Go, Java, and C#."
+2026-12-06T10:03:22Z,cathedral-langgraph,0.1.0,,MIT,13014,LangGraph checkpointer backed by Cathedral's persistent memory API
+2026-12-06T10:03:58Z,principal-engineer,0.1.0,,MIT,173235,"Make AI coding agents work like a real engineer: shared memory, plan persistence, verification, feasibility gate."
+2026-12-06T10:04:05Z,lnurlcash-kit,0.4.0,TheCryptoDonkey,MIT,553631,"LNURLcash (LUD-25) bearer note client for Python - mint, rotate, split, merge, melt, and verify offline"
+2026-12-06T10:04:29Z,spatialmllab,0.1.0,Yusuf Eminoğlu <geospacephilo@gmail.com>,GPL-2.0-or-later,274382,"Spatial machine learning for predictive mapping in NumPy: spatial cross-validation (blocks, clusters, buffered LOO, kNNDM) with distance diagnostics, OLS, random forest with quantile intervals, gradi…"
+2026-12-06T10:05:03Z,earthembeddingslab,0.1.0,Yusuf Eminoğlu <geospacephilo@gmail.com>,MIT,198049,"Analysis of annual satellite embeddings (AlphaEarth Foundations, 64 channels): de-quantisation, similarity search, spherical k-means, few-label classification with spatial block cross-validation and…"
+2026-12-06T10:05:08Z,mcp-dispatch-pg,0.1.0a1,,MIT,178928,"Postgres connections, module migrations, and shared content tables."
+2026-12-06T10:05:13Z,marimo-ipynb,0.3.2,,MIT,74982,Read-only Jupyter notebook previews for marimo
+2026-12-06T10:05:27Z,urbanmorphometrics,0.1.0,Yusuf Eminoğlu <geospacephilo@gmail.com>,MIT,774199,"Quantitative urban morphology on NumPy arrays: morphological and enclosed tessellation, morphometric characters at five scales, contextual characters, clustering with model-selection diagnostics and…"
+2026-12-06T10:07:00Z,congruentia-benchmark,0.1.0,Miroslav Šotek,AGPL-3.0-or-later,48725,"Benchmark cases, verification reports and the units-and-windows catalogue they cite."
+2026-12-06T10:08:23Z,mathguard-gate,0.1.0,MathGuard Contributors,MIT,503929,"SMT-powered formal verification, exploit replay, app-flow compatibility, and full-stack security gate for PostgreSQL RLS and Firestore security rules."
+2026-12-06T10:09:01Z,ridpy,0.3.1a1,RID contributors,Apache-2.0,127084,RID: experimental framework for structural knowledge evolution and future-task learning
+2026-12-06T10:09:14Z,flagsheep,0.0.1,,,1442,Reserved for flagsheep (feature flags for people and their coding agents). Not released yet.
+2026-12-06T10:09:16Z,flagsheep-cli,0.0.1,,,1479,Reserved for flagsheep (feature flags for people and their coding agents). Not released yet.
+2026-12-06T10:09:18Z,flagsheep-sdk,0.0.1,,,1480,Reserved for flagsheep (feature flags for people and their coding agents). Not released yet.
+2026-12-06T10:09:20Z,flagsheep-openfeature,0.0.1,,,1541,Reserved for flagsheep (feature flags for people and their coding agents). Not released yet.
+2026-12-06T10:13:53Z,marketapi-app,1.2.0,MarketAPI <team@marketapi.app>,MIT,24651,"Live and historical prices for forex, gold, indices, stocks, crypto and commodities: the official MarketAPI client, CLI and MCP bridge"
+2026-12-06T10:15:51Z,haywire-audiocore,0.0.1,Martin Froehlich,MIT,108212,Haywire's realtime audio callbacks in C: a plain shared library loaded by haybale-audio through cffi
+2026-12-06T10:16:05Z,daknode-toolkit,0.1.0,,MIT,26769,Permission-conscious customer-side DakNode tools for agent frameworks
+2026-12-06T10:16:37Z,horizon-agent,0.2.0,Jagadeesh Selvaraj <dr.jagadeeshselvaraj@nextgentpl.com>,"MIT License Copyright (c) 2026 Jagadeesh Selvaraj Permission is hereby granted, free of charge, to…",54679,"A local reference implementation of a persistent, provenance-aware Horizon Agent"
+2026-12-06T10:17:14Z,simpler-torch,0.1.0,,MIT,25829,Named-axis tensors on top of PyTorch
