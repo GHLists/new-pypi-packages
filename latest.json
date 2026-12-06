@@ -1,27 +1,20 @@
 {
   "list": {
-    "count": 50,
-    "from": "2026-12-06T09:21:44.93465Z",
-    "path": "data/new-packages-2026-12-06T10-18-59-953881Z.csv",
-    "to": "2026-12-06T10:18:59.953881Z"
+    "count": 41,
+    "from": "2026-12-06T10:18:59.953881Z",
+    "path": "data/new-packages-2026-12-06T11-20-05-919425Z.csv",
+    "to": "2026-12-06T11:20:05.919425Z"
   },
   "pending": [
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-06T07:40:58Z",
       "package": "Quik-Clip",
       "since": "2026-12-06T07:19:24.323798Z",
       "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-06T06:55:02Z",
-      "package": "library-uz",
-      "since": "2026-12-06T06:21:25.664079Z",
-      "version": "0.0.1.post1"
     }
   ],
-  "serial": 44669398,
+  "serial": 44671476,
   "source_truncated": false,
-  "window": "2026-12-06T10:18:59.953881Z"
+  "window": "2026-12-06T11:20:05.919425Z"
 }

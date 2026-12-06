@@ -1,0 +1,42 @@
+created_at,package,version,author,license,size,summary
+2026-12-06T10:19:38Z,gdn,0.3.0,CarbonMarketsHQ,Apache-2.0,234613,"Community command line interface for Hedera Guardian's REST API, for people, scripts and coding agents. Maintained by CarbonMarketsHQ; not an official Hashgraph package."
+2026-12-06T10:20:31Z,foxharness,0.1.0,,MIT,24164877,"A coding agent you can point at any model, and a team lead that splits the work across many models."
+2026-12-06T10:21:47Z,grow-grafana-loki,0.2.0,Grow Codes <opensource@grow.codes>,Apache-2.0,256039,"Grow Codes SDK for Grafana Loki (unofficial, community maintained)"
+2026-12-06T10:22:15Z,gyomu-config,1.0.1,Yoshihisa Matsumoto,MIT,22927,Gyomu Config
+2026-12-06T10:22:19Z,gyomu-interaction-cli,1.0.1,Yoshihisa Matsumoto,MIT,13694,Gyomu Interaction CLI
+2026-12-06T10:22:22Z,gyomu-test,1.0.1,Yoshihisa Matsumoto,MIT,103902,Gyomu Test
+2026-12-06T10:24:04Z,hexaphase,1.1.0,Divyek Soni,MIT,20074,"Hexaphase: a folder-first SDLC framework for AI-assisted software development. 2 files, 6 folders, any AI tool."
+2026-12-06T10:27:35Z,tiny-cli-agent,0.1.1,wangdejun,MIT,113465,A small terminal coding agent for DeepSeek / OpenAI-compatible APIs
+2026-12-06T10:29:32Z,timf-tiadapter,0.1.2,,,21603,Tabular-image multimodal learning with TIMF and TI-Adapter
+2026-12-06T10:32:12Z,grow-opentelemetry-collector,0.2.0,Grow Codes <opensource@grow.codes>,Apache-2.0,309134,"Grow Codes SDK for OpenTelemetry Collector (unofficial, community maintained)"
+2026-12-06T10:32:30Z,QuantRig,0.0.2,coding-kitties,Apache-2.0,2038,Name reservation for the QuantRig open-source algorithmic trading framework (formerly investing-algorithm-framework).
+2026-12-06T10:33:13Z,runsplit,0.0.1,,FSL-1.1-MIT,2642,RunSplit by Coding Koalas: local regression checks for AI agent runs. Placeholder; install from GitHub for now.
+2026-12-06T10:35:25Z,parse-docx,0.1.0,wispsy,MIT,28219,"Bounded, dependency-free DOCX parsing for Python"
+2026-12-06T10:35:29Z,kaisha-name,0.1.0,"""Tomohiro Kaneda (Kurashina Design)"" <oss@kurashina.jp>",Apache-2.0,18586,日本の会社名・法人名の表記ゆれを整え、法人格を取り出すライブラリ
+2026-12-06T10:37:51Z,antigravity-pdf-reader,2.0.0,Aludel,MIT,4942174,"Universal local PDF Reader plugin and MCP server for Antigravity, Claude Desktop (.mcpb), and DeepSeek Harness (dsh)"
+2026-12-06T10:39:19Z,mbongo,0.1.0,Christoffert Moussounda,MIT,77033,"MTN MoMo and Airtel Money Congo clients that run the same code against the Mbongo mock, the operators' sandboxes and production"
+2026-12-06T10:41:57Z,rnc-tiktok-shop,0.1.0,"""Roumane & Companies (R&C)"" <contact@roumaneandcompanies.com>",MIT,5543,SDK Python pour l'API Partner TikTok Shop : signature HMAC-SHA256 et verification des webhooks.
+2026-12-06T10:42:37Z,grow-jaeger,0.2.0,Grow Codes <opensource@grow.codes>,Apache-2.0,220628,"Grow Codes SDK for Jaeger (unofficial, community maintained)"
+2026-12-06T10:45:29Z,quatron-tokenizer,0.1.0,Muhammed Fatih Şahin,Apache-2.0,5464784,"QuatronTokenizer: Unified lossless causal tokenizer for Turkish (KoktenV2), 22-language Code/Math (Codex), and English with zero-copy NumPy buffers and 20 causal channels"
+2026-12-06T10:46:11Z,nit-tui,0.1.0,deltaaa00,Apache-2.0,68301,Keyboard-first terminal app for the NIT school diary
+2026-12-06T10:48:05Z,duoproof,0.0.1,Duoproof Contributors,Apache-2.0,2862,Every change proven by an independent second pair of eyes. Name reserved; first release coming soon.
+2026-12-06T10:48:39Z,zx-codec,1.0.0,ZX-Codec Contributors,,10286161,"High-speed lossless image, multichannel HDR, camera RAW, and all-intra video readers and writers for NumPy and PyTorch"
+2026-12-06T10:49:27Z,upnote-mcp,0.1.0,Ddoobyddooby,MIT,48498,"Read-only MCP server to search and read your local UpNote notes from Claude Code and Codex CLI (unofficial, macOS)."
+2026-12-06T10:52:14Z,tannic,0.1.0,,,14903,Kafka producer/consumer example scripts
+2026-12-06T10:52:15Z,maigp-smolagents,1.0.0,Causum <engineering@causum.com>,,28757,"MAIGP governance adapter for Hugging Face smolagents (blocks model and tool calls, fails closed)"
+2026-12-06T10:52:36Z,xyz-bale,0.1.0,xyz-bale,MIT,604123,A friendly Python client for Bale accounts (xyz-bale rebrand of BaleNova)
+2026-12-06T10:53:01Z,grow-grafana-tempo,0.2.0,Grow Codes <opensource@grow.codes>,Apache-2.0,211609,"Grow Codes SDK for Grafana Tempo (unofficial, community maintained)"
+2026-12-06T10:57:14Z,factoryhub,0.1.2,Mindburn Labs,Apache-2.0,64324,"Share and run AI factories from Python: log in, push, pull, publish and run factories on factoryhub, and verify run receipts offline."
+2026-12-06T10:57:20Z,caught,0.4.1,Sanyam Wadhwa,MIT,60221,"A Claude Code plugin that refuses an agent's ""done"" when it cheated the tests."
+2026-12-06T10:57:45Z,formamech,0.3.0,Betim Bahtiri,MIT,5007506,"Pure-MIT core & fail-closed Physics-AI platform: variational neural operators, deterministic PDE certification, nonlinear 2D/3D FEM, ASME V&V 10 validation, real-time robotics control, and sandboxed…"
+2026-12-06T10:58:43Z,opush-sdk,0.1.0,All Right LLC <support@allright.dev>,MIT,63465,"Python SDK for Opush push notifications, monitors, and alerts"
+2026-12-06T11:01:12Z,kavindu200232901440-forge,0.1.0,Your Name <you@example.com>,,688923,FORGE autonomous 8-layer software engineering agent platform
+2026-12-06T11:01:27Z,redstring-kg,0.1.0,,MIT,120686,Connect the clues across your documents.
+2026-12-06T11:01:37Z,dalalos,0.1.0,DalalOS,MIT,34535,"Python client for DalalOS: NSE/BSE company financials, shareholding, filings, corporate actions, insider trades, FII/DII flows and end-of-day prices"
+2026-12-06T11:03:27Z,zerofloat,0.0.1,Muhammed Ökmen,MIT,3894,ZeroFloat: fully integer neural network training. Placeholder; the library will be released with the paper.
+2026-12-06T11:09:31Z,ovos-skill-star-patrol,0.1.0a2,emkay-voice,Apache-2.0,633940,"Star Patrol: command the starship Emkay by voice - hunt the Krakons across the galaxy, sector by sector, with shields, lasers and torpedoes. A voice game after the classic 1971 space game. Made for E…"
+2026-12-06T11:10:02Z,cathedral-passport,1.0.0,,MIT,11905,"Portable reputation passport for AI agents, backed by Cathedral"
+2026-12-06T11:13:09Z,opendefocus,0.3.3,olivebowl <olivebowl@noreply.codeberg.org>,,120858407,GPU defocus renderer for VFX: depth of field and lens bokeh for NumPy images.
+2026-12-06T11:13:59Z,gamai-invoice-evidence,0.8.6,GAMA TRADE <renato@gamatrade.ba>,MIT,458367,"Evidence-gated invoice intake: read a PDF, prove the arithmetic, refuse what does not reconcile"
+2026-12-06T11:18:13Z,chemtorch,0.5.0,"Anton Zamyatin, Jasper De Landsheere, Esther Heid",MIT,311761,A modular research framework for deep learning of chemical reactions
+2026-12-06T11:19:19Z,sqlfrmt,0.1.0,Grzegorz Koperwas,GPL-3.0-only,38767,
