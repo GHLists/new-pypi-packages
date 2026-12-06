@@ -1,0 +1,29 @@
+created_at,package,version,author,license,size,summary
+2026-12-06T06:23:17Z,quantumguard-cnsa2,0.2.0,Runtime-Slayers Research Group,MIT,2069554,"CNSA 2.0 Hybrid PQC (SecP384r1MLKEM1024 + ML-DSA-87) + ETSI GS QKD 014 Transport, Downgrade Firewall & Automated CBOM CI Gate"
+2026-12-06T06:23:54Z,prompt-guard-scanner,0.4.2,Felix Li,MIT,260136,"Deterministic pre-ingestion scanner and tool-call hook for hidden text and prompt injection in PDF, Office, HTML, SVG, image, Markdown and text files."
+2026-12-06T06:28:20Z,skarncore,0.0.1,Petr Gromov,MIT,4428,Reserved name. See https://github.com/skarncore
+2026-12-06T06:35:12Z,nextbotclow,1.0.3,NextBotClow Contributors,"MIT License Copyright (c) 2026 NextBotClow Contributors Permission is hereby granted, free of charg…",521090,"NextBotClow — A premium, monochrome Components V2 Discord bot model with music, advanced automod, verify, vanity, antinuke, multi-database backends, and utilities."
+2026-12-06T06:37:47Z,skilltree-lab,0.1.0,remnantlab,MIT,202699,"Lay out skill-tree skeletons from a shape and a few numbers, then fix them by hand in a browser editor"
+2026-12-06T06:41:39Z,japan-phone,0.9.0,"""Tomohiro Kaneda (Kurashina Design)"" <oss@kurashina.jp>",MIT,40380,"Validate, format, and find Japanese phone numbers offline, using only the MIC numbering plan and assignment tables"
+2026-12-06T06:42:38Z,invaris,1.4.0,Peter Tran,MIT,536610,Local-first deterministic behavioral verification gateway for Python coding agents.
+2026-12-06T06:43:03Z,100xprism-factory,0.1.0,,MIT,383841,"Claude Code Factory: intake, approved plans, sandboxed workers, gates, and release evidence"
+2026-12-06T06:46:25Z,self-healing-pipeline,0.1.0,tanbopiao,Apache-2.0,34664,"自愈式数据管道算子包：混乱四分类/幂等队列/退让式限流/质量三闸/判例账本/分维体检/检索考试/入库留痕/合规分层，纯标准库 | Self-healing data pipeline governance operators (pure stdlib, single file)"
+2026-12-06T06:48:42Z,rdx-data-mcp,2.1.0,RDX Data Network,MIT,65413,"MCP server giving AI agents pay-per-call access to the RDX Data Network (rdxdata.xyz), settled via Skyfire or Base USDC (x402)."
+2026-12-06T06:56:52Z,freshet-sdk,0.3.1,,Apache-2.0,26808,"Ask the backfill planner what a SQL change rebuilds, what it will cost in compute units, and the queue to run it."
+2026-12-06T07:00:47Z,daecore-core,0.3.0,,Apache-2.0,21044494,Daecore's encrypted storage and compiled search components
+2026-12-06T07:02:09Z,jsondrift,0.1.0,,MIT,20551,"Zero-dependency JSON schema inference and API contract drift detector for CI, tests, and monitoring"
+2026-12-06T07:03:25Z,frlab,0.1.2,David Gordon,MIT,2384142,"Feedback registers and the sequences they generate: simulation, synthesis and cryptanalysis."
+2026-12-06T07:05:48Z,potatop,0.1.1,,,44001,A simple task manager for windows and linux.
+2026-12-06T07:07:35Z,freshet-plan,0.3.1,,Apache-2.0,55076,"Read a Freshet plan the way dagron reads it: the wire contract, edges, placeholders and explanations, for any Python orchestrator."
+2026-12-06T07:07:42Z,chronocert,0.1.0,Samir Baladi,MIT,62991,ChronoCert: Measuring Quantum Exposure of Live TLS Certificate Chains
+2026-12-06T07:07:50Z,rhombus-materials,1.0.0,,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",1052836,"Fail-closed scientific evidence verification, leak-free crystal benchmarks, and equal-budget selective cascade routing"
+2026-12-06T07:08:36Z,freshet-airflow,0.3.1,,Apache-2.0,56072,"Run a Freshet state plan as an Airflow DAG: one task per model, wired from the plan's own edges."
+2026-12-06T07:08:39Z,freshet-dagster,0.3.1,,Apache-2.0,39207,"Run a Freshet state plan as a Dagster job: one op per model, wired from the plan's own edges."
+2026-12-06T07:08:42Z,freshet-translate,0.3.1,,Apache-2.0,31315,"Translate a Freshet project's SQL to another warehouse with sqlglot, and let Freshet name the models the translation changed."
+2026-12-06T07:08:47Z,freshet-planner,0.3.1,,Apache-2.0,5449093,"The Freshet backfill planner as a Python module: the minimal, column-pruned set of models (and partitions) a change must rebuild."
+2026-12-06T07:09:40Z,directdataset,0.1.0,Direct Dataset <hello@directdataset.com>,MIT,13302,"Browse the Direct Dataset catalogue of public property, retail and consumer product data, and load its free datasets."
+2026-12-06T07:11:00Z,fidelis-ai,1.0.0,Centi <hello@usecenti.com>,MIT,11290,The React for AI Automations — Python SDK with formally verified explicit state machines and Fidelis 8-pass compiler & shadow replay client.
+2026-12-06T07:11:01Z,centi-mining,1.0.0,Centi <hello@usecenti.com>,MIT,8107,"Centi — Zero-dependency Python SDK for industry-agnostic bottom-up process mining SaaS, Claim-Ladder financial KPIs & Fidelis automation export."
+2026-12-06T07:13:28Z,huangcy-mcp-server-weather,0.1.0,,,6979,Add your description here
+2026-12-06T07:14:24Z,coupled-metrics-gate,1.0.0,Li Zisheng,MIT,28037,"Coupled quality metrics must be judged as a group, not per item."
+2026-12-06T07:18:40Z,quiz-game-liujiaxin,0.1.0,liujiaxin,MIT,5990,Python 知识答题闯关小游戏（课堂实验作业）
