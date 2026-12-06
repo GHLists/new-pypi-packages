@@ -8,50 +8,69 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 16:18 UTC
+## Latest list — 2026-12-06 17:20 UTC
 
-New packages created between 2026-12-06 15:22 UTC and 2026-12-06 16:18 UTC.
+New packages created between 2026-12-06 16:18 UTC and 2026-12-06 17:20 UTC.
 
-[Full CSV](data/new-packages-2026-12-06T16-18-59-083385Z.csv)
+[Full CSV](data/new-packages-2026-12-06T17-20-53-090535Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-12-06 15:23:40 | [faberlang](https://pypi.org/project/faberlang/) | 1.32.0 |  | 98.3 MB | Faber programming language compiler and build tool |
-| 2026-12-06 15:24:01 | [gemini-chat-sync](https://pypi.org/project/gemini-chat-sync/) | 1.1.0 | David Kracht <david.kracht@ma… | 80.3 kB | Incremental backup, overview indexing, and bidirectional sync for Google Gemini… |
-| 2026-12-06 15:26:15 | [mansio-core](https://pypi.org/project/mansio-core/) | 0.3.0 | Oaklight <oaklight@gmx.com> | 72.1 kB | Shared wire types, contracts and the Transport protocol for MANSIO. |
-| 2026-12-06 15:28:07 | [equilibrator-estimator](https://pypi.org/project/equilibrator-estimator/) | 0.1.0b1 | Elad Noor <elad.noor@weizmann… | 47.8 MB | Estimates of the standard Gibbs energy, entropy and enthalpy of biochemical rea… |
-| 2026-12-06 15:28:59 | [mazin-mes](https://pypi.org/project/mazin-mes/) | 3.6.1 | Mazin | 636.2 kB | Mazin Engineering Standard (MES) & Workbench: spec-driven lifecycle, quality ga… |
-| 2026-12-06 15:30:06 | [privyscope-llm-api](https://pypi.org/project/privyscope-llm-api/) | 0.2.0 | privyscope | 50.4 kB | Verify privyscope detections with an online LLM (OpenAI, Gemini, Claude); API k… |
-| 2026-12-06 15:30:15 | [privyscope-llm-local](https://pypi.org/project/privyscope-llm-local/) | 0.2.0 | privyscope | 45.5 kB | Connect privyscope to a local LLM you already run: single-pass logprob scoring… |
-| 2026-12-06 15:32:42 | [toggle-sdk](https://pypi.org/project/toggle-sdk/) | 0.1.0 | x1991 Labs | 152.8 kB | Toggle feature flags for Python servers: local evaluation, identical to the Typ… |
-| 2026-12-06 15:32:45 | [py-tdx-mcp](https://pypi.org/project/py-tdx-mcp/) | 1.0.6 |  | 193.8 kB | Python TDX MCP Server |
-| 2026-12-06 15:34:48 | [pcfetch](https://pypi.org/project/pcfetch/) | 0.1.0 | Brown Dog Software LLC | 115.3 kB | Keep a shared folder of USPTO Patent Center's Applications and Correspondence X… |
-| 2026-12-06 15:34:54 | [cs-temporal](https://pypi.org/project/cs-temporal/) | 0.2.1 | ConductScience Foundation | 42.9 kB | Zero-dependency bitemporal meta-analysis geometry, autonomous changepoint detec… |
-| 2026-12-06 15:37:29 | [seaview](https://pypi.org/project/seaview/) | 0.6.0 | Bror Jonsson <brorfred@gmail.… | 5.0 MB | Cruise support package for generating oceanographic map tiles |
-| 2026-12-06 15:38:49 | [redu-sandbox-sdk](https://pypi.org/project/redu-sandbox-sdk/) | 0.1.1 | redu.cloud | 266.8 kB | Python client for the redu.cloud API: sandboxes, isolated machines for running… |
-| 2026-12-06 15:39:44 | [synthvisa](https://pypi.org/project/synthvisa/) | 0.1.0 |  | 43.2 kB | Python SDK: C2PA Content Credentials for AI-generated images and evidence for A… |
-| 2026-12-06 15:39:47 | [libur-indonesia](https://pypi.org/project/libur-indonesia/) | 0.1.0 | alanarethusa-dev | 13.2 kB | Indonesian national holidays and cuti bersama, from the official SKB 3 Menteri |
-| 2026-12-06 15:39:51 | [penfold](https://pypi.org/project/penfold/) | 0.0.1 | Steve Abraham | 4.0 kB | A static site generator for personal websites. |
-| 2026-12-06 15:39:53 | [puzzleworks](https://pypi.org/project/puzzleworks/) | 0.1.4 | Chris Hanscom | 245.1 kB | Generate printable and interactive puzzles with Python. |
-| 2026-12-06 15:41:31 | [ovos-skill-chess](https://pypi.org/project/ovos-skill-chess/) | 0.1.0a2 | emkay-voice | 385.9 kB | Chess against Emkay, by voice |
-| 2026-12-06 15:43:16 | [registryhound](https://pypi.org/project/registryhound/) | 0.1.0 | Opimus LLC | 9.2 kB | Zero-dependency client for RegistryHound: US federal public registries (FMCSA,… |
-| 2026-12-06 15:43:39 | [tgext.scheduler](https://pypi.org/project/tgext.scheduler/) | 2.0 | TurboGears Team <turbogears@g… | 19.0 kB | Background task scheduler for TurboGears2 |
-| 2026-12-06 15:43:49 | [grnmetrics](https://pypi.org/project/grnmetrics/) | 0.1.0rc4 | José Eduardo Henriques da Sil… | 81.6 kB | Evaluation metrics for gene regulatory network inference |
-| 2026-12-06 15:43:49 | [yapping-ansirithm](https://pypi.org/project/yapping-ansirithm/) | 0.1.0 | Patrick Ghetea <ghetea_patric… | 26.2 kB |  |
-| 2026-12-06 15:43:58 | [lfit-python](https://pypi.org/project/lfit-python/) | 0.1.0 | Stuart Littlefair | 1.9 MB | Hierarchical MCMC fitting of cataclysmic variable eclipse lightcurves with lfit… |
-| 2026-12-06 15:46:53 | [yapping-debugrithm](https://pypi.org/project/yapping-debugrithm/) | 0.1.0 | Patrick Ghetea <ghetea_patric… | 17.2 kB |  |
-| 2026-12-06 15:49:38 | [claude-quota-mcp](https://pypi.org/project/claude-quota-mcp/) | 0.2.1 | Pavol | 51.8 kB | MCP server that lets an AI agent check its own Claude usage limits and plan lon… |
-| 2026-12-06 15:50:52 | [yapping-filorithm](https://pypi.org/project/yapping-filorithm/) | 0.1.0 | Patrick Ghetea <ghetea_patric… | 29.4 kB |  |
-| 2026-12-06 15:51:49 | [maestro7it-trainer](https://pypi.org/project/maestro7it-trainer/) | 1.7.0 | Школа программирования Maestr… | 258.2 kB | Maestro7IT Code Coach — интерактивный тренажёр Python в вашем терминале: 31 уро… |
-| 2026-12-06 15:55:08 | [yapping-murf](https://pypi.org/project/yapping-murf/) | 0.1.0 | Patrick Ghetea <ghetea_patric… | 60.8 kB |  |
-| 2026-12-06 15:57:24 | [scraping-pipeline](https://pypi.org/project/scraping-pipeline/) | 1.6.4 | Eric Chastan | 192.6 kB | scraping pipeline framework |
-| 2026-12-06 16:02:24 | [cernisdata](https://pypi.org/project/cernisdata/) | 0.1.0 |  | 52.9 kB | Python SDK for Cernis Data: people, company, contact, signal and web data behin… |
-| 2026-12-06 16:02:29 | [rb2-connections](https://pypi.org/project/rb2-connections/) | 0.0.1rc1 |  | 80.5 kB | Connected tools for the ragbits serving layer — declared connections, credentia… |
-| 2026-12-06 16:03:52 | [rb2-adapters-claude](https://pypi.org/project/rb2-adapters-claude/) | 0.0.1rc1 |  | 21.5 kB | Claude Agent SDK adapter for the ragbits AG-UI serving layer — imports as rb2.a… |
-| 2026-12-06 16:04:24 | [orchetto](https://pypi.org/project/orchetto/) | 0.1.0 | Brython Caley-Davies | 3.2 MB | A local-first, notebook-native pipeline runner. |
-| 2026-12-06 16:05:16 | [rb2-adapters-openai](https://pypi.org/project/rb2-adapters-openai/) | 0.0.1rc1 |  | 19.6 kB | OpenAI adapter for the ragbits AG-UI serving layer — imports as rb2.adapters.op… |
-| 2026-12-06 16:06:24 | [rb2-adapters-pydantic](https://pypi.org/project/rb2-adapters-pydantic/) | 0.0.1rc1 |  | 45.8 kB | Pydantic AI adapter for the ragbits AG-UI serving layer — imports as rb2.adapte… |
-| 2026-12-06 16:14:34 | [mlx-littlebit](https://pypi.org/project/mlx-littlebit/) | 0.6.0 |  | 149.7 kB | Run Samsung Labs LittleBit sub-1-bit quantized models with MLX / mlx-lm |
-| 2026-12-06 16:15:41 | [flide-d1-typed](https://pypi.org/project/flide-d1-typed/) | 0.1.0 |  | 59.0 kB | Typed questions of LiquidAI's d1 decision models for Flide |
-| 2026-12-06 16:16:11 | [byebuild](https://pypi.org/project/byebuild/) | 0.2.0 |  | 85.1 kB | Find and delete node_modules, .venv, target/ and other dev junk to free disk sp… |
-| 2026-12-06 16:18:37 | [bauson](https://pypi.org/project/bauson/) | 1.7.0 | SAUMS <BausonSupport@gmail.co… | 52.2 kB | An asynchronous Python library for building bots for the Bale messenger. |
+| 2026-12-06 16:19:03 | [retake-cli](https://pypi.org/project/retake-cli/) | 0.1.0 |  | 35.5 MB | The Retake binary: record real LLM API exchanges and replay them deterministica… |
+| 2026-12-06 16:19:48 | [pytest-retake](https://pypi.org/project/pytest-retake/) | 0.1.0 |  | 118.4 kB | pytest plugin for Retake: one recorded take per test, replayed deterministically |
+| 2026-12-06 16:21:09 | [dungmark](https://pypi.org/project/dungmark/) | 0.2.0 | Darius Ražauskas | 86.7 kB | Convert files to clean Markdown for LLMs. Token counts, page markers, and RAG c… |
+| 2026-12-06 16:21:24 | [mojeek-haystack](https://pypi.org/project/mojeek-haystack/) | 0.1.0 | João Paulo Figueira | 16.6 kB | A Mojeek web search component for Haystack |
+| 2026-12-06 16:21:26 | [kheper](https://pypi.org/project/kheper/) | 1.0.0 | Kheper <kheper1970@gmail.com> | 34.8 kB | Kheper - a self-replicating autonomous agent. Grow a colony of agents, each wit… |
+| 2026-12-06 16:23:40 | [skilltotal-scan](https://pypi.org/project/skilltotal-scan/) | 1.0.0 | SkillTotal | 4.0 kB | Alias of skilltotal, the open-source static security scanner for AI components.… |
+| 2026-12-06 16:23:41 | [skilltotal-cli](https://pypi.org/project/skilltotal-cli/) | 1.0.0 | SkillTotal | 4.0 kB | Alias of skilltotal, the open-source static security scanner for AI components.… |
+| 2026-12-06 16:23:41 | [skilltotal-mcp](https://pypi.org/project/skilltotal-mcp/) | 1.0.0 | SkillTotal | 4.0 kB | Alias of skilltotal, the open-source static security scanner for AI components.… |
+| 2026-12-06 16:24:14 | [news-clusterizer](https://pypi.org/project/news-clusterizer/) | 0.8.0 | Alexandre Amiredjibi, Irakli… | 56.2 kB | Group news headlines into stories with embeddings, HDBSCAN and cosine scoring |
+| 2026-12-06 16:27:08 | [llm-ablater](https://pypi.org/project/llm-ablater/) | 0.0.1 | estasney | 28.7 kB | Remove refusals and other behaviors from language models by weight ablation. |
+| 2026-12-06 16:27:49 | [django-naija-geo](https://pypi.org/project/django-naija-geo/) | 0.1.0 | Lesley Ayemi <leeayemi@gmail.… | 204.5 kB | All 37 Nigerian states, 774 LGAs and 8,809 wards for Django, with dependency-fr… |
+| 2026-12-06 16:28:41 | [warpsz](https://pypi.org/project/warpsz/) | 0.1.2 | Forrest Collman <forrestc@all… | 4.1 MB | Error-bounded, seam-free lossy compression of registration displacement fields |
+| 2026-12-06 16:29:16 | [skilltotal-plugin](https://pypi.org/project/skilltotal-plugin/) | 1.0.0 | SkillTotal | 4.0 kB | Alias of skilltotal, the open-source static security scanner for AI components.… |
+| 2026-12-06 16:29:51 | [visiometry](https://pypi.org/project/visiometry/) | 0.1.0 | Eren | 118.3 kB | Subpixel-accurate dimensional measurement in images: circles, ellipses, lines a… |
+| 2026-12-06 16:29:52 | [agent-docker-sandbox](https://pypi.org/project/agent-docker-sandbox/) | 0.1.2 | Hemanth KR | 31.9 kB | Docker sandbox for AI agents: run LangChain deepagents code, shell commands and… |
+| 2026-12-06 16:30:12 | [arc56-generated-navee-d9f85f4b](https://pypi.org/project/arc56-generated-navee-d9f85f4b/) | 1.2.2026072010 | naveen-2111-dev | 11.8 kB | Generated ARC-56 Algorand smart-contract clients for naveen-2111-dev/algod. |
+| 2026-12-06 16:30:59 | [warpsz-rs](https://pypi.org/project/warpsz-rs/) | 0.1.2 |  | 2.4 MB | Rust implementation of the warpsz codec, used by the warpsz package when instal… |
+| 2026-12-06 16:32:47 | [zarr-warpsz](https://pypi.org/project/zarr-warpsz/) | 0.1.2 | Forrest Collman <forrestc@all… | 16.2 kB | The warpsz codec for Zarr v3: error-bounded, seam-free compression of displacem… |
+| 2026-12-06 16:33:30 | [fuego-moe](https://pypi.org/project/fuego-moe/) | 0.1.0 |  | 294.8 kB | Fuego: 3-Tier (VRAM -> RAM -> NVMe) 4-bit Dynamic MoE Inference Engine for 4 GB… |
+| 2026-12-06 16:35:00 | [withings-mqtt-bridge](https://pypi.org/project/withings-mqtt-bridge/) | 0.2.0 |  | 44.7 kB | Withings Cloud API to Home Assistant MQTT bridge |
+| 2026-12-06 16:38:11 | [aether-mobile](https://pypi.org/project/aether-mobile/) | 0.8.1 | Jaykay73 | 142.4 kB | Package and serve ONNX and LiteRT ML pipelines for offline Android testing |
+| 2026-12-06 16:39:00 | [abacus-flags-client](https://pypi.org/project/abacus-flags-client/) | 0.1.0 |  | 14.7 kB | Client-side SDK for abacus feature flags: evaluate flags, no admin actions. |
+| 2026-12-06 16:39:46 | [gamecrafters-agent](https://pypi.org/project/gamecrafters-agent/) | 0.0.1 | GameCrafters | 64.8 kB |  |
+| 2026-12-06 16:40:16 | [lightrag-cli](https://pypi.org/project/lightrag-cli/) | 1.5.9rc1 | Zirui Guo | 35.5 kB | REST client and `lightrag` command-line tool for a running LightRAG server |
+| 2026-12-06 16:41:12 | [infrared-remotes-client](https://pypi.org/project/infrared-remotes-client/) | 0.1.0 |  | 12.0 kB | Async client for the Infrared remotes catalog API |
+| 2026-12-06 16:44:32 | [MIMIC-III-MEDS](https://pypi.org/project/MIMIC-III-MEDS/) | 0.0.1 | Robin van de Water <robin.van… | 74.1 kB | A MEDS-Extract ETL for MIMIC-III v1.4: the full release, its CareVue subset and… |
+| 2026-12-06 16:44:56 | [verse-lib](https://pypi.org/project/verse-lib/) | 2.0.0 | Yangge Li, Alex Yuan, Haoqing… | 404.7 kB | Verse: reachability analysis and verification of multi-agent hybrid systems, wi… |
+| 2026-12-06 16:46:22 | [openvideo-server](https://pypi.org/project/openvideo-server/) | 0.2.0 |  | 371.5 kB | A lightweight personal media streaming server |
+| 2026-12-06 16:46:29 | [smartcolumns](https://pypi.org/project/smartcolumns/) | 0.1.0 | vallomar | 7.7 kB | Detect and normalize column names in messy CSV and Excel tables (French, Arabic… |
+| 2026-12-06 16:47:17 | [baraloda](https://pypi.org/project/baraloda/) | 0.1.0 | Prankapple | 8.2 kB | A small animated loading bar for the terminal. |
+| 2026-12-06 16:48:36 | [hiddenwb](https://pypi.org/project/hiddenwb/) | 0.1.0 | Goplop0959 <goplop0959@exampl… | 29.4 kB | Detect the top web browsers and open links in hidden background (headless) wind… |
+| 2026-12-06 16:49:08 | [mlx-littlebit-lm](https://pypi.org/project/mlx-littlebit-lm/) | 0.32.0.post2 |  | 551.0 kB | mlx-lm with first-class LittleBit checkpoint support (drop-in `mlx_lm` import) |
+| 2026-12-06 16:49:45 | [arctiq-cli](https://pypi.org/project/arctiq-cli/) | 0.2.0 | ARCTIQ | 108.1 kB | The arctiq command: ARCTIQ from a terminal, for developers and their AI assista… |
+| 2026-12-06 16:50:23 | [douftp-client](https://pypi.org/project/douftp-client/) | 0.1.0 | DouFTP Team | 137.6 kB | 基于 tkinter 的 FTP/FTPS 客户端：多标签会话、传输队列、断点续传、书签与明暗主题 |
+| 2026-12-06 16:50:26 | [chronos-steering](https://pypi.org/project/chronos-steering/) | 0.1.0a1 | Nikolaus Spence | 23.0 kB | An independent add-on for steering Chronos-3 forecasts with local or hosted LLM… |
+| 2026-12-06 16:51:58 | [pybed](https://pypi.org/project/pybed/) | 0.1.0 | Sam Holland | 3.0 MB | Run Python scripts as macOS apps with no packaging. |
+| 2026-12-06 16:53:28 | [microbr-decode](https://pypi.org/project/microbr-decode/) | 0.1.0 | David Jackson | 25.7 kB | Decode BOSS Micro-BR RDAC audio (.BR0 song folders) to WAV |
+| 2026-12-06 16:53:30 | [ildan-keysteward](https://pypi.org/project/ildan-keysteward/) | 0.0.1.dev0 |  | 2.2 kB | Name reserved. The project is at https://github.com/ildan-ai/keysteward. |
+| 2026-12-06 16:54:06 | [bioage-es](https://pypi.org/project/bioage-es/) | 1.0.2 | Rubén Gil | 1.2 MB | Biological age calculator from a routine blood test (+ optional questionnaire) |
+| 2026-12-06 16:54:06 | [passmcp-sdk](https://pypi.org/project/passmcp-sdk/) | 0.0.11 | Sebastien Rousseau <sebastien… | 97.7 kB | Apache-2.0 Python MCP client and server SDK with capability-gated 2026-07-28 co… |
+| 2026-12-06 16:54:36 | [lumen-verify](https://pypi.org/project/lumen-verify/) | 0.1.0 |  | 68.8 MB | Check each sentence of an answer against its passages with Lumen's verifier |
+| 2026-12-06 16:55:01 | [tqdm-styles](https://pypi.org/project/tqdm-styles/) | 1.0.2 | IgorNk500 <igornk500@outlook.… | 19.1 kB | Some progress bar presets (styles) for TQDM |
+| 2026-12-06 16:55:56 | [freqresponse-screen](https://pypi.org/project/freqresponse-screen/) | 0.1.0 | Shaibu Ibrahim | 126.0 kB | Frequency response screening for the IEEE 39-bus system: frequency nadir, rate… |
+| 2026-12-06 16:56:09 | [dash-contextnet](https://pypi.org/project/dash-contextnet/) | 0.2.0 | Bjoern Oest Hansen | 1.9 MB | Plotly Dash component for ContextNet: multi-compartment, condition-aware views… |
+| 2026-12-06 17:00:53 | [preader](https://pypi.org/project/preader/) | 1.0.0 | Erdoğan YOKSUL <erdoganyoksul… | 28.5 MB | A file reader that tracks read percentage and manages read state |
+| 2026-12-06 17:05:14 | [heatherdb](https://pypi.org/project/heatherdb/) | 0.1.0 | Aphorion | 29.2 kB | The Python client for HeatherDB: a self-learning database that unifies your dat… |
+| 2026-12-06 17:06:32 | [bqmigrate](https://pypi.org/project/bqmigrate/) | 0.1.1 |  | 162.1 kB | BigQuery schema migrations: tables declared in Python, Alembic revisions that k… |
+| 2026-12-06 17:10:56 | [dash-lightweightcharts](https://pypi.org/project/dash-lightweightcharts/) | 2.0.0 | Eric Chastan <erchastan@gmail… | 833.1 kB | Dash components for TradingView Lightweight Charts |
+| 2026-12-06 17:11:43 | [caltrop](https://pypi.org/project/caltrop/) | 0.1.0 | Kobba Studios | 4.3 MB | Contamination-free deterministic AI evaluation harness for compliance and extra… |
+| 2026-12-06 17:12:27 | [orion-browser-oss](https://pypi.org/project/orion-browser-oss/) | 0.1.1 | Dan Mercede | 252.3 kB | Signed-in Chrome browsers for AI agents: one per identity, leased to one agent… |
+| 2026-12-06 17:13:19 | [brasa-cpp](https://pypi.org/project/brasa-cpp/) | 1.0.0 |  | 130.0 kB | Brasa-CPP: 2.3-bit BRASA-VQ (.bcp) Model Compression & Cross-Platform CUDA Runt… |
+| 2026-12-06 17:13:46 | [tribunl](https://pypi.org/project/tribunl/) | 0.1.0 | Tribunl | 27.3 kB | Python client for the Tribunl A2A judging bridge (testnet preview; stdlib only,… |
+| 2026-12-06 17:14:41 | [plygraph](https://pypi.org/project/plygraph/) | 0.1.0 | Jakub Rada <dev.jakubrada@icl… | 66.3 kB | A graph of repositories that depend on each other, checked out side by side: st… |
+| 2026-12-06 17:15:22 | [fvlines](https://pypi.org/project/fvlines/) | 0.1.0 | vecerniv | 60.0 kB | A tiny library for solution of transient diffusion. |
+| 2026-12-06 17:16:27 | [chaoslint](https://pypi.org/project/chaoslint/) | 0.2.0 |  | 32.7 kB | An anti-formatter that makes working Python harder to maintain. |
+| 2026-12-06 17:17:01 | [claims-lint](https://pypi.org/project/claims-lint/) | 0.2.2 |  | 16.2 kB | Flag a measured number that has no command, no explicit N and no 'not reproduci… |
+| 2026-12-06 17:18:29 | [douftp](https://pypi.org/project/douftp/) | 0.1.0 | Douftp Team | 137.1 kB | 基于 tkinter 的 FTP/FTPS 客户端：多标签会话、传输队列、断点续传、书签与明暗主题 |
+| 2026-12-06 17:20:08 | [avalkit](https://pypi.org/project/avalkit/) | 0.1.0 | Erik Bustos | 21.7 kB | The control layer for AI agents. Set what they're allowed to do, and prove ever… |

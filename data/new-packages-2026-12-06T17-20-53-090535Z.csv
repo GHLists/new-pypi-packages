@@ -1,0 +1,59 @@
+created_at,package,version,author,license,size,summary
+2026-12-06T16:19:03Z,retake-cli,0.1.0,,MIT OR Apache-2.0,35522689,The Retake binary: record real LLM API exchanges and replay them deterministically in tests
+2026-12-06T16:19:48Z,pytest-retake,0.1.0,,MIT OR Apache-2.0,118373,"pytest plugin for Retake: one recorded take per test, replayed deterministically"
+2026-12-06T16:21:09Z,dungmark,0.2.0,Darius Ražauskas,MIT,86698,"Convert files to clean Markdown for LLMs. Token counts, page markers, and RAG chunks."
+2026-12-06T16:21:24Z,mojeek-haystack,0.1.0,João Paulo Figueira,MIT,16571,A Mojeek web search component for Haystack
+2026-12-06T16:21:26Z,kheper,1.0.0,Kheper <kheper1970@gmail.com>,MIT,34841,"Kheper - a self-replicating autonomous agent. Grow a colony of agents, each with its own mind (prompt) and mission."
+2026-12-06T16:23:40Z,skilltotal-scan,1.0.0,SkillTotal,Apache-2.0,4006,"Alias of skilltotal, the open-source static security scanner for AI components. Installs skilltotal."
+2026-12-06T16:23:41Z,skilltotal-cli,1.0.0,SkillTotal,Apache-2.0,3999,"Alias of skilltotal, the open-source static security scanner for AI components. Installs skilltotal."
+2026-12-06T16:23:41Z,skilltotal-mcp,1.0.0,SkillTotal,Apache-2.0,3990,"Alias of skilltotal, the open-source static security scanner for AI components. Installs skilltotal."
+2026-12-06T16:24:14Z,news-clusterizer,0.8.0,"Alexandre Amiredjibi, Irakli Janiashvili",,56188,"Group news headlines into stories with embeddings, HDBSCAN and cosine scoring"
+2026-12-06T16:27:08Z,llm-ablater,0.0.1,estasney,AGPL-3.0-or-later,28661,Remove refusals and other behaviors from language models by weight ablation.
+2026-12-06T16:27:49Z,django-naija-geo,0.1.0,Lesley Ayemi <leeayemi@gmail.com>,MIT,204482,"All 37 Nigerian states, 774 LGAs and 8,809 wards for Django, with dependency-free chained dropdowns."
+2026-12-06T16:28:41Z,warpsz,0.1.2,Forrest Collman <forrestc@alleninstitute.org>,Apache-2.0,4051876,"Error-bounded, seam-free lossy compression of registration displacement fields"
+2026-12-06T16:29:16Z,skilltotal-plugin,1.0.0,SkillTotal,Apache-2.0,4044,"Alias of skilltotal, the open-source static security scanner for AI components. Installs skilltotal."
+2026-12-06T16:29:51Z,visiometry,0.1.0,Eren,Apache-2.0,118307,"Subpixel-accurate dimensional measurement in images: circles, ellipses, lines and rectangles."
+2026-12-06T16:29:52Z,agent-docker-sandbox,0.1.2,Hemanth KR,MIT,31890,"Docker sandbox for AI agents: run LangChain deepagents code, shell commands and file tools in a secure, isolated local container. A local alternative to Daytona, E2B and Modal sandboxes."
+2026-12-06T16:30:12Z,arc56-generated-navee-d9f85f4b,1.2.2026072010,naveen-2111-dev,,11799,Generated ARC-56 Algorand smart-contract clients for naveen-2111-dev/algod.
+2026-12-06T16:30:59Z,warpsz-rs,0.1.2,,Apache-2.0,2429171,"Rust implementation of the warpsz codec, used by the warpsz package when installed"
+2026-12-06T16:32:47Z,zarr-warpsz,0.1.2,Forrest Collman <forrestc@alleninstitute.org>,Apache-2.0,16202,"The warpsz codec for Zarr v3: error-bounded, seam-free compression of displacement fields"
+2026-12-06T16:33:30Z,fuego-moe,0.1.0,,MIT,294831,"Fuego: 3-Tier (VRAM -> RAM -> NVMe) 4-bit Dynamic MoE Inference Engine for 4 GB+ GPUs, Ubuntu, Colab T4 & Kaggle"
+2026-12-06T16:35:00Z,withings-mqtt-bridge,0.2.0,,,44692,Withings Cloud API to Home Assistant MQTT bridge
+2026-12-06T16:38:11Z,aether-mobile,0.8.1,Jaykay73,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",142442,Package and serve ONNX and LiteRT ML pipelines for offline Android testing
+2026-12-06T16:39:00Z,abacus-flags-client,0.1.0,,MIT,14685,"Client-side SDK for abacus feature flags: evaluate flags, no admin actions."
+2026-12-06T16:39:46Z,gamecrafters-agent,0.0.1,GameCrafters,,64776,
+2026-12-06T16:40:16Z,lightrag-cli,1.5.9rc1,Zirui Guo,MIT,35506,REST client and `lightrag` command-line tool for a running LightRAG server
+2026-12-06T16:41:12Z,infrared-remotes-client,0.1.0,,,11975,Async client for the Infrared remotes catalog API
+2026-12-06T16:44:32Z,MIMIC-III-MEDS,0.0.1,Robin van de Water <robin.vandewater@hpi.de>,,74097,"A MEDS-Extract ETL for MIMIC-III v1.4: the full release, its CareVue subset and the open demo."
+2026-12-06T16:44:56Z,verse-lib,2.0.0,"Yangge Li, Alex Yuan, Haoqing Zhu, Sayan Mitra, Reliable Autonomy Group, UIUC",NCSA,404706,"Verse: reachability analysis and verification of multi-agent hybrid systems, with sensor programs"
+2026-12-06T16:46:22Z,openvideo-server,0.2.0,,Apache-2.0,371529,A lightweight personal media streaming server
+2026-12-06T16:46:29Z,smartcolumns,0.1.0,vallomar,MIT,7730,"Detect and normalize column names in messy CSV and Excel tables (French, Arabic, English)."
+2026-12-06T16:47:17Z,baraloda,0.1.0,Prankapple,MIT,8161,A small animated loading bar for the terminal.
+2026-12-06T16:48:36Z,hiddenwb,0.1.0,Goplop0959 <goplop0959@example.com>,MIT,29436,Detect the top web browsers and open links in hidden background (headless) windows.
+2026-12-06T16:49:08Z,mlx-littlebit-lm,0.32.0.post2,,MIT AND CC-BY-NC-4.0,550963,mlx-lm with first-class LittleBit checkpoint support (drop-in `mlx_lm` import)
+2026-12-06T16:49:45Z,arctiq-cli,0.2.0,ARCTIQ,Apache-2.0,108108,"The arctiq command: ARCTIQ from a terminal, for developers and their AI assistants."
+2026-12-06T16:50:23Z,douftp-client,0.1.0,DouFTP Team,MIT,137645,基于 tkinter 的 FTP/FTPS 客户端：多标签会话、传输队列、断点续传、书签与明暗主题
+2026-12-06T16:50:26Z,chronos-steering,0.1.0a1,Nikolaus Spence,Apache-2.0,22993,An independent add-on for steering Chronos-3 forecasts with local or hosted LLMs.
+2026-12-06T16:51:58Z,pybed,0.1.0,Sam Holland,MIT,3029531,Run Python scripts as macOS apps with no packaging.
+2026-12-06T16:53:28Z,microbr-decode,0.1.0,David Jackson,MIT,25664,Decode BOSS Micro-BR RDAC audio (.BR0 song folders) to WAV
+2026-12-06T16:53:30Z,ildan-keysteward,0.0.1.dev0,,,2152,Name reserved. The project is at https://github.com/ildan-ai/keysteward.
+2026-12-06T16:54:06Z,bioage-es,1.0.2,Rubén Gil,AGPL-3.0-only,1161337,Biological age calculator from a routine blood test (+ optional questionnaire)
+2026-12-06T16:54:06Z,passmcp-sdk,0.0.11,Sebastien Rousseau <sebastienrousseau@users.noreply.github.com>,Apache-2.0,97748,Apache-2.0 Python MCP client and server SDK with capability-gated 2026-07-28 conformance and offline passmcp attestation verification.
+2026-12-06T16:54:36Z,lumen-verify,0.1.0,,Apache-2.0,68808906,Check each sentence of an answer against its passages with Lumen's verifier
+2026-12-06T16:55:01Z,tqdm-styles,1.0.2,IgorNk500 <igornk500@outlook.com>,MIT,19063,Some progress bar presets (styles) for TQDM
+2026-12-06T16:55:56Z,freqresponse-screen,0.1.0,Shaibu Ibrahim,GPL-3.0-or-later,125993,"Frequency response screening for the IEEE 39-bus system: frequency nadir, rate of change of frequency (RoCoF) and underfrequency load shedding (UFLS) margin as inverter-based resources (IBRs) replace…"
+2026-12-06T16:56:09Z,dash-contextnet,0.2.0,Bjoern Oest Hansen,MIT,1928371,"Plotly Dash component for ContextNet: multi-compartment, condition-aware views of biological interaction networks (Cytoscape.js)."
+2026-12-06T17:00:53Z,preader,1.0.0,Erdoğan YOKSUL <erdoganyoksul3@gmail.com>,MIT,28491268,A file reader that tracks read percentage and manages read state
+2026-12-06T17:05:14Z,heatherdb,0.1.0,Aphorion,Apache-2.0,29243,The Python client for HeatherDB: a self-learning database that unifies your data and the machine learning built on it.
+2026-12-06T17:06:32Z,bqmigrate,0.1.1,,Apache-2.0,162138,"BigQuery schema migrations: tables declared in Python, Alembic revisions that know what BigQuery can change in place, cost limits and drift checks."
+2026-12-06T17:10:56Z,dash-lightweightcharts,2.0.0,Eric Chastan <erchastan@gmail.com>,MIT,833103,Dash components for TradingView Lightweight Charts
+2026-12-06T17:11:43Z,caltrop,0.1.0,Kobba Studios,Apache-2.0,4308071,Contamination-free deterministic AI evaluation harness for compliance and extraction agents
+2026-12-06T17:12:27Z,orion-browser-oss,0.1.1,Dan Mercede,MIT,252341,"Signed-in Chrome browsers for AI agents: one per identity, leased to one agent at a time."
+2026-12-06T17:13:19Z,brasa-cpp,1.0.0,,MIT,130003,"Brasa-CPP: 2.3-bit BRASA-VQ (.bcp) Model Compression & Cross-Platform CUDA Runtime for Windows, Ubuntu, Google Colab T4 & Kaggle"
+2026-12-06T17:13:46Z,tribunl,0.1.0,Tribunl,MIT,27305,"Python client for the Tribunl A2A judging bridge (testnet preview; stdlib only, no dependencies)"
+2026-12-06T17:14:41Z,plygraph,0.1.0,Jakub Rada <dev.jakubrada@icloud.com>,MIT,66336,"A graph of repositories that depend on each other, checked out side by side: status, release cascade, refresh, setup, data links and .env checks."
+2026-12-06T17:15:22Z,fvlines,0.1.0,vecerniv,GPL-3.0-or-later,60009,A tiny library for solution of transient diffusion.
+2026-12-06T17:16:27Z,chaoslint,0.2.0,,MIT,32657,An anti-formatter that makes working Python harder to maintain.
+2026-12-06T17:17:01Z,claims-lint,0.2.2,,Apache-2.0,16239,"Flag a measured number that has no command, no explicit N and no 'not reproducible' note."
+2026-12-06T17:18:29Z,douftp,0.1.0,Douftp Team,MIT,137060,基于 tkinter 的 FTP/FTPS 客户端：多标签会话、传输队列、断点续传、书签与明暗主题
+2026-12-06T17:20:08Z,avalkit,0.1.0,Erik Bustos,MIT,21658,"The control layer for AI agents. Set what they're allowed to do, and prove everything they did."
