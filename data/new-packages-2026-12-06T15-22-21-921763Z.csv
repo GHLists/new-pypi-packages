@@ -1,0 +1,44 @@
+created_at,package,version,author,license,size,summary
+2026-12-06T14:20:03Z,yaddd-linter,0.3.0,,MIT,39310,DDD-aware linter for yaddd projects.
+2026-12-06T14:20:47Z,config-hierarchy,2026.12.3,"""Jan.Reimes"" <jan.reimes@head-acoustics.com>",MIT,2027785,"Discover, merge and overlay a layered TOML configuration hierarchy."
+2026-12-06T14:21:09Z,yaddd-agents,0.2.1,,MIT,43173,Generate and verify layered AGENTS.md rules for yaddd projects.
+2026-12-06T14:24:10Z,hypergale,0.1.0,"Chirag Shantilal Jain, Lalith Bharadwaj Baru, Kamalaker Dadi, Bapi Raju Surampudi",MIT,36463,HyperGALE: ASD Classification via Hypergraph Gated Attention with Learnable Hyperedges (IJCNN 2024)
+2026-12-06T14:25:34Z,rusmorph,0.1.0,,MIT AND CC-BY-SA-3.0 AND CC-BY-SA-4.0,27582105,"Морфология русского языка — склонение слов и ФИО, лемматизация и исправление опечаток"
+2026-12-06T14:28:46Z,chromosomix,0.22.0,Jacques Serizay,GPL-3.0-or-later,84478,"The chromosomix viewer as a Jupyter widget: contact maps, genome tracks and 3D models in a notebook cell, driven from Python."
+2026-12-06T14:29:35Z,chainseed,1.0.0,SEED Labs,"GNU GENERAL PUBLIC LICENSE Version 3, 29 June 2007 Copyright (C) 2007 Free Software Foundation, Inc…",563139,"Blockchain protocol extensions, images, tools, and experiments for SeedEmu"
+2026-12-06T14:31:19Z,ovos-skill-code-breaker,0.1.0a2,emkay-voice,Apache-2.0,625873,"Code Breaker: crack Emkay's secret colour code by voice, or let Emkay crack yours. With pictures. Made for Emkay, works on any OpenVoiceOS."
+2026-12-06T14:32:19Z,pqmigrate,0.1.0,,MIT,183185,"Inventory cryptography in source code, keys, and certificates"
+2026-12-06T14:32:47Z,p5brush,3.3.0,Nick Fox-Gieg <nick@fox-gieg.com>,MIT,564945,"Natural media brushes, watercolor fills and hatching: a NumPy port of p5.brush, Blender-ready"
+2026-12-06T14:34:33Z,catt-tashkeel-cpu,1.0.2,Faris Alasmary <farisalasmary@gmail.com>,Apache-2.0,30631,"CATT (Character-based Arabic Tashkeel Transformer) by Abjad AI, depending on onnxruntime instead of onnxruntime-gpu"
+2026-12-06T14:39:05Z,devjanitor,0.1.3,,MIT,84425,"Find and delete node_modules, .venv, target/ and other dev junk to free disk space."
+2026-12-06T14:42:18Z,langchain-heaven,0.1.0,,Apache-2.0,179743,Heaven (heaven.dev) sandbox backend for Deep Agents
+2026-12-06T14:43:22Z,reviewgate-ios-mcp,0.1.0,,MIT,1086175,App Store Pre-Submission iOS Simulator & Privacy Audit CLI + MCP Server for Coding Agents
+2026-12-06T14:44:44Z,clapshim,0.1.0,Philipp Temminghoff <philipptemminghoff@gmail.com>,MIT,3969850,Instant native Rust clap frontend & shell-completion shim for any Python CLI (powered by clinspector)
+2026-12-06T14:47:26Z,ovos-skill-mill,0.1.0a1,emkay-voice,Apache-2.0,633939,"Mill (Nine Men's Morris) against Emkay by voice: place, move and take on points 1-24. With pictures. Made for Emkay, works on any OpenVoiceOS."
+2026-12-06T14:48:03Z,mustamli,0.1.0,Nureddin Haji,GPL-3.0-or-later,50324,Offline Arabic voice dictation for the Linux desktop
+2026-12-06T14:48:26Z,blindlint,0.1.0,Long Van,MIT,551024,"Check a paper before double-blind submission: author leaks, venue page and word limits, numbers vs result files."
+2026-12-06T14:54:29Z,arabic-normalizer,0.1.0,Abdulaziz Alkhayyal,MIT,7856,Lightweight Arabic text normalization for search and NLP
+2026-12-06T14:58:16Z,regionmaskx,0.1.0,Qianye Su <suqianye2000@gmail.com>,Apache-2.0,102134098,"High-speed, low-memory pure-Rust regionmask replacement with exact analytical fractional overlap, zero-copy antimeridian masking, offline built-in climate/Natural Earth regions, and fused regional re…"
+2026-12-06T14:58:19Z,easyr-ar,0.1.0,Your Name <you@example.com>,MIT,114704,"Arabic / English text preparation for parsing, LLM pipelines and RAG"
+2026-12-06T14:58:40Z,mpaka-sdk,0.1.0,mPaka,MIT,29455,Official asynchronous Python SDK for the mPaka API
+2026-12-06T14:58:57Z,ovos-skill-ludo,0.1.0a1,emkay-voice,Apache-2.0,532873,"Ludo with your own board: say your moves, Emkay keeps the board, the rules and can join as a player. With pictures. Made for Emkay, works on any OpenVoiceOS."
+2026-12-06T14:59:25Z,siopechat-mcp,1.0.0,TahsinCr,GPL-3.0-only,126689,"Standard, high-performance MCP server for SiopeChat web AI sessions, chats, and projects"
+2026-12-06T14:59:41Z,gitrings,0.1.0,Cengizhan Demir,MIT,72389,"Your GitHub years as tree rings: counted honestly, private work included, nothing leaked."
+2026-12-06T15:00:22Z,tigrbl-mcp,0.4.0,,Apache-2.0,34974,Experimental low-level MCP SDK integration for Tigrbl operations.
+2026-12-06T15:01:12Z,formr-mcp,0.2.0,Tim Seidel,MIT,182057,"Agent toolkit for formr studies: MCP server + skill for building, testing and running formr.org runs"
+2026-12-06T15:02:59Z,nti-conformance,0.1.0,,Apache-2.0,8517,Verify an ML-DSA signature with an implementation the signer did not write.
+2026-12-06T15:05:21Z,dtu-beton-dosage,1.0.1,Ulysan <contact@chantiercalc.fr>,MIT,14429,"Zero-dependency Python calculator for concrete volume, cement bags (25kg/35kg), sand/gravel aggregates, and NF DTU 13.3 / 21 / NF EN 206/CN dosage."
+2026-12-06T15:09:59Z,annchain,0.1.0,Selman Ozleyen,"BSD 3-Clause License Copyright (c) 2026, Selman Ozleyen All rights reserved. Redistribution and use…",71686,"Chained steps on AnnData that declare the fields they read and write, and write only those"
+2026-12-06T15:10:35Z,sae-j2807-towing,1.0.0,Ulysan <contact@payloadscale.com>,MIT,18368,"Zero-dependency Python calculations for FMVSS 110 payload margin, tongue/pin weight percentage, 3-pass CAT Scale axle distribution, and SAE J2807 FALR."
+2026-12-06T15:10:38Z,nec-ampacity-calc,1.0.0,Ulysan <contact@awgcalc.com>,MIT,21671,"Zero-dependency Python library for NEC NFPA 70 Table 310.16 ampacity, Table 250.122 EGC sizing, voltage drop, and Chapter 9 conduit fill calculations."
+2026-12-06T15:10:40Z,etrto-tire-fitment,1.0.0,Ulysan <contact@tiregap.com>,MIT,16693,"Zero-dependency Python calculations for ETRTO/TRA metric and flotation tire diameter, sidewall height, speedometer delta, wheel offset clearance, and approved rim widths."
+2026-12-06T15:13:32Z,yasl-lang,0.1.0,YourName <your_email@example.com>,MIT,17619,Yet Another Settings Language parser
+2026-12-06T15:15:23Z,bpstat-client,0.7.0,Hugo Morão <132693995+hmorao95@users.noreply.github.com>,MIT,70699,A typed Python wrapper for the Banco de Portugal BPstat statistics API.
+2026-12-06T15:15:24Z,myams-js-dev,3.0.2,Thierry Florac <tflorac@ulthar.net>,ZPL,12611319,MyAMS.js extension framework - development builds
+2026-12-06T15:15:51Z,lattice-doe,0.1.0,Michael Bagalman <michael@paradoxresolution.com>,MIT,816216,Lattice DOE: power-assured optimal experimental designs for linear and GLM models.
+2026-12-06T15:15:55Z,pyeia-client,0.6.0,Hugo Morão <132693995+hmorao95@users.noreply.github.com>,MIT,89855,"Python wrapper for the U.S. Energy Information Administration (EIA) API v2 (electricity, petroleum, natural gas, coal, renewables)."
+2026-12-06T15:18:16Z,pagequorum,0.1.0,Manish Maurya,MIT,231172,"Accurate web-page extraction for RAG: several proven extractors vote on every block of the page, and the result keeps its structure (headings, tables, code, lists) as clean Markdown with citation-rea…"
+2026-12-06T15:18:55Z,gmunitx-stepcache,1.0.0,StepCache,,91214,StepCache：面向 vLLM 的步骤级输出缓存——以生成过程自身的输出分布切分步骤并注入可复用输出，生产级高并发集成。
+2026-12-06T15:20:29Z,beeruq,0.0.1,BEERUQ,Apache-2.0,2444,BEERUQ — AI engineering operating system (in development)
+2026-12-06T15:21:47Z,ovos-skill-checkers,0.1.0a1,emkay-voice,Apache-2.0,437448,"Checkers (draughts) against Emkay by voice, Danish or English rules. With pictures. Made for Emkay, works on any OpenVoiceOS."
+2026-12-06T15:22:16Z,processsupport,0.1.0,Felipe Santibáñez-Leal,MIT,110642,Auditable physical-support operators and constrained transport-response estimation
