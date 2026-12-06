@@ -1,0 +1,35 @@
+created_at,package,version,author,license,size,summary
+2026-12-05T23:19:14Z,quixote-engine,0.2.0,"Kenn Software, Inc.",MIT,59926218,Query Arrow data and Parquet files from Python or C++
+2026-12-05T23:20:46Z,viva-mcp,0.1.1,Vivarium Collective,Apache-2.0,115035,An MCP server fronting compose-api: run process-bigraph composites (run/status/fetch) from any MCP client without a local Workbench.
+2026-12-05T23:21:30Z,agent-build-coordinator,0.3.2,csiprivate,MIT,640052,"Provider-neutral 24/7 multi-agent build coordinator, lease manager, and review gates for Claude, Codex, and Gemini."
+2026-12-05T23:25:11Z,peyro-summarizer,0.1.2,Jarvis <jarviskrost2000@gmail.com>,,5715,An AI powered document summarization
+2026-12-05T23:25:38Z,benchmark-disclosure-audit,1.0.0,,MIT,5946732,Run the Which Count Settles It? reviewer demo locally and verify its exported results
+2026-12-05T23:32:05Z,logifos,0.1.0,"""Ribose Inc."" <open.source@ribose.com>",MIT,10944566,Python runtime for the logifos math formula renderer
+2026-12-05T23:34:42Z,cl1norm,2.1.0,Jan Zwiener,MIT,349160,Fast constrained L1 (least absolute deviations) solver: Barrodale-Roberts simplex in C
+2026-12-05T23:37:13Z,wrapkit,0.4.0,Hugo Morão <132693995+hmorao95@users.noreply.github.com>,MIT,175650,"Shared infrastructure for data-API wrappers: logging with secret redaction, a disk cache, retries, tidy frames, incremental CSV updates and python-fire helpers."
+2026-12-05T23:37:14Z,nonebot-plugin-spg,0.1.0,aknyzsd,AGPL-3.0-or-later,85539,私聊匹配「卫戍协议」联合模拟队友的 NoneBot 插件
+2026-12-05T23:37:47Z,plurto,0.0.1,Plurto,MIT,2615,Official Python library for building Plurto bots. Reserved name; the full library is coming soon.
+2026-12-05T23:38:29Z,openbooktranslation,0.1.0,Veloso,Apache-2.0,4665920,"Local-first, open-source pipelines for translating whole books with LLMs you already have access to."
+2026-12-05T23:39:18Z,phaxi,0.1.0,Clivern <hello@clivern.com>,MIT,12456,"Talk to an Arduino from a Raspberry Pi over serial, one JSON message per line."
+2026-12-05T23:39:45Z,bootlint,0.1.0,Reflex Hardware Security,MIT OR Apache-2.0,4362325,"Boot-chain security auditor for embedded Linux: U-Boot environment, FIT images, device trees and kernel config"
+2026-12-05T23:40:09Z,baudhound,0.1.0,Reflex Hardware Security,MIT OR Apache-2.0,5179334,"Find UART pins, baud rate and frame format in logic-analyzer captures, and decode the boot log"
+2026-12-05T23:40:38Z,fwsift,0.1.0,Reflex Hardware Security,MIT OR Apache-2.0,15019151,"Offline quick-check scanner for extracted embedded/IoT firmware: credentials, keys, debug services, insecure updates, SBOM, ELF hardening"
+2026-12-05T23:42:02Z,ovos-adventure-plugin-hatchery,0.1.0a1,emkay-voice,Apache-2.0,206831,"The Hatchery: a voice adventure for ovos-skill-adventure - hatch as a brand new OVOS skill, find your intents and dialogs, ride the Message Bus and get installed. Made for Emkay."
+2026-12-05T23:42:47Z,anonslide,0.1.0b1,Nikhil Ravikumar,MIT,2840259,Pseudonymize whole-slide images without rescanning
+2026-12-05T23:43:33Z,sqlglot-flink,0.2.0,Mahendran Vasagam <mahendran.vasagam@gmail.com>,Apache-2.0,57141,"sqlglot-flink, a Flink SQL dialect for sqlglot"
+2026-12-05T23:46:45Z,sori-mp3,0.1.0,Jeff (p14jeffwest),GPL-3.0-only,3530894,"MP3 encoder (LAME-level, pure Rust) and decoder for Python: PCM to MP3 and back, no C."
+2026-12-05T23:47:36Z,hwntools-mcpwarden,0.1.0,Reflex Hardware Security,MIT OR Apache-2.0,7852196,"Heuristic security linter for MCP (Model Context Protocol) client configs, tool metadata and server source"
+2026-12-05T23:54:02Z,parse-py3,0.1.0,,MIT,10200,"Typed tokens, syntax trees, and import sites for Python source"
+2026-12-05T23:56:11Z,ovos-adventure-plugin-egg-hunt,0.1.0a1,emkay-voice,Apache-2.0,213865,"The Great Egg Hunt: a voice adventure for ovos-skill-adventure - get the golden Voice Egg back from Cloud, past the plugin market, the translators and the privacy maze. Made for Emkay."
+2026-12-05T23:56:21Z,boyan,0.1.0,,MIT,199745,"The project's own vocabulary, learned from its files and its tasks: the names that say where a task lives, and a translator from anyone's words to them."
+2026-12-06T00:00:01Z,tuihost,0.2.0,gomesjj,MIT,118609,"Run any TUI in a native desktop window, and bundle it as a macOS/Windows app"
+2026-12-06T00:02:39Z,doxtr-secops,0.1.0,Jens Frey,MIT,123510,"Multi-team security advisory, CVE, bug bounty, risk, and incident remediation tracker extension for Sphinx with CSV/XLSX/ODS inputs and doxtr-roadmap PI/sprint integration."
+2026-12-06T00:03:47Z,matched-randtest,0.1.0,matched-randtest contributors,MIT,49404,Exact one-sided randomization tests for matched binary outcomes
+2026-12-06T00:04:04Z,slopless,0.0.1,,,1103,
+2026-12-06T00:05:18Z,evok-build,0.1.0,,MIT,27914,Programmable Python build backend for Evok
+2026-12-06T00:05:40Z,anemones,0.1.1,ellainng,MIT,61446,First-party multi-mode remote access over serve-gateway.
+2026-12-06T00:07:35Z,zimrose,0.3.0,,GPL-3.0-or-later,228901,"Cultivate ZIM files made by mwoffliner and zimit: hydrate, graft, prune, brace and inspect."
+2026-12-06T00:08:12Z,ovos-adventure-plugin-dragons-egg,0.1.0a1,emkay-voice,Apache-2.0,198276,"The Dragon's Egg: a voice adventure for ovos-skill-adventure - find the glass, feather and shadow keys, calm a lonely dragon and bring the world's voices home. Made for Emkay."
+2026-12-06T00:10:12Z,gamai-preflight,0.1.0,GAMA <info@gamai.io>,Apache-2.0,36286,"One preflight gate for agent ingress: prompt-injection text check (gamai-guard) + agent-like client check (gamai-tripwire), one verdict with evidence."
+2026-12-06T00:11:31Z,ardlflex,1.0.0,"""Samuel Asumadu Sarkodie, Ph.D., Ph.D."" <asumadusarkodiesamuel@yahoo.com>",MIT,93999,"Unified Time-Series, Panel, Nonlinear, IV, and Spatial ARDL Econometric Suite"
+2026-12-06T00:11:45Z,geo-lint-ai,0.0.1,Xia,Apache-2.0,12805,"Deterministic linter for AI readability (GEO): catches CSR shells, low signal-to-noise, broken Markdown conversion and bad RAG chunking. Zero LLM cost."
