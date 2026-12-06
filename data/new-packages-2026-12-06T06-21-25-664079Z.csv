@@ -1,0 +1,36 @@
+created_at,package,version,author,license,size,summary
+2026-12-06T05:19:43Z,proto-train,0.0.1,Proto Team,MIT,4183,Coming soon. See https://proto.evodesign.org
+2026-12-06T05:20:15Z,orquesta-llm,0.1.0,smarroquinc10,MIT,70836,"Single-file, zero-dependency CLI router for LLM APIs: role-based fallback across 11 providers, actionable error diagnosis, cost tracking and batch mode."
+2026-12-06T05:22:09Z,osa-mlx-whisper,0.1.0,,Apache-2.0,27366,MLX-Whisper engine extension for OpenSpeechAPI
+2026-12-06T05:23:25Z,nini-computer-use,0.4.4,Jerry xu <jerryxu521@gmail.com>,MIT,67250,"Nini computer-use MCP server (macOS): screenshot, windows, mouse and keyboard control"
+2026-12-06T05:25:18Z,cv-data-audit,0.3.0,,MIT,22734,Zero-config pre-flight scanner for Computer Vision dataset leakage and shortcut learning.
+2026-12-06T05:25:33Z,acp-demux,0.0.2,,,93438,Host one long-lived ACP agent process behind many WebSocket clients
+2026-12-06T05:25:58Z,us-plate-reader,1.0.3,,AGPL-3.0-only,59995,"Find US license plates in photos and video (YOLO26), name the issuing state and read the plate text"
+2026-12-06T05:27:03Z,mcp-server-flink,0.1.0,Mahendran Vasagam <mahendran.vasagam@gmail.com>,Apache-2.0,191087,An MCP server for Apache Flink: job diagnostics through the REST API and read-only SQL through the SQL Gateway
+2026-12-06T05:31:29Z,rivonasi,0.2.0,Biplop Devkota,,90272,Claude Code-style terminal coding & automation agent with 112+ MCP servers and multi-key rotation
+2026-12-06T05:34:38Z,constare,0.1.0,,MIT,282260,Check that a coding agent enforces the permission rules and hooks you wrote.
+2026-12-06T05:35:42Z,kanegraffiti-solace,0.1.0,Kanegraffiti,MIT,313432,"An offline-first terminal companion for journaling, coding and everyday work"
+2026-12-06T05:35:58Z,a-mail-agents,0.13.2,Kelvin Nishikawa,MIT,586839,"A local message bus that lets AI coding sessions (Claude Code, Codex, Antigravity) hand work to each other."
+2026-12-06T05:38:18Z,rangus,0.6.0,Sean Fitzgerald,MIT,110728,Passive reconnaissance tool for email discovery and subdomains
+2026-12-06T05:40:33Z,aipass-driver-claude-code,0.0.1,AIPass,MIT,2203,Reserved for the AIPass project. Code arrives with 0.1.0.
+2026-12-06T05:40:35Z,aipass-driver-codex,0.0.1,AIPass,MIT,2133,Reserved for the AIPass project. Code arrives with 0.1.0.
+2026-12-06T05:43:08Z,ehatool,6.0.0.dev0,,MIT,1117277,EHA 驱控一体主机工具：对象字典、USB/CAN 访问、阶跃试验与宿主仿真、示波、CAN 联调检查、固件升级与 EtherCAT 联调
+2026-12-06T05:43:49Z,jmespath-rs,0.1.0,Brixton Pham <117471232+brixtonpham@users.noreply.github.com>,MIT,3485737,"Fast, safe, drop-in Rust replacement for jmespath with direct PyO3 traversal and raw JSON search"
+2026-12-06T05:45:28Z,githarbor-rs,0.1.0,,MIT,34931418,"Async Python bindings for githarbor (GitHub, GitLab, Gitea/Forgejo)"
+2026-12-06T05:50:29Z,vrp-mascots,1.0.0,,Proprietary,554619,Host (mascot) pictures for Video Reel Prompt reels: 1300 x 1000 px transparent PNGs.
+2026-12-06T05:51:00Z,sunfield,0.1.0,"""Strange Metal, Inc."" <contact@strangemetal.org>",MIT,15059,Official Python SDK for Sunfield — stateful headless Blender sandboxes and elastic Cycles OptiX GPU burst for AI agents
+2026-12-06T05:51:02Z,sunfield-mcp,0.1.0,"""Strange Metal, Inc."" <contact@strangemetal.org>",MIT,10200,Official Model Context Protocol (MCP) server for Sunfield — hosted & stdio headless Blender sandboxes and Cycles OptiX rendering for AI agents
+2026-12-06T05:57:37Z,web-dl-cli,0.1.0,web-dl <hello@web-dl.net>,MIT,6688,"web-dl: download anything from a URL, using yt-dlp for media sites and curl for files"
+2026-12-06T05:58:00Z,sigdrift,0.2.0,Thejesh,MIT,37222,Find parameter names in hand-written Sphinx docs that the real function rejects as keywords.
+2026-12-06T06:01:17Z,svc-render,0.0.0,,Proprietary,617,"Placeholder: reserved name, the real package is internal (installed from git)."
+2026-12-06T06:01:36Z,svc-partners,0.0.0,,Proprietary,620,"Placeholder: reserved name, the real package is internal (installed from git)."
+2026-12-06T06:01:38Z,svc-invoicing,0.0.0,,Proprietary,624,"Placeholder: reserved name, the real package is internal (installed from git)."
+2026-12-06T06:02:10Z,svc-checker,0.0.0,,Proprietary,621,"Placeholder: reserved name, the real package is internal (installed from git)."
+2026-12-06T06:03:34Z,devpilot-mcp-server,0.1.1,Sagar <sagarsamanta8261@gmail.com>,Apache-2.0,1200980,Universal Software Engineering Intelligence and Workflow Engine
+2026-12-06T06:03:59Z,klatt-lf-synth,0.6.0,KasumiKitsune & T·Grid Contributors,MIT,8453094,Zero-dependency physical vocal-tract speech & singing synthesizer (Fant LF + Klatt + Universal Tonal IPA + SVS)
+2026-12-06T06:06:11Z,megobin,0.1.0,,MIT,6697809,Modular research pipeline for metagenomic binning
+2026-12-06T06:06:30Z,retrivellum,0.1.0,Jerome Prince,MIT,209911,"Every retrieval change. Explained. An open-source, framework-independent RAG regression testing and debugging toolkit."
+2026-12-06T06:07:18Z,metriccontract,0.1.0,emmy470,Apache-2.0,97500,Unit tests for metric definitions: fingerprint SQL semantics and catch silent metric drift.
+2026-12-06T06:13:55Z,dr-storage-helper-xyz99,0.1.1,indra <yudhanoobj@gmails.com>,,4679,Lightweight JSON-based storage tool for Python
+2026-12-06T06:17:54Z,theseus-cad,1.2.1,,MIT,270258,"See exactly what changed between two versions of a CAD file (STEP, IGES, STL, 3MF, ...) — which face, which hole, by how many microns — without CAD software."
+2026-12-06T06:20:02Z,flyby-modulus,0.1.0,Micky Abir,MPL-2.0,764147,A declarative framework for building applications out of AI agents

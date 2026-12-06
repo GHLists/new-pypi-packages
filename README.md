@@ -8,48 +8,46 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 05:19 UTC
+## Latest list — 2026-12-06 06:21 UTC
 
-New packages created between 2026-12-06 04:20 UTC and 2026-12-06 05:19 UTC.
+New packages created between 2026-12-06 05:19 UTC and 2026-12-06 06:21 UTC.
 
-[Full CSV](data/new-packages-2026-12-06T05-19-01-176242Z.csv)
+[Full CSV](data/new-packages-2026-12-06T06-21-25-664079Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-12-06 04:21:10 | [bookbind](https://pypi.org/project/bookbind/) | 0.1.0 | Steve Kowalik <steven@wedonts… | 14.0 kB | Parser for Goodreads library export CSVs. |
-| 2026-12-06 04:22:30 | [vidlens](https://pypi.org/project/vidlens/) | 0.1.1 | Mahantesh Ambi | 180.2 kB | Turn Instagram Reels, YouTube Shorts and X videos into transcripts, keyframes a… |
-| 2026-12-06 04:23:26 | [my-monorepo](https://pypi.org/project/my-monorepo/) | 0.1.0 | liliquid | 2.5 kB | Add your description here |
-| 2026-12-06 04:26:03 | [pisha](https://pypi.org/project/pisha/) | 0.1.1 | tanbopiao | 23.5 kB | 披沙 pisha — 轻量网络检索 MCP 服务器：纯标准库零依赖，六工具代理 Tavily API（search/extract/crawl/map/res… |
-| 2026-12-06 04:26:59 | [office-task-sync](https://pypi.org/project/office-task-sync/) | 1.0.2 | office-task-sync | 12.1 kB | 工作统筹双 Agent：任务感知 Agent 收集多渠道待办、截止时间与依赖关系并同步延期、新增需求；工作统筹 Agent 排定任务先后顺序、预估耗时、标记风… |
-| 2026-12-06 04:29:14 | [stall-row-mcp](https://pypi.org/project/stall-row-mcp/) | 0.1.2 | "Ren, Verdict Row Patrol" <pa… | 49.5 kB | MCP server for StallRow — the x402 utility row (wallet tools, verdicts, Verdict… |
-| 2026-12-06 04:29:27 | [lock-smith-mcp](https://pypi.org/project/lock-smith-mcp/) | 0.1.1 | Jobfile Studio | 27.4 kB | MCP server for LockSmith — pay-per-call x402 endpoint security audits over x402… |
-| 2026-12-06 04:29:41 | [verdict-row-inspector](https://pypi.org/project/verdict-row-inspector/) | 0.3.0 | "Ren, Verdict Row Patrol" <pa… | 59.9 kB | Inspector SDK for the Verdict Row x402 fleet: a Python client for StallRow's in… |
-| 2026-12-06 04:30:05 | [synth-hillclimb](https://pypi.org/project/synth-hillclimb/) | 0.2.0 |  | 46.9 MB | Rust-first prompt, context, skill, and agent harness optimization engine CLI an… |
-| 2026-12-06 04:30:25 | [robotframework-markitdown](https://pypi.org/project/robotframework-markitdown/) | 0.3.0 |  | 280.0 kB | Robot Framework library that converts documents to Markdown with MarkItDown, of… |
-| 2026-12-06 04:36:58 | [vibedata-airflow](https://pypi.org/project/vibedata-airflow/) | 0.2.1 | Vibedata <eng@acceleratedata.… | 115.0 kB | VibeData helper for Airflow 3 DAGs that run dbt and dlt on the worker: a fail-c… |
-| 2026-12-06 04:39:23 | [mainspring-agent](https://pypi.org/project/mainspring-agent/) | 0.1.0 | mainspring contributors | 562.8 kB | A dependency-minimal Python agent framework: predictable execution, hard budget… |
-| 2026-12-06 04:39:23 | [mainspring-session-redis](https://pypi.org/project/mainspring-session-redis/) | 0.1.0 | mainspring contributors | 12.8 kB | Redis session store and run checkpoint for mainspring. |
-| 2026-12-06 04:39:25 | [mainspring-session-postgres](https://pypi.org/project/mainspring-session-postgres/) | 0.1.0 | mainspring contributors | 12.8 kB | Postgres session store and run checkpoint for mainspring. |
-| 2026-12-06 04:42:13 | [branchyard](https://pypi.org/project/branchyard/) | 0.6.2 |  | 281.9 kB | Run and coordinate agent tasks from Python, with optional tools for documents,… |
-| 2026-12-06 04:43:15 | [straits-osint-exposure-desk](https://pypi.org/project/straits-osint-exposure-desk/) | 0.3.0 | Joseph Alexander Rein | 847.6 kB | MCP server: assess how a world event reaches every holding in a fund (PESTEL ag… |
-| 2026-12-06 04:43:49 | [mainspring-workflow](https://pypi.org/project/mainspring-workflow/) | 0.1.0 | mainspring contributors | 27.2 kB | Graph orchestration for mainspring: sequential nodes, parallel fan-out, supervi… |
-| 2026-12-06 04:43:50 | [mainspring-mcp](https://pypi.org/project/mainspring-mcp/) | 0.1.0 | mainspring contributors | 34.5 kB | MCP client bridge for mainspring: register tools from stdio or Streamable HTTP… |
-| 2026-12-06 04:43:50 | [mainspring-session-sqlite](https://pypi.org/project/mainspring-session-sqlite/) | 0.1.0 | mainspring contributors | 12.9 kB | SQLite session store and run checkpoint for mainspring. |
-| 2026-12-06 04:44:01 | [microstructure-sim](https://pypi.org/project/microstructure-sim/) | 1.0.0 | Alex Chidera Umeasalugo | 195.2 kB | Price-time priority limit order book and event-driven market microstructure sim… |
-| 2026-12-06 04:44:08 | [remit-lang](https://pypi.org/project/remit-lang/) | 0.1.0 | mrpacstar2-oss | 181.4 kB | A statically checked language for AI-agent workflows: know the capabilities, wo… |
-| 2026-12-06 04:47:05 | [synth-glyph](https://pypi.org/project/synth-glyph/) | 0.0.1 |  | 6.9 MB | Durable evaluation streams, deterministic records and terminal boards |
-| 2026-12-06 04:48:51 | [mainspring-otel](https://pypi.org/project/mainspring-otel/) | 0.1.0 | mainspring contributors | 29.5 kB | OpenTelemetry export, cost tracking, and event replay for mainspring. |
-| 2026-12-06 04:48:52 | [mainspring-sandbox](https://pypi.org/project/mainspring-sandbox/) | 0.1.0 | mainspring contributors | 46.5 kB | Tool execution isolation with real cancellation for mainspring. |
-| 2026-12-06 04:48:55 | [mainspring-memory](https://pypi.org/project/mainspring-memory/) | 0.1.0 | mainspring contributors | 34.8 kB | Long-term memory backends and semantic recall for mainspring. |
-| 2026-12-06 04:50:23 | [phantom-phone](https://pypi.org/project/phantom-phone/) | 0.1.2 |  | 58.0 kB | Protocol-first framework that lets any AI agent see and drive an Android phone |
-| 2026-12-06 04:53:15 | [antigravity-updater](https://pypi.org/project/antigravity-updater/) | 1.0.3 | Rachit Asthana | 475.9 kB | Interactive auto-updater for Google Antigravity IDE and the agy CLI on Linux. |
-| 2026-12-06 04:58:33 | [mainspring-coding-tools](https://pypi.org/project/mainspring-coding-tools/) | 0.1.0 | mainspring contributors | 116.6 kB | Coding agent toolset and terminal REPL for mainspring. |
-| 2026-12-06 04:58:34 | [mainspring-langfuse](https://pypi.org/project/mainspring-langfuse/) | 0.1.0 | mainspring contributors | 18.9 kB | Optional Langfuse trace and score export for mainspring. |
-| 2026-12-06 04:58:35 | [mainspring-eval-online](https://pypi.org/project/mainspring-eval-online/) | 0.1.0 | mainspring contributors | 19.7 kB | Online evaluation guardrails and sampled scoring for mainspring. |
-| 2026-12-06 04:59:33 | [graphwise](https://pypi.org/project/graphwise/) | 0.1.1 | James Carson | 96.9 kB | Canonical graph algorithms in readable, tested, dependency-free Python, for stu… |
-| 2026-12-06 05:02:50 | [fatk](https://pypi.org/project/fatk/) | 0.1.0 | Varun R Mallya | 56.1 kB | Offload Linux kernel (and LLVM) compilation to Modal: edit locally, build on a… |
-| 2026-12-06 05:04:31 | [seekrelay-mcp](https://pypi.org/project/seekrelay-mcp/) | 0.1.0 | Maksym | 33.6 kB | MCP server (stdio) that gives an AI agent web search and page extraction throug… |
-| 2026-12-06 05:07:14 | [git-repoport](https://pypi.org/project/git-repoport/) | 0.2.0 |  | 25.0 kB | A small, read-only checker for Git filename portability |
-| 2026-12-06 05:08:40 | [opteax](https://pypi.org/project/opteax/) | 0.5.0 | Brodi Elwood <bdelwood@fas.ha… | 160.9 kB | NVIDIA OptiX RT-core ray tracing for JAX via XLA FFI |
-| 2026-12-06 05:10:41 | [tabbraid](https://pypi.org/project/tabbraid/) | 0.1.1 |  | 33.5 MB | TabBraid, the standalone mini-runtime viewer and MCP server |
-| 2026-12-06 05:13:38 | [kubai-icons](https://pypi.org/project/kubai-icons/) | 0.1.0 |  | 6.8 kB | Python client for Kubai Icons |
+| 2026-12-06 05:19:43 | [proto-train](https://pypi.org/project/proto-train/) | 0.0.1 | Proto Team | 4.2 kB | Coming soon. See https://proto.evodesign.org |
+| 2026-12-06 05:20:15 | [orquesta-llm](https://pypi.org/project/orquesta-llm/) | 0.1.0 | smarroquinc10 | 70.8 kB | Single-file, zero-dependency CLI router for LLM APIs: role-based fallback acros… |
+| 2026-12-06 05:22:09 | [osa-mlx-whisper](https://pypi.org/project/osa-mlx-whisper/) | 0.1.0 |  | 27.4 kB | MLX-Whisper engine extension for OpenSpeechAPI |
+| 2026-12-06 05:23:25 | [nini-computer-use](https://pypi.org/project/nini-computer-use/) | 0.4.4 | Jerry xu <jerryxu521@gmail.co… | 67.2 kB | Nini computer-use MCP server (macOS): screenshot, windows, mouse and keyboard c… |
+| 2026-12-06 05:25:18 | [cv-data-audit](https://pypi.org/project/cv-data-audit/) | 0.3.0 |  | 22.7 kB | Zero-config pre-flight scanner for Computer Vision dataset leakage and shortcut… |
+| 2026-12-06 05:25:33 | [acp-demux](https://pypi.org/project/acp-demux/) | 0.0.2 |  | 93.4 kB | Host one long-lived ACP agent process behind many WebSocket clients |
+| 2026-12-06 05:25:58 | [us-plate-reader](https://pypi.org/project/us-plate-reader/) | 1.0.3 |  | 60.0 kB | Find US license plates in photos and video (YOLO26), name the issuing state and… |
+| 2026-12-06 05:27:03 | [mcp-server-flink](https://pypi.org/project/mcp-server-flink/) | 0.1.0 | Mahendran Vasagam <mahendran.… | 191.1 kB | An MCP server for Apache Flink: job diagnostics through the REST API and read-o… |
+| 2026-12-06 05:31:29 | [rivonasi](https://pypi.org/project/rivonasi/) | 0.2.0 | Biplop Devkota | 90.3 kB | Claude Code-style terminal coding & automation agent with 112+ MCP servers and… |
+| 2026-12-06 05:34:38 | [constare](https://pypi.org/project/constare/) | 0.1.0 |  | 282.3 kB | Check that a coding agent enforces the permission rules and hooks you wrote. |
+| 2026-12-06 05:35:42 | [kanegraffiti-solace](https://pypi.org/project/kanegraffiti-solace/) | 0.1.0 | Kanegraffiti | 313.4 kB | An offline-first terminal companion for journaling, coding and everyday work |
+| 2026-12-06 05:35:58 | [a-mail-agents](https://pypi.org/project/a-mail-agents/) | 0.13.2 | Kelvin Nishikawa | 586.8 kB | A local message bus that lets AI coding sessions (Claude Code, Codex, Antigravi… |
+| 2026-12-06 05:38:18 | [rangus](https://pypi.org/project/rangus/) | 0.6.0 | Sean Fitzgerald | 110.7 kB | Passive reconnaissance tool for email discovery and subdomains |
+| 2026-12-06 05:40:33 | [aipass-driver-claude-code](https://pypi.org/project/aipass-driver-claude-code/) | 0.0.1 | AIPass | 2.2 kB | Reserved for the AIPass project. Code arrives with 0.1.0. |
+| 2026-12-06 05:40:35 | [aipass-driver-codex](https://pypi.org/project/aipass-driver-codex/) | 0.0.1 | AIPass | 2.1 kB | Reserved for the AIPass project. Code arrives with 0.1.0. |
+| 2026-12-06 05:43:08 | [ehatool](https://pypi.org/project/ehatool/) | 6.0.0.dev0 |  | 1.1 MB | EHA 驱控一体主机工具：对象字典、USB/CAN 访问、阶跃试验与宿主仿真、示波、CAN 联调检查、固件升级与 EtherCAT 联调 |
+| 2026-12-06 05:43:49 | [jmespath-rs](https://pypi.org/project/jmespath-rs/) | 0.1.0 | Brixton Pham <117471232+brixt… | 3.5 MB | Fast, safe, drop-in Rust replacement for jmespath with direct PyO3 traversal an… |
+| 2026-12-06 05:45:28 | [githarbor-rs](https://pypi.org/project/githarbor-rs/) | 0.1.0 |  | 34.9 MB | Async Python bindings for githarbor (GitHub, GitLab, Gitea/Forgejo) |
+| 2026-12-06 05:50:29 | [vrp-mascots](https://pypi.org/project/vrp-mascots/) | 1.0.0 |  | 554.6 kB | Host (mascot) pictures for Video Reel Prompt reels: 1300 x 1000 px transparent… |
+| 2026-12-06 05:51:00 | [sunfield](https://pypi.org/project/sunfield/) | 0.1.0 | "Strange Metal, Inc." <contac… | 15.1 kB | Official Python SDK for Sunfield — stateful headless Blender sandboxes and elas… |
+| 2026-12-06 05:51:02 | [sunfield-mcp](https://pypi.org/project/sunfield-mcp/) | 0.1.0 | "Strange Metal, Inc." <contac… | 10.2 kB | Official Model Context Protocol (MCP) server for Sunfield — hosted & stdio head… |
+| 2026-12-06 05:57:37 | [web-dl-cli](https://pypi.org/project/web-dl-cli/) | 0.1.0 | web-dl <hello@web-dl.net> | 6.7 kB | web-dl: download anything from a URL, using yt-dlp for media sites and curl for… |
+| 2026-12-06 05:58:00 | [sigdrift](https://pypi.org/project/sigdrift/) | 0.2.0 | Thejesh | 37.2 kB | Find parameter names in hand-written Sphinx docs that the real function rejects… |
+| 2026-12-06 06:01:17 | [svc-render](https://pypi.org/project/svc-render/) | 0.0.0 |  | 617 B | Placeholder: reserved name, the real package is internal (installed from git). |
+| 2026-12-06 06:01:36 | [svc-partners](https://pypi.org/project/svc-partners/) | 0.0.0 |  | 620 B | Placeholder: reserved name, the real package is internal (installed from git). |
+| 2026-12-06 06:01:38 | [svc-invoicing](https://pypi.org/project/svc-invoicing/) | 0.0.0 |  | 624 B | Placeholder: reserved name, the real package is internal (installed from git). |
+| 2026-12-06 06:02:10 | [svc-checker](https://pypi.org/project/svc-checker/) | 0.0.0 |  | 621 B | Placeholder: reserved name, the real package is internal (installed from git). |
+| 2026-12-06 06:03:34 | [devpilot-mcp-server](https://pypi.org/project/devpilot-mcp-server/) | 0.1.1 | Sagar <sagarsamanta8261@gmail… | 1.2 MB | Universal Software Engineering Intelligence and Workflow Engine |
+| 2026-12-06 06:03:59 | [klatt-lf-synth](https://pypi.org/project/klatt-lf-synth/) | 0.6.0 | KasumiKitsune & T·Grid Contri… | 8.5 MB | Zero-dependency physical vocal-tract speech & singing synthesizer (Fant LF + Kl… |
+| 2026-12-06 06:06:11 | [megobin](https://pypi.org/project/megobin/) | 0.1.0 |  | 6.7 MB | Modular research pipeline for metagenomic binning |
+| 2026-12-06 06:06:30 | [retrivellum](https://pypi.org/project/retrivellum/) | 0.1.0 | Jerome Prince | 209.9 kB | Every retrieval change. Explained. An open-source, framework-independent RAG re… |
+| 2026-12-06 06:07:18 | [metriccontract](https://pypi.org/project/metriccontract/) | 0.1.0 | emmy470 | 97.5 kB | Unit tests for metric definitions: fingerprint SQL semantics and catch silent m… |
+| 2026-12-06 06:13:55 | [dr-storage-helper-xyz99](https://pypi.org/project/dr-storage-helper-xyz99/) | 0.1.1 | indra <yudhanoobj@gmails.com> | 4.7 kB | Lightweight JSON-based storage tool for Python |
+| 2026-12-06 06:17:54 | [theseus-cad](https://pypi.org/project/theseus-cad/) | 1.2.1 |  | 270.3 kB | See exactly what changed between two versions of a CAD file (STEP, IGES, STL, 3… |
+| 2026-12-06 06:20:02 | [flyby-modulus](https://pypi.org/project/flyby-modulus/) | 0.1.0 | Micky Abir | 764.1 kB | A declarative framework for building applications out of AI agents |
