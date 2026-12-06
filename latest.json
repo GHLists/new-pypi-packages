@@ -1,27 +1,20 @@
 {
   "list": {
-    "count": 26,
-    "from": "2026-12-06T02:19:01.506428Z",
-    "path": "data/new-packages-2026-12-06T03-19-01-216259Z.csv",
-    "to": "2026-12-06T03:19:01.216259Z"
+    "count": 23,
+    "from": "2026-12-06T03:19:01.216259Z",
+    "path": "data/new-packages-2026-12-06T04-20-40-719442Z.csv",
+    "to": "2026-12-06T04:20:40.719442Z"
   },
   "pending": [
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-06T02:21:44Z",
       "package": "cython-sphinx",
       "since": "2026-12-06T02:19:01.506428Z",
       "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-06T00:11:14Z",
-      "package": "local-context-index",
-      "since": "2026-12-05T23:19:09.75799Z",
-      "version": null
     }
   ],
-  "serial": 44659043,
+  "serial": 44660258,
   "source_truncated": false,
-  "window": "2026-12-06T03:19:01.216259Z"
+  "window": "2026-12-06T04:20:40.719442Z"
 }

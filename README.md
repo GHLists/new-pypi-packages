@@ -8,37 +8,34 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 03:19 UTC
+## Latest list — 2026-12-06 04:20 UTC
 
-New packages created between 2026-12-06 02:19 UTC and 2026-12-06 03:19 UTC.
+New packages created between 2026-12-06 03:19 UTC and 2026-12-06 04:20 UTC.
 
-[Full CSV](data/new-packages-2026-12-06T03-19-01-216259Z.csv)
+[Full CSV](data/new-packages-2026-12-06T04-20-40-719442Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-12-06 02:19:09 | [dicemint](https://pypi.org/project/dicemint/) | 1.0.0 | Alex <muffinprod@proton.me> | 430.6 kB | Offline Diceware passphrase generator with a Tkinter GUI |
-| 2026-12-06 02:21:54 | [esports-odds-mcp](https://pypi.org/project/esports-odds-mcp/) | 1.0.0 | esports-odds <contact@esports… | 8.3 kB | MCP server for esports betting odds from many bookmakers (esports-odds.com), fo… |
-| 2026-12-06 02:24:49 | [vouchdoc](https://pypi.org/project/vouchdoc/) | 0.0.1 | CloudSharkLabs | 14.4 kB | Extract invoice and receipt data with evidence and deterministic verification (… |
-| 2026-12-06 02:26:48 | [cython-sphinx-plugin](https://pypi.org/project/cython-sphinx-plugin/) | 1.0.0 | Mikhail Terekhov <termim@gmai… | 56.4 kB | Sphinx documentation support for Cython declarations |
-| 2026-12-06 02:29:48 | [mobium](https://pypi.org/project/mobium/) | 0.1.0rc2 | Lana Begunova | 70.5 kB | Drive mobile apps on Android emulators, Android phones, iOS simulators and iPho… |
-| 2026-12-06 02:31:56 | [parleml-fe](https://pypi.org/project/parleml-fe/) | 0.9.0 | ParleML <support@parleml.com> | 49.0 MB | ParleML's feature engineering: plan once, fit per set of rows, transform; candi… |
-| 2026-12-06 02:33:51 | [mat3ra-notebooks](https://pypi.org/project/mat3ra-notebooks/) | 2026.12.6.post0 |  | 819.6 kB | Mat3ra notebooks as Markdown, with search. |
-| 2026-12-06 02:37:05 | [ovos-adventure-plugin-night-watch](https://pypi.org/project/ovos-adventure-plugin-night-watch/) | 0.1.0a1 | emkay-voice | 458.1 kB | The Night Watch: a voice adventure for ovos-skill-adventure - your first night… |
-| 2026-12-06 02:38:01 | [langextract-core](https://pypi.org/project/langextract-core/) | 0.3.0 |  | 683.7 kB | 150x faster zero-unsafe Rust grounding, chunking, and multilingual alignment en… |
-| 2026-12-06 02:39:56 | [ains-brain](https://pypi.org/project/ains-brain/) | 0.1.0b1 |  | 91.5 kB | Official Python client for the AINS Brain API: dated long-term memory for AI ag… |
-| 2026-12-06 02:40:39 | [podcast-rss-md](https://pypi.org/project/podcast-rss-md/) | 0.0.1 | Paul E Cooley <paul@shadowpub… | 13.2 kB | Reads an RSS feed with enclosures and creates Hugo static markdown files with t… |
-| 2026-12-06 02:47:01 | [zrb-sdlc-skill](https://pypi.org/project/zrb-sdlc-skill/) | 1.0.0 |  | 367.2 kB | Deterministic SDLC CLI engine and thin AI coding skills |
-| 2026-12-06 02:54:50 | [pytest-mdlit](https://pypi.org/project/pytest-mdlit/) | 0.1.1 | mdlit contributors | 3.3 MB | Run pytest modules written as Markdown |
-| 2026-12-06 02:56:30 | [ytsled](https://pypi.org/project/ytsled/) | 0.4.1 | ChinmayShanbhag | 16.5 MB | High-speed Rust sidecar and post-processor for yt-dlp with SQLite archiving and… |
-| 2026-12-06 02:57:05 | [ovos-skill-pixman](https://pypi.org/project/ovos-skill-pixman/) | 0.1.0a1 | emkay-voice | 340.4 kB | Pixman: a maze game by voice - eat the golden dots, flee the ghosts, turn by tu… |
-| 2026-12-06 02:58:17 | [rektrush-delivery-audit](https://pypi.org/project/rektrush-delivery-audit/) | 0.2.0rc2 | Thomas Phillips | 25.1 kB | Audit webhook deliveries offline for missing, repeated or conflicting events |
-| 2026-12-06 03:03:16 | [nonebot-plugin-gh-automation](https://pypi.org/project/nonebot-plugin-gh-automation/) | 0.1.0 |  | 51.7 kB | Mirror GitHub Release assets to QQ group folders via NapCat |
-| 2026-12-06 03:05:04 | [logsafe-redact](https://pypi.org/project/logsafe-redact/) | 0.4.0 | Chengxiang Tang (唐承翔) | 67.8 kB | Redact secrets from logs and command output before you paste them. |
-| 2026-12-06 03:05:21 | [marionette-redteam](https://pypi.org/project/marionette-redteam/) | 0.1.0 | Marionette | 30.0 kB | Independent, model-agnostic LLM prompt-injection / red-team testing. Canary-sco… |
-| 2026-12-06 03:06:03 | [gitea-pulse](https://pypi.org/project/gitea-pulse/) | 0.1.0 | Rachit Asthana | 9.1 MB | Insights into Gitea Actions CI: flaky jobs, slow steps, failure causes, pass ra… |
-| 2026-12-06 03:09:02 | [lucid-bias](https://pypi.org/project/lucid-bias/) | 0.1.0 | Ultra Deep Tech <avi@ultradee… | 74.3 kB | Detect cognitive biases in AI-generated text. The first open-source cognitive b… |
-| 2026-12-06 03:10:16 | [pymusr](https://pypi.org/project/pymusr/) | 0.1.1 | Benjamin Frandsen | 82.0 kB | Pure-Python muSR data reduction and fitting: file reading, asymmetry, ZF/LF/TF… |
-| 2026-12-06 03:10:55 | [scorchpy](https://pypi.org/project/scorchpy/) | 0.1.0 | Bobby Yan <bobbyy@cs.stanford… | 3.1 MB | A sparse tensor compiler for PyTorch |
-| 2026-12-06 03:11:12 | [pyrefman-pdf](https://pypi.org/project/pyrefman-pdf/) | 0.1.0a1 |  | 10.9 kB | PDF importer plugin for pyrefman: XMP and DocInfo, read locally |
-| 2026-12-06 03:14:35 | [sofars](https://pypi.org/project/sofars/) | 0.1.0 |  | 6.1 MB | High-performance Python bindings for sofars (pure-Rust IAU SOFA) with Rayon-par… |
-| 2026-12-06 03:15:53 | [predict-then-compile](https://pypi.org/project/predict-then-compile/) | 0.1.0 | Sudheer Kumar Vallandas <vall… | 72.9 kB | Deterministic policy compilation for auditable, policy-swappable guardrails on… |
+| 2026-12-06 03:23:17 | [uqais](https://pypi.org/project/uqais/) | 0.1.0 | Vishnu Vettrivel | 77.4 kB | Uncertainty quantification for AI systems: the Roy and Oberkampf framework, wit… |
+| 2026-12-06 03:25:26 | [kilat](https://pypi.org/project/kilat/) | 2.0.1 | Abdul Wahid Rukua <rukuaabdul… | 872.2 kB | Kilat: kernelized lightweight attention. |
+| 2026-12-06 03:26:25 | [pydantic-ai-helmswap](https://pypi.org/project/pydantic-ai-helmswap/) | 0.1.0 | HelmSwap <support@helmswap.co… | 22.3 kB | HelmSwap tools for PydanticAI: live trending tokens, the 0-100 Helm Score, swap… |
+| 2026-12-06 03:26:28 | [openai-agents-helmswap](https://pypi.org/project/openai-agents-helmswap/) | 0.1.0 | HelmSwap <support@helmswap.co… | 22.1 kB | HelmSwap tools for the OpenAI Agents SDK: live trending tokens, the 0-100 Helm… |
+| 2026-12-06 03:26:43 | [zayed-shield-scan](https://pypi.org/project/zayed-shield-scan/) | 0.1.0 | Ahmed Hassan Ahmed | 14.7 kB | Detects known-malicious PyPI packages (OSV MAL-*) in projects and environments |
+| 2026-12-06 03:30:01 | [sprigpy](https://pypi.org/project/sprigpy/) | 0.1.0.dev1 | Bruno Cruz | 146.7 kB | Request/reply and pub/sub protocols written as YAML specs, with generated clien… |
+| 2026-12-06 03:31:53 | [ferrum-migration](https://pypi.org/project/ferrum-migration/) | 1.0.1 |  | 700.6 kB | Offline, best-effort, fail-closed translation of Kong, NGINX, Traefik, Envoy an… |
+| 2026-12-06 03:36:32 | [jepa-playground](https://pypi.org/project/jepa-playground/) | 0.0.1 |  | 269.2 kB |  |
+| 2026-12-06 03:40:18 | [atlaslogo](https://pypi.org/project/atlaslogo/) | 0.1.1 |  | 1.2 MB | Offline international bank, payment network & merchant logos, card statement en… |
+| 2026-12-06 03:44:20 | [quipugraph](https://pypi.org/project/quipugraph/) | 0.1.1 | Inti Amaru | 91.0 kB | GraphRAG engine that lives inside plain Postgres: multi-tenant (RLS), per-tenan… |
+| 2026-12-06 03:53:46 | [plant-grow-manage](https://pypi.org/project/plant-grow-manage/) | 1.0.2 | plant-grow-manage | 11.6 kB | 绿植养护双 Agent：环境监测 Agent 采集光照、湿度、温度并记录盆栽状态，持续上报环境变化；养护指导 Agent 给出浇水、通风、补光建议，并按变化调… |
+| 2026-12-06 03:54:35 | [voms-proxy](https://pypi.org/project/voms-proxy/) | 0.2.0 | Derek Grove <derek.william.gr… | 6.6 MB | Library and CLI for discovering, inspecting, and generating RFC 3820 X.509 grid… |
+| 2026-12-06 03:54:36 | [pewpath](https://pypi.org/project/pewpath/) | 0.1.0 |  | 33.4 kB | Infer where a traceroute path goes from its router hostnames. Pure Python, no d… |
+| 2026-12-06 03:54:56 | [deoptfuscator](https://pypi.org/project/deoptfuscator/) | 2.1.0 | Gyoosik Kim | 85.3 kB | Undo counter-based control-flow obfuscation in Android apps and read their code… |
+| 2026-12-06 03:56:13 | [rawi-speech](https://pypi.org/project/rawi-speech/) | 0.1.0 | Rawi contributors | 467.1 kB | Ollama-style local runtime for Arabic speech models (TTS + STT) with an OpenAI-… |
+| 2026-12-06 03:57:48 | [docprov-mcp](https://pypi.org/project/docprov-mcp/) | 0.1.0 | afiffathin31 <afiffathin38@gm… | 116.2 kB | Deterministic PDF & Markdown citation provenance verification MCP server and CL… |
+| 2026-12-06 04:01:46 | [torchstack64](https://pypi.org/project/torchstack64/) | 0.3.0 | José Enrico Tavares | 440.3 kB | A small PyTorch training loop with callbacks and plots, plus the contract that… |
+| 2026-12-06 04:01:58 | [loyaltte](https://pypi.org/project/loyaltte/) | 0.1.0 | Loyaltte | 31.9 kB | Loyaltte server SDK: record bills and returns, look up customers, sign customer… |
+| 2026-12-06 04:03:06 | [redchamber-world-api-client](https://pypi.org/project/redchamber-world-api-client/) | 1.1.0 | RedChamber Team | 17.9 kB | RedChamber World API client for Python |
+| 2026-12-06 04:03:50 | [sci-form-rs](https://pypi.org/project/sci-form-rs/) | 3.0.0 |  | 19.4 MB | High-performance 3D molecular conformer generation — Python bindings |
+| 2026-12-06 04:08:05 | [apive](https://pypi.org/project/apive/) | 0.3.0b1 | Apive Contributors | 5.7 MB | Evidence-based agent memory layer for Codex, Claude Code, and development teams |
+| 2026-12-06 04:13:56 | [quanto-range-put](https://pypi.org/project/quanto-range-put/) | 0.1.0 | Nigel Li | 18.4 kB | Monte Carlo pricer for a USD quanto equity put with a quarterly SOFR range barr… |
+| 2026-12-06 04:18:53 | [xchroma](https://pypi.org/project/xchroma/) | 0.1.0 |  | 139.1 kB | Cell-type-specific 3D genome prediction from DNA and chromatin accessibility |
