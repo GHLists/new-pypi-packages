@@ -1,0 +1,28 @@
+created_at,package,version,author,license,size,summary
+2026-12-07T00:19:55Z,simopt-hpo,0.1.0,Mehdi Mashayekhi,MIT,49294,"Simulation-optimization hyperparameter search for noisy objectives, with an adaptive exploration-exploitation controller and a nested-CV benchmark harness."
+2026-12-07T00:24:27Z,elench-py,0.1.1,,MIT,5062868,Python binding for the Elench memory engine
+2026-12-07T00:26:36Z,fastapi-oauth-server,0.1.0,,MIT,263511,Embedded OAuth 2.1 authorization server for FastAPI apps
+2026-12-07T00:27:00Z,j-decision,1.0.0,J-Tech (Saudi Arabia),Apache-2.0,79969,Zero-dependency Python client SDK for the J-Decision Sovereign Control Plane (/v1/systemone)
+2026-12-07T00:28:23Z,sage50-mcp,0.1.2,,FSL-1.1-MIT,104113,"Read-only MCP server for Sage 50 Accounts (UK & Ireland): ask Claude about debtors, sales, stock, orders and VAT straight from your Sage data."
+2026-12-07T00:35:50Z,elenjical,0.1.0,Elenjical,MIT,60177,"The official Python library for Spark, Elenjical's private model API."
+2026-12-07T00:35:54Z,agentic-memory-os,2.0.0,Agent Memory OS Contributors,,197503,"A comprehensive memory layer for AI agents providing persistent, semantic + episodic memory"
+2026-12-07T00:38:28Z,pxa-vm-exporter,0.1.0,asulikeit,,101001,"Prometheus exporter for VM resources, service liveness, WebToB access logs and JEUS/Uvicorn application metrics"
+2026-12-07T00:42:01Z,rosebyte-rba2,2.2.2,Jack n Rose,Apache-2.0,41673,"RBA2 archives: open one file without unpacking the rest, SHA-256 on every file and chunk, dedup, optional passphrase sealing. Includes an MCP server for AI agents."
+2026-12-07T00:42:49Z,buzzwin-agent-meter,0.2.0,AgentMeter contributors,MIT,37125,"Measure AI by work completed, not tokens consumed."
+2026-12-07T00:42:51Z,manim-torch,0.1.0,Mohammed Fahd <mohammedalabrah@gmail.com>,MIT,126029,"A Manim Community plugin that animates what happens inside PyTorch, with every number taken from PyTorch."
+2026-12-07T00:45:21Z,dex-connector-buffer,0.1.0,,MIT,83496,Buffer connector for Dex Flows
+2026-12-07T00:47:37Z,lastwar-api,0.1.0,,MIT,9491,"Unofficial Last War: Survival API client: players, alliances, servers, rankings (LastRank)"
+2026-12-07T00:53:54Z,aiquants-authz-core,0.1.0,fehde-k,MIT,10905,"Transport- and DB-agnostic RBAC authorization core (pydantic): action/scope types, scope merge/eval, and a DI guard factory."
+2026-12-07T00:54:28Z,aiquants-authz-sqlalchemy,0.1.0,fehde-k,MIT,10766,"SQLAlchemy (mssql) adapter for aiquants-authz-core: make_authz_models factory, get_effective_permissions, and row/column scope application."
+2026-12-07T00:55:07Z,aiquants-sheet-sync-core,0.1.0,fehde-k,MIT,17458,"Typed, atomic writes of database query results into Google Sheets: SheetWriter, cell conversion and the SQLAlchemy-to-polars fetch."
+2026-12-07T00:55:55Z,aiquants-sheet-sync-fastapi,0.1.0,fehde-k,MIT,23233,"FastAPI plugin for aiquants-sheet-sync-core: job endpoints, safe query building, Redis job records, per-sheet locks, deadlines and host wiring."
+2026-12-07T00:57:33Z,agentdatakit,0.2.0,AgentDataKit contributors,"MIT License Copyright (c) 2026 AgentDataKit contributors Permission is hereby granted, free of char…",35908,"Generate, validate and compare synthetic AI agent tool-call datasets"
+2026-12-07T01:05:21Z,actp,0.1.0a2,M. Ilham Mufid,MIT,91554,Research prototype: Algebraic Capability Transport Protocol - total-functional tool broker with dual-lattice IFC for LLM agents.
+2026-12-07T01:05:59Z,torch-kleros,0.8.1,,Apache-2.0,539318,Probabilistic layers for PyTorch: distribution heads trained with NLL and served as deterministic ONNX graphs
+2026-12-07T01:07:56Z,python-rekor-monitor-mr6610,0.1.0,Mariam Rukhaia,MIT,15355,A Rekor transparency log monitor that verifies inclusion and consistency proofs
+2026-12-07T01:10:18Z,vyuh-mcp,0.1.0,Zoldaci LLC,MIT,13735,"MCP server that lets AI agents read, trash and send Vyuh mail"
+2026-12-07T01:11:12Z,loops-harness,1.0.0,Melquisedeque <melquisedeque.rsousa@gmail.com>,MIT,152891,"A human-steered engineering harness for AI agents — a deterministic, zero-dependency state machine that enforces the checkpoints where a person actually decides."
+2026-12-07T01:16:33Z,foldmap,1.0.1,Dawid Zyla,AGPL-3.0-or-later,13730680,Publication-grade protein topology diagrams from PDB/mmCIF structures
+2026-12-07T01:17:10Z,pyoxc,0.0.1,,,89080149,
+2026-12-07T01:17:40Z,venngram,0.1.0,Daniel Dale,Apache-2.0,620343,"A set-algebraic protocol for model addressing: a cross-architecture, data-only way to share precisely which parts of a model you mean and what to do to them"
+2026-12-07T01:18:17Z,intellidiag,0.0.1,,Proprietary,2157,Name reserved by intelliDiag. The intellidiag package is private; this placeholder contains no code.

@@ -1,20 +1,12 @@
 {
   "list": {
-    "count": 28,
-    "from": "2026-12-06T23:19:00.882552Z",
-    "path": "data/new-packages-2026-12-07T00-19-01-59728Z.csv",
-    "to": "2026-12-07T00:19:01.59728Z"
+    "count": 27,
+    "from": "2026-12-07T00:19:01.59728Z",
+    "path": "data/new-packages-2026-12-07T01-19-50-057467Z.csv",
+    "to": "2026-12-07T01:19:50.057467Z"
   },
-  "pending": [
-    {
-      "attempts": 4,
-      "created_at": "2026-12-06T20:50:07Z",
-      "package": "ortimAI",
-      "since": "2026-12-06T20:18:59.620778Z",
-      "version": null
-    }
-  ],
-  "serial": 44697168,
+  "pending": [],
+  "serial": 44698738,
   "source_truncated": false,
-  "window": "2026-12-07T00:19:01.59728Z"
+  "window": "2026-12-07T01:19:50.057467Z"
 }
