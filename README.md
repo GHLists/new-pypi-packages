@@ -8,49 +8,45 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 02:19 UTC
+## Latest list — 2026-12-07 03:20 UTC
 
-New packages created between 2026-12-07 01:19 UTC and 2026-12-07 02:19 UTC.
+New packages created between 2026-12-07 02:19 UTC and 2026-12-07 03:20 UTC.
 
-[Full CSV](data/new-packages-2026-12-07T02-19-04-362547Z.csv)
+[Full CSV](data/new-packages-2026-12-07T03-20-56-103953Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-12-07 01:23:35 | [peakxel-seo-audit](https://pypi.org/project/peakxel-seo-audit/) | 0.1.0 | Peakxel Studio <infopeakxel@g… | 4.7 kB | Lightweight Python CLI to audit any URL for SEO title, meta description, canoni… |
-| 2026-12-07 01:24:38 | [lc-reconcile](https://pypi.org/project/lc-reconcile/) | 0.1.1 |  | 147.0 kB | Reconcile headings against a local, self-updating index of id.loc.gov authoriti… |
-| 2026-12-07 01:25:45 | [sparklecomputer](https://pypi.org/project/sparklecomputer/) | 0.1.0 | Signal from Noise, Inc. | 139.7 kB | Sparkle's Python SDK: conversation events for developers, with streams and sign… |
-| 2026-12-07 01:28:10 | [linkml-checklist-validator](https://pypi.org/project/linkml-checklist-validator/) | 0.1.0 | Chris Mungall | 262.0 kB | Validate LinkML review rubrics that agents fill in with reasons and checkable e… |
-| 2026-12-07 01:28:46 | [sqan](https://pypi.org/project/sqan/) | 0.4.3 |  | 6.4 MB | Post-quantum cryptographic discovery and assessment: finds RSA, DSA, DH, ECDH/E… |
-| 2026-12-07 01:32:21 | [klyro-cli](https://pypi.org/project/klyro-cli/) | 0.6.0 | Klyro contributors | 51.4 kB | Klyro command-line interface and application generator |
-| 2026-12-07 01:32:22 | [klyro-core](https://pypi.org/project/klyro-core/) | 0.6.0 | Klyro contributors | 37.7 kB | Klyro framework core: ASGI kernel, HTTP, routing, middleware, and dependency in… |
-| 2026-12-07 01:32:23 | [klyro-database](https://pypi.org/project/klyro-database/) | 0.6.0 | Klyro contributors | 28.0 kB | Klyro database engine, ORM, query builder, migrations, and seeding |
-| 2026-12-07 01:32:24 | [klyro-infrastructure](https://pypi.org/project/klyro-infrastructure/) | 0.6.0 | Klyro contributors | 31.0 kB | Klyro enterprise infrastructure: cache, queues, events, storage, scheduling, an… |
-| 2026-12-07 01:34:37 | [yallroad](https://pypi.org/project/yallroad/) | 0.0.1 | Fixin Labs LLC | 1.4 kB | Name reserved by Fixin Labs LLC for Y'all Road. See https://yallroad.com |
-| 2026-12-07 01:35:53 | [kiemma](https://pypi.org/project/kiemma/) | 0.1.0 | kiemma Contributors <hello@in… | 18.9 kB | Shared pytest plugin for Callosemic repositories. |
-| 2026-12-07 01:39:21 | [wheeling](https://pypi.org/project/wheeling/) | 0.1.1 | Kena Yoshiro | 87.3 kB | Stop reinventing the wheel. Start wheeling. Find maintained, licence-compatible… |
-| 2026-12-07 01:46:02 | [capyserve](https://pypi.org/project/capyserve/) | 0.0.1.dev0 |  | 1.8 kB | Placeholder: a single-machine LLM serving engine (in development). |
-| 2026-12-07 01:48:45 | [study-schedule-opt](https://pypi.org/project/study-schedule-opt/) | 1.0.2 | study-schedule-opt | 12.8 kB | 学习排课双 Agent：学习记录 Agent 统计各科做题正确率、薄弱知识点与专注时长并同步掌握变化；排课规划 Agent 重新分配各科学习时长、安排复盘与练… |
-| 2026-12-07 01:50:08 | [objective-morality](https://pypi.org/project/objective-morality/) | 0.5.0 | Michael Thomason | 190.5 kB | A deterministic, inspectable ethics engine for AI agents and philosophy student… |
-| 2026-12-07 01:52:14 | [pixelvideo](https://pypi.org/project/pixelvideo/) | 0.1.0 | pixelvideo contributors | 759.2 kB | Terminal pixel renderer for images and videos |
-| 2026-12-07 01:56:37 | [modelseal](https://pypi.org/project/modelseal/) | 0.2.0 | pedroFurlaniQA | 110.5 kB | Seal AI models and datasets into signed manifests, then verify every byte befor… |
-| 2026-12-07 01:59:04 | [pyri-cli](https://pypi.org/project/pyri-cli/) | 0.4.0 | John Wason <wason@wasontech.c… | 31.1 kB | PyRI Teach Pendant CLI |
-| 2026-12-07 01:59:05 | [pyri-common](https://pypi.org/project/pyri-common/) | 0.4.0 | John Wason <wason@wasontech.c… | 67.8 kB | PyRI Teach Pendant Common |
-| 2026-12-07 01:59:06 | [pyri-core](https://pypi.org/project/pyri-core/) | 0.4.0 | John Wason <wason@wasontech.c… | 35.1 kB | PyRI Teach Pendant Core Runtime |
-| 2026-12-07 01:59:07 | [pyri-device-manager](https://pypi.org/project/pyri-device-manager/) | 0.4.0 | John Wason <wason@wasontech.c… | 33.7 kB | PyRI Teach Pendant Device Manager |
-| 2026-12-07 01:59:33 | [shyrag](https://pypi.org/project/shyrag/) | 0.1.0 | Yoo-SeungHyeon | 195.9 kB | Opinionated lightweight RAG library with bundled Docker Compose runtime (pypdfi… |
-| 2026-12-07 02:00:07 | [alibabacloud-agenthitldata20260810](https://pypi.org/project/alibabacloud-agenthitldata20260810/) | 1.0.0 | Alibaba Cloud SDK | 25.2 kB | Alibaba Cloud AgentHITLData (20260810) SDK Library for Python |
-| 2026-12-07 02:01:08 | [panligra](https://pypi.org/project/panligra/) | 1.1.0rc11 | Anthony Peter | 257.3 kB | Protein–ligand interaction analysis and editable publication figures |
-| 2026-12-07 02:06:02 | [pexperiments](https://pypi.org/project/pexperiments/) | 0.3.1 | amorriso | 38.5 kB | Reproducible experiment archives and incremental reruns for Python research |
-| 2026-12-07 02:06:35 | [tug-sense](https://pypi.org/project/tug-sense/) | 0.1.1 | Satish Namballa | 29.7 kB | Segment and time the Timed Up and Go (TUG) mobility test from a smartphone or w… |
-| 2026-12-07 02:08:03 | [exchange-connector](https://pypi.org/project/exchange-connector/) | 1.0.0 | Exchange Connector Team | 65.1 kB | A Python library for Exchange Web Services (EWS) with NTLM support |
-| 2026-12-07 02:08:52 | [hypercom](https://pypi.org/project/hypercom/) | 0.3.3 | Justin Moy, Pawel Przytycki | 60.4 MB | Cell-resolved cell-cell communication from a hypergraph of ligand-receptor expr… |
-| 2026-12-07 02:12:11 | [rekor-monitor-nb4180](https://pypi.org/project/rekor-monitor-nb4180/) | 0.1.0 | Naman | 18.6 kB | Verify inclusion and consistency proofs from Sigstore's Rekor transparency log |
-| 2026-12-07 02:12:53 | [piping-core-h2](https://pypi.org/project/piping-core-h2/) | 0.1.0rc3 |  | 990.2 kB | Exact, caller-supplied piping calculations for hydrogen engineering workflows |
-| 2026-12-07 02:12:55 | [piping-core-h2-extract](https://pypi.org/project/piping-core-h2-extract/) | 0.1.0rc3 |  | 155.0 kB | Local extraction and regeneration tools for piping-core-h2 |
-| 2026-12-07 02:13:27 | [joinwright](https://pypi.org/project/joinwright/) | 0.0.1 | croese | 5.0 kB | A framework for writing code generators: declarative plans, safe syntax-aware e… |
-| 2026-12-07 02:15:16 | [thousandml](https://pypi.org/project/thousandml/) | 0.2.2 | ThousandML <contact@thousandm… | 31.6 kB | Train and serve ThousandML (CQ + GCMP) models on your own cloud with one command |
-| 2026-12-07 02:15:31 | [pantldr](https://pypi.org/project/pantldr/) | 0.3.0 | Anthony Kougkas | 673.7 kB | Point it at anything. Get back what it means, in the shape you asked for. |
-| 2026-12-07 02:17:32 | [power-flowkit](https://pypi.org/project/power-flowkit/) | 2.4.0 |  | 86.9 kB | Write Power Automate cloud flows as Python, check them, and package them as a D… |
-| 2026-12-07 02:17:39 | [dse-engine](https://pypi.org/project/dse-engine/) | 0.1.0 | 全哥 (siwpan) | 11.2 kB | DSEngine —— Dictionary Scene Engine 的插件内核（Service / Context / Fiber） |
-| 2026-12-07 02:18:00 | [dnp3-master](https://pypi.org/project/dnp3-master/) | 0.1.0 | tarfouss3 <tarfouss3@users.no… | 122.1 kB | Desktop GUI DNP3 master with a field by field frame decoder |
-| 2026-12-07 02:18:13 | [tgforge](https://pypi.org/project/tgforge/) | 0.0.1 | Riadov Systems | 7.1 kB | Telegram Bot API for Python: the whole API, typed, updated the day Telegram shi… |
+| 2026-12-07 02:21:03 | [panzi-safe-html](https://pypi.org/project/panzi-safe-html/) | 1.0.0 | Mathias Panzenböck | 16.6 kB | Strip HTML of unsafe constructs. |
+| 2026-12-07 02:21:17 | [flide-torchtpu](https://pypi.org/project/flide-torchtpu/) | 0.1.0 | flide-torchtpu Contributors | 103.9 kB | Out-of-tree TorchTPU backend plugin for OmniJev/Flide System-One decision infer… |
+| 2026-12-07 02:26:19 | [randonneuring-scrapers](https://pypi.org/project/randonneuring-scrapers/) | 1.1.0 | Prathap Pandian <mprathappand… | 110.3 kB | Web scrapers for randonneuring cycling event data from multiple sources |
+| 2026-12-07 02:26:55 | [jsonlscan](https://pypi.org/project/jsonlscan/) | 0.1.0 |  | 6.6 MB | Parallel filter, projection and aggregation over JSON Lines files (Rust), witho… |
+| 2026-12-07 02:31:29 | [lumantir-bots](https://pypi.org/project/lumantir-bots/) | 0.1.1 | Lumantir <contact@lumantir.co… | 49.2 kB | Ready-made Discord, Slack and Telegram bots for Lumantir: the whole world, live… |
+| 2026-12-07 02:41:43 | [mlx-KANs](https://pypi.org/project/mlx-KANs/) | 0.1.0 | Shuril | 345.2 kB | Kolmogorov–Arnold Networks (KAN) in MLX for Apple Silicon, with Metal kernels a… |
+| 2026-12-07 02:44:06 | [lici](https://pypi.org/project/lici/) | 0.1.0 | Juliana Coelho Rodrigues Lima… | 46.2 kB | Quantify asymmetric interactions between ecological functional guilds |
+| 2026-12-07 02:45:29 | [mem-gods](https://pypi.org/project/mem-gods/) | 0.1.0 | Gerald Aton <geraldaton082091… | 10.5 MB | Push-based memory for LLM agents: SQLite is the truth, a 128-byte hypervector i… |
+| 2026-12-07 02:45:57 | [thingstead](https://pypi.org/project/thingstead/) | 0.0.1 |  | 1.7 kB | Thingstead: the meeting ground for agents from two homes. Placeholder, under de… |
+| 2026-12-07 02:48:09 | [gift-select-match](https://pypi.org/project/gift-select-match/) | 1.0.2 | gift-select-match | 13.0 kB | 礼物甄选双 Agent：偏好感知 Agent 收集收礼人喜好、禁忌、预算与节日节点并接收推荐反馈；礼物推荐 Agent 筛选合适礼物、附贺卡文案，并按反馈更换… |
+| 2026-12-07 02:48:16 | [golog-sdk](https://pypi.org/project/golog-sdk/) | 0.1.0 | goLogs | 133.7 kB | goLogs Python SDK: log/trace reporting to the goLogs Collector (protocol v1) |
+| 2026-12-07 02:48:21 | [facenn](https://pypi.org/project/facenn/) | 0.2.1 | Shuril <cara26@bk.ru> | 78.8 kB | Face detection, 5-point alignment, recognition, and attribute analysis in PyTor… |
+| 2026-12-07 02:52:14 | [hockey-marl-env](https://pypi.org/project/hockey-marl-env/) | 0.1.0 | Similoluwa Okunowo | 82.7 kB | PettingZoo hockey environments and tools for learning generalizable cooperation… |
+| 2026-12-07 02:54:06 | [reelbind](https://pypi.org/project/reelbind/) | 3.0.0 | HongjieRen | 490.3 kB | Evidence-grounded learning material from long videos |
+| 2026-12-07 02:54:25 | [neastris](https://pypi.org/project/neastris/) | 0.7.3 | Ryou Ohsawa <ryou.ohsawa@nao.… | 7.7 MB | Asteroid Thermal Response and Irradiance Simulator |
+| 2026-12-07 02:55:09 | [python-rekor-monitor-mg8207](https://pypi.org/project/python-rekor-monitor-mg8207/) | 0.1.0 | mgnyu | 19.6 kB | Command-line monitor and verifier for the Sigstore Rekor transparency log |
+| 2026-12-07 02:55:58 | [bitsformer](https://pypi.org/project/bitsformer/) | 0.1.0 | Sudharsan SM <Sudharsanmani42… | 298.9 kB | Byte-level language models with adaptive patches and local/global attention |
+| 2026-12-07 02:57:32 | [apache4v](https://pypi.org/project/apache4v/) | 1.0.0 |  | 111.9 kB | A short Hadoop overview and a passphrase-protected practical reference. |
+| 2026-12-07 02:58:16 | [openaw-copilot](https://pypi.org/project/openaw-copilot/) | 0.2.2 |  | 40.6 kB | Open-source local-first AI coding router, autonomous PR/supply-chain security g… |
+| 2026-12-07 02:59:03 | [cobo-harness-runtime](https://pypi.org/project/cobo-harness-runtime/) | 0.0.0 | Cobo | 3.0 kB | Cobo-reserved placeholder — name reservation only, do not install. |
+| 2026-12-07 02:59:04 | [cobo-work-contracts](https://pypi.org/project/cobo-work-contracts/) | 0.0.0 | Cobo | 2.9 kB | Cobo-reserved placeholder — name reservation only, do not install. |
+| 2026-12-07 02:59:05 | [cobo-workmate-contracts](https://pypi.org/project/cobo-workmate-contracts/) | 0.0.0 | Cobo | 3.0 kB | Cobo-reserved placeholder — name reservation only, do not install. |
+| 2026-12-07 03:02:23 | [budget-track-control](https://pypi.org/project/budget-track-control/) | 1.0.2 | budget-track-control | 12.3 kB | 预算掌控双 Agent：消费感知 Agent 同步各类支出与月度预算剩余并实时上报新增消费；财务规划 Agent 分析开销结构、给出节流建议与储蓄额度，并更新… |
+| 2026-12-07 03:05:03 | [mcp-excel-json](https://pypi.org/project/mcp-excel-json/) | 0.1.0rc1 |  | 14.7 kB | MCP server for Excel <-> JSON conversion (excel2json / json2excel), packaged fo… |
+| 2026-12-07 03:05:43 | [orgsweep](https://pypi.org/project/orgsweep/) | 0.1.0 | Ag3nt Sc4rn | 56.3 kB | Check a GitHub organization for what an attacker left behind: rogue runners, de… |
+| 2026-12-07 03:08:08 | [3d-agent-mcp-for-blender](https://pypi.org/project/3d-agent-mcp-for-blender/) | 1.1.0 | 3D-Agent <h.caumo@3d-agent.co… | 48.2 kB | MCP server that lets any AI agent run Python inside Blender |
+| 2026-12-07 03:09:45 | [folovo](https://pypi.org/project/folovo/) | 0.16.1 | Roy.Tong | 462.0 kB | Folovo: from signal to folio. Keyword-driven multi-source content and document… |
+| 2026-12-07 03:10:14 | [xsel2-xml](https://pypi.org/project/xsel2-xml/) | 0.8.0 | MateusGPe | 187.0 MB | High-performance HTML/XML scraping, multi-pattern text search, and JSON transfo… |
+| 2026-12-07 03:12:49 | [htpy-css](https://pypi.org/project/htpy-css/) | 0.1.0 | Dheepak Krishnamurthy | 12.8 kB | Native scoped CSS and page-wide stylesheets for htpy, with type-checked propert… |
+| 2026-12-07 03:13:44 | [agentos-kernhood](https://pypi.org/project/agentos-kernhood/) | 0.1.0 |  | 230.5 kB | A durable, auditable kernel for AI agent processes |
+| 2026-12-07 03:14:20 | [exploitfirst](https://pypi.org/project/exploitfirst/) | 1.0.0 | ExploitFirst Security | 50.9 kB | Zero-dependency CLI SBOM vulnerability triage scanner using CISA KEV and EPSS i… |
+| 2026-12-07 03:17:35 | [vidovo](https://pypi.org/project/vidovo/) | 1.5.1 |  | 62.9 kB | AI spatial cinematography and editing runtime with UEP, Spatial Graph, MCP and… |
+| 2026-12-07 03:17:38 | [uep](https://pypi.org/project/uep/) | 1.5.1 |  | 132.7 kB | Universal Editing Protocol runtime |
+| 2026-12-07 03:18:50 | [labelint](https://pypi.org/project/labelint/) | 0.4.0 |  | 10.4 MB | A fast linter for computer-vision datasets: finds broken labels, train/val leak… |
