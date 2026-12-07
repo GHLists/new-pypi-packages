@@ -1,0 +1,92 @@
+created_at,package,version,author,license,size,summary
+2026-12-07T09:21:48Z,fastapi-scaffy,0.4.1,,MIT,143820,Scaffy: generate a complete FastAPI backend project
+2026-12-07T09:23:20Z,prachi-agentic-terminal,0.1.0,Prachi Dubey,,7594,An MCP which adds terminal capabilities to an agent
+2026-12-07T09:24:27Z,vad-rdt-ext-sdk,0.2.0,,,3715,extension sdk for VAD-RDT
+2026-12-07T09:24:50Z,vad-rdt-specs,0.2.0,,,9929,normative specifications package for VAD-RDT
+2026-12-07T09:26:31Z,vad-rdt-contracts,0.2.0,,,6479,contracts and ports package for VAD-RDT
+2026-12-07T09:26:52Z,vad-rdt-discovery,0.2.0,,,4388,discovery and publication services for VAD-RDT
+2026-12-07T09:28:05Z,coordledger,0.1.0,The coordledger authors,MIT,120145,"Git-native, fail-closed coordination ledger for multiple agents sharing infrastructure."
+2026-12-07T09:28:07Z,reprojob,0.1.0,The reprojob authors,MIT,154993,"Run named, declarative compute jobs reproducibly locally, in CI, or on Kaggle kernels."
+2026-12-07T09:28:10Z,novafonts,1.0.3,,MIT,754244,"1,400+ crisp 24x24 MIT SVG icons for Python, Django, FastAPI & Jinja2"
+2026-12-07T09:28:57Z,vad-rdt-ext-artifact-config,0.2.0,,,11324,first-party config artifact extension for VAD-RDT
+2026-12-07T09:29:17Z,facturlint-einvoice-ci,0.1.0,FacturLint <contact@facturlint.com>,MIT,6923,"Zero-dependency Python CLI & GitHub Action for EU e-invoicing checks (Factur-X, ZUGFeRD 2.5, XRechnung 3.0.2, Leitweg-ID Mod 97-10)"
+2026-12-07T09:29:19Z,vad-rdt-ext-artifact-dataset,0.2.0,,,3711,first-party dataset artifact extension for VAD-RDT
+2026-12-07T09:30:41Z,ovos-teacher-core,0.1.0a1,emkay-voice,Apache-2.0,124863,"A shared library for OpenVoiceOS teacher skills: problem engines, lessons (I show you, we do one together, you practise), adaptive levels, learner profiles and shared dialogs. A new teacher is engine…"
+2026-12-07T09:31:23Z,pyprivacycore,0.1.0,Georgi Mammen Mullassery,Apache-2.0,50168,"Cross-repository privacy governance for the Mullassery MarTech stack: data classification, legal basis, processing registry (RoPA), retention decisions, DPIA screening, transfer and incident records."
+2026-12-07T09:32:36Z,docshape,0.1.0,Karthik Chimalakonda,MIT,55600,"Extract validated, typed JSON from PDFs and documents using Pydantic + any LLM."
+2026-12-07T09:33:14Z,ovos-skill-math-teacher,0.1.0a1,emkay-voice,Apache-2.0,235969,"A patient maths teacher by voice, from counting to equations: it shows you, works one through with you, then lets you practise, moving up and down the levels as you learn. Made for Emkay, works on an…"
+2026-12-07T09:34:14Z,sop-md,0.3.2,hooosberg,Apache-2.0,87497,"Zero-dependency validator, Procedural Memory Graph checker, and stigmergic trail router for the SOP.md v0.3 specification."
+2026-12-07T09:35:27Z,pine-publish-check,0.1.0,tenderloinsteak,MIT,119416,"Estimate TradingView moderation risk for a Pine Script publication before you publish it. CLI + MCP server, no dependencies."
+2026-12-07T09:36:14Z,pydsr,0.1.0,Georgi Mammen Mullassery,Apache-2.0,53253,"Data-subject request orchestration for the Mullassery MarTech stack: request contract with GDPR deadlines, per-system tasks over signed HTTP, Art. 17(3) exceptions, hash-chained evidence and an erasu…"
+2026-12-07T09:36:15Z,httk-workflow-vasp,0.5.0,Rickard Armiento <gitcommits@armiento.net>,AGPL-3.0-or-later,210081,VASP support for httk₂ workflows.
+2026-12-07T09:36:33Z,projectanalyser,0.1.0,MOHAMED ALI ISMAIL JAMI <mohamedali32947@gmail.com>,Apache-2.0,149471,"A modular, local-first code quality and security analysis CLI."
+2026-12-07T09:38:13Z,gama-agent,0.1.2,,Apache-2.0,6565,"The guarded GAMA-L stack: the language plus the decision gate, in one install."
+2026-12-07T09:41:59Z,rawseal,0.1.0,The rawseal authors,MIT,134415,"Crash-safe, append-only archive for raw event streams with zstd sealing and hash-chained manifests."
+2026-12-07T09:42:15Z,gwfreader,0.1.1,linarphy <linarphy@linarphy.net>,GPL-3.0-or-later,84199,Light gwf reader
+2026-12-07T09:42:22Z,vad-rdt-ext-artifact-model,0.2.0,,,3562,first-party model artifact extension for VAD-RDT
+2026-12-07T09:42:44Z,vad-rdt-wire,0.2.0,,,20511,wire and transport models package for VAD-RDT
+2026-12-07T09:42:53Z,war-card,1.0.0,Kenula2008,MIT,57498,The card game War in your terminal: Classic and Tactics modes against the computer.
+2026-12-07T09:44:34Z,vad-rdt-auth,0.2.0,,,30044,auth package for VAD-RDT
+2026-12-07T09:44:57Z,vad-rdt-claims,0.2.0,,,25143,claims package for VAD-RDT
+2026-12-07T09:46:55Z,httk-workflow-qe,0.5.0,Rickard Armiento <gitcommits@armiento.net>,AGPL-3.0-or-later,68230,Quantum ESPRESSO support for httk₂ workflows.
+2026-12-07T09:47:03Z,vad-rdt-crypto,0.2.0,,,26558,crypto package for VAD-RDT
+2026-12-07T09:47:29Z,vad-rdt-objects,0.2.0,,,7425,runtime domain objects package for VAD-RDT
+2026-12-07T09:48:47Z,voxira,1.0.0,Voxira AI <hello@voxira-ai.com>,MIT,8433,"Official Python SDK for Voxira Verify — Voice Biometrics, Anti-Spoofing & ES256 Verification JWTs"
+2026-12-07T09:49:21Z,zeyrek-dependency-model,0.21.0,Olga Bulat,Apache-2.0,8847053,"Zemberek's Turkish dependency parser model, for zeyrek's DependencyParser"
+2026-12-07T09:49:26Z,zeyrek-langid-models,0.21.0,,Apache-2.0,5143477,"Zemberek's language identification models, for zeyrek's LanguageIdentifier"
+2026-12-07T09:49:31Z,vad-rdt-core,0.2.0,,,26112,core package for VAD-RDT
+2026-12-07T09:49:50Z,vad-rdt-distribution,0.2.0,,,12122,distribution package for VAD-RDT
+2026-12-07T09:50:42Z,devpulse-sdk,1.0.0,RitualDev Lab <team@ritualdev.in>,MIT,14539,"Official zero-dependency DevPulse Python SDK with breadcrumbs, offline retries, release health, and source-map uploads."
+2026-12-07T09:51:28Z,vad-rdt-storage-api,0.2.0,,,13049,storage-neutral ports and helpers for VAD-RDT
+2026-12-07T09:51:51Z,vad-rdt-verify,0.2.0,,,22035,verify package for VAD-RDT
+2026-12-07T09:52:26Z,papilio-tools,0.1.0,,MIT,137768,Typed tools for modular Python applications
+2026-12-07T09:53:13Z,mcp-pdf-to-jpg,0.1.0rc1,,MIT,16407,"MCP server for PDF page counting and page extraction to JPG images, packaged for PyPI"
+2026-12-07T09:53:24Z,mcp-pdf-to-png,0.1.0rc1,,MIT,11911,"MCP server for rendering PDF pages to PNG images (pdf_to_png), packaged for PyPI"
+2026-12-07T09:53:34Z,vad-rdt-dag,0.2.0,,,6263,dag package for VAD-RDT
+2026-12-07T09:53:35Z,httk-workflow-abinit,0.5.0,Rickard Armiento <gitcommits@armiento.net>,AGPL-3.0-or-later,67338,ABINIT support for httk₂ workflows.
+2026-12-07T09:53:37Z,mcp-image-base64,0.1.0rc1,,MIT,12261,"MCP server for base64 <-> image conversion (base64_to_image / url_to_base64), packaged for PyPI"
+2026-12-07T09:53:49Z,n7w-lib,0.1.2,"Christophe Crier <xt0ph@acsysca.fr>, Acsysca <contact@acsysca.fr>",AGPL-3.0-or-later,98515,Library-first API bridge with pluggable vendor system
+2026-12-07T09:53:52Z,djslots,0.1.0,djslots contributors,MIT,77079,WordPress-like UI extensibility slots for Django applications.
+2026-12-07T09:53:57Z,vad-rdt-git,0.2.0,,,12378,git package for VAD-RDT
+2026-12-07T09:54:02Z,httk-workflow-gromacs,0.5.0,Rickard Armiento <gitcommits@armiento.net>,AGPL-3.0-or-later,65649,GROMACS support for httk₂ workflows.
+2026-12-07T09:55:15Z,kicad-scene,0.1.0,Sovichea Tep,MIT,1279063,"Standalone KiCad inspection, ERC, DRC, zone fill, bounded routing and native export without KiCad at runtime."
+2026-12-07T09:55:30Z,opsys-rf-switch-controller,0.0.1,dmitry.borovensky,,20677,python package for RF switch modules control
+2026-12-07T09:55:54Z,vad-rdt-oci,0.2.0,,,14206,oci package for VAD-RDT
+2026-12-07T09:56:17Z,vad-rdt-policy,0.2.0,,,15416,policy package for VAD-RDT
+2026-12-07T09:57:42Z,httk-workflow-lammps,0.5.0,Rickard Armiento <gitcommits@armiento.net>,AGPL-3.0-or-later,85306,LAMMPS support for httk₂ workflows.
+2026-12-07T09:58:29Z,vad-rdt-query,0.2.0,,,4837,stable ID query package for VAD-RDT
+2026-12-07T09:58:47Z,vad-rdt-storage-sqlite,0.2.0,,,17442,sqlite control-plane backend for VAD-RDT
+2026-12-07T10:00:02Z,vyasa-wiki-test,0.6.144,Divami,Apache-2.0,8372398,"A lightweight, elegant blogging platform built with FastHTML"
+2026-12-07T10:00:12Z,awtrixng,0.1.0,Thomas Harr,MIT,175316,Python package for interacting with pixel clocks running the AWTRIX NG firmware.
+2026-12-07T10:00:17Z,vad-rdt-tickets,0.2.0,,,2942,tickets package for VAD-RDT
+2026-12-07T10:00:28Z,llama-index-ydb,0.1.1,,Apache-2.0,398224,YDB vector store integration for LlamaIndex
+2026-12-07T10:00:28Z,zeyrek-rs,1.0.0rc1,,MIT AND Apache-2.0,38236091,"Morphological analyzer and lemmatizer for Turkish, in Rust, with zeyrek's API"
+2026-12-07T10:00:37Z,vad-rdt-ext-artifact-git,0.2.0,,,3693,first-party git artifact extension for VAD-RDT
+2026-12-07T10:01:57Z,seven-top,1.0.52,seven,MIT,263530,seven top
+2026-12-07T10:02:24Z,httk-workflow-phonopy,0.5.0,Rickard Armiento <gitcommits@armiento.net>,AGPL-3.0-or-later,63095,phonopy support for httk₂ workflows: a code-neutral phonon workflow and phonopy calculation collectors.
+2026-12-07T10:02:51Z,vad-rdt-ext-artifact-oci,0.2.0,,,5977,first-party oci artifact extension for VAD-RDT
+2026-12-07T10:02:52Z,apexpilot-framework,0.1.0,ApexPilot,MIT,1146381,ApexPilot Framework 内核：零第三方依赖的 SDK 内核骨架，支持一进程多实例隔离
+2026-12-07T10:03:09Z,repomind-mcp-server,0.1.1,,,15445,Official MCP server for RepoMind — Autonomous AI Engineering Platform.
+2026-12-07T10:03:17Z,vad-rdt-finalize,0.2.0,,,3128,finalize package for VAD-RDT
+2026-12-07T10:03:23Z,pantry-mcp,0.1.0,inumineq,MIT,1227369,"Lokal MCP-server til husstandens lager: køleskab, fryser, skabe og lager."
+2026-12-07T10:05:09Z,cassetteagent,0.1.2,,MIT,196027,"Record, replay, fork and shrink AI-agent HTTP traffic with a versioned WAL"
+2026-12-07T10:05:11Z,vad-rdt-relay,0.2.0,,,12893,relay package for VAD-RDT
+2026-12-07T10:05:36Z,vad-rdt-storage-postgres,0.2.0,,,14551,postgres control-plane backend for VAD-RDT
+2026-12-07T10:05:59Z,exam-stress-manage,1.0.1,exam-stress-manage,MIT,13205,考前状态双 Agent：考前情绪 Agent 感知紧张、害怕考砸、心态崩盘的情绪并持续跟踪焦虑程度，过度焦虑时通知暂停刷题；考前疏导 Agent 合理分配复习精力、区分重点、做心态疏导，过度焦虑时安排短暂放松，稳定考前状态。
+2026-12-07T10:06:23Z,braid-durable,0.1.1,,MIT,208039,长期记忆管理：提取、检索、生命周期与来源追踪
+2026-12-07T10:06:34Z,massar-moyenne,1.0.0,Waliye Massar,MIT,16042,"Unofficial Moroccan grade calculator for Massar marks: subject and weighted averages (moyenne), bac average 50/25/25, national-exam mark you still need, mentions, Code Massar format check, 2026-2027…"
+2026-12-07T10:07:19Z,humanpace,0.1.0,,MIT,20828,"Human-paced typing and mouse movement for Playwright (sync and async). Curved cursor paths, natural keystroke rhythm, corrected typos, seedable."
+2026-12-07T10:07:19Z,vad-rdt-ext-registry,0.2.0,,,4535,extension registry for VAD-RDT
+2026-12-07T10:07:38Z,appsec-aigate,2026.12.1,AppSec Solutions,Apache-2.0,381787,AppSec.AIGate Python SDK — embed LLM Firewall protection directly in your application (thin client over api-gateway)
+2026-12-07T10:07:41Z,vad-rdt-witness,0.2.0,,,12930,witness package for VAD-RDT
+2026-12-07T10:07:56Z,netprobe-scanner,1.1.3,Ahmed Mahmoud,MIT,108514,Async TCP/UDP port scanner and service fingerprinter for authorised testing
+2026-12-07T10:09:51Z,vad-relayd,0.2.0,,,7103,
+2026-12-07T10:10:10Z,vad-rdt-api,0.2.0,,,51801,api package for VAD-RDT
+2026-12-07T10:16:22Z,bloodwork-units,1.0.0,GearCheck <mail@gearcheck.app>,MIT,18529,"Convert blood test results between conventional (US) and SI units: testosterone, estradiol, lipids, glucose, HbA1c and 55 more lab markers."
+2026-12-07T10:17:22Z,ai-factory-model-adapter,0.1.0,,,186630,shared/model_adapter — AI-medias-Factory 7类AI能力抽象层，try/except fallback化可独立部署
+2026-12-07T10:18:11Z,lupaxa-command-runner,0.1.0,The Lupaxa Project,"MIT License Copyright (c) The Lupaxa Project Permission is hereby granted, free of charge, to any p…",81582,"Dependency-free Python library for running external commands with structured results, timeouts, and redaction."
+2026-12-07T10:18:46Z,pqblocks-crypto-deprecation,0.1.0,Govind Dubey <govinddubeycse+pqblocks@gmail.com>,Apache-2.0,32479,"Queryable cryptographic algorithm deprecation calendar for NIST SP 800-131A, NIST IR 8547, FIPS 203, and BSI TR-02102-1."
+2026-12-07T10:19:12Z,pqblocks-cbom-ccf,0.1.0,Govind Dubey <govinddubeycse+pqblocks@gmail.com>,Apache-2.0,31060,CycloneDX CBOM CCF conformance validator
+2026-12-07T10:19:15Z,pqblocks-binary-cbom,0.1.0,Govind Dubey <govinddubeycse+pqblocks@gmail.com>,Apache-2.0,181190,Binary Deadline Cryptographic Bill of Materials (CBOM) SDK
+2026-12-07T10:19:18Z,pqblocks-sigstore-ml-dsa,0.1.0,Govind Dubey <govinddubeycse+pqblocks@gmail.com>,Apache-2.0,60989,FIPS 204 ML-DSA verification and DSSE/Rekor protocol glue for Sigstore
+2026-12-07T10:21:19Z,n7w-esalink,0.2.1,"Christophe Crier <xt0ph@acsysca.fr>, Acsysca <contact@acsysca.fr>",AGPL-3.0-or-later,36078,Esalink vendor plugin for n7w-lib

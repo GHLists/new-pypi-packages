@@ -1,34 +1,34 @@
 {
   "list": {
-    "count": 28,
-    "from": "2026-12-07T08:21:43.027613Z",
-    "path": "data/new-packages-2026-12-07T09-21-33-967943Z.csv",
-    "to": "2026-12-07T09:21:33.967943Z"
+    "count": 91,
+    "from": "2026-12-07T09:21:33.967943Z",
+    "path": "data/new-packages-2026-12-07T10-21-59-713065Z.csv",
+    "to": "2026-12-07T10:21:59.713065Z"
   },
   "pending": [
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-07T06:41:31Z",
       "package": "abigate",
       "since": "2026-12-07T06:21:07.563027Z",
       "version": null
     },
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-07T08:00:48Z",
       "package": "coinlore-crypto-api-python",
       "since": "2026-12-07T07:20:48.068865Z",
       "version": null
     },
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-07T07:37:20Z",
       "package": "pyjig-studio",
       "since": "2026-12-07T07:20:48.068865Z",
       "version": null
     }
   ],
-  "serial": 44713293,
+  "serial": 44715614,
   "source_truncated": false,
-  "window": "2026-12-07T09:21:33.967943Z"
+  "window": "2026-12-07T10:21:59.713065Z"
 }
