@@ -1,0 +1,50 @@
+created_at,package,version,author,license,size,summary
+2026-12-07T12:18:51Z,grid-doctor,2612.0.0,DKRZ <waterpark@dkrz.de>,BSD-3-Clause,322839,Convert lat/lon xarray datasets to HEALPix pyramids and save to S3. Your lat/lon data goes to rehab and comes out HEALed.
+2026-12-07T12:18:56Z,warp-finufft,0.1.0,warp-finufft contributors,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",81669320,Warp bindings for the Flatiron Institute Nonuniform Fast Fourier Transform library
+2026-12-07T12:19:33Z,bactothefuture,0.1.0,Laurent Guerard <laurent.guerard@unibas.ch>,MIT,307142,"Segment, track and analyse bacteria in 2D/3D time-lapse microscopy."
+2026-12-07T12:19:35Z,aianimate,0.1.0,PraisonAI,LicenseRef-Proprietary,9070,Render a simple 2D motion sequence from YAML to an animated GIF.
+2026-12-07T12:22:12Z,nomad-file-parser,0.1.0,Alvin Noe Ladines <ladinesa@physik.hu-berlin.de>,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",1386743,A collection of python utilities for parsing files.
+2026-12-07T12:24:38Z,vintagelog,0.1.0,The vintagelog authors,MIT,252202,"Append-only, point-in-time ('vintage') external data log in a plain Git repository."
+2026-12-07T12:25:20Z,irnoti-sdk,1.0.0,irnoti <support@irnoti.com>,MIT,164840,"Official Python SDK for the whole irnoti platform API (all services): SMS, OTP, email, push, voice/VoIP, AI, phonebook and more. Sync and asyncio."
+2026-12-07T12:27:05Z,mintlayer,0.1.2,Mintlayer Institutional FZCO <hello@mintlayer.org>,MIT,4290196,"Python SDK for the Mintlayer blockchain: node, indexer, and wallet RPC clients plus WASM cryptography and transaction building"
+2026-12-07T12:27:28Z,gembridge,0.6.1,mingzi206,MIT,396070,"Local Remote MCP server (/mcp, OAuth 2.1) + Local MCP Hub + loopback desktop console bridging cloud AI clients and local repositories."
+2026-12-07T12:27:42Z,odoo-addon-l10n-ua-hr-job-classification,18.0.1.0.0.2,"Holodaieva Olha, Odoo Community Association (OCA)",AGPL-3,28421,Attach the Ukrainian occupation classifier (DK 003:2010) to job positions
+2026-12-07T12:28:09Z,sqlalchemy-watermark,0.1.0,,MIT,9494,Transactional event watermarks for SQLAlchemy asyncio and PostgreSQL
+2026-12-07T12:29:56Z,travel-offer-eshet-com-http-imp-local,0.0.2b4916,Circles,MIT,10994,PyPI travel-offer-eshet-com-http-imp-local Python Package owned by Circlez.ai
+2026-12-07T12:31:31Z,reel-beatsync,0.1.0,Naman Kumar Chotia <namankumarchotia@gmail.com>,MIT,7793,"Lightweight beat/onset detection for short-form video: tempo, beat grid, strong hits (numpy + ffmpeg)"
+2026-12-07T12:31:33Z,reel-captions-ass,0.1.0,Naman Kumar Chotia <namankumarchotia@gmail.com>,MIT,11041,"Word-level karaoke captions (.ass + .srt) for short-form video, from Whisper word timestamps"
+2026-12-07T12:31:36Z,reel-clipfind,0.1.0,Naman Kumar Chotia <namankumarchotia@gmail.com>,MIT,9164,"Rank the best clip windows in a long video from its transcript — hook, emotion, value, shareability, no LLM, no key"
+2026-12-07T12:31:38Z,reel-idea-engine,0.1.0,Naman Kumar Chotia <namankumarchotia@gmail.com>,MIT,8647,"Rule-based reel ideas from trend mechanics: 5 ideas from a trend list, pick the best (no LLM, no key)"
+2026-12-07T12:33:40Z,review-ledger,0.1.0,The review-ledger authors,MIT,182277,"Immutable, Git-versioned LLM review briefs and structured multi-reviewer triage."
+2026-12-07T12:35:42Z,syncbackup-client,1.0.0,,,1695,
+2026-12-07T12:36:17Z,open-computeruse,3.0.1,Sakura-0311,MIT,1493603,"Cross-platform Computer Use MCP (Windows & macOS) with Lean 11-tool DSL, local OCR, Playbook replay, CDP browser bridge & OAuth 2.1"
+2026-12-07T12:37:44Z,SAXSProcessor,0.2.1,Nicolas Ratel-Ramond,MIT,233440,Python toolkit for SAXS data reduction and analysis
+2026-12-07T12:38:53Z,odscharts-new,0.1.2,Andrew Lin,GPL-3,141695,"Creates OpenDocument Spreadsheets with charts for Microsoft Excel, LibreOffice and OpenOffice"
+2026-12-07T12:41:31Z,witherly-api,0.1.0,Recede Industries <info@recede-ai.com>,MIT,19367,Official Python client for the Witherly AI API
+2026-12-07T12:42:23Z,circx,0.1.0,"""Gabriel S. Gusmão"" <gusmaogabriels@gmail.com>",MIT,1946098,"Coupled integration, reduction and constraints in JAX"
+2026-12-07T12:43:44Z,uniforecast,0.1.0,Uniforecast Contributors,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",1369983,"Unified, leakage-safe wrapper for training, predicting, calibrating, and benchmarking statistical, ML, deep learning, and foundation time-series forecasting models."
+2026-12-07T12:44:51Z,spakky-analyzer,0.1.0,Spakky <sejong418@icloud.com>,MIT,7286317,Static analyzer and language server for Spakky projects: pod injection and event flow
+2026-12-07T12:44:54Z,larstore,0.1.0a1,authorlarciss <author.larciss@gmail.com>,MIT,109691,LarStore — хранилище контекста агентских сессий
+2026-12-07T12:55:06Z,omniutils-core,0.1.0,0xferdv,,671950,"omniutils provides reusable modules for enums, singletons, decorators, caching, scheduling, configuration, file writes, observability, and client connections. The core package uses only the Python st…"
+2026-12-07T12:55:32Z,asof-llm,0.2.0,Jitesh Gurav <jpg2174@columbia.edu>,Apache-2.0,163542,Audit what a model remembers and test whether it can be made to forget: look-ahead audits and unlearning tests for language models.
+2026-12-07T12:55:40Z,pybbs,1.0.0,Yoav Haimov <haimovyoav@gmail.com>,MIT OR Apache-2.0,8598592,BBS signatures (draft-irtf-cfrg-bbs-signatures): multi-message signatures with selective disclosure proofs
+2026-12-07T12:57:13Z,qaida,0.1.0,,MIT,69413,"Python client for the Qaida Kazakhstan address API: parsing, suggestions, lookup by code and by coordinate"
+2026-12-07T12:59:25Z,bothybook,0.0.1,,,80903,Shared team memory for the agents you already use
+2026-12-07T13:00:50Z,lupaxa-proc-aquarium,0.1.1,The Lupaxa Project,"MIT License Copyright (c) The Lupaxa Project Permission is hereby granted, free of charge, to any p…",10110088,Desktop process monitor that draws running processes as pictured sea animals.
+2026-12-07T13:00:54Z,authzmap,0.4.1,sathew,MIT,94085,List every HTTP route in a Python web app together with the authorization that guards it
+2026-12-07T13:03:46Z,xrf-fgk,0.1.0,Alessandro Bombini,MIT,70798,PCA and regularized fuzzy Gustafson-Kessel analysis for MA-XRF cubes
+2026-12-07T13:08:45Z,hessiankit,0.1.0,Agustinus Kristiadi,MIT,181701,"The exact GGN diagonal, KFAC, EKFAC, dense blocks and low-rank approximations of PyTorch models, for the Laplace approximation."
+2026-12-07T13:10:50Z,gitweek,0.1.0,,MIT,43929,"Summarize your Git activity for the past week, across one repo or a whole folder of them."
+2026-12-07T13:11:04Z,tzskew,0.4.0,,MIT,33620,Catch timezone-rule skew between Python and PostgreSQL before it moves reporting dates
+2026-12-07T13:11:09Z,rhf-test,0.1.0,rhf <you@example.com>,MIT,7577,一句话描述你的包
+2026-12-07T13:11:51Z,skeptic-ml,0.1.0,Alican Kaya,MIT,212590,Catches cheating and data leakage in agent-run ML experiments and verifies the claimed gain with confidence intervals.
+2026-12-07T13:12:33Z,spide,1.0.0,Adil El Yaalaoui <adil.el-yaalaoui@centralesupelec.fr>,,2866411,Spatial Proteomics Intensity Deconvolution
+2026-12-07T13:15:35Z,perceptra-inference,0.1.0,Tannous Geagea <tannousgeagea@hotmail.com>,Apache-2.0,36022,Production-grade inference service for YOLO / RT-DETR ONNX models
+2026-12-07T13:17:08Z,pqt-import-export,0.1.0,Ruben Serradas,MPL-2.0,35328,"OPML import and export for pqt, the way newsboat does it"
+2026-12-07T13:17:10Z,compute-cli,0.9.0,,MIT,105108,Command line interface and Python client of the Simvia compute platform API.
+2026-12-07T13:17:15Z,tiny-grounder,0.1.0b1,,MIT,776557,"Structured, low-token browser and table tools for MCP agents."
+2026-12-07T13:19:26Z,git-hours-2,0.1.0,Nicolas Vanhoren,MIT,30138,Estimate time spent on a git repository
+2026-12-07T13:19:48Z,blockbots,1.1.0,BlockBots <admin@blockbots.org>,MIT,84434,"Server-side bot protection for Python — WSGI, ASGI and Django middleware"
+2026-12-07T13:20:17Z,conninfpy,1.0.0,Irina Knyazeva <knyazeva@ihb.spb.ru>,MIT,10004420,Unified Python framework for permutation-based statistical inference on brain connectivity networks
+2026-12-07T13:20:48Z,onlineproxy,1.0.0,on-org <support@onlinesim.ru>,Apache-2.0,94325,"Typed, zero-dependency Python client for the OnlineProxy API: buy mobile proxies, manage and rotate them."
+2026-12-07T13:21:22Z,surf-pal,0.1.0,,MIT,178255,MCP server that turns Stormglass marine data into surf forecasts for AI agents

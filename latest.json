@@ -1,20 +1,20 @@
 {
   "list": {
-    "count": 39,
-    "from": "2026-12-07T11:21:14.847805Z",
-    "path": "data/new-packages-2026-12-07T12-18-55-011278Z.csv",
-    "to": "2026-12-07T12:18:55.011278Z"
+    "count": 49,
+    "from": "2026-12-07T12:18:55.011278Z",
+    "path": "data/new-packages-2026-12-07T13-21-32-09407Z.csv",
+    "to": "2026-12-07T13:21:32.09407Z"
   },
   "pending": [
     {
       "attempts": 1,
-      "created_at": "2026-12-07T12:18:51Z",
-      "package": "grid-doctor",
-      "since": "2026-12-07T11:21:14.847805Z",
+      "created_at": "2026-12-07T12:42:19Z",
+      "package": "operaton-external-task-client",
+      "since": "2026-12-07T12:18:55.011278Z",
       "version": null
     }
   ],
-  "serial": 44720119,
+  "serial": 44722799,
   "source_truncated": false,
-  "window": "2026-12-07T12:18:55.011278Z"
+  "window": "2026-12-07T13:21:32.09407Z"
 }
