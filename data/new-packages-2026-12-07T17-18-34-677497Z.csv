@@ -1,0 +1,58 @@
+created_at,package,version,author,license,size,summary
+2026-12-07T15:22:34Z,donotedit,0.1.1,SecondGlance,MIT,79448,A local tool for guarding generated files against hand edits.
+2026-12-07T15:24:25Z,ggarch,0.26.15,,Apache-2.0,396834,Model-driven architecture diagrams with constraint-based layout
+2026-12-07T15:27:31Z,coverbeat,0.3.1,,Apache-2.0,1840692,"Beat-reactive lyric music videos from one cover image, a song and its lyric sheet. Built to be driven by an AI agent skill."
+2026-12-07T15:36:17Z,hmc-mcp-client,0.18.0,HelpMyCloud / Veritas Prime,Proprietary,210448,First-party Python client for the HelpMyCloud MCP server
+2026-12-07T15:36:19Z,sim-atlas-models,0.20.0,Sebastian Eibl,BSD-3-Clause,12225,"Shared wire models (Pydantic) of the Simulation Atlas REST API, used by the sim-atlas backend and toolkit"
+2026-12-07T15:37:18Z,meds-algorithm-motor,0.1.0,Florent Pollet <flo1.raymond@gmail.com>,MIT AND Apache-2.0,434992,"MOTOR (time-to-event foundation model) pretrained with ORA's MOTOR loss, then fully finetuned with a task head (finetune) or read out by ORA's linear probe on frozen representations (probe)."
+2026-12-07T15:37:52Z,aionixone-client,0.3.0b6,,Apache-2.0,406691,AionixOne generated Python SDK package
+2026-12-07T15:55:29Z,zgentic,0.44.3,,LicenseRef-zgentic,302765,"zgentic terminal client and runtime-bridge tool executor (#882) — one package, two editions"
+2026-12-07T15:59:24Z,stackship-portainer,1.0.0,Juan David Mendoza Díaz,MIT,92319,Deploy docker-compose projects to Portainer CE behind a local Trivy + OWASP ZAP security gate.
+2026-12-07T16:21:15Z,minigte,0.3.0,Christophe Veber <christophe@veber.de>,GPL-3.0-or-later,1224701,"Extract GoPro GPS metadata from MP4/GPMF and export GPX, KML, and CSV"
+2026-12-07T16:21:16Z,tesslore-cifi,0.2.2a0,Aryan Pathak,Apache-2.0,74163,Deterministic CI log diagnostics with explainable failure classification
+2026-12-07T16:22:51Z,econfoundry,0.1.0,,MIT,27024,Deterministic Finopoly economy and Gymnasium environment
+2026-12-07T16:24:26Z,eva-fk1,0.1.2,Dr. Ralph Clayton,Apache-2.0,45360,Experimental Flying Key (FK-1) native-engine Python adapter for EVA-GALAXY
+2026-12-07T16:26:57Z,langchain-wartools,0.1.0,WarlockCode,MIT,6373,"LangChain tools for WarToolsAI: a Default-Off runtime of deterministic tools (time, KV, files, web, JSON, text, security)."
+2026-12-07T16:26:58Z,llama-index-tools-wartools,0.1.0,WarlockCode,MIT,6425,"LlamaIndex tools for WarToolsAI: a Default-Off runtime of deterministic tools (time, KV, files, web, JSON, text, security)."
+2026-12-07T16:27:36Z,alanmath,0.1.0,Alan Mathew Joby,,2926,Lightweight Python mathematical utilities
+2026-12-07T16:27:42Z,ounce-ml,0.1.1,Ceyhun Cakir,MIT,8502638,"Lightweight experiment tracking for machine learning: metrics, events, weights and artifacts in plain files, read in the terminal."
+2026-12-07T16:27:57Z,compressor-app,0.1.0,Compressor,MIT,53506,Official Python SDK for the Compressor API (compressor.app)
+2026-12-07T16:32:45Z,tedagents-agent-server,0.0.0.dev1,Purple Rain Labs,,2537,Name held by Purple Rain Labs for the Ted project; working releases to follow.
+2026-12-07T16:32:47Z,tedagents-automation,0.0.0.dev1,Purple Rain Labs,,2508,Name held by Purple Rain Labs for the Ted project; working releases to follow.
+2026-12-07T16:32:51Z,tedagents-extensions,0.0.0.dev1,Purple Rain Labs,,2520,Name held by Purple Rain Labs for the Ted project; working releases to follow.
+2026-12-07T16:32:54Z,tedagents-enterprise,0.0.0.dev1,Purple Rain Labs,,2516,Name held by Purple Rain Labs for the Ted project; working releases to follow.
+2026-12-07T16:32:56Z,hadronbox,0.1.0,hadronbox <destek@hadronbox.tr>,Apache-2.0,152083,"Official Python SDK for hadronbox.tr: isolated Linux machines for AI agents (create, exec, files, ports, snapshots)"
+2026-12-07T16:35:07Z,dige,0.1.0,元极恒一 (tanbopiao),MIT,9247,"Spatial lattice MCP: partition space into cells, place and query items by coordinate. Pure stdlib."
+2026-12-07T16:35:28Z,lomvar,0.1.0,Lomvar,Apache-2.0,226051,"Find where your LLM bill goes and what to cut. A private, local audit of your LLM usage logs and code."
+2026-12-07T16:36:09Z,novel-co-writer,2.34.1,Abengisme,MIT,528130,"Novel writing toolkit: split bible, voice and fact checks, rewrite kits, and export to Markdown, DOCX, EPUB."
+2026-12-07T16:36:11Z,pydantic-ai-photon,0.1.0,Photon,Apache-2.0,108174,"Photon messaging for Pydantic AI agents: iMessage, SMS, WhatsApp, email and Telegram tools with human approval before sending."
+2026-12-07T16:37:26Z,agy-codex,2.5.0,liusheng22,MIT,83839,Hand implementation and read-only review from Antigravity to the local Codex CLI over MCP.
+2026-12-07T16:39:08Z,sebeni,0.2.1,s7d11,MIT,36615400,Self-aware morphotactic pattern generation toolkit for extremely low-resource languages
+2026-12-07T16:45:22Z,kr-tax-deduction,0.1.0,,MIT,23802,연말정산 신용카드 등 소득공제 계산기 (조세특례제한법 제126조의2)
+2026-12-07T16:45:48Z,cadbuildr-motion,0.0.1,CADbuildr Team,MIT,291726,"Kinematics, animation and physics simulation for robots designed with cadbuildr foundation"
+2026-12-07T16:46:29Z,tuyi,0.2.0,Eric Tan,MIT,22509217,"Translate the text in DWG/DXF drawings (Chinese, English and more) from the terminal, for you and AI agents"
+2026-12-07T16:47:53Z,assurance-ops,0.1.0,rostmyronenko,Apache-2.0,51229,"Read-only tools for AWS Assurance: usage estimates, change events, archives"
+2026-12-07T16:49:14Z,codef-client,0.1.0,Tira,MIT,64771,"Python client for CODEF card approval lookups: encrypted issuer login, approval history, and two-way authentication for Korean card issuers"
+2026-12-07T16:50:35Z,reflex-replay,0.1.0,,Apache-2.0,334022,"Computer-use agents that think once: compile a finished run into a skill, replay it locally, check every step"
+2026-12-07T16:52:11Z,qstate-swap,0.1.0,Matthew Busel,MIT,21793,"Python client for qstate swap: best-price swap quotes and unsigned transactions across EVM, Solana, BTC and Tron, deposit addresses, post-quantum receipts. Revenue share for integrating projects."
+2026-12-07T16:52:17Z,qstate-pq,0.1.0,Matthew Busel,MIT,2716478,"Post-quantum hybrid signatures for Python: ML-DSA (FIPS 204) and SLH-DSA (FIPS 205) in one signature, both must verify. Bindings to the qstate Rust crate; 51 suites."
+2026-12-07T16:52:17Z,tensorust,0.1.1,Matthew Busel,MIT,18857,"Python clients for Tensorust APIs: LLM spend router and grounding (hallucination) check, and a business screen against US restricted lists, OFAC and owned affiliates."
+2026-12-07T16:53:04Z,rolling-mad,0.1.0,,Apache-2.0,1675262,Exact unscaled rolling median absolute deviation for integer and floating-point streams
+2026-12-07T16:54:40Z,provably-fair-audit,1.0.1,"""Kuldar K."" <kuldar@cryptogambling.best>",MIT,16628,"Recompute HMAC-SHA256 provably fair results for dice and crash games, and price the house edge with a deterministic RTP simulator."
+2026-12-07T16:54:41Z,bonus-ev-calculator,1.0.1,"""Kuldar K."" <kuldar@cryptogambling.best>",MIT,32008,"Expected value, house-edge loss and ruin odds for casino deposit bonuses: closed form plus seeded Monte Carlo."
+2026-12-07T16:55:40Z,glintmail,0.16.0,Eric Tan,MIT,285877,"Your IMAP mailbox from the terminal, for you and AI agents: local search, reply drafts, checks before sending"
+2026-12-07T16:55:41Z,ziply-sdk,0.1.1,Sourav Mishra,,19090,Dependency-free selective ZIP archive creation for Python and the command line
+2026-12-07T16:55:57Z,stonebridgeapi,0.1.0,Stonebridge API,MIT,25028,"YouTube transcripts that work from AWS, GCP, Vercel, Render, Railway and Fly.io. Drop-in for youtube-transcript-api when it fails with RequestBlocked or IpBlocked."
+2026-12-07T16:56:40Z,mlx-beamwhisper,1.0.1,Benedikt Goodman,MIT,94496,"Whisper speech recognition on Apple silicon (MLX), with working beam search and long-form decoding"
+2026-12-07T16:58:48Z,contextlab,0.1.0,,MIT,43358,FastAPI proxy with token profiling for LLMs
+2026-12-07T17:04:13Z,groupchat-wrapped,0.1.0,Gautam Kapoor,MIT,47852,A year-in-review story deck for your iMessage group chats. Runs locally on your Mac.
+2026-12-07T17:05:25Z,cleveractors,2.1.0.dev20261207170459,CleverThis Engineering <engineering@cleverthis.com>,MIT,352243,CleverActors library - Agent-based LLM tool framework (v2.1.0)
+2026-12-07T17:06:07Z,cleverthis-cli,1.0.0.dev20261207170558,CleverThis Engineering <engineering@cleverthis.com>,MIT,2211656,CleverAgents CLI and runtime toolkit
+2026-12-07T17:06:08Z,qlat-ref,1.21,Luchang Jin <ljin.luchang@gmail.com>,GPL-3.0-or-later,410975,Pure-NumPy reference implementations used to cross-check qlat
+2026-12-07T17:07:42Z,rb2-desktop,0.0.1rc1,,MIT,21085,The desktop channel for the ragbits serving layer — added with app.add_channel(desktop(...)): a hotkey on the person's desktop opens a pet in the corner of the screen that takes a typed or spoken mes…
+2026-12-07T17:09:06Z,rb2-evaluations,0.0.1rc1,,MIT,30231,Queued evaluations of recorded production conversations
+2026-12-07T17:09:48Z,mcp-pyarchimate,0.10.0,Xavier Mayeur,GPL-3.0-or-later,362746,Model Context Protocol server for ArchiMate enterprise architecture modeling
+2026-12-07T17:10:26Z,argv-guard,3.0.0,,MIT,983098,"Multi-language SAST, attack-surface auditor, schema diff, prompt-poisoning detector, and runtime guard proxy for MCP servers (Python, TypeScript/JavaScript, Go, Rust, C#/.NET, Java/Kotlin)."
+2026-12-07T17:10:29Z,rb2-experiments,0.0.1rc1,,MIT,14332,A/B experiments: split a base agent's new conversations across variant agents for a segment of users
+2026-12-07T17:11:38Z,rb2-feedback,0.0.1rc1,,MIT,27368,Message ratings (thumbs + reason) and optional 0-5 conversation ratings for the ragbits serving layer — a serve extension
+2026-12-07T17:17:48Z,iab-tcf-fast,0.4.0,Gorka Guridi <gorka.guridi@gmail.com>,MIT,22400,"A faster, drop-in fork of iab-tcf for decoding IAB TCF v1.1 and v2 consent strings"

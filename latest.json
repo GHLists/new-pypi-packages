@@ -1,153 +1,90 @@
 {
   "list": {
-    "count": 36,
-    "from": "2026-12-07T15:18:35.735011Z",
-    "path": "data/new-packages-2026-12-07T16-20-48-107401Z.csv",
-    "to": "2026-12-07T16:20:48.107401Z"
+    "count": 57,
+    "from": "2026-12-07T16:20:48.107401Z",
+    "path": "data/new-packages-2026-12-07T17-18-34-677497Z.csv",
+    "to": "2026-12-07T17:18:34.677497Z"
   },
   "pending": [
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-07T13:57:25Z",
       "package": "PrismQuant01",
       "since": "2026-12-07T13:21:32.09407Z",
       "version": null
     },
     {
-      "attempts": 1,
-      "created_at": "2026-12-07T15:37:52Z",
-      "package": "aionixone-client",
-      "since": "2026-12-07T15:18:35.735011Z",
-      "version": null
-    },
-    {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-07T15:25:11Z",
       "package": "chronosdb",
       "since": "2026-12-07T15:18:35.735011Z",
       "version": null
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-07T15:52:50Z",
       "package": "comparetext",
       "since": "2026-12-07T15:18:35.735011Z",
       "version": null
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-07T15:50:40Z",
       "package": "corpusatlas",
       "since": "2026-12-07T15:18:35.735011Z",
       "version": null
     },
     {
-      "attempts": 1,
-      "created_at": "2026-12-07T15:27:31Z",
-      "package": "coverbeat",
-      "since": "2026-12-07T15:18:35.735011Z",
-      "version": null
-    },
-    {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-07T15:39:55Z",
       "package": "django-kiosk",
       "since": "2026-12-07T15:18:35.735011Z",
       "version": null
     },
     {
-      "attempts": 1,
-      "created_at": "2026-12-07T15:22:34Z",
-      "package": "donotedit",
-      "since": "2026-12-07T15:18:35.735011Z",
-      "version": null
-    },
-    {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-07T16:05:03Z",
       "package": "energnn-feature-store",
       "since": "2026-12-07T15:18:35.735011Z",
       "version": null
     },
     {
-      "attempts": 1,
-      "created_at": "2026-12-07T15:24:25Z",
-      "package": "ggarch",
-      "since": "2026-12-07T15:18:35.735011Z",
-      "version": null
-    },
-    {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-07T15:31:59Z",
       "package": "goodgosh-adbudget",
       "since": "2026-12-07T15:18:35.735011Z",
       "version": null
     },
     {
-      "attempts": 1,
-      "created_at": "2026-12-07T15:36:17Z",
-      "package": "hmc-mcp-client",
-      "since": "2026-12-07T15:18:35.735011Z",
-      "version": null
-    },
-    {
-      "attempts": 1,
-      "created_at": "2026-12-07T15:37:18Z",
-      "package": "meds-algorithm-motor",
-      "since": "2026-12-07T15:18:35.735011Z",
-      "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-07T12:42:19Z",
-      "package": "operaton-external-task-client",
-      "since": "2026-12-07T12:18:55.011278Z",
-      "version": null
-    },
-    {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-07T15:29:10Z",
       "package": "opus-sdk",
       "since": "2026-12-07T15:18:35.735011Z",
       "version": null
     },
     {
-      "attempts": 2,
+      "attempts": 1,
+      "created_at": "2026-12-07T17:12:01Z",
+      "package": "ovpointcloud",
+      "since": "2026-12-07T16:20:48.107401Z",
+      "version": null
+    },
+    {
+      "attempts": 3,
       "created_at": "2026-12-07T14:41:51Z",
       "package": "prismquant1",
       "since": "2026-12-07T14:20:27.626047Z",
       "version": null
     },
     {
-      "attempts": 1,
-      "created_at": "2026-12-07T15:36:19Z",
-      "package": "sim-atlas-models",
-      "since": "2026-12-07T15:18:35.735011Z",
-      "version": null
-    },
-    {
-      "attempts": 1,
-      "created_at": "2026-12-07T15:59:24Z",
-      "package": "stackship-portainer",
-      "since": "2026-12-07T15:18:35.735011Z",
-      "version": null
-    },
-    {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-07T15:23:22Z",
       "package": "tenant-rag",
       "since": "2026-12-07T15:18:35.735011Z",
       "version": null
-    },
-    {
-      "attempts": 1,
-      "created_at": "2026-12-07T15:55:29Z",
-      "package": "zgentic",
-      "since": "2026-12-07T15:18:35.735011Z",
-      "version": null
     }
   ],
-  "serial": 44730785,
+  "serial": 44734821,
   "source_truncated": false,
-  "window": "2026-12-07T16:20:48.107401Z"
+  "window": "2026-12-07T17:18:34.677497Z"
 }
