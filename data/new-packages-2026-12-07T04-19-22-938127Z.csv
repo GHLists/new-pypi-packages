@@ -1,0 +1,28 @@
+created_at,package,version,author,license,size,summary
+2026-12-07T03:22:32Z,odoo-addon-l10n-ro-stock-account-repair,20.0.1.0.0.2,"NextERP Romania,Odoo Community Association (OCA)",AGPL-3,25220,Romania - FIFO per location valuation for repair parts
+2026-12-07T03:26:46Z,grief-mild-accompany,1.0.2,grief-mild-accompany,MIT,12597,低落情绪陪伴双 Agent：情绪感知 Agent 捕捉失落、难过、遗憾等低落情绪并持续跟踪变化；情绪陪伴 Agent 不急于劝想开点，优先接纳情绪、耐心倾听，按情绪起伏把握陪伴尺度，陪用户慢慢消化、温和走出低谷。
+2026-12-07T03:28:05Z,almnc,0.3.0,Veertej Sehdave,MIT,629631,"A local proxy for Claude Code: smaller startup context and per-project memory, with nothing leaving your machine (stdlib only)."
+2026-12-07T03:35:14Z,apcore-kit,0.2.0,apstack <team@apstack.org>,Apache-2.0,964101,"APCore application toolkit: Core re-export plus Toolkit, MCP, A2A, and CLI adapters"
+2026-12-07T03:36:15Z,goodtoload,0.2.0,Good Looking Digital <hello@goodlookingdigital.com>,Elastic-2.0,113892,"Check spreadsheets, data files and live databases for data quality problems, with CI quality gates."
+2026-12-07T03:37:22Z,contextly-cli,0.2.1,Sanyam Kumat <sanyamkumat2305@gmail.com>,MIT,75108,Generate compact context files for AI coding agents.
+2026-12-07T03:38:36Z,docloc-search,0.1.0,Fanyixu <fanmm666@qq.com>,MIT,77351,"Local mixed Chinese/English BM25, synonym expansion, pluggable semantic RRF hybrid search, and verifiable citation preview built on docloc"
+2026-12-07T03:39:22Z,bigometer,1.0.0,Tushar Dhulgand,"MIT License Copyright (c) 2026 Tushar Dhulgand Permission is hereby granted, free of charge, to any…",48530,Zero-dependency empirical Time & Space Big-O complexity analyzer for Python functions.
+2026-12-07T03:40:52Z,cbam-default-values,1.0.0,Vedacta,MIT AND CC-BY-4.0,840384,Offline access to EU CBAM default values and benchmarks
+2026-12-07T03:41:10Z,fast-sqlparse,0.2.0rc1,fast-sqlparse contributors,MIT,3696342,"Rust-accelerated SQL splitting, sqlparse-compatible parsing and formatting"
+2026-12-07T03:44:27Z,hayabusa,0.1.0,,MIT,210657,"A fast, fully synchronous Python web framework: routing, ORM, templates, WebSockets, pre-fork workers. No dependencies."
+2026-12-07T03:46:31Z,mymeter-utility,0.1.0,tomgly,MIT,51103,An asynchronous Python client for the MyMeter utility monitoring platform.
+2026-12-07T03:46:37Z,brainengine-sdk,0.2.1,Lavalane LTD,Apache-2.0,30475,Official Python SDK (sync & async) for BrainEngine Cloud & Synaptic Neuro Studio
+2026-12-07T03:51:34Z,reportpdf,0.3.0,mknigh7,Apache-2.0,166642,Convert born-digital report PDFs into structured Markdown with figure regions
+2026-12-07T03:55:28Z,titan-verify,0.5.0,Titan Verify Contributors,MIT,55724,"Zero-secret, cross-platform adversarial verification rules and Kaggle/OpenRouter cloud critic bridge for AI coding agents."
+2026-12-07T03:56:36Z,segpull,0.2.1,segpull contributors,MIT,132396,"A dependency-free, multi-threaded HTTP downloader with resume, checksum verification, rate limiting and batch support."
+2026-12-07T03:58:58Z,spotify-likes-to-ytmusic,0.1.0,Noam de Villeneuve Bargemon <noamvb1@gmail.com>,MIT,406908,"Move your Spotify Liked Songs into YouTube Music as real likes, from Spotify's free data export (no Spotify developer app or Premium needed)."
+2026-12-07T04:08:43Z,psychopy-ledstrip,0.1.0,,,1995987,This repository contains a [Psychopy](https://psychopy.org/) plugin implementing a [component](https://psychopy.org/builder/components/index.html#components) exposing tacking data from a [Ledstrip](h…
+2026-12-07T04:11:05Z,wan40check,0.1.0,Hao Lin <hello@wan40.org>,MIT,5040,Offline preflight validator for Wan 3.0 / Wan 4.0 AI Studio video job payloads and duration ceilings
+2026-12-07T04:11:55Z,gunk,0.7.0,,,53069,Generates harmless movie-style 'hacker' text for your terminal.
+2026-12-07T04:12:57Z,database-access-wrapper,0.1.0,Cuile <i@cuile.com>,MIT,12475,An async database access wrapper built on SQLAlchemy that unifies raw SQL and ORM operations with automatic async driver selection.
+2026-12-07T04:13:09Z,forkpoint,0.1.0,,MIT,60750,"Record an AI agent run, replay it for $0 until the first changed request, then go live. Export any run as an offline pytest."
+2026-12-07T04:15:23Z,rocm-doctor,0.4.0,kaynenotkanye,MIT,123060,Read-only AMD ROCm diagnostics
+2026-12-07T04:16:26Z,fontpkg-abhaya-libre,1.50,,OFL-1.1,861778,"Abhaya Libre font family, packaged for Python by fontpkg"
+2026-12-07T04:16:29Z,fontpkg-cinzel-decorative,1.2,,OFL-1.1,90143,"Cinzel Decorative font family, packaged for Python by fontpkg"
+2026-12-07T04:16:31Z,fontpkg-pt-sans-caption,2.4,,OFL-1.1,404460,"PT Sans Caption font family, packaged for Python by fontpkg"
+2026-12-07T04:16:33Z,fontpkg-pinyon-script,1.8,,OFL-1.1,78902,"Pinyon Script font family, packaged for Python by fontpkg"
