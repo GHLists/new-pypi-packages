@@ -1,0 +1,53 @@
+created_at,package,version,author,license,size,summary
+2026-12-07T10:24:11Z,mogambo,0.0.0,,Apache-2.0,11280,"Python package for Mogambo, an open-source 3D CAD system. Early development; no functionality yet."
+2026-12-07T10:24:39Z,tokemizer-sdk,0.2.3,,,108424,Thin Python SDK for Tokemizer prompt optimization.
+2026-12-07T10:25:58Z,guibiao-invariant,0.2.1,元极恒一 (tanbopiao),AGPL-3.0-or-later,53387,"Guibiao Invariant — deterministic acceptance toolkit against LLM fake-done: product verification, fake-done fallback, think-idle detection, hash-chain ledger, tolerant action parsing. Pure stdlib, ze…"
+2026-12-07T10:27:31Z,talos-sv-runtime,0.3.0,,Apache-2.0 WITH LLVM-exception,100255745,Native simulation runtime for Talos SystemVerilog
+2026-12-07T10:28:59Z,vad-witnessd,0.2.0,,,8030,
+2026-12-07T10:29:19Z,piqrypt-session,0.1.0,PiQrypt <contact@piqrypt.com>,Apache-2.0,11807,Short install name for the PiQrypt multi-agent session bridge
+2026-12-07T10:29:20Z,vad-apid,0.2.0,,,5690,
+2026-12-07T10:29:27Z,piqrypt-ollama,0.1.0,PiQrypt <contact@piqrypt.com>,Apache-2.0,11827,Short install name for the PiQrypt Ollama bridge
+2026-12-07T10:29:36Z,piqrypt-rpi,0.1.0,PiQrypt <contact@piqrypt.com>,Apache-2.0,11831,Short install name for the PiQrypt Raspberry Pi bridge
+2026-12-07T10:29:44Z,vad-rdt-cli,0.2.0,,,65779,cli package for VAD-RDT
+2026-12-07T10:29:45Z,piqrypt-ros,0.1.0,PiQrypt <contact@piqrypt.com>,Apache-2.0,11812,Short install name for the PiQrypt ROS 2 bridge
+2026-12-07T10:30:46Z,textwash,0.1.0,Zainal Nuzuli,MIT,14862,"Clean pasted text: strip invisible characters, smart quotes, and weird spaces. Zero dependencies."
+2026-12-07T10:31:18Z,n7w-superpdp,0.2.1,"Christophe Crier <xt0ph@acsysca.fr>, Acsysca <contact@acsysca.fr>",AGPL-3.0-or-later,46882,SuperPDP vendor plugin for n7w-lib
+2026-12-07T10:31:31Z,hanai,0.1.0,yeray142 <yeray.cordero@autonoma.cat>,MIT,85841,Quantum Computer Vision Library
+2026-12-07T10:31:44Z,vadctl,0.2.0,,,2805,
+2026-12-07T10:36:45Z,regulix-ghs-validator,2026.12.0,Regulix Chemical Compliance Team <service@51ghs.com>,MIT,29601,"UN GHS Hazard & Precautionary (H/P) code validator, 7-language statutory phrase lookup, signal word precedence checker, and UN/CAS verifier by Regulix."
+2026-12-07T10:37:42Z,contextra,0.1.0,Ivan Moreno,Apache-2.0,929055,"Reproducible benchmarks for knowledge delivery architectures, retrieval configurations, evidence sufficiency, and resource economics"
+2026-12-07T10:38:42Z,starterpg,0.1.0,,MIT,15197,"Python client for a starterpg.com project: REST, RPC, auth, storage and vector search."
+2026-12-07T10:38:48Z,reya-browser,0.1.0,,Apache-2.0,108613,"Python client for the Reya Browser agent API (sync and asyncio, standard library only)"
+2026-12-07T10:43:56Z,dsid,0.2.0,,Apache-2.0,42091,"DSID-P reference implementation: verifiable identity, signed receipts and governance for AI agents"
+2026-12-07T10:44:49Z,chess-accuracy,0.0.1,Hoàng Minh Đức,MIT,11994,A package that implements various chess accuracy metrics.
+2026-12-07T10:44:58Z,starebook,1.4.0,roshason,MIT,272695,盯书机 · StareBook — a local-first compass for newly listed books
+2026-12-07T10:45:22Z,juntagrico-pulse,0.1.0,David Glenck <admin@juntagrico.org>,"GNU LESSER GENERAL PUBLIC LICENSE Version 3, 29 June 2007 Copyright (C) 2007 Free Software Foundati…",232803,Poll participants for reporting purposes
+2026-12-07T10:46:01Z,mcu-docs-mcp,0.9.5,mcu-docs-mcp contributors,"MIT License Copyright (c) 2026 mcu-docs-mcp contributors Permission is hereby granted, free of char…",694028,"Line-level MCU manual locator with interactive MCP App viewer, CMSIS-SVD/Pin AF lookup, silicon timing calculators, and CubeMX .ioc / Keil .uvprojx semantic diff & auditor."
+2026-12-07T10:46:22Z,dash-uploader-uppy,0.5.0,Zhixin Ou,MIT,725742,A modern Dash file uploader component powered by Uppy
+2026-12-07T10:46:29Z,domxploit,1.0.4,Mr Frank,MIT,31603,DOM-X 2 Ultimate - Multi-mode network reconnaissance CLI tool
+2026-12-07T10:48:20Z,stac-processor-scenes,1.0.2,Alexandre Burel <alexandre.burel@cnrs.fr>,"OPEN LICENCE 2.0/LICENCE OUVERTE 2.0 ""Reuse"" of the ""Information"" covered by this licence The ""Gran…",42212,A stac-repository complient processor for SNAP scenes products
+2026-12-07T10:49:54Z,grow-aws-cloudwatch-logs,0.2.0,Grow Codes <opensource@grow.codes>,Apache-2.0,277355,"Grow Codes SDK for Amazon CloudWatch Logs (unofficial, community maintained)"
+2026-12-07T10:50:43Z,uuce-native,1.0.0,,,1402915,Offline registered-unit conversion with the UUCE Rust core
+2026-12-07T10:52:54Z,EELSNMF,1.0.0,Pau Torruella <pau.torruellabesa@epfl.ch>,Copyright (c) 2026 Pau Torruella Attribution-NonCommercial 4.0 International ======================…,126386,A package for NMF analysis taylored to EELS data
+2026-12-07T10:54:13Z,gliner2-accel,0.1.0,,Apache-2.0,197327,"Faster gliner2 inference for GLiNER2 and GLiNER2.5 models, with unchanged results"
+2026-12-07T10:54:42Z,nvmetaphlan,0.1.0,,MIT AND BSD-3-Clause,33336,MetaPhlAn taxonomic profiling with nvBowtie short-read mapping
+2026-12-07T10:55:18Z,gliner2-accel-native,0.1.0,,Apache-2.0,472704,"gliner2's joint entity-relation decode in Rust, installed by gliner2-accel"
+2026-12-07T10:57:34Z,eskystudio,1.0.0,Esky Studio <contact@eskystudio.space>,MIT,7236,"Official Python client for the Esky Studio public API (eskystudio.space) — studio overview, pages, blog search, case studies, company info and health."
+2026-12-07T10:59:17Z,docpack-ai,0.1.0,sxkhbn-ship-it <sxkhbn@gmail.com>,MIT,55186,"Lightweight, 100% offline document cleaner and packer for LLMs, RAG, and Obsidian. Zero PyTorch. CLI + Web UI + MCP Server."
+2026-12-07T11:00:28Z,grow-better-stack-logs,0.2.0,Grow Codes <opensource@grow.codes>,Apache-2.0,236307,"Grow Codes SDK for Better Stack Logs (unofficial, community maintained)"
+2026-12-07T11:03:55Z,pywsme,0.1.0,"David De Sancho <david.desancho@ehu.eus>, ""Athi N. Naganathan"" <athi@iitm.ac.in>",GPL-2.0-or-later,109855,Python implementation of the Wako-Saito-Munoz-Eaton (WSME) statistical-mechanical model of protein folding
+2026-12-07T11:09:00Z,impala-sms,2.0.1,,MIT,10906,Client for the Impala SMS Gateway. Sync client uses only the standard library; async client uses httpx.
+2026-12-07T11:10:42Z,doxtr-html-layout-core,0.1.0,Jens Frey,,95094,Core accessible Sphinx HTML layout powered by doxtr-theme-core and modern web standards.
+2026-12-07T11:10:47Z,doxtr-pdf-layout-core,0.1.0,Jens Frey,,445304,Core PDF layout engine and AST flatteners for Doxtr themes.
+2026-12-07T11:10:49Z,doxtr-epub-layout-core,0.1.0,Jens Frey,,81850,Core accessible Sphinx EPUB3 layout powered by doxtr-theme-core with WCAG contrast and light/dark mode support.
+2026-12-07T11:11:03Z,grow-zipkin,0.2.0,Grow Codes <opensource@grow.codes>,Apache-2.0,223758,"Grow Codes SDK for Zipkin (unofficial, community maintained)"
+2026-12-07T11:11:24Z,alyxruntime-utils,0.1.1,Prankapple,,14698,Helpers for alyxruntime: files.get_file('x').download() and more.
+2026-12-07T11:12:42Z,cc-tty,0.12.0,Toilal,MIT,749662,"Claude Code in Ghostty: every session one key away, one repository per session, restored after a crash"
+2026-12-07T11:14:26Z,liutls,0.1.0,liutls contributors,MIT OR Apache-2.0,16676143,Safari TLS / HTTP/2 / HTTP/3 & WebSocket fingerprint impersonation HTTP client with a requests-style Python API
+2026-12-07T11:15:03Z,bevelkit,1.0.0,Chris Day,MIT,15759,"24 developer tools, one key: package & API hallucination check, CORS debugger, JWT, cron, email, domain/SSL, page/PDF to Markdown, screenshots. Thin client for the hosted Bevelkit API. Free trial unt…"
+2026-12-07T11:17:03Z,qaida-mcp,0.3.0,,MIT,102150,MCP server exposing the Qaida Kazakhstan address API to AI agents
+2026-12-07T11:19:10Z,getsendr,0.1.0,Sendr <support@getsendr.dev>,MIT,16121,"Official Python library for Sendr, the email API for developers"
+2026-12-07T11:19:23Z,infront,0.1.0,,Apache-2.0,35127817,"Implement one Python Scheduler, get an OpenAI-compatible inference server backed by vLLM's Rust frontend"
+2026-12-07T11:20:14Z,onedrive-mcp,0.1.0,Guillaume Adam,MIT,78810,"MCP server that lets Claude and other LLM clients browse, search, read and organize your personal OneDrive."
+2026-12-07T11:21:00Z,calypso-amyloid,0.1.0,Jack Connor <bsjpc@leeds.ac.uk>,"GNU GENERAL PUBLIC LICENSE Version 3, 29 June 2007 Copyright (C) 2007 Free Software Foundation, Inc…",158140,A Python library for structural analysis of amyloid fibrils
+2026-12-07T11:21:13Z,laoyatou,0.1.0,hcwangh,MIT,6514,老鸭头形态识别引擎：MA5/10/60 鸭嘴结构 + MACD 鸭鼻孔（零依赖）
