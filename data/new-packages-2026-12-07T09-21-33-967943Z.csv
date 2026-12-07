@@ -1,0 +1,29 @@
+created_at,package,version,author,license,size,summary
+2026-12-07T08:24:13Z,shreya-agentic-terminal-mcp,0.1.0,,,5227,My own Agentic Terminal MCP Server
+2026-12-07T08:29:29Z,claude-plugin-settings,0.1.0,Petros Makris,MIT,53677,"A page that shows and changes the settings (userConfig) of every Claude Code plugin on this computer, saved the way Claude Code saves them, and a check for one plugin."
+2026-12-07T08:29:56Z,metrics-book,0.1.0,,Apache-2.0,4609832,"The mb command for Metrics Book: projects, checks, secrets, templates and the local stack."
+2026-12-07T08:30:33Z,epochtune,0.0.1a0,,Apache-2.0,3049,EpochTune CLI & Python SDK — Verifiable Decentralized AI Batch & Fine-Tuning Compute Queue
+2026-12-07T08:30:54Z,hexasoft-po-translator,0.0.1,,,1996,"Name reserved. Internal Hexasoft package, not distributed on PyPI."
+2026-12-07T08:31:45Z,mace-er,0.1.0,Yicheng Chen,LGPL-3.0-or-later,710422,"Long-range electrostatics for MACE via nvalchemiops PME, as a plugin (not a fork)"
+2026-12-07T08:36:08Z,lsifw-kmeans,0.1.1,w2kme <w2kme@163.com>,Apache License 2.0,14348,"Inverse-Frequency-Weighted K-Means clustering, scikit-learn compatible; Author: LiZhenxian ; Email :w2kme@163.com;"
+2026-12-07T08:39:53Z,mobile-journeys,0.1.0,Mayuresh Raut,Apache-2.0,1176512,"Finds the user journeys of a mobile app from public information, then walks them in the real app with an AI agent and records what it saw."
+2026-12-07T08:40:26Z,onekeylib,0.1.0,OneKey,LGPL-3.0-only,144119,"OneKey hardware wallet Python library (Protocol V1 & V2, Bitcoin), derived from trezorlib"
+2026-12-07T08:50:50Z,charter-protocol,0.1.0,,Apache-2.0,385232,"Charter: protocol documents for multi-agent systems, a pure engine that runs them, a reference verifier, and Agent Interaction Language, which compiles to them"
+2026-12-07T08:52:27Z,nullvora-mcpshield,1.1.1rc4,Nullvora Inc.,Apache-2.0,248198,"Security scanner, hardening checker and runtime guard for Model Context Protocol (MCP) servers and AI-agent configurations."
+2026-12-07T08:52:36Z,scrapy-context-dev,0.1.0,Jerry Davis NDJANA MENGUE <davis@neftransit.net>,Apache-2.0,82382,Independent Scrapy 2.20+ Download Handler for Context.dev (keyless and authenticated)
+2026-12-07T08:54:20Z,tinderbox-runtime,0.1.0,,Apache-2.0,410214,"Tinderbox: a host with a durable log, actors for the roles and a knowledge base, for Charter protocols"
+2026-12-07T08:54:53Z,droidpath,2.4.0,Kirill Zaitsev,MIT,87124,Python SDK for DroidPath - sub-millisecond Shadow DOM Android control for AI agents over the Model Context Protocol
+2026-12-07T08:55:36Z,baitwire,0.4.0,Ömer Faruk Bahar,Apache-2.0,156520,"Security scanner for LLM applications: prompt injection, jailbreaks, system prompt leakage, data exfiltration and tool abuse, mapped to the OWASP Top 10 for LLM Applications."
+2026-12-07T08:55:36Z,threatoracle,0.1.0,,,13845,Real-time AWS Lambda threat detection — drop-in protection for your existing handlers
+2026-12-07T08:58:07Z,feishu-grading-mcp,0.1.0,,MIT,32144,受限飞书多维表格作业批改 MCP（单仓库通过 MCP_ROLE=student|teacher 环境变量分发，支持分项量规批改与批量上传）
+2026-12-07T08:58:14Z,wavememory,0.1.0,Igor Kriusov,Apache-2.0,58815,"O(1) directional holographic memory & Sleep-on-Overflow OpenAI proxy for local LLMs (LM Studio / Ollama) — 10 MB RAM, NumPy only"
+2026-12-07T08:58:48Z,flyai-agent-log,0.2.1,,MIT,53473,Post-quantum tools for Robinhood Chain: ML-DSA-65 signed trade logs for ERC-8004 agents (fly.ai validators) and fly.ai's Quantum Vault (WOTS one-time keys)
+2026-12-07T09:01:20Z,aiutils-runtime,0.4.1,Elidia Technology Pvt. Ltd.,Proprietary,1407498,"AIUtils Runtime — zero-code-change orchestration and safety layer for AI/ML programs across NVIDIA, AMD, Intel, Apple, and CPU."
+2026-12-07T09:02:52Z,shotmill,1.0.0,Shotmill contributors,GPL-3.0-or-later,2578281,"Offline screenshot, GIF and screen recorder for Windows"
+2026-12-07T09:03:27Z,soundshed,0.0.1,,Apache-2.0,10557,Open engine for environmental noise modelling (CRTN road traffic noise). Placeholder release: the engine is not yet published.
+2026-12-07T09:12:57Z,pare-mcp-proxy,0.1.0,,MIT,12193,Lightweight Python MCP proxy and @pare_tool middleware for paremcp.dev
+2026-12-07T09:13:31Z,stacfs,0.1.0,David Völgyes,BSD-3-Clause,567242,Mount STAC catalogs and APIs as a read-only FUSE filesystem
+2026-12-07T09:14:47Z,alf2c,0.1.0,LurkerWzc,"MIT License Copyright (c) 2026 LurkerWzc Permission is hereby granted, free of charge, to any perso…",4105510,Fortran to C++17 transpiler with bidirectional ABI compatibility
+2026-12-07T09:16:51Z,ndicapi-sim,0.1.0,,MIT,21365,Lightweight synthetic ndicapy data for offline tracker development
+2026-12-07T09:17:20Z,fornir,0.1.0,,Apache-2.0,10033,Offline .fnir IR builder and zero-dependency HTTP client for the Fornir pure-Rust LLM inference runtime.
+2026-12-07T09:20:53Z,pyconsent,0.1.0,Georgi Mammen Mullassery,Apache-2.0,68728,"Shared consent contract for the Mullassery MarTech stack: canonical record, strict validation, revision-ordered events and one evaluate() for every repo."
