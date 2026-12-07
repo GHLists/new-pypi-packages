@@ -1,0 +1,43 @@
+created_at,package,version,author,license,size,summary
+2026-12-07T05:21:51Z,localplayer,0.1.0,,MIT,50089,A local media library and player
+2026-12-07T05:26:42Z,integrated-ec,1.0.0,Younghyun Oh,MIT,12825466,Integrated effective connectivity (iEC) from regional time series
+2026-12-07T05:31:41Z,acugis-trident,0.1.0,AcuGIS,MIT,15649,Official Python client for the Trident by AcuGIS REST API
+2026-12-07T05:33:01Z,ai-visibility-checker,0.1.2,,MIT,41511,"Check whether ChatGPT, Claude, Gemini and Perplexity mention your brand. Free, open-source GEO / AI SEO tool."
+2026-12-07T05:33:57Z,replay-py,0.1.0,Lakshya <lakshya10171@gmail.com>,Apache-2.0,313449,"Local-first, privacy-focused production failure replay and regression test generation for Python"
+2026-12-07T05:38:41Z,repoduty,0.1.0,repoduty contributors <hello@repoduty.com>,Apache-2.0,111329,"Open-source incident management and on-call for your repos, pipelines and services. Free for your whole team."
+2026-12-07T05:40:20Z,voice-firewall-mcp,0.1.0,,Apache-2.0,65817,MCP server for the hosted Voice Firewall: read-only tools for coding agents.
+2026-12-07T05:42:57Z,aidong-jms-cli,0.1.17,,,196885,JumpServer 个人授权资产连接、文件传输与登录网关
+2026-12-07T05:46:13Z,zjunlp-orbit,0.2.1,,MIT,18726599,"Run, isolate and record experiments for coding agents"
+2026-12-07T05:46:29Z,boxfork,0.1.1,,Apache-2.0,102314,"Python SDK for boxfork: isolated CPU and GPU sandboxes for AI agents, on your own machines"
+2026-12-07T05:48:06Z,aimm-core,0.1.0,Bo Peng <ben.bob@gmail.com>,AGPL-3.0-or-later,385137,AI-rated alerts for marketplace listings
+2026-12-07T05:48:50Z,aimm-configure,0.1.0,Bo Peng <ben.bob@gmail.com>,AGPL-3.0-or-later,104532,A configure chat for AI Marketplace Monitor: edit a configuration with or without an AI
+2026-12-07T05:49:25Z,aimm-browser,0.1.0,Bo Peng <ben.bob@gmail.com>,AGPL-3.0-or-later,52114,A shared browser for the marketplaces of AI Marketplace Monitor that need one
+2026-12-07T05:52:33Z,shardly,0.1.0,James Gibbard,MIT,459275,"Run one MLX model on your Mac, or pipeline-sharded across two, and point coding agents at it"
+2026-12-07T05:54:53Z,aimm-webui,0.1.0,Bo Peng <ben.bob@gmail.com>,AGPL-3.0-or-later,567084,The web UI of AI Marketplace Monitor: `aimm webui`
+2026-12-07T05:55:35Z,aimm-mcp,0.1.0,Bo Peng <ben.bob@gmail.com>,AGPL-3.0-or-later,94194,"An MCP server for AI Marketplace Monitor: configure aimm, read what it found and control it from Claude Code, Codex or another MCP client"
+2026-12-07T05:55:53Z,model-switch-cli,0.8.2,Eric Teo,MIT,95544,Fetch models from one aggregated backend and switch Claude Code / Codex / Pi models locally
+2026-12-07T05:57:12Z,pyxis-harness-bun,1.4.4,Onenightcarnival,MIT,19780,"PyxisHarness's bun: the pinned release, downloaded from the npm registry and verified on first use"
+2026-12-07T05:57:14Z,flowcalc-mcp,1.0.0,,MIT,19436,"Zero-hallucination deterministic fluid, pump NPSHa, and industrial fan/duct sizing MCP server."
+2026-12-07T05:57:49Z,ttskit-multi-engine,1.1.4,dibbed <ali0.0kh1380@gmail.com>,,611082,"Multi-engine speech synthesis library, CLI, FastAPI service, and Telegram bot"
+2026-12-07T05:57:50Z,candler,0.1.0,AlBe-lang,MIT,172999,"Hold viral AI tools up to the light before you run them: collect, verify, and statically inspect AI techniques shared on short-form video."
+2026-12-07T05:59:00Z,citevet,1.0.0,Utsav Jain,MIT,816440,"Find invented and incorrect references in papers and .bib files, with evidence for every verdict."
+2026-12-07T06:01:40Z,awazira-pdf,1.0.0,,LicenseRef-Awazira-PDF,132393274,"Awazira.PDF from Python: a document builder, AXT templates, text extraction, forms, and editing and assembling documents, PDF/A, PDF/UA, e-invoices, encryption and signatures"
+2026-12-07T06:02:18Z,yt-preflight,0.1.0,,MIT,34955,"Pre-upload linter for YouTube videos and Shorts: file checks (length, 9:16, loudness) and metadata rules (title, tags, kids and synthetic flags, scheduling). CLI, MCP server and Claude Code skill."
+2026-12-07T06:04:29Z,ucitem,0.1.0,UCITEM,MIT,33495,Python SDK for the UCITEM payments API (sync and async)
+2026-12-07T06:06:31Z,langchain-variantgate,0.1.0,,MIT,17241,LangChain middleware that asks a person in VariantGate before an agent's tool call runs.
+2026-12-07T06:07:50Z,dlpreflight,0.2.0,DLPreflight Contributors,MIT,107991,"Preflight checks and runtime diagnostics for deep learning — catch dataset leakage, OOM, and silent training bugs before burning GPU hours."
+2026-12-07T06:09:09Z,nsodescriptor,0.0.0,,,63933,The nsodescriptor is a library for computing molecular descriptors with norm and statistical operations (NSO).
+2026-12-07T06:10:06Z,owniq,0.1.0,PanScience Innovations,MIT,42134,"Python SDK for OwnIQ: one OpenAI-compatible API for Gemini, AWS Bedrock, Sarvam and more."
+2026-12-07T06:10:38Z,rose-eng,0.1.0,Th!rtexe <Thirtexe@gmail.com>,MIT,23782873,A fast logic gate engine powered by Rust
+2026-12-07T06:12:21Z,aimm-openai,0.1.0,Bo Peng <ben.bob@gmail.com>,AGPL-3.0-or-later,46522,"OpenAI and OpenAI-compatible AI services (DeepSeek, Gemini) for AI Marketplace Monitor"
+2026-12-07T06:12:56Z,aimm-anthropic,0.1.0,Bo Peng <ben.bob@gmail.com>,AGPL-3.0-or-later,45271,Anthropic's Claude for AI Marketplace Monitor
+2026-12-07T06:13:33Z,aimm-ollama,0.1.0,Bo Peng <ben.bob@gmail.com>,AGPL-3.0-or-later,50957,"Ollama, AI models on your own computer, for AI Marketplace Monitor"
+2026-12-07T06:14:26Z,fastrdf-lts,0.32.1,Magnus Bakken <magnus@data-treehouse.com>,BUSL-1.1 AND Apache-2.0,204051910,Dataframe-based interactive knowledge graph construction
+2026-12-07T06:15:40Z,dutymeter,1.0.0,DutyMeter Trade Intelligence,"MIT License Copyright (c) 2026 DutyMeter Permission is hereby granted, free of charge, to any perso…",58847,"Zero-dependency 2026-2027 cross-border landed cost, import duty, VAT/JCT, US Section 321 repeal & EU EUR 3 flat duty calculator CLI and Python library"
+2026-12-07T06:17:02Z,cyrene,0.3.0,zfeny,MIT,218985,"Lightweight, zero-dependency, local-first, cross-harness memory engine for AI agents"
+2026-12-07T06:17:22Z,incishield,1.0.0,INCIShield Cosmetic Regulatory Intelligence,"MIT License Copyright (c) 2026 INCIShield Permission is hereby granted, free of charge, to any pers…",73075,Zero-dependency EU Regulation (EU) 2023/1545 Annex III 82 Fragrance Allergens Compliance CLI and Python library
+2026-12-07T06:17:23Z,cragate,1.0.0,CRAGate EU Cyber Resilience Engineering,"MIT License Copyright (c) 2026 CRAGate Permission is hereby granted, free of charge, to any person…",54413,"Zero-dependency EU Cyber Resilience Act (Regulation (EU) 2024/2847) CycloneDX SBOM Vulnerability Scanner, OpenVEX v0.2.0 Generator & Article 14 ENISA 24h/72h/14d Deadline CLI"
+2026-12-07T06:18:49Z,aimm-ai-subscription,0.1.0,Bo Peng <ben.bob@gmail.com>,AGPL-3.0-or-later,59699,"AI command-line tools signed in with a subscription, such as Claude Code, for AI Marketplace Monitor"
+2026-12-07T06:19:25Z,aimm-ntfy,0.1.0,Bo Peng <ben.bob@gmail.com>,AGPL-3.0-or-later,55778,ntfy notifications for AI Marketplace Monitor
+2026-12-07T06:19:47Z,telegram-voice-streamer,0.1.0,Ali Khalili,MIT,1350959,Self-hosted Telegram audio and video streaming bot
+2026-12-07T06:20:01Z,aimm-email,0.1.0,Bo Peng <ben.bob@gmail.com>,AGPL-3.0-or-later,81496,Email notifications (SMTP and Gmail) for AI Marketplace Monitor

@@ -8,54 +8,53 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 05:21 UTC
+## Latest list — 2026-12-07 06:21 UTC
 
-New packages created between 2026-12-07 04:19 UTC and 2026-12-07 05:21 UTC.
+New packages created between 2026-12-07 05:21 UTC and 2026-12-07 06:21 UTC.
 
-[Full CSV](data/new-packages-2026-12-07T05-21-01-369881Z.csv)
+[Full CSV](data/new-packages-2026-12-07T06-21-07-563027Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-12-07 04:19:57 | [thinglarp](https://pypi.org/project/thinglarp/) | 0.1.0 |  | 3.4 MB | Python client library for the ThingLarp IoT platform (REST, Async, MQTT, TalkBa… |
-| 2026-12-07 04:23:19 | [memxray](https://pypi.org/project/memxray/) | 0.3.0 | Mayank | 119.3 kB | Check the health and trustworthiness of AI agent memory stored in Redis or Post… |
-| 2026-12-07 04:24:33 | [mountainash-settings](https://pypi.org/project/mountainash-settings/) | 0.1.0 | Nathaniel Ramm <nathaniel.ram… | 177.3 kB | Mountain Ash - Settings |
-| 2026-12-07 04:27:11 | [mountainash-auth-client](https://pypi.org/project/mountainash-auth-client/) | 0.1.0 | Nathaniel Ramm <nathaniel.ram… | 102.7 kB | Client-side authentication for the mountainash ecosystem |
-| 2026-12-07 04:30:05 | [mountainash-data](https://pypi.org/project/mountainash-data/) | 0.1.0 | Nathaniel Ramm <nathaniel.ram… | 198.9 kB | Mountain Ash - Data |
-| 2026-12-07 04:33:09 | [qc815-rekor-monitor](https://pypi.org/project/qc815-rekor-monitor/) | 0.1.0 | Qianxi Chen | 7.4 kB | A CLI for verifying Rekor inclusion and consistency proofs |
-| 2026-12-07 04:36:38 | [clearance-gate](https://pypi.org/project/clearance-gate/) | 0.1.1 | Poojan Patel <ppatel17@bingha… | 589.6 kB | Certified autonomy gate for LLM agent tool calls: per-role finite-sample error… |
-| 2026-12-07 04:39:07 | [keyledger](https://pypi.org/project/keyledger/) | 0.1.1 | William Lewis <franklinlewis0… | 105.8 kB | Post-quantum readiness inventory for SSH keys, GPG keys and X.509 certificates |
-| 2026-12-07 04:41:56 | [mountainash-transport](https://pypi.org/project/mountainash-transport/) | 0.1.0 | Nathaniel Ramm <nathaniel.ram… | 319.4 kB | Mountain Ash - Transport — unified storage and messaging operations |
-| 2026-12-07 04:42:44 | [snupenn](https://pypi.org/project/snupenn/) | 1.0.0 |  | 184.1 kB | Bayesian reverberation mapping and model selection using nested sampling |
-| 2026-12-07 04:44:08 | [ai-agent-debugger-sdk](https://pypi.org/project/ai-agent-debugger-sdk/) | 0.1.0 | Govind Charpe | 57.8 kB | Python SDK for the AI Agent Execution Debugging & Trace Analysis Platform |
-| 2026-12-07 04:45:02 | [aiaui-provider-sdk](https://pypi.org/project/aiaui-provider-sdk/) | 0.1.1 |  | 30.8 kB | Python SDK for building outbound WebSocket providers for AIA UI. |
-| 2026-12-07 04:47:34 | [langchain-deploy](https://pypi.org/project/langchain-deploy/) | 0.1.0 | DEPLOY <hello@deploy.report> | 10.1 kB | LangChain tools for DEPLOY, the public registry of Physical AI (robots, robotax… |
-| 2026-12-07 04:48:20 | [till-django](https://pypi.org/project/till-django/) | 0.1.0 | Joe Gaudet <joe@joegaudet.com> | 20.9 kB | Till for Django: the boot check of the typed env, the browser config tag and th… |
-| 2026-12-07 04:48:31 | [rastro-engine](https://pypi.org/project/rastro-engine/) | 1.2.0 | Rastro contributors | 3.0 MB | Rastro: AI writes the scraper once, recipes keep it running. |
-| 2026-12-07 04:49:10 | [llama-index-tools-deploy](https://pypi.org/project/llama-index-tools-deploy/) | 0.1.0 | DEPLOY <hello@deploy.report> | 8.0 kB | LlamaIndex tool spec for DEPLOY, the public registry of Physical AI (robots, ro… |
-| 2026-12-07 04:49:11 | [mountainash-files](https://pypi.org/project/mountainash-files/) | 0.1.0 | Nathaniel Ramm <nathaniel.ram… | 179.6 kB | Mountain Ash - Files — Composable file operations with format detection and par… |
-| 2026-12-07 04:50:08 | [edgicode-mate-ai](https://pypi.org/project/edgicode-mate-ai/) | 0.1.0 | Edgicode <support@edgicode.co… | 13.7 kB | Python SDK for Edgicode Mate AI Platform |
-| 2026-12-07 04:50:40 | [docquire](https://pypi.org/project/docquire/) | 0.0.1 | Junaid Iqbal | 3.5 kB | Placeholder for DocQuire by Byterive. Not yet released. |
-| 2026-12-07 04:50:48 | [pepperx](https://pypi.org/project/pepperx/) | 0.2.0 | Joel Christner | 174.5 kB | Client SDK for PepperX, a high-performance key-value store with rich metadata. |
-| 2026-12-07 04:50:58 | [owui](https://pypi.org/project/owui/) | 0.1.1 |  | 3.4 kB | A planned command-line client for Open WebUI files, tools, skills, tasks, and k… |
-| 2026-12-07 04:53:09 | [plex-triage-mcp](https://pypi.org/project/plex-triage-mcp/) | 0.2.0 | Chris Sommers <chris.sommers@… | 156.2 kB | MCP server and CLI for triaging movie & TV lists against a local Plex server an… |
-| 2026-12-07 04:53:19 | [devharbor](https://pypi.org/project/devharbor/) | 0.0.1 | Junaid Iqbal | 3.5 kB | Placeholder for DevHarbor by Byterive. Not yet released. |
-| 2026-12-07 04:53:32 | [pandas-dataglance](https://pypi.org/project/pandas-dataglance/) | 0.1.0 | Anmol Adhikari <anmoladhikari… | 60.6 kB | See all of a pandas DataFrame, not just head() and tail(): describe() for every… |
-| 2026-12-07 04:54:14 | [locamask](https://pypi.org/project/locamask/) | 0.24.0 | King Jethro | 95.7 kB | Locally mask/toggle your reported location (CLI + browser extension). Education… |
-| 2026-12-07 04:54:47 | [dmrs](https://pypi.org/project/dmrs/) | 0.0.0a1 | Tim Hatch <tim@timhatch.com> | 1.4 kB | coming soon |
-| 2026-12-07 04:58:45 | [mountainash](https://pypi.org/project/mountainash/) | 0.1.0 | Nathaniel Ramm <nathaniel.ram… | 2.2 MB | Unified cross-backend DataFrame expressions, relations, and schema management |
-| 2026-12-07 05:01:54 | [tldextract-rs](https://pypi.org/project/tldextract-rs/) | 0.1.0 | Aritro Saha <aritrosaha2025@g… | 3.9 MB | Blazing-fast, zero-dependency Rust drop-in replacement for tldextract. Extract… |
-| 2026-12-07 05:02:29 | [connekt-hub](https://pypi.org/project/connekt-hub/) | 0.3.0 |  | 12.3 MB | Run a Connekt Hub in a Python app and exchange messages and files with connecte… |
-| 2026-12-07 05:03:49 | [velumos](https://pypi.org/project/velumos/) | 0.1.0 | Lumantir <contact@lumantir.co… | 36.6 kB | Mask, compute, return: use AI on sensitive tables without sending identities. |
-| 2026-12-07 05:04:54 | [impulsemail](https://pypi.org/project/impulsemail/) | 0.1.0 | "Practical Objects, LLC dba I… | 19.4 kB | Official zero-dependency Python 3.9+ SDK for the ImpulseMail HTTP API and signe… |
-| 2026-12-07 05:07:03 | [indexone](https://pypi.org/project/indexone/) | 0.1.0 | Index One Limited | 235.6 kB | Python SDK for the Index One REST API: build, backtest and run custom indices. |
-| 2026-12-07 05:07:47 | [segpull-ui](https://pypi.org/project/segpull-ui/) | 0.1.0 | segpull contributors | 59.4 kB | Web and Qt user interfaces for the segpull downloader. |
-| 2026-12-07 05:08:51 | [selective-predict](https://pypi.org/project/selective-predict/) | 0.1.0 | Rahil Parikh | 16.7 kB | Uncertainty quantification for any model: MC dropout, deep ensembles, referral… |
-| 2026-12-07 05:08:52 | [leakage-check](https://pypi.org/project/leakage-check/) | 0.1.0 | Rahil Parikh | 15.9 kB | Find train/test data leakage (shared patients, users, drives, near-duplicates)… |
-| 2026-12-07 05:10:35 | [capistrum](https://pypi.org/project/capistrum/) | 0.1.0 | Lumantir <contact@lumantir.co… | 67.1 kB | A permission firewall between an AI agent and its MCP tools: a written power of… |
-| 2026-12-07 05:12:18 | [yhwach](https://pypi.org/project/yhwach/) | 0.1.0 |  | 175.2 kB | Sandboxed self-correcting CLI coding agent, task-aware OpenRouter router, and M… |
-| 2026-12-07 05:12:28 | [code-tograph](https://pypi.org/project/code-tograph/) | 0.1.0 | GavinTu | 88.2 kB | C++/GLSL call graph from the compiler, written as an Obsidian vault with call a… |
-| 2026-12-07 05:12:50 | [probum](https://pypi.org/project/probum/) | 0.1.0 | Lumantir <contact@lumantir.co… | 81.4 kB | A verifiable receipt for every AI answer used in a decision: signed, chained, c… |
-| 2026-12-07 05:13:09 | [apimart-mcp](https://pypi.org/project/apimart-mcp/) | 0.1.0 | APIMart <wangsan@apimart.ai> | 15.2 kB | MCP server for APIMart: generate images and videos from Claude, Cursor and othe… |
-| 2026-12-07 05:13:50 | [axi-runtime](https://pypi.org/project/axi-runtime/) | 0.1.0 |  | 1.3 MB | AXI: a host-side layer that holds the exact state outside the model's chat. Arc… |
-| 2026-12-07 05:14:50 | [archivum-ai](https://pypi.org/project/archivum-ai/) | 0.1.0 | Lumantir <contact@lumantir.co… | 91.5 kB | The institution's memory for AI: house rules, glossary, examples, corrections a… |
-| 2026-12-07 05:16:39 | [orno](https://pypi.org/project/orno/) | 2.2.0 |  | 22.4 MB | Run Orno pipelines from Python |
+| 2026-12-07 05:21:51 | [localplayer](https://pypi.org/project/localplayer/) | 0.1.0 |  | 50.1 kB | A local media library and player |
+| 2026-12-07 05:26:42 | [integrated-ec](https://pypi.org/project/integrated-ec/) | 1.0.0 | Younghyun Oh | 12.8 MB | Integrated effective connectivity (iEC) from regional time series |
+| 2026-12-07 05:31:41 | [acugis-trident](https://pypi.org/project/acugis-trident/) | 0.1.0 | AcuGIS | 15.6 kB | Official Python client for the Trident by AcuGIS REST API |
+| 2026-12-07 05:33:01 | [ai-visibility-checker](https://pypi.org/project/ai-visibility-checker/) | 0.1.2 |  | 41.5 kB | Check whether ChatGPT, Claude, Gemini and Perplexity mention your brand. Free,… |
+| 2026-12-07 05:33:57 | [replay-py](https://pypi.org/project/replay-py/) | 0.1.0 | Lakshya <lakshya10171@gmail.c… | 313.4 kB | Local-first, privacy-focused production failure replay and regression test gene… |
+| 2026-12-07 05:38:41 | [repoduty](https://pypi.org/project/repoduty/) | 0.1.0 | repoduty contributors <hello@… | 111.3 kB | Open-source incident management and on-call for your repos, pipelines and servi… |
+| 2026-12-07 05:40:20 | [voice-firewall-mcp](https://pypi.org/project/voice-firewall-mcp/) | 0.1.0 |  | 65.8 kB | MCP server for the hosted Voice Firewall: read-only tools for coding agents. |
+| 2026-12-07 05:42:57 | [aidong-jms-cli](https://pypi.org/project/aidong-jms-cli/) | 0.1.17 |  | 196.9 kB | JumpServer 个人授权资产连接、文件传输与登录网关 |
+| 2026-12-07 05:46:13 | [zjunlp-orbit](https://pypi.org/project/zjunlp-orbit/) | 0.2.1 |  | 18.7 MB | Run, isolate and record experiments for coding agents |
+| 2026-12-07 05:46:29 | [boxfork](https://pypi.org/project/boxfork/) | 0.1.1 |  | 102.3 kB | Python SDK for boxfork: isolated CPU and GPU sandboxes for AI agents, on your o… |
+| 2026-12-07 05:48:06 | [aimm-core](https://pypi.org/project/aimm-core/) | 0.1.0 | Bo Peng <ben.bob@gmail.com> | 385.1 kB | AI-rated alerts for marketplace listings |
+| 2026-12-07 05:48:50 | [aimm-configure](https://pypi.org/project/aimm-configure/) | 0.1.0 | Bo Peng <ben.bob@gmail.com> | 104.5 kB | A configure chat for AI Marketplace Monitor: edit a configuration with or witho… |
+| 2026-12-07 05:49:25 | [aimm-browser](https://pypi.org/project/aimm-browser/) | 0.1.0 | Bo Peng <ben.bob@gmail.com> | 52.1 kB | A shared browser for the marketplaces of AI Marketplace Monitor that need one |
+| 2026-12-07 05:52:33 | [shardly](https://pypi.org/project/shardly/) | 0.1.0 | James Gibbard | 459.3 kB | Run one MLX model on your Mac, or pipeline-sharded across two, and point coding… |
+| 2026-12-07 05:54:53 | [aimm-webui](https://pypi.org/project/aimm-webui/) | 0.1.0 | Bo Peng <ben.bob@gmail.com> | 567.1 kB | The web UI of AI Marketplace Monitor: `aimm webui` |
+| 2026-12-07 05:55:35 | [aimm-mcp](https://pypi.org/project/aimm-mcp/) | 0.1.0 | Bo Peng <ben.bob@gmail.com> | 94.2 kB | An MCP server for AI Marketplace Monitor: configure aimm, read what it found an… |
+| 2026-12-07 05:55:53 | [model-switch-cli](https://pypi.org/project/model-switch-cli/) | 0.8.2 | Eric Teo | 95.5 kB | Fetch models from one aggregated backend and switch Claude Code / Codex / Pi mo… |
+| 2026-12-07 05:57:12 | [pyxis-harness-bun](https://pypi.org/project/pyxis-harness-bun/) | 1.4.4 | Onenightcarnival | 19.8 kB | PyxisHarness's bun: the pinned release, downloaded from the npm registry and ve… |
+| 2026-12-07 05:57:14 | [flowcalc-mcp](https://pypi.org/project/flowcalc-mcp/) | 1.0.0 |  | 19.4 kB | Zero-hallucination deterministic fluid, pump NPSHa, and industrial fan/duct siz… |
+| 2026-12-07 05:57:49 | [ttskit-multi-engine](https://pypi.org/project/ttskit-multi-engine/) | 1.1.4 | dibbed <ali0.0kh1380@gmail.co… | 611.1 kB | Multi-engine speech synthesis library, CLI, FastAPI service, and Telegram bot |
+| 2026-12-07 05:57:50 | [candler](https://pypi.org/project/candler/) | 0.1.0 | AlBe-lang | 173.0 kB | Hold viral AI tools up to the light before you run them: collect, verify, and s… |
+| 2026-12-07 05:59:00 | [citevet](https://pypi.org/project/citevet/) | 1.0.0 | Utsav Jain | 816.4 kB | Find invented and incorrect references in papers and .bib files, with evidence… |
+| 2026-12-07 06:01:40 | [awazira-pdf](https://pypi.org/project/awazira-pdf/) | 1.0.0 |  | 132.4 MB | Awazira.PDF from Python: a document builder, AXT templates, text extraction, fo… |
+| 2026-12-07 06:02:18 | [yt-preflight](https://pypi.org/project/yt-preflight/) | 0.1.0 |  | 35.0 kB | Pre-upload linter for YouTube videos and Shorts: file checks (length, 9:16, lou… |
+| 2026-12-07 06:04:29 | [ucitem](https://pypi.org/project/ucitem/) | 0.1.0 | UCITEM | 33.5 kB | Python SDK for the UCITEM payments API (sync and async) |
+| 2026-12-07 06:06:31 | [langchain-variantgate](https://pypi.org/project/langchain-variantgate/) | 0.1.0 |  | 17.2 kB | LangChain middleware that asks a person in VariantGate before an agent's tool c… |
+| 2026-12-07 06:07:50 | [dlpreflight](https://pypi.org/project/dlpreflight/) | 0.2.0 | DLPreflight Contributors | 108.0 kB | Preflight checks and runtime diagnostics for deep learning — catch dataset leak… |
+| 2026-12-07 06:09:09 | [nsodescriptor](https://pypi.org/project/nsodescriptor/) | 0.0.0 |  | 63.9 kB | The nsodescriptor is a library for computing molecular descriptors with norm an… |
+| 2026-12-07 06:10:06 | [owniq](https://pypi.org/project/owniq/) | 0.1.0 | PanScience Innovations | 42.1 kB | Python SDK for OwnIQ: one OpenAI-compatible API for Gemini, AWS Bedrock, Sarvam… |
+| 2026-12-07 06:10:38 | [rose-eng](https://pypi.org/project/rose-eng/) | 0.1.0 | Th!rtexe <Thirtexe@gmail.com> | 23.8 MB | A fast logic gate engine powered by Rust |
+| 2026-12-07 06:12:21 | [aimm-openai](https://pypi.org/project/aimm-openai/) | 0.1.0 | Bo Peng <ben.bob@gmail.com> | 46.5 kB | OpenAI and OpenAI-compatible AI services (DeepSeek, Gemini) for AI Marketplace… |
+| 2026-12-07 06:12:56 | [aimm-anthropic](https://pypi.org/project/aimm-anthropic/) | 0.1.0 | Bo Peng <ben.bob@gmail.com> | 45.3 kB | Anthropic's Claude for AI Marketplace Monitor |
+| 2026-12-07 06:13:33 | [aimm-ollama](https://pypi.org/project/aimm-ollama/) | 0.1.0 | Bo Peng <ben.bob@gmail.com> | 51.0 kB | Ollama, AI models on your own computer, for AI Marketplace Monitor |
+| 2026-12-07 06:14:26 | [fastrdf-lts](https://pypi.org/project/fastrdf-lts/) | 0.32.1 | Magnus Bakken <magnus@data-tr… | 204.1 MB | Dataframe-based interactive knowledge graph construction |
+| 2026-12-07 06:15:40 | [dutymeter](https://pypi.org/project/dutymeter/) | 1.0.0 | DutyMeter Trade Intelligence | 58.8 kB | Zero-dependency 2026-2027 cross-border landed cost, import duty, VAT/JCT, US Se… |
+| 2026-12-07 06:17:02 | [cyrene](https://pypi.org/project/cyrene/) | 0.3.0 | zfeny | 219.0 kB | Lightweight, zero-dependency, local-first, cross-harness memory engine for AI a… |
+| 2026-12-07 06:17:22 | [incishield](https://pypi.org/project/incishield/) | 1.0.0 | INCIShield Cosmetic Regulator… | 73.1 kB | Zero-dependency EU Regulation (EU) 2023/1545 Annex III 82 Fragrance Allergens C… |
+| 2026-12-07 06:17:23 | [cragate](https://pypi.org/project/cragate/) | 1.0.0 | CRAGate EU Cyber Resilience E… | 54.4 kB | Zero-dependency EU Cyber Resilience Act (Regulation (EU) 2024/2847) CycloneDX S… |
+| 2026-12-07 06:18:49 | [aimm-ai-subscription](https://pypi.org/project/aimm-ai-subscription/) | 0.1.0 | Bo Peng <ben.bob@gmail.com> | 59.7 kB | AI command-line tools signed in with a subscription, such as Claude Code, for A… |
+| 2026-12-07 06:19:25 | [aimm-ntfy](https://pypi.org/project/aimm-ntfy/) | 0.1.0 | Bo Peng <ben.bob@gmail.com> | 55.8 kB | ntfy notifications for AI Marketplace Monitor |
+| 2026-12-07 06:19:47 | [telegram-voice-streamer](https://pypi.org/project/telegram-voice-streamer/) | 0.1.0 | Ali Khalili | 1.4 MB | Self-hosted Telegram audio and video streaming bot |
+| 2026-12-07 06:20:01 | [aimm-email](https://pypi.org/project/aimm-email/) | 0.1.0 | Bo Peng <ben.bob@gmail.com> | 81.5 kB | Email notifications (SMTP and Gmail) for AI Marketplace Monitor |
