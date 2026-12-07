@@ -1,34 +1,20 @@
 {
   "list": {
-    "count": 109,
-    "from": "2026-12-07T18:19:20.79646Z",
-    "path": "data/new-packages-2026-12-07T20-20-53-544157Z.csv",
-    "to": "2026-12-07T20:20:53.544157Z"
+    "count": 50,
+    "from": "2026-12-07T20:20:53.544157Z",
+    "path": "data/new-packages-2026-12-07T21-20-36-081862Z.csv",
+    "to": "2026-12-07T21:20:36.081862Z"
   },
   "pending": [
     {
-      "attempts": 4,
-      "created_at": "2026-12-07T15:52:50Z",
-      "package": "comparetext",
-      "since": "2026-12-07T15:18:35.735011Z",
-      "version": null
+      "attempts": 1,
+      "created_at": "2026-12-07T21:20:06Z",
+      "package": "docker-baseline-auditor",
+      "since": "2026-12-07T20:20:53.544157Z",
+      "version": "1.4.0"
     },
     {
-      "attempts": 4,
-      "created_at": "2026-12-07T15:39:55Z",
-      "package": "django-kiosk",
-      "since": "2026-12-07T15:18:35.735011Z",
-      "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-07T16:05:03Z",
-      "package": "energnn-feature-store",
-      "since": "2026-12-07T15:18:35.735011Z",
-      "version": null
-    },
-    {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-07T18:17:51Z",
       "package": "google-cloud-universalledger",
       "since": "2026-12-07T17:18:34.677497Z",
@@ -36,20 +22,27 @@
     },
     {
       "attempts": 1,
+      "created_at": "2026-12-07T21:20:09Z",
+      "package": "http-header-auditor",
+      "since": "2026-12-07T20:20:53.544157Z",
+      "version": "2.0.0"
+    },
+    {
+      "attempts": 2,
       "created_at": "2026-12-07T18:22:56Z",
       "package": "open-vibeguard",
       "since": "2026-12-07T18:19:20.79646Z",
       "version": "0.1.0"
     },
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-07T17:12:01Z",
       "package": "ovpointcloud",
       "since": "2026-12-07T16:20:48.107401Z",
       "version": null
     }
   ],
-  "serial": 44742388,
+  "serial": 44745585,
   "source_truncated": false,
-  "window": "2026-12-07T20:20:53.544157Z"
+  "window": "2026-12-07T21:20:36.081862Z"
 }
