@@ -1,0 +1,39 @@
+created_at,package,version,author,license,size,summary
+2026-12-07T07:23:42Z,datasentry-ml,0.3.0,,MIT,17031,Dataset quality auditing toolkit for machine learning
+2026-12-07T07:23:43Z,modelos-designer,0.1.1,,MIT,3981650,
+2026-12-07T07:26:08Z,pi-computer-use-py,1.4.0,zy1233 <zy1233@users.noreply.github.com>,MIT,60944,Cross-platform background computer use extension powered by cua-driver for pi-python
+2026-12-07T07:27:12Z,vaultos,1.10.1,Mohammed Danish Amber,GPL-3.0-only,154134,Terminal UI and web dashboard for managing LinuxServer.io webtop desktop containers
+2026-12-07T07:27:58Z,omega-decision,0.1.0,元极恒一 (tanbopiao),MIT,9408,Decision MCP: weighted multi-option adjudication with immutable audit trail. Pure stdlib.
+2026-12-07T07:28:06Z,ade-doctor,0.1.0,Ian Isaacson,MIT,53484,Find Apple devices that will fail zero-touch enrollment by cross-checking Apple Business against your MDM
+2026-12-07T07:28:30Z,python-to-kubernetes-framework,1.0.0,Andrey Alscher,Apache-2.0,1583411,"Python workflow execution, application-aware Kubernetes cluster provisioning and task placement, and hybrid reactive autoscaling"
+2026-12-07T07:29:59Z,xxzl-deepseek-harness-runtime-bin,0.2.3a5,XXZL,MIT,99604314,Bundled runtime for the XXZL DeepSeek Harness Python SDK
+2026-12-07T07:30:31Z,xxzl-deepseek-harness-sdk,0.2.3a5,XXZL,MIT,27003,XXZL fork of the DeepSeek Harness Python SDK
+2026-12-07T07:41:03Z,mcpshelf,1.3.1,RitualDev Lab <developer@ritualdev.in>,Apache-2.0,11409,Official Python client & MCP Server for MCPShelf (mcp.ritualdev.in) - Discover & audit 400+ Model Context Protocol servers and 570+ DevShelf tools
+2026-12-07T07:41:20Z,hermaily,0.1.0,David Marín Carreño,MIT,51580,"Official Python client for Hermaily, EU-hosted transactional email: send through the API and verify webhooks."
+2026-12-07T07:42:14Z,barahai,0.4.0,SilverUmer21,MIT,2497472,"Barah Goti (12 Beads): a fast rules engine, search bots and a Gymnasium environment for reinforcement learning"
+2026-12-07T07:43:19Z,relatom-kit,3.8.1,"""Yi (Yenoch) Qin"" <yenochqin@hotmail.com>",GPL-3.0-only,250109,"Stable data I/O, processing, and plotting for GRASP calculations"
+2026-12-07T07:44:05Z,tidaltolabs-markdown-echarts,0.1.0,TidaltoLabs,Apache-2.0,72562,"Safe, verifiable ECharts YAML fence parser and AI tool builder for Python with i18n support."
+2026-12-07T07:44:09Z,pyeasycontrols,0.1.0,,LicenseRef-BUSL-1.1,68608,Async Python library for Helios KWL ventilation units with easyControls 2.x controllers (Modbus-TCP).
+2026-12-07T07:44:15Z,tidaltolabs-markdown-mermaid,0.1.0,TidaltoLabs,Apache-2.0,41530,"Safe, verifiable Mermaid diagram sanitizer, auto-quoter, and AI tool builder for Python with i18n support."
+2026-12-07T07:46:42Z,a-shot,0.1.0,Martin <1074185283@qq.com>,MIT,35742,"A lightweight, agent-friendly screenshot tool with global hotkey and CLI"
+2026-12-07T07:51:00Z,uk-statutory-rag,0.1.0,Abdul Rehman <309017486+studioarh@users.noreply.github.com>,MIT,39563,"Deterministic UK FCA statutory citation graph parser, layout-aware multi-page PDF/HTML table stitcher, temporal lookback parser, and verbatim citation verifier for RAG pipelines."
+2026-12-07T07:55:23Z,xloid-sdk,0.1.0,Xloid <developers@xloid.com>,MIT,14448,Official Python SDK for Login with Xloid (OIDC + PKCE) and Xloid Public APIs
+2026-12-07T07:55:35Z,ucan-lin,0.1.0,ucan,MIT,69549,Local Interconnect Network (LIN) support for python
+2026-12-07T07:56:23Z,watchreel,0.5.0,Danil Chevgan,MIT,588954,"Turn a video link or file into structured JSON for LLMs and agents: honest speech, language, on-screen text, key frames, metadata."
+2026-12-07T08:03:35Z,x402verify,0.1.0,x402 Verify,MIT,17518,Check an x402 payment requirement against independent observers before your agent pays.
+2026-12-07T08:03:57Z,pgflowrs,0.2.0,Nguyen Duc Tuan,MIT,2655814,"A fast PostgreSQL engine for Python: a PEP 249 DBAPI driver, a SQLAlchemy dialect, and a raw-SQL batch engine over one Rust cdylib"
+2026-12-07T08:07:01Z,openlab-code,0.0.1,Lukas Winklhofer <winkllu@web.de>,GPL-3.0-or-later,27142,"OpenLab Code – early-stage project, under active development"
+2026-12-07T08:07:47Z,coinlore-crypto-api,1.0.0,CoinLore <contact@coinlore.com>,MIT,34684,"Free cryptocurrency API for Python. Live crypto prices, historical OHLCV, market data, technical analysis, forecasts and exchange data. No API key required."
+2026-12-07T08:07:54Z,fencelog,0.6.0,,Apache-2.0,19708329,"Append-only logs in an object storage bucket, with one fenced writer and any number of readers."
+2026-12-07T08:09:25Z,pangloss-cli,0.1.0,Richard Hadden,MIT,64549,The pangloss command line
+2026-12-07T08:09:28Z,pangloss-cypher,0.1.0,Richard Hadden,MIT,355686,"What the Cypher backends of Pangloss (Memgraph, Neo4j) share: the storage format, and the queries that are the same on both"
+2026-12-07T08:09:31Z,pangloss-testing,0.1.0,Richard Hadden,MIT,803102,"Fixtures for tests that need a live Pangloss database, on whichever backend is under test"
+2026-12-07T08:09:35Z,pangloss-admin,0.1.0,Richard Hadden,MIT,39139,"Optional admin page for Pangloss, and long-running jobs that installed apps declare"
+2026-12-07T08:12:21Z,relatom-csf,4.3.1,"""Yi (Yenoch) Qin"" <yenochqin@hotmail.com>",MIT,27706869,Rust-powered Python library for converting atomic-physics CSF data to Parquet and generating ML-ready descriptors
+2026-12-07T08:14:19Z,nexrade,0.3.7,vuongphu <contact@nexrade.com>,MIT,2926648,"Multi-exchange crypto trading SDK with built-in technical indicators — spot markets, futures, data providers, cross-exchange utilities"
+2026-12-07T08:14:59Z,langchain-atmorouter,0.1.0,AtmoRouter <admin@atmorouter.dev>,MIT,15864,LangChain integration for AtmoRouter: ChatAtmoRouter chat model for the AtmoRouter OpenAI-compatible API.
+2026-12-07T08:15:37Z,spawnflow,0.1.0,Shyam Sudhakaran <shyamsnair@protonmail.com>,MIT,29121331,Bash-native graph runtime for self-replicating coding agents.
+2026-12-07T08:16:57Z,ssrr-midi,0.1.0,Luke Yi,MIT,61597,Self-Similarity Repetition Rate: how much of a performance-MIDI piece repeats earlier material
+2026-12-07T08:17:42Z,quanter-sdk,0.2.0,,,10490,Python SDK for the Quanter quantum platform (quanter.in)
+2026-12-07T08:19:10Z,tokenspeed-kernel-ppu,0.0.1,LightSeek Foundation <contact@lightseek.org>,MIT,4898,Reserved placeholder for future TokenSpeed PPU kernel support.
+2026-12-07T08:19:11Z,tokenspeed-kernel-tpu,0.0.1,LightSeek Foundation <contact@lightseek.org>,MIT,4905,Reserved placeholder for future TokenSpeed TPU kernel support.
