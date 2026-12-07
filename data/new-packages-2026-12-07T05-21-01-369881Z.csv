@@ -1,0 +1,44 @@
+created_at,package,version,author,license,size,summary
+2026-12-07T04:19:57Z,thinglarp,0.1.0,,MIT,3400158,"Python client library for the ThingLarp IoT platform (REST, Async, MQTT, TalkBack, Alerts, ThingHTTP)"
+2026-12-07T04:23:19Z,memxray,0.3.0,Mayank,Apache-2.0,119337,Check the health and trustworthiness of AI agent memory stored in Redis or Postgres. Read-only.
+2026-12-07T04:24:33Z,mountainash-settings,0.1.0,Nathaniel Ramm <nathaniel.ramm@discretedatascience.com>,Apache-2.0,177304,Mountain Ash - Settings
+2026-12-07T04:27:11Z,mountainash-auth-client,0.1.0,Nathaniel Ramm <nathaniel.ramm@discretedatascience.com>,Apache-2.0,102716,Client-side authentication for the mountainash ecosystem
+2026-12-07T04:30:05Z,mountainash-data,0.1.0,Nathaniel Ramm <nathaniel.ramm@discretedatascience.com>,Apache-2.0,198868,Mountain Ash - Data
+2026-12-07T04:33:09Z,qc815-rekor-monitor,0.1.0,Qianxi Chen,MIT,7435,A CLI for verifying Rekor inclusion and consistency proofs
+2026-12-07T04:36:38Z,clearance-gate,0.1.1,Poojan Patel <ppatel17@binghamton.edu>,Apache-2.0,589601,"Certified autonomy gate for LLM agent tool calls: per-role finite-sample error bounds, and the honesty to refuse when the data cannot support one."
+2026-12-07T04:39:07Z,keyledger,0.1.1,William Lewis <franklinlewis013@gmail.com>,MIT,105838,"Post-quantum readiness inventory for SSH keys, GPG keys and X.509 certificates"
+2026-12-07T04:41:56Z,mountainash-transport,0.1.0,Nathaniel Ramm <nathaniel.ramm@discretedatascience.com>,Apache-2.0,319419,Mountain Ash - Transport — unified storage and messaging operations
+2026-12-07T04:42:44Z,snupenn,1.0.0,,GPL-3.0-or-later,184135,Bayesian reverberation mapping and model selection using nested sampling
+2026-12-07T04:44:08Z,ai-agent-debugger-sdk,0.1.0,Govind Charpe,Apache-2.0,57758,Python SDK for the AI Agent Execution Debugging & Trace Analysis Platform
+2026-12-07T04:45:02Z,aiaui-provider-sdk,0.1.1,,,30773,Python SDK for building outbound WebSocket providers for AIA UI.
+2026-12-07T04:47:34Z,langchain-deploy,0.1.0,DEPLOY <hello@deploy.report>,MIT,10096,"LangChain tools for DEPLOY, the public registry of Physical AI (robots, robotaxis, humanoids, drones)."
+2026-12-07T04:48:20Z,till-django,0.1.0,Joe Gaudet <joe@joegaudet.com>,MIT,20912,"Till for Django: the boot check of the typed env, the browser config tag and the live update tables."
+2026-12-07T04:48:31Z,rastro-engine,1.2.0,Rastro contributors,Apache-2.0,2977283,"Rastro: AI writes the scraper once, recipes keep it running."
+2026-12-07T04:49:10Z,llama-index-tools-deploy,0.1.0,DEPLOY <hello@deploy.report>,MIT,8045,"LlamaIndex tool spec for DEPLOY, the public registry of Physical AI (robots, robotaxis, humanoids, drones)."
+2026-12-07T04:49:11Z,mountainash-files,0.1.0,Nathaniel Ramm <nathaniel.ramm@discretedatascience.com>,Apache-2.0,179573,Mountain Ash - Files — Composable file operations with format detection and parsing
+2026-12-07T04:50:08Z,edgicode-mate-ai,0.1.0,Edgicode <support@edgicode.com>,MIT,13663,Python SDK for Edgicode Mate AI Platform
+2026-12-07T04:50:40Z,docquire,0.0.1,Junaid Iqbal,MIT,3518,Placeholder for DocQuire by Byterive. Not yet released.
+2026-12-07T04:50:48Z,pepperx,0.2.0,Joel Christner,MIT,174468,"Client SDK for PepperX, a high-performance key-value store with rich metadata."
+2026-12-07T04:50:58Z,owui,0.1.1,,,3414,"A planned command-line client for Open WebUI files, tools, skills, tasks, and knowledge search"
+2026-12-07T04:53:09Z,plex-triage-mcp,0.2.0,Chris Sommers <chris.sommers@icloud.com>,MIT,156179,"MCP server and CLI for triaging movie & TV lists against a local Plex server and live streaming subscriptions, plus ranking video encodes for your Plex hardware setup."
+2026-12-07T04:53:19Z,devharbor,0.0.1,Junaid Iqbal,MIT,3532,Placeholder for DevHarbor by Byterive. Not yet released.
+2026-12-07T04:53:32Z,pandas-dataglance,0.1.0,Anmol Adhikari <anmoladhikari03@gmail.com>,MIT,60634,"See all of a pandas DataFrame, not just head() and tail(): describe() for every column type with the problems worth fixing, rows from the middle, the fewest rows that show everything, and honest grou…"
+2026-12-07T04:54:14Z,locamask,0.24.0,King Jethro,MIT,95688,Locally mask/toggle your reported location (CLI + browser extension). Educational cyber-security project.
+2026-12-07T04:54:47Z,dmrs,0.0.0a1,Tim Hatch <tim@timhatch.com>,,1360,coming soon
+2026-12-07T04:58:45Z,mountainash,0.1.0,Nathaniel Ramm <nathaniel.ramm@discretedatascience.com>,Apache-2.0 AND MIT,2176648,"Unified cross-backend DataFrame expressions, relations, and schema management"
+2026-12-07T05:01:54Z,tldextract-rs,0.1.0,Aritro Saha <aritrosaha2025@gmail.com>,,3853751,"Blazing-fast, zero-dependency Rust drop-in replacement for tldextract. Extract subdomains, domains, and public suffixes 100x faster—with 1-line swap and GIL-free batching."
+2026-12-07T05:02:29Z,connekt-hub,0.3.0,,MIT,12340636,Run a Connekt Hub in a Python app and exchange messages and files with connected devices
+2026-12-07T05:03:49Z,velumos,0.1.0,Lumantir <contact@lumantir.com>,MIT,36587,"Mask, compute, return: use AI on sensitive tables without sending identities."
+2026-12-07T05:04:54Z,impulsemail,0.1.0,"""Practical Objects, LLC dba Impulse Hosting"" <support@impulsehosting.com>",MIT,19430,Official zero-dependency Python 3.9+ SDK for the ImpulseMail HTTP API and signed webhooks.
+2026-12-07T05:07:03Z,indexone,0.1.0,Index One Limited,MIT,235596,"Python SDK for the Index One REST API: build, backtest and run custom indices."
+2026-12-07T05:07:47Z,segpull-ui,0.1.0,segpull contributors,MIT,59443,Web and Qt user interfaces for the segpull downloader.
+2026-12-07T05:08:51Z,selective-predict,0.1.0,Rahil Parikh,MIT,16704,"Uncertainty quantification for any model: MC dropout, deep ensembles, referral (selective prediction) curves, AURC and calibration (ECE)."
+2026-12-07T05:08:52Z,leakage-check,0.1.0,Rahil Parikh,MIT,15934,"Find train/test data leakage (shared patients, users, drives, near-duplicates) and measure how much it inflates your ML evaluation."
+2026-12-07T05:10:35Z,capistrum,0.1.0,Lumantir <contact@lumantir.com>,MIT,67078,"A permission firewall between an AI agent and its MCP tools: a written power of attorney, checked on every call."
+2026-12-07T05:12:18Z,yhwach,0.1.0,,,175207,"Sandboxed self-correcting CLI coding agent, task-aware OpenRouter router, and MCP tool server."
+2026-12-07T05:12:28Z,code-tograph,0.1.0,GavinTu,MIT,88178,"C++/GLSL call graph from the compiler, written as an Obsidian vault with call arrows, shader links and LaTeX formula notes"
+2026-12-07T05:12:50Z,probum,0.1.0,Lumantir <contact@lumantir.com>,MIT,81449,"A verifiable receipt for every AI answer used in a decision: signed, chained, checkable by anyone."
+2026-12-07T05:13:09Z,apimart-mcp,0.1.0,APIMart <wangsan@apimart.ai>,MIT,15245,"MCP server for APIMart: generate images and videos from Claude, Cursor and other MCP clients."
+2026-12-07T05:13:50Z,axi-runtime,0.1.0,,,1260383,AXI: a host-side layer that holds the exact state outside the model's chat. Architecture by Rajnish Choubey; tests by Shalendra Gaur.
+2026-12-07T05:14:50Z,archivum-ai,0.1.0,Lumantir <contact@lumantir.com>,MIT,91482,"The institution's memory for AI: house rules, glossary, examples, corrections and decisions in plain files you own, served to any model over MCP."
+2026-12-07T05:16:39Z,orno,2.2.0,,AGPL-3.0-only,22367046,Run Orno pipelines from Python
