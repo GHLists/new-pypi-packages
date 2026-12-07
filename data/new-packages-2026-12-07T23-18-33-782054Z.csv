@@ -1,0 +1,38 @@
+created_at,package,version,author,license,size,summary
+2026-12-07T22:13:05Z,convox-sandbox,0.1.0,Convox,Apache-2.0,170113,Isolated sandboxes for AI agents on your own Convox racks
+2026-12-07T22:18:39Z,ltzvf-cross-platform,0.1.0,,Apache-2.0,117057,Shared backend kernel for CQRS services on AWS Lambda
+2026-12-07T22:18:50Z,runsealtech,0.1.0,Brennan Zambo,,56019,"Runseal: the receipt native sandbox for AI agents. Every run returns a verifiable receipt. (PyPI distribution name is runsealtech; the import name is runseal, because plain runseal on PyPI is a diffe…"
+2026-12-07T22:23:35Z,nametrawl,0.1.0,,MIT,92538,"AI domain name generator with built-in availability check (DNS, RDAP, WHOIS). CLI, Streamlit UI and Python library."
+2026-12-07T22:23:51Z,tba-contracts-principal-directory,0.1.0.dev1,Jacob Stewart,Apache-2.0,17771,Directory and directory membership contracts
+2026-12-07T22:24:37Z,neckrez,0.1.0,Neckrez <support@neckrez.tech>,MIT,26179,"Python client for the Neckrez API: VPS, dedicated CPU, GPU and bare metal servers paid in crypto"
+2026-12-07T22:25:36Z,ndicapi-sim,0.1.1,,MIT,17195,Lightweight synthetic ndicapi data for offline tracker development
+2026-12-07T22:27:04Z,sifti,0.16.2,Scott Friedman,Apache-2.0,1713539,"SIFT interfaces: general Dash components, charts, themes, and translations."
+2026-12-07T22:27:05Z,langchain-convox,0.1.0,Convox,Apache-2.0,182206,Convox Sandboxes as a LangChain Deep Agents sandbox backend
+2026-12-07T22:28:02Z,thrift-router,0.2.0,Sukru Durak,MIT,225179,"Spend tokens wisely: route every Claude request to the cheapest model that can do it well. CLI, Python library, web page and MCP server."
+2026-12-07T22:28:03Z,neckrez-cli,0.2.0,Neckrez <support@neckrez.tech>,MIT,28268,"Command-line client for Neckrez: rent VPS, dedicated CPU, GPU and bare metal servers paid in crypto"
+2026-12-07T22:28:30Z,flytower,0.0.1,"""OPENGIS.ch"" <info@opengis.ch>",MIT,2021,"QGIS renderer as a python process (formerly qgis-server-light). Placeholder, first release coming soon."
+2026-12-07T22:29:10Z,datap-0.10.1,0.10.1,Marc Partensky,MIT,165496,A pandas extension data type for time series: timestamps with a declared interval
+2026-12-07T22:30:30Z,ontotf,0.2.0rc1,,MIT AND CC-BY-3.0,1141113,Ontological layer for Text-Fabric corpora
+2026-12-07T22:30:51Z,hubpin,0.1.2,HubPin Contributors,MIT,36743,Lock HuggingFace model and dataset revisions to immutable commits and file digests.
+2026-12-07T22:31:32Z,librarian-index,0.1.1,,MIT,127617,Local documentation index service for AI-assisted development
+2026-12-07T22:32:41Z,joulepick,0.1.0,Aditi Patodiya,MIT AND CC-BY-4.0,343595,Measure energy per solved coding task for local model files and pick one per size budget
+2026-12-07T22:33:56Z,ai-output-quality-validator,0.13.0,,MIT,108734,Open-source AI Governance framework for evaluating LLM output quality
+2026-12-07T22:34:37Z,evapo-cris,0.6.0a2,,MIT,833759,Engineering models for evaporation and crystallization
+2026-12-07T22:35:10Z,canx,0.0.26,,MIT OR Apache-2.0,12155519,"Run signed, sandboxed programs (cans) on Linux: canx REF, by default you can't"
+2026-12-07T22:38:42Z,cy-training-pipelines,0.55.0,Buckanov Nikita,MIT,1198110,"Composable hydra-zen apps for native detector training, inference, metrics and comparison reports"
+2026-12-07T22:43:30Z,sb3-to-mcu,0.1.0,dev1-2,MIT,39720,"Export Stable-Baselines3 policies (PPO, A2C, SAC, TD3, DDPG) to a single dependency-free C header for microcontrollers"
+2026-12-07T22:47:53Z,supply-chain-security-a1,0.1.0,chell22m,MIT,15266,Verify Sigstore-signed artifacts against the Rekor transparency log.
+2026-12-07T22:49:17Z,opencode-framework-enterprise,5.0.1,,,214897,"OpenCode Framework Enterprise: Governance-, Qualitaets- und Sicherheitsrahmen fuer neue Softwareprojekte"
+2026-12-07T22:52:22Z,datafor,0.1.0,"""datafor.dev"" <hello@datafor.dev>",MIT,48241,"Official Python SDK for datafor.dev: a web data API for AI agents. Search results, keyword data, product data and any web page behind one API key."
+2026-12-07T22:52:31Z,octoxlabs-cli,0.1.0.dev0,Octox Labs Development Team <development@octoxlabs.com>,MIT,43273,Command-line interface for the Octox Labs Cyber Asset Attack Surface Management platform.
+2026-12-07T22:53:04Z,signetsentry,1.4.0,,MIT,36936,Server SDK for the Signet fraud and identity API (standard library only).
+2026-12-07T22:54:56Z,yt-spatial-index,0.1.0,Matthew Turk,BSD-3-Clause,3641130,Single-level Morton/Roaring-bitmap particle index for yt
+2026-12-07T22:58:18Z,baguet-rewind,1.0.0,Soilore <contact@soilore.com>,MIT,43481,"Open-source lossless differential checkpoints and Git-native time-travel for LLM fine-tuning and LoRA (96-99%+ smaller, bit-exact SHA-256)."
+2026-12-07T23:05:41Z,tripod-llm-mcp,0.1.0,Black Swan Causal Labs,Apache-2.0,274929,"MCP server operationalizing the TRIPOD-LLM reporting guideline (Gallifant et al., Nat Med 2025) as a provenanced scoring engine for studies of large language models in health (preview)"
+2026-12-07T23:05:43Z,tripod-srma-mcp,0.1.0,Black Swan Causal Labs,Apache-2.0,239699,"MCP server operationalizing the TRIPOD-SRMA reporting guideline (Snell et al., BMJ 2023) as a provenanced scoring engine for systematic reviews and meta-analyses of prediction model studies (preview)"
+2026-12-07T23:06:47Z,nox-wifi-auditor,1.1.0,Abd Alrahman Shohada <abodjmal2004@users.noreply.github.com>,MIT,60898,"Modular wireless auditing framework for WPA/WPA2/WPA3: scanning, handshakes, PMKID and reports"
+2026-12-07T23:11:32Z,django-bunatech,0.1.2,BunaTech.dev,MIT,116802,"A calm, minimalist ocean skin for the Django admin, by BunaTech.dev."
+2026-12-07T23:11:40Z,git-mood,0.1.0,Aditya Rautaray <protosaditya21@gmail.com>,MIT,30747,"Scan your last 50 git commits and get a fun, shareable ASCII dashboard of your repo's mood."
+2026-12-07T23:12:56Z,ollama-meter,0.3.0,virtualarchitectures,MIT,69626,"See how much RAM, VRAM and context the models loaded in Ollama are using."
+2026-12-07T23:14:08Z,quicksand-net,0.1.0,,MIT AND Apache-2.0 AND BSD-3-Clause,26409173,Bundled host-side userspace network stack binary for quicksand network policy enforcement.
+2026-12-07T23:14:32Z,aiowgdashboard,1.0.0,Joost Lekkerkerker <joostlek@outlook.com>,MIT,17278,Asynchronous Python client for WGDashboard.
