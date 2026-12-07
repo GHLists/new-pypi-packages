@@ -1,0 +1,66 @@
+created_at,package,version,author,license,size,summary
+2026-12-07T13:22:21Z,tomodachii,0.3.0,,,55170,"Download, compress and boot distro rootfs images from one command (tomo)"
+2026-12-07T13:22:28Z,cloudmail-mcp,1.0.0,cloudmail,MIT,54505,"Email MCP server to send and receive email from Claude, Cursor, VS Code and any MCP client, on your own domain with cloudmail. Sends wait for your approval."
+2026-12-07T13:24:01Z,netbox-cesnet-services-plugin,0.0.0,,,2380,Placeholder. The real package is distributed from the CESNET GitLab registry.
+2026-12-07T13:24:24Z,aws_sdk_inspector_scan,0.0.0,,Apache-2.0,2183,Placeholder reserving the aws_sdk_inspector_scan name. Not yet functional.
+2026-12-07T13:24:47Z,aws_sdk_iot_managed_integrations,0.0.0,,Apache-2.0,2281,Placeholder reserving the aws_sdk_iot_managed_integrations name. Not yet functional.
+2026-12-07T13:25:08Z,aws_sdk_codestar_notifications,0.0.0,,Apache-2.0,2257,Placeholder reserving the aws_sdk_codestar_notifications name. Not yet functional.
+2026-12-07T13:25:23Z,aws_sdk_marketplace_deployment,0.0.0,,Apache-2.0,2252,Placeholder reserving the aws_sdk_marketplace_deployment name. Not yet functional.
+2026-12-07T13:25:31Z,kernelscope,0.1.0,,MIT,283743,See inside a teaching kernel while it runs: a web-based visual debugger for xv6 on QEMU
+2026-12-07T13:25:39Z,langchain-syncbackup,1.0.0,,,1440,
+2026-12-07T13:25:55Z,ojd-sdk,0.1.3,,MIT OR Apache-2.0,82734,Python client for the OpenJoystickDriver SDK endpoint and network controller.
+2026-12-07T13:26:27Z,parlando-game-sdk,0.8.0,,,26405,Python SDK for Parlando game components
+2026-12-07T13:26:39Z,parlando-remote-agent,0.8.0,,,39447,Python SDK for implementing remote Parlando gRPC agents.
+2026-12-07T13:26:42Z,aws_sdk_sustainability,0.0.0,,Apache-2.0,2029,Placeholder reserving the aws_sdk_sustainability name. Not yet functional.
+2026-12-07T13:27:04Z,aws_sdk_entityresolution,0.0.0,,Apache-2.0,2051,Placeholder reserving the aws_sdk_entityresolution name. Not yet functional.
+2026-12-07T13:27:15Z,aws_sdk_notifications,0.0.0,,Apache-2.0,2017,Placeholder reserving the aws_sdk_notifications name. Not yet functional.
+2026-12-07T13:27:26Z,aws_sdk_endusermessaging,0.0.0,,Apache-2.0,2049,Placeholder reserving the aws_sdk_endusermessaging name. Not yet functional.
+2026-12-07T13:27:40Z,langchain-filingdelta,0.1.0,,MIT,8427,"FilingDelta's cited SEC filing-change cards as LangChain tools, over MCP"
+2026-12-07T13:28:55Z,open-agent-artifacts-server,0.5.0,,MIT OR Apache-2.0,78911853,"Open Agent Artifacts server (Rust, PyO3) that runs inside a Python process. Normally installed via pip install ""open-agent-artifacts[server]"" and used through open_agent_artifacts.start()"
+2026-12-07T13:29:05Z,open-agent-artifacts,0.5.0,,MIT,174943,"Python SDK for Open Agent Artifacts: sync and async clients, event streams, webhook verification, JWT signing, local server launcher"
+2026-12-07T13:29:42Z,papilio-search,0.1.0,,MIT,315630,Typed search integrations for modular Python applications
+2026-12-07T13:30:53Z,aws_sdk_launch_wizard,0.0.0,,Apache-2.0,2035,Placeholder reserving the aws_sdk_launch_wizard name. Not yet functional.
+2026-12-07T13:30:54Z,servemi-archive,0.1.0,,MIT,9570,"ServeMI's archive: publish tested packages into a static PEP 503 and apt layout, and serve it."
+2026-12-07T13:30:56Z,servemi-cli,0.1.0,,MIT,91078,"ServeMI turns ML models into ready-to-use packages from one complete, declarative spec."
+2026-12-07T13:30:58Z,servemi-import-mlflow,0.1.0,,MIT,14314,ServeMI's MLflow importer: an MLflow model directory or run becomes a spec.
+2026-12-07T13:31:00Z,servemi-inference-runtime,0.1.0,,MIT,34743,"What every ServeMI Python package imports at run time: configuration, the wire format, the command line and serve sessions."
+2026-12-07T13:31:07Z,aws_sdk_codeguru_security,0.0.0,,Apache-2.0,2079,Placeholder reserving the aws_sdk_codeguru_security name. Not yet functional.
+2026-12-07T13:31:18Z,aws_sdk_timestream_influxdb,0.0.0,,Apache-2.0,2100,Placeholder reserving the aws_sdk_timestream_influxdb name. Not yet functional.
+2026-12-07T13:31:28Z,lab-connectors,0.19.0,DataCivicLab,MIT,186572,"HTTP client, GCS path contract, MCP server core, DuckDB connectors, and testing utilities for DataCivicLab"
+2026-12-07T13:31:29Z,aws_sdk_taxsettings,0.0.0,,Apache-2.0,2010,Placeholder reserving the aws_sdk_taxsettings name. Not yet functional.
+2026-12-07T13:34:16Z,syncbackup-mcp,1.0.0,,,1862,
+2026-12-07T13:34:17Z,asmin,0.3.0,,,3372,A beginner-friendly Python utility library
+2026-12-07T13:36:53Z,reel-storyboard,0.1.0,Naman Kumar Chotia <namankumarchotia@gmail.com>,MIT,22336,"Storyboard rules for short-form video: voiceover vs on-screen text, pause map, overlap check"
+2026-12-07T13:38:26Z,reel-thumbs,0.1.0,Naman Kumar Chotia <namankumarchotia@gmail.com>,MIT,21485,"Pick the best thumbnail frames from a video, scored not guessed — sharpness, exposure, face presence (numpy + Pillow + ffmpeg)"
+2026-12-07T13:38:37Z,scoutstack,0.2.0,ScoutStack Contributors,MIT,276702,Project-aware open-source tool discovery & compatibility radar MCP server + Skill for coding agents.
+2026-12-07T13:39:50Z,order-service-mcp,1.1.0,,,41560,只读订单查询 API 与百炼兼容的 stdio MCP 工具
+2026-12-07T13:40:01Z,reel-reframe,0.1.0,Naman Kumar Chotia <namankumarchotia@gmail.com>,MIT,22559,"Reframe 16:9 video to 1080x1920 vertical, face-tracked — track, split, general, centre modes (ffmpeg; opencv optional)"
+2026-12-07T13:41:17Z,forget-md,0.1.0,Lucas E. Wall,Apache-2.0,29172,"Reference validator and merger for FORGET.md, the open policy file for how AI agents forget"
+2026-12-07T13:45:06Z,taskvet,0.7.1,Suvarna Sanapathi,MIT,87614,"Find coding-agent tasks where a wrong solution still gets full marks: weak, flaky and leaked tests, and broken references."
+2026-12-07T13:48:20Z,s-uji-fair,1.0.1,,,130744,File type identification for FAIR assessment (F-UJI): DROID (PRONOM) and Tika-style signatures in one matcher
+2026-12-07T13:49:21Z,braidworks,0.1.3,,MIT,2567,Braidworks with every public source and the browser: pip install braidworks.
+2026-12-07T13:49:22Z,braidworks-agora,0.3.1,,MIT,122153,AGORA2 metabolic reconstructions (NCBI taxid -> reconstruction + reaction repertoire) — a Braidworks weaver.
+2026-12-07T13:49:23Z,braidworks-alphafold,0.2.1,,MIT,17790,AlphaFold predicted structure (accession -> model + confidence) — a Braidworks weaver.
+2026-12-07T13:49:24Z,braidworks-arq,0.2.1,,MIT,19192,"Distributed execution for Braidworks — run weave-steps on arq workers over Redis (async-native: durable queue, cross-machine fan-out, global rate-limiting)."
+2026-12-07T13:50:13Z,google-trends-api-python,0.1.3,CognifyAPI <support@cognifyapi.com>,MIT,19284,"Python client for the CognifyAPI Google Trends API: trending topics, keyword exploration, comparisons, suggestions and autocomplete as JSON."
+2026-12-07T13:51:00Z,trc-oulipo,0.0.1,,,472,Reserved name.
+2026-12-07T13:51:20Z,deployex-agent-api-mcp,0.1.1,,MIT,96931,"MCP server wrapping the DeployEx Agent API - check rollout status, read logs, and operate an app without the dashboard"
+2026-12-07T13:51:24Z,odpe,0.1.0,Levon Ginosyan <logn001@users.noreply.huggingface.co>,Apache-2.0,89947,Oscillation-Driven Precision Expansion (ODPE): bottom-up adaptive mixed-precision quantization and sub-byte CUDA runtime for PyTorch.
+2026-12-07T13:51:45Z,agent-courtroom,0.3.0,Courtroom Contributors,MIT,2388783,"Open-source AI harness for coding agents — adversarial review, deterministic Bailiff fact-checking, and anti-drift guardrails"
+2026-12-07T13:52:15Z,evotrias,0.0.1,"Taylor Lab, Huawei Technologies Co., Ltd.",Apache-2.0,2678344,EvoTrias is a program evolution plugin for coding agents.
+2026-12-07T13:53:30Z,gdar-crs,1.3.0rc4,"Geir Engen <geen@norceresearch.no>, Yngvar Larsen <ynla@norceresearch.no>, Tom Grydeland <tgry@norc…",Apache-2.0,7037432,GDAR-CRS -- Georeferenced data support for GDAR
+2026-12-07T13:54:11Z,mock-drift,0.1.0,Haoyu Xi <beianderen@gmail.com>,MIT,32903,Zero-dependency AST gate catching stale monkeypatch.setattr targets against production modules.
+2026-12-07T13:55:43Z,lamelle,0.1.0,,MIT OR Apache-2.0,29064567,"Fast, thread-safe whole-slide image reader for digital pathology, from local files or object storage"
+2026-12-07T13:56:27Z,aiomaxuser,1.0.0,mochensky,MIT,61541,Asynchronous user API library for MAX messenger
+2026-12-07T13:58:05Z,agentguard-policy,0.1.0,Alex Omra,MIT,77197,"Permissions for AI agents: allow / deny / require human approval per tool call, with rate limits and a tamper-evident audit log. Python SDK + MCP server."
+2026-12-07T13:59:09Z,pentests,0.1.2,Tom Sapletta <tom@sapletta.com>,Apache-2.0,61206,"Reference implementation of wellmanifest/pentest: defensive HTTPS/Docker security verification, hash-chained audit logs, private report manifests, oqLLM triage, and Planfile ticket generation"
+2026-12-07T13:59:52Z,statefs-client,0.5.0,,Apache-2.0,73940,"Python client for statefs, the distributed database for state that only grows: append, read, SQL and indexes"
+2026-12-07T14:00:22Z,pf-install-canary-parent,1.0.0,,MIT,1345,Harmless parent of pf-install-canary for security testing. Do not use.
+2026-12-07T14:00:23Z,pf-install-canary,1.0.0,,MIT,1466,Harmless install-script canary for security testing. Do not use.
+2026-12-07T14:02:49Z,scitex-graph,0.2.0,SciTeX Inc.,AGPL-3.0-only,37081,"General graph traversal, ordering, and path aggregation."
+2026-12-07T14:03:12Z,glyphreel,0.1.0,Pravir Nihar Maity,MIT,34523,"A desktop video player that renders videos as live ASCII art - colour or mono, with audio and multi-language tracks."
+2026-12-07T14:04:27Z,organize-gui,0.8.0,,,109116,Companion native macOS GUI for tfeldmann/organize (organize-tool v3)
+2026-12-07T14:05:06Z,levin-guard,0.1.0,Matthew Cohen,MIT,122695,"A proof-checked policy gate for AI agents' tool calls: an MCP proxy, a prover and replayable receipts"
+2026-12-07T14:10:32Z,claude_code_payloads,0.1.2,Tesla2000 <fratajczak124@gmail.com>,,166106,Claude payloads python mappings
+2026-12-07T14:11:44Z,drmd-parser,1.0.0,BAM Data Store <datastore@bam.de>,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",111510,"Parser for Digital Reference Material Documents (DRMD, ISO 33401) using the bam-masterdata interface."
+2026-12-07T14:18:25Z,scopeone,1.5.261207,Tianyi Zhao,BSD-3-Clause,103219,External Python API for ScopeOne
