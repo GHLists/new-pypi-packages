@@ -1,0 +1,39 @@
+created_at,package,version,author,license,size,summary
+2026-12-07T01:23:35Z,peakxel-seo-audit,0.1.0,Peakxel Studio <infopeakxel@gmail.com>,MIT,4704,"Lightweight Python CLI to audit any URL for SEO title, meta description, canonical tag, H1 count, and JSON-LD schema."
+2026-12-07T01:24:38Z,lc-reconcile,0.1.1,,MIT,147019,"Reconcile headings against a local, self-updating index of id.loc.gov authorities"
+2026-12-07T01:25:45Z,sparklecomputer,0.1.0,"Signal from Noise, Inc.",MIT,139697,"Sparkle's Python SDK: conversation events for developers, with streams and signed webhooks."
+2026-12-07T01:28:10Z,linkml-checklist-validator,0.1.0,Chris Mungall,MIT,262043,Validate LinkML review rubrics that agents fill in with reasons and checkable evidence
+2026-12-07T01:28:46Z,sqan,0.4.3,,,6410110,"Post-quantum cryptographic discovery and assessment: finds RSA, DSA, DH, ECDH/ECDSA and EdDSA/X25519 in source code, configs, key files and infrastructure-as-code"
+2026-12-07T01:32:21Z,klyro-cli,0.6.0,Klyro contributors,MIT,51406,Klyro command-line interface and application generator
+2026-12-07T01:32:22Z,klyro-core,0.6.0,Klyro contributors,MIT,37728,"Klyro framework core: ASGI kernel, HTTP, routing, middleware, and dependency injection"
+2026-12-07T01:32:23Z,klyro-database,0.6.0,Klyro contributors,MIT,28030,"Klyro database engine, ORM, query builder, migrations, and seeding"
+2026-12-07T01:32:24Z,klyro-infrastructure,0.6.0,Klyro contributors,MIT,31045,"Klyro enterprise infrastructure: cache, queues, events, storage, scheduling, and observability"
+2026-12-07T01:34:37Z,yallroad,0.0.1,Fixin Labs LLC,,1434,Name reserved by Fixin Labs LLC for Y'all Road. See https://yallroad.com
+2026-12-07T01:35:53Z,kiemma,0.1.0,kiemma Contributors <hello@insetu.dev>,Apache-2.0,18929,Shared pytest plugin for Callosemic repositories.
+2026-12-07T01:39:21Z,wheeling,0.1.1,Kena Yoshiro,Apache-2.0,87272,"Stop reinventing the wheel. Start wheeling. Find maintained, licence-compatible open source to reuse before your AI agent writes it from scratch."
+2026-12-07T01:46:02Z,capyserve,0.0.1.dev0,,Apache-2.0,1800,Placeholder: a single-machine LLM serving engine (in development).
+2026-12-07T01:48:45Z,study-schedule-opt,1.0.2,study-schedule-opt,MIT,12756,学习排课双 Agent：学习记录 Agent 统计各科做题正确率、薄弱知识点与专注时长并同步掌握变化；排课规划 Agent 重新分配各科学习时长、安排复盘与练习，并根据反馈增减任务、针对性补齐短板。
+2026-12-07T01:50:08Z,objective-morality,0.5.0,Michael Thomason,MIT,190494,"A deterministic, inspectable ethics engine for AI agents and philosophy students."
+2026-12-07T01:52:14Z,pixelvideo,0.1.0,pixelvideo contributors,MIT,759239,Terminal pixel renderer for images and videos
+2026-12-07T01:56:37Z,modelseal,0.2.0,pedroFurlaniQA,MIT,110506,"Seal AI models and datasets into signed manifests, then verify every byte before you use them"
+2026-12-07T01:59:04Z,pyri-cli,0.4.0,John Wason <wason@wasontech.com>,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",31121,PyRI Teach Pendant CLI
+2026-12-07T01:59:05Z,pyri-common,0.4.0,John Wason <wason@wasontech.com>,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",67822,PyRI Teach Pendant Common
+2026-12-07T01:59:06Z,pyri-core,0.4.0,John Wason <wason@wasontech.com>,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",35052,PyRI Teach Pendant Core Runtime
+2026-12-07T01:59:07Z,pyri-device-manager,0.4.0,John Wason <wason@wasontech.com>,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",33716,PyRI Teach Pendant Device Manager
+2026-12-07T01:59:33Z,shyrag,0.1.0,Yoo-SeungHyeon,MIT,195881,"Opinionated lightweight RAG library with bundled Docker Compose runtime (pypdfium2, Nemotron-3.5-Parse, rhwp/kordoc, LibreOffice, KURE-v3, KURE-Reranker-nano)"
+2026-12-07T02:00:07Z,alibabacloud-agenthitldata20260810,1.0.0,Alibaba Cloud SDK,Apache License 2.0,25225,Alibaba Cloud AgentHITLData (20260810) SDK Library for Python
+2026-12-07T02:01:08Z,panligra,1.1.0rc11,Anthony Peter,GPL-2.0-only,257283,Protein–ligand interaction analysis and editable publication figures
+2026-12-07T02:06:02Z,pexperiments,0.3.1,amorriso,MIT,38530,Reproducible experiment archives and incremental reruns for Python research
+2026-12-07T02:06:35Z,tug-sense,0.1.1,Satish Namballa,Apache-2.0,29706,"Segment and time the Timed Up and Go (TUG) mobility test from a smartphone or waist-worn IMU. Research prototype, not a medical device."
+2026-12-07T02:08:03Z,exchange-connector,1.0.0,Exchange Connector Team,MIT,65058,A Python library for Exchange Web Services (EWS) with NTLM support
+2026-12-07T02:08:52Z,hypercom,0.3.3,"Justin Moy, Pawel Przytycki",MIT,60412041,Cell-resolved cell-cell communication from a hypergraph of ligand-receptor expression (Python port of the HyperCom R package)
+2026-12-07T02:12:11Z,rekor-monitor-nb4180,0.1.0,Naman,,18637,Verify inclusion and consistency proofs from Sigstore's Rekor transparency log
+2026-12-07T02:12:53Z,piping-core-h2,0.1.0rc3,,MIT,990164,"Exact, caller-supplied piping calculations for hydrogen engineering workflows"
+2026-12-07T02:12:55Z,piping-core-h2-extract,0.1.0rc3,,MIT,155041,Local extraction and regeneration tools for piping-core-h2
+2026-12-07T02:13:27Z,joinwright,0.0.1,croese,MIT,4983,"A framework for writing code generators: declarative plans, safe syntax-aware edits, and regeneration that protects hand edits."
+2026-12-07T02:15:16Z,thousandml,0.2.2,ThousandML <contact@thousandml.com>,LicenseRef-ThousandML,31609,Train and serve ThousandML (CQ + GCMP) models on your own cloud with one command
+2026-12-07T02:15:31Z,pantldr,0.3.0,Anthony Kougkas,Apache-2.0,673702,"Point it at anything. Get back what it means, in the shape you asked for."
+2026-12-07T02:17:32Z,power-flowkit,2.4.0,,MIT,86910,"Write Power Automate cloud flows as Python, check them, and package them as a Dataverse solution."
+2026-12-07T02:17:39Z,dse-engine,0.1.0,全哥 (siwpan),MIT,11214,DSEngine —— Dictionary Scene Engine 的插件内核（Service / Context / Fiber）
+2026-12-07T02:18:00Z,dnp3-master,0.1.0,tarfouss3 <tarfouss3@users.noreply.github.com>,MIT,122097,Desktop GUI DNP3 master with a field by field frame decoder
+2026-12-07T02:18:13Z,tgforge,0.0.1,Riadov Systems,MIT,7100,"Telegram Bot API for Python: the whole API, typed, updated the day Telegram ships a new version."
