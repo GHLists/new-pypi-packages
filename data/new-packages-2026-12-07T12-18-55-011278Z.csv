@@ -1,0 +1,40 @@
+created_at,package,version,author,license,size,summary
+2026-12-07T11:21:38Z,grow-datadog-apm,0.2.0,Grow Codes <opensource@grow.codes>,Apache-2.0,235850,"Grow Codes SDK for Datadog APM (unofficial, community maintained)"
+2026-12-07T11:21:58Z,sane-core,1.1.0a5,Tortu,Apache-2.0,1257863,Sane — the web-app substrate. Backend (FastAPI + SQLAlchemy 2.0 async).
+2026-12-07T11:23:19Z,kertex,0.1.0,Vaibhav Tripathi,MIT,164666,"ACK: prunes what coding agents read, records every command they run, restores their work, and shows whether tests passed on the code you merge"
+2026-12-07T11:23:50Z,cleanco-rs,0.1.0,,MIT,1845839,"Unofficial, compatibility-first, native Rust port of Cleanco v2.3"
+2026-12-07T11:24:59Z,canaria,0.2.0,Canaria <support@decanaria.com>,Proprietary,1785962,"Typed Python client for the Canaria Data API (jobs, companies, places, salary and hiring data)"
+2026-12-07T11:24:59Z,lingzhengtong-id-memory-mcp,1.0.0,,,11728,聆证通居民身份证业务记忆管理MCP服务
+2026-12-07T11:29:04Z,odoo-addon-res-users-single-active-company,16.0.1.0.0.4,"XXP LLC, Odoo Community Association (OCA)",AGPL-3,115862,Limit a user to one active company when Single Active Company is enabled
+2026-12-07T11:32:24Z,fixladder,0.1.0,Utkarsh Bhardwaj <utkarsh@utniv.com>,Apache-2.0,361819,"Find security flaws, rank them by real-world risk, and prove a fix works before a person approves it."
+2026-12-07T11:34:49Z,auryn-graphql,0.8.21,Roi Lipman <roi.lipman@falkordb.com>,MIT,34292,Language-agnostic GraphQL seam for Auryn: a post-ingestion hook that maps each GraphQL schema root field onto the HTTP seam's APIEndpoint and links a client's operation and a server's resolver to it…
+2026-12-07T11:36:18Z,doxtr-html-layout-atlas,0.1.0,Jens Frey,,97534,"Atlas Sphinx HTML layout (editorial reading layout, sticky header/TOC, and smart positional search)."
+2026-12-07T11:36:19Z,doxtr-pdf-layout-atlas,0.1.0,Jens Frey,,22617,"Atlas Sphinx PDF layout engine (editorial typography, alternate headings, and margin numbers built on doxtr-pdf-layout-core)."
+2026-12-07T11:36:20Z,doxtr-epub-layout-atlas,0.1.0,Jens Frey,,20650,Atlas Sphinx EPUB3 layout powered by doxtr-theme-core and doxtr-epub-layout-core.
+2026-12-07T11:36:30Z,duya-sdk,0.1.0,lava-chen,Apache-2.0,7003,Zero-dependency Python SDK for duya-kerneld harness actors.
+2026-12-07T11:37:52Z,aiusagewebmcp,0.1.1,Rachit Asthana,PolyForm-Noncommercial-1.0.0,54988183,"MCP server, web dashboard and terminal summary of what your AI coding agents cost (Claude Code, Codex, Gemini CLI and more), built on ccusage, with limits that warn you by system notification."
+2026-12-07T11:38:59Z,imagineart,0.0.1,ImagineArt,MIT,4061,Official ImagineArt package. Coming soon.
+2026-12-07T11:39:11Z,cas-msds-utils,0.1.0,MSDSS Compliance Open Data Team <service@51ghs.com>,MIT,28409,"CAS Registry Number check-digit validator, text extractor, and GHS MSDS/SDS reference lookup utilities."
+2026-12-07T11:42:52Z,cuaca-bmkg,0.1.0,LOKKAL <admin.lokkal@gmail.com>,MIT,1433857,"Prakiraan cuaca BMKG dari titik GPS + wilayah resmi Indonesia (desa, kecamatan, kab/kota, kode Kemendagri)"
+2026-12-07T11:45:56Z,interpctl,0.1.0,Kirill Dubovikov,Apache-2.0,1151525,"A persistent model server and CLI for running mechanistic-interpretability operations one call at a time, with built-in controls and identity checks; built so coding agents can drive it."
+2026-12-07T11:46:39Z,aubadream,0.1.3,,LicenseRef-Aubadream,186913,"Aubadream: animated films written in Python by agents, drawn on the GPU (moderngl), on a kit of numpy, scipy, cv2, pycairo and numba."
+2026-12-07T11:46:56Z,django-soy-admin,0.5.0,,MIT,572573,"A Soybean-inspired, server-rendered theme for Django administration"
+2026-12-07T11:48:53Z,tinyflash,0.1.0,tinyflash contributors,MIT,195378,"A tiny, fully async, zero-dependency Flask-style web framework with built-in rate limiting, caching, request coalescing, pub/sub channels, WebSockets and SSE."
+2026-12-07T11:52:24Z,savecmd,1.0.0,akgcybersec <akgcybersec@users.noreply.github.com>,MIT,29565,"Save shell commands you like and recall them with a hotkey picker, organized into groups."
+2026-12-07T11:53:01Z,tridi,3.1.0,Rocco Caccioppoli <caccioppolirocco@gmail.com>,MIT OR Apache-2.0,15683297,"Point cloud, mesh and STEP viewer: tridi.show() instead of Open3D's draw_geometries"
+2026-12-07T11:56:15Z,hackerrank-manifests,2026.12.7.1,Adam Dangoor <adamdangoor@gmail.com>,MIT,124087,Validate and publish HackerRank for Work content declared in YAML.
+2026-12-07T11:58:54Z,amazon-products,0.1.0,Daniel Schroeder,MIT,532406,"Unofficial tool to search Amazon and read product details, offers, sellers and reviews as JSON (read-only)"
+2026-12-07T11:59:57Z,capylab,2.0.0,CapyRiver,MIT,299615,Give any LLM a real browser: a single-file MCP server that drives system Chrome / Edge / Brave / Chromium over CDP.
+2026-12-07T12:03:22Z,diddy-mullvad-opsec,0.1.0,Your Name <you@example.com>,MIT,4621,An OPSEC toolkit for Python
+2026-12-07T12:03:38Z,global-site-packages,0.0.1,,MIT,1835,Reserved name. This package is intentionally empty.
+2026-12-07T12:04:05Z,weavem,0.1.0a2,,Apache-2.0,1613695,"Local-first, versioned task artifacts for Prefect flows"
+2026-12-07T12:04:18Z,hws-sampler,1.2.0,"Marcel Breyer, Alexander Van Craen, Tim Thüring",MIT License Copyright (c) 2024 Scientific Computing (SC) and Simulation of Large Systems (SGS) @ Un…,438625,"hws - Hardware Sampling for GPUs and CPUs (e.g., clock frequencies, memory consumption, temperatures, or energy draw)"
+2026-12-07T12:05:07Z,brogrammer,0.1.0,John Lloyd Canoy,MIT,65437,Voice-controlled mobile-to-laptop development bridge over local Wi-Fi.
+2026-12-07T12:07:06Z,medisense-ai,2.0.0,,MIT,75883,"Evidence-grounded medication safety, clinical trial, and biomedical research platform with MCP server and portable SKILL.md bundle."
+2026-12-07T12:07:23Z,sentinelrisk-core,0.1.1,Phan Võ Minh Đồng,AGPL-3.0-only,45189,"Leakage-free causal online fraud features, temporal leakage guard, Platt probability calibration, and cost-sensitive thresholding."
+2026-12-07T12:07:41Z,modeloath,0.3.0,pedroFurlaniQA,MIT,118185,"Seal AI models and datasets into signed manifests, then verify every byte before you use them"
+2026-12-07T12:08:41Z,py-dparsing,3.3.4,Paul McGuire <ptmcg.gm+pyparsing@gmail.com>,MIT,9198007,pyparsing - Classes and methods to define and execute parsing grammars
+2026-12-07T12:10:10Z,tabard,0.0.1,,MIT,2346,"Branded reports, slide decks, charts and diagrams from one brand kit. Placeholder: the first release is coming."
+2026-12-07T12:10:52Z,textstats-demo,0.1.0,kolambage kavishka dushan weerasinghe <kavishkadushan074@gmail.com>,MIT,7163,"Small, dependency-free helpers for analysing text."
+2026-12-07T12:11:15Z,unbrowse-py,0.1.0,Unbrowse <hello@unbrowse.ai>,Apache-2.0,255574,"Unbrowse on your machine: the window, the node, its browser, the agent skill and the Python client. Search, learn and call website routes, and drive the node's browser by hand."
+2026-12-07T12:11:29Z,papilio-api,0.1.0,,MIT,378135,Typed HTTP API tools for modular Python applications
