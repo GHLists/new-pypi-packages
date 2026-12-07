@@ -1,0 +1,41 @@
+created_at,package,version,author,license,size,summary
+2026-12-07T21:20:06Z,docker-baseline-auditor,1.4.0,Errant Solutions <hello@errant.solutions>,MIT,70566,Read-only Docker host and container baseline checker with CIS Docker Benchmark ids
+2026-12-07T21:20:09Z,http-header-auditor,2.0.0,Errant Solutions <hello@errant.solutions>,MIT,43754,"Live HTTP security header scanner with an A+ to F grade (HSTS, CSP, cookies, CORS, COOP/CORP, SRI)"
+2026-12-07T21:21:58Z,interlock-pentest,0.2.2,Leang Lyhour,MIT,126256,"MCP safety-wrapper and engagement spine around PortSwigger's Burp MCP extension; usable from any MCP-capable AI harness (Claude Code, Codex, Cline, Cursor, ...)"
+2026-12-07T21:25:31Z,astraos-guard,0.5.0,Nebjet Private Limited <ai@nebjet.com>,Apache-2.0,43366,"Zero-dependency local AI Agent, MCP, DLP & Post-Quantum TLS security CLI by Nebjet (Windows, macOS & Linux — no Docker required)"
+2026-12-07T21:27:06Z,archdescribe,0.1.0,,Apache-2.0,26852715,Describes the architecture of a repository from its code and short comments
+2026-12-07T21:27:55Z,datap-0.10,0.10.0,Marc Partensky,MIT,164858,A pandas extension data type for time series: timestamps with a declared interval
+2026-12-07T21:28:10Z,kitway,0.0.1,,MIT-0,3141,Kitway: an AI coding workflow kit. Coming soon.
+2026-12-07T21:28:21Z,xlcraft,0.1.0,Ethan Post,MIT,765986,"Edit existing xlsx files as Excel makes the same edits, losing nothing, with formula results recomputed."
+2026-12-07T21:29:15Z,episode-audit,0.1.0,Subhanshu Sethi,Apache-2.0,92788,Find the bad episodes in a LeRobot dataset before you train on them.
+2026-12-07T21:31:40Z,seedloom-mcp,0.1.1,Elcio Abrahão,Apache-2.0,869932,"Agent-first MCP server that guides you in choosing the ontologies, vocabularies, taxonomies and thesauri to start a semantic model with, and delivers a starter Git repository."
+2026-12-07T21:32:54Z,ovos-skill-kalaha,0.1.0a3,emkay-voice,Apache-2.0,809472,"Kalaha against Emkay by voice: say which hole you take, Emkay shows where the stones go and plays the other side. With pictures. Made for Emkay, works on any OpenVoiceOS."
+2026-12-07T21:34:01Z,omsf-ambertools,26.0.0,,GPL-3.0-or-later AND LGPL-3.0-or-later AND BSD-3-Clause AND MIT,4575416,Unofficial redistribution of selected AmberTools command-line programs for Python environments
+2026-12-07T21:34:23Z,dropmap,0.4.0,,MIT,77838,Line up a YouTube retention curve with the video: frames and words at every drop.
+2026-12-07T21:36:11Z,idrpred,2.0.2,Matthias Blum <contact@matthiasblum.fr>,GPL-2.0-only,73274775,A consensus-based predictor of intrinsically disordered regions in proteins.
+2026-12-07T21:36:28Z,libsmb2,7.0.0.post3,Rida Shamasneh <ridahani@gmail.com>,LGPL-2.1-or-later,4135998,Python bindings for libsmb2 (SMB2/3 client library)
+2026-12-07T21:39:45Z,trb9598-rekor-monitor,0.1.0,Tamerlan Bektrumov,MIT,15602,inclusion and consistency proofs in Rekor
+2026-12-07T21:39:49Z,d2iv-python-sdk,0.1.0.dev3,D2i Vantage,Apache-2.0,66713,Official Python SDK for the D2i Vantage public API
+2026-12-07T21:41:27Z,browser-lease,2.0.1,Marc Kawecki,MIT,143517,"One headless Camoufox per host, shared between processes by priority, with an escalation ladder for refused pages."
+2026-12-07T21:41:46Z,htmx-foundation,0.9.1,Marc Kawecki,MIT,193473,"CSS, JavaScript and Jinja components for server-rendered FastAPI and HTMX apps, ready for use as a PWA."
+2026-12-07T21:42:28Z,cupel-guard,0.4.0,Emanuxl19,Apache-2.0,401808,"Evaluation firewall for Python-based program discovery: static auditing, OS-level isolation, exact geometric and combinatorial certification, and contract-first scaffolding"
+2026-12-07T21:43:55Z,netweave,0.1.0,,BSD-3-Clause,113801,Weave together GTFS transit and OSM pedestrian networks for use in pandarm accessibility analyses.
+2026-12-07T21:45:00Z,pqcbot,0.2.0,pqcbot contributors,MIT,134522,"The certbot for post-quantum: check any site for quantum-safe TLS (X25519MLKEM768) and the P-256 CAs Chrome distrusts on 15 March 2027; LLM agents fix servers you run, with review and rollback. Forme…"
+2026-12-07T21:46:50Z,microrti,0.3.1,The MicroRTI authors,Apache-2.0,17076558,"Python client for HLA 4 RTIs (IEEE 1516.1-2025 interface, IEEE 1516.2-2025 data encoding) over the Federate Protocol, with an embedded RTI"
+2026-12-07T21:47:06Z,django-fatoorah,0.1.0,Nihal Mohammed,MIT,31515,ZATCA (Saudi e-invoicing / Fatoora) QR codes and UBL 2.1 XML for Python and Django.
+2026-12-07T21:47:31Z,wirefly,0.0.1,X99,Apache-2.0,11571,"Modern flow-based programming for IoT, in Python (name reserved: see the project page)"
+2026-12-07T21:52:15Z,harbor-boat,0.2.0,boat,MIT,32653,Harbor environment adapter for boat sandboxes (boat.dev)
+2026-12-07T21:52:59Z,esmond-metadata-cleaner,1.0.0,Esmond <kwinten@esmond.be>,MIT,15927,"Remove author, institution and editing history from .docx and .pdf files before you share your thesis or paper."
+2026-12-07T21:53:00Z,cadeft80,0.6.1,,Apache-2.0,37864,Python library for reading and writing 80-byte (TD) EFT files
+2026-12-07T21:55:25Z,mindwalk-investor-facts,0.1.0,"""MindWalk Holdings Corp."" <investors@mindwalkai.com>",Apache-2.0,23152,"Thin Python client for the public investor-facts server of MindWalk Holdings Corp. (Nasdaq: HYFT): company facts, SEC filings explained, filed documents word for word, keyword search."
+2026-12-07T21:55:27Z,openbb-mindwalk,0.1.0,"""MindWalk Holdings Corp."" <investors@mindwalkai.com>",Apache-2.0,33078,"OpenBB Platform provider for the public investor-facts server of MindWalk Holdings Corp. (Nasdaq: HYFT): company facts, SEC filings explained, filed documents word for word, keyword search. Works aga…"
+2026-12-07T21:59:00Z,qbp,1.0.0,"Adam Godel, Adrian Acosta, Maggie Bao, Connor Howe, Sarah Chehade, Vardaan Sahgal, Joan Étude Arrow…",Apache-2.0,290489,A library facilitating the generation and benchmarking of quantum phase diagrams of topological and correlated lattice models as well as HamLib problem Hamiltonians.
+2026-12-07T21:59:46Z,creationloop,0.1.0,,MIT,10073,Report when each job of your agent starts and ends to CreationLoop. No dependencies.
+2026-12-07T22:02:56Z,3d-dots,0.1.1,3d-dots contributors,MIT,112683,"3D DOTS: turn Python point/edge geometry into a fast, part-colored WebGL viewer"
+2026-12-07T22:03:08Z,homunculus-mcp,1.1.0,Alchemical-3D <we@alchemical3d.net>,Apache-2.0,402589,"Stop AI hallucinations, fresh-chat amnesia & secret leaks — writable Obsidian Markdown memory, cryptographic VRF proof, PII audit & CoW sandboxing (0 deps)"
+2026-12-07T22:03:30Z,pybind20,3.1.0,Wenzel Jakob <wenzel.jakob@epfl.ch>,BSD-3-Clause,336830,Seamless operability between C++11 and Python
+2026-12-07T22:09:00Z,seriousbooks-toolkit,0.15.1,Yes Serious,MIT,6366494,A universal open-source author toolkit: draft checks to KDP-ready EPUB and print.
+2026-12-07T22:10:58Z,tba-contracts-agent-identity,0.1.0.dev1,Jacob Stewart,Apache-2.0,17591,Agent identity and workload binding contracts
+2026-12-07T22:12:11Z,treegrafter,0.1.0,Matthias Blum,Apache-2.0,66389,Phylogenetic tree-based annotation of proteins.
+2026-12-07T22:14:49Z,cloudraker-sdk,1.0.0rc1,CloudRaker <support@cloudraker.com>,MIT,482928,"The Python SDK of the CloudRaker Paperwork API: parse, extract, fill, sign and more, with jobs, streams and webhook checks."
+2026-12-07T22:15:17Z,cinpla-pylgn,0.93.0,Milad H. Mobarhan,GPL-3.0-only,3977163,"Simulator of neural activity in the early visual system: retina, LGN and visual cortex"
