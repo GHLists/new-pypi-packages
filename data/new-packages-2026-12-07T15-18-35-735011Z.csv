@@ -1,0 +1,55 @@
+created_at,package,version,author,license,size,summary
+2026-12-07T14:20:35Z,till-core,0.1.0,Joe Gaudet <joe@joegaudet.com>,MIT,35277,"Typed env values from the Till manifest: TillEnv, the type coercion and the browser config."
+2026-12-07T14:21:20Z,nasim-mcp,0.8.1,Abolfazl Ranjbaran <abolfazlranjbaran.dev@gmail.com>,MIT,48095,"Model Context Protocol server that gives AI assistants Persian weather, air quality, Jalali dates, decisions and Hafez poetry for Iran."
+2026-12-07T14:21:21Z,nasim-core,0.10.1,Abolfazl Ranjbaran <abolfazlranjbaran.dev@gmail.com>,MIT AND CC-BY-4.0 AND GPL-3.0-only,675764,"Persian-first Python library for Iran: national city directory, weather and air-quality providers, an exact Jalali calendar and the complete Hafez divan."
+2026-12-07T14:21:27Z,nasim-api,0.18.0,Abolfazl Ranjbaran <abolfazlranjbaran.dev@gmail.com>,MIT AND OFL-1.1 AND CC-BY-4.0 AND GPL-3.0-only,908938,"FastAPI service and installable PWA for NASIM (نسیم): Persian weather, air quality, decisions, Hafez readings and an optional AI chat."
+2026-12-07T14:22:18Z,calabi-bcs,0.1.0,Calabi,Apache-2.0,83164,BCS (Binary Canonical Serialization) for Python
+2026-12-07T14:22:24Z,ytcli-term,0.1.2,tobuff,0BSD,189761,"Minimal YouTube frontend for the terminal: search, pick, play with mpv."
+2026-12-07T14:23:41Z,edition-readiness,0.1.0,ERPwright <hello@erpwright.com>,LGPL-3.0-or-later,180301,"Edition and upgrade readiness report for Odoo 16/17 databases (local, read-only)."
+2026-12-07T14:24:17Z,pyctx-llm,0.1.0,ZeroTang <tangziye3@gmail.com>,MIT,65475,基于 HTTPS 的 LLM 上下文与文件流式传输客户端库，支持文件、目录与对话载荷收发及 SHA-256 校验。
+2026-12-07T14:24:32Z,standup-kit,0.1.0,Bhargav Dakwala,MIT,11594,Daily standup report generator: what you committed across all your git repos
+2026-12-07T14:27:25Z,twelve-tts,0.1.0,Marvin Salimi,Apache-2.0,131770,"Self-hosted long-form text-to-speech in any voice: open weights, every take checked and redrawn when it fails."
+2026-12-07T14:27:47Z,napari-scopeone,0.1.0,Tianyi Zhao,BSD-3-Clause,14593,Acquire with ScopeOne from napari
+2026-12-07T14:27:50Z,ovid-ext-documents,0.1.0,Galtozzy <galtozzy+git@gmail.com>,MIT,24727422,"Rust format handlers for PDF, DOCX, DOC, spreadsheets and CSV in the Ovid read tool"
+2026-12-07T14:28:22Z,pewpew-map,0.1.1,,MIT,4084000,"Live map of your network traffic: remote hosts, traceroute paths and the LAN, from tshark capture or a pcap (experimental)"
+2026-12-07T14:29:08Z,uv-demo-ethere,0.1.0,ethere,,2523,Add your description here
+2026-12-07T14:30:08Z,holoscan-radar,0.0.0a0,NVIDIA Kitmaker Team,Apache-2.0,1066,Zero version placeholder for holoscan_radar
+2026-12-07T14:30:43Z,holoscan-radar-cu13,0.0.0a0,NVIDIA Kitmaker Team,Apache-2.0,1076,Zero version placeholder for holoscan_radar_cu13
+2026-12-07T14:35:31Z,ovid-extensions,0.1.0,Galtozzy <galtozzy+git@gmail.com>,MIT,4154,"Install the Ovid plugins that EzyGang supports, one extra for each plugin"
+2026-12-07T14:36:32Z,tracegrade,0.8.1,The Tracegrade contributors,MIT,247463,"Trajectory-level evals for AI agents: grade tool use, final answers, step efficiency, and run-to-run regressions."
+2026-12-07T14:37:32Z,l2r1,2.2.0,Chutiphong Bunloed <synthesis496@gmail.com>,"GNU AFFERO GENERAL PUBLIC LICENSE Version 3, 19 November 2007 Copyright (C) 2007 Free Software Foun…",1939859,Zero-dependency progressive lossless 12-bit rANS entropy codec for 1-D sensor and telemetry streams.
+2026-12-07T14:42:26Z,okdata-mcp,0.1.0,okdata <hello@okdata.online>,MIT,27997,"okdata MCP server over stdio, for Claude Desktop, Cursor and other local MCP clients: the social data API and MCP server for AI agents. TikTok, YouTube, Instagram, X, Reddit, RedNote (Xiaohongshu), D…"
+2026-12-07T14:43:31Z,pysilentpayments,1.0.0,Yoav Haimov <haimovyoav.work@gmail.com>,MIT OR Apache-2.0,35713731,Bitcoin Silent Payments (BIP-352) on top of libsecp256k1's silentpayments module
+2026-12-07T14:44:48Z,comecero,1.0.0,Comecero <support@comecero.com>,MIT,198869,The Comecero API client for Python
+2026-12-07T14:44:57Z,nexaitrace,0.1.0,NexSevai Technologies <hello@nexsevai.com>,MIT,11154,"Send your AI agent's OpenTelemetry traces to NexAITrace, self-hosted AI agent monitoring, in one line"
+2026-12-07T14:46:01Z,langchain-okdata,0.1.0,okdata <hello@okdata.online>,MIT,17153,"LangChain tools for okdata, the social data API for AI agents: TikTok, YouTube, Instagram, X, Reddit, RedNote (Xiaohongshu), Douyin, WeChat and more, paid per call."
+2026-12-07T14:46:02Z,milhouse,0.6.1,Jeremy K. Johnson,MIT,202310,"Run a task list through Claude Code, one fresh session per task"
+2026-12-07T14:48:28Z,usagectl,0.1.0,Understudy Labs,MIT,363838,"Usage and cost reports for coding agents (per day, week, month, session, PR), and where the spend comes from."
+2026-12-07T14:48:58Z,foist,0.1.0,Fergus Baker,GPL-3.0-or-later,500600,Mutli-dimensional astrophysical model interpolators.
+2026-12-07T14:49:05Z,pyrefman-ris,0.1.0a1,,MIT,23543,RIS importer and exporter plugin for pyrefman
+2026-12-07T14:49:13Z,pyrefman-csv,0.1.0a1,,MIT,8658,CSV exporter plugin for pyrefman
+2026-12-07T14:52:54Z,jasminetea,0.1,Farès Blibeche <faresblibeche@gmail.com>,MIT,25554,"Information-theoretic toolbox for resolution and relevance (Marsili & Roudi, 2022)."
+2026-12-07T14:54:35Z,prymestudy-connect,1.0.1,,Apache-2.0,14086,Official Python SDK for PrymeStudy Connect institutional integrations.
+2026-12-07T14:55:08Z,facetdb,0.1.0,,MIT,8191405,"Python binding for facetdb, an embedded index for faceted search"
+2026-12-07T14:55:17Z,oficyna,26.12,Fundacja Wolne Lektury,AGPL-3.0-or-later,9932565,"Converter from WolneLektury.pl XML-based language to XHTML, TXT and other formats"
+2026-12-07T14:57:10Z,devpulse-aisolusoft,0.1.1,AISoluSoft,MIT,20126,Offline-first developer error diagnostics and log fingerprinting toolkit
+2026-12-07T14:57:25Z,mirage-dev,1.0.0,HauLTCE,"MIT License Copyright (c) 2026 HauLTCE Permission is hereby granted, free of charge, to any person…",141576,"Instant stateful local backend simulator inferred directly from your frontend, mobile, or client codebase."
+2026-12-07T14:59:33Z,mi-fitness-mcp,0.7.1,"HUAYUE1024 <HUAYUE1024@users.noreply.github.com>, Aleksej Kubulashvili <kubulashvili@users.noreply.…",MIT,1015272,"Local-first Mi Fitness (Xiaomi Band / Watch) MCP server, REST API, CLI & web dashboard"
+2026-12-07T15:02:31Z,de-topo-syntax,0.1.0,Haoyu Xi,MIT,48873,"German topological field model (Vorfeld, Linke/Rechte Satzklammer, Mittelfeld, Nachfeld), recursive clause AST, and conservative case resolution built on spaCy."
+2026-12-07T15:02:50Z,morning-brew,0.1.0,Christopher Anderson,Apache-2.0,444930,Launchd-driven triage of Homebrew upgrades
+2026-12-07T15:03:21Z,kredobank-parser,0.1.0,vlshe,MIT,26744,Minimal Kredobank PDF account statement parser and CLI
+2026-12-07T15:03:53Z,lenta-casino,0.4.1,lenta <noreply@example.com>,MIT,180242,"Аудируемое казино с публичной лентой билетов: commit-reveal исходы, RTP из ленты, MCP-сервер для агентов. Симуляция."
+2026-12-07T15:04:37Z,ai-startup-mcp,0.1.0,Arsh Raza Zaidi,MIT,25883577,"An AI-powered MCP server for startup validation, market research, competitor analysis, and more."
+2026-12-07T15:05:18Z,structax,0.1.0,Naoki Kiyohara,Apache-2.0,1845113,"Structured linear algebra, planned from the structure of the problem"
+2026-12-07T15:06:03Z,syntiq-mt5,0.3.0,Lucifer516-sudoer,MIT,104596,"A typed, testable Python interface for MetaTrader 5."
+2026-12-07T15:07:50Z,prismquant-os,0.11.0,PrismQuant Contributors,Apache-2.0,4773810,PrismQuant — Spectral Manifold & Counterfactual Self-Evolving Multi-Venue Quant Terminal
+2026-12-07T15:08:24Z,pcb-router,0.1.0a1,EmbeddedCI,Apache-2.0,656889,"Agent-driven layout loop for KiCad: BGA escapes, buses with FPGA pin swaps, KiCad DRC checked"
+2026-12-07T15:08:31Z,pcb-router-native,0.1.0,,Apache-2.0,1205980,"Optional native kernels for pcb-router (grid A* and flood fill, in Rust)"
+2026-12-07T15:08:32Z,perceptloom-mlops,0.0.1,PerceptLoom contributors,LicenseRef-Proprietary,4166,PerceptLoom MLOps (name reservation; functional release to follow)
+2026-12-07T15:09:45Z,montoro2020,0.1.0,revesansparole <revesansparole@gmail.com>,cc_by_nc,911155,Data and formalisms from Montoro et al. (2020)
+2026-12-07T15:10:12Z,android-autopilot,0.2.0,Windysxy,MIT,98742,"Fast, semantic-first Android UI automation & debugging CLI + Agent Skills designed for AI coding agents."
+2026-12-07T15:10:24Z,fnpdjango,0.8,Radek Czajka,LICENSE,71574,.
+2026-12-07T15:13:45Z,jvar-verify,0.6.16,,MIT,226259,"JVAR manuscript verification: DOI lookup and checked bibliographic fields, in-text citations, disclosure and structure checks"
+2026-12-07T15:14:40Z,solaris-agent,1.1.0,,Apache-2.0,1470520,Native cloud agent SDK for Python
+2026-12-07T15:16:03Z,easy-math-hk,1.0.0,,MIT,4548,"A simple Python package for basic math, conversions, and statistics."
+2026-12-07T15:16:46Z,napari-activity-monitor,0.1.0,Clément Caporal,BSD-3-Clause,1559319,Monitor and record user interactions in napari
