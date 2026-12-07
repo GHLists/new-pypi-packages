@@ -1,0 +1,53 @@
+created_at,package,version,author,license,size,summary
+2026-12-07T15:25:11Z,chronosdb,0.1.0,Ricardo Enrique Lopez Bernal,Apache-2.0,7307808,Lossless checkpoint & controlled-lossy weight view binary storage engine (CKMF/CKSG/CKCM/CKBK/CKVW/CKSU/CKSM) for ML training
+2026-12-07T15:31:59Z,goodgosh-adbudget,0.1.0,GOOD GOSH!,Apache-2.0,16924,Batch first-order ad budget and refund sensitivity for ecommerce teams
+2026-12-07T15:50:40Z,corpusatlas,0.1.0,anoush a-p <anoush.azar-pey@epfl.ch>,AGPL-3.0-only,164297,"Extract text, compute embeddings, cluster with HDBSCAN, and visualize topics in a 2D latent space."
+2026-12-07T17:18:55Z,coastline-mlx,0.1.0,inductive.ml,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",242666,"Apple Silicon MLX inference runtime, native MTP speculative engine, and OpenAI-compatible server for Coastline sub-2-bit Qwen3.8-27B models — built by inductive.ml"
+2026-12-07T17:19:08Z,lupaxa-terminal-theatre,0.1.0,The Lupaxa Project,"MIT License Copyright (c) The Lupaxa Project Permission is hereby granted, free of charge, to any p…",24572,Offline command-line theatre that produces convincing developer activity without doing any work.
+2026-12-07T17:19:48Z,ovhcloud-occam,0.0.1,OVHcloud <opensource@ovh.net>,,2046,A short description of your package
+2026-12-07T17:20:07Z,uppercut-poly-meshes,1.0.0,Uppercut Labs <packages@uppercut-labs.com>,MIT,28405,"Regular-polyhedron meshes (exact vertex sets, exact hull, icosphere) and C-array emitters for float and fixed-point console layouts. Standard library only."
+2026-12-07T17:20:22Z,tutela,0.1.0,Lumantir <contact@lumantir.com>,MIT,53117,"An AI may use your browser, under guard: allowed sites, blocked sites, a person's yes before risky actions, and a hash-chained journal, in front of the Chrome DevTools MCP server."
+2026-12-07T17:20:46Z,uppercut-iso-normalize,1.1.0,Uppercut Labs <packages@uppercut-labs.com>,MIT,29368,"Build a PlayStation 2 data disc from an ELF and make disc images byte-reproducible: fixed dates, ISO 9660 version suffixes and a checked SYSTEM.CNF and ELF."
+2026-12-07T17:21:16Z,vdwp,0.3.0,Masakazu Matsumoto,MIT,129263,van der Waals--Platteeuw statistical thermodynamics library for clathrate hydrates.
+2026-12-07T17:21:56Z,uppercut-pad-replay-tools,1.0.0,Uppercut Labs <packages@uppercut-labs.com>,MIT,31528,"Build and check controller replay files and capture scripts for game ports, and export a replay as a Dolphin DTM."
+2026-12-07T17:23:00Z,uppercut-c-style,1.0.0,Uppercut Labs <packages@uppercut-labs.com>,MIT,25085,"A fixed-width C style check: integer spellings, pointer stars on the type and bounded byte-range loops, configured per repository."
+2026-12-07T17:23:07Z,arcanum-sdk,4.0.0,Arcanum Contributors,Apache-2.0,29424,"Open, non-custodial governance SDK for autonomous AI money on Arc."
+2026-12-07T17:23:35Z,kraal,0.1.1,GT47THY,MIT,42308,"Agent action firewall: policy, approvals, limits, and tamper-evident audit for AI agent tool calls."
+2026-12-07T17:26:16Z,webwork,2.0.2,Blues Liu,,4882458,Blues's core library
+2026-12-07T17:27:09Z,coast-planner,0.1.0,BYU MAGICC Lab,BSD-3-Clause,34045551,"COAST: real-time minimum-snap B-spline trajectory planning through Safe Flight Corridors (C++17 engine, Python bindings)"
+2026-12-07T17:34:08Z,kosa8-pqcscan,0.1.1,kosa8 <contact@kosa8.com>,Apache-2.0,60052,"Find quantum-vulnerable cryptography (RSA, ECDSA, ECDH, EdDSA, DH, X25519) and post-quantum use (ML-KEM, ML-DSA, SLH-DSA) in code, configs, keys and dependencies."
+2026-12-07T17:35:51Z,shellcentral,1.0.0,Shell Central contributors,GPL-3.0-only,168885320,"SSH / serial / SFTP toolkit for automotive & embedded work — a Python library, a CLI, and a Qt (PySide6) GUI with a real VT100 terminal. Native serial-over-RDP and offline OpenSSH install included."
+2026-12-07T17:39:24Z,perceptloom,0.0.1,PerceptLoom contributors,LicenseRef-Proprietary,4045,PerceptLoom Python SDK (name reservation; functional release to follow)
+2026-12-07T17:40:32Z,verifold-ai,0.12.0,,MIT,182657,A headless protocol and runtime where coding agents collaborate as a society.
+2026-12-07T17:40:42Z,methodsmith,0.1.0,Chijioke Christopher Uhegwu,MIT,1789395,"From pipeline environment to verified methods text, with citations you can trust."
+2026-12-07T17:42:14Z,pydatalake,0.1.0,Avik Basu,Apache-2.0,441841,"Write one query, run it anywhere: unified data access across Athena, Databricks, DuckDB and BigQuery"
+2026-12-07T17:43:50Z,furros-i18n,1.0.1,FurrOS Team <team@furros.xyz>,MIT,68829,"Translation tooling for FurrOS: load, validate, extract and check localization strings"
+2026-12-07T17:43:51Z,kodser-modes,0.0.1,,MPL-2.0,21045,Python SDK for kodser harness modes
+2026-12-07T17:45:55Z,go-fast-docs,0.7.2,Andrew O'Shei,MIT,46531993,"Read PDF, Office, OpenDocument, email, HTML, XML and more into one model of text, tables and the places they came from"
+2026-12-07T17:46:25Z,pigmentum,0.2.0,Lumantir <contact@lumantir.com>,MIT,54848,"Let any AI use Canva. You approve: a guard between any MCP client and Canva's official MCP server, with approval before saving, deleting, commenting or publishing, export limits and a hash-chained jo…"
+2026-12-07T17:47:55Z,nginx-trafficlight,0.1.0,Romatrix Labs,Apache-2.0,194608,"Semantic diff for nginx configs: see which requests route differently before you deploy, and find unreachable locations."
+2026-12-07T17:47:57Z,pgl-functions,0.2.0,Renan Santos Mendes <renansantosmendes@gmail.com>,MIT,73424,"Light machine learning, MLOps and GenAI utilities for post-graduation courses, without PyTorch, TensorFlow or Keras"
+2026-12-07T17:51:20Z,ecourier,0.1.0,eCourier ApS,MIT,90026,Synchronous Python client for the eCourier API
+2026-12-07T17:51:36Z,photoalign,0.1.0a1,Jifeng Wu <jifengwu2k@gmail.com>,MIT,19433,Align a sequence of raster images.
+2026-12-07T17:53:41Z,minus-sdk,0.1.0,Cosmo Tech Team,MIT,66123,"Synchronous Python client for the Cortex document analysis API, reached through WiziProx."
+2026-12-07T17:55:29Z,ssgrasping,0.1.0,Siddhartha Srinivasa,MIT,356468,"Robot-neutral grasping and manipulation skills over ssrobot: pick, place, drop into a container, retract, guarded moves, and grasp checks"
+2026-12-07T17:55:42Z,rostainer-k8s,0.0.1,,MIT,12576755,"rostainer plugin: Kubernetes manifests (k0s, k3s, any cluster) for a workspace's packages"
+2026-12-07T18:00:16Z,temsor-stitch-mcp,0.2.0,,MIT,31807,"MCP server for Temsor Stitch: turn a logo into machine embroidery files (DST, PES, JEF, EXP, VP3)"
+2026-12-07T18:00:53Z,halex,0.1.0,Maximilian König <47715517+makoeta@users.noreply.github.com>,,77557,Multi-agent framework that trains and orchestrates specialized Expert Agents on-demand via In-Context Reinforcement Learning.
+2026-12-07T18:02:17Z,shreya-patil-excel-mcp-server,0.1.2,,,21141,Add your description here
+2026-12-07T18:04:14Z,asusius,0.3.3,Hamza Gouda <hraafat357@gmail.com>,GPL-3.0-or-later,1207498,Control core for ASUS TUF/ROG laptops on Linux
+2026-12-07T18:05:39Z,curia-mcp,0.1.0,Shapeshifter Technologies,MIT,68839,Curia's MCP server and pre-action hooks for Claude Code and Codex
+2026-12-07T18:07:11Z,ciparity-actions,0.1.0,,MIT,65499,Compare local development conditions with declared GitHub Actions jobs
+2026-12-07T18:07:51Z,se-math-ops,0.1.0,Denise Case,MIT,77350,Research instrument for exploring the structural and compositional organization of mathematical knowledge with preserved attribution.
+2026-12-07T18:08:33Z,calphad-ipywidget,0.1.0,Igor Jordão,MIT,166632,ipywidget (anywidget) that makes pycalphad easier to use in Google Colab and Jupyter
+2026-12-07T18:10:24Z,floorcheck,0.2.0,Monish Soundar Raj,MIT,63789,"Score temporal video grounding with its content-free floor: official mIoU next to floor-normalised, length-free (cIoU) and length-calibrated scores, plus blind floors and floor-aware GEBD scoring."
+2026-12-07T18:11:28Z,pysimed,0.1.0,"Larry Leemis, Raghu Pasupathy",MIT,506017,Discrete-event simulation tools with animated visualizations
+2026-12-07T18:12:19Z,aritheia,0.1.0,INTOSYN,Apache-2.0,10287878,A computational integrity framework for AI infrastructure: exact checks for silent numerical errors on accelerators
+2026-12-07T18:12:52Z,hexn,0.0.1,Brian St. Marie,GPL-3.0-only,3293,HexN: the first superhuman Catan AI (name reservation; install from GitHub)
+2026-12-07T18:12:53Z,hexset,0.0.1,Brian St. Marie,GPL-3.0-only,3416,HexSet: a Catan rules engine and research platform (name reservation; install from GitHub)
+2026-12-07T18:13:17Z,byx-partner-connections,0.0.1,,LicenseRef-Proprietary,2712,"Nome reservado pela BYX Capital. Pacote interno, nao use."
+2026-12-07T18:13:26Z,byx-temporal-codecs,0.0.1,,LicenseRef-Proprietary,2659,"Nome reservado pela BYX Capital. Pacote interno, nao use."
+2026-12-07T18:18:21Z,crawlutron-admit,0.2.0,Adam Barber,MIT,59768,"Resource-adaptive paced admission: typed lanes, leases, floor law, and cgroup-aware sensing"
+2026-12-07T18:18:23Z,crawlutron-api,0.2.0,Adam Barber,MIT,17287,The Crawlutron service app: owns the Dockerfile and the running container
+2026-12-07T18:18:24Z,crawlutron-cli,0.2.0,Adam Barber,MIT,20448,The Crawlutron CLI app: owns the crawlutron console script
+2026-12-07T18:18:25Z,crawlutron-mcp-sdk,0.6.0,Adam Barber,MIT,43789,Transport-agnostic Model Context Protocol (2026-07-28) surface for the Crawlutron crawler
