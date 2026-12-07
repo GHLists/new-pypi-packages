@@ -1,0 +1,61 @@
+created_at,package,version,author,license,size,summary
+2026-12-07T05:23:42Z,gl-agent-binary,0.0.1b1,Gen AI SDK Team,,1147985,Reusable integration between Deep Agents and GL SDK components.
+2026-12-07T06:21:10Z,livingproof-reporter,2.0.0,,Apache-2.0,41799,Static viewer and loopback server for Living Proof Labs verification results.
+2026-12-07T06:22:55Z,aimm-telegram,0.1.0,Bo Peng <ben.bob@gmail.com>,AGPL-3.0-or-later,53078,Telegram notifications for AI Marketplace Monitor
+2026-12-07T06:23:32Z,aimm-pushover,0.1.0,Bo Peng <ben.bob@gmail.com>,AGPL-3.0-or-later,46016,Pushover notifications for AI Marketplace Monitor
+2026-12-07T06:24:08Z,aimm-pushbullet,0.1.0,Bo Peng <ben.bob@gmail.com>,AGPL-3.0-or-later,43014,Pushbullet notifications for AI Marketplace Monitor
+2026-12-07T06:25:42Z,blackboard-lock,0.1.0,"Green Axis (Wuxi) Technology Co., Ltd.",Apache-2.0,74330,Zero-LLM plain-language spec lock & blind reverse-translation audit gate (Git hook + CI + MCP) that stops AI coding agents from self-grading or drifting.
+2026-12-07T06:26:42Z,odoo-addon-l10n-ch-country-state-translated,19.0.1.0.0.1,"Camptocamp, Odoo Community Association (OCA)",AGPL-3,95722,One translated state per canton instead of one per language
+2026-12-07T06:27:08Z,adaptive_ts,0.0.1,David O'Gara,,28079,Adaptive Emulation and Thompson Sampling
+2026-12-07T06:27:54Z,aimm-facebook,0.1.0,Bo Peng <ben.bob@gmail.com>,AGPL-3.0-or-later,109658,"Facebook Marketplace for AI Marketplace Monitor, for personal use"
+2026-12-07T06:28:14Z,dromic,0.1.0,dromic contributors,MIT,380380,"Fast, accurate, vectorized WGS84 rhumb line (loxodrome) and geodesic (orthodrome) course and distance."
+2026-12-07T06:30:40Z,guantai,0.1.0,元极恒一 (tanbopiao),MIT,8709,Permit gate MCP: rule-checked permits with hash verification and revocation. Pure stdlib.
+2026-12-07T06:33:55Z,viewdat,0.1.0rc1,Viewdat contributors,MIT,226758,"Viewdat server SDK for Python: server-driven UI documents, ops, sections, progressive documents, live channels, and an ASGI adapter."
+2026-12-07T06:34:34Z,cvrender,0.1.0,MI77-LAB,MIT,27438,"A configurable CV renderer with YAML-based composition, flexible layouts, interchangeable themes, custom CSS and HTML/PDF output."
+2026-12-07T06:38:37Z,briefnexus,2.2.0,w0odst0ck,MIT,255427,可复用的网页采集能力库：抓取、正文抽取、CDP 渲染、声明式采集器
+2026-12-07T06:39:29Z,das3-tools,3.0.10,Chris Piker,LGPL-2.1-only AND GPL-2.0-or-later AND Apache-2.0 AND MIT AND Unlicense AND LicenseRef-Public-Domai…,6192973,"das2C programs for das servers and stream pipelines: das_fetch, binners, format converters, CDF output and SPICE"
+2026-12-07T06:41:09Z,arabybot,1.0.0,ArabyBot <support@arabybot.com>,MIT,36984,"Official Python SDK for ArabyBot: send WhatsApp templates and messages, WhatsApp OTP verification codes, and the store API (orders, products, signed webhooks)."
+2026-12-07T06:43:14Z,tribbie-brige,0.1.0,,MIT,77778,"Ultra-thin, zero-dependency, chat-first Telegram bridge for local AI CLIs (agy, claude, codex, dsh) and Gemini API."
+2026-12-07T06:43:21Z,bakkai-mahjong-arena,0.1.0,sdbds,AGPL-3.0-or-later,6735071,"High-speed Riichi Mahjong engine, customizable rules, MahJax LUTs, replay formats, CompactV4 Lance cache, parallel CPU VecEnv, and CUDA GPU acceleration"
+2026-12-07T06:43:49Z,kupel,0.9.2,Leucosiann,MIT,192297,"Focus-agnostic OSINT investigation skill and CLI for AI agents — live-verified open APIs, optional local CLIs, and an evidence-first epistemic spine."
+2026-12-07T06:44:18Z,toolglot,0.1.0,Agentdrops,Apache-2.0,114638,"One tool schema, every model: fix LLM tool/function-calling JSON Schemas for OpenAI, Anthropic, Gemini, DeepSeek, Kimi and local models, with a report of every change."
+2026-12-07T06:47:22Z,agno-harness,0.3.18,Eliyar Eziz,MIT,1245953,"Enterprise agent scaffolding: you write the business and the cards; resume, compression, and channels are production-ready"
+2026-12-07T06:48:07Z,kvscope,0.2.0,Yifan Tang <yifant584@gmail.com>,MIT,61137,"nvtop for the KV cache of vLLM, SGLang & paged-infer: per-replica KV usage, preemptions, KV offload tiers, PD transfer, and silent prefix-cache misses (prefix-xray)"
+2026-12-07T06:48:08Z,livingproof-results,1.1.1,,Apache-2.0,26502,"Canonical results folder format, storage API, and CLI for Living Proof Labs."
+2026-12-07T06:49:24Z,aimm-ebay,0.1.0,Bo Peng <ben.bob@gmail.com>,Apache-2.0,65200,eBay for AI Marketplace Monitor
+2026-12-07T06:50:10Z,livingproof-results-github-actions,1.1.0,,Apache-2.0,26881,GitHub Actions artifact store adapter and CLI for Living Proof Labs results.
+2026-12-07T06:50:30Z,eca-neighbors,0.0.2,,BSD-3-Clause,3609033,"Exact k-nearest neighbours and the shared-nearest-neighbour graph for single-cell embeddings, built for the ECA project"
+2026-12-07T06:52:09Z,aimm-unitysvc,0.1.0,Bo Peng <ben.bob@gmail.com>,Apache-2.0,49756,"UnitySVC AI, notifications and email for AI Marketplace Monitor"
+2026-12-07T06:53:52Z,session-memory-mcp,0.1.0,,,20835,MCP server for searching Claude Code session history mirrored from a SignalHub daemon (SQLite + FTS5).
+2026-12-07T06:54:00Z,anyfiles,0.2.2,,Apache-2.0,2814761,"File type detection for Python, written in Rust: the format, MIME type, and extensions of image, audio, video, font, PDF, and office files"
+2026-12-07T06:55:32Z,eca-harmony,0.2.5,,MIT,38737912,"Fast Harmony batch correction on CPU and GPU, built for the ECA project"
+2026-12-07T06:55:41Z,eca-doublet,0.1.0,,MIT,1080766,"Scrublet doublet detection, fast and exact, built for the ECA project"
+2026-12-07T06:57:15Z,ubuntu-secure-mcp,1.0.0,,Apache-2.0,116492,Security-hardened Model Context Protocol (MCP) server for controlled remote Ubuntu workstation access over Streamable HTTP and stdio.
+2026-12-07T06:59:15Z,abdm-fhir-check,0.1.0,Pravesh Singh <hello@praveshsingh.com>,MIT,14781,"Zero-dependency validator and CLI for Indian ABDM (ABHA numbers, ABHA addresses, M1/M2/M3 webhooks) and HL7 FHIR R4 bundles."
+2026-12-07T07:02:10Z,vnstock-oapi,0.0.1,Vnstock,,2013,Tên giữ chỗ của Vnstock. Thư viện thật không phát hành trên PyPI.
+2026-12-07T07:02:11Z,vnstock-chart,0.0.1,Vnstock,,2025,Tên giữ chỗ của Vnstock. Thư viện thật không phát hành trên PyPI.
+2026-12-07T07:02:13Z,vnstock-bt,0.0.1,Vnstock,,1984,Tên giữ chỗ của Vnstock. Thư viện thật không phát hành trên PyPI.
+2026-12-07T07:02:57Z,anyfiles-audio,0.2.2,,Apache-2.0,7207018,"Fast audio metadata for Python, written in Rust: duration, stream properties, tags, and cover art of MP3, M4A, FLAC, WAV, AIFF, Ogg, and Opus files"
+2026-12-07T07:04:57Z,anyfiles-font,0.2.2,,Apache-2.0,2409391,"Font format detection for Python, written in Rust: TTF, OTF, TTC, WOFF, WOFF2, and EOT"
+2026-12-07T07:04:59Z,datasentinel-ai,0.2.2,AdithyaM,"MIT License Copyright (c) 2026 AdithyaM Permission is hereby granted, free of charge, to any person…",239795,"Generalized dataset reliability analyzer for data quality, distribution shifts, outliers, duplicates, data leakage, and feature inconsistencies."
+2026-12-07T07:06:41Z,action-local,0.0.1b5171,Circles,Other/Proprietary License,6918,PyPI Package for Circles action-local Python
+2026-12-07T07:07:05Z,anyfiles-image,0.2.2,,Apache-2.0,14903098,"Fast image processing for Python, written in Rust: PNG and JPEG codecs, pixelmatch image diffs, SSIM, resize, and imagehash perceptual hashes"
+2026-12-07T07:07:29Z,shtrih-print-sdk,1.0.0,,MIT,200881,Typed Python SDK for ШТРИХ-ПРИНТ label-printing scales
+2026-12-07T07:08:06Z,semdrift-contracts,0.1.0,Dip Pansuriya,Apache-2.0,47840,Baseline-only semantic profiles and statistical contract drift reports
+2026-12-07T07:08:21Z,django-admin-metrics,0.1.0,Amin Amerian,MIT,16175,Declarative KPI metrics strip above Django admin changelists.
+2026-12-07T07:09:16Z,anyfiles-office,0.2.2,,Apache-2.0,2459475,"Office document detection for Python, written in Rust: DOCX, XLSX, PPTX, OpenDocument, legacy DOC/XLS/PPT, and RTF"
+2026-12-07T07:11:24Z,anyfiles-pdf,0.2.2,,Apache-2.0,22211916,"PDF page operations for Python, written in Rust: merge, split, select, remove, reorder, and rotate pages, read page boxes, and detect PDF files"
+2026-12-07T07:12:57Z,njalign,0.1.0,jphil101,MIT,7021,"Neighbour-joining trees from an aligned FASTA file: K80 distances, rooting, bootstrap and a plot in one call"
+2026-12-07T07:13:31Z,anyfiles-video,0.2.2,,Apache-2.0,2434469,"Video format detection for Python, written in Rust: MP4, MOV, 3GP, WebM, Matroska, AVI, FLV, and MPEG streams"
+2026-12-07T07:14:43Z,geofunc,1.0.0,Zehan Zheng,Apache-2.0 AND BSD-3-Clause AND MIT AND OFL-1.1 AND Bitstream-Vera AND PSF-2.0 AND CC-BY-4.0 AND CC…,13216370,"GeoFunc: a functional geometry language. Short Python programs over `gf` that build a mesh, executed in Blender 5.0.1."
+2026-12-07T07:14:44Z,geofunc-extra-objects,1.0.0,Zehan Zheng,GPL-2.0-or-later AND MIT,130688,"Blender's former 'Extra Objects' curve add-on (unmodified), packaged for the GeoFunc runtime: the optional part of geofunc that two of its routes need (gf.spiral, gf.lathe of a curve object)."
+2026-12-07T07:14:58Z,clika-runtime,0.1.1,,MIT,10741,Inference runtime for Clika-compiled models — load .clika packages onto CPU/CUDA/edge accelerators with a NumPy-friendly forward surface.
+2026-12-07T07:16:45Z,codwen-sdk,0.123.0,Codwen <support@codai.ro>,MIT,592964,"Official Python SDK for the Codwen AI gateway — chat, messages, responses, streaming, agents, sessions, hosts, tasks, account."
+2026-12-07T07:17:47Z,pqwire,1.0.0,drakhaw <dimas@wisnu.im>,GPL-3.0-only,254233,"Hybrid post-quantum encryption (X-Wing / QSF: ECDH + ML-KEM) for APIs, VPNs, files and any transport"
+2026-12-07T07:17:50Z,indialens-mcp,0.1.0,,MIT,92174,"IndiaLens: an MCP server for daily life in India: mandi prices, weather, air quality, gold & silver rates and pincode lookup, from free public APIs."
+2026-12-07T07:17:56Z,fama-french-factors,0.1.0,,MIT,267023,"Daily Fama-French factor returns for the US, Japan, Hong Kong, Singapore, Korea and Taiwan, and an MCP server for the factor betas of any fund"
+2026-12-07T07:18:11Z,crawlbyte,0.1.1,,MIT,11064,"Python SDK for the Crawlbyte web crawling and content extraction service — submit crawl jobs, stream records, extract Markdown/JSON for RAG."
+2026-12-07T07:18:31Z,defenseclaw,0.1.1,,MIT,14118,"Adaptive security policy for multi-agent systems — evaluate, decide, and learn from operator feedback."
+2026-12-07T07:19:07Z,peliscan-mcp,0.3.0,,,90382,Turn a public web page into a reusable data API: MCP tools for the Peliscan Data API
+2026-12-07T07:19:49Z,krova,0.1.1,,MIT,12886,"Python SDK for Krova Cloud: deploy serverless edge functions, schedule jobs, and manage object storage."
+2026-12-07T07:20:38Z,brokersocket,0.1.0,Brokersocket <tech@brokersocket.com>,MIT,143773,Python client for the Brokersocket API: trade MetaTrader 5 accounts hosted by Brokersocket.

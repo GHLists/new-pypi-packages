@@ -1,27 +1,27 @@
 {
   "list": {
-    "count": 42,
-    "from": "2026-12-07T05:21:01.369881Z",
-    "path": "data/new-packages-2026-12-07T06-21-07-563027Z.csv",
-    "to": "2026-12-07T06:21:07.563027Z"
+    "count": 60,
+    "from": "2026-12-07T06:21:07.563027Z",
+    "path": "data/new-packages-2026-12-07T07-20-48-068865Z.csv",
+    "to": "2026-12-07T07:20:48.068865Z"
   },
   "pending": [
     {
-      "attempts": 2,
+      "attempts": 1,
+      "created_at": "2026-12-07T06:41:31Z",
+      "package": "abigate",
+      "since": "2026-12-07T06:21:07.563027Z",
+      "version": null
+    },
+    {
+      "attempts": 3,
       "created_at": "2026-12-07T04:46:59Z",
       "package": "alskit",
       "since": "2026-12-07T04:19:22.938127Z",
       "version": null
-    },
-    {
-      "attempts": 1,
-      "created_at": "2026-12-07T05:23:42Z",
-      "package": "gl-agent-binary",
-      "since": "2026-12-07T05:21:01.369881Z",
-      "version": null
     }
   ],
-  "serial": 44707814,
+  "serial": 44709659,
   "source_truncated": false,
-  "window": "2026-12-07T06:21:07.563027Z"
+  "window": "2026-12-07T07:20:48.068865Z"
 }
