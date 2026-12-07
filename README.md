@@ -8,37 +8,39 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 23:19 UTC
+## Latest list — 2026-12-07 00:19 UTC
 
-New packages created between 2026-12-06 22:20 UTC and 2026-12-06 23:19 UTC.
+New packages created between 2026-12-06 23:19 UTC and 2026-12-07 00:19 UTC.
 
-[Full CSV](data/new-packages-2026-12-06T23-19-00-882552Z.csv)
+[Full CSV](data/new-packages-2026-12-07T00-19-01-59728Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-12-06 22:19:45 | [d9d-kernel](https://pypi.org/project/d9d-kernel/) | 0.30.0 | Maksim Afanasev | 12.1 kB | GPU kernels for training in PyTorch, from the d9d training framework |
-| 2026-12-06 22:22:59 | [ddi2sdmx](https://pypi.org/project/ddi2sdmx/) | 0.0.1 | pbisson44 <pbisson44@users.no… | 4.3 MB | Convert DDI-Lifecycle 3.x metadata into valid SDMX-ML 3.0 Data Structure Defini… |
-| 2026-12-06 22:23:24 | [curegex](https://pypi.org/project/curegex/) | 0.1.0 | Enrico Shippole | 2.2 kB | Add your description here |
-| 2026-12-06 22:27:23 | [luneby](https://pypi.org/project/luneby/) | 0.1.0 |  | 45.0 kB | Random lyric snippets from Spotify/YouTube playlists for Discord bots |
-| 2026-12-06 22:29:05 | [midstate](https://pypi.org/project/midstate/) | 0.0.1 | Walter Vargas | 6.1 kB | Declarative state for TrueNAS SCALE: describe it, plan the changes, apply them. |
-| 2026-12-06 22:30:56 | [bookamate-mcp](https://pypi.org/project/bookamate-mcp/) | 0.1.0 | Daniel Wagner | 26.6 kB | Unofficial local MCP server for the bookamat API, built on bookamate |
-| 2026-12-06 22:33:33 | [morningdaw-update](https://pypi.org/project/morningdaw-update/) | 0.1.0 | Lackluster Opsec | 85.9 kB | Unattended updater for MorningDAW (Morningdew Media AB) |
-| 2026-12-06 22:37:57 | [ringnce](https://pypi.org/project/ringnce/) | 0.1.0 | Enrico Shippole | 2.2 kB | Add your description here |
-| 2026-12-06 22:40:17 | [feistel-rs](https://pypi.org/project/feistel-rs/) | 1.0.0 | Samuel Giffard <samuel@giffar… | 271.5 kB | Reversible integer identifier encoding with a Rust extension |
-| 2026-12-06 22:41:35 | [ordnung](https://pypi.org/project/ordnung/) | 0.1.0 | Eugene Liukin | 120.9 kB | Puts the members of Python modules and classes in the order you configure: a ch… |
-| 2026-12-06 22:47:00 | [ddi2sdmx-core](https://pypi.org/project/ddi2sdmx-core/) | 0.0.1 | pbisson44 <pbisson44@users.no… | 3.4 MB | Fast DDI-Lifecycle reader for ddi2sdmx (Rust) |
-| 2026-12-06 22:51:58 | [bash32-lint](https://pypi.org/project/bash32-lint/) | 0.1.0 |  | 64.8 kB | Find bash constructs that break on macOS's /bin/bash 3.2, and run scripts under… |
-| 2026-12-06 22:53:14 | [texfleet](https://pypi.org/project/texfleet/) | 0.1.1 | Xiaoguang Wang | 1.7 MB | A lightweight web editor for LaTeX papers on your local and remote machines: br… |
-| 2026-12-06 22:56:25 | [dedup-format](https://pypi.org/project/dedup-format/) | 0.1.0 | adapt-to-it | 2.5 MB | deDUP: a compact binary format for transferring structured data, with deduplica… |
-| 2026-12-06 22:58:44 | [slurme](https://pypi.org/project/slurme/) | 0.1.0 | Shenhan Qian <shenhan.qian@tu… | 27.4 kB | Terminal UI for Slurm: jobs, GPUs, history and logs |
-| 2026-12-06 23:02:37 | [ffbridge](https://pypi.org/project/ffbridge/) | 26.12.6 | chirick | 291.9 kB | A simple bridge between ffmpeg and Python: call ffmpeg from Python exactly as f… |
-| 2026-12-06 23:04:52 | [pboot-web](https://pypi.org/project/pboot-web/) | 7.0.0 | pboot-org | 550.3 kB | An ASGI/RSGI web framework with a Flask-style API and a FastAPI-style typed lay… |
-| 2026-12-06 23:07:58 | [stdiorpc](https://pypi.org/project/stdiorpc/) | 0.1.0 | Philipp Temminghoff <philippt… | 10.5 MB | Fast Rust-backed framed stdio (NDJSON & Content-Length) and zero-copy JSON-RPC… |
-| 2026-12-06 23:10:04 | [saxson](https://pypi.org/project/saxson/) | 0.0.0 | Matt Wilson | 12.6 kB | SAX-like, streaming, event-driven JSON parser, for Python |
-| 2026-12-06 23:12:42 | [lessiswise](https://pypi.org/project/lessiswise/) | 0.1.0 |  | 244.2 kB | Traceable, verbatim extractive text pruning for LLM & RAG pipelines powered by… |
-| 2026-12-06 23:13:52 | [silent-rag](https://pypi.org/project/silent-rag/) | 0.2.0 |  | 430.1 kB | Label-free monitoring of retrieval quality in RAG, and the benchmark behind it |
-| 2026-12-06 23:14:49 | [partnerme-ai-agent-framework](https://pypi.org/project/partnerme-ai-agent-framework/) | 0.0.1 | PartnerMe AI | 12.3 kB | Open-source Python framework for always-on AI agents and multi-agent ecosystems… |
-| 2026-12-06 23:14:57 | [mozg-eval](https://pypi.org/project/mozg-eval/) | 0.2.2 |  | 1.2 MB | Vendor-neutral evals for coding-agent plugins and skills |
-| 2026-12-06 23:15:10 | [desk-automator](https://pypi.org/project/desk-automator/) | 0.1.0 | AlexNottaBen | 5.8 kB | Tools for automating actions with keyboard, mouse and screen. |
-| 2026-12-06 23:16:56 | [freepvr](https://pypi.org/project/freepvr/) | 0.2.0 | FreePVR Contributors | 217.7 kB | Clean-room PowerVR Volcanic GPU ISA & command-stream validators for Pixel 10/11 |
-| 2026-12-06 23:17:42 | [fadenstack-sdk](https://pypi.org/project/fadenstack-sdk/) | 0.3.2rc2 | "Emagin8 UG (haftungsbeschrän… | 2.3 MB | The Fadenstack SDK for Python: the server connection, the governed agent runtim… |
+| 2026-12-06 23:21:18 | [topodbx](https://pypi.org/project/topodbx/) | 0.1.0 | Theodore Papamarkou | 67.2 kB | Persistence for TopoNetX combinatorial complexes |
+| 2026-12-06 23:23:32 | [prisma-ris-dedup](https://pypi.org/project/prisma-ris-dedup/) | 0.1.0 | Abdelrahman Ibrahim Eissawy <… | 42.2 kB | Multi-database reference deduplication, Golden Record metadata synthesis, Rayya… |
+| 2026-12-06 23:23:58 | [dili-rvalue-calc](https://pypi.org/project/dili-rvalue-calc/) | 0.1.0 | Abdelrahman Ibrahim Eissawy <… | 37.4 kB | Clinical classification and regimen burden calculator for drug-induced liver in… |
+| 2026-12-06 23:25:48 | [murphydev](https://pypi.org/project/murphydev/) | 0.1.0 | Christ0f0r0s | 8.1 kB | A humorous collection of Murphy's Laws for developers. |
+| 2026-12-06 23:26:21 | [pocketnode](https://pypi.org/project/pocketnode/) | 0.1.1 | Uzair Qadir | 577.4 kB | Use a plugged-in iPhone as extra local compute for your Mac: additional CPU cor… |
+| 2026-12-06 23:26:44 | [llama-index-readers-webrouter](https://pypi.org/project/llama-index-readers-webrouter/) | 0.1.0 | Nimble | 18.3 kB | LlamaIndex reader for WebRouter: load web pages as Documents with no API key, r… |
+| 2026-12-06 23:28:20 | [langchain-webrouter](https://pypi.org/project/langchain-webrouter/) | 0.1.0 | Nimble | 22.5 kB | An integration package connecting WebRouter and LangChain: keyless web search,… |
+| 2026-12-06 23:36:06 | [autum-framework](https://pypi.org/project/autum-framework/) | 1.0.0 |  | 119.1 kB | Core framework for Autum Stack Py applications (FastAPI, Auth, Security, Storag… |
+| 2026-12-06 23:39:24 | [azimuthd](https://pypi.org/project/azimuthd/) | 0.2.1 | Azimuthd contributors | 3.7 MB | Azimuthd: one multi-IM, multi-harness agent execution and delivery system |
+| 2026-12-06 23:39:47 | [aiplat-core](https://pypi.org/project/aiplat-core/) | 1.0.1 |  | 318.3 kB | Локальная AI-платформа: оркестрация задач, память, анализ кода |
+| 2026-12-06 23:44:54 | [pyvuepro](https://pypi.org/project/pyvuepro/) | 0.1.0 | Evan Fosmark | 71.4 kB | Typed, asynchronous FLIR Vue Pro BLE control |
+| 2026-12-06 23:45:08 | [python-rekor-monitor-sp7366](https://pypi.org/project/python-rekor-monitor-sp7366/) | 0.1.0 | Srinivas Ponugoti Rao | 14.7 kB | Rekor transparency log verifier and supply chain security tool |
+| 2026-12-06 23:45:16 | [lexipack-ai](https://pypi.org/project/lexipack-ai/) | 0.1.0 |  | 12.4 kB | Strip Python function bodies to ellipses to fit codebases into LLM context wind… |
+| 2026-12-06 23:46:36 | [spc-core](https://pypi.org/project/spc-core/) | 0.1.0 | Jeremy Bechen | 183.6 kB | Statistical process control (SPC) chart computations, with control chart factor… |
+| 2026-12-06 23:46:43 | [fire-belts](https://pypi.org/project/fire-belts/) | 0.1.0 | Luis E. A. Vieira, FIRE autho… | 84.6 kB | Inference with FIRE, a FiLM-conditioned physics-informed neural network reconst… |
+| 2026-12-06 23:49:28 | [superset-spc](https://pypi.org/project/superset-spc/) | 0.1.0 | Jeremy Bechen | 31.4 kB | Superset post-processing operations for statistical process control (SPC) chart… |
+| 2026-12-06 23:50:04 | [raymrt](https://pypi.org/project/raymrt/) | 0.0.1 |  | 27.6 kB | GPU ray tracing of urban radiation, surface energy balance and mean radiant tem… |
+| 2026-12-06 23:54:37 | [architecture-suite](https://pypi.org/project/architecture-suite/) | 1.7.0 | Tyler Simon | 7.3 MB | Offline C4 architecture analysis, plan compilation, and diagram exports |
+| 2026-12-06 23:57:42 | [amhaeng](https://pypi.org/project/amhaeng/) | 0.1.0 | Asadal Intelligence | 575.0 kB | Open-source MCP server that lets any AI assistant detect disguised state-backed… |
+| 2026-12-06 23:59:53 | [vitna-web](https://pypi.org/project/vitna-web/) | 0.3.0 |  | 130.6 kB | Official zero-dependency Python SDK for Vitna: Web APIs, Search, Unblocker, sig… |
+| 2026-12-07 00:01:19 | [buglight](https://pypi.org/project/buglight/) | 1.0.0 |  | 1.9 MB | Local bug-hunting workbench: a planning engine, an MCP server and a web UI over… |
+| 2026-12-07 00:03:29 | [lupaxa-ansicolour](https://pypi.org/project/lupaxa-ansicolour/) | 0.1.0 | The Lupaxa Project | 63.7 kB | Apply ANSI colours, text styles, and formatting to terminal output. |
+| 2026-12-07 00:05:25 | [cwta](https://pypi.org/project/cwta/) | 1.0.1 | Utkarsh Chauhan, Daylen Mackey | 53.5 kB | Chauhan Weighted Trajectory Analysis |
+| 2026-12-07 00:08:41 | [apinsight](https://pypi.org/project/apinsight/) | 1.2.0 | Erich Nau, Markus Angermann | 254.7 kB | Interactive analysis and visualization of three-dimensional ground-penetrating… |
+| 2026-12-07 00:12:59 | [interpay](https://pypi.org/project/interpay/) | 0.1.0 | "Interatek Digitales, C.A." <… | 38.4 kB | SDK oficial de Inter-Pay para Python: cobros con Pago Móvil para comercios vene… |
+| 2026-12-07 00:14:25 | [open-security-agent](https://pypi.org/project/open-security-agent/) | 0.5.0 |  | 1.5 MB | AI-powered cybersecurity team plugin and local evidence toolkit for coding agen… |
+| 2026-12-07 00:15:06 | [nupyml](https://pypi.org/project/nupyml/) | 0.1.0a2 | JarbasAi <jarbasai@mailfence.… | 2.7 MB | A scikit-learn-like machine learning and neural network library with only numpy… |
+| 2026-12-07 00:17:55 | [gpuroute](https://pypi.org/project/gpuroute/) | 0.2.0 | Michael Hoyer | 1.1 MB | GPU-accelerated PCB autorouter, placer, fanout generator, and physics sign-off… |

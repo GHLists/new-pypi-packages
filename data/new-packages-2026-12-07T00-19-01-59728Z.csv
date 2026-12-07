@@ -1,0 +1,29 @@
+created_at,package,version,author,license,size,summary
+2026-12-06T23:21:18Z,topodbx,0.1.0,Theodore Papamarkou,MIT,67175,Persistence for TopoNetX combinatorial complexes
+2026-12-06T23:23:32Z,prisma-ris-dedup,0.1.0,Abdelrahman Ibrahim Eissawy <abdelrahman.eissawy1@gmail.com>,MIT,42248,"Multi-database reference deduplication, Golden Record metadata synthesis, Rayyan export, and PRISMA 2020 accounting for systematic reviews."
+2026-12-06T23:23:58Z,dili-rvalue-calc,0.1.0,Abdelrahman Ibrahim Eissawy <abdelrahman.eissawy1@gmail.com>,MIT,37391,Clinical classification and regimen burden calculator for drug-induced liver injury (DILI) and kidney injury (DIKI).
+2026-12-06T23:25:48Z,murphydev,0.1.0,Christ0f0r0s,MIT,8109,A humorous collection of Murphy's Laws for developers.
+2026-12-06T23:26:21Z,pocketnode,0.1.1,Uzair Qadir,MIT,577355,"Use a plugged-in iPhone as extra local compute for your Mac: additional CPU cores and a second GPU, from Python"
+2026-12-06T23:26:44Z,llama-index-readers-webrouter,0.1.0,Nimble,Apache-2.0,18346,"LlamaIndex reader for WebRouter: load web pages as Documents with no API key, routed across extraction providers."
+2026-12-06T23:28:20Z,langchain-webrouter,0.1.0,Nimble,Apache-2.0,22461,"An integration package connecting WebRouter and LangChain: keyless web search, page extraction and a document loader."
+2026-12-06T23:36:06Z,autum-framework,1.0.0,,MIT,119099,"Core framework for Autum Stack Py applications (FastAPI, Auth, Security, Storage, i18n, Observability)"
+2026-12-06T23:39:24Z,azimuthd,0.2.1,Azimuthd contributors,Apache-2.0,3697680,"Azimuthd: one multi-IM, multi-harness agent execution and delivery system"
+2026-12-06T23:39:47Z,aiplat-core,1.0.1,,Apache-2.0,318304,"Локальная AI-платформа: оркестрация задач, память, анализ кода"
+2026-12-06T23:44:54Z,pyvuepro,0.1.0,Evan Fosmark,MIT,71376,"Typed, asynchronous FLIR Vue Pro BLE control"
+2026-12-06T23:45:08Z,python-rekor-monitor-sp7366,0.1.0,Srinivas Ponugoti Rao,MIT,14703,Rekor transparency log verifier and supply chain security tool
+2026-12-06T23:45:16Z,lexipack-ai,0.1.0,,MIT,12448,Strip Python function bodies to ellipses to fit codebases into LLM context windows.
+2026-12-06T23:46:36Z,spc-core,0.1.0,Jeremy Bechen,Apache-2.0,183550,"Statistical process control (SPC) chart computations, with control chart factors derived from first principles."
+2026-12-06T23:46:43Z,fire-belts,0.1.0,"Luis E. A. Vieira, FIRE authors",MIT,84557,"Inference with FIRE, a FiLM-conditioned physics-informed neural network reconstruction of the outer radiation belt (2014-2016)"
+2026-12-06T23:49:28Z,superset-spc,0.1.0,Jeremy Bechen,Apache-2.0,31356,"Superset post-processing operations for statistical process control (SPC) charts, computed with spc-core."
+2026-12-06T23:50:04Z,raymrt,0.0.1,,GPL-3.0-or-later,27597,"GPU ray tracing of urban radiation, surface energy balance and mean radiant temperature (placeholder release)"
+2026-12-06T23:54:37Z,architecture-suite,1.7.0,Tyler Simon,Apache-2.0,7348132,"Offline C4 architecture analysis, plan compilation, and diagram exports"
+2026-12-06T23:57:42Z,amhaeng,0.1.0,Asadal Intelligence,MIT,574972,"Open-source MCP server that lets any AI assistant detect disguised state-backed IT workers (DPRK, Iran, Russia, China) in hiring. Verify the claim, not the accent."
+2026-12-06T23:59:53Z,vitna-web,0.3.0,,Apache-2.0,130617,"Official zero-dependency Python SDK for Vitna: Web APIs, Search, Unblocker, signed AI infrastructure intelligence, and drop-in agent framework tools (OpenAI, Anthropic, LangChain, CrewAI, MCP)."
+2026-12-07T00:01:19Z,buglight,1.0.0,,AGPL-3.0-only,1850244,"Local bug-hunting workbench: a planning engine, an MCP server and a web UI over one project folder per engagement"
+2026-12-07T00:03:29Z,lupaxa-ansicolour,0.1.0,The Lupaxa Project,"MIT License Copyright (c) The Lupaxa Project Permission is hereby granted, free of charge, to any p…",63714,"Apply ANSI colours, text styles, and formatting to terminal output."
+2026-12-07T00:05:25Z,cwta,1.0.1,"Utkarsh Chauhan, Daylen Mackey",MIT,53526,Chauhan Weighted Trajectory Analysis
+2026-12-07T00:08:41Z,apinsight,1.2.0,"Erich Nau, Markus Angermann",MIT,254702,Interactive analysis and visualization of three-dimensional ground-penetrating radar data
+2026-12-07T00:12:59Z,interpay,0.1.0,"""Interatek Digitales, C.A."" <support@interatek.com>",MIT,38361,"SDK oficial de Inter-Pay para Python: cobros con Pago Móvil para comercios venezolanos (Django, Flask, FastAPI). Sin dependencias."
+2026-12-07T00:14:25Z,open-security-agent,0.5.0,,Apache-2.0,1520217,AI-powered cybersecurity team plugin and local evidence toolkit for coding agents
+2026-12-07T00:15:06Z,nupyml,0.1.0a2,JarbasAi <jarbasai@mailfence.com>,Apache-2.0,2660856,A scikit-learn-like machine learning and neural network library with only numpy and scipy as dependencies
+2026-12-07T00:17:55Z,gpuroute,0.2.0,Michael Hoyer,"MIT License Copyright (c) 2026 Michael Hoyer Permission is hereby granted, free of charge, to any p…",1093435,"GPU-accelerated PCB autorouter, placer, fanout generator, and physics sign-off toolkit for KiCad"
