@@ -1,0 +1,42 @@
+created_at,package,version,author,license,size,summary
+2026-12-08T00:16:13Z,gameright,0.1.0,Vira,MIT,104766,"GameRight: an organic, need-driven collection of tools for agentic game development. The metapackage: installing it installs every toolset at the unified version — the gameright / gr CLI (in gamerigh…"
+2026-12-08T00:23:33Z,gameright-media,0.1.0,Vira,MIT,83902,"GameRight media toolset: the media group's commands (ffmpeg clip edits with the compose layer, placeholder SFX synth) over gameright-core's federated registry."
+2026-12-08T00:23:35Z,gameright-look,0.1.0,Vira,MIT,41312,"GameRight look toolset, generic half: the engine-free find/context commands (context, xref, func, route, stat, changed, summary) over gameright-core's federated registry. The look group's Godot third…"
+2026-12-08T00:23:54Z,gameright-prove,0.1.0,Vira,MIT,31649,"GameRight prove toolset, generic half: the engine-free static checks (contracts, catalogs, load-graph, docs-size, selftests, and the diff-driven prove umbrella) over gameright-core's federated regist…"
+2026-12-08T00:26:33Z,kash-longtail,0.1.0,stacc,MIT,82491,"Open-sourced, Lean 4 (0 sorry) verified 0-wei Python Kash Pythagorean L2 engine, N x N arb induction tools, market creation, 10-module monolith, and SIMD-0385 0x81 TransactionV1 4KB packer: searchers…"
+2026-12-08T00:26:44Z,gradcore,0.1.0,Caner Çakır,,35005,A NumPy-based tensor library and reverse-mode automatic differentiation engine built from scratch.
+2026-12-08T00:35:30Z,tenure,0.9.1,Michael <michael@paradoxresolution.com>,MIT,398762,Audit-first survival analysis for B2C customer churn -- makes the correct churn study design the default.
+2026-12-08T00:35:51Z,gameright-godot,0.1.0,Vira,MIT,186808,"GameRight Godot toolset: the Godot-shaped halves of the look and prove groups (look scenes / facade / scripts; prove script-cap, the runtime gates, and the godot-qa bridges), the lint GDScript hygien…"
+2026-12-08T00:35:53Z,gameright-godot-shot,0.1.0,Vira,MIT,114896,"GameRight Godot shot toolset: the shot group — screenshots and image evidence for Godot projects (capture / flow through the --gameright-shot-* protocol, flow survey and gap analysis, bake checks, te…"
+2026-12-08T00:35:54Z,gameright-img,0.1.0,Vira,MIT,102795,"GameRight img toolset: the img command surface (key / remap / matte / compare / info) over the imglib image library, folded into one distribution (GameRight reorganization, steps 4+6) — the gameright…"
+2026-12-08T00:36:26Z,epcsaft,0.2.2,Tanner W. Polley,LicenseRef-GPL-3.0-only-with-Ipopt-permission,85734659,"Unified ePC-SAFT engine for EOS, equilibrium, and regression"
+2026-12-08T00:39:03Z,catxas,2.0.0.dev0,"""Adam S. Hoffman"" <ashoff@slac.stanford.edu>",GPL-3.0-or-later,6148,Placeholder for catXAS 2.0: large-dataset XAS processing correlated with process data (in development)
+2026-12-08T00:40:52Z,rustlift,0.1.0,,Apache-2.0,26122187,Universal High-Performance Engine Powered by Rust.
+2026-12-08T00:42:30Z,javalinter,1.0.1,,MIT,44197,A docuumentaion for a proposed java linter tool
+2026-12-08T00:43:04Z,tymeline,0.2.0,Mr Palmer,BUSL-1.1,188318,"Portable, Markdown-native persistent memory for AI agents: vault, REST and MCP servers, context assembly and knowledge-graph projection"
+2026-12-08T00:53:17Z,pysgras,1.0.0,Cemali Altuntas <cemali@yildiz.edu.tr>,MIT,1663284,PySGRAS: Python Spaceborne GNSS-R Analysis Software
+2026-12-08T00:54:23Z,lugos-core,0.1.0,Jonathan Mercier and the lugos contributors,CECILL-C,152999,"The core of lugos: agents, runs and their events."
+2026-12-08T00:54:31Z,lugos-context,0.1.0,Jonathan Mercier and the lugos contributors,CECILL-C,53857,"Compaction, tool selection and redaction of model requests, as middleware on the prepare_model hook."
+2026-12-08T00:54:33Z,lugos-evals,0.1.0,Jonathan Mercier and the lugos contributors,CECILL-C,106377,Deterministic scorers for agent runs and golden-set reports.
+2026-12-08T00:54:35Z,lugos-governance,0.1.0,Jonathan Mercier and the lugos contributors,CECILL-C,91076,"Governance for lugos stores and runs: scope by tenant, forget a subject, audit decisions."
+2026-12-08T00:55:32Z,fair-gauge,1.1.0,,,119358,"FairGauge, an offline fairness auditing tool for binary classification models"
+2026-12-08T00:58:20Z,leanpage,0.1.0,NjProVk,MIT,226371,"Load web pages through a real Chromium with the ease of an HTTP client. Built for servers: one browser, many proxies, nothing left behind."
+2026-12-08T01:03:34Z,expose-mcp,0.1.0,Ella Inng,MIT,50735,Typed Python applications exposed through the Model Context Protocol.
+2026-12-08T01:05:52Z,bioprior,0.1.0,Feng Yu <contact@bioprior.com>,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",68068,"Quantitative biological priors, thermodynamic consistency validators, and dose-response phase-transition primitives for AI-driven biology."
+2026-12-08T01:07:32Z,windows-kill,4.0.0b5,Alireza (Ely) Dabirinejad (ElyDotDev),MIT,620190,"os.kill that works on Windows: send Ctrl+C, Ctrl+Break, close and terminate to a process or a process tree"
+2026-12-08T01:07:48Z,lm5896-rekor-monitor,0.3.0,Leonard Mercedes,Original contributions copyright (c) 2026 Leonard Mercedes. The original contributions in this repo…,10426,Rekor artifact inclusion and checkpoint consistency verifier
+2026-12-08T01:12:04Z,wm-bench,0.1.0,Rahil Parikh,MIT,586383,"Laptop benchmark for action-conditioned world models on real driving logs: drift vs horizon, counterfactual action sweeps, action-blind gap and trivial baselines, with bootstrap confidence intervals."
+2026-12-08T01:12:06Z,sealed-eval,0.1.0,Rahil Parikh,MIT,51713,"Acceptance harness for autonomous research loops: hash-locked evaluator, held-out seeds, paired statistical acceptance test, tamper-evident ledger."
+2026-12-08T01:12:07Z,rigorlint,0.1.0,Rahil Parikh,MIT,62355,"A deterministic linter for ML experiment results: flags single-seed claims, unresolved comparisons, underpowered runs, test-set selection and untraceable numbers."
+2026-12-08T01:13:25Z,mujoco-agent-bench,0.1.0,Rahil Parikh,MIT,122141,"Task suite that measures how well an AI agent controls a MuJoCo simulation through MCP tools, with permission tiers, a logged safety layer and a small reference server."
+2026-12-08T01:13:26Z,humanoid-zoo,0.1.0,Rahil Parikh,MIT,243749,"Load released humanoid locomotion policies in CPU MuJoCo through one interface and score them on the same push, tracking, survival and energy tests (simulation only)."
+2026-12-08T01:13:29Z,comma2k19-lerobot,0.1.0,Rahil Parikh,MIT,31611,Convert comma2k19 driving segments into a LeRobotDataset (v3.0) with train/val/test splits by drive.
+2026-12-08T01:16:19Z,locktoolbox,1.0.0,,,3786,
+2026-12-08T01:17:06Z,yhwh-three,0.1.0,,,17995,The spatial YHWH workspace
+2026-12-08T01:17:48Z,yhwh-shaddai,0.1.0,,,78848550,"Shaddai, the graphical YHWH layout for a terminal"
+2026-12-08T01:18:20Z,harbor-sandbox-agent-proxy,0.2.0,Sami Jawhar,MIT,524966,Harbor wrappers that relay sandbox-agent model calls through the host
+2026-12-08T01:18:24Z,yhwh-el,0.1.0,,,102535858,The YHWH Electron desktop workspace
+2026-12-08T01:18:45Z,aisac-validate,0.1.0,Bruno Bracaioli,MIT,22365,"Validate AISAC workloop definitions (loop.md) against the workloop schema — stdlib-only, zero runtime dependencies."
+2026-12-08T01:19:04Z,sqlite-ngt,0.1.0,,MIT,2433711,NGT vector search for SQLite as a loadable extension
+2026-12-08T01:19:13Z,harbor-kubernetes,0.1.0,Sami Jawhar,MIT,351871,A Kubernetes pod environment for Harbor trials
+2026-12-08T01:19:43Z,automationedge-sdk,0.2.0,Rodrigo Vitorino,MIT,84196,"Unofficial Python client for the AutomationEdge REST API: users, groups, workflows, requests, credentials, logs and files."

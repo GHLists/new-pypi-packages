@@ -1,55 +1,48 @@
 {
   "list": {
-    "count": 47,
-    "from": "2026-12-07T23:18:33.782054Z",
-    "path": "data/new-packages-2026-12-08T00-22-15-428273Z.csv",
-    "to": "2026-12-08T00:22:15.428273Z"
+    "count": 41,
+    "from": "2026-12-08T00:22:15.428273Z",
+    "path": "data/new-packages-2026-12-08T01-21-25-121486Z.csv",
+    "to": "2026-12-08T01:21:25.121486Z"
   },
   "pending": [
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-07T21:27:03Z",
       "package": "Teraget",
       "since": "2026-12-07T21:20:36.081862Z",
       "version": null
     },
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-07T21:24:00Z",
       "package": "cloduraker-sdk",
       "since": "2026-12-07T21:20:36.081862Z",
       "version": null
     },
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-07T22:01:11Z",
       "package": "convox-sandbox-python",
       "since": "2026-12-07T21:20:36.081862Z",
       "version": null
     },
     {
-      "attempts": 1,
-      "created_at": "2026-12-08T00:16:13Z",
-      "package": "gameright",
-      "since": "2026-12-07T23:18:33.782054Z",
-      "version": null
-    },
-    {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-07T21:26:41Z",
       "package": "microrti-python",
       "since": "2026-12-07T21:20:36.081862Z",
       "version": null
     },
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-07T21:22:42Z",
       "package": "pymdb_native",
       "since": "2026-12-07T21:20:36.081862Z",
       "version": null
     }
   ],
-  "serial": 44752605,
+  "serial": 44754474,
   "source_truncated": false,
-  "window": "2026-12-08T00:22:15.428273Z"
+  "window": "2026-12-08T01:21:25.121486Z"
 }
