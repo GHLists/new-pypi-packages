@@ -1,27 +1,12 @@
 {
   "list": {
-    "count": 57,
-    "from": "2026-12-08T17:18:37.828176Z",
-    "path": "data/new-packages-2026-12-08T18-18-37-847243Z.csv",
-    "to": "2026-12-08T18:18:37.847243Z"
+    "count": 52,
+    "from": "2026-12-08T18:18:37.847243Z",
+    "path": "data/new-packages-2026-12-08T19-18-36-702502Z.csv",
+    "to": "2026-12-08T19:18:36.702502Z"
   },
-  "pending": [
-    {
-      "attempts": 4,
-      "created_at": "2026-12-08T15:11:20Z",
-      "package": "odoo_addon_hr_personal_equipment_request_sign_oca",
-      "since": "2026-12-08T14:18:45.764463Z",
-      "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-08T15:07:57Z",
-      "package": "odoo_addon_product_margin_report_landed_costs",
-      "since": "2026-12-08T14:18:45.764463Z",
-      "version": null
-    }
-  ],
-  "serial": 44791235,
+  "pending": [],
+  "serial": 44793920,
   "source_truncated": false,
-  "window": "2026-12-08T18:18:37.847243Z"
+  "window": "2026-12-08T19:18:36.702502Z"
 }

@@ -1,0 +1,53 @@
+created_at,package,version,author,license,size,summary
+2026-12-08T18:19:58Z,epic-operating-system,1.3.1,Nova Spivack,AGPL-3.0-only,2753037,"Git-native execution memory, zero-trust multi-agent coordination, Chief of Staff MCP tools, and verified work cards for AI coding agents."
+2026-12-08T18:20:19Z,agdb_api,0.18.0,,Apache-2.0,88577,Python client of the agdb server: the query builder and the API.
+2026-12-08T18:20:53Z,metrikly,0.0.7,Metrikly contributors,LicenseRef-PolyForm-Noncommercial-1.0.0,70266,Python FFI bindings for the Metrikly C utility library
+2026-12-08T18:21:45Z,cloakline,0.1.0,cloakline contributors,"MIT License Copyright (c) 2026 cloakline contributors Permission is hereby granted, free of charge,…",76187,"Zero-dependency structured secret & PII redaction and deterministic pseudonymization for Python logs, APIs, and AI pipelines."
+2026-12-08T18:22:07Z,backcite,0.1.1,,MIT,2366360,Drop-in provenance for factual claims: one click from any claim to the evidence behind it.
+2026-12-08T18:22:28Z,guess-datetime-format,0.1.0,,BSD-3-Clause,55973,Guess the strftime/strptime format of a datetime string (factored out of pandas).
+2026-12-08T18:23:11Z,advsetuptools,2026.12.8,,,7159,
+2026-12-08T18:25:02Z,avandoc-ai-sdk,0.1.0,,Apache-2.0,92204,"SDK и CLI Авандок.ИИ: ИИ-сотрудник из файла, испытание, публикация, вызов"
+2026-12-08T18:27:55Z,apliacion-ventas-jcupen,0.1.0,Jose cupen martinez,,4010,"Paquete para gestionar ventas,precios y descuentos"
+2026-12-08T18:29:01Z,repos-manifest,0.2.0,Roland Arsenault <Roland.Arsenault@unh.edu>,Apache-2.0,471202,Manifest resolver and system manager for ROS 2 projects made of many repos
+2026-12-08T18:30:27Z,markitdown-fast,0.1.0,,MIT,349844173,"Blazing-fast, pure-Rust drop-in replacement for Microsoft MarkItDown (Python + CLI + MCP)"
+2026-12-08T18:30:35Z,mobile-journey-core,0.1.0,Mayuresh Raut,Apache-2.0,132023,"The shared language of the mobile-journeys tools: screens, journeys, platforms, a small model interface and one folder layout."
+2026-12-08T18:30:53Z,envlayers,0.1.0,Matheus Lima,MIT,24392,"Layered .env loading: process env > local .env > nearest shared env file, with path resolution and value-free logging."
+2026-12-08T18:31:03Z,jdewitt,0.2.0,,AGPL-3.0-or-later,4009086,B70 ablation with answer-level judging and quantized release gates
+2026-12-08T18:33:22Z,mobile-journey-finder,0.1.0,Mayuresh Raut,Apache-2.0,89892,"Finds a mobile app's user journeys from public pages (help centre, store listing, release notes) with a model, each backed by a quote."
+2026-12-08T18:33:23Z,mobile-journey-walker,0.1.0,Mayuresh Raut,Apache-2.0,283049,"Walks a mobile app's user journeys on an emulator with a model, behind a safety guard, and records every step and screenshot."
+2026-12-08T18:33:29Z,mobile-a11y-lens,0.1.0,Mayuresh Raut,Apache-2.0,215814,"Accessibility checks for mobile app screens and walked journeys: screen reader, colour and contrast, layout, words, translation, keys and motion."
+2026-12-08T18:34:38Z,raiversed,0.1.0,CIRCLE,MIT,38630,Run decorated Python functions on the GPUs shared by your team on raiversed.
+2026-12-08T18:34:38Z,tisket-cli,0.1.0,,MIT,15864295,"Command-line client for Tisket (tisket.com): sign in, list your projects, read tickets and files."
+2026-12-08T18:35:49Z,invarity,0.15.0,Invarity,MIT,229794,"Invarity for your Python server: one WSGI, ASGI or Django middleware serves /_s/*, adds the script tag, verifies verdicts, can block, and sends request summaries (hashes and shapes only)."
+2026-12-08T18:39:03Z,fivefold-mcp,0.1.0,,,36472,Local development infrastructure for Project Fivefold
+2026-12-08T18:42:01Z,uppercut-pinned-sources,1.0.0,Uppercut Labs <packages@uppercut-labs.com>,MIT,18809,"Fetch build inputs pinned by SHA-256 into a cache, refuse a mismatch, and reuse an intact cache offline."
+2026-12-08T18:43:37Z,ovos-skill-code-teacher,0.1.0,emkay-voice,Apache-2.0,1109543,"A patient teacher of programming: what a program is, loops, if and else, variables, events, functions and lists – and reading real Python on the screen. Answers questions like ""what is a loop?"" and o…"
+2026-12-08T18:44:21Z,uppercut-scratch-runs,1.0.0,Uppercut Labs <packages@uppercut-labs.com>,MIT,25015,"Disposable run directories with an ownership marker: allocate one, run a command in it, and remove exactly that directory without following links or Windows junctions."
+2026-12-08T18:45:22Z,sekro,0.0.1,BlackHawk Technologies Ltd,MIT,4305,Official Python SDK for the Sekro Business API.
+2026-12-08T18:45:26Z,tico-llm,0.1.0,João Pedro,MIT,3032508,"Local-first lightweight LLM daemon, hybrid router, and RAG for any PC (4GB+ RAM)"
+2026-12-08T18:47:11Z,kyo-mcp,0.3.2,S Uddin,MPL-2.0,295738,An MCP server that keeps a knowledge graph as an Open Knowledge Format (OKF) v0.3 bundle.
+2026-12-08T18:49:05Z,junctura-viewer,0.1.0,Lutri22,MIT,137864,Interactive gene fusion viewer and report generator for long-read RNA data
+2026-12-08T18:50:33Z,trigwire,0.1.1,trigwire contributors,MIT,1641166,"Remote control for Elektron instruments (Syntakt, Digitakt, Digitone and more) over USB MIDI: Python library, CLI and MCP server, plus Ableton Live"
+2026-12-08T18:51:16Z,trusted-tech-myca,1.0.3,Mariusz Drozdowski <contact@trusted-tech.co.nz>,MIT,37808192,"Python client for MyCA - a simple Certificate Authority (PKI, OCSP and TSA services)"
+2026-12-08T18:52:08Z,mcap-encrypt,0.10.1,,,55310,Chunk-level encryption for MCAP robotics data files
+2026-12-08T18:52:56Z,reinflo,0.3.0,FSaralde,MIT,36212,Track reinforcement learning runs on Reinflo from your own training code
+2026-12-08T18:53:36Z,capa-analyze,0.1.0,Grayson Bellamy <gbellamy@umd.edu>,MIT,12790433,"Analysis of CAPA run bundles: mass loss rate and back-face temperature with uncertainty, through a desktop GUI, a command line and a Python API."
+2026-12-08T18:55:27Z,oneanonymizer-cli,0.1.0,,MIT,11908826,Find identifying values through declared detector workflows
+2026-12-08T18:56:57Z,gridflow,0.0.1,hupe1980,MIT OR Apache-2.0,208319,"Power flow for distribution grids: symmetric and three-phase unbalanced, radial and meshed, from medium to low voltage"
+2026-12-08T18:59:00Z,gnomon-cli,0.5.0,Xmartlabs <opensource@xmartlabs.com>,MIT,1026366,"Score how you work with AI coding agents, locally or on a team dashboard"
+2026-12-08T19:00:22Z,env-optimizer,0.2.0,bugraskl,MIT,78100,"Find duplicate Python/Node/Go/Rust/Java/.NET runtimes and SDKs, leftover package caches for 35 tools, and stale node_modules/venv/target folders; clean them up safely."
+2026-12-08T19:07:25Z,fennimark,0.1.0,,Apache-2.0,77436,Quality checks for robot training data. Runs on your machine; your data never leaves it.
+2026-12-08T19:08:26Z,specmoe,0.1.0,Igor Afonin,Apache-2.0,39181,Expert-Budgeted and Lossless Overlap Speculative Decoding for Hybrid GatedDeltaNet + MoE LLMs on vLLM (CUDA) and MLX (Apple Silicon).
+2026-12-08T19:08:37Z,thzlab,0.0.1b1,yarvod,MIT,5293,"ThzLab: an electronic lab journal digitized from photographed pages (command, library, extras)"
+2026-12-08T19:08:38Z,foxnet,1.0.0,Foxy The Fox,MIT,24577,A lightweight Python networking library
+2026-12-08T19:08:39Z,thzlab-cli,0.0.1b1,yarvod,MIT,17144,ThzLab command line: the journal from a terminal and from scripts
+2026-12-08T19:08:51Z,multiverse-studio,1.0.0,"Omar AlGhadban, Nour Ghannam, Imad Mahmoud",MIT,2308570,"A no-code, offline workbench for multiverse / specification-curve analysis with causal guardrails, blind mode and cherry-pick checks."
+2026-12-08T19:08:52Z,sru-workbench,1.0.0,Dariusz Gadomski,GPL-3.0-or-later,88687,"Automate Ubuntu Stable Release Update workspaces, testing PPAs and source uploads"
+2026-12-08T19:09:40Z,thzlab-core,0.0.1b1,yarvod,MIT,87412,"ThzLab core: the journal on disk, its search index and the digitizing of photographed pages (no Qt)"
+2026-12-08T19:09:41Z,thzlab-gui,0.0.1b1,yarvod,MIT,1666548,"ThzLab window: the lab journal, its photographed pages and their review (PySide6)"
+2026-12-08T19:10:27Z,agrofinbr,0.3.0,,MIT,41597,Brazilian agricultural and economic data with reproducible farm-finance calculations
+2026-12-08T19:12:10Z,merovea-agent,1.0.0,Merovea Cyber <support@merovea.tech>,LicenseRef-Proprietary,20742,"Read-only Python client for Merovea Cyber assessments, findings, SARIF and reports"
+2026-12-08T19:15:35Z,ovos-skill-brain-teacher,0.1.0a1,emkay-voice,Apache-2.0,1840216,"Alpha, not yet reviewed by professionals. Me and my brain, by voice: what the brain does, sleep, breaks, feelings, all brains are different – and autism and ADHD at a child's level, with a short part…"
+2026-12-08T19:16:05Z,pyivance,4.5.0,Raithatha Harsh,Apache-2.0,118344,"Lightweight observability, telemetry, and live SSE Bento dashboard for FastAPI, Flask, and Django."
+2026-12-08T19:16:18Z,ovos-skill-rights-teacher,0.1.0a1,emkay-voice,Apache-2.0,2123045,"Alpha, not yet reviewed by professionals. Children's rights by voice, for children: my body is mine, good and bad secrets, grown-ups you feel safe with – calm, short talks with ""what would you do?"".…"
+2026-12-08T19:17:47Z,sparepool,0.2.0,OptiFlume LLC,Apache-2.0,195282,"Run small pieces of work on the spare capacity of Macs and Windows PCs you own, and give it back the moment you need it."
