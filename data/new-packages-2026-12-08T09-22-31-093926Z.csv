@@ -1,0 +1,58 @@
+created_at,package,version,author,license,size,summary
+2026-12-08T08:19:20Z,lintel-harness,0.1.0rc1,Najdi,Apache-2.0,2008932,"Modular coding-agent harness: planning, action space and tiered context management (arXiv 2609.20804)"
+2026-12-08T08:20:51Z,mlx-lm-littlebit,0.3.1,sonanakartbukucu24,CC-BY-NC-4.0,91288,"LittleBit sub-1-bit quantization for mlx-lm: load, run and train LittleBit models on Apple silicon"
+2026-12-08T08:21:35Z,cadgent,0.0.0,Cadgent Technologies Inc.,,1330,A name reservation for Cadgent Technologies Inc. See https://cadgent.ai
+2026-12-08T08:22:15Z,channels-tutti-broker,0.1.0rc1,,BSD-3-Clause,2838185,"The Tutti broker binary, for the channels-tutti channel layer"
+2026-12-08T08:22:17Z,channels-tutti,0.1.0rc1,,BSD-3-Clause,2243642,Tutti: a fast Rust-powered channel layer for Django Channels
+2026-12-08T08:22:58Z,parallelproj-core-cuda13,3.1.0,Georg Schramm,Apache-2.0,7847559,Python bindings of libparallelproj: fast (TOF) Joseph forward and back projectors for tomography on CPUs and NVIDIA GPUs
+2026-12-08T08:23:00Z,parallelproj-core-cuda12,3.1.0,Georg Schramm,Apache-2.0,9383906,Python bindings of libparallelproj: fast (TOF) Joseph forward and back projectors for tomography on CPUs and NVIDIA GPUs
+2026-12-08T08:23:03Z,parallelproj-core,3.1.0,Georg Schramm,Apache-2.0,1820687,Python bindings of libparallelproj: fast (TOF) Joseph forward and back projectors for tomography on CPUs and NVIDIA GPUs
+2026-12-08T08:24:09Z,tote-betting,0.3.0,Liam Pauling <a@unknown.com>,"MIT License Copyright (c) 2026, Liam Pauling Permission is hereby granted, free of charge, to any p…",17088,Lightweight python wrapper for tote.co.uk
+2026-12-08T08:26:25Z,xiyuan-answerable,0.1.0,tanbopiao,MIT,22302,洗冤·法证可答性：六问勘验契约（溯源/权限/裁决/完整/重放/反馈），证据内容寻址，缺证报 gap 不推断
+2026-12-08T08:26:46Z,pay-gate-mcp,0.1.1,PayCensus Labs,MIT,16410,"Governed agent payments as a local MCP server: budgets, allowlists, human approval, hash-linked audit. Never touches funds or keys."
+2026-12-08T08:27:15Z,blasst,1.0.0,Maeghal Jain,Apache-2.0,617735,BLASST line-noise removal for EEG and other biomedical signals (Python port of BLASST Standalone)
+2026-12-08T08:27:47Z,csv-parser-rs,0.1.2,coffeeinit,MIT,2754350,"A fast CSV parser for Python, written in Rust"
+2026-12-08T08:28:47Z,padong,0.1.1,Byunggu Yu <byu@udc.edu>,MIT,11600,Padong: Continuous-Time Sequence Modeling via Damped Wave Interference and Associative Integration
+2026-12-08T08:30:05Z,hanafubuki-agent-sdk,0.18.0,,GPL-3.0-only,15035,"Drive the hanafubuki-agent from another application: a session, a turn, and the events it reports"
+2026-12-08T08:31:52Z,fastapi-gc,1.0.0,,MIT,164125,"Typed, database-backed runtime configuration for FastAPI"
+2026-12-08T08:32:15Z,py-kit-box,0.1.0,Nivas Potharaju,MIT,67693,"Small, dependency-free helpers for config values, human-readable formatting, nested data and safe JSON logging."
+2026-12-08T08:35:38Z,workshopos,0.0.0,Cadgent Technologies Inc.,,1369,A name reservation for Cadgent Technologies Inc. See https://cadgent.ai
+2026-12-08T08:38:35Z,prismglass-native,2.4.0,,MIT,4017423,Native PyQt6 liquid-glass widgets with shared optical GPU rendering
+2026-12-08T08:39:27Z,dex-connector-constantcontact,0.1.0,,MIT,89756,Constant Contact connector for Dex Flows
+2026-12-08T08:40:48Z,claris,0.1.0,Aditya Sarode <hello@adityasarode.com>,,21242,"An open-source Python framework for building, running, and deploying applications powered by LangChain and LangGraph."
+2026-12-08T08:42:39Z,docstate-arch,0.1.0,,MIT,33762,Turn existing code and config into facts JSON for docstate architecture diagrams
+2026-12-08T08:43:21Z,pulsetok,0.2.1,pulsetok contributors,MIT,17304651,Formally verified zero-dependency C11 LLM tokenizer (drop-in tiktoken & HuggingFace tokenizer.json replacement)
+2026-12-08T08:43:25Z,portwright,0.3.0,QA Company,Apache-2.0,477937,"Part of Migraite by QA Company: converts Selenium tests to Playwright, for Robot Framework and Python."
+2026-12-08T08:43:57Z,aeriesclaw,1.0.0,AeriesClaw,MIT,80438,"A small, hackable personal AI agent with multi-agent routing and autonomous Hands"
+2026-12-08T08:45:34Z,chrome-cdp,0.4.0,Ethan Dong,MIT,164269,"Supervised local Chrome manager, low-token browser CLI, and zero-Node MCP server over CDP"
+2026-12-08T08:53:23Z,usuitrack,0.2.0,Daniel Jonas Gaderbauer,MIT,112056,A memory-efficient matrix optimizer with moving subspace tracking for consumer-GPU training
+2026-12-08T08:53:29Z,depth-claim-audit,0.1.0,,MIT,17686,Offline audit of documented per-pixel distance prediction against Python source
+2026-12-08T08:53:37Z,optical-flow-claim-audit,0.1.0,Claim Audit Contributors,MIT,21251,Offline static audit of documented pixel motion capabilities
+2026-12-08T08:53:45Z,super-resolution-claim-audit,0.1.0,,MIT,17149,Offline documentation audit for learned picture enlargement
+2026-12-08T08:53:54Z,image-generation-claim-audit,0.1.0,,MIT,18380,Offline audit of documented prompt conditioned picture creation
+2026-12-08T08:54:55Z,unofficial-xcs-writer,0.1.0,Richard McQuiston,Apache-2.0,140480,"Read, write, build, and apply variable substitution to xTool Creative Space .xcs and .xs files, with real glyph outline extraction for text"
+2026-12-08T08:55:54Z,kembaran,0.1.0,Dinda Novitasari,MIT,102827,"Generate synthetic look-alike data from a small real sample, with masking, schema overrides and business rules"
+2026-12-08T08:57:20Z,deepam-jarvis-ai,1.0.0,Deepam Bahre <deepambahre@gmail.com>,"MIT License Copyright (c) 2026 Deepam Bahre Permission is hereby granted, free of charge, to any pe…",156295,"Zero-dependency custom Python AI model, RL & Agentic automation library covering 63 system and internet tasks."
+2026-12-08T08:57:39Z,md-reader-mcp,0.1.0,tanxiao1977 <66591102@qq.com>,MIT,85451,把 Markdown 文档通过 MCP 协议暴露给 AI 客户端的 MCP Server，支持托管部署到魔搭 MCP 广场。
+2026-12-08T08:58:33Z,material-colors-grid,0.1.0,Richard McQuiston <richard.mcquiston@gmail.com>,Apache-2.0,228962,"Render a grid of material colors (filament, acrylic, etc.) to PNG, JPG, or GIF."
+2026-12-08T09:02:52Z,acex-driver-cisco-iosxe-cli,0.0.1,Johan Lahti,AGPL-3.0,55455,ACE-X Driver: Cisco IOS-XE CLI SSH
+2026-12-08T09:02:54Z,instaprep,0.1.0,,MIT,20473,"Turn edited JPGs into Instagram-ready posts: stack, pad, split, and auto-build uniform carousels."
+2026-12-08T09:03:30Z,unitree-aliengo-mjlab,1.0.1,Grigorii Sizikov,BSD-3-Clause,2218172,"Unitree Aliengo robot model and config (MJCF, actuators, collisions) for mjlab"
+2026-12-08T09:07:53Z,open-vibeguard,0.1.1,,Apache-2.0,83075,Local-first static scanner and changed-code review gate for AI-assisted codebases
+2026-12-08T09:08:17Z,mcp-huaweicloud-rds-pg,1.0.0,,MIT,82718,MCP Server for Huawei Cloud RDS for PostgreSQL instance operations
+2026-12-08T09:08:18Z,mcp-huaweicloud-rds-supabase,0.1.0,,MIT,49106,"MCP Server for Huawei Cloud RDS Supabase data plane (SQL execution, schema inspection, auth users, storage, security advisors via the Kong gateway)"
+2026-12-08T09:08:19Z,mcp-huaweicloud-rds-supabase-mgr,0.1.0,,MIT,200869,"MCP Server for Huawei Cloud RDS Supabase management plane (application lifecycle, managed PostgreSQL, EIP, SSL, OBS, auth, keys, security groups, orders)"
+2026-12-08T09:08:49Z,bsonix,1.0.0,,MIT,138680,"A fully typed async ODM for MongoDB, built on PyMongo's native asyncio client"
+2026-12-08T09:12:02Z,quota-pilot-cli,0.2.1,hchengrui9-del,MIT,85034,国产 LLM 免费额度管家：百炼/DeepSeek 额度的本地台账 + OpenAI 兼容用量代理 + MCP server
+2026-12-08T09:12:17Z,phai-exchange,0.0.0,someone,0BSD,2091,A package for standardized communication with the PhAI server.
+2026-12-08T09:12:18Z,projectmind-cli,0.1.0,,MIT,219249,Deterministic evidence for software changes
+2026-12-08T09:13:15Z,etphaser,0.1.0,,,672187,"Slow control, monitoring and browser GUI for the ET / CTC evaluation board (standard library only)"
+2026-12-08T09:14:09Z,nl2jql-mcp,0.1.0,Todd Zhang,Apache-2.0,108413,"Compile English into JQL without losing the question. Zero dependencies, with an MCP server."
+2026-12-08T09:15:00Z,canspect,0.1.0,rodricksz4h5,MIT,40024,"Inspect CAN bus logs (candump, Vector ASC, BLF) with a DBC from the command line or any AI agent over MCP"
+2026-12-08T09:15:35Z,sc-config-py,0.5.0,,,3856864,"Layered configuration with typed errors as values, backed by sc-config"
+2026-12-08T09:16:53Z,nebrains-tools,0.1.0,Xiao Gui <xgui3783@gmail.com>,MIT,57027,"Unofficial command-line tools for EBRAINS services (IAM auth, data-proxy buckets, KG snapshots, ingestion)."
+2026-12-08T09:17:43Z,twm-runtime-tools,1!0.0,,,944,Local-only Supply Chain Defender ID canary
+2026-12-08T09:17:46Z,tabular-manner,0.2.0,,MIT,215122,A low-code platform for designing data processing workflows using a graph-based model.
+2026-12-08T09:19:44Z,quillmcp-ai,0.1.0,Todd Zhang,Apache-2.0,1796418,"Shared, composable MCP server library for engineering copilots (GitHub, Jira, Calendar, Airflow/Snowflake/Salesforce Ops)."
+2026-12-08T09:20:33Z,petaverse,1.0.0,Raj,MIT,51371,A tiny persistent virtual pet for your terminal.
+2026-12-08T09:21:21Z,canspect-mcp,0.1.0,rodricksz4h5,MIT,5880,"MCP server for CAN bus logs (candump, Vector ASC, BLF) with DBC decoding: run it with uvx canspect-mcp"
