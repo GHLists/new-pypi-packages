@@ -1,0 +1,51 @@
+created_at,package,version,author,license,size,summary
+2026-12-08T14:19:39Z,geomath-esurvey,0.1.0,Halmat Atta Ali,,81290,Surveying and Python study toolkit with worked examples and offline help
+2026-12-08T14:23:21Z,anyface-py,0.1.0,Tejo Sridhar M V S,MIT,51934,"Write a Python function once. Get a CLI, a web form, a REST API and an MCP tool."
+2026-12-08T14:24:02Z,decoderlab,0.1.0,Naveen Das,Apache-2.0,7344180,"Algebraic Quantum Codes, Symmetry-Equivariant Neural Decoders & Low-Latency Quantized/GPU Inference Platform"
+2026-12-08T14:24:42Z,weida-amqp,0.1.0a21,,MIT OR Apache-2.0,10154341,"An AMQP 1.0 client for Python, synchronous and asyncio, over the C ABI of weida-amqp: AMQP's error conditions as exception classes, on CPython and PyPy"
+2026-12-08T14:24:44Z,pyelausys-ajax,1.0.0,Elausys,MIT,19765,Async client for the Elausys AJAX gateways (Modbus-TCP)
+2026-12-08T14:24:48Z,weida-http,0.1.0a21,,MIT OR Apache-2.0,12012926,"An HTTP/1.1, HTTP/2 and HTTP/3 client and server for Python, synchronous and asyncio, over the C ABI of weida-http, on CPython and PyPy"
+2026-12-08T14:24:54Z,weida-mqtt,0.1.0a21,,MIT OR Apache-2.0,8714645,"An MQTT 5.0 client for Python, synchronous and asyncio, over the C ABI of weida-mqtt: MQTT's reason codes as exception classes, on CPython and PyPy"
+2026-12-08T14:25:00Z,weida-native-full,0.1.0a21,,MIT OR Apache-2.0,34000278,"libweida_full, the native library the weida packages share: weida and every protocol library in one file, no Python code"
+2026-12-08T14:27:23Z,vulnscout,0.7.0,,,135810,"Turns a dependency vulnerability scan into a ranked, source-cited action list."
+2026-12-08T14:27:48Z,deepbriq-triton-compat-server,0.1.0,Promity sp. z o. o.,Apache-2.0,89034,Triton-compatible gRPC wrapper runtime
+2026-12-08T14:34:21Z,haxcms-mcp,26.12.0,Trivi Sunil,Apache-2.0,464164,MCP server that lets an AI agent operate a self-hosted HAXcms NodeJS instance like a human author.
+2026-12-08T14:37:40Z,httpx2-respx,1.0.0rc1,Jonas Lundberg,BSD-3-Clause,56590,A fork of RESPX that mocks the Python httpx2 and httpcore2 libraries.
+2026-12-08T14:37:52Z,cmd-mouse-utils,0.2.0,GGN_2015,MIT,16167,Move and click the mouse from the command line.
+2026-12-08T14:38:12Z,skill-budget,0.2.0,,MIT,16005,Measure how much of Claude Code's skill listing your SKILL.md descriptions use
+2026-12-08T14:38:18Z,skillmd-check,0.3.0,,MIT,18595,Zero-dependency linter for agent SKILL.md files
+2026-12-08T14:38:19Z,skill-overlap,0.2.0,,MIT,16080,Screen installed agent skills for competing descriptions
+2026-12-08T14:38:21Z,llm-log-scrub,0.1.1,Gamttae,MIT,52517,"Zero-dependency CLI that finds and masks API keys, tokens and personal data in LLM prompts, traces and logs"
+2026-12-08T14:39:09Z,archcrypt,2.2.0,ghoste12125 <anonymosmauros@gmail.com>,MIT,81530,"Unified Pacman, AUR, Github & PyPI package builder and GPG-signed local repository manager for Arch Linux"
+2026-12-08T14:40:17Z,deadrelu,0.1.1,Emilien Jemelen,MIT,45935,"Dead ReLU neurons of any PyTorch model, measured over a DataLoader and drawn on its architecture graph"
+2026-12-08T14:40:34Z,auth-client-playground,0.2.0b2,Yaal Coop <contact@yaal.coop>,MIT,353356,Demonstration OpenID Connect Client
+2026-12-08T14:40:44Z,liquid-glass-pyqt6,0.1.0,Xinzhe,MIT,4768371,"Liquid glass controls for PyQt6, drawn by one shared OpenGL lens shader"
+2026-12-08T14:41:07Z,smsonayservisi,2.0.0,SMS Onay Servisi <destek@smsonayservisi.com>,MIT,7509,Official Python SDK for SMS Onay Servisi REST API v2 (OTP & Virtual Phone Verification)
+2026-12-08T14:44:28Z,nppro,0.1.0,Pavel Otta,MIT,436095,NPPro: Newton Projection with Proportioning solver for convex QP and LP with box and affine constraints
+2026-12-08T14:46:01Z,agent-framework-cohere,1.0.0a261208,Microsoft <af-support@microsoft.com>,,23305,Cohere Integrations for Microsoft Agent Framework.
+2026-12-08T14:46:02Z,z2mify,0.1.0,,MIT,183239,Typed async Python client for Zigbee2MQTT
+2026-12-08T14:47:51Z,askt,0.1.1,askt contributors,MIT,154960,CLI testing framework for skills / agent evaluation workflows
+2026-12-08T14:48:14Z,brkraw-backup,0.3.0,BrkRaw,,114283,Backup/archive CLI plugin for brkraw.
+2026-12-08T14:49:17Z,tabsdata-conn-redshift,2.5.0,Tabsdata Inc.,Tabsdata License,141642,Redshift connector.
+2026-12-08T14:49:26Z,starlab,1.0.0,Emil Kongsbach <emil.cheme@gmail.com>,AGPL-3.0-only,30951,Automatic input/output pairing of MIMO systems using the normalized RGA
+2026-12-08T14:49:36Z,query-doctor-sqlcommenter,3.0.0,,Apache-2.0,39671,Augment SQL statements with meta information about frameworks and the running environment.
+2026-12-08T14:49:37Z,query-doctor-sqlcommenter-peewee,0.1.0,,Apache-2.0,37511,"Tag each Peewee statement with the file and line that issued it, as SQLCommenter comments."
+2026-12-08T14:49:39Z,query-doctor-sqlcommenter-sqlalchemy,0.1.0,,Apache-2.0,32041,"Tag every SQLAlchemy statement with the file and line that issued it, as SQLCommenter comments."
+2026-12-08T14:50:46Z,bidiag-lsqr,0.1.0,,MIT,16985,Iterative least squares for real matrices and linear operators
+2026-12-08T14:53:04Z,tv-executor-ouinex,0.5.0,Ouinex <desk@ouinex.com>,MIT,231916,"Self-hosted TradingView webhook alert executor for Ouinex perpetuals (runs with your own API key, dry-run by default)"
+2026-12-08T14:54:47Z,fanscreator,1.0.0,FansCreator <support@fanscreator.ai>,Proprietary,20361,Command-line tool for the FansCreator API.
+2026-12-08T14:56:52Z,odoo-addon-sale-order-creation-date,17.0.1.0.0.2,"Solvos, Odoo Community Association (OCA)",AGPL-3,21368,"Show the field 'create date' on the Sale Orders list view, all sale order form views (no matter of the state) and on the search view. By default, Odoo does not display this field, and it may be impor…"
+2026-12-08T15:03:03Z,approval-capsule,1.1.1,Sarosh Hussain,Apache-2.0,36897,Bind a person's approval to the exact change they reviewed: an agent that edits the payload afterwards is refused. Includes hash-chained receipts.
+2026-12-08T15:03:18Z,pet-clawd,0.1.0,,MIT,11928,A tiny terminal toy: pet Clawd with your mouse
+2026-12-08T15:04:01Z,jaxtransform3d,0.1.0,Alexander Fabisch <afabisch@googlemail.com>,"Copyright Alexander Fabisch Redistribution and use in source and binary forms, with or without modi…",64439,3D transformations for JAX
+2026-12-08T15:04:12Z,thecardapi,0.1.0,,MIT,10597,Official client for The Card API: sports and trading card sales and Catalog data.
+2026-12-08T15:04:59Z,cosc-651-core,0.1.0,Craig Trim <craigtrim@gmail.com>,MIT,48443,Shared Python support and public lab data for COSC-651.
+2026-12-08T15:05:06Z,aegi-embedded-validation,0.1.0a1,,MIT,4332,Experimental opt-in AEGI hosted integrity gate
+2026-12-08T15:05:26Z,pyigz,0.1.0,Max Stache,,31574,Add your description here
+2026-12-08T15:08:55Z,kolam,0.1.2,Aditi Shastri,,86039,"One-line (sikku) kolams from spanning trees: generate, check, draw and animate."
+2026-12-08T15:10:18Z,latex-lalala-cli,0.1.0,Haoting Weng <haotingjet@email.com>,,30578,個人用 LaTeX 專案快速建立工具
+2026-12-08T15:11:26Z,scrapebeaver,0.1.0,ScrapeBeaver <dev@scrapebeaver.com>,MIT,100725,"Official Python SDK for the ScrapeBeaver API: Google Search, News, Images, Videos and AI Overview as JSON"
+2026-12-08T15:15:33Z,nomad-kameleont,0.1.0,Hampus Näsström <hampus.nasstrom@gmail.com>,"The MIT License (MIT) Copyright (c) 2026 Hampus Näsström Permission is hereby granted, free of char…",217703,NOMAD plugin for ingesting data from the Kameleont combinatorial library database.
+2026-12-08T15:16:23Z,dsa-templates,0.1.0,Daksh Jain,MIT,659652,"Zero-dependency CLI & VS Code snippet installer for battle-tested DSA & Competitive Programming templates (Python, C++20, Java)."
+2026-12-08T15:17:45Z,tnscope,0.1.0,,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",156929,"Trust and safety text scanner for defamation and hate across English, Korean, Japanese, and Chinese"
+2026-12-08T15:18:08Z,meshvet,0.1.0,,MIT,158457,Cross-engine 3D asset & VFX flipbook linter with an MCP bridge for Blender.
