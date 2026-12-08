@@ -1,0 +1,47 @@
+created_at,package,version,author,license,size,summary
+2026-12-08T03:21:15Z,judgeguard,0.1.1,ly13915709988 <ly13915709988@users.noreply.github.com>,MIT,50304,给 LLM-as-a-Judge 打分的评委监理：检验 judge 的一致性、偏差与人工对齐校准
+2026-12-08T03:21:58Z,jd-xiot-core,0.0.16,gkcity,MIT,135862,JD XIoT core library for Python 3.10+
+2026-12-08T03:23:41Z,multilift,0.1.0,Avik Basu,Apache-2.0,195506,"Multi-treatment uplift modeling with S-Learners, T-Learners, and Qini evaluation"
+2026-12-08T03:26:46Z,localfirst-privacy,0.1.1,ly13915709988 <ly13915709988@users.noreply.github.com>,MIT,13963,Local feature extraction + cloud inference + local restore: raw data never leaves your machine
+2026-12-08T03:26:47Z,shamy-waqt,0.1.0,Omar Elshamy,MIT,20765,"Relative time in Egyptian Arabic, both directions: humanize a span and parse it back, with the dual, the plural and the right month names. Pure Python."
+2026-12-08T03:27:04Z,privy-shield,0.1.1,ly13915709988 <ly13915709988@users.noreply.github.com>,MIT,18187,Single-cloud privacy sharding proxy: split+noise+decoy+audit to raise reassembly cost
+2026-12-08T03:27:12Z,shamy-jadwal,0.1.1,Omar Elshamy,MIT,23457,"Tables that line up with Arabic in them, and CSV files Excel can open: display width, alignment and UTF-8 with a byte order mark. Pure Python."
+2026-12-08T03:27:14Z,shamy-taqsim,0.1.0,Omar Elshamy,MIT,16639,Peel the clitics off an Arabic word so search can match the stem.
+2026-12-08T03:28:57Z,prooflabs,0.4.0,,Apache-2.0,1727739,"Certified findings from any model: claims checked on sealed data under a false-discovery budget, with certificates."
+2026-12-08T03:32:07Z,cnea-v5-data-conversion,2.0.0,Yuchang Zhang <yuchang.zhang6@gmail.com>,MIT,54794,Verified CNEA v5 voltage HDF5 conversion and int16 Kilosort export
+2026-12-08T03:32:59Z,mysql-ops-mcp,0.16.0,,MIT,1027986,Read-only MCP server for MySQL / MariaDB operations and monitoring
+2026-12-08T03:40:59Z,includegraph,1.0.0,Abhi Saurav Saroya,MIT,26794,A C++ include dependency analyzer and graph builder.
+2026-12-08T03:41:18Z,tba-storage-agent-identity,0.1.0.dev1,Jacob Stewart,Apache-2.0,21631,Agent registrations and workload bindings
+2026-12-08T03:45:01Z,elasticache-ops-mcp,0.4.0,João Rito,MIT,448266,"Read-only MCP server for Amazon ElastiCache (Redis OSS, Valkey, Memcached) operations and monitoring"
+2026-12-08T03:45:17Z,jd-xiot-device-controller,0.1.2,,"MIT License Copyright (c) 2026 gkcity Permission is hereby granted, free of charge, to any person o…",5493108,JD xIoT device controller for Python
+2026-12-08T03:45:32Z,tba-storage-platform-administrator,0.1.0.dev1,Jacob Stewart,Apache-2.0,21549,Platform administrator enrollments
+2026-12-08T03:46:06Z,oralmicro-fm,0.1.1,Zhi Wang <szxszx@foxmail.com>,MIT,62342,OralMicro-FM: a species-resolved foundation model of the human oral microbiome
+2026-12-08T03:46:22Z,lighthouse-cwv-audit,0.1.0,,MIT,15782,"Zero-dependency offline Core Web Vitals (LCP, INP, CLS) evaluator, Lighthouse v10+ performance score calculator, CI budget checker & JSON report parser."
+2026-12-08T03:46:24Z,tls-gateway,0.1.2,,,23735073,Python sync/async SDK with embedded Rust BoringSSL + HTTP/2 TLS fingerprint gateway
+2026-12-08T03:47:07Z,agent-retake,0.2.0,,MIT,141937,Inspect local coding-agent sessions and recover Git workspaces safely.
+2026-12-08T03:47:34Z,chozu,0.25.2,Kamiya,MIT,450815,帳票型Excel(人が読むための様式)からの決定論的データ抽出エンジン / Deterministic data extraction from form-shaped Excel sheets
+2026-12-08T03:48:06Z,tba-storage-principal-directory,0.1.0.dev1,Jacob Stewart,Apache-2.0,22009,"Principal directories, memberships and client bindings"
+2026-12-08T03:48:21Z,python-llm-context-pruner,0.1.0,Santiago Zazo,"MIT License Copyright (c) 2026 Santiago Zazo Permission is hereby granted, free of charge, to any p…",8912,Zero-dependency deterministic Python middleware to prune redundant LLM prompt context while preserving code blocks and schemas.
+2026-12-08T03:49:52Z,tba-concrete-agent-identity,0.1.0.dev1,Jacob Stewart,Apache-2.0,17516,Concrete agent identities and workload bindings
+2026-12-08T03:52:44Z,targa-unmask,0.1.0,Targa,MIT,45115,"Undo the text tricks that hide words from spam filters: zero-width characters, spaced-out letters, fullwidth and emoji letters, mixed alphabets, leetspeak."
+2026-12-08T03:52:45Z,targa-links,0.1.1,Targa,MIT,39355,"Find every link in a Telegram message, including hidden ones: text links, inline buttons, spaced-out t.me links, tg:// links; labelled invite, bot, mini app, username or web. Builds add-to-group link…"
+2026-12-08T03:53:16Z,conserved-field-agent,0.1.0,Pavan Kottu <pavanbabu1998@gmail.com>,MIT,67767,Zero-backprop neural architecture with internal flux conservation and REINFORCE credit routing
+2026-12-08T03:54:34Z,tba-concrete-principal-directory,0.1.0.dev1,Jacob Stewart,Apache-2.0,17706,Concrete principal directories and memberships
+2026-12-08T03:55:50Z,ebengreen,0.1.0,"Eben Green, Inc.",MIT,19026,Add Eben Green's approved context to your model calls.
+2026-12-08T03:57:06Z,divami-wiki,0.6.144,Divami,Apache-2.0,8378738,"A lightweight, elegant blogging platform built with FastHTML"
+2026-12-08T03:57:58Z,trip-planner,1.0.1,trip-planner,MIT,13950,出行规划双 Agent：行程规划 Agent 收集预算、时间、偏好并生成行程草案；路线校验 Agent 核对交通班次、景点闭馆时间、预约要求，发现冲突后反馈调整，输出稳妥可行的出行方案。
+2026-12-08T03:59:25Z,simbreak,0.1.0,Rahil Parikh,MIT,1046158,"Conformance suite that compares the MuJoCo physics simulator with closed-form classical mechanics, per integrator, timestep and contact setting."
+2026-12-08T03:59:28Z,rwrl-gym,0.1.0,Rahil Parikh,MIT,399266,"Gymnasium wrappers and MuJoCo task variants for the real-world RL challenges (delays, noise, dropped and stuck sensors, actuator limits, parameter shift, safety costs), with a robustness-curve protoc…"
+2026-12-08T04:02:00Z,runapi-happywan,0.2.0,RunAPI <contact@runapi.ai>,Apache-2.0,7524,"RunAPI HappyWan SDK for video generation, frame-guided generation, multi-reference video, video editing, and video extension in JavaScript, Python, Ruby, Go, Java, and PHP"
+2026-12-08T04:02:20Z,django-metrics,0.1.0,,# PolyForm Small Business License 1.0.0 <https://polyformproject.org/licenses/small-business/1.0.0>…,102444,"Prometheus metrics for Django and Celery, shared across every process through Redis"
+2026-12-08T04:02:39Z,contact-grad,0.1.1,Rahil Parikh,MIT,2975261,"A from-scratch differentiable 2-D contact simulator (penalty and complementarity models, analytic Jacobians) and a study of when first-order gradients through contact can be trusted."
+2026-12-08T04:03:40Z,latex-workbench,0.5.0,Ellis Brown,MIT,5718005,"A live LaTeX preview in the browser: rebuild on save, SyncTeX both ways, notes, an editor, checks, and coauthors in shared mode"
+2026-12-08T04:03:48Z,abpyp,0.1.0,,,180122,Create a FastAPI backend with the Backend Architecture Starter.
+2026-12-08T04:05:44Z,aalif,0.1.0,,,6896,Adaptive Leaky Integrate-and-Fire (AALIF) neuron exploration and hardware tuning package
+2026-12-08T04:13:33Z,python-rekor-monitor-ua340,0.1.0,Uzoma Acholonu,MIT,15007,Verify inclusion and consistency of entries in the Sigstore Rekor transparency log
+2026-12-08T04:14:14Z,consentvid,0.0.1,Evangelos Kazakos,Apache-2.0,10484,Placeholder. consentvid is not published on PyPI yet: install it from GitHub.
+2026-12-08T04:14:34Z,ibkr-audit,0.1.0,reconkit,MIT,199758,Offline static scanner and read-only paper probe for IBKR TWS API 10.51+/10.53 and ib_async 3.0 migrations
+2026-12-08T04:16:22Z,lfx-wikivectors,0.1.0,WikiVectors,MIT,16862,"WikiVectors for Langflow: search current English Wikipedia, get cited answers, and read pages. Every paragraph has its link, revision and license."
+2026-12-08T04:17:16Z,autosimple,0.1.0,,,2602,Self-contained web app and HTML5 game server
+2026-12-08T04:17:52Z,syrebrum-core,0.1.0,CCD Enterprise & Development LLC,Apache-2.0,72650,"Local-first, deny-by-default job orchestration with tamper-evident receipts"
+2026-12-08T04:18:56Z,truthlens-openaudit,0.2.0,Ziqi Xiao,MIT,182671,"Zero-dependency, deterministic scientific source-data verifier: exact 50-digit Decimal GRIM/GRIMMER/SPRITE, ZIP/XXE-hardened OOXML linter, D3 five-class benign reuse suppressor, T0 zero-copyright fin…"
