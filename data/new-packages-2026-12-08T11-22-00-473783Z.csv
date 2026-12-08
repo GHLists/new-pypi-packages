@@ -1,0 +1,67 @@
+created_at,package,version,author,license,size,summary
+2026-12-08T10:18:47Z,openui-server,0.7.0,Thesys <engineering@thesys.dev>,MIT,280001,"Server utilities for OpenUI Cloud: artifacts, conversations, frontend tokens, live dashboards and Autofix"
+2026-12-08T10:21:46Z,fracpaqpy,0.1.0,"Roberto Emanuele Rizzo, David Healy","GNU GENERAL PUBLIC LICENSE Version 3, 29 June 2007 Copyright (C) 2007 Free Software Foundation, Inc…",814441,Python reimplementation of FracPaQ v2.8 — fracture pattern quantification
+2026-12-08T10:22:10Z,inkemu-cli,0.3.0,,MIT,19788143,"The inkemu command-line emulator of the Xteink X4 Pro InkApp, packaged as a native binary"
+2026-12-08T10:23:00Z,nef-filemanager,1.4.0,René Wunderlich <nef_123@medi.li>,MIT,13888663,"Modern, extensible PyQt6 file manager for Linux/Unix with VFS support (ZIP, 7-Zip, Tar, SFTP, rsync)."
+2026-12-08T10:23:04Z,synthesis-theory,0.1.1,Chethan Dandebala Venkatarama,Apache-2.0,1473015,"Beats, FM sidebands, free-bar mode ratios and Karplus-Strong strings in Rust, Python and WebAssembly, proved in Lean 4 or verified numerically."
+2026-12-08T10:23:41Z,egg-activation-models,0.1.1,Chethan Dandebala Venkatarama,PolyForm-Noncommercial-1.0.0,1731065,"Calcium, zinc and CaMKII models of egg activation in Rust, Python and WebAssembly, checked against the earlier toolkit and against measured ranges."
+2026-12-08T10:29:30Z,glpi-api-hero,1.0.0,"André Proto, Leonardo Fernandes da Silva","GNU GENERAL PUBLIC LICENSE Version 3, 29 June 2007 Copyright (C) 2007 Free Software Foundation, Inc…",187542,"Typed Python client for the GLPI REST API: generic CRUD, search and models of the GLPI itemtypes."
+2026-12-08T10:31:41Z,duckpanda,0.1.0,Your Team Name,MIT,27872,Rubber-duck explanation scorer (1-100) for pandas data-cleaning code in .py and .ipynb files.
+2026-12-08T10:31:49Z,jetengine,1.0.0,Phil Demetriou <kpdemetriou@users.noreply.github.com>,,2504,Retired project. This release contains no code.
+2026-12-08T10:31:53Z,offshore,1.0.0,Phil Demetriou <kpdemetriou@users.noreply.github.com>,,2497,Retired project. This release contains no code.
+2026-12-08T10:32:38Z,circe-cohort-check,0.1.0,,,249040,"Read-only Circe cohort-definition validation, rendering, SQL text and phenotype-shape classification via OHDSI Circepy."
+2026-12-08T10:34:07Z,gcframer,0.2.0,,MIT,87262,"Turn stills, image sequences and video clips into finished video: camera moves, fire, embers, text, grading, composited on the GPU (CUDA) with NVENC output."
+2026-12-08T10:36:36Z,sonification-core,0.1.1,Chethan Dandebala Venkatarama,Apache-2.0,2726715,"Turns measured rhythms into sound that keeps their ratios: a mapping grammar, audification and sonification manifests, in Rust, Python and WebAssembly."
+2026-12-08T10:37:26Z,predicted,0.0.0,,MIT,2699,Placeholder for the Predicted client (predicted.ai). Not usable yet.
+2026-12-08T10:40:13Z,pytest-ui-coverage,1.0.0,,MIT,25443,"Record which page elements your Playwright tests interact with, for the UI Tests Coverage browser extension"
+2026-12-08T10:40:38Z,perp-pnl,0.1.0,rtjy,,44167,"Independent perpetual-futures PnL, funding and fee reconciliation"
+2026-12-08T10:40:55Z,neva-queue,0.1.0,,,336238,Job & queue system for the Neva framework.
+2026-12-08T10:41:25Z,aidetect-offline,0.3.1,Prajjwal Panzade,MIT,108859,"Offline, explainable, sentence-level AI-text detector (no LLM at inference)."
+2026-12-08T10:42:55Z,cptnhk,0.0.1,,,3326,Harness hook management package.
+2026-12-08T10:45:57Z,rahul-nnd-calcuator,0.1.0,Rahul Anand,,4402,A simple Python calculator that performs basic arithmetic operations.
+2026-12-08T10:46:27Z,service-ple-connector,0.4.0,Jorge Ramírez Espejo,Apache-2.0,154142,"service-ple connector core: client library (C ABI), header and ctypes loader shared by the engine adapters (vLLM, ...)"
+2026-12-08T10:46:35Z,videosdk-plugins-ojin,0.1.0,,BSD-2-Clause,1133952,Ojin real-time avatar plugin for VideoSDK AI Agents
+2026-12-08T10:46:50Z,fertilization-sonification,0.1.1,Chethan Dandebala Venkatarama,PolyForm-Noncommercial-1.0.0,5895405,"A four-movement piece driven by measured and modelled values from fertilisation to the embryo's heartbeat, built on proved maths and tested code, and playable in the browser."
+2026-12-08T10:47:18Z,service-ple-connector-vllm,0.4.0,Jorge Ramírez Espejo,Apache-2.0,22980,"vLLM plugin: keeps the Flash-Next PLE table out of the vLLM process (per-machine proxy with a shared cache, local file and/or central server)"
+2026-12-08T10:48:08Z,aiovikunja,1.0.0,Joost Lekkerkerker <joostlek@outlook.com>,MIT,17998,Asynchronous Python client for Vikunja.
+2026-12-08T10:48:32Z,lupaxa-chaos-proxy,0.1.0,The Lupaxa Project,"MIT License Copyright (c) The Lupaxa Project Permission is hereby granted, free of charge, to any p…",99840,HTTP reverse proxy that injects faults so applications can be tested under unreliable network conditions.
+2026-12-08T10:48:46Z,bowg,0.2.0,BOWG contributors,MIT,40217,"Compare ERA5 reanalysis with airport thermometers, and correct it (BOWG: Bahrain Open Weather Gateway)"
+2026-12-08T10:48:53Z,ashu-hoster,1.2.0,,,24259,"Process runner, monitor, and auto-restarter for Termux"
+2026-12-08T10:49:06Z,pqcfit,0.1.0,Manu Jawahar,MIT,43184,Find the cryptography in embedded firmware and check whether its post-quantum replacement fits on your chip
+2026-12-08T10:51:56Z,esri-package-unpack,0.1.0,Jiayi Shen,MIT,27749,"Unpack Esri .lpk/.lpkx/.mpk/.mpkx packages and zipped .gdb without ArcGIS, and convert layers to Shapefile, GeoPackage, GeoJSON, KML or CSV with GDAL."
+2026-12-08T10:52:08Z,papilio-security,0.1.0,,MIT,305663,Typed security tools for modular Python applications
+2026-12-08T10:52:30Z,yesb,0.2.0,,MIT,214005,"Build and publish application releases: deb, rpm, AUR, Homebrew, direct downloads, and Docker images."
+2026-12-08T10:52:55Z,hegemony-secret-infisical,0.7.0,,AGPL-3.0-or-later,71896,Infisical secret backend plugin for Hegemony
+2026-12-08T10:53:22Z,json-to-csv-converter,1.0.0,,"MIT License Copyright (c) 2026 Mona Permission is hereby granted, free of charge, to any person obt…",11879,Convert JSON and NDJSON data to flat CSV files with Polars
+2026-12-08T10:53:35Z,fastapi-errata,0.1.0,,MIT,5616847,Automatic OpenAPI documentation of the HTTP errors every FastAPI route can return
+2026-12-08T10:54:02Z,obelisk-point,0.1.0,Obelisk Point,MIT,17101,"Human approval for your AI agents: ask a person of your company before a step, and wait for the answer."
+2026-12-08T10:54:56Z,camera-manager,1.0.0,,,10764720,
+2026-12-08T10:56:04Z,verger-claude-code,0.0.2,Maksym Odanets,MIT,232904,The Claude Code harness adapter for V.E.R.G.E.R.
+2026-12-08T10:56:07Z,verger-git,0.0.1,Maksym Odanets,MIT,88497,The git place adapter for V.E.R.G.E.R.
+2026-12-08T10:56:08Z,verger-github,0.0.2,Maksym Odanets,MIT,78693,"The GitHub extension of V.E.R.G.E.R.: issue tracker, code host and CI adapters."
+2026-12-08T10:59:15Z,manim-course-kit,0.2.0,Mohamed Elsherbiny <mohamed_el_sherbiny@yahoo.com>,MIT,748899,"Shared engine for narrated Manim + Streamlit courses: content registry, offline narration, scene timing, video packaging, the lesson app shell and a course factory that builds courses from source mat…"
+2026-12-08T10:59:34Z,verger-aws,0.0.1,Maksym Odanets,MIT,32222,"The S3 archive adapter for V.E.R.G.E.R, through the aws CLI and the person's own SSO login."
+2026-12-08T10:59:38Z,verger-codex,0.0.2,Maksym Odanets,MIT,159954,The Codex harness adapter for V.E.R.G.E.R
+2026-12-08T10:59:44Z,verger-notify,0.0.1,Maksym Odanets,MIT,22910,Notification adapters for V.E.R.G.E.R.
+2026-12-08T11:00:21Z,jira-as-me-mcp,0.1.2,Usama Jalal,MIT,133673,"Jira Cloud MCP server that acts as you, using your own Atlassian API token"
+2026-12-08T11:01:02Z,kickcam,0.1.0,Philippe Leduc <philippe.leduc@mailfence.com>,CeCILL-C,33978897,Python bindings for the KickCam C++ camera library.
+2026-12-08T11:02:03Z,nexavoxa,0.1.0,NexaVoxa,MIT,145406,The official Python library for the NexaVoxa voice agent API
+2026-12-08T11:02:22Z,nova-ndd,0.1.0,eagleye-china <zdt168@sina.cn>,MIT,7363,"A stunning, GPU-accelerated desktop application for PySide6."
+2026-12-08T11:04:49Z,grow-apache-skywalking,0.2.0,Grow Codes <opensource@grow.codes>,Apache-2.0,318834,"Grow Codes SDK for Apache SkyWalking (unofficial, community maintained)"
+2026-12-08T11:04:57Z,grafito-canstepper23,0.2.0,Grafito Innovations <grafito.innovations@gmail.com>,Apache-2.0,138018,"Host library for Grafito CANStepper NEMA 23 boards (GCSP v1): closed-loop TMC5160 + MT6701, multi-node CAN, homing, STEP/DIR setup"
+2026-12-08T11:06:54Z,nova-gui,0.1.0,eagleye-china <zdt168@sina.cn>,MIT,7350,"A stunning, GPU-accelerated desktop application for PySide6."
+2026-12-08T11:07:36Z,download-records,0.1.0,,,12161,SQLite-backed download records for tracking results and skipping completed resources.
+2026-12-08T11:08:35Z,vedic-mcp,0.1.0,Dev Sharma,AGPL-3.0-or-later,813290,"Vedic astrology MCP server: Lahiri sidereal, whole-sign houses, dashas, transits, divisional and chart rendering tools for AI assistants."
+2026-12-08T11:09:35Z,nova-idd,0.1.0,eagleye-china <zdt168@sina.cn>,MIT,7385,"A stunning, GPU-accelerated desktop application for PySide6."
+2026-12-08T11:09:36Z,tetera,0.1.0,Enrique Heredia-Aguado,MIT,435100,"Variance-aware evaluation of machine learning models: describe, compare and plan experiments under training randomness."
+2026-12-08T11:10:16Z,fwdi-cli,0.2.0,"""Forward Intelligence, LLC"" <engineering@forwardintelligence.ai>",Apache-2.0,10234,Meta-package for the Forward Intelligence CLI (installs `fwdi`)
+2026-12-08T11:10:35Z,fwdi-verifiers,0.1.0,"""Forward Intelligence, LLC"" <engineering@forwardintelligence.ai>",Apache-2.0,59510,"Open-source composable environments, enterprise verifier packs, anti-reward-hacking proxy, and Forward-EnterpriseBench (verifiers v1 & Harbor compatible)"
+2026-12-08T11:11:06Z,maildepot,1.1.1,Dot Zeta Zeta <dotzetazeta@gmail.com>,MIT,425050,"Find, convert, deduplicate, merge, search and export Outlook, Thunderbird and other mail archives."
+2026-12-08T11:12:19Z,obsidian-powertool,0.5.0,,MIT,229555,"Publish an Obsidian vault to a static site, and let an AI agent ask the vault what its notes say."
+2026-12-08T11:16:26Z,veloce-turtle-canvas,1.0.0,,,48809,"A featherweight, studio-quality turtle-graphics engine."
+2026-12-08T11:17:51Z,aura-intent,1.1.0,Aura Lang Contributors,MIT,158938,"Aura — A universal, zero-syntax, extension-agnostic programming language powered by deterministic Tier-0 compilation, aura.lock, and local/cloud AI"
+2026-12-08T11:17:56Z,dnshe,0.1.0,shizuku <i@shizuku.plus>,MIT,104322,DNSHE free-domain API client + local terminal-style web console (single-entry RPC on api005.dnshe.com)
+2026-12-08T11:18:51Z,slurguard,0.1.0,Tristan Ulrich,MIT AND CC-BY-SA-4.0,3252019,"Keeps slurs out of usernames and short public text, sees through disguised letters, and holds names it is unsure of for a person instead of refusing them."
+2026-12-08T11:20:10Z,visionsky-vac-client,2.0.7,,,86651929,VAC Python driver (PEP 249)
+2026-12-08T11:20:32Z,crypto-swap-no-kyc-mcp,1.0.0,zcash swap,MIT,10118,No KYC crypto swap for AI agents: any pair among 600+ coins and tokens on 69 networks. Stdio bridge to the hosted MCP server at zcashswap.app/mcp.
+2026-12-08T11:21:45Z,hf-voice-agent,0.1.0,,Apache-2.0,281103,"A local voice agent that starts and supervises coding agents (Claude Code, Codex, OpenCode)."
