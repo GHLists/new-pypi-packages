@@ -1,48 +1,12 @@
 {
   "list": {
     "count": 41,
-    "from": "2026-12-08T00:22:15.428273Z",
-    "path": "data/new-packages-2026-12-08T01-21-25-121486Z.csv",
-    "to": "2026-12-08T01:21:25.121486Z"
+    "from": "2026-12-08T01:21:25.121486Z",
+    "path": "data/new-packages-2026-12-08T02-20-36-200156Z.csv",
+    "to": "2026-12-08T02:20:36.200156Z"
   },
-  "pending": [
-    {
-      "attempts": 4,
-      "created_at": "2026-12-07T21:27:03Z",
-      "package": "Teraget",
-      "since": "2026-12-07T21:20:36.081862Z",
-      "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-07T21:24:00Z",
-      "package": "cloduraker-sdk",
-      "since": "2026-12-07T21:20:36.081862Z",
-      "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-07T22:01:11Z",
-      "package": "convox-sandbox-python",
-      "since": "2026-12-07T21:20:36.081862Z",
-      "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-07T21:26:41Z",
-      "package": "microrti-python",
-      "since": "2026-12-07T21:20:36.081862Z",
-      "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-07T21:22:42Z",
-      "package": "pymdb_native",
-      "since": "2026-12-07T21:20:36.081862Z",
-      "version": null
-    }
-  ],
-  "serial": 44754474,
+  "pending": [],
+  "serial": 44755967,
   "source_truncated": false,
-  "window": "2026-12-08T01:21:25.121486Z"
+  "window": "2026-12-08T02:20:36.200156Z"
 }

@@ -8,52 +8,52 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 01:21 UTC
+## Latest list — 2026-12-08 02:20 UTC
 
-New packages created between 2026-12-08 00:22 UTC and 2026-12-08 01:21 UTC.
+New packages created between 2026-12-08 01:21 UTC and 2026-12-08 02:20 UTC.
 
-[Full CSV](data/new-packages-2026-12-08T01-21-25-121486Z.csv)
+[Full CSV](data/new-packages-2026-12-08T02-20-36-200156Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-12-08 00:16:13 | [gameright](https://pypi.org/project/gameright/) | 0.1.0 | Vira | 104.8 kB | GameRight: an organic, need-driven collection of tools for agentic game develop… |
-| 2026-12-08 00:23:33 | [gameright-media](https://pypi.org/project/gameright-media/) | 0.1.0 | Vira | 83.9 kB | GameRight media toolset: the media group's commands (ffmpeg clip edits with the… |
-| 2026-12-08 00:23:35 | [gameright-look](https://pypi.org/project/gameright-look/) | 0.1.0 | Vira | 41.3 kB | GameRight look toolset, generic half: the engine-free find/context commands (co… |
-| 2026-12-08 00:23:54 | [gameright-prove](https://pypi.org/project/gameright-prove/) | 0.1.0 | Vira | 31.6 kB | GameRight prove toolset, generic half: the engine-free static checks (contracts… |
-| 2026-12-08 00:26:33 | [kash-longtail](https://pypi.org/project/kash-longtail/) | 0.1.0 | stacc | 82.5 kB | Open-sourced, Lean 4 (0 sorry) verified 0-wei Python Kash Pythagorean L2 engine… |
-| 2026-12-08 00:26:44 | [gradcore](https://pypi.org/project/gradcore/) | 0.1.0 | Caner Çakır | 35.0 kB | A NumPy-based tensor library and reverse-mode automatic differentiation engine… |
-| 2026-12-08 00:35:30 | [tenure](https://pypi.org/project/tenure/) | 0.9.1 | Michael <michael@paradoxresol… | 398.8 kB | Audit-first survival analysis for B2C customer churn -- makes the correct churn… |
-| 2026-12-08 00:35:51 | [gameright-godot](https://pypi.org/project/gameright-godot/) | 0.1.0 | Vira | 186.8 kB | GameRight Godot toolset: the Godot-shaped halves of the look and prove groups (… |
-| 2026-12-08 00:35:53 | [gameright-godot-shot](https://pypi.org/project/gameright-godot-shot/) | 0.1.0 | Vira | 114.9 kB | GameRight Godot shot toolset: the shot group — screenshots and image evidence f… |
-| 2026-12-08 00:35:54 | [gameright-img](https://pypi.org/project/gameright-img/) | 0.1.0 | Vira | 102.8 kB | GameRight img toolset: the img command surface (key / remap / matte / compare /… |
-| 2026-12-08 00:36:26 | [epcsaft](https://pypi.org/project/epcsaft/) | 0.2.2 | Tanner W. Polley | 85.7 MB | Unified ePC-SAFT engine for EOS, equilibrium, and regression |
-| 2026-12-08 00:39:03 | [catxas](https://pypi.org/project/catxas/) | 2.0.0.dev0 | "Adam S. Hoffman" <ashoff@sla… | 6.1 kB | Placeholder for catXAS 2.0: large-dataset XAS processing correlated with proces… |
-| 2026-12-08 00:40:52 | [rustlift](https://pypi.org/project/rustlift/) | 0.1.0 |  | 26.1 MB | Universal High-Performance Engine Powered by Rust. |
-| 2026-12-08 00:42:30 | [javalinter](https://pypi.org/project/javalinter/) | 1.0.1 |  | 44.2 kB | A docuumentaion for a proposed java linter tool |
-| 2026-12-08 00:43:04 | [tymeline](https://pypi.org/project/tymeline/) | 0.2.0 | Mr Palmer | 188.3 kB | Portable, Markdown-native persistent memory for AI agents: vault, REST and MCP… |
-| 2026-12-08 00:53:17 | [pysgras](https://pypi.org/project/pysgras/) | 1.0.0 | Cemali Altuntas <cemali@yildi… | 1.7 MB | PySGRAS: Python Spaceborne GNSS-R Analysis Software |
-| 2026-12-08 00:54:23 | [lugos-core](https://pypi.org/project/lugos-core/) | 0.1.0 | Jonathan Mercier and the lugo… | 153.0 kB | The core of lugos: agents, runs and their events. |
-| 2026-12-08 00:54:31 | [lugos-context](https://pypi.org/project/lugos-context/) | 0.1.0 | Jonathan Mercier and the lugo… | 53.9 kB | Compaction, tool selection and redaction of model requests, as middleware on th… |
-| 2026-12-08 00:54:33 | [lugos-evals](https://pypi.org/project/lugos-evals/) | 0.1.0 | Jonathan Mercier and the lugo… | 106.4 kB | Deterministic scorers for agent runs and golden-set reports. |
-| 2026-12-08 00:54:35 | [lugos-governance](https://pypi.org/project/lugos-governance/) | 0.1.0 | Jonathan Mercier and the lugo… | 91.1 kB | Governance for lugos stores and runs: scope by tenant, forget a subject, audit… |
-| 2026-12-08 00:55:32 | [fair-gauge](https://pypi.org/project/fair-gauge/) | 1.1.0 |  | 119.4 kB | FairGauge, an offline fairness auditing tool for binary classification models |
-| 2026-12-08 00:58:20 | [leanpage](https://pypi.org/project/leanpage/) | 0.1.0 | NjProVk | 226.4 kB | Load web pages through a real Chromium with the ease of an HTTP client. Built f… |
-| 2026-12-08 01:03:34 | [expose-mcp](https://pypi.org/project/expose-mcp/) | 0.1.0 | Ella Inng | 50.7 kB | Typed Python applications exposed through the Model Context Protocol. |
-| 2026-12-08 01:05:52 | [bioprior](https://pypi.org/project/bioprior/) | 0.1.0 | Feng Yu <contact@bioprior.com> | 68.1 kB | Quantitative biological priors, thermodynamic consistency validators, and dose-… |
-| 2026-12-08 01:07:32 | [windows-kill](https://pypi.org/project/windows-kill/) | 4.0.0b5 | Alireza (Ely) Dabirinejad (El… | 620.2 kB | os.kill that works on Windows: send Ctrl+C, Ctrl+Break, close and terminate to… |
-| 2026-12-08 01:07:48 | [lm5896-rekor-monitor](https://pypi.org/project/lm5896-rekor-monitor/) | 0.3.0 | Leonard Mercedes | 10.4 kB | Rekor artifact inclusion and checkpoint consistency verifier |
-| 2026-12-08 01:12:04 | [wm-bench](https://pypi.org/project/wm-bench/) | 0.1.0 | Rahil Parikh | 586.4 kB | Laptop benchmark for action-conditioned world models on real driving logs: drif… |
-| 2026-12-08 01:12:06 | [sealed-eval](https://pypi.org/project/sealed-eval/) | 0.1.0 | Rahil Parikh | 51.7 kB | Acceptance harness for autonomous research loops: hash-locked evaluator, held-o… |
-| 2026-12-08 01:12:07 | [rigorlint](https://pypi.org/project/rigorlint/) | 0.1.0 | Rahil Parikh | 62.4 kB | A deterministic linter for ML experiment results: flags single-seed claims, unr… |
-| 2026-12-08 01:13:25 | [mujoco-agent-bench](https://pypi.org/project/mujoco-agent-bench/) | 0.1.0 | Rahil Parikh | 122.1 kB | Task suite that measures how well an AI agent controls a MuJoCo simulation thro… |
-| 2026-12-08 01:13:26 | [humanoid-zoo](https://pypi.org/project/humanoid-zoo/) | 0.1.0 | Rahil Parikh | 243.7 kB | Load released humanoid locomotion policies in CPU MuJoCo through one interface… |
-| 2026-12-08 01:13:29 | [comma2k19-lerobot](https://pypi.org/project/comma2k19-lerobot/) | 0.1.0 | Rahil Parikh | 31.6 kB | Convert comma2k19 driving segments into a LeRobotDataset (v3.0) with train/val/… |
-| 2026-12-08 01:16:19 | [locktoolbox](https://pypi.org/project/locktoolbox/) | 1.0.0 |  | 3.8 kB |  |
-| 2026-12-08 01:17:06 | [yhwh-three](https://pypi.org/project/yhwh-three/) | 0.1.0 |  | 18.0 kB | The spatial YHWH workspace |
-| 2026-12-08 01:17:48 | [yhwh-shaddai](https://pypi.org/project/yhwh-shaddai/) | 0.1.0 |  | 78.8 MB | Shaddai, the graphical YHWH layout for a terminal |
-| 2026-12-08 01:18:20 | [harbor-sandbox-agent-proxy](https://pypi.org/project/harbor-sandbox-agent-proxy/) | 0.2.0 | Sami Jawhar | 525.0 kB | Harbor wrappers that relay sandbox-agent model calls through the host |
-| 2026-12-08 01:18:24 | [yhwh-el](https://pypi.org/project/yhwh-el/) | 0.1.0 |  | 102.5 MB | The YHWH Electron desktop workspace |
-| 2026-12-08 01:18:45 | [aisac-validate](https://pypi.org/project/aisac-validate/) | 0.1.0 | Bruno Bracaioli | 22.4 kB | Validate AISAC workloop definitions (loop.md) against the workloop schema — std… |
-| 2026-12-08 01:19:04 | [sqlite-ngt](https://pypi.org/project/sqlite-ngt/) | 0.1.0 |  | 2.4 MB | NGT vector search for SQLite as a loadable extension |
-| 2026-12-08 01:19:13 | [harbor-kubernetes](https://pypi.org/project/harbor-kubernetes/) | 0.1.0 | Sami Jawhar | 351.9 kB | A Kubernetes pod environment for Harbor trials |
-| 2026-12-08 01:19:43 | [automationedge-sdk](https://pypi.org/project/automationedge-sdk/) | 0.2.0 | Rodrigo Vitorino | 84.2 kB | Unofficial Python client for the AutomationEdge REST API: users, groups, workfl… |
+| 2026-12-07 21:22:42 | [pymdb-native](https://pypi.org/project/pymdb-native/) | 0.1.0 | acalderab <acalderab@users.no… | 276.5 kB | Native Microsoft Access (.mdb/.accdb) driver for Python on Windows via libmdb |
+| 2026-12-08 01:30:02 | [deepflow-cdp-cli](https://pypi.org/project/deepflow-cdp-cli/) | 0.1.1 |  | 14.1 kB | CDP 命令行客户端 |
+| 2026-12-08 01:31:30 | [tymeline-sdk](https://pypi.org/project/tymeline-sdk/) | 0.7.0 | Mr Palmer | 159.0 kB | Python SDK for Tymeline: portable Markdown-native persistent memory for AI agen… |
+| 2026-12-08 01:36:58 | [gorde](https://pypi.org/project/gorde/) | 1.1.0 |  | 359.0 kB | Multi-engine database backup and restore on restic |
+| 2026-12-08 01:38:22 | [aiquants-mssql](https://pypi.org/project/aiquants-mssql/) | 0.1.0 | fehde-k | 12.7 kB | SQL Server access layer over SQLAlchemy and pyodbc: one typed connection settin… |
+| 2026-12-08 01:41:31 | [jaxrobot](https://pypi.org/project/jaxrobot/) | 0.1.0 | Divyashree Sreepathihalli | 79.2 kB | Robot learning in JAX: Hugging Face robot datasets, Flax NNX policies, Optax/Or… |
+| 2026-12-08 01:42:39 | [localcpa](https://pypi.org/project/localcpa/) | 0.5.1 | LocalCPA Contributors | 1.2 MB | LocalCPA: 100% local, zero-cloud-egress deterministic accounting, US GAAP, GASB… |
+| 2026-12-08 01:44:33 | [shift-handover](https://pypi.org/project/shift-handover/) | 0.1.0 | l2757429060-hub | 65.6 kB | Durable task queues, handover capsules and audit trails for teams of AI agents |
+| 2026-12-08 01:46:25 | [fastperiod](https://pypi.org/project/fastperiod/) | 0.1.1 | Francisco Förster | 186.4 kB | Fast multiband period finding for sparse light curves (C core, SIMD, OpenMP), r… |
+| 2026-12-08 01:47:20 | [luckcheck](https://pypi.org/project/luckcheck/) | 0.1.0 | MarketDeck <support@marketdec… | 18.8 kB | Did your backtest beat random portfolios, or just get lucky? Compare any strate… |
+| 2026-12-08 01:56:37 | [reper](https://pypi.org/project/reper/) | 0.3.0 | Damian Pszczoła | 373.7 kB | Spatial data validation core engine and CLI tool. |
+| 2026-12-08 01:57:42 | [faithcheck-ai](https://pypi.org/project/faithcheck-ai/) | 0.1.0 | Prabhu Rangaraju | 94.6 kB | Check LLM outputs for unsupported claims: scorer based NLI faithfulness scoring… |
+| 2026-12-08 01:58:38 | [djangospice](https://pypi.org/project/djangospice/) | 0.1.0 | Brian Simpokolwe <briansimpok… | 656.3 kB | Application Runtime Framework for building Django apps. |
+| 2026-12-08 01:58:42 | [linrag-agent](https://pypi.org/project/linrag-agent/) | 0.1.0 |  | 104.8 kB | Local agent that fills job applications in a visible browser and stops before S… |
+| 2026-12-08 02:00:13 | [distrops](https://pypi.org/project/distrops/) | 0.1.0 | Linus Agbleze | 59.3 kB | Distributed training and hyperparameter optimization |
+| 2026-12-08 02:00:41 | [djangospice-cli](https://pypi.org/project/djangospice-cli/) | 0.1.0 | Brian Simpokolwe <briansimpok… | 188.1 kB | Command-line application runtime for Djangospice. |
+| 2026-12-08 02:01:13 | [dex-model-1](https://pypi.org/project/dex-model-1/) | 0.1.0 |  | 98.3 MB | Part 1 of 4 of the dex model; install dex-model. |
+| 2026-12-08 02:01:37 | [dex-model-2](https://pypi.org/project/dex-model-2/) | 0.1.0 |  | 94.0 MB | Part 2 of 4 of the dex model; install dex-model. |
+| 2026-12-08 02:02:03 | [dex-model-3](https://pypi.org/project/dex-model-3/) | 0.1.0 |  | 94.6 MB | Part 3 of 4 of the dex model; install dex-model. |
+| 2026-12-08 02:02:16 | [dex-model-4](https://pypi.org/project/dex-model-4/) | 0.1.0 |  | 42.9 MB | Part 4 of 4 of the dex model; install dex-model. |
+| 2026-12-08 02:03:23 | [ruskin](https://pypi.org/project/ruskin/) | 0.1.0 | William Martin-Gleason | 313.3 kB | MoE LoRA fine-tuning straight from GGUF on 8 GB VRAM with GPU/RAM/NVMe expert s… |
+| 2026-12-08 02:04:21 | [aiquants-platform-runtime](https://pypi.org/project/aiquants-platform-runtime/) | 0.1.0 | fehde-k | 10.2 kB | Process runtime for Python applications: a multi-process logging pipeline confi… |
+| 2026-12-08 02:06:09 | [lindeman-trace](https://pypi.org/project/lindeman-trace/) | 0.1.0 | Chris Lindeman | 847.8 kB | Local-only tracing, assessment and a record viewer for LLM applications; record… |
+| 2026-12-08 02:07:46 | [uhfReaderApi-C7](https://pypi.org/project/uhfReaderApi-C7/) | 1.0.11 | rfid | 48.7 kB | ReaderApi |
+| 2026-12-08 02:08:10 | [amaterasu-agno-agent](https://pypi.org/project/amaterasu-agno-agent/) | 0.1.0 | LMQH | 1.7 MB | 终端里的 Agno agent harness（aaa） |
+| 2026-12-08 02:08:52 | [pyri-devices-states](https://pypi.org/project/pyri-devices-states/) | 0.4.0 | John Wason <wason@wasontech.c… | 35.1 kB | PyRI Teach Pendant Devices States Service |
+| 2026-12-08 02:08:55 | [pyri-program-master](https://pypi.org/project/pyri-program-master/) | 0.4.0 | John Wason <wason@wasontech.c… | 37.9 kB | PyRI Teach Pendant Program Master |
+| 2026-12-08 02:08:58 | [pyri-sandbox](https://pypi.org/project/pyri-sandbox/) | 0.4.0 | John Wason <wason@wasontech.c… | 646.4 kB | PyRI Teach Pendant User Software Sandbox |
+| 2026-12-08 02:09:01 | [pyri-variable-storage](https://pypi.org/project/pyri-variable-storage/) | 0.4.0 | John Wason <wason@wasontech.c… | 40.4 kB | PyRI Teach Pendant Variables Database |
+| 2026-12-08 02:12:39 | [auditstream-sdk](https://pypi.org/project/auditstream-sdk/) | 0.1.0 | Auditstream maintainers | 96.6 kB | Python SDK for Auditstream, the audit trail engine for PostgreSQL |
+| 2026-12-08 02:12:58 | [dependency-ops-sentinel](https://pypi.org/project/dependency-ops-sentinel/) | 0.2.0 | Kapil Kumar Reddy Poreddy <po… | 187.4 kB | Dependency Ops Sentinel - Intelligent dependency monitoring and incident respon… |
+| 2026-12-08 02:13:44 | [agenticdd-heilbronn](https://pypi.org/project/agenticdd-heilbronn/) | 1.0.5 | Baran Hashemi | 10.0 kB | Heilbronn's triangle problem in the unit square, as an AgenticDD problem |
+| 2026-12-08 02:13:51 | [mirabase-crewai](https://pypi.org/project/mirabase-crewai/) | 0.11.0rc1 |  | 23.5 kB | Mirabase tools and knowledge storage for CrewAI |
+| 2026-12-08 02:13:53 | [mirabase-langchain](https://pypi.org/project/mirabase-langchain/) | 0.11.0rc1 |  | 21.4 kB | Mirabase retriever, chat history, document loader and tools for LangChain |
+| 2026-12-08 02:13:56 | [mirabase-langgraph](https://pypi.org/project/mirabase-langgraph/) | 0.11.0rc1 |  | 22.2 kB | Mirabase long-term memory store for LangGraph |
+| 2026-12-08 02:14:05 | [mirabase-llamaindex](https://pypi.org/project/mirabase-llamaindex/) | 0.11.0rc1 |  | 23.1 kB | Mirabase retriever, query engine and reader for LlamaIndex |
+| 2026-12-08 02:14:06 | [cratermaker-gui](https://pypi.org/project/cratermaker-gui/) | 2026.12.1a0 | "David A. Minton" <daminton@p… | 245.4 MB | Native 3D desktop workbench for Cratermaker (prebuilt cratermaker-gui executabl… |
+| 2026-12-08 02:14:07 | [agenticdd](https://pypi.org/project/agenticdd/) | 1.0.5 | Baran Hashemi | 2.7 MB | Agentic design discovery: Marvin, an LLM, drives a flow-based discovery engine… |
+| 2026-12-08 02:15:22 | [openplaytest](https://pypi.org/project/openplaytest/) | 0.1.0 | OpenPlaytest Contributors | 259.9 kB | Playwright for Games: virtual-display & headless AI playtesting harness with se… |
+| 2026-12-08 02:17:45 | [crewai-tools-freeimagetovideo](https://pypi.org/project/crewai-tools-freeimagetovideo/) | 0.1.0 | Free Image to Video <support@… | 13.6 kB | CrewAI agent tools and MiniMax H3 reference-to-video API/Remote MCP helper for… |
+| 2026-12-08 02:19:59 | [coarse-bio](https://pypi.org/project/coarse-bio/) | 0.10.0 | Coarse | 89.1 kB | Python client for Coarse: foundation models for cells, tissues and genomes. |
