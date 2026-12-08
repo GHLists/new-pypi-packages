@@ -1,0 +1,70 @@
+created_at,package,version,author,license,size,summary
+2026-12-08T12:05:03Z,pimoroni-emulator-apps,0.8.1,,MIT,250766,"Demo apps for pimoroni-emulator (Tufty, Presto, Badger, Blinky, Inky)"
+2026-12-08T12:18:35Z,whichmodel,0.2.0,Boyu Lu,MIT,97081,"Audit an OpenAI-compatible LLM API: is it serving the model it claims, billing honestly, and following the protocol?"
+2026-12-08T12:18:43Z,reguq,1.1.1,Danesh Selwal,MIT,27276350,"Regression uncertainty quantification: conformal prediction, quantile and probabilistic regression with correct, tested guarantees"
+2026-12-08T12:19:55Z,pipedrive-client-py,1.0.0,,,189830,A Python client for the Pipedrive API.
+2026-12-08T12:21:07Z,odoo-addon-mail-filter-addressee-by-contact,18.0.1.0.0.2,"Akretion, Odoo Community Association (OCA)",AGPL-3,30772,Adresses filter by partner contacts and users
+2026-12-08T12:22:40Z,pywrite-format,0.1.0,Piroz,MIT,21621,A Python library for creating and managing structured documents.
+2026-12-08T12:24:12Z,hellen-axis,0.1.0,,MIT,136131,"hellen-axis — многомерная модель Hellenic: оси, фасеты, объекты, запросы"
+2026-12-08T12:24:21Z,papilio-locale,0.1.0,,MIT,309177,"Typed locale formatting, languages, and calendars for Python"
+2026-12-08T12:25:02Z,hellen-ledger,0.1.0,,MIT,97281,"hellen-ledger — летопись Hellenic: сессии, турны, пины и выжимки"
+2026-12-08T12:25:46Z,ovos-skill-ai-teacher,0.1.0a2,emkay-voice,Apache-2.0,1370627,"A patient teacher of artificial intelligence and privacy, with the assistant itself as the textbook: how it hears you, guesses and answers – shown live – and what is private online. Made for Emkay, w…"
+2026-12-08T12:25:54Z,hellen-bridge,0.1.0,,MIT,44321,hellen-bridge — стык летописи и модели Hellenic
+2026-12-08T12:27:45Z,project-board-client,2026.12.8.1135,,Proprietary (free to use with KDCube),4161529,"The Project Board client program (pb agents and the commands pb hands it), built, for Project Board clients."
+2026-12-08T12:27:47Z,nonebot-plugin-galguess,0.4.0,,MIT,27503932,使用本地 VNDB/Bangumi 题库的跨平台多人猜角色游戏
+2026-12-08T12:27:48Z,dirvanta,0.1.0,Eden Simamora,MIT,32963,"A powerful filesystem inspection, organization, and analysis toolkit."
+2026-12-08T12:28:34Z,cervana,0.1.0,Cervana AI <contact@cervanaai.com>,MIT,47119,"Python client for the Cervana Voice API: speech, chat, voice agents, outbound calls and webhooks."
+2026-12-08T12:29:28Z,cloudtriage,2.0.0,Juan Merino Garrido,MIT,84338,"Read-only cloud security triage for AWS and Azure: the few misconfigurations that matter, what to fix first, no noise."
+2026-12-08T12:29:31Z,china-fund-mcp,0.1.0,RiscaL1111,"MIT License Copyright (c) 2026 RiscaL1111 Permission is hereby granted, free of charge, to any pers…",50812,中国公募基金检索、净值分析、持仓和财经新闻 MCP 服务
+2026-12-08T12:30:10Z,hellen-agora,0.1.0,,MIT,55116,hellen-agora — шлюз и хостинг модулей Hellenic
+2026-12-08T12:30:53Z,hellen-agent,0.1.0,,MIT,128936,"hellen-agent — рантайм Hellenic: роли, политики и чат-цикл"
+2026-12-08T12:31:14Z,kohls-scraper,0.1.0,Buğrahan Saka,MIT,34374,"Scrape Kohl's product listings (prices, sale prices, ratings, colours) and product pages (sizes, stock, SKUs) with Python, past Akamai."
+2026-12-08T12:31:29Z,openmobinet,0.1.0,Bahman Madadi,Apache-2.0,20319554,"Static multimodal network model: cars, bikes, walkers and transit assigned to a network, modes chosen by logit."
+2026-12-08T12:32:02Z,hellen-ui,0.1.1,,MIT,63067,hellen-ui — проекция Hellenic: архив и панель агентов
+2026-12-08T12:32:52Z,epic-changepoint,0.1.0,"Florian Pein <f.pein@lancaster.ac.uk>, Lorenzo Rimella <lorenzo.rimella@unito.it>, Gaetano Romano <…",GPL-3.0-or-later,61998,EpiC: fast detection of abrupt changes in epidemiological models
+2026-12-08T12:32:52Z,hellen-omicron,0.1.0,,MIT,65858,hellen-omicron — генератор проектов экосистемы Hellenic
+2026-12-08T12:32:52Z,ovos-teacher-data-tatoeba,0.1.0a1,emkay-voice,CC-BY-2.0-FR,243608,"Short example sentences in every Emkay language from Tatoeba – a word in use, with what it says in the child's own language – as data for Emkay's teachers. Offline, nothing sent anywhere."
+2026-12-08T12:33:12Z,wepost247,0.1.0,Khiyan Dev Private Limited <support@wepost247.com>,MIT,17900,Official Python SDK for WePost247: post to every social network with one API call
+2026-12-08T12:40:37Z,nbship,0.4.4,Benedict Thekkel <bthekkel1@gmail.com>,Apache-2.0,120246,automating nbdev
+2026-12-08T12:40:44Z,papilio-tabular,0.1.0,,MIT,303568,"Typed Excel, CSV, TSV, and JSON Lines files for Python"
+2026-12-08T12:41:59Z,netx-eda,1.1.0,FORMiND-Lab,Apache-2.0,1116843,From netlists to semantics: formal combinational gate-level netlist reverse engineering for LLMs and EDA workflows
+2026-12-08T12:41:59Z,vibemaquis,0.1.0,Kalman Szenes,BSD-3-Clause,6784145,Spin-Adapted GPU-Accelerated DMRG for Quantum Chemistry
+2026-12-08T12:44:18Z,slideshield,0.1.0,Daksh Dahore <dakshdahore1995@gmail.com>,MIT,4305,Official Python SDK for SlideShield Mumbai Landslide Screening & Hydrology Gateway
+2026-12-08T12:44:20Z,simsentry-pro,0.0.1,SimSentry <support@simsentry.io>,,7608,"SimSentry Pro is a commercial package served from a private index, not from PyPI. This placeholder explains how to install it."
+2026-12-08T12:44:22Z,simsentry,0.1.0,SimSentry <support@simsentry.io>,MIT,1131882,Simulation-based verification for autonomous warehouse navigation
+2026-12-08T12:44:37Z,docling-pdf,0.0.0.dev0,Docling Project,MIT,2812,Placeholder for the upcoming docling-pdf release by the Docling Project.
+2026-12-08T12:44:39Z,mpfreezer,0.1.0,Andy Harrison,MIT,66595,"Build MicroPython firmware with your modules frozen in, in a container: a YAML or command-line spec in, a flashable image out."
+2026-12-08T12:44:50Z,outlierlab,1.0.0,"Nabil Mezher, Mohammad Yosser Sayyour, Georges Levonian",MIT,126517,Desktop app to compare time-series anomaly and change-point detectors
+2026-12-08T12:45:06Z,faultbed,0.1.0,Aditya Khetawat,Apache-2.0,255064,"Deterministic simulation testing for async Python services and AI agents: webhooks, queues, databases and LLM tools under seeded faults, with exact replay and shrinking."
+2026-12-08T12:46:25Z,mdpoint,0.1.0,Arne Elofsson,MIT,1628188,"A Markdown dialect for slides, rendered to .pptx and narrated into video"
+2026-12-08T12:46:44Z,bigoscope,0.1.0,jurabek-turaev,MIT,8957,Estimate Big O complexity of Python code - and learn why
+2026-12-08T12:48:48Z,metal-ssm,0.1.2,Volodymyr Karpenko,Apache-2.0,426274,Pure-Python and Metal Shading Language (MSL) kernel library for chunked SSM and linear-attention models on Apple Silicon (M1-M5).
+2026-12-08T12:49:48Z,vyasa-wiki,0.1.1,Divami,Apache-2.0,8382535,"A lightweight, elegant blogging platform built with FastHTML"
+2026-12-08T12:53:01Z,pySusie-v2,0.1.0,,GPL-2.0-or-later,4659199,"SuSiE and SuSiE-RSS fine-mapping, a Rust port of susieR 2.0.0 with bit-identical results"
+2026-12-08T12:54:27Z,pymupdf-chart,0.1.0,Artifex <support@artifex.com>,Dual Licensed - GNU AFFERO GPL 3.0 or Artifex Commercial License,27991721,Chart detection and chart-to-table extraction for use with PyMuPDF
+2026-12-08T12:54:40Z,tencentcloud-dlc-utils,2.0.18,Tencentcloud DLC Team.,Apache License Version 2.0,68614,Tencentcloud DLC utils.
+2026-12-08T12:55:40Z,ashiba,0.1.0,,MIT,30850,Build preparation shared by Python and C++ projects
+2026-12-08T12:55:47Z,exercism-linter,1.0.0,Exercism,GPL-2.0-or-later,409163,A fast linter that gives the same findings as the Exercism Python analyzer's Pylint checks.
+2026-12-08T12:55:49Z,aileron-lang,0.1.0,aoao-works <aoao.works@gmail.com>,Apache-2.0,424123,"Aileron: the language for AI-written code. Checks ML code (shapes, data leaks, method errors, safety) before it runs."
+2026-12-08T12:56:15Z,cbct-to-bone-stl,0.1.0,GGN_2015 <neko@jlulug.org>,MIT,22866,Extract a bone surface in STL format from a CBCT DICOM series.
+2026-12-08T12:57:07Z,acps-force-analyzer,1.0.0,ACPs Force Analyzer Engineering,MIT,43981,"ACPs multi-agent force analysis for physics. A Scenario Parser Agent extracts object state, contacts and forces from word problems; a Vector Builder Agent resolves gravity, normal, friction and elect…"
+2026-12-08T12:57:52Z,fineprint-defense,1.1.0,RitualDev Studio <engineering@ritualdev.in>,Apache-2.0,26842,"Enterprise In-Memory Legal Contract, Lease & NDA Scanner and Redline Generator"
+2026-12-08T12:59:12Z,codebreaker-sast,1.0.0rc4,CodeBreaker contributors,"MIT License Copyright (c) 2026 Tom Stening Permission is hereby granted, free of charge, to any per…",2175474,"A security tool that analyzes a codebase to find, and where safe and authorized, demonstrate vulnerabilities."
+2026-12-08T13:01:14Z,vibops,0.79.0,VibOps Inc.,MIT,55819,Python SDK for VibOps — The AI Infrastructure Engine
+2026-12-08T13:01:53Z,roomscale,1.0.0,Booyaka101,MIT,989307,Offline desktop room planner and 3D furniture clearance checker powered by Molmo3-4B.
+2026-12-08T13:04:56Z,SAYrekha,0.2.1,"Akash Mishra <akash.mishra.researcher@gmail.com>, Yugant Tandel <yuganttandel04@gmail.com>, Satyam…",MIT,86443,One-dimensional optimization solvers with iteration tables and plots
+2026-12-08T13:05:39Z,tempd,0.1.0,u-haru,MIT,32105,Keep heavy Python functions warm in a temporary daemon with one decorator.
+2026-12-08T13:07:20Z,peoplesearch,0.1.0,"""PeopleSearch.im"" <hello@peoplesearch.im>",MIT,20913,"Official Python SDK and CLI for PeopleSearch.im: B2B people search, LinkedIn profile enrichment, company lookup, and live verified work emails."
+2026-12-08T13:07:53Z,netcdf-rust,0.1.0,Qianye Su <suqianye2000@gmail.com>,Apache-2.0,27231067,"Pure-Rust NetCDF-3/CDF-5 and NetCDF-4 (HDF5) reader, writer, and zero-lock xarray backend"
+2026-12-08T13:07:56Z,ovos-teacher-data-pictures,0.1.0a1,emkay-voice,CC-BY-4.0,2251927,"Pictures for Emkay – about 1,900 small SVG pictures (Twemoji), each with its name, for the teachers and the games: a dog, a red apple, the number three. Offline, 1 MB."
+2026-12-08T13:08:06Z,twin-cr,0.1.0,Clément Beitone <clement.beitone@univ-grenoble-alpes.fr>,MIT,191633,"Continuum robots: Cosserat models (CTCR, TDCR), path planning, camera-based shape sensing, a simple learned shape model, visualisation"
+2026-12-08T13:08:10Z,upload-labs-mcp,0.1.0,Egor Fyodorov,MIT,171663,Local MCP server for inspecting the live graph in Upload Labs
+2026-12-08T13:08:16Z,relate-gram,0.2.0,The Relate Authors,Apache-2.0,115010,"Load gram files into Relate and export Relate databases as gram, from Python"
+2026-12-08T13:10:36Z,oscnotify,0.1.0,Stefan Tatschner,EUPL-1.2,35187,"Send desktop notifications via terminal escape sequences (kitty OSC 99, OSC 777, OSC 9)"
+2026-12-08T13:11:32Z,zumpo,0.1.0,,MIT,102054,Official Python client for the zumpo social publishing API
+2026-12-08T13:11:50Z,mvs-format,0.1.0,Mixpeek <team@mixpeek.com>,Apache-2.0,102496,"Read, write, query and search MVS (.mvs) namespaces: the open object-storage format for vectors and documents. DuckDB, pandas, Polars, PyArrow, LangChain, Spark, Ray, PyTorch, Hugging Face, DataFusio…"
+2026-12-08T13:12:46Z,minipeek,0.1.0,Mixpeek <team@mixpeek.com>,Apache-2.0,6349565,"Iterate fast, then scale with Mixpeek: a local, single-process Mixpeek to decompose, cluster, classify and search multimodal data with the same API, manifests and .mvs files."
+2026-12-08T13:13:13Z,wirespec,0.2.0,Tim Lunn <tl@smlight.tech>,Apache-2.0,98493,"Pure-Python firmware image parsers, silicon memory maps, and bootloader wire framers."
+2026-12-08T13:16:59Z,economic-calendar,0.1.0,EconPulse,MIT,20944,Python client for the EconPulse Economic Calendar API (economic-calendar.net)
+2026-12-08T13:17:06Z,cervana-ai,0.1.0,Cervana AI <contact@cervanaai.com>,MIT,47211,"Python client for the Cervana Voice API: speech, chat, voice agents, outbound calls and webhooks."
+2026-12-08T13:18:02Z,image-preparation-mcp,0.1.0,stieber-net,MIT,62030,Local MCP server that prepares images for projects and records license and attribution in JSON sidecars.
