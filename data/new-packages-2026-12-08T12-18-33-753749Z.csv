@@ -1,0 +1,44 @@
+created_at,package,version,author,license,size,summary
+2026-12-08T11:09:59Z,fwdi,0.4.0,"""Forward Intelligence, LLC"" <engineering@forwardintelligence.ai>",Apache-2.0,40592,Official Python SDK and unified CLI (fwdi / forward) for Forward Intelligence
+2026-12-08T11:22:22Z,brikk,0.1.1,Shrikrishna,MIT,59348,Layered architecture for CMake projects: build C/C++ projects brick by brick.
+2026-12-08T11:24:58Z,bol-data-api,0.0.0.dev0,Vaultit AB <support@vaultit.org>,,1297,Reserved name. Contains no code: the package of this name is internal to Vaultit AB (ID06).
+2026-12-08T11:26:45Z,bolfak,0.0.0.dev0,Vaultit AB <support@vaultit.org>,,1238,Reserved name. Contains no code: the package of this name is internal to Vaultit AB (ID06).
+2026-12-08T11:28:15Z,agent-toolbelt,0.1.0,,MIT,254702,Run and resume software development workflows with coding agents
+2026-12-08T11:30:01Z,aptologia,0.1.0,Aptología <mauro@aptologia.com>,MIT,27282,Cliente de Python para los datos abiertos de vivienda de Aptología: precios de arriendo y venta de 22 países en pandas.
+2026-12-08T11:31:48Z,harnesstax,0.1.0,,Apache-2.0,270355,"See where Claude Code, Codex and Pi spend your tokens, in the session you are in and in every session on your host."
+2026-12-08T11:34:41Z,verger-dashboard,0.0.1,Maksym Odanets,MIT,1174711,The local dashboard for the V.E.R.G.E.R task engine.
+2026-12-08T11:35:09Z,magicq,0.1.0,MagicQ contributors,MIT AND MPL-2.0 AND Apache-2.0,15121849,Nonstabilizerness (quantum magic) of pure and mixed many-body states on CPUs
+2026-12-08T11:35:32Z,coinstack-exchange-sdk,0.4.2,Coinstack,MIT,5806,Python client for the Coinstack Exchange API
+2026-12-08T11:35:53Z,coinstack-mcp,0.2.0,,MIT,4472,MCP server for the Coinstack Exchange API
+2026-12-08T11:36:30Z,sccm-mcp,0.9.0,sccm-mcp contributors,MIT,228284,"MCP server for Microsoft Configuration Manager (SCCM/ConfigMgr/MECM) via the AdminService, with tiered, plan/confirm-gated write access."
+2026-12-08T11:38:15Z,triarium,0.0.1,Stefano Woerner,,3175,"Plan, launch, record and explore machine-learning experiments, locally or on SLURM. Placeholder release; under development."
+2026-12-08T11:38:16Z,papilio-redis,0.1.0,,MIT,374271,Typed async building blocks for Redis and Valkey
+2026-12-08T11:42:59Z,vahak-protocol,0.1.0,Bhavesh Mankar <bhaweshmankar2002@gmail.com>,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",40225,Wire contract shared by the Vahak server and Vahan workers
+2026-12-08T11:43:43Z,agencheck,0.2.0,Karnik Khanwilkar <karnikkhanwilkar@gmail.com>,MIT,81790,"Agencheck for Python: universal AI agent evaluation — SDK, native engine and CLI."
+2026-12-08T11:44:14Z,littlessollm,0.0.4,Henning Thieß <ht@xomox.cc>,,39357,"littlessollm — a little SSO for LiteLLM: minimal, MIT-only, config-driven OIDC UI-SSO + API-JWT auth add-on (no litellm_enterprise import)"
+2026-12-08T11:45:02Z,ovos-skill-reading-teacher,0.1.0a2,emkay-voice,Apache-2.0,450742,"A patient reading teacher by voice: rhymes, syllables, first and last sounds and blending – the sound games that come before reading, no screen needed. Made for Emkay, works on any OpenVoiceOS."
+2026-12-08T11:45:57Z,instagram-scrapers,0.2.0,herascrape,MIT,79998,"Instagram scraper CLI: fake follower checker, giveaway comment picker, account audit and follower tracker. No login, no ban."
+2026-12-08T11:46:57Z,ovos-teacher-data-wiktionary,0.1.0a1,emkay-voice,CC-BY-SA-4.0,13387603,"Words in every Emkay language from Wiktionary's translation tables – what a word is in another language, what it means, other words for it – as data for Emkay's teachers. Offline, nothing sent anywhe…"
+2026-12-08T11:47:31Z,ovos-skill-language-teacher,0.1.0a2,emkay-voice,Apache-2.0,644154,"A language teacher by voice: hears this week's words (""ugens gloser"") both ways – the word said with the right voice, the answer said or typed – and tells you how a word is pronounced or spelt. Made…"
+2026-12-08T11:48:28Z,django-world-geo,0.1.0,Lesley Ayemi <leeayemi@gmail.com>,MIT AND LGPL-2.1-or-later AND CC-BY-4.0,216657,"Every country and ISO 3166-2 state/province for Django, as real models with dial codes, currencies and chained dropdowns."
+2026-12-08T11:55:51Z,open223-ifc,0.1.0,"E.ON ERC, RWTH Aachen",MIT,365264,"IFC 4.x HVAC models -> ASHRAE 223P (RDF), rule tables in YAML"
+2026-12-08T12:01:12Z,pdk-utils,0.1.1,skyify <2500083482@qq.com>,MIT,14722,Python 开发工具包：字符串、可迭代对象、文件操作、装饰器等常用工具函数
+2026-12-08T12:02:32Z,weex-mcp,0.1.0,,MIT,12219,Embeddable safety-first WEEX MCP tool library
+2026-12-08T12:04:43Z,rsigma,0.30.0,,MIT,277358073,"Python bindings for rsigma, a Sigma rule toolchain"
+2026-12-08T12:04:57Z,ha-xthings-station,1.0.0,Xthings <dev@xthings.com>,Apache-2.0,26800,Async cloud API client and remote access helpers for Xthings Station
+2026-12-08T12:05:16Z,nabedra-container-apps,1.0.0,Nabedra,MIT,124632,"Python SDK for Nabedra Container Apps: describe, inspect and administer a cluster."
+2026-12-08T12:05:39Z,inkout,0.1.0,Dwayo AI <dev@dwayo.ai>,Apache-2.0,168371,"Ink out personal data before it reaches the LLM. US, EU and India, reversible."
+2026-12-08T12:08:26Z,langchain-spicrawl,0.0.1,Spicrawl,MIT,260017,An integration package connecting Spicrawl and LangChain
+2026-12-08T12:08:37Z,astro-sweet,0.0.1,Alexei Y. Kniazev,BSD-3-Clause,5831,"astro-SWEET (Spectra With Errors at Every sTep): command-line reduction of astronomical spectra and images in the IRAF/MIDAS tradition -- name reservation, the package is being prepared for release"
+2026-12-08T12:08:40Z,tuskanny,0.1.0,,MIT,141119866,"State-of-the-art dense, sparse and multi-vector retrieval in one place: kANNolo, Seismic and TACHIOM"
+2026-12-08T12:09:57Z,spacesos,0.1.0,,MIT,35463,"One API for all your communication channels: Instagram, WhatsApp, LinkedIn, Messenger and Telegram for AI agents. Client, plus tools for LangChain, CrewAI and the OpenAI Agents SDK."
+2026-12-08T12:10:14Z,bi-components,1.7.0,,MIT,1077092,"BI Components for a Python server: checks the queries of the dashboards, compiles them to SQL, answers them from FastAPI or Streamlit."
+2026-12-08T12:10:18Z,hoyo-py,0.1.0a1,,GPL-3.0-only,821746,Typed asynchronous HoYoLAB and Enka data clients
+2026-12-08T12:12:01Z,hellen-alphabet,0.1.0,,MIT,43837,"hellen-alphabet — алфавит Hellenic: адрес, провенанс, вид, возможность"
+2026-12-08T12:12:27Z,hermesagg,1.1.0,,MIT,23093,"Client for the Hermes public API: Solana yield routes with live rates, Safety Scores, market risk, swap depth, Match rankings and signed webhooks."
+2026-12-08T12:13:02Z,rsigma-cli,0.30.0,,MIT,180545176,"The rsigma command-line tool: parse, lint, evaluate, correlate, and convert Sigma rules"
+2026-12-08T12:15:55Z,pySigma-backend-rsigma,0.30.0,,MIT,56583,pySigma backend that emits rsigma IR documents
+2026-12-08T12:16:51Z,cachetap,0.1.0,Boyu Lu,MIT,135743,"A local proxy that records your LLM API traffic and explains every prompt-cache miss: what changed, where, and what it cost."
+2026-12-08T12:17:09Z,nanoserve,0.2.0,Boyu Lu,MIT,123226,"A small, readable LLM inference engine: paged KV cache, prefix caching, continuous batching, speculative decoding, OpenAI-compatible streaming API. Runs on a laptop CPU."
+2026-12-08T12:17:10Z,heisenloop,0.2.0,Boyu Lu,MIT,189252,Deterministic simulation testing for Python asyncio: turn Heisenbugs into Bohrbugs.
+2026-12-08T12:17:51Z,yolo-processor,1.0.2,,,4187938,
