@@ -1,0 +1,64 @@
+created_at,package,version,author,license,size,summary
+2026-12-08T19:21:00Z,secret-third-option,0.1.0,robert-ish,MIT,5836,secret third option
+2026-12-08T19:22:50Z,transcribr-mcp,0.2.1,,,150703,"Local, on-demand Ravon call lookup and transcription for AI clients."
+2026-12-08T19:22:59Z,lintang-cli,1.3.0,Splitfire AB,LicenseRef-Proprietary,41184467,"Lintang (lnt): an automated code review agent. Terminal, CI and ACP editors."
+2026-12-08T19:23:34Z,ouarrc,0.0.0,OUARRC <engineers@arrc.ou.edu>,,1227,Security placeholder: name reserved by OUARRC (arrc.ou.edu) to protect its internal packages from dependency confusion. Contains no code.
+2026-12-08T19:23:35Z,ouarrc-babeldict,0.0.0,OUARRC <engineers@arrc.ou.edu>,,1303,Security placeholder: name reserved by OUARRC (arrc.ou.edu) to protect its internal packages from dependency confusion. Contains no code.
+2026-12-08T19:23:37Z,ouarrc-config,0.0.0,OUARRC <engineers@arrc.ou.edu>,,1279,Security placeholder: name reserved by OUARRC (arrc.ou.edu) to protect its internal packages from dependency confusion. Contains no code.
+2026-12-08T19:23:38Z,ouarrc-devutil,0.0.0,OUARRC <engineers@arrc.ou.edu>,,1289,Security placeholder: name reserved by OUARRC (arrc.ou.edu) to protect its internal packages from dependency confusion. Contains no code.
+2026-12-08T19:24:26Z,guardkernel,0.2.0,Amir Shachar <amir@riskernel.com>,Apache-2.0,311136,Deterministic pre-execution risk kernel and blast-radius firewall for autonomous financial AI agents
+2026-12-08T19:25:39Z,prosepass,0.1.0,elecnix,MIT,628975,"Rewrite Markdown prose until Vale passes, every fact survives, and the text reads better than the draft."
+2026-12-08T19:26:41Z,okasa,1.0.0,Sebastian Cadavid Sanchez <s.cadavid1587@gmail.com>,Apache-2.0 AND EPL-2.0 AND MIT AND ISC AND BSD-3-Clause AND OFL-1.1,5722992,"Draw scientific computation as clear, reusable figures."
+2026-12-08T19:29:11Z,cloudsentinel-mcp,0.8.0,Team HECTORS,MIT,37784,CloudSentinel MCP server — operate the AI-agent circuit breaker from Claude.
+2026-12-08T19:32:41Z,azlex-mcp,0.1.0,Justin Rainbow,MIT,4349704,"Arizona statutes joined with the session laws, bills and ballot measures that changed them: an MCP server, an agent skill and the pipeline that builds the data"
+2026-12-08T19:35:16Z,fiberbundle-vi,0.3.0,Hongbo Sun,MIT,63254,Predictor-corrector path-following solver for variational inequalities on the product of simplices
+2026-12-08T19:37:33Z,lilproof,0.1.4,hyperprior,MIT,50328,Prove properties of Python functions in Lean 4
+2026-12-08T19:40:41Z,creditengine,0.2.0,Sachin Misra-Sharp,MIT,141261,"ISDA-standard CDS pricing, CDS indices and options, synthetic CDO tranches, structural models, CVA and AAD risk"
+2026-12-08T19:42:43Z,torchturbo,0.1.1,Your Name,,13536,"A python library with pre-written codes, text files, and .ipynb files"
+2026-12-08T19:42:47Z,deltadocs,2.0.0,,MIT,334515,"One system, to document them all!"
+2026-12-08T19:43:26Z,alsoasked,1.0.0b1,AlsoAsked,MIT,297353,"Python client for the AlsoAsked API. Package alsoasked, import alsoasked."
+2026-12-08T19:44:36Z,vention-connectors,1.0.0rc2,Vention,MIT,80765,Catalog of python drivers for third party devices
+2026-12-08T19:45:56Z,dreamland,0.1.0a1,jmdm,Apache-2.0,293447,"Build apps with one look for the Mac, the iPhone and the web, in Python."
+2026-12-08T19:48:06Z,memtrunk,0.8.0,,Apache-2.0,13431523,"MemTrunk: self-hosted long-term memory for coding agents, with an MCP server and an optional ONNX embedder service."
+2026-12-08T19:50:38Z,seqlint,0.1.0,Bramante Biologics <support@bramantebio.com>,MIT,107848,"Fast, pure-Python DNA sequence analysis: GC content, complexity, SantaLucia/Owczarzy Tm, thermodynamic hairpins, motifs, repeats, ORFs, and CAI."
+2026-12-08T19:50:41Z,seqopt,0.1.0,Bramante Biologics <support@bramantebio.com>,MIT,61081,"Constraint-driven, reproducible codon optimization and tandem-repeat diversification for synthetic gene orders"
+2026-12-08T19:50:44Z,seqgate,0.1.0,Bramante Biologics <support@bramantebio.com>,MIT,262042,Golden Gate assembly overhang selection and ligation fidelity optimization
+2026-12-08T19:51:49Z,ynk,0.1.0,1cbyc,MIT,93976,Local Instagram video downloader with CLI and local web UI
+2026-12-08T19:52:01Z,notedrop,0.3.1,,MIT,110410,A shared-folder mailbox for multi-vendor agents
+2026-12-08T19:52:21Z,seqmatch,0.1.0,Bramante Biologics <support@bramantebio.com>,MIT,148736,Fast DNA pattern matching and REBASE restriction enzyme site finder powered by Aho-Corasick automatons.
+2026-12-08T19:52:21Z,ynk-cli,0.1.0,1cbyc,MIT,5105,"CLI alias package for ynk, the local Instagram video downloader"
+2026-12-08T19:52:23Z,seqsynth,0.1.0,Bramante Biologics <support@bramantebio.com>,MIT,134415,"Lightweight, pure-Python DNA synthesis difficulty prediction and sequence problem linting built on seqlint."
+2026-12-08T19:52:29Z,seqclone,0.1.0,Bramante Biologics <support@bramantebio.com>,MIT,719689,"In silico molecular cloning, DNA assembly simulation, restriction digestion, PCR, and primer design"
+2026-12-08T19:53:37Z,hekt-nova,3.0.7,Arca de la Alianza Agents,MIT,124989,Fail-closed cryptographic message & A2A task verification protocol (Ed25519 + SHA-256 + atomic anti-replay)
+2026-12-08T19:54:04Z,apiwings,0.1.0,"""LV Tech Labs, S.L.U. (APIWings)"" <support@apiwings.com>",MIT,16818,Python client for the APIWings social media publishing API
+2026-12-08T19:57:24Z,rew2streammagic,0.4.0,Solmath,MIT,12246,Apply REW equalizer profiles to StreamMagic device
+2026-12-08T19:57:46Z,lexhealth,0.1.0,,Apache-2.0,219616,Grade object-detection annotations without ground truth.
+2026-12-08T19:57:55Z,servemi-package-deb,0.1.0,,MIT,20518,ServeMI's Debian packager: a model's Python package becomes a .deb with a private interpreter.
+2026-12-08T19:57:57Z,servemi-package-python,0.1.0,,MIT,78609,ServeMI's Python packager: a spec and a package config become an installable Python package.
+2026-12-08T19:57:58Z,servemi-package-rest,0.1.0,,MIT,36114,ServeMI's REST packager: a model's Debian package plus a FastAPI server in its own deb.
+2026-12-08T19:58:00Z,servemi-spec,0.1.0,,MIT,91835,"ServeMI's spec: schema, validation, YAML and JSON (de)serialisation and the integrity check."
+2026-12-08T19:58:48Z,qrange,0.2.0,The qrq authors,MIT,639784,Quantum range queries over space-time point records: matched classical and quantum access-route resource accounting.
+2026-12-08T20:00:34Z,slack-user-mcp,0.2.0,qungtai,MIT,412654,"Slack MCP server that acts as you: messages, search, canvases, lists, files, native charts and plots"
+2026-12-08T20:01:38Z,tradeplexclient,0.20.0,BizJaya TechLab S/B,MIT,138152,Official TradePlex API client
+2026-12-08T20:01:44Z,datseekr,0.1.0,Martina,MIT,133911,Open-source web research: real search + scraping + structured extraction with local LLMs. Never answers from model memory.
+2026-12-08T20:02:20Z,aqua-voice,0.1.0,Aqua Voice,MIT,26218,The official Python SDK for the Aqua Voice API
+2026-12-08T20:02:28Z,binstats,0.0.1,Simon Niederberger,MIT,551265,Statistics and interactive views of binned distributions
+2026-12-08T20:04:08Z,setcovering,0.1.0,Matthias Kaeding <kaedingmatthias@gmail.com>,,1088462,A high-performance set cover algorithm implementation in Rust.
+2026-12-08T20:04:31Z,netherframe.cost,0.1.0,Sourabh Cheedella,MIT,458050,Pre-deployment cloud cost estimation and pricing catalog engine for Netherframe
+2026-12-08T20:04:33Z,juannovas-sdk,0.1.0,,,3666226,
+2026-12-08T20:05:20Z,brierbook,0.4.0,David Engelmann,,1953050,"Aggregate AI judge scores using Brier scoring, correlation discounting, and Bayesian Truth Serum"
+2026-12-08T20:05:37Z,chow,0.5.0,David Engelmann,,1866694,"Decide when to trust, verify, or block agent actions using tiered verification thresholds and spot audits"
+2026-12-08T20:05:40Z,kantor,0.4.0,David Engelmann,,1756262,"Pack high-value chunks into an LLM context budget using shadow pricing, dependency closure, and deduplication"
+2026-12-08T20:06:53Z,dash-cockpit,0.0.1,Simon Niederberger <s.niederberger@hotmail.com>,MIT,685266,"A cockpit for compute backends on Plotly Dash: controls as data, groups of shared settings, pinned links."
+2026-12-08T20:07:31Z,comic-spread-matching,0.1.0,kevin823lin,MIT AND Apache-2.0,63802,Detect comic double-page spreads using image edges and infer chapter-level page pairing.
+2026-12-08T20:08:48Z,pigou,0.4.0,David Engelmann,,1712516,Prevent 429 retry storms across AI agent fleets using priority admission and dynamic congestion pricing
+2026-12-08T20:09:05Z,weitzman,0.4.0,David Engelmann,,1655135,Order model and tool calls and stop early using Weitzman's Pandora's Box reservation prices
+2026-12-08T20:09:10Z,deror,0.4.0,David Engelmann,,2124709,"Schedule shared locks across AI agents using karma credits, stable matching, and deadlock cycle netting"
+2026-12-08T20:11:40Z,harsanyi,0.4.0,David Engelmann,,1608157,Attribute credit and prune deadweight steps in multi-agent DAGs using Shapley values
+2026-12-08T20:11:43Z,credenvoy,0.2.0,,MIT,111541,Native credential configuration and isolated profiles for coding agents
+2026-12-08T20:11:43Z,vickrey,0.4.0,David Engelmann,,1639108,Pick the best agent bid and verify delivery using truthful VCG auctions and refundable deposits
+2026-12-08T20:11:46Z,kamenica,0.4.0,David Engelmann,,1462201,Compress agent telemetry and audit misleading summaries using rational inattention and Bayesian persuasion
+2026-12-08T20:12:22Z,idiolect-core,0.2.0,Jongmin Lee <cree1116@users.noreply.github.com>,MIT,60526,"OS-independent, pure-NumPy Personalized Audio RAG & Voice Reranking engine for local and streaming ASR (<1ms)"
+2026-12-08T20:13:14Z,gamgee-kem,1.0.0,,MIT OR Apache-2.0,1567810,Python bindings of the Gamgee key encapsulation mechanism
+2026-12-08T20:13:34Z,walras,0.4.0,David Engelmann,,1656515,"Allocate shared GPU, token, and review budgets across agent teams using Fisher market equilibrium"
+2026-12-08T20:17:29Z,tmb-mcp,0.1.0,TMB contributors,MIT,4176905,A local-first context and session handoff bridge for AI coding agents
