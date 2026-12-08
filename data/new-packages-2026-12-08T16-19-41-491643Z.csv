@@ -1,0 +1,44 @@
+created_at,package,version,author,license,size,summary
+2026-12-08T15:18:56Z,mcp-containment-lab,0.1.0,Muhammad Faheem <faheemgurkani@gmail.com>,MIT,135797,"Containment proxy for MCP agents (credential custody, ephemeral scoped tokens, kill switch) plus a lab that measures how far a compromised agent gets."
+2026-12-08T15:19:46Z,radio-mcp,0.1.0,bai603 <baing@163.com>,,5338,An MCP server for internet radio stations.
+2026-12-08T15:20:07Z,csv-guardian-local,0.4.0,,MIT,33222,Local CSV and spreadsheet data quality checks
+2026-12-08T15:24:31Z,zview-mcp,0.1.0,Paulo Santos <pauloxrms@gmail.com>,Apache-2.0,41912,"ZView MCP for your agents! Real-time Zephyr RTOS observability over SWD, served for AI-aided debugging."
+2026-12-08T15:25:35Z,dreamhost-ddns-api,0.1.0,Christopher Ryman,MIT,41020,Dynamic DNS updater for DreamHost's new /v1 DNS API (replaces scripts built on the retired legacy API)
+2026-12-08T15:28:19Z,lazy-wiki,0.9.0,Karolis Jocevičius,MIT,108899,On-demand wiki pages for exploring an existing system
+2026-12-08T15:33:53Z,mlx-tabularfm,0.1.0,,Apache-2.0,187289,Apple Silicon MLX runtime for commercially usable Tabular Foundation Models (NVIDIA Kumo-Tabular & Inria TabICLv2)
+2026-12-08T15:34:09Z,odoo-addon-delivery-order-switch-carrier,18.0.1.0.0.2,"Tecnativa,Odoo Community Association (OCA)",AGPL-3,27488,Delivery Order Switch Carrier
+2026-12-08T15:34:10Z,cachelens-cli,0.0.1,"Diego Sanchez, Marc Bernardino",MIT,163495,"Find where LLM prompt prefixes stop being reusable by a prefix cache, explain why, and recommend a cache-friendlier structure."
+2026-12-08T15:36:29Z,biblio-tui,0.1.1,Guilherme D. Garcia,MIT,100427,"A vim-keyed terminal manager for BibTeX files: fuzzy search, add by DOI or paste, checks, surgical writes"
+2026-12-08T15:37:29Z,project-engine-spidaq,0.1.19,,,38831,
+2026-12-08T15:38:08Z,usepurple,0.0.1,Fuse Labs <support@fuselabssoftware.com>,MIT,4278,"purple's licensing SDK for Python: license keys, offline checks with signed replies, trials and updates. The first release arrives with purple's launch."
+2026-12-08T15:38:30Z,finch-engine,0.10.1,Jackson Stempel,MIT,5529985,"GO molecular-function predictions for protein sequences: one program, CPU or GPU, no dependencies"
+2026-12-08T15:38:35Z,canhazgpu-py,1.1.3,,Apache-2.0,135741,Cooperative GPU reservations for shared development hosts
+2026-12-08T15:39:18Z,pleiorv,0.1.0,Kangcheng Hou,,175820,Gene-level rare-variant tests that borrow a second trait's scores.
+2026-12-08T15:40:00Z,nous-langchain,0.1.0,Hlias Staurou <support@nous-lang.org>,MIT,66297,Declarations from a LangGraph graph for the NOUS cost obligation and conformance
+2026-12-08T15:43:01Z,pydantic-ai-freeimagetovideo,0.1.0,Free Image to Video <support@freeimagetovideo.ai>,MIT,10878,"PydanticAI toolset, MiniMax H3 image-to-video HTTP client, hosted Remote MCP config CLI, and grid image-splitting layout utilities for Free Image to Video."
+2026-12-08T15:44:06Z,gns3v3,0.1.0,Sergei Chistokhin <Sergei@Chistokhin.com>,MIT,33660,"Async and sync Python client for the GNS3 v3 REST API (JWT auth, GNS3 3.0 and 3.1)"
+2026-12-08T15:44:38Z,progress-watch,0.1.2,Tayyab-Tahir1,MIT,82811,"Live, full-screen progress of jobs on Slurm clusters, GPU machines and this machine, over ssh."
+2026-12-08T15:48:53Z,jevbox,0.1.2,EVERPLAY <silomielle@everplaytech.com>,Apache-2.0,144566,Black-box eliminative grading client and tamper-evident receipt verifier for Jev (typesafe/jev-1.13).
+2026-12-08T15:53:05Z,access-allocations-rp-api-sdk,0.1.0b3,ACCESS Allocations team,Apache-2.0,304594,Python SDK for the ACCESS Allocations RP API
+2026-12-08T15:55:45Z,gamspy-rexi,55.1.0,,,1943079,
+2026-12-08T15:58:44Z,acmenra-dojo,0.0.1,"""acmenra.studio"" <hello@acmenra.ru>","GNU AFFERO GENERAL PUBLIC LICENSE Version 3, 19 November 2007 Copyright (C) 2007 Free Software Foun…",62682,Internal acmenra.studio toolkit (work in progress)
+2026-12-08T15:59:08Z,virtuoso-agent-bridge,0.6.0a1,Virtuoso Agent Bridge contributors,"MIT License Copyright (c) 2026 Virtuoso Agent Bridge contributors Permission is hereby granted, fre…",679277,Unofficial local-first agent bridge for Cadence Virtuoso (Protocol v2)
+2026-12-08T16:01:15Z,lfx-acedatacloud-face-transform,0.1.0,Ace Data Cloud <dev@acedata.cloud>,MIT,30734,Face Transform image actions for Langflow
+2026-12-08T16:03:49Z,odoo-addon-sale-product-multiple-qty,19.0.1.0.0.2,"Camptocamp SA, Odoo Community Association (OCA)",AGPL-3,32416,Allows defining a sales quantity multiple on products.
+2026-12-08T16:03:50Z,agno-freeimagetovideo,0.1.0,Free Image to Video <support@freeimagetovideo.ai>,MIT,9526,"Agno AI Agent toolkit, MiniMax H3 image-to-video HTTP client, and hosted Remote MCP CLI for Free Image to Video."
+2026-12-08T16:05:33Z,django-crud-views-tabler,0.1.0,Alexander Jacob <alexander.jacob@jacob-consulting.de>,MIT,313749,"Tabler theme for django-crud-views, with a Tabler page shell and crispy-forms template pack"
+2026-12-08T16:06:38Z,chipspay,1.0.0,ChipsPay <support@chipsbuilder.com>,MIT,50951,"ChipsPay: accept ETH and USDC on Ethereum, Base, Optimism and Arbitrum. Non-custodial, verified on-chain. Core library + Django app + Django Oscar payment."
+2026-12-08T16:06:51Z,strelton,0.0.2,,MIT,6314,Placeholder release. Error tracking and application monitoring.
+2026-12-08T16:06:56Z,invariart-mesh,1.1.0,,Apache-2.0,1641431,"Load 3D files into one read-only scene model: nodes, meshes, faces, edges, vertices, corners and UV channels"
+2026-12-08T16:06:57Z,agentic-sandboxes,0.1.0b1,agentic-sandboxes contributors,GPL-3.0-or-later,375029,Keep your coding agent contained: an isolated Docker sandbox for any folder.
+2026-12-08T16:07:53Z,latchet,0.1.0,Latchet contributors,Apache-2.0,2628596,"Python SDK for Latchet: private, end-to-end encrypted networking for apps and agents"
+2026-12-08T16:12:30Z,bitemporal-dev,0.1.0,"""bitemporal.dev"" <hello@bitemporal.dev>",MIT,65769,"Thin DuckDB, Arrow, Polars, and Pandas client for bitemporal.dev point-in-time Parquet datasets"
+2026-12-08T16:13:46Z,who-europe-mcp,0.1.0,Damir Iskakov,"MIT License Copyright (c) 2026, Damir Iskakov Permission is hereby granted, free of charge, to any…",132479,"MCP server for the WHO/Europe Data Warehouse and the WHO Mortality Database, with a years-of-life-lost calculator"
+2026-12-08T16:13:47Z,canada-vigilance-mcp,0.1.0,Damir Iskakov,"MIT License Copyright (c) 2026, Damir Iskakov Permission is hereby granted, free of charge, to any…",157461,MCP server for product-level report counts and trends from Health Canada's Canada Vigilance adverse reaction database
+2026-12-08T16:14:40Z,lexis-tui,0.2.1,Guilherme D. Garcia,MIT,72880,"The dictionaries enabled in macOS Dictionary.app, in a vim-keyed terminal interface"
+2026-12-08T16:15:24Z,deerflow-extension-report-sections,0.1.0,,MIT,14051,Sectioned long-form report writing with assembled artifact delivery for DeerFlow
+2026-12-08T16:15:44Z,jordnlvr-agent-memory,0.1.0,Kelly Seale <kelly@kellyseale.com>,MIT,33665,"Local-first hybrid memory engine for AI coding agents — SQLite + FTS5 + local semantic vectors + quote-backed fact provenance, engineering lessons ledger, and entity graph with zero external dependen…"
+2026-12-08T16:15:50Z,txunwind,0.1.0,txunwind contributors,Apache-2.0,358896,"Transactions, dry-run staging, and automatic LIFO rollback (Saga pattern) for AI agents and MCP servers."
+2026-12-08T16:16:42Z,onvoi,0.1.0,,MIT,16326,"Call Onvoi workflows and agents from your server: run an action, wait for the result, verify webhooks."
+2026-12-08T16:16:49Z,twinlock,1.0.0,Twinlock contributors,Apache-2.0,476691,Digital twin that predicts which network connections break when you migrate to post-quantum cryptography.
+2026-12-08T16:17:16Z,code-ml,0.1.0,,,5925,Starter machine learning classification template package.
