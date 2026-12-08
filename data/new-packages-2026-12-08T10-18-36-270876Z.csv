@@ -1,0 +1,45 @@
+created_at,package,version,author,license,size,summary
+2026-12-08T09:22:48Z,ctstream,0.1.0,,Apache-2.0,94982,"Real-time streaming speech recognition with Cohere Transcribe 2 nano, on CUDA and Apple silicon (unofficial)"
+2026-12-08T09:23:07Z,gamecrafters-genai,0.0.1,GameCrafters,MIT,73728,Unified multi-provider LLM access and function tool execution.
+2026-12-08T09:24:01Z,deadwax-playlists,0.1.0,,GPL-3.0-or-later,2634788,A playlist archive and manifest layer: playlists kept as ordered recording identities that outlive the player
+2026-12-08T09:28:59Z,free-workers,0.1.0,,,113767,
+2026-12-08T09:29:48Z,vulniproof,0.1.0a1,Atul Gote,Apache-2.0,178552,"Find, prove, fix and roll back vulnerable dependencies in Python AI/ML projects, with evidence."
+2026-12-08T09:31:33Z,oryxha,0.0.1,,,2652,Reserved name for the ORYXHA client library. The real library will be released later.
+2026-12-08T09:32:22Z,dhad,0.0.1a1,dhad contributors,Apache-2.0,55581,Arabic-correct text for AI pipelines. One line.
+2026-12-08T09:33:13Z,xfielddyn,0.1.0,Jivesh Dixit,MIT,265564,"Linear inverse models, field decompositions and machine learning for climate and fluid fields, on JAX and xarray."
+2026-12-08T09:33:38Z,py-drawio-tools,1.0.0,Johannes Grothe,MIT,42738,"Allows for the creation, manipulation and export of draw.io diagrams in Python"
+2026-12-08T09:33:45Z,secflash-cli,0.2.0,,MIT,82252,"Run a SecFlash report from CI, and check packages before they are installed"
+2026-12-08T09:34:47Z,scilore,0.1.0,SciLore contributors,MIT,88643,"Local-first knowledge base for researchers: papers, datasets, benchmarks, code, projects, ideas and venues as one graph."
+2026-12-08T09:36:33Z,delveforge,1.0.0,Booyaka101,MIT,139113,"Offline TTRPG adventure PDF to spoiler-free player map, UVTT walls, Foundry VTT module, and Obsidian vault workbench"
+2026-12-08T09:37:59Z,qav-community,0.1.2,MRVL Technologies,Apache-2.0,110533,Python launcher for QAV Community: self-hosted SEO intelligence (requires Node.js 20+)
+2026-12-08T09:39:55Z,scilore-mcp,0.1.0,SciLore contributors,MIT,30370,MCP server for SciLore: let Claude and other agents search and grow your research knowledge base.
+2026-12-08T09:41:27Z,rhythm-units,0.1.1,Chethan Dandebala Venkatarama,Apache-2.0,1087481,"Period, frequency and bpm conversions, with Lean 4 proofs that speeding time up scales every frequency by the same factor and keeps every ratio."
+2026-12-08T09:41:35Z,hegemony-secret-conjur,0.6.0,,AGPL-3.0-or-later,61090,CyberArk Conjur secret backend plugin for Hegemony
+2026-12-08T09:41:36Z,dustboard,0.4.1,,MIT,589500,"Unofficial, fast dashboard for iRobot Roomba robots that use the iRobot cloud (V4 / Prime)."
+2026-12-08T09:47:02Z,evidence-kernel,0.1.1,Chethan Dandebala Venkatarama,Apache-2.0,59290,"A claims ledger in which every claim states how it is known, with DOI and retraction checks and cross-language golden-vector test runners."
+2026-12-08T09:49:48Z,neural-canvas,0.1.0,Muhammad Essa,MIT,15373889,Interactive neural network canvas controlled from Python
+2026-12-08T09:51:32Z,servedfloor,0.1.4,Ren Yuzhou,Apache-2.0,467978,"Roofline bound and kernel-level time estimate for LLM decode and prefill, from measured device ceilings and served formats"
+2026-12-08T09:52:10Z,audio-signal-core,0.1.1,Chethan Dandebala Venkatarama,Apache-2.0,2932025,"Oscillators, envelopes, noise, filters, reverb and WAV I/O in Rust for Python and WebAssembly, with Lean 4 proofs about the moving-average filter and aliasing."
+2026-12-08T09:53:48Z,wowland-ansirithm,1.0,Patrick Ghetea <ghetea_patrick@outlook.com>,MIT,26508,Ansirithm library in the Wowland Python package family.
+2026-12-08T09:53:48Z,wowland-filorithm,1.0,Patrick Ghetea <ghetea_patrick@outlook.com>,MIT,28901,Filorithm library in the Wowland Python package family.
+2026-12-08T09:53:49Z,wowland-debugrithm,1.0,Patrick Ghetea <ghetea_patrick@outlook.com>,MIT,17552,Debugrithm library in the Wowland Python package family.
+2026-12-08T09:53:50Z,wowland-wafu,1.0,Patrick Ghetea <ghetea_patrick@outlook.com>,MIT,32991,Wafu library in the Wowland Python package family.
+2026-12-08T09:54:41Z,mesh2gs,1.4.1,,GPL-3.0-only,265415,Training-free textured-mesh to 3D Gaussian conversion with PBR-to-SH relighting
+2026-12-08T09:56:45Z,pewen,0.0.0,sgyaqing,Apache-2.0,2032,"Pewen: a high-performance serving engine for System One decision models, and its Python SDK"
+2026-12-08T09:59:46Z,moodle-devtools-mcp,0.4.0,Saad Rahman <saad.rahman010@gmail.com>,MIT,202923,"Model Context Protocol server for Moodle development — real PHP API signatures, moodledev.io docs, tracker issues, and live Moodle instance access from Claude, Cursor, Continue, or any MCP client."
+2026-12-08T10:00:30Z,agentsand,0.0.1,AgentsAnd,MIT,4259,Simple Python tools for the AgentsAnd app.
+2026-12-08T10:00:32Z,agentsand-cli,0.0.1,AgentsAnd,MIT,4387,Simple Python tools for the AgentsAnd app. Command-line interface for AgentsAnd.
+2026-12-08T10:00:34Z,traceable,0.0.1,AgentsAnd,MIT,4382,Traceable helps make LLM generation more verifiable.
+2026-12-08T10:01:11Z,shopee-trending-ab-smart-adapter,0.0.0,sc,BSD License,2624,A small example package
+2026-12-08T10:01:50Z,acex-driver-juniper-junos-cli,0.0.1,Johan Lahti,AGPL-3.0,20818,ACE-X Driver: Juniper Junos CLI
+2026-12-08T10:03:24Z,pitch-math,0.1.2,Chethan Dandebala Venkatarama,Apache-2.0,1109571,"Equal temperament, cents and octave folding, with a Lean 4 proof that every frequency folds into exactly one octave."
+2026-12-08T10:03:26Z,acex-driver-cisco-ios-cli,0.0.1,Johan Lahti,AGPL-3.0,37217,ACE-X Driver: Cisco IOS CLI SSH
+2026-12-08T10:03:40Z,biological-rhythms-dataset,0.1.2,Chethan Dandebala Venkatarama,PolyForm-Noncommercial-1.0.0,1674489,"Measured frequencies and timings of early life, from sperm tail beat to embryonic heart rate, each value with its species, method and DOI."
+2026-12-08T10:04:06Z,dynamics-core,0.1.1,Chethan Dandebala Venkatarama,Apache-2.0,1128564,"Leaky integrators and periodic pulses, with Lean 4 proofs of when repeated pulses add up and when they are forgotten."
+2026-12-08T10:04:15Z,huemn,0.1.0,,Apache-2.0,47289,"Async Python client for the Huemn face detection, comparison and collection search API."
+2026-12-08T10:07:54Z,taskenius,0.1.0,,MIT,31201,"Client for the Taskenius REST API, generated from its OpenAPI document. Standard library only."
+2026-12-08T10:08:19Z,cuebox,0.1.0,,MIT,50657,"UGC music discovery, variant lineage, and FFmpeg audio cueing CLI & MCP server for AI video editing agents"
+2026-12-08T10:08:50Z,disify,1.1.0,Disify <support@disify.com>,MIT,13102,Official Disify SDK - Disposable email detection API
+2026-12-08T10:12:28Z,audio-safety-math,0.1.1,Chethan Dandebala Venkatarama,Apache-2.0,1536265,"Decibel arithmetic, noise-dose rules and loudness metering in Rust, Python and WebAssembly, with Lean 4 proofs of the dose rule."
+2026-12-08T10:13:26Z,galahad-mlx,1.39.0,Sietse Schelpe - Corbenic AI <sietse@corbenic.ai>,Proprietary,5394,Galahad memory for MLX (mlx-lm) on Apple Silicon
+2026-12-08T10:18:16Z,ai-wrap,0.7.0,,MIT,562740,"Local-first AI development workflow orchestration: git-tracked .ai-context/ handoffs, Ollama compression CLI, MCP stdio server, and optional localhost failover proxy."
