@@ -1,0 +1,49 @@
+created_at,package,version,author,license,size,summary
+2026-12-08T22:22:10Z,shockbridge-sovereign-ops,2.1.1,Rodolfo Pereira <rolffcoelho@hotmail.com>,Apache-2.0,176808,Domain-Aware Reliability Protocol (DARP): provable cross-domain operational reliability
+2026-12-08T22:26:10Z,email-print,0.1.0,PlanetLinux98,MIT,266328,Email-to-print for printers that don't have it: watches a Gmail mailbox and prints what arrives.
+2026-12-08T22:26:12Z,spruce-text,0.1.0.dev1,Grant Giesbrecht,BSD-2-Clause,46482,"Spruce up plain text: apply sequential, shareable formatting rules (eg. console logs -> colored HTML)"
+2026-12-08T22:26:15Z,ps21cm-limits,1.0.0,"Jiten Dhandha <jitendhandha@gmail.com>, Steven Murray <murray.steveng@gmail.com>, Bryna Hazelton <b…","BSD 2-Clause License Copyright (c) 2019-present, Nichole Barry, Bryna Hazelton, Jiten Dhandha, Stev…",1447042,A 21-cm power spectrum limits compendium and plotting package.
+2026-12-08T22:27:54Z,topicaudit,0.2.0b1,,MIT,223097,Audit BERTopic topic reproducibility across seeds and subsamples.
+2026-12-08T22:31:56Z,linlog-hunter,0.1.0,Bryan Valenzuela,MIT,113674,"Detección de amenazas en logs de Linux (auth.log, syslog, journald, auditd) mapeada a MITRE ATT&CK"
+2026-12-08T22:32:57Z,pxa-dashboard-py,0.1.0,Platform Team,Apache-2.0,64289,"Single-server monitoring dashboard framework on FastAPI and pxa-common: register pages, get tabs, polling and a status band."
+2026-12-08T22:33:37Z,nus-server,0.1.0,3spress0,MIT,97287,BLE Nordic UART Service (NUS) server for MicroPython (Pico W) and CPython
+2026-12-08T22:34:23Z,xarch,0.4.0,Paulo Mattos Ferreira de Azevedo e Menezes,MIT,1373543,"Scaffold and check the architecture a profile file describes, for coding agents and people"
+2026-12-08T22:34:30Z,snoozy,0.1.0,Contextual Dynamics Lab <contextualdynamics@gmail.com>,MIT,75822,"Lazy importer for Python: import optional dependencies, installing them on demand"
+2026-12-08T22:35:58Z,aptests,0.1.1,,MIT,109444,"Asset-pricing tests in Python: GRS and spanning tests, Fama-MacBeth with Shanken and misspecification-robust errors, Hansen-Jagannathan distance."
+2026-12-08T22:38:59Z,itf-tennis-api,0.1.0,,MIT,13849,"Follow ITF World Tennis Tour scores, browse draws, and export match records."
+2026-12-08T22:39:14Z,atp-challenger-api,0.1.0,,MIT,14369,"Follow ATP Challenger and WTA 125 matches, split draws, and compare player form by surface."
+2026-12-08T22:39:26Z,tennis-abstract-api,0.1.0,,MIT,16015,Convert Cito REST match records to Tennis Abstract and Sackmann-style CSV and compute pre-match Elo features.
+2026-12-08T22:39:39Z,tennis-live-odds-api,0.1.0,,MIT,15504,"Read pre-match and in-play tennis odds and calculate no-vig probabilities, closing-line value, and Kelly sizing."
+2026-12-08T22:41:03Z,agent-gait,0.1.0,Daniele Comi,Apache-2.0,6241323,"Intent verification for AI agents: goal-conditioned world models and anytime-valid tests that catch agents whose conduct contradicts their task or declaration. Tool-using agents (LangChain, LangGraph…"
+2026-12-08T22:41:55Z,mixmoe-runtime,0.1.0,Igor Afonin,Apache-2.0,42199,Model-Agnostic Mixed-Precision Per-Expert Quantization Runtime (4-bit Hot / 2-bit Cold) for MoE LLMs on MLX (Apple Silicon) and Triton/vLLM (CUDA).
+2026-12-08T22:42:29Z,kl-asap,0.1.0,,,29413,Python client and CLI for the Kaspersky ASAP API
+2026-12-08T22:46:27Z,rogerjanusiak-test-func-adl-servicex-xaodr21,0.1.0.21.2.283a3,Gordon Watts <gwatts@uw.edu>,BSD-3-Clause,410311,func-adl typed datasets for Servicex for xAOD R21 21.2.283
+2026-12-08T22:46:27Z,rogerjanusiak-test-func-adl-servicex-xaodr22,0.1.0.22.2.113a3,Gordon Watts <gwatts@uw.edu>,BSD-3-Clause,850270,func-adl typed datasets for Servicex for xAOD R22 22.2.113
+2026-12-08T22:46:30Z,rogerjanusiak-test-func-adl-servicex-xaodr25,0.1.0.25.2.80a3,Gordon Watts <gwatts@uw.edu>,BSD-3-Clause,847440,func-adl typed datasets for Servicex for xAOD R25 25.2.80
+2026-12-08T22:46:37Z,dingdone-chime,2.0.0,TrueOrigin Labs,MIT,62048,"A gentle per-session chime when your AI coding agent is done or needs you: Claude Code, Codex, Gemini CLI, Cursor, OpenCode."
+2026-12-08T22:49:20Z,intelligent-tools,0.0.1,Knapsack,MIT,1222,Reserved for Intelligent Tools (https://intelligent.tools). Real releases coming.
+2026-12-08T22:50:25Z,pathwiser,0.1.0,Baran Yalcin,MIT,342892,"Context-aware branch selection for conversational workflows, driven by natural-language conditions defined at runtime"
+2026-12-08T22:52:08Z,lacre,0.1.0,,MIT,32335,"Python port of the lacre v1 token format: signed or sealed, compact, URL-safe tokens."
+2026-12-08T22:53:52Z,aws_sdk_networkflowmonitor,0.0.0,,Apache-2.0,2069,Placeholder reserving the aws_sdk_networkflowmonitor name. Not yet functional.
+2026-12-08T22:54:09Z,aws_sdk_notificationscontacts,0.0.0,,Apache-2.0,2098,Placeholder reserving the aws_sdk_notificationscontacts name. Not yet functional.
+2026-12-08T22:54:18Z,aws_sdk_pca_connector_scep,0.0.0,,Apache-2.0,2078,Placeholder reserving the aws_sdk_pca_connector_scep name. Not yet functional.
+2026-12-08T22:54:27Z,aws_sdk_repostspace,0.0.0,,Apache-2.0,1996,Placeholder reserving the aws_sdk_repostspace name. Not yet functional.
+2026-12-08T22:55:22Z,augmem,0.3.0,Augmentation AI <augmentationaiadmin@gmail.com>,AGPL-3.0-or-later,66131,"Python client for the augmem local-first Rust memory engine (store, retrieve, search, typed records, scripted tools)."
+2026-12-08T22:55:27Z,aws_sdk_pcs,0.0.0,,Apache-2.0,1909,Placeholder reserving the aws_sdk_pcs name. Not yet functional.
+2026-12-08T22:55:39Z,aws_sdk_qapps,0.0.0,,Apache-2.0,1938,Placeholder reserving the aws_sdk_qapps name. Not yet functional.
+2026-12-08T22:56:00Z,aws_sdk_marketplace_reporting,0.0.0,,Apache-2.0,2099,Placeholder reserving the aws_sdk_marketplace_reporting name. Not yet functional.
+2026-12-08T22:56:13Z,aws_sdk_workspaces_thin_client,0.0.0,,Apache-2.0,2121,Placeholder reserving the aws_sdk_workspaces_thin_client name. Not yet functional.
+2026-12-08T22:57:43Z,signalsafe-api-philosophy,0.8.0,,MIT,491580,"Typed, explicit FastAPI resource mechanics with host-owned policy"
+2026-12-08T22:58:07Z,chronomock-win32-x64,0.6.0,DonislawDev,GPL-3.0-only,2796383,"The Chrono Mock program for Windows on x64, which the sessions of the chronomock package run."
+2026-12-08T23:01:16Z,corbie,2.0.0,SynqronLabs Private Limited,Apache-2.0,233496,"Python SDK for the Corbie mail runtime: SMTP submission, signed endpoint verification, notifications, MIME parsing, and recipient feedback."
+2026-12-08T23:03:16Z,brlm,0.1.0,SparseTrace AI,MIT,62806,JAX-native flashdiffusion primitive
+2026-12-08T23:03:40Z,eighx,0.1.0,Adam Baskerville,MIT,46655,"Symmetric eigenproblems and SPD solves beyond double precision, for ill-conditioned matrices, on float64 BLAS"
+2026-12-08T23:05:14Z,acps-circuit-simulator,1.0.0,ACPs Circuit Simulator Engineering,MIT,46646,"ACPs multi-agent DC circuit analysis for physics labs, electronics troubleshooting and vocational training. Parser, Solver and Diagnostician agents use acps-sdk 2.1.0 to produce validated netlists, O…"
+2026-12-08T23:05:27Z,xplora-automated-eda,0.1.0,,Apache-2.0,146183,Xplora exploratory data analysis for tabular data
+2026-12-08T23:08:01Z,xplora,0.1.0,,Apache-2.0,170751,"Local data exploration, validation, statistics and preparation"
+2026-12-08T23:10:06Z,kirocrew-client,0.0.1,,Apache-2.0,10833,Python client for Kiro Crew (placeholder; preview releases will follow)
+2026-12-08T23:10:14Z,sand-mcp,0.1.0,Maen Artimy,Apache-2.0,43318,"Config-driven telecommunications network design algorithms, with an MCP interface planned"
+2026-12-08T23:16:50Z,ggen-py,0.1.5,shiwano,MIT,69964,"Generate images, video and audio with ggen from Python"
+2026-12-08T23:17:06Z,petakit5d,1.0.0rc1,Matthew Mueller,BSD-3-Clause,31541411,Petabyte-scale 5D image processing for light-sheet microscopy (Python port of PetaKit5D)
+2026-12-08T23:17:30Z,kiloarc,0.1.0,,MIT,1463460,Inference engine for Qwen models on the Intel Arc Pro B70 (currently Qwen4-35B-A3B)
+2026-12-08T23:19:07Z,probmc,0.1.0,Jaehyun Sim <simjay@simjay.com>,MIT,156722,Probabilistic Matrix Completion Framework
