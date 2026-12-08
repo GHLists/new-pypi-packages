@@ -1,0 +1,39 @@
+created_at,package,version,author,license,size,summary
+2026-12-08T21:15:47Z,conjoin-cloud,0.0.3,Delalify Engineering <conjoin@delalify.com>,MIT,314623,Official Python SDK for Conjoin.
+2026-12-08T21:17:42Z,caseback,0.1.0,Perpetual Software Ltd,MIT,91200,"A see-through caseback for your coding agents: a live terminal view of every session on your machine, starting with Claude Code."
+2026-12-08T21:18:36Z,studyatrium-cli,1.10.0,,,110982,"Command-line client for StudyAtrium (self-hosted study organizer) - notes, sessions, course goals, and webhooks from your terminal."
+2026-12-08T21:18:54Z,studyatrium-mcp,1.19.0,,,625005,MCP server exposing StudyAtrium (Blazor WASM + ASP.NET Core) to Claude and other MCP clients.
+2026-12-08T21:19:26Z,kedi-fal,0.1.0,"Mert Sırakaya, Doğukan Yiğit Polat",Apache-2.0,45076,fal models for Kedi: > model: fal/<endpoint> on the Pydantic AI and LangChain adapters
+2026-12-08T21:20:53Z,dangoo,0.1.1,,BSD-3-Clause,4596904,Standalone distribution of Django's object-relational mapper
+2026-12-08T21:26:02Z,osdu-mcp-toolkit,0.1.1,Dynamic Graphics Inc.,Apache-2.0,105679,"Read-only MCP server for searching OSDU well, seismic and Reservoir DDMS data"
+2026-12-08T21:26:27Z,ray-rllib,0.0.0.dev0,Ray Team <ray-dev@googlegroups.com>,Apache-2.0,2714,"Placeholder for RLlib, Ray's reinforcement learning library. RLlib currently ships inside the ray package."
+2026-12-08T21:27:27Z,holamundoplayer-jnunez,0.0.1,,,28573,
+2026-12-08T21:28:37Z,webgyms,0.1.0,Naveen Mysore,MIT,70316,Reinforcement learning environments for web browser tasks.
+2026-12-08T21:29:27Z,evalledger,0.1.0,,MIT,68582,Manifest-backed accounting for binary evaluation results
+2026-12-08T21:31:40Z,bbcodex,0.1.0,yyyyyyyan,GPL-3.0-or-later,515719,BBCode to Markdown converter
+2026-12-08T21:31:57Z,motoloom,0.1.0,,,45008,"Async Bluetooth control for LEGO, Circuit Cubes and Makerzoid hubs"
+2026-12-08T21:39:24Z,praxos-audit,0.2.0,Praxos,MIT,8213752,Reads your own coding-agent sessions locally and builds your builder sign.
+2026-12-08T21:41:34Z,yamaha-rxv,0.8.0,Joe Ferner,BSD-3-Clause,181484,Automation library for Yamaha network receivers (maintained fork of rxv)
+2026-12-08T21:42:19Z,hotato-mcp,2.0.1,"Attention Labs, Inc.",MIT,7359,"The hotato MCP server under its own name, so `uvx hotato-mcp` works. A thin launcher for hotato."
+2026-12-08T21:43:05Z,vinishu,0.0.0,,,2297,Reserved by Vinishu. Vinishu does not publish packages on PyPI.
+2026-12-08T21:43:24Z,clankauth,0.0.1,Michael Casey,CC0-1.0,2183,"ClankAuth - zero-custody, agent-mediated account authentication (spec placeholder)"
+2026-12-08T21:47:01Z,banyan-graph,0.1.0,"""EarlyCo, Inc."" <max@banyanwealthgraph.com>",MIT,99428,"CLI for the BANYAN Florida Private-Company Ground-Truth API (stealth-PE scrub, pierced real estate, aerial fleet alpha, MCP)"
+2026-12-08T21:50:14Z,iagon-insight-python-client,0.1.0,Hareem Adderley,MIT,528812,A client library for accessing the Iagon Insight API (Cardano)
+2026-12-08T21:50:19Z,gerowallet-nexus-python-client,0.1.0,Hareem Adderley,MIT,1510208,A client library for accessing the GeroWallet Nexus API (Cardano)
+2026-12-08T21:50:22Z,mcp-grounded-evals,0.1.0,Armand Viktor Bozsik,MIT,57668,"Grounded, deterministic evals for MCP servers: tool choice, arguments, facts checked against recorded data, refusals and language, with any OpenAI-compatible model."
+2026-12-08T21:52:16Z,unidw-native,0.21.1210,,"MIT License Copyright (c) 2026 UNI contributors Permission is hereby granted, free of charge, to an…",91355034,Native UNI Desktop dependency
+2026-12-08T21:52:26Z,unidw,0.21.1210,,"MIT License Copyright (c) 2026 UNI contributors Permission is hereby granted, free of charge, to an…",79108030,UNI Windows CLI and core
+2026-12-08T21:53:11Z,scitex-vpn,0.1.1,Yusuke Watanabe <ywatanabe@scitex.ai>,AGPL-3.0-only,441349,Overlay network primitives for SciTeX (one stable address per machine; WireGuard + self-hosted coordination)
+2026-12-08T21:54:37Z,scitex-survey,0.1.0,SciTeX Inc.,AGPL-3.0-only,57463,Validate survey responses and trace tabulations to source records.
+2026-12-08T21:56:15Z,cmem-plugin-scrape,1.0.0,eccenca GmbH <cmempy-developer@eccenca.com>,Apache-2.0,83149,Scrape HTML documents into entities with CSS or XPath selectors.
+2026-12-08T21:56:17Z,sc-telemetry,0.0.1,Wild Knight Squadron,MIT,24955,Unofficial Python client for the Star Citizen local telemetry gRPC service (early development)
+2026-12-08T22:00:56Z,flagpole-sdk,0.1.0,Flagpole <flagpole.cloud@gmail.com>,MIT,32001,"Python SDK for Flagpole feature flags — real-time updates over WebSocket, environment targeting, and Flask / FastAPI / Django integrations."
+2026-12-08T22:02:23Z,paper3280,0.1.1,,MIT,25736,Unofficial Python client for the Gemini API.
+2026-12-08T22:05:13Z,fsuits,0.1.0rc2,,MIT,59052,Build and package poker bots for 4suits.
+2026-12-08T22:10:58Z,vinted-cotlet-mcp,1.1.0,"""Cotlet.dev"" <contact@cotlet.dev>",Elastic-2.0,33411,"Connect Vinted to Claude Code, ChatGPT and any AI agent through Cotlet.dev, a hosted MCP server. No Vinted API key needed."
+2026-12-08T22:11:25Z,scitex-netq,0.1.2,Yusuke Watanabe <ywatanabe@scitex.ai>,AGPL-3.0-only,461937,"Browser-to-browser (WebRTC DataChannel) network quality measurement: latency, jitter, loss, throughput, judgement and searchable storage"
+2026-12-08T22:13:28Z,bob-c,0.2.6,Noam Zaks,,7665,Unopinionated plugin for building C with Bob.
+2026-12-08T22:14:15Z,fabulous-sbi,0.6.0,Josh Speagle,MIT,279099,Confidence sets with local frequentist coverage from any simulation-based inference model
+2026-12-08T22:15:54Z,codewrapped-cli,0.1.0,Michael Stang,MIT,164376,"Spotify Wrapped for your coding agents: Claude Code, Codex, Cursor, Gemini CLI, Antigravity, OpenCode, Hermes and Grok. Runs locally, uploads nothing."
+2026-12-08T22:15:58Z,scrapewatch,0.1.0,Siddharth Kumar,MIT,449240,"Check every scraper run: catch block, captcha and empty pages that look like success, hold bad data back, clean messy values and see the cost per usable record."
+2026-12-08T22:16:33Z,phoeniks,2026.12.8,Tim Vogel,GPL-3.0-or-later,9018611,THz Time-Domain Spectroscopy refractive index extraction
