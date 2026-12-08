@@ -1,0 +1,39 @@
+created_at,package,version,author,license,size,summary
+2026-12-08T07:20:39Z,ugdata,0.1.0,Ntale Kasim,MIT,281602,A Python interface for discovering and accessing Ugandan datasets
+2026-12-08T07:21:41Z,smolagents-freeimagetovideo,0.1.0,Free Image to Video <support@freeimagetovideo.ai>,MIT,13577,Hugging Face smolagents Tool wrappers and MiniMax H3 API/Remote MCP helper for Free Image to Video.
+2026-12-08T07:24:34Z,acex-driver-cisco-smb-cli,0.0.1,Isak Ljunggren,AGPL-3.0,47706,"ACE-X Driver: Cisco SMB CLI SSH (Catalyst 1300, CBS250, CBS350)"
+2026-12-08T07:26:02Z,aftercompile,0.9.3,,MIT,205625,"Local-first, evidence-based application audit toolkit"
+2026-12-08T07:29:48Z,pawan-pencilart,1.0.0,,,5031,A Python library to convert images into pencil sketches
+2026-12-08T07:31:40Z,renzodatasets,0.1.0,Renzo Caceres Rossi,"MIT License Copyright (c) 2026 Renzo Caceres Rossi Permission is hereby granted, free of charge, to…",49628,"A curated collection of original datasets for data analysis, statistical modeling, and machine learning research. Includes FIFA World Cup history and top scorers, cat breeds (TICA), Washington apples…"
+2026-12-08T07:33:17Z,satypdf,0.2.1,Satya,MIT,5687964,Export saved Python notebooks to polished PDF and DOCX documents.
+2026-12-08T07:33:40Z,paralance,2026.12.8.2,luoliheng,Apache-2.0,176685,"Cost-aware concurrency for local, cluster, and C++ workloads."
+2026-12-08T07:33:44Z,cocomem,0.1.0,,Apache-2.0,254364,"Search the session history of your coding agents. Local, live, built on CocoIndex."
+2026-12-08T07:34:59Z,bugbite,0.0.1,Tim Harder <radhermit@gmail.com>,MIT,18775851,python bindings for bugbite
+2026-12-08T07:36:13Z,chaste-mask-to-geometry,0.1.0,Varad Puntambekar,MIT,30036,Convert a binary mask to Chaste vertex-mesh (.node / .cell) files.
+2026-12-08T07:38:55Z,cantonese-annotation-mcp,0.1.1,tanbopiao,MIT,24142,"Cantonese speech annotation MCP: ASR drafts, correction suggestions, corpus ingest self-check."
+2026-12-08T07:39:12Z,trytilde-agent,0.0.4,,Apache-2.0,36203,"One define_agent for Tilde: an agent's registry configuration and its runtime, on Pydantic AI"
+2026-12-08T07:42:16Z,argus-apm,0.1.0,,MIT,64250,"Argus application monitoring for Python: traces, metrics, logs and errors from every request, with one API key."
+2026-12-08T07:46:14Z,promptcheck-cli,0.1.0,Chetan Prakash Shinde,MIT,115295,"pytest-style regression testing for LLM prompts: YAML test cases, any OpenAI-compatible model, clear diffs between prompt versions."
+2026-12-08T07:48:41Z,plotly-no-chrome,0.1.0,,MIT,11540432,Export plotly figures to PNG and SVG without Chrome or any browser
+2026-12-08T07:50:00Z,hafiz-memory,0.1.0,Irshad,"Functional Source License, Version 1.1, MIT Future License Abbreviation FSL-1.1-MIT Notice Copyrigh…",1276220,"Local-first memory for AI coding agents: semantic search, decisions and learnings, one SQLite file, no API key"
+2026-12-08T07:51:22Z,acps-reading-comprehension-coach,1.0.0,ACPs Reading Comprehension Coach Engineering <team@acps-reading-coach.dev>,MIT,102656,基于 acps-sdk 2.1.0 的现代文阅读理解拆解多智能体工具：Deconstructor Agent 梳理行文脉络、段落功能、修辞与主旨，Question Analyzer 判定题型、拆解设问意图并列出采分点，Template Expert 生成可套用的答题公式与满分示范，由 Leader 编排“并行解构 → 汇聚作答”的任务流。面向高考现代文阅读提分、公务员申论材料分析与日常深度阅读训…
+2026-12-08T07:53:01Z,sinmonto-cli,0.1.0,Clarel Gnimadi,Apache-2.0,46803,"The sinmonto command: evaluate sinmonto rules from a terminal, a script, a CI job or another language, with JSON in and out."
+2026-12-08T07:53:04Z,sinmonto-mcp,0.1.0,Clarel Gnimadi,Apache-2.0,66328,"A policy guard for the tool calls of AI agents over MCP: sinmonto rules decide, the guard executes."
+2026-12-08T07:53:13Z,sinmonto-sqlite,0.1.0,Clarel Gnimadi,Apache-2.0,38122,"Durable SQLite stores (contexts and facts) for the sinmonto decision engine, standard library only."
+2026-12-08T07:53:53Z,mcp-allpages,0.1.0,Sri Krishna Lingamaneni,MIT,34045,"Fix MCP clients that ignore nextCursor (Codex and others see only the first page of tools/list): a stdio proxy that follows the pages and gives the client every tool, prompt and resource in one reply…"
+2026-12-08T07:56:34Z,kvarb,0.16.0,Bojan Đuričković,MIT OR Apache-2.0,7287357,"Python bindings for the kvarb format: the full pipeline, validation, schema inference, and the format hub"
+2026-12-08T07:57:21Z,langchain-pastdotdev,0.1.0,"""past.dev"" <louis@past.dev>",MIT,42588,"past.dev is a long-term memory API for AI agents. This package gives LangChain agents a memory middleware, a retriever and Recall and Ingest tools."
+2026-12-08T07:58:33Z,graphyti-characters,1.0.0,Graphyti,Graphyti Characters - Proprietary Software License Copyright (c) 2026 Graphyti. All rights reserved…,186393544,"Graphyti Characters: rig any character (body and ARKit face), animate it, give it a face from your webcam, presets or a voice clip, and export it. An MCP server for Claude."
+2026-12-08T08:02:47Z,hopkeeper,0.1.0,,Apache-2.0,82921,Hop-synchronous Direct and Agg features for relational tables
+2026-12-08T08:04:23Z,snark-mcp,0.1.0,Pramod Kodag,AGPL-3.0-or-later,20190,"MCP server for the Snark humor API — roasts, hot takes, honest commit messages and more, for Claude, Cursor, and other MCP clients."
+2026-12-08T08:05:59Z,marketcanopy,0.1.1,,MIT,779588,"Python client for the Market Canopy API, generated with Kiota."
+2026-12-08T08:07:25Z,vinted-apify-sdk,1.0.0,JiStudio,MIT,10708,"Zero-dependency Python SDK for Vinted Marketplace data across 18+ EU, UK, US & AU countries via Apify (buyer protection fees, seller wardrobes, brands)."
+2026-12-08T08:07:27Z,tokopedia-apify-sdk,1.0.0,JiStudio,MIT,10648,"Zero-dependency Python SDK for Tokopedia Indonesia market intelligence (IDR prices, parsed sold counts, 64-bit Official Stores, SKU variants, masked reviews)."
+2026-12-08T08:07:29Z,jistudio-apify-suite,1.0.0,JiStudio,MIT,10540,"Unified zero-dependency Python client & CLI for 20+ zero-proxy Apify actors (Vinted, Tokopedia, Shopee, TikTok Shop, Goofish, 1688, Shopify, Airbnb, Skyscanner)."
+2026-12-08T08:12:09Z,fontpkg-lusitana,1.1,,OFL-1.1,39853,"Lusitana font family, packaged for Python by fontpkg"
+2026-12-08T08:12:11Z,fontpkg-staatliches,1.0,,OFL-1.1,37244,"Staatliches font family, packaged for Python by fontpkg"
+2026-12-08T08:12:13Z,fontpkg-el-messiri,2.20,,OFL-1.1,78473,"El Messiri font family, packaged for Python by fontpkg"
+2026-12-08T08:12:15Z,fontpkg-monoton,1.0,,OFL-1.1,33374,"Monoton font family, packaged for Python by fontpkg"
+2026-12-08T08:16:16Z,pkgwatch,0.1.0,,MIT OR Apache-2.0,28741097,"Local-first package vulnerability & malware scanner for npm, pnpm, uv and pip (zero telemetry)"
+2026-12-08T08:17:32Z,pipecat-emotisense,0.1.0,EmotiSense AI,BSD-2-Clause,74414,Real-time facial expression analysis for Pipecat. Build voice AI agents that see and respond to users' facial expressions.
+2026-12-08T08:17:44Z,claude-desktop-profiles,0.1.2,,MIT,41932,Run more than one Claude desktop account side by side on macOS (unofficial).
