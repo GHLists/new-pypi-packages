@@ -1,0 +1,58 @@
+created_at,package,version,author,license,size,summary
+2026-12-08T16:22:09Z,terranode-cli,0.1.3,,,11506841,CLI y aplicación TerraNode
+2026-12-08T17:18:45Z,py-debug-mcp,0.1.0,Leonard Janke,MIT,176624,MCP server for driving Python debugpy/DAP debugging sessions.
+2026-12-08T17:20:17Z,astrodyn,0.1.0,,,120031326,High-performance astrodynamics library
+2026-12-08T17:21:06Z,ovos-skill-copyright-teacher,0.1.0a1,emkay-voice,Apache-2.0,4092365,"A patient teacher of copyright, licences and free software: who owns what you make, ""may I use it?"" worked out from the licence, public domain, Creative Commons and gratis vs. free – always saying wh…"
+2026-12-08T17:21:17Z,imgrectifier,0.0.1,Paulo Alves,,45328,"Flatten photos of documents: page detection, dewarping, text straightening and orientation on onnxruntime"
+2026-12-08T17:21:31Z,particular-audience-agentic-commerce-mcp,0.2.2,Particular Audience,MIT,76368,"Hybrid MCP: ATS product search plus offers (offer price, price beat, supplier-funded)."
+2026-12-08T17:21:35Z,agent-egress-dlp,0.4.2,ftaakash,MIT,98941,"Local proxy that redacts or blocks secrets, PII and identity data in coding agents' non-model HTTP traffic"
+2026-12-08T17:22:19Z,shtum,0.1.0,Jakub Roman,Apache-2.0,3369398,"Find sensitive data in values, and classify named fields of structured data."
+2026-12-08T17:23:18Z,qmigrate,0.1.0,Samir Baladi,MIT,58074,Q-Migrate: Dynamic Rescheduling for Quantum-Safe Data Migration under Joint Temporal and Operational Uncertainty
+2026-12-08T17:23:56Z,llmcostkit,0.1.0,Ashish Choudhary,MIT,293008,"Local-first LLM cost tracking, spend diagnostics, and savings lever estimator"
+2026-12-08T17:30:41Z,santapocket,0.1.0,,MIT,12540,A small encrypted fixed-size token storage.
+2026-12-08T17:31:45Z,pltools-raster,1.0.0,Paweł Netzel <pawel@netzel.pl>,GPL-3.0-only,418667,"Raster tools for geospatial data: map algebra, superpixels (SLIC0, adaptels), JSEG segmentation, segment merging, clumps, forest fragmentation and night sky brightness"
+2026-12-08T17:33:26Z,vertebra-db2,0.11.0a0,,MIT,663457,Native Rust IBM Db2 LUW client extension for Vertebra.
+2026-12-08T17:33:27Z,vertebra-mongodb,0.11.0a0,,MIT,637582,Pure-Rust MongoDB and wire-compatible document database client for Vertebra.
+2026-12-08T17:33:28Z,vertebra-sybase,0.11.0a0,,MIT,682508,Native pure-Rust Sybase (TDS 5.0) client extension for Vertebra.
+2026-12-08T17:34:52Z,prompt-distill,1.13.0,SufarweeDeDev | Growth Engineer • Full-Stack Dev • SEO & SEM Specialist,Apache-2.0,29790,"Auto-translate and compress Thai & non-English prompts into crisp technical English via lite sub-process models for Claude Code, Antigravity (agy CLI), Gemini CLI, OpenCode, Codex CLI, JCode, Qwen CL…"
+2026-12-08T17:40:06Z,colvartools,0.0.1.dev0,,LGPL-3.0-only,63909,Python utilities to prepare and analyze Colvars simulations
+2026-12-08T17:43:29Z,langchain-sitelas,0.1.0,Sitelas <contact@sitelas.com>,MIT,140575,"Sitelas tools for LangChain agents: build, change and run real websites."
+2026-12-08T17:43:38Z,rdflib-maplib,0.1.0,,MIT,41733,"maplib-backed Store, parsers and serializers for rdflib"
+2026-12-08T17:44:09Z,ovos-skill-day-plan,0.1.0a1,emkay-voice,Apache-2.0,352856,"The day's routines on the screen, one step at a time: pictures and words, ""done"" for each step, a warning with a countdown before a change, breaks and feelings in words. For every family. Made for Em…"
+2026-12-08T17:44:37Z,stackhull,1.0.0,Stackhull contributors,MIT,4571323,"Stackhull: self-hosted Docker app deployer with a web panel, app store, edge and backups."
+2026-12-08T17:45:12Z,mckrl,0.1.0,Mackerel <jusung@usecenti.com>,"MIT License Copyright (c) 2026 Mackerel Permission is hereby granted, free of charge, to any person…",106834,"Python SDK, hydrators, and agent middleware for Mackerel pre-turn context routing"
+2026-12-08T17:45:59Z,foureyes,0.1.0,SecondGlance,MIT,169223,Audit repository review authority declared in CODEOWNERS.
+2026-12-08T17:46:35Z,interpolist,0.2.0,,MIT,77694,A Python list with fractional indexing and slicing
+2026-12-08T17:47:08Z,flet-fluent-ui,0.0.1,Flet contributors <hello@flet.dev>,Apache-2.0,1421,Fluent UI (Windows) components for Flet apps.
+2026-12-08T17:47:40Z,python-container-config,1.6.4,Olivier Terrier <olivier.terrier@kairntech.com>,Proprietary,99700,"Configuration of Kairntech's Python containers: .env cascade, service URIs, CPU-quota scaling"
+2026-12-08T17:52:19Z,rfc-llm,0.2.0,Mario Marku,"MIT License Copyright (c) 2026 Mario Marku Permission is hereby granted, free of charge, to any per…",2253545,Automated cryptographic protocol formalization into MITRE CPSA 4.4.9 and reasoning-trace distillation
+2026-12-08T17:52:47Z,mathqol,0.1.0,mathqol contributors,MIT,63543,"Math: quality of life. Ready-made helpers for school and competition programming tasks: digit sums, primes, Roman numerals, time conversions and more."
+2026-12-08T17:53:18Z,aicourse-mcp,0.1.0,,,19836,"MCP server for aiCourse — generate courses, quizzes and certificates from any MCP client."
+2026-12-08T17:53:43Z,gideon-recs,0.1.0,vkhomutov <vphomutov@gid.ru>,,228622,PyTorch framework for sequential recommendations
+2026-12-08T17:57:40Z,build-bits,0.8.1,"Giulio Eulisse <giulio.eulisse@cern.ch>, Timo Wilken <timo.wilken@cern.ch>, Predrag Buncic <predrag…",,3114391,Build Tool
+2026-12-08T17:58:26Z,concert-setlists-mcp,0.1.0,Sander Sõnajalg,MIT,30052,Unofficial MCP server for the setlist.fm API: concert setlists for Claude and other AI agents
+2026-12-08T17:59:40Z,systematic-review-assistant,1.0.0,"Lynn Akil, Angelina El Zaghir, Ghida El Bizri",MIT License Copyright (c) 2026 Topic 7 systematic review assistant team Permission is hereby grante…,65469,"Offline desktop app for systematic reviews: import, deduplication, reviewer agreement and PRISMA diagrams"
+2026-12-08T18:00:14Z,finpay-sdk,0.1.0,Piyush Rathore,MIT,36526,Official Python SDK for the FinPay payments sandbox API
+2026-12-08T18:01:18Z,qc4c,0.2.2,Julen Larrucea,Apache-2.0,193565,Quantum Computing for Chemistry: molecular calculation workflows
+2026-12-08T18:03:29Z,llama-index-tools-sitelas,0.1.0,Sitelas <contact@sitelas.com>,MIT,13006,"Sitelas tools for LlamaIndex agents: build, change and run real websites."
+2026-12-08T18:03:39Z,wh-smoothing,1.0.0,Guillaume Biessy,GPL-3.0-or-later,1808656,"Whittaker-Henderson smoothing for the graduation of actuarial tables, in one and two dimensions"
+2026-12-08T18:04:24Z,hope-fm,0.0.1,,,3522,"Placeholder for hope-fm, a HOPE (Titans memory + continuum memory system) foundation model package. Under development."
+2026-12-08T18:07:59Z,rb2-files,0.0.1rc1,,MIT,30922,"Generated files — documents an agent produces for a user, stored behind the file-storage seam, downloaded and previewed by their owner — a serve extension"
+2026-12-08T18:08:10Z,qalculus,0.0.1a1,Faqtor Ltd <hello@qalculus.ai>,Qalculus - Quantum Software Platform Copyright © 2026 Faqtor Ltd. All rights reserved. This softwar…,5061,Work Under Progress and will be available soon.
+2026-12-08T18:08:13Z,qalculus-sdk,0.0.1a1,Faqtor Ltd <hello@qalculus.ai>,Qalculus SDK - Pre-release Copyright © 2026 Faqtor Ltd. All rights reserved.,3672,Work Under Progress and will be available soon.
+2026-12-08T18:08:15Z,qalculus-ai,0.0.1a1,Faqtor Ltd <hello@qalculus.ai>,Qalculus AI - Pre-release Copyright © 2026 Faqtor Ltd. All rights reserved.,3616,Work Under Progress and will be available soon.
+2026-12-08T18:08:17Z,qalculus-agent,0.0.1a1,Faqtor Ltd <hello@qalculus.ai>,Qalculus - Quantum Software Platform Copyright © 2026 Faqtor Ltd. All rights reserved. This softwar…,4881,Work Under Progress and will be available soon.
+2026-12-08T18:09:22Z,rb2-mcp,0.0.1rc1,,MIT,13747,"The MCP channel for the ragbits serving layer — added with app.add_channel(mcp(tools=..., resources=...)): the application's tools and resources over streamable HTTP, for a person through OAuth or a…"
+2026-12-08T18:09:33Z,pbi-retrofit,0.2.0,pbi-retrofit contributors,MIT,140059,Transform Power BI reports (PBIP/PBIR) locally: apply a designer's template to existing reports. Nothing leaves your machine.
+2026-12-08T18:10:30Z,rb2-memory,0.0.1rc1,,MIT,85306,Per-user long-term memory for the ragbits serving layer — a serve extension
+2026-12-08T18:10:35Z,fraudkernel,0.3.0,Amir Shachar <amir@riskernel.com>,Apache-2.0,5858060,Open-source lab for production fraud data science: a realistic synthetic fraud world and an honest backtest.
+2026-12-08T18:11:39Z,rb2-onboarding,0.0.1rc1,,MIT,23026,First-run guidance for the chat widget — a guided tour and What's new release notes — a serve extension
+2026-12-08T18:12:49Z,py-jam-sdk,0.1.0,JAMdot Technologies,Apache-2.0,369268,Python SDK for JAM
+2026-12-08T18:14:33Z,umohpyro-nuvion,0.1.0,umohpyro,MIT,49248,"Unofficial typed Python client for the Nuvion API, sync and async"
+2026-12-08T18:16:53Z,odoo-addon-esk-l10n-es-aeat-mod182,16.0.1.0.0,Coopdevs,AGPL-3,36211,=?utf-8?q?Modelo_182_calculado_a_partir_de_los_diarios_de_cada_declaraci=C3=B3n?=
+2026-12-08T18:17:12Z,minefarts-sphinx-autodoc2,0.5.0,Chris Sewell <chrisj_sewell@hotmail.com>,,45251,Analyse a python project and create documentation for it.
+2026-12-08T18:17:19Z,frit-config,0.0.1,Austin S. Hemmelgarn,GPL-3.0-or-later,31352,Ferroin's ROM Indexing Tool (configuration handling)
+2026-12-08T18:17:20Z,frit-core,0.0.1,Austin S. Hemmelgarn,GPL-3.0-or-later,1162217,Ferroin's ROM Indexing Tool (core library)
+2026-12-08T18:17:21Z,frit-frontend-cli,0.0.1,Austin S. Hemmelgarn,GPL-3.0-or-later,164087,Ferroin's ROM Indexing Tool (command-line interface)
+2026-12-08T18:17:22Z,frit-frontend-common,0.0.1,Austin S. Hemmelgarn,GPL-3.0-or-later,20798,Ferroin's ROM Indexing Tool (code shared by the frontends)
+2026-12-08T18:18:02Z,anchor-rag,0.1.0,Anchor Contributors,Apache-2.0,372122,"Anchor: A standalone, drop-in, production-grade hybrid RAG engine with adaptive CRAG control, ACL-in-query security, and AutoTune."
