@@ -1,20 +1,20 @@
 {
   "list": {
-    "count": 46,
-    "from": "2026-12-08T03:18:47.356097Z",
-    "path": "data/new-packages-2026-12-08T04-19-17-983253Z.csv",
-    "to": "2026-12-08T04:19:17.983253Z"
+    "count": 27,
+    "from": "2026-12-08T04:19:17.983253Z",
+    "path": "data/new-packages-2026-12-08T05-18-35-993215Z.csv",
+    "to": "2026-12-08T05:18:35.993215Z"
   },
   "pending": [
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-08T03:36:37Z",
       "package": "jd-xiot-device-controller-python",
       "since": "2026-12-08T03:18:47.356097Z",
       "version": "0.1.1"
     }
   ],
-  "serial": 44760030,
+  "serial": 44761698,
   "source_truncated": false,
-  "window": "2026-12-08T04:19:17.983253Z"
+  "window": "2026-12-08T05:18:35.993215Z"
 }

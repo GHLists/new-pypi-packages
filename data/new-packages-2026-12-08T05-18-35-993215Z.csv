@@ -1,0 +1,28 @@
+created_at,package,version,author,license,size,summary
+2026-12-08T04:19:54Z,honeyhook,0.3.0,,Apache-2.0,2670249,Honeytokens for AI agents: deny any request that holds a planted decoy secret. A thin wrapper around the Rust core.
+2026-12-08T04:20:53Z,hyperbolic-ai,0.1.0,Hyperbolic Labs,,26047,Python SDK for the Hyperbolic APIs
+2026-12-08T04:24:02Z,kiroshi-optics,0.1.0,Gustavo Ventino,MIT,139717,"Opinionated, typed image processing on top of OpenCV, NumPy and matplotlib: pipelines as state machines, feature flags and experiments."
+2026-12-08T04:24:26Z,ritualdev-ctxguard,0.1.1,RitualDev-Lab <security@ritualdev.io>,MIT,11737,Enterprise Context Optimization & Prompt-Cache Alignment Gateway SDK for Python agents
+2026-12-08T04:26:29Z,agburn,0.2.0,,MIT,24792465,Per-session cost and token usage for AI coding agents
+2026-12-08T04:28:40Z,paxa-poopeyasr,0.1.0,Paxa Labs,Apache-2.0,43452,"Open Thai and English speech recognition (ASR, speech-to-text) in 50.5M parameters: fast on a CPU, with syllable timestamps, live streaming and subtitles."
+2026-12-08T04:29:59Z,offload-mcp,0.1.1,,MIT,77425,"Unofficial macOS CLI and MCP server that delegates research, reading, and long-running tasks to Grok Bot"
+2026-12-08T04:30:42Z,opendirector,0.1.7,,,282349916,Local video creation workspace and agent CLI
+2026-12-08T04:36:27Z,trawl-lang,0.2.1,,MIT,162246,"Trawl: a small language for hunting patterns in the integers, with a native compiler"
+2026-12-08T04:38:18Z,pqc-sentinel,0.1.0,Ashish Kaushik,Apache-2.0,283135,Find quantum-vulnerable public-key crypto in Python code and say what it takes to migrate each use.
+2026-12-08T04:40:29Z,uc-manager-cann-a2,0.11.0rc1,Unified Cache Team,"The MIT License Copyright (c) 2025 Huawei Technologies Co., Ltd. All rights reserved. Permission is…",8579935,Persist and reuse KV Cache to speedup your LLM.
+2026-12-08T04:40:33Z,uc-manager-cann-a3,0.11.0rc1,Unified Cache Team,"The MIT License Copyright (c) 2025 Huawei Technologies Co., Ltd. All rights reserved. Permission is…",9565830,Persist and reuse KV Cache to speedup your LLM.
+2026-12-08T04:40:36Z,uc-manager-cann-a5,0.11.0rc1,Unified Cache Team,"The MIT License Copyright (c) 2025 Huawei Technologies Co., Ltd. All rights reserved. Permission is…",7631534,Persist and reuse KV Cache to speedup your LLM.
+2026-12-08T04:41:31Z,plant-care,1.0.1,plant-care,MIT,13537,绿植养护双 Agent：监测 Agent 读取绿植光照、湿度数据；养护 Agent 对照品种习性判断浇水、通风、施肥时机，生成周期性养护提醒和异常处理建议。
+2026-12-08T04:44:05Z,astronode-api-client,1.0.0,AstroNode,MIT,95865,"Official Python client for the AstroNode Vedic astrology REST API - sync + async, all 100+ endpoints."
+2026-12-08T04:45:37Z,astronode-chat-client,1.0.0,AstroNode,MIT,39964,"Official Python client for the SEI Chat API - emotionally intelligent, astrology-grounded conversation (sync + async + SSE streaming)."
+2026-12-08T04:54:57Z,simdjson-jq,0.4.0,The simdjson authors,Apache-2.0 OR MIT,4273669,"A fast, jq-compatible command-line JSON processor built on simdjson (the sjq binary)"
+2026-12-08T04:56:45Z,computerpilot-mcp,0.11.0,,,1063323,"Local-first MCP runtime for computer use, development and automation: files, browser, Windows desktop, documents, durable jobs and recovery."
+2026-12-08T04:58:29Z,olssigo,0.2.0,Olssigo,Apache-2.0,331990,"Read a page with its map, inside the scraper you already have."
+2026-12-08T05:01:14Z,zeiban-bundle,0.6.1,,Apache-2.0,61651851,"Model data (the bundle) for zeiban, a small CPU-only model that predicts the 10-digit US HTS code"
+2026-12-08T05:01:41Z,zeiban,0.6.2,,Apache-2.0,3084280,Small CPU-only model that predicts the 10-digit US HTS code from a product text
+2026-12-08T05:04:09Z,roofline,0.0.1,kitxor,MIT,2840,A gpu profiler for your locally running models
+2026-12-08T05:06:56Z,kvhawk,2.4.7,barrhawk,Apache-2.0,2765894,"KVHawk — Portable 3-Bit KV-Cache Virtual Memory & Cross-Family KV Swapping (.kvlight), Hub-Locked Star Topology, Zero-Dependency Skeptic Auditor, and Copy-on-Write LLM Memory"
+2026-12-08T05:13:11Z,traced-transform,0.1.2,,MIT,194368,"Maltego transforms: data breaches, stealer logs and online accounts"
+2026-12-08T05:13:57Z,bulk-image-upscaler,0.1.0,,MIT,26442,Zero-dependency CLI and Python SDK for Bulk Image Upscaler: offline 4K/8K/print scale planning and batch AI image upscaling.
+2026-12-08T05:14:04Z,xyva-facts-mcp,1.0.0,Yuangui,MIT,10084,"MCP server exposing verified facts about Xyva, the AI filmmaking tool at xyvideo.ai"
+2026-12-08T05:17:48Z,aequitas-python,0.4.0,Ryan Clanton <ryanclanton@outlook.com>,MIT OR Apache-2.0,4363488,"SI physical quantities and dimensional arithmetic, backed by Rust"
