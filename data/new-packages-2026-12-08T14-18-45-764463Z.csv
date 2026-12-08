@@ -1,0 +1,54 @@
+created_at,package,version,author,license,size,summary
+2026-12-08T13:19:00Z,langchain-agnost,0.1.0,Agnost AI <founders@agnost.ai>,MIT,33377,LangChain callback handler for Agnost AI: records LangChain and LangGraph runs as conversations with model and tool calls.
+2026-12-08T13:22:35Z,acr-scanner,0.1.1,Aithos,Apache-2.0,82113,Score an online store's readiness for AI shopping agents (Agent Commerce Ratings methodology).
+2026-12-08T13:23:00Z,spakky-cli,0.3.0,Spakky <sejong418@icloud.com>,MIT,7909506,Static analyzer and language server for Spakky projects: pod injection and event flow
+2026-12-08T13:23:01Z,rgv-engine,0.5.1,,Apache-2.0 AND MIT AND Unicode-3.0 AND Zlib,26494747,"rgv: a SHACL, SPARQL and JSON-LD validation engine in Rust (ADR-0027)"
+2026-12-08T13:26:47Z,computeecon,0.1.0,Mansour Tlili <tlilim551@gmail.com>,MIT,16012,"Official zero-dependency Python client and AI agent tool wrapper for the ComputeEcon GPU VRAM, Hybrid Split, Deploy Compiler & LLM Economics API."
+2026-12-08T13:29:04Z,langchain-tablewise,0.1.0,Luis Francisco Palomares Gamarra,MIT,16901,"LangChain document loader for Tablewise: PDF, Excel and Office files to Markdown that keeps tables intact for RAG"
+2026-12-08T13:29:05Z,llama-index-readers-tablewise,0.1.0,Luis Francisco Palomares Gamarra,MIT,16721,"LlamaIndex reader for Tablewise: PDF, Excel and Office files to Markdown that keeps tables intact for RAG"
+2026-12-08T13:31:37Z,valm,0.1.0,Daniel,MIT,30163,Deterministic graph process compiler with dynamic state constraints and spectral cross-domain analogy matching
+2026-12-08T13:32:00Z,kleidouchos,0.2.0,,MIT,21720,"Read secrets through one small interface, from the store your configuration names."
+2026-12-08T13:34:02Z,tilelang-cuda-skills,0.1.0,,,2460196,"Agent skills for TileFoundry system co-design, TileLang kernel optimization, and Hopper/Blackwell CUDA/CuTe C++ development."
+2026-12-08T13:34:41Z,crystal-store,0.5.0,"Xinrui InfoTech Co., Ltd.",MIT OR Apache-2.0,2055481,"Zero-dependency, 0 MB VRAM, pure-Rust unified encrypted AI knowledge database (CrystalDb 4-Way RRF + SCRYP002 Vault + 3-Tier LSM + 4096-Bit HDC + Disk-Backed RaBitQ/Vamana/ColPali ANN)"
+2026-12-08T13:35:02Z,gardit,0.1.1,,MIT,19011,Thin zero-bloat Python HTTP SDK for the self-hosted Gardit Transaction & Spend Control Plane.
+2026-12-08T13:35:54Z,remmi,0.20.0,Scott Friedman,Apache-2.0,271657,"Remote model interface: clients for models and other remote services, with shared machinery for retries, politeness, and batching."
+2026-12-08T13:37:39Z,mbdr,0.6.5,Scott Friedman,Apache-2.0,184597,"A self-contained embedding and semantic chunking service, with a streaming client and command line"
+2026-12-08T13:40:40Z,lynxtsr,0.2.0,B. Sibisrinivas,Apache-2.0,44147,"Whole tables from pictures - rows, columns, merged cells and their text - on a laptop CPU or GPU"
+2026-12-08T13:40:50Z,docling-lynxtsr,0.1.0,B. Sibisrinivas,Apache-2.0,10225,LynxTSR as the table model of Docling
+2026-12-08T13:41:54Z,corthexis,2.2.0,Ninabot Sàrl <hello@ninabot.ch>,Apache-2.0,846710,"A memory for AI agents that reads itself back: semantic recall over MCP, per-turn recall hook, automatic review, repairs with approval, recall bench."
+2026-12-08T13:47:04Z,mdcompile,0.11.3,Per Kraulis,MIT,56979,"Compile Markdown file(s) into a book in DOCX, PDF, EPUB3 or HTML format, handling chapter and section hierarchy, indexed terms and references."
+2026-12-08T13:47:53Z,lido-csm-mcp,0.3.0,kannon007,MIT,90206,2-Part Non-Custodial MCP Server & CLI for Lido Community Staking Module (0x01 & 0x02 CSM v3)
+2026-12-08T13:48:17Z,fft-pro,0.1.0,Faith Emmanuel Olusegun,MIT,11249677,FFT-Pro: Fast Fourier Transform cross-correlation of biophysical DNA signal profiles for interpretable eukaryotic promoter identification
+2026-12-08T13:49:28Z,pythongine,1.0.0,TiagoPlays,MIT,119130,"A modular 2D game and interactive application framework for Python powered by OpenGL 3.3 GLSL shaders, Pymunk physics, UI widgets, tilemaps, animations, audio, and multi-device input."
+2026-12-08T13:49:45Z,techfacts,1.0.0rc1,Walmart Inc.,Apache-2.0,1088166,Security nutrition labels for connected devices
+2026-12-08T13:50:01Z,fmriprepviz,0.2.0,,,231465,Cross-session BOLD registration QC movies from fMRIPrep output
+2026-12-08T13:50:01Z,wardagent,0.1.2,Mohamed Fath al-Rahman <mohamedft695@gmail.com>,MIT,25116,"A seatbelt for AI coding agents ��� snapshot, diff, and roll back whatever an agent changes."
+2026-12-08T13:52:55Z,papilio-cache,0.1.0,,MIT,97458,"Typed memory, Redis, and layered caching for Python applications"
+2026-12-08T13:53:18Z,aiwb-setup,0.0.1,AI WorkBook,Proprietary,1971,Reserved name: placeholder for the AI WorkBook AI WorkBook installer. Install the real package from the AI WorkBook index.
+2026-12-08T13:53:19Z,aiwb-voice,0.0.1,AI WorkBook,Proprietary,1971,Reserved name: placeholder for the AI WorkBook AI WorkBook Voice. Install the real package from the AI WorkBook index.
+2026-12-08T13:53:20Z,aiworkbook,0.0.1,AI WorkBook,Proprietary,1961,Reserved name: placeholder for the AI WorkBook AI WorkBook tools. Install the real package from the AI WorkBook index.
+2026-12-08T13:53:57Z,prompttax,0.1.0,Nitin Yadav,MIT,81733,"Offline CLI & TUI to audit and trim your AI coding agent's startup context tokens across Claude Code, Cursor, Codex, Windsurf, VS Code Copilot, and MCP servers."
+2026-12-08T13:54:31Z,aiwb,0.0.2,AI WorkBook,Proprietary,1921,Reserved name: placeholder for the AI WorkBook AI WorkBook tools. Install the real package from the AI WorkBook index.
+2026-12-08T13:55:57Z,kaskita,1.0.0,KASKITA Contributors,MIT,37627,KASKITA - Aplikasi kas kelas berbasis CLI dengan sinkronisasi Firebase Realtime Database
+2026-12-08T13:56:08Z,deepbriq-inference-model,0.1.0,Promity sp. z o. o.,Apache-2.0,139900,"Export a model with its pre- and postprocessing, and run the chain locally (PyTorch, ONNX Runtime) or on a Triton server."
+2026-12-08T13:57:19Z,deskpet,0.1.1,Luiccian,MIT,18271933,Lightweight PySide6 desktop pet companion with data-driven sprite packs and spritesheet tooling.
+2026-12-08T13:57:25Z,behavioral-notary,0.1.0,Mike Ward <mward6662@gmail.com>,MIT,35459,Cryptographic audit trail for AI agent memory operations
+2026-12-08T14:00:13Z,arafatcodex,5.1,arafatcodex,,30022,Free Fire OB55 token generator — guest auth
+2026-12-08T14:00:33Z,versormt,1.0.0,Software Mansion,Apache-2.0,485910,Translation between any two of 10 European languages with one 45M-parameter model
+2026-12-08T14:00:37Z,web2proto,3.2.0,,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",650535,Verified Web-to-Protocol compiler generating Behavioral State Machine IR and self-healing FastMCP servers
+2026-12-08T14:00:50Z,cosi-ros,0.0.1,,Apache-2.0,2415,COSI (Cobot Safety Interface): a guarded interface that lets AI agents drive collaborative robot arms through ROS 2. Name reserved; first release coming.
+2026-12-08T14:01:07Z,docbokki,0.3.3,,MIT,53908,Maintain linked project records and exact-version approvals in Git
+2026-12-08T14:02:56Z,skillsets-mcp,2026.12.2,"""Jan.Reimes"" <jan.reimes@head-acoustics.com>",MIT,81433,Serve named sets of agent skills (skillsets) over the Model Context Protocol.
+2026-12-08T14:04:15Z,bbo-labelgui-qt,0.2.3,"""BBO-lab @ caesar"" <kay-michael.voit@mpinb.mpg.de>",LGPL-2.1-or-later,137288,GUI for guided data labeling
+2026-12-08T14:04:41Z,just-rust-it,1.0.0,Arastu Thakur <arustuthakur@gmail.com>,MIT,180119,"Offline, AI-agent-compatible whole-program analysis and Rust migration engine"
+2026-12-08T14:05:21Z,scamelli,0.1.0,Lolan Scamelli & Contributors <empire@scamelli.dev>,MIT,3647902,"The Fake Empire Financial Intelligence & Analytics Engine — genuinely useful financial diagnostics, anomaly detection, simulation lab, and the Scamelli Meter™."
+2026-12-08T14:05:26Z,bogolang,0.2.0,,MIT,9335,"The starter of Bogolang, a programming language for network and telecommunications engineers, built on Python: it fetches and runs the installer."
+2026-12-08T14:05:50Z,inventree-autoipn-generator,0.1.0,MrRyzz,MIT,115189,InvenTree plugin that assigns IPNs from a pattern per part category.
+2026-12-08T14:11:27Z,pymavrouter,0.1.0,Noah Redon,MIT,32119,"Lightweight, thread-safe, callback-driven MAVLink router built on pymavlink."
+2026-12-08T14:11:53Z,Ariful-Haque-CV-Benchmarking,1.0.0,Mohd Ariful Haque,MIT,68272,"One-call benchmark of classical ML and neural-network image classifiers (LR, DT, RF, SVM, MLP, CNN) on folder, CSV, JSON/JSONL or array datasets."
+2026-12-08T14:13:31Z,fish-cli,0.1.0,AceDataCloud <support@acedata.cloud>,MIT,31962,CLI tool for Fish Audio Text-to-Speech generation via AceDataCloud API
+2026-12-08T14:13:44Z,sfwa-dronecan,0.1.0,SFWA Contributors,MIT,1694935,"DroneCAN for firmware and Python: one C11 core, a DSDL compiler, and a pydronecan-compatible Python package"
+2026-12-08T14:14:32Z,sofascore-scraper,0.1.0,Buğrahan Saka,MIT,32486,"Scrape Sofascore matches, scores, match statistics (xG, possession, shots) and incidents with Python, through the JSON API."
+2026-12-08T14:14:42Z,flaskzz,0.1.0,,,12767,SocialConnect Flask application for Selenium functional-testing practice
+2026-12-08T14:17:42Z,socialbatchapi,0.1.0,,MIT,16749,"Python client for SocialBatchAPI: public posts, profiles, comments and search from TikTok, Instagram, YouTube, X, Douyin, RedNote, Bilibili, Weibo and more. From $0.005 per post."
+2026-12-08T14:17:53Z,purist,0.8.1,The purist authors,Apache-2.0,493480,"An opinionated Python linter for pure, immutable, exhaustively typed code."
