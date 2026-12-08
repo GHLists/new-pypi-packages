@@ -1,0 +1,26 @@
+created_at,package,version,author,license,size,summary
+2026-12-08T05:19:08Z,formwright-idempotency,0.1.0,Joe Gaudet <joe@joegaudet.com>,MIT,81888,"Idempotency-Key middleware for Django, FastAPI, Starlette and Flask, with memory, Redis and SQL stores. It follows the Formwright Idempotency Protocol."
+2026-12-08T05:19:26Z,sellion,0.3.0,Sellion <engineering@sellion.ai>,,32282,"Official Python SDK for the Sellion API: prospects, sequences, replies, deals and webhooks."
+2026-12-08T05:21:09Z,worldflux-cli,2.1.1,WorldFlux <yoshi@worldflux.ai>,Apache-2.0,263257,"Zero-dependency local & CI safety auditor (`wflux`, WF-12 / P01-P12) for ROS 2 .mcap bags, LeRobot .jsonl trajectories, and .onnx checkpoints."
+2026-12-08T05:24:32Z,zvx-cli,0.2.0,Iky Dev,MIT,106056,"ZVX AI CLI — terminal AI untuk semua provider (OpenAI-compatible, Anthropic, Gemini), dengan mode agen berizin"
+2026-12-08T05:26:44Z,jax-esm,1.0.0rc1,JAX-ESM Developers <dwatsonparris@ucsd.edu>,MIT,8959789,"A JAX-based Earth System Model coupler for coupling atmospheric, land, and ocean components"
+2026-12-08T05:32:08Z,algorover,0.0.1,AlgoRover,,3073,Official AlgoRover package name. AlgoRover is installed as a plugin from github.com/AlgoRover/algorover-hub.
+2026-12-08T05:32:09Z,algorover-live,0.0.1,AlgoRover,,3139,Official AlgoRover Live package name. AlgoRover Live is installed as a plugin from github.com/AlgoRover/algorover-hub.
+2026-12-08T05:32:10Z,algorover-research,0.0.1,AlgoRover,,3069,Official AlgoRover Research package name. AlgoRover Research is installed as a plugin from github.com/algorover/algorover-research.
+2026-12-08T05:33:34Z,fastapi-bullboard,0.2.0,Abdulmateen Tairu,MIT,60829,"A BullMQ queue monitoring dashboard for FastAPI — mountable, real-time, beautiful."
+2026-12-08T05:33:41Z,livingproof-robot,1.2.0,,Apache-2.0,24475,Python interfaces and deterministic test doubles for Living Proof Labs robot implementations.
+2026-12-08T05:33:53Z,livingproof-sim,1.1.1,,Apache-2.0,19896,Python interfaces and deterministic test doubles for Living Proof Labs simulation backends.
+2026-12-08T05:39:15Z,onesmlflow,0.1.1,,MIT,534841,"OnesMLFlow — a local, dataset-agnostic ML workflow workbench"
+2026-12-08T05:40:40Z,azure-mgmt-recoveryservicescrossregionrestore,0.0.0b1,Microsoft Corporation <azuresdkengsysadmins@microsoft.com>,MIT,3538,This package will be released in the near future. Stay tuned!
+2026-12-08T05:41:40Z,deleted-channel-archiver,0.1.0,Nordbahnhof,MIT,30414,"Archive videos from YouTube channels, including deleted channels via the Wayback Machine"
+2026-12-08T05:41:45Z,gemini-win-mcp,0.3.2,qiaomai135,MIT,267860,"Secure, on-demand Windows local filesystem MCP server for Web AI clients (Gemini, etc.) with OAuth 2.1 PKCE and two-phase SHA-256 atomic patching."
+2026-12-08T05:43:41Z,behapy,0.9.0rc1,Chris Nolan <cnolan@gmail.com>,GNU General Public License v3 (GPLv3),355103,Behavioural neuroscience data wrangling and analysis tools
+2026-12-08T05:45:43Z,py-tier-guard,0.1.0,Haoyu Xi,"MIT License Copyright (c) 2026 Haoyu Xi Permission is hereby granted, free of charge, to any person…",66130,"Zero-dependency AST transitive dependency-closure auditor, symbol-drift checker, and tiered budget-enforced test runner."
+2026-12-08T05:47:35Z,streamlit-flagsmith,0.1.0,sduvvuri26,MIT,35344,"Flagsmith A/B testing for Streamlit apps: stable visitor IDs, exposures and conversions done right."
+2026-12-08T05:50:09Z,sandboxlab,0.1.0,SandboxLab contributors,MIT,604678,"Disposable sandbox to run and analyse untrusted programs, with structured evidence reports for humans and AI agents (Linux and Windows)."
+2026-12-08T05:52:45Z,sfwa-mcu-bench,0.2.0,SFWA,"MIT License Copyright (c) 2026 SFWA Contributors Permission is hereby granted, free of charge, to a…",122368,Bare-metal QEMU Cortex-M4F and Cortex-M7 cycle-counting benchmark harness with custom TCG plugin and analytical [Min..Max] cycle bounds
+2026-12-08T05:56:58Z,rip-pip,0.1.1,,,2252583,
+2026-12-08T06:04:14Z,espaco-invisivel,1.0.0,Fonte de Letra <nbkdevs@gmail.com>,MIT,15369,"Espaço invisível para copiar: gere, detecte, revele e remova caracteres invisíveis Unicode (Hangul Filler, largura zero, braille vazio). Biblioteca + CLI sem dependências."
+2026-12-08T06:13:40Z,revit-harness,0.1.0,,MIT,339930,"Agent harness for Revit: one planning loop, a service protocol, CLI and MCP clients"
+2026-12-08T06:17:07Z,avoralo,0.0.1,,MIT,1569,Official Avoralo SDK (coming soon).
+2026-12-08T06:17:23Z,everformat,1.0.0,Everformat LLC <support@everformat.com>,MIT,14261,"Official Python SDK for the Everformat Legacy Document API. Parse .pub, .mpp, .vsd, .mdb, .msg, .wpd, .xer, and 50+ legacy formats into clean Markdown, JSON, PDF, and Office files."
