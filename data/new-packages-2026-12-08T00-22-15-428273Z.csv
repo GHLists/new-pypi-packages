@@ -1,0 +1,48 @@
+created_at,package,version,author,license,size,summary
+2026-12-07T23:18:12Z,alprouter-amem,0.4.0,,Apache-2.0,56218,Server-side Python client and CLI for AlpRouter Amem
+2026-12-07T23:18:15Z,mcp-project-manager,0.2.4,Marco Casazza,,28365,An MCP server that retrieves project tasks by status and tag.
+2026-12-07T23:21:01Z,pyTAMM,1.0.1,,MIT,283445,Thermodynamics-aware metabolic model generator: builds pH- and ion-speciation-aware kinetic models from YAML configs and exports them to SBML
+2026-12-07T23:22:11Z,tiba,0.1.0,Zeyu Xie,GPL-3.0-or-later,80930,"Fill the text boxes of SVG templates and export them as SVG, PNG, JPG, WebP or PDF."
+2026-12-07T23:23:35Z,fcoverage,0.1.0,Denis Lusson <denis.lusson@gmail.com>,Apache-2.0,9088945,Fast drop-in replacement for `coverage xml` and `coverage json`
+2026-12-07T23:24:03Z,dex-connector-campaignmonitor,0.2.0,,MIT,141700,Campaign Monitor connector for Dex Flows
+2026-12-07T23:24:12Z,no-one-in-the-room,2.1.1,,MIT,71181,"Independent, evidence-led, read-only review skill and reviewer subagent for AI coding agents. One command installs it."
+2026-12-07T23:24:51Z,qrdx,0.0.1,Ritesh Bucha and QRdx contributors,MIT,159830,"QRdx QR codes for Python: draw them locally in QRdx's styles, and call the QRdx API."
+2026-12-07T23:25:51Z,dex-connector-chargebee,0.2.0,,MIT,103026,Chargebee connector for Dex Flows
+2026-12-07T23:27:28Z,dex-connector-clickhouse,0.2.0,,MIT,88278,ClickHouse connector for Dex Flows
+2026-12-07T23:28:11Z,skir-rpc,0.1.0,Tyler Fibonacci <gepheum@gmail.com>,"MIT License Copyright (c) 2024 gepheum Permission is hereby granted, free of charge, to any person…",125664,"High-performance HTTP/2 SkirRPC server and streaming client for Python with unary, response-streaming, request-streaming, and bidirectional-streaming support."
+2026-12-07T23:29:21Z,mcp-project-manager,0.2.4,Marco Casazza,,28365,An MCP server that retrieves project tasks by status and tag.
+2026-12-07T23:29:37Z,asyncvet,0.2.0,Ammar Abdelfattah <a.mmar067a.mmar067@gmail.com>,MIT,199937,Inter-procedural static call-graph analyzer and pytest runtime event-loop guard for async Python
+2026-12-07T23:29:41Z,harmony-pilot,0.2.2,MoyuFamily,MIT,628131,"Production-grade, non-intrusive HarmonyOS NEXT (5/6+) Python automation engine and secure pull-based task bridge."
+2026-12-07T23:32:25Z,fibre-sdk,0.1.1,fibre,MIT,60245,"Fibre sandboxes from Python: isolated Linux machines you start with one call, that sleep with their memory when idle, and wake on the next call."
+2026-12-07T23:32:49Z,agent-outage-guard,0.1.0,"StackDeck / TrueWear, LLC",MIT,176815,"Failure-triggered outage guard for Claude Code, Codex, and Antigravity."
+2026-12-07T23:33:17Z,fibra-ifu,0.2.7,Sabyasachi Chattopadhyay <sabya@hawaii.edu>,MIT,7629863,FIBRA: FIber Bundle Reduction of Astronomical spectra -- an instrument-agnostic reduction package for fiber-fed integral field units.
+2026-12-07T23:33:57Z,python-rekor-monitor-template,0.2.0,F-Wilke,MIT,21066,Rekor transparency log verification utilities
+2026-12-07T23:38:48Z,open-aula-f75-api,0.1.0,,MIT,71770,"Read and change AULA F75 keyboard settings over USB, the 2.4G dongle or Bluetooth"
+2026-12-07T23:39:05Z,shamy-tashkeel,0.1.0,Omar Elshamy,MIT,17621,"Name, count, order and remove the Arabic vowel marks: vowels, tanween, shadda, Quranic marks, tatweel and the superscript alef. Pure Python."
+2026-12-07T23:42:20Z,pyrefman-hayagriva,0.1.0a1,,MIT,30110,Hayagriva importer and exporter plugin for pyrefman
+2026-12-07T23:42:31Z,tdr-tertext,2.2.0,TheDarkRoot,GPL-3.0-or-later,36609,"Tertext - find words from letters, Turkish-aware (TheDarkRoot)"
+2026-12-07T23:42:39Z,tdr-hashgen,2.2.0,TheDarkRoot,GPL-3.0-or-later,39055,Hashgen - generate 45 hash types from a string (TheDarkRoot)
+2026-12-07T23:42:40Z,tdr-hasher,2.2.0,TheDarkRoot,GPL-3.0-or-later,40647,Hasher - wordlist-based hash cracker (TheDarkRoot)
+2026-12-07T23:42:57Z,pyrefman-cff,0.1.0a1,,MIT,35667,CFF importer and exporter plugin for pyrefman
+2026-12-07T23:46:21Z,friendorfoe-detect,0.2.0,,PolyForm-Shield-1.0.0,4537188,"Tell good actors from bad ones, human or agent: detection for HTTP traffic, in-process"
+2026-12-07T23:50:59Z,multi-dbs-mcp,0.1.0,multi-dbs-mcp contributors,MIT,143575,"Multi-database MCP server — resolve then raw SQL (MySQL, Postgres, SQL Server) with a local Admin UI"
+2026-12-07T23:51:29Z,scuba-test-backfill,2.0.0,,,3977,OSSGate test fixture: missing-artefact backfill bypass (OSSG-002 Path B)
+2026-12-07T23:55:19Z,tsp-core,0.8.2,Robert Grant,Apache-2.0,574594,"TSPLIB95 reader/writer: read, write and convert TSPLIB95 problem files"
+2026-12-08T00:00:44Z,vectenza,0.2.0,,MIT,38204,Official Python client for the Vectenza API: convert raster images to SVG.
+2026-12-08T00:02:01Z,dnpsoup,0.3.0,Chen Yang,BSD-3-Clause,50746797,"Typed models, JSON Schema and runner for DNPSOUP simulation inputs"
+2026-12-08T00:02:48Z,dasflex,0.3.1,C Piker <cpiker@users.noreply.github.com>,GPL-3.0-only,15827585,A multi-format data stream server implementing das3 and other APIs
+2026-12-08T00:03:31Z,quantplex,0.0.1,Maurizio Attisani,Apache-2.0,11880,Quantplex (qpx): conventions and checks for quantitative finance in Python. Early placeholder release.
+2026-12-08T00:04:10Z,pydantic-ai-variantgate,0.1.0,,MIT,18202,A Pydantic AI capability that asks a person in VariantGate before an agent's tool call runs.
+2026-12-08T00:04:53Z,metatraderapi,1.0.0,Apex Vanguard Dynamics LLC <support@metatraderapi.net>,MIT,112726,"Official Python SDK for MetaTrader API (metatraderapi.net): REST, WebSocket stream and provisioning for MT4 and MT5 accounts."
+2026-12-08T00:05:53Z,fi-geo-mcp,1.1.0,,MIT,224220,"MCP server for Finnish open spatial data: NLS geocoding, property and terrain, Metsäkeskus and Luke forest data, SYKE, Museovirasto, GTK, FMI and Sentinel-2, plus EPSG:3067 CRS tools."
+2026-12-08T00:11:35Z,yahoo-email,0.6.0,Jon Allen,"MIT License Copyright (c) 2026 Jon Permission is hereby granted, free of charge, to any person obta…",125213,"Offline-first Yahoo Mail CLI client, SQLite cache, workflow engine, and MCP server"
+2026-12-08T00:14:28Z,oumi-platform,0.1.0,Oumi,Apache-2.0,904195,Python SDK for the Oumi Enterprise API
+2026-12-08T00:16:00Z,devpulse-toolkit,0.1.0,Aditya Rautaray,"MIT License Copyright (c) 2026 DevPulse Contributors Permission is hereby granted, free of charge,…",62649,"Dev observability & tracing toolkit: structured request/tool/model traces, timing spans and local debug snapshots for FastAPI/Django, pytest/Playwright, data pipelines and agent loops."
+2026-12-08T00:16:10Z,onesesh,0.1.0,Mars Ausili <mars@cruxia.ai>,Apache-2.0,45900016,"Local-first cryptographic research episode engine, .crux v2 capsule verifier, hybrid belief router, MCP IDE cloak, and Collexiv peer node"
+2026-12-08T00:16:28Z,gameright-doc,0.1.0,Vira,MIT,80946,"GameRight doc toolset: the document-writing commands (patch, task, tunable, code-map, prune) over gameright-core's federated registry. The changelog mechanics live in gameright-core; this package car…"
+2026-12-08T00:16:33Z,gameright-core,0.1.0,Vira,MIT,86284,"GameRight core: the define-once command registry, the tool contract kit, CLI/MCP/catalog generation, the external-deps machinery, and the changelog mechanics every GameRight toolset stands on."
+2026-12-08T00:17:21Z,denas-base,0.0.1,Daniel Chen,MIT,98347,"DENAS, a double-entry accounting system backed by DynamoDB"
+2026-12-08T00:17:47Z,variant-utils,0.3.0,Adam He <adamyhe@gmail.com>,"MIT License Copyright (c) 2024 Adam Youlin He Permission is hereby granted, free of charge, to any…",68686,A collection of small command line tools for handling genetic variants.
+2026-12-08T00:18:00Z,gleefulsearch,0.0.1,,Apache-2.0,81276,Vector search engine.
+2026-12-08T00:19:24Z,nemus,0.1.0,Kacper Liżewski <kacper.milosz.lizewski@gmail.com>,MIT,140474,"A Python framework for structuring complex business logic as clear, composable workflow graphs."
+2026-12-08T00:21:32Z,ct2foam,2.0.0,Heikki Kahila <k4h114h@proton.me>,GPLv3,90677,Convert Cantera thermophysical data into OpenFOAM dictionary format.
