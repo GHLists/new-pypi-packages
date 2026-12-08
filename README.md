@@ -8,52 +8,43 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 02:20 UTC
+## Latest list — 2026-12-08 03:18 UTC
 
-New packages created between 2026-12-08 01:21 UTC and 2026-12-08 02:20 UTC.
+New packages created between 2026-12-08 02:20 UTC and 2026-12-08 03:18 UTC.
 
-[Full CSV](data/new-packages-2026-12-08T02-20-36-200156Z.csv)
+[Full CSV](data/new-packages-2026-12-08T03-18-47-356097Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-12-07 21:22:42 | [pymdb-native](https://pypi.org/project/pymdb-native/) | 0.1.0 | acalderab <acalderab@users.no… | 276.5 kB | Native Microsoft Access (.mdb/.accdb) driver for Python on Windows via libmdb |
-| 2026-12-08 01:30:02 | [deepflow-cdp-cli](https://pypi.org/project/deepflow-cdp-cli/) | 0.1.1 |  | 14.1 kB | CDP 命令行客户端 |
-| 2026-12-08 01:31:30 | [tymeline-sdk](https://pypi.org/project/tymeline-sdk/) | 0.7.0 | Mr Palmer | 159.0 kB | Python SDK for Tymeline: portable Markdown-native persistent memory for AI agen… |
-| 2026-12-08 01:36:58 | [gorde](https://pypi.org/project/gorde/) | 1.1.0 |  | 359.0 kB | Multi-engine database backup and restore on restic |
-| 2026-12-08 01:38:22 | [aiquants-mssql](https://pypi.org/project/aiquants-mssql/) | 0.1.0 | fehde-k | 12.7 kB | SQL Server access layer over SQLAlchemy and pyodbc: one typed connection settin… |
-| 2026-12-08 01:41:31 | [jaxrobot](https://pypi.org/project/jaxrobot/) | 0.1.0 | Divyashree Sreepathihalli | 79.2 kB | Robot learning in JAX: Hugging Face robot datasets, Flax NNX policies, Optax/Or… |
-| 2026-12-08 01:42:39 | [localcpa](https://pypi.org/project/localcpa/) | 0.5.1 | LocalCPA Contributors | 1.2 MB | LocalCPA: 100% local, zero-cloud-egress deterministic accounting, US GAAP, GASB… |
-| 2026-12-08 01:44:33 | [shift-handover](https://pypi.org/project/shift-handover/) | 0.1.0 | l2757429060-hub | 65.6 kB | Durable task queues, handover capsules and audit trails for teams of AI agents |
-| 2026-12-08 01:46:25 | [fastperiod](https://pypi.org/project/fastperiod/) | 0.1.1 | Francisco Förster | 186.4 kB | Fast multiband period finding for sparse light curves (C core, SIMD, OpenMP), r… |
-| 2026-12-08 01:47:20 | [luckcheck](https://pypi.org/project/luckcheck/) | 0.1.0 | MarketDeck <support@marketdec… | 18.8 kB | Did your backtest beat random portfolios, or just get lucky? Compare any strate… |
-| 2026-12-08 01:56:37 | [reper](https://pypi.org/project/reper/) | 0.3.0 | Damian Pszczoła | 373.7 kB | Spatial data validation core engine and CLI tool. |
-| 2026-12-08 01:57:42 | [faithcheck-ai](https://pypi.org/project/faithcheck-ai/) | 0.1.0 | Prabhu Rangaraju | 94.6 kB | Check LLM outputs for unsupported claims: scorer based NLI faithfulness scoring… |
-| 2026-12-08 01:58:38 | [djangospice](https://pypi.org/project/djangospice/) | 0.1.0 | Brian Simpokolwe <briansimpok… | 656.3 kB | Application Runtime Framework for building Django apps. |
-| 2026-12-08 01:58:42 | [linrag-agent](https://pypi.org/project/linrag-agent/) | 0.1.0 |  | 104.8 kB | Local agent that fills job applications in a visible browser and stops before S… |
-| 2026-12-08 02:00:13 | [distrops](https://pypi.org/project/distrops/) | 0.1.0 | Linus Agbleze | 59.3 kB | Distributed training and hyperparameter optimization |
-| 2026-12-08 02:00:41 | [djangospice-cli](https://pypi.org/project/djangospice-cli/) | 0.1.0 | Brian Simpokolwe <briansimpok… | 188.1 kB | Command-line application runtime for Djangospice. |
-| 2026-12-08 02:01:13 | [dex-model-1](https://pypi.org/project/dex-model-1/) | 0.1.0 |  | 98.3 MB | Part 1 of 4 of the dex model; install dex-model. |
-| 2026-12-08 02:01:37 | [dex-model-2](https://pypi.org/project/dex-model-2/) | 0.1.0 |  | 94.0 MB | Part 2 of 4 of the dex model; install dex-model. |
-| 2026-12-08 02:02:03 | [dex-model-3](https://pypi.org/project/dex-model-3/) | 0.1.0 |  | 94.6 MB | Part 3 of 4 of the dex model; install dex-model. |
-| 2026-12-08 02:02:16 | [dex-model-4](https://pypi.org/project/dex-model-4/) | 0.1.0 |  | 42.9 MB | Part 4 of 4 of the dex model; install dex-model. |
-| 2026-12-08 02:03:23 | [ruskin](https://pypi.org/project/ruskin/) | 0.1.0 | William Martin-Gleason | 313.3 kB | MoE LoRA fine-tuning straight from GGUF on 8 GB VRAM with GPU/RAM/NVMe expert s… |
-| 2026-12-08 02:04:21 | [aiquants-platform-runtime](https://pypi.org/project/aiquants-platform-runtime/) | 0.1.0 | fehde-k | 10.2 kB | Process runtime for Python applications: a multi-process logging pipeline confi… |
-| 2026-12-08 02:06:09 | [lindeman-trace](https://pypi.org/project/lindeman-trace/) | 0.1.0 | Chris Lindeman | 847.8 kB | Local-only tracing, assessment and a record viewer for LLM applications; record… |
-| 2026-12-08 02:07:46 | [uhfReaderApi-C7](https://pypi.org/project/uhfReaderApi-C7/) | 1.0.11 | rfid | 48.7 kB | ReaderApi |
-| 2026-12-08 02:08:10 | [amaterasu-agno-agent](https://pypi.org/project/amaterasu-agno-agent/) | 0.1.0 | LMQH | 1.7 MB | 终端里的 Agno agent harness（aaa） |
-| 2026-12-08 02:08:52 | [pyri-devices-states](https://pypi.org/project/pyri-devices-states/) | 0.4.0 | John Wason <wason@wasontech.c… | 35.1 kB | PyRI Teach Pendant Devices States Service |
-| 2026-12-08 02:08:55 | [pyri-program-master](https://pypi.org/project/pyri-program-master/) | 0.4.0 | John Wason <wason@wasontech.c… | 37.9 kB | PyRI Teach Pendant Program Master |
-| 2026-12-08 02:08:58 | [pyri-sandbox](https://pypi.org/project/pyri-sandbox/) | 0.4.0 | John Wason <wason@wasontech.c… | 646.4 kB | PyRI Teach Pendant User Software Sandbox |
-| 2026-12-08 02:09:01 | [pyri-variable-storage](https://pypi.org/project/pyri-variable-storage/) | 0.4.0 | John Wason <wason@wasontech.c… | 40.4 kB | PyRI Teach Pendant Variables Database |
-| 2026-12-08 02:12:39 | [auditstream-sdk](https://pypi.org/project/auditstream-sdk/) | 0.1.0 | Auditstream maintainers | 96.6 kB | Python SDK for Auditstream, the audit trail engine for PostgreSQL |
-| 2026-12-08 02:12:58 | [dependency-ops-sentinel](https://pypi.org/project/dependency-ops-sentinel/) | 0.2.0 | Kapil Kumar Reddy Poreddy <po… | 187.4 kB | Dependency Ops Sentinel - Intelligent dependency monitoring and incident respon… |
-| 2026-12-08 02:13:44 | [agenticdd-heilbronn](https://pypi.org/project/agenticdd-heilbronn/) | 1.0.5 | Baran Hashemi | 10.0 kB | Heilbronn's triangle problem in the unit square, as an AgenticDD problem |
-| 2026-12-08 02:13:51 | [mirabase-crewai](https://pypi.org/project/mirabase-crewai/) | 0.11.0rc1 |  | 23.5 kB | Mirabase tools and knowledge storage for CrewAI |
-| 2026-12-08 02:13:53 | [mirabase-langchain](https://pypi.org/project/mirabase-langchain/) | 0.11.0rc1 |  | 21.4 kB | Mirabase retriever, chat history, document loader and tools for LangChain |
-| 2026-12-08 02:13:56 | [mirabase-langgraph](https://pypi.org/project/mirabase-langgraph/) | 0.11.0rc1 |  | 22.2 kB | Mirabase long-term memory store for LangGraph |
-| 2026-12-08 02:14:05 | [mirabase-llamaindex](https://pypi.org/project/mirabase-llamaindex/) | 0.11.0rc1 |  | 23.1 kB | Mirabase retriever, query engine and reader for LlamaIndex |
-| 2026-12-08 02:14:06 | [cratermaker-gui](https://pypi.org/project/cratermaker-gui/) | 2026.12.1a0 | "David A. Minton" <daminton@p… | 245.4 MB | Native 3D desktop workbench for Cratermaker (prebuilt cratermaker-gui executabl… |
-| 2026-12-08 02:14:07 | [agenticdd](https://pypi.org/project/agenticdd/) | 1.0.5 | Baran Hashemi | 2.7 MB | Agentic design discovery: Marvin, an LLM, drives a flow-based discovery engine… |
-| 2026-12-08 02:15:22 | [openplaytest](https://pypi.org/project/openplaytest/) | 0.1.0 | OpenPlaytest Contributors | 259.9 kB | Playwright for Games: virtual-display & headless AI playtesting harness with se… |
-| 2026-12-08 02:17:45 | [crewai-tools-freeimagetovideo](https://pypi.org/project/crewai-tools-freeimagetovideo/) | 0.1.0 | Free Image to Video <support@… | 13.6 kB | CrewAI agent tools and MiniMax H3 reference-to-video API/Remote MCP helper for… |
-| 2026-12-08 02:19:59 | [coarse-bio](https://pypi.org/project/coarse-bio/) | 0.10.0 | Coarse | 89.1 kB | Python client for Coarse: foundation models for cells, tissues and genomes. |
+| 2026-12-08 02:21:48 | [deeptrail](https://pypi.org/project/deeptrail/) | 0.1.0 |  | 23.2 kB | Python SDK and CLI for the DeepTrail investigation API |
+| 2026-12-08 02:22:39 | [siterecer](https://pypi.org/project/siterecer/) | 1.0.1rc2 |  | 101.3 kB | SiteRECer enzyme functional-site prediction command line tool |
+| 2026-12-08 02:22:42 | [starlette-native-compression](https://pypi.org/project/starlette-native-compression/) | 0.1.1 | Michael Feil | 7.2 MB | Async ASGI request decompression and response compression using Rust |
+| 2026-12-08 02:30:06 | [docket-osint](https://pypi.org/project/docket-osint/) | 2.0.1 | Docket contributors | 10.4 MB | Local-first OSINT workspace with a web dashboard and an MCP server for AI agents |
+| 2026-12-08 02:32:26 | [dex-model](https://pypi.org/project/dex-model/) | 0.1.0 |  | 15.6 kB | The model that dex runs, a fine-tuned Qwen2.5-Coder-0.5B GGUF. |
+| 2026-12-08 02:37:39 | [gideon-kb](https://pypi.org/project/gideon-kb/) | 0.5.0 |  | 99.4 kB | Local MCP server that keeps a markdown knowledge base consistent with an explic… |
+| 2026-12-08 02:38:53 | [aiquants-google-apis](https://pypi.org/project/aiquants-google-apis/) | 0.1.0 | fehde-k | 16.6 kB | Google API helpers for Python applications that pass their own credentials and… |
+| 2026-12-08 02:38:55 | [phone-pilot-mcp](https://pypi.org/project/phone-pilot-mcp/) | 0.19.0 |  | 46.7 kB | Let Claude and other AI agents drive and test apps on an Android phone through… |
+| 2026-12-08 02:42:29 | [cloudrepo-inspect](https://pypi.org/project/cloudrepo-inspect/) | 0.3.0 |  | 165.4 kB | See what your Nexus 3, Nexus 2 or Artifactory fetched from public registries: e… |
+| 2026-12-08 02:44:02 | [amber-sandbox](https://pypi.org/project/amber-sandbox/) | 0.2.0 | Summation AI <hello@agent.clo… | 231.3 kB | Persistent connection-pooled Python SDK for Amber Firecracker microVM sandboxes |
+| 2026-12-08 02:45:46 | [hobby-healing-mood](https://pypi.org/project/hobby-healing-mood/) | 1.0.1 | hobby-healing-mood | 23.7 kB | 兴趣疗愈 Agent：情绪感知 + 兴趣陪伴双智能体，借助爱好转移低落情绪 |
+| 2026-12-08 02:46:23 | [impulsewatch](https://pypi.org/project/impulsewatch/) | 1.0.0 | "Practical Objects, LLC dba I… | 12.9 kB | Official zero-dependency Python 3.9+ SDK for ImpulseWatch uptime monitoring, cr… |
+| 2026-12-08 02:47:18 | [pulumiv2](https://pypi.org/project/pulumiv2/) | 1.0.0 |  | 118.0 kB | Unofficial Pulumi learning reference with optional encrypted study material |
+| 2026-12-08 02:47:25 | [hera-extensions](https://pypi.org/project/hera-extensions/) | 1.0.0 | Christopher Flynn <crf204@gma… | 111.8 kB | Workflow execution, offline validation, Helm templating, cron schedules, and Ar… |
+| 2026-12-08 02:49:19 | [popcornnn-wechat-mcp](https://pypi.org/project/popcornnn-wechat-mcp/) | 0.4.1 | WeChat MCP Contributors | 981.4 kB | Unified macOS WeChat MCP server, database decryptor, and history service |
+| 2026-12-08 02:51:34 | [md-curation](https://pypi.org/project/md-curation/) | 0.1.1 | Sanskrit programmers | 334.4 kB | Markdown curation toolkit: frontmatter, sections, details blocks, footnotes, in… |
+| 2026-12-08 02:52:52 | [lostwave](https://pypi.org/project/lostwave/) | 0.2.0 | pul1otbabuli | 159.2 kB | Procedural horror/atmospheric game audio in pure Python: SFX presets and genera… |
+| 2026-12-08 02:53:07 | [qsql-db](https://pypi.org/project/qsql-db/) | 0.13.0 |  | 18.7 MB | Qsql: an embedded database for AI retrieval. Tables, full text (BM25) and vecto… |
+| 2026-12-08 02:54:47 | [romance-mood-tune](https://pypi.org/project/romance-mood-tune/) | 1.0.1 | romance-mood-tune | 24.8 kB | 基于 ACPs-SDK 的亲密关系情绪双智能体：MoodSenseAgent 捕捉情侣误会/失落/吃醋等微妙情绪并持续反馈情绪强弱，CompanionAgen… |
+| 2026-12-08 02:58:47 | [stop-authority](https://pypi.org/project/stop-authority/) | 0.1.0 | Myles Saulibio | 61.4 kB | Who can stop your AI agent, and did it actually stop? Post-stop audit, fail-clo… |
+| 2026-12-08 02:59:24 | [sutest-bot](https://pypi.org/project/sutest-bot/) | 0.1.1 | g0GobliN | 781.8 kB | An independent, local-first AI code reviewer that monitors your projects, revie… |
+| 2026-12-08 03:03:30 | [ecoflux-cli](https://pypi.org/project/ecoflux-cli/) | 0.2.0 |  | 18.3 MB | Landscape connectivity as current in a killed electrical network, solved on the… |
+| 2026-12-08 03:04:34 | [ecoflux-experiments](https://pypi.org/project/ecoflux-experiments/) | 0.1.0 |  | 97.3 kB | Numerical experiments for ecoflux: the killed electrical network against EcoSca… |
+| 2026-12-08 03:05:51 | [harmochrono](https://pypi.org/project/harmochrono/) | 1.0.0 | HarmoChrono Contributors | 120.1 kB | 48 kHz real-time streaming Voice Isolator (<9 ms on CPU, zero PyTorch, pure Ops… |
+| 2026-12-08 03:06:22 | [klyro-security](https://pypi.org/project/klyro-security/) | 1.0.0 | Klyro contributors | 60.4 kB | Klyro authentication, authorization, sessions, and web security |
+| 2026-12-08 03:06:36 | [klyro-view](https://pypi.org/project/klyro-view/) | 1.0.0 | Klyro contributors | 30.4 kB | Klyro Jinja2 view engine, HTML responses, static assets, forms, and error pages |
+| 2026-12-08 03:06:46 | [klyro-api](https://pypi.org/project/klyro-api/) | 1.0.0 | Klyro contributors | 19.9 kB | Klyro API resources, pagination, and OpenAPI 3.x documentation |
+| 2026-12-08 03:06:57 | [klyro-vite](https://pypi.org/project/klyro-vite/) | 1.0.0 | Klyro contributors | 8.4 kB | Optional Vite manifest, development server, HMR, and asset helpers for Klyro |
+| 2026-12-08 03:11:34 | [mfwsi](https://pypi.org/project/mfwsi/) | 0.1.1.dev1 | Leyang Liu | 200.3 kB | Multi-Fidelity Water System Integration framework |
+| 2026-12-08 03:11:42 | [livekit-plugins-harmochrono](https://pypi.org/project/livekit-plugins-harmochrono/) | 1.0.0 | HarmoChrono Contributors | 19.3 kB | Self-hosted 48 kHz real-time Voice Isolation & Background Voice Cancellation (B… |
+| 2026-12-08 03:14:31 | [neo4j-kg-mcp](https://pypi.org/project/neo4j-kg-mcp/) | 0.2.0 | happy-momo | 121.3 kB | Zero-LLM-config Neo4j MCP server: Agent-driven knowledge graph extraction into… |
+| 2026-12-08 03:15:08 | [wtoml](https://pypi.org/project/wtoml/) | 0.1.0 | windlx <1418043337@qq.com> | 1.2 MB | Enhanced single-file TOML parser and serializer powered by Rust and Python |

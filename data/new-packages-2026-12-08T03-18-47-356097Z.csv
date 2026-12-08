@@ -1,0 +1,33 @@
+created_at,package,version,author,license,size,summary
+2026-12-08T02:21:48Z,deeptrail,0.1.0,,MIT,23159,Python SDK and CLI for the DeepTrail investigation API
+2026-12-08T02:22:39Z,siterecer,1.0.1rc2,,,101278,SiteRECer enzyme functional-site prediction command line tool
+2026-12-08T02:22:42Z,starlette-native-compression,0.1.1,Michael Feil,MIT,7205859,Async ASGI request decompression and response compression using Rust
+2026-12-08T02:30:06Z,docket-osint,2.0.1,Docket contributors,MIT,10396158,Local-first OSINT workspace with a web dashboard and an MCP server for AI agents
+2026-12-08T02:32:26Z,dex-model,0.1.0,,Apache-2.0,15564,"The model that dex runs, a fine-tuned Qwen2.5-Coder-0.5B GGUF."
+2026-12-08T02:37:39Z,gideon-kb,0.5.0,,Apache-2.0,99419,Local MCP server that keeps a markdown knowledge base consistent with an explicit schema.
+2026-12-08T02:38:53Z,aiquants-google-apis,0.1.0,fehde-k,MIT,16597,"Google API helpers for Python applications that pass their own credentials and paths: Sheets (reads, row-aware writes, range protection), Drive (a file kept by name in a folder, every revision kept),…"
+2026-12-08T02:38:55Z,phone-pilot-mcp,0.19.0,,MIT,46675,Let Claude and other AI agents drive and test apps on an Android phone through the Phone Pilot app (MCP server + CLI).
+2026-12-08T02:42:29Z,cloudrepo-inspect,0.3.0,,,165359,"See what your Nexus 3, Nexus 2 or Artifactory fetched from public registries: each version checked on your machine against OSV.dev's public malicious-package and advisory lists, and how new it was wh…"
+2026-12-08T02:44:02Z,amber-sandbox,0.2.0,Summation AI <hello@agent.cloud>,MIT,231303,Persistent connection-pooled Python SDK for Amber Firecracker microVM sandboxes
+2026-12-08T02:45:46Z,hobby-healing-mood,1.0.1,hobby-healing-mood,MIT,23745,兴趣疗愈 Agent：情绪感知 + 兴趣陪伴双智能体，借助爱好转移低落情绪
+2026-12-08T02:46:23Z,impulsewatch,1.0.0,"""Practical Objects, LLC dba Impulse Hosting"" <support@impulsehosting.com>",MIT,12887,"Official zero-dependency Python 3.9+ SDK for ImpulseWatch uptime monitoring, cron heartbeats, maintenance windows, and signed webhooks."
+2026-12-08T02:47:18Z,pulumiv2,1.0.0,,,117994,Unofficial Pulumi learning reference with optional encrypted study material
+2026-12-08T02:47:25Z,hera-extensions,1.0.0,Christopher Flynn <crf204@gmail.com>,MIT,111824,"Workflow execution, offline validation, Helm templating, cron schedules, and Argo template tags for Hera."
+2026-12-08T02:49:19Z,popcornnn-wechat-mcp,0.4.1,WeChat MCP Contributors,GPL-3.0-or-later,981370,"Unified macOS WeChat MCP server, database decryptor, and history service"
+2026-12-08T02:51:34Z,md-curation,0.1.1,Sanskrit programmers,MIT,334429,"Markdown curation toolkit: frontmatter, sections, details blocks, footnotes, includes, and library transforms."
+2026-12-08T02:52:52Z,lostwave,0.2.0,pul1otbabuli,MIT,159227,"Procedural horror/atmospheric game audio in pure Python: SFX presets and generative music with stems and seamless loops (numpy + scipy, 48 kHz WAV)."
+2026-12-08T02:53:07Z,qsql-db,0.13.0,,Apache-2.0,18679903,"Qsql: an embedded database for AI retrieval. Tables, full text (BM25) and vectors in one file and one transaction"
+2026-12-08T02:54:47Z,romance-mood-tune,1.0.1,romance-mood-tune,MIT,24798,基于 ACPs-SDK 的亲密关系情绪双智能体：MoodSenseAgent 捕捉情侣误会/失落/吃醋等微妙情绪并持续反馈情绪强弱，CompanionAgent 同步接收后梳理真实诉求、给出温柔表达建议，避免冷战与口是心非
+2026-12-08T02:58:47Z,stop-authority,0.1.0,Myles Saulibio,MIT,61367,"Who can stop your AI agent, and did it actually stop? Post-stop audit, fail-closed guard, blast radius scan."
+2026-12-08T02:59:24Z,sutest-bot,0.1.1,g0GobliN,"MIT License Copyright (c) 2026 g0GobliN Permission is hereby granted, free of charge, to any person…",781754,"An independent, local-first AI code reviewer that monitors your projects, reviews pull requests, and triages issues."
+2026-12-08T03:03:30Z,ecoflux-cli,0.2.0,,MIT OR Apache-2.0,18294604,"Landscape connectivity as current in a killed electrical network, solved on the GPU"
+2026-12-08T03:04:34Z,ecoflux-experiments,0.1.0,,PolyForm-Noncommercial-1.0.0,97281,"Numerical experiments for ecoflux: the killed electrical network against EcoScape, Omniscape, eBird and the BBS"
+2026-12-08T03:05:51Z,harmochrono,1.0.0,HarmoChrono Contributors,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",120079,"48 kHz real-time streaming Voice Isolator (<9 ms on CPU, zero PyTorch, pure Opset-17 ONNX)"
+2026-12-08T03:06:22Z,klyro-security,1.0.0,Klyro contributors,MIT,60446,"Klyro authentication, authorization, sessions, and web security"
+2026-12-08T03:06:36Z,klyro-view,1.0.0,Klyro contributors,MIT,30443,"Klyro Jinja2 view engine, HTML responses, static assets, forms, and error pages"
+2026-12-08T03:06:46Z,klyro-api,1.0.0,Klyro contributors,MIT,19925,"Klyro API resources, pagination, and OpenAPI 3.x documentation"
+2026-12-08T03:06:57Z,klyro-vite,1.0.0,Klyro contributors,MIT,8374,"Optional Vite manifest, development server, HMR, and asset helpers for Klyro"
+2026-12-08T03:11:34Z,mfwsi,0.1.1.dev1,Leyang Liu,MIT,200332,Multi-Fidelity Water System Integration framework
+2026-12-08T03:11:42Z,livekit-plugins-harmochrono,1.0.0,HarmoChrono Contributors,Apache-2.0,19283,"Self-hosted 48 kHz real-time Voice Isolation & Background Voice Cancellation (BVC) plugin for LiveKit Agents powered by HarmoChrono (<9 ms CPU, zero cloud fees)"
+2026-12-08T03:14:31Z,neo4j-kg-mcp,0.2.0,happy-momo,MIT,121256,Zero-LLM-config Neo4j MCP server: Agent-driven knowledge graph extraction into Neo4j. No API keys — your agent is the engine.
+2026-12-08T03:15:08Z,wtoml,0.1.0,windlx <1418043337@qq.com>,,1180485,Enhanced single-file TOML parser and serializer powered by Rust and Python
