@@ -1,0 +1,59 @@
+created_at,package,version,author,license,size,summary
+2026-12-08T20:19:44Z,thresy,0.1.0,,MIT,942458,Self-hosted running coach: Garmin data in Postgres plus a coding agent that answers chat messages.
+2026-12-08T20:20:48Z,ambx,0.2.0,,AGPL-3.0-only,112134,Framework para avaliação da acessibilidade urbana sob perturbações ambientais
+2026-12-08T20:22:15Z,linkml-data-synth,0.1.0rc1,Corey Cox <corey@tislab.org>,MIT,214439,"Aggregate-only profiles of LinkML-mapped data, and synthetic data drawn from them"
+2026-12-08T20:22:40Z,apiverket,0.1.0,"""Apiverket (Cuon Aktiebolag)"" <hello@apiverket.se>",MIT,16120,"Official zero-dependency Python client for Apiverket — unified JSON REST API for 46 Swedish government agencies (Bolagsverket, SCB, SMHI, Trafikverket, Riksdagen, Riksbanken, Skatteverket, Lantmäteri…"
+2026-12-08T20:22:44Z,framesib,0.10.2,,MIT,1449953,"Configurable, timestamp-aware video similarity with pluggable models"
+2026-12-08T20:22:44Z,tiled-geoparquet,0.2.0,,MIT,315556,Write and validate Tiled GeoParquet files: GeoParquet with per-zoom overview columns and a spatial page index
+2026-12-08T20:24:10Z,dashsmith,0.8.0,becomedatadriven,Apache-2.0,459184,"Dashboards as code that your coding agent writes: SQL and one HTML page per dashboard, refreshed on a schedule."
+2026-12-08T20:24:31Z,pulsi-guard,1.0.0,,MIT,5059,"Verify that a request to your API came through Pulsi (signed, not replayed). Zero dependencies."
+2026-12-08T20:25:16Z,fetchloom,0.1.0,Nikhil Y N,Apache-2.0,53637539,put the exact data a project needs onto any machine with one command
+2026-12-08T20:26:10Z,doxtr-epub-layout-grid,0.1.0,Jens Frey <jens.frey@coffeecrew.org>,,12480,GridCN-inspired futuristic tactical HUD EPUB3 layout theme for Sphinx and Doxtr
+2026-12-08T20:26:10Z,doxtr-html-layout-grid,0.1.0,Jens Frey <jens.frey@coffeecrew.org>,MIT,114688,GridCN-inspired futuristic HUD HTML layout for Sphinx and Doxtr with Light Cycle Easter egg
+2026-12-08T20:26:13Z,doxtr-pdf-layout-grid,0.1.0,Jens Frey <jens.frey@coffeecrew.org>,,24372,GridCN-inspired futuristic tactical HUD Sphinx PDF layout engine built on doxtr-pdf-layout-core
+2026-12-08T20:26:22Z,pingg,0.1.0,,,19018,A terminal multi-client broadcast chat with colored usernames and join/leave notices
+2026-12-08T20:28:14Z,boldtailor,0.2.0,,MIT,516620,Optimized first-level fMRI modeling
+2026-12-08T20:29:09Z,house-legis-replication,0.1.0,,,67004,Tools for collecting and reproducing Philippine House LEGIS records
+2026-12-08T20:31:59Z,ASS-SDK,0.0.1,Abazis Artificery LLC <matthew@abazis.com>,MIT,4595,Python based SDK for interacting with the Automation Simplification System
+2026-12-08T20:32:40Z,honeyjar,1.0.0,Leah Weldon,MIT,262344,"Local-first scanner, hardener and tripwire for plaintext developer credentials."
+2026-12-08T20:33:02Z,liv-slides,0.2.0,Ruidong Chen,MIT,16856700,Linked Interactive Visuals — local-first interactive HTML presentations and live browser editor.
+2026-12-08T20:33:58Z,ultima-scraper-webui-server,10.0.0,UltimaHoarder <1285176+UltimaHoarder@users.noreply.github.com>,AGPL-3.0-or-later,1738977,Serves the UltimaScraper WebUI and connects it to one or more backends.
+2026-12-08T20:36:25Z,symmetrybind,0.3.0,Matthew Andres Moreno <m.more500@gmail.com>,GPL-2.0-or-later,12791755,"Python bindings for the C++ core of symmetry, the R package of tests for the symmetry of data, without R."
+2026-12-08T20:36:38Z,aioemail,0.5.4,Shayan Rahmani Gheli,MIT,44836,A librrary for mange emails
+2026-12-08T20:37:50Z,sigmutsel,0.2.0,Jorge Alfaro-Murillo <jorge.alfaro@ucr.ac.cr>,MIT,2981798,Signature based mutation rate estimation and selection inference in cancer
+2026-12-08T20:38:33Z,mcp-paperless,1.1.0,NamerekT,MIT,94159,"MCP server for Paperless-ngx: search, read, download, tag and upload documents"
+2026-12-08T20:38:47Z,sigmutselcovs,0.2.1,Jorge Alfaro-Murillo <jorge.alfaro@ucr.ac.cr>,MIT,365645,Covariate matrix builders for sigmutsel
+2026-12-08T20:38:59Z,aiopbs,0.1.0,cyberjunky <ron@cyberjunky.nl>,MIT,43694,Asyncio client for Proxmox Backup Server: back up and restore streams with the PBS backup protocol
+2026-12-08T20:40:14Z,taudb,0.1.0,,Apache-2.0,895751,Python bindings to embed the Tau bitemporal time-series engine.
+2026-12-08T20:41:10Z,cloudhpc,0.1.0,CFD FEA SERVICE SRL <support@cloudhpc.cloud>,MIT,69765,"Python SDK for the cloudHPC API: upload cases, launch and monitor simulations, download results"
+2026-12-08T20:44:13Z,prime-u-cash,0.1.0,U.CASH,MIT,19571,"prime.u.cash agent SDK - member-consented champion play for AI agents (link, act, explore, games, pvp, tournaments, quests, studio, inventions) + an optional MCP server"
+2026-12-08T20:44:33Z,ztlens,0.2.0,Bukunmi Ofili,Apache-2.0,63254,"Zero Trust analysis of AWS IAM, Kubernetes RBAC and public vulnerability data (CISA KEV, FIRST EPSS, NVD), mapped to NIST SP 800-207."
+2026-12-08T20:46:19Z,workbridge-cli,0.1.0a2,,Apache-2.0,44705,Local-first migration behaviour verification
+2026-12-08T20:48:35Z,mypy-boto3-startups,1.44.21,Vlad Emelianov <vlad.emelianov.nz@gmail.com>,MIT,33758,Type annotations for boto3 Startups 1.44.21 service generated with mypy-boto3-builder 8.12.0
+2026-12-08T20:48:49Z,varsityapex,0.1.0,,"MIT License Copyright (c) 2026 VarsityApex contributors Permission is hereby granted, free of charg…",103928,Recover and inspect structured sports results
+2026-12-08T20:48:54Z,agent-sra,0.1.0,,MIT,404953,"Agent-first, domain-agnostic CLI for exploring NCBI BioProject, BioSample, and SRA metadata."
+2026-12-08T20:49:22Z,doxtr-theme-grid,0.1.0,Jens Frey,,2240431,"The GridCN-inspired neon orange & cool cyan-blue brand theme for Doxtr across HTML, EPUB3, and LuaLaTeX PDF."
+2026-12-08T20:52:30Z,project-seven-transactions,0.1.0,,"MIT License Copyright (c) 2026 Project Seven contributors Permission is hereby granted, free of cha…",33141,Durable transaction lifecycle and attributable receipts across organizations
+2026-12-08T20:53:06Z,hamgeo,0.0.0,Richard M1HAX <mail@hamgeo.net>,GPL-3.0-only,2837,"Name reserved for hamgeo, which resolves amateur radio references to coordinates. First release to follow."
+2026-12-08T20:56:00Z,arc-failure-hook,0.1.2,ARC Open Governance,Apache-2.0,138857,"File consequential tool failures at the ARC self-filing door, automatically, from inside the failure path; receive the register's rules for that failure family in return."
+2026-12-08T20:56:37Z,arc-values,1.0.1,ARC Open Governance,MIT,258020,"Open Alignment Values: the public, evidence-backed registry of ARC Values for agents, as data plus a digest-verifying loader."
+2026-12-08T20:56:59Z,oata,0.1.0a1,Kashish Kanojia <kashish.kanojia@owasp.org>,Apache-2.0,93912,OWASP Agentic Threat Auditor (OATA) - Dynamic Penetration Testing & Excessive Agency Auditing Toolkit for Multi-Hop AI Agents
+2026-12-08T20:57:03Z,arc-integrations,0.1.1,,,22565,ARC inside the frameworks agents are built with: Failure Hook adapters and take_value tools for LangChain and CrewAI.
+2026-12-08T20:57:12Z,doubler,0.3.0,Daniel Sandner <news@sandner.art>,Apache-2.0,333696,"Small, measured doubles of diffusion and language models: same code paths, same layouts, a fidelity report."
+2026-12-08T20:58:26Z,pqmail,0.1.0,,MIT,20493,"Post-quantum encrypted, signed text messages that travel over ordinary email (ML-KEM-768 + X25519, ML-DSA-65 + Ed25519)."
+2026-12-08T20:58:55Z,querydiff,0.1.0,Basha Shaik,MIT,75316,"SQL query regression tester: run the same queries on a baseline and a candidate database and report changed rows, values and schema."
+2026-12-08T20:59:01Z,schain-validator,0.1.2,Mohttashim Zayeem Chekan,MIT,75451,"sellers.json + SupplyChain (schain) validator: validates sellers.json against the IAB spec, parses an OpenRTB schain from a bid request or URL parameter, walks every node against sellers.json and ads…"
+2026-12-08T20:59:04Z,openads-gam,0.2.0,Mohttashim Zayeem Chekan,MIT,142548,"OpenAds GAM — an MCP server for end-to-end Google Ad Manager ad ops: reporting, orders and line items, trafficking QA, pacing, yield and demand analysis."
+2026-12-08T20:59:07Z,openads-springserve,0.1.2,Mohttashim Zayeem Chekan,MIT,75218,"OpenAds SpringServe — an MCP server for SpringServe video and CTV ad ops: reporting, waterfalls, partner scorecards, pod health, VAST errors and revenue drops."
+2026-12-08T20:59:11Z,openads-buyside,0.1.2,Mohttashim Zayeem Chekan,MIT,83148,"OpenAds Buy Side — an MCP server for programmatic buyers: supply path audits, DSP campaign health, cross-side deal debugging and Google Ads waste, with a publisher's eye."
+2026-12-08T21:02:56Z,yaakov-belch-sprites-pypi-registry,0.1.0,Yaakov Belch,MIT,19921,"A small PyPI-compatible package registry (Simple Repository API, uploads from `uv publish`), built to run as a Sprite Service."
+2026-12-08T21:04:23Z,phone-share,1.0.0,Abdulrahman Hamad,MIT,84016,"Share your phone's files over Wi-Fi with a beautiful web UI: stream videos, browse photos, download ZIPs, upload back. One file, no dependencies."
+2026-12-08T21:08:45Z,langchain-h-rots,0.1.0,H-ROTS contributors,Apache-2.0,19805,H-ROTS semantic HTML table preprocessing for LangChain
+2026-12-08T21:09:51Z,arc56-generated-nickt-28a5910e,1.2.2026072010,nickthelegend,,57507,Generated ARC-56 Algorand smart-contract clients for nickthelegend/puya-algo-ts-smartcontracts.
+2026-12-08T21:10:55Z,arc56-generated-nickt-52ac12d2,1.2.2026072010,nickthelegend,,115926,Generated ARC-56 Algorand smart-contract clients for nickthelegend/sakhi-lend-contracts.
+2026-12-08T21:11:19Z,forest-fire-analysis,1.0.0,,,33003,Explore forest fire data and evaluate burned-area prediction models.
+2026-12-08T21:11:51Z,axyndra-opt,0.1.2,Christopher Aleman <chris@axyndra-research.org>,MIT,296273,Structure-first GPU+Exact hybrid combinatorial optimization (NVRTC CUDA + HiGHS/CP-SAT + exact verification + local MCP server)
+2026-12-08T21:12:00Z,arc56-generated-nickt-02176677,1.2.2026072010,nickthelegend,,34341,Generated ARC-56 Algorand smart-contract clients for nickthelegend/zk-digi.
+2026-12-08T21:12:13Z,tyran,0.1.3,Justin Joyce,,2107186,"A linear-time, byte-oriented regex engine with RE2 syntax and RE2 answers."
+2026-12-08T21:13:04Z,arc56-generated-nikhi-b2c2c53c,1.2.2026072010,nikhil-r0,,12640,Generated ARC-56 Algorand smart-contract clients for nikhil-r0/checklist.
+2026-12-08T21:15:42Z,orion-macos,0.1.0,Srinivasa,,49254,A macOS automation assistant with terminal commands and AI screen control.

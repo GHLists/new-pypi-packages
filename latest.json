@@ -1,20 +1,34 @@
 {
   "list": {
-    "count": 63,
-    "from": "2026-12-08T19:18:36.702502Z",
-    "path": "data/new-packages-2026-12-08T20-20-46-062917Z.csv",
-    "to": "2026-12-08T20:20:46.062917Z"
+    "count": 58,
+    "from": "2026-12-08T20:20:46.062917Z",
+    "path": "data/new-packages-2026-12-08T21-18-40-21946Z.csv",
+    "to": "2026-12-08T21:18:40.21946Z"
   },
   "pending": [
     {
       "attempts": 1,
+      "created_at": "2026-12-08T21:17:42Z",
+      "package": "caseback",
+      "since": "2026-12-08T20:20:46.062917Z",
+      "version": "0.1.0"
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-08T21:15:47Z",
+      "package": "conjoin-cloud",
+      "since": "2026-12-08T20:20:46.062917Z",
+      "version": null
+    },
+    {
+      "attempts": 2,
       "created_at": "2026-12-08T19:39:13Z",
       "package": "crusoe-post-training",
       "since": "2026-12-08T19:18:36.702502Z",
       "version": null
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-08T19:47:05Z",
       "package": "mirabase-openai-agents",
       "since": "2026-12-08T19:18:36.702502Z",
@@ -22,13 +36,13 @@
     },
     {
       "attempts": 1,
-      "created_at": "2026-12-08T20:19:44Z",
-      "package": "thresy",
-      "since": "2026-12-08T19:18:36.702502Z",
-      "version": "0.1.0"
+      "created_at": "2026-12-08T21:18:36Z",
+      "package": "studyatrium-cli",
+      "since": "2026-12-08T20:20:46.062917Z",
+      "version": null
     }
   ],
-  "serial": 44797429,
+  "serial": 44799798,
   "source_truncated": false,
-  "window": "2026-12-08T20:20:46.062917Z"
+  "window": "2026-12-08T21:18:40.21946Z"
 }
