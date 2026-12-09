@@ -1,0 +1,52 @@
+created_at,package,version,author,license,size,summary
+2026-12-09T10:19:16Z,papilio-tools-wings,0.1.0,,MIT,19519,Private native query kernels for Papilio Tools Wings
+2026-12-09T10:21:45Z,cbws-grpc,0.162.0,CBWS <cbws@cbws.xyz>,Apache-2.0,366467,Generated gRPC client libraries for CBWS
+2026-12-09T10:21:47Z,tracerag,0.1.0,Tale,MIT,365033,"traceRag: retrieval, answer, evaluation, autopilot"
+2026-12-09T10:22:10Z,repowright,0.2.0,DevBrightly,"MIT License Copyright (c) 2026 DevBrightly Permission is hereby granted, free of charge, to any per…",92756,"Find, open, ship, and publish local projects without remembering their paths."
+2026-12-09T10:23:41Z,papilio-tools-numeric,0.1.0,,MIT AND BSD-3-Clause AND BSD-3-Clause-Attribution,7783674,Private native kernels used by Papilio Tools Numeric
+2026-12-09T10:25:05Z,instapods,0.1.0,InstaPods,MIT,8507,The InstaPods CLI via pipx/uvx: deploy apps to InstaPods (https://instapods.com). Downloads the official checksummed binary on first run.
+2026-12-09T10:25:07Z,receiptbench,0.0.1,Random Llama Software,,2165,Placeholder. ReceiptBench is an independently verified local LLM inference benchmark. Install the CLI from https://github.com/receiptbench/receiptbench until the first real release.
+2026-12-09T10:28:55Z,atomforge-builtins,0.2.0,Mads-Peter,Apache-2.0,55145,Built-in tasks and models for atomforge.
+2026-12-09T10:28:55Z,cbws-sdk,1.1.5,CBWS <cbws@cbws.xyz>,Apache-2.0,65520,CBWS SDK for Python
+2026-12-09T10:28:55Z,pdfflyover,0.1.2,jiang-dev,MIT,49272,"Turn a PDF canvas into a zooming, rotating presentation in a single HTML file (built with Claude)"
+2026-12-09T10:31:05Z,livekit-plugins-fsmn-vad,1.9.1,,,3218288,Local FunASR FSMN VAD for LiveKit Agents
+2026-12-09T10:32:16Z,deltadiff,0.1.0a2,Yury Cavalcante,Apache-2.0,47971,"Exact keyed diff of CSV and Parquet datasets: inserted, removed and changed rows, with typed JSON and Parquet reports"
+2026-12-09T10:34:48Z,atomforge-testing,0.2.0,Mads-Peter,Apache-2.0,56042,Shared pytest contracts for AtomForge plugin packages
+2026-12-09T10:35:07Z,svetoch,0.1.0,Oleg Yuryevich Kirichenko,Apache-2.0,1059467,Optical neural computation on a commodity smartphone: OLED screen + mirror + front camera (100+ experiments + NumPy simulations)
+2026-12-09T10:36:28Z,universal-brain,0.1.1,Meta FAIR Brain & AI team,MIT,197833,"Universal Brain Model: one foundation model for EEG, MEG, iEEG, fMRI and fNIRS recordings"
+2026-12-09T10:37:16Z,atk4j,0.1.2,Yuanzhen Zhou,Apache-2.0,6071,ATK4J: AI Development ToolKit for Joe.
+2026-12-09T10:37:41Z,atomfg,0.2.0,Mads-Peter,Apache-2.0,80885,Environment isolation and reproducibility for atomistic simulations.
+2026-12-09T10:42:15Z,evidence-chain-log,0.2.0,Zongyuan,Apache-2.0,25358,"Append-only evidence chain log: tamper-evident records, one-command third-party verification, external timestamp anchoring."
+2026-12-09T10:42:51Z,nyvods,0.1.0,,,5764,Unified Python data science toolkit
+2026-12-09T10:43:28Z,zcli-vsphere,0.3.24,Timo Sugliani,MIT,3939587,An opinionated CLI and TUI for everyday vSphere operations
+2026-12-09T10:44:26Z,svg-hush,0.1.0,,MIT,6650181,"Make untrusted SVG files safe to host: strips scripts, event handlers, external references and other abusable features. Python bindings for Cloudflare's svg-hush."
+2026-12-09T10:47:42Z,sproutsdata,0.0.1,SproutsData <support@sprouts.ai>,"MIT License Copyright (c) 2026 Sprouts Inc. Permission is hereby granted, free of charge, to any pe…",434658,Official Python client for the SproutsData API
+2026-12-09T10:47:46Z,fastapi-production-guard,0.1.0,Roberto Capobianco,MIT,149933,"Three executed checks for FastAPI apps: resource ownership (IDOR), webhook idempotency and credit-consumption races."
+2026-12-09T10:48:26Z,magni-profiler,0.2.8,,Proprietary,247311,"MASS profiler: reads your model server's own metrics (by default no proxy, nothing in the request path; opt-in relay mode for robot calls) and shows what to change"
+2026-12-09T10:52:42Z,sklens-engine,0.1.0,,MIT,20800,The sklens pipeline engine: turns a pipeline spec into scikit-learn and runs it
+2026-12-09T10:52:43Z,sklens-notebook,0.1.0,,MIT,319510,The sklens pipeline editor as a Jupyter widget
+2026-12-09T10:52:44Z,sklens-spec,0.1.0,,MIT,7701,"The sklens pipeline spec: the models for a pipeline, a split and a run's result"
+2026-12-09T10:53:09Z,civilbench,0.1.0,,MIT,115333,Open benchmark suite of public datasets for machine learning in civil engineering
+2026-12-09T10:53:28Z,tracksec-local,0.5.0,,LicenseRef-TrackSec-Free-Use,678195,"Track's local rules for the track command (tracksec[local]): free to use, not open source"
+2026-12-09T10:54:14Z,pytoolkit-cli,1.2.0,MehrbodDev,MIT,39537,"A standard-library-only terminal utility suite for files, text, data, and calculations."
+2026-12-09T10:54:29Z,ollama-speedtest,0.1.0,,MIT,51003,"Measure basic Ollama model latency metrics, including time to first token."
+2026-12-09T10:54:33Z,maskmydocs,0.9.0,MaskMyDocs contributors,MIT,177509,"Offline-first PII detection, document sanitization and privacy verification toolkit"
+2026-12-09T10:55:52Z,yolosight,0.3.0,,MIT,88492,"YoloSight SDK for Python: see the errors, requests and logs of your app."
+2026-12-09T10:55:54Z,pubinfo-runtime,1.18.6,,,235549,独立 Agent 执行服务、SDK 与协议
+2026-12-09T10:56:01Z,pubinfo-knowledge-nodes,0.2.0,,,10562,由知识库提供给 Workflow 的检索和索引节点
+2026-12-09T10:56:25Z,pubinfo-workflow-server,0.3.8,,,4712871,Workflow 的 Flask API、后台任务和本机编辑器入口
+2026-12-09T10:57:11Z,PulseSearchAOKI,0.3.0,,,86539,Python-configured Aoki pulse search with a two-file search API
+2026-12-09T10:59:46Z,smartllm-sdk,0.1.0,,MIT,43430,Python client and CLI for the SmartLLM management API
+2026-12-09T11:01:19Z,shopee-fcst-eval,0.0.0,sc,BSD License,2420,A small example package
+2026-12-09T11:01:48Z,clipit-app,0.0.1,StreamMoment,MIT,1923,ClipIt: clip long streams into shorts on your computer. The app moves to this name with version 0.3.0; until then install smtv.
+2026-12-09T11:01:49Z,clipit-core,0.0.1,StreamMoment,MIT,1860,Core of ClipIt (moves here from smtv-core with version 0.3.0).
+2026-12-09T11:02:21Z,margin-of-safety-mcp,0.1.4,,MIT,2912758,"Verified fundamentals, valuation math and filing evidence for value investors: SEC, FRED and market data, point-in-time, every number traceable to its source. Research tool, no buy or sell signals."
+2026-12-09T11:02:24Z,ofxstatement-bbva-2,0.5.0,"Marco Trevisan <mail@3v1n0.net>, Alfystar <alfanoing@gmail.com>",GPLv3,50858,BBVA plugin for ofxstatement with multi-language support (Italian/Spanish)
+2026-12-09T11:02:30Z,savingstracker,0.1.0,,Apache-2.0,249582,"Personal finance tracker with FinTS bank sync, rule-based classification, custom KPIs, and savings projections"
+2026-12-09T11:03:51Z,kuc,2.28,Michel F. NGUINDJEL,Apache-2.0,291607,"KuC (Kernel Unified Compiler) : un langage de noyaux de calcul parallele, en Python pur, sans dependance. Emulateur, C (OpenMP) et OpenCL."
+2026-12-09T11:09:58Z,anchras,0.1.0,Anchras <engineering@anchras.com>,Apache-2.0,30913,Official Anchras SDK — typed client for the SandboxService with an ergonomic sandbox wrapper.
+2026-12-09T11:12:37Z,vps-check-mcp,0.1.0,Rackfjell <desk@rackfjell.com>,MIT,9813,"MCP server that measures VPS throttling in numbers: CPU steal, disk decay across three runs, virtualization type, and a ticket-ready verdict."
+2026-12-09T11:14:34Z,canvasresults,0.0.1,Jason But <jbut@swin.edu.au>,MIT,27598,Pending
+2026-12-09T11:15:33Z,laptop-valuation-tr,1.0.0,Laptop Alan Yerler <info@laptopalanyer.com>,MIT,5174,"2026 Second-Hand Laptop, Apple MacBook (M1-M4) and RTX Gaming Notebook Valuation Engine for Turkey (Istanbul)"
+2026-12-09T11:16:03Z,mediaguru,0.1.1,Jorge Albuquerque,,175492,A single lightweight Python package that publishes to X (twitter) and LinkedIn.
+2026-12-09T11:16:19Z,asciify-engine,4.41.0,ayangabryl,MIT,1524966,"Pixels to ASCII, braille and block characters (text, ANSI, SVG, HTML), and text diagrams that line up: a pure-Python port of the asciify-engine npm package, character for character."
