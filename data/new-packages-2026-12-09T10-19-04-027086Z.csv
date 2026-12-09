@@ -1,0 +1,45 @@
+created_at,package,version,author,license,size,summary
+2026-12-09T09:19:11Z,prefect-django,0.4.1,James Ford,MIT,150370,A package to better integrate Prefect into your Django project.
+2026-12-09T09:20:18Z,tinlab-trust-gate,0.1.0,TinLab Contributors,MIT,62062,Zero-dependency pure-stdlib Ed25519 + RFC 8785 JCS attestation verifier and fail-closed Trust Gate for TinLab
+2026-12-09T09:21:01Z,tinlab,0.1.0,TinLab Contributors,MIT,15343,Official Python SDK for TinLab (tinlab.dev): pure-stdlib HTTP client and Ed25519/JCS Trust Gate verifier
+2026-12-09T09:21:24Z,bkm-llm-sdk,0.2.4,TencentBlueKing <contactus_bk@tencent.com>,MIT,69443,BlueKing Monitor Python SDK for LLM & Agent observability based on LoongSuite OpenTelemetry.
+2026-12-09T09:22:00Z,grounded-agency,0.2.0,Grounded Agency Team,Apache-2.0,10265459,Claude Agent SDK integration for Grounded Agency capability standard
+2026-12-09T09:22:25Z,codexmr,1.0.0,,,90188756,通过 Magpie 使用全局 Codex
+2026-12-09T09:22:51Z,forgeloop-ai,0.7.1,,,609537,"ForgeLoop: AI project management harness for Claude Code, Codex and other coding agents"
+2026-12-09T09:24:32Z,nrcats,2026.0.0,Prayush Kumar <prayush.kumar@gmail.com>,GPL,3481256,A collection of tools to interface with Numerical Relativity waveform catalogs
+2026-12-09T09:27:48Z,staff-shift,1.0.1,staff-shift,MIT,16029,客流预估与排班双 Agent：客流 Agent 根据历史客流与节假日预估每日忙闲时段；排班 Agent 结合员工休息申请与技能岗位排布早晚班，保证高峰人手充足、避开空档、自动检查冲突并输出可调整排班表。
+2026-12-09T09:31:20Z,smoluaparser,1.0.0,,MIT,41980,"Very fast user-agent parser: OS name/version, device model, app name/version"
+2026-12-09T09:33:24Z,authsomehq-sdk,0.5.1,Authsome,Apache-2.0,332823,Authsome OpenAPI client and FieldGuard (field-level permissions) SDK for Python
+2026-12-09T09:33:27Z,authsomehq-fastapi,0.5.1,Authsome,Apache-2.0,24748,"FastAPI adapter for the Authsome org-level permission model (PermissionContext dependency, error handlers); no permission logic of its own"
+2026-12-09T09:36:05Z,satzbau,0.0.1.dev1,Leif Markthaler,Apache-2.0,11487,Traceable agentic writing
+2026-12-09T09:36:29Z,flagvane,0.1.0,,Apache-2.0,70844,Python SDK for Flagvane feature flags and experiments.
+2026-12-09T09:36:43Z,eqasim-person-clustering,0.1.0,Yoann Chiche <yoann.chiche@minesparis.psl.eu>,MIT,28370,Cluster synthetic population from eqasim simulations.
+2026-12-09T09:37:47Z,adk-ifc-guard,0.5.2,Nikhil Bharti,MIT,131304,"Zero-dependency deterministic Information-Flow Control (IFC) taint-tracking plugin for Google ADK (google/adk-python), AgentTool sub-agent handoffs, and Google Antigravity CLI (agy)."
+2026-12-09T09:38:09Z,fhir-resource-access-control-manager,0.1.0,fracm contributors,Apache-2.0,900108,"A Python toolkit implementing HL7 SMART App Launch (authorization server, scopes, resource-server guard) for FHIR servers."
+2026-12-09T09:39:17Z,honestdiff,0.1.0,Zico Zhou,MIT,211665,"Catch AI coding agents silently weakening tests in git diffs, and replay real bugfix commits with hidden holdout tests."
+2026-12-09T09:39:19Z,llm-fallback-router,1.0.2,PhoenixErebus,"MIT License Copyright (c) 2026 PhoenixErebus Permission is hereby granted, free of charge, to any p…",62051,"Zero-dependency Python LLM router, local OpenAI proxy with live dashboard, 16 provider presets, Anthropic adapter, and SQLite persistence."
+2026-12-09T09:39:54Z,flexihaz,0.2.0,"Asaf Ben Arie, Gal Zwaygel, Matan Bar Tov, Malka Gorfine",MIT,83754,Partially linear and fully nonparametric neural hazard models for survival analysis
+2026-12-09T09:42:11Z,enigmabrowser,0.1.0,EnigmaProxy,Apache-2.0,233637,EnigmaBrowser by EnigmaProxy: privacy-focused Chromium automation SDK and CLI
+2026-12-09T09:42:56Z,sourceaware,0.1.0,sourceaware contributors,MIT,26030,"Source-aware validation, selection tests and source-calibrated conformal bounds for ML on literature-compiled materials databases"
+2026-12-09T09:44:53Z,langchain-skewtape,0.1.0,,MIT,267835,A LangChain tool that backtests across venues on a dated skewtape sample
+2026-12-09T09:45:59Z,easprobe,0.1.0,EASProbe contributors,MIT,286805,"Exchange ActiveSync (EAS) protocol inspection, WBXML codec and connectivity assessment tool for authorized testing"
+2026-12-09T09:49:26Z,livekit-plugins-firered-vad,1.9.1,,,4261488,Local FireRed Stream-VAD for LiveKit Agents
+2026-12-09T09:50:02Z,crowdbar,0.1.0,Crowdbar contributors,MIT,12571,Accurate progress bars from crowdsourced phase timings (headless client for the Crowdbar API)
+2026-12-09T09:51:47Z,wagtail-paymos,1.0.0,Paymos Labs <support@paymos.io>,MIT,90502,Official Paymos custodial crypto payment integration for Wagtail 6+ CMS
+2026-12-09T09:51:53Z,paymos-haystack,1.0.0,Paymos Labs <support@paymos.io>,MIT,78332,"Official Paymos Haystack 2.x / 3.x components and agent tools for custodial stablecoin and XAUT invoicing, balance checks, and webhook verification"
+2026-12-09T09:56:25Z,lupaxa-shamir-secret-sharing,0.1.0,The Lupaxa Project,"MIT License Copyright (c) The Lupaxa Project Permission is hereby granted, free of charge, to any p…",26500,Split a secret into shares and reconstruct it when a threshold of shares is combined.
+2026-12-09T09:56:44Z,oauth-wag,0.2.0,Abhinav Gautam,Apache-2.0,82473,Verify and sign Workload Authorization Grants (WAG): the OAuth jwt-bearer profile that gives each AI agent its own short-lived identity.
+2026-12-09T09:57:56Z,ode-lucid,0.1.0a1,Yury Cavalcante,Apache-2.0,30651,Local PDF and DOCX evidence extraction and semantic HTML
+2026-12-09T10:01:53Z,regbh-bench,0.1.0,Oleg Kirichenko <urevich55@gmail.com>,MIT,36127,"Open-source benchmark suite for regular Hayward / Kerr-Hayward black holes: curvature invariants, Hawking Page curves, gravitational-wave echo matched-filter SNR, LVK catalog horizon census, and micr…"
+2026-12-09T10:02:03Z,agentic-router-gateway,0.1.1,lhl,MIT,48889,Learning agentic router: rule + UCB + LinUCB + k-NN experts under an EXP3 meta-selector with a quality-reward flywheel. Includes a LiteLLM gateway hook.
+2026-12-09T10:03:02Z,beadview,0.1.0,Thilo Duve <duve@fias.uni-frankfurt.de>,MIT,109855,"Drawing, structure generation and ITP editing for CGSmiles coarse-grained mappings"
+2026-12-09T10:03:41Z,bindmark,0.0.3,Thor Whalen,MIT,91850,"Bind Markdown chapters and SVG figures into a book: themed self-contained HTML, a human and an agent edition from one source, a public cut that fails closed, and a figure-density lint."
+2026-12-09T10:06:32Z,a2a-haystack,0.1.0,deepset GmbH <info@deepset.ai>,Apache-2.0,71347,Haystack integration for the A2A (Agent2Agent) protocol
+2026-12-09T10:08:40Z,assistant-agent-sdk,1.1.1,,MIT,21582237,In-process Python SDK for assistant-agent's Rust core
+2026-12-09T10:10:08Z,quiresmith,0.0.3,Thor Whalen,MIT,205545,Agent primitives that set up and run research-to-publication projects in a GitHub repository.
+2026-12-09T10:10:26Z,bugbrief,0.2.0,,MIT,37745,"Turn a failing command into a redacted, paste-ready bug report."
+2026-12-09T10:11:27Z,tok-file-formats,0.0.1,Giovanni Tardini,,33911,Package to parse bank statements
+2026-12-09T10:12:28Z,lucid-docs,0.1.0a2,Yury Cavalcante,Apache-2.0,30835,Local PDF and DOCX evidence extraction and semantic HTML
+2026-12-09T10:12:42Z,laminar-bio,1.0.0,Elyas Heidari,Apache-2.0,1977350,"Tissue embedding fields for imaging-based spatial transcriptomics: one embedding per measured transcript, read out over any region at query time."
+2026-12-09T10:15:23Z,qendra-device-client,0.1.0,Qendra,MIT,172387,"Asyncio client for the Qendra Pulse, Qendra Vision and Qendra Volt devices"
+2026-12-09T10:17:09Z,nusastack,2.0.0,Ridlo Abelian <4745505+ridloabelian@users.noreply.github.com>,Apache-2.0,90661,"Zero-PyTorch Indonesian Sovereign AI SDK, OpenAI/MCP Server, Voice ASR, and Agentic RAG (NusaDoc, NusaVoice, TamengNusa, NusaRAG, NusaAgent, NusaVerif)"
