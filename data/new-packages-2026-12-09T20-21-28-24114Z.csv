@@ -1,0 +1,50 @@
+created_at,package,version,author,license,size,summary
+2026-12-09T19:20:27Z,anymol,0.1.0,Ali Zaeim <mail@alizaeim.com>,MIT,2794882,"Interactive molecular structures and trajectories, powered by Mol* and anywidget"
+2026-12-09T19:20:49Z,podcastificator,0.2.0,Marcos Farias,GPL-3.0-or-later,319127,"Podcast production tooling: transcribe, cut, order and render episodes"
+2026-12-09T19:24:06Z,plant-formats,0.3.0,The plant-formats contributors,Apache-2.0,511971,"Shared, standards-based file formats for chemical plants as code: core types, models, JSON Schema and a conformance suite"
+2026-12-09T19:24:35Z,wristmodes,0.1.0,dissentingd,MIT,130487,"Switchable setups (modes) for Garmin watches, edited on the PC. Not affiliated with Garmin."
+2026-12-09T19:28:48Z,greeting-color,1.1,,MIT,2009,"Imprime saudações coloridas no terminal em loop, com velocidade controlável pelo usuário"
+2026-12-09T19:30:35Z,perbene,0.0.1,DAHO,MIT,1817,Official Perbene package (placeholder). https://perbene.ai
+2026-12-09T19:32:10Z,lilproof-cli,0.1.32,hyperprior,MIT,64875,The lilproof command: prove Python functions in Lean 4 at build time; guide and examples for agents
+2026-12-09T19:32:25Z,sensitify,0.1.0b5,Sensitify <info@sensitifybiotech.com>,LicenseRef-Proprietary,19397462,Python SDK for Sensitify electrochemical instruments
+2026-12-09T19:34:29Z,olympicbench,1.3.0,OlympicBench contributors,Apache-2.0,35571296,OlympicBench: 3D full-body humanoid physics benchmark for coding agents (MuJoCo + Unitree G1)
+2026-12-09T19:34:50Z,jobnimbus-mcp-server,0.2.1,Marcelo Barua,MIT,245802,"Unofficial MCP server for JobNimbus: search jobs, contacts, tasks and files, read history, and (when enabled) add notes, update fields, change statuses and upload files."
+2026-12-09T19:35:27Z,conformalforecasting,0.1.0,Valery Manokhin <val@valeriy.ai>,MIT,338845,"Blazing-fast, distribution-free probabilistic time-series forecasting — 22 conformal statistical models replacing AutoETS, AutoARIMA, AutoTheta, AutoMFLES, AutoTBATS, and intermittent demand suites w…"
+2026-12-09T19:37:41Z,video-qc-gate,0.1.0,Emre Ertekin,MIT,25811,"Automated pre-delivery QC gate for rendered/AI-generated videos: static shots, loudness, noise-like audio, A/V sync, OCR text and diacritics checks."
+2026-12-09T19:40:23Z,jinjagenasite,3.0.1,Castedo Ellerman <castedo@castedo.com>,"MIT License Copyright (c) 2020 Castedo Ellerman Permission is hereby granted, free of charge, to an…",12661,Short extensible Python script using jinja2 to generate static websites
+2026-12-09T19:41:01Z,tickerz,0.3.2,Tickerz <support@tickerz.com>,MIT,39744,"The Tickerz API for Python, and the tickerz command: every index, the Terminal, signed reports and checks, from the public API with no key. Standard library only."
+2026-12-09T19:41:21Z,cobra-mcp,0.1.0,cobra-mcp contributors,LGPL-2.1-or-later,184694,Production Model Context Protocol (MCP) server for constraint-based metabolic modeling with COBRApy.
+2026-12-09T19:41:44Z,pg-mcp-governance-guard,0.1.0,,Apache-2.0,80467,Pure Lean 4 verified PostgreSQL 18 SQL capability and governance guard MCP server
+2026-12-09T19:42:27Z,agent-eval-skeleton,0.6.1,Renzo Banegas,MIT,620345,"A small black-box evaluation harness for LLM agents: fixtures as YAML, a simulated user bound to the agent's cards, judges grounded in recorded evidence, diffable reports."
+2026-12-09T19:48:19Z,ppcoverage,0.1.0,Sven Schlender <svesch@gmx.de>,MPL-2.0,26335,Preprocessor coverage analysis for C projects.
+2026-12-09T19:48:29Z,pg-failover-verify,0.1.0,,Apache-2.0,71357,Pure Lean 4 formal verification and zero-receipt-table PG18/Kafka failover CDC verifier
+2026-12-09T19:48:30Z,geode-diagnostics-mcp,0.1.0,,Apache-2.0,67379,Pure Lean 4 verified read-only Apache Geode diagnostics MCP server with explicit member coverage
+2026-12-09T19:48:33Z,pg-valkey-invalidation,0.1.0,,Apache-2.0,43890,Pure Lean 4 verified fenced version-floor cache invalidation protocol and PG18/Redis race reproducer
+2026-12-09T19:49:50Z,ideagent-search,0.1.0,sca075,,67018,Token-frugal web search and passage retrieval: returns only the passages that answer the query.
+2026-12-09T19:50:48Z,odoo-addon-project-contract-cancellation-somconnexio,16.0.1.0.1,"Coopdevs Treball SCCL, Som Connexió SCCL",AGPL-3,20614,Projects where the operations team works on contract requests.
+2026-12-09T19:51:15Z,ovos-teacher-data-food-no,0.1.0a1,emkay-voice,Apache-2.0 (code); data: Open data,26010,What is in the food – nutrients per 100 g from Matvaretabellen (Norway) – as a data package for Emkay's Cooking Teacher (ovos-teacher-core).
+2026-12-09T19:51:17Z,ovos-teacher-data-food-se,0.1.0a1,emkay-voice,Apache-2.0 (code); data: CC BY 4.0,25409,What is in the food – nutrients per 100 g from Livsmedelsverket (Sweden) – as a data package for Emkay's Cooking Teacher (ovos-teacher-core).
+2026-12-09T19:51:18Z,ovos-teacher-data-food-gb,0.1.0a1,emkay-voice,Apache-2.0 (code); data: Open Government Licence v3.0,25207,What is in the food – nutrients per 100 g from McCance and Widdowson's (United Kingdom) – as a data package for Emkay's Cooking Teacher (ovos-teacher-core).
+2026-12-09T19:52:47Z,git-wrap,0.2.1,Paul York <paul@yorkfamily.com>,MIT,53219,"Lightweight, typed, zero-dependency Python wrapper for the git and GitHub (gh) CLIs"
+2026-12-09T19:53:15Z,arrcpy-plat,0.0.0,OUARRC <engineers@arrc.ou.edu>,,2520,Security placeholder: name reserved by OUARRC (arrc.ou.edu) to protect its internal packages from dependency confusion. Contains no code.
+2026-12-09T19:54:23Z,arrcpy-radar,0.0.0,OUARRC <engineers@arrc.ou.edu>,,2528,Security placeholder: name reserved by OUARRC (arrc.ou.edu) to protect its internal packages from dependency confusion. Contains no code.
+2026-12-09T19:54:48Z,arrcpy,0.0.0,OUARRC <engineers@arrc.ou.edu>,,2477,Security placeholder: name reserved by OUARRC (arrc.ou.edu) to protect its internal packages from dependency confusion. Contains no code.
+2026-12-09T19:55:19Z,arrcpy-gui,0.0.0,OUARRC <engineers@arrc.ou.edu>,,2516,Security placeholder: name reserved by OUARRC (arrc.ou.edu) to protect its internal packages from dependency confusion. Contains no code.
+2026-12-09T19:57:27Z,mfactory-sdk,0.18.1,,GPL-3.0-only,9057,"What pipe and project files import: Pipe, Project and the step helpers, as mfactory.sdk."
+2026-12-09T19:57:31Z,mfactory,0.18.1,,GPL-3.0-only,224348,"A platform for running agent pipelines: the mfactory command line, its core library and its web dashboard."
+2026-12-09T19:57:34Z,lsf-emulator,0.2.0,Myles Prather,MIT,188245,A local emulator of IBM Spectrum LSF command-line tools
+2026-12-09T19:59:58Z,muse-inference,0.0.1a1,,Apache-2.0,14448,A loopback HTTP service for Muse Inference
+2026-12-09T20:01:47Z,scpt-vs-framework,0.8.2,"""Kenneth S. Hudson"" <ken@hudsongeotechnics.com>",MIT,2573955,"Probabilistic interpretation of seismic CPT waveforms, velocity profiles and apparent attenuation"
+2026-12-09T20:04:15Z,abean,0.1.5,,,193626,Automated accounting with Beancount + Plaid + AWS
+2026-12-09T20:04:57Z,gcindex-marca,1.0.0,BX Consulting LLC,LicenseRef-Propietario,737519,Logos de The GC Index y colores oficiales de sus inclinaciones para documentos Word y PowerPoint de cualquier formato.
+2026-12-09T20:05:21Z,zephyr-lang,2.0.0,DeyanM1,,1119508,Zephyr - A variable-based programming language
+2026-12-09T20:07:28Z,tasalio,0.2.0,,MIT,109251,"Errors, product events, logs, traces and heartbeats from Python apps, sent to Tasalio"
+2026-12-09T20:09:20Z,deadhead,0.1.0,,MIT,51523749,"A cheap, automatic review gate for generated code: flags the functions worth a second look across a dozen languages"
+2026-12-09T20:11:41Z,pygame-webpacker,0.2.0,Thorsten Beier,MIT,39419,Build a static web page (e.g. for GitHub Pages) running a pygame game
+2026-12-09T20:12:27Z,ovos-teacher-data-food-fr,0.1.0a1,emkay-voice,Apache-2.0 (code); data: Licence Ouverte / Open Licence 2.0 (etalab-2.0),26769,What is in the food – nutrients per 100 g from Ciqual (France) – as a data package for Emkay's Cooking Teacher (ovos-teacher-core).
+2026-12-09T20:13:08Z,bascellibot,0.1.0,,,20754,
+2026-12-09T20:16:01Z,rtnq,0.1.0a1,,Apache-2.0,268308,Experimental time-native application framework for Python
+2026-12-09T20:16:13Z,diffractroom,0.1.0,Junhyeong Kwon,MIT,105990972,Multichannel room impulse responses with edge diffraction on 2D floor plans
+2026-12-09T20:17:22Z,pathdecay,1.0.0,,MIT,99156,Read decay vaults and prepare unsigned calls on Elysium and HyperEVM.
+2026-12-09T20:17:39Z,odoo-addon-edi-sale-order-split-strategy,18.0.1.0.0.2,"Camptocamp, Odoo Community Association (OCA)",AGPL-3,26610,Preserve the EDI origin of a sale order across a split
+2026-12-09T20:18:02Z,nyx-ghost-guard,2.0.1,nyx-0xff,MIT,94497,Offline credential leak prevention for staged Git changes
