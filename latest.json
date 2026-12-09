@@ -1,34 +1,34 @@
 {
   "list": {
-    "count": 63,
-    "from": "2026-12-09T13:20:23.945279Z",
-    "path": "data/new-packages-2026-12-09T14-22-33-63229Z.csv",
-    "to": "2026-12-09T14:22:33.63229Z"
+    "count": 55,
+    "from": "2026-12-09T14:22:33.63229Z",
+    "path": "data/new-packages-2026-12-09T15-18-37-122094Z.csv",
+    "to": "2026-12-09T15:18:37.122094Z"
   },
   "pending": [
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-09T12:25:29Z",
       "package": "fremirdb",
       "since": "2026-12-09T12:20:30.444857Z",
       "version": "0.1.0"
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-09T13:54:35Z",
       "package": "nomad-core",
       "since": "2026-12-09T13:20:23.945279Z",
       "version": null
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-09T13:52:57Z",
       "package": "qubrics-gateway",
       "since": "2026-12-09T13:20:23.945279Z",
       "version": null
     }
   ],
-  "serial": 44839220,
+  "serial": 44842145,
   "source_truncated": false,
-  "window": "2026-12-09T14:22:33.63229Z"
+  "window": "2026-12-09T15:18:37.122094Z"
 }

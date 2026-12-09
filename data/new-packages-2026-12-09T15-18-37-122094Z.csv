@@ -1,0 +1,56 @@
+created_at,package,version,author,license,size,summary
+2026-12-09T14:22:59Z,conductors-report,0.1.0,,MIT,11088,"Report a Conductors agent's work, ed25519-signed by default — REST and MCP, one dependency"
+2026-12-09T14:23:19Z,kyto,0.5.0,,MIT,14799217,"A fast, pytest-compatible Python test runner powered by Rust"
+2026-12-09T14:24:55Z,picee-pa,2.0.0,Valerio Lombardi,Apache-2.0,54465,"PICEE-PA v2: Fail-closed AI Execution Guard, MCP Middleware, Administrative Imputation & AgID ModI/PDND Compliance Engine for Public Administration"
+2026-12-09T14:25:50Z,fast-molecular-rmsd,0.1.0,,GPL-3.0-only,1826419,Batched molecular RMSD with independent reflection and same-element matching
+2026-12-09T14:26:10Z,weida-nats,0.1.0a21,,MIT OR Apache-2.0,8758537,"Core NATS for Python, synchronous and asyncio, over the C ABI of weida-nats: a mandatory request window, the 503 as its own class, on CPython and PyPy"
+2026-12-09T14:26:18Z,weida-nng,0.1.0a21,,MIT OR Apache-2.0,10438877,"nanomsg/NNG's Scalability Protocols for Python, synchronous and asyncio, over the C ABI of weida-nng: NNG's errno vocabulary as exception classes, on CPython and PyPy"
+2026-12-09T14:26:28Z,weida-zmq,0.1.0a21,,MIT OR Apache-2.0,5031737,"ZeroMQ for Python, synchronous and asyncio, over the C ABI of weida-zmq: a Rust implementation of ZMTP 3.1 rather than libzmq, libzmq's errno names as exception classes, on CPython and PyPy"
+2026-12-09T14:28:08Z,mlrepro,0.2.0,AdithyaM <adithyam438@gmail.com>,MIT,198610,"MLRepro - Machine Learning Reproducibility Automator for tracking datasets, seeds, hyperparameters, environment, GPUs, checkpoints, metrics, and hardware utilization."
+2026-12-09T14:31:34Z,venom-console,0.0.2,Venom Contributors,"The MIT License (MIT) Copyright (c) 2026 Venom Contributors Permission is hereby granted, free of c…",44558,The command framework and `venom` executable behind the Venom framework.
+2026-12-09T14:31:37Z,venom-fang,0.0.2,Venom Contributors,"The MIT License (MIT) Copyright (c) 2026 Venom Contributors Permission is hereby granted, free of c…",49928,"Laravel's Blade template engine, compiled to Python: layouts, components with slots, directives."
+2026-12-09T14:32:28Z,myriaplex,1.0.0,Tansel Ersavas <tansel@tansel.org>,Apache-2.0,127588,"Retrieval-based demultiplexing of raw nanopore signal, with barcodes held in an editable index"
+2026-12-09T14:33:13Z,provcheck,0.1.0,sharplever,MIT,510002,"Check whether LLM provider endpoints honour the request parameters you send them (reasoning off, max_tokens, JSON output), offline, from your call logs."
+2026-12-09T14:34:08Z,venom-validator,0.0.2,Venom Contributors,"The MIT License (MIT) Copyright (c) 2026 Venom Contributors Permission is hereby granted, free of c…",73888,"Laravel's validator in Python: 100+ rules, nested and wildcard fields, custom rules, form requests, database rules, file rules, Password and Rule builders."
+2026-12-09T14:34:12Z,venom-auth,0.0.2,Venom Contributors,"The MIT License (MIT) Copyright (c) 2026 Venom Contributors Permission is hereby granted, free of c…",122318,"Authentication for Venom: sessions, API tokens, JWT, an OAuth2 server, social login, and hosted providers like WorkOS, Auth0, Clerk, Firebase and Supabase."
+2026-12-09T14:35:11Z,kolla-ansible-plugin-playbooks,0.1.0,Dincer Celik,Apache-2.0,30514,kolla-ansible plugin: run operator playbooks from playbooks.yml
+2026-12-09T14:37:44Z,open-dv-py,2.1.0rc1,Eterna2,Apache-2.0,7271575,"Open-DV (2.1.0rc1): Neuro-Symbolic Data Vault 2.0 Modeller, 3-Loop CEGAR Prover & Multi-Dialect Compiler"
+2026-12-09T14:38:04Z,lyractx,0.4.0,,Apache-2.0,236059,"LyraCtx: an LLM optimization engine. Knowledge graph repository intelligence, context and token optimization, model routing and decision intelligence for AI coding agents, built on Graphify."
+2026-12-09T14:38:05Z,venom-framework,0.0.1,Venom Contributors,"The MIT License (MIT) Copyright (c) 2026 Venom Contributors Permission is hereby granted, free of c…",558690,Laravel for people who have never written Python.
+2026-12-09T14:38:07Z,venom-orm,0.0.1,Venom Contributors,"The MIT License (MIT) Copyright (c) 2026 Venom Contributors Permission is hereby granted, free of c…",152946,"Eloquent for Python: the VenomORM active record, query builder, schema builder and migrations behind Venom."
+2026-12-09T14:38:20Z,auth-server-playground,0.1.0b1,Éloi Rivard <eloi@yaal.coop>,BSD-3-Clause,249493,Demonstration authorization server built with Authlib
+2026-12-09T14:38:21Z,jupyter-koloq,0.1.0,Koloq contributors,MIT OR Apache-2.0,33885,"The Jupyter kernel of Koloq, a wrapper around koloq-repl --json"
+2026-12-09T14:39:33Z,limaformat,2.1.0,Michael Kortstiege,ISC AND Unicode-3.0,92471,Lima front matter reader: LIMA Is Metadata Annotation
+2026-12-09T14:40:42Z,ovos-skill-photo-frame,0.1.0a1,emkay-voice,Apache-2.0,281239,"Your own pictures on the screen, one at a time, fading gently into the next - when it's quiet, or when you ask. Made for Emkay, works on any OpenVoiceOS."
+2026-12-09T14:41:41Z,poetry-plugin-wheelgap,0.1.0,Patrick Ballard,MIT,11561,A Poetry plugin that adds `poetry wheelgap`: check poetry.lock for packages with no wheel for your platforms.
+2026-12-09T14:42:47Z,ani-presyo,0.2.0,DS2C Group 3,MIT,11888,A small OOP library for analyzing farmgate and retail agricultural prices.
+2026-12-09T14:44:56Z,openbat,0.0.0,Bruno Godefroy,Apache-2.0,13440,The open source API for home batteries
+2026-12-09T14:45:58Z,optimizemycosts,1.0.0,OptimizeMyCosts,MIT,2567030,Local CLI for evidence-backed AWS cost estimation on Terraform and Terragrunt configurations and plans.
+2026-12-09T14:48:16Z,customtext,1.1.0,Ganahith,MIT,15772,"Pre-stored custom text, bundled in a package: pip install, then customtext.show()."
+2026-12-09T14:52:12Z,paperflow-automator,0.2.1,Adithya M <adithyam438@gmail.com>,MIT,215131,"Research Paper Preparation Automator: organize PDFs, discover literature, extract metadata, detect duplicates, generate citations, check bibliography consistency, run PRISMA SLR, and track research g…"
+2026-12-09T14:54:08Z,walletgate,0.1.0,,MIT,76633,"Self-custody crypto payments for bots and websites: addresses from your own wallet's public keys, payments read from public blockchains, no payment server"
+2026-12-09T14:54:15Z,feapder-enhanced,1.9.3.1,Boris,MIT,478147,基于 feapder 的增强版：支持分布式、批次采集、数据防丢、报警丰富的 Python 爬虫框架
+2026-12-09T14:54:36Z,walletgate-tools,0.1.0,,MIT,19799,"Owner CLI for walletgate: turn your recovery phrase into public keys, sweep paid orders, export keys. Runs on your own computer only."
+2026-12-09T14:55:30Z,irs-transcript-codes,1.0.0,TranscriptCodes <hello@transcriptcodes.com>,MIT,41840,"IRS transcript codes (150, 570, 846, 971) and IRS notices (CP2000, CP14, 5071C) explained in plain English."
+2026-12-09T14:57:04Z,yaakov-belch-sprites-npm-registry,0.1.0,Yaakov Belch,MIT,26480,"A small npm-compatible package registry (the packument, tarballs, and publishes from `npm publish`), built to run as a Sprite Service."
+2026-12-09T14:57:08Z,potpie-parsing,0.1.0,,Apache-2.0,55188688,
+2026-12-09T14:58:51Z,mensa-mcp,0.1.0,Patrick Moore,Apache-2.0,62314,MCP server for what's for lunch at UZH and ETH Zurich canteens
+2026-12-09T14:59:37Z,indiapii-shield,1.2.0,,,122280,"Backend PII firewall and Python SDK for LLM apps, RAG pipelines, and AI agents focused on Indian personal data."
+2026-12-09T14:59:55Z,vibeobservatory,0.1.1,xixo09,MIT,390088,"Local-first, read-only observability for T3 Code and local AI coding agents (unofficial)."
+2026-12-09T15:01:37Z,amateurastro,0.1.0,alfred,MIT,3209852,"Predict a star's mass, age, composition and life story from whatever you know about it"
+2026-12-09T15:02:29Z,envdiff-guard,1.0.0,,MIT,31065,"Zero-dependency CLI to lint, diff, and scan dotenv files for leaked secrets."
+2026-12-09T15:02:45Z,kl-psycomp,0.1.0,Luis Palao-Loayza,GPL-3.0-only,391739,KL-PsyComp by Palao-Loayza: psychometrics and quantitative research in Python.
+2026-12-09T15:02:56Z,evopdf-next-client,15.1.0,EVO PDF Software,EvoPdf.Next Client SDK for Python Copyright (c) EVO PDF Software. All rights reserved. This softwar…,135188,"EvoPdf Next client for Python: convert HTML, Word, Excel, RTF and Markdown to PDF and create, edit and merge PDF documents through the EvoPdf Next Self-hosted Service, which you run on your own machi…"
+2026-12-09T15:04:21Z,pypane2,0.1.0,PyPane Contributors,Apache-2.0,786601,Windows desktop applications with Python and WebView2
+2026-12-09T15:05:08Z,logslate,0.1.0,Nicolás Vera Castillo,MIT,108385,"A modular, high-throughput PySide6 log viewer widget and standalone desktop log inspector."
+2026-12-09T15:06:07Z,starithm-toolkit,0.1.0,Starithm <hello@starithm.ai>,BSD-3-Clause,33946,"Open-source analysis tools and a local MCP server for transient astronomy: light-curve fits, Galactic extinction, unit conversions, plots."
+2026-12-09T15:07:00Z,winnovative-next-client,21.1.0,Winnovative Software,Winnovative.Pdf.Next Client SDK for Python Copyright (c) Winnovative Software. All rights reserved.…,135485,"Winnovative PDF Next client for Python: convert HTML, Word, Excel, RTF and Markdown to PDF and create, edit and merge PDF documents through the Winnovative PDF Next Self-hosted Service, which you run…"
+2026-12-09T15:07:24Z,vintu-mcp-local,0.1.0,Vintu,Apache-2.0,182128,"Servidor MCP local para subir comprobantes a Vintu desde tu equipo, sin que el archivo pase por el modelo."
+2026-12-09T15:09:34Z,yinjian-scholarly-mcp,0.1.0,YoungBin <217722032+youngbin1983@users.noreply.github.com>,MIT,37586,"Zero-dependency Python MCP server and CLI for academic citation verification, retraction checking, and BibTeX/LaTeX preflight via YinJian."
+2026-12-09T15:10:34Z,vandelay-py,0.3.0,,,1060818,"The engine behind every UI for COSMO projects: opens VizieR exports, edits them, captures plots and saves them to disk"
+2026-12-09T15:10:44Z,weightsentry,0.2.0,Weightfield Labs,MIT,248402,"Defense-in-depth supply-chain security gate for local AI models (GGUF, Safetensors, Chat Templates, Lazarus weight X-ray, Trust Ledger)."
+2026-12-09T15:12:12Z,fic-sdk,3.4.0,hari <kmhari@users.noreply.github.com>,,18763210,Python bindings for ai-coustics SDK
+2026-12-09T15:12:29Z,carrotv8,157.0.8103.79,,,270243413,用真实 Chromium Blink/V8 为 Python 提供浏览器 JavaScript 运行环境
+2026-12-09T15:13:44Z,sudo02pro,0.1.0,sudo02pro author,MIT,12819,"Powerful and concise colored terminal library with RGB, HEX, gradients, tables, progress bars, and tag markup."
+2026-12-09T15:14:49Z,interlinear-epub,0.2.0,,"MIT License Copyright (c) 2026 Interlinear contributors Permission is hereby granted, free of charg…",655360,"Converte PDF em EPUB, edita com preview ao vivo e traduz com a IA de sua escolha."
+2026-12-09T15:15:06Z,testscrub,0.1.0,Basha Shaik,MIT,79437,"Find and mask PII and secrets in test and CI artifacts (logs, JUnit XML, HAR, JSON, NDJSON) before they are shared."

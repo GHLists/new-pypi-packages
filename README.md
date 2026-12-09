@@ -8,74 +8,66 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 14:22 UTC
+## Latest list — 2026-12-09 15:18 UTC
 
-New packages created between 2026-12-09 13:20 UTC and 2026-12-09 14:22 UTC.
+New packages created between 2026-12-09 14:22 UTC and 2026-12-09 15:18 UTC.
 
-[Full CSV](data/new-packages-2026-12-09T14-22-33-63229Z.csv)
+[Full CSV](data/new-packages-2026-12-09T15-18-37-122094Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-12-09 13:23:57 | [pretrain](https://pypi.org/project/pretrain/) | 0.2.0 | pretrain contributors | 129.0 kB | Build, pretrain and fine-tune text-to-text and text-to-image models, convert we… |
-| 2026-12-09 13:26:15 | [neo-e-means](https://pypi.org/project/neo-e-means/) | 0.1.0 | Alireza Hashemi | 81.2 kB | NEO-e-means: NEO-K-Means (non-exhaustive, overlapping k-means with outlier dete… |
-| 2026-12-09 13:26:50 | [atomforge-mace](https://pypi.org/project/atomforge-mace/) | 0.1.0 | the atomforge developers | 29.3 kB | MACE foundation models (MP, MPA, OMAT, MatPES, MH) for atomforge. |
-| 2026-12-09 13:27:33 | [lupaxa-mysql-database-size](https://pypi.org/project/lupaxa-mysql-database-size/) | 0.1.0 | The Lupaxa Project | 14.4 kB | Report MySQL table row counts and on-disk sizes for a database. |
-| 2026-12-09 13:28:49 | [bacpicker](https://pypi.org/project/bacpicker/) | 0.1.0 | Steve Karg <skarg@users.sourc… | 362.1 kB | BACnet/IP conformance test tool based on ANSI/ASHRAE 135.1, built on BACpypes3 |
-| 2026-12-09 13:31:01 | [lupaxa-mysql-describer](https://pypi.org/project/lupaxa-mysql-describer/) | 0.1.0 | The Lupaxa Project | 14.2 kB | Describe MySQL database tables from the command line or as a library. |
-| 2026-12-09 13:31:25 | [lupaxa-mysql-migrations](https://pypi.org/project/lupaxa-mysql-migrations/) | 0.1.0 | The Lupaxa Project | 14.8 kB | Apply ordered SQL migration files to a MySQL or MariaDB database. |
-| 2026-12-09 13:31:32 | [inphase](https://pypi.org/project/inphase/) | 0.1.0rc1 | Seth Dixon | 4.1 MB | Check and audit AI coding agent instructions across harnesses and machines, and… |
-| 2026-12-09 13:31:48 | [lupaxa-mysql-user-permissions](https://pypi.org/project/lupaxa-mysql-user-permissions/) | 0.1.0 | The Lupaxa Project | 13.0 kB | List MySQL users, hosts, and global privileges from system tables. |
-| 2026-12-09 13:33:02 | [votetracker](https://pypi.org/project/votetracker/) | 0.1.0 | Hydra Bot | 57.0 kB | Official Python SDK for the VoteTracker API and webhook forwarding |
-| 2026-12-09 13:33:25 | [python-agentic-evolve](https://pypi.org/project/python-agentic-evolve/) | 0.4.1 | The AgenticEvolve Authors | 45.9 kB | AgenticEvolve: LLM program evolution by persistent agentic sessions. |
-| 2026-12-09 13:33:38 | [phala](https://pypi.org/project/phala/) | 0.1.0 | Phala Contributors | 86.2 kB | From-scratch Reinforcement Learning library with Python algorithms and a C++20… |
-| 2026-12-09 13:34:36 | [mucli-cli](https://pypi.org/project/mucli-cli/) | 0.1.0 | nesquikcode | 83.4 kB | Install, update, configure and run the tamuco server as a user service. |
-| 2026-12-09 13:37:59 | [arborml](https://pypi.org/project/arborml/) | 2.0.0 | Tarik Sadat <tarik.sadat@uphf… | 145.4 kB | A code-free GUI for tree-based machine learning prediction of material properti… |
-| 2026-12-09 13:38:03 | [nqcp-query](https://pypi.org/project/nqcp-query/) | 0.1.0 |  | 3.2 kB | Python package for NQCP query tools |
-| 2026-12-09 13:39:03 | [wheeldrift](https://pypi.org/project/wheeldrift/) | 0.2.1 | Mohd Talib | 14.3 MB | Flags what a new Python package release can do that the previous one could not. |
-| 2026-12-09 13:41:19 | [flamapy-countless](https://pypi.org/project/flamapy-countless/) | 0.1.0 | Juanma Quijada | 2.7 MB | flamapy plugin: exact counting, feature analysis and uniform sampling of featur… |
-| 2026-12-09 13:43:21 | [pybee.core](https://pypi.org/project/pybee.core/) | 0.5.0 |  | 15.6 kB | 提供常用的函数方便打包和部署 |
-| 2026-12-09 13:43:55 | [olat-mcp](https://pypi.org/project/olat-mcp/) | 0.1.0 | Patrick Moore | 205.4 kB | MCP server for UZH's OLAT (OpenOLAT at lms.uzh.ch) |
-| 2026-12-09 13:46:01 | [airflow-provider-paymos](https://pypi.org/project/airflow-provider-paymos/) | 1.0.0 | Paymos Labs <support@paymos.i… | 97.2 kB | Paymos provider for Apache Airflow — custodial crypto payments (USDT, USDC, USD… |
-| 2026-12-09 13:46:20 | [paymos-pydantic-ai](https://pypi.org/project/paymos-pydantic-ai/) | 1.0.0 | Paymos Labs <support@paymos.i… | 100.9 kB | Official Pydantic AI Capability and FunctionToolset for Paymos custodial stable… |
-| 2026-12-09 13:46:31 | [dagster-paymos](https://pypi.org/project/dagster-paymos/) | 1.0.0 | Paymos Labs <support@paymos.i… | 82.9 kB | Official Dagster integration for Paymos — custodial crypto payment processor fo… |
-| 2026-12-09 13:47:51 | [tertaut-sdk](https://pypi.org/project/tertaut-sdk/) | 3.0.1 |  | 10.9 kB | Official Python SDK for Tertaut Software Licensing (Ed25519 offline verificatio… |
-| 2026-12-09 13:49:18 | [ecosim-studio](https://pypi.org/project/ecosim-studio/) | 0.0.2 | Sergio Rivero <sergiolmrivero… | 140.7 kB | Local web interface for EcoSimpy agent-based models: model and scenario forms,… |
-| 2026-12-09 13:51:02 | [lupaxa-postgresql-database-size](https://pypi.org/project/lupaxa-postgresql-database-size/) | 0.1.0 | The Lupaxa Project | 13.5 kB | Report PostgreSQL public table sizes as a plain-text summary. |
-| 2026-12-09 13:53:22 | [contract-data-model](https://pypi.org/project/contract-data-model/) | 0.1.0 | Open Source Legal | 77.1 kB | Standardized JSON representations of the OpenContracts data model, as Python ty… |
-| 2026-12-09 13:53:38 | [restfool](https://pypi.org/project/restfool/) | 0.1.0 | Wisdom Dakoh | 45.1 kB |  |
-| 2026-12-09 13:53:50 | [flin-image-mcp](https://pypi.org/project/flin-image-mcp/) | 0.3.0 |  | 38.2 kB | A local MCP server for OpenAI and Google image generation and editing |
-| 2026-12-09 13:53:57 | [ruo](https://pypi.org/project/ruo/) | 0.1.0 | Ruo Lab | 3.0 kB | Core primitives, style engine, layout and reconciler for Ruo |
-| 2026-12-09 13:53:58 | [ruo-lang](https://pypi.org/project/ruo-lang/) | 0.1.0 | Ruo Lab | 2.3 kB | JSX language support for Ruo: transform and import hook |
-| 2026-12-09 13:53:59 | [ruo-ui](https://pypi.org/project/ruo-ui/) | 0.1.0 | Ruo Lab | 2.3 kB | Official UI components and default theme for Ruo |
-| 2026-12-09 13:56:14 | [AcademicSync](https://pypi.org/project/AcademicSync/) | 1.0.1 | adithyaNeuralLab <adithyam438… | 337.7 kB | Academic Activity Automation for calendars, timetables, lesson plans, OBE CO-PO… |
-| 2026-12-09 13:56:46 | [atomforge-tace](https://pypi.org/project/atomforge-tace/) | 0.1.0 | the atomforge developers | 27.7 kB | atomforge model plugin for the TACE/TECE foundation interatomic potentials. |
-| 2026-12-09 13:56:46 | [parzerpy](https://pypi.org/project/parzerpy/) | 0.1.0 | Scott Chamberlain, Alban Sago… | 241.7 kB | Parse messy geographic coordinates into decimal degrees |
-| 2026-12-09 13:56:53 | [lupaxa-postgresql-describer](https://pypi.org/project/lupaxa-postgresql-describer/) | 0.1.0 | The Lupaxa Project | 13.4 kB | Describe PostgreSQL public schema tables as plain-text column listings. |
-| 2026-12-09 13:57:30 | [ortrap](https://pypi.org/project/ortrap/) | 0.1.0 | Khalid Sulaiman Al-Mulaify <k… | 30.5 kB | Finds conditions that are always True or always False because of how Python rea… |
-| 2026-12-09 13:57:57 | [lupaxa-postgresql-migrations](https://pypi.org/project/lupaxa-postgresql-migrations/) | 0.1.0 | The Lupaxa Project | 15.1 kB | Apply numbered SQL migration files to PostgreSQL with dry-run support. |
-| 2026-12-09 13:58:18 | [thetifo](https://pypi.org/project/thetifo/) | 0.1.0 | The TIFO | 19.1 kB | Official The TIFO SDK for Python: live football and cricket data over REST and… |
-| 2026-12-09 13:58:46 | [zae-tunnel](https://pypi.org/project/zae-tunnel/) | 0.1.0 | Zero A.E., LLC | 14.9 MB | zae-tunnel's client for Python, under asyncio |
-| 2026-12-09 13:59:10 | [lupaxa-postgresql-user-permissions](https://pypi.org/project/lupaxa-postgresql-user-permissions/) | 0.1.0 | The Lupaxa Project | 13.0 kB | List PostgreSQL users, roles, and privileges from system catalogs. |
-| 2026-12-09 14:00:53 | [lupaxa-sqlite-database-size](https://pypi.org/project/lupaxa-sqlite-database-size/) | 0.1.0 | The Lupaxa Project | 11.9 kB | Rough SQLite per-table size estimates from file size and row counts. |
-| 2026-12-09 14:01:44 | [phenocel](https://pypi.org/project/phenocel/) | 0.1.0 | Alejandro (blaasshhh) | 397.6 kB | Zero-GPU First inverse pharmacotranscriptomics engine and MCP server built on g… |
-| 2026-12-09 14:02:43 | [lupaxa-sqlite-describer](https://pypi.org/project/lupaxa-sqlite-describer/) | 0.1.0 | The Lupaxa Project | 11.5 kB | Describe SQLite table columns from the command line or Python API. |
-| 2026-12-09 14:04:08 | [lupaxa-sqlite-migrations](https://pypi.org/project/lupaxa-sqlite-migrations/) | 0.1.0 | The Lupaxa Project | 12.9 kB | Apply numbered SQL migration files to SQLite databases. |
-| 2026-12-09 14:07:57 | [tinypilot-sdk](https://pypi.org/project/tinypilot-sdk/) | 1.0.0 |  | 16.4 kB | Python client for a TinyPilot Voyager running TinyPilot Pro 3.5.0 or later |
-| 2026-12-09 14:08:24 | [subako-function-sdk](https://pypi.org/project/subako-function-sdk/) | 0.1.0 |  | 17.2 MB | Write Subako function packages in Python: tools that run in Subako's function w… |
-| 2026-12-09 14:09:35 | [lupaxa-sqlite-user-permissions](https://pypi.org/project/lupaxa-sqlite-user-permissions/) | 0.1.0 | The Lupaxa Project | 11.6 kB | Open a SQLite database file and report that user roles and privileges are unsup… |
-| 2026-12-09 14:12:11 | [styledterminal](https://pypi.org/project/styledterminal/) | 0.1.0 | Your Name <you@example.com> | 4.9 kB | Terminalda matnni rangli va stilli chiqaruvchi oddiy Python kutubxonasi |
-| 2026-12-09 14:12:29 | [DependencyImpact](https://pypi.org/project/DependencyImpact/) | 1.0.0 | DependencyImpact Contributors | 205.9 kB | Automated Dependency Change Analyzer: scans Python projects on dependency updat… |
-| 2026-12-09 14:12:36 | [papilio-vector](https://pypi.org/project/papilio-vector/) | 0.1.0 |  | 118.3 kB | Typed vector database tools for modular Python applications |
-| 2026-12-09 14:13:02 | [dissmodel-sysdyn](https://pypi.org/project/dissmodel-sysdyn/) | 0.3.0 | Nerval de Jesus Santos Junior… | 71.8 kB | System dynamics models for DisSModel |
-| 2026-12-09 14:13:33 | [kairos240](https://pypi.org/project/kairos240/) | 0.1.0 | Marta Błahuta | 112.9 kB | Exact time in whole ticks: thirds, fifths and sixteenths without rounding error… |
-| 2026-12-09 14:13:58 | [strawpoll-sdk](https://pypi.org/project/strawpoll-sdk/) | 0.1.0 | "Gregor Krambs Internet GmbH… | 20.9 kB | The official StrawPoll API client for Python: create polls, read results, list… |
-| 2026-12-09 14:17:05 | [braidworks-core](https://pypi.org/project/braidworks-core/) | 0.39.0 |  | 367.2 kB | Core abstractions for Braidworks: strands, weavers, registry, braider, executor. |
-| 2026-12-09 14:17:07 | [weaverkit](https://pypi.org/project/weaverkit/) | 0.20.0 |  | 293.0 kB | Guardrails for building Braidworks weavers: spec, scaffold, and conformance. |
-| 2026-12-09 14:17:12 | [braidworks-bacdive](https://pypi.org/project/braidworks-bacdive/) | 0.2.1 |  | 17.7 kB | BacDive type-strain phenotypes (scientific name -> microbe traits) — a Braidwor… |
-| 2026-12-09 14:17:13 | [braidworks-disbiome](https://pypi.org/project/braidworks-disbiome/) | 0.4.2 |  | 19.4 kB | Disbiome microbe–disease associations (taxid -> diseases + direction) — a Braid… |
-| 2026-12-09 14:17:23 | [odoo-addon-project-task-stage-mail-by-project](https://pypi.org/project/odoo-addon-project-task-stage-mail-by-project/) | 16.0.1.0.0 | =?utf-8?q?Som_Connexi=C3=B3_S… | 5.6 kB | Send a different email template per project when a task reaches a shared stage. |
-| 2026-12-09 14:17:28 | [pgveil](https://pypi.org/project/pgveil/) | 1.0.0 | "THINK AI (pgveil.com)" <hell… | 9.6 kB | Zero-dependency Python SDK for the pgveil EU Vault API (/v1/vault/tokenize & /v… |
-| 2026-12-09 14:17:29 | [odoo-addon-promo-code](https://pypi.org/project/odoo-addon-promo-code/) | 16.0.1.0.0 | =?utf-8?q?Som_Connexi=C3=B3_S… | 10.0 kB | Inventoried promotional codes delivered to partners who contract a set of produ… |
-| 2026-12-09 14:17:35 | [odoo-addon-promo-code-api](https://pypi.org/project/odoo-addon-promo-code-api/) | 16.0.1.0.0 | =?utf-8?q?Som_Connexi=C3=B3_S… | 5.3 kB | API module based on FastAPI to get the promo codes assigned to a partner from e… |
-| 2026-12-09 14:19:31 | [gspp-hostcheck](https://pypi.org/project/gspp-hostcheck/) | 0.2.0 |  | 329.0 kB | Misst technisch prüfbare Anforderungen des BSI Grundschutz++ auf Linux-Systemen… |
-| 2026-12-09 14:20:36 | [hermes-recruiter](https://pypi.org/project/hermes-recruiter/) | 0.1.3 | itpartypattaya | 2.2 MB | Recruiter toolkit for AI agents: hh.ru vacancies, responses and resumes over MC… |
+| 2026-12-09 14:22:59 | [conductors-report](https://pypi.org/project/conductors-report/) | 0.1.0 |  | 11.1 kB | Report a Conductors agent's work, ed25519-signed by default — REST and MCP, one… |
+| 2026-12-09 14:23:19 | [kyto](https://pypi.org/project/kyto/) | 0.5.0 |  | 14.8 MB | A fast, pytest-compatible Python test runner powered by Rust |
+| 2026-12-09 14:24:55 | [picee-pa](https://pypi.org/project/picee-pa/) | 2.0.0 | Valerio Lombardi | 54.5 kB | PICEE-PA v2: Fail-closed AI Execution Guard, MCP Middleware, Administrative Imp… |
+| 2026-12-09 14:25:50 | [fast-molecular-rmsd](https://pypi.org/project/fast-molecular-rmsd/) | 0.1.0 |  | 1.8 MB | Batched molecular RMSD with independent reflection and same-element matching |
+| 2026-12-09 14:26:10 | [weida-nats](https://pypi.org/project/weida-nats/) | 0.1.0a21 |  | 8.8 MB | Core NATS for Python, synchronous and asyncio, over the C ABI of weida-nats: a… |
+| 2026-12-09 14:26:18 | [weida-nng](https://pypi.org/project/weida-nng/) | 0.1.0a21 |  | 10.4 MB | nanomsg/NNG's Scalability Protocols for Python, synchronous and asyncio, over t… |
+| 2026-12-09 14:26:28 | [weida-zmq](https://pypi.org/project/weida-zmq/) | 0.1.0a21 |  | 5.0 MB | ZeroMQ for Python, synchronous and asyncio, over the C ABI of weida-zmq: a Rust… |
+| 2026-12-09 14:28:08 | [mlrepro](https://pypi.org/project/mlrepro/) | 0.2.0 | AdithyaM <adithyam438@gmail.c… | 198.6 kB | MLRepro - Machine Learning Reproducibility Automator for tracking datasets, see… |
+| 2026-12-09 14:31:34 | [venom-console](https://pypi.org/project/venom-console/) | 0.0.2 | Venom Contributors | 44.6 kB | The command framework and `venom` executable behind the Venom framework. |
+| 2026-12-09 14:31:37 | [venom-fang](https://pypi.org/project/venom-fang/) | 0.0.2 | Venom Contributors | 49.9 kB | Laravel's Blade template engine, compiled to Python: layouts, components with s… |
+| 2026-12-09 14:32:28 | [myriaplex](https://pypi.org/project/myriaplex/) | 1.0.0 | Tansel Ersavas <tansel@tansel… | 127.6 kB | Retrieval-based demultiplexing of raw nanopore signal, with barcodes held in an… |
+| 2026-12-09 14:33:13 | [provcheck](https://pypi.org/project/provcheck/) | 0.1.0 | sharplever | 510.0 kB | Check whether LLM provider endpoints honour the request parameters you send the… |
+| 2026-12-09 14:34:08 | [venom-validator](https://pypi.org/project/venom-validator/) | 0.0.2 | Venom Contributors | 73.9 kB | Laravel's validator in Python: 100+ rules, nested and wildcard fields, custom r… |
+| 2026-12-09 14:34:12 | [venom-auth](https://pypi.org/project/venom-auth/) | 0.0.2 | Venom Contributors | 122.3 kB | Authentication for Venom: sessions, API tokens, JWT, an OAuth2 server, social l… |
+| 2026-12-09 14:35:11 | [kolla-ansible-plugin-playbooks](https://pypi.org/project/kolla-ansible-plugin-playbooks/) | 0.1.0 | Dincer Celik | 30.5 kB | kolla-ansible plugin: run operator playbooks from playbooks.yml |
+| 2026-12-09 14:37:44 | [open-dv-py](https://pypi.org/project/open-dv-py/) | 2.1.0rc1 | Eterna2 | 7.3 MB | Open-DV (2.1.0rc1): Neuro-Symbolic Data Vault 2.0 Modeller, 3-Loop CEGAR Prover… |
+| 2026-12-09 14:38:04 | [lyractx](https://pypi.org/project/lyractx/) | 0.4.0 |  | 236.1 kB | LyraCtx: an LLM optimization engine. Knowledge graph repository intelligence, c… |
+| 2026-12-09 14:38:05 | [venom-framework](https://pypi.org/project/venom-framework/) | 0.0.1 | Venom Contributors | 558.7 kB | Laravel for people who have never written Python. |
+| 2026-12-09 14:38:07 | [venom-orm](https://pypi.org/project/venom-orm/) | 0.0.1 | Venom Contributors | 152.9 kB | Eloquent for Python: the VenomORM active record, query builder, schema builder… |
+| 2026-12-09 14:38:20 | [auth-server-playground](https://pypi.org/project/auth-server-playground/) | 0.1.0b1 | Éloi Rivard <eloi@yaal.coop> | 249.5 kB | Demonstration authorization server built with Authlib |
+| 2026-12-09 14:38:21 | [jupyter-koloq](https://pypi.org/project/jupyter-koloq/) | 0.1.0 | Koloq contributors | 33.9 kB | The Jupyter kernel of Koloq, a wrapper around koloq-repl --json |
+| 2026-12-09 14:39:33 | [limaformat](https://pypi.org/project/limaformat/) | 2.1.0 | Michael Kortstiege | 92.5 kB | Lima front matter reader: LIMA Is Metadata Annotation |
+| 2026-12-09 14:40:42 | [ovos-skill-photo-frame](https://pypi.org/project/ovos-skill-photo-frame/) | 0.1.0a1 | emkay-voice | 281.2 kB | Your own pictures on the screen, one at a time, fading gently into the next - w… |
+| 2026-12-09 14:41:41 | [poetry-plugin-wheelgap](https://pypi.org/project/poetry-plugin-wheelgap/) | 0.1.0 | Patrick Ballard | 11.6 kB | A Poetry plugin that adds `poetry wheelgap`: check poetry.lock for packages wit… |
+| 2026-12-09 14:42:47 | [ani-presyo](https://pypi.org/project/ani-presyo/) | 0.2.0 | DS2C Group 3 | 11.9 kB | A small OOP library for analyzing farmgate and retail agricultural prices. |
+| 2026-12-09 14:44:56 | [openbat](https://pypi.org/project/openbat/) | 0.0.0 | Bruno Godefroy | 13.4 kB | The open source API for home batteries |
+| 2026-12-09 14:45:58 | [optimizemycosts](https://pypi.org/project/optimizemycosts/) | 1.0.0 | OptimizeMyCosts | 2.6 MB | Local CLI for evidence-backed AWS cost estimation on Terraform and Terragrunt c… |
+| 2026-12-09 14:48:16 | [customtext](https://pypi.org/project/customtext/) | 1.1.0 | Ganahith | 15.8 kB | Pre-stored custom text, bundled in a package: pip install, then customtext.show… |
+| 2026-12-09 14:52:12 | [paperflow-automator](https://pypi.org/project/paperflow-automator/) | 0.2.1 | Adithya M <adithyam438@gmail.… | 215.1 kB | Research Paper Preparation Automator: organize PDFs, discover literature, extra… |
+| 2026-12-09 14:54:08 | [walletgate](https://pypi.org/project/walletgate/) | 0.1.0 |  | 76.6 kB | Self-custody crypto payments for bots and websites: addresses from your own wal… |
+| 2026-12-09 14:54:15 | [feapder-enhanced](https://pypi.org/project/feapder-enhanced/) | 1.9.3.1 | Boris | 478.1 kB | 基于 feapder 的增强版：支持分布式、批次采集、数据防丢、报警丰富的 Python 爬虫框架 |
+| 2026-12-09 14:54:36 | [walletgate-tools](https://pypi.org/project/walletgate-tools/) | 0.1.0 |  | 19.8 kB | Owner CLI for walletgate: turn your recovery phrase into public keys, sweep pai… |
+| 2026-12-09 14:55:30 | [irs-transcript-codes](https://pypi.org/project/irs-transcript-codes/) | 1.0.0 | TranscriptCodes <hello@transc… | 41.8 kB | IRS transcript codes (150, 570, 846, 971) and IRS notices (CP2000, CP14, 5071C)… |
+| 2026-12-09 14:57:04 | [yaakov-belch-sprites-npm-registry](https://pypi.org/project/yaakov-belch-sprites-npm-registry/) | 0.1.0 | Yaakov Belch | 26.5 kB | A small npm-compatible package registry (the packument, tarballs, and publishes… |
+| 2026-12-09 14:57:08 | [potpie-parsing](https://pypi.org/project/potpie-parsing/) | 0.1.0 |  | 55.2 MB |  |
+| 2026-12-09 14:58:51 | [mensa-mcp](https://pypi.org/project/mensa-mcp/) | 0.1.0 | Patrick Moore | 62.3 kB | MCP server for what's for lunch at UZH and ETH Zurich canteens |
+| 2026-12-09 14:59:37 | [indiapii-shield](https://pypi.org/project/indiapii-shield/) | 1.2.0 |  | 122.3 kB | Backend PII firewall and Python SDK for LLM apps, RAG pipelines, and AI agents… |
+| 2026-12-09 14:59:55 | [vibeobservatory](https://pypi.org/project/vibeobservatory/) | 0.1.1 | xixo09 | 390.1 kB | Local-first, read-only observability for T3 Code and local AI coding agents (un… |
+| 2026-12-09 15:01:37 | [amateurastro](https://pypi.org/project/amateurastro/) | 0.1.0 | alfred | 3.2 MB | Predict a star's mass, age, composition and life story from whatever you know a… |
+| 2026-12-09 15:02:29 | [envdiff-guard](https://pypi.org/project/envdiff-guard/) | 1.0.0 |  | 31.1 kB | Zero-dependency CLI to lint, diff, and scan dotenv files for leaked secrets. |
+| 2026-12-09 15:02:45 | [kl-psycomp](https://pypi.org/project/kl-psycomp/) | 0.1.0 | Luis Palao-Loayza | 391.7 kB | KL-PsyComp by Palao-Loayza: psychometrics and quantitative research in Python. |
+| 2026-12-09 15:02:56 | [evopdf-next-client](https://pypi.org/project/evopdf-next-client/) | 15.1.0 | EVO PDF Software | 135.2 kB | EvoPdf Next client for Python: convert HTML, Word, Excel, RTF and Markdown to P… |
+| 2026-12-09 15:04:21 | [pypane2](https://pypi.org/project/pypane2/) | 0.1.0 | PyPane Contributors | 786.6 kB | Windows desktop applications with Python and WebView2 |
+| 2026-12-09 15:05:08 | [logslate](https://pypi.org/project/logslate/) | 0.1.0 | Nicolás Vera Castillo | 108.4 kB | A modular, high-throughput PySide6 log viewer widget and standalone desktop log… |
+| 2026-12-09 15:06:07 | [starithm-toolkit](https://pypi.org/project/starithm-toolkit/) | 0.1.0 | Starithm <hello@starithm.ai> | 33.9 kB | Open-source analysis tools and a local MCP server for transient astronomy: ligh… |
+| 2026-12-09 15:07:00 | [winnovative-next-client](https://pypi.org/project/winnovative-next-client/) | 21.1.0 | Winnovative Software | 135.5 kB | Winnovative PDF Next client for Python: convert HTML, Word, Excel, RTF and Mark… |
+| 2026-12-09 15:07:24 | [vintu-mcp-local](https://pypi.org/project/vintu-mcp-local/) | 0.1.0 | Vintu | 182.1 kB | Servidor MCP local para subir comprobantes a Vintu desde tu equipo, sin que el… |
+| 2026-12-09 15:09:34 | [yinjian-scholarly-mcp](https://pypi.org/project/yinjian-scholarly-mcp/) | 0.1.0 | YoungBin <217722032+youngbin1… | 37.6 kB | Zero-dependency Python MCP server and CLI for academic citation verification, r… |
+| 2026-12-09 15:10:34 | [vandelay-py](https://pypi.org/project/vandelay-py/) | 0.3.0 |  | 1.1 MB | The engine behind every UI for COSMO projects: opens VizieR exports, edits them… |
+| 2026-12-09 15:10:44 | [weightsentry](https://pypi.org/project/weightsentry/) | 0.2.0 | Weightfield Labs | 248.4 kB | Defense-in-depth supply-chain security gate for local AI models (GGUF, Safetens… |
+| 2026-12-09 15:12:12 | [fic-sdk](https://pypi.org/project/fic-sdk/) | 3.4.0 | hari <kmhari@users.noreply.gi… | 18.8 MB | Python bindings for ai-coustics SDK |
+| 2026-12-09 15:12:29 | [carrotv8](https://pypi.org/project/carrotv8/) | 157.0.8103.79 |  | 270.2 MB | 用真实 Chromium Blink/V8 为 Python 提供浏览器 JavaScript 运行环境 |
+| 2026-12-09 15:13:44 | [sudo02pro](https://pypi.org/project/sudo02pro/) | 0.1.0 | sudo02pro author | 12.8 kB | Powerful and concise colored terminal library with RGB, HEX, gradients, tables,… |
+| 2026-12-09 15:14:49 | [interlinear-epub](https://pypi.org/project/interlinear-epub/) | 0.2.0 |  | 655.4 kB | Converte PDF em EPUB, edita com preview ao vivo e traduz com a IA de sua escolh… |
+| 2026-12-09 15:15:06 | [testscrub](https://pypi.org/project/testscrub/) | 0.1.0 | Basha Shaik | 79.4 kB | Find and mask PII and secrets in test and CI artifacts (logs, JUnit XML, HAR, J… |
