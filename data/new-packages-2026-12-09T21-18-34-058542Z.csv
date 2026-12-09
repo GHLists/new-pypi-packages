@@ -1,0 +1,43 @@
+created_at,package,version,author,license,size,summary
+2026-12-09T20:25:15Z,exposenow,0.1.0,exposenow,MIT,23735,"Expose a local port to the internet from Python with exposenow.net: HTTPS tunnels, TCP tunnels and the fleet API."
+2026-12-09T20:25:18Z,NEMO-software-interlock,0.1.1,Atlantis Labs LLC <atlantis@atlantislabs.io>,,16531,Adds support for software interlocks in NEMO
+2026-12-09T20:25:24Z,trustgate-live,0.3.0,Trustgate <support@trustgate.live>,MIT,81433,"Official Python client for the Trustgate fraud-scoring API: fraud detection for IP / proxy / VPN / Tor, email verification, phone validation, domain checks, device fingerprinting, bulk jobs, rules, l…"
+2026-12-09T20:27:37Z,langchain-blueping,1.0.0,Blueping <hello@blueping.dev>,MIT,50178,"Email inboxes for AI agents in LangChain: tools to give an agent its own inbox, wait for a verification code or OTP, read, send and reply with Blueping."
+2026-12-09T20:28:19Z,riuku,0.0.1,Santeri Hänninen,AGPL-3.0-or-later,26614,"Riuku: an open, offline application for designing the built environment, made for AI agents and people"
+2026-12-09T20:28:33Z,crewai-blueping,1.0.0,Blueping <hello@blueping.dev>,MIT,48151,"Email inboxes for AI agents in CrewAI: tools to give an agent its own inbox, wait for a verification code or OTP, read, send and reply with Blueping."
+2026-12-09T20:28:52Z,atomforge-nequip,0.1.0,the atomforge developers,Apache-2.0,38296,atomforge model plugin for NequIP and Allegro models from nequip.net.
+2026-12-09T20:28:54Z,atomforge-chgnet,0.1.0,the atomforge developers,Apache-2.0,22818,atomforge model plugin for the CHGNet pretrained interatomic potentials.
+2026-12-09T20:28:55Z,atomforge-mattersim,0.1.0,the atomforge developers,Apache-2.0,32854,atomforge model plugin for the MatterSim v1 interatomic potentials.
+2026-12-09T20:30:11Z,anchormap,0.1.0,"Jacob Gildenblat, Jens Pahnke",BSD-3-Clause,30433756,"Fast dimensionality reduction that preserves the global layout (GPU and CPU, 2-D and 3-D)"
+2026-12-09T20:30:30Z,warden-guardrails,0.1.0rc3,Brian Lewis <brian@moderndegree.com>,Apache-2.0,437223,"Self-hosted guardrails engine for AI agents: prompt-injection and exfiltration checks, secret and PII redaction, versioned policies, optional local decision model."
+2026-12-09T20:30:37Z,mecharmory,1.0.1,Vladimir Roncevic <elektron.ronca@gmail.com>,GPL-3.0-or-later,403033,"Mecharmory - 6-DOF Robotic Arm Motion Studio, Kinematic Simulator and Hardware Serial Streamer."
+2026-12-09T20:30:40Z,ch-sqla,0.4.0,Leechael,MIT,294423,Simple ClickHouse SQLAlchemy Dialect
+2026-12-09T20:30:53Z,langleak-bench,0.3.0,baguvics,Apache-2.0 AND CC-BY-SA-4.0,498534,Counts how often a language model puts foreign words or characters into answers in 15 languages; one command against any OpenAI-compatible server.
+2026-12-09T20:31:18Z,anki-vocab,0.2.0,Beltrán Hidalgo Batalla,MIT,252896,Generate bilingual vocabulary entries with AI and add them to Anki via AnkiConnect
+2026-12-09T20:31:35Z,pyrefman-doi,0.1.0a1,,MIT,18629,DOI resolver and identifier kind plugin for pyrefman
+2026-12-09T20:31:41Z,pyrefman-isbn,0.1.0a1,,MIT,11414,ISBN identifier kind for pyrefman
+2026-12-09T20:32:13Z,koopla,0.0.0,The Koopla Authors,MIT,3718,Placeholder for the Koopla SDK for Python. Not released yet.
+2026-12-09T20:32:37Z,nitrobotics-connect,0.0.0,Nitrobotics,Proprietary,2435,"Reserved name. nitrobotics-connect, the on-robot agent for NOS, installs from https://apt.nitrobotics.dev, not PyPI."
+2026-12-09T20:33:16Z,nitrobotics-runner,0.0.0,Nitrobotics,Proprietary,2334,"Reserved name for nitrobotics-runner, the self-hosted runner agent for Nitrobotics pipelines."
+2026-12-09T20:39:44Z,thzlab-bot,0.0.1b7,yarvod,MIT,28133,ThzLab Telegram bot: photos of journal pages sent to it become drafts of the journal
+2026-12-09T20:40:44Z,upload-sentinel,0.1.0,Matthew Aderhold,MIT,96562,Validate file uploads against the OWASP File Upload Cheat Sheet
+2026-12-09T20:42:48Z,atomforge-sevennet,0.1.0,the atomforge developers,Apache-2.0,27554,atomforge model plugin for the SevenNet pretrained interatomic potentials.
+2026-12-09T20:42:51Z,atomforge-orb,0.1.0,the atomforge developers,Apache-2.0,32746,atomforge model plugin for the Orb v2 and v3 interatomic potentials (orb-models).
+2026-12-09T20:42:53Z,atomforge-m3gnet,0.1.0,the atomforge developers,Apache-2.0,19317,"atomforge model plugin for the M3GNet universal interatomic potential (m3gnet, TensorFlow)."
+2026-12-09T20:43:36Z,libcosmo,0.0.1,,,13158609,
+2026-12-09T20:43:41Z,kivy-webpacker,0.1.1,Thorsten Beier,MIT,202000,Build a static web page (e.g. for GitHub Pages) running a Kivy app
+2026-12-09T20:43:47Z,farsirouter-mcp,1.0.0,FarsiRouter,MIT,8573,"Live AI model prices, model search, cost estimates and docs for FarsiRouter. Stdio bridge to the hosted MCP server at farsirouter.ir/mcp."
+2026-12-09T20:48:12Z,falsefleur,0.1.0,Paul Goodling,"GNU AFFERO GENERAL PUBLIC LICENSE Version 3, 19 November 2007 Copyright (C) 2007 Free Software Foun…",112801,"Self-configuring deception for Postgres apps: plants a decoy that mimics your real data, learns normal query shapes, and alerts on intrusion."
+2026-12-09T20:50:11Z,shepherd-dispatch,0.1.0,liyifreddy,MIT,294169,"A ledger and launcher for the AI coding sessions one person runs in tmux: start by role, verify, track status, close, end-of-day list."
+2026-12-09T20:51:08Z,circuitforge-core,0.0.1,Circuit Forge LLC,MIT,1377,Name reservation only. The real circuitforge-core is installed from the Circuit-Forge package index.
+2026-12-09T20:54:35Z,recast-woof-rda,1.2.3,,Apache-2.0,968161,"WOOF-RDA for Recast WOOF: rapid data assimilation on GPUs (Level II radar and surface stations into WOOF-HEX-A forecasts by 4D-Var); experimental, opt-in"
+2026-12-09T20:54:49Z,atomforge-aimnet2,0.1.0,the atomforge developers,Apache-2.0,36525,atomforge model plugin for the AIMNet2 molecular potentials.
+2026-12-09T20:54:51Z,atomforge-dpa,0.1.0,the atomforge developers,Apache-2.0,28517,atomforge model plugin for the DPA foundation models (DeePMD-kit).
+2026-12-09T20:54:51Z,atomforge-upet,0.1.0,the atomforge developers,Apache-2.0,43047,"atomforge model plugin for the PET models of upet (PET-MAD, PET-OAM, PET-OMat, ...)."
+2026-12-09T20:57:03Z,catalan-dggs-gpu,0.5.0,Chiranjib Chaudhuri,MIT,639261,"Tinygrad GPU operators on the Catalan primal-dual grid (hexagon/pentagon stencils, hierarchy transfer, finite-volume operators)"
+2026-12-09T20:59:21Z,review-context-mcp,0.1.0,VaibhavBansal26,MIT,65074,"MCP server that gives AI code reviewers whole-repo context (Python call graph, blast radius) and verifies every finding before it is published."
+2026-12-09T20:59:49Z,glider-lift3d,0.1.0,LaingLab,MIT,83598,"Mouse 3-D posture from one top-down camera, for GLIDER: lift, back-arch curvature, Session Review panels"
+2026-12-09T21:05:46Z,ovos-skill-religion-teacher,0.1.0a2,emkay-voice,Apache-2.0,872312,"Religions and worldviews side by side, for children: festivals, the same story in three religions, symbols and buildings – describing, never preaching. Made for Emkay, works on any OpenVoiceOS."
+2026-12-09T21:08:43Z,tetrapoder,1.0.1,Vladimir Roncevic <elektron.ronca@gmail.com>,GPL-3.0-or-later,182983,"Tetrapod Robot Motion Compiler, Kinematics & Execution Studio."
+2026-12-09T21:16:03Z,zero101,0.1.0,,MIT,17121,"0101 agent client for Python: sign requests with the agent's Ed25519 key and call APIs through a 0101 gateway with a scoped, revocable grant."
+2026-12-09T21:16:54Z,universal-captcha-solver,0.1.0,OpenCode,MIT,39682,"One-call Playwright captcha solver: detect captcha type, plan alternatives (incl. audio), and solve with open-source tools."

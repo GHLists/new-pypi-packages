@@ -8,60 +8,53 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 20:21 UTC
+## Latest list — 2026-12-09 21:18 UTC
 
-New packages created between 2026-12-09 19:20 UTC and 2026-12-09 20:21 UTC.
+New packages created between 2026-12-09 20:21 UTC and 2026-12-09 21:18 UTC.
 
-[Full CSV](data/new-packages-2026-12-09T20-21-28-24114Z.csv)
+[Full CSV](data/new-packages-2026-12-09T21-18-34-058542Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-12-09 19:20:27 | [anymol](https://pypi.org/project/anymol/) | 0.1.0 | Ali Zaeim <mail@alizaeim.com> | 2.8 MB | Interactive molecular structures and trajectories, powered by Mol* and anywidget |
-| 2026-12-09 19:20:49 | [podcastificator](https://pypi.org/project/podcastificator/) | 0.2.0 | Marcos Farias | 319.1 kB | Podcast production tooling: transcribe, cut, order and render episodes |
-| 2026-12-09 19:24:06 | [plant-formats](https://pypi.org/project/plant-formats/) | 0.3.0 | The plant-formats contributors | 512.0 kB | Shared, standards-based file formats for chemical plants as code: core types, m… |
-| 2026-12-09 19:24:35 | [wristmodes](https://pypi.org/project/wristmodes/) | 0.1.0 | dissentingd | 130.5 kB | Switchable setups (modes) for Garmin watches, edited on the PC. Not affiliated… |
-| 2026-12-09 19:28:48 | [greeting-color](https://pypi.org/project/greeting-color/) | 1.1 |  | 2.0 kB | Imprime saudações coloridas no terminal em loop, com velocidade controlável pel… |
-| 2026-12-09 19:30:35 | [perbene](https://pypi.org/project/perbene/) | 0.0.1 | DAHO | 1.8 kB | Official Perbene package (placeholder). https://perbene.ai |
-| 2026-12-09 19:32:10 | [lilproof-cli](https://pypi.org/project/lilproof-cli/) | 0.1.32 | hyperprior | 64.9 kB | The lilproof command: prove Python functions in Lean 4 at build time; guide and… |
-| 2026-12-09 19:32:25 | [sensitify](https://pypi.org/project/sensitify/) | 0.1.0b5 | Sensitify <info@sensitifybiot… | 19.4 MB | Python SDK for Sensitify electrochemical instruments |
-| 2026-12-09 19:34:29 | [olympicbench](https://pypi.org/project/olympicbench/) | 1.3.0 | OlympicBench contributors | 35.6 MB | OlympicBench: 3D full-body humanoid physics benchmark for coding agents (MuJoCo… |
-| 2026-12-09 19:34:50 | [jobnimbus-mcp-server](https://pypi.org/project/jobnimbus-mcp-server/) | 0.2.1 | Marcelo Barua | 245.8 kB | Unofficial MCP server for JobNimbus: search jobs, contacts, tasks and files, re… |
-| 2026-12-09 19:35:27 | [conformalforecasting](https://pypi.org/project/conformalforecasting/) | 0.1.0 | Valery Manokhin <val@valeriy.… | 338.8 kB | Blazing-fast, distribution-free probabilistic time-series forecasting — 22 conf… |
-| 2026-12-09 19:37:41 | [video-qc-gate](https://pypi.org/project/video-qc-gate/) | 0.1.0 | Emre Ertekin | 25.8 kB | Automated pre-delivery QC gate for rendered/AI-generated videos: static shots,… |
-| 2026-12-09 19:40:23 | [jinjagenasite](https://pypi.org/project/jinjagenasite/) | 3.0.1 | Castedo Ellerman <castedo@cas… | 12.7 kB | Short extensible Python script using jinja2 to generate static websites |
-| 2026-12-09 19:41:01 | [tickerz](https://pypi.org/project/tickerz/) | 0.3.2 | Tickerz <support@tickerz.com> | 39.7 kB | The Tickerz API for Python, and the tickerz command: every index, the Terminal,… |
-| 2026-12-09 19:41:21 | [cobra-mcp](https://pypi.org/project/cobra-mcp/) | 0.1.0 | cobra-mcp contributors | 184.7 kB | Production Model Context Protocol (MCP) server for constraint-based metabolic m… |
-| 2026-12-09 19:41:44 | [pg-mcp-governance-guard](https://pypi.org/project/pg-mcp-governance-guard/) | 0.1.0 |  | 80.5 kB | Pure Lean 4 verified PostgreSQL 18 SQL capability and governance guard MCP serv… |
-| 2026-12-09 19:42:27 | [agent-eval-skeleton](https://pypi.org/project/agent-eval-skeleton/) | 0.6.1 | Renzo Banegas | 620.3 kB | A small black-box evaluation harness for LLM agents: fixtures as YAML, a simula… |
-| 2026-12-09 19:48:19 | [ppcoverage](https://pypi.org/project/ppcoverage/) | 0.1.0 | Sven Schlender <svesch@gmx.de> | 26.3 kB | Preprocessor coverage analysis for C projects. |
-| 2026-12-09 19:48:29 | [pg-failover-verify](https://pypi.org/project/pg-failover-verify/) | 0.1.0 |  | 71.4 kB | Pure Lean 4 formal verification and zero-receipt-table PG18/Kafka failover CDC… |
-| 2026-12-09 19:48:30 | [geode-diagnostics-mcp](https://pypi.org/project/geode-diagnostics-mcp/) | 0.1.0 |  | 67.4 kB | Pure Lean 4 verified read-only Apache Geode diagnostics MCP server with explici… |
-| 2026-12-09 19:48:33 | [pg-valkey-invalidation](https://pypi.org/project/pg-valkey-invalidation/) | 0.1.0 |  | 43.9 kB | Pure Lean 4 verified fenced version-floor cache invalidation protocol and PG18/… |
-| 2026-12-09 19:49:50 | [ideagent-search](https://pypi.org/project/ideagent-search/) | 0.1.0 | sca075 | 67.0 kB | Token-frugal web search and passage retrieval: returns only the passages that a… |
-| 2026-12-09 19:50:48 | [odoo-addon-project-contract-cancellation-somconnexio](https://pypi.org/project/odoo-addon-project-contract-cancellation-somconnexio/) | 16.0.1.0.1 | Coopdevs Treball SCCL, Som Co… | 20.6 kB | Projects where the operations team works on contract requests. |
-| 2026-12-09 19:51:15 | [ovos-teacher-data-food-no](https://pypi.org/project/ovos-teacher-data-food-no/) | 0.1.0a1 | emkay-voice | 26.0 kB | What is in the food – nutrients per 100 g from Matvaretabellen (Norway) – as a… |
-| 2026-12-09 19:51:17 | [ovos-teacher-data-food-se](https://pypi.org/project/ovos-teacher-data-food-se/) | 0.1.0a1 | emkay-voice | 25.4 kB | What is in the food – nutrients per 100 g from Livsmedelsverket (Sweden) – as a… |
-| 2026-12-09 19:51:18 | [ovos-teacher-data-food-gb](https://pypi.org/project/ovos-teacher-data-food-gb/) | 0.1.0a1 | emkay-voice | 25.2 kB | What is in the food – nutrients per 100 g from McCance and Widdowson's (United… |
-| 2026-12-09 19:52:47 | [git-wrap](https://pypi.org/project/git-wrap/) | 0.2.1 | Paul York <paul@yorkfamily.co… | 53.2 kB | Lightweight, typed, zero-dependency Python wrapper for the git and GitHub (gh)… |
-| 2026-12-09 19:53:15 | [arrcpy-plat](https://pypi.org/project/arrcpy-plat/) | 0.0.0 | OUARRC <engineers@arrc.ou.edu> | 2.5 kB | Security placeholder: name reserved by OUARRC (arrc.ou.edu) to protect its inte… |
-| 2026-12-09 19:54:23 | [arrcpy-radar](https://pypi.org/project/arrcpy-radar/) | 0.0.0 | OUARRC <engineers@arrc.ou.edu> | 2.5 kB | Security placeholder: name reserved by OUARRC (arrc.ou.edu) to protect its inte… |
-| 2026-12-09 19:54:48 | [arrcpy](https://pypi.org/project/arrcpy/) | 0.0.0 | OUARRC <engineers@arrc.ou.edu> | 2.5 kB | Security placeholder: name reserved by OUARRC (arrc.ou.edu) to protect its inte… |
-| 2026-12-09 19:55:19 | [arrcpy-gui](https://pypi.org/project/arrcpy-gui/) | 0.0.0 | OUARRC <engineers@arrc.ou.edu> | 2.5 kB | Security placeholder: name reserved by OUARRC (arrc.ou.edu) to protect its inte… |
-| 2026-12-09 19:57:27 | [mfactory-sdk](https://pypi.org/project/mfactory-sdk/) | 0.18.1 |  | 9.1 kB | What pipe and project files import: Pipe, Project and the step helpers, as mfac… |
-| 2026-12-09 19:57:31 | [mfactory](https://pypi.org/project/mfactory/) | 0.18.1 |  | 224.3 kB | A platform for running agent pipelines: the mfactory command line, its core lib… |
-| 2026-12-09 19:57:34 | [lsf-emulator](https://pypi.org/project/lsf-emulator/) | 0.2.0 | Myles Prather | 188.2 kB | A local emulator of IBM Spectrum LSF command-line tools |
-| 2026-12-09 19:59:58 | [muse-inference](https://pypi.org/project/muse-inference/) | 0.0.1a1 |  | 14.4 kB | A loopback HTTP service for Muse Inference |
-| 2026-12-09 20:01:47 | [scpt-vs-framework](https://pypi.org/project/scpt-vs-framework/) | 0.8.2 | "Kenneth S. Hudson" <ken@huds… | 2.6 MB | Probabilistic interpretation of seismic CPT waveforms, velocity profiles and ap… |
-| 2026-12-09 20:04:15 | [abean](https://pypi.org/project/abean/) | 0.1.5 |  | 193.6 kB | Automated accounting with Beancount + Plaid + AWS |
-| 2026-12-09 20:04:57 | [gcindex-marca](https://pypi.org/project/gcindex-marca/) | 1.0.0 | BX Consulting LLC | 737.5 kB | Logos de The GC Index y colores oficiales de sus inclinaciones para documentos… |
-| 2026-12-09 20:05:21 | [zephyr-lang](https://pypi.org/project/zephyr-lang/) | 2.0.0 | DeyanM1 | 1.1 MB | Zephyr - A variable-based programming language |
-| 2026-12-09 20:07:28 | [tasalio](https://pypi.org/project/tasalio/) | 0.2.0 |  | 109.3 kB | Errors, product events, logs, traces and heartbeats from Python apps, sent to T… |
-| 2026-12-09 20:09:20 | [deadhead](https://pypi.org/project/deadhead/) | 0.1.0 |  | 51.5 MB | A cheap, automatic review gate for generated code: flags the functions worth a… |
-| 2026-12-09 20:11:41 | [pygame-webpacker](https://pypi.org/project/pygame-webpacker/) | 0.2.0 | Thorsten Beier | 39.4 kB | Build a static web page (e.g. for GitHub Pages) running a pygame game |
-| 2026-12-09 20:12:27 | [ovos-teacher-data-food-fr](https://pypi.org/project/ovos-teacher-data-food-fr/) | 0.1.0a1 | emkay-voice | 26.8 kB | What is in the food – nutrients per 100 g from Ciqual (France) – as a data pack… |
-| 2026-12-09 20:13:08 | [bascellibot](https://pypi.org/project/bascellibot/) | 0.1.0 |  | 20.8 kB |  |
-| 2026-12-09 20:16:01 | [rtnq](https://pypi.org/project/rtnq/) | 0.1.0a1 |  | 268.3 kB | Experimental time-native application framework for Python |
-| 2026-12-09 20:16:13 | [diffractroom](https://pypi.org/project/diffractroom/) | 0.1.0 | Junhyeong Kwon | 106.0 MB | Multichannel room impulse responses with edge diffraction on 2D floor plans |
-| 2026-12-09 20:17:22 | [pathdecay](https://pypi.org/project/pathdecay/) | 1.0.0 |  | 99.2 kB | Read decay vaults and prepare unsigned calls on Elysium and HyperEVM. |
-| 2026-12-09 20:17:39 | [odoo-addon-edi-sale-order-split-strategy](https://pypi.org/project/odoo-addon-edi-sale-order-split-strategy/) | 18.0.1.0.0.2 | Camptocamp, Odoo Community As… | 26.6 kB | Preserve the EDI origin of a sale order across a split |
-| 2026-12-09 20:18:02 | [nyx-ghost-guard](https://pypi.org/project/nyx-ghost-guard/) | 2.0.1 | nyx-0xff | 94.5 kB | Offline credential leak prevention for staged Git changes |
+| 2026-12-09 20:25:15 | [exposenow](https://pypi.org/project/exposenow/) | 0.1.0 | exposenow | 23.7 kB | Expose a local port to the internet from Python with exposenow.net: HTTPS tunne… |
+| 2026-12-09 20:25:18 | [NEMO-software-interlock](https://pypi.org/project/NEMO-software-interlock/) | 0.1.1 | Atlantis Labs LLC <atlantis@a… | 16.5 kB | Adds support for software interlocks in NEMO |
+| 2026-12-09 20:25:24 | [trustgate-live](https://pypi.org/project/trustgate-live/) | 0.3.0 | Trustgate <support@trustgate.… | 81.4 kB | Official Python client for the Trustgate fraud-scoring API: fraud detection for… |
+| 2026-12-09 20:27:37 | [langchain-blueping](https://pypi.org/project/langchain-blueping/) | 1.0.0 | Blueping <hello@blueping.dev> | 50.2 kB | Email inboxes for AI agents in LangChain: tools to give an agent its own inbox,… |
+| 2026-12-09 20:28:19 | [riuku](https://pypi.org/project/riuku/) | 0.0.1 | Santeri Hänninen | 26.6 kB | Riuku: an open, offline application for designing the built environment, made f… |
+| 2026-12-09 20:28:33 | [crewai-blueping](https://pypi.org/project/crewai-blueping/) | 1.0.0 | Blueping <hello@blueping.dev> | 48.2 kB | Email inboxes for AI agents in CrewAI: tools to give an agent its own inbox, wa… |
+| 2026-12-09 20:28:52 | [atomforge-nequip](https://pypi.org/project/atomforge-nequip/) | 0.1.0 | the atomforge developers | 38.3 kB | atomforge model plugin for NequIP and Allegro models from nequip.net. |
+| 2026-12-09 20:28:54 | [atomforge-chgnet](https://pypi.org/project/atomforge-chgnet/) | 0.1.0 | the atomforge developers | 22.8 kB | atomforge model plugin for the CHGNet pretrained interatomic potentials. |
+| 2026-12-09 20:28:55 | [atomforge-mattersim](https://pypi.org/project/atomforge-mattersim/) | 0.1.0 | the atomforge developers | 32.9 kB | atomforge model plugin for the MatterSim v1 interatomic potentials. |
+| 2026-12-09 20:30:11 | [anchormap](https://pypi.org/project/anchormap/) | 0.1.0 | Jacob Gildenblat, Jens Pahnke | 30.4 MB | Fast dimensionality reduction that preserves the global layout (GPU and CPU, 2-… |
+| 2026-12-09 20:30:30 | [warden-guardrails](https://pypi.org/project/warden-guardrails/) | 0.1.0rc3 | Brian Lewis <brian@moderndegr… | 437.2 kB | Self-hosted guardrails engine for AI agents: prompt-injection and exfiltration… |
+| 2026-12-09 20:30:37 | [mecharmory](https://pypi.org/project/mecharmory/) | 1.0.1 | Vladimir Roncevic <elektron.r… | 403.0 kB | Mecharmory - 6-DOF Robotic Arm Motion Studio, Kinematic Simulator and Hardware… |
+| 2026-12-09 20:30:40 | [ch-sqla](https://pypi.org/project/ch-sqla/) | 0.4.0 | Leechael | 294.4 kB | Simple ClickHouse SQLAlchemy Dialect |
+| 2026-12-09 20:30:53 | [langleak-bench](https://pypi.org/project/langleak-bench/) | 0.3.0 | baguvics | 498.5 kB | Counts how often a language model puts foreign words or characters into answers… |
+| 2026-12-09 20:31:18 | [anki-vocab](https://pypi.org/project/anki-vocab/) | 0.2.0 | Beltrán Hidalgo Batalla | 252.9 kB | Generate bilingual vocabulary entries with AI and add them to Anki via AnkiConn… |
+| 2026-12-09 20:31:35 | [pyrefman-doi](https://pypi.org/project/pyrefman-doi/) | 0.1.0a1 |  | 18.6 kB | DOI resolver and identifier kind plugin for pyrefman |
+| 2026-12-09 20:31:41 | [pyrefman-isbn](https://pypi.org/project/pyrefman-isbn/) | 0.1.0a1 |  | 11.4 kB | ISBN identifier kind for pyrefman |
+| 2026-12-09 20:32:13 | [koopla](https://pypi.org/project/koopla/) | 0.0.0 | The Koopla Authors | 3.7 kB | Placeholder for the Koopla SDK for Python. Not released yet. |
+| 2026-12-09 20:32:37 | [nitrobotics-connect](https://pypi.org/project/nitrobotics-connect/) | 0.0.0 | Nitrobotics | 2.4 kB | Reserved name. nitrobotics-connect, the on-robot agent for NOS, installs from h… |
+| 2026-12-09 20:33:16 | [nitrobotics-runner](https://pypi.org/project/nitrobotics-runner/) | 0.0.0 | Nitrobotics | 2.3 kB | Reserved name for nitrobotics-runner, the self-hosted runner agent for Nitrobot… |
+| 2026-12-09 20:39:44 | [thzlab-bot](https://pypi.org/project/thzlab-bot/) | 0.0.1b7 | yarvod | 28.1 kB | ThzLab Telegram bot: photos of journal pages sent to it become drafts of the jo… |
+| 2026-12-09 20:40:44 | [upload-sentinel](https://pypi.org/project/upload-sentinel/) | 0.1.0 | Matthew Aderhold | 96.6 kB | Validate file uploads against the OWASP File Upload Cheat Sheet |
+| 2026-12-09 20:42:48 | [atomforge-sevennet](https://pypi.org/project/atomforge-sevennet/) | 0.1.0 | the atomforge developers | 27.6 kB | atomforge model plugin for the SevenNet pretrained interatomic potentials. |
+| 2026-12-09 20:42:51 | [atomforge-orb](https://pypi.org/project/atomforge-orb/) | 0.1.0 | the atomforge developers | 32.7 kB | atomforge model plugin for the Orb v2 and v3 interatomic potentials (orb-models… |
+| 2026-12-09 20:42:53 | [atomforge-m3gnet](https://pypi.org/project/atomforge-m3gnet/) | 0.1.0 | the atomforge developers | 19.3 kB | atomforge model plugin for the M3GNet universal interatomic potential (m3gnet,… |
+| 2026-12-09 20:43:36 | [libcosmo](https://pypi.org/project/libcosmo/) | 0.0.1 |  | 13.2 MB |  |
+| 2026-12-09 20:43:41 | [kivy-webpacker](https://pypi.org/project/kivy-webpacker/) | 0.1.1 | Thorsten Beier | 202.0 kB | Build a static web page (e.g. for GitHub Pages) running a Kivy app |
+| 2026-12-09 20:43:47 | [farsirouter-mcp](https://pypi.org/project/farsirouter-mcp/) | 1.0.0 | FarsiRouter | 8.6 kB | Live AI model prices, model search, cost estimates and docs for FarsiRouter. St… |
+| 2026-12-09 20:48:12 | [falsefleur](https://pypi.org/project/falsefleur/) | 0.1.0 | Paul Goodling | 112.8 kB | Self-configuring deception for Postgres apps: plants a decoy that mimics your r… |
+| 2026-12-09 20:50:11 | [shepherd-dispatch](https://pypi.org/project/shepherd-dispatch/) | 0.1.0 | liyifreddy | 294.2 kB | A ledger and launcher for the AI coding sessions one person runs in tmux: start… |
+| 2026-12-09 20:51:08 | [circuitforge-core](https://pypi.org/project/circuitforge-core/) | 0.0.1 | Circuit Forge LLC | 1.4 kB | Name reservation only. The real circuitforge-core is installed from the Circuit… |
+| 2026-12-09 20:54:35 | [recast-woof-rda](https://pypi.org/project/recast-woof-rda/) | 1.2.3 |  | 968.2 kB | WOOF-RDA for Recast WOOF: rapid data assimilation on GPUs (Level II radar and s… |
+| 2026-12-09 20:54:49 | [atomforge-aimnet2](https://pypi.org/project/atomforge-aimnet2/) | 0.1.0 | the atomforge developers | 36.5 kB | atomforge model plugin for the AIMNet2 molecular potentials. |
+| 2026-12-09 20:54:51 | [atomforge-dpa](https://pypi.org/project/atomforge-dpa/) | 0.1.0 | the atomforge developers | 28.5 kB | atomforge model plugin for the DPA foundation models (DeePMD-kit). |
+| 2026-12-09 20:54:51 | [atomforge-upet](https://pypi.org/project/atomforge-upet/) | 0.1.0 | the atomforge developers | 43.0 kB | atomforge model plugin for the PET models of upet (PET-MAD, PET-OAM, PET-OMat,… |
+| 2026-12-09 20:57:03 | [catalan-dggs-gpu](https://pypi.org/project/catalan-dggs-gpu/) | 0.5.0 | Chiranjib Chaudhuri | 639.3 kB | Tinygrad GPU operators on the Catalan primal-dual grid (hexagon/pentagon stenci… |
+| 2026-12-09 20:59:21 | [review-context-mcp](https://pypi.org/project/review-context-mcp/) | 0.1.0 | VaibhavBansal26 | 65.1 kB | MCP server that gives AI code reviewers whole-repo context (Python call graph,… |
+| 2026-12-09 20:59:49 | [glider-lift3d](https://pypi.org/project/glider-lift3d/) | 0.1.0 | LaingLab | 83.6 kB | Mouse 3-D posture from one top-down camera, for GLIDER: lift, back-arch curvatu… |
+| 2026-12-09 21:05:46 | [ovos-skill-religion-teacher](https://pypi.org/project/ovos-skill-religion-teacher/) | 0.1.0a2 | emkay-voice | 872.3 kB | Religions and worldviews side by side, for children: festivals, the same story… |
+| 2026-12-09 21:08:43 | [tetrapoder](https://pypi.org/project/tetrapoder/) | 1.0.1 | Vladimir Roncevic <elektron.r… | 183.0 kB | Tetrapod Robot Motion Compiler, Kinematics & Execution Studio. |
+| 2026-12-09 21:16:03 | [zero101](https://pypi.org/project/zero101/) | 0.1.0 |  | 17.1 kB | 0101 agent client for Python: sign requests with the agent's Ed25519 key and ca… |
+| 2026-12-09 21:16:54 | [universal-captcha-solver](https://pypi.org/project/universal-captcha-solver/) | 0.1.0 | OpenCode | 39.7 kB | One-call Playwright captcha solver: detect captcha type, plan alternatives (inc… |
