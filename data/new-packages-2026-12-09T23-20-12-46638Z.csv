@@ -1,0 +1,48 @@
+created_at,package,version,author,license,size,summary
+2026-12-09T22:19:10Z,pymetrix-macro,0.1.0a1,Geoffrey Heenan,BSD-3-Clause,957495,"DSGE models for pymetrix: rational-expectations solution, OccBin, regimes, estimation (Kalman, particle, MH, SMC, NUTS), DSGE-VAR, optimal policy, sweeps, Dynare and IRIS files"
+2026-12-09T22:20:47Z,zarrfile,0.1.0,Mart So-Last <mgflast@gmail.com>,BSD-3-Clause,28838,"A drop-in, compressed replacement for the mrcfile module, backed by Zarr."
+2026-12-09T22:20:49Z,ironpost,0.4.0,,MIT,2045025,"A local tool-call firewall that sits between an agent and your machine, allowing, denying, or rewriting shell, file, and network calls by rule, and referring the calls its rules leave open to a decis…"
+2026-12-09T22:21:02Z,sawlog,0.0.1,,MIT OR Apache-2.0,12289,"Fast log analyzer (name reserved, work in progress)"
+2026-12-09T22:22:49Z,kdrag-cbmc,0.1.0,,BSD-3-Clause,22776511,cbmcpy: thin nanobind bindings to CBMC goto programs
+2026-12-09T22:25:48Z,fwl-atmodeller,26.12.9,Dan J Bower <dbower@eaps.ethz.ch>,Apache-2.0,20768776,Thermochemical equilibrium modelling for planetary interiors and atmospheres
+2026-12-09T22:27:46Z,wifi-share,0.1.0,,MIT,49999,Instantly share your Wi-Fi connection using a QR code.
+2026-12-09T22:28:52Z,fireforge,0.0.0,,BSD-2-Clause,1843,Placeholder for the Fireforge project. The first release is coming soon.
+2026-12-09T22:30:06Z,seeq-git,1.1.0,Seeq Corporation <support@seeq.com>,Seeq Python Library – License File ----------------------------------------------------------------…,79997,Git credential helper that signs in to Seeq through the browser
+2026-12-09T22:30:36Z,arc56-generated-notin-3d4bfd8e,1.2.2026072010,NotIncorecc,,81561,Generated ARC-56 Algorand smart-contract clients for NotIncorecc/AlgoBharat.
+2026-12-09T22:31:39Z,arc56-generated-notin-093469ba,1.2.2026072010,NotIncorecc,,62636,Generated ARC-56 Algorand smart-contract clients for NotIncorecc/ConsentLedger.
+2026-12-09T22:32:43Z,arc56-generated-nvds8-8c3791d8,1.2.2026072010,nvds888,,73736,Generated ARC-56 Algorand smart-contract clients for nvds888/RareFiAlphaContracts.
+2026-12-09T22:33:46Z,arc56-generated-ogsam-dc4c7dd5,1.2.2026072010,ogsamrat,,58084,Generated ARC-56 Algorand smart-contract clients for ogsamrat/a2a-ecommerce.
+2026-12-09T22:39:03Z,raiw-source-classify,0.10.0,Victor Kuznetsov,Apache-2.0,147581,"CPU-only, Apache-2.0, pickle-free 10-provider AI image source-pipeline and synthetic-image classifier (no PyTorch required)."
+2026-12-09T22:39:20Z,slicevm,0.16.2,Slice Runtime Team,MIT,63304,Python SDK for Slice sandboxes: run untrusted JavaScript and TypeScript locally through the slice binary or on Slice Cloud.
+2026-12-09T22:39:49Z,doxtr-epub-layout-lcars,0.1.0,Jens Frey <jens.frey@coffeecrew.org>,,26978,Star Trek PADD / LCARS EPUB3 layout theme for Sphinx and Doxtr
+2026-12-09T22:39:49Z,doxtr-html-layout-lcars,0.1.0,Jens Frey <jens.frey@coffeecrew.org>,MIT,99140,Star Trek PADD / LCARS HTML5 layout for Sphinx and Doxtr with Red Alert mode
+2026-12-09T22:39:49Z,doxtr-pdf-layout-lcars,0.1.0,Jens Frey <jens.frey@coffeecrew.org>,,38174,Star Trek PADD / LCARS Sphinx PDF layout engine with mirrored two-sided frames built on doxtr-pdf-layout-core
+2026-12-09T22:40:42Z,color-extraction-tool,0.1.0,Murat Can Ozdemir,MIT,20716,"Extract the dominant colors of an image, from the command line or as an S3-backed web service"
+2026-12-09T22:42:22Z,fk-synthetics,0.1.2,Roberto Cabieces Diaz,GPL-3.0-or-later,105217,Generate Synthetic Seismograms Frequency Wavenumber Integration
+2026-12-09T22:43:21Z,presidio-gulf,0.1.0,Abd Alrahman Qaroot,Apache-2.0,21174,Presidio recognizers for Gulf (GCC) identifiers with Arabic and English context words
+2026-12-09T22:46:11Z,okfoo,0.1.0,Nacho Verdon <nverblaz@gmail.com>,MIT,408247,"OKF v0.3 knowledge base generator, validator and search for Python."
+2026-12-09T22:46:47Z,BLine-Lib,0.0.0,,,3981,Python port of the BLine library for FRC
+2026-12-09T22:47:50Z,snipping-app,0.1.7,Snipping,MIT,17939,"Screenshots and video tutorials with auto blur, auto callouts and arrows. Downloads and runs the signed Snipping desktop app."
+2026-12-09T22:47:51Z,snipping-mcp,0.1.7,Snipping,MIT,23431,"MCP server for programmatic screenshots and video tutorials with auto blur, auto callouts and arrows, for AI agents and people."
+2026-12-09T22:50:00Z,slicevm-cli,0.16.2,Slice Runtime Team,MIT,30464380,"The Slice JS/TS microVM runtime as a Python package: the slice command and its binary, no Rust toolchain needed."
+2026-12-09T22:51:32Z,datasette-llama-server,0.1a0,Datasette,Apache-2.0,149437,Run llama.cpp llama-server inside Datasette
+2026-12-09T22:52:42Z,leakdiff,0.1.1,Lanre Shittu,MIT,103011,LeakDiff compares baseline and candidate retrieval runs and blocks a release if the candidate exposes private records to a role that was not authorised to see them.
+2026-12-09T22:55:45Z,concretebench,1.0.1,Yuyue Zhang <zhan6013@purdue.edu>,CC-BY-NC-4.0,77525,"Loader for ConcreteBench, the largest open dataset of concrete mix proportions and compressive strength: 87,918 source-traced records, 69,255 de-duplicated tests"
+2026-12-09T22:56:00Z,datos-bo,0.3.0,Andres Chirinos,Apache-2.0,85830,"Extensión Python de ODKN para Datos Bolivia: carga en 1-2 líneas, cruces semánticos con Crosswalks, presets institucionales y proveedores bolivianos."
+2026-12-09T22:58:03Z,stophy-parser,0.1.0,,MIT,50903622,"Documents into page-cited Markdown for AI tools: PDF, web pages, Office, OpenDocument, EPUB, archives and more."
+2026-12-09T22:58:22Z,slicevm-langchain,0.16.2,Slice Runtime Team,MIT,5273,"LangChain tool for Slice: let a model run JavaScript or TypeScript in a sandbox, locally or on Slice Cloud."
+2026-12-09T23:00:21Z,datasette-llama-server-mac,1.1.1a0,Datasette,Apache-2.0 AND MIT,12589014,"llama.cpp's llama-server 1.1.1 (b12977) for Apple Silicon Macs, for use with datasette-llama-server"
+2026-12-09T23:00:48Z,tuyere,0.2.0,Anvar Shirinbayli,MIT,38869,Sizing and tuning for Apache Spark on Kubernetes
+2026-12-09T23:02:56Z,thuztra-mcp,0.2.0,Thuztra <team@thuztra.com>,Apache-2.0,11870,MCP server for the thuztra overfitting checks: each check reported on its own.
+2026-12-09T23:03:23Z,pipecat-familiar,0.1.0,Muhammad Ahmed,BSD-2-Clause,12977,Familiar-1 full-duplex speech-to-speech service for Pipecat
+2026-12-09T23:03:47Z,winterspeak,0.0.1,Subgenius,Apache-2.0,12044,Pre-alpha placeholder: a shared meaning layer for agents that talk to each other
+2026-12-09T23:03:48Z,kiri-plugin-sdk,0.1.0a1,Kiri,Apache-2.0,6559,Zero-dependency Python SDK for building Kiri plugins
+2026-12-09T23:04:45Z,CRNPreprocessor,1.0.1,,MIT,166709,A Python library for automating the preprocessing of chemical reaction networks (CRNs).
+2026-12-09T23:05:09Z,doxtr-theme-lcars,0.1.0,Jens Frey <jens.frey@coffeecrew.org>,,972046,"Star Trek PADD / LCARS-inspired brand theme for Doxtr across HTML5, EPUB3, and LuaLaTeX PDF."
+2026-12-09T23:05:51Z,parallaxio,0.0.1,,Proprietary,565396,Parallax: safe cross-agent handoff and decision memory with private local repository context
+2026-12-09T23:07:25Z,statusmosaic,0.0.1,StatusMosaic <info@statusmosaic.com>,MIT,2091,"See your whole product at a glance. StatusMosaic Python client, coming soon."
+2026-12-09T23:07:39Z,lifeafterlaptop,0.1.0,,MIT,30065,Recover your development workspace after a crash
+2026-12-09T23:10:44Z,amirapk,0.2.0,Amir <you@example.com>,MIT,6419,کتابخانه‌ای برای اپلیکیشن بله
+2026-12-09T23:12:04Z,slicevm-mcp,0.16.2,Slice Runtime Team,MIT,19072,"Slice MCP server: give an AI agent a JS/TS sandbox. Local through the slice binary, or a stdio bridge to Slice Cloud."
+2026-12-09T23:15:04Z,runbot-mcp,1.0.5,Runbot <contact@runbot.io>,Apache-2.0,209210,"The official Runbot MCP server: trading-strategy research paid per call in x402 USDC on Base, no account, files and receipts on your machine."
+2026-12-09T23:17:03Z,slicevm-openai-agents,0.16.2,Slice Runtime Team,MIT,9864,"OpenAI Agents SDK tool for Slice: let a model run JavaScript or TypeScript in a sandbox, locally or on Slice Cloud."

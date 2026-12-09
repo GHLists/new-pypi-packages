@@ -1,188 +1,90 @@
 {
   "list": {
-    "count": 39,
-    "from": "2026-12-09T21:18:34.058542Z",
-    "path": "data/new-packages-2026-12-09T22-19-54-210929Z.csv",
-    "to": "2026-12-09T22:19:54.210929Z"
+    "count": 47,
+    "from": "2026-12-09T22:19:54.210929Z",
+    "path": "data/new-packages-2026-12-09T23-20-12-46638Z.csv",
+    "to": "2026-12-09T23:20:12.46638Z"
   },
   "pending": [
     {
       "attempts": 4,
-      "created_at": "2026-12-09T18:54:11Z",
-      "package": "Mod-Paddock",
-      "since": "2026-12-09T18:18:44.456259Z",
-      "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-09T18:55:01Z",
-      "package": "hkdfguard-abstractions",
-      "since": "2026-12-09T18:18:44.456259Z",
-      "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-09T18:56:12Z",
-      "package": "hkdfguard-cache",
-      "since": "2026-12-09T18:18:44.456259Z",
-      "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-09T18:57:33Z",
-      "package": "hkdfguard-cache-awssecretsmanager",
-      "since": "2026-12-09T18:18:44.456259Z",
-      "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-09T18:58:33Z",
-      "package": "hkdfguard-cache-azurekeymanager",
-      "since": "2026-12-09T18:18:44.456259Z",
-      "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-09T18:59:33Z",
-      "package": "hkdfguard-cache-googlesecretmanager",
-      "since": "2026-12-09T18:18:44.456259Z",
-      "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-09T19:01:05Z",
-      "package": "hkdfguard-cache-hashicorpvault",
-      "since": "2026-12-09T18:18:44.456259Z",
-      "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-09T19:02:13Z",
-      "package": "hkdfguard-cache-jsonsecretsfile",
-      "since": "2026-12-09T18:18:44.456259Z",
-      "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-09T19:03:50Z",
-      "package": "hkdfguard-cryptoprovider-aesgcm256",
-      "since": "2026-12-09T18:18:44.456259Z",
-      "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-09T19:09:41Z",
-      "package": "hkdfguard-dataencryptionkey",
-      "since": "2026-12-09T18:18:44.456259Z",
-      "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-09T19:11:44Z",
-      "package": "hkdfguard-diagnostics",
-      "since": "2026-12-09T18:18:44.456259Z",
-      "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-09T19:13:51Z",
-      "package": "hkdfguard-integration-configurationresolver",
-      "since": "2026-12-09T18:18:44.456259Z",
-      "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-09T19:15:58Z",
-      "package": "hkdfguard-integration-hashicorpvault",
-      "since": "2026-12-09T18:18:44.456259Z",
-      "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-09T19:18:29Z",
-      "package": "hkdfguard-keywrapping-awskms",
-      "since": "2026-12-09T18:18:44.456259Z",
-      "version": null
-    },
-    {
-      "attempts": 3,
       "created_at": "2026-12-09T19:20:08Z",
       "package": "hkdfguard-keywrapping-azurekeyvault",
       "since": "2026-12-09T19:20:03.713894Z",
       "version": null
     },
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-09T19:25:48Z",
       "package": "hkdfguard-keywrapping-googlekms",
       "since": "2026-12-09T19:20:03.713894Z",
       "version": null
     },
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-09T19:29:37Z",
       "package": "hkdfguard-keywrapping-hashicorpvault",
       "since": "2026-12-09T19:20:03.713894Z",
       "version": null
     },
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-09T19:39:11Z",
       "package": "hkdfguard-keywrapping-v1",
       "since": "2026-12-09T19:20:03.713894Z",
       "version": null
     },
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-09T20:40:11Z",
       "package": "hkdfguard-options",
       "since": "2026-12-09T20:21:28.24114Z",
       "version": null
     },
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-09T20:43:15Z",
       "package": "hkdfguard-options-certificate",
       "since": "2026-12-09T20:21:28.24114Z",
       "version": null
     },
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-09T20:44:54Z",
       "package": "hkdfguard-pipeline",
       "since": "2026-12-09T20:21:28.24114Z",
       "version": null
     },
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-09T20:49:53Z",
       "package": "hkdfguard-pipeline-awssecretsmanager",
       "since": "2026-12-09T20:21:28.24114Z",
       "version": null
     },
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-09T20:53:07Z",
       "package": "hkdfguard-pipeline-azurekeyvault",
       "since": "2026-12-09T20:21:28.24114Z",
       "version": null
     },
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-09T20:55:43Z",
       "package": "hkdfguard-pipeline-googlesecretmanager",
       "since": "2026-12-09T20:21:28.24114Z",
       "version": null
     },
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-09T21:13:10Z",
       "package": "hkdfguard-pipeline-hashicorpvault",
       "since": "2026-12-09T20:21:28.24114Z",
       "version": null
     },
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-09T21:14:35Z",
       "package": "hkdfguard-securefile",
       "since": "2026-12-09T20:21:28.24114Z",
@@ -190,13 +92,27 @@
     },
     {
       "attempts": 1,
-      "created_at": "2026-12-09T22:19:10Z",
-      "package": "pymetrix-macro",
-      "since": "2026-12-09T21:18:34.058542Z",
+      "created_at": "2026-12-09T22:37:27Z",
+      "package": "wano-cli",
+      "since": "2026-12-09T22:19:54.210929Z",
+      "version": null
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-09T22:36:56Z",
+      "package": "wano-framework",
+      "since": "2026-12-09T22:19:54.210929Z",
+      "version": null
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-09T22:37:41Z",
+      "package": "wano-language-server",
+      "since": "2026-12-09T22:19:54.210929Z",
       "version": null
     }
   ],
-  "serial": 44860401,
+  "serial": 44862648,
   "source_truncated": false,
-  "window": "2026-12-09T22:19:54.210929Z"
+  "window": "2026-12-09T23:20:12.46638Z"
 }
