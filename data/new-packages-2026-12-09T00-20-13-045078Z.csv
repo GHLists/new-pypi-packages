@@ -1,0 +1,40 @@
+created_at,package,version,author,license,size,summary
+2026-12-08T21:39:05Z,certbot-dns-dreamhost-api,1.0.0,Christopher Ryman,MIT,57550,"DreamHost DNS-01 authenticator plugin for Certbot, using the new DreamHost /v1 API"
+2026-12-08T23:25:54Z,clouddeck-console,0.1.0,,Apache-2.0,3769259,Open-source web console for AWS-compatible emulators
+2026-12-08T23:27:05Z,unlit,0.1.0,,MIT,1212576,A dark software factory: a board and a run engine in one tool
+2026-12-08T23:27:37Z,vtkit,0.1.1,Stefan Tatschner,EUPL-1.2,183621,"Talk to terminals via escape sequences: clipboard, notifications, progress, hyperlinks, titles, colors, images, input and queries, as library and command line tools"
+2026-12-08T23:27:47Z,civcs,0.2.2,Austin Norgaard,MIT,203948,"Version control, pull requests, checks and CI in one command. No git underneath."
+2026-12-08T23:27:48Z,civcs-ui,0.2.2,Austin Norgaard,MIT,24782,The optional web UI for ci.
+2026-12-08T23:34:18Z,polars-urlcheck,0.1.0,Drew Adlof,MIT OR Apache-2.0,49553675,"Check whether URLs resolve, and where they redirect, from Polars."
+2026-12-08T23:34:46Z,beangulp-camt,0.1.0,,GPL-2.0-only,39744,"beangulp importer for ISO 20022 camt.053 bank statements (Swiss banks such as UBS, and Wise): drafts transactions with stable bank references for idempotent re-imports, plus closing-balance assertions"
+2026-12-08T23:36:29Z,dailyscout,0.5.0,Vedoma <hello@vedoma.tech>,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",374428,"AI-powered news curation platform — fetch, filter, score, summarise, deliver"
+2026-12-08T23:38:47Z,another-engine,0.4.0,,,8444337,Native HTTP engine for another
+2026-12-08T23:41:02Z,cat-printer-mcp,0.1.0,vUvu <dev@vuvu.dev>,GPL-3.0-or-later,161206,"MCP server that prints notes, receipts and images on Bluetooth cat thermal printers"
+2026-12-08T23:43:30Z,missionctrl,0.1.0,,MIT,45961,"MissionCtrl wiring for Plugg auth, Grantz tokens, DeltaV budgets, and AxionGraph trails."
+2026-12-08T23:45:35Z,python-meter,0.1.1,,,45461,"Headless, extensible stress testing for Python."
+2026-12-08T23:45:47Z,proofofdone-agent,0.1.0,tanbopiao,Apache-2.0,32290,"Give AI agents trustworthy delivery: criteria-first, artifact acceptance, rework logging. 纯标准库三件套：判据前置、产物验收、失败回炉。"
+2026-12-08T23:46:46Z,driftly,0.1.0,,MIT,16133,Fixture-based regression checks for agent-fabric gateway behavior.
+2026-12-08T23:46:47Z,tenelis,1.0.0,,Apache-2.0,499817,Python SDK for Tenelis: Firecracker microVM sandboxes for AI agents on EU bare metal
+2026-12-08T23:48:32Z,vouchr,0.0.0,,MIT,11253,Portable Vouchr records and local export helpers for agent-fabric runs.
+2026-12-08T23:50:34Z,chronomock,0.6.0,DonislawDev,MPL-2.0,3568058,"Date arithmetic, a date calculator and holiday calendars for testing software that depends on dates: business days, month ends, leap days, dates that read two ways, ready test dates."
+2026-12-08T23:54:29Z,javel,0.1.0,"Jean-Baptiste Bayle <j2b.bayle@gmail.com>, Louis Le Saulnier <louis.lesaulnier@cea.fr>, Tobias Liau…",BSD-3-Clause,1366927,"Noise modeling and whitening tools for gravitational-wave data, written in JAX"
+2026-12-08T23:54:54Z,sealwrap,0.1.0,,Apache-2.0,68258,Pack files and directories into one encrypted container.
+2026-12-08T23:55:26Z,cerebro-core,0.1.11,"Endgame Labs, Inc.",MIT,4650259,Builds a wiki from your sources and keeps it current.
+2026-12-08T23:58:34Z,streamlit-interactive-gantt,0.2.0,EnzoAmbrosio,MIT,178643,Interactive drag-and-drop Gantt Chart component for Streamlit with full pandas compatibility.
+2026-12-08T23:59:14Z,aioactualbudget,1.0.0,Joost Lekkerkerker <joostlek@outlook.com>,MIT,38868,Asynchronous Python client for Actual Budget.
+2026-12-09T00:00:31Z,localfold,0.1.2,Sergey Ovchinnikov,Beerware,96395042,"AlphaFold 3 (and its lineage), AlphaFold 2 and ESMFold2 as native binaries - CUDA on Linux, Metal on Apple silicon: a job JSON in, a structure out."
+2026-12-09T00:03:06Z,runbarge,0.1.1,Asad Rizvi,MIT,108237,"Cheap, restart-tolerant Akash GPU boxes with a typed client, CLI and MCP server."
+2026-12-09T00:04:09Z,jax-spin,0.1.0,Francesco Mottes <49645353+fmottes@users.noreply.github.com>,Apache-2.0,455334,JAX-accelerated inference for spin models
+2026-12-09T00:07:19Z,cronplain,0.1.0,Zainal Nuzuli,MIT,18975,Translate cron expressions into plain human language. Zero dependencies.
+2026-12-09T00:09:06Z,codie-platform-service-config-lib,0.10.1,,MIT,203281,
+2026-12-09T00:09:09Z,codie-platform-auth-lib,0.3.0,,MIT,474281,
+2026-12-09T00:10:05Z,cryoem-files-mcp,0.1.0,Puneeth Reddy,BSD-3-Clause,182197,"MCP server that lets AI assistants inspect, validate and convert cryo-EM files (MRC, TIFF, EER, gain references, STAR, mdoc)."
+2026-12-09T00:10:30Z,clothoid-rust,0.1.0,,BSD-2-Clause,1653410,Python bindings for the independent Rust port of Bertolazzi and Frego's Clothoids library
+2026-12-09T00:10:30Z,heartbeat-node-mcp,0.1.0.dev0,,MIT,4584,Standard heartbeat channel MCP server for agent liveness observability
+2026-12-09T00:10:53Z,forecastevidence,0.1.0,Vladimir Petrishchev,MIT,101995,Evidence-first forecasting reports for Python
+2026-12-09T00:17:29Z,vf-verifier,0.0.1,,Apache-2.0,10307,"Reserved for the Python binding of the Verifiable Formats verifier, part of the Verifiable Formats family. Not ready for use yet."
+2026-12-09T00:17:30Z,verifiableformats,0.0.1,,Apache-2.0,10398,"Reserved for the package that pins the versions of the Verifiable Formats family that work together, part of the Verifiable Formats family. Not ready for use yet."
+2026-12-09T00:17:32Z,vbf,0.0.1,,Apache-2.0,10241,"Reserved for the Python library of the Verifiable Build Format (VBF), part of the Verifiable Formats family. Not ready for use yet."
+2026-12-09T00:18:48Z,mageml-cli,0.1.0,,Apache-2.0,9798138,"The MageML command line in Rust: help, triggers, runs, logs and health without starting Python"
+2026-12-09T00:19:03Z,aegisx.ext.jwt,0.0.1,Cochise Ruhulessin,,15916,Create and validate JSON Web Token (JWT) objects.
+2026-12-09T00:19:05Z,patchhutch,0.5.0,,"MIT License Copyright (c) 2026 Giyeok Lee Permission is hereby granted, free of charge, to any pers…",101301,Review AI-authored changes against a fixed Git commit
