@@ -1,0 +1,58 @@
+created_at,package,version,author,license,size,summary
+2026-12-09T17:23:21Z,batchmargin,0.4.0,prasadanand412,MIT,26472,Check and tune PyTorch training on CUDA with disposable benchmark runs.
+2026-12-09T17:24:47Z,zhiyi-script-tools,0.1.0,zhiyi <zhiyi@example.com>,,6039,A general-purpose Python script toolkit.
+2026-12-09T17:24:51Z,spdx3-spreadsheet,0.0.1,Takashi Ninjouji,Apache-2.0,73990,Experimental spreadsheet (xlsx) format for SPDX 3.0.1
+2026-12-09T17:25:30Z,sigil-memory,0.1.0,Sigil,MIT,93952,"Memory for any app, kept in each person's own Sigil vault: remember, recall and forget what your app learns about its users, encrypted on your side."
+2026-12-09T17:25:33Z,sigil-memory-langchain,0.1.0,Sigil,MIT,24310,"Sigil as memory for LangChain and LangGraph: a LangGraph store, a retriever and tools, with what your app learns about each user kept encrypted in that user's own Sigil vault."
+2026-12-09T17:25:35Z,sigil-memory-llamaindex,0.1.0,Sigil,MIT,13729,"Sigil as memory for LlamaIndex: a memory block, a retriever and tools, with what your app learns about each user kept encrypted in that user's own Sigil vault."
+2026-12-09T17:25:38Z,sigil-memory-crewai,0.1.0,Sigil,MIT,16889,"Sigil as memory for CrewAI: a Memory whose records live in each user's own Sigil vault, encrypted on your side, with no embeddings and no model calls."
+2026-12-09T17:26:43Z,fastclean-rs,0.1.0,Shubham Redkar,MIT AND MPL-2.0 AND ISC AND Unicode-3.0 AND Unicode-DFS-2016 AND (Apache-2.0 WITH LLVM-exception),36158236,High-performance text cleaning and normalization powered by Rust
+2026-12-09T17:28:39Z,alytricality-notebook,0.4.0,Seismiq AI,Apache-2.0,22475,IPython extension for production Python notebook tracing with alytricality
+2026-12-09T17:28:56Z,iceberg-doctor,0.1.0,,Apache-2.0,13062,Add your description here
+2026-12-09T17:30:59Z,erallm-format,0.1.1,EraLLM Contributors,Apache-2.0,47956,"Reference Checkpoint contract, codec verifier, and conformance vector toolkit for EraLLM"
+2026-12-09T17:31:55Z,erallm-quant,0.1.1,EraLLM Contributors,Apache-2.0,787908,Low-bit trellis quantization recipes and native v1 Checkpoint exporters for EraLLM
+2026-12-09T17:32:49Z,panelVI,1.0.0,"""Michael J. Deines"" <deines@purdue.edu>","BSD 3-Clause License Copyright (c) 2026, Michael J. Deines Redistribution and use in source and bin…",63826,MERFISH gene panel selection with sparse hierarchical scANVI.
+2026-12-09T17:32:56Z,erallm-eval,0.1.1,EraLLM Contributors,Apache-2.0,23764,Reproducible Fidelity and Throughput evaluation protocol toolkit for EraLLM
+2026-12-09T17:34:07Z,erallm,0.1.1,EraLLM Contributors,Apache-2.0,19420,EraLLM Python meta-package (installs erallm-format and erallm-quant)
+2026-12-09T17:34:20Z,birdbox,2.2.1,Elias Schlosser,MIT AND ISC AND CC-BY-4.0,696901,"Bird call detection in time and frequency on spectrograms, with evaluation tools"
+2026-12-09T17:36:50Z,chromosome-coverage,0.1.0,Aleš Minařík,BSD-3-Clause,179722,Chromosome coverage analysis and normalized X/Y/autosome ratios from indexed BAM and CRAM alignments or depth tables
+2026-12-09T17:38:24Z,hippocampus-memory,0.1.1,Micah Andelman,MIT,1817539,"See, search and review what Claude Code remembers about you."
+2026-12-09T17:38:58Z,loveme,0.1.0,,,2286,"loveme is a fast file manager for Android. Move, restore and clean files by extension."
+2026-12-09T17:39:13Z,spoolwatch,0.0.1,Junaid Iqbal,,2124,Placeholder for spoolWatch by Byterive: a local tracker for scheduled download jobs. Not yet released.
+2026-12-09T17:42:43Z,temporal-meko,0.1.0,Yugabyte,Apache-2.0,26968,"Meko memory for Temporal workflows: one plugin, four retry-safe activities."
+2026-12-09T17:43:27Z,sahara-client,0.2.0rc12,,LicenseRef-Sahara,136219,"The Python client library of a Sahara install: the API's types, and a thin layer for ids, the token, repeating a call that got no answer, and streams."
+2026-12-09T17:45:10Z,garmin-codemode-mcp,0.1.0,Bidule Labs,MIT,98258,"MCP server for Garmin Connect in code mode: the model writes a short Python script, only its answer reaches the context"
+2026-12-09T17:45:26Z,prent,0.1.0,Ronny Eia,MIT,792054,"Extensible, vendor-independent Python SDK for thermal label printers."
+2026-12-09T17:47:35Z,aircloud,0.1.0,Ashish <spiraldeveloper@gmail.com>,MIT,22329,Cloud Print office agent: an outbound-only relay that prints jobs from a Cloud Print server to a networked Epson printer or a Bluetooth PUQU label printer.
+2026-12-09T17:48:03Z,kosut,1.0.0,Hamza Yeşilmen,AGPL-3.0-or-later,44621,"Run heavy work from asyncio on worker processes: a cancel or timeout ends the job and every process it started, a crash fails only its own job. No dependencies."
+2026-12-09T17:52:07Z,flyteplugins-autoplace,2.16.0,Adil Fayyaz <adil@union.ai>,,23007,GKE Dynamic Workload Scheduler (flex-start) capacity search for flyte: AutoPlaceEnvironment
+2026-12-09T17:52:35Z,cwpsa-api,0.4.0,Ian Tomkins,MIT,102740,Lightweight Python wrapper for the ConnectWise Manage PSA REST API
+2026-12-09T17:52:35Z,safetocall-mcp,0.1.0,"""The Seam Sage (SafeToCall)"" <hello@safetocall.xyz>",MIT,16601,"MCP server (stdio) for SafeToCall: read-only check of an EVM contract before you send a transaction - recent upgrade, queued timelock change, who can change it. Not an audit."
+2026-12-09T17:52:38Z,langchain-safetocall,0.1.0,"""The Seam Sage (SafeToCall)"" <hello@safetocall.xyz>",MIT,44258,"LangChain tool and agent middleware for SafeToCall: check an EVM contract for recent upgrades, queued timelock changes and admin power before a transaction is sent."
+2026-12-09T17:52:40Z,agent-framework-safetocall,0.1.0,"""The Seam Sage (SafeToCall)"" <hello@safetocall.xyz>",MIT,39494,"Microsoft Agent Framework function middleware and tool for SafeToCall: check an EVM contract for recent upgrades, queued timelock changes and admin power before a transaction-sending function runs."
+2026-12-09T17:52:42Z,crewai-safetocall,0.1.0,"""The Seam Sage (SafeToCall)"" <hello@safetocall.xyz>",MIT,36389,"CrewAI tool for SafeToCall: check an EVM contract for recent upgrades, queued timelock changes and admin power before a transaction is sent."
+2026-12-09T17:52:49Z,corewsp,0.0.1,Peter Styk <peter@styk.tv>,Apache-2.0,9817,TBC
+2026-12-09T17:53:23Z,quantvectors,0.1.0,,MIT,35277,"Reference test vectors for portfolio performance statistics, with named conventions and a cross-library conformance matrix"
+2026-12-09T17:54:03Z,bazaar-radar,0.4.0,Bazaar Radar Contributors,Apache-2.0,715018,"Multilingual agentic commerce intelligence, anti-slop verification, merchant feed linter, bounded self-improving memory, and UCP-over-MCP toolkit."
+2026-12-09T17:54:19Z,mei-br,0.5.2,vstiago,MIT,544239,"Motor determinístico, zero-PII, PWA offline, CLI, API REST e servidor MCP (SDK v2) para MEI e transição para ME no Brasil (LC 123/2006, LC 238/2026 e CGSN 190/196/198)"
+2026-12-09T17:54:52Z,discovery-pulsar,0.6.0,Michele Vallisneri,MIT,175558,Next-generation pulsar-timing-array data analysis
+2026-12-09T17:54:53Z,asclepius-scan,0.2.0,Aethyr Research,Apache-2.0,8997213,Offline post-quantum readiness scanner (CBOM + ML-DSA-signed attestation)
+2026-12-09T17:56:06Z,atlas-risco-br,0.2.1,Tiago <vstiago@users.noreply.github.com>,MIT,255146,"Open-source, local-first Brazilian Climate & Disaster Risk Engine (GeoParquet 1.1 / DuckDB + Python SDK + CLI + MCP v2 + Live Rain Map)"
+2026-12-09T17:56:40Z,assigncompute,0.1.0,Alfie Macleod,,10243,Run Python functions over large datasets on idle consumer GPUs.
+2026-12-09T17:57:09Z,kronolab,0.0.1,KronoLab Team,MIT,2090,KronoLab — Business Process Simulation & Decision Intelligence
+2026-12-09T17:57:37Z,tdx_touchutilcollection,0.9.0,Wieland Hilker <Wieland@PlusPlus.One>,,35947,A collection of practical utilities for TouchDesigner.
+2026-12-09T17:58:55Z,sec-redline,0.1.0,ConvexityOS <hello@convexityos.com>,Apache-2.0,48350,"Deterministic, zero-LLM SEC 10-K and 10-Q section isolator, sentence-level redliner, and keyword-delta scorer. Pure Python stdlib."
+2026-12-09T17:59:37Z,memguard-mcp,0.13.0,open-dev-mind,MIT,363633,"Hard-enforced guardrails for AI coding agents + shared, token-frugal project memory."
+2026-12-09T17:59:42Z,weather-assist,1.0.0,Adz1DoubleD,MIT,18324,"Work weather for wind turbine technicians: WindQuest wind, gusts and lightning, CEFAS waves and tides, as a short report with a wave chart."
+2026-12-09T17:59:50Z,ch-asyncio,0.5.0,"long2ice <long2ice@gmail.com>, Leechael Yim <yanleech@gmail.com>","Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",325348,An asyncio driver for ClickHouse with native TCP support
+2026-12-09T18:00:03Z,postscanmail-mcp,0.3.0,ThoughtPunch,MIT,1522504,"Unofficial CLI, local OCR archive, and MCP server for PostScan Mail"
+2026-12-09T18:01:34Z,tagdog,1.1.0,Srikanth,MIT,102555,"Sniffs out PDF/UA failures and fixes them: audit, auto-tag and repair PDF accessibility locally."
+2026-12-09T18:01:44Z,steering-replay,2026.12.9.2,Adam Dangoor <adamdangoor@gmail.com>,MIT,67860,Replay YAML conversations against Codex prompt variants.
+2026-12-09T18:02:22Z,saasmargins,0.0.1,SaaS Margins <hello@saasmargins.com>,MIT,2386,Track AI cost per customer and see your real SaaS margins. Early placeholder: the full SDK is coming soon.
+2026-12-09T18:06:03Z,greet-tool-aryan,0.1.1,,MIT,3646,A tiny greeting package I made while learning to publish on PyPI
+2026-12-09T18:13:11Z,pyams-auth-oidc,3.0.0,Thierry Florac <tflorac@ulthar.net>,ZPL,159983,PyAMS security plug-in for OpenID Connect (OIDC) authentication
+2026-12-09T18:13:59Z,fox-point-barrier,0.1.0,Liam Freaney <lfreaney@gmail.com>,CC-BY-4.0,16354,"Fox Point Hurricane Barrier (Providence, RI) operations log, 2010-2025, from U.S. Army Corps of Engineers records"
+2026-12-09T18:15:13Z,aegisx.ext.jwa,0.1.0,Cochise Ruhulessin,,7177,JSON Web Algorithm (JWA) implementation
+2026-12-09T18:15:15Z,pulsehook,0.1.0,,MIT,27302,"Distributed webhook gateway, local tunnel CLI, and signature verification SDK"
+2026-12-09T18:15:56Z,aegisx.ext.jwk,0.1.0,Cochise Ruhulessin,,19055,JSON Web Key (JWK) types
+2026-12-09T18:17:54Z,enstables,0.2.0,yuanx749,BSD-3-Clause,416206,"Ensembl gene annotation, cross-references and homologs as pandas DataFrames, read from Ensembl's bulk files and cached locally"
