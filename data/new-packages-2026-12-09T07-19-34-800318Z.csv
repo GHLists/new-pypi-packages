@@ -1,0 +1,36 @@
+created_at,package,version,author,license,size,summary
+2026-12-09T06:24:22Z,gdstk-ng,1.1.0,"""Lucas H. Gabrielli"" <heitzmann@gmail.com>","Boost Software License - Version 1.0 - August 17th, 2003 Permission is hereby granted, free of char…",42438525,Maintained continuation of gdstk: creation and manipulation of GDSII and OASIS files.
+2026-12-09T06:31:40Z,aipass-driver-cc,0.0.1,AIPass,MIT,2100,Reserved for the AIPass project. Code arrives with 0.1.0.
+2026-12-09T06:31:50Z,sfeos-exporter,0.3.1,,MIT,154228,"Standalone GeoParquet, FlatGeobuf, and NDJSON export worker for SFEOS and other OpenSearch/Elasticsearch STAC APIs"
+2026-12-09T06:34:43Z,qdash-cli,1.11.1b1613,OQTOPUS Team <oqtopus-team@googlegroups.com>,Apache-2.0,155063,Set up and operate a QDash installation from prebuilt images
+2026-12-09T06:35:50Z,virev,0.1.0,Virev <sieun@virev.ai>,MIT,52957,Python client for the api.virev.ai Social Data API
+2026-12-09T06:38:24Z,mulbound,0.1.0,Sarthak Gupta,MIT,35444,Maximum undetectable understatement (MUL) of Value-at-Risk backtests.
+2026-12-09T06:42:03Z,morgunov-botkit,0.2.0,,MIT,32570,"What morgunov.tech's self-hosted Telegram bots share: interface language, secret masking in logs, safe text for Telegram HTML, notification priorities, Dependabot PR parsing, a ceiling on lines of co…"
+2026-12-09T06:43:11Z,regtab,0.7.9,"""Alexey O. Shigarov"" <shigarov@gmail.com>",MIT,7714779,RegTab: pattern-based extraction of recordsets from tables (RTL / ATP / ITM)
+2026-12-09T06:44:51Z,lanmsg,0.1.0,,AGPL-3.0-or-later,298380,"LAN radio-style end-to-end encrypted chat: host runs a server + TUI, others join from a browser."
+2026-12-09T06:45:45Z,pyorcad,0.2.0,PyOrCAD Contributors,Proprietary,136376,Python automation library for OrCAD Capture 17.2 (Tcl/Dbo bridge over sockets)
+2026-12-09T06:47:40Z,django-ums,0.1.1,,MIT,76524,"A reusable Django application for user management, authentication, and role-based access control."
+2026-12-09T06:50:01Z,ncmproj,0.6.3,Simone Coniglio,Proprietary (to be published),5820914,"Tying non-matching FE meshes: Weighted Average Continuity Approach (WACA) and a priori Moment Correction (Coniglio, Gogu, Morlier 2018)"
+2026-12-09T06:53:30Z,ada-speech,0.1.1,ADA contributors,MIT,54968,"ADA-STT: fast, CPU-friendly Tamil speech-to-text (Whisper base fine-tune, int8, 78 MB)."
+2026-12-09T06:53:52Z,pubinfo-foundation,0.1.0,,,10528,按宿主权限调用独立安装的业务服务
+2026-12-09T06:56:21Z,cleantranscript,0.1.0,Linnan Zhao <contact@cleantranscript.com>,MIT,14709,"Zero-dependency Python CLI & client to fetch clean, timestamp-free YouTube & Shorts transcripts (TXT, Obsidian Markdown, SRT, WebVTT, JSON) via CleanTranscript or Remote MCP."
+2026-12-09T06:56:42Z,content-harness,0.0.1,,MIT,4869,Let your agent make short-form video and post it from your phone. Early preview.
+2026-12-09T06:57:39Z,pubinfo-foundation-control,0.1.0,,,88449,平台服务登记、模块管理与内部请求签发
+2026-12-09T06:59:22Z,installguard,0.1.0,Athul Nayak,,11083,Check packages against the OSV vulnerability database before installing them
+2026-12-09T06:59:23Z,pytest-useblacksmith,0.1.0,Blacksmith,MIT,99071,Speed up pytest by only running tests impacted by a change.
+2026-12-09T07:00:22Z,papilio-cli,0.1.0,,MIT,26821,Shared Rich terminal presentation for Papilio
+2026-12-09T07:02:50Z,rustle-sync,0.1.0,,Apache-2.0,400649,Rustle Sync: peer-to-peer file synchronization client and daemon
+2026-12-09T07:03:44Z,indus-memory,1.1.1,Huligesh D Hosamani Pavar <huligeshdh10@gmail.com>,MIT,151150,"Persistent, auditable memory for Sarvam Indus - local-first store with a skill protocol (unofficial, not affiliated with Sarvam AI)"
+2026-12-09T07:03:46Z,pubinfo-memory,1.18.1,,,7615,平台长期记忆合同、上下文与运行内待保存操作
+2026-12-09T07:03:54Z,pubinfo-knowledge,1.19.0,,"# Open Source License Dify is licensed under a modified version of the Apache License 2.0, with the…",1420174,复用平台基础设施的独立 Classic 与 KnowledgeFS 知识库实现
+2026-12-09T07:04:01Z,pubinfo-skills,1.18.0,,,8267,平台 Skill 包合同、资料读取与沙箱脚本准备
+2026-12-09T07:07:09Z,pubinfo-mcp-tools,1.18.1,,"# Open Source License Dify is licensed under a modified version of the Apache License 2.0, with the…",94023,复用平台身份、存储与凭据的 MCP 工具模块
+2026-12-09T07:07:17Z,pubinfo-runtime-sdk,1.18.6,,,60486,Agent HTTP 协议、客户端与共享配置
+2026-12-09T07:07:27Z,ai-structural-memory,0.1.1,Jonathan Meza <jduplantier44@gmail.com>,MIT,47303,Memoria estructural determinista para agentes de IA
+2026-12-09T07:08:02Z,pubinfo-workflow,0.3.8,,,57654,在 Python 进程内执行 Workflow 图与已安装的节点插件
+2026-12-09T07:08:39Z,mlverify,1.0.0rc1,Yuan Yan Peng,MIT,1204620,"Your agent trains. MLverify decides which score counts: leak checks, sealed holdouts and pre-registered claims for image-recognition contests."
+2026-12-09T07:08:44Z,waldur-site-agent-gitlab-pipeline,1.0.8,OpenNode Team <info@opennodecloud.com>,,98091,GitLab plugin (provisions resources by running pipelines or opening merge requests)
+2026-12-09T07:09:28Z,projectflow-mcp,0.2.0,ProjectFlow <hello@projectflow.thuthuka.tech>,MIT,24606,Official Model Context Protocol (MCP) server for ProjectFlow
+2026-12-09T07:11:18Z,truesight-agent,0.2.0,Minimap Labs,MIT,58841,Agent that investigates a production incident and pinpoints the root cause.
+2026-12-09T07:12:02Z,tongclaw-a2ui-agent,0.1.0,China Unicom <tongtong@chinaunicom.cn>,MIT,38641,"A2UI agent-side SDK: catalog-driven prompt generation, model output repair/normalization, streaming frame splitting, and form state machine. Framework-agnostic."
+2026-12-09T07:19:15Z,garmin-hero-generator,0.1.0,Waclaw Kusnierczyk,MIT,3386393,"Store hero images for Garmin watch faces: model-drawn layouts with blank screens, filled with a face's own frames"
