@@ -1,0 +1,28 @@
+created_at,package,version,author,license,size,summary
+2026-12-09T06:52:56Z,quantulum-rs,0.1.0,quantulum-rs contributors,MIT,6662935,"Fast, deterministic native Rust port of quantulum3 for extracting quantities, units, and uncertainties from English text."
+2026-12-09T07:23:39Z,MochaWaffles-LTR329,0.0.5,MochaWaffles <mochawaffles.mw@gmail.com>,MIT,7762,Python library for interfacing with MochaWaffles LTR329 Breakout Board
+2026-12-09T07:29:12Z,tracehound,0.1.0a2,Shan Asif,MIT,222965,"Offline, dependency-graph root-cause engine for distributed systems."
+2026-12-09T07:39:13Z,chilo-sls,1.0.0b1,Paul Cruse III,Apache 2.0,163723,"DRY, configurable, declarative framework for building AWS Lambda APIs and event processors"
+2026-12-09T07:40:19Z,gevanni,0.22.0,,MIT,553212,Generate and save media from JSON jobs with provider APIs
+2026-12-09T07:41:30Z,websession-guard,0.1.1,RunzhouLi,Apache-2.0,47408,Write-safe async HTTP session guard for cookie/form web systems without idempotency keys
+2026-12-09T07:42:03Z,coddywork,0.2.0,godzheng,MIT,4160,A local test package for pip packaging experiments
+2026-12-09T07:48:21Z,wprotect,0.1.0,"""WILLIAM R."" <wisrovi.rodriguez@gmail.com>",MIT,188007,"Autonomous IP protection, Nuitka native compilation, AES-256-GCM in-memory model loader, and DevSecOps container/Kubernetes hardening platform for Python AI microservices."
+2026-12-09T07:51:50Z,llm-replay-cli,0.1.0,chetan1804,MIT,109003,"Record LLM API calls once, replay them forever. Fast, deterministic and free LLM tests in CI."
+2026-12-09T07:52:44Z,ephysflow,2.0.0,Liu Xiaodong <greg.xd.lau@gmail.com>,MIT,517978,"EphysFlow: Reproducible, QC-first, animal-level in-vivo electrophysiology pipeline with CanonicalEphysBundle & guardrailed downstream primitives"
+2026-12-09T07:53:09Z,cmk-up,0.5.0,Checkmk GmbH,GPL-2.0-only,218576,"Builds Checkmk sites, hosts, rules and BI from a YAML playbook"
+2026-12-09T07:54:56Z,docklens-mcp,0.3.0,,MIT,585232,"Read-only, token-budgeted Docker and Compose diagnostic MCP server"
+2026-12-09T07:55:37Z,nano-banana-3-mcp,1.1.2,Callmodels <support@callmodels.dev>,"MIT License Copyright (c) 2026 Callmodels (https://callmodels.dev) Permission is hereby granted, fr…",29761,"Google Nano Banana 3 MCP server (1K–8K, transparent RGBA PNG & batch upscale), OAuth 2.1 CLI & UI asset skill for Claude, Claude Code, Google Antigravity & Cursor (15 Free Starter Credits)."
+2026-12-09T07:55:51Z,hardfence,1.0.0,hardfence contributors,MIT,414108,"Soft prompts get ignored. Deterministic zero-token Python guardrails for Claude Code, Cursor, Codex & Antigravity — stop token burn, MCP bloat, secret leaks, edit races, and AI slop."
+2026-12-09T07:57:23Z,callmodels-mcp,1.1.2,Callmodels <support@callmodels.dev>,"MIT License Copyright (c) 2026 Callmodels (https://callmodels.dev) Permission is hereby granted, fr…",29746,"Callmodels MCP server & OAuth 2.1 CLI: Nano Banana 3 8K/transparent PNG, 45s video, dubbing, podcasts and Suno music for Claude, Claude Code, Antigravity, Cursor & Codex (15 Free Starter Credits)."
+2026-12-09T07:57:43Z,aitrain,0.1.0,Mervin Praison,MIT,7065,The PraisonAI Train CLI for YAML-configured fine-tuning and dataset validation
+2026-12-09T07:58:29Z,federated-data-gateway,0.1.0,abin-m,MIT,63404,"Config-driven gateway that syncs records from HTTPS APIs into PostgreSQL and serves them by role, with anonymized views and aggregates."
+2026-12-09T07:59:49Z,rsakit,0.1.1,kaizensecurity <kaizenphp@gmail.com>,MIT,35844,"Pure-Python RSA attack toolkit for CTF players: Wiener, Fermat, Pollard p-1, common modulus, Håstad broadcast, batch GCD, and an auto-solver."
+2026-12-09T08:02:00Z,formguard-verify,0.1.0,,MIT,70844,"FormGuard server-side verifier. The FormGuard API checks email, phone and URL fields; this SDK only verifies the signed result (Ed25519 token) on your server, bound to the submitted values."
+2026-12-09T08:02:24Z,pqt-listen,0.1.0,Ruben Serradas,MPL-2.0,40472,"Read the post you are reading aloud, in Phonon's on-device voices, from pqt"
+2026-12-09T08:04:59Z,shellrewind,0.1.0,Kibru,MIT,32258,"Your year in the terminal, Wrapped-style. Reads your bash, zsh or fish history, fully offline."
+2026-12-09T08:05:48Z,cashflow-tracker,1.0.1,cashflow-tracker,MIT,13349,现金流测算双 Agent：收支采集 Agent 汇总每日营收、货款、房租人工支出；现金流 Agent 滚动测算资金结余、预判资金紧张节点、提醒预留货款、梳理应收应付，给出资金周转参考建议。
+2026-12-09T08:07:45Z,file-organizer-agent,1.0.1,file-organizer-agent,MIT,12852,文件整理双 Agent：扫描 Agent 遍历文件夹识别文件类型、日期；归类 Agent 按业务规则重命名、建立目录，规避重复覆盖风险，输出整理清单。
+2026-12-09T08:12:47Z,edotools-sdk,0.1.0,EDO Tools <support@edotools.ru>,MIT,38094,"Sync & Async Python SDK and CLI for Russian UPD 5.03 XML validation, autofix, 5.01->5.03 migration, generation, and PDF rendering via EDO Tools API."
+2026-12-09T08:13:00Z,teste-de-cidadania-portugal,1.0.0,Nesra Vomigarbi,CC-BY-4.0,80735,"Portuguese nationality statistics (INE acquisitions 2008-2025, Eurostat 1998-2024, Central Registry 1995-2024, IRN applications 2020-2025), CIPLE A2 exam data and the 2026 citizenship test rules as C…"
+2026-12-09T08:13:54Z,jfd2hfe,1.1.0,,GPL-3.0-or-later,70901,"Convert ADFFS JFD floppy images to HFE for Gotek/FlashFloppy, recreating the recorded copy-protection errors"
+2026-12-09T08:14:21Z,sassy-md,0.1.0,Thilo Duve,Apache-2.0,153060,Fast Shrake-Rupley solvent accessible surface areas of molecules and their beads over MD trajectories
