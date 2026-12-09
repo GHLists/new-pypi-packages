@@ -1,27 +1,34 @@
 {
   "list": {
-    "count": 47,
-    "from": "2026-12-09T02:18:35.954951Z",
-    "path": "data/new-packages-2026-12-09T03-18-37-991625Z.csv",
-    "to": "2026-12-09T03:18:37.991625Z"
+    "count": 40,
+    "from": "2026-12-09T03:18:37.991625Z",
+    "path": "data/new-packages-2026-12-09T04-21-43-829711Z.csv",
+    "to": "2026-12-09T04:21:43.829711Z"
   },
   "pending": [
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-09T00:22:11Z",
       "package": "crusoe-mill",
       "since": "2026-12-09T00:20:13.045078Z",
       "version": null
     },
     {
-      "attempts": 4,
-      "created_at": "2026-12-08T23:33:56Z",
-      "package": "pypi-engine",
-      "since": "2026-12-08T23:20:15.472456Z",
+      "attempts": 1,
+      "created_at": "2026-12-09T04:00:08Z",
+      "package": "llama-index-tools-vericto",
+      "since": "2026-12-09T03:18:37.991625Z",
       "version": null
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-09T03:35:53Z",
+      "package": "zzpyramid2",
+      "since": "2026-12-09T03:18:37.991625Z",
+      "version": "0.0.1"
     }
   ],
-  "serial": 44813588,
+  "serial": 44815767,
   "source_truncated": false,
-  "window": "2026-12-09T03:18:37.991625Z"
+  "window": "2026-12-09T04:21:43.829711Z"
 }
