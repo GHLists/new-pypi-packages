@@ -1,48 +1,146 @@
 {
   "list": {
-    "count": 57,
-    "from": "2026-12-09T17:22:50.048565Z",
-    "path": "data/new-packages-2026-12-09T18-18-44-456259Z.csv",
-    "to": "2026-12-09T18:18:44.456259Z"
+    "count": 39,
+    "from": "2026-12-09T18:18:44.456259Z",
+    "path": "data/new-packages-2026-12-09T19-20-03-713894Z.csv",
+    "to": "2026-12-09T19:20:03.713894Z"
   },
   "pending": [
     {
       "attempts": 1,
+      "created_at": "2026-12-09T18:54:11Z",
+      "package": "Mod-Paddock",
+      "since": "2026-12-09T18:18:44.456259Z",
+      "version": null
+    },
+    {
+      "attempts": 2,
       "created_at": "2026-12-09T18:11:56Z",
       "package": "SideLdeger",
       "since": "2026-12-09T17:22:50.048565Z",
       "version": null
     },
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-09T15:19:15Z",
       "package": "capsule-evidence",
       "since": "2026-12-09T15:18:37.122094Z",
       "version": null
     },
     {
-      "attempts": 2,
+      "attempts": 1,
+      "created_at": "2026-12-09T18:55:01Z",
+      "package": "hkdfguard-abstractions",
+      "since": "2026-12-09T18:18:44.456259Z",
+      "version": null
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-09T18:56:12Z",
+      "package": "hkdfguard-cache",
+      "since": "2026-12-09T18:18:44.456259Z",
+      "version": null
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-09T18:57:33Z",
+      "package": "hkdfguard-cache-awssecretsmanager",
+      "since": "2026-12-09T18:18:44.456259Z",
+      "version": null
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-09T18:58:33Z",
+      "package": "hkdfguard-cache-azurekeymanager",
+      "since": "2026-12-09T18:18:44.456259Z",
+      "version": null
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-09T18:59:33Z",
+      "package": "hkdfguard-cache-googlesecretmanager",
+      "since": "2026-12-09T18:18:44.456259Z",
+      "version": null
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-09T19:01:05Z",
+      "package": "hkdfguard-cache-hashicorpvault",
+      "since": "2026-12-09T18:18:44.456259Z",
+      "version": null
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-09T19:02:13Z",
+      "package": "hkdfguard-cache-jsonsecretsfile",
+      "since": "2026-12-09T18:18:44.456259Z",
+      "version": null
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-09T19:03:50Z",
+      "package": "hkdfguard-cryptoprovider-aesgcm256",
+      "since": "2026-12-09T18:18:44.456259Z",
+      "version": null
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-09T19:09:41Z",
+      "package": "hkdfguard-dataencryptionkey",
+      "since": "2026-12-09T18:18:44.456259Z",
+      "version": null
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-09T19:11:44Z",
+      "package": "hkdfguard-diagnostics",
+      "since": "2026-12-09T18:18:44.456259Z",
+      "version": null
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-09T19:13:51Z",
+      "package": "hkdfguard-integration-configurationresolver",
+      "since": "2026-12-09T18:18:44.456259Z",
+      "version": null
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-09T19:15:58Z",
+      "package": "hkdfguard-integration-hashicorpvault",
+      "since": "2026-12-09T18:18:44.456259Z",
+      "version": null
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-09T19:18:29Z",
+      "package": "hkdfguard-keywrapping-awskms",
+      "since": "2026-12-09T18:18:44.456259Z",
+      "version": null
+    },
+    {
+      "attempts": 3,
       "created_at": "2026-12-09T16:57:48Z",
       "package": "interloper-polars",
       "since": "2026-12-09T16:19:11.258437Z",
       "version": null
     },
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-09T17:11:18Z",
       "package": "seams-mongo",
       "since": "2026-12-09T16:19:11.258437Z",
       "version": "0.1.0"
     },
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-09T17:02:05Z",
       "package": "tz-ps-conductor",
       "since": "2026-12-09T16:19:11.258437Z",
       "version": null
     }
   ],
-  "serial": 44849941,
+  "serial": 44852409,
   "source_truncated": false,
-  "window": "2026-12-09T18:18:44.456259Z"
+  "window": "2026-12-09T19:20:03.713894Z"
 }

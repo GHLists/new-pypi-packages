@@ -1,0 +1,40 @@
+created_at,package,version,author,license,size,summary
+2026-12-09T18:19:37Z,bai.keyrings.codeartifact,2.0.1,Pepe Barbe,,21939,Automatically retrieve credentials for AWS CodeArtifact (BrightAI fork of keyrings.codeartifact).
+2026-12-09T18:22:34Z,lexpile,0.3.0,Benjamin Van Adrichem,Apache-2.0,1024101,"Law that compiles: typed-sentence legal documents checked by code, with a package for patent office action responses"
+2026-12-09T18:28:22Z,blade-spatial,0.2.0,Kummerfeld Lab,MIT,47005,Artifact removal workflows for Visium and Visium HD spatial transcriptomics data
+2026-12-09T18:29:06Z,hypergumbo-lang-scip-java,11.0.0,Hypergumbo contributors,AGPL-3.0-or-later,66834,SCIP-backed Java and Kotlin analyzer for hypergumbo (scip-java integration)
+2026-12-09T18:29:08Z,hypergumbo-lang-scip-typescript,11.0.0,Hypergumbo contributors,AGPL-3.0-or-later,74889,SCIP-backed TypeScript and JavaScript analyzer for hypergumbo (scip-typescript integration)
+2026-12-09T18:29:11Z,odoo-addon-website-sale-product-multiple-qty,19.0.1.0.0.4,"Camptocamp SA, Odoo Community Association (OCA)",AGPL-3,44449,Allows setting a multiple quantity for products on the website.
+2026-12-09T18:30:31Z,frit-frontend-mcp,0.0.1,Austin S. Hemmelgarn,GPL-3.0-or-later,79226,Ferroin's ROM Indexing Tool (MCP server interface)
+2026-12-09T18:30:32Z,frit-native-7z,0.0.1,"""Austin S. Hemmelgarn"" <austin@netdata.cloud>",LGPL-2.1-or-later AND BSD-2-Clause AND BSD-3-Clause,4121475,Ferroin's ROM Indexing Tool (native 7-Zip bindings)
+2026-12-09T18:30:36Z,frit-native-chd,0.0.1,"""Austin S. Hemmelgarn"" <austin@netdata.cloud>",GPL-3.0-or-later AND BSD-3-Clause AND MIT AND Apache-2.0 AND Zlib,4609662,Ferroin's ROM Indexing Tool (native CHD reader and writer)
+2026-12-09T18:30:41Z,frit-native-dat,0.0.1,"""Austin S. Hemmelgarn"" <austin@netdata.cloud>",GPL-3.0-or-later AND MIT,1419989,Ferroin's ROM Indexing Tool (native XML DAT parser)
+2026-12-09T18:33:36Z,umbra-ttv,0.1.0,Victoria Lopatynska,MIT,263926,Amortized simulation-based inference of hidden exoplanets from Kepler + TESS transit timing variations
+2026-12-09T18:34:11Z,erasure-audit,0.2.0,Ian Milkowski <ianmilkowski@gmail.com>,MIT,102706,"Zero-dependency Python SDK and CI regression gate for catching ghost data after DELETE and UPDATE in RAG, vector DB, FTS, and cache pipelines."
+2026-12-09T18:35:22Z,openpixl,0.1.4,Akatan,Apache-2.0,18269,Official Python SDK for session-based AI image generation with consistent characters.
+2026-12-09T18:37:13Z,glansu,0.0.1,,Apache-2.0,1786,Reserved for an upcoming project.
+2026-12-09T18:37:15Z,glansu-cli,0.0.1,,Apache-2.0,1837,Reserved for an upcoming project.
+2026-12-09T18:37:51Z,hegemony-secret-bitwarden-sm,0.8.0,,AGPL-3.0-or-later,72141,Bitwarden Secrets Manager secret backend plugin for Hegemony
+2026-12-09T18:38:42Z,lazy-dinox,0.2.0,"Joshua Chen, Michael Brennan, Thomas O'Leary-Roseberry",MIT,207111,Reduced-space conditional inference with DINO surrogates and FlowJAX
+2026-12-09T18:41:29Z,freeimagetovideo-mcp,0.1.0,Free Image to Video <support@freeimagetovideo.ai>,MIT,8020,Zero-dependency Python MCP server and Streamable HTTP Remote MCP client for Free Image to Video (MiniMax H3 API).
+2026-12-09T18:43:42Z,freeimagetovideo-skill,0.1.0,Free Image to Video <support@freeimagetovideo.ai>,MIT,7220,"Install the Free Image to Video Agent Skill (SKILL.md) into Claude Code, Cursor, Windsurf, Cline, or Codex."
+2026-12-09T18:46:17Z,agesecrets,0.1.0,Bas Nijholt <bas@nijho.lt>,MIT,191116,Unlock-once post-quantum agenix CLI for humans and agents
+2026-12-09T18:47:06Z,unfinished-machines,0.1.0,Unfinished Machines,MIT,133927,Send agent events and traces to Unfinished Machines
+2026-12-09T18:49:13Z,swarmscan-ai,0.0.1,Om Sonie,MIT,9224,Monitoring and scanning multi-agent AI systems for hidden misbehaviour
+2026-12-09T18:50:22Z,verdictledger,0.1.0,ledgerwerk,Apache-2.0,125992,"File-backed, agent-oriented code review ledger"
+2026-12-09T18:51:33Z,boobook-watch,0.1.0,liyifreddy,MIT,334453,"Keep unattended GPU job chains moving, and make sure someone knows when they stop."
+2026-12-09T18:52:50Z,snakegrow-tt,0.1.0,Tiffany Timbers,,5608,Add your description here
+2026-12-09T19:00:49Z,rb2-otel,0.0.1rc1,,MIT,6746,OpenTelemetry observability for the ragbits AG-UI serving layer — imports as rb2.otel
+2026-12-09T19:02:12Z,rb2-permissions,0.0.1rc1,,MIT,32316,"Customizable scopes, role-to-scope mappings and per-user grants with an admin UI — a serve extension"
+2026-12-09T19:04:06Z,rb2-pets,0.0.1rc1,,MIT,54089,Selectable animated pets with per-user grants and achievements
+2026-12-09T19:04:07Z,go-termfinder-python,0.1.1,,MIT,44445,"Gene Ontology enrichment analysis, ported from GO-TermFinder"
+2026-12-09T19:04:44Z,ovos-skill-cooking-teacher,0.1.0a1,emkay-voice,Apache-2.0,737433,"A patient cooking teacher: safe in the kitchen, clean hands and raw meat, the food groups, measuring – and cooking a recipe together, step by step, with the recipe helper's cookbooks. Made for Emkay,…"
+2026-12-09T19:05:14Z,rb2-search,0.0.1rc1,,MIT,23509,Literal search over a user's conversation history for the ragbits serving layer — a serve extension
+2026-12-09T19:07:15Z,scrapeoff,0.1.0,Benchmarked,MIT,163607,"Put your scrapers in a scrapeoff: run them on the same inputs and measure cost, coverage, fields, fake rows and stability."
+2026-12-09T19:09:10Z,modpaddock,1.2.0,,,18094,A graphical BeamNG mod manager powered by the BeamNG Mod Index API
+2026-12-09T19:09:45Z,veyl-tfhe,0.1.1,Vladymyr,MIT,734805,TFHE on NVIDIA GPUs: encrypted Boolean gates and integer arithmetic on CuPy arrays
+2026-12-09T19:14:11Z,calendar-features,0.0.2,Murabei Data Science,BSD-3-Clause License,42313,Calendar feature engineering for time-series (BR holidays).
+2026-12-09T19:17:42Z,ffpopt,1.5.1,"""Timothy J. Giese"" <TimothyJGiese@gmail.com>, Zeke Piskulich <piskulichz@gmail.com>, Nate Levinzon…","MIT License Copyright (c) 2026 Timothy J. Giese, Zeke Piskulich, Nate Levinzon Permission is hereby…",22501409,force field parameter optimizer
+2026-12-09T19:18:40Z,cocoshell,0.0.1,Cocoshell Technologies,Proprietary. All rights reserved.,3538,Cocoshell Code: a coding agent that cannot make your code worse. Coming soon.
+2026-12-09T19:18:42Z,cocoshell-code,0.0.1,Cocoshell Technologies,Proprietary. All rights reserved.,3626,Cocoshell Code: a coding agent that cannot make your code worse. Coming soon.
+2026-12-09T19:19:16Z,ytpx,0.1.0a2,Steven Zimmerman,MIT OR Apache-2.0,155004,"A practical manager for yt-dlp downloads, engines, and resumable archives"
