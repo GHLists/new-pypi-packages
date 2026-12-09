@@ -1,0 +1,64 @@
+created_at,package,version,author,license,size,summary
+2026-12-09T13:23:57Z,pretrain,0.2.0,pretrain contributors,MIT,129026,"Build, pretrain and fine-tune text-to-text and text-to-image models, convert weights between .pt/.npz/.safetensors/.gguf, and test what your GPU can train."
+2026-12-09T13:26:15Z,neo-e-means,0.1.0,Alireza Hashemi,MIT,81179,"NEO-e-means: NEO-K-Means (non-exhaustive, overlapping k-means with outlier detection) trained with the e-means mini-batch EMA recipe; drop-in replacement for faiss e-means"
+2026-12-09T13:26:50Z,atomforge-mace,0.1.0,the atomforge developers,Apache-2.0,29341,"MACE foundation models (MP, MPA, OMAT, MatPES, MH) for atomforge."
+2026-12-09T13:27:33Z,lupaxa-mysql-database-size,0.1.0,The Lupaxa Project,"MIT License Copyright (c) The Lupaxa Project Permission is hereby granted, free of charge, to any p…",14444,Report MySQL table row counts and on-disk sizes for a database.
+2026-12-09T13:28:49Z,bacpicker,0.1.0,Steve Karg <skarg@users.sourceforge.net>,Apache-2.0,362140,"BACnet/IP conformance test tool based on ANSI/ASHRAE 135.1, built on BACpypes3"
+2026-12-09T13:31:01Z,lupaxa-mysql-describer,0.1.0,The Lupaxa Project,"MIT License Copyright (c) The Lupaxa Project Permission is hereby granted, free of charge, to any p…",14164,Describe MySQL database tables from the command line or as a library.
+2026-12-09T13:31:25Z,lupaxa-mysql-migrations,0.1.0,The Lupaxa Project,"MIT License Copyright (c) The Lupaxa Project Permission is hereby granted, free of charge, to any p…",14847,Apply ordered SQL migration files to a MySQL or MariaDB database.
+2026-12-09T13:31:32Z,inphase,0.1.0rc1,Seth Dixon,MIT,4123677,"Check and audit AI coding agent instructions across harnesses and machines, and compile repository policy."
+2026-12-09T13:31:48Z,lupaxa-mysql-user-permissions,0.1.0,The Lupaxa Project,"MIT License Copyright (c) The Lupaxa Project Permission is hereby granted, free of charge, to any p…",12993,"List MySQL users, hosts, and global privileges from system tables."
+2026-12-09T13:33:02Z,votetracker,0.1.0,Hydra Bot,MIT,56997,Official Python SDK for the VoteTracker API and webhook forwarding
+2026-12-09T13:33:25Z,python-agentic-evolve,0.4.1,The AgenticEvolve Authors,MIT,45917,AgenticEvolve: LLM program evolution by persistent agentic sessions.
+2026-12-09T13:33:38Z,phala,0.1.0,Phala Contributors,Apache-2.0,86230,From-scratch Reinforcement Learning library with Python algorithms and a C++20 core
+2026-12-09T13:34:36Z,mucli-cli,0.1.0,nesquikcode,MIT,83405,"Install, update, configure and run the tamuco server as a user service."
+2026-12-09T13:37:59Z,arborml,2.0.0,Tarik Sadat <tarik.sadat@uphf.fr>,GPL-3.0-only,145409,A code-free GUI for tree-based machine learning prediction of material properties
+2026-12-09T13:38:03Z,nqcp-query,0.1.0,,,3185,Python package for NQCP query tools
+2026-12-09T13:39:03Z,wheeldrift,0.2.1,Mohd Talib,Apache-2.0,14321702,Flags what a new Python package release can do that the previous one could not.
+2026-12-09T13:41:19Z,flamapy-countless,0.1.0,Juanma Quijada,AGPL-3.0-or-later,2713505,"flamapy plugin: exact counting, feature analysis and uniform sampling of feature models with the countless d-DNNF compiler (native, no external binaries)"
+2026-12-09T13:43:21Z,pybee.core,0.5.0,,,15604,提供常用的函数方便打包和部署
+2026-12-09T13:43:55Z,olat-mcp,0.1.0,Patrick Moore,Apache-2.0,205417,MCP server for UZH's OLAT (OpenOLAT at lms.uzh.ch)
+2026-12-09T13:46:01Z,airflow-provider-paymos,1.0.0,Paymos Labs <support@paymos.io>,MIT,97228,"Paymos provider for Apache Airflow — custodial crypto payments (USDT, USDC, USD1, DAI stablecoins and gold-backed XAUT) via Paymos Merchant API v1."
+2026-12-09T13:46:20Z,paymos-pydantic-ai,1.0.0,Paymos Labs <support@paymos.io>,MIT,100936,Official Pydantic AI Capability and FunctionToolset for Paymos custodial stablecoin and XAUT crypto payments
+2026-12-09T13:46:31Z,dagster-paymos,1.0.0,Paymos Labs <support@paymos.io>,MIT,82871,"Official Dagster integration for Paymos — custodial crypto payment processor for stablecoins and tokenized gold (invoices, payment channels, refunds, balances, withdrawals, and webhooks)."
+2026-12-09T13:47:51Z,tertaut-sdk,3.0.1,,MIT OR Apache-2.0,10892,"Official Python SDK for Tertaut Software Licensing (Ed25519 offline verification, HWID binding, activation, and metering)"
+2026-12-09T13:49:18Z,ecosim-studio,0.0.2,Sergio Rivero <sergiolmrivero@gmail.com>,GPL-3.0-only,140682,"Local web interface for EcoSimpy agent-based models: model and scenario forms, code skeletons, simulation runs and results dashboard"
+2026-12-09T13:51:02Z,lupaxa-postgresql-database-size,0.1.0,The Lupaxa Project,"MIT License Copyright (c) The Lupaxa Project Permission is hereby granted, free of charge, to any p…",13469,Report PostgreSQL public table sizes as a plain-text summary.
+2026-12-09T13:53:22Z,contract-data-model,0.1.0,Open Source Legal,MIT,77082,"Standardized JSON representations of the OpenContracts data model, as Python types and JSON Schema."
+2026-12-09T13:53:38Z,restfool,0.1.0,Wisdom Dakoh,,45071,
+2026-12-09T13:53:50Z,flin-image-mcp,0.3.0,,,38244,A local MCP server for OpenAI and Google image generation and editing
+2026-12-09T13:53:57Z,ruo,0.1.0,Ruo Lab,MIT,3010,"Core primitives, style engine, layout and reconciler for Ruo"
+2026-12-09T13:53:58Z,ruo-lang,0.1.0,Ruo Lab,MIT,2302,JSX language support for Ruo: transform and import hook
+2026-12-09T13:53:59Z,ruo-ui,0.1.0,Ruo Lab,MIT,2257,Official UI components and default theme for Ruo
+2026-12-09T13:56:14Z,AcademicSync,1.0.1,adithyaNeuralLab <adithyam438@gmail.com>,MIT,337671,"Academic Activity Automation for calendars, timetables, lesson plans, OBE CO-PO attainment, attendance, exams, NBA/NAAC accreditation, faculty portfolios, analytics, and web dashboard."
+2026-12-09T13:56:46Z,atomforge-tace,0.1.0,the atomforge developers,Apache-2.0,27653,atomforge model plugin for the TACE/TECE foundation interatomic potentials.
+2026-12-09T13:56:46Z,parzerpy,0.1.0,"Scott Chamberlain, Alban Sagouis",MIT,241721,Parse messy geographic coordinates into decimal degrees
+2026-12-09T13:56:53Z,lupaxa-postgresql-describer,0.1.0,The Lupaxa Project,"MIT License Copyright (c) The Lupaxa Project Permission is hereby granted, free of charge, to any p…",13417,Describe PostgreSQL public schema tables as plain-text column listings.
+2026-12-09T13:57:30Z,ortrap,0.1.0,Khalid Sulaiman Al-Mulaify <khalidpythonist@gmail.com>,MIT,30464,"Finds conditions that are always True or always False because of how Python reads or and and, and explains them in plain English."
+2026-12-09T13:57:57Z,lupaxa-postgresql-migrations,0.1.0,The Lupaxa Project,"MIT License Copyright (c) The Lupaxa Project Permission is hereby granted, free of charge, to any p…",15076,Apply numbered SQL migration files to PostgreSQL with dry-run support.
+2026-12-09T13:58:18Z,thetifo,0.1.0,The TIFO,MIT,19099,Official The TIFO SDK for Python: live football and cricket data over REST and SSE
+2026-12-09T13:58:46Z,zae-tunnel,0.1.0,"Zero A.E., LLC",MIT,14892705,"zae-tunnel's client for Python, under asyncio"
+2026-12-09T13:59:10Z,lupaxa-postgresql-user-permissions,0.1.0,The Lupaxa Project,"MIT License Copyright (c) The Lupaxa Project Permission is hereby granted, free of charge, to any p…",12964,"List PostgreSQL users, roles, and privileges from system catalogs."
+2026-12-09T14:00:53Z,lupaxa-sqlite-database-size,0.1.0,The Lupaxa Project,"MIT License Copyright (c) The Lupaxa Project Permission is hereby granted, free of charge, to any p…",11921,Rough SQLite per-table size estimates from file size and row counts.
+2026-12-09T14:01:44Z,phenocel,0.1.0,Alejandro (blaasshhh),Apache-2.0,397642,Zero-GPU First inverse pharmacotranscriptomics engine and MCP server built on google/cellgemma-e4b
+2026-12-09T14:02:43Z,lupaxa-sqlite-describer,0.1.0,The Lupaxa Project,"MIT License Copyright (c) The Lupaxa Project Permission is hereby granted, free of charge, to any p…",11453,Describe SQLite table columns from the command line or Python API.
+2026-12-09T14:04:08Z,lupaxa-sqlite-migrations,0.1.0,The Lupaxa Project,"MIT License Copyright (c) The Lupaxa Project Permission is hereby granted, free of charge, to any p…",12945,Apply numbered SQL migration files to SQLite databases.
+2026-12-09T14:07:57Z,tinypilot-sdk,1.0.0,,MIT,16390,Python client for a TinyPilot Voyager running TinyPilot Pro 3.5.0 or later
+2026-12-09T14:08:24Z,subako-function-sdk,0.1.0,,(MIT OR Apache-2.0) AND Python-2.0.1 AND MIT AND BSD-2-Clause AND BSD-3-Clause AND CC0-1.0 AND (Apa…,17206900,Write Subako function packages in Python: tools that run in Subako's function worker.
+2026-12-09T14:09:35Z,lupaxa-sqlite-user-permissions,0.1.0,The Lupaxa Project,"MIT License Copyright (c) The Lupaxa Project Permission is hereby granted, free of charge, to any p…",11583,Open a SQLite database file and report that user roles and privileges are unsupported.
+2026-12-09T14:12:11Z,styledterminal,0.1.0,Your Name <you@example.com>,MIT,4900,Terminalda matnni rangli va stilli chiqaruvchi oddiy Python kutubxonasi
+2026-12-09T14:12:29Z,DependencyImpact,1.0.0,DependencyImpact Contributors,MIT,205946,"Automated Dependency Change Analyzer: scans Python projects on dependency updates, identifies breaking changes, checks affected functions, detects deprecated APIs, and generates compatibility reports…"
+2026-12-09T14:12:36Z,papilio-vector,0.1.0,,MIT,118295,Typed vector database tools for modular Python applications
+2026-12-09T14:13:02Z,dissmodel-sysdyn,0.3.0,"Nerval de Jesus Santos Junior, Mateus Dutra Vale",GPL-3.0-or-later,71838,System dynamics models for DisSModel
+2026-12-09T14:13:33Z,kairos240,0.1.0,Marta Błahuta,MIT,112892,"Exact time in whole ticks: thirds, fifths and sixteenths without rounding errors, on a grid of 240 ticks per unit or any multiple of it."
+2026-12-09T14:13:58Z,strawpoll-sdk,0.1.0,"""Gregor Krambs Internet GmbH & Co. KG"" <support@strawpoll.com>",MIT,20910,"The official StrawPoll API client for Python: create polls, read results, list responses and verify webhooks."
+2026-12-09T14:17:05Z,braidworks-core,0.39.0,,MIT,367238,"Core abstractions for Braidworks: strands, weavers, registry, braider, executor."
+2026-12-09T14:17:07Z,weaverkit,0.20.0,,MIT,293025,"Guardrails for building Braidworks weavers: spec, scaffold, and conformance."
+2026-12-09T14:17:12Z,braidworks-bacdive,0.2.1,,MIT,17721,BacDive type-strain phenotypes (scientific name -> microbe traits) — a Braidworks weaver.
+2026-12-09T14:17:13Z,braidworks-disbiome,0.4.2,,MIT,19413,Disbiome microbe–disease associations (taxid -> diseases + direction) — a Braidworks weaver.
+2026-12-09T14:17:23Z,odoo-addon-project-task-stage-mail-by-project,16.0.1.0.0,=?utf-8?q?Som_Connexi=C3=B3_SCCL=2C_Coopdevs_Treball_SCCL?=,AGPL-3,5568,Send a different email template per project when a task reaches a shared stage.
+2026-12-09T14:17:28Z,pgveil,1.0.0,"""THINK AI (pgveil.com)"" <hello@pgveil.com>",MIT,9557,"Zero-dependency Python SDK for the pgveil EU Vault API (/v1/vault/tokenize & /v1/vault/detokenize), Django/FastAPI row protection, and offline SHA-256 WORM receipt verification."
+2026-12-09T14:17:29Z,odoo-addon-promo-code,16.0.1.0.0,=?utf-8?q?Som_Connexi=C3=B3_SCCL=2C_Odoo_Community_Association_=28OCA=29?=,AGPL-3,9970,Inventoried promotional codes delivered to partners who contract a set of products.
+2026-12-09T14:17:35Z,odoo-addon-promo-code-api,16.0.1.0.0,=?utf-8?q?Som_Connexi=C3=B3_SCCL=2C_Odoo_Community_Association_=28OCA=29?=,AGPL-3,5322,API module based on FastAPI to get the promo codes assigned to a partner from external applications
+2026-12-09T14:19:31Z,gspp-hostcheck,0.2.0,,MIT,328964,Misst technisch prüfbare Anforderungen des BSI Grundschutz++ auf Linux-Systemen und schreibt OSCAL Assessment Results
+2026-12-09T14:20:36Z,hermes-recruiter,0.1.3,itpartypattaya,MIT,2234234,"Recruiter toolkit for AI agents: hh.ru vacancies, responses and resumes over MCP; messages to candidates and stage changes only after a human confirms."
