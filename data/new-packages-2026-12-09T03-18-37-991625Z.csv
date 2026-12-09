@@ -1,0 +1,48 @@
+created_at,package,version,author,license,size,summary
+2026-12-09T01:56:39Z,morse-ops,0.0.0.dev1,,Apache-2.0,13619,Morse Micro Python tooling
+2026-12-09T02:19:56Z,shlens,0.1.0,,MIT,11370163,See what a shell command does before it runs: parse shell commands into a readable flow of operations
+2026-12-09T02:20:56Z,hyperfold-sdk,0.3.1,I2F Labs <licensing@i2flabs.dev>,Apache-2.0,1425045,Queryable Encrypted AI Memory & Context Engine (.hfold) — Zero-Config Community WASM SDK
+2026-12-09T02:21:54Z,sculdoc-client,0.4.0,Supscale <contact@supscale.com>,Apache-2.0,612709,"Official Python client of the Sculdoc API: PDF documents from versioned templates, batches, data contracts, Sculdoc Sign (send PDFs for signature), webhooks"
+2026-12-09T02:22:37Z,fedorav3,1.0.0,,MIT,440955,Unofficial Fedora reference and password-protected educational study utility
+2026-12-09T02:24:45Z,tba-capability-agent-identity,0.1.0.dev1,Jacob Stewart,Apache-2.0,18568,Authorized agent and workload binding lifecycle
+2026-12-09T02:27:07Z,tba-capability-principal-directory,0.1.0.dev1,Jacob Stewart,Apache-2.0,20278,Authorized directory and membership lifecycle
+2026-12-09T02:28:45Z,tba-capability-workspace-administration,0.1.0.dev1,Jacob Stewart,Apache-2.0,28319,Scoped workspace administration over the canonical tenant record.
+2026-12-09T02:29:15Z,komorinlp,0.1.0,"Komor-IA, Soilahoudine Mohamed",MIT AND CC-BY-NC-4.0,63308,"NLP tools for Comorian (shiKomori): shiNgazidja tokenizer, stop words and augment stripping, by Komor-IA"
+2026-12-09T02:30:23Z,tba-durability-platform-administrator,0.1.0.dev1,Jacob Stewart,Apache-2.0,18787,Durable administrator enrollment operations
+2026-12-09T02:31:00Z,musicnest-audio,0.2.0,MusicNest,MIT,10112,"Search, metadata and audio stream URLs for music bots. YouTube and SoundCloud via yt-dlp. Made with MusicNest."
+2026-12-09T02:32:28Z,tba-capability-platform-administrator,0.1.0.dev1,Jacob Stewart,Apache-2.0,18653,Authorized platform administrator enrollment lifecycle
+2026-12-09T02:32:45Z,vertessia,1.3.1,,MIT,38619,"Turn STL, OBJ, 3MF, GLB and 3D scans into editable STEP files: Python client, command line and MCP server for AI agents"
+2026-12-09T02:32:46Z,vertessia-mcp,1.3.1,,MIT,5119,"MCP server for Vertessia: let Claude Code, Codex or Cursor turn meshes and 3D scans into editable STEP files"
+2026-12-09T02:35:14Z,simcraft-worlds,0.2.0a1,,Apache-2.0,1746998,"Python runtime, local Workbench, and agent instructions for hybrid simulation"
+2026-12-09T02:35:55Z,llamaindex-tools-freeimagetovideo,0.1.0,Free Image to Video <support@freeimagetovideo.ai>,MIT,9272,"LlamaIndex tool specification, MiniMax H3 Bearer HTTP client, and hosted Remote MCP CLI for Free Image to Video."
+2026-12-09T02:39:19Z,tba-router-agent-identity,0.1.0.dev1,Jacob Stewart,Apache-2.0,18342,Mountable Tigrbl agent identity routes
+2026-12-09T02:39:32Z,lfr-benchmark,0.1.0,,"MIT License Copyright (c) 2023 SADAMORI KOJAKU Permission is hereby granted, free of charge, to any…",125166,LFR benchmark for networks (Python wrapper of the original C++ code)
+2026-12-09T02:39:36Z,cadx,0.1.0rc1,,MIT OR Apache-2.0,5304647,"Ergonomic Python bindings for reading, manipulating, and writing DWG and DXF files"
+2026-12-09T02:40:05Z,contractor-site-check,0.1.0,Colton Wehr <hello@kinexisdigital.com>,MIT,19099,Check whether a local service business website works for a customer on a phone.
+2026-12-09T02:40:55Z,tba-router-platform-administrator,0.1.0.dev1,Jacob Stewart,Apache-2.0,18424,Mountable Tigrbl platform administrator routes
+2026-12-09T02:41:58Z,aldia-linux,0.1.0,Bryan Valenzuela,MIT,115949,"Mantiene Linux al día: apt, dnf, pacman, zypper, Flatpak, Snap y firmware, con avisos de seguridad"
+2026-12-09T02:42:16Z,tba-router-principal-directory,0.1.0.dev1,Jacob Stewart,Apache-2.0,18938,Mountable Tigrbl directory and membership routes
+2026-12-09T02:43:21Z,cespy,1.0.0,"""Danny Joe Hebel, Mercy Systems Research and Development"" <danny@mercysystems.com>",MIT,56074,"CESPy (Compact Exact Scale for Python): exact arithmetic on numbers whose parts lie trillions of decimal orders apart. Pure Python, built from HSES v2.1."
+2026-12-09T02:44:17Z,tba-router-workspace-administration,0.1.0.dev1,Jacob Stewart,Apache-2.0,18599,Mountable Tigrbl workspace administration routes
+2026-12-09T02:45:27Z,jobpilot-agent,0.2.0,Mesfin Tibebu,MIT,318376,"Open-source AI job search agent: find matching roles, tailor truthful applications to a 90-95 ATS match, approve every submission, track everything."
+2026-12-09T02:45:50Z,QgeoidGravSRBF,0.1.0rc1,"Harold Olarte, Carlos Rico",BSD-3-Clause,1924285,Regional gravity field refinement with spherical radial basis functions
+2026-12-09T02:45:52Z,pyrmathbeams,0.1.1,,MIT OR Apache-2.0,3076799,"Beam influence lines, moving loads, continuous beams and extremes for engineers who use Python."
+2026-12-09T02:45:59Z,pyrmathdynamics,0.1.1,,MIT OR Apache-2.0,2588050,"Linear structural dynamics in Python: SDOF vibration, Newmark-beta, response spectra and modal analysis."
+2026-12-09T02:46:06Z,pyrmathellipticmodular,0.1.1,,MIT OR Apache-2.0,2758126,"Elliptic integrals, Jacobi elliptic functions, theta functions and modular forms for Python."
+2026-12-09T02:46:14Z,pyrmathfluidfittings,0.1.1,,MIT OR Apache-2.0,817310,"Pipe fitting loss coefficients, valve Cv and Kv conversions and ISO 5167 orifice and nozzle flow meters."
+2026-12-09T02:47:12Z,aiquants-auth-core,0.1.0,fehde-k,MIT,4728,"Transport-agnostic authentication core: provider/token constants, email/domain allowlist policy factory, and DI protocols for DB gateway / auth models."
+2026-12-09T02:48:23Z,deerflow-extension-run-postmortem,0.1.0,,MIT,45054,Example: explain one sealed DeerFlow run from its own evidence as JSON and Markdown
+2026-12-09T02:49:02Z,ethersv5,1.0.1,,MIT,108426,Unofficial Ethereum educational reference and password-protected Blockchain study utility
+2026-12-09T02:50:55Z,breakwater-qec,0.12.0,Eric Kim,MIT,554477,"Simulate, detect and mitigate particle-impact burst errors in quantum error correction"
+2026-12-09T02:52:58Z,promptbarrier,0.1.1,emmy470,MIT,398724,Regression tests and CI gates for prompt and agent behavior.
+2026-12-09T02:53:13Z,aiquants-auth-fastapi,0.1.0,fehde-k,MIT,24576,"FastAPI adapter for aiquants-auth-core: OpenID/Token/ApiKey router factories and access-token dependency factories (Google OpenID, credentials JWT, API key) with dependency injection."
+2026-12-09T02:53:48Z,knishio-kcore,0.5.0,Eugene Teplitsky,GPL-3.0-or-later,5677039,"Knish.IO Crypto Core for Python: ML-KEM-1024/768, ML-DSA-87, SHAKE-256 and AES-256-GCM"
+2026-12-09T02:54:23Z,sigilpack,0.1.0,Rumuz,Apache-2.0,232778,"Portable agent skills: one source tree, emitted into every host's shape, checked before it ships."
+2026-12-09T02:56:53Z,looptrace,0.1.0,LoopScale,MIT,27417,"Thin, stdlib-only Python client that records a Claude Code / loopzero-sdk SDKMessage run to LoopTrace via the native POST /v1/runs (the engine maps it to spans — zero client-side OTLP)."
+2026-12-09T03:03:37Z,reelflow,0.1.2,reelflow contributors,Apache-2.0,327343,"Build branded vertical reels (1080x1920) from a source clip: plate, caption bubble, watermark, optional subject cut-out."
+2026-12-09T03:09:13Z,datap-0.10.2,0.10.2,Marc Partensky,MIT,174276,A pandas extension data type for time series: timestamps with a declared interval
+2026-12-09T03:12:12Z,awspace,1.0.0,,MIT,62081,"Turn any README.md or Space template into a GitHub Pages site and AitherSpaces org/profile card — zero deps, offline-first."
+2026-12-09T03:13:54Z,yahcov-cloud-lab-mcp,0.1.0,,,3932,Minimal experimental MCP interoperability test server
+2026-12-09T03:16:53Z,klyro-testing,1.0.0,Klyro contributors,MIT,39842,"Klyro testing client, database harness, factories, diagnostics, and profiling"
+2026-12-09T03:17:53Z,kirocrew-lts,0.0.1,,Apache-2.0,10650,Reserved by the Kiro Crew team (name placeholder; contains no code)
+2026-12-09T03:18:08Z,kc-native,0.0.1,,Apache-2.0,10593,Reserved by the Kiro Crew team (name placeholder; contains no code)
