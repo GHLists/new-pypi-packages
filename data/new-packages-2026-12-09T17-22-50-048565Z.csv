@@ -1,0 +1,40 @@
+created_at,package,version,author,license,size,summary
+2026-12-09T16:20:21Z,tempula,0.1.0,hmirin,MIT,15030,Temporary files and directories with process-scoped cleanup
+2026-12-09T16:21:07Z,deltaforge-subsurface-qc,1.2.0,DeltaForge,Proprietary,43669362,"Catch bad subsurface deliveries before they load: QC of LAS, DLIS, SEG-Y, RESQML and 19 more formats against standards and your rules, from Python"
+2026-12-09T16:22:48Z,boostmrl,0.1.0,Enrico Shippole,,2177,Add your description here
+2026-12-09T16:27:37Z,fetchfence,0.1.0,Code X Savage <codexsavage6s@gmail.com>,MIT,10337,"A Python library for inspecting URLs, validating destination IPs, and handling redirects."
+2026-12-09T16:29:18Z,ember-mojo,0.1.0,,,46163,"Fast matrix products for NumPy, written in Mojo"
+2026-12-09T16:29:59Z,meteorjson-orjson,0.1.0,,MPL-2.0,5306,Opt-in orjson import compatibility for meteorjson
+2026-12-09T16:34:02Z,phi-shield,0.1.0,PHI Shield Contributors,Copyright (c) 2024-2026 PHI Shield Contributors. All rights reserved. This software and associated…,2664550,Allowlist-first PHI pseudonymization proxy for LLM applications
+2026-12-09T16:34:11Z,aria-stt,2.0.0,,MIT,236813,"Italian speech to text on your device: a 12 MB streaming model, built from scratch"
+2026-12-09T16:35:31Z,netbox-effective-permissions,0.1.0,Avery Abbott <averyhabbott@yahoo.com>,GPL-3.0-or-later,45879,"NetBox plugin that shows what a user can actually do, and where each permission comes from"
+2026-12-09T16:35:57Z,futu-algo,3.0.1,Bill Chan <billpwchan@hotmail.com>,Apache-2.0,693147,"See what a trading strategy keeps on Hong Kong stocks after stamp duty, fees and slippage, beside just holding. TDX formulas, the Hang Seng Index as it was, and paper trading on Futu OpenAPI."
+2026-12-09T16:36:16Z,mailhops,0.1.0,Adrian Wilczynski <adrian.wilczynski.p6@mail.strp.space>,MIT,12545,Show the relay path of an e-mail: parse Received headers into hops with timestamps and delays
+2026-12-09T16:37:03Z,docecho,0.3.0,,MIT,593409,让 Agent 读懂任意文档：本地、离线、忠实的文档转文本层（MCP + CLI）
+2026-12-09T16:42:06Z,atena-synalinks,0.11.7.post1,,Apache-2.0,3066540,"Atena's fork of Synalinks, the graph-based programmable neuro-symbolic LM framework (imported as `synalinks`)"
+2026-12-09T16:42:54Z,ontobase,0.3.1,OntoBase Maintainers,Apache-2.0,32234345,Embedded OntoBase ontology database
+2026-12-09T16:43:32Z,tracemelt,0.1.0,,Apache-2.0,28702,Thin wrapper over the OpenTelemetry Python SDK for tracemelt. Fail-open by default. Prototype.
+2026-12-09T16:46:03Z,tyler-emulator,1.0.0,"Carlos Rodriguez-Pardo, Marta Mastropietro, Johannes Emmerling, Massimo Tavoni",MIT,5155001,"TYLER: emulation of country-level climate indicators along any warming pathway, with closed-form surrogates for integrated assessment models"
+2026-12-09T16:48:03Z,remora-research-vectors,0.1.1,Stian Skogbrott,BUSL-1.1,112629,"Frozen, digest-pinned test vectors for REMORA signed authority, execution leases, audit chains and effect evidence."
+2026-12-09T16:49:42Z,qpe-check,0.1.0,Shivam Kamboj,MIT,98248,"Phase estimation for small Hamiltonians, with every eigenvalue checked against exact diagonalization."
+2026-12-09T16:50:24Z,aacp-reference-vectors,0.1.0,Stian Skogbrott,Apache-2.0,45574,"Specification-derived reference vectors for AACP lab canonical JSON, strict JSON reading, forbidden aggregate keys, observation vantage and A-G coverage."
+2026-12-09T16:52:02Z,odoo-addon-l10n-ua-hr-employee-identity,18.0.1.0.0.2,"Holodaieva Olha, Odoo Community Association (OCA)",AGPL-3,38236,"Ukrainian identity fields on hr.employee: RNOKPP, passport, EDDR, disability certificate"
+2026-12-09T16:53:13Z,mazecade,2.0.0,mazecade contributors,,1142728,"Rust-powered, GPU-batched 2D maze-arcade game engine for Python Arcade (up to 725x faster via PyO3/ABI3)."
+2026-12-09T16:55:39Z,ansible-pretix-discourse-auth,0.2.0,gundalow <john@johnrbarker.com>,Apache,51166,Discourse authentication backend for pretix
+2026-12-09T16:56:51Z,apodix,0.1.0,Nikos Lefakis,MIT,81204,Checks that an AI agent's claim of 'done' is backed by tests that would notice if the code were wrong.
+2026-12-09T16:57:35Z,adc-reference-vectors,0.1.0,Stian Skogbrott,MIT,45127,"Reference vectors for Agentic-Datacenter mandate statements, signed action authorizations and canonical JSON of signed authorizations."
+2026-12-09T16:57:49Z,dojo-interview-arena,0.2.0,,MIT,6920987,DesignDojo 🥋 — Multi-Agent System Design Interview Panel with Budo Discipline
+2026-12-09T16:58:18Z,harmony-sovereign,0.1.0,Harmony Sovereign Contributors,AGPL-3.0-only,89816,"Official Python SDK (sync + async) for Harmony Sovereign federated RAG, recursive Starlark deep research, cluster observability, and Ed25519 WorkReceipt verification."
+2026-12-09T17:01:07Z,pygameengine-hk,0.1.0,Huseyn,,4209,3D blok sayini idare eden PyGameEngine kitabxanasi
+2026-12-09T17:01:14Z,csai-m,0.5.0,"Adane Nega Tarekegn, Fazle Rabbi, Bjørnar Tessem",LicenseRef-Academic-NonCommercial,44448,Clustering stability assessment and model selection using feature-profile agreement
+2026-12-09T17:01:17Z,pykja,0.1.0,zakarya,MIT,73913,Command-line client for Vikunja kanban boards
+2026-12-09T17:04:42Z,meteorjson,3.13.0,,MPL-2.0 AND (Apache-2.0 OR MIT),12088873,A fast Python JSON library
+2026-12-09T17:06:17Z,django-exedra,0.1.0,Christian Hill,BSD-3-Clause,105057,"A forum for Django sites, built on django-heckle: categories, which may be kept to a group, threads about any object, flat replies with quoting, moderation and email notifications."
+2026-12-09T17:07:23Z,kaflab,1.0.0,,,295948,Kafka Stream Processing and Analytics Lab programs in Python
+2026-12-09T17:07:59Z,collective.roadblock,1.0.0a1,"Érico Andrei <ericof@plone.org>, Fred van Dijk <fred@plone.org>",GPL-2.0-only,43827,"Keep anonymous visitors out of a Plone site, switched on by an environment variable"
+2026-12-09T17:08:06Z,sralign,0.2.1,sralign contributors,MIT,9873791,"Stream reads from SRA/ENA and align them on the fly: minimap2-style short-read aligner in Rust, optional CUDA, no FASTQ on disk"
+2026-12-09T17:09:08Z,alibabacloud-drds20160506,1.0.0,Alibaba Cloud SDK,Apache License 2.0,12853,Alibaba Cloud Distributed Relational Database Service (20160506) SDK Library for Python
+2026-12-09T17:12:49Z,mg-seams,0.1.0,Amaan Rais Shah,Apache-2.0,479158,Infer how MongoDB collections reference each other and give AI agents a queryable join map in Relate.
+2026-12-09T17:18:09Z,bcontext,0.1.0,Landon Judkins,MIT,58052,"An MCP server that keeps a project's documentation as one bounded tree, read by descent and written only where it was read"
+2026-12-09T17:18:48Z,gitesh,1.5.0,Merkoba <contact@merkoba.com>,GPL-3.0-only OR LicenseRef-Merkoba-Commercial,3675948,A mouse-driven git overview for multiple repositories
+2026-12-09T17:19:17Z,surgical-agent,0.1.0,[Your Name],"MIT License Copyright (c) 2026 Martin Uildriks (@muildrik) Permission is hereby granted, free of ch…",43377,"Zero-approval, SQLite-indexed surgical coding pipeline for Continue in VS Code"
