@@ -1,0 +1,52 @@
+created_at,package,version,author,license,size,summary
+2026-12-09T12:21:50Z,pornblock,0.1.0,LISA-KOREA <jobin.official.in@gmail.com>,MIT,10238,"Layered adult website blocker: blocklist, keyword scoring, and RTA label check"
+2026-12-09T12:22:53Z,pyequity-toolkit,0.1.0,,,224045,"Unified, validated access to NSE, BSE, AMFI and SEBI data"
+2026-12-09T12:25:30Z,granarydb,0.1.0,,,11492,Python SDK for GranaryDB
+2026-12-09T12:25:31Z,uso,0.1.1,,Apache-2.0,737737,"An agent that acts in Python and makes its own tools, tested and kept for later sessions."
+2026-12-09T12:26:05Z,docsense,0.1.1,Sam Bancroft,MIT,117895,Documentation quality gate and cognitive-load linter for AI-assisted software development.
+2026-12-09T12:27:11Z,espn-football,0.1.2,Craig Cunningham,MIT,74406,"Python wrapper for ESPN's public football (soccer) data: clubs, squads, fixtures, results, tables, line-ups, commentary and every play"
+2026-12-09T12:28:38Z,agent-evidence-gate,0.1.0,Sahasrara contributors,MIT,22193,"Mechanical evidence checks for AI agent output: presence, relevance, claim ledger, false-claim scan."
+2026-12-09T12:29:47Z,ravennumber,0.1.0,,MIT,5876,"The Raven Number: time as one decimal number. Jan 2020 = 0.0, every month adds 0.1."
+2026-12-09T12:29:58Z,knar,0.0.0,,MIT,2968150,"A fast Python linter for cleaner control flow, written in Rust."
+2026-12-09T12:30:07Z,pubinfo-memory-nodes,0.1.1,,,7606,供 Workflow 按需安装的记忆库节点
+2026-12-09T12:30:16Z,pubinfo-skills-nodes,0.1.0,,,5820,Skill 服务提供的 Workflow 节点
+2026-12-09T12:30:18Z,pubinfo-mcp-nodes,0.1.0,,,5648,MCP 服务提供的 Workflow 节点
+2026-12-09T12:30:43Z,odoo-addon-website-sale-variant-published,20.0.1.0.0.2,"Heliconia Solutions Pvt. Ltd., Odoo Community Association (OCA)",AGPL-3,35296,Control website visibility per product variant while keeping all variants active in backend
+2026-12-09T12:33:15Z,pubinfo-workflow-output,0.1.1,,,5860,为 Python 应用和 Workflow 画布提供可选的输出节点
+2026-12-09T12:33:48Z,pubinfo-workflow-registry,0.1.0,,,56180,工作流插件的自有目录、下载和发布服务
+2026-12-09T12:35:55Z,lipi-lid,2.0.0,Arin Goel <toaringoel@gmail.com>,MIT,20053768,"Tiny, ultra-fast, privacy-first language identification and code-mixing span detection for romanized and native Indian languages."
+2026-12-09T12:35:56Z,pubinfo-runtime-nodes,1.18.5,,,88798,供 Workflow 加载的 Runtime 节点插件
+2026-12-09T12:36:00Z,crewai-skewtape,0.1.1,,MIT,248219,"skewtape's prediction-market data and live feed as CrewAI tools, with a cross-venue backtest"
+2026-12-09T12:36:46Z,spot-detection-toolkit,0.2.0,,,457345,
+2026-12-09T12:38:25Z,macos-contacts,0.1.0,Maximilian Bode,MIT,28640,"A higher-level, Pythonic wrapper around the macOS Contacts framework, built on pyobjc-framework-Contacts"
+2026-12-09T12:39:11Z,aparatus-sdk,0.1.0,Aparatus,,29976,"Reach Aparatus actions, data and agents through its gateway, from Python or the command line"
+2026-12-09T12:40:03Z,deckbild,0.0.1.dev1,Leif Markthaler,Apache-2.0,11434,Precise annotation. Quantifiable agreement.
+2026-12-09T12:41:56Z,marsell-aeo,2.1.0,Marsell,MIT,216052,"See what AI answer engines can read on a site, and what they say about a business. Free AEO and GEO audit: one command, no dependencies."
+2026-12-09T12:43:41Z,lupaxa-graph-structures,0.1.0,The Lupaxa Project,"MIT License Copyright (c) The Lupaxa Project Permission is hereby granted, free of charge, to any p…",19519,"Directed and undirected graphs with paths, components, and spanning trees."
+2026-12-09T12:44:57Z,movoa-mcp,0.1.0,Movoa (https://movoa.ai),MIT,17670,"Unlimited AI video generator with sound: on paid plans the tenth take of a shot costs what the first did, and your first clip is free to make right now. Python MCP server (stdio) for Movoa AI video g…"
+2026-12-09T12:46:57Z,lupaxa-linear-structures,0.1.0,The Lupaxa Project,"MIT License Copyright (c) The Lupaxa Project Permission is hereby granted, free of charge, to any p…",20870,"Linked lists, stacks, queues, and a deque."
+2026-12-09T12:47:06Z,lupaxa-tree-structures,0.1.0,The Lupaxa Project,"MIT License Copyright (c) The Lupaxa Project Permission is hereby granted, free of charge, to any p…",27197,"Search trees, an AVL tree, a red-black tree, a B-tree, and a segment tree."
+2026-12-09T12:50:46Z,heirware,0.0.1,Heirware contributors,Apache-2.0,10488,Heirware: an open standard and toolkit so software and user data outlive the company that made them. Early development.
+2026-12-09T12:53:49Z,kgspin-blueprint,0.0.0,KGSpin Team <info@kgspin.pro>,Apache-2.0,1601,Name reserved by the KGSpin project. KGSpin is installed from source: https://github.com/kgspin
+2026-12-09T12:53:49Z,kgspin-core,0.0.0,KGSpin Team <info@kgspin.pro>,Apache-2.0,1534,Name reserved by the KGSpin project. KGSpin is installed from source: https://github.com/kgspin
+2026-12-09T12:53:50Z,kgspin-errors,0.0.0,KGSpin Team <info@kgspin.pro>,Apache-2.0,1560,Name reserved by the KGSpin project. KGSpin is installed from source: https://github.com/kgspin
+2026-12-09T12:53:51Z,kgspin-interface,0.0.0,KGSpin Team <info@kgspin.pro>,Apache-2.0,1597,Name reserved by the KGSpin project. KGSpin is installed from source: https://github.com/kgspin
+2026-12-09T12:54:58Z,pyModelChecks,0.1.1,Ikedichi,GPL-3.0-or-later,216380,"Classic regression diagnostics for Python: R-style model plots, flagged observations, residuals vs predictors, ACF/PACF and variograms"
+2026-12-09T12:55:29Z,phone-agent-bridge,1.1.0,zou-handy <zou-handy@users.noreply.github.com>,MIT,173530,Zero-login :443 6-digit PIN MCP bridge & 10ms USB takeover kit for controlling public/classroom PCs from mobile or cloud AI agents
+2026-12-09T12:56:45Z,druckling,0.1.0,Huu Tung Nguyen <tung.nguyen97@outlook.com>,MIT,72278,Official Python SDK for the Druckling API: render PDFs from your templates and verify webhooks.
+2026-12-09T12:57:15Z,qegraph,0.1.0,,LicenseRef-qeGraph-Developer-License,90637299,"A lazy evaluation graph for pricing and risk over qeLib, with stored objects, snapshots, a persistent cache and a configuration editor"
+2026-12-09T13:02:02Z,dbt-utils-demo,0.1.0,,,18483,Data quality tests and macros for dbt on Greenplum
+2026-12-09T13:02:26Z,pathiqa,0.2.1,Decision Superintelligence Limited,Apache-2.0,82867,"Python SDK for the Pathiqa API: create, run and read agents, scopes, tasks and more from code."
+2026-12-09T13:05:04Z,homedepot-scraper,0.1.0,Buğrahan Saka,MIT,32176,"Scrape Home Depot category listings (prices, discounts, ratings, store stock) and product pages (specs, promotions) with Python, from the Apollo state."
+2026-12-09T13:06:17Z,ptlp-sec-auth,0.0.1,,,1146,Reserved name. Not for use.
+2026-12-09T13:07:00Z,opencbom,0.3.6,,Apache-2.0,80478,Which of your dependencies use cryptography a quantum computer will break? Reads your lock files and checks them against the open opencbom.com registry.
+2026-12-09T13:07:45Z,abliter,0.0.1,"Machina Ratiocinatrix <machina.ratio@gmail.com>, Alexander Fedotov <alex.fedotov@aol.com>",,5992,Client for interactions with abliteration.ai
+2026-12-09T13:08:27Z,penpath,0.1.0,Sergio Merino <sergio.merino.a@gmail.com>,GPL-3.0-or-later,10256066,"Turn photos into pen-plotter drawings: plot-ready SVG, previews and G-code"
+2026-12-09T13:08:44Z,api-replay,1.0.0,Peter Lada,MIT,23449,"An HTTP replay, proxy and routing service with queuing, built on Flask and Redis"
+2026-12-09T13:12:04Z,pubinfo-workflow-remote,0.3.9,,,22395657,供宿主加载的 Workflow 编辑器与集成页面
+2026-12-09T13:12:31Z,staphsum,0.5.0,,MIT,29751,Integrate Staphylococcus typing and AMR results into an Excel report
+2026-12-09T13:14:42Z,mapmira,0.1.0,Plan and Code Studio <support@mapmira.com>,MIT,41133,"Python client for the Mapmira map API: map matching (snap to roads), road attributes and speed limits, routing, geocoding and static maps."
+2026-12-09T13:15:41Z,sdl-bridge,0.1.1,,MIT,55894,"Dev-only automatic GraphQL SDL server, exporter, and schema guard with pluggable framework adapters"
+2026-12-09T13:17:32Z,officeagent,0.1.0,Ilia Sokolov,MIT,50928,"Edit existing Word, PowerPoint and Excel files from Python with one API: preview every change, apply it safely, and get a verified result."
+2026-12-09T13:18:13Z,voicepatch,0.1.0a1,,Apache-2.0,30951,Provider-neutral speech-session runtime
+2026-12-09T13:18:59Z,mpstubs,0.1.28,Jos Verlinde,MIT,51077,Set up MicroPython stubs and type checker configuration

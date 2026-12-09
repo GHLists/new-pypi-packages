@@ -1,20 +1,27 @@
 {
   "list": {
-    "count": 56,
-    "from": "2026-12-09T11:18:38.246587Z",
-    "path": "data/new-packages-2026-12-09T12-20-30-444857Z.csv",
-    "to": "2026-12-09T12:20:30.444857Z"
+    "count": 51,
+    "from": "2026-12-09T12:20:30.444857Z",
+    "path": "data/new-packages-2026-12-09T13-20-23-945279Z.csv",
+    "to": "2026-12-09T13:20:23.945279Z"
   },
   "pending": [
     {
-      "attempts": 3,
+      "attempts": 1,
+      "created_at": "2026-12-09T12:25:29Z",
+      "package": "fremirdb",
+      "since": "2026-12-09T12:20:30.444857Z",
+      "version": "0.1.0"
+    },
+    {
+      "attempts": 4,
       "created_at": "2026-12-09T09:48:03Z",
       "package": "langchain-logbrew",
       "since": "2026-12-09T09:19:09.821602Z",
       "version": null
     }
   ],
-  "serial": 44833294,
+  "serial": 44836154,
   "source_truncated": false,
-  "window": "2026-12-09T12:20:30.444857Z"
+  "window": "2026-12-09T13:20:23.945279Z"
 }
