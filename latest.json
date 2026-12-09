@@ -1,34 +1,41 @@
 {
   "list": {
-    "count": 39,
-    "from": "2026-12-08T23:20:15.472456Z",
-    "path": "data/new-packages-2026-12-09T00-20-13-045078Z.csv",
-    "to": "2026-12-09T00:20:13.045078Z"
+    "count": 43,
+    "from": "2026-12-09T00:20:13.045078Z",
+    "path": "data/new-packages-2026-12-09T01-18-33-252211Z.csv",
+    "to": "2026-12-09T01:18:33.252211Z"
   },
   "pending": [
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-08T21:53:49Z",
       "package": "agentic-threat-research-framework",
       "since": "2026-12-08T21:18:40.21946Z",
       "version": "0.0.1"
     },
     {
-      "attempts": 3,
+      "attempts": 1,
+      "created_at": "2026-12-09T00:22:11Z",
+      "package": "crusoe-mill",
+      "since": "2026-12-09T00:20:13.045078Z",
+      "version": null
+    },
+    {
+      "attempts": 4,
       "created_at": "2026-12-08T21:41:19Z",
       "package": "paper310",
       "since": "2026-12-08T21:18:40.21946Z",
       "version": "0.1.0"
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-08T23:33:56Z",
       "package": "pypi-engine",
       "since": "2026-12-08T23:20:15.472456Z",
       "version": null
     }
   ],
-  "serial": 44807478,
+  "serial": 44809392,
   "source_truncated": false,
-  "window": "2026-12-09T00:20:13.045078Z"
+  "window": "2026-12-09T01:18:33.252211Z"
 }

@@ -1,0 +1,44 @@
+created_at,package,version,author,license,size,summary
+2026-12-09T00:23:31Z,slopfree,0.1.0,Abd Alrahman Shohada,MIT,46203,Measure and rewrite AI-sounding prose: a slop score plus a deterministic de-slopping pass.
+2026-12-09T00:31:58Z,neuroos,0.1.0,,,429277,"NeuroOS: Integrated scientific research platform for connectome-constrained circuit modelling, uncertainty quantification, causal probing, proofreading prioritization, and reproducible neuroscience."
+2026-12-09T00:33:39Z,navier,0.3.0,,AGPL-3.0-only,6389517,"Conservative transport, Stokes flow, and exact certificate verification kernels"
+2026-12-09T00:37:36Z,llm-privacy-kit,0.1.1,ly13915709988 <ly13915709988@users.noreply.github.com>,MIT,29554,Privacy-protected LLM call chain: local-first + privy + judgeguard integrated
+2026-12-09T00:41:45Z,stack-intel,0.3.0rc1,,MIT,1726254,"Static analysis of FastAPI backends and TypeScript frontends for coding agents over MCP, and a docs and agent-file checker for CI."
+2026-12-09T00:44:18Z,newsreel,0.2.1,,MIT,5643535,"A daily AI news video channel produced on your machine by an agent: voice, scenes, render and publishing, in the language you choose."
+2026-12-09T00:44:40Z,reliant-engine,0.0.0,Reliant Labs <sean@reliantlabs.io>,Apache-2.0,2016,Reserved for Reliant Engine Python SDK by Reliant Labs. Not yet released; this placeholder contains no code.
+2026-12-09T00:44:41Z,reliant-forge,0.0.0,Reliant Labs <sean@reliantlabs.io>,Apache-2.0,2047,Reserved for Python helpers for forge observability (GenAI spans) by Reliant Labs. Not yet released; this placeholder contains no code.
+2026-12-09T00:44:42Z,reliant,0.0.0,Reliant Labs <sean@reliantlabs.io>,Apache-2.0,1919,Reserved for Reliant by Reliant Labs. Not yet released; this placeholder contains no code.
+2026-12-09T00:44:43Z,nmapnetstat,1.0.0,,,39375,Export the bundled network security notes to caesar.py
+2026-12-09T00:47:45Z,tracetap,0.0.1,,MIT,1322,"Drop-in trace capture for coding agents -> Parquet, for RL environment building. (Name reservation; full release coming soon.)"
+2026-12-09T00:48:08Z,nzcaseparse,0.1.0,Nathan Pinder <nathan.pinder@defy.ca>,AGPL-3.0-only,633077,"Deterministic parser for New Zealand Supreme Court, Court of Appeal and High Court judgment PDFs."
+2026-12-09T00:48:32Z,sbom-lite,0.2.1,sbom-lite contributors,Apache-2.0,1092846,"Read-only SBOM generator for software that has no source code, build file, or existing SBOM."
+2026-12-09T00:49:37Z,pulse-llm,0.1.1,Vladyslav Yuzevych,MIT,92341,"Observability for LLM applications: traces, cost, latency and privacy, with zero runtime dependencies."
+2026-12-09T00:50:33Z,planspiel,0.1.0.dev0,Leif Markthaler,Apache-2.0,135024,Reproducible stochastic discrete-event simulation for the evaluation of clinical AI agents
+2026-12-09T00:51:16Z,lamellar-pack-duet,0.2.1,Lamellar Authors,Apache-2.0,128894,"Dual-machine ensemble, debate, checker, and pluggable pack-arbitrator plate for Lamellar."
+2026-12-09T00:51:28Z,astropunch-citecheck,0.1.0,Eugene Lim,MIT,26244,Evidence-presence checker for cited excerpts. Not a fact checker.
+2026-12-09T00:51:30Z,lamellar-pack-kal,0.2.1,Lamellar Authors,Apache-2.0,70388,Knowledge Autonomous Learning (SQLite FTS5 + Hybrid RAG) plate for Lamellar.
+2026-12-09T00:51:37Z,astropunch-toolwatch,0.1.0,Eugene Lim,MIT,89297,One-location freshness and drift probes for HTTP and MCP endpoints. Not an SLA.
+2026-12-09T00:51:52Z,svcheck,0.1.0,Matthew Ballance,Apache-2.0,44215932,A SystemVerilog checker whose rules are data
+2026-12-09T00:52:37Z,breadbowl,0.2.0,,Apache-2.0,193134,"Python client and CLI for the BreadBowl Embed API: encode, rerank, managed indexes, bulk ingestion and search."
+2026-12-09T00:53:16Z,vxbot,0.2.0,openbot-coder <openbot@vxquant.com>,,197757,OpenAI 兼容接口 + bash 工具 + 企业微信智能机器人长连接的单文件 Agent
+2026-12-09T00:53:42Z,breadbowl-embed,0.3.0,BreadBowl AI,Apache-2.0,383034,"BreadBowl routing-value slot embeddings: encode, score, index and search, plus research tools to inspect the model (attention maps, score decomposition, interventions, diagnostics)"
+2026-12-09T00:54:26Z,lamellar-pack-tacit,0.1.2,Lamellar Authors,Apache-2.0,74361,Tacit knowledge distillation and deterministic anti-copy style-transfer plate for Lamellar.
+2026-12-09T00:54:31Z,deckodex,0.1.0,Deckodex <hello@deckodex.com>,MIT,8950,"Zero-dependency typed Python client for the Deckodex Public TCG API (Cyberpunk TCG, Gundam Card Game, Naruto Card Game, and future games)."
+2026-12-09T00:57:01Z,lugos-hitl,0.1.0,Jonathan Mercier and the lugos contributors,CECILL-C,96415,"Approval requests, questions to the user, durable runs and their task status."
+2026-12-09T00:57:05Z,lugos-testing,0.1.0,Jonathan Mercier and the lugos contributors,CECILL-C,124754,"Test support for lugos: canonical JSON, deterministic ids and offline test cases."
+2026-12-09T00:57:08Z,lugos-provider-http,0.1.0,Jonathan Mercier and the lugos contributors,CECILL-C,102186,A lugos model port over HTTP.
+2026-12-09T00:57:12Z,lugos-tools,0.1.0,Jonathan Mercier and the lugos contributors,CECILL-C,64448,Ready-made lugos tools.
+2026-12-09T01:00:47Z,umpirix-client,0.7.2,openjev contributors,MIT,79418,"Umpirix — an open-source project by Scribase (scribase.com). Umpirix (formerly OpenJev): an open, wire-compatible Python SDK for the TypeSafe System One /v1 API (api.typesafe.ai or a self-hosted Umpi…"
+2026-12-09T01:00:50Z,umpirix-adapters,0.2.2,caelum0x,MIT,74376,Umpirix — an open-source project by Scribase (scribase.com). Drop-in SystemOneAdapterClient for Umpirix (formerly OpenJev); backed by LLM APIs and wire-compatible with the /v1/systemone contract
+2026-12-09T01:00:54Z,ltr8-iregex,1.0.0rc1,David Ryan <oobles@users.noreply.github.com>,Apache-2.0,88550,"I-Regexp (RFC 9485): parses a pattern against the RFC's grammar and tests whether a whole string matches it, in linear time. Zero dependencies."
+2026-12-09T01:03:16Z,conformal-ets,0.1.0,Valery Manokhin <val@valeriy.ai>,MIT,54197,"Fast, distribution-free conformal exponential smoothing replacers for AutoETS, SES, Holt, Holt-Winters, STLF, Theta, TBATS, and TSB."
+2026-12-09T01:07:10Z,mcs-valuation-sdk,0.1.0rc6,,MIT,58628,Typed Python client for delegated MCS Valuation API access
+2026-12-09T01:08:30Z,tokeneval,0.0.1,lightseek-bot <243258330+lightseek-bot@users.noreply.github.com>,MIT,3421,Placeholder package for TokenEval.
+2026-12-09T01:11:04Z,pyirbis-ed-ltc,0.1.0,"""Лебедева Н., Трофимцова Е., Чащина К."" <enkelilu@yandex.ru>",MIT,78705,Клиент для АБИС ИРБИС64 на чистом Python
+2026-12-09T01:12:44Z,cn-legal-citation,0.4.0,刘俊超 <251820244@smail.nju.edu.cn>,MIT,286943,按《法学引注手册》(第二版)生成、核查、改写中文法学脚注，覆盖 150 条全部体例
+2026-12-09T01:13:08Z,contract-review-checklist,0.3.0,刘俊超 <251820244@smail.nju.edu.cn>,MIT,199578,中文合同审查清单：三观四步分层框架、条款标准、市场基准区间与法条核验
+2026-12-09T01:13:24Z,conv-mesh,1.2.1,Camila L. Johnson,Apache-2.0,682289,"Zero-dependency cross-IDE, model-agnostic multi-agent coordination core, lifecycle hooks, and MCP server"
+2026-12-09T01:13:43Z,gutachten-cn,0.4.0,刘俊超 <251820244@smail.nju.edu.cn>,MIT,138272,鉴定式案例分析：刑法阶层检验、罪名程式、民法请求权基础与行政行为合法性审查
+2026-12-09T01:14:24Z,legal-writing-samples,0.3.0,刘俊超 <251820244@smail.nju.edu.cn>,MIT,161173,中文法律文书范文库：十五类文书要素模型、写作大纲、立场维度与法条条号校验
+2026-12-09T01:16:27Z,eventium,0.1.0,"""Titan Virtual Corp."" <info@titanvx.com>",Apache-2.0,167323,Official Python client for the Eventium API
+2026-12-09T01:18:17Z,rust-pqc-transformer,0.1.0,,Apache-2.0,3673345,"Offline post-quantum transition inventory: finds classical public-key cryptography in certificates and TLS configuration, judges it against published transition rules, and emits a CycloneDX 1.7 CBOM."
