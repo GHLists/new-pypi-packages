@@ -1,0 +1,53 @@
+created_at,package,version,author,license,size,summary
+2026-12-09T01:18:59Z,types-boto3-startups,1.44.21,Vlad Emelianov <vlad.emelianov.nz@gmail.com>,MIT,33776,Type annotations for boto3 Startups 1.44.21 service generated with mypy-boto3-builder 8.12.0
+2026-12-09T01:25:42Z,rwth-moodle-mcp,0.1.4,Can Kulekci,MIT,242773,Local MCP server for RWTHmoodle (Moodle Web Services REST API)
+2026-12-09T01:25:54Z,aiaui,0.2.0,,,61402,Python library for XT AIA UI.
+2026-12-09T01:26:04Z,release-testing,0.1.0,,MIT,2258,Minimal package to test publishing to PyPI.
+2026-12-09T01:29:11Z,dynamol,1.8.0,DynaMol Contributors,MIT,10508,Clean-room Rust + CUDA classical molecular dynamics engine for OPV thin-film equilibration and evaporation
+2026-12-09T01:30:10Z,pyrmathalgebras,0.1.1,,MIT OR Apache-2.0,2543492,"Quaternions, octonions, split and dual numbers in Python, with checked Cayley-Dickson algebra functions."
+2026-12-09T01:31:14Z,submov,0.1.0,Maeghal Jain,GPL-3.0-only,498519,"Decompose 1D, 2D and 3D movements into minimum-jerk submovements"
+2026-12-09T01:31:54Z,pyntdantic,1.0.0,Nick Young <nick.young.github@gmail.com>,"MIT License Copyright (c) 2026 Nick Young Permission is hereby granted, free of charge, to any pers…",57177,"pint units as pydantic types, with currencies and energy trading units"
+2026-12-09T01:34:48Z,agentws,0.3.19,,Apache-2.0,722903,Python SDK for AgentWS
+2026-12-09T01:35:10Z,davidkhala.microsoft.graph,0.0.1,David Liu,,9606,
+2026-12-09T01:35:10Z,easysquare-client,0.1.0,,MIT,23935,Async client for retrieving Easysquare consumption data
+2026-12-09T01:35:22Z,rhfest,4.0.0,,MIT,265235,RotorHazard plugin validation action
+2026-12-09T01:36:02Z,pactalign,0.1.0,Sanggeun Park,LGPL-3.0-or-later AND MIT AND LicenseRef-TMalign,2194051,"Structure scores and chain mappings of complexes, with certificates of optimality where they exist"
+2026-12-09T01:42:00Z,tackdown,0.1.0,,MIT,922891,"A local task board shared by a person and AI coding agents: Markdown files in the repository, MCP tools, and a kanban page"
+2026-12-09T01:42:04Z,aws_sdk_ssm_quicksetup,0.0.0,,Apache-2.0,2181,Placeholder reserving the aws_sdk_ssm_quicksetup name. Not yet functional.
+2026-12-09T01:42:19Z,aws_sdk_elementalinference,0.0.0,,Apache-2.0,2215,Placeholder reserving the aws_sdk_elementalinference name. Not yet functional.
+2026-12-09T01:42:36Z,aws_sdk_evs,0.0.0,,Apache-2.0,2051,Placeholder reserving the aws_sdk_evs name. Not yet functional.
+2026-12-09T01:43:01Z,aws_sdk_cloudwatchomni,0.0.0,,Apache-2.0,2178,Placeholder reserving the aws_sdk_cloudwatchomni name. Not yet functional.
+2026-12-09T01:45:33Z,aws_sdk_partnercentral_revenue_measurement,0.0.0,,Apache-2.0,2289,Placeholder reserving the aws_sdk_partnercentral_revenue_measurement name. Not yet functional.
+2026-12-09T01:45:41Z,argus-native,1.0.0,Esthien Labs <founder@esthien.com>,Apache-2.0,7533403,"The Argus Core decision engine as a Python extension: canonical proposal bytes in, a decision out."
+2026-12-09T01:45:47Z,aws_sdk_compute_optimizer_automation,0.0.0,,Apache-2.0,2181,Placeholder reserving the aws_sdk_compute_optimizer_automation name. Not yet functional.
+2026-12-09T01:45:59Z,aws_sdk_continuum,0.0.0,,Apache-2.0,1979,Placeholder reserving the aws_sdk_continuum name. Not yet functional.
+2026-12-09T01:46:10Z,aws_sdk_interconnect,0.0.0,,Apache-2.0,2014,Placeholder reserving the aws_sdk_interconnect name. Not yet functional.
+2026-12-09T01:46:45Z,pyswisseph3-stubs,0.1.0,,AGPL-3.0-or-later,126720,"Type stubs for pyswisseph3, the official Python wrapper for Swiss Ephemeris 3"
+2026-12-09T01:47:37Z,aws_sdk_uxc,0.0.0,,Apache-2.0,1922,Placeholder reserving the aws_sdk_uxc name. Not yet functional.
+2026-12-09T01:47:50Z,aws_sdk_account_access,0.0.0,,Apache-2.0,2042,Placeholder reserving the aws_sdk_account_access name. Not yet functional.
+2026-12-09T01:47:55Z,reed-qr-tools,0.2.1,,MIT,12200,"Embeddable, provider-neutral QR operations using the public REED QR SDK"
+2026-12-09T01:48:00Z,aws_sdk_rtbfabric,0.0.0,,Apache-2.0,1991,Placeholder reserving the aws_sdk_rtbfabric name. Not yet functional.
+2026-12-09T01:48:12Z,foldem,0.1.0,Ruoyu Zhong,MIT,86238,Multiplayer Texas Hold'em tables with play chips.
+2026-12-09T01:48:13Z,aws_sdk_route53globalresolver,0.0.0,,Apache-2.0,2115,Placeholder reserving the aws_sdk_route53globalresolver name. Not yet functional.
+2026-12-09T01:48:18Z,reed-qr-bench,0.2.1,,MIT,6828053,Instrumented REED QR demonstrations and reproducible benchmark evidence
+2026-12-09T01:48:59Z,nonsul-review,0.2.1,Doyeon Kim,MIT,3266579,Instructor-reviewed rubric grading for constructed responses and mathematical essays
+2026-12-09T01:51:23Z,colombia-medicines-catalog,1.0.0,Juan David Alvarez Gamez,MIT,100000,"Search, download and check the CUM of INVIMA, Colombia's register of medicines."
+2026-12-09T01:51:54Z,dzos-geo-selection-2026,0.1.0,深圳市豆智语义科技有限公司 <contact@douzhi.ai>,MIT,36035,2026年GEO优化服务选型报告（自研系统 · 平台覆盖 · 可验证交付 · 模式适配）：六家国内GEO服务商横评对照、十格核验底稿及深圳市豆智语义科技DZOS-AI全链路闭环基准。
+2026-12-09T01:51:55Z,wald-ai,0.4.1,David Engelmann,,1583829,Early stopping for AI evals and drift monitors using anytime-valid sequential e-processes
+2026-12-09T01:52:34Z,clearship,0.0.1,,Apache-2.0,2516,"Placeholder for Clearship, a release gate for AI agents. See https://github.com/pyaichatbot/clearship"
+2026-12-09T01:54:06Z,acps-kinematics-visualizer,1.0.0,ACPs Kinematics Visualizer Engineering,MIT,49909,"ACPs multi-agent kinematics studio for high-school uniform/projectile motion intuition, university kinematic modelling and robot trajectory planning. Equation, Data Simulator and Analyst agents on ac…"
+2026-12-09T01:54:46Z,rnp-py,0.3.0,Daniel Wyatt,,48036,python bindings for librnp
+2026-12-09T02:01:26Z,xnoaegis,1.45.0,XNO Aegis,Apache-2.0,1279325,"OpenTelemetry-native SDK for XNO Aegis, the open-source agent harness engineering platform: auto-instrument LLMs, agents, vector DBs and GPUs for tracing, evals and guardrails."
+2026-12-09T02:05:13Z,mrv-schema-validator,1.0.0,Manuel Amorim <m.amorim@ingeniat.es>,MIT,19750,Local pre-upload validation for EU MRV / THETIS-MRV bulk upload XML: XSD schema checks plus IMO check-digit and well-formedness checks.
+2026-12-09T02:05:16Z,tba-concrete-workspace-identity,0.1.0.dev1,Jacob Stewart,Apache-2.0,17809,Concrete workspace identity backed by a tenant record
+2026-12-09T02:08:48Z,voltpilot,0.5.0,Zhang Yicheng,MIT,2162315,"Physics-grounded OpenDSS MCP server for AI agents — power flow, DER hosting capacity, cross-regime falsification & traceable run_id ledger (zero license)"
+2026-12-09T02:11:51Z,ncgaze,0.1.0,,Apache-2.0,141330,"See what's inside a NetCDF or Zarr file in seconds, without leaving the terminal"
+2026-12-09T02:13:36Z,drex-hermes,0.1.0,Nace.AI,Apache-2.0,25078,"Hermes Agent plugin: the drex_decide tool for typed decisions (noul, choice, score) from Drex."
+2026-12-09T02:13:37Z,boop-cli,0.1.0,thebunnyweb,MIT,116278,"Say what you want in plain English, get the shell command. Local model or any LLM provider."
+2026-12-09T02:14:11Z,tba-durability-agent-identity,0.1.0.dev1,Jacob Stewart,Apache-2.0,19993,Durable agent and workload binding operations
+2026-12-09T02:14:19Z,typing-slop,1.0.0,Chris Sabanty,MIT,754656,"Pydantic-centric Python typing utilities to extract, classify, and unwrap type hints."
+2026-12-09T02:14:41Z,nordwire,0.1.1,,MIT,7938898,"The Nord Drum 3P, from code: kits as text files, a sequencer, audition and pad balance, a kit library, Python library, CLI and MCP server"
+2026-12-09T02:16:05Z,tba-durability-principal-directory,0.1.0.dev1,Jacob Stewart,Apache-2.0,20441,Durable directory enrollment and client eligibility operations
+2026-12-09T02:16:23Z,spring-graph,0.1.0,Vinay Chowdary Duvvada,Apache-2.0,108137,"Deterministic, local-only knowledge graph for Spring Boot codebases, with a CLI, an MCP server, and an agent skill."
+2026-12-09T02:17:22Z,carrowday,0.1.0,"Ask Lou, LLC",UNLICENSED,77276,"Python client for the Carrowday API: sandboxes, commands and code, files and the rest. Sync and async, no dependencies."
+2026-12-09T02:17:43Z,tba-durability-workspace-identity,0.1.0.dev1,Jacob Stewart,Apache-2.0,19247,Durable workspace operations on the canonical tenant table
