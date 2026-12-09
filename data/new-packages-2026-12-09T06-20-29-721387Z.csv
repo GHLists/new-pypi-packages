@@ -1,0 +1,42 @@
+created_at,package,version,author,license,size,summary
+2026-12-09T05:20:56Z,pyaigov,0.1.0,Greg Collins,"MIT License Copyright (c) 2026 Silver-Aperture Permission is hereby granted, free of charge, to any…",219264,"Production-grade AI governance for Python — evaluation, fairness, safety, compliance, and observability"
+2026-12-09T05:21:05Z,ai-agent-eval,0.1.1,Greg Collins,MIT,231567,Framework-agnostic AI agent evaluation SDK
+2026-12-09T05:21:06Z,sewana,0.1.0,Kachain Fuangsung,MIT OR Apache-2.0,405866,"Serve any AG-UI agent (LangGraph, PydanticAI, CrewAI, LlamaIndex) to the Sewana desktop client with one call."
+2026-12-09T05:22:29Z,frameflaw,0.1.0,Zakir Ullah <azazay1@gmail.com>,MIT,93414,"Chemically valid defects and edge sites in covalent organic frameworks, screened as catalytic sites"
+2026-12-09T05:23:02Z,nexdl,0.3.1,pabitra-senpai,GPL-3.0-or-later,532054,"NexDL — clean-room, pluggable video metadata extractor and downloader library"
+2026-12-09T05:28:48Z,pulumi-anthropic,0.1.0a1796793398,,Apache-2.0,720547,"A Pulumi package for managing the Anthropic platform: Claude Managed Agents, skills, workspaces, service accounts, workload identity federation, and more."
+2026-12-09T05:29:28Z,aipass-interface,0.0.1,AIPass,MIT,2100,Reserved for the AIPass project. Code arrives with 0.1.0.
+2026-12-09T05:30:11Z,mxhetero,0.1.0,Zakir Ullah,MIT,120176,"Framework-on-MXene heterostructures: terminations, lattice matching, registry scans and DFT-ready inputs"
+2026-12-09T05:34:50Z,netbox-planning,0.1.0,Murat Bulat,Apache-2.0,973907,"NetBox plugin for planning boards, tasks, milestones, maintenance windows, planned changes and a calendar."
+2026-12-09T05:36:08Z,agent-context-sdk,0.8.0,Agentic Context Maintainers,LicenseRef-Salesforce-Public-Code-License,566851,Framework-agnostic SDK for ingesting AI agent conversation context into a Context Service.
+2026-12-09T05:36:19Z,vergedocs,0.1.0,VergeDocs <dev@vergedocs.com>,MIT,66255,"Deterministic, zero-dependency document extraction CLI, Python SDK, and MCP server for legacy enterprise formats (.xer, .vsdx, .ods/.odt/.odp, .rtf, IRS FIRE 1099, .eml/.mbox, .docx/.xlsx/.csv/.xps)."
+2026-12-09T05:37:12Z,xmatch-gate,0.1.0,Samson Kane Nolan,AGPL-3.0-or-later,46742,Asymmetric True Time sparse routing gate and fused Triton SRAM kernel for LLM KV-cache pruning.
+2026-12-09T05:37:42Z,qsim-gpu,0.3.0,,MIT,133939,"A from-scratch GPU statevector quantum circuit simulator, validated against NumPy and Qiskit Aer."
+2026-12-09T05:39:12Z,openframecat,0.1.0,Zakir Ullah <azazay1@gmail.com>,MIT,111549,"An open, consistently computed dataset of metal sites in COF and MOF catalysts, with an ML-potential benchmark"
+2026-12-09T05:40:05Z,probcast,0.0.1,hupe1980,MIT OR Apache-2.0,12388,"Probabilistic energy forecasting in Rust: one interface for load, PV, wind and price forecasts as quantiles, baselines, ensembles and proper scoring"
+2026-12-09T05:40:10Z,pipegrid,0.0.1,hupe1980,MIT OR Apache-2.0,12351,"Steady-state flow in district-heating and gas networks in pure Rust: pressures, mass flows and temperatures, radial and meshed"
+2026-12-09T05:41:31Z,ipe-data,0.1.0,Ipê data <contato@ipe.com.ai>,MIT,16400,"Official Python client for the Ipê API: Brazilian listed companies (B3) from public filings, KPIs with page and excerpt, CVM statements, macro."
+2026-12-09T05:42:43Z,hkdfguard,0.9.2,,MPL-2.0,33525,Install all HkdfGuard components for Python.
+2026-12-09T05:43:06Z,py27dict,0.0.1,Harold Sun,Apache-2.0,11746,"Python 2.7-ordered dict for Python 3, with copy-on-write deep copies (early placeholder release)"
+2026-12-09T05:43:17Z,dbt-antlr,0.16.0,,BSD-3-Clause,71235,Python bindings of dbt-antlr parse trees and token lists
+2026-12-09T05:43:43Z,solsend,1.0.0,Asinerum Conlang Project,MIT,19609,Solana Crypto Sending Tool
+2026-12-09T05:46:31Z,treatmint,0.1.0,Tim Menzies,MIT,44046,"Tables, trees, Bayes, kNN, optimizers and ten skills."
+2026-12-09T05:46:58Z,gene-release-align,0.1.1,Robin Schmitt,MIT,3242416,"Align the gene identifiers of single-cell count matrices to one Ensembl release (human, GRCh38, releases 80-110)"
+2026-12-09T05:47:53Z,darkelf-native,0.1.0,Dr. Kevin Moore,LGPL-3.0-only,303471,Rust-accelerated network filtering and token matching engine for Darkelf Shadow CE
+2026-12-09T05:47:56Z,markdown-to-image,0.1.0,caol64,"MIT License Copyright (c) 2026 caol64 Permission is hereby granted, free of charge, to any person o…",7456008,把 Markdown 表格渲染成手绘笔记风格图片（纯 Python + Pillow，无浏览器）
+2026-12-09T05:48:44Z,phenomos,0.1.0,Phenomos Contributors,MIT,4712438,"Programmable, controllable worlds for studying autonomous research systems."
+2026-12-09T05:48:48Z,chemworld,0.1.0,Phenomos Contributors,MIT,7257,"ChemWorld: programmable physical-chemistry worlds for studying autonomous research systems, powered by Phenomos."
+2026-12-09T05:50:56Z,sahasrara-memory,1.2.1,Sahasrara contributors,MIT,33880,"Local, source-aware durable memory MCP server (stdlib only): revisions, corrections and hash-linked checkpoints."
+2026-12-09T05:51:16Z,inspect-amber,0.1.0,,Apache-2.0,24898,"Run Inspect evaluations in Amber sandboxes, one Firecracker microVM for each sample."
+2026-12-09T05:58:35Z,denoise-4dstem,0.1.0,Daniel Khaykelson and contributors,MIT,126665,Self-supervised denoising of low-dose 4D-STEM: Noise2Noise on count splits and a structured blind-spot network for charge-sharing detectors
+2026-12-09T05:59:05Z,pythontlscurl,0.17.1,lexiforest <infinitesheldon@gmail.com>,MIT,2910532,"libcurl ffi bindings for Python, with impersonation support."
+2026-12-09T06:02:17Z,hephaistos-metron,0.1.0,,MIT,200176,Metron: transparent material and stock-thickness selection for a static cantilever.
+2026-12-09T06:02:59Z,kriosapp,0.2.0,DayronLabs,MIT,36505,"Official Python SDK for the Krios API: read levels and verification, and manage member roles in your Discord server."
+2026-12-09T06:05:45Z,sharadar,0.1.0,Sharadar,MIT,25148,"Official Python client for the Sharadar data API: US fundamentals, prices, insiders and institutional holdings."
+2026-12-09T06:07:47Z,sharadar-mcp,0.1.0,Sharadar,MIT,18618,"MCP server for Sharadar: US fundamentals, prices, insiders and institutional holdings for Claude and other AI assistants."
+2026-12-09T06:14:48Z,redmine-intelligence,1.0.0,Engineering Team,,1822693,Analysis and intelligence layer for Redmine Cards and Issues data
+2026-12-09T06:15:11Z,dex-connector-copper,0.1.0,,MIT,85530,Copper connector for Dex Flows
+2026-12-09T06:15:56Z,agentpost,0.2.0,agentpost contributors,MIT,91534,Filesystem mailboxes and wake-up notifications for persistent agent sessions
+2026-12-09T06:16:39Z,dex-connector-creatio,0.1.0,,MIT,89887,Creatio connector for Dex Flows
+2026-12-09T06:16:45Z,PolyWeaver,0.1.0.dev1,PolyWeaver team,Apache-2.0,963603,"PolyWeaver core: ModelScope Hub IO, pluggable memory backends and agent-harness adapters"
+2026-12-09T06:18:14Z,dex-connector-customerio,0.1.0,,MIT,82433,Customerio connector for Dex Flows
