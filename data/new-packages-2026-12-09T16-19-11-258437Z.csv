@@ -1,0 +1,69 @@
+created_at,package,version,author,license,size,summary
+2026-12-09T13:52:57Z,qubrics-gateway,1.0.1,,MIT,108868,Generated Python client for the Qubrics Gateway API.
+2026-12-09T15:19:08Z,open6g-toolkit,0.1.0,,MIT,9435,Educational wireless link and BPSK simulation tools
+2026-12-09T15:19:18Z,jaxmbhb,0.6.0,"Jules Perret <perret@apc.in2p3.fr>, Stas Babak <stas@apc.in2p3.fr>",Apache-2.0,416390,Fast MBHB waveform and likelihood in JAX.
+2026-12-09T15:19:49Z,nukebuild,0.1.8,MrNuke,MIT,272665,"A Python-based build system for C++ projects: one configuration file, one CLI, incremental and parallel builds, MSVC/GCC/Clang toolchains, and editor integration."
+2026-12-09T15:20:07Z,docket-board,0.0.1,,,1666,Placeholder for Docket; the first real release will follow.
+2026-12-09T15:20:11Z,felupe-faer,0.1.0,Andreas Dutzler,MIT AND Apache-2.0,5600450,Sparse direct solver for FElupe based on the supernodal factorizations of faer
+2026-12-09T15:21:55Z,quorum-swarm,0.2.0,Brian Curry <brian@vector1.ai>,Apache-2.0,112202,"A learned control plane for agent swarms: physics-informed coordination, a shadow twin for every policy change, and human gates. ML steers the swarm; humans steer the ML."
+2026-12-09T15:23:16Z,vector1-f4-core,0.2.0,Vector1 Research LLC,Apache-2.0,55460,"F4 Freight Finance Fraud Framework: synthetic portfolios, contracts and reference economics"
+2026-12-09T15:24:16Z,meaningflow,0.2.0,Bodhi8,MIT,58082,Semantic market modeling framework for understanding meaning propagation in AI-mediated systems
+2026-12-09T15:24:40Z,acp-local-py,0.2.0,Jack4A,MIT OR Apache-2.0,7457165,"Async Python SDK for local coding agents, powered by the acp-rs Rust core"
+2026-12-09T15:25:16Z,tsamerge,0.6.9,,Apache-2.0,190162,"Merge, deduplicate, QC-flag, WT-annotate, MHC-rescore, and export tumor-specific antigen (TSA) predictions across pipelines"
+2026-12-09T15:26:44Z,incord-sdk,0.2.1,,MIT,36280,"Official thin Python SDK for Incord engines (Inmem, Insi, Inveda, Incode, Inagent) — zero core source, SHA-256 verified binary launcher, local or Cloud."
+2026-12-09T15:26:59Z,gemini-cli-py,0.58.0,,Apache-2.0,963217,A Gemini-first command-line agent for everyday work.
+2026-12-09T15:28:49Z,ambertrace-alignment,0.3.0,AmberTrace® Labs Ltd,MIT,1104536,RLVR training with AmberTrace verified platforms as the reward source
+2026-12-09T15:28:54Z,dataxyz-sdk,0.1.0,,MIT,39315,Python client for data.fun coins. The import name is datafun.
+2026-12-09T15:29:10Z,Inkflowpy,0.5.0,Agrim Sharma,MIT,122832,"Stroke-by-stroke hand-drawn editorial whiteboard, MathJax, chemistry & 2.5D paper-illusion animation engine with a 5,000+ fps C11 native renderer."
+2026-12-09T15:29:24Z,awhat,0.1.0,Prawal Pokharel,MIT,126083,"Identify what an AWS IP address, hostname, ARN or resource ID is, where it lives, and what sits behind it."
+2026-12-09T15:29:39Z,aegisx.backends.aws,0.1.0,Cochise Ruhulessin,,2350,Amazon Web Services (AWS) cryptographic backend for AegisX
+2026-12-09T15:30:54Z,firstrun,0.1.0,,MIT,120663,Verify that the setup instructions in a README actually work on a fresh checkout.
+2026-12-09T15:31:55Z,lightrag-agentic-wrapper,0.1.0,Manish Ballav,MIT,303809,Agentic wrapper around embedded or standalone LightRAG.
+2026-12-09T15:34:41Z,envdelta,0.1.0,Prawal Pokharel,MIT,101308,"Compare config between two environments (.env files, AWS SSM Parameter Store, Kubernetes ConfigMaps and Secrets) without printing secrets."
+2026-12-09T15:34:51Z,capsule-emit-store,0.0.1,Action State Group,Apache-2.0,484482,"An evidence book over a Checkpointed Local Log, and the evidence request interaction (draft-mih-agent-evidence-request-00, profiles evidence-interop/0 and evidence-interop/1) on both sides of it."
+2026-12-09T15:36:07Z,tandoor-client-python,2.7.1.post1,OpenAPI Generator community,,666605,Tandoor
+2026-12-09T15:36:32Z,mbdx,0.1.1,,,158775,MLX text/image embeddings and an Ollama-compatible embedding API.
+2026-12-09T15:36:42Z,orderfill,0.1.0,,LicenseRef-PolyForm-Shield-1.0.0,66599,"OrderFill: trade your own MT5 account from anywhere, by canonical symbol name"
+2026-12-09T15:40:38Z,loupe-django,0.1.0,,MIT,7011,Zero-config Loupe visual testing manifest adapter for Django 4 / 5
+2026-12-09T15:40:38Z,vesperasr,1.0.1,Xsysrith,MIT,4500777,"Streaming speech recognition with turn timing, barge-in and whisper detection for voice agents, built on NVIDIA Nemotron ASR Streaming"
+2026-12-09T15:42:10Z,pioupiou-moteur-jepa,0.1.0,Tony dev web,MIT,244094,"Python bindings of Pioupiou moteur JEPA (CPU inference of JEPA text encoders, GGUF files)"
+2026-12-09T15:42:37Z,RodeOFlow,0.3.0,"Oliver Barnstedt <o.barnstedt@eni-g.de>, Lam Bui <l.bui@eni-g.de>, Jakob Faust <j.faust@eni-g.de>",,114694,A Python toolbox to quantify facial and bodily movement in headfixed mice.
+2026-12-09T15:42:50Z,philes,1.9.5,The Third Mountain,,554024,Vim-like terminal file manager with image previews
+2026-12-09T15:45:14Z,synapse-age-gate,0.1.0,Nathan Schepers <nathan@pipe23.org>,Apache-2.0,292899,Synapse module that admits an account to an age-gated room after an age proof checked by zk-age-verifier
+2026-12-09T15:46:28Z,llm-werkstatt-assay,0.0.0a0,Steffen Gröhl,,1471,Placeholder: reserved name for the upcoming LLM Werkstatt assay package. Not functional yet.
+2026-12-09T15:46:29Z,llm-werkstatt-log,0.0.0a0,Steffen Gröhl,,1452,Placeholder: reserved name for the upcoming LLM Werkstatt log package. Not functional yet.
+2026-12-09T15:46:30Z,llm-werkstatt-lsp,0.0.0a0,Steffen Gröhl,,1452,Placeholder: reserved name for the upcoming LLM Werkstatt lsp package. Not functional yet.
+2026-12-09T15:46:30Z,llm-werkstatt-myelon,0.0.0a0,Steffen Gröhl,,1483,Placeholder: reserved name for the upcoming LLM Werkstatt myelon package. Not functional yet.
+2026-12-09T15:46:42Z,nodebridge,0.2.0,,,1110435086,"Embed Node.js in Python (isolated interpreters, ESM import support)"
+2026-12-09T15:48:04Z,safegraphs,0.0.1,Kurt Stolle,MIT,49117,"Weightless, pickle-free torch.export graphs as a sidecar to safetensors weights."
+2026-12-09T15:49:49Z,parshwa-dataforge,0.1.1,Parshwa,LicenseRef-PolyForm-Noncommercial-1.0.0,93746,"Python FFI bindings for Dataforge: file handling, data formats and serialization."
+2026-12-09T15:50:18Z,vahan,0.1.0,,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",144466,Vahan: the worker node for Vahak
+2026-12-09T15:50:30Z,brkraw-bids,0.1.0,,,201717,BIDS metadata and rules plugin for brkraw
+2026-12-09T15:50:37Z,packetra,0.1.1,Parshwa,LicenseRef-PolyForm-Noncommercial-1.0.0,86985,"Python FFI bindings for Packetra: URLs, DNS, TCP/UDP, HTTP, WebSockets and TLS."
+2026-12-09T15:51:27Z,fomantic-qt,0.1.0,Iblis Lin <iblis@apache.org>,Apache-2.0,1038483,An unofficial one-to-one port of Fomantic-UI 2.9.4 to Qt Widgets for PySide6
+2026-12-09T15:51:50Z,readnum,0.1.0,Khalid Sulaiman Al-Mulaify <khalidpythonist@gmail.com>,MIT,58496,"Read numbers the way people write them: 1,000, 1.5k, $3.50, 12%, two thousand, 2 3/4, and digits from any script."
+2026-12-09T15:53:22Z,drf-dromedary,1.0.0,Vitaly Babiy,BSD-3-Clause,14616,Camel case JSON support for Django REST framework.
+2026-12-09T15:53:27Z,dingcode,0.1.2,DingKit <support@dingkit.dev>,MIT,49571,"Zero-dependency stdio MCP server and CLI for DingCode — hand AI coding agents exact UI coordinates, local OCR, and DOM selectors (~96 tokens)."
+2026-12-09T15:55:45Z,ruo-test,0.1.0,Ruo Lab,MIT,2393,Headless backend and conformance kit for Ruo
+2026-12-09T15:55:45Z,ruo-toga,0.1.0,Ruo Lab,MIT,2697,Toga backend for Ruo
+2026-12-09T15:55:46Z,ruo-router,0.1.0,Ruo Lab,MIT,2281,File-based router for Ruo applications
+2026-12-09T15:55:57Z,ml-failure-lab,0.3.0,sricharanreddycheruku,MIT,144443,"Small, runnable ML failures with corrections and tests for the actual requirement."
+2026-12-09T15:56:28Z,nonebot-plugin-hvv-acgn,0.1.0,,MIT,26782,四万分之一 ACGN 抽卡游戏的 NoneBot2 文字版
+2026-12-09T15:57:57Z,qverif,1.0.0,Heah Hung Xun <PHY2409025@xmu.edu.my>,MIT,159201,"Sub-millisecond deterministic physics verifiers, RLVR environments, and physical-oracle CI gates for quantum & scientific software"
+2026-12-09T15:58:22Z,dissmodel-ca,0.3.0,"Nerval de Jesus Santos Junior, Samylli Kalei Silva Zhao",GPL-3.0-or-later,121459,Cellular automata models for DisSModel
+2026-12-09T16:01:24Z,dockwriter,0.1.0,Edmond Kacaj <info@edmondkacaj.com>,Apache-2.0,261214,"One build command for Python projects and monorepos: tests, Docker images, compose files and releases, configured in pyproject.toml"
+2026-12-09T16:03:21Z,dl-complexity,0.1.0,"Alyabushev, Dementiev, Kurdyukov, Chirkov",MIT,635485,"PyTorch model complexity criteria, Bayesian objectives, codes and bounds"
+2026-12-09T16:04:17Z,erboard,0.1.0,Kaustubh Alandkar,MIT,1099562,"ERBoard is an evidence-grounded, multi-agent engineering review CLI for software repositories."
+2026-12-09T16:05:46Z,citolab-qti-scoring-engine,0.1.0,Citolab,MIT,268176,Scores QTI assessment results: response processing of QTI 2.x and 3.0 items and outcome processing of tests. Python port of Citolab.QTI.ScoringEngine.
+2026-12-09T16:06:12Z,dissmodel-abm,0.3.0,Sérgio Souza Costa <sergio.costa@ufma.br>,GPL-3.0-or-later,136144,"TerraME-style agent-based modeling for DisSModel: agents, societies and placement on a raster cellular space"
+2026-12-09T16:06:31Z,murmurs,0.2.1,thoughtpunch,MIT,89727,"Read, search and export Apple Voice Memos and their built-in transcripts. Read-only library, CLI and MCP server."
+2026-12-09T16:06:36Z,solar-monitor,0.4.0,Dan Barrett,MIT,244209,"Universal AI-ready home solar & battery monitoring platform with adapters for Sol-Ark, Enphase, SolarEdge, Tesla Powerwall, and Fronius, plus full MCP server support"
+2026-12-09T16:06:51Z,django-pulse-admin,0.2.0,Abdul Wajid,MIT,342147,"A modern, analytics-first skin and dashboard for the Django admin: KPI tiles, trend charts, insights, command palette, dark mode and CSV export. No JavaScript build, no CDN."
+2026-12-09T16:08:39Z,textractify,0.1.0,Devanshu Pathak,,21322,A Python library to parse AWS Textract responses and provide simple layout-based outputs
+2026-12-09T16:13:41Z,asn1click,0.1.0,Maximiliano Bottazzi <hello@asn1click.com>,MIT,21513,"Decode, encode, generate and debug ASN.1 messages (ETSI V2X built in) with the asn1click API, from Python or the command line."
+2026-12-09T16:13:45Z,pdf-extract-rs,0.1.0,,MIT,4339586,"Experimental in-memory PDF text extraction for Python, powered by Rust"
+2026-12-09T16:13:56Z,cauze,0.1.0,Cauze <contacto@tupana.ai>,MIT,50427,"SDK oficial de Cauze para Python: facturación electrónica SII, cobros, cesiones y webhooks."
+2026-12-09T16:15:06Z,anymcpapp,0.0.1,,MIT,1604,Hello from anymcpapp
+2026-12-09T16:16:40Z,lycaon,0.1.0,Michał Rydz,GPL-3.0-or-later,11044,Lycaon is a simple FOSS audio metadata editor.
+2026-12-09T16:18:12Z,destatis-cli,0.1.0,Jan-Hendrik Koch <jan@kochj.com>,MIT,136925,Agent-native CLI for German official statistics from Destatis GENESIS-Online (unofficial)
+2026-12-09T16:19:00Z,langchain-mxc,0.0.1,,MIT,240974,Microsoft Execution Containers (MXC) sandbox integration for Deep Agents
