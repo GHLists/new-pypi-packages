@@ -1,0 +1,46 @@
+created_at,package,version,author,license,size,summary
+2026-12-09T08:18:42Z,mothra,0.1.0,Tsotchke Corporation,Apache-2.0 AND LicenseRef-Tsotchke-Binary-SDK-1.0,21575,"MoThRA Portable Policy, Distributed MoE Sharding & Cellular-Automata SDK (native compiled core)"
+2026-12-09T08:19:16Z,pipecat-agione,0.1.1,AGI One,MIT,15165,AGI One Realtime speech-to-speech service for Pipecat
+2026-12-09T08:19:17Z,agione,0.1.0,AGI One,MIT,57579,"Official Python SDK for AGI One Realtime voice: async client, client secrets, LiveKit and Pipecat integrations"
+2026-12-09T08:21:53Z,yapai-toolgate,0.1.0,tanbopiao,MIT,18904,牙牌·工具准入门：会话级工具 allow-list，发牌/验牌/引至正途/巡牌清册，纯标准库零依赖
+2026-12-09T08:24:21Z,pqblocks-hybrid-cert-validator,0.1.0,Govind Dubey <govinddubeycse+pqblocks@gmail.com>,Apache-2.0,63869,Composite X.509 hybrid certificate validator enforcing NSA CNSA 2.0 policy (RSA-3072 + ML-DSA-65) per draft-ietf-lamps-pq-composite-keys.
+2026-12-09T08:24:26Z,pqblocks-tls,0.2.0,Govind Dubey <govinddubeycse+pqblocks@gmail.com>,Apache-2.0,149833,Post-quantum hybrid TLS 1.3 handshake fuzzer and verification harness (X25519 + ML-KEM-768).
+2026-12-09T08:26:01Z,llama-index-observability-logbrew,0.1.0,LogBrew,MIT,24905,"LlamaIndex instrumentation that sends agent, query, model, and tool traces, token counts, and errors to LogBrew."
+2026-12-09T08:27:22Z,billstrato,0.1.0,"""OrivenTech UG (haftungsbeschränkt)"" <support@oriven.tech>",MIT,92046,"Python library for the Billstrato API: one billing layer for Stripe, PayPal, Mollie, Klarna, the App Store and Google Play."
+2026-12-09T08:29:32Z,yardkeeper,0.1.0,HrmVerse LLC,Apache-2.0,151307,Keeps a developer machine healthy when many coding agents share it
+2026-12-09T08:31:00Z,icelab-media,0.4.0,,MIT,28266,Python SDK for the Ice Lab media API
+2026-12-09T08:32:07Z,octio,0.1.0,Octio,MIT,123372,"Python client for Octio, the pay-per-call API market for trading agents: market data and indicators, SEC insider trades, Robinhood stock-token premium, onchain tx simulation, web read. Standard libra…"
+2026-12-09T08:33:24Z,codex-clean,1.0.0,Alex Lin (AYai Dev),MIT,34515,"One-click diagnostic & restore tool for OpenAI Codex (Desktop App, VS Code Extension & CLI) — cleanly remove third-party relay injections and restore official ChatGPT OAuth login with automatic backu…"
+2026-12-09T08:34:09Z,haps-plugin-session-client,0.6.0.dev0,,,18575,Run a chain of HAPS jobs in one shared directory on an HPC centre
+2026-12-09T08:34:27Z,wasmoffice,0.0.0,Elliot,Apache-2.0,2382,"Placeholder for wasmoffice, a browser Office SDK. No SDK release yet."
+2026-12-09T08:34:50Z,LidlConnect.py,0.2.1,Hatsura <info@hatsura.dev>,"MIT License Copyright (c) 2025 Hatsura Permission is hereby granted, free of charge, to any person…",25550,Python API client for Lidl Connect
+2026-12-09T08:35:29Z,palveni-connect,0.2.9,chenqi92,MPL-2.0,24722607,Python client SDK for opening encrypted QUIC tunnels to Palveni Connect home nodes
+2026-12-09T08:35:53Z,unisupermimic-g1,0.2.0,UniSuperMimic Authors,Apache-2.0,146110,G1 whole-body motion tracking with SuperMimic: the reference application of the unisupermimic library
+2026-12-09T08:39:01Z,product-tag,1.0.1,product-tag,MIT,16549,新品定价双 Agent：上新 Agent 录入新品参数、卖点与成本；定价 Agent 参考同类竞品售价与门店定位计算合理售价，设置阶梯优惠，检查定价是否过低，并生成商品简介与标签文案。
+2026-12-09T08:39:20Z,aermod-bmi,0.1.0,Northline Hydrology <info@northlinehydrology.com>,BSD-3-Clause,113528,"AERMOD through the Basic Model Interface (BMI 2.0), stepped one hour at a time"
+2026-12-09T08:39:31Z,bootstrap6,6.0.0a2,Kevin Wasike Wakhisi,MIT,239703,"Bootstrap 6's Sass source files, packaged for PyPI: get their path with one function and import only the parts you need."
+2026-12-09T08:41:23Z,ai-swarm-sovereign,0.1.0,AI Swarm Contributors,AGPL-3.0-only,89318,"Official Python SDK (sync + async) for AI Swarm federated RAG, recursive Starlark deep research, cluster observability, and Ed25519 WorkReceipt verification."
+2026-12-09T08:43:13Z,icksms,0.1.2,icksms,MIT,19521,"Python client for the icksms SMS verification API (stock, buy, SMS polling, renewal, IP proxies)"
+2026-12-09T08:44:25Z,pydm-engine,0.1.0,,,134628487,"Multi-module Python engine for validation, transformation, and ingestion powered by Rust and DuckDB"
+2026-12-09T08:47:09Z,bountyproof,0.2.1,Jorge Asenjo,MIT,889488,"A team of AI agents for bug bounties, built on Claude Code: they hunt, prove it, and draft the report."
+2026-12-09T08:51:43Z,store-clean,1.0.1,store-clean,MIT,16761,门店巡检与运维双 Agent：巡检 Agent 记录卫生、设备状态与报修信息；运维 Agent 按优先级排清洁与检修计划、分配任务、跟进维修进度，复盘高频问题并给出降低故障的维护建议。
+2026-12-09T08:53:14Z,padrio,2.2.0,Akash Gohil,Apache-2.0,149078,Padrio Host CLI & MCP Server: physical Bluetooth Classic HID hands for AI agents over ADB
+2026-12-09T08:54:46Z,amber-dev,1.0.0,HauLTCE,"MIT License Copyright (c) 2026 HauLTCE Permission is hereby granted, free of charge, to any person…",89412,"The one-row database slicer: pull minimal, referentially valid, anonymized slices from SQLite databases or SQL dumps."
+2026-12-09T08:58:21Z,estrellio-workstation-bridge,0.1.0,shade,MIT,2002756,"Share Windows desktop controls, CLI tools and MCP servers with WSL and Linux clients"
+2026-12-09T08:59:22Z,receipt-book,1.0.1,receipt-book,MIT,14247,票据录入与对账双 Agent：票据录入 Agent 归集收据、开票记录与费用凭证；对账 Agent 核对收支和票据，区分经营成本与杂费，标记缺失票据和金额不符条目，整理简易台账。
+2026-12-09T09:01:26Z,rag-crucible,0.1.0,Haotian (Bob) Bao,MIT,1318172,"Security, faithfulness, and privacy evaluation platform for RAG pipelines"
+2026-12-09T09:01:55Z,deerflow-extension-weknora,0.1.1,,MIT,40340,Read-only WeKnora retrieval and scope provider for DeerFlow
+2026-12-09T09:02:23Z,yunfan-traindata,1.4.0,YunFan,,2785777,训练数据文件路径查询库
+2026-12-09T09:04:52Z,tracevault,0.1.0,,,350002,Self-hosted AI tracing with durable OpenTelemetry delivery
+2026-12-09T09:05:04Z,sops-sec,0.1.0,,MIT,84698,"Encrypted environment variable and secret manager built on sops + age, with scoped injection and output redaction."
+2026-12-09T09:05:26Z,flbridge,0.1.1,y-essine,MIT,257633,"Low-latency control bridge for FL Studio on Linux (Wine): daemon, in-FL script, native plugin, sound tools"
+2026-12-09T09:07:44Z,agent-task-lint,0.2.0,Anas Ansari,MIT,211731,"Lint and verify AI agent benchmark tasks: catch leaked answers, reward hacks, unstated requirements and broken tasks before a model ever sees them."
+2026-12-09T09:08:57Z,travelruleshub-mcp,1.0.0,,CC BY 4.0 (data) / MIT (code),20812,"MCP server for Travel Rules Hub — dual-source-verified Nepal, Sri Lanka and gorilla trekking rules (permits, fees, entry rules) from official sources."
+2026-12-09T09:09:42Z,qdeco-bench,0.3.0,Oleg Kirichenko <urevich55@gmail.com>,MIT,62627,"Open-source benchmark suite for 5-channel quantum decoherence budgets, CPTP Lindblad/Fokker-Planck solvers, and 2D quantum chaos & Spectral Form Factor diagnostics."
+2026-12-09T09:10:12Z,supplier-match,1.0.1,supplier-match,MIT,15170,采购需求与比价双 Agent：需求 Agent 整理店铺原料、包装采购需求、预算与交货期限；比价 Agent 对比多家供应商报价、货期、售后与品质，筛选供应商、标注风险点并输出采购备选清单。
+2026-12-09T09:12:22Z,deerflow-extension-knowledge-management,0.1.0,,MIT,42364,Optional provider-owned knowledge ingestion and processing for DeerFlow
+2026-12-09T09:12:45Z,pyphasesrecordloaderdwc,0.1.0,Franz Ehrlich,,9191,Add your description here
+2026-12-09T09:13:02Z,citegate-eval,0.5.1,Irsyad Dzulfikar,Apache-2.0,131127,"Deterministic, failure-first evaluation harness for RAG & LLM systems: citation faithfulness, numeric fidelity, selective abstention, and CI release gates."
+2026-12-09T09:13:18Z,pystl-cpp,0.1.0,Aryan Singh,MIT,2591538,High-performance C++ STL and flat hash containers for Python
+2026-12-09T09:17:09Z,llmlings,0.1.0,not-lain,Apache-2.0,454593,Rustlings-style exercises for building an LLM from scratch
+2026-12-09T09:18:01Z,promotion-cal,1.0.1,promotion-cal,MIT,17152,促销活动策划与核算双 Agent：策划 Agent 提交促销方案、折扣力度与活动时间；核算 Agent 测算毛利、预估引流、判断是否亏本，对比往期同类活动并调整优惠幅度，输出更稳妥的活动方案。
