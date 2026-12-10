@@ -1,0 +1,55 @@
+created_at,package,version,author,license,size,summary
+2026-12-10T17:18:45Z,certbot-dns-mvmnet,0.1.0,Matteo Gaggiano,Apache License 2.0,20541,MVMNET DNS Authenticator plugin for Certbot
+2026-12-10T17:19:25Z,wallaby-memory,1.5.0,,,289424,"One command to give a project's AI a long-term memory: plain Markdown memory files, a governance CLI and a local MCP server, wired into the project's client configs."
+2026-12-10T17:19:26Z,tuist-smolagents,0.1.0,,MIT,134565,Tuist sandboxes (Linux and macOS) as a smolagents code executor
+2026-12-10T17:21:49Z,attackscout,0.3.1,,MIT,48495202,"Read-only website security check from inside the server: CVE (OSV, CISA KEV), end of life, exposed files, SSL certificates, security headers. Installs the AttackScout agent binary."
+2026-12-10T17:22:28Z,hpo-orchestrator,0.1.1,Ícaro Bernardes,MIT,81462,"Three-stage, pre-registered hyperparameter tuning on Optuna for any project that implements a Task"
+2026-12-10T17:24:08Z,torchshards,0.1.0,Sébastien Gardoll <sebastien@gardoll.fr>,CECILL-2.1,114116,torch iterable dataset over user defined shards
+2026-12-10T17:27:28Z,nmap-parse,0.3.0,Jonathon Orr,MIT,48007,Command line and interactive parser for filtering and summarising nmap XML output
+2026-12-10T17:29:18Z,sigil-memory-openai-agents,0.1.0,Sigil,MIT,12635,"Sigil as memory for the OpenAI Agents SDK: tools and a context filter, with what your agent learns about each user kept encrypted in that user's own Sigil vault."
+2026-12-10T17:29:38Z,agentsec-harness,1.0.0,Ahmed Alaa,MIT,383264,"Evaluate agents, defenses and guards on tool-use security benchmarks (AgentDojo, AgentDyn, TS-Bench, IntentFlow)."
+2026-12-10T17:30:59Z,ftst,0.1.0,Felix,MIT,77794,Drop-in replacement for tqdm that also streams your progress bars to a self-hosted live dashboard.
+2026-12-10T17:32:05Z,gannet-ts,0.1.0,,MIT OR Apache-2.0,36762113,"Fast time-series analysis in Rust: forecasting, decomposition, and diagnostics for NumPy and Polars"
+2026-12-10T17:32:10Z,affected-checks-for-unity,0.1.0,,MIT,40480,"Run only the Unity tests a change can reach: scripts, scenes, prefabs and data files."
+2026-12-10T17:37:03Z,pyalsimlib,0.1.0,Almir Teixeira,MIT,57084,Importa e simula diagramas de blocos exportados do AlSim — compatível com NumPy e python-control.
+2026-12-10T17:37:40Z,palmdoc-lz77,0.1.0,Dnomd343 <dnomd343@gmail.com>,MIT,323133,PalmDOC LZ77 compression and decompression for Python
+2026-12-10T17:37:57Z,url-date-slash-restore,0.1.0,Harry Zhang,MIT,37309,Restore URLs an LLM rewrote while copying them (e.g. /2026/12/09/ -> /2026-12-09/) in replies and tool-call arguments. Library + OpenAI-compatible proxy.
+2026-12-10T17:38:07Z,tclock-cli,0.2.1,Aram Aprahamian,MIT,36385,tty-clock-style terminal clock with a countdown to a target time
+2026-12-10T17:38:24Z,pymirap,1.0.0,Yongchao Wu <934313174@qq.com>,MPL-2.0,614034,"MIRAP machine-learning interatomic potentials: training, active learning and molecular dynamics kernels"
+2026-12-10T17:39:10Z,sphinx-go,0.1.0,djungelorm <djungelorm@users.noreply.github.com>,Apache-2.0,21948,Go domain for Sphinx
+2026-12-10T17:39:14Z,sphinx-rs,0.1.0,djungelorm <djungelorm@users.noreply.github.com>,Apache-2.0,24312,Rust domain for Sphinx
+2026-12-10T17:39:48Z,pygridkit,0.1.0b1,Luke Lowery <lukel@tamu.edu>,,8441683,GridKit power system dynamics for Python
+2026-12-10T17:44:05Z,qds-notary,0.1.0,The Quantum Doughnut Shop LLC,,3333,Zero-PII 5-chain EVM cryptographic notary for AI agents
+2026-12-10T17:44:51Z,mcp-whoop,0.2.0,workblock100,MIT,288635,"Read-only MCP server for your WHOOP data: recovery, sleep, HRV, strain and workouts in Codex, Claude, Cursor and other MCP clients."
+2026-12-10T17:46:13Z,openseal,0.0.1,,Apache-2.0,1534,Name reservation. Not yet released.
+2026-12-10T17:47:20Z,b10-bench,0.0.1,Baseten,MIT,1644,Placeholder held by Baseten. b10-bench is an internal tool and is not distributed on PyPI.
+2026-12-10T17:47:20Z,truss-chains,0.0.1,Baseten,MIT,1807,Placeholder held by Baseten. Truss Chains ships inside the truss package.
+2026-12-10T17:47:21Z,truss-train,0.0.1,Baseten,MIT,1798,Placeholder held by Baseten. Truss Train ships inside the truss package.
+2026-12-10T17:49:42Z,pyfltr2,3.37.0,"""aki."" <aki@tqzh.tk>",MIT,1467331,多言語プロジェクトの品質チェックを一元管理し、コーディングエージェントから扱える形で提供する基盤。
+2026-12-10T17:53:00Z,lupaxa-baby-name-generator,0.1.0,The Lupaxa Project,"MIT License Copyright (c) The Lupaxa Project Permission is hereby granted, free of charge, to any p…",18868,"A small library and command-line tool that suggests baby names by gender, style, and starting letter."
+2026-12-10T17:57:03Z,power-docx,2.0.0,Daniel Halwell,MIT,6995116,"Create, read, and update Microsoft Word .docx files."
+2026-12-10T17:57:27Z,aadc-integration,0.1.1,Matlogica <info@matlogica.com>,LicenseRef-Matlogica-EULA,125982775,Tools and agent playbooks for level1 integration of AADC (aadc-ng idouble) into C++ code bases
+2026-12-10T17:58:47Z,mlipmetad,0.2.0,mlipmetad developers,MIT,159096,Well-tempered metadynamics with plug-and-play machine-learned interatomic potentials (ASE)
+2026-12-10T18:00:09Z,colonycounter,1.1.0,Spencer W. Frangou,MIT,75107,Quantification of colony formation (clonogenic) assays from flatbed scans of crystal violet stained multi-well plates
+2026-12-10T18:00:10Z,netfish,0.1.0,jpesqueda,Apache-2.0,129242,"Framework de automatización y pruebas de red tipo pyATS/Genie, 100% nativo en Windows: testbed, conexiones, parsers, learn, diff y runner."
+2026-12-10T18:01:06Z,robotiq-mcp,3.4.0,Robotiq <support@robotiq.com>,BSD-3-Clause AND MIT,1159360,"MCP server that lets Claude Code open, close, move, read and recover a Robotiq 2F gripper over a serial port (RS-485)"
+2026-12-10T18:01:10Z,check-domain,0.1.0,Karl Dyson,Apache-2.0,121374,"Check that a domain is correctly delegated, served and DNSSEC-signed, on every server and every path."
+2026-12-10T18:01:11Z,eva-genesis-keyforge,1.0.0rc2,VTM Labs,Apache-2.0 AND BSD-3-Clause,5325108,EVA-GALAXY KEYFORGE experimental key-generation SDK
+2026-12-10T18:01:57Z,prism-browser,0.1.1,,MIT,8657,The Prism browser: installs itself on first run and opens prism:// names
+2026-12-10T18:02:11Z,hechms-bmi,0.1.0,Northline Hydrology <info@northlinehydrology.com>,BSD-3-Clause,109650,"HEC-HMS through the Basic Model Interface (BMI 2.0), stepped one window at a time through HEC-HMS's own saved states, in SI units"
+2026-12-10T18:03:30Z,nthwise,0.1.0,Casper van Elteren <caspervanelteren@gmail.com>,MIT,53224030,"High-speed multivariate information theory in Rust and Python across discrete, Gaussian, KNN, neural, and mixed estimators, including PID, ePID, and Information Impact."
+2026-12-10T18:04:16Z,observer-web-mcp,0.1.0,,MIT,94558,"MCP server wrapping Observer Web's read-only JSON API - process ranking, ETS/Mnesia tables, network, logs, metrics and crash dumps for any node in the cluster"
+2026-12-10T18:05:15Z,pam-cli,0.2.1,Aintropy,Apache-2.0,77301,"pam: fetch and curate Physical AI datasets from the Aintropy marketplace, on Aintropy's cloud"
+2026-12-10T18:08:15Z,ovos-teacher-data-food-dk,0.1.0a2,emkay-voice,Apache-2.0 (code); data: CC BY 4.0,29391,What is in the food – nutrients per 100 g from Frida (Denmark) – as a data package for Emkay's Cooking Teacher and Tooth Teacher (ovos-teacher-core).
+2026-12-10T18:08:23Z,ovos-skill-tooth-teacher,0.1.0a2,emkay-voice,Apache-2.0,1853101,"Alpha – not reviewed yet: the texts have not been read through by a dentist or dental hygienist. A brushing buddy (two minutes with music, a countdown and a mouth that lights up where to brush) and a…"
+2026-12-10T18:08:41Z,retake-review,0.1.1,"Rafael Bittencourt, Marcai Tecnologia Ltda",MIT,122308,Frame-accurate video review between people and AI agents.
+2026-12-10T18:10:19Z,odoo-addon-website-sale-insurance-caser,18.0.1.0.0.6,"Tecnativa, Odoo Community Association (OCA)",AGPL-3,148068,Add Caser insurance to eCommerce products
+2026-12-10T18:10:29Z,tripwire-sdk,0.1.0,,MIT,91599,Send an AI agent's traces to Tripwire.
+2026-12-10T18:10:45Z,ovos-skill-science-teacher,0.1.0a1,emkay-voice,Apache-2.0,1436640,"Physics and chemistry explained and worked out together, by voice: Ohm's law with the circuit on the board, what you'd weigh on other worlds, and experiments at home with things from the kitchen. Alp…"
+2026-12-10T18:11:12Z,aces-to-meds-eic-ar,0.1.0,Matthew McDermott <mattmcdermott8@gmail.com>,,268784,Convert future-only ACES task configurations into MEDS-EIC-AR zero-shot generation queries and decode MEDS-EIC-AR inference outputs into MEDS predictions.
+2026-12-10T18:11:12Z,leads-foundry,0.1.0,,,154543,Foundation model training framework
+2026-12-10T18:13:56Z,pipeloom-mcp,1.6.0,Emanuel Luis <emanuel.filho08@gmail.com>,Apache-2.0,21203,"Read-only MCP server for pipeloom: models, runs, nodes, plan diffs and lineage from run artifacts."
+2026-12-10T18:13:56Z,pipeloom-otel,1.6.0,Emanuel Luis <emanuel.filho08@gmail.com>,Apache-2.0,21179,"OpenTelemetry trace sink for pipeloom: a run is a trace, each unit attempt a span."
+2026-12-10T18:13:58Z,pipeloom-ui,1.6.0,Emanuel Luis <emanuel.filho08@gmail.com>,Apache-2.0,31736,"Read-only local viewer for pipeloom runs: run picker, DAG colored by the last run, event tail and a static export."
+2026-12-10T18:14:37Z,warehouse-lineage,0.1.0,Cordata <contact@cordata.tech>,Apache-2.0,47590,OpenLineage events from the history a warehouse keeps about its own queries
+2026-12-10T18:14:50Z,bitrag,0.4.0,Zain,MIT,89224,"Safety-first local coding agent for any GGUF model, with optional 1-bit binary RAG"
