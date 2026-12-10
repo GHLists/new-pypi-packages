@@ -1,0 +1,50 @@
+created_at,package,version,author,license,size,summary
+2026-12-10T21:18:57Z,studsgaard-schema,0.1.1,Mads Studsgaard Rasmussen,,2558,A python schema library
+2026-12-10T21:19:06Z,Ml-Intelligence-Platform,0.1.0,,MIT,2714,Reusable ML Engine for Data Preparation and Model Training
+2026-12-10T21:19:48Z,judge-checker,0.0.1,Moshood Adekunjo,Apache-2.0,10975,"Check whether your LLM judge can be trusted, and correct the scores it produces. (Placeholder release; project in early development.)"
+2026-12-10T21:21:17Z,afwateringseenheden,2026.12.2.dev1,"Daniel Tollenaar, Neeltje Goorden",MIT,288857,Afwateringseenheden produceren en bovenstrooms afvoergebied berekenen
+2026-12-10T21:22:36Z,wswo-lagen,2026.12.2.dev1,"Daniel Tollenaar, Neeltje Goorden, Olivier Hoes",MIT,247536,WSWO-basislagen produceren met gedeelde brondata
+2026-12-10T21:22:38Z,perturbprism,1.0.0,Chris Probert <csprobert@gmail.com>,Apache-2.0,46133,Closed-form cross-cell-type single-cell perturbation prediction (<1s CPU)
+2026-12-10T21:23:30Z,nona-proxy,0.1.0,Yosr Kharrat,Apache-2.0,1490144,"Local proxy that pseudonymizes personal data before it reaches an LLM, and restores it in the answer."
+2026-12-10T21:25:11Z,mcp-contract-tester,0.6.0,Sai Prasad Veluru,MIT,70820,"Record MCP server sessions once, replay them in CI, and fail when tool schemas, responses, or descriptions drift."
+2026-12-10T21:25:40Z,twomachine-markov-engines,2.0.0,Matteo Bolognesi,BSD-3-Clause,85580,"Two-machine, one-buffer continuous-flow Markov models: Tan-Gershwin and Tolio-Ratti solvers"
+2026-12-10T21:27:34Z,price-risk-engine,0.1.3,,,3675,Python price and risk calculation engine
+2026-12-10T21:32:24Z,boostwatch,0.2.0,Hussein Sarwat <hussein_sarwat@yahoo.com>,Apache-2.0,154916,Training-time observability for gradient boosting models
+2026-12-10T21:33:21Z,applyverbalautopsy,0.0.1,"""Samuel J. Clark"" <work@samclark.net>",GPL-3.0-or-later,36391,"AVA (apply verbal autopsy): accuracy measures for verbal autopsy cause-of-death methods (CSMF accuracy, chance-corrected concordance). The full program follows at verbalautopsy.org."
+2026-12-10T21:35:06Z,nw-microgen,0.5.1,Shmuel Osovski,MIT,537122,Parametric woven and layered microstructure generation for voxel and structured-hexahedral workflows.
+2026-12-10T21:35:54Z,wagtail-llm-log,0.1.0,"Limitless Horizons Development, LLC",BSD-3-Clause,30454,"A log of every LLM call made through a Wagtail site, visible in the Wagtail admin."
+2026-12-10T21:36:18Z,changedetection.io-skin-bookstyle,0.1.2,Leigh Morresi and the changedetection.io contributors,Apache-2.0 AND OFL-1.1,1230613,"Bookstyle - the bookish redesign of changedetection.io as a skin: quiet paper and ink, one gold accent"
+2026-12-10T21:36:56Z,apexmeans,0.1.0,Enrico Shippole,,2193,Add your description here
+2026-12-10T21:40:34Z,autessa-core,0.1.0,"Autessa, Inc.",Apache-2.0,169673,"Autessa core: the client, auth, retries, errors, pagination and webhook checks shared by every Autessa package."
+2026-12-10T21:40:37Z,autessa-firewall,0.1.0,"Autessa, Inc.",Apache-2.0,44932,"Check prompts, replies, tool calls and voices with the Autessa AI Application Firewall."
+2026-12-10T21:40:40Z,autessa-redact,0.1.0,"Autessa, Inc.",Apache-2.0,35818,Redact card numbers and other sensitive data from call recordings with Autessa SecurePass.
+2026-12-10T21:40:42Z,autessa-rag,0.1.0,"Autessa, Inc.",Apache-2.0,24608,Search Autessa tables and Drive files for retrieval-augmented generation.
+2026-12-10T21:40:58Z,temporalio-locus,0.0.1,Temporal Technologies Inc,MIT,53861,Temporal integration for the Locus agent SDK
+2026-12-10T21:41:24Z,terrafound,0.0.1,Indent <noreply@indent.com>,Apache-2.0,2292,Rebuild lost Terraform state from your code and your cloud. Placeholder release; the real one is coming shortly.
+2026-12-10T21:46:20Z,lucid-feynman,0.1.0,Neverland-atelier,,14245,Tu tutor de estudio interactivo en terminal con diagramas visuales y evaluacion Feynman.
+2026-12-10T21:47:42Z,novum-search,0.1.0,Novum Signals,MIT,29667,"Python client for Novum Search, the search engine for the newest websites on the internet."
+2026-12-10T21:51:04Z,aplicacion-ventas-aalcalde,0.1.1,Airton Alcalde,,8365,"paquete para gestionar ventas, precios, impuestos y descuentos"
+2026-12-10T21:52:09Z,pyrsistable,1.0.0,Nick Young <nick.young.github@gmail.com>,"MIT License Copyright (c) 2026 Nick Young Permission is hereby granted, free of charge, to any pers…",467218,Persistable Python Object Model
+2026-12-10T21:53:38Z,local-srt-translator,1.0.0,neoCheck,MIT,97559,"Translate SubRip (.srt) subtitles, standalone or embedded in media files, locally with Argos Translate."
+2026-12-10T21:54:29Z,voice-chirag,0.1.0,,MIT,17469,"Official client for the Voice Chirag text-to-speech API: commercially licensed AI voiceovers in Hindi, Urdu, English and 11 more languages."
+2026-12-10T21:55:09Z,fixwire,1.0.0rc2,Matias Agelvis,Apache-2.0,327129,FIX 4.4 Protocol Engine
+2026-12-10T21:58:18Z,nw-engine,0.1.0,"Taichi developers (original authors), Shmuel Osovski",Apache Software License (http://www.apache.org/licenses/LICENSE-2.0),159868411,NW Engine: a fork of the Taichi programming language for NumerixWeave
+2026-12-10T21:59:53Z,limesurvey-mcp,1.0.0,Paolo Mancini <paolo.mancini.q@gmail.com>,MIT,36422,MCP (Model Context Protocol) server for LimeSurvey 6's RemoteControl 2 (JSON-RPC) API
+2026-12-10T22:00:00Z,pyrmathacoustics,0.1.1,,MIT OR Apache-2.0,5062316,"Acoustics for Python: decibel levels, frequency bands, weightings, sound levels and room acoustics."
+2026-12-10T22:00:50Z,bougrina,0.1.0,,,2605,Simple Python library
+2026-12-10T22:01:14Z,skale.ai,1.0.0,Shamique Khan,MIT,440457,"SKALE by Scandium Labs: a Python library for reproducible AI benchmarking, evaluation and research."
+2026-12-10T22:01:14Z,tenet-pii-local,0.0.0,Tenet Labs,,2400,This name is reserved by Tenet Labs. The package is empty and installs no code.
+2026-12-10T22:03:13Z,tenet-local-runtime,0.0.0,Tenet Labs,,2461,This name is reserved by Tenet Labs. The package is empty and installs no code.
+2026-12-10T22:04:35Z,magnolia-ai,0.0.1,HolobiomicsLab,MIT,4060,"Name reserved for Project Magnolia, a persistent-memory AI agent framework for computational research."
+2026-12-10T22:06:28Z,profsea,3.0.1,"Gregory Munday <gregory.munday@physics.ox.ac.uk>, Jennifer Weeks <jennifer.weeks@metoffice.gov.uk>,…",BSD-3-Clause,9052009,"A rapid, modular sea-level simulator."
+2026-12-10T22:10:45Z,foleymatch,0.1.0,Booyaka101,Apache-2.0,223925,Offline local-first video-to-foley sound effects retrieval and spotting tool powered by WeMM-Embedding-Omni.
+2026-12-10T22:11:39Z,roman-explorer,0.1.0rc2,Alioth Latour,BSD-3-Clause,158279,"Search MAST for, download, open, visualize and convert (ASDF → FITS) Nancy Grace Roman Space Telescope WFI images."
+2026-12-10T22:13:24Z,arrcpy-util,0.0.0,OUARRC <engineers@arrc.ou.edu>,,2523,Security placeholder: name reserved by OUARRC (arrc.ou.edu) to protect its internal packages from dependency confusion. Contains no code.
+2026-12-10T22:13:45Z,lpcodec,0.1.0,Olli Niemitalo,CC0-1.0,4726298,"Formally verified multi-dimensional linear-predictive array codec (LPCodec1) for NumPy, numcodecs, and Zarr v3"
+2026-12-10T22:14:43Z,istanbul-laptop-valuation-guide,1.0.0,Laptop Alan Yerler Istanbul <info@laptopalanyerleristanbul.com>,MIT,4453,"Open valuation reference criteria for second-hand laptops, Apple MacBook, and RTX gaming notebooks in Istanbul (2026)."
+2026-12-10T22:14:45Z,arrcpy-config,0.0.0,OUARRC <engineers@arrc.ou.edu>,,2544,Security placeholder: name reserved by OUARRC (arrc.ou.edu) to protect its internal packages from dependency confusion. Contains no code.
+2026-12-10T22:14:55Z,arrcpy-babeldict,0.0.0,OUARRC <engineers@arrc.ou.edu>,,2563,Security placeholder: name reserved by OUARRC (arrc.ou.edu) to protect its internal packages from dependency confusion. Contains no code.
+2026-12-10T22:15:29Z,arrcpy-devutil,0.0.0,OUARRC <engineers@arrc.ou.edu>,,2552,Security placeholder: name reserved by OUARRC (arrc.ou.edu) to protect its internal packages from dependency confusion. Contains no code.
+2026-12-10T22:15:39Z,aioistat,0.1.0,Webysther Sperandio,MIT AND CC-BY-4.0,778672,"Async client for the Italian territory of ISTAT: municipalities, provinces, regions and their boundaries, offline first"
+2026-12-10T22:17:31Z,wjtest,1.0.0,Robert Umbehant,MIT,4166491,"Run and check desktop applications on other desktops: containers, VMs and shared test machines"
+2026-12-10T22:18:25Z,attending,0.0.1,Attending Health <team@attending.dev>,,2134,Reserved for the official Attending API client. Not published yet.
