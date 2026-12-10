@@ -1,27 +1,20 @@
 {
   "list": {
-    "count": 49,
-    "from": "2026-12-10T06:18:40.329151Z",
-    "path": "data/new-packages-2026-12-10T07-18-45-114842Z.csv",
-    "to": "2026-12-10T07:18:45.114842Z"
+    "count": 42,
+    "from": "2026-12-10T07:18:45.114842Z",
+    "path": "data/new-packages-2026-12-10T08-19-24-542339Z.csv",
+    "to": "2026-12-10T08:19:24.542339Z"
   },
   "pending": [
     {
-      "attempts": 1,
-      "created_at": "2026-12-10T07:01:25Z",
-      "package": "api-log",
-      "since": "2026-12-10T06:18:40.329151Z",
-      "version": "0.1.0"
-    },
-    {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-10T06:56:30Z",
       "package": "nomad-ext",
       "since": "2026-12-10T06:18:40.329151Z",
       "version": null
     }
   ],
-  "serial": 44878127,
+  "serial": 44880710,
   "source_truncated": false,
-  "window": "2026-12-10T07:18:45.114842Z"
+  "window": "2026-12-10T08:19:24.542339Z"
 }
