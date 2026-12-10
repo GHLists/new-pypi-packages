@@ -1,0 +1,53 @@
+created_at,package,version,author,license,size,summary
+2026-12-10T09:18:46Z,redgrade,0.5.0,Alessandro Magliola,Apache-2.0,701134,"Attack your AI agent before you release it: built-in, generated and adaptive attacks through its chat API, findings with fixes, a release verdict, and a deterministic gate for CI."
+2026-12-10T09:20:25Z,bakuwil,0.2.0,Ari Rismansyah,MIT,298806,"Match messy place / administrative-area names to your own reference data: deterministic, fuzzy, probabilistic (Fellegi-Sunter), geocoding + polygon overlay and LLM-assisted matching, as composable st…"
+2026-12-10T09:20:34Z,excel-rs,0.1.0,,MIT OR Apache-2.0,9954240,"Read, write and password-protect Excel workbooks (.xlsx, .xlsm, .xlsb, .xls, .ods, CSV) from one package, built on the pure-Rust excel crate."
+2026-12-10T09:21:44Z,import-atlas,0.3.0,,MIT,58690,"Turn any codebase into an interactive map of how its files connect. One command, one offline HTML file."
+2026-12-10T09:22:36Z,atomforge-models,0.1.0,the atomforge developers,Apache-2.0,13111,Install groups of atomforge model plugins with one package.
+2026-12-10T09:23:45Z,pykwacha,0.1.0,NyuMb,MIT,468787,"Download, tabulate and plot Bank of Zambia (BoZ) kwacha exchange rates"
+2026-12-10T09:24:08Z,ow-memory-manager,0.2.2,,MIT,2553027,owm: reference memory provider for OpenWish (ow-memory/1)
+2026-12-10T09:24:17Z,setmatch,0.1.0,Aitor Pérez <aitor.perez@epfl.ch>,MIT,232105,"Set-theoretic Bayesian author resolution within and across publication sources, by random sampling (MCMC), with an optional LLM judge."
+2026-12-10T09:25:40Z,llm-proxy-client,0.1.1,,MIT,219837,Client for the LLM proxy: runs thousands of requests at the capacity the proxy reports
+2026-12-10T09:26:05Z,llm-rosetta-gateway,0.14.0.dev58,Oaklight <oaklight@gmx.com>,MIT,3798931,LLM-Rosetta Gateway — an HTTP proxy that accepts any supported LLM API format and forwards it to any configured upstream.
+2026-12-10T09:26:31Z,eduvulcan-api,0.1.0,,MIT,67917,"Async Python API client for eduVULCAN / UONET+ mobile API, designed for Home Assistant integrations."
+2026-12-10T09:27:35Z,core-math-numpy,0.1.0,Juniper Tyree <juniper.tyree@helsinki.fi>,MIT,1680746,"Human-written automatic NumPy port of CORE-MATH, providing correctly-rounded math functions"
+2026-12-10T09:29:28Z,chemperium-biodeg,0.1.1,"""Maarten R. Dobbelaere"" <mrodobbe.dobbelaere@ugent.be>","MIT License Copyright (c) 2026 Maarten R. Dobbelaere Permission is hereby granted, free of charge,…",162693,"OECD 301D closed-bottle ready-biodegradability predictions from SMILES, built on chemperium"
+2026-12-10T09:30:21Z,ghostmail,0.1.0,GhostMail,MIT,34540,"Official Python SDK for GhostMail: send and receive email on your domain, AI agent inboxes, signed webhooks. No dependencies."
+2026-12-10T09:30:32Z,tellassistant,0.1.0,,MIT,396409,"The TellAssistant API from Python: agents, calls, phone numbers, knowledge bases, webhooks"
+2026-12-10T09:31:15Z,papilio-graph,0.1.0,,MIT,86887,Typed graph database tools for modular Python applications
+2026-12-10T09:35:32Z,argonmesh-gate,1.3.0,Khoa Phan <khoa@khoaphan.dev>,MIT,57374,"Zero-dependency A2A v1.0.1, MCP Config (mcp.json/JSONC) & Hybrid Post-Quantum (Ed25519 + NIST FIPS 205 SLH-DSA-SHA2-128f) CI security gate."
+2026-12-10T09:38:03Z,personal-ai-memory,2.0.2,,PolyForm-Noncommercial-1.0.0,69506,"Local memory store exposed as an MCP server: 19 tools, memories:// resources, prompts. Zero third-party dependencies."
+2026-12-10T09:38:14Z,amsdnn,0.0.1,whenxuan <wwhenxuan@gmail.com>,Apache License,13846690,Adaptive Multivariate Signal Decomposition Neural Network
+2026-12-10T09:39:37Z,agent-outsource,0.6.1,,GPL-3.0-or-later,195896,Run and collect detached jobs across coding agent backends.
+2026-12-10T09:40:50Z,asyncio-task-status,0.1.2,Kalle M. Aagaard,,27210,A way to track and show status of long tasks
+2026-12-10T09:41:15Z,auxinax,0.0.0,,,1306,Placeholder for auxinax. No functionality is available in this version.
+2026-12-10T09:41:29Z,meristax,0.0.0,,,1318,Placeholder for meristax. No functionality is available in this version.
+2026-12-10T09:41:41Z,chinapam-dosage,0.1.0,"""Henan Jinghua New Material Technology Co., Ltd. (ChinaPAM)"" <info@chinapolyacrylamide.com>",MIT,8152,"Open-source Polyacrylamide (PAM) & Sodium Polyacrylate (PAAS) jar-test dosage, make-down concentration, and pump flow calculator for water treatment and sludge dewatering."
+2026-12-10T09:42:04Z,lens.framework,1.0.6,Judith Riehm,BSD-3-Clause,3794312,An accounting framework to build and analyse energy scenarios
+2026-12-10T09:44:45Z,apex-mac,1.0.0,,MIT,90980,Control SteelSeries Apex 5 per-key RGB and OLED on macOS without SteelSeries GG
+2026-12-10T09:48:18Z,floosh,0.1.0,,MIT,15435,"Floosh API client: Meta and TikTok ads through one key, every write through Floosh's write guard."
+2026-12-10T09:48:20Z,ns-ortho,0.1.0,,,32305,Orthophoto rendering for nerfstudio: adds the `ns-render ortho` command.
+2026-12-10T09:48:59Z,dataverse-plugin-mcp,0.1.2,Lucas Jesus,MIT,29624,"MCP server to scaffold, build, register and diagnose Microsoft Dataverse (Power Platform) plug-ins from an AI assistant"
+2026-12-10T09:49:55Z,capdiff,0.8.0,,Apache-2.0,303929,Inventory what an AI agent can do and flag permission widening between versions (MCP-aware CI gate)
+2026-12-10T09:50:43Z,queryrail,0.1.0,Devanshu Pathak,MIT,128622,"AST-based guardrails for LLM-generated SQL: per-table SELECT/INSERT/UPDATE policies, mandatory tenant scoping, write-value constraints and complexity budgets."
+2026-12-10T09:51:44Z,user-interface-metrics,3.0.0,Mark Colley,MIT,22681024,User Interface Metrics (UIM): computational evaluation of graphical user interfaces. Successor of Aalto Interface Metrics (AIM).
+2026-12-10T09:51:49Z,webv,3.0.0,Gopi K,MIT,328939,Web vulnerability scanner for developers testing their own sites — every finding explains itself.
+2026-12-10T09:54:22Z,twid-validator,0.1.0,erika <erikachia123@gmail.com>,MIT,6109,Validate Taiwan national ID numbers (format and checksum).
+2026-12-10T09:55:12Z,baiducloud-python-sdk-nds,0.0.1,Baidu Cloud SDK,Apache License 2.0,46943,Baidu Cloud ndsApi SDK Library for Python
+2026-12-10T09:56:23Z,silcrete,0.0.1a1,Silcrete,Apache-2.0,13400,A language and compiler system for high performance computation.
+2026-12-10T09:56:30Z,robocad-check,0.1.0,RoboCAD,Apache-2.0,365197,"Physics checks for URDF, MJCF and USD robot models in CI: mass, inertia, joints, meshes, kinematic tree. SARIF, JUnit and a baseline."
+2026-12-10T09:58:44Z,repo-intel-engine,0.1.0,shubhutf,MIT,89527,"Given a GitHub issue, find where in an unfamiliar codebase the change needs to go."
+2026-12-10T09:58:48Z,jacksort,0.1.0,Jack Sparrow,MIT,3055,A simple alphabetical string sorting library
+2026-12-10T09:59:52Z,ran-dev,0.0.2,,MIT,12582221,"Save, and it already ran: a live dev orchestrator for polyglot monorepos"
+2026-12-10T10:02:35Z,streampu,1.5.0rc3,AFF3CT Team <aff3ct-contact@inria.fr>,MIT AND BSD-3-Clause AND Unlicense,276555613,"Python interface of StreamPU, a DSEL for high-throughput, low-latency streaming applications on multicore CPUs"
+2026-12-10T10:02:43Z,isoap,2.0,Joaquin Lopez,GPL-3.0-or-later,31783281,Isosurface extraction on arbitrary polyhedral grids
+2026-12-10T10:05:08Z,hydroidf-extreme,1.0.0,Apurv Bharadiya <apurvbharadiya44@gmail.com>,MIT,23913,"Flood frequency analysis (Gumbel, Log-Pearson Type III, GEV L-Moments), 95% confidence bounds, climate-adjusted IDF/DDF curves, Alternating Block hyetographs, and Mann-Kendall trend tests."
+2026-12-10T10:07:49Z,odoo-addon-auth_keycloak_session,18.0.1.0.0,Mint System GmbH,AGPL-3,31818,Exchange a Keycloak access token for an Odoo session.
+2026-12-10T10:07:50Z,odoo-apps-Odoo-Apps-Server-Auth,18.0.20261210.0,,,1344,
+2026-12-10T10:09:16Z,llm-behavior-eval-common,0.1.13,Hirundo <dev@hirundo.io>,MIT,26982,Shared code for llm-behavior-eval's Inspect benchmarks.
+2026-12-10T10:09:16Z,lupaxa-pypi-publisher-manager,0.1.0,The Lupaxa Project <info@thelupaxaproject.org>,MIT,1523473,Manage Trusted Publishers on PyPI and TestPyPI from the command line.
+2026-12-10T10:11:04Z,odoo-addon-fetchmail_incoming_logging,18.0.1.0.0,Mint System GmbH,AGPL-3,413813,Log mail.thread processing methods to ir.logging for incoming emails.
+2026-12-10T10:11:11Z,sendhiiv,0.1.0,Sendhiiv <support@sendhiiv.com>,MIT,22712,"Official Python SDK for Sendhiiv: email, SMS and one-time codes, plus a Django email backend."
+2026-12-10T10:14:11Z,sindre-cgal,1.0.0,"tom van mele <tom.v.mele@gmail.com>, Petras Vestartas <petrasvestartas@gmail.com>",,45880364,Native CGAL geometry algorithms for NumPy.
+2026-12-10T10:16:19Z,pyams-portal-dev,3.0.1,Thierry Florac <tflorac@ulthar.net>,ZPL,164799,PyAMS portlets management package - development build
+2026-12-10T10:16:49Z,shop-inventory,1.0.1,shop-inventory,MIT,15100,销售统计与库存预警双 Agent：实时汇总卖出、预留与库存变动；核对安全库存和补货周期，识别缺货积压，结合客流预估补货量并标记临期商品。基于 ACPs 智能体互联协议。
