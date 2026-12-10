@@ -1,0 +1,51 @@
+created_at,package,version,author,license,size,summary
+2026-12-10T10:16:22Z,qshield-pqc,0.2.0,,Apache-2.0,310491,Zero-trust Post-Quantum Cryptography (PQC) discovery & CycloneDX 1.6 CBOM engine
+2026-12-10T10:18:43Z,cmem-plugin-geocoding,1.1.0,eccenca GmbH <cmempy-developer@eccenca.com>,Apache-2.0,120747,Geocoding and reverse geocoding with OGC compatible services (e.g. BKG OpenSearch GeoTemporal Service).
+2026-12-10T10:18:44Z,hiveio-api-client-runtime,0.0.0.dev0,,MIT,2302,Name reserved for the runtime of generated Hive API clients (hive/wax-spec-generator). Not usable yet.
+2026-12-10T10:19:05Z,agilcrypt,0.2.0,,MIT,26523,"AGILCRYPT: Know Your Cryptography. Prepare for Quantum. Open-source CycloneDX 1.6 CBOM, Crypto-Agility & PQC readiness Python SDK."
+2026-12-10T10:19:25Z,dadospt-mcp,0.4.0,Celso Pereira,MIT,65115,"Servidor MCP com dados públicos de Portugal (NIF, códigos postais, feriados, IPMA, INE, Euribor, VIES, dados.gov.pt)"
+2026-12-10T10:20:21Z,kentaurus,0.0.2,OpenIC LLC,Apache-2.0,13212,"Kentaurus: open-source analog IC design with git, CI and visual review (placeholder release)."
+2026-12-10T10:20:36Z,printerkit,0.0.7,Thor Whalen,MIT,6277137,"Let AI agents operate your printer and scanner safely: print with guardrails, scan, read ink and alerts, run maintenance, guide manual steps from the manufacturer's manual, and plan manual duplex."
+2026-12-10T10:21:16Z,spurdb,0.1.0,,Apache-2.0,174602181,An open-source database on object storage for AI agents
+2026-12-10T10:24:16Z,smartytap,0.1.1,Chargezen <developers@chargezen.com>,MIT,16642,"Official zero-dependency Python SDK for Chargezen SmartyTap (Transactional Email, OTP & Marketing SMS, Events, People, and Standard Webhooks)."
+2026-12-10T10:26:00Z,noesis-lineage,0.1.0,Noesis,Apache-2.0,1587303,"Map SQL Server tables, views and stored procedures into a lineage graph. Runs locally and uploads nothing unless you run `share`."
+2026-12-10T10:30:45Z,ripbi,0.17.0,,MIT OR Apache-2.0,21179170,Analyze Power BI semantic models and reports from Python
+2026-12-10T10:31:46Z,terminal-agent-mcp,0.1.0,RAGHAVA-REDDY123,,6021,A local terminal and filesystem MCP server built with FastMCP.
+2026-12-10T10:32:11Z,pywininfo,0.3.2,,MIT,4253131,"Cross-platform Python module for querying the active window and foreground process on Linux, the BSDs, macOS, and Windows"
+2026-12-10T10:33:24Z,tfm-zonas-tensionadas,1.0.0,María Mercedes González Morales,MIT,106675,"Efecto de las zonas de mercado residencial tensionado sobre el alquiler en Cataluña: previsión 'sin ley' con ML, evaluación y servicio de inferencia."
+2026-12-10T10:33:28Z,screvert,0.0.1,ming1899 <ming1899@gdmu.edu.cn>,MIT,3087,scRevert: cell-type-selective counterfactual intervention design from single-cell data (development placeholder)
+2026-12-10T10:33:38Z,maxaeo,0.1.1,MaxAEO <support@maxaeo.ai>,MIT,22844,"AI visibility API client: ask ChatGPT, Perplexity, Gemini, Google AI Mode and more through their real web apps and get the answer plus cited sources."
+2026-12-10T10:34:21Z,runbrief,0.1.0,yuguerten,,258319,"Compact, token-capped answers about MLflow runs for coding agents (MCP server)"
+2026-12-10T10:36:57Z,frigate-mcp,0.1.0,Repository Maintainers <maintainers@knuckles.team>,MIT,2077542,Frigate NVR API connector and MCP server: the published OpenAPI catalog as one typed tool per operation
+2026-12-10T10:39:33Z,volcenginesdk-vod,5.0.63,volc-engine,Apache License 2.0,70414,Volcengine vod SDK for Python — part of the unified Volcengine Python SDK (volcengine-python-sdk).
+2026-12-10T10:39:41Z,volcenginesdk-vod20180101,5.0.63,volc-engine,Apache License 2.0,203477,Volcengine vod20180101 SDK for Python — part of the unified Volcengine Python SDK (volcengine-python-sdk).
+2026-12-10T10:39:50Z,volcenginesdk-vod20200801,5.0.63,volc-engine,Apache License 2.0,180469,Volcengine vod20200801 SDK for Python — part of the unified Volcengine Python SDK (volcengine-python-sdk).
+2026-12-10T10:39:58Z,volcenginesdk-vod20210101,5.0.63,volc-engine,Apache License 2.0,58952,Volcengine vod20210101 SDK for Python — part of the unified Volcengine Python SDK (volcengine-python-sdk).
+2026-12-10T10:41:09Z,ragcov,0.1.1,,MIT,44609,Coverage for RAG corpora: see which parts of your documents never reach the index.
+2026-12-10T10:43:32Z,compas-rhino,3.0.0,COMPAS Association,"MIT License Copyright (c) 2017-2026 COMPAS Association Permission is hereby granted, free of charge…",1064752,Rhino integration for the COMPAS framework
+2026-12-10T10:45:42Z,sdot-cuda,2026.12.9.1,,,86993354,Precompiled CUDA kernels of sdot ( install with `pip install sdot[cuda]` )
+2026-12-10T10:46:14Z,maxaeo-cn,0.1.0,MaxAEO <support@maxaeo.ai>,MIT,11949,MaxAEO 开放 API 国内版：用代码拿豆包、DeepSeek、腾讯元宝、Kimi、千问等 AI 网页端的真实回答、引用来源和搜索词，做品牌 GEO 监测。
+2026-12-10T10:47:54Z,apollo-hot,0.1.0,,,15951,公司 Python 服务热读 Apollo。配好环境变量后，标了 Hot 的字段跟着变。
+2026-12-10T10:48:25Z,compas-blender,3.0.0,COMPAS Association,"MIT License Copyright (c) 2017-2026 COMPAS Association Permission is hereby granted, free of charge…",1688372,Blender integration for the COMPAS framework
+2026-12-10T10:53:52Z,dex-connector-deel,0.2.0,,MIT,94978,Deel connector for Dex Flows
+2026-12-10T10:54:16Z,agent-sec-audit,0.5.0,halaxiaohu,MIT,68136,"Zero-dependency static & semantic security scanner for AI Coding Agents (AGENTS.md, SKILL.md, .codex/config.toml), MCP Server configurations, and LLM tool definitions."
+2026-12-10T10:54:36Z,lightningchart-mcp-server,1.0.0,LightningChart Ltd.,MIT,14136,MCP server that gives AI agents LightningChart Python source-of-truth guidance.
+2026-12-10T10:55:26Z,dex-connector-drip,0.2.0,,MIT,117486,Drip connector for Dex Flows
+2026-12-10T10:57:07Z,dex-connector-dropbox,0.3.0,,MIT,122775,Dex-native Dropbox connector
+2026-12-10T10:57:36Z,fast-as-code,0.1.0,Daryl Stark,,15121,Add your description here
+2026-12-10T10:57:57Z,formagp,0.1.0,Mingyu Tao,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",1027423,General-purpose symbolic regression with a Python frontend and Julia core
+2026-12-10T10:58:17Z,monkeybiz-docker,0.0.1,Granville Matheson,Apache-2.0,38707,Run monkeybiz (PETPrep-compatible PET preprocessing for macaques) in its Docker image
+2026-12-10T10:58:35Z,bootdev-starters,0.1.0,YuenSzeHong <szehong26@gmail.com>,MIT,147575,"Read Boot.dev lessons locally, download starter files, and track progress"
+2026-12-10T11:09:48Z,swatter,0.1.0,QuantStack dev team,BSD-3-Clause,61811,"A framework for DAP debuggers built on sys.monitoring, for multi-threaded and single-threaded (WASM) runtimes"
+2026-12-10T11:11:20Z,bedspell-id,0.1.0,,,20244,Auto-correction Bahasa Indonesia dan Terminologi Biologi berbasis Damerau-Levenshtein dan BEDSpell (IndoBERT MLM)
+2026-12-10T11:12:04Z,ckanext-files-upload-widget,0.10.0,DataShades <cherniavskyi.alexandr@linkdigital.com.au>,AGPL-3.0-or-later,143461,File upload widget for ckanext-files
+2026-12-10T11:13:09Z,scoop-cooldown,0.1.0,Robert Nitsch,MIT,21162,scoop update with dependency cooldowns
+2026-12-10T11:13:59Z,pyflp-community,2.3.0,Francesco Lacriola,GPL-3.0,1642690,"FL Studio project file parser (community-maintained PyFLP, FL Studio 2024-2026 support)"
+2026-12-10T11:14:29Z,soldis,0.1.0,florez,MIT,23269,A solver collection for jax.
+2026-12-10T11:16:23Z,wheel-relay,0.2.0,,MIT,37930,Build hash-pinned Python deployment bundles and prove fresh offline installation
+2026-12-10T11:16:42Z,fontpkg-gelasio,1.8,,OFL-1.1,200341,"Gelasio font family, packaged for Python by fontpkg"
+2026-12-10T11:16:44Z,fontpkg-faustina,1.200,,OFL-1.1,134376,"Faustina font family, packaged for Python by fontpkg"
+2026-12-10T11:16:45Z,fontpkg-antonio,1.2,,OFL-1.1,51663,"Antonio font family, packaged for Python by fontpkg"
+2026-12-10T11:16:47Z,fontpkg-reenie-beanie,1.0,,OFL-1.1,71301,"Reenie Beanie font family, packaged for Python by fontpkg"
+2026-12-10T11:18:54Z,extraplus,0.5.0,Aldiyar Moldazhanov,MIT,62815,"Extrapolate basis-set sequences (energies and other properties) to the infinite-basis limit, with an uncertainty."
+2026-12-10T11:20:17Z,postmono,0.2.0,PostHog,MIT,109487,Applies a monorepo's test policy to the evidence about one change and writes the plan of suites to run
