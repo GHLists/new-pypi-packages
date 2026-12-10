@@ -1,41 +1,12 @@
 {
   "list": {
-    "count": 42,
-    "from": "2026-12-10T02:21:14.538805Z",
-    "path": "data/new-packages-2026-12-10T03-21-34-892025Z.csv",
-    "to": "2026-12-10T03:21:34.892025Z"
+    "count": 31,
+    "from": "2026-12-10T03:21:34.892025Z",
+    "path": "data/new-packages-2026-12-10T04-18-38-008191Z.csv",
+    "to": "2026-12-10T04:18:38.008191Z"
   },
-  "pending": [
-    {
-      "attempts": 1,
-      "created_at": "2026-12-10T03:21:31Z",
-      "package": "artpop-rust",
-      "since": "2026-12-10T02:21:14.538805Z",
-      "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-09T23:42:27Z",
-      "package": "autowrittenbook",
-      "since": "2026-12-09T23:20:12.46638Z",
-      "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-09T23:24:42Z",
-      "package": "morse-ops-internal",
-      "since": "2026-12-09T23:20:12.46638Z",
-      "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-09T23:23:00Z",
-      "package": "node804-prtg-mcp",
-      "since": "2026-12-09T23:20:12.46638Z",
-      "version": null
-    }
-  ],
-  "serial": 44869978,
+  "pending": [],
+  "serial": 44871978,
   "source_truncated": false,
-  "window": "2026-12-10T03:21:34.892025Z"
+  "window": "2026-12-10T04:18:38.008191Z"
 }

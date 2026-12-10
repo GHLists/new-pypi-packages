@@ -8,53 +8,42 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 03:21 UTC
+## Latest list — 2026-12-10 04:18 UTC
 
-New packages created between 2026-12-10 02:21 UTC and 2026-12-10 03:21 UTC.
+New packages created between 2026-12-10 03:21 UTC and 2026-12-10 04:18 UTC.
 
-[Full CSV](data/new-packages-2026-12-10T03-21-34-892025Z.csv)
+[Full CSV](data/new-packages-2026-12-10T04-18-38-008191Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-12-10 02:20:21 | [deerflow-extension-agent-teams](https://pypi.org/project/deerflow-extension-agent-teams/) | 0.1.0 |  | 154.2 kB | Peer collaboration between full DeerFlow Custom Agents |
-| 2026-12-10 02:25:23 | [deerflow-extension-jev-screening](https://pypi.org/project/deerflow-extension-jev-screening/) | 0.1.0 |  | 39.6 kB | Opt-in advisory screening of fetched content, contributed as a DeerFlow extensi… |
-| 2026-12-10 02:25:24 | [deerflow-extension-knowledge-center](https://pypi.org/project/deerflow-extension-knowledge-center/) | 0.1.0 |  | 160.8 kB | Optional capability-aware knowledge center pages for DeerFlow |
-| 2026-12-10 02:25:27 | [deerflow-extension-knowledge](https://pypi.org/project/deerflow-extension-knowledge/) | 0.1.0 |  | 11.2 kB | Offline synthetic read-only knowledge provider for DeerFlow |
-| 2026-12-10 02:27:55 | [mocaclient](https://pypi.org/project/mocaclient/) | 0.1.0 | Casting Code | 90.7 kB | Client for BlueYonder WMS MOCA servers over HTTP |
-| 2026-12-10 02:28:15 | [pet-manager](https://pypi.org/project/pet-manager/) | 1.0.1 | pet-manager | 17.7 kB | 宠物照护双 Agent：记录 Agent 收集喂食、驱虫、体检记录；健康 Agent 对比生长标准、识别异常频次、提醒疫苗驱虫时间并给出喂养建议。基于 ACP… |
-| 2026-12-10 02:30:37 | [cyberwarex](https://pypi.org/project/cyberwarex/) | 0.1.0 | CyberWareX <x402@cyberwarex.c… | 28.4 kB | One-line access to CyberWareX's x402 agent APIs (web search, web access, onchai… |
-| 2026-12-10 02:31:04 | [ufcstats-api](https://pypi.org/project/ufcstats-api/) | 0.1.0 |  | 15.4 kB | Read structured UFC fighter career stats, event cards, and round-by-round strik… |
-| 2026-12-10 02:31:06 | [deerflow-extension-retrieval](https://pypi.org/project/deerflow-extension-retrieval/) | 0.1.0 |  | 14.0 kB | Offline synthetic retrieval example for DeerFlow plugin tool artifacts |
-| 2026-12-10 02:31:06 | [mma-betting-odds-api](https://pypi.org/project/mma-betting-odds-api/) | 0.1.0 |  | 15.1 kB | Compare moneylines and props across UFC and 15 other promotions, and track line… |
-| 2026-12-10 02:31:09 | [ufc-historical-data-csv](https://pypi.org/project/ufc-historical-data-csv/) | 0.1.0 |  | 21.3 kB | Build bout-level UFC CSVs with rolling pre-fight features, Tale-of-the-Tape, an… |
-| 2026-12-10 02:31:11 | [deerflow-extension-knowledge-platform](https://pypi.org/project/deerflow-extension-knowledge-platform/) | 0.1.0 |  | 46.3 kB | Optional platform connection and hierarchical knowledge-space policy |
-| 2026-12-10 02:31:12 | [esports-odds-api](https://pypi.org/project/esports-odds-api/) | 0.1.0 |  | 18.6 kB | Read five esports odds boards, stream CS2 price updates, and compare equivalent… |
-| 2026-12-10 02:31:21 | [deerflow-extension-lightrag](https://pypi.org/project/deerflow-extension-lightrag/) | 0.1.0 |  | 29.3 kB | Read-only LightRAG document and entity relation provider for DeerFlow |
-| 2026-12-10 02:34:46 | [units-locale](https://pypi.org/project/units-locale/) | 0.1.0 |  | 8.4 kB | Units localization model: localized forms, composition, fallback |
-| 2026-12-10 02:36:12 | [deerflow-extension-workflows](https://pypi.org/project/deerflow-extension-workflows/) | 0.4.0 |  | 126.9 kB | Opt-in constrained script orchestration of public DeerFlow AgentRuns |
-| 2026-12-10 02:36:23 | [edger-official](https://pypi.org/project/edger-official/) | 0.1.0 | Lizhong Chen, Gordon Smyth | 7.2 MB | edgeR v4 quasi-likelihood pipelines (NB, binomial, diffSplice) for Python, runn… |
-| 2026-12-10 02:36:35 | [waveshare-st3215-protocol](https://pypi.org/project/waveshare-st3215-protocol/) | 0.2.0 | kevinwangl | 23.0 kB | Feetech ST/SC serial bus servo protocol library (waveshare_st3215_protocol), us… |
-| 2026-12-10 02:36:41 | [waveshare-st3215](https://pypi.org/project/waveshare-st3215/) | 0.2.0 | kevinwangl | 31.8 kB | Control an ST3215 through the Waveshare Servo Driver with ESP32 using angle and… |
-| 2026-12-10 02:37:56 | [order-auditor](https://pypi.org/project/order-auditor/) | 1.0.1 | order-auditor | 15.9 kB | 订单接单与审核双 Agent：接单 Agent 采集线上线下订单、备注与发货要求；审核 Agent 校验地址规格运费缺货、识别异常重复冲突订单并拦截风险单。基… |
-| 2026-12-10 02:37:59 | [deerflow-extension-workspace-search](https://pypi.org/project/deerflow-extension-workspace-search/) | 0.1.0 |  | 25.0 kB | Visible conversation full-text search for DeerFlow |
-| 2026-12-10 02:39:55 | [vn-legal-validity](https://pypi.org/project/vn-legal-validity/) | 0.2.0 | hoangtuanvu | 345.4 kB | Validity layer for Vietnamese legal AI: is this law in force on the question's… |
-| 2026-12-10 02:45:36 | [pubv4](https://pypi.org/project/pubv4/) | 1.0.0 |  | 515.9 kB | Unofficial Dart Pub educational reference and password-protected Mobile Computi… |
-| 2026-12-10 02:49:01 | [ETkit](https://pypi.org/project/ETkit/) | 0.1.0 | Conrad Jackisch | 244.5 kB | Evapotranspiration methods (potential, actual, partitioned) and drought indices… |
-| 2026-12-10 02:51:59 | [pyfilebrowser-sdk](https://pypi.org/project/pyfilebrowser-sdk/) | 1.1.0 | egouploder | 34.2 kB | Python SDK for FileBrowser file service: auth, files, concurrent upload, downlo… |
-| 2026-12-10 02:52:53 | [watt-a-beat](https://pypi.org/project/watt-a-beat/) | 0.2.0 |  | 63.8 kB | Hum a musical drone and procedural beat driven by GPU usage |
-| 2026-12-10 02:54:00 | [tubetext](https://pypi.org/project/tubetext/) | 0.1.1 | Atharva Palsuledesai | 143.1 kB | Save YouTube transcripts as clean Markdown or text files, with an English versi… |
-| 2026-12-10 02:54:35 | [purpledb](https://pypi.org/project/purpledb/) | 1.0.0 | PurpleDB Contributors | 8.6 MB | Embedded multimodal database for semantic video and image search |
-| 2026-12-10 03:00:37 | [pyrmathparaxial](https://pypi.org/project/pyrmathparaxial/) | 0.1.1 |  | 2.6 MB | Calculate paraxial optics: ray matrices, Gaussian beams, laser cavities, lenses… |
-| 2026-12-10 03:01:13 | [pyrmathquad](https://pypi.org/project/pyrmathquad/) | 0.1.1 |  | 1.9 MB | Numerical integration for Python: QUADPACK, Gauss-Kronrod and double exponentia… |
-| 2026-12-10 03:01:23 | [pyrmathstats](https://pypi.org/project/pyrmathstats/) | 0.1.1 |  | 2.9 MB | Descriptive statistics for Python: quantiles, moments, robust estimators, rank… |
-| 2026-12-10 03:01:33 | [pyrmathpadic](https://pypi.org/project/pyrmathpadic/) | 0.1.1 |  | 2.5 MB | Exact p-adic numbers for Python: valuations, digits, Hensel lifting, roots, log… |
-| 2026-12-10 03:03:06 | [udibo-http-error](https://pypi.org/project/udibo-http-error/) | 0.1.0 | Udibo | 27.8 kB | HTTP errors that serialize as RFC 9457 Problem Details. |
-| 2026-12-10 03:03:51 | [gputty](https://pypi.org/project/gputty/) | 0.1.1 | Sujan Sharma | 32.3 kB | A real terminal on Google Colab and Kaggle GPUs, from your own terminal. |
-| 2026-12-10 03:07:27 | [twitch-live-transcribe](https://pypi.org/project/twitch-live-transcribe/) | 0.1.0 |  | 23.3 kB | Transcribe a Twitch stream while it is live, with faster-whisper (catches up fr… |
-| 2026-12-10 03:12:11 | [node-dumper](https://pypi.org/project/node-dumper/) | 1.0.4 | NyX_HK | 13.5 kB | Librería en Python para monitorear nodos Tor, detectar bloqueos HTTP y rotar au… |
-| 2026-12-10 03:12:20 | [SentixCore](https://pypi.org/project/SentixCore/) | 0.1.0 | M Taju, Founder & CEO, Synth… | 5.5 kB |  |
-| 2026-12-10 03:13:36 | [mcp-costbench](https://pypi.org/project/mcp-costbench/) | 1.0.0 | Aibar Yerzhuman | 24.0 MB | Measure the cost, speed and success of LLM agents over MCP tools: tool-calling… |
-| 2026-12-10 03:16:25 | [twinkle-client](https://pypi.org/project/twinkle-client/) | 1.0.0.dev0 | ModelScope <contact@modelscop… | 208.5 kB | Python SDK for Twinkle services. |
-| 2026-12-10 03:16:28 | [twinkle-server](https://pypi.org/project/twinkle-server/) | 1.0.0.dev0 | ModelScope <contact@modelscop… | 533.5 kB | HTTP services for Twinkle training, sampling and data processing. |
-| 2026-12-10 03:17:22 | [localseodata](https://pypi.org/project/localseodata/) | 0.1.0 | Local SEO Data <support@local… | 203.1 kB | Official Python SDK for the Local SEO Data API: local pack, Maps and organic ra… |
-| 2026-12-10 03:20:46 | [detector-billar-caotico](https://pypi.org/project/detector-billar-caotico/) | 0.1.0 | Arturo Salvador Balderas Hern… | 54.6 kB | Detector de caos y mezcla para el billar de Sinaí: clasificación por conteo de… |
+| 2026-12-10 03:21:31 | [artpop-rust](https://pypi.org/project/artpop-rust/) | 0.0.1 | artpop-rust contributors | 24.0 MB | High-performance artificial stellar populations and mock astronomical images (R… |
+| 2026-12-10 03:22:55 | [pyrolyze-appkit](https://pypi.org/project/pyrolyze-appkit/) | 0.1.0rc1 | Pyrolyze AppKit contributors | 381.8 kB | Native macOS AppKit backend for Pyrolyze using PyObjC |
+| 2026-12-10 03:31:27 | [aita-format](https://pypi.org/project/aita-format/) | 0.1.0 | amrutur | 49.4 kB | Read nbgrader, Otter-Grader and legacy AI-TA notebook assignments into one norm… |
+| 2026-12-10 03:31:49 | [aita-client](https://pypi.org/project/aita-client/) | 0.1.0 | amrutur | 53.8 kB | AI-TA notebook client: sign-in, tutor chat panel and submission for Colab, Jupy… |
+| 2026-12-10 03:32:09 | [jupyterlab-aita](https://pypi.org/project/jupyterlab-aita/) | 0.1.0 | amrutur | 171.0 kB | AI-TA tutor side panel for JupyterLab 4: ask about the question you are on, sub… |
+| 2026-12-10 03:38:52 | [ghgf](https://pypi.org/project/ghgf/) | 0.1.0 | Andrew Solberg | 31.8 kB | A modular generalized Hierarchical Gaussian Filter (Weber et al., 2026) in pure… |
+| 2026-12-10 03:39:43 | [json2arrow](https://pypi.org/project/json2arrow/) | 0.0.1a1 |  | 16.1 MB | Decode the array at a path inside a JSON document straight into Arrow |
+| 2026-12-10 03:42:01 | [caelara-crewai](https://pypi.org/project/caelara-crewai/) | 0.1.0 | Caelara Labs <ops@caelaralabs… | 16.9 kB | Caelara Labs tools for CrewAI agents: pre-execution screening, Open Edge Networ… |
+| 2026-12-10 03:42:59 | [tt2v](https://pypi.org/project/tt2v/) | 0.1.0 | tt2v contributor | 29.3 kB | Generate synthesizable Verilog finite-state machines from CSV truth tables |
+| 2026-12-10 03:47:17 | [quartz-agent](https://pypi.org/project/quartz-agent/) | 0.65.0 | Daniel Wijaya <danielwijaya93… | 857.2 kB | Lightweight, token-efficient coding agent built around stateless Python cells |
+| 2026-12-10 03:52:49 | [inkwell-sdk](https://pypi.org/project/inkwell-sdk/) | 0.3.2 |  | 50.3 kB | Inkwell: macOS inklings (disposable Mac VMs) for AI agents: Python SDK, CLI and… |
+| 2026-12-10 03:54:16 | [ruleharbor](https://pypi.org/project/ruleharbor/) | 0.10.0 |  | 28.4 kB | Typed validation for Python application data, requests, and forms |
+| 2026-12-10 03:55:17 | [hireready](https://pypi.org/project/hireready/) | 0.1.0 | Venu Garlapati | 71.6 kB | Match your resume to any job description, fix ATS problems, rewrite weak bullet… |
+| 2026-12-10 03:55:30 | [naibu-sdk](https://pypi.org/project/naibu-sdk/) | 0.1.0 | Tamarisk Labs | 38.5 kB | Official Python SDK for the Naibu ERP system. |
+| 2026-12-10 03:56:11 | [udibo-oauth2](https://pypi.org/project/udibo-oauth2/) | 0.1.0 | Udibo | 1.3 MB | OAuth 2.0 and OpenID Connect for Python: resource server, client and authorizat… |
+| 2026-12-10 03:58:18 | [nova-starter-cli](https://pypi.org/project/nova-starter-cli/) | 0.1.0 |  | 15.7 kB | Copy the official Nova starter template into a new project |
+| 2026-12-10 03:59:10 | [mts-mcp](https://pypi.org/project/mts-mcp/) | 1.5.0 |  | 76.1 kB | MCP server for San Diego MTS: GTFS routing, geocoding, OneBusAway real-time |
+| 2026-12-10 03:59:23 | [pyward-rs](https://pypi.org/project/pyward-rs/) | 0.2.2 | th2zz | 25.4 MB | Cross-file semantic and architectural custom rule engine for Python |
+| 2026-12-10 04:04:14 | [pyrmathsampling](https://pypi.org/project/pyrmathsampling/) | 0.1.1 |  | 2.4 MB | Reproducible random sampling for Python: normal, gamma, beta, reservoir and mor… |
+| 2026-12-10 04:04:30 | [supachunk](https://pypi.org/project/supachunk/) | 0.1.0 | Jeff Vincent | 271.7 kB | Span-tracked RAG preprocessing: attach canonical-text spans, pages and sections… |
+| 2026-12-10 04:06:28 | [windowssetupdoctor](https://pypi.org/project/windowssetupdoctor/) | 1.0.0 | UniqueOSS | 12.4 kB | Python API for reading Windows Setup Doctor reports and running the local nativ… |
+| 2026-12-10 04:07:38 | [py-ramesses](https://pypi.org/project/py-ramesses/) | 0.0.1 | Stanislaw Alam | 6.9 kB | Py-Ramesses: offline Egyptian hieroglyph tools (Gardiner sign codes and Unicode… |
+| 2026-12-10 04:08:55 | [pyrmaththinfilm](https://pypi.org/project/pyrmaththinfilm/) | 0.1.1 |  | 1.9 MB | Thin-film optics for Python: Fresnel, multilayer, ellipsometry and CIELAB calcu… |
+| 2026-12-10 04:12:41 | [phonearena](https://pypi.org/project/phonearena/) | 0.1.0 |  | 57.9 kB | Phone specifications merged from several sources, and side-by-side comparisons… |
+| 2026-12-10 04:13:34 | [pyrmathverify](https://pypi.org/project/pyrmathverify/) | 0.1.1 |  | 2.7 MB | Measure the error of computed floats: ULP distance, absolute and relative error… |
+| 2026-12-10 04:13:53 | [tamtree-exec](https://pypi.org/project/tamtree-exec/) | 0.3.0 |  | 90.8 kB | Tamtree code execution core: run_code and its sandbox (stdlib only) |
+| 2026-12-10 04:13:55 | [tamtree-plugin-sdk](https://pypi.org/project/tamtree-plugin-sdk/) | 2.15.0 |  | 339.2 kB | Tamtree plugin contract: extension Protocols, manifest schema, contract-test ba… |
+| 2026-12-10 04:16:37 | [pygig-harness](https://pypi.org/project/pygig-harness/) | 0.1.0 | Arnab Barua | 54.1 kB | Pygig: a small, readable agent harness for the terminal. Works with many model… |
+| 2026-12-10 04:16:38 | [workgraph-cli](https://pypi.org/project/workgraph-cli/) | 6.0.0 |  | 181.8 kB | Graph workflow orchestrator. |
+| 2026-12-10 04:16:58 | [atdc](https://pypi.org/project/atdc/) | 0.9.1 | Koki Tsuyuzaki <k.t.the-answe… | 1.2 MB | ATDC (A Toolkit for Density Clustering): density cluster trees from a uniform s… |
+| 2026-12-10 04:17:35 | [plumbline-trust](https://pypi.org/project/plumbline-trust/) | 0.1.0 | Plumbline Security | 62.1 kB | Free, open-source security checks for MCP servers: dependency reachability, sec… |

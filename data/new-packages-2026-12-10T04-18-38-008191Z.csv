@@ -1,0 +1,32 @@
+created_at,package,version,author,license,size,summary
+2026-12-10T03:21:31Z,artpop-rust,0.0.1,artpop-rust contributors,Apache-2.0,24048427,High-performance artificial stellar populations and mock astronomical images (Rust port of ArtPop)
+2026-12-10T03:22:55Z,pyrolyze-appkit,0.1.0rc1,Pyrolyze AppKit contributors,LGPL-2.1-or-later,381781,Native macOS AppKit backend for Pyrolyze using PyObjC
+2026-12-10T03:31:27Z,aita-format,0.1.0,amrutur,MIT,49388,"Read nbgrader, Otter-Grader and legacy AI-TA notebook assignments into one normalized model."
+2026-12-10T03:31:49Z,aita-client,0.1.0,amrutur,MIT,53830,"AI-TA notebook client: sign-in, tutor chat panel and submission for Colab, Jupyter and VS Code."
+2026-12-10T03:32:09Z,jupyterlab-aita,0.1.0,amrutur,MIT,170976,"AI-TA tutor side panel for JupyterLab 4: ask about the question you are on, submit, see your grade."
+2026-12-10T03:38:52Z,ghgf,0.1.0,Andrew Solberg,MIT,31843,"A modular generalized Hierarchical Gaussian Filter (Weber et al., 2026) in pure Python"
+2026-12-10T03:39:43Z,json2arrow,0.0.1a1,,Apache-2.0,16081657,Decode the array at a path inside a JSON document straight into Arrow
+2026-12-10T03:42:01Z,caelara-crewai,0.1.0,Caelara Labs <ops@caelaralabs.com>,MIT,16914,"Caelara Labs tools for CrewAI agents: pre-execution screening, Open Edge Network route discovery and offline receipt verification. Zero custody."
+2026-12-10T03:42:59Z,tt2v,0.1.0,tt2v contributor,MIT,29334,Generate synthesizable Verilog finite-state machines from CSV truth tables
+2026-12-10T03:47:17Z,quartz-agent,0.65.0,Daniel Wijaya <danielwijaya93@gmail.com>,MIT,857237,"Lightweight, token-efficient coding agent built around stateless Python cells"
+2026-12-10T03:52:49Z,inkwell-sdk,0.3.2,,MIT,50290,"Inkwell: macOS inklings (disposable Mac VMs) for AI agents: Python SDK, CLI and MCP server"
+2026-12-10T03:54:16Z,ruleharbor,0.10.0,,MIT,28364,"Typed validation for Python application data, requests, and forms"
+2026-12-10T03:55:17Z,hireready,0.1.0,Venu Garlapati,MIT,71599,"Match your resume to any job description, fix ATS problems, rewrite weak bullets and track applications. Local CLI + Claude Code skills."
+2026-12-10T03:55:30Z,naibu-sdk,0.1.0,Tamarisk Labs,"MIT License Copyright (c) 2026 Tamarisk Labs Permission is hereby granted, free of charge, to any p…",38520,Official Python SDK for the Naibu ERP system.
+2026-12-10T03:56:11Z,udibo-oauth2,0.1.0,Udibo,MIT,1286509,"OAuth 2.0 and OpenID Connect for Python: resource server, client and authorization server."
+2026-12-10T03:58:18Z,nova-starter-cli,0.1.0,,,15691,Copy the official Nova starter template into a new project
+2026-12-10T03:59:10Z,mts-mcp,1.5.0,,,76065,"MCP server for San Diego MTS: GTFS routing, geocoding, OneBusAway real-time"
+2026-12-10T03:59:23Z,pyward-rs,0.2.2,th2zz,MIT,25395850,Cross-file semantic and architectural custom rule engine for Python
+2026-12-10T04:04:14Z,pyrmathsampling,0.1.1,,MIT OR Apache-2.0,2425380,"Reproducible random sampling for Python: normal, gamma, beta, reservoir and more, from your own random words."
+2026-12-10T04:04:30Z,supachunk,0.1.0,Jeff Vincent,MIT,271736,"Span-tracked RAG preprocessing: attach canonical-text spans, pages and sections to any splitter's chunks, then stitch retrieved chunks into labelled, budgeted context."
+2026-12-10T04:06:28Z,windowssetupdoctor,1.0.0,UniqueOSS,MIT,12399,Python API for reading Windows Setup Doctor reports and running the local native scanner
+2026-12-10T04:07:38Z,py-ramesses,0.0.1,Stanislaw Alam,GPL-3.0-or-later,6928,Py-Ramesses: offline Egyptian hieroglyph tools (Gardiner sign codes and Unicode glyphs). Early placeholder release.
+2026-12-10T04:08:55Z,pyrmaththinfilm,0.1.1,,MIT OR Apache-2.0,1930842,"Thin-film optics for Python: Fresnel, multilayer, ellipsometry and CIELAB calculations."
+2026-12-10T04:12:41Z,phonearena,0.1.0,,MIT,57855,"Phone specifications merged from several sources, and side-by-side comparisons of up to 10 phones."
+2026-12-10T04:13:34Z,pyrmathverify,0.1.1,,MIT OR Apache-2.0,2661914,"Measure the error of computed floats: ULP distance, absolute and relative error, tolerance tiers."
+2026-12-10T04:13:53Z,tamtree-exec,0.3.0,,FSL-1.1-ALv2,90785,Tamtree code execution core: run_code and its sandbox (stdlib only)
+2026-12-10T04:13:55Z,tamtree-plugin-sdk,2.15.0,,Apache-2.0,339237,"Tamtree plugin contract: extension Protocols, manifest schema, contract-test bases"
+2026-12-10T04:16:37Z,pygig-harness,0.1.0,Arnab Barua,Apache-2.0,54071,"Pygig: a small, readable agent harness for the terminal. Works with many model providers."
+2026-12-10T04:16:38Z,workgraph-cli,6.0.0,,MIT,181819,Graph workflow orchestrator.
+2026-12-10T04:16:58Z,atdc,0.9.1,Koki Tsuyuzaki <k.t.the-answer@hotmail.co.jp>,MIT,1163478,"ATDC (A Toolkit for Density Clustering): density cluster trees from a uniform subsample, with merge tree, prominence path and diagnostics"
+2026-12-10T04:17:35Z,plumbline-trust,0.1.0,Plumbline Security,Apache-2.0,62148,"Free, open-source security checks for MCP servers: dependency reachability, secrets, MCP code rules, and tool-description poisoning. Deterministic, no LLM, never runs your server."
