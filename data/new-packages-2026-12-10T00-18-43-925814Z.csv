@@ -1,0 +1,26 @@
+created_at,package,version,author,license,size,summary
+2026-12-09T23:20:47Z,systop,0.1.0,,MIT,87588,"See who is using the CPU and the disks on a Linux machine: per-disk load, pressure, per-cgroup and per-process usage. Works without root."
+2026-12-09T23:24:15Z,gt-observabilidad-python,0.1.1,Grant Thornton Chile,,32100,"Logs, traces and metrics for GT Python services, sent to Azure Monitor with OpenTelemetry"
+2026-12-09T23:24:22Z,agentnotary-sdk,0.1.0,,MIT,27122,"The verification engine for AI agents: check that every paper, link, package, company, court case and law your agent cites is real. Client and CLI."
+2026-12-09T23:25:44Z,node804-prtg,2.0.0,Michael Pope,MIT,173417,"Token-efficient, read-first MCP server for Paessler PRTG Network Monitor"
+2026-12-09T23:26:20Z,zexit,0.2.3,Code Dunamis <hello@codedunamis.com>,LicenseRef-Proprietary,41885,"Migrates Zephyr Scale Cloud to Xray Cloud preserving execution history, with a parity proof."
+2026-12-09T23:29:46Z,stapel-billing-yookassa,0.1.1,,MIT,34648,YooKassa provider adapter for stapel-billing reference payments (Stapel framework)
+2026-12-09T23:37:04Z,node804-switch,1.0.0,Michael Pope <me@michaelpope.cv>,MIT,253334,"Token-efficient, read-only MCP server for network switches: per-OS drivers for FS.com FSOS, HPE ArubaOS-Switch and Aruba AOS-CX, with a Netmiko fallback for 175+ other device types"
+2026-12-09T23:38:28Z,a2ui-agent-experimental,0.1.0,,Apache-2.0,304759,"Experimental agent extensions for A2UI, including the decision-model kernel"
+2026-12-09T23:40:50Z,pep660-static,0.1.0,,MIT,84087,Make editable installs visible to static type checkers without changing what Python imports.
+2026-12-09T23:48:11Z,blazing-xz,0.1.0,"""Olivier J. M. Béquignon"" <olivier.bequignon.maintainer@gmail.com>",MIT,6815664,"Fast decompression of .xz, .lzma and .lz data, in pure Rust"
+2026-12-09T23:48:59Z,public-lib,0.1.0,,MIT,41493,A public Python package containing a text file
+2026-12-09T23:51:48Z,valmiki,0.1.1,Karthik Rajgopal <karthik.rajgopal@hotmail.com>,Apache-2.0,406616,"A self-hosted chat of bots, each a ramabana agent, for your phone over a VPN"
+2026-12-09T23:57:33Z,supermatter-router,0.1.0,,MIT,8151,"Zero-dependency confidence-gated Hybrid ML + LLM router for Supermatter (~20ms local scoring, automatic LLM fallback and feedback write-back)."
+2026-12-10T00:00:03Z,meitaim-clickhouse-schema,0.1.585,,,776834,"Declarative ClickHouse schema management and migrations, checked locally on chdb."
+2026-12-10T00:00:59Z,horoscode,0.3.0,Praxos,MIT,3300,"Horoscode, by Praxos: reads your own coding-agent sessions locally and tells you which of 16 builder types you are."
+2026-12-10T00:01:27Z,motif-ai-model-bge-small,0.1.0,,MIT,122423833,BAAI/bge-small-en-v1.5 (quantized ONNX) packaged for MotifAI agent memory.
+2026-12-10T00:01:32Z,achilterm-ng,0.30,Florent Gallaire,AGPL-3.0-or-later,184689,"A lightweight UTF-8 web-based terminal, forked from Achilterm"
+2026-12-10T00:02:53Z,self-healing-engine-mcp,0.1.0.dev0,,MIT,9898,"Pluggable self-healing supervision MCP server: probe, guarded restart, auditable repair log"
+2026-12-10T00:08:01Z,pipe-audit,0.3.0,Lokryn LLC,MIT,141365605,"Validate data against TOML contracts, route it, and keep a verifiable audit log. Python bindings to the Pipe Audit Rust core."
+2026-12-10T00:09:48Z,auto-written-book,0.1.0,oehrasa,GPL-3.0-only,177549,Convert PDFs and public-domain texts into Minecraft-book-ready text for the AutoBookshelf addon.
+2026-12-10T00:11:31Z,toutye,1.0.0,Toutye,MIT,50548,The official Toutye API library for Python: send and receive WhatsApp messages for your business.
+2026-12-10T00:11:55Z,parline-qiskit,0.2.0,Artem Larionov,Apache-2.0,190314,"Qiskit plugins from Parline: an exact Toffoli rewrite stage that runs before synthesis, and synthesis plugins for small MCX gates and modular adders"
+2026-12-10T00:12:10Z,figcheck,0.1.0,Brijesh Dubey,MIT,22952,Check that every figure in a RAG answer appears in a source its sentence cites.
+2026-12-10T00:12:38Z,stardist-core,0.1.0,Martin Weigert,BSD-3-Clause,9705536,"Native StarDist functions (NMS, label rendering, star-convex distances) in Rust"
+2026-12-10T00:13:12Z,canarylint,0.1.0,"""Daniel Alfocea (cr0hn)"" <daniel@danielalfocea.com>",MIT,68275537,"Static analysis for AI agents written in Python: missing guardrails, unsafe tool usage and risky architectures, found before deployment."

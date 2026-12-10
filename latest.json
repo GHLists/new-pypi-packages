@@ -1,90 +1,76 @@
 {
   "list": {
-    "count": 47,
-    "from": "2026-12-09T22:19:54.210929Z",
-    "path": "data/new-packages-2026-12-09T23-20-12-46638Z.csv",
-    "to": "2026-12-09T23:20:12.46638Z"
+    "count": 25,
+    "from": "2026-12-09T23:20:12.46638Z",
+    "path": "data/new-packages-2026-12-10T00-18-43-925814Z.csv",
+    "to": "2026-12-10T00:18:43.925814Z"
   },
   "pending": [
     {
-      "attempts": 4,
-      "created_at": "2026-12-09T19:20:08Z",
-      "package": "hkdfguard-keywrapping-azurekeyvault",
-      "since": "2026-12-09T19:20:03.713894Z",
+      "attempts": 1,
+      "created_at": "2026-12-10T00:06:49Z",
+      "package": "astrodata_gemini",
+      "since": "2026-12-09T23:20:12.46638Z",
+      "version": null
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-09T23:42:27Z",
+      "package": "autowrittenbook",
+      "since": "2026-12-09T23:20:12.46638Z",
       "version": null
     },
     {
       "attempts": 4,
-      "created_at": "2026-12-09T19:25:48Z",
-      "package": "hkdfguard-keywrapping-googlekms",
-      "since": "2026-12-09T19:20:03.713894Z",
-      "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-09T19:29:37Z",
-      "package": "hkdfguard-keywrapping-hashicorpvault",
-      "since": "2026-12-09T19:20:03.713894Z",
-      "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-09T19:39:11Z",
-      "package": "hkdfguard-keywrapping-v1",
-      "since": "2026-12-09T19:20:03.713894Z",
-      "version": null
-    },
-    {
-      "attempts": 3,
       "created_at": "2026-12-09T20:40:11Z",
       "package": "hkdfguard-options",
       "since": "2026-12-09T20:21:28.24114Z",
       "version": null
     },
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-09T20:43:15Z",
       "package": "hkdfguard-options-certificate",
       "since": "2026-12-09T20:21:28.24114Z",
       "version": null
     },
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-09T20:44:54Z",
       "package": "hkdfguard-pipeline",
       "since": "2026-12-09T20:21:28.24114Z",
       "version": null
     },
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-09T20:49:53Z",
       "package": "hkdfguard-pipeline-awssecretsmanager",
       "since": "2026-12-09T20:21:28.24114Z",
       "version": null
     },
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-09T20:53:07Z",
       "package": "hkdfguard-pipeline-azurekeyvault",
       "since": "2026-12-09T20:21:28.24114Z",
       "version": null
     },
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-09T20:55:43Z",
       "package": "hkdfguard-pipeline-googlesecretmanager",
       "since": "2026-12-09T20:21:28.24114Z",
       "version": null
     },
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-09T21:13:10Z",
       "package": "hkdfguard-pipeline-hashicorpvault",
       "since": "2026-12-09T20:21:28.24114Z",
       "version": null
     },
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-09T21:14:35Z",
       "package": "hkdfguard-securefile",
       "since": "2026-12-09T20:21:28.24114Z",
@@ -92,27 +78,41 @@
     },
     {
       "attempts": 1,
+      "created_at": "2026-12-09T23:24:42Z",
+      "package": "morse-ops-internal",
+      "since": "2026-12-09T23:20:12.46638Z",
+      "version": null
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-09T23:23:00Z",
+      "package": "node804-prtg-mcp",
+      "since": "2026-12-09T23:20:12.46638Z",
+      "version": null
+    },
+    {
+      "attempts": 2,
       "created_at": "2026-12-09T22:37:27Z",
       "package": "wano-cli",
       "since": "2026-12-09T22:19:54.210929Z",
       "version": null
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-09T22:36:56Z",
       "package": "wano-framework",
       "since": "2026-12-09T22:19:54.210929Z",
       "version": null
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-09T22:37:41Z",
       "package": "wano-language-server",
       "since": "2026-12-09T22:19:54.210929Z",
       "version": null
     }
   ],
-  "serial": 44862648,
+  "serial": 44864679,
   "source_truncated": false,
-  "window": "2026-12-09T23:20:12.46638Z"
+  "window": "2026-12-10T00:18:43.925814Z"
 }
