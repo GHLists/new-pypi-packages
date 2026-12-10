@@ -1,34 +1,27 @@
 {
   "list": {
-    "count": 49,
-    "from": "2026-12-10T21:18:30.152331Z",
-    "path": "data/new-packages-2026-12-10T22-19-53-878723Z.csv",
-    "to": "2026-12-10T22:19:53.878723Z"
+    "count": 39,
+    "from": "2026-12-10T22:19:53.878723Z",
+    "path": "data/new-packages-2026-12-10T23-18-31-18828Z.csv",
+    "to": "2026-12-10T23:18:31.18828Z"
   },
   "pending": [
     {
-      "attempts": 1,
-      "created_at": "2026-12-10T21:56:27Z",
-      "package": "BitExact-Math",
-      "since": "2026-12-10T21:18:30.152331Z",
-      "version": null
-    },
-    {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-10T20:39:31Z",
       "package": "krypton-rs-client",
       "since": "2026-12-10T20:18:33.962147Z",
       "version": "0.1.0"
     },
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-10T20:39:24Z",
       "package": "publish-verifiers.yml",
       "since": "2026-12-10T20:18:33.962147Z",
       "version": null
     }
   ],
-  "serial": 44916415,
+  "serial": 44918427,
   "source_truncated": false,
-  "window": "2026-12-10T22:19:53.878723Z"
+  "window": "2026-12-10T23:18:31.18828Z"
 }
