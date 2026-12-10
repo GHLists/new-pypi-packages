@@ -1,0 +1,44 @@
+created_at,package,version,author,license,size,summary
+2026-12-10T19:21:56Z,whenframe,0.3.0,qthullie,MIT,7898794,"Find the moment you are looking for in your own videos, on your own machine, with a model free for any use."
+2026-12-10T19:23:00Z,evocaslab-needs,0.1.2,,MIT OR Apache-2.0,15565481,"needs: check this machine against a repo's needs.yaml, lint it, render its README table, compare CI"
+2026-12-10T19:27:16Z,gatekernel,0.2.0,Zane Schoppe (XEiGHN),MIT,28245,Stdlib-only Python SQLite kernel for deterministic LLM output gating and tamper-evident audit logging.
+2026-12-10T19:27:16Z,trumanflow,0.1.0,Woq <hello@woq.si>,MIT,1103953,"Freeze a website for your browser agent. Record a flow once in Chrome, then replay it offline to reproduce agent failures and regression-test runs."
+2026-12-10T19:27:25Z,trackport,0.4.0,1Kibe,MIT,913306,"Baixe playlists do Spotify, Deezer e YouTube Music em MP3 com tags e capa."
+2026-12-10T19:27:49Z,bt3-robust-mean,0.1.0,,,40869,BT3 spectral trimming for robust mean estimation
+2026-12-10T19:27:56Z,clamshack-mv,0.2.0rc1,,,92652,Tool for running CLAMS applications and managing resulting MMIF files
+2026-12-10T19:29:22Z,act-utilities,1.97,The Alexandria Chemistry Toolkit developers,GPL-3.0-or-later,1817189,"Python modules, scripts and data files of the Alexandria Chemistry Toolkit (ACT)"
+2026-12-10T19:29:53Z,vajradb,0.0.1,VajraDB contributors,Apache-2.0,2260,"Python client for VajraDB, an open-source industrial time-series historian (early placeholder; the full client is in development)"
+2026-12-10T19:30:52Z,tap-sentistream,0.1.0,SentiStream <info@sentistream.dev>,Apache-2.0,278852,"Singer tap for SentiStream, built with the Meltano Singer SDK."
+2026-12-10T19:31:18Z,SylSeg,0.1.0,Vahid Ashkanichenarlogh,,142542,Automatic syllable-level speech segmentation using foundation models
+2026-12-10T19:32:40Z,seismiq-client,2.0.0,SeismiQ <info@seismiq.net>,BSD-3-Clause,60673,Client library for interacting with the seismiq sensor fleet.
+2026-12-10T19:34:27Z,maskeli,0.1.0,Ahmet Talha Deliloğlu,MIT,90936,"Türkçe belgelerdeki kişisel verileri (KVKK) yapay zekâya göndermeden, yerelde maskeler ve geri koyar"
+2026-12-10T19:35:36Z,arnel,1.0.0,,Proprietary,53884,"Arnel — защита сайтов: WAF, лимиты, боты, перебор паролей, режим «Под атакой». Flask, Django, FastAPI."
+2026-12-10T19:38:09Z,pyvistrace,0.1.0,mzbftd,MIT,1264771,"Visualize Python projects down to the statement level, including the data flowing between functions."
+2026-12-10T19:39:12Z,cisternal-core,0.1.0,Marielle Russo,MIT,146016,"Standard-library-only pack format, JAX-free probe-record core, comparison protocols, and parity schemas (Unix-only)"
+2026-12-10T19:44:09Z,potemkine,0.1.0,joneleth <jclarte@gmail.com>,GPL-3.0-or-later,1278428,Potemkine - no-bortsch agentic workflow for industry-grade python projects.
+2026-12-10T19:50:20Z,kennelcode,0.1.1,,,63762711,"Kennel's programs, installed by one command with no installer"
+2026-12-10T19:51:44Z,contribution-buddy,0.1.0,Pratyaksha37,MIT,145619,"A command-line buddy that helps beginners find, set up and submit their first open-source contribution."
+2026-12-10T19:51:58Z,kontiki-host,1.0.0,Julien Weber,Apache-2.0,28090,Kontiki host facts and disk alerts.
+2026-12-10T19:52:48Z,sdmhq,0.4.0,Phronesis AI Lab <hello@socialdigitalmarketer.com>,MIT,102417,SDM (Social Digital Marketer) Python SDK — a typed client for the SDM social media API
+2026-12-10T19:54:23Z,django-pypi23,1.0.2,,MIT,21868,Django application for managing professional education applications
+2026-12-10T19:55:02Z,calendar-orga,0.1.0,Max Mehl,Apache-2.0,313102,"Web interface for managing shared Nextcloud calendars as a team, without sharing the credentials of the owning user."
+2026-12-10T19:55:36Z,circuittuner,0.0.1,Quantum Ready Solutions <support@qcoder.ai>,Apache-2.0,12240,Circuit Tuner: tune BQSKit quantum circuit compilation with DeepHyper (early development).
+2026-12-10T19:57:37Z,health-misc,0.1.1,mvvugt <marionv124@gmail.com>,MIT,62298,Extract Apple Health export data into gzipped TSV files.
+2026-12-10T19:57:40Z,stationxml-validator,0.1.0,EarthScope Consortium,Apache-2.0,1027212,"Validate FDSN StationXML against the FDSN schema and EarthScope metadata rules, and check RESP and SAC PZ responses with numerical response rules"
+2026-12-10T20:00:10Z,gestion-banco-bustos,1.0.0,Vinicio Manuel Bustos Barreiro,MIT,17641,"Gestión bancaria orientada a objetos (clientes, cuentas de ahorro, transacciones y cajero) con un asistente opcional en LangChain + Ollama."
+2026-12-10T20:01:36Z,tqsdk-rs,0.1.0,,Apache-2.0,41276527,Rust 内核的天勤 SDK（导入名 tqsdk_rs）
+2026-12-10T20:02:02Z,chianti-tools,0.3.136.2,Ashkbiz Danehkar,GPL-3.0-only,9961831,"CHIANTI atomic-data, level-population, emissivity, and diagnostic toolkit for UV, optical, and X-ray work"
+2026-12-10T20:02:05Z,mkv1,0.0.1,,MIT,2877,MKV1 private post-training SDK placeholder
+2026-12-10T20:02:51Z,sensectl,0.4.0,,MIT,140603,Zero-dependency CLI for the SENSE Orchestrator REST API
+2026-12-10T20:07:35Z,browserhat,0.1.0,BrowserHat,LicenseRef-Proprietary,27032,"Python SDK for the BrowserHat anti-detect browser: profiles, sessions, proxies and Playwright over CDP."
+2026-12-10T20:09:59Z,rb2-settings,0.0.1rc1,,MIT,25435,Server-declared user settings form for the ragbits serving layer — a serve extension
+2026-12-10T20:10:33Z,folioplots,0.1.0,slwk,"MIT License Copyright (c) 2026 slwk Permission is hereby granted, free of charge, to any person obt…",87697,"Biblioteca editorial simples, consistente e em alta resolucao para criar graficos e boards lindos em Python."
+2026-12-10T20:11:22Z,rb2-adapters-ragbits,0.0.1rc1,,MIT,74801,Ragbits v1 adapter for the ragbits AG-UI serving layer — imports as rb2.adapters.ragbits
+2026-12-10T20:12:30Z,rb2-shares,0.0.1rc1,,MIT,59361,"Conversation sharing (grants, org links, pending invites) for the ragbits serving layer — a serve extension"
+2026-12-10T20:13:30Z,pranomics2,0.1.0,PRANOMICS-2 Team,MIT,119806,"ONT RNA-seq analysis pipeline - simple, automated, reproducible"
+2026-12-10T20:13:31Z,pranomics-ont,0.1.0,PRANOMICS-2 Team,MIT,128079,"ONT RNA-seq analysis pipeline - simple, automated, reproducible"
+2026-12-10T20:13:39Z,rb2-simulations,0.0.1rc1,,MIT,33052,"Operator-run agent simulations (scenarios, personas, tasks, checks) behind the launcher console — a serve extension"
+2026-12-10T20:16:56Z,example-package-holdth3l1n3,0.0.1,Example Author <author@example.com>,,4027,A small example package
+2026-12-10T20:17:12Z,osa-whisper,0.1.0,,Apache-2.0,34330,OpenAI Whisper (official PyTorch implementation) engine extension for OpenSpeechAPI
+2026-12-10T20:17:31Z,chaosllm,0.1.0,Elijah Arasavilli,MIT,528775,"Chaos testing for LLM apps and AI agents: inject rate limits, outages, hangs and broken tool calls, then get a resilience score."
+2026-12-10T20:18:26Z,aiostreamdeck-mcp,0.1.0,,MIT,108475,Async client for the MCP server built into the Elgato Stream Deck app (8.0+).
