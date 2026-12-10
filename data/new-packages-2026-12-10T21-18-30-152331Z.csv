@@ -1,0 +1,46 @@
+created_at,package,version,author,license,size,summary
+2026-12-10T19:55:31Z,mag-architecture-guide,0.2.0,,MIT,761269,My Architecture Guide: сколько маржи проекта съедают архитектурные дрейфы
+2026-12-10T20:19:03Z,django-htmx-live-fragments,0.1.0.dev0,Schulzjo,BSD-3-Clause,859972,Server-rendered Django fragments that refresh live when your data changes.
+2026-12-10T20:20:25Z,gdaas-sim,1.1.0,,MIT,208118,GPU-as-a-Service (GDaaS) discrete-event simulator
+2026-12-10T20:21:35Z,tencentcloud-sdk-python-nexa,3.1.225,Tencent Cloud,Apache License 2.0,62452,Tencent Cloud Nexa SDK for Python
+2026-12-10T20:24:30Z,renewal-qec,1.0.0,Aurélien Pélissier <aurelien.pelissier.38@gmail.com>,MIT,172185,"Temporal fault memory, finite-horizon calibration limits, and history-aware decoding in quantum error correction"
+2026-12-10T20:28:18Z,netbox-change-review,0.1.23,Netbox Manager contributors,Apache-2.0,152184,"Original, open-source change review / approval workflow for NetBox branches, built on top of netbox-branching."
+2026-12-10T20:28:54Z,ovos-skill-space-teacher,0.1.0a2,emkay-voice,Apache-2.0,682995,"Alpha, not reviewed yet. The sky where you are, by voice: what you can see tonight, when the sun sets, the Moon's phase and the next full moon, the planets, shooting stars and eclipses – worked out o…"
+2026-12-10T20:29:07Z,pytest-eyalsec-guard,0.2.0,EyalSec <support@eyalsec.com>,MIT,10615,"pytest plugin: fail a test when the code under test runs a shell command, eval/exec, an unsafe deserialization or an unexpected network call, and report what each dependency did. By EyalSec, the make…"
+2026-12-10T20:30:02Z,jira-export-tool,0.1.0,,Apache-2.0,4595209,"In-process Python API for JET, the read-only Jira Cloud exporter"
+2026-12-10T20:32:05Z,shem,0.1.0,,,598344,"Install agent skills, engineering guides and quality gates into a project, and keep them current."
+2026-12-10T20:38:52Z,pydantic-ai-amber,0.1.0,,Apache-2.0,31570,Run Pydantic AI agent workspaces in Amber Firecracker microVM sandboxes.
+2026-12-10T20:41:23Z,gradient-pattern-analysis,0.1.0,"Carlos Eduardo Falandes <eduardofalandess@gmail.com>, Reinaldo Roberto Rosa <reinaldo.rosa@inpe.br>",MIT,63885,Gradient Pattern Analysis (GPA): A Python library for computing gradient-domain metrics (G1–G4) and characterizing morphological patterns in two-dimensional matrices (images).
+2026-12-10T20:41:25Z,aio-syslog-netflow,0.1.0,Jean-Christoph,MIT,282240,"Async Syslog (RFC 5424/3164) and NetFlow v5/v9/IPFIX receiver, shareable by several Home Assistant integrations through one listener per port; no runtime dependencies"
+2026-12-10T20:42:30Z,pypicaso2,0.1.0,,,84462,"PICASO-II: calibrated knowledge graph beliefs for stale facts, conflicting text and new entities"
+2026-12-10T20:43:07Z,pytrain-ogr-nogpio,2.17.0,Dave Swindell <pytraininfo@gmail.com>,LGPL-3.0-only,39183756,"Control Lionel TMCC/Legacy engines, switches, and accessories without GPIO or Tk dependencies"
+2026-12-10T20:43:17Z,onpremmodels-sdk,0.1.0,OnPremModels <hello@onpremmodels.com>,MIT,24899,Zero-dependency Python 3.10+ stdlib client for the OnPremModels public read API (/api/v1).
+2026-12-10T20:46:29Z,aio-syslog-netflow-tools,0.1.0,Jean-Christoph,MIT,70943,Self-test and field-test commands for aio-syslog-netflow: check the library on your machine and against your own devices
+2026-12-10T20:46:49Z,subenv,0.1.0,Ori Harel,MIT,451937,Per-package dependency realms for uv: install conflicting dependencies side by side.
+2026-12-10T20:47:32Z,krypton-rs,0.1.0,krazyman_off,LicenseRef-Proprietary,52057,"Bibliothèque Python KRYPTON : chiffrement délégué à un service KRYPTON, aucune cryptographie ni secret dans le paquet."
+2026-12-10T20:49:42Z,workos-workload-identity-aws,0.1.0,WorkOS,MIT,9076,AWS identity token provider for WorkOS workload identity federation
+2026-12-10T20:49:44Z,eyalsec-forward,1.0.0,EyalSec <support@eyalsec.com>,MIT,92766,"Forward es-python (RASP and IAST for Python, by EyalSec) security events to OpenTelemetry, Datadog, Sentry, Splunk, Elasticsearch, syslog and webhooks."
+2026-12-10T20:51:15Z,oxymorph,0.0.0,,Apache-2.0,30127884,"SPICE-family / Verilog-AMS netlist parser (Rust, Python bindings)"
+2026-12-10T20:53:37Z,workos-workload-identity-gcp,0.1.0,WorkOS,MIT,7918,GCP identity token provider for WorkOS workload identity federation
+2026-12-10T20:55:56Z,django-precognition,0.1.0,lesley-ayemi,MIT,27834,Laravel Precognition (live validation) for Django Forms and Django REST Framework.
+2026-12-10T20:56:58Z,workos-workload-identity-github-actions,0.1.0,WorkOS,MIT,9679,GitHub Actions identity token provider for WorkOS workload identity federation
+2026-12-10T20:57:44Z,aws_sdk_workspaces_instances,0.0.0,,Apache-2.0,2095,Placeholder reserving the aws_sdk_workspaces_instances name. Not yet functional.
+2026-12-10T20:59:42Z,servcheck,0.1.0,Geison Ferreira <geisonyt3@gmail.com>,MIT,4651590,Diagnóstico verificável de serviços web e preparação de mudanças de proxy
+2026-12-10T21:01:09Z,kinet-cli,1.0.0,,MIT,237560,A resilient command runner for humans and AI.
+2026-12-10T21:04:08Z,quantkya,1.0.0,,,3968,QNTKYA - Digital Immunity for AI Agents. Zero-dependency M2M Post-Quantum Security & HTTP 402 (x402) SDK.
+2026-12-10T21:05:38Z,aws_sdk_mpa,0.0.0,,Apache-2.0,1912,Placeholder reserving the aws_sdk_mpa name. Not yet functional.
+2026-12-10T21:05:55Z,aws_sdk_supportauthz,0.0.0,,Apache-2.0,2015,Placeholder reserving the aws_sdk_supportauthz name. Not yet functional.
+2026-12-10T21:05:57Z,factorized-noise,0.1.0,Akims Meņšikovs,MIT,2244296,"Factorized Gradient Noise (FGN): fast lattice gradient noise in any dimension with analytical gradients and incremental updates, backed by a Rust core"
+2026-12-10T21:06:17Z,aws_sdk_keyspacesstreams,0.0.0,,Apache-2.0,2051,Placeholder reserving the aws_sdk_keyspacesstreams name. Not yet functional.
+2026-12-10T21:06:27Z,prema,0.1.0,,MIT,41396,Prema — 100% offline Windows taskbar MCQ screen assistant powered by local Ollama
+2026-12-10T21:08:12Z,aws_sdk_odb,0.0.0,,Apache-2.0,1916,Placeholder reserving the aws_sdk_odb name. Not yet functional.
+2026-12-10T21:08:32Z,aws_sdk_signer_data,0.0.0,,Apache-2.0,2003,Placeholder reserving the aws_sdk_signer_data name. Not yet functional.
+2026-12-10T21:08:43Z,aws_sdk_simpledbv2,0.0.0,,Apache-2.0,1992,Placeholder reserving the aws_sdk_simpledbv2 name. Not yet functional.
+2026-12-10T21:08:54Z,aws_sdk_ssm_guiconnect,0.0.0,,Apache-2.0,2037,Placeholder reserving the aws_sdk_ssm_guiconnect name. Not yet functional.
+2026-12-10T21:10:13Z,radicality,0.1.0,Brad Urbiztondo,MIT,23437,An Integrated Nanodiamond ODMR Thermometry and T1 Relaxometry Engine for Mitigating Thermal False Positives in Preclinical Toxicity Screening
+2026-12-10T21:11:16Z,inkly-so,0.1.0,,MIT,36399,The official Python library for the Inkly eSignature API
+2026-12-10T21:12:21Z,bioio-tomocube,0.1.0,bioio-devs <brian.whitney@alleninstitute.org>,BSD-3-Clause,23318,A BioIO reader plugin for Tomocube TCF holotomography files.
+2026-12-10T21:15:11Z,seedance-3.0,1.1.0,,MIT,21261,"Official Python SDK for the Seedance 3.0 API (video, image and music generation)."
+2026-12-10T21:15:28Z,pq-scitt,0.3.0,Roberto Locatelli,Apache-2.0,504678,"IETF SCITT export and closed verifier (Ed25519, ML-DSA-65), strict JSON reader, Ed25519 key checks, hash-chain ledger verifiers, SLH-DSA anchors"
+2026-12-10T21:16:00Z,envmatch,0.1.0,,MIT,28538,"Check that your .env files define every key .env.example promises, without ever printing a secret."
+2026-12-10T21:16:16Z,traigent-fleetguard,0.1.0,Traigent,MIT,86521,"Two LLM sidecars that watch an agent fleet for drift: a guardian for events, a steward for shared memory."
