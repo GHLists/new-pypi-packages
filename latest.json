@@ -1,20 +1,20 @@
 {
   "list": {
-    "count": 42,
-    "from": "2026-12-10T07:18:45.114842Z",
-    "path": "data/new-packages-2026-12-10T08-19-24-542339Z.csv",
-    "to": "2026-12-10T08:19:24.542339Z"
+    "count": 52,
+    "from": "2026-12-10T08:19:24.542339Z",
+    "path": "data/new-packages-2026-12-10T09-18-35-683922Z.csv",
+    "to": "2026-12-10T09:18:35.683922Z"
   },
   "pending": [
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-10T06:56:30Z",
       "package": "nomad-ext",
       "since": "2026-12-10T06:18:40.329151Z",
       "version": null
     }
   ],
-  "serial": 44880710,
+  "serial": 44882784,
   "source_truncated": false,
-  "window": "2026-12-10T08:19:24.542339Z"
+  "window": "2026-12-10T09:18:35.683922Z"
 }

@@ -1,0 +1,53 @@
+created_at,package,version,author,license,size,summary
+2026-12-10T08:21:15Z,kirak,0.0.2,Sizmic Limited <admin@kirak.io>,Apache-2.0,10566,"Placeholder for Kirak, the agent-first backend runtime for Python and FastAPI. First release coming soon."
+2026-12-10T08:21:28Z,ratel-ai-pydantic-ai,0.1.0,Agentified,"MIT License Copyright (c) 2025 Agentified Permission is hereby granted, free of charge, to any pers…",106659,"Ratel for Pydantic AI: serve(agent), with_ratel(agent) and fake(tool, fn), so a Pydantic AI agent runs in a Ratel sandbox."
+2026-12-10T08:21:46Z,airflow-provider-nodecode,0.1.0,Foresight Labs <hi@nodecode.ai>,Apache-2.0,30181,"Apache Airflow provider for Nodecode Cyber v1 and Decide v1 APIs (Hook and Operators for completions, read-only security audits, and model discovery)"
+2026-12-10T08:22:38Z,xiangyue-governance,0.1.1,tanbopiao,MIT,23987,乡约 · 群体自治治理：共享资源上的监督、边界、制裁与裁决（收编 arXiv:2612.07908）
+2026-12-10T08:23:38Z,vllm-ngq2,0.1.0,,Apache-2.0,30031,vLLM plugin that serves NGQ2 (2-bit trellis) Qwen4Exp PLE tables
+2026-12-10T08:23:39Z,mocc,0.1.0,Ruben Serradas,MPL-2.0,198688,Mono con cuchillo: a pi-like terminal coding agent built on pydantic-ai
+2026-12-10T08:24:05Z,ratel-ai-openai-agents,0.1.0,Agentified,"MIT License Copyright (c) 2025 Agentified Permission is hereby granted, free of charge, to any pers…",146672,"Ratel for the OpenAI Agents SDK: serve(agent), with_ratel(agent) and fake(tool, fn), so an OpenAI Agents agent runs in a Ratel sandbox."
+2026-12-10T08:24:50Z,rulecanon,0.2.0,emmy470,MIT,51148,Keep AI assistant rules in sync from one shared configuration.
+2026-12-10T08:26:10Z,ratel-ai-langgraph,0.1.0,Agentified,"MIT License Copyright (c) 2025 Agentified Permission is hereby granted, free of charge, to any pers…",183866,"Ratel for LangGraph: serve(graph), with_ratel(tools) and fake(tool, fn), so a LangGraph agent runs in a Ratel sandbox."
+2026-12-10T08:27:03Z,rl-lens,0.2.1,,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",131612,Framework-independent RL semantic instrumentation with OpenTelemetry
+2026-12-10T08:28:38Z,agentic-asset-pipeline,0.1.0,"Robin Nunkesser, agentic-asset-pipeline contributors",MIT,165903,"Agent-friendly offline audio mastering (FluidSynth, SoX, FFmpeg, NumPy DSP), MIDI/Logic Pro workflow, Blender bpy, normal-map, and Godot QA asset pipeline."
+2026-12-10T08:28:46Z,ratel-ai-claude-agent-sdk,0.1.0,Agentified,"MIT License Copyright (c) 2025 Agentified Permission is hereby granted, free of charge, to any pers…",136409,"Ratel for the Claude Agent SDK: serve(options) on the run contract, with_ratel(options) for production, fake(tool, fn) for in-process MCP tools, and a PreToolUse hook that lets built-in and external…"
+2026-12-10T08:30:42Z,spacy-neural-engine,1.1.0,markfili-sketch,MIT,76845,"Adaptive optimization layer for spaCy nlp.pipe(): persistent workers, adaptive batching, deduplication, smart LRU cache, intelligent bypass and SQLite performance profiles."
+2026-12-10T08:33:23Z,atomforge-grace,0.1.0,the atomforge developers,Apache-2.0,27336,"atomforge model plugin for the GRACE foundation models (tensorpotential, TensorFlow)."
+2026-12-10T08:34:25Z,ErisPulse-Storage-MySQL,0.1.2,ErisDev,MIT,19026,MySQL storage backend for ErisPulse (aiomysql async-native) | ErisPulse 的 MySQL 存储后端（aiomysql 异步原生）
+2026-12-10T08:34:27Z,ErisPulse-Storage-Postgres,0.1.2,ErisDev,MIT,19467,PostgreSQL storage backend for ErisPulse (asyncpg async-native) | ErisPulse 的 PostgreSQL 存储后端（asyncpg 异步原生）
+2026-12-10T08:34:59Z,pySigma-backend-cribl,0.0.1,Thomas Patzke,LGPL-3.0-only,23042,pySigma Cribl backend
+2026-12-10T08:36:42Z,lectern-cli,0.1.0,,MIT,383844,Turn foreign-language technical lecture videos into accurate bilingual study material.
+2026-12-10T08:38:16Z,glassrag,0.10.0,robyroro,Apache-2.0,1812632,"A local-first retrieval and RAG engine that explains every retrieval decision, checks every citation and measures every change."
+2026-12-10T08:39:20Z,gpu-thermal-governor,0.1.0,Alan Tseng <langesant@outlook.com>,MIT,46792,"PID thermal governor for NVIDIA GPUs that throttles workloads via sleep, with a relay autotuner."
+2026-12-10T08:39:40Z,wallhaven-plasma,0.1.1,alejandroouu,MIT,16205,"Interactive terminal wallpaper generator for KDE Plasma, powered by Wallhaven."
+2026-12-10T08:42:21Z,tool-rbac,1.0.0,tool-rbac contributors,Apache-2.0,69153,"Zero-dependency, role-based permissions for AI agent tool calls (MCP, LangGraph, LangChain)."
+2026-12-10T08:46:14Z,sideledger,0.1.0,Sohaib Thiab,MIT,66821,"A per-turn receipt of what a coding agent changed outside the repo: deploys, pushes, database writes and cloud changes."
+2026-12-10T08:48:03Z,silktab,2.0.0,wuqisen,MIT,88864,"SilkTab — Ultra-fast, low-memory Rust CDP browser runtime for AI agents (with Python fallback): 4-tier adaptive engine router, zero-mutation AXTree + Diff, persistent daemon, MCP/HTTP/CLI/REPL."
+2026-12-10T08:50:00Z,siclang,0.1.0,,Apache-2.0,183316,"SicLang, the spec language, and sic, its toolchain"
+2026-12-10T08:53:44Z,ecoguy,0.1.0,DigitalTouch,MIT,82067,"EcoCash Instant Payment for point of sale systems: safe charges, refunds, reconciliation, a Django ledger and an offline simulator."
+2026-12-10T08:53:46Z,video-generation-claim-audit,0.1.0,video-generation-claim-audit contributors,MIT,19854,Offline audit of documented prompt conditioned clip synthesis
+2026-12-10T08:53:55Z,translation-claim-audit,0.1.0,,MIT,22734,Offline static audit of documented translation claims
+2026-12-10T08:54:03Z,summarization-claim-audit,0.1.0,summarization-claim-audit contributors,MIT,17867,Offline audit of documentation claims against Python source
+2026-12-10T08:54:12Z,question-answering-claim-audit,0.1.0,Project contributors,MIT,17569,Offline audit of documented answer-finding capabilities
+2026-12-10T08:55:31Z,maai-noddet,0.1.0,MaAI Development Team,MIT,134022,Nod detection from video and speech: offline annotation aid and real-time server
+2026-12-10T08:56:27Z,pharma-mcp,0.1.0,Faizan Reza,MIT,312832,"MCP server for public drug data: FDA labels, FAERS adverse events with signal detection, shortages, approvals, NDC, RxNorm, Medicare Part D spending, PubMed and ClinicalTrials.gov."
+2026-12-10T08:57:06Z,al0002an01,1.0.0,Alan,,834,A simple printer of nested lists
+2026-12-10T09:00:35Z,shopee-skynet-discount-archive-retry-readonly,0.0.0,sc,BSD License,2816,A small example package
+2026-12-10T09:01:41Z,lively-ai,0.0.1,"""lively.ai"" <hello@lively.ai>",Apache-2.0,33147,"lively.ai, voice for robots: the turn cue message of the lively.ai API and the cues a robot's body acts on."
+2026-12-10T09:05:21Z,pkgqual,0.1.0,Brijesh Dubey,MIT,30813,"Qualify Python packages for use in regulated work: evidence, a risk level and a record QA can sign."
+2026-12-10T09:05:41Z,mcm-agent-interlock,1.0.1,McMDMC,Apache-2.0,216045,"Deterministic gate for AI agent tool calls (MCP, ADK, ROS 2): policy envelope, fail-closed, lockout, E-stop latch, tamper-evident audit trail. Not a safety component."
+2026-12-10T09:06:07Z,eosa-core,0.0.2,,Apache-2.0,46582,Dependency-free canonical evidence and integrity primitives
+2026-12-10T09:06:15Z,geofed,0.1.0,,EUPL-1.2,562253,A geographically federated search engine
+2026-12-10T09:06:20Z,eosa,0.0.2,,Apache-2.0,1564965,"Review local agent eval files: findings, missing evidence, and next checks"
+2026-12-10T09:06:22Z,strata-graph,0.1.0,Dhruvil Mistry,Apache-2.0,661387,"Local-first bitemporal memory graph and time-travel debugger for coding agents, powered by Relate by Neo4j."
+2026-12-10T09:06:28Z,phenomos-bench,0.2.0,Phenomos Contributors,MIT,121615,Benchmarks for autonomous researchers in ChemWorld laboratories.
+2026-12-10T09:07:30Z,laymesh-desktop,0.10.0,,MIT,40289496,Native Tauri v2 desktop studio and dual-monitor presentation client for LayMesh
+2026-12-10T09:07:53Z,novitora,1.0.0,Uptraff Ltd <api@novitora.com>,MIT,53292,Official Python library for the Novitora file conversion API.
+2026-12-10T09:10:25Z,cryptodiversity,0.1.0,Samir Baladi,MIT,58720,Cryptographic Assumption Concentration and Dependency Risk Analysis
+2026-12-10T09:11:50Z,omega-client,1.0.0,Future AGI <oss@futureagi.com>,Apache-2.0,1389943,Zero-dependency Python 3.10+ synchronous and asyncio client for Omega deployments.
+2026-12-10T09:14:13Z,openwelldata,1.5.0,Daniel Delgado-Uriarte <contact@openwelldata.org>,,2043748,"Open Well Data: find and load public well, drilling and production data with standard channel names and units, the catalogue of public subsurface data sources, and the Open Well Data releases on Zeno…"
+2026-12-10T09:14:20Z,openwellrecords,0.1.0,Daniel Delgado-Uriarte <contact@openwellrecords.org>,,37215,"Download, load and cite the public releases of Open Well Records (oil and gas well records from US state and federal regulators, in one format)"
+2026-12-10T09:14:24Z,oilgasrecords,0.1.0,Daniel Delgado-Uriarte,,9121,"Alias of openwellrecords (Open Well Records: oil and gas well records from US state and federal regulators, in one format); install either"
+2026-12-10T09:14:28Z,oilgaswellrecords,0.1.0,Daniel Delgado-Uriarte,,9185,"Alias of openwellrecords (Open Well Records: oil and gas well records from US state and federal regulators, in one format); install either"
+2026-12-10T09:14:39Z,fastwsp,0.0.1,Peter Styk <peter@styk.tv>,Apache-2.0,9905,fastwsp
+2026-12-10T09:15:31Z,hopcopy,0.1.1,Feng Lin,GPL-3.0-or-later,422390,A command-line tool for copying files between configured sites.
