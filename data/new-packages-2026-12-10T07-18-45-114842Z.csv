@@ -1,0 +1,50 @@
+created_at,package,version,author,license,size,summary
+2026-12-10T06:20:53Z,snipelint-rules-react,0.6.1,,MIT,199644,"snipe's React rules, from eslint-plugin-react and eslint-plugin-react-hooks (SR-RULE-PACKS)"
+2026-12-10T06:22:23Z,snipelint-rules-scss,0.6.1,,MIT,54061,"snipe's rules for SCSS (Sass), ported from stylelint-scss, with Dart Sass's module-system migrations (SR-RULE-PACKS)"
+2026-12-10T06:23:51Z,snipelint-rules-security-html,0.6.1,,MIT,36403,snipe's security rules for HTML; its presets also turn on the html pack's security rules (SR-RULE-PACKS)
+2026-12-10T06:24:58Z,without-markdown,0.0.0,,,1978,Placeholder reserving the PyPI project name; the first real release supersedes it.
+2026-12-10T06:24:58Z,without-site,0.0.0,,,1917,Placeholder reserving the PyPI project name; the first real release supersedes it.
+2026-12-10T06:26:21Z,snipelint-rules-security-js,0.6.1,,MIT,135568,"snipe's security rules for JavaScript and JSX, and the TypeScript that runs them: CWE and OWASP Top 10:2025 mapped (SR-RULE-PACKS)"
+2026-12-10T06:27:46Z,mcp-md-exporter,0.1.0rc2,,MIT,64752050,"MCP server for converting Markdown text to XLSX / DOCX / HTML / PDF / PNG / XML, packaged for PyPI"
+2026-12-10T06:28:56Z,scprism,0.1.0,Adam Youlin He <ayhe@stanford.edu>,GPL-3.0-or-later,11298077,"Scalable, GPU-accelerated Bayesian cell type and gene expression deconvolution for bulk RNA-seq"
+2026-12-10T06:29:30Z,open-decisions,0.1.0,RealFoye,Apache-2.0,101514,"Self-hosted Decisions API: calibrated probabilities for hundreds of yes/no, choice and rating questions in one pass, with shared-prefix KV reuse."
+2026-12-10T06:30:32Z,research-mem,0.1.0,Takuto Ohmura,Apache-2.0,549914,Shared memory for AI agents across projects
+2026-12-10T06:31:13Z,snipelint-rules-security-python,0.6.1,,MIT,124634,snipe's security rules for Python: CWE and OWASP Top 10:2025 mapped; PyPI only (SR-RULE-PACKS)
+2026-12-10T06:36:30Z,snipelint-rules-spell,0.6.1,,MIT,1052214,"snipe's spell checker: known typos fixed unattended, in every L3 language; word data generated from SCOWL (SR-SPELL)"
+2026-12-10T06:38:27Z,snipelint-rules-tailwind,0.6.1,,MIT,14206,"snipe's Tailwind CSS rules: conflicting, unknown and misspelt classes; the class table comes from the project's own Tailwind through @snipelint/provider-tailwind (SR-RULE-PACKS)"
+2026-12-10T06:41:21Z,snipelint-rules-airflow-fux-index,0.6.1,,MIT,20799,"A Fux index of snipe's airflow rules, for fux_search. Optional; install beside snipelint-rules-airflow."
+2026-12-10T06:43:31Z,aran-cli,0.6.3,Aran,MIT,23195463,Aran MetaServer cross-platform local cache client (WebDAV / WinFsp / SMB2 / NFSv3 / P2P / System Tray)
+2026-12-10T06:43:37Z,snipelint-rules-css-fux-index,0.6.1,,MIT,181112,"A Fux index of snipe's css rules, for fux_search. Optional; install beside snipelint-rules-css."
+2026-12-10T06:44:27Z,crewai-ains-brain,0.1.0b1,,MIT,16104,"CrewAI tools for AINS Brain: long-term memory per end user, with each fact's history."
+2026-12-10T06:45:29Z,snipelint-rules-data-fux-index,0.6.1,,MIT,113417,"A Fux index of snipe's data rules, for fux_search. Optional; install beside snipelint-rules-data."
+2026-12-10T06:46:22Z,oauth-token-doctor,0.1.0,,MIT,91028,"Diagnose Google OAuth token files (refresh tokens that die after 7 days, missing scopes): CLI, MCP server and Claude Code skill. Never prints secrets."
+2026-12-10T06:47:51Z,snipelint-rules-deps-fux-index,0.6.1,,MIT,23153,"A Fux index of snipe's deps rules, for fux_search. Optional; install beside snipelint-rules-deps."
+2026-12-10T06:50:14Z,snipelint-rules-django-fux-index,0.6.1,,MIT,17195,"A Fux index of snipe's django rules, for fux_search. Optional; install beside snipelint-rules-django."
+2026-12-10T06:50:28Z,boxspeech,0.1.2,,Apache-2.0,30331,"Offline Vietnamese speech recognition (Zipformer RNN-T, ONNX) for CPU, GPU and on-device use"
+2026-12-10T06:50:51Z,citedanswer,0.3.0,yassinebenacha,MIT,29734,Small FastAPI RAG service that answers only from your documents and cites sources
+2026-12-10T06:50:59Z,triagekit,0.5.1,Yassine Ben Acha,MIT,56255,Triage tools for open-source maintainers: contributor reputation and issue quality scoring
+2026-12-10T06:51:46Z,snipelint-rules-fastapi-fux-index,0.6.1,,MIT,11663,"A Fux index of snipe's fastapi rules, for fux_search. Optional; install beside snipelint-rules-fastapi."
+2026-12-10T06:53:06Z,snipelint-rules-html-fux-index,0.6.1,,MIT,107500,"A Fux index of snipe's html rules, for fux_search. Optional; install beside snipelint-rules-html."
+2026-12-10T06:53:33Z,mkdocs-movoa,0.1.0,Movoa (https://movoa.ai),MIT,12549,"Unlimited AI video generator with sound: on paid plans the tenth take of a shot costs what the first did, and your first clip is free to make right now. MkDocs and Markdown embed extension for intera…"
+2026-12-10T06:54:34Z,snipelint-rules-js-fux-index,0.6.1,,MIT,1012052,"A Fux index of snipe's js rules, for fux_search. Optional; install beside snipelint-rules-js."
+2026-12-10T06:56:25Z,snipelint-rules-numpy-fux-index,0.6.1,,MIT,14990,"A Fux index of snipe's numpy rules, for fux_search. Optional; install beside snipelint-rules-numpy."
+2026-12-10T06:57:58Z,ocularis-cli,0.1.0,,,39944,CLI for Ocularis API 3.0 service (human and AI agent friendly)
+2026-12-10T06:57:58Z,ocularis-sdk,0.2.0,Ocularis,MIT,29199,Ocularis API 3.0 server SDK for Python
+2026-12-10T06:57:59Z,ocularis,0.2.0,,,498490,Ocularis: Tencent Cloud API 3.0 style invoice verification and OCR platform.
+2026-12-10T06:58:01Z,snipelint-rules-pandas-fux-index,0.6.1,,MIT,22529,"A Fux index of snipe's pandas rules, for fux_search. Optional; install beside snipelint-rules-pandas."
+2026-12-10T06:58:36Z,workshop-scheduler,1.0.1,workshop-scheduler,MIT,14050,报名与排课双 Agent：报名 Agent 收集学员时间、技能基础；排课 Agent 核对教室讲师档期、避开冲突并生成班级排班表。基于 ACPs 智能体互联协议。
+2026-12-10T06:59:36Z,snipelint-rules-python-fux-index,0.6.1,,MIT,837269,"A Fux index of snipe's python rules, for fux_search. Optional; install beside snipelint-rules-python."
+2026-12-10T07:00:32Z,dlthub-snowflake,0.0.5a0,ScaleVector GmbH <services@dlthub.com>,# dltHub Software EULA License Notice – External License Reference This software package (the “Soft…,362006,Run and deploy dltHub Workspaces on Snowflake SPCS.
+2026-12-10T07:01:48Z,pyri-robotics-browser,0.4.0,John Wason <wason@wasontech.com>,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",39390,PyRI Teach Pendant WebUI Browser Robotics
+2026-12-10T07:01:50Z,pyri-vision,0.4.0,John Wason <wason@wasontech.com>,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",88436,PyRI Teach Pendant Vision Plugin
+2026-12-10T07:01:53Z,pyri-vision-browser,0.4.0,John Wason <wason@wasontech.com>,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",63074,PyRI Teach Pendant WebUI Browser Vision
+2026-12-10T07:07:53Z,spoofzy-mcp,1.0.0,Spoofzy,MIT,93811,Process local media and run saved Spoofzy workflows from MCP clients.
+2026-12-10T07:09:40Z,wagtail-autotranslate,0.2.2,Mohammed Alotaibi,MIT,105134,"Machine-translate Wagtail pages and snippets automatically, with an AI model (GPT, Claude, Gemini, Groq, OpenRouter) or Google, when the source language is published."
+2026-12-10T07:09:57Z,shield-pipeline,0.1.0,tanbopiao,Apache-2.0,23759,合同风险扫描器: 法律合规护盾产线规则版参考实现 (8类正则规则引擎+风险分级+签署结论)
+2026-12-10T07:10:56Z,coffice,0.0.1,,,2516,Coffice CLI and SDK (coming soon).
+2026-12-10T07:11:31Z,frontier-autolab,0.2.0,,MIT,739929,"A team of AI agents that turns a goal into a researched, judged and built startup, and proves every claim it makes"
+2026-12-10T07:11:56Z,diffdock-mlx,0.1.0,Tony Eight Lin,"MIT License Copyright (c) 2026 Tony Eight Lin Permission is hereby granted, free of charge, to any…",1086604,Implementation of DiffDock on MLX for Apple Silicon
+2026-12-10T07:14:20Z,snipelint-rules-react-fux-index,0.6.1,,MIT,244982,"A Fux index of snipe's react rules, for fux_search. Optional; install beside snipelint-rules-react."
+2026-12-10T07:16:11Z,snipelint-rules-scss-fux-index,0.6.1,,MIT,65969,"A Fux index of snipe's scss rules, for fux_search. Optional; install beside snipelint-rules-scss."
+2026-12-10T07:16:39Z,oxylabs-web-api,0.1.0,Oxylabs,MIT,50308,"Search the live web, read any page, and get clean data back through one REST API."
+2026-12-10T07:17:49Z,snipelint-rules-security-html-fux-index,0.6.1,,MIT,45718,"A Fux index of snipe's security-html rules, for fux_search. Optional; install beside snipelint-rules-security-html."
