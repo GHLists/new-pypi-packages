@@ -1,41 +1,27 @@
 {
   "list": {
-    "count": 37,
-    "from": "2026-12-10T15:21:51.916523Z",
-    "path": "data/new-packages-2026-12-10T16-18-43-69919Z.csv",
-    "to": "2026-12-10T16:18:43.69919Z"
+    "count": 36,
+    "from": "2026-12-10T16:18:43.69919Z",
+    "path": "data/new-packages-2026-12-10T17-18-44-709064Z.csv",
+    "to": "2026-12-10T17:18:44.709064Z"
   },
   "pending": [
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-10T15:46:20Z",
       "package": "dqm-ml-encoders",
       "since": "2026-12-10T15:21:51.916523Z",
       "version": null
     },
     {
-      "attempts": 4,
-      "created_at": "2026-12-10T12:32:06Z",
-      "package": "mag-my-architecture-guide",
-      "since": "2026-12-10T12:19:27.08833Z",
-      "version": null
-    },
-    {
       "attempts": 1,
-      "created_at": "2026-12-10T16:17:28Z",
-      "package": "tadpl",
-      "since": "2026-12-10T15:21:51.916523Z",
-      "version": "30.2026.5100rc1"
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-10T12:54:12Z",
-      "package": "tokemizer",
-      "since": "2026-12-10T12:19:27.08833Z",
+      "created_at": "2026-12-10T16:25:45Z",
+      "package": "pycti-connectors-sdk",
+      "since": "2026-12-10T16:18:43.69919Z",
       "version": null
     }
   ],
-  "serial": 44900141,
+  "serial": 44903080,
   "source_truncated": false,
-  "window": "2026-12-10T16:18:43.69919Z"
+  "window": "2026-12-10T17:18:44.709064Z"
 }

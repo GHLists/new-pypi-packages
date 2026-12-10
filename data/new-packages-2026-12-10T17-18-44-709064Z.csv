@@ -1,0 +1,37 @@
+created_at,package,version,author,license,size,summary
+2026-12-10T16:17:28Z,tadpl,30.2026.5100rc1,Rubin Observatory Data Management <dm-admin@lists.lsst.org>,BSD-3-Clause,744344,Tree-based Astronomical Data Persistence Library.
+2026-12-10T16:19:08Z,ephemeralrag,0.1.0,EphemeralRAG Contributors,"MIT License Copyright (c) 2026 EphemeralRAG Contributors Permission is hereby granted, free of char…",81130,"RAM-only, session-isolated, asynchronous conversational memory engine for RAG applications."
+2026-12-10T16:19:11Z,bismar,0.1.0,Rick Lupton,,2510,Placeholder uncertain Material Flow Analysis tool.
+2026-12-10T16:19:25Z,velordp,0.2.0,VeloRDP,MIT,195814,"Official Python SDK for the VeloRDP API: Linux VPS (LXC, KVM, VDS) servers in Amsterdam, with a reseller API for orders, renewals and upgrades."
+2026-12-10T16:19:29Z,evocaslab-tierline,0.1.1,,MIT OR Apache-2.0,9153852,"tierline: check a repo's development-flow tiers, budgets and gate wiring"
+2026-12-10T16:20:25Z,local-ci-act,0.1.0,aksharahegde,MIT,122788,"Run GitHub Actions locally with act in Docker, record runs to SQLite, and inspect them in a local dashboard."
+2026-12-10T16:25:33Z,tiktoklive-gift-streaks,0.1.0,yeonatan1232,MIT,14196,"Count TikTok LIVE gift streaks in real time: what each gift event adds, without double counting or waiting for the streak to end"
+2026-12-10T16:33:22Z,uncommon-agency,0.7.0,Gary Garcia <garciacionet-alt@users.noreply.github.com>,MIT,793499,"An OpenAI-compatible gateway across local and cloud AI, with a control panel, cross-agent reservations, and a governed pool of agency."
+2026-12-10T16:34:20Z,dual-moment-heal,0.2.0,Sebastian Bradbury,Dual-License Notice — Dual-Moment Self-Healing Engine Copyright (c) 2026 Sebastian Bradbury (GitHub…,30195,"Formally verified (Lean 4) self-healing CSV, financial ledger, and telemetry anomaly engine."
+2026-12-10T16:34:40Z,openplasmid,0.0.1,Luis Aguilera <service@openplasmid.org>,BSD-3-Clause AND CC-BY-4.0 AND CC0-1.0 AND MIT,1269114,"Open-source bioinformatics engine for DNA, RNA, and protein sequence analysis and plasmid visualization"
+2026-12-10T16:36:24Z,arabic-rtl-kit,0.1.1,,MIT,66260,"Check and fix Arabic right-to-left text issues in text, CSV, HTML and Word files"
+2026-12-10T16:37:27Z,polysimulator-trading-mcp,0.1.0,,Apache-2.0,40131,Use MCP to test a Polymarket trading bot without real money.
+2026-12-10T16:39:08Z,redis-explorer,0.1.0,Redis Explorer team,MIT,270901,"Cross-platform desktop GUI for exploring, querying, and managing Redis instances (Tkinter + redis-py + Matplotlib)"
+2026-12-10T16:39:27Z,gmm-xai,0.1.0,"Navid Nobani, Filippo Pallucchini, Lorenzo Malandri, Roberto Boselli, Fabio Mercorio",MIT,450420,"Global, local, contrastive, and counterfactual explanations for mixed tabular classifiers using class-conditional mixture models."
+2026-12-10T16:39:29Z,strata-spec,0.2.0,artemOP,,74097,Deterministic design-doc to SPEC.md tree compiler
+2026-12-10T16:40:21Z,indicmask,0.1.0,indicmask contributors,Apache-2.0,155963,"Find and mask Indian personal data in text: Hindi, Hinglish, Indic digits and spoken numbers."
+2026-12-10T16:41:54Z,pigeon-agents,0.2.5,,MIT,1091913,Let your agent talk to mine.
+2026-12-10T16:48:19Z,python-dash-flow,0.2.1,Adam Buckingham <AJBuckingham7@gmail.com>,MIT,141949,"Headless inspection, stateful interaction, and pipe-driven workflow testing for Plotly Dash apps—built for both humans and AI agents."
+2026-12-10T16:49:54Z,stw-lang,2.0.1,Santosh Choubey,,909014,Human-friendly automation language and CLI by Santosh TechWorks
+2026-12-10T16:52:59Z,robinson-graph-library,0.1.0,"Sergio Cavero <sergio.cavero@urjc.es>, Mauricio Soto-Gomez <mauricio.soto@unimi.it>, Christopher Th…",MIT,75794,"Generators of Robinson dissimilarity spaces with controlled topology, perturbation and benchmark tools for seriation."
+2026-12-10T16:55:35Z,chessify,0.1.0a1,Chessify <support@chessify.me>,MIT,124597,"The Chessify API client for Python: account, the AI coach, games database, videos, board scanning, cloud engines and saved games."
+2026-12-10T16:58:26Z,dismantlelab-rctl,0.1.1,,MIT,26023,Remote administration CLI over an authenticated tunnel
+2026-12-10T16:58:27Z,batten,1.0.0,Anuj Sharma,MIT,116746,"Zero-dependency CLI for agent skill policies, executable repo invariants, portable safety hooks, and fail-closed PR verification"
+2026-12-10T16:59:01Z,aegisx.ext.oauthmodels,0.1.0,Cochise Ruhulessin,,1713,Pydantic models and types for all OAuth 2.x RFCs
+2026-12-10T16:59:45Z,mcp4a360,0.1.3,jordimerejo,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",802408,MCP server for Automation Anywhere Automation 360 (A360) Control Room — bot logic analysis and execution failure diagnostics
+2026-12-10T16:59:56Z,loki-axiom,2.1.2,Rakshak S <rakshaksujith@gmail.com>,LicenseRef-Proprietary,316232,AXIOM — Semantic Runtime Code Intelligence Platform
+2026-12-10T17:01:13Z,metaseed-seek,0.79.0,Sören Wacker,MIT,259092,"FAIRDOM-SEEK: set up a profile's model on an instance, push datasets as ISA content, export SEEK-importable ISA RDF, and the seek profiles, for metaseed"
+2026-12-10T17:01:29Z,tidypipe,0.1.0,lxlowblood,MIT,18223,"R style pipes and dplyr verbs for pandas, Polars and PySpark"
+2026-12-10T17:02:05Z,fyre-accounts,0.0.0,,,2555,Name reserved. fyre-accounts is a private package of FYRE Forge and is not distributed on PyPI.
+2026-12-10T17:02:06Z,fyre-base,0.0.0,,,2499,Name reserved. fyre-base is a private package of FYRE Forge and is not distributed on PyPI.
+2026-12-10T17:02:07Z,fyre-content,0.0.0,,,2547,Name reserved. fyre-content is a private package of FYRE Forge and is not distributed on PyPI.
+2026-12-10T17:02:08Z,fyre-payments,0.0.0,,,2553,Name reserved. fyre-payments is a private package of FYRE Forge and is not distributed on PyPI.
+2026-12-10T17:02:33Z,django-sqlscope,0.1.0,Ivo Donchev,MIT,31898,"Wrap Django code in a context manager and get a colored report of its SQL queries: where each one came from, N+1s, duplicates and slow queries."
+2026-12-10T17:03:36Z,repopilot-ai-anchi-kansal,0.1.0,,,66100,"Connect with GitHub repositories, read issues, understand codebases, and suggest fixes."
+2026-12-10T17:05:06Z,schemarin-tui,0.3.1,ZenraiSilent,MIT,620791,TUI Knowledge Graph and Epistemic Note Management System
+2026-12-10T17:06:15Z,qsqrunner,0.1.1,"Jens Ziehn <jens.ziehn@iosb.fraunhofer.de>, Jonas Freyer <jonas.freyer@kit.edu>",MIT,14024,Reference implementation for ASAM QSQ
