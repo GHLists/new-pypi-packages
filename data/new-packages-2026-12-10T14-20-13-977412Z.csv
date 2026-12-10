@@ -1,0 +1,47 @@
+created_at,package,version,author,license,size,summary
+2026-12-10T13:19:57Z,newsman-bridge-airflow,1.0.0,NewsMAN,MIT,37536,"NewsMAN for Apache Airflow: a connection type, a hook, operators that import subscribers and sync orders, and a sensor that waits for imports."
+2026-12-10T13:20:16Z,skill-recorder,0.1.3,pouya1364,MIT,38612,"Mine your local Claude Code sessions for repeated workflows and lint SKILL.md drafts. Stdlib only, local only."
+2026-12-10T13:22:14Z,odoo-addon-edi-wms-oca,19.0.1.0.0.2,"Camptocamp, Odoo Community Association (OCA)",LGPL-3,26488,Base for the exchanges with a warehouse management system
+2026-12-10T13:25:43Z,torchmine,0.1.0,Akhshan P,MIT,375396,A supporter for plain PyTorch training. Not a framework.
+2026-12-10T13:26:38Z,torrent-api-py,2.0.0,,MIT,148410,"Search 1337x, The Pirate Bay, YTS, Nyaa and other torrent sites from Python, or run them as an HTTP API"
+2026-12-10T13:28:18Z,mechcheck,0.3.0,Mark Colley,MIT,412852,"Mechanical checks for LaTeX theses and papers, and for Markdown and plain text: the boring layer, automated."
+2026-12-10T13:28:20Z,ai-office-termux,0.2.0,,MIT,47972,�������� �������� �������������� �������� ���� �������������� (Termux) ������������ ���������������� ����������
+2026-12-10T13:29:56Z,arnav-server,0.1.0,,,7159336,FastAPI server package
+2026-12-10T13:32:18Z,annchain-extra,0.1.0,,"BSD 3-Clause License Copyright (c) 2026, Selman Ozleyen All rights reserved. Redistribution and use…",50558,"AnnData for annchain: its type, load, write, reshaping and analysis steps"
+2026-12-10T13:33:48Z,kyron,0.0.1,,,1465,Placeholder. Coming soon.
+2026-12-10T13:33:55Z,luminar,0.0.1,,,1487,Placeholder. Coming soon.
+2026-12-10T13:34:59Z,ripperpay,1.0.0,,MIT,61476,"The ripper server SDK for Python: secret-key API calls with retries and idempotency, and webhook verify, dedupe and claim."
+2026-12-10T13:35:47Z,arrawi,0.1.1,The Arrawi authors,MIT AND OFL-1.1,938363,Arrawi: data narratives in Arabic and English
+2026-12-10T13:36:10Z,qnxidl,0.1.0,CodeMangler,Apache-2.0,84120,Generate QNX resource manager C scaffolding from YAML specifications
+2026-12-10T13:37:03Z,gramgifts,1.0.1,GramGifts,MIT,586340,Official synchronous and asynchronous Python client for the GramGifts API.
+2026-12-10T13:37:44Z,nonebot-plugin-cluster,0.1.0,tianyisama,MIT,49764,Scene and feature ownership coordination for independent NoneBot instances
+2026-12-10T13:37:51Z,cpqd-trd-sdk,2.0.0a1,CPqD,Apache-2.0,69873,Python SDK (sync and async) for the CPqD Transcrição de Diálogos (TRD) API v3
+2026-12-10T13:39:11Z,cf-concept-data-contract,0.1.0.dev1,Cogniflow Maintainers,GPL-3,6583,Shared versioned data contract semantic candidate.
+2026-12-10T13:39:12Z,cf-concept-package,0.1.0,Cogniflow Maintainers,GPL-3,9110,Cogniflow concept package defining package semantics.
+2026-12-10T13:39:12Z,cf-concept-pipeline-engine,0.1.0.dev1,Cogniflow Maintainers,GPL-3,18872,Candidate pipeline engine semantic contract; no execution engine.
+2026-12-10T13:39:13Z,cf-concept-processing,0.1.0,Cogniflow Maintainers,GPL-3,8775,Cogniflow concept package defining processing semantics.
+2026-12-10T13:41:02Z,papilio-graph-algo,0.1.0,,MIT,2805986,Native Rust algorithms for Papilio Graph
+2026-12-10T13:44:45Z,aeroforge,1.0.2,AeroForge Project,,348020,"Aerodynamic design, CFD automation, analysis, and optimization platform"
+2026-12-10T13:46:02Z,annchain-anndata,0.1.1,,"BSD 3-Clause License Copyright (c) 2026, Selman Ozleyen All rights reserved. Redistribution and use…",50539,"AnnData for annchain: its type, load, write, reshaping and analysis steps"
+2026-12-10T13:46:57Z,reme-engine,0.1.0,,Apache-2.0,19866655,ReMe's in-memory engine for BM25 full-text search and streaming file operations
+2026-12-10T13:47:20Z,tonspur,0.0.1.dev1,Leif Markthaler,Apache-2.0,11418,Structured audio. Traceable speech.
+2026-12-10T13:50:59Z,merkwerk,0.0.1.dev1,Leif Markthaler,Apache-2.0,11429,Structured knowledge. Persistent memory.
+2026-12-10T13:51:12Z,linkedin-spider-package,0.4.0,quantium,MIT,225253,"LinkedIn CLI: find profiles and jobs, build tailored CVs with Claude and apply through Easy Apply (linkedin-spider was taken)"
+2026-12-10T13:53:00Z,openenv-parkinsons-Motor,0.2.1,The MotorAssistEnv contributors,MIT,1334136,"MotorAssistEnv: an OpenEnv reinforcement-learning environment for adaptive closed-loop Deep Brain Stimulation in Parkinson's disease (research simulator, not a medical device)"
+2026-12-10T13:54:27Z,loopem,0.1.0,,,431146,"Deterministic closed-loop autopilot kernel with lease fencing, bounded budgets, oscillation detection, and billing settlement"
+2026-12-10T13:54:28Z,loup,0.1.0,,,298208,"Deterministic routing, flow-control, lease, and partition primitives from the Loup Rust kernel"
+2026-12-10T13:55:30Z,lupum,0.1.0,,,1696344,"Axum agentic model-routing gateway and observable RLVR service pipeline backed by loup, lupe, lupo, and loopem"
+2026-12-10T13:55:46Z,secbox26,0.1.1,,,5733,Encoding and HTTP helpers
+2026-12-10T13:55:59Z,lupos,0.1.0,,,1943764,Lupum OS Python SDK uniting the lupum Axum RLVR gateway and lupi live monitor client/dashboard
+2026-12-10T13:56:09Z,spa-lab-codes,0.1.2,,,32360,"Stream Processing and Analytics Lab (AI372IA) Kafka producer, consumer, and stream processor scripts"
+2026-12-10T13:56:19Z,china-social-mcp,0.1.0,,MIT,22178,"MCP server: live Chinese social media data (Weibo, Bilibili, Baidu, Zhihu, Toutiao) and English briefs for AI agents"
+2026-12-10T13:58:33Z,llm-supply-sec,0.2.0,Chiranth D Nandi,MIT,171861,Local AI model supply-chain security auditor and 5-tier text red-teaming platform
+2026-12-10T14:01:52Z,tokpack,0.1.0,Santhosh Sachin <sandy-sachin7@users.noreply.github.com>,,6602252,"Block-indexed, token-native lossless compression engine and PyTorch DataLoader for LLM datasets"
+2026-12-10T14:02:58Z,root-viewer,1.1.1,Satyam Tiwari,MIT,104833,Desktop and browser viewer for CERN ROOT files: plot TTree/RNTuple branches and TH1/TH2 histograms without installing ROOT
+2026-12-10T14:06:22Z,fabtop,0.4.0,Luiz Araujo,MIT,89348,"btop-style live terminal view of a Microsoft Fabric capacity: jobs, Spark, SQL and history graphs."
+2026-12-10T14:11:20Z,teststamp,0.1.0,Vasily Isaev,"MIT License Copyright (c) 2026 Vasily Isaev Permission is hereby granted, free of charge, to any pe…",70533,"Agent-first test attestation via git notes: run tests locally (or in Docker), stamp commits, and skip redundant CI runs on feature branches."
+2026-12-10T14:12:31Z,decision-aware-segmentation,0.1.10,"Ke Li, Sandeep Chandukala, Ernst Osinga, Spyros Zoumpoulis",MIT,96306,Decision-Aware Segmentation
+2026-12-10T14:12:43Z,flide-contrib,0.1.0,,LicenseRef-Fastino-Community-License AND LicenseRef-LFM-Open-License-1.0 AND CC-BY-NC-4.0 AND Apach…,105334,"GLiDE, Nimble-v4-max and d1's typed questions for Flide"
+2026-12-10T14:15:37Z,llm-secret-guard,0.3.0,Decision Models <info@decisionmodels.io>,MIT,182461,"Local proxy that stops API keys, passwords and other secrets from leaving your machine in coding-agent LLM requests"
+2026-12-10T14:18:25Z,calabi-client,0.1.0,Calabi,Apache-2.0,98902,"Python client for the Calabi exchange: REST, WebSocket and transaction signing"
+2026-12-10T14:19:21Z,codelens-terminal,0.3.0,Shivam Srivastava,MIT,80331,"Understand any codebase from your terminal: local snapshots, offline search and citation-backed AI analysis"

@@ -1,55 +1,48 @@
 {
   "list": {
-    "count": 47,
-    "from": "2026-12-10T12:19:27.08833Z",
-    "path": "data/new-packages-2026-12-10T13-20-00-174365Z.csv",
-    "to": "2026-12-10T13:20:00.174365Z"
+    "count": 46,
+    "from": "2026-12-10T13:20:00.174365Z",
+    "path": "data/new-packages-2026-12-10T14-20-13-977412Z.csv",
+    "to": "2026-12-10T14:20:13.977412Z"
   },
   "pending": [
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-10T10:42:29Z",
       "package": "elisity",
       "since": "2026-12-10T10:18:38.283177Z",
       "version": null
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-10T12:32:06Z",
       "package": "mag-my-architecture-guide",
       "since": "2026-12-10T12:19:27.08833Z",
       "version": null
     },
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-10T10:44:21Z",
       "package": "mlipextractor",
       "since": "2026-12-10T10:18:38.283177Z",
       "version": "0.1.0"
     },
     {
-      "attempts": 1,
-      "created_at": "2026-12-10T13:19:57Z",
-      "package": "newsman-bridge-airflow",
-      "since": "2026-12-10T12:19:27.08833Z",
-      "version": null
-    },
-    {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-10T12:54:12Z",
       "package": "tokemizer",
       "since": "2026-12-10T12:19:27.08833Z",
       "version": null
     },
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-10T10:45:17Z",
       "package": "tryll",
       "since": "2026-12-10T10:18:38.283177Z",
       "version": null
     }
   ],
-  "serial": 44892605,
+  "serial": 44895058,
   "source_truncated": false,
-  "window": "2026-12-10T13:20:00.174365Z"
+  "window": "2026-12-10T14:20:13.977412Z"
 }
