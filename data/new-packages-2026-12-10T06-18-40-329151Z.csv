@@ -1,0 +1,44 @@
+created_at,package,version,author,license,size,summary
+2026-12-10T05:24:18Z,medtrace,0.1.0,MedTrace contributors,Apache-2.0,1184071,Offline verification and debugging toolkit for AI-generated clinical statements against structured clinical records.
+2026-12-10T05:24:56Z,clavilux,0.3.0,Yueran Ma,MIT,5218484,A plugin-based agent harness for Python.
+2026-12-10T05:25:18Z,hecras-bmi,0.1.0,Northline Hydrology <info@northlinehydrology.com>,BSD-3-Clause,152122,"HEC-RAS unsteady flow through the Basic Model Interface (BMI 2.0), stepped through HEC-RAS's own restart files, in SI units"
+2026-12-10T05:26:02Z,vrsi-center,0.1.0a1,vRSI contributors,Apache-2.0,64769,"vRSI centre node: the metrics of many vRSI sub-nodes on one page, sent over TLS 1.3 with pinned certificates."
+2026-12-10T05:27:46Z,nyvofx,0.1.0,Santosh Kumar Sahu <sspect.santosh@gmail.com>,MIT,31027,"Daily exchange rates for any currency pair from 1988 to today, merged from free central-bank and open sources"
+2026-12-10T05:28:57Z,qrf,0.1.0,scottbea,MIT,12568,Move arbitrary files through QR codes
+2026-12-10T05:33:15Z,vrsi,0.1.0a1,vRSI contributors,Apache-2.0,1648917,"Visible and Verifiable Recursive Self-Improvement: a local, zero-dependency, tamper-evident and visual data flow for self-improving AI loops."
+2026-12-10T05:33:52Z,pycatgram,0.2.0,Ali VEX,MIT,253275,Python client library for Catroom: botapi (Cat Bot HTTP gateway) + userapi (catproto core)
+2026-12-10T05:35:41Z,opicalc,1.0.0,OpiCalc <opicalcsupport@gmail.com>,MIT,10033,"Official zero-dependency Python SDK for the OpiCalc Clinical & Drug API (drug monographs, interaction screening, clinical calculators, and guidelines)."
+2026-12-10T05:39:00Z,det-spine,0.9.1,Ivan Kachura <kachura1986@gmail.com>,MIT,496901,Deterministic harness for bounded tool-calling LLM agents
+2026-12-10T05:39:10Z,realtimefetch,0.1.0,,MIT,13100,Python client for Realtime Fetch: get the live contents of any public web page as clean markdown.
+2026-12-10T05:40:41Z,agent-run-debugger,0.1.0,Vaibhav Bansal,MIT,41580,"Record AI agent runs (Claude calls, tool calls, sub-agents) in Agent Run Debugger with one line of setup."
+2026-12-10T05:40:46Z,openclips-core,0.5.1,,MIT,26199070,"The core of the OpenClips platform: Accounts, Boards, Runs, and OpenClips Memory behind one table of tools."
+2026-12-10T05:41:12Z,estrellio-repo-launchers,0.1.0,,MIT,83024,Install and manage repository launchers for Bash and PowerShell
+2026-12-10T05:51:31Z,chain-executor,1.0.0,IQDUKE,Apache-2.0,33452,链式业务执行框架：把初始化、校验、处理、事务编排成一条可追踪、异常隔离的调用链
+2026-12-10T05:53:04Z,foreman-fastapi,0.1.0,Joe Gaudet <joe@joegaudet.com>,MIT,157612,"The FastAPI package of Foreman: the JSON:API on SQLAlchemy, the session events over SSE and WebSocket through Dovetail, and a policy hook."
+2026-12-10T05:53:35Z,soldado,0.5.0a1,Dhiraj Kumar,Apache-2.0,741719,"Turns AI platform, identity and interaction exports into a provenance-tracked graph of who and what uses AI, offline."
+2026-12-10T05:54:11Z,tmapx,0.2.0,John-Sebastian Eden,"MIT License Copyright (c) 2026 John-Sebastian Eden Permission is hereby granted, free of charge, to…",231081,tmapx: tblastx-inspired translated nucleotide alignment for divergent viral genomes via 6-frame amino acid space.
+2026-12-10T05:54:16Z,tixel,0.0.1,,MIT,7338005,"Python bindings for tixel-rs (client, datagram builder)."
+2026-12-10T05:55:02Z,heinzel-sm,0.2.0,,MIT,700567,"Watch Heinzel releases, the merge queue and CI runners through steuermaschine (sm), read only."
+2026-12-10T05:57:20Z,project-ook,0.1.0,Naveen Piedy,MIT,1028549,"Query, analyse and explore your reading from Goodreads, StoryGraph and Hardcover."
+2026-12-10T05:59:24Z,snipelint-rules-js,0.6.1,,MIT,1127487,"snipe's rules for JavaScript, and the core JavaScript rules on TypeScript, JSX and TSX (SR-RULE-PACKS)"
+2026-12-10T06:01:41Z,snipelint-rules-airflow,0.6.1,,MIT,15861,"snipe's rules for Apache Airflow code, from Ruff's `AIR` rules (Ruff 0.16.9); PyPI only (SR-RULE-PACKS)"
+2026-12-10T06:01:59Z,grok-bot-factory,0.2.2,,"MIT License Copyright (c) 2026 manikanta9176 Permission is hereby granted, free of charge, to any p…",27975,"Version, validate, compare, and package portable AI bot definitions."
+2026-12-10T06:03:01Z,pqcheckup,0.1.0,Post-Quantum Checkup authors,Apache-2.0,9359968,"Post-Quantum Checkup: post-quantum readiness checks for websites, SSH servers, certificates and code."
+2026-12-10T06:04:56Z,snipelint-rules-css,0.6.1,,MIT,174562,"snipe's rules for CSS, also run on HTML <style> elements and style attributes (SR-RULE-PACKS)"
+2026-12-10T06:06:22Z,strands-paymos,1.0.0,Paymos Labs <support@paymos.io>,MIT,107170,Paymos custodial stablecoin and XAUT crypto payment tools for the Strands Agents SDK
+2026-12-10T06:06:23Z,snipelint-rules-data,0.6.1,,MIT,106090,"snipe's rules for JSON, YAML, TOML and Markdown (SR-RULE-PACKS)"
+2026-12-10T06:06:24Z,dlt-paymos,1.0.0,Paymos Labs <support@paymos.io>,MIT,87506,"Official Paymos source for dlt (data load tool) — maintained by Paymos Labs and compatible with dlt and dlt-hub/verified-sources (invoices, payment channels, confirmed channel deposits, and opt-in tr…"
+2026-12-10T06:07:54Z,snipelint-rules-deps,0.6.1,,MIT,20614,"snipe's dependency rules: vulnerable packages and the version to move to, latest versions, licences, lockfiles in sync, monorepo version drift, runtime versions that agree (SR-RULE-PACKS)"
+2026-12-10T06:09:37Z,snipelint-rules-django,0.6.1,,MIT,13863,"snipe's rules for Django code, from flake8-django; PyPI only (SR-RULE-PACKS)"
+2026-12-10T06:10:10Z,agentic-wallet,1.2.2,,MIT,909327,Native Agentic Systems wallet with automatic ADA person/Space S3 capture and Rich queries
+2026-12-10T06:11:11Z,snipelint-rules-fastapi,0.6.1,,MIT,9957,"snipe's rules for FastAPI code, from Ruff's `FAST` rules (Ruff 0.16.9); PyPI only (SR-RULE-PACKS)"
+2026-12-10T06:11:30Z,boxfork-openenv,0.3.1,,Apache-2.0,82050,A provider of OpenEnv that runs each environment in a boxfork sandbox
+2026-12-10T06:13:01Z,snipelint-rules-html,0.6.1,,MIT,105718,snipe's rules for HTML (SR-RULE-PACKS)
+2026-12-10T06:14:24Z,snipelint-rules-numpy,0.6.1,,MIT,10945,"snipe's rules for NumPy code, from Ruff's `NPY` rules (Ruff 0.16.9); PyPI only (SR-RULE-PACKS)"
+2026-12-10T06:14:37Z,tixel-core,0.0.1,,MIT,343548,"Python bindings for tixel-rs-core (geometry, value types, error)."
+2026-12-10T06:14:39Z,tixel-emulator,0.0.1,,MIT,635877,"Python bindings for tixel-rs-emulator (emission recording, sound-field computation and the UDP emulator)."
+2026-12-10T06:14:41Z,tixel-modulation,0.0.1,,MIT,306260,"Python bindings for tixel-rs-modulation (sine, etc.)."
+2026-12-10T06:14:43Z,tixel-pattern,0.0.1,,MIT,330436,"Python bindings for tixel-rs-pattern (focus, etc.)."
+2026-12-10T06:15:47Z,snipelint-rules-pandas,0.6.1,,MIT,17087,"snipe's rules for pandas code, from pandas-vet; PyPI only (SR-RULE-PACKS)"
+2026-12-10T06:17:21Z,snipelint-rules-python,0.6.1,,MIT,921412,snipe's rules for Python; PyPI only (SR-RULE-PACKS)
+2026-12-10T06:18:32Z,annolint,0.1.0,Sagudelo01,MIT,101394,Audit labeled and annotated datasets for quality issues before you train on them.
