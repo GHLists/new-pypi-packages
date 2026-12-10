@@ -1,0 +1,48 @@
+created_at,package,version,author,license,size,summary
+2026-12-10T12:19:40Z,fontos,0.1.0,Neutriny,MIT,13482,"List installed font families, either via Tk or straight from font files' name tables."
+2026-12-10T12:19:49Z,sapic-up2webdav,0.1.0,staugur,Apache 2.0,31284,Save uploaded pictures on a WebDAV server.
+2026-12-10T12:20:12Z,vvz-sslca-client,0.1.1,,,72415,Typed client for the sslca public certificate and CRL service
+2026-12-10T12:22:41Z,knownfy-core-sdk,0.1.0,Knownfy LLC,MIT,86502,"Typed Python client for Knownfy Passport and Knownfy Core: onboarding, sensitive-action checks, AI-agent passports and monitoring across Latin America"
+2026-12-10T12:22:57Z,asefis,0.1.1,Asefeh Asemi,Apache-2.0,47514,"ASEFIS: Adaptive Sparse Evolutionary Fuzzy Inference System (QBE-ANFIS) with a complexity-penalized rule mask, scikit-learn compatible."
+2026-12-10T12:31:33Z,ath-conformance-suite,0.1.0,ATH Conformance Suite Contributors,MIT,23392,"End-to-end conformance test suite for Agent Trust Handshake (ATH) 1.0 gateways — discovery, nine-step handshake, scope intersection, token lifecycle. Pure stdlib. ATH 1.0 网关一致性测试套件。"
+2026-12-10T12:33:56Z,chemlean,0.1.0,,GPL-3.0-only,115253,"A simple, agent-friendly programming language to understand our world, specialized for chemistry, physics, and quantum mechanics"
+2026-12-10T12:34:02Z,klepsydra,0.1.0,Dimitrios Koutselis,Apache-2.0,19008,"Tracing, prompts, datasets and experiments for LangChain / LangGraph apps, backed by a Klepsydra server"
+2026-12-10T12:36:42Z,spidder,0.1.0a1,,MIT,2793516,"Build web UIs in pure Python. Compiled, surgical DOM, no virtual DOM."
+2026-12-10T12:37:54Z,bosskey-gold,0.1.0,bosskey-gold contributors,MIT,88219,终端黄金盯盘工具 — 按一下 b 键，金价秒变 Docker 编译日志
+2026-12-10T12:38:28Z,pboot-gateway,0.5.2,pboot-org,Copyright 2010 Pallets Copyright 2018 Sebastián Ramírez Copyright 2026 pboot-org Redistribution and…,101363,Build a reverse-proxy gateway for Pboot applications with a few lines of code.
+2026-12-10T12:38:34Z,edf-privacy-audit,1.2.0,Varun Bajpai,MIT,36324,"Zero-dependency privacy linter for EDF, EDF+, and BDF neurophysiology files (headers and TAL annotations)."
+2026-12-10T12:39:51Z,whiteseam,0.1.0,Whiteseam,MIT,17696,Python client for the Whiteseam API
+2026-12-10T12:40:48Z,gpdk,0.0.1,gdsfactory community <contact@gdsfactory.com>,,4674721,Generic PDK for gdsfactory
+2026-12-10T12:41:34Z,llmops-toolkit,0.1.0,Aditya,MIT,1217543,One-command monitoring and evaluation for LLM-powered Python backends.
+2026-12-10T12:45:04Z,dt-aubio,0.5.0a0,Paul Brossier,GPL-3.0-or-later,373682,a collection of tools for music analysis
+2026-12-10T12:45:47Z,trio-engine,0.10.0,,,3242204,The real-time inference engine for live intelligence
+2026-12-10T12:46:34Z,isora,0.1.0,just_grassy,MIT,2019764,"Python dependency resolution that does not stop at the error: a fast resolver that explains conflicts, repairs them with verified minimal changes, and runs incompatible versions side by side."
+2026-12-10T12:46:50Z,picovm,0.1.0,,Apache-2.0,416219,
+2026-12-10T12:48:24Z,tunnelholder,0.1.1,,GPL-3.0-or-later,346341,"Command-line tool to reach servers behind Cisco AnyConnect, Palo Alto GlobalProtect or Tailscale over SSH from a Mac or Linux workstation, with the VPNs running on a Linux holder."
+2026-12-10T12:49:29Z,first-python-package-urt,0.0.1,pokeum,MIT,5037,This package does amazing things.
+2026-12-10T12:49:54Z,atrium-client,0.12.0,atrium contributors,MIT,30781,"Python client for the atrium daemon — delegate work to coding agents (Claude Code, Codex, pi) over a Unix socket or HTTPS"
+2026-12-10T12:50:47Z,zipftrace,0.1.0,Strahinja Đorđević <strahinjadjordjevic2003@gmail.com>,MIT,6889658,"Deterministic Zipf request traces for load tests (k6, wrk, ...): CLI and Python API"
+2026-12-10T12:51:30Z,frontinfer,0.0.1a1,FrontInfer contributors,MIT,5480,High-performance primitives for frontier inference.
+2026-12-10T12:52:17Z,melodifyai-music-toolkit,0.2.0,Team pink,MIT AND Apache-2.0,371056,Audio transcription and MusicXML score generation for MelodifyAI
+2026-12-10T12:54:57Z,tracevet,0.1.0,Daniel Petro,MIT,68703,"Zero-dependency pre-flight trace linter, scrubber, harness ingester, and verifier qualification CLI for agent evals and fine-tuning."
+2026-12-10T12:55:01Z,enrolamiento,0.1.0,Enrolamiento,MIT,314954,"SDK oficial de la API de Enrolamiento para Python: certificación de emisores de DTE ante el SII, folios (CAF), certificados, empresas, portabilidad y respaldos, con errores tipados, reintentos según…"
+2026-12-10T12:58:16Z,mistralai-workflows-plugins-sequence,0.3.0,Mistral AI <support@mistral.ai>,Apache-2.0,64919,Durable sequence plugin for Mistral Workflows - keep long activity histories out of Temporal
+2026-12-10T13:03:47Z,tefq,0.0.1,,Apache-2.0,59976,The teaching engine for the book Trading Engines for Quants
+2026-12-10T13:07:32Z,orcfxapi-migrate,1.0.0,Orcina Ltd,MIT,42045,"Command-line tool that migrates OrcFxAPI Python scripts to the current API, replacing deprecated symbols with their current equivalents"
+2026-12-10T13:08:26Z,flexflux,0.1.0,"Cuun Koek <46785036+koekcuun@users.noreply.github.com>, Matthew Humphreys <mvdh7@users.noreply.gith…",,61395,Calculate water or tracer transports across transects
+2026-12-10T13:08:47Z,sudovm,0.0.1,sudovm,Apache-2.0,2535,Name reserved for the sudovm Python SDK. The first real release is coming.
+2026-12-10T13:10:50Z,pibrowser,0.1.0,pibrowser contributors,MIT,84053,Custom Chrome-fingerprinted HTTP/curl client with Luminati rotating proxy & embedded V8 JS/DOM mimicry
+2026-12-10T13:12:17Z,newsman-sdk,1.0.0,Newsman <info@newsman.com>,MIT,969771,"Python SDK for the NewsMAN API V2: email, SMS and WhatsApp marketing, transactional email, remarketing."
+2026-12-10T13:13:16Z,newsman-bridge-django,1.0.0,NewsMAN,MIT,47008,"NewsMAN for Django: email backend, configured client, webhook view, tracking script tag, management command."
+2026-12-10T13:13:22Z,newsman-bridge-flask,1.0.0,NewsMAN,MIT,19500,"NewsMAN for Flask: a configured client, transactional email, a webhook route, the tracking script in templates, the newsman command."
+2026-12-10T13:14:09Z,bcwizard,1.1.0,"Eno Paenurk, Renana Gershoni-Poranne",LGPL-3.0-or-later,134843,Calculate and visualize bond currents from NICS (NICS2BC) and NICS from bond currents (BC2NICS)
+2026-12-10T13:14:50Z,batou-stubs,2.8.2b1,,BSD-2-Clause,53629,Type stubs for batou
+2026-12-10T13:15:09Z,remige,0.1.0a2,Alessio Siciliano,MIT,132544,"A modular, lightweight Python framework: class-based dependency injection with autowiring and context-isolated scopes."
+2026-12-10T13:17:50Z,newsman-bridge-fastapi,1.0.0,NewsMAN,MIT,16144,"NewsMAN for FastAPI and Starlette: the async client as a dependency, a webhook route, transactional email in background tasks, the tracking script."
+2026-12-10T13:17:55Z,newsman-bridge-celery,1.0.0,NewsMAN,MIT,17986,"NewsMAN for Celery: tasks that import subscribers and sync orders in the background, and a rate limiter shared through Redis."
+2026-12-10T13:18:05Z,newsman-bridge-saleor,1.0.0,NewsMAN,MIT,47533,"NewsMAN for Saleor: webhook queries, signature check and mappers that turn Saleor's order and customer events into NewsMAN orders and subscribers."
+2026-12-10T13:18:47Z,pyams-gis-dev,3.0.1,Thierry Florac <tflorac@ulthar.net>,ZPL,522481,PyAMS GIS package - development build
+2026-12-10T13:18:58Z,fish-135m,0.0.1,,MIT,140247,"Train and evaluate small Arabic+English language models on one GPU, reproducibly"
+2026-12-10T13:19:01Z,ouinex-nt,0.2.0,Ouinex <desk@ouinex.com>,MIT,118884,Ouinex adapter for NautilusTrader
+2026-12-10T13:19:38Z,kmipkit,0.1.0,The KMIPKit contributors,Apache-2.0,22628566,"A KMIP 2.0, 2.1 and 3.0 client: every operation, over TLS or HTTPS, in TTLV, JSON or XML (the KMIPKit C library through ctypes)."
+2026-12-10T13:19:51Z,newsman-bridge-litestar,1.0.0,NewsMAN,MIT,16533,"NewsMAN for Litestar: a plugin that gives the async client and the mailer as dependencies, a webhook route, the tracking script."
