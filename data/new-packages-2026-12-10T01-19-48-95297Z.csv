@@ -1,0 +1,30 @@
+created_at,package,version,author,license,size,summary
+2026-12-10T00:06:49Z,astrodata-gemini,0.0.0a1,DRAGONS development team,BSD-3-Clause,487932,An astrodata plugin for Gemini Observatory instrument data.
+2026-12-10T00:27:01Z,deadwoodai,0.3.0,Nadeem Fareed,GPL-3.0-only,309845,"SAM, CNN, and GIS geometric refinement for automated coarse woody debris mapping from UAS imagery."
+2026-12-10T00:31:54Z,signentropy,0.1.0,Mirvum Research,Apache-2.0,39157,Sign Entropy tools for stable and explainable machine learning
+2026-12-10T00:35:59Z,certifieddata-verify,0.3.3,Certified Data LLC,MIT,33401,"Verify CertifiedData certificates, Certified Dataset Records (CDR v1) and Croissant files that carry one. Offline, RFC 8785 + Ed25519."
+2026-12-10T00:39:56Z,askyourdata,0.1.0b1,,Apache-2.0,76254,"Cliente oficial de Python para la API de AskYourData, con streaming SSE tipado."
+2026-12-10T00:45:28Z,aion-fast-grid,0.2.5,,,64109,"A read-only Dash grid with virtual scrolling, calculated columns, and pivot reports"
+2026-12-10T00:46:36Z,qualitykit,0.1.1,Omar Koryakin,MIT,23138,"Small, tested functions for quality engineering: Cpk, control charts, Gage R&R, uncertainty budgets, OEE, FMEA."
+2026-12-10T00:48:00Z,meditation-eeg-kit,0.1.0,,MIT,29506,"Audited, explainable EEG tables for OpenNeuro ds001787"
+2026-12-10T00:48:45Z,dicaros,0.2.0,"Michael Lind Severinsen, Jacky Li",MIT,74388,Ancestral shape reconstruction on phylogenies via DICAROS LDDMM landmark dynamics
+2026-12-10T00:56:30Z,models-dataset-cleanser,0.1.0,Junaid Ali,MIT,1914158,Model cleansing tools for model-driven engineering datasets.
+2026-12-10T00:57:14Z,lugos-models,0.1.0,Jonathan Mercier and the lugos contributors,CECILL-C,63208,"Model resilience and prompts: fall back, route, cache and rate-limit model calls, and cache a prompt source."
+2026-12-10T00:57:18Z,lugos-otel,0.1.0,Jonathan Mercier and the lugos contributors,CECILL-C,70514,"Spans and metrics of the GenAI semantic conventions for agent runs, through the caller's tracer and meter."
+2026-12-10T00:57:22Z,lugos-rag,0.1.0,Jonathan Mercier and the lugos contributors,CECILL-C,66532,"Retrieval with a mandatory filter, abstention and grounded citations; Markdown chunking and indexing."
+2026-12-10T00:57:53Z,vibecheck-scanner,0.1.0,,,202487,"Vibe-coding safety scanner: signals with evidence, not verdicts."
+2026-12-10T00:58:29Z,notebookpilot,0.1.1,NotebookPilot contributors,MIT,120095,"Context-aware notebook coding with a private, authenticated Codex server"
+2026-12-10T00:58:42Z,aegisx.ext.ldap,0.1.0,Cochise Ruhulessin,,1721,Lightweight Directory Access Protocol (LDAP)
+2026-12-10T01:01:49Z,clonebook,0.1.0,clonebook contributors,MIT,95665,Track GitHub repositories you have downloaded.
+2026-12-10T01:01:58Z,lconrg-uk,2026.12.10,Ross Robert Walter Moffat,MIT,45971,Levelised cost of energy calculator
+2026-12-10T01:06:15Z,chenliu,0.1.0,Varun R. Chennamadhava,GPL-2.0-only,1760280,"Automatic outlier detection in time series with the Chen-Liu (1993) procedure, validated against R's tsoutliers."
+2026-12-10T01:07:14Z,vapoursynth-paddedcell,0.1.0,Vodes <vodes.imp@gmail.com>,MPL-2.0,411399,VapourSynth plugin for single-pass padding/muxing and zero-GIL frame routing in multi-rescale pipelines.
+2026-12-10T01:07:20Z,agentrelay-coordinator,0.2.0b1,,MIT,199877,"Local, provider-independent coordination for coding assistants"
+2026-12-10T01:08:54Z,de-slop-ai,0.7.3,Timur Isachenko,MIT,40523,"Deterministic AI-slop pre-flagger for the de-slop skill — zero dependencies, stdlib only."
+2026-12-10T01:09:01Z,postsyncer,1.0.0,,MIT,17054,"Official Python SDK for the PostSyncer Unified Social Media API (14 networks, headless OAuth connect links, multi-tenant workspaces, webhooks)."
+2026-12-10T01:09:37Z,pintaildb,0.1.0,,MIT,239414763,PintailDB: an in-process analytical SQL database
+2026-12-10T01:10:39Z,jipaas-cli,0.2.0,,MIT,70286,"JIPaaS (HZERO Interface) CLI and local STDIO MCP server for API registration, auth binding, release and diagnostics."
+2026-12-10T01:12:02Z,pingthings,0.1.0,Justin Gilmer,,2477,PingThings api
+2026-12-10T01:14:18Z,lange-mesh,0.0.1,,Apache-2.0,46331,Python reference implementation of the Lange Labs Mesh protocol.
+2026-12-10T01:15:40Z,glyco-mcp,0.4.1,Stephane Baribeau,Apache-2.0,85450,Serveur MCP pour analyser des données de glycémie avec l'IA
+2026-12-10T01:17:07Z,governed-ontology,0.1.0,workdd,Apache-2.0,144679,"Build Apache AGE graphs from relational sources with inherited permissions, row-level security, point-in-time queries and governed ontology versions."
