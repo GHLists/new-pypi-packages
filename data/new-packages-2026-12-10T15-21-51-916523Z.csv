@@ -1,0 +1,48 @@
+created_at,package,version,author,license,size,summary
+2026-12-10T14:20:20Z,datashader-bokeh,0.1.0,Philipp Rudiger,BSD-3-Clause,1732595,"A Bokeh renderer that aggregates and shades millions of points in the browser with datashader-js (WebGPU, CPU fallback)."
+2026-12-10T14:23:02Z,slashinfra,0.0.0,SlashInfra,Apache-2.0,2166,The SlashInfra SDK for Python (name reserved; the first release is coming).
+2026-12-10T14:25:55Z,joinco,0.1.1,,MIT,152862,Terminal client for Coco
+2026-12-10T14:28:40Z,testproctor,0.0.1,,Apache-2.0,3623,Catch your coding agent cheating on tests.
+2026-12-10T14:34:33Z,brapai,0.1.0,,Apache-2.0,160545,"Reliability and safety layer for AI agents: durable memory, crash-safe resume, and a guard for risky actions."
+2026-12-10T14:36:10Z,pytrends-apify,0.1.0,AutomationNation,MIT,17808,"Drop-in replacement for pytrends: Google Trends data without 429 errors, from a hosted API."
+2026-12-10T14:36:10Z,youtube-search-cloud,0.1.0,AutomationNation,MIT,17035,"Drop-in replacement for youtube-search-python (youtubesearchpython), which fails with httpx 0.28: VideosSearch, CustomSearch, Video and Playlist that work again."
+2026-12-10T14:36:16Z,googlesearch-cloud,0.1.0,AutomationNation,MIT,12470,"Drop-in replacement for googlesearch-python's search(): Google results that keep working (no empty results, no 429s)."
+2026-12-10T14:37:20Z,fast-flights-cloud,0.1.0,AutomationNation,MIT,14336,"fast-flights integration that doesn't get blocked: same get_flights() and Flights objects, fetched by a hosted Google Flights API."
+2026-12-10T14:37:20Z,jobspy-google,1.0.0,AutomationNation,MIT,15109,"JobSpy's scrape_jobs with a working Google Jobs source: same arguments and DataFrame, site_name='google' returns jobs again."
+2026-12-10T14:37:20Z,youtube-transcript-apify,0.1.0,AutomationNation,MIT,16861,Drop-in replacement for youtube-transcript-api that works from cloud servers: no RequestBlocked or IpBlocked.
+2026-12-10T14:38:32Z,palimpsesto-scan,0.1.0,Antonio Payá,Apache-2.0,362645,"Prompt injection detector for documents: scientific manuscripts, tenders, CVs and anything else an LLM is asked to read."
+2026-12-10T14:41:01Z,signal-lab-mcp,0.1.0,Quantum Data Technologies,MIT,1634014,"Search and filter the Signal Lab catalog of free data sources from Python, offline or live."
+2026-12-10T14:41:06Z,hiveio-test-tools,1.28.10rc1,Piotr Batko,,377929,Tools for testing hive software
+2026-12-10T14:41:23Z,agency-commons,0.3.0,Gary Garcia <garciacionet-alt@users.noreply.github.com>,MIT,764684,"An OpenAI-compatible gateway across local and cloud AI, with a control panel, cross-agent reservations, and a governed pool of agency."
+2026-12-10T14:41:41Z,br-extract-eval,0.1.0,Mateus Freitas,Apache-2.0,280233,Avaliação campo a campo de extração estruturada em documentos brasileiros.
+2026-12-10T14:42:31Z,agency-commons-memory,0.0.1,T54 Labs,MIT,4080,Reserved: the Agency Memory distribution of Agency Commons - a pluggable memory backend with Engraphis as the reference adapter.
+2026-12-10T14:44:30Z,pylmflow,0.4.0,laomou <rui.mou@foxmail.com>,Apache-2.0,14931641,数据流图计算框架:Rust 引擎 + C ABI + C++/Python 算子
+2026-12-10T14:44:33Z,hegemony-secret-doppler,0.9.0,,AGPL-3.0-or-later,59804,Doppler secret backend plugin for Hegemony
+2026-12-10T14:45:07Z,Mega.pyFork,2.1.0,LISA-KOREA,Apache-2.0,55013,Python library and CLI for the Mega.nz API (fork of mega.py)
+2026-12-10T14:45:27Z,objectexplorer,1.0.12,Knock Data AB,MIT,16883,"Read, parse and render any file ObjectExplorer opens: tables as Arrow, documents as data, pages as HTML, pictures as PNG"
+2026-12-10T14:46:39Z,dnastack,0.0.1,,,640,Security research placeholder - legitimate package is dnastack-client-library
+2026-12-10T14:48:17Z,docmt-eval,0.1.1,Jörg Tiedemann <tiedeman@gmail.com>,MIT,53344,"Evaluate document- and paragraph-level machine translation with sentence-level metrics (BLEU, chrF, TER, COMET) after automatic sentence alignment"
+2026-12-10T14:49:12Z,cascada,3.0.4,Rene,BSD-3-Clause,356724,"Cached Atmospheric Subsets from Copernicus And ECMWF Data Archives – Fetch atmospheric variables (CAMS, ERA5, IFS, AIFS) at arbitrary lat/lon points and times with a two-level (memory + disk) LRU cac…"
+2026-12-10T14:50:57Z,juvix,0.1.1,,,2199,"Core execution kernel with circuit breaker, token budget, and human-in-the-loop guardrails"
+2026-12-10T14:52:13Z,bluewolflabs,0.1.0,Blue Wolf Labs <support@bluewolflabs.ai>,MIT,11139,"Read PDFs, scans and phone photos into Markdown, tables and formulas with the Blue Wolf Labs API."
+2026-12-10T14:52:55Z,silentdrift,0.2.1,Collins Nyatundo Nyagaka <cnyagakan@gmail.com>,MIT,65815,Pre-ingestion Financial & ML Data-Integrity Firewall and Cross-Engine Silent-Corruption Chaos Benchmark
+2026-12-10T14:53:38Z,contribeross,0.1.0,Ramona C. Truta,Apache-2.0,812560,"Embedded graph preflight for open-source contributors and AI coding agents, powered by Relate by Neo4j"
+2026-12-10T14:54:04Z,sigaba,0.1,max0830,MIT,36139,"Thin wrapper for AES, RSA, HMAC, hashes, and a configurable Base64"
+2026-12-10T14:55:18Z,demand-response-simulator,0.2.0,The drsimulator contributors,Apache-2.0,263090,Microsimulation of residential demand response programs
+2026-12-10T14:56:03Z,cn-reader,0.2.0,yztutu,MIT,55682,"Read the Chinese internet from your AI assistant: X, Weibo, Bilibili, Tieba, Zhihu, V2EX, Baidu and Toutiao — no login, no API keys. CLI + MCP server + agent skills."
+2026-12-10T14:56:05Z,composetk,0.1.0,Sumit Singh <summitx1singh@gmail.com>,MIT,10473,A Jetpack Compose-inspired declarative UI library for Python Tkinter.
+2026-12-10T14:57:15Z,diagramedges,0.1.0,"""Jon R. Fox"" <jon.fox@drfox.com>",EPL-2.0,155516,"Automatic graph layout in pure Python: a literate port of ELK's layered algorithm, with Brandes-Közen crossing reduction"
+2026-12-10T14:59:12Z,baid-sdk,0.1.0,Froth Labs,Apache-2.0,121896,"Python SDK for BAiD: fast, safe shared memory for teams of AI agents."
+2026-12-10T15:00:13Z,specbreak,0.1.1,David Engelmann,MIT OR Apache-2.0,3584608,"A jailbreak for formal specifications: pay a rival model to ship a wrong Rust program with a genuine kernel-checked proof, and price the break."
+2026-12-10T15:03:49Z,cogled-memcore,0.1.0,,,17605,"Shared retrieval contract for cognitive-ledger and yaams: result schema, RRF fusion, cross-encoder reranking, trust verdicts. Stdlib-only."
+2026-12-10T15:06:17Z,smolvec,0.0.1,,Apache-2.0,10610,SmolVec is coming soon.
+2026-12-10T15:07:30Z,savvy-dash-frame,0.1.2,Körber Pharma Austria GmbH,MIT,216783,"Flask hosting, Savvy authentication, and shared components for Dash apps"
+2026-12-10T15:09:20Z,piko-piko,0.0.1,Jasper Zschiegner,MIT,43143,A small dataframe library for CPython and Monty
+2026-12-10T15:09:44Z,allbox,0.1.0,Aeon Inc,MIT,380998,"One safe CLI and library for many cloud sandbox providers: owner labels, TTL auto-delete, cost caps, network modes."
+2026-12-10T15:10:31Z,glazer,1.4.0,Serge Aleynikov,MIT,2748045,"JSON decoder, encoder, reformatter and JSON Schema validator, from glazer's C++ core."
+2026-12-10T15:11:31Z,django-squash-ng,0.0.16,Javier Buzzi <buzzi.javier@gmail.com>,MIT,48301,A migration squasher that doesn't care how Humpty Dumpty was put together.
+2026-12-10T15:15:52Z,research-run-ledger,0.1.0,Feng Lin,GPL-3.0-or-later,934544,"Record what ran on a research computing site, where it ran, what evidence supports the outcome, and which outputs still need collecting."
+2026-12-10T15:17:34Z,mt5-ecn-audit,1.0.0,AIPID,MIT,14555,"Zero-dependency CLI to audit MT5 Strategy Tester HTML reports for $0 commission bias, $7-$8/lot ECN drag, Martingale lot ratios, and Ex-Top-5 dependency."
+2026-12-10T15:17:37Z,dsr-overfitting-check,1.0.0,AIPID,MIT,18842,"Zero-dependency CLI to audit closed-trade CSV backtest logs for overfitting using Deflated Sharpe Ratio (DSR), t-stat, Ex-Top-5, and deterministic bootstrap."
+2026-12-10T15:17:40Z,mt5-fifo-tax-check,1.0.0,AIPID,MIT,12206,"Zero-dependency Python Decimal CLI for chronological FIFO trade matching, pro-rata fee splitting, and 0.00 balance reconciliation."
+2026-12-10T15:19:57Z,glowfin,0.2.0,Sumanth D,MIT,5898887,"A local-first RAG engine that answers questions about any repository, grounded exclusively in the checked-out code with verifiable file:line citations."
