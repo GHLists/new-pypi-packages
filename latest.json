@@ -1,34 +1,34 @@
 {
   "list": {
-    "count": 50,
-    "from": "2026-12-10T10:18:38.283177Z",
-    "path": "data/new-packages-2026-12-10T11-21-56-467957Z.csv",
-    "to": "2026-12-10T11:21:56.467957Z"
+    "count": 43,
+    "from": "2026-12-10T11:21:56.467957Z",
+    "path": "data/new-packages-2026-12-10T12-19-27-08833Z.csv",
+    "to": "2026-12-10T12:19:27.08833Z"
   },
   "pending": [
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-10T10:42:29Z",
       "package": "elisity",
       "since": "2026-12-10T10:18:38.283177Z",
       "version": null
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-10T10:44:21Z",
       "package": "mlipextractor",
       "since": "2026-12-10T10:18:38.283177Z",
       "version": "0.1.0"
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-10T10:45:17Z",
       "package": "tryll",
       "since": "2026-12-10T10:18:38.283177Z",
       "version": null
     }
   ],
-  "serial": 44888422,
+  "serial": 44890479,
   "source_truncated": false,
-  "window": "2026-12-10T11:21:56.467957Z"
+  "window": "2026-12-10T12:19:27.08833Z"
 }

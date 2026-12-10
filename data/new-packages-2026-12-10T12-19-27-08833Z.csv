@@ -1,0 +1,44 @@
+created_at,package,version,author,license,size,summary
+2026-12-10T11:22:08Z,mandeltour,0.1.1,Pascal Thomet,MIT,7054379,"A guided tour of the Mandelbrot set, down to a zoom of 10^28, with a story at each view."
+2026-12-10T11:23:13Z,ai-access-wrapper,0.1.0,Cuile <i@cuile.com>,MIT,14437,"An async wrapper for OpenAI-compatible LLM APIs with automatic retry, model failover and dual Responses/Chat Completions support."
+2026-12-10T11:23:23Z,clai-reopen,0.6.1,Mikhail Shcherbakov <scherbakov.mike@gmail.com>,MIT,800264,"Restore the AI coding CLI sessions (Claude Code, OpenAI Codex, Google Antigravity) that were open before a restart, on Windows, WSL, Linux and macOS."
+2026-12-10T11:23:40Z,mip-analysis-client,0.3.1,Konstantinos Filippopolitis,MIT,172935,Python client for MIP federated analysis through platform-backend
+2026-12-10T11:24:08Z,ent-appointment-checklist,1.0.0,,MIT,7224,Bilingual English/Urdu ENT appointment preparation checklist data for clinic websites and patient-information tools. No diagnosis or treatment advice.
+2026-12-10T11:25:51Z,ElasticEmailInbox,1.0.0,Elastic Email,MIT,426512,Elastic Email Inbox API
+2026-12-10T11:26:54Z,compas-ghpython,3.0.0,COMPAS Association,"MIT License Copyright (c) 2017-2026 COMPAS Association Permission is hereby granted, free of charge…",749819,Grasshopper integration for the COMPAS framework
+2026-12-10T11:29:47Z,pboot-lock,0.1.0,pboot-org,Copyright 2010 Pallets Copyright 2018 Sebastián Ramírez Copyright 2026 pboot-org Redistribution and…,29898,"Distributed locks with lease renewal and fencing tokens, plus a snowflake ID generator, for Pboot services."
+2026-12-10T11:30:05Z,jesse-ouinex,0.2.0,Ouinex <desk@ouinex.com>,MIT,27702,Ouinex market data for Jesse backtests
+2026-12-10T11:31:36Z,bioimage-annotation-schema,0.1.0,Maarten Paul,CC-BY-4.0,153820,"Bioimage Annotation Schema: FAIR metadata for image annotations used to train AI models (LinkML, JSON Schema, Pydantic)."
+2026-12-10T11:33:44Z,mentiloop,0.1.0,MentiLoop Authors,Apache-2.0,81141786,"Persistent, cross-device autonomous coding agent with SQLite control plane, KV-cache two-stage compaction, and 50k-file repo intelligence"
+2026-12-10T11:36:03Z,minimindslab-ordered-dict-diff,0.1.0,MiniMindsLab,MIT,7343,"Deterministically compare two Python dicts while preserving insertion-order awareness and report added, removed, and value-changed keys in order-sensitive output."
+2026-12-10T11:36:29Z,cageflow,1.1.1,Boris Gans <borisgans418@gmail.com>,MIT,1250879,Scientific contracts for computational protein cage design
+2026-12-10T11:39:19Z,mcp4cm,2026.12.0,Junaid Ali,MIT,1913791,Model cleansing tools for model-driven engineering datasets.
+2026-12-10T11:42:06Z,calculica-clinical-formulas,1.0.0,Calculica <support@calculica.com>,MIT,11600,"Zero-dependency Python & JavaScript implementations of standard clinical, hematology, oncology, and pediatric dosing formulas."
+2026-12-10T11:43:03Z,piktime,0.1.0,PikTime Systems,MIT,30611,Python API for PikTime devices
+2026-12-10T11:45:53Z,kotp-sdk,0.2.0,,"MIT License Copyright (c) 2026 1990Company Permission is hereby granted, free of charge, to any per…",97577,K-OTP server SDK
+2026-12-10T11:48:01Z,toolclash,0.1.0,,MIT,60339,"Find API operations and tools an AI agent will confuse, and rewrite their descriptions so it stops confusing them."
+2026-12-10T11:51:07Z,test-analytics-cli,0.1.0,,MIT,56823,"CLI test-analytics : dépôt de rapports vers Test Analytics Platform, plugin pytest et listener Robot Framework du mode live"
+2026-12-10T11:52:50Z,pybacklaue,0.4.0,Riki Kobayashi,MIT,99729,Simulate back-reflection Laue patterns (spot positions and intensities) and overlay them on measured images
+2026-12-10T11:55:11Z,funpay-sdk,0.1.0,Irr1323,MIT,133150,Modern strictly-typed async Python SDK for FunPay
+2026-12-10T11:55:48Z,credentials-one,1.0.7,"""Credentials.one"" <packages@credentials.one>",Apache-2.0,28019,Official Python SDK for Credentials.one zero-knowledge vault (/api/v1)
+2026-12-10T11:56:29Z,calculica-geometry-frustum,1.0.0,Calculica <support@calculica.com>,MIT,10153,"Zero-dependency Python & JavaScript implementations of frustum geometry (truncated pyramid & cone), Law of Sines SSA ambiguous solver, semicircle, and right-triangle formulas."
+2026-12-10T11:57:31Z,argonmesh-mcp-guard,1.0.0,Khoa Phan,MIT,404141,"Zero-dependency security scanner, GitHub Action & Agent Skill for Claude Code, Cursor & MCP servers — catch leaked keys, npx -y rug-pulls & prompt injection offline in <50ms, plus NIST FIPS 205 SLH-D…"
+2026-12-10T11:58:23Z,conway-python,0.0.1,,,1651,Conway's Python package. Placeholder release that holds the name.
+2026-12-10T12:00:08Z,estrellio-serial-io,0.1.0,,MIT,10025,Local and SSH serial byte sessions
+2026-12-10T12:00:16Z,estrellio-md2ppt,0.1.0,,MIT,19436,Parse Markdown slides and generate and assemble PowerPoint presentations
+2026-12-10T12:01:27Z,shopee-skynet-discount-archive-retry-single-job-pilot,0.0.0,sc,BSD License,2899,A small example package
+2026-12-10T12:04:05Z,developer-tags,0.1.0,Kaan,MIT,42308,Plays a hyped spoken producer tag with your name on every git push.
+2026-12-10T12:05:02Z,capsule-evidencebook,0.1.0,Action State Group,Apache-2.0 AND BSD-3-Clause,94714,"An evidence book over a Checkpointed Local Log, and the evidence request interaction (draft-mih-agent-evidence-request-00, profiles evidence-interop/0 and evidence-interop/1) on both sides of it."
+2026-12-10T12:05:02Z,pboot-telemetry,0.1.0,pboot-org,Copyright 2010 Pallets Copyright 2018 Sebastián Ramírez Copyright 2026 pboot-org Redistribution and…,40700,"Structured JSON logs, Prometheus metrics and W3C trace context for Pboot services."
+2026-12-10T12:07:03Z,yogan-toolz-mcp,0.1.1,Malan Amirtha Yogan,MIT,209532,"MCP server with 50 local PDF, image, video and audio tools from YOGAN-Toolz for Claude, Cursor, VS Code and AI agents."
+2026-12-10T12:09:07Z,sbcore,0.0.1,Ashley P. Ng,MIT,1859,"Shared call-table schema, coordinate convention, junction geometry and target motifs for transposon insertion screens (part of sbtools)"
+2026-12-10T12:09:08Z,sbcis,0.0.1,Ashley P. Ng,MIT,1832,Common insertion sites and gene-level burden with a motif-matched null (part of sbtools)
+2026-12-10T12:09:08Z,sbscreen,0.0.1,Ashley P. Ng,MIT,1880,"Map transposon insertions from FASTQ/SAM: trim, call, filter, construct masks (part of sbtools)"
+2026-12-10T12:09:29Z,datashader-rs,0.1.0,,BSD-3-Clause,18413515,"Fast datashader-compatible 2D point aggregation in Rust, with a GPU backend on wgpu (Vulkan, Metal, DX12)"
+2026-12-10T12:12:32Z,covtest,0.1.0,Diego Rodriguez Losada <diegor@jfrog.com>,Apache-2.0,72031,Coverage-guided test selection for pytest
+2026-12-10T12:12:45Z,sapic-site-extra,0.1.0,staugur,,25444,"Sponsor dock with images, QR codes, friend links and a thanks list for sapic."
+2026-12-10T12:13:42Z,zotwise,0.1.0,,,2903263,Research second brain: extraction JSONs to Obsidian paper notes and concept hubs
+2026-12-10T12:16:27Z,earth-observation-mcp,0.1.0,,MIT,28884,MCP connector for Earth Observation.
+2026-12-10T12:16:31Z,global-law-connector,0.1.0,,MIT,23108,MCP connector for Global Law Connector.
+2026-12-10T12:16:34Z,wildfire-firms-mcp,0.1.0,,MIT,36287,MCP connector for the NASA FIRMS wildfire feeds: hotspot detections and incident perimeters.
+2026-12-10T12:16:58Z,sapic-webimg,0.1.0,staugur,,35585,Fetch images from a web page and upload them into sapic.
