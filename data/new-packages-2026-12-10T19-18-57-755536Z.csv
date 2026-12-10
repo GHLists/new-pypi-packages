@@ -1,0 +1,48 @@
+created_at,package,version,author,license,size,summary
+2026-12-10T18:20:28Z,mallard-gui,0.1.0,Matthew Bonanni,Apache-2.0,2094787,"A graphical front end for the Mallard compressible-flow solver: case setup, runs and monitoring"
+2026-12-10T18:22:05Z,botcage,0.1.1,Woq <hello@woq.si>,MIT,243978,"A batting cage for tool-calling chatbots: test your prompt and tool schemas against fake tools that remember, and fail CI on what changed."
+2026-12-10T18:23:19Z,kimi-search,0.1.0,,"MIT License Copyright (c) 2026 kimizuka Permission is hereby granted, free of charge, to any person…",49193,Fast asynchronous YouTube search library.
+2026-12-10T18:23:20Z,synthcheck,0.1.0,Hari Dahal,,13962,"Compare synthetic and real categorical data against a real-vs-real baseline: radar plot, bar plot and comparison table."
+2026-12-10T18:23:42Z,euroleague-live-stats,0.1.0,,,13868,Read-only EuroLeague Media Game Center client
+2026-12-10T18:25:17Z,ovos-skill-health-teacher,0.1.0,emkay-voice,Apache-2.0,1270871,"Not yet reviewed by a health professional. Hygiene, germs, illness and medicine by voice: a hand washing buddy, coughs and sneezes, how illnesses spread, vaccines, medicine only from a grown-up – nev…"
+2026-12-10T18:26:06Z,leads-atlas,0.1.0,Curtis Brinker <cjbrin@sandia.gov>,,4307627,Tools for LEADS datasets
+2026-12-10T18:27:10Z,aiseki,0.1.0,Edoardo Federici,Apache-2.0,132097,"Queue GPU jobs on a shared machine and run as many at once as fit in GPU memory. No daemon, no root."
+2026-12-10T18:28:31Z,mindmesh-bci,0.1.0,BoogerCheeseOnRye,MIT,95529,"On-device brain-computer interface stack: encode, decode, compress, route and seal brain recordings"
+2026-12-10T18:28:32Z,repowise-postgres,0.1.0,,AGPL-3.0-or-later,34544,Production statement statistics from Postgres pg_stat_statements as repowise evidence.
+2026-12-10T18:28:35Z,repowise-sentry,0.1.0,,AGPL-3.0-or-later,82041,"Production errors from Sentry as repowise evidence: which function raises each one, which route it breaks, which tests cover it."
+2026-12-10T18:28:56Z,buildpulse-sandbox,0.1.0,,MIT,34188,"Python SDK for BuildPulse agent sandboxes: private Linux microVMs for AI agents, created in under a second."
+2026-12-10T18:35:09Z,campfire-layout,1.0.0,CAMPFIRE Team,MIT,58271,"The single authority for the CAMPFIRE directory/key contract (paths, storage keys, key↔path bijection, tree lifecycle)."
+2026-12-10T18:35:09Z,campfire-pipeline,1.0.6,CAMPFIRE Team,MIT,35924048,"cfpipe: JWST NIRSpec MSA and NIRCam/MIRI imaging reduction, from the CAMPFIRE archive"
+2026-12-10T18:35:16Z,frit-native-dolphin,0.0.1,"""Austin S. Hemmelgarn"" <austin@netdata.cloud>",GPL-3.0-or-later AND MITNFA AND MIT,1280766,Ferroin's ROM Indexing Tool (native helpers for Dolphin disc image formats)
+2026-12-10T18:35:20Z,frit-native-ecm,0.0.1,"""Austin S. Hemmelgarn"" <austin@netdata.cloud>",GPL-3.0-or-later AND MIT,1223283,Ferroin's ROM Indexing Tool (native decoder for ECM disc images)
+2026-12-10T18:35:24Z,frit-native-lhasa,0.0.1,"""Austin S. Hemmelgarn"" <austin@netdata.cloud>",ISC,322133,Ferroin's ROM Indexing Tool (native lhasa bindings)
+2026-12-10T18:35:27Z,frit-native-struct,0.0.1,"""Austin S. Hemmelgarn"" <austin@netdata.cloud>",GPL-3.0-or-later AND MIT,1162012,Ferroin's ROM Indexing Tool (native binary structure codecs)
+2026-12-10T18:35:48Z,campfire-jwst,1.0.0,CAMPFIRE Team,MIT,1657240,"Python client and deployment tools for CAMPFIRE — COSMOS Archive of Multi-Program, multi-Field, multi-Instrument Reductions & Extractions"
+2026-12-10T18:37:04Z,pandagesture,0.1.0,,AGPL-3.0-or-later,1673693,"PANDA: a local browser workbench for finding, reviewing and exporting hand gestures in synchronized videos"
+2026-12-10T18:37:04Z,xtr-security-webauthn,7.8.0,Xterr,MIT,512738,"Passkeys and security keys for xtr security: the WebAuthn registration and sign-in ceremonies, a passkey authenticator for firewalls, and the stores its credentials are kept in."
+2026-12-10T18:37:16Z,xtr-security-two-factor,7.8.0,Xterr,MIT,846065,"A second sign-in step for xtr security: after the first factor, a code from an authenticator app or sent by email, a backup code or a trusted device."
+2026-12-10T18:40:23Z,columbug,0.1.0,Woq <hello@woq.si>,MIT,342248,"See what your MCP server actually did to files and data, under real models and misbehaving hosts."
+2026-12-10T18:43:28Z,ykman-tui,0.1.0,Johannes Maron <johannes@maron.family>,,80571,YubiKey management TUI built with Textual.
+2026-12-10T18:45:38Z,hashhound-ai,1.0.2,,MIT,3479119,"Hybrid neural and forensics identifier for hashes, KDFs, auth tickets, and secrets."
+2026-12-10T18:47:19Z,pytilpack2,1.56.1,"""aki."" <aki@tqzh.tk>",MIT,653880,Python Utility Pack
+2026-12-10T18:47:38Z,llmfuse-chunker,0.1.0,Aaryan Bairagi,MIT,35628,"Topic-aware chunking for RAG: an LLM decides which sentences belong together, with llmfuse retries and failover."
+2026-12-10T18:50:44Z,micsi-pet,0.0.1,MICSI,,2883,"Name reserved by MICSI: MICSI-PET is distributed from apps.micsi.co, not PyPI"
+2026-12-10T18:50:45Z,rmt-mercure,0.0.1,MICSI,,2945,"Name reserved by MICSI: MICSI RMT is distributed from apps.micsi.co, not PyPI"
+2026-12-10T18:52:10Z,hindfix,0.0.1,,,3184,Turn your repo's own bug-fix history into a benchmark for coding agents. Coming soon.
+2026-12-10T18:52:16Z,onnx-flatbuffers,0.1.0,ONNX Contributors <onnx-technical-discuss@lists.lfaidata.foundation>,Apache-2.0,57293,Flatbuffers schema and Python bindings for ONNX
+2026-12-10T18:52:35Z,llm-werkstatt,0.0.0a0,Steffen Gröhl,,2015,Placeholder: reserved name for the future LLM Werkstatt suite meta package. Not functional yet.
+2026-12-10T18:52:36Z,llm-werkstatt-symsight,0.0.0a0,Steffen Gröhl,,2438,Placeholder: reserved name for the upcoming LLM Werkstatt symsight package. Not functional yet.
+2026-12-10T18:52:37Z,llm-werkstatt-phaseloop,0.0.0a0,Steffen Gröhl,,2451,Placeholder: reserved name for the upcoming LLM Werkstatt phaseloop package. Not functional yet.
+2026-12-10T18:52:39Z,llm-werkstatt-sluice,0.0.0a0,Steffen Gröhl,,2419,Placeholder: reserved name for the upcoming LLM Werkstatt sluice package. Not functional yet.
+2026-12-10T18:59:37Z,aa-corptools-dc,2.0.0,Geuthur <devgeuthur@gmail.com>,"GNU GENERAL PUBLIC LICENSE Version 3, 29 June 2007 Copyright (C) 2007 Free Software Foundation, Inc…",3196658,Doctrine Checker Addon module for Corp Tools
+2026-12-10T19:00:02Z,aa-onboarding,0.1.0,Geuthur <devgeuthur@gmail.com>,"GNU GENERAL PUBLIC LICENSE Version 3, 29 June 2007 Copyright (C) 2007 Free Software Foundation, Inc…",18571623,Here is your description
+2026-12-10T19:03:42Z,eva-vault,0.1.0rc1,Dr. Ralph Clayton,Apache-2.0,16715,Experimental EVA-GALAXY VAULT encrypted archive engine adapter
+2026-12-10T19:04:02Z,text-detect-parse,0.2.0,Ryan Hausen <ryan.hausen@gmail.com>,,232067,"Parse DOCX, PDF, and TXT documents into ordered blocks for LLM pipelines"
+2026-12-10T19:05:34Z,palsparserpy,0.0.2,David Sagan <david.sagan@gmail.com>,GPL-2.0-only,20367797,Python interface for Particle Accelerator Language Standard (PALS) files
+2026-12-10T19:06:13Z,eds-pseudo,1.0.0b1,"Perceval Wajsburt <perceval.wajsburt@aphp.fr>, Alice Calliger <alice.calliger@aphp.fr>, Basile Dura…",,45102,EDS-Pseudo is a hybrid model for detecting personally identifying entities in clinical reports
+2026-12-10T19:06:48Z,strollplace-rentcompare,0.1.0,StrollPlace,MIT,21786,Compare apartment lease offers from Python or a CSV file.
+2026-12-10T19:06:50Z,leangraph-ai,0.1.0,Akshay Ram Chavan,Apache-2.0,473173,"A local-first, resource-efficient and model-agnostic document intelligence framework."
+2026-12-10T19:08:45Z,pypluggit,0.1.0,Thomas Sprock,MIT,22417,Async Python client for Pluggit ventilation units (AP310/AP460) over Modbus TCP
+2026-12-10T19:15:30Z,c7s,0.0.0,,MIT,59409,Keyboard-driven terminal resource browser for Chthonios
+2026-12-10T19:15:41Z,kringle,0.3.0,Stephen Lutes,,3689,A library of helper functions for solving Advent of Code challenges
+2026-12-10T19:15:55Z,adk-scope-guard,0.1.1,Pouria Mortezaagha,Apache-2.0,35220,Scope firewall for Google ADK session state: policy-checked app:/user: writes and earned memory promotion.
