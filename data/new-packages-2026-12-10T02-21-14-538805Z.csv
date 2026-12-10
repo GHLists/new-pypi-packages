@@ -1,0 +1,37 @@
+created_at,package,version,author,license,size,summary
+2026-12-10T01:25:27Z,jax-pacmap,0.1.0,Pratik Patil,Apache-2.0,599637,PaCMAP dimensionality reduction with a JAX optimization core
+2026-12-10T01:26:24Z,rawcask,0.1.0,Kyle Gruel,MIT,105001,"Content-addressed zstd capture for growing logs and binary snapshots, with append-only per-device cursors, stable line addresses, and mark-and-sweep erasure"
+2026-12-10T01:27:09Z,sayso,0.7.0,Drew,GPL-3.0-only,272680,Live dictation for GNOME: streams your microphone to your own Kyutai speech-to-text server and types the words into the focused text field
+2026-12-10T01:27:24Z,dynagain,0.2.0,"Friedrich Schwarz, Andreas Neef",AGPL-3.0-only,137194,Dynamic gain analysis for neuronal spike data
+2026-12-10T01:27:44Z,platmap,0.1.0,Kyle Gruel,MIT,120264,"Vectors in, a kept 2-D survey map out: place later items against stable anchors without moving surveyed ground"
+2026-12-10T01:27:45Z,harnesslog,0.1.0,Kyle Gruel <kylegruel@gmail.com>,MIT,420120,"Decoders for coding-agent session logs: addressed records, assembled session trees, a complete line ledger, and a live tail"
+2026-12-10T01:27:51Z,ftsvec,0.1.0,Kyle Gruel <kylegruel@gmail.com>,MIT,146633,Hybrid SQLite FTS5 and vector search with a durable content-addressed vector store
+2026-12-10T01:28:05Z,tmlg-red,0.1.0,The Modern Logic Group,MIT,72680,"R.E.D (Recon, Exposure, Defense): scope-enforced external attack-surface monitoring CLI by The Modern Logic Group"
+2026-12-10T01:28:14Z,sindre-ext,2.0.0.dev0,,,11508,Sindre native extension environment diagnostics and verified release downloads
+2026-12-10T01:28:47Z,search-engine-bench-cli,0.3.2,,Apache-2.0,173032,Configure and run Search-Engine Bench coding-agent evaluations
+2026-12-10T01:28:53Z,labmind,0.1.0,,MIT,234225,"An agentic machine-learning research loop: reproducible runs, experiment analysis, and literature/experiment/procedural memory."
+2026-12-10T01:30:56Z,tgedr-ghragchat,0.0.1,developer,,31690,this is a template for a python package
+2026-12-10T01:33:43Z,clouddw-sqlparser,0.7.0,clouddwau,BSD-3-Clause,341756,"A non-validating SQL parser with per-dialect lexing. Fork of sqlparse, imported as sqlparser."
+2026-12-10T01:34:09Z,etlatlas,0.2.0,ETLAtlas contributors,Apache-2.0,676003,Test corpus and benchmark for SQL and ETL lineage parsers: proprietary SQL dialects and ETL definition formats with expected splits and lineage
+2026-12-10T01:34:32Z,archpin,0.1.0,Kyle Gruel <kylegruel@gmail.com>,MIT,89900,AST-based architecture invariants and exact shrink-only debt pins for Python test suites
+2026-12-10T01:34:37Z,faceplate,0.1.0,Kyle Gruel <kylegruel@gmail.com>,MIT,145698,"Expose typed Python functions as CLI subcommands, HTTP routes, and MCP tools from one declaration"
+2026-12-10T01:34:58Z,hpfracc,0.1.0.post1,"Davian Ricardo Chin, HPFRACC contributors",MIT,405647,Research software for fractional calculus in differentiable scientific computing.
+2026-12-10T01:35:08Z,bob-s1,0.1.0,,MIT,212288,Python client library and OpenAI-compatible inference sidecar for bob-s1-0.8b
+2026-12-10T01:38:53Z,quantdb-io,0.0.1,QuantDB <support@quantdb.io>,MIT,1903,QuantDB. Placeholder; real code comes later.
+2026-12-10T01:41:45Z,snakeboard,0.1.1,Athos Petri Damiani <athos.damiani@gmail.com>,MIT,442346,"A board for a Snakemake pipeline, served from Python"
+2026-12-10T01:45:47Z,zazil-sec,0.0.1,Christian Vargas,Apache-2.0,14666,"Zazil Mobile Sec: local mobile app security scanner (native, Flutter, React Native and more) that maps findings to OWASP MASVS/MASTG and proposes validated fixes with AI agents."
+2026-12-10T01:55:08Z,swmcc,0.1.0,ajbenjam-purdue <ajbenjam@purdue.edu>,MIT,125677,"Zero-dependency Python-to-Stormworks microcontroller transpiler, latency optimizer, and XML toolchain."
+2026-12-10T01:59:28Z,biscotti-hcl,0.1.14,Seokhun Jeon (devcow85),Apache-2.0,73429,"Compiled once, baked again for every device: the layer between ML frameworks and heterogeneous devices"
+2026-12-10T02:00:49Z,quantserve,2.0.0,Aditya Malkar,MIT,287431,"Open-source OpenAI & Anthropic LLM shadow proxy, gradual canary router, visual diff studio & thin 3-tool MCP server"
+2026-12-10T02:08:01Z,putty-mcp,1.0.0,,MIT,44895,"MCP server for listing, reading, and sending commands to PuTTY windows"
+2026-12-10T02:08:41Z,ray-attn,1.0.0,Cyrostar,Apache-2.0,81811173,"Spatiotemporal Block-Multipole Tensor-Core Attention (INT8/FP8 QK + FP8 PV + FP8 Bwd, D=64/96/128/256, Varlen & Regional Masks) for 2D Image & 3D Video DiTs"
+2026-12-10T02:10:20Z,agentfrontier,0.5.0,Pankaj Sharma,Apache-2.0,548495,"Configuration-driven data source SDK: one engine per protocol, one JSON definition per source (Python edition)."
+2026-12-10T02:11:43Z,agentfrontier-capabilities,0.1.0,Pankaj Sharma,Apache-2.0,79452,"AgentFrontier capabilities: LLM provider protocol, SQL validation, NL-to-SQL, data-quality rules and dbt generation."
+2026-12-10T02:12:49Z,agentfrontier-synth,0.1.0,Pankaj Sharma,Apache-2.0,30988,"AgentFrontier synthetic data: schema-driven fixtures with foreign-key integrity, masking operators, privacy and utility checks."
+2026-12-10T02:13:32Z,open-acn,0.2.0,,Apache-2.0,270717,"Open ACN: reference contracts, transaction engine, node and conformance tools for the Open Agentic Commerce Network"
+2026-12-10T02:14:29Z,diffcage,0.1.0,Seperman <sep@zepworks.com>,MIT,165838,"Vet and run untrusted pull requests in a monitored sandbox. Trust the diff, not the author."
+2026-12-10T02:16:03Z,deerflow-extension-skill-evolution,0.1.0,,MIT,45500,Example: evidence-gated skill self-evolution through the host SkillMutationService contract
+2026-12-10T02:16:06Z,deerflow-extension-office-preview,0.1.0,,MIT,1207193,Local Office file previews for DeerFlow artifact panels
+2026-12-10T02:16:21Z,book-recommend-agent,1.0.1,book-recommend-agent,MIT,13633,阅读偏好与书评双 Agent：阅读偏好 Agent 收集已读书籍与喜欢风格；书评 Agent 按口碑、风格与难度筛选书目、剔除踩雷作品并推送合适书单。
+2026-12-10T02:19:43Z,deerflow-extension-jev-classify,0.1.0,,MIT,37846,Opt-in text-list classification for DeerFlow through Jev or an OpenAI-compatible chat endpoint
+2026-12-10T02:19:43Z,deerflow-extension-jev-context,0.1.0,,MIT,31648,Opt-in Jev pruning of old read-only tool results for DeerFlow
