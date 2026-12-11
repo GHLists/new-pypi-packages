@@ -1,0 +1,31 @@
+created_at,package,version,author,license,size,summary
+2026-12-11T18:19:14Z,odoo-addon-stock-warehouse-quarantine-location,19.0.1.0.0.2,"Camptocamp, Odoo Community Association (OCA)",LGPL-3,27971,Quarantine location on warehouses
+2026-12-11T18:20:35Z,regai-mcp,0.1.0,Brijesh Dubey <me@brijeshd16.com>,MIT,9083,"MCP server exposing figcheck, pkgqual, and releaseproof for regulated AI workflows."
+2026-12-11T18:21:07Z,macintile,0.1.2,,,107776,"A minimal, qtile-inspired tiling window manager for macOS, configured in Python."
+2026-12-11T18:21:19Z,releaseproof,0.2.0,Brijesh Dubey <me@brijeshd16.com>,MIT,18983,Generate signable compliance and audit evidence packs for AI and data releases.
+2026-12-11T18:23:03Z,berry-sdk,0.1.0,,,7029,Публичные контракты модулей Berry Board
+2026-12-11T18:23:06Z,berry-board-core,0.1.1,,,22999,Ядро сервера Berry Board
+2026-12-11T18:23:09Z,berry-system,0.1.0,,,8554,Системные показатели Berry Board для Linux
+2026-12-11T18:23:50Z,grow-casdoor,0.1.0,Grow Codes <opensource@grow.codes>,Apache-2.0,142960,"Grow Codes SDK for Casdoor (unofficial, community maintained)"
+2026-12-11T18:24:35Z,manchester-decoder,2.2.0,,MIT,34290,Decode IEEE and G.E. Thomas Manchester-encoded packets from binary or text captures
+2026-12-11T18:25:47Z,agentmortem,0.1.0,İlker Çelebi,MIT,105335,"Post-mortems for AI agent runs: find out why each run failed (tool calls, loops, context, ungrounded answers) and what to fix first."
+2026-12-11T18:26:53Z,provisa-python-runtime,3.12.14.20260924,,The licenses of CPython and of each library it links are inside the archive.,190830492,"python-build-standalone CPython 3.12.14 (20260924) install_only archive, the interpreter of Provisa's Python code-source images."
+2026-12-11T18:30:21Z,network-intrusion-monitor,0.1.0a2,Gokul Krishna,MIT,4466901,A local dashboard for explainable NSL-KDD connection scoring and web-log inspection
+2026-12-11T18:32:20Z,kong-plugin-upstream-auth,0.0.1a1,,MIT,1960,Placeholder package for kong-plugin-upstream-auth.
+2026-12-11T18:38:13Z,grundwerk,0.0.1.dev2,Leif Markthaler,Apache-2.0,12460,Lightweight Infrastructure Utilities.
+2026-12-11T18:40:13Z,frit-native-zip,0.0.1,"""Austin S. Hemmelgarn"" <austin@netdata.cloud>",BSD-3-Clause AND Zlib,3700485,Ferroin's ROM Indexing Tool (native compressors for deterministic ZIP archives)
+2026-12-11T18:42:27Z,berry-board-sdk,0.1.1,,,7211,Публичные контракты модулей Berry Board
+2026-12-11T18:47:51Z,netdecimal,1.0.0,Sebastien Durand,Apache-2.0,9820656,"System.Decimal arithmetic for Python: 96-bit range, scale 0 to 28, the rounding and scale rules of .NET."
+2026-12-11T18:52:53Z,riscv-udb,0.1.0a0,RISC-V UnifiedDB contributors <sig-unifieddb@lists.riscv.org>,BSD-3-Clause-Clear AND CC-BY-4.0,15226369,RISC-V Unified Database
+2026-12-11T18:56:15Z,rustparity,0.3.0,,MIT,38962,"Prove your Rust (PyO3) port behaves like the Python original, and measure the speedup."
+2026-12-11T18:56:46Z,korthil,0.1.0,Korthil <hello@korthil.com>,LicenseRef-Korthil-Eval,5052354,"Bit-exact lossless BF16 GPU compression, Hopper WGMMA execution, active KV25 cache, and GPU-direct hot-swapping for PyTorch and vLLM."
+2026-12-11T18:56:51Z,fastapi2vetted,0.2.0,,MIT OR Apache-2.0,68822,"Convert a FastAPI app into a Rust project on vetted (axum), keeping its validation, 422 errors and OpenAPI spec"
+2026-12-11T18:57:32Z,pentest-triage,0.2.0,Armand Viktor Bozsik,MIT,107221,"Triage of scanner output and manual pentest reports with an LLM, grounded in the evidence and measured against labelled lab data."
+2026-12-11T19:00:29Z,flowloom,0.1.0,Diego Belarmino,MIT,50490,"Declarative, deterministic multi-agent orchestration over MCP"
+2026-12-11T19:01:10Z,naturalschema-sdk,0.4.0,"Natural Schema <jeevan@naturalschema.com>, Natural Schema <ewan@naturalschema.com>",Apache-2.0,218015,Python SDK for the Natural Schema Events API: local event data with provenance
+2026-12-11T19:02:45Z,agent-error-memory-kit,0.2.2,Osama Khan,MIT,16920,Zero-dependency CLI for autonomous cross-agent error memory at ~/.agent-memory/
+2026-12-11T19:03:17Z,gearcalculators,0.1.0a1,Evolvent Design,MIT,53226,Official Python client for the GearCalculators.com public REST API.
+2026-12-11T19:06:59Z,voikit-connector,1.2.0,Voikit <dev@voikit.ai>,MIT,34897,"Connect any store, CMS, CRM or in-house system to Voikit: sync products, FAQ and pages into the AI assistant's knowledge, send store events to the CRM, answer live questions securely, and verify Voik…"
+2026-12-11T19:07:19Z,schemagate-select,0.3.0,,Proprietary,1784258,Compiled table selection for schemagate
+2026-12-11T19:17:03Z,langchain-genmagic,1.0.0,GenMagic <hello@genmagic.co>,MIT,185137,"Official LangChain and LangGraph tools for GenMagic: generate AI video (Veo 3.1, Seedance 2.0/2.5, Wan 3.0, Runway), images (FLUX, Nano Banana, GPT Image), speech, and music with one pay-as-you-go AP…"
+2026-12-11T19:18:26Z,tastir,0.1.0,,MIT OR Apache-2.0,14577643,"Check a page's typography and layout against a declared contract, and plan a system from intent: the Tastir core for Python. Arabic is an acceptance criterion."
