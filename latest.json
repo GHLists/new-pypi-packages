@@ -1,20 +1,12 @@
 {
   "list": {
-    "count": 31,
-    "from": "2026-12-11T02:18:41.627333Z",
-    "path": "data/new-packages-2026-12-11T03-18-29-916933Z.csv",
-    "to": "2026-12-11T03:18:29.916933Z"
+    "count": 26,
+    "from": "2026-12-11T03:18:29.916933Z",
+    "path": "data/new-packages-2026-12-11T04-19-07-647734Z.csv",
+    "to": "2026-12-11T04:19:07.647734Z"
   },
-  "pending": [
-    {
-      "attempts": 4,
-      "created_at": "2026-12-10T23:38:50Z",
-      "package": "pyrmathc-hemprops",
-      "since": "2026-12-10T23:18:31.18828Z",
-      "version": null
-    }
-  ],
-  "serial": 44925641,
+  "pending": [],
+  "serial": 44927337,
   "source_truncated": false,
-  "window": "2026-12-11T03:18:29.916933Z"
+  "window": "2026-12-11T04:19:07.647734Z"
 }

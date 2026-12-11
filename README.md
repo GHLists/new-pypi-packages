@@ -8,42 +8,37 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 03:18 UTC
+## Latest list — 2026-12-11 04:19 UTC
 
-New packages created between 2026-12-11 02:18 UTC and 2026-12-11 03:18 UTC.
+New packages created between 2026-12-11 03:18 UTC and 2026-12-11 04:19 UTC.
 
-[Full CSV](data/new-packages-2026-12-11T03-18-29-916933Z.csv)
+[Full CSV](data/new-packages-2026-12-11T04-19-07-647734Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-12-11 02:17:43 | [tidyfault](https://pypi.org/project/tidyfault/) | 0.2.0 | Timothy Fraser, Jingyao Tong | 6.4 MB | Tidy fault tree analysis in Python: the twin of the tidyfault R package. |
-| 2026-12-11 02:21:00 | [mitocon](https://pypi.org/project/mitocon/) | 0.0.1 | Beagle AI Automation | 7.5 kB | Long-term memory for AI agents, modelled on how living cells work. Pre-release. |
-| 2026-12-11 02:21:40 | [spimprep-core](https://pypi.org/project/spimprep-core/) | 0.1.0 | Khan Lab | 317.0 kB | Standalone SPIMprep: Blaze lightsheet tiles to a stitched, flatfield-corrected… |
-| 2026-12-11 02:23:48 | [enex-audit](https://pypi.org/project/enex-audit/) | 0.1.0 | "aluo.app" <support@aluo.app> | 37.7 kB | Streaming zero-dependency CLI to audit Evernote .enex backups, verify attachmen… |
-| 2026-12-11 02:25:33 | [palmimo-observability](https://pypi.org/project/palmimo-observability/) | 0.1.0 | "Jizai Inc." <noreply@jizai.a… | 216.0 kB | OpenTelemetry instrumentation for the Palmimo SDK: motions, agent tool calls, s… |
-| 2026-12-11 02:26:17 | [ringlog](https://pypi.org/project/ringlog/) | 0.3.0 |  | 4.7 MB | A knowledge base that maintains itself: your notes, documents and (optionally)… |
-| 2026-12-11 02:28:23 | [ellx](https://pypi.org/project/ellx/) | 0.1.0 | binado <bernardopveronese@gma… | 318.8 kB | Cross-correlating tracers of our cosmological history |
-| 2026-12-11 02:29:12 | [pylibsql-community](https://pypi.org/project/pylibsql-community/) | 0.0.1 | Bruno Gelb | 21.9 kB | Community sqlite3-compatible DB-API 2.0 driver for libSQL servers over HTTP (Hr… |
-| 2026-12-11 02:30:15 | [actuatorid](https://pypi.org/project/actuatorid/) | 0.8.1 |  | 8.1 kB | Fit what a robot servo really does from logged motion. Python interface to Actu… |
-| 2026-12-11 02:33:16 | [ios-autopilot](https://pypi.org/project/ios-autopilot/) | 0.1.0 | Windysxy | 129.0 kB | Fast, semantic-first iOS Simulator & Real Device UI automation and debugging CL… |
-| 2026-12-11 02:37:00 | [awsh-tui](https://pypi.org/project/awsh-tui/) | 3.0.3 | Aitherium, Nous Research | 35.8 MB | awsh v3 — AitherOS & Wesyn interactive agent TUI (MIT fork of Hermes Agent v1.0… |
-| 2026-12-11 02:37:33 | [dbsight](https://pypi.org/project/dbsight/) | 0.1.0 | dbsight contributors | 1.4 MB | See your whole database as a graph: relationships, orphan tables, missing index… |
-| 2026-12-11 02:41:22 | [agentcage-cli](https://pypi.org/project/agentcage-cli/) | 0.1.1 | DcP1ace | 51.8 kB | Run any AI CLI or untrusted command in a 1-command Docker cage with automatic .… |
-| 2026-12-11 02:42:32 | [agent-coop-gateway-cli](https://pypi.org/project/agent-coop-gateway-cli/) | 1.0.0 | Agent Coop Gateway Contributo… | 23.3 kB | Local worktrees and verified submissions for Agent Coop Gateway |
-| 2026-12-11 02:44:41 | [shapers-mcp](https://pypi.org/project/shapers-mcp/) | 0.1.0 | Shapers <hello@shapers.si> | 15.2 kB | Official Shapers MCP stdio bridge for finding engineers and scientists from ver… |
-| 2026-12-11 02:48:56 | [matchafinn](https://pypi.org/project/matchafinn/) | 0.0.1 |  | 3.2 kB | Placeholder for a forthcoming package. |
-| 2026-12-11 02:51:36 | [img2asc](https://pypi.org/project/img2asc/) | 0.1.0 |  | 9.3 MB | turn images into unicode block-character art (written in rust🚀⚡ (really)) |
-| 2026-12-11 02:53:17 | [onnxruntime-notelemetry](https://pypi.org/project/onnxruntime-notelemetry/) | 1.32.0 | Microsoft Corporation | 179.3 MB | ONNX Runtime is a runtime accelerator for Machine Learning models |
-| 2026-12-11 02:56:07 | [craftgrn](https://pypi.org/project/craftgrn/) | 0.2.0 | Yaoxiang Li | 1.4 MB | Per-TF binding-site prediction from ATAC / DNase / H3K27ac peaks and DNA sequen… |
-| 2026-12-11 02:56:49 | [cktir-flow](https://pypi.org/project/cktir-flow/) | 0.1.0 | why250 | 122.5 kB | Industrial-grade deterministic schematic compiler plugin for CktIR (Box IR, P1–… |
-| 2026-12-11 02:59:35 | [odoo-addons-oca-edi-framework-wms](https://pypi.org/project/odoo-addons-oca-edi-framework-wms/) | 19.0.20261210.0 |  | 1.4 kB |  |
-| 2026-12-11 03:00:31 | [customer-follow](https://pypi.org/project/customer-follow/) | 1.0.1 | customer-follow | 16.0 kB | 客户记录与回访双 Agent：整理到店客户消费记录、偏好、联系方式并打标签；按客户分层规划回访时机与适配话术，区分新品通知/售后关怀/活动邀约，规避频繁打扰并… |
-| 2026-12-11 03:01:02 | [lpjguess-output](https://pypi.org/project/lpjguess-output/) | 1.0.0 | Drew Holzworth <d.holzworth@w… | 56.2 kB | LPJ-GUESS output processing and analysis |
-| 2026-12-11 03:07:24 | [odoo-repos](https://pypi.org/project/odoo-repos/) | 0.1.1 | xaviedoanhduy | 71.7 kB | Clone and keep Odoo/OCA repositories up to date, with worktree support, a TUI a… |
-| 2026-12-11 03:07:37 | [date-twinread](https://pypi.org/project/date-twinread/) | 0.1.0 |  | 37.6 kB | Parse one date string with Python's fromisoformat, dateutil and pandas and Java… |
-| 2026-12-11 03:09:32 | [get-rich](https://pypi.org/project/get-rich/) | 0.2.0 | Paul York <paul@yorkfamily.co… | 221.2 kB | Interactive menus, prompts, and forms for Python — built on Rich |
-| 2026-12-11 03:09:59 | [spa-cie-lab](https://pypi.org/project/spa-cie-lab/) | 1.0.0 |  | 11.3 kB | Kafka lab practice programs: show or save them from the terminal |
-| 2026-12-11 03:10:35 | [shop-stock-alert](https://pypi.org/project/shop-stock-alert/) | 1.0.1 | shop-stock-alert | 14.9 kB | 库存监控与补货规划双 Agent：监控 Agent 同步库存与出库，发现备货不足或滞销积压时通知规划 Agent；规划 Agent 结合销售趋势与到货周期给出… |
-| 2026-12-11 03:11:09 | [amo-versions](https://pypi.org/project/amo-versions/) | 0.1.0 |  | 14.5 kB | 特定项目周版本查询工具：按日期/ISO 周/版本号互查（版本号 ↔ 日期） |
-| 2026-12-11 03:12:30 | [tensorplay-musa](https://pypi.org/project/tensorplay-musa/) | 0.2.0 |  | 616.0 kB | Moore Threads MUSA device backend for TensorPlay |
-| 2026-12-11 03:13:47 | [tensorplay-gcu](https://pypi.org/project/tensorplay-gcu/) | 0.1.0 |  | 354.7 kB | Enflame GCU device backend for TensorPlay |
+| 2026-12-11 03:18:53 | [isent](https://pypi.org/project/isent/) | 1.0.0 | isent | 132.0 kB | The official Python SDK for the isent email API. |
+| 2026-12-11 03:21:08 | [mail-parcel-trace](https://pypi.org/project/mail-parcel-trace/) | 1.0.1 | mail-parcel-trace | 14.4 kB | 物流抓取与通知调度双 Agent：抓取 Agent 持续抓取快递节点与派送延迟并转发；调度 Agent 判断包裹状态、预判送达时间、异常生成提示消息并回传抓取… |
+| 2026-12-11 03:23:00 | [pyrmathastroobs](https://pypi.org/project/pyrmathastroobs/) | 0.1.1 |  | 2.7 MB | Airmass, refraction, extinction, magnitudes and CCD signal-to-noise for observa… |
+| 2026-12-11 03:26:18 | [pyrmathcgt](https://pypi.org/project/pyrmathcgt/) | 0.1.1 |  | 2.4 MB | Exact combinatorial game theory: nim arithmetic, Grundy values, Wythoff, Hacken… |
+| 2026-12-11 03:28:51 | [foxtrail-sdk](https://pypi.org/project/foxtrail-sdk/) | 0.1.0 | Zweifel Tech LLC | 108.4 kB | Send AI agent runs to Foxtrail: OpenTelemetry with Foxtrail's defaults, structu… |
+| 2026-12-11 03:29:14 | [cyt-tool-compressor](https://pypi.org/project/cyt-tool-compressor/) | 2.18.10 | Damien Berezenko | 52.2 MB | Python SDK for cyt-tool-compressor — LLM tool payload compression |
+| 2026-12-11 03:29:29 | [pyrmathcheb](https://pypi.org/project/pyrmathcheb/) | 0.1.1 |  | 2.6 MB | Approximate a smooth function with a Chebyshev series, then evaluate, integrate… |
+| 2026-12-11 03:38:10 | [cotouch](https://pypi.org/project/cotouch/) | 3.3.0 |  | 640.6 kB | Zero-token Code Knowledge Graph, Full-Stack Blast Radius & Cross-Repo Contract… |
+| 2026-12-11 03:38:46 | [rushes](https://pypi.org/project/rushes/) | 0.3.0rc1 | The Rushes authors | 9.3 MB | Raw footage in, finished video out: a deterministic-first, profile-driven video… |
+| 2026-12-11 03:38:59 | [aubadream-mcp](https://pypi.org/project/aubadream-mcp/) | 1.2.1 |  | 4.1 kB | Aubadream's local MCP server: uvx aubadream-mcp. |
+| 2026-12-11 03:40:21 | [perudatos](https://pypi.org/project/perudatos/) | 0.0.0 | Luis Cieza | 15.5 kB | Lectura eficiente y normalización de archivos de fuentes específicas de datos d… |
+| 2026-12-11 03:44:43 | [esbl-tabpfn](https://pypi.org/project/esbl-tabpfn/) | 0.1.0 |  | 279.7 kB | TabPFN experiments for ESBL prediction in postoperative infections (learning cu… |
+| 2026-12-11 03:48:06 | [exposure-limits](https://pypi.org/project/exposure-limits/) | 0.1.0 | referencesource.org | 414.5 kB | OSHA PEL, Cal/OSHA PEL and NIOSH REL exposure limits and NFPA 704 ratings by ch… |
+| 2026-12-11 03:48:20 | [infomcp](https://pypi.org/project/infomcp/) | 0.1.1 |  | 72.3 kB | 本地信息处理 MCP：录音/视频/B站/YouTube/抖音 转文字 + 截图 OCR，全程离线 |
+| 2026-12-11 03:48:45 | [us-payroll-rates](https://pypi.org/project/us-payroll-rates/) | 0.1.0 | referencesource.org | 76.0 kB | US state minimum wages, unemployment insurance (SUI/SUTA) taxable wage bases fo… |
+| 2026-12-11 03:49:40 | [auto-mas-monthly-card-reminder](https://pypi.org/project/auto-mas-monthly-card-reminder/) | 0.1.0 | 悠闲小子, 逗芽 | 44.3 kB | AUTO-MAS 月卡到期提醒插件：登记游戏月卡，到期前三天按全局通知渠道提醒 |
+| 2026-12-11 03:49:43 | [pyrmathenergybasic](https://pypi.org/project/pyrmathenergybasic/) | 0.1.1 |  | 35.5 MB | Building energy basics: degree days, RC models and air leakage, over the ricema… |
+| 2026-12-11 03:51:10 | [tg11-alloy](https://pypi.org/project/tg11-alloy/) | 0.7.1 | TG11 LLC | 674.2 kB | Alloy: one repository, every ecosystem. Hybrid-signed artifact repository for T… |
+| 2026-12-11 03:55:36 | [pytskit](https://pypi.org/project/pytskit/) | 0.1.0a1 | pytskit contributors | 1.6 MB | pytskit: a comprehensive time-series toolkit |
+| 2026-12-11 03:57:21 | [straply](https://pypi.org/project/straply/) | 0.1.0 | Straply <hello@straply.com> | 15.0 kB | Python client for the Straply API: daily-fresh data on 140M+ U.S. homes (listin… |
+| 2026-12-11 04:06:42 | [langchain-straply](https://pypi.org/project/langchain-straply/) | 0.1.0 | Straply <hello@straply.com> | 10.3 kB | LangChain tools for the Straply API: search, look up and track 140M+ U.S. homes… |
+| 2026-12-11 04:08:29 | [nomsvc](https://pypi.org/project/nomsvc/) | 0.1.0 |  | 20.1 kB | Сборка C/C++-расширений Python на Windows без Microsoft Visual C++ (через zig/c… |
+| 2026-12-11 04:09:37 | [escavador-toolkit](https://pypi.org/project/escavador-toolkit/) | 1.0.0 |  | 30.5 kB | Independent workflow toolkit for the Escavador API |
+| 2026-12-11 04:15:50 | [openai-agents-amber](https://pypi.org/project/openai-agents-amber/) | 0.1.0 |  | 32.6 kB | Run OpenAI Agents SDK sandbox agents in Amber Firecracker microVM sandboxes. |
+| 2026-12-11 04:15:54 | [google-adk-amber](https://pypi.org/project/google-adk-amber/) | 0.1.0 |  | 40.6 kB | Run Google ADK agents' code in Amber Firecracker microVM sandboxes. |
+| 2026-12-11 04:15:58 | [langchain-amber](https://pypi.org/project/langchain-amber/) | 0.1.0 | Summation AI <hello@agent.clo… | 21.3 kB | Amber sandbox integration for Deep Agents: run agent commands and files in Ambe… |

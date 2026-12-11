@@ -1,0 +1,27 @@
+created_at,package,version,author,license,size,summary
+2026-12-11T03:18:53Z,isent,1.0.0,isent,MIT,132034,The official Python SDK for the isent email API.
+2026-12-11T03:21:08Z,mail-parcel-trace,1.0.1,mail-parcel-trace,MIT,14414,物流抓取与通知调度双 Agent：抓取 Agent 持续抓取快递节点与派送延迟并转发；调度 Agent 判断包裹状态、预判送达时间、异常生成提示消息并回传抓取 Agent 持续追踪，及时同步物流变动。基于 ACPs 智能体互联协议。
+2026-12-11T03:23:00Z,pyrmathastroobs,0.1.1,,MIT OR Apache-2.0,2744100,"Airmass, refraction, extinction, magnitudes and CCD signal-to-noise for observational astronomy in Python."
+2026-12-11T03:26:18Z,pyrmathcgt,0.1.1,,MIT OR Apache-2.0,2393699,"Exact combinatorial game theory: nim arithmetic, Grundy values, Wythoff, Hackenbush and surreal numbers."
+2026-12-11T03:28:51Z,foxtrail-sdk,0.1.0,Zweifel Tech LLC,Apache-2.0,108355,"Send AI agent runs to Foxtrail: OpenTelemetry with Foxtrail's defaults, structural fields only."
+2026-12-11T03:29:14Z,cyt-tool-compressor,2.18.10,Damien Berezenko,Apache-2.0,52195852,Python SDK for cyt-tool-compressor — LLM tool payload compression
+2026-12-11T03:29:29Z,pyrmathcheb,0.1.1,,MIT OR Apache-2.0,2620241,"Approximate a smooth function with a Chebyshev series, then evaluate, integrate and find its roots."
+2026-12-11T03:38:10Z,cotouch,3.3.0,,MIT,640572,"Zero-token Code Knowledge Graph, Full-Stack Blast Radius & Cross-Repo Contract Guard (Spring/MyBatis/AOP, FastAPI, Vue/React/Pinia) for AI coding agents."
+2026-12-11T03:38:46Z,rushes,0.3.0rc1,The Rushes authors,Apache-2.0,9336265,"Raw footage in, finished video out: a deterministic-first, profile-driven video pipeline for any kind of video, driven by a CLI or an AI agent."
+2026-12-11T03:38:59Z,aubadream-mcp,1.2.1,,LicenseRef-Aubadream,4143,Aubadream's local MCP server: uvx aubadream-mcp.
+2026-12-11T03:40:21Z,perudatos,0.0.0,Luis Cieza,MIT,15543,Lectura eficiente y normalización de archivos de fuentes específicas de datos del Estado peruano.
+2026-12-11T03:44:43Z,esbl-tabpfn,0.1.0,,,279691,"TabPFN experiments for ESBL prediction in postoperative infections (learning curves, drift, explanation)."
+2026-12-11T03:48:06Z,exposure-limits,0.1.0,referencesource.org,CC0-1.0,414458,"OSHA PEL, Cal/OSHA PEL and NIOSH REL exposure limits and NFPA 704 ratings by chemical name or CAS number, each with its source quote"
+2026-12-11T03:48:20Z,infomcp,0.1.1,,"MIT License Copyright (c) 2026 Permission is hereby granted, free of charge, to any person obtainin…",72324,本地信息处理 MCP：录音/视频/B站/YouTube/抖音 转文字 + 截图 OCR，全程离线
+2026-12-11T03:48:45Z,us-payroll-rates,0.1.0,referencesource.org,CC0-1.0,76017,"US state minimum wages, unemployment insurance (SUI/SUTA) taxable wage bases for 2026 and 2027, and paid family leave rates, each with its source quote"
+2026-12-11T03:49:40Z,auto-mas-monthly-card-reminder,0.1.0,"悠闲小子, 逗芽",MIT,44307,AUTO-MAS 月卡到期提醒插件：登记游戏月卡，到期前三天按全局通知渠道提醒
+2026-12-11T03:49:43Z,pyrmathenergybasic,0.1.1,,MIT OR Apache-2.0,35499996,"Building energy basics: degree days, RC models and air leakage, over the ricemath C library."
+2026-12-11T03:51:10Z,tg11-alloy,0.7.1,TG11 LLC,MIT,674231,"Alloy: one repository, every ecosystem. Hybrid-signed artifact repository for TG11."
+2026-12-11T03:55:36Z,pytskit,0.1.0a1,pytskit contributors,Apache-2.0,1621200,pytskit: a comprehensive time-series toolkit
+2026-12-11T03:57:21Z,straply,0.1.0,Straply <hello@straply.com>,MIT,15044,"Python client for the Straply API: daily-fresh data on 140M+ U.S. homes (listings, sales, rents, estimates, market stats, change feed)."
+2026-12-11T04:06:42Z,langchain-straply,0.1.0,Straply <hello@straply.com>,MIT,10301,"LangChain tools for the Straply API: search, look up and track 140M+ U.S. homes from an agent."
+2026-12-11T04:08:29Z,nomsvc,0.1.0,,MIT,20137,Сборка C/C++-расширений Python на Windows без Microsoft Visual C++ (через zig/clang)
+2026-12-11T04:09:37Z,escavador-toolkit,1.0.0,,MIT,30478,Independent workflow toolkit for the Escavador API
+2026-12-11T04:15:50Z,openai-agents-amber,0.1.0,,MIT,32578,Run OpenAI Agents SDK sandbox agents in Amber Firecracker microVM sandboxes.
+2026-12-11T04:15:54Z,google-adk-amber,0.1.0,,MIT,40639,Run Google ADK agents' code in Amber Firecracker microVM sandboxes.
+2026-12-11T04:15:58Z,langchain-amber,0.1.0,Summation AI <hello@agent.cloud>,MIT,21337,Amber sandbox integration for Deep Agents: run agent commands and files in Amber Firecracker microVMs.
