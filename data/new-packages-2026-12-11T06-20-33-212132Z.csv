@@ -1,0 +1,59 @@
+created_at,package,version,author,license,size,summary
+2026-12-11T05:21:29Z,clipclaw,0.1.2,,MIT,148127,"A small cross-platform GUI for yt-dlp that keeps yt-dlp, ffmpeg, ffprobe and deno up to date"
+2026-12-11T05:23:32Z,ganavi-lib,0.3.0,Ganavi,MIT,4786,A simple Python utility library by Ganavi
+2026-12-11T05:24:32Z,tree-sitter-snowflake,2.2.0,M. Reifschneider,MIT,2366029,Tree-sitter grammar for Snowflake SQL
+2026-12-11T05:25:09Z,wellkit,0.3.2,Esteban Isea,Apache-2.0,577646,Public-source petroleum engineering methods with synthetic examples.
+2026-12-11T05:25:25Z,firstbytefast,1.0.5,,Proprietary,262839,FirstByte Polyglot SDK structured seamlessly over ALPN QUIC and local FFI boundaries.
+2026-12-11T05:27:02Z,lifeboat-cli,0.2.2,nky001,Apache-2.0,8842488,Rehearse a Docker Compose upgrade on an isolated copy of your data before you run it
+2026-12-11T05:28:29Z,arshan-lib,0.2.0,Arshan,MIT,6797,A simple Python utility library by Arshan
+2026-12-11T05:29:34Z,episodai,2.1.0,Lalith Alpuri <lalith070804@gmail.com>,MIT,1526069,"EpisodAI: local AI agent memory MCP server with SQLite, hybrid retrieval, and graph workflows"
+2026-12-11T05:29:43Z,episoda-core-mcp,1.1.0,Lalith Alpuri <lalith070804@gmail.com>,MIT,38506,"Zero-dependency pure-stdlib Python MCP memory server with 6 tools, SQLite FTS5 + BM25, and LIKE fallback."
+2026-12-11T05:31:15Z,pyrmathphysstats,0.1.1,,MIT OR Apache-2.0,2447596,"Statistics for Poisson counting experiments: p-values, significances, CLs limits and Feldman-Cousins intervals."
+2026-12-11T05:31:47Z,django-site-library,1.0.0,,,19442,Полный исходный Django-проект в виде устанавливаемого Python-пакета
+2026-12-11T05:32:29Z,tt-finetune-core,0.2.2,,,1657020,Public API and training orchestration for TT-Finetune
+2026-12-11T05:32:31Z,tt-finetune-data,0.2.2,,,93821,Dataset preparation for TT-Finetune
+2026-12-11T05:32:49Z,tt-finetune-engine,0.2.2,,,30938301,Native training engine for TT-Finetune
+2026-12-11T05:32:53Z,tt-finetune-kernels,0.2.2,,,1498679,Accelerator kernel resources for TT-Finetune
+2026-12-11T05:33:31Z,alpuris-os,4.5.0,Lalith Alpuri <lalith070804@gmail.com>,MIT,4862394,"ALPURIS OS: Sovereign Living Agent Metropolis Engine. Created by Lalith Alpuri. 100 Autonomous AI Citizens, PIANO Dual-Speed Cognition, 3D Voxel World, Real-World Economy & Stock Market"
+2026-12-11T05:36:34Z,zunftlink,0.0.1,Kai,MIT,5622,"Deterministic, zero-LLM spec-to-code drift checker (early development)"
+2026-12-11T05:36:41Z,gnani-adk,0.1.1,,Apache-2.0,33921,"Gnani Evon, Prisma and Timbre providers for Google ADK"
+2026-12-11T05:38:02Z,inquisio,0.0.1,Jake Van Slyke,,4491,"Agent-agnostic research infrastructure for discovering, exploring, and organizing scholarly knowledge."
+2026-12-11T05:41:31Z,rust-meridian,0.1.0,,,4110788,High-performance Bayesian Marketing Mix Modeling (Google Meridian) in Rust with Drop-in Python bindings
+2026-12-11T05:43:33Z,gensy-sdk,0.1.1,Gensy,MIT,75553,"Build, test and deploy AI agents to the Gensy platform in seconds."
+2026-12-11T05:43:38Z,acps-formula-deriver,1.0.0,ACPs Formula Deriver Engineering <team@acps-formula-deriver.dev>,MIT,105961,"ACPs-native multi-agent derivation lab for physics: an Axiom Agent retrieves the laws behind a target formula, a Derivation Engine walks from first principles to the result with dimensional and numer…"
+2026-12-11T05:45:25Z,elemusic-melodia,1.0.1,"""eleMusic Labs (eleMusic Inc.)"" <hello@elemusiclabs.com>",Apache-2.0,28291,"Clean-room, AGPL-free Python/NumPy/SciPy implementation of Salamon & Gomez (2012) predominant-melody pitch contour extraction"
+2026-12-11T05:45:47Z,elemusic-voicedetect,1.0.1,"""eleMusic Labs (eleMusic Inc.)"" <hello@elemusiclabs.com>",Apache-2.0,21383,Compact 6.38 MiB AudioSet-free PyTorch vocal and speech bleed detector for music mixes (Apache-2.0)
+2026-12-11T05:46:48Z,pyrmathmie,0.1.1,,MIT OR Apache-2.0,2628712,"Calculate Mie scattering by a homogeneous sphere: efficiencies, amplitudes and Mueller elements."
+2026-12-11T05:47:35Z,rustotel,0.1.0,tuan3w,Apache-2.0,3138445,"The opentelemetry-python tracing pipeline in Rust (spans, sampling, batching, OTLP/gRPC and OTLP/HTTP export, ASGI/FastAPI/Starlette instrumentation) behind the standard opentelemetry-api"
+2026-12-11T05:47:48Z,vahak,0.3.2,Bhavesh Mankar <bhaweshmankar2002@gmail.com>,Copyright 2026 Bhavesh Mankar Elastic License 2.0 URL: https://www.elastic.co/licensing/elastic-lic…,775005,Vahak: lightweight fleet control for web data pipelines
+2026-12-11T05:48:03Z,pyrmathpauli,0.1.1,,MIT OR Apache-2.0,2353319,"Exact Pauli string products, commutation and Clifford tableaux for quantum information work."
+2026-12-11T05:48:32Z,srota-turn,0.2.0,Suraj Prasad,Apache-2.0,54283,"Srota-Turn: causal two-channel turn-taking model (end of turn, interruption vs backchannel) at 12.5 Hz"
+2026-12-11T05:48:41Z,pipecat-srota-turn,0.2.0,Suraj Prasad,Apache-2.0,57076,Pipecat plugin for Srota-Turn: end-of-turn detection and barge-in vs backchannel decisions
+2026-12-11T05:53:32Z,targa-finding,0.1.0,Targa,MIT,16399,"The one result type shared by the Targa tools against spam, scams and abuse: what was found, where, how sure, and why."
+2026-12-11T05:54:08Z,pyrmathdiamond,0.1.1,,MIT OR Apache-2.0,2753868,"Calculate diamond-norm distances and bounds for quantum channels, and how well you can tell them apart."
+2026-12-11T05:54:30Z,targa-qr,0.1.0,Targa,MIT,60612,"Read the QR codes in avatars and posted images, so a platform can check the links and contact details they carry. Image preparation for hard codes, and limits that make it safe on untrusted uploads."
+2026-12-11T05:54:31Z,targa-contacts,0.1.0,Targa,MIT,268620,"Find attempts to move a conversation off a platform: phone numbers written as digits, words or spaced out, spelled-out emails, messenger handles and invitations, in five languages."
+2026-12-11T05:55:16Z,maiyulao-cad,11.0.0,Maiyulao CAD Contributors,MIT,39403113,"卖鱼佬看图王 (Maiyulao CAD) — Pure-Rust Scene-IR CAD (.dwg/.dxf) viewer, vector PDF/SVG exporter, closed-loop & engineering audit CLI/SDK/MCP."
+2026-12-11T05:55:57Z,targa-profile,0.1.0,Targa,MIT AND Unicode-3.0,454540,"Check user profiles for spam, scams and abuse: contacts and links parked in names and bios, disguised text, look-alikes of protected names, scam wording in five languages, QR codes in avatars."
+2026-12-11T05:56:10Z,nbrk,0.1.0,Temirlan Yermukhan,MIT,20160,"Official exchange rates of the National Bank of Kazakhstan (KZT). Zero dependencies, sync and async."
+2026-12-11T05:58:11Z,jetbrains-mcp-router,0.5.1,YuLaiZ <8369157+YuLaiZ@users.noreply.github.com>,Apache-2.0,140042,Route MCP tool calls to the correct JetBrains IDE based on project path
+2026-12-11T06:00:21Z,ai-ldraw-mixer,0.8.1,Jacob R. Sullivan,MIT,12553732,"Certified semantic intent compiler, target conditioner, inventory planner, and studio orchestrator for LDraw brick synthesis on top of topo_brick."
+2026-12-11T06:01:47Z,langchain-eyalsec,0.1.0,EyalSec <support@eyalsec.com>,MIT,39274,"LangChain and LangGraph integration for eyalsec-guard, by EyalSec: report or block a tool call that reaches a shell command, eval/exec, a pickle load or a host that is not allow-listed, so a prompt i…"
+2026-12-11T06:02:35Z,fundev,3.0.1,Excellent <11964948@qq.com>,MIT,3390086,Fundev - Pipeline AI Coding Assistant
+2026-12-11T06:04:00Z,gpusight-tool,0.0.0,,,4033,"Name-reservation placeholder for GPUSight Tool — a native GPU benchmark application (Windows desktop + Linux CLI), not distributed via PyPI"
+2026-12-11T06:04:00Z,pyrmathdimensional,0.1.1,,MIT OR Apache-2.0,2613009,Calculate dimensionless numbers and Buckingham pi groups for engineering and science.
+2026-12-11T06:04:37Z,pylda-topic,0.0.4,tao-lk,LGPL-2.1-only,9128626,"Latent Dirichlet Allocation extracted from Gensim, drop-in for gensim.models.ldamodel"
+2026-12-11T06:06:42Z,pyrmathfinitefieldscodes,0.1.1,,MIT OR Apache-2.0,2699967,"Exact finite field arithmetic, polynomial factoring, error-correcting codes and code bounds for Python."
+2026-12-11T06:08:03Z,pyrmathfinitemath,0.1.1,,MIT OR Apache-2.0,3016280,"Calculate loans, NPV, IRR, annuities, depreciation, matrices and Markov chains."
+2026-12-11T06:09:31Z,pyrmathgraphinvariants,0.1.1,,MIT OR Apache-2.0,2396561,"Exact graph polynomials, spanning tree counts, distances and spectra for graphs of up to 32 vertices."
+2026-12-11T06:10:53Z,pyrmathhthx,0.1.1,,MIT OR Apache-2.0,2861869,"Heat exchanger calculations in Python: effectiveness-NTU, LMTD, correction factor, duty and outlet temperatures."
+2026-12-11T06:15:58Z,urlpack,1.0.0,XiaoXice <liangxiao0991@gmail.com>,MIT,19923,URL-oriented string compressor with base64url output and an append-only dictionary (zero dependencies)
+2026-12-11T06:16:03Z,pysimdex,0.2.0,Lin Nie,Apache-2.0,303299,Find human hand motions that match a robot clip: an independent implementation of SiMDex retrieval
+2026-12-11T06:16:07Z,tethra,0.0.1,Lành Labs,BUSL-1.1,66245,"A local, code-defined pipeline runner."
+2026-12-11T06:16:11Z,subrail,1.1.0,SubRail,MIT,21705,Programmatic AI Subscription Fulfillment & Merchant-Locked Virtual Card Rail Python SDK (zero external dependencies).
+2026-12-11T06:17:08Z,rouseabout,0.10.0,kogeler,MIT,346484,"Start any of your Claude Code projects from the Claude app: a restricted hub session starts, tracks and stops their Remote Control servers (unofficial)."
+2026-12-11T06:17:53Z,tidaltolabs-morphdoc,0.1.0,TidaltoLabs,Apache-2.0,30709,TidaltoLabs morphdoc-server 异步 Python SDK（零 Agent 依赖，支持分页 HTML 预览、PDF/DOCX 渲染与异步任务）
+2026-12-11T06:18:01Z,tidaltolabs-safe-sql,0.1.0,TidaltoLabs,Apache-2.0,43386,参数化 SQL 模板校验、类型强约束字面量渲染、sqlglot AST 静态沙箱与报错脱敏摘要工具包（跨语言黄金契约底座）
+2026-12-11T06:18:12Z,tidaltolabs-access-registry,0.1.0,TidaltoLabs,Apache-2.0,101119,RBAC 权限注册表统一真源治理工具：三端（Python/Kotlin/Vue）静态扫描对账、确定性权限 SQL 生成、文档渲染与角色期望矩阵校验
+2026-12-11T06:19:54Z,ssompl,0.1.0,Personal Robotics Laboratory,MIT,85191,"OMPL behind ssrobot's planner contract: configuration goals, geometric paths, and the evidence a runtime checks again"
+2026-12-11T06:19:57Z,pyrmathsky,0.1.1,,MIT OR Apache-2.0,2308057,"Calculate Sun and Moon positions, rise and set times, twilight and Moon phases in Python."
