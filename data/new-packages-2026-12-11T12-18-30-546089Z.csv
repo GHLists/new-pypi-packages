@@ -1,0 +1,57 @@
+created_at,package,version,author,license,size,summary
+2026-12-11T09:21:07Z,petrel-ann,0.2.0,,MIT,1175016,"vector search (hnsw, ivf-pq) with a zero-dependency rust core: custom ids, deletes, filtered search"
+2026-12-11T10:34:26Z,oceanliner,0.1.6,,MIT,28808529,"Named in-process pub/sub for Python, powered by Rust"
+2026-12-11T11:05:27Z,baba,0.6.1,"Zabiullah Khan, Syeda Zoya, Juveria Talha, Insiya Maryam, RajuKumar Allam, Sasi Kumar A",GPL-3.0-only,1051061,"Make Data Trustworthy, Understand. Clean. Analyze. Automated EDA, data profiling, data quality checks and auditable data cleaning for pandas, with an optional desktop GUI."
+2026-12-11T11:20:43Z,tabstop,0.6.0,Yateesh R,Apache-2.0,2039755,"Tabstop keeps track of where each of your projects stopped, and new Claude Code sessions start knowing it. It is for developers who use Claude Code and Codex, and it shows tests and commits with no m…"
+2026-12-11T11:22:48Z,rulebook-legal,0.2.0b1,Rulebook Contributors,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",852711,"Open-source, privacy-first B2B legal contract redlining engine with negotiation trajectory mining, contract dependency graphs, surgical OOXML track changes, and human-approved Living Playbook PRs."
+2026-12-11T11:23:25Z,droox-sdk,1.0.0,Droox Chain Core <dev@droox.app>,MIT,16888,"Official Python SDK for Droox Chain (Chain ID 888999) — RPC, DrooxSwap DEX, PumpLaunchpad (210M), Burn Tracker & Vesting Audit"
+2026-12-11T11:24:41Z,tinyzmoji,0.1.0,,,9128,Repair mixed UTF-8 mojibake in already-decoded text
+2026-12-11T11:28:24Z,minimindslab-ini-scalar-coerce,0.1.0,MiniMindsLab,MIT,7842,"Coerce INI/CFG-style scalar strings into deterministic Python scalars: booleans, integers, floats, null-like values, and quoted strings, while preserving non-scalar text unchanged."
+2026-12-11T11:28:33Z,langchain-gainflow,0.1.0,Gainflow <tech@gainflow.ai>,MIT,36235,"LangChain tools for Gainflow: read web pages, search the web, map and crawl sites, and look up brand kits with KYB"
+2026-12-11T11:29:27Z,lucid-workflow,1.5.1,,MIT,318987,Shared agent workflow skill and MCP coordination service
+2026-12-11T11:29:39Z,perutzms-launcher,0.1.0,David M. Hollenstein,Apache-2.0,85601,"Desktop launcher to install, launch and update the Python tools of the Max Perutz Labs mass spectrometry facility"
+2026-12-11T11:30:23Z,endpointiq,0.1.0,EndpointIQ Contributors,MIT,143985,"Monitor Smarter. Test Better. Build Reliably. Lightweight Python toolkit for API monitoring, testing, validation, and reliability tracking."
+2026-12-11T11:33:05Z,relaypass,0.8.0,,MIT,303763,"Cross-platform delegation, native session handoff, mechanical safety gates, and guardrailed Python workflows across 11 official headless CLI backends."
+2026-12-11T11:33:55Z,raikiri,0.1.0,TeachPenguinsFly,LGPL-3.0-or-later,133947,"Python client for raikiri: market data, orders and streams across 43 crypto exchanges"
+2026-12-11T11:34:48Z,snoopdoc,0.1.0,,MIT,53296,"Snoop on the Markdown your coding agent writes, rendered like GitHub and reloaded live in the browser"
+2026-12-11T11:37:36Z,snakegrow,0.1.0,Tomas Beuzen,,5159,Add your description here
+2026-12-11T11:37:49Z,elephas-mcp,0.4.1,Roldychn,Apache-2.0,1751869,"Calibrated, anti-compaction local multimodal agent memory over MCP (0-VRAM CPU to NVIDIA Blackwell NVFP4)"
+2026-12-11T11:38:35Z,create-script-context,0.1.0,,Apache-2.0,2353000,Generate Plutus V1 context-equivalence test redeemers from Conway transactions
+2026-12-11T11:39:46Z,bugbuster-sdk,0.1.0,,MIT,160844,"The BugBuster SDK for Python: reports the errors your app logs, grouped before they are sent. Works with FastAPI, Django, Flask, Celery and plain scripts."
+2026-12-11T11:40:20Z,aset-rns,0.1.0,Marta Błahuta,MIT,111363,"Split a number into remainders, compute on them, and rebuild it, even when some remainders are lost or wrong."
+2026-12-11T11:40:53Z,pblib,0.0.1,"""Jasonmine(caichina)"" <cai202211@126.com>",,7998,A progress bar lib
+2026-12-11T11:45:16Z,unit-transform-dist,0.3.1,"Mohamad Yamen AL Mohamad <yamenmohamad@tabrizu.ac.ir>, Ali Akbar Heydari <heydari@tabrizu.ac.ir>, H…",MIT,74833,"Probability distributions, regression, mixtures, and Bayesian tools on (0,1) via the unit transform Y = 1/(1+X)"
+2026-12-11T11:46:19Z,oilanalysis,0.1.0,Maxwell Dix-Matthews,MIT,2386760,"Grade oil samples with nested dichotomies of logistic regressions, evaluated on engine-grouped splits."
+2026-12-11T11:46:32Z,antmoji,0.2.0,Gobar Kamilo <kamilogobar@gmail.com>,MIT,12078875,"A lightweight python package providing happy, sad, and angry ant emoji assets"
+2026-12-11T11:47:10Z,stagg-ekg-pro,0.1.0,Matthew Zammit,MIT,118911,Control your Fellow Stagg EKG Pro over your own Wi-Fi
+2026-12-11T11:50:23Z,livekit-plugins-truebar-telephony,0.1.0,Truebar,Apache-2.0,17336,LiveKit Agents plugin for Truebar Telephony: streaming STT and TTS for Slovenian phone calls
+2026-12-11T11:50:24Z,pipecat-truebar-telephony,0.1.0,Truebar,Apache-2.0,14048,Pipecat services for Truebar Telephony: streaming STT and TTS for Slovenian phone calls
+2026-12-11T11:50:25Z,truebar-telephony,0.1.0,Truebar,Apache-2.0,31357,"Client of Truebar Telephony's speech API (/v1/listen, /v1/speak), with the reconnects its plugins share"
+2026-12-11T11:55:26Z,deadbeat,0.1.0,deadbeat,MIT,52489,"Run a Python script on a schedule, from the command line"
+2026-12-11T11:56:36Z,authpack,0.0.1,Phosphene AI,Apache-2.0,76845,"Pack image, video and audio classification datasets into MDS or Parquet."
+2026-12-11T11:57:51Z,ai-sovereign,0.1.0,AI-Sovereign <hello@ai-sovereign.com>,MIT,5097,Which countries and labs build the AI the world actually uses: the Sovereign AI Index in Python.
+2026-12-11T12:00:28Z,motionpick,0.5.0,,MIT,56765,Experimental motion-tracking CAPTCHA with session-bound verification
+2026-12-11T12:00:43Z,slidecraft-deck-builder,0.1.0,,,32174,SlideCraft Deck Builder — Anna Executa that builds editable PowerPoint decks
+2026-12-11T12:01:53Z,docs-checks,0.1.0,pascalalm <contact@pascalalm.fr>,BSD-3-Clause,42149,"Checks for the tests of a ProperDocs documentation: its menu, links, anchors, images, included files, home page and build, and its two languages. Each returns the list of the problems, under pytest o…"
+2026-12-11T12:02:12Z,fontpkg-goldman,1.0,,OFL-1.1,87873,"Goldman font family, packaged for Python by fontpkg"
+2026-12-11T12:02:14Z,fontpkg-pragati-narrow,1.10,,OFL-1.1,317540,"Pragati Narrow font family, packaged for Python by fontpkg"
+2026-12-11T12:02:16Z,fontpkg-eater,1.2,,OFL-1.1,62989,"Eater font family, packaged for Python by fontpkg"
+2026-12-11T12:02:18Z,fontpkg-merienda,2.1,,OFL-1.1,113891,"Merienda font family, packaged for Python by fontpkg"
+2026-12-11T12:03:25Z,waterbear-camera-mcp,0.1.0,Waterbear Microscope Contributors,MIT,43095,Open-source public API client and MCP stdio server for Waterbear Microscope — Building toward Agent Research Infrastructure.
+2026-12-11T12:03:38Z,scdae,0.1.0,"Jason Z. Kim, Nicolas Perrin-Gilbert, Erkan Narmanli, Alexandre Lanau, Philippe Martin, Christopher…",BSD-3-Clause,47519,Autoencoders trained with the Structural Curvature Decomposition (SCD) loss
+2026-12-11T12:04:39Z,stream-agents,0.9.1,,,2362193,Open video agents. Build low latency video and voice agents on any realtime edge network.
+2026-12-11T12:04:59Z,poison-pill,0.0.1,,MIT,4407,"Name reservation. Poison Pill, an immune system for Solana trading agents, ships on npm."
+2026-12-11T12:06:12Z,ptf-builder,0.1.0,Maud Hassenfratz,GPL-3.0-only,62083,Building pedotransfer functions using multi-objective optimization
+2026-12-11T12:07:24Z,scoraline,0.1.0,Scoraline Engineering <info@scoraline.com>,MIT,19117,"Official zero-dependency Python SDK for the Scoraline Sports Data API (35 sports, live scores, stats, xG, odds, SSE streaming, and Historical Data Packs)"
+2026-12-11T12:07:27Z,kgspin,0.0.0,KGSpin Team <info@kgspin.pro>,Apache-2.0,2747,Name reserved by the KGSpin project. KGSpin is installed from source: https://github.com/kgspin
+2026-12-11T12:07:28Z,kgspin-loom,0.0.0,KGSpin Team <info@kgspin.pro>,Apache-2.0,2826,Name reserved by the KGSpin project. KGSpin is installed from source: https://github.com/kgspin
+2026-12-11T12:08:36Z,errandigo-sdk,1.0.0,Errandigo Logistics Ltd <developers@errandigo.com>,MIT,56592,Official Python SDK for the Errandigo Merchant API
+2026-12-11T12:08:44Z,omnithread,0.2.0,yangdw2024,MIT,73742,"Local-first universal conversation & AI Agent memory hub with SQLite FTS5, hardened Web UI, CLI, and MCP server."
+2026-12-11T12:08:54Z,gromacs-gui,4.4.0,YangDewu,MIT,499586,GROMACS-GUI: Reproducible PyQt5 workbench for GROMACS & OPV molecular dynamics workflows
+2026-12-11T12:09:04Z,lexipatch,2.0.2,LexiPatch Team <yangdw2021@gmail.com>,MIT,15133,"LexiPatch (译铸) — Software localization resource scanner, placeholder QA validator, and format-preserving patcher."
+2026-12-11T12:09:13Z,auto-order-factory,0.2.0,yangdw2024,AGPL-3.0-or-later,172038,One-Order-One-Sandbox automated order factory MVP
+2026-12-11T12:09:57Z,straightest,0.2.0,Yvan Denis <yvandenis@hotmail.fr>,MIT,25062,One-liner smart testing framework for python
+2026-12-11T12:11:50Z,kladero-veratag-wagtail-app,1.0.0,Kladero GmbH,GPL-2.0-or-later,1120466,Synchronizes AI content disclosures with the vera[tag] platform and serves language-aware disclosures on Wagtail sites.
+2026-12-11T12:12:28Z,obey-sdk,0.3.1,,Apache-2.0,286531,Python client for the Obey daemon through the installed obey CLI
+2026-12-11T12:13:36Z,kilid-kinome,0.1.0,Aslan Satary Dizaji <aslansatary@gmail.com>,Apache-2.0,219585,"On-device AlphaFold Kinome context-grounding, singleton-rescue calibration, and bypass-resistance workstation"
+2026-12-11T12:15:36Z,targa-payments,0.1.0,Targa,MIT AND Unicode-3.0,642373,"Find payment details in messages and profiles: crypto addresses checked by checksum (BTC, EVM, TRON, TON, SOL, LTC, DOGE, XRP), recovery phrases, payment handles and links, gift-card requests, IBANs,…"
