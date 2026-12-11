@@ -1,0 +1,71 @@
+created_at,package,version,author,license,size,summary
+2026-12-11T10:50:45Z,ephetron,0.1.1,,Apache-2.0,3043801,"High-precision ephemeris library: planetary positions, time scales, ayanamsas, houses and rise/set, built on NASA JPL ephemerides."
+2026-12-11T12:41:20Z,vogls,0.1.0a1,,MIT,5898887,"Fast, Interactive and Embeddable Verilog-2005 Simulator"
+2026-12-11T13:22:36Z,tree-sitter-angular-html,1.2.0,M. Reifschneider,MIT,322978,Tree-sitter grammar for Angular HTML templates
+2026-12-11T13:38:48Z,tree-sitter-scss-modern,0.4.0,"Amaan Qureshi, M. Reifschneider",MIT,405671,"Tree-sitter grammar for current SCSS syntax (module system, maps, control flow)"
+2026-12-11T13:40:18Z,tree-sitter-mssql,1.1.0,"Derek Stride, M. Reifschneider",MIT,3690125,Tree-sitter grammar for Microsoft SQL Server T-SQL
+2026-12-11T13:45:19Z,pyrmathlindblad,0.1.1,,MIT OR Apache-2.0,3461230,"Lindblad master equation solvers for open quantum systems: evolution, steady states and jump trajectories."
+2026-12-11T13:46:46Z,counterpunch,0.5.1.dev82,Yanone <post@yanone.de>,GPL-3.0-or-later,51714568,"Counterpunch pure-Rust font object model, cascading automatic recomposition, fontc compiler, and harfrust shaper"
+2026-12-11T13:49:00Z,tree-sitter-razor-modern,1.2.0,"tris203, M. Reifschneider",MIT,3578847,Tree-sitter grammar for ASP.NET Core Razor markup (.cshtml and .razor)
+2026-12-11T13:57:14Z,pyrmathviewfactor,0.1.1,,MIT OR Apache-2.0,3127247,Calculate radiation view factors for heat transfer from closed-form geometry.
+2026-12-11T13:57:45Z,pyrmathuncertain,0.1.1,,MIT OR Apache-2.0,1755043,Calculate measurement uncertainty and error propagation with correlation tracking and Monte Carlo checks.
+2026-12-11T14:00:52Z,pyrmathunitsglue,0.1.1,,MIT OR Apache-2.0,1472305,"Convert SI and US customary units, read unit text and check dimensions, with exact unit definitions."
+2026-12-11T14:01:03Z,tree-sitter-vbnet-modern,1.1.0,M. Reifschneider,MIT,1350058,Tree-sitter grammar for Visual Basic .NET
+2026-12-11T14:10:29Z,jevlin,0.1.0,Jevlin,Apache-2.0,73725,"Python client for the Jevlin API: search, page reads and dated search with a cutoff guard. Standard library only."
+2026-12-11T14:12:17Z,pyrmathteos10,0.1.1,,MIT OR Apache-2.0,1469296,"Seawater and ice properties with the TEOS-10 standard, in f64 and f32, from a Rust core."
+2026-12-11T14:14:59Z,pyrmathroots,0.1.1,,MIT OR Apache-2.0,1618593,"Find roots of real functions with bracketing, Newton and Halley methods, in f64 and f32."
+2026-12-11T14:18:04Z,pyrmathsequences,0.1.1,,MIT OR Apache-2.0,2489296,"Exact integer sequences, primes, sequence transforms and linear recurrences for Python."
+2026-12-11T14:20:58Z,wheel-consensus,0.1.0,priyankassingh008-droid,MIT,47437,Check how dependency declarations change when a universal locker reuses a peer wheel's metadata.
+2026-12-11T14:21:51Z,pennylane-pauliprop,0.0.4,,Apache-2.0 AND BSD-3-Clause AND MIT,2420337,A differentiable C++ Pauli propagation simulator for PennyLane
+2026-12-11T14:22:27Z,ferlie,0.8.1,,MIT,7413078,A mouse-friendly terminal text editor
+2026-12-11T14:25:30Z,VCAPhonons,0.1.0,Sara Shivalingam Goud,BSD-3-Clause,89210,"Virtual crystal approximation (VCA) structures, force constants and BORN files, plus phonon dispersion, PDOS and thermal properties."
+2026-12-11T14:26:38Z,aolib,2.6.8,AO-Underground,MIT,83469,"Attorney Online 2 wire protocol: schema-generated packets, FantaCode and JSON codecs, sessions, and custom packets"
+2026-12-11T14:26:39Z,taco-format,0.5.0,Nils Holle <nils.holle@uni-muenster.de>,,6694582,TACO (Trajectory and Compressed Observables) Format for molecular dynamics data
+2026-12-11T14:27:29Z,catur-cli,2.0.2,ARDI,MIT,73785,CATUR TUI - catur interaktif terminal dengan bot Minimax dan mode online 1 vs 1 lewat room 6 digit (Firebase Realtime Database)
+2026-12-11T14:28:31Z,collective.workflowmanager,1.0.0a1,Manas Kenge,GPL-2.0-only,62950,Visual workflow editor for Plone: the REST API services behind the Volto and Aurora control panels
+2026-12-11T14:28:55Z,skl-3al,1.0.0,SKL contributors,MIT,117214,Agent as a Library: embed model-backed skills in Python applications
+2026-12-11T14:29:12Z,pyrmathsections,0.1.1,,MIT OR Apache-2.0,2027044,"Cross section properties for Python: area, inertia, moduli and torsion constants of shapes and polygons."
+2026-12-11T14:31:38Z,lerobot-robot-abb,0.1.1,Albin Svensson,Apache-2.0,113338,"ABB robots in Hugging Face LeRobot, over Externally Guided Motion (EGM) and Robot Web Services. First target: GoFa on OmniCore."
+2026-12-11T14:32:27Z,llorm-guard,0.1.0,,,5013,Drop-in MCP discovery and x402 pre-payment guardrail for AI agents via Llorm.com
+2026-12-11T14:32:49Z,longwake,0.0.1,,Apache-2.0,43420,"Flight recorder for AI agents: records every prompt and tool call of a Claude Agent SDK agent to a tamper-evident, append-only store."
+2026-12-11T14:33:26Z,cerebrotrust,0.2.0,LucianoAdonis,Apache-2.0,322375,"Measure an AI app you did not build: trace it without code changes, score it, compare models, and hand the customer a report that states its own gaps. Local-first, no dependencies."
+2026-12-11T14:33:37Z,mmg-dataviewer,0.2.4,Dan Porter <dan.porter@diamond.ac.uk>,Apache-2.0,445040,a simple NeXus dataviewer for the Diamond Magnetic Materials Group
+2026-12-11T14:33:47Z,braidworks-faprotax,0.1.7,,MIT,135218,FAPROTAX ecological function (organism lineage -> functional groups) — a Braidworks weaver.
+2026-12-11T14:33:48Z,braidworks-gmrepo,0.3.3,,MIT,27469,"GMrepo gut-metagenome abundances (taxid -> prevalence + median relative abundance, global and per-phenotype) — a Braidworks weaver."
+2026-12-11T14:33:49Z,braidworks-gtdb,0.2.14,,MIT,33452,GTDB genome-based taxonomy (NCBI taxid / name -> GTDB species + lineage) — a Braidworks weaver.
+2026-12-11T14:33:50Z,braidworks-mondo,0.2.11,,MIT,20726,MONDO disease ontology (MeSH/MedDRA disease id -> unified MONDO id + is-a ancestors) — a Braidworks weaver.
+2026-12-11T14:36:52Z,wallsong,0.6.1,,MIT,80729,"Remember which music belongs to which wallpaper, even after you move or edit it"
+2026-12-11T14:37:55Z,simbox,0.1.1,Ansh,MIT,1073782,Open-source Linux-native Apple Simulator & macOS KVM orchestration CLI
+2026-12-11T14:38:04Z,nboto,1.0.0,Jon Kragskow,,43312,A package to make life easier when running NBO analyses.
+2026-12-11T14:40:16Z,batchloom,0.1.0a1,GrayHat Mwenda,Apache-2.0,16882843,Streams and schedules in one import.
+2026-12-11T14:42:59Z,penguinbox,0.1.1,,MIT,245979,"Persistent sandboxes for AI agents, running in your own Google Cloud project"
+2026-12-11T14:43:57Z,fluxome,0.1.1,Christopher Garay,MIT OR Apache-2.0,15425345,"Constraint-based metabolic modeling (FBA, FVA, deletions, sampling) in Rust"
+2026-12-11T14:45:46Z,yuke,0.3.2,randomtempusername123 <randomtempusername123@users.noreply.github.com>,MIT,24891189,"requests-style HTTP client with real browser TLS, HTTP/2 and HTTP/3 fingerprints, powered by bogdanfinn/tls-client"
+2026-12-11T14:47:13Z,nbjson,2026.12.11,Pascal Vizeli,MPL-2.0,4589392,"Fast, correct JSON library compatible with orjson, written in C++ with nanobind"
+2026-12-11T14:47:42Z,error-normalizer,0.1.0,,MIT,10834,A lightweight Python traceback parser and error normalizer
+2026-12-11T14:49:04Z,buildrf,1.1.0,"""Christian Joyce G. Garcia"" <cjggarcia.dev@gmail.com>",,1178127,"Interactive Rust CLI to scaffold modular-monolith Django REST Framework backends with JWT, OpenAPI, Pytest, PostgreSQL/SQLite, Docker, Unfold Admin, Channels realtime, Redis cache, .env generation, a…"
+2026-12-11T14:49:19Z,odoo-addon-stock-picking-split-over-receipt,19.0.1.0.0.2,"Camptocamp, Odoo Community Association (OCA)",AGPL-3,26320,Split receipts with lines received above demand
+2026-12-11T14:49:59Z,mdit-py-ltem,0.1.0,"EurekaAI Co., Ltd.",MIT,12746,markdown-it-py plugin for LTEM tables: merged cells and multi-row headers in Markdown
+2026-12-11T14:51:56Z,markdown-ltem,0.1.0,"EurekaAI Co., Ltd.",MIT,8853,Python-Markdown extension for LTEM tables: merged cells and multi-row headers in Markdown
+2026-12-11T14:52:32Z,scoped-authz,0.1.0,Jorge Cardona <jorgeecardona@gmail.com>,MIT,16955,"Framework-neutral access control with scope hierarchy, roles, capabilities and token grants that only narrow"
+2026-12-11T14:55:24Z,unstall,0.1.0a1,The Unstall Authors,Apache-2.0,128101,Success-aware serving gateway for LLM agents: rescues stuck agents and cuts GPU cost per finished task.
+2026-12-11T14:56:00Z,camoucat,0.0.0,,MIT,1814,Reserved for the CamouBrowser project. Not ready for use yet.
+2026-12-11T14:56:28Z,camocat,0.0.0,,MIT,1809,Reserved for the CamouBrowser project. Not ready for use yet.
+2026-12-11T14:56:47Z,camowolf,0.0.0,,MIT,1821,Reserved for the CamouBrowser project. Not ready for use yet.
+2026-12-11T14:59:11Z,christianwhocodes,0.1.0a1,Kevin Wakhisi,,2615,Add your description here
+2026-12-11T15:00:53Z,parityos-classical-optimization,0.1.0,ParityQC <parityos@parityqc.com>,BSD-3-Clause,48189,PuLP and Pyomo extension for ParityOS
+2026-12-11T15:02:05Z,airlab-platform,0.3.1,,,78346,Piattaforma AIRLab: un'unica API Python per tutti i robot del laboratorio
+2026-12-11T15:03:34Z,referenceshandler,0.1.0,Per Kraulis,,21721,"Library and tools to handle bibliographic data read from different file formats, using CSL JSON as standard format."
+2026-12-11T15:03:40Z,fluidgraph,1.0.1,Devieswar Kancheti,LicenseRef-FluidGraph-1.0,263988,"A code graph that bolts onto 41 coding assistants: who calls what, what a change reaches, which tests to run. No model, no network, no dependencies."
+2026-12-11T15:04:29Z,prosapia,1.0.0,Jose <jlmoraleshellin@gmail.com>,MIT,4956852,A shared dynamic workbench for protein-design tools
+2026-12-11T15:04:32Z,cmem-plugin-mcp,1.0.0,eccenca GmbH,Apache-2.0,65636,Call tools and read resources on Model Context Protocol (MCP) servers.
+2026-12-11T15:04:48Z,aniterm-cli,0.4.1,,MIT,2721248,"Watch anime in your terminal at 222+ fps using pure UTF-8 text — neural glyph selection (PyTorch + RL), CUDA Tensor-Core kernels, native UTF-8 subtitles, and a C audio/ANSI engine."
+2026-12-11T15:05:50Z,ai-lockfile,0.1.0,,MIT OR Apache-2.0,12487671,"ai.lock: a lockfile for the AI side of Python and TypeScript projects, checked in the build (installs the ai-lockfile command)"
+2026-12-11T15:06:12Z,opengbsa,0.0.27,"""H. Ibrahim Özdemir"" <halil.ibrahim.oozdemir@gmail.com>",MIT,3691726,"OpenGBSA: MM/GBSA binding free energies from MD trajectories, computed with OpenMM"
+2026-12-11T15:07:06Z,beligh,0.0.1,Jacky <jacky@gmail.com>,MIT,94356438,package
+2026-12-11T15:09:29Z,xmanager-cloud,1.4.0,XMC Team,Apache-2.0,286072,"XManager on Cloud (XMC) gRPC client, protos, xdash dashboard SDK, xm_cloud.dashboard, xm_cloud.snapshot_code, xm_cloud.study, and xmc CLI"
+2026-12-11T15:12:59Z,netbox-firewall-manager,0.1.0,Maksym Ototiuk <pypi@masik.slmail.me>,Apache-2.0,140747,"Central management of host firewall policies (UFW, nftables) in NetBox."
+2026-12-11T15:13:57Z,belight,0.0.1,Jacky <jacky@gmail.com>,MIT,93267648,package
+2026-12-11T15:15:16Z,flinkk-mail,0.4.0,,MIT,12733,Client for the Flinkk Mail email API and agent inboxes
+2026-12-11T15:16:25Z,agen1,0.2.0,,GPL-3.0-only,527969,"Local-first autonomous research lab: literature research, hypotheses, code, live benchmarks, and a cited paper"
+2026-12-11T15:17:40Z,poise-bit,0.5.0,Grunchie Labs,Apache-2.0,1035031,"Probabilistic p-bit optimization, low-precision gradient robustness, and reproducible optimizer benchmarking."

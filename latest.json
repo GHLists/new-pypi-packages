@@ -1,188 +1,69 @@
 {
   "list": {
-    "count": 43,
-    "from": "2026-12-11T13:18:32.765261Z",
-    "path": "data/new-packages-2026-12-11T14-20-28-041463Z.csv",
-    "to": "2026-12-11T14:20:28.041463Z"
+    "count": 70,
+    "from": "2026-12-11T14:20:28.041463Z",
+    "path": "data/new-packages-2026-12-11T15-18-35-386263Z.csv",
+    "to": "2026-12-11T15:18:35.386263Z"
   },
   "pending": [
     {
       "attempts": 1,
-      "created_at": "2026-12-11T13:46:46Z",
-      "package": "counterpunch",
-      "since": "2026-12-11T13:18:32.765261Z",
+      "created_at": "2026-12-11T14:27:53Z",
+      "package": "bea-client",
+      "since": "2026-12-11T14:20:28.041463Z",
       "version": null
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-11T13:21:03Z",
       "package": "deja-cache",
       "since": "2026-12-11T13:18:32.765261Z",
       "version": null
     },
     {
-      "attempts": 4,
-      "created_at": "2026-12-11T10:50:45Z",
-      "package": "ephetron",
-      "since": "2026-12-11T10:18:34.255111Z",
-      "version": "0.1.0"
-    },
-    {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-11T12:20:04Z",
       "package": "goose-pyext",
       "since": "2026-12-11T12:18:30.546089Z",
       "version": null
     },
     {
-      "attempts": 1,
-      "created_at": "2026-12-11T14:10:29Z",
-      "package": "jevlin",
-      "since": "2026-12-11T13:18:32.765261Z",
-      "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-11T10:21:58Z",
-      "package": "juju-contrib",
-      "since": "2026-12-11T10:18:34.255111Z",
-      "version": null
-    },
-    {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-11T13:22:53Z",
       "package": "mythencal",
       "since": "2026-12-11T13:18:32.765261Z",
       "version": null
     },
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-11T11:45:40Z",
       "package": "public_transportation",
       "since": "2026-12-11T11:21:59.917658Z",
       "version": null
     },
     {
-      "attempts": 4,
-      "created_at": "2026-12-11T11:15:10Z",
-      "package": "puppetking",
-      "since": "2026-12-11T10:18:34.255111Z",
-      "version": null
-    },
-    {
-      "attempts": 1,
-      "created_at": "2026-12-11T13:45:19Z",
-      "package": "pyrmathlindblad",
-      "since": "2026-12-11T13:18:32.765261Z",
-      "version": null
-    },
-    {
-      "attempts": 1,
-      "created_at": "2026-12-11T14:14:59Z",
-      "package": "pyrmathroots",
-      "since": "2026-12-11T13:18:32.765261Z",
-      "version": null
-    },
-    {
-      "attempts": 1,
-      "created_at": "2026-12-11T14:18:04Z",
-      "package": "pyrmathsequences",
-      "since": "2026-12-11T13:18:32.765261Z",
-      "version": null
-    },
-    {
-      "attempts": 1,
-      "created_at": "2026-12-11T14:12:17Z",
-      "package": "pyrmathteos10",
-      "since": "2026-12-11T13:18:32.765261Z",
-      "version": null
-    },
-    {
-      "attempts": 1,
-      "created_at": "2026-12-11T13:57:45Z",
-      "package": "pyrmathuncertain",
-      "since": "2026-12-11T13:18:32.765261Z",
-      "version": null
-    },
-    {
-      "attempts": 1,
-      "created_at": "2026-12-11T14:00:52Z",
-      "package": "pyrmathunitsglue",
-      "since": "2026-12-11T13:18:32.765261Z",
-      "version": null
-    },
-    {
-      "attempts": 1,
-      "created_at": "2026-12-11T13:57:14Z",
-      "package": "pyrmathviewfactor",
-      "since": "2026-12-11T13:18:32.765261Z",
-      "version": null
-    },
-    {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-11T13:06:36Z",
       "package": "social-auth-gsis-mindig",
       "since": "2026-12-11T12:18:30.546089Z",
       "version": null
     },
     {
-      "attempts": 1,
-      "created_at": "2026-12-11T13:22:36Z",
-      "package": "tree-sitter-angular-html",
-      "since": "2026-12-11T13:18:32.765261Z",
-      "version": null
-    },
-    {
-      "attempts": 1,
-      "created_at": "2026-12-11T13:40:18Z",
-      "package": "tree-sitter-mssql",
-      "since": "2026-12-11T13:18:32.765261Z",
-      "version": null
-    },
-    {
-      "attempts": 1,
-      "created_at": "2026-12-11T13:49:00Z",
-      "package": "tree-sitter-razor-modern",
-      "since": "2026-12-11T13:18:32.765261Z",
-      "version": null
-    },
-    {
-      "attempts": 1,
-      "created_at": "2026-12-11T13:38:48Z",
-      "package": "tree-sitter-scss-modern",
-      "since": "2026-12-11T13:18:32.765261Z",
-      "version": null
-    },
-    {
-      "attempts": 1,
-      "created_at": "2026-12-11T14:01:03Z",
-      "package": "tree-sitter-vbnet-modern",
-      "since": "2026-12-11T13:18:32.765261Z",
-      "version": null
-    },
-    {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-11T11:36:26Z",
       "package": "unswayed",
       "since": "2026-12-11T11:21:59.917658Z",
       "version": null
     },
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-11T11:29:58Z",
       "package": "vessel-storage",
       "since": "2026-12-11T11:21:59.917658Z",
       "version": null
-    },
-    {
-      "attempts": 2,
-      "created_at": "2026-12-11T12:41:20Z",
-      "package": "vogls",
-      "since": "2026-12-11T12:18:30.546089Z",
-      "version": null
     }
   ],
-  "serial": 44944615,
+  "serial": 44948227,
   "source_truncated": false,
-  "window": "2026-12-11T14:20:28.041463Z"
+  "window": "2026-12-11T15:18:35.386263Z"
 }
