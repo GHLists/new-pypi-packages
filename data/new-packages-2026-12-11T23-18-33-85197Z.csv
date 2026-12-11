@@ -1,0 +1,32 @@
+created_at,package,version,author,license,size,summary
+2026-12-11T22:20:17Z,wanshape,0.5.0,Chris,MIT,162920,"Apply netem/tc WAN impairments to one container, one service's ports, or one libvirt VM"
+2026-12-11T22:20:19Z,snapgit,0.1.1,Prevalex,MIT,65518,"Verified ZIP snapshots of Git working trees, including local and ignored files"
+2026-12-11T22:20:24Z,pqc-posture-mcp,1.0.0,The pqc-posture-mcp Authors,Apache-2.0,883899,"Post-Quantum Cryptography (FIPS 203/204, CNSA 2.0, CycloneDX 1.6 CBOM) and Zero-Trust Architecture MCP servers with formal mathematical verification and OWASP/NIST/CMMC/FedRAMP controls — by Tyrvant…"
+2026-12-11T22:20:51Z,phlo-duckdb,0.0.0,,AGPL-3.0-or-later,1199,Placeholder for the phlo duckdb package; install a later version.
+2026-12-11T22:20:52Z,phlo-ducklake,0.0.0,,AGPL-3.0-or-later,1218,Placeholder for the phlo ducklake package; install a later version.
+2026-12-11T22:20:53Z,phlo-files,0.0.0,,AGPL-3.0-or-later,1188,Placeholder for the phlo files package; install a later version.
+2026-12-11T22:20:54Z,phlo-fivetran,0.0.0,,AGPL-3.0-or-later,1218,Placeholder for the phlo fivetran package; install a later version.
+2026-12-11T22:24:58Z,argward,0.1.0,,MIT,40278,Argward Developer CLI & Cloud MCP client — Security without barriers. Detect. Track. Protect.
+2026-12-11T22:27:36Z,exorcise,0.1.0,"""N. Sriram"" <comunaware@gmail.com>",MIT,177912,Detect careless and insufficient-effort survey responses.
+2026-12-11T22:27:45Z,paygate-to,1.0.0,PayGate.to,MIT,82588,"Python SDK for PayGate.to: card and crypto payments without KYC, instant payouts to your own wallet, and signed callback verification."
+2026-12-11T22:30:02Z,dex-connector-elasticsearch,0.2.0,,MIT,112368,Elasticsearch connector for Dex Python Flows
+2026-12-11T22:31:31Z,dex-connector-eventbrite,0.2.0,,MIT,127302,Eventbrite connector for Dex Flows
+2026-12-11T22:32:13Z,kirby-command,0.2.0,PeterB,PolyForm Noncommercial License 1.0.0,34886,"Who is acting in Kirby (a person or an AI GM), for which tenant, and the one GM check"
+2026-12-11T22:32:23Z,kirby-build-store,0.3.0,PeterB,PolyForm Noncommercial License 1.0.0,39511,"One relational mapping of kirby-cost's build doc, shared by the Kirby codex and campaign services"
+2026-12-11T22:33:05Z,dex-connector-freshbooks,0.2.0,,MIT,97745,FreshBooks connector for Dex Flows
+2026-12-11T22:33:50Z,small-business-finance-formulas,1.0.0,Kelvarion Works,MIT,65703,"Zero-dependency Python formulas for contractors, landlords, freelancers and online sellers: markup vs margin, burdened labor rate, truck roll price, cap rate, cash-on-cash, DSCR, BRRRR, utilization,…"
+2026-12-11T22:36:24Z,atonode-collector,0.2.0,Atonode,LicenseRef-Proprietary,40594,Read-only Linux and ROS inventory collector and SDK for Atonode
+2026-12-11T22:37:48Z,solvezilla-checker,1.0.13,,Apache-2.0,5710162,"Standalone Apache-2.0 exact certificate and solution verifier for LP, MIP, conic, and smooth NLP optimization"
+2026-12-11T22:45:53Z,geoobb,0.1.0,Raphael Laude,MIT,12960,Utilities for calculating oriented bounding boxes of shapely geometries.
+2026-12-11T22:47:22Z,periastra-coolops,0.5.0,Swapnil Kumar Singh <swapnilsingh.ph@gmail.com>,Apache-2.0,313265,"Physics-Verified AI Data-Center Liquid-Cooling Digital Twin, Uncertainty/OOD Abstention, 11-Mode Industrial Safety Guard, IPMVP M&V & 3D CAD/NS-CFD Suite."
+2026-12-11T22:47:49Z,paygate-discord,1.0.0,PayGate.to,MIT,50714,"PayGate.to payments for Discord bots (discord.py): card, hosted multi-coin and in-chat crypto payments with verified callbacks and a paid event."
+2026-12-11T22:50:05Z,paygate-telegram,1.0.0,PayGate.to,MIT,52644,"PayGate.to payments for Telegram bots (aiogram, python-telegram-bot): card, hosted multi-coin and in-chat crypto payments with verified callbacks and a paid event."
+2026-12-11T22:53:33Z,flet-admob,0.1.1,Flet contributors <hello@flet.dev>,Apache-2.0,115315,Display Google Ads in Flet apps.
+2026-12-11T22:53:41Z,cytoplex,0.1.0,,MIT OR Apache-2.0,170681864,"Lazy, streaming single-cell analysis, written in Rust, used from Python."
+2026-12-11T22:54:14Z,opmem,0.1.0a2,Aaditya Rajgor,Apache-2.0,153451,"Origin-paged long-term memory for LLM agents in one local SQLite file, with an MCP server."
+2026-12-11T22:55:56Z,asyn-scan,1.0.1,logical,MIT,11803,Simple async TCP port scanner
+2026-12-11T22:56:09Z,etsi-portal-tool,2026.12.2,Jan Reimes,MIT,39392000,"CLI, MCP server, and local web GUI/PWA for the ETSI portal (portal.etsi.org)"
+2026-12-11T23:00:10Z,zwicky,0.1.0a1,,,17032,Installs and guides an AI-assisted development harness.
+2026-12-11T23:01:36Z,tresd,1.0.1,,,525371,TRES D - 3D Engine
+2026-12-11T23:02:02Z,monocle-portal,2.2.2,"""Max Biryukov (UncraftedName)"" <uncraftedname@gmail.com>",MIT,3280346,"A wrapper of the C++ angle glitch library ""monocle"""
+2026-12-11T23:13:37Z,ohmyspools,1.0.3,TheCoffeeMonster,,464469,Local filament and 3D-print tracker with Orca Slicer integration
