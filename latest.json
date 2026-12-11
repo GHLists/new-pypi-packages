@@ -1,69 +1,34 @@
 {
   "list": {
-    "count": 70,
-    "from": "2026-12-11T14:20:28.041463Z",
-    "path": "data/new-packages-2026-12-11T15-18-35-386263Z.csv",
-    "to": "2026-12-11T15:18:35.386263Z"
+    "count": 54,
+    "from": "2026-12-11T15:18:35.386263Z",
+    "path": "data/new-packages-2026-12-11T16-21-27-623333Z.csv",
+    "to": "2026-12-11T16:21:27.623333Z"
   },
   "pending": [
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-11T14:27:53Z",
       "package": "bea-client",
       "since": "2026-12-11T14:20:28.041463Z",
       "version": null
     },
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-11T13:21:03Z",
       "package": "deja-cache",
       "since": "2026-12-11T13:18:32.765261Z",
       "version": null
     },
     {
-      "attempts": 3,
-      "created_at": "2026-12-11T12:20:04Z",
-      "package": "goose-pyext",
-      "since": "2026-12-11T12:18:30.546089Z",
-      "version": null
-    },
-    {
-      "attempts": 2,
-      "created_at": "2026-12-11T13:22:53Z",
-      "package": "mythencal",
-      "since": "2026-12-11T13:18:32.765261Z",
-      "version": null
-    },
-    {
       "attempts": 4,
-      "created_at": "2026-12-11T11:45:40Z",
-      "package": "public_transportation",
-      "since": "2026-12-11T11:21:59.917658Z",
-      "version": null
-    },
-    {
-      "attempts": 3,
       "created_at": "2026-12-11T13:06:36Z",
       "package": "social-auth-gsis-mindig",
       "since": "2026-12-11T12:18:30.546089Z",
       "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-11T11:36:26Z",
-      "package": "unswayed",
-      "since": "2026-12-11T11:21:59.917658Z",
-      "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-11T11:29:58Z",
-      "package": "vessel-storage",
-      "since": "2026-12-11T11:21:59.917658Z",
-      "version": null
     }
   ],
-  "serial": 44948227,
+  "serial": 44951206,
   "source_truncated": false,
-  "window": "2026-12-11T15:18:35.386263Z"
+  "window": "2026-12-11T16:21:27.623333Z"
 }

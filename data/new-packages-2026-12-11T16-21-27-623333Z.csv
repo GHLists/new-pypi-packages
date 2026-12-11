@@ -1,0 +1,55 @@
+created_at,package,version,author,license,size,summary
+2026-12-11T11:36:26Z,unswayed,0.1.0,Sinna19,MIT,190918,"Pressure-test policy-bound LLM agents across whole conversations, with a calibrated judge."
+2026-12-11T12:20:04Z,goose-pyext,0.1.0,,,40786,Turn a Goose library's export fns into a CPython extension module
+2026-12-11T13:22:53Z,mythencal,2026.12.0,,,954214,Experimental calibration software.
+2026-12-11T15:19:16Z,mjcad,0.1.0,Artur Galstyan,,2393,Add your description here
+2026-12-11T15:19:23Z,itu-sdk,0.1.0,Ata Türkoğlu,MIT,148730,"Python SDK, CLI and AI-agent skills for Istanbul Technical University's websites (Kepler/OBS, Ninova, ITU Helper)."
+2026-12-11T15:24:25Z,arcalira,0.1.0a1,David Palao,,45808,Inspect archive packs for the Arcalira remote archive filesystem project
+2026-12-11T15:24:36Z,langchain-leashgate,0.1.0,,MIT,10902,"LangChain middleware: every tool call your agent makes is checked against your Leashgate rules before it runs (allow, hold for human approval, or block)."
+2026-12-11T15:26:29Z,jccs-cpp,1.0.0,,GPL-3.0-or-later,531540,"Official C++ addon of JCCS: C++ Core Guidelines and Google C++ Style Guide checks, with a pure-Python C++ frontend."
+2026-12-11T15:26:50Z,cf-concept-provider,0.1.0,,,11102,Declarative semantic provider contract and pure reference selection.
+2026-12-11T15:28:06Z,perf-watcher,1.1.7,,MIT,60861,On-demand Windows performance diagnosis and optional monitoring
+2026-12-11T15:28:19Z,facetex,2.0.1,Kias Henry,AGPL-3.0-or-later,1586225,"Commercial C11+GMP Exact Rational Optimization & Certification Engine (Native Bounded LP, Farkas/Ray Proofs, P-LCP, Multi-Scale LP, Delta-Modular ILP)"
+2026-12-11T15:29:26Z,jccs-python,1.0.0,,GPL-3.0-or-later,503370,"Official JCCS addon: PEP 8, Google and PEP 257 style checks for Python sources."
+2026-12-11T15:30:01Z,forest-change-toolkit,0.3.1,Veerendra Kosuri,MIT,80975,Reproducible forest-change screening from Sentinel-2 imagery.
+2026-12-11T15:30:35Z,pyusort,2.0.0,The Economist <29724411+econcz@users.noreply.github.com>,MIT,32215,"Stable, locale-aware sorting with first/last words and missing-value placement; the Python version of Stata's usort (also in R: rusort, Julia: USort.jl, MATLAB/Octave: musort)"
+2026-12-11T15:33:22Z,asyncua-codegen,0.1.0,Mertkan Kececi,MIT,143446,Generate typed async Python OPC UA clients and servers from NodeSet2 XML files
+2026-12-11T15:33:30Z,anyshipping,0.1.0a1,anyshipping contributors,MIT,171415,"Provider-independent, typed parcel shipping interface (quotes, explicit purchase, documents, tracking) with optional Django glue."
+2026-12-11T15:33:57Z,wosb-code,1.0.2,WOSB,MIT,174747,CLI-Р°РіРµРЅС‚ WOSB Code РґР»СЏ РґРѕСЃС‚СѓРїР° Рє РЅРµР№СЂРѕСЃРµС‚СЏРј С‡РµСЂРµР· WOSB AI
+2026-12-11T15:34:29Z,signalgate-oss,0.0.0,,,2068,Name reserved for the SignalGate open-source Python client; the package arrives with 0.1.0.
+2026-12-11T15:34:35Z,callform,0.1.0,lumiqo,MIT,25174,AI-native procedural modeling framework built on ordinary Python call trees
+2026-12-11T15:35:05Z,kr-broker,0.8.1,,MIT,1184720,한국 증권사(KB증권·한국투자증권·토스증권) API 를 ccxt 처럼 쓰는 Python 라이브러리
+2026-12-11T15:36:33Z,prawnwire,0.1.0,Prawnwire,MIT,82888,The official Python client for the Prawnwire email API.
+2026-12-11T15:36:37Z,flarepost,0.1.0,Javier Blanco,MIT,108219,"An MCP server for incident response: incidents, timelines, runbooks and Slack updates."
+2026-12-11T15:38:08Z,gflow-py,0.2.1,Frank Song,MIT,511410,"Unofficial Python SDK, CLI, and dual-mode MCP server (stdio + remote HTTP OAuth) for Google Flow (Veo 3.1, Omni 1.2, Nano Banana, Scene Builder)."
+2026-12-11T15:38:39Z,mmc-client,2.1.0rc1,,,5004,Python Client SDK for MMC Server
+2026-12-11T15:38:45Z,mmc-worker,2.1.0rc1,,,2214203,Python Worker SDK for MMC Server
+2026-12-11T15:39:26Z,central-bank-rates,0.1.0,,MIT,19201,"Zero-dependency offline central bank policy rate resolver (30 countries / 9 official banks + Eurozone), basis-point & Fed spread calculator, cycle stance classifier, and rate-decision analyzer for Py…"
+2026-12-11T15:39:49Z,turbomace,0.1.0,"George E. H. Smith, David O. Scanlon",MIT AND LGPL-3.0-or-later AND Apache-2.0,426214385,"Fast standalone inference for MACE interatomic potentials on CPU, CUDA, Metal, and experimental AMD HIP"
+2026-12-11T15:41:01Z,turbomace-cuda12,0.1.0,"George E. H. Smith, David O. Scanlon",MIT AND LGPL-3.0-or-later AND Apache-2.0,325902287,CUDA 12 GPU engine for TurboMACE (install with turbomace[cuda12])
+2026-12-11T15:42:37Z,boundkeep,0.1.0,,MIT,1495061,"Runtime guardrail for coding agents (Claude Code first): rules, session taint tracking and an optional LLM task-intent audit."
+2026-12-11T15:45:05Z,episteme-canvas,0.3.0,Alexander Katin,MIT,79863,Belief vs reality epistemic drift engine and MCP tools
+2026-12-11T15:47:04Z,goose-example,0.1.0,,,213991,Example Python package whose kernels are written in Goose
+2026-12-11T15:49:44Z,felibre,0.0.1,Benjamin Vial <bpmvial@gmail.com>,,1743,
+2026-12-11T15:50:28Z,pg-dumpster,0.1.1,,MIT,38593299,"Inspect and extract data from PostgreSQL custom-format dumps (pg_dump -Fc), locally or over HTTP"
+2026-12-11T15:51:13Z,remez,0.6.2,,MIT,1030040,"The Hebrew Torah, the Ramak's letter operations as callable tools, and a small kernel that checks formal claims about them."
+2026-12-11T15:51:46Z,interaxium,0.0.0,Andreas Stergiou <admin@interaxium.org>,,2151,Coming soon
+2026-12-11T15:53:38Z,drash,0.1.0,,MIT,135160,"An AI-driven exegesis generator: Claude proposes theorems about a passage of the Torah, a judge refines them, and remez proves one."
+2026-12-11T15:53:39Z,django-tripwire,0.2.0,Matthias Kestenholz <mk@feinheit.ch>,BSD-3-Clause,24658,Middleware banning clients which probe the site for vulnerabilities
+2026-12-11T15:54:16Z,flash-log-doctor,0.1.1,,,7183,Offline diagnosis of embedded boot and flash logs: get the cause and the fix.
+2026-12-11T15:55:53Z,domio,0.1.0,Dan Davison,,14010,Send messages about web page elements to an AI agent
+2026-12-11T15:56:06Z,colabmda,0.4.2,Shamrat Kumar Paul,MIT,392146,Colab-friendly modelling + MD workflows (Modeller + OpenMM)
+2026-12-11T15:57:45Z,uniraster,0.0.1,The UniRaster Team,Apache-2.0,3034,"Placeholder package for UniRaster, a SplitSpace batch camera renderer plugin for UniSim."
+2026-12-11T15:58:00Z,zedinify,0.1.0,Ilia Sharifi,MIT,26196,A collection of simple sample resources for Python.
+2026-12-11T16:00:09Z,rqark-voice,0.1.0,RedQueenArk,MIT,3188856,"Speech to text, wake word, voice activity detection and text to speech for rqark agents"
+2026-12-11T16:00:23Z,recaptcha-password-check-helpers,0.1.0,reCAPTCHA Team,,25079,Python client library for reCAPTCHA's private password check service
+2026-12-11T16:02:51Z,g4-netprobe,0.2.0,Gabriel Lucas,MIT,59635,"Fast asynchronous TCP port scanner with banner grabbing, service fingerprinting, TLS inspection and scan diffing."
+2026-12-11T16:03:29Z,polarwire,0.1.0,,,766435,A desktop visual data-workflow designer built on Polars.
+2026-12-11T16:04:15Z,ulostfiles,0.0.1,Andrew Udvare <audvare@gmail.com>,MIT,44963,Find files in your home directory that are unlikely to be used any-more.
+2026-12-11T16:04:35Z,asfcycle,0.0.1,ASF Tooling,Apache-2.0,36039,Release commands and checks for ASF Python packages published through ATR
+2026-12-11T16:04:57Z,letterhead,0.1.0,Letterhead,MIT,146194,The official Python SDK for the Letterhead API.
+2026-12-11T16:05:02Z,emeans-lightrag,0.1.0,ogaude <ogaude.code@proton.me>,MIT,100498,e-means for LightRAG: embedding-based entity deduplication and a diversity reranker
+2026-12-11T16:05:52Z,azure-platform-engineering-toolkit,0.1.0,Azure Platform Engineering Toolkit contributors,MIT,29651,A modular toolkit for Azure platform engineering
+2026-12-11T16:07:38Z,telc,0.0.2,KurimuzonAkuma,LGPL-3.0-or-later,8726808,"Elegant, modern and asynchronous Telegram MTProto API framework in Python for users and bots"
+2026-12-11T16:16:34Z,p115302,0.0.1,ChenyangGao,MIT,41459,115 302 backend
+2026-12-11T16:18:23Z,operandi,1.0.0,Carlos Lurqui,MIT,73494,"A modular Python framework for building, executing and managing command-line applications."
