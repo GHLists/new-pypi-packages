@@ -1,0 +1,32 @@
+created_at,package,version,author,license,size,summary
+2026-12-11T12:14:13Z,scenshop,1.0.1,Mahamudul Hasan,Apache-2.0,825251,AI video and audio dubbing engine with a CLI and a REST API.
+2026-12-11T12:15:54Z,targa-wording,0.1.0,Targa,MIT AND Unicode-3.0,2702980,"Find the wording of scams and abuse in messages and profiles (investment, job, romance, giveaway, marketplace, impersonation, phishing, adult, account sales, extortion) by weighing signal families, w…"
+2026-12-11T12:16:15Z,slsm,1.0.0,Dennis Rosa,MIT,46257,Self-hosted Stremio add-on for managing local subtitles
+2026-12-11T12:16:42Z,prepkat,0.0.2,Jonathan Kenyon <jonathan.simon.kenyon@gmail.com>,MIT,14960,A repository of useful routines for preparing MeerKAT data for processing.
+2026-12-11T12:16:59Z,qdash-plugin-sdk,1.11.1b1675,OQTOPUS Team <oqtopus-team@googlegroups.com>,Apache-2.0,164944,Contracts for QDash backend and calibration task plugins
+2026-12-11T12:20:44Z,veratag-django-cms-extension,1.0.0,Kladero GmbH,GPL-2.0-or-later,733546,Synchronizes AI content disclosures with the vera[tag] platform and serves language-aware disclosures on django CMS sites.
+2026-12-11T12:20:50Z,typhonlight,0.7.0,Dmitry Moskvin (VBDUnit),Apache-2.0,1031411,A zero-dependency interpreter for a sandboxed subset of Python
+2026-12-11T12:22:04Z,beaconmc,0.2.0,Omlettuce,MIT,401407,"Compiler for Beacon, a small language that builds Minecraft datapacks"
+2026-12-11T12:24:23Z,typhonheavy,0.13.1,Dmitry Moskvin (VBDUnit),Apache-2.0,1884580,A zero-dependency interpreter for a sandboxed subset of Python with host-defined facades
+2026-12-11T12:27:24Z,pst-unifie,0.1.4,,,116658,Moteur officiel PST UNIFIE avec connexion universelle PST et AI pour toutes applications
+2026-12-11T12:29:35Z,maritime-ais-mcp,0.1.0,,MIT,36368,MCP connector for the AISStream live-vessel feed.
+2026-12-11T12:32:27Z,deneg,0.1.0,Igor `idle sign` Starikov <idlesign@yandex.ru>,BSD-3-Clause,323354,Double-entry finance ledger
+2026-12-11T12:32:27Z,ovos-phal-plugin-sj201-leds,0.1.1a1,,Apache-2.0,19135,Shows the OVOS state on the LED ring of the SJ201 board through the leds-sj201 kernel driver
+2026-12-11T12:32:35Z,veratag-wagtail-app,1.0.0,Kladero GmbH,GPL-2.0-or-later,1120019,Synchronizes AI content disclosures with the vera[tag] platform and serves language-aware disclosures on Wagtail sites.
+2026-12-11T12:33:33Z,tfnsw-trip-planner-mcp,0.1.2,Maksym Kozlenko,MIT,64433,MCP server exposing the Transport for NSW Trip Planner APIs
+2026-12-11T12:36:58Z,rechnungsrabe,0.1.0,Coloqa GmbH,MIT,15920,"Rechnungsrabe API SDK: create, validate, send and receive German e-invoices (ZUGFeRD, XRechnung)"
+2026-12-11T12:41:26Z,caishi-mcp,0.1.2,tanbopiao,MIT,15653,"caishi 采诗 — Xiaohongshu (RedNote) public note search/content/comments MCP server. Pure stdlib, single file, no headless browser."
+2026-12-11T12:42:40Z,docindex-mcp-server,0.3.0,Dmitry Uraev,MIT,1606081,Build searchable documentation indexes and serve them over MCP
+2026-12-11T12:43:18Z,staf,0.1.0,"Marc Altmann, Tobias Kilgus, Peter Kompiel",AGPL-3.0-or-later,2250426,Speech transcript annotation format
+2026-12-11T12:45:34Z,tassi,0.1.0,Tassi,MIT,38330,Official Python library for the Tassi logistics API.
+2026-12-11T12:49:58Z,vibewrapped,0.1.0,,MIT,183553,"See how you work with AI: local stats, limits, friction and a working-style profile from your Claude Code, Codex, OpenCode and Ollama history."
+2026-12-11T12:52:57Z,statespace-toolkit,1.0.0,Joshua C. C. Chan,MIT,137992,Bayesian state space models: the Python version of statespace-toolkit
+2026-12-11T12:53:49Z,cutctl,0.2.2,,Apache-2.0,8165517,"Local, deterministic video editing engine and MCP server for AI agents"
+2026-12-11T12:57:15Z,transit-mobility-mcp,0.1.0,,MIT,35803,MCP connector for operator GBFS bikeshare feeds.
+2026-12-11T12:58:07Z,legisbr,0.1.0,Felipe Oliveira,MIT,1171198,"Async web scraper for Brazilian federal and state legislation, with PDF/OCR extraction and structured data output."
+2026-12-11T13:01:55Z,chidflow,0.1.0a1,ChidFlow Team,BSL-1.1,221913,Runtime Graph Execution Proxy & Clearinghouse for Autonomous AI Agents (Developer Preview)
+2026-12-11T13:01:57Z,chidflow-langgraph,0.1.0a1,ChidFlow Team,Apache-2.0,2760,Drop-in Min-Cut runtime security & cryptographic authorization for LangGraph and LangChain agents (Developer Preview)
+2026-12-11T13:04:05Z,tree-sitter-aspx,1.1.0,M. Reifschneider,MIT,207940,Tree-sitter grammar for ASP.NET Web Forms markup
+2026-12-11T13:04:16Z,kdboost,0.1.0,"Timothy De Deyn, Arnault-Quentin Vermillet, Albert J. Kooistra","Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",352506,KDBoost: Probabilistic Boosting with Domain Kernels for Interpretable Scientific Prediction
+2026-12-11T13:12:34Z,pristine-cli,0.17.0,Matthias Laithier,MIT,976041,Predictable code structure and defect checks for AI coding agents.
+2026-12-11T13:14:27Z,ok-opencv-minimal,5.1.0.95,ok-oldking,Apache 2.0,22524095,"Unofficial minimal OpenCV build for image processing, without video I/O or FFmpeg."
