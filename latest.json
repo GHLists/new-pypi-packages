@@ -1,27 +1,20 @@
 {
   "list": {
-    "count": 46,
-    "from": "2026-12-11T16:21:27.623333Z",
-    "path": "data/new-packages-2026-12-11T17-18-34-766907Z.csv",
-    "to": "2026-12-11T17:18:34.766907Z"
+    "count": 44,
+    "from": "2026-12-11T17:18:34.766907Z",
+    "path": "data/new-packages-2026-12-11T18-18-40-815202Z.csv",
+    "to": "2026-12-11T18:18:40.815202Z"
   },
   "pending": [
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-11T14:27:53Z",
       "package": "bea-client",
       "since": "2026-12-11T14:20:28.041463Z",
       "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-11T13:21:03Z",
-      "package": "deja-cache",
-      "since": "2026-12-11T13:18:32.765261Z",
-      "version": null
     }
   ],
-  "serial": 44954062,
+  "serial": 44956322,
   "source_truncated": false,
-  "window": "2026-12-11T17:18:34.766907Z"
+  "window": "2026-12-11T18:18:40.815202Z"
 }

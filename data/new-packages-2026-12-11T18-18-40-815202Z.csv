@@ -1,0 +1,45 @@
+created_at,package,version,author,license,size,summary
+2026-12-11T17:18:54Z,zabbix-mcp-server,1.48,initMAX s.r.o.,AGPL-3.0-only,12378267,Production-quality MCP server for the complete Zabbix API
+2026-12-11T17:19:43Z,geolloyd,0.1.0,Nathan Mankovich,MIT,1163121,"A scikit-learn-compatible Lloyd (k-means) engine for expensive, user-supplied distances and means."
+2026-12-11T17:20:19Z,fast-qrcode-py,0.1.0,,Apache-2.0,3604970,"Drop-in, Rust-accelerated QR code generator for Python"
+2026-12-11T17:23:32Z,apitap-mcp,0.69.3,apitap <hello@apitap.dev>,MIT,50297,"Official Model Context Protocol (MCP) server and AI Harness for apitap — wire-speed data transfer, batch CDC, and cross-database SQL in 256 MB."
+2026-12-11T17:25:38Z,encpro,0.0.1,EnCteX,Proprietary,2581,"EncPro (EnCteX): fundações e silos pelo Python, ligado à sua conta EncPro."
+2026-12-11T17:28:21Z,hegemony-inventory-nautobot,0.7.0,,AGPL-3.0-or-later,91505,Nautobot inventory provider plugin for Hegemony
+2026-12-11T17:29:03Z,antumbra,0.1.0,imadk07,Apache-2.0,128110,"Shows which production behaviours of an AI agent no eval run exercises, with uncertainty."
+2026-12-11T17:29:13Z,goguardian,1.2.1,UnicoLab,MIT,47087026,Check project structure and team rules from the terminal or browser
+2026-12-11T17:30:02Z,jf-pty-mcp,0.1.1,,MIT,103055,Persistent POSIX terminal sessions over the official Model Context Protocol
+2026-12-11T17:30:29Z,dup-proofpack,0.9.2,DUP Labs <gruver87@users.noreply.github.com>,MIT,200156,"Local + hybrid fail-closed content seal — RAS, triad, scorecard, operator policy gate, key lifecycle, lineage. Not C2PA."
+2026-12-11T17:31:29Z,atomli-dft-gpu-metal,0.2.0,,PolyForm-Strict-1.0.0,24428420,Precompiled Metal Naga IR GPU shader pack for atomli-dft
+2026-12-11T17:31:35Z,atomli-dft-gpu-vulkan,0.2.0,,PolyForm-Strict-1.0.0,30586853,Precompiled Vulkan SPIR-V GPU shader pack for atomli-dft
+2026-12-11T17:31:37Z,atomli-dispersion-gpu-metal,0.2.0,,LGPL-3.0-or-later,196885,Precompiled Metal SPIR-V GPU shader pack for atomli-dispersion
+2026-12-11T17:31:38Z,atomli-dispersion-gpu-vulkan,0.2.0,,LGPL-3.0-or-later,196902,Precompiled Vulkan SPIR-V GPU shader pack for atomli-dispersion
+2026-12-11T17:31:41Z,amberstudio,1.1.2,pgbarletta <pbarletta@gmail.com>,MIT,2671098,Python workflow to run Free Energy calculations
+2026-12-11T17:34:43Z,asciidocr,0.4.0,,MIT,18194679,Parse AsciiDoc and convert it to HTML or DOCX
+2026-12-11T17:35:01Z,slopstreamlit,4.2.0,Tyler Richards,MIT,369636,"Streamlit, but it looks like an LLM made it. ✨ It's not just a framework — it's a vibe."
+2026-12-11T17:35:15Z,stowpot,0.1.0,,AGPL-3.0-only,30221,Python client for the Stowpot REST API
+2026-12-11T17:36:39Z,eybond-local,0.1.1,,MIT,67795,Read compatible Eybond inverter loggers over a local network
+2026-12-11T17:37:26Z,mnt-ode,0.1.0,"Marcel Walter <marcel.walter@tum.de>, Jan Drewniok <jan.drewniok@tum.de>",MIT,957672,Explore Operational Domains of SiDB logic gates.
+2026-12-11T17:41:49Z,occt-headless,8.0.1.post1,,LGPL-2.1-only WITH OCCT-exception-1.0,102682152,"Headless Open CASCADE bindings for reading, sectioning and meshing IGES geometry"
+2026-12-11T17:43:08Z,toolgram,0.1.0,Toolgram <support@toolgram.app>,MIT,15801,"OpenAI-compatible AI API client. One key, every model. Pay per token with USDT on TON."
+2026-12-11T17:44:59Z,gdgps-apps-client,0.0.0,Brian Kohan <bkohan@jpl.nasa.gov>,,4188,To use the apps webservice visit https://apps.jpl.nasa.gov and create an account
+2026-12-11T17:45:00Z,hasami-nlp,26.12.102,,MIT AND NAIST-2003 AND Apache-2.0 AND BSD-3-Clause,5378016,High-performance Japanese morphological analyzer
+2026-12-11T17:45:01Z,chesscore,0.1.0,,,39442,A beginner-friendly Python chess engine with built-in search and evaluation
+2026-12-11T17:46:51Z,aiofireservicerota,0.1.0,Ron Klinkien <ron@cyberjunky.nl>,MIT,26722,Asynchronous Python client for the FireServiceRota and BrandweerRooster API
+2026-12-11T17:48:19Z,sparkdata-mcp,0.1.0,SparkData <dev-account@spark-data.cn>,Apache-2.0,118192,"Official lightweight local read-only MCP server for structured China A-share, index, and fund/ETF market & corporate financial data."
+2026-12-11T17:49:00Z,synqra,0.1.3,Parshwa,LicenseRef-PolyForm-Noncommercial-1.0.0,62827,"Python FFI bindings for Synqra: threads, mutexes, atomics, semaphores and thread pools."
+2026-12-11T17:53:52Z,devfoundry,0.1.3,Parshwa,LicenseRef-PolyForm-Noncommercial-1.0.0,79090,"Python FFI bindings for Devfoundry: command-line parsing, diagnostics, timers and benchmarks."
+2026-12-11T17:54:11Z,is-ai-agent,0.9.0,Alasdair Brown,,38876,"Detect whether the current process is being invoked by an AI coding agent, and identify which one."
+2026-12-11T17:55:42Z,lionsearch,0.1.0,rendord,MIT,33759,"Typed Brave Search client (web, news, fetch-to-text) mapping responses into a protobuf schema."
+2026-12-11T17:55:54Z,lionsearch-mcp,0.1.0,rendord,MIT,37739,"MCP server for Brave Search with a local SQLite store, audit log and stats."
+2026-12-11T17:56:15Z,apdo,1.0.0,OmegaMc1331,MIT,488779,Benchmark-driven optimizer for PyTorch DataLoader and end-to-end training throughput
+2026-12-11T18:00:15Z,lockspan,0.1.3,Parshwa,LicenseRef-PolyForm-Noncommercial-1.0.0,63568,"Python FFI bindings for Lockspan: hashing, MACs, key derivation, AEAD encryption and secure random numbers."
+2026-12-11T18:00:16Z,agent-crosshand,1.0.0,,MIT,179881,"Claude Code orchestrates headless agent CLIs (codex, agy, kiro, copilot) as workers"
+2026-12-11T18:01:11Z,visioncanvas,0.6.1,Mohamad Hallak,Apache-2.0,933927,Apply OpenCV functions through menus in your browser and see the equivalent Python code.
+2026-12-11T18:01:16Z,latticegate,0.2.0,The latticegate authors,Apache-2.0 OR MIT,6212689,"Post-quantum authentication for Python: ML-DSA signed JWTs (RFC 9964), an access-token issuer, a cached remote JWK Set, and FastAPI, Django and Flask middleware, on the latticegate Rust core. Experim…"
+2026-12-11T18:07:17Z,dengyie-automation-kit,0.6.1,mango,,173933,Python-first automation application toolkit for website and Android workflows
+2026-12-11T18:10:28Z,mark-agent-sdk,0.18.0,Optimizely <opal-team@optimizely.com>,MIT,463554,Mark Agent SDK: an async Python client for invoking Mark agents over REST and socket.io.
+2026-12-11T18:12:05Z,x402identity-payee,0.1.0,,MIT,44566,Verify x402 payees by their ENS name: the name's onchain records bind the origin and payTo (payee-name extension).
+2026-12-11T18:14:32Z,hegemony-steps-jira,0.60.0,,AGPL-3.0-or-later,91740,"Jira step handlers and approval provider for Hegemony (issues, transitions, approvals)"
+2026-12-11T18:16:35Z,neve,0.0.1,Piotr Godlewski,MIT,3929,"Névé: error-bounded, pick-and-mix compression of ERA5 weather grids (placeholder; the decoder release follows shortly)"
+2026-12-11T18:16:57Z,coffee-etl,0.1.0,thewindear,"MIT License Copyright (c) 2026 thewindear Permission is hereby granted, free of charge, to any pers…",413062,"Lightweight, high-concurrency async ETL framework for Python"
+2026-12-11T18:17:15Z,ml4legos,0.1.0,Javier,BSD-3-Clause,325396,"Construcción de modelos de machine learning por piezas sobre scikit-learn, con un flujo inspirado en PyCaret."
