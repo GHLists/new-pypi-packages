@@ -1,0 +1,33 @@
+created_at,package,version,author,license,size,summary
+2026-12-11T00:20:18Z,nvrx-checkpointing,0.0.0a0,NVIDIA Kitmaker Team,Apache-2.0,1102,Zero version placeholder for nvrx_checkpointing
+2026-12-11T00:20:54Z,cf-domain-watcher,0.1.0,Diego Gamboa,MIT,67920,Watch a domain and register it through the Cloudflare Registrar API when it becomes available
+2026-12-11T00:26:09Z,swiftflow-dispersion,0.1.0a3,Ugwiyeon Lee,MIT,216819,"Fast 3D gas dispersion around buildings, barriers, and industrial equipment"
+2026-12-11T00:26:38Z,wish-vlm,1.0.0,"Karim Wahba, Madhav Iyengar, Walid Bousselham, Hilde Kuehne",MIT,332517,WISH: Word-Informed Selection of Heads for Vision-Language Explainability
+2026-12-11T00:27:05Z,dbshare,0.0.0a1,,,30974,Publish SQLite databases on dbshare.town from the command line
+2026-12-11T00:27:53Z,tidydiff,0.1.0,lxlowblood,MIT,30835,"Fast in-database diffs of SQL tables, queries and dataframes, for any SQL dialect"
+2026-12-11T00:29:50Z,xiangxu,0.1.1,tanbopiao,MIT,15742,"xiangxu 象胥 — turn any OpenAPI 3.x spec into an MCP server; tools/call forwarded as real HTTP calls. Pure stdlib, single file, zero dependencies."
+2026-12-11T00:31:21Z,acps-lab-data-analyzer,1.0.0,ACPs Lab Data Analyzer Engineering,MIT,45341,"Research-grade multi-agent laboratory data analysis for university physics reports, high-school error analysis and experimental R&D. Cleaner, Error Calculator and Report Writer agents on acps-sdk 2.1…"
+2026-12-11T00:32:36Z,miniframe,1.0.0,João Camacho,MIT,91574,Gaussian-process frameworks for jointly modelling stellar activity indicators
+2026-12-11T00:36:40Z,ohisama,0.1.0,Joshua Hoskins <joshua.hoskins@nao.ac.jp>,,37407,Sky Calibration Prototype for Single Dish Radio Astronomy
+2026-12-11T00:38:31Z,keysteward,2.0.0,ILDAN,Apache-2.0,1586431,A local credential broker for named secrets: it serves them only to sanctioned tools.
+2026-12-11T00:39:21Z,eyetek,0.11.0,Robert Taylor <robert@humaticlabs.com>,Apache-2.0,17996406,"Open-source eye, head and gesture tracking engine for hands-free apps, using an ordinary webcam."
+2026-12-11T00:39:23Z,eyetek-mouse,0.11.0,Robert Taylor <robert@humaticlabs.com>,Apache-2.0,201071,"Eyetek Mouse: move the mouse pointer where you point, and click with gestures, using Eyetek's webcam eye and head tracking."
+2026-12-11T00:39:30Z,eyetek-client,0.11.0,Robert Taylor <robert@humaticlabs.com>,Apache-2.0,49918,"Python client for Eyetek, the webcam eye, head and gesture tracking engine."
+2026-12-11T00:41:17Z,eyetek-demo,0.11.0,Robert Taylor <robert@humaticlabs.com>,Apache-2.0,160707,Desktop demo app for Eyetek: an on-screen keyboard typed on with gaze and gestures.
+2026-12-11T00:42:03Z,reliability-tests,0.0.1,,,65983,The reliability_tests package aims to run a huge set of existing reliability tests over Cranfield-style IR evaluation corpora to verify the reliability.
+2026-12-11T00:42:41Z,statelicense-sdk,0.1.1,,MIT,14769,Python SDK for StateLicense contractor license verification and monitoring
+2026-12-11T00:43:17Z,predictionlab,0.1.0,,,204363478,Python SDK for Prediction Lab
+2026-12-11T00:45:46Z,tokenhubs,0.1.0,mk-kilo,"MIT License Copyright (c) 2026 mk-kilo Permission is hereby granted, free of charge, to any person…",60486,"Dated, sourced LLM API price dataset and a tiny offline CLI: estimate monthly cost, re-price usage logs, count tokens."
+2026-12-11T00:46:56Z,archivey-speedups,0.1.0,,MIT,5386256,Native (Rust) speedups for archivey: faster versions of its pure-Python decoders
+2026-12-11T00:50:46Z,pyrmathchemprops,0.1.1,,MIT OR Apache-2.0,1849484,"Calculate vapor pressure, heat capacity, liquid volume and transport properties from your coefficients."
+2026-12-11T00:52:02Z,volt-cli-sdk,0.2.2,Volt,,130686,Official Python wrapper for the Volt CLI
+2026-12-11T00:54:34Z,pyrmathcosmo,0.1.1,,MIT OR Apache-2.0,1653892,"Calculate cosmological distances, times, volumes and densities for flat and curved FLRW universes."
+2026-12-11T00:56:25Z,pyrmathcombustion,0.1.1,,MIT OR Apache-2.0,2466104,"Calculate combustion equilibrium, flame temperatures, reactions and rocket performance in Python."
+2026-12-11T00:58:08Z,changedetection.io-skin-catppuccin,0.1.1,Leigh Morresi and the changedetection.io contributors,MIT,797208,"Catppuccin skins for changedetection.io: Mocha, Macchiato and Frappé in dark mode, Latte in light"
+2026-12-11T01:04:33Z,pyrmathgum,0.1.1,Kevin J. Rice,MIT OR Apache-2.0,5021986,"Measurement uncertainty in Python: GUM, Welch-Satterthwaite and Monte Carlo (JCGM 101)."
+2026-12-11T01:06:19Z,lceda-mcp,0.1.0,iwonmo,MIT,6638,嘉立创EDA MCP - LCEDA MCP by iwonmo
+2026-12-11T01:12:51Z,edge-or-noise,1.0.0,Tiago Costa,MIT,140642,An AI research agent for trading strategies that can't fool itself.
+2026-12-11T01:13:48Z,pyrmathfluidchannel,0.1.1,,MIT OR Apache-2.0,4633046,"Calculate open-channel flow: depth, discharge, water surface profiles, hydraulic jumps, weirs and culverts."
+2026-12-11T01:14:53Z,pyrmathfluidnetwork,0.1.1,,MIT OR Apache-2.0,2535098,"Calculate head loss, pumps, tanks and steady or extended-period flow in water pipe networks."
+2026-12-11T01:16:22Z,cron-twinread,0.1.0,,MIT,29063,"Ask croniter, APScheduler, Celery, cron-parser, croner and node cron when one cron expression runs next, and list where they disagree"
+2026-12-11T01:17:08Z,accessible-line-mcp,1.0.0,tingtmu,MIT,74153,Background MCP server for LINE Desktop (Windows UI Automation) with a chat allowlist

@@ -1,34 +1,20 @@
 {
   "list": {
-    "count": 31,
-    "from": "2026-12-10T23:18:31.18828Z",
-    "path": "data/new-packages-2026-12-11T00-19-31-78495Z.csv",
-    "to": "2026-12-11T00:19:31.78495Z"
+    "count": 32,
+    "from": "2026-12-11T00:19:31.78495Z",
+    "path": "data/new-packages-2026-12-11T01-18-33-677353Z.csv",
+    "to": "2026-12-11T01:18:33.677353Z"
   },
   "pending": [
     {
-      "attempts": 4,
-      "created_at": "2026-12-10T20:39:31Z",
-      "package": "krypton-rs-client",
-      "since": "2026-12-10T20:18:33.962147Z",
-      "version": "0.1.0"
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-10T20:39:24Z",
-      "package": "publish-verifiers.yml",
-      "since": "2026-12-10T20:18:33.962147Z",
-      "version": null
-    },
-    {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-10T23:38:50Z",
       "package": "pyrmathc-hemprops",
       "since": "2026-12-10T23:18:31.18828Z",
       "version": null
     }
   ],
-  "serial": 44920186,
+  "serial": 44922075,
   "source_truncated": false,
-  "window": "2026-12-11T00:19:31.78495Z"
+  "window": "2026-12-11T01:18:33.677353Z"
 }
