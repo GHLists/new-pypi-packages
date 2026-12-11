@@ -1,0 +1,31 @@
+created_at,package,version,author,license,size,summary
+2026-12-11T01:21:39Z,pyrmathhelmholtz,0.1.1,,MIT OR Apache-2.0,3323271,"Thermodynamic properties from Helmholtz-energy equations of state, calculated by a Rust core."
+2026-12-11T01:22:24Z,pyrmathhtconv,0.1.1,Kevin J. Rice,MIT OR Apache-2.0,2385548,Calculate Nusselt numbers for forced and natural convection with textbook heat transfer correlations.
+2026-12-11T01:22:46Z,pyhedgebench,0.1.0,Taneeshk Patel,MIT,39674,"A reproducible benchmark for option hedging strategies, from Black-Scholes to deep hedging, on simulated and real market data"
+2026-12-11T01:25:11Z,optees,0.11.1rc1,Paolo Pietrelli,Apache-2.0,12151896,"Local optimization workbench and solver platform with versioned CLI, REST, and MCP interfaces."
+2026-12-11T01:25:52Z,tallyward,0.2.0,,PolyForm-Small-Business-1.0.0 AND Apache-2.0 AND CC-BY-4.0,962280,"Evidence-based AI asset discovery, consented guardrail probes and auditor-ready evidence bundles."
+2026-12-11T01:28:31Z,seikika-connector,0.2.0,,MIT,21798,Write pull connectors for Seikika's v1 stdio protocol
+2026-12-11T01:29:39Z,pyrmathfluidfriction,0.1.1,,MIT OR Apache-2.0,1677966,Calculate Darcy friction factors and pipe pressure drop in Python.
+2026-12-11T01:30:36Z,pyrmathknots,0.1.1,,MIT OR Apache-2.0,1485099,"Exact knot and braid invariants for Python: Jones, Alexander, Conway and HOMFLY-PT polynomials and more."
+2026-12-11T01:32:30Z,pyrmathextreme,0.1.1,,MIT OR Apache-2.0,3481045,"Extreme value statistics: GEV and GPD distributions, parameter fits, L-moments and return levels."
+2026-12-11T01:33:29Z,pyrmathexpmath,0.1.1,,MIT OR Apache-2.0,1512881,"Continued fractions, Pell equations, Pade approximants, PSLQ and LLL for Python."
+2026-12-11T01:35:01Z,jimmy-kafka,1.0.1,,,21836,"Kafka lab programs in Python: view and save them, with setup help"
+2026-12-11T01:38:09Z,pyrmathframe,0.1.1,,MIT OR Apache-2.0,4820355,"Displacements, reactions and member forces of linear elastic plane frames and trusses."
+2026-12-11T01:42:38Z,aegistrace-soc,0.2.0,Tran Tung Duong <trantungduong02082006@gmail.com>,PolyForm-Noncommercial-1.0.0,979581,Chain-aware poisoning detection and session control for coding agents
+2026-12-11T01:43:00Z,gpu-pibt,0.1.0,,MIT,764276,CUDA Priority Inheritance with Backtracking for multi-agent path finding
+2026-12-11T01:44:50Z,ryst,0.1.0,Ryth Azhur,PolyForm-Noncommercial-1.0.0,1899480,"Ryst, an in-process relational store and typed query substrate backed by Rust"
+2026-12-11T01:44:58Z,recon-ryst,0.1.0,Ryth Azhur,PolyForm-Noncommercial-1.0.0,54011,"Declarative, model-oriented management of perimeter resources: generational view invalidation over a lifetree, with RAII-shaped construction and release."
+2026-12-11T01:47:24Z,bsmio,0.1.0,Su Tian,MIT,191083,"Beam structural model I/O: read, write and convert beam models between solver formats (GEBT, BeamDyn, Dymore, Abaqus)"
+2026-12-11T01:49:22Z,loopwire,0.1.0,,MIT,516183,"Set up a BOSS RC-600 over USB and control it live over MIDI from Python, the CLI, MCP, or a local web page."
+2026-12-11T01:53:29Z,antenna-studio,0.1.0,Coherent Infrastructure Lab,Apache-2.0,638005,"Synthesise, build, tune and document antennas in Ansys HFSS from a frequency and a substrate."
+2026-12-11T01:54:41Z,velorign,0.2.1,,,15839,GCC-powered experimental microphone polarity inversion for Android Termux
+2026-12-11T01:59:20Z,foundry-exec,0.1.0,Han Jia Wei,MIT,369994,"Fail-closed execution layer for paper-trading strategies and agents: durable claims, send-once orders, reconciliation and human-only halt clearing."
+2026-12-11T02:02:29Z,pdb2pocket,1.0.1,Takuto Ohmura,"MIT License Copyright (c) 2025 Ohmura Takuto Permission is hereby granted, free of charge, to any p…",201351,"Active Site Structure Extracter for QM/MM and Cluster model calculation, for example, for studying enzyme catalytic mechanisms."
+2026-12-11T02:02:45Z,connectrpc-fastapi,0.1.0,"Anuraag Agrawal, Spencer Nelson, Stefan VanBuren, Yasushi Itoh",Apache-2.0,28689,FastAPI integration for Connect RPC
+2026-12-11T02:03:03Z,easy66-lib,0.1.0,easy66 <easy6666666@users.noreply.github.com>,MIT,4407,"A minimal Python package scaffold, ready to be filled with real code."
+2026-12-11T02:03:30Z,omphys-pde,0.1.0,"Jânio Anselmo, Afrânio de Castro Antônio Júnior, Thiago Anselmo, Guilherme Brasil Pintarelli, Danie…",BSD-3-Clause,53501,"Omphys physics module: a PDE written in the model file, in coefficient form."
+2026-12-11T02:03:31Z,omphys-species,0.1.0,"Jânio Anselmo, Afrânio de Castro Antônio Júnior, Thiago Anselmo, Guilherme Brasil Pintarelli, Danie…",BSD-3-Clause,63237,"Omphys physics module: transport of a diluted species (diffusion, advection, reaction)."
+2026-12-11T02:03:38Z,omphys-solid,0.1.0,"Jânio Anselmo, Afrânio de Castro Antônio Júnior, Thiago Anselmo, Guilherme Brasil Pintarelli, Danie…",BSD-3-Clause,72157,"Omphys physics module: solid mechanics (linear elasticity, hyperelasticity, dynamics, modes)."
+2026-12-11T02:05:18Z,omphys-multiphysics,0.1.0,"Jânio Anselmo, Afrânio de Castro Antônio Júnior, Thiago Anselmo, Guilherme Brasil Pintarelli, Danie…",BSD-3-Clause,53864,"Omphys coupling module: terms that link physics (Joule heating, thermal expansion, ...)."
+2026-12-11T02:15:18Z,hnu-utility-balance,0.1.0,,MIT,59067,海南大学「海大售电」水电费接口的 Python 客户端库（同步 / 异步）
+2026-12-11T02:16:24Z,pipehawk,0.1.0,,MIT,61306,"Explains why your Airflow task or dbt model failed, in plain English, with the fix. Local only: no account, no server."
