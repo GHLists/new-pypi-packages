@@ -1,0 +1,35 @@
+created_at,package,version,author,license,size,summary
+2026-12-11T08:35:11Z,gregale-sdk,0.1.0,,Apache-2.0,18788660,Python SDK for Gregale applications
+2026-12-11T09:06:41Z,dedalus-pde-mcp,0.1.0,Ravindra Kapse,GPL-3.0-or-later,548471,"MCP server for the Dedalus spectral PDE framework: build, solve and analyse PDEs step by step."
+2026-12-11T09:20:28Z,grok-contract,1.0.2,hee55e,MIT,92066,"Verified contract layer for the xAI Grok API: per-model capability matrix, reasoning, schemas, native tools, images, compaction and billing-relevant redirects."
+2026-12-11T09:21:07Z,sparsehex,0.9.0,SMLIGHT,Apache-2.0,3397396,"Fast, sparse Intel HEX library for Python, powered by Rust with a pure-Python fallback"
+2026-12-11T09:22:09Z,browser-contract,1.0.6,hee55e,MIT,320896,"Verified contract layer for browser automation: action and snapshot shapes, navigation admission, frame geometry, coordinate resolution and snapshot budgets. No browser driver, no dependencies."
+2026-12-11T09:26:52Z,membench-mcp,0.2.1,Lalith Alpuri <lalith070804@gmail.com>,MIT,82029,"Neutral, zero-dependency benchmark and junk-audit harness for any MCP memory server, over stdio."
+2026-12-11T09:27:17Z,twincursor,0.1.0,Vincent Porquet,Apache-2.0,27544659,A second mouse pointer for AI agents on Windows: each AI gets its own animated cursor while you keep using yours.
+2026-12-11T09:28:24Z,tiffinai,0.1.0,Shehroz Asmat,Apache-2.0,147248,"Context layer for AI coding agents: a starting map from git history, only the rules that apply, and checks as it goes."
+2026-12-11T09:29:49Z,clawdecade-mcp,1.0.0,,MIT,9803,Zero-dependency stdio MCP server and Agent Skill for Clawdecade AI search crawler audits and AI visibility tool pricing.
+2026-12-11T09:33:35Z,rio-sandbox,0.1.0,Ju Lin <soasme@gmail.com>,MIT,13114,"Rio extension: run /cmd commands in an OS sandbox (Seatbelt on macOS, bubblewrap on Linux)."
+2026-12-11T09:36:23Z,datamoll-provider-sdk,0.4.1,Datamoll,MIT,107744,Official Datamoll Provider API SDK for Python async backends.
+2026-12-11T09:37:01Z,odoo-addon-edi-exchange-deduplicate-queue-oca,19.0.1.0.0.1,"Camptocamp,Odoo Community Association (OCA)",LGPL-3,23465,Cancel the jobs of obsolete exchange records
+2026-12-11T09:38:15Z,trius-blacksmith,0.0.1,,Apache-2.0,3004,Placeholder release reserving the trius-blacksmith distribution name
+2026-12-11T09:38:33Z,trius,0.0.1,,Apache-2.0,2794,Placeholder release reserving the Trius runtime distribution name
+2026-12-11T09:41:32Z,containedin-mcp,0.1.0,ContainedIn.com,Apache-2.0,7406,"The ContainedIn.com MCP server: give your coding agent real, disposable Linux machines and Kubernetes clusters. Run it with `uvx containedin-mcp`."
+2026-12-11T09:42:05Z,flashio,0.0.1,Tim Lunn <tl@smlight.tech>,Apache-2.0,51589,Async cross-silicon firmware flashing and runtime-probing I/O core.
+2026-12-11T09:49:05Z,qbf,0.1.0,,Apache-2.0,132387,"QBF, the Question Bank Format: a versioned, open file format for question banks, and tools to build them from exam papers."
+2026-12-11T09:53:00Z,retrypolicy,1.0.0,Javier Lianes <javier@lianes8studio.com>,MIT,67856,"Typed retry decorator for sync and async functions: one frozen policy with attempts, time budget, backoff and jitter"
+2026-12-11T09:53:45Z,firetail-os,0.0.24,,,246084,Python SDK for the FireTailOS platform
+2026-12-11T09:54:05Z,juki,1.0.0,juki,MIT,99108,Verify what an Aeon skill pack claims against what it does
+2026-12-11T09:54:45Z,tracernest-logger,2.1.7,TracerNest-Logger Contributors <ankit@tracernest.online>,Apache-2.0,7481,Zero-dependency Python logging.Handler that forwards structured logs to TracerNest Logger
+2026-12-11T09:59:14Z,hangul-qwerty,0.0.1,CHO PO KEUM,MIT,15066,한/영타 변환기
+2026-12-11T10:01:11Z,shopee-skynet-valdie-test-mcp,0.0.0,sc,BSD License,2579,A small example package
+2026-12-11T10:01:25Z,pydantic-ai-modbus,0.1.0,János Naumann,MIT,23926,"Read-only, typed and range-checked Modbus TCP access for Pydantic AI agents, with a simulated device for tests"
+2026-12-11T10:02:23Z,samescore,0.1.0,Yuxia Liang,MIT,64306,"Checks for AI judges against human ratings: agreement, score gaps between groups at equal human scores, swap tests, and decisions at a cutoff."
+2026-12-11T10:04:35Z,dormand,0.1.0,Arjun Pawar,MIT,9976,"From-scratch ODE and PDE solvers in Python and NumPy, built around the Dormand-Prince RK45 method."
+2026-12-11T10:07:43Z,sjtu-dl,0.1.0,,MIT,31699,Unofficial zero-dependency CLI downloader for pan.sjtu.edu.cn & Tencent SMH share links
+2026-12-11T10:08:40Z,heedguard,0.0.0,,Apache-2.0,1840,Name reserved for HeedGuard. Not released yet; contains no code.
+2026-12-11T10:09:38Z,xenon-harness,1.1.1,xianyu-sheng,MIT,3464100,"Xenon: Agent Harness for running, constraining, and evaluating AI coding agents"
+2026-12-11T10:12:36Z,vcf2gwas,0.9.0,Frank Vogt,GPL-3.0-or-later,35987837,Python API and CLI for comprehensive GWAS analysis using GEMMA
+2026-12-11T10:12:45Z,inksumi,0.1.0,inkmarkhm,MIT,3585,Inksumi - a family of tiny language models trained from scratch (ink + sumi)
+2026-12-11T10:13:11Z,gradio-ashlar,0.1.0,migo,,443079,Ashlar for Gradio — Vallum and Abyssus themes for native Gradio components.
+2026-12-11T10:14:13Z,p2d-converter,1.0.0,,MIT,2224656,Convert PDF files to editable Word documents (.docx). No dependencies; optional compiled speedups.
+2026-12-11T10:16:42Z,phonedrop,1.0.0,Ayush Mittal,MIT,28038,"AirDrop-style file and clipboard sharing between a Mac and any phone over Wi-Fi. One command, one QR code, no app, no cloud."
