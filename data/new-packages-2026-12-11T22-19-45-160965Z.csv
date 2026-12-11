@@ -1,0 +1,60 @@
+created_at,package,version,author,license,size,summary
+2026-12-11T18:26:48Z,provisa-sdk,0.1.0a516,,,23532,"Optional types-only SDK for Provisa Python code sources: decorators for the docstring tags, result and column type aliases, and provisa_services stubs"
+2026-12-11T21:08:38Z,provisa-pyspark,0.1.0a516,,,19436,Spark data source for Provisa: read governed Provisa tables as DataFrames over Arrow Flight SQL
+2026-12-11T21:14:36Z,julietta,0.1.0,zapabob,"MIT License Copyright (c) 2026 zapabob Permission is hereby granted, free of charge, to any person…",283581,"A compact PyTorch-style LLM training and inference library in C++/CUDA, driven from Python"
+2026-12-11T21:19:44Z,csp-forecaster,1.0.0,Valery Manokhin <val@valeriy.ai>,MIT,111887,"Conformal Seasonal Pools (CSP, CSP+, CSP-Ultra): distribution-free probabilistic time-series forecasting"
+2026-12-11T21:20:14Z,termloom,0.1.0,,Apache-2.0,1670386,"Git-native toolkit to build, validate, publish and review SKOS/RDF ontologies with domain experts."
+2026-12-11T21:20:31Z,nalk-documents,0.1.0,Benjamin Piwowarski,MIT,4009,"Course documents with several versions (subject / corrigé), a plugin of nalk (skeleton)"
+2026-12-11T21:21:08Z,pyqatouch,0.4.0,Mohamed Raslan <MohamedRaslanG@gmail.com>,MIT,145459,"Python API wrapper for QA Touch, with a full-featured CLI"
+2026-12-11T21:21:30Z,cmpool,0.1.0,Luke Kurlandski,BSD-3-Clause,165989,Constant-memory pooling over convolutional feature extractors for PyTorch.
+2026-12-11T21:21:36Z,lmmresample,0.1.1,"Ricardo Martínez-Flores <ricardo.antonio.martinezf@gmail.com>, Hans Supèr <hans.super@icrea.cat>",MIT,800536,Resampling inference for linear mixed models of trial-structured time series
+2026-12-11T21:28:43Z,mcp-visual-paradigm,2.0.0,Larom4ik,MIT,346811,Token-efficient MCP server and universal Java plugin for native UML and ER diagram generation in Visual Paradigm (14.x-18.x+).
+2026-12-11T21:33:30Z,modflow-grid-utils,0.1.0,,CC0-1.0 AND LicenseRef-Triangle AND MIT,5337800,Meshes and grids for MODFLOW from Triangle
+2026-12-11T21:33:42Z,cheerlights-unicorn,0.1.0,Hans Scharler,MIT AND OFL-1.1,102732,CheerLights for the Pimoroni Galactic Unicorn (Raspberry Pi Pico W with a 53 by 11 RGB LED matrix): guided terminal setup and a MicroPython program with sixteen animated scenes
+2026-12-11T21:34:48Z,smartwire,0.2.13,Smart Associates,Apache-2.0,382305,"Python DB-API driver for IBM Netezza Performance Server (NPS) and IBM PureData System for Analytics, with no ODBC layer and no vendor client install."
+2026-12-11T21:35:22Z,smartwire-python,0.2.13,Smart Associates <smartwire-support@smart.associates>,Apache-2.0,13823,"Alias of smartwire, the Python DB-API driver for IBM Netezza Performance Server (NPS) and IBM PureData System for Analytics."
+2026-12-11T21:35:24Z,smartwire-sqlalchemy,0.2.13,Smart Associates,Apache-2.0,89478,"SQLAlchemy dialect for IBM Netezza Performance Server (NPS) and IBM PureData System for Analytics, with no ODBC layer and no vendor client install."
+2026-12-11T21:36:34Z,smartwire-pyida,0.2.13,Smart Associates <smartwire-support@smart.associates>,BSD-3-Clause,413318,Python interface to in-database analytics for IBM Netezza Performance Server (NPS) and IBM PureData System for Analytics.
+2026-12-11T21:36:46Z,nvidia-cusparselt,0.0.0a0,NVIDIA Kitmaker Team,Apache-2.0,1098,Zero version placeholder for nvidia_cusparselt
+2026-12-11T21:37:27Z,dspy-amber,0.1.0,,MIT,64423,Run DSPy's generated Python code in Amber Firecracker microVM sandboxes.
+2026-12-11T21:37:33Z,llama-index-tools-amber,0.1.0,Summation AI <hello@agent.cloud>,MIT,34926,"llama-index tools amber integration: Python, bash and file tools in Amber Firecracker microVM sandboxes."
+2026-12-11T21:37:58Z,amber-e2b-compat,0.1.0,,MIT,79224,The API of E2B's Python SDK (e2b and e2b-code-interpreter) on Amber Firecracker microVM sandboxes.
+2026-12-11T21:38:50Z,nvidia-nvshmem,0.0.0a0,NVIDIA Kitmaker Team,Apache-2.0,1078,Zero version placeholder for nvidia_nvshmem
+2026-12-11T21:39:25Z,horkos-cli,0.0.0,Thomas Bernier,Apache-2.0,51522,"A control room for coding agents: they plan and review, the operator gives the GO."
+2026-12-11T21:40:44Z,voicetty,0.1.1,,MIT,64124,"Push-to-talk voice dictation for any terminal: talk to your shell, ssh sessions and AI CLIs like Claude Code."
+2026-12-11T21:41:14Z,wbsae,1.0.0,"Minh Cong Nguyen, Paul Andres Corral Rodas, Joao Pedro Azevedo, Qinghua Zhao, Diana Carolina Garcia…",GPL-3.0-or-later,166475,Unit-level small area estimation of poverty: Python port of the World Bank 'sae' Stata package
+2026-12-11T21:41:43Z,benchdog-otel,0.1.0,Joe Gaudet <joe@joegaudet.com>,MIT,108426,"Benchdog Observe for Python: OpenTelemetry with the Benchdog resource, redaction, flag checks and job traces."
+2026-12-11T21:41:47Z,benchdog-authz,0.1.0,Joe Gaudet <joe@joegaudet.com>,MIT,202550,"Authz for Python hosts: RBAC and ABAC checks, query plans, grants and their audit."
+2026-12-11T21:41:49Z,judgekit-llm,1.0.0,Abdulmunim Jundurahman <abdulmunimjemal@gmail.com>,Apache-2.0,159670,"Calibrate, monitor, and refuse to ship miscalibrated LLM judges."
+2026-12-11T21:41:50Z,benchdog-flask,0.1.0,Joe Gaudet <joe@joegaudet.com>,MIT,64643,Benchdog Authz for Flask: an extension and view decorators.
+2026-12-11T21:41:53Z,benchdog-celery,0.1.0,Joe Gaudet <joe@joegaudet.com>,MIT,58359,Benchdog Authz for Celery: the principal in the task headers.
+2026-12-11T21:42:06Z,kleio-cli,0.1.0,ay-mich,MIT,57870,GitHub repository traffic and local history in your terminal
+2026-12-11T21:42:11Z,directorize,0.1.0,masaniki <masaniki.software@gmail.com>,MIT,8210,This package allows you to apply file linter or file translator to the directory.
+2026-12-11T21:42:28Z,livingproof-evaluator-mcp,1.5.1,,Apache-2.0,103276,Living Proof CLI scaffold for a future asynchronous MCP evaluator.
+2026-12-11T21:42:35Z,pytest-lamin,0.11.0,Andreas Poehlmann <ap--@users.noreply.github.com>,Apache-2.0,337381,A pytest plugin for making lamindb tests easier
+2026-12-11T21:42:37Z,bibliocanon,0.1.0,Samuel Mok,MIT,307285,Fuse the records of many bibliofabric clients into one typed canonical work with per-field provenance
+2026-12-11T21:42:46Z,provisa-spacy-en-core-web-sm,3.8.0,Explosion,MIT,12806357,"English pipeline optimized for CPU. Components: tok2vec, tagger, parser, senter, ner, attribute_ruler, lemmatizer."
+2026-12-11T21:44:24Z,symray,0.1.0,Saurabh Jumnalkar,MIT,687084,"Deterministic multi-language codebase dependency graph, health X-Ray, and GraphRAG for Python, JS/TS, Java, Go, and Rust."
+2026-12-11T21:45:47Z,openplexapi,0.2.0,Plex API Spec Maintainers,Apache 2.0,1732640,Plex Media Server
+2026-12-11T21:46:45Z,glider-spinnaker,0.1.0,LaingLab,MIT,22984,Teledyne FLIR machine-vision cameras (Blackfly S and other Spinnaker cameras) for GLIDER
+2026-12-11T21:46:49Z,howmuchdoyousave,0.1.0,,MIT,42100,Track household expenses in CAD and compare spending with monthly budgets.
+2026-12-11T21:47:47Z,unofficial-kroger-mcp,0.1.0,,MIT,14261,Connect any stdio MCP client to the hosted Unofficial Kroger MCP server (grocery search and pickup cart for Kroger-family stores). No Kroger API key needed.
+2026-12-11T21:59:34Z,kraslobodka,0.0.1,"Andrey Ferubko, Oleg Kazakov",MIT,88851,"Nonlinear regression estimators for the adaptive control of a KVM hypervisor: growth curves, penalized polynomials and splines, monotone PCHIP, adaptive-knot B-splines, robust weighted hybrid and var…"
+2026-12-11T22:01:18Z,agentbrakes,1.5.0,,MIT,231874,"Brakes for AI coding agents: a guard that stops destructive commands, bypassed commit checks and reads of secrets, and a scan of what it would have stopped in your past sessions."
+2026-12-11T22:03:52Z,doc2schema,0.1.1,doc2schema contributors,MIT,23359,"Extract schema-valid JSON from messy documents with per-field confidence and source citations. MCP server, CLI, n8n node. Standard library only."
+2026-12-11T22:04:13Z,hologram-cognitive-pro,0.5.3,Garret Sutherland <gsutherland@mirrorethic.com>,LicenseRef-Proprietary,355925,"Free local context routing with Hologram Pro: the working set of files for every prompt, a project memory, and a causal research graph with guards, for Claude Code, Codex, Grok, Cursor and Gemini."
+2026-12-11T22:04:37Z,abstraction-ipc,0.9.0,,,434237,Python client binding for the shared OpenAbstractions IPC C ABI
+2026-12-11T22:04:50Z,mdlang,0.1.0,,Apache-2.0,153281,A language for defining AI models and compiling them to any framework
+2026-12-11T22:06:37Z,gestion-banco-soto,0.1.0,Eduardo Soto,MIT,9851,Gestión bancaria sencilla con Programación Orientada a Objetos
+2026-12-11T22:06:43Z,abstraction-rights,0.9.0,,,57869,Generated OpenAbstractions rights decision and operator protocol types and service clients
+2026-12-11T22:08:18Z,garm-memory,0.2.16,,MIT,197205,A failure memory for AI agents
+2026-12-11T22:08:32Z,klados,0.1.0,ay-mich,MIT,44368,Inspect Git worktrees across local repositories and review cleanup candidates
+2026-12-11T22:09:36Z,autessa-messaging,0.1.0,"Autessa, Inc.",Apache-2.0,14545,Send SMS and email through your Autessa message tools.
+2026-12-11T22:10:23Z,procear,0.1.0,,MIT,39950,Звук одного приложения Windows в numpy (обёртка над procear.exe) и поиск образца в нём
+2026-12-11T22:10:47Z,autessa-phone,0.1.0,"Autessa, Inc.",Apache-2.0,24909,"Give an Autessa agent, or your own agent, a phone number."
+2026-12-11T22:11:15Z,panformal,0.1.0,Rich Folsom,Apache-2.0,568296,"Convert legal rules between formal languages, reporting every loss"
+2026-12-11T22:11:42Z,sorka,1.0.0,Dmitrii Kargaev <hello@shipmate.agency>,AGPL-3.0-only,402051,Sorka by Shipmate: sealed credentials and policy mediation for HTTP and MCP
+2026-12-11T22:11:57Z,autessa-evals,0.1.0,"Autessa, Inc.",Apache-2.0,21791,Grade agent conversations and attack-test your agent with Autessa.
+2026-12-11T22:12:16Z,flapboard,0.1.0,Matt Schulkind,Apache-2.0,96334575,"Lightweight, local-first, cross-agent ticketing and feedback hub."
+2026-12-11T22:13:07Z,autessa-approvals,0.1.0,"Autessa, Inc.",Apache-2.0,15456,"Ask a person to approve an agent action, and wait for the answer, with Autessa."
+2026-12-11T22:18:35Z,turbotwin,0.14.0,TurboTwin,Apache-2.0,141035,"Runtime-dynamic Python client for TurboTwin over the SpacetimeDB HTTP API (no WebSocket, no codegen)."
