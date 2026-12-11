@@ -1,0 +1,52 @@
+created_at,package,version,author,license,size,summary
+2026-12-11T09:38:08Z,mypassport.network-client,0.1.0,,,802203,Flask/Authlib integration for mypassport.network
+2026-12-11T09:40:54Z,pgbaton,0.1.0,,MIT,97150,"Transactional outbox, idempotency keys and scheduled jobs on Postgres, for psycopg 3."
+2026-12-11T10:11:51Z,tqsdk-ctp2,0.1.0,,,34151166,Native CTP account and order execution for TqSdk
+2026-12-11T10:19:40Z,waks,0.1.0a1,Kevin Wasike Wakhisi,MIT,26318,"Type it once. Run it everywhere. My everyday shell habits for Windows, Linux and Termux."
+2026-12-11T10:20:08Z,flowdiv,0.1.0,Chaemun Lee,MIT,51200,Forward-only divergence and sensitivity estimators for flow-matching video diffusion models
+2026-12-11T10:22:30Z,jobradar-agent,1.0.0,ThePlator,MIT,1066262,"Self-hosted job-search agent: finds jobs on company boards and job channels, scores them against your profile, emails strong matches and builds a one-page resume for each."
+2026-12-11T10:23:55Z,tiffinboxai,0.2.0,Shehroz Asmat,Apache-2.0,170392,"Context layer for AI coding agents: a starting map from git history, only the rules that apply, and checks as it goes."
+2026-12-11T10:25:23Z,xhot,1.0.0,XinwangTao <1716775457@qq.com>,MIT,137049,"Zero-dependency capture of X (Twitter) trends, Chinese hot lists and keyword velocity"
+2026-12-11T10:26:26Z,openclone,1.0.0,OpenClone Contributors,MIT,2454873,OpenClone: Universal AI Software Engineering Platform
+2026-12-11T10:27:01Z,depmoat,0.1.0,DepMoat Contributors,MIT,76428,A moat between your AI and fake packages. Pre-install firewall against slopsquatting and typosquatting.
+2026-12-11T10:31:21Z,import-notebook,0.1.0,k4144,,4048,Add your description here
+2026-12-11T10:33:26Z,pymds-cl36,1.0.1,"Maureen Llinares <llinares@cerge.fr>, Ghislain Gassier <gassier@cerege.fr>",AGPL-3.0-or-later,98898,Probabilistic inversion of 36Cl concentration data on normal fault scarps (Bayesian inference with Pyro)
+2026-12-11T10:35:23Z,groupkit,0.1.0,"Richard Schmied, Ali Rostami, Roman Rabinovich",MIT,6327152,"Group Steiner tree and group prize-collecting Steiner tree for buildings with multiple entrances on road graphs (precompiled Rust core via ctypes, pure-Python fallback, HiGHS reference, web frontend)"
+2026-12-11T10:35:27Z,steinerkit-api,0.4.1,"Richard Schmied, Ali Rostami, Roman Rabinovich",MIT,3049150,"Steiner tree and rooted prize-collecting Steiner tree heuristics for road-like graphs (Rust core via ctypes, pure-Python fallback, HiGHS reference)"
+2026-12-11T10:35:37Z,steinerkit-gui,0.4.1,"Richard Schmied, Ali Rostami, Roman Rabinovich",MIT,46755,"Web GUI for steinerkit: generate road graphs, solve Steiner tree and prize-collecting Steiner tree instances, benchmark"
+2026-12-11T10:36:22Z,kelroam,0.0.1,Kelroam <support@kelroam.com>,MIT,6132,Placeholder. The Kelroam MCP server ships with the Kelroam desktop app; setup steps are at https://kelroam.com/agents/
+2026-12-11T10:36:23Z,kelroam-mcp,0.0.1,Kelroam <support@kelroam.com>,MIT,6228,Placeholder. The Kelroam MCP server ships with the Kelroam desktop app; setup steps are at https://kelroam.com/agents/
+2026-12-11T10:36:26Z,dwellir-juju-access-broker,0.1.2,,Apache-2.0,63142,"Policy-gated, expiring Juju model access leases over MCP"
+2026-12-11T10:39:00Z,ovrp-audit,0.1.0,Mariano Panzano Caballé,AGPL-3.0-only,13264,Falsifiable benchmark & experiment verdict auditor with delivery gates and three-state classification (OVRP v2.1).
+2026-12-11T10:39:13Z,nedo-blender-native,1.6.2,,GPL-3.0-or-later,624285,Native NeDO simulation kernels for the NeDO Neural Physics Blender extension
+2026-12-11T10:42:48Z,volcenginesdk-vod20211201,5.0.63,volc-engine,Apache License 2.0,12019,Volcengine vod20211201 SDK for Python — part of the unified Volcengine Python SDK (volcengine-python-sdk).
+2026-12-11T10:42:58Z,tgpack,1.0.0,adasThePrime <adasThePrime@proton.me>,MIT,83810,"Lightweight, zero-dependency binary packing and validation for Telegram Bot callback_data"
+2026-12-11T10:42:59Z,volcenginesdk-vod20221201,5.0.63,volc-engine,Apache License 2.0,105313,Volcengine vod20221201 SDK for Python — part of the unified Volcengine Python SDK (volcengine-python-sdk).
+2026-12-11T10:43:11Z,volcenginesdk-vod20230101,5.0.63,volc-engine,Apache License 2.0,25260,Volcengine vod20230101 SDK for Python — part of the unified Volcengine Python SDK (volcengine-python-sdk).
+2026-12-11T10:43:21Z,volcenginesdk-vod20230201,5.0.63,volc-engine,Apache License 2.0,15246,Volcengine vod20230201 SDK for Python — part of the unified Volcengine Python SDK (volcengine-python-sdk).
+2026-12-11T10:47:47Z,pagedb,0.1.0a1,,Apache-2.0,10521734,"An embedded, page-native document database for AI agents"
+2026-12-11T10:49:51Z,frog-sensor,2.1.0,Riccardo Gaetano Cirrone,GPL-3.0-only,67566,FROG firmware: low-cost Raspberry Pi fluorometer for chlorophyll-a and turbidity (lock-in detection)
+2026-12-11T10:50:39Z,omniblocks,0.1.0,,,4094,
+2026-12-11T10:50:47Z,mediora,0.1.0,SLAtech LTD <support@mediora.ai>,Apache-2.0,49416,"Python client for the Mediora API: the catalog of lab markers, conditions and symptoms, the Health Score calculator, the lab reports of your own account, and interpretation of lab results."
+2026-12-11T10:51:01Z,chapcam,1.1.0,ChapCam,MIT,17879,Official Python SDK for the ChapCam real-time video API (Chapex 2.1).
+2026-12-11T10:51:49Z,expi-core,0.0.1,,GPL-3.0-or-later,2390,expi (experiment intelligence): an assistant that answers questions about experiment-control systems. Placeholder release.
+2026-12-11T10:53:20Z,recosetch,1.1.1,John-Sebastian Eden,"MIT License Copyright (c) 2026 John-Sebastian Eden Permission is hereby granted, free of charge, to…",355543,"Alignment-Free, High-Specificity Viral Recombination Detection & Single-Nucleotide Breakpoint Polishing"
+2026-12-11T10:56:24Z,hymnstool,0.2.0,,MIT,99690,"Traditional Chinese and English CLI for selecting PDF score pages, editing chords, and typesetting numbered notation"
+2026-12-11T11:00:46Z,portahub,0.1.1,Tom Sapletta <tom@sapletta.com>,Apache-2.0,40205,"Local portal, host and willmux VM observation/control hub"
+2026-12-11T11:01:59Z,rubini-math-operations,0.1.0,Rubini,MIT,4616,Simple mathematics operations in Python.
+2026-12-11T11:02:17Z,mycelium-db,0.1.0,Creadev.org,MIT,283022,"Compact, portable vector storage on D4/E8 lattices"
+2026-12-11T11:04:22Z,ioc-proxy-cli,0.1.0,,,386133,"Configure MAS identities, enforcement adapters and optional platforms for IoC Enforcement Proxy"
+2026-12-11T11:06:14Z,stochscape,0.1.0,,,115646,Batch generator for 3D scalar-field synthetic function task families and spatial point datasets.
+2026-12-11T11:06:41Z,gaugelens,0.1.0,turhanGoksu,Apache-2.0,106059,"Read analog dial gauges from photos, with an explicit status for every reading."
+2026-12-11T11:06:45Z,ncalg-salmon,0.1.1,狸の中年,"Copyright 2026 Tadachika Oki Permission is hereby granted, free of charge, to any person obtaining…",64134,"Noncommutative-algebra computations: Weyl, Heisenberg, Toeplitz, and contact Weyl algebras, Moyal products, and related statistical mechanics."
+2026-12-11T11:07:03Z,easyattrib,0.3.0,Shixuan Zhang <zhangshixuan323@gmail.com>,MIT,409245,"Failure attribution toolkit for multi-agent LLM systems — evaluate, customize, and inspect who failed and when."
+2026-12-11T11:07:23Z,qriib-wiisaal,1.0.0,Qriib,Apache-2.0,87228,Qriib Python SDK for room management and meeting links.
+2026-12-11T11:07:57Z,cogzero-sync,0.1.11,CogZero,LicenseRef-Proprietary,370153,Dependabot for APIs that knows why your code is the way it is
+2026-12-11T11:13:18Z,portalhub,0.2.0,Tom Sapletta <tom@sapletta.com>,Apache-2.0,41421,"Local portal, host and willmux VM observation/control hub"
+2026-12-11T11:15:42Z,py-momo-dallopay,0.1.0,DalloPay,MIT,48839,DalloPay provider plugin for py-momo-sdk: non-custodial USDC payment links and signed webhooks
+2026-12-11T11:17:02Z,donutdrive,0.1.0,,,21024,A Kivy donut-driving game with a simple Python start() API
+2026-12-11T11:18:05Z,gobarkamilo-code,0.1.0,Gobar Kamilo <kamilogobar@gmail.com>,MIT,12079026,"A lightweight python package providing happy, sad, and angry ant emoji assets"
+2026-12-11T11:18:34Z,IgGM,1.5,Tencent AI Lab,MIT,398472,IgGM: A generative foundation model for antibody sequence and structure co-design
+2026-12-11T11:18:52Z,mycelium-db-native,0.1.0,,MIT,1115131,Optional native D4/E8 codec for mycelium-db
+2026-12-11T11:18:58Z,launches-mcp,0.1.0,,MIT,26704,MCP connector for the Launch Library 2 launch-event feed.
+2026-12-11T11:19:44Z,portalmenu,0.1.1,Tom Sapletta <tom@sapletta.com>,Apache-2.0,19266,"Embeddable menu for PortalHub: HTML, JS, Node, Python and PHP"
