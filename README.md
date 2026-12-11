@@ -8,37 +8,39 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 04:19 UTC
+## Latest list — 2026-12-11 05:20 UTC
 
-New packages created between 2026-12-11 03:18 UTC and 2026-12-11 04:19 UTC.
+New packages created between 2026-12-11 04:19 UTC and 2026-12-11 05:20 UTC.
 
-[Full CSV](data/new-packages-2026-12-11T04-19-07-647734Z.csv)
+[Full CSV](data/new-packages-2026-12-11T05-20-18-902047Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-12-11 03:18:53 | [isent](https://pypi.org/project/isent/) | 1.0.0 | isent | 132.0 kB | The official Python SDK for the isent email API. |
-| 2026-12-11 03:21:08 | [mail-parcel-trace](https://pypi.org/project/mail-parcel-trace/) | 1.0.1 | mail-parcel-trace | 14.4 kB | 物流抓取与通知调度双 Agent：抓取 Agent 持续抓取快递节点与派送延迟并转发；调度 Agent 判断包裹状态、预判送达时间、异常生成提示消息并回传抓取… |
-| 2026-12-11 03:23:00 | [pyrmathastroobs](https://pypi.org/project/pyrmathastroobs/) | 0.1.1 |  | 2.7 MB | Airmass, refraction, extinction, magnitudes and CCD signal-to-noise for observa… |
-| 2026-12-11 03:26:18 | [pyrmathcgt](https://pypi.org/project/pyrmathcgt/) | 0.1.1 |  | 2.4 MB | Exact combinatorial game theory: nim arithmetic, Grundy values, Wythoff, Hacken… |
-| 2026-12-11 03:28:51 | [foxtrail-sdk](https://pypi.org/project/foxtrail-sdk/) | 0.1.0 | Zweifel Tech LLC | 108.4 kB | Send AI agent runs to Foxtrail: OpenTelemetry with Foxtrail's defaults, structu… |
-| 2026-12-11 03:29:14 | [cyt-tool-compressor](https://pypi.org/project/cyt-tool-compressor/) | 2.18.10 | Damien Berezenko | 52.2 MB | Python SDK for cyt-tool-compressor — LLM tool payload compression |
-| 2026-12-11 03:29:29 | [pyrmathcheb](https://pypi.org/project/pyrmathcheb/) | 0.1.1 |  | 2.6 MB | Approximate a smooth function with a Chebyshev series, then evaluate, integrate… |
-| 2026-12-11 03:38:10 | [cotouch](https://pypi.org/project/cotouch/) | 3.3.0 |  | 640.6 kB | Zero-token Code Knowledge Graph, Full-Stack Blast Radius & Cross-Repo Contract… |
-| 2026-12-11 03:38:46 | [rushes](https://pypi.org/project/rushes/) | 0.3.0rc1 | The Rushes authors | 9.3 MB | Raw footage in, finished video out: a deterministic-first, profile-driven video… |
-| 2026-12-11 03:38:59 | [aubadream-mcp](https://pypi.org/project/aubadream-mcp/) | 1.2.1 |  | 4.1 kB | Aubadream's local MCP server: uvx aubadream-mcp. |
-| 2026-12-11 03:40:21 | [perudatos](https://pypi.org/project/perudatos/) | 0.0.0 | Luis Cieza | 15.5 kB | Lectura eficiente y normalización de archivos de fuentes específicas de datos d… |
-| 2026-12-11 03:44:43 | [esbl-tabpfn](https://pypi.org/project/esbl-tabpfn/) | 0.1.0 |  | 279.7 kB | TabPFN experiments for ESBL prediction in postoperative infections (learning cu… |
-| 2026-12-11 03:48:06 | [exposure-limits](https://pypi.org/project/exposure-limits/) | 0.1.0 | referencesource.org | 414.5 kB | OSHA PEL, Cal/OSHA PEL and NIOSH REL exposure limits and NFPA 704 ratings by ch… |
-| 2026-12-11 03:48:20 | [infomcp](https://pypi.org/project/infomcp/) | 0.1.1 |  | 72.3 kB | 本地信息处理 MCP：录音/视频/B站/YouTube/抖音 转文字 + 截图 OCR，全程离线 |
-| 2026-12-11 03:48:45 | [us-payroll-rates](https://pypi.org/project/us-payroll-rates/) | 0.1.0 | referencesource.org | 76.0 kB | US state minimum wages, unemployment insurance (SUI/SUTA) taxable wage bases fo… |
-| 2026-12-11 03:49:40 | [auto-mas-monthly-card-reminder](https://pypi.org/project/auto-mas-monthly-card-reminder/) | 0.1.0 | 悠闲小子, 逗芽 | 44.3 kB | AUTO-MAS 月卡到期提醒插件：登记游戏月卡，到期前三天按全局通知渠道提醒 |
-| 2026-12-11 03:49:43 | [pyrmathenergybasic](https://pypi.org/project/pyrmathenergybasic/) | 0.1.1 |  | 35.5 MB | Building energy basics: degree days, RC models and air leakage, over the ricema… |
-| 2026-12-11 03:51:10 | [tg11-alloy](https://pypi.org/project/tg11-alloy/) | 0.7.1 | TG11 LLC | 674.2 kB | Alloy: one repository, every ecosystem. Hybrid-signed artifact repository for T… |
-| 2026-12-11 03:55:36 | [pytskit](https://pypi.org/project/pytskit/) | 0.1.0a1 | pytskit contributors | 1.6 MB | pytskit: a comprehensive time-series toolkit |
-| 2026-12-11 03:57:21 | [straply](https://pypi.org/project/straply/) | 0.1.0 | Straply <hello@straply.com> | 15.0 kB | Python client for the Straply API: daily-fresh data on 140M+ U.S. homes (listin… |
-| 2026-12-11 04:06:42 | [langchain-straply](https://pypi.org/project/langchain-straply/) | 0.1.0 | Straply <hello@straply.com> | 10.3 kB | LangChain tools for the Straply API: search, look up and track 140M+ U.S. homes… |
-| 2026-12-11 04:08:29 | [nomsvc](https://pypi.org/project/nomsvc/) | 0.1.0 |  | 20.1 kB | Сборка C/C++-расширений Python на Windows без Microsoft Visual C++ (через zig/c… |
-| 2026-12-11 04:09:37 | [escavador-toolkit](https://pypi.org/project/escavador-toolkit/) | 1.0.0 |  | 30.5 kB | Independent workflow toolkit for the Escavador API |
-| 2026-12-11 04:15:50 | [openai-agents-amber](https://pypi.org/project/openai-agents-amber/) | 0.1.0 |  | 32.6 kB | Run OpenAI Agents SDK sandbox agents in Amber Firecracker microVM sandboxes. |
-| 2026-12-11 04:15:54 | [google-adk-amber](https://pypi.org/project/google-adk-amber/) | 0.1.0 |  | 40.6 kB | Run Google ADK agents' code in Amber Firecracker microVM sandboxes. |
-| 2026-12-11 04:15:58 | [langchain-amber](https://pypi.org/project/langchain-amber/) | 0.1.0 | Summation AI <hello@agent.clo… | 21.3 kB | Amber sandbox integration for Deep Agents: run agent commands and files in Ambe… |
+| 2026-12-11 04:19:13 | [agentfoundry-finops](https://pypi.org/project/agentfoundry-finops/) | 0.1.0 | AgentFoundry <karl@agentfound… | 7.0 kB | AgentFoundry FinOps — instrument any LLM client to capture token usage, cache m… |
+| 2026-12-11 04:19:48 | [chaskidoo](https://pypi.org/project/chaskidoo/) | 0.1.0 | Horacio Montaño <horaciomonta… | 981.7 kB | Chaskidoo (Manexware fork of rocketdoo): Odoo environments with Docker; Postgre… |
+| 2026-12-11 04:20:18 | [indimask](https://pypi.org/project/indimask/) | 1.0.0 | Eidan Ansari | 101.2 kB | Find and reversibly mask Indian PII (Aadhaar, PAN, GSTIN, UPI, IFSC, bank accou… |
+| 2026-12-11 04:20:56 | [ai-search-journey-lab](https://pypi.org/project/ai-search-journey-lab/) | 2.0.0 | Hastimal Jangid | 378.0 kB | Educational and inspectable AI-search workflow lab using Gemini, Google Search… |
+| 2026-12-11 04:32:51 | [difo](https://pypi.org/project/difo/) | 0.2.0 | Sebastian Boehler <s.boehler@… | 1.6 MB | Fast, differentiable frequency-domain simulation of laser interferometers: JAX… |
+| 2026-12-11 04:37:34 | [doc-kit-studio](https://pypi.org/project/doc-kit-studio/) | 0.11.0 | chaudepark | 493.5 kB | Fast (~5 ms per page in-process) Markdown, PDF & Confluence documentation platf… |
+| 2026-12-11 04:40:01 | [ucdpy](https://pypi.org/project/ucdpy/) | 0.1.0 | Loon Wei Foo | 58.3 kB | Python client for the UCDP conflict data API, with a deterministic analysis lay… |
+| 2026-12-11 04:41:25 | [amber-verifiers](https://pypi.org/project/amber-verifiers/) | 0.1.0 |  | 32.9 kB | Amber Firecracker microVM RuntimeBackend plugin for Prime Intellect verifiers. |
+| 2026-12-11 04:44:09 | [aurachat-bot](https://pypi.org/project/aurachat-bot/) | 1.1.0 |  | 9.4 kB | Tiny SDK for building AURA CHAT bots (token based HTTP Bot API). |
+| 2026-12-11 04:46:52 | [weirkey](https://pypi.org/project/weirkey/) | 0.0.1 |  | 2.2 kB | Early development: policy-controlled access for AI agents and developers. |
+| 2026-12-11 04:48:08 | [trip-route-assist](https://pypi.org/project/trip-route-assist/) | 1.0.1 | trip-route-assist | 16.7 kB | 路况采集与行程规划双 Agent：采集 Agent 持续获取拥堵、限行、临时封路信息并同步；规划 Agent 结合目的地与出发时间重算备选路线、预估耗时，回传… |
+| 2026-12-11 04:48:23 | [microfvs](https://pypi.org/project/microfvs/) | 0.4.0 | David Diaz <ddiaz@vibrantplan… | 243.3 kB | Web service for running the Forest Vegetation Simulator. |
+| 2026-12-11 04:50:17 | [okeanoslabs-bloom-infra](https://pypi.org/project/okeanoslabs-bloom-infra/) | 0.7.0 | Okeanos Labs | 124.2 kB | The infrastructure Bloom's Python services share: per-cloud Azure hosts, startu… |
+| 2026-12-11 04:50:36 | [student-tools-hv-demo](https://pypi.org/project/student-tools-hv-demo/) | 0.1.0 | Package Author | 4.1 kB | Simple validation helpers for student registration forms |
+| 2026-12-11 04:52:16 | [dex-connector-dropbox-sign](https://pypi.org/project/dex-connector-dropbox-sign/) | 0.1.0 |  | 83.4 kB | Dropbox Sign connector for Dex Flows |
+| 2026-12-11 04:56:14 | [waza](https://pypi.org/project/waza/) | 0.0.0.1 |  | 688.5 kB | An agent that acts in Python and makes its own tools, tested and kept for later… |
+| 2026-12-11 04:59:28 | [readme-stranger](https://pypi.org/project/readme-stranger/) | 0.1.1 |  | 40.4 kB | An agent that follows your README in a fresh Docker container and reports where… |
+| 2026-12-11 05:00:59 | [seacloud-opsgw-callersdk](https://pypi.org/project/seacloud-opsgw-callersdk/) | 0.0.0 | sc | 2.5 kB | A small example package |
+| 2026-12-11 05:01:14 | [ridhi-lib](https://pypi.org/project/ridhi-lib/) | 0.3.0 | ridhi | 4.8 kB | A simple Python utility library by ridhi |
+| 2026-12-11 05:01:35 | [email-twinread](https://pypi.org/project/email-twinread/) | 0.1.0 |  | 35.8 kB | Check one email address with email-validator, pydantic, Django, validator.js, z… |
+| 2026-12-11 05:02:06 | [klfields](https://pypi.org/project/klfields/) | 0.1.0 | Berilo de Oliveira Santos | 3.9 MB | Karhunen-Loeve expansion of scalar and vector random fields on 1D/2D/3D finite… |
+| 2026-12-11 05:09:09 | [korag](https://pypi.org/project/korag/) | 0.1.0 |  | 107.7 kB | Parsing & inspection layer for Korean-document RAG: reads HWP/HWPX/PDF/PPTX/DOC… |
+| 2026-12-11 05:15:13 | [qrsena](https://pypi.org/project/qrsena/) | 0.1.1 | Luis Miguel Chaves | 51.6 kB | Styled QR codes and print-ready flyers that ask customers for Google reviews. C… |
+| 2026-12-11 05:15:48 | [pyrmathnbody](https://pypi.org/project/pyrmathnbody/) | 0.1.1 |  | 3.1 MB | Gravitational N-body forces, energies and symplectic integrators for Python, at… |
+| 2026-12-11 05:17:02 | [fleet-sre-mcp](https://pypi.org/project/fleet-sre-mcp/) | 1.0.0 | dfy5535 <dfy5535@users.norepl… | 30.1 kB | Autonomous multi-node Linux SRE MCP server — zero-popup Gemini execution, blast… |
+| 2026-12-11 05:17:18 | [pyrmathorbit](https://pypi.org/project/pyrmathorbit/) | 0.1.1 |  | 3.0 MB | Calculate two-body orbits: Kepler solvers, propagation, Lambert transfers, mane… |
+| 2026-12-11 05:17:57 | [pyrmathode](https://pypi.org/project/pyrmathode/) | 0.1.1 |  | 3.4 MB | Linear algebra and stiff Rosenbrock ODE solvers for Python, with the same bits… |
+| 2026-12-11 05:19:39 | [sc-agent](https://pypi.org/project/sc-agent/) | 0.2.0 | Hussen Mohammed Ibrahim | 1.4 MB | Skill-driven single-cell RNA-seq analysis served to any MCP client |

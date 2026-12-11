@@ -1,0 +1,29 @@
+created_at,package,version,author,license,size,summary
+2026-12-11T04:19:13Z,agentfoundry-finops,0.1.0,AgentFoundry <karl@agentfoundry.me>,MIT,7003,"AgentFoundry FinOps — instrument any LLM client to capture token usage, cache metrics, and cost telemetry"
+2026-12-11T04:19:48Z,chaskidoo,0.1.0,Horacio Montaño <horaciomontano@hdmsoft.com.ar>,LGPL-3.0-only,981676,"Chaskidoo (Manexware fork of rocketdoo): Odoo environments with Docker; PostgreSQL in Docker, on the VPS or external; Nginx or Traefik."
+2026-12-11T04:20:18Z,indimask,1.0.0,Eidan Ansari,Apache-2.0,101160,"Find and reversibly mask Indian PII (Aadhaar, PAN, GSTIN, UPI, IFSC, bank accounts and more) before text reaches an LLM, a log or a dataset."
+2026-12-11T04:20:56Z,ai-search-journey-lab,2.0.0,Hastimal Jangid,Apache-2.0,377967,"Educational and inspectable AI-search workflow lab using Gemini, Google Search Grounding, Google Maps, ADK, MCP, and OpenTelemetry"
+2026-12-11T04:32:51Z,difo,0.2.0,Sebastian Boehler <s.boehler@student.uni-tuebingen.de>,MIT,1605236,"Fast, differentiable frequency-domain simulation of laser interferometers: JAX jit/grad/vmap, a native C++ kernel, GPU support, physics checked against Finesse 3."
+2026-12-11T04:37:34Z,doc-kit-studio,0.11.0,chaudepark,MIT,493487,"Fast (~5 ms per page in-process) Markdown, PDF & Confluence documentation platform with a WCAG AA verified universal design system."
+2026-12-11T04:40:01Z,ucdpy,0.1.0,Loon Wei Foo,MIT,58253,"Python client for the UCDP conflict data API, with a deterministic analysis layer"
+2026-12-11T04:41:25Z,amber-verifiers,0.1.0,,Apache-2.0,32880,Amber Firecracker microVM RuntimeBackend plugin for Prime Intellect verifiers.
+2026-12-11T04:44:09Z,aurachat-bot,1.1.0,,MIT,9403,Tiny SDK for building AURA CHAT bots (token based HTTP Bot API).
+2026-12-11T04:46:52Z,weirkey,0.0.1,,,2239,Early development: policy-controlled access for AI agents and developers.
+2026-12-11T04:48:08Z,trip-route-assist,1.0.1,trip-route-assist,MIT,16679,路况采集与行程规划双 Agent：采集 Agent 持续获取拥堵、限行、临时封路信息并同步；规划 Agent 结合目的地与出发时间重算备选路线、预估耗时，回传核验并来回校准，给出稳定靠谱的出行方案。基于 ACPs 智能体互联协议。
+2026-12-11T04:48:23Z,microfvs,0.4.0,David Diaz <ddiaz@vibrantplanet.net>,MIT,243296,Web service for running the Forest Vegetation Simulator.
+2026-12-11T04:50:17Z,okeanoslabs-bloom-infra,0.7.0,Okeanos Labs,"MIT License Copyright (c) 2026 Okeanos Labs Permission is hereby granted, free of charge, to any pe…",124216,"The infrastructure Bloom's Python services share: per-cloud Azure hosts, startup checks for provider settings, log and trace shipping, secret managers, file storage, email, Postgres connections and t…"
+2026-12-11T04:50:36Z,student-tools-hv-demo,0.1.0,Package Author,MIT,4075,Simple validation helpers for student registration forms
+2026-12-11T04:52:16Z,dex-connector-dropbox-sign,0.1.0,,MIT,83413,Dropbox Sign connector for Dex Flows
+2026-12-11T04:56:14Z,waza,0.0.0.1,,Apache-2.0,688514,"An agent that acts in Python and makes its own tools, tested and kept for later sessions."
+2026-12-11T04:59:28Z,readme-stranger,0.1.1,,MIT,40429,An agent that follows your README in a fresh Docker container and reports where a stranger would get stuck.
+2026-12-11T05:00:59Z,seacloud-opsgw-callersdk,0.0.0,sc,BSD License,2541,A small example package
+2026-12-11T05:01:14Z,ridhi-lib,0.3.0,ridhi,MIT,4754,A simple Python utility library by ridhi
+2026-12-11T05:01:35Z,email-twinread,0.1.0,,MIT,35765,"Check one email address with email-validator, pydantic, Django, validator.js, zod, yup, joi and the HTML type=email rule, and list which accept and which reject it"
+2026-12-11T05:02:06Z,klfields,0.1.0,Berilo de Oliveira Santos,MIT,3889370,"Karhunen-Loeve expansion of scalar and vector random fields on 1D/2D/3D finite element meshes, with C++/OpenMP and CUDA backends"
+2026-12-11T05:09:09Z,korag,0.1.0,,Apache-2.0,107707,"Parsing & inspection layer for Korean-document RAG: reads HWP/HWPX/PDF/PPTX/DOCX, verifies the parse page by page, repairs broken pages, and chunks along Korean document structure (LangGraph-based)"
+2026-12-11T05:15:13Z,qrsena,0.1.1,Luis Miguel Chaves,MIT,51556,"Styled QR codes and print-ready flyers that ask customers for Google reviews. CLI, local web UI and MCP server for AI agents."
+2026-12-11T05:15:48Z,pyrmathnbody,0.1.1,,MIT OR Apache-2.0,3079433,"Gravitational N-body forces, energies and symplectic integrators for Python, at f64 and f32."
+2026-12-11T05:17:02Z,fleet-sre-mcp,1.0.0,dfy5535 <dfy5535@users.noreply.github.com>,MIT,30114,"Autonomous multi-node Linux SRE MCP server — zero-popup Gemini execution, blast-radius red lines, atomic auto-rollback, native SKILL.md."
+2026-12-11T05:17:18Z,pyrmathorbit,0.1.1,,MIT OR Apache-2.0,3049975,"Calculate two-body orbits: Kepler solvers, propagation, Lambert transfers, maneuvers and J2 rates."
+2026-12-11T05:17:57Z,pyrmathode,0.1.1,,MIT OR Apache-2.0,3445484,"Linear algebra and stiff Rosenbrock ODE solvers for Python, with the same bits on every platform."
+2026-12-11T05:19:39Z,sc-agent,0.2.0,Hussen Mohammed Ibrahim,Apache-2.0,1424191,Skill-driven single-cell RNA-seq analysis served to any MCP client
