@@ -1,0 +1,36 @@
+created_at,package,version,author,license,size,summary
+2026-12-11T08:19:52Z,acps-equation-balancer,1.0.0,ACPs Equation Balancer Engineering <team@acps-equation-balancer.dev>,MIT,112469,基于 acps-sdk 2.1.0 的化学方程式配平与机理推导多智能体工具：Balancer Agent 用电子守恒与线性代数给出唯一整数系数并交叉校验原子与电荷守恒，Mechanism Agent 判定反应类型、拆解价态升降与电子转移、提示中间体与选择性，Condition Agent 补齐催化剂、温度、压强、介质与副反应边界，由 Leader 编排“配平 → 机理∥条件 → 全链条档案”的任…
+2026-12-11T08:20:57Z,metasyn-ui,0.2.2,,,429063,"Python-first desktop UI framework: pywebview bridge + Vue3/ElementPlus template, component API maps all Element components"
+2026-12-11T08:22:29Z,modus-nexus,0.0.2,,MIT,5232203,Modus 为 Coding Agent 提供私域知识库和研发 Skills。
+2026-12-11T08:23:18Z,agent-rowplan,0.2.0,,,69990,Bounded JSON queries and optional sandboxed Python compute for AI agents
+2026-12-11T08:25:15Z,roboviewer-api,0.1.1,,,183685,Python API for RoboViewer: run cell episodes in the open RoboViewer app
+2026-12-11T08:25:17Z,sparring,0.0.1,Cauã Bernardino,Apache-2.0,18219664,Python bindings for sparring: script a protocol session and test your client against it.
+2026-12-11T08:26:14Z,cardano-n2n-submit,0.1.0,,Apache-2.0,1434777,Offer signed Cardano transactions over the node-to-node protocol
+2026-12-11T08:28:41Z,grok-subs,0.1.0a2,Ahmed Saeed,MIT,301908,"Accurate subtitles from any video with Grok Voice Transcribe 2.0, with Egyptian Arabic support and Grok 4.7 translation."
+2026-12-11T08:30:56Z,cleararch,0.4.1,Keye3Tuido,MIT,286331,Language-neutral architecture rule checker for AI-assisted coding
+2026-12-11T08:34:23Z,transitprimer,0.1.3,Matthew Hooton,BSD-3-Clause,60738,A teaching package for fitting exoplanet transit light curves by MCMC
+2026-12-11T08:36:54Z,hyseed-lineage,0.1.0,,,480413,Column-level data lineage MCP server
+2026-12-11T08:36:57Z,hyseed-sql2orm,0.1.0,,,85568,Thin Python launcher for the sql2orm MCP server (requires Node >= 22)
+2026-12-11T08:37:12Z,md-memory-bridge,0.2.0,Mᴇɢʜ Pᴀᴛᴇʟ,,33445,"Obsidian-backed persistent memory for MCP agents: session capture, search, and retrieval."
+2026-12-11T08:38:20Z,voice-denoisers,0.3.0,di-osc,MIT,217598888,Real-time speech denoising with DeepFilterNet3 and Hush
+2026-12-11T08:39:13Z,yunchou,0.1.2,tanbopiao,MIT,14566,"yunchou 运筹 — agent task planning MCP server: plan, split, dependency-aware execution and status flow. Pure stdlib, single file, zero dependencies."
+2026-12-11T08:39:14Z,holidays-py,0.1.0,Holidays,MIT,327356,"A Python library for working with statutory and other holidays, built from holidays/definitions."
+2026-12-11T08:39:49Z,hyseed-kb,0.9.1,HelloTomBruce (Zhang Bei),MIT,1183980,Lightweight agent-native knowledge base. SQLite + FTS5 + vec0 + MCP server.
+2026-12-11T08:40:24Z,prflow,0.1.0,Akihisa Wakita,MIT,27856,Read-only GitHub PR review status for collaborating coding agents (uses gh REST GET only)
+2026-12-11T08:41:19Z,nc-muddy,1.2.3,Muddy <muddy7938@gmail.com>,,94763,YAML DSL test runtime core
+2026-12-11T08:43:24Z,advichart,0.1.0,"Raphy Anay, Kearby Obedencio, Athena Andrea Omandam, Angelo T. Paderan, Dolly Rances",MIT,26631,A Python library that advises the best chart for your data.
+2026-12-11T08:50:53Z,trovemcp,0.2.2,,MIT,583828,MCP server that answers questions over a local Notion sync database; read-only unless given a write profile
+2026-12-11T08:52:01Z,apexdata,0.5.0,,,39809,"Point-in-time reads of apexdata exports, with the data service's own rules."
+2026-12-11T08:52:52Z,kltip,0.1.0,Marc R.,MIT,159283,Python library and CLI for the Kaspersky Threat Intelligence Portal (TIP) API
+2026-12-11T08:53:09Z,odoo-sizer,0.1.0,,MIT,43909,"Automated capacity sizing for Odoo (and other web apps): benchmark, load test, size, report."
+2026-12-11T08:59:38Z,fuzzysample,0.5.0,"""M. Yamen AL-Mohamad"" <yamenmohamad@tabrizu.ac.ir>",MIT,101876,Random samples of fuzzy numbers from a given probability distribution
+2026-12-11T09:00:35Z,seacloud-opsgw-callersdk-py2,0.0.0,sc,BSD License,2571,A small example package
+2026-12-11T09:02:22Z,nozzle-sdk,0.1.0,Nozzle,MIT,17571,Minimal workflow engine SDK: @workflow/@task DAGs with structured log streaming
+2026-12-11T09:06:41Z,mcp-service,0.1.0,,,5609,A weather query MCP service
+2026-12-11T09:06:55Z,wally-harness,0.2.4,Wally Harness contributors,MIT,78923,"A native coding harness with prefix-cache discipline, resumable checkpoint approvals, verification guards, and a typed embedding SDK."
+2026-12-11T09:08:37Z,laks,0.1.0,Your Name,Apache-2.0,3110,Async Redfish SDK and mass-provisioning CLI with unified hardware abstraction
+2026-12-11T09:10:14Z,central-skills,0.1.0,Central,MIT,16096,Customer-callable supportive wellness and customer support CLI skills
+2026-12-11T09:10:50Z,kalafior,0.0.0,SpaceShaman,MIT,2931,Task scheduling made simple
+2026-12-11T09:13:09Z,actionpulse,0.2.0,Mehmet Ali Durusoy,MIT,33394,A sleek TUI for monitoring GitHub Actions workflows in real-time.
+2026-12-11T09:16:14Z,histogym,2.0.0,"Zhi-Bo Liu, Yuchen Zhang, Jia Shen, Jizhao Wang, Qidong Liu, Chen Li",MIT,231034,HistoGym: a benchmark for navigating whole-slide pathology images under an observation budget
+2026-12-11T09:17:24Z,unitsdb-locale,0.1.0,,MIT,8482,"Units localization model: localized forms, composition, fallback"

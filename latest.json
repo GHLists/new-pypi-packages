@@ -1,20 +1,48 @@
 {
   "list": {
-    "count": 34,
-    "from": "2026-12-11T07:20:17.40554Z",
-    "path": "data/new-packages-2026-12-11T08-19-44-359916Z.csv",
-    "to": "2026-12-11T08:19:44.359916Z"
+    "count": 35,
+    "from": "2026-12-11T08:19:44.359916Z",
+    "path": "data/new-packages-2026-12-11T09-18-32-465503Z.csv",
+    "to": "2026-12-11T09:18:32.465503Z"
   },
   "pending": [
     {
-      "attempts": 2,
+      "attempts": 1,
+      "created_at": "2026-12-11T09:06:41Z",
+      "package": "dedalus-pde-mcp",
+      "since": "2026-12-11T08:19:44.359916Z",
+      "version": null
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-11T08:35:11Z",
+      "package": "gregale-sdk",
+      "since": "2026-12-11T08:19:44.359916Z",
+      "version": null
+    },
+    {
+      "attempts": 3,
       "created_at": "2026-12-11T06:48:53Z",
       "package": "max-serve-libs",
       "since": "2026-12-11T06:20:33.212132Z",
       "version": null
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-11T08:26:53Z",
+      "package": "ns-rsi",
+      "since": "2026-12-11T08:19:44.359916Z",
+      "version": null
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-11T08:57:11Z",
+      "package": "solidtape",
+      "since": "2026-12-11T08:19:44.359916Z",
+      "version": null
     }
   ],
-  "serial": 44934686,
+  "serial": 44936236,
   "source_truncated": false,
-  "window": "2026-12-11T08:19:44.359916Z"
+  "window": "2026-12-11T09:18:32.465503Z"
 }
