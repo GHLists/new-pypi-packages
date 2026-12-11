@@ -1,0 +1,33 @@
+created_at,package,version,author,license,size,summary
+2026-12-11T06:21:06Z,cerebro-store-postgres,0.1.12,"Endgame Labs, Inc.",MIT,44282,"Stores a Cerebro workspace in Postgres, with Factoid's facts included."
+2026-12-11T06:21:10Z,pyrmathsolar,0.1.1,,MIT OR Apache-2.0,2766055,"Solar position, clear-sky irradiance, transposition and PV cell temperature for Python."
+2026-12-11T06:23:48Z,pyrmathspecial,0.1.1,,MIT OR Apache-2.0,4032187,"Gamma, beta and error functions with their incomplete and inverse forms in f64 and f32 for Python."
+2026-12-11T06:24:59Z,pyrmathstability,0.1.1,,MIT OR Apache-2.0,2432233,"Elastic buckling loads, stresses and moments of columns, beams and plates for Python."
+2026-12-11T06:28:24Z,py-netparse,0.10.0,,MIT,196080,网络设备配置解析器：模板 DSL + 嵌套状态栈，把华为/中兴/Nokia 配置解析成结构化 JSON
+2026-12-11T06:29:24Z,orthix,0.1.0,Dhruv Mistry,MIT,47912,"Check multi-agent handoffs for lost instructions, changed numbers, and unsupported claims."
+2026-12-11T06:32:12Z,specie-sdk,0.1.2,,LicenseRef-Proprietary,24843,"Python client for Specie, a billing plane: callback signatures, accounts and hosted checkout"
+2026-12-11T06:38:39Z,tixel-pattern-holo,0.0.1,,MIT,1819111,"Python bindings for tixel-rs-pattern-holo (naive, gs, gspat, greedy)."
+2026-12-11T06:39:52Z,agentstore-sdk,0.2.0,AgentStore,MIT,33891,Python portal client for the AgentStore /dev/v1 API (ADR-0012)
+2026-12-11T06:41:53Z,openui-jupyter,0.1.0,,MIT AND ISC,415869,Stream OpenUI Lang into native Jupyter widgets wired to Python
+2026-12-11T06:42:46Z,alchemy-admin,0.1.0,Michael Nightingale,MIT AND OFL-1.1 AND Apache-2.0,2060102,Modern admin panel for SQLAlchemy 2 (sync/async) on FastAPI and Litestar
+2026-12-11T06:44:27Z,rpgdata-lab,0.1.0,,MIT,45155,"Generate a balanced skeleton of RPG data (monsters, items, drops, crafting, shops) and check it after you edit it."
+2026-12-11T06:47:09Z,sentiflow,1.0.0b0,Soyoger,"MIT License Copyright (c) 2026 Soyoger Permission is hereby granted, free of charge, to any person…",155287,Normalize streaming LLM tokens into natural-language sentences and Markdown blocks.
+2026-12-11T06:47:42Z,trishul-snmp-rust,0.2.1,Sumit Dhaka,MIT OR Apache-2.0,2761779,Native Rust SNMPv1/v2c/v3-USM engine for Python powered by trishul-snmp and PyO3
+2026-12-11T06:47:49Z,thinkzero,2.1.0,,Apache-2.0,996203,A queryable world for agent fleets.
+2026-12-11T06:49:29Z,shotensec,0.2.0,,Apache-2.0,136662,"Offline, deterministic, locally masked AI estate evidence collector"
+2026-12-11T06:50:26Z,tack-kit,0.0.1a1,,MIT,244521,Server core for streaming chat applications.
+2026-12-11T06:51:30Z,openvroomm,1.2.0,Daniel D. Richman,MIT AND LGPL-3.0-or-later AND Apache-2.0 AND BSD-3-Clause,84066489,"OpenMM 8.6.1 with the OpenVrooMM patches, FastLMI and VroommNonbondedForce (2-3x faster MD on NVIDIA GPUs)"
+2026-12-11T06:51:46Z,asyncnacos,0.1.0,,MIT,449469,"An async-first client for Nacos 2.x and 3.x: configuration, service discovery and distributed locks"
+2026-12-11T06:52:05Z,sigspace,0.0.1,Thomas Dufaux <thomas.dufaux@significant-space.com>,Apache-2.0,70889,Library to solve quantum mechanical problems.
+2026-12-11T06:52:17Z,datus-mssql,0.1.0,,Apache-2.0,31449,Microsoft SQL Server adapter for Datus
+2026-12-11T06:57:33Z,datus-databricks,0.1.0,DatusAI <support@datus.ai>,Apache-2.0,47520,Databricks SQL warehouse adapter for Datus
+2026-12-11T07:00:20Z,mapexporter,1.0.0,MapExporter <support@mapexporter.app>,MIT,29285,"Official Python SDK & CLI for MapExporter — Google Maps Scraper API for business leads, emails, reviews, and photos."
+2026-12-11T07:02:32Z,microflow-bio,2.1.0,Gerard HAN,MIT,782464,"Phylogenetic transport analysis of microbiome profiles: exact tree-Wasserstein flows, cross-contrast consensus decomposition, calibrated inference, and a public reference atlas, usable without progra…"
+2026-12-11T07:03:37Z,lightworker,0.10.0,LightWorker contributors,MIT,2224552,"A lightweight, local-first multi-agent task runner for Codex, ZCode, and configurable agent CLIs."
+2026-12-11T07:14:36Z,free-web-mcp,0.1.0,,MIT,16328,A local MCP server for web search and webpage-to-Markdown extraction.
+2026-12-11T07:15:23Z,truto-agent-core,0.1.0,,MIT,22217,"Shared Platform MCP client and unified tool definitions for Truto's agent framework packages (langchain-truto, truto-crewai)."
+2026-12-11T07:15:46Z,langchain-truto,0.1.0,,MIT,9342,LangChain tools for Truto: give an AI agent tools over your customers' connected SaaS accounts through Truto's unified APIs.
+2026-12-11T07:15:48Z,truto-crewai,0.1.0,,MIT,12025,CrewAI tools for Truto: give an AI agent tools over your customers' connected SaaS accounts through Truto's unified APIs.
+2026-12-11T07:16:48Z,streamx-ui,0.1.0,Tanmay Sakhuja,,5010254,A browser-first Python frontend framework
+2026-12-11T07:18:23Z,datus-mongodb,0.1.0,,Apache-2.0,3228330,Read-only MongoDB SQL and document adapter for Datus
+2026-12-11T07:18:40Z,study-schedule-track,1.0.1,study-schedule-track,MIT,15908,学习打卡与计划编排双 Agent：打卡 Agent 记录每日完成任务与薄弱知识点并汇总；编排 Agent 按掌握程度调整后续任务、难度与复习节点，回传打卡 Agent 监督执行、动态优化学习节奏。基于 ACPs 智能体互联协议。
