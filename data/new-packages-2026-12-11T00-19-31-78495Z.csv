@@ -1,0 +1,32 @@
+created_at,package,version,author,license,size,summary
+2026-12-10T23:22:37Z,rustcommerce,1.0.0,,GPL-3.0-or-later,100592,"Python client for the RustCommerce API, built at run time from the server's OpenAPI description."
+2026-12-10T23:23:49Z,meds-algorithm-ethos,0.1.0,Matthew McDermott <mattmcdermott8@gmail.com>,MIT,3360328,Dataset-agnostic port of ETHOS-ARES (Enhanced Transformer for Health Outcome Simulation) to the MEDS algorithm contract.
+2026-12-10T23:25:43Z,oakia,0.1.0,OAKIA,MIT,16095,Official Python client for the OAKIA API: fail-closed structured data for your agent.
+2026-12-10T23:26:02Z,yasinql,0.4.0,,MIT,60425,"High-throughput async SQLite micro-framework with Group-Commit WriterActor, Optimistic Batching, Zero-Copy mmap Readers, and Native Micro-Sharding."
+2026-12-10T23:27:22Z,semeni,1.0.0,SEVENA Project <wisdomando04@hotmail.com>,MIT,1079215,SEMENI - Swahili dicon syntax and semantics: data package and fetch/validate API
+2026-12-10T23:27:30Z,kappalabs-mcp,0.0.1,,,2287,Placeholder. Kappa's MCP server is installed from https://app.kappalabs.ai/simple
+2026-12-10T23:30:20Z,yaaaalrag,0.7.0,Brad Montgomery,Apache-2.0,115947,"Private, offline search over your own documents, for people and coding agents (MCP)."
+2026-12-10T23:31:00Z,vkops,0.1.0a4,Billy Blackburn,MIT,28499340,"Open-source GPU computing toolkit and hands-on docs in Python via Khronos Vulkan, SPIR-V, GLSL & Slang — zero-copy GPU buffers & Pythonic kernels on the hardware you already own (WIP)."
+2026-12-10T23:34:11Z,slack-agent-cli,2.3.0,Michael Brusegard,MIT,97943,Slack Web API CLI for people and coding agents
+2026-12-10T23:39:01Z,mic-agent-extensions,0.8.0,,MIT,55255,Install MIC Software agent skills and run local review loops
+2026-12-10T23:42:53Z,funground-ml,0.1.0rc1,Samir Joshi,LGPL-2.1-only,173871,"The models library for funground: a body, a hand and the person in a camera or a picture, the words you say and the sounds you make, and a model you teach, all on your own computer."
+2026-12-10T23:44:59Z,denas-cli,0.0.1,Daniel Chen,MIT,40247,"CLI for DENAS, a double-entry accounting system backed by DynamoDB"
+2026-12-10T23:47:22Z,prismrt-core,0.0.0a1,,Apache-2.0,1681,"PrismRT path tracer: native libraries (OpenUSD, MaterialX, Embree, oneTBB, OpenImageIO, OpenColorIO, DXC), installed with prismrt"
+2026-12-10T23:47:23Z,prismrt-denoiser,0.0.0a1,,Apache-2.0,1690,"PrismRT path tracer: the denoisers (Open Image Denoise), installed with prismrt"
+2026-12-10T23:47:24Z,prismrt-mdl,0.0.0a1,,Apache-2.0,1640,"PrismRT path tracer: the NVIDIA MDL SDK that compiles its MaterialX materials, installed with prismrt"
+2026-12-10T23:52:36Z,surrender,0.1.0,,MIT,182966,Find the AI coding sessions on your computer and upload them to Surrender AI.
+2026-12-10T23:55:00Z,jumonji,0.0.1,kactlabs,,2370,Placeholder to reserve the name. Code coming soon.
+2026-12-11T00:02:14Z,awesome-nmap-catalog,1.0.1,Awesome Nmap contributors,See repository LICENSE and LICENSE.PRESERVE.md,110772,Catalog and validation tooling for the Awesome Nmap knowledge base
+2026-12-11T00:05:06Z,justtessit,2.0.0,João Camacho,MIT,12127,Check when a sky position is observable by TESS
+2026-12-11T00:05:47Z,arc56-generated-ayush-27ba3e21,1.1.2026121023,ayushmhatre14,,28320,Generated ARC-56 Algorand smart-contract clients for ayushmhatre14/fake-product-detectation.
+2026-12-11T00:07:22Z,xz-to-parquet,0.1.0,"""Olivier J. M. Béquignon"" <olivier.bequignon.maintainer@gmail.com>",MIT,40633576,"Fast streaming conversion of XZ/LZMA-compressed CSV files to ZSTD Parquet, powered by Rust."
+2026-12-11T00:10:49Z,artgpn,2.0.0,João Camacho,MIT,37468,Artificial Gaussian-process networks for multi-series time-series analysis
+2026-12-11T00:11:07Z,ncx-sdk,4.2.0,NuCompute Exchange Engineering,Apache-2.0,64634,Official Python SDK for NuCompute Exchange (NCX) - Distributed GPU/CPU Compute Marketplace & Decentralized AI Swarm
+2026-12-11T00:12:08Z,wrislib,0.1.0,Saswata Nandi <iamsaswata@yahoo.com>,"MIT License Copyright (c) 2026 Saswata Nandi Permission is hereby granted, free of charge, to any p…",332102,Python library for Indian hydrological and water-resources data from India-WRIS and CWC
+2026-12-11T00:12:25Z,xeditai-ctx,0.1.0,Ray Collabs <213793624+raycollabs@users.noreply.github.com>,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",55800,"Standalone session, compaction, vector search, and cache-friendly prompt assembly"
+2026-12-11T00:13:57Z,arc56-generated-omair-01d6c02e,1.2.2026072010,Omairdev,,40560,Generated ARC-56 Algorand smart-contract clients for Omairdev/aiagentmarketplace.
+2026-12-11T00:15:01Z,arc56-generated-open-fcc21e3a,1.2.2026072010,Open-Science-Blockchain-Economics,,64969,Generated ARC-56 Algorand smart-contract clients for Open-Science-Blockchain-Economics/bx-hive.
+2026-12-11T00:16:05Z,arc56-generated-orinx-ab73c1fb,1.2.2026072010,orinx-org,,39627,Generated ARC-56 Algorand smart-contract clients for orinx-org/orinx-contracts-algorand.
+2026-12-11T00:16:23Z,ferrokit,0.1.0a1,,MIT OR Apache-2.0,21123131,"Native Mac apps from Python, made of real AppKit controls"
+2026-12-11T00:16:45Z,langtrail,0.1.0,Chris Lindeman,Apache-2.0,380190,"Local-only tracing, assessment and a record viewer for LLM applications; records stay on the machine."
+2026-12-11T00:18:37Z,maybe-radar,0.0.1,,Apache-2.0,177049,"Weak-link radar: scan code with System One models and report calibrated defect probabilities. Open source, bring your own key."
