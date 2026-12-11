@@ -1,0 +1,47 @@
+created_at,package,version,author,license,size,summary
+2026-12-11T13:06:36Z,social-auth-gsis-mindig,1.0.0a1,"Paris Kasidiaris <paris@withlogic.co>, Marilena Kadrevi <kadrevi@thepixelocracy.com>",MIT,31461,Social Auth backend for GSIS (maintained fork of social-auth-gsis)
+2026-12-11T16:22:46Z,emeans-llamaindex,0.1.0,Olivier Gaude <ogaude.code@proton.me>,MIT,54991,"LlamaIndex (llama-index) near-duplicate removal and diversity reranking built on e-means k-means (CPU, optional ROCm/CUDA GPU)"
+2026-12-11T16:24:35Z,miwake,26.12.109,,MIT OR Apache-2.0,11360199,"Image processing, template matching and Japanese OCR in Rust"
+2026-12-11T16:25:24Z,rde-science,1.3.0,,MIT,1699685,Decision-driven scientific studies with executable methods and verifiable evidence
+2026-12-11T16:28:30Z,pandidat,0.5.0,Pandidat,LicenseRef-Proprietary,12749,"Lebenslauf und Anschreiben als PDF auf je genau einer Seite (ReportLab), mit Rückmeldung zum Kürzen"
+2026-12-11T16:28:33Z,belightta,0.0.1,Jacky <jacky@gmail.com>,MIT,73970920,package
+2026-12-11T16:31:31Z,fla-iot,0.1.1,Semcod,Apache-2.0,56458,"One flasher for IoT boards: ESP32/ESP8266, RP2040/RP2350, STM32, AVR, SAMD, nRF52, Teensy, SWD probes, UF2, MicroPython WebREPL and ArduinoOTA"
+2026-12-11T16:32:16Z,machi-regions,1.0.0,"""Tomohiro Kaneda (Kurashina Design)"" <oss@kurashina.jp>",Apache-2.0 AND LicenseRef-PDL-1.0,284479,"Offline data and name search for Japanese prefectures and municipalities, for Java, Node.js, and Python, built from the Digital Agency's Address Base Registry / デジタル庁のアドレス・ベース・レジストリによる、日本の都道府県・市区町村のオ…"
+2026-12-11T16:32:20Z,sire-scopeaudit,0.1.0,,MIT,21654,Paired temporal perturbation audits for sequence classifiers
+2026-12-11T16:33:26Z,trivsend,1.0.0,,MIT,12416,"Python SDK for TrivSend, transactional and marketing email from India"
+2026-12-11T16:34:27Z,cern-fts-mcp,0.14.0,Maria Arsuaga Rios <mariayh1@gmail.com>,Apache-2.0,40321523,Read-only Model Context Protocol server for the FTS (File Transfer Service) REST API
+2026-12-11T16:35:34Z,slug-twinread,0.1.0,,MIT,75370,"Slugify the same titles with python-slugify, Django, npm slugify, @sindresorhus/slugify and the heading-anchor generators of MkDocs, GitHub, Docusaurus and VitePress, and list where the URL slugs or…"
+2026-12-11T16:38:36Z,Zihao-LIU-section4,0.1.0,Zihao LIU <luixiang3410@gmail.com>,,4103,My first package!
+2026-12-11T16:39:02Z,netherframe.encryption.vault,0.1.0,Sourabh Cheedella,MIT,17399,OpenBao and HashiCorp Vault Transit key provider for Netherframe encryption
+2026-12-11T16:39:13Z,mofinopt,0.4.1,Thomas Schmelzer,MIT,286559,A Pythonic interface to the MOSEK optimization solver.
+2026-12-11T16:41:54Z,sugarai-erp-connector-feature-epicor-partial-fulfillment,0.1.0,,,56795,Epicor Partial Fulfillment feature package for the SugarAI ERP connector platform — declares the Sugar fields the optional Partial Fulfillment package adds.
+2026-12-11T16:43:25Z,mjnax-engines,0.1.0,Tolga Ok <tok@tudelft.nl>,MIT AND Apache-2.0,17568520,"Pinned MuJoCo C libraries with their struct layouts, loadable side by side in one process."
+2026-12-11T16:43:30Z,iqe-metadata-linting,26.12.11.0,"Nikhil Dhandre <ndhandre@redhat.com>, iqe-core <iqe-core@redhat.com>",MIT,73206,Linter for metadata docstrings in iqe-core test suites; works as a flake8 extension.
+2026-12-11T16:44:00Z,misnomer,0.1.2,apjanco,Apache-2.0,352378,Semantic error measurement for OCR/HTR output
+2026-12-11T16:44:19Z,pyiso13786,3.2.1,Achim Geissler <achim.geissler@acatalepsy.ch>,GPL-3.0-or-later,81931,Thermal heat capacity according to international standard ISO 13786:2017.
+2026-12-11T16:45:21Z,offdesk,0.1.0,ToruAI,Apache-2.0,1327642,"Evidence-backed company graphs for forward deployed engineers, on an embedded Relate graph."
+2026-12-11T16:45:58Z,papernotes-mcp,0.0.2,Yang Zhao <zhaoyang97@users.noreply.github.com>,MIT,181894,"Local MCP server for AI paper notes, BM25 search, and conference catalogs."
+2026-12-11T16:48:26Z,pyshape-particles,0.4.2,"Alejandro Lopez, Beatriz Achiaga, Sadegh Nadimi, Vasileios Angelidakis",GPL-3.0-only,6490027,"pySHAPE: SHape Analyser for Particle Engineering. Particle geometry, form and surface roughness analysis; an extension of SHAPE to Python"
+2026-12-11T16:49:37Z,factdiff,0.1.0,Paul Neumann,MIT,19744,"Compare two versions of a text and list only the facts that changed: figures, quotes, names and negations. For checking AI edits, rewrites and corrections."
+2026-12-11T16:51:59Z,credence-client-sdk,0.3.0,,LicenseRef-Credence-SDK-Binary,8213662,Credence Client SDK for customer terminal applications
+2026-12-11T16:52:08Z,credence-server-sdk,0.3.0,,LicenseRef-Credence-SDK-Binary,8081316,Credence Server SDK for trusted business services
+2026-12-11T16:53:40Z,knt-match-addon,0.1.0a1,,MIT,34518,K-NT triangle-matching add-on for existing registration workflows
+2026-12-11T16:56:20Z,iis-honeypot,1.0.1,Gavin Phratsachack <me@gnpk.zip>,MIT,281389,Low-interaction IIS honeypot for defensive research and detection
+2026-12-11T16:57:06Z,django-restforge,0.1.0,django-restforge contributors,"MIT License Copyright (c) 2026 django-restforge contributors Permission is hereby granted, free of…",28109,Reusable utilities for Django and Django REST Framework projects.
+2026-12-11T16:58:52Z,braze-fuse,0.14.0,Phil Davies <phil.in.code@gmail.com>,MIT,113342,Typed Python SDK for the Braze REST API that validates requests before sending them.
+2026-12-11T17:00:32Z,mapsocket,0.1.0,MapSocket,MIT,65354,"Official Python SDK for the MapSocket geofencing, trips and location API"
+2026-12-11T17:00:55Z,bomforge,0.1.0,Venu Garlapati,MIT,120372,"One BOM toolkit for every PLM platform: validate, diff & change impact, cost roll-up, EBOM→MBOM, plus an MCP server for AI assistants."
+2026-12-11T17:04:28Z,squash-freemium,0.0.0,Henix,Apache-2.0,1550,Placeholder: this name is reserved by Henix. This release contains no code.
+2026-12-11T17:04:32Z,loteria-nacional-rd,1.0.0,LoteriasDominiicanas.com,MIT,19213,"Utilidad ligera en Python para consultar los horarios de los sorteos de la Lotería Nacional dominicana, Gana Más, Leidsa, Loteka y Loto Real, y calcular el próximo sorteo (hora de RD, UTC-4)."
+2026-12-11T17:05:08Z,weitblick,0.0.1.dev2,Leif Markthaler,Apache-2.0,11555,Predictive Runtime Assurance for Agentic Systems.
+2026-12-11T17:05:47Z,exomind,0.1.0,Cem Yildiz,"MIT License Copyright (c) 2026 Cem Yildiz Permission is hereby granted, free of charge, to any pers…",216555,ExoMind — Multi-Tier Cognitive Memory Architecture for Autonomous AI Agents (TUBITAK 2209-A)
+2026-12-11T17:06:38Z,opentf-agent-operator,0.0.0,Henix,Apache-2.0,1632,Placeholder: this name is reserved by Henix. This release contains no code.
+2026-12-11T17:06:39Z,opentf-contrib,0.0.0,Henix,Apache-2.0,1532,Placeholder: this name is reserved by Henix. This release contains no code.
+2026-12-11T17:06:40Z,opentf-orchestrator,0.0.0,Henix,Apache-2.0,1605,Placeholder: this name is reserved by Henix. This release contains no code.
+2026-12-11T17:08:37Z,ipumsfast,0.1.0,Hongrui Guo,MPL-2.0,2789825,"Fast fixed-width reader for IPUMS microdata, compatible with ipumspy"
+2026-12-11T17:09:33Z,loterias-rd-horarios,1.0.0,LoteriasDominiicanas.com,MIT,19288,"Horarios de los sorteos de las loterías dominicanas (Lotería Nacional, Gana Más, Leidsa, Loteka, Loto Real) y cálculo del próximo sorteo en hora de RD (UTC-4). Sin dependencias."
+2026-12-11T17:11:52Z,security-audit-mcp,0.1.0,dokaeby,MIT,106589,"Unified security-audit MCP server: skill/plugin auditing, prompt-injection scanning, supply-chain risk reports. Consolidates alirezarezvani/claude-skills skill-security-auditor (MIT), smartchainark/s…"
+2026-12-11T17:13:28Z,gsis-ked-logs-util,0.1.0,,EUPL-1.2,44590,"Python client for the GSIS/KED citizen-data service (getCitizenData, grId lookup by AFM)."
+2026-12-11T17:14:17Z,urml-robot-catalog,0.5.6,URML Maintainers,BUSL-1.1,278778,"A catalog of ROS 2 robots (bases, arms, grippers, mobile manipulators) driven by one URML adapter."
+2026-12-11T17:14:27Z,polon2-client,0.1.0,Michał Pasternak <michal.dtz@gmail.com>,MIT,43817,"Client for the POL-on 2 API (Polish higher-education and science information system, OPI): login with OTP, token refresh, paging, employees/projects/patents/artistic achievements."
+2026-12-11T17:15:23Z,dingslim,0.2.0,DingKit,MIT,212623,"Open-source AI Disk Guardian, Storage Tiering Advisor, 4-in-1 Multi-Agent Policy Sync (CLAUDE.md/AGENTS.md/Cursor/Windsurf/Gemini), Read-Only MCP Guardrail, and SHA-256 Safe Mover with 1-Click Undo."

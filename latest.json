@@ -1,34 +1,27 @@
 {
   "list": {
-    "count": 54,
-    "from": "2026-12-11T15:18:35.386263Z",
-    "path": "data/new-packages-2026-12-11T16-21-27-623333Z.csv",
-    "to": "2026-12-11T16:21:27.623333Z"
+    "count": 46,
+    "from": "2026-12-11T16:21:27.623333Z",
+    "path": "data/new-packages-2026-12-11T17-18-34-766907Z.csv",
+    "to": "2026-12-11T17:18:34.766907Z"
   },
   "pending": [
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-11T14:27:53Z",
       "package": "bea-client",
       "since": "2026-12-11T14:20:28.041463Z",
       "version": null
     },
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-11T13:21:03Z",
       "package": "deja-cache",
       "since": "2026-12-11T13:18:32.765261Z",
       "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-11T13:06:36Z",
-      "package": "social-auth-gsis-mindig",
-      "since": "2026-12-11T12:18:30.546089Z",
-      "version": null
     }
   ],
-  "serial": 44951206,
+  "serial": 44954062,
   "source_truncated": false,
-  "window": "2026-12-11T16:21:27.623333Z"
+  "window": "2026-12-11T17:18:34.766907Z"
 }
