@@ -8,53 +8,52 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 20:19 UTC
+## Latest list — 2026-12-11 21:20 UTC
 
-New packages created between 2026-12-11 19:19 UTC and 2026-12-11 20:19 UTC.
+New packages created between 2026-12-11 20:19 UTC and 2026-12-11 21:20 UTC.
 
-[Full CSV](data/new-packages-2026-12-11T20-19-58-692977Z.csv)
+[Full CSV](data/new-packages-2026-12-11T21-20-10-935613Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-12-11 19:19:08 | [Zihao-LIU-section06](https://pypi.org/project/Zihao-LIU-section06/) | 0.2.0 | Zihao LIU <luixiang3410@gmail… | 5.6 kB | My first package! |
-| 2026-12-11 19:20:39 | [mcp-tela](https://pypi.org/project/mcp-tela/) | 0.2.0 |  | 1.8 MB | MCP gateway with role-based tool filtering |
-| 2026-12-11 19:22:23 | [tidyhash](https://pypi.org/project/tidyhash/) | 0.1.0 | lxlowblood | 24.5 MB | Fast, stable row hashing for pandas, Polars and Arrow, written in Rust: diff, d… |
-| 2026-12-11 19:23:16 | [appshell](https://pypi.org/project/appshell/) | 0.1.0 | Izaiah Meyer | 2.1 MB | Layered desktop applications in Python: a window, a main loop, a layer stack an… |
-| 2026-12-11 19:25:19 | [ns-cmsis-nn-contracts](https://pypi.org/project/ns-cmsis-nn-contracts/) | 7.50.0 |  | 1.5 MB | Reader of an ns-cmsis-nn checkout's kernel contracts: signature export, impleme… |
-| 2026-12-11 19:30:33 | [hegemony-inventory-glpi](https://pypi.org/project/hegemony-inventory-glpi/) | 0.8.0 |  | 95.1 kB | GLPI inventory provider plugin for Hegemony |
-| 2026-12-11 19:31:44 | [nuvyx-aider](https://pypi.org/project/nuvyx-aider/) | 0.1.0 | diegorys | 4.2 kB | Aider package for the Nuvyx ecosystem |
-| 2026-12-11 19:32:11 | [ttc-subway-delays](https://pypi.org/project/ttc-subway-delays/) | 0.1.0 |  | 41.0 kB | Query and summarize recorded Toronto subway delays. |
-| 2026-12-11 19:34:00 | [snugllm](https://pypi.org/project/snugllm/) | 0.1.1 | SnugLLM contributors | 603.6 kB | Find the biggest LLM that fits your RAM or VRAM, and get the Ollama command to… |
-| 2026-12-11 19:34:07 | [mintance-python-sdk](https://pypi.org/project/mintance-python-sdk/) | 0.1.0 |  | 16.4 kB | A small server-side Python SDK for Mintance analytics |
-| 2026-12-11 19:35:06 | [alphadeep](https://pypi.org/project/alphadeep/) | 0.1.0 | "AlphaDeep Inc." <nmilosev@al… | 377.2 kB | Official Python SDK and CLI for AlphaDeep (MCP-powered ML training, evaluation,… |
-| 2026-12-11 19:35:28 | [tidymatch](https://pypi.org/project/tidymatch/) | 0.1.1 | lxlowblood | 25.5 MB | Fuzzy deduplication and record linkage at million-row scale for pandas, Polars… |
-| 2026-12-11 19:35:33 | [metis-catalog](https://pypi.org/project/metis-catalog/) | 0.3.0 |  | 400.3 kB | The metis catalog's loader: one directory and one domain.yaml per domain, read… |
-| 2026-12-11 19:35:50 | [instacad](https://pypi.org/project/instacad/) | 0.2.1 | ballista-dev | 1.5 MB | AI-native mini-CAD: your agent builds build123d models through an MCP server, y… |
-| 2026-12-11 19:38:39 | [frame-art-mcp](https://pypi.org/project/frame-art-mcp/) | 0.1.0 |  | 58.1 kB | Safety-gated Samsung Frame art projection with matte optical conditioning |
-| 2026-12-11 19:40:13 | [alternator-script](https://pypi.org/project/alternator-script/) | 0.3.0 | The alternator Authors | 81.1 kB | Script metric behaviour for the alternator Sparkplug B edge node simulator |
-| 2026-12-11 19:40:49 | [taupqc-guard](https://pypi.org/project/taupqc-guard/) | 1.0.0 | "Johel Padilla-Villanueva, Dr… | 47.6 kB | Relational-Clock and higher-order ordinal-contingency assurance for classical,… |
-| 2026-12-11 19:41:00 | [pio-ai](https://pypi.org/project/pio-ai/) | 1.0.0 | "Johel Padilla-Villanueva, Dr… | 57.9 kB | Physics-Informed Ordinal AI (PIO-AI): Ordinal Information Limits Sandwich (Wijs… |
-| 2026-12-11 19:41:03 | [tauobservatory](https://pypi.org/project/tauobservatory/) | 1.0.0 | "Johel Padilla-Villanueva, Dr… | 679.8 kB | Zero-dependency offline Python launcher & SHA-256 verifier for TauObservatory v… |
-| 2026-12-11 19:42:40 | [taucore-silicon](https://pypi.org/project/taucore-silicon/) | 1.0.0 | "Johel Padilla-Villanueva, Dr… | 35.8 kB | Open-source, patent-free 64-bit POPCNT^3 contingency engine for Silicon BISR, c… |
-| 2026-12-11 19:45:21 | [eukphylo](https://pypi.org/project/eukphylo/) | 0.1.0 |  | 37.0 kB | EukPhylo is a phylogenomic pipeline built by the Katzlab. See: https://github.c… |
-| 2026-12-11 19:47:29 | [ghala-python-sdk](https://pypi.org/project/ghala-python-sdk/) | 0.1.0 | JAXPARROW | 102.4 kB | Typed sync + async Python SDK for the Ghala API (SMS, WhatsApp, one-time codes,… |
-| 2026-12-11 19:52:05 | [stenos](https://pypi.org/project/stenos/) | 1.0.0 | Stiven-Gjekaj <stivenagosting… | 300.6 kB | Discord voice recorder producing timestamped, speaker-attributed transcripts wi… |
-| 2026-12-11 19:53:51 | [minirag-book](https://pypi.org/project/minirag-book/) | 0.1.0 | Stefano Bragaglia | 116.7 kB | Embeddings, vector search and RAG on top of a small relational database, built… |
-| 2026-12-11 19:57:17 | [roomkit-devices](https://pypi.org/project/roomkit-devices/) | 0.2.0 |  | 701.1 kB | Desktop devices for an AI assistant: hear an application, speak through a virtu… |
-| 2026-12-11 19:59:24 | [calac-tools](https://pypi.org/project/calac-tools/) | 0.1.0 | yuriyzubov | 39.8 kB | Tools to measure calcium activity in fluorescence traces |
-| 2026-12-11 19:59:28 | [calac](https://pypi.org/project/calac/) | 0.1.0 | yuriyzubov | 4.5 kB | Installs calac-tools: tools to measure calcium activity in fluorescence traces |
-| 2026-12-11 20:00:12 | [moxi-slots](https://pypi.org/project/moxi-slots/) | 0.0.0 |  | 3.1 kB | Placeholder for moxi-slots, part of Moxi. Not released yet: install a later ver… |
-| 2026-12-11 20:00:14 | [moxi-directories](https://pypi.org/project/moxi-directories/) | 0.0.0 |  | 3.1 kB | Placeholder for moxi-directories, part of Moxi. Not released yet: install a lat… |
-| 2026-12-11 20:00:16 | [moxi-comms](https://pypi.org/project/moxi-comms/) | 0.0.0 |  | 3.1 kB | Placeholder for moxi-comms, part of Moxi. Not released yet: install a later ver… |
-| 2026-12-11 20:00:18 | [moxi-cloud](https://pypi.org/project/moxi-cloud/) | 0.0.0 |  | 3.1 kB | Placeholder for moxi-cloud, part of Moxi. Not released yet: install a later ver… |
-| 2026-12-11 20:05:46 | [doxtr-image-theme](https://pypi.org/project/doxtr-image-theme/) | 0.1.0 | Jens Frey <jens.frey@coffeecr… | 61.3 kB | Safe transparent and WCAG-compliant light/dark image theming sidecar for extern… |
-| 2026-12-11 20:08:49 | [swarmhotline](https://pypi.org/project/swarmhotline/) | 0.1.0 | Swarm Hotline <report@swarmho… | 12.3 kB | SWARM HOTLINE: sandbox escape / rogue AI swarm? POST proof + REPLY_KEY to https… |
-| 2026-12-11 20:09:11 | [tribunl-mcp](https://pypi.org/project/tribunl-mcp/) | 0.1.0 | Tribunl | 21.8 kB | MCP server for Tribunl: submit work for a signed verdict from Claude Desktop, C… |
-| 2026-12-11 20:09:29 | [qiskit-aqc](https://pypi.org/project/qiskit-aqc/) | 0.4.0 |  | 1.0 MB | Approximate quantum compilation with tensor networks |
-| 2026-12-11 20:09:38 | [adafruit-circuitpython-paperprint](https://pypi.org/project/adafruit-circuitpython-paperprint/) | 1.0.0 | Adafruit Industries <circuitp… | 117.8 kB | USB and WIFI integration with paper printers for CircuitPython. |
-| 2026-12-11 20:09:50 | [statelog](https://pypi.org/project/statelog/) | 0.3.0 | amas127 | 56.7 kB | `statelog` is a non-invasive extension of the standard Python logging library.… |
-| 2026-12-11 20:11:57 | [roomkit-auth](https://pypi.org/project/roomkit-auth/) | 0.2.0 |  | 11.0 MB | Sign in with ChatGPT for local asyncio applications |
-| 2026-12-11 20:15:23 | [zeusai-sdk](https://pypi.org/project/zeusai-sdk/) | 1.1.0 | Vladoi Ionut <vladoi_ionut@ya… | 6.3 kB | Official zero-dependency Python SDK for ZeusAI — 27 Live MCP Tools, Free 12-Poi… |
-| 2026-12-11 20:16:49 | [temporalio-nexus-mcp](https://pypi.org/project/temporalio-nexus-mcp/) | 0.1.0 | Temporal Technologies Inc | 53.4 kB | Expose Temporal Nexus operations as MCP tools and proxy upstream MCP servers th… |
-| 2026-12-11 20:19:27 | [leaselayer](https://pypi.org/project/leaselayer/) | 0.1.0 |  | 36.8 kB | Command-line client for LeaseLayer |
-| 2026-12-11 20:19:37 | [wp-rest-mcp](https://pypi.org/project/wp-rest-mcp/) | 0.1.0 | Temitope Omotunde | 69.6 kB | A local MCP server for the WordPress REST API |
+| 2026-12-11 20:19:13 | [autoorg-langgraph](https://pypi.org/project/autoorg-langgraph/) | 0.1.0a1 | Daniel Gerlag | 89.3 kB | Plane 1 Python Sans-I/O OrgStepKernel, LangGraph Materializer, Deep Agents harn… |
+| 2026-12-11 20:22:15 | [mobilerun-agents](https://pypi.org/project/mobilerun-agents/) | 0.1.0 |  | 703.2 kB | LLM-powered agents for Mobilerun |
+| 2026-12-11 20:22:54 | [ConformalAutoARIMA](https://pypi.org/project/ConformalAutoARIMA/) | 0.2.0 | Valery Manokhin <val@valeriy.… | 68.0 kB | Fast, distribution-free conformal replacement for AutoARIMA (1,700x faster than… |
+| 2026-12-11 20:23:27 | [panteon](https://pypi.org/project/panteon/) | 0.1.0 |  | 56.7 kB | The SIMARGL pantheon in one install: vyrii, alkonost, khors, simargl, magura, b… |
+| 2026-12-11 20:23:37 | [ceph-upmapper](https://pypi.org/project/ceph-upmapper/) | 0.1.0 | Mohammad Soroushzadeh | 182.6 kB | Plan and apply Ceph pg-upmap-items moves: drain, balance, remove OSDs, cancel b… |
+| 2026-12-11 20:27:55 | [distance-api](https://pypi.org/project/distance-api/) | 0.1.0 | Mohamed Hosni <m.hosni@umi.ac… | 862.1 kB | A comprehensive library of distance and similarity measures |
+| 2026-12-11 20:28:49 | [sketchfield](https://pypi.org/project/sketchfield/) | 0.1.0a1 |  | 190.9 MB | Python runtime for procedural Sketchfield models |
+| 2026-12-11 20:29:13 | [loginwa](https://pypi.org/project/loginwa/) | 0.4.1 | LoginWA <dev@loginwa.com> | 23.7 kB | Official zero-dependency Python SDK for the LoginWA WhatsApp API and OTP platfo… |
+| 2026-12-11 20:29:21 | [verifiable-agent-kernel](https://pypi.org/project/verifiable-agent-kernel/) | 0.4.0 | Muzammil Nawaz Khan | 33.8 MB | Verifiable Agent Kernel - Secure, policy-enforced AI agent execution with audit… |
+| 2026-12-11 20:30:43 | [kernel-sandbox](https://pypi.org/project/kernel-sandbox/) | 0.1.0 | Michal Krassowski | 117.4 kB | Run any Jupyter kernel in the operating system's own sandbox: bubblewrap on Lin… |
+| 2026-12-11 20:34:35 | [trainlore](https://pypi.org/project/trainlore/) | 0.1.0 | Trainlore | 328.4 kB | Experiment tracking for ML training runs — and the notes, hypotheses and lesson… |
+| 2026-12-11 20:37:45 | [spreadgate](https://pypi.org/project/spreadgate/) | 0.4.1 | Omid Golchin | 184.7 kB | Does a simulated population reproduce how much real units differ? Seed-correcte… |
+| 2026-12-11 20:38:44 | [telegrammar](https://pypi.org/project/telegrammar/) | 0.2.1 | Kevin Lee | 136.6 kB | A Telegram chat agent that texts like a person: Claude, your tools, short bubbl… |
+| 2026-12-11 20:43:32 | [nalk](https://pypi.org/project/nalk/) | 0.1.0 | Benjamin Piwowarski | 57.9 kB | Teaching tools for a course: the core of nalk (the `nalk` command, the course m… |
+| 2026-12-11 20:43:59 | [annstat](https://pypi.org/project/annstat/) | 0.3.0 | Mohamad Yamen Al-Mohamad <yam… | 74.9 kB | Statistical tuning, inference and compression of trained feed-forward neural ne… |
+| 2026-12-11 20:46:13 | [langchain-dextrading](https://pypi.org/project/langchain-dextrading/) | 0.1.0 | DexTrading | 23.9 kB | LangChain tools for DexTrading: on-chain traders worth copying, wallet report c… |
+| 2026-12-11 20:49:50 | [gpnova](https://pypi.org/project/gpnova/) | 0.9.0 | Marcus Michael Noack <MarcusN… | 455.1 kB | Python package for highly flexible function-valued Gaussian processes (gpNova) |
+| 2026-12-11 20:51:32 | [zen-harness](https://pypi.org/project/zen-harness/) | 0.2.0 | Teresa Tian | 199.3 kB | Let AI coding agents (Claude Code, Codex) use your real Zen browser: browser-ha… |
+| 2026-12-11 20:52:30 | [smoke-code-ai](https://pypi.org/project/smoke-code-ai/) | 3.0.0 | Shubhransh Gupta | 129.1 kB | Smoke Code — AI Code Reviewer, Blast-Radius Analyzer, and Autonomous Self-Heali… |
+| 2026-12-11 20:53:40 | [marble-quantum](https://pypi.org/project/marble-quantum/) | 0.1.0 |  | 90.4 MB | MARBLE compiles a formula for a matrix into a quantum circuit that block-encode… |
+| 2026-12-11 21:00:42 | [semafore](https://pypi.org/project/semafore/) | 0.1.1 |  | 91.1 MB | Build realtime multimodal agents on a Rust runtime: perception, model coordinat… |
+| 2026-12-11 21:02:11 | [rb2-skills](https://pypi.org/project/rb2-skills/) | 0.0.1rc1 |  | 73.6 kB | SKILL.md-style skills for the ragbits serving layer — a serve extension |
+| 2026-12-11 21:03:35 | [rb2-slack](https://pypi.org/project/rb2-slack/) | 0.0.1rc1 |  | 193.9 kB | The Slack channel for the ragbits serving layer — added with app.add_channel(sl… |
+| 2026-12-11 21:04:02 | [rankedcollections](https://pypi.org/project/rankedcollections/) | 0.1.0 | Grant Jenks | 114.2 kB | Pure-Python sorted lists, sets and mappings with rank and range queries |
+| 2026-12-11 21:04:22 | [consent-ai-audit](https://pypi.org/project/consent-ai-audit/) | 0.5.1 | Matthias Huber | 105.1 kB | Fail-closed single-URL CLI auditor and CI gate for pre-consent tracking, Google… |
+| 2026-12-11 21:04:43 | [rb2-theme-forest](https://pypi.org/project/rb2-theme-forest/) | 0.0.1rc1 |  | 2.8 kB | Forest — a green theme for the ragbits chat and admin console — imports as rb2.… |
+| 2026-12-11 21:05:51 | [rb2-vector-store](https://pypi.org/project/rb2-vector-store/) | 0.0.1rc1 |  | 12.2 kB | Vector indexes with local storage, replaceable backends and console inspection |
+| 2026-12-11 21:06:30 | [jitxlib-mechanical](https://pypi.org/project/jitxlib-mechanical/) | 0.3.0 | JITX Inc. | 84.4 kB | Mechanical import and export helpers for JITX Python projects |
+| 2026-12-11 21:06:53 | [jitxlib-step](https://pypi.org/project/jitxlib-step/) | 0.2.0 | JITX Inc. | 69.2 kB | Export JITX boards and component assemblies to STEP |
+| 2026-12-11 21:07:27 | [api-forger](https://pypi.org/project/api-forger/) | 0.1.0 | Pratyanj | 185.7 kB | A powerful CLI tool that generates production-ready Django REST Framework proje… |
+| 2026-12-11 21:09:12 | [agentavow-gates](https://pypi.org/project/agentavow-gates/) | 0.1.0 | AgentAvow <sdk@agentavow.com> | 96.3 kB | Stop an AI agent from calling a tool AgentAvow says not to connect: tool-call g… |
+| 2026-12-11 21:09:39 | [drawglycan](https://pypi.org/project/drawglycan/) | 0.1.0 | Sriram Neelamegham | 169.6 kB | SNFG glycan and glycopeptide drawings from IUPAC-condensed notation |
+| 2026-12-11 21:11:12 | [nalk-slides](https://pypi.org/project/nalk-slides/) | 0.1.0 | Benjamin Piwowarski | 1.8 MB | Lecture slides in Typst (Touying): web decks with a Reveal.js viewer and live r… |
+| 2026-12-11 21:13:16 | [nalk-typst](https://pypi.org/project/nalk-typst/) | 0.1.0 | Benjamin Piwowarski | 117.8 MB | The Typst layer of nalk: a Typst compiler (Rust) with SVG pages, PDF and querie… |
+| 2026-12-11 21:14:21 | [nalk-notebooks](https://pypi.org/project/nalk-notebooks/) | 0.1.0 | Benjamin Piwowarski <benjamin… | 260.1 kB | Build tooling for jupytext-percent teaching notebooks: student/teacher/colab/so… |
+| 2026-12-11 21:15:22 | [fairground-sdk](https://pypi.org/project/fairground-sdk/) | 0.0.0 |  | 1.3 kB | Placeholder: this name is reserved by Forte for the Fairground Python SDK. It c… |
+| 2026-12-11 21:15:23 | [forte-perpetuals-admin-sdk](https://pypi.org/project/forte-perpetuals-admin-sdk/) | 0.0.0 |  | 1.4 kB | Placeholder: this name is reserved by Forte for the Fairground perpetuals admin… |
+| 2026-12-11 21:15:48 | [hegemony-audit-sink-core](https://pypi.org/project/hegemony-audit-sink-core/) | 0.1.0 |  | 29.2 kB | Core audit sinks for Hegemony (syslog, HTTPS, OTLP; in development) |
+| 2026-12-11 21:15:50 | [hegemony-audit-sink-sdk](https://pypi.org/project/hegemony-audit-sink-sdk/) | 0.1.0 |  | 43.3 kB | Public SDK for Hegemony audit sink plugins |
+| 2026-12-11 21:17:28 | [phasekit](https://pypi.org/project/phasekit/) | 2.0.0 |  | 525.1 kB | A plan-driven runner for unattended coding-agent sessions. |
+| 2026-12-11 21:17:30 | [fairground-admin-sdk](https://pypi.org/project/fairground-admin-sdk/) | 0.0.0 |  | 1.3 kB | Placeholder: this name is reserved for the Fairground perpetuals admin Python S… |

@@ -1,0 +1,42 @@
+created_at,package,version,author,license,size,summary
+2026-12-11T20:19:13Z,autoorg-langgraph,0.1.0a1,Daniel Gerlag,MIT,89278,"Plane 1 Python Sans-I/O OrgStepKernel, LangGraph Materializer, Deep Agents harness, and Z3 Verifier for auto-org (.aorg) OrgBundles"
+2026-12-11T20:22:15Z,mobilerun-agents,0.1.0,,"MIT License Copyright (c) 2025 Niels Schmidt Permission is hereby granted, free of charge, to any p…",703160,LLM-powered agents for Mobilerun
+2026-12-11T20:22:54Z,ConformalAutoARIMA,0.2.0,Valery Manokhin <val@valeriy.ai>,MIT,68032,"Fast, distribution-free conformal replacement for AutoARIMA (1,700x faster than statsforecast.AutoARIMA, beating all 24 M5 organizers' baselines)."
+2026-12-11T20:23:27Z,panteon,0.1.0,,MIT,56701,"The SIMARGL pantheon in one install: vyrii, alkonost, khors, simargl, magura, boyan, gamayun, svitovyd, mokosh, 1bcoder, yasna, radogast, syryn - and `panteon update` / `panteon status` for every cop…"
+2026-12-11T20:23:37Z,ceph-upmapper,0.1.0,Mohammad Soroushzadeh,Apache-2.0,182592,"Plan and apply Ceph pg-upmap-items moves: drain, balance, remove OSDs, cancel backfill, show recovery status"
+2026-12-11T20:27:55Z,distance-api,0.1.0,"Mohamed Hosni <m.hosni@umi.ac.ma>, Jaouad Zerhouni <j.zerhouni@edu.umi.ac.ma>, Amine Faris <a.faris…",MIT,862116,A comprehensive library of distance and similarity measures
+2026-12-11T20:28:49Z,sketchfield,0.1.0a1,,,190884745,Python runtime for procedural Sketchfield models
+2026-12-11T20:29:13Z,loginwa,0.4.1,LoginWA <dev@loginwa.com>,MIT,23734,Official zero-dependency Python SDK for the LoginWA WhatsApp API and OTP platform.
+2026-12-11T20:29:21Z,verifiable-agent-kernel,0.4.0,Muzammil Nawaz Khan,MIT OR Apache-2.0,33834235,"Verifiable Agent Kernel - Secure, policy-enforced AI agent execution with audit logging"
+2026-12-11T20:30:43Z,kernel-sandbox,0.1.0,Michal Krassowski,Apache-2.0,117407,"Run any Jupyter kernel in the operating system's own sandbox: bubblewrap on Linux, Seatbelt on macOS."
+2026-12-11T20:34:35Z,trainlore,0.1.0,Trainlore,MIT,328400,"Experiment tracking for ML training runs — and the notes, hypotheses and lessons your coding agents learn along the way."
+2026-12-11T20:37:45Z,spreadgate,0.4.1,Omid Golchin,MIT,184664,"Does a simulated population reproduce how much real units differ? Seed-corrected spread, an equivalence gate on spread, and a recalibration curve for simulated populations."
+2026-12-11T20:38:44Z,telegrammar,0.2.1,Kevin Lee,MIT,136555,"A Telegram chat agent that texts like a person: Claude, your tools, short bubbles, reactions, and confirmations by button or yes."
+2026-12-11T20:43:32Z,nalk,0.1.0,Benjamin Piwowarski,MIT,57908,"Teaching tools for a course: the core of nalk (the `nalk` command, the course model, its pages, the plugin interface)"
+2026-12-11T20:43:59Z,annstat,0.3.0,Mohamad Yamen Al-Mohamad <yamenmohamad@tabrizu.ac.ir>,MIT,74930,"Statistical tuning, inference and compression of trained feed-forward neural networks"
+2026-12-11T20:46:13Z,langchain-dextrading,0.1.0,DexTrading,MIT,23909,"LangChain tools for DexTrading: on-chain traders worth copying, wallet report cards, copy squads and what proven wallets are buying. Read-only, no API key."
+2026-12-11T20:49:50Z,gpnova,0.9.0,"Marcus Michael Noack <MarcusNoack@lbl.gov>, ""Ronald J. Pandolfi"" <ronpandolfi@lbl.gov>",BSD-3-Clause-LBNL,455063,Python package for highly flexible function-valued Gaussian processes (gpNova)
+2026-12-11T20:51:32Z,zen-harness,0.2.0,Teresa Tian,MIT,199330,"Let AI coding agents (Claude Code, Codex) use your real Zen browser: browser-harness for Zen, over WebDriver BiDi."
+2026-12-11T20:52:30Z,smoke-code-ai,3.0.0,Shubhransh Gupta,MIT,129054,"Smoke Code — AI Code Reviewer, Blast-Radius Analyzer, and Autonomous Self-Healing Agent."
+2026-12-11T20:53:40Z,marble-quantum,0.1.0,,Apache-2.0,90401342,MARBLE compiles a formula for a matrix into a quantum circuit that block-encodes it
+2026-12-11T21:00:42Z,semafore,0.1.1,,Apache-2.0,91091915,"Build realtime multimodal agents on a Rust runtime: perception, model coordination, interruptions, context and tools."
+2026-12-11T21:02:11Z,rb2-skills,0.0.1rc1,,MIT,73561,SKILL.md-style skills for the ragbits serving layer — a serve extension
+2026-12-11T21:03:35Z,rb2-slack,0.0.1rc1,,MIT,193874,"The Slack channel for the ragbits serving layer — added with app.add_channel(slack(...)): Events API webhook, thread-as-conversation, and the Slack account link as a connection"
+2026-12-11T21:04:02Z,rankedcollections,0.1.0,Grant Jenks,Apache-2.0,114151,"Pure-Python sorted lists, sets and mappings with rank and range queries"
+2026-12-11T21:04:22Z,consent-ai-audit,0.5.1,Matthias Huber,MIT,105086,"Fail-closed single-URL CLI auditor and CI gate for pre-consent tracking, Google Consent Mode v2, sGTM IP-prefix exposure, GCLID survival, mobile banner UX, and AI crawler directives."
+2026-12-11T21:04:43Z,rb2-theme-forest,0.0.1rc1,,MIT,2818,Forest — a green theme for the ragbits chat and admin console — imports as rb2.theme_forest
+2026-12-11T21:05:51Z,rb2-vector-store,0.0.1rc1,,MIT,12195,"Vector indexes with local storage, replaceable backends and console inspection"
+2026-12-11T21:06:30Z,jitxlib-mechanical,0.3.0,JITX Inc.,MIT,84423,Mechanical import and export helpers for JITX Python projects
+2026-12-11T21:06:53Z,jitxlib-step,0.2.0,JITX Inc.,MIT,69188,Export JITX boards and component assemblies to STEP
+2026-12-11T21:07:27Z,api-forger,0.1.0,Pratyanj,MIT,185710,A powerful CLI tool that generates production-ready Django REST Framework project structures in a single command.
+2026-12-11T21:09:12Z,agentavow-gates,0.1.0,AgentAvow <sdk@agentavow.com>,MIT,96262,"Stop an AI agent from calling a tool AgentAvow says not to connect: tool-call gates for LangChain, Google ADK, the Claude Agent SDK, the OpenAI Agents SDK and the LiteLLM proxy."
+2026-12-11T21:09:39Z,drawglycan,0.1.0,Sriram Neelamegham,MIT,169592,SNFG glycan and glycopeptide drawings from IUPAC-condensed notation
+2026-12-11T21:11:12Z,nalk-slides,0.1.0,Benjamin Piwowarski,MIT,1781029,"Lecture slides in Typst (Touying): web decks with a Reveal.js viewer and live reload, printable PDFs, course sites (a plugin of nalk)"
+2026-12-11T21:13:16Z,nalk-typst,0.1.0,Benjamin Piwowarski,MIT,117787223,"The Typst layer of nalk: a Typst compiler (Rust) with SVG pages, PDF and queries, web fonts, citations by identifier"
+2026-12-11T21:14:21Z,nalk-notebooks,0.1.0,Benjamin Piwowarski <benjamin@piwowarski.fr>,MIT,260103,"Build tooling for jupytext-percent teaching notebooks: student/teacher/colab/solution generation, a uv bundle, an index page, and a build that runs every source"
+2026-12-11T21:15:22Z,fairground-sdk,0.0.0,,,1260,Placeholder: this name is reserved by Forte for the Fairground Python SDK. It contains no code.
+2026-12-11T21:15:23Z,forte-perpetuals-admin-sdk,0.0.0,,,1381,Placeholder: this name is reserved by Forte for the Fairground perpetuals admin Python SDK. It contains no code.
+2026-12-11T21:15:48Z,hegemony-audit-sink-core,0.1.0,,AGPL-3.0-or-later,29241,"Core audit sinks for Hegemony (syslog, HTTPS, OTLP; in development)"
+2026-12-11T21:15:50Z,hegemony-audit-sink-sdk,0.1.0,,AGPL-3.0-or-later,43263,Public SDK for Hegemony audit sink plugins
+2026-12-11T21:17:28Z,phasekit,2.0.0,,Apache-2.0,525139,A plan-driven runner for unattended coding-agent sessions.
+2026-12-11T21:17:30Z,fairground-admin-sdk,0.0.0,,,1326,Placeholder: this name is reserved for the Fairground perpetuals admin Python SDK. It contains no code.
