@@ -1,0 +1,44 @@
+created_at,package,version,author,license,size,summary
+2026-12-11T12:29:32Z,openvino-minimal,2026.5.1,,Apache-2.0,710907260,Unofficial CPU and NPU only repackaging of the OpenVINO Runtime 2026.5.1 wheel (not affiliated with Intel)
+2026-12-11T13:03:18Z,tree-sitter-css-strict,1.1.0,"Max Brunsfeld, Amaan Qureshi, M. Reifschneider",MIT,187415,Strict CSS grammar for tree-sitter
+2026-12-11T13:17:41Z,tidegraph,0.3.0,TideGraph Contributors,Apache-2.0 OR MIT,17375334,"All-scale graph computing and similarity mining engine powered by Rust SIMD, <1 MB out-of-core streaming, multi-vendor GPUs (CUDA PTX & wgpu), and rate-limited Flight rings."
+2026-12-11T13:22:10Z,batfuzz,0.1.1,Piotr Copek,MIT,100956,"Python fuzzing library with genetic, type-hint based input generation"
+2026-12-11T13:25:01Z,flight-sources-mcp,0.1.0,,MIT,28119,MCP connector for the OpenSky flight-state feed.
+2026-12-11T13:25:14Z,sovittu,0.0.1,Synheart,Apache-2.0,10124,What we agreed. What we promised. What happened next. Placeholder; the first release is coming.
+2026-12-11T13:27:39Z,gior,0.0.1,,MIT,80294,Inline terminal client for Gior
+2026-12-11T13:27:39Z,giorlib,0.0.1,,MIT,105861,Async Gior session and agent library
+2026-12-11T13:33:06Z,marketplace-goods-travel-local,0.0.5b5253,Circles,,38773,PyPI Package for Circles marketplace-goods-travel-local Python
+2026-12-11T13:35:09Z,mcp-lockfile,0.1.0,,MIT,85105,Lock the tool definitions of your MCP servers and catch changes in CI.
+2026-12-11T13:36:31Z,tidelog,0.1.0,Svenam Patel,MIT,29176,Change data capture from PostgreSQL to DuckDB using logical replication
+2026-12-11T13:37:36Z,edumatcher-miquiz,0.2.2,Johan Persson,MIT,467782,Market Infrastructure Quiz: web-based exams from the How a Financial Exchange Works question bank
+2026-12-11T13:38:31Z,openai-agents-safetocall,0.1.1,"""The Seam Sage (SafeToCall)"" <hello@safetocall.xyz>",MIT,36431,"SafeToCall for the OpenAI Agents SDK: a function tool and a tool input guardrail that check an EVM token or contract before an agent swaps, approves or deposits (honeypot simulation, owner powers, re…"
+2026-12-11T13:38:33Z,pydantic-ai-safetocall,0.1.1,"""The Seam Sage (SafeToCall)"" <hello@safetocall.xyz>",MIT,34857,"SafeToCall for Pydantic AI: a tool and a pre-send guard toolset that check an EVM token or contract before an agent swaps, approves or deposits (honeypot simulation, owner powers, recent upgrades, qu…"
+2026-12-11T13:39:50Z,kizari,0.0.1,"Mizuki Labs, Inc.",Apache-2.0,10242,Kizari: tamper-evident flight recorder for AI agents. Placeholder release; the SDK is coming soon.
+2026-12-11T13:44:34Z,quantumgui-sdk,0.1.0,Quantum CORP,Apache-2.0,130885,1-line RAD Python SDK (22 modules + flat easy API) with zero required dependencies and native QuantumGUI Material 3 & Fluent 2 integration.
+2026-12-11T13:49:20Z,genmagic-video-pipelines,1.0.0,,MIT,12819,"Runnable Python AI video automation pipelines (UGC video ads, Shopify CSV-to-video, consistent-character episodes, real estate photo tours, OpenAI Videos drop-in) powered by GenMagic (Veo 3.1, Seedan…"
+2026-12-11T13:49:42Z,ramasparse,0.4.0,Mustafa Ümit Ceylan,Apache-2.0,404809,Near-Ramanujan (optimal spectral expander) sparse neural network layers for PyTorch.
+2026-12-11T13:51:46Z,sora-to-genmagic,1.0.0,,MIT,7535,"1-line drop-in Python migration helper from OpenAI Videos API (Sora) to GenMagic (Veo 3.1 Lite/Fast, Seedance 2.0/2.5, HappyWan, FLUX 3.1 Video)"
+2026-12-11T13:51:54Z,openhalal,0.3.1,,MIT,27849,Explainable halal screening of food ingredient lists in 8 languages. Never says halal without a certification.
+2026-12-11T13:53:54Z,nomad-nexuscreator,0.2.0,Hector Perez Ponce <hector.perez_ponce@helmholtz-berlin.de>,Apache-2.0,1036935,"NeXusCreator in NOMAD: parse the NeXus files NeXusCreator writes, with NeXusValidator's verdict, and run its conversion recipes"
+2026-12-11T13:55:54Z,esgeo,0.0.0,,,1400,Name reserved by refinq GmbH. This package is empty and not meant to be installed.
+2026-12-11T13:56:03Z,esgeo-libs,0.0.0,,,1448,Name reserved by refinq GmbH. This package is empty and not meant to be installed.
+2026-12-11T13:56:25Z,roomkit-tools,0.3.0,,MIT,43482692,"Composable Rust tools for coding agents, Python and RoomKit"
+2026-12-11T13:58:11Z,alsoran,0.1.1,Rami Kader,Apache-2.0,3712997,"The run side of alsoran, a very light experiment tracker."
+2026-12-11T13:59:37Z,openui-textual,0.1.0a1,,MIT,1088203,A streaming OpenUI Lang renderer for Textual
+2026-12-11T14:01:35Z,orca-direct-webhook,0.4.0,Matthias Baumann,MIT,51246,"GitHub webhook receiver that wakes local Orca bots directly, without Orca Cloud"
+2026-12-11T14:02:06Z,hsrcpay,1.0.0rc1,HSRCPay,"# HSRCPAY API Client License v1.0 Copyright (c) Phine Up LLC All rights reserved. 1. Definitions ""S…",122174,Official Python SDK for the HSRCPay API
+2026-12-11T14:02:59Z,todiai-wasla,0.1.0,Todi Digital Services,Apache-2.0,47596,"Send push notifications to Android (FCM), Huawei (Push Kit) and Apple (APNs) devices from one Python API."
+2026-12-11T14:05:27Z,model-access,0.2.0,sailor <sds819@126.com>,"MIT License Copyright (c) 2025 Kilian A. Lieret and Carlos E. Jimenez Permission is hereby granted,…",46529,The model layer of the coding agent: how a model is reached and how it is called
+2026-12-11T14:05:43Z,agx-assets,0.2.0a1,,,34468,"Verified, cached retrieval of versioned Algoryx assets"
+2026-12-11T14:05:43Z,pypanelauto,1.1.0,The Economist <29724411+econcz@users.noreply.github.com>,MIT,159511,Automatic ARIMA and Exponential Smoothing Estimation in Time Series and Multidimensional Panels (auto.arima and ets of R's forecast)
+2026-12-11T14:05:46Z,pypanelrev,1.1.0,The Economist <29724411+econcz@users.noreply.github.com>,MIT,38662,Reverse the Order of Values of Time Series and Multidimensional Panels (backcasting; rpanelrev and Stata's xtrevu)
+2026-12-11T14:07:52Z,dgjmc-lib,0.1.0,DarkGodJimMC,,2462,A PYPACK BY DGJMC
+2026-12-11T14:09:38Z,osa-sherpa-onnx-stt,0.1.0,,Apache-2.0,26370,"sherpa-onnx real-time speech recognition (Chinese / English, local, CPU) engine extension for OpenSpeechAPI"
+2026-12-11T14:10:21Z,bibletool,0.3.1,,MIT,144293,聖經 CLI / TUI：恢復本、和合本與原文 Strong 對照
+2026-12-11T14:11:05Z,convexdp,0.1.0,"Suman Sanyal, Adlino Vital Afonso, Soumya Chanda, Yash Gautam",BSD-3-Clause,54624,Convexity-Driven Projection (CDP): detour-aware linear dimensionality reduction with a scikit-learn API.
+2026-12-11T14:11:53Z,x9-notify-hub,1.0.0,X9 Fintech Solutions FZC,Apache-2.0,51575,"Python server SDK for X9 Notify Hub: users, devices, notifications, user tokens and webhooks"
+2026-12-11T14:12:01Z,picky-pic,1.0.0,PICky contributors,Apache-2.0,387090,Assembler and analysing disassembler for the PIC12C508A baseline PIC
+2026-12-11T14:12:16Z,bartorch-cuda11,0.0.55,,MIT,61808983,"bartorch's library compiled with CUDA 11, for bartorch[cu11]"
+2026-12-11T14:13:02Z,blochsim-cuda11,0.0.26,,MIT,61346721,"blochsim's GPU kernels compiled with CUDA 11, for blochsim[cu11]"
+2026-12-11T14:14:19Z,bplens,0.1.0,Momik,MIT,385327,"Read Unreal Engine Blueprints (.uasset) as text: git diffs, code review and AI agents. No editor needed."
+2026-12-11T14:19:29Z,qcypher,0.1.0,Berk Can Özmen,MIT,20152,A lightweight file-based Cypher query registry and Neo4j backend
