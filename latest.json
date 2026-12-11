@@ -1,20 +1,20 @@
 {
   "list": {
-    "count": 32,
-    "from": "2026-12-11T06:20:33.212132Z",
-    "path": "data/new-packages-2026-12-11T07-20-17-40554Z.csv",
-    "to": "2026-12-11T07:20:17.40554Z"
+    "count": 34,
+    "from": "2026-12-11T07:20:17.40554Z",
+    "path": "data/new-packages-2026-12-11T08-19-44-359916Z.csv",
+    "to": "2026-12-11T08:19:44.359916Z"
   },
   "pending": [
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-11T06:48:53Z",
       "package": "max-serve-libs",
       "since": "2026-12-11T06:20:33.212132Z",
       "version": null
     }
   ],
-  "serial": 44932936,
+  "serial": 44934686,
   "source_truncated": false,
-  "window": "2026-12-11T07:20:17.40554Z"
+  "window": "2026-12-11T08:19:44.359916Z"
 }

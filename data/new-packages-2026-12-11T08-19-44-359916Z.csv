@@ -1,0 +1,35 @@
+created_at,package,version,author,license,size,summary
+2026-12-11T07:21:18Z,polars-dropnulls,0.1.0,MD Hasibul Habib,MIT,11775,pandas-style dropna for Polars (DataFrame and LazyFrame): drop rows or columns by null count.
+2026-12-11T07:21:55Z,speech-denoise-rs,0.3.0,di-osc,MIT,217598395,Real-time speech denoising with DeepFilterNet3 and Hush
+2026-12-11T07:22:13Z,pet-health-care,1.0.1,pet-health-care,MIT,15309,宠物体征与健康评估双 Agent：体征 Agent 记录喂食、排便、精神状态与疫苗时间，发现异常推送健康评估 Agent；评估 Agent 结合品种年龄给出喂养建议与就医参考，回传体征 Agent 持续观察跟进。基于 ACPs 智能体互联协议。
+2026-12-11T07:23:51Z,dobot-v1,0.1.0,Mertkan KECECI,MIT,67719,Python driver and web jog UI for the original Dobot V1.0 robot arm
+2026-12-11T07:24:00Z,paraviewctl,0.1.0,Jaswant Panchumarti <jspanchu@gmail.com>,,67667,Drive a running ParaView GUI from outside with JSON over HTTP
+2026-12-11T07:26:14Z,plant-grow-monitor,1.0.1,plant-grow-monitor,MIT,14404,环境采集与养护决策双 Agent：采集 Agent 读取温湿度、光照、土壤水分数据；决策 Agent 根据作物种类与生长阶段判断是否需要浇水、补光、通风，输出养护指令并回传采集 Agent 监测调节效果，维持合适生长条件。基于 ACPs 智能体互联协议。
+2026-12-11T07:27:29Z,acps-physics-engineer,1.0.0,ACPs Physics Engineer Labs <team@acps-physics-engineer.dev>,MIT,150126,"ACPs-native multi-agent engineering modeling studio for physics projects. A Concept Extractor grounds every brief in governing laws, a Designer Agent sizes pressure, water, nozzle, fin and drivetrain…"
+2026-12-11T07:28:05Z,trimtest,0.1.8,,Apache-2.0,27110532,"Run only the tests affected by a code change: test impact analysis for Python, JS/TS, Rust, Go, JVM, Swift and more."
+2026-12-11T07:30:22Z,qunerus,0.2.0,RensAnderson,Apache-2.0,371850,"A virtual quantum computer: full state-vector simulator, large-scale stabilizer simulators, and a quantum security lab."
+2026-12-11T07:31:28Z,bill-budget-control,1.0.1,bill-budget-control,MIT,13722,消费记账与预算管控双 Agent：记账 Agent 同步每笔支出、分类统计花销；管控 Agent 对比月度预算额度，超支给出提醒并调整后续预算分配方案，回传记账 Agent 持续统计，帮助用户控制开支。基于 ACPs 智能体互联协议。
+2026-12-11T07:36:38Z,gym-training-plan,1.0.1,gym-training-plan,MIT,15689,运动记录与训练编排双 Agent：记录 Agent 采集训练项目、重量、时长与疲劳反馈；编排 Agent 评估体能恢复，调整训练强度、动作安排与休息日，回传记录 Agent 记录下一次训练，循序渐进适配体能变化。基于 ACPs 智能体互联协议。
+2026-12-11T07:37:12Z,agentread,0.2.0,Gaurav Singh,MIT,81938,Search tool for coding agents that doesn't burn your tokens or read your secrets. Wraps ripgrep.
+2026-12-11T07:37:12Z,binsend,1.0.0,Asinerum Conlang Project,MIT,13352,Ethereum-like Crypto Sending Tool
+2026-12-11T07:38:16Z,shiqu,0.1.1,tanbopiao,MIT,12825,"shiqu 石渠 — agent project memory bank MCP server with realpath path-traversal protection. Pure stdlib, single file, zero dependencies."
+2026-12-11T07:39:14Z,transcribe2-streaming,0.1.0,june-oh,Apache-2.0,57230,Training-free streaming speech recognition with Cohere Transcribe 2 (AlignAtt with silence padding)
+2026-12-11T07:39:38Z,a0lite,0.3.2,,MIT,1009847,"Agent Zero Lite - a simple, extensible, reliable agent"
+2026-12-11T07:44:25Z,ys-file-sdk,0.4.3,,,292088,YS File 的 Python SDK：业务后端调用文件服务 /v1 接口
+2026-12-11T07:51:51Z,specpack-mcp,0.1.0,Genesis,MIT,17117,"Compile any OpenAPI spec into an MCP server with a fixed, tiny tool list instead of one tool per endpoint."
+2026-12-11T07:53:53Z,adodbapi-ironpython,3.0,Vernon Cole,LGPL,272042,"PEP 249 DB-API for IronPython 3 over ADO.NET, using OLE DB or ODBC (CPython: use pywin32)."
+2026-12-11T07:56:43Z,business-customer-mcp,0.1.0,,MIT,13996,MCP server for querying business customer recommendations from finance.idatafield.com (中盛推荐接口).
+2026-12-11T07:56:52Z,askthru,0.1.0,Sri Krishna Lingamaneni,MIT,50490,"Fix MCP elicitation in clients that don't support it or decline it without asking (Claude Desktop, claude.ai, Codex, LibreChat, Cursor): a stdio proxy that passes the server's questions (confirmation…"
+2026-12-11T07:58:14Z,radar-sdk-py,0.1.0,Radar maintainers,本目录为 Radar 主仓库的例外模块，适用《木兰宽松许可证，第 2 版》（MulanPSL-2.0）原文， 不受主仓库《Radar 开源许可证》（见主仓库根目录 LICENSE）附加条件约束。 第…,43134,Official Python client for the Radar real-time risk decision engine
+2026-12-11T08:00:27Z,suprsonic-haystack,0.1.0,Suprsonic <support@suprsonic.ai>,MIT,16817,"Suprsonic for Haystack: Google search (web, News, Scholar, Shopping, Maps places and reviews) and page fetching with one API key."
+2026-12-11T08:02:10Z,pyscf-boost,0.1.0,Qiming Sun,Apache-2.0,5631570,SIMD-accelerated extensions for PySCF
+2026-12-11T08:04:46Z,izima,0.1.0,DICA POWER OÜ,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",26609,"Python client for Izima, shared memory for AI agents."
+2026-12-11T08:05:57Z,igc-flight-parser,0.1.0,Serkan Kurd,MIT,49002,"Parse IGC flight logs (paragliding, hang gliding, gliding) into pandas DataFrames"
+2026-12-11T08:07:50Z,kalibre-mcp,0.1.0,Safiye Özkan,MIT,118523,Kodlama ajanlarının PR açıklamalarındaki test beyanlarını diff'teki kanıtla karşılaştıran MCP sunucusu
+2026-12-11T08:09:05Z,amortia,0.1.2,Julius Lhamo Landes,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",151992,"Amortia: Open-source W3C DID identity (did:erc8004), EIP-1559/Virtual-AMM dynamic pricing, cryptographic receipt auditing, and amortized Layer-2 USDC/ETH batch settlement for unmodified MCP servers a…"
+2026-12-11T08:09:06Z,ola-dockerfile-utils,1.0.0b1,wanlian,Apache-2.0,37407,"Ola Dockerfile utils - Dockerfile parser, shell lexer and .dockerignore matcher ported from BuildKit and Moby"
+2026-12-11T08:09:30Z,ola-sandbox,1.0.0b1,wanlian,MIT,752534,Ola Sandbox SDK - cloud sandboxes for AI agents (e2b protocol compatible)
+2026-12-11T08:12:21Z,ncrystal-plugin-NXSData,0.0.1,,Apache-2.0,58918,The .nxs data files of the former nxslib plugin.
+2026-12-11T08:13:59Z,qset-quantum,0.1.2,,Apache-2.0,30521,QSET Quantum Software Engineering Toolkit
+2026-12-11T08:14:13Z,stencil-print-calibration,0.1.0,,MIT,5922,Calculate a corrected stencil print size from a measured calibration ruler.
+2026-12-11T08:19:01Z,comsol-mcp,0.3.0,comsol-mcp contributors,MIT,856324,"COMSOL Multiphysics 6.4-verified MCP server with Java API guardrails, dual live/mock backends, and standalone Python codegen."
