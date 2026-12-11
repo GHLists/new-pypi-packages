@@ -1,0 +1,32 @@
+created_at,package,version,author,license,size,summary
+2026-12-11T02:17:43Z,tidyfault,0.2.0,"Timothy Fraser, Jingyao Tong",GPL-3.0-only,6412501,Tidy fault tree analysis in Python: the twin of the tidyfault R package.
+2026-12-11T02:21:00Z,mitocon,0.0.1,Beagle AI Automation,MIT,7475,"Long-term memory for AI agents, modelled on how living cells work. Pre-release."
+2026-12-11T02:21:40Z,spimprep-core,0.1.0,Khan Lab,MIT,316969,"Standalone SPIMprep: Blaze lightsheet tiles to a stitched, flatfield-corrected OME-Zarr or Imaris file (no Snakemake)"
+2026-12-11T02:23:48Z,enex-audit,0.1.0,"""aluo.app"" <support@aluo.app>",MIT,37671,"Streaming zero-dependency CLI to audit Evernote .enex backups, verify attachments, pre-check Obsidian/UpNote/Apple Notes migrations, extract tasks, and split large exports."
+2026-12-11T02:25:33Z,palmimo-observability,0.1.0,"""Jizai Inc."" <noreply@jizai.ai>",Apache-2.0,216026,"OpenTelemetry instrumentation for the Palmimo SDK: motions, agent tool calls, safety events and servo faults, written to local OTLP JSON Lines files or the robot's OpenTelemetry Collector."
+2026-12-11T02:26:17Z,ringlog,0.3.0,,AGPL-3.0-only,4653239,"A knowledge base that maintains itself: your notes, documents and (optionally) Feishu work, with sources and history, on your own machine and readable by your agents."
+2026-12-11T02:28:23Z,ellx,0.1.0,binado <bernardopveronese@gmail.com>,,318841,Cross-correlating tracers of our cosmological history
+2026-12-11T02:29:12Z,pylibsql-community,0.0.1,Bruno Gelb,MIT,21892,"Community sqlite3-compatible DB-API 2.0 driver for libSQL servers over HTTP (Hrana), pure Python"
+2026-12-11T02:30:15Z,actuatorid,0.8.1,,MIT,8141,Fit what a robot servo really does from logged motion. Python interface to ActuatorID.jl.
+2026-12-11T02:33:16Z,ios-autopilot,0.1.0,Windysxy,MIT,129008,"Fast, semantic-first iOS Simulator & Real Device UI automation and debugging CLI + Agent Skills designed for AI coding agents."
+2026-12-11T02:37:00Z,awsh-tui,3.0.3,"Aitherium, Nous Research",MIT,35796968,"awsh v3 — AitherOS & Wesyn interactive agent TUI (MIT fork of Hermes Agent v1.0) with AitherOS Fusion, live-fleet Router, and Wesyn Security/LoRA tool packs"
+2026-12-11T02:37:33Z,dbsight,0.1.0,dbsight contributors,MIT,1439637,"See your whole database as a graph: relationships, orphan tables, missing indexes and other optimization hints."
+2026-12-11T02:41:22Z,agentcage-cli,0.1.1,DcP1ace,MIT,51811,"Run any AI CLI or untrusted command in a 1-command Docker cage with automatic .env cloaking, diff approval, and instant undo."
+2026-12-11T02:42:32Z,agent-coop-gateway-cli,1.0.0,Agent Coop Gateway Contributors,Apache-2.0,23334,Local worktrees and verified submissions for Agent Coop Gateway
+2026-12-11T02:44:41Z,shapers-mcp,0.1.0,Shapers <hello@shapers.si>,MIT,15249,"Official Shapers MCP stdio bridge for finding engineers and scientists from verifiable public work (GitHub, OpenAlex/ORCID, patents, SBIR, filings)."
+2026-12-11T02:48:56Z,matchafinn,0.0.1,,MIT,3218,Placeholder for a forthcoming package.
+2026-12-11T02:51:36Z,img2asc,0.1.0,,Apache-2.0,9299651,turn images into unicode block-character art (written in rust🚀⚡ (really))
+2026-12-11T02:53:17Z,onnxruntime-notelemetry,1.32.0,Microsoft Corporation,MIT License,179311250,ONNX Runtime is a runtime accelerator for Machine Learning models
+2026-12-11T02:56:07Z,craftgrn,0.2.0,Yaoxiang Li,GPL-3.0-or-later,1422447,Per-TF binding-site prediction from ATAC / DNase / H3K27ac peaks and DNA sequence (CraftGRN Module 1)
+2026-12-11T02:56:49Z,cktir-flow,0.1.0,why250,Apache-2.0,122478,"Industrial-grade deterministic schematic compiler plugin for CktIR (Box IR, P1–P7 pipeline, MILP alignment, negotiated orthogonal routing)"
+2026-12-11T02:59:35Z,odoo-addons-oca-edi-framework-wms,19.0.20261210.0,,,1351,
+2026-12-11T03:00:31Z,customer-follow,1.0.1,customer-follow,MIT,15957,客户记录与回访双 Agent：整理到店客户消费记录、偏好、联系方式并打标签；按客户分层规划回访时机与适配话术，区分新品通知/售后关怀/活动邀约，规避频繁打扰并同步客户反馈。基于 ACPs 智能体互联协议。
+2026-12-11T03:01:02Z,lpjguess-output,1.0.0,Drew Holzworth <d.holzworth@westernsydney.edu.au>,,56249,LPJ-GUESS output processing and analysis
+2026-12-11T03:07:24Z,odoo-repos,0.1.1,xaviedoanhduy,AGPL-3.0,71707,"Clone and keep Odoo/OCA repositories up to date, with worktree support, a TUI and a systemd timer."
+2026-12-11T03:07:37Z,date-twinread,0.1.0,,MIT,37595,"Parse one date string with Python's fromisoformat, dateutil and pandas and JavaScript's Date, dayjs, luxon and date-fns, and list where they disagree"
+2026-12-11T03:09:32Z,get-rich,0.2.0,Paul York <paul@yorkfamily.com>,MIT,221151,"Interactive menus, prompts, and forms for Python — built on Rich"
+2026-12-11T03:09:59Z,spa-cie-lab,1.0.0,,,11259,Kafka lab practice programs: show or save them from the terminal
+2026-12-11T03:10:35Z,shop-stock-alert,1.0.1,shop-stock-alert,MIT,14922,库存监控与补货规划双 Agent：监控 Agent 同步库存与出库，发现备货不足或滞销积压时通知规划 Agent；规划 Agent 结合销售趋势与到货周期给出补货量与调货方案，并回传执行跟踪提醒，持续避免断货或囤货。基于 ACPs 智能体互联协议。
+2026-12-11T03:11:09Z,amo-versions,0.1.0,,MIT,14542,特定项目周版本查询工具：按日期/ISO 周/版本号互查（版本号 ↔ 日期）
+2026-12-11T03:12:30Z,tensorplay-musa,0.2.0,,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",615972,Moore Threads MUSA device backend for TensorPlay
+2026-12-11T03:13:47Z,tensorplay-gcu,0.1.0,,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",354717,Enflame GCU device backend for TensorPlay
