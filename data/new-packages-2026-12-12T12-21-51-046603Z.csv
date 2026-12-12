@@ -1,0 +1,42 @@
+created_at,package,version,author,license,size,summary
+2026-12-12T11:19:26Z,seventeen17,1.0.14,,MIT,13710,AutoTyper + AI Screen Answer Tool — type clipboard text and get AI answers from your screen
+2026-12-12T11:19:58Z,derrick-engine,1.0.0rc1,,Apache-2.0,200788,Model-independent AI agent runtime
+2026-12-12T11:23:13Z,agent-session-dag,0.4.0,,,53728,本地 Agent 会话追踪查看器
+2026-12-12T11:25:23Z,ha-harness,2026.12.0,Seb Burrell,MIT,640028,"Throwaway Home Assistant instances with a lived-in house, for integration developers"
+2026-12-12T11:26:41Z,geo-news-mcp,0.1.0,,MIT,42753,"Geopolitical news connector: GDELT coded events served as MCP tools with places, categories and severity — never a natural person as a subject."
+2026-12-12T11:27:54Z,minimindslab-path-common-prefix,0.1.0,MiniMindsLab,MIT,7176,Compute the longest shared leading path segments across a list of filesystem-like paths.
+2026-12-12T11:28:19Z,bitroot,0.1.0b21,,MIT,301412,"Local engineering memory for AI coding agents: briefs Claude Code, Codex, Cursor and others with only the team rules each task needs."
+2026-12-12T11:28:20Z,derrick-cli,1.0.0rc1,,Apache-2.0,70821,Terminal interface for Derrick
+2026-12-12T11:28:42Z,nuvaryn,0.0.1.dev0,Ben Safai,MIT,5221,Framework for proactive AI agents (early development)
+2026-12-12T11:28:44Z,nvrn,0.0.1.dev0,Ben Safai,MIT,4328,Short alias for nuvaryn
+2026-12-12T11:29:21Z,cryptotaxonomy,0.1.0,RiskDataScience GmbH,GPL-3.0-or-later,253901,"Offline cryptographic taxonomy, explainable post-quantum risk scenarios, CycloneDX CBOM analysis and migration planning"
+2026-12-12T11:29:46Z,denvy,0.1.0,Olav Landsverk,,9547,Add your description here
+2026-12-12T11:31:46Z,csv-cleaner-lite,0.1.0,,MIT,4585,"Clean a CSV file: trim whitespace, drop empty rows/columns, remove exact duplicates (free lite)."
+2026-12-12T11:35:35Z,reprobridge-local,1.0.0,,MIT,70534,"Local, oracle-driven reduction of Python, JavaScript and TypeScript bug reproductions"
+2026-12-12T11:36:09Z,simtho-mcp,0.1.0,,MIT,12098215,Read-only MCP adapter for SIMTHO: The Syriac Thesaurus
+2026-12-12T11:37:30Z,zotero-sqlite-mcp,0.1.1,,MIT,27543,"Read-only MCP server for a local Zotero SQLite library, with PDF full-text extraction"
+2026-12-12T11:38:17Z,url-sniffer,1.0.1,url-sniffer,MIT,30789,Deep webpage media & stream link sniffer — extracts playable .mp4/.m3u8/.mpd URLs from any webpage.
+2026-12-12T11:40:05Z,clearvision-team05,0.1.0,Team 05,MIT,27261,Low-light and adverse weather image preprocessing library (ClearVision)
+2026-12-12T11:49:22Z,ddplot,1.0.1,Mohamed El Fodil Ihaddaden,MIT,1273507,Interactive D3 charts from pandas data frames
+2026-12-12T11:49:48Z,grahachAra,0.1.0,jyotisha contributors,MIT,34212,Compact slimmed/packed JPL planetary ephemeris kernels (Sun..Saturn) and the tools to build them
+2026-12-12T11:50:00Z,cedulon-verify,0.1.0,,Apache-2.0,30648,"Independent verifiers for Cedulon spend receipts, epoch checkpoints and hybrid-signed spend receipts."
+2026-12-12T11:50:17Z,mcp-reaper,0.1.0,,MIT OR Apache-2.0,4705254,Zero-leak cross-platform Stdio MCP process supervisor and connection pool
+2026-12-12T11:54:01Z,probatum,0.0.0,,,2519,An agile kit for building software with AI agents (placeholder: nothing usable yet)
+2026-12-12T11:57:28Z,qpsvt,0.2.0,Mejbah Ahammad,MIT,95875,"Quantum pairwise singular value transformation: transform the generalized spectrum of a matrix pair, and compare two quantum states, without inverting either."
+2026-12-12T12:03:19Z,dex-connector-freshworks-freshsales,0.1.0,,MIT,86287,Freshsales connector for Dex Flows
+2026-12-12T12:03:29Z,gnani-openai-agents,0.1.0,Gaurav Chaudhary,MIT,28723,Gnani AI speech and language model integration for the OpenAI Agents SDK
+2026-12-12T12:05:37Z,cluster1,0.4.0,ClusterOne,MIT,107359,"ClusterOne: add this PC to the ClusterOne GPU cluster, and run jobs on it from Python or a terminal"
+2026-12-12T12:06:58Z,portable-patient-pdf,0.1.0,,MIT,17367,Inspect Portable Patient PDF files and check their attachment digests
+2026-12-12T12:10:16Z,scoutelle-commerce,0.1.0,,MIT,83570,"Isolated, Python 3.15+ framework for Universal Commerce Protocol (UCP 2026-08-25) and Agent Payments Protocol (AP2 v0.2)."
+2026-12-12T12:10:22Z,highnet,0.0.2,highnet contributors,MIT,17766,Fast hypergraph analysis on sparse incidence matrices (NumPy/SciPy core).
+2026-12-12T12:13:43Z,codelore-mcp,3.3.0,Nauan Darkhan <oakhinit@gmail.com>,"MIT License Copyright (c) 2026 Nauan Darkhan Permission is hereby granted, free of charge, to any p…",482468,"Local Codebase Knowledge Vault & Full MCP Server — Parallel SQLite WAL + FTS5, Nested Monorepos, AST-Diff Breaking-Signature Guard, MCP Resources & Prompts, Shared Lore Memory & Playwright-tested UI."
+2026-12-12T12:15:25Z,hegemony-steps-servicenow,0.62.0,,AGPL-3.0-or-later,100334,"ServiceNow step handlers and approval provider for Hegemony (change requests, approvals)"
+2026-12-12T12:16:07Z,sirius-python,0.4.0,Jeremy Dixon,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",55981,First-party Python language adapter (sirius.adapter.v1) for Sirius
+2026-12-12T12:16:10Z,sirius-cpp,0.4.0,Jeremy Dixon,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",36033,First-party C++ language adapter (sirius.adapter.v1) for Sirius
+2026-12-12T12:17:08Z,halm,0.1.0,Lorand Bruhacs,MIT,159157,Computational sheaf theory on finite partially ordered sets.
+2026-12-12T12:19:30Z,fontpkg-noto-serif-bengali,3.0,,OFL-1.1,572166,"Noto Serif Bengali font family, packaged for Python by fontpkg"
+2026-12-12T12:19:32Z,fontpkg-hind-guntur,1.2,,OFL-1.1,634442,"Hind Guntur font family, packaged for Python by fontpkg"
+2026-12-12T12:19:34Z,fontpkg-quantico,2.2,,OFL-1.1,54887,"Quantico font family, packaged for Python by fontpkg"
+2026-12-12T12:19:37Z,fontpkg-noto-sans-symbols,2.3,,OFL-1.1,215102,"Noto Sans Symbols font family, packaged for Python by fontpkg"
+2026-12-12T12:20:51Z,vynox-api,0.1.0,vynox,Copyright (c) 2026 Vynox. All rights reserved. Permission is granted to install and use this softwa…,6201,Python client for the Vynox API
+2026-12-12T12:21:46Z,help-complete,0.1.0,,,318786,Automatic shell completion for executables and Python scripts from --help
