@@ -1,34 +1,27 @@
 {
   "list": {
-    "count": 22,
-    "from": "2026-12-12T03:18:42.250337Z",
-    "path": "data/new-packages-2026-12-12T04-21-46-197484Z.csv",
-    "to": "2026-12-12T04:21:46.197484Z"
+    "count": 30,
+    "from": "2026-12-12T04:21:46.197484Z",
+    "path": "data/new-packages-2026-12-12T05-19-48-14626Z.csv",
+    "to": "2026-12-12T05:19:48.14626Z"
   },
   "pending": [
     {
-      "attempts": 1,
-      "created_at": "2026-12-12T04:21:44Z",
-      "package": "img-tl",
-      "since": "2026-12-12T03:18:42.250337Z",
-      "version": null
-    },
-    {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-12T02:08:59Z",
       "package": "rsi-lab",
       "since": "2026-12-12T01:19:48.965394Z",
       "version": null
     },
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-12T02:05:53Z",
       "package": "rsibox-lab",
       "since": "2026-12-12T01:19:48.965394Z",
       "version": null
     }
   ],
-  "serial": 44977361,
+  "serial": 44978898,
   "source_truncated": false,
-  "window": "2026-12-12T04:21:46.197484Z"
+  "window": "2026-12-12T05:19:48.14626Z"
 }

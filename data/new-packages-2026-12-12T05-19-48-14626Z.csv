@@ -1,0 +1,31 @@
+created_at,package,version,author,license,size,summary
+2026-12-12T04:21:44Z,img-tl,0.1.1,jidoughost,MIT OR Apache-2.0,108459,Exact-size image text translation pipeline: PNG + sidecar JSON -> localized PNG with deterministic font rendering and pluggable generative redraw.
+2026-12-12T04:24:34Z,sythonlab-notifications,0.3.0,José Angel Alvarez Abraira <sythonlab@gmail.com>,MIT,77195,"Sython Lab Notifications: emails (SMTP) and Telegram messages configured with environment variables, with attachments, HTML templates, per-message configuration and background sending."
+2026-12-12T04:25:27Z,ras-commander-fast-precompute,0.1.0,,MIT,8061262,Experimental HEC-RAS plan pre-compute in Rust (the fast-precompute command-line tool); not for regulatory use
+2026-12-12T04:25:28Z,markov-labs,0.1.0,Markov,,3434,List Markov projects from Python or the command line.
+2026-12-12T04:25:37Z,mark303,1.0.4,Ahnaf Shahriar Abir,MIT,31477,Mark303 document-to-Markdown converter and terminal file picker
+2026-12-12T04:26:17Z,openquarry,0.1.0,"""Framers Lab, Inc."" <team@quarry.school>",MIT,44789,"The OpenQuarry format for Markdown knowledge bases and courses: JSON Schema validators, frontmatter parser, and CLI."
+2026-12-12T04:27:39Z,adrkeep,0.1.0,,,13924864,"Fast, portable, agent-native ADR lifecycle and governance CLI"
+2026-12-12T04:27:54Z,futu-opend-nt,0.6.1,loadstarCN,,13791939,Independent Futu OpenD adapter compatible with NautilusTrader
+2026-12-12T04:34:41Z,timetrinity,0.0.1,,,1881,A three-stage visualization algorithm for time-series data
+2026-12-12T04:35:22Z,integrity-harness,1.0.0,Integrity Harness Contributors,Apache-2.0,27205,Minimal zero-dependency Control & Verification Plane for stateless K-way LLM worker waves and LIVE_PROOF patch verification.
+2026-12-12T04:36:18Z,uniarch,0.1.0,sparkwenc,,1060616,A simple architecture manager
+2026-12-12T04:36:26Z,raven-fathom-base,0.6.0b0,Phil Gaiser,Apache-2.0,282271,Manage the Release of Documentation
+2026-12-12T04:36:29Z,raven-fathom-client,0.6.0b0,Phil Gaiser,Apache-2.0,110835,Manage the Release of Documentation
+2026-12-12T04:36:31Z,raven-fathom-server,0.6.0b0,Phil Gaiser,Apache-2.0,228745,Manage the Release of Documentation
+2026-12-12T04:37:56Z,systemone-pathfinder,0.4.0,Rintaro Matsumoto,MIT,179997,"Zero-index RAG-less search, content-based decision sort, Open-Set file triage with Undo, Pre-RAG curation, CLI, and MCP stdio server for local & cloud System 1 decision models."
+2026-12-12T04:45:01Z,odoo-addon-l10n-jp-partner-zip,19.0.1.0.0.2,"Quartile, Odoo Community Association (OCA)",LGPL-3,29842,Store Japanese postcodes of contacts in one format
+2026-12-12T04:46:29Z,maria-cacau-assets,1.0.0,Gui Reis <gui.sreis25@gmail.com>,CC-BY-NC-4.0,2864612,"Assets of the Maria Cacau app: images and fonts, as typed enums."
+2026-12-12T04:53:48Z,papilio-framework,0.1.1,,MIT,912987,Application framework for the Papilio ecosystem
+2026-12-12T04:54:35Z,goscraper,0.1.0,Ozod Yusupov,MIT,77109,"Fast, all-in-one web scraping: HTTP + Playwright with auto mode, bs4-style CSS/XPath parsing, schema extraction, smart forms and one-line export."
+2026-12-12T04:56:45Z,wolf-eda,0.2.0a1,Manuel Blanco Valentin,MIT,1486619,"Compose, run and track reproducible ASIC implementation flows: environments, numbered runs, snapshots and a live monitor."
+2026-12-12T04:59:31Z,spanwell,0.1.0,,,4917465,"A self-hosted Flask dashboard for live agent traces, evaluation and team workspaces"
+2026-12-12T05:04:13Z,exercise-log,0.1.0,"Marcus Coetzee, Markus Schuller, Sehajbir Singh Bains",MIT,67886,Log strength and cardio workouts to a JSON file and get simple training insights.
+2026-12-12T05:06:55Z,remote-exec-mcp,2.0.0,Adam Natad,MIT,107207,"Free, open-source, zero-dependency MCP server that lets AI Agents run shell commands in parallel, manage background jobs, and launch apps on Windows, macOS, and Linux."
+2026-12-12T05:08:20Z,big-data-utils,0.1.0,Big Data Utils contributors,MIT,221221,A command-line library for reading and searching bundled PDF documents.
+2026-12-12T05:08:40Z,auto-hyperontology,0.5.0,Christian Efraín Maldonado-Sifuentes <christianemaldonadomti@gmail.com>,Apache-2.0,107874,"4-Layer Neurosymbolic Hyperontology RAG framework (Sidorov sn-grams, Gelbukh Soft Cosine, Kolesnikova/Mel'cuk MTT Lexical Functions, Ordinal-Cardinal Mixing & CRT Arithmetic) for local LLMs (Ollama)."
+2026-12-12T05:11:04Z,a2ui-jupyter,0.1.1,,Apache-2.0,590152,Jupyter renderer for A2UI
+2026-12-12T05:12:37Z,adr-ledger-sdk,0.1.0rc0,ADR Ledger,Apache-2.0,104826,"ADR Ledger Python SDK: record intent/result/config/heartbeat, local original store, fail-closed/open, receipt verification"
+2026-12-12T05:14:58Z,propagon,1.0.0,JuliaSpace LLC,Apache-2.0,300461,Open-source Python channel model simulator for 6G (3GPP TR 38.901 and beyond). Powered by JuliaSpace LLC.
+2026-12-12T05:15:13Z,argovault,0.1.0,,GPL-3.0-only,63892,ArgoVault 離線密碼管理命令列工具
+2026-12-12T05:17:31Z,trace-guard-omega,0.1.0,TRACE-GUARD-OMEGA Contributors,Apache-2.0,55210,"Physiology-aware causal survival risk fields, actionable-lead detection, and budget-constrained online control (TRACE-OCC / TRACE-ALLOC) for multi-event CGM alerting."
