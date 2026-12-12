@@ -1,0 +1,54 @@
+created_at,package,version,author,license,size,summary
+2026-12-12T17:18:49Z,spidder-ui,0.1.0,,MIT,35478,"spidder's components, from Button to Table, written in the Python spidder compiles."
+2026-12-12T17:20:40Z,retenos,0.1.2,Abiral Bhattarai,GPL-3.0-or-later,729846,"MCP server that turns your AI study sessions into flashcards and summaries, reviewed in a local spaced-repetition web app."
+2026-12-12T17:21:58Z,small-mrz,0.1.0,Manmohan Mehra,"MIT License Copyright (c) 2026 Manmohan Permission is hereby granted, free of charge, to any person…",31884565,"Lightweight CPU-first MRZ detection, recognition, and deterministic ICAO 9303 validation using ONNX Runtime."
+2026-12-12T17:22:05Z,reprise-music,0.8.1,,GPL-3.0-or-later,513926,"Local, unlimited transfer of playlists, liked songs, albums and artists between Spotify, TIDAL, Qobuz and YouTube Music. Refuses wrong matches, picks the best version."
+2026-12-12T17:24:56Z,offlinesync-server,0.1.0,OfflineSync contributors,MIT,205137,Self-hosted reference server for the OfflineSync sync protocol (FastAPI + PostgreSQL).
+2026-12-12T17:25:13Z,pypanelmipolate,2.0.0,The Economist <29724411+econcz@users.noreply.github.com>,MIT,52263,"Interpolate and Extrapolate Missing Values in Time Series and Multidimensional Panels (mipolate methods; rpanelmipolate, PanelMipolate.jl and Stata's xtmipolateu)"
+2026-12-12T17:25:57Z,jander,0.1.0b3,reshdesu,Apache-2.0,2288035,"Desktop automation that sees the screen (Linux Wayland and Windows): find by picture or text, click, type, watch colours and gauges; record and replay, schedules and hotkeys, private desktops, and an…"
+2026-12-12T17:30:11Z,latticelog,0.1.0a1,,MIT,49187,"LatticeLog SDK for Python: structured logs to a local durable spool, shipped to latticelog-server"
+2026-12-12T17:34:11Z,flashvesper,0.42.0,"Shu Li, Han Zhu, Genki Terashi",GPL-3.0-only,11756156,"Sub-angstrom global and partial cryo-EM fitting and proteome-scale search on CUDA, Metal, Vulkan and CPU"
+2026-12-12T17:35:14Z,costleak,0.8.0rc2,,Apache-2.0,1386310,Local financial intelligence and cost leakage screening
+2026-12-12T17:36:05Z,cadgb,0.1.0,Jay Jar,MIT,44980,"Chinese GB-style engineering drawing templates for ezdxf: layers, title block, real dimensions, elevation marks, legend."
+2026-12-12T17:37:01Z,autoorg-core,0.1.0a2,Daniel Gerlag,MIT,135066,"Framework-agnostic Plane 1 Python Sans-I/O OrgStepKernel, bundle verifier, memory/actor/thread stores, ingress/approvals, OTel/replay, learn, shadow, and visualizer for auto-org (.aorg)"
+2026-12-12T17:37:09Z,django-jinja-i18n,0.1.0,AlbertoGMo,MIT,122751,"Django-flavored i18n for Jinja templates: domain-aware catalogs, per-template translation domains and Babel formatters."
+2026-12-12T17:37:15Z,dienstplan,0.0.1.dev0,Leif Markthaler,Apache-2.0,11011,dienstplan - planned; this release only reserves the name.
+2026-12-12T17:38:40Z,libjsonc,1.0.1,,MPL-2.0,3299918,"Ordered, comment-preserving Python bindings for libjsonc"
+2026-12-12T17:43:27Z,hadronz,0.0.1,Bayram Kotan,MIT,1635633,"Particle physics, CERN and the LHC — learn by simulation: Standard Model, hadrons, the accelerator chain, the LHC ring, event displays, the Higgs discovery, Feynman diagrams and decays"
+2026-12-12T17:43:40Z,modgen2d,1.0.0,Joseph P. Vantassel,GPL-3.0-only,246585,Stochastic generation of two-dimensional subsurface geologic models
+2026-12-12T17:44:23Z,django-nexus,0.1.3,,,32474,Abstracción reutilizable sobre Django REST Framework para crear APIs RESTful de manera rápida y eficiente.
+2026-12-12T17:46:33Z,sourcepick,0.1.0,Sven Schlender <svesch@gmx.de>,MPL-2.0,35815,Declarative file selection using include and exclude glob patterns
+2026-12-12T17:46:58Z,unfold-py,0.1.0,Everett Labs Developers,Apache-2.0,3034799,"Fit option bid/ask quotes and query prices, volatility and risk-neutral distributions."
+2026-12-12T17:47:58Z,umlab-credkit,0.2.0,,MIT,43497,Credkit: credential metadata and a helper CLI for SOPS-managed secrets.
+2026-12-12T17:50:13Z,sumo-mp,1.0.8,Chaopeng Tan,EPL-2.0,338515,Max-Pressure traffic signal control for SUMO
+2026-12-12T17:53:07Z,monitorio-sdk,4.12.0,August Flanagan,MIT License,272379,A lightweight Python client for Monitor.io.
+2026-12-12T17:54:44Z,algoritmz,0.0.1,Bayram Kotan,MIT,2556457,"Learn algorithms by watching them run: 26 step-by-step lessons on sorting, searching, data structures, graphs, dynamic programming, recursion and backtracking, with play, pause and scrub."
+2026-12-12T17:55:15Z,gestion-banco-mendez,0.1.0,César Andrés Méndez Romero,,7374,Paquete de gestión bancaria implementado con Programación Orientada a Objetos en Python.
+2026-12-12T17:56:51Z,toolcurb,0.1.0,thamaraikannanV <115567812+Thamaraikannan-v@users.noreply.github.com>,Apache-2.0,96292,Deterministic tool-boundary policy engine and circuit breakers for AI agents.
+2026-12-12T17:58:26Z,hybridizer-python,7.0.1,Hybridizer,MIT,40845648,"Runs ordinary Python functions on a GPU: transcoded to C++, JIT-compiled, launched on numpy arrays"
+2026-12-12T18:00:16Z,plugness,0.1.2,,MIT OR Apache-2.0,15692418,Plugness runtime and async client for Windows x64
+2026-12-12T18:00:54Z,everfetch,0.1.0a1,Everfetch,MIT,9146,"Read the Everfetch price list, estimate tab time costs and calculate time budgets with integer precision."
+2026-12-12T18:00:56Z,everfetch-mcp,0.1.0a1,Everfetch,MIT,14245,Read-only MCP server for estimating Everfetch browser-time costs and time budgets.
+2026-12-12T18:00:58Z,orion-scan,0.1.0,Pratyay Mukherjee,MIT OR Apache-2.0,17911273,Offline scanner for quantum-vulnerable cryptography with CycloneDX 1.6 CBOM output
+2026-12-12T18:03:05Z,oalp-core,0.2.0,Shaik Nayeem Ahmed,Apache-2.0,43297,Open Agent Logging Protocol: git for AI agent decisions.
+2026-12-12T18:04:29Z,devos-vault,0.4.0,Abhinav-a-bit-2,MIT,834435,"A local-first, provenance-aware knowledge vault for repositories, papers, models, and datasets"
+2026-12-12T18:05:43Z,semamba-torch,0.1.0,,LicenseRef-OpenMDW-1.1,30564,"NVIDIA NemotronLabs RE-USE's SEMamba speech-enhancement network in plain PyTorch: no CUDA kernels, runs on CPU, Apple's GPU and CUDA alike"
+2026-12-12T18:07:43Z,torquez,0.0.1,Bayram Kotan,MIT,293947,"See, understand and design every part of a car: engine, gearbox, differential, body, suspension, brakes, steering and tyres, simulated in detail"
+2026-12-12T18:08:43Z,querytessera,0.2.0,Rahul Jangir,MIT,39043,"Document-owned query vectors for small, explicit retrieval experiments"
+2026-12-12T18:08:49Z,image-evidence-3d,0.1.0,Rahul Jangir S,MIT,38268,"Inspectable image geometry with explicit scale, assumptions and evidence"
+2026-12-12T18:09:07Z,atomicrag-agent,0.1.0,Rahul Jangir,MIT,26861,Bounded retrieval and answer orchestration with explicit evidence and an optional AtomicRAG adapter
+2026-12-12T18:09:18Z,kk-stock-mcp,0.2.0,KK Capital,MIT,13658,A股涨停复盘MCP：连板天梯/涨停梯队/晋级率/题材生命周期/单票涨停历史；free read-only streamable-http.
+2026-12-12T18:09:47Z,pvepilot,1.0.0,,MIT,61113,MCP server for Proxmox VE
+2026-12-12T18:10:11Z,contextloft,0.1.0,Rahul Jangir S,MIT,87749,Persistent exact-prefix and incremental-session state reuse for compatible inference backends
+2026-12-12T18:10:35Z,passguard-ai,3.0.0,"Hassan Lodhi, Muhammad Ibrahim, Abdul Rehman",MIT,37339,"Explainable password strength analyzer, CSPRNG generator, HIBP k-Anonymity checker, and Red Team simulator."
+2026-12-12T18:10:36Z,reach-research,0.1.0,Rahul Jangir,MIT,36035,Source-attributed HTML/PDF research and bounded public web fetching
+2026-12-12T18:11:16Z,tee-signer,0.0.1,,Apache-2.0,3441,"Not a Python package: tee-signer, a policy-enforcing SGX signer for BTCPay Server, is written in Rust. This only says where to get it."
+2026-12-12T18:11:33Z,fancyodds,1.0.0,The Fancy Odds team,MIT,20305,"Official Python client for the Fancy Odds API: live cricket odds, fancy and session markets, bookmaker rates, exchange back/lay match odds and results over REST and a Server-Sent Events stream."
+2026-12-12T18:11:35Z,diamondexchapi,1.0.0,The Diamond Exch API team,MIT,20437,"Official Python client for the Diamond Exch API: live cricket odds, fancy and session markets, bookmaker rates, exchange back/lay match odds and results over REST and a Server-Sent Events stream."
+2026-12-12T18:13:16Z,melodiekilocli,8.4.3,MelodieCLI,MIT,222258,"MelodieKiloCLI 8.4.3 - ultimate coding-agent CLI: Kilo CLI cloned + Kiro/OpenCode/Gemini/Aider + OpenRouter free models, quotas, token reducer. pip/pipx."
+2026-12-12T18:14:07Z,ekoaham,1.0.0,Ekoahamdutivnasti <support@ekoaham.com>,MIT,13057,"Official Python SDK for EKOAHAM Cloud — Frontier LLMs, Real-Time AI Web Search, and URL-to-Markdown Scraping"
+2026-12-12T18:16:15Z,shbtc,0.0.1,,Apache-2.0,3425,"Not a Python package: shielded-bitcoin (private transfers on the Bitcoin L1, an implementation of Shielded Bitcoin) is a Rust program, sb. This only says where to get it."
+2026-12-12T18:16:17Z,shbtc-cli,0.0.1,,Apache-2.0,3520,"Not a Python package: shielded-bitcoin (private transfers on the Bitcoin L1, an implementation of Shielded Bitcoin) is a Rust program, sb. This only says where to get it."
+2026-12-12T18:16:20Z,shbtc-core,0.0.1,,Apache-2.0,3267,"Not a Python package: shbtc-core, the keys, addresses, notes and envelopes of shielded-bitcoin, is a Rust crate. This only says where to get it."
+2026-12-12T18:20:36Z,wedgecheck,0.1.0,Erebos Labs,Apache-2.0,101908,"Turn a product URL or a one-line description into a sourced market/competitive brief -- real competitors, their gaps, and a cited positioning gap. Built on gpt-researcher."
+2026-12-12T18:22:33Z,splitvoice,0.1.0,,"MIT License Copyright (c) 2026 ulvxa Permission is hereby granted, free of charge, to any person ob…",41539,Split voice recordings into clips on the silence between them.
