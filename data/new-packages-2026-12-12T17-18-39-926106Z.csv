@@ -1,0 +1,32 @@
+created_at,package,version,author,license,size,summary
+2026-12-12T16:15:43Z,ai-audiostudio-mcp,0.1.0,,MIT,291450,"Cross-platform, local-first, multi-agent MCP server for unmodified HeyPuter Audio Studio with live headed Chromium editing and independent audio QA."
+2026-12-12T16:21:40Z,bagintel-mcp,0.1.0,The bagintel contributors,MIT,68716,MCP server for bagintel: lets coding agents inspect and analyze ROS 2 bags (MCAP and SQLite) without ROS
+2026-12-12T16:23:49Z,alkatib,0.3.2,,Apache-2.0,1804207,"Katib (كاتب): an Arabic, right-to-left editor for AlBurhan and Lean 4 that runs in your browser, like Jupyter."
+2026-12-12T16:23:51Z,alburhan,0.1.4,,Apache-2.0,1449732,"AlBurhan (البرهان): Arabic programming and proofs on Lean 4. `katib alburhan` opens Katib, its editor, with Lean on your computer."
+2026-12-12T16:24:50Z,eda-agent-render,0.2.0,George Saliba <george.saliba@salitronic.com>,Apache-2.0,943459,Path-tracing core for eda-agent's board renders
+2026-12-12T16:26:58Z,mallard-solver-cuda13,0.12.1,,Apache-2.0,172147668,"Mallard's solvers for NVIDIA GPUs (CUDA 13), run by the commands of mallard-solver"
+2026-12-12T16:27:53Z,shengsheng,0.1.0,,MIT,20375,生生：智能涌现最小内核（CLI + MCP stdio，纯标准库）
+2026-12-12T16:28:31Z,antigravity-sdk,0.1.2,Sooriya <sooriya.socials@gmail.com>,MIT,103592,Python SDK and OpenAI-compatible bridge for Antigravity (agy) headless CLI agent engine
+2026-12-12T16:30:00Z,better-pipelines,0.1.0.dev0,Better Pipelines,,28339,Minimal workflow engine SDK: @workflow/@task DAGs with structured log streaming
+2026-12-12T16:30:05Z,wp-lab,0.1.0,,,72316187,CLI tool to populate ~/wp-lab with S5 WP Lab experiments and study materials.
+2026-12-12T16:31:41Z,mcp-code,0.1.0,VasuTech01 <vasu242001@gmail.com>,MIT,111852,"Turn any MCP server into a composable, idiomatic coding interface for AI agents and developers."
+2026-12-12T16:35:32Z,ovos-gui-plugin-visage,1.1.0,Oscillate Labs LLC <mike@oscillatelabs.net>,Apache-2.0,48752,OVOS GUI-1 adapter plugin that relays ovos-gui to the Visage client over a websocket
+2026-12-12T16:37:30Z,pyslang-py310,12.2.0,Mike Popoloski,"Copyright (c) 2015-2026 Michael Popoloski Permission is hereby granted, free of charge, to any pers…",15308314,"Python bindings for slang, a library for compiling SystemVerilog"
+2026-12-12T16:38:22Z,dragon-agent,0.1.0,ZyoraLabs,Apache-2.0,172666,An agent framework where untrusted data cannot reach your database.
+2026-12-12T16:38:52Z,telemetry-dev-openai-agents,0.1.1,telemetry.dev,MIT,25552,OpenAI Agents SDK integration for telemetry.dev Python SDK
+2026-12-12T16:40:30Z,health-service-sim,0.2.0,Varad Puntambekar,MIT,416592,Discrete-event simulation of healthcare pathways.
+2026-12-12T16:51:25Z,pyside6-ios-toolchain,0.1.0,,,52762,"Check Python dependencies, run a PySide6 app in the iOS Simulator and build a re-signable IPA"
+2026-12-12T16:53:17Z,allkard,0.1.0,,MIT,13024,"Verify All·Kard cards and webhooks offline: Ed25519 proof, hash-chained ledger, PDF fingerprint. No dependencies."
+2026-12-12T16:53:38Z,mith,0.5.0,MIA Foundation,"MIT License Copyright (c) 2026 MIA Foundation Permission is hereby granted, free of charge, to any…",30621,Dependency-free mathematical exploration toolkit
+2026-12-12T16:53:43Z,pageant,0.1.0,Sigrix,Apache-2.0,354897,"Record a product's video lessons from the app itself, as code: the real page in a real browser, a voice, captions, chapters, and the bundle a learning site imports."
+2026-12-12T16:54:41Z,ocr-layers,0.1.0,Tobias Würth,MIT,209641,"Local OCR for PDFs and whole books: adds a clean, searchable text layer (Markdown tables, LaTeX math, figure descriptions) that AI agents and RAG read well. Runs LightOnOCR on your own GPU or CPU, wi…"
+2026-12-12T16:56:25Z,siem-rules-upgrade,0.1.0,Anant Kumar <iaminfinite03@gmail.com>,MIT,144549,Upgrade Wazuh 4.x XML custom rules to Wazuh 5.x YAML (unofficial tool for Wazuh)
+2026-12-12T16:59:10Z,seschart,0.1.0,Thomas Aglassinger,BSD-3-Clause,72987,Lightweight static charts
+2026-12-12T17:02:14Z,zerosip,0.2.2,,MIT OR Apache-2.0,8798044,"Zero-C-compiler pure-Rust SIP, SDP, RTP & Voice AI media engine for Python"
+2026-12-12T17:04:08Z,pyrmathqinfo,0.1.1,,MIT OR Apache-2.0,2569484,"Quantum information math for Python: density matrices, entropy, fidelity, entanglement and Kraus channels."
+2026-12-12T17:04:35Z,slopproof,0.1.1,Krishna Gera,MIT,80418,"Zero-AI, local-first CLI and Git hook that detects AI-generated code bloat, structural debt, and Unicode watermarks."
+2026-12-12T17:07:52Z,pyrmathplatesshells,0.1.1,,MIT OR Apache-2.0,2647675,"Deflection, moments and membrane forces of thin plates and shells, with a Rust core."
+2026-12-12T17:10:17Z,chaathans,0.1.0,Chaathans contributors,MIT,2718237,"A local workspace for coding agents, project chats, and proactive watches"
+2026-12-12T17:14:39Z,fastapi-permission-management,0.1.0,Ahmed Elgamal,MIT,185832,"ABP-style roles and permissions (permission definitions, grants, value providers, management API) for FastAPI."
+2026-12-12T17:15:11Z,sabrina-reasoner,0.1.0,,MIT,16188282,"Python client for SABRINA, a kernel-verified OWL 2 DL and DL-safe SWRL reasoner written in Lean 4"
+2026-12-12T17:17:34Z,mediadate,0.1.0,,MIT,53469,"Find and sort photos, videos and audio by the creation date in their metadata"
