@@ -1,20 +1,41 @@
 {
   "list": {
-    "count": 44,
-    "from": "2026-12-12T00:19:35.308138Z",
-    "path": "data/new-packages-2026-12-12T01-19-48-965394Z.csv",
-    "to": "2026-12-12T01:19:48.965394Z"
+    "count": 25,
+    "from": "2026-12-12T01:19:48.965394Z",
+    "path": "data/new-packages-2026-12-12T02-21-43-653029Z.csv",
+    "to": "2026-12-12T02:21:43.653029Z"
   },
   "pending": [
     {
       "attempts": 1,
-      "created_at": "2026-12-12T01:02:31Z",
-      "package": "bormotograf-native",
-      "since": "2026-12-12T00:19:35.308138Z",
+      "created_at": "2026-12-12T02:08:59Z",
+      "package": "rsi-lab",
+      "since": "2026-12-12T01:19:48.965394Z",
+      "version": null
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-12T02:03:36Z",
+      "package": "rsibox-jupyter",
+      "since": "2026-12-12T01:19:48.965394Z",
+      "version": null
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-12T02:05:53Z",
+      "package": "rsibox-lab",
+      "since": "2026-12-12T01:19:48.965394Z",
+      "version": null
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-12T02:21:40Z",
+      "package": "supaxlsx",
+      "since": "2026-12-12T01:19:48.965394Z",
       "version": null
     }
   ],
-  "serial": 44973015,
+  "serial": 44974508,
   "source_truncated": false,
-  "window": "2026-12-12T01:19:48.965394Z"
+  "window": "2026-12-12T02:21:43.653029Z"
 }

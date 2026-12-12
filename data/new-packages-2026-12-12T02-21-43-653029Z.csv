@@ -1,0 +1,26 @@
+created_at,package,version,author,license,size,summary
+2026-12-12T01:02:31Z,bormotograf-native,0.9.1,Maxim Butov,Apache-2.0,848045,"Нативный помощник bormotograf: то, что требует API операционной системы (звук выхода в macOS без BlackHole и другое)"
+2026-12-12T01:21:14Z,aiopolaris-powerpac,0.10.0,apaperclip,MIT,247619,Async client for Polaris PowerPAC library catalogs (checkouts & holds). Built for Home Assistant.
+2026-12-12T01:31:27Z,bellroo,0.1.0,Bellroo,MIT,84409,The Bellroo API client. Standard library only.
+2026-12-12T01:35:11Z,zerolabel-geo-mcp,1.0.0,BACOI-Server,MIT,99866,"Free, keyless MCP server for AI-search (GEO) audits, Schema.org JSON-LD / llms.txt generation, and blind multi-AI answer comparison"
+2026-12-12T01:41:40Z,durer,0.1.0,David Engelmann,MIT,162557,"Proof-carrying, four-ring isolated recursive self-improvement engine for open-weight models"
+2026-12-12T01:47:24Z,slopfilter,0.1.0,Utkarsh Sonawane,MIT,99384,"Deterministic, zero-LLM pull request and issue triage gate for open-source maintainers."
+2026-12-12T01:48:40Z,commandkev,0.2.1,Kewton,Apache-2.0,446587,Local-first System-1 signal sidecar for coding agents: reversible ~42ms context compression without breaking Prefix Cache or SWE-bench accuracy.
+2026-12-12T01:50:27Z,revolta-encoder,0.3.0,"Leon, 1Cat AI, vLLM Team",Apache-2.0,11257477,ReVolta: an NVIDIA Volta / V100 (SM70) inference engine based on 1Cat-vLLM and vLLM
+2026-12-12T01:51:31Z,revolta-mtmd-libs,0.12931.0,,,10910752,
+2026-12-12T01:52:01Z,anymessage-client,0.1.0,,ISC,31259,Python client for the AnyMessage short-term and long-term email activation API
+2026-12-12T01:52:03Z,hero-sms-client,0.1.0,,ISC,39905,Python client for the HeroSMS activation and rental API
+2026-12-12T01:52:04Z,q2ip,0.1.0,,ISC,32516,Python client for the q2ip.com Proxy & Reseller API
+2026-12-12T01:58:29Z,quantgap-sdk,2.0.0,adamgraymon <adamgraymon@users.noreply.github.com>,MIT,27993,"Zero-dependency Python SDK for QuantGap deterministic EIA energy, 18-ticker SEC Form 4, and Hyperliquid perp funding telemetry (x402 Base USDC & pm_pass_* micro-USDC keys)."
+2026-12-12T01:58:49Z,rectangle-tools-conccee,1.0.0,Conrad Cheong,,3463,A Python module for calculating rectangle areas
+2026-12-12T02:05:56Z,wonderland-ratelimit-lite,0.1.0,Wonderland Developer Tools <wonderlandai.support@gmail.com>,MIT,11221,"Tiny, dependency-free, in-memory rate limiter for Python (GCRA token bucket)."
+2026-12-12T02:06:54Z,supacsv,0.1.2,Kash Nouroozi <hi@knrz.co>,MIT,59837229,"The simplest, fastest RFC 4180 CSV/TSV parser and encoder for Python"
+2026-12-12T02:07:11Z,AFKline,0.1.0,,MIT,29837,A lightweight Minecraft Java Edition connection keep-alive client
+2026-12-12T02:09:39Z,wonderland-permissions-lite,0.1.0,Wonderland Developer Tools <wonderlandai.support@gmail.com>,MIT,10337,"Deny-by-default roles and permissions (RBAC) defined in code, with wildcards and inheritance."
+2026-12-12T02:10:06Z,wonderland-auth-lite,0.1.0,Wonderland Developer Tools <wonderlandai.support@gmail.com>,MIT,10156,Safe password hashing (scrypt) and random tokens using only the Python standard library.
+2026-12-12T02:11:22Z,pybars-review,0.1.0,Feri Febria Laksana <feri.febria@gmail.com>,MIT,96836,"BARS (Bibliometric and Architectural Review: Systematic) — Run PRISMA 2020 bibliometric, Scopus, and edge-AI architectural reviews in clicks, not lines of code."
+2026-12-12T02:13:56Z,aeris-ml,0.1.0,"Vico Aritonang, Aeris contributors",Apache-2.0,14990956,"Aeris: an autonomous, auditable data scientist. LLM agent on a typed, reproducible tabular ML engine with a built-in data-science knowledge graph."
+2026-12-12T02:14:48Z,wonderland-logverity-lite,0.1.0,Wonderland Developer Tools <wonderlandai.support@gmail.com>,MIT,11090,"Append-only, hash-chained audit log in a JSON-lines file that detects edits, deletions and reordering."
+2026-12-12T02:17:27Z,countroom,0.1.0,Ace <ace@countroom.org>,MIT,60610,"Official Python SDK for the Countroom cross-venue crypto arbitrage, perpetual funding rate, and market data API (59 CEX, DEX, and RWA venues)."
+2026-12-12T02:19:28Z,chestertons-fence,0.26.0,Till El Harrar,Apache-2.0,1766685,"reg: a per-repo registry of design decisions, fallbacks and assumptions, anchored to the code they govern"
+2026-12-12T02:19:50Z,hypersqlite,0.0.0a0,Geoffrey Lentner,Apache-2.0,12035,SQLite with distributed hyper tables and automatic columnar transition for older chunks.
