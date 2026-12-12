@@ -1,34 +1,34 @@
 {
   "list": {
-    "count": 34,
-    "from": "2026-12-12T12:21:51.046603Z",
-    "path": "data/new-packages-2026-12-12T13-19-38-295404Z.csv",
-    "to": "2026-12-12T13:19:38.295404Z"
+    "count": 48,
+    "from": "2026-12-12T13:19:38.295404Z",
+    "path": "data/new-packages-2026-12-12T14-20-15-969285Z.csv",
+    "to": "2026-12-12T14:20:15.969285Z"
   },
   "pending": [
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-12T13:10:51Z",
       "package": "agent007",
       "since": "2026-12-12T12:21:51.046603Z",
       "version": "1.0.0"
     },
     {
-      "attempts": 2,
-      "created_at": "2026-12-12T11:51:06Z",
-      "package": "offerseal",
-      "since": "2026-12-12T11:18:49.774128Z",
+      "attempts": 1,
+      "created_at": "2026-12-12T13:20:33Z",
+      "package": "python-binary-wheel-builder",
+      "since": "2026-12-12T13:19:38.295404Z",
       "version": null
     },
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-12T11:13:07Z",
       "package": "tokenscope-cli",
       "since": "2026-12-12T10:19:10.907537Z",
       "version": null
     }
   ],
-  "serial": 44991418,
+  "serial": 44993275,
   "source_truncated": false,
-  "window": "2026-12-12T13:19:38.295404Z"
+  "window": "2026-12-12T14:20:15.969285Z"
 }

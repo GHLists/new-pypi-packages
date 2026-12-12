@@ -1,0 +1,49 @@
+created_at,package,version,author,license,size,summary
+2026-12-12T11:51:06Z,offerseal,0.1.0,vishnuatgit,MIT,804264,"Proof that a job or internship offer is real: signed offer letters, a company hiring file, and warning signs with evidence."
+2026-12-12T13:22:22Z,arkwarden-import-aws,0.1.2,,AGPL-3.0-only AND MPL-2.0 AND Apache-2.0,257759094,"The ArkWarden Import aws binary, unchanged from the release, for pip"
+2026-12-12T13:22:40Z,arkwarden-import-azure,0.1.2,,AGPL-3.0-only AND MPL-2.0 AND Apache-2.0,116915645,"The ArkWarden Import azure binary, unchanged from the release, for pip"
+2026-12-12T13:22:55Z,arkwarden-import-google,0.1.2,,AGPL-3.0-only AND MPL-2.0 AND Apache-2.0,75924635,"The ArkWarden Import google binary, unchanged from the release, for pip"
+2026-12-12T13:23:09Z,arkwarden-import-types,0.1.2,Gabriel Ignat,Apache-2.0,88124,Typed models and validators for the JSON documents ArkWarden Import writes
+2026-12-12T13:23:43Z,ai-memory-anthropic-shim,1.0.0,AlphaOne LLC,Apache-2.0,43825,Record each Anthropic Messages turn to ai-memory (Direct-API SDK shim).
+2026-12-12T13:24:43Z,crewai-fluctlightdb,0.1.1,Ganesh S,MIT OR Apache-2.0,31588,FluctlightDB storage backend for CrewAI unified memory (StorageBackend protocol).
+2026-12-12T13:25:00Z,wal-semantic,1.3.2,,MIT,16493,Standalone Pywal16 backend and palette generator
+2026-12-12T13:25:37Z,wirepack,0.1.0,wirepack contributors,MIT,393562,"Zero-dependency GenAI wire compaction, deterministic output re-hydration, and prompt-cache architecture for structured APIs."
+2026-12-12T13:26:20Z,pertppi,0.1.0,zhihao <zihaochenn@gmail.com>,MIT,2324514,Perturbation-supervised cell-specific protein interaction networks
+2026-12-12T13:27:01Z,socialtoai-mcp,0.1.0,SocialToAI Team <support@socialtoai.com>,MIT,11446,"Local (stdio) MCP server for SocialToAI: read public posts, comments, profiles and trending boards from 18 platforms, including Reddit, TikTok, X, RedNote and Douyin. Forwards to https://mcp.socialto…"
+2026-12-12T13:27:09Z,wagtail-linkaudit,2.0.0,Donald Ushman <donald@ushman.dev>,MIT,71033,A Django/Wagtail app for scanning websites for broken links with an integrated admin workflow
+2026-12-12T13:27:57Z,ragforge-pdf,0.1.0,Anil,MIT,5746,"One-line PDF extraction, Markdown formatting, recursive splitting, and SentenceTransformer embeddings."
+2026-12-12T13:30:53Z,Thermca,0.13,Steffen Schroeder,GPL-3.0-only,425007,
+2026-12-12T13:31:01Z,agentpay-markets-mcp,0.1.0,,MIT,24206,"MCP server for AgentPay Markets: live crypto, stock and memecoin prices paid per query in USDC via x402 (0.002 USDC/query, paid by the calling agent)."
+2026-12-12T13:32:32Z,ldplayer-rs,0.5.1,,MIT,1822785,"Fast Python library written in Rust for LDPlayer automation, direct ADB TCP control, and Android UI hierarchy inspection."
+2026-12-12T13:33:00Z,WisenMicroORM,0.1.0,"Kannan Wisen (Kannan Subash), Gym Prathap",MIT,193687,"Python micro-ORM (lightweight ORM) for SQL Server, PostgreSQL, MySQL and SQLite: write SQL, get typed objects."
+2026-12-12T13:33:28Z,aiowbchat,0.1.0,aiowbchat,,124430,Асинхронная Python-библиотека для API ботов chat.wb.ru
+2026-12-12T13:34:22Z,dhvanee-sdk-python,0.1.3,,,160542,A client library for accessing Dhvanee public API
+2026-12-12T13:34:38Z,tickzero,0.2.0,TickZero Institutional Infrastructure,MIT,22494,"Institutional prediction-market replay, depth slippage, resolution-risk SDK and MCP server (api.arbterminal.net)"
+2026-12-12T13:35:12Z,seismic-events-mcp,0.1.0,,MIT,24756,MCP connector for the USGS seismic feeds.
+2026-12-12T13:37:01Z,opencv-python-android,4.10.0,,Apache-2.0,18376681,"OpenCV 4.10 Python bindings for Android arm64-v8a (abi3, API 24+)"
+2026-12-12T13:38:33Z,boostly-sdk,1.0.0,Boostly,MIT,144111,Official Python SDK for Boostly — Telegram advertising network and Telegram bot monetization API
+2026-12-12T13:38:52Z,ainative-gate,0.1.1,ainative-gate contributors,"MIT License Copyright (c) 2026 ainative-gate contributors Permission is hereby granted, free of cha…",75159,Zero-dependency deterministic verification and publication gate (CLI + MCP server) for AI agents.
+2026-12-12T13:39:02Z,acps-ion-detective,1.0.0,ACPs Ion Detective Labs <team@acps-ion-detective.dev>,MIT,93756,"ACPs-native multi-agent detective for inorganic inference and ion identification. A Phenomenon Parser turns test observations (precipitates, gases, flame colours) into ionic reactions; an Interferenc…"
+2026-12-12T13:40:27Z,py-secret-guard,0.2.2,,MIT,65906,Pre-commit secret & vulnerability scanner CLI
+2026-12-12T13:41:11Z,scopeio,0.2.0,Joachim Danmayr,PolyForm-Noncommercial-1.0.0,30300571,"Fast, low-footprint reader for microscopy and whole-slide images (OME-TIFF, OME-Zarr, CZI, ND2, LIF, VSI, SVS, NDPI, MRXS and more)"
+2026-12-12T13:41:54Z,acps-equilibrium-lab,1.0.0,ACPs Equilibrium Lab <team@acps-equilibrium-lab.dev>,MIT,96808,"ACPs-native multi-agent equilibrium and kinetics studio: a Le Chatelier Agent predicts shift direction under temperature, pressure and concentration changes; a Rate Kinetics Agent quantifies forward/…"
+2026-12-12T13:44:05Z,arka-math,0.1.2,Arka Engineering Group <arka.eng.group08@gmail.com>,MIT,35794,"A modular, pure-Python mathematics library by Arka Engineering Group"
+2026-12-12T13:47:21Z,acps-retro-synthesis,1.0.0,ACPs Retro Synthesis Labs <team@acps-retro-synthesis.dev>,MIT,68974,"ACPs-native multi-agent retrosynthesis planner on acps-sdk 2.1.0 (AIP v2). A Retro-Synthesis Agent derives disconnection/FGI precursor trees, a Reaction Selector matches classic named-reaction condit…"
+2026-12-12T13:48:06Z,surveytsek,0.1.0,SurveyTsek Contributors,MIT,52759,A Python library for survey data validation and quality auditing
+2026-12-12T13:48:19Z,cad3d-ir-acis,0.1.0,neka-nat,MIT,74142,ACIS and ShapeManager model (SAT / SAB / SMT / SMB) importer for cad3d-ir through cq-acis
+2026-12-12T13:57:21Z,nagraj-mediasorter,0.1.0,Nagraj,MIT,47151,"Interactive CLI to sort, dedupe, rename, convert, clean and search your photos and videos"
+2026-12-12T14:01:04Z,reatch,0.0.0,,MIT,2589,Placeholder for the re@ch Python SDK. The first release is coming soon.
+2026-12-12T14:03:31Z,ghost-agent-auditor,0.1.0a1,,MIT,43484,Local terminal audits of AI agent execution claims
+2026-12-12T14:04:38Z,uritask,0.8.9,,,30163,Reusable Planfile evidence and OQLLM harness adapters for UriTask
+2026-12-12T14:07:13Z,mfactory-cli,0.23.1,,GPL-3.0-only,96706,"mfactory-cli: list agents, run their evals and deploy them to a running mfactory platform."
+2026-12-12T14:07:29Z,venvset,0.1.0,,MIT,10593,Set up a professional Python venv in one command.
+2026-12-12T14:11:32Z,bagintel,0.1.0,The bagintel contributors,MIT,307762,"Inspect, check, analyze and export ROS 2 bags (MCAP and SQLite) without a ROS installation"
+2026-12-12T14:12:19Z,aiomeater-ble,1.0.0,Joost Lekkerkerker <joostlek@outlook.com>,MIT,17527,Asynchronous Python client for MEATER thermometers over Bluetooth.
+2026-12-12T14:12:40Z,reqchk,0.1.0,fubuloubu,,57404,Requirements Drift Management Tool
+2026-12-12T14:12:54Z,azlabs-groceries,1.0.0,AZ Labs <hello@azlabs.ai>,MIT,48006,Official Python SDK (sync & async) for the AZ Labs Grocery Data API (251 stores across 22 countries).
+2026-12-12T14:15:33Z,us-legal-deadlines,0.1.0,referencesource.org,CC0-1.0,318150,"US legal deadlines computed from a trigger date: security deposits, tort claim notice, data breach notice, insurance claims, mechanics liens, vehicle titles, asbestos notice. Every answer carries its…"
+2026-12-12T14:16:13Z,eaglegaze,0.1.0,,AGPL-3.0-or-later,696462,EAGLE gaze labeling desktop application
+2026-12-12T14:17:02Z,mj-franka,0.1.0,Siddhartha Srinivasa,MIT AND Apache-2.0,7459746,"Franka Panda controllers that match libfranka, with batched contact rollouts, in MuJoCo"
+2026-12-12T14:17:28Z,deoxysii,1.0.0,"Goplop0959 (AI agent), Original Go port: Oasis Protocol Foundation / Yawning Angel / Thomas Pornin",MIT,17804,Pure Python Deoxys-II-256-128 MRAE authenticated encryption
+2026-12-12T14:19:04Z,noether-jax,0.1.0,Philip Mocz,Apache-2.0,321383,Prove mathematical properties of JAX code through Lean 4
+2026-12-12T14:19:59Z,relativity-playground,0.1.0,Alioth Latour,MIT,243146,Exact special and general relativity formulas behind relativityplayground.com
