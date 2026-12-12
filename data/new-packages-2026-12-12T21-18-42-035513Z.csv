@@ -1,0 +1,33 @@
+created_at,package,version,author,license,size,summary
+2026-12-12T20:21:52Z,transistorsoft-background-geolocation-mcp,0.1.0,Transistor Software <info@transistorsoft.com>,MIT AND LicenseRef-Transistor-Docs,338345,"MCP server for the Background Geolocation SDK: API docs in your project's language, a redacted log digest and a setup check"
+2026-12-12T20:23:21Z,stover,0.1.0,Andres Patrignani <andrespatrignani@ksu.edu>,MIT,146020971,"Residue, canopy and soil cover from downward-facing field photos"
+2026-12-12T20:23:45Z,wai-studio-python,0.1.0,wAI Industries <development@issm.ai>,"MIT License Copyright (c) 2026 wAI Industries Permission is hereby granted, free of charge, to any…",29648,wAI Studio Python server telemetry SDK and Layer 1 engine collectors
+2026-12-12T20:28:28Z,vcf-gauntlet,0.3.1,Mrinal Mishra,MIT AND CC-BY-4.0,513505,"A public corpus of small VCF files with known defects, a table of how real tools react to each one, and a checker and a fixer for your own VCF files"
+2026-12-12T20:36:13Z,corepaths,0.1.1,Jindřich Machytka <ji82ma@seznam.cz>,MIT,11445,
+2026-12-12T20:36:20Z,openpredicate,0.2.0,Christos Gkoros,MIT,65788,"OpenPredicate for Python: validate filters, and compile them to SQLAlchemy Core with every operand bound."
+2026-12-12T20:38:50Z,avl-ethernet,0.1.0,avl,"MIT License Copyright (c) [2026] [avl@projectapheleia.net] Permission is hereby granted, free of ch…",130066,Apheleia Verification Library - Ethernet (IEEE Std 802.3) verification component.
+2026-12-12T20:39:47Z,idemcore-cli,0.1.0,Don Wick <don.wick@idemcore.net>,Apache-2.0,72025,"The idemcore command line for Python users: installs the same signed-receipt CLI as npm @idemcore/cli, plus the shared credential chain (idemcore_auth)."
+2026-12-12T20:39:52Z,django-setup-wizard,1.4.0,Vadim Cebanu,MIT,30524,"Interactive wizard that sets up a ready-to-run Django REST Framework project: venv, .env secrets, secure defaults, sample API, optional Docker."
+2026-12-12T20:39:57Z,nzlang,1.0.0,Vladislav Sorokin,MIT,523537,Unlock the full menu-language list on China-region Nikon Z cameras (EXPEED 6) over USB.
+2026-12-12T20:42:20Z,nepali-translit,1.0.0,Khemraj Bhattarai <Khemraj73@gmail.com>,"MIT License Copyright (c) 2026 Khemraj Bhattarai Permission is hereby granted, free of charge, to a…",72421,A lightweight Roman Nepali to Devanagari transliteration engine.
+2026-12-12T20:50:04Z,claude-session,0.1.1,WEI LIU,MIT,55992,Decouple Claude Code session history from absolute directory paths
+2026-12-12T20:52:52Z,quadmatch,0.2.2,Muili Hamid Adebayo <hamidmuili@gmail.com>,MIT,14015,Quadratic-match temporal disaggregation in Python
+2026-12-12T20:55:03Z,flatshift,0.0.1,,Apache-2.0,10783,"flatshift command line tool (coming soon, see https://flatshift.dev)"
+2026-12-12T21:00:57Z,xwing-hpke,0.1.0,Vipin,LicenseRef-xwing-hpke-1.0,1308460,"Post-quantum hybrid encryption for Python: X-Wing (X25519 + ML-KEM-768) in HPKE (RFC 9180), with SQLAlchemy, Django, FastAPI, Flask and httpx adapters. Source-available."
+2026-12-12T21:03:35Z,alter-sdk-encompass,0.3.0,Alter Team,MIT,1893650,Typed Encompass operations through Alter
+2026-12-12T21:04:44Z,invram-run,0.1.0,,FSL-1.1-Apache-2.0,136092663,"Free local single-GPU .g8d inference runner (Gauss8D MoE, Native 4-bit 1M Tiered K4V4 KV, OpenAI + Anthropic SSE)"
+2026-12-12T21:06:03Z,forvalte,1.0.0,,MIT,18207,"Python client, offline license verification and webhook verification for the Forvalte billing API"
+2026-12-12T21:06:50Z,remote-ssh-mcp,1.0.0,kogeler,MIT,145913,Bounded remote-machine tools for MCP clients over keyed OpenSSH sessions
+2026-12-12T21:07:11Z,tag-guard,1.0.0,"""Y. Siva Sai Krishna"" <sivasaikrishnassk@gmail.com>",MIT,72271,Stop a pushed tag from publishing an unreviewed commit: workflow audit and CI guard for PyPI and npm releases.
+2026-12-12T21:08:20Z,pdfctx,0.2.0,Stanislav Verbytskyi,MIT,2272040,"Document retrieval for AI agents: PDF, Word, PowerPoint, HTML and Markdown as a section tree with table rows, citable to the page and box."
+2026-12-12T21:08:35Z,weekyear-check,1.0.0,"""Y. Siva Sai Krishna"" <sivasaikrishnassk@gmail.com>",MIT,50215,"Find YYYY / %G / GGGG / IYYY week-year date patterns that print the wrong year around New Year (Java, Kotlin, Swift, ObjC, date-fns, moment, Python, Ruby, PHP, SQL, Dart, logback)"
+2026-12-12T21:08:36Z,modo-sim,0.5.0,Priyanshu Yadav,Apache-2.0,173444,Open-source MuJoCo simulator and benchmark that tests whether learned robot world models rank policies like physics.
+2026-12-12T21:08:52Z,phrour-exploitgraph,0.2.1,Phrourios Security,Apache-2.0,248932,"Deployment-level reachability for known vulnerable packages: installed, reachable or unknown, with code evidence"
+2026-12-12T21:09:12Z,adiscan,0.0.1,majbbtech,,2427,Reserved. Offline scanner for automated decisions. Release coming.
+2026-12-12T21:09:53Z,bspc,0.1.0,,MIT,7152520,Production-grade ENSDF beta-decay and electron-capture spectrum library in Rust with Python bindings
+2026-12-12T21:11:08Z,pleccative-number,0.1.0,Your Name <you@example.com>,MIT,10757,Pleccative number arithmetic across multiple algebraic models
+2026-12-12T21:11:41Z,python-scryfall,1.0.0,"Andrea Pede, Jules",Attribution-Only License,56256,"Python CLI and GUI client for the Scryfall API: search MTG cards, browse 1000+ sets offline, build decklists."
+2026-12-12T21:12:40Z,keyscrub,1.0.0,"""Y. Siva Sai Krishna"" <sivasaikrishnassk@gmail.com>",MIT,83769,"Strip API keys out of LLM traces, OpenTelemetry spans and logs before any backend stores them"
+2026-12-12T21:12:52Z,unicodekruti,0.1.0,Jawwad Ahmad,MIT,2593,Convert Hindi text between Unicode and KrutiDev 010. Free online converter at unicodekruti.com
+2026-12-12T21:17:14Z,pidgey-client,0.0.0,,MIT,2457,Python client for the Pidgey email API (name reservation placeholder; not usable yet).
+2026-12-12T21:17:58Z,kursiv,1.0.0,jhnnsrs <jhnnsrs@gmail.com>,MIT,19553,"The rich text of arkitekt services (comments, protocol documents): Plate nodes, their checks, their text and Markdown"
