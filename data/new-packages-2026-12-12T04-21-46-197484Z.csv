@@ -1,0 +1,23 @@
+created_at,package,version,author,license,size,summary
+2026-12-12T02:03:36Z,rsibox-jupyter,0.1.0,BakeLab <eng@bakelab.ai>,Apache-2.0 AND MIT,133484,"RSIBox sandbox sidebar, file transfers, and GPU inspection for Jupyter"
+2026-12-12T03:21:52Z,post-yaps,0.1.1,,MIT,262179,"Social media API for AI agents and developers: schedule and publish posts to TikTok, Instagram, LinkedIn, X (Twitter), YouTube, Facebook, Pinterest, Bluesky, Mastodon, Discord and Telegram. Python SD…"
+2026-12-12T03:24:20Z,tubic-clovers,1.2.3,TUBIC,GPL-3.0-only,6612116,Self-hosted web interface for the CLOVERS prokaryotic gene finder
+2026-12-12T03:25:53Z,etl-craft,0.9.0a1,venkatcg00,Apache-2.0,4561128,Alpha: metadata-driven ETL/ELT orchestration engine (no upgrade path between alphas)
+2026-12-12T03:29:55Z,lumora,1.3.0,BuriedInCode <buriedincode@duckpond.nz>,GPL-3.0-or-later,204066,"Fetches Show, Movie, and Collection artwork from Mediux and updates Plex/Jellyfin using TMDB IDs."
+2026-12-12T03:34:27Z,termhero,0.1.0,jonathan343,MIT,36504752,"A guitar rhythm game for your terminal, with support for Clone Hero songs."
+2026-12-12T03:35:49Z,widar,1.0.0,"Bynn Intelligence, Inc.",Apache-2.0,64519,"The widar API from Python: mark files with an invisible watermark and a signed C2PA credential, verify them, and do everything else the console does."
+2026-12-12T03:38:02Z,phlo-openbao,0.2.0,Phlo Team <team@phlo.dev>,MIT,19411,OpenBao (and HashiCorp Vault) secret backend for Phlo: keep a project's secrets in a KV v2 engine
+2026-12-12T03:39:51Z,widar-mcp,1.0.0,"Bynn Intelligence, Inc.",Apache-2.0,215115,"widar's MCP server: the public checks with no key, every action and read a key may take as a tool, and the documentation."
+2026-12-12T03:39:54Z,pycapnp-stubgen,0.1.0,,,51573,"Type stubs (.pyi) for pycapnp schemas, including RPC interfaces, so editors and type checkers see real types"
+2026-12-12T03:43:28Z,expensetracker-ubco-group1,0.1.0,DATA 533 Group 1,MIT,35460,"Household expense tracking, monthly budgeting, and bill-splitting package."
+2026-12-12T03:47:51Z,acps-molecule-3d,1.0.0,ACPs Molecule 3D Engineering <team@acps-molecule-3d.dev>,MIT,61778,基于 acps-sdk 2.1.0 的分子结构与空间构型多智能体解析工具：Connectivity Agent 解析分子式/SMILES 得到成键拓扑，VSEPR Agent 由价层电子对互斥推算杂化类型与三维构型并输出坐标，Property Agent 把构型翻译为极性、溶解性与手性结论，Leader 编排“成键解析 → 构型预测 → 性质关联”的链式任务流。面向高中物质结构选讲、大学有机/无…
+2026-12-12T03:47:53Z,ferris-luanti,0.1.0rc1,,MIT OR Apache-2.0,14280945,"A client for the Luanti protocol, to write bots in Python"
+2026-12-12T03:48:35Z,coset-cli,0.11.0a1,Manuel Blanco Valentin,MIT,462414,"Declarative working contexts for scientific computing: bring a project's tools, directories and settings into your shell with Lmod and a conda-family Python environment, and restore the shell when yo…"
+2026-12-12T03:53:06Z,skillwhisper,0.0.1,,MIT,71227,Find the Claude skills you forgot you wrote.
+2026-12-12T03:54:42Z,argus-fim,1.1.0,,MIT,208369,A hundred-eyed file integrity monitor with tamper-sealed baselines.
+2026-12-12T03:59:43Z,baluarte,0.1.0,Camilo Rincón,Apache-2.0,908723,"Asesor de seguridad con IA que audita SOLO tus propios proyectos: escáneres deterministas + agente + verificación adversarial, con cobertura declarada por control / AI security advisor for your OWN p…"
+2026-12-12T04:01:00Z,denchikp-cdn,1.0.0,DenchikP,MIT,19725,"Client library and command line for DenchikP CDN: upload, list and delete files, responsive image URLs"
+2026-12-12T04:02:43Z,trailbrowser,0.1.0,TrailBrowser,MIT,6656462,"Anti-detect browser automation powered by Trailium, with Playwright API, built-in MCP server, and AI Agent skill"
+2026-12-12T04:03:25Z,roomkit-assistant,0.6.0,,MIT,25695768,Voice Assistant — PySide6 desktop app wrapping roomkit
+2026-12-12T04:10:49Z,cosmium,0.7.4,,See LICENSE in the Cosmium repository,4539,Python client for the Cosmium stealth browser server
+2026-12-12T04:15:50Z,ekssl-sdk,0.1.0,,Apache-2.0,25710,Python client for the EKSSL certificate OpenAPI
