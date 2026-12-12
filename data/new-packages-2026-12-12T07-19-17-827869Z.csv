@@ -1,0 +1,23 @@
+created_at,package,version,author,license,size,summary
+2026-12-12T06:19:10Z,agent-walkie,0.1.0,Spider2742,LicenseRef-MIT-Commons-Clause,61395,"A live local message bus so coding agents (Claude Code, Antigravity, any MCP client) can talk to each other and avoid editing the same files."
+2026-12-12T06:19:56Z,duens,0.1.1,Chaemun Lee,MIT,28441,"Dual ensembles for generative systems: generator x ontology answer matrices, error-correlation estimates and effective ensemble size, correlation-aware and ontology-stratified aggregation, minority-h…"
+2026-12-12T06:22:35Z,medical-sample-size-calculator,1.0.0,Jikeyan Research,MIT,65015,Zero-dependency Python library and CLI for 15 clinical research sample size and power formulas
+2026-12-12T06:22:45Z,pubmed-doi-open-access-cli,1.0.0,Jikeyan Research contributors,MIT,57030,"Zero-dependency Python CLI & library to resolve DOI/PMID/PMCID metadata, export BibTeX/RIS citations, and search legal Open Access papers via Crossref, Europe PMC & OpenAlex"
+2026-12-12T06:22:56Z,clinical-figures,1.0.0,clinical-research-figure-templates contributors,MIT,87670,Zero-dependency publication-grade clinical research figure generator (12 classic medical-paper charts as vector SVG)
+2026-12-12T06:23:08Z,meta-analysis-calculator-cli,1.0.0,JiYan Research (极科研),MIT,77380,"Zero-dependency clinical meta-analysis library and CLI (OR/RR/RD/MD/Hedges' g/HR, Mantel-Haenszel, DerSimonian-Laird, I2/Q/tau2, prediction intervals, subgroup, leave-one-out, Egger) with built-in SV…"
+2026-12-12T06:23:54Z,evip,0.0.1,Libor Seda,GPL-2.0-or-later,1435841,Extreme value statistics in Python: a port of the R package evir (McNeil's EVIS)
+2026-12-12T06:28:59Z,kashif-cve,0.2.1,Kashif contributors,AGPL-3.0-or-later,808204,"Kashif - AI-assisted, exploit-aware vulnerability validation engine"
+2026-12-12T06:32:31Z,narccov,0.1.0,NARC-Cov Contributors,MIT,47468,"Simplex-constrained covariate-aware contrast certification (NARC-Cov), 80%-power audit sizing (BARC-Cov), and Goodhart tipping-point auditing under noisy clinical surrogates."
+2026-12-12T06:45:41Z,framemark,0.1.0,Luke Stadtler,MIT,833113,Frame-by-frame cryptographic signing and verification for video content
+2026-12-12T06:46:14Z,memscan-cli,0.2.0,,MIT,719856,"Reviewed, git-native memory for coding agents, with a security scanner for everything they read"
+2026-12-12T06:48:29Z,litorganizer,2.1.0,Burak Can Kara <burakcan.kara@amasya.edu.tr>,MIT,2959255,"Organize academic PDF libraries: extract DOIs, fetch citation metadata from open scholarly APIs and rename files in APA7 style"
+2026-12-12T06:49:08Z,shinymapjp,0.1.0,shinymap contributors,MIT,13472,Japan prefecture maps for shinymap.
+2026-12-12T06:55:39Z,df-visualizer,0.1.1,Abdul Ahad <abdulahad43149031@gmail.com>,MIT,85760,Lightweight local tabular dataset explorer and profiler
+2026-12-12T06:57:50Z,nextcloud-deck-mcp,0.2.0,Ariel Aguirre,MIT,31521,"MCP server for Nextcloud Deck: manage boards, stacks, cards, labels and comments from Claude and other MCP clients"
+2026-12-12T06:58:38Z,opentune-sdk,0.1.0,,,24522549,OpenTune API client: your models and uploads analyzed on your machine.
+2026-12-12T07:03:34Z,leyes-pe,0.2.0,Crafter Research,MIT,194154,"Agent-first, read-only CLI that lints Peruvian bills and norms against the leyes-pe SPIJ index and queries the Congreso 2026-2031 collision monitor."
+2026-12-12T07:09:06Z,aaiclick-client,0.0.31,aaiclick Contributors,MIT,4434809,"Data orchestration framework on ClickHouse: plain-Python pipelines, dynamic task graphs, containerized runs, lineage over MCP"
+2026-12-12T07:09:18Z,ucsf-dock,0.9.0,"Shoichet Lab, UCSF",BSD-3-Clause,26550584,"UCSF DOCK 3.8 from Python: docking (numba or Fortran), receptor preparation (blastermaster, DockOpt) and ZINC streaming"
+2026-12-12T07:11:48Z,euclib,0.1.0,"""Noah C. Benson"" <nben@uw.edu>",MIT,483438,A library for tracking data associated with 2D/3D Euclidean space
+2026-12-12T07:11:57Z,climate-priority-kit,0.2.0,Lakshan Ganapathy,MIT,28000,"Transparent multi-criteria scoring, ranking, and sensitivity analysis for decision support."
+2026-12-12T07:18:32Z,gmi-haystack,0.1.0,Himanshu Kumar,Apache-2.0,30145,Haystack integration for GMI Cloud: chat generation with models served by GMI Cloud's Inference Engine

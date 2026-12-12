@@ -1,20 +1,20 @@
 {
   "list": {
-    "count": 37,
-    "from": "2026-12-12T05:19:48.14626Z",
-    "path": "data/new-packages-2026-12-12T06-19-48-334284Z.csv",
-    "to": "2026-12-12T06:19:48.334284Z"
+    "count": 22,
+    "from": "2026-12-12T06:19:48.334284Z",
+    "path": "data/new-packages-2026-12-12T07-19-17-827869Z.csv",
+    "to": "2026-12-12T07:19:17.827869Z"
   },
   "pending": [
     {
       "attempts": 1,
-      "created_at": "2026-12-12T06:19:10Z",
-      "package": "agent-walkie",
-      "since": "2026-12-12T05:19:48.14626Z",
-      "version": "0.0.1"
+      "created_at": "2026-12-12T07:18:23Z",
+      "package": "dup-blackbox",
+      "since": "2026-12-12T06:19:48.334284Z",
+      "version": null
     }
   ],
-  "serial": 44980387,
+  "serial": 44981921,
   "source_truncated": false,
-  "window": "2026-12-12T06:19:48.334284Z"
+  "window": "2026-12-12T07:19:17.827869Z"
 }

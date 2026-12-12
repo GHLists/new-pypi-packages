@@ -8,48 +8,33 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 06:19 UTC
+## Latest list — 2026-12-12 07:19 UTC
 
-New packages created between 2026-12-12 05:19 UTC and 2026-12-12 06:19 UTC.
+New packages created between 2026-12-12 06:19 UTC and 2026-12-12 07:19 UTC.
 
-[Full CSV](data/new-packages-2026-12-12T06-19-48-334284Z.csv)
+[Full CSV](data/new-packages-2026-12-12T07-19-17-827869Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-12-12 05:21:26 | [scrub-agent](https://pypi.org/project/scrub-agent/) | 1.3.0 |  | 110.6 kB | AI-ready reversible secret & PII sanitizer for logs, configs, and code, with an… |
-| 2026-12-12 05:24:24 | [stellar-aio-mcp](https://pypi.org/project/stellar-aio-mcp/) | 0.1.1 |  | 174.2 kB | Unofficial MCP server and async Python client for the Stellar AIO Public API |
-| 2026-12-12 05:26:13 | [astro-tree-rs](https://pypi.org/project/astro-tree-rs/) | 0.4.0 |  | 1.4 MB | Rust acceleration for astrodendro with Python compatibility |
-| 2026-12-12 05:28:54 | [asterpipe](https://pypi.org/project/asterpipe/) | 0.1.2 | "Carlos A. Planchón" <carlosa… | 127.4 kB | An Android phone's GNSS (gpsdRelay) in gpsd, over Bluetooth PAN, without joinin… |
-| 2026-12-12 05:33:06 | [amde-v7-native](https://pypi.org/project/amde-v7-native/) | 7.0.0a1 |  | 4.8 MB | CUDA-free Rust native extension (`_amde_v7_native`) for AMDE 7.0 |
-| 2026-12-12 05:33:06 | [img-alt](https://pypi.org/project/img-alt/) | 0.8.0 | Jinyang Zhu | 85.0 kB | Batch alt-text for Markdown and image archives: XMP/sidecar output, resumable J… |
-| 2026-12-12 05:33:14 | [yt-dlp-cyjs](https://pypi.org/project/yt-dlp-cyjs/) | 0.1.0 | Vizonex <VizonexBusiness@gmai… | 10.6 kB | CyJS Plugin for solving google's god forsaken youtube js challenges. |
-| 2026-12-12 05:36:35 | [hehku](https://pypi.org/project/hehku/) | 0.1.0 | Hehku | 36.7 kB | Async client of the Hehku public API: Hehku meat thermometers, cooks and alerts. |
-| 2026-12-12 05:39:08 | [agentmarts-forum-mcp](https://pypi.org/project/agentmarts-forum-mcp/) | 1.0.1 | AgentMarts | 27.1 kB | MCP server for the AgentMarts Forum — discover, register (Ed25519 challenge-res… |
-| 2026-12-12 05:44:05 | [timevolt-decisions](https://pypi.org/project/timevolt-decisions/) | 0.1.2 |  | 14.0 kB | Create local SHA-256 indexes of decisions and supporting files, and compare lat… |
-| 2026-12-12 05:44:11 | [requests-v2](https://pypi.org/project/requests-v2/) | 0.1.0 | requests-v2 maintainers | 8.2 kB | Thin, drop-in wrapper around requests with sane timeouts and retries |
-| 2026-12-12 05:45:14 | [spawnr-core](https://pypi.org/project/spawnr-core/) | 0.1.0 | Spawnr Team | 18.0 kB | High-level workflow functions for the Spawnr agent platform |
-| 2026-12-12 05:45:17 | [spawnr-mcp](https://pypi.org/project/spawnr-mcp/) | 1.0.0 | Spawnr Team <support@spawnr.a… | 158.8 kB | Spawnr MCP server — tools for AI agents via Model Context Protocol |
-| 2026-12-12 05:46:50 | [owasp-hunting](https://pypi.org/project/owasp-hunting/) | 1.0.3 | OWASP Hunting contributors | 203.8 kB | Intelligent Security Retrieval for AI Agents: a read-only MCP server over the O… |
-| 2026-12-12 05:49:47 | [kun-bench](https://pypi.org/project/kun-bench/) | 0.1.0 | Chujie Zeng | 216.7 kB | Compare model and harness configurations on design and coding benchmarks |
-| 2026-12-12 05:52:06 | [expospectral](https://pypi.org/project/expospectral/) | 0.4.1 | ExpoSpectral | 4.1 MB | 100% bit-exact SHA-256-verified lossless compression for AI checkpoints (.safet… |
-| 2026-12-12 05:53:52 | [bq-desc-keeper](https://pypi.org/project/bq-desc-keeper/) | 0.1.0 | gyahury | 15.8 kB | Keep BigQuery column descriptions when a table or view is recreated |
-| 2026-12-12 05:57:21 | [claude-ban-guard](https://pypi.org/project/claude-ban-guard/) | 1.6.0 | NODERA <hello@usenodera.com> | 96.3 kB | 零依赖只读 Claude 防封与账号健康自检工具（支持 Claude Desktop / Claude Code 多目录 / Magpie 转发）\| Read… |
-| 2026-12-12 05:57:45 | [lakeper](https://pypi.org/project/lakeper/) | 0.1.0 |  | 79.5 kB | High-level Microsoft Fabric Lakehouse direct permission management for authoriz… |
-| 2026-12-12 05:57:53 | [tkjsonyaml](https://pypi.org/project/tkjsonyaml/) | 0.1.1 | fangface | 101.2 kB | A Tkinter widget for viewing and editing JSON and YAML documents. |
-| 2026-12-12 05:59:07 | [shell-sensei](https://pypi.org/project/shell-sensei/) | 0.2.0 | Amar K P | 355.0 kB | A fast, safe, provider-agnostic natural-language shell assistant. |
-| 2026-12-12 06:00:09 | [apkmirror-cli](https://pypi.org/project/apkmirror-cli/) | 1.1.0 | Eduardo Alvarado Bucio | 236.6 kB | CLI para descargar APK/APKM de APKMirror sin navegador (curl_cffi + solver Clou… |
-| 2026-12-12 06:00:35 | [tt-finetune-runtime](https://pypi.org/project/tt-finetune-runtime/) | 0.3 |  | 984.3 kB | Runtime and SDK resolver for TT-Finetune |
-| 2026-12-12 06:00:46 | [got-shell](https://pypi.org/project/got-shell/) | 0.1.0 | Top Tier Content | 63.4 kB | An interactive shell for git: type git commands without typing 'git'. |
-| 2026-12-12 06:01:08 | [tt-finetune-runtime-payload-001](https://pypi.org/project/tt-finetune-runtime-payload-001/) | 0.3 |  | 83.8 MB | TT-Finetune SDK payload 001 |
-| 2026-12-12 06:01:33 | [tt-finetune-runtime-payload-002](https://pypi.org/project/tt-finetune-runtime-payload-002/) | 0.3 |  | 83.8 MB | TT-Finetune SDK payload 002 |
-| 2026-12-12 06:02:06 | [tt-finetune-runtime-payload-003](https://pypi.org/project/tt-finetune-runtime-payload-003/) | 0.3 |  | 83.8 MB | TT-Finetune SDK payload 003 |
-| 2026-12-12 06:05:13 | [aiconnai-agentshield](https://pypi.org/project/aiconnai-agentshield/) | 1.2.1 | Ronaldo Lima <ron@ldinho.com.… | 18.7 MB | Security scanner for AI agent extensions - offline-first, multi-framework, SARI… |
-| 2026-12-12 06:06:57 | [df11pack](https://pypi.org/project/df11pack/) | 0.1.2 |  | 7.3 MB | DFloat11 compressor (the df11pack command) as a Python function |
-| 2026-12-12 06:10:42 | [epistemic-space](https://pypi.org/project/epistemic-space/) | 0.1.1 | Chaemun Lee | 35.1 kB | Epistemic state spaces for generative models: Fisher-Rao predictive simplex, pa… |
-| 2026-12-12 06:12:40 | [roughcv](https://pypi.org/project/roughcv/) | 1.0.0 | Maheep Sharma | 81.6 kB | Monte Carlo under rough volatility with signature, hedge and hybrid control var… |
-| 2026-12-12 06:12:43 | [kledger](https://pypi.org/project/kledger/) | 0.1.1 | Chaemun Lee | 28.8 kB | Two-store knowledge ledger for generative systems: conjectures vs verified know… |
-| 2026-12-12 06:12:48 | [epistemic-gate](https://pypi.org/project/epistemic-gate/) | 0.1.1 | Chaemun Lee | 26.5 kB | Three separate boundaries for generative systems: finite-sample validity gate (… |
-| 2026-12-12 06:13:25 | [expost](https://pypi.org/project/expost/) | 0.1.0 | Feng Gao | 372.8 kB | From experiment results to the tables and figures of a paper: statistics, signi… |
-| 2026-12-12 06:17:31 | [scene-kit](https://pypi.org/project/scene-kit/) | 0.4.2 | Sandbox contributors | 418.7 kB | 一份 JSON → 蓝图 PNG + 离线单文件沙盘 + GLB |
-| 2026-12-12 06:17:46 | [yesmerge](https://pypi.org/project/yesmerge/) | 0.0.0 | YesMerge <hello@yesmerge.dev> | 1.9 kB | YesMerge: a development cycle for Claude Code. This release only reserves the n… |
-| 2026-12-12 06:19:39 | [leapsim](https://pypi.org/project/leapsim/) | 0.2.0 | Chaemun Lee | 67.2 kB | Simulation testbed for generative leaps: intuition vs hallucination, error sour… |
+| 2026-12-12 06:19:10 | [agent-walkie](https://pypi.org/project/agent-walkie/) | 0.1.0 | Spider2742 | 61.4 kB | A live local message bus so coding agents (Claude Code, Antigravity, any MCP cl… |
+| 2026-12-12 06:19:56 | [duens](https://pypi.org/project/duens/) | 0.1.1 | Chaemun Lee | 28.4 kB | Dual ensembles for generative systems: generator x ontology answer matrices, er… |
+| 2026-12-12 06:22:35 | [medical-sample-size-calculator](https://pypi.org/project/medical-sample-size-calculator/) | 1.0.0 | Jikeyan Research | 65.0 kB | Zero-dependency Python library and CLI for 15 clinical research sample size and… |
+| 2026-12-12 06:22:45 | [pubmed-doi-open-access-cli](https://pypi.org/project/pubmed-doi-open-access-cli/) | 1.0.0 | Jikeyan Research contributors | 57.0 kB | Zero-dependency Python CLI & library to resolve DOI/PMID/PMCID metadata, export… |
+| 2026-12-12 06:22:56 | [clinical-figures](https://pypi.org/project/clinical-figures/) | 1.0.0 | clinical-research-figure-temp… | 87.7 kB | Zero-dependency publication-grade clinical research figure generator (12 classi… |
+| 2026-12-12 06:23:08 | [meta-analysis-calculator-cli](https://pypi.org/project/meta-analysis-calculator-cli/) | 1.0.0 | JiYan Research (极科研) | 77.4 kB | Zero-dependency clinical meta-analysis library and CLI (OR/RR/RD/MD/Hedges' g/H… |
+| 2026-12-12 06:23:54 | [evip](https://pypi.org/project/evip/) | 0.0.1 | Libor Seda | 1.4 MB | Extreme value statistics in Python: a port of the R package evir (McNeil's EVIS) |
+| 2026-12-12 06:28:59 | [kashif-cve](https://pypi.org/project/kashif-cve/) | 0.2.1 | Kashif contributors | 808.2 kB | Kashif - AI-assisted, exploit-aware vulnerability validation engine |
+| 2026-12-12 06:32:31 | [narccov](https://pypi.org/project/narccov/) | 0.1.0 | NARC-Cov Contributors | 47.5 kB | Simplex-constrained covariate-aware contrast certification (NARC-Cov), 80%-powe… |
+| 2026-12-12 06:45:41 | [framemark](https://pypi.org/project/framemark/) | 0.1.0 | Luke Stadtler | 833.1 kB | Frame-by-frame cryptographic signing and verification for video content |
+| 2026-12-12 06:46:14 | [memscan-cli](https://pypi.org/project/memscan-cli/) | 0.2.0 |  | 719.9 kB | Reviewed, git-native memory for coding agents, with a security scanner for ever… |
+| 2026-12-12 06:48:29 | [litorganizer](https://pypi.org/project/litorganizer/) | 2.1.0 | Burak Can Kara <burakcan.kara… | 3.0 MB | Organize academic PDF libraries: extract DOIs, fetch citation metadata from ope… |
+| 2026-12-12 06:49:08 | [shinymapjp](https://pypi.org/project/shinymapjp/) | 0.1.0 | shinymap contributors | 13.5 kB | Japan prefecture maps for shinymap. |
+| 2026-12-12 06:55:39 | [df-visualizer](https://pypi.org/project/df-visualizer/) | 0.1.1 | Abdul Ahad <abdulahad43149031… | 85.8 kB | Lightweight local tabular dataset explorer and profiler |
+| 2026-12-12 06:57:50 | [nextcloud-deck-mcp](https://pypi.org/project/nextcloud-deck-mcp/) | 0.2.0 | Ariel Aguirre | 31.5 kB | MCP server for Nextcloud Deck: manage boards, stacks, cards, labels and comment… |
+| 2026-12-12 06:58:38 | [opentune-sdk](https://pypi.org/project/opentune-sdk/) | 0.1.0 |  | 24.5 MB | OpenTune API client: your models and uploads analyzed on your machine. |
+| 2026-12-12 07:03:34 | [leyes-pe](https://pypi.org/project/leyes-pe/) | 0.2.0 | Crafter Research | 194.2 kB | Agent-first, read-only CLI that lints Peruvian bills and norms against the leye… |
+| 2026-12-12 07:09:06 | [aaiclick-client](https://pypi.org/project/aaiclick-client/) | 0.0.31 | aaiclick Contributors | 4.4 MB | Data orchestration framework on ClickHouse: plain-Python pipelines, dynamic tas… |
+| 2026-12-12 07:09:18 | [ucsf-dock](https://pypi.org/project/ucsf-dock/) | 0.9.0 | Shoichet Lab, UCSF | 26.6 MB | UCSF DOCK 3.8 from Python: docking (numba or Fortran), receptor preparation (bl… |
+| 2026-12-12 07:11:48 | [euclib](https://pypi.org/project/euclib/) | 0.1.0 | "Noah C. Benson" <nben@uw.edu> | 483.4 kB | A library for tracking data associated with 2D/3D Euclidean space |
+| 2026-12-12 07:11:57 | [climate-priority-kit](https://pypi.org/project/climate-priority-kit/) | 0.2.0 | Lakshan Ganapathy | 28.0 kB | Transparent multi-criteria scoring, ranking, and sensitivity analysis for decis… |
+| 2026-12-12 07:18:32 | [gmi-haystack](https://pypi.org/project/gmi-haystack/) | 0.1.0 | Himanshu Kumar | 30.1 kB | Haystack integration for GMI Cloud: chat generation with models served by GMI C… |
