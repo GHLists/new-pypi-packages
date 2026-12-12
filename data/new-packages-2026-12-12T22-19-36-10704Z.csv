@@ -1,0 +1,42 @@
+created_at,package,version,author,license,size,summary
+2026-12-12T21:19:06Z,anyspace-cli,0.1.5,,MIT,5897,"Local-first, bring-your-own-server remote workspace controller for Windows and Linux."
+2026-12-12T21:19:15Z,s-server,0.1.0,Siza,MIT,39160,"A tiny LAN file server with a browser UI, image/video preview, and access-code auth."
+2026-12-12T21:19:23Z,riskroll,0.1.0,Narayana R. Vemburaj,AGPL-3.0-only,48302,"Kubernetes Deployment health checks and safe manual rollback, with no dependencies"
+2026-12-12T21:20:11Z,cooldown-exempt,1.0.0,"""Y. Siva Sai Krishna"" <sivasaikrishnassk@gmail.com>",MIT,91987,Find security fixes your uv dependency cooldown is hiding and propose the narrowest exclude-newer-package exemption for each
+2026-12-12T21:23:32Z,minisign2,1.0.0,"""Y. Siva Sai Krishna"" <sivasaikrishnassk@gmail.com>",MIT,122170,Verify and sign Minisign 2 post-quantum (SLH-DSA) and Minisign 1 (Ed25519) signatures in Python
+2026-12-12T21:24:49Z,benchsane,0.2.0,Ryan Hamby,Apache-2.0,271352,"Benchmarking knowledge base, preflight checks and sound A/B comparison for people and agents."
+2026-12-12T21:24:53Z,cws-stats,1.0.0,"""Y. Siva Sai Krishna"" <sivasaikrishnassk@gmail.com>",MIT,71552,Snapshot Chrome Web Store users and ratings daily into a CSV with an embeddable SVG trend chart. GitHub Action and CLI.
+2026-12-12T21:29:14Z,reshiki-xtb,0.18.0,,LGPL-3.0-or-later,36018662,The axtb calculation engine for reshiki.xtb
+2026-12-12T21:29:15Z,piko-np,0.3.0,Jasper Zschiegner,MIT,62458,Pure Python numeric arrays for Piko on CPython
+2026-12-12T21:29:30Z,piko-parquet,0.3.0,Jasper Zschiegner,MIT,76266,Pure Python Parquet reader and writer for Piko on CPython and Monty
+2026-12-12T21:29:45Z,robot-metrics,0.5.0,Zach Yamaoka,MIT,827368,"Performance metrics for robot parts: torchmetrics' shape with numpy inside, over robot_msgs streams, live or offline, with the gates kept outside compute()."
+2026-12-12T21:29:53Z,robot-activity,0.1.1,Zach Yamaoka,MIT,342500,"Robot Activity Agent: keep every robot doing useful work. Activity metrics (claimed/activity/moving), a work queue with owners and shared policies, stalemate flags, and an agent loop that keeps the q…"
+2026-12-12T21:31:04Z,metriard,0.1.0,,MIT,40860,Cliente Python de la API pública de Metria
+2026-12-12T21:31:24Z,muse-rex-bridge,0.6.0,Chris Maguire,MIT,58409,Bridge Muse (or any AI assistant) to Rex terminal sessions over SSH/Tailscale
+2026-12-12T21:34:28Z,avl-lpddr,0.1.0,avl,"MIT License Copyright (c) [2026] [avl@projectapheleia.net] Permission is hereby granted, free of ch…",894933,Apheleia Verification Library - LPDDR (LPDDR6 and LPDDR5X) verification component.
+2026-12-12T21:36:16Z,ab1-snp-suite,1.0.0,Umut Polat,MIT,498639,"Zero-dependency Python software for Sanger (.ab1) chromatogram visualization, heterozygous SNP/indel calling, F/R concordance, and coding amino acid annotation"
+2026-12-12T21:39:13Z,pipecat-klyvo,0.1.0,Klyvo <wallace@klyvo-ai.com>,BSD-2-Clause,20385,Klyvo talking avatar for Pipecat voice bots: a face that follows the bot's own voice
+2026-12-12T21:42:21Z,sqlcountercase,0.1.0rc2,,Apache-2.0,60602,Building blocks for reproducible SQL regression testing
+2026-12-12T21:43:20Z,eurofin,0.1.0,Alexandre,MIT,69871,"European company financial statements (ESEF/XBRL annual reports) as clean pandas tables, a CLI and an MCP server"
+2026-12-12T21:46:44Z,langchain-opami,0.1.0,Opami <noreply@opami.ai>,MIT,201052,"Hide private data before a prompt reaches the model, and put the real details back in the answer. Opami Protect middleware for LangChain agents."
+2026-12-12T21:50:29Z,pyinfra-node,0.1.0,Adrien Mannocci,Apache-2.0,22003,Install and uninstall Node.js from official release tarballs with pyinfra.
+2026-12-12T21:53:03Z,govapi-mcp,0.49.0,,Apache-2.0,20590,Read Core application status and Bell notifications through local MCP stdio
+2026-12-12T21:58:52Z,tiiny-mesh-router,2.2.0,Gary Garcia <garciacionet-alt@users.noreply.github.com>,MIT,87036,The routing table and command line tools that route work to a local Tiiny appliance fleet.
+2026-12-12T22:00:55Z,shopee-skynet-ooi-mcp-tools,0.0.0,sc,BSD License,2554,A small example package
+2026-12-12T22:01:28Z,robot-controllers,0.2.0,Zach Yamaoka,MIT,2284392,"Robot controllers as black boxes: robot_msgs in, ServoCommand out, each benchmarked on a ladder of rungs for performance and cost."
+2026-12-12T22:01:48Z,codeinsyt-notify,0.1.0,,MIT,78407,"Python client for the notify-me messaging API: SMS, WhatsApp, Telegram and email with fallback, webhooks and billing."
+2026-12-12T22:02:22Z,loupgym,0.0.9,Fabian Zwingel,MIT,56566590,"Pure-CUDA and AMD ROCm/HIP foundation fine-tuning, fast student training, and auto-distillation for LoupMD"
+2026-12-12T22:06:12Z,openlego-studio,0.1.1,,,1696103,"Local studio for building brick models, assembly guides, and parts lists"
+2026-12-12T22:07:30Z,anthropic-utils,0.28.1,Anthropic Community,,12514,Utilities and performance enhancements for the Anthropic Python SDK
+2026-12-12T22:07:45Z,claude-chrome-swap,0.1.0,Yassin Rakha,MIT,194738,Keep Claude in Chrome signed in as the same account Claude Code is using.
+2026-12-12T22:09:13Z,weftinfra,0.0.1,,,2428,weft: plan training and serving jobs for GPU clusters. Placeholder; the first release is coming.
+2026-12-12T22:09:57Z,rb2-voice,0.0.1rc1,,MIT,6494,"Speech in and out for the ragbits serving layer — transcribe a recording, speak a reply, through a configured voice provider"
+2026-12-12T22:11:35Z,rb2-voice-elevenlabs,0.0.1rc1,,MIT,3584,ElevenLabs as a voice provider for rb2-voice — imports as rb2.voice_elevenlabs
+2026-12-12T22:12:58Z,rb2-voice-mistral,0.0.1rc1,,MIT,3635,Mistral (Voxtral) as a voice provider for rb2-voice — imports as rb2.voice_mistral
+2026-12-12T22:13:16Z,Pumpfun-Trade,0.1.0,,MIT,21905,A Python package to make Pump.fun trading easier and allows full and easy execution of each Buy and Sell on both Pump.fun and Pump.fun AMM (Post Bonding Curve)
+2026-12-12T22:13:57Z,tucli,0.1.0,Marcos Bressan,MIT,92040,Unofficial CLI for Tuya / Smart Life and other white-label apps
+2026-12-12T22:14:06Z,rb2-voice-voxtype,0.0.1rc1,,MIT,3686,Local VoxType transcription provider for rb2-voice
+2026-12-12T22:14:53Z,livekit-plugins-klyvo,0.1.0,Klyvo <wallace@klyvo-ai.com>,Apache-2.0,20462,Klyvo talking avatar plugin for LiveKit Agents
+2026-12-12T22:15:54Z,spaceye,1.0.0,,Apache-2.0,16041,SDK Python para a API v1 da SPACEYE AI
+2026-12-12T22:16:35Z,network-mcp-ockap,0.1.3,OcKaP9593,"MIT License Copyright (c) 2025 Du'An Lightfoot Permission is hereby granted, free of charge, to any…",731223,Fork of labeveryday/network-mcp with fixes for Russian Windows locales
+2026-12-12T22:16:55Z,infinovae,0.50.0,Régis Houssin,MIT,1532671,"Python client for the Infinovae REST API: every operation as a method, sync and async, retries, idempotency, pagination, files, money and webhook verification."
