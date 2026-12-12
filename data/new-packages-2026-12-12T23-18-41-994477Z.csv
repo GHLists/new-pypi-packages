@@ -1,0 +1,32 @@
+created_at,package,version,author,license,size,summary
+2026-12-12T22:20:02Z,dup-agent-roomba,0.5.8,DUP Labs <gruver87@users.noreply.github.com>,MIT,141496,"Universal local cleaner for AI/agent disk junk — vendor adapters, Recycle Bin, MCP. No API keys."
+2026-12-12T22:20:56Z,shellsweep,0.2.0,Barik Ghofur | Security Engineer,MIT,228529,Lightweight web shell and exposed-file scanner for small hosting owners and VPS operators
+2026-12-12T22:26:56Z,gpudyno,0.2.2,Sudhendra Kambhamettu <sudhendrakambhamettu@gmail.com>,Apache-2.0,1278316,"Predict GPU latency, VRAM, and Speed-of-Light headroom on your CPU before renting a GPU."
+2026-12-12T22:27:10Z,silt-core,0.0.1,,,1299,"Name reserved by the Silt project. Not installable software: install siltcli only from the signed release files, by file path, as the Silt docs describe."
+2026-12-12T22:27:10Z,siltcli,0.0.1,,,1311,"Name reserved by the Silt project. Not installable software: install siltcli only from the signed release files, by file path, as the Silt docs describe."
+2026-12-12T22:27:40Z,biomathkit,1.0.0,Teemu Arina,AGPL-3.0-only,1080412,"Reproducible, offline health calculations across life stages"
+2026-12-12T22:29:22Z,syncbackup-8byte,0.1.2,,,4967,"Reduce OpenAI, Claude, Gemini, LangChain & MCP API token costs by 99.98% using 8-byte binary JSON & RAG state compression."
+2026-12-12T22:29:33Z,centipede-sdk,0.1.0,,MIT,278295,Typed Python client for the Centipede public web data API
+2026-12-12T22:33:47Z,micro-deployer,0.1.0,Mike Simkins <software@g7m3.com>,MIT,145220,Blazing fast deployer and server automation tool — generates a bash script and runs it over SSH in a single session
+2026-12-12T22:36:09Z,presmod,0.1.0,Nardi Lam,,22521764,Checks the presentable modules convention and renders module posters
+2026-12-12T22:37:33Z,hexide-bd-lite,0.1.10,,MIT,221245,Hexide BD skills and agents
+2026-12-12T22:37:47Z,TypingMachine,1.0,,,2322,La herramienta de Maquina de escribir
+2026-12-12T22:40:22Z,echo-vm,3.1.0,,MIT,650359,Echo language Rust bytecode VM (optional native runtime for echolang)
+2026-12-12T22:41:03Z,plume-pages,0.1.0,,MIT,275216,"Single-file pages: data, layout and interactions in one .plume file, rendered by Kida"
+2026-12-12T22:47:31Z,epson-upload-certificate,1.1.0,Franz Schwartau,GPL-3.0-or-later,41458,Upload TLS certificates to Epson network printers and scanners via their web interface
+2026-12-12T22:50:18Z,rhapsode,0.1.0,,MIT OR Apache-2.0,4742258,"Replicated text, multi-value registers and observed sets"
+2026-12-12T22:53:15Z,kipsi,2026.12.12,Stefan Hagen,MIT,99629,The humble patch for everything.
+2026-12-12T22:55:16Z,ramulator,2.1.0,Ramulator 2 contributors,MIT,4385285,"A modern, modular, and extensible cycle-level DRAM simulator"
+2026-12-12T22:57:18Z,cellsmith,0.1.3,Michael Reid,MIT,283715,"AST-based cell-aware code patcher for LLM-driven multi-language edits, with a structured per-payload changelog and MCP server."
+2026-12-12T23:01:04Z,chaapy,0.3.1,Mohammad Parsa Mortazavi,MIT,178086,Modern sync & async Python framework for the Chaapar messenger Bot API (aiogram-style).
+2026-12-12T23:08:32Z,supertilde,0.0.1,chaosprint,,3691,SuperTilde: a DAW where every song is a Python file. In early beta at supertilde.com
+2026-12-12T23:12:29Z,smartwire-async,0.3.29,Smart Associates <smartwire-support@smart.associates>,MIT,240516,"Async (asyncio) driver for IBM Netezza Performance Server (NPS) and IBM PureData System for Analytics: pure standard library, no ODBC, no threads."
+2026-12-12T23:12:33Z,contextmenuhelper,0.1.0,Ryan Heard <ryanwheard@gmail.com>,MIT,93084,"A ""Python"" submenu in the Windows Explorer context menu, filled by plugins."
+2026-12-12T23:13:06Z,smartwire-arrow,0.3.29,Smart Associates <smartwire-support@smart.associates>,MIT,48955,"Apache Arrow, Polars and DuckDB for IBM Netezza Performance Server (NPS) and IBM PureData System for Analytics: query results go straight into typed columnar memory, with no ODBC."
+2026-12-12T23:13:06Z,smartwire-singer,0.3.29,Smart Associates <smartwire-support@smart.associates>,MIT,48500,"Singer tap and target for IBM Netezza Performance Server (NPS) and IBM PureData System for Analytics: code-first ELT (Meltano) extract and load, with no ODBC."
+2026-12-12T23:13:28Z,contextmenuhelper-folderextract,0.1.0,Ryan Heard <ryanwheard@gmail.com>,MIT,19560,Extract folder(s) here: a contextmenuhelper plugin that empties folders into the folder holding them.
+2026-12-12T23:13:53Z,tokenpack8,1.0.0,,,3977,"Reduce OpenAI, Claude, Gemini, LangChain & MCP API token costs by 99.98% using 8-byte binary JSON & RAG state compression."
+2026-12-12T23:15:22Z,overpair,0.1.0,Coulter Heiberger,Apache-2.0,12346,Overpair: a method for building software by directing agents.
+2026-12-12T23:17:22Z,family-sip-cli,0.1.0,,MIT,5832,Self-hosted household VoIP control plane CLI (calld) for the Family SIP platform.
+2026-12-12T23:17:29Z,sellable-mcp,2.1.0,Harsh Dubey <harshimp123455@gmail.com>,MIT,394754,MCP server: an AI shopping agent that structurally cannot spend your money
+2026-12-12T23:17:59Z,envscope-cli,0.2.0,envscope contributors,MIT,55191,"Zero-dependency cross-language environment variable contract, code-to-config drift auditor, and typed stub generator."
