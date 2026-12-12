@@ -1,0 +1,35 @@
+created_at,package,version,author,license,size,summary
+2026-12-12T12:22:05Z,karply-verify,1.1.0,,MIT,43376,"Offline verifier for the Karply AI certificate standard (spec v1): signature, issuer key, issuer registry, revocation, expiry, transparency log. No network calls."
+2026-12-12T12:22:07Z,karply,0.1.0,Karply AI,Apache-2.0,509711,"Karply AI for Python: check a dataset with one call (karply.check) or one command (karply check ./data), get a signed certificate, verify it offline; plus a typed method for every public API route."
+2026-12-12T12:23:14Z,venom-ai,0.0.2,Venom Contributors,"The MIT License (MIT) Copyright (c) 2026 Venom Contributors Permission is hereby granted, free of c…",87942,"AI agents for Venom: agents, tools, structured answers, streaming, memory and test fakes, on Claude or OpenAI."
+2026-12-12T12:25:11Z,pyframe-ui,1.0.0,PyFrame UI Maintainers,GPL-3.0-or-later,6679945,High-performance native desktop GUI framework for Python powered by Rust
+2026-12-12T12:26:09Z,video-spec-check,0.1.0,,MIT,99839,"MCP server that checks whether a video meets a platform's requirements (TikTok, Reels, Shorts, YouTube, X): resolution, aspect ratio, duration, fps, codecs, size. Lists what is off and proposes the f…"
+2026-12-12T12:28:23Z,autodesk-fusion-mcp,0.16.0,Andrea Camillacci,AGPL-3.0-or-later,812722,MCP server for Autodesk Fusion — bridges AI coding agents to the add-in
+2026-12-12T12:29:02Z,flake8-typing,0.0.0,Khabib Shakhbanov,,1979,A Flake8 plugin that adds type-related checks for Python.
+2026-12-12T12:29:18Z,mcp-facturae,0.2.0,Victor Cilleruelo Gutierrez,MIT,44001,Servidor MCP para leer y validar facturas electrónicas Facturae
+2026-12-12T12:31:25Z,traefik-mcp,1.1.0,Timo Reymann,MIT,110983,MCP server for the Traefik proxy API
+2026-12-12T12:32:42Z,zunenv,0.2.0,,Apache-2.0,137783,"Deterministic, boundary-aware static environment variable and deployment config checker"
+2026-12-12T12:38:18Z,mudrelay,0.1.0,"""StickMUD Entertainment, LLC"" <support@stickmud.com>",MIT,73123,WebSocket relay that carries a telnet MUD's byte stream to browser clients
+2026-12-12T12:39:14Z,tdsl,1.0,TDSL,,21438,TDSL simulator
+2026-12-12T12:39:44Z,orbital-catalog-mcp,0.1.0,,MIT,26164,MCP connector for Orbital Catalog.
+2026-12-12T12:41:35Z,hangul-nfc,0.1.0,,MIT,12182,Fix decomposed (NFD) Korean Hangul file names and text from macOS into NFC. 맥에서 넘어온 자소 분리 한글 파일 이름 복원.
+2026-12-12T12:45:05Z,pq-seal,0.1.0,The pq-seal authors,MIT,47812,Seal an append-only log with a hybrid Ed25519 + ML-DSA-65 signature and publish the seal.
+2026-12-12T12:46:01Z,submitpp,2026.12.12,luoliheng,Apache-2.0,111230,"Submit++ is a C++20 SDK for typed Slurm jobs, arrays and recovery, inspired by Submitit."
+2026-12-12T12:48:02Z,make-a-wrapped,1.0.0,DevMatei,MIT,14478,"client for the make a wrapped api: wrapped style posters from listenbrainz, last.fm, libre.fm, sonosphere or your own stats"
+2026-12-12T12:49:32Z,vitalops,0.1.0,VitalOps,MIT,130246,"Open-source tools for running LLMs in production: plan a deployment, benchmark a server. Pure Python, no dependencies."
+2026-12-12T12:50:44Z,whisperx-rocm,0.1.0,Arkadiusz Awsiukiewicz <mechagdynia@gmail.com>,MIT,119418,"Zero-dependency AMD ROCm installer, environment manager, and doctor for faster-whisper and WhisperX on Linux GPUs."
+2026-12-12T12:51:49Z,scalt,0.0.0,Scalt,Apache-2.0,10649,Command-line client for the Scalt platform (placeholder: not released yet).
+2026-12-12T12:52:11Z,scalt-cli,0.0.0,Scalt,Apache-2.0,9909,"Alias of the scalt package, the command-line client for the Scalt platform (placeholder)."
+2026-12-12T12:53:15Z,llm-werkstatt-project-runner,0.0.0a0,Steffen Gröhl,,2504,Placeholder: reserved name for the upcoming LLM Werkstatt project-runner package. Not functional yet.
+2026-12-12T12:53:16Z,llm-werkstatt-prompt-tailor,0.0.0a0,Steffen Gröhl,,2498,Placeholder: reserved name for the upcoming LLM Werkstatt prompt-tailor package. Not functional yet.
+2026-12-12T12:53:17Z,llm-werkstatt-provider,0.0.0a0,Steffen Gröhl,,2441,Placeholder: reserved name for the upcoming LLM Werkstatt provider package. Not functional yet.
+2026-12-12T12:53:18Z,llm-werkstatt-parser,0.0.0a0,Steffen Gröhl,,2419,Placeholder: reserved name for the upcoming LLM Werkstatt parser package. Not functional yet.
+2026-12-12T13:00:55Z,calibrated-dml,0.1.0,Daniele Ballinari,BSD-3-Clause,23718,Calibrated doubly robust (DML/AIPW) estimators of average treatment effects under unbalanced treatment assignment.
+2026-12-12T13:02:16Z,interpose,0.2.0,Mickael Coelho,Apache-2.0,410456,"Credential interposition for untrusted AI agents: the agent holds a reference, a trusted broker holds the key"
+2026-12-12T13:03:37Z,harbor-runseal,0.1.0,Brennan Zambo,,31122,"Runseal environment provider for Harbor: every trial command runs as a sealed Runseal run, and the verifier phase is graded under a pre-registered manifest with an offline-verifiable evidence pack."
+2026-12-12T13:04:09Z,openai-agents-runseal,0.1.0,Brennan Zambo,,29361,Runseal sandbox provider for the OpenAI Agents SDK: every session exec sealed with a verifiable AER-1 receipt
+2026-12-12T13:07:25Z,public-cameras-mcp,0.1.0,,MIT,29861,MCP connector for Public Cameras.
+2026-12-12T13:14:24Z,waveframe-ledger-workspace,0.2.0a3,,LicenseRef-Waveframe-Proprietary,151032,"Local workspace for reviewing, approving, and verifying repository policies."
+2026-12-12T13:14:39Z,rclpy-lite,0.1.0,,MIT AND Apache-2.0 AND BSD-3-Clause,77898,"Talk to ROS 2 nodes with an rclpy-style API, without installing ROS (pure pip, Cyclone DDS)"
+2026-12-12T13:17:02Z,fmu-bus,0.0.1,,,340325,"Generator of FMI-LS-BUS Bus Simulation FMUs (CAN, LIN, Ethernet, FlexRay)"
+2026-12-12T13:18:31Z,pretrain-studio,1.0.0,,MIT,300661,"pretrain studio: a local web control room for the pretrain library (train, fine-tune, benchmark, convert, chat)"
