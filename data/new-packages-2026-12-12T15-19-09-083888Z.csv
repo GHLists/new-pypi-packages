@@ -1,0 +1,51 @@
+created_at,package,version,author,license,size,summary
+2026-12-12T14:21:59Z,ai-memory-openai-shim,1.0.0,AlphaOne LLC,Apache-2.0,41206,Record each OpenAI Chat Completions turn to ai-memory (Direct-API SDK shim).
+2026-12-12T14:24:35Z,archon-operating-system,2026.1.0,Michael Keller <michaelbeatman@users.noreply.github.com>,MIT,25326,"MCP server exposing Archon OS core tools: Kanban, CRM, inbox triage, AI Boardroom and workflow engine."
+2026-12-12T14:24:48Z,antioch-convert,0.0.0,Antioch Robotics,Proprietary,1524,Placeholder. antioch-convert is served from Antioch's package index: uv run antioch extension add convert
+2026-12-12T14:25:36Z,unitx-fastbrain,0.1.0,"""UnitX (XIVO PTY LTD)"" <linst@unitxfi.com>",MIT,80336,"Open-source non-custodial Hyperliquid AI trading bot runner, Split-Zone Python sandbox, two-phase profit-ratchet liquidation shield, and 20-crash 15bps benchmark"
+2026-12-12T14:26:38Z,radar-cli,0.0.6,Rikard Berg <rikardbergemail@gmail.com>,Apache-2.0,45972,Command-line client for the Radar control room
+2026-12-12T14:27:47Z,jinni-shell,0.2.0,KHAYAM-HEHE,MIT,3933455,"A local, natural-language shell: type what you want, get a faded ghost command, press → to make it real. Learns your habits, reads your project, runs offline."
+2026-12-12T14:27:57Z,ifcnext,0.1.0,,LGPL-3.0-or-later,7547256,"Fast IFC (BIM) queries: open multi-GB models in milliseconds, filter, group and stream elements"
+2026-12-12T14:29:13Z,simplibs-base,0.1.0,"""Dalibor Sova (Sudip2708)"" <daliborsova@seznam.cz>",MIT,180863,"The foundation of the simplibs object family: declarative classes with write-once metadata, mixins with checked definitions, and the hooks a layer uses to build instances."
+2026-12-12T14:31:15Z,iana-rzms-sdk,0.1.1,David Groves <git@fibrecat.org>,MIT,97000,Typed Python SDK and CLI for the IANA Root Zone Management System (RZMS) API
+2026-12-12T14:34:58Z,mark-os-pkg,0.2.0,amirmammadli13-sys,MIT,41142,Plattformübergreifender Paketmanager mit eigenem Online-Archiv
+2026-12-12T14:35:09Z,keynox,0.1.1,Sajjad Esmaeili <esmaeilixyz@gmail.com>,,29772,JWT authentication and route-level authorization for FastAPI
+2026-12-12T14:35:17Z,yt-ascii,0.2.1,,MIT,25375,Play any YouTube video as ASCII art in your terminal and keep an HTML/JS player locally
+2026-12-12T14:36:28Z,trainmesh,0.1.0,,MIT,153009,Distributed data-parallel PyTorch training across LAN machines
+2026-12-12T14:36:36Z,shamash-server,2026.7.0,,AGPL-3.0-or-later,114403,The shamash-core worldbuilding engine over HTTP.
+2026-12-12T14:36:50Z,nilpotent-orbits,0.0.1,,MIT,756147,"Database of nilpotent orbits in semisimple Lie algebras, with a web interface and API"
+2026-12-12T14:37:17Z,pyodide-serial,0.1.0,hyranno,MIT OR Apache-2.0,36265,"pyserial-compatible synchronous serial ports over Web Serial for Pyodide, so that PyVISA (pyvisa-py) works in the browser"
+2026-12-12T14:38:07Z,fmripost-template,26.0.0rc1,The NiPreps Developers <nipreps@gmail.com>,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",363409,A template tool for postprocessing fMRIPrep derivatives
+2026-12-12T14:39:51Z,mymem,0.1.0a1,,GPL-2.0-only,199158810,Disposable in-process MySQL 8.4 instances for Go and Python tests
+2026-12-12T14:39:53Z,pyvanilla,0.1.0,Yixuan Xu,AGPL-3.0-or-later,5431032,"Build, train, fine-tune, measure and run convolutional object detectors. No dependencies."
+2026-12-12T14:39:55Z,excelerate-rs,0.20.0,,MIT,16744921,"Read, write and recalculate spreadsheets: xlsx, xlsb, xls, ods, csv"
+2026-12-12T14:40:47Z,zylondb,1.1.0,,MIT,1714955,Python bindings for ZylonDB embedded document database (powered by Rust)
+2026-12-12T14:40:57Z,agent-rules-test,0.1.0,,MIT,25741,"agent-rules-test is a Python CLI that runs Claude Code, Codex and Gemini CLI headless to test your AGENTS.md rules."
+2026-12-12T14:41:00Z,chat-template-check,0.1.0,,MIT,19687,chat-template-check is a Python CLI and pytest plugin that tests Hugging Face chat templates.
+2026-12-12T14:41:04Z,coding-agent-undo,0.1.0,,MIT,22526,"coding-agent-undo is a Python CLI that undoes Codex, Claude Code and Gemini CLI changes, untracked files included"
+2026-12-12T14:41:07Z,llm-history-repair,0.1.0,,MIT,15925,llm-history-repair is a Python library and CLI that fixes broken tool-call history for the Anthropic and OpenAI APIs
+2026-12-12T14:41:07Z,plenipo,0.0.1,Plenipo,Apache-2.0,11032,"Mandates, not full powers: the Python agent side of Plenipo (in development)."
+2026-12-12T14:41:26Z,fmripost-tedana,26.0.0rc1,The NiPreps Developers <nipreps@gmail.com>,"MIT License Copyright (c) 2023 Taylor Salo Permission is hereby granted, free of charge, to any per…",437150,Run tedana on fMRIPrep derivatives in a BIDS App
+2026-12-12T14:41:38Z,callable-sdk,1.0.0,,MIT,22996,Callable API client for Python. Standard library only.
+2026-12-12T14:42:07Z,fmripost-phase,26.0.0rc1,The NiPreps Developers <nipreps@gmail.com>,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",490111,Run phase postprocessing on fMRIPrep derivatives
+2026-12-12T14:42:57Z,pydexrf,1.0.0,Salvador Garcia-Munoz,MIT,500059,"Model-based design of experiments for static and dynamic models, built on Pyomo."
+2026-12-12T14:43:16Z,fmripost-rapidtide,26.0.0rc1,The NiPreps Developers <nipreps@gmail.com>,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",486717,Run Rapidtide on fMRIPrep derivatives
+2026-12-12T14:45:26Z,trishul-smi-rust,0.1.1,,MIT,3715197,"High-performance Python bindings for trishul-smi, the pure-Rust SMIv1/SMIv2 MIB compiler, validator, and linter"
+2026-12-12T14:45:54Z,httpgres,0.1.0,HTTPgres contributors,Apache-2.0,23097,Official HTTPgres Python HTTP SQL driver (DB-API 2.0)
+2026-12-12T14:50:19Z,fmripost-aroma,26.0.0rc3,The NiPreps Developers <nipreps@gmail.com>,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",580676,Run ICA-AROMA on fMRIPrep derivatives
+2026-12-12T14:54:07Z,tsumikai,0.1.1,,"GNU GENERAL PUBLIC LICENSE Version 3, 29 June 2007 Copyright (C) 2007 Free Software Foundation, Inc…",269206,"Continuous threat-model gate for CI/CD: Shostack's four questions, STRIDE, evidence-based green/amber/red."
+2026-12-12T14:54:12Z,blockrpc,0.1.0,,Apache-2.0,152326,Read any chain from any source in one format; keep every answer as received and replay it offline.
+2026-12-12T14:57:38Z,arkwarden-import,0.1.2,Gabriel Ignat,Apache-2.0,49456,"A typed client for ArkWarden Import: run discover, import, drift, verify and export from Python and get the documents back typed"
+2026-12-12T14:57:52Z,equival,0.3.0,Swann Charlery-Fontes,MIT,303618,"Damodaran's valuation method, executable and auditable: DCF, reverse DCF, comparables and LBO for listed and private companies, every assumption sourced, with a live Excel model and an MCP server for…"
+2026-12-12T15:02:39Z,nocki,0.1.1,HebeGrid,MIT,31066,"Official Nocki SDK for bots: REST API, signed interactions and a sharded gateway."
+2026-12-12T15:04:08Z,agent-cop-relay,0.6.1,Agent Cop <noreply@agent-cop.com>,Apache-2.0,66515,"Open-source proxy that checks every LLM call and tool call your AI agent makes for prompt injection, risky actions and data leaks."
+2026-12-12T15:04:17Z,modeldriftwatch,0.2.0,Abhishek Jha <abhishekjha2491@email.com>,MIT,15639952,"ModelDriftWatch — ML model monitoring: data/prediction/concept drift and measured performance degradation, with explainable recommendations."
+2026-12-12T15:06:32Z,subtextapi,1.0.0,Vladimir Saraniuk <support@subtextapi.com>,MIT,26623,Zero-dependency Python SDK (sync + async) for the Subtext YouTube Transcript and Comments API
+2026-12-12T15:11:21Z,clarion-pcr,1.0.0,CLARION-Omega+ Study Authors,MIT,41280,"CLARION-Omega+: Biological Clearance Clock (TTU), ZEST-3 survival, EviFuse calibration, EviTriage three-tier clinical decisioning, and STRATOS local site recalibration for breast cancer NAC pCR predi…"
+2026-12-12T15:13:30Z,libcourseschedule,0.3.0,,LGPL-3.0-or-later,25680302,Cross-language course schedule parsing and conversion
+2026-12-12T15:13:44Z,segre,0.1.0,Conlin Applied Intelligence,Apache-2.0,122105,A chart-of-the-nuclides viewer for long batch runs over nuclear data
+2026-12-12T15:14:58Z,india-toolkit-mcp,0.1.0,RohitParmar-17,MIT,27257,"Exact India utilities (GST, income tax, EMI, SIP, PAN/GSTIN validators) as an MCP server."
+2026-12-12T15:15:19Z,konttabench,1.0.0,KonttaBench <hello@konttabench.org>,Apache-2.0,23631,"Python entry point for KonttaBench, the open benchmark for AI systems on accounting and tax work. Runs the KonttaBench CLI through npx or Docker."
+2026-12-12T15:15:30Z,netbox-netlens,0.2.0,,Apache-2.0,1568702,Automatic layer 2 network diagrams from NetBox data
+2026-12-12T15:17:30Z,api-shadow,0.1.0,api-shadow contributors,MIT,123262,"Record real HTTP traffic against your API, rewrite it, replay every request against the new version and get a precise, noise-filtered diff."
+2026-12-12T15:17:35Z,emoo-sdk,0.1.5,,MIT,427450,EMOO Open API 与可选单点登录的异步 Python 客户端
