@@ -1,0 +1,19 @@
+created_at,package,version,author,license,size,summary
+2026-12-12T07:18:23Z,dup-blackbox,0.2.71,Uladzimir Dabranski <dabranski@users.noreply.github.com>,MIT,274689,"Local flight recorder for multi-MCP agent runs — hash-chained events, seal, hole map, replay."
+2026-12-12T07:21:28Z,nutlink,1.0.0,Its2Pawan,MIT,137799,"Full-featured Python music bot audio streaming host, models, and direct Discord bot integration library by Its2Pawan."
+2026-12-12T07:27:39Z,voicepaw2,1.1.0,34j,MIT,100082,Realtime Voice Conversion
+2026-12-12T07:28:59Z,motes,2.2.1,Joseph Mearman <joseph@mearman.co.uk>,MIT,6543747,"Agent-based modelling: one primitive for agents and environment, in any number of dimensions, deterministic to the last bit on every platform."
+2026-12-12T07:33:04Z,MAPS-TradingApi-A,0.1.3,Mirae Asset Capital Markets (India) Private Limited,,36189,A Python SDK for Connecting to MAPS Trading API and Streaming API
+2026-12-12T07:36:19Z,open-neural-bus,0.4.1,,,156428,Standardized Platonic Bus ABI for plug-and-play neural expert cartridges (.nmod)
+2026-12-12T07:36:42Z,latchberry,1.0.0,Latchberry,,62267,"Latchberry software licensing SDK: activate, validate and verify Ed25519-signed licenses. Zero dependencies."
+2026-12-12T07:40:17Z,MAPS-TradingApi-B,1.0.0,Mirae Asset Capital Markets (India) Private Limited,,37324,A Python SDK for Connecting to MAPS Trading API and Streaming API
+2026-12-12T07:40:49Z,lect,0.1.0,LiJiaHua1024 <minecraft_benli@163.com>,MIT OR Apache-2.0,4619352,"Fast, accurate, lightweight language identification across every dialect, sociolect, and idiolect."
+2026-12-12T07:42:24Z,convertfly,0.1.2,ConvertFly <hello@convertfly.io>,MIT,17013,Official Python SDK for the ConvertFly file conversion API
+2026-12-12T07:48:18Z,quack-codec,0.1.0,,MIT,22261,Offline Python encode/decode engine and CLI compatible with Quack v4 + AES-256-GCM emoji/hex payloads
+2026-12-12T07:53:06Z,cjson-context,0.1.0,Benyamine Mazouni,Apache-2.0,158295,"Stateful context engineering, delta sync, and token-budgeted context projection for multi-agent Python pipelines."
+2026-12-12T08:03:34Z,django-address-formats,2.0.0,Michael Thornhill,MIT,58208,A Django app for l10n of postal addresses.
+2026-12-12T08:06:27Z,phyre-hw,0.4.0,,MIT,295350,"Open-source 7-stage OSINT Physical Reverse Engineering, First-Principles, and Chesterton's Fence Synthesis Engine (CLI + MCP Server)"
+2026-12-12T08:08:46Z,agorantis,0.1.0,,MIT,8059,"The Agorantis developer API: your products in, prices with proof out."
+2026-12-12T08:08:49Z,langchain-agorantis,0.1.0,,MIT,6173,"Agorantis tools for LangChain: a product's cheapest in-stock prices across a country's stores, each with its proof and check time."
+2026-12-12T08:11:05Z,criterion-kit,0.2.0,,Apache-2.0,36166,"Define acceptance criteria before work starts, verify deliverables mechanically, distill failures into regression assets."
+2026-12-12T08:15:01Z,bilkent-asistan,0.1.0,Kemal Özyön,MIT,2035497,"Bilkent öğrencisinin kendi bilgisayarında çalışan, Moodle, STARS ve okul mailini tek yerde toplayan açık kaynak AI asistanı."

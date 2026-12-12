@@ -8,33 +8,29 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 07:19 UTC
+## Latest list — 2026-12-12 08:19 UTC
 
-New packages created between 2026-12-12 06:19 UTC and 2026-12-12 07:19 UTC.
+New packages created between 2026-12-12 07:19 UTC and 2026-12-12 08:19 UTC.
 
-[Full CSV](data/new-packages-2026-12-12T07-19-17-827869Z.csv)
+[Full CSV](data/new-packages-2026-12-12T08-19-45-75503Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-12-12 06:19:10 | [agent-walkie](https://pypi.org/project/agent-walkie/) | 0.1.0 | Spider2742 | 61.4 kB | A live local message bus so coding agents (Claude Code, Antigravity, any MCP cl… |
-| 2026-12-12 06:19:56 | [duens](https://pypi.org/project/duens/) | 0.1.1 | Chaemun Lee | 28.4 kB | Dual ensembles for generative systems: generator x ontology answer matrices, er… |
-| 2026-12-12 06:22:35 | [medical-sample-size-calculator](https://pypi.org/project/medical-sample-size-calculator/) | 1.0.0 | Jikeyan Research | 65.0 kB | Zero-dependency Python library and CLI for 15 clinical research sample size and… |
-| 2026-12-12 06:22:45 | [pubmed-doi-open-access-cli](https://pypi.org/project/pubmed-doi-open-access-cli/) | 1.0.0 | Jikeyan Research contributors | 57.0 kB | Zero-dependency Python CLI & library to resolve DOI/PMID/PMCID metadata, export… |
-| 2026-12-12 06:22:56 | [clinical-figures](https://pypi.org/project/clinical-figures/) | 1.0.0 | clinical-research-figure-temp… | 87.7 kB | Zero-dependency publication-grade clinical research figure generator (12 classi… |
-| 2026-12-12 06:23:08 | [meta-analysis-calculator-cli](https://pypi.org/project/meta-analysis-calculator-cli/) | 1.0.0 | JiYan Research (极科研) | 77.4 kB | Zero-dependency clinical meta-analysis library and CLI (OR/RR/RD/MD/Hedges' g/H… |
-| 2026-12-12 06:23:54 | [evip](https://pypi.org/project/evip/) | 0.0.1 | Libor Seda | 1.4 MB | Extreme value statistics in Python: a port of the R package evir (McNeil's EVIS) |
-| 2026-12-12 06:28:59 | [kashif-cve](https://pypi.org/project/kashif-cve/) | 0.2.1 | Kashif contributors | 808.2 kB | Kashif - AI-assisted, exploit-aware vulnerability validation engine |
-| 2026-12-12 06:32:31 | [narccov](https://pypi.org/project/narccov/) | 0.1.0 | NARC-Cov Contributors | 47.5 kB | Simplex-constrained covariate-aware contrast certification (NARC-Cov), 80%-powe… |
-| 2026-12-12 06:45:41 | [framemark](https://pypi.org/project/framemark/) | 0.1.0 | Luke Stadtler | 833.1 kB | Frame-by-frame cryptographic signing and verification for video content |
-| 2026-12-12 06:46:14 | [memscan-cli](https://pypi.org/project/memscan-cli/) | 0.2.0 |  | 719.9 kB | Reviewed, git-native memory for coding agents, with a security scanner for ever… |
-| 2026-12-12 06:48:29 | [litorganizer](https://pypi.org/project/litorganizer/) | 2.1.0 | Burak Can Kara <burakcan.kara… | 3.0 MB | Organize academic PDF libraries: extract DOIs, fetch citation metadata from ope… |
-| 2026-12-12 06:49:08 | [shinymapjp](https://pypi.org/project/shinymapjp/) | 0.1.0 | shinymap contributors | 13.5 kB | Japan prefecture maps for shinymap. |
-| 2026-12-12 06:55:39 | [df-visualizer](https://pypi.org/project/df-visualizer/) | 0.1.1 | Abdul Ahad <abdulahad43149031… | 85.8 kB | Lightweight local tabular dataset explorer and profiler |
-| 2026-12-12 06:57:50 | [nextcloud-deck-mcp](https://pypi.org/project/nextcloud-deck-mcp/) | 0.2.0 | Ariel Aguirre | 31.5 kB | MCP server for Nextcloud Deck: manage boards, stacks, cards, labels and comment… |
-| 2026-12-12 06:58:38 | [opentune-sdk](https://pypi.org/project/opentune-sdk/) | 0.1.0 |  | 24.5 MB | OpenTune API client: your models and uploads analyzed on your machine. |
-| 2026-12-12 07:03:34 | [leyes-pe](https://pypi.org/project/leyes-pe/) | 0.2.0 | Crafter Research | 194.2 kB | Agent-first, read-only CLI that lints Peruvian bills and norms against the leye… |
-| 2026-12-12 07:09:06 | [aaiclick-client](https://pypi.org/project/aaiclick-client/) | 0.0.31 | aaiclick Contributors | 4.4 MB | Data orchestration framework on ClickHouse: plain-Python pipelines, dynamic tas… |
-| 2026-12-12 07:09:18 | [ucsf-dock](https://pypi.org/project/ucsf-dock/) | 0.9.0 | Shoichet Lab, UCSF | 26.6 MB | UCSF DOCK 3.8 from Python: docking (numba or Fortran), receptor preparation (bl… |
-| 2026-12-12 07:11:48 | [euclib](https://pypi.org/project/euclib/) | 0.1.0 | "Noah C. Benson" <nben@uw.edu> | 483.4 kB | A library for tracking data associated with 2D/3D Euclidean space |
-| 2026-12-12 07:11:57 | [climate-priority-kit](https://pypi.org/project/climate-priority-kit/) | 0.2.0 | Lakshan Ganapathy | 28.0 kB | Transparent multi-criteria scoring, ranking, and sensitivity analysis for decis… |
-| 2026-12-12 07:18:32 | [gmi-haystack](https://pypi.org/project/gmi-haystack/) | 0.1.0 | Himanshu Kumar | 30.1 kB | Haystack integration for GMI Cloud: chat generation with models served by GMI C… |
+| 2026-12-12 07:18:23 | [dup-blackbox](https://pypi.org/project/dup-blackbox/) | 0.2.71 | Uladzimir Dabranski <dabransk… | 274.7 kB | Local flight recorder for multi-MCP agent runs — hash-chained events, seal, hol… |
+| 2026-12-12 07:21:28 | [nutlink](https://pypi.org/project/nutlink/) | 1.0.0 | Its2Pawan | 137.8 kB | Full-featured Python music bot audio streaming host, models, and direct Discord… |
+| 2026-12-12 07:27:39 | [voicepaw2](https://pypi.org/project/voicepaw2/) | 1.1.0 | 34j | 100.1 kB | Realtime Voice Conversion |
+| 2026-12-12 07:28:59 | [motes](https://pypi.org/project/motes/) | 2.2.1 | Joseph Mearman <joseph@mearma… | 6.5 MB | Agent-based modelling: one primitive for agents and environment, in any number… |
+| 2026-12-12 07:33:04 | [MAPS-TradingApi-A](https://pypi.org/project/MAPS-TradingApi-A/) | 0.1.3 | Mirae Asset Capital Markets (… | 36.2 kB | A Python SDK for Connecting to MAPS Trading API and Streaming API |
+| 2026-12-12 07:36:19 | [open-neural-bus](https://pypi.org/project/open-neural-bus/) | 0.4.1 |  | 156.4 kB | Standardized Platonic Bus ABI for plug-and-play neural expert cartridges (.nmod) |
+| 2026-12-12 07:36:42 | [latchberry](https://pypi.org/project/latchberry/) | 1.0.0 | Latchberry | 62.3 kB | Latchberry software licensing SDK: activate, validate and verify Ed25519-signed… |
+| 2026-12-12 07:40:17 | [MAPS-TradingApi-B](https://pypi.org/project/MAPS-TradingApi-B/) | 1.0.0 | Mirae Asset Capital Markets (… | 37.3 kB | A Python SDK for Connecting to MAPS Trading API and Streaming API |
+| 2026-12-12 07:40:49 | [lect](https://pypi.org/project/lect/) | 0.1.0 | LiJiaHua1024 <minecraft_benli… | 4.6 MB | Fast, accurate, lightweight language identification across every dialect, socio… |
+| 2026-12-12 07:42:24 | [convertfly](https://pypi.org/project/convertfly/) | 0.1.2 | ConvertFly <hello@convertfly.… | 17.0 kB | Official Python SDK for the ConvertFly file conversion API |
+| 2026-12-12 07:48:18 | [quack-codec](https://pypi.org/project/quack-codec/) | 0.1.0 |  | 22.3 kB | Offline Python encode/decode engine and CLI compatible with Quack v4 + AES-256-… |
+| 2026-12-12 07:53:06 | [cjson-context](https://pypi.org/project/cjson-context/) | 0.1.0 | Benyamine Mazouni | 158.3 kB | Stateful context engineering, delta sync, and token-budgeted context projection… |
+| 2026-12-12 08:03:34 | [django-address-formats](https://pypi.org/project/django-address-formats/) | 2.0.0 | Michael Thornhill | 58.2 kB | A Django app for l10n of postal addresses. |
+| 2026-12-12 08:06:27 | [phyre-hw](https://pypi.org/project/phyre-hw/) | 0.4.0 |  | 295.4 kB | Open-source 7-stage OSINT Physical Reverse Engineering, First-Principles, and C… |
+| 2026-12-12 08:08:46 | [agorantis](https://pypi.org/project/agorantis/) | 0.1.0 |  | 8.1 kB | The Agorantis developer API: your products in, prices with proof out. |
+| 2026-12-12 08:08:49 | [langchain-agorantis](https://pypi.org/project/langchain-agorantis/) | 0.1.0 |  | 6.2 kB | Agorantis tools for LangChain: a product's cheapest in-stock prices across a co… |
+| 2026-12-12 08:11:05 | [criterion-kit](https://pypi.org/project/criterion-kit/) | 0.2.0 |  | 36.2 kB | Define acceptance criteria before work starts, verify deliverables mechanically… |
+| 2026-12-12 08:15:01 | [bilkent-asistan](https://pypi.org/project/bilkent-asistan/) | 0.1.0 | Kemal Özyön | 2.0 MB | Bilkent öğrencisinin kendi bilgisayarında çalışan, Moodle, STARS ve okul mailin… |
