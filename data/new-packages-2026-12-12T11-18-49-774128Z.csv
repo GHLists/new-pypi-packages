@@ -1,0 +1,32 @@
+created_at,package,version,author,license,size,summary
+2026-12-12T10:22:33Z,isthisai,0.2.0,,Apache-2.0,57088,Detect whether a process runs inside an AI agent harness
+2026-12-12T10:24:50Z,zenodo-bibtex-exporter,0.1.0,Tobias Schrödter,MIT,77772,Export BibTeX citation information from Zenodo records.
+2026-12-12T10:27:32Z,patronus-haystack-security,0.1.0,Casdo Labs GmbH,MIT,37430,"Haystack routers and an Agent hook that stop prompt injection, jailbreaks and prompt extraction with Patronus Ark Core, locally on the CPU"
+2026-12-12T10:29:48Z,cpyte-cpdb,0.1.0,Hoang Duy Tung,MIT,171035,CPyte AST-first native debugger
+2026-12-12T10:30:17Z,hintguard,0.5.4,Martin Monperrus,MIT,183068,"Deny risky agent shell commands with a crisp rewrite hint for the agent, never escalate to a human"
+2026-12-12T10:32:54Z,mpf-gmc,1.1.0.dev0,MPF Maintainer,MIT,680407,Component engine for the Mission Pinball Framework Godot Media Controller (GMC)
+2026-12-12T10:34:16Z,agentypes,0.1.0,agentypes contributors,MIT,71006,"Make unsafe LLM-agent code a type error: trust, prompts, approvals and tool effects as Python types."
+2026-12-12T10:34:26Z,mcx-cli,0.1.0,xtralove,MIT,95618,Interactive NXP MCUXpresso SDK project browser & exporter for Windows and WSL2/Linux.
+2026-12-12T10:38:35Z,ghpr-cli,0.3.0,Marco Basile <bigfootbasile@gmail.com>,MIT,79462,Interactive GitHub PR reviewer CLI launching AI agent harness sessions in tmux
+2026-12-12T10:40:58Z,oiwer-en,0.1.0,Voice Arena,MIT,106681,English OI-WER and OI-CER (Orthographically Informed Word and Character Error Rate): a shared reference lattice grown by an LLM judge
+2026-12-12T10:41:59Z,terragent,0.1.0,,Apache-2.0,70547,Official Python SDK for Terragent: let AI agents propose crypto wallet actions that the wallet owner approves and signs.
+2026-12-12T10:42:30Z,emkay-terminal,0.1.0a3,emkay-voice,Apache-2.0,192618,"A terminal into the Emkay (or any OpenVoiceOS) that's running: files, logs, OVOS' own tools and the bus. Part of Emkay Dev, works on any OpenVoiceOS."
+2026-12-12T10:45:48Z,airloom,202612.12.0rc0,,MIT,68233,"Config-as-code DAGs for Airflow 3.4+: dlt ingestion, dlt reverse ETL and dbt via Cosmos"
+2026-12-12T10:45:57Z,repolattice,0.1.0,,MIT,41476,Hierarchical and multi-view module documentation synchronization via lifecycle and Git hooks
+2026-12-12T10:50:42Z,volcenginesdk-vod20230701,5.0.63,volc-engine,Apache License 2.0,123100,Volcengine vod20230701 SDK for Python — part of the unified Volcengine Python SDK (volcengine-python-sdk).
+2026-12-12T10:50:53Z,volcenginesdk-vod20250303,5.0.63,volc-engine,Apache License 2.0,90467,Volcengine vod20250303 SDK for Python — part of the unified Volcengine Python SDK (volcengine-python-sdk).
+2026-12-12T10:54:37Z,workpiece,0.2.0,,MIT OR Apache-2.0,119333483,"Workpiece: a parametric CAD kernel and desktop app, with a Python layer for writing parts as scripts."
+2026-12-12T10:55:29Z,hompack,0.0.1,Hugo Vale <57530119+HugoMVale@users.noreply.github.com>,"MIT License Copyright (c) 2026 Hugo Vale Permission is hereby granted, free of charge, to any perso…",20725892,Package for finding zeros or fixed points of nonlinear systems.
+2026-12-12T10:57:30Z,bisonproof,0.1.0,,,10068,Server SDK for the BisonProof verification API
+2026-12-12T10:58:14Z,openlens-obs,0.14.0,,AGPL-3.0-only,14328,"OpenLens server SDK: capture server-side events, identify users, check flags. Standard library only."
+2026-12-12T10:58:35Z,hegemony-inventory-servicenow,0.10.0,,AGPL-3.0-or-later,95824,ServiceNow CMDB inventory provider plugin for Hegemony
+2026-12-12T10:58:40Z,langchain-srezai,0.1.0,срезAI <support@srezai.ru>,MIT,10895,"LangChain tools for srezAI web access: search, page reading, extraction, answer search"
+2026-12-12T10:58:49Z,llamaindex-srezai,0.1.1,срезAI <support@srezai.ru>,MIT,8257,"LlamaIndex tools for srezAI web access: search, page reading, extraction, answer search"
+2026-12-12T10:59:17Z,novel-translator-bot,0.1.0,,,31646,Telegram bot that translates web novel chapters
+2026-12-12T10:59:54Z,hasplitbridge,0.0.4,Henning Thieß <ht@xomox.cc>,,285525,Deny-by-default bridge that exposes granted Home Assistant entities to per-person satellite instances over MQTT
+2026-12-12T11:03:41Z,canontree,0.1.0,Aleksey Strelkov,MIT,17302,"Turn scoped Markdown business rules and user flows into a CI-verified state graph, stdio MCP server, and interactive screen tree for Claude Code, Codex, and Cursor."
+2026-12-12T11:06:28Z,mcp-run-python-hardened,0.1.0,Samuel Colvin,MIT,82967,Hardened fork of mcp-run-python: Model Context Protocol server to run Python code in an isolated sandbox.
+2026-12-12T11:07:57Z,skillstrike,0.1.1,SkillTotal,Apache-2.0,24776,"An open, reproducible catalogue of neutered attacks against AI components, for testing security tools."
+2026-12-12T11:09:29Z,ocr-farsi,1.1.1,Ali Yazdanpanah,MIT,187912,"Open-source, configurable text extraction engine for Persian documents (RAG ingestion layer)"
+2026-12-12T11:14:22Z,flight-replay,0.4.0,rhyne1012,BSD-3-Clause AND OFL-1.1,3604662,"Flight replays: instruments over onboard footage from a PX4 log, a 3D replay of a fight from an ACMI file, many simulated flights from tracks"
+2026-12-12T11:18:17Z,seventeen-typer,1.0.11,,MIT,13493,AutoTyper + AI Screen Answer Tool — type clipboard text and get AI answers from your screen
