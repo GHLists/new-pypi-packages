@@ -1,0 +1,22 @@
+created_at,package,version,author,license,size,summary
+2026-12-12T02:21:40Z,supaxlsx,0.0.1,Cyrus Nouroozi,MIT,59641810,"Fast, zero-dependency, constant-memory ECMA-376 XLSX parser and encoder for Python"
+2026-12-12T02:23:31Z,aether-apex,3.0.0,Mohamad Abou Daher,MIT,32820,Sub-Millisecond CPU-Native Zero-Trust Cryptographic Entity-Provenance and MCP Security Firewall
+2026-12-12T02:24:23Z,s3quirks,0.1.0,Nikhil Shreeshail Hugar,MIT,91802,Configure boto3 correctly for S3-compatible providers and explain their errors.
+2026-12-12T02:28:09Z,vyrin-code,0.1.1,nexlyh <admin@nexlyh.com>,Apache-2.0,56888,终端里的开源 Agentic 编码助手：HTTPX 流式对话 + 工具调用循环
+2026-12-12T02:28:56Z,dialchief,0.0.1,DialChief <hello@dialchief.com>,Proprietary,2582,Your AI agents call you back. The phone layer for your agent team.
+2026-12-12T02:32:02Z,loglayer,0.1.1,qmjianda,MIT,8637353,High-performance local log analysis tool with a browser UI
+2026-12-12T02:37:31Z,jubilee-ai,1.0.0.post1,"Thaddeus Holston, Jubilee Continual Learning Contributors",MIT,893441,"Jubilee: Unified Two-World Continual Learning Engine (D_audit -> D_serve) with exact deletion, order-invariant composition, and silicon determinism"
+2026-12-12T02:41:00Z,cosmology-sims,2.1.1,Elijah Cavan,MIT,2589735,"Gravity and fields-on-gravity simulations on a laptop: particle mesh, scalar fields, background cosmology and likelihoods. Rust core, Python front."
+2026-12-12T02:41:40Z,intelligent-model-router,0.1.0,Sherwin Vishesh Jathanna,Apache-2.0,459833,Send each prompt to the model it needs: a small local model scores its type and complexity.
+2026-12-12T02:42:10Z,wowrouter,0.1.0,WowRouter contributors,MIT,32563,Official Python SDK for the WowRouter hosted AI gateway
+2026-12-12T02:43:02Z,pycab-qt,2.17.6,Dave Swindell <pytraininfo@gmail.com>,LGPL-3.0-only,37269932,Qt cab and layout controls for Lionel TMCC and Legacy trains
+2026-12-12T02:50:34Z,choicegraph,0.0.1,,,2688,"Discrete choice simulation framework for travel, land use and demographic models. In early development."
+2026-12-12T03:00:58Z,hidroweb-wrapper,0.1.0,Fabio Augusto Mazzarino,MIT,32770,A lightweight synchronous Python wrapper for the ANA HidroWeb REST API.
+2026-12-12T03:05:55Z,rectangle-area-calculator-jlpo,0.1.1,Jonatan Oliveira,,3430,A simple package to calculate the area of a rectangle
+2026-12-12T03:06:25Z,daas-mcp,0.1.0,softrr,MIT,33931,"MCP server for softrr public data API: Zhejiang bidding notices, housing prices, A-share quotes, FX rates"
+2026-12-12T03:09:20Z,weirkey-server,0.1.0,Worked Fine In Dev LLC,Apache-2.0,113439,"Weirkey control plane: request API, policy decisions, approvals, executors and evidence"
+2026-12-12T03:10:16Z,smartrecruit-ai,2.2.0,Cesar Rodriguez Pablos,MIT,409556,Academic AI-powered recruitment analytics platform with MLOps and LLMOps capabilities
+2026-12-12T03:12:36Z,advanced-prompting-engine,0.10.0,Joshua,MIT,4944399,Universal prompt creation engine — MCP server with 12-axis philosophical manifold
+2026-12-12T03:14:38Z,yawn-slurm,0.1.0,The YAWN authors,Apache-2.0,162330,"An OpenAI-compatible gateway that starts LLM servers as Slurm jobs on request in the lowest place the site has, behind every other job."
+2026-12-12T03:16:05Z,palla,0.2.0,ay-mich,Apache-2.0,159513,"A batteries-included Python toolkit for detecting, transforming, masking, pseudonymizing, and auditing PII across data engineering workflows"
+2026-12-12T03:18:32Z,pycab-qt-nogpio,2.17.6,Dave Swindell <pytraininfo@gmail.com>,LGPL-3.0-only,1621139,Qt cab and layout controls for Lionel TMCC and Legacy trains

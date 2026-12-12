@@ -8,36 +8,32 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 02:21 UTC
+## Latest list — 2026-12-12 03:18 UTC
 
-New packages created between 2026-12-12 01:19 UTC and 2026-12-12 02:21 UTC.
+New packages created between 2026-12-12 02:21 UTC and 2026-12-12 03:18 UTC.
 
-[Full CSV](data/new-packages-2026-12-12T02-21-43-653029Z.csv)
+[Full CSV](data/new-packages-2026-12-12T03-18-42-250337Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-12-12 01:02:31 | [bormotograf-native](https://pypi.org/project/bormotograf-native/) | 0.9.1 | Maxim Butov | 848.0 kB | Нативный помощник bormotograf: то, что требует API операционной системы (звук в… |
-| 2026-12-12 01:21:14 | [aiopolaris-powerpac](https://pypi.org/project/aiopolaris-powerpac/) | 0.10.0 | apaperclip | 247.6 kB | Async client for Polaris PowerPAC library catalogs (checkouts & holds). Built f… |
-| 2026-12-12 01:31:27 | [bellroo](https://pypi.org/project/bellroo/) | 0.1.0 | Bellroo | 84.4 kB | The Bellroo API client. Standard library only. |
-| 2026-12-12 01:35:11 | [zerolabel-geo-mcp](https://pypi.org/project/zerolabel-geo-mcp/) | 1.0.0 | BACOI-Server | 99.9 kB | Free, keyless MCP server for AI-search (GEO) audits, Schema.org JSON-LD / llms.… |
-| 2026-12-12 01:41:40 | [durer](https://pypi.org/project/durer/) | 0.1.0 | David Engelmann | 162.6 kB | Proof-carrying, four-ring isolated recursive self-improvement engine for open-w… |
-| 2026-12-12 01:47:24 | [slopfilter](https://pypi.org/project/slopfilter/) | 0.1.0 | Utkarsh Sonawane | 99.4 kB | Deterministic, zero-LLM pull request and issue triage gate for open-source main… |
-| 2026-12-12 01:48:40 | [commandkev](https://pypi.org/project/commandkev/) | 0.2.1 | Kewton | 446.6 kB | Local-first System-1 signal sidecar for coding agents: reversible ~42ms context… |
-| 2026-12-12 01:50:27 | [revolta-encoder](https://pypi.org/project/revolta-encoder/) | 0.3.0 | Leon, 1Cat AI, vLLM Team | 11.3 MB | ReVolta: an NVIDIA Volta / V100 (SM70) inference engine based on 1Cat-vLLM and… |
-| 2026-12-12 01:51:31 | [revolta-mtmd-libs](https://pypi.org/project/revolta-mtmd-libs/) | 0.12931.0 |  | 10.9 MB |  |
-| 2026-12-12 01:52:01 | [anymessage-client](https://pypi.org/project/anymessage-client/) | 0.1.0 |  | 31.3 kB | Python client for the AnyMessage short-term and long-term email activation API |
-| 2026-12-12 01:52:03 | [hero-sms-client](https://pypi.org/project/hero-sms-client/) | 0.1.0 |  | 39.9 kB | Python client for the HeroSMS activation and rental API |
-| 2026-12-12 01:52:04 | [q2ip](https://pypi.org/project/q2ip/) | 0.1.0 |  | 32.5 kB | Python client for the q2ip.com Proxy & Reseller API |
-| 2026-12-12 01:58:29 | [quantgap-sdk](https://pypi.org/project/quantgap-sdk/) | 2.0.0 | adamgraymon <adamgraymon@user… | 28.0 kB | Zero-dependency Python SDK for QuantGap deterministic EIA energy, 18-ticker SEC… |
-| 2026-12-12 01:58:49 | [rectangle-tools-conccee](https://pypi.org/project/rectangle-tools-conccee/) | 1.0.0 | Conrad Cheong | 3.5 kB | A Python module for calculating rectangle areas |
-| 2026-12-12 02:05:56 | [wonderland-ratelimit-lite](https://pypi.org/project/wonderland-ratelimit-lite/) | 0.1.0 | Wonderland Developer Tools <w… | 11.2 kB | Tiny, dependency-free, in-memory rate limiter for Python (GCRA token bucket). |
-| 2026-12-12 02:06:54 | [supacsv](https://pypi.org/project/supacsv/) | 0.1.2 | Kash Nouroozi <hi@knrz.co> | 59.8 MB | The simplest, fastest RFC 4180 CSV/TSV parser and encoder for Python |
-| 2026-12-12 02:07:11 | [AFKline](https://pypi.org/project/AFKline/) | 0.1.0 |  | 29.8 kB | A lightweight Minecraft Java Edition connection keep-alive client |
-| 2026-12-12 02:09:39 | [wonderland-permissions-lite](https://pypi.org/project/wonderland-permissions-lite/) | 0.1.0 | Wonderland Developer Tools <w… | 10.3 kB | Deny-by-default roles and permissions (RBAC) defined in code, with wildcards an… |
-| 2026-12-12 02:10:06 | [wonderland-auth-lite](https://pypi.org/project/wonderland-auth-lite/) | 0.1.0 | Wonderland Developer Tools <w… | 10.2 kB | Safe password hashing (scrypt) and random tokens using only the Python standard… |
-| 2026-12-12 02:11:22 | [pybars-review](https://pypi.org/project/pybars-review/) | 0.1.0 | Feri Febria Laksana <feri.feb… | 96.8 kB | BARS (Bibliometric and Architectural Review: Systematic) — Run PRISMA 2020 bibl… |
-| 2026-12-12 02:13:56 | [aeris-ml](https://pypi.org/project/aeris-ml/) | 0.1.0 | Vico Aritonang, Aeris contrib… | 15.0 MB | Aeris: an autonomous, auditable data scientist. LLM agent on a typed, reproduci… |
-| 2026-12-12 02:14:48 | [wonderland-logverity-lite](https://pypi.org/project/wonderland-logverity-lite/) | 0.1.0 | Wonderland Developer Tools <w… | 11.1 kB | Append-only, hash-chained audit log in a JSON-lines file that detects edits, de… |
-| 2026-12-12 02:17:27 | [countroom](https://pypi.org/project/countroom/) | 0.1.0 | Ace <ace@countroom.org> | 60.6 kB | Official Python SDK for the Countroom cross-venue crypto arbitrage, perpetual f… |
-| 2026-12-12 02:19:28 | [chestertons-fence](https://pypi.org/project/chestertons-fence/) | 0.26.0 | Till El Harrar | 1.8 MB | reg: a per-repo registry of design decisions, fallbacks and assumptions, anchor… |
-| 2026-12-12 02:19:50 | [hypersqlite](https://pypi.org/project/hypersqlite/) | 0.0.0a0 | Geoffrey Lentner | 12.0 kB | SQLite with distributed hyper tables and automatic columnar transition for olde… |
+| 2026-12-12 02:21:40 | [supaxlsx](https://pypi.org/project/supaxlsx/) | 0.0.1 | Cyrus Nouroozi | 59.6 MB | Fast, zero-dependency, constant-memory ECMA-376 XLSX parser and encoder for Pyt… |
+| 2026-12-12 02:23:31 | [aether-apex](https://pypi.org/project/aether-apex/) | 3.0.0 | Mohamad Abou Daher | 32.8 kB | Sub-Millisecond CPU-Native Zero-Trust Cryptographic Entity-Provenance and MCP S… |
+| 2026-12-12 02:24:23 | [s3quirks](https://pypi.org/project/s3quirks/) | 0.1.0 | Nikhil Shreeshail Hugar | 91.8 kB | Configure boto3 correctly for S3-compatible providers and explain their errors. |
+| 2026-12-12 02:28:09 | [vyrin-code](https://pypi.org/project/vyrin-code/) | 0.1.1 | nexlyh <admin@nexlyh.com> | 56.9 kB | 终端里的开源 Agentic 编码助手：HTTPX 流式对话 + 工具调用循环 |
+| 2026-12-12 02:28:56 | [dialchief](https://pypi.org/project/dialchief/) | 0.0.1 | DialChief <hello@dialchief.co… | 2.6 kB | Your AI agents call you back. The phone layer for your agent team. |
+| 2026-12-12 02:32:02 | [loglayer](https://pypi.org/project/loglayer/) | 0.1.1 | qmjianda | 8.6 MB | High-performance local log analysis tool with a browser UI |
+| 2026-12-12 02:37:31 | [jubilee-ai](https://pypi.org/project/jubilee-ai/) | 1.0.0.post1 | Thaddeus Holston, Jubilee Con… | 893.4 kB | Jubilee: Unified Two-World Continual Learning Engine (D_audit -> D_serve) with… |
+| 2026-12-12 02:41:00 | [cosmology-sims](https://pypi.org/project/cosmology-sims/) | 2.1.1 | Elijah Cavan | 2.6 MB | Gravity and fields-on-gravity simulations on a laptop: particle mesh, scalar fi… |
+| 2026-12-12 02:41:40 | [intelligent-model-router](https://pypi.org/project/intelligent-model-router/) | 0.1.0 | Sherwin Vishesh Jathanna | 459.8 kB | Send each prompt to the model it needs: a small local model scores its type and… |
+| 2026-12-12 02:42:10 | [wowrouter](https://pypi.org/project/wowrouter/) | 0.1.0 | WowRouter contributors | 32.6 kB | Official Python SDK for the WowRouter hosted AI gateway |
+| 2026-12-12 02:43:02 | [pycab-qt](https://pypi.org/project/pycab-qt/) | 2.17.6 | Dave Swindell <pytraininfo@gm… | 37.3 MB | Qt cab and layout controls for Lionel TMCC and Legacy trains |
+| 2026-12-12 02:50:34 | [choicegraph](https://pypi.org/project/choicegraph/) | 0.0.1 |  | 2.7 kB | Discrete choice simulation framework for travel, land use and demographic model… |
+| 2026-12-12 03:00:58 | [hidroweb-wrapper](https://pypi.org/project/hidroweb-wrapper/) | 0.1.0 | Fabio Augusto Mazzarino | 32.8 kB | A lightweight synchronous Python wrapper for the ANA HidroWeb REST API. |
+| 2026-12-12 03:05:55 | [rectangle-area-calculator-jlpo](https://pypi.org/project/rectangle-area-calculator-jlpo/) | 0.1.1 | Jonatan Oliveira | 3.4 kB | A simple package to calculate the area of a rectangle |
+| 2026-12-12 03:06:25 | [daas-mcp](https://pypi.org/project/daas-mcp/) | 0.1.0 | softrr | 33.9 kB | MCP server for softrr public data API: Zhejiang bidding notices, housing prices… |
+| 2026-12-12 03:09:20 | [weirkey-server](https://pypi.org/project/weirkey-server/) | 0.1.0 | Worked Fine In Dev LLC | 113.4 kB | Weirkey control plane: request API, policy decisions, approvals, executors and… |
+| 2026-12-12 03:10:16 | [smartrecruit-ai](https://pypi.org/project/smartrecruit-ai/) | 2.2.0 | Cesar Rodriguez Pablos | 409.6 kB | Academic AI-powered recruitment analytics platform with MLOps and LLMOps capabi… |
+| 2026-12-12 03:12:36 | [advanced-prompting-engine](https://pypi.org/project/advanced-prompting-engine/) | 0.10.0 | Joshua | 4.9 MB | Universal prompt creation engine — MCP server with 12-axis philosophical manifo… |
+| 2026-12-12 03:14:38 | [yawn-slurm](https://pypi.org/project/yawn-slurm/) | 0.1.0 | The YAWN authors | 162.3 kB | An OpenAI-compatible gateway that starts LLM servers as Slurm jobs on request i… |
+| 2026-12-12 03:16:05 | [palla](https://pypi.org/project/palla/) | 0.2.0 | ay-mich | 159.5 kB | A batteries-included Python toolkit for detecting, transforming, masking, pseud… |
+| 2026-12-12 03:18:32 | [pycab-qt-nogpio](https://pypi.org/project/pycab-qt-nogpio/) | 2.17.6 | Dave Swindell <pytraininfo@gm… | 1.6 MB | Qt cab and layout controls for Lionel TMCC and Legacy trains |
