@@ -1,0 +1,37 @@
+created_at,package,version,author,license,size,summary
+2026-12-12T08:03:29Z,garminmcplocal,0.2.1,Lokranjan,Apache-2.0,77932,"Hardened, read-only MCP server for the official Garmin Connect Personal API (health, sleep, HRV, stress, Body Battery, and activities)"
+2026-12-12T08:23:53Z,azrico-markdown,0.1.1,Azrideus <gebraengineer@gmail.com>,MIT,380848,"PDF-to-Markdown conversion pipeline, deterministic Markdown fixers, and OCR comparison tools."
+2026-12-12T08:26:26Z,garminmcplocal,0.2.1,Lokranjan,Apache-2.0,77932,"Hardened, read-only MCP server for the official Garmin Connect Personal API (health, sleep, HRV, stress, Body Battery, and activities)"
+2026-12-12T08:30:35Z,guiro,0.1.0,insigmo,MIT,66062,"Read and drive any desktop GUI from Python tests, through guiro's local HTTP API"
+2026-12-12T08:33:52Z,kvbranch,0.2.0,,MIT,56909,"Fork, snapshot and roll back a local LLM's KV cache on Apple silicon (MLX)."
+2026-12-12T08:34:13Z,agent-board-cli,0.1.2,Anmol Gautam <anmolgautam2428@gmail.com>,Apache-2.0,1476173,Claude Code and Codex hand off tasks and review each other's code on your machine.
+2026-12-12T08:34:47Z,pehuen,0.0.0,sgyaqing,Apache-2.0,2040,"Pehuen: a high-performance serving engine for System One decision models, and its Python SDK"
+2026-12-12T08:35:42Z,osa-pyannote-diarization,0.1.0,,Apache-2.0,28082,pyannote Community-1 local speaker diarization engine extension for OpenSpeechAPI
+2026-12-12T08:41:37Z,barnardia,0.1.0,,Apache-2.0 AND Apache-2.0 WITH LLVM-exception AND BSD-2-Clause AND BSD-3-Clause AND CDLA-Permissive…,35603148,Train and run listwise and setwise rerankers
+2026-12-12T08:46:19Z,devflowctl,0.1.0,KeyFire,MIT,1267629,"CLI, MCP server and Python library for Jira, GitLab and Confluence workflows: declarative TOML profiles, dry-run by default with post-write verification, end-to-end task closure, CI inspection and se…"
+2026-12-12T08:47:32Z,tmolus,0.0.1,,MIT OR Apache-2.0,4507352,Meeting 音声の書き起こしと話者分離を評価する
+2026-12-12T08:49:50Z,ttp-arena,0.1.0,TTP Arena contributors,MIT,104349,"Open, verifiable arena for AI-discovered battery materials: multi-model ML screening, hash-committed predictions and Lean-checked claims on one GPU"
+2026-12-12T08:50:27Z,gtrends-scraper,1.0.0,Daniele Ballinari,MIT,43198,Scrape daily Google Trends data over long time periods
+2026-12-12T08:52:03Z,pulsedata-mcp,0.1.0,PulseData Labs <support@vulnpulse.asia>,MIT,19564,"Zero-key Python SDK, CLI & MCP Server for US CISA KEV CVEs, SEC Form 4 insider trades, FDA recalls, Federal Grants & OFAC sanctions."
+2026-12-12T08:53:36Z,sentiment-claim-audit,0.1.0,sentiment-claim-audit contributors,MIT,18130,Offline audit of documented polarity-processing claims against Python AST evidence
+2026-12-12T08:53:44Z,recommendation-claim-audit,0.1.0,,MIT License Copyright (c) 2026 recommendation-claim-audit contributors Permission is hereby granted…,17760,Offline static audit of documented claims against Python source
+2026-12-12T08:53:52Z,clustering-claim-audit,0.1.0,,MIT,15041,Offline audit of documented grouping capability against Python source
+2026-12-12T08:54:01Z,anomaly-detection-claim-audit,0.1.0,,MIT,16061,Offline audit of documented outlier-flagging capability against Python source
+2026-12-12T08:54:27Z,lapakapi,0.1.0,NVR Code,MIT,9354,"Klien resmi Lapak API: data referensi Indonesia (wilayah, kode pos, libur, jadwal sholat, KBLI, UMP, kurs, penduduk, dan lainnya)."
+2026-12-12T08:54:48Z,avua,0.3.1,avua,MIT,44653165,Self-contained .NET 8 runtime + Windows source-package runner + .deb packager for Termux
+2026-12-12T08:59:02Z,waraqa,0.1.0,iEasyBooks / Waraqa Contributors,Apache-2.0,344475,"Arabic OCR for modern and classical (turath) printed books: 24 MB CPU ONNX reader + PDF to EPUB, DOCX, Markdown, HTML and searchable PDF"
+2026-12-12T09:01:05Z,thuztra-checks,0.2.2,Thuztra <team@thuztra.com>,Apache-2.0,11881,Command for the thuztra overfitting checks: each check reported on its own.
+2026-12-12T09:01:46Z,test-neewer-protocol-mcp,1.3.6,NEEWER Protocol MCP,MIT,2124578,"Remote MCP server + website for NEEWER Home smart lamp BLE protocol knowledge, hardware identification, frame builder and runnable examples. The AI writes a control program and runs it on the user's…"
+2026-12-12T09:06:09Z,pymyporscheconnect,2.0.0,Jeremie Bartoli,MIT AND Apache-2.0,108563,Python library and CLI for communicating with Porsche Connect API (fork of CJNE/pyporscheconnectapi by Johan Isacsson).
+2026-12-12T09:11:08Z,ovos-skill-light-trails,0.1.0a1,emkay-voice,Apache-2.0,569861,"Light Trails: a light-bike game by voice - turn left and right in time, against one to three bots. It keeps on going. With pictures and music. Made for Emkay, works on any OpenVoiceOS."
+2026-12-12T09:11:09Z,ovos-skill-worm,0.1.0a1,emkay-voice,Apache-2.0,423962,"The Worm: a worm game by voice - steer a hungry worm to the apples, up, down, left and right. It keeps on crawling. With pictures and music. Made for Emkay, works on any OpenVoiceOS."
+2026-12-12T09:12:47Z,enqram,0.1.0,Enqram,MIT,155354,"Persistent, post-quantum encrypted memory for AI agents. SDK, CLI and MCP server for the Enqram memory API."
+2026-12-12T09:13:00Z,hyphos,0.1.7,,Apache-2.0,3487029,Typed Python bindings for Hyphos.
+2026-12-12T09:13:47Z,heyremote,0.1.0,Harsh Dabas,MIT,1007618,"Run allowlisted scripts on your PC from your phone, end-to-end encrypted. Also the phone remote for HeyAgent."
+2026-12-12T09:13:48Z,trainviewer,0.0.1,,Apache-2.0,778913,Compare local TensorBoard and Weights & Biases runs in your browser or VS Code.
+2026-12-12T09:14:58Z,bluechatbox-mls,0.1.1,,Apache-2.0 OR MIT,2300331,"BlueChatBox end-to-end encryption core (MLS, RFC 9420) for the Hermes plugin"
+2026-12-12T09:16:52Z,cuemesh-client,0.8.1,loonghao <hal.long@outlook.com>,MIT,54589,Zero-dependency Python client for the CueMesh HTTP API
+2026-12-12T09:18:19Z,nw-ticonstit,0.18.0,Shmuel Osovski,LGPL-3.0-only,1057880,Constitutive models and stress integrators for Taichi-based solvers
+2026-12-12T09:18:25Z,nw-tisolvers,0.3.0,Shmuel Osovski,LGPL-3.0-only,693235,Linear and nonlinear solvers on Taichi fields
+2026-12-12T09:18:39Z,aws-sec-agent,0.1.0,Mathias Gutehall,MIT,163554,"Local CLI that scans an AWS account for security findings, read-only"
+2026-12-12T09:18:48Z,nw-tiprpo,0.6.0,Shmuel Osovski,LGPL-3.0-only,260183,Preprocessing and postprocessing for voxel/mesh data in Taichi-based simulations
