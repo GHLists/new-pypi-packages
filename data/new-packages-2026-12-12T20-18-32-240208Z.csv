@@ -1,0 +1,27 @@
+created_at,package,version,author,license,size,summary
+2026-12-12T19:20:28Z,netbox-ping-ng,3.0.0,Christian Rose,Apache-2.0,352999,"NetBox Ping NG: ping, discover and monitor IP addresses in NetBox (maintained fork of netbox-ping)"
+2026-12-12T19:21:09Z,alter-sdk-figure,0.1.0,Alter Team,MIT,153605,Typed Figure operations through Alter
+2026-12-12T19:22:24Z,local-kernel-tuner,0.1.0,,MIT,82734,Benchmark and tune GPU kernels on your local hardware.
+2026-12-12T19:23:00Z,pixmeld,0.2.4,Teemu Arina,AGPL-3.0-only,3598703,"Self-hosted image processing API with AI background removal, portraits, logo cleanup and JSON recipes"
+2026-12-12T19:23:40Z,now-spinning,0.1.0,Tomer Aberbach <tomer@aberba.ch>,MIT AND Apache-2.0 AND CC-BY-3.0 AND CC-BY-4.0 AND OFL-1.1,2848819,"Your turntable, but it knows what it's spinning."
+2026-12-12T19:25:57Z,pypanelimport,2.0.0,The Economist <29724411+econcz@users.noreply.github.com>,MIT,134995,Import Time Series and Panel Data from Non-Trivial Spreadsheets and Text Files (rpanelimport and Stata's xtimportu)
+2026-12-12T19:27:44Z,faststream-cbv,0.1.0,Dimitry Churilov,MIT,43727,"Clean, typed class-based views and composable message filters for FastStream"
+2026-12-12T19:29:20Z,kitsune-framework,0.1.0,Anthony V,MIT,552007,"Kitsune (狐): a Laravel-inspired web framework for Python, with Eloquent-style models from Pyloquent."
+2026-12-12T19:29:27Z,kerneldoc,0.1.0,Abdur-Rafay-AR,"MIT License Copyright (c) 2026 Abdur-Rafay-AR Permission is hereby granted, free of charge, to any…",50507,"A VSCode-integrated, junior-dev-friendly Python/Jupyter environment compatibility checker"
+2026-12-12T19:29:34Z,img2cli,0.1.2,,,53995,Paste clipboard images (and mixed text + images) as quoted paths into any Windows CLI with a floating thumbnail preview
+2026-12-12T19:32:57Z,ai-stock-screener,0.1.1,,Apache-2.0,1251864,"AI stock screener for US equities: YAML factor strategies, optional LLM ranking, sector-diversified picks and T+N evaluation. Ships as a CLI, an MCP server and an agent skill."
+2026-12-12T19:33:07Z,tapioca-data-structs,0.1.1,tapiocaPENGUIN,,3525,Add your description here
+2026-12-12T19:35:37Z,seatrial-simulator,0.0.0,The SeaTrial team,Apache-2.0,1152,"SeaTrial, a space robotics simulator (name reserved; first release will be 0.1.0)"
+2026-12-12T19:35:38Z,lxml-wml,1.0.0,Antcating,,9377,Extension functions for lxml specifically for creating WML 1.x files.
+2026-12-12T19:36:14Z,dotkeep,0.1.0,,MIT,56923,"Keep a chezmoi repo in step with your machine, on macOS and Linux"
+2026-12-12T19:36:16Z,ABMEcoSim,0.3.0,Sergio Rivero <sergiolmrivero@gmail.com>,GPL-3.0-only,167066,"ABM engine for economic simulation in Python: models defined in JSON, agents and spaces in Python, observations written to parquet"
+2026-12-12T19:36:39Z,mathharness,1.0.0a4,Oliver Sick,MIT,1454032,A research blueprint that AI agents and a mathematician work on together: every statement checked before it counts.
+2026-12-12T19:37:11Z,upi-engine,0.1.0,UPI Contributors,Apache-2.0,229405,"Universal Pattern Intelligence (UPI) - Open-source infrastructure for discovering, representing, validating, exchanging, and reusing machine-discovered knowledge."
+2026-12-12T19:38:37Z,loops-cli,0.1.0,Outerloop AI <samlarson@pebbleml.com>,Apache-2.0,7524,Open-source runtime and CLI for executing multi-agent economic contracts and benchmarks.
+2026-12-12T19:42:46Z,spyc-uml,0.1.0,Avrie Pindell,MIT,12391,A cli tool written in python to generate PlantUML dependency graphs from C projects
+2026-12-12T19:47:14Z,vetoloom,0.1.2,,MIT,23938,"A refund tool your AI agent can't abuse: every refund checked against the order, your limits and your refund policy before money moves."
+2026-12-12T19:47:44Z,senc,0.1.0,"Shlok <resonance@nirvanatechnologies.in>, Resonance <resonance@nirvanatechnologies.in>",MIT,35379,"Password based file encryption with Argon2id and AES-256-GCM. Simple, strong and quantum resistant."
+2026-12-12T19:53:59Z,csv-doctor-toolkit,0.1.0,csv-doctor contributors,MIT,62142,Diagnose and safely clean messy CSV/Excel files from your terminal.
+2026-12-12T19:59:12Z,subshim-provider-yandex,0.1.0,Subshim Team <phxrus@users.noreply.github.com>,MIT,23290,Yandex Music provider for subshim
+2026-12-12T20:07:28Z,wortwechsel,0.0.1.dev0,Leif Markthaler,Apache-2.0,11023,wortwechsel - planned; this release only reserves the name.
+2026-12-12T20:14:19Z,bentham,0.1.0,Bentham contributors,Apache-2.0,473085,"Local, read-only dashboard for watching AI coding agents: tool calls, files, processes, connections, tokens, alerts."
