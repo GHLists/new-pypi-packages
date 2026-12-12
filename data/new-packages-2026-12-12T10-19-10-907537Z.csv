@@ -1,0 +1,47 @@
+created_at,package,version,author,license,size,summary
+2026-12-12T09:22:55Z,tabulaflow-slim,0.6.0,Megagon Labs,LicenseRef-Megagon-BSD-3-Clause-Attribution,9474640,"The TabulaFlow Python library and research toolkit, with optional extras"
+2026-12-12T09:26:55Z,seamdeck,0.1.0,,MIT,4010126,"Plugin deck for coding-agent harnesses: validate insight.json, generate schema"
+2026-12-12T09:28:58Z,coshift,0.1.0,Pratham Dube,MIT,511605,Conservative Python code analysis and optimization tool
+2026-12-12T09:29:39Z,zzp-trackyou,0.1.0,Zhipeng Zhang,MIT,85134,Lightweight manifest provenance and in-place incremental reuse for scientific Python workflows
+2026-12-12T09:32:12Z,velk,0.1.0,Velk,Apache-2.0,11651,Python library for the Velk AI gateway
+2026-12-12T09:32:48Z,nw-tidist,0.1.0,Shmuel Osovski,LGPL-3.0-only,214551,"Distributed-memory building blocks for Taichi solvers: transports, partitions, halo exchange"
+2026-12-12T09:33:19Z,nw-capabilities,0.2.1,Shmuel Osovski,LGPL-3.0-only,275059,Import-light capability contracts and version model for NumerixWeave providers and clients
+2026-12-12T09:33:37Z,nw-tifem,0.8.0,"Shmuel Osovski, Stylianos Tsopanidis, Ilya Slobodkin, Lev Misiuk",LGPL-3.0-only,1598892,Taichi-based finite element method framework for GPU-accelerated computational mechanics
+2026-12-12T09:36:17Z,skillabl8,0.1.0,,,83922,Run paired trials to find out which agent skills still help after a model upgrade.
+2026-12-12T09:38:28Z,ptb-postgres-persistence,0.1.0,,MIT,9236,PostgreSQL persistence backend for python-telegram-bot
+2026-12-12T09:39:38Z,scmopencore,0.1.0,RiskDataScience GmbH <riskdatascience@web.de>,"GNU AFFERO GENERAL PUBLIC LICENSE Version 3, 19 November 2007 Copyright (C) 2007 Free Software Foun…",1542964,"Supply chain planning in Python with demand forecasting, inventory optimization, order promising and carbon accounting"
+2026-12-12T09:40:16Z,platevision,0.1.0a1,,MIT,1374492,Experimental offline plate detection and OCR with ONNX Runtime
+2026-12-12T09:40:28Z,foreman-ai,0.3.1,,MIT,301491,"Personal engineering agents: standups, proactive alerts, tool-using assistant over git, GitHub, Jira, Obsidian and a browser, on a fallback LLM gateway."
+2026-12-12T09:40:36Z,nw-tifft,0.3.1,Shmuel Osovski,LGPL-3.0-only,1153557,Taichi-based FFT–Galerkin framework for GPU-accelerated micromechanics and homogenization
+2026-12-12T09:40:46Z,nw-tipf,0.1.3,Shmuel Osovski,LGPL-3.0-only,501402,"Multi-phase multi-species phase-field simulator on Taichi with explicit, IMEX, and implicit finite-difference strategies"
+2026-12-12T09:40:53Z,numerixweave-engine,0.1.0,Shmuel Osovski,LGPL-3.0-only,32594,"Install surface for NumerixWeave on NW_Engine, the NumerixWeave engine (a Taichi fork)"
+2026-12-12T09:43:27Z,tiresvote-mcp,0.1.0,WHEEL SIZE KZ LLP <info@wheel-size.com>,MIT,252975,MCP server for the TiresVote tire catalog and professional tire tests (Tires API)
+2026-12-12T09:44:36Z,agia,0.1.2,Médéric Hurier (Fmind),Apache-2.0,165427,AI Guardrail for Intelligent Agents built on Google Gemini Decision 1
+2026-12-12T09:45:02Z,songs,0.1.0,Andrius Laukavičius <dev@timefordev.com>,LGPLv3+,16554,Odoo Songs
+2026-12-12T09:46:11Z,any-gram,0.1.0,bojone,Apache License 2.0,57832183,Any-order Modified Kneser-Ney language models (orders 1..infinity)
+2026-12-12T09:46:41Z,proof-scaffold-native,0.0.15,,GPL-2.0-only,352636,Optional packed Rust proof checker for ProofScaffold
+2026-12-12T09:47:09Z,deepclaw-agent,0.1.0,Haozhe Xu,MIT,113082,A long-context agent built around a tree-shaped context manager.
+2026-12-12T09:49:22Z,kshstatinfo,0.8.1,Marton Nagy,MIT,19632387,Scraper package for KSH Statinfo (statinfo.ksh.hu): cube/member inventories and MDX query downloads as pandas DataFrames
+2026-12-12T09:49:39Z,m370-motor,0.1.0,XHFB <2285273839@qq.com>,MIT,90395,ZDT M370 FOC closed-loop DC geared motor control library (Serial TTL/RS485 & SocketCAN)
+2026-12-12T09:50:35Z,tool-once,0.1.0,Benyamine Mazouni,Apache-2.0,73406,"Zero-dependency idempotency guard, duplicate-loop breaker, and deterministic replay for LLM agent tool calls"
+2026-12-12T09:52:20Z,omega-inference,0.1.0,,Apache-2.0,12134,Reference exact-integer decision certificates and adaptive categorical sampling
+2026-12-12T09:53:06Z,swarmauri_tests_component,0.1.0.dev2,Jacob Stewart,Apache-2.0,34140,Pytest-generated conformance proofs for Swarmauri components.
+2026-12-12T09:54:28Z,superproxy,0.3.0,,MIT,52669,"Auth-injecting HTTP proxy for LLM, search, and cloud storage APIs: keys stay in the proxy, clients need none"
+2026-12-12T09:56:19Z,odoo-addon-l10n-mk-currency-rate-update,20.0.1.0.0.2,"Lambda IS, Odoo Community Association (OCA)",AGPL-3,49269,Update exchange rates from the National Bank of North Macedonia
+2026-12-12T09:56:30Z,wbb-bridge-mcp,0.1.0,,MIT,9324,WorkBuddy Bridge 指令板：灵光(大脑)与 WorkBuddy(四肢) 之间的直连 MCP 桥，指令下发、领取、回执、设备心跳
+2026-12-12T09:56:34Z,preprint-lint,0.1.1,Dmytro Kuzmenko,MIT,124295,Claim-to-code auditor for ML and robotics papers
+2026-12-12T09:57:21Z,svgtype,0.0.2,Thor Whalen,MIT,37500,"Theme and typeset self-contained SVG drawings: scoped light/dark style blocks with var(--token, #hex) colours, and text measured and wrapped in advance. Standard library only."
+2026-12-12T09:58:51Z,swarmauri_storage_floo,0.11.0,Jacob Stewart,Apache-2.0,17026,Floo managed file storage adapter for SwarmauriSDK
+2026-12-12T10:00:02Z,ghostpet,0.1.0,,MIT,23051,A tiny ghost that lives in your terminal and reacts to your coding.
+2026-12-12T10:05:08Z,xgamma,0.1.0,"""M. Yamen AL-Mohamad"" <yamenmohamad@tabrizu.ac.ir>",GPL-3.0-or-later,3264538,The Xgamma distribution and its generalisations (59 laws) with a scipy.stats interface
+2026-12-12T10:05:41Z,swarmauri_crypto_sodium,0.11.0.dev1,Jacob Stewart <jacob@swarmauri.com>,Apache-2.0,347035,Libsodium-backed crypto provider for Swarmauri
+2026-12-12T10:06:22Z,patronus-hp-wolf-for-ai,0.1.0,,MIT,32266,"Patronus guardrails for the agent firewall of HP Wolf for AI: personal data, secrets, prompt attacks, harmful content and shell commands, checked locally on the CPU"
+2026-12-12T10:07:18Z,patronus-haystack-moderation,0.1.0,Casdo Labs GmbH,MIT,14539,"Haystack routers and an Agent hook that keep toxic and harmful text out of chats with Patronus Ark Core, locally on the CPU"
+2026-12-12T10:07:30Z,prognosx-sdk,0.1.1,PrognosX,MIT,11850,"Official Python SDK for PrognosX (prognosx.com): Polymarket sports odds conversion (decimal, American, fractional) and taker-fee calculation."
+2026-12-12T10:07:53Z,fwdi-night,0.1.0,Alitrix Authors <alien-kms@mail.ru>,MIT,240926,"FWDI Night framework core: DI container, FastAPI/Gradio web application, MCP services, logging, broker and REST adapters"
+2026-12-12T10:07:59Z,swarmauri_agent_wimse,0.1.0,Jacob Stewart,Apache-2.0,35229,Run a WIMSE-authenticated research agent with a delegated file read tool.
+2026-12-12T10:08:43Z,pdis,1.0.2,,,21844,Personal Discord Cloud CLI
+2026-12-12T10:08:59Z,provenance-envelope,0.1.0,Huodou Cloud AIOS (火斗云智AIOS),Apache-2.0,16802,"Context Provenance Envelope: offline-verifiable source fingerprint, chained ledger and fail-closed sensitive gate for agent context delivery"
+2026-12-12T10:09:06Z,inspect-runseal,0.1.0,Brennan Zambo,,18340,Runseal sandbox provider for Inspect AI: every tool command runs as a sealed Runseal run and returns a verifiable AER-1 receipt.
+2026-12-12T10:09:11Z,langchain-runseal,0.1.0,Brennan Zambo,,21390,Runseal sandbox backend and Deep Agents Code provider for LangChain Deep Agents: every command runs as a sealed Runseal run and returns a verifiable AER-1 receipt.
+2026-12-12T10:18:28Z,patronus-haystack-privacy,0.1.0,Casdo Labs GmbH,MIT,18083,"Haystack components and an Agent hook that mask personal data and secrets with Patronus Ark Core, locally on the CPU"
