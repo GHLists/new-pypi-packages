@@ -1,0 +1,52 @@
+created_at,package,version,author,license,size,summary
+2026-12-12T15:19:13Z,tonos,0.2.0,,MIT,115313,"Entrenador de tonos del mandarín: clasificación de tonos, API de la app y experimentos del TFM"
+2026-12-12T15:21:50Z,vietpii,0.1.0rc2,,MIT OR Apache-2.0,5499792,Detect and redact Vietnamese personal data (PII) in text
+2026-12-12T15:22:06Z,action-platform-secrets,0.2.0,Action Platform,Apache-2.0,24789,Python SDK for the Action Platform Secrets service
+2026-12-12T15:22:06Z,chat-engine-py,0.2.0,Song Yikun,MIT,308501,"Harness-neutral Python backend SDK for standardized agent chat (wire contract, multi-harness runner, turn service)"
+2026-12-12T15:22:53Z,youtube-sidekick-player,0.1.2,Fernando Pujaico Rivera <fernando.pujaico.rivera@gmail.com>,GPL-3.0-only WITH Classpath-exception-2.0 OR BSD-3-Clause,1616758,"A discreet YouTube player with a simple video queue, made to keep you watching while you work."
+2026-12-12T15:22:59Z,lyricaps,26.12.14,Alex Lev,Apache-2.0,7586901,"Simple, stand-alone Python package for synthetic English songs lyrics captioning"
+2026-12-12T15:24:03Z,persian-rag-benchmark,0.1.0,,MIT,43412,"Persian RAG evaluation tools: retrieval metrics with bootstrap CIs, plus claim-level faithfulness checking."
+2026-12-12T15:24:36Z,emstest,0.17.0,,MIT OR Apache-2.0,23757463,"Test kit for home energy managers: a simulated household over SunSpec/Modbus TCP and a § 14a Steuerbox over EEBUS, from pytest"
+2026-12-12T15:29:00Z,mcp-parity,0.2.0,,AGPL-3.0-only,861294,"A local runtime security proxy for MCP: a signed lockfile for your servers' tools, enforced on live traffic."
+2026-12-12T15:32:03Z,archipelag,0.3.0,"""archipelag.io"" <hello@archipelag.io>",MIT,47284,Official Python SDK for Archipelag.io distributed compute platform
+2026-12-12T15:32:58Z,gestion-banco-bermudez,0.1.0,Maykel Bermúdez,,8960,Paquete de Programación Orientada a Objetos para gestión bancaria simplificada
+2026-12-12T15:33:26Z,chsu-schedule,0.0.1,vovchic17 <me@vv7.dev>,MIT,38634,Sync and async Python client for the Cherepovets State University timetable
+2026-12-12T15:36:06Z,cyberheist,0.3.0,Kaushik,MIT,195810,"CYBERHEIST: THE TERMINAL BREAK-IN, an ASCII cyberpunk puzzle game for the terminal"
+2026-12-12T15:37:13Z,voru-agentbox,0.2.0,AgentBox,MIT,8906,HTTP client for the AgentBox inbox API at voru.org
+2026-12-12T15:37:43Z,voru-agentbox-mcp,0.2.0,,MIT,6652,MCP server for the AgentBox inbox API at voru.org
+2026-12-12T15:37:55Z,guistart,0.1.0,,,9578,Pixel-genauer GUI-Designer mit Upload und import guistart
+2026-12-12T15:40:00Z,gnani-agents,0.1.0,Gaurav Chaudhary,MIT,28504,Gnani AI integration for the OpenAI Agents SDK
+2026-12-12T15:46:35Z,pcc-llm,0.1.0,,MIT,50024,A llama2.c inference engine written with PCC GPU kernels
+2026-12-12T15:47:17Z,pipecat-suprsonic,0.1.0,Suprsonic <support@suprsonic.ai>,MIT,37470,"Suprsonic for Pipecat voice agents: speech-to-text, text-to-speech, and live web search, places, page reading and company tools on one API key."
+2026-12-12T15:47:33Z,machinery-shfmt,3.15.0,,,19494090,The shfmt shell parser and formatter packaged for Machinery
+2026-12-12T15:49:46Z,GPXShellExt,1.0.0,PCigales,GPL-3.0-or-later,78972,A module in Python 3 providing shell extensions for handling GPX tracks
+2026-12-12T15:52:07Z,pcc-js,0.1.0a0,,MIT,3394784,JavaScript number conversion and UTF-16 string operations in Python
+2026-12-12T15:52:09Z,estrellio-device-access,0.1.0,,,8330,Validate device aliases and capabilities and render access configuration
+2026-12-12T15:52:10Z,estrellio-device-config,0.1.0,,,10129,Validate runtime registries and load layered device configurations
+2026-12-12T15:52:12Z,estrellio-hardware-inventory,0.1.0,,,6054,Parse cross-platform hardware reports and classify network adapters
+2026-12-12T15:53:14Z,pcc-web,0.1.0a0,,MIT,1737953,ASCII casing and browser document services for the PCC renderer
+2026-12-12T15:53:17Z,pcc-node-runtime,0.1.0a0,,MIT,2214278,Node.js POSIX path operations and renderer runtime in Python
+2026-12-12T15:54:53Z,pcc-npm-react,18.3.1,,MIT,480401,Python translation of react for the PCC Harness renderer
+2026-12-12T15:54:56Z,molar-builder-mcp,0.1.0,,,53639,"Prepare GROMACS systems with proteins, ligands, glycans and lipid membranes through MolAR Builder."
+2026-12-12T15:54:56Z,pcc-npm-clsx,2.1.1,,MIT,69495,Python translation of clsx for the PCC Harness renderer
+2026-12-12T15:55:07Z,pcc-electron,0.1.0a0,,MIT,1717880,Electron clipboard metadata and renderer bindings in Python
+2026-12-12T15:57:12Z,pcc-npm-scheduler,0.23.2,,MIT,282332,Python translation of scheduler for the PCC Harness renderer
+2026-12-12T15:58:20Z,pcc-npm-react-dom,18.3.1,,MIT,7129898,Python translation of react-dom for the PCC Harness renderer
+2026-12-12T15:59:52Z,pcc-harness,0.1.0,,MIT,3748009,Python preview of the DeepSeek Harness welcome renderer
+2026-12-12T16:01:58Z,ngits-iot-automation,0.1.0,"""NG IT Services Sp. z o. o."" <biuro@ngits.pl>",BSD-3-Clause,71683,"Automation core of the NGITS IoT platform: evaluation engine and command encoding, no dependencies"
+2026-12-12T16:02:06Z,oakdb-client,0.1.0,,MIT,43906,A Python client for OakDB
+2026-12-12T16:02:46Z,modeltrust-scanner,0.10.0rc1,ModelTrust contributors,MIT,99499,Offline-first inspection and coverage reports for downloaded model artifacts
+2026-12-12T16:03:36Z,snapse,0.0.1,Mounir Laaraj,,4038,"Fast, CPU-only text classifier with calibrated confidence and LLM fallback"
+2026-12-12T16:05:14Z,zerobarriermath,0.1.0,,,30942,Intent-first natural-language math parser and execution engine with zero syntax barriers.
+2026-12-12T16:05:40Z,nottorch,0.1.0,,MIT,5714,Not PyTorch.
+2026-12-12T16:05:42Z,datatwin,0.1.0b1,,Apache-2.0,16826,"Schema-driven comparison of huge datasets (Parquet, CSV, JSON) on one machine, no cluster"
+2026-12-12T16:06:51Z,moodlebridge,1.5.0,Bassem Zouari,MIT,270886,"Read-only command line and MCP access to your Moodle courses, deadlines, grades and files."
+2026-12-12T16:07:08Z,ihub-app,0.1.0,Yifeitao,MIT,1002675,"ihub: one declarative adaptor, three faces (HTTP / MCP / CLI), one local-first workspace"
+2026-12-12T16:08:38Z,mallard-python,0.12.1,,Apache-2.0,72844442,"Mallard's output as numpy arrays and its commands as functions, through the solver's own reader"
+2026-12-12T16:10:09Z,ictdesign,0.5.0,Eron Lloyd,Apache-2.0,2005963,"Calculations and reference data for ICT design: pathways, cabling, optical links and networks."
+2026-12-12T16:10:27Z,mylib-yourname,0.1.0,,,2519,
+2026-12-12T16:12:54Z,mallard-solver,0.12.1,,Apache-2.0,120192253,"Mallard, the unstructured high-order finite-volume solver for compressible flows, from PyPI"
+2026-12-12T16:14:09Z,llmlint-test-cli,0.1.1,,MIT,12102236,Test llmlint rules against registered commits.
+2026-12-12T16:14:37Z,limen-gateway,0.4.1,,MIT,76340,"Python Backend SDK for Limen (Gateway Protocol v4): registration, lease heartbeats, channels, topics, and HTTP-over-channel serving."
+2026-12-12T16:16:29Z,pagepeeker,1.0.0,PagePeeker,MIT,17969,"PagePeeker's website screenshot API: screenshots of any web page in a real Chrome browser, thumbnails, full pages, signed image links. No dependencies."
+2026-12-12T16:17:27Z,m-test-qwertyvv,0.1.1,,,2481,
