@@ -1,12 +1,20 @@
 {
   "list": {
-    "count": 36,
-    "from": "2026-12-11T23:18:33.85197Z",
-    "path": "data/new-packages-2026-12-12T00-19-35-308138Z.csv",
-    "to": "2026-12-12T00:19:35.308138Z"
+    "count": 44,
+    "from": "2026-12-12T00:19:35.308138Z",
+    "path": "data/new-packages-2026-12-12T01-19-48-965394Z.csv",
+    "to": "2026-12-12T01:19:48.965394Z"
   },
-  "pending": [],
-  "serial": 44971190,
+  "pending": [
+    {
+      "attempts": 1,
+      "created_at": "2026-12-12T01:02:31Z",
+      "package": "bormotograf-native",
+      "since": "2026-12-12T00:19:35.308138Z",
+      "version": null
+    }
+  ],
+  "serial": 44973015,
   "source_truncated": false,
-  "window": "2026-12-12T00:19:35.308138Z"
+  "window": "2026-12-12T01:19:48.965394Z"
 }

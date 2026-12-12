@@ -1,0 +1,45 @@
+created_at,package,version,author,license,size,summary
+2026-12-12T00:20:41Z,ghosthand,0.3.0,Wasim Vorvoi,"MIT License Copyright (c) 2026 Wasim Vorvoi Permission is hereby granted, free of charge, to any pe…",160222,"An MCP server for controlling a desktop - screenshot, mouse and keyboard. Windows; macOS and Linux experimental."
+2026-12-12T00:21:11Z,sublay,0.1.0,WillyJL,GPL-3.0-or-later,276544,"Live and offline subtitles and translation of audio, video and images, fully local"
+2026-12-12T00:22:55Z,csf-verify,1.0.0,Henrique Bernardino Bianco,Apache-2.0,1908286,"Check AI-generated NIST CSF 2.0 analyses with checks derived from NIST SP 1353's use cases, the CSF 2.0 Core and your own records."
+2026-12-12T00:28:52Z,arc56-generated-algon-18cb1b6a,1.1.2026121200,AlgoNode,,5374,Generated ARC-56 Algorand smart-contract clients for AlgoNode/nup-run-site.
+2026-12-12T00:30:04Z,flutics,1.9.1,,Elastic-2.0,84574627,Flutics command-line interface
+2026-12-12T00:30:16Z,flutics-server,1.9.1,,Elastic-2.0,131659247,Flutics server
+2026-12-12T00:30:40Z,skywise,0.1.0a1,Amol Venkataraman,Apache-2.0 OR MIT,6359814,"Offline astronomy from a small data pack: where the Sun, Moon and planets are, when they rise and set, moon phases, seasons, eclipses and other sky events, and calendar instants, 1950-2100."
+2026-12-12T00:31:26Z,gouxuan,0.1.0,元极恒一 (tanbopiao),MIT,30011,"钩玄 gouxuan — 任意文件转干净 Markdown 的纯标准库单文件转换器（MCP stdio）。Any file to clean Markdown, zero-dependency single file."
+2026-12-12T00:31:33Z,phontrol,0.3.0,Phontrol Contributors,Apache-2.0,644925,"Unattended, context-efficient Android phone control CLI for AI agents, game testing, and automation."
+2026-12-12T00:32:00Z,phlo-catalog-plugin,0.2.0,Phlo Team <team@phlo.dev>,Apache-2.0,31384,"phlo-catalog service wiring, hook consumer, ADR 0072 schema, and CLI for Phlo"
+2026-12-12T00:37:05Z,arc56-generated-osmnd-1b3ee7e9,1.2.2026072010,osmndotdev,,20905,Generated ARC-56 Algorand smart-contract clients for osmndotdev/AlgorandPollsDapp.
+2026-12-12T00:37:33Z,gabe,0.0.1,,,1523,Hello!
+2026-12-12T00:38:09Z,arc56-generated-p2art-794b1e64,1.2.2026072010,p2arthur,,15149,Generated ARC-56 Algorand smart-contract clients for p2arthur/governance_test.
+2026-12-12T00:38:47Z,arctree,0.1.0,Prevalex,MIT,277198,Directory-tree backups and ZIP/RAR/7z repacking with native archivers
+2026-12-12T00:39:12Z,arc56-generated-p2art-cc80e1da,1.2.2026072010,p2arthur,,47714,Generated ARC-56 Algorand smart-contract clients for p2arthur/kingdom-dapp-contracts.
+2026-12-12T00:40:34Z,venice,0.0.0,Nikita Berger,Apache-2.0,2126,Placeholder. Venice will run the open models ViennaV1 (speech) and LilleV1 (text).
+2026-12-12T00:43:18Z,ufca-ik,0.1.0,"Weiwei Wan, Kensuke Harada",MIT,1721267,"All inverse kinematics solutions of any 6R manipulator: unified, fast, and complete algebraic inverse kinematics"
+2026-12-12T00:44:41Z,fast-dockq,0.1.1,fast-dockq contributors,MIT,5470695,"Fast Rust + PyO3 implementation of DockQ v2 with multimer chain mapping, small-molecule support, and parallel batch scoring"
+2026-12-12T00:45:02Z,rmfloppyemulator-comms,0.1.1,Daniel Jameson,GPL-3.0-or-later,52084,"Plays the device on the aux port of RMFloppyEmulator, the RML 480Z disc unit replacement: a viewdata host and gateway, a terminal, a printer"
+2026-12-12T00:49:58Z,hermes-strava-mcp,0.1.0,strava-mcp contributors,MIT,33102,"Standalone MCP server exposing Strava athlete data as LLM-friendly, read-only tools"
+2026-12-12T00:52:42Z,aws_sdk_iam_toolbox,0.0.0,,Apache-2.0,2007,Placeholder reserving the aws_sdk_iam_toolbox name. Not yet functional.
+2026-12-12T00:53:00Z,aws_sdk_resiliencehubv2,0.0.0,,Apache-2.0,2040,Placeholder reserving the aws_sdk_resiliencehubv2 name. Not yet functional.
+2026-12-12T00:53:16Z,aws_sdk_sagemakerjobruntime,0.0.0,,Apache-2.0,2082,Placeholder reserving the aws_sdk_sagemakerjobruntime name. Not yet functional.
+2026-12-12T00:53:27Z,aws_sdk_wickr,0.0.0,,Apache-2.0,1939,Placeholder reserving the aws_sdk_wickr name. Not yet functional.
+2026-12-12T00:54:32Z,city-map-overlay,0.1.0,p1naki,MIT,34625,Compare cities at the same ground scale using editable SVG overlays.
+2026-12-12T00:56:37Z,aws_sdk_account_access_runtime,0.0.0,,Apache-2.0,2117,Placeholder reserving the aws_sdk_account_access_runtime name. Not yet functional.
+2026-12-12T00:56:52Z,aws_sdk_payments,0.0.0,,Apache-2.0,1969,Placeholder reserving the aws_sdk_payments name. Not yet functional.
+2026-12-12T00:57:07Z,aws_sdk_network_security_manager,0.0.0,,Apache-2.0,2143,Placeholder reserving the aws_sdk_network_security_manager name. Not yet functional.
+2026-12-12T00:57:34Z,aws_sdk_sagemakertrainingsessionruntime,0.0.0,,Apache-2.0,2245,Placeholder reserving the aws_sdk_sagemakertrainingsessionruntime name. Not yet functional.
+2026-12-12T01:00:54Z,aws_sdk_abuse_signal,0.0.0,,Apache-2.0,2161,Placeholder reserving the aws_sdk_abuse_signal name. Not yet functional.
+2026-12-12T01:01:07Z,aws_sdk_sagemaker_inference_router_runtime,0.0.0,,Apache-2.0,2432,Placeholder reserving the aws_sdk_sagemaker_inference_router_runtime name. Not yet functional.
+2026-12-12T01:01:20Z,aws_sdk_partnercentral_marketing,0.0.0,,Apache-2.0,2270,Placeholder reserving the aws_sdk_partnercentral_marketing name. Not yet functional.
+2026-12-12T01:01:31Z,aws_sdk_agent_discovery,0.0.0,,Apache-2.0,2190,Placeholder reserving the aws_sdk_agent_discovery name. Not yet functional.
+2026-12-12T01:01:54Z,aws_sdk_apiportal,0.0.0,,Apache-2.0,1979,Placeholder reserving the aws_sdk_apiportal name. Not yet functional.
+2026-12-12T01:02:06Z,aws_sdk_opensearchmemory,0.0.0,,Apache-2.0,2051,Placeholder reserving the aws_sdk_opensearchmemory name. Not yet functional.
+2026-12-12T01:02:15Z,aws_sdk_connectscheduling,0.0.0,,Apache-2.0,2058,Placeholder reserving the aws_sdk_connectscheduling name. Not yet functional.
+2026-12-12T01:02:32Z,aws_sdk_sagemaker_gateway_runtime,0.0.0,,Apache-2.0,2151,Placeholder reserving the aws_sdk_sagemaker_gateway_runtime name. Not yet functional.
+2026-12-12T01:03:42Z,aws_sdk_elb_proxy,0.0.0,,Apache-2.0,1995,Placeholder reserving the aws_sdk_elb_proxy name. Not yet functional.
+2026-12-12T01:03:53Z,aws_sdk_appmonetization,0.0.0,,Apache-2.0,2051,Placeholder reserving the aws_sdk_appmonetization name. Not yet functional.
+2026-12-12T01:04:02Z,aws_sdk_credentialbroker_control,0.0.0,,Apache-2.0,2148,Placeholder reserving the aws_sdk_credentialbroker_control name. Not yet functional.
+2026-12-12T01:04:17Z,aws_sdk_backup_external,0.0.0,,Apache-2.0,2057,Placeholder reserving the aws_sdk_backup_external name. Not yet functional.
+2026-12-12T01:07:35Z,repo2doc,0.1.0,,MIT,44842,"Convert a whole repository (directory, zip or GitHub URL) into Markdown or LaTeX that AI assistants can read: structure first, then every file."
+2026-12-12T01:17:28Z,passledger,0.1.1,Kevin Veen-Birkenbach <kevin@veen.world>,MIT,95927,"Run only the test files whose inputs changed since they last passed, in any language."
+2026-12-12T01:18:26Z,socialfetch,0.1.0,Social Freak Ltd <support@socialfetch.dev>,MIT,34531,"Official Python SDK for Social Fetch — one unified API for 87 social media & web platforms (TikTok, Instagram, YouTube, X/Twitter, Reddit, LinkedIn) with 1,114 live operations, transcripts, and hoste…"
