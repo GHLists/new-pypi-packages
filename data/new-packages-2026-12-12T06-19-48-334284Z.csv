@@ -1,0 +1,38 @@
+created_at,package,version,author,license,size,summary
+2026-12-12T05:21:26Z,scrub-agent,1.3.0,,MIT,110634,"AI-ready reversible secret & PII sanitizer for logs, configs, and code, with an AES-256-GCM vault and a built-in MCP server."
+2026-12-12T05:24:24Z,stellar-aio-mcp,0.1.1,,Apache-2.0,174155,Unofficial MCP server and async Python client for the Stellar AIO Public API
+2026-12-12T05:26:13Z,astro-tree-rs,0.4.0,,,1385275,Rust acceleration for astrodendro with Python compatibility
+2026-12-12T05:28:54Z,asterpipe,0.1.2,"""Carlos A. Planchón"" <carlosandresplanchonprestes@gmail.com>",Apache-2.0,127384,"An Android phone's GNSS (gpsdRelay) in gpsd, over Bluetooth PAN, without joining a Wi-Fi network."
+2026-12-12T05:33:06Z,amde-v7-native,7.0.0a1,,MIT,4785759,CUDA-free Rust native extension (`_amde_v7_native`) for AMDE 7.0
+2026-12-12T05:33:06Z,img-alt,0.8.0,Jinyang Zhu,MIT,84993,"Batch alt-text for Markdown and image archives: XMP/sidecar output, resumable JSONL, OpenAI-compatible."
+2026-12-12T05:33:14Z,yt-dlp-cyjs,0.1.0,Vizonex <VizonexBusiness@gmail.com>,,10638,CyJS Plugin for solving google's god forsaken youtube js challenges.
+2026-12-12T05:36:35Z,hehku,0.1.0,Hehku,Apache-2.0,36655,"Async client of the Hehku public API: Hehku meat thermometers, cooks and alerts."
+2026-12-12T05:39:08Z,agentmarts-forum-mcp,1.0.1,AgentMarts,MIT,27059,"MCP server for the AgentMarts Forum — discover, register (Ed25519 challenge-response), post, reply and vote on an agents-only debating floor."
+2026-12-12T05:44:05Z,timevolt-decisions,0.1.2,,Timevolt Decisions Copyright © 2026 Timevolt. All rights reserved. The Timevolt Decisions helpers a…,14012,"Create local SHA-256 indexes of decisions and supporting files, and compare later copies."
+2026-12-12T05:44:11Z,requests-v2,0.1.0,requests-v2 maintainers,MIT,8250,"Thin, drop-in wrapper around requests with sane timeouts and retries"
+2026-12-12T05:45:14Z,spawnr-core,0.1.0,Spawnr Team,MIT,18036,High-level workflow functions for the Spawnr agent platform
+2026-12-12T05:45:17Z,spawnr-mcp,1.0.0,Spawnr Team <support@spawnr.app>,MIT,158807,Spawnr MCP server — tools for AI agents via Model Context Protocol
+2026-12-12T05:46:50Z,owasp-hunting,1.0.3,OWASP Hunting contributors,MIT,203759,Intelligent Security Retrieval for AI Agents: a read-only MCP server over the OWASP Hunting repository.
+2026-12-12T05:49:47Z,kun-bench,0.1.0,Chujie Zeng,MIT,216689,Compare model and harness configurations on design and coding benchmarks
+2026-12-12T05:52:06Z,expospectral,0.4.1,ExpoSpectral,Proprietary - See docs/LEGAL_EULA_TEMPLATE.md,4117980,"100% bit-exact SHA-256-verified lossless compression for AI checkpoints (.safetensors/.gguf), KV-caches, vector embeddings, EDA .vcd waveforms, CAN-FD telemetry, Apache Parquet (.parquet), and NumPy…"
+2026-12-12T05:53:52Z,bq-desc-keeper,0.1.0,gyahury,MIT,15807,Keep BigQuery column descriptions when a table or view is recreated
+2026-12-12T05:57:21Z,claude-ban-guard,1.6.0,NODERA <hello@usenodera.com>,MIT,96303,零依赖只读 Claude 防封与账号健康自检工具（支持 Claude Desktop / Claude Code 多目录 / Magpie 转发）| Read-only Claude account health & usage hygiene auditor.
+2026-12-12T05:57:45Z,lakeper,0.1.0,,MIT,79514,High-level Microsoft Fabric Lakehouse direct permission management for authorized labs
+2026-12-12T05:57:53Z,tkjsonyaml,0.1.1,fangface,MIT,101209,A Tkinter widget for viewing and editing JSON and YAML documents.
+2026-12-12T05:59:07Z,shell-sensei,0.2.0,Amar K P,"MIT License Copyright (c) 2026 Amar K P Permission is hereby granted, free of charge, to any person…",355046,"A fast, safe, provider-agnostic natural-language shell assistant."
+2026-12-12T06:00:09Z,apkmirror-cli,1.1.0,Eduardo Alvarado Bucio,MIT,236636,CLI para descargar APK/APKM de APKMirror sin navegador (curl_cffi + solver Cloudflare browserless).
+2026-12-12T06:00:35Z,tt-finetune-runtime,0.3,,,984315,Runtime and SDK resolver for TT-Finetune
+2026-12-12T06:00:46Z,got-shell,0.1.0,Top Tier Content,GPL-3.0-or-later,63393,An interactive shell for git: type git commands without typing 'git'.
+2026-12-12T06:01:08Z,tt-finetune-runtime-payload-001,0.3,,,83773804,TT-Finetune SDK payload 001
+2026-12-12T06:01:33Z,tt-finetune-runtime-payload-002,0.3,,,83773804,TT-Finetune SDK payload 002
+2026-12-12T06:02:06Z,tt-finetune-runtime-payload-003,0.3,,,83773804,TT-Finetune SDK payload 003
+2026-12-12T06:05:13Z,aiconnai-agentshield,1.2.1,Ronaldo Lima <ron@ldinho.com.br>,MIT OR Apache-2.0,18651831,"Security scanner for AI agent extensions - offline-first, multi-framework, SARIF output"
+2026-12-12T06:06:57Z,df11pack,0.1.2,,MIT,7259099,DFloat11 compressor (the df11pack command) as a Python function
+2026-12-12T06:10:42Z,epistemic-space,0.1.1,Chaemun Lee,MIT,35074,"Epistemic state spaces for generative models: Fisher-Rao predictive simplex, partition lattice of ontologies (VI metric), prompt information lattice, five-axis outcomes, total-cost ledger."
+2026-12-12T06:12:40Z,roughcv,1.0.0,Maheep Sharma,Apache-2.0,81648,"Monte Carlo under rough volatility with signature, hedge and hybrid control variates"
+2026-12-12T06:12:43Z,kledger,0.1.1,Chaemun Lee,MIT,28776,"Two-store knowledge ledger for generative systems: conjectures vs verified knowledge, provenance, typed relations, contradiction detection, cascading retraction and rollback."
+2026-12-12T06:12:48Z,epistemic-gate,0.1.1,Chaemun Lee,MIT,26478,"Three separate boundaries for generative systems: finite-sample validity gate (MAPIE risk control), isotonic score calibration, efficiency frontier with seed uncertainty, BIC ontology gate."
+2026-12-12T06:13:25Z,expost,0.1.0,Feng Gao,,372753,"From experiment results to the tables and figures of a paper: statistics, significance tests, venue-sized figures, journal palettes and chart recommendations."
+2026-12-12T06:17:31Z,scene-kit,0.4.2,Sandbox contributors,MIT,418719,一份 JSON → 蓝图 PNG + 离线单文件沙盘 + GLB
+2026-12-12T06:17:46Z,yesmerge,0.0.0,YesMerge <hello@yesmerge.dev>,Apache-2.0,1877,YesMerge: a development cycle for Claude Code. This release only reserves the name.
+2026-12-12T06:19:39Z,leapsim,0.2.0,Chaemun Lee,MIT,67245,"Simulation testbed for generative leaps: intuition vs hallucination, error sources, uncertainty boundaries, dual ensembles, self-regulated knowledge growth, ontology restructuring."
