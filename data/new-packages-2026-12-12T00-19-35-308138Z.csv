@@ -1,0 +1,37 @@
+created_at,package,version,author,license,size,summary
+2026-12-11T23:18:46Z,nightskill,0.1.0,Melih Ünsal,Apache-2.0,409418,"Your agents learn any app overnight, while you sleep: verified Agent Skills and MCP servers for any desktop or web app."
+2026-12-11T23:20:41Z,gitlab-token-rotator,0.3.0,Juanje Ojeda,MIT,389033,"Inventory the access tokens of your GitLab projects, find the CI/CD variables that hold them, and rotate them all with one command"
+2026-12-11T23:24:50Z,mc-designsystem,1.0.0,Gui Reis <gui.sreis25@gmail.com>,CC-BY-NC-4.0,111069,Design system of the Maria Cacau app: PyQt6 components.
+2026-12-11T23:25:16Z,cabriolet,0.1.0,,MIT OR Apache-2.0,33816,Microsoft CAB reader (none/MSZIP/LZX/Quantum) backed by the Rust cabriolet engine
+2026-12-11T23:25:38Z,neve-rs,0.1.0,,MIT,3515575,Fast Rust decoder for Névé ERA5 month packs (Python bindings to neve-decode)
+2026-12-11T23:26:30Z,excavate-rs,0.1.0,,MIT OR Apache-2.0,528634,Single-level nested-archive extraction (zip/tar/gzip/xz/cpio/rpm/xar/OLE/CAB/7z) backed by the Rust excavate engine
+2026-12-11T23:27:31Z,canyon-eclips-ble,0.2.0,Stefan Agner,MIT,21326,Unofficial Bluetooth LE client for the Canyon ECLIPS bike light and power system
+2026-12-11T23:31:49Z,flask-db-datafaker,1.0.0,Matias Bustos Lagos,MIT,155944,Local web tool that connects to your development database and fills its tables with realistic fake data.
+2026-12-11T23:32:04Z,docs-merge,0.1.0,pascalalm <contact@pascalalm.fr>,BSD-3-Clause,72317,"One documentation site from that of a project, of its packages and of loose documents, built by ProperDocs: each documentation keeps its own folder, menu and included files."
+2026-12-11T23:33:06Z,portos,0.1.0,Port OS,Apache-2.0,1338339,"Port OS API client: generated models and operations, capability message builders, sync and async clients."
+2026-12-11T23:33:31Z,docs-screenshots,0.1.0,pascalalm <contact@pascalalm.fr>,BSD-3-Clause,54988,"The screenshots that a documentation declares, taken on a demo of the Django site with Playwright, and checked against the pages that cite them."
+2026-12-11T23:37:09Z,CREvaluator,0.1.0,Sefika Efeoglu <sefikaefeoglu@gmail.com>,MIT,30959,Metrics for evaluating continual-learning experiments
+2026-12-11T23:37:11Z,climclusterpy-base,1.0.0,Jamir Priesner <jamir.priesner@pik-potsdam.de>,MIT,1017091,"Ecologically-informed clustering of gridded climate and static-field inputs for reduced model grids (any vegetation or land-surface model), with grid reconstruction."
+2026-12-11T23:37:34Z,climclusterpy,1.0.0,Jamir Priesner <jamir.priesner@pik-potsdam.de>,MIT,5591,"Ecologically-informed clustering of gridded climate and static-field inputs for reduced model grids, with grid reconstruction (full install: includes PyTorch, GeoPandas and Cartopy)."
+2026-12-11T23:37:44Z,browl,0.2.0a2,Jeffrey C. Lerman,Apache-2.0,844626,"Host an OWL ontology as a browsable website, with a page for every entity at a URL implied by its IRI."
+2026-12-11T23:41:16Z,pyggy-gui,0.0.1,Vincent Girès <vincent.gires@gmail.com>,GPL-3.0-or-later,129916,Lightweight 100% Python immediate-mode UI library built on Pyglet 2.x
+2026-12-11T23:41:25Z,beam-remote,0.1.0,Paul Fultz II,,77907,Work on remote hosts with your local editor
+2026-12-11T23:42:33Z,solvezilla,1.0.13,,,508441569,"Exact-certified LP, MIP, conic, and smooth NLP/MINLP optimization solver"
+2026-12-11T23:43:23Z,ovos-calendar-plugin-homeassistant,0.1.0a1,emkay-voice,Apache-2.0,30018,"Home Assistant's calendars and to-do lists for ovos-PHAL-plugin-calendar - and with them Google, CalDAV, Microsoft 365, Todoist, Bring! and more - with the login the device already has. Made for Emka…"
+2026-12-11T23:43:38Z,ovos-calendar-plugin-caldav,0.1.0a1,emkay-voice,Apache-2.0,25361,"CalDAV calendars and task lists for ovos-PHAL-plugin-calendar: Nextcloud, iCloud, Fastmail, Radicale and more, straight from the server - read and write. Made for Emkay."
+2026-12-11T23:44:54Z,http-security-test,0.1.0,Mario Vilas <mvilas@gmail.com>,GPL-3.0-or-later,341693,HTTP security header analysis
+2026-12-11T23:53:15Z,hegemony-inventory-jira,0.9.0,,AGPL-3.0-or-later,102291,Jira Assets inventory provider plugin for Hegemony
+2026-12-11T23:56:14Z,python-minifier-experimental,3.4.0,Daniel Flook <daniel@flook.org>,MIT,182780,Experimental performance-optimised fork of python-minifier that transforms Python source code into its most compact representation
+2026-12-11T23:58:56Z,mdapy-rocm6,2.3.0rc1,Yongchao Wu <934313174@qq.com>,MPL-2.0,13747195,"The GPU part of MDAPY for AMD GPUs, with ROCm 6"
+2026-12-11T23:58:59Z,epanet-inp-check,0.1.0,Ardıl Baran <ardilbaran118@gmail.com>,MIT,212844,"Standalone static linter, EPANET 2.2/2.3 compatibility checker, and semantic diff tool for EPANET .inp files"
+2026-12-12T00:00:00Z,epanet-ident,0.1.0,Ardıl Baran <ardilbaran118@gmail.com>,MIT,145544,"Sensitivity, practical parameter identifiability, optimal calibration sensor placement, and conformal uncertainty quantification for EPANET/WNTR water distribution models."
+2026-12-12T00:00:44Z,dfq-toolkit,0.2.0,,AGPL-3.0-or-later,233568,Task-specific zero-shot quantization-aware training for object detection
+2026-12-12T00:01:16Z,vivpy,0.0.1,viv,MIT,3381,"vivpy - placeholder, coming soon"
+2026-12-12T00:05:13Z,graphcraft,0.0.1,leskov-pv <leskovpv@gmail.com>,"GNU LESSER GENERAL PUBLIC LICENSE Version 2.1, February 1999 Copyright (C) 1991, 1999 Free Software…",43944,Платформа автоматизации инженерных и научных вычислений
+2026-12-12T00:06:36Z,fairgate,0.1.0,Hashir Muzaffar,MIT,52675,"Fairness checks that run like tests: group gaps with confidence intervals, for any model, in CI."
+2026-12-12T00:09:36Z,sneppx-alg,1.5.3,"""Ammar [SNEPPX]"" <algoSNEPPX@gmail.com>",MIT OR Apache-2.0,1154030,"Experimental native C/C++ machine-learning framework with Python tensor, autograd, and neural-network APIs"
+2026-12-12T00:11:16Z,snipes-3d,2026.12.11.2322,Will Breaden Madden <wbm@protonmail.ch>,GPL-3.0-or-later,92506,Maze action game
+2026-12-12T00:12:07Z,vetpy,0.2.0,Abdulrhman Amr <abdulrhmana278@gmail.com>,MIT,15898,"cargo-check style error checker for Python projects: syntax, pyflakes lint, and optional mypy types in one pass."
+2026-12-12T00:13:56Z,rda-means,0.4.0,Hiroki Tanioka,MIT,102460,Time-budgeted relocation clustering with delta updates and annealing
+2026-12-12T00:16:04Z,miniscene,1.0.0,Ingo Wald,Apache-2.0,10126916,"Python bindings for miniScene, a mini scene graph with binary reader/writer"
+2026-12-12T00:16:52Z,linez,0.1.0,Abdulrhman Amr <abdulrhmana278@gmail.com>,MIT,12336,"Fast line counter for code, comments and blanks, broken down by language, folder or file."
