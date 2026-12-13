@@ -1,0 +1,44 @@
+created_at,package,version,author,license,size,summary
+2026-12-13T15:20:01Z,combupy,0.1.0,Nando Farias,MIT,219149,"A Django-style framework for a temporal, multi-source entity registry on PostgreSQL."
+2026-12-13T15:20:43Z,twfilter,1.0.1,Den Patin 丁丹旭,MIT AND Apache-2.0 AND OGDL-Taiwan-1.0,356850,"Taiwanese Mandarin text filter: script inventory, orthography, regional lexicon, punctuation"
+2026-12-13T15:20:59Z,plugness-iac,0.1.6,,MIT OR Apache-2.0,2376583,Plugness yaml frontend for Windows x64
+2026-12-13T15:21:04Z,chaosguard,0.1.0,Varun Gani,MIT,128982,Chaos CI crash-testing and business-intent side-effect safety guards for AI agents.
+2026-12-13T15:22:24Z,chronoresonance,0.1.0,,MIT,45122232,Deterministic conversational memory retrieval without internal LLMs or dense embeddings
+2026-12-13T15:23:25Z,pya-media-utils,0.1.0,Bay Nguyen,MIT,17325,Pure-Python media utilities: safe image resize and upload validation (Pillow only).
+2026-12-13T15:26:33Z,skillguard-scanner,0.2.0,,MIT,24869,"Static security scanner, token-cost estimator and conflict detector for AI agent skills (SKILL.md)."
+2026-12-13T15:27:36Z,pmsi,0.1.0,"Edan Shahmoon, Yuewei Ling",BSD-3-Clause,88846,"Periodic Multi-Scale Imputation (PMSI) for partially-observed time series, with PyPOTS integration"
+2026-12-13T15:30:58Z,proofhouse-prereg,0.2.0,microtruths,Apache-2.0,741836,"Pre-registration for experiments run by AI agents: rules fixed before data is read, every trial counted, a second reading of validation data refused."
+2026-12-13T15:38:17Z,whobot-ai,0.2.4,,Apache-2.0,2871092,"Local CPU speech recognition, speech synthesis, chat, embeddings and phone tools"
+2026-12-13T15:42:19Z,dza-excel-utils,0.1.0,Bay Nguyen,MIT,21648,"Django app for Excel export/import: declarative columns, Pydantic row validation, error reports."
+2026-12-13T15:43:27Z,xlstm-metal,0.4.0,Sydney Renee <sydney@solace.ofharmony.ai>,Apache-2.0,487571,"High-performance xLSTM for Apple Silicon with MLX, Metal 4 / simdgroup kernels, zero-copy mmap safetensors loading, and OpenAI-compatible HTTP/SSE server"
+2026-12-13T15:45:46Z,pro-katalk,0.6.2,,MIT,803529,Agent-friendly CLI to read and send in the KakaoTalk desktop app (macOS and Windows)
+2026-12-13T15:50:03Z,blick-sdk,1.0.0,Dawnlight Labs <contact@dawnlightlabs.com>,Apache-2.0,80787,"Codec-native peripheral vision for streaming Video-LLMs and screen agents — no RGB conversion or pixel analysis, on CPU."
+2026-12-13T15:50:48Z,delayguard,0.0.1,,MIT,1652,DelayGuard flight delay risk API client. Coming soon. See https://developers.delayguard.ai
+2026-12-13T15:52:20Z,vision-lens,0.1.0,Victor Solano,MIT,27232330,"Exact local eyes for coding agents: one MCP call turns a screenshot into text with boxes, measured UI defects and magnified crops."
+2026-12-13T15:53:29Z,soho-houses,2026.12.1,Soho Houses Map <hello@sohomap.cc>,MIT AND CC-BY-4.0,61396,"Every Soho House club worldwide as open data (GeoJSON, CSV) and as a local MCP server: all 58 Houses, 2027 city plans and multi-city trips."
+2026-12-13T15:53:47Z,ldmsdk,0.1.1,,Proprietary,4811078,Python wrapper for MSDK hardware box (32-bit & 64-bit Windows)
+2026-12-13T15:54:04Z,nltk-extras,0.1.3,,,8727,Add your description here
+2026-12-13T15:54:26Z,pulseroll,0.3.0,Emanuele Rodolà <e.rodola@gmail.com>,MIT,222562,"Zero-dependency Python library for reading, inspecting, editing, timing, and writing structured chip-synth and hardware-register tracker modules."
+2026-12-13T15:57:25Z,gestion-banco-guillen,0.1.0,Fabricio Guillen,MIT,7761,Sistema sencillo de gestión bancaria con Programación Orientada a Objetos
+2026-12-13T15:59:17Z,dza-dbbackup,0.1.0,Bay Nguyen,MIT,25438,"Django app: django-dbbackup database/media/log backups synced to Google Drive, with cleanup."
+2026-12-13T16:00:19Z,toxsb,1.0.0,GL1NoMe5 (ToxGl),Apache-2.0,222837,ToxSB — modular zero-forgetting multimodal coding & repository-agent models with fast local OpenAI server
+2026-12-13T16:01:17Z,spof-bench,0.7.0,UAIRI SPOF-Bench Contributors,MIT,1286546,SPOF-Bench: Eight-Round Simulated-Operations AI Benchmark for Detecting and Managing Hidden Single Points of Failure Across LLM Agents and Decision Models
+2026-12-13T16:02:57Z,nmax,0.6.0,TechyCorp,MIT,6400138,"nmax's Python wrapper: claims about outside systems, checked"
+2026-12-13T16:04:34Z,davinci-resolve-mcp-free,0.5.0,resolve-pilot,MIT,691081,"MCP server for DaVinci Resolve Free (and Studio) — works with Claude, Codex, Gemini and other MCP agents: the no-cost edition that doesn't have the Studio Python scripting API. Live Lua bridge + FCPX…"
+2026-12-13T16:05:52Z,pyoutbox,0.1.1,Pratik Pattanayak <mr.pratikpattanayak@gmail.com>,MIT,106756,"Fast, multi-provider Python CLI and library for single & bulk emails, attachments, and IMAP drafts."
+2026-12-13T16:06:08Z,gotblocked,0.1.0,Amit K.C,MIT,588916,"HTTP 200 doesn't mean you got the page. Detect bot challenges, soft-404s and block pages."
+2026-12-13T16:07:21Z,zhiyimail,0.1.0,,Apache-2.0,46954,Fail-closed local Gmail/IMAP guardrail for humans and AI agents
+2026-12-13T16:07:51Z,rehashvr-orbitops,1.0.1,RehashVR,Apache-2.0,342106,Deterministic Astrodynamics Core Engine for orbital mechanics and satellite mission analysis
+2026-12-13T16:09:32Z,cn-audit-law-mcp,0.1.1,CN Audit Law Contributors,MIT,12393109,"Chinese National Audit Law database, zero-hallucination citation verifier, version-diff CLI, and pure-stdlib MCP server."
+2026-12-13T16:09:37Z,iam-cyber-security-scanner,0.2.0,Mohammad Al-Shahrour,MIT,14980,"Static analyzer for AWS IAM policies — wildcard actions/resources, unguarded sensitive actions, malformed JSON."
+2026-12-13T16:09:44Z,evidence-mcp,0.1.0,,"MIT License Copyright (c) 2026 chat-audit-mcp contributors Permission is hereby granted, free of ch…",99991,Domain-neutral completeness assessments for evidence-oriented MCP tools
+2026-12-13T16:10:56Z,ultra-core,0.1.1,"""Eduardo (kaduvercosa)"" <kaduvercosa@users.noreply.github.com>",GPL-3.0-or-later,141082,"Núcleo compartilhado do qobuz-dl-ultra e do tidal-dl-ultra: letras sincronizadas, provedores e tradução."
+2026-12-13T16:12:16Z,sportdb,1.0.0,"""sportdb.io"" <support@sportdb.io>","MIT License Copyright (c) 2026 sportdb.io Permission is hereby granted, free of charge, to any pers…",17324,"Official Python client for the sportdb.io sports data & odds API: live scores, fixtures, standings, lineups, stats, bookmaker odds across 20+ books, value/arbitrage/dropping-odds signals, SSE live st…"
+2026-12-13T16:13:29Z,css-pydantic,0.0.0,Tim Paine <t.paine154@gmail.com>,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",6463,css-pydantic
+2026-12-13T16:13:30Z,pydantic-css,0.0.0,Tim Paine <t.paine154@gmail.com>,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",6472,pydantic-css
+2026-12-13T16:14:05Z,sessio,0.1.0,Sessio,MIT,42070,"Sessio for Python: screens, sessions, events and crashes from a desktop application (Tkinter, Qt, script)."
+2026-12-13T16:14:49Z,mycontact-monster-business,1.0.0,,MIT,39940,Read the data your customers share with your company on mycontact.monster (end-to-end encrypted).
+2026-12-13T16:15:18Z,agentic-officium,0.0.0,,MIT OR Apache-2.0,2029,"Officium: build, validate and evolve departments of AI agents, with humans approving every step toward autonomy. Early placeholder; see the repository."
+2026-12-13T16:16:14Z,chronosync,0.3.0,"Elsie Angela Tumampos Calimpon, Seth Xaviery L. Lofranco, Iera Shane Madorable, Prince Argi R. Ole,…",MIT,35633,"An object-oriented Python scheduling, recurrence, conflict detection, search, and persistence library."
+2026-12-13T16:17:10Z,alasocr,0.4.13,LmeSzinc,GPL-3.0-only,29891512,"OCR models for AzurLaneAutoScript, distributed outside of the main repository"
+2026-12-13T16:18:38Z,fyre-forge,0.0.0,,,2440,Name reserved. fyre-forge is the private repository of FYRE Forge and is not distributed on PyPI.
