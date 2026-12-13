@@ -1,0 +1,60 @@
+created_at,package,version,author,license,size,summary
+2026-12-13T11:20:18Z,caliper-lint,0.1.0,Alex Arakcheyev,MIT,3924249,Check Python code structure and flag branching in tests
+2026-12-13T11:20:48Z,pyjwt-kms,2.0.0,Neil Smith <neil@nsmith.net>,MIT,55847,Sign JWTs with PyJWT using asymmetric keys in cloud KMS services
+2026-12-13T11:22:02Z,trust-ai-engineering,0.2.2,T.R.U.S.T. contributors,MIT,110052,"Check that AI evaluations match the code, models and tests in your repository."
+2026-12-13T11:22:19Z,hegemony-inventory-infrahub,0.11.0,,AGPL-3.0-or-later,110004,Infrahub inventory provider plugin for Hegemony
+2026-12-13T11:24:44Z,heocr-models-photo,1.0.0,HeOCR maintainers,Apache-2.0 AND MIT,22901859,HeOCR's models for photographed pages: the text detector and the sheet flattener
+2026-12-13T11:25:42Z,merantk,2.0.0rc2,Dietmar Rieder <dietmar.rieder@i-med.ac.at>,GPL-3.0-or-later,338209,meRanTK: RNA bisulfite / Aza-IP sequencing read mapping and m5C calling toolkit
+2026-12-13T11:27:33Z,nograph-cli,0.1.0,Jingyu Wang,MIT,81386,"The default command-line client for NoGraph: auth, forum, chat and the notification inbox."
+2026-12-13T11:27:53Z,teaguff-bot,0.1.0,,MIT,6381,Python client for TeaGuff bots: end-to-end encrypted chat bots on TeaGuff.
+2026-12-13T11:29:56Z,plumbscout,1.2.0,Nikolas Stepan / Plumbnote,MIT,267103,"Watch supplier price lists and catch every price change: native Qt 6 desktop app + CLI for HTML table extraction, snapshots, diffs, alerts and scheduled scans"
+2026-12-13T11:30:47Z,TidalFlow,0.1.2,,MIT,4714,A simple byte-level BPE tokenizer.
+2026-12-13T11:31:03Z,plumbdoctor,1.2.0,Nikolas Stepan / Plumbnote,MIT,205056,"Find the first broken handoff in a failed automation run: n8n, Airflow, agent tool calls."
+2026-12-13T11:32:02Z,plumbstudio,1.2.0,Nikolas Stepan / Plumbnote <hello@plumbnote.com>,MIT,300898,"A native desktop draft, editorial review, and scheduling workflow for marketing teams"
+2026-12-13T11:33:00Z,nispy,1.0.2,,,14180839,"Python bindings for NIS, a nuclear inventory solver"
+2026-12-13T11:33:54Z,weather-observations-mcp,0.1.0,,MIT,30924,MCP connector for the NOAA/NHC weather feeds: cyclone advisories and forecast positions.
+2026-12-13T11:34:27Z,l9-framework,0.0.0,,,2375,Reserved name of the L9 framework for transactional business applications; releases will follow
+2026-12-13T11:34:33Z,stopcast,0.3.0,,Apache-2.0,101855,Bus stop congestion estimation from public boarding/alighting data
+2026-12-13T11:35:58Z,daily-bosch,0.1.0,,MIT,170562,Build a daily allegorical triptych from a ranked news snapshot
+2026-12-13T11:36:39Z,readmesync,0.1.1,,MIT,62914,Generate and maintain a project README from statically discovered facts.
+2026-12-13T11:36:40Z,django-admin-htmx,0.1.0a1,Ramez Ashraf,MIT,44700,"Real htmx answers for the Django admin: fragments for changelists, dialogs and form errors."
+2026-12-13T11:37:50Z,bitloom-cli,0.9.0rc2,Jashanpreet Singh Dingra,MIT,103703,Progressive Qwen model delivery and low-rank recovery
+2026-12-13T11:39:14Z,lambdaorm-data-gateway-client,0.1.0,Flavio Lionel Rita,MIT,113952,"Python client of the λORM Data Gateway: one API over REST, WebSocket and MCP"
+2026-12-13T11:43:12Z,texture-kit,0.0.1,Paweł Grabacki,MIT,12437,CLI toolkit for working with textures
+2026-12-13T11:44:56Z,rottie,3.3.0,BaiYao STUDIO,GPL-3.0-only,664108,"Rottie — local zero-dependency watchdog for AI coding assistants (Claude Code, Codex, Antigravity): stops fake tests, flattery-bluffing, rogue edits, and accidental damage."
+2026-12-13T11:45:01Z,simcache-py,0.0.1,,MIT OR Apache-2.0,12147,Semantic caching library (early development placeholder)
+2026-12-13T11:45:35Z,pytest-dishka,0.1.5,Alex Arakcheyev <arakcheyev.alex@gmail.com>,MIT,21945,Inject Dishka dependencies into pytest tests with FromDishka annotations
+2026-12-13T11:50:50Z,ventipay,0.1.0,Venti <help@ventipay.com>,MIT,143603,Librería oficial de Venti para Python
+2026-12-13T11:53:06Z,tsenta,0.1.0,Tsenta,,96222,A typed Python client for the Tsenta partner API.
+2026-12-13T11:54:52Z,swarmauri_chain_callable,0.1.0,Jacob Stewart,Apache-2.0,18658,Callable Chain implementation for Swarmauri chains.
+2026-12-13T11:54:53Z,assistant-surface,0.4.0,,,9396126,
+2026-12-13T11:56:28Z,bhash-jupyter,0.1.21,,,21764768,Bhash language kernel for Jupyter
+2026-12-13T11:57:23Z,swarmauri_retry_http,0.1.0,Jacob Stewart,Apache-2.0,19991,"A decorator to retry both sync and async functions when specific status codes are encountered, with exponential backoff."
+2026-12-13T11:58:07Z,lektor-security-txt,1.0.0,Justas,MIT,8775,Generates /.well-known/security.txt (RFC 9116) for your Lektor site.
+2026-12-13T11:59:43Z,swarmauri_chain_chainstep,0.1.0,Jacob Stewart,Apache-2.0,17984,Represents a single step within an execution chain.
+2026-12-13T12:00:53Z,certeza,1.0.0,certeza contributors,MIT,1836545,"Local-first, abstention-first memory for AI coding and work agents: Markdown + JSONL + SQLite, no servers."
+2026-12-13T12:00:55Z,certeza-server,1.0.0,,MIT,96836,"Optional self-hosted multi-user server for certeza: one SQLite per workspace, REST API and stateless MCP over HTTP."
+2026-12-13T12:00:56Z,certeza-puerta,0.1.0,,MIT,35520,"Git gate for certeza: warns when a change conflicts with an active decision. No LLM, no network."
+2026-12-13T12:02:09Z,swarmauri_chain_promptcontext,0.1.0,Jacob Stewart,Apache-2.0,18054,Prompt Context Chain implementation for Swarmauri chains.
+2026-12-13T12:03:08Z,lens-extract,0.1.0,Michael Borck,MIT,339927,"Shared extraction layer for the lens family: one Docling conversion, run locally or on a trusted docling-serve instance, stored with a version record."
+2026-12-13T12:04:17Z,swarmauri_chunker_delimiterbased,0.1.0,Jacob Stewart,Apache-2.0,19555,A concrete implementation of IChunker that splits text into chunks based on specified delimiters.
+2026-12-13T12:04:40Z,engrava-integrations,0.1.0,Sovantica,MIT,248709,Adapters that expose Engrava through an agent framework's own memory interface
+2026-12-13T12:05:33Z,plumbgate,1.2.0,Nikolas Stepan / Plumbnote,MIT,285681,"Deterministic policy and human approval for AI agent tool calls: default-deny engine, single-use approvals, tamper-evident audit log, desktop app"
+2026-12-13T12:05:36Z,plumbcode,1.2.0,Nikolas Stepan / Plumbnote,MIT,256058,Multi-provider AI coding handover CLI for a shared Git workspace.
+2026-12-13T12:05:37Z,plumbcenter,1.2.0,Nikolas Stepan / Plumbnote,MIT,267507,Native desktop hub for the Plumbnote open-source apps.
+2026-12-13T12:06:33Z,swarmauri_chunker_fixedlength,0.1.0,Jacob Stewart,Apache-2.0,19142,Concrete implementation of ChunkerBase that divides text into fixed-length chunks.
+2026-12-13T12:07:03Z,plumbbridge,0.1.0,Nikolas Stepan / Plumbnote,MIT,82709,OpenAPI operations as agent tools
+2026-12-13T12:08:17Z,hyphi,2.2.0,Noah Guzman,"BSD 3-Clause License Copyright (c) 2026, authors of HyPhi. All rights reserved. Redistribution and…",314078,A Python package for hyperscanning data analysis via geometric entropy.
+2026-12-13T12:08:29Z,osint-correlation-framework,0.14.1,,MIT,1145905,"Evidence-first OSINT collection, tool interoperability, and conservative correlation"
+2026-12-13T12:09:48Z,swarmauri_chunker_mdsnippet,0.1.0,Jacob Stewart,Apache-2.0,19084,Md Snippet Chunker implementation for Swarmauri chunkers.
+2026-12-13T12:11:10Z,sqltui,1.0.0,Bluemi,,58658,Create terminal form interfaces (TUIs) from SQLModel models
+2026-12-13T12:11:20Z,google-analytics-skills,0.1.1,Surendran B,MIT,58617,10 telemetry-backed Google Analytics 4 analytical skills for AI agents as portable SKILL.md files.
+2026-12-13T12:11:29Z,google-search-console-skills,0.1.1,Surendran B,MIT,57742,9 telemetry-backed Google Search Console SEO skills for AI agents as portable SKILL.md files.
+2026-12-13T12:12:04Z,swarmauri_chunker_sentence,0.1.0,Jacob Stewart,Apache-2.0,18953,A simple implementation of the ChunkerBase to chunk text into sentences.
+2026-12-13T12:12:35Z,alfast,0.1.0,,MIT,549361,"High-performance C++20/Cython hot-path kernels for 3D GIS tiling (Wavefront OBJ parser, MaxRects atlas packer, 3DGS NanoGS decimation)"
+2026-12-13T12:14:07Z,swarmauri_chunker_slidingwindow,0.1.0,Jacob Stewart,Apache-2.0,19528,A concrete implementation of ChunkerBase that uses sliding window technique to break the text into chunks.
+2026-12-13T12:15:30Z,zhixing-quant,3.31.0,zhixing-quant,MIT,12359508,知行量化：A股量化选股与策略研究系统（研究用途，不构成投资建议）
+2026-12-13T12:16:27Z,swarmauri_dataconnector_googledrive,0.1.0,Jacob Stewart,Apache-2.0,25599,Data connector for interacting with Google Drive files and converting them to Swarmauri documents.
+2026-12-13T12:17:49Z,kirby-codex-contracts,0.1.0,PeterB,PolyForm Noncommercial License 1.0.0,45597,"The kirby-codex catalog: command names, routes, access and input/response models"
+2026-12-13T12:17:52Z,kup3d,0.1.0,YOUR NAME,MIT,29155,Regression by shaping importance-ordered vectors in 3D space
+2026-12-13T12:18:36Z,kirby-campaign-contracts,0.1.0,,,31530,"The campaign service's wire contract: versioned command envelopes and the command catalog. Imports no engine, no ORM."
