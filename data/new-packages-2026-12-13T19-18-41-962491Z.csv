@@ -1,0 +1,39 @@
+created_at,package,version,author,license,size,summary
+2026-12-13T18:20:32Z,openharvest-prototype,0.1.0rc6,,MIT,65438,Offline agricultural data validation and exact CSV comparison for reproducible research
+2026-12-13T18:21:50Z,meshtop,0.1.1,Xiaoguang Wang,MIT,85823,"Watch all of your machines (CPU, memory, GPUs, users, AI agents) from one place, over SSH / Tailscale."
+2026-12-13T18:22:01Z,cngpu,0.1.0,spyzss <144357765+spyzss@users.noreply.github.com>,Apache-2.0,339679,"Zero-dependency CLI & agent toolkit (cngpu-kit) for Chinese domestic AI GPUs — capability index, calibrated errata selftest/fix, and performance regression guards."
+2026-12-13T18:23:17Z,pyrmathmaterialsoptical,0.1.1,,MIT OR Apache-2.0,2855190,"Refractive index, dispersion and complex permittivity models of optical materials for Python."
+2026-12-13T18:24:56Z,calculatessqft,1.0.0,CalculatesSqft <calculatesqft@gmail.com>,MIT,11984,"Square footage math for Python: parse feet-and-inches like 12' 6"", room areas, unit conversions and material counts."
+2026-12-13T18:25:51Z,pyrmathsteam,0.1.1,,MIT OR Apache-2.0,4141214,Calculate water and steam properties with the IAPWS-IF97 standard.
+2026-12-13T18:27:02Z,pvbess,2.0.0b1,Ahmed A.Raouf Mohamed,AGPL-3.0-or-later,3461728,Techno-economic analysis and sizing of small-scale PV and battery systems (Python port of PVBT)
+2026-12-13T18:27:33Z,pyrmathunitary,0.1.1,,MIT OR Apache-2.0,1702750,"Quantum gate decomposition for Python: Euler angles, KAK, Weyl chamber, Makhlin invariants and gate fidelity."
+2026-12-13T18:27:58Z,pyrmathorthopoly,0.1.1,,MIT OR Apache-2.0,2877184,Calculate classical orthogonal polynomials and Gauss quadrature rules in double and single precision.
+2026-12-13T18:29:07Z,runtime-eyes,0.1.0,Tomasz Augustyn <t.augustyn@poczta.fm>,MIT,135664,"Read the function-call traces a C++ program writes with call-stack-logger: the calls before a crash, a shortened call tree, a Perfetto timeline; also an MCP server for AI coding tools."
+2026-12-13T18:32:30Z,membrane-mcp,0.1.0,Membrane Maintainers,MIT,128034,Thin Client CLI and remote MCP proxy for the Membrane code-native git-linked memory server.
+2026-12-13T18:33:34Z,worldloom,0.1.1,DataMLS <maintainers@datamls.org>,Apache-2.0,77963,"Deterministic discrete-event, actor, graph, and live-traffic simulation engine for security and systems evaluation."
+2026-12-13T18:36:54Z,govapi-client,0.1.0,,Apache-2.0,17538,"Typed, read-only client for the GovAPI Core v1 HTTP API"
+2026-12-13T18:37:12Z,kato-monitor,1.0.0,,,24211,"Per-application CPU, RAM and GPU usage over a local HTTP API."
+2026-12-13T18:37:56Z,crossgrain,0.0.0,,,2347,Placeholder Python package
+2026-12-13T18:39:50Z,rsym-mcp,0.3.2,OmnisMutus,MIT,162603,"Pure-Python model-independent progressive-disclosure MCP memory layer with canonical/symbolic separation, verbatim constraint retention, SHA-256 drift detection, hardened SQLite WAL + FTS5, and stdio…"
+2026-12-13T18:40:58Z,vindex-rs,0.2.0,,,2766470,"Self-tuning embedded vector search index with quantized SIMD traversal, OOD/MIPS query links, and recall-targeted search"
+2026-12-13T18:42:34Z,satrn,0.1.0,,,8278,Python client for the public SATRN AI Agent Security Dashboard API
+2026-12-13T18:43:07Z,ableton-cadence,0.2.0,"Jeferson Gomez (jefgmz), Siddharth Ahuja (upstream ableton-mcp)",MIT,772843,"Cadence: a music production assistant for Ableton Live, over MCP"
+2026-12-13T18:46:53Z,mpl-curve-editor,0.1.0,stygian-violet <stygianviol3t@proton.me>,MIT,834255,Curve editor widget for Matplotlib.
+2026-12-13T18:49:04Z,basilisk-mcp,0.6.0,Recep Suluker,ISC,264987,Model Context Protocol (MCP) server for the Basilisk astrodynamics simulation framework
+2026-12-13T18:49:40Z,lambox,0.1.0,Lambox contributors,Apache-2.0,79600,Python SDK for AWS Lambda MicroVMs: control plane and the lambox-init daemon client
+2026-12-13T18:50:19Z,foam2ml,0.1.0,Aditya Kumar Meshram,Apache-2.0,55580,Turn OpenFOAM cases into machine-learning-ready graphs and grids
+2026-12-13T18:52:03Z,nass-mcp,0.1.0,Mohammed Abdullah,MIT,36055,"MCP server with measured Arabic text tools: normalization, dialect detection, BM25 folder search, Hijri dates, numbers to words"
+2026-12-13T18:52:13Z,vaultic-sdk,0.1.0,,Apache-2.0,25006,"Official Vaultic runtime SDK for Python: fetch secrets by name, cache in memory, refresh live, authenticate keylessly via workload identity."
+2026-12-13T18:52:22Z,dailies-tracker,0.2.0,,MIT,115658,"Local task, delivery and workflow tracking for humans and coding agents"
+2026-12-13T18:56:19Z,fastapi-describedby-json-schema,0.1.1,Alex Smith,MIT,11960,FastAPI APIRouter and APIRoute implementation for the JSON:API described by JSON Schema Profile.
+2026-12-13T18:56:38Z,zhihu-mcp-mao,1.0.0,毛远明 / 南昌浪芙科技有限公司,Apache-2.0,119132,把 Markdown 保真发布到知乎专栏的 MCP 服务器（人工确认后发布）
+2026-12-13T18:58:32Z,causerank,0.2.0,Shan Asif,MIT,260097,"Offline, dependency-graph root-cause engine for distributed systems."
+2026-12-13T18:58:35Z,gestion-banco-gomez,0.1.0,Carlos Efrain Gomez Rodriguez,MIT,6405,Paquete de ejemplo para gestionar cuentas y transacciones bancarias
+2026-12-13T19:05:02Z,stringed-sdk,0.2.2,,MIT,56452,"Best-effort, shadow-mode agent telemetry"
+2026-12-13T19:05:24Z,geodb-implicit,0.1.0,geoDB,Apache-2.0,83989,"Building blocks for faulted, multi-unit implicit geological models from geoDB data, on LoopStructural, with the checks and the filed record geoDB asks for."
+2026-12-13T19:06:11Z,rise-ro-crate-profile,1.1.0,"Eric Hauser, Kilian Warmuth",MIT,16028,Pydantic models of the RISE RO-Crate profile
+2026-12-13T19:07:18Z,auditbot,1.1.0,,Apache-2.0,100232,"Bulletproof codebase & AI-agent guardrails, 3-stage secret scanner, and URL exposure auditor."
+2026-12-13T19:09:40Z,sparrow-vision,1.0.0,,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",1110536,"Sparrow: Fast, Compact Object Detection & Instance Segmentation across NVIDIA, AMD, Apple Silicon, and CPU (Apache-2.0)"
+2026-12-13T19:13:23Z,aperture-lite,0.13.1,Saqib Mehdi,MIT,223568,"Guardrailed context curation for LLM agents: pinned constraints, a searchable drop-archive, evidence re-admission, tool-result clearing, cache-friendly compaction. Stdlib-only; OpenAI, Anthropic, Gem…"
+2026-12-13T19:16:35Z,cortexdb-voice,0.1.0,,Apache-2.0,62854,"CortexDB's memory for voice agents: LiveKit, Pipecat, Retell, Twilio, Vapi, ElevenLabs, Bland, OpenAI Realtime, Gemini Live and Deepgram"
+2026-12-13T19:17:26Z,herais,0.1.0,,"MIT License Copyright (c) 2026 Okiled Permission is hereby granted, free of charge, to any person o…",11410464,"A measured MCP context engine: routed, token-budgeted, cited retrieval for local knowledge bases."
