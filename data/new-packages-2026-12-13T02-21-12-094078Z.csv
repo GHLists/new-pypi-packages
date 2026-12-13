@@ -1,0 +1,39 @@
+created_at,package,version,author,license,size,summary
+2026-12-13T01:20:39Z,field-engagement-cli,0.2.1,Modern-Ash,MIT,166163,F.I.E.L.D. workspace initializer and engagement workflow CLI
+2026-12-13T01:21:47Z,dotstage,0.14.2rc2,Ronny Klotz,MIT,4796288,Modular scene framework for HUB75 RGB LED matrices on the Raspberry Pi
+2026-12-13T01:22:46Z,buffalosdk,0.0.1,R1shy,,7379,Buffalo python sdk
+2026-12-13T01:23:08Z,openverb-calendar,0.1.0,,,5920,
+2026-12-13T01:25:41Z,zt-devops-mcp,0.7.0,,,102471,DevOps 平台 CLI 与 MCP 服务端（stdio）
+2026-12-13T01:26:12Z,namandu-llmcore,0.54.0,Araray Velho <araray@gmail.com>,MIT,6807077,"A unified, flexible, and extensible interface for interacting with various Large Language Models (LLMs)."
+2026-12-13T01:27:50Z,openitinerary-client,0.1.1b6,kiran94,,26321,"Python SDK for creating, retrieving, updating, and deleting OpenItinerary documents from the OpenItinerary Server"
+2026-12-13T01:28:05Z,namandu,0.1.0,Araray Velho <araray@gmail.com>,MIT,5223,"The Namandu libraries in one install: llmcore (one interface to many LLM providers), confy (configuration) and grimoire (prompts and tools)."
+2026-12-13T01:28:20Z,nab-candidates,0.0.33,Damian Shaw <damian.peter.shaw@gmail.com>,MIT,112581,Choose compatible Python package files using metadata from your installer
+2026-12-13T01:33:32Z,inkscribe,0.1.0,Plyanter Viktor,MIT,42130,"A powerful, theme-based UI toolkit for beautiful and consistent CLI applications."
+2026-12-13T01:35:53Z,openswx-collab-core,0.2.0,,Apache-2.0,3020390,"The openswx collaboration client engine: the sync rules of protocol 2, from Rust"
+2026-12-13T01:36:56Z,openverb-cloud-drive,0.1.0,,,6222,
+2026-12-13T01:39:39Z,pinconnect,0.3.0,,GPL-3.0,337837,"Interactive pinout diagrams for documentation sites, with a visual designer"
+2026-12-13T01:44:45Z,eval-coverage-check,0.3.0,Hermes Labs,MIT,105646,Audit planned vs scored evaluation cases and compare Inspect AI runs locally
+2026-12-13T01:47:03Z,3dstep,0.1.0,,GPL-3.0,7293760,"Step-by-step interactive 3D assembly instructions for documentation sites, with a visual designer"
+2026-12-13T01:47:07Z,openverb-presentations,0.1.0,,,5016,
+2026-12-13T01:49:23Z,md-iframe,0.2.0,,GPL-3.0,35968,Markdown extension that embeds HTML pages as auto-sizing iframes on MkDocs and Zensical sites.
+2026-12-13T01:51:46Z,strucin,0.2.0,macitch <contact@macitch.dev>,MIT,205186,Structural intelligence for Python repositories
+2026-12-13T01:53:51Z,klyo-mcp,0.0.1,,,1876,"Reserved by Klyo Markets, Inc. The official Klyo MCP client will be published here."
+2026-12-13T01:55:52Z,openverb-messaging,0.1.0,,,5608,
+2026-12-13T01:56:37Z,hongyan-mcp,2026.12.6.2,Zhang Xun <support@zhangxun.org>,MIT,123004,Zero-dependency local stdio MCP server & Native Messaging bridge for Xiaohongshu (RedNote) and Douyin content research via the Hongyan browser extension.
+2026-12-13T02:01:05Z,dup-faultline,0.2.19,DUP Labs <gruver87@users.noreply.github.com>,MIT,229005,Honesty chaos choreographer — certify fail-closed vs silent-green. Never PASS. DUP Labs.
+2026-12-13T02:07:06Z,open-utility-tools,0.3.0,,MIT,1756561,Python bindings for local Open Utility Tools computations and agent discovery (requires Node.js 20+)
+2026-12-13T02:07:12Z,minigrid-rs,0.1.0,,MIT,1980711,Rust-accelerated observations for MiniGrid
+2026-12-13T02:08:12Z,vmware-network-insight,0.1.0,Wei Zhou <zhouwei008@gmail.com>,MIT,140571,"Read-only Network Insight traffic, application and problem evidence for VMware operations"
+2026-12-13T02:09:21Z,gestion-banco-aguagallo,1.0.0,Jhonny Aguagallo,,6745,Paquete de Python para gestionar operaciones bancarias
+2026-12-13T02:09:31Z,github-admin-actions,0.0.1b4990,,,5226,
+2026-12-13T02:09:51Z,particert,0.1.0,Andrés Monreal Hernández,MIT,3715129,"Particle size from SEM/TEM images with a full, reproducible uncertainty budget"
+2026-12-13T02:10:42Z,elektro-mechanisms,0.1.0,jhnnsrs <jhnnsrs@gmail.com>,MIT,39026,"declarative, differentiable membrane mechanisms: one definition, run by Jaxley and by NEURON through generated NMODL"
+2026-12-13T02:11:00Z,chitti-telegram-mcp,0.1.0,,MIT,11493,"Telegram Bot API as an MCP server — no dependencies, stdio transport"
+2026-12-13T02:11:30Z,torq-robotics,0.0.1,,MIT,1917,Name reserved for: Torq core SDK and CLI (import `torq`). No functional release yet; do not depend on 0.0.x.
+2026-12-13T02:11:32Z,torq-robotics-contract,0.0.1,,MIT,2044,"Name reserved for: Torq contract: Pydantic schemas, StudySpec, Query DSL (import `torq_contract`). No functional release yet; do not depend on 0.0.x."
+2026-12-13T02:11:33Z,deskaccept,0.0.0,,,1816,Placeholder release reserving the deskaccept name.
+2026-12-13T02:11:34Z,torq-robotics-demo,0.0.1,,MIT,1930,Name reserved for: Torq demo plugin. No functional release yet; do not depend on 0.0.x.
+2026-12-13T02:11:35Z,torq-robotics-lerobot,0.0.1,,MIT,1966,Name reserved for: Torq LeRobot datasets plugin. No functional release yet; do not depend on 0.0.x.
+2026-12-13T02:12:53Z,fin-guardrail,0.1.0,Aleksey Naumenko,MIT,8283,Zero-trust security & deterministic math guardrails for financial AI agents
+2026-12-13T02:14:50Z,useshirley-guardian,0.1.0,"Shirley OS, Inc.",Proprietary,25786,Official Python client for the Guardian governed intelligence API
+2026-12-13T02:20:08Z,openverb-desktop-windows,0.1.0,,,5760,

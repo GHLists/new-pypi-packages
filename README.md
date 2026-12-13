@@ -8,56 +8,49 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 01:18 UTC
+## Latest list — 2026-12-13 02:21 UTC
 
-New packages created between 2026-12-13 00:21 UTC and 2026-12-13 01:18 UTC.
+New packages created between 2026-12-13 01:18 UTC and 2026-12-13 02:21 UTC.
 
-[Full CSV](data/new-packages-2026-12-13T01-18-42-007619Z.csv)
+[Full CSV](data/new-packages-2026-12-13T02-21-12-094078Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-12-13 00:11:51 | [repo2pdf-studio](https://pypi.org/project/repo2pdf-studio/) | 3.0.0 | Ahmed Salama | 742.3 kB | Turn any Git repository into a print-ready LaTeX PDF handbook — CLI, Unix pipes… |
-| 2026-12-13 00:28:26 | [brain-local-memory](https://pypi.org/project/brain-local-memory/) | 0.2.0 |  | 192.5 kB | Offline, cited conversation memory for personal agent profiles |
-| 2026-12-13 00:28:28 | [brain-new](https://pypi.org/project/brain-new/) | 0.4.0 |  | 182.7 kB | Cited application memory for model clients |
-| 2026-12-13 00:28:43 | [bfl-cli](https://pypi.org/project/bfl-cli/) | 0.1.0 | Flavio Oliva | 198.8 kB | CLI and declarative movie production engine for Black Forest Labs (FLUX). |
-| 2026-12-13 00:30:05 | [openverb-cad](https://pypi.org/project/openverb-cad/) | 0.1.0 |  | 4.2 kB |  |
-| 2026-12-13 00:31:30 | [biocrate](https://pypi.org/project/biocrate/) | 0.1.0 | Zhijun Zhang <jundecno@gmail.… | 776.6 kB | A toolkit for biological and molecular data processing |
-| 2026-12-13 00:32:13 | [mcp-server-sunrun](https://pypi.org/project/mcp-server-sunrun/) | 0.0.1 | Christian Claudio <christianc… | 463.5 kB | Model Context Protocol (MCP) server for the Sunrun Partner API |
-| 2026-12-13 00:37:02 | [serpwiz](https://pypi.org/project/serpwiz/) | 1.0.0 |  | 9.6 kB |  |
-| 2026-12-13 00:37:04 | [oracle-plugin-memory](https://pypi.org/project/oracle-plugin-memory/) | 0.7.0 |  | 46.4 kB | Store every coding-agent conversation in Oracle AI Database through Oracle AI A… |
-| 2026-12-13 00:37:20 | [vmloom](https://pypi.org/project/vmloom/) | 0.1.0 | FKMOTT | 286.3 kB | MCP server for controlled AI access to VMs; VirtualBox and VMware supported. |
-| 2026-12-13 00:37:49 | [estrellio-temporary-dhcp](https://pypi.org/project/estrellio-temporary-dhcp/) | 0.1.0 |  | 11.4 kB | Run a temporary IPv4 reservation service with a portable client |
-| 2026-12-13 00:37:50 | [estrellio-file-encoding](https://pypi.org/project/estrellio-file-encoding/) | 0.1.0 |  | 5.6 kB | Detect file encodings and convert text files to UTF-8 |
-| 2026-12-13 00:37:59 | [estrellio-clash-profiles](https://pypi.org/project/estrellio-clash-profiles/) | 0.1.0 |  | 6.7 kB | Compose and validate Clash profile data from supplied rule sources |
-| 2026-12-13 00:39:45 | [senro](https://pypi.org/project/senro/) | 0.0.1 | Senro Inc. | 2.1 kB | Official Senro Python SDK |
-| 2026-12-13 00:40:33 | [ai-video-api-benchmarks](https://pypi.org/project/ai-video-api-benchmarks/) | 2026.12.13 | GenMagic <hello@genmagic.co> | 15.2 kB | 2026-2027 AI video generation API pricing and real production render-time bench… |
-| 2026-12-13 00:40:34 | [estrellio-terminal-session](https://pypi.org/project/estrellio-terminal-session/) | 0.1.0 |  | 16.6 kB | Manage interactive terminal sessions over injected connections |
-| 2026-12-13 00:40:40 | [estrellio-android-screen](https://pypi.org/project/estrellio-android-screen/) | 0.1.0 |  | 19.5 kB | Share Android screen session helpers and portable client behavior |
-| 2026-12-13 00:41:03 | [ai-image-api-benchmarks](https://pypi.org/project/ai-image-api-benchmarks/) | 2026.12.13 | GenMagic <hello@genmagic.co> | 16.5 kB | 2026-2027 AI image generation and editing API cost per 1,000 images and measure… |
-| 2026-12-13 00:42:19 | [processamento-imagem-juanfisicobr](https://pypi.org/project/processamento-imagem-juanfisicobr/) | 0.1.0 | juanfisicobr | 26.5 kB | Pacote de redução de dimensionalidade e processamento de imagens em Python (Des… |
-| 2026-12-13 00:43:09 | [namandu-confy](https://pypi.org/project/namandu-confy/) | 0.4.4 | Araray Velho <araray@gmail.co… | 154.9 kB | Minimal Python configuration library with dot-notation, JSON/TOML, env-var and… |
-| 2026-12-13 00:43:21 | [namandu-grimoire](https://pypi.org/project/namandu-grimoire/) | 0.4.2 | Araray Velho <araray@gmail.co… | 280.1 kB | Prompt & tool control plane for the llmcore ecosystem — spells, rituals, runes. |
-| 2026-12-13 00:45:09 | [openverb-documents](https://pypi.org/project/openverb-documents/) | 0.1.0 |  | 4.6 kB |  |
-| 2026-12-13 00:46:06 | [pyright-dtf](https://pypi.org/project/pyright-dtf/) | 1.1.415 | yinbailiang | 10.9 MB | Command line wrapper for the pyright-dtf type checker |
-| 2026-12-13 00:48:29 | [livekit-plugins-lingospeak](https://pypi.org/project/livekit-plugins-lingospeak/) | 0.1.0 | SHi-ON | 30.9 kB | LiveKit Agents avatar plugin for LingoSpeak (Rust FeatherTalk engine via a mana… |
-| 2026-12-13 00:49:15 | [vauxr](https://pypi.org/project/vauxr/) | 2026.12.12 | Lillian Mikus | 1.8 MB | Vauxr voice gateway — STT/LLM/TTS pipeline server |
-| 2026-12-13 00:49:25 | [openui-streamlit](https://pypi.org/project/openui-streamlit/) | 0.1.0 |  | 249.2 kB | Stream OpenUI Lang into native Streamlit interfaces |
-| 2026-12-13 00:51:21 | [hivenet](https://pypi.org/project/hivenet/) | 0.2.0 |  | 88.7 kB | Lend your computer's spare time to train small open models, earn credits, vote… |
-| 2026-12-13 00:54:36 | [arc56-generated-p2arthur-wedev](https://pypi.org/project/arc56-generated-p2arthur-wedev/) | 1.2.2026072010 | p2arthur | 47.5 kB | Generated ARC-56 Algorand smart-contract clients for p2arthur/weDev. |
-| 2026-12-13 00:55:41 | [arc56-generated-p2art-c787530e](https://pypi.org/project/arc56-generated-p2art-c787530e/) | 1.2.2026072010 | p2arthur | 15.3 kB | Generated ARC-56 Algorand smart-contract clients for p2arthur/wesource-test-bou… |
-| 2026-12-13 00:56:46 | [arc56-generated-palak-af5319ca](https://pypi.org/project/arc56-generated-palak-af5319ca/) | 1.2.2026072010 | palakaggarwal27 | 18.6 kB | Generated ARC-56 Algorand smart-contract clients for palakaggarwal27/algorandSm… |
-| 2026-12-13 00:57:50 | [arc56-generated-panac-ede1ef54](https://pypi.org/project/arc56-generated-panac-ede1ef54/) | 1.2.2026072010 | panacea-icono | 11.9 kB | Generated ARC-56 Algorand smart-contract clients for panacea-icono/PANAS-TOKEN. |
-| 2026-12-13 01:00:05 | [tycho-ml](https://pypi.org/project/tycho-ml/) | 0.3.1 | Ricardo Carvalho Santos | 69.7 kB | Send a Python training's events to Tycho (Elixir, Livebook): recordings and Pyt… |
-| 2026-12-13 01:01:14 | [exoringpy](https://pypi.org/project/exoringpy/) | 0.1.0 |  | 74.4 kB | Model the asymmetric transit light curves of ringed and oblate exoplanets |
-| 2026-12-13 01:01:18 | [openverb-pdf](https://pypi.org/project/openverb-pdf/) | 0.1.0 |  | 4.7 kB |  |
-| 2026-12-13 01:01:57 | [iris-mail](https://pypi.org/project/iris-mail/) | 0.1.0 |  | 7.7 kB | Send Django email through Iris |
-| 2026-12-13 01:03:53 | [licitkit](https://pypi.org/project/licitkit/) | 0.1.0 |  | 12.9 kB | Convert Chilean Mercado Público tender codes to official URLs and back |
-| 2026-12-13 01:04:04 | [nlpizer](https://pypi.org/project/nlpizer/) | 1.1.0 | Ganahith | 12.1 kB | Pre-stored custom text, bundled in a package: pip install, then nlpizer.show(). |
-| 2026-12-13 01:08:11 | [sothen](https://pypi.org/project/sothen/) | 0.0.2 | Ivan Lytvynenko <lytvynenko.i… | 127.9 kB | A ledger of sources, claims and questions, checked for stale and changed eviden… |
-| 2026-12-13 01:08:30 | [floodcheck](https://pypi.org/project/floodcheck/) | 3.0.0 | JordySupport LLC | 14.6 kB | Thin Python client for FloodCheck API v3.0 (FEMA flood zones, SLOSH surge depth… |
-| 2026-12-13 01:10:01 | [ducklink](https://pypi.org/project/ducklink/) | 0.0.1 | GC Scale | 5.8 kB | Record linkage in Python with DuckDB (early development, first release to come) |
-| 2026-12-13 01:10:03 | [glink-comparators-duckdb](https://pypi.org/project/glink-comparators-duckdb/) | 0.0.1 | GC Scale <glink@gcscale.io> | 6.1 kB | Native record linkage comparators for DuckDB (early development, first release… |
-| 2026-12-13 01:10:04 | [glink-comparators-py](https://pypi.org/project/glink-comparators-py/) | 0.0.1 | GC Scale <glink@gcscale.io> | 6.0 kB | Native record linkage comparators for Polars (early development, first release… |
-| 2026-12-13 01:10:05 | [glink-core](https://pypi.org/project/glink-core/) | 0.0.1 | GC Scale <glink@gcscale.io> | 5.8 kB | Record linkage engine for several data backends (early development, first relea… |
-| 2026-12-13 01:13:08 | [openverb-email](https://pypi.org/project/openverb-email/) | 0.1.0 |  | 5.9 kB |  |
-| 2026-12-13 01:15:47 | [lazaret-ml](https://pypi.org/project/lazaret-ml/) | 0.1.0 | Sartaj Bhuvaji | 7.8 kB | Gate Hugging Face models through sandboxed checks, rebuild, signing and promoti… |
+| 2026-12-13 01:20:39 | [field-engagement-cli](https://pypi.org/project/field-engagement-cli/) | 0.2.1 | Modern-Ash | 166.2 kB | F.I.E.L.D. workspace initializer and engagement workflow CLI |
+| 2026-12-13 01:21:47 | [dotstage](https://pypi.org/project/dotstage/) | 0.14.2rc2 | Ronny Klotz | 4.8 MB | Modular scene framework for HUB75 RGB LED matrices on the Raspberry Pi |
+| 2026-12-13 01:22:46 | [buffalosdk](https://pypi.org/project/buffalosdk/) | 0.0.1 | R1shy | 7.4 kB | Buffalo python sdk |
+| 2026-12-13 01:23:08 | [openverb-calendar](https://pypi.org/project/openverb-calendar/) | 0.1.0 |  | 5.9 kB |  |
+| 2026-12-13 01:25:41 | [zt-devops-mcp](https://pypi.org/project/zt-devops-mcp/) | 0.7.0 |  | 102.5 kB | DevOps 平台 CLI 与 MCP 服务端（stdio） |
+| 2026-12-13 01:26:12 | [namandu-llmcore](https://pypi.org/project/namandu-llmcore/) | 0.54.0 | Araray Velho <araray@gmail.co… | 6.8 MB | A unified, flexible, and extensible interface for interacting with various Larg… |
+| 2026-12-13 01:27:50 | [openitinerary-client](https://pypi.org/project/openitinerary-client/) | 0.1.1b6 | kiran94 | 26.3 kB | Python SDK for creating, retrieving, updating, and deleting OpenItinerary docum… |
+| 2026-12-13 01:28:05 | [namandu](https://pypi.org/project/namandu/) | 0.1.0 | Araray Velho <araray@gmail.co… | 5.2 kB | The Namandu libraries in one install: llmcore (one interface to many LLM provid… |
+| 2026-12-13 01:28:20 | [nab-candidates](https://pypi.org/project/nab-candidates/) | 0.0.33 | Damian Shaw <damian.peter.sha… | 112.6 kB | Choose compatible Python package files using metadata from your installer |
+| 2026-12-13 01:33:32 | [inkscribe](https://pypi.org/project/inkscribe/) | 0.1.0 | Plyanter Viktor | 42.1 kB | A powerful, theme-based UI toolkit for beautiful and consistent CLI application… |
+| 2026-12-13 01:35:53 | [openswx-collab-core](https://pypi.org/project/openswx-collab-core/) | 0.2.0 |  | 3.0 MB | The openswx collaboration client engine: the sync rules of protocol 2, from Rust |
+| 2026-12-13 01:36:56 | [openverb-cloud-drive](https://pypi.org/project/openverb-cloud-drive/) | 0.1.0 |  | 6.2 kB |  |
+| 2026-12-13 01:39:39 | [pinconnect](https://pypi.org/project/pinconnect/) | 0.3.0 |  | 337.8 kB | Interactive pinout diagrams for documentation sites, with a visual designer |
+| 2026-12-13 01:44:45 | [eval-coverage-check](https://pypi.org/project/eval-coverage-check/) | 0.3.0 | Hermes Labs | 105.6 kB | Audit planned vs scored evaluation cases and compare Inspect AI runs locally |
+| 2026-12-13 01:47:03 | [3dstep](https://pypi.org/project/3dstep/) | 0.1.0 |  | 7.3 MB | Step-by-step interactive 3D assembly instructions for documentation sites, with… |
+| 2026-12-13 01:47:07 | [openverb-presentations](https://pypi.org/project/openverb-presentations/) | 0.1.0 |  | 5.0 kB |  |
+| 2026-12-13 01:49:23 | [md-iframe](https://pypi.org/project/md-iframe/) | 0.2.0 |  | 36.0 kB | Markdown extension that embeds HTML pages as auto-sizing iframes on MkDocs and… |
+| 2026-12-13 01:51:46 | [strucin](https://pypi.org/project/strucin/) | 0.2.0 | macitch <contact@macitch.dev> | 205.2 kB | Structural intelligence for Python repositories |
+| 2026-12-13 01:53:51 | [klyo-mcp](https://pypi.org/project/klyo-mcp/) | 0.0.1 |  | 1.9 kB | Reserved by Klyo Markets, Inc. The official Klyo MCP client will be published h… |
+| 2026-12-13 01:55:52 | [openverb-messaging](https://pypi.org/project/openverb-messaging/) | 0.1.0 |  | 5.6 kB |  |
+| 2026-12-13 01:56:37 | [hongyan-mcp](https://pypi.org/project/hongyan-mcp/) | 2026.12.6.2 | Zhang Xun <support@zhangxun.o… | 123.0 kB | Zero-dependency local stdio MCP server & Native Messaging bridge for Xiaohongsh… |
+| 2026-12-13 02:01:05 | [dup-faultline](https://pypi.org/project/dup-faultline/) | 0.2.19 | DUP Labs <gruver87@users.nore… | 229.0 kB | Honesty chaos choreographer — certify fail-closed vs silent-green. Never PASS.… |
+| 2026-12-13 02:07:06 | [open-utility-tools](https://pypi.org/project/open-utility-tools/) | 0.3.0 |  | 1.8 MB | Python bindings for local Open Utility Tools computations and agent discovery (… |
+| 2026-12-13 02:07:12 | [minigrid-rs](https://pypi.org/project/minigrid-rs/) | 0.1.0 |  | 2.0 MB | Rust-accelerated observations for MiniGrid |
+| 2026-12-13 02:08:12 | [vmware-network-insight](https://pypi.org/project/vmware-network-insight/) | 0.1.0 | Wei Zhou <zhouwei008@gmail.co… | 140.6 kB | Read-only Network Insight traffic, application and problem evidence for VMware… |
+| 2026-12-13 02:09:21 | [gestion-banco-aguagallo](https://pypi.org/project/gestion-banco-aguagallo/) | 1.0.0 | Jhonny Aguagallo | 6.7 kB | Paquete de Python para gestionar operaciones bancarias |
+| 2026-12-13 02:09:31 | [github-admin-actions](https://pypi.org/project/github-admin-actions/) | 0.0.1b4990 |  | 5.2 kB |  |
+| 2026-12-13 02:09:51 | [particert](https://pypi.org/project/particert/) | 0.1.0 | Andrés Monreal Hernández | 3.7 MB | Particle size from SEM/TEM images with a full, reproducible uncertainty budget |
+| 2026-12-13 02:10:42 | [elektro-mechanisms](https://pypi.org/project/elektro-mechanisms/) | 0.1.0 | jhnnsrs <jhnnsrs@gmail.com> | 39.0 kB | declarative, differentiable membrane mechanisms: one definition, run by Jaxley… |
+| 2026-12-13 02:11:00 | [chitti-telegram-mcp](https://pypi.org/project/chitti-telegram-mcp/) | 0.1.0 |  | 11.5 kB | Telegram Bot API as an MCP server — no dependencies, stdio transport |
+| 2026-12-13 02:11:30 | [torq-robotics](https://pypi.org/project/torq-robotics/) | 0.0.1 |  | 1.9 kB | Name reserved for: Torq core SDK and CLI (import `torq`). No functional release… |
+| 2026-12-13 02:11:32 | [torq-robotics-contract](https://pypi.org/project/torq-robotics-contract/) | 0.0.1 |  | 2.0 kB | Name reserved for: Torq contract: Pydantic schemas, StudySpec, Query DSL (impor… |
+| 2026-12-13 02:11:33 | [deskaccept](https://pypi.org/project/deskaccept/) | 0.0.0 |  | 1.8 kB | Placeholder release reserving the deskaccept name. |
+| 2026-12-13 02:11:34 | [torq-robotics-demo](https://pypi.org/project/torq-robotics-demo/) | 0.0.1 |  | 1.9 kB | Name reserved for: Torq demo plugin. No functional release yet; do not depend o… |
+| 2026-12-13 02:11:35 | [torq-robotics-lerobot](https://pypi.org/project/torq-robotics-lerobot/) | 0.0.1 |  | 2.0 kB | Name reserved for: Torq LeRobot datasets plugin. No functional release yet; do… |
+| 2026-12-13 02:12:53 | [fin-guardrail](https://pypi.org/project/fin-guardrail/) | 0.1.0 | Aleksey Naumenko | 8.3 kB | Zero-trust security & deterministic math guardrails for financial AI agents |
+| 2026-12-13 02:14:50 | [useshirley-guardian](https://pypi.org/project/useshirley-guardian/) | 0.1.0 | Shirley OS, Inc. | 25.8 kB | Official Python client for the Guardian governed intelligence API |
+| 2026-12-13 02:20:08 | [openverb-desktop-windows](https://pypi.org/project/openverb-desktop-windows/) | 0.1.0 |  | 5.8 kB |  |
