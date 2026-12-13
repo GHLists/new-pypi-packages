@@ -1,0 +1,60 @@
+created_at,package,version,author,license,size,summary
+2026-12-13T13:19:06Z,moluscca,0.1.0,,MIT,8680,"Risk maths as an API: descriptive statistics, distribution fitting, Monte Carlo, VaR, reserving and 70 actuarial methods in one call."
+2026-12-13T13:20:03Z,livery-extensions-launchers,0.0.0,Willem Kokke,MIT,20161,"Double-clickable shell and VS Code launchers at the repository root for Windows, macOS, and Linux, plus setup.ps1 for Windows PowerShell."
+2026-12-13T13:22:44Z,aioopengym,1.0.0,Joost Lekkerkerker <joostlek@outlook.com>,MIT,17630,Asynchronous Python client for openGym.
+2026-12-13T13:25:19Z,mysql-collations,0.1.0,,(MIT OR Apache-2.0) AND Unicode-3.0,725663,MySQL utf8mb4 collations implemented in Rust
+2026-12-13T13:25:53Z,xipsign-sdk,0.1.0,XipSign,MIT,108379,"XipSign's API for Python, generated from its OpenAPI document, and a check that each webhook came from XipSign."
+2026-12-13T13:28:15Z,smskody,0.1.0,"""smskody.com"" <support@smskody.com>",MIT,13281,"Python client for smskody.com virtual numbers. SMS-Activate protocol compatible: receive SMS verification codes for WhatsApp, Google, Amazon, Discord and 1400+ services."
+2026-12-13T13:29:08Z,lattice-kmc,0.1.0,Joel Herman <joelherman@g.ucla.edu>,MIT,219289,"Kinetic Monte Carlo simulation of lattice models in any dimension, with automatic choice of algorithm"
+2026-12-13T13:33:25Z,maaret,0.0.2,,MIT,1667,"Maaret. Early placeholder, see https://maaret.org"
+2026-12-13T13:33:35Z,snakeshim,0.1.0,Till Hartmann,MIT,18864,"Run Snakemake scripts from the command line, without Snakemake"
+2026-12-13T13:35:16Z,lampwork,0.1.1,,Apache-2.0,1071171,"Make, build, run and check ESP32 3D games made with the Lampwork 3D Engine: a command line and an MCP server for people and coding agents"
+2026-12-13T13:35:28Z,harsha-e,0.1.1,Harsha E,MIT,5738,A simple Python library that returns a friendly greeting.
+2026-12-13T13:41:36Z,markitfast,0.1.0,Sagar Awale,MIT,21709568,Fast Rust drop-in replacement for MarkItDown: convert documents to Markdown for LLMs
+2026-12-13T13:44:03Z,docstate-contract,0.1.0,The docstate authors,MIT,19449,Check declared contract sentences across vault and external documents
+2026-12-13T13:44:40Z,detdiff,0.1.0,detdiff contributors,MIT,78589,"Git diff for computer vision models: find exactly which images, objects and classes regressed between two detector versions."
+2026-12-13T13:46:36Z,swarmauri_innerproduct_frobeniusreal,0.1.0,Jacob Stewart,Apache-2.0,21485,Implementation of the Frobenius inner product for real-valued matrices.
+2026-12-13T13:46:39Z,gff-data-mosher,0.1.0,Jason Schlesinger <jschlesi@nig.ac.jp>,GPL-3.0-or-later,139990,Generic GFF/GFF3 data mosher/wrangler library
+2026-12-13T13:47:26Z,livery-extensions-rumdl,0.0.0,Willem Kokke,MIT,11101,"rumdl as a check of the livery workshop: the fast Rust Markdown formatter and linter, configured by the root .rumdl.toml."
+2026-12-13T13:47:42Z,data-passport,0.1.0,,Apache-2.0,181161,"Self-describing Parquet files for data catalogs: a small, versioned passport.json in the file footer."
+2026-12-13T13:48:05Z,rh-offline,0.1.0,,MIT,578138,"Reduce a finished rhinestone design onto a fixed board at fixed stone size (SS10), with physical inspection"
+2026-12-13T13:48:30Z,search-seo-skills,0.1.9,Surendran B,MIT,77719,"9 SEO & Search Console skills for AI agents as portable SKILL.md files — settled comparisons, CTR bleed, cannibalization, 301 mapping, and rich results."
+2026-12-13T13:48:48Z,swarmauri_innerproduct_hermitian,0.1.0,Jacob Stewart,Apache-2.0,23033,Concrete implementation of InnerProductBase for Hermitian inner products.
+2026-12-13T13:50:45Z,livery-extensions-ssh,0.0.0,Willem Kokke,MIT,36861,SSH static-site destination extension for the livery workshop: pure-stdlib tar-over-SSH deployment with atomic swaps and key redaction.
+2026-12-13T13:51:01Z,swarmauri_innerproduct_rkhs,0.1.0,Jacob Stewart,Apache-2.0,22276,Implements inner product from a reproducing kernel.
+2026-12-13T13:53:04Z,kerngraph,0.3.0,Rishi Verma,MIT,22863378,"The Python Graph Engine, Powered by Rust."
+2026-12-13T13:53:15Z,swarmauri_innerproduct_weightedl2,0.1.0,Jacob Stewart,Apache-2.0,27035,Weighted L2 inner product for real/complex functions.
+2026-12-13T13:54:49Z,officepilot-mcp,0.6.1,PS Vijay,MIT,233915,OfficePilot MCP — local Windows MCP server for Microsoft Office and LibreOffice documents (headless default or live visible)
+2026-12-13T13:55:24Z,swarmauri_logger_default,0.1.0,Jacob Stewart,Apache-2.0,17808,Logger implementation for Swarmauri loggers.
+2026-12-13T13:55:58Z,taqneen,0.0.1,Hujja,All rights reserved,2840,"Taqneen, the rule language of Hujja. Not released yet; this package holds the name."
+2026-12-13T13:56:46Z,secret-redactor,0.1.0,Aleksandr Filippov,MIT,748351,"Removes secrets, and only secrets, from text people wrote, with pluggable model and rule stages."
+2026-12-13T13:58:11Z,crewai-runseal,0.1.0,Brennan Zambo,,10809,A CrewAI tool that runs code through Runseal: every execution is a sealed run and the tool returns the output plus a verifiable AER-1 receipt and its verdict.
+2026-12-13T13:59:19Z,autogen-runseal,0.1.0,Brennan Zambo,,11241,An AutoGen code executor backed by Runseal: every executed code block is a sealed run and produces a verifiable AER-1 receipt.
+2026-12-13T14:00:08Z,x402-data-quality-agent-kit,0.1.0,,MIT,36871,"Budget-approved x402 tools for CSV, JSON, and public email DNS checks"
+2026-12-13T14:00:10Z,smolagents-runseal,0.1.0,Brennan Zambo,,26742,A smolagents Python executor backed by Runseal: every code action a CodeAgent executes is a sealed run and produces a verifiable AER-1 receipt.
+2026-12-13T14:00:37Z,verovo-buyer-ledger,1.12.2,,MIT,130887,Compatibility alias for the Buyer Ledger now shipped inside the unified verovo distribution.
+2026-12-13T14:00:54Z,decentdb,0.0.0.dev1,DecentDB Contributors,Apache-2.0,12238,Name reservation placeholder for the DecentDB Python driver
+2026-12-13T14:00:58Z,pydantic-ai-runseal,0.1.0,Brennan Zambo,,25089,Runseal workspace backend for Pydantic AI: every command an agent runs in its workspace is a sealed Runseal run and returns a verifiable receipt (AER-1).
+2026-12-13T14:01:49Z,gannetdata,0.1.3,,Apache-2.0,43056536,Data observability reports and alerts for dbt projects
+2026-12-13T14:02:53Z,alfbx,0.1.0,,MIT,1284822,Double-precision ufbx Cython bindings with zero-copy NumPy views for 3D GIS and mesh pipelines
+2026-12-13T14:04:13Z,studykit-cli,0.1.1,,"MIT License Copyright (c) 2026 Aditya Prasoon Permission is hereby granted, free of charge, to any…",225870,"Scaffolding CLI for AI-assisted study workspaces: subjects, modules, and a portable Teach Me agent for Copilot, Claude Code, and Cowork."
+2026-12-13T14:05:58Z,voru-mail,0.3.0,Voru Mail,MIT,9648,"Python SDK for Voru Mail — programmable email inboxes, OTP/link extraction, and PDF OCR (voru.org)"
+2026-12-13T14:06:02Z,voru-mail-mcp,0.3.0,,MIT,7199,"MCP server for Voru Mail — programmable email inboxes, OTP/link extraction, and PDF OCR (voru.org)"
+2026-12-13T14:06:18Z,cogni-e-spinid,1.1.0,"Mehrab Mahdian, Ferenc Ender, Tamas Pardy",MIT,97341,Inverse design of electrospinning process parameters with surrogate models and metaheuristic optimisers.
+2026-12-13T14:06:28Z,binforge,0.1.0a3,,MIT,4584999,"Python bindings for BinForge — a fast binary database with Struct Mode, compression, encryption, and mmap."
+2026-12-13T14:06:31Z,swarmauri_loggerformatter_border,0.1.0,Jacob Stewart,Apache-2.0,19973,A formatter that surrounds log messages with borders for visual emphasis.
+2026-12-13T14:06:35Z,samya,0.1.0,Neo Pragnya,MIT,5946416,"SAMYA (Simulation and Analysis of Mesh Yield and Adaptation): a Rust modeling kernel for equilibrium, fracture and load redistribution in connected systems, with typed Python bindings."
+2026-12-13T14:07:29Z,pgpy-sequoia,0.5.0,Dheelep,Apache-2.0,233091,"A maintained, PGPy-compatible OpenPGP layer over Sequoia PGP (pysequoia) with post-quantum key support."
+2026-12-13T14:07:51Z,ltspice-llm,1.9.1,ltspice-llm contributors,AGPL-3.0-or-later,832140,Python adapter connecting LLMs with LTspice simulator for autonomous circuit design and analysis
+2026-12-13T14:08:24Z,nambakhi,1.0.0,,MIT,61753,"TrueColor Pixel-Art Hacker Simulator TUI for PowerShell (Skull, World Map, 360 Radar, Matrix, HackerTyper)."
+2026-12-13T14:08:41Z,wasimpdf,1.0,,,27141,
+2026-12-13T14:08:56Z,swarmauri_loggerformatter_color,0.1.0,Jacob Stewart,Apache-2.0,20510,A formatter that adds ANSI color codes to log messages based on log level.
+2026-12-13T14:10:34Z,ed-game-SDL,7.0,,,14930868,A cross-platform SDL2 game engine compiled on the fly.
+2026-12-13T14:11:07Z,swarmauri_loggerformatter_contextual,0.1.0,Jacob Stewart,Apache-2.0,22109,A formatter that adds contextual information to log messages.
+2026-12-13T14:13:17Z,swarmauri_loggerformatter_html,0.1.0,Jacob Stewart,Apache-2.0,21145,Formatter that renders log messages as HTML for embedding in web pages.
+2026-12-13T14:15:34Z,swarmauri_loggerformatter_indented,0.1.0,Jacob Stewart,Apache-2.0,19996,A formatter that adds indentation to each line of a log message.
+2026-12-13T14:16:34Z,plumbnote-common,0.2.0,Nikolas Stepan / Plumbnote,MIT,1545442,"Shared PLUMBNOTE_HOME, settings, providers, AI-key storage and design system for the Plumb apps."
+2026-12-13T14:17:16Z,epdbp,1.4.3.dev1,Tideseed <info@tideseed.com>,Apache License 2.0,5175,"EPİAŞ Dâhilî Bilgi Platformu (DBP) client; installs eptr2, which ships the epdbp package"
+2026-12-13T14:17:44Z,swarmauri_loggerformatter_json,0.1.0,Jacob Stewart,Apache-2.0,20949,JSON formatter for log records.
+2026-12-13T14:19:54Z,swarmauri_loggerformatter_keyvalue,0.1.0,Jacob Stewart,Apache-2.0,20633,A formatter that renders log record attributes as key=value pairs.
+2026-12-13T14:20:04Z,fei-cli,0.0.0.dev0,,,7411,A lightweight AI agent
