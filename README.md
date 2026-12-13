@@ -8,35 +8,50 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 07:18 UTC
+## Latest list — 2026-12-13 08:18 UTC
 
-New packages created between 2026-12-13 06:18 UTC and 2026-12-13 07:18 UTC.
+New packages created between 2026-12-13 07:18 UTC and 2026-12-13 08:18 UTC.
 
-[Full CSV](data/new-packages-2026-12-13T07-18-56-072849Z.csv)
+[Full CSV](data/new-packages-2026-12-13T08-18-31-718712Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-12-13 06:19:08 | [lica-geo](https://pypi.org/project/lica-geo/) | 0.1.1 | Rafael González | 21.9 kB | LICA geolocalization & time conversion servicea |
-| 2026-12-13 06:21:22 | [pyrmathfluidtwophase](https://pypi.org/project/pyrmathfluidtwophase/) | 0.1.1 |  | 1.5 MB | Two-phase gas and liquid pipe flow: void fraction, slip and pressure gradient c… |
-| 2026-12-13 06:22:23 | [pyrmathinterp](https://pypi.org/project/pyrmathinterp/) | 0.1.1 |  | 2.5 MB | Linear, cubic spline, PCHIP, Akima, makima, bilinear and bicubic interpolation… |
-| 2026-12-13 06:23:40 | [phoon](https://pypi.org/project/phoon/) | 0.1.0 | phoon contributors | 19.6 kB | 四维时空调用库：把过去、现在、未来做成可同时调用的网格 |
-| 2026-12-13 06:29:04 | [podolay-layout](https://pypi.org/project/podolay-layout/) | 0.1.0 | "Podo Co., Ltd." <support@pod… | 16.5 kB | PodoVDP API client — print-ready PDFs from PodoLay layouts and your data |
-| 2026-12-13 06:29:24 | [muqlang](https://pypi.org/project/muqlang/) | 1.0.0 | Muqlang | 32.0 kB | مكتبة ترجمة نصية بسيطة عبر Google Translate |
-| 2026-12-13 06:40:24 | [torchregularizer](https://pypi.org/project/torchregularizer/) | 0.3.3 | Feng Gao | 480.9 kB | Regularization for PyTorch behind one interface, with the tools to tell whether… |
-| 2026-12-13 06:44:09 | [amspaint](https://pypi.org/project/amspaint/) | 1.0.0 | Booyaka101 <cbosch101@gmail.c… | 1.0 MB | Offline GPU multi-color 3D mesh auto-painting studio for Bambu Studio and OrcaS… |
-| 2026-12-13 06:54:10 | [asmjit-python](https://pypi.org/project/asmjit-python/) | 0.1.0 | asmjit-python contributors | 1.6 MB | Python bindings for AsmJit - Assembler and Compiler modes (x86_64 and RISC-V),… |
-| 2026-12-13 06:55:26 | [cindertrace](https://pypi.org/project/cindertrace/) | 0.1.0 | EthicSyber | 1.0 MB | Write KQL threat hunts in Python: typed tables, safe query building, schema che… |
-| 2026-12-13 06:58:11 | [nextpy-lite](https://pypi.org/project/nextpy-lite/) | 0.2.0 | NightDev <sherwintajan143@gma… | 39.9 kB | A small Next.js style file-based web framework in Python |
-| 2026-12-13 06:59:25 | [swarmcns](https://pypi.org/project/swarmcns/) | 2.0.0 | Nova Spivack | 6.8 MB | SwarmCNS (CNS) — the Central Nervous System for AI agents and swarms (like a CM… |
-| 2026-12-13 06:59:36 | [ovutils](https://pypi.org/project/ovutils/) | 0.2.1 |  | 194.0 kB | Zero-config CLI chat and OpenAI-compatible server for OpenVINO GenAI |
-| 2026-12-13 06:59:43 | [devflight](https://pypi.org/project/devflight/) | 0.3.1 | Innovisora AI | 188.1 kB | Read-only preflight for AI coding agents: audit Claude Code, Codex, Cursor and… |
-| 2026-12-13 07:04:04 | [agentforge-lite](https://pypi.org/project/agentforge-lite/) | 0.1.0 | rahul1613 <sisoderahul643@gma… | 117.6 kB | Minimal AI agent framework with direct HTTP providers, sandboxed tools, SQLite… |
-| 2026-12-13 07:08:08 | [ohbuba](https://pypi.org/project/ohbuba/) | 0.0.1 | ushk-png | 2.3 kB | OhBuba - a personal multi-agent assistant (under development) |
-| 2026-12-13 07:08:41 | [grue](https://pypi.org/project/grue/) | 0.0.1 |  | 4.9 kB | Container-native, Ray-inspired distributed compute backend (early preview) |
-| 2026-12-13 07:09:43 | [taut-format](https://pypi.org/project/taut-format/) | 1.4.0 | meowbutlerdev | 49.1 kB | Zero-dependency 1-byte LL(1) parser, canonical serializer, streaming truncation… |
-| 2026-12-13 07:10:29 | [kinga](https://pypi.org/project/kinga/) | 1.0.0 | EvolTechs Software Solutions | 10.2 kB | Kinga website security for Python: stop bots, password guessing, fake sign-ups… |
-| 2026-12-13 07:10:53 | [georefine-runtime](https://pypi.org/project/georefine-runtime/) | 3.7.0 | Tsotchke Research, Tsotchke C… | 460.1 kB | GeoRefine Enterprise Runtime: Precompiled Focal-E8 & Lossless GLC-FWP1 vLLM Plu… |
-| 2026-12-13 07:12:15 | [hingekit](https://pypi.org/project/hingekit/) | 1.0 | János Abonyi | 2.5 MB | Hinging hyperplane models from identification to use: trees, sums and generalis… |
-| 2026-12-13 07:13:01 | [chatboxrag](https://pypi.org/project/chatboxrag/) | 0.1.0 | Ridho Trivonanda | 204.5 kB | Ask questions about your PDFs with a local LLM (Ollama) and RAG. |
-| 2026-12-13 07:13:27 | [dromic-rs](https://pypi.org/project/dromic-rs/) | 0.5.0 | dromic contributors | 11.3 MB | Optional Rust multi-ISA SIMD & Rayon accelerator backend for dromic. |
-| 2026-12-13 07:17:53 | [acps-chem-storyteller](https://pypi.org/project/acps-chem-storyteller/) | 1.0.0 | ACPs Chem Storyteller Enginee… | 141.5 kB | 基于 acps-sdk 2.1.0 的化学史与生活化学科普多智能体工具：Historian Agent 还原元素与物质的发现史和科学家故事，Life Expl… |
+| 2026-12-13 07:20:58 | [again-cli](https://pypi.org/project/again-cli/) | 1.0.1 |  | 5.9 MB | Run a command many times with a live TUI, JSON, JSONL, or raw output |
+| 2026-12-13 07:22:54 | [omniagent-evidence](https://pypi.org/project/omniagent-evidence/) | 0.8.1 |  | 78.0 kB | Evidence verification and final-output guardrails for AI agents |
+| 2026-12-13 07:23:42 | [trustmesh-core](https://pypi.org/project/trustmesh-core/) | 1.4.4 | Bihan Banerjee | 1.3 MB | Native (Rust) matcher for TrustMesh: fast IAM action and ARN wildcard matching |
+| 2026-12-13 07:24:18 | [trustmesh](https://pypi.org/project/trustmesh/) | 1.4.4 | Bihan Banerjee | 3.5 MB | Graph-based multi-cloud IAM privilege-escalation analyzer |
+| 2026-12-13 07:24:35 | [tigrbl-codec-json](https://pypi.org/project/tigrbl-codec-json/) | 0.4.0.dev1 |  | 18.2 kB | Serialize JSON values for Tigrbl bindings. |
+| 2026-12-13 07:26:50 | [console-ui-core](https://pypi.org/project/console-ui-core/) | 1.0.0 | dprezzz | 13.6 MB | Optional compiled accelerator for console-ui (Rust, PyO3). console-ui works wit… |
+| 2026-12-13 07:28:17 | [console-ui](https://pypi.org/project/console-ui/) | 1.0.0 | dprezzz | 2.6 MB | Dependency-free text-mode UI framework for terminal apps (truecolor ANSI, keybo… |
+| 2026-12-13 07:28:35 | [conmux](https://pypi.org/project/conmux/) | 0.1.0 | dprezzz | 1.6 MB | A terminal multiplexer built on console-ui, with a flight recorder, crash-survi… |
+| 2026-12-13 07:29:14 | [auto-f1-mcp](https://pypi.org/project/auto-f1-mcp/) | 0.1.1 | Haining Yu <yhn0535@gmail.com> | 210.3 kB | AI-Powered F1 Analysis & Real-time Intelligence — MCP Server + Race Reports |
+| 2026-12-13 07:31:58 | [tigrbl-subprotocol-agentbus](https://pypi.org/project/tigrbl-subprotocol-agentbus/) | 0.4.0.dev1 |  | 19.9 kB | Declare AgentBus bindings and encode legacy messages. |
+| 2026-12-13 07:33:50 | [sideb](https://pypi.org/project/sideb/) | 0.5.0 | JLA97 | 277.7 kB | Local, explainable weekly picks from your music libraries and playlists |
+| 2026-12-13 07:39:58 | [redloom-hackbot](https://pypi.org/project/redloom-hackbot/) | 0.1.0 | RedLoom | 44.5 kB | RedLoom CLI — drive the agent-recon-harness hackbots from your terminal; scans… |
+| 2026-12-13 07:42:32 | [hl-replay](https://pypi.org/project/hl-replay/) | 0.1.1 |  | 4.8 MB | Execution simulator for Hyperliquid's L4 order book: replay the Oxford L4 datas… |
+| 2026-12-13 07:44:20 | [djlogd](https://pypi.org/project/djlogd/) | 0.1.0 | Hadi Cahyadi <cumulus13@gmail… | 28.4 kB | Non-blocking logging handler and middleware that ship Django logs to a djlogd r… |
+| 2026-12-13 07:45:21 | [cn-geo-bridge](https://pypi.org/project/cn-geo-bridge/) | 0.2.0 | yukixiao58-collab | 213.0 kB | Local MCP server and CLI for Chinese surveying and geological data cleaning, CA… |
+| 2026-12-13 07:46:30 | [runshed](https://pypi.org/project/runshed/) | 0.0.0 |  | 2.3 kB | Single-use GitHub Actions runners on your own machines, each job in a fresh VM.… |
+| 2026-12-13 07:48:21 | [pitgate](https://pypi.org/project/pitgate/) | 0.1.0 | bayrhea | 113.4 kB | Deterministic Overfitting Firewall & Explainable Pre-LLM Funnel for Autonomous… |
+| 2026-12-13 07:48:34 | [tigrbl-subprotocol-haptics](https://pypi.org/project/tigrbl-subprotocol-haptics/) | 0.4.0.dev1 |  | 19.5 kB | Declare haptics subprotocol settings. |
+| 2026-12-13 07:51:48 | [semkernels](https://pypi.org/project/semkernels/) | 0.2.0 | Nikhil V. Chandran, V. S. Ano… | 169.6 kB | Kernel methods for semantic text analysis: Topic String Kernels, Semantic Text… |
+| 2026-12-13 07:53:34 | [hachure-lattice-mt](https://pypi.org/project/hachure-lattice-mt/) | 0.1.1 |  | 281.8 kB | A tabular foundation model for joint multi-target prediction |
+| 2026-12-13 07:55:22 | [loom-context-graph](https://pypi.org/project/loom-context-graph/) | 0.2.0 |  | 215.6 kB | A local context graph that connects code, notes, and agent memories. |
+| 2026-12-13 07:56:05 | [hachure-ai](https://pypi.org/project/hachure-ai/) | 0.2.0 | Hachure AI | 11.8 kB | Hachure AI models for tabular classification and regression |
+| 2026-12-13 08:00:09 | [ctx-lint](https://pypi.org/project/ctx-lint/) | 0.2.0 | Mohamed Saad | 11.9 kB | Zero-dependency CLI linter and token-budget auditor for AI agent instruction fi… |
+| 2026-12-13 08:02:26 | [heocr-models-pointed](https://pypi.org/project/heocr-models-pointed/) | 1.0.0 | HeOCR maintainers | 37.3 MB | HeOCR's models for pointed print: the Tesseract recognizer and the pointed line… |
+| 2026-12-13 08:02:27 | [heocr-models-print](https://pypi.org/project/heocr-models-print/) | 1.0.0 | HeOCR maintainers | 40.9 MB | HeOCR's models for old print and literature: two Tesseract recognizers and the… |
+| 2026-12-13 08:02:30 | [heocr-models-modern](https://pypi.org/project/heocr-models-modern/) | 1.0.0 | HeOCR maintainers | 36.6 MB | HeOCR's models for modern documents: the Tesseract recognizer and the line read… |
+| 2026-12-13 08:04:49 | [crownscope](https://pypi.org/project/crownscope/) | 0.0.1 |  | 196.4 kB | Flags text likely to be mass-produced with generative AI, with evidence, for hu… |
+| 2026-12-13 08:05:22 | [cliq-lang](https://pypi.org/project/cliq-lang/) | 2.3.0 |  | 3.5 MB | CLIQ quantum circuit language and statevector simulator, from Python |
+| 2026-12-13 08:05:46 | [datalayer-agent-server](https://pypi.org/project/datalayer-agent-server/) | 0.0.1 | Datalayer <info@datalayer.io> | 134.4 kB |  |
+| 2026-12-13 08:08:33 | [freeall](https://pypi.org/project/freeall/) | 0.1.0 | FreeAll contributors | 2.5 MB | Agent-first collector for the world's high-value free offers: one-time credits,… |
+| 2026-12-13 08:08:37 | [mujoco-robot-kit](https://pypi.org/project/mujoco-robot-kit/) | 0.1.0a1 | bonnybabukachappilly | 6.2 kB | Unofficial toolkit for simulating robot work cells in MuJoCo. |
+| 2026-12-13 08:08:39 | [tigrbl-subprotocol-moqt](https://pypi.org/project/tigrbl-subprotocol-moqt/) | 0.4.0.dev1 |  | 20.9 kB | Declare media over QUIC subprotocol settings. |
+| 2026-12-13 08:11:34 | [datalayer-agent-ready](https://pypi.org/project/datalayer-agent-ready/) | 0.0.1 | Datalayer <info@datalayer.io> | 134.3 kB |  |
+| 2026-12-13 08:11:54 | [dynamic-dual-model](https://pypi.org/project/dynamic-dual-model/) | 9.1.0 |  | 305.8 kB | Adaptive Dual-Mode LLM Architecture with Universal HTTP/SSE Gateway and MCP Ser… |
+| 2026-12-13 08:12:30 | [mp2graph](https://pypi.org/project/mp2graph/) | 0.7.0 | mp2graph contributors | 756.0 kB | MP2Graph: printed optimization models as canonical models and typed graphs, det… |
+| 2026-12-13 08:15:45 | [berry-board-display](https://pypi.org/project/berry-board-display/) | 0.1.1 |  | 17.8 kB | Модуль экранов Berry Board |
+| 2026-12-13 08:15:48 | [berry-board-system](https://pypi.org/project/berry-board-system/) | 0.1.1 |  | 8.7 kB | Системные показатели Berry Board для Linux |
+| 2026-12-13 08:15:50 | [berry-board-client](https://pypi.org/project/berry-board-client/) | 0.1.0 |  | 3.7 kB | Оконный клиент Berry Board |
+| 2026-12-13 08:18:20 | [icso-core](https://pypi.org/project/icso-core/) | 0.1.0 |  | 872.3 kB | ICSO (Invariant Causal Sheaf-Operator) Pure-Rust Compute Library with Python/R/… |

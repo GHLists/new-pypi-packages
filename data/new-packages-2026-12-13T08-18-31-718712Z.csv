@@ -1,0 +1,40 @@
+created_at,package,version,author,license,size,summary
+2026-12-13T07:20:58Z,again-cli,1.0.1,,MIT,5864382,"Run a command many times with a live TUI, JSON, JSONL, or raw output"
+2026-12-13T07:22:54Z,omniagent-evidence,0.8.1,,Apache-2.0,78029,Evidence verification and final-output guardrails for AI agents
+2026-12-13T07:23:42Z,trustmesh-core,1.4.4,Bihan Banerjee,MIT,1342971,Native (Rust) matcher for TrustMesh: fast IAM action and ARN wildcard matching
+2026-12-13T07:24:18Z,trustmesh,1.4.4,Bihan Banerjee,MIT,3520247,Graph-based multi-cloud IAM privilege-escalation analyzer
+2026-12-13T07:24:35Z,tigrbl-codec-json,0.4.0.dev1,,Apache-2.0,18165,Serialize JSON values for Tigrbl bindings.
+2026-12-13T07:26:50Z,console-ui-core,1.0.0,dprezzz,LGPL-3.0-or-later,13619369,"Optional compiled accelerator for console-ui (Rust, PyO3). console-ui works without it."
+2026-12-13T07:28:17Z,console-ui,1.0.0,dprezzz,LGPL-3.0-or-later,2559491,"Dependency-free text-mode UI framework for terminal apps (truecolor ANSI, keyboard and mouse, Linux first, Windows 10+)."
+2026-12-13T07:28:35Z,conmux,0.1.0,dprezzz,LGPL-3.0-or-later,1641046,"A terminal multiplexer built on console-ui, with a flight recorder, crash-surviving panes and a file manager (Linux only)."
+2026-12-13T07:29:14Z,auto-f1-mcp,0.1.1,Haining Yu <yhn0535@gmail.com>,"MIT License Copyright (c) 2026 Haining Yu Permission is hereby granted, free of charge, to any pers…",210344,AI-Powered F1 Analysis & Real-time Intelligence — MCP Server + Race Reports
+2026-12-13T07:31:58Z,tigrbl-subprotocol-agentbus,0.4.0.dev1,,Apache-2.0,19872,Declare AgentBus bindings and encode legacy messages.
+2026-12-13T07:33:50Z,sideb,0.5.0,JLA97,MIT,277672,"Local, explainable weekly picks from your music libraries and playlists"
+2026-12-13T07:39:58Z,redloom-hackbot,0.1.0,RedLoom,MIT,44498,RedLoom CLI — drive the agent-recon-harness hackbots from your terminal; scans and results flow to the web app via an API key.
+2026-12-13T07:42:32Z,hl-replay,0.1.1,,MIT OR Apache-2.0,4796117,Execution simulator for Hyperliquid's L4 order book: replay the Oxford L4 dataset into Polars
+2026-12-13T07:44:20Z,djlogd,0.1.0,Hadi Cahyadi <cumulus13@gmail.com>,,28426,Non-blocking logging handler and middleware that ship Django logs to a djlogd receiver (server/receiver is not open source)
+2026-12-13T07:45:21Z,cn-geo-bridge,0.2.0,yukixiao58-collab,MIT,212976,"Local MCP server and CLI for Chinese surveying and geological data cleaning, CASS DAT conversion, GBK/UTF-8 repair, and CGCS2000 CRS preflight checks."
+2026-12-13T07:46:30Z,runshed,0.0.0,,,2340,"Single-use GitHub Actions runners on your own machines, each job in a fresh VM. Not released yet: this holds the name."
+2026-12-13T07:48:21Z,pitgate,0.1.0,bayrhea,MIT,113382,Deterministic Overfitting Firewall & Explainable Pre-LLM Funnel for Autonomous AI & DeFi Agents.
+2026-12-13T07:48:34Z,tigrbl-subprotocol-haptics,0.4.0.dev1,,Apache-2.0,19452,Declare haptics subprotocol settings.
+2026-12-13T07:51:48Z,semkernels,0.2.0,"Nikhil V. Chandran, V. S. Anoop, S. Asharaf",BSD-3-Clause,169553,"Kernel methods for semantic text analysis: Topic String Kernels, Semantic Text Kernels and Topic-Weighted Kernels"
+2026-12-13T07:53:34Z,hachure-lattice-mt,0.1.1,,Apache-2.0 AND BSD-3-Clause AND MIT,281779,A tabular foundation model for joint multi-target prediction
+2026-12-13T07:55:22Z,loom-context-graph,0.2.0,,MIT,215588,"A local context graph that connects code, notes, and agent memories."
+2026-12-13T07:56:05Z,hachure-ai,0.2.0,Hachure AI,Apache-2.0,11843,Hachure AI models for tabular classification and regression
+2026-12-13T08:00:09Z,ctx-lint,0.2.0,Mohamed Saad,MIT,11944,"Zero-dependency CLI linter and token-budget auditor for AI agent instruction files (CLAUDE.md, AGENTS.md, GEMINI.md, .cursorrules, SKILL.md)"
+2026-12-13T08:02:26Z,heocr-models-pointed,1.0.0,HeOCR maintainers,Apache-2.0,37298320,HeOCR's models for pointed print: the Tesseract recognizer and the pointed line reader
+2026-12-13T08:02:27Z,heocr-models-print,1.0.0,HeOCR maintainers,Apache-2.0,40891887,HeOCR's models for old print and literature: two Tesseract recognizers and the print line reader
+2026-12-13T08:02:30Z,heocr-models-modern,1.0.0,HeOCR maintainers,Apache-2.0,36563643,HeOCR's models for modern documents: the Tesseract recognizer and the line reader
+2026-12-13T08:04:49Z,crownscope,0.0.1,,Apache-2.0,196432,"Flags text likely to be mass-produced with generative AI, with evidence, for human review (Korean blog and shopping content)"
+2026-12-13T08:05:22Z,cliq-lang,2.3.0,,MIT,3498232,"CLIQ quantum circuit language and statevector simulator, from Python"
+2026-12-13T08:05:46Z,datalayer-agent-server,0.0.1,Datalayer <info@datalayer.io>,"BSD 3-Clause License Copyright (c) 2025, Datalayer All rights reserved. Redistribution and use in s…",134396,
+2026-12-13T08:08:33Z,freeall,0.1.0,FreeAll contributors,MIT,2520711,"Agent-first collector for the world's high-value free offers: one-time credits, daily check-ins and evergreen free tiers."
+2026-12-13T08:08:37Z,mujoco-robot-kit,0.1.0a1,bonnybabukachappilly,MIT,6157,Unofficial toolkit for simulating robot work cells in MuJoCo.
+2026-12-13T08:08:39Z,tigrbl-subprotocol-moqt,0.4.0.dev1,,Apache-2.0,20876,Declare media over QUIC subprotocol settings.
+2026-12-13T08:11:34Z,datalayer-agent-ready,0.0.1,Datalayer <info@datalayer.io>,"BSD 3-Clause License Copyright (c) 2025, Datalayer All rights reserved. Redistribution and use in s…",134262,
+2026-12-13T08:11:54Z,dynamic-dual-model,9.1.0,,MIT,305754,Adaptive Dual-Mode LLM Architecture with Universal HTTP/SSE Gateway and MCP Server
+2026-12-13T08:12:30Z,mp2graph,0.7.0,mp2graph contributors,Apache-2.0,756024,"MP2Graph: printed optimization models as canonical models and typed graphs, deterministically."
+2026-12-13T08:15:45Z,berry-board-display,0.1.1,,,17823,Модуль экранов Berry Board
+2026-12-13T08:15:48Z,berry-board-system,0.1.1,,,8729,Системные показатели Berry Board для Linux
+2026-12-13T08:15:50Z,berry-board-client,0.1.0,,,3674,Оконный клиент Berry Board
+2026-12-13T08:18:20Z,icso-core,0.1.0,,MIT OR Apache-2.0,872345,ICSO (Invariant Causal Sheaf-Operator) Pure-Rust Compute Library with Python/R/PLC Edge bindings
