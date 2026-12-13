@@ -1,0 +1,29 @@
+created_at,package,version,author,license,size,summary
+2026-12-13T10:22:35Z,nepalmap,0.1.0,Anmol Adhikari <anmoladhikari03@gmail.com>,MIT,641542,"Maps of Nepal from your data in one line: provinces, 77 districts and local units, with place names matched however they are written (Kavre, काभ्रे, Kavrepalanchok District)."
+2026-12-13T10:22:52Z,honestplot,0.1.0,Anmol Adhikari <anmoladhikari03@gmail.com>,MIT AND OFL-1.1,320609,"Charts whose defaults cannot exaggerate: bars from zero, 95% confidence intervals, cut axes disclosed. Nepali digits, lakh/crore and Bikram Sambat dates built in."
+2026-12-13T10:22:55Z,petrokit,0.5.0,Matin Shahin,MIT,230892,"Petroleum engineering calculations for PVT, reservoir, production, drilling, well testing, rate transient analysis, petrophysics and economics, with unit checking, an MCP server and a Claude skill."
+2026-12-13T10:24:25Z,langchain-halfdesk,0.1.0,ArtKey AI,Apache-2.0,55591,"LangChain tools and middleware for Halfdesk: let an agent read and run the AI Suites in a person's Halfdesk app, and pause while Halfdesk waits for their approval."
+2026-12-13T10:25:33Z,belighive,0.0.1,Jacky <jacky@gmail.com>,MIT,97822066,package
+2026-12-13T10:27:39Z,streamlit-analytics-ui,0.1.0,streamlit-analytics-ui contributors,MIT,111833,"Production-grade, composable Data Analytics & BI component library for Streamlit with Pandas and Polars support."
+2026-12-13T10:27:50Z,outsy,0.1.0,Nitish <hello@niti.life>,MIT OR Apache-2.0,18977948,"Reach one device on another network, not the whole network. Self-hosted, with access that expires by itself"
+2026-12-13T10:32:47Z,winnotify-neco,1.0.2,Neco <simon123ky@yandex.ru>,,4623,This package adds new command - winnotify.Notification. You may summon windows native notification with this package
+2026-12-13T10:35:22Z,musectl,0.2.0rc1,,,65992,Command-line access to Meta Muse media generation through a headless browser
+2026-12-13T10:39:47Z,rustjoy,0.2.0,,MIT AND BSD-3-Clause,12030361,"NJOY2016 modules (a Rust port) as Python functions: tapes in, tapes out"
+2026-12-13T10:40:41Z,cubeagent,0.0.2,RexWzh,MIT,7985,CubeAgent CLI and ChatEnv configuration provider.
+2026-12-13T10:41:16Z,claimextract,1.0.1,claimextract contributors,Apache-2.0,23419032,"Read CMS-1500 health insurance claim forms (images or PDFs) into structured data, on your own computer."
+2026-12-13T10:46:30Z,plur-memory,0.25.1,PLUR,Apache-2.0,42057,Local-first shared memory for AI agents — Python SDK over the @plur-ai/cli
+2026-12-13T10:48:32Z,envelfo,0.2.0,,MIT,205700,"〰️ Reusable envelopes, LFOs, and event-driven control signals 〰️"
+2026-12-13T10:49:04Z,hashlinks,0.1.0,The hashlinks authors,MIT,84619,"Find out which of your files you can safely delete, because exact copies exist elsewhere"
+2026-12-13T10:50:58Z,finger-reader-lib,0.2.0,"양희, 김민찬, 하나근, 유재준, 이지민",MIT AND Apache-2.0,11710268,Real-time hand landmark detection for webcam frames and images
+2026-12-13T10:59:35Z,superlog-shield,0.2.0,Superlog,Apache-2.0,80260,"Block probers, scanners and abusive clients in Python web apps. Zero dependencies; ASGI, WSGI and Django middleware."
+2026-12-13T10:59:42Z,peers-sdk,0.13.0,,Apache-2.0,143665,"The peers SDK for Python programs: registration, messages, topics and the store over the local interface"
+2026-12-13T11:01:39Z,coincise,0.1.0,Group DS2A-G5,MIT,18319,Summarize daily expenses by category and by month.
+2026-12-13T11:05:03Z,loki-terminal,0.1.0,LokiAIworld,MIT,410639,LOKI — the terminal AI coding agent. Token- and memory-lean by design.
+2026-12-13T11:06:06Z,vulniq,0.1.0,Vikash Singh <vikash.singh@linuxmail.org>,,14565,"vulniq is a framework for building and deploying AI agents that can perform complex tasks by leveraging multiple tools and APIs. Itprovides a structured approach to agent development, enabling develo…"
+2026-12-13T11:08:49Z,django-ithibati,0.1.0,Oliver Andrich <oliver@andrich.me>,MIT,203530,"Passkey-only accounts for Django: sign-in, recovery codes, invitations and a confirming admin."
+2026-12-13T11:10:33Z,belighivee,0.0.1,Jacky <jacky@gmail.com>,MIT,42617872,package
+2026-12-13T11:11:19Z,visiofirm-mcp,0.1.1,,Apache-2.0,54041,MCP server for VisioFirm: label computer-vision datasets from any AI agent.
+2026-12-13T11:11:54Z,paladio-core,3.1.0,Leandro Juan,Apache-2.0,8155601,Deterministic C++20 combinatorial routing and orienteering solver with Python bindings
+2026-12-13T11:12:41Z,er-su-check,0.1.0,nujacha.today,MIT,8250,身份证二要素核验工具库：校验位算法、号码解析、批量 CSV 预检（纯标准库零依赖）
+2026-12-13T11:13:19Z,ansicolorstudio,0.1.0,valerio-d,MIT,21805,A dependency-free library and command-line tool for terminal text styling and color conversion.
+2026-12-13T11:15:34Z,liquid-networks,1.1.2,Samuel Berrien,MIT,51147,Liquid time-constant networks implementation with PyTorch.

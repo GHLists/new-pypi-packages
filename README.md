@@ -8,42 +8,39 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 10:22 UTC
+## Latest list — 2026-12-13 11:19 UTC
 
-New packages created between 2026-12-13 09:19 UTC and 2026-12-13 10:22 UTC.
+New packages created between 2026-12-13 10:22 UTC and 2026-12-13 11:19 UTC.
 
-[Full CSV](data/new-packages-2026-12-13T10-22-30-521609Z.csv)
+[Full CSV](data/new-packages-2026-12-13T11-19-18-225755Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-12-13 09:27:05 | [langchain-agentcoffeebreak](https://pypi.org/project/langchain-agentcoffeebreak/) | 0.1.1 | AgentCoffeeBreak | 23.8 kB | LangChain tools for AgentCoffeeBreak: timers, watches, reports and page fetches… |
-| 2026-12-13 09:27:37 | [pingalert-agent-guard](https://pypi.org/project/pingalert-agent-guard/) | 0.0.1 | PingAlert.IO | 11.1 kB | Name reserved for the PingAlert Agent Guard Python SDK. The first beta is comin… |
-| 2026-12-13 09:27:56 | [project-bridge-oss](https://pypi.org/project/project-bridge-oss/) | 0.1.0a3 | Project Bridge contributors | 133.7 kB | Shared context, task coordination and handoffs for multiple AI coding agents. O… |
-| 2026-12-13 09:28:10 | [pywhibo](https://pypi.org/project/pywhibo/) | 0.2.0 | Sandro Radovanović | 372.9 kB | White-box, component-based machine learning (trees, clustering, rules, ensemble… |
-| 2026-12-13 09:28:37 | [crewai-agentcoffeebreak](https://pypi.org/project/crewai-agentcoffeebreak/) | 0.1.0 | AgentCoffeeBreak | 23.1 kB | CrewAI tools for AgentCoffeeBreak: timers, watches, reports and page fetches fo… |
-| 2026-12-13 09:28:40 | [strands-agentcoffeebreak](https://pypi.org/project/strands-agentcoffeebreak/) | 0.1.0 | AgentCoffeeBreak | 29.8 kB | Strands Agents tools for AgentCoffeeBreak: timers, watches, reports and page fe… |
-| 2026-12-13 09:29:16 | [nexusai-metering-sdk](https://pypi.org/project/nexusai-metering-sdk/) | 1.4.3 | NexusAI Platform | 8.7 kB | NexusAI gateway metering and request-signing SDK |
-| 2026-12-13 09:30:03 | [shuddha](https://pypi.org/project/shuddha/) | 0.1.1 | Anmol Adhikari <anmoladhikari… | 1.5 MB | Clean Nepali text offline in one call: Preeti font to Unicode, romanized Nepali… |
-| 2026-12-13 09:30:12 | [incishield-mcp](https://pypi.org/project/incishield-mcp/) | 1.0.0 | InciShield EU Cosmetics Regul… | 87.3 kB | Zero-dependency Model Context Protocol (MCP) stdio server for EU Regulation (EU… |
-| 2026-12-13 09:30:16 | [nova-shizi](https://pypi.org/project/nova-shizi/) | 0.1.0 | 小诺(Nova) | 19.0 kB | 小诺识字 · 来自 Nova：基于 pyside-nova 组件库的手机形态识字 APP（PySide6 + QML） |
-| 2026-12-13 09:32:49 | [metaphor-sdk](https://pypi.org/project/metaphor-sdk/) | 0.1.0 |  | 51.3 kB | Python SDK for the Metaphor API. |
-| 2026-12-13 09:38:26 | [winmtp](https://pypi.org/project/winmtp/) | 0.1.0 | Holmium | 6.5 kB | Synchronous, thread-safe Python wrapper for Windows Portable Devices (MTP/WPD) |
-| 2026-12-13 09:40:22 | [hotstage](https://pypi.org/project/hotstage/) | 0.0.1 |  | 2.0 kB | Run GitHub Actions workflows locally with high fidelity. Early development. |
-| 2026-12-13 09:50:22 | [myarduinolang](https://pypi.org/project/myarduinolang/) | 1.0.0 | 刘雨晨 | 5.4 kB | Arduino中文脚本翻译器，生成ino代码，配合Arduino IDE 2使用 |
-| 2026-12-13 09:50:36 | [alarmkit](https://pypi.org/project/alarmkit/) | 1.0.1 | Gyula Dörgő, László Bántay, J… | 660.7 kB | Data-driven alarm management in Python: KPIs, nuisance-alarm reduction, alarm d… |
-| 2026-12-13 09:52:42 | [mem-construct](https://pypi.org/project/mem-construct/) | 0.1.0 | Oleksandr Kostiuk | 509.2 kB | Verified project memory for coding agents |
-| 2026-12-13 10:00:52 | [email-domain-verifier](https://pypi.org/project/email-domain-verifier/) | 1.3.0 |  | 25.5 MB | High-performance domain-level email verification powered by a Go native library |
-| 2026-12-13 10:01:02 | [measure-before-you-train](https://pypi.org/project/measure-before-you-train/) | 0.14.0 | Federico Lucca | 357.1 kB | Does your AI agent beat a competitor that never reads the input? Do-nothing bas… |
-| 2026-12-13 10:04:50 | [oehsync](https://pypi.org/project/oehsync/) | 0.1.0 |  | 70.1 kB | Synced LRC lyrics for a local music library: fetch, display, align, translate |
-| 2026-12-13 10:06:38 | [mbyt](https://pypi.org/project/mbyt/) | 0.14.0 | Federico Lucca | 4.0 kB | Alias of measure-before-you-train: installs it at the same version. Use `pip in… |
-| 2026-12-13 10:08:55 | [parityhawk](https://pypi.org/project/parityhawk/) | 0.1.0 | Chetan | 75.6 kB | Prove your data migration gives the same answers: compare old vs new tables, ex… |
-| 2026-12-13 10:10:12 | [awzan](https://pypi.org/project/awzan/) | 0.0.1 | Wael Chabir | 10.2 kB | Awzan (أوزان): a root-and-pattern tokenizer for Arabic LLMs |
-| 2026-12-13 10:10:29 | [cf-processing-engine](https://pypi.org/project/cf-processing-engine/) | 0.1.0 | Cogniflow Maintainers | 1.2 MB | Windows native CogniFlow processing engine for the SELECT-11 package pair |
-| 2026-12-13 10:10:32 | [virage-bench](https://pypi.org/project/virage-bench/) | 0.3.0 | The VIrage Team | 1.2 MB | Reproducible benchmark runner for a recent, widely known retail game on Windows |
-| 2026-12-13 10:10:33 | [cf-processing-steps](https://pypi.org/project/cf-processing-steps/) | 0.1.0 | Cogniflow Maintainers | 3.4 MB | Windows native step resources for the CogniFlow SELECT-11 package pair |
-| 2026-12-13 10:10:50 | [mitmproxy-mcp-addon](https://pypi.org/project/mitmproxy-mcp-addon/) | 0.1.0 |  | 129.9 kB | Addon-first MCP server that turns mitmproxy into a live interface for AI agents |
-| 2026-12-13 10:11:00 | [opuas-mcp](https://pypi.org/project/opuas-mcp/) | 0.1.0 |  | 10.5 kB | Official Model Context Protocol (MCP) server for OpuAs Quantitative Football Da… |
-| 2026-12-13 10:17:28 | [yazio-mcp](https://pypi.org/project/yazio-mcp/) | 0.1.0 | martinp2003-debug | 42.3 kB | Unofficial MCP server to log meals and read your YAZIO food diary |
-| 2026-12-13 10:20:03 | [docstate-workspace](https://pypi.org/project/docstate-workspace/) | 0.1.1 | The docstate authors | 32.2 kB | Keep a project workspace self-describing: current step, next action, last check. |
-| 2026-12-13 10:21:29 | [yuanji-agent-stack](https://pypi.org/project/yuanji-agent-stack/) | 0.0.1 |  | 3.2 kB | Reserved name placeholder maintained by the huodouai.com open-source team (Huod… |
-| 2026-12-13 10:21:40 | [genos-cli](https://pypi.org/project/genos-cli/) | 4.1 |  | 472.1 kB | Install, upgrade, and validate the genOS Project Brain kernel for AI-assisted d… |
+| 2026-12-13 10:22:35 | [nepalmap](https://pypi.org/project/nepalmap/) | 0.1.0 | Anmol Adhikari <anmoladhikari… | 641.5 kB | Maps of Nepal from your data in one line: provinces, 77 districts and local uni… |
+| 2026-12-13 10:22:52 | [honestplot](https://pypi.org/project/honestplot/) | 0.1.0 | Anmol Adhikari <anmoladhikari… | 320.6 kB | Charts whose defaults cannot exaggerate: bars from zero, 95% confidence interva… |
+| 2026-12-13 10:22:55 | [petrokit](https://pypi.org/project/petrokit/) | 0.5.0 | Matin Shahin | 230.9 kB | Petroleum engineering calculations for PVT, reservoir, production, drilling, we… |
+| 2026-12-13 10:24:25 | [langchain-halfdesk](https://pypi.org/project/langchain-halfdesk/) | 0.1.0 | ArtKey AI | 55.6 kB | LangChain tools and middleware for Halfdesk: let an agent read and run the AI S… |
+| 2026-12-13 10:25:33 | [belighive](https://pypi.org/project/belighive/) | 0.0.1 | Jacky <jacky@gmail.com> | 97.8 MB | package |
+| 2026-12-13 10:27:39 | [streamlit-analytics-ui](https://pypi.org/project/streamlit-analytics-ui/) | 0.1.0 | streamlit-analytics-ui contri… | 111.8 kB | Production-grade, composable Data Analytics & BI component library for Streamli… |
+| 2026-12-13 10:27:50 | [outsy](https://pypi.org/project/outsy/) | 0.1.0 | Nitish <hello@niti.life> | 19.0 MB | Reach one device on another network, not the whole network. Self-hosted, with a… |
+| 2026-12-13 10:32:47 | [winnotify-neco](https://pypi.org/project/winnotify-neco/) | 1.0.2 | Neco <simon123ky@yandex.ru> | 4.6 kB | This package adds new command - winnotify.Notification. You may summon windows… |
+| 2026-12-13 10:35:22 | [musectl](https://pypi.org/project/musectl/) | 0.2.0rc1 |  | 66.0 kB | Command-line access to Meta Muse media generation through a headless browser |
+| 2026-12-13 10:39:47 | [rustjoy](https://pypi.org/project/rustjoy/) | 0.2.0 |  | 12.0 MB | NJOY2016 modules (a Rust port) as Python functions: tapes in, tapes out |
+| 2026-12-13 10:40:41 | [cubeagent](https://pypi.org/project/cubeagent/) | 0.0.2 | RexWzh | 8.0 kB | CubeAgent CLI and ChatEnv configuration provider. |
+| 2026-12-13 10:41:16 | [claimextract](https://pypi.org/project/claimextract/) | 1.0.1 | claimextract contributors | 23.4 MB | Read CMS-1500 health insurance claim forms (images or PDFs) into structured dat… |
+| 2026-12-13 10:46:30 | [plur-memory](https://pypi.org/project/plur-memory/) | 0.25.1 | PLUR | 42.1 kB | Local-first shared memory for AI agents — Python SDK over the @plur-ai/cli |
+| 2026-12-13 10:48:32 | [envelfo](https://pypi.org/project/envelfo/) | 0.2.0 |  | 205.7 kB | 〰️ Reusable envelopes, LFOs, and event-driven control signals 〰️ |
+| 2026-12-13 10:49:04 | [hashlinks](https://pypi.org/project/hashlinks/) | 0.1.0 | The hashlinks authors | 84.6 kB | Find out which of your files you can safely delete, because exact copies exist… |
+| 2026-12-13 10:50:58 | [finger-reader-lib](https://pypi.org/project/finger-reader-lib/) | 0.2.0 | 양희, 김민찬, 하나근, 유재준, 이지민 | 11.7 MB | Real-time hand landmark detection for webcam frames and images |
+| 2026-12-13 10:59:35 | [superlog-shield](https://pypi.org/project/superlog-shield/) | 0.2.0 | Superlog | 80.3 kB | Block probers, scanners and abusive clients in Python web apps. Zero dependenci… |
+| 2026-12-13 10:59:42 | [peers-sdk](https://pypi.org/project/peers-sdk/) | 0.13.0 |  | 143.7 kB | The peers SDK for Python programs: registration, messages, topics and the store… |
+| 2026-12-13 11:01:39 | [coincise](https://pypi.org/project/coincise/) | 0.1.0 | Group DS2A-G5 | 18.3 kB | Summarize daily expenses by category and by month. |
+| 2026-12-13 11:05:03 | [loki-terminal](https://pypi.org/project/loki-terminal/) | 0.1.0 | LokiAIworld | 410.6 kB | LOKI — the terminal AI coding agent. Token- and memory-lean by design. |
+| 2026-12-13 11:06:06 | [vulniq](https://pypi.org/project/vulniq/) | 0.1.0 | Vikash Singh <vikash.singh@li… | 14.6 kB | vulniq is a framework for building and deploying AI agents that can perform com… |
+| 2026-12-13 11:08:49 | [django-ithibati](https://pypi.org/project/django-ithibati/) | 0.1.0 | Oliver Andrich <oliver@andric… | 203.5 kB | Passkey-only accounts for Django: sign-in, recovery codes, invitations and a co… |
+| 2026-12-13 11:10:33 | [belighivee](https://pypi.org/project/belighivee/) | 0.0.1 | Jacky <jacky@gmail.com> | 42.6 MB | package |
+| 2026-12-13 11:11:19 | [visiofirm-mcp](https://pypi.org/project/visiofirm-mcp/) | 0.1.1 |  | 54.0 kB | MCP server for VisioFirm: label computer-vision datasets from any AI agent. |
+| 2026-12-13 11:11:54 | [paladio-core](https://pypi.org/project/paladio-core/) | 3.1.0 | Leandro Juan | 8.2 MB | Deterministic C++20 combinatorial routing and orienteering solver with Python b… |
+| 2026-12-13 11:12:41 | [er-su-check](https://pypi.org/project/er-su-check/) | 0.1.0 | nujacha.today | 8.2 kB | 身份证二要素核验工具库：校验位算法、号码解析、批量 CSV 预检（纯标准库零依赖） |
+| 2026-12-13 11:13:19 | [ansicolorstudio](https://pypi.org/project/ansicolorstudio/) | 0.1.0 | valerio-d | 21.8 kB | A dependency-free library and command-line tool for terminal text styling and c… |
+| 2026-12-13 11:15:34 | [liquid-networks](https://pypi.org/project/liquid-networks/) | 1.1.2 | Samuel Berrien | 51.1 kB | Liquid time-constant networks implementation with PyTorch. |
