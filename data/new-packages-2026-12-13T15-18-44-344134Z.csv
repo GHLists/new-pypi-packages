@@ -1,0 +1,58 @@
+created_at,package,version,author,license,size,summary
+2026-12-13T13:54:27Z,livery-extensions-issues,0.0.0,Willem Kokke,MIT,31660,"Optional work-tracking extension for the livery workshop: mounts `fm issue.*`, links `fm start` and `fm submit` to issues, and declares repository issues governance."
+2026-12-13T13:58:19Z,livery-toolroom-registry,0.5.0,Willem Kokke,MIT,373354,The bench where toolroom's typed tool handles are made and refreshed.
+2026-12-13T14:01:24Z,livery-extensions-scikit-build-core,0.0.0,Willem Kokke,MIT,49571,"Native Python extension modules built with scikit-build-core and CMake (without requiring Conan or nanobind): deferred toolroom installs, dependency-aware stale-binary rebuilds and test narrowing, ho…"
+2026-12-13T14:12:36Z,livery-extensions-queue,0.0.1,Willem Kokke,MIT,95179,"Cross-forge serial merge queue for the livery workshop: orders labelled pull requests FIFO, updates behind-base heads, evicts conflicts and red CI, and merges green entries."
+2026-12-13T14:21:45Z,cardmove-bazi,1.0.0,CardMove Studio <contact@next-move.cn>,MIT,59885,"Deterministic True Solar Time BaZi (Four Pillars), 64 I Ching Hexagrams, Hourly Qi Men Dun Jia, Chinese Almanac & Remote MCP client for Python AI agents."
+2026-12-13T14:21:56Z,notify-human-mcp,0.2.1,Ruxconk,MIT,124896,"MCP server that pings a Discord webhook whenever the LLM needs your attention, shaped by per-install editable instructions."
+2026-12-13T14:22:06Z,swarmauri_loggerformatter_logger,0.1.0,Jacob Stewart,Apache-2.0,18463,Logger Formatter implementation for Swarmauri logger formatters.
+2026-12-13T14:22:16Z,sethucms,0.1.0,,MIT,26324,"Python client for the SethuCMS API. List, filter, page and write records in any connected database."
+2026-12-13T14:23:14Z,tameshi,0.1.0,,,299656,A benchmark and evaluation framework for AI agents
+2026-12-13T14:24:22Z,swarmauri_loggerformatter_multiline,0.1.0,Jacob Stewart,Apache-2.0,21294,A formatter that ensures consistent formatting for multi-line log messages.
+2026-12-13T14:24:43Z,eos-client,0.1.0,ladidadida <ladidadida@mailbox.org>,MIT,24640,Typed async client for the Akkudoktor EOS REST API
+2026-12-13T14:26:48Z,swarmauri_loggerhandler_email,0.1.0,Jacob Stewart,Apache-2.0,21052,A handler that sends log messages via email using SMTP.
+2026-12-13T14:28:24Z,framesafe,0.1.0,Jiyanshu Jain,MIT,32050,Reliable JSON serialization for Pandas DataFrames and NumPy objects.
+2026-12-13T14:28:58Z,vulcan-lcd,0.1.0,OceanCity Studio,MIT,61816,Unofficial Python driver for the LCD smart screen on Colorful iGame Vulcan GPUs (LCD5A)
+2026-12-13T14:29:05Z,swarmauri_loggerhandler_file,0.1.0,Jacob Stewart,Apache-2.0,19964,A handler for logging messages to a file on disk.
+2026-12-13T14:29:51Z,modcluster,0.2.0,David Oluyale,Apache-2.0,102386,"Specialist AI models for Python, with a hosted API, a local runtime, a CLI, and a local HTTP server."
+2026-12-13T14:31:25Z,swarmauri_loggerhandler_http,0.1.0,Jacob Stewart,Apache-2.0,20599,Handler for sending log records to an HTTP endpoint.
+2026-12-13T14:33:57Z,swarmauri_loggerhandler_https,0.1.0,Jacob Stewart,Apache-2.0,21931,A logging handler that sends log records over HTTPS to a specified endpoint.
+2026-12-13T14:34:09Z,md2vec,0.1.0,zhangst0413,MIT,66040,文档 → Markdown → 语义分块 → 向量库（含可选的 OCR/ASR/Office 转换）
+2026-12-13T14:37:14Z,swarmauri_loggerhandler_memory,0.1.0,Jacob Stewart,Apache-2.0,20522,"A handler that stores logging records in memory until a capacity is reached, then flushes to a target handler."
+2026-12-13T14:37:46Z,harmony-use,0.3.0,harmony-use contributors,MIT,252069,"Computer-use toolkit for HarmonyOS PC, tablet, and phone"
+2026-12-13T14:38:11Z,openai-agents-logbrew,0.1.0,LogBrew,MIT,21107,"OpenAI Agents SDK tracing processor that sends agent, model, tool, and handoff spans, token counts, and errors to LogBrew."
+2026-12-13T14:39:35Z,swarmauri_loggerhandler_null,0.1.0,Jacob Stewart,Apache-2.0,19162,A no-op handler that silently ignores all logging records.
+2026-12-13T14:43:37Z,lammpsx,1.0.0,Faris Muhammad,MIT,743826,"The fastest LAMMPS dump reader: a C core with an MDAnalysis-style API, exact to the bit"
+2026-12-13T14:46:46Z,arkhai-eventing,0.1.0,,MIT,35102,Declared kinds of event recorded in their producer's transaction and delivered at least once to each consumer's destinations
+2026-12-13T14:47:04Z,arkhai-keyset-aead,0.1.0,,MIT,7686,"Authenticated encryption with associated data under a Tink keyset: ciphertexts that name their key, and verified re-encryption under the primary"
+2026-12-13T14:47:22Z,arkhai-request-replay,0.1.0,,MIT,24896,"Replay refusal, exact-retry resolution and in-flight leasing over an opaque request key, with durable stores"
+2026-12-13T14:47:32Z,asked,0.0.1,Wouter Trappers,MIT,149944,"Claude remembers what you asked before: locally, encrypted, in your languages, and only what you approve."
+2026-12-13T14:47:38Z,arkhai-kit-authenticated-requests,0.2.0,,MIT,23358,"The admission core every marketplace authority authenticates its requests through: version 3 verification, replay reservation, exact-retry resolution, and signed answers"
+2026-12-13T14:47:52Z,arkhai-kit-introduction-custody,0.2.0,,MIT,22140,"Introduction custody: the encrypted, one-way-redacted contacts of every introduction a host makes"
+2026-12-13T14:48:08Z,arkhai-kit-introduction-custody-contracts,0.1.0,,MIT,5130,"Introduction custody's contracts: the bounds on a contact, a role and a context, the retention disclosure's terms and the deleted outcome's code"
+2026-12-13T14:48:21Z,arkhai-kit-contact-exchange-storefront,0.1.0,,MIT,24032,"The storefront's runtime of contact exchange: the introduction routes' service, custody, migrations and loops"
+2026-12-13T14:48:38Z,cf-pipeline-engine-spec,0.1.0,Cogniflow Maintainers,GPL-3,7855,CogniFlow pipeline engine semantic contract and validation resources.
+2026-12-13T14:49:51Z,facetsieve,1.4.1,,Apache-2.0,23394,Portable REST disclosure policies and a FastMCP stdio server
+2026-12-13T14:51:00Z,esjson,0.1.0,Erich Seifert <dev@erichseifert.de>,MIT OR Apache-2.0,2537959,"Fast, memory-safe drop-in replacement for Python's json module: same API and byte-identical output, Rust core, CPython 3.10-3.15 incl. free-threaded"
+2026-12-13T14:52:30Z,bugretrace,0.3.0,,,22999,Reproduce bugs from examples and verify small repairs
+2026-12-13T14:53:31Z,selfheal-k8s,0.1.0,,MIT,37238,"Guarded, LLM-assisted self-healing for Kubernetes Deployments. Dry-run by default."
+2026-12-13T14:53:37Z,serpentine3d,0.16.0,Chisomo Banzi,MIT,3166171,"Open-source NURBS modeller and drafting tool for Linux, Windows and macOS, with an AI assistant and an MCP server"
+2026-12-13T14:55:13Z,officium,0.0.0,,MIT OR Apache-2.0,1953,"Officium: build, validate and evolve departments of AI agents, with humans approving every step toward autonomy. Early placeholder; see the repository."
+2026-12-13T14:56:56Z,pdf2doc-layout,0.1.0,HenokAsaye,MIT,95611,"Convert PDF to editable Word (.docx) documents that keep the PDF's layout. A library and CLI, usable in place of pdf2docx."
+2026-12-13T14:58:41Z,tomlkit-rs,0.1.0,Brixton Pham <117471232+brixtonpham@users.noreply.github.com>,MIT,3428850,"Fast, style-preserving Rust drop-in replacement for Python's tomlkit, backed by toml_edit"
+2026-12-13T15:00:40Z,mbyt-mcp,0.15.1,Federico Lucca,MIT,4537,"MCP server of measure-before-you-train: do-nothing baselines, intervals and a ship / fix / not-shown decision for AI agents, from local files."
+2026-12-13T15:01:32Z,cmutorch,0.1.0,,,5889,The PyTorch interface used in CMU's introductory machine learning lectures
+2026-12-13T15:03:25Z,taiwan-phonetics,1.0.0,Den Patin 丁丹旭,MIT,57759,"Mandarin as written and spoken in Taiwan: zhuyin, Hanyu Pinyin, Tongyong Pinyin, Wade–Giles, MPS II and tone sandhi"
+2026-12-13T15:04:50Z,react-autodoc,0.1.0.dev0,Rafael Henter <rafael@henter.com.br>,MIT,120834,AI-assisted functional documentation for React applications
+2026-12-13T15:07:33Z,dspace-cli,0.1.0,Michał Pasternak <michal.dtz@gmail.com>,MIT,101463,"Unofficial, independent command line client for the DSpace 7-10 REST API (not affiliated with DSpace or LYRASIS): log in once, browse collections, search and show items, and import publications (meta…"
+2026-12-13T15:11:02Z,aiofenecon,0.3.0,dneprojects,Apache-2.0,46432,Async client for the local REST/JSON and Modbus/TCP interfaces of FENECON FEMS (OpenEMS Edge).
+2026-12-13T15:11:10Z,lib-python-v1-7,1.7.1,,,16061,
+2026-12-13T15:11:41Z,india-business-mcp,0.1.0,Kriskav,MIT,115316,"MCP server for Indian business checks: GSTIN, PAN, IFSC bank codes and PIN codes."
+2026-12-13T15:12:55Z,libvia,1.0.0a0,,MIT,211427945,"Via world compiler, terrain worker, libraries and Python SDK."
+2026-12-13T15:13:07Z,tei-tools,0.1.0,Michał Pasternak <michal.dtz@gmail.com>,MIT,58411,"GROBID TEI XML to a review spreadsheet (XLSX/CSV) for library staff, and the reviewed spreadsheet to Dublin Core JSON records for DSpace import."
+2026-12-13T15:14:38Z,readalong,0.3.0,Aditya Bavadekar,Apache-2.0,92502,Read any text on screen aloud with local TTS and live word highlighting; auto-speak coding agents' replies.
+2026-12-13T15:14:42Z,workweaver-memory,0.3.3,Workweaver,MIT,48891,Python SDK for WorkMemory + Workweaver Substrate — your AI's long-term brain
+2026-12-13T15:14:44Z,workmemory-adapter-openai,0.3.3,,MIT,13722,OpenAI function tools and middleware for WorkMemory — persistent memory + substrate (decision_trace/precedents/replay/contest/awareness_snapshot/subscribe_events) for OpenAI agents
+2026-12-13T15:14:45Z,workmemory-adapter-langchain,0.3.3,,MIT,11293,LangChain adapter for WorkMemory — persistent memory + substrate (v0.2.0) for LangChain chains and agents
+2026-12-13T15:14:47Z,workmemory-bash,0.3.3,Workweaver,MIT,24858,Virtual-bash SDK over WorkMemory — the Workweaver answer to Supermemory's @supermemory/bash (#9840).
+2026-12-13T15:16:29Z,plugness-onto,0.1.6,,MIT OR Apache-2.0,6968476,Plugness onto frontend for Windows x64
