@@ -1,0 +1,32 @@
+created_at,package,version,author,license,size,summary
+2026-12-13T09:27:05Z,langchain-agentcoffeebreak,0.1.1,AgentCoffeeBreak,MIT,23792,"LangChain tools for AgentCoffeeBreak: timers, watches, reports and page fetches for agents."
+2026-12-13T09:27:37Z,pingalert-agent-guard,0.0.1,PingAlert.IO,Apache-2.0,11057,Name reserved for the PingAlert Agent Guard Python SDK. The first beta is coming; see the GitHub repository.
+2026-12-13T09:27:56Z,project-bridge-oss,0.1.0a3,Project Bridge contributors,MIT,133715,"Shared context, task coordination and handoffs for multiple AI coding agents. One project. Multiple agents. Shared context."
+2026-12-13T09:28:10Z,pywhibo,0.2.0,Sandro Radovanović,GPL-3.0-or-later,372918,"White-box, component-based machine learning (trees, clustering, rules, ensembles, kNN, Bayesian networks) compatible with scikit-learn (WhiBo)."
+2026-12-13T09:28:37Z,crewai-agentcoffeebreak,0.1.0,AgentCoffeeBreak,MIT,23118,"CrewAI tools for AgentCoffeeBreak: timers, watches, reports and page fetches for agent crews."
+2026-12-13T09:28:40Z,strands-agentcoffeebreak,0.1.0,AgentCoffeeBreak,MIT,29806,"Strands Agents tools for AgentCoffeeBreak: timers, watches, reports and page fetches."
+2026-12-13T09:29:16Z,nexusai-metering-sdk,1.4.3,NexusAI Platform,Proprietary,8676,NexusAI gateway metering and request-signing SDK
+2026-12-13T09:30:03Z,shuddha,0.1.1,Anmol Adhikari <anmoladhikari03@gmail.com>,MIT,1475980,"Clean Nepali text offline in one call: Preeti font to Unicode, romanized Nepali to Devanagari, broken vowel signs repaired, Nepali numbers. No API key, no model download, no dependencies."
+2026-12-13T09:30:12Z,incishield-mcp,1.0.0,InciShield EU Cosmetics Regulatory Engineering,MIT License Copyright (c) 2026 FolkKey / ExploitFirst Security Engineering Permission is hereby gra…,87328,"Zero-dependency Model Context Protocol (MCP) stdio server for EU Regulation (EU) 2023/1545 cosmetic 82-allergen 10/100 ppm threshold calculation, essential-oil GC-MS allergen breakdown & prohibited H…"
+2026-12-13T09:30:16Z,nova-shizi,0.1.0,小诺(Nova),MIT,19043,小诺识字 · 来自 Nova：基于 pyside-nova 组件库的手机形态识字 APP（PySide6 + QML）
+2026-12-13T09:32:49Z,metaphor-sdk,0.1.0,,Apache-2.0,51349,Python SDK for the Metaphor API.
+2026-12-13T09:38:26Z,winmtp,0.1.0,Holmium,MIT,6454,"Synchronous, thread-safe Python wrapper for Windows Portable Devices (MTP/WPD)"
+2026-12-13T09:40:22Z,hotstage,0.0.1,,Apache-2.0,2046,Run GitHub Actions workflows locally with high fidelity. Early development.
+2026-12-13T09:50:22Z,myarduinolang,1.0.0,刘雨晨,,5449,Arduino中文脚本翻译器，生成ino代码，配合Arduino IDE 2使用
+2026-12-13T09:50:36Z,alarmkit,1.0.1,"Gyula Dörgő, László Bántay, János Abonyi",MIT,660718,"Data-driven alarm management in Python: KPIs, nuisance-alarm reduction, alarm design, correlation and causality, temporal patterns and suppression rules, alarm floods, prediction, fault diagnosis, op…"
+2026-12-13T09:52:42Z,mem-construct,0.1.0,Oleksandr Kostiuk,MIT,509221,Verified project memory for coding agents
+2026-12-13T10:00:52Z,email-domain-verifier,1.3.0,,ISC,25539624,High-performance domain-level email verification powered by a Go native library
+2026-12-13T10:01:02Z,measure-before-you-train,0.14.0,Federico Lucca,MIT,357140,"Does your AI agent beat a competitor that never reads the input? Do-nothing baselines, grouped-bootstrap intervals, costly-miss counts and a ship / fix / not-shown decision, offline."
+2026-12-13T10:04:50Z,oehsync,0.1.0,,GPL-3.0-or-later,70114,"Synced LRC lyrics for a local music library: fetch, display, align, translate"
+2026-12-13T10:06:38Z,mbyt,0.14.0,Federico Lucca,MIT,3992,Alias of measure-before-you-train: installs it at the same version. Use `pip install measure-before-you-train`.
+2026-12-13T10:08:55Z,parityhawk,0.1.0,Chetan,MIT,75606,"Prove your data migration gives the same answers: compare old vs new tables, explain every difference in plain English, offline."
+2026-12-13T10:10:12Z,awzan,0.0.1,Wael Chabir,Apache-2.0,10208,Awzan (أوزان): a root-and-pattern tokenizer for Arabic LLMs
+2026-12-13T10:10:29Z,cf-processing-engine,0.1.0,Cogniflow Maintainers,,1192691,Windows native CogniFlow processing engine for the SELECT-11 package pair
+2026-12-13T10:10:32Z,virage-bench,0.3.0,The VIrage Team,MIT AND GPL-3.0-or-later AND BSD-2-Clause AND CC-BY-4.0,1247537,"Reproducible benchmark runner for a recent, widely known retail game on Windows"
+2026-12-13T10:10:33Z,cf-processing-steps,0.1.0,Cogniflow Maintainers,,3389548,Windows native step resources for the CogniFlow SELECT-11 package pair
+2026-12-13T10:10:50Z,mitmproxy-mcp-addon,0.1.0,,MIT,129882,Addon-first MCP server that turns mitmproxy into a live interface for AI agents
+2026-12-13T10:11:00Z,opuas-mcp,0.1.0,,MIT,10532,Official Model Context Protocol (MCP) server for OpuAs Quantitative Football Data API.
+2026-12-13T10:17:28Z,yazio-mcp,0.1.0,martinp2003-debug,MIT,42324,Unofficial MCP server to log meals and read your YAZIO food diary
+2026-12-13T10:20:03Z,docstate-workspace,0.1.1,The docstate authors,MIT,32241,"Keep a project workspace self-describing: current step, next action, last check."
+2026-12-13T10:21:29Z,yuanji-agent-stack,0.0.1,,MIT,3188,Reserved name placeholder maintained by the huodouai.com open-source team (Huodou Cloud AIOS).
+2026-12-13T10:21:40Z,genos-cli,4.1,,,472116,"Install, upgrade, and validate the genOS Project Brain kernel for AI-assisted development."
