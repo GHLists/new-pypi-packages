@@ -1,0 +1,33 @@
+created_at,package,version,author,license,size,summary
+2026-12-12T23:20:31Z,leadchart,0.0.2,Thor Whalen,MIT,68619,"One lead-sheet model (key, meter, sections, chords, melody, all beat-timed) and format casts to it on i2.castgraph"
+2026-12-12T23:20:41Z,lingologos,0.2.1,,CC0-1.0,442826,Grammatical induction engine and neuro-symbolic synthesis
+2026-12-12T23:21:12Z,gizmol,0.3.0,,MIT OR Apache-2.0,66650610,"A viewer of molecules and simulations, and its Python module: draw and measure them from scripts and notebooks"
+2026-12-12T23:21:16Z,cot-to-lattice,0.1.0,,MIT,13221,Bidirectional translation between Cursor on Target and Anduril Lattice entities
+2026-12-12T23:22:12Z,webdef,0.0.0,,,6546,List HTTP routes and operation IDs from a local OpenAPI document.
+2026-12-12T23:24:49Z,biolang,1.9.0,Raj Bandi <oriclabsau@gmail.com>,MIT,96298169,"The BioLang bioinformatics engine in Python: run BioLang, and call its builtins with Python values"
+2026-12-12T23:27:34Z,doxtr-slice,0.1.0,Jens Frey <jens.frey@coffeecrew.org>,MIT,148209,"Extract curated parts, chapters, documents, and subsections from Sphinx/Doxtr knowledge bases into self-contained sites, PDFs, EPUBs, or standalone projects"
+2026-12-12T23:30:55Z,nanotape,0.1.0,dupspirit <dupspirit@gmail.com>,MIT,604262,A lightweight Python toolkit for everyday data problems.
+2026-12-12T23:36:38Z,datasette-auth-atproto,0.1,Simon Willison,Apache-2.0,64140,Sign in to Datasette with Bluesky and the Atmosphere ecosystem
+2026-12-12T23:41:32Z,openverb-spreadsheets,0.1.0,,,6225,
+2026-12-12T23:42:21Z,underpincore,0.4.0,Tealslabs,MIT,179627,"Building blocks for Python services on AWS Lambda: handlers, logging with redaction, DynamoDB and PostgreSQL repositories, users and organisations, and feature flags."
+2026-12-12T23:43:42Z,syren,0.5.0,,GPL-3.0-or-later,132267,MCP server for true-scale Blender scenes and real-device camera renders
+2026-12-12T23:47:41Z,mechaml,0.1.0,MechaML <info@mechaml.com>,MIT,2699645,Official MechaML AI Engine & SDK — Run Qareen and all MechaML (.qrn) models locally at high speed
+2026-12-12T23:54:30Z,clankerlang,0.0.1,VoodooMods,Apache-2.0,11958,"Clanker, a programming language for microcontrollers. Coming soon."
+2026-12-12T23:55:38Z,sdcx-keypad,0.1.0,parsaj-dev,MIT,132185,Linux driver and CLI for USB macropads and keyboards on the SDCX / SDINNOVATION protocol
+2026-12-12T23:56:00Z,pyseqarray,0.2.0,Xiuwen Zheng <zhengxwen@gmail.com>,GPL-3.0-only,40896486,Python Interface to SeqArray GDS Files for Data Management of Whole-Genome Sequence Variant Calls
+2026-12-12T23:56:09Z,agport,0.1.0,,,111225,Persistent local coding-agent sessions for humans and other agents
+2026-12-12T23:58:42Z,pxr-sdr,26.11,,,29974229,Shader Definition Registry used in OpenUSD
+2026-12-12T23:59:03Z,psuctl,0.7.51,Nicola Coretti <nico.coretti@gmail.com>,MIT OR Apache-2.0,1677989,"Python interface to control Korad, Tenma, RS, Velleman, Stamos, and other compatible power supplies via their serial interface."
+2026-12-12T23:59:32Z,pxr-sdr-dev,26.11,,,32730411,C++ headers and CMake config for developing with pxr-sdr
+2026-12-13T00:01:25Z,flatbread-xl,0.2.0,"""L.C. Vriend"" <vanboefer@gmail.com>",GPL-3.0-or-later,78321,"Python library for exporting pandas DataFrames to Excel with customizable layouts, styling, and formatting."
+2026-12-13T00:02:44Z,agent-kakao,1.4.0,,MIT,466639,"KakaoTalk for Windows and macOS as a CLI and MCP server for AI agents, with allowlisted rooms and send limits"
+2026-12-13T00:04:02Z,rtllink,0.5.2,rtllink contributors,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",1013013,"Unmodified Verilog/SystemVerilog to Lean 4 transition models with cross-check, vacuity/mutation audit and Stateful X checks"
+2026-12-13T00:04:14Z,distmeasures,0.1.0,"Mohamed Hosni <m.hosni@umi.ac.ma>, Jaouad Zerhouni <j.zerhouni@edu.umi.ac.ma>, Amine Faris <a.faris…",MIT,1105322,A comprehensive library of distance and similarity measures
+2026-12-13T00:04:52Z,autessa-agents,0.1.0,"Autessa, Inc.",Apache-2.0,22926,"Talk to your deployed Autessa agents: conversations, replies and file attachments."
+2026-12-13T00:05:14Z,autessa-synth,0.1.0,"Autessa, Inc.",Apache-2.0,24020,"Generate synthetic data with Autessa: schemas, rows, review jobs, eval cases and test seeds."
+2026-12-13T00:05:36Z,autessa-cards,0.1.0,"Autessa, Inc.",Apache-2.0,48422,"Let your AI agent ask to pay with Autessa Agent Cards: purchases, subscriptions and bill pay from a prepaid balance, with a person's approval when needed."
+2026-12-13T00:05:57Z,autessa-sdk,0.1.0,"Autessa, Inc.",Apache-2.0,15803,"Every Autessa feature in one install: firewall, SecurePass redaction, RAG, messaging, phone, evals, approvals, Agent Cards, agents and synthetic data."
+2026-12-13T00:09:03Z,muse-media,0.1.0,,,7165,Command-line access to Meta Muse media generation through a headless browser
+2026-12-13T00:17:32Z,ncvista,0.11.0,"Nirmal Mathew Alex <nalex2023@my.fit.edu>, May Wong <mwong@ucar.edu>, Jimy Dudhia <dudhia@ucar.edu>…",MIT,104268,The lat/lon viewer add-on for gmpas: netCDF grids and Zarr stores
+2026-12-13T00:18:32Z,ai-media-api-benchmarks,2026.12.13,GenMagic <hello@genmagic.co>,"MIT (code), CC-BY-4.0 (data)",28627,"Price per output and production render time (median, p90) for every AI image, video, voice and music model on one OpenAI-compatible API."
+2026-12-13T00:19:49Z,sdcwatch,0.1.1,Rahul Gupta,Apache-2.0,88678,Find GPUs that compute wrong answers silently: a few-minute health check plus in-run detection for PyTorch

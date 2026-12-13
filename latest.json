@@ -1,13 +1,13 @@
 {
   "list": {
-    "count": 31,
-    "from": "2026-12-12T22:19:36.10704Z",
-    "path": "data/new-packages-2026-12-12T23-18-41-994477Z.csv",
-    "to": "2026-12-12T23:18:41.994477Z"
+    "count": 32,
+    "from": "2026-12-12T23:18:41.994477Z",
+    "path": "data/new-packages-2026-12-13T00-21-42-774355Z.csv",
+    "to": "2026-12-13T00:21:42.774355Z"
   },
   "pending": [
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-12T22:24:50Z",
       "package": "claude-utils",
       "since": "2026-12-12T22:19:36.10704Z",
@@ -15,20 +15,27 @@
     },
     {
       "attempts": 4,
-      "created_at": "2026-12-12T20:00:29Z",
-      "package": "horizonlabs-auth-client",
-      "since": "2026-12-12T19:19:20.617918Z",
-      "version": null
-    },
-    {
-      "attempts": 3,
       "created_at": "2026-12-12T20:56:46Z",
       "package": "remote-ssh-mcp-server",
       "since": "2026-12-12T20:18:32.240208Z",
       "version": null
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-13T00:11:51Z",
+      "package": "repo2pdf-studio",
+      "since": "2026-12-12T23:18:41.994477Z",
+      "version": null
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-12T23:41:16Z",
+      "package": "veyzl",
+      "since": "2026-12-12T23:18:41.994477Z",
+      "version": null
     }
   ],
-  "serial": 45012652,
+  "serial": 45014169,
   "source_truncated": false,
-  "window": "2026-12-12T23:18:41.994477Z"
+  "window": "2026-12-13T00:21:42.774355Z"
 }
