@@ -1,0 +1,48 @@
+created_at,package,version,author,license,size,summary
+2026-12-13T05:22:33Z,entropyscan,0.1.2,ErenYeager1836 <erenyeager1836@users.noreply.github.com>,MIT,66255,Lightweight secret scanner for local directories and git history with Shannon entropy analysis.
+2026-12-13T05:22:57Z,aistudio-dataset-guard,1.0.0rc2,Bingrong Lyu,MIT,227150,"Safety-first dataset upload guard for Baidu AI Studio: preflight checks, Git LFS protection, post-upload pointer/size verification, incremental sync, auto-fix/split, and SHA-256 manifest-authorized c…"
+2026-12-13T05:25:22Z,tigrbl-framing-varint-length,0.4.0.dev1,,Apache-2.0,19062,Frame records with variable-length integer prefixes.
+2026-12-13T05:27:38Z,spintoolkit,1.7.0,,BSD-3-Clause,221865675,Spin simulations and spin-wave spectra
+2026-12-13T05:28:17Z,gfml-mcp,0.0.1,Thanh Ngo LLC,Apache-2.0,970,Official MCP server for GlassFundamentals primary-source financial & macro research (placeholder)
+2026-12-13T05:28:49Z,pgz,0.1.0,,MIT,8072,Inspect PGZ LiDAR recording indexes and locate scans by timestamp
+2026-12-13T05:30:41Z,biogax,1.0.0,BioGA-X Team <brent88310070@gmail.com>,MIT,84899,A multi-objective genetic algorithm framework via explainable AI for biological sequence optimization
+2026-12-13T05:30:57Z,webcrawl-sdk,0.1.0,Brainfish AI <support@webcrawl.app>,MIT,34068,"Official Python SDK for Webcrawl (search, scrape, parse, map, crawl, extract)"
+2026-12-13T05:31:27Z,nickelring-measure,0.1.0b1,Tealslabs,MIT,10891,Send product events to Nickelring from Python
+2026-12-13T05:31:45Z,certbot-dns-interserver,0.1.0,"""Interserver, Inc"" <support@interserver.net>",MIT,42689,InterServer DNS Authenticator plugin for Certbot
+2026-12-13T05:32:24Z,tigrbl-framing-whole-message,0.4.0.dev1,,Apache-2.0,18203,Use a complete transport message as a record.
+2026-12-13T05:33:31Z,atomli-dispersion,0.2.2,,LGPL-3.0-or-later,32117956,Independent DFT-D3 and DFT-D4/D4S/revD4 dispersion engine for Atomli
+2026-12-13T05:33:58Z,dqgrid,2026.12.12,Dani Anggoro P,Apache-2.0,73760,"DataFrame-like fluent data grid for Marimo, Jupyter, Plotly Dash, Flask, Django, Streamlit, Kivy, and Desktop (pywebview)."
+2026-12-13T05:36:03Z,tonglyu,0.1.1,tonglyu contributors,Apache-2.0,36178,同律 tonglyu —— 场·谐振·拓扑建模算子组（R0-R5），纯标准库单文件，附 MCP stdio 服务
+2026-12-13T05:38:00Z,canything,0.2.0,,MIT,113740,"Port anything to C, one verified piece at a time: record the original's behavior, replay it against the C port, refuse to pass when they differ."
+2026-12-13T05:40:09Z,tree-sitter-plum,1.0.2,Elixpo and the Plumlang contributors <hello@elixpo.com>,MIT,491540,Tree-sitter grammar for Plumlang
+2026-12-13T05:41:06Z,pyrmatharchgeom,0.1.1,,MIT OR Apache-2.0,2158279,"Calculate roof, stair, ramp, arc, area, volume and sun shading geometry of buildings."
+2026-12-13T05:43:17Z,tree-sitter-sas-lang,0.1.0,,Apache-2.0,5415356,SAS grammar for tree-sitter
+2026-12-13T05:43:37Z,safe-fetch-guard,0.1.0,Agustín Poblete,Apache-2.0,51061,Defensive URL validation and IP-pinned HTTP requests
+2026-12-13T05:44:44Z,irs-1099-2026,1.0.0,,MIT,29847,Offline TY2026 1099-NEC state routing and 1099-DA lot and de minimis starter checks
+2026-12-13T05:46:17Z,tigrbl-ops-control,0.4.0.dev1,,Apache-2.0,21056,Provide reusable application control operations.
+2026-12-13T05:46:48Z,pyrmathfluidcompressible,0.1.1,,MIT OR Apache-2.0,2581139,"Compressible flow of a perfect gas: isentropic, normal and oblique shock, Prandtl-Meyer, Fanno and Rayleigh."
+2026-12-13T05:48:50Z,docsync-ai,0.1.0,Roshan RK Vashista,MIT,133714,"Self-healing technical documentation: detect docs made stale by code changes, and fix them."
+2026-12-13T05:48:52Z,rfc5646,0.1.0,,,823061,Language tags and locale reference data for Python
+2026-12-13T05:48:59Z,hep-xsec,0.3.0,Derek Grove <derek.william.grove@cern.ch>,(MIT OR Apache-2.0) AND CC-BY-4.0 AND LicenseRef-LHCTopWG-TWiki AND LicenseRef-LHCHWG-TWiki,20989371,"Offline-first, typed particle physics cross-section lookup, validation, interpolation, and deterministic lockfile engine."
+2026-12-13T05:53:54Z,tigrbl-ops-stream,0.4.0.dev1,,Apache-2.0,23817,Manage logical streams and application flow control.
+2026-12-13T05:53:56Z,zhiyi,0.1.1,Kai,Required Notice: Copyright (c) 2026 Kai (https://github.com/Kai-Li-Solo-Dev/Zhiyi) # Additional Per…,674690,"A disciplined, fail-closed AI engineering harness for maintainable software."
+2026-12-13T05:58:43Z,systemone-gateway,0.1.0,EDKarlsson,Apache-2.0,170057,One local endpoint for many System One decision models
+2026-12-13T06:00:50Z,tt-finetune-runtime-payload-004,0.3,,,83773804,TT-Finetune SDK payload 004
+2026-12-13T06:01:53Z,tt-finetune-runtime-payload-005,0.3,,,83773804,TT-Finetune SDK payload 005
+2026-12-13T06:02:31Z,tt-finetune-runtime-payload-006,0.3,,,83773799,TT-Finetune SDK payload 006
+2026-12-13T06:02:36Z,tt-finetune,0.3,,,6561,LoRA and PEFT training on Tenstorrent Blackhole
+2026-12-13T06:04:16Z,tide-jobs,0.1.0,yubraaj11,MIT,44281,"Durable, OOM-resilient background job processing on arq + Redis"
+2026-12-13T06:07:32Z,opensend-sdk,1.0.0,OpenSend,MIT,131841,"The Python SDK of OpenSend: send and receive email, and manage broadcasts, contacts, templates, automations and webhooks."
+2026-12-13T06:09:05Z,sythonlab-file-generation,0.1.0,José Angel Alvarez Abraira <sythonlab@gmail.com>,MIT,110385,"Sython Lab File Generation: build text, JSON, HTML, PDF, Excel, ZIP and vCard files from plain data structures or dataclasses, with the look of each tenant, in one call."
+2026-12-13T06:10:00Z,rtl8814au,1.0.0,Andrei,MIT AND ISC,4085470,"Low-level control API for the rtl8814au Wi-Fi driver: nl80211, ethtool, sysfs and monitor calls from Python, one manifest shared with the driver"
+2026-12-13T06:11:06Z,xipdrive-sdk,0.1.0,,MIT,83061,
+2026-12-13T06:11:14Z,reg-my-ip-server,1.0.0,Xeth Hung <admin@xethh.me>,GPL-3.0-only,39567,"HTTP server for reg-my-ip: machines register IPs, applications fetch IP lists"
+2026-12-13T06:11:30Z,pyrmathfluidparticles,0.1.1,,MIT OR Apache-2.0,2469162,"Calculate particle drag, settling velocity, packed-bed pressure drop and minimum fluidization."
+2026-12-13T06:11:46Z,pyrmathcubiceos,0.1.1,,MIT OR Apache-2.0,1982172,"Gas and liquid properties and phase equilibrium from cubic equations of state (SRK, Peng-Robinson)."
+2026-12-13T06:12:09Z,devs-you-mcp,0.1.2,"""devs.you Community"" <hello@devs.you>",MIT,20771,"Official Model Context Protocol (MCP) server for devs.you — query real-world AI coding benchmarks, developer tool reviews, cloud pricing pitfalls, and curated collections in Claude Code, Cursor, and…"
+2026-12-13T06:13:10Z,JOT-STT,0.1,Jotdeep singh,,1907,this is speech to text package created by jotdeep singh
+2026-12-13T06:13:11Z,JOT-STT-JOTDEEP,0.1,Jotdeep singh,,1995,this is speech to text package created by jotdeep singh
+2026-12-13T06:13:32Z,ugot-simulator,0.1.0,,MIT,932053,A simulated UGOT robot for programs written with UBTECH's ugot SDK
+2026-12-13T06:15:29Z,zhiyilink,0.2.2,,Apache-2.0,3337454,"Type-checker for Specs — deterministic, zero-LLM Spec <-> Code drift checker"
+2026-12-13T06:15:34Z,zhiyienv,0.3.0,,Apache-2.0,97786,"Type-checker for Env Vars — deterministic, zero-LLM, boundary-aware env & config checker"
+2026-12-13T06:15:47Z,twitchio-theme,0.1.0,EvieePy,MIT AND OFL-1.1 AND ISC,285496,A light and dark Sphinx HTML theme with a styled Python API reference and keyboard search.
