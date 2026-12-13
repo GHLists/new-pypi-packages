@@ -1,0 +1,45 @@
+created_at,package,version,author,license,size,summary
+2026-12-13T22:17:44Z,rio-web,0.1.0,Ju Lin <soasme@gmail.com>,MIT,213252,Rio extension: chat with Rio in a local web page.
+2026-12-13T22:17:46Z,pyrmathoptimsmall,0.1.1,,MIT OR Apache-2.0,2338517,"Small optimizers for Python: Brent, Nelder-Mead, Powell, Levenberg-Marquardt, derivatives and covariance."
+2026-12-13T22:19:25Z,rio-memory,0.1.0,Ju Lin <soasme@gmail.com>,MIT,10658,"Rio extension: project notes and earlier sessions that carry across runs, via /mnt/memory."
+2026-12-13T22:19:34Z,pyrmathconv,0.1.1,,MIT OR Apache-2.0,2489092,"Discrete convolution, correlation, FFT and Wiener deconvolution for Python."
+2026-12-13T22:23:50Z,cloneparity,1.1.0,,MIT,172518,"Your project works. But does a fresh clone? Finds the minimal, verified set of local files and settings your build or tests silently depend on."
+2026-12-13T22:23:53Z,pyrmathqmc,0.1.1,,MIT OR Apache-2.0,3614330,"Quasi-Monte Carlo points and discrepancies for Python: Halton, Sobol, lattice rules and Owen scrambling."
+2026-12-13T22:23:55Z,gebsecure-integrations,0.1.0,GebSecure,Apache-2.0,70089,"GebSecure guards for AI agent frameworks: OpenAI Agents SDK, LangChain, LangGraph, CrewAI, AutoGen, Semantic Kernel, LlamaIndex"
+2026-12-13T22:25:14Z,xlscriptpy,0.1.0,Will Dunlop <willdunlop.ai@gmail.com>,MIT,105086,A scripting language for busy professionals
+2026-12-13T22:25:40Z,tomltechradar,0.1.0,dbairport,MIT,45645,"A technology radar from one TOML file: picture, page, movements and an editor schema"
+2026-12-13T22:26:10Z,pyrmathaerobasic,0.1.1,,MIT OR Apache-2.0,2487691,"Basic aerodynamics: NACA airfoils, thin-airfoil theory, panels, lifting line and vortex lattice."
+2026-12-13T22:28:04Z,fail-closed-gate,0.1.0,Ruiqi Tan,"MIT License Copyright (c) 2026 Ruiqi Tan Permission is hereby granted, free of charge, to any perso…",42345,"Human-in-the-loop approval gate for AI agents and pipelines: file-backed requests, an append-only decision ledger, and a timeout that never counts as consent."
+2026-12-13T22:28:12Z,schedule-sentinel,0.1.0,Ruiqi Tan,"MIT License Copyright (c) 2026 Ruiqi Tan Permission is hereby granted, free of charge, to any perso…",33875,"Open-source, self-hosted cron job monitoring without a SaaS: a registry of every scheduled job plus a verifier that catches jobs failing silently, missed heartbeats and crontab drift."
+2026-12-13T22:29:18Z,uv-build-vcs,0.1.0,Behrang Behjoo,MIT,42464,Package versions from git tags for projects that use uv's build backend
+2026-12-13T22:30:18Z,numerical-relativity,0.8.0a1,Niels Christian Nielsen,,5467394,"Numerical relativity from Python: run files, results as NumPy arrays, waveform analysis (Z4c, mesh refinement, fluids, CPU and GPU)"
+2026-12-13T22:30:29Z,emtrace-core,0.1.0,Jonas Beyer <reyeb.sanoj@googlemail.com>,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",122814,Pure-Python core library for parsing emtrace records and decoding trace streams.
+2026-12-13T22:32:28Z,stlfix,2.2.0,bathiggs,MIT,36559,"Repair broken 3D-printing meshes (STL, 3MF, OBJ) from the command line, for any slicer or printer."
+2026-12-13T22:33:01Z,openbrainstore-cli,0.1.0,,MIT,24217,"Launch AI agents with their approved OpenBrainStore setup: instructions, skills and hooks"
+2026-12-13T22:35:07Z,hawken,1.2.0,hawken,MIT,121606,"Check what an agent skill, Claude Code plugin or MCP server claims against what its code does"
+2026-12-13T22:37:40Z,digitsum,0.1.0,Richard,MIT,3530,A lightweight Python library for calculating the sum of digits in numbers and numeric strings.
+2026-12-13T22:40:10Z,mialib-grypfonrouter,0.1.0,gryPFonrouter,MIT,53322,"Libreria personale modulare per analisi dati, termodinamica, simulazioni fisiche, Game of Life, percolazione e pixel art"
+2026-12-13T22:40:56Z,amazon-listing-checker-ar,0.3.0,,MIT,22459,Arabic-friendly pre-upload checks for Amazon listing spreadsheets
+2026-12-13T22:41:23Z,mft167x,0.1.0,Daniel Glaser,MIT,24468,Python library and CLI for the Fluke 1672 / 1673 FC / 1674 FC multifunction installation testers (an alternative to TruTest)
+2026-12-13T22:43:43Z,aluxurywatch,1.0.0,AluxuryWatch <Support@AluxuryWatch.com>,MIT,16806,"Official CLI, Python SDK and local MCP server for the AluxuryWatch store API: search the replica (not original) watch catalog, read options and prices in ILS, build a checkout link."
+2026-12-13T22:44:13Z,sondrix,0.1.1,Hira Barton,LicenseRef-Proprietary,26424,Vibrating-wire sonde post-processing for merged flight data
+2026-12-13T22:49:54Z,pyrmathpsychro,0.1.1,,MIT OR Apache-2.0,2360990,"Psychrometrics (moist air) for Python: dew point, wet bulb, humidity, enthalpy, density in SI and IP units."
+2026-12-13T22:53:38Z,gitscenario,0.1.0,mqfarooqi1,Apache-2.0,174751,"Repository behavioural intelligence: turn test suites into evidence-backed, queryable behaviour models."
+2026-12-13T22:54:11Z,ovos-skill-knockknock,0.1.0a1,emkay-voice,Apache-2.0,209123,"Knock knock and other jokes, told as a game - and add your own: teach it a joke and who taught it. Offline. Made for Emkay, works on any OpenVoiceOS"
+2026-12-13T22:54:30Z,pyrite-probe,0.1.0,Aayush Jamuar,Apache-2.0,86379,An MCP server whose tools help a coding agent check the risky cases of a fix before it says the fix works.
+2026-12-13T22:56:22Z,tigrbl-framing-jsonrpc,0.4.1,,Apache-2.0,20389,Prepare and validate JSON-RPC envelopes independently of serialization and record boundaries.
+2026-12-13T23:03:16Z,pr-drift,0.1.0,Murat Can Ozdemir <mrtcnozdemir@gmail.com>,MIT,69250,Unsupervised pull request drift detector using zstd compression
+2026-12-13T23:04:11Z,rb2-workflows,0.0.1rc1,,MIT,16086,"Configurable, operator-run workflows behind the launcher console — a serve extension"
+2026-12-13T23:04:13Z,jccs-typescript,1.0.0,,GPL-3.0-or-later,1294684,"Official TypeScript addon of JCCS: Google TypeScript Style Guide and TypeScript team guidance checks, with a pure-Python TypeScript frontend."
+2026-12-13T23:04:30Z,meta-analysis-audit-toolkit,0.2.0,Ikken Aisin,MIT,15256,"Audit PRISMA counts, effect sizes, heterogeneity, RoB and GRADE tables for systematic reviews"
+2026-12-13T23:06:49Z,cloudchaymber,0.1.0,Josh Bailey <josh@overlyspecific.com>,Apache-2.0,910163,"6502/6510 instruction semantics and value flow: P-Code templates, opcode roles and dependences, a dataflow framework, index ranges and exact value-set steps."
+2026-12-13T23:07:11Z,ivf2,2.0.0b4,Jonas Lindemann,MIT AND OFL-1.1 AND Apache-2.0 AND BSD-3-Clause AND Zlib AND BSL-1.0 AND FTL AND libpng-2.0 AND bzi…,22475006,Interactive 3D graphics and scientific visualisation with OpenGL
+2026-12-13T23:07:18Z,ovos-skill-molbo,0.1.0a1,emkay-voice,Apache-2.0,211441,"The Danish Molbo stories about the wise people of Mols, retold from 1862 and told in every Emkay language - also a common reading provider. Offline. Made for Emkay, works on any OpenVoiceOS"
+2026-12-13T23:07:53Z,xmedi-mcp,0.2.0,XMedi Data <351029365+xmedi-data@users.noreply.github.com>,MIT,20682,极媒数据 MCP：用自己的 API Key 调用新媒体数据
+2026-12-13T23:07:58Z,strave-sdk,0.3.0,,MIT,118479,"Official Python SDK for Strave API v2: Rainbow Six Siege tournaments, live data, and esports statistics."
+2026-12-13T23:09:04Z,woocommerce-catalog-checker-ar,0.1.0,,MIT,17029,Arabic-friendly checks for WooCommerce product export CSV files
+2026-12-13T23:10:50Z,prism-denoise,0.1.0a1,Nikhil Iyer and PRISM contributors,GPL-3.0-only,18108699,Denoising workbench with bundled DeepCAD-RT teacher and causal ConvGRU student training
+2026-12-13T23:11:23Z,operate-grokbot-plugin,2.0.0,Operate Technology R&D LLC <support@operate.center>,MIT,17321,Official Operate.Center Universal Marketplace toolset & remote MCP connector for Grokbot and xAI Grok agents (full 28-tool parity + v1 compat + OAuth 2.1 + deterministic human-approval gates).
+2026-12-13T23:13:52Z,tigrbl-codecs,0.4.1,,Apache-2.0,18949,Resolve serialization specifications to codec providers.
+2026-12-13T23:17:33Z,agents-wire,0.1.0,Lolaplex,MIT,59727,"Versioned wire contract, canonical serialization, HLC, actor grammar, and conformance vectors for the Lolaplex op log."
+2026-12-13T23:18:54Z,nano-mcp,0.0.0,,BSD-3-Clause,2326,Read-only Model Context Protocol server for the nano node RPC

@@ -1,48 +1,20 @@
 {
   "list": {
-    "count": 41,
-    "from": "2026-12-13T21:21:16.566106Z",
-    "path": "data/new-packages-2026-12-13T22-18-31-80053Z.csv",
-    "to": "2026-12-13T22:18:31.80053Z"
+    "count": 44,
+    "from": "2026-12-13T22:18:31.80053Z",
+    "path": "data/new-packages-2026-12-13T23-19-05-312727Z.csv",
+    "to": "2026-12-13T23:19:05.312727Z"
   },
   "pending": [
     {
-      "attempts": 4,
-      "created_at": "2026-12-13T19:06:12Z",
-      "package": "envlib-ingest-tdc",
-      "since": "2026-12-13T18:19:43.151156Z",
-      "version": "0.1.0"
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-13T19:05:56Z",
-      "package": "envlib-ingest-trc",
-      "since": "2026-12-13T18:19:43.151156Z",
-      "version": "0.1.0"
-    },
-    {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-13T20:27:57Z",
       "package": "miloco",
       "since": "2026-12-13T20:18:40.317514Z",
       "version": "99.0.0"
-    },
-    {
-      "attempts": 1,
-      "created_at": "2026-12-13T22:17:46Z",
-      "package": "pyrmathoptimsmall",
-      "since": "2026-12-13T21:21:16.566106Z",
-      "version": "0.1.1"
-    },
-    {
-      "attempts": 1,
-      "created_at": "2026-12-13T22:17:44Z",
-      "package": "rio-web",
-      "since": "2026-12-13T21:21:16.566106Z",
-      "version": "0.1.0"
     }
   ],
-  "serial": 45054737,
+  "serial": 45056741,
   "source_truncated": false,
-  "window": "2026-12-13T22:18:31.80053Z"
+  "window": "2026-12-13T23:19:05.312727Z"
 }
