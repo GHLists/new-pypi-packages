@@ -1,48 +1,48 @@
 {
   "list": {
-    "count": 38,
-    "from": "2026-12-13T18:19:43.151156Z",
-    "path": "data/new-packages-2026-12-13T19-18-41-962491Z.csv",
-    "to": "2026-12-13T19:18:41.962491Z"
+    "count": 35,
+    "from": "2026-12-13T19:18:41.962491Z",
+    "path": "data/new-packages-2026-12-13T20-18-40-317514Z.csv",
+    "to": "2026-12-13T20:18:40.317514Z"
   },
   "pending": [
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-13T18:02:24Z",
       "package": "aether-framework-cli",
       "since": "2026-12-13T17:21:43.491581Z",
       "version": "0.1.0"
     },
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-13T18:02:25Z",
       "package": "aether-framework-config",
       "since": "2026-12-13T17:21:43.491581Z",
       "version": "0.1.0"
     },
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-13T18:02:26Z",
       "package": "aether-framework-core",
       "since": "2026-12-13T17:21:43.491581Z",
       "version": "0.1.0"
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-13T19:06:12Z",
       "package": "envlib-ingest-tdc",
       "since": "2026-12-13T18:19:43.151156Z",
       "version": "0.1.0"
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-13T19:05:56Z",
       "package": "envlib-ingest-trc",
       "since": "2026-12-13T18:19:43.151156Z",
       "version": "0.1.0"
     },
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-13T17:54:03Z",
       "package": "flask-smore-better",
       "since": "2026-12-13T17:21:43.491581Z",
@@ -50,20 +50,20 @@
     },
     {
       "attempts": 4,
-      "created_at": "2026-12-13T15:33:58Z",
-      "package": "flightspect",
-      "since": "2026-12-13T15:18:44.344134Z",
-      "version": "0.1.0"
-    },
-    {
-      "attempts": 3,
       "created_at": "2026-12-13T17:08:47Z",
       "package": "homechart-client",
       "since": "2026-12-13T16:18:45.757768Z",
       "version": "2026.12.13"
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-13T20:18:26Z",
+      "package": "mapglobe",
+      "since": "2026-12-13T19:18:41.962491Z",
+      "version": null
     }
   ],
-  "serial": 45048510,
+  "serial": 45050762,
   "source_truncated": false,
-  "window": "2026-12-13T19:18:41.962491Z"
+  "window": "2026-12-13T20:18:40.317514Z"
 }

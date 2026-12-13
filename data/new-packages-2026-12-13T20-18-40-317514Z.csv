@@ -1,0 +1,36 @@
+created_at,package,version,author,license,size,summary
+2026-12-13T19:18:51Z,prowl-bench,0.4.0,Prowl <dev@prowl.world>,Apache-2.0,617990,Measure whether an AI agent can actually use your API or MCP server: agent-readiness scores across 8 dimensions.
+2026-12-13T19:21:57Z,sansbarrier,0.1.1,SansBarrier contributors,MIT,71678,Because readable text should be readable by everyone.
+2026-12-13T19:24:24Z,svd-stm32,2026.12.13,Pavel Revak <pavel.revak@gmail.com>,MIT AND Apache-2.0 AND BSD-3-Clause,56227834,SVD (System View Description) files for STM32 microcontrollers
+2026-12-13T19:24:47Z,ctxzip,0.0.1,ctxzip contributors,MIT,78182,Ultra-fast codebase packer for LLM context windows
+2026-12-13T19:25:49Z,openpyxl-pivots,0.3.0,,MIT,134386,Native PivotTable creation for openpyxl
+2026-12-13T19:27:01Z,aftercode,0.1.0,Emre Can Yeşilyurt <emre@yesilyurt.me>,MIT,108614,Side-pane TUI that reviews your Claude Code prompts and teaches the key technique behind each code change.
+2026-12-13T19:27:14Z,commodities,0.1.0,A115 Limited,Apache-2.0,23073,"Commodity market rules as code: settlement periods, gas days and units, each with its source and test vectors. Starts with Great Britain."
+2026-12-13T19:27:32Z,dei-rag,2.0.0,kodetr <t4nwi12@gmail.com>,MIT,151077,Dependency-Aware and Evidence-Invariant Retrieval-Augmented Generation via Conic RKHS Witness Aggregation and Copy-Null Adaptive Stopping
+2026-12-13T19:30:14Z,mcp-glassbox,0.1.0,Rajeev Jain,Apache-2.0,250392,"Local flight recorder for MCP servers: readable HTML reports, history, passive security checks, replay and HAR/OTLP export."
+2026-12-13T19:34:23Z,hw-ai-probe,0.3.1,Assis Júnior,MIT,245990,"Vendor-agnostic AI hardware inventory and benchmarks: what the machine has, what runs, how fast and with how much memory (JSON output). No dependencies in the core."
+2026-12-13T19:36:57Z,ontolint-profile,0.2.0,Arnaud Gelas <arnaudgelas+ontolint@gmail.com>,Apache-2.0,244639,Profile how RDF data populates an ontology
+2026-12-13T19:38:10Z,thermocluster,0.1.0,,BSD-3-Clause,1047493,End-to-end thermodynamic maps of galaxy clusters from Chandra and XMM-Newton
+2026-12-13T19:39:41Z,rhizalo,0.3.0,Shan Asif,MIT,259762,"Offline, dependency-graph root-cause engine for distributed systems."
+2026-12-13T19:39:43Z,aaah,0.2.0,,MIT,107943,"Ansible as a Harness: atomic edits, validation, and AST refactoring for AI coding agents"
+2026-12-13T19:40:32Z,apple-mail-mcp-server,0.1.0,Sanjay Sunil,MIT,129645,"MCP server for Apple Mail on macOS: instant search and reading across all your accounts, plus safe, confirmed sending of real, properly threaded emails. Works with Claude, Claude Code, Cursor and any…"
+2026-12-13T19:41:15Z,gpuflare,0.1.0,,MIT,1131340,"Run Blender renders and GPU scripts on Modal cloud GPUs, without being a cloud expert."
+2026-12-13T19:44:42Z,velr-ontology,0.1.0,,MIT AND LicenseRef-Velr-Runtime-Binary-Redistribution-License AND Apache-2.0,6994680,Validate and apply Velr ontology definitions
+2026-12-13T19:46:16Z,pandora-agentbox,0.1.0,Andy Li,Apache-2.0,224741,Run coding agents YOLO in a firewalled container.
+2026-12-13T19:46:31Z,mentral-api,1.4.0,Kafnik,MIT,19408,Python client for the Mentral ID authorization API
+2026-12-13T19:49:24Z,anna-equity-research,0.1.2,,,22643,"Anna Executa: news sentiment, analyst actions and valuation metrics for any stock"
+2026-12-13T19:49:58Z,uribus,0.1.0,,Apache-2.0,75320,Reusable Python SDK for the URTime URI Bus runtime
+2026-12-13T19:52:30Z,ltlkit,0.1.0,Tiberiu-Andrei Georgescu <tibi.geo@ic.ac.uk>,MIT,12506,"Representing, parsing and formatting Linear Temporal Logic (LTL) formulas."
+2026-12-13T19:55:19Z,architera,0.1.0,Elena Ibraeva,MIT,141828,"AI-powered software modernization planning, from repository evidence to engineering tickets."
+2026-12-13T19:57:43Z,exergy-ledger,0.3.0,"Christopher DiMurro, Exergy Lab",MIT,427035,"Open glocal physical-state energy-quality database, validation engine, and agent interface."
+2026-12-13T19:58:47Z,dau-optimizer,0.0.0,the dau-optimizer authors <dev@dau.dev>,Apache-2.0,12822,Batched convex optimization on dau FPGA cards
+2026-12-13T19:58:49Z,dau-timeseries,0.0.0,the dau-timeseries authors <dev@dau.dev>,Apache-2.0,12876,"Time-series cores and software for dau: as-of joins, bars and rolling windows"
+2026-12-13T20:03:55Z,voicedoctor,1.0.1,Amit Bhakt <yashubhakt@gmail.com>,Apache-2.0,280952,"Framework-agnostic diagnostic CLI & HUD for Voice AI pipelines (Pipecat, LiveKit Agents, and custom stacks)"
+2026-12-13T20:04:59Z,spatialcohort,0.1.0a1,Alexandros Keranis,BSD-3-Clause,47686,Readers and validation for imaging spatial-omics cohorts (pre-release).
+2026-12-13T20:05:59Z,ribcage-sim,0.1.0,,Apache-2.0 OR MIT,25829508,"Realistic indoor environments for robot sim: InteriorGS splats + SAGE-3D collision meshes, MuJoCo scenes, splat camera"
+2026-12-13T20:06:14Z,omnider,0.1.0,Omnider,MIT,27151,Official Python SDK for the Omnider REST API
+2026-12-13T20:07:23Z,dosforge,0.1.0,,"MIT License Copyright (c) 2026 crodev contributors Permission is hereby granted, free of charge, to…",217792,"Forge DOS programs on modern platforms — cross-compile, link, and run 16/32-bit DOS executables from Windows/Linux/macOS"
+2026-12-13T20:10:06Z,context-pack-cli,0.1.0,fast4storm,MIT,8736,"Zero-dependency CLI tool to pack your codebase into a clean, token-counted Markdown prompt for LLMs."
+2026-12-13T20:11:26Z,ingot-admin,0.1.0,Aliaksandr Karotki,Apache-2.0,18311,The backend of an admin for the domains of an Ingots application.
+2026-12-13T20:12:32Z,fjson-lang,1.0.0,,GPL-3.0-only,99400,A small pure-Python FJ@ JSON interpreter
+2026-12-13T20:17:15Z,hiremate-sdk,0.1.0,,,34321,Official Python SDK & CLI for HireMate Admin Client Area (user-scoped API)
