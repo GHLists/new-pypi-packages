@@ -1,69 +1,48 @@
 {
   "list": {
-    "count": 34,
-    "from": "2026-12-13T20:18:40.317514Z",
-    "path": "data/new-packages-2026-12-13T21-21-16-566106Z.csv",
-    "to": "2026-12-13T21:21:16.566106Z"
+    "count": 41,
+    "from": "2026-12-13T21:21:16.566106Z",
+    "path": "data/new-packages-2026-12-13T22-18-31-80053Z.csv",
+    "to": "2026-12-13T22:18:31.80053Z"
   },
   "pending": [
     {
       "attempts": 4,
-      "created_at": "2026-12-13T18:02:24Z",
-      "package": "aether-framework-cli",
-      "since": "2026-12-13T17:21:43.491581Z",
-      "version": "0.1.0"
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-13T18:02:25Z",
-      "package": "aether-framework-config",
-      "since": "2026-12-13T17:21:43.491581Z",
-      "version": "0.1.0"
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-13T18:02:26Z",
-      "package": "aether-framework-core",
-      "since": "2026-12-13T17:21:43.491581Z",
-      "version": "0.1.0"
-    },
-    {
-      "attempts": 3,
       "created_at": "2026-12-13T19:06:12Z",
       "package": "envlib-ingest-tdc",
       "since": "2026-12-13T18:19:43.151156Z",
       "version": "0.1.0"
     },
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-13T19:05:56Z",
       "package": "envlib-ingest-trc",
       "since": "2026-12-13T18:19:43.151156Z",
       "version": "0.1.0"
     },
     {
-      "attempts": 4,
-      "created_at": "2026-12-13T17:54:03Z",
-      "package": "flask-smore-better",
-      "since": "2026-12-13T17:21:43.491581Z",
-      "version": "0.4.2.dev3"
-    },
-    {
-      "attempts": 1,
-      "created_at": "2026-12-13T20:57:29Z",
-      "package": "folderreport",
-      "since": "2026-12-13T20:18:40.317514Z",
-      "version": "0.1.1"
-    },
-    {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-13T20:27:57Z",
       "package": "miloco",
       "since": "2026-12-13T20:18:40.317514Z",
       "version": "99.0.0"
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-13T22:17:46Z",
+      "package": "pyrmathoptimsmall",
+      "since": "2026-12-13T21:21:16.566106Z",
+      "version": "0.1.1"
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-13T22:17:44Z",
+      "package": "rio-web",
+      "since": "2026-12-13T21:21:16.566106Z",
+      "version": "0.1.0"
     }
   ],
-  "serial": 45052624,
+  "serial": 45054737,
   "source_truncated": false,
-  "window": "2026-12-13T21:21:16.566106Z"
+  "window": "2026-12-13T22:18:31.80053Z"
 }

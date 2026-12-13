@@ -1,0 +1,42 @@
+created_at,package,version,author,license,size,summary
+2026-12-13T20:57:29Z,folderreport,0.1.1,,,2422,Print a folder hierarchy with total file count and size.
+2026-12-13T21:24:07Z,pyjs-pack,0.2.0,Thorsten Beier,MIT,56012,"Pack a Python app into a static web page that runs it in the browser (pyjs, emscripten-forge)"
+2026-12-13T21:25:54Z,inspect-openshell-k8s-sandbox,0.2.2,William Caban,Apache-2.0 AND MIT,57790,An NVIDIA OpenShell (Kubernetes driver) sandbox environment for Inspect AI
+2026-12-13T21:26:21Z,chur,0.1.0,Stanislav Zholobetskyi,MIT,133158,"Projects as folders of md files: a table with saved views, full-text search, the values of the fields, the other tools' records - no database, the files are the only truth. Flask web UI."
+2026-12-13T21:26:29Z,metrideck,0.2.0a1,,MIT,1271944,"Open-source Python bench automation suite for oscilloscopes, Fluke ScopeMeters, LCR meters, SCPI instrumentation, auxiliary fixture I/O, and automated hardware test workflows."
+2026-12-13T21:28:58Z,scoutelle-sdk,0.1.0,,MIT,175062,"Isolated, Python 3.15+ framework for Universal Commerce Protocol (UCP 2026-08-25) and Agent Payments Protocol (AP2 v0.2)."
+2026-12-13T21:29:56Z,JAX-BSSN,0.0.1,Christopher Woolford <clwoolford@wisc.edu>,,208914,A 3D BSSN Numerical Relativity code using JAX
+2026-12-13T21:30:26Z,wowpack,0.1.0,Garrett HE <garrett.he@outlook.com>,MIT,151409,A CLI tool that helps World of Warcraft addon authors package and publish their addons.
+2026-12-13T21:30:35Z,sageion-python,0.1.0,Sageion,MIT,9646,Official Sageion SDK for Python backends. Webhook dispatch and token encryption.
+2026-12-13T21:32:01Z,tailhex,0.1.0,Tailhex <support@tailhex.com>,MIT,131856,Python client and command line for the Tailhex API: live aircraft positions (ADS-B Exchange v2-compatible) with FAA registry data.
+2026-12-13T21:37:39Z,pytwitch-cli,0.0.20,mateconpizza <81921095+mateconpizza@users.noreply.github.com>,MIT License Copyright (c) 2023-present mateconpizza <81921095+mateconpizza@users.noreply.github.com…,81819,Simple menu tool for launching Twitch streams.
+2026-12-13T21:37:50Z,ravel-security,0.2.0,Ravel Contributors,MIT,2967487,"Ravel's input and output checks for LLM apps (sanitizer + guard): one Python call, no model call, and an optional HTTP server."
+2026-12-13T21:40:01Z,amagi-chatleak,0.1.0,"""AmagiLabs (Amagisolutionsgroup, Inc.)"" <dev@amagisolutionsgroup.com>",MIT,38771,"Scans local AI-agent histories (Claude Code, Cursor/VS Code, Codex) for API keys, tokens, passwords and connection strings. Secrets are masked in every report; optional in-place redaction with backup."
+2026-12-13T21:41:20Z,lib-amazon-api,0.1.0,bitranox <bitranox@gmail.com>,MIT,2057571,"Typed Python client for the whole Amazon Selling Partner API (SP-API), generated from Amazon's models"
+2026-12-13T21:43:23Z,aqx-shipping-rates-mcp,1.1.1,"""AQX Logistics (Herbiflix LLC)"" <tech@aqxlogistics.com>",MIT,50123,"Official AQX Logistics MCP server & CLI tool for US-to-23-country air freight quotes, volumetric consolidation savings, 65-store US shopping verification, and 17TRACK #10154 shipment tracking."
+2026-12-13T21:44:16Z,aqxlogistics,1.1.0,"""AQX Logistics (Herbiflix LLC)"" <tech@aqxlogistics.com>",MIT,11858,"Official Python SDK and CLI tool for AQX Logistics (aqxlogistics.com): US-to-23-country air freight quotes, batch pricing, multi-box consolidation calculator, Streamable-HTTP MCP client, and 17TRACK…"
+2026-12-13T21:44:54Z,sparse-computing,0.32.0,Sparse Computing contributors,Apache-2.0,898730,"Sparse Computing: open-source infrastructure efficiency toolkit. Measure, decide, prove (compute, tiered memory, runtime routing, fleet)"
+2026-12-13T21:46:14Z,throttlr,0.1.0,Viktor Donskoi,MIT,194339,"Async-first, distributed rate limiting with atomic compound limits, cost reservations and shadow mode."
+2026-12-13T21:47:25Z,egg-exactly,0.1.0,Brian Ward <brian.g.ward@gmail.com>,MIT,31630,"Egg, exactly — zero-dependency Python library and terminal egg timer (6/8/11 min presets + 2-min ice bath)."
+2026-12-13T21:50:45Z,griphos,0.4.1,,MIT,59933059,Modelling and power flow solving for electricity networks.
+2026-12-13T21:53:19Z,fai-core,0.1.0,Alex Fayers,MIT,89887,Shared base classes and definitions for the fai tools
+2026-12-13T21:53:35Z,aint-scenario-practice-engine,0.1.0,,MIT,9099,AINT Conversation Practice Toolkit - general wellbeing conversation practice prompts. Not therapy or medical advice.
+2026-12-13T21:57:21Z,chemtab,0.1.0,Matthew Bonanni <mbonanni001@gmail.com>,Apache-2.0,307911,"Chemistry tables for CFD: flamelet sources, presumed PDFs and Mallard's table format"
+2026-12-13T21:58:06Z,keyring-scan,0.4.0,hashwright,MIT,91037,"Find the keys, tokens, bots and app access that are still live after someone leaves your team."
+2026-12-13T22:00:57Z,sendgong,0.5.0,,MIT,87526,"Python client for the sendgong messaging API: SMS, WhatsApp, Telegram and email with fallback, webhooks and billing."
+2026-12-13T22:02:00Z,dsretenovic-subtitler,1.1.1,,MIT,110188,"Subtitles for any video, in any language."
+2026-12-13T22:02:23Z,tableengine,2.0.0,Adrian Antico <adrianantico@gmail.com>,Apache-2.0,17831868,Portable table semantics and guarded authoring
+2026-12-13T22:03:39Z,apx-aws,1.0.0,Action Platform <cloud@actionplatform.io>,Apache-2.0,159144,AWS for Action Platform: the aws/lambda and aws/amplify deploy targets and the aws-ssm secrets backend.
+2026-12-13T22:06:24Z,ml-leakcheck,0.1.0,Merve,MIT,90462,"Catch data leakage in ML projects: runtime dataset checks, static AST scanning, CLI and pytest plugin."
+2026-12-13T22:06:58Z,openirm,2.0.0,Mark-Oliver Wolf,MIT,168855239,Nested Monte Carlo simulation of available capital and solvency risk for a life insurer
+2026-12-13T22:07:27Z,agent-authority-sdk,0.1.0,Agent Authority,MIT,72433,"Official Python SDK for Agent Authority — verify agents, enforce owner-accountability safety gates, and broadcast agent identity"
+2026-12-13T22:09:15Z,narthex,0.0.0,,,2297,Placeholder Python package
+2026-12-13T22:09:48Z,modelfs,0.0.0,,,2299,Placeholder Python package
+2026-12-13T22:13:11Z,roshi-model-manager-mcp,0.3.1,RIAEvangelist (Roshi),MIT,366355,"Roshi's Model Manager MCP — 100% local universal AI model manager, task-based capability resolver, deduplicated model catalog, collaborative VRAM governor, and always-on supervisor daemon across llam…"
+2026-12-13T22:15:05Z,roshi-one-legal-mcp,0.1.2,RIAEvangelist (Roshi),MIT,628763,"Roshi's One Legal MCP — Court Filing (eFiling & Physical), eService, Service of Process, Courtesy Copy Delivery, Sheriff Delivery, Clerk Rejection Monitoring, and SHA-256 Conformed-Copy Vault MCP ser…"
+2026-12-13T22:15:26Z,roshi-server-manager-mcp,0.2.3,RIAEvangelist (Roshi),MIT,477040,"Roshi's Server Manager MCP — cross-platform local server & port registry, exposure scanner (local vs intranet vs internet), live network traffic monitor, behavioral threat detector, always-on daemon…"
+2026-12-13T22:15:35Z,neve-mcp,0.5.0,Piotr Godlewski,MIT,8438,MCP server for hourly 0.25° global ERA5 weather and climate reanalysis (1979 onward) from Névé on Hugging Face
+2026-12-13T22:15:56Z,roshi-truefiling-mcp,0.1.1,RIAEvangelist (Roshi),MIT,324410,"Roshi's TrueFiling MCP — Multi-portal ImageSoft TrueFiling 3.0 (CA Appellate & Supreme Courts, MiFILE, GA, OH) court eFiling, eService, Register of Actions, returned-bundle refiling, clerk rejection…"
+2026-12-13T22:16:02Z,rio-subagents,0.1.0,Ju Lin <soasme@gmail.com>,MIT,18059,Rio extension: start parallel subagents from codemode via /mnt/agents.
+2026-12-13T22:16:47Z,pyrmathoutdoorsound,0.1.1,,MIT,1326479,"Outdoor sound propagation with a Rust core: atmospheric absorption, spreading, ground effect, barriers and refraction."
+2026-12-13T22:17:40Z,equitylake-core,0.1.0,,Apache-2.0,398347,The market-neutral lake engine: a snapshot catalog over immutable Parquet partition files
