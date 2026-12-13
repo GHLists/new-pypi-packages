@@ -1,0 +1,38 @@
+created_at,package,version,author,license,size,summary
+2026-12-13T08:18:55Z,dijitalikiz,0.1.0,Dijitalİkiz <info@dijitalikiz.app>,MIT,19420,Official MIT-licensed sync & async Python SDK for the Dijitalİkiz /v1 REST API.
+2026-12-13T08:20:03Z,parion,0.1.0,,Apache-2.0,227161,"Host-driven inference optimization with calibration, validation and bounded recovery"
+2026-12-13T08:21:05Z,ar-library,1.0.0,DevilsKing,MIT,9472,A Python library for terminal animations and rendering
+2026-12-13T08:24:09Z,abwise,1.1.0,Fabio-RibeiroB <bradyfr@proton.me>,MIT,972305,"Rigorous A/B test statistics in one CLI, built for agents and pipelines. JSON in, JSON out."
+2026-12-13T08:25:31Z,fizzdoc,1.2.0,Rishab Dugar,Apache-2.0,247181299,"Merge, split, protect and unlock PDFs, cut and join MP3/M4A, convert Word and Excel, strip metadata and make QR codes, on your own computer. Files never leave your machine."
+2026-12-13T08:25:46Z,fizzdoc-mcp,1.2.0,Rishab Dugar,Apache-2.0,1803,"Fizzdoc's PDF, audio, Office and image tools for AI agents, as a local MCP server. Files never leave your machine."
+2026-12-13T08:27:27Z,primejpeg,0.1.0,,MIT OR Apache-2.0,18402587,"The fastest open-source JPEG 2000 codec, with HTJ2K decoding"
+2026-12-13T08:30:37Z,tigrbl-subprotocol-mqtt,0.4.0.dev1,,Apache-2.0,21550,Declare MQTT subprotocol settings.
+2026-12-13T08:31:11Z,sandcrew,0.0.0,,,2303,"Coding agents in Docker Sandboxes with OpenHands Agent Canvas, a GitHub App and GitHub triggers per sandbox"
+2026-12-13T08:31:12Z,modelhearth,0.0.0,,,2323,"A local AI stack: vLLM, LiteLLM and Open WebUI in Docker, shared on a tailnet"
+2026-12-13T08:37:46Z,tigrbl-framing-ndjson,0.4.0.dev1,,Apache-2.0,18827,Separate newline-delimited JSON records.
+2026-12-13T08:39:05Z,torchfea_cad,0.1.0,,,68570,History-based CAD modeling and meshing with OpenCASCADE and Gmsh
+2026-12-13T08:40:12Z,vera-verifier-client,0.1.0,Nex0 Oy <ujjwal.soni@nex0.tech>,Apache-2.0,24565,Python client for the VERA Verifier: check a planned action against your rules before it runs
+2026-12-13T08:50:38Z,ErisPulse-UniChat,0.9.0,Mike Wang <diamochang@yeah.net>,LGPL-3.0-or-later,129533,通用的 ErisPulse 适配器消息互联模块。
+2026-12-13T08:51:52Z,unship,0.1.0,Shivam Bhardwaj,MIT,150948,"Proves which code is dead, retires it safely, and shows that nothing broke."
+2026-12-13T08:56:17Z,diffractom,0.5.0,Martin Sæbye Carøe,Apache-2.0,1179727,GPU-accelerated texture tomography of scanning diffraction (s3DXRD) data
+2026-12-13T08:59:50Z,pytest-claims,0.1.0,Médéric Hurier,MIT,92703,Turn pytest specs into Markdown and JSON claims.
+2026-12-13T09:00:31Z,khudi,0.5.1,DSQ Studio,MPL-2.0,285349,"Agnostic recursive self-alignment harness: Markdown-first memory, SQLite FTS5 hydration, Codex graph, MCP server, and skills."
+2026-12-13T09:02:22Z,zeno02,0.1.0,Zeno Developer <dev@example.com>,MIT,10377,"Universal Python kutubxonasi: Terminal dizayni, Rasm, Audio va AI"
+2026-12-13T09:02:33Z,uv-mothership,0.1.0,Dervis van Leersum,MIT,27223,The mother of all monorepos: tooling for Python monorepos built on uv workspaces.
+2026-12-13T09:02:45Z,simple-linear-regression-esisa,0.1.0,Your Name,MIT,5952,A simple Linear Regression model implemented from scratch
+2026-12-13T09:04:15Z,tensora-tpu,1.0.0,Sarim Ahsan,Apache-2.0,246386,"A memory-efficient, compile-once LoRA/QLoRA fine-tuning engine for Cloud TPU, with verified GPU/PEFT-compatible adapter export."
+2026-12-13T09:07:02Z,turna-router,0.3.0,emrekayik,,262191,Turkish tool routing and argument extraction with Bilge embeddings
+2026-12-13T09:07:25Z,CaesarCipherTools,1.0.0,Václav Trmač,MIT,10781,A collection of Caesar cipher tools
+2026-12-13T09:07:26Z,solstrel-guard,1.1.1,,Apache-2.0,13832,"Zero-PyTorch 11-82 MB CPU prompt-injection & MCP tool-poisoning guardrails (Apache-2.0, Solstrel Labs)"
+2026-12-13T09:07:37Z,solstrel-pii,1.1.1,,Apache-2.0,19455,"Zero-PyTorch 10-84 MB CPU multilingual PII & secrets pseudonymisation (Apache-2.0, Solstrel Labs)"
+2026-12-13T09:07:44Z,solstrel,0.1.0,,Apache-2.0,6069,Solstrel Labs unified CPU AI security & privacy SDK (guard + PII pseudonymisation)
+2026-12-13T09:08:09Z,linkerbot-transport,1.0.0,Linkerbot,MIT,244286,Transport and concurrency primitives for Linkerbot device SDKs
+2026-12-13T09:08:59Z,linkerbot-hand,1.0.0,Linkerbot,MIT,502572,"Lifecycle-safe, transport-neutral Linkerbot hand SDK"
+2026-12-13T09:11:56Z,wave-scanner,0.1.0,Sharan Kumar VR,MIT,133801,WAVE: an evidence-based CLI web-application vulnerability scanner for authorized security testing
+2026-12-13T09:13:14Z,pronto-ontology,2.1.0,,LicenseRef-Pronto-Commercial,168780,"Pronto ontology core: vocabulary, catalogue contract, shapes, generator and validation"
+2026-12-13T09:13:22Z,pronto-conformance,0.1.0,,LicenseRef-Pronto-Commercial,192845,"Pronto optional runtime: assessment, permissions, quality, connectors, HTTP service, tools and the TrustGraph adapter"
+2026-12-13T09:13:27Z,pronto-hub,0.1.0,,LicenseRef-Pronto-Commercial,84836,"Pronto client: sign in to Pronto, find skills, practices and measures, and install them with their ontology"
+2026-12-13T09:14:32Z,intentscope,0.1.0,,Apache-2.0,8316080,"Low-latency prompt-injection, indirect-injection and prompt-leak scanner (Go engine, Python bindings)"
+2026-12-13T09:14:45Z,dapr-ledger,0.1.0,Johannes Völker,MIT,201677,Dapr-first tamper-evident audit ledger and WORM checkpoint receiver with RFC 8785 (JCS) canonicalization and ES256 signing.
+2026-12-13T09:14:49Z,camoface,0.1.0,,AGPL-3.0-or-later,324149,"CAMO: a local browser workbench for anonymizing the people in videos and images with face swap, mosaic or blackout"
+2026-12-13T09:17:08Z,skill-o,0.2.0,Dromologue <transform@dromologue.ai>,Apache-2.0,16855,"Reference validator for Skill-O, the open standard for carrying an ontology (OWL, SHACL, SKOS) inside Agent Skills skills and AIP procedures"
