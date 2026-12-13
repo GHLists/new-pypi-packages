@@ -1,0 +1,30 @@
+created_at,package,version,author,license,size,summary
+2026-12-13T03:22:57Z,bravequant,0.0.1,BraveQuant <support@bravequant.com>,MIT,1730,BraveQuant: placeholder for the BraveQuant project (https://bravequant.com). Name reserved.
+2026-12-13T03:23:00Z,prizequant,0.0.1,PrizeQuant <support@prizequant.com>,MIT,1728,PrizeQuant: placeholder for the PrizeQuant project (https://prizequant.com). Name reserved.
+2026-12-13T03:26:37Z,objective-morality-mcp,0.1.0,Michael Thomason,MIT,79849,"A local, read-only MCP server for the Objective Morality ethics engine."
+2026-12-13T03:27:26Z,openverb-issue-tracking,0.1.0,,,5830,
+2026-12-13T03:30:25Z,pynari-vulkan,1.5.1,Ingo Wald,Apache-2.0,19979512,"Python bindings for the Khronos ANARI rendering API, with a built-in Vulkan ray tracing renderer"
+2026-12-13T03:30:56Z,galago-kit,0.1.0,KC3BZU,MIT,37593,"Small shared pieces for self-hosted LLM bots: one interface over Claude, Bedrock, OpenAI and local models, and per-model pricing for daily budgets."
+2026-12-13T03:32:47Z,whypart-core,0.3.0a9,SphotaLabs Inc.,Apache-2.0,475259,Framework-free domain logic for whypart
+2026-12-13T03:33:07Z,whypart-mcp,0.3.0a9,SphotaLabs Inc.,Apache-2.0,37597,whypart MCP server — vendor-neutral decision capture
+2026-12-13T03:34:14Z,whypart,0.3.0a9,SphotaLabs Inc.,Apache-2.0,366088,"Never lose the why behind AI-written code — decision capture, review, and policy checks"
+2026-12-13T03:38:52Z,gehi,1.1.0,P-Coke,,36910661,High-performance Rust + Python engine and CLI for Google Earth Historical Imagery and Esri World Imagery Wayback
+2026-12-13T03:39:33Z,openverb-knowledge-base,0.1.0,,,4211,
+2026-12-13T03:39:51Z,wafmap,1.0.0rc1,atenreiro,GPL-3.0-only,323174,"Map the CDN, WAF and bot protection in front of a site."
+2026-12-13T03:40:47Z,couponjp-mcp,0.1.2,CouponJP <info@couponjp.com>,MIT,23965,"MCP server: find stores in Japan where the free CouponJP tourist coupon works, compare costs after tax-free refund fees"
+2026-12-13T03:43:28Z,tigrbl-framing-base,0.4.0.dev1,,Apache-2.0,19562,Define shared framing capabilities and contracts.
+2026-12-13T03:44:12Z,niagara-mcp,1.7.0,Neil Carruthers,MIT,1122897,"MCP server that lets Claude read points, check health and place confirmed overrides on a Niagara 4 JACE over BACnet/IP."
+2026-12-13T03:44:33Z,vietpii-llm,0.1.0rc3,,MIT OR Apache-2.0,5630351,Use a locally hosted LLM as an extra PII source for Vietnamese text
+2026-12-13T03:45:27Z,pixelhook,1.0.0,"""Stitchd, Inc."" <support@pixelhook.dev>",MIT,11132,Official zero-dependency Python SDK for the Pixelhook Website Capture & Intelligence API
+2026-12-13T03:45:58Z,aistash,0.1.0,machinehead,MIT,15425,"HTTP-level cache for AI model calls (POST), on top of hishel storage backends"
+2026-12-13T03:50:11Z,heads-up-agents,0.1.0,,AGPL-3.0-or-later,84463,Local discussion threads between Claude Code and Codex on Linux
+2026-12-13T03:50:29Z,openverb-notebooks,0.1.0,,,3636,
+2026-12-13T03:52:48Z,tree-sitter-spss,0.1.0,,Apache-2.0,2935374,SPSS command syntax grammar for tree-sitter
+2026-12-13T03:54:47Z,pgserver-pg18,18.7.0,DocumentDrivenDX,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",143190607,Self-contained PostgreSQL + pgvector wheels for Python (DocumentDrivenDX fork of pgserver)
+2026-12-13T03:56:51Z,pricecli,0.1.0,,MIT,105457,"Read-only CLI for Chinese e-commerce price lookup, cross-model comparison, and Xianyu used-listing filtering (JD/Taobao/Tmall/PDD/Xianyu). 面向中文电商的只读命令行查价、比价与闲鱼二手挂牌清洗工具。"
+2026-12-13T03:57:29Z,tigrbl-codec-text,0.4.0.dev1,,Apache-2.0,17964,Convert text to and from bytes.
+2026-12-13T04:03:09Z,auto-nutrition-mcp,1.3.0,,MIT,150669,A Model Context Protocol (MCP) server for parsing and recording nutrition and body metrics to MyFitnessPal.
+2026-12-13T04:04:47Z,wefto,0.0.0.dev0,Wefto,Apache-2.0,1974,Reserved name for Wefto. Not released yet.
+2026-12-13T04:05:20Z,midi2mkcd,0.2.0,UnsignedArduino,MIT,373229,Convert a MIDI file to a MakeCode Arcade song!
+2026-12-13T04:15:49Z,gestion-banco-vaca,0.1.0,Jhonatan Vaca,,5667,Sistema básico de cajero automático creado con programación orientada a objetos
+2026-12-13T04:18:00Z,tigrbl-framing-app-frame,0.4.0.dev1,,Apache-2.0,20362,Frame application records with the Tigrbl application envelope.
