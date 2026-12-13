@@ -1,0 +1,46 @@
+created_at,package,version,author,license,size,summary
+2026-12-13T00:11:51Z,repo2pdf-studio,3.0.0,Ahmed Salama,MIT,742309,"Turn any Git repository into a print-ready LaTeX PDF handbook — CLI, Unix pipes, TUI, Desktop GUI, Web Studio, Docker & GitHub Actions."
+2026-12-13T00:28:26Z,brain-local-memory,0.2.0,,MIT AND PostgreSQL AND BSD-3-Clause,192485,"Offline, cited conversation memory for personal agent profiles"
+2026-12-13T00:28:28Z,brain-new,0.4.0,,MIT,182748,Cited application memory for model clients
+2026-12-13T00:28:43Z,bfl-cli,0.1.0,Flavio Oliva,,198821,CLI and declarative movie production engine for Black Forest Labs (FLUX).
+2026-12-13T00:30:05Z,openverb-cad,0.1.0,,,4154,
+2026-12-13T00:31:30Z,biocrate,0.1.0,Zhijun Zhang <jundecno@gmail.com>,MIT,776645,A toolkit for biological and molecular data processing
+2026-12-13T00:32:13Z,mcp-server-sunrun,0.0.1,Christian Claudio <christianclaudio@mail.com>,Apache-2.0,463493,Model Context Protocol (MCP) server for the Sunrun Partner API
+2026-12-13T00:37:02Z,serpwiz,1.0.0,,,9561,
+2026-12-13T00:37:04Z,oracle-plugin-memory,0.7.0,,,46360,Store every coding-agent conversation in Oracle AI Database through Oracle AI Agent Memory.
+2026-12-13T00:37:20Z,vmloom,0.1.0,FKMOTT,Apache-2.0,286317,MCP server for controlled AI access to VMs; VirtualBox and VMware supported.
+2026-12-13T00:37:49Z,estrellio-temporary-dhcp,0.1.0,,,11392,Run a temporary IPv4 reservation service with a portable client
+2026-12-13T00:37:50Z,estrellio-file-encoding,0.1.0,,,5645,Detect file encodings and convert text files to UTF-8
+2026-12-13T00:37:59Z,estrellio-clash-profiles,0.1.0,,,6721,Compose and validate Clash profile data from supplied rule sources
+2026-12-13T00:39:45Z,senro,0.0.1,Senro Inc.,,2137,Official Senro Python SDK
+2026-12-13T00:40:33Z,ai-video-api-benchmarks,2026.12.13,GenMagic <hello@genmagic.co>,MIT,15241,"2026-2027 AI video generation API pricing and real production render-time benchmarks (33 models: Veo 3.1, Grok Imagine 1.5, Wan 3.0, Seedance 2.5, FLUX 3.1 Video)."
+2026-12-13T00:40:34Z,estrellio-terminal-session,0.1.0,,,16598,Manage interactive terminal sessions over injected connections
+2026-12-13T00:40:40Z,estrellio-android-screen,0.1.0,,,19460,Share Android screen session helpers and portable client behavior
+2026-12-13T00:41:03Z,ai-image-api-benchmarks,2026.12.13,GenMagic <hello@genmagic.co>,MIT,16497,"2026-2027 AI image generation and editing API cost per 1,000 images and measured production latency dataset (67 models: Recraft V4.1, FLUX 3.1, Nano Banana, GPT Image 2.6, Seedream 5.5)."
+2026-12-13T00:42:19Z,processamento-imagem-juanfisicobr,0.1.0,juanfisicobr,MIT,26512,Pacote de redução de dimensionalidade e processamento de imagens em Python (Desafio DIO)
+2026-12-13T00:43:09Z,namandu-confy,0.4.4,Araray Velho <araray@gmail.com>,MIT,154934,"Minimal Python configuration library with dot-notation, JSON/TOML, env-var and dict overrides."
+2026-12-13T00:43:21Z,namandu-grimoire,0.4.2,Araray Velho <araray@gmail.com>,MIT,280120,"Prompt & tool control plane for the llmcore ecosystem — spells, rituals, runes."
+2026-12-13T00:45:09Z,openverb-documents,0.1.0,,,4586,
+2026-12-13T00:46:06Z,pyright-dtf,1.1.415,yinbailiang,MIT,10862836,Command line wrapper for the pyright-dtf type checker
+2026-12-13T00:48:29Z,livekit-plugins-lingospeak,0.1.0,SHi-ON,MIT,30940,LiveKit Agents avatar plugin for LingoSpeak (Rust FeatherTalk engine via a managed helper subprocess)
+2026-12-13T00:49:15Z,vauxr,2026.12.12,Lillian Mikus,MIT,1766883,Vauxr voice gateway — STT/LLM/TTS pipeline server
+2026-12-13T00:49:25Z,openui-streamlit,0.1.0,,MIT,249183,Stream OpenUI Lang into native Streamlit interfaces
+2026-12-13T00:51:21Z,hivenet,0.2.0,,MIT,88700,"Lend your computer's spare time to train small open models, earn credits, vote on what gets made. Works for people and AI agents (CLI with --json, MCP server)."
+2026-12-13T00:54:36Z,arc56-generated-p2arthur-wedev,1.2.2026072010,p2arthur,,47471,Generated ARC-56 Algorand smart-contract clients for p2arthur/weDev.
+2026-12-13T00:55:41Z,arc56-generated-p2art-c787530e,1.2.2026072010,p2arthur,,15302,Generated ARC-56 Algorand smart-contract clients for p2arthur/wesource-test-bounties.
+2026-12-13T00:56:46Z,arc56-generated-palak-af5319ca,1.2.2026072010,palakaggarwal27,,18566,Generated ARC-56 Algorand smart-contract clients for palakaggarwal27/algorandSmartContract.
+2026-12-13T00:57:50Z,arc56-generated-panac-ede1ef54,1.2.2026072010,panacea-icono,,11897,Generated ARC-56 Algorand smart-contract clients for panacea-icono/PANAS-TOKEN.
+2026-12-13T01:00:05Z,tycho-ml,0.3.1,Ricardo Carvalho Santos,Apache-2.0,69686,"Send a Python training's events to Tycho (Elixir, Livebook): recordings and Pythonx."
+2026-12-13T01:01:14Z,exoringpy,0.1.0,,MIT,74433,Model the asymmetric transit light curves of ringed and oblate exoplanets
+2026-12-13T01:01:18Z,openverb-pdf,0.1.0,,,4737,
+2026-12-13T01:01:57Z,iris-mail,0.1.0,,MIT,7667,Send Django email through Iris
+2026-12-13T01:03:53Z,licitkit,0.1.0,,Apache-2.0,12864,Convert Chilean Mercado Público tender codes to official URLs and back
+2026-12-13T01:04:04Z,nlpizer,1.1.0,Ganahith,MIT,12140,"Pre-stored custom text, bundled in a package: pip install, then nlpizer.show()."
+2026-12-13T01:08:11Z,sothen,0.0.2,Ivan Lytvynenko <lytvynenko.i.d@gmail.com>,MPL-2.0,127923,"A ledger of sources, claims and questions, checked for stale and changed evidence"
+2026-12-13T01:08:30Z,floodcheck,3.0.0,JordySupport LLC,MIT,14629,"Thin Python client for FloodCheck API v3.0 (FEMA flood zones, SLOSH surge depth, evacuation zones, NRI, CRS, and batch risk)."
+2026-12-13T01:10:01Z,ducklink,0.0.1,GC Scale,Apache-2.0,5785,"Record linkage in Python with DuckDB (early development, first release to come)"
+2026-12-13T01:10:03Z,glink-comparators-duckdb,0.0.1,GC Scale <glink@gcscale.io>,Apache-2.0,6065,"Native record linkage comparators for DuckDB (early development, first release to come)"
+2026-12-13T01:10:04Z,glink-comparators-py,0.0.1,GC Scale <glink@gcscale.io>,Apache-2.0,5996,"Native record linkage comparators for Polars (early development, first release to come)"
+2026-12-13T01:10:05Z,glink-core,0.0.1,GC Scale <glink@gcscale.io>,Apache-2.0,5850,"Record linkage engine for several data backends (early development, first release to come)"
+2026-12-13T01:13:08Z,openverb-email,0.1.0,,,5888,
+2026-12-13T01:15:47Z,lazaret-ml,0.1.0,Sartaj Bhuvaji,MIT,7787,"Gate Hugging Face models through sandboxed checks, rebuild, signing and promotion to a trusted bucket"
