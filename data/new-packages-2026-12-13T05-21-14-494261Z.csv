@@ -1,0 +1,37 @@
+created_at,package,version,author,license,size,summary
+2026-12-13T04:19:47Z,md2docs,0.1.0,,MIT,14772,Convert Markdown documents to PDF with WeasyPrint.
+2026-12-13T04:19:51Z,agentteam-bridge,0.2.0,,MIT,458690,Lightweight cross-OS local Bridge daemon for AgentTeam
+2026-12-13T04:22:53Z,valun-core,0.1.1,Fitz Doud <108477283+fitzss@users.noreply.github.com>,MIT,524242,State-Independent Digital Free Banking & Anti-Omission Ergo Covenants for AI Agents and Borderless Humans
+2026-12-13T04:25:13Z,tigrbl-framing-datagram,0.4.0.dev1,,Apache-2.0,18073,Treat each datagram as a record.
+2026-12-13T04:27:23Z,nmwpm,1.0.0,Aryaman Chawla,MIT,129654,"Neural minimum-weight perfect matching decoders for surface codes, with pretrained models and Stim/sinter integration"
+2026-12-13T04:29:14Z,modelb-axi,1.0.0,,MIT,1524595,"Installs agent skills, sub-agents and lifecycle hooks into coding-agent harnesses, and scaffolds new projects to use them."
+2026-12-13T04:35:29Z,py-metz,1.0.0,Ryan Crowley,MIT,68898,"Sandi Metz's rules for Python: counted-line limits, parameter limits and reasoned waivers."
+2026-12-13T04:40:07Z,tigrbl-framing-delimiter,0.4.0.dev1,,Apache-2.0,18557,Split byte streams at a configured delimiter.
+2026-12-13T04:40:13Z,litlib,0.1.0,,Apache-2.0,140191,"Build a live, composable library of notebooks inside SolveIt."
+2026-12-13T04:40:33Z,factorials,1.0.0,Putter,,2739,A Python factorial library.
+2026-12-13T04:47:29Z,tigrbl-framing-fixed-size,0.4.0.dev1,,Apache-2.0,18330,Read and write fixed-size records.
+2026-12-13T04:51:14Z,hippo-proxy,1.0.0,Shoren-Syi,MIT,1130559,Zero-Vector-DB SQLite Memory Proxy & Interactive Visual Graph for any OpenAI-compatible LLM.
+2026-12-13T04:52:46Z,ulapfix,0.1.1,UL4P,MIT,56231,"Fast, easy CLI for CTF OSINT and geolocation challenges."
+2026-12-13T04:53:08Z,fast-barcode-py,0.1.0,,Apache-2.0,3157937,"Drop-in, Rust-accelerated 1D barcode generator for Python"
+2026-12-13T04:54:53Z,tigrbl-framing-length-prefixed,0.4.0.dev1,,Apache-2.0,18472,Frame records with a length prefix.
+2026-12-13T04:55:48Z,invoicesheet-lite,0.1.0,,MIT,10498,InvoiceSheet Lite: convert up to 10 invoice PDFs to an Excel workbook locally (free lite tier)
+2026-12-13T04:57:10Z,nexpip,0.2.0,Nabil Rahman,Apache-2.0,88850,"Modern, secure Python package management ecosystem"
+2026-12-13T04:58:12Z,llm-cost-guard-cli,0.1.1,ahmadmiftahulhuda-arch,MIT,44793,"Zero-dependency static analyzer, CLI, and GitHub Action to catch leaked AI API keys, runaway LLM loops, and hidden token cost spikes in Python and JS/TS."
+2026-12-13T04:59:23Z,urml-assembly,0.5.7,URML Maintainers,BUSL-1.1,227613,"The model behind URML Assembly and URML Studio's canvases: programs as flow charts, edited in place and checked by the URML validator."
+2026-12-13T04:59:28Z,urml-language-server,0.5.7,URML Maintainers,BUSL-1.1,64680,"The URML language server: the checks of `urml validate`, as you type, in any editor that speaks the Language Server Protocol."
+2026-12-13T04:59:34Z,dex-connector-getresponse,0.2.0,,MIT,100049,GetResponse connector for Dex Flows
+2026-12-13T05:01:07Z,dex-connector-google-ads,0.2.0,,MIT,112546,Ads connector for Dex Flows
+2026-12-13T05:01:26Z,ulinzipro-ai,1.1.0,Ulinzpro Industries Limited <info@ulinzipro.com>,MIT,24394,Python SDK for Ulinzipro AI Defender - agent governance and crawler defence
+2026-12-13T05:02:42Z,dex-connector-google-analytics,0.3.0,,MIT,110027,Google Analytics 4 connector for Dex Flows
+2026-12-13T05:05:18Z,gestion-banco-guaman,0.1.0,Stalin Jahir Guaman Cornelio,,7002,Paquete de gestión bancaria desarrollado bajo el paradigma de Programación Orientada a Objetos
+2026-12-13T05:07:41Z,livery-toolroom-env,0.5.1,Willem Kokke,MIT,219885,"The pinned tool store over strongroom: specs, a machine-wide home, verified installs."
+2026-12-13T05:08:32Z,probability-puzzle-engine,1.0.0,Alex Chidera Umeasalugo,MIT,220186,"Solve, generate and explain discrete probability puzzles with exact answers."
+2026-12-13T05:08:55Z,livery-extensions-typos,0.0.0,Willem Kokke,MIT,10910,"typos as a check of the livery workshop: the fast Rust source-code spell checker, configured by the root typos.toml."
+2026-12-13T05:08:56Z,tigrbl-framing-sse,0.4.0.dev1,,Apache-2.0,18897,Frame server-sent events for streaming responses.
+2026-12-13T05:09:03Z,livery-extensions-pages,0.0.0,Willem Kokke,MIT,15385,"Pages site-hosting destination extension for the livery workshop: deploys built sites to GitHub Pages and GitLab Pages, refusing on Gitea."
+2026-12-13T05:09:05Z,livery-extensions-cloudflare,0.0.0,Willem Kokke,MIT,58730,Cloudflare destination extension for the livery workshop: pure-stdlib incremental R2 publishing and static site hosting over one scoped CLOUDFLARE_API_TOKEN.
+2026-12-13T05:10:02Z,lib_python_v1.1,1.1.0,,,15914,
+2026-12-13T05:11:16Z,coderepoanalyzer,0.1.0,mahi80,,176185,"Understand a big repo fast: code graph, blast radius and history backtest for Python and Java"
+2026-12-13T05:12:20Z,pytest-result-sender-dingtalk,0.1.8,"lengxue3 <lengxue202111@163.com>, lengxue3 <lengxue3>",MIT,3670,Default template for PDM package
+2026-12-13T05:16:57Z,tigrbl-framing-stream,0.4.0.dev1,,Apache-2.0,18044,Expose stream chunks as records.
+2026-12-13T05:19:03Z,ast-guard,0.1.0,Nithishvelan M <erenyeager1836@users.noreply.github.com>,MIT,71894,Lightweight AST-based Static Application Security Testing (SAST) scanner with SARIF 2.1.0 and CI/CD integration.

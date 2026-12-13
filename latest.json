@@ -1,27 +1,27 @@
 {
   "list": {
-    "count": 29,
-    "from": "2026-12-13T03:22:01.674615Z",
-    "path": "data/new-packages-2026-12-13T04-19-02-508068Z.csv",
-    "to": "2026-12-13T04:19:02.508068Z"
+    "count": 36,
+    "from": "2026-12-13T04:19:02.508068Z",
+    "path": "data/new-packages-2026-12-13T05-21-14-494261Z.csv",
+    "to": "2026-12-13T05:21:14.494261Z"
   },
   "pending": [
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-13T01:53:08Z",
       "package": "klipper-web-flash",
       "since": "2026-12-13T01:18:42.007619Z",
       "version": null
     },
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-13T02:26:00Z",
       "package": "mirvum-xai-metrics",
       "since": "2026-12-13T02:21:12.094078Z",
       "version": "0.1.0"
     }
   ],
-  "serial": 45020138,
+  "serial": 45021562,
   "source_truncated": false,
-  "window": "2026-12-13T04:19:02.508068Z"
+  "window": "2026-12-13T05:21:14.494261Z"
 }
