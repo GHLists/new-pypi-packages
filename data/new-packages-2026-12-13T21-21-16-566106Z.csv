@@ -1,0 +1,35 @@
+created_at,package,version,author,license,size,summary
+2026-12-13T20:18:26Z,mapglobe,0.1.0,cstausland,MIT,430746147,"A 3D globe for Qt, C++ and Python: imagery, terrain, objects, light and stars"
+2026-12-13T20:19:02Z,brazilian-cloud-removal,0.1.0,,Apache-2.0,21728,Loader of the Brazilian Sentinel-2 cloud removal dataset
+2026-12-13T20:23:26Z,forbiddenfile,1.0.0,Muhammed Zeynalli <bildiris15@gmail.com>,MIT,5070,"Convert forbidden Windows filenames into valid, visually similar filenames"
+2026-12-13T20:28:02Z,lazaward,0.1.0,Alena Belova <a.belova@exhibo.art>,MIT,28571,Colour palettes from historic sites and objects of the Middle East and North Africa
+2026-12-13T20:28:47Z,dex-connector-google-bigquery,0.1.0,,MIT,91514,BigQuery connector for Dex Flows
+2026-12-13T20:28:50Z,haawklabs-afterstate,0.1.0,,Apache-2.0,100004,Validate supplied lifecycle evidence with the Afterstate core
+2026-12-13T20:28:50Z,mcp-scan-audit,0.1.1,Marcos Lozina,MIT,171261,Open-source security scanner for MCP (Model Context Protocol) servers.
+2026-12-13T20:29:09Z,ocrbot,0.1.0,OCR Audio,MIT,172147,"Official Python SDK for OCR Audio community bots: panels, embeds, modals and a polling bot loop."
+2026-12-13T20:32:42Z,livekit-plugins-fanar,0.1.0,Fanar <support@fanar.qa>,Apache-2.0,48864,"Fanar speech-to-text, LLM and text-to-speech for LiveKit Agents (Arabic and English)"
+2026-12-13T20:34:09Z,heleket-invoice-creation,1.0.2,Zeynep Turna,MIT,9934,"Invoice creation on the Heleket contract as the 2024 build did it: build a self-service payment link (base64url amount|expiry token) without an account, an API key or merchant KYC."
+2026-12-13T20:38:23Z,vetflow,0.0.0,,MIT,8115648,"Durable, verifiable task orchestration. Rust core, Python API, no server."
+2026-12-13T20:42:32Z,ownsend,0.1.0,Ownsend contributors,MIT,47471,Official Python SDK for Ownsend: transactional email on your own Cloudflare account. Resend-compatible.
+2026-12-13T20:43:13Z,agent-wake,0.1.5,,Apache-2.0,680689,"Route events to Claude Code, Codex and agy sessions and wake them, on Linux, macOS and Windows"
+2026-12-13T20:45:31Z,django-ara-admin,0.0.1,Meisam Shabany <meisam.shabany@gmail.com>,MIT,9293,"A modern theme for the Django admin, with dark mode and RTL support."
+2026-12-13T20:48:47Z,pydantic-to,1.0.0,Chris Sabanty,MIT,572560,"Convert Pydantic models, Python dataclasses, and TypedDicts to TypeScript interfaces, Elasticsearch mappings, and PyArrow schemas."
+2026-12-13T20:51:00Z,nyayapatra-converter-core,0.1.1,,MIT OR Apache-2.0,5536769,"Preeti <-> Unicode Nepali text converter, plus a simple preview .docx converter"
+2026-12-13T20:53:10Z,tool-kathy-equity-research-ntx4rhmj,0.1.4,,,23018,"Anna Executa: news sentiment, analyst actions and valuation metrics for any stock"
+2026-12-13T20:54:30Z,rb-dmx1-artnet-bridge,0.1.0,,MIT,78086,Forward a local Art-Net universe to a Pioneer DJ RB-DMX1 over USB HID.
+2026-12-13T20:55:30Z,mcp-server-homebox,0.1.0,Chris Clonch <chris@theclonchs.com>,MIT,67080,"MCP server for HomeBox: search items and read locations, read-only"
+2026-12-13T20:56:37Z,precize,0.1.0,Set Lonnert,MIT,120707,"An MCP server for an append-only audit record of what a sentence means, after Saying What You Mean"
+2026-12-13T20:58:58Z,openface-ai,0.4.0,OpenFace Maintainers,MIT,55412694,"OpenFace CLI & zero-config Hugging Face P2P/verified pull hook (static Go binary, Ed25519 witness-pinned)"
+2026-12-13T21:03:08Z,diddling-machine,0.0.1,"Machina Ratiocinatrix <machina.ratio@gmail.com>, Alexander Fedotov <alex.fedotov@aol.com>",,6222,Package description
+2026-12-13T21:03:47Z,getohun,0.1.0,,MIT,9095,Python client for the Ohùn API: detect AI-generated (deepfake) voices in calls and voice notes
+2026-12-13T21:04:44Z,pii-airlock-core,1.1.0,Matinfo <dev@matinfo.tech>,MIT,507005,"Local, reversible PII anonymizer (Microsoft Presidio) for LLM workflows: the Python library"
+2026-12-13T21:08:27Z,amagi-pkgcheck,0.1.0,"""AmagiLabs (Amagisolutionsgroup, Inc.)"" <dev@amagisolutionsgroup.com>",MIT,484673,"A Claude Code PreToolUse hook and CLI that checks every pip, uv and npm install before it runs: blocks package names that do not exist (slopsquatting) and typosquats of popular packages, warns on bra…"
+2026-12-13T21:08:27Z,memory-library,0.1.0,Hameed Asmath,,19458,"Long-term, cross-session, user-scoped chatbot memory built with DSPy and Qdrant (a Mem0-style implementation)."
+2026-12-13T21:08:34Z,textengine-py,2.2.0,Adrian Antico <adrianantico@gmail.com>,Apache-2.0,2599679,"Structured scientific text, editing and standalone presentation"
+2026-12-13T21:08:56Z,vlarux,0.1.0,vlarux contributors,Apache-2.0,577542,Zero-instrumentation visual oscilloscope and paired regression git-diff for closed-loop robot policy evaluations.
+2026-12-13T21:12:41Z,copy-me-ai,0.1.0,,MIT AND OFL-1.1,15537036,Collect and review GitHub and GitLab evidence and build engineering profiles
+2026-12-13T21:13:57Z,indico-mcp,0.1.0,Christian Ohm <christian.ohm@cern.ch>,MIT,341305,MCP server for the Indico meeting agenda system
+2026-12-13T21:15:58Z,plotengine,0.3.0,Adrian Antico,Apache-2.0,7725596,Interactive charts and offline HTML reports from Polars and pandas DataFrames using Apache ECharts
+2026-12-13T21:17:12Z,gmpas-tools,0.10.0,"Nirmal Mathew Alex <nalex2023@my.fit.edu>, May Wong <mwong@ucar.edu>, Jimy Dudhia <dudhia@ucar.edu>…",MIT,153004,The tools add-on for gmpas: remap MPAS output and prepare meshes
+2026-12-13T21:19:21Z,boltroute,0.1.0,Prithvi Rana,Apache-2.0,116958,"Local-first LLM router for Apple Silicon, built on MLX."
+2026-12-13T21:19:50Z,pytest-oxide,0.1.0,,MIT,8430108,"A fast, pytest-compatible test runner: parallel real pytest workers, affected-only runs, coverage, and an MCP server for coding agents"
