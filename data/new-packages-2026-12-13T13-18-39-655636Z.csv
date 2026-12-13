@@ -1,0 +1,42 @@
+created_at,package,version,author,license,size,summary
+2026-12-13T12:18:45Z,swarmauri_document_default,0.1.0,Jacob Stewart,Apache-2.0,17969,Document implementation for Swarmauri documents.
+2026-12-13T12:19:21Z,ruledelta,0.2.0,Lakshmi Devi Prakash,MIT,80931,Decision regression testing and business impact analysis for Python rules
+2026-12-13T12:19:32Z,skillpin,0.1.0,Prince Eleje,MIT,13033,Find and pin unpinned CLI executions in AI agent skill files
+2026-12-13T12:20:24Z,cliniko-sdk,0.2.0,Daniel Shashko,MIT,77292,Unofficial Python SDK for the Cliniko practice management API. Not affiliated with Cliniko.
+2026-12-13T12:21:07Z,swarmauri_evaluatorpool_default,0.1.0,Jacob Stewart,Apache-2.0,18121,Concrete evaluator pool with no additional behavior.
+2026-12-13T12:23:43Z,swarmauri_evaluatorresult_evalresult,0.1.0,Jacob Stewart,Apache-2.0,20922,Concrete implementation of EvalResultBase.
+2026-12-13T12:28:57Z,roboglot,0.35.0,Rok Benko,Apache-2.0,3009833,"The communication layer between people and robots, and between robots. Talk to any robot in your own words, with an LLM for its brain. Robots that have never met check each other's passports and shar…"
+2026-12-13T12:29:47Z,swarmauri_imagegen_blackforest,0.1.0,Jacob Stewart,Apache-2.0,23197,A model for generating images using FluxPro's image generation models through the Black Forest API.
+2026-12-13T12:30:08Z,roboglot-microduck,0.35.0,Rok Benko,Apache-2.0,306265,The Microduck adapter for Roboglot. Install it as roboglot[microduck].
+2026-12-13T12:31:18Z,roboglot-lerobot,0.35.0,Rok Benko,Apache-2.0,631178,The LeRobot SO-101 arm adapter for Roboglot. Install it as roboglot[lerobot].
+2026-12-13T12:32:00Z,swarmauri_imagegen_deepinfra,0.1.0,Jacob Stewart,Apache-2.0,21966,A model class for generating images from text prompts using DeepInfra's image generation API.
+2026-12-13T12:32:28Z,roboglot-rosbridge,0.35.0,Rok Benko,Apache-2.0,100298,"Any wheeled base that speaks rosbridge, as a Roboglot robot. Install it as roboglot[rosbridge]."
+2026-12-13T12:33:55Z,django-trashcan,0.1.0,Kareem AlKhayat,MIT,102124,"One recycle bin for your whole Django project: restore, or delete for good, anything the ORM deletes."
+2026-12-13T12:34:34Z,swarmauri_imagegen_falai,0.1.0,Jacob Stewart,Apache-2.0,26845,"A model class for generating images from text using FluxPro's image generation model, provided by FalAI."
+2026-12-13T12:37:12Z,swarmauri_imagegen_hyperbolic,0.1.0,Jacob Stewart,Apache-2.0,22261,A model class for generating images from text prompts using Hyperbolic's image generation API.
+2026-12-13T12:39:25Z,swarmauri_imagegen_openai,0.1.0,Jacob Stewart,Apache-2.0,21193,OpenAIImgGenModel is a class for generating images using OpenAI's DALL-E models.
+2026-12-13T12:39:56Z,catrenet,0.1.0,"Daniel H. Huson, Mike A. Steel",GPL-3.0-or-later,495522,"Algorithms for (auto-)catalytic reaction networks: RAFs, CAFs and pseudo-RAFs. The Python companion of the CatReNet program."
+2026-12-13T12:41:39Z,swarmauri_innerproduct_euclidean,0.1.0,Jacob Stewart,Apache-2.0,21644,Euclidean Inner Product implementation for real-valued vectors.
+2026-12-13T12:43:46Z,swarmauri_innerproduct_frobeniuscomplex,0.1.0,Jacob Stewart,Apache-2.0,22376,Frobenius inner product implementation for complex matrices.
+2026-12-13T12:44:44Z,static-infra-content,0.1.0,,MIT,390570,"MCP connector for bundled static-infrastructure catalogs — datacenters, dams and submarine cables into the medulla geospatial world model."
+2026-12-13T12:45:03Z,wacopilot-bea-client,0.1.0a2,,MIT,7636,Server-side client for the Bea REST Gateway v1 alpha
+2026-12-13T12:49:35Z,django-blastkit,0.1.0,Chen Wen,MIT,233587,A pluggable Django app that adds an NCBI BLAST+ search service to any Django site.
+2026-12-13T12:49:54Z,actsure,0.1.0,Bharath Naik Kethavath,MIT,314458,"A safety and decision layer for AI agents: checks each tool call, tool result and answer before it does harm, and measures how often those checks are right"
+2026-12-13T12:56:00Z,oxium,0.1.1,,Apache-2.0 OR MIT,8108339,High-reliability Rust mobile automation & MITM/WireMock engine for Native and React Native (Android & iOS)
+2026-12-13T12:56:06Z,agmath,0.1.0,Ayush Gupta,,30778,Intent-first natural-language math parser and execution engine.
+2026-12-13T12:57:14Z,abmseed,0.1.0,,MIT OR Apache-2.0,1872477,
+2026-12-13T12:57:44Z,nxt-gateway,0.0.1,,Proprietary,2963,"Placeholder: internal package, not for public use."
+2026-12-13T13:04:07Z,office-suite-mcp,0.4.1,PS Vijay,MIT,230728,Local Windows MCP server for Microsoft Office and LibreOffice documents (headless default or live visible)
+2026-12-13T13:07:14Z,livery-extensions-workflow,0.0.1,Willem Kokke,MIT,222631,Trunk-based + pull-request + release-train workflow extension for the livery workshop.
+2026-12-13T13:07:36Z,ctxbill,0.2.0,,MIT,450106,"X-ray your agent setup: token tax, hidden instructions, and contradictions in one command."
+2026-12-13T13:10:10Z,hegemony-steps-napalm,0.65.0,,AGPL-3.0-or-later,57942,"NAPALM step handlers (get, config with diff and confirmed commit, rollback) for Hegemony"
+2026-12-13T13:10:11Z,hegemony-transport-napalm,0.65.0,,AGPL-3.0-or-later,47495,NAPALM device transport for Hegemony: network CLI plus NAPALM driver sessions
+2026-12-13T13:12:00Z,resilience-dynamics,0.3.0,Samir Baladi,MIT,43139,Functional capability and recovery dynamics under function-level dependency failure
+2026-12-13T13:14:02Z,cliniko-mcp,0.1.0,Daniel Shashko,MIT,101297,Unofficial MCP server for the Cliniko practice management API (Python edition). Not affiliated with Cliniko.
+2026-12-13T13:14:11Z,cliniko-cli,0.1.0,Daniel Shashko,MIT,33342,Unofficial command line for the Cliniko practice management API (Python edition). Not affiliated with Cliniko.
+2026-12-13T13:15:50Z,dhrithi,0.1.0,Neo Pragnya,MIT,9413104,"Portable obligations for agent runtimes: a strict wire profile, contract compiler, capability coverage, decision import and conformance semantics"
+2026-12-13T13:16:20Z,livery-extensions-astro,0.0.0,Willem Kokke,MIT,25404,"Astro static sites as an extension of the livery workshop: dependencies synced on pinned Node, typechecked with astro check, built into a named static output, link-checked, and previewed through fm r…"
+2026-12-13T13:16:41Z,nonebot-plugin-maa-remote,0.1.0,,AGPL-3.0-or-later,232347,通过 OneBot V11 在 NoneBot 中远程控制 MAA。
+2026-12-13T13:16:53Z,django-table-function,0.0.1,Demin Vadim <demin02vadim@gmail.com>,MIT,26354,Simple Django library for SQL table-valued functions
+2026-12-13T13:17:08Z,codespine-core,0.1.0,eiphy,MIT,417861,"Extract core Data Spines, measure representation quality, prevent AI coding agent drift, and benchmark agent code quality via zero-dependency static AST."
+2026-12-13T13:18:00Z,dtective,0.2.0,,Apache-2.0,26456261,"Zephyr devicetree explorer, checks and language server"
