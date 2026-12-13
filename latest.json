@@ -1,20 +1,12 @@
 {
   "list": {
-    "count": 47,
-    "from": "2026-12-13T05:21:14.494261Z",
-    "path": "data/new-packages-2026-12-13T06-18-29-266891Z.csv",
-    "to": "2026-12-13T06:18:29.266891Z"
+    "count": 24,
+    "from": "2026-12-13T06:18:29.266891Z",
+    "path": "data/new-packages-2026-12-13T07-18-56-072849Z.csv",
+    "to": "2026-12-13T07:18:56.072849Z"
   },
-  "pending": [
-    {
-      "attempts": 4,
-      "created_at": "2026-12-13T02:26:00Z",
-      "package": "mirvum-xai-metrics",
-      "since": "2026-12-13T02:21:12.094078Z",
-      "version": "0.1.0"
-    }
-  ],
-  "serial": 45022915,
+  "pending": [],
+  "serial": 45024320,
   "source_truncated": false,
-  "window": "2026-12-13T06:18:29.266891Z"
+  "window": "2026-12-13T07:18:56.072849Z"
 }

@@ -1,0 +1,25 @@
+created_at,package,version,author,license,size,summary
+2026-12-13T06:19:08Z,lica-geo,0.1.1,Rafael González,,21861,LICA geolocalization & time conversion servicea
+2026-12-13T06:21:22Z,pyrmathfluidtwophase,0.1.1,,MIT OR Apache-2.0,1503601,"Two-phase gas and liquid pipe flow: void fraction, slip and pressure gradient correlations."
+2026-12-13T06:22:23Z,pyrmathinterp,0.1.1,,MIT OR Apache-2.0,2539002,"Linear, cubic spline, PCHIP, Akima, makima, bilinear and bicubic interpolation with a Rust core."
+2026-12-13T06:23:40Z,phoon,0.1.0,phoon contributors,MIT,19569,四维时空调用库：把过去、现在、未来做成可同时调用的网格
+2026-12-13T06:29:04Z,podolay-layout,0.1.0,"""Podo Co., Ltd."" <support@podo.it.kr>",MIT,16455,PodoVDP API client — print-ready PDFs from PodoLay layouts and your data
+2026-12-13T06:29:24Z,muqlang,1.0.0,Muqlang,MIT,32036,مكتبة ترجمة نصية بسيطة عبر Google Translate
+2026-12-13T06:40:24Z,torchregularizer,0.3.3,Feng Gao,MIT,480906,"Regularization for PyTorch behind one interface, with the tools to tell whether it helped"
+2026-12-13T06:44:09Z,amspaint,1.0.0,Booyaka101 <cbosch101@gmail.com>,MIT,1045840,Offline GPU multi-color 3D mesh auto-painting studio for Bambu Studio and OrcaSlicer .3mf workflows.
+2026-12-13T06:54:10Z,asmjit-python,0.1.0,asmjit-python contributors,Zlib,1646118,"Python bindings for AsmJit - Assembler and Compiler modes (x86_64 and RISC-V), powered by pybind11"
+2026-12-13T06:55:26Z,cindertrace,0.1.0,EthicSyber,MIT,1011221,"Write KQL threat hunts in Python: typed tables, safe query building, schema checks, a local lab with fake data, and connectors for Defender XDR, Sentinel and Azure Data Explorer."
+2026-12-13T06:58:11Z,nextpy-lite,0.2.0,NightDev <sherwintajan143@gmail.com>,MIT,39898,A small Next.js style file-based web framework in Python
+2026-12-13T06:59:25Z,swarmcns,2.0.0,Nova Spivack,FSL-1.1-ALv2,6814330,"SwarmCNS (CNS) — the Central Nervous System for AI agents and swarms (like a CMS, for agents): Git-native coordination, verification, and MCP server."
+2026-12-13T06:59:36Z,ovutils,0.2.1,,Apache-2.0,193997,Zero-config CLI chat and OpenAI-compatible server for OpenVINO GenAI
+2026-12-13T06:59:43Z,devflight,0.3.1,Innovisora AI,Apache-2.0,188083,"Read-only preflight for AI coding agents: audit Claude Code, Codex, Cursor and MCP config, check Python/Node setup, export SARIF."
+2026-12-13T07:04:04Z,agentforge-lite,0.1.0,rahul1613 <sisoderahul643@gmail.com>,MIT,117585,"Minimal AI agent framework with direct HTTP providers, sandboxed tools, SQLite memory, planning, and multi-agent handoffs."
+2026-12-13T07:08:08Z,ohbuba,0.0.1,ushk-png,MIT,2321,OhBuba - a personal multi-agent assistant (under development)
+2026-12-13T07:08:41Z,grue,0.0.1,,,4888,"Container-native, Ray-inspired distributed compute backend (early preview)"
+2026-12-13T07:09:43Z,taut-format,1.4.0,meowbutlerdev,MIT,49090,"Zero-dependency 1-byte LL(1) parser, canonical serializer, streaming truncation recovery engine, and incremental patch applier for TAUT (Spec v1.1)"
+2026-12-13T07:10:29Z,kinga,1.0.0,EvolTechs Software Solutions,MIT,10207,"Kinga website security for Python: stop bots, password guessing, fake sign-ups and floods in Django, Flask and FastAPI."
+2026-12-13T07:10:53Z,georefine-runtime,3.7.0,"Tsotchke Research, Tsotchke Corporation",Proprietary,460061,GeoRefine Enterprise Runtime: Precompiled Focal-E8 & Lossless GLC-FWP1 vLLM Plugin and Serving CLI
+2026-12-13T07:12:15Z,hingekit,1.0,János Abonyi,MIT,2504558,"Hinging hyperplane models from identification to use: trees, sums and generalised hinges, classification, constraints, exact analysis, fuzzy reading, dynamic models, predictive control and deployment…"
+2026-12-13T07:13:01Z,chatboxrag,0.1.0,Ridho Trivonanda,MIT,204522,Ask questions about your PDFs with a local LLM (Ollama) and RAG.
+2026-12-13T07:13:27Z,dromic-rs,0.5.0,dromic contributors,MIT,11274022,Optional Rust multi-ISA SIMD & Rayon accelerator backend for dromic.
+2026-12-13T07:17:53Z,acps-chem-storyteller,1.0.0,ACPs Chem Storyteller Engineering <team@acps-chem-storyteller.dev>,MIT,141458,基于 acps-sdk 2.1.0 的化学史与生活化学科普多智能体工具：Historian Agent 还原元素与物质的发现史和科学家故事，Life Explainer 用化学原理解密苹果变黑、铁锅补铁等日常现象，Myth Buster 对食品添加剂、隔夜水致癌等网络谣言逐条核验并生成三幕科普脚本。面向初高中化学启蒙、科普短视频脚本创作与家庭辟谣，让历史故事、生活现象与科学证据在一条可审计的 A…
