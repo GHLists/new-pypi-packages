@@ -1,0 +1,40 @@
+created_at,package,version,author,license,size,summary
+2026-12-14T20:06:26Z,imbue-app-sdk,0.1.0,"Imbue, Josh Albrecht",MIT,25480,"What an Imbue Studio workspace app is built on: the request guard, the route helpers, and the API document"
+2026-12-14T20:21:27Z,imbue-mngr-grok,0.1.0,,,100005,Grok Build agent type plugin for mngr
+2026-12-14T22:19:07Z,appzip,1.0.0,,MIT,57153,Bundle your python application as a cross-platform executable zip app.
+2026-12-14T22:20:41Z,gasreef,0.3.4,,Apache-2.0,212505,"Preflight, explain and verify Pharos native sponsored transactions"
+2026-12-14T22:22:07Z,prodantix-openfeature,0.1.0,Bomdisoft,MIT,9819,"OpenFeature provider for Prodantix feature flags, evaluating locally from the flag snapshot through the Prodantix Python SDK."
+2026-12-14T22:25:12Z,csv-diff-auditor,0.1.0,Iver Santiago Rincon Prada <soyangusmacgyver@gmail.com>,MIT,25612,Deterministic CSV/XLSX diff and change-audit CLI
+2026-12-14T22:25:13Z,data-quality-observatory,0.1.0,Iver Santiago Rincon Prada,MIT,42723,"Data-quality suite runner, profiler, drift detector and lineage tracker with SQLite run history, FastMCP tools and a formatted Excel report."
+2026-12-14T22:25:14Z,ecommerce-sku-intel,0.1.0,Iver Santiago Rincon Prada,MIT,49646,"Open-source CLI for e-commerce competitive intelligence across Shopify, WooCommerce, and VTEX — public catalog extraction, SKU/MPN/EAN normalization, SQLite historical snapshots, cross-store price-ga…"
+2026-12-14T22:25:16Z,playwright-n8n-bridge,0.1.0,Iver Santiago Rincon Prada,MIT,45142,"Resilient Playwright/Python browser worker with a SQLite webhook bridge for n8n — idempotent jobs, deterministic extraction, and Excel/JSON reports for automation workflows."
+2026-12-14T22:27:21Z,bitlifecrisis,0.1.19,Gunther Voet <github.gowildchild@xsrv.net>,PolyForm-Noncommercial-1.0.0,195453,"Sub-Milliwatt, Zero-dependency, JSON-driven BitLife Assembler, Stateless, Kinetic Token VM & Chained Policy Library"
+2026-12-14T22:29:40Z,portfolio-analysis-cli,0.2.0,,"Copyright (C) 2019 Frank Milthaler Permission is hereby granted, free of charge, to any person obta…",163455,"Portfolio analysis for US stocks in Python and from the command line: performance metrics (CAGR, Sharpe, Sortino, max drawdown, Calmar), efficient frontier, maximum Sharpe and minimum volatility port…"
+2026-12-14T22:30:16Z,pith-ni,0.1.0,Distinction Labs / Pith Science,MIT,24064,"Open Python SDK and MCP server for Pith scientific citation checking, cursor reconsideration, and ni v4 competing-world queries."
+2026-12-14T22:30:59Z,axs-protocol,0.5.1,,MIT,154680,"Reference implementation of AXS 1, the Agent Cross-Session Protocol"
+2026-12-14T22:31:44Z,sinterwork,0.3.0,Sinterwork <flash@sinterwork.dev>,"MIT License Copyright (c) 2026 Sinterwork Permission is hereby granted, free of charge, to any pers…",100646,Local inference ops and creation studio for DGX Spark class hosts
+2026-12-14T22:36:04Z,llamaindex-runseal,0.1.0,Brennan Zambo,,11988,A LlamaIndex tool that runs code through Runseal: every execution is a sealed run and the tool returns the output plus a verifiable AER-1 receipt and its verdict.
+2026-12-14T22:37:20Z,ai-trading-agent,0.1.0,AI Trading Agent contributors,MIT,9901338,"AI trading agent for US stocks: a stock scanner, stock picker and prediction engine in one CLI. Factor screening across 2,500+ tickers, risk-aware position sizing, point-in-time news backtests, and a…"
+2026-12-14T22:37:28Z,spellhaus-trade-data-mcp,0.1.1,Spellhaus Research Desk <info@spellhausdata.com>,MIT,26175,"Read-only MCP server for Spellhaus Trade Data public commercial trade, healthcare fire-safety, industrial special-process, and SMB acquisition diligence JSON benchmarks."
+2026-12-14T22:38:05Z,kalmetra-sdk,1.0.0,Nori Silva,MIT,13249,"Read your Kalmetra session history from Python, through the local Kalmetra API."
+2026-12-14T22:39:40Z,scrambledtext,0.2.0,Jonathan Bourne,MIT,391806,A library for creating synthetic corrupted OCR text using a Markov process
+2026-12-14T22:40:08Z,securion-cli,0.2.0,SecuriON contributors,MIT,587800,Unified Web & Android Application Security Assessment CLI
+2026-12-14T22:41:12Z,kalmetra,1.0.0,Nori Silva,MIT,616427,"Telemetry engineering, named after the Kalman filter: noisy raw data in, one clean, source-independent model out. Lossless capture, SQLite history, local API and dashboard. Hexagonal architecture. St…"
+2026-12-14T22:42:05Z,0xreviewer,1.0.0,0xClaw Team,MIT,566361,0xReviewer: invocation-grounded review of claim execution mismatch (AAAI 2027)
+2026-12-14T22:45:11Z,sheet-doctor-mcp,0.1.0,Iver Santiago Rincon Prada,MIT,36904,"Deterministic multi-file Excel/CSV cleaner, validator and consolidator — CLI + FastMCP server + Agent Skill for token-free spreadsheet QA automation."
+2026-12-14T22:46:23Z,price-alert-engine,0.1.0,Iver Santiago Rincon Prada,MIT,32750,"Price and stock alert rule engine over periodic product snapshots with SQLite history, cooldown de-duplication, and multi-channel notifications"
+2026-12-14T22:47:37Z,sheets-kpi-dashboard,0.1.0,Iver Santiago Rincon Prada <soyangusmacgyver@gmail.com>,MIT,30211,Turn a raw 2026 sales dataset into a formatted Excel KPI dashboard workbook (native charts + formulas) plus Google Sheets-ready CSV exports and an Apps Script template.
+2026-12-14T22:48:34Z,sql-warehouse-lite,0.1.0,Iver Santiago Rincon Prada <soyangusmacgyver@gmail.com>,MIT,37233,"Single-file SQLite layered warehouse ETL (raw -> staging -> star schema) in Python, pandas and sqlite3."
+2026-12-14T22:50:37Z,khmer-tipitaka-mcp,1.1.0,Silicon Wat,CC0-1.0,47630,"An MCP server over the Khmer Tipiṭaka (Buddhist Institute edition, Pāli and Khmer) typed by Se Mong Ly, CC0"
+2026-12-14T22:56:47Z,lattiflow,0.1.0,Duc Nguyen,MIT,499486,"Lattice Boltzmann framework for GPUs and CPUs (Kokkos): flow simulation, stability analysis and optimization"
+2026-12-14T22:59:40Z,fastapi-startkit-cashier,0.1.1,Bedram Tamang,MIT,97075,"Expressive, fluent Stripe subscription billing for fastapi-startkit applications."
+2026-12-14T22:59:49Z,pdf2epub3,1.0.0,Sandeep Giri <sandeepgiri@gmail.com>,AGPL-3.0-or-later,190334,"Layout-aware, structure-preserving PDF to EPUB 3 converter"
+2026-12-14T23:00:57Z,msbf-editor,1.0.1,AbdyyEee,GPL-2.0-or-later,1027247,A visual editor for revision 3 of the Nintendo MSBF file format.
+2026-12-14T23:01:01Z,sg-utils,0.1.0,Austin Witherspoon,Apache-2.0,102446,"Common tools for working with Autodesk Flow Production Tracking (ShotGrid / Shotgun), including threaded and async querying."
+2026-12-14T23:01:41Z,keepvoice-mcp,0.3.0,Keepvoice,MIT,25043,"MCP server for Keepvoice - text-to-speech, voice cloning, voice design, and transcription as agent tools."
+2026-12-14T23:01:42Z,keepvoice-cli,0.3.0,Keepvoice,MIT,23210,"Command-line interface for Keepvoice - text-to-speech, voice cloning, voice design, and transcription from your shell."
+2026-12-14T23:08:39Z,spectmc,0.3.0,Luke Polson <lukepolson@outlook.com>,MIT License,3239169,"A Monte Carlo SPECT simulator on the GPU: energy spectra, projections, back projection and point spread functions"
+2026-12-14T23:10:12Z,pyr8,0.3.0,,Apache-2.0,16780,Run R interpreter from python
+2026-12-14T23:13:17Z,genai-lab-experiments,0.1.0,Generative AI Lab,MIT,29784,A collection of 12 Generative AI laboratory experiments
+2026-12-14T23:14:29Z,payapi-market,0.1.0,PayAPI Market,MIT,28017,"Find and pay for x402 pay-per-call APIs from Python, LangChain and CrewAI. Search and quotes need no wallet."
+2026-12-14T23:14:32Z,hearthglyph,0.1.0,EthicSyber,MIT,2901485,"A from-scratch terminal toolkit for Python with zero dependencies: flicker-free rendering, modern input, widgets, forms and inline prompts, plus card-game and RPG libraries built on top."
