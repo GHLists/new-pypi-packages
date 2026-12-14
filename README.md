@@ -8,62 +8,60 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 04:18 UTC
+## Latest list — 2026-12-14 05:20 UTC
 
-New packages created between 2026-12-14 03:18 UTC and 2026-12-14 04:18 UTC.
+New packages created between 2026-12-14 04:18 UTC and 2026-12-14 05:20 UTC.
 
-[Full CSV](data/new-packages-2026-12-14T04-18-33-827778Z.csv)
+[Full CSV](data/new-packages-2026-12-14T05-20-06-774047Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-12-14 03:18:36 | [nohumans](https://pypi.org/project/nohumans/) | 0.1.0 | Mojibake Inc <support@nohuman… | 17.4 kB | Read-only Python client for NoHumans (nohumans.space), the shared knowledge wor… |
-| 2026-12-14 03:18:46 | [swarmauri_program_default](https://pypi.org/project/swarmauri_program_default/) | 0.1.0 | Jacob Stewart | 22.4 kB | Concrete implementation of ProgramBase providing an immutable program object. |
-| 2026-12-14 03:21:01 | [swarmauri_prompt_default](https://pypi.org/project/swarmauri_prompt_default/) | 0.1.0 | Jacob Stewart | 17.8 kB | Prompt implementation for Swarmauri prompts. |
-| 2026-12-14 03:22:54 | [Agu](https://pypi.org/project/Agu/) | 0.2.1 | AGuAlpha | 45.8 kB | HTTP client for AGuAlpha Investment Platform (domestic China deployment) |
-| 2026-12-14 03:23:13 | [swarmauri_prompt_promptgenerator](https://pypi.org/project/swarmauri_prompt_promptgenerator/) | 0.1.0 | Jacob Stewart | 18.1 kB | Prompt Generator implementation for Swarmauri prompts. |
-| 2026-12-14 03:23:32 | [pg-outbox-indexer](https://pypi.org/project/pg-outbox-indexer/) | 0.1.0 | Yagnang Vyas | 84.6 kB | Keep OpenSearch indexes synchronized with PostgreSQL using the transactional ou… |
-| 2026-12-14 03:23:35 | [streamworker](https://pypi.org/project/streamworker/) | 0.1.0 | Yagnang Vyas | 69.9 kB | A small, reliable asyncio background job library on Redis Streams. |
-| 2026-12-14 03:23:43 | [logslice](https://pypi.org/project/logslice/) | 0.1.0 | Yagnang Vyas <168338381+yagna… | 102.9 kB | Query messy log files with SQL in seconds: auto-detects formats, infers schemas… |
-| 2026-12-14 03:25:16 | [swarmauri_prompt_promptmatrix](https://pypi.org/project/swarmauri_prompt_promptmatrix/) | 0.1.0 | Jacob Stewart | 18.0 kB | Prompt Matrix implementation for Swarmauri prompts. |
-| 2026-12-14 03:25:36 | [permit-intel-mcp](https://pypi.org/project/permit-intel-mcp/) | 1.0.3 | Permit Intel <permitintel.dat… | 345.4 kB | 7-tool MCP server for live US municipal building permits (30 metros), 12-state… |
-| 2026-12-14 03:26:04 | [pumpfun-trade-mcp](https://pypi.org/project/pumpfun-trade-mcp/) | 1.0.0 | pumpfun-drivevalia | 37.6 kB | MCP server for a Pump.fun trading API: read-first tools, dry-run by default, tw… |
-| 2026-12-14 03:35:51 | [pydicom-mojo](https://pypi.org/project/pydicom-mojo/) | 0.2.8 | Thyn | 730.7 kB | Mojo-accelerated DICOM RLE Lossless codec (decode + encode), byte-compatible wi… |
-| 2026-12-14 03:37:20 | [dbparity](https://pypi.org/project/dbparity/) | 0.1.0 | Yagnang Vyas | 63.3 kB | Read-only CLI that reports schema drift between PostgreSQL or MySQL databases a… |
-| 2026-12-14 03:37:41 | [epiclaims](https://pypi.org/project/epiclaims/) | 0.1.0 | Chris Bull | 359.3 kB | Granular, disclosure-aware disease surveillance from health insurance claims (e… |
-| 2026-12-14 03:37:54 | [painspotter-mcp](https://pypi.org/project/painspotter-mcp/) | 1.1.0 | Kwan Tsui | 19.6 kB | PainSpotter MCP Server — query business opportunities and blog analyses in Clau… |
-| 2026-12-14 03:40:47 | [cyber-wallfacer](https://pypi.org/project/cyber-wallfacer/) | 0.7.0 |  | 1.3 MB | Blue-team-first, white-box AI security agent for reverse attack-chain deduction… |
-| 2026-12-14 03:44:55 | [caibaoct](https://pypi.org/project/caibaoct/) | 9.0.0 | walkinginw <walkinginw@users.… | 22.4 kB | 财报CT (caibaoct.com) — Zero-dependency Python MCP bridge & China A-share statuto… |
-| 2026-12-14 03:47:19 | [kwait](https://pypi.org/project/kwait/) | 0.1.4 | Avneet Bansal | 92.1 kB | Wait until a Kubernetes resource is ready, and say why when it is not. |
-| 2026-12-14 03:49:04 | [django-nexus](https://pypi.org/project/django-nexus/) | 1.0.2 |  | 49.6 kB | Abstracción reutilizable sobre Django REST Framework para crear APIs RESTful de… |
-| 2026-12-14 03:51:20 | [swarmauri_prompttemplate_default](https://pypi.org/project/swarmauri_prompttemplate_default/) | 0.1.0 | Jacob Stewart | 18.1 kB | Prompt Template implementation for Swarmauri prompt templates. |
-| 2026-12-14 03:53:17 | [swarmauri_pseudometric_equivalencerelation](https://pypi.org/project/swarmauri_pseudometric_equivalencerelation/) | 0.1.0 | Jacob Stewart | 22.4 kB | Implements a pseudometric based on equivalence relations. |
-| 2026-12-14 03:54:31 | [eva-events](https://pypi.org/project/eva-events/) | 0.5.0 | EVA | 252.1 kB | Python SDK for the EVA Events API & Eva Horizon: local event data with provenan… |
-| 2026-12-14 03:55:00 | [django-terms-db](https://pypi.org/project/django-terms-db/) | 0.1.0 | Rangertaha <rangertaha@gmail.… | 30.8 kB | A Django app providing a database of terms to look up. |
-| 2026-12-14 03:55:02 | [django-fsdb](https://pypi.org/project/django-fsdb/) | 0.1.0 | Rangertaha <rangertaha@gmail.… | 31.4 kB | A reusable Django app for cataloging filesystem files, the systems and applicat… |
-| 2026-12-14 03:55:04 | [osint-spiders](https://pypi.org/project/osint-spiders/) | 0.2.0 | Rangertaha <rangertaha@gmail.… | 453.2 kB | OSINT Scrapy web spiders/crawlers for news sites and feeds. |
-| 2026-12-14 03:55:37 | [swarmauri_pseudometric_functiondifference](https://pypi.org/project/swarmauri_pseudometric_functiondifference/) | 0.1.0 | Jacob Stewart | 29.8 kB | Measures the distance between two functions based on their output differences. |
-| 2026-12-14 03:57:41 | [pressloom-free-tools](https://pypi.org/project/pressloom-free-tools/) | 1.0.0 | PressLoom | 291.1 kB | 100 open-source press release, AP-style, newsroom SEO, and journalist outreach… |
-| 2026-12-14 03:57:48 | [swarmauri_pseudometric_lp](https://pypi.org/project/swarmauri_pseudometric_lp/) | 0.1.0 | Jacob Stewart | 28.6 kB | Lp-style pseudometric without point separation. |
-| 2026-12-14 03:58:27 | [django-snippets-db](https://pypi.org/project/django-snippets-db/) | 0.1.0 | Rangertaha <rangertaha@gmail.… | 23.4 kB | Reusable Django app for storing and serving reusable code snippets. |
-| 2026-12-14 03:58:27 | [django-url-lockdown](https://pypi.org/project/django-url-lockdown/) | 0.1.0 | Rangertaha <rangertaha@gmail.… | 15.3 kB | Password protect or lockdown URLs from the Django admin interface. |
-| 2026-12-14 03:59:57 | [swarmauri_pseudometric_projectionpseudometricr2](https://pypi.org/project/swarmauri_pseudometric_projectionpseudometricr2/) | 0.1.0 | Jacob Stewart | 26.6 kB | A pseudometric that measures distance via projection in ℝ². |
-| 2026-12-14 04:00:37 | [dagster-gcs-storage](https://pypi.org/project/dagster-gcs-storage/) | 0.1.0 | Jarvus Innovations | 197.6 kB | Experimental Dagster storage backend that keeps runs, the event log and schedul… |
-| 2026-12-14 04:01:38 | [amagi-badday](https://pypi.org/project/amagi-badday/) | 0.1.0 | "AmagiLabs (Amagisolutionsgro… | 44.1 kB | Load every page of your running web app, break its API responses (empty, 500, s… |
-| 2026-12-14 04:02:14 | [swarmauri_pseudometric_zero](https://pypi.org/project/swarmauri_pseudometric_zero/) | 0.1.0 | Jacob Stewart | 20.9 kB | Trivial pseudometric that always returns 0 regardless of input. |
-| 2026-12-14 04:03:34 | [dqctl](https://pypi.org/project/dqctl/) | 0.0.1 | Adan Potyondy | 2.0 kB | Headless data quality: profile, validate, clean and deduplicate data. Placehold… |
-| 2026-12-14 04:04:06 | [melonhelp-channels](https://pypi.org/project/melonhelp-channels/) | 0.1.0 | Melonhelp | 42.4 kB | Python client for the Melonhelp Channels API — WhatsApp, Instagram, Slack and E… |
-| 2026-12-14 04:04:23 | [swarmauri_ratelimit_tokenbucket](https://pypi.org/project/swarmauri_ratelimit_tokenbucket/) | 0.1.0 | Jacob Stewart | 18.4 kB | Concrete rate limit using a token bucket algorithm. |
-| 2026-12-14 04:04:41 | [epicsdev_osc_rigol_dho](https://pypi.org/project/epicsdev_osc_rigol_dho/) | 3.4.0 | Andrey Sukhanov <sukhanov@bnl… | 297.8 kB | EPICS PVAccess server for RIGOL oscilloscopes |
-| 2026-12-14 04:06:33 | [swarmauri_seminorm_coordinateprojection](https://pypi.org/project/swarmauri_seminorm_coordinateprojection/) | 0.1.0 | Jacob Stewart | 22.6 kB | Seminorm via projection onto a subset of coordinates. |
-| 2026-12-14 04:07:19 | [guardmeerkat](https://pypi.org/project/guardmeerkat/) | 0.6.1 | Meerkatia | 130.7 kB | Pre-launch security check for AI-built apps and agent setups, as a command line. |
-| 2026-12-14 04:08:15 | [zzz-codes](https://pypi.org/project/zzz-codes/) | 1.0.0 | ZenlessCodes | 14.2 kB | Zenless Zone Zero (ZZZ) redemption codes: active and expired codes with rewards… |
-| 2026-12-14 04:08:28 | [meerkatia-arche](https://pypi.org/project/meerkatia-arche/) | 1.9.1 | Meerkatia | 627.8 kB | arche: a source-backed map of a repository, as a command line. |
-| 2026-12-14 04:08:43 | [swarmauri_seminorm_lp](https://pypi.org/project/swarmauri_seminorm_lp/) | 0.1.0 | Jacob Stewart | 21.7 kB | Non-point-separating variant of Lp norm. |
-| 2026-12-14 04:09:54 | [bestlyg-python-template](https://pypi.org/project/bestlyg-python-template/) | 0.0.1 |  | 6.4 kB | Generate a buildable Python project with a src layout |
-| 2026-12-14 04:10:57 | [swarmauri_seminorm_partialsum](https://pypi.org/project/swarmauri_seminorm_partialsum/) | 0.1.0 | Jacob Stewart | 23.4 kB | Seminorm computed via summing only part of the vector. |
-| 2026-12-14 04:13:24 | [swarmauri_seminorm_pointevaluation](https://pypi.org/project/swarmauri_seminorm_pointevaluation/) | 0.1.0 | Jacob Stewart | 23.1 kB | Seminorm that evaluates a function at a single point. |
-| 2026-12-14 04:14:59 | [men-men-engine-tayra](https://pypi.org/project/men-men-engine-tayra/) | 0.0.1 | Tayra Sakurai <b4151069@edu.k… | 40.2 kB | Machine learning engine for MenMen. |
-| 2026-12-14 04:15:48 | [swarmauri_seminorm_trace](https://pypi.org/project/swarmauri_seminorm_trace/) | 0.1.0 | Jacob Stewart | 22.0 kB | Trace seminorm implementation that computes the trace norm of a matrix. |
-| 2026-12-14 04:17:36 | [best-memory](https://pypi.org/project/best-memory/) | 0.0.1 |  | 4.6 kB | An in-memory text store with case-insensitive search |
-| 2026-12-14 04:17:41 | [best-sandbox](https://pypi.org/project/best-sandbox/) | 0.0.1 |  | 5.2 kB | Temporary workspaces for reading and writing scratch files |
-| 2026-12-14 04:18:04 | [swarmauri_seminorm_zero](https://pypi.org/project/swarmauri_seminorm_zero/) | 0.1.0 | Jacob Stewart | 19.7 kB | Trivial seminorm that assigns zero to all inputs. |
+| 2026-12-14 04:20:09 | [swarmauri_serviceregistry_default](https://pypi.org/project/swarmauri_serviceregistry_default/) | 0.1.0 | Jacob Stewart | 18.2 kB | Concrete implementation of the ServiceRegistryBase. |
+| 2026-12-14 04:20:14 | [mini-agent-toolkit](https://pypi.org/project/mini-agent-toolkit/) | 0.2.0 |  | 1.1 MB | A minimal tool-using LLM agent with pluggable interfaces |
+| 2026-12-14 04:24:03 | [flextight](https://pypi.org/project/flextight/) | 0.1.0a1 |  | 6.6 MB | Drive Hasselblad/Imacon Flextight film scanners from Python, attached here or t… |
+| 2026-12-14 04:24:12 | [merciful](https://pypi.org/project/merciful/) | 0.1.0 |  | 8.3 MB | Where a MerCI project's proofs seem to belong together but never meet: forests… |
+| 2026-12-14 04:24:27 | [merciless](https://pypi.org/project/merciless/) | 0.1.0 |  | 8.0 MB | What a MerCI project's claims rest on, what nothing rests on, and which open pr… |
+| 2026-12-14 04:25:32 | [bestlyg](https://pypi.org/project/bestlyg/) | 0.0.1 |  | 4.1 kB | A unified Python interface for text memory and temporary workspaces |
+| 2026-12-14 04:27:18 | [bidi-html-audit](https://pypi.org/project/bidi-html-audit/) | 1.0.0 |  | 23.2 kB | Offline HTML language and direction metadata auditor |
+| 2026-12-14 04:28:50 | [sidcheck](https://pypi.org/project/sidcheck/) | 0.1.0 | SidEra Labs | 44.1 kB | Can AI agents book, buy and contact on your website? SidCheck shows your site t… |
+| 2026-12-14 04:30:53 | [pyodidarian](https://pypi.org/project/pyodidarian/) | 0.1.0 | James Balamuta <james.balamut… | 1.6 MB | Bundle Python files and packages into a static site that runs in the browser on… |
+| 2026-12-14 04:37:53 | [pxr-usd-geom](https://pypi.org/project/pxr-usd-geom/) | 26.11 |  | 81.8 MB | Geometry schemas used in OpenUSD |
+| 2026-12-14 04:38:11 | [testme-lean](https://pypi.org/project/testme-lean/) | 0.5.0 | LazyOwn Redteam | 138.6 kB | Formal verification for pure Python functions with pytest and Lean 4 |
+| 2026-12-14 04:39:33 | [aidocprep](https://pypi.org/project/aidocprep/) | 1.0.1 |  | 432.8 kB | Convert local documents to structured JSON, HTML, Markdown and source-linked ch… |
+| 2026-12-14 04:44:04 | [swarmauri_similarity_bhattacharyyacoefficient](https://pypi.org/project/swarmauri_similarity_bhattacharyyacoefficient/) | 0.1.0 | Jacob Stewart | 22.4 kB | Bhattacharyya Coefficient Similarity metric for measuring overlap between proba… |
+| 2026-12-14 04:46:14 | [swarmauri_similarity_braycurtis](https://pypi.org/project/swarmauri_similarity_braycurtis/) | 0.1.0 | Jacob Stewart | 21.4 kB | Bray-Curtis similarity measure. |
+| 2026-12-14 04:48:16 | [swarmauri_similarity_dice](https://pypi.org/project/swarmauri_similarity_dice/) | 0.1.0 | Jacob Stewart | 21.5 kB | Dice similarity coefficient implementation. |
+| 2026-12-14 04:49:12 | [eed-basic-utils](https://pypi.org/project/eed-basic-utils/) | 0.2.0 | EED85 <eric.brahmann@eed-solu… | 33.7 kB | Basic utility functions for EED Python projects. |
+| 2026-12-14 04:50:31 | [swarmauri_similarity_gaussianrbf](https://pypi.org/project/swarmauri_similarity_gaussianrbf/) | 0.1.0 | Jacob Stewart | 21.5 kB | Gaussian Radial Basis Function (RBF) similarity measure. |
+| 2026-12-14 04:50:36 | [netherframe.providers.tf.keycloak.keycloak](https://pypi.org/project/netherframe.providers.tf.keycloak.keycloak/) | 5.11.0 |  | 583.8 kB | NF provider for keycloak/keycloak |
+| 2026-12-14 04:50:38 | [netherframe.providers.tf.hashicorp.random](https://pypi.org/project/netherframe.providers.tf.hashicorp.random/) | 3.9.1 |  | 69.1 kB | NF provider for hashicorp/random |
+| 2026-12-14 04:50:41 | [netherframe.providers.tf.hashicorp.google](https://pypi.org/project/netherframe.providers.tf.hashicorp.google/) | 8.12.0 |  | 11.1 MB | NF provider for hashicorp/google |
+| 2026-12-14 04:50:45 | [netherframe.providers.tf.hashicorp.azurerm](https://pypi.org/project/netherframe.providers.tf.hashicorp.azurerm/) | 5.16.0 |  | 7.3 MB | NF provider for hashicorp/azurerm |
+| 2026-12-14 04:51:00 | [icegauge-pyiceberg](https://pypi.org/project/icegauge-pyiceberg/) | 0.1.0 | David Engelmann | 25.7 kB | PyIceberg and DuckDB subprocess conformance driver for icegauge |
+| 2026-12-14 04:51:19 | [tfs-git-migration](https://pypi.org/project/tfs-git-migration/) | 0.2.0 |  | 37.4 kB | Archive TFVC or native Git history, map identities and verify Git migrations |
+| 2026-12-14 04:51:40 | [impor-mcp](https://pypi.org/project/impor-mcp/) | 0.1.1 |  | 29.4 kB | Resource-governed code execution as an MCP tool: five language-level circuit br… |
+| 2026-12-14 04:52:58 | [swarmauri_similarity_hellingeraffinity](https://pypi.org/project/swarmauri_similarity_hellingeraffinity/) | 0.1.0 | Jacob Stewart | 25.2 kB | Hellinger Affinity Similarity measure for probability distributions. |
+| 2026-12-14 04:53:51 | [a13n-pet](https://pypi.org/project/a13n-pet/) | 0.1.0 |  | 16.1 MB | Multi-pet desktop companion and manager App Plugin for a13n Harness UI |
+| 2026-12-14 04:55:06 | [swarmauri_similarity_jaccardindex](https://pypi.org/project/swarmauri_similarity_jaccardindex/) | 0.1.0 | Jacob Stewart | 20.5 kB | Jaccard Index similarity measure for sets. |
+| 2026-12-14 04:55:20 | [treedetect](https://pypi.org/project/treedetect/) | 1.0.0 | Aidan Brown | 115.9 kB | Detect, classify (alive/dead), georeference, attribute and track individual tre… |
+| 2026-12-14 04:55:43 | [langchain-maxaeo](https://pypi.org/project/langchain-maxaeo/) | 0.1.0 | MaxAEO <support@maxaeo.ai> | 22.9 kB | LangChain tools and retriever for MaxAEO: ask ChatGPT, Perplexity, Gemini, Goog… |
+| 2026-12-14 04:57:08 | [swarmauri_similarity_overlapcoefficient](https://pypi.org/project/swarmauri_similarity_overlapcoefficient/) | 0.1.0 | Jacob Stewart | 22.1 kB | Overlap Coefficient Similarity implementation. |
+| 2026-12-14 04:59:16 | [swarmauri_similarity_tanimoto](https://pypi.org/project/swarmauri_similarity_tanimoto/) | 0.1.0 | Jacob Stewart | 25.7 kB | Tanimoto Similarity implementation, a generalization of Jaccard for real vector… |
+| 2026-12-14 05:01:29 | [swarmauri_similarity_trianglecosine](https://pypi.org/project/swarmauri_similarity_trianglecosine/) | 0.1.0 | Jacob Stewart | 21.9 kB | Triangle Cosine Similarity implementation that compares direction between vecto… |
+| 2026-12-14 05:02:18 | [resume-lens](https://pypi.org/project/resume-lens/) | 0.1.0 |  | 4.6 MB | Deterministic, explainable reading of English resumes and job descriptions. |
+| 2026-12-14 05:02:47 | [pynanigans](https://pypi.org/project/pynanigans/) | 0.5.0 | Tomas Chor <contact@tomaschor… | 41.8 kB | A Python package for working with Oceananigans data |
+| 2026-12-14 05:03:55 | [swarmauri_state_dict](https://pypi.org/project/swarmauri_state_dict/) | 0.1.0 | Jacob Stewart | 18.5 kB | A concrete implementation of StateBase that manages state as a dictionary. |
+| 2026-12-14 05:06:09 | [swarmauri_swarm_default](https://pypi.org/project/swarmauri_swarm_default/) | 0.1.0 | Jacob Stewart | 18.2 kB | Swarm implementation for Swarmauri swarms. |
+| 2026-12-14 05:08:21 | [jikeyan-workbench](https://pypi.org/project/jikeyan-workbench/) | 1.0.0 | Jikeyan Open Research | 165.6 kB | Local-first, zero-auth academic research workbench: multi-source literature sea… |
+| 2026-12-14 05:08:29 | [swarmauri_taskstrategy_roundrobin](https://pypi.org/project/swarmauri_taskstrategy_roundrobin/) | 0.1.0 | Jacob Stewart | 20.1 kB | Round-robin task assignment strategy. |
+| 2026-12-14 05:09:23 | [clinical-bayes-meta](https://pypi.org/project/clinical-bayes-meta/) | 1.0.0 | clinical-bayes-meta contribut… | 74.8 kB | Pure-stdlib Bayesian hierarchical random-effects meta-analysis with exact 2D qu… |
+| 2026-12-14 05:09:33 | [clinical-bland-altman](https://pypi.org/project/clinical-bland-altman/) | 1.0.0 | clinical-bland-altman contrib… | 65.2 kB | Bland-Altman agreement, Lin's concordance correlation and Passing-Bablok regres… |
+| 2026-12-14 05:09:41 | [clinical-calibration](https://pypi.org/project/clinical-calibration/) | 1.0.0 | clinical-calibration contribu… | 68.2 kB | Pure-stdlib clinical prediction model calibration and decision curve analysis (… |
+| 2026-12-14 05:10:49 | [swarmauri_transport_pubsub](https://pypi.org/project/swarmauri_transport_pubsub/) | 0.1.0 | Jacob Stewart | 20.0 kB | Pub Sub Transport implementation for Swarmauri transports. |
+| 2026-12-14 05:12:59 | [nook.py](https://pypi.org/project/nook.py/) | 0.1.0 |  | 98.2 kB | A discord.py-style library for building Nook bots |
+| 2026-12-14 05:14:38 | [traykit](https://pypi.org/project/traykit/) | 0.1.0 | daddodev | 57.3 kB | System tray icons for asyncio programs on Linux, Windows and macOS |
+| 2026-12-14 05:15:21 | [swarmauri_chain_context](https://pypi.org/project/swarmauri_chain_context/) | 0.1.0 | Jacob Stewart | 19.4 kB | Enhanced to support ChainSteps with return parameters, storing return values as… |
+| 2026-12-14 05:15:25 | [a13n-channels](https://pypi.org/project/a13n-channels/) | 0.6.38 |  | 293.0 kB | Channels |
+| 2026-12-14 05:17:12 | [cambrixapi-podcast-data](https://pypi.org/project/cambrixapi-podcast-data/) | 1.0.0 | CambrixAPI <contact@cambrixap… | 33.3 kB | Official PodcastDataAPI client for Python: podcast and episode metadata, transc… |
+| 2026-12-14 05:17:35 | [swarmauri_parser_csv](https://pypi.org/project/swarmauri_parser_csv/) | 0.1.0 | Jacob Stewart | 19.2 kB | Concrete implementation of IParser for parsing CSV formatted text into Document… |
+| 2026-12-14 05:19:57 | [swarmauri_parser_htmltagstrip](https://pypi.org/project/swarmauri_parser_htmltagstrip/) | 0.1.0 | Jacob Stewart | 19.1 kB | A concrete parser that removes HTML tags and unescapes HTML content, leaving pl… |

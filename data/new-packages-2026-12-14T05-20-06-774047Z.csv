@@ -1,0 +1,50 @@
+created_at,package,version,author,license,size,summary
+2026-12-14T04:20:09Z,swarmauri_serviceregistry_default,0.1.0,Jacob Stewart,Apache-2.0,18177,Concrete implementation of the ServiceRegistryBase.
+2026-12-14T04:20:14Z,mini-agent-toolkit,0.2.0,,,1100859,A minimal tool-using LLM agent with pluggable interfaces
+2026-12-14T04:24:03Z,flextight,0.1.0a1,,MIT,6643698,"Drive Hasselblad/Imacon Flextight film scanners from Python, attached here or to a Flexdrum scanner host: linear 16-bit RGB as numpy arrays"
+2026-12-14T04:24:12Z,merciful,0.1.0,,AGPL-3.0-only,8305990,"Where a MerCI project's proofs seem to belong together but never meet: forests of Lean declarations that claims, components, and names relate"
+2026-12-14T04:24:27Z,merciless,0.1.0,,AGPL-3.0-only,8008114,"What a MerCI project's claims rest on, what nothing rests on, and which open proofs hold claims back"
+2026-12-14T04:25:32Z,bestlyg,0.0.1,,MIT,4054,A unified Python interface for text memory and temporary workspaces
+2026-12-14T04:27:18Z,bidi-html-audit,1.0.0,,MIT,23195,Offline HTML language and direction metadata auditor
+2026-12-14T04:28:50Z,sidcheck,0.1.0,SidEra Labs,MIT,44140,"Can AI agents book, buy and contact on your website? SidCheck shows your site the way agents see it and tells you what to fix."
+2026-12-14T04:30:53Z,pyodidarian,0.1.0,James Balamuta <james.balamuta@gmail.com>,AGPL-3.0-only,1550747,Bundle Python files and packages into a static site that runs in the browser on Pyodide
+2026-12-14T04:37:53Z,pxr-usd-geom,26.11,,,81771829,Geometry schemas used in OpenUSD
+2026-12-14T04:38:11Z,testme-lean,0.5.0,LazyOwn Redteam,,138611,Formal verification for pure Python functions with pytest and Lean 4
+2026-12-14T04:39:33Z,aidocprep,1.0.1,,MIT,432786,"Convert local documents to structured JSON, HTML, Markdown and source-linked chunks."
+2026-12-14T04:44:04Z,swarmauri_similarity_bhattacharyyacoefficient,0.1.0,Jacob Stewart,Apache-2.0,22352,Bhattacharyya Coefficient Similarity metric for measuring overlap between probability distributions.
+2026-12-14T04:46:14Z,swarmauri_similarity_braycurtis,0.1.0,Jacob Stewart,Apache-2.0,21380,Bray-Curtis similarity measure.
+2026-12-14T04:48:16Z,swarmauri_similarity_dice,0.1.0,Jacob Stewart,Apache-2.0,21513,Dice similarity coefficient implementation.
+2026-12-14T04:49:12Z,eed-basic-utils,0.2.0,EED85 <eric.brahmann@eed-solutions.de>,,33715,Basic utility functions for EED Python projects.
+2026-12-14T04:50:31Z,swarmauri_similarity_gaussianrbf,0.1.0,Jacob Stewart,Apache-2.0,21501,Gaussian Radial Basis Function (RBF) similarity measure.
+2026-12-14T04:50:36Z,netherframe.providers.tf.keycloak.keycloak,5.11.0,,MIT,583838,NF provider for keycloak/keycloak
+2026-12-14T04:50:38Z,netherframe.providers.tf.hashicorp.random,3.9.1,,MIT,69112,NF provider for hashicorp/random
+2026-12-14T04:50:41Z,netherframe.providers.tf.hashicorp.google,8.12.0,,MIT,11067866,NF provider for hashicorp/google
+2026-12-14T04:50:45Z,netherframe.providers.tf.hashicorp.azurerm,5.16.0,,MIT,7294766,NF provider for hashicorp/azurerm
+2026-12-14T04:51:00Z,icegauge-pyiceberg,0.1.0,David Engelmann,MIT,25743,PyIceberg and DuckDB subprocess conformance driver for icegauge
+2026-12-14T04:51:19Z,tfs-git-migration,0.2.0,,MIT,37364,"Archive TFVC or native Git history, map identities and verify Git migrations"
+2026-12-14T04:51:40Z,impor-mcp,0.1.1,,"MIT License Copyright (c) 2026 Impor Team Permission is hereby granted, free of charge, to any pers…",29405,Resource-governed code execution as an MCP tool: five language-level circuit breakers that stop runaway AI-generated code before it hangs your machine.
+2026-12-14T04:52:58Z,swarmauri_similarity_hellingeraffinity,0.1.0,Jacob Stewart,Apache-2.0,25240,Hellinger Affinity Similarity measure for probability distributions.
+2026-12-14T04:53:51Z,a13n-pet,0.1.0,,,16148034,Multi-pet desktop companion and manager App Plugin for a13n Harness UI
+2026-12-14T04:55:06Z,swarmauri_similarity_jaccardindex,0.1.0,Jacob Stewart,Apache-2.0,20486,Jaccard Index similarity measure for sets.
+2026-12-14T04:55:20Z,treedetect,1.0.0,Aidan Brown,MIT,115931,"Detect, classify (alive/dead), georeference, attribute and track individual trees in drone orthomosaics of coastal forests."
+2026-12-14T04:55:43Z,langchain-maxaeo,0.1.0,MaxAEO <support@maxaeo.ai>,MIT,22878,"LangChain tools and retriever for MaxAEO: ask ChatGPT, Perplexity, Gemini, Google AI Mode and more through their real web apps, check brand mentions and get the pages they cite."
+2026-12-14T04:57:08Z,swarmauri_similarity_overlapcoefficient,0.1.0,Jacob Stewart,Apache-2.0,22099,Overlap Coefficient Similarity implementation.
+2026-12-14T04:59:16Z,swarmauri_similarity_tanimoto,0.1.0,Jacob Stewart,Apache-2.0,25729,"Tanimoto Similarity implementation, a generalization of Jaccard for real vectors."
+2026-12-14T05:01:29Z,swarmauri_similarity_trianglecosine,0.1.0,Jacob Stewart,Apache-2.0,21919,Triangle Cosine Similarity implementation that compares direction between vectors.
+2026-12-14T05:02:18Z,resume-lens,0.1.0,,MIT,4625718,"Deterministic, explainable reading of English resumes and job descriptions."
+2026-12-14T05:02:47Z,pynanigans,0.5.0,Tomas Chor <contact@tomaschor.xyz>,MIT,41834,A Python package for working with Oceananigans data
+2026-12-14T05:03:55Z,swarmauri_state_dict,0.1.0,Jacob Stewart,Apache-2.0,18546,A concrete implementation of StateBase that manages state as a dictionary.
+2026-12-14T05:06:09Z,swarmauri_swarm_default,0.1.0,Jacob Stewart,Apache-2.0,18195,Swarm implementation for Swarmauri swarms.
+2026-12-14T05:08:21Z,jikeyan-workbench,1.0.0,Jikeyan Open Research,MIT,165589,"Local-first, zero-auth academic research workbench: multi-source literature search, legal OA full text, citation graph, bibliography verification, SQLite workspace, and a zero-CDN web UI."
+2026-12-14T05:08:29Z,swarmauri_taskstrategy_roundrobin,0.1.0,Jacob Stewart,Apache-2.0,20114,Round-robin task assignment strategy.
+2026-12-14T05:09:23Z,clinical-bayes-meta,1.0.0,clinical-bayes-meta contributors,MIT,74777,Pure-stdlib Bayesian hierarchical random-effects meta-analysis with exact 2D quadrature
+2026-12-14T05:09:33Z,clinical-bland-altman,1.0.0,clinical-bland-altman contributors,MIT,65212,"Bland-Altman agreement, Lin's concordance correlation and Passing-Bablok regression for method comparison"
+2026-12-14T05:09:41Z,clinical-calibration,1.0.0,clinical-calibration contributors,MIT,68189,Pure-stdlib clinical prediction model calibration and decision curve analysis (DCA) toolkit
+2026-12-14T05:10:49Z,swarmauri_transport_pubsub,0.1.0,Jacob Stewart,Apache-2.0,19987,Pub Sub Transport implementation for Swarmauri transports.
+2026-12-14T05:12:59Z,nook.py,0.1.0,,,98207,A discord.py-style library for building Nook bots
+2026-12-14T05:14:38Z,traykit,0.1.0,daddodev,MIT,57284,"System tray icons for asyncio programs on Linux, Windows and macOS"
+2026-12-14T05:15:21Z,swarmauri_chain_context,0.1.0,Jacob Stewart,Apache-2.0,19410,"Enhanced to support ChainSteps with return parameters, storing return values as instance state variables."
+2026-12-14T05:15:25Z,a13n-channels,0.6.38,,,292991,Channels
+2026-12-14T05:17:12Z,cambrixapi-podcast-data,1.0.0,CambrixAPI <contact@cambrixapi.com>,MIT,33295,"Official PodcastDataAPI client for Python: podcast and episode metadata, transcripts and search."
+2026-12-14T05:17:35Z,swarmauri_parser_csv,0.1.0,Jacob Stewart,Apache-2.0,19159,Concrete implementation of IParser for parsing CSV formatted text into Document instances.
+2026-12-14T05:19:57Z,swarmauri_parser_htmltagstrip,0.1.0,Jacob Stewart,Apache-2.0,19128,"A concrete parser that removes HTML tags and unescapes HTML content, leaving plain text."
