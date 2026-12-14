@@ -1,0 +1,75 @@
+created_at,package,version,author,license,size,summary
+2026-12-14T16:10:04Z,medstory-agent,0.6.1,,Apache-2.0,308201,"Fat-MCP + Thin-Skill medical publication data storytelling platform (Storyboard-First PanelBeat, 20 MCP tools, 6 Agent Skills, WCAG 2.2 AA, Zero-CDN Offline PWA, Clinic QR Handout)"
+2026-12-14T16:19:15Z,calcbasis,0.0.1,,AGPL-3.0-or-later,2336,"CalcBasis core: open-source engineering calculation engine and MCP server with unit checking, applicability checks and cited sources. (Early development placeholder.)"
+2026-12-14T16:19:16Z,calcbasis-mechanical,0.0.1,,AGPL-3.0-or-later,2367,"CalcBasis mechanical domain package: bolted joints, welds and piping calculations. (Early development placeholder.)"
+2026-12-14T16:20:09Z,spaday-evangelion,0.1.0,1kbgz <dev@1kbgz.com>,Apache-2.0,27118494,Evangelion UI for spaday
+2026-12-14T16:20:23Z,mimick-transform,0.1.0,,MIT,20348,"Local-only document converter — privacy first, no uploads"
+2026-12-14T16:20:49Z,svc-portal,0.0.0,,Proprietary,618,"Placeholder: reserved name, the real package is internal (installed from git)."
+2026-12-14T16:21:10Z,spaday-magicui,0.1.0,1kbgz <dev@1kbgz.com>,Apache-2.0,4518907,Magic UI for spaday
+2026-12-14T16:23:06Z,dza-audit-log,0.1.0,Bay Nguyen,MIT,50738,"Django audit log app: record who changed what data, when, and the before/after values."
+2026-12-14T16:23:20Z,benchdog-fastapi,0.1.0,Joe Gaudet <joe@joegaudet.com>,MIT,68057,Benchdog Authz for FastAPI: dependencies for the principal and the checks.
+2026-12-14T16:23:22Z,benchdog-migrate,0.1.0,Joe Gaudet <joe@joegaudet.com>,MIT,263325,"Benchdog Migrate for Python: the phase machine, plan rules, backfill pacing, compare, and the runtimes for Django and for SQLAlchemy with Alembic."
+2026-12-14T16:24:47Z,datacleankit,0.1.0,"Lingcong, Ubsuban, Eduria, Katipunan, Macaranas","MIT License Copyright (c) 2026 DataCleanKit contributors Permission is hereby granted, free of char…",39728,An object-oriented toolkit for data cleaning and preprocessing
+2026-12-14T16:26:55Z,ghoststate,0.1.1,,MIT,70128,Detect and isolate hidden leftover state causing tests to pass only in a dirty workspace.
+2026-12-14T16:27:19Z,pytest-astgraph,0.1.0,Alireza Hosseini <alirezatheh@gmail.com>,MIT,123835,"Zero-DB stateless AST dependency graph combining Python imports and pytest fixtures for fast impact-based test selection, CLI inspection, and MCP integration."
+2026-12-14T16:29:25Z,esrf-pydct,0.3.0,,,3020402,"Diffraction contrast tomography processing, experiment setup, and grain analysis"
+2026-12-14T16:29:33Z,pipecat-pronunciada,0.1.0,,Apache-2.0,24574,"Pronunciation scoring for Pipecat voice agents, on-device, with Pronunciada"
+2026-12-14T16:29:57Z,qna,0.0.3,Thor Whalen,MIT,101642,Never ask a person a question that is already answered: a Q&A ledger (one Markdown file per question) and the lookup every question-asking agent runs first.
+2026-12-14T16:30:13Z,diarannot,0.1.0,Anthony Larcher <anthony.larcher@univ-lemans.fr>,LGPL-3.0-or-later,603857,"Web editor of speaker diarizations, transcriptions and events, with model assistance from plugins"
+2026-12-14T16:30:16Z,sidiar,2.0.0,Sylvain Meignier,LGPL-3.0-or-later,1459184,Speaker diarization and speaker verification toolkit
+2026-12-14T16:31:52Z,tourra,1.0.0,,Apache-2.0,131014,Maiaddy Cloud Essence Tourra SDK for tourism and location intelligence
+2026-12-14T16:32:59Z,parallax-asteroids,0.1.1,JoshyTheDev,MIT,101830,"Standalone asteroid detection example from the Parallax project: independent detection, linking and chance-coincidence controls on archival FITS images."
+2026-12-14T16:34:25Z,tutr-dev,1.0.0rc1,,Apache-2.0,269072,Turn your coding agent into a one-to-one tutor for Agent Courses
+2026-12-14T16:37:24Z,notary-sdk,0.1.0,,,7132,
+2026-12-14T16:41:35Z,water-msx-hub,0.1.0,WaterMSXHub Developers,"MIT. The model files keep the licenses of their sources: MIT, BSD-3-Clause and EUPL-1.2.",189740,EPANET-MSX models for water quality in water distribution networks
+2026-12-14T16:41:41Z,camly,0.1.0,Camly <contact@camly.ai>,MIT,17320,Camera intelligence in one API call: ask your cameras questions in plain words.
+2026-12-14T16:43:46Z,fabrouter,0.1.0,FabRouter contributors,Apache-2.0,61640,"Your agent designs it. FabRouter gets it made. Open part templates, manufacturability checks and an MCP connector for AI agents."
+2026-12-14T16:48:29Z,anarchybots,0.2.0,thefool403,MIT,1808015,"Unofficial, asynchronous-first Python SDK for the Anarchy Bot API v1 (not affiliated with or endorsed by Anarchy)."
+2026-12-14T16:48:38Z,mcpops,0.1.0,Rafael Fuentes,MIT,15554,MCP server exposing ops tools: secret scanning with secretscope and log anomaly detection with logsentinel
+2026-12-14T16:48:51Z,falit-promptbench,0.1.0,Rafael Fuentes,MIT,12244,Evaluate LLM prompts against test suites with deterministic scorers and regression tracking
+2026-12-14T16:49:50Z,taleemsquare,0.1.0,TaleemSquare,MIT AND CC-BY-4.0,1472989,"Free K-12 math and English learning tools: exact step-by-step calculators, printable worksheets with answer keys, a curriculum map and homeschool planner. No dependencies, no network."
+2026-12-14T16:50:02Z,coding-agent-firewall,0.1.0,,Apache-2.0,312474,"An experimental tool-call firewall for AI coding agents: rules, model review and human approval in Claude Code, Codex and OpenCode."
+2026-12-14T16:51:32Z,open-dieline-language,0.5.0.dev2,"PROVOTIVE CO., LTD.",Apache-2.0,131913,"ODL, the Open Dieline Language: the normative grammar, a syntax checker, a reference processor and a DXF exporter"
+2026-12-14T16:51:44Z,calibragate,0.2.0,Akshat Kothari,MIT,205181,"Statistically honest CI gates for AI agents: OpenTelemetry GenAI cassettes, calibrated LLM judges, and counterfactual blame for regressions."
+2026-12-14T16:52:11Z,beets-pertrackart,0.1.0,,MIT,12129,Beets plugin that strips embedded artwork shared by every track of an album
+2026-12-14T16:54:21Z,grfive,0.1.0,David Hassell <david.hassell@ncas.ac.uk>,MIT,243478,"A read-only, pyfive-like view of GRIB datasets, with CF metadata"
+2026-12-14T16:55:26Z,teegarden,0.0.3,OpenIC LLC,Apache-2.0,13286,"Teegarden: open-source analog IC design with git, CI and visual review (placeholder release)."
+2026-12-14T16:56:35Z,gpAE,0.1.1,Florian Hugi,MIT,281625,Gene-prioritized autoencoder: perturbation-aware representation learning for single-cell CRISPR screens
+2026-12-14T16:56:36Z,pertscan,0.1.1,Florian Hugi,MIT,180308,Permutation-calibrated detection of perturbation effects in single-cell screens (SAM-style z-scores and permutation FDR).
+2026-12-14T16:58:13Z,pipetriage,0.1.0,Basha Shaik,MIT,92357,"Data pipeline triage agent built on LangGraph: find root causes in a failed DAG run, separate them from cascading victims, and plan a reviewed backfill."
+2026-12-14T16:58:14Z,uk-councils-postcode-py,1.0.0,Property Due Diligence UK <hello@propertyduediligence.co.uk>,MIT,3446,"UK Local Authority & Council lookup dataset by postcode (318+ councils, district/county tiers, planning portals)."
+2026-12-14T16:58:16Z,bwrapi,1.0.1,BWRAPI,MIT,3778670,"BWRAPI for StarCraft: Remastered: the C ABI 1.0 of bwrapi.dll in Python, to read the game state and send commands"
+2026-12-14T16:58:28Z,uk-property-age-bands-py,1.0.0,Property Due Diligence UK <hello@propertyduediligence.co.uk>,MIT,3456,Official MHCLG EPC RdSAP UK Property Construction Age Bands (A-L) & survey watchpoints reference.
+2026-12-14T16:58:29Z,pyivent,0.1.1,,MIT,47914,Async Python library for local control of i-Vent devices
+2026-12-14T16:58:41Z,uk-council-tax-index-py,1.0.0,Property Due Diligence UK <hello@propertyduediligence.co.uk>,MIT,3461,2026/27 UK Council Tax Band A-H League Table & effective property tax rate dataset across 318 councils.
+2026-12-14T16:58:42Z,xr-utils,1.0.0,Bert Coerver <b.coerver@mailbox.org>,MIT,199544,Lazy xarray routines
+2026-12-14T16:59:15Z,dza-invoice-pdf-utils,0.1.0,Bay Nguyen,MIT,5065644,Django app that renders e-invoice PDFs from XML using XSLT profiles and WeasyPrint.
+2026-12-14T16:59:28Z,xr-whittaker,1.0.0,Bert Coerver <b.coerver@mailbox.org>,MIT,541698,Lazy Whittaker interpolation
+2026-12-14T16:59:37Z,appkit-vault,0.1.2,Jens Rehpöhler,MIT,145593,"Local, Azure Key Vault compatible secret store for development"
+2026-12-14T16:59:45Z,haltwatch,0.1.0,Dhruvil Patel,MIT,138856,"Budgets, health checks and approvals for AI agents: the Haltwatch Python SDK"
+2026-12-14T16:59:56Z,xr-dms,1.0.0,Bert Coerver <b.coerver@mailbox.org>,MIT,2799321,"A lazy, chunked implementation of the Data Mining Sharpener"
+2026-12-14T17:00:03Z,vcti-usd-schema-provenance,0.1.0,Visual Collaboration Technologies Inc.,LicenseRef-Proprietary,45466,"Codeless OpenUSD schema for provenance, the sources, operations, agents and triggers that produced a piece of data, kept in a layer of its own that the schemas it describes never depend on: schema so…"
+2026-12-14T17:00:40Z,bwrapi-bwapi,1.0.1,BWRAPI,MIT AND LGPL-3.0-only,1785761,BWAPI for StarCraft: Remastered: the BWAPI 4.4 API in Python and a launcher for BWAPI 4.4 bots
+2026-12-14T17:02:20Z,xr-kappamask,1.0.0,Bert Coerver <b.coerver@mailbox.org>,MIT,47990,"Apply lazy, chunked, KappaMasking to XArray objects holding Sentinel-2 scenes."
+2026-12-14T17:02:21Z,xr-weiss,1.0.0,Bert Coerver <b.coerver@mailbox.org>,MIT,954940,"Apply lazy, chunked, Weiss-gapfilling to XArray objects."
+2026-12-14T17:05:03Z,reacher-delivery,0.1.0,Raeid Saqur,MIT,77400,"A continuous-control benchmark with non-Markovian, delayed, terminal-only rewards (Gymnasium, MuJoCo)"
+2026-12-14T17:05:17Z,silicast,1.5,VoxJusticia,MIT,748122,Épaississement réel de maillage et moule de manchon en CAO native (OpenCascade)
+2026-12-14T17:08:27Z,lazy-dino,1.0.0,Bert Coerver <b.coerver@mailbox.org>,MIT,775029,Lazy Datasets Input No Output
+2026-12-14T17:08:30Z,surflux,1.0.0,Bert Coerver <b.coerver@mailbox.org>,MIT,143416,A collection of surface fluxes related models.
+2026-12-14T17:08:34Z,xr-cubit,1.0.1,Bert Coerver <b.coerver@mailbox.org>,MIT,1038974,Align arrays and apply arithmetics.
+2026-12-14T17:08:45Z,autotouch,0.1.0,Autotouch AI <nic@autotouch.ai>,MIT,26091,Official Python SDK for Autotouch AI — AI-first sales engagement platform.
+2026-12-14T17:08:48Z,ilogs,0.1.0rc1,,Apache-2.0,332022,Lossless log and text compression with language models and arithmetic coding
+2026-12-14T17:11:14Z,mlnorm-kit,0.1.0,"Ha Dung Nguyen <dungngh@uit.edu.vn>, Anh Thi-Hoang Nguyen <anhnth@uit.edu.vn>, Van Kiet Nguyen <kie…",MIT,823674,Multilingual Lexical Normalization Toolkit — end-to-end raw-string to normalized-string pipeline for 17 language varieties
+2026-12-14T17:13:03Z,A320-ECAM,1.0.4,,,648704,An interactive Airbus A320 ECAM engine and flight display simulator built in Python with turtle
+2026-12-14T17:13:23Z,semconv-migrate,0.1.0,,Apache-2.0,996708,Find and fix Grafana dashboards and Prometheus alerts broken by OpenTelemetry semantic-convention renames. Fully offline.
+2026-12-14T17:14:22Z,crisis-guard-mcp,0.1.0,,,7887,"Mianyu SleepHaven crisis guard MCP: secondary screening, side-channel report, human ticket"
+2026-12-14T17:14:30Z,moonwater,1.0.0,Anthony Miller,MIT OR Apache-2.0,127449,Zero-dependency typed Python interface to the Moonwater bioinformatics CLI
+2026-12-14T17:14:34Z,intervention-tracker-mcp,0.1.0,,,8186,"Mianyu SleepHaven intervention tracker MCP: 28-day cycle, checkin log, plan adjustment, scheduler"
+2026-12-14T17:14:45Z,fedramp-auto,0.1.0,Jai Harish,MIT,214725,"Map Terraform, Azure ARM and AWS CDK to NIST 800-53 and FedRAMP 20x KSI evidence, with gap reports and OSCAL SSP drafts from a local LLM"
+2026-12-14T17:14:46Z,sleephealth-data-mcp,0.1.0,,,6977,"Mianyu SleepHaven health data gateway MCP: sleep profile, HR/HRV/stress, OCR report"
+2026-12-14T17:16:59Z,organic-chemistry-toolkit,1.1.0,,,298633,"Organic synthesis planning, stereochemistry, spectroscopy and lab calculations with an interactive Jupyter dashboard"
+2026-12-14T17:17:47Z,pep594-check,0.1.0,Rasmi Ranjan Sahoo,MIT,27731,"Scan Python codebases and dependency files for PEP 594 removed stdlib modules and Python 3.12-3.14 upgrade blockers, with drop-in replacement suggestions."
+2026-12-14T17:17:50Z,perturbo,2.0.0rc13,Logan Blaine,GPL-3.0-or-later,4736868,Bayesian Perturb-seq analysis with NumPyro and JAX.
+2026-12-14T17:17:50Z,uv-doctor,0.1.0,Rasmi Ranjan Sahoo,MIT,17460,"Diagnose uv Python workspaces for .python-version drift, stale uv.lock metadata, unpinned git sources, absolute local paths, and CI pitfalls. Zero runtime dependencies."
+2026-12-14T17:17:53Z,env-drift-lint,0.1.0,Rasmi Ranjan Sahoo,MIT,32927,"Zero-dependency static AST, JS/TS, Docker Compose, and GitHub Actions scanner detecting environment variable drift against .env.example files."
+2026-12-14T17:17:56Z,winget-sync,0.1.0,Rasmi Ranjan Sahoo,MIT,21480,"Clean, diff, and sync WinGet app profiles without OS, runtime, or driver bloat."
