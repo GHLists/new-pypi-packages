@@ -1,0 +1,53 @@
+created_at,package,version,author,license,size,summary
+2026-12-14T05:19:31Z,privtrace,3.0.0,Dhwani Vyas,Apache-2.0,621075,"Multi-framework compliance scanner for codebases (DPDP, IT Act, CERT-In, GDPR, OWASP LLM, PCI DSS and more)."
+2026-12-14T05:20:42Z,flightzen,0.3.0,People of Product <team@theproduct.city>,Apache-2.0,2882235,"Spacecraft packet dictionaries as code: lint, decode, diff and explain CCSDS packets"
+2026-12-14T05:22:00Z,swarmauri_parser_md2html,0.1.0,Jacob Stewart,Apache-2.0,18958,A concrete implementation of the IParser interface that parses Markdown text.
+2026-12-14T05:24:08Z,swarmauri_parser_openapispec,0.1.0,Jacob Stewart,Apache-2.0,19409,A parser that processes OpenAPI Specification files (YAML or JSON format) and extracts information into structured Document instances.
+2026-12-14T05:24:55Z,django-boilerplate-pages,0.2.0,Rangertaha <rangertaha@gmail.com>,MIT,24228094,A reusable Django app providing hierarchical Pages and Sections.
+2026-12-14T05:25:17Z,pxr-usd-geom-dev,26.11,,,92636103,C++ headers and CMake config for developing with pxr-usd-geom
+2026-12-14T05:26:05Z,shifang37-vagent,0.7.1,shifang37,MIT,3957078,DeepSeek video creation agent with a custom LangGraph harness
+2026-12-14T05:26:11Z,swarmauri_parser_phonenumberextractor,0.1.0,Jacob Stewart,Apache-2.0,19384,A parser that extracts phone numbers from the input text.
+2026-12-14T05:26:58Z,newslytics,0.1.0,Rangertaha <rangertaha@gmail.com>,MIT,77781,Django project for crawling news sites and analyzing what they publish.
+2026-12-14T05:28:04Z,rdpandas,1.0.0,Scott Arne Johnson <scott.arne.johnson@gmail.com>,MIT,63616,Native handling of RDKit molecules in pandas
+2026-12-14T05:28:05Z,rdpolars,1.0.0,Scott Arne Johnson <scott.arne.johnson@gmail.com>,MIT,50015,Chemistry-aware Polars enabled by RDKit
+2026-12-14T05:28:10Z,swarmauri_parser_python,0.1.0,Jacob Stewart,Apache-2.0,19271,"A parser that processes Python source code to extract structural elements such as functions, classes, and their docstrings."
+2026-12-14T05:30:31Z,swarmauri_parser_regex,0.1.0,Jacob Stewart,Apache-2.0,18859,A parser that uses a regular expression to extract information from text.
+2026-12-14T05:32:27Z,felixdl,1.0.1,Mr Singh <fsychnfdbq@privaterelay.appleid.com>,MIT,66147,Resolve felixporn video pages to direct CDN links
+2026-12-14T05:32:31Z,swarmauri_parser_urlextractor,0.1.0,Jacob Stewart,Apache-2.0,19654,A concrete implementation of IParser that extracts URLs from text.
+2026-12-14T05:34:04Z,extractkit-core,0.1.0,Rajesh Jaat <rajgadhwal99@gmail.com>,LicenseRef-Halo,73344,"Schema-driven extraction toolkit: JSON schemas, field-F1 scoring, fabrication checks, and a stdlib-only GRPO reward"
+2026-12-14T05:34:28Z,swarmauri_parser_xml,0.1.0,Jacob Stewart,Apache-2.0,19121,A parser that extracts information from XML data and converts it into IDocument objects.
+2026-12-14T05:36:40Z,swarmauri_crypto_mlkem,0.1.0,Jacob Stewart,Apache-2.0,30290,ML-KEM-768 key encapsulation and authenticated encryption for Swarmauri
+2026-12-14T05:37:46Z,shapegrid,0.1.0,Akshay Lal,MIT,6133431,A color-encoded grid for quantifying scatterplot similarity aligned with human perception
+2026-12-14T05:38:43Z,mypos-logging,0.0.1,,,2984,Reserved name. This project contains no usable code.
+2026-12-14T05:38:51Z,mypos-iam,0.0.1,,,2904,Reserved name. This project contains no usable code.
+2026-12-14T05:38:53Z,swarmauri_embedding_local_tfidf,0.1.0,Jacob Stewart,Apache-2.0,21742,Tfidf Embedding implementation for Swarmauri embeddings.
+2026-12-14T05:40:54Z,swarmauri_vectorstorecomparator_cosine,0.1.0,Jacob Stewart,Apache-2.0,18457,Default dense-vector comparator for Swarmauri vector stores.
+2026-12-14T05:41:16Z,determinationdata-statutory-desk,0.1.1,Strata Data LLC,MIT,19099,"Entity-level reconciliations of public United States statutory filings (SD-01, SD-02, SD-03), with methodology and a redacted verification sample."
+2026-12-14T05:43:08Z,swarmauri_embedding_cohere,0.1.0,Jacob Stewart,Apache-2.0,21692,A class for generating embeddings using the Cohere REST API.
+2026-12-14T05:46:28Z,north-ai,0.0.0,Qiji Zhifeng,Apache-2.0,2487,Placeholder for the North AI SDK by Qiji Zhifeng. Not functional yet.
+2026-12-14T05:50:13Z,imprintx-ext,0.1.1,,,99512902,Five-dimensional contact force and position inference for Imprint TUI with CUDA and CPU support
+2026-12-14T05:50:27Z,pidgin-langgraph,0.1.1,,,6727,LangGraph StateGraph integration for Pidgin
+2026-12-14T05:51:04Z,django-chassis-mfa,1.0.0,RDD Lab,MIT,626119,Multi-factor authentication for Django Chassis
+2026-12-14T05:53:00Z,pushimo,1.0.0,Pushimo,MIT,41038,"Official Python SDK for the Pushimo API: send notifications from your apps, scripts and servers to your own phones."
+2026-12-14T05:53:50Z,reconfigure-cable,0.0.1,ACCESS-NRI <lachlan.whyborn@anu.edu.au>,Apache Software License 2.0,41583,Reconfigure CABLE fields in UM restart dumps
+2026-12-14T05:56:49Z,gradeview,2.0.0,"Ira Marie Abragan, Shaira Marqueza Añabieza, Baby Grace Catanus, Hopelyn Grace Fiola, Angel Janelle…",MIT,43262,"A Python library for analyzing a Philippine-style class record: weighted final grades, USTP grades, student grouping, and reports."
+2026-12-14T05:57:04Z,cktir,4.3.2,why250,Apache-2.0,438224,"Open-source, AI-native Circuit Intermediate Representation (IR), simulation/signoff kernel, and pluggable EDA compiler"
+2026-12-14T05:57:54Z,hass-lint,0.4.1,,Apache-2.0,69566,Guardrails for AI-built Home Assistant config: a static linter for HA YAML packages.
+2026-12-14T05:58:26Z,scar-audit,0.2.0,,MIT,58904,Label-free SCAR (arXiv:2612.18954) + Axis G structural skeleton RL membership inference auditor with live OpenAI/vLLM/Ollama endpoint support.
+2026-12-14T05:58:32Z,bol-opt,0.2.0,,MIT,57033,Traveling Light (BOL): Decomposable Weight-Space Bayesian Optimization Layer with LOO Adaptive Inflation and Haar-QR Antipodal Diversity (arXiv:2612.18909)
+2026-12-14T05:58:44Z,kplate,0.1.1,AtomSpace,MIT,20345,South Korean vehicle licence plate parser/validator and OCR post-processor for LPR pipelines
+2026-12-14T05:59:38Z,receipts-ledger-mcp,0.2.0,,MIT,47076,Keep the Receipts: Doyle (1979) Justification Ledger MCP Server for Dialogue Revision (arXiv:2612.18963)
+2026-12-14T05:59:40Z,dioptra-xrpl,0.1.0,"""Dioptra (Deer Creek Enterprises LLC)"" <info@dioptraxrpl.com>",MIT,22378,"Client for the Dioptra XRPL token risk API: x402 pay-per-call in RLUSD, free daily sample, and a check_token_before_trade guard for AI agents."
+2026-12-14T05:59:45Z,langchain-dioptra,0.1.0,"""Dioptra (Deer Creek Enterprises LLC)"" <info@dioptraxrpl.com>",MIT,14379,"LangChain / LangGraph tools for Dioptra: check any XRPL token before trading it (x402, paid in RLUSD; free daily sample without a wallet)."
+2026-12-14T05:59:49Z,unitac,0.0.1,The UniTac Team,MIT,4511,"Placeholder package for UniTac, tactile sensor plugins for UniSim."
+2026-12-14T06:02:17Z,pyperfguard,0.3.0,PyPerfGuard Contributors,Apache-2.0,5817301,Native benchmark runner and performance regression guard
+2026-12-14T06:04:49Z,reflex-pptx-react-viewer,0.1.0,,MIT,92421,"Reflex 1:1 wrapper for pptx-react-viewer: preview, edit, present, and save PPTX in pure frontend."
+2026-12-14T06:07:54Z,teleprompter-1,0.2.0,Daniel Illescas Romero <illescas.daniel@protonmail.com>,MIT AND OFL-1.1,689199,"A full-screen browser teleprompter paced word by word, for any script source (Markdown, JSON, CSV or your own)"
+2026-12-14T06:09:10Z,tiyao,0.1.0,tanbopiao,MIT,29622,提要 tiyao — PickPack (arXiv:2612.01902) 免训练上下文扩展的独立参考实现：Pack 位置映射 + Pick 稀疏跳块 + LogN 缩放
+2026-12-14T06:09:12Z,gpubaton,0.1.0,rocity,MIT,27180,"One GPU, one job at a time: a queue for a workstation, without a daemon"
+2026-12-14T06:09:32Z,breathmark,0.1.0,rocity,MIT,39770,"Markup for TTS scripts, a rhythm check for the takes, and pause repair at punctuation"
+2026-12-14T06:10:04Z,swarmauri_embedding_gemini,0.1.0,Jacob Stewart,Apache-2.0,21557,A class for generating embeddings using the Google Gemini API via REST endpoints.
+2026-12-14T06:12:05Z,swarmauri_embedding_mistral,0.1.0,Jacob Stewart,Apache-2.0,20969,A class for generating embeddings using the Mistral API via REST endpoints.
+2026-12-14T06:12:34Z,xingwangzhe-neu-jw,1.1.0,,,250169589,Read-only Northeastern University academic CLI
+2026-12-14T06:14:14Z,swarmauri_embedding_openai,0.1.0,Jacob Stewart,Apache-2.0,20974,A class for generating embeddings using the OpenAI API via REST endpoints.
+2026-12-14T06:14:32Z,aioboneio,0.1.0,,Apache-2.0,89542,Async client for the native API of boneIO Black controllers
