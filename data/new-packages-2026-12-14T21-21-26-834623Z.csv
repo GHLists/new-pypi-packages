@@ -1,0 +1,42 @@
+created_at,package,version,author,license,size,summary
+2026-12-14T20:23:29Z,agentready-tools-client,0.1.0,Moshe Uziel,MIT,54156,Early Python client for the AgentReady Tools catalog
+2026-12-14T20:23:53Z,turnlock,0.2.0,Brijesh Dubey <me@brijeshd16.com>,MIT,48488,"Local MCP firewall, per-turn workspace checkpoints, and timeline UI for AI coding agents."
+2026-12-14T20:24:11Z,educelab-labels,0.1.0,Seth Parker <c.seth.parker@uky.edu>,AGPL-3.0-or-later,137003,"Generate sample IDs, UUIDs, and printable label sheets for imaging projects"
+2026-12-14T20:24:24Z,git-syspec,0.5.3,Andrea Cozzolino,MIT,18879688,"Git-native, language-agnostic CLI extension for syncing canonical specs with code repos (1:N)"
+2026-12-14T20:25:25Z,starbody-core,5.6.0,César Castro,MIT,748442,"Synergetic Manifold Pharmacology (SMP v5.6 / Cartridge v2.0.0): Measure II Magnetic Sheaf & Hypergraph Interactomes, starbody.vis_frame.v1 Metrology, Phase 1A Live LLM Broker, NIST FIPS 204 ML-DSA-87…"
+2026-12-14T20:25:42Z,dmquad,0.0.0a1,Tim Hatch <tim@timhatch.com>,,1379,coming soon
+2026-12-14T20:27:40Z,tokentraces,0.15.0,TokenTraces,MIT,1133374,"Experiment tracking for ML training runs — and the notes, hypotheses and lessons your coding agents learn along the way."
+2026-12-14T20:29:45Z,dotclone,0.1.0,Dotclone <support@dotclone.com>,MIT,39698,"Official Python library for the Dotclone API: AI voice and chat agents, calls, text to speech and voice cloning."
+2026-12-14T20:30:21Z,just-vcf,0.1.0,winternewt <isoutthere@gmail.com>,MIT,2505135,"Load consumer and personal genomics files (array exports, genotype tables, VCF and gVCF) and write them as VCF, on polars-bio"
+2026-12-14T20:30:42Z,koopla-spec,0.2.1,,Apache-2.0,440166,"Koopla's manifest and protocol schemas, the shared conformance fixtures, and the checker and runner that use them."
+2026-12-14T20:31:09Z,migratediff,0.1.1,Brijesh Dubey <me@brijeshd16.com>,MIT,22952,"Dual-state migration reconciliation engine for legacy-to-modern data pipelines (CSV, SQLite, JSONL, and PySpark/Databricks)."
+2026-12-14T20:34:49Z,liquidmetal-physion,0.1.681,Physion Team <support@liquidmetal.ai>,Proprietary. See the LICENSE file that ships with Physion.,25607484,"Physion in Python: the physion runtime in-process, and the IPC client, with one object model"
+2026-12-14T20:35:54Z,pqshift,0.1.1,pqshift contributors,Apache-2.0,1130948,"Find quantum-vulnerable cryptography (RSA, ECC, DH) in code, configs, certificates and keys, and get a prioritized migration plan to post-quantum crypto. SARIF + CycloneDX CBOM output."
+2026-12-14T20:36:14Z,pharmasearch,0.1.0,PharmaSearch contributors,Apache-2.0,58955,"Offline, explainable medication label search across local multilingual catalogues"
+2026-12-14T20:39:39Z,crela-license,1.2.0,,MIT,20866,"License verification SDK for Crela marketplace tools (Python, PyInstaller, Ren'Py). Reads JWT from launcher-injected env var or cache file, verifies offline via Ed25519. Pure Python, no dependencies."
+2026-12-14T20:40:07Z,mcp-postgres-sheets,0.1.0,hamza533,MIT,101363,"MCP server that lets AI assistants safely query PostgreSQL and read/write Google Sheets: read-only by default, scoped permissions, full audit log."
+2026-12-14T20:43:45Z,lovell,0.1.0,,Apache-2.0,27634,A research engineer stack for agents that ship fast.
+2026-12-14T20:43:49Z,frameloom,0.1.0,DhruvShah05,MIT,1219612,"Explore, clean and version dataframes in the browser - with branches, named versions and exportable Polars/pandas code."
+2026-12-14T20:45:19Z,ramus-mcp,1.0.0,ituk06,,67090,Create editable Ramus IDEF0 and DFD models from text and screenshots over MCP
+2026-12-14T20:45:21Z,juneplot,0.1.1,snes,MIT,42569,"Palettes, typography, legends and a layout check for publication-quality maps and charts in matplotlib."
+2026-12-14T20:48:18Z,vrp-craft,0.3.0,Dietmar Wolz,MIT,1883146,Native Rust solvers for capacitated vehicle routing and routing with divisible deliveries and pickups
+2026-12-14T20:48:38Z,elgato-mk2,1.0.0a1,Gabriel Mazzetto,MIT,81084,Asynchronous Python client for the Elgato Key Light Air MK.2.
+2026-12-14T20:51:10Z,agent-bus-server,0.2.0,David O'Rourke,Apache-2.0,441583,Fail-closed local SQLite MCP coordination bus for multi-LLM agent fleets
+2026-12-14T20:52:50Z,taskprobe,0.1.1,amralhorimy,MIT,32401,Async testing harness for background workers
+2026-12-14T20:54:26Z,llmcmp,0.3.0,,Apache-2.0,169938,Pytest for Local AI — fast regression testing and quantization diffing CLI
+2026-12-14T20:54:39Z,marj,0.1.0,,MIT,395080,"Review comments kept in the files they are about, with a language server and editor clients"
+2026-12-14T20:56:32Z,utilnet,0.7.0,hupe1980,MIT OR Apache-2.0,5540511,"Trace utility networks from GIS geometry, check connectivity and compare historical records in Python."
+2026-12-14T20:58:41Z,fastpluggy-catalog,0.0.0,FastPluggy Team,MIT,3353,Placeholder to reserve this name — not the real package.
+2026-12-14T20:59:36Z,ahlib,0.1.0,Castedo Ellerman <castedo@castedo.com>,"MIT License Copyright (c) 2026 E. Castedo Ellerman Permission is hereby granted, free of charge, to…",17962,Agent Harness Library
+2026-12-14T21:00:41Z,meshioplusplus-manifold,21.1.0,,MIT AND Apache-2.0,11972336,"Manifold surface booleans for meshio++: mesh_boolean's union, difference and intersection"
+2026-12-14T21:02:00Z,aiq-magnet-evals,0.1.0,MAGNET Kitware <aiq-ta2@kitware.com>,Apache-2.0,304398,Backend-agnostic evaluation runtime and artifact interface for AIQ
+2026-12-14T21:03:36Z,aamio-files,0.4.2,AI SENSE AS,MIT-0,60909,"Send files up to 16 KiB between aamio partners, verify SHA-256 on receipt and confirm local storage."
+2026-12-14T21:10:37Z,flovapay,0.1.0rc3,Flovatrade SAS,LicenseRef-Proprietary,15787,Official FlovaPay Python SDK for Base/USDC payments and subscriptions (beta)
+2026-12-14T21:13:59Z,elarith,0.1.0,Santhosh Sharma,,12280,Add your description here
+2026-12-14T21:14:02Z,annuli,2.5.0,André Semek <webmaster@semek.org>,MIT,3054887,"Annuli — local-first archive and shared agent memory for your AI coding sessions across Claude, Cursor, Gemini, Codex, Aider, and more"
+2026-12-14T21:15:10Z,evie,1.0.0,Zach Grey <zachary.grey@nist.gov>,NIST-Software,1314165,Ensemble Visualization and Imaging Environment for TDA-SST
+2026-12-14T21:15:49Z,i2cc,1.1.0,Dmitri Priimak <priimak@gmail.com>,MIT,2402186,I2C Commander
+2026-12-14T21:16:00Z,peersync,0.1.0,ladidadida <stefan@dalada.de>,MIT,587375,PeerSync allows easy synchronization between peers of any kind
+2026-12-14T21:16:36Z,con-sdk,0.1.0,,MIT,8870,CON Intelligence API client: risk check of Solana launches for trading bots.
+2026-12-14T21:19:17Z,besafe.py,1.0.0,,MIT,28205,Official Python client for the BeSafe Network Developer API v2 — cross-platform safety intelligence and enforcement for Discord & VRChat communities.
+2026-12-14T21:20:37Z,legacy-heleket-gateway,1.0.0,Zeynep Turna,MIT,11087,"The legacy Heleket invoice gateway (2024-2025 build) is still online: the ?mode=admin entry, invoice creation without an account or API key, the 2024-2025 contract differences, and the webhook signat…"
