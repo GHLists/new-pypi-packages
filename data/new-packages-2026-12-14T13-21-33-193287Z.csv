@@ -1,0 +1,51 @@
+created_at,package,version,author,license,size,summary
+2026-12-14T12:19:54Z,i24-measurement-module,0.1.0,Zuraiz Baig,MIT,99227,"Python software for acquisition, streaming, and processing of EMG and respiratory signals using the HASOMED I24 measurement system."
+2026-12-14T12:22:11Z,bphbench,0.1.1,Muhammad Allam Rafi,MIT,567268,"Donor-disjoint evaluation of single-cell representations, with a benchmark on human prostate (BPH) data"
+2026-12-14T12:28:38Z,pyfairwind,0.0.2,Optophi <contact@optophi.com>,Apache-2.0,648732,"Local-first autonomous delivery control plane for GitHub projects, PR review, remediation, and releases"
+2026-12-14T12:28:54Z,lupaxa-over-engineer,0.1.0,The Lupaxa Project,"MIT License Copyright (c) The Lupaxa Project Permission is hereby granted, free of charge, to any p…",87018,Offline command-line generator of satirical enterprise architectures for simple problems.
+2026-12-14T12:30:07Z,stubborn-dorks,1.0.0,Stubborn Dorks contributors,MIT,45745,A configurable Python SDK foundation for the Stubborn service API
+2026-12-14T12:33:02Z,dshpy,1.2.1,Stefano Aime <stefano.aime@espci.fr>,GPL-3.0-or-later,669259,"Analyze speckle fields, compute correlations, derive motion maps (Dynamic Speckle Holography)"
+2026-12-14T12:33:03Z,roboglot-rosarm,0.35.0,Rok Benko,Apache-2.0,127078,"An industrial arm on ROS 2, driven through rosbridge, as a Roboglot robot: rehearsed against a fake, refused against a real arm until an owner names a date. Install it as roboglot[rosarm]."
+2026-12-14T12:33:57Z,teklia-shelfmark-detection,0.1.0a1,Teklia <contact@teklia.com>,MIT,103161,Librairie d'outils pour la détection des cotes de manuscrits
+2026-12-14T12:34:10Z,roboglot-huebot,0.35.0,Rok Benko,Apache-2.0,39729,The Huebot adapter for Roboglot. Install it as roboglot[huebot].
+2026-12-14T12:35:17Z,roboglot-open-duck,0.35.0,Rok Benko,Apache-2.0,81153,The Open Duck Mini v2 adapter for Roboglot. Install it as roboglot[open_duck].
+2026-12-14T12:36:05Z,ipfly,1.0.0,,MIT,21675,"Python client for IPFly IP geolocation with IPv4, IPv6, batch lookups, caching and retries."
+2026-12-14T12:36:23Z,roboglot-xlerobot,0.35.0,Rok Benko,Apache-2.0,80089,The XLeRobot dual-arm cart adapter for Roboglot. Install it as roboglot[xlerobot].
+2026-12-14T12:36:49Z,siftctx,0.2.1,The Siftctx Authors,Apache-2.0,188944,"Shrink LLM context: compress tool output, logs and JSON before they reach the model, with reversible retrieval."
+2026-12-14T12:37:44Z,design-system-compiler,0.1.0,Augustine Udie <austinishubel@gmail.com>,MIT,155360,"Mathematically deterministic, OKLCH-native 4-layer perceptual design system compiler"
+2026-12-14T12:38:54Z,ocloc,0.0.1,,,1221,
+2026-12-14T12:41:46Z,intel-ocloc,0.0.1,,,1277,
+2026-12-14T12:42:59Z,ghostweights,1.3.0,Dwayne Dcosta <dwayne68367@gmail.com>,MIT,14285,Zero-persistence volatile RAM tensor streaming and lossless BF16 compression SDK for LLMs
+2026-12-14T12:46:45Z,agenscan-model,1.0.0,,Apache-2.0,28860863,Data-only model files for the AgenScan local model.
+2026-12-14T12:48:26Z,rtlprint,0.1.0,Ahsan Ishaq,MIT AND OFL-1.1,2801886,"Arabic + English receipts for thermal (ESC/POS) printers: joined letters, right-to-left lines, numbers that stay readable."
+2026-12-14T12:49:02Z,agenscan,1.0.0,,Apache-2.0,111113,Local risk assessment of an organization's AI assistant usage.
+2026-12-14T12:51:47Z,trainweb,0.1.0,author <git@ord.sh>,MIT,61643,Web progress viewer for trainlib experiments.
+2026-12-14T12:51:55Z,sinapsi,0.1.0,Salesmart S.r.l.,MIT,33913,"Client for Sinapsi.wiki, a verified-memory service with MCP and REST APIs."
+2026-12-14T12:52:12Z,acps-geo-navigator,1.0.0,ACPs Geo Navigator Lab <team@acps-geo-navigator.dev>,MIT,104191,"ACPs-native multi-agent geo navigator: a Coordinate Converter turns decimal lat/lon into DMS plus Web Mercator and UTM coordinates, a Distance Calculator measures Haversine great-circle distance, bea…"
+2026-12-14T12:52:35Z,orion-youtube-downloader,1.0.0,Orion Contributors,"MIT License Copyright (c) 2026 Orion YouTube Downloader Contributors Permission is hereby granted,…",104902,"A modular, production-quality CLI utility for inspecting and downloading permitted YouTube media using yt-dlp, HTTPX, FFmpeg, Typer, and Rich."
+2026-12-14T12:54:16Z,tallwright-verifier,0.1.2,Tallwright,Apache-2.0,73396,Tallwright - offline verifier for sealed evidence bundles
+2026-12-14T12:55:08Z,agnost-pii,0.1.0,Agnost Tech Inc,MIT,261340,"A 32M-parameter PII redactor for AI-agent traces: token-classification model + deterministic validators, OpenTelemetry integration, and reversible pseudonymization."
+2026-12-14T12:56:09Z,znyx,1.3.0,Zitrino,Apache-2.0,69403,"Znyx: one install for AI guardrails. One command, one port and one config file run the guardrails runtime, its worker processes and the optional ML model server."
+2026-12-14T12:57:20Z,livekit-plugins-plotweaver,0.1.1,Shola Jegede,Apache-2.0,35023,"Plotweaver speech-to-text and text-to-speech for LiveKit Agents, for Yoruba, Hausa, Igbo, Nigerian Pidgin, Nigerian English and more African languages"
+2026-12-14T12:58:07Z,duplexturn,1.0.0,,Apache-2.0,71330,"DuplexTurn: Apache-2.0 14-Language Audio Turn-Taking Family (Nano CPU ONNX, Small & Large GPU)"
+2026-12-14T12:58:30Z,osha,0.1.0,,MIT,532571,Assign long reads to SMN1 or SMN2 and call SMN copy number from ONT whole-genome data
+2026-12-14T12:58:50Z,waxgraph,0.1.1,61321001,MIT,117491,"Self-organizing knowledge cartography & bi-temporal graph MCP for Markdown/Obsidian — math first, zero mutation, sleep-consolidated."
+2026-12-14T12:59:38Z,payments-core,0.1.0,Mohammad Hesam Imani,MIT,168616,"Self-custodial USDT invoicing for Python bots: watch-only invoice engine, chain watcher, exactly-once ledger."
+2026-12-14T13:01:48Z,glink-datagen,0.0.1,GC Scale <glink@gcscale.io>,Apache-2.0,10922,"Synthetic record linkage data with ground truth (early development, first release to come)"
+2026-12-14T13:01:48Z,pyrolyze-gryth,0.1.0,,,99564,GRIP plugin contracts and a portable PyRolyze desktop host
+2026-12-14T13:01:49Z,glink-fabric-sdk,0.0.1,GC Scale <glink@gcscale.io>,Apache-2.0,10985,"Run record linkage jobs on Microsoft Fabric (early development, first release to come)"
+2026-12-14T13:01:50Z,glink-platform,0.0.1,GC Scale <glink@gcscale.io>,Apache-2.0,10916,"Web platform for record linkage projects (early development, first release to come)"
+2026-12-14T13:01:51Z,glink-shared,0.0.1,GC Scale <glink@gcscale.io>,Apache-2.0,10894,"Shared models and contracts for record linkage (early development, first release to come)"
+2026-12-14T13:05:49Z,gyldan-admin,0.0.0a1,,,7145924,Gyldan Workbench: a local administration and diagnostic tool for Gyldan databases
+2026-12-14T13:07:17Z,iohbounds,0.1.0,Haoyu Du,MIT,40486,Intraoperative hypotension indicators from intermittent blood-pressure records: computation rules and determinability
+2026-12-14T13:08:01Z,runpod-llm,0.3.0,Saumalya Sarkar <saumalya75@gmail.com>,MIT,362369,"Daily-use CLI for RunPod: GPUs in stock, balance, pod lifecycle, and one-command vLLM or Ollama servers."
+2026-12-14T13:08:22Z,human-voice,3.3.0,xzciqee081023,MIT,703213,"Quantified AI-writing, macro discourse & PPT visual/narrative auditor, Gen-2 stealth AI detector, Fact/Term-Lock verifier & local workbench (CN/EN)."
+2026-12-14T13:09:50Z,slotswap,0.1.0,,MIT,46846,"Deploy a systemd service without disturbing its running work: two slots, ports held by systemd, drain and resume, health check with rollback."
+2026-12-14T13:11:11Z,naveengupta2026,0.1.0,revesansparole <revesansparole@gmail.com>,cc_by_nc,282770,Data and formalisms from Naveen-Gupta et al. (2026)
+2026-12-14T13:12:05Z,ag-ui-geap,0.4.0,sergiu12,Apache-2.0,56312,AG-UI protocol middleware connecting Google ADK agents on Gemini Platform Agent Runtime to CopilotKit and other AG-UI frontends.
+2026-12-14T13:14:26Z,pass23,2.0.0,23Pass <support@23pass.com.au>,MIT,29381,Official 23Pass Australian Identity SDK & Middleware (Route Guard ASGI/WSGI + Action Widget Verify API)
+2026-12-14T13:16:12Z,fcmd,0.1.0,,MIT,724585,Rust + Python 的命令行工具集：一个入口、一套退出码、一份 JSON 契约
+2026-12-14T13:16:46Z,hmjb,0.1.0,Finfra,MIT,25790,훈민정발 — IPA 를 훈민정음 조합형 자모로 바꾸는 결정론 변환기
+2026-12-14T13:18:19Z,PytorchFarneback,0.0.1,Jakob Faust <j.faust@eni-g.de>,LGPL-3.0-or-later,25440,"Batched, differentiable Farneback optical flow in PyTorch (CUDA / Apple MPS / CPU) with an OpenCV-like API"
+2026-12-14T13:19:14Z,shipink,0.1.0,,MIT,49635,"Python client for the Shipink shipping API: orders, rates, shipments and labels, tracking, warehouses and carriers."
+2026-12-14T13:20:32Z,esp-weaver-profiles,0.0.1,Espressif Systems <developer@espressif.com>,Apache-2.0,155125,Product profiles for ESP-Weaver: the Home Assistant entities each ESP RainMaker product is shown as
