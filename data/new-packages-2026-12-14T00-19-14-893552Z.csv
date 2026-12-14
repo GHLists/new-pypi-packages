@@ -1,0 +1,36 @@
+created_at,package,version,author,license,size,summary
+2026-12-13T23:20:13Z,tigrbl-protocols,0.4.1,,Apache-2.0,18056,Expose application protocol helpers for Tigrbl.
+2026-12-13T23:20:51Z,collective.accountexpiry,1.0.0,"""T. Kim Nguyen"" <collective@plone.org>",GPL-2.0-only,61887,"Expiry dates for Plone user accounts: expired accounts can't log in, and people are warned before."
+2026-12-13T23:21:18Z,datacube-compute,0.1.2,Open Data Cube,Apache-2.0,6966705,Miscellaneous Algorithmic helper methods
+2026-12-13T23:27:22Z,tigrbl-framing-multipart,0.4.1,,Apache-2.0,32770,Process nested multipart records with per-part codecs.
+2026-12-13T23:29:38Z,cosc-650-core,0.1.0,Craig Trim <craigtrim@gmail.com>,MIT,24691,Claude Pro adapter for the COSC-650 notebooks.
+2026-12-13T23:34:22Z,helie,0.2.0,Drilmo,AGPL-3.0-only,1145860,"A coordinator for parallel Claude Code sessions, with a local front to follow and answer them."
+2026-12-13T23:35:03Z,tigrbl-framing,0.4.1,,Apache-2.0,29954,Link record framing specifications to framing providers.
+2026-12-13T23:37:10Z,zhiyimap,2.0.0,,Apache-2.0,141346,"Pre-work repository map for humans and AI agents — deterministic, zero-LLM static scanner in pure Python 3.11+ stdlib."
+2026-12-13T23:37:13Z,search-strategy-checker,0.1.1,Ikken Aisin,MIT,24557,"PRESS-style checks for systematic review search strategies across PubMed, Embase, CENTRAL, CINAHL, Web of Science and ClinicalTrials.gov"
+2026-12-13T23:37:53Z,manuscript-numbers-checker,0.1.1,Ikken Aisin,MIT,20844,"Audit manuscript numbers against source CSV/JSON: percentages, CIs, totals, stale values, abstract/body/table consistency"
+2026-12-13T23:40:01Z,ajar-cli,0.2.0,Murilo dos Passos Vieira,MIT,432981,"What each GitHub role can effectively do in a repository, and the smallest role for a task."
+2026-12-13T23:41:46Z,reqlite,0.0.0,Major Solutions,Apache-2.0,2897,Placeholder: reqlite is not distributed on PyPI. Install it from GitHub.
+2026-12-13T23:43:55Z,envguard-scanner,1.0.0,envguard-cli contributors,MIT,95587,Validate .env files against .env.example and catch exposed secrets before they reach Git. Zero dependencies.
+2026-12-13T23:46:25Z,oneness,1.1.0,,MIT,126228,"Quantum OneNess: language, vqubits, curves, agents -- and its terminal logo"
+2026-12-13T23:48:43Z,beets-unsuffixer,0.1.0,,MIT,13163,Beets plugin that strips duplicated album-title suffixes from track titles
+2026-12-13T23:49:54Z,panoptes-scanner,0.1.2,Muktesh Adusumilli,MIT,261599,AI-assisted web vulnerability scanner for authorized security testing
+2026-12-13T23:50:10Z,diagnostica,0.0.1,Aziz Ktari,,10770,Diagnostics for computational models of behavior (early release: drift-diffusion likelihood and sampler).
+2026-12-13T23:53:19Z,grasppanda,0.1.0,Yiming Li,Apache-2.0,13694395,An open-source toolbox and benchmark for robotic grasping
+2026-12-13T23:59:28Z,msl-qt,0.1.0,Measurement Standards Laboratory of New Zealand <info@measurement.govt.nz>,"MIT License Copyright (c) 2017 - 2026, Measurement Standards Laboratory of New Zealand Permission i…",122441,Custom Qt components for the graphical user interface
+2026-12-14T00:00:44Z,stairclymer,0.1.0,Josh Bailey <josh@overlyspecific.com>,Apache-2.0,51970,"A 6502/6510 superoptimiser: minimal equivalent straight-line code, proved with z3."
+2026-12-14T00:03:41Z,information-physics,0.1.0,Christopher DiMurro,MIT,73642,"The Physics of Information Capital: observation channels, identifiability, Value of Information and vector Real-Value Accounts."
+2026-12-14T00:07:32Z,um-masked-regrid,0.1.0,ACCESS-NRI <lachlan.whyborn@anu.edu.au>,Apache-2.0,71351,"Masked regridding of UM fields defined on part of a grid, such as CABLE tile fields, reproducing the UM reconfiguration's interpolation."
+2026-12-14T00:08:58Z,arca-filing,0.1.0,ARCA Compliance,MIT,274883,"Official Python client for the ARCA Filing API (CTRs, imports, batches, webhooks) and the ARCA Compliance partner routes."
+2026-12-14T00:09:04Z,bloodhound-quickwin,1.0.0,kaluche,MIT,1128049,Modular BloodHound QuickWin tool for Neo4j analysis
+2026-12-14T00:10:38Z,aioappkettle,0.1.2,Oleksiy Antonov,Apache-2.0,81231,Asynchronous local-only client for AppKettle Wi-Fi kettles
+2026-12-14T00:11:35Z,dhan-gateway,0.1.0,n1ftyn1k and dhan-gateway contributors,MIT,129902,"Self-hosted REST gateway for the DhanHQ v2 API: one process owns the token, renews it daily via TOTP, caches and rate-limits for all your clients."
+2026-12-14T00:12:07Z,jumbax-cosine-cpp,0.0.1,,MIT,751427,C++ cosine backend
+2026-12-14T00:12:07Z,jumbax-cosine-jax,0.0.1,,MIT,5750,JAX cosine backend
+2026-12-14T00:12:10Z,jumbax-cosine-numba,0.0.1,,MIT,5934,Numba cosine backend
+2026-12-14T00:13:35Z,lead-scraper,0.3.0,Muhammad Dayan,MIT,10403089,"Find businesses in a bundled OpenStreetMap snapshot or your own CSV, validate and de-duplicate them, draft outreach notes for review, and export CSV, JSON or Google Sheets. No web scraper included."
+2026-12-14T00:14:57Z,jumbax-cosine-fortran,0.0.1,,MIT,12026784,Fortran cosine backend
+2026-12-14T00:15:03Z,stablecoin-paycheck,1.0.0,Eron Sherman,MIT,13525,"Verify USDT/USDC payments (Tron TRC20, Ethereum, Base, BSC, Polygon, Arbitrum, Solana) and validate crypto addresses. Zero dependencies, sync + async, free preview."
+2026-12-14T00:16:01Z,stoplog,0.1.0a1,Stoplog contributors,Apache-2.0,143456,A fail-closed MCP gateway that puts deterministic cost and safety guardrails between AI agents and data warehouses.
+2026-12-14T00:16:45Z,mcp-touchstone,0.1.0,Bishal Saha,MIT,353454,"Conformance, robustness and security tests for MCP servers."
+2026-12-14T00:18:12Z,heleket-fixtures,1.0.0,Zeynep Turna,MIT,12587,"Signed Heleket webhook delivery fixtures: invoice records, ten md5(base64(json)+api_key) deliveries including a duplicate, and the fulfilment ledger an offline replay has to reproduce."
