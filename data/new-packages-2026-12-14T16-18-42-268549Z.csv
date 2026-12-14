@@ -1,0 +1,63 @@
+created_at,package,version,author,license,size,summary
+2026-12-14T14:45:07Z,scisci,0.1.1,scisci contributors,MIT,17082410,"High-performance Science of Science metrics and network analysis in Python, built with Rust."
+2026-12-14T15:04:09Z,nonebot-adapter-teamspeak,0.1.0,,,13216560,TeamSpeak channel and private text chat adapter for NoneBot2
+2026-12-14T15:21:39Z,caudal-mcp,0.1.0,,Apache-2.0,90590,"MCP server for Caudal, the attention memory for AI agents: tells an agent what matters right now"
+2026-12-14T15:22:17Z,withsay,0.1.1,,Apache-2.0,654023,"Client for the withsay serve daemon, with agent-framework adapters"
+2026-12-14T15:22:58Z,LUTorch,0.1.0,Chinthana Wimalasuriya,,9448,"Python Library to Simulate Memristor Crossbar Array Networks, Based on PyTorch"
+2026-12-14T15:24:23Z,subhashpdf,1.0,,,27775,
+2026-12-14T15:25:02Z,kaicam,0.1.7,Kaitoi Labs,Apache-2.0,55950,Connect a host app on a computer to the KaiCam iPhone camera
+2026-12-14T15:26:58Z,libnothing,0.0.1a1,,Apache-2.0,17071,Validate and edit .nothing scenes with the N4 command-line tools
+2026-12-14T15:27:40Z,vision-trains,2.0.0,wyhwong <wyhwong@link.cuhk.edu.hk>,MIT,538446,A PyTorch-based deep learning image classification and object detection training framework.
+2026-12-14T15:27:53Z,phasepulse,0.1.0,Abhinav Mishra,,1534051,Reproducible 2D/3D phase-space figures and movies from precomputed trajectories
+2026-12-14T15:29:11Z,langchain-peoplesearch,0.1.0,"""PeopleSearch.im"" <hello@peoplesearch.im>",MIT,11743,"PeopleSearch.im tools for LangChain and LangGraph agents: free B2B people search, verified work emails and company intelligence."
+2026-12-14T15:29:15Z,django-ai-oversight,0.0.1,terminalkitten,,2430,Add your description here
+2026-12-14T15:29:17Z,crewai-peoplesearch,0.1.0,"""PeopleSearch.im"" <hello@peoplesearch.im>",MIT,12859,"PeopleSearch.im tools for CrewAI agents: free B2B people search, verified work emails and company intelligence."
+2026-12-14T15:29:21Z,llama-index-tools-peoplesearch,0.1.0,"""PeopleSearch.im"" <hello@peoplesearch.im>",MIT,12092,"PeopleSearch.im tool spec for LlamaIndex agents: free B2B people search, verified work emails and company intelligence."
+2026-12-14T15:31:43Z,openai-agents-peoplesearch,0.1.0,"""PeopleSearch.im"" <hello@peoplesearch.im>",MIT,12120,"PeopleSearch.im tools for the OpenAI Agents SDK: free B2B people search, verified work emails and company intelligence, as function tools or a hosted MCP tool."
+2026-12-14T15:31:44Z,pydantic-ai-peoplesearch,0.1.0,"""PeopleSearch.im"" <hello@peoplesearch.im>",MIT,10693,"PeopleSearch.im tools for PydanticAI agents: free B2B people search, verified work emails and company intelligence."
+2026-12-14T15:32:03Z,peoplesearch-mcp,0.1.0,"""PeopleSearch.im"" <hello@peoplesearch.im>",MIT,12432,"Local MCP server for PeopleSearch.im: B2B people search, verified work emails and company intelligence for any MCP host that runs Python servers."
+2026-12-14T15:32:24Z,analytic-models,0.1.0,Matteo Brunetti,Apache-2.0,71054,"Closed-form queueing, network, inventory and reliability models, and a check of simulation results against them"
+2026-12-14T15:33:28Z,repocodegraph,0.1.0,Saurabh Jumnalkar,MIT,742690,"Deterministic multi-language codebase dependency graph, health X-Ray, and GraphRAG for Python, JS/TS, Java, Go, and Rust."
+2026-12-14T15:34:03Z,bdm-cli,0.1.1,,,67448,百度网盘管理 CLI（数据面客户端）
+2026-12-14T15:34:03Z,bdm-core,0.1.1,,,19639,百度网盘管理服务与 CLI 的共享核心模块：配置、错误、日志脱敏、安全与加密
+2026-12-14T15:34:04Z,bdm-baidu,0.1.1,,,37739,百度网盘开放平台 API 客户端封装
+2026-12-14T15:34:19Z,diagramengine,8.0.0,Adrian Antico <adrianantico@gmail.com>,Apache-2.0,4238420,"Create editable diagrams in Python, refine them in the browser and export offline HTML or PowerPoint."
+2026-12-14T15:34:44Z,neuralese,0.1.0,Elliot Elikplim,MIT OR Apache-2.0,7131636,"A compiled, statically typed programming language with a native code compiler"
+2026-12-14T15:35:48Z,agno-peoplesearch,0.1.0,"""PeopleSearch.im"" <hello@peoplesearch.im>",MIT,10664,"PeopleSearch.im toolkit for Agno agents: B2B people search, verified work emails and company intelligence."
+2026-12-14T15:35:50Z,smolagents-peoplesearch,0.1.0,"""PeopleSearch.im"" <hello@peoplesearch.im>",MIT,11816,"PeopleSearch.im tools for Hugging Face smolagents: free B2B people search, verified work emails and company intelligence."
+2026-12-14T15:35:52Z,peoplesearch-haystack,0.1.0,"""PeopleSearch.im"" <hello@peoplesearch.im>",MIT,11652,"PeopleSearch.im tools for Haystack agents: free B2B people search, verified work emails and company intelligence."
+2026-12-14T15:36:59Z,mistralai-webhook-events,0.1.0,Mistral AI <support@mistral.ai>,Apache-2.0,74161,"Typed models of the webhook events Mistral triggers deliver: GitHub, Slack, Linear, Notion and Lucca"
+2026-12-14T15:37:53Z,bdm-web,0.1.1,,,127561,百度网盘个人管理 Web 控制面服务
+2026-12-14T15:39:17Z,magi-video-cli,2026.12.14.1,,MIT,9608,Generate MAGI-2 videos and retrieve existing tasks through Ace Data Cloud
+2026-12-14T15:40:00Z,prosode-slop,0.1.0,"""Thalient Labs Inc."" <hello@prosode.dev>",MIT,33389,"Zero-dependency CLI and Python library that measures AI slop, RLHF sentence-length stiffness, contrast triplets, burstiness, and 211 calibrated lexicon patterns."
+2026-12-14T15:40:51Z,playwright-stepper-framework,0.1.0,hamilton-sky,MIT,694682,"A JSON-driven automation engine on Playwright: declarative flows, a self-healing element resolver, and MCP tools so an agent can build, run and read them."
+2026-12-14T15:41:42Z,google-adk-peoplesearch,0.1.0,"""PeopleSearch.im"" <hello@peoplesearch.im>",MIT,11360,"PeopleSearch.im tools for Google Agent Development Kit (ADK): free B2B people search, verified work emails and company intelligence."
+2026-12-14T15:41:46Z,dspy-peoplesearch,0.1.0,"""PeopleSearch.im"" <hello@peoplesearch.im>",MIT,10387,"PeopleSearch.im tools for DSPy ReAct agents: B2B people search, verified work emails and company intelligence."
+2026-12-14T15:41:49Z,autogen-peoplesearch,0.1.0,"""PeopleSearch.im"" <hello@peoplesearch.im>",MIT,11537,"PeopleSearch.im tools for AutoGen agents: B2B people search, verified work emails and company intelligence."
+2026-12-14T15:42:09Z,RivenCore,0.1.0,Bhavya Malhotra,LicenseRef-RivenCore-BSD-3-Clause,83650,"An extended HTTP/3 transport component for Riven Server, providing WebTransport capabilities through aioquic's H3 implementation."
+2026-12-14T15:42:49Z,mbdatabase,0.0.1,Data Engineering <dataengineering@mb.com.br>,,3340,Reserva de nome (seguranca) - nao instalar
+2026-12-14T15:42:51Z,authentication-consumer,0.0.1,Data Engineering <dataengineering@mb.com.br>,,3533,Reserva de nome (seguranca) - nao instalar
+2026-12-14T15:42:54Z,event-consumer,0.0.1,Data Engineering <dataengineering@mb.com.br>,,3406,Reserva de nome (seguranca) - nao instalar
+2026-12-14T15:42:56Z,data-engineering-utilities,0.0.1,Data Engineering <dataengineering@mb.com.br>,,3607,Reserva de nome (seguranca) - nao instalar
+2026-12-14T15:42:57Z,brok-sdk,0.1.0,Brokspace,MIT,28512,Thin SDK to write Brokspace shards in Python (shard protocol 1)
+2026-12-14T15:43:36Z,prguard,0.1.0,deraaaaaaa <dgtrvbuj626@hotmail.com>,MIT,21629,Zero-dependency PR risk analyzer and open-source release readiness gatekeeper for maintainers.
+2026-12-14T15:45:33Z,dragster,0.3.0,Harumichi Ota,MIT,330633,Dragster: a premise-declaring language that compiles to LLVM IR for maximum speed
+2026-12-14T15:45:55Z,dicom-eeg,0.1.0,Quentin Langlois,GPL-3.0-or-later,1963333,"EEG and polysomnography stored as DICOM waveforms (Supplement 217): converters (lossless EDF, MNE, MOABB), lazy reader, MNE adapter and Orthanc client"
+2026-12-14T15:49:22Z,combustiveis-pt,0.1.0,Miguel,MIT,49275,"Portuguese fuel prices (DGEG, ENSE) and next week's price forecasts"
+2026-12-14T15:51:53Z,braidworks-ncbi,0.3.10,,MIT,83501,"NCBI weaver for Braidworks (taxonomy, via local SQLite + Datasets v2 API backends)."
+2026-12-14T15:51:54Z,braidworks-pdbe,0.2.1,,MIT,17367,PDB experimental structures via PDBe (accession -> structures) — a Braidworks weaver.
+2026-12-14T15:51:56Z,braidworks-quickgo,0.3.1,,MIT,18775,Gene Ontology annotations (accession -> GO terms by aspect) — a Braidworks weaver.
+2026-12-14T15:51:57Z,braidworks-reactome,0.2.1,,MIT,15328,Reactome pathways (accession -> pathways) — a Braidworks weaver.
+2026-12-14T15:52:15Z,dza-multi-tenant,0.1.0,Bay Nguyen,MIT,111895,"Internal Django app: multi-tenant organizations, roles and settings on top of dza-rest-utils."
+2026-12-14T15:52:34Z,tissuetie,0.1.1,,BSD-3-Clause,1109313,"Align tissue images to spatial molecular data, with a measured error for every section"
+2026-12-14T15:53:21Z,typedb-bitemporal,0.1.0,,MPL-2.0,166889,"Enforced bitemporal facts on TypeDB, without writing TypeQL"
+2026-12-14T15:57:25Z,rights-preflight,0.1.0,Sohaib Thiab,MIT,27963,"Rights gate for creative assets: find fonts, images, audio, video and 3D files with missing or conflicting licenses, and write CREDITS.md."
+2026-12-14T15:57:40Z,totum,0.3.0,,GPL-3.0-only,3431276,"A simple, agent-friendly programming language to understand our world, specialized for chemistry, physics, and quantum mechanics"
+2026-12-14T15:58:04Z,agent-readback,0.1.0,Sohaib Thiab,MIT,27657,"Re-read what an AI agent just changed and write an honest receipt: verified, mismatch, partial, unknown or timeout."
+2026-12-14T15:58:54Z,arabic-pii,0.1.0,Sohaib Thiab,MIT,42083,"Find and mask Arabic and GCC personal data (Saudi ID, Iqama, Emirates ID, GCC IBANs and phones, Arabic names) before it reaches a model provider."
+2026-12-14T15:58:54Z,bertsokit,0.1.0,B_RR_K_ (BRRK-1312),MIT,29870,"Bertsolaritzarako neurria eta errima: silabak, errimak eta estrofak"
+2026-12-14T16:00:10Z,ingest,0.0.4,Thor Whalen,MIT,81195,"Absorb what arrives (messages, threads, meetings, documents) into a project's records and knowledge: file it verbatim with provenance, distil it, tie it back to decisions, and ask the owner only abou…"
+2026-12-14T16:06:51Z,mcp-audit-kit,0.2.0,entsforge,MIT,85021,"Security auditor, config linter, and context-token budget profiler for Model Context Protocol (MCP) servers."
+2026-12-14T16:13:21Z,repofind,0.1.0,,MIT,34333,"Search all public GitHub repositories for a keyword, via the official GitHub Search API."
+2026-12-14T16:16:00Z,novicheck,1.0.0,,MIT,8765,"Live Pump.fun launch alarms, token cards and labelled Solana wallets, read from the chain (NoviCheck API client)."
+2026-12-14T16:16:50Z,mangrove-tropical,0.1.0,,Apache-2.0,251276,"Exact, checkable ground truth for ReLU networks: linear regions, certified maxima, verifier exams"

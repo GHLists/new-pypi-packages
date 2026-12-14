@@ -1,13 +1,13 @@
 {
   "list": {
-    "count": 52,
-    "from": "2026-12-14T14:19:34.476371Z",
-    "path": "data/new-packages-2026-12-14T15-19-40-489201Z.csv",
-    "to": "2026-12-14T15:19:40.489201Z"
+    "count": 62,
+    "from": "2026-12-14T15:19:40.489201Z",
+    "path": "data/new-packages-2026-12-14T16-18-42-268549Z.csv",
+    "to": "2026-12-14T16:18:42.268549Z"
   },
   "pending": [
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-14T12:33:02Z",
       "package": "autoworklet",
       "since": "2026-12-14T12:18:53.179661Z",
@@ -15,20 +15,20 @@
     },
     {
       "attempts": 1,
-      "created_at": "2026-12-14T15:04:09Z",
-      "package": "nonebot-adapter-teamspeak",
-      "since": "2026-12-14T14:19:34.476371Z",
+      "created_at": "2026-12-14T16:10:04Z",
+      "package": "medstory-agent",
+      "since": "2026-12-14T15:19:40.489201Z",
       "version": null
     },
     {
       "attempts": 1,
-      "created_at": "2026-12-14T14:45:07Z",
-      "package": "scisci",
-      "since": "2026-12-14T14:19:34.476371Z",
+      "created_at": "2026-12-14T16:13:11Z",
+      "package": "qiskit-particles",
+      "since": "2026-12-14T15:19:40.489201Z",
       "version": null
     }
   ],
-  "serial": 45092420,
+  "serial": 45094947,
   "source_truncated": false,
-  "window": "2026-12-14T15:19:40.489201Z"
+  "window": "2026-12-14T16:18:42.268549Z"
 }
