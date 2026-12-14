@@ -1,20 +1,20 @@
 {
   "list": {
-    "count": 49,
-    "from": "2026-12-14T02:21:34.753656Z",
-    "path": "data/new-packages-2026-12-14T03-18-32-020277Z.csv",
-    "to": "2026-12-14T03:18:32.020277Z"
+    "count": 51,
+    "from": "2026-12-14T03:18:32.020277Z",
+    "path": "data/new-packages-2026-12-14T04-18-33-827778Z.csv",
+    "to": "2026-12-14T04:18:33.827778Z"
   },
   "pending": [
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-14T02:10:13Z",
       "package": "connect-grpchealth",
       "since": "2026-12-14T01:18:51.617432Z",
       "version": null
     }
   ],
-  "serial": 45064787,
+  "serial": 45066657,
   "source_truncated": false,
-  "window": "2026-12-14T03:18:32.020277Z"
+  "window": "2026-12-14T04:18:33.827778Z"
 }

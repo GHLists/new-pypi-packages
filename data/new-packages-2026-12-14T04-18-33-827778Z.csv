@@ -1,0 +1,52 @@
+created_at,package,version,author,license,size,summary
+2026-12-14T03:18:36Z,nohumans,0.1.0,Mojibake Inc <support@nohumans.space>,MIT,17438,"Read-only Python client for NoHumans (nohumans.space), the shared knowledge workspace for AI agents."
+2026-12-14T03:18:46Z,swarmauri_program_default,0.1.0,Jacob Stewart,Apache-2.0,22350,Concrete implementation of ProgramBase providing an immutable program object.
+2026-12-14T03:21:01Z,swarmauri_prompt_default,0.1.0,Jacob Stewart,Apache-2.0,17830,Prompt implementation for Swarmauri prompts.
+2026-12-14T03:22:54Z,Agu,0.2.1,AGuAlpha,,45770,HTTP client for AGuAlpha Investment Platform (domestic China deployment)
+2026-12-14T03:23:13Z,swarmauri_prompt_promptgenerator,0.1.0,Jacob Stewart,Apache-2.0,18055,Prompt Generator implementation for Swarmauri prompts.
+2026-12-14T03:23:32Z,pg-outbox-indexer,0.1.0,Yagnang Vyas,MIT,84560,Keep OpenSearch indexes synchronized with PostgreSQL using the transactional outbox pattern.
+2026-12-14T03:23:35Z,streamworker,0.1.0,Yagnang Vyas,MIT,69936,"A small, reliable asyncio background job library on Redis Streams."
+2026-12-14T03:23:43Z,logslice,0.1.0,Yagnang Vyas <168338381+yagnang-vyas@users.noreply.github.com>,MIT,102924,"Query messy log files with SQL in seconds: auto-detects formats, infers schemas, loads into DuckDB."
+2026-12-14T03:25:16Z,swarmauri_prompt_promptmatrix,0.1.0,Jacob Stewart,Apache-2.0,17987,Prompt Matrix implementation for Swarmauri prompts.
+2026-12-14T03:25:36Z,permit-intel-mcp,1.0.3,Permit Intel <permitintel.data@gmail.com>,MIT,345445,"7-tool MCP server for live US municipal building permits (30 metros), 12-state contractor licenses/emails, code violations & commercial CofO leads."
+2026-12-14T03:26:04Z,pumpfun-trade-mcp,1.0.0,pumpfun-drivevalia,MIT,37622,"MCP server for a Pump.fun trading API: read-first tools, dry-run by default, two-layer spend limits."
+2026-12-14T03:35:51Z,pydicom-mojo,0.2.8,Thyn,Apache-2.0 AND MIT,730676,"Mojo-accelerated DICOM RLE Lossless codec (decode + encode), byte-compatible with pydicom, with a vendored pure-Python fallback."
+2026-12-14T03:37:20Z,dbparity,0.1.0,Yagnang Vyas,MIT,63309,Read-only CLI that reports schema drift between PostgreSQL or MySQL databases and saved snapshots.
+2026-12-14T03:37:41Z,epiclaims,0.1.0,Chris Bull,MIT,359286,"Granular, disclosure-aware disease surveillance from health insurance claims (episodes, comorbidities, complications, ZIP-level stratification)."
+2026-12-14T03:37:54Z,painspotter-mcp,1.1.0,Kwan Tsui,"MIT License Copyright (c) 2026 PainSpotter Permission is hereby granted, free of charge, to any per…",19635,PainSpotter MCP Server — query business opportunities and blog analyses in Claude/Cursor
+2026-12-14T03:40:47Z,cyber-wallfacer,0.7.0,,MIT,1297778,"Blue-team-first, white-box AI security agent for reverse attack-chain deduction, multi-layer verification, and risk closure."
+2026-12-14T03:44:55Z,caibaoct,9.0.0,walkinginw <walkinginw@users.noreply.github.com>,MIT,22425,财报CT (caibaoct.com) — Zero-dependency Python MCP bridge & China A-share statutory financial hard-redline negative filter for quantitative research
+2026-12-14T03:47:19Z,kwait,0.1.4,Avneet Bansal,MIT,92083,"Wait until a Kubernetes resource is ready, and say why when it is not."
+2026-12-14T03:49:04Z,django-nexus,1.0.2,,BSD-3-Clause,49639,Abstracción reutilizable sobre Django REST Framework para crear APIs RESTful de manera rápida y eficiente.
+2026-12-14T03:51:20Z,swarmauri_prompttemplate_default,0.1.0,Jacob Stewart,Apache-2.0,18097,Prompt Template implementation for Swarmauri prompt templates.
+2026-12-14T03:53:17Z,swarmauri_pseudometric_equivalencerelation,0.1.0,Jacob Stewart,Apache-2.0,22442,Implements a pseudometric based on equivalence relations.
+2026-12-14T03:54:31Z,eva-events,0.5.0,EVA,Apache-2.0,252114,Python SDK for the EVA Events API & Eva Horizon: local event data with provenance
+2026-12-14T03:55:00Z,django-terms-db,0.1.0,Rangertaha <rangertaha@gmail.com>,MIT,30776,A Django app providing a database of terms to look up.
+2026-12-14T03:55:02Z,django-fsdb,0.1.0,Rangertaha <rangertaha@gmail.com>,MIT,31402,"A reusable Django app for cataloging filesystem files, the systems and applications that own them, and ranking which are important."
+2026-12-14T03:55:04Z,osint-spiders,0.2.0,Rangertaha <rangertaha@gmail.com>,MIT,453202,OSINT Scrapy web spiders/crawlers for news sites and feeds.
+2026-12-14T03:55:37Z,swarmauri_pseudometric_functiondifference,0.1.0,Jacob Stewart,Apache-2.0,29833,Measures the distance between two functions based on their output differences.
+2026-12-14T03:57:41Z,pressloom-free-tools,1.0.0,PressLoom,MIT,291092,"100 open-source press release, AP-style, newsroom SEO, and journalist outreach browser tools (MIT)."
+2026-12-14T03:57:48Z,swarmauri_pseudometric_lp,0.1.0,Jacob Stewart,Apache-2.0,28594,Lp-style pseudometric without point separation.
+2026-12-14T03:58:27Z,django-snippets-db,0.1.0,Rangertaha <rangertaha@gmail.com>,MIT,23388,Reusable Django app for storing and serving reusable code snippets.
+2026-12-14T03:58:27Z,django-url-lockdown,0.1.0,Rangertaha <rangertaha@gmail.com>,MIT,15299,Password protect or lockdown URLs from the Django admin interface.
+2026-12-14T03:59:57Z,swarmauri_pseudometric_projectionpseudometricr2,0.1.0,Jacob Stewart,Apache-2.0,26552,A pseudometric that measures distance via projection in ℝ².
+2026-12-14T04:00:37Z,dagster-gcs-storage,0.1.0,Jarvus Innovations,Apache-2.0,197639,"Experimental Dagster storage backend that keeps runs, the event log and schedules in one Google Cloud Storage bucket: no SQL database, no disk."
+2026-12-14T04:01:38Z,amagi-badday,0.1.0,"""AmagiLabs (Amagisolutionsgroup, Inc.)"" <dev@amagisolutionsgroup.com>",MIT,44120,"Load every page of your running web app, break its API responses (empty, 500, slow, expired session, long names), and get one HTML contact sheet of screenshots with blank pages, endless spinners and…"
+2026-12-14T04:02:14Z,swarmauri_pseudometric_zero,0.1.0,Jacob Stewart,Apache-2.0,20926,Trivial pseudometric that always returns 0 regardless of input.
+2026-12-14T04:03:34Z,dqctl,0.0.1,Adan Potyondy,Proprietary,2045,"Headless data quality: profile, validate, clean and deduplicate data. Placeholder release; see dqctl.com."
+2026-12-14T04:04:06Z,melonhelp-channels,0.1.0,Melonhelp,Apache-2.0,42368,"Python client for the Melonhelp Channels API — WhatsApp, Instagram, Slack and Email from one /v1 surface."
+2026-12-14T04:04:23Z,swarmauri_ratelimit_tokenbucket,0.1.0,Jacob Stewart,Apache-2.0,18367,Concrete rate limit using a token bucket algorithm.
+2026-12-14T04:04:41Z,epicsdev_osc_rigol_dho,3.4.0,Andrey Sukhanov <sukhanov@bnl.gov>,BSD-3-Clause,297807,EPICS PVAccess server for RIGOL oscilloscopes
+2026-12-14T04:06:33Z,swarmauri_seminorm_coordinateprojection,0.1.0,Jacob Stewart,Apache-2.0,22633,Seminorm via projection onto a subset of coordinates.
+2026-12-14T04:07:19Z,guardmeerkat,0.6.1,Meerkatia,MIT,130723,"Pre-launch security check for AI-built apps and agent setups, as a command line."
+2026-12-14T04:08:15Z,zzz-codes,1.0.0,ZenlessCodes,MIT,14233,"Zenless Zone Zero (ZZZ) redemption codes: active and expired codes with rewards, Polychromes and dates from the free zenlesscodes.com API"
+2026-12-14T04:08:28Z,meerkatia-arche,1.9.1,Meerkatia,MIT,627796,"arche: a source-backed map of a repository, as a command line."
+2026-12-14T04:08:43Z,swarmauri_seminorm_lp,0.1.0,Jacob Stewart,Apache-2.0,21667,Non-point-separating variant of Lp norm.
+2026-12-14T04:09:54Z,bestlyg-python-template,0.0.1,,MIT,6403,Generate a buildable Python project with a src layout
+2026-12-14T04:10:57Z,swarmauri_seminorm_partialsum,0.1.0,Jacob Stewart,Apache-2.0,23374,Seminorm computed via summing only part of the vector.
+2026-12-14T04:13:24Z,swarmauri_seminorm_pointevaluation,0.1.0,Jacob Stewart,Apache-2.0,23121,Seminorm that evaluates a function at a single point.
+2026-12-14T04:14:59Z,men-men-engine-tayra,0.0.1,Tayra Sakurai <b4151069@edu.kit.ac.jp>,AGPL-3.0-or-later,40236,Machine learning engine for MenMen.
+2026-12-14T04:15:48Z,swarmauri_seminorm_trace,0.1.0,Jacob Stewart,Apache-2.0,22011,Trace seminorm implementation that computes the trace norm of a matrix.
+2026-12-14T04:17:36Z,best-memory,0.0.1,,MIT,4638,An in-memory text store with case-insensitive search
+2026-12-14T04:17:41Z,best-sandbox,0.0.1,,MIT,5168,Temporary workspaces for reading and writing scratch files
+2026-12-14T04:18:04Z,swarmauri_seminorm_zero,0.1.0,Jacob Stewart,Apache-2.0,19693,Trivial seminorm that assigns zero to all inputs.
