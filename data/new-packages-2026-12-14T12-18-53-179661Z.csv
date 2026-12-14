@@ -1,0 +1,50 @@
+created_at,package,version,author,license,size,summary
+2026-12-14T11:17:37Z,technas-pay,0.7.1,Technas,MIT,104531,"Encaisser des paiements mobile money (zone franc CFA et au-delà) via Technas, depuis un serveur Python."
+2026-12-14T11:18:43Z,konkur-computer-rank-1406,1.1.0,Mohammad Rostami,MIT,7771,Official 1406 Iran Master's Computer Engineering (Set 1277) 1-2-4 weighted-average & negative-marking calculator by Konkur Computer (kunkurcomputer.ir).
+2026-12-14T11:18:53Z,pakistan-cnic-utils,0.1.1,Your Name,MIT,6824,"Validate, format, and mask Pakistani CNIC numbers"
+2026-12-14T11:21:29Z,swgo-charli-train,0.1.0,Johannes Bennemann <johannes.bennemann@mpi-hd.mpg.de>,MPL-2.0,129093,A package to generate settings for the SWGO Charge Reconstruction library (swgo-charli).
+2026-12-14T11:22:04Z,simplibs-constant,0.1.0,"""Dalibor Sova (Sudip2708)"" <daliborsova@seznam.cz>",MIT,229099,"Validated, typed constants with a declared default, a rule of your own, and optional instances."
+2026-12-14T11:23:25Z,alinko-tools,0.1.0,,,10692,"Python tools from Alinko, starting with a Zepp Life step client."
+2026-12-14T11:23:25Z,herald-tui,0.2.0,,Apache-2.0,250497,From tickets to status — automated weekly R/Y/G feature reporting for managers and leads
+2026-12-14T11:25:09Z,cleanbaseically,0.1.0,CleanBaseically,MIT,26724,A Python library for data cleaning and preprocessing.
+2026-12-14T11:28:03Z,attesva,0.0.0,SusyLabs Pty Ltd <info@attesva.com>,,2458,Reserved for Attesva by SusyLabs Pty Ltd. Not yet released.
+2026-12-14T11:28:47Z,minimindslab-semver-compare,0.1.0,MiniMindsLab,MIT,7691,Compare two semantic version strings using SemVer ordering and return a deterministic relationship result.
+2026-12-14T11:32:04Z,tapmatters,0.1.0,TapMatters,MIT,155514,Server-side Python SDK for TapMatters analytics.
+2026-12-14T11:36:50Z,flowfeed,0.0.1,,Apache-2.0,16773,Split historical data requests into UTC windows and deduplicate versioned feed items.
+2026-12-14T11:37:13Z,wosb-llm,1.3.2,WOSB,MIT,21725,WOSB LLM — прямой запуск GGUF-моделей через llama-cli без сервера и портов.
+2026-12-14T11:39:39Z,rusapi,1.22.1,RusAPI contributors <support.mrapi@gmail.com>,MIT,969087,"Async Python library for Rubika and Shad platforms: Bot API, messenger client, Rubino, RubiAI and RubikaTV"
+2026-12-14T11:40:01Z,vramq,0.1.0,,MIT,79117,Serialise GPU jobs by VRAM budget on a single card
+2026-12-14T11:40:42Z,task-engine-py,0.1.0,workflow-engine contributors <kpremsivamreddy@gmail.com>,MIT,561762,"A workflow engine: validated JSON definitions, UDF-driven transitions, parent/child workflows and durable timers."
+2026-12-14T11:40:48Z,ogbon,1.0.0,,MIT,29834,"Ogbon's server SDK for Python: check Agent protection tokens, report challenge outcomes and verify webhooks."
+2026-12-14T11:41:13Z,visionloop,0.1.0,,MIT,165883,"Agents that watch video: detect, describe, keep the context and act with tools, as a graph of nodes"
+2026-12-14T11:41:24Z,django-slow-bot-visitors,0.4.1,,AGPL-3.0-or-later,688926,Less traffic of bots for Django sites: crawlers that ignore robots.txt and limits for visitors who are not signed in
+2026-12-14T11:47:27Z,meticu,1.0.1,,,26185,"Meticu is a file-management library with capabilities from managing database files, to CSV files, to JSON. It also comes with a parser, a DSL (Domain-Specific Language), and even an IDS similar to Sc…"
+2026-12-14T11:48:27Z,pyvoyant,0.1.0,Matteo Panzacchi,MIT,408321,An MCP server that lets an AI coding agent diagnose a running Python process.
+2026-12-14T11:48:37Z,compbond-data,2026.12.7,Shuo Yang <editorial@compbond.com>,MIT,16894,"Zero-dependency Python client for CompBond's 11 FAIR-archived CC BY 4.0 US workers' compensation, surety bond, BLS QCEW/SOII & Oregon DCBS datasets (SHA-256 verified) and live MCP API."
+2026-12-14T11:48:50Z,1688-sourcing-mcp,0.2.0,hamyhams,MIT,38253,"Zero-dependency CLI, Zero-MCP Agent Skill, and MCP stdio server for 1688.com factory verification, decoy SKU filtering, and true USD wholesale sourcing."
+2026-12-14T11:50:14Z,aquatox-py,1.6.1.post1,"Mikko Kolehmainen, Akseli Savolainen",CPL-1.0,1225887,A Python re-implementation of the US EPA AQUATOX Release 3.2 aquatic ecosystem model
+2026-12-14T11:54:10Z,1688,1.0.1,,MIT,20910,"Scrape 1688 Global product search results in one line of Python. No browser, no API key."
+2026-12-14T11:54:20Z,watchdog-local,3.1.0,Vinayak Bhat,MIT,589851,Local-first evidence engine and interactive architecture explorer for AI-built repositories
+2026-12-14T11:54:42Z,keel-kb,0.0.1,,MIT,210819,"A knowledge base your AI agent keeps up to date, in plain markdown and git."
+2026-12-14T11:54:47Z,aurora-ui-studio,1.0.0rc4,Manuel Rosa <manuelsilvarosa@gmail.com>,GPL-3.0-only,860783,Aurora UI Studio: a Python API for Qt Quick desktop interfaces
+2026-12-14T11:54:56Z,catscradle_rapids,0.1.0,"Anna Laddach <annaladdach@gmail.com>, Michael Shapiro <sifka@earthlink.net>",MIT,29793,"A tool for neighbourhood enrichment, detection of spatial niches and spatial ligand-receptor analysis."
+2026-12-14T11:55:13Z,pyrolyze-graph,0.1.0,,,26200,Interactive graph scenes for PyRolyze desktops
+2026-12-14T11:56:40Z,geooperate,1.1.0,Tomy Hidayat Herawan,MIT,1705047,"Open-source Python haulage simulator for open-pit and underground mines: load-haul-dump discrete-event simulation on a 3D road or tunnel network, fleet KPIs, scenario comparison and a browser 3D repl…"
+2026-12-14T11:57:32Z,cheer,0.0.0.dev0,,,20573,A lightweight AI agent
+2026-12-14T11:59:01Z,impactweft,0.5.0,,MIT,41803,Local-first dependency impact analysis with traceable static-import evidence.
+2026-12-14T11:59:52Z,technas,0.7.0,Technas,MIT,469919,"Technas: payments, user accounts, WhatsApp flows, hosted bot code, AI and voice behind one client and one secret. The full package; `technas-pay` and `technas-accounts` are the thin ones."
+2026-12-14T12:01:15Z,agentsentry-cli,0.1.0,kaigeyu,MIT,107470,"Local security auditor for AI coding tool configs (Claude Code, Codex, Cursor, MCP) and suspected secrets. Offline, report-only."
+2026-12-14T12:05:42Z,ansi-runtime,0.1.0,,Apache-2.0,26594,Async Python client for an existing ansi agent runtime
+2026-12-14T12:06:53Z,llpr,0.1.0,PROJECT-DEFIANT <szymonszyszkowski@gmail.com>,MIT OR Apache-2.0,12267446,A staged Bayesian model of programme-structured expression (LPPR-DAG)
+2026-12-14T12:07:01Z,beancount-paypal,0.1.0,Henri Sota,MIT,22196,Beancount v3 importer for PayPal statement exports
+2026-12-14T12:07:52Z,preship-cli,0.1.1,PreShip Team,MIT,84387,"Pre-push safety net: blocks leaked secrets, audits license compliance, and auto-generates README acknowledgements."
+2026-12-14T12:11:19Z,live-voice-control-mcp,0.1.0,ghostagentlab,MIT,175326362,Talk to Claude Code out loud: a live voice call into your Claude Code chat (Claude Code channel).
+2026-12-14T12:12:11Z,dlt-shopify,0.1.0,Ouiteo,MIT,36914,"A dlt source for Shopify: small changes in one GraphQL page, large ones through bulk operations"
+2026-12-14T12:12:46Z,layouts-anbima,0.1.0,guilhermegor,MIT,102977,"Leitura do arquivo de posição da ANBIMA (XML 4.01 e 5.0) para um modelo único de posições, sem I/O"
+2026-12-14T12:14:07Z,adaptor-swap,1.0.0,deyman12,MIT,14062,"Adaptor signatures for atomic swaps: pre-sign, complete, extract."
+2026-12-14T12:14:19Z,mammotion-cloud-sdk,1.1.0,Mammotion SDK Team <support@mammotion.com>,MIT,333175,Mammotion 割草机云 SDK — OAuth Open API（HTTPS/JSON），供 Home Assistant 等集成使用
+2026-12-14T12:16:04Z,half,0.0.0.dev0,,,20550,A lightweight AI agent
+2026-12-14T12:17:26Z,coin-address-validator,1.0.0,deyman12,MIT,35886,"Validate and classify cryptocurrency addresses across chains, offline."
+2026-12-14T12:17:28Z,base-converter-toolkit,1.0.0,deyman12,MIT,32800,"Convert between hex, base58check, bech32, and base64, offline."
+2026-12-14T12:17:31Z,bolt11-inspector,1.0.0,deyman12,MIT,37985,"Decode and inspect Lightning BOLT11 invoices offline: amount, description, expiry, payment hash. Standard library only."
+2026-12-14T12:18:02Z,mianyu-sleep-mcp,0.1.0,,,14679,"MCP server for the Mianyu sleep-health agent: knowledge retrieval, scale scoring, crisis detection and wearable summary"
