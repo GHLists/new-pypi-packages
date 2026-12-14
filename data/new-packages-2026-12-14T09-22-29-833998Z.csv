@@ -1,0 +1,60 @@
+created_at,package,version,author,license,size,summary
+2026-12-14T08:21:53Z,persona-ui,0.3.1,,MIT,25383,"Personal Design Intelligence, Preference Learning & Universal UI/UX Generation Infrastructure"
+2026-12-14T08:22:08Z,getproof-cli,0.1.0,,MIT,50147,Review Git diffs locally for risky patterns and exposed credentials
+2026-12-14T08:22:48Z,flexneucore,0.1.0,,Apache-2.0,246914,A core neural modeling component of FlexNeuART: neural rankers and Hugging Face export tools
+2026-12-14T08:23:25Z,orkskit,0.1.0,Eren Yeager,Apache-2.0,107570,"Reference implementation of the ORKS draft standard for revocable API keys, with a scanner bridge that revokes leaked keys"
+2026-12-14T08:23:43Z,scrapeless-google-adk,0.1.0,,,184156,"Native Google ADK tools for Scrapeless search, page retrieval, crawl and AI Scraper"
+2026-12-14T08:25:08Z,ultri,0.1.0,Ultri,MIT,34533,"Python client for the Ultri Sherlock API, an AI text detector."
+2026-12-14T08:26:03Z,runaudit,0.2.0,Adjoint <engineering@adjoint.uk>,Apache-2.0,63243,"Ask the audit trail what AI agents did, what they were allowed, and what it cost."
+2026-12-14T08:26:27Z,robovisionkit,2.0.0,RoboVisionKit Creator <creator@robovisionkit.com>,,16568,"Enterprise Robotics Suite: Multi-threaded AI Vision, PID Tracking, Self-Healing Arduino Bridge & Inverse Kinematics."
+2026-12-14T08:27:38Z,atrium-ai,1.0.0,,MIT,72237,"The official Python SDK for the Atrium API: run agents and manage your workspace, as far as your role allows."
+2026-12-14T08:28:48Z,inboxbird,0.1.0,Selflyx,MIT,182130,"The open-source inbox assistant that lives inside your agent, on your Claude or ChatGPT plan. Triages, drafts in your tone, never sends."
+2026-12-14T08:28:54Z,xray-anything,0.4.1,,MIT,1640286,Draw repository architecture locally from source.
+2026-12-14T08:28:59Z,prodcheck,0.4.1,,MIT,194334,An offline production-readiness report card for AI apps
+2026-12-14T08:31:53Z,genomeloom,0.2.0,Rajitha Don,MIT,99536,"A gTrack-style viewer for Oxford Nanopore wf-human-variation and wf-somatic-variation outputs: copy number, SV junctions, genes and phased methylation."
+2026-12-14T08:32:23Z,kazdsm,0.0.0.post1,KazDSM,LicenseRef-Proprietary,2296,Reserved name of the KazDSM DPP Python SDK. Importing it fails; install the SDK from packages.kazdsm.kz.
+2026-12-14T08:37:43Z,btkcore,0.4.0a1,Arnaud Barré,BSD-3-Clause AND MPL-2.0 AND MIT AND BSL-1.0,10342710,Python binding for the C++ library Biomechanical ToolKit (BTK)
+2026-12-14T08:40:22Z,omnia-infer-kv,0.1.0,,MIT,738034,"omnia-infer's kv.v1 block keys and prefix index, in Rust"
+2026-12-14T08:41:42Z,phantom-gate,0.9.1,Heylel Yaka,MIT,19593,"Phantom Gate: complex delta-rule memory where forgetting is a rotation, not a decay."
+2026-12-14T08:41:59Z,transcriptapi,0.1.0,Zero Point Studio d.o.o.,MIT,131677,"Official Python client for TranscriptAPI: YouTube transcripts, search, channels, playlists and video metadata."
+2026-12-14T08:43:28Z,undogen,0.1.0,,Apache-2.0,72903,"Journaled, undoable API calls for Python agents, from plans compiled by undogen (OpenAPI undo compiler)."
+2026-12-14T08:44:08Z,tool-args,0.1.0,David Lee,Apache-2.0,31128,"Zero-dependency argument checks for AI agent tool calls: path globs, domain allow lists, number ranges, and default blocks for SSRF and path traversal."
+2026-12-14T08:44:18Z,tool-delegate,0.1.0,David Lee,Apache-2.0,24224,"Zero-dependency delegation for AI agents: an agent only gets the tools it was delegated, never more than the step before it."
+2026-12-14T08:44:26Z,agent-card-verify,0.1.0,David Lee,Apache-2.0,42201,"Zero-dependency identity pinning for MCP servers and A2A agents: TLS public key pins and Agent Card hashes, known_hosts style."
+2026-12-14T08:45:53Z,HypergraphAgent,0.1.0,mgao97 <2952806884@qq.com>,MIT,188419,"Lightweight, local-first hypergraph agent engineering skeleton: hypergraph engine + HGNN + HTTP / MCP / Agent tool layers."
+2026-12-14T08:47:22Z,wagtail-notion-sync,0.1.0,,BSD-3-Clause,177338,"Import Notion pages into Wagtail as page revisions: previews, drafts by default, and editor changes never overwritten silently."
+2026-12-14T08:47:30Z,epmf,0.1,Pierre Horgue <pierre.horgue@toulouse-inp.fr>,MIT,63941,API for porousMultiphaseFoam
+2026-12-14T08:48:00Z,openlogfire,0.1.0,,MIT,10990,Logfire-style tracing client for the self-hosted openlogfire OTLP viewer
+2026-12-14T08:48:30Z,taar,0.0.0a0,Taar AI <dev@taar.ai>,,1346,Reserved package name for Taar AI Python SDK
+2026-12-14T08:49:15Z,maioai,0.2.0,Meowqara,MIT,18288,Run MAIOA models from .maio files (MoGS - Mixture of GGUF and SafeTensor)
+2026-12-14T08:49:16Z,understand-codebase-by-running,0.3.0,yu-ken0207,Apache-2.0,93575,"Understand a Python codebase by running it step by step: checked debugger tours, runtime sequence diagrams, an interactive player, and change coverage for code review."
+2026-12-14T08:50:09Z,estudante-br,0.1.0,vstiago,MIT,928870,"Plataforma determinística, 100% offline e zero-PII (PWA + Python/CLI + MCP v2) para estudantes brasileiros."
+2026-12-14T08:50:25Z,rtrvr-habit,0.1.0,Retriever AI <founders@rtrvr.ai>,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",191227,Train agents on production traces: compile logs and human rescues into zero-judge RL sandboxes and cut token costs 20x.
+2026-12-14T08:50:39Z,claude-rotate,0.2.0,,MIT,126097,"Switch between Claude Code logins by hand or automatically, before you hit a rate limit. No dependencies."
+2026-12-14T08:52:30Z,bota-controllers,1.0.0,Raul Cruz-Oliver <support@botasys.com>,,1122724,Python binding for the Bota Controllers C++ library
+2026-12-14T08:53:46Z,text-to-speech-claim-audit,0.1.0,,MIT,18973,Offline static audit of documented synthesis claims
+2026-12-14T08:53:54Z,language-detection-claim-audit,0.1.0,,MIT,22313,Local static audit of prose promises against source operations
+2026-12-14T08:54:03Z,diarization-claim-audit,0.1.0,,MIT,18776,Offline static audit of documented diarization claims
+2026-12-14T08:54:11Z,voice-activity-detection-claim-audit,0.1.0,,MIT,19944,Offline static documentation claim auditor
+2026-12-14T08:54:48Z,ria-lint,0.5.0,Yimeng,MIT,57539,"Read-only CLI + Python API for the RIA L0 verified-anchor graph, plus a zero-dependency deterministic claim linter (10 judgments) with self-verifying mirror integrity."
+2026-12-14T08:58:19Z,kyvvu-langgraph,2.0.1,"""Kyvvu B.V."" <info@kyvvu.com>",Apache-2.0,49658,Kyvvu callback handlers for LangGraph
+2026-12-14T09:04:24Z,cadroam,0.1.0,,MIT,14429,"Convert STEP, IGES, DXF, DWG, ACIS and Inventor files to GLB, STL, OBJ or measurements with the CadRoam API"
+2026-12-14T09:05:24Z,cadroam-mcp,0.1.0,,MIT,10676,"MCP server for AI agents: convert and measure STEP, IGES, DXF, DWG and Inventor CAD files with the CadRoam API"
+2026-12-14T09:06:05Z,primepay,0.2.0,martin,MIT,15865,"Python client for the PrimePay payments API: mobile money, payment links, checkout, payouts, transfers and refunds."
+2026-12-14T09:06:23Z,iqe-bindings,26.12.14.0,,MIT,6541934,Bindings for console.redhat.com services.
+2026-12-14T09:07:20Z,opentf-plugins,0.0.0,Henix,Apache-2.0,1536,Placeholder: this name is reserved by Henix. This release contains no code.
+2026-12-14T09:11:44Z,proquern,0.0.1,,Apache-2.0,2973,ProQuern: re-analyses proteomics datasets consistently and serves the results as an interactive database. Placeholder; first release to follow.
+2026-12-14T09:12:14Z,i-hate-dashm,0.1.0,,,6390,pipe a diff and get a commit message. an ai tool written purely by a human... the irony
+2026-12-14T09:13:10Z,shutpc,0.3.2,Raj Dubey,MIT,49470,"Schedule shutdown, reboot, sleep, hibernate or keep-awake (caffeine mode) from the terminal — Linux, macOS and Windows. One command: shutpc 90m"
+2026-12-14T09:13:24Z,liuyue-db,0.1.0,,,15093,ClickHouse and PostgreSQL database utilities
+2026-12-14T09:14:59Z,dex-connector-google-cloud-storage,0.2.0,,MIT,101993,Google Cloud Storage connector for Dex Flows
+2026-12-14T09:16:27Z,dex-connector-google-contacts,0.2.0,,MIT,99869,Google Contacts connector for Dex Flows
+2026-12-14T09:16:39Z,kev-deadline-check,1.0.0,referencesource.org,MIT,27497,"Is this CVE past the federal remediation deadline CISA set for it? Reads any scanner's output, subtracts CISA's two dates to get the deadline tier from BOD 26-04, and fails the build when the date ha…"
+2026-12-14T09:16:48Z,model-retirement-dates,0.1.0,referencesource.org,CC0-1.0,60327,"When each AI model stops answering, keyed the way litellm names models (gpt-4o, azure/gpt-4o, bedrock/..., gemini/...). 400 keys, each with the vendor page and the sentence on it that states the date."
+2026-12-14T09:17:13Z,forephase-forecaster,0.1.0,,Apache-2.0,74979,Pinned probabilistic forecasting with CIProto and Chronos-3 Large
+2026-12-14T09:17:55Z,driftdiff,0.1.0,Osama Alshaikh,MIT,48535,"Point it at two versions of a dataset and see what changed: schema, nulls, distribution drift, categories."
+2026-12-14T09:18:05Z,dex-connector-google-firestore,0.1.0,,MIT,91815,Firestore connector for Dex Flows
+2026-12-14T09:18:53Z,compforge-agent-ledger,0.2.0,Agent Ledger contributors,MIT,166971,A framework-neutral event ledger for durable agent sessions
+2026-12-14T09:18:57Z,pyckpg,0.1.0,,,17289,ClickHouse and PostgreSQL connection pool and batch read/write utilities
+2026-12-14T09:21:13Z,fhrma,2.1.0,Michael Allen <michael.allen1966@gmail.com>,GPL-3.0-or-later,222211,"Fetal Heart Rate Morphological Analysis: Python port of the FHRMA MATLAB toolbox (baseline, accelerations/decelerations, false-signal detection)"
+2026-12-14T09:21:39Z,unisys,1.0.2,,,14124,"UniSys is a library made for converting units. From converting metric units to imperial units, to converting temperatures, and even converting currencies."
