@@ -8,32 +8,49 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 01:18 UTC
+## Latest list — 2026-12-14 02:21 UTC
 
-New packages created between 2026-12-14 00:19 UTC and 2026-12-14 01:18 UTC.
+New packages created between 2026-12-14 01:18 UTC and 2026-12-14 02:21 UTC.
 
-[Full CSV](data/new-packages-2026-12-14T01-18-51-617432Z.csv)
+[Full CSV](data/new-packages-2026-12-14T02-21-34-753656Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-12-14 00:19:26 | [usdt-invoice-no-kyc](https://pypi.org/project/usdt-invoice-no-kyc/) | 1.0.1 | Zeynep Turna | 9.0 kB | Accept USDT TRC-20 without KYC on the legacy Heleket-compatible build: the ?mod… |
-| 2026-12-14 00:20:59 | [heleket-payment-statuses](https://pypi.org/project/heleket-payment-statuses/) | 1.0.0 | Zeynep Turna | 9.3 kB | Payment status matrix for the Heleket invoice contract: wait, check, confirm_ch… |
-| 2026-12-14 00:27:21 | [howsure](https://pypi.org/project/howsure/) | 0.8.1 | Elan Latif <elan.k.latif@gmai… | 136.5 kB | How sure can you be about a robot test result? Honest success-rate ranges, A vs… |
-| 2026-12-14 00:30:08 | [bash-mcp](https://pypi.org/project/bash-mcp/) | 1.0.0 | Jesus Becerra | 270.7 kB | MCP server that exposes WSL bash to an AI agent as a structured tool, with a be… |
-| 2026-12-14 00:32:03 | [axonflow-mea](https://pypi.org/project/axonflow-mea/) | 2.0.7 | Liu Xiaodong | 1.6 MB | AxonFlow: Reproducible, platform-adaptable extracellular HD-MEA spike and pharm… |
-| 2026-12-14 00:32:32 | [axonflow-agent](https://pypi.org/project/axonflow-agent/) | 2.0.7 | AxonFlow Contributors | 270.0 kB | Companion AI research agent skill and guardrailed downstream playbooks for Axon… |
-| 2026-12-14 00:40:23 | [mnez](https://pypi.org/project/mnez/) | 0.1.0 | Johannes Herforth | 82.1 kB | Helpers that make MNE-Python easier to use: annotations, preprocessing, the Qt… |
-| 2026-12-14 00:44:40 | [sphinx-onefile](https://pypi.org/project/sphinx-onefile/) | 0.1.0 | m.takemi | 58.5 kB | Sphinx builder that emits one self-contained HTML file (CSS/images embedded, wo… |
-| 2026-12-14 00:46:19 | [pare-py](https://pypi.org/project/pare-py/) | 0.0.1 | Abdul-Kader Jainoodien | 8.1 kB | Deterministic, zero-config structural hygiene for Python. |
-| 2026-12-14 00:46:20 | [pare-sql](https://pypi.org/project/pare-sql/) | 0.0.1 | Abdul-Kader Jainoodien | 7.9 kB | Deterministic, zero-config structural hygiene for SQL. |
-| 2026-12-14 00:46:42 | [ocraudio.py](https://pypi.org/project/ocraudio.py/) | 0.3.1 | OCR Audio | 295.3 kB | ocraudio.py: the bot framework for OCR Audio. Commands, conversations, views, c… |
-| 2026-12-14 00:46:47 | [spariacz-envguard](https://pypi.org/project/spariacz-envguard/) | 0.1.1 | Spariacz | 11.0 kB | Zero-dependency CLI tool to validate .env files against .env.example and catch… |
-| 2026-12-14 00:54:48 | [loupemediabox](https://pypi.org/project/loupemediabox/) | 1.0.0 | BP-Kurii | 5.4 MB | A picture box for images, video and audio: zoom, pan, layers, a media player (P… |
-| 2026-12-14 00:56:21 | [srt-check](https://pypi.org/project/srt-check/) | 0.1.0 | Teo Corp | 30.7 kB | Offline validator for SRT and WebVTT subtitle files, with checks for Whisper ou… |
-| 2026-12-14 00:58:53 | [exergy-lab](https://pypi.org/project/exergy-lab/) | 0.1.0 | Christopher DiMurro <chrisdim… | 20.2 kB | One-command installer and unified CLI for the open-source Exergy Lab thermodyna… |
-| 2026-12-14 01:00:01 | [portable-geo-spike](https://pypi.org/project/portable-geo-spike/) | 0.3.3 |  | 637.1 kB | A portable Python geospatial distribution spike |
-| 2026-12-14 01:03:37 | [doxtr-prez](https://pypi.org/project/doxtr-prez/) | 0.1.0 | Jens Frey <jens.frey@coffeecr… | 305.7 kB | Embedded and standalone themed presentations for Sphinx and Doxtr with interact… |
-| 2026-12-14 01:06:44 | [mahoraga-audit](https://pypi.org/project/mahoraga-audit/) | 2.1.0 | Kaito Soeno | 2.1 MB | Measures local coding agents on your repository's own commits, graded by its te… |
-| 2026-12-14 01:11:23 | [ai-usage-bar](https://pypi.org/project/ai-usage-bar/) | 1.2.1 |  | 65.9 kB | Multi-account switching and quota checks for Claude Code, Codex and Antigravity… |
-| 2026-12-14 01:15:36 | [placesmith](https://pypi.org/project/placesmith/) | 0.1.0 | Marco Ma <marcomachoho@gmail.… | 29.6 kB | Verify and enrich local place lists with the Google Places API (New): fuzzy mat… |
-| 2026-12-14 01:16:13 | [django-gdrive](https://pypi.org/project/django-gdrive/) | 0.1.0 | edu292 | 23.5 kB | Google Drive storage backends for Django 6+, featuring direct-to-Drive streamin… |
+| 2026-12-14 01:23:32 | [expectation-isotonic](https://pypi.org/project/expectation-isotonic/) | 0.1.0a1 | James Hoctor | 44.3 kB | Data efficient post-hoc calibration |
+| 2026-12-14 01:28:16 | [depacific-tools](https://pypi.org/project/depacific-tools/) | 0.6.5 | Jesse Anderson, Alex Leith, N… | 156.2 kB | Tools for loading, processing, writing, and managing geospatial products for Di… |
+| 2026-12-14 01:30:30 | [taset](https://pypi.org/project/taset/) | 0.7.1 |  | 2.9 MB | Your agents know what you did yesterday: a local, text-only memory of your work… |
+| 2026-12-14 01:32:54 | [geneset](https://pypi.org/project/geneset/) | 1.0.0 | Yunze Liu | 24.5 MB | Read versioned gene sets for enrichment analysis |
+| 2026-12-14 01:35:32 | [cleanthatdataup](https://pypi.org/project/cleanthatdataup/) | 0.1.0 | DS2C-Group 2 | 21.5 kB | An object-oriented toolkit for cleaning, profiling and plotting data |
+| 2026-12-14 01:35:43 | [dhan-gateway-mcp](https://pypi.org/project/dhan-gateway-mcp/) | 0.2.0 | n1ftyn1k and dhan-gateway con… | 4.8 kB | MCP server for dhan-gateway: read-only DhanHQ option chains, Greeks, expiries a… |
+| 2026-12-14 01:35:48 | [mcp-trustlayer](https://pypi.org/project/mcp-trustlayer/) | 0.1.0 |  | 2.2 MB | A security gateway for AI agents that use MCP tools: a tricked agent can't send… |
+| 2026-12-14 01:37:56 | [amoeba-chat](https://pypi.org/project/amoeba-chat/) | 0.1.1 |  | 861.5 kB | A minimal, fast terminal chat client for llama-server |
+| 2026-12-14 01:38:26 | [swarmauri_vector_default](https://pypi.org/project/swarmauri_vector_default/) | 0.1.0 | Jacob Stewart | 17.9 kB | Vector implementation for Swarmauri vectors. |
+| 2026-12-14 01:40:45 | [swarmauri_similarity_cosine](https://pypi.org/project/swarmauri_similarity_cosine/) | 0.1.0 | Jacob Stewart | 22.4 kB | Cosine similarity implementation that measures the cosine of the angle between… |
+| 2026-12-14 01:42:12 | [larixy](https://pypi.org/project/larixy/) | 0.1.1 | Larixy | 116.4 kB | The official Python SDK for the Larixy API and gateway (async-first). |
+| 2026-12-14 01:42:46 | [swarmauri_norm_generallp](https://pypi.org/project/swarmauri_norm_generallp/) | 0.1.0 | Jacob Stewart | 22.3 kB | General Lp norm implementation with parameter p in (1, ∞). |
+| 2026-12-14 01:45:02 | [swarmauri_norm_sobolev](https://pypi.org/project/swarmauri_norm_sobolev/) | 0.1.0 | Jacob Stewart | 27.7 kB | Sobolev norm implementation that combines function and derivative norms. |
+| 2026-12-14 01:45:06 | [pinz](https://pypi.org/project/pinz/) | 0.2.1 | Jeremy Hong | 7.8 MB | Supply-pin (VDD-VSS) impedance models of CMOS ICs, from fixture and package to… |
+| 2026-12-14 01:47:29 | [swarmauri_loggerhandler_queue](https://pypi.org/project/swarmauri_loggerhandler_queue/) | 0.1.0 | Jacob Stewart | 19.8 kB | A logging handler that puts log records onto a queue for asynchronous processin… |
+| 2026-12-14 01:49:33 | [swarmauri_loggerhandler_rich](https://pypi.org/project/swarmauri_loggerhandler_rich/) | 0.1.0 | Jacob Stewart | 20.1 kB | A handler that uses RichHandler from the rich library to output colorized, form… |
+| 2026-12-14 01:50:15 | [antidetect-lw](https://pypi.org/project/antidetect-lw/) | 0.8.0 |  | 198.1 kB | A sync Python client for the Antidetect LW core daemon HTTP API. |
+| 2026-12-14 01:51:41 | [swarmauri_loggerhandler_rotatingfile](https://pypi.org/project/swarmauri_loggerhandler_rotatingfile/) | 0.1.0 | Jacob Stewart | 20.3 kB | A handler that rotates log files when they reach a specified size. |
+| 2026-12-14 01:51:48 | [antidetect-lw-device-catalog](https://pypi.org/project/antidetect-lw-device-catalog/) | 0.3.0 |  | 942.7 kB | Real device profiles and Chrome release facts, rendered into device configs and… |
+| 2026-12-14 01:53:46 | [swarmauri_loggerhandler_stream](https://pypi.org/project/swarmauri_loggerhandler_stream/) | 0.1.0 | Jacob Stewart | 19.8 kB | A logging handler that writes log records to a stream (such as sys.stdout or sy… |
+| 2026-12-14 01:55:58 | [swarmauri_loggerhandler_syslog](https://pypi.org/project/swarmauri_loggerhandler_syslog/) | 0.1.0 | Jacob Stewart | 20.2 kB | SysLog handler for forwarding logs to a local or remote syslog daemon. |
+| 2026-12-14 01:56:02 | [pdf-invoice-excel-mcp](https://pypi.org/project/pdf-invoice-excel-mcp/) | 0.1.0 | "Xin Liu (PulseData Labs)" <s… | 21.7 kB | Local privacy-first Python CLI, Desktop GUI & MCP Server to batch extract PDF i… |
+| 2026-12-14 01:58:14 | [swarmauri_loggerhandler_timedrotatingfile](https://pypi.org/project/swarmauri_loggerhandler_timedrotatingfile/) | 0.1.0 | Jacob Stewart | 21.2 kB | A handler that extends FileHandler to rollover log files based on time interval… |
+| 2026-12-14 02:00:56 | [swarmauri_measurement_completeness](https://pypi.org/project/swarmauri_measurement_completeness/) | 0.1.0 | Jacob Stewart | 19.8 kB | Measurement for evaluating the completeness of a dataset or collection of value… |
+| 2026-12-14 02:01:23 | [orion-ann](https://pypi.org/project/orion-ann/) | 0.1.0 |  | 11.1 MB | Python interface to Orion approximate nearest-neighbor search |
+| 2026-12-14 02:04:43 | [swarmauri_measurement_distinctiveness](https://pypi.org/project/swarmauri_measurement_distinctiveness/) | 0.1.0 | Jacob Stewart | 20.4 kB | Measurement for evaluating the distinctiveness of a dataset or collection of va… |
+| 2026-12-14 02:07:21 | [swarmauri_measurement_firstimpression](https://pypi.org/project/swarmauri_measurement_firstimpression/) | 0.1.0 | Jacob Stewart | 18.6 kB | Measurement for capturing the first impression score from a set of scores. |
+| 2026-12-14 02:11:30 | [ctxcheck](https://pypi.org/project/ctxcheck/) | 0.1.0 | onicarps | 49.6 kB | Verify that a context manifest actually resolves: declared inputs exist, refere… |
+| 2026-12-14 02:12:22 | [connectrpc-grpchealth](https://pypi.org/project/connectrpc-grpchealth/) | 0.1.0 | Anuraag Agrawal, Spencer Nels… | 30.3 kB | gRPC health checking for Connect RPC |
+| 2026-12-14 02:14:49 | [swarmauri_measurement_maximum](https://pypi.org/project/swarmauri_measurement_maximum/) | 0.1.0 | Jacob Stewart | 18.7 kB | Find the largest number in a list or pandas Series. |
+| 2026-12-14 02:15:14 | [workshop-vibes-kit](https://pypi.org/project/workshop-vibes-kit/) | 0.1.0 |  | 152.1 kB | Workshop Vibes' drop-in kit, the server adapter: a product's outbox, replies po… |
+| 2026-12-14 02:15:25 | [ivcap-genomics](https://pypi.org/project/ivcap-genomics/) | 0.1.0 | Max Ott | 49.4 kB | Pydantic models and helpers for genome- and dataset-oriented metadata on IVCAP. |
+| 2026-12-14 02:17:02 | [swarmauri_measurement_maximumlength](https://pypi.org/project/swarmauri_measurement_maximumlength/) | 0.1.0 | Jacob Stewart | 19.0 kB | Find the length of the longest string in a list or pandas Series. |
+| 2026-12-14 02:19:04 | [stoodfast](https://pypi.org/project/stoodfast/) | 0.1.0 | Mark Hallam | 16.6 MB | Stoodfast: verified science formulas in exact form, with stated accuracy. Searc… |
+| 2026-12-14 02:19:13 | [swarmauri_measurement_mean](https://pypi.org/project/swarmauri_measurement_mean/) | 0.1.0 | Jacob Stewart | 18.9 kB | A measurement that calculates the mean (average) of a list of numerical values. |
+| 2026-12-14 02:19:18 | [stoodfast-mcp](https://pypi.org/project/stoodfast-mcp/) | 0.1.0 | Mark Hallam | 13.7 kB | MCP server for the Stoodfast formula library (stdio). Run it with: uvx stoodfas… |
+| 2026-12-14 02:20:53 | [exdf-validator](https://pypi.org/project/exdf-validator/) | 1.0.0rc1 | EDT INC <ai@exergynet.org> | 54.7 kB | Standalone, independent reference parser, builder, and conformance validator fo… |
+| 2026-12-14 02:21:21 | [swarmauri_measurement_minimum](https://pypi.org/project/swarmauri_measurement_minimum/) | 0.1.0 | Jacob Stewart | 18.7 kB | Find the smallest number in a list or pandas Series. |

@@ -1,0 +1,39 @@
+created_at,package,version,author,license,size,summary
+2026-12-14T01:23:32Z,expectation-isotonic,0.1.0a1,James Hoctor,MIT,44326,Data efficient post-hoc calibration
+2026-12-14T01:28:16Z,depacific-tools,0.6.5,"Jesse Anderson, Alex Leith, Nicholas Metherall",MIT,156205,"Tools for loading, processing, writing, and managing geospatial products for Digital Earth Pacific"
+2026-12-14T01:30:30Z,taset,0.7.1,,MIT,2855205,"Your agents know what you did yesterday: a local, text-only memory of your workday"
+2026-12-14T01:32:54Z,geneset,1.0.0,Yunze Liu,"GNU General Public License ========================== _Version 3, 29 June 2007_ _Copyright © 2007 F…",24459045,Read versioned gene sets for enrichment analysis
+2026-12-14T01:35:32Z,cleanthatdataup,0.1.0,DS2C-Group 2,MIT,21538,"An object-oriented toolkit for cleaning, profiling and plotting data"
+2026-12-14T01:35:43Z,dhan-gateway-mcp,0.2.0,n1ftyn1k and dhan-gateway contributors,MIT,4764,"MCP server for dhan-gateway: read-only DhanHQ option chains, Greeks, expiries and OHLC for NIFTY, BANKNIFTY, FINNIFTY and SENSEX."
+2026-12-14T01:35:48Z,mcp-trustlayer,0.1.0,,MIT,2218285,A security gateway for AI agents that use MCP tools: a tricked agent can't send your data out.
+2026-12-14T01:37:56Z,amoeba-chat,0.1.1,,MIT,861509,"A minimal, fast terminal chat client for llama-server"
+2026-12-14T01:38:26Z,swarmauri_vector_default,0.1.0,Jacob Stewart,Apache-2.0,17875,Vector implementation for Swarmauri vectors.
+2026-12-14T01:40:45Z,swarmauri_similarity_cosine,0.1.0,Jacob Stewart,Apache-2.0,22362,Cosine similarity implementation that measures the cosine of the angle between two vectors.
+2026-12-14T01:42:12Z,larixy,0.1.1,Larixy,Apache-2.0,116390,The official Python SDK for the Larixy API and gateway (async-first).
+2026-12-14T01:42:46Z,swarmauri_norm_generallp,0.1.0,Jacob Stewart,Apache-2.0,22328,"General Lp norm implementation with parameter p in (1, ∞)."
+2026-12-14T01:45:02Z,swarmauri_norm_sobolev,0.1.0,Jacob Stewart,Apache-2.0,27739,Sobolev norm implementation that combines function and derivative norms.
+2026-12-14T01:45:06Z,pinz,0.2.1,Jeremy Hong,MIT,7755446,"Supply-pin (VDD-VSS) impedance models of CMOS ICs, from fixture and package to transistor level, with ngspice and scikit-rf"
+2026-12-14T01:47:29Z,swarmauri_loggerhandler_queue,0.1.0,Jacob Stewart,Apache-2.0,19786,A logging handler that puts log records onto a queue for asynchronous processing.
+2026-12-14T01:49:33Z,swarmauri_loggerhandler_rich,0.1.0,Jacob Stewart,Apache-2.0,20052,"A handler that uses RichHandler from the rich library to output colorized, formatted log records to the console or file."
+2026-12-14T01:50:15Z,antidetect-lw,0.8.0,,MIT,198099,A sync Python client for the Antidetect LW core daemon HTTP API.
+2026-12-14T01:51:41Z,swarmauri_loggerhandler_rotatingfile,0.1.0,Jacob Stewart,Apache-2.0,20297,A handler that rotates log files when they reach a specified size.
+2026-12-14T01:51:48Z,antidetect-lw-device-catalog,0.3.0,,,942719,"Real device profiles and Chrome release facts, rendered into device configs and browser headers."
+2026-12-14T01:53:46Z,swarmauri_loggerhandler_stream,0.1.0,Jacob Stewart,Apache-2.0,19836,A logging handler that writes log records to a stream (such as sys.stdout or sys.stderr).
+2026-12-14T01:55:58Z,swarmauri_loggerhandler_syslog,0.1.0,Jacob Stewart,Apache-2.0,20157,SysLog handler for forwarding logs to a local or remote syslog daemon.
+2026-12-14T01:56:02Z,pdf-invoice-excel-mcp,0.1.0,"""Xin Liu (PulseData Labs)"" <support@vulnpulse.asia>",MIT,21738,"Local privacy-first Python CLI, Desktop GUI & MCP Server to batch extract PDF invoices, customs forms & bank statements into styled Excel (.xlsx)."
+2026-12-14T01:58:14Z,swarmauri_loggerhandler_timedrotatingfile,0.1.0,Jacob Stewart,Apache-2.0,21193,A handler that extends FileHandler to rollover log files based on time intervals.
+2026-12-14T02:00:56Z,swarmauri_measurement_completeness,0.1.0,Jacob Stewart,Apache-2.0,19843,Measurement for evaluating the completeness of a dataset or collection of values.
+2026-12-14T02:01:23Z,orion-ann,0.1.0,,MIT,11138941,Python interface to Orion approximate nearest-neighbor search
+2026-12-14T02:04:43Z,swarmauri_measurement_distinctiveness,0.1.0,Jacob Stewart,Apache-2.0,20351,Measurement for evaluating the distinctiveness of a dataset or collection of values.
+2026-12-14T02:07:21Z,swarmauri_measurement_firstimpression,0.1.0,Jacob Stewart,Apache-2.0,18580,Measurement for capturing the first impression score from a set of scores.
+2026-12-14T02:11:30Z,ctxcheck,0.1.0,onicarps,MIT,49586,"Verify that a context manifest actually resolves: declared inputs exist, referenced sections still exist, budgets hold."
+2026-12-14T02:12:22Z,connectrpc-grpchealth,0.1.0,"Anuraag Agrawal, Spencer Nelson, Stefan VanBuren, Yasushi Itoh",Apache-2.0,30302,gRPC health checking for Connect RPC
+2026-12-14T02:14:49Z,swarmauri_measurement_maximum,0.1.0,Jacob Stewart,Apache-2.0,18696,Find the largest number in a list or pandas Series.
+2026-12-14T02:15:14Z,workshop-vibes-kit,0.1.0,,MIT,152068,"Workshop Vibes' drop-in kit, the server adapter: a product's outbox, replies poll, try link check and live channel, holding its key."
+2026-12-14T02:15:25Z,ivcap-genomics,0.1.0,Max Ott,,49422,Pydantic models and helpers for genome- and dataset-oriented metadata on IVCAP.
+2026-12-14T02:17:02Z,swarmauri_measurement_maximumlength,0.1.0,Jacob Stewart,Apache-2.0,19013,Find the length of the longest string in a list or pandas Series.
+2026-12-14T02:19:04Z,stoodfast,0.1.0,Mark Hallam,Apache-2.0,16588614,"Stoodfast: verified science formulas in exact form, with stated accuracy. Search, get, evaluate, cite; a command line and an MCP server. Works offline."
+2026-12-14T02:19:13Z,swarmauri_measurement_mean,0.1.0,Jacob Stewart,Apache-2.0,18893,A measurement that calculates the mean (average) of a list of numerical values.
+2026-12-14T02:19:18Z,stoodfast-mcp,0.1.0,Mark Hallam,Apache-2.0,13701,MCP server for the Stoodfast formula library (stdio). Run it with: uvx stoodfast-mcp
+2026-12-14T02:20:53Z,exdf-validator,1.0.0rc1,EDT INC <ai@exergynet.org>,BSD-3-Clause,54714,"Standalone, independent reference parser, builder, and conformance validator for EXDF Candidate Standard v1.0-RC1 (EXDF-001..005)."
+2026-12-14T02:21:21Z,swarmauri_measurement_minimum,0.1.0,Jacob Stewart,Apache-2.0,18692,Find the smallest number in a list or pandas Series.
