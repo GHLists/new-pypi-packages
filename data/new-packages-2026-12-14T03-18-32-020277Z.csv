@@ -1,0 +1,50 @@
+created_at,package,version,author,license,size,summary
+2026-12-14T02:23:23Z,quinjet,0.0.100,Pulkit,MIT,37055086,"A fast, live, keyboard-first Git source-control interface for the terminal"
+2026-12-14T02:23:29Z,swarmauri_measurement_minimumlength,0.1.0,Jacob Stewart,Apache-2.0,19016,Find the length of the shortest string in a list or pandas Series.
+2026-12-14T02:25:38Z,swarmauri_measurement_missingness,0.1.0,Jacob Stewart,Apache-2.0,20341,A metric that evaluates the percentage of missing values in a dataset.
+2026-12-14T02:26:16Z,abzu-evidence,0.1.0,"""Sheldon K. Salmon"" <aionsystem@outlook.com>",Apache-2.0,207670,"Evidence-first AI-assisted testing: LLM test generation, compliance gates and a sealed manifest that declares what was checked and what was bypassed (alpha)."
+2026-12-14T02:27:57Z,swarmauri_measurement_patternmatching,0.1.0,Jacob Stewart,Apache-2.0,19101,A measurement class to calculate the percentage of data points that match a given pattern in a column.
+2026-12-14T02:30:13Z,swarmauri_measurement_ratioofsums,0.1.0,Jacob Stewart,Apache-2.0,18899,A measurement class to calculate the ratio of the sum of two columns in a DataFrame.
+2026-12-14T02:31:05Z,restfulsense,1.0.0.0,Hassan Habib <hassanhabib@live.com>,LicenseRef-TSSL-1.1,28724,"One exception per HTTP status, problem details as data: the Python port of The Standard's RESTFulSense library."
+2026-12-14T02:31:58Z,llama-index-tools-suprsonic,0.1.1,Suprsonic <support@suprsonic.ai>,MIT,15568,"LlamaIndex tool spec for Suprsonic: Google search and Maps, web scraping to Markdown, cited research, work email find and verify, company enrichment, site intel, screenshots, transcription, speech an…"
+2026-12-14T02:32:37Z,swarmauri_measurement_static,0.1.0,Jacob Stewart,Apache-2.0,18281,Measurement for capturing the first impression score from a set of scores.
+2026-12-14T02:33:56Z,transppob,0.1.1,Asiifdev Digital Agency,MIT,25499,SDK Python resmi untuk TransPPOB API
+2026-12-14T02:34:59Z,swarmauri_measurement_sum,0.1.0,Jacob Stewart,Apache-2.0,18556,Sum the numbers in a list or pandas Series.
+2026-12-14T02:35:16Z,data-sweep,0.3.0,,MIT,181810,"Inspect a catalog of tabular data files, clean outliers and gaps, compare statistics across processing stages"
+2026-12-14T02:36:30Z,loom-runtime,0.0.4,Maxime SHE,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",449890,"LOOM — minimal extensible agent runtime. Weave agents into workflows: tiny core, orchestration, harness presets, MCP/Skills, visual studio. Replayable, gated, budgeted."
+2026-12-14T02:37:09Z,swarmauri_measurement_uniqueness,0.1.0,Jacob Stewart,Apache-2.0,19972,Measurement for evaluating the uniqueness of values in a dataset.
+2026-12-14T02:38:26Z,fabricsensei,1.0.0,FabricSensei contributors,MIT,1795913,FabricSensei: operate Power BI and Microsoft Fabric estates.
+2026-12-14T02:39:23Z,swarmauri_measurement_zero,0.1.0,Jacob Stewart,Apache-2.0,18350,A concrete implementation of MeasurementBase that statically represents the value 0.
+2026-12-14T02:39:28Z,valq,0.1.0,tsifrer <3967564+tsifrer@users.noreply.github.com>,MIT,28990,"Asyncio job queues and cron for Python, built on Valkey"
+2026-12-14T02:39:50Z,slicerheart-patch,0.5.0,SlicerHeart developers,MIT,3756429,"Algorithms for surgical patch and baffle planning (baffle surface generation, flattening into 2D cut patterns, relief cuts, distortion metrics, pattern export) by the SlicerHeart project"
+2026-12-14T02:40:08Z,ruozhuo,0.1.0,元极恒一 (tanbopiao),MIT,27434,"若拙 ruozhuo — 极简 agent harness：约 200 词提示 + 1 个 bash 工具 + 可自编辑 transcript，单文件纯标准库（MCP stdio）。Minimal agent harness, zero-dependency single file."
+2026-12-14T02:40:18Z,klock-id,0.1.0,Klock,Apache-2.0,32732,Typed Python SDK for Klock identity and access management
+2026-12-14T02:41:22Z,genealib,0.1.0,,,28375,A family tree viewer for GEDCOM files
+2026-12-14T02:41:44Z,swarmauri_metric_absolutevalue,0.1.0,Jacob Stewart,Apache-2.0,21877,Implementation of a metric based on absolute value difference.
+2026-12-14T02:41:59Z,albatross-marine,0.2.1,albatross contributors,MIT,70855,Transparent marine deployment endurance and resource-margin simulation
+2026-12-14T02:43:46Z,swarmauri_metric_discrete,0.1.0,Jacob Stewart,Apache-2.0,20962,Discrete metric implementation.
+2026-12-14T02:44:44Z,pipesql-rs,0.1.0,,MIT,165914095,Native Rust compiler and DataFusion query runner for Databricks SQL and GoogleSQL Pipe Syntax (|>)
+2026-12-14T02:56:50Z,elur-sdui-server,0.6.4,,Apache-2.0,40232,"Python SDUI/A2UI server SDK (SDUI_GATEWAY_VERSION 1, Crypto v2, MCP Streamable HTTP) for Elur Universal."
+2026-12-14T02:57:16Z,merlin-mlx,0.1.0,"Joseph Sandoval, Alfredo Sandoval Jr.",Apache-2.0 AND MIT,52193,Extract 3D CT features with Merlin in native MLX on Apple Silicon
+2026-12-14T02:57:31Z,pycapturehd,0.1.2,zeroinfinity2,MIT,54839,Experimental controller for Crestron CAPTURE-HD-PRO recorders: record and stream gameplay from your own computer
+2026-12-14T02:58:55Z,the-standard-agent,7.0.0.0,Hassan Habib <hassanhabib@live.com>,LicenseRef-TSSL-1.1,698372,"The Standard AI Agent Framework for Python: Agent = Orchestration(Data, Decision, Direction)."
+2026-12-14T02:59:22Z,swarmauri_metric_euclidean,0.1.0,Jacob Stewart,Apache-2.0,22715,Euclidean metric (L2 distance) implementation.
+2026-12-14T03:00:55Z,waybackpro,2.2.1,,MIT,242282,"Recover the archived tweets, photos, videos and GIFs of a Twitter/X account from the Wayback Machine, with an offline gallery."
+2026-12-14T03:01:22Z,swarmauri_metric_frobenius,0.1.0,Jacob Stewart,Apache-2.0,21560,Implementation of the Frobenius metric for matrices.
+2026-12-14T03:02:22Z,shopee-dqa-enterprise,0.0.0,sc,BSD License,2475,A small example package
+2026-12-14T03:03:33Z,swarmauri_metric_levenshtein,0.1.0,Jacob Stewart,Apache-2.0,21809,Implementation of Levenshtein distance metric.
+2026-12-14T03:04:50Z,viva-core,0.0.1,Vivarium Collective,MIT,85645,"The lean, reusable Vivarium domain + MCP connector core — shared by vivarium-workbench, viva-mcp, and other front-ends."
+2026-12-14T03:05:10Z,gestion-banco-sangucho,0.1.0,Diego Mauricio Sangucho Hipo,,7133,"Paquete en Python con POO para gestión bancaria básica (clientes, cuentas, transacciones y cajeros)."
+2026-12-14T03:05:41Z,swarmauri_metric_supremum,0.1.0,Jacob Stewart,Apache-2.0,25320,L∞-based metric measuring largest component difference.
+2026-12-14T03:07:32Z,symphony-forge-starters,1.2.62,,,752677,App starters and feature generation for Symphony Forge.
+2026-12-14T03:07:33Z,symphony-forge-ui,1.2.62,,,1056501,UI design skills for Symphony Forge.
+2026-12-14T03:07:34Z,symphony-forge-aws,1.2.62,,,24075,AWS runner setup for Symphony Forge.
+2026-12-14T03:07:55Z,swarmauri_norm_l1manhattan,0.1.0,Jacob Stewart,Apache-2.0,25180,Implementation of the L1 (Manhattan) norm.
+2026-12-14T03:10:05Z,swarmauri_norm_l2euclidean,0.1.0,Jacob Stewart,Apache-2.0,22821,Implementation of the Euclidean (L2) norm.
+2026-12-14T03:12:18Z,swarmauri_norm_linf,0.1.0,Jacob Stewart,Apache-2.0,26271,L-infinity norm implementation for real-valued functions.
+2026-12-14T03:14:26Z,swarmauri_norm_supremumcomplex,0.1.0,Jacob Stewart,Apache-2.0,22724,Supremum norm implementation for complex-valued functions.
+2026-12-14T03:15:04Z,normas-mcp,0.1.0,Guilherme Rizzo,MIT,316854,"Pergunte às suas normas em PDF: busca com citação de documento, seção e página, via CLI ou servidor MCP."
+2026-12-14T03:15:36Z,Agu-alpha,0.3.1,AGuAlpha,,36285,Overseas HTTP client for AGuAlpha Investment Platform (UK deployment)
+2026-12-14T03:16:35Z,swarmauri_pipeline_default,0.1.0,Jacob Stewart,Apache-2.0,18505,Concrete implementation of a pipeline with additional customization options.
+2026-12-14T03:16:55Z,llama-index-tools-pipeworx,0.1.0,Mojibake Inc.,MIT,8601,"LlamaIndex tool spec for Pipeworx: cited answers from live public data, plus tool discovery."
+2026-12-14T03:16:56Z,langchain-pipeworx,0.1.0,Mojibake Inc.,MIT,9382,LangChain tools for Pipeworx: ask_pipeworx (cited answers from live public data) and discover_tools.
