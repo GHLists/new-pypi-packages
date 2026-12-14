@@ -1,0 +1,47 @@
+created_at,package,version,author,license,size,summary
+2026-12-14T21:23:10Z,kinemancy,0.0.1,Kinemancy <hello@kinemancy.com>,,2997,"Reserved for the Kinemancy hand-tracking SDK (webcam hand gestures, on-device). Not usable yet."
+2026-12-14T21:26:09Z,livepeer-builder,0.3.0rc3,Mike Zupper,MIT,2398435,"Builder engine for Livepeer: discovery, paid jobs, access control, and network-cost reporting"
+2026-12-14T21:26:27Z,cumbre,0.1.1,Rene,BSD-3-Clause,107801,"Copernicus Uniform Mean Box Retrieval of Elevation – mean (and std) of the original Copernicus DEM pixels inside a box at points, on fields and on regions, plus land/ocean/lake/river fractions from t…"
+2026-12-14T21:26:47Z,ncar-finn,2.9.2,,Apache-2.0,103765,Pure-Python rewrite of the FINN preprocessor (no PostgreSQL)
+2026-12-14T21:27:13Z,konomanoasa-tree-sitter-markdown,0.1.0,,MIT,83069,Tree-sitter grammar for Markdown.
+2026-12-14T21:27:19Z,rentometer-local-mcp,0.1.0,Dima Kaleganov,MIT,391341,"Unofficial local MCP server for the Rentometer API: every documented operation, per-call credit costs and spend caps."
+2026-12-14T21:28:27Z,hypoo-ai,0.1.0,Hypoo,MIT,46236,Official Python client for the Hypoo API
+2026-12-14T21:29:12Z,iacstudio,0.1.2,Emil Benedykciuk,MIT,622906,"Desktop and command-line toolkit for searching and training Implantable Adaptive Cells (IAC, Shapley-guided IAC) in the skip connections of pretrained U-Net / nnU-Net segmentation models."
+2026-12-14T21:31:29Z,terminallm,0.13.0,Nixfeo,MIT,183609,"Agent CLI for Amazon Bedrock: work on local folders with tools, skills and memory"
+2026-12-14T21:31:30Z,taapi,1.0.0,TAAPI.IO,MIT,121808,"Official TAAPI.IO client for Python: 250+ technical indicators, bulk calls, OHLCV candles and real-time WebSocket streaming on the TAAPI.IO v2 API. Sync and async, fully typed."
+2026-12-14T21:32:57Z,mqnm,1.0.0,"Jaime Redondo-Yuste, Sophia Yi, Emanuele Berti",MIT,31263587,Which quasinormal modes a black-hole ringdown measures
+2026-12-14T21:35:25Z,fusion-runtime-core,0.1.6,Samarth Urs <hello@fusion-runtime.dev>,Apache-2.0,4091325,"The voice layer for any agent: turn taking, interruptions, echo cancellation and voice detection. Bring your own brain."
+2026-12-14T21:37:43Z,pkexshapley,0.1.0,"Majid Mohammadi, Siu Lun (Alan) Chau, Krikamol Muandet",MIT,48694,"Amortized linear-time exact Shapley values for product-kernel methods: kernel models (SVM, GP, KRR), MMD and HSIC. Code for the NeurIPS 2026 paper."
+2026-12-14T21:38:16Z,kodser-mode-ticketing,0.1.0,,,39641,"Kodser pipeline mode that turns plans and briefs into publish-ready Jira, GitHub Issues, or webhook tickets"
+2026-12-14T21:38:56Z,argentive-ring,0.3.0,ring contributors,Apache-2.0,337810,Let any AI agent call your phone over VoIP and message you (daemon + CLI)
+2026-12-14T21:39:23Z,kodser-mode-code-review,0.1.0,,,224518,"Kodser pipeline mode for multi-pass security (including Joern), data-model impact, and code review on local git diffs or GitHub PRs"
+2026-12-14T21:40:02Z,fastpluggy-ups-monitor,0.0.0,FastPluggy Team,MIT,3429,Placeholder to reserve this name — not the real package.
+2026-12-14T21:40:14Z,fastpluggy-financial-dashboard,0.0.0,FastPluggy Team,MIT,3538,Placeholder to reserve this name — not the real package.
+2026-12-14T21:41:53Z,musym,0.2.0rc1,"Tensordyne, Inc.",Apache-2.0 AND BSD-3-Clause AND MIT,1844915,Symbolic integer expressions with reasoning under explicit facts
+2026-12-14T21:41:55Z,proxmox-mcp-0x9,1.0.0,mrdelayer,Apache-2.0,424992,A secure-by-default Model Context Protocol (MCP) server for the Proxmox VE API
+2026-12-14T21:46:06Z,address-labels,0.1.0,Rick Porter,,38485,Create address labels from a spreadsheet
+2026-12-14T21:48:05Z,beatwright-engine,1.0.0,,MIT,2942912,Native renderer for Beatwright
+2026-12-14T21:49:09Z,beatwright,1.0.0,,MIT,1311540,Write music-synchronized visuals in Python
+2026-12-14T21:49:18Z,orquesta-mesh,0.1.0,Orquesta,MIT,2586202,"Mesh as code for coding agents: who may ask whom, and the state and git diffs that travel between Claude Code, Codex, Gemini CLI and your own agents."
+2026-12-14T21:49:42Z,dau-finance,0.0.0,the dau-finance authors <dev@dau.dev>,Apache-2.0,6752,"Financial workloads for dau: TAQ analytics, spreads and NBBO"
+2026-12-14T21:50:38Z,dau-benchmarks,0.0.0,the dau-benchmarks authors <dev@dau.dev>,Apache-2.0,7136,Benchmarks for dau against the best CPU forms
+2026-12-14T21:50:53Z,factflexi,1.0.1,"Amante Soft, Lda",MIT,12186,Python client for the Fact Flexi Connect AGT e-invoicing gateway
+2026-12-14T21:55:16Z,soundtouch-watchdog,0.2.0,bitranox <bitranox@gmail.com>,MIT,1912741,"Watches Bose SoundTouch speakers on a self-hosted AfterTouch service and alerts when presets, stations, clocks or the migration break"
+2026-12-14T21:56:07Z,forkops-core,1.0.0,,Apache-2.0,2593700,"Open-source, agent-first GTM operational engine and official RevOps package suite"
+2026-12-14T21:56:33Z,pyelmag,0.2.0,Manuel Meyer,BSD-3-Clause AND CC-BY-NC-3.0,33435713,"Python interface to ELMAG 3.03, a Monte Carlo code for electromagnetic cascades in the intergalactic medium"
+2026-12-14T21:56:51Z,mydatahelps,0.1.0,CareEvolution,MIT,56186,Query MyDataHelps export data from notebooks and scripts
+2026-12-14T21:59:16Z,ottie,0.1.0a1,,Apache-2.0,75766,"Ottie Python SDK: durable RPA bots for web, desktop and APIs, written and maintained by your coding agent; an open-source, code-first alternative to UiPath"
+2026-12-14T21:59:16Z,ottie-plugin,0.1.0a1,,Apache-2.0,11660,Helper SDK for writing Ottie stdio plugins in Python
+2026-12-14T22:01:00Z,volviewer,0.1.1,,MIT,45925,Interactive 3D volume viewing widgets for Python notebooks
+2026-12-14T22:02:55Z,mypy-boto3-context,1.45.0,Vlad Emelianov <vlad.emelianov.nz@gmail.com>,MIT,86108,Type annotations for boto3 Context 1.45.0 service generated with mypy-boto3-builder 8.12.0
+2026-12-14T22:03:00Z,mypy-boto3-credentialbroker,1.45.0,Vlad Emelianov <vlad.emelianov.nz@gmail.com>,MIT,35250,Type annotations for boto3 CredentialBroker 1.45.0 service generated with mypy-boto3-builder 8.12.0
+2026-12-14T22:03:00Z,mypy-boto3-credentialbroker-control,1.45.0,Vlad Emelianov <vlad.emelianov.nz@gmail.com>,MIT,51933,Type annotations for boto3 CredentialBrokerControl 1.45.0 service generated with mypy-boto3-builder 8.12.0
+2026-12-14T22:06:04Z,aztext,1.0.0,AzText contributors,MIT,119616,"Lightweight, dependency-free text preprocessing for Arabic, English and mixed-language text."
+2026-12-14T22:06:30Z,reachability-triage,1.0.0,,Apache-2.0,227635,Checks whether a Python app's code reaches the function that a dependency advisory's fix changed.
+2026-12-14T22:07:25Z,mypy-boto3-payments,1.45.0,Vlad Emelianov <vlad.emelianov.nz@gmail.com>,MIT,44726,Type annotations for boto3 Payments 1.45.0 service generated with mypy-boto3-builder 8.12.0
+2026-12-14T22:07:53Z,kr-housing-data,0.1.0,kr-housing-data contributors,MIT,107587,"Korean public housing data client: Applyhome (청약홈) subscriptions, LH notices, Onbid (온비드) public auctions"
+2026-12-14T22:08:52Z,xl-lang,1.2.0,bahira,MIT,155238,"XL (Xeno-AI Language): a statically shaped, AI-native language that compiles to C99"
+2026-12-14T22:09:19Z,flask-utils-cli,0.1.0,Nuraen Awwal,MIT,15665,A Django-style startapp command for Flask projects
+2026-12-14T22:10:38Z,geoai-rs,0.2.0,Qiusheng Wu <giswqs@gmail.com>,MIT,89897472,Pure-Rust GeoAI inference (Segment Anything with Candle and terrio) with zero PyTorch or GDAL dependencies
+2026-12-14T22:13:36Z,slate-studio,0.2.0,,Apache-2.0,4159167,"Visual storytelling for systems and products: design pages from primitives, get an editable draw.io deck plus SVG and PNG, with official AWS icons."
+2026-12-14T22:18:30Z,resiliocheck-mcp,1.0.0,ResilioCheck AI,MIT,7869,"Official Model Context Protocol (MCP) server for ResilioCheck AI — scan GitHub repos, live HTTPS apps (Replit/Lovable/Vercel), and raw workspace code for OWASP vulnerabilities, secrets, and CVEs."
