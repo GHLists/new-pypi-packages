@@ -1,0 +1,50 @@
+created_at,package,version,author,license,size,summary
+2026-12-14T19:19:15Z,marchqueue,0.1.0,marchqueue contributors,GPL-2.0-only,33946,Unbounded FIFO multi-process/thread task queue with automatic retries.
+2026-12-14T19:19:31Z,addle,0.6.5,Paula Gearon,Apache-2.0,246076,"A DLe (Description Logic, Extended) parser and writer for Owlready2"
+2026-12-14T19:21:13Z,wmaudit,0.1.0,,MIT AND BSD-3-Clause AND BSD-2-Clause,6940492,"Audit goal-reaching benchmarks for world models: chance, memorisation, ceiling, overlap and noise"
+2026-12-14T19:21:50Z,mcpbudget-cli,0.1.0,,MIT,274079,"Reproducible, correctness-aware context consumption regression testing for MCP servers"
+2026-12-14T19:21:58Z,mifsut-scan,3.0.0,MIFSUT <hola@mifsut.com>,MIT,70664,"SBOM (CycloneDX), known vulnerabilities and CRA evidence for ESP32 firmware: PlatformIO/Arduino and ESP-IDF"
+2026-12-14T19:22:26Z,beem-energy,2026.12.14,CharlesP44,MIT,58207,Async Python client for the Beem Energy API
+2026-12-14T19:22:29Z,offdock,2.2.3,D.Shapovalov,MIT,154933,"Universal Docker offline cache, build and Trivy scan CLI"
+2026-12-14T19:24:27Z,evalops-python,0.1.0,,Apache-2.0,66654,"Python SDK and CLI for tracing, evidence, and evaluations in EvalOps Studio"
+2026-12-14T19:25:14Z,pyrocprof,0.1.0,mechagdynia,MIT,58578,"Lightweight, zero-dependency Python wrapper around the rocprofv3 CLI (ROCm rocprofiler-sdk)"
+2026-12-14T19:25:20Z,bookofcode,0.1.7,Asamoah Yaw,MIT,169277,"Read any codebase as a book: pseudocode by feature, with an advisory engineering grade for each piece."
+2026-12-14T19:25:57Z,ferretapi,0.1.0,Dachswald Ltd <support@ferretapi.dev>,"MIT License Copyright (c) 2026 Dachswald Ltd (FerretAPI) Permission is hereby granted, free of char…",10184,Official Python SDK & CLI for FerretAPI — Serper-compatible web search and clean Markdown fetch with hard daily spend caps and non-expiring credits.
+2026-12-14T19:26:32Z,opencode-nanobrowser-proxy,1.2.1,laar19,AGPL-3.0-only,95357,Local OpenAI-compatible proxy bridging Nanobrowser with OpenCode Go
+2026-12-14T19:29:07Z,ionex-reader,0.3.1,Bhuvnesh Brawar <bbrawar@gmail.com>,MIT,55088,"Read, process, and visualise IONEX ionospheric TEC maps as xarray Datasets"
+2026-12-14T19:35:05Z,blackwork,0.0.0a0,Frontmatter <innovative.fowler@mask.pro.fmtr.dev>,,915,Coming soon
+2026-12-14T19:37:38Z,repomedic-local,0.2.0,,MIT,24297,A local-first repository health checker
+2026-12-14T19:38:13Z,tradeflags,0.1.0,AINFER Limited,MIT,10364,"Client for the TradeFlags API — HK/US market data, breadth, volatility and accumulator pricing."
+2026-12-14T19:38:14Z,voltensor,0.1.0,AINFER Limited,MIT,10915,Client for the VOLτENSOR API — HK volatility surfaces and audited OTC pricing.
+2026-12-14T19:40:48Z,caudal,0.2.0,,Apache-2.0,34347,"Attention memory for AI agents: tells an agent what matters right now. Runs in-process on SQLite, or against a Caudal server."
+2026-12-14T19:40:51Z,odoo-addon-l10n-br-purchase-dfe,18.0.1.0.0.3,"Escodoo, Odoo Community Association (OCA)",AGPL-3,62564,Generate a draft purchase order from an inbox fiscal document
+2026-12-14T19:43:24Z,safeclone,0.1.0,VRP2206,MIT,132039,Clone and test untrusted git repositories in an isolated sandbox before they touch your machine.
+2026-12-14T19:47:57Z,sendeo,0.1.0,Sendeo,MIT,95254,"Client Python officiel de l'API Sendeo (emails transactionnels, contacts, campagnes, webhooks)."
+2026-12-14T19:48:27Z,codetenet,0.1.0,,Apache-2.0,122060,"Check a change against your company's coding rules, with regex and AI, and suggest fixes."
+2026-12-14T19:49:15Z,AS511-EL,0.1.1,,LGPL-2.1-or-later,36305,Py library for AS511: Python client for the Siemens S5 (S5-100U) programming-port protocol
+2026-12-14T19:50:40Z,bear-sdk,0.1.0,Bear,MIT,19548,Python client for the Bear API
+2026-12-14T19:50:51Z,astli-fmt,0.1.0,,MIT OR Apache-2.0,18639072,Standalone Astli formatter with support for nested comment regions
+2026-12-14T19:52:35Z,pii-cloak-sdk,0.1.0,Authentic Profile Engineering <security@authenticprofile.com>,Apache-2.0,101755,"Zero-egress, production-grade hybrid PII & NER masking library and FastAPI microservice with declarative policies, encrypted vaults, and chunk-safe streaming detokenization."
+2026-12-14T19:52:42Z,squawker-nostr-relay,1.13.1,Tyler Hess,BSD 3-Clause License,157843,Nostr relay with Squawker (Ravencoin/IPFS) storage options
+2026-12-14T19:54:42Z,audio-diff-lcs,0.1.0,Adam Wang,MIT,49539,"Diff audio files: mel-spectrogram + LCS for clips, fingerprint anchors for hour-long recordings, Audacity labels."
+2026-12-14T19:59:28Z,platos-key-for-humans,0.9.0,Stephen Genusa,MIT,490366,"Zero-fine-tuning cross-model alignment, entity-memory sidecars, and bias-free SwiGLU FWSP for local LLMs"
+2026-12-14T20:06:58Z,codeartifact-autoupdate,0.0.0,,,1287,Name reserved by KoBold Metals. Not the real package: install from the KoBold CodeArtifact index.
+2026-12-14T20:06:59Z,compute-registry-client,0.0.0,,,1290,Name reserved by KoBold Metals. Not the real package: install from the KoBold CodeArtifact index.
+2026-12-14T20:07:01Z,compute-registry,0.0.0,,,1229,Name reserved by KoBold Metals. Not the real package: install from the KoBold CodeArtifact index.
+2026-12-14T20:07:01Z,lambda-modal,0.1.0,,,8664,Lightweight Python client package exposing λ() to run tasks on a deployed Modal Sandbox.
+2026-12-14T20:07:16Z,get-db-auth,0.0.0,,,2198,Name reserved by KoBold Metals. Not the real package: install from the KoBold CodeArtifact index.
+2026-12-14T20:09:37Z,iceberg-schema-evolution,0.1.0,,Apache-2.0,293076,Schema evolution CLI tool for Apache Iceberg.
+2026-12-14T20:09:51Z,rustchem,0.1.0,Črtomir Podlipnik,(MIT OR Apache-2.0) AND LicenseRef-nmrshiftdb2-Database-License,67149468,"Cheminformatics in Rust, checked against RDKit at every step"
+2026-12-14T20:09:53Z,tape-drive,0.1.0,,Apache-2.0,1347925,"Embedded temporal memory, agent replay and optional visual evidence"
+2026-12-14T20:10:05Z,crossagent-sdk,0.1.0,Tanmay Sangam <sangam.d@northeastern.edu>,MIT,10422,ENGRAM — formally verified AI memory with machine-proved security guarantees against capability elevation
+2026-12-14T20:11:03Z,explaintrace,0.1.0,,,6852,100% offline Python crash translator with live variable inspection
+2026-12-14T20:13:48Z,kanegraffiti-termux-toolkit,1.0.0a1,,MIT,105370,Termux-first command-line utilities for Android developers
+2026-12-14T20:16:39Z,euromail-sdk,0.1.0,Arcaniz LLC,MIT,11633,"Official EuroMail.net Python SDK for transactional email, templates, webhooks and Inbox access"
+2026-12-14T20:17:04Z,mories-lite,0.5.0,,Apache-2.0,284240,Zero-Docker Certified Bi-Temporal Memory System of Record for Long-Horizon AI Agents (SQLite WAL + Anti-Pink-Elephant + Conformal Grounding + 0-Token Pull Hooks)
+2026-12-14T20:19:18Z,pysad-cpp,0.3.0,Keshav Singh,MIT,3420614,Hardware-aware C++20/23 streaming anomaly detection core with transparent PySAD Python bindings
+2026-12-14T20:19:44Z,annotation-qc-toolkit,2.0.0,,"MIT License Copyright (c) 2026 Kiran Surwase Permission is hereby granted, free of charge, to any p…",14959,"Bounding-box quality checks and conversion for COCO, YOLO, CVAT and VOC"
+2026-12-14T20:21:35Z,rag-composer,0.1.0,The rag-composer contributors,"MIT License Copyright (c) 2026 The rag-composer contributors Permission is hereby granted, free of…",333909,"Composable, measured, enterprise-grade RAG primitives, guardrails, evaluation, and Google Cloud clients."
+2026-12-14T20:21:59Z,EvoOptiML,0.1.0,,MIT,28821,Multi-objective feature and model selection using NSGA-II
+2026-12-14T20:22:20Z,birta,0.0.1,Torsten Geirsson,GPL-3.0-or-later,28338,First-principles spatial dispersion and multipolar optical response (in preparation)
+2026-12-14T20:22:38Z,sci-cove,0.1.0a1,Max Hawkins,Apache-2.0,92923,Verifiable authorship and timestamping for research files.
+2026-12-14T20:22:40Z,branchdb,0.0.1,BranchDB <support@branchdb.io>,MIT,1882,BranchDB. Placeholder; real code comes later.
