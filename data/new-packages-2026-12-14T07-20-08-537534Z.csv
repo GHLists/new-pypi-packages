@@ -1,0 +1,30 @@
+created_at,package,version,author,license,size,summary
+2026-12-14T06:22:11Z,pyoutreach,0.1.0,,Apache-2.0,45033880,"Self-hosted customer journey orchestration on Postgres: journeys, email studio, push and consent, with a Python client"
+2026-12-14T06:22:21Z,sprintzero,0.1.0,SprintZero,MIT,96114,Open-source LLM router: sends each request to the cheapest model that can answer it. OpenAI-compatible.
+2026-12-14T06:22:39Z,acps-climate-detective,1.0.0,ACPs Climate Detective Team,MIT,57468,面向地理教育、农业气候区划与旅行适宜性评估的 ACPs 多智能体气候推理引擎。Data Parser 提取逐月温湿指标，Type Matcher 依‘以温定带、以水定型’执行可审计判读，Cause Analyzer 联动纬度、海陆、大气环流、地形与洋流解释成因。通过 ADP 技能发现与 AIP 任务协议串联结构化证据，为课堂训练、区划初筛和出行研究提供可复现的气候类型推断报告。
+2026-12-14T06:23:55Z,acps-ocean-atmosphere,1.0.0,ACPs Ocean Atmosphere Lab <team@acps-ocean-atmosphere.dev>,MIT,97968,"ACPs-native multi-agent ocean-atmosphere studio: a Wind Belt Agent resolves pressure belts and prevailing winds by latitude, a Current Flow Agent derives gyre rotation, warm/cold boundary currents an…"
+2026-12-14T06:24:05Z,watchscan,0.0.1,Watchfloor,MIT,2655,Watchscan: open-source AI agent exposure scanner by Watchfloor. Early release; full scanner coming soon.
+2026-12-14T06:24:11Z,leetcode-coach-mcp,0.2.0,mumingcgy,MIT,91173,"Bilingual LeetCode review, spaced repetition, company sprint planning, and Agent interview KB bridging over MCP"
+2026-12-14T06:25:16Z,metacrud,0.1.0a1,John A. McCloud,Apache-2.0,834875,Embed metadata inside files that survives transfer
+2026-12-14T06:29:40Z,ringosec,0.0.0,,,1633,Reserved for Ringo Security (ringosec.com)
+2026-12-14T06:30:29Z,lukowski-project-memory,0.1.0,Chris (rogchris),Apache-2.0,97199,Persistent context. Controlled access.
+2026-12-14T06:31:04Z,methods-lint,0.1.0a1,harika9595,MIT,75306,Offline linter for the methods section of biomedical manuscripts
+2026-12-14T06:36:23Z,hyperbox-gbdt,0.1.0,,MIT,5142919,Pure-Rust CPU gradient-boosted decision trees with zero-HPO auto-ensembling
+2026-12-14T06:37:14Z,doccase,1.1.0,,"MIT License Copyright (c) 2026 yangeddo-cpu Permission is hereby granted, free of charge, to any pe…",26394,Offline Markdown path checker with case repairs and bilingual outline reports
+2026-12-14T06:45:36Z,edgecem,0.1.0,John Hodge,MIT,1143753,"Method of moments and physical optics for finite arrays, metasurfaces, radomes and installed antennas"
+2026-12-14T06:50:15Z,swarmauri_embedding_voyage,0.1.0,Jacob Stewart,Apache-2.0,20276,Voyage Embedding implementation for Swarmauri embeddings.
+2026-12-14T06:52:24Z,swarmauri_innerproduct_sobolevh1,0.1.0,Jacob Stewart,Apache-2.0,27539,Implementation of the H1 Sobolev space inner product.
+2026-12-14T06:54:23Z,swarmauri_innerproduct_traceformweighted,0.1.0,Jacob Stewart,Apache-2.0,26340,Matrix-based inner product where trace is modulated by an external weight matrix.
+2026-12-14T06:54:35Z,wi5000,0.0.0,,,60754,Control KEYENCE WI-5000 instruments and collect inspection results and images.
+2026-12-14T06:56:27Z,swarmauri_metric_lp,0.1.0,Jacob Stewart,Apache-2.0,22878,Lp metric implementation for measuring distances between points.
+2026-12-14T06:58:26Z,swarmauri_metric_sobolev,0.1.0,Jacob Stewart,Apache-2.0,26155,A metric derived from the Sobolev norm.
+2026-12-14T07:00:45Z,swarmauri_vectorstore_local_tfidf,0.1.0,Jacob Stewart,Apache-2.0,19459,Tfidf Vector Store implementation for Swarmauri vector stores.
+2026-12-14T07:02:24Z,patchlens-cv,1.0.0,Ramamoorthy Ayarbadi,MIT,18254,"A lightweight Python library for image patch extraction, processing, and reconstruction."
+2026-12-14T07:04:25Z,fgntorch,0.1.0a1,Namash Aggarwal,Apache-2.0,99983,Generative probabilistic prediction for PyTorch and scikit-learn: Functional Generative Networks (FGN) beyond weather.
+2026-12-14T07:06:10Z,equicast,0.1.0,coldsofttech,Apache-2.0,58356794,"Core library for equiCast, market data and forecasting tools for equities: user accounts, investment accounts, pies, holdings, transactions, imports, valuation and market search, stored on your compu…"
+2026-12-14T07:07:57Z,pargo,0.1.0,"Anders Ohma <anoh@norceresearch.no>, Miles Granger <mgra@norceresearch.no>",MIT,58530,Lightweight Python library for creating Argo Workflows
+2026-12-14T07:09:31Z,envsentinel-cli,0.1.0,Tacir <maskelifedaipusu@gmail.com>,MIT,7928,Lightweight CLI tool to validate .env files and scan codebases for leaked secrets.
+2026-12-14T07:09:45Z,figlab-gpio,0.1.0,"Fig STEM, Inc.",MIT,126528,"RPi.GPIO-style GPIO for Raspberry Pi and Orange Pi boards, with the same pin numbers on every board"
+2026-12-14T07:10:04Z,auryn-lean,1.0.0,,MIT,76697,"Lean 4 language plugin for Auryn: a fast line scanner (no grammar, no toolchain) extracting each declaration -- theorems, definitions, instances, structures, classes and inductives -- with its namesp…"
+2026-12-14T07:11:24Z,awhbitahl,0.1.0,Josh Bailey <josh@overlyspecific.com>,Apache-2.0,12632974,"Orbits and certificates of repeatedly called 6502/6510 routines: memoised orbits, components, segments, run facts and their verification over the jennings core."
+2026-12-14T07:13:11Z,mergemill,0.4.0,,Apache-2.0,245717,"Self-hosted software factory and model-agnostic agent harness: GitHub issues -> reviewed pull requests, with any LLM and hard spend caps."

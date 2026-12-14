@@ -1,20 +1,27 @@
 {
   "list": {
-    "count": 52,
-    "from": "2026-12-14T05:20:06.774047Z",
-    "path": "data/new-packages-2026-12-14T06-21-23-27858Z.csv",
-    "to": "2026-12-14T06:21:23.27858Z"
+    "count": 29,
+    "from": "2026-12-14T06:21:23.27858Z",
+    "path": "data/new-packages-2026-12-14T07-20-08-537534Z.csv",
+    "to": "2026-12-14T07:20:08.537534Z"
   },
   "pending": [
     {
       "attempts": 1,
+      "created_at": "2026-12-14T07:06:05Z",
+      "package": "Gurux.Common.Python",
+      "since": "2026-12-14T06:21:23.27858Z",
+      "version": null
+    },
+    {
+      "attempts": 2,
       "created_at": "2026-12-14T05:54:48Z",
       "package": "lombokdownload",
       "since": "2026-12-14T05:20:06.774047Z",
       "version": null
     }
   ],
-  "serial": 45070071,
+  "serial": 45072340,
   "source_truncated": false,
-  "window": "2026-12-14T06:21:23.27858Z"
+  "window": "2026-12-14T07:20:08.537534Z"
 }
