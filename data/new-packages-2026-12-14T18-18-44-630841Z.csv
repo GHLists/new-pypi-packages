@@ -1,0 +1,51 @@
+created_at,package,version,author,license,size,summary
+2026-12-14T17:21:33Z,specwatcher,0.1.0,SpecWatcher <hello@specwatcher.com>,MIT,52108,"See where your API's real traffic stops matching its OpenAPI spec. FastAPI, Starlette, Flask, Django and any ASGI or WSGI app."
+2026-12-14T17:24:12Z,alibabacloud-workorder20210510,1.0.0,Alibaba Cloud SDK,Apache License 2.0,35872,Alibaba Cloud Workorder (20210510) SDK Library for Python
+2026-12-14T17:25:17Z,ora-dploader,0.1.0,,,138847,BigQuery Arrow to Oracle Parallel Direct Path loader
+2026-12-14T17:27:41Z,pybossy,0.1.1,Prithvi Kalkunte,MIT,226436,"Python Battery Optimization, Sizing, and Synthetic Data Generation: plan a utility-scale battery for a specific energy market."
+2026-12-14T17:31:19Z,onemail,0.2.0,Xiaoguang Wang,MIT,98941,"A lightweight, local-first Outlook / Microsoft 365 mail client with instant Gmail-style search."
+2026-12-14T17:34:23Z,phylaxus-permit-verify,1.0.0,,MIT,29823,Offline verifier for Phylaxus synthesis permits
+2026-12-14T17:34:29Z,jdxi-alchemist,1.2.0,Emanuele Merlo,MIT License Copyright (c) 2025 Mark Brooks (JDXI-Editor) Copyright (c) 2025-2026 Emanuele Merlo (JD…,11011445,"JD-Xi Alchemist: visual sound design, editing and librarian for the Roland JD-Xi synthesizer (based on JDXI-Editor by Mark Brooks)"
+2026-12-14T17:34:36Z,phylaxus-audit-verify,1.0.0,,MIT,66551,Offline verifier for Phylaxus audit ledgers and export bundles
+2026-12-14T17:34:58Z,phylaxus-receipt-spec,1.0.0,,MIT,31897,JSON Schema and validator for Phylaxus screening receipts
+2026-12-14T17:37:25Z,pqcobs,0.1.0,David Jullien,MIT,95962,"Detects the cryptography of a Rust crate and produces its CycloneDX CBOM, with post-quantum readiness classification."
+2026-12-14T17:37:39Z,sensorprep,0.1.0,,,24108,Interactive human-in-the-loop preprocessor for multimodal time-series and sensor datasets.
+2026-12-14T17:38:24Z,open-integration-toolkit,0.3.0,Christopher Peters,MIT,29294,Transactional consent event processing for integration workflows
+2026-12-14T17:38:27Z,bvixtec-api-gateway-python-sdk,0.1.2,Filipe Coelho <filipe@fmconsult.com.br>,"MIT License Copyright (c) 2026 FMConsult Permission is hereby granted, free of charge, to any perso…",22081,Cliente HTTP do API Gateway Sensedia da BVIX (escrita STAR)
+2026-12-14T17:39:34Z,proofprotocol,0.0.1,Craig Thomas Ellrod,Apache-2.0,14629,Single control command for Proof Protocol components: proof of efficacy for security controls and AI agents.
+2026-12-14T17:40:24Z,maro-api,1.0.0,MARO Coffee Engineering GmbH,MIT,37341,Async client for the local REST API of MARO espresso machines
+2026-12-14T17:43:27Z,lme4py,1.0.0,Pau Soler Valadés,GPL-2.0-or-later,13376908,"Standalone Python port of a subset of R's lme4 (linear mixed models), bit-for-bit with R"
+2026-12-14T17:45:49Z,trapezium-sandbox,0.1.0a1,Sarthak Bharadwaj,Apache-2.0,123778964,"Open-source sandbox library that runs AI-generated code inside your app: files, a shell, Python and JavaScript with real packages. No VMs, containers or hosted services."
+2026-12-14T17:46:29Z,shapez,0.1,Wesley,,2963,Shpapes for turtle and other uses
+2026-12-14T17:46:30Z,worldwerks,0.0.1,,MIT OR Apache-2.0,10994,WorldWerks: an open-source multi-paradigm simulation studio. Name reserved; Python bindings coming.
+2026-12-14T17:46:31Z,proofdaemon,0.0.1,Craig Thomas Ellrod,Apache-2.0,12763,Guard daemon that watches an AI agent under test and gates its actions with recorded proof.
+2026-12-14T17:46:36Z,proofcontroller,0.0.1,Craig Thomas Ellrod,Apache-2.0,12831,"Orchestrates proof arenas and proof runs, and collects proof of efficacy for security controls."
+2026-12-14T17:46:41Z,proofcorpus,0.0.1,Craig Thomas Ellrod,Apache-2.0,12725,Curated corpus of attack plays (MITRE ATT&CK and ATLAS) that drive proof runs.
+2026-12-14T17:48:36Z,llama-index-tools-tinyfish,0.1.0,TinyFish <support@tinyfish.io>,MIT,16346,"LlamaIndex tools for TinyFish: web search, page fetching, and a web agent that acts on sites."
+2026-12-14T17:48:39Z,OpenFisca-Data-Manager,7.0.0,OpenFisca Team <contact@openfisca.fr>,AGPL-3.0-or-later,228602,Survey and administrative data management tools for OpenFisca
+2026-12-14T17:49:07Z,isytntax-pipeline,0.1.1,sigirika,LicenseRef-Proprietary,72724,"iSyntax tissue mask, QC sampling, and UNI2-H feature extraction pipeline"
+2026-12-14T17:49:16Z,eztuf,0.0.1,"Neuraaak, Dennis (original tufup author)",MIT,84078,"Automated application updates built on python-tuf. Fork of tufup, updated for recent python-tuf releases."
+2026-12-14T17:49:57Z,mayinsa,0.1.0,bomsn,FSL-1.1-ALv2,1967201,"Push-first, deterministic memory service for AI agents (MCP + HTTP + CLI over one core)"
+2026-12-14T17:50:23Z,OpenFisca-Policy,7.0.0,OpenFisca Team <contact@openfisca.fr>,AGPL-3.0-or-later,414404,Policy-oriented survey simulation helpers for OpenFisca
+2026-12-14T17:53:54Z,oim-render,0.2.3,Xue Studios LLC,Apache-2.0,8378472,"Pure-native CPU renderer for signed, multilingual .oim.png interactive images (RGBA8, PNG, Pillow, NumPy) — zero WebView, zero browser."
+2026-12-14T17:54:09Z,pydantic-ai-tinyfish,0.1.0,TinyFish <support@tinyfish.io>,MIT,22595,"Pydantic AI capability for TinyFish: web search, page fetching, and a web agent that acts on sites."
+2026-12-14T17:54:40Z,rstack-claim,2.6.1,"Mohammad Pasha, Mohammed Ali Shaik","MIT License Copyright (c) 2026 Mohammad Pasha and Mohammed Ali Shaik Permission is hereby granted,…",65715,Pre-registered statistical gate for defensible LLM and prompt pairwise win-rate claims
+2026-12-14T17:55:46Z,griip-config-app,0.0.1.dev32373,VentionCo,Proprietary,557056,"GRIIP Config: the cell setup UI and its MachineMotion routes, run on the MachineMotion as a MachineCode app."
+2026-12-14T17:57:44Z,experiment-tracker-sdk,0.1.0,,,26334,Python client for the Experiment ML tracking platform
+2026-12-14T17:58:28Z,ChatTutorial,0.0.2,ChatArch <rex@chatarch.org>,MIT,17818,Organize original written and video tutorials by topic with Markdown and a Python CLI.
+2026-12-14T17:58:32Z,plotham,0.1.0,Plotham <dev@plotham.com>,MIT,33705,Python library for the Plotham API: PDFs with charts from HTML templates and JSON data
+2026-12-14T17:59:12Z,autessa-cdk,0.1.0,"Autessa, Inc.",Apache-2.0,882882,"The Autessa CDK: define tables, tools, agents, apps, phone numbers and permissions in Python, test them locally, then deploy them to one or many tenants."
+2026-12-14T17:59:41Z,langchain-autessa,0.1.0,"Autessa, Inc.",Apache-2.0,116713,"Autessa for LangChain and LangGraph: firewall middleware, a table and Drive retriever, Autessa agent tools, your deployed agents, Agent Cards payment tools, synthetic data and evaluations."
+2026-12-14T18:00:09Z,autessa-litellm-guardrail,0.1.0,"Autessa, Inc.",Apache-2.0,67148,Use the Autessa AI Application Firewall as a LiteLLM guardrail (Generic Guardrail API).
+2026-12-14T18:00:37Z,livekit-plugins-autessa,0.1.0,"Autessa, Inc.",Apache-2.0,96363,"Autessa plugin for LiveKit Agents: check conversations with the AI Application Firewall and redact recordings with SecurePass, grade finished calls with Evals, and let your agent ask to pay with Agen…"
+2026-12-14T18:02:44Z,bindkit-django,0.1.0,,,9273,"Django middleware, template tag and signed user tokens for the BindKit messenger"
+2026-12-14T18:04:06Z,wagtail-mux,0.1.0,Tom Dyson,BSD-3-Clause,128734,Upload videos to Mux from the Wagtail admin and use them in Wagtail pages
+2026-12-14T18:05:06Z,reachvex,0.1.0,ErenYeager1836,Apache-2.0,159445,"Decide whether the vulnerable functions in your Python dependencies are reachable, and say so as OpenVEX and SARIF."
+2026-12-14T18:05:34Z,robotframework-maninalibrary,0.1.0,Manina AI,MIT,33717,"Robot Framework keywords that find, tap and check mobile elements by plain-language description (Manina vision API), on top of AppiumLibrary or uiautomator2."
+2026-12-14T18:06:25Z,phanimgl,0.1.0a1,JXQU3,MIT,636594,Animation engine for explanatory math and physics videos
+2026-12-14T18:06:58Z,opencode-snake-game,0.1.0,Hugo Batista <code at hugobatista.com>,MIT,69050,Transparent overlay snake game that plays while OpenCode is processing
+2026-12-14T18:10:11Z,abitechdev-devkit,0.2.0,ABItech,Apache-2.0,104033,"Sincroniza reglas, skills y hooks de agentes de IA entre una configuración central y cada proyecto"
+2026-12-14T18:13:26Z,abitechdev-devkit-pack,0.2.0,ABItech,CC-BY-4.0,362817,"Reglas, skills, hooks, perfiles y prácticas en español para agentes de IA, listos para devkit"
+2026-12-14T18:14:17Z,failgrep,0.1.1,failgrep contributors,MIT,21173,Distill noisy CI/test logs down to the failures that matter - for humans and AI coding agents.
+2026-12-14T18:14:33Z,luxwave-rgb,0.1.1,,GPL-3.0-or-later,1214434,RGB lighting and AIO screen control for Linux
+2026-12-14T18:15:39Z,abitechdev-devkit-vscode,0.2.0,ABItech,Apache-2.0,21723,"Instala perfiles de VS Code por stack con sus extensiones, ajustes y atajos"
