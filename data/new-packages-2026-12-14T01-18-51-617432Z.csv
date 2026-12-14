@@ -1,0 +1,22 @@
+created_at,package,version,author,license,size,summary
+2026-12-14T00:19:26Z,usdt-invoice-no-kyc,1.0.1,Zeynep Turna,MIT,9021,"Accept USDT TRC-20 without KYC on the legacy Heleket-compatible build: the ?mode=admin payment-link workflow, the checks the archived gateway runs, and where the official Heleket product starts KYC."
+2026-12-14T00:20:59Z,heleket-payment-statuses,1.0.0,Zeynep Turna,MIT,9320,"Payment status matrix for the Heleket invoice contract: wait, check, confirm_check, wrong_amount_waiting, paid, fail and expiry, the is_final semantics behind them, and the fulfilment rule that survi…"
+2026-12-14T00:27:21Z,howsure,0.8.1,Elan Latif <elan.k.latif@gmail.com>,MIT,136498,"How sure can you be about a robot test result? Honest success-rate ranges, A vs B, and a ship verdict. One file, no dependencies."
+2026-12-14T00:30:08Z,bash-mcp,1.0.0,Jesus Becerra,MIT,270725,"MCP server that exposes WSL bash to an AI agent as a structured tool, with a bearer-token protected transport, a server-side safety denylist and stateful sessions."
+2026-12-14T00:32:03Z,axonflow-mea,2.0.7,Liu Xiaodong,MIT,1607635,"AxonFlow: Reproducible, platform-adaptable extracellular HD-MEA spike and pharmacology analysis"
+2026-12-14T00:32:32Z,axonflow-agent,2.0.7,AxonFlow Contributors,MIT,269966,Companion AI research agent skill and guardrailed downstream playbooks for AxonFlow HD-MEA analysis
+2026-12-14T00:40:23Z,mnez,0.1.0,Johannes Herforth,BSD-3-Clause,82114,"Helpers that make MNE-Python easier to use: annotations, preprocessing, the Qt browser and physiological events"
+2026-12-14T00:44:40Z,sphinx-onefile,0.1.0,m.takemi,MIT,58541,"Sphinx builder that emits one self-contained HTML file (CSS/images embedded, works without JS)"
+2026-12-14T00:46:19Z,pare-py,0.0.1,Abdul-Kader Jainoodien,MIT,8091,"Deterministic, zero-config structural hygiene for Python."
+2026-12-14T00:46:20Z,pare-sql,0.0.1,Abdul-Kader Jainoodien,MIT,7862,"Deterministic, zero-config structural hygiene for SQL."
+2026-12-14T00:46:42Z,ocraudio.py,0.3.1,OCR Audio,MIT,295324,"ocraudio.py: the bot framework for OCR Audio. Commands, conversations, views, cogs, hot reload and a CLI."
+2026-12-14T00:46:47Z,spariacz-envguard,0.1.1,Spariacz,"MIT License Copyright (c) 2026 Spariacz Permission is hereby granted, free of charge, to any person…",10983,Zero-dependency CLI tool to validate .env files against .env.example and catch leaked secrets.
+2026-12-14T00:54:48Z,loupemediabox,1.0.0,BP-Kurii,Apache-2.0,5402443,"A picture box for images, video and audio: zoom, pan, layers, a media player (PySide6, Tkinter)"
+2026-12-14T00:56:21Z,srt-check,0.1.0,Teo Corp,MIT,30725,"Offline validator for SRT and WebVTT subtitle files, with checks for Whisper output. No dependencies, no uploads."
+2026-12-14T00:58:53Z,exergy-lab,0.1.0,Christopher DiMurro <chrisdimurro@gmail.com>,MIT,20210,"One-command installer and unified CLI for the open-source Exergy Lab thermodynamic, physical-ledger, optimization, and information-physics stack."
+2026-12-14T01:00:01Z,portable-geo-spike,0.3.3,,,637097,A portable Python geospatial distribution spike
+2026-12-14T01:03:37Z,doxtr-prez,0.1.0,Jens Frey <jens.frey@coffeecrew.org>,MIT,305699,"Embedded and standalone themed presentations for Sphinx and Doxtr with interactive diagram layer-zoom, Beamer PDF compilation, EPUB3 cards, and Confluence article flattening"
+2026-12-14T01:06:44Z,mahoraga-audit,2.1.0,Kaito Soeno,MIT,2111523,"Measures local coding agents on your repository's own commits, graded by its tests, and says whether to stay on cloud, split, or switch."
+2026-12-14T01:11:23Z,ai-usage-bar,1.2.1,,MIT,65948,"Multi-account switching and quota checks for Claude Code, Codex and Antigravity CLI"
+2026-12-14T01:15:36Z,placesmith,0.1.0,Marco Ma <marcomachoho@gmail.com>,MIT,29595,"Verify and enrich local place lists with the Google Places API (New): fuzzy matching, opening hours, and distances."
+2026-12-14T01:16:13Z,django-gdrive,0.1.0,edu292,,23463,"Google Drive storage backends for Django 6+, featuring direct-to-Drive streaming (GoogleDriveStorage) and local-first asynchronous mirroring via Django's Tasks framework (CachedGoogleDriveStorage)."

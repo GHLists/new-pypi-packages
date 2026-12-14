@@ -8,46 +8,32 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 00:19 UTC
+## Latest list — 2026-12-14 01:18 UTC
 
-New packages created between 2026-12-13 23:19 UTC and 2026-12-14 00:19 UTC.
+New packages created between 2026-12-14 00:19 UTC and 2026-12-14 01:18 UTC.
 
-[Full CSV](data/new-packages-2026-12-14T00-19-14-893552Z.csv)
+[Full CSV](data/new-packages-2026-12-14T01-18-51-617432Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-12-13 23:20:13 | [tigrbl-protocols](https://pypi.org/project/tigrbl-protocols/) | 0.4.1 |  | 18.1 kB | Expose application protocol helpers for Tigrbl. |
-| 2026-12-13 23:20:51 | [collective.accountexpiry](https://pypi.org/project/collective.accountexpiry/) | 1.0.0 | "T. Kim Nguyen" <collective@p… | 61.9 kB | Expiry dates for Plone user accounts: expired accounts can't log in, and people… |
-| 2026-12-13 23:21:18 | [datacube-compute](https://pypi.org/project/datacube-compute/) | 0.1.2 | Open Data Cube | 7.0 MB | Miscellaneous Algorithmic helper methods |
-| 2026-12-13 23:27:22 | [tigrbl-framing-multipart](https://pypi.org/project/tigrbl-framing-multipart/) | 0.4.1 |  | 32.8 kB | Process nested multipart records with per-part codecs. |
-| 2026-12-13 23:29:38 | [cosc-650-core](https://pypi.org/project/cosc-650-core/) | 0.1.0 | Craig Trim <craigtrim@gmail.c… | 24.7 kB | Claude Pro adapter for the COSC-650 notebooks. |
-| 2026-12-13 23:34:22 | [helie](https://pypi.org/project/helie/) | 0.2.0 | Drilmo | 1.1 MB | A coordinator for parallel Claude Code sessions, with a local front to follow a… |
-| 2026-12-13 23:35:03 | [tigrbl-framing](https://pypi.org/project/tigrbl-framing/) | 0.4.1 |  | 30.0 kB | Link record framing specifications to framing providers. |
-| 2026-12-13 23:37:10 | [zhiyimap](https://pypi.org/project/zhiyimap/) | 2.0.0 |  | 141.3 kB | Pre-work repository map for humans and AI agents — deterministic, zero-LLM stat… |
-| 2026-12-13 23:37:13 | [search-strategy-checker](https://pypi.org/project/search-strategy-checker/) | 0.1.1 | Ikken Aisin | 24.6 kB | PRESS-style checks for systematic review search strategies across PubMed, Embas… |
-| 2026-12-13 23:37:53 | [manuscript-numbers-checker](https://pypi.org/project/manuscript-numbers-checker/) | 0.1.1 | Ikken Aisin | 20.8 kB | Audit manuscript numbers against source CSV/JSON: percentages, CIs, totals, sta… |
-| 2026-12-13 23:40:01 | [ajar-cli](https://pypi.org/project/ajar-cli/) | 0.2.0 | Murilo dos Passos Vieira | 433.0 kB | What each GitHub role can effectively do in a repository, and the smallest role… |
-| 2026-12-13 23:41:46 | [reqlite](https://pypi.org/project/reqlite/) | 0.0.0 | Major Solutions | 2.9 kB | Placeholder: reqlite is not distributed on PyPI. Install it from GitHub. |
-| 2026-12-13 23:43:55 | [envguard-scanner](https://pypi.org/project/envguard-scanner/) | 1.0.0 | envguard-cli contributors | 95.6 kB | Validate .env files against .env.example and catch exposed secrets before they… |
-| 2026-12-13 23:46:25 | [oneness](https://pypi.org/project/oneness/) | 1.1.0 |  | 126.2 kB | Quantum OneNess: language, vqubits, curves, agents -- and its terminal logo |
-| 2026-12-13 23:48:43 | [beets-unsuffixer](https://pypi.org/project/beets-unsuffixer/) | 0.1.0 |  | 13.2 kB | Beets plugin that strips duplicated album-title suffixes from track titles |
-| 2026-12-13 23:49:54 | [panoptes-scanner](https://pypi.org/project/panoptes-scanner/) | 0.1.2 | Muktesh Adusumilli | 261.6 kB | AI-assisted web vulnerability scanner for authorized security testing |
-| 2026-12-13 23:50:10 | [diagnostica](https://pypi.org/project/diagnostica/) | 0.0.1 | Aziz Ktari | 10.8 kB | Diagnostics for computational models of behavior (early release: drift-diffusio… |
-| 2026-12-13 23:53:19 | [grasppanda](https://pypi.org/project/grasppanda/) | 0.1.0 | Yiming Li | 13.7 MB | An open-source toolbox and benchmark for robotic grasping |
-| 2026-12-13 23:59:28 | [msl-qt](https://pypi.org/project/msl-qt/) | 0.1.0 | Measurement Standards Laborat… | 122.4 kB | Custom Qt components for the graphical user interface |
-| 2026-12-14 00:00:44 | [stairclymer](https://pypi.org/project/stairclymer/) | 0.1.0 | Josh Bailey <josh@overlyspeci… | 52.0 kB | A 6502/6510 superoptimiser: minimal equivalent straight-line code, proved with… |
-| 2026-12-14 00:03:41 | [information-physics](https://pypi.org/project/information-physics/) | 0.1.0 | Christopher DiMurro | 73.6 kB | The Physics of Information Capital: observation channels, identifiability, Valu… |
-| 2026-12-14 00:07:32 | [um-masked-regrid](https://pypi.org/project/um-masked-regrid/) | 0.1.0 | ACCESS-NRI <lachlan.whyborn@a… | 71.4 kB | Masked regridding of UM fields defined on part of a grid, such as CABLE tile fi… |
-| 2026-12-14 00:08:58 | [arca-filing](https://pypi.org/project/arca-filing/) | 0.1.0 | ARCA Compliance | 274.9 kB | Official Python client for the ARCA Filing API (CTRs, imports, batches, webhook… |
-| 2026-12-14 00:09:04 | [bloodhound-quickwin](https://pypi.org/project/bloodhound-quickwin/) | 1.0.0 | kaluche | 1.1 MB | Modular BloodHound QuickWin tool for Neo4j analysis |
-| 2026-12-14 00:10:38 | [aioappkettle](https://pypi.org/project/aioappkettle/) | 0.1.2 | Oleksiy Antonov | 81.2 kB | Asynchronous local-only client for AppKettle Wi-Fi kettles |
-| 2026-12-14 00:11:35 | [dhan-gateway](https://pypi.org/project/dhan-gateway/) | 0.1.0 | n1ftyn1k and dhan-gateway con… | 129.9 kB | Self-hosted REST gateway for the DhanHQ v2 API: one process owns the token, ren… |
-| 2026-12-14 00:12:07 | [jumbax-cosine-cpp](https://pypi.org/project/jumbax-cosine-cpp/) | 0.0.1 |  | 751.4 kB | C++ cosine backend |
-| 2026-12-14 00:12:07 | [jumbax-cosine-jax](https://pypi.org/project/jumbax-cosine-jax/) | 0.0.1 |  | 5.8 kB | JAX cosine backend |
-| 2026-12-14 00:12:10 | [jumbax-cosine-numba](https://pypi.org/project/jumbax-cosine-numba/) | 0.0.1 |  | 5.9 kB | Numba cosine backend |
-| 2026-12-14 00:13:35 | [lead-scraper](https://pypi.org/project/lead-scraper/) | 0.3.0 | Muhammad Dayan | 10.4 MB | Find businesses in a bundled OpenStreetMap snapshot or your own CSV, validate a… |
-| 2026-12-14 00:14:57 | [jumbax-cosine-fortran](https://pypi.org/project/jumbax-cosine-fortran/) | 0.0.1 |  | 12.0 MB | Fortran cosine backend |
-| 2026-12-14 00:15:03 | [stablecoin-paycheck](https://pypi.org/project/stablecoin-paycheck/) | 1.0.0 | Eron Sherman | 13.5 kB | Verify USDT/USDC payments (Tron TRC20, Ethereum, Base, BSC, Polygon, Arbitrum,… |
-| 2026-12-14 00:16:01 | [stoplog](https://pypi.org/project/stoplog/) | 0.1.0a1 | Stoplog contributors | 143.5 kB | A fail-closed MCP gateway that puts deterministic cost and safety guardrails be… |
-| 2026-12-14 00:16:45 | [mcp-touchstone](https://pypi.org/project/mcp-touchstone/) | 0.1.0 | Bishal Saha | 353.5 kB | Conformance, robustness and security tests for MCP servers. |
-| 2026-12-14 00:18:12 | [heleket-fixtures](https://pypi.org/project/heleket-fixtures/) | 1.0.0 | Zeynep Turna | 12.6 kB | Signed Heleket webhook delivery fixtures: invoice records, ten md5(base64(json)… |
+| 2026-12-14 00:19:26 | [usdt-invoice-no-kyc](https://pypi.org/project/usdt-invoice-no-kyc/) | 1.0.1 | Zeynep Turna | 9.0 kB | Accept USDT TRC-20 without KYC on the legacy Heleket-compatible build: the ?mod… |
+| 2026-12-14 00:20:59 | [heleket-payment-statuses](https://pypi.org/project/heleket-payment-statuses/) | 1.0.0 | Zeynep Turna | 9.3 kB | Payment status matrix for the Heleket invoice contract: wait, check, confirm_ch… |
+| 2026-12-14 00:27:21 | [howsure](https://pypi.org/project/howsure/) | 0.8.1 | Elan Latif <elan.k.latif@gmai… | 136.5 kB | How sure can you be about a robot test result? Honest success-rate ranges, A vs… |
+| 2026-12-14 00:30:08 | [bash-mcp](https://pypi.org/project/bash-mcp/) | 1.0.0 | Jesus Becerra | 270.7 kB | MCP server that exposes WSL bash to an AI agent as a structured tool, with a be… |
+| 2026-12-14 00:32:03 | [axonflow-mea](https://pypi.org/project/axonflow-mea/) | 2.0.7 | Liu Xiaodong | 1.6 MB | AxonFlow: Reproducible, platform-adaptable extracellular HD-MEA spike and pharm… |
+| 2026-12-14 00:32:32 | [axonflow-agent](https://pypi.org/project/axonflow-agent/) | 2.0.7 | AxonFlow Contributors | 270.0 kB | Companion AI research agent skill and guardrailed downstream playbooks for Axon… |
+| 2026-12-14 00:40:23 | [mnez](https://pypi.org/project/mnez/) | 0.1.0 | Johannes Herforth | 82.1 kB | Helpers that make MNE-Python easier to use: annotations, preprocessing, the Qt… |
+| 2026-12-14 00:44:40 | [sphinx-onefile](https://pypi.org/project/sphinx-onefile/) | 0.1.0 | m.takemi | 58.5 kB | Sphinx builder that emits one self-contained HTML file (CSS/images embedded, wo… |
+| 2026-12-14 00:46:19 | [pare-py](https://pypi.org/project/pare-py/) | 0.0.1 | Abdul-Kader Jainoodien | 8.1 kB | Deterministic, zero-config structural hygiene for Python. |
+| 2026-12-14 00:46:20 | [pare-sql](https://pypi.org/project/pare-sql/) | 0.0.1 | Abdul-Kader Jainoodien | 7.9 kB | Deterministic, zero-config structural hygiene for SQL. |
+| 2026-12-14 00:46:42 | [ocraudio.py](https://pypi.org/project/ocraudio.py/) | 0.3.1 | OCR Audio | 295.3 kB | ocraudio.py: the bot framework for OCR Audio. Commands, conversations, views, c… |
+| 2026-12-14 00:46:47 | [spariacz-envguard](https://pypi.org/project/spariacz-envguard/) | 0.1.1 | Spariacz | 11.0 kB | Zero-dependency CLI tool to validate .env files against .env.example and catch… |
+| 2026-12-14 00:54:48 | [loupemediabox](https://pypi.org/project/loupemediabox/) | 1.0.0 | BP-Kurii | 5.4 MB | A picture box for images, video and audio: zoom, pan, layers, a media player (P… |
+| 2026-12-14 00:56:21 | [srt-check](https://pypi.org/project/srt-check/) | 0.1.0 | Teo Corp | 30.7 kB | Offline validator for SRT and WebVTT subtitle files, with checks for Whisper ou… |
+| 2026-12-14 00:58:53 | [exergy-lab](https://pypi.org/project/exergy-lab/) | 0.1.0 | Christopher DiMurro <chrisdim… | 20.2 kB | One-command installer and unified CLI for the open-source Exergy Lab thermodyna… |
+| 2026-12-14 01:00:01 | [portable-geo-spike](https://pypi.org/project/portable-geo-spike/) | 0.3.3 |  | 637.1 kB | A portable Python geospatial distribution spike |
+| 2026-12-14 01:03:37 | [doxtr-prez](https://pypi.org/project/doxtr-prez/) | 0.1.0 | Jens Frey <jens.frey@coffeecr… | 305.7 kB | Embedded and standalone themed presentations for Sphinx and Doxtr with interact… |
+| 2026-12-14 01:06:44 | [mahoraga-audit](https://pypi.org/project/mahoraga-audit/) | 2.1.0 | Kaito Soeno | 2.1 MB | Measures local coding agents on your repository's own commits, graded by its te… |
+| 2026-12-14 01:11:23 | [ai-usage-bar](https://pypi.org/project/ai-usage-bar/) | 1.2.1 |  | 65.9 kB | Multi-account switching and quota checks for Claude Code, Codex and Antigravity… |
+| 2026-12-14 01:15:36 | [placesmith](https://pypi.org/project/placesmith/) | 0.1.0 | Marco Ma <marcomachoho@gmail.… | 29.6 kB | Verify and enrich local place lists with the Google Places API (New): fuzzy mat… |
+| 2026-12-14 01:16:13 | [django-gdrive](https://pypi.org/project/django-gdrive/) | 0.1.0 | edu292 | 23.5 kB | Google Drive storage backends for Django 6+, featuring direct-to-Drive streamin… |
