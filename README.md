@@ -8,40 +8,50 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 07:20 UTC
+## Latest list — 2026-12-14 08:21 UTC
 
-New packages created between 2026-12-14 06:21 UTC and 2026-12-14 07:20 UTC.
+New packages created between 2026-12-14 07:20 UTC and 2026-12-14 08:21 UTC.
 
-[Full CSV](data/new-packages-2026-12-14T07-20-08-537534Z.csv)
+[Full CSV](data/new-packages-2026-12-14T08-21-50-635351Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-12-14 06:22:11 | [pyoutreach](https://pypi.org/project/pyoutreach/) | 0.1.0 |  | 45.0 MB | Self-hosted customer journey orchestration on Postgres: journeys, email studio,… |
-| 2026-12-14 06:22:21 | [sprintzero](https://pypi.org/project/sprintzero/) | 0.1.0 | SprintZero | 96.1 kB | Open-source LLM router: sends each request to the cheapest model that can answe… |
-| 2026-12-14 06:22:39 | [acps-climate-detective](https://pypi.org/project/acps-climate-detective/) | 1.0.0 | ACPs Climate Detective Team | 57.5 kB | 面向地理教育、农业气候区划与旅行适宜性评估的 ACPs 多智能体气候推理引擎。Data Parser 提取逐月温湿指标，Type Matcher 依‘以温定带… |
-| 2026-12-14 06:23:55 | [acps-ocean-atmosphere](https://pypi.org/project/acps-ocean-atmosphere/) | 1.0.0 | ACPs Ocean Atmosphere Lab <te… | 98.0 kB | ACPs-native multi-agent ocean-atmosphere studio: a Wind Belt Agent resolves pre… |
-| 2026-12-14 06:24:05 | [watchscan](https://pypi.org/project/watchscan/) | 0.0.1 | Watchfloor | 2.7 kB | Watchscan: open-source AI agent exposure scanner by Watchfloor. Early release;… |
-| 2026-12-14 06:24:11 | [leetcode-coach-mcp](https://pypi.org/project/leetcode-coach-mcp/) | 0.2.0 | mumingcgy | 91.2 kB | Bilingual LeetCode review, spaced repetition, company sprint planning, and Agen… |
-| 2026-12-14 06:25:16 | [metacrud](https://pypi.org/project/metacrud/) | 0.1.0a1 | John A. McCloud | 834.9 kB | Embed metadata inside files that survives transfer |
-| 2026-12-14 06:29:40 | [ringosec](https://pypi.org/project/ringosec/) | 0.0.0 |  | 1.6 kB | Reserved for Ringo Security (ringosec.com) |
-| 2026-12-14 06:30:29 | [lukowski-project-memory](https://pypi.org/project/lukowski-project-memory/) | 0.1.0 | Chris (rogchris) | 97.2 kB | Persistent context. Controlled access. |
-| 2026-12-14 06:31:04 | [methods-lint](https://pypi.org/project/methods-lint/) | 0.1.0a1 | harika9595 | 75.3 kB | Offline linter for the methods section of biomedical manuscripts |
-| 2026-12-14 06:36:23 | [hyperbox-gbdt](https://pypi.org/project/hyperbox-gbdt/) | 0.1.0 |  | 5.1 MB | Pure-Rust CPU gradient-boosted decision trees with zero-HPO auto-ensembling |
-| 2026-12-14 06:37:14 | [doccase](https://pypi.org/project/doccase/) | 1.1.0 |  | 26.4 kB | Offline Markdown path checker with case repairs and bilingual outline reports |
-| 2026-12-14 06:45:36 | [edgecem](https://pypi.org/project/edgecem/) | 0.1.0 | John Hodge | 1.1 MB | Method of moments and physical optics for finite arrays, metasurfaces, radomes… |
-| 2026-12-14 06:50:15 | [swarmauri_embedding_voyage](https://pypi.org/project/swarmauri_embedding_voyage/) | 0.1.0 | Jacob Stewart | 20.3 kB | Voyage Embedding implementation for Swarmauri embeddings. |
-| 2026-12-14 06:52:24 | [swarmauri_innerproduct_sobolevh1](https://pypi.org/project/swarmauri_innerproduct_sobolevh1/) | 0.1.0 | Jacob Stewart | 27.5 kB | Implementation of the H1 Sobolev space inner product. |
-| 2026-12-14 06:54:23 | [swarmauri_innerproduct_traceformweighted](https://pypi.org/project/swarmauri_innerproduct_traceformweighted/) | 0.1.0 | Jacob Stewart | 26.3 kB | Matrix-based inner product where trace is modulated by an external weight matri… |
-| 2026-12-14 06:54:35 | [wi5000](https://pypi.org/project/wi5000/) | 0.0.0 |  | 60.8 kB | Control KEYENCE WI-5000 instruments and collect inspection results and images. |
-| 2026-12-14 06:56:27 | [swarmauri_metric_lp](https://pypi.org/project/swarmauri_metric_lp/) | 0.1.0 | Jacob Stewart | 22.9 kB | Lp metric implementation for measuring distances between points. |
-| 2026-12-14 06:58:26 | [swarmauri_metric_sobolev](https://pypi.org/project/swarmauri_metric_sobolev/) | 0.1.0 | Jacob Stewart | 26.2 kB | A metric derived from the Sobolev norm. |
-| 2026-12-14 07:00:45 | [swarmauri_vectorstore_local_tfidf](https://pypi.org/project/swarmauri_vectorstore_local_tfidf/) | 0.1.0 | Jacob Stewart | 19.5 kB | Tfidf Vector Store implementation for Swarmauri vector stores. |
-| 2026-12-14 07:02:24 | [patchlens-cv](https://pypi.org/project/patchlens-cv/) | 1.0.0 | Ramamoorthy Ayarbadi | 18.3 kB | A lightweight Python library for image patch extraction, processing, and recons… |
-| 2026-12-14 07:04:25 | [fgntorch](https://pypi.org/project/fgntorch/) | 0.1.0a1 | Namash Aggarwal | 100.0 kB | Generative probabilistic prediction for PyTorch and scikit-learn: Functional Ge… |
-| 2026-12-14 07:06:10 | [equicast](https://pypi.org/project/equicast/) | 0.1.0 | coldsofttech | 58.4 MB | Core library for equiCast, market data and forecasting tools for equities: user… |
-| 2026-12-14 07:07:57 | [pargo](https://pypi.org/project/pargo/) | 0.1.0 | Anders Ohma <anoh@norceresear… | 58.5 kB | Lightweight Python library for creating Argo Workflows |
-| 2026-12-14 07:09:31 | [envsentinel-cli](https://pypi.org/project/envsentinel-cli/) | 0.1.0 | Tacir <maskelifedaipusu@gmail… | 7.9 kB | Lightweight CLI tool to validate .env files and scan codebases for leaked secre… |
-| 2026-12-14 07:09:45 | [figlab-gpio](https://pypi.org/project/figlab-gpio/) | 0.1.0 | Fig STEM, Inc. | 126.5 kB | RPi.GPIO-style GPIO for Raspberry Pi and Orange Pi boards, with the same pin nu… |
-| 2026-12-14 07:10:04 | [auryn-lean](https://pypi.org/project/auryn-lean/) | 1.0.0 |  | 76.7 kB | Lean 4 language plugin for Auryn: a fast line scanner (no grammar, no toolchain… |
-| 2026-12-14 07:11:24 | [awhbitahl](https://pypi.org/project/awhbitahl/) | 0.1.0 | Josh Bailey <josh@overlyspeci… | 12.6 MB | Orbits and certificates of repeatedly called 6502/6510 routines: memoised orbit… |
-| 2026-12-14 07:13:11 | [mergemill](https://pypi.org/project/mergemill/) | 0.4.0 |  | 245.7 kB | Self-hosted software factory and model-agnostic agent harness: GitHub issues ->… |
+| 2026-12-14 07:21:57 | [asimovinc-sdk](https://pypi.org/project/asimovinc-sdk/) | 0.1.0 | Menlo Research | 419.9 kB | Python SDK for Asimov robots. Supports Asimov 1. |
+| 2026-12-14 07:22:01 | [aioespweaver](https://pypi.org/project/aioespweaver/) | 0.0.1 | Espressif Systems <developer@… | 364.8 kB | Asynchronous client for ESP devices over ESP Local Control, and the device prof… |
+| 2026-12-14 07:25:25 | [hzlmaminirinarh-kit](https://pypi.org/project/hzlmaminirinarh-kit/) | 0.1.0 | HZLMaminirinaRH <hzlmaminirin… | 17.8 kB | Outils légers de chargement, recherche et validation de corpus JSON/JSONL multi… |
+| 2026-12-14 07:29:18 | [tooljigi](https://pypi.org/project/tooljigi/) | 0.1.0 | David Lee | 72.8 kB | Tool gatekeeper for AI agents: chain lightweight permission, audit and budget g… |
+| 2026-12-14 07:29:35 | [tool-policy-test](https://pypi.org/project/tool-policy-test/) | 0.1.0 | David Lee | 36.6 kB | Zero-dependency regression tests for AI agent tool permissions: table tests, py… |
+| 2026-12-14 07:29:41 | [fillproof](https://pypi.org/project/fillproof/) | 0.1.0 | FillProof Contributors | 78.7 kB | Black-box look-ahead oracle and execution-physics forensic auditor for quantita… |
+| 2026-12-14 07:29:45 | [tool-logger](https://pypi.org/project/tool-logger/) | 0.1.0 | David Lee | 38.6 kB | Zero-dependency tamper-evident audit log for AI agent tool calls: SHA-256 hash… |
+| 2026-12-14 07:29:59 | [pcloudy-robotframework](https://pypi.org/project/pcloudy-robotframework/) | 1.0.1 |  | 46.4 kB | Run Robot Framework (AppiumLibrary) tests on pCloudy real devices |
+| 2026-12-14 07:30:25 | [mdguard](https://pypi.org/project/mdguard/) | 0.1.0 | z2804715956-create <z28047159… | 32.1 kB | Zero-dependency static linter and log/series diagnostics for GROMACS and LAMMPS. |
+| 2026-12-14 07:31:38 | [runrill](https://pypi.org/project/runrill/) | 0.1.0rc2 |  | 74.3 kB | 基于 Redis Streams 的原生 asyncio 任务队列 |
+| 2026-12-14 07:33:19 | [tool-locker](https://pypi.org/project/tool-locker/) | 0.1.0 | David Lee | 34.7 kB | Zero-dependency lockfile for AI agent tools: pin MCP tool definitions by hash a… |
+| 2026-12-14 07:33:23 | [tool-budget](https://pypi.org/project/tool-budget/) | 0.1.0 | David Lee | 29.5 kB | Zero-dependency budgets for AI agent tool calls: call, cost and token limits pe… |
+| 2026-12-14 07:33:33 | [tool-approve](https://pypi.org/project/tool-approve/) | 0.1.0 | David Lee | 41.1 kB | Zero-dependency human approval for AI agent tool calls: approval requests with… |
+| 2026-12-14 07:34:03 | [odoo-addon-product-variant-template-reassign](https://pypi.org/project/odoo-addon-product-variant-template-reassign/) | 18.0.1.0.0.2 | Tecnativa, Odoo Community Ass… | 32.5 kB | Reassign variants to templates |
+| 2026-12-14 07:34:22 | [opensg](https://pypi.org/project/opensg/) | 2.4.0 | Akshat Bagla, Wenbin Yu, Erne… | 312.8 kB | OpenSG: multiscale structural mechanics by the Mechanics of Structure Genome (M… |
+| 2026-12-14 07:35:07 | [ashguard](https://pypi.org/project/ashguard/) | 0.1.0 | Drake Brodsky | 348.9 kB | Zero-API-cost offline static security auditor and NIST AI RMF governance card g… |
+| 2026-12-14 07:35:20 | [poomaths](https://pypi.org/project/poomaths/) | 0.1.0 | Anderson K.Mubenga | 24.9 kB | Dix petits outils mathématiques en programmation orientéé objets |
+| 2026-12-14 07:40:16 | [envfence](https://pypi.org/project/envfence/) | 0.2.0 | how0713 <how0713@gmail.com> | 46.7 kB | Validate .env files against .env.example, enforce inline types, and catch accid… |
+| 2026-12-14 07:46:40 | [regexwords](https://pypi.org/project/regexwords/) | 0.1.0 | Khalid Sulaiman Al-Mulaify <k… | 316.1 kB | Python regular expressions in plain English: explain a pattern, an re.error or… |
+| 2026-12-14 07:51:39 | [mcp-fault](https://pypi.org/project/mcp-fault/) | 0.2.0 |  | 68.3 kB | Deterministic, protocol-aware fault-injection proxy for MCP clients |
+| 2026-12-14 07:54:19 | [ofvigo-sdk](https://pypi.org/project/ofvigo-sdk/) | 0.1.0 |  | 21.4 kB | Author SDK for Ofvigo: decorators, local test harness and API client. |
+| 2026-12-14 07:57:05 | [tree-sitter-blyx](https://pypi.org/project/tree-sitter-blyx/) | 0.2.1 | Blyx contributors | 119.1 kB | Tree-sitter parser for the Blyx programming language |
+| 2026-12-14 07:57:48 | [ofvigo](https://pypi.org/project/ofvigo/) | 0.1.0 |  | 31.3 kB | Author CLI for Ofvigo. Imports the SDK only. |
+| 2026-12-14 08:00:26 | [makani](https://pypi.org/project/makani/) | 1.0.0 | Taza <info@taza.ae> | 24.4 kB | Offline Dubai Makani number to coordinates (and back), plus UAE address helpers… |
+| 2026-12-14 08:03:17 | [dogworld](https://pypi.org/project/dogworld/) | 0.3.0 | Isaac Wostrel-Rubin | 114.7 kB | Say who lives in a world, and spawn it. Every agent is an LLM, and everything e… |
+| 2026-12-14 08:03:32 | [platefox](https://pypi.org/project/platefox/) | 0.1.0a3 |  | 5.1 MB | Experimental offline plate detection and OCR with ONNX Runtime |
+| 2026-12-14 08:06:19 | [quantdinger-cli](https://pypi.org/project/quantdinger-cli/) | 0.1.0 | QuantDinger | 49.9 kB | QuantDinger command line client for the Agent Gateway |
+| 2026-12-14 08:06:24 | [t3-sandbox](https://pypi.org/project/t3-sandbox/) | 0.1.0b3 | Giles Knap <giles.knap@diamon… | 279.9 kB | Run T3 Code in a project devcontainer or dedicated image with a confined browse… |
+| 2026-12-14 08:07:23 | [serving-parity](https://pypi.org/project/serving-parity/) | 0.1.0 | Ahmed Abolfadl | 305.4 kB | Decision-level differential testing of model serving: does the model you serve… |
+| 2026-12-14 08:08:14 | [xirang-back](https://pypi.org/project/xirang-back/) | 0.3.0 | OpenXiRang Contributors | 50.1 kB | Polyglot HDL/HCL tool drivers, synthesis, and simulation backends for XiRang |
+| 2026-12-14 08:08:15 | [xirang-core](https://pypi.org/project/xirang-core/) | 0.3.0 | OpenXiRang Contributors | 104.9 kB | Core manifest, dependency resolution, lockfile, and layer model for XiRang |
+| 2026-12-14 08:08:20 | [xirang-gen](https://pypi.org/project/xirang-gen/) | 0.3.0 | OpenXiRang Contributors | 121.4 kB | RTL generation, regmap, polyglot ABI headers, and SoC assembly for XiRang |
+| 2026-12-14 08:08:21 | [xirang-solve](https://pypi.org/project/xirang-solve/) | 0.3.0 | OpenXiRang Contributors | 17.7 kB | Parameter, capability, schedule-order, and NoC contract solver for XiRang |
+| 2026-12-14 08:12:36 | [glide-django-pulse](https://pypi.org/project/glide-django-pulse/) | 0.1.0 | Hirad | 34.4 kB | A lightweight, privacy-first performance pulse for Django applications. |
+| 2026-12-14 08:13:46 | [up4pay-sdk](https://pypi.org/project/up4pay-sdk/) | 0.2.0 |  | 60.7 kB | Reusable Django app for Up4Pay payments |
+| 2026-12-14 08:14:16 | [estimate-epiplexity](https://pypi.org/project/estimate-epiplexity/) | 0.1.0 | Samuel Liu | 98.8 kB | Fast, null-calibrated, two-axis reservoir epiplexity and MDL compression-gain e… |
+| 2026-12-14 08:16:23 | [llama-index-llms-atmorouter](https://pypi.org/project/llama-index-llms-atmorouter/) | 0.1.0 | AtmoRouter <admin@atmorouter.… | 14.7 kB | LlamaIndex LLM integration for AtmoRouter: the AtmoRouter class for the AtmoRou… |
+| 2026-12-14 08:21:06 | [starautopsy](https://pypi.org/project/starautopsy/) | 0.1.0 |  | 46.1 kB | Look for unusual patterns in a GitHub repository's stars. Signals, not verdicts. |
+| 2026-12-14 08:21:26 | [ufactory-genesis](https://pypi.org/project/ufactory-genesis/) | 0.3.14 | Daniel Wang <daniel.wang@ufac… | 27.3 MB | UFACTORY robot models and Genesis simulation utilities |
