@@ -1,34 +1,27 @@
 {
   "list": {
-    "count": 50,
-    "from": "2026-12-14T12:18:53.179661Z",
-    "path": "data/new-packages-2026-12-14T13-21-33-193287Z.csv",
-    "to": "2026-12-14T13:21:33.193287Z"
+    "count": 48,
+    "from": "2026-12-14T13:21:33.193287Z",
+    "path": "data/new-packages-2026-12-14T14-19-34-476371Z.csv",
+    "to": "2026-12-14T14:19:34.476371Z"
   },
   "pending": [
     {
-      "attempts": 4,
-      "created_at": "2026-12-14T10:19:01Z",
-      "package": "aegis-mcp-gateway",
-      "since": "2026-12-14T09:22:29.833998Z",
-      "version": null
-    },
-    {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-14T12:33:02Z",
       "package": "autoworklet",
       "since": "2026-12-14T12:18:53.179661Z",
       "version": "0.97.0"
     },
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-14T11:06:08Z",
       "package": "cpgqls-client-python",
       "since": "2026-12-14T10:20:09.777532Z",
       "version": null
     }
   ],
-  "serial": 45086874,
+  "serial": 45089327,
   "source_truncated": false,
-  "window": "2026-12-14T13:21:33.193287Z"
+  "window": "2026-12-14T14:19:34.476371Z"
 }

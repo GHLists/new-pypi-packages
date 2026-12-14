@@ -1,0 +1,49 @@
+created_at,package,version,author,license,size,summary
+2026-12-14T13:24:39Z,mab73-applogger,1.0.0,Mark Bennett <mark@bennettuk.com>,LGPL-3.0-or-later,25303,"A reusable application logging library for Python that provides configurable loggers with support for console and file output, rotating file handlers, and level-based formatting."
+2026-12-14T13:25:19Z,vedulo,0.1.0,Vedulo,MIT,23182,"Product and revenue analytics from your Python server: track, identify, groups and revenue, sent to Vedulo"
+2026-12-14T13:28:07Z,pylune,0.1.0,,,28804,MoonBit native CPython Stable ABI (abi3) extension builder and PEP 517 backend
+2026-12-14T13:30:24Z,zhivanguard-inventory-mcp,0.1.0,,,9674,Zhivanguard simulated equipment spare parts MCP server
+2026-12-14T13:32:03Z,sommath,0.1.0,Khaled Oday,MIT,4848,A Somali-language Python mathematics library
+2026-12-14T13:32:16Z,coactivity,0.1.0,Alex Chernysh (chernistry),Apache-2.0,62106,"Pairwise co-activity statistics for activity time series, with permutation tests and FDR control"
+2026-12-14T13:34:38Z,raddle,0.9.0,Raddle contributors,Apache-2.0,246382,Inspectable acceleration contracts and validation for scientific computing
+2026-12-14T13:36:41Z,quantprobe-llm,0.3.0,Faisal Fayaz,MIT,174517,"Mechanistic fault localization, calibration-shift auditing, and surgical mixed-precision repair for quantized neural networks."
+2026-12-14T13:36:58Z,ragdock,0.1.0,,MIT,97992,Database-agnostic RAG ingestion and hybrid search
+2026-12-14T13:40:06Z,strataofficial,0.1.2,,MIT,184565,Open-source local and cloud database migration engine and desktop studio
+2026-12-14T13:41:11Z,gvx,0.1.0,Enrico Shippole,,2079,Add your description here
+2026-12-14T13:41:30Z,pypbasex,1.0.0,xiaoyuleiba,MIT,98907,Python implementation of the pBasex image inversion method
+2026-12-14T13:41:51Z,munus-client,0.1.0a3,,Apache-2.0,88489,"The client of munus over its HTTP API: the wire's shapes as typed models, its refusals as exceptions, and its rules on retrying an act."
+2026-12-14T13:42:56Z,er-chart,0.1.0,,MIT,10320625,"ER diagram layout, wire routing and SVG/PNG rendering, in Rust"
+2026-12-14T13:44:23Z,i2bs,0.1.0,,GPL-3.0-only,513903,"Turn any image into Minecraft pixel art built from shelves full of banners (.litematic, .schem, .nbt)."
+2026-12-14T13:44:46Z,lyria-payg,1.0.0,GenMagic <hello@genmagic.co>,MIT,6036,"Pay-per-song Google Lyria 3 AI music CLI & Python SDK ($0.12/song, $0.06/30s clip, zero monthly subscription) plus live PAYG AI video/image pricing."
+2026-12-14T13:45:38Z,payg-ai-video,1.0.0,GenMagic <hello@genmagic.co>,MIT,5634,"Pay-as-you-go AI video generator Python CLI & SDK (Google Veo 3.1, ByteDance Seedance 2.5, Wan, Runway Gen-4.5, Hailuo 3, HeyGen Avatar 6) with zero monthly subscription."
+2026-12-14T13:48:14Z,XtX,0.0.1,Vincent Arel-Bundock,GPL-2.0-or-later,21100878,Fast and memory-efficient algebra on model matrices
+2026-12-14T13:49:29Z,mab73-apperror,1.0.0,Mark Bennett <mark@bennettuk.com>,LGPL-3.0-or-later,22187,A reusable application error handling library with automatic logging integration across packages and modules
+2026-12-14T13:51:00Z,rovon,0.1.0,Rovon-AI,Apache-2.0,1289520,Unified dataset inspection and curation platform for LeRobot v3.0+ robotics datasets
+2026-12-14T13:51:08Z,nodex-hydro,0.1.0,nodex-harness,AGPL-3.0-only,3177847,"Road drainage hydraulics by the Chilean Manual de Carreteras (MC-V3): basin, design flow, culverts and bridges, with every number traced to a run. The nxh engine and its CLI, MCP server and Python AP…"
+2026-12-14T13:51:20Z,picongpu,1.0.0,,GPL-3.0-or-later,12886432,Python package for PIConGPU
+2026-12-14T13:51:58Z,sendmq,0.1.0,,MIT,4788,"Python client for SendMQ jobs, webhooks, and schedules"
+2026-12-14T13:53:00Z,decimesh,0.1.0,Antoine Collet <antoine.collet5@gmail.com>,BSD-3-Clause,31152608,"Fast Rust-based decimation of triangle meshes with a guaranteed error bound: exact simplification of planar regions (e.g. vertical crop walls), then error-bounded decimation, keeping meshes watertigh…"
+2026-12-14T13:55:09Z,mastyf-foresight,0.1.0,Mastyf,MIT,10231,"Client for Mastyf Foresight-L, a pre-execution action judge for AI agents: allow, hold or block each tool call before it runs."
+2026-12-14T13:56:29Z,agent-playback-connector,0.1.0,Grapine Intelligence <oss@grapine.ai>,Apache-2.0,10801,Agent Playback Connector — connectors for Agent Playback
+2026-12-14T13:56:54Z,agent-playback-examples,0.1.0,Grapine Intelligence <oss@grapine.ai>,Apache-2.0,10789,Agent Playback Examples — examples for Agent Playback
+2026-12-14T13:57:00Z,ANYpostFE,0.1.3,,MPL-2.0,249670,Selective engineering result archives and offline recovery
+2026-12-14T13:58:11Z,voxalign,0.3.0,Adam Strojek <adam.strojek@axonpod.com>,MIT OR Apache-2.0,48817226,Finds when each word of a text is spoken in a recording (forced alignment)
+2026-12-14T13:58:55Z,creditferry,0.1.0,CreditFerry <support@creditferry.dev>,MIT,28444,Async Python SDK for the CreditFerry credit wallet API
+2026-12-14T14:00:18Z,usage-rules,0.1.0b0,Benedikt Ziegler,,37230,"Sync agent usage rules shipped by installed Python packages into AGENTS.md, skills and more"
+2026-12-14T14:00:31Z,alphashapeiou,0.0.5,Jakub Polonsky <xpolonsk@fi.muni.cz>,MIT,17216,Library for computing IoU of two alpha shapes
+2026-12-14T14:00:59Z,odoo-addon-stock-warehouse-quarantine-location-stock-type,19.0.1.0.0.2,"Camptocamp, Odoo Community Association (OCA)",LGPL-3,23806,Quarantine stock type mapped to the warehouse quarantine location
+2026-12-14T14:01:49Z,mertx,1.0.0b1,Jagadishen Mooneesawmy,LicenseRef-mertx-NonCommercial,15059,Python client for the hosted mertx text analysis service. Approved non-commercial access required.
+2026-12-14T14:03:01Z,mcp-call,0.1.1,Yousong Zhou,MIT,14117,"CLI for debugging deployed MCP servers: fetch tool specs, list tools, and call tools"
+2026-12-14T14:03:16Z,cktir-eda,0.1.0,why250,Apache-2.0,45178,"Optional Xschem, KiCad, and LTspice schematic backend plugins for CktIR"
+2026-12-14T14:04:50Z,claude-slack-bridge,0.1.0,Kang Daejong,MIT,123455,Relay Slack direct messages to a local Claude Code terminal.
+2026-12-14T14:05:13Z,sb11-local-mcp,0.2.3,,"MIT License Copyright (c) 2026 ch040602 Permission is hereby granted, free of charge, to any person…",159554,"Open-source ChatGPT Web MCP server for local AI agents, prompt automation and response retrieval."
+2026-12-14T14:07:26Z,todonauta,0.1.0,,MIT,426724,A terminal project picker and a TODO.md task list that you and your agents work from
+2026-12-14T14:07:48Z,todonaut,0.1.0,,MIT,3592,Alias of todonauta: installing it installs todonauta and its tn command
+2026-12-14T14:08:53Z,framework-m-agent,0.2.0,Framework M Contributors,Apache-2.0,1642329,Framework M Agent - Agentic process engine with a human-in-the-loop proposal workflow
+2026-12-14T14:09:08Z,ai-mesavalidacion-core-proteccion,0.25.0,,,2076,Una libreria simple de python
+2026-12-14T14:10:02Z,pypowsybl-mcp,0.1.0,"Jérôme Picault <jerome.picault@rte-france.com>, Clément Goubet <clement.goubet@rte-france.com>",,546024,A MCP server for PyPowSyBl: use with a LLM to chat with power grid simulations
+2026-12-14T14:13:42Z,blvkware,1.0.0,BlvkWare <agents@blvkware.dev>,LicenseRef-BUSL-1.1-BlvkWare,32114,Agent gateway: vet MCP servers with Watchpin and block hallucinated or squatted package installs with HALLUX before an AI agent acts.
+2026-12-14T14:16:22Z,datajanitor,0.1.0,"Jeryl Crisostomo, Ralph Loience Rapliza, Michael Brian Chavez, Clark Jay Arizalita, Louige Cordova",MIT,41692,"A reusable Python toolkit for dataset cleaning, analysis, filtering, and history tracking."
+2026-12-14T14:16:32Z,zalf-django-geonode-mapstore-client-test,5.0.3.dev3,Alessio Fabiani,BSD-3-Clause,67814054,Use GeoNode client in your django projects
+2026-12-14T14:18:10Z,omdo,0.1.0,OMDO <support@omdo.dev>,MIT,14961,Official Python client SDK for the OMDO Verifiable Point-in-Time SEC EDGAR Financial Facts API.
+2026-12-14T14:18:48Z,schnorr448,0.1.0,Dr Maxim Orlovsky <orlovsky@lnp-bp.org>,Apache-2.0,1048384,"Hedged deterministic SHA-256 Schnorr signatures, HMAC-SHA256 BIP-32 derivation, and MuSig2* (BIP-0327) multi-signatures over Decaf448 (RFC 9496)."
