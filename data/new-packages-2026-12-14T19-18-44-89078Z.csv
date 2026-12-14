@@ -1,0 +1,52 @@
+created_at,package,version,author,license,size,summary
+2026-12-14T18:19:26Z,ckanext-requirement-levels,0.1.0,Bjorn Hagstrom,MIT,50177,"Shows the fields of a ckanext-scheming dataset form by requirement level (required, recommended, optional) and hides chosen fields in the form"
+2026-12-14T18:19:32Z,englib-cert,0.8.0,Alter Ego Engineering and the Englib contributors,Apache-2.0,484782,Produce Englib certificates (exact rational JSON) for the Lean checker
+2026-12-14T18:20:36Z,wavedev,1.2.0,Gioele Pettarini <gioele.pettarini@gmail.com>,Apache-2.0,379717,"File-based, daemonless orchestrator for parallel agent chats"
+2026-12-14T18:20:43Z,izci,0.1.1,Ahmet Talha Deliloğlu,MIT,71336,"Bilgisayardaki belgelerde Türkçe kişisel veri (KVKK) ön testi: nerede, ne kadar, ne zamandır. Tamamen yerel."
+2026-12-14T18:25:59Z,netbox-domains,0.1.1,BlipZip <inbox@blip.zip>,Apache-2.0,37083,"NetBox plugin for tracking domain names, their registrars and tenants"
+2026-12-14T18:25:59Z,pygsts,0.2.0,Jack C. Cook,BSD-3-Clause,84383,"Short-time-step g-function calculations for geothermal boreholes, and stitching them onto long-time g-functions."
+2026-12-14T18:26:36Z,aml-experiments,0.1.0,,,14946,AML lab experiments 1-12; `import aml` prints them all
+2026-12-14T18:27:14Z,tiktok-rotate-captcha,0.2.0,AlexandReznik,MIT,21679,"Solver of the TikTok rotate captcha for Playwright, angle computed locally from screenshots"
+2026-12-14T18:29:12Z,aiogram-throttling-middleware,0.1.0,noisycake,,72541,Throttling middleware which works with Aiogram Messages and Callbacks
+2026-12-14T18:33:13Z,verifymeasured,0.1.0,Haneen Alfauri,MIT,29168,Check research data for values that come from a known random number generator and seed
+2026-12-14T18:33:39Z,mg-mcp-auth,0.0.0,,,1886,Name reservation.
+2026-12-14T18:35:02Z,pecan-mcp,0.4.0,Ankush Khakale,MIT,192087,Read-first MCP tools for the PEcAn ecological forecasting API
+2026-12-14T18:35:29Z,llama-index-llms-gnani,0.1.0,ANAMASGARD,MIT,10187,Gnani AI Evon LLM integration for LlamaIndex
+2026-12-14T18:35:40Z,madom,0.3.0,Logic Lab,MIT,131573,"Bilingual French/English toolkit on top of Manim: animated characters, backgrounds, weather, dialogues and voice-over"
+2026-12-14T18:35:42Z,refdeck,0.1.0,REFdeck Contributors,MIT,249187,"Lightweight, secure, local-first CLI tool for uploading reference images into development projects."
+2026-12-14T18:36:21Z,llama-index-readers-gnani,0.1.0,ANAMASGARD,MIT,12814,Gnani AI Prisma audio transcription reader for LlamaIndex
+2026-12-14T18:37:23Z,automatos-cli,0.1.0,,Apache-2.0,94403,Command-line client for driving an Automatos workspace alongside MCP (PRD-302).
+2026-12-14T18:37:30Z,llama-index-voice-agents-gnani,0.1.0,ANAMASGARD,MIT,25589,Gnani AI realtime voice agents for LlamaIndex
+2026-12-14T18:38:25Z,rainbow-barn,0.2,,MIT,24940,Generate colour-animal hostnames that are not yet in DNS
+2026-12-14T18:39:43Z,failsleuth,0.1.0,Basha Shaik,MIT,120846,"Test failure investigator built on LangGraph: cluster CI test failures by fingerprint, tell regressions from flaky, environment and test-data problems, find the suspect commit and draft reviewed bug…"
+2026-12-14T18:40:09Z,numen-agent-kit,0.0.1,,Apache-2.0,85840,AG-UI agents and clients for Numen Matrix rooms.
+2026-12-14T18:40:11Z,numen-agent-kit-tui,0.0.1,,Apache-2.0,14209,Textual chat client for numen-agent-kit.
+2026-12-14T18:42:32Z,i18n-gates,1.0.0,Rivel BABINDAMANA KOUKEBA,MIT,765379,"Catch broken translations before your users do: one CI gate for iOS, Android, Flutter, Go and web catalogs."
+2026-12-14T18:50:45Z,unixdev-report,2.0.0,Emmanuel Bocquet,MIT,2098439,Rapports PDF techniques au style UnixDev / Technical Report (WeasyPrint) : API Python et conversion Markdown vers PDF.
+2026-12-14T18:51:43Z,qdcg,0.0.1,"Samyak <samyak.bambole07@gmail.com>, Saransh <osaka242128@gmail.com>, Soham <soham.geedh5352@gmail.…",Apache-2.0,12840159,"Queryable Directed Code Graph: implementation, agent tool interface and skill for syntactic and semantic aware codebase understanding"
+2026-12-14T18:51:57Z,name2demo,0.1.0,Xiyan Zhou,MIT,114318246,Blazing-fast Rust + Polars/Pandas demographic (gender & US race/ethnicity) inference from personal names
+2026-12-14T18:52:00Z,sqlkeeper,0.1.0,Julian Hicks <julian@levhicks.com>,MIT,359104,A lorekeeper and gatekeeper for your agentic SQL queries
+2026-12-14T18:53:24Z,rustypipe,0.4.3,"Michaela Nogolová, Lennert De Smet",MPL-2.0,2853787,UDPipe 2 inference with a Rust core and PyTorch models
+2026-12-14T18:54:08Z,gfschema,0.2.0,,,38505,"The design-database schema shared by gflvs (LVS) and gfpex (PEX): geometry, layers, extracted layouts, technology"
+2026-12-14T18:57:43Z,serpens-global-shortcut,0.1.0,,,10234,Application-defined global shortcuts for Serpens
+2026-12-14T18:57:44Z,serpens-autostart,0.1.0,,,1959,Serpens desktop plugin for autostart
+2026-12-14T18:57:46Z,serpens-shell,0.1.0,,,1804,Serpens desktop plugin for shell
+2026-12-14T18:57:47Z,serpens-os,0.1.0,,,1754,Serpens desktop plugin for os
+2026-12-14T18:59:23Z,teamwork-bench,0.0.1,Pebble ML,,4518,Summarize handoff completion in multi-agent runs.
+2026-12-14T19:00:21Z,bc-engines,0.1.14,Kotan Tech,GPL-3.0-or-later,2682041,"BoardCraft Engines from the command line: install, update and run chess, shogi, xiangqi, go and mancala engines"
+2026-12-14T19:01:15Z,pydantic-ai-importly,0.1.0,Importly <support@importly.io>,MIT,14751,"Importly tools for Pydantic AI agents: turn any video or audio link into files, transcripts and metadata."
+2026-12-14T19:05:55Z,nxglobe,0.0.1,"""nxTe.ch"" <info@nxte.ch>",,17783,Open an interactive 3D globe (WebGPU) from Python.
+2026-12-14T19:05:57Z,nxmap,0.0.1,"""nxTe.ch"" <info@nxte.ch>",,2744,nxMap for Python by nxTe.ch.
+2026-12-14T19:05:59Z,nxtreenote,0.0.1,"""nxTe.ch"" <info@nxte.ch>",,2864,nxTreeNote for Python by nxTe.ch.
+2026-12-14T19:07:09Z,stemwerk,0.0.1,Peter Zwart,BSD-3-Clause,543002,"stem: push-to-talk voice capture, transcription and grounding of spoken remarks to what is on screen, stored in Tiled (part of tegelwerk)"
+2026-12-14T19:09:16Z,pxr-usd-ui,26.11,,,12092863,User interface schemas used in OpenUSD
+2026-12-14T19:09:52Z,extraction-toolkit,0.1.0,GIA-UH,MIT,361611,"Local-first toolkit for encoder-only ONNX extractors: entities, relations and schema-first records."
+2026-12-14T19:09:54Z,pxr-usd-ui-dev,26.11,,,13623078,C++ headers and CMake config for developing with pxr-usd-ui
+2026-12-14T19:10:02Z,proefwerk,0.1.0,Peter Zwart,BSD-3-Clause,2698461,"proef: LaTeX editor for reviewing AI-assisted papers by voice (stem) and keyboard, with LLM edit proposals through a LiteLLM router (part of tegelwerk)"
+2026-12-14T19:11:14Z,gship,0.1.0,Bucephalus Studios,MIT,97506,"Upload your game's builds to Steam, itch.io, GOG and Game Jolt with one command."
+2026-12-14T19:12:59Z,fastmin,0.1.0,Hamid FzM <hamidfzm@gmail.com>,MIT,16998373,"Fast HTML, CSS and JavaScript minifier written in Rust, with no dependencies"
+2026-12-14T19:14:01Z,muscari,1.0.0,,Apache-2.0,933380,"Parts for learned sparse retrieval with Sentence Transformers, and SAE training for text encoders"
+2026-12-14T19:14:22Z,agentguard-audit,0.1.0,FtChekerNew,MIT,72544,"Zero-dependency security scanner for MCP configs, AI agent skills, and rule files."
+2026-12-14T19:14:23Z,ovos-skill-when,0.1.0a1,emkay-voice,Apache-2.0,302539,"Say it now, have it done when you want: anything you can ask, at 7, every weekday or when something happens - and hear and see what's planned. Made for Emkay, works on any OpenVoiceOS"
+2026-12-14T19:17:43Z,tuxva,0.2.1,NorthViax LLC <hello@tuxva.com>,MIT,17426,"Tuxva Guardian: ask before your AI agent acts. Allowed, waits for you, or blocked."
+2026-12-14T19:18:02Z,daydream-review,0.54.0,Kevin Anderson,Apache-2.0,1198533,"Agentic AI code review CLI for Git changes (Claude, Codex, Pi) that challenges each finding before reporting it"
