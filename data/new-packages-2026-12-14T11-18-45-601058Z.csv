@@ -1,0 +1,53 @@
+created_at,package,version,author,license,size,summary
+2026-12-14T10:20:10Z,iatrode-workspacehub-provider-antigravity,0.1.1.dev1,,,6639040,Antigravity execution Provider component for Workspace Hub (macOS arm64)
+2026-12-14T10:22:42Z,cxp-py,0.2.1,,MIT,51721,"Cryptographic Execution Gate & Shadow MCP Proxy for Python AI Agents (LangGraph, FastMCP, CrewAI)"
+2026-12-14T10:23:34Z,cakepy,0.1.0a1,Maxime Gateau <Maxime.Gateau@etu.unige.ch>,BSD-3-Clause,91980,Numerical optimization and regularized least squares
+2026-12-14T10:23:43Z,uaeguard,0.1.0,ttemucin,Apache-2.0,72438,"Detect and redact UAE personal data (Emirates ID, IBAN, phone, TRN) in Arabic, English and mixed text"
+2026-12-14T10:25:29Z,wheelwitness,0.1.4,Miriyala Dhanwinn <miriyaladhanwinn@gmail.com>,MIT,71139,Read-only compatibility gates for Python wheel release artifacts
+2026-12-14T10:27:25Z,toolbox24-mcp,0.1.0,ToolBox24 <contact@toolbox24.org>,MIT,238248,ISO 80000 & NIST SP 811 scientific unit converter and metrology MCP server
+2026-12-14T10:27:48Z,nem-explorer-mcp,0.1.0,SCADA Miner,MIT,9014,"AEMO MCP server for Australia's National Electricity Market (NEM): prices, generation, FCAS, bids. Stdio launcher for NEM Explorer by SCADA Miner."
+2026-12-14T10:28:10Z,kuonang,0.1.0,元极恒一 (tanbopiao),MIT,23379,"括囊 kuonang — 上下文压缩中间件的纯标准库单文件算子：JSON 统计压缩＋可逆留存＋MCP stdio。Context compression middleware: compress by default, retrieve the original anytime."
+2026-12-14T10:31:03Z,grader-engine,0.1.0,Kevin Nguyen,Apache-2.0,198321,"Trustworthy evaluation for robot policies and AI agents: corrected success rates, judge audits, failure analysis and an improvement loop."
+2026-12-14T10:33:19Z,stonetread,0.1.0,,Apache-2.0,85375448,"Run agents with persistent conversations, tool approvals, and resumable work."
+2026-12-14T10:37:09Z,shodh-crowd,0.1.0,Shodh AI <eng@shodh.ai>,MIT,92953,Antibody developability scoring from PDB/mmCIF/FASTA structure files
+2026-12-14T10:37:19Z,sstgam,0.3.0,Maitreya Mohapatra,MIT,109194,Shared-Shape Temporal GAM: explainable classification and regression on wide longitudinal feature matrices.
+2026-12-14T10:38:27Z,kuizmara,0.1.1,Kuizmara contributors,MIT,526561,Telegram WordSeek auto-solver userbot
+2026-12-14T10:39:16Z,muqgemi,0.1.0,اسمك <you@example.com>,MIT,18042,مكتبة بايثون للتفاعل مع Gemini: رفع ملفات، إرسال أسئلة، واستلام ردود.
+2026-12-14T10:39:56Z,vireolabs,1.0.0,,Proprietary: Vireolabs commercial license,9008,"Python client for `vireo serve --http`: current business facts, answer checks and a guard for your own agents."
+2026-12-14T10:40:46Z,agentcoffeebreak-guard,0.1.0,AgentCoffeeBreak,MIT,30993,"A tiny HTTP wrapper for AI agents: when a call hits a wall (429, 5xx flap, timeout), the patient retrying is offloaded to AgentCoffeeBreak instead of burning your session in a loop."
+2026-12-14T10:41:29Z,anndata-utils,0.1.0,Selman Ozleyen,"MIT License Copyright (c) 2026, Selman Ozleyen Permission is hereby granted, free of charge, to any…",30981,Read some or all of the fields of an AnnData store
+2026-12-14T10:42:28Z,tigrbl-codec-orjson,0.4.1,,Apache-2.0,18178,Serialize compact UTF-8 JSON with the optional orjson provider.
+2026-12-14T10:43:32Z,owlr,0.0.0a1,,Apache-2.0,5438,A smoke test for installing OWLR with Python
+2026-12-14T10:43:53Z,owlr-mcp,0.0.0a1,,Apache-2.0,5795,A smoke test for connecting an MCP client to OWLR
+2026-12-14T10:44:26Z,fontpkg-caveat-brush,1.96,,OFL-1.1,147838,"Caveat Brush font family, packaged for Python by fontpkg"
+2026-12-14T10:44:28Z,fontpkg-gfs-didot,1.0,,OFL-1.1,86518,"GFS Didot font family, packaged for Python by fontpkg"
+2026-12-14T10:44:30Z,fontpkg-sorts-mill-goudy,3.101,,OFL-1.1,100896,"Sorts Mill Goudy font family, packaged for Python by fontpkg"
+2026-12-14T10:44:32Z,fontpkg-parisienne,1.0,,OFL-1.1,41928,"Parisienne font family, packaged for Python by fontpkg"
+2026-12-14T10:44:48Z,smartpm,0.1.0,harshal3019,MIT,1035033,"Windows-first universal package manager: one safe, reversible CLI for every ecosystem."
+2026-12-14T10:46:11Z,kimodo-mlx,0.1.1,,MIT AND Apache-2.0,154698,Local NVIDIA Kimodo SOMA 1.2 inference on Apple Silicon
+2026-12-14T10:52:58Z,waybackpro,1.0.0,HydzaDev,MIT,252458,"Recover the archived tweets, photos, videos and GIFs of a Twitter/X account from the Wayback Machine, with an offline gallery."
+2026-12-14T10:54:21Z,voroa,0.0.1,,MIT,26856,"Voroa SDK - define durable workflow tasks that Voroa runs, retries and records."
+2026-12-14T10:56:15Z,mcptally,0.1.1,,MIT,127666,"Privacy-first usage metrics for MCP servers, on OpenTelemetry, Prometheus and Grafana"
+2026-12-14T10:57:30Z,doxo,0.2.4,Olivier Bautheac,MIT,160779,"A repeatable, auditable literature search for one research question: one command, one subcommand per stage."
+2026-12-14T10:57:42Z,redme-shield,6.2.1,"""AI3 Inc."" <support@redme.ai>",MIT,227664,The World's First Open-Source AI Attack Defense Harness — Zero-dependency 1-line ASGI / WSGI middleware & active Mirage deception against autonomous AI hacking tools.
+2026-12-14T10:59:20Z,hammerheaddb,0.0.1,Surajit Das,MIT,5438,"A small learning database for sealed, queryable reports"
+2026-12-14T10:59:55Z,cocotbext-can,0.1.0,Viswa Marepalli,,19103,Classical CAN and CAN FD verification for cocotb
+2026-12-14T11:01:07Z,steinerx,0.1.0,,MIT,1962165,"Fast Steiner tree, prize-collecting Steiner, and shortest-path routines implemented in Rust"
+2026-12-14T11:01:41Z,isis-report-core,0.1.0,,MIT,4721619,Optional native core for isis-report-lib: a fast XLSX writer (PyO3 + rust_xlsxwriter)
+2026-12-14T11:02:32Z,auth0-teams-python,1.0.0b0,Auth0,Apache-2.0,179441,Auth0 Teams Python SDK
+2026-12-14T11:04:19Z,ioc-scope-lite,0.1.0,Outshift Open <oss-github@cisco.com>,Apache-2.0,4300752,SCOPE Lite: a single host daemon that normalizes OTel sessions into a graph and runs MCE and failure-detection jobs on a thread pool
+2026-12-14T11:07:10Z,sdmx-validation,0.1.0,,,139795,Validate SDMX-CSV datasets against SDMX structural metadata from a Fusion Metadata Registry
+2026-12-14T11:07:32Z,lakeguard-ai,0.1.0,Kshitij D Gupta,MIT,84506,Safe agentic data engineering harness for Databricks and Delta Lake
+2026-12-14T11:11:03Z,gita-engine,1.0.0,Pranjal Gulati,MIT,1138594,Structural diffs and evidence-backed entity history for agents and developers
+2026-12-14T11:11:11Z,obrian,0.0.1,,MIT,801100,OBrian — the omni runtime for open brain foundation models
+2026-12-14T11:12:19Z,aishield-pro,1.0.0,AIShield Creator <gatehexon.cyber271@gmail.com>,,9430,"Enterprise AI Middleware: Cut LLM API Costs by 70%, Block PII Leaks, Auto-Heal Broken JSON & Multi-Provider Fallback."
+2026-12-14T11:12:26Z,vre-base,1.0.0,The Virtmat Tools Team <virtmat-tools@lists.kit.edu>,BSD-3-Clause,107894,"Language-agnostic runtime, utilities and plugin framework of the Virtmat tools"
+2026-12-14T11:13:12Z,vre-ui,1.0.0,The Virtmat Tools Team <virtmat-tools@lists.kit.edu>,BSD-3-Clause,84971,Command-line interface and Jupyter kernel for the Virtmat languages
+2026-12-14T11:13:42Z,vre-texts,1.0.0,The Virtmat Tools Team <virtmat-tools@lists.kit.edu>,BSD-3-Clause,162567,textS: domain-specific language for scientific computing
+2026-12-14T11:14:16Z,vre-textm,1.0.0,The Virtmat Tools Team <virtmat-tools@lists.kit.edu>,BSD-3-Clause,185912,textM: domain-specific language for atomic and molecular modeling
+2026-12-14T11:14:37Z,rosim,0.0.1,Graeme Guthrie,MIT,3421,Real options valuation and analysis by Monte Carlo simulation.
+2026-12-14T11:15:01Z,install-os-in-usb,0.2.0,Hacking Labs APS <info@hackinglabs.it>,GPL-3.0-or-later,123006,Installa un sistema operativo (Windows o Linux) su un disco USB esterno partendo da una ISO.
+2026-12-14T11:15:43Z,buildworker,0.1.0,,,9398,A lightweight build system driven by config.py
+2026-12-14T11:16:48Z,gevanni-cli,0.46.0,,MIT,26622,Command line client and Python client library for the gevanni REST API
+2026-12-14T11:17:32Z,technas-accounts,0.1.0,Technas,MIT,24209,"Technas Accounts: resolve, read and manage your app's users from a Python server. The thin package for accounts only; `technas` bundles every product."
+2026-12-14T11:18:29Z,tpl3k,0.3.0,,,13341456,Generates projects from templates and keeps them up to date.
