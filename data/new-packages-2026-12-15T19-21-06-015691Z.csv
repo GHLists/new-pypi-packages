@@ -1,0 +1,27 @@
+created_at,package,version,author,license,size,summary
+2026-12-15T18:21:42Z,pierc,0.0.0,,,2586,Pier compiler — placeholder. Not yet released. See https://github.com/apmaricich/Pier
+2026-12-15T18:25:05Z,neuro-agent-memory,0.2.1,Neuro,MIT,239926,"Zero-LLM local biophysical memory MCP server for AI agents (CPU-only, crore-scale SQLite WAL + FTS5)."
+2026-12-15T18:26:39Z,rayopdf,1.4.0,,Apache-2.0,9873280,"Convert PDF files to Markdown, JSON, chunks for retrieval, HTML and text, in process"
+2026-12-15T18:28:53Z,diario-tui,0.3.0,Marcelo Bezerra <bezerra@ufg.br>,MIT,50945,"Terminal app for class diaries: lessons, students and attendance, edited in vim, imported from UFG diário de turma PDFs"
+2026-12-15T18:29:22Z,pyspark-nodecode,0.1.0,Foresight Labs <hi@nodecode.ai>,Apache-2.0,27971,"PySpark UDFs and DataFrame transforms for Nodecode Cyber v1 and Decide v1 APIs (completions, batched Pandas UDF inference, and read-only security audits)"
+2026-12-15T18:30:35Z,ignition-lint,0.3.0,Mustry Solutions,MIT OR Apache-2.0,37025198,"A fast linter for Ignition 8.3 projects: Perspective views, Jython scripts, expressions and gateway resources."
+2026-12-15T18:30:44Z,turboproof,0.0.0,"Alper Altuntas, NCAR",Apache-2.0,3310,"Machine-checked equivalence of Fortran kernels and their C++ ports, from compiler syntax trees (flang/clang) to Lean 4"
+2026-12-15T18:32:08Z,capcut-prep,0.1.0,,MIT,22464,"Asset preparation tools for CapCut template creators: photo prep, captions, preview checks, save-ratio tracking"
+2026-12-15T18:37:51Z,radarbg-ai,1.0.0,,MIT,12223,"Zero-config pay-per-call AI CLI (Python): LLM chat, URL-to-JSON extract, Live Web SERP, Whisper transcription, translate & i18n JSON (100 free calls, no card)."
+2026-12-15T18:47:58Z,seal,0.14.0,"Martin Matouš <m@matous.dev>, Barbora Winterová <winterova@mail.muni.cz>",GPL-3.0-only,133768,A tool to perform richness-extent-grain analyses
+2026-12-15T18:57:39Z,nexional,0.1.0,Nexional <hola@nexional.com>,MIT,63626,"Official Python SDK for the Nexional API: contacts, inbox, bookings, CRM, quotes, marketing, workflows and webhooks."
+2026-12-15T19:00:06Z,splitfetch,1.0.0,Odile Labs,,12248,"Check AI workflow costs with model and API prices, retry limits and budget decisions"
+2026-12-15T19:01:29Z,stealth-mcp-server,0.1.0,,MIT,413506,MCP server for AI-driven browser automation with browser-stealth integration
+2026-12-15T19:02:06Z,sparkometer,1.0.0,Christopher Stark <chris@houseofstark.ai>,MIT,703218,"Physical LLM inference status panel for USB-C smart screens — tok/s, TTFT, KV cache and GPU health at a glance."
+2026-12-15T19:04:49Z,m45wxcontrols,0.5.1,Steffen Schultz <steffenschultz@mailbox.org>,MIT,122068,Custom control wrappers for wxPython by M45Development.
+2026-12-15T19:07:31Z,ytap,3.2.0,Mathieux83,MIT,46636,Search YouTube and play audio from the terminal with mpv or VLC
+2026-12-15T19:12:39Z,backbone-cli,0.0.1,,,2190,Placeholder. Install the Backbone CLI from your Backbone instance (Settings > CLI).
+2026-12-15T19:13:18Z,ploneasgi,1.0.0a1,Érico Andrei <ericof@plone.org>,GPL-2.0-only,97344,Run Plone under an ASGI server
+2026-12-15T19:13:59Z,naip-config,0.1.1,,MIT,18358,"Settings for Nairn AI Projects: typed environment readers, the canonical variable names, and pydantic-settings blocks for apps"
+2026-12-15T19:14:01Z,naip-cost,0.3.0,,MIT,14655,"Cost metering for Nairn AI Projects: one dated price table, usage normalisation, ledger with attribution, budget guard"
+2026-12-15T19:14:02Z,naip-obs,0.6.0,,MIT,24942,"Observability for Nairn AI Projects: structured logs, OpenTelemetry traces, LLM spans with usage and cost (Langfuse via OTLP)"
+2026-12-15T19:14:37Z,gptbpe,0.1.0,Ananda Rimal,MIT,795310,A GPT-2-inspired byte-level BPE tokenizer built from scratch
+2026-12-15T19:14:59Z,tms29,0.1.0,Onur Yüksel,MIT,17168,TMS 29 / IAS 29 inflation restatement of Turkish lira series with pandas
+2026-12-15T19:17:21Z,ryvet,0.0.1,,MIT,3280,"Placeholder for ryvet, a Rust framework for building dashboards with AI."
+2026-12-15T19:17:52Z,theeconomicnode,0.1.4,The Economic Node,MIT,10885,Load the open data behind The Economic Node's studies of Bitcoin as an economic system.
+2026-12-15T19:17:57Z,dockyard,0.1.1,,MIT,40746,Read-only MCP server for Kubernetes and Docker
