@@ -1,0 +1,63 @@
+created_at,package,version,author,license,size,summary
+2026-12-15T13:54:45Z,propulsiontwin,0.1.2,,,636462,"AI-assisted aircraft propulsion design, thermodynamic simulation, performance analysis and optimization platform"
+2026-12-15T16:07:19Z,ecosim-common,0.1.0,Maurice Mueller <maurice.mueller@bitraven.de>,Apache-2.0,167807,Common utilities and abstractions for eCoSim
+2026-12-15T16:18:13Z,ecosim-common-fmpy,0.1.0,Maurice Mueller <maurice.mueller@bitraven.de>,Apache-2.0,31992,Common utilities and abstractions for the fmpy part of eCoSim
+2026-12-15T16:18:23Z,ecosim-server,0.1.0,Maurice Mueller <maurice.mueller@bitraven.de>,Apache-2.0,155467,The server to handle the eCoSim clients
+2026-12-15T16:18:39Z,ecosim-client-fmu-v2,0.1.0,Maurice Mueller <maurice.mueller@bitraven.de>,Apache-2.0,23228,The FMU v2 client for the eCoSim project
+2026-12-15T16:18:46Z,ecosim-client-fmu-v3,0.1.0,Maurice Mueller <maurice.mueller@bitraven.de>,Apache-2.0,22504,The FMU v3 client for the eCoSim project
+2026-12-15T16:20:12Z,ecosim-client-matlab,0.1.0,Maurice Mueller <maurice.mueller@bitraven.de>,Apache-2.0,19831,The matlab client for the eCoSim project
+2026-12-15T16:20:29Z,ecosim-client-pyro5,0.1.0,Maurice Mueller <maurice.mueller@bitraven.de>,Apache-2.0,19033,The pyro client for the eCoSim project
+2026-12-15T16:20:31Z,nexteval-bench,1.0.1,,MIT,968082,Agent benchmark for interactive derivative-free optimization environments.
+2026-12-15T16:20:43Z,ecosim-client-python,0.1.0,eASiMOV <easimov@iai.kit.edu>,Apache-2.0,23739,The client for Python models of the eCoSim project
+2026-12-15T16:20:53Z,ecosim-cli,0.1.0,eASiMOV <easimov@iai.kit.edu>,Apache-2.0,137354,"The ecosim command to write, check and run a simulation locally"
+2026-12-15T16:21:05Z,ecosim-hpc,0.1.0,Glen Hunter <glen.hunter@kit.edu>,Apache-2.0,28435,HPC interface for the eCoSim Project
+2026-12-15T16:25:34Z,sigvard,0.1.0,Sigvard AI <support@sigvard.ai>,MIT,806228,The official Python client for the Sigvard API.
+2026-12-15T16:30:14Z,rucks,0.10.0,Mohammed Ghannam,Apache-2.0,154276,Multi-language work counter using tree-sitter
+2026-12-15T16:32:24Z,native-dlm,0.1.3,brandonh-msft,MIT,28841,"Typed, inline Python decisions backed by the System One API"
+2026-12-15T16:33:10Z,orkosi,0.1.0,Orkosi,MIT,51102,"The official Python library for the Orkosi API: create products, run tasks, publish to social networks and manage ads from your own code."
+2026-12-15T16:34:26Z,pyc2ray,1.0.0,"Patrick Hirling, Michele Bianco, Sambit K. Giri",GPL-3.0,930150,Python-wrapped and Accelerated version of C2Ray
+2026-12-15T16:35:01Z,lightspeed-agent-base,0.1.0,,Apache-2.0,416836,Shared DeepAgents execution core for OpenShift Lightspeed
+2026-12-15T16:39:48Z,keras-deep-learning,0.1.0,Dhruv,MIT,101696,Deep Learning MSc CS Practical Examination Solution Notebooks (Sets 1-10) in Keras/TensorFlow
+2026-12-15T16:40:08Z,krag-memory,0.1.0,Selim Keskin,Apache-2.0,332558,Bitemporal agent memory on a single PostgreSQL — hybrid retrieval (BM25 + vector + graph + temporal) with MCP server
+2026-12-15T16:40:55Z,gitspark,0.1.0,,,183964,"DevSecOps scanner for git repositories: leaked secrets, risky code patterns, .env and config checks."
+2026-12-15T16:41:57Z,informix-thin,1.0.0,,MIT,142379,Pure Python DB-API 2.0 driver for IBM Informix over the native SQLI protocol
+2026-12-15T16:44:37Z,fairmailer,0.2.0,,MIT,8689,Official zero-dependency Python SDK for the FairMailer transactional email API.
+2026-12-15T16:46:39Z,ladeira,0.1.0,Rene,BSD-3-Clause,175336,"Lapse-rate And barometric Downscaling by Exact Integration through Reference Atmospheres – sharpen coarse 2 m temperature, surface pressure and TCWV with a high-resolution DEM along anchored AFGL sta…"
+2026-12-15T16:47:42Z,tiksave-api,0.1.2,miftahganz,MIT,11938,Zero-dependency Python client SDK for the TikSave API gateway.
+2026-12-15T16:48:29Z,nodex-harness,0.1.0,nodex-harness,AGPL-3.0-only,24985,The nodex harness in one install: road drainage hydraulics (nodex-hydro) and structural FEA (opennodex) behind one command and one MCP server.
+2026-12-15T16:48:30Z,fontpkg-belleza,1.3,,OFL-1.1,37781,"Belleza font family, packaged for Python by fontpkg"
+2026-12-15T16:48:32Z,fontpkg-petrona,2.1,,OFL-1.1,235075,"Petrona font family, packaged for Python by fontpkg"
+2026-12-15T16:48:35Z,fontpkg-cormorant-infant,4.1,,OFL-1.1,542754,"Cormorant Infant font family, packaged for Python by fontpkg"
+2026-12-15T16:48:37Z,fontpkg-gloria-hallelujah,1.4,,OFL-1.1,40183,"Gloria Hallelujah font family, packaged for Python by fontpkg"
+2026-12-15T16:49:00Z,aegisaws,0.1.0,,Apache-2.0,61040,Essential security posture checks for AWS accounts.
+2026-12-15T16:49:29Z,parallax-align,0.1.0,Alexander Tarashansky,MIT,106185,PARALLAX: Single-setting three-phase structural-evolutionary translated DNA-to-protein sequence aligner
+2026-12-15T16:50:06Z,chatgpt-connect,0.1.1,Reinier Hernández,MIT,26188,"Async Sign in with ChatGPT for local Python apps, with verified authentication and plan model discovery"
+2026-12-15T16:50:38Z,ironkit,0.1.0,,,9662,A Python security utilities package
+2026-12-15T16:50:57Z,neubau,0.2.0,scidax,MIT,257247,"PyTorch-native framework for building neural networks as explicit graphs of reusable, persistable nodes."
+2026-12-15T16:54:19Z,coop-scraper,0.1.0,Buğrahan Saka,MIT,30198,"Scrape coop.ch (Coop Switzerland) category listings and product pages with Python: prices, unit prices, promotions, ratings, GTIN and availability."
+2026-12-15T16:54:20Z,jafiz,0.4.0,binado,MIT,53448,Persistent disk memoization for scientific Python functions
+2026-12-15T16:55:57Z,samide,1.2.125,SamIDE Team,Apache-2.0,6330890,SamIDE - 轻量级移动端 Web IDE，专为 Termux/Ubuntu 设计 - Lightweight Mobile Web IDE
+2026-12-15T16:56:55Z,geometadatatools,0.6.0,,MIT AND LicenseRef-WB-IGO-Rider,46888,"Lightweight tools to extract, analyze, and visualize metadata from raster and vector geospatial datasets."
+2026-12-15T17:01:44Z,ecosim,0.1.0,eASiMOV <easimov@iai.kit.edu>,Apache-2.0,11968,"Installs ecosim-cli, the ecosim command to write, check and run a simulation locally"
+2026-12-15T17:03:39Z,listeningpost-steadystate,0.1.0,Listening Post,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",134371,"Fail-closed sub-second CPU calibration, rare-class collapse prevention, and online conformal risk control for foundation encoders."
+2026-12-15T17:04:19Z,storeshelf,0.1.0,gvdb,Apache-2.0,68768,"Read an online store's products into one clean record: Shopify catalogues, WooCommerce, BigCommerce and any page with schema.org product data, with barcodes, ratings and a cheap check for whether a c…"
+2026-12-15T17:05:56Z,sirius-c,0.5.1,Jeremy Dixon,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",24513,First-party C language adapter (sirius.adapter.v1) for Sirius
+2026-12-15T17:06:20Z,fissure-cluster,0.1.0,Alexander Tarashansky,MIT,86780,Parameter-free multiscale statistical-flow hierarchical clustering for single-cell and high-dimensional data
+2026-12-15T17:06:21Z,rheon-sc,0.1.0,Alexander Tarashansky,MIT,99536,"Self-calibrating, splicing-free manifold flow, persistent-cohomology cycle, and non-equilibrium cell-fate inference at million-cell scale."
+2026-12-15T17:06:29Z,nomos-grn,1.0.1,Alexander Tarashansky <research@openevidence.com>,MIT,74954,"Parameter-free causal gene regulatory network inference, context-aware regulons, and nonlinear in-silico perturbation at million-cell scale."
+2026-12-15T17:06:50Z,agent-output-guardrails,2.0.0,,Apache-2.0,115442,"Validate AI replies, redact personal data and check claims against a source."
+2026-12-15T17:08:44Z,storeprint,0.1.0,gvdb,Apache-2.0,105815,"Find out what an online store runs on: platform, Shopify theme and apps, payment methods and buy-now-pay-later, bot protection, social accounts and currency."
+2026-12-15T17:09:43Z,meniscus-sc,0.2.0,Alexander Tarashansky <alec@openevidence.com>,MIT,82618,"Unified zero-tuning count-physics preprocessing for single-cell RNA-seq: joint ambient decontamination, calibrated doublet detection, denoising, and batch-aware latent representation."
+2026-12-15T17:09:44Z,solstice-spatial,0.2.0,Alexander Tarashansky <alec@openevidence.com>,MIT,83270,"Unified parameter-free spatial operator framework for tissue domains, calibrated spatially variable genes, and physics-informed causal cell-cell communication"
+2026-12-15T17:09:45Z,fulcrum-sc,0.2.0,Alexander Tarashansky <atarashansky@openevidence.com>,MIT,106884,Parameter-free continuous manifold differential abundance and transcriptional state-shift testing for single-cell genomics
+2026-12-15T17:10:11Z,ddtrace-coverage,0.0.1a1,"""Datadog, Inc."" <dev@datadoghq.com>",BSD-3-Clause OR Apache-2.0,7599,"Line coverage bookkeeping for Datadog test optimization, stdlib only."
+2026-12-15T17:10:35Z,continuity-cli,1.0.0,Hackerware <hello@hackerware.com>,Copyright (c) 2025 Hackerware. All rights reserved. This software and associated documentation file…,7836,Continuity by Hackerware: persistent decision memory for AI coding tools. Runs @continuity/cli (the Continuity CLI); needs Node.js 18+.
+2026-12-15T17:10:35Z,getcontinuity,1.0.0,Hackerware <hello@hackerware.com>,Copyright (c) 2025 Hackerware. All rights reserved. This software and associated documentation file…,7814,Continuity by Hackerware: persistent decision memory for AI coding tools. Runs @continuity/cli (the Continuity CLI); needs Node.js 18+.
+2026-12-15T17:10:36Z,continuity-mcp-server,1.0.0,Hackerware <hello@hackerware.com>,Copyright (c) 2025 Hackerware. All rights reserved. This software and associated documentation file…,7957,Continuity by Hackerware: persistent decision memory for AI coding tools. Runs @continuity/mcp (the Continuity MCP server); needs Node.js 18+.
+2026-12-15T17:12:19Z,alibabacloud-accessanalyzer20240201,1.0.0,Alibaba Cloud SDK,Apache License 2.0,94632,Alibaba Cloud AccessAnalyzer (20240201) SDK Library for Python
+2026-12-15T17:15:21Z,gexkit,0.1.0,gvdb,Apache-2.0,54017,"Options gamma exposure (GEX), gamma walls, gamma flip, pin zones, options flow side classification and vectorised Black-Scholes, as plain Python functions."
+2026-12-15T17:15:25Z,polygon-flatfiles,0.1.0,gvdb,Apache-2.0,51541,"Polygon.io (Massive) flat files to clean, crash-safe Parquet: stock trades and quotes with DuckDB, the OPRA options tape with PyArrow."
+2026-12-15T17:16:00Z,spacylize,0.1.0,Stephan Baier,MIT,98459,"Distills large language models into compact spaCy models via generated, validated training data."
+2026-12-15T17:16:19Z,alibabacloud-workorder20181012,1.0.0,Alibaba Cloud SDK,Apache License 2.0,13164,Alibaba Cloud Workorder (20181012) SDK Library for Python
+2026-12-15T17:18:00Z,bmcl-connector,0.1.0,Business Model Consulting LLC,MIT,31613,"What a BMCL data warehouse connector imports and runs inside: settings by predicate, the endpoints reader, and the child process that runs dlt's extract and normalize."
+2026-12-15T17:18:00Z,bmcl-function,0.1.0,Business Model Consulting LLC,MIT,56121,"What a BMCL data warehouse function is written with: the row's files and the service's connection a call is given, the child process a worker runs its calls in, and the commands that try a function a…"
