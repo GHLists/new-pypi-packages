@@ -1,0 +1,41 @@
+created_at,package,version,author,license,size,summary
+2026-12-15T19:21:11Z,bistpanel,0.1.0,Onur Yüksel,MIT,66515,Survivorship-bias-free Borsa Istanbul firm panel from public sources: daily bulletins and KAP financial statements
+2026-12-15T19:22:22Z,naip-neo4j,0.1.1,,MIT,26745,"Neo4j for Nairn AI Projects: one sync and async driver wrapper with Aura-safe defaults, bounded retries and JSON-safe values"
+2026-12-15T19:22:23Z,naip-llm,0.3.0,,MIT,23520,"One way for every Nairn AI Projects app to call a model: Anthropic or OpenRouter/OpenAI by config, with tracing, cost, retries, fallback models, truncation/refusal/invalid-output guardrails and budge…"
+2026-12-15T19:22:29Z,naip-alerts,0.2.0,,MIT,41118,"Alerting for Nairn AI Projects: ntfy and Slack delivery, dedupe, quiet hours, JSONL history, and a dead-man's-switch heartbeat"
+2026-12-15T19:23:42Z,dora-pose-tree,0.1.1,Dora Robotics Contributors,Apache-2.0,1536445,Zero-allocation time-indexed SE(3) transform tree for the Dora robotics ecosystem
+2026-12-15T19:24:02Z,python-cosori-kettle,0.1.1,Andrew Mitchell,MIT,59228,Local Bluetooth control for the Cosori CS108-NK smart gooseneck kettle.
+2026-12-15T19:25:38Z,naip-evals,0.1.1,,MIT,50013,"Regression and policy checks for Nairn AI Projects: prompt cache, routing, cost, latency and output assertions for CI"
+2026-12-15T19:26:37Z,atlas-fab,1.0,VoxJusticia,GPL-3.0-only,2851688,"Modeleur STL / STEP libre (scans, CAO, impression 3D). Outil personnel, 100 % vibecoding, pas un dispositif médical. Free STL / STEP modeller, 100 % vibe-coded, not a medical device."
+2026-12-15T19:27:35Z,drex-prime-agent,0.1.0,Nace.AI,Apache-2.0,30799,"Prime Agent skill: calibrated decisions (noul, choice, score) from Drex, called from Prime Agent's Python kernel."
+2026-12-15T19:28:31Z,aiosse,1.0.0,Nathan Zilora <njz@cvm.com>,MIT,2847696,"Asyncio Server-Sent Events client on aiohttp, with a Cython parser"
+2026-12-15T19:30:21Z,lz4-cp315,4.4.5,Jonathan Underwood,,583612,LZ4 Bindings for Python
+2026-12-15T19:30:45Z,Products.ZInSync,1.0.0rc1,Hugo Ramos,ZPL-2.1,179271,"Zope product: compare objects between Zope servers by content, see what changed and on which side, and copy it with preview and undo"
+2026-12-15T19:34:45Z,pkbs,0.10.0,mumusds,AGPL-3.0-or-later,30129065,个人知识库：采集、清洗、分类、归档，检索交给 QMD
+2026-12-15T19:35:16Z,livekit-plugins-trelis,0.1.0,,MIT,259649,"LiveKit Agents plugin for Trelis Streaming ASR, Streaming TTS, and Conversational Gemma."
+2026-12-15T19:36:53Z,pipecat-trelis,0.1.0,,MIT,283973,"Pipecat voice pipeline plugin for Trelis Streaming ASR, Streaming TTS, and Conversational Gemma."
+2026-12-15T19:42:14Z,aind-acquisition-builder,0.2.0,Allen Institute for Neural Dynamics,MIT,170894,Stage multi-rig recordings into one session and assemble its aind-data-schema metadata
+2026-12-15T19:45:03Z,fints-oca,5.0.1.1,mt-software-de,LGPL-3.0-or-later,213675,"Pure-python FinTS 3.0 (formerly known as HBCI) implementation, fork of fints for the Odoo Community Association addons"
+2026-12-15T19:48:59Z,stormrider-mcp,0.3.1,makersradar,MIT,165859,"Real-time eyes and hands for AI agents on Windows: local vision + 120 Hz mouse control, as an MCP server and local hub. Open-source computer use with local vision."
+2026-12-15T19:51:31Z,cuimagehash,0.1.0,Enrico Shippole,,2229,Add your description here
+2026-12-15T19:51:49Z,posit-connect-user-manager,0.3.1,,MIT,13810352,"TUI for managing Posit Connect users, local groups, and content access"
+2026-12-15T19:54:51Z,dogscope,0.0.2,"Weishan Li, Dave Bunten, Gregory Way",BSD-3-Clause,1622882,"Whole-image difference-of-Gaussians blob features for image quality control, as per-image table columns"
+2026-12-15T19:55:11Z,doppelt,0.1.0,Dani Perez,MIT,100738,Open-source automated data retention with built-in privacy controls
+2026-12-15T19:55:32Z,pyigras,1.0.0,The Economist <29724411+econcz@users.noreply.github.com>,MIT,32009,Imputation-Initialized Generalized RAS
+2026-12-15T19:57:03Z,parallelproj,3.0.0,Georg Schramm <georg.schramm@kuleuven.be>,Apache-2.0,581184,Python tools for PET projection and reconstruction workflows.
+2026-12-15T20:01:51Z,Abdullah-AL-tweety,0.1.0,Abdullah,MIT,68219,Arabic text processing and analysis library
+2026-12-15T20:02:18Z,skail-platform-runtime,2.0.0,Skail,Apache-2.0,113453,Durable Skail runtime for Python
+2026-12-15T20:02:53Z,calloc,0.1.0,,,3209,Allocate zero-filled Python byte buffers by element count and size
+2026-12-15T20:05:43Z,getenvdoctor,0.1.0,,MIT,8527,Check dotenv files against a template without printing values
+2026-12-15T20:07:11Z,aind-bwcd-rig-ops,0.2.0,Allen Institute for Neural Dynamics,MIT,105059,Move recordings off BWCD rig PCs into a shared session folder on the stage share
+2026-12-15T20:08:45Z,sandboost,0.2.2,,MIT,69642,"Lightweight, zero-dependency Python SDK for Sandboost Linux KVM and GPU Windows sandboxes."
+2026-12-15T20:10:24Z,athena-mcp,1.4.2,Aaryan Rawat <aaryan28rwt@gmail.com>,Apache-2.0,537598,"Athena: Local-First, Evidence-Backed Multi-Language Git & AST Change Intelligence, Breaking-Change, and Release Notes MCP Server"
+2026-12-15T20:12:18Z,solarian-voice,0.1.0,Raul Garreta <raul@solarian.dev>,Apache-2.0,68772,"Speech in and out for Solarian robots: transcribe what people say, speak what the robot says."
+2026-12-15T20:12:30Z,fayers-configs,0.2.0,alexfayers,,8568,Add your description here
+2026-12-15T20:13:24Z,solarian-agibot,0.1.0,Raul Garreta <raul@solarian.dev>,Apache-2.0,53682,"What the Agibot humanoids (X2, A3) share in Solarian: the walking base, walk, gesture and body-language skills"
+2026-12-15T20:14:28Z,statuscheck-cli,0.1.0,,,7548,CLI que verifica si tus URLs responden y cuánto tardan
+2026-12-15T20:14:34Z,solarian-agibot-x2,0.1.0,Raul Garreta <raul@solarian.dev>,Apache-2.0,62006142,"Agibot X2 Ultra humanoid for Solarian: arms, head and walking base, its MuJoCo models, and the bridge to its ROS 2 SDK"
+2026-12-15T20:15:22Z,ledgermigrate,0.1.0,Ledgerwerk Contributors,Apache-2.0,657739,Standalone migration engine and historical benchmark lab for Ledgerwerk tools
+2026-12-15T20:16:49Z,fold-mb,1.5.0,Manish Kumbham <mk9654@stern.nyu.edu>,MIT,313099,"Gröbner-free algebraic & multi-loop Feynman integral reduction (linear, nonlinear/algebraic-matroid, Baikov syzygies, toric/tropical) via Finite Orbit-Lattice Decomposition"
+2026-12-15T20:17:20Z,redeal-mcp,0.1.0,Redeal <hello@redeal.dev>,MIT,47614,Model Context Protocol (MCP) server for Redeal sealed clearinghouse
+2026-12-15T20:18:08Z,lift-dlm,0.2.0,"Samyam Aryal, Huang Lin, Amir Sapkota",MIT,31575,Lag Interaction Framework for Testing (LIFT): tests of distributed-lag interaction in case-crossover studies
