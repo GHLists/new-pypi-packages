@@ -8,38 +8,42 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 01:18 UTC
+## Latest list — 2026-12-15 02:18 UTC
 
-New packages created between 2026-12-15 00:18 UTC and 2026-12-15 01:18 UTC.
+New packages created between 2026-12-15 01:18 UTC and 2026-12-15 02:18 UTC.
 
-[Full CSV](data/new-packages-2026-12-15T01-18-52-416453Z.csv)
+[Full CSV](data/new-packages-2026-12-15T02-18-46-553478Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-12-15 00:19:28 | [numerical-repertoire](https://pypi.org/project/numerical-repertoire/) | 0.1.0 | Summer Han | 108.2 kB | Measuring numerical repetition in long LLM conversations |
-| 2026-12-15 00:21:41 | [tracelytics](https://pypi.org/project/tracelytics/) | 0.1.0 | Ashish Patel | 111.6 kB | Streaming ingestion and transaction-aware chunking for very large logs and semi… |
-| 2026-12-15 00:21:49 | [zrb-cli-model](https://pypi.org/project/zrb-cli-model/) | 0.1.1 | Go Frendi Gunawan <gofrendias… | 33.0 kB | A pydantic-ai model whose decisions come from claude or agy, so zrb keeps its o… |
-| 2026-12-15 00:23:31 | [acps-region-sustain](https://pypi.org/project/acps-region-sustain/) | 1.0.0 | ACPs Region Sustain Team | 66.7 kB | 面向高中地理大题突破、政府产业规划调研与企业投资区位选择，基于 acps-sdk 2.1.0 的多智能体区域可持续发展分析引擎。Location Evalua… |
-| 2026-12-15 00:30:16 | [szl-lake](https://pypi.org/project/szl-lake/) | 0.1.0 | SZL Holdings | 150.7 kB | Unified receipt ledger. The HTTP server is the optional serve extra. |
-| 2026-12-15 00:32:55 | [deskreins](https://pypi.org/project/deskreins/) | 0.1.0 | Brunno Israel | 191.8 kB | Windows computer-use MCP server for any coding agent: a visible overlay, a stop… |
-| 2026-12-15 00:33:45 | [amaryl](https://pypi.org/project/amaryl/) | 0.9.0 |  | 6.3 MB | Calm founder board for stock Beads (bd >= 1.3.4): asks first, one answer writer. |
-| 2026-12-15 00:34:18 | [lossmon](https://pypi.org/project/lossmon/) | 1.0.1 | Erik P. | 24.3 kB | Stream your ML training progress (loss, GPU, ETA) to a DIY ESP32 desk display |
-| 2026-12-15 00:36:19 | [django-orm-bridge](https://pypi.org/project/django-orm-bridge/) | 0.2.1 |  | 215.0 kB | Django as the only schema authority: generate Rust models (serde structs, optio… |
-| 2026-12-15 00:36:19 | [terradune](https://pypi.org/project/terradune/) | 0.1.0 | Sathwik Golamari | 290.1 kB | Evidence-grounded agricultural Earth observation, spatiotemporal memory, determ… |
-| 2026-12-15 00:37:53 | [cellmetrics](https://pypi.org/project/cellmetrics/) | 0.1.0 | Selman Özleyen | 49.3 kB | Scores of single-cell models, as torchmetrics metrics |
-| 2026-12-15 00:38:38 | [mcp-audit-chain](https://pypi.org/project/mcp-audit-chain/) | 0.1.0 | The mcp-audit-chain authors | 161.0 kB | Tamper-evident audit log for MCP tool calls: recorded before the call runs, has… |
-| 2026-12-15 00:38:48 | [mcp-app-kit](https://pypi.org/project/mcp-app-kit/) | 0.1.0 | The mcp-app-kit authors | 43.2 kB | Serve MCP Apps (interactive UIs inside Claude and ChatGPT) from a Python MCP se… |
-| 2026-12-15 00:42:50 | [halter-harness](https://pypi.org/project/halter-harness/) | 0.0.0 |  | 3.4 kB | Placeholder for Halter, an open-source agent harness. Nothing usable yet. |
-| 2026-12-15 00:43:52 | [pyrepnix](https://pypi.org/project/pyrepnix/) | 0.1.0 | hamilton-sky | 144.9 kB | Local-first repository health orchestration for Python projects. A Python port… |
-| 2026-12-15 00:45:46 | [overtone-mlx](https://pypi.org/project/overtone-mlx/) | 0.1.0 |  | 84.2 kB | 48 kHz stereo audio bandwidth extension and codec restoration with MLX on Apple… |
-| 2026-12-15 00:49:32 | [puzzle-frontier](https://pypi.org/project/puzzle-frontier/) | 0.1.0 | SZL Holdings | 43.3 kB | Certified-unique logic puzzles beyond the published frontier + contamination-fr… |
-| 2026-12-15 00:49:34 | [szl-asset-registry](https://pypi.org/project/szl-asset-registry/) | 0.1.0 | SZL Holdings | 32.3 kB | Packaged snapshot of the SZL asset registry's legacy source-hint map (asset_map… |
-| 2026-12-15 00:50:12 | [webtrackly](https://pypi.org/project/webtrackly/) | 1.0.0 | BuildTM LLC <support@webtrack… | 21.2 kB | Official Python client for the WebTrackly API: domain lists by TLD zone and by… |
-| 2026-12-15 00:53:52 | [liannu](https://pypi.org/project/liannu/) | 2.0.0 |  | 3.2 MB | SQL 安全引擎：在执行前给出确定性的判定（放行 / 拦截 / 错误） |
-| 2026-12-15 01:03:09 | [kdsplines](https://pypi.org/project/kdsplines/) | 0.1.0a1 | Philipp Hartmann, Felix Störck | 398.5 kB | Interpolating splines of arbitrary degree in knot-derivative coordinates |
-| 2026-12-15 01:05:53 | [drex-freehand](https://pypi.org/project/drex-freehand/) | 0.1.0 | Nace.AI | 32.4 kB | Freehand skill: calibrated decisions (noul, choice, score) from Drex, run throu… |
-| 2026-12-15 01:06:19 | [lbpscreen](https://pypi.org/project/lbpscreen/) | 0.1.0 | Francis John Raymundo | 1.1 MB | In silico screening of bacterial strains for live biotherapeutics using AGORA2… |
-| 2026-12-15 01:07:48 | [webin-mcp](https://pypi.org/project/webin-mcp/) | 1.0.0 | Webin Studio <support@webinst… | 41.2 kB | Unified all-access MCP stdio bridge for Webin Studio's 12 live Cloudflare Worke… |
-| 2026-12-15 01:09:19 | [avl-ahb](https://pypi.org/project/avl-ahb/) | 0.1.0 | avl | 67.1 kB | Apheleia Verification Library - AMBA Advanced High-performance Bus (AHB5 and AH… |
-| 2026-12-15 01:12:07 | [lutar-lean](https://pypi.org/project/lutar-lean/) | 0.1.0 | SZL Holdings | 1.4 MB | Thin Python wrapper that carries the lutar-lean Lean toolchain pin, lake manife… |
-| 2026-12-15 01:15:24 | [chunkadvisor](https://pypi.org/project/chunkadvisor/) | 0.1.0 | Aditya Rautaray <protosaditya… | 46.1 kB | Decide which text-chunking strategy and chunk size to use for your documents an… |
+| 2026-12-15 00:57:16 | [ceexp-core](https://pypi.org/project/ceexp-core/) | 3.0.1 | Nicolás León Parra | 4.2 MB | Optional Rust kernels for ceexp (certified Copeland-Erdős expansions) |
+| 2026-12-15 01:21:05 | [pywing](https://pypi.org/project/pywing/) | 0.0.2 | pywing contributors | 479.2 kB | A minimal Python desktop framework with native webviews (WebView2, WKWebView, a… |
+| 2026-12-15 01:21:30 | [pyprompt-sdk](https://pypi.org/project/pyprompt-sdk/) | 2.5.1a1 |  | 171.9 kB | Type stubs for PyPrompt's Python modules, for editing PyPrompt projects in VS C… |
+| 2026-12-15 01:23:21 | [mat3ra-mcp-server](https://pypi.org/project/mat3ra-mcp-server/) | 2026.12.15.post0 | "Mat3ra.com" <info@mat3ra.com> | 41.9 kB | MCP server for the Mat3ra platform. |
+| 2026-12-15 01:26:31 | [risen-learning](https://pypi.org/project/risen-learning/) | 0.1.0 |  | 6.1 MB | Blackboard shared by AI Agents. The open client of Risen Learning: Write, Read,… |
+| 2026-12-15 01:28:56 | [silent-cartographer](https://pypi.org/project/silent-cartographer/) | 0.2.0rc1 |  | 107.4 MB | A persistent codebase knowledge graph answering precise, type-aware navigation. |
+| 2026-12-15 01:34:33 | [memloft](https://pypi.org/project/memloft/) | 0.0.0 |  | 2.3 kB | Back up Claude Code's memories, sync them across your machines, and consolidate… |
+| 2026-12-15 01:38:33 | [zh-style-mcp](https://pypi.org/project/zh-style-mcp/) | 0.1.1 | hc-xshh | 16.6 kB | MCP server for scanning Chinese drafts for AI-ish style tells (phrase list hits… |
+| 2026-12-15 01:40:39 | [scheduling-craft](https://pypi.org/project/scheduling-craft/) | 0.1.0a4 | Dietmar Wolz | 10.1 MB | Rust scheduling heuristics and validators with Python bindings |
+| 2026-12-15 01:40:44 | [yout-mcp](https://pypi.org/project/yout-mcp/) | 0.1.1 | "Yout.com" <hello@yout.com> | 30.1 kB | MCP server for Yout.com: format shift video and audio from YouTube, SoundCloud,… |
+| 2026-12-15 01:40:58 | [openfisca-morocco](https://pypi.org/project/openfisca-morocco/) | 0.18.19 |  | 1.2 MB | OpenFisca Rules as Code model for Morocco. |
+| 2026-12-15 01:42:10 | [wildphylo](https://pypi.org/project/wildphylo/) | 0.3.1 |  | 438.0 kB | Config-driven phylodynamics pipeline for wildlife disease |
+| 2026-12-15 01:44:36 | [aws_sdk_amplifygen3](https://pypi.org/project/aws_sdk_amplifygen3/) | 0.0.0 |  | 2.0 kB | Placeholder reserving the aws_sdk_amplifygen3 name. Not yet functional. |
+| 2026-12-15 01:44:47 | [aws_sdk_appconfigcloudextension](https://pypi.org/project/aws_sdk_appconfigcloudextension/) | 0.0.0 |  | 2.1 kB | Placeholder reserving the aws_sdk_appconfigcloudextension name. Not yet functio… |
+| 2026-12-15 01:44:58 | [aws_sdk_cloudextensions](https://pypi.org/project/aws_sdk_cloudextensions/) | 0.0.0 |  | 2.0 kB | Placeholder reserving the aws_sdk_cloudextensions name. Not yet functional. |
+| 2026-12-15 01:45:11 | [aws_sdk_credentialbroker](https://pypi.org/project/aws_sdk_credentialbroker/) | 0.0.0 |  | 2.1 kB | Placeholder reserving the aws_sdk_credentialbroker name. Not yet functional. |
+| 2026-12-15 01:46:29 | [aws_sdk_assurance](https://pypi.org/project/aws_sdk_assurance/) | 0.0.0 |  | 2.0 kB | Placeholder reserving the aws_sdk_assurance name. Not yet functional. |
+| 2026-12-15 01:47:06 | [aws_sdk_context](https://pypi.org/project/aws_sdk_context/) | 0.0.0 |  | 2.0 kB | Placeholder reserving the aws_sdk_context name. Not yet functional. |
+| 2026-12-15 01:47:19 | [aws_sdk_partnercentral_analytics](https://pypi.org/project/aws_sdk_partnercentral_analytics/) | 0.0.0 |  | 2.1 kB | Placeholder reserving the aws_sdk_partnercentral_analytics name. Not yet functi… |
+| 2026-12-15 01:51:12 | [shengsi-revokegate](https://pypi.org/project/shengsi-revokegate/) | 0.1.0 | tanbopiao | 21.6 kB | 生死簿·记忆读取撤销闸门：撤销在读取时强制执行，勾名者不放行、未入簿fail-closed、成对矛盾扣后留先、只扣不删，纯标准库零依赖 |
+| 2026-12-15 01:53:01 | [silent-cartographer-mcp](https://pypi.org/project/silent-cartographer-mcp/) | 0.2.0rc1 |  | 46.2 kB | An MCP server exposing the c10r code-graph CLI as tools. |
+| 2026-12-15 01:56:18 | [agent-handoff-tools](https://pypi.org/project/agent-handoff-tools/) | 0.1.0 | Agony13 | 27.8 kB | Scan, redact, diff and convert agent memory / handoff files (zero dependencies) |
+| 2026-12-15 01:56:33 | [api-5c5-2017](https://pypi.org/project/api-5c5-2017/) | 1.0.0 | 詹先觉（Zhan Xianjue） | 365.8 kB | API RP 5C5:2017 casing and tubing connection test load envelopes, load steps, a… |
+| 2026-12-15 01:57:50 | [twobit-api](https://pypi.org/project/twobit-api/) | 0.1.0 |  | 16.3 kB | Two Bit client for B2B people, company, job and email data |
+| 2026-12-15 01:58:53 | [apimend](https://pypi.org/project/apimend/) | 0.1.0 | apimend contributors | 676.9 kB | Dependabot for APIs: turns API changes into verified pull requests. |
+| 2026-12-15 02:00:29 | [news-utils](https://pypi.org/project/news-utils/) | 0.1.3 |  | 3.3 kB | 一个用于学习 Python 公共库构建和发布的示例工程 |
+| 2026-12-15 02:01:26 | [reaper-sandbox](https://pypi.org/project/reaper-sandbox/) | 0.1.0 | Thareeq Roshan | 142.7 kB | Run REAPER scripts, JSFX and test suites in a throwaway headless REAPER, locall… |
+| 2026-12-15 02:03:19 | [colregs](https://pypi.org/project/colregs/) | 0.3.13 |  | 19.6 MB | COLREGS 72 and its national amalgamations as language-neutral JSON: rule text,… |
+| 2026-12-15 02:05:02 | [cann-shmem](https://pypi.org/project/cann-shmem/) | 1.9.0.post20261214 |  | 46.2 MB | CANN SHMEM - shared memory communication library for Ascend NPU |
+| 2026-12-15 02:13:24 | [kilatpy](https://pypi.org/project/kilatpy/) | 0.1.0 | KilatPy / Haslab Team <team@h… | 159.7 kB | KilatPy - High-performance, native-accelerated Python Web API + AI-Native frame… |
+| 2026-12-15 02:14:18 | [cloumalib](https://pypi.org/project/cloumalib/) | 0.1.0 |  | 20.8 kB | Zero-dependency Mutual-TLS 1.3 Python client & CLI for the Cloudmaker cloud com… |

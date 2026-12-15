@@ -1,0 +1,32 @@
+created_at,package,version,author,license,size,summary
+2026-12-15T00:57:16Z,ceexp-core,3.0.1,Nicolás León Parra,MIT,4171244,Optional Rust kernels for ceexp (certified Copeland-Erdős expansions)
+2026-12-15T01:21:05Z,pywing,0.0.2,pywing contributors,MIT,479198,"A minimal Python desktop framework with native webviews (WebView2, WKWebView, and WebKitGTK)."
+2026-12-15T01:21:30Z,pyprompt-sdk,2.5.1a1,,,171858,"Type stubs for PyPrompt's Python modules, for editing PyPrompt projects in VS Code or any Pyright or mypy editor, and `pyprompt build` for their native apps"
+2026-12-15T01:23:21Z,mat3ra-mcp-server,2026.12.15.post0,"""Mat3ra.com"" <info@mat3ra.com>",,41939,MCP server for the Mat3ra platform.
+2026-12-15T01:26:31Z,risen-learning,0.1.0,,Apache-2.0,6135000,"Blackboard shared by AI Agents. The open client of Risen Learning: Write, Read, Deliberate and Decide through https://ai.dieidos.io; the Map of your code, on your machine."
+2026-12-15T01:28:56Z,silent-cartographer,0.2.0rc1,,Apache-2.0,107387914,"A persistent codebase knowledge graph answering precise, type-aware navigation."
+2026-12-15T01:34:33Z,memloft,0.0.0,,,2328,"Back up Claude Code's memories, sync them across your machines, and consolidate what each one learned, through a private git repo of your own"
+2026-12-15T01:38:33Z,zh-style-mcp,0.1.1,hc-xshh,MIT,16552,"MCP server for scanning Chinese drafts for AI-ish style tells (phrase list hits, sentence length, digit density)"
+2026-12-15T01:40:39Z,scheduling-craft,0.1.0a4,Dietmar Wolz,MIT,10124137,Rust scheduling heuristics and validators with Python bindings
+2026-12-15T01:40:44Z,yout-mcp,0.1.1,"""Yout.com"" <hello@yout.com>",MIT,30099,"MCP server for Yout.com: format shift video and audio from YouTube, SoundCloud, Vimeo and 1000+ sites to MP3, MP4, WAV and GIF, on your own computer, from Claude or any MCP client."
+2026-12-15T01:40:58Z,openfisca-morocco,0.18.19,,AGPL-3.0-or-later,1209035,OpenFisca Rules as Code model for Morocco.
+2026-12-15T01:42:10Z,wildphylo,0.3.1,,MIT,438010,Config-driven phylodynamics pipeline for wildlife disease
+2026-12-15T01:44:36Z,aws_sdk_amplifygen3,0.0.0,,Apache-2.0,2004,Placeholder reserving the aws_sdk_amplifygen3 name. Not yet functional.
+2026-12-15T01:44:47Z,aws_sdk_appconfigcloudextension,0.0.0,,Apache-2.0,2122,Placeholder reserving the aws_sdk_appconfigcloudextension name. Not yet functional.
+2026-12-15T01:44:58Z,aws_sdk_cloudextensions,0.0.0,,Apache-2.0,2039,Placeholder reserving the aws_sdk_cloudextensions name. Not yet functional.
+2026-12-15T01:45:11Z,aws_sdk_credentialbroker,0.0.0,,Apache-2.0,2053,Placeholder reserving the aws_sdk_credentialbroker name. Not yet functional.
+2026-12-15T01:46:29Z,aws_sdk_assurance,0.0.0,,Apache-2.0,1979,Placeholder reserving the aws_sdk_assurance name. Not yet functional.
+2026-12-15T01:47:06Z,aws_sdk_context,0.0.0,,Apache-2.0,1954,Placeholder reserving the aws_sdk_context name. Not yet functional.
+2026-12-15T01:47:19Z,aws_sdk_partnercentral_analytics,0.0.0,,Apache-2.0,2133,Placeholder reserving the aws_sdk_partnercentral_analytics name. Not yet functional.
+2026-12-15T01:51:12Z,shengsi-revokegate,0.1.0,tanbopiao,MIT,21611,生死簿·记忆读取撤销闸门：撤销在读取时强制执行，勾名者不放行、未入簿fail-closed、成对矛盾扣后留先、只扣不删，纯标准库零依赖
+2026-12-15T01:53:01Z,silent-cartographer-mcp,0.2.0rc1,,,46223,An MCP server exposing the c10r code-graph CLI as tools.
+2026-12-15T01:56:18Z,agent-handoff-tools,0.1.0,Agony13,MIT,27845,"Scan, redact, diff and convert agent memory / handoff files (zero dependencies)"
+2026-12-15T01:56:33Z,api-5c5-2017,1.0.0,詹先觉（Zhan Xianjue）,CC-BY-4.0,365837,"API RP 5C5:2017 casing and tubing connection test load envelopes, load steps, and limit load calculations"
+2026-12-15T01:57:50Z,twobit-api,0.1.0,,"MIT License Copyright (c) 2026 Two Bit Permission is hereby granted, free of charge, to any person…",16251,"Two Bit client for B2B people, company, job and email data"
+2026-12-15T01:58:53Z,apimend,0.1.0,apimend contributors,Apache-2.0,676869,Dependabot for APIs: turns API changes into verified pull requests.
+2026-12-15T02:00:29Z,news-utils,0.1.3,,,3338,一个用于学习 Python 公共库构建和发布的示例工程
+2026-12-15T02:01:26Z,reaper-sandbox,0.1.0,Thareeq Roshan,Apache-2.0,142710,"Run REAPER scripts, JSFX and test suites in a throwaway headless REAPER, locally or in CI"
+2026-12-15T02:03:19Z,colregs,0.3.13,,Apache-2.0,19591096,"COLREGS 72 and its national amalgamations as language-neutral JSON: rule text, lights, shapes, sounds, applicability predicates, schemas and cross-implementation fixtures"
+2026-12-15T02:05:02Z,cann-shmem,1.9.0.post20261214,,Apache License Version 2.0,46187530,CANN SHMEM - shared memory communication library for Ascend NPU
+2026-12-15T02:13:24Z,kilatpy,0.1.0,KilatPy / Haslab Team <team@hasapi.dev>,MIT,159713,"KilatPy - High-performance, native-accelerated Python Web API + AI-Native framework (Granian RSGI + orjson + Pydantic v2)"
+2026-12-15T02:14:18Z,cloumalib,0.1.0,,MIT,20813,Zero-dependency Mutual-TLS 1.3 Python client & CLI for the Cloudmaker cloud compute vault
