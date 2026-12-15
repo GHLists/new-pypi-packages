@@ -1,0 +1,49 @@
+created_at,package,version,author,license,size,summary
+2026-12-15T20:22:29Z,mundi-spine,2026.11.0,,MIT AND LGPL-2.1-only,226263,The mundi spine: region identity and hierarchy shared by all mundi data distributions.
+2026-12-15T20:24:00Z,wagefile-rs,0.1.0,Sage Umbrella LLC <contact@sageumbrellallc.com>,AGPL-3.0-only OR LicenseRef-SageUmbrella-Commercial,95380,"Zero-egress deterministic statutory payroll & pay-data compliance SDK (ICESA, MD FAMLI / PFML, CA DE 542, CA CRD SB 1162, IL EPRC) by Sage Umbrella LLC."
+2026-12-15T20:24:02Z,civil-coords,0.1.0,Sage Umbrella LLC <contact@sageumbrellallc.com>,AGPL-3.0-only OR LicenseRef-SageUmbrella-Commercial,148991,"Zero-ambiguity SPCS2022 geodesy (NATRF2022, PATRF2022, CATRF2022, MATRF2022), grid to ground combined scale factor, and LandXML alignment parser & clothoid solver by Sage Umbrella LLC."
+2026-12-15T20:24:43Z,infinitypay-python-sdk,0.1.0,JAXPARROW,MIT,120595,"Typed sync + async Python SDK for the InfinityPay API (mobile money collections, payment links, invoices, payouts, webhooks)"
+2026-12-15T20:26:23Z,crypto-anomaly-detector,0.1.0,Rodrigo Quiñones,MIT,67618,"Find unusual days in the crypto market with an Isolation Forest model: command line tool, Streamlit dashboard and daily dataset"
+2026-12-15T20:27:30Z,gog-companion,1.0.0,Christopher Ducci,MIT,101237,"Make your GOG library actually run on Linux: a doctor, patcher and crash explainer for the Heroic Games Launcher."
+2026-12-15T20:29:11Z,trelis-mcp,0.1.0,,MIT,90116,"Official MCP server for the Trelis Speech API: batch and multi-speaker transcription, Hindi/Hinglish ASR, and 48 kHz speaker separation with Zero Data Retention."
+2026-12-15T20:29:39Z,domscan,0.1.3,Gmak001,MIT,144166,"Passive security configuration checks for a domain: email auth, HTTP headers, TLS, DNS and well-known files."
+2026-12-15T20:29:41Z,sleepy-dev,0.1.0,,MIT,29369,A quirky coding companion that tracks your computer activity.
+2026-12-15T20:34:52Z,dau-ai,0.0.0,the dau-ai authors <t.paine154@gmail.com>,Apache-2.0,6715,Alias for dau-ml
+2026-12-15T20:34:53Z,dau-bench,0.0.0,the dau-bench authors <t.paine154@gmail.com>,Apache-2.0,6720,Alias for dau-benchmarks
+2026-12-15T20:37:33Z,localpix,0.1.0,Yauhen Bichel,MIT,50911,"Read, check and cover private values in pictures and PDFs on your own machine. No network, no LLM. CLI, tool schemas for any model provider, MCP server."
+2026-12-15T20:38:38Z,mundi-data-un,2026.11.0,,MIT AND CC-BY-3.0-IGO AND LicenseRef-UN-WESP-2026,4470811,"United Nations data (WPP, WESP) for mundi."
+2026-12-15T20:38:57Z,camloom,0.1.0,Ning,MIT,163246489,"CamLoom: standalone ONVIF-compatible virtual camera workbench with Web UI, multi-source cameras, WS-Discovery and RTSP restreaming"
+2026-12-15T20:39:44Z,archive-image,0.1.0,Pablo Sánchez-Núñez <psancheznunez@outlook.com>,MIT,1006947,"Images across digital archives: access, harmonisation, rights and analysis of museum, library and archive collections."
+2026-12-15T20:41:07Z,meterfuse-anthropic,0.1.0,DACMOD,MIT,12973,"Meter your app's Claude API spend and cut it off at a limit with MeterFuse. Works on any Anthropic account, no Admin key."
+2026-12-15T20:42:50Z,spruce-vcs,0.2.0,,MIT,8185047,"Python bindings for spruce: task branches, the agent journal and history in plain git refs"
+2026-12-15T20:45:20Z,crawsheed,0.3.0,Craws Heed <flash@crawsheed.dev>,"MIT License Copyright (c) 2026 Craws Heed Permission is hereby granted, free of charge, to any pers…",113195,Local inference ops and creation studio for DGX Spark class hosts
+2026-12-15T20:45:43Z,mcp-local-sql-sandbox,0.1.0,Kacper Bilicki,MIT,86248,"Local, read-only MCP server that lets AI agents safely explore SQLite/PostgreSQL/MySQL databases, with AST-level SQL guardrails and on-the-fly PII masking."
+2026-12-15T20:46:13Z,crawsheed-studio,0.2.0,Craws Heed <flash@crawsheed.dev>,MIT,3570691,Craws Heed Studio — local-first creative AI workstation for NVIDIA GB10 / DGX Spark
+2026-12-15T20:47:16Z,solarian-modal,0.1.0,Raul Garreta <raul@solarian.dev>,Apache-2.0,56645,Run solarian on Modal GPUs: solarian modal-train and modal-serve.
+2026-12-15T20:48:07Z,solarian-base,0.1.0,Raul Garreta <raul@solarian.dev>,Apache-2.0,73023,"Solarian Base for solarian projects: login, link, deploy, train on cloud GPUs, and experiment tracking."
+2026-12-15T20:49:09Z,brainchomp,0.1.2,,MIT,4867191,Rodent brain extraction (skull stripping) for rat and mouse MRI
+2026-12-15T20:49:34Z,mouse-path,0.0.1,desibavo <desibavo@gmail.com>,MIT,2416,Mouse Path: natural mouse movement paths. Coming soon.
+2026-12-15T20:50:54Z,fundterm,0.1.0,OleFabS,Apache-2.0,638762,"A free, local, open-source terminal for fundamental analysis of SEC-registered US companies"
+2026-12-15T20:52:08Z,flask-x402-xrpl,0.1.0,Edwin Fernandez,MIT,23665,"Charge AI agents per-request in XRP or RLUSD via x402 on the XRP Ledger - a Flask extension with a bundled, ledger-backed earnings dashboard."
+2026-12-15T20:53:23Z,synthhelix-q,1.0.0,"""A.G. Deneth Mihiranga"" <gunawardhanadeneth2006@gmail.com>",,4108,"Zero-server client-side computational biology, Goldman-Church DNA digital storage codec, and 512-bit bio-entropy cryptographic key derivation library."
+2026-12-15T20:53:47Z,loopwise,0.1.1,Giuseppe De Martino,Apache-2.0,159626,"Turn open Hugging Face decoder-only LLMs into looped (recurrent-depth) transformers, and estimate the quality cost before you train"
+2026-12-15T20:55:16Z,nemo-fabric-adapters-freehand,0.8.0rc1,NVIDIA Corporation,Apache-2.0,28209,Freehand adapter for NeMo Fabric
+2026-12-15T20:55:50Z,postgres-workbench-mcp,0.4.0,Johann Schleier-Smith <jssmith@crystal.cloud>,MIT,465792,PostgreSQL Tuning and Analysis Tool
+2026-12-15T20:56:33Z,tryarcanist-inference,0.7,,,14604,Workflow inference through Arcanist
+2026-12-15T20:59:22Z,uptraf,0.1.0,UpTraf <support@uptraf.com>,MIT,7612,"Official Python client for the UpTraf API: SimilarWeb visibility audit, campaign quotes and managed website traffic campaigns."
+2026-12-15T21:01:33Z,contextplay,0.1.0,,Apache-2.0,275062,Python SDK for observing AI workflows and comparing scoped prompt edits
+2026-12-15T21:02:07Z,averif,0.1.0,Tomasz Hemperek,Apache-2.0,2482618,Analog verification framework driven by pure Python specs and SPICE/Spectre testbenches
+2026-12-15T21:05:21Z,napalm-sonos,0.4.0,Christian Manivong,Apache-2.0,41302,NAPALM driver for Sonos speakers (SoCo).
+2026-12-15T21:05:35Z,frappe-provisioning,0.3.1,Guilherme Garcia,Apache-2.0,151090,Declarative configuration provisioning for Frappe apps
+2026-12-15T21:07:10Z,agent-framework-foundry-hosting-a2a,1.0.0a261215,Microsoft <af-support@microsoft.com>,,43355,Experimental Foundry A2A protocol hosting for Microsoft Agent Framework.
+2026-12-15T21:07:11Z,agent-framework-foundry-hosting-invocations,1.0.0rc1,Microsoft <af-support@microsoft.com>,,52589,Foundry Invocations protocol hosting for Microsoft Agent Framework.
+2026-12-15T21:07:12Z,agent-framework-foundry-hosting-responses,1.0.0rc1,Microsoft <af-support@microsoft.com>,,165304,Foundry Responses protocol hosting for Microsoft Agent Framework.
+2026-12-15T21:07:31Z,wirelace,0.1.0,,MIT OR Apache-2.0,10375014,Standalone WireLace formatter with support for nested comment regions
+2026-12-15T21:08:53Z,doquet,0.1.0,,MIT,1066173,Prebuilt ruling page shells and packet injection for doquet
+2026-12-15T21:09:21Z,silent-door-handoff,0.7.0,,"MIT License Copyright (c) 2026 AIBITIOUS Permission is hereby granted, free of charge, to any perso…",26622,Verify selected agent files at the receiver before dependent work
+2026-12-15T21:10:21Z,niqstats,0.1.0rc1,NiqLab,MIT,97151,"Privacy-first GitHub engineering statistics: allowlisted, aggregated, leak-checked before publishing."
+2026-12-15T21:10:25Z,Products.SocialPublisher,1.0.0rc4,Hugo Ramos,ZPL-2.1,308296,"Zope product: post from a website to Nostr, X, Bluesky, Telegram, LinkedIn, Facebook Pages and Instagram"
+2026-12-15T21:10:46Z,mobile-app-depot,0.1.0,Mayuresh Raut,Apache-2.0,51121,"Get a mobile app build from a file or a store, read what it is, keep it, and install it on a device. Android and iOS."
+2026-12-15T21:13:42Z,agent-release-witness,0.1.0,Atul Thapliyal,Apache-2.0,1707677,"Check an AI agent's work against real state: what it changed, which tool calls a schema change breaks, what it holds, what it costs, and one release decision."
+2026-12-15T21:15:20Z,oddly-detector,0.2.0,skraptt,MIT,298548,"Explainable, rule-based anomaly detection on public Polymarket trading data"
+2026-12-15T21:18:27Z,quaq-spec-toolkit,0.1.4,QuantalQ AG,Apache-2.0,28738,"Validate, trace and publish arc42 specifications written as Sphinx-Needs items"
