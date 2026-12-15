@@ -1,20 +1,55 @@
 {
   "list": {
-    "count": 56,
-    "from": "2026-12-15T14:18:45.289388Z",
-    "path": "data/new-packages-2026-12-15T15-18-46-915871Z.csv",
-    "to": "2026-12-15T15:18:46.915871Z"
+    "count": 55,
+    "from": "2026-12-15T15:18:46.915871Z",
+    "path": "data/new-packages-2026-12-15T16-18-43-038655Z.csv",
+    "to": "2026-12-15T16:18:43.038655Z"
   },
   "pending": [
     {
       "attempts": 1,
+      "created_at": "2026-12-15T15:36:02Z",
+      "package": "DualStateHub-CLI",
+      "since": "2026-12-15T15:18:46.915871Z",
+      "version": null
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-15T16:18:39Z",
+      "package": "ecosim-client-fmu-v2",
+      "since": "2026-12-15T15:18:46.915871Z",
+      "version": null
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-15T16:07:19Z",
+      "package": "ecosim-common",
+      "since": "2026-12-15T15:18:46.915871Z",
+      "version": null
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-15T16:18:13Z",
+      "package": "ecosim-common-fmpy",
+      "since": "2026-12-15T15:18:46.915871Z",
+      "version": null
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-15T16:18:23Z",
+      "package": "ecosim-server",
+      "since": "2026-12-15T15:18:46.915871Z",
+      "version": null
+    },
+    {
+      "attempts": 2,
       "created_at": "2026-12-15T14:42:49Z",
       "package": "llm-tracer-otel",
       "since": "2026-12-15T14:18:45.289388Z",
       "version": null
     },
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-15T13:54:45Z",
       "package": "propulsiontwin",
       "since": "2026-12-15T13:22:40.253166Z",
@@ -22,20 +57,20 @@
     },
     {
       "attempts": 3,
-      "created_at": "2026-12-15T12:50:16Z",
-      "package": "qubshell",
-      "since": "2026-12-15T12:18:53.281293Z",
-      "version": null
-    },
-    {
-      "attempts": 2,
       "created_at": "2026-12-15T14:08:38Z",
       "package": "sglang-npu-test",
       "since": "2026-12-15T13:22:40.253166Z",
       "version": null
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-15T15:39:53Z",
+      "package": "xhead",
+      "since": "2026-12-15T15:18:46.915871Z",
+      "version": null
     }
   ],
-  "serial": 45158332,
+  "serial": 45160806,
   "source_truncated": false,
-  "window": "2026-12-15T15:18:46.915871Z"
+  "window": "2026-12-15T16:18:43.038655Z"
 }

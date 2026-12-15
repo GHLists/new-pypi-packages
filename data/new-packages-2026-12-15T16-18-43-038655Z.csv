@@ -1,0 +1,56 @@
+created_at,package,version,author,license,size,summary
+2026-12-15T12:50:16Z,qubshell,0.1.0,,,26413331,A Python package with Cython and C extensions
+2026-12-15T15:19:09Z,ftl-worker-bee,0.1.0,,MIT,190058,Belief-driven orchestrator for small-context worker bees
+2026-12-15T15:19:42Z,apimodels-sdk,0.1.0,APIMODELS <support@apimodels.app>,MIT,15914,"Official zero-dependency Python SDK & CLI for APIMODELS (apimodels.app): Kling 4.5 45s draft-to-1080p, HappyWan, Seedance 2.5, Nano Banana 3 8K RGBA/SVG, Unlimited OCR 2 & 190+ AI models"
+2026-12-15T15:20:12Z,berry-board-pc-control,0.1.1,,,18988,Модуль управления компьютерами для BerryCore
+2026-12-15T15:20:13Z,climate-action-gabm,0.10.0,Climate-Action-GABM Contributors,BSD License,267743,Climate-Action-GABM simulation package.
+2026-12-15T15:20:14Z,berry-board-pc-agent,0.1.0,,,10248,Служба мониторинга и штатного управления Linux
+2026-12-15T15:24:25Z,roomkit-providers,0.1.0a1,,MIT AND Unicode-3.0 AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND BSL-1.0 AND CC0-1.0 AND CD…,72642189,"RoomKit providers for AI, messaging and voice, implemented in Rust"
+2026-12-15T15:26:18Z,statly-ds2a-g8,0.1.0,"Allyza Nadla Hamid, Jewel Andrei Ayudtod, Janar Daleon, Amielle James Nicolas, Marie Eugenie Tesocan",MIT,21717,A Python statistics library built with object-oriented programming
+2026-12-15T15:27:14Z,xmp-agent-sdk,0.0.1,,LicenseRef-Proprietary,1139,Reserved name for the XMP agent toolkit. This placeholder contains no code.
+2026-12-15T15:27:15Z,xmp-dlp-classify,0.0.1,,LicenseRef-Proprietary,1167,Reserved name for the XMP agent toolkit. This placeholder contains no code.
+2026-12-15T15:29:39Z,convertly-core,0.1.0,,MIT,170575,Conversion engine: converters and format registry. No web dependencies.
+2026-12-15T15:30:19Z,convertly-cli,0.1.0,,MIT,176872,Command-line interface for convertly.
+2026-12-15T15:31:00Z,arodonata-pro,0.1.3,Anton Razumov <arazumov@checkpoint.com>,ARODONATA PRO SOURCE-AVAILABLE COMMERCIAL LICENSE Copyright (c) 2026 Anton Razumov. All rights rese…,754675,"Commercially licensed topology mapping, conflict analysis, and enterprise extension library for Arodonata"
+2026-12-15T15:32:30Z,genaicode,0.1.0,,,22045,Generative AI lab experiments 1-12; `import genai` prints them all
+2026-12-15T15:33:52Z,infrahub-exporter,0.1.0,OpsMill <info@opsmill.com>,Apache-2.0,664138,exporter for Infrahub metrics and service discovery
+2026-12-15T15:34:32Z,plausio,0.9.1,The Plausio author,MIT,103209,"Charts and design-based estimates for international large-scale assessments (PISA, PIAAC, TALIS)."
+2026-12-15T15:36:17Z,geopro3d,0.1.0,Yalin Yang <yy00021@mail.wvu.edu>,MIT,263783,"Semantic, rule-based 3D city models from open data: footprints, roads, LiDAR and street photos, with per-element tables for urban analysis"
+2026-12-15T15:36:27Z,peyknotif,0.1.0,CyberHuginn <contact@cyberhuginn.com>,MIT,32078,"Python client for Peyk push notifications (Android, iOS and Web)"
+2026-12-15T15:38:35Z,assignite,0.0.1,Paweł Jarosz,MIT,61432,Assignment problem solvers implemented in C++
+2026-12-15T15:39:30Z,aiostancer,0.1.0,Alexandre BERREBI <alexandre.berrebi@businessagile.eu>,MIT,162031,"Asynchronous, fully typed client for the Stancer payment API, on httpx2 and pydantic"
+2026-12-15T15:41:28Z,ssdiskdb,0.1.0,Manoj Gowda,Apache-2.0,55522,"Python client for SSDiskDB, a disk-based key-value database"
+2026-12-15T15:42:38Z,eceunofficialaupython,1.1.1,RJ Developers <developers@rjdevelopers.example>,MIT,133432,"An unofficial, interactive terminal learning and Python execution laboratory for the Anurag University ECE Python syllabus."
+2026-12-15T15:45:45Z,astrolibpy,0.1.1,Sergey Koposov,GPL-3.0-or-later,200300,"Astronomy and plotting utilities (idlplot, idlsave, mpfit, ...)"
+2026-12-15T15:46:47Z,beancount-paperless,0.1.0,Tyler Vigario <admin@tylervigario.com>,GPL-2.0-or-later,75493,"Cite documents kept in Paperless-ngx from a Beancount ledger, by document ID, and open them from Fava"
+2026-12-15T15:47:56Z,measuredintelligence,0.2.0,,Apache-2.0,62825,"The Measured Intelligence SDK: report offline eval suites, hand each scenario's agent its headers, and close runs."
+2026-12-15T15:48:37Z,morta-cli,1.0.0,,Apache-2.0,306238,Command line interface for the Morta API
+2026-12-15T15:48:38Z,hole-form,1.6,Edward Chalk <edward.chalk@sapientronic.ai>,MIT,408073,"A standard representation of missing knowledge, with tools for discovering, communicating, resolving and recording gaps in decision systems."
+2026-12-15T15:51:46Z,web-growth-guard,0.6.0rc2,,MIT,151239,Evidence-based SEO and public discovery regression checks for website maintainers
+2026-12-15T15:51:48Z,plainmetric,1.0,,MIT,2020,
+2026-12-15T15:52:26Z,sirius-csharp,0.5.0,Jeremy Dixon,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",74959,First-party C# language adapter (sirius.adapter.v1) for Sirius
+2026-12-15T15:53:43Z,dualstate-hub,0.1.1,Massimo Roberto Scamarcia,Apache-2.0,79268,Python SDK and CLI for DualState Hub over OCI and the registry control plane.
+2026-12-15T15:54:34Z,voxelqc,0.1.0,,Apache-2.0 AND (Apache-2.0 WITH LLVM-exception) AND BSD-2-Clause AND BSD-3-Clause AND ISC AND MIT A…,1075707,Local browser workspace for neuroimaging quality control
+2026-12-15T15:56:53Z,enalotto,0.2.0,Francesco Rolando,GPL-3.0-only,152851,Dummy Enalotto Application.
+2026-12-15T15:58:14Z,nabuto-keyring,0.1.0,Nabuto,,118967,Keyring backend that signs uv/pip in to the Nabuto SDK registry via Auth0
+2026-12-15T15:58:30Z,recslot,0.1.0,7rikazhexde,MIT,329830,Schedule screen recordings on Windows by sending start/stop hotkeys at given times.
+2026-12-15T16:01:02Z,datap-0.10.6,0.10.6,Marc Partensky,MIT,195092,A pandas extension data type for time series: timestamps with a declared interval
+2026-12-15T16:01:43Z,pyarkon,1.0.0,Mike Mantush,Apache-2.0,1994248,"Arkon — Deterministic Fixed-Memory Recurrent Engine (Q14.18, constant 16.5 MiB state, 0 B KV-cache) with Closed-Form Woodbury Skill Modules. Science(Honesty) = Result."
+2026-12-15T16:01:47Z,a-rk-on-engine,1.0.0,Mike Mantush,Apache-2.0,1988605,"Arkon — Deterministic Fixed-Memory Recurrent Engine (Q14.18, constant 16.5 MiB state, 0 B KV-cache) with Closed-Form Woodbury Skill Modules. Science(Honesty) = Result."
+2026-12-15T16:01:55Z,arkond,1.0.0,Mike Mantush,Apache-2.0,1994182,"Arkon — Deterministic Fixed-Memory Recurrent Engine (Q14.18, constant 16.5 MiB state, 0 B KV-cache) with Closed-Form Woodbury Skill Modules. Science(Honesty) = Result."
+2026-12-15T16:02:01Z,hygtise,1.0,"Marc Ohmer, Tanja Liesch, Maria Wetzel, Patrick Clos, Stefan Broda",MIT AND BSD-3-Clause AND MPL-2.0,394650,HYGTISE - HYdroGeological TIme SEries analysis to create ML-ready datasets
+2026-12-15T16:03:11Z,flexible-ordinal,0.3.0,Aaron Danielson <aaronjdanielson@gmail.com>,MIT,316874,"Neural ordinal regression in PyTorch with interchangeable probability heads, training losses, and calibration diagnostics"
+2026-12-15T16:04:07Z,memory-remains,0.2.0,,MIT AND Unicode-3.0 AND BSD-3-Clause AND SunPro,1741772,Persistent Markdown memory and cited SQLite search for Python agents. An unofficial OpenClaw port.
+2026-12-15T16:04:24Z,datap-0.10.7,0.10.7,Marc Partensky,MIT,195103,A pandas extension data type for time series: timestamps with a declared interval
+2026-12-15T16:05:23Z,pulumi-valgrid,0.1.0,,Apache-2.0,62161,"A Pulumi package for managing Valgrid internal DNS: namespaces, zones, records, agents, teams, users and API tokens."
+2026-12-15T16:05:25Z,slopless,0.0.1,,,1114,
+2026-12-15T16:05:41Z,windowpixel-core,0.1.0,Malahitt,MIT,2373,"Ядро окна и пиксельного холста: инициализация, отрисовка пикселей, изменение размеров, цикл обновления и события."
+2026-12-15T16:05:42Z,windowpixel-byte,0.1.0,Malahitt,MIT,2644,"Чтение, запись, поиск, замена и копирование байтовых данных. Адреса начинаются с 1."
+2026-12-15T16:05:43Z,windowpixel-draw,0.1.0,Malahitt,MIT,2761,"Графические примитивы, заливка и загрузка символов из бинарных файлов."
+2026-12-15T16:05:44Z,windowpixel-input,0.1.0,Malahitt,MIT,2191,"Обработка мыши, клавиатуры, координат, прокрутки и жестов через события pixelcore."
+2026-12-15T16:06:26Z,sqlite-agent-bus,0.1.0,Nik Klavžar,MIT,45962,"Fast, zero-dependency SQLite coordination bus for cross-provider AI coding agents"
+2026-12-15T16:07:50Z,propguard,0.1.0,,MIT,28224,Deterministic pre-trade risk guardrails for prop-firm traders and LLM trading agents
+2026-12-15T16:08:49Z,explorer-harness,0.0.0,Thibault Maillet,,2455,Name reserved. The real package is internal to SUEZ and is not published on PyPI.
+2026-12-15T16:12:17Z,jety,0.1.0,Jeremy Howard <github@jhoward.fastmail.fm>,Apache-2.0,52244,"Code completion and signature help for interactive Python, combining live object introspection with ty's static analysis."
+2026-12-15T16:14:46Z,simcbctgenerator,2.0.0a1,"Lukas Zimmermann, Michael Rauter",Apache-2.0,304065,Framework for generating simulated CBCTs with realistic noise and breathing motion
+2026-12-15T16:15:41Z,pyalloq-agents,0.1.29,Siddeshkanth,,290631,"Agentic workflows, BYOM adapters, and leakage-audited portfolio optimization tools for PyAlloq."
