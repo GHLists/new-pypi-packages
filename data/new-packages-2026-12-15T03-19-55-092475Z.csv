@@ -1,0 +1,31 @@
+created_at,package,version,author,license,size,summary
+2026-12-15T02:22:39Z,doubao-seed-tts,0.1.0,,MIT,13980,Zero-dependency Python client and CLI for Doubao Seed-TTS 2.0 （豆包语音合成）
+2026-12-15T02:24:18Z,ticksim,0.1.0.dev0,,MIT,70205,A 股模拟撮合（TickSim）的 Python SDK
+2026-12-15T02:24:40Z,lseg-analytics-ybrest,1.0.0b1,,,445053,LSEG Analytics YB REST SDK generated from OpenAPI
+2026-12-15T02:24:51Z,gepa-rob,0.1.0,Lingbo Li,,23881,Task-specific GEPA optimisation for risk-of-bias assessment in evidence synthesis
+2026-12-15T02:25:17Z,publish-check-mcp,0.2.0,hc-xshh,MIT,27013,MCP server: pre-publish checks and post-publish stats for Xiaohongshu / Douyin / Kuaishou / WeChat / Zhihu / Bilibili
+2026-12-15T02:26:00Z,zsyhub,0.1.0,,,18190,Download published models from an AI-Hub deployment
+2026-12-15T02:29:10Z,urbproxy,0.1.0,,MIT,19733,free urban-vpn proxies as a library and cli
+2026-12-15T02:31:06Z,antapi,0.1.0,,MIT,19849,"Sync and async AntAPI clients for domain risk, WHOIS, DNS, TLS, IP, web, OCR and speech"
+2026-12-15T02:39:09Z,polyseek,0.14.0,Oaklight <oaklight@gmx.com>,MIT,256753,"One search() call, ten engines: unified, zero-dependency web search for LLM agents (mwmbl, Marginalia, SearXNG, Brave, Tavily, Serper, Bright Data, Scrapeless, Reddit, GitHub)"
+2026-12-15T02:43:29Z,lightgbm-cu12,0.0.0a0,,MIT,1513,LightGBM Python package
+2026-12-15T02:43:30Z,lightgbm-cu13,0.0.0a0,,MIT,1514,LightGBM Python package
+2026-12-15T02:45:52Z,aletras,0.9.0,Miguel Toledo,MIT,33369,"Números e importes en letras en español, con formatos de factura de 22 países (SUNAT, SIN, CFDI)."
+2026-12-15T02:49:49Z,backtape,1.4.0,,BSD-3-Clause,3322706,BackTape: a readable esolang with its own compiler and decompiler
+2026-12-15T02:51:02Z,riskgamelib,0.1.0,ACertainArchangel,MIT,149412,Lightweight Python engine for running Risk-style games programmatically
+2026-12-15T02:52:12Z,iso-13679-2019,1.0.0,詹先觉（Zhan Xianjue）,CC-BY-4.0,372215,"ISO 13679:2019 casing and tubing connection test load envelopes, load steps, and limit load calculations"
+2026-12-15T02:54:23Z,kosmicworlds,0.0.2,Kosmic Worlds <shaan@kosmicworlds.com>,MIT,3882,Official Python SDK for the Kosmic Worlds API (coming soon)
+2026-12-15T02:54:39Z,zeai-triage,0.1.0,,Apache-2.0,41833,Research preview: a local CLI for score calibration and cost-aware threshold selection.
+2026-12-15T02:55:13Z,orchelio,1.0.0,MindTech LLC,Apache-2.0,42038,LLM router for Ollama and commercial LLMs: an OpenAI-compatible local daemon that sends each request to the LLM that fits it.
+2026-12-15T02:55:14Z,orchelio-core,1.0.0,MindTech LLC,Apache-2.0,101927,"The text side of Orchelio's routing: prompt classification, format inference and rule evaluation."
+2026-12-15T02:55:16Z,orchelio-daemon,1.0.0,MindTech LLC,Apache-2.0,468210,"Orchelio Daemon: OpenAI-compatible local server, executor, rules, calibration and records."
+2026-12-15T02:55:43Z,apiverve-celebritylookup,1.2.8,APIVerve <hello@apiverve.com>,MIT,22871,"Celebrity Lookup returns facts about famous people born in 1900 or later from their name: birth date and current age, birthplace, nationality, occupations and, for people who have died, the date and…"
+2026-12-15T02:55:56Z,apiverve-companylogo,1.2.8,APIVerve <hello@apiverve.com>,MIT,22949,"Company Logo finds the logo and icons a company declares on its own website from its domain: apple-touch-icon, favicon and other icon links, web app manifest icons, the organization logo in its struc…"
+2026-12-15T02:56:00Z,apiverve-citydemographics,1.2.8,APIVerve <hello@apiverve.com>,MIT,23424,"City Demographics is a census data API for every US city, town and census-designated place, built on the American Community Survey. Look up a city by name and get population and median household inco…"
+2026-12-15T02:56:30Z,apiverve-countybusinesspatterns,1.2.8,APIVerve <hello@apiverve.com>,MIT,25174,"County Business Patterns is a business statistics API built on the US Census Bureau survey of the same name. Look up a state, county or ZIP code and get its number of business establishments, employe…"
+2026-12-15T03:03:24Z,ollama-batch-runner,0.7.0,,MIT,235028,Run OpenAI-style batch jobs locally or through a persistent LiteLLM batch server
+2026-12-15T03:04:01Z,tara-authz,0.2.0,Sai Manjunath Reddy Katha,Apache-2.0,236644,A model-agnostic authorization layer that gates an autonomous AI agent's consequential actions behind policy and out-of-band human approval.
+2026-12-15T03:07:29Z,qasmkit,0.1.0a0,健健 <jianjian001@outlook.com>,Apache-2.0,7362536,"Tokenize, parse, analyze, edit and simulate OpenQASM 2.0, 3.0 and 3.1"
+2026-12-15T03:11:24Z,agent-whodid,0.1.4,Undo AI,Apache-2.0,126670,Which of my AWS changes can I trace to a named AI agent?
+2026-12-15T03:14:23Z,Call-Callback,0.1.0,entr0pia,GPL-3.0-or-later,68202,Lightweight stdio MCP callback bridge for Servant agents to message a Master Antigravity session
+2026-12-15T03:16:02Z,eiai-brain,0.5.0,hangdi,MIT,34490,EIAI 大腦合體外加骨架：177符號、10維象限、ΨMEM-4L、BOT/RUBIN/USER分區、馬達與工具
