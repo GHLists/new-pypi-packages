@@ -1,27 +1,12 @@
 {
   "list": {
-    "count": 73,
-    "from": "2026-12-15T10:21:35.032406Z",
-    "path": "data/new-packages-2026-12-15T11-20-15-670666Z.csv",
-    "to": "2026-12-15T11:20:15.670666Z"
+    "count": 45,
+    "from": "2026-12-15T11:20:15.670666Z",
+    "path": "data/new-packages-2026-12-15T12-18-53-281293Z.csv",
+    "to": "2026-12-15T12:18:53.281293Z"
   },
-  "pending": [
-    {
-      "attempts": 4,
-      "created_at": "2026-12-15T07:30:04Z",
-      "package": "livekit-plugins-fonadalabs",
-      "since": "2026-12-15T07:20:53.081524Z",
-      "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-15T07:55:16Z",
-      "package": "livekit-plugins-typecast",
-      "since": "2026-12-15T07:20:53.081524Z",
-      "version": null
-    }
-  ],
-  "serial": 45148486,
+  "pending": [],
+  "serial": 45150635,
   "source_truncated": false,
-  "window": "2026-12-15T11:20:15.670666Z"
+  "window": "2026-12-15T12:18:53.281293Z"
 }

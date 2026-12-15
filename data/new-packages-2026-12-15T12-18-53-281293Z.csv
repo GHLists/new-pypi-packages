@@ -1,0 +1,46 @@
+created_at,package,version,author,license,size,summary
+2026-12-15T11:21:12Z,sutrena,0.1.2,,MIT,12545,"Official Python SDK for the Sutrena messaging and workflow API — conversations, messages, contacts, workflows, webhooks."
+2026-12-15T11:21:27Z,gflvs,0.4.0,das-dias,Apache-2.0,77591,Layout vs. Schematic verification for photonic and electronic ICs in the gdsfactory ecosystem
+2026-12-15T11:22:13Z,swarmcitadel,0.1.2,,MIT,13766,"Guard and observability layer for agent swarms — policy gates, quotas, redaction, and auditable run traces."
+2026-12-15T11:22:40Z,partrun,0.1.0,,Apache-2.0,50147,"Read hardware project BOMs and stock, and propose BOM changes, from a terminal or an AI agent."
+2026-12-15T11:23:13Z,switchboard-tui,0.1.2,,MIT,11509,"Terminal UI for the Switchboard service router — live routes, weights, health, and keyboard traffic control."
+2026-12-15T11:24:41Z,outfall,0.3.0,,MIT,782348,"Local-first AI router: a local worker answers first, and anything that escalates is generalised on your machine before a frontier model sees it."
+2026-12-15T11:25:08Z,ddtrace-native,0.0.1a2,"""Datadog, Inc."" <dev@datadoghq.com>",BSD-3-Clause OR Apache-2.0,25771845,Internal Datadog Python package: the native extensions shared by dd-trace-py.
+2026-12-15T11:25:08Z,snomedkit,0.1.0,Javier Castell Díaz <javier.castelld@um.es>,MIT,80754,"Load, navigate and search SNOMED CT in Python: hierarchy, concept model rules, embedding search and postcoordination."
+2026-12-15T11:25:13Z,thornode-pulse,0.1.2,,MIT,13505,"Python SDK and CLI for monitoring and operating THORChain liquidity nodes — node status, vaults, pools, signing."
+2026-12-15T11:28:50Z,minimindslab-newline-final-crlf,0.1.0,MiniMindsLab,MIT,6429,Ensure text ends with exactly one trailing newline and optionally normalize final line ending style.
+2026-12-15T11:29:11Z,stario-aiwire,0.3.0,Adam Bobowski <adam.bobowski@wratilabs.com>,MIT,423307,"The AI vendors' REST APIs (Anthropic, OpenAI, Gemini, OpenAI-compatible hosts, Azure, Bedrock, Vertex, Databricks) on Stario's HTTP/2 client: small, fast, async."
+2026-12-15T11:33:15Z,tracectrl-instrumentation-crewai,0.1.4,,MIT,11380,"CrewAI instrumentation for TraceCtrl — spans for crew runs, tasks, and tool calls with inputs, outputs, and model attributes."
+2026-12-15T11:34:12Z,tracectrl-instrumentation-google-adk,0.1.2,,MIT,12639,"Google ADK instrumentation for TraceCtrl — traced agent runs, tool calls, tokens, and cost for ADK apps."
+2026-12-15T11:35:13Z,tracectrl-instrumentation-langchain,0.1.2,,MIT,13061,"TraceCtrl OpenTelemetry instrumentation for LangChain — spans and token metrics for chains, agents, tools, retrievers."
+2026-12-15T11:35:47Z,agent-assurance-gates,0.1.1,,MIT,118025,"24 checks for the record of one tool-using AI agent run, each with a planted failure."
+2026-12-15T11:36:43Z,tt-metalium,0.1.2,,MIT,14047,"Python SDK and bindings for Tenstorrent Metalium — device management, tensor copies, and TT-NN kernel execution."
+2026-12-15T11:38:02Z,agentmemory-local,0.1.0rc1,,MIT,1003805,"Local SQLite project memory, Git-aware decisions and MCP session handoffs for coding agents."
+2026-12-15T11:41:57Z,urnetwork-sdk,0.1.3,,MIT,13010,"Official Python SDK for the UR Network — peer connections, topic pub/sub, and directory resolution over a decentralized relay mesh."
+2026-12-15T11:42:21Z,urouter-inference,0.1.2,,MIT,14417,"Python client and SDK for uRouter inference endpoints — policy routing, failover, SSE streaming, and structured tool calls."
+2026-12-15T11:42:47Z,leash-kit,0.1.1,,Apache-2.0,291362,"Let your customers' AI agents work inside your product: limits, approvals, a record of every action, and an off switch."
+2026-12-15T11:42:58Z,lockattest,0.1.0,Eren Yeager,Apache-2.0,61390,"Pin and verify PEP 740 publisher identities in pylock.toml lockfiles: catch a dependency published from a new repository, workflow or account."
+2026-12-15T11:43:10Z,openhgr,0.1.0,"Yaseen Khan, Sonain Jamil, Oh-Jin Kwon, Jaeho Kim",MIT,247642,"Configurable two-handed hand-gesture recognition from video: choose and rename the active gestures at run time, no retraining"
+2026-12-15T11:44:30Z,utim,0.1.2,,MIT,12033,"Typed Python client for the UTIM unified token interface manager — tenant-scoped issuance, refresh-ahead caching, JWKS validation."
+2026-12-15T11:44:49Z,answerhawk,0.5.0,Chetan,MIT,157135,"Switching AI models? Prove the new one gives the same answers: compare old vs new on your own questions, offline, with prompt-injection protection built in."
+2026-12-15T11:45:15Z,vllm-tt,0.1.2,,MIT,11144,"Tenstorrent (TT) backend plugin for vLLM — tt device executor, paged KV-cache on TT memory, and bundled kernel registry."
+2026-12-15T11:49:33Z,bitfront,0.1.0,,MIT,5385793,
+2026-12-15T11:49:54Z,answerhawk-pro,0.0.1,Chetan,MIT,4459,Name held for AnswerHawk Pro. This package contains no code. The free tool is: pip install answerhawk
+2026-12-15T11:53:17Z,korea-scholar-mcp,0.1.0,earthmaker,MIT,42810,"MCP server for Korean scholarly papers (KCI) and government policy research (PRISM), both from open data on data.go.kr"
+2026-12-15T11:53:20Z,vomenta,0.1.4,,MIT,11356,"Python SDK for Vomentatel voice-and-message automation — scheduled calls, flows, contacts, and HMAC-verified webhooks."
+2026-12-15T11:54:12Z,wab-sdk,0.1.2,,MIT,11194,"Python SDK for the Web Agent Bridge (WAB) — isolated browser sessions, typed page actions, and DOM/network event streams."
+2026-12-15T11:54:34Z,mindmap-design,2.1.0,MindMap Design contributors,MIT,172679,"Turn any code base or Markdown outline into offline, interactive mind maps and architecture maps"
+2026-12-15T11:59:43Z,wherebox,0.1.3,,MIT,11268,"Python SDK for the Wherebox signed-content delivery platform — TTL/scoped signed URLs, key rotation, atomic render-to-file."
+2026-12-15T12:00:12Z,world-of-taxonomy,0.1.2,,MIT,15904,"Python library and CLI for taxonomy and knowledge-graph data — SKOS concepts, tree queries, validation, and exporters."
+2026-12-15T12:01:05Z,imandra-uni,0.1.0,hongyu,,35344,Command-line client for the Imandra Universe reasoners
+2026-12-15T12:02:38Z,prefect-nodecode,0.1.0,Foresight Labs <hi@nodecode.ai>,MIT,10137,Prefect integration for the Nodecode Cyber v1 API: a credentials block and a task for the OpenAI-compatible chat completions endpoint.
+2026-12-15T12:04:44Z,topoqiwu,0.0.1,秋水中的满月 / ManyueEquinox,MPL-2.0,2665,"TopoQiwu — a self-hosted, relational-ontology programming language. Placeholder release to reserve the name."
+2026-12-15T12:05:10Z,worldoftaxonomy-mcp,0.1.3,,MIT,17169,"MCP server exposing the World of Taxonomy knowledge graph — concept lookup, hierarchy walks, fuzzy search over stdio."
+2026-12-15T12:08:45Z,moniac,0.1.0,moniac contributors,MIT,420191,"System dynamics for economists in Python: build stock-and-flow models with NumPy-style expressions, get pandas results, run thought experiments in Jupyter and fit models to data."
+2026-12-15T12:11:45Z,xbbg-langgraph,0.1.4,,MIT,15663,"Bloomberg (xbbg) market-data tools as LangGraph nodes — historical bars, ticks, reference data, and analyst workflow graphs."
+2026-12-15T12:13:16Z,neurodevices,0.2.0,Jan Philipp Payonk,BSD-3-Clause,1395920,"Open, sourced specifications of neurotechnology devices (DBS, sEEG and ECoG electrodes, TMS coils and more) in every format you need. Research and education only, not for clinical use."
+2026-12-15T12:13:49Z,snayu,0.1.0,Sourav Pal <sourav.mte@gmail.com>,MIT,34829,A lightweight neural network library built from scratch in pure NumPy.
+2026-12-15T12:15:21Z,momo-torch,0.1.0,Michael Rauter,Apache-2.0,134542,"Differentiable, anatomy-conditioned motion models in PyTorch"
+2026-12-15T12:16:46Z,docket-server,0.2.1,İlker Halil Türer,MIT,782532,"Agent registry: immutable manifests, signed resolve, append-only audit"
+2026-12-15T12:17:40Z,hiwbc,0.0.8,"Peng Li, Zihan Zhuang, Yifei Zhang, Yi Dong, Tao Gui, Xipeng Qiu",Apache-2.0,426256,A unified whole-body control layer that turns high-level motion commands into balanced joint targets for humanoid robots.
+2026-12-15T12:18:03Z,xgo-sdk,0.1.2,,MIT,13910,Python SDK for the XGO headless browser and computer-vision platform — navigation primitives plus template matching and pixel diffing.
