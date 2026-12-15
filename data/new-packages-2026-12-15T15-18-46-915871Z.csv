@@ -1,0 +1,57 @@
+created_at,package,version,author,license,size,summary
+2026-12-15T14:03:22Z,vf-hive-ingest,0.10.0,,Apache-2.0,351685,"Ingest tools over local MCP: file inventory, credential check, decision ladder, document, diagram, mapping and table records, and ledgers"
+2026-12-15T14:03:23Z,vf-hive-apispec,0.10.0,,Apache-2.0,93421,"Deterministic catalogue of API specifications: OpenAPI, JSON Schema, XSD, WSDL and Postman to OKF records"
+2026-12-15T14:19:55Z,nuplan-devkitx,0.1.0,Wenlian Liu,Apache-2.0,29137772,Dual-mode (Pareto-optimal algo_exact & continuous math_exact) C++20/nanobind accelerated drop-in replacement for nuplan-devkit.
+2026-12-15T14:20:01Z,interPlanX,0.1.0,Wenlian Liu,Apache-2.0,203152,"Modernized, dual-mode (algo_exact / math_exact) accelerated drop-in fork of the interPlan autonomous driving benchmark built on nuplan-devkitX."
+2026-12-15T14:20:08Z,waymaxFX,0.1.0,Wenlian Liu,LicenseRef-Waymax-Non-Commercial,57637026,"Modernized, dual-mode, multi-GPU Pareto-optimal Waymo autonomous driving simulator (drop-in waymax API)"
+2026-12-15T14:21:23Z,cf-step-offset-correction,0.1.0,CogniFlow Maintainers,,82778,CogniFlow native binary32 vector offset correction
+2026-12-15T14:22:31Z,commoditypriceapi-sdk,0.1.0,,MIT,142861,"Official Python SDK for CommodityPriceAPI — real-time, intraday and historical commodity prices."
+2026-12-15T14:23:19Z,shaly,0.2.0,Ichsan,MIT,49507,"Deterministic well-log interpretation on top of lasio: Vsh, porosity, Archie / Simandoux / Indonesia Sw, cutoffs and net pay."
+2026-12-15T14:23:24Z,qgis-mcp,0.2.1,sinus7722,MIT,92660,"Headless QGIS MCP server - AI-usable cartography backend: inspect / render / compose / OSM-fetch, GB/T-style layouts, automatic ODbL attribution"
+2026-12-15T14:23:46Z,fullstackintelligence,0.1.0,FullstackIntelligence,MIT,41652,"Automatic application, API, database and infrastructure monitoring SDK"
+2026-12-15T14:26:10Z,adisclosure,0.1.0,Jensen Chan,MIT,109630,同步查询并下载巨潮资讯、上交所、深交所公告的 Python 客户端。
+2026-12-15T14:27:22Z,nesomic-biond,0.4.3,"Rafael Nebot, Daniel Reyes, Nicolás Hernández Castro",BSD-3-Clause,268261,Python client for Nesomic
+2026-12-15T14:27:51Z,hiui,0.0.8,"Peng Li, Yifei Zhang, Zihan Zhuang, Yi Dong, Tao Gui, Xipeng Qiu",Apache-2.0,819032,An app for hi-Series agentic robot software stacks.
+2026-12-15T14:28:01Z,unisignal,0.1.0,Felix Hirwa Nshuti <hirwanshutiflx@gmail.com>,Apache-2.0,5641226,A unified deep learning library for signal processing
+2026-12-15T14:31:16Z,lektor-pagefind,0.1.1,Fábio Oliveira,BSD-3-Clause,21517,Lektor plugin that adds Pagefind static search to your site.
+2026-12-15T14:35:07Z,V-MaxFX,0.1.0,Wenlian Liu,MIT,342578,"Modernized, dual-mode, multi-GPU Pareto-optimal autonomous driving RL/IL benchmark (drop-in vmax API)"
+2026-12-15T14:36:49Z,melitra,1.0.0,,Apache-2.0,112692,Official clients for building and using Melitra Multis. Includes the CLI and Python SDK.
+2026-12-15T14:36:50Z,atlas-pentest-runner,0.0.0,"Varonis Systems, Inc.",Apache-2.0,1734,Reserved for the Atlas local pentest runner. Not released yet.
+2026-12-15T14:37:31Z,tracegres,0.1.0,Busola Labs,LicenseRef-Tracegres,346552,"Python SDK for Tracegres: LLM tracing, scores and prompt management on Postgres."
+2026-12-15T14:37:39Z,django-kura,0.1.0,,BSD-3-Clause,93704,"Django templates that fail loudly and are type-checked, and components that refresh themselves with htmx."
+2026-12-15T14:38:35Z,rcabeam,0.2.0,"Samuel Le Meur-Diebolt, Henri Leroy",BSD-3-Clause,9406348,Experimental row-column-array ultrasound beamforming kernels
+2026-12-15T14:39:52Z,behavior-benchX,0.1.0,Wenlian Liu,AGPL-3.0-only,135306484,BehaviorBenchX: modernized and high-performance autonomous driving benchmark (drop-in pufferlib compatible)
+2026-12-15T14:40:27Z,origami-tools,0.1.3,Enssis <enssis@protonmail.com>,MIT,589329,A package with different tools for origami creation.
+2026-12-15T14:41:08Z,reinschrift,0.0.1.dev0,Leif Markthaler,Apache-2.0,11014,Placeholder.
+2026-12-15T14:41:58Z,pyjaer,0.1.0,SensorsINI,LGPL-2.1-only,28362,"Launch jAER, send RemoteControl commands, and read shared-memory events"
+2026-12-15T14:43:26Z,jupyterlab-colab,0.2.0,,,390379,Use Google Colab kernels and terminals from a local JupyterLab workspace.
+2026-12-15T14:43:37Z,mdresume-pdf,0.1.0,mdresume contributors,MIT,46981,把 Markdown 简历一键渲染成 A4 PDF / HTML 的命令行工具与 Python 库
+2026-12-15T14:46:08Z,amadeus-sift,2.0.0,"Mickael Bridard <mickael.bridard@amadeus.com>, Benjamin Hilaire <benjamin.hilaire@amadeus.com>",Apache-2.0,173608,SIFT - Smart Intelligent FInding Triaging using LLMs or decision models
+2026-12-15T14:46:15Z,xmpai-sdk,0.0.1,,LicenseRef-Proprietary,1741,XMP agent toolkit SDK for Python. First release coming.
+2026-12-15T14:46:16Z,xmpai,0.0.1,,LicenseRef-Proprietary,1696,XMP agent toolkit CLI (xmpai). First release coming.
+2026-12-15T14:47:07Z,pyecma262,0.1.0,Miguel Eduardo Gil Biraud,MIT,10397866,"ECMAScript (JavaScript) regular expressions for Python, following ECMA-262"
+2026-12-15T14:50:43Z,llm-trace-otel,0.1.0,Jozsef Klemasz,MIT,164564,Zero-code tracing for LangGraph and LangChain agents: import llm_trace and set LLM_TRACE_URL and LLM_TRACE_API_KEY.
+2026-12-15T14:51:51Z,newo,0.0.1,"""Newo.ai"" <engineering@newo.ai>",,2203,Name reserved by Newo.ai. Not a usable package.
+2026-12-15T14:51:56Z,plyrwan,0.1.0,Gabriel Mariano Marcelino,LGPL-3.0-only,62059,PLyRWAN library
+2026-12-15T14:54:05Z,miak-ai,0.1.1,Miak,MIT,11400,"GPU compute for AI agents, with a public receipt for every job. Built on Hedera."
+2026-12-15T14:55:00Z,poisson-repairs,0.1.0,Poisson Labs <work@poissonlabs.ai>,MIT,599527,"Which changes to a repository later needed a repair, read from its git history and its pull requests."
+2026-12-15T14:55:45Z,statease-2a,0.1.0,"Group 1 - BSDS-2A (Badilla, Cala-or, Ganzon, Oclarit, Tapia)",MIT,29328,A small object-oriented statistics library for Python.
+2026-12-15T14:59:26Z,linkerbot-arm,1.0.1,LinkerBot,MIT,923358,"LinkerBot A7, A7lite, P7 and H75 robotic arm Python SDK"
+2026-12-15T15:00:13Z,modular-api-cli,0.1.1,,,161043,Scaffolding CLI for modular FastAPI projects
+2026-12-15T15:02:16Z,filetagger-cli,2.0.0,David Chincharashvili <davidchincharashvili@gmail.com>,MIT,373426,The Ultimate Command-Line File Tagging System - Transform chaos into order with intelligent file organization
+2026-12-15T15:03:15Z,qdivzero-trainer,0.1.0,Valendra,Apache-2.0,17812,"Python client for supervised training, layer replacement and quantization on QDivZero Trainer"
+2026-12-15T15:03:53Z,dalinplug-billing,0.1.0,,MIT,8552,"Dalinplug Billing SDK: checkout sessions, plan checks, usage limits and webhook verification"
+2026-12-15T15:03:56Z,agent-session-audit,0.1.0,Shipvet Labs,MIT,57914,"Zero-dependency Python 3.10+ offline Claude Code & OpenAI Codex session token spend, prompt cache-miss waste & FinOps CSV/HTML auditor."
+2026-12-15T15:04:05Z,jinwu-coordination,0.5.5,,GPL-3.0-or-later,17766,Multi-instrument observation coordination for high-energy transients.
+2026-12-15T15:06:40Z,faber-cli,0.2.0rc1,,AGPL-3.0-only,32661059,
+2026-12-15T15:06:47Z,silver-palace-cheat,0.1.0,Silver Palace Trainer Project,MIT,30289,"Silver Palace cheat and trainer overlay — Windows control panel with 44 options across combat, gacha, investigation, economy and world modules"
+2026-12-15T15:08:16Z,pagath-sdk,0.1.0,,MIT,126970,SDK de Python para la API de pagos de Pagath.
+2026-12-15T15:09:13Z,sotersec-mcp,0.1.0,Nestor Cabrera,MIT,19718,"MCP server for SoterSec: vulnerability scans and PR merge verdicts for AI agents, no dashboard needed."
+2026-12-15T15:13:01Z,dpp-spec,1.0.0,,MIT,47946,"DPP spec helpers: canonicalization, manifest_id, schema validation (MIT)"
+2026-12-15T15:13:58Z,clmrestclient-async,3.4.0,Proemion GmbH <info@proemion.com>,Apache-2.0,209891,CANlink mobile 10000
+2026-12-15T15:15:09Z,mermaid2excel,0.1.0,,MIT,79822,Convert Mermaid LR swimlanes to editable Excel flowcharts
+2026-12-15T15:15:49Z,imio.secretfield,1.0.0a1,iMio,GPL-2.0-only,80862,"Secret field for Plone: credentials that no form, view, API or export gives back"
+2026-12-15T15:16:23Z,aronce-sdk,0.1.0,,MIT,3716,Start and follow Aronce sessions from your own code.
+2026-12-15T15:16:53Z,pytest-receiverdotemail,1.0.0,"""Receiver.email"" <contact@receiver.email>",MIT,6535,"pytest fixtures for Receiver.email: a real inbox per test, with wait_for_otp() and wait_for() for sign-up codes, magic links and password resets"
+2026-12-15T15:17:08Z,heylucen,0.1.0b1,Lucen,MIT,142135,"Python SDK for the Lucen API: your organization's sources, syncs, data loading and plan."
+2026-12-15T15:17:29Z,agent-bumpers,0.3.4,Jon Halstead,MIT,99056,"Installable engineering harness for coding agents: mechanical enforcement hooks, multi-agent shims, decision ledgers, coding journal, and artifact receipts."
