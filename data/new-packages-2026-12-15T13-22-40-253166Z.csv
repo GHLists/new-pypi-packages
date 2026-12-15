@@ -1,0 +1,57 @@
+created_at,package,version,author,license,size,summary
+2026-12-15T12:19:39Z,shiftpred,1.2.0,,MIT (code); model weights: see LICENSES.md,73361130,"13C NMR chemical shift prediction from heavy-atom graphs, with per-atom uncertainty, for structure-search loops"
+2026-12-15T12:21:04Z,pyasc-cannbench,1.1.1.dev20261214205151,,CANN Open Software License Agreement Version 2.0,62617604,PyAsc and AscTile for the CANNBench evaluator
+2026-12-15T12:22:32Z,warpfabric,0.1.0,Rahul Chaube,MIT OR Apache-2.0,3436507,"Unified zero-copy Rust tensor fabric, multi-tier KV-cache engine, parallel Safetensors streamer, GIL-free DataLoader, async RL sync buffer & zero-OOM cluster diagnostics for PyTorch, vLLM, and SGLang."
+2026-12-15T12:23:38Z,orchid-coding,1.0.0,,MIT,728471,Sandboxed coding run mode for the Orchid AI framework
+2026-12-15T12:24:31Z,konomanoasa-tree-sitter-make,0.2.0,,MIT,396003,Tree-sitter grammar for GNU make.
+2026-12-15T12:24:50Z,lx-report-generator,0.1.1,,MIT,11389711,Standalone Rust CLI for rendering persisted report-template payloads to PDF
+2026-12-15T12:25:10Z,dagster-access-gate,0.3.0,Hirofumi Tsuda,MIT,133377,Audit log and role-based access control (RBAC) for Dagster OSS: a reverse proxy in front of dagster-webserver. The user comes from the JWT of your login; the log is JSON lines.
+2026-12-15T12:25:37Z,python-computer-use,0.0.0.4,Huming Chen <chenhuming@gmail.com>,MIT,63223,"A lightweight, cross-platform Desktop Automation Engine with MCP server."
+2026-12-15T12:25:55Z,fleetwarden,0.1.0,Michael Bommarito,MIT,673298,"Minimal home-lab fleet monitor: one stdlib-only package, agent and server, alerts to ntfy."
+2026-12-15T12:27:13Z,shortlistrelay,0.1.0,GhostForge LLC,MIT,10477,Read-only ShortlistRelay client for sales provider comparison and pilot cost estimates
+2026-12-15T12:27:38Z,cocross,1.0,János Abonyi <janos@abonyilab.com>,MIT,2383623,"Co-ordering many linked matrices by crossing minimisation: one order per entity set so that every relation of a star, chain, cycle or any schema shows its blocks; cells, rankings, decision conflicts…"
+2026-12-15T12:27:44Z,typeloom,0.1.0,Hamidreza Moghaddam Kohi <h4midrezam@gmail.com>,MIT,51829,"Zero-dependency runtime type validator, dataclass hydrator, Annotated constraint engine & JSON Schema Draft 2020-12 synthesizer for Python 3.12+."
+2026-12-15T12:30:35Z,contextlakes,0.1.0,Siva Nalabothu,LicenseRef-Proprietary,557177,"Python library for ContextLakes: the autonomous enterprise, spaces, items and inboxes, with a built-in visual app."
+2026-12-15T12:34:06Z,groundcheckhealth,3.0.0,Sumit Gundawar,MIT,7605902,"Every medical AI answer, checked against your sources"
+2026-12-15T12:35:38Z,beacon-pyinstaller-hooks,0.1.1,,Apache-2.0,50806,Opt-in PyInstaller hooks for Beacon and OpenTelemetry Python auto-instrumentation
+2026-12-15T12:38:04Z,roboglot-alohamini,0.35.0,Rok Benko,Apache-2.0,128149,The AlohaMini adapter for Roboglot. Install it as roboglot[alohamini].
+2026-12-15T12:39:11Z,roboglot-toddlerbot,0.35.0,Rok Benko,Apache-2.0,92209,The ToddlerBot humanoid adapter for Roboglot. Install it as roboglot[toddlerbot].
+2026-12-15T12:40:18Z,roboglot-moss,0.35.0,Rok Benko,Apache-2.0,153453,The MOSS litter-picking rover adapter for Roboglot. Install it as roboglot[moss].
+2026-12-15T12:40:31Z,ltr8-unicode-units,1.0.0,David Ryan <oobles@users.noreply.github.com>,Apache-2.0,96204,"Text counted and judged in Unicode's units, and quoted for a message."
+2026-12-15T12:40:50Z,claq,0.0.1,Rin Iwai,MIT,52130,A DSL for program transformation and equivalence checking
+2026-12-15T12:43:08Z,hitool,0.0.4,"Peng Li, Yifei Zhang, Xipeng Qiu",Apache-2.0,765929,A unified MCP tool layer for robot agents.
+2026-12-15T12:44:06Z,google-cloud-cluster-toolkit,1.111.0,Google LLC,Apache-2.0,191656427,Google Cloud Cluster Toolkit command line tool (gcluster)
+2026-12-15T12:46:08Z,fakturirane-bg,0.1.0,Kreston Bulmar,MIT,427377,Official Python client for the fakturirane.bg API v2 (personal tokens).
+2026-12-15T12:47:32Z,boepie,0.2.0,Brian Welman,GPL-3.0-or-later,253426,"An MCP server for radio interferometry data reduction: stimela cabs and recipes, and MeasurementSet inspection, served from the workspace's own environment."
+2026-12-15T12:49:12Z,amrep,0.1.0,Jan Kohout,MIT,72467,"Fixed-landmark embeddings of samples whose Euclidean distance approximates the maximum mean discrepancy (MMD), with a per-sample error certificate"
+2026-12-15T12:49:59Z,termpocket,1.0.0,Nabil Rahman,MIT,50095,"A pocket arcade for your terminal: 17 games, themes, sound and a scoreboard."
+2026-12-15T12:51:18Z,skillguard-mcp,1.4.0,yuchen-dao,Apache-2.0,419647,"Anti-fluff Agent Skill vetting gateway, local library curator, and live online GitHub skill discovery MCP plugin."
+2026-12-15T12:52:27Z,fastmcp-cbv-router,0.1.0,Vladimir Klychnikov,MIT,12143,Class-based tools for FastMCP servers and local providers with per-call dependency injection.
+2026-12-15T12:53:33Z,tek-studio,0.1.0,,,89864,"T.E.K Studio local AI workspace, API builder, 3D, and video studio"
+2026-12-15T12:54:56Z,calculator-dave,1.0.3,rachburgess <rachburgess@gmail.com>,MIT,1568386,Dave scientific command-line calculator
+2026-12-15T12:58:11Z,reconcilia-studio,3.0.0,,LicenseRef-Proprietary,525098,Reconcilia Studio — Offline Actuarial Data Operations Desktop Edition
+2026-12-15T12:58:49Z,levtrap,0.1.0,,CC-BY-NC-4.0,548836,"Optical forces on spheres (Mie T-matrix, focused beams): a Python port of a subset of the Optical Tweezers Toolbox v1"
+2026-12-15T12:59:31Z,ose-lib,2.0.0,,,114351,Core library for OntoSpreadEd - Ontology spreadsheet editor
+2026-12-15T13:01:07Z,aifeapder,2.0.0a1,Boris,MIT,904421,"Async crawling framework and standalone web, database and data processing tools"
+2026-12-15T13:01:41Z,Sandip-Web-Migrator,0.1.0,Sandip Mandal <sandiptaibichara@gmail.com>,MIT,72249,AI Agent Skill and MCP workflow for module-by-module legacy web application migrations with Playwright E2E verification and security auditing.
+2026-12-15T13:02:45Z,bankai-auto-arima,0.1.0a1,,MIT,2640153,High-performance Rust and Python implementation of AutoARIMA and SARIMAX.
+2026-12-15T13:03:24Z,panir.py,0.1.0,panir.py developers,"MIT License Copyright (c) 2026 panir.py developers Permission is hereby granted, free of charge, to…",84516,"A modern, async, fully-typed Python library for building bots on Panir — کتابخانهٔ مدرن پایتون برای ساخت ربات‌های پنیر"
+2026-12-15T13:04:10Z,dorah,0.0.1,,,2171,"Run coding tasks as AI agent sessions in git worktrees, with a web board and a planning chat. Placeholder release; first real release coming soon."
+2026-12-15T13:05:50Z,ctxbio,0.1.0,Karan Chandra Dey,MIT,62969,"Scientific context integrity for autonomous AI research agents. Preserve provenance, uncertainty, conflicting findings and reproducible research state across model calls."
+2026-12-15T13:06:59Z,aisma,0.1.0,Aisma,MIT,20846,"Edit videos you already shot with Aisma: upload a clip, describe the change, get the edited video."
+2026-12-15T13:08:28Z,hivla,0.0.7,"Peng Li, Yifei Zhang, Haozhe Zhang, Xipeng Qiu",Apache-2.0,387249,A unified serving layer for deploying diverse VLA models.
+2026-12-15T13:08:52Z,xgems,2.4.0,"""G.D. Miron"" <dan.miron@psi.ch>, ""D. Kulik"" <dkulik@congineer.com>, ""S. Dmytriieva"" <sv.dmytr@gmail…",GPL-3.0-or-later,156585896,The next-generation of C++ and Python API for GEMS.
+2026-12-15T13:09:14Z,dj-spry,0.1.0,Adam Hill,MIT,107295,Django dev server that forks each reload from a process with the framework already imported
+2026-12-15T13:09:33Z,asi-tool,0.8.0,Omry Yadan,MIT,295044,"Agent Stuff Installer (ASI) installs skills and companion packages for Codex, Claude Code, Gemini CLI, and Antigravity"
+2026-12-15T13:09:51Z,traveltime-mcp,1.0.0,,MIT,1690354,"TravelTime location-intelligence MCP server: travel times, catchments, market share, coverage gaps, network adequacy and more"
+2026-12-15T13:10:09Z,tommos-adapter,0.1.0,"Martin Lang, Andrea Petrocchi, Michael Adams, Hans Fangohr",MIT,1084942,Ubermag adapter for the micromagnetic simulation package tommos.
+2026-12-15T13:12:46Z,kiion-decisions-client,0.1.0,,,10560,Python client for the Kiion decisions API
+2026-12-15T13:14:27Z,inspect-codewire,0.1.0,,MIT,27752,Codewire remote SandboxEnvironment provider for UK AISI Inspect AI
+2026-12-15T13:15:00Z,twinr,0.1.1,,MIT,17477215,"An HTTP client whose TLS, HTTP/2 and headers match a real Chrome byte for byte, with a verdict on every response."
+2026-12-15T13:17:28Z,pyazrico-mathparse,0.3.0,Gunther Cox,MIT,86120,A fork of mathparse (https://github.com/gunthercox/mathparse) for my own usage; a library for solving mathematical equations contained in strings
+2026-12-15T13:21:02Z,decision-inference-sdk,0.1.0,,,10825,Python SDK for inference with decision models
+2026-12-15T13:21:24Z,qodalis-cli-server-plugin-content,1.0.0b43,Nicolae Lupei <nicolae.lupei@qodalis.com>,MIT,478555,"Content for Qodalis CLI servers — articles and news links with slugs, scheduling, categories, tags and revisions, feed importers, moderated comments, a public API with RSS/Atom feeds and a sitemap, t…"
+2026-12-15T13:21:31Z,qodalis-cli-server-plugin-messaging,1.0.0b43,Nicolae Lupei <nicolae.lupei@qodalis.com>,MIT,359593,"Messaging for Qodalis CLI servers — email, push and chat through provider plugins: queued, retried delivery with failover, templates, suppression, a delivery log, webhooks, terminal, MCP and the Cons…"
+2026-12-15T13:21:37Z,qodalis-cli-server-plugin-messaging-smtp,1.0.0b43,Nicolae Lupei <nicolae.lupei@qodalis.com>,MIT,13561,SMTP email provider for the Qodalis CLI messaging plugin
+2026-12-15T13:21:41Z,qodalis-cli-server-plugin-messaging-resend,1.0.0b43,Nicolae Lupei <nicolae.lupei@qodalis.com>,MIT,11573,Resend email provider for the Qodalis CLI messaging plugin: sends through the Resend API and reads its Svix-signed delivery webhooks
+2026-12-15T13:22:05Z,linepatch,1.0.0,Booyaka101 <cbosch101@gmail.com>,MIT,298754,Local-first spoken-word and sung-lyric audio surgery workbench powered by Tencent-Hunyuan/AuK
