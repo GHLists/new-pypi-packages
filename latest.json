@@ -1,12 +1,20 @@
 {
   "list": {
-    "count": 30,
-    "from": "2026-12-15T02:18:46.553478Z",
-    "path": "data/new-packages-2026-12-15T03-19-55-092475Z.csv",
-    "to": "2026-12-15T03:19:55.092475Z"
+    "count": 38,
+    "from": "2026-12-15T03:19:55.092475Z",
+    "path": "data/new-packages-2026-12-15T04-22-10-96498Z.csv",
+    "to": "2026-12-15T04:22:10.96498Z"
   },
-  "pending": [],
-  "serial": 45125702,
+  "pending": [
+    {
+      "attempts": 1,
+      "created_at": "2026-12-15T04:11:11Z",
+      "package": "lxdyn-grpc",
+      "since": "2026-12-15T03:19:55.092475Z",
+      "version": null
+    }
+  ],
+  "serial": 45129206,
   "source_truncated": false,
-  "window": "2026-12-15T03:19:55.092475Z"
+  "window": "2026-12-15T04:22:10.96498Z"
 }

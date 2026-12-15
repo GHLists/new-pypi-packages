@@ -1,0 +1,39 @@
+created_at,package,version,author,license,size,summary
+2026-12-15T03:23:41Z,nessus-stripper,0.1.1,Tim Hoekstra,"MIT License Copyright (c) 2026 Tim Hoekstra Permission is hereby granted, free of charge, to any pe…",22152,Merge Nessus .nessus exports and strip hosts that reported almost nothing
+2026-12-15T03:25:44Z,code-fast-read,0.1.0,code-fast-read contributors,MIT,42428,为阅读代码而生的 CLI：整仓/模块/文件/代码段四粒度解读引擎，可接入 Trae 等 AI 编辑器
+2026-12-15T03:27:07Z,deepchart,0.1.0,"""Cambridge Visual Intelligence Labs (CVIL)"" <developers@cvil.ai>",MIT,25707,"Official Python SDK, CLI, and local MCP client for DeepChart by CVIL — extract calibrated numeric series, CSV, and Markdown tables from chart images."
+2026-12-15T03:30:27Z,straw-protos,0.4.0,,MIT,31953,Generated Python bindings and protocol helpers for Straw
+2026-12-15T03:30:43Z,straw-sdk,0.3.0,,MIT,19397,Minimal Python client for Straw's public REST request transport.
+2026-12-15T03:32:03Z,unblunder,0.2.1,,MIT,286568,Find recurring tactical mistakes in Chess.com and Lichess games with Stockfish
+2026-12-15T03:32:43Z,brainswat,0.0.1,,Apache-2.0,2586,"Placeholder: BrainSwat, a cross-machine multi-agent orchestrator. First public release planned for 2027-01-19."
+2026-12-15T03:33:29Z,grid-term,0.1.0,,,38484,Open and tile a saved set of terminal windows with optional commands on GNOME X11 and macOS.
+2026-12-15T03:33:47Z,mdream,2.3.0,,MIT,1197197,Fastest HTML to Markdown converter with streaming and plugin support
+2026-12-15T03:34:59Z,rxspec,0.6.0,rxspec contributors,MIT,260557,"A native Python-embedded DSL for specifying, validating, optimizing, and generating CAD for primary reactors."
+2026-12-15T03:35:04Z,arc56-generated-n-a-n-6ceef727,1.1.2026121503,n-a-n-d-a-n,,58542,Generated ARC-56 Algorand smart-contract clients for n-a-n-d-a-n/ScholarStream.
+2026-12-15T03:36:09Z,arc56-generated-prof7-65e08d6a,1.1.2026121322,prof7turtle,,125562,Generated ARC-56 Algorand smart-contract clients for prof7turtle/Algoescrow-Project.
+2026-12-15T03:41:55Z,inventum-cli,0.2.4,Inventum Solutions JSC,,323218,inventum: set up and check the company AI environment (OpenCode on the Inventum model path)
+2026-12-15T03:44:26Z,arc56-generated-parth-e6704712,1.2.2026072010,Parthiv307,,11862,Generated ARC-56 Algorand smart-contract clients for Parthiv307/aura-escrow-protocal.
+2026-12-15T03:44:34Z,iata-flight-distance,0.1.0,,MIT,11728,"Zero-dependency offline IATA/ICAO airport lookup (100+ global hubs), great-circle flight distance/bearing/time calculator & METAR aviation weather decoder with CLI."
+2026-12-15T03:45:30Z,arc56-generated-parth-c3caa93e,1.2.2026072010,Parthkk90,,159795,Generated ARC-56 Algorand smart-contract clients for Parthkk90/Algorand-cresca.
+2026-12-15T03:46:13Z,scaffold-gui,2.15.1,Kev Wilson,AGPL-3.0-or-later,693005,Schema-driven GUI generator for any CLI tool
+2026-12-15T03:48:18Z,regression-linter,0.3.12,,MIT,805069,The regression linter is a CI tool that helps solve shotgun surgery and concept duplication.
+2026-12-15T03:49:17Z,apick-mcp,1.0.0,APICK <helloworld@codeline.kr>,MIT,24805,APICK MCP stdio bridge — 에이픽 MCP 서버(사업자·신분증·OCR·웹 데이터 등)를 uvx 한 줄로 연결하는 의존성 없는 브릿지
+2026-12-15T03:49:19Z,apick-api,1.0.0,APICK <helloworld@codeline.kr>,MIT,46604,APICK API Python client — 에이픽 한국 데이터·AI API(사업자·신분증·OCR·웹 데이터 등)를 API 키로 호출하는 의존성 없는 클라이언트
+2026-12-15T03:52:33Z,envdoctor-py,0.1.0,Zainal Nuzuli,MIT,14250,"Diagnose a .env file: duplicates, empty values, placeholders, missing keys. Zero dependencies, secrets never printed."
+2026-12-15T03:53:35Z,lossy-pdf,0.1.0,Bruno Azenha Gonçalves,MIT,29579,"Shrink scanned PDFs until they fit under an upload limit, entirely on your own computer"
+2026-12-15T03:53:59Z,canvasxpress-seaborn,0.1.0,Isaac Neuhaus <imnphd@gmail.com>,MIT,16617,Interactive CanvasXpress charts from seaborn-style calls (no matplotlib)
+2026-12-15T03:54:00Z,canvasxpress-scanpy,0.1.0,Isaac Neuhaus <imnphd@gmail.com>,MIT,24170,Interactive CanvasXpress figures from scanpy-style calls on AnnData (no matplotlib)
+2026-12-15T03:56:12Z,citation-doctor,0.1.0,The Widget Shop,MIT,19009,Checks every URL in a document and classifies each live / moved / dead / blocked / unreachable. A Widget Shop micro-tool for AI agents.
+2026-12-15T03:58:25Z,dza-api-trace,0.1.0,Bay Nguyen,MIT,31945,Django app that records API request/response traces for a configurable time window.
+2026-12-15T03:59:30Z,interview-lab-mcp,0.1.0,Javier Morales Barrera,AGPL-3.0-only,67715,"A read-only MCP server that plugs your own Interview Lab into the assistant you already use: exercises, hints one at a time, theory, your submissions and your progress. Never the solutions."
+2026-12-15T03:59:44Z,digital-human-live-games,0.2.0,,MIT,22148,Offline Chinese livestream chat games with JSON Lines and OBS text output
+2026-12-15T04:07:33Z,llm-tools-desearch,0.1.0,,MIT,12182,Search the web with Desearch from LLM
+2026-12-15T04:08:15Z,skydive-cli,0.1.0,,MIT,21253,"Unofficial Skydive CLI for macOS agents, with window snapshots"
+2026-12-15T04:11:16Z,roshi-tyler-tech-mcp,0.1.2,RIAEvangelist (Roshi),MIT,428856,"Roshi's Tyler Tech MCP — Multi-state Tyler Technologies Odyssey File & Serve (OfsEfsp) court eFiling, eService, clerk rejection monitoring, service contacts, templates, fee waivers, SHA-256 conformed…"
+2026-12-15T04:11:20Z,roshi-chase-mcp,0.1.1,RIAEvangelist (Roshi),MIT,264359,"Roshi's Chase Bank MCP — 100% local, strictly read-only Chase Bank archive, Zelle activity & receipts, official PDF statements, cleared check images, CSV/QFX offline importer, SQLite FTS5 search, SHA…"
+2026-12-15T04:11:24Z,roshi-ftr-mcp,0.1.2,"""RIAEvangelist (Roshi)"" <flashevangelist@gmail.com>",MIT,351441,"For The Record (.trm) Multi-Channel Courtroom Audio Player, Splitter, Converter, Clerk Log-Note Parser & Transcript Studio MCP."
+2026-12-15T04:11:28Z,roshi-google-music-mcp,0.1.2,RIAEvangelist (Roshi),MIT,282725,"Roshi's Google Music MCP — 100% local Google / YouTube Music agent controller, 4-stage song inference from lyrics/scenes/vibes, live search, shared intranet jukebox dashboard with QR pairing, CLI, an…"
+2026-12-15T04:13:10Z,cagent,0.6.0,,,119266,"Dependency-free, class-based agent loop with sync-or-async host storage, tool approval, cooperative interruption and turn-end compression"
+2026-12-15T04:19:49Z,supay-sdk,0.1.0,,,199320,SDK oficial de Supay para facturación electrónica en Bolivia (SIAT).
+2026-12-15T04:21:09Z,smsync,0.2.1,RexDing,MIT,100527,Skill & MCP sync: keep agent skills and MCP client configs in sync across machines and projects through an MCPHub instance.
+2026-12-15T04:21:52Z,magi-pro-cli,2026.12.15.4,,MIT,9624,Generate MAGI-2 videos and retrieve existing tasks through Ace Data Cloud
