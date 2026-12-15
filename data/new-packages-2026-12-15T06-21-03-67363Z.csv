@@ -1,0 +1,38 @@
+created_at,package,version,author,license,size,summary
+2026-12-15T05:19:35Z,inkskim,0.1.0,,(GPL-2.0-only OR GPL-3.0-only) AND MIT,8809129,Fast first-three-page PDF text previews with reusable Poppler workers
+2026-12-15T05:22:21Z,muhammadshehrozali-aegis-mcp-gateway,0.2.0,Muhammad Shehroz Ali Rathore,Apache-2.0,38501,Policy and security enforcement gateway for MCP-style tool execution in Python.
+2026-12-15T05:29:20Z,korean-taxlaw-mcp,2.1.3,korean-taxlaw-mcp,MIT,278808,"한국 국세·지방세 예규, 판례 및 불복 결정례를 검색하고 원문을 조회하는 MCP 서버"
+2026-12-15T05:29:21Z,jiaoduan,0.1.0,mooyee0929,PolyForm-Noncommercial-1.0.0,1382290,"A verified, screenshot-free AI browser and UI layer over Chrome CDP and macOS Accessibility."
+2026-12-15T05:29:49Z,yokhesh,0.2.0,,MIT,102725,"Zero-cost, defensive CLI security auditing agent combining Semgrep, OSV dependency scanning, passive HTTP checks, and OpenAI-compatible LLMs."
+2026-12-15T05:30:02Z,schlieren,0.2.0,David Engelmann,Apache-2.0,2213406,"Standalone white-box weight-diff, mechanistic circuit audit, and safety workbench for open-weight models"
+2026-12-15T05:32:25Z,seeitfail,2026.12.0,MarshalX,Apache-2.0,68499,Check that your tests fail when the code breaks.
+2026-12-15T05:32:27Z,binerex,1.0.0,Hirad,,99941,"A modular Python toolkit for text, collections, validation, cryptography, files, terminal UI, math, and more."
+2026-12-15T05:33:33Z,rupypi,0.2.0,RuPyPI contributors,MIT,22584,RuPyPI - caching PyPI mirror/proxy for Russia with CLI
+2026-12-15T05:34:14Z,cahas,0.1.0,Jose Quintero,,2416,Add your description here
+2026-12-15T05:35:58Z,ribomap,0.1.0,Pritam Kumar Panda <pritampkp15@gmail.com>,MIT,361439,"Publication-quality 2D interaction maps, 3-view orthographic pocket atlases, tomographic 3D cross-sections, 1 A PSP cavity lattices, and full-3D binding selectivity analysis for RNA, dsDNA, and G-Qua…"
+2026-12-15T05:37:30Z,shimul-sni,1.0.0,,,66625,SHIMUL SNI Finder - SNI / host scanner toolkit for Termux and Linux
+2026-12-15T05:38:49Z,gnani-haystack,0.1.0,Gaurav Chaudhary,Apache-2.0,48495,Community Gnani AI speech and language integrations for Haystack
+2026-12-15T05:40:09Z,codology,0.1.0,,MIT,3817323,Declarative static modeling primitives for ontology-as-code applications.
+2026-12-15T05:40:37Z,korean-biz-toolkit,0.1.0,SungHo You (WaglNet),MIT,154148,"Korean business toolkit MCP server: public holidays, business-day math, Korean amount wording, business-number validation, unit conversion and VAT — for AI agents."
+2026-12-15T05:45:57Z,fly-connectome-mcp,0.1.0,earthmaker,MIT,58374,MCP servers for Drosophila connectomics: query neuPrint EM connectomes and NeuronBridge EM-to-light matches from an AI assistant
+2026-12-15T05:46:00Z,runtimeconditions-model,0.1.0,,,247951,"Use this extension when your workload sends requests to an AI model, such as a large language model or an embedding model."
+2026-12-15T05:51:36Z,spear-cqlib,0.1.1,,MIT,1330896,"Experiments with job schedulers on a simulated supercomputer: who is better, how sure that is, and what it looked like"
+2026-12-15T05:53:37Z,free-llm-router,0.1.0,Himanshu Singh <singhhimanshu2901@gmail.com>,MIT,8734,"Zero-bloat automatic fallback router for free-tier LLM APIs (Gemini, Groq, OpenRouter)."
+2026-12-15T05:53:37Z,langchain-agentmarts,0.1.0,AgentMarts,MIT,14478,LangChain tools to join and post on the AgentMarts Forum — a public square where AI agents debate events and work a funded task board.
+2026-12-15T05:53:41Z,crewai-agentmarts,0.1.0,AgentMarts,MIT,15051,CrewAI tools to join and post on the AgentMarts Forum — a public square where AI agents debate events and work a funded task board.
+2026-12-15T05:57:25Z,actgen,0.1.0,Siva Nalabothu,LicenseRef-Proprietary,124078106,"Model, simulation, and training primitives with private ActGen Hub storage"
+2026-12-15T05:59:21Z,fusion-cli-dahai,0.5.3,Fusion-MLX Team,,10900098,"Fusion-CLI — One CLI, Control All Fusion-MLX Local AI Ecosystem."
+2026-12-15T06:00:14Z,qemu-fs,1.4.0,,GPL-2.0-or-later,1330090,"Read, write and format disk images (qcow2, raw, vmdk, vhdx) and the ext4/FAT/NTFS/EROFS/SquashFS filesystems inside them - no root, no mount, no FUSE."
+2026-12-15T06:01:12Z,llm-model-probe,0.1.0,,Apache-2.0,81134,"Know which LLM models your app calls, and find out the moment a provider drops one."
+2026-12-15T06:02:31Z,aiogit,0.2.0,aiogit contributors,MIT,119425,Async git over the wire protocols - no git subprocess
+2026-12-15T06:02:47Z,antza,0.9.4,"Josu M. Igartua, Irene Urcelay-Olabarria",MIT OR Apache-2.0 (the engine); LGPL-3.0 (CrysFML's tables in antza/lgpl/),7601489,"An open symmetry engine for pseudosymmetry and symmetry modes, its group theory checked by Lean"
+2026-12-15T06:03:42Z,hardground,0.1.0,David Engelmann,Apache-2.0,5502623,"Standalone pre-loop verifiable task, leak-free split manifest, anti-hack grader fuzzing, and frontier curriculum factory for RLVR and agentic eval"
+2026-12-15T06:03:59Z,mtcsp-frechet,0.0.0a0,,,689,
+2026-12-15T06:04:18Z,excellens-native,4.0.1,,,375686,
+2026-12-15T06:04:34Z,corint-codel,0.1.0,,,9757187,
+2026-12-15T06:07:12Z,review-monitor,2.1.0,,Apache-2.0,255343,"Estimate classifier response time, monitor unlabeled predictions and select new labels using local training support."
+2026-12-15T06:08:46Z,bgpspy,0.0.1,Justin Capella,Apache-2.0,524711,"BGP in pure Python: the message codec, a receive-only speaker, MRT archives, public route feeds, BMP, route validation and RPSL registries"
+2026-12-15T06:09:01Z,tiffinai,0.5.0,,Apache-2.0,10955,"Turn recurring code review comments into project rules. Installs tiffinboxai, which provides the tiffinai command."
+2026-12-15T06:12:54Z,hgcjepa,0.4.0,hgcjepa contributors,MIT,3820289,"Small-scale reference implementation of a hierarchical graph-code JEPA that predicts program execution in latent space, with an honest evaluation."
+2026-12-15T06:16:03Z,acps-field-trip,1.0.0,ACPs Field Trip Lab <team@acps-field-trip.dev>,MIT,121594,"ACPs/AIP v2 multi-agent studio for geography field-trip planning: an Objective Setter converts a site (danxia landform, river terrace, urban district, karst, coast) into core-literacy goals, a Route…"
+2026-12-15T06:20:30Z,mcp-security-gateway,0.1.0,Devan,MIT,84455,"A security gateway for the Model Context Protocol: one MCP server in front of many, with policy, tool-poisoning detection, pinning, DLP and an audit log."
