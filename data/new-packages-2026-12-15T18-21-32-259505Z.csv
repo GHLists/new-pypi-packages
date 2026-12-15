@@ -1,0 +1,71 @@
+created_at,package,version,author,license,size,summary
+2026-12-15T17:18:42Z,gex-mcp,0.1.1,gvdb,Apache-2.0,30657,"MCP server that gives AI agents options gamma exposure (GEX): gamma walls, the gamma flip, pin zones and strike profiles, from your own Polygon.io (Massive) key."
+2026-12-15T17:19:45Z,trussium,1.30.0,Trussium Contributors,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",273786,Cloud-native AI runtime platform.
+2026-12-15T17:19:51Z,trussium-agent-harness,0.48.8,Trussium,Apache-2.0,33272775,Local-first chat and agent workspace for Trussium
+2026-12-15T17:21:41Z,const-frozen,1.0.0,Sabir Dzhabrailov <SabirDzhabrailov.111@gmail.com>,,30735,Immutable constants with computed const properties
+2026-12-15T17:22:05Z,grok-ops,0.3.0,public-store,MIT,56442,"Diagnose ops logs and errors with the xAI Grok API, with a fully offline heuristic mode"
+2026-12-15T17:23:27Z,nvidia-physicsnemo-models,0.0.0a0,NVIDIA Kitmaker Team,Apache-2.0,1114,Zero version placeholder for nvidia_physicsnemo_models
+2026-12-15T17:23:42Z,ddtrace-native-serverless,0.0.1a2,"""Datadog, Inc."" <dev@datadoghq.com>",BSD-3-Clause OR Apache-2.0,20529852,Internal Datadog Python package: the native extensions shared by dd-trace-py.
+2026-12-15T17:24:31Z,ripplemem,0.1.0,Oatis123,"MIT License Copyright (c) 2026 Oatis123 Permission is hereby granted, free of charge, to any person…",537864,"Hybrid vector, lexical (SQLite FTS5), and weighted associative graph memory for AI agents."
+2026-12-15T17:24:40Z,ddtrace-testing,0.0.1a1,"""Datadog, Inc."" <dev@datadoghq.com>",BSD-3-Clause OR Apache-2.0,8865,Source locations of test functions for Datadog test optimization.
+2026-12-15T17:24:41Z,visionlayer,0.1.0,Global Software Engineering Ritsumeikan 2026,,114395,"Crop disease diagnosis (rice, sugarcane, coconut) from photos with fine-tuned vision-language models"
+2026-12-15T17:25:03Z,physicsnemo-models,0.0.0a0,NVIDIA Kitmaker Team,Apache-2.0,1113,Zero version placeholder for physicsnemo_models
+2026-12-15T17:25:51Z,linkoscope,0.1.0,Jamie Smith,Apache-2.0,25332,"A simple, friendly linker map file parser. Lets you examine how the linker linked your application."
+2026-12-15T17:27:02Z,swiftcrypto,1.0.1,yuIlariy,Apache-2.0,235488,Fast and Portable Cryptography Extension Library (Rust)
+2026-12-15T17:28:17Z,graflo-sources,0.2.0,Alexander Belikov <alexander@growgraph.dev>,Apache-2.0,259394,"Provider kits for GraFlo: land SaaS records, emit source records and episodes, emulate the APIs"
+2026-12-15T17:28:39Z,biomedclip-mlx,0.1.0,"Joseph Sandoval, Alfredo Sandoval Jr.",Apache-2.0,43465,Zero-shot medical image classification and image-text retrieval with BiomedCLIP in native MLX on Apple Silicon
+2026-12-15T17:29:00Z,hello-pypi-legendgru,0.1.0,Your Name <you@example.com>,MIT,6921,A tiny demo package to understand PyPI packaging
+2026-12-15T17:29:30Z,unigradicon-mlx,0.1.0,"Joseph Sandoval, Alfredo Sandoval Jr.",Apache-2.0,48926,3D deformable unimodal and multimodal medical image registration with uniGradICON and multiGradICON in native MLX on Apple Silicon
+2026-12-15T17:29:36Z,nninteractive-mlx,0.1.0,"Joseph Sandoval, Alfredo Sandoval Jr.",Apache-2.0,73410,Promptable 3D interactive medical image segmentation with nnInteractive in native MLX on Apple Silicon
+2026-12-15T17:31:36Z,quickutils-legendgru,0.1.0,legendgru,MIT,9896,"Handy little Python utilities — text, math, and collection helpers"
+2026-12-15T17:31:45Z,pyoptram,0.1.0,Niv Ben Arie,MIT,90525,Python implementation of the OPTRAM soil moisture model
+2026-12-15T17:33:15Z,langchain-odile-gate,0.1.0,Odile Labs <hello@odilelabs.com>,MIT,15281,LangChain tools for scoped API requests and approval checks through Odile Gate
+2026-12-15T17:36:55Z,djangocord,0.0.2,Justin Mitchel,BSD-3-Clause,1437274,Rust-powered Django test analysis and migration planning
+2026-12-15T17:39:33Z,cnmf-usage,0.1.0,,MIT AND CC-BY-4.0,1019314,Back-calculate cNMF program usage from fixed reference spectra and AnnData counts
+2026-12-15T17:41:01Z,skillrack,0.1.1,skillrack contributors,,200068,"Drive skillrack.com from the terminal (auth, browsing, solver)"
+2026-12-15T17:42:05Z,cfs-mcp,1.0.0,,MIT,168650,Virtual memory for AI agents with byte-exact transcript archives
+2026-12-15T17:42:07Z,hain,0.0.1,,AGPL-3.0-only,10484896,Ein Hain ist ein kleiner Wald
+2026-12-15T17:43:50Z,shampleintel,0.1.0,Shample Intel,MIT,15657,"Zero-dependency UPC leading-zero repair, Excel E+11 barcode rescue, GS1 check-digit validation, and Shample Intel distributor row audit client."
+2026-12-15T17:43:50Z,sheettoasin,0.1.0,SheetToASIN <support@sheettoasin.com>,MIT,14296,Zero-dependency Amazon US FBA wholesale UPC/EAN E+11 repair helpers and SheetToASIN audit API client.
+2026-12-15T17:46:12Z,brez-kernels,0.1.0,,Apache-2.0,24029,Shared Triton GPU/XPU kernels for Brez fused LoRA (CSGMV) + 1% CSR sparse outlier execution
+2026-12-15T17:47:17Z,total-recall-board,0.5.0,,MIT,4545022,"The backlog where coding agents do the work and you make the calls: one inbox ranked by what it frees, leases, proof, and a board your squad can host"
+2026-12-15T17:47:20Z,gfpex,0.5.0,,GPL-3.0-or-later,49217226,
+2026-12-15T17:47:22Z,smart-autosorter,0.1.0,Frederick de Ruiter,GPL-3.0-only,11189949,"Local, offline-first document organizer that sorts folders by rules and content clustering"
+2026-12-15T17:48:38Z,jetx,0.1.0,Dmitry Marienko,GPL-3.0-only,378338,"Trading strategies written as expressions over (time, symbol), simulated bar by bar on plain arrays with Qubx's fills"
+2026-12-15T17:48:42Z,engram-local,0.3.0a2,,Apache-2.0,505051,Local-first memory infrastructure for AI agents.
+2026-12-15T17:49:15Z,brez-parallel,0.1.0,,Apache-2.0,33801,"Zero-dependency Multi-Specialist Skeleton-to-Parallel Generation Engine for Brez (vLLM, SGLang, llama.cpp, and OpenAI-compatible APIs)"
+2026-12-15T17:49:16Z,mlops-lab,0.1.0,Arivudainambi V A,MIT,64629,"A complete MLOps stack on your laptop: experiment tracking, model registry and a clean UI, for learning."
+2026-12-15T17:49:29Z,rapidfolio-connection-sdk,0.1.0,Rapidfolio,Apache-2.0,23566,Expose internal Python functions to Rapidfolio through Private Connections.
+2026-12-15T17:49:48Z,pytisserie,0.1.0,IDinsight DSEM <dsem@idinsight.org>,MIT,9731,A data set management layer. At an early stage: the pytisserie command only reports its version.
+2026-12-15T17:51:14Z,moppy-data-cleaning,0.1.0,DS2A G-2,"MIT License Copyright (c) 2026 micelikesCHEESE Permission is hereby granted, free of charge, to any…",18829,A Python library for data cleaning
+2026-12-15T17:52:28Z,llama-index-tools-odile-gate,0.1.0,Odile Labs <hello@odilelabs.com>,MIT,16578,LlamaIndex tools for scoped API requests and approval checks through Odile Gate
+2026-12-15T17:56:12Z,grapharium,0.0.1,Carlos Carpintero,MIT,8657,"A clean Altair theme with categorical, sequential and diverging palettes. Early release."
+2026-12-15T17:59:27Z,oubliette-defang,1.0.0,SiSu <xanderthor@sisuworldwide.com>,MIT,45496,"Drop-in ASGI defensive shunt middleware (FastAPI, Starlette, Litestar, Django ASGI) for SiSu's Oubliette Architecture (https://sandbox.getoubliette.com)."
+2026-12-15T18:01:36Z,talaria-core,0.0.0.dev0,"""Distributional, Inc."" <hello@talariasci.com>",Apache-2.0,11431,Core research harness package for Talaria Scientific (name placeholder ahead of the open-source release).
+2026-12-15T18:01:38Z,talaria-pde,0.0.0.dev0,"""Distributional, Inc."" <hello@talariasci.com>",Apache-2.0,11447,Physics-based surrogate modeling plugin for Talaria Scientific (name placeholder ahead of the open-source release).
+2026-12-15T18:01:40Z,talaria-opt,0.0.0.dev0,"""Distributional, Inc."" <hello@talariasci.com>",Apache-2.0,11437,Optimization research plugin for Talaria Scientific (name placeholder ahead of the open-source release).
+2026-12-15T18:01:56Z,exepert-runner,0.4.0a1,EXEPERTLABS,MIT,34491,Gymnasium environments over EXEPERT's deterministic research Runner
+2026-12-15T18:02:57Z,upnodes,0.1.0,Upnodes,MIT,45050,"Python client and CLI for Upnodes: authoritative DNS, static sites, tunnels and code sandboxes."
+2026-12-15T18:03:00Z,branch-method,1.0.0,The BRANCH authors,MIT,1088639,"Conservative, modular implementation of the BRANCH method"
+2026-12-15T18:03:31Z,poolicy,0.1.0,johanschnor,MIT,215980,"A deterministic barrier between AI agents, sensitive data and production actions (MCP server)."
+2026-12-15T18:03:50Z,soyio-runtime,1.0.0,,MIT,239995,Python client that enforces Soyio AI runtime gate decisions inside a trusted agent executor
+2026-12-15T18:04:24Z,soyio-runtime-langchain,1.0.0,,MIT,147994,LangChain adapter that routes protected tool calls through the Soyio AI runtime gate
+2026-12-15T18:04:58Z,pipecat-autessa-firewall,0.1.0,"Autessa, Inc.",Apache-2.0,68254,Autessa AI Application Firewall for Pipecat: check what callers say and what your bot says.
+2026-12-15T18:05:23Z,soyio-runtime-langgraph,1.0.0,,MIT,146897,LangGraph adapter that routes protected tool calls through the Soyio AI runtime gate
+2026-12-15T18:06:07Z,system-one-decisions,0.1.0a0,Jifeng Wu <jifengwu2k@gmail.com>,MIT,19069,"System One decisions client for the TypeSafe API, for Python 2 and Python 3."
+2026-12-15T18:07:35Z,pipecat-autessa-redact,0.1.0,"Autessa, Inc.",Apache-2.0,28146,Autessa SecurePass for Pipecat: record calls and redact card numbers and other sensitive data from the full audio.
+2026-12-15T18:07:44Z,torch2fmodel,0.9.0,Joseph Turian,Apache-2.0,50784,Full-reference 2f audio quality scoring in native PyTorch
+2026-12-15T18:08:29Z,pc-gymnasium,0.0.0,Max Bloor <max.bloor@gmail.com>,MIT,4048,"Placeholder for PC-Gymnasium, the successor to pcgym (process control RL environments). First release coming soon."
+2026-12-15T18:09:27Z,study-folio,0.3.0,Jake Long,"MIT License Copyright (c) 2026 Jake Long Permission is hereby granted, free of charge, to any perso…",84773,Pure-stdlib experiment ledger and deterministic verifier for AI-accelerated research repositories.
+2026-12-15T18:09:39Z,tagsx,0.1.1,Mariox <info@tomonota.net>,MIT,165043,Inventario y edición de etiquetas de AWS: en la terminal (CSV/Excel) o en una web local.
+2026-12-15T18:09:43Z,ensemblelab,0.3.0,Dhruv Avirneni,MIT,150468,Tools for studying how conformer sampling size affects ensemble-level molecular properties.
+2026-12-15T18:09:51Z,pipecat-autessa-phone,0.1.0,"Autessa, Inc.",Apache-2.0,27234,Run a Pipecat bot on an Autessa phone number.
+2026-12-15T18:09:57Z,crewai-odile-gate,0.1.0,Odile Labs <hello@odilelabs.com>,MIT,16324,CrewAI tools for scoped API requests and approval checks through Odile Gate
+2026-12-15T18:11:37Z,pipecat-autessa-evals,0.1.0,"Autessa, Inc.",Apache-2.0,26794,Autessa evals for Pipecat: grade each finished call against what your bot is meant to do.
+2026-12-15T18:14:04Z,datap-0.10.9,0.10.9,Marc Partensky,MIT,199354,A pandas extension data type for time series: timestamps with a declared interval
+2026-12-15T18:14:15Z,molecularrag-cli,0.1.0,MolecularRAG,MIT,31057,Zero-install agent-native CLI and lightweight Python SDK for the MolecularRAG Public API (/v1/*).
+2026-12-15T18:17:57Z,agent-trace-gate,0.2.0,Homayoun Safarpour <129149267+homayoun-safarpour@users.noreply.github.com>,MIT,366261,Check recorded agent tool calls and quality regressions against a reviewed baseline in CI.
+2026-12-15T18:18:03Z,homi-gate,0.2.0,Homayoun Safarpour,MIT,69202,"Fail-closed CI gates for agent/MCP/RAG pipelines: completion, handoff, MCP allowlist, tools, spans, trajectory, prewrite."
+2026-12-15T18:19:02Z,redundix-netbox,0.0.1,Redundix <info@redundix.com>,Apache-2.0,12254,"Redundix: power redundancy, PDU drift and rack-move planning as a plugin inside NetBox (pilot; not installable yet)"
+2026-12-15T18:19:09Z,trussium-sdk,0.3.0,,,83068,Official Python SDK for an existing Trussium runtime.
+2026-12-15T18:19:35Z,quieteye,0.1.0,,,249251,Catch the AI agent failures that never throw an error.
