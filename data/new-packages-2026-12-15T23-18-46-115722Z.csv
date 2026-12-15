@@ -1,0 +1,51 @@
+created_at,package,version,author,license,size,summary
+2026-12-15T19:27:54Z,odoo14-addon-product-supplierinfo-qty-multiplier,14.0.1.0.1.dev2,"Tecnativa,GRAP, Odoo Community Association (OCA)",AGPL-3,127540,Product supplierinfo qty multiplier
+2026-12-15T22:25:34Z,pymcfs,0.1.0,Jordan M. R. Fox,MIT,209688,Mean-curvature-flow skeletonization for triangle meshes
+2026-12-15T22:25:41Z,labelkit-print,0.3.0,,MIT OR Apache-2.0,11318003,Render exact label previews and print to Brother P-touch printers with job receipts.
+2026-12-15T22:25:50Z,ru-mcp,1.1.0,Denis Nekrasov <Denis@GNekrasov.ru>,MIT,366495,"MCP-серверы для Wildberries, Ozon, Авито, Яндекс.Директа и 1С: полное API, безопасность по умолчанию, защита персональных данных"
+2026-12-15T22:27:01Z,privacy-log-sanitizer,0.2.0,Kim Angelo Tanong,MIT,7833,Aggregate JSON Lines logs using fixed allowlisted diagnostic categories.
+2026-12-15T22:27:02Z,linux-system-observer,0.2.0,Kim Angelo Tanong,MIT,9458,"Read-only Linux CPU, memory and filesystem snapshots with JSON reports."
+2026-12-15T22:28:39Z,bluetooth-messaging,0.2.0,,MIT,2110291,"Encrypted peer-to-peer messages, files and pub/sub over a Bluetooth LE mesh"
+2026-12-15T22:32:47Z,acomics-downloader,1.0.0,SVlad,0BSD,24137,Downloader for AComics.ru comics
+2026-12-15T22:34:15Z,tokwhy,0.1.0,nihalneeru,MIT,81307,"Explain why a Codex or Claude Code session used up its tokens, and why your 5-hour limit ran out."
+2026-12-15T22:34:31Z,fcirgb,0.7.0,Michael Stamatis,MIT,16456340,MTG FCI L1C chunk files -> georeferenced RGB composites and calibrated channels (fast Rust engine)
+2026-12-15T22:36:32Z,pysculpt,0.1.0,,MIT,11663043,A Python structural linter
+2026-12-15T22:37:45Z,genai-lab-codes,0.2.1,,,29814,Notebook-ready Generative AI lab experiment questions and code
+2026-12-15T22:41:55Z,cryptexpiry,1.0.0,,MIT,312242,"Find quantum-vulnerable cryptography in your code and dependencies, with a migration hint for each hit."
+2026-12-15T22:42:37Z,nordstrom-mcp-sdk,0.0.1,,,940,Placeholder that reserves this name. It contains no code.
+2026-12-15T22:44:44Z,dsagt,0.3.1,BASE-DATA Team <aaron.tuor@pnnl.gov>,Apache-2.0,541440,DataSmith Agent - AI-assisted data pipeline builder
+2026-12-15T22:44:50Z,mlops-mcp,0.0.0.dev0,,,916,Placeholder that reserves this name. It contains no code.
+2026-12-15T22:44:52Z,datahub-mcp-bridge,0.0.0.dev0,,,983,Placeholder that reserves this name. It contains no code.
+2026-12-15T22:44:54Z,nrclient,0.0.0.dev0,,,908,Placeholder that reserves this name. It contains no code.
+2026-12-15T22:45:12Z,birdcolors,0.1.0,Stuart Mills,MIT,51183,"Colour palettes from the plumage of the world's birds, for matplotlib, plotly and any Python plotting library. A Python port of the R packages birdcolors and feathers."
+2026-12-15T22:47:05Z,chronos-learn,0.6.15,AtomGradient,Apache-2.0,6166591,Chronos Learn SDK: lightweight standalone on-device continual learning (H/C) with zero inference dependency.
+2026-12-15T22:47:14Z,chronos-infer,0.6.15,AtomGradient,Apache-2.0,95990690,"Chronos Infer SDK: standalone native multimodal inference (LLM, VLM, ASR, TTS) with dual-stream hidden tap."
+2026-12-15T22:47:47Z,precut,0.1.1,,MIT,185486,"Cut over before your model is cut off: know when your AI models retire, rehearse replacements on real traffic, and roll out safely."
+2026-12-15T22:48:24Z,clerk-of-works,0.5.0,,MIT,370756,Model-agnostic guardrails and workflow for AI-assisted software delivery.
+2026-12-15T22:49:23Z,deeplynx-nexus-client,0.8.0.0rc1,Jack M. Cavaluzzi,MIT,1642821,Generated Python client for the DeepLynx Nexus API (Nexus API v1 and v2)
+2026-12-15T22:52:05Z,port-thread,1.0,,,27103,Simple async TCP port scanner
+2026-12-15T22:52:42Z,behaviorlock,0.1.0,Vadim Albarov,Apache-2.0,164363,"Records what each endpoint of a web API does in tests, and blocks everything else in production."
+2026-12-15T22:53:15Z,baseroute,0.0.0,Tim Paine <t.paine154@gmail.com>,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",6463,baseroute
+2026-12-15T22:53:24Z,dau-llm,0.0.0,the dau-llm authors <t.paine154@gmail.com>,Apache-2.0,6717,Alias for dau-ml
+2026-12-15T22:55:05Z,pyDarwin2,3.3.1,,GPL-3.0-or-later,206511,
+2026-12-15T22:55:13Z,datasette-agent-sandbox,0.1a0,Simon Willison,Apache-2.0,119906,Sandbox tools and a provider interface for Datasette Agent
+2026-12-15T22:55:25Z,ectolink-dataguard,0.1.0rc2,,Apache-2.0,25591,Offline dataset integrity and evidence checks
+2026-12-15T22:55:27Z,lts-mcp,0.1.2,hawktalktech,Apache-2.0,144073,"Local-first SQLite research indexer, MCP server, and multi-agent Teamwork Mode for Left to Solve (lefttosolve.com)"
+2026-12-15T22:57:17Z,mcp-conformance-audit,0.5.0,Tom Chacko <74878700+Alpha-W0lf@users.noreply.github.com>,MIT,93434,"Conformance tests for MCP servers: catches drift between what a server advertises and what it does. Flagged two known bugs (#4651, #4686) in the official reference servers before their fixes shipped.…"
+2026-12-15T22:58:22Z,expect-observe,0.1.0,Marcos Bressan,MIT,161264,A framework for state-machine programming.
+2026-12-15T22:58:48Z,datasette-agent-sandbox-sprites,0.1a0,Simon Willison,Apache-2.0,48877,Fly Sprites 2 backend for Datasette Agent Sandbox
+2026-12-15T22:59:14Z,Fermi-Data-Platform-htgettoken,2.7.1,Dave Dykstra,BSD-3-Clause,93220,
+2026-12-15T23:02:04Z,tlscliff,0.1.2,Hassan Mussana,MIT,142795,"Countdown to hard crypto dates across your cloud estate (aws, az, gcp)"
+2026-12-15T23:02:11Z,syshealth-client,0.1.2,,,39777,"Agent for the SysHealth dashboard: heartbeats with system health, SSH keys and bashrc env management"
+2026-12-15T23:02:31Z,aamio-relay,0.1.0a4,,MIT,26010,"A local, bounded, keyless spool for sealed Aamio carry envelopes."
+2026-12-15T23:02:54Z,aamio-bridge,0.1.0a5,,MIT,35798,Fixed sealed carry link between two tagged serial modems.
+2026-12-15T23:02:57Z,aamio-mqtt,0.1.0a4,,MIT-0,42380,Forward short series of local MQTT sensor readings to one pinned Aamio partner.
+2026-12-15T23:03:21Z,eidos-html,0.1.0,MateusGPe,MIT,129956330,Deterministic HTML Template Induction & Structured Extraction Engine
+2026-12-15T23:03:47Z,get-paper-cli,0.2.1,get-paper contributors,MIT,500225,Literature as Code: OpenAlex-first deterministic CLI and publishable Agent Skill for auditable literature workflows.
+2026-12-15T23:06:38Z,margrave,0.1.0,,Apache-2.0,236523,"A West Marches campaign engine: SRD 5.1 rules, hex map and expeditions resolved in code, with a camosur activity"
+2026-12-15T23:08:43Z,zt-zteam-cli,0.1.0,,,62997,ZTeam 项目与未完成工作项查询 CLI
+2026-12-15T23:09:43Z,skillfoundry,0.3.1,Emilio Straubel,MIT,432921,"Local-first skill intelligence, multi-skill composition, supply-chain trust, and validation-gated SkillOpt evolution engine for AI coding agents."
+2026-12-15T23:12:52Z,massuni,0.1.0,,,3183276,
+2026-12-15T23:13:25Z,quoits,0.1.0,Matthew Hooton,BSD-3-Clause,250186,"Time-series photometry of defocused stars: from raw telescope images to light curves, for any camera you can describe in a YAML file"
+2026-12-15T23:13:30Z,ai-auto-diagnostics,0.1.0,dotGiff,MIT,2303733,"Read-only OBD-II car diagnostics from the command line, built for people and any AI agent."
+2026-12-15T23:14:00Z,OptiFEM,0.3.1,Martin Poinsinet de Sivry-Houle,MIT,5573021,Finite element methods for optical transport and waveguide mode analysis.
