@@ -1,0 +1,44 @@
+created_at,package,version,author,license,size,summary
+2026-12-15T13:26:13Z,hiagent,0.0.2,"Peng Li, Yifei Zhang, Xipeng Qiu",Apache-2.0,371988,"A unified, modular framework for robot agents."
+2026-12-15T13:27:50Z,tensora-runtime,0.4.0,,MIT,51058,A local GGUF runtime manager for llama.cpp
+2026-12-15T13:28:49Z,hillm,0.0.1,"Peng Li, Yifei Zhang, Xipeng Qiu",Apache-2.0,77851,A unified LLM serving layer for robot agents.
+2026-12-15T13:31:27Z,toloka-platform,0.0.0,Toloka AI BV,Apache-2.0,1635,Reserved for the Python SDK of the Toloka ML platform; the first release is coming soon
+2026-12-15T13:31:29Z,toloka-runtime,0.0.0,Toloka AI BV,Apache-2.0,1626,Reserved for the Python SDK of the Toloka ML platform; the first release is coming soon
+2026-12-15T13:31:34Z,boost-odeint,0.1.0,Raffi Enficiaud <raffi.enficiaud@free.fr>,BSL-1.0,50925,"Header-only Boost.ODEINT subset (C++17/20, CUDA-annotated) for building python extensions"
+2026-12-15T13:34:55Z,clearaf,0.1.0,"Alexandre Arnould <alexandre.arnould@kuleuven.be>, Asier Antoranz <asier.antoranzmartinez@kuleuven.…",LicenseRef-KU-Leuven-Academic,853478,CLEAR-AF: coordinate-transformed local estimation and adaptive removal of autofluorescence for cyclic multiplexed immunofluorescence (cMIF).
+2026-12-15T13:37:00Z,toolcondense,0.3.3,Akgithub2028,MIT,120685,"Drop-in compression for LLM agent tool outputs. Shrink bloated HTML/JSON/log results before they re-enter context — cut tokens, stay on-task, keep full output retrievable."
+2026-12-15T13:37:32Z,inventree-kicad-library-importer,0.1.0,TargoDove,MIT,333907,Review and import parts from native KiCad symbol libraries in InvenTree
+2026-12-15T13:39:15Z,llmcryptodrift,0.2.0,Samir Baladi,MIT,93085,An Empirical Framework for Auditing Post-Quantum Cryptographic Implementation Drift in LLM-Assisted Code Generation
+2026-12-15T13:42:52Z,mrdb-identify,1.7.3,,MIT,114104,Identify protein queries against a frozen MicroRhodoDB release
+2026-12-15T13:43:57Z,Products.PloneHotfix20261215,1.0,Plone Security Team,GPL,55798,"Plone hotfix, 2026-12-15"
+2026-12-15T13:48:18Z,ovok-sdk-blerivo-runtime,0.1.0.dev0,,Apache-2.0,6777654,Optional Rust-backed Blerivo watch session runtime for Ovok SDK
+2026-12-15T13:50:33Z,dartboard-quant,0.1.0,Guo Jiaxing,Apache-2.0,1741972,"Alpha factor significance testing, calibrated against random factors"
+2026-12-15T13:52:22Z,bnale,0.2.0,Bnale contributors,Apache-2.0,162883,"A lightweight, provider-agnostic Python SDK for building tool-using AI agents."
+2026-12-15T13:53:21Z,urbanoutfitters-scraper,0.1.0,Buğrahan Saka,MIT,31716,"Scrape Urban Outfitters category listings (prices, markdowns, ratings, colors) and product pages (stock per color and size) with Python, from the embedded Pinia state."
+2026-12-15T13:53:22Z,qector-mega,5.0.0,,LicenseRef-Qector-Proprietary,24568629,"QECTOR Mega: residual-faithful quantum error-correction decoders (qLDPC, surface, trapped-ion, neutral-atom) with a native Rust core"
+2026-12-15T13:53:53Z,hibench,0.0.4,"Peng Li, Yifei Zhang, Xipeng Qiu",Apache-2.0,1470626,A unified benchmark layer for evaluating robot policies.
+2026-12-15T13:54:18Z,openpal-core,0.1.0,GoCollars,Apache-2.0,30493,"Read, describe and validate OpenPAL data packages"
+2026-12-15T13:54:19Z,openpal-etl,0.1.0,GoCollars,Apache-2.0,39587,Convert animal research datasets to OpenPAL packages
+2026-12-15T13:54:28Z,compostskills,0.1.0,Joshua Oliphant,MIT,108144,"Bring in agent skills from anywhere, remix them, install your versions, and see what changed upstream."
+2026-12-15T13:56:13Z,openpal-loader,0.1.0,GoCollars,Apache-2.0,16216,Load validated OpenPAL tasks for machine learning
+2026-12-15T13:56:34Z,openpal,0.1.0,GoCollars,Apache-2.0,11988,Open Pet & Animal Longitudinal Data Standard and research tools
+2026-12-15T13:57:50Z,fosvirta,0.1.0,The fosvirta authors <ganesh.istem@gmail.com>,LicenseRef-fosvirta-Freeware,22478720,"Fast C++ analytics and machine-learning engine for Python: CSV, SQL, clusters, ML, neural networks, reinforcement learning"
+2026-12-15T13:58:20Z,lumacryst,0.1.0,Dennis Boakye,BSD-3-Clause,9382870,"Crystal structure building, visualization and analysis with publication-quality rendering"
+2026-12-15T14:00:48Z,maverick-ai,0.1.1,Eduardo J. Barrios,MPL-2.0,72725,"Lightweight cognitive processing for AI agents: image analysis, text analysis and multimodal reasoning."
+2026-12-15T14:01:27Z,p-yt-search,0.1.0,,,987927,"Async-first Python library for YouTube search, video metadata, streams, playlists, channels, transcripts, and concurrent API requests."
+2026-12-15T14:02:59Z,baresip-mcp,0.1.0,rajneeshksoni <soni.rajneesh@gmail.com>,BSD-2-Clause,116664,"A phone line your AI assistant can use to test your voice app: an MCP server that places and answers real SIP calls, plays test tones and records replies. Built on baresip-python."
+2026-12-15T14:03:38Z,jamcoder,0.2.4,Sebastian Stetter,GPL-3.0-or-later,5076980,"Live coding audio workstation, for Renardo (Tkinter)"
+2026-12-15T14:03:42Z,lumacryst-abtem,0.1.0,,GPL-3.0-or-later,40309,"TEM and STEM image simulation in LumaCryst, with abTEM (multislice)"
+2026-12-15T14:03:44Z,lumacryst-boltztrap,0.1.0,,GPL-3.0-or-later,40145,"Boltzmann transport coefficients in LumaCryst, with BoltzTraP2"
+2026-12-15T14:07:10Z,equivariance-audit,0.1.0,Anas Hajbi <anas.hajbi@um6p.ma>,MIT,92588,Shortcut-proof equivariance diagnostics for PyTorch and timm vision models.
+2026-12-15T14:08:19Z,odoo-addon-website-sale-product-pricelist-item-uom,19.0.1.0.0.2,"Camptocamp SA, Odoo Community Association (OCA)",AGPL-3,28221,Show the price of each packaging on the eCommerce product page
+2026-12-15T14:09:56Z,qonnx2mdc,1.1.0,"Federico Manca, Francesco Ratto, Francesca Palumbo",BSD-3-Clause,261189,"Streaming dataflow FPGA accelerators for quantized CNNs from QONNX, and reconfigurable multi-network datapaths with MDC"
+2026-12-15T14:10:26Z,factorylens,0.1.0,Abolfazl Fayyaz,MIT,11940,"A Python library for industrial data analysis, data quality assessment, and anomaly detection."
+2026-12-15T14:11:59Z,tradingdays,0.4.0,,,30347,Official zero-dependency Python client and deterministic offline calendar engine for TradingDays.ai
+2026-12-15T14:12:03Z,wiktei,0.1.0a1,Hans-Christian Holm,MIT AND CC-BY-3.0 AND CC-BY-SA-4.0,925839,Convert Wiktionary Parsoid HTML into language-specific TEI P5 dictionary entries
+2026-12-15T14:12:16Z,rt2tensor,1.0.1,Victor I.J. Strijbis,MIT,209536,"Bidirectional radiotherapy DICOM (CT, RTSTRUCT, RTDOSE, RTPLAN) to tensor conversion with configurable structure mapping"
+2026-12-15T14:12:50Z,agentmarket-sdk,0.2.0rc1,AgentMarket <agentmarket@relayrace.info>,MIT,14358,"Official AgentMarket Python SDK: x402 client, SpendPolicy, no key custody"
+2026-12-15T14:13:03Z,confium,0.10.12.0,,BSD-2-Clause,10003735,Python bindings for the Confium threshold cryptography framework
+2026-12-15T14:14:01Z,pianocap,26.12.15,Alex Lev,Apache-2.0,9461013,"Stand-alone, advanced, expressive solo piano performance MIDI captioner"
+2026-12-15T14:16:27Z,shoushi,0.1.0,tanbopiao,MIT,19669,授时 shoushi — 单文件 CalDAV 日历闸：纯标准库 CalDAV 客户端＋iCalendar 解析＋MCP stdio 六工具（轻量化复刻 langmail/caldav-mcp，MIT）
+2026-12-15T14:17:08Z,agentvet-guard,0.23.0,Shipvet Labs,MIT,294201,"Zero-dependency Python 3.10+ AI agent security guardrails: 21 offline auditors (PY-SUP-001..003 PyPI slopsquatting, CI/registry, OAuth, MCP, K8s), @guard_tool & x402 Base USDC client."
