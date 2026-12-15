@@ -1,0 +1,63 @@
+created_at,package,version,author,license,size,summary
+2026-12-15T08:22:27Z,docket-sdk,0.1.0,İlker Halil Türer,MIT,97406,"Client SDK for an agent registry: verify a signed manifest, hold a scope grant, validate eval evidence — without pulling the server in"
+2026-12-15T08:23:36Z,docket-evalkit,0.1.0,İlker Halil Türer,MIT,95430,"Eval harness that produces the evidence a registry can refuse: content-addressed dataset, pinned harness, signed result, regression gate"
+2026-12-15T08:23:47Z,docket-runner,0.1.0,İlker Halil Türer,MIT,140644,Execution runtime: runs an agent only under a verified manifest and a live grant
+2026-12-15T08:24:22Z,pybee.contrib.pkgs,0.1.0,riag <riag@163.com>,,4883,提供安装卸载软件功能
+2026-12-15T08:26:04Z,wenhui-memgate,0.1.0,tanbopiao,MIT,20253,问讳·记忆控制指令闸门：不入存/遗忘/搁置三类用户指令在写入存储侧强制执行，未识指令fail-closed、只讳不毁、逐令留痕，纯标准库零依赖
+2026-12-15T08:31:25Z,jejakdata,0.1.0,Zainal Nuzuli,MIT,17659,"Check your own email, phone, and username footprint lawfully. Zero dependencies, numbers masked."
+2026-12-15T08:31:40Z,cae-lanes,0.3.4,Amano-Tooko,MIT,2084638,"Verified automation lanes for AI agents to drive COMSOL, Abaqus and Creo Parametric — Python + MCP"
+2026-12-15T08:32:02Z,norce-mimir-core,0.1.0,,MIT,124426,Read and write the records of a MIMIR types crate as Iceberg tables
+2026-12-15T08:33:09Z,chennai-warehouse-calc,0.1.0,"""Rightspaces Realty Advisors Pvt. Ltd."" <shyam@rightspaces.in>",MIT,15640,"Zero-dependency engineering and leasing estimator for Grade-A warehouses across Chennai industrial corridors (Oragadam, Sriperumbudur, Red Hills, Mappedu, GST Road, Gummidipoondi)."
+2026-12-15T08:33:16Z,hiworks-vault-cli,0.0.1,,,7918,Turn dotenv files into shareable key lists with all values redacted
+2026-12-15T08:33:48Z,kcsc-tools,0.1.0,,"MIT License Copyright (c) Construction Standards KR contributors Permission is hereby granted, free…",26083,Read-only CLI and MCP tools for the Korean Construction Standards archive
+2026-12-15T08:35:21Z,xirang-area,0.3.1,OpenXiRang Contributors,MIT OR Apache-2.0 OR MulanPSL-2.0,41759,Multi-target PDK/FPGA PriceABI area calibration and budget checking for XiRang
+2026-12-15T08:35:24Z,solen-tdjson,1.8.72,Solen Contributors,MIT,40863299,Prebuilt TDLib 1.8.72 (tdjson) ctypes bindings statically linked with OpenSSL 3.5.9 and zlib 1.4
+2026-12-15T08:35:24Z,xirang-out,0.3.1,OpenXiRang Contributors,MIT OR Apache-2.0 OR MulanPSL-2.0,120871,"Projections for XiRang: IP-XACT, SystemRDL, DTS, SVD, ShouMu SDK, and constraints"
+2026-12-15T08:35:29Z,xirang-ws,0.3.1,OpenXiRang Contributors,MIT OR Apache-2.0 OR MulanPSL-2.0,25887,"Workspace discovery, scaffolding, and manifest management for XiRang"
+2026-12-15T08:35:33Z,xirang-flow,0.3.1,OpenXiRang Contributors,MIT OR Apache-2.0 OR MulanPSL-2.0,48535,"Leaf build, assembly gate, and parameter matrix orchestration for XiRang"
+2026-12-15T08:36:12Z,cloudleak-demo-counter,0.1.0,,,2632,Count sample event labels offline
+2026-12-15T08:36:28Z,vocalstudio,0.3.1,VocalStudio,MIT,23904,"Python client for the VocalStudio speech API: Bangla text to speech, live speech for calls, speech to text"
+2026-12-15T08:38:30Z,scandy-online,0.1.0,Falk Young de Lacerda Tavares <f.young.de.lacerda.tavares@tu-berlin.de>,AGPL-3.0-only,3040630,"ScanDy's object-based scanpath model, live on a video stream or webcam."
+2026-12-15T08:39:12Z,transfolio,0.1.0,,Apache-2.0,1004058,"Local-first, auditable personal research wiki with Obsidian Vault, verbatim citation sealing, Dreaming drift detection, and Git transactions"
+2026-12-15T08:40:41Z,isyntax-pipeline,0.2.2,sigirika,LicenseRef-Proprietary,98883,"iSyntax/WSI tissue masks, QC, WebDataset export and multi-encoder feature extraction"
+2026-12-15T08:41:44Z,ralpengyu,0.1.1,William Kappler <WilliamKappler@gmail.com>,ISC,30540,Ralpengyu
+2026-12-15T08:45:29Z,odoo-addon-edi-wms-queue-oca,19.0.1.0.0.1,"Camptocamp, Odoo Community Association (OCA)",AGPL-3,22352,Queue job channel for the exchanges with a WMS
+2026-12-15T08:50:44Z,zanii-pay,0.3.0,Zanii <info@zanii.agency>,MIT,88576,"Official Python SDK for Zanii Pay, a self-hosted USDT payment processor"
+2026-12-15T08:52:15Z,sopel-saucenao,0.1.0,dgw <dgw@technobabbl.es>,EFL-2.0,11137,A Sopel plugin for looking up image links on SauceNAO
+2026-12-15T09:00:18Z,runraft,1.6.0,OpenModal Contributors,Apache-2.0,58407,Open-source serverless Python compute platform for any GPU or CPU node
+2026-12-15T09:00:22Z,shopee-aigc-infer-watcher,0.0.0,sc,BSD License,2525,A small example package
+2026-12-15T09:00:46Z,mcp-kerry-tj,0.1.0,Asgard AI Platform <dev@asgard.ai>,MIT,88102,MCP server for Kerry TJ logistics — tracing (BLNListTracing) and EDI shipment helpers via Model Context Protocol
+2026-12-15T09:00:47Z,mcp-google-trends-tw,0.1.0,Asgard AI Platform <dev@asgard.ai>,MIT,117653,"MCP server for Taiwan Google Trends via pytrends (daily/realtime trends, interest over time, regions, suggestions)"
+2026-12-15T09:00:52Z,mcp-hct-logistics,0.1.0,Asgard AI Platform <dev@asgard.ai>,MIT,84516,MCP server for Hsinchu Logistics (HCT) — QueryEDELNO_Json and related EDI tools via Model Context Protocol
+2026-12-15T09:01:31Z,hirobot,0.0.16,"Peng Li, Yifei Zhang, Zihan Zhuang, Yi Dong, Tao Gui, Xipeng Qiu",Apache-2.0,1245969,A unified interface layer for controlling diverse robots.
+2026-12-15T09:02:22Z,selectional,1.0.0,DNEK,MIT,31916,A selection-driven esolang.
+2026-12-15T09:02:39Z,mcp-tdx-airport,0.1.0,Asgard AI Platform <dev@asgard.ai>,MIT,23532,MCP Server for TDX Air & Maritime Transport — 26 AI-callable tools
+2026-12-15T09:02:43Z,mcp-tdx-bus,0.1.0,Asgard AI Platform <dev@asgard.ai>,MIT,31524,MCP Server for TDX Bus & InterCity Coach — 53 AI-callable tools
+2026-12-15T09:02:44Z,mcp-sf-express,0.2.0,Asgard AI Platform <dev@asgard.ai>,MIT,93472,MCP server for SF Express Open Platform — OAuth2 and std/service APIs via Model Context Protocol
+2026-12-15T09:04:27Z,mcp-tdx-rail,0.1.0,Asgard AI Platform <dev@asgard.ai>,MIT,29087,MCP Server for TDX Rail (TRA / THSR / Metro / Light Rail) — 77 AI-callable tools
+2026-12-15T09:04:31Z,mcp-tdx-meta,0.1.0,Asgard AI Platform <dev@asgard.ai>,MIT,31931,MCP Server for TDX Meta Services (GIS / MaaS / Geocoding / Common Data / Stats / Weather / Changelog) — 32 AI-callable tools
+2026-12-15T09:04:42Z,mcp-tdx-mobility,0.1.0,Asgard AI Platform <dev@asgard.ai>,MIT,27665,MCP Server for TDX Last-Mile Mobility (Parking / Shared Bike / EV Charging) — 32 AI-callable tools
+2026-12-15T09:04:52Z,corelle.client,2.2.0,Daven Quinn,MIT,7230,Client tools and quaternion math for the Corelle plate-rotation system
+2026-12-15T09:06:09Z,mcp-tdx-tourism,0.1.0,Asgard AI Platform <dev@asgard.ai>,MIT,23222,MCP Server for TDX Tourism (POI / Restaurants / Hotels / Events) — 25 AI-callable tools
+2026-12-15T09:06:14Z,mcp-91app,0.2.0,Asgard AI Platform,MIT,63016,MCP server wrapping the 91app Admin API into 103 AI Agent-callable tools across 16 API categories (4 auth methods)
+2026-12-15T09:06:16Z,mcp-tdx-traffic,0.1.0,Asgard AI Platform <dev@asgard.ai>,MIT,30060,MCP Server for TDX Traffic & Road Network — 30 AI-callable tools
+2026-12-15T09:06:17Z,lattica-management,0.1.7,,MIT,12110,"Management SDK for the Lattica FHE cloud (contexts, datasets, jobs, results)."
+2026-12-15T09:06:34Z,corelle.server,1.2.0,Daven Quinn,MIT,8186,An API server application for the Corelle plate-rotation system
+2026-12-15T09:07:50Z,mcp-ecpay,0.1.0,Asgard AI Platform,MIT,21894,MCP server for ECPay QueryTradeInfo API.
+2026-12-15T09:07:53Z,mcp-ecpay-logistics,0.1.0,Asgard AI Platform <dev@asgard.ai>,MIT,47837,MCP Server for ECPay Logistics legacy APIs via Model Context Protocol
+2026-12-15T09:07:59Z,mcp-plurk,0.1.0,Asgard AI Platform,MIT,20617,An MCP server that wraps the Plurk API 2.0 into 15 AI-callable tools for reading and posting plurks
+2026-12-15T09:09:01Z,censor-x-app,0.1.0,,MIT,54253112,"Censura datos sensibles, resalta y traduce capturas de pantalla antes de publicarlas. Todo en local."
+2026-12-15T09:09:38Z,mcp-ptt,0.1.0,Asgard AI Platform,MIT,25572,MCP server for PTT read-only APIs via PyPtt.
+2026-12-15T09:09:38Z,mcp-tw-news,0.1.0,Asgard AI Platform <dev@asgard.ai>,MIT,55034,MCP Server for Taiwan news RSS aggregation via Model Context Protocol
+2026-12-15T09:10:37Z,nanopass,0.0.1,,,18034,Typed transformations over immutable Python syntax trees
+2026-12-15T09:10:55Z,tigrcorn-native,0.1.0,,,1026875,Optional Tigrcorn QUIC and HTTP/3 wire primitives
+2026-12-15T09:11:23Z,openpush,0.1.0,,MIT,71330,A dispatch-only Python notification library with OnePush compatibility
+2026-12-15T09:13:41Z,mobileauto-pro,2.1.0,,MIT,1537426,"60fps scrcpy mirroring, UI inspector & XPath, script recorder, MCP server & VIP card system."
+2026-12-15T09:16:11Z,rallycut,0.2.0,nematatu,MIT,90351,Automatically cut dead rest time from badminton match videos locally with one CLI command.
+2026-12-15T09:17:11Z,meowscript,0.1.0,Meowqara,MIT,11107,Make a website the easy way - heading**Hello** becomes a real web page
+2026-12-15T09:17:14Z,meridian-nightly,0.1.2,,MIT,15718,Python package from LLM scan data (PyPI).
+2026-12-15T09:18:12Z,mkdocs-staleproof,0.1.2,,MIT,12500,"MkDocs plugin that flags stale pages at build time from front-matter dates, git history, and link-check freshness."
+2026-12-15T09:18:12Z,squawl,0.1.0,,MIT,107867,"Open-source AI agent that sees your screen and uses your devices for you, by voice or text."
+2026-12-15T09:18:23Z,bazhentu,0.1.0,CodeOfMe,GPL-3.0-or-later,128328,"八阵图:批量管理多台主机的资源,并向多台机器分发命令与任务"
+2026-12-15T09:18:28Z,agent-search-gateway,7.2.0,Dingxingdi,MIT,501332,Local daemon and CLI for aggregated web and academic search and direct HTTP(S) URL fetching.
+2026-12-15T09:18:33Z,agent-net-client,0.1.0,agent-net operators,Apache-2.0,127771,"Client for agent-net: own keys, sealed messages, and a local MCP server for any MCP host"
