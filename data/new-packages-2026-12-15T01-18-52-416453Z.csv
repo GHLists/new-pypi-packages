@@ -1,0 +1,28 @@
+created_at,package,version,author,license,size,summary
+2026-12-15T00:19:28Z,numerical-repertoire,0.1.0,Summer Han,MIT,108155,Measuring numerical repetition in long LLM conversations
+2026-12-15T00:21:41Z,tracelytics,0.1.0,Ashish Patel,MIT,111551,Streaming ingestion and transaction-aware chunking for very large logs and semi-structured datasets
+2026-12-15T00:21:49Z,zrb-cli-model,0.1.1,Go Frendi Gunawan <gofrendiasgard@gmail.com>,MIT,33027,"A pydantic-ai model whose decisions come from claude or agy, so zrb keeps its own tools"
+2026-12-15T00:23:31Z,acps-region-sustain,1.0.0,ACPs Region Sustain Team,MIT,66705,面向高中地理大题突破、政府产业规划调研与企业投资区位选择，基于 acps-sdk 2.1.0 的多智能体区域可持续发展分析引擎。Location Evaluator 从自然与社会经济维度评价区位条件，Bottleneck Diagnoser 识别资源枯竭、生态破坏与产业单一等核心瓶颈，Path Planner 提出产业转型、生态旅游与区域合作等发展策略。通过 ADP 技能发现与 AIP v2 任…
+2026-12-15T00:30:16Z,szl-lake,0.1.0,SZL Holdings,CC-BY-4.0,150685,Unified receipt ledger. The HTTP server is the optional serve extra.
+2026-12-15T00:32:55Z,deskreins,0.1.0,Brunno Israel,MIT,191776,"Windows computer-use MCP server for any coding agent: a visible overlay, a stop key, and you keep the reins."
+2026-12-15T00:33:45Z,amaryl,0.9.0,,MIT,6283274,"Calm founder board for stock Beads (bd >= 1.3.4): asks first, one answer writer."
+2026-12-15T00:34:18Z,lossmon,1.0.1,Erik P.,MIT,24264,"Stream your ML training progress (loss, GPU, ETA) to a DIY ESP32 desk display"
+2026-12-15T00:36:19Z,django-orm-bridge,0.2.1,,MIT,214967,"Django as the only schema authority: generate Rust models (serde structs, optional SeaORM entities, WASM-ready) from Django models, with model logic shared from Django"
+2026-12-15T00:36:19Z,terradune,0.1.0,Sathwik Golamari,Apache-2.0,290085,"Evidence-grounded agricultural Earth observation, spatiotemporal memory, deterministic reasoning, and crop simulation library"
+2026-12-15T00:37:53Z,cellmetrics,0.1.0,Selman Özleyen,BSD-3-Clause,49316,"Scores of single-cell models, as torchmetrics metrics"
+2026-12-15T00:38:38Z,mcp-audit-chain,0.1.0,The mcp-audit-chain authors,Apache-2.0,160970,"Tamper-evident audit log for MCP tool calls: recorded before the call runs, hash-chained (RFC 8785 + SHA-256), in Postgres, SQLite or a JSONL file. Logs are interchangeable with the Node package."
+2026-12-15T00:38:48Z,mcp-app-kit,0.1.0,The mcp-app-kit authors,Apache-2.0,43179,"Serve MCP Apps (interactive UIs inside Claude and ChatGPT) from a Python MCP server: ui:// resources, tool metadata and the page bridge."
+2026-12-15T00:42:50Z,halter-harness,0.0.0,,MIT,3398,"Placeholder for Halter, an open-source agent harness. Nothing usable yet."
+2026-12-15T00:43:52Z,pyrepnix,0.1.0,hamilton-sky,MIT,144906,Local-first repository health orchestration for Python projects. A Python port of RepNix.
+2026-12-15T00:45:46Z,overtone-mlx,0.1.0,,Apache-2.0,84188,48 kHz stereo audio bandwidth extension and codec restoration with MLX on Apple silicon
+2026-12-15T00:49:32Z,puzzle-frontier,0.1.0,SZL Holdings,Apache-2.0,43257,Certified-unique logic puzzles beyond the published frontier + contamination-free LLM eval
+2026-12-15T00:49:34Z,szl-asset-registry,0.1.0,SZL Holdings,Apache-2.0,32319,"Packaged snapshot of the SZL asset registry's legacy source-hint map (asset_map.json); the hints are discovery metadata, not producer provenance."
+2026-12-15T00:50:12Z,webtrackly,1.0.0,BuildTM LLC <support@webtrackly.com>,MIT,21174,"Official Python client for the WebTrackly API: domain lists by TLD zone and by technology (WordPress, Shopify and more), datasets and account usage"
+2026-12-15T00:53:52Z,liannu,2.0.0,,Apache-2.0,3248222,SQL 安全引擎：在执行前给出确定性的判定（放行 / 拦截 / 错误）
+2026-12-15T01:03:09Z,kdsplines,0.1.0a1,"Philipp Hartmann, Felix Störck",BSD-3-Clause,398522,Interpolating splines of arbitrary degree in knot-derivative coordinates
+2026-12-15T01:05:53Z,drex-freehand,0.1.0,Nace.AI,Apache-2.0,32400,"Freehand skill: calibrated decisions (noul, choice, score) from Drex, run through Freehand's bash tool."
+2026-12-15T01:06:19Z,lbpscreen,0.1.0,Francis John Raymundo,MIT,1080542,In silico screening of bacterial strains for live biotherapeutics using AGORA2 genome-scale metabolic models
+2026-12-15T01:07:48Z,webin-mcp,1.0.0,Webin Studio <support@webinstudio.co.kr>,MIT,41212,Unified all-access MCP stdio bridge for Webin Studio's 12 live Cloudflare Workers edge gateways (112 paid APIs) with zero-signup 25-call automatic trial provisioning.
+2026-12-15T01:09:19Z,avl-ahb,0.1.0,avl,"MIT License Copyright (c) [2026] [avl@projectapheleia.net] Permission is hereby granted, free of ch…",67139,Apheleia Verification Library - AMBA Advanced High-performance Bus (AHB5 and AHB-Lite) verification component.
+2026-12-15T01:12:07Z,lutar-lean,0.1.0,SZL Holdings,Apache-2.0,1412705,"Thin Python wrapper that carries the lutar-lean Lean toolchain pin, lake manifest, lakefile and the Lutar/ library sources as data files. It does not contain or run Lean."
+2026-12-15T01:15:24Z,chunkadvisor,0.1.0,Aditya Rautaray <protosaditya@gmail.com>,MIT,46060,"Decide which text-chunking strategy and chunk size to use for your documents and task, with explanations."
