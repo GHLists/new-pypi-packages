@@ -1,41 +1,41 @@
 {
   "list": {
-    "count": 42,
-    "from": "2026-12-15T06:21:03.67363Z",
-    "path": "data/new-packages-2026-12-15T07-20-53-081524Z.csv",
-    "to": "2026-12-15T07:20:53.081524Z"
+    "count": 50,
+    "from": "2026-12-15T07:20:53.081524Z",
+    "path": "data/new-packages-2026-12-15T08-18-54-552014Z.csv",
+    "to": "2026-12-15T08:18:54.552014Z"
   },
   "pending": [
     {
-      "attempts": 1,
-      "created_at": "2026-12-15T06:34:22Z",
-      "package": "clean-scroll",
-      "since": "2026-12-15T06:21:03.67363Z",
-      "version": "0.1.1"
-    },
-    {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-15T04:42:41Z",
       "package": "copyright-license-checker",
       "since": "2026-12-15T04:22:10.96498Z",
       "version": null
     },
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-15T04:42:20Z",
       "package": "copyright-license-checker-action",
       "since": "2026-12-15T04:22:10.96498Z",
       "version": null
     },
     {
-      "attempts": 2,
-      "created_at": "2026-12-15T05:54:43Z",
-      "package": "openorange",
-      "since": "2026-12-15T05:19:56.324631Z",
+      "attempts": 1,
+      "created_at": "2026-12-15T07:30:04Z",
+      "package": "livekit-plugins-fonadalabs",
+      "since": "2026-12-15T07:20:53.081524Z",
+      "version": null
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-15T07:55:16Z",
+      "package": "livekit-plugins-typecast",
+      "since": "2026-12-15T07:20:53.081524Z",
       "version": null
     }
   ],
-  "serial": 45136360,
+  "serial": 45140514,
   "source_truncated": false,
-  "window": "2026-12-15T07:20:53.081524Z"
+  "window": "2026-12-15T08:18:54.552014Z"
 }

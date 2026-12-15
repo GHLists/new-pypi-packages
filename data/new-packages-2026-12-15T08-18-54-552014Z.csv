@@ -1,0 +1,51 @@
+created_at,package,version,author,license,size,summary
+2026-12-15T05:54:43Z,openorange,1.126.15,OpenOrange <hello@openorange.ai>,LicenseRef-OpenOrange-Proprietary,1932821,"OpenOrange CLI (oo) — manage AI agents, Sunports, VMs, models, secrets, and billing from your terminal or coding agent"
+2026-12-15T06:34:22Z,clean-scroll,0.1.4,Danny Yang,,7859,"A clear alternative that wipes terminal scrollback with --undo, --wipe, and --clear."
+2026-12-15T07:21:34Z,crashflow,0.1.0a0,Ruslan Udintsev,MIT,124911,"Crash-safe DAG task execution engine with leases, fencing tokens and idempotent external effects"
+2026-12-15T07:22:00Z,aegis-route,0.2.1,,MIT,417115,"Local-first AI agent memory, cross-agent handoff & MCP server, and optional external proxy support."
+2026-12-15T07:24:04Z,cambist,1.0.0,David Engelmann,,4662948,Unified agent-economics and mechanism-design suite for Rust and Python
+2026-12-15T07:28:57Z,baton-handover,0.11.1,Leo Herbold,MIT,302139,"Hand a live AI coding session (conversation + uncommitted code) to a teammate or their AI: Claude Code, Codex, Gemini CLI. No server; encrypted."
+2026-12-15T07:31:23Z,crawlora-tcgplayer,0.1.0,Crawlora,MIT,50409,"Python client for Crawlora's hosted TCGplayer API. Access trading-card search, sets, listings, price guides, price history, and sales."
+2026-12-15T07:32:04Z,detoxify-sh,1.0.1,,MIT,22769,"Client for the Detoxify API: toxicity scores for any text, from one call."
+2026-12-15T07:33:23Z,pill-flighty-mcp,0.1.0,swiftyspiffy,MIT,1832516,Pill-vetted PyPI mirror of swiftyspiffy/flighty-mcp (unofficial MCP server for Flighty flight tracking)
+2026-12-15T07:35:09Z,volcenginesdk-audiodrama,5.0.64,volc-engine,Apache License 2.0,399165,Volcengine audiodrama SDK for Python — part of the unified Volcengine Python SDK (volcengine-python-sdk).
+2026-12-15T07:38:01Z,graphqa,0.3.0,Ayla Kassis,MIT,540070,"Graph-based QA agent: maps how a backend and frontend connect, what a change affects, and which tests cover it."
+2026-12-15T07:38:44Z,danceflow-vibeflow,0.1.0,Kieran Simkin,GPL-3.0-only,142438,"VibeFlow: live workflow bitmap monitoring, image trees and desktop notifications for DanceFlow"
+2026-12-15T07:38:53Z,tenet-firewall,0.2.0,TENET AI contributors,MIT,16890,Defensive middleware for LLM applications — inspect every prompt before it reaches the model.
+2026-12-15T07:40:07Z,chark,0.1.0,Chark Pro SDK contributors,MIT,112068,"Unofficial, community Python SDK for Hark Pro (hark.com) - authenticated access to your own account only."
+2026-12-15T07:41:04Z,recolo,0.0.1,,MIT,1574,Self-improving memory for coding agents.
+2026-12-15T07:43:51Z,llm-vram-check,0.1.0,Muhammad Aashir Irshad <hello@seeingml.com>,MIT,14385,"Zero-dependency CLI to inspect any Hugging Face LLM's exact VRAM & KV-cache memory (Full GQA, Hybrid SWA, DeepSeek MLA)."
+2026-12-15T07:44:02Z,volcenginesdk-live20261106,5.0.64,volc-engine,Apache License 2.0,75757,Volcengine live20261106 SDK for Python — part of the unified Volcengine Python SDK (volcengine-python-sdk).
+2026-12-15T07:44:56Z,solstrel-mcp-server,0.1.0,,Apache-2.0,10398,"Local CPU MCP server for prompt-injection detection and 6-language EU PII pseudonymisation (Apache-2.0, Solstrel Labs)"
+2026-12-15T07:48:43Z,volcenginesdk-sandbox,5.0.64,volc-engine,Apache License 2.0,545634,Volcengine sandbox SDK for Python — part of the unified Volcengine Python SDK (volcengine-python-sdk).
+2026-12-15T07:48:59Z,xynthex,0.1.0,Joaquin Bejar Garcia <joaquin.bejar@quantstratum.com>,MIT,128819,"Wire-accurate async Python client library for Xynthex (REST, WebSocket, FIX 4.4, SBE-OE/FIXP, SBE-MD)."
+2026-12-15T07:50:01Z,netherframe.web,0.1.0,Sourabh Cheedella,MIT AND OFL-1.1,667392,"Local web console for inspecting Netherframe apps, reviewing plans and managing runs"
+2026-12-15T07:50:08Z,netherframe.providers.tf.hashicorp.awscc,1.112.0,,MIT,21121874,NF provider for hashicorp/awscc
+2026-12-15T07:50:13Z,netherframe.providers.tf.hashicorp.helm,3.3.0,,MIT,52003,NF provider for hashicorp/helm
+2026-12-15T07:50:15Z,netherframe.providers.tf.hashicorp.null,3.3.2,,MIT,32817,NF provider for hashicorp/null
+2026-12-15T07:52:15Z,tabulatrack,0.1.0,Royer Lab,BSD 3-Clause License,927093,Cell Tracking with Tabular Foundation Models
+2026-12-15T07:52:44Z,mopidy-ulanzi-tc001,0.1.0,Jason Smith <github.com.maimed188@passmail.net>,Apache-2.0,20943,Mopidy extension to display current song and control Mopidy from Ulanzi TC001
+2026-12-15T07:53:56Z,mocc-gitlab-worker,0.1.0,,,121318,"GitLab issue automation for mocc: plan merge requests, implement them in isolated worktrees, push one MR at a time"
+2026-12-15T07:54:47Z,hdip,0.1.0a1,HDIP <hello@hdip.ai>,Apache-2.0,17836,Reference reader for HDIP (High Density Instruction Protocol) instruction lines
+2026-12-15T07:55:05Z,larc-plaid-models,0.2.0a42,,,515915,"Models trained on a Plaid IGT project's own analyses, offered back to it as services"
+2026-12-15T07:55:14Z,hdip-bridge,0.0.1,HDIP <hello@hdip.ai>,Apache-2.0,10617,HDIP Bridge: reference app for HDIP (High Density Instruction Protocol)
+2026-12-15T07:55:48Z,nexttransformer,0.1.0,NextTransformer contributors,MIT,523093,Build and compare Dense and Mixture-of-Experts language model architectures in PyTorch
+2026-12-15T07:56:00Z,turkish-asr-eval,0.1.0,,MIT,11611,Evaluate Turkish speech recognition transcripts with word and character error rates
+2026-12-15T07:56:14Z,mcp-keyring,0.1.0,Sri Krishna Lingamaneni,MIT,43585,"Keep MCP server API keys out of plaintext client configs (claude_desktop_config.json, .cursor/mcp.json, .mcp.json, mcp.json): a launcher that reads them from the OS keyring (macOS Keychain, Windows C…"
+2026-12-15T08:00:29Z,shopee-skynet-google-workspace,0.0.0,sc,BSD License,2583,A small example package
+2026-12-15T08:00:50Z,clustering-cpp,0.13.0,Lallapallooza,MIT,11694907,"Fast DBSCAN, HDBSCAN and k-means for NumPy arrays, backed by a header-only C++20 library"
+2026-12-15T08:01:30Z,throm,0.1.0,,,70415,"Run a Throm compute device, request verified compute and check signed receipts"
+2026-12-15T08:03:44Z,wirecheck,0.1.1,Naman Verma,MIT,432130,"A deterministic gate that catches AI-written code that is hallucinated, unwired, duplicated or off-style for your codebase."
+2026-12-15T08:04:16Z,patentmax-mcp,0.1.1,PatentMax,MIT,12680,PatentMax 专利检索 MCP：在 Claude、Cursor、Cline 等 AI 助手里检索中国及全球专利、读专利、出查新 / FTO / 技术交底书报告
+2026-12-15T08:06:54Z,korea-copyright-registry-mcp,0.1.0,earthmaker,MIT,24263,"MCP server for the Korea Copyright Commission registration records: search 1.18 million registered works by title, author, rights holder or work class"
+2026-12-15T08:07:03Z,godzilla-demo,0.1.0,,,2140,A simple Hello World Python package
+2026-12-15T08:07:41Z,reinwright,1.0.0,Reinwright Contributors,MIT,396225,"Zero-Trust AI Testing Platform for Python: AI Drives & Probes, Human Judges."
+2026-12-15T08:09:02Z,hengliyuan-sweetener-calc,1.0.0,"""Guilin Hengliyuan Biotechnology Co., Ltd."" <briton.hengliyuan@gmail.com>",MIT,8150,"Open-source food-science formulation math for erythritol-free 1:1 monk fruit + D-allulose blends, US FDA 0.4 kcal/g allulose labeling, and China NHC 20 g/day checks."
+2026-12-15T08:09:24Z,sparehash-cli,0.1.1,Kewlify LLC <support@sparehash.com>,Proprietary. See LICENSE (SpareHash Terms of Service) and XMRIG-GPL-3.0.txt.,16939501,Opt-in SpareHash miner for servers and headless machines: mines Monero with spare CPU and pays you. Nothing runs until you pair it with your own account.
+2026-12-15T08:09:44Z,deerflow-extension-knowledge-suite,0.1.0,,MIT,1909464,"One WeKnora extension for knowledge-center UI, policy, management and chat retrieval"
+2026-12-15T08:11:27Z,tracekestrel,0.1.0a1,,,5417,TraceKestrel telemetry for FastAPI
+2026-12-15T08:11:33Z,doctwill,0.1.0,DocTwill contributors,MIT OR Apache-2.0,79283789,Local document extraction and streaming data loading in Rust
+2026-12-15T08:13:50Z,haystack-querit,0.1.0,,Apache-2.0,11810,Querit Search and Contents components for Haystack
+2026-12-15T08:16:26Z,onp-mcp-shield,1.8.2,,AGPL-3.0-or-later,59204,"Ultra-fast (<2 ms), Zero-VRAM prompt injection firewall for Model Context Protocol (MCP) servers."
+2026-12-15T08:16:28Z,s22-heat-calc,0.1.0,S22 Engineering <pr@s22.ru>,MIT,13663,"Инженерные формулы теплового расчёта теплообменников (LMTD, ε-NTU, ИТП, ГВС, бассейны, загрязнение)"
+2026-12-15T08:18:11Z,incyberance-agent,0.5.1rc1,Incyberance Private Limited,Proprietary,82903,"AI agent detection and response for agents on any framework: policy check before every tool call, session telemetry for incident analysis. LangChain and LangGraph instrumented automatically."
