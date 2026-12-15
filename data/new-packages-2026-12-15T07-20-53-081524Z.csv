@@ -1,0 +1,43 @@
+created_at,package,version,author,license,size,summary
+2026-12-15T06:23:04Z,lsyflaskplugin-cas,1.0.0,,,34360,"CAS single sign-on, single logout and delegated JSON APIs for Flask"
+2026-12-15T06:24:34Z,pydbco,0.1.0,Ariyan Rahim Zadegan,MIT,7385,Get answers from SQLite or MySQL with a couple of lines of Python
+2026-12-15T06:25:14Z,toolcloud,0.1.1,Tool Cloud <support@tool-cloud.com>,MIT,26472,"Official Python client for the Tool Cloud API: 160+ image, video, audio, vector and text tools."
+2026-12-15T06:25:15Z,toolcloud-mcp,1.0.1,Tool Cloud <support@tool-cloud.com>,MIT,18772,"Tool Cloud MCP server (stdio): lets AI assistants run 160+ image, video, audio, vector and text tools, with local file support."
+2026-12-15T06:25:49Z,tnventures-modelgenerator-python-runtime,0.82.0,TN Ventures Ltd,MIT,1264784,"Python runtime consumed by code generated with ModelGenerator — DB connectors, mappers, repositories, connectors (email / embedding / web), assistants, and Config / Logger / Crypter helpers that gene…"
+2026-12-15T06:26:23Z,annot-ms,1.0.0,Boris Minasenko,,26679032,Lightweight helpers to annotate untargeted metabolomics data.
+2026-12-15T06:26:34Z,ragstudio-offline,0.1.1,RAG Studio,UNLICENSED,66416,Local-first knowledge base CLI: SQLite FTS5 + optional embeddings + bundle push to RAG Studio
+2026-12-15T06:26:45Z,vollum,0.1.0,Srikar Narra,BSD-3-Clause,209545,Arbitrage-free implied volatility surfaces for Python.
+2026-12-15T06:27:30Z,breadcrumb-py,0.1.0,,MIT,7882105,Local Git breadcrumbs for picking up interrupted work
+2026-12-15T06:27:56Z,ipcontext,0.1.0,Justin Capella,Apache-2.0,81448,"What is known about an IP address: registry, origin AS, RPKI state, self-published location and reverse DNS, from open data kept on your own disk"
+2026-12-15T06:29:31Z,loom-devtools,0.0.0,,Apache-2.0,2001,"Name reserved for loom-devtools, the development MCP server of loom-kernel. Real releases ship with loom-kernel 12."
+2026-12-15T06:32:24Z,matcreator-cli,0.7.1,,,91348,Zero-dependency command-line client for MatCreator / Open Agent World hosted workspaces
+2026-12-15T06:32:45Z,crawlora-livescore,0.1.0,Crawlora,MIT,51199,"Python client for Crawlora's hosted LiveScore API. Access live and dated scores, match statistics, competitions, teams, players, search, and news."
+2026-12-15T06:32:51Z,iso-13679-2002,1.0.0,詹先觉（Zhan Xianjue）,CC-BY-4.0,414381,"ISO 13679:2002 casing and tubing connection test load envelopes, load steps, and limit load calculations"
+2026-12-15T06:34:25Z,meridian-embed,0.3.0,Alexander Tarashansky,"MIT License Copyright (c) 2026 Alexander Tarashansky, OpenEvidence Permission is hereby granted, fr…",131124,"MERIDIAN: Multi-Scale Particle-Mesh Manifold Embedding — a fast, globally faithful, zero-drift online successor to UMAP."
+2026-12-15T06:34:51Z,ironlaw-sop,0.1.0,ZONGYUAN-ROOT,MIT,27027,企业 AI 铁律 SOP 执行约束算子：三最优先级链、append-only 变更台账哈希链、回滚锚点、准入闸、数据分级闸、熔断器、五可检查与退出清单（纯标准库，零依赖）
+2026-12-15T06:35:38Z,crawlora-netshort,0.1.0,Crawlora,MIT,50417,"Python client for Crawlora's hosted NetShort API. Access short-drama discovery, search, genres, labels, rankings, and public title details."
+2026-12-15T06:35:43Z,audiolayer-studio,0.3.0,AudioLayer Studio contributors,Apache-2.0,432548,"Detect, classify, separate and remove audio layers (dialogue, BGM, SFX, music, noise) in AI-generated video — with a web UI and an MCP server for Claude."
+2026-12-15T06:35:43Z,crawlora-hltv,0.1.0,Crawlora,MIT,56385,"Python client for Crawlora's hosted HLTV API. Access Counter-Strike fixtures, results, events, rankings, teams, players, coaches, transfers, and news."
+2026-12-15T06:36:54Z,mtcsp-derst,0.0.0a0,,,673,
+2026-12-15T06:40:03Z,pfcsp-frechet,0.0.0a0,,,688,
+2026-12-15T06:40:05Z,sparehash,1.0.1,Kewlify LLC <support@sparehash.com>,MIT,17096,"Python client for the SpareHash API: earnings, computers and payouts."
+2026-12-15T06:40:25Z,langchain-onefeedapi,0.1.0,OneFeedAPI,,2899,LangChain tools for OneFeedAPI public social data and price inspection
+2026-12-15T06:42:49Z,pulumi-nodecode,0.1.0,,Apache-2.0,29061,"A Pulumi provider for the Nodecode API: Cyber v1 chat completions, the live model catalogue and Decide v1 classification."
+2026-12-15T06:44:40Z,cyphermodel,0.1.0,Alexandre BERREBI <alexandre.berrebi@businessagile.eu>,MIT,129230,"Graph databases in Python, fully async and strongly typed: Pydantic models for Cypher."
+2026-12-15T06:50:24Z,aioicmp,0.1.0,Jan-Philipp Benecke,MIT,29969,Fully asynchronous ICMP echo (ping) for asyncio that never blocks the event loop
+2026-12-15T06:58:08Z,korea-rnd-grants-mcp,0.1.0,earthmaker,MIT,40705,"MCP server for Korean government R&D funding calls: search IRIS announcements from every ministry, read call details and attachments"
+2026-12-15T07:01:55Z,mcp-config-radar,0.2.1,bluetn514,MIT,41389,"Compare MCP server configs across AI coding tools with secret-safe, CI-friendly reports."
+2026-12-15T07:02:43Z,iso-12835-2022,1.0.0,詹先觉（Zhan Xianjue）,CC-BY-4.0,329862,"ISO/TS 12835:2022 thermal well casing connection evaluation calculations, load steps, Excel exports, and figures"
+2026-12-15T07:03:02Z,haveyoursay-builder,0.1.0,Timo Seidl,MIT,177829,"Build research-ready datasets from the European Commission's Have Your Say portal (initiatives, feedback, attached position papers)"
+2026-12-15T07:03:33Z,dumpany,0.1.0,LaichR,MIT,1090763,"Generate structured text with line wrapping, indentation, alignment, and custom separators"
+2026-12-15T07:05:17Z,problemsoflife,0.1.0,,GPL-3.0-only,280155,"Your agent's toolkit for problems of life: health questions checked with totum, open problems, totum's docs, research, and a private notebook. An MCP server and the pol client."
+2026-12-15T07:05:27Z,excellens,4.0.2,ExcelLens Author,LicenseRef-ExcelLens-Proprietary,742050,"Offline, read-only ExcelLens 4.0.2 universal spreadsheet reverse-engineering, statistical profiling, relational discovery, and analytical extraction desktop application (PySide6 Essentials) & CLI."
+2026-12-15T07:08:40Z,goodapi,0.1.2,,MIT,10508,"Python client for The Good API: donations, impact counters, carbon offsets."
+2026-12-15T07:09:29Z,pwtop,1.0.2,laixintao,MIT,81427,"Zero-dependency TrueColor macOS battery, USB PD charger & power topology TUI monitor"
+2026-12-15T07:09:56Z,aiola,0.1.6,,MIT,11605,Official Python SDK for the Aiola speech and language platform.
+2026-12-15T07:09:59Z,dex-connector-google-pubsub,0.1.0,,MIT,91116,PubSub connector for Dex Flows
+2026-12-15T07:11:32Z,aiotripsy,0.1.0,kuruoujou,MIT,163030,Async Python client for the Tripsy travel planner public API
+2026-12-15T07:13:01Z,wincred,0.1.4,,MIT,205736,Windows Credential Manager CLI and kernel keyring cache for WSL
+2026-12-15T07:16:05Z,vibequant,0.1.0,,MIT,240557,"Research-integrity toolkit for Vietnamese equities: bring your own data, get point-in-time correctness."
+2026-12-15T07:17:43Z,goalprior,2.2.0,GoalPrior Lab <gmhdsj@gmail.com>,MIT,41644,"Zero-dependency football probability & quant toolkit: 31-year IPF match priors, 16x16 Dixon-Coles matrix, 5-method Shin (1993) normalization & keyless MCP stdio bridge."
+2026-12-15T07:20:02Z,waiting-on-you,0.1.0,hazho,MIT,43386,"What your AI coding agents (Claude Code, Codex) wait on you for, in which session, of which project."
