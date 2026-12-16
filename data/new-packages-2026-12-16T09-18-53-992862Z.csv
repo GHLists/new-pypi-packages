@@ -1,0 +1,42 @@
+created_at,package,version,author,license,size,summary
+2026-12-16T08:26:22Z,dbwork-private-open-sdk,1.1.0,"""sunhanbin.1017"" <sunhanbin.1017@bytedance.com>",Apache-2.0,559516,Typed Python client for Doubao Work private OpenAPI
+2026-12-16T08:27:23Z,powersoft-models,0.1.0,,,38706,"Powersoft's library for the AI models, through the token API."
+2026-12-16T08:27:40Z,scena-lang,0.14.0,,MIT,35373,Check and format Scena prompts
+2026-12-16T08:27:49Z,sqlalchemy-rest-api,0.5.1,Carlos RC,MIT,77733,CRUD with python dicts and auto REST api (Flask/FastAPI) over existing databases with SQLAlchemy reflection
+2026-12-16T08:29:08Z,mcp-anki,0.0.1,,AGPL-3.0-or-later,3574,"Anki MCP — an Anki MCP server and AI agent for Anki (headless, FSRS). Early placeholder; under active development."
+2026-12-16T08:29:42Z,gurux-dlms-device-access,1.0.0,Gurux Ltd <gurux@gurux.org>,GPL-2.0-only OR LicenseRef-Gurux-Commercial,95526,Reusable asynchronous DLMS/COSEM device access over Gurux media
+2026-12-16T08:34:35Z,BetterMas,0.3.0,Ruinaqaq,MIT,278888,更好的MAS：Windows 自动登录插件，支持账户配置、账户检测、状态查看与独立工具
+2026-12-16T08:36:55Z,salazaar,1.0.0,Grzegorz Nowiński <grzesiekn1001@gmail.com>,MIT,36880,library for transpiling JavaScript code to Python code.
+2026-12-16T08:37:07Z,vulnflow,0.8.1,Esdras Diffouo Fopa,Apache-2.0,819025,"Several security analysers, one answer: runs Semgrep, Bandit, CodeQL, OSV-Scanner, Trivy and Gitleaks, merges and ranks their findings; CI gate and responsible CVE research."
+2026-12-16T08:38:16Z,basis-spatial,0.0.1,Alex Lederer <alexlederer19@gmail.com>,MIT,5413,BASIS: Bayesian Assignment for Spatial Inference and Segmentation (placeholder release; the package is under development)
+2026-12-16T08:41:58Z,runflag,0.1.1,,Elastic-2.0 AND Apache-2.0,5047725,"RunFlag Community — local OTLP trace explorer, manual evaluations and cost reports"
+2026-12-16T08:42:46Z,caverns-of-time,0.1.0,,MIT,265020,"A recorded timeline for PostgreSQL: migration ledger, run-level snapshots, drift detection"
+2026-12-16T08:45:09Z,otis-crypto,0.1.0,OTIS contributors,Apache-2.0,48897,"OTIS - One Secret. Two Devices. Infinite Synchronization. Forward-secure vault, true one-time pad and offline messaging for two devices."
+2026-12-16T08:46:03Z,hydtech-rosa-sdk,0.1.0,PT Halcom Padang,"MIT License Copyright (c) 2026 PT Halcom Padang Permission is hereby granted, free of charge, to an…",56894,Zero-touch ROSA AI connector for FastAPI and Flask by PT Halcom Padang
+2026-12-16T08:47:54Z,openwatch,0.1.0a2,Respan <team@respan.ai>,Apache-2.0,260449,The real-time video streaming runtime for AI.
+2026-12-16T08:50:39Z,mao-orchestrator,0.1.1,Lu Yang,MIT,701758,Orca-aligned headless SSH-first orchestration CLI for dispatching local coding and research agents
+2026-12-16T08:50:40Z,facial-geometry-math,1.0.0,Ge Shuang <support@facescanlab.com>,MIT,8257,"Zero-dependency MediaPipe 478-landmark 3D facial anthropometry formulas: head-roll normalization, canthal tilt, 1.618 golden ratio harmony, facial thirds, FWHR, and face shape classification."
+2026-12-16T08:50:48Z,sentry-claude-agent,0.1.0,,MIT,23203,Sentry Agent Tracing for the Claude Agent SDK: nested subagent spans and token counts that add up
+2026-12-16T08:52:38Z,pangloss-typology,0.1.0,Richard Hadden,MIT,110032,"Optional typologies for Pangloss: vocabularies of types in a hierarchy, given to entities with a :has_type relation"
+2026-12-16T08:52:42Z,vulntracer,0.1.0,Rohit Mutha,Apache-2.0,144036,"Finds vulnerable, outdated and end-of-life dependencies, and explains what to fix first."
+2026-12-16T08:53:04Z,pangloss-zotero,0.1.0,Richard Hadden,MIT,98828,"Optional Zotero for Pangloss: keeps a Zotero library in the database, one way (from Zotero), as entities that can be sources and subjects"
+2026-12-16T08:53:12Z,pangloss-lsp,0.1.0,Richard Hadden,MIT,32312,"A language server for Pangloss models: the errors of initialise() at the line, fresh stubs, and what a field means"
+2026-12-16T08:53:19Z,pangloss-compare,0.1.0,Richard Hadden,MIT,251906,"Comparison of statements for Pangloss: which statements tell of one event, and how they stand to each other"
+2026-12-16T08:53:50Z,noise-suppression-claim-audit,0.1.0,,MIT,15349,Offline documentation and Python evidence auditor
+2026-12-16T08:53:59Z,speaker-verification-claim-audit,0.1.0,,MIT,18438,Offline static audit of documented audio identity claims
+2026-12-16T08:54:07Z,keyword-spotting-claim-audit,0.1.0,,MIT,18102,Offline static audit of documented audio trigger claims
+2026-12-16T08:54:16Z,speech-recognition-claim-audit,0.1.0,,MIT,19294,Offline static documentation audit
+2026-12-16T08:57:20Z,pulse-superopt,0.1.1,Tatsuo Kaniwa,Apache-2.0,172381,"Formally verified targeted superoptimizer with F* LRAT proofs, solver-free CI replay, and hardware-confirmed benchmarking"
+2026-12-16T08:58:20Z,gemcode-ai,1.1.0,Yelnur Pashanov,MIT,68210,Token-efficient terminal AI coding agent built natively for Google Gemini.
+2026-12-16T08:59:36Z,acps-time-space-mapper,1.0.0,ACPs Time-Space Mapper Lab <team@acps-time-space-mapper.dev>,MIT,63315,"ACPs multi-agent studio for historical time-space analysis: a Timeline Agent extracts years and centuries into an ordered timeline, a Geo-Locator Agent maps ancient and modern place names onto their…"
+2026-12-16T09:01:04Z,acps-source-critic,1.0.0,ACPs Source Critic Lab <team@acps-source-critic.dev>,MIT,109392,"ACPs/AIP v2 multi-agent workbench for historical source criticism: a Classifier sorts documents, artifacts and oral testimonies and marks primary versus secondary status; an Authenticity Agent audits…"
+2026-12-16T09:03:12Z,gaterunner,0.1.3,Sean Shaffer,MIT,29375,"Unified local quality-gate runner: declared gate.toml steps, dangerous-pattern warnings, progress and ETA."
+2026-12-16T09:06:12Z,gitcockpit,0.1.0,krj29b,MIT,99335,"A terminal cockpit for your git repository: commits, status, branches, files and local issues."
+2026-12-16T09:07:51Z,scraman,0.1.0,Mykola Kishmar <mk4655@columbia.edu>,MIT,72988,Rates of leakage errors in superconducting qubits due to inelastic scattering of drive photons
+2026-12-16T09:10:33Z,fizland,0.3.0,Fizland <info@fizland.com>,MIT,11372,"Zero-dependency Python SDK for Fizland US Smart Money & SEC Filings Intelligence (20 read-only MCP tools: 13F hedge funds, Form 4 insiders, US Congress STOCK Act, Smart Money Score & Copy-Trade Backt…"
+2026-12-16T09:11:04Z,deadlinelens,1.1.1,,MIT,28966,"A Python library for managing academic assessments, monitoring deadlines, and analyzing student workloads."
+2026-12-16T09:12:07Z,accelmatchpy,0.1.0.dev4,,MIT,39844,Research prototype for ground-motion spectral matching
+2026-12-16T09:14:50Z,clmrestclient,3.4.0,Proemion GmbH <info@proemion.com>,Apache-2.0,212346,CANlink mobile 10000
+2026-12-16T09:18:21Z,splice-reserving,0.1.0rc1,,GPL-3.0-only,91244,Python port of SPLICE for simulating incurred claim histories
+2026-12-16T09:18:30Z,opencrawling-sdk,1.0.5,Piergiorgio Lucidi <piergiorgio@apache.org>,Apache-2.0,207850,"Official Python Client SDK for the OpenCrawling Platform API v1, OIS Direct Ingestion, gRPC Push Streaming, and Enterprise OAuth 2.0 / RFC 8693 Multi-Agent Identity."
+2026-12-16T09:18:37Z,xirang,0.4.0,OpenXiRang Contributors,MIT OR Apache-2.0 OR MulanPSL-2.0,108794,"XiRang (息壤) — hardware package manager, contract solver, polyglot driver, and SoC assembler"
