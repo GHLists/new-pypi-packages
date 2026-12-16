@@ -1,0 +1,32 @@
+created_at,package,version,author,license,size,summary
+2026-12-16T03:21:31Z,mesh-eye-sdk,1.0.1,,,67131,网眼（MeshEye）平台 Python SDK：类型安全、同步/异步、批量上报与失败降级
+2026-12-16T03:22:00Z,pypex-engine,0.5.0,Eduardo Pimienta León,MPL-2.0 AND 0BSD AND OFL-1.1,889209,Motor 2D en Python sobre Pygame: Build worlds with Python.
+2026-12-16T03:27:56Z,nc4rs,0.1.0,aiseed-dev,MIT,5874145,"Read and write NetCDF-4 and classic files without C, with a netCDF4-like API (netcdf-rust)"
+2026-12-16T03:31:00Z,dgx-lab,0.3.0,Shashikanth Dhanekula,MIT,1175679,"Local benchmark, eval and fine-tuning lab for open LLMs: serve or connect models, run model x dataset benchmarks, compare on a leaderboard"
+2026-12-16T03:34:14Z,invariant-kernel,0.1.0a0,Invariant Kernel contributors,MIT AND Apache-2.0 AND BSD-3-Clause AND BSD-2-Clause,4081086,"Fast and bitwise-consistent kernels for LLM reinforcement learning, training, and inference"
+2026-12-16T03:35:04Z,symfonic-cortex-sdk,1.2.0,AmSiDev,MIT,229301,Telemetry SDK for symfonic-cortex: the OpenTelemetry span exporter agents use to send traces to Cortex.
+2026-12-16T03:36:16Z,termquorum,0.1.0,Sunil Gentyala,Apache-2.0,27543849,"One Terminal. Many Agents. Trusted Execution. Command line tools and daemon for TermQuorum: persistent sessions, deterministic policy for AI agent commands, signed approvals and a signed audit log."
+2026-12-16T03:39:30Z,rnv4,0.1.0,Ruskomponen,MIT,62595,Pustaka Python untuk menggerakkan robot RNV4 lewat USB (serial): perintah yang sama dengan blok RNV4 Studio.
+2026-12-16T03:41:37Z,pianoear,26.12.15,Alex Lev,Apache-2.0,3615391,WIP
+2026-12-16T03:41:48Z,lynceus-warden,1.6.0,Kev Wilson <kev@gurutechnology.services>,AGPL-3.0-or-later,7695693,Personal RF security monitoring platform for Raspberry Pi.
+2026-12-16T03:42:54Z,symfonic-cortex,2.2.0,AmSiDev,MIT,67668,"Cortex library: store, evals, scoring, prompts and the mountable API."
+2026-12-16T03:47:21Z,dr-research,0.3.0,Abhishek Yadav GR <abhishek10ygr@gmail.com>,MIT,291239,"Local deep-research engine driven by LM Studio, Ollama, or any OpenAI-compatible model"
+2026-12-16T03:47:42Z,ultrafine-vec,0.2.5,Mika Curylo,MIT,5714321,Certified INT16-reference exact top-k INT8 vector retrieval with integer interval bounds and mmap fallback
+2026-12-16T03:49:42Z,forge-codin,0.0.1,deepjoy.sur,MIT,3409,Name-reservation placeholder - not the real package (no functionality)
+2026-12-16T03:49:45Z,forge-codin-core,0.0.1,deepjoy.sur,MIT,3493,Name-reservation placeholder - not the real package (no functionality)
+2026-12-16T03:49:48Z,forge-codin-server,0.0.1,deepjoy.sur,MIT,3514,Name-reservation placeholder - not the real package (no functionality)
+2026-12-16T03:49:51Z,forge-codin-cli,0.0.1,deepjoy.sur,MIT,3483,Name-reservation placeholder - not the real package (no functionality)
+2026-12-16T03:50:25Z,contextual-rag-cache,0.1.0,Saksham Agarwal <sakshamagarwal824@gmail.com>,MIT,105260,"A context-aware, multi-level caching system for Retrieval-Augmented Generation (RAG) applications."
+2026-12-16T03:54:16Z,noj-fastapi-controllers,0.1.0,marjon,,5112,Add your description here
+2026-12-16T03:57:41Z,catalist,0.1.0,catalist contributors,MIT,4385,
+2026-12-16T03:59:33Z,pytest-fail-on-skip,2026.12.16,Adam Dangoor <adamdangoor@gmail.com>,MIT,21299,Fail pytest on unexpected skips in selected paths.
+2026-12-16T04:09:12Z,arc56-generated-paul-7d21b657,1.2.2026072010,Paul-Jonathan2005,,20419,Generated ARC-56 Algorand smart-contract clients for Paul-Jonathan2005/BountyBoard.
+2026-12-16T04:09:41Z,motet-device,0.5.0,Motet Contributors <matt@motet.dev>,FSL-1.1-ALv2,72137,Motet device runtime: runs device tools' leaf calls for a tenant's device broker over an encrypted link
+2026-12-16T04:09:51Z,rigbay,0.8.0,Alexander Chavez,MIT,292434,"Conky-light, auto-generated multi-design Linux desktop HUD for GPUs, local LLMs, VFX/3D DCCs, and htop per-core telemetry."
+2026-12-16T04:10:16Z,arc56-generated-pauld-b89a5c4c,1.2.2026072010,pauldebanshu19,,11866,Generated ARC-56 Algorand smart-contract clients for pauldebanshu19/Algobady.
+2026-12-16T04:10:45Z,algovex,0.1.0,,MIT,24409,"Economic releases, consensus, prediction-market odds, point-in-time macro data and backtests from Algovex, as pandas DataFrames."
+2026-12-16T04:10:47Z,stated-ai,0.1.0,,MIT,1319075,Build point-in-time features from unstructured data in Python
+2026-12-16T04:11:20Z,arc56-generated-pavan-b754e0eb,1.2.2026072010,Pavan-Hosatti,,14182,Generated ARC-56 Algorand smart-contract clients for Pavan-Hosatti/VeriChain.
+2026-12-16T04:12:23Z,arc56-generated-pomgc-8061d69c,1.2.2026072010,pomgcardoso,,14502,Generated ARC-56 Algorand smart-contract clients for pomgcardoso/Algorand_Projects.
+2026-12-16T04:12:27Z,finspect-linux,0.1.0,,,24549,Linux service inspection and information collector
+2026-12-16T04:17:25Z,robopimp,0.0.1,Kohlbern Jary,MIT,6325,"A manager that works for exactly one person, and it's her. Automate the middleman, keep the worker."

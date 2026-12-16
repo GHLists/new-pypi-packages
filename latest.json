@@ -1,27 +1,27 @@
 {
   "list": {
-    "count": 34,
-    "from": "2026-12-16T02:20:35.904129Z",
-    "path": "data/new-packages-2026-12-16T03-20-26-841884Z.csv",
-    "to": "2026-12-16T03:20:26.841884Z"
+    "count": 31,
+    "from": "2026-12-16T03:20:26.841884Z",
+    "path": "data/new-packages-2026-12-16T04-18-44-505185Z.csv",
+    "to": "2026-12-16T04:18:44.505185Z"
   },
   "pending": [
     {
       "attempts": 4,
-      "created_at": "2026-12-15T23:20:50Z",
-      "package": "finance-kit-ru-wilhelm",
-      "since": "2026-12-15T23:18:46.115722Z",
-      "version": "0.3.0"
-    },
-    {
-      "attempts": 3,
       "created_at": "2026-12-16T00:55:23Z",
       "package": "geolift",
       "since": "2026-12-16T00:19:18.594174Z",
       "version": "1.0.0"
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-16T04:18:42Z",
+      "package": "yoomly",
+      "since": "2026-12-16T03:20:26.841884Z",
+      "version": null
     }
   ],
-  "serial": 45187514,
+  "serial": 45190980,
   "source_truncated": false,
-  "window": "2026-12-16T03:20:26.841884Z"
+  "window": "2026-12-16T04:18:44.505185Z"
 }
