@@ -1,27 +1,20 @@
 {
   "list": {
-    "count": 54,
-    "from": "2026-12-16T13:18:52.341944Z",
-    "path": "data/new-packages-2026-12-16T14-21-41-512857Z.csv",
-    "to": "2026-12-16T14:21:41.512857Z"
+    "count": 51,
+    "from": "2026-12-16T14:21:41.512857Z",
+    "path": "data/new-packages-2026-12-16T15-19-07-518101Z.csv",
+    "to": "2026-12-16T15:19:07.518101Z"
   },
   "pending": [
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-16T12:30:36Z",
       "package": "sylvaccess",
       "since": "2026-12-16T12:19:25.478639Z",
       "version": "0.0.5"
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-16T10:30:55Z",
-      "package": "wasmos-client",
-      "since": "2026-12-16T10:22:09.096076Z",
-      "version": null
     }
   ],
-  "serial": 45214483,
+  "serial": 45217050,
   "source_truncated": false,
-  "window": "2026-12-16T14:21:41.512857Z"
+  "window": "2026-12-16T15:19:07.518101Z"
 }

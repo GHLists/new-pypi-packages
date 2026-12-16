@@ -1,0 +1,52 @@
+created_at,package,version,author,license,size,summary
+2026-12-16T10:30:55Z,wasmos-client,0.2.14,,Apache-2.0,25093,Pure-Python async daemon client and shared types for WasmOS
+2026-12-16T14:27:48Z,otpli,0.1,OpenTURNS PLI working group,LGPL-3.0-or-later,36350,Perturbed-Law based Indices in the Gaussian Kullback-Leibler frame on OpenTURNS objects
+2026-12-16T14:28:06Z,zixinova-mcp,0.1.0,,MIT,985316,ZixiNova (智信创达) official MCP Server - stdio + Streamable HTTP
+2026-12-16T14:28:23Z,coxagnostic,0.1.0,T. Moudiki,BSD,32904,"Model-agnostic Cox proportional hazards models, scikit-learn style"
+2026-12-16T14:29:36Z,mariano,0.0.0a0,Frontmatter <innovative.fowler@mask.pro.fmtr.dev>,,905,Coming soon
+2026-12-16T14:30:14Z,aucam,0.2.0,Mariya Goliyad <mg2347@soe.rutgers.edu>,MIT,308839,AuCaM — Autonomous Campaign Manager for concurrent HPC scientific workflows
+2026-12-16T14:30:58Z,xtrackcad-mcp,0.1.0,,MIT,141215,"MCP server that lets an AI read, build, check and draw XTrackCAD track plans"
+2026-12-16T14:31:34Z,hushfin,0.1.0a1,k-spit,MIT,127049,Voice and Wayland perception/control companion for Orca NEXUS.
+2026-12-16T14:34:08Z,defiance-sdk,0.1.3,,MIT,229239,Python bindings for the Defiance framework for agentic finance.
+2026-12-16T14:34:52Z,field-ascend,1.0.0,Field Ascend Ltd,MIT,227991,Official Python SDK for the Field Ascend Public REST API v1
+2026-12-16T14:35:10Z,yuzora,0.1.0,,,2007089,Yuzora Desktop local test launcher (public beta for Apple silicon Macs)
+2026-12-16T14:35:27Z,interpretability-workbench,0.1.0,,"GNU GENERAL PUBLIC LICENSE Version 2, June 1991 Copyright (C) 1989, 1991 Free Software Foundation,…",5916174,"Look inside a language model, edit it with a stack of interventions, and watch it in a 3D web app; scriptable from Python."
+2026-12-16T14:37:31Z,theaiworkers,0.1.0,,MIT,85491,"Kod görevini yalıtılmış işçi modellere bölümler hâlinde yaptıran, iki onay kapılı ekip akışı (The AI Panel'in kardeşi)."
+2026-12-16T14:38:51Z,tidyclean,0.1.0,"Pauleen Java, Ruena Casuboc, Ryan Caneos, Cassandra Neri, Jeffirson Licmoan",MIT,35364,A small OOP library that cleans messy tabular data and reports what it changed.
+2026-12-16T14:39:10Z,open-recalls,0.1.0,Millhouse Data <contatti@millhousedata.com>,MIT,44196,"Unified zero-dependency Python parser for official government product, food, and vehicle recall feeds (EU Safety Gate, RappelConso, UK OPSS, Health Canada/CFIA, US NHTSA)."
+2026-12-16T14:40:49Z,ectocontrol-modbus-library,0.1.0,Sergey Astakhov,MIT,45712,Modbus library for ectoControl boiler adapters of the second hardware revision
+2026-12-16T14:41:51Z,tuneforge,0.1.2,TuneForge Engineering,LicenseRef-Proprietary,23040,"Turn a GitHub repo into your own fine-tuned code LLM: import, fine-tune, deploy and evaluate from the terminal."
+2026-12-16T14:42:23Z,plinth-launch,1.0.0,Plinth,MIT,51550,"Keyless client for Plinth Launch (Raydium LaunchLab on Solana): locally verified unsigned transactions, caller-side signing. No keys accepted or stored."
+2026-12-16T14:42:35Z,algovesta-mcp,0.1.0,AlgoVesta,MIT,10928,Local stdio bridge to the hosted AlgoVesta MCP server for crypto exchanges and MetaTrader 5.
+2026-12-16T14:44:11Z,ghala-python,0.1.0,James Mashaka,MIT,62762,"Python SDK for the Ghala messaging API: SMS, WhatsApp, Instagram and one-time codes"
+2026-12-16T14:44:38Z,geode-style,1.0.0,Geode-solutions <team-web@geode-solutions.com>,,12448,"Geode-solutions visual identity: colors, themes, radii and fonts, for Python"
+2026-12-16T14:45:57Z,cf-data-contract-spec,0.1.0,Cogniflow Maintainers,GPL-3,5506,Shared versioned data contracts for CogniFlow.
+2026-12-16T14:46:37Z,symtime,0.1.0,PowershellNinja,MIT,41876,"Exact, epoch-independent time arithmetic with fixed-length units (30-day months, 360-day years)."
+2026-12-16T14:47:19Z,dittoctl,0.1.0,Contributors to the Eclipse Foundation,EPL-2.0 AND CC0-1.0,290328,"Command line tool for Eclipse Ditto: search, export, bulk modification, messages, policies, connections and DevOps"
+2026-12-16T14:47:42Z,lupaxa-string-forge,0.1.0,The Lupaxa Project,"MIT License Copyright (c) The Lupaxa Project Permission is hereby granted, free of charge, to any p…",86193,"Generate structured text from grammars, templates, and rules."
+2026-12-16T14:47:51Z,rustbridge-ml,0.4.0,Seifallah El Fetni,MIT,185985,"Check that the Rust, ONNX or Numba version of your Python model, pipeline or function still gives the same results, and whether it is worth it"
+2026-12-16T14:52:13Z,naip-agent-kit,0.1.0,,MIT,48995,"One model-driven tool loop for Nairn AI Projects apps on naip-llm (Anthropic or OpenAI-compatible), a tool registry with argument validation, and an approval gate that fails closed"
+2026-12-16T14:53:40Z,lingo-sdk,1.0.0,"""Lingo.dev"" <hello@lingo.dev>",Apache-2.0,43784,Translate documents with your Lingo.dev engine from Python
+2026-12-16T14:55:20Z,wozdatabase,1.0.0,,MIT,11228,Python client for the WOZ API of wozdatabase.com: WOZ value and WOZ history (2014-2025) per Dutch address or postcode
+2026-12-16T14:55:42Z,mlpick,0.1.1,,,16094,Train and compare classification and regression models from the command line
+2026-12-16T14:57:00Z,subquote-bot,0.4.0,ak1ra <git@ak1ra.xyz>,GPL-3.0-only,256999,"Telegram inline bot for subtitle, text, and audio quotes"
+2026-12-16T14:57:47Z,dex-connector-gusto,0.1.0,,MIT,91324,Gusto connector for Dex Flows
+2026-12-16T14:57:57Z,auto-configparser,1.1.3.1,,MIT,8203,
+2026-12-16T14:59:30Z,portun,0.1.0,Portun contributors,Apache-2.0,587078,A Python-compatible programming language for AI agents with compile-time protection against prompt injection.
+2026-12-16T15:00:08Z,pii-redacting-rag-vault,0.1.0,pii-redacting-rag-vault contributors,MIT,62766,"Zero-leak chunk sanitizer & rehydrator: strip secrets, cloud keys and PII from RAG chunks before embedding, storage and LLM calls."
+2026-12-16T15:00:32Z,ai-git-changelog,0.1.0,Shipvet Labs,MIT,79079,"Zero-dependency Python 3.10+ offline Git log, Conventional Commits & AI session changelog, breaking-change detector & SOC 2 release audit generator."
+2026-12-16T15:00:38Z,auto-mas-periodic-event-reminder,0.1.0,逗芽,MIT,54047,AUTO-MAS 周期性活动推送插件：支持按月固定日与自定义天数循环周期，到期前三天提醒，确认完成后本周期不再提醒
+2026-12-16T15:00:39Z,mcp-tool-budget,0.1.0,Shipvet Labs,MIT,91788,"Zero-dependency Python 3.10+ offline MCP server tool schema token-budget, context-bloat & monthly LLM spend optimizer."
+2026-12-16T15:06:21Z,archlens-org,0.1.0,ArchLens <hello@archlens.org>,MIT,710450,"Hybrid static + LLM repository architecture explainer, clarity-first C4 Mermaid diagrammer, safety/gap analyzer, blast-radius simulator, and STRIDE threat modeler."
+2026-12-16T15:06:36Z,fast-lcmm,1.2.3,Penghao Chen,Apache-2.0,1322968,"Latent class mixed models for dense longitudinal data in Python, with CPU and CUDA execution"
+2026-12-16T15:07:07Z,rightsizer-runtime,0.1.0rc1,,Apache-2.0,116845,"Pure-Python runtime for rightsizer: policy model, measurement, RunRecord writer."
+2026-12-16T15:07:32Z,rightsizer-cli,0.1.0rc1,,Apache-2.0,55963873,"rsz: right-size AI workload resource requests on Kubernetes, Slurm and plugin schedulers (prebuilt binary)."
+2026-12-16T15:08:05Z,rightsizer,0.1.0rc1,,Apache-2.0,33930875,Size AI workload resource requests before they run (native core + typed Python API).
+2026-12-16T15:08:56Z,pybee.contrib.invoke,0.1.0,riag <riag@163.com>,,1795,
+2026-12-16T15:09:51Z,mcmcp-cli,1.0.0,yoshino-s,MIT,46686,"Auto-discovering Click CLI for MC MCP Bridge (cross-loader, cross-version Minecraft MCP control)"
+2026-12-16T15:11:29Z,ssh-profile-tool,0.1.0,Dmytro Nakonechniy <nakonechniy10@gmail.com>,MIT,70700,"A small, safe CLI for managing SSH keys and developer profiles (key + git identity + ~/.ssh/config host blocks)."
+2026-12-16T15:11:46Z,pytsan,0.1.0,,MIT AND PSF-2.0,2597918,A data race detector for pure Python code
+2026-12-16T15:12:02Z,samx,0.1.0,Ravi Sharma,MIT OR Apache-2.0,26642680,"samtools-compatible CLI and library for SAM, BAM, and CRAM"
+2026-12-16T15:12:58Z,contione,1.0.1,contione,MIT,392903,"A strongly-typed, capability-driven Python Coding Agent built on pydantic-ai and pydantic-ai-pax."
+2026-12-16T15:15:46Z,wasmos,0.2.14,,Apache-2.0,36168547,Embed WasmOS in Python applications (in-process via libwasmos FFI or via wasmosd)
+2026-12-16T15:18:10Z,pydantic-core-3.13,2.41.5,"Samuel Colvin <s@muelcolvin.com>, Adrian Garcia Badaracco <1755071+adriangb@users.noreply.github.co…",MIT,1811678,Core functionality for Pydantic validation and serialization
