@@ -1,0 +1,35 @@
+created_at,package,version,author,license,size,summary
+2026-12-16T02:22:21Z,phi-pii-redact,0.6.0,Cory Trimm,Apache-2.0,77337,Compact on-device PII/PHI redaction: deterministic rules layer plus optional ONNX neural model
+2026-12-16T02:22:41Z,cuants,0.1.0,"Xu Sheng-Jin, Li Ze-Lin",,2825,Add your description here
+2026-12-16T02:23:15Z,cuants-engine,0.1.0,"Li Ze-Lin, Xu Sheng-Jin",,2309,Add your description here
+2026-12-16T02:24:15Z,cuants-desktop,0.1.0,Zelin2001,,2259,Add your description here
+2026-12-16T02:25:46Z,aegisx.ext.webauthn,0.1.0,Cochise Ruhulessin,,1718,Server-side WebAuthn API implementation
+2026-12-16T02:26:45Z,my-sugar,1.1.1,My Sugar,MIT,16146,"Official CLI, Python SDK and stdio MCP bridge for the My Sugar (my-sugar.co.il) read-only public API: live prices, plans, join steps, guides, FAQ and questions."
+2026-12-16T02:31:44Z,formrl,0.0.1,Jonas Eschmann <jonas.eschmann@gmail.com>,,45674,A Python wrapper for RLtools
+2026-12-16T02:32:46Z,gradscf,1.0.0,GradSCF developers,MIT,8880198,"JAX toolkit for differentiable Hartree-Fock and Kohn-Sham SCF, response theory, and Neural XC training."
+2026-12-16T02:33:05Z,nonebot-plugin-gemini-toolkit,0.2.2,lyqgzbl,MIT,135243,基于 Google Gen AI SDK 实现的 NoneBot2 Gemini 系列大模型插件
+2026-12-16T02:39:04Z,academic-research,1.0.0,,Apache-2.0,118244,"MCP gateway for academic literature search: 13 sources, 56 backend tools, deterministic retrieval planning."
+2026-12-16T02:39:33Z,dza-business-super-admin,0.1.0,Bay Nguyen,MIT,47818,"Django super-admin app: JWT cookie + OTP login, dashboard and service-package management."
+2026-12-16T02:40:41Z,openpit-client,0.1.0,Ridire Research LLC <contact@ridireresearch.com>,MIT,20945,"Official lightweight Python SDK for OpenPIT by Ridire Research: point-in-time SEC & global equity data, survivorship-free index universes, ML-ready Parquet panels, and Remote MCP tools."
+2026-12-16T02:41:08Z,pumila-ai,0.4.0,pumila contributors,Apache-2.0,505898,An on-prem code agent built for small local models and low-memory machines.
+2026-12-16T02:43:54Z,gradscf-cuda,1.0.0,,MIT,32903,Optional GradSCF CUDA integral kernels for NVIDIA GPUs on Linux
+2026-12-16T02:48:36Z,spider-anti-bot,0.1.0,,,22854,"Offline page quality, proxy error and retry assessments for SpiderAgent"
+2026-12-16T02:49:24Z,in-the-dark,0.6.0,brooklynkray,MIT,240383,Guided security reconnaissance and enumeration that explains what it finds and where to look next.
+2026-12-16T02:49:33Z,tlegate,0.1.0,,Apache-2.0,44703,"Offline-first, strictly-validated, batch-capable, diffable TLE/OMM conversion and audit engine."
+2026-12-16T03:03:54Z,mcp-portal-transparencia,0.2.0,Gerson Freire,MIT,88490,Servidor MCP para a API de Dados do Portal da Transparência do Governo Federal
+2026-12-16T03:07:20Z,deltarena,0.2.0,,,54858,"Improve an AI security agent in a loop: push a version, practise it, read why, take the exam."
+2026-12-16T03:08:03Z,seedgen-core,0.1.0b1,Héctor Zúñiga Luarte,MIT,75697,A wrapper for building FastAPI REST APIs.
+2026-12-16T03:10:41Z,bbpe-tokenizer-cli,0.5.5,bbpe_rs contributors,MIT OR Apache-2.0,11217606,Native bbpe command-line tool for byte-level BPE.
+2026-12-16T03:12:33Z,git-records,0.9.0,Juan Ismael Vasquez <ismael.juan@gmail.com>,MIT,231682,"Domain-agnostic, schema-driven Git record and event store (YAML 1.2, partitioned Markdown Frontmatter, append-only JSONL, CLI and MCP)."
+2026-12-16T03:13:25Z,fastmatchit,0.1.2,Olubusayo Daniel Famutimi,GPL-2.0-or-later,215553,"Fast, scalable matching for causal inference: a Python port of R's MatchIt (nearest, optimal, full, quick, genetic, CEM, exact, cardinality, subclass)."
+2026-12-16T03:13:51Z,isles,0.2.0,,MIT,91110,Python SDK for isles sandboxes
+2026-12-16T03:15:06Z,blockrandom,0.1.0,RakTikoo,MIT,46139,"Seeded permuted-block randomization lists for small clinical trials -- reproducible, stratified, with a sealed list and an audit log."
+2026-12-16T03:15:23Z,kicad-preflight,0.7.1,RakTikoo,MIT,313826,"Pre-order checks for KiCad PCB projects ��� BOM, Gerber package, netlist/ERC-lite and schematic-PCB parity checks that catch what DRC misses before you order."
+2026-12-16T03:15:27Z,expiry-radar,0.3.1,,MIT,80012,"Find expiring certificates, JWTs and hardcoded valid-until dates in a repo before they break it. Single file, stdlib only."
+2026-12-16T03:15:30Z,ci-command-truth,0.4.1,,MIT,86759,"Prove every run: command in your GitHub workflows actually exists ��� npm/pnpm/yarn scripts, make/just/task targets, script files, python -m modules. Single file, stdlib only."
+2026-12-16T03:17:15Z,dex-connector-google-search-console,0.1.0,,MIT,91255,Google Search Console connector for Dex Flows
+2026-12-16T03:18:53Z,dex-connector-google-tag-manager,0.1.0,,MIT,96519,Google Tag Manager connector for Dex Flows
+2026-12-16T03:19:29Z,fsroot,0.1.0,Eren Yeager,Apache-2.0,74091,"Kernel-enforced directory confinement for Python: open, write, walk and extract files under a root without path traversal or symlink races."
+2026-12-16T03:19:56Z,types-boto3-coda,1.45.1,Vlad Emelianov <vlad.emelianov.nz@gmail.com>,MIT,53721,Type annotations for boto3 CODA 1.45.1 service generated with mypy-boto3-builder 8.12.0
+2026-12-16T03:19:57Z,types-boto3-coda-access,1.45.1,Vlad Emelianov <vlad.emelianov.nz@gmail.com>,MIT,33118,Type annotations for boto3 CODAAccess 1.45.1 service generated with mypy-boto3-builder 8.12.0
+2026-12-16T03:20:21Z,dex-connector-greenhouse,0.1.0,,MIT,88761,Greenhouse connector for Dex Flows

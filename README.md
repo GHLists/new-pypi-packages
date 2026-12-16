@@ -8,37 +8,45 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 02:20 UTC
+## Latest list — 2026-12-16 03:20 UTC
 
-New packages created between 2026-12-16 01:22 UTC and 2026-12-16 02:20 UTC.
+New packages created between 2026-12-16 02:20 UTC and 2026-12-16 03:20 UTC.
 
-[Full CSV](data/new-packages-2026-12-16T02-20-35-904129Z.csv)
+[Full CSV](data/new-packages-2026-12-16T03-20-26-841884Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-12-16 00:50:07 | [pmmlruntime](https://pypi.org/project/pmmlruntime/) | 0.1.1 | Pablo Olivares <pablolivares1… | 9.2 MB | PMML 4.4 runtime — without the JVM (Python binding over C PmmlApi) |
-| 2026-12-16 01:12:20 | [llama-index-readers-paperpilot](https://pypi.org/project/llama-index-readers-paperpilot/) | 0.11.0 |  | 3.0 kB | LlamaIndex reader integration for PaperPilot (pure-Rust local-first PDF, Office… |
-| 2026-12-16 01:29:04 | [overpay](https://pypi.org/project/overpay/) | 0.0.1 | Fathom(x) | 166.5 kB | Buyer SDK for the Overpay marketplace API: browse listings, place and pay order… |
-| 2026-12-16 01:30:31 | [said-check](https://pypi.org/project/said-check/) | 0.2.0 | All Said and Done LLC | 26.0 kB | Open-source caption quality checker for SRT and WebVTT files |
-| 2026-12-16 01:43:23 | [belighivv](https://pypi.org/project/belighivv/) | 0.0.1 | Jacky <jacky@gmail.com> | 5.9 MB | package |
-| 2026-12-16 01:44:02 | [pylivelink](https://pypi.org/project/pylivelink/) | 0.1.0 | James Joseph Balamuta | 58.2 kB | Links that open Python, R and Shiny code in the browser |
-| 2026-12-16 01:45:09 | [agreekit](https://pypi.org/project/agreekit/) | 0.1.0 | Ross D. Wilkinson | 81.2 kB | Agreement statistics for measurement-validation studies, with repeated measures… |
-| 2026-12-16 01:46:05 | [haystack-paperpilot](https://pypi.org/project/haystack-paperpilot/) | 0.11.0 |  | 2.9 kB | Haystack converter integration for PaperPilot (pure-Rust local-first PDF, Offic… |
-| 2026-12-16 01:51:04 | [shuntman](https://pypi.org/project/shuntman/) | 1.0.1 |  | 16.1 MB | Self-hosted GitHub Actions runners for private repos, on the machines you alrea… |
-| 2026-12-16 01:51:54 | [geotrade](https://pypi.org/project/geotrade/) | 0.1.0 | Nadison Roberto | 42.2 kB | Market-data ingestion and quantitative research foundations for MetaTrader 5. |
-| 2026-12-16 01:53:30 | [uplift-opt](https://pypi.org/project/uplift-opt/) | 0.0.1 |  | 2.3 kB | A unified benchmark library for multi-treatment uplift modeling and budget-cons… |
-| 2026-12-16 01:55:15 | [mlplab](https://pypi.org/project/mlplab/) | 2.0.0 |  | 11.8 kB | The 8 MLP lab programs: from mlab import mlp; mlp(1) |
-| 2026-12-16 01:57:37 | [langchain-sandcovery](https://pypi.org/project/langchain-sandcovery/) | 0.1.0 | Sandcovery | 9.3 kB | Sandcovery sandbox backend for LangChain Deep Agents. |
-| 2026-12-16 01:57:53 | [cadbuildr-cli](https://pypi.org/project/cadbuildr-cli/) | 0.2.0 | CADbuildr Team | 182.2 kB | The cadbuildr command line: create, publish and manage CADbuildr Hub projects,… |
-| 2026-12-16 01:58:21 | [snagbook](https://pypi.org/project/snagbook/) | 0.2.2 | Nezhinskiy | 105.7 kB | Bugs and tech debt as plain files in your repo, kept by your coding agent |
-| 2026-12-16 01:58:24 | [dekiagari](https://pypi.org/project/dekiagari/) | 0.1.0b1 | Demorio | 3.9 MB | Install a Claude Code skill that replays project edits as an MP4 |
-| 2026-12-16 02:00:48 | [zettcode-harness](https://pypi.org/project/zettcode-harness/) | 0.6.0 | Chang-LeHung | 13.7 kB | Vendor-neutral contracts for ZettCode harnesses |
-| 2026-12-16 02:01:51 | [zettcode-harness-agy](https://pypi.org/project/zettcode-harness-agy/) | 0.6.0 | Chang-LeHung | 42.6 kB | Antigravity CLI ACP adapter for ZettCode |
-| 2026-12-16 02:02:53 | [zettcode-harness-claude](https://pypi.org/project/zettcode-harness-claude/) | 0.6.0 | Chang-LeHung | 30.0 kB | The Claude Code harness adapter for ZettCode |
-| 2026-12-16 02:03:55 | [zettcode-harness-codex](https://pypi.org/project/zettcode-harness-codex/) | 0.6.0 | Chang-LeHung | 51.1 kB | Codex model discovery and read-only lifecycle for ZettCode |
-| 2026-12-16 02:09:05 | [git-retcon](https://pypi.org/project/git-retcon/) | 0.1.0 | Rishabh Keshri <rishabh.1kesh… | 2.8 MB | Browse a repo's commits and edit message, author, committer and dates from a lo… |
-| 2026-12-16 02:10:26 | [pushary-strands](https://pypi.org/project/pushary-strands/) | 0.1.1 | Pushary <business@pushary.com> | 18.3 kB | Phone approvals for Strands Agents. Your agent asks, a person taps Approve or D… |
-| 2026-12-16 02:11:26 | [astgate](https://pypi.org/project/astgate/) | 0.3.0 | Seb4Ez | 157.1 kB | AST and token-stream structural gate that blocks test weakening, swallowed exce… |
-| 2026-12-16 02:12:05 | [matriculas](https://pypi.org/project/matriculas/) | 0.1.0 | Mauricio Andres Zamora Hernan… | 104.3 kB | Software de soporte de revisión de pre-matrículas |
-| 2026-12-16 02:14:40 | [pushary-agent-framework](https://pypi.org/project/pushary-agent-framework/) | 0.1.1 | Pushary <business@pushary.com> | 26.4 kB | Phone approvals for Microsoft Agent Framework tools. A tool that needs approval… |
-| 2026-12-16 02:16:39 | [ansys-zemax-opticstudio](https://pypi.org/project/ansys-zemax-opticstudio/) | 0.1.0 | "Synopsys, Inc. and ANSYS, In… | 1.8 MB | A Python wrapper for the .NET based Ansys Zemax OpticStudio API |
+| 2026-12-16 02:22:21 | [phi-pii-redact](https://pypi.org/project/phi-pii-redact/) | 0.6.0 | Cory Trimm | 77.3 kB | Compact on-device PII/PHI redaction: deterministic rules layer plus optional ON… |
+| 2026-12-16 02:22:41 | [cuants](https://pypi.org/project/cuants/) | 0.1.0 | Xu Sheng-Jin, Li Ze-Lin | 2.8 kB | Add your description here |
+| 2026-12-16 02:23:15 | [cuants-engine](https://pypi.org/project/cuants-engine/) | 0.1.0 | Li Ze-Lin, Xu Sheng-Jin | 2.3 kB | Add your description here |
+| 2026-12-16 02:24:15 | [cuants-desktop](https://pypi.org/project/cuants-desktop/) | 0.1.0 | Zelin2001 | 2.3 kB | Add your description here |
+| 2026-12-16 02:25:46 | [aegisx.ext.webauthn](https://pypi.org/project/aegisx.ext.webauthn/) | 0.1.0 | Cochise Ruhulessin | 1.7 kB | Server-side WebAuthn API implementation |
+| 2026-12-16 02:26:45 | [my-sugar](https://pypi.org/project/my-sugar/) | 1.1.1 | My Sugar | 16.1 kB | Official CLI, Python SDK and stdio MCP bridge for the My Sugar (my-sugar.co.il)… |
+| 2026-12-16 02:31:44 | [formrl](https://pypi.org/project/formrl/) | 0.0.1 | Jonas Eschmann <jonas.eschman… | 45.7 kB | A Python wrapper for RLtools |
+| 2026-12-16 02:32:46 | [gradscf](https://pypi.org/project/gradscf/) | 1.0.0 | GradSCF developers | 8.9 MB | JAX toolkit for differentiable Hartree-Fock and Kohn-Sham SCF, response theory,… |
+| 2026-12-16 02:33:05 | [nonebot-plugin-gemini-toolkit](https://pypi.org/project/nonebot-plugin-gemini-toolkit/) | 0.2.2 | lyqgzbl | 135.2 kB | 基于 Google Gen AI SDK 实现的 NoneBot2 Gemini 系列大模型插件 |
+| 2026-12-16 02:39:04 | [academic-research](https://pypi.org/project/academic-research/) | 1.0.0 |  | 118.2 kB | MCP gateway for academic literature search: 13 sources, 56 backend tools, deter… |
+| 2026-12-16 02:39:33 | [dza-business-super-admin](https://pypi.org/project/dza-business-super-admin/) | 0.1.0 | Bay Nguyen | 47.8 kB | Django super-admin app: JWT cookie + OTP login, dashboard and service-package m… |
+| 2026-12-16 02:40:41 | [openpit-client](https://pypi.org/project/openpit-client/) | 0.1.0 | Ridire Research LLC <contact@… | 20.9 kB | Official lightweight Python SDK for OpenPIT by Ridire Research: point-in-time S… |
+| 2026-12-16 02:41:08 | [pumila-ai](https://pypi.org/project/pumila-ai/) | 0.4.0 | pumila contributors | 505.9 kB | An on-prem code agent built for small local models and low-memory machines. |
+| 2026-12-16 02:43:54 | [gradscf-cuda](https://pypi.org/project/gradscf-cuda/) | 1.0.0 |  | 32.9 kB | Optional GradSCF CUDA integral kernels for NVIDIA GPUs on Linux |
+| 2026-12-16 02:48:36 | [spider-anti-bot](https://pypi.org/project/spider-anti-bot/) | 0.1.0 |  | 22.9 kB | Offline page quality, proxy error and retry assessments for SpiderAgent |
+| 2026-12-16 02:49:24 | [in-the-dark](https://pypi.org/project/in-the-dark/) | 0.6.0 | brooklynkray | 240.4 kB | Guided security reconnaissance and enumeration that explains what it finds and… |
+| 2026-12-16 02:49:33 | [tlegate](https://pypi.org/project/tlegate/) | 0.1.0 |  | 44.7 kB | Offline-first, strictly-validated, batch-capable, diffable TLE/OMM conversion a… |
+| 2026-12-16 03:03:54 | [mcp-portal-transparencia](https://pypi.org/project/mcp-portal-transparencia/) | 0.2.0 | Gerson Freire | 88.5 kB | Servidor MCP para a API de Dados do Portal da Transparência do Governo Federal |
+| 2026-12-16 03:07:20 | [deltarena](https://pypi.org/project/deltarena/) | 0.2.0 |  | 54.9 kB | Improve an AI security agent in a loop: push a version, practise it, read why,… |
+| 2026-12-16 03:08:03 | [seedgen-core](https://pypi.org/project/seedgen-core/) | 0.1.0b1 | Héctor Zúñiga Luarte | 75.7 kB | A wrapper for building FastAPI REST APIs. |
+| 2026-12-16 03:10:41 | [bbpe-tokenizer-cli](https://pypi.org/project/bbpe-tokenizer-cli/) | 0.5.5 | bbpe_rs contributors | 11.2 MB | Native bbpe command-line tool for byte-level BPE. |
+| 2026-12-16 03:12:33 | [git-records](https://pypi.org/project/git-records/) | 0.9.0 | Juan Ismael Vasquez <ismael.j… | 231.7 kB | Domain-agnostic, schema-driven Git record and event store (YAML 1.2, partitione… |
+| 2026-12-16 03:13:25 | [fastmatchit](https://pypi.org/project/fastmatchit/) | 0.1.2 | Olubusayo Daniel Famutimi | 215.6 kB | Fast, scalable matching for causal inference: a Python port of R's MatchIt (nea… |
+| 2026-12-16 03:13:51 | [isles](https://pypi.org/project/isles/) | 0.2.0 |  | 91.1 kB | Python SDK for isles sandboxes |
+| 2026-12-16 03:15:06 | [blockrandom](https://pypi.org/project/blockrandom/) | 0.1.0 | RakTikoo | 46.1 kB | Seeded permuted-block randomization lists for small clinical trials -- reproduc… |
+| 2026-12-16 03:15:23 | [kicad-preflight](https://pypi.org/project/kicad-preflight/) | 0.7.1 | RakTikoo | 313.8 kB | Pre-order checks for KiCad PCB projects ��� BOM, Gerber package, netlist/ERC-li… |
+| 2026-12-16 03:15:27 | [expiry-radar](https://pypi.org/project/expiry-radar/) | 0.3.1 |  | 80.0 kB | Find expiring certificates, JWTs and hardcoded valid-until dates in a repo befo… |
+| 2026-12-16 03:15:30 | [ci-command-truth](https://pypi.org/project/ci-command-truth/) | 0.4.1 |  | 86.8 kB | Prove every run: command in your GitHub workflows actually exists ��� npm/pnpm/… |
+| 2026-12-16 03:17:15 | [dex-connector-google-search-console](https://pypi.org/project/dex-connector-google-search-console/) | 0.1.0 |  | 91.3 kB | Google Search Console connector for Dex Flows |
+| 2026-12-16 03:18:53 | [dex-connector-google-tag-manager](https://pypi.org/project/dex-connector-google-tag-manager/) | 0.1.0 |  | 96.5 kB | Google Tag Manager connector for Dex Flows |
+| 2026-12-16 03:19:29 | [fsroot](https://pypi.org/project/fsroot/) | 0.1.0 | Eren Yeager | 74.1 kB | Kernel-enforced directory confinement for Python: open, write, walk and extract… |
+| 2026-12-16 03:19:56 | [types-boto3-coda](https://pypi.org/project/types-boto3-coda/) | 1.45.1 | Vlad Emelianov <vlad.emeliano… | 53.7 kB | Type annotations for boto3 CODA 1.45.1 service generated with mypy-boto3-builde… |
+| 2026-12-16 03:19:57 | [types-boto3-coda-access](https://pypi.org/project/types-boto3-coda-access/) | 1.45.1 | Vlad Emelianov <vlad.emeliano… | 33.1 kB | Type annotations for boto3 CODAAccess 1.45.1 service generated with mypy-boto3-… |
+| 2026-12-16 03:20:21 | [dex-connector-greenhouse](https://pypi.org/project/dex-connector-greenhouse/) | 0.1.0 |  | 88.8 kB | Greenhouse connector for Dex Flows |
