@@ -1,55 +1,62 @@
 {
   "list": {
-    "count": 47,
-    "from": "2026-12-15T23:18:46.115722Z",
-    "path": "data/new-packages-2026-12-16T00-19-18-594174Z.csv",
-    "to": "2026-12-16T00:19:18.594174Z"
+    "count": 34,
+    "from": "2026-12-16T00:19:18.594174Z",
+    "path": "data/new-packages-2026-12-16T01-22-18-342168Z.csv",
+    "to": "2026-12-16T01:22:18.342168Z"
   },
   "pending": [
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-15T22:58:08Z",
       "package": "AINRA-organization",
       "since": "2026-12-15T22:19:06.145073Z",
       "version": null
     },
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-15T21:40:48Z",
       "package": "STIM-Protocol",
       "since": "2026-12-15T21:22:23.0586Z",
       "version": null
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-15T23:20:50Z",
       "package": "finance-kit-ru-wilhelm",
       "since": "2026-12-15T23:18:46.115722Z",
       "version": "0.3.0"
     },
     {
-      "attempts": 4,
-      "created_at": "2026-12-15T21:17:11Z",
-      "package": "imbue-mngr-grok-usage",
-      "since": "2026-12-15T20:19:48.713988Z",
+      "attempts": 1,
+      "created_at": "2026-12-16T00:55:23Z",
+      "package": "geolift",
+      "since": "2026-12-16T00:19:18.594174Z",
+      "version": "1.0.0"
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-16T01:12:20Z",
+      "package": "llama-index-readers-paperpilot",
+      "since": "2026-12-16T00:19:18.594174Z",
       "version": null
     },
     {
-      "attempts": 4,
-      "created_at": "2026-12-15T21:20:35Z",
-      "package": "livekit-plugins-plivo",
-      "since": "2026-12-15T20:19:48.713988Z",
+      "attempts": 1,
+      "created_at": "2026-12-16T00:50:07Z",
+      "package": "pmmlruntime",
+      "since": "2026-12-16T00:19:18.594174Z",
       "version": null
     },
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-15T23:02:02Z",
       "package": "tapewright",
       "since": "2026-12-15T22:19:06.145073Z",
       "version": null
     }
   ],
-  "serial": 45181124,
+  "serial": 45182990,
   "source_truncated": false,
-  "window": "2026-12-16T00:19:18.594174Z"
+  "window": "2026-12-16T01:22:18.342168Z"
 }

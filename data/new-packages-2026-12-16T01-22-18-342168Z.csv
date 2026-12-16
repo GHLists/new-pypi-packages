@@ -1,0 +1,35 @@
+created_at,package,version,author,license,size,summary
+2026-12-16T00:20:17Z,forthcast-reorder-check,1.0.0,Forthcast,MIT,4725,"Check Shopify and ecommerce inventory CSVs for stockout risk, safety stock, days of cover, and reorder quantities."
+2026-12-16T00:20:19Z,forthmatch-3pl-audit,1.0.0,ForthMatch,MIT,5463,"Audit ecommerce 3PL fulfillment quotes, monthly minimums, and warehouse switching exit fees in CI."
+2026-12-16T00:20:20Z,forthroute-policy-linter,1.0.0,ForthRoute,MIT,5721,Lint Shopify and EU/UK ecommerce return policy configs for 14-day withdrawal compliance and exchange incentives.
+2026-12-16T00:20:21Z,forthsource-supplier-check,1.0.0,ForthSource,MIT,5635,"Validate factory due-diligence profiles for registration IDs, bank beneficiary match, certifications, and payment terms."
+2026-12-16T00:20:54Z,agent-least-privilege-tracer,0.1.0,agent-least-privilege-tracer contributors,MIT,129707,"Trace what an AI agent actually does in your cloud, synthesize a minimal IAM policy, review the diff, and grant it with a short TTL and automatic revocation."
+2026-12-16T00:20:56Z,pestpp,6.0.0a6,PEST++ Development Team,CC0-1.0,59479308,Python interface to the PEST++ suite of parameter estimation and uncertainty analysis tools
+2026-12-16T00:25:00Z,rucoal,0.0.1,,,1047142,Collision detection and distance computation library
+2026-12-16T00:27:00Z,session-relay,0.2.1,Sergio Cortessat,CC-BY-SA-4.0,163440,Migrate conversation history between AI coding agents
+2026-12-16T00:32:14Z,ai2pc,1.0.0,fy2ne,Apache-2.0,45886,AI2PC/3.0 (formerly VACT) Python SDK — real-time hardware-accelerated vector scene graph streaming and OS automation
+2026-12-16T00:35:05Z,csv-checkup,0.1.0,Joel León Bou,MIT,1327567,"Analyze any CSV file in your browser: summary, data quality checks and interactive charts, without writing code."
+2026-12-16T00:36:33Z,drexpactor,0.1.0,Nace AI,MIT,88202,"Compaction by Drex for coding agents in Python: what the work still needs stays word for word, and recall brings back the rest"
+2026-12-16T00:38:47Z,highland-scotty,0.45.0,,Apache-2.0,1862159,"Open-source engineering agent: design checks, Blender assembly and skills for AI coding tools"
+2026-12-16T00:39:21Z,insta360-flow-pro2,0.1.0,Utkarsh Khandelwal,MIT,45895,Async Python library and CLI for the Insta360 Flow 2 Pro gimbal over Bluetooth LE
+2026-12-16T00:48:04Z,agent-avenger-core,0.4.0,Dawoodikram482,MIT,56182,"Shared foundation for every agent in the Agent Avenger Project: settings, logging, tracing and the LLM gateway."
+2026-12-16T00:48:42Z,stackra,0.0.1,,,2532,"Secure MCP apps in Python: passkeys, agent grants and human approval. In development."
+2026-12-16T00:50:52Z,hopi-reqvet,0.1.0,Hoppi Loipez,"MIT License Copyright (c) 2026 Hoppi Loipez Permission is hereby granted, free of charge, to any pe…",11015,Lightweight requirements.txt linter and security validator for CI/CD pipelines.
+2026-12-16T00:53:00Z,apptainer-lint,0.1.0,Malik Standley,,30137,Static syntax and dependency analysis for Apptainer definition files
+2026-12-16T01:00:37Z,qcryptx,0.1.0,Berk Can Özmen,MIT,64398,A modular cryptography toolkit
+2026-12-16T01:01:46Z,ontobdc-a3,0.1.0,Elias Magalhães <elias@brasidata.com>,Apache-2.0,150103,Document extraction commands for OntoBDC workspaces.
+2026-12-16T01:03:06Z,pm-omnimetric,0.1.0,PocketMemory <contact@pmautotwin.com>,Apache-2.0,430462,"PM OmniMetric — check what a converted or optimized 3D model kept from its original (shape, parts, structure)."
+2026-12-16T01:03:29Z,git-preflight,0.1.0,,MIT,267879,"A precision-first pre-commit gate: checks the lines a change adds for secrets, personal data and debug leftovers."
+2026-12-16T01:03:32Z,arvadio,0.8.0,Aditya Sarode <hello@adityasarode.com>,,1487727,"Interactive LangChain and LangGraph applications with streaming chat, tool activity, human approval and checkpoint recovery."
+2026-12-16T01:06:55Z,paperless-ngx-nace,0.1.0,Nace AI <hello@nace.ai>,MIT,222970,"Paperless-ngx parser plugin that reads scans, Office files, HTML and email with Nace Document Intelligence (NDI)"
+2026-12-16T01:07:04Z,langchain-paperpilot,0.1.0,,Apache-2.0,3312,"LangChain document loader integration for PaperPilot (pure-Rust local-first PDF, Office, Web, Data, and Image loader)."
+2026-12-16T01:10:01Z,poetry-rfc-9457-plugin,0.1.0,,MIT,10619,Show package index error messages in Poetry and CI logs using RFC 9457 (PEP 847).
+2026-12-16T01:11:17Z,standardenvs-core,0.1.0,Standard Environments,Apache-2.0,232560,The contracts the se CLI shares with the Standard Environments platform.
+2026-12-16T01:11:53Z,standardenvs,0.1.0,Standard Environments,Apache-2.0,170306,"The `se` CLI: a thin wrapper over `harbor` that adds the ge profile, the validity gate, and platform I/O."
+2026-12-16T01:12:04Z,zai-agent-tools,0.1.2,Akinfiresoye Victor <victorakinfiresoye30@gmail.com>,MIT,8182462,A toolbox of LangChain @tool functions for AI agents
+2026-12-16T01:12:11Z,llm-pit-stop,0.1.0,,,37652,Pause an LLM stream and keep its partial response with provider-independent adapters
+2026-12-16T01:12:56Z,smdh,0.3.0a1,,,32793,Stochastically Mediated Deterministic Harness
+2026-12-16T01:13:25Z,cjson5,0.1.0rc2,Thomas Kearvell <tom.kearvell@gmail.com>,CC0-1.0 AND Unicode-3.0,6250817,"JSON5 reading and writing for Python, backed by a C++14 core"
+2026-12-16T01:15:35Z,rentroute,0.1.0,RentRoute contributors,Apache-2.0,280366,Rank rental listings by scheduled door-to-door public-transit commute time.
+2026-12-16T01:16:19Z,decision-diff,0.1.0,Suying Song,MIT,35956,"Check that a data migration keeps business decisions, not only rows and totals."
+2026-12-16T01:21:28Z,pitwall-f1-mcp,0.3.0,Dawoodikram482,MIT,61538,"Pit Wall: an MCP server with typed, read-only tools, resources and a race debrief prompt over Formula 1 session data"
