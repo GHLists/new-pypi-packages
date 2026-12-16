@@ -1,0 +1,55 @@
+created_at,package,version,author,license,size,summary
+2026-12-16T13:19:27Z,yao-api-plus,0.3.0,yao-api authors,MIT AND BSD-2-Clause AND BSD-3-Clause AND ISC AND BlueOak-1.0.0 AND Zlib,1622601,面向 FastAPI、Flask 和 Django 的 OpenAPI 文档、在线调试与多服务聚合工具
+2026-12-16T13:20:07Z,yint16,0.3.0,P. C. O'Brien,MIT,66459,"Two signed 16-bit planes for fixed-point arithmetic, native dot products, certified decisions and selective storage."
+2026-12-16T13:20:09Z,yint8,0.4.0,P. C. O'Brien,MIT,94679,"Y-int8: a fixed-point number in two signed bytes (q = 256A + B), with exact arithmetic, INT8/INT16 bridges, compressed archives and PyTorch layers."
+2026-12-16T13:22:06Z,certified-maths,2.0,Edward Chalk <edward.chalk@sapientronic.ai>,MIT,310590,"Exact arithmetic, comparisons, linear optimisation and worst cases, each answer checked by a small trusted core before it is returned."
+2026-12-16T13:22:22Z,sops-keyring,0.1.0,,MIT,115969,"A keyring backend that stores secrets in sops-encrypted files, using any key backend sops supports."
+2026-12-16T13:24:25Z,wyrm-common,0.3.0,Wyrm contributors,Apache-2.0,62584,"Shared contracts, configuration and CLI dispatcher for Wyrmwood components."
+2026-12-16T13:24:26Z,wyrm-ids,0.3.0,Wyrm contributors,Apache-2.0,128975,"Wyrmwood Core IDS Sensor: 802.11 capture, detection, outbox, health and local control"
+2026-12-16T13:24:27Z,wyrm-pot,0.3.0,Wyrm contributors,Apache-2.0,14209,Optional honeypot add-on for Wyrmwood with passive rate-limited local listeners.
+2026-12-16T13:24:28Z,wyrm-vpn,0.3.0,Wyrm contributors,Apache-2.0,57806,"Optional VPN add-on for Wyrmwood: WireGuard, IKEv2, per-device profiles and live verification."
+2026-12-16T13:25:16Z,zcatalyst-runtime-314,2.0.2,Catalyst by Zoho,Apache 2.0,25519,Catalyst runtime for Python 3.14-
+2026-12-16T13:30:25Z,qodalis-cli-server-plugin-messaging-fcm,1.0.0b46,Nicolae Lupei <nicolae.lupei@qodalis.com>,MIT,13222,Firebase Cloud Messaging (push) provider for the Qodalis CLI server messaging plugin
+2026-12-16T13:30:32Z,qodalis-cli-server-plugin-messaging-telegram,1.0.0b46,Nicolae Lupei <nicolae.lupei@qodalis.com>,MIT,8984,Telegram bot provider for the Qodalis CLI messaging plugin (chat channel)
+2026-12-16T13:32:40Z,wagtail-headless-seo,0.1.0,Matter and Motion,MIT,112517,"SEO, GEO and AEO controls for headless Wagtail sites, delivered as ready-to-render JSON."
+2026-12-16T13:35:14Z,knowquarry,0.1.0,,MIT,37754,"Early local-first preview for transcript archives and cited study notes, with a mock runtime"
+2026-12-16T13:35:56Z,gtdb-to-ncbi-taxonomy,1.0.0,Florian Plaza Oñate <florian.plaza-onate@inrae.fr>,GPL-3.0-or-later,76587,"Translate GTDB-Tk classifications into the NCBI taxonomy, giving priority to type material, with NCBI taxids and submittable organism names."
+2026-12-16T13:35:57Z,crowsnest-scanner,0.3.1,Athul Iyju Jacob,MIT,84372,Safe-by-design web security hygiene scanner with verifiable evidence.
+2026-12-16T13:39:16Z,manifolddiff,0.1.0,Sashwat Sinha,Apache-2.0,130435,"Python / PyTorch / Triton intrinsic geometry git diff for neural checkpoints, LoRA adapters & quantized models (NeurIPS 2026 MSA)."
+2026-12-16T13:39:38Z,plurimath,0.1.0,,,34408483,"Native Plurimath formula parsing, writers and serialized evaluation, bound to the plurimath-rs engines through PyO3"
+2026-12-16T13:40:51Z,paysentry,0.1.1,PaySentry authors,MIT,32222,Spending guardrails and pre-payment risk checks for AI agents (x402-ready).
+2026-12-16T13:45:05Z,rotonyx-world,0.1.0,Rotonyx,Apache-2.0,110870,Python SDK of Rotonyx World: join a shared 3D world on real terrain as a participant
+2026-12-16T13:45:15Z,minrnn,0.0.1,Taha Shieenavaz <tahashieenavaz@gmail.com>,MIT,190689,A minimal implementation of MinGRU and MinLSTM.
+2026-12-16T13:45:55Z,pybee.contrib.zipapp,0.2.0,riag <riag@163.com>,,1620,提供封装函数方便制作 zipapp 格式文件
+2026-12-16T13:46:43Z,acp-continuity,0.2.0a1,,Apache-2.0,28234,Home-agent delegation and negotiation over A2A 1.0 HTTP+JSON
+2026-12-16T13:46:55Z,pybee.contrib.user,0.1.0,riag <riag@163.com>,,1531,
+2026-12-16T13:48:21Z,ciodcc,1.0.2,conductor,,351598,Shared library for Conductor's DCC submitters
+2026-12-16T13:48:23Z,toolgraph-sec,7.1.2,Tool-Graph Contributors,MIT,2191685,"Empirical, typed, multi-branch convergent static/dynamic reverse-engineering & threat-triage hypergraph planner"
+2026-12-16T13:48:27Z,greenlight-ci,2.3.0,JaviCKP,MIT,191116,"Zero-dependency CI bottleneck auditor, live GitHub Actions critical-path telemetry, static test-suite speed auditor, and Rule #2 test integrity gate."
+2026-12-16T13:48:51Z,s3-refcheck,0.1.0,,,96290,Audit S3 objects against existing SQLAlchemy columns and clean up unreferenced files.
+2026-12-16T13:50:09Z,hopcheck,0.1.0,,Apache-2.0,22653,"Graph-native regression testing for GraphRAG: citation validity, multi-hop path coverage, entity resolution."
+2026-12-16T13:52:09Z,agent-reliability-core,0.3.0,,MIT,51234,"External memory, verification gates and tamper-evident history for AI coding agents"
+2026-12-16T13:53:49Z,circuitflow,1.0.1,John Wylie,MIT,1139516,A plain-Python workflow library and ready-made AI harness automation platform.
+2026-12-16T13:54:08Z,wavector,1.0.0,WaZixwx,AGPL-3.0-only,187381,A precise local vector retrieval tool: layered memory and multi-project semantic code index
+2026-12-16T13:54:26Z,veritype,0.1.0,,,2796,Server-side client for the Veritype extraction API
+2026-12-16T13:54:37Z,audiocodex,0.1.0,Sony Computer Science Laboratories Paris <music@csl.sony.fr>,CC-BY-NC-4.0,56256,Streaming audio autoencoder for 44.1/48 kHz stereo audio
+2026-12-16T13:55:16Z,estrellio-credential-ops,0.1.0,,,40189,Local task-scoped account and secret management with optional KDBX support
+2026-12-16T13:55:53Z,pymecari,0.1.0,,Apache-2.0,14910490,"Unofficial Python bindings for Google Mecari (Japanese reading, pronunciation and pitch accent analyzer). Not an official Google product."
+2026-12-16T13:57:00Z,kural-mcp,0.1.0,,Apache-2.0,1185365,"Fast, offline-first stdio MCP server for Thirukkural with theme tags and Tamil/English commentaries."
+2026-12-16T13:58:10Z,zacess-charts,0.1.0,,Apache-2.0,564926,Check and improve Matplotlib charts for low vision
+2026-12-16T14:00:40Z,gitairlock,0.0.1,,"MIT License Copyright (c) 2026 Alex Permission is hereby granted, free of charge, to any person obt…",190630,Git credential proxy: lets sandboxed agents use plain Git without holding upstream credentials.
+2026-12-16T14:00:50Z,dunnock,2.0.0,Polhem Labs AB,Apache-2.0,3470069,"Deterministic nesting of flat parts on sheets, for laser, plasma and waterjet cutting"
+2026-12-16T14:05:36Z,ssir-qoc,1.0.1.post1,,BSD-3-Clause,104864,Support-selective interaction-resolved quantum optimal control
+2026-12-16T14:05:49Z,pqdisco,0.1.0,,Apache-2.0,525773,"Post-quantum cryptography discovery, CBOM, and CNSA 2.0 readiness scoring"
+2026-12-16T14:08:41Z,jaer,0.1.0,,,72059537,Headless jAER with a private Java runtime for Apple Silicon
+2026-12-16T14:09:05Z,contextdocket,0.1.0,,MIT,207396,"Local project evidence, protected paths and reviewed AI handoffs"
+2026-12-16T14:09:48Z,tt-finetune-runtime-payload-007,0.3.1,,,48592322,TT-Finetune training on Tenstorrent Blackhole
+2026-12-16T14:12:47Z,searxngr,0.10.0,scross01,MIT,270141,SearXNG from the terminal
+2026-12-16T14:15:23Z,ectolink-releaselineage,0.1.0rc1,,Apache-2.0,20239,Local dependency graph and impact reports
+2026-12-16T14:15:34Z,ectolink-sqliteguard,0.1.0rc1,,Apache-2.0,19485,Verified local SQLite snapshots and restore
+2026-12-16T14:15:39Z,ectolink-researchrunner,0.1.0rc1,,Apache-2.0,21221,Recoverable local job receipts
+2026-12-16T14:16:32Z,aosat,0.1.0,Markus Feldt,MIT,44845130,Adaptive Optics Simulation Analysis Tool
+2026-12-16T14:17:52Z,bouncer-ai,0.1.1,Salma Elmasry,Apache-2.0,1585855,"Route each task to the cheapest capable AI agent, then make a different agent check the work."
+2026-12-16T14:20:25Z,walle-cli,0.1.0,,,7035,A flow-field wallpaper generator script
+2026-12-16T14:20:35Z,django-autocomplete-filter-list,0.1.0,catalunha,MIT,14449,"Autocomplete list filter for Django admin, compatible with Django 6.x"
+2026-12-16T14:21:11Z,pytest-powercut,0.1.0,byabasaija,MIT,19359,"Crashes your code at every step in tests, and proves nothing is lost or done twice"
