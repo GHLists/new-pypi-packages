@@ -1,34 +1,27 @@
 {
   "list": {
-    "count": 33,
-    "from": "2026-12-16T11:18:52.3154Z",
-    "path": "data/new-packages-2026-12-16T12-19-25-478639Z.csv",
-    "to": "2026-12-16T12:19:25.478639Z"
+    "count": 44,
+    "from": "2026-12-16T12:19:25.478639Z",
+    "path": "data/new-packages-2026-12-16T13-18-52-341944Z.csv",
+    "to": "2026-12-16T13:18:52.341944Z"
   },
   "pending": [
     {
-      "attempts": 4,
-      "created_at": "2026-12-16T08:32:50Z",
-      "package": "astral-sh",
-      "since": "2026-12-16T08:20:43.191434Z",
-      "version": null
+      "attempts": 1,
+      "created_at": "2026-12-16T12:30:36Z",
+      "package": "sylvaccess",
+      "since": "2026-12-16T12:19:25.478639Z",
+      "version": "0.0.5"
     },
     {
-      "attempts": 4,
-      "created_at": "2026-12-16T08:32:03Z",
-      "package": "auto-mas-autologon-tool",
-      "since": "2026-12-16T08:20:43.191434Z",
-      "version": "0.3.0"
-    },
-    {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-16T10:30:55Z",
       "package": "wasmos-client",
       "since": "2026-12-16T10:22:09.096076Z",
       "version": null
     }
   ],
-  "serial": 45209432,
+  "serial": 45211982,
   "source_truncated": false,
-  "window": "2026-12-16T12:19:25.478639Z"
+  "window": "2026-12-16T13:18:52.341944Z"
 }

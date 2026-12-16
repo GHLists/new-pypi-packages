@@ -1,0 +1,45 @@
+created_at,package,version,author,license,size,summary
+2026-12-16T12:19:31Z,firstbad,0.1.0,,MIT,86991,"Find which release of a Python package broke something, which release fixed it, and whether the latest is still broken."
+2026-12-16T12:19:36Z,ckanext-marinerg,0.10.1,Irish Centre for High End Computing <james.grogan@ichec.ie>,AGPL-3.0-or-later,2597721,"CKAN extension for the MARINERG-i data catalogue: marine metadata schema, Zenodo prefill, facility/equipment picker, and DCAT-AP export."
+2026-12-16T12:22:15Z,rebayes,0.2.5.post1,Lennert De Smet,Apache-2.0,267116,"Probabilistic inference over formal systems, built on PyTorch"
+2026-12-16T12:22:25Z,OpenSeesPpy,0.1.7,Payeh-app <OpenSeesHouse@gmail.com>,MIT,6074978,OpenSeesPpy — High-level Python wrapper and object-oriented FE/structural modeling interface for OpenSeesP
+2026-12-16T12:27:50Z,vqa-engine-mcp,0.2.0,,MIT,24134,"MCP server exposing Govi Testing Engine's safe, curated workflow as tools for an AI assistant"
+2026-12-16T12:28:42Z,solarian-tapnext,0.1.0,Raul Garreta <raul@solarian.dev>,Apache-2.0,81277,"Any-point tracking for Solarian, served by TAPNext++"
+2026-12-16T12:28:43Z,solarian-sam2,0.1.0,Raul Garreta <raul@solarian.dev>,Apache-2.0,77294,"Click-to-track bounding boxes for Solarian observations, served by SAM 2"
+2026-12-16T12:33:40Z,acps-figure-evaluator,1.0.0,ACPs Figure Evaluator Lab <team@acps-figure-evaluator.dev>,MIT,147372,"ACPs multi-agent workbench for historical figure evaluation: a Context Agent reconstructs an era's contradictions, institutions and dominant values; a Multi-Perspective Agent scores the figure from r…"
+2026-12-16T12:34:21Z,git-evolve,0.1.0,Roberto Moura <roberto@ffmoura.com>,"MIT License Copyright (c) 2026 Roberto Moura Permission is hereby granted, free of charge, to any p…",31774,"Rebase a DAG of descendant commits and local branches onto a new base, like Mercurial's hg evolve."
+2026-12-16T12:34:57Z,acps-territory-mapper,1.0.0,ACPs Territory Mapper Lab <team@acps-territory-mapper.dev>,MIT,59532,"ACPs/AIP v2 multi-agent atlas for historical territory change: a Territory Agent fixes each dynasty's four bounds, capital and administrative tiers; a Toponym Agent maps historical places to modern c…"
+2026-12-16T12:37:46Z,vibewhl,0.1.0,apicalshark,GPL-3.0-or-later,9798383,Headless pure-Python agentic DAW and procedural SFX engine.
+2026-12-16T12:38:57Z,vencoder,0.0.1,jzrn_ <jazzruran@proton.me>,Unlicense,15536,A venetian (unicode) shellcode generation library
+2026-12-16T12:39:56Z,pxpy-quantum,1.8.0,Nico Piatkowski <nico.piatkowski@iais.fraunhofer.de>,Copyright (c) 2026 Fraunhofer-Gesellschaft / Fraunhofer IAIS. Required Notice: Copyright (c) 2026 F…,40811,"Quantum computing with pxpy models: MAP as QUBO, models as quantum circuits, circuit amplitudes by inference"
+2026-12-16T12:40:36Z,ectolink-schemascout,0.1.0rc1,,Apache-2.0,20709,Offline sampled CSV schema snapshots and drift reports
+2026-12-16T12:40:57Z,fairwarn,0.0.1,Wayne Karlo San Diego,AGPL-3.0-or-later,56853,Passive external exposure checks for web domains.
+2026-12-16T12:46:05Z,mapmap,0.1.0a24,cdeHealth-Team,LGPL-3.0-only,960755,Maps the XPath-selected parts of test files to what a mapping converted by MaLaC-HD makes of them
+2026-12-16T12:46:51Z,brazilcrime,0.1.0,"Giovanni Vargette <g216978@dac.unicamp.br>, Igor Laltuf <igorlaltuf@gmail.com>, Marcelo Justus <mju…",MIT,464618,Accesses Brazilian public security data from SINESP VDE since 2015
+2026-12-16T12:47:14Z,odoo-addon-sale-order-line-final-price-delivery,18.0.1.0.0.2,"Tecnativa,Odoo Community Association (OCA)",AGPL-3,22938,Manage the final price for delivery lines
+2026-12-16T12:47:17Z,elcano-analogues,0.0.1,Karl Löwenmark,PolyForm-Noncommercial-1.0.0,8744,"ELCANO: climate analogues over EURO-CORDEX, HCLIM and CMIP6 simulations (version 1.0 is in preparation)"
+2026-12-16T12:48:25Z,tiendabiz-mcp,0.1.0,,MIT,21349,"Servidor MCP de TiendaBIZ: tienda de prueba con datos ficticios (buscar, carrito y checkout sin cobro)."
+2026-12-16T12:48:57Z,krafka,0.36.0,hupe1980,MIT OR Apache-2.0,36654448,"Async Apache Kafka client for Python, written in Rust: asyncio producer, transactions, KIP-848 consumer groups, admin and a fake broker. No librdkafka."
+2026-12-16T12:50:21Z,segsmith,0.1.1,The segsmith authors,MIT,214590,"Label photos locally with text prompts: SAM 3 masks, OneFormer cross-check, COCO/YOLO/Label Studio exports."
+2026-12-16T12:50:32Z,hubwise,0.1.0,hubwise contributors,Apache-2.0,99767,"A typed, fast, object-oriented Python SDK for HubSpot's date-versioned APIs. Unofficial."
+2026-12-16T12:50:41Z,cloudana,0.1.0,Cloudana,Apache-2.0,40750,"Official Python client for the Cloudana API: deploy and manage sites, containers, endpoints and jobs on the Cloudana network"
+2026-12-16T12:50:57Z,raum,0.0.0,,MIT OR Apache-2.0,12397,Robust Algorithms for Understanding and Modelling of 3D space
+2026-12-16T12:53:34Z,code-is-magic-lazy-mcp,0.1.0,,MIT,32858,Start stdio MCP servers only when a client first uses them
+2026-12-16T12:53:57Z,instcancel,0.1.2,Axolyz,MIT,129107,Cancel a matching instrumental from a stereo mix with sub-sample alignment and adaptive filtering.
+2026-12-16T12:55:41Z,beatapi-claude-opus-5-6,0.1.0,BeatAPI <eric@beatapi.io>,MIT,14973,"Claude Opus 5.6 API Python starter & Day-1 probe via BeatAPI — live claude-opus-5-5 (65% off), GET /v1/models probe & $0.07/1M Prompt Caching."
+2026-12-16T12:55:46Z,langgraph-countersign,1.0.0,Jan Tursky <jan.tursky@gmail.com>,MIT,48685,"Human-in-the-loop approvals for LangGraph agents: guard risky tools, let a person edit, approve or reject, keep an audit trail."
+2026-12-16T12:57:04Z,pycrograph,0.3.0,"Etienne Boulter, Chloé C. Féral",GPL-3.0-only,1511938,"Non-destructive, provenance-tracked figure builder for fluorescence microscopy images (GPLv3)."
+2026-12-16T12:57:17Z,xtr-gotenberg,7.11.0,Xterr,MIT,606527,"PDFs and screenshots made by a Gotenberg 9 server from HTML, URLs, Markdown and office documents, and every PDF operation it runs, through fluent builders with configured defaults, streamed results a…"
+2026-12-16T12:57:38Z,django-script-runner,0.1.0,Chris Stefano,MIT,15370,A small Django management command that runs any Python script in the context of your project.
+2026-12-16T12:57:41Z,xtr-jinja,7.11.0,Xterr,MIT,245686,"Templates rendered through one shared async Jinja environment: a template folder per bundle the application can override, extensions, lint and debug commands, a compiled template cache and a profiler…"
+2026-12-16T13:01:56Z,deltarag,0.3.7,,Apache-2.0,15458127,DeltaRAG — LLM-Free Incremental Multimodal RAG Engine with Bi-Temporal Version Isolation & TOC Tree Navigation
+2026-12-16T13:03:56Z,wormation-plugin-sdk,0.1.0,,MIT,16757,Wormation Python WASM guest bindings and WIT contract
+2026-12-16T13:05:56Z,popstrata,0.1.1,,GPL-3.0-or-later,3787114,Bayesian inference of population structure and admixture from multilocus genotypes
+2026-12-16T13:06:14Z,pytest-zacess,0.1.0,,Apache-2.0,12889,Check an open Playwright page for low vision barriers in pytest
+2026-12-16T13:07:14Z,vigillint,1.1.0,Nikhil Bharti,MIT,123871,"Zero-server-cost AI Slopsquatting, Supply-Chain Risk, and License Policy Screening CLI & GitHub Action."
+2026-12-16T13:07:33Z,breakaway,0.1.0,Anubhav Goyal,MIT AND Apache-2.0,585032,"An MLX inference engine for Qwen4-35B-A3B on Apple Silicon, with an Anthropic Messages API server"
+2026-12-16T13:09:24Z,anarci-pyhmmer,1.4.0,"James Dunbar, Charlotte Deane, David Prihoda",BSD-3-Clause,2075390,"ANARCI (Antibody Numbering and Antigen Receptor ClassIfication) running on pyhmmer - no HMMER binaries needed, IMGT HMMs included"
+2026-12-16T13:09:35Z,botrbac,0.3.0,,MIT,2390998,"Access control for AI agents: roles for coding agents on your computer, and an MCP server that opens only the Google Drive, Notion and OneDrive items you allow"
+2026-12-16T13:09:41Z,saved-sync,0.2.0,,MIT,323423,Turn saved Instagram and YouTube videos into a local knowledge graph and reviewable agent skills.
+2026-12-16T13:09:47Z,skill-drawer,0.1.0,,MIT,339162,"Local, bounded skill discovery and progressive disclosure for coding agents"
+2026-12-16T13:18:05Z,strokepack-sfi,0.1.2,,Apache-2.0,74222,"Private word search that works offline and forgives spelling mistakes. Builds, opens and searches encrypted word indexes (SFI v3)"
