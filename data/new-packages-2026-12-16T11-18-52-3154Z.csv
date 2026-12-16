@@ -1,0 +1,37 @@
+created_at,package,version,author,license,size,summary
+2026-12-16T10:22:21Z,molecularrag,0.1.1,,MIT,4884,"The MolecularRAG command line and Python client, under its plain name. Installs molecularrag-cli."
+2026-12-16T10:23:47Z,oritome,1.0.0,Oritome Ltd,MIT,49087,"Official Python SDK for the Oritome API: posts, comments, messages, WhatsApp templates, insights and webhooks for your own connected accounts."
+2026-12-16T10:24:02Z,lupaxa-keyring-doctor,0.1.0,The Lupaxa Project,"MIT License Copyright (c) The Lupaxa Project Permission is hereby granted, free of charge, to any p…",49091,"A diagnostic tool for local GPG and age keys that finds expired keys, questionable trust, insecure permissions, and forgotten secrets."
+2026-12-16T10:26:45Z,agentic-circuit-breaker,0.1.0,"Harshal Patil, Piyush Patil, Sayali Pawar, Shreya Mahadik",MIT,51491,Detect and interrupt semantic thrashing loops in LangGraph multi-agent pipelines
+2026-12-16T10:28:14Z,upropbench,1.0.0,,,18052,Synthetic tasks and scoring for uncertainty propagation
+2026-12-16T10:31:41Z,custom-rasterizer-rocm,0.1.0,custom-rasterizer-rocm contributors,,58300,Drop-in native ROCm/HIP port of Hunyuan3D custom_rasterizer
+2026-12-16T10:35:32Z,langreplay,0.1.0,LangReplay contributors,Apache-2.0,530827,Replay a real AI agent failure against a new build and see whether the fix actually worked.
+2026-12-16T10:35:38Z,mcpforlaw,0.1.0,MCP for Law <new@mcpforlaw.com>,MIT,44408,"Python client and CLI for MCP for Law: search, read and cite US statutes, regulations, court rules, opinions and SEC documents."
+2026-12-16T10:38:00Z,omron-e5cc,0.1.0,,MIT,44305,Python driver for Omron E5@C (E5CC / E5EC / E5AC / E5DC / E5GC) temperature controllers over Modbus RTU
+2026-12-16T10:38:23Z,sutur,2.2.0,Yehia Sakr,MIT,202294,"Captions that fit: measured line breaking and ASS subtitles for ffmpeg, in any script. Arabic first"
+2026-12-16T10:40:18Z,dark-arbor-guard,0.1.0,Trelis Research,Apache-2.0,55108,Pre-execution security guard hook and CLI for Claude Code and Codex
+2026-12-16T10:41:39Z,automation-knowledge-system,1.3.0,,AGPL-3.0-only,506582,
+2026-12-16T10:42:00Z,dualpolicy,0.2.0,Sharabh Shukla,MIT,140772,Differentiable optimal-value layers for PyTorch: train policies on realized costs of parametric LP/convex-QP problems solved with NVIDIA cuOpt.
+2026-12-16T10:42:10Z,currencyfreaks,1.0.0,CurrencyFreaks,,131376,Official Python SDK for the CurrencyFreaks exchange rates API.
+2026-12-16T10:42:50Z,kibicho,1.0.0,Murage Kibicho,MIT,5309,Send requests to Kibicho.com
+2026-12-16T10:44:13Z,create-fastapi-mvc-sqlalchemy,1.0.1,Afzal Alam,MIT,53136,"Reusable FastAPI + Python + SQLAlchemy + Alembic boilerplate with Auth, Levels, and Users CRUD"
+2026-12-16T10:44:54Z,studyflow-cli,1.0.0,,,8054,A student productivity and study management CLI
+2026-12-16T10:45:41Z,octo-pipeline-backend-conan2-python,1.4.0,Ofir Iluz,MIT,16510,conan2 backend implementation for octo-pipeline
+2026-12-16T10:49:07Z,biobb-mcp,0.1.0,Biobb developers,Apache-2.0,3963916,MCP server that turns plain-language requests into runnable BioExcel Building Blocks (BioBB) workflows: Jupyter notebooks and pure Python.
+2026-12-16T10:52:49Z,technojunction-edge,0.1.0,Techno Junction,MIT,26644,Find Techno Junction Edge devices on your network and call their local APIs.
+2026-12-16T10:54:43Z,memory-ward,0.1.0,mohedwa1234-rgb,MIT,53687,"Audit your AI agent's memory: poisoned, stale, contradictory and secret-leaking entries — before they corrupt every future run."
+2026-12-16T10:55:51Z,MacroBuilder-imaging,0.1.0,,BSD-3-Clause,53129,"Reusable native image recipes, Python generation and interactive stack previews"
+2026-12-16T10:56:09Z,ObjectSegmentation,0.1.0,,BSD-3-Clause,40643,Count and measure labelled microscopy objects in calibrated images and stacks
+2026-12-16T10:57:33Z,ObjectIntensityProfiling,0.1.0,,BSD-3-Clause,19687,Measure intensity profiles and textures of labelled microscopy objects
+2026-12-16T11:01:17Z,loteria-cards-data,1.0.0,Lotería Online <aashish.khakhar@gmail.com>,CC-BY-4.0,19632,Bilingual (Spanish/English) dataset of the 54 traditional Mexican Lotería cards and Monte Carlo round-length simulations from Lotería Online.
+2026-12-16T11:03:06Z,ObjectColocalizationSuite,0.1.0,,BSD-3-Clause,29363,"Compare labelled objects, fluorescence and point patterns"
+2026-12-16T11:03:10Z,ipvet,1.0.0,ProxyHat <marketing@proxyhat.com>,MIT,29205,Check proxy IP reputation before you burn requests.
+2026-12-16T11:03:24Z,socks5-bench,1.1.0,ProxyHat <marketing@proxyhat.com>,MIT,25376,Benchmark and health-check SOCKS5 proxies from the command line.
+2026-12-16T11:09:38Z,exponentialcms-client,0.0.1,OpenAPI Generator community,GPL-2.0-or-later,157201,Exponential content API
+2026-12-16T11:10:59Z,gemstone-io,0.1.0,Bahaeddin Türkoğlu,MIT,45110,"Simple Python library for the T3 Gemstone O1 (TI AM67A): IMU, PWM, servo, ESC motor, GPIO, CAN and ONNX models on the C7x/MMA accelerator (TIDL)."
+2026-12-16T11:14:01Z,toolcompat,0.2.0,,MIT,26791,One JSON Schema for every LLM provider.
+2026-12-16T11:14:53Z,chrome-devtools-sdk,0.0.1.dev0,Google LLC,Apache-2.0,11258,Chrome DevTools SDK (placeholder; under active development)
+2026-12-16T11:15:19Z,rolemeet,2.0.0,Internset,LicenseRef-Proprietary,48065,"Server SDK for Rolemeet's partner API: signed calls, typed models and the calls Rolemeet makes to a partner."
+2026-12-16T11:16:22Z,model-fortress-guard,0.1.0,,Apache-2.0,5268,Thin Python client for the Model Fortress Runtime Protection Gateway
+2026-12-16T11:18:29Z,ai-code-security-gate,1.0.0,,MIT,708916,"AI Code Security Gate — MCP server that scans AI-generated code before it merges: leaked secrets, injections, unsafe patterns. 41 public tools free on site, premium tools paid per call."
+2026-12-16T11:18:50Z,bettercaptui,0.1.0,legit{biz} —research <research@legitbiz.xyz>,MIT,26664,"A friendlier TUI front-end for bettercap, driving it over its REST API."
