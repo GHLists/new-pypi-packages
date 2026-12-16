@@ -1,0 +1,46 @@
+created_at,package,version,author,license,size,summary
+2026-12-16T20:20:14Z,knossos-algorithm,0.1.0,Vincenzo,MIT,651090,"Research platform for Linear A: explore 1,712 Bronze Age Cretan tablets, check totals, compare signs, goods and editions, and test hypotheses on real data, with certain data, calculations and hypothe…"
+2026-12-16T20:24:29Z,qubounds,0.1.0,Nina Jeliazkova,Apache-2.0,143211,Adaptive conformal prediction and exchangeability diagnostics for QSAR models
+2026-12-16T20:25:05Z,arrcpy-guiutil,0.0.0,OUARRC <engineers@arrc.ou.edu>,,2552,Security placeholder: name reserved by OUARRC (arrc.ou.edu) to protect its internal packages from dependency confusion. Contains no code.
+2026-12-16T20:28:10Z,aligned-sdk,0.0.2,Jordan Plows,,26278,Standalone model inference and adversarial red-teaming SDK for Aligned
+2026-12-16T20:28:16Z,housekey,0.0.2,Jordan Plows,Apache-2.0,21224,Gate actions proposed by AI agents
+2026-12-16T20:29:30Z,rafareyesarq-auditor,0.1.0.dev0,Rafael Reyes,MIT,52507,"Auditor de Dockerfiles en español: une hadolint, Trivy y pip-audit en un solo reporte con prioridades."
+2026-12-16T20:29:40Z,tigrbl-codec-base,0.4.0,,Apache-2.0,20139,Define stream transforms and stateful codec factories.
+2026-12-16T20:29:41Z,enlace_runner,0.0.2,Thor Whalen,MIT,41502,"A file-locked job queue, a token-checked HTTP door and a pull-based runner: work for machines that have no open port"
+2026-12-16T20:30:06Z,knowflake,0.2.2,legout,MIT,243736,Read and maintain source-grounded Markdown knowledge bundles
+2026-12-16T20:30:29Z,rulekeep,0.1.1,Nitin Lodha,MIT,174303,Does a shortened agent skill still keep the rule that decides the answer?
+2026-12-16T20:32:02Z,bill-mill,0.1.0,,Apache-2.0,65876,Provider-independent extraction and evidence review for English and Dutch invoices
+2026-12-16T20:33:04Z,nelma,0.0.0a0,Ilya Ivantsov,Apache-2.0,10498,Name reservation placeholder for nelma — no functionality
+2026-12-16T20:36:06Z,bookland,1.0.0,Hakan Ensari <hakanensari@gmail.com>,MIT,37374,"Immutable, offline ISBN-10 and ISBN-13 library"
+2026-12-16T20:38:56Z,specprism,0.5.1,,MIT,331156,"Know what changed in your API and code, why, and whether it may ship."
+2026-12-16T20:39:10Z,sigme360,1.0.0,,MIT,26919,"Official Python client for the Sigme360 API: events, messages, contacts, journeys, templates, webhooks, inbox and analytics."
+2026-12-16T20:39:50Z,taimen,0.0.0a0,Ilya Ivantsov,Apache-2.0,10404,Name reservation placeholder for taimen — no functionality
+2026-12-16T20:40:06Z,tigrbl-container-base,0.4.0,,Apache-2.0,20036,Define container capabilities and bounded stream entry handling.
+2026-12-16T20:41:43Z,webalert-sdk,1.0.0,Webalert <contact@web-alert.io>,MIT,56958,"Sends your app's errors to Webalert. One line to set up, no dependencies."
+2026-12-16T20:43:10Z,bilibili-mcp-pro,0.2.0a1,,Apache-2.0,211355,"Self-hosted Bilibili search, format inspection and media archiving over MCP stdio"
+2026-12-16T20:43:55Z,ibex-cli,0.1.0,,,20061,Run an application on a personal developer branch
+2026-12-16T20:45:29Z,lake-discover,0.2.0,,MIT,79627,Read-only dataset discovery for object storage and local files
+2026-12-16T20:51:29Z,versorc-moe,0.1.1,,Apache-2.0,3725314,Native PyO3 bindings for the VersorC MoE multi-tier Vulkan 1.3 inference engine.
+2026-12-16T20:55:26Z,trustchain-approval,0.1.0,Arkava Ltd,Apache-2.0,112668,Out-of-band human approval service for the Arkava TrustChain
+2026-12-16T20:55:44Z,arkava-trustchain-py,0.1.0,,Apache-2.0,91814,Arkava® Trust Chain Python SDK (reference)
+2026-12-16T20:56:00Z,senselib,0.0.1,The SenseLib Authors,Apache-2.0 AND MIT,418024,"Python library for standardizing heterogeneous sensor data from different instruments and manufacturers as Level-1 datasets in xarray and netCDF, with CF and ACDD metadata."
+2026-12-16T20:58:23Z,speccapture,0.1.0,SpecCapture,MIT,41739,"Python client for the SpecCapture API: structured data from 2D engineering drawings (title block, parts list, revisions, notes)."
+2026-12-16T21:00:25Z,monobank-parser,0.1.0,vlshe,MIT,46059,"Minimal Monobank account statement parser and CLI for PDF, XLS, and CSV"
+2026-12-16T21:01:37Z,flux-temporal,0.2.0,,Apache-2.0 OR MIT,67886,"Canonical Flux companion for the Temporal Python SDK: 64 MiB CAS defaults, zero-knowledge E2EE codec, and sub-microsecond Copy-on-Write workflow.fork(N), prune, and Best-of-N rollouts"
+2026-12-16T21:02:06Z,exponentialcms-cli,0.1.0,7x (se7enx.com),MIT OR LGPL-2.1-or-later OR GPL-2.0-or-later,232856,"The content tree of an Exponential site as a shell: exp ls, cd, cat, find, grep, an interactive shell with live completion, and completion for bash, zsh and fish."
+2026-12-16T21:05:06Z,agentflick,0.0.1,,,1877,Security tools for AI agents
+2026-12-16T21:05:33Z,trustchain-evidence-pack,0.2.0,Arkava Ltd,Apache-2.0,153926,Deterministic evidence-pack writer and content-addressed archive primitives for the Arkava TrustChain
+2026-12-16T21:06:12Z,omri,0.1.0,Mike Mantush (Arkon Research),Apache-2.0,75511,"OMRI (Open LLM MRI) — Open-source five-level byte-level and causal mechanistic scanner for Transformers, MoE, Mamba/SSM, and RWKV-7."
+2026-12-16T21:06:14Z,open-llm-mri,0.1.0,Mike Mantush (Arkon Research),Apache-2.0,75678,OMRI (Open LLM MRI) — Compatibility package for omri five-level byte and causal neural scanner. Prefer: pip install omri.
+2026-12-16T21:06:21Z,tigrbl-buffer-fifo,0.4.0,,Apache-2.0,18404,Provide a bounded fifo buffer for stream delivery.
+2026-12-16T21:06:52Z,panasm,0.1.0,Robert Smallshire,MIT,97730,"A modern assembler for the National Semiconductor NS32000 family, in National's syntax"
+2026-12-16T21:07:40Z,repowise-grammars,0.1.0,,MIT,8266262,"Prebuilt COBOL, Apex, Perl, Tcl, SOQL and SOSL tree-sitter grammars for repowise, so nothing downloads at runtime."
+2026-12-16T21:08:59Z,throng-wasm,0.0.1,Evgeniy Blinov <zheni-b@yandex.ru>,,13633822,Run CPython WASI commands in Wasmtime sandboxes through throng
+2026-12-16T21:11:29Z,factai,0.1.0,Mirko Renzelli,Apache-2.0,693571,Privacy-oriented Knowledge Versioning System
+2026-12-16T21:12:14Z,testit-adapter-appium,5.2.10,Integration team,Apache-2.0,22717,Appium companion adapter for Test IT
+2026-12-16T21:14:21Z,deprecify,0.9.0,Deprecify Labs,Apache-2.0,996251,Deprecate your API without breaking your customers. Finds the APIs your code calls and the breaking changes coming for them.
+2026-12-16T21:15:58Z,astorie-client,0.9.0,,MIT,43479,Official Python client for the Astorie public API (/v1)
+2026-12-16T21:17:41Z,simnwb,0.1.0,Mrunmayee Wankhede,BSD-3-Clause,39554,"Export simulated neural data (spikes, voltages, synthetic calcium, ground-truth connectivity) to NWB"
+2026-12-16T21:17:42Z,dup-forkcast,0.4.2,DUP Labs,MIT,139946,See which architecture your codebase is becoming — scored design futures.
+2026-12-16T21:17:56Z,modbushub,0.1.0,Vyacheslav Mayorov,MIT,15218,TCP hub that exposes inbound Modbus RTU links to clients by unit ID
+2026-12-16T21:21:01Z,ddlorean,0.1.0b1,,Apache-2.0,312468,"Reconstruct PostgreSQL schemas from SQL or Alembic and export SQLAlchemy models, views, functions and triggers in one Python file"

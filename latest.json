@@ -1,20 +1,13 @@
 {
   "list": {
     "count": 45,
-    "from": "2026-12-16T19:21:15.618235Z",
-    "path": "data/new-packages-2026-12-16T20-18-46-5231Z.csv",
-    "to": "2026-12-16T20:18:46.5231Z"
+    "from": "2026-12-16T20:18:46.5231Z",
+    "path": "data/new-packages-2026-12-16T21-21-08-848966Z.csv",
+    "to": "2026-12-16T21:21:08.848966Z"
   },
   "pending": [
     {
-      "attempts": 4,
-      "created_at": "2026-12-16T17:00:21Z",
-      "package": "RemoteArenaGame",
-      "since": "2026-12-16T16:21:41.185664Z",
-      "version": null
-    },
-    {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-16T18:28:02Z",
       "package": "astro-agents-dir",
       "since": "2026-12-16T18:21:39.381842Z",
@@ -22,13 +15,27 @@
     },
     {
       "attempts": 1,
+      "created_at": "2026-12-16T20:49:48Z",
+      "package": "berthkit",
+      "since": "2026-12-16T20:18:46.5231Z",
+      "version": "0.1.0.dev0"
+    },
+    {
+      "attempts": 2,
       "created_at": "2026-12-16T19:25:02Z",
       "package": "manta-node-supervisor",
       "since": "2026-12-16T19:21:15.618235Z",
       "version": null
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-16T21:20:31Z",
+      "package": "musubi-models",
+      "since": "2026-12-16T20:18:46.5231Z",
+      "version": null
     }
   ],
-  "serial": 45230666,
+  "serial": 45233462,
   "source_truncated": false,
-  "window": "2026-12-16T20:18:46.5231Z"
+  "window": "2026-12-16T21:21:08.848966Z"
 }
