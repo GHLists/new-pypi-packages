@@ -1,0 +1,52 @@
+created_at,package,version,author,license,size,summary
+2026-12-16T15:20:17Z,sorenai.graphiti-memory,0.5.0,"""Sorenai.dev"" <info@sorenai.dev>",Apache-2.0,540395,"Local-first long-term memory for AI agents: an MCP server on Graphiti temporal knowledge graphs, with Ollama by default and safe embedding-model migration"
+2026-12-16T15:22:07Z,jira-sync,0.6.0,jira-sync contributors,MIT,88485,Portable Jira Cloud synchronization for project backlogs
+2026-12-16T15:23:12Z,odoo-addon-section-wise-subtotal,17.0.1.0.0,Cybrosys Techno Solutions,AGPL-3,184308,Section wise subtotal in the order line
+2026-12-16T15:23:43Z,synthicu,0.1.0,,Apache-2.0 AND CC-BY-4.0,896895,"Synthetic ICU EHR: rule-based adult ICU stays served as of any time, with codified answers and boundary flags. Synthetic data. Clinically unreviewed."
+2026-12-16T15:25:02Z,serpens-updater,0.1.1,,,16925,Signed application updates for Serpens desktop applications
+2026-12-16T15:25:07Z,serpens-notifications,0.1.0,,,12635,Desktop notifications and activation for Serpens
+2026-12-16T15:25:11Z,serpens-cli,0.1.0,,,1843,Serpens desktop plugin for cli
+2026-12-16T15:25:12Z,pdf-text-search-mcp,0.1.0,,,6993,A local MCP server for reading and searching PDF text
+2026-12-16T15:25:16Z,indic-shift-rs,0.1.0,SajayR,Apache-2.0,27486541,Bit-exact Rust + PyO3 implementation of the Indic Shift tokenizer with offset mapping and stateful serving detokenizers
+2026-12-16T15:25:20Z,serpens-singleinstance,0.1.0,,,2021,Serpens desktop plugin for singleinstance
+2026-12-16T15:30:08Z,MmaDiff,1.2.2,,MIT,116049,Review Mathematica notebook changes in Git without Mathematica
+2026-12-16T15:32:52Z,integraledger-lcp-core,0.1.0,,Apache-2.0,65366,"The pure core of the Legal Context Protocol (LCP): assemble an Agentic Transaction Record (ATR), hash it to H, compare hashes, write and read H's forms, canonical JSON, base64, one exact JSON reader,…"
+2026-12-16T15:33:20Z,fairkit,0.0.1,Charlotte Laclau,MIT,2336,Name reserved: fairness auditing and mitigation for machine learning.
+2026-12-16T15:34:23Z,corra,1.0.0,Timefiber Co. Nigeria Limited,Apache-2.0,1055638,"Corra SDK for Python: clients for Corra Intelligence, Corra Data Warehouse and Corra DBaaS"
+2026-12-16T15:35:42Z,authz-aidlc-tools,0.1.0,Kevin Brockhoff,Apache-2.0,590784,"Author authorization policy once in Cedar, verify it formally, translate it to Lake Formation, AgentCore, Google Agent Gateway and Ory Keto."
+2026-12-16T15:36:54Z,kamal-py,0.1.0,Pierce Freeman,MIT,83097,Typed Docker deployments over SSH
+2026-12-16T15:37:57Z,te-map,0.0.1,Jan P Hummel <jph202@cam.ac.uk>,,2117,Placeholder for the upcoming te-map package.
+2026-12-16T15:38:32Z,undenia,0.1.0,The Undenia Authors,Apache-2.0,104553,Undenia SDK: emit declared agent events and verify Undenia evidence logs independently.
+2026-12-16T15:38:33Z,novelist,1.0.2,Mahamudul Hasan,Apache-2.0,402019,"Open-source AI novelist backend for long, consistent novels in English and Bangla."
+2026-12-16T15:38:48Z,runtimeconditions-vector-database,0.1.0,,,443460,"Use this extension when your workload keeps vectors in a vector database and searches them, for example to find the texts that are closest to a question in a RAG or agent workload."
+2026-12-16T15:40:27Z,python-connectivityclient,0.0.1,OVHcloud <opensource@ovh.net>,,2170,A short description of your package
+2026-12-16T15:40:34Z,brgliner,0.1.0,João Vitor Correa Oliveira,MIT,120843,"Detecção e anonimização de dados sensíveis da burocracia brasileira (CPF, CNPJ, RG, CNH…) com regex + GLiNER2."
+2026-12-16T15:42:50Z,reelforge-claude-code,3.0.0,Roger Pimentel,MIT,147324,"Code-only video editing for Claude Code Desktop on Windows: pause cuts, word-highlighted captions and FFmpeg renders driven by reviewable JSON."
+2026-12-16T15:43:48Z,pytest-log-html,0.1.0,,MIT,26068,An HTML report generator for pytest.
+2026-12-16T15:48:26Z,nebulixhq,0.0.1,Nebulix,,2004,Nebulix (coming soon). Placeholder that reserves the name.
+2026-12-16T15:48:29Z,nbx-mcp,0.0.1,Nebulix,,1982,Nebulix (coming soon). Placeholder that reserves the name.
+2026-12-16T15:48:32Z,nebulix-mcp,0.0.1,Nebulix,,2025,Nebulix (coming soon). Placeholder that reserves the name.
+2026-12-16T15:50:03Z,nemesis-harness,0.3.0,kopekijay11-hub <kopekijay11-hub@users.noreply.github.com>,MIT,90785,Nemesis — a red-team harness for AI agents. It finds out if your agent can be turned.
+2026-12-16T15:51:42Z,sudokleanse,0.1.1,"Enopia, Maglasang, Row, Sicat, Tagalongan",MIT,61288,an OOP Python library for cleaning pandas DataFrames like solving a Sudoku puzzle..
+2026-12-16T15:52:37Z,vercel-dict,0.1.1,,,39382,"A modal.Dict-like store on Vercel Blob + Runtime Cache, with a Reflex state manager"
+2026-12-16T15:52:47Z,physika,0.1.0,,(MIT OR Apache-2.0) AND GPL-3.0-or-later AND MIT AND Apache-2.0 AND BSD-3-Clause,4254741,Install Physika and bake Blender rigid bodies headlessly
+2026-12-16T15:53:02Z,cloudexify-autoblog,0.3.0,Cloudexify,MIT,115609,Cross-platform AI blog automation for local systems and GitHub Actions.
+2026-12-16T15:54:28Z,integraledger-lcp,0.10.0,,Apache-2.0,69546,"The rail units, protocol units and pairings of the Legal Context Protocol: for one rail or one outside protocol, the standard place for H, the SHA-256 of the Agentic Transaction Record, and the funct…"
+2026-12-16T15:55:18Z,ebrains-neuromorphic-platform,0.12.1,"Domenico Guarino, Eric Müller, Hartmut Schmidt, Onur Ates, Michael Schmuker",Apache-2.0,41313,Python client for the EBRAINS Neuromorphic Computing Platform
+2026-12-16T15:58:32Z,PyCosmoMF,0.1.0,Kerwann Tep,MIT,128760,Cosmological mass functions and excursion-set theory
+2026-12-16T15:58:46Z,dot-dot-dict,0.1.4,johnmedgar,GPL-3.0-only,30988,Class that functions like a dict with dot notation access
+2026-12-16T16:01:29Z,ACCESS-CI-django-sso-middleware,0.1.1,,,8683,Django middleware that keeps a local session in step with the ACCESS CI SSO cookie
+2026-12-16T16:05:10Z,lineage-scanner,0.2.0,"Mateusz Pierzchała, Entitix",MIT,613201,"Static data-source discovery and column-level data lineage for polyglot codebases (Python, SQL, JVM, JS/TS, Go, .NET, R, notebooks, configs, IaC)."
+2026-12-16T16:05:32Z,jupyterlab-bopp,0.1.0,Brian McFee,ISC,1634316,"JupyterLab extension, CLI viewer, and interactive Vega-Lite visualizer for Bounded Observation Payload Protocol (BOPP) annotations"
+2026-12-16T16:06:28Z,chicago-transit-cli,0.2.1,Victor Ayllón,MIT,256100,"CLI and MCP server that gives AI agents live and historical Chicago transit data: CTA 'L' trains, the Loop, buses, Metra, door-to-door rail routing, alerts, Divvy and ridership."
+2026-12-16T16:07:56Z,langchain-deepchart,0.1.0,"""Cambridge Visual Intelligence Labs (CVIL)"" <developers@cvil.ai>",MIT,22002,"Official LangChain integration for DeepChart by CVIL — extract calibrated numeric series, CSV, and Markdown tables from chart images and PDFs."
+2026-12-16T16:08:05Z,llama-index-readers-deepchart,0.1.0,"""Cambridge Visual Intelligence Labs (CVIL)"" <developers@cvil.ai>",MIT,10785,"Official LlamaIndex reader for DeepChart by CVIL — load calibrated numeric series, CSV, and Markdown tables from chart images and PDFs."
+2026-12-16T16:08:17Z,llama-index-tools-deepchart,0.1.0,"""Cambridge Visual Intelligence Labs (CVIL)"" <developers@cvil.ai>",MIT,7603,Official LlamaIndex agent tool spec for DeepChart by CVIL — extract calibrated chart data and PDF chart tables in agent workflows.
+2026-12-16T16:10:21Z,lupaxa-term-quest,0.1.0,The Lupaxa Project,"MIT License Copyright (c) The Lupaxa Project Permission is hereby granted, free of charge, to any p…",74981,Offline interactive fiction engine for declarative text adventures.
+2026-12-16T16:11:23Z,django-task-calendar,0.1.12.6,,GPL-3.0-or-later,300852,Reusable task diaries for Django applications
+2026-12-16T16:13:42Z,agentbouncer-sdk,1.1.0,AgentBouncer <support@agentbouncer.io>,MIT,88156,"Official Python SDK for protecting FastMCP/FastAPI MCP servers and signing AI agent requests (RFC 9421, OAuth 2.1, Agent Passports)"
+2026-12-16T16:14:41Z,primer-pxe,0.1.0,Peter Bašista <pbasista@gmail.com>,EUPL-1.2,195846,"Explicitly authorized network installation of Arch Linux, Debian, Fedora and NixOS on UEFI machines in an existing LAN."
+2026-12-16T16:15:19Z,hegemony-steps-glpi,0.70.0,,AGPL-3.0-or-later,110530,"GLPI step handlers and approval provider for Hegemony (changes, approvals)"
+2026-12-16T16:17:57Z,misp-opentaxii,1.1.0,EclecticIQ,BSD-3-Clause,285836,TAXII server implementation in Python maintained by the MISP Project
+2026-12-16T16:20:19Z,sectra-mcp,0.1.0,,MIT,1337975,"Local AI video studio: long videos and stories into captioned clips, as an MCP server"
+2026-12-16T16:20:55Z,fenek-met,0.1.0,FENEK Kit contributors,Apache-2.0,372176,Offline replay of public FENEK meteorology run artifacts
