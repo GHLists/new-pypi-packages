@@ -1,27 +1,27 @@
 {
   "list": {
-    "count": 66,
-    "from": "2026-12-16T16:21:41.185664Z",
-    "path": "data/new-packages-2026-12-16T17-18-42-648552Z.csv",
-    "to": "2026-12-16T17:18:42.648552Z"
+    "count": 63,
+    "from": "2026-12-16T17:18:42.648552Z",
+    "path": "data/new-packages-2026-12-16T18-21-39-381842Z.csv",
+    "to": "2026-12-16T18:21:39.381842Z"
   },
   "pending": [
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-16T17:00:21Z",
       "package": "RemoteArenaGame",
       "since": "2026-12-16T16:21:41.185664Z",
       "version": null
     },
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-16T15:21:54Z",
       "package": "pushmetrics",
       "since": "2026-12-16T15:19:07.518101Z",
       "version": null
     }
   ],
-  "serial": 45222684,
+  "serial": 45225506,
   "source_truncated": false,
-  "window": "2026-12-16T17:18:42.648552Z"
+  "window": "2026-12-16T18:21:39.381842Z"
 }

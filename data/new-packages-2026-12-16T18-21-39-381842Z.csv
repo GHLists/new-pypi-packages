@@ -1,0 +1,64 @@
+created_at,package,version,author,license,size,summary
+2026-12-16T17:19:48Z,prust,0.9.1,,,1622,
+2026-12-16T17:19:49Z,netbox-shodan,0.2.1,sieteunoseis <jeremy.worden@gmail.com>,Apache-2.0,68955,"NetBox plugin showing the internet's view of your public IPs: open ports, software and CVEs from Shodan InternetDB / Shodan API, with CVE detail from CVEDB"
+2026-12-16T17:19:50Z,zato-prust,0.9.1,,,1680,
+2026-12-16T17:20:02Z,belighi,0.0.1,Jacky <jacky@gmail.com>,MIT,88964224,package
+2026-12-16T17:22:08Z,paper-machete,0.5.0,Ian Davis,MIT,248087,"MCP server for searching, reading, and analyzing arXiv papers as LLM-readable markdown, with caching and citation tools"
+2026-12-16T17:24:19Z,riverbed,0.1.0,,,3688,Read lines lazily across chunk boundaries in UTF-8 or text streams
+2026-12-16T17:24:46Z,tiktok-transcript-mcp,0.1.0,TranscriptFetch <support@transcriptfetch.com>,MIT,22235,"TikTok transcript MCP server for Claude, Cursor and ChatGPT: TikTok video transcripts with timestamps, AI transcription when a video has no captions, TikTok search and profiles. Also YouTube and Inst…"
+2026-12-16T17:24:51Z,instagram-transcript-mcp,0.1.0,TranscriptFetch <support@transcriptfetch.com>,MIT,22228,"Instagram transcript MCP server for Claude, Cursor and ChatGPT: Instagram Reel and video transcripts with timestamps, AI transcription when a Reel has no captions, Instagram search and profiles. Also…"
+2026-12-16T17:24:53Z,youtube-transcripts-mcp,0.1.0,TranscriptFetch <support@transcriptfetch.com>,MIT,22547,"YouTube transcripts MCP server for Claude, Cursor and ChatGPT: transcripts of any YouTube video, channel or playlist with timestamps, AI transcription when captions are missing, YouTube search. Works…"
+2026-12-16T17:24:59Z,ezpw,2.0.0,Timo Eck,MIT,80243,Sichere deutsche Passphrasen und Passwörter im Terminal
+2026-12-16T17:25:59Z,domagi,0.1.0,Arun Isaac <arunisaac@systemreboot.net>,"GNU GENERAL PUBLIC LICENSE Version 3, 29 June 2007 Copyright (C) 2007 Free Software Foundation, Inc…",52490,DuckDB Optimized Dynamic Graph Implementation
+2026-12-16T17:26:30Z,commutatorx,0.0.1,Pavitra Kanetkar,MIT,16248,Symbolic quantum operator commutators with step-by-step derivations.
+2026-12-16T17:26:54Z,mcp-siu,0.27.0,Leroy H. Mason,MIT,200558,Deterministic SIU-style fraud verdicts for mcp-authscan reports
+2026-12-16T17:27:11Z,neon-functions,0.0.1,,Apache-2.0,9953,Placeholder package. Not yet ready for use.
+2026-12-16T17:27:18Z,tenderguard-cn,0.3.1,arcstanx-dot,MIT,145370,"Offline, deterministic linter for Chinese tender and bid documents. Detects potential rejection risks, cross-document inconsistencies, and placeholder leftovers—with traceable evidence for human revi…"
+2026-12-16T17:27:34Z,sphinx-inline-editor,0.1.0,Martín Gaitán,BSD-3-Clause,93226,Edit MyST pages and sections in a local Sphinx preview.
+2026-12-16T17:28:29Z,cffbanner,0.0.1,Alexander Puck Neuwirth <alexander@neuwirth-informatik.de>,MIT,15472,
+2026-12-16T17:29:28Z,dpra-market,0.1.0,,MIT,28779,"Write bots that trade on the DPRA stock market: a typed, dependency-free client for /api/v1."
+2026-12-16T17:29:45Z,jmapy-submission,1.0.0,Nathan Zilora,MIT,22553,JMAP Submission (RFC 8621) capability for the jmapy client
+2026-12-16T17:30:18Z,veneta-qpu-preflight,0.3.0,VENETA Inc.,Apache-2.0,187804,"Pre-flight checks before a QPU job: the plan against the reported calibration, a depth-one live probe of the couplers, and checks for jobs that wait in a long queue."
+2026-12-16T17:31:29Z,market-theory-engine,1.2.1,Momen Ahmed,"MIT License Copyright (c) 2026 Momen Ahmed Permission is hereby granted, free of charge, to any per…",5830214,"Discover and test readable programs that explain market data, with a strong probabilistic forecaster underneath."
+2026-12-16T17:35:29Z,dabam2d,2026.12.16,ESRF - The European Synchrotron,CECILL-2.1,110300,"Read, analyse, generate and catalogue two-dimensional metrology profiles for X-ray optics"
+2026-12-16T17:35:54Z,medparse,0.1.1,Rakesh Ramakrishna Pai,Apache-2.0,3781027,"Parse clinical documents into FHIR, tidy tables, and ML-ready ECG features. Local-first, synthetic-data friendly."
+2026-12-16T17:39:46Z,mqtools,0.8.0,Alessandro Mininno,GPL-3.0-or-later,2649092,Magnetic Quiver Tools
+2026-12-16T17:40:01Z,stolon-sandbox,0.1.1,,Apache-2.0,84987,"Every agent task on its own branch of real data, reviewed as a row and cell diff, approved as a merge."
+2026-12-16T17:41:38Z,ocotillo-reactive,0.2.0,,Apache-2.0,29264,"Reactive state, computed values, undo and flows for Ocotillo Scheme"
+2026-12-16T17:41:47Z,panbiota,0.1.0,Alexander Tarashansky <atarashansky@openevidence.com>,MIT,78823,PANBIOTA: Unified zero-tuning computational biology ecosystem and canonical AnnData/sequence workflow layer across 16 methods.
+2026-12-16T17:42:38Z,cve-hunt,0.3.0,legit{biz} —research <research@legitbiz.xyz>,MIT,970071,legitbiz[research] // vulnerability research workbench
+2026-12-16T17:44:27Z,cavo,0.1.0,,MIT,8594,"HTTP requests with retries, timeouts and exponential backoff"
+2026-12-16T17:44:30Z,kallo,0.1.0,,MIT,7096,Typed environment variable parsing and validation
+2026-12-16T17:46:31Z,pyage-utils,0.2.1,erikvw,,6320,Python helpers to encrypt and decrypt files with the age CLI
+2026-12-16T17:47:22Z,socialdog,0.1.0,,MIT,104264,"The Socialdog API for Python: schedule posts to every social network, answer comments and messages, run broadcasts and workflows."
+2026-12-16T17:47:44Z,solvra-cli,0.2.0,Haven Group,LicenseRef-Proprietary,93410,"Solvra Code: an AI coding agent in your terminal, by Haven Group"
+2026-12-16T17:49:33Z,lrdata-python,0.1.0,lrdata contributors <jeffliu.lucky@gmail.com>,MIT,190786,MuData-based data container for long-read single-cell transcriptomics
+2026-12-16T17:49:46Z,imm-pdb-tools,0.5.0,,Apache-2.0,4777424,"Consistent IMGT numbering and chain IDs for TCR-pMHC structures (TCR, MHC of any species, beta2m, peptide); pdb-tools-style command-line tools and a Python interface."
+2026-12-16T17:49:49Z,build123d-helpers,0.0.1,Dan Aukes <danaukes@danaukes.com>,GPL-3.0-only,2715,Adds convenience functions for plotting / viewing build123d output in an opinionated way for reuse
+2026-12-16T17:52:07Z,sclr-python,0.1.0,scLR contributors <jeffliu.lucky@gmail.com>,MIT,3362234,scverse-native Python framework for isoform and single-molecule analysis of long-read single-cell and spatial transcriptomics
+2026-12-16T17:52:29Z,maia-waterfall-nicegui,0.1.0,Ryan Volz <rvolz@mit.edu>,MIT OR Apache-2.0,1021414,
+2026-12-16T17:54:51Z,novel-review,0.0.1,,MIT,14072,"Finds novels matching chosen categories, judges quality with AI before downloading, and saves the good ones as EPUB"
+2026-12-16T17:55:10Z,arcann-training,2.0.0,"Rolf David, Emanuel Fernandes Dias Mancio, Mathilde Kretz, Miguel de la Puente, Axel Gomez, Olaia A…",BSD-3-Clause,329642,An automated enhanced sampling generation of training sets for chemically reactive machine learning interatomic potentials
+2026-12-16T17:55:49Z,django-sequenzy,1.0.0,,MIT,8745,Django email backend for Sequenzy transactional email
+2026-12-16T17:57:01Z,spacebio-satellite,0.5.1,jcleydsonsilva,MIT,246408,"Lend a little of your computer to SpaceBio: collect space-biology papers, compute vectors, entities and gene expression, and fetch public research data."
+2026-12-16T18:02:56Z,streambench-privacy,0.1.0,,,240239,Measure secret exposure and unnecessary masking on synthetic streams
+2026-12-16T18:03:04Z,dialstitch,0.1.0,Dialstitch <support@dialstitch.com>,MIT,36141,"Typed Python client for the Dialstitch API: calls, transcripts, texts, contacts, AI calls, webhooks and events"
+2026-12-16T18:03:41Z,ocrmypdf-nuqta,0.1.0,AbdoSol1iman,Apache-2.0,58027,OCRmyPDF engine plugin: Nuqta Arabic OCR with faithful tashkeel and word-level hOCR
+2026-12-16T18:03:58Z,mcfacts,0.4.1,"Saavik Ford, Harry Cook, Vera Delfavero, Richard O'Shaughnessy, Jake Postiglione, Kaila Nathaniel,…",,3826082,
+2026-12-16T18:04:00Z,lupaxa-contract-kit,0.1.0,The Lupaxa Project,"MIT License Copyright (c) The Lupaxa Project Permission is hereby granted, free of charge, to any p…",88690,"Declare, enforce, and analyse behavioural contracts for Python."
+2026-12-16T18:05:18Z,mcrisk,0.1.0,Jacopo Ghirri,MIT,1535209,"Fast Monte Carlo Value-at-Risk and Expected Shortfall, powered by Rust"
+2026-12-16T18:05:26Z,defiance-ai,0.1.3,,MIT,229189,Python bindings for the Defiance framework for agentic finance.
+2026-12-16T18:05:42Z,fird,0.1.0,Oscar Gustafsson <oscar.gustafsson@liu.se>,MIT,729886,Optimization-based FIR filter design
+2026-12-16T18:06:35Z,gb10-guard,0.1.0,anik jha,MIT,54682,"No-root guards for NVIDIA DGX Spark / GB10: stop a job before memory runs out, pause GPU jobs before a thermal shutdown."
+2026-12-16T18:07:12Z,tailorcut,0.1.0,Himesh,Apache-2.0,188437,"Move an app's frontier-LLM calls onto small specialist models on SIE, with evidence for every move."
+2026-12-16T18:08:34Z,ocotillo-reactive-qt,0.2.0,,Apache-2.0,56690,"Native Qt Widgets, reactive bindings and live reload for Ocotillo Scheme"
+2026-12-16T18:13:18Z,cea-formulas,1.0.0,Abdullah Al Shoyeb <info@mistculture.com>,MIT,9333,"MIT-licensed Controlled Environment Agriculture (CEA) psychrometric, photobiology, EC/PPM, and hydroponic stoichiometry equations."
+2026-12-16T18:14:58Z,aioelectricaromania,1.0.2,coffeerunhobby,MIT,32726,"Async client for Electrica România (myElectrica) accounts: invoices, payments, meter readings and self-readings."
+2026-12-16T18:14:59Z,aiodigiromania,1.0.2,coffeerunhobby,MIT,43904,"Async client for Digi (RCS & RDS) România customer accounts: invoices, services and connection history."
+2026-12-16T18:15:16Z,monetizednow,1.0.0,MonetizedNow <support@monetizednow.com>,MIT,14046,"YouTube and TikTok monetization calculators: check Partner Program and Creator Rewards eligibility, estimate earnings, engagement rate and watch hours."
+2026-12-16T18:17:38Z,pyblake3,0.3.1,ArmaChain Team,Proprietary - all rights reserved,2851,Name held by ArmaChain to prevent dependency confusion. Installs the official blake3 package; contains no code of its own.
+2026-12-16T18:18:34Z,armadex,0.0.1,ArmaChain Team,Proprietary - all rights reserved,2657,Name held by ArmaChain to prevent impersonation. The official Python SDK is the armachain package.
+2026-12-16T18:18:45Z,armadex-sdk,0.0.1,ArmaChain Team,Proprietary - all rights reserved,2729,Name held by ArmaChain to prevent impersonation. The official Python SDK is the armachain package.
+2026-12-16T18:18:58Z,armachain-sdk,0.0.1,ArmaChain Team,Proprietary - all rights reserved,2730,Name held by ArmaChain to prevent impersonation. The official Python SDK is the armachain package.
+2026-12-16T18:19:09Z,humax-sdk,0.1.0,,Apache-2.0,502436,Send traces to Humax OS and run evaluations from your code and your CI.
+2026-12-16T18:19:36Z,rust-edlib,0.9.0,,MIT,2266574,
