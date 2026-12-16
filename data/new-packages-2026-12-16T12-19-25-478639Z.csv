@@ -1,0 +1,34 @@
+created_at,package,version,author,license,size,summary
+2026-12-16T11:19:38Z,strands-e2b,0.1.0,e2b <hello@e2b.dev>,MIT,23174,"E2B sandboxes for Strands Agents: run an agent's shell, Python, and file tools in an isolated cloud sandbox."
+2026-12-16T11:21:36Z,generativeqc,0.1.0,,GPL-3.0-or-later,38384550,GenerativeQC: GPU-native batched quantum chemistry
+2026-12-16T11:22:31Z,parrot-protocol-py,0.1.0,Parrot Forest Contributors,AGPL-3.0-only,327487,"Parrot Wire 1.0 Python protocol stack, +datum S-expr codec, and Ray adapter"
+2026-12-16T11:23:05Z,govint,0.1.0,legit{biz} —research,MIT,187495,"Public-records OSINT: pivot across SEC, sanctions, contracts, FEC, LEI and FAA data"
+2026-12-16T11:26:49Z,myflow,0.1.0,Jaime Rojas,MIT,210968,"Run many pieces of work in parallel with Claude Code, one session per piece of work, in herdr"
+2026-12-16T11:28:37Z,tubeseek,0.1.0,MR.Shamika,MIT,125460,"Search YouTube without an API key — videos, channels, playlists, shorts, suggestions, related videos and more."
+2026-12-16T11:31:00Z,arbitre,0.0.0,,MIT,3487,"Placeholder for arbitre, the linter for GitHub Actions formerly called jactionlint"
+2026-12-16T11:31:36Z,pinterdown,0.1.5,HonoravelMacho <honoravelmacho@users.noreply.github.com>,MIT,17697,Baixe imagens e vídeos do Pinterest em máxima resolução direto pelo terminal.
+2026-12-16T11:33:25Z,entdecker,1.0.0,"Niklas Hölter <niklas.hoelter@uni-muenster.de>, Leon Schlosser <leon.schlosser@uni-muenster.de>, Fr…",MIT,673595,"Triplet energies, reorganization energies and Marcus barriers of triplet energy transfer from SMILES"
+2026-12-16T11:35:29Z,gsdmx,0.1.0,GSDMX <ky3bmu495@gmail.com>,MIT,23904,"Generate square GS1 DataMatrix symbols from raw data in pure Python, with PNG, SVG and packed bitmap output"
+2026-12-16T11:38:08Z,mysql-ldap-sync,0.1.0,Sinclert Perez,Apache-2.0,29616,Project to sync LDAP users / groups to MySQL
+2026-12-16T11:42:53Z,trendlyzer,0.6.1,,MIT,45103,Descriptive analytics and smoothing for regularly spaced time series
+2026-12-16T11:43:14Z,dataworkbook,0.1.13,,MIT,3642,Data Workbook: reactive Python workbooks with a browser IDE (the upcoming name of reaktiv-workbook)
+2026-12-16T11:43:52Z,whichref,0.1.1,Terry <terence.jones@charite.de>,MIT,170603,Compare sequencing reads against a set of references
+2026-12-16T11:56:43Z,openwatch-media,0.1.0a5,,,85498674,Local GStreamer VP9 capture for OpenWatch
+2026-12-16T11:57:23Z,shopee-dqa-agent,0.0.0,sc,BSD License,2422,A small example package
+2026-12-16T11:57:30Z,iotabot,0.1.0b0,,,277167,"Lightweight Python agent connecting language models to MCP servers, plugins, and channels."
+2026-12-16T11:57:39Z,chartwise,0.1.0,"Gevi P. Canoy, Aljean Mae T. Galarpe, Oshein P. Montimor, Adrian P. Sawanga, Nehemiah Timothy B. Vi…",MIT,144053,An object-oriented data visualization library built on pandas and matplotlib.
+2026-12-16T11:58:41Z,bitsend,1.0.0,Asinerum Conlang Project,MIT,27207,BTC-like and XRP Crypto Sending Tool
+2026-12-16T12:01:48Z,moli-ml,0.0.1,,MIT,365229,Metric Optimization LIbrary for classification
+2026-12-16T12:02:51Z,ectolink-datarecon,0.1.0rc1,,Apache-2.0,23657,Offline CSV partition count and exact fixed-scale sum reconciliation
+2026-12-16T12:03:40Z,torq-robotics-llm,0.0.1,,MIT,1924,Name reserved for: Torq LLM plugin. No functional release yet; do not depend on 0.0.x.
+2026-12-16T12:03:42Z,torq-robotics-mcap,0.0.1,,MIT,1952,Name reserved for: Torq MCAP recordings plugin. No functional release yet; do not depend on 0.0.x.
+2026-12-16T12:03:44Z,torq-robotics-server,0.0.1,,MIT,1933,Name reserved for: Torq server. No functional release yet; do not depend on 0.0.x.
+2026-12-16T12:03:46Z,torq-robotics-vlm,0.0.1,,MIT,1941,Name reserved for: Torq multimodal VLM plugin. No functional release yet; do not depend on 0.0.x.
+2026-12-16T12:04:25Z,pnad,1.0.0a1,Fábio Macêdo Mendes,MIT,468834,Microdata of the Brazilian PNAD household survey as pandas data frames.
+2026-12-16T12:04:45Z,kudio-fast,0.2.0,RL,MIT,1912761,"Compiled loops for kudio's speech enhancement, word error rates, min C_llr and pitch tracking"
+2026-12-16T12:10:00Z,tzshift-py,0.1.0,Zainal Nuzuli,MIT,26068,"Convert a date/time between time zones and explain the shift plainly: offset, day change, DST gap/fold warnings. Zero dependencies."
+2026-12-16T12:10:20Z,stoner-image,0.1.0,,,3772178,Measure thin-film area from microscope images and live camera captures.
+2026-12-16T12:10:29Z,vigilplane,0.1.0,VigilPlane Technologies <security@vigilplane.dev>,MIT,66092,Open-Core Runtime Security Firewall & Governance Control Plane for MCP and Enterprise AI Agents
+2026-12-16T12:11:10Z,qmemnet,3.0.0,Bui Phi Hung,Apache-2.0,1132829,"Universal Native Quantum Deep Learning, 64Q MPS, 336Q Optical Compiler, Quantum Algorithms & Multi-Domain Platform"
+2026-12-16T12:11:48Z,daricexchange,1.0.0,DaricExchange <support@daricexchange.com>,MIT,38500,Official DaricExchange (Daric Pay) SDK: typed merchant API client (sync and async) and webhook signature verification.
+2026-12-16T12:11:48Z,odoo-addon-website-sale-comparison-attribute-display-type,19.0.1.0.0.1,"Camptocamp, Odoo Community Association (OCA)",AGPL-3,198921,Show color and image attribute values as swatches in the product specifications and on the comparison page
