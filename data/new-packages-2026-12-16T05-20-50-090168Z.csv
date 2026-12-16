@@ -1,0 +1,28 @@
+created_at,package,version,author,license,size,summary
+2026-12-16T04:18:42Z,yoomly,0.1.0,iEasyBooks,Apache-2.0,46173238,Offline Arabizi to Arabic transliteration with ranked spelling suggestions
+2026-12-16T04:20:18Z,fission-python,0.1.0,Fission Systems,Apache-2.0,103231989,Official Python SDK and native bindings for the Fission binary analysis engine
+2026-12-16T04:20:24Z,openaudit-cli,1.0.0,,Apache-2.0,54169,"Local Python code checks, change review and audit evidence"
+2026-12-16T04:25:10Z,assayer-mcp,0.1.1,Võ Huy Hoàng,MIT,57672,"MCP server for running evals on prompts and functions, storing results, and comparing runs"
+2026-12-16T04:25:46Z,pyrisio,0.1.2,,,34230266,
+2026-12-16T04:26:03Z,ngram-dynamics,0.1.2,Zhiwen Hu,MIT,127073,Verified annual n-gram retrieval and temporal rank dynamics
+2026-12-16T04:26:16Z,pyscopedb,0.1.0,"ScopeDB, Inc.",Apache-2.0,71726,ScopeDB SDK for Python
+2026-12-16T04:29:18Z,physical-ai-sdk,0.1.113rc2,,Apache-2.0,1525457,"Control your robot from Python or the pai command line (Foxglove WebSocket protocol v1, JSON)"
+2026-12-16T04:31:41Z,ggtracks-python,0.2.0,jeffery liu <jeffliu.lucky@gmail.com>,MIT,210970,Grammar-of-graphics genomic tracks for the ggplot2-python ecosystem (Biobabel)
+2026-12-16T04:32:10Z,yune,0.1.0,Yune <support@yune.jp>,MIT,9953,"Open-source CLI & host bridge for running Claude Code, Codex, Gemini CLI, OpenCode & ACP agents from any browser or phone."
+2026-12-16T04:32:22Z,survdata,0.3.0,"Christian Marius Lillelund, Bram van den Heuvel",MIT AND GPL-2.0-or-later AND GPL-3.0-or-later AND CC-BY-4.0,20421800,Ready-to-use data sets for survival analysis.
+2026-12-16T04:43:06Z,awact,0.1.0,Aither World <dev@aitherium.com>,Apache-2.0,85865,"Out-of-band GitHub Actions runner substrate: boot-on-start watchdogs, deterministic wedge triage, off-box cloud LLM swarms, and fail-closed recovery."
+2026-12-16T04:44:22Z,restbehave-mcp,0.1.1,,MIT,75903,REST API testing and Behave BDD tools for MCP clients
+2026-12-16T04:45:05Z,qbuddy-jupyterlab,0.1.0,,Apache-2.0,48622,"QBuddy in JupyterLab: its findings marked in the cells, its cards, edits and jobs in a side panel"
+2026-12-16T04:45:17Z,ch-linyue-math,0.0.1,,MIT,6500,一个自制数学工具包
+2026-12-16T04:49:05Z,patchitright-mcp,0.3.0,loerei <sayusumat@gmail.com>,MIT,276818,AST-bounded safe search-and-replace and atomic multi-file edit MCP server
+2026-12-16T04:57:00Z,rolemule,3.0.1,,MIT,52559782,"RoleMule — self-hosted AI job application companion: five agents analyze a posting, score fit, research the company, and write your cover letter in ~30s. BYOK, MIT."
+2026-12-16T05:00:05Z,kh-phonemizer,0.1.0,Sethar TyKun,MIT,51390,"Khmer text to IPA sound symbols, rule-based, following Chuon Nath's dictionary"
+2026-12-16T05:01:11Z,utils4duc,0.1.0,,,7090,Utilities for inspecting DOCX examination tables.
+2026-12-16T05:02:34Z,sigo,0.3.1,,"MIT License Copyright (c) 2026 Sidhant Gope Permission is hereby granted, free of charge, to any pe…",26900,SIGO: modular local video production and technical validation
+2026-12-16T05:04:38Z,kanonic,0.0.1,,MIT OR Apache-2.0,1159,"Deterministic, verifiable inference for frontier AI models. Placeholder; see the repository."
+2026-12-16T05:04:52Z,langgraph-studio-oss,0.1.10,,MIT,1838009,"Unofficial, community-built Studio UI for local LangGraph Agent Servers, mounted at /studio. Not affiliated with LangChain, Inc."
+2026-12-16T05:05:05Z,mcp-confsync,0.3.0,,MIT,45636,"Keep MCP server configs in sync across AI coding tools (Claude Code, Codex, Antigravity/Gemini, Gemini CLI, Cursor, VS Code, Claude Desktop, Windsurf, Zed) from one master file"
+2026-12-16T05:06:26Z,roint,0.1.0,ROInt.network,Apache-2.0,35222,"Python SDK for the ROInt Open API: open sensor data, Merkle proofs on Peaq, datasets, sample sessions, rewards, and AI modules."
+2026-12-16T05:14:04Z,openscamdefense,0.4.0,OpenScamDefense Contributors,Apache-2.0,699810,"Local-first, explainable, privacy-preserving open-source scam and phishing defense engine."
+2026-12-16T05:14:06Z,openscamdefense-sdk,0.4.0,,Apache-2.0,7145,Official Python SDK for OpenScamDefense REST API and embedded local analysis.
+2026-12-16T05:17:24Z,prism-ledger,0.2.0,,MIT,58327,"Durable cost and audit ledger, and the integrated dashboard, for 100xprism and 100xprism-factory"

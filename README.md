@@ -8,42 +8,38 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 04:18 UTC
+## Latest list — 2026-12-16 05:20 UTC
 
-New packages created between 2026-12-16 03:20 UTC and 2026-12-16 04:18 UTC.
+New packages created between 2026-12-16 04:18 UTC and 2026-12-16 05:20 UTC.
 
-[Full CSV](data/new-packages-2026-12-16T04-18-44-505185Z.csv)
+[Full CSV](data/new-packages-2026-12-16T05-20-50-090168Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-12-16 03:21:31 | [mesh-eye-sdk](https://pypi.org/project/mesh-eye-sdk/) | 1.0.1 |  | 67.1 kB | 网眼（MeshEye）平台 Python SDK：类型安全、同步/异步、批量上报与失败降级 |
-| 2026-12-16 03:22:00 | [pypex-engine](https://pypi.org/project/pypex-engine/) | 0.5.0 | Eduardo Pimienta León | 889.2 kB | Motor 2D en Python sobre Pygame: Build worlds with Python. |
-| 2026-12-16 03:27:56 | [nc4rs](https://pypi.org/project/nc4rs/) | 0.1.0 | aiseed-dev | 5.9 MB | Read and write NetCDF-4 and classic files without C, with a netCDF4-like API (n… |
-| 2026-12-16 03:31:00 | [dgx-lab](https://pypi.org/project/dgx-lab/) | 0.3.0 | Shashikanth Dhanekula | 1.2 MB | Local benchmark, eval and fine-tuning lab for open LLMs: serve or connect model… |
-| 2026-12-16 03:34:14 | [invariant-kernel](https://pypi.org/project/invariant-kernel/) | 0.1.0a0 | Invariant Kernel contributors | 4.1 MB | Fast and bitwise-consistent kernels for LLM reinforcement learning, training, a… |
-| 2026-12-16 03:35:04 | [symfonic-cortex-sdk](https://pypi.org/project/symfonic-cortex-sdk/) | 1.2.0 | AmSiDev | 229.3 kB | Telemetry SDK for symfonic-cortex: the OpenTelemetry span exporter agents use t… |
-| 2026-12-16 03:36:16 | [termquorum](https://pypi.org/project/termquorum/) | 0.1.0 | Sunil Gentyala | 27.5 MB | One Terminal. Many Agents. Trusted Execution. Command line tools and daemon for… |
-| 2026-12-16 03:39:30 | [rnv4](https://pypi.org/project/rnv4/) | 0.1.0 | Ruskomponen | 62.6 kB | Pustaka Python untuk menggerakkan robot RNV4 lewat USB (serial): perintah yang… |
-| 2026-12-16 03:41:37 | [pianoear](https://pypi.org/project/pianoear/) | 26.12.15 | Alex Lev | 3.6 MB | WIP |
-| 2026-12-16 03:41:48 | [lynceus-warden](https://pypi.org/project/lynceus-warden/) | 1.6.0 | Kev Wilson <kev@gurutechnolog… | 7.7 MB | Personal RF security monitoring platform for Raspberry Pi. |
-| 2026-12-16 03:42:54 | [symfonic-cortex](https://pypi.org/project/symfonic-cortex/) | 2.2.0 | AmSiDev | 67.7 kB | Cortex library: store, evals, scoring, prompts and the mountable API. |
-| 2026-12-16 03:47:21 | [dr-research](https://pypi.org/project/dr-research/) | 0.3.0 | Abhishek Yadav GR <abhishek10… | 291.2 kB | Local deep-research engine driven by LM Studio, Ollama, or any OpenAI-compatibl… |
-| 2026-12-16 03:47:42 | [ultrafine-vec](https://pypi.org/project/ultrafine-vec/) | 0.2.5 | Mika Curylo | 5.7 MB | Certified INT16-reference exact top-k INT8 vector retrieval with integer interv… |
-| 2026-12-16 03:49:42 | [forge-codin](https://pypi.org/project/forge-codin/) | 0.0.1 | deepjoy.sur | 3.4 kB | Name-reservation placeholder - not the real package (no functionality) |
-| 2026-12-16 03:49:45 | [forge-codin-core](https://pypi.org/project/forge-codin-core/) | 0.0.1 | deepjoy.sur | 3.5 kB | Name-reservation placeholder - not the real package (no functionality) |
-| 2026-12-16 03:49:48 | [forge-codin-server](https://pypi.org/project/forge-codin-server/) | 0.0.1 | deepjoy.sur | 3.5 kB | Name-reservation placeholder - not the real package (no functionality) |
-| 2026-12-16 03:49:51 | [forge-codin-cli](https://pypi.org/project/forge-codin-cli/) | 0.0.1 | deepjoy.sur | 3.5 kB | Name-reservation placeholder - not the real package (no functionality) |
-| 2026-12-16 03:50:25 | [contextual-rag-cache](https://pypi.org/project/contextual-rag-cache/) | 0.1.0 | Saksham Agarwal <sakshamagarw… | 105.3 kB | A context-aware, multi-level caching system for Retrieval-Augmented Generation… |
-| 2026-12-16 03:54:16 | [noj-fastapi-controllers](https://pypi.org/project/noj-fastapi-controllers/) | 0.1.0 | marjon | 5.1 kB | Add your description here |
-| 2026-12-16 03:57:41 | [catalist](https://pypi.org/project/catalist/) | 0.1.0 | catalist contributors | 4.4 kB |  |
-| 2026-12-16 03:59:33 | [pytest-fail-on-skip](https://pypi.org/project/pytest-fail-on-skip/) | 2026.12.16 | Adam Dangoor <adamdangoor@gma… | 21.3 kB | Fail pytest on unexpected skips in selected paths. |
-| 2026-12-16 04:09:12 | [arc56-generated-paul-7d21b657](https://pypi.org/project/arc56-generated-paul-7d21b657/) | 1.2.2026072010 | Paul-Jonathan2005 | 20.4 kB | Generated ARC-56 Algorand smart-contract clients for Paul-Jonathan2005/BountyBo… |
-| 2026-12-16 04:09:41 | [motet-device](https://pypi.org/project/motet-device/) | 0.5.0 | Motet Contributors <matt@mote… | 72.1 kB | Motet device runtime: runs device tools' leaf calls for a tenant's device broke… |
-| 2026-12-16 04:09:51 | [rigbay](https://pypi.org/project/rigbay/) | 0.8.0 | Alexander Chavez | 292.4 kB | Conky-light, auto-generated multi-design Linux desktop HUD for GPUs, local LLMs… |
-| 2026-12-16 04:10:16 | [arc56-generated-pauld-b89a5c4c](https://pypi.org/project/arc56-generated-pauld-b89a5c4c/) | 1.2.2026072010 | pauldebanshu19 | 11.9 kB | Generated ARC-56 Algorand smart-contract clients for pauldebanshu19/Algobady. |
-| 2026-12-16 04:10:45 | [algovex](https://pypi.org/project/algovex/) | 0.1.0 |  | 24.4 kB | Economic releases, consensus, prediction-market odds, point-in-time macro data… |
-| 2026-12-16 04:10:47 | [stated-ai](https://pypi.org/project/stated-ai/) | 0.1.0 |  | 1.3 MB | Build point-in-time features from unstructured data in Python |
-| 2026-12-16 04:11:20 | [arc56-generated-pavan-b754e0eb](https://pypi.org/project/arc56-generated-pavan-b754e0eb/) | 1.2.2026072010 | Pavan-Hosatti | 14.2 kB | Generated ARC-56 Algorand smart-contract clients for Pavan-Hosatti/VeriChain. |
-| 2026-12-16 04:12:23 | [arc56-generated-pomgc-8061d69c](https://pypi.org/project/arc56-generated-pomgc-8061d69c/) | 1.2.2026072010 | pomgcardoso | 14.5 kB | Generated ARC-56 Algorand smart-contract clients for pomgcardoso/Algorand_Proje… |
-| 2026-12-16 04:12:27 | [finspect-linux](https://pypi.org/project/finspect-linux/) | 0.1.0 |  | 24.5 kB | Linux service inspection and information collector |
-| 2026-12-16 04:17:25 | [robopimp](https://pypi.org/project/robopimp/) | 0.0.1 | Kohlbern Jary | 6.3 kB | A manager that works for exactly one person, and it's her. Automate the middlem… |
+| 2026-12-16 04:18:42 | [yoomly](https://pypi.org/project/yoomly/) | 0.1.0 | iEasyBooks | 46.2 MB | Offline Arabizi to Arabic transliteration with ranked spelling suggestions |
+| 2026-12-16 04:20:18 | [fission-python](https://pypi.org/project/fission-python/) | 0.1.0 | Fission Systems | 103.2 MB | Official Python SDK and native bindings for the Fission binary analysis engine |
+| 2026-12-16 04:20:24 | [openaudit-cli](https://pypi.org/project/openaudit-cli/) | 1.0.0 |  | 54.2 kB | Local Python code checks, change review and audit evidence |
+| 2026-12-16 04:25:10 | [assayer-mcp](https://pypi.org/project/assayer-mcp/) | 0.1.1 | Võ Huy Hoàng | 57.7 kB | MCP server for running evals on prompts and functions, storing results, and com… |
+| 2026-12-16 04:25:46 | [pyrisio](https://pypi.org/project/pyrisio/) | 0.1.2 |  | 34.2 MB |  |
+| 2026-12-16 04:26:03 | [ngram-dynamics](https://pypi.org/project/ngram-dynamics/) | 0.1.2 | Zhiwen Hu | 127.1 kB | Verified annual n-gram retrieval and temporal rank dynamics |
+| 2026-12-16 04:26:16 | [pyscopedb](https://pypi.org/project/pyscopedb/) | 0.1.0 | ScopeDB, Inc. | 71.7 kB | ScopeDB SDK for Python |
+| 2026-12-16 04:29:18 | [physical-ai-sdk](https://pypi.org/project/physical-ai-sdk/) | 0.1.113rc2 |  | 1.5 MB | Control your robot from Python or the pai command line (Foxglove WebSocket prot… |
+| 2026-12-16 04:31:41 | [ggtracks-python](https://pypi.org/project/ggtracks-python/) | 0.2.0 | jeffery liu <jeffliu.lucky@gm… | 211.0 kB | Grammar-of-graphics genomic tracks for the ggplot2-python ecosystem (Biobabel) |
+| 2026-12-16 04:32:10 | [yune](https://pypi.org/project/yune/) | 0.1.0 | Yune <support@yune.jp> | 10.0 kB | Open-source CLI & host bridge for running Claude Code, Codex, Gemini CLI, OpenC… |
+| 2026-12-16 04:32:22 | [survdata](https://pypi.org/project/survdata/) | 0.3.0 | Christian Marius Lillelund, B… | 20.4 MB | Ready-to-use data sets for survival analysis. |
+| 2026-12-16 04:43:06 | [awact](https://pypi.org/project/awact/) | 0.1.0 | Aither World <dev@aitherium.c… | 85.9 kB | Out-of-band GitHub Actions runner substrate: boot-on-start watchdogs, determini… |
+| 2026-12-16 04:44:22 | [restbehave-mcp](https://pypi.org/project/restbehave-mcp/) | 0.1.1 |  | 75.9 kB | REST API testing and Behave BDD tools for MCP clients |
+| 2026-12-16 04:45:05 | [qbuddy-jupyterlab](https://pypi.org/project/qbuddy-jupyterlab/) | 0.1.0 |  | 48.6 kB | QBuddy in JupyterLab: its findings marked in the cells, its cards, edits and jo… |
+| 2026-12-16 04:45:17 | [ch-linyue-math](https://pypi.org/project/ch-linyue-math/) | 0.0.1 |  | 6.5 kB | 一个自制数学工具包 |
+| 2026-12-16 04:49:05 | [patchitright-mcp](https://pypi.org/project/patchitright-mcp/) | 0.3.0 | loerei <sayusumat@gmail.com> | 276.8 kB | AST-bounded safe search-and-replace and atomic multi-file edit MCP server |
+| 2026-12-16 04:57:00 | [rolemule](https://pypi.org/project/rolemule/) | 3.0.1 |  | 52.6 MB | RoleMule — self-hosted AI job application companion: five agents analyze a post… |
+| 2026-12-16 05:00:05 | [kh-phonemizer](https://pypi.org/project/kh-phonemizer/) | 0.1.0 | Sethar TyKun | 51.4 kB | Khmer text to IPA sound symbols, rule-based, following Chuon Nath's dictionary |
+| 2026-12-16 05:01:11 | [utils4duc](https://pypi.org/project/utils4duc/) | 0.1.0 |  | 7.1 kB | Utilities for inspecting DOCX examination tables. |
+| 2026-12-16 05:02:34 | [sigo](https://pypi.org/project/sigo/) | 0.3.1 |  | 26.9 kB | SIGO: modular local video production and technical validation |
+| 2026-12-16 05:04:38 | [kanonic](https://pypi.org/project/kanonic/) | 0.0.1 |  | 1.2 kB | Deterministic, verifiable inference for frontier AI models. Placeholder; see th… |
+| 2026-12-16 05:04:52 | [langgraph-studio-oss](https://pypi.org/project/langgraph-studio-oss/) | 0.1.10 |  | 1.8 MB | Unofficial, community-built Studio UI for local LangGraph Agent Servers, mounte… |
+| 2026-12-16 05:05:05 | [mcp-confsync](https://pypi.org/project/mcp-confsync/) | 0.3.0 |  | 45.6 kB | Keep MCP server configs in sync across AI coding tools (Claude Code, Codex, Ant… |
+| 2026-12-16 05:06:26 | [roint](https://pypi.org/project/roint/) | 0.1.0 | ROInt.network | 35.2 kB | Python SDK for the ROInt Open API: open sensor data, Merkle proofs on Peaq, dat… |
+| 2026-12-16 05:14:04 | [openscamdefense](https://pypi.org/project/openscamdefense/) | 0.4.0 | OpenScamDefense Contributors | 699.8 kB | Local-first, explainable, privacy-preserving open-source scam and phishing defe… |
+| 2026-12-16 05:14:06 | [openscamdefense-sdk](https://pypi.org/project/openscamdefense-sdk/) | 0.4.0 |  | 7.1 kB | Official Python SDK for OpenScamDefense REST API and embedded local analysis. |
+| 2026-12-16 05:17:24 | [prism-ledger](https://pypi.org/project/prism-ledger/) | 0.2.0 |  | 58.3 kB | Durable cost and audit ledger, and the integrated dashboard, for 100xprism and… |

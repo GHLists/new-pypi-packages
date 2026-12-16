@@ -1,27 +1,12 @@
 {
   "list": {
-    "count": 31,
-    "from": "2026-12-16T03:20:26.841884Z",
-    "path": "data/new-packages-2026-12-16T04-18-44-505185Z.csv",
-    "to": "2026-12-16T04:18:44.505185Z"
+    "count": 27,
+    "from": "2026-12-16T04:18:44.505185Z",
+    "path": "data/new-packages-2026-12-16T05-20-50-090168Z.csv",
+    "to": "2026-12-16T05:20:50.090168Z"
   },
-  "pending": [
-    {
-      "attempts": 4,
-      "created_at": "2026-12-16T00:55:23Z",
-      "package": "geolift",
-      "since": "2026-12-16T00:19:18.594174Z",
-      "version": "1.0.0"
-    },
-    {
-      "attempts": 1,
-      "created_at": "2026-12-16T04:18:42Z",
-      "package": "yoomly",
-      "since": "2026-12-16T03:20:26.841884Z",
-      "version": null
-    }
-  ],
-  "serial": 45190980,
+  "pending": [],
+  "serial": 45194116,
   "source_truncated": false,
-  "window": "2026-12-16T04:18:44.505185Z"
+  "window": "2026-12-16T05:20:50.090168Z"
 }
