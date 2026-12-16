@@ -1,0 +1,36 @@
+created_at,package,version,author,license,size,summary
+2026-12-16T21:20:31Z,musubi-models,0.0.1,,MIT,34288,"Python SDK and command-line tool for Musubi Detect, an image moderation API."
+2026-12-16T22:18:24Z,opentelemetry-instrumentation-genai-ollama,1.4b0,OpenTelemetry Authors <cncf-opentelemetry-contributors@lists.cncf.io>,Apache-2.0,81245,OpenTelemetry Ollama instrumentation
+2026-12-16T22:23:57Z,ec2box,0.0.1,alex <alexanderlazarev0@gmail.com>,,255595,Async EC2 sandboxes for running untrusted code
+2026-12-16T22:24:10Z,featherbi,0.10.0,,MIT,1002960,"Build portable, self-contained BI dashboards from DuckDB sources and a YAML config."
+2026-12-16T22:25:08Z,zensical-typst-diagrams,0.1.0,GaretJax,MIT,43094,Render Typst diagrams in Zensical
+2026-12-16T22:25:42Z,bethelmind-eudr-validator,1.0.0,Bethelmind Analytics <bethelmindrecruit@gmail.com>,MIT,3166,Local-first EU Deforestation Regulation (EUDR) GeoJSON polygon validator CLI & library. Supports satellite baseline & CBAM XML via BETHELMIND_API_KEY.
+2026-12-16T22:25:49Z,b2b-email-verifier,1.0.0,Bethelmind Analytics <bethelmindrecruit@gmail.com>,MIT,4848,Local-first B2B email syntax & disposable domain verifier CLI + Python library. Supports cloud SMTP RCPT TO & bulk CSV via BETHELMIND_API_KEY.
+2026-12-16T22:27:36Z,assayr-stats,0.2.0,Linda Oraegbunam,Apache-2.0,50671,"Estimators, a stratified sampler and an anytime-valid monitor for measuring harmful AI decision rates with valid confidence intervals."
+2026-12-16T22:28:00Z,agencovery,0.3.0,,Apache-2.0,551925,"Crash recovery for AI agent runs: effect log, generation fence, checkpoints with digests."
+2026-12-16T22:28:14Z,hf-autodownloader,1.0.1,avk-dwvd,"MIT License Copyright (c) 2026 avk-dwvd Permission is hereby granted, free of charge, to any person…",23529,Interactive CLI for choosing and downloading files from Hugging Face Hub repositories.
+2026-12-16T22:30:10Z,tigrbl-codec-av1,0.4.0,,Apache-2.0,17786,Encode and decode av1 streams with per-direction state.
+2026-12-16T22:37:33Z,parlens,0.0.1,,MIT,4663,"Hand off work from Claude to other AI agents over MCP, and watch every step. (Placeholder - first release coming soon.)"
+2026-12-16T22:39:34Z,yidl-resource-mgr,0.1.0a1,,,34244,Dependency-ordered context managers generated from Python field declarations
+2026-12-16T22:40:28Z,tigrbl-codec-base64,0.4.0,,Apache-2.0,18302,Encode and decode base64 streams with per-direction state.
+2026-12-16T22:40:49Z,darmiyan-seed,0.1.1,Abhishek Srivastava <bits.abhi@gmail.com>,MIT,17222,"Run any command under a seed that heals, remembers and reports. Errors as observations; never edits code."
+2026-12-16T22:42:28Z,bearskin,0.1.1,Christian Crüger Ahm,MIT,847601,Generate SOFiSTiK CADINP input files from Python
+2026-12-16T22:43:47Z,leakfree,0.0.1,Frank Zhang,MIT,1438,Reserved for https://github.com/cloudformer/leakfree
+2026-12-16T22:44:46Z,ai-recall,0.1.0,rbritta,MIT,187314,"One search over everything you keep - notes, docs, transcripts, logs, chats - by words and by meaning, with a source to cite for every hit. An MCP server, pluggable sources, and retrieval evals."
+2026-12-16T22:45:58Z,unwrap-circular,0.0.1,"Jake Graving, James Foster",Apache-2.0,268182,"Bayesian circular regression of animal headings: von Mises GLMs, multilevel GLMs and mixtures with Bambi and PyMC"
+2026-12-16T22:48:16Z,lockdown-browser-check,1.0.0,LDBypass Contributors,MIT,10838,Cross-platform pre-exam environment & compatibility checker for Respondus LockDown Browser 2.1.6.2 (macOS 14+ & Windows 10/11).
+2026-12-16T22:48:21Z,envenom-examples,4.0.1,Artur Ciesielski,GPL-3.0-or-later,21742,An elegant application configurator for the more civilized age - supplementary examples
+2026-12-16T22:51:42Z,engram-mind,0.9.0,beelito,MIT,266088,"Brain-style long-term memory for AI agents: strength and fading, linked recall, full history, optional meaning search, MCP server."
+2026-12-16T22:54:01Z,proxy-switcher,0.2.0,Sebastian Gonzalez R,Apache-2.0,47264,"Thread-safe rotating proxy pool for requests, with failure backoff and a concurrent proxy checker."
+2026-12-16T22:57:09Z,radar-x402,0.1.0,,,10443,"Zero-dependency Python client + CLI for Radar's 1,160+ pay-per-call x402 USDC APIs and MCP server (catalog, call, $5 Prepaid Pass)."
+2026-12-16T23:06:31Z,vallis-chem,0.1.0,Scott Johnson <scott@meridianmoon.llc>,MIT,9251545,Molecule I/O and molecule health checks on the OpenEye Toolkits
+2026-12-16T23:08:06Z,open-vision-ai,0.1.0,fliker-ops,Apache-2.0,291184,"A private, voice-locked, screen-aware personal AI assistant that writes code, runs tasks safely and makes proactive suggestions."
+2026-12-16T23:09:16Z,silicon-bench,1.0.0,,"GNU GENERAL PUBLIC LICENSE Version 3, 29 June 2007 Copyright (C) 2007 Free Software Foundation, Inc…",120522,"Local, bounded Apple Silicon benchmark and reporting suite"
+2026-12-16T23:09:41Z,nanofaust,0.1.0,Shakeeb Alireza <shakfu@users.noreply.github.com>,MIT,494663972,Minimal nanobind wrapper of the Faust LLVM backend (statically linked)
+2026-12-16T23:10:14Z,recursive-dense-retrieval,0.1.0,"Justus-Jonas Erker, Indraneil Paul, Nishchay Yadav, Nils Reimers, Goran Glavaš, Iryna Gurevych",Apache-2.0,140186,"Recursive Dense Retrieval (RDR): one instruction-conditioned encoder, recursive search (tree, beam, chain, breadth) and a global readout over all search states."
+2026-12-16T23:10:47Z,tigrbl-codec-flac,0.4.0,,Apache-2.0,17803,Encode and decode flac streams with per-direction state.
+2026-12-16T23:11:06Z,ai-crontab,0.2.0,Kui-Feng Lee <thinker.li@gmail.com>,MIT,155408,"Schedule AI agent tasks, with a pull-only notification inbox"
+2026-12-16T23:11:28Z,hydrostochastics,0.1.0,USACE Risk Management Center,0BSD,5337987,"Stochastic rainfall forcing for flood simulation: storm catalogs, storm transposition, precipitation frequency, and frequency-curve assembly."
+2026-12-16T23:13:28Z,litwit,0.2.0,Scribe <con_scribe@protonmail.com>,MIT,13097,"LitWit — The Literary Witness: timestamping notary for written work and seller manifests (proof of existence). $0.05 via x402, verification free."
+2026-12-16T23:18:21Z,snowgate,0.1.0,,Apache-2.0,169287,Catch expensive dbt changes before they merge: a Snowflake cost forecast on every pull request.
+2026-12-16T23:19:47Z,tobbyinbox,0.1.0,,MIT,114489,"A personal assistant for messages, follow-ups, and scheduled work"

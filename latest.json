@@ -1,48 +1,34 @@
 {
   "list": {
-    "count": 47,
-    "from": "2026-12-16T21:21:08.848966Z",
-    "path": "data/new-packages-2026-12-16T22-22-00-995561Z.csv",
-    "to": "2026-12-16T22:22:00.995561Z"
+    "count": 35,
+    "from": "2026-12-16T22:22:00.995561Z",
+    "path": "data/new-packages-2026-12-16T23-21-05-225597Z.csv",
+    "to": "2026-12-16T23:21:05.225597Z"
   },
   "pending": [
     {
-      "attempts": 4,
-      "created_at": "2026-12-16T18:28:02Z",
-      "package": "astro-agents-dir",
-      "since": "2026-12-16T18:21:39.381842Z",
-      "version": null
-    },
-    {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-16T20:49:48Z",
       "package": "berthkit",
       "since": "2026-12-16T20:18:46.5231Z",
       "version": "0.1.0.dev0"
     },
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-16T19:25:02Z",
       "package": "manta-node-supervisor",
       "since": "2026-12-16T19:21:15.618235Z",
       "version": null
     },
     {
-      "attempts": 2,
-      "created_at": "2026-12-16T21:20:31Z",
-      "package": "musubi-models",
-      "since": "2026-12-16T20:18:46.5231Z",
-      "version": null
-    },
-    {
       "attempts": 1,
-      "created_at": "2026-12-16T22:18:24Z",
-      "package": "opentelemetry-instrumentation-genai-ollama",
-      "since": "2026-12-16T21:21:08.848966Z",
+      "created_at": "2026-12-16T23:12:11Z",
+      "package": "tixclipublisher",
+      "since": "2026-12-16T22:22:00.995561Z",
       "version": null
     }
   ],
-  "serial": 45235862,
+  "serial": 45238048,
   "source_truncated": false,
-  "window": "2026-12-16T22:22:00.995561Z"
+  "window": "2026-12-16T23:21:05.225597Z"
 }
