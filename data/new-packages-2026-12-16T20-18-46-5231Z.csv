@@ -1,0 +1,46 @@
+created_at,package,version,author,license,size,summary
+2026-12-16T19:21:44Z,mdtpdb-client,0.4.1,,Apache-2.0,21411,Lightweight Python client for the MDTPDB Arrow Flight API
+2026-12-16T19:24:59Z,tensorfactory,0.1.0,,MIT,55354,"Set up TensorFactory in your coding tools (uvx tensorfactory), and a small client for its API"
+2026-12-16T19:25:08Z,wmo-codes,0.0.0,C Bunney <4267911+crbunney@users.noreply.github.com>,,1789,Coming soon
+2026-12-16T19:26:57Z,giga-cli,0.6.4,,,126236,Giga CLI — консольный AI-агент на базе GigaChat (Sber)
+2026-12-16T19:27:24Z,tesselterm,3.0.0,,,30958945,Native C++20 terminal core with an optional PySide6 widget (tesselterm[qt])
+2026-12-16T19:27:30Z,rjl-runs,0.1.0a1,RJL Solutions LLC,Apache-2.0,53608,Client and CLI for governed runs on the RJL Context Engine run API v1
+2026-12-16T19:27:46Z,chrysty,0.1.0,chrysty <support@chrysty.dev>,MIT,438706,"Connect a robot, camera or sensor to its app in chrysty"
+2026-12-16T19:27:53Z,yoovee,0.0.0,C Bunney,,2138,Coming soon
+2026-12-16T19:29:09Z,jmapy-stalwart,1.3.0,Nathan Zilora,MIT,612435,Stalwart management API (urn:stalwart:jmap) capability for the jmapy client
+2026-12-16T19:29:27Z,memory-engine-core,0.1.0a1,Lycagon,MIT,30061,A modular SQLite and FTS5 knowledge memory and retrieval engine for AI applications.
+2026-12-16T19:30:34Z,ww3-gpu,0.3.0,,MIT,515514,Python runner for prebuilt WAVEWATCH III GPU programs
+2026-12-16T19:31:54Z,airflow-provider-rjl,0.1.0a1,RJL Solutions LLC,Apache-2.0,32129,Apache Airflow provider for governed runs on the RJL Context Engine
+2026-12-16T19:31:55Z,salah-cli,0.1.0,Khalid J Alamoudi,MIT,31995,"Offline prayer times CLI - accurate astronomical calculation, no internet required"
+2026-12-16T19:32:52Z,accesskit-health,0.3.0,Do Hyung Kim <dhkim.van@gmail.com>,MIT,71893,"Open-source healthcare-access analytics: provider ratios, travel burden, shortage scoring, care gaps, calibrated risk models, fairness evaluation."
+2026-12-16T19:33:06Z,aquagem-modbus,0.1.0,Ringo De Smet,Apache-2.0,24000,A typed Modbus device model for inverter pool pumps from Aquagem
+2026-12-16T19:34:21Z,p3dswshi,1.0.0b1,Kennedy Richard <kennedy@kennedyrichard.com>,Unlicense,1373179,Edit/visualize GLSL code/shaders in Panda3D via custom widgets (GUIFT interface)
+2026-12-16T19:34:46Z,mutation-time,0.0.2,Quality-time team,Apache-2.0,69418,Make each unittest test prove that it guards the code it claims to guard
+2026-12-16T19:34:48Z,cachetools-set,0.1.0,Librellium <hello@librellium.dev>,MIT,11748,Set-like collections powered by cachetools
+2026-12-16T19:35:00Z,clonaar-memory,0.1.0,,Apache-2.0,63279,"A typed client for the Clonaar Memory server: save memories, approve people and ask about them."
+2026-12-16T19:35:56Z,streamlit-linked-sliders,0.1.0,,MIT,145704,"A Streamlit custom component for linked sliders that always sum to a fixed total, rescaling live while dragging."
+2026-12-16T19:36:44Z,elah-python,0.1.9,ELAH Security,MIT,127169,"ELAH on a Python website: serve the gate under your own address and apply your AI agent rules (Flask, Django, FastAPI, any WSGI or ASGI app)."
+2026-12-16T19:38:58Z,Products.SiteReport,1.0.1,Hugo Ramos,ZPL-2.1,194046,"Zope product: reports on any website, in the ZMI and inside your own site: network, location, servers, encryption, mail, security and sharing, with a rating and advice on each line. Visitors can chec…"
+2026-12-16T19:39:58Z,dictate-anywhere,0.1.0,Cristian Lazo Quispe,MIT,196584,"Voice input for everything on your Mac: hold Control, speak, and local Whisper types at your cursor. For coding agents (Claude Code, Cursor, Codex), vibe coding, notes and studying."
+2026-12-16T19:40:46Z,mollusk,0.1.0,"Mollusk, Inc.",MIT,81106,Official Python client and CLI for Mollusk Geocoder: US addresses to points and back.
+2026-12-16T19:45:50Z,pilotchute,0.1.0,Biblow,MIT,7662,Reject stale and duplicate results from parallel workers with one-use tickets.
+2026-12-16T19:45:56Z,decionis-openai-agents,0.1.0,Decionis <sdk@decionis.ai>,MIT,21952,Decide OpenAI Agents SDK tool calls with Decionis before they execute.
+2026-12-16T19:50:06Z,botyfb,0.1.1,remodv,MIT,29975,Build a Telegram bot with folders and a few lines of code.
+2026-12-16T19:50:13Z,typesec,1.0.0,typesec contributors,MIT OR Apache-2.0,1445455,"Type-level security for AI agents: policy-gated tool calls for OpenAI, Anthropic, LangChain, Pydantic AI, and MCP"
+2026-12-16T19:53:28Z,ornitorank,0.2.0,OrnitoRank <hello@ornitorank.me>,MIT,274478,"Open-source Lighthouse, Deterministic Fix Compiler & Self-Driving Growth Agent for AI Search (GEO) and SEO."
+2026-12-16T19:54:24Z,drf-testgen,0.1.0,Abiyu,MIT,41172,Generate ready-to-run pytest suites from drf-spectacular OpenAPI schemas.
+2026-12-16T19:55:21Z,collective.imageeditor,2.0.0a1,Simples Consultoria,GPL-2.0-only,102791,"Plone backend for plone-image-editor: layered image designs, editor settings and background removal."
+2026-12-16T19:56:13Z,farm-forecast,0.3.0,Hassan Al Ouatiq <alh@dr.com>,LicenseRef-FARM-NonCommercial,37888,FARM: Frequency-Adaptive Recursive Mixture for multi-scale time-series forecasting
+2026-12-16T19:57:41Z,tigrbl-buffer-base,0.4.0,,Apache-2.0,18006,Define immutable buffer capabilities and cursor coordinates.
+2026-12-16T19:57:44Z,zaer,0.1.0,Zaer <support@zaer.ai>,MIT,512668,Zaer's API for Python: test a website with Zaer-simulated visitors and read the report.
+2026-12-16T19:58:45Z,trustchain-identity,0.1.0,Arkava Ltd,Apache-2.0,11819,Human DID and key binding for the Arkava TrustChain
+2026-12-16T20:02:03Z,pigeons-py,0.1.0,Pigeons <hello@pigeons.dev>,MIT,26497,Python SDK for Pigeons email infrastructure
+2026-12-16T20:07:57Z,A-Fistful-of-Finesses,2026.12.16.1956,,,5504545,Contract Bridge game
+2026-12-16T20:09:11Z,splin,0.1.0,coderaiser,MIT,112969,"Code transformer for Python, ported from putout"
+2026-12-16T20:10:19Z,arkitekt-labware,1.0.0,jhnnsrs <jhnnsrs@gmail.com>,MIT,4761,"Labware standards as arkitekt fits (SBS microplates), kept out of the spec"
+2026-12-16T20:11:30Z,bayesq,0.3.0,Yamac Eren Ay,MIT,140115,Query Bayesian networks the way you write them: P(X | e).
+2026-12-16T20:11:53Z,nmrawr,0.0.1.dev0,Lisa M Tuttle,GPL-3.0-or-later,679405,NMR peak-list comparison (CSP and assignment-free CSD) and peak tracking through spectral series
+2026-12-16T20:15:10Z,hermesview,0.1.0,Benevant Mathew <benevantmathewv@gmail.com>,,25722,"A local, read-only viewer for Hermes Agent conversations"
+2026-12-16T20:15:29Z,modal-isolates,0.1.0,,,41066,CLI and SDK for Modal Python Isolates
+2026-12-16T20:16:03Z,vtkdawn-binaries,20260923.214225rc3,VTK developers,BSD-3-Clause AND Apache-2.0 AND MIT AND NCSA,2659723,"Dawn's WebGPU implementation as a shared library, packaged for VTK"
+2026-12-16T20:16:45Z,rms3,0.1.0a1,Masen Furer KF7HVM <kf7hvm@0x26.net>,MIT,100595,"Winlink RMS gateway and B2F post office over AX.25 connected mode (ax253, kiss3)."
