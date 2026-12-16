@@ -1,0 +1,40 @@
+created_at,package,version,author,license,size,summary
+2026-12-16T09:18:50Z,pyfront-web,0.1.0a1,,Apache-2.0,1340255,"Python-native full-stack frontend application framework executing client UI logic in browser WebAssembly (Pyodide) with native DOM, 2D Canvas/SVG, and 3D graphics."
+2026-12-16T09:19:04Z,pydantic-ai-redis-memory,0.2.1,,MIT,16191,Async Redis memory store for Pydantic AI Harness
+2026-12-16T09:27:26Z,tree-sitter-sql-polyglot-dialect-databricks,0.0.1,,MIT,1182,Name reservation. Internal component of tree-sitter-sql-polyglot; do not install.
+2026-12-16T09:27:56Z,tree-sitter-sql-polyglot-dialect-db2,0.0.1,,MIT,1172,Name reservation. Internal component of tree-sitter-sql-polyglot; do not install.
+2026-12-16T09:28:25Z,tree-sitter-sql-polyglot-dialect-duckdb,0.0.1,,MIT,1201,Name reservation. Internal component of tree-sitter-sql-polyglot; do not install.
+2026-12-16T09:28:55Z,tree-sitter-sql-polyglot-dialect-flink,0.0.1,,MIT,1185,Name reservation. Internal component of tree-sitter-sql-polyglot; do not install.
+2026-12-16T09:30:19Z,tapify,0.1.2,coderaiser,MIT,79576,"TAP-compatible test runner for Python, ported from supertape"
+2026-12-16T09:31:04Z,magnetictb,0.2.0,,,18285490,Python interface to the MagneticTB Rust core
+2026-12-16T09:34:12Z,tcrl_cookbook,0.1.0,Tcrl authors <tcrl@tencent.com>,Apache-2.0,5011781,Implementations of post-training algorithms using the TCRL SDK
+2026-12-16T09:37:21Z,gradientcore,1.0.1,,,9884,"Readable scikit-learn reference workflows for regression and classification, printed from the command line or Python."
+2026-12-16T09:37:46Z,AutoMas-BetterMas,0.3.0,Ruinaqaq,MIT,278627,更好的MAS：Windows 自动登录插件，支持账户配置、账户检测、状态查看与独立工具
+2026-12-16T09:39:50Z,usezend,0.1.0,"Zend, kcnewman",MIT,36157,"Python client for the Zend messaging platform: SMS, WhatsApp, email and voice"
+2026-12-16T09:41:15Z,yuanji-driftguard,0.0.1,,MIT,4106,yuanji-driftguard: intent-drift guard component of the yuanji agent stack (developer preview stub).
+2026-12-16T09:43:37Z,gridfm-datakit-distr,2.3.0,Vicomtech,Apache-2.0,3374900,Power-flow and OPF datasets for three-phase unbalanced distribution networks.
+2026-12-16T09:48:26Z,maisonnatm-openapi-python,0.1.4,Maxence Maisonnat,MIT,179567569,OpenAPI to Python code generator. Production-grade SDKs and Pydantic models.
+2026-12-16T09:48:33Z,perception-ahoy-contracts,0.0.0,,,2646,Reserved name: this placeholder holds no code and is not for public use.
+2026-12-16T09:49:25Z,bitroot-ai,0.1.0b22.post1,,MIT,28085995,"BitRoot Engineering Intelligence Core — persistent, shared understanding of software projects for humans and AI agents."
+2026-12-16T09:52:12Z,agent-session-handoff,0.1.0,Shipvet Labs,MIT,77432,Zero-dependency Python 3.10+ offline Claude Code & OpenAI Codex session-to-HANDOFF.md and cross-agent memory compiler.
+2026-12-16T09:52:15Z,baiducloud-python-sdk-mongodb,0.0.1,Baidu Cloud SDK,Apache License 2.0,188500,Baidu Cloud mongodbApi SDK Library for Python
+2026-12-16T09:55:00Z,phitskit,0.9.0,Rio Agustian Gilang Fernando,MIT,334315,"Python toolkit coupled with PHITS: load and visualise the ICRP adult reference phantoms (ICRP 145 MRCP, ICRP 110 voxel) and ORNL stylised phantoms with matplotlib."
+2026-12-16T09:57:49Z,epub-to-audiobook,0.14.1,,MIT,476603,Convert EPUB books to chapter audio or M4B audiobooks with a CLI and optional WebUI
+2026-12-16T09:59:35Z,capo-startups,0.1.0,,,134767,"Typed, async Python SDK for AWS Startups."
+2026-12-16T10:00:35Z,capo-partnercentral-analytics,0.1.0,,,191965,"Typed, async Python SDK for AWS Partnercentral Analytics."
+2026-12-16T10:03:44Z,eops-server,2026.12.16,Johan Schnor,# PolyForm Shield License 1.0.0 <https://polyformproject.org/licenses/shield/1.0.0> ## Acceptance I…,1150257,"Energy-Optimized Production Scheduling: moves production orders to the cheapest and greenest hours, with hourly day-ahead prices and CO₂ for every EU price zone. Free to use."
+2026-12-16T10:03:49Z,vangle,0.4.0,Vincent D. Warmerdam,MIT,169008,"Explorable explanations in notebooks: vangle Markdown as an anywidget, whose page variables are Python attributes"
+2026-12-16T10:06:01Z,tasmee,0.4.5,,"Unlicense (code); CC BY-SA 4.0 (model, MODEL_LICENSE.md)",82695251,"Hear a Quran recitation and mark its mistakes word by word, offline: the Tasmee engine from Python"
+2026-12-16T10:07:13Z,vbot-kuakua,1.0.1,VBot <vexify@yeah.net>,MIT,14743,夸夸机 CLI —— 一句随机夸夸，5 种玩法，由 VBot 广东靓仔出品 🐮
+2026-12-16T10:08:43Z,unit-conversions,0.2.0,Mark Timmings,,225906,Units conversion package
+2026-12-16T10:09:31Z,imazing,1.0.1,Meet Vyas,MIT,83612,"A unified computer-vision toolkit: transforms, filters, detection, OCR, drawing, analysis, and video streaming behind one consistent, chainable API."
+2026-12-16T10:10:39Z,hostbound,0.1.0,,MIT OR Apache-2.0,37354766,"Run untrusted WebAssembly with hard limits on fuel, time and memory. Python bindings for the hostbound Rust crate."
+2026-12-16T10:16:07Z,game-automation-framework,0.1.0,,AGPL-3.0-only,829813,
+2026-12-16T10:16:08Z,pline-verdict,0.1.0,Grepsr,MIT,51880,"Judge whether a scraped HTTP response is usable page content or a block, challenge, empty body, or unrendered JavaScript shell."
+2026-12-16T10:17:26Z,hires-window-screenshot,0.1.0,Joost de Folter <folterj@gmail.com>,MIT,24115,"Save the whole napari window, its panels included, at a higher resolution than the screen's"
+2026-12-16T10:17:54Z,tfmanager,26.0.1,The NiPreps developers,Apache-2.0,1228390,TemplateFlow Manager eases the process of contributing to the Archive
+2026-12-16T10:18:23Z,graphify-fast,0.9.130,,Apache-2.0,6164303,"AI coding assistant skill (Claude Code, CodeBuddy, Codex, OpenCode, Kilo Code, Cursor, Gemini CLI, Aider, OpenClaw, Factory Droid, Trae, Hermes, Kiro, Pi, Devin CLI, Google Antigravity) - turn any fo…"
+2026-12-16T10:18:47Z,rotation-matrix-3d,0.1.0,GGN_2015,MIT,12993,"A small, dependency-free Python library for composing 3D identity, translation, rotation, and rigid transforms. Rotations are represented by quaternions."
+2026-12-16T10:19:07Z,flet-office,0.1.0a1,Yasuhiro Niji,AGPL-3.0-or-later,68450,"Documents and spreadsheets as Flet controls, drawn exactly as they print by the officework engine"
+2026-12-16T10:20:12Z,pixivink,3.14.0,upbit,Unlicense,44793,"Unofficial Python client for the Pixiv App API to search illustrations, browse novels and download images."
+2026-12-16T10:21:30Z,metascience,0.1.0,Pablo Sánchez-Núñez,MIT,21442,"Metascience indicators (open access, research integrity) from open scholarly data sources such as OpenAlex."

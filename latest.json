@@ -1,34 +1,27 @@
 {
   "list": {
-    "count": 41,
-    "from": "2026-12-16T08:20:43.191434Z",
-    "path": "data/new-packages-2026-12-16T09-18-53-992862Z.csv",
-    "to": "2026-12-16T09:18:53.992862Z"
+    "count": 39,
+    "from": "2026-12-16T09:18:53.992862Z",
+    "path": "data/new-packages-2026-12-16T10-22-09-096076Z.csv",
+    "to": "2026-12-16T10:22:09.096076Z"
   },
   "pending": [
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-16T08:32:50Z",
       "package": "astral-sh",
       "since": "2026-12-16T08:20:43.191434Z",
       "version": null
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-16T08:32:03Z",
       "package": "auto-mas-autologon-tool",
       "since": "2026-12-16T08:20:43.191434Z",
       "version": "0.3.0"
-    },
-    {
-      "attempts": 1,
-      "created_at": "2026-12-16T09:18:50Z",
-      "package": "pyfront-web",
-      "since": "2026-12-16T08:20:43.191434Z",
-      "version": null
     }
   ],
-  "serial": 45202416,
+  "serial": 45204653,
   "source_truncated": false,
-  "window": "2026-12-16T09:18:53.992862Z"
+  "window": "2026-12-16T10:22:09.096076Z"
 }
