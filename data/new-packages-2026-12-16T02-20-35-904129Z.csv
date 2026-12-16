@@ -1,0 +1,27 @@
+created_at,package,version,author,license,size,summary
+2026-12-16T00:50:07Z,pmmlruntime,0.1.1,Pablo Olivares <pablolivares1502@gmail.com>,Apache-2.0,9182267,PMML 4.4 runtime — without the JVM (Python binding over C PmmlApi)
+2026-12-16T01:12:20Z,llama-index-readers-paperpilot,0.11.0,,Apache-2.0,3050,"LlamaIndex reader integration for PaperPilot (pure-Rust local-first PDF, Office, Web, Data, and Image loader)."
+2026-12-16T01:29:04Z,overpay,0.0.1,Fathom(x),MIT,166492,"Buyer SDK for the Overpay marketplace API: browse listings, place and pay orders with credits, and stream a seller's output as it arrives."
+2026-12-16T01:30:31Z,said-check,0.2.0,All Said and Done LLC,Apache-2.0,26023,Open-source caption quality checker for SRT and WebVTT files
+2026-12-16T01:43:23Z,belighivv,0.0.1,Jacky <jacky@gmail.com>,MIT,5881876,package
+2026-12-16T01:44:02Z,pylivelink,0.1.0,James Joseph Balamuta,AGPL-3.0-or-later,58188,"Links that open Python, R and Shiny code in the browser"
+2026-12-16T01:45:09Z,agreekit,0.1.0,Ross D. Wilkinson,MIT,81233,"Agreement statistics for measurement-validation studies, with repeated measures handled properly."
+2026-12-16T01:46:05Z,haystack-paperpilot,0.11.0,,Apache-2.0,2945,"Haystack converter integration for PaperPilot (pure-Rust local-first PDF, Office, Web, Data, and Image loader)."
+2026-12-16T01:51:04Z,shuntman,1.0.1,,MIT,16090443,"Self-hosted GitHub Actions runners for private repos, on the machines you already own"
+2026-12-16T01:51:54Z,geotrade,0.1.0,Nadison Roberto,"MIT License Copyright (c) 2026 GEO_TRADE contributors Permission is hereby granted, free of charge,…",42190,Market-data ingestion and quantitative research foundations for MetaTrader 5.
+2026-12-16T01:53:30Z,uplift-opt,0.0.1,,MIT,2346,A unified benchmark library for multi-treatment uplift modeling and budget-constrained allocation.
+2026-12-16T01:55:15Z,mlplab,2.0.0,,,11766,The 8 MLP lab programs: from mlab import mlp; mlp(1)
+2026-12-16T01:57:37Z,langchain-sandcovery,0.1.0,Sandcovery,MIT,9300,Sandcovery sandbox backend for LangChain Deep Agents.
+2026-12-16T01:57:53Z,cadbuildr-cli,0.2.0,CADbuildr Team,MIT,182153,"The cadbuildr command line: create, publish and manage CADbuildr Hub projects, upload and download artifacts, find libraries"
+2026-12-16T01:58:21Z,snagbook,0.2.2,Nezhinskiy,MIT,105657,"Bugs and tech debt as plain files in your repo, kept by your coding agent"
+2026-12-16T01:58:24Z,dekiagari,0.1.0b1,Demorio,MIT,3886424,Install a Claude Code skill that replays project edits as an MP4
+2026-12-16T02:00:48Z,zettcode-harness,0.6.0,Chang-LeHung,MIT,13677,Vendor-neutral contracts for ZettCode harnesses
+2026-12-16T02:01:51Z,zettcode-harness-agy,0.6.0,Chang-LeHung,MIT,42605,Antigravity CLI ACP adapter for ZettCode
+2026-12-16T02:02:53Z,zettcode-harness-claude,0.6.0,Chang-LeHung,MIT,29985,The Claude Code harness adapter for ZettCode
+2026-12-16T02:03:55Z,zettcode-harness-codex,0.6.0,Chang-LeHung,MIT,51143,Codex model discovery and read-only lifecycle for ZettCode
+2026-12-16T02:09:05Z,git-retcon,0.1.0,Rishabh Keshri <rishabh.1keshri@gmail.com>,MIT,2843220,"Browse a repo's commits and edit message, author, committer and dates from a local web page."
+2026-12-16T02:10:26Z,pushary-strands,0.1.1,Pushary <business@pushary.com>,MIT,18265,"Phone approvals for Strands Agents. Your agent asks, a person taps Approve or Deny."
+2026-12-16T02:11:26Z,astgate,0.3.0,Seb4Ez,MIT,157144,"AST and token-stream structural gate that blocks test weakening, swallowed exceptions, and hook bypasses."
+2026-12-16T02:12:05Z,matriculas,0.1.0,Mauricio Andres Zamora Hernandez <mauricio.zamorahernandez.ucr@gmail.com>,MIT,104301,Software de soporte de revisión de pre-matrículas
+2026-12-16T02:14:40Z,pushary-agent-framework,0.1.1,Pushary <business@pushary.com>,MIT,26433,"Phone approvals for Microsoft Agent Framework tools. A tool that needs approval pauses, a person taps Approve or Deny, the run continues."
+2026-12-16T02:16:39Z,ansys-zemax-opticstudio,0.1.0,"""Synopsys, Inc. and ANSYS, Inc."" <pyansys-core@synopsys.com>",Apache-2.0,1804083,A Python wrapper for the .NET based Ansys Zemax OpticStudio API

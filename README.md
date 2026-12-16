@@ -8,45 +8,37 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 01:22 UTC
+## Latest list — 2026-12-16 02:20 UTC
 
-New packages created between 2026-12-16 00:19 UTC and 2026-12-16 01:22 UTC.
+New packages created between 2026-12-16 01:22 UTC and 2026-12-16 02:20 UTC.
 
-[Full CSV](data/new-packages-2026-12-16T01-22-18-342168Z.csv)
+[Full CSV](data/new-packages-2026-12-16T02-20-35-904129Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-12-16 00:20:17 | [forthcast-reorder-check](https://pypi.org/project/forthcast-reorder-check/) | 1.0.0 | Forthcast | 4.7 kB | Check Shopify and ecommerce inventory CSVs for stockout risk, safety stock, day… |
-| 2026-12-16 00:20:19 | [forthmatch-3pl-audit](https://pypi.org/project/forthmatch-3pl-audit/) | 1.0.0 | ForthMatch | 5.5 kB | Audit ecommerce 3PL fulfillment quotes, monthly minimums, and warehouse switchi… |
-| 2026-12-16 00:20:20 | [forthroute-policy-linter](https://pypi.org/project/forthroute-policy-linter/) | 1.0.0 | ForthRoute | 5.7 kB | Lint Shopify and EU/UK ecommerce return policy configs for 14-day withdrawal co… |
-| 2026-12-16 00:20:21 | [forthsource-supplier-check](https://pypi.org/project/forthsource-supplier-check/) | 1.0.0 | ForthSource | 5.6 kB | Validate factory due-diligence profiles for registration IDs, bank beneficiary… |
-| 2026-12-16 00:20:54 | [agent-least-privilege-tracer](https://pypi.org/project/agent-least-privilege-tracer/) | 0.1.0 | agent-least-privilege-tracer… | 129.7 kB | Trace what an AI agent actually does in your cloud, synthesize a minimal IAM po… |
-| 2026-12-16 00:20:56 | [pestpp](https://pypi.org/project/pestpp/) | 6.0.0a6 | PEST++ Development Team | 59.5 MB | Python interface to the PEST++ suite of parameter estimation and uncertainty an… |
-| 2026-12-16 00:25:00 | [rucoal](https://pypi.org/project/rucoal/) | 0.0.1 |  | 1.0 MB | Collision detection and distance computation library |
-| 2026-12-16 00:27:00 | [session-relay](https://pypi.org/project/session-relay/) | 0.2.1 | Sergio Cortessat | 163.4 kB | Migrate conversation history between AI coding agents |
-| 2026-12-16 00:32:14 | [ai2pc](https://pypi.org/project/ai2pc/) | 1.0.0 | fy2ne | 45.9 kB | AI2PC/3.0 (formerly VACT) Python SDK — real-time hardware-accelerated vector sc… |
-| 2026-12-16 00:35:05 | [csv-checkup](https://pypi.org/project/csv-checkup/) | 0.1.0 | Joel León Bou | 1.3 MB | Analyze any CSV file in your browser: summary, data quality checks and interact… |
-| 2026-12-16 00:36:33 | [drexpactor](https://pypi.org/project/drexpactor/) | 0.1.0 | Nace AI | 88.2 kB | Compaction by Drex for coding agents in Python: what the work still needs stays… |
-| 2026-12-16 00:38:47 | [highland-scotty](https://pypi.org/project/highland-scotty/) | 0.45.0 |  | 1.9 MB | Open-source engineering agent: design checks, Blender assembly and skills for A… |
-| 2026-12-16 00:39:21 | [insta360-flow-pro2](https://pypi.org/project/insta360-flow-pro2/) | 0.1.0 | Utkarsh Khandelwal | 45.9 kB | Async Python library and CLI for the Insta360 Flow 2 Pro gimbal over Bluetooth… |
-| 2026-12-16 00:48:04 | [agent-avenger-core](https://pypi.org/project/agent-avenger-core/) | 0.4.0 | Dawoodikram482 | 56.2 kB | Shared foundation for every agent in the Agent Avenger Project: settings, loggi… |
-| 2026-12-16 00:48:42 | [stackra](https://pypi.org/project/stackra/) | 0.0.1 |  | 2.5 kB | Secure MCP apps in Python: passkeys, agent grants and human approval. In develo… |
-| 2026-12-16 00:50:52 | [hopi-reqvet](https://pypi.org/project/hopi-reqvet/) | 0.1.0 | Hoppi Loipez | 11.0 kB | Lightweight requirements.txt linter and security validator for CI/CD pipelines. |
-| 2026-12-16 00:53:00 | [apptainer-lint](https://pypi.org/project/apptainer-lint/) | 0.1.0 | Malik Standley | 30.1 kB | Static syntax and dependency analysis for Apptainer definition files |
-| 2026-12-16 01:00:37 | [qcryptx](https://pypi.org/project/qcryptx/) | 0.1.0 | Berk Can Özmen | 64.4 kB | A modular cryptography toolkit |
-| 2026-12-16 01:01:46 | [ontobdc-a3](https://pypi.org/project/ontobdc-a3/) | 0.1.0 | Elias Magalhães <elias@brasid… | 150.1 kB | Document extraction commands for OntoBDC workspaces. |
-| 2026-12-16 01:03:06 | [pm-omnimetric](https://pypi.org/project/pm-omnimetric/) | 0.1.0 | PocketMemory <contact@pmautot… | 430.5 kB | PM OmniMetric — check what a converted or optimized 3D model kept from its orig… |
-| 2026-12-16 01:03:29 | [git-preflight](https://pypi.org/project/git-preflight/) | 0.1.0 |  | 267.9 kB | A precision-first pre-commit gate: checks the lines a change adds for secrets,… |
-| 2026-12-16 01:03:32 | [arvadio](https://pypi.org/project/arvadio/) | 0.8.0 | Aditya Sarode <hello@adityasa… | 1.5 MB | Interactive LangChain and LangGraph applications with streaming chat, tool acti… |
-| 2026-12-16 01:06:55 | [paperless-ngx-nace](https://pypi.org/project/paperless-ngx-nace/) | 0.1.0 | Nace AI <hello@nace.ai> | 223.0 kB | Paperless-ngx parser plugin that reads scans, Office files, HTML and email with… |
-| 2026-12-16 01:07:04 | [langchain-paperpilot](https://pypi.org/project/langchain-paperpilot/) | 0.1.0 |  | 3.3 kB | LangChain document loader integration for PaperPilot (pure-Rust local-first PDF… |
-| 2026-12-16 01:10:01 | [poetry-rfc-9457-plugin](https://pypi.org/project/poetry-rfc-9457-plugin/) | 0.1.0 |  | 10.6 kB | Show package index error messages in Poetry and CI logs using RFC 9457 (PEP 847… |
-| 2026-12-16 01:11:17 | [standardenvs-core](https://pypi.org/project/standardenvs-core/) | 0.1.0 | Standard Environments | 232.6 kB | The contracts the se CLI shares with the Standard Environments platform. |
-| 2026-12-16 01:11:53 | [standardenvs](https://pypi.org/project/standardenvs/) | 0.1.0 | Standard Environments | 170.3 kB | The `se` CLI: a thin wrapper over `harbor` that adds the ge profile, the validi… |
-| 2026-12-16 01:12:04 | [zai-agent-tools](https://pypi.org/project/zai-agent-tools/) | 0.1.2 | Akinfiresoye Victor <victorak… | 8.2 MB | A toolbox of LangChain @tool functions for AI agents |
-| 2026-12-16 01:12:11 | [llm-pit-stop](https://pypi.org/project/llm-pit-stop/) | 0.1.0 |  | 37.7 kB | Pause an LLM stream and keep its partial response with provider-independent ada… |
-| 2026-12-16 01:12:56 | [smdh](https://pypi.org/project/smdh/) | 0.3.0a1 |  | 32.8 kB | Stochastically Mediated Deterministic Harness |
-| 2026-12-16 01:13:25 | [cjson5](https://pypi.org/project/cjson5/) | 0.1.0rc2 | Thomas Kearvell <tom.kearvell… | 6.3 MB | JSON5 reading and writing for Python, backed by a C++14 core |
-| 2026-12-16 01:15:35 | [rentroute](https://pypi.org/project/rentroute/) | 0.1.0 | RentRoute contributors | 280.4 kB | Rank rental listings by scheduled door-to-door public-transit commute time. |
-| 2026-12-16 01:16:19 | [decision-diff](https://pypi.org/project/decision-diff/) | 0.1.0 | Suying Song | 36.0 kB | Check that a data migration keeps business decisions, not only rows and totals. |
-| 2026-12-16 01:21:28 | [pitwall-f1-mcp](https://pypi.org/project/pitwall-f1-mcp/) | 0.3.0 | Dawoodikram482 | 61.5 kB | Pit Wall: an MCP server with typed, read-only tools, resources and a race debri… |
+| 2026-12-16 00:50:07 | [pmmlruntime](https://pypi.org/project/pmmlruntime/) | 0.1.1 | Pablo Olivares <pablolivares1… | 9.2 MB | PMML 4.4 runtime — without the JVM (Python binding over C PmmlApi) |
+| 2026-12-16 01:12:20 | [llama-index-readers-paperpilot](https://pypi.org/project/llama-index-readers-paperpilot/) | 0.11.0 |  | 3.0 kB | LlamaIndex reader integration for PaperPilot (pure-Rust local-first PDF, Office… |
+| 2026-12-16 01:29:04 | [overpay](https://pypi.org/project/overpay/) | 0.0.1 | Fathom(x) | 166.5 kB | Buyer SDK for the Overpay marketplace API: browse listings, place and pay order… |
+| 2026-12-16 01:30:31 | [said-check](https://pypi.org/project/said-check/) | 0.2.0 | All Said and Done LLC | 26.0 kB | Open-source caption quality checker for SRT and WebVTT files |
+| 2026-12-16 01:43:23 | [belighivv](https://pypi.org/project/belighivv/) | 0.0.1 | Jacky <jacky@gmail.com> | 5.9 MB | package |
+| 2026-12-16 01:44:02 | [pylivelink](https://pypi.org/project/pylivelink/) | 0.1.0 | James Joseph Balamuta | 58.2 kB | Links that open Python, R and Shiny code in the browser |
+| 2026-12-16 01:45:09 | [agreekit](https://pypi.org/project/agreekit/) | 0.1.0 | Ross D. Wilkinson | 81.2 kB | Agreement statistics for measurement-validation studies, with repeated measures… |
+| 2026-12-16 01:46:05 | [haystack-paperpilot](https://pypi.org/project/haystack-paperpilot/) | 0.11.0 |  | 2.9 kB | Haystack converter integration for PaperPilot (pure-Rust local-first PDF, Offic… |
+| 2026-12-16 01:51:04 | [shuntman](https://pypi.org/project/shuntman/) | 1.0.1 |  | 16.1 MB | Self-hosted GitHub Actions runners for private repos, on the machines you alrea… |
+| 2026-12-16 01:51:54 | [geotrade](https://pypi.org/project/geotrade/) | 0.1.0 | Nadison Roberto | 42.2 kB | Market-data ingestion and quantitative research foundations for MetaTrader 5. |
+| 2026-12-16 01:53:30 | [uplift-opt](https://pypi.org/project/uplift-opt/) | 0.0.1 |  | 2.3 kB | A unified benchmark library for multi-treatment uplift modeling and budget-cons… |
+| 2026-12-16 01:55:15 | [mlplab](https://pypi.org/project/mlplab/) | 2.0.0 |  | 11.8 kB | The 8 MLP lab programs: from mlab import mlp; mlp(1) |
+| 2026-12-16 01:57:37 | [langchain-sandcovery](https://pypi.org/project/langchain-sandcovery/) | 0.1.0 | Sandcovery | 9.3 kB | Sandcovery sandbox backend for LangChain Deep Agents. |
+| 2026-12-16 01:57:53 | [cadbuildr-cli](https://pypi.org/project/cadbuildr-cli/) | 0.2.0 | CADbuildr Team | 182.2 kB | The cadbuildr command line: create, publish and manage CADbuildr Hub projects,… |
+| 2026-12-16 01:58:21 | [snagbook](https://pypi.org/project/snagbook/) | 0.2.2 | Nezhinskiy | 105.7 kB | Bugs and tech debt as plain files in your repo, kept by your coding agent |
+| 2026-12-16 01:58:24 | [dekiagari](https://pypi.org/project/dekiagari/) | 0.1.0b1 | Demorio | 3.9 MB | Install a Claude Code skill that replays project edits as an MP4 |
+| 2026-12-16 02:00:48 | [zettcode-harness](https://pypi.org/project/zettcode-harness/) | 0.6.0 | Chang-LeHung | 13.7 kB | Vendor-neutral contracts for ZettCode harnesses |
+| 2026-12-16 02:01:51 | [zettcode-harness-agy](https://pypi.org/project/zettcode-harness-agy/) | 0.6.0 | Chang-LeHung | 42.6 kB | Antigravity CLI ACP adapter for ZettCode |
+| 2026-12-16 02:02:53 | [zettcode-harness-claude](https://pypi.org/project/zettcode-harness-claude/) | 0.6.0 | Chang-LeHung | 30.0 kB | The Claude Code harness adapter for ZettCode |
+| 2026-12-16 02:03:55 | [zettcode-harness-codex](https://pypi.org/project/zettcode-harness-codex/) | 0.6.0 | Chang-LeHung | 51.1 kB | Codex model discovery and read-only lifecycle for ZettCode |
+| 2026-12-16 02:09:05 | [git-retcon](https://pypi.org/project/git-retcon/) | 0.1.0 | Rishabh Keshri <rishabh.1kesh… | 2.8 MB | Browse a repo's commits and edit message, author, committer and dates from a lo… |
+| 2026-12-16 02:10:26 | [pushary-strands](https://pypi.org/project/pushary-strands/) | 0.1.1 | Pushary <business@pushary.com> | 18.3 kB | Phone approvals for Strands Agents. Your agent asks, a person taps Approve or D… |
+| 2026-12-16 02:11:26 | [astgate](https://pypi.org/project/astgate/) | 0.3.0 | Seb4Ez | 157.1 kB | AST and token-stream structural gate that blocks test weakening, swallowed exce… |
+| 2026-12-16 02:12:05 | [matriculas](https://pypi.org/project/matriculas/) | 0.1.0 | Mauricio Andres Zamora Hernan… | 104.3 kB | Software de soporte de revisión de pre-matrículas |
+| 2026-12-16 02:14:40 | [pushary-agent-framework](https://pypi.org/project/pushary-agent-framework/) | 0.1.1 | Pushary <business@pushary.com> | 26.4 kB | Phone approvals for Microsoft Agent Framework tools. A tool that needs approval… |
+| 2026-12-16 02:16:39 | [ansys-zemax-opticstudio](https://pypi.org/project/ansys-zemax-opticstudio/) | 0.1.0 | "Synopsys, Inc. and ANSYS, In… | 1.8 MB | A Python wrapper for the .NET based Ansys Zemax OpticStudio API |
