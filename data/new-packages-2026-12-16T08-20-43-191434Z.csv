@@ -1,0 +1,47 @@
+created_at,package,version,author,license,size,summary
+2026-12-16T07:18:49Z,sbtd,1.0.1,"Howard J. D., Jarrett Bolander","Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",96799,Official dataset loader and evaluation toolkit for SBTD (Stereo-Inertial Ballistic Trajectory Dataset).
+2026-12-16T07:20:45Z,plumette,0.1.2,Allen,MIT,74905,"A clean, PDF-first Python library for generating minimalist Calibri slide decks."
+2026-12-16T07:23:13Z,cellery,1.0.0,,Apache-2.0,127811,Maiaddy Cloud Essence Cellery SDK for telecom infrastructure intelligence
+2026-12-16T07:24:30Z,dejennings,0.1.0,Josh Bailey <josh@overlyspecific.com>,Apache-2.0,83449,"A smart 6502/6510 disassembler for the C64: linear sweep and recursive descent from entries and run facts, byte classes, banking, labels, cross references, text and ACME source that reassembles byte-…"
+2026-12-16T07:24:42Z,grayai,0.1.0,,,72456,Independent PyTorch engineering utilities
+2026-12-16T07:25:46Z,atomic-recipes,0.1.0,Theoretical Electrocatalysis Group,Apache-2.0,95853,Ready-to-use recipes that plug into VASP calculations. By the Theoretical Electrocatalysis Group at IIT Bombay.
+2026-12-16T07:25:52Z,vista-sra,0.1.0,,,7671072,VISTA: Visual embedding to text via Semantic reTrieval and Assembly
+2026-12-16T07:26:10Z,obci,0.1.0,"BrainTech Sp. z o.o., Faculty of Physics, University of Warsaw",GPL-3.0-or-later,2590587,"OBCI: modern EEG acquisition, BCI paradigms, and lab control"
+2026-12-16T07:27:48Z,playgrid,0.2.0,Parshwa,LicenseRef-PolyForm-Noncommercial-1.0.0,96147,"Python FFI bindings for Playgrid: game math, random numbers, grids, pathfinding, collision and game loops."
+2026-12-16T07:30:08Z,pyimouapi2,2.0.3,Imou-OpenPlatform,MIT,209918,A package for imou open api
+2026-12-16T07:30:12Z,django-add,0.1.0,Paul Traylor,,3166,Add your description here
+2026-12-16T07:31:06Z,lexsift,0.3.0,,MIT,6964864,Native Rust keyword matching and masking for Python
+2026-12-16T07:31:56Z,agnostic-agent-governance,0.2.0,Agnostic Agent Governance contributors,,368900,"Deterministic, provider-independent governance for software engineering agents"
+2026-12-16T07:32:26Z,shorts-qc,0.1.1,Liu Tao,MIT,44878,Pre-publish quality checks for short vertical videos
+2026-12-16T07:34:06Z,burnscope,0.1.2,Janith Yogesh Rathuge,MIT,121316,"Find where your AI agent burns money, and how to fix it."
+2026-12-16T07:34:23Z,mypy-boto3-coda-access,1.45.1,Vlad Emelianov <vlad.emelianov.nz@gmail.com>,MIT,33074,Type annotations for boto3 CODAAccess 1.45.1 service generated with mypy-boto3-builder 8.12.0
+2026-12-16T07:34:25Z,mypy-boto3-coda,1.45.1,Vlad Emelianov <vlad.emelianov.nz@gmail.com>,MIT,53675,Type annotations for boto3 CODA 1.45.1 service generated with mypy-boto3-builder 8.12.0
+2026-12-16T07:36:03Z,israel-weather-rs,0.12.0,,MIT,14876100,Native Rust client for IMS weather forecasts and website data
+2026-12-16T07:38:40Z,homescout,0.1.1,Debpriya Santra <debpriya45531@gmail.com>,MIT,105054,Python client and CSV pipeline for US property search and agent GraphQL data with full verified schema support and agent deduplication.
+2026-12-16T07:39:47Z,toes,0.2.0,quandelaa,MIT,6007,A tool that downloads YouTube videos of tracks of an album as .m4a files (can be modified to download .mp3) through the YouTube Data API search feature.
+2026-12-16T07:42:40Z,animatica,0.1.0,Md Aminul Islam,MIT,199576,"Scripted maths and explainer videos in Blender: write a scene in Python, render an MP4"
+2026-12-16T07:47:33Z,shufflesnap-gpu,0.6.0,Kyle McDonald,MIT,13551865,"GPU engine (NVIDIA and Apple silicon) for ShuffleSnap (point-to-grid assignment), and batched small 2D assignment problems"
+2026-12-16T07:47:35Z,sweepsar,0.3.1,Arisudan,MIT,177272,"Search-and-rescue survey planner: lawn-mower coverage of an area, flight-time estimates and QGroundControl plan export"
+2026-12-16T07:49:51Z,hostwell,0.2.0,Parshwa,LicenseRef-PolyForm-Noncommercial-1.0.0,101721,"Python FFI bindings for Hostwell: logging, configuration, events, task scheduling and caching for servers and apps."
+2026-12-16T07:51:20Z,harnessbell,0.1.0,HarnessBell Contributors,MIT,100960,"Zero-dependency process supervisor, single-flight task lock, unified lifecycle hooks, and completion webhooks for AI coding agent CLIs"
+2026-12-16T07:52:17Z,smuqdev-c5-canfd,0.1.0,,Apache-2.0,11122,TCP client for the ESP32-C5 dual CAN FD board
+2026-12-16T07:52:30Z,odoo-addon-stock-external-inventory-report,19.0.1.0.0.4,"Camptocamp, Odoo Community Association (OCA)",AGPL-3,52030,Review and apply the stock reported by an external system
+2026-12-16T07:55:29Z,featrs,0.7.0,Aditya Vikram Mahendru,MIT,37434589,"Polars-native feature engineering transformers with a scikit-learn compatible API, powered by Rust"
+2026-12-16T07:56:08Z,maimemo-notepad-mcp,0.1.0,,MIT,11861,MCP server for Maimemo Open API cloud notepads — 墨墨背单词云词本管理
+2026-12-16T07:56:25Z,synthetic-general-ledger-fuzzer,0.9.2,Atiqul-Akash <atiqul_akash@outlook.com>,MIT,628941,Enterprise-Grade Synthetic General Ledger (GL) Fuzzer and Calibrated Anomaly Engine
+2026-12-16T07:57:40Z,damned,0.1.0,damned,MIT,34875444,"HTTP client with real browser impersonation (TLS, HTTP/2 and header order) via libdamned"
+2026-12-16T07:57:48Z,scicomm,0.1.0,Pablo Sánchez-Núñez <psancheznunez@outlook.com>,MIT,142239,"Science communication on social media and the web: posts from YouTube, Bluesky and research exports, links to research, claims, frames, video, and coding by people and language models."
+2026-12-16T08:02:41Z,lammps2amber,0.1.1,,,782789,Convert supported LAMMPS force fields to AMBER files for OpenMM
+2026-12-16T08:05:37Z,plivo-voice-agent,0.1.0,Plivo,MIT,30365,"A working Plivo phone agent on Pipecat: bring your own speech, language and voice models."
+2026-12-16T08:05:58Z,hepbox,0.3.3,Maurizio Martinelli,BSD-3-Clause,1085589,"Helpers for high-energy-physics analyses: data I/O, binning, kinematics, RooFit fits and plotting"
+2026-12-16T08:06:41Z,zip-for-windows,0.1.0,Panlin Li,MIT,38428,"Create ZIP archives on macOS whose file names read correctly on Windows (Chinese, Japanese, Korean and more)."
+2026-12-16T08:06:42Z,manuscript-preflight,0.1.0,Panlin Li,MIT,35775,"Check a paper's PDF before submission: unembedded and Type 3 fonts, tiny figure text, low-resolution images, half-empty pages, author metadata and page limits."
+2026-12-16T08:07:00Z,pubwatch,0.1.0,Panlin Li,MIT,29843,"Track new publications by the researchers you follow: OpenAlex-based digests as Markdown, RSS or JSON."
+2026-12-16T08:07:39Z,puppetboard-extended,10.0.0,Vox Pupuli,Apache-2.0,10297839,"Web frontend, read-only JSON API and MCP server for PuppetDB (fork of puppetboard)"
+2026-12-16T08:12:17Z,roamify,0.1.0,,MIT,409786,"Official Python client for the Roamify partner API: eSIMs, orders, vouchers, refunds, insurance, exchange rates."
+2026-12-16T08:15:21Z,fusion-contracts,0.1.0,,Apache-2.0,69361,Versioned JSON Schema contracts and generated types for Fusion
+2026-12-16T08:17:27Z,splayer,26.12.16,Chirick,MIT,31401,"Control Spotify playback, queue and playlists from the terminal"
+2026-12-16T08:17:33Z,kiazi,0.1.0,Baraka James,,25379,"Reusable Streamlit chat for Pydantic AI: persistent memory, tool steps, thinking status, feedback"
+2026-12-16T08:19:19Z,pydantic-ai-memory-store,0.1.0,,MIT,19507,Async memory stores for Pydantic AI Harness
+2026-12-16T08:20:30Z,aziron-atlas,0.1.61,MSys Technologies LLC dba Aziro,LicenseRef-Proprietary,50437113,Native Atlas CLI for code search and navigation
+2026-12-16T08:20:34Z,django-loki-query,0.1.0,,,10214,Django-style queries for Grafana Loki logs
