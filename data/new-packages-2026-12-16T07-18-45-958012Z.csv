@@ -1,0 +1,31 @@
+created_at,package,version,author,license,size,summary
+2026-12-16T06:22:26Z,deepklox,0.0.0,,,1232,DeepKLOX - High-performance GPU kernels
+2026-12-16T06:23:25Z,brainpuppet,0.8.7,ut181749ut,Apache-2.0,897323,脳波と筋電で、ゲーム・3D キャラ・VRChat・ロボットを動かす Python ライブラリ
+2026-12-16T06:24:31Z,incident-commander-agent,0.1.1,Umair86450,,178159,LangGraph agent that investigates production incidents and proposes approved fixes.
+2026-12-16T06:26:01Z,agrein,0.7.0,,MIT,254788,"Portable contributor workflow skills and stdlib-only delegation topology CLI for Codex, Claude Code, and Antigravity."
+2026-12-16T06:28:18Z,ai-use-audit,0.3.0,Homayoun Safarpour,MIT,31920,Run one recorded agent run through existing gates and print one report a manager can read.
+2026-12-16T06:32:26Z,tessera-torch,0.4.2,,AGPL-3.0-or-later,832972,Zero-dependency Rust/PTX/Vulkan/Metal GPU kernel engine and PyTorch optimizer
+2026-12-16T06:36:56Z,vaneform,0.1.0,Vaneform,MIT,16985,Official Python SDK for the Vaneform Website Traffic & Domain Intelligence API
+2026-12-16T06:37:17Z,askcodebase,0.1.1,,,19453,Chat with any GitHub codebase using hybrid RAG
+2026-12-16T06:40:23Z,ace-id,0.2.6,aceyash-dev,MIT,86151,Official Python SDK for Ace ID (OpenID Connect Authorization Code + PKCE).
+2026-12-16T06:40:53Z,leanproxy,0.1.0,,,310616,"Cache-safe, token-saving proxy for LLM APIs"
+2026-12-16T06:43:34Z,portalyze,0.1.0,JaneSmith540,Apache-2.0,72082,基于宇宙表的账户绩效分析与因子研究
+2026-12-16T06:43:37Z,agentic-skill-registry-sdk,0.0.0.dev0,Zscaler,,1773,"Placeholder. agentic-skill-registry-sdk is distributed from the Zscaler AI Security package registry, not from PyPI."
+2026-12-16T06:43:38Z,agentic-skill-scanning-cli,0.0.0.dev0,Zscaler,,1762,"Placeholder. agentic-skill-scanning-cli is distributed from the Zscaler AI Security package registry, not from PyPI."
+2026-12-16T06:43:39Z,airt-broker,0.0.0.dev0,Zscaler,,1727,"Placeholder. airt-broker is distributed from the Zscaler AI Security package registry, not from PyPI."
+2026-12-16T06:43:39Z,zscaler-skill-scan,0.0.0.dev0,Zscaler,,1736,"Placeholder. zscaler-skill-scan is distributed from the Zscaler AI Security package registry, not from PyPI."
+2026-12-16T06:43:41Z,dol8,0.9.1,Dharmendra <Dharmendrakushwaha1137@gmail.com>,,3985034,8DoTs (codename DoL8) - hardware-level energy profiler for Python applications
+2026-12-16T06:44:56Z,lunar-lite,0.1.0,Jinyang Wang <jinyang.wang27@outlook.com>,MIT,2000566,"Fast Chinese lunar calendar (农历) conversion, solar terms and four pillars, written in Rust."
+2026-12-16T06:45:17Z,gravitation,1.0.0,,,8677,
+2026-12-16T06:51:22Z,voxpond,0.1.0,,MIT,22597,"Python client for the Voxpond API: reviews, comments, details, and prices from Google Maps, Shopee, Lazada, Booking.com, Agoda, TikTok, Instagram, and more as JSON."
+2026-12-16T06:52:16Z,healthypandas,0.2.0,,MIT,56931,"Command-style tabular analysis with Korean guidance, reversible edits and optional charts."
+2026-12-16T06:54:30Z,harnessctl,0.1.0,harnessctl contributors,MIT,92014,"Zero-dependency process supervisor, single-flight task lock, unified lifecycle hooks, and completion webhooks for AI coding agent CLIs"
+2026-12-16T06:57:02Z,yajirobe,0.1.0,Teaspoon AI,MIT,47479,Keep function lengths in balance: a length-profile ratchet for Python codebases
+2026-12-16T07:01:03Z,gulla,0.1.0,Mars Ausili <mars@cruxia.ai>,Apache-2.0,12634,Open Apple Silicon compute platform with unified-memory diagnostics and Virtual-FP64 math.
+2026-12-16T07:01:07Z,gula,0.1.0,Mars Ausili <mars@cruxia.ai>,Apache-2.0,11702,Compact 4-letter Apple Silicon compute toolkit and Virtual-FP64 TwoSum diagnostics.
+2026-12-16T07:01:10Z,metalcloud,0.1.0,Mars Ausili <mars@cruxia.ai>,Apache-2.0,32023,"Apple Silicon and FP32 GPU datacenter mesh router, Ed25519 attestation CLI, and zeroization client."
+2026-12-16T07:01:14Z,gulla-metal,0.1.0,Mars Ausili <mars@cruxia.ai>,Apache-2.0,10811,Static Apple Metal Shading Language (.metal) precision and occupancy verifier.
+2026-12-16T07:02:21Z,obs-splat,0.1.0,LatrixLabs,Apache-2.0,857588,ObsSplat: continuous space-time video super-resolution for real-world footage
+2026-12-16T07:09:00Z,image-archives,0.2.0,Pablo Sánchez-Núñez <psancheznunez@outlook.com>,MIT,1131036,"Images across digital archives: access, harmonisation, rights and analysis of museum, library and archive collections."
+2026-12-16T07:09:58Z,tplink-smbcloud,0.1.0,,Apache-2.0,84837,Unofficial Python SDK and JSON CLI for TP-Link 商云 device status and switch PoE
+2026-12-16T07:14:16Z,knownat,0.1.0,Umesh Tharuka Malaviarachchi <umeshtharukamalaviarachchi@xyloslabs.com>,MIT,10348,Dual-clock point-in-time feature engineering for pandas - leakage-resistant historical features
