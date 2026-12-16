@@ -1,0 +1,48 @@
+created_at,package,version,author,license,size,summary
+2026-12-15T23:18:22Z,railu,0.2.0,Railu Inc.,Apache-2.0,73817,"Railu: the Python client for the Railu /v1 API (sandbox first, signed receipts you verify yourself). Stdlib only."
+2026-12-15T23:19:05Z,phylofrogs,0.1.0,Denis Jacob Machado <denisjacobmachado@gmail.com>,GPL-3.0-or-later,58075,Color Palettes from Frogs
+2026-12-15T23:19:20Z,phyloappalachia,0.1.0,Denis Jacob Machado <denisjacobmachado@gmail.com>,GPL-3.0-or-later,52694,Color Palettes from Appalachian Amphibians
+2026-12-15T23:19:26Z,aamon,0.1.1,John Merkel,MIT,28607,A scaffold for building classes with background workers and observable statuses.
+2026-12-15T23:19:49Z,seo-diagnostics,0.2.0,Kim Angelo Tanong,MIT,8789,Offline sitemap and robots.txt checks for web developers.
+2026-12-15T23:19:53Z,network-health-monitor,0.3.0,Kim Angelo Tanong,MIT,16547,Bounded HTTP availability checks and local SQLite dashboard.
+2026-12-15T23:19:57Z,smart-backup,0.2.0,Kim Angelo Tanong,MIT,8788,Local snapshot creation and SHA-256 integrity verification.
+2026-12-15T23:20:43Z,dotfleet,0.1.0,,MIT,408094,Manage dotfiles in Git and deploy them across your machines.
+2026-12-15T23:21:39Z,developer-workspace-cli,0.2.0,Kim Angelo Tanong,MIT,7815,Read-only project file and executable readiness checks.
+2026-12-15T23:23:49Z,aezero,0.1.1,kiselevby,Apache-2.0,62852,"AEZERO (aezero/1) Python implementation, written from the specification alone. Experimental, test networks only."
+2026-12-15T23:25:04Z,keras-onnxruntime,3.16.0.dev0,Keras team <keras-users@googlegroups.com>,Apache-2.0,277358,ONNX Runtime backend for Keras
+2026-12-15T23:28:04Z,wra1th-pc,3.0.2,,,617217,"See what happened on a Windows PC, and keep the things you do every day one command away."
+2026-12-15T23:29:40Z,ayaml-cli,1.4.2,,MIT OR Apache-2.0,24517319,"Safe, DoS-bounded YAML 1.2.2 CLI, verified formatter, policy & JSON Schema linter, and LSP 3.17 language server."
+2026-12-15T23:30:24Z,tokenspeed-torch-memory-saver,0.0.10.post20261122,,,5485220,
+2026-12-15T23:30:25Z,tokenspeed-torch-memory-saver-rocm,0.0.10.post20261122,,,958626,
+2026-12-15T23:30:27Z,tokenspeed-torch-memory-saver-npu,0.0.0,LightSeek Foundation <contact@lightseek.org>,MIT,2997,Reserved placeholder for future TokenSpeed NPU torch-memory-saver support.
+2026-12-15T23:31:26Z,finance-kit-ru,0.4.3,Виктор <wilhelmwilleyit@gmail.com>,,37476,Python библиотека для финансовых расчётов в РФ/СНГ
+2026-12-15T23:31:46Z,aamio-ble,0.1.0a6,,MIT-0,31191,Bluetooth LE central for the Aamio ADV field modem.
+2026-12-15T23:31:48Z,agentfoundry-cme,0.1.0,,Apache-2.0,30788,"Open-source context, memory and cost-control infrastructure for AI agents"
+2026-12-15T23:34:49Z,gwtc6-population-models,1.0.0,"Mukesh Kumar Singh <mukesh.singh@ligo.org>, Colm Talbot <colm.talbot@ligo.org>, Sofia Alvarez <sofi…",MIT,47401,GW population models for GWTC-6
+2026-12-15T23:35:19Z,terrapipe,0.0.1,,Apache-2.0,2044,Visual spatial ETL built on terrio (early development)
+2026-12-15T23:37:25Z,Nautilus-Point-in-Time-Data,0.1.0,FinzData <info@finzdata.com>,MIT,43227,"FinzData point-in-time market data for NautilusTrader: stocks, futures, options, gamma, macro, filings and more, stamped with when each fact became known."
+2026-12-15T23:38:18Z,open-bcif,0.3.0,George Elkins,MIT,2988043,"Fast BinaryCIF (BCIF) reader for structural biology, backed by Rust"
+2026-12-15T23:42:12Z,ajel-sdk,0.1.0,Ajel News <contactus@ajel.sa>,MIT,55245,Official Python SDK for the Ajel (صحيفة عاجل) News Agent API and Ajel Wire API.
+2026-12-15T23:49:41Z,dp-gp-lvm,0.1.0a0,Andrew R. Lawrence,MIT,85018,DP-GP-LVM: a Bayesian non-parametric model that learns multivariate dependency structures (ICML 2019).
+2026-12-15T23:49:59Z,secscan-kit,1.2.1,felixman255-droid,MIT,159009,"Varredura de seguranca unificada (segredos, dependencias, SAST, infra, bundle e RLS) em um comando."
+2026-12-15T23:49:59Z,thonny-streamlit-runner,0.1.0,Geoff Matheson,,8612,Thonny plugin: run and stop Streamlit apps from the IDE
+2026-12-15T23:52:23Z,klim-font-diff,0.6.0,Klim Type Foundry,Apache-2.0 AND OFL-1.1,172490,"Compare two versions of fonts in a browser, such as their TrueType hinting"
+2026-12-15T23:54:36Z,biomech-sim-core,0.2.0,Scott Sibole,Apache-2.0,397651,Core suite for provenance-tracked data management in computational biomechanics.
+2026-12-15T23:55:01Z,improc-microscopy,1.2.0,Reilly J. Perovich,Apache-2.0,1459613,"Checked, repeatable processing of light- and electron-microscopy files: lossless vendor-to-OME-TIFF conversion with verification, calibrated renders, intensity/spectral/FLIM analysis and quality cont…"
+2026-12-15T23:58:22Z,gsf-sed,2.2.2,Morishita Takahiro <morishita@astr.tohoku.ac.jp>,,13173964,
+2026-12-15T23:58:26Z,netbox-bootme,0.2.0,Michael Aldridge,ISC,29846,Give bootme the address and boot profile of NetBox devices and virtual machines
+2026-12-16T00:00:21Z,pflmake,0.1.0,NicoCodesCode,MIT,31112,Build a portfolio document (DOCX) from a template and a folder of images.
+2026-12-16T00:00:22Z,remoteconf,0.0.1,,MPL-2.0,4242171,Typed remote configuration on an object store
+2026-12-16T00:01:17Z,kibo-fwk,0.2.1,D10S0VSkY-OSS,MIT,707326,"Framework-agnostic library for deploying AI agents via HTTP, A2A, and MCP"
+2026-12-16T00:01:18Z,iptorrents-mcp,0.1.0,Sky Moore,MIT,69588,IPTorrents MCP server (RSS + HTML sources) and Click CLI
+2026-12-16T00:03:23Z,synthetic-reserving,0.1.0rc2,,GPL-3.0-only,4046871,Python port of SynthETIC individual insurance claim simulation utilities
+2026-12-16T00:04:19Z,open-project-directory-mcp,0.1.0,Jesse <primecomputerpieces@gmail.com>,MIT,14863,"MCP server for the Open Project Directory: search verified projects, pre-flight submissions, file agent submissions."
+2026-12-16T00:04:27Z,copperhead-rust-python,0.2.0,Unaveraged Tech <hello@unaveragetech.com>,SDUC-1.1,282145,Write Python. Run Rust. Add @cp.jit to a function and it is compiled to native Rust on first call.
+2026-12-16T00:05:08Z,tissue-map-tools,0.1.0,"Eric Moerth <ericmoerth@g.harvard.edu>, Luca Marconato <luca.marconato@embl.de>, Tabassum Kakar <ta…",,1254978,"Utilities for working with tissue maps and 3D spatial omics in Python, with a focus on mesh processing and visualization."
+2026-12-16T00:06:18Z,hopi-envcheck,0.2.1,hopilopez3,"MIT License Copyright (c) 2026 hopilopez3 Permission is hereby granted, free of charge, to any pers…",11645,Zero-dependency CLI to validate .env files against .env.example in local dev and CI.
+2026-12-16T00:06:39Z,renderlabels-cleancharts,1.1.0,RenderLabels,Commercial,2690,Zero-dependency 41-Chart Analytics & IBCS/ISO Audited Dashboard SDK with Properties & Native Events.
+2026-12-16T00:06:42Z,renderlabels-cleancrypto,1.1.0,RenderLabels,Commercial,2649,Post-Quantum & BSI TR-02102 / NIST Crypto-Agility Policy SDK with Native Audit Events.
+2026-12-16T00:06:44Z,renderlabels-cleanedi,1.1.0,RenderLabels,Commercial,2504,EDIFACT / X12 / VDA EDI Parser & Builder SDK with Properties & Native Events.
+2026-12-16T00:06:47Z,renderlabels-cleaninvoice,1.1.0,RenderLabels,Commercial,2668,EN 16931 / XRechnung 3.0 / ZUGFeRD 2.3 E-Invoicing SDK with Properties & Native Events.
+2026-12-16T00:07:30Z,cropsimpy,0.0.3,"Joaquín Peraza, Gonzalo Rizzo",BSD-3-Clause,1197961,A pure-Python implementation of the DSSAT Cropping System Model (DSSAT-CSM)
+2026-12-16T00:09:07Z,google-adk-runseal,0.1.0,Brennan Zambo,,16022,A Runseal code tool for Google ADK: every code execution an ADK agent makes is a sealed run and produces a verifiable AER-1 receipt.
