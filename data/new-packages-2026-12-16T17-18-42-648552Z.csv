@@ -1,0 +1,67 @@
+created_at,package,version,author,license,size,summary
+2026-12-16T16:21:49Z,samvega,0.1.0a1,Navatala Systems (OPC) Pvt Ltd,AGPL-3.0-only,83430,"Python client for Samvega CFD, structural analysis and native GPU workers."
+2026-12-16T16:21:55Z,statelyai-xstate,6.0.0b12.post1,David Khourshid,MIT,170432,Statecharts and actors for Python
+2026-12-16T16:24:18Z,thefuck-modern,1.2.0,Vladimir Iakovlev,MIT,307397,"Magnificent app which corrects your previous console command (modern fork: Python 3.10-3.14, optional AI fallback, MCP server for AI agents)"
+2026-12-16T16:25:09Z,autotunempc-cli,0.1.0,AutoTuneMPC <support@autotunempc.com>,MIT,24843,"Thin local telemetry inspector and HTTP client CLI for AutoTuneMPC (ROS 2 .db3/.mcap/CSV readiness, free validation, hardware kits, and API calls)."
+2026-12-16T16:25:36Z,odoo-addon-edi-stock-picking-batch-oca,19.0.1.0.0.2,"Camptocamp, Odoo Community Association (OCA)",LGPL-3,24768,Plug the batches of transfers into the EDI framework
+2026-12-16T16:26:14Z,fermison-qec,2.0.1,Chutiphong Bunloed,AGPL-3.0-only,68220,"Passive autonomous QEC prototype via Fibonacci time modulation, dual-rail dynamics, and Qiskit/Cirq/QuTiP integrations."
+2026-12-16T16:26:51Z,sponsorhub-ads,1.0.0,,MIT,7530,"Official SponsorHub Python SDK for server-side ad serving, tracking, and S2S rewarded video verification."
+2026-12-16T16:27:10Z,abliterated-tools,0.1.0,Eric Jang <eric@dealign.ai>,LicenseRef-Proprietary,13720,Official verified CLI installer & launcher for abliterated.tools — Agent-First Security Engineering & Autonomous Harness IDE
+2026-12-16T16:27:28Z,descoped-llm-client,0.1.0,,Apache-2.0,185001,"Direct, zero-framework multi-provider LLM client library"
+2026-12-16T16:28:22Z,docketkit,0.1.0,Dashovia,Apache-2.0,346272,"Zero-dependency document intelligence: from-scratch PDF, XLSX, DOCX, HTML, CSV and image parsing, pipelines, retrieval and financial term extraction."
+2026-12-16T16:29:28Z,macusbip,0.1.58,,BSD-2-Clause,15801704,Verify and install the signed MacUSBIP macOS package
+2026-12-16T16:29:39Z,snapcommits,0.1.0,remodv,MIT,11158,"Split a GitHub repository into one folder per commit, with a commits.txt index."
+2026-12-16T16:29:45Z,faster-indra,0.1.0,cnmoro,Apache-2.0,35781236,"Fast OCR to Markdown (layout, tables, text) with Datalab's Indra Tiny models on a pure-Rust engine. Models embedded, no ONNX Runtime."
+2026-12-16T16:31:23Z,brynquix,0.3.0,Rishabh Jamdagni,Apache-2.0,811317,"Sub-120-microsecond Layer-4 inference-kernel firewall, agent oscillation breaker, and enterprise SSE reasoning-loop gateway"
+2026-12-16T16:31:32Z,ConfigureArgs,0.1.2,johnmedgar,GPL-3.0-only,31521,Loads script configuration from JSON file and provides attribute access
+2026-12-16T16:32:35Z,rinseframe,0.1.0,"John Lloyd S. Albacite, Danica Violla S. Amper, Hannah Grace Q. Billones, Ran Aikeen H. Chavez, LJ…",MIT,35510,A small OOP library for cleaning pandas DataFrames.
+2026-12-16T16:33:50Z,video-perception-mcp,1.7.1,Tristan Denyer,MIT,251867,"Local-first video perception layer for AI agents, served over the Model Context Protocol."
+2026-12-16T16:35:20Z,tree-sitter-plsql,0.1.0,,MIT,8785454,Oracle PL/SQL grammar for tree-sitter
+2026-12-16T16:37:11Z,telegram-tui-client,0.2.0,,MIT,284465,A terminal Telegram client built with Textual (mock engine included)
+2026-12-16T16:37:30Z,vernier-sc,0.2.0,Alexander Tarashansky <alec@openevidence.com>,MIT,186389,"Universal zero-tuning-knob single-cell read mapper and quantifier: zero-flag blind chemistry detection, compact low-RAM whole-genome splice-aware short- and long-read alignment, whitelist-free barcod…"
+2026-12-16T16:38:31Z,naip-embeddings,0.1.0,,MIT,35408,"One embedding client for every Nairn AI Projects app: batching, truncation, failure isolation, a text-free cache, and cost through naip-obs llm events"
+2026-12-16T16:40:11Z,spacetyme,1.2.0,,Apache-2.0,11474,Drive your policy in SpaceTyme's worlds: the Python client for spacetyme.io's sessions.
+2026-12-16T16:41:31Z,chiasm,1.1.0,Alexander Tarashansky <alec@openevidence.com>,MIT,73736,"Unified zero-tuning SNP, indel, mosaic, and structural variant caller across short and long reads."
+2026-12-16T16:42:55Z,markitdown-image-export,0.1.1,Activate Media GmbH,MIT,33317,"markitdown plugin that exports embedded images as files and links them in the Markdown (local, no LLM, no OCR)"
+2026-12-16T16:43:13Z,cronica,0.1.0,,,104718,"Small stdlib logging building blocks for dictConfig: context injection, UTC formatting."
+2026-12-16T16:44:13Z,apiguardian,0.1.0,Basha Shaik,MIT,125251,"Compare two versions of an OpenAPI 3.0/3.1 spec and flag breaking changes, with text, JSON, Markdown, SARIF and changelog output."
+2026-12-16T16:44:35Z,microgate-rs,0.0.1,Bugra Oezdemir,MIT,45420233,"microgate in Python: open every format micro-reader reads and OME-Zarr as one model, and read regions into NumPy, all in Rust."
+2026-12-16T16:45:09Z,intaglio-atac,0.1.0,Alexander Tarashansky,MIT,162110,"INTAGLIO: Zero-tuning, peak-free single-cell ATAC-seq and Multiome chromatin accessibility, Tn5-deconvolved TF footprinting, and cis-regulatory linking"
+2026-12-16T16:45:19Z,isocline,0.1.0,Alexander Tarashansky <atarashansky@openevidence.com>,MIT,110838,Zero-tuning donor-aware continuous single-cell and bulk differential expression
+2026-12-16T16:45:29Z,MCServerJar,0.0.5,Quintin Dunn <dunnquintin07@gmail.com>,GPL-3.0-only,39066,"MCServerJar is a tool for downloading Minecraft server jars for Vanilla, Spigot, Paper, Fabric, Forge, and NeoForge"
+2026-12-16T16:47:17Z,weft-asm,0.2.0,Alexander Tarashansky <alec@openevidence.com>,MIT,13771388,Unified de novo and reference-guided isoform transcriptome assembler with native UMI consensus-union and PARALLAX protein annotation
+2026-12-16T16:49:07Z,orrery-sc,0.1.0,Alexander Tarashansky,MIT,6271294,"Orrery: interactive, billion-scale single-cell observatory and drop-in cellxgene successor for any .h5ad file."
+2026-12-16T16:49:27Z,jmapy-mail,1.0.0,Nathan Zilora,MIT,32916,JMAP Mail (RFC 8621) capability for the jmapy client
+2026-12-16T16:49:36Z,cladon,1.0.0,Alexander Tarashansky <alec@openevidence.com>,MIT,134027127,Structure-aware multiple sequence alignment and phylogenetic tree inference with no dataset-specific tuning
+2026-12-16T16:49:41Z,lager-logger,0.5.0,John Edgar,GPL-3.0-only,41725,"Record function, method and class call parameters to a YAML log via the logging library."
+2026-12-16T16:50:21Z,pythia-xbrl,0.1.0,OneStack Data / Pythia Analytics,Apache-2.0,302771,"Drop-in SEC EDGAR XBRL financial statement engine for Python apps (yfinance/vendor alternative), with point-in-time tie-outs and an embeddable Pythia viewer."
+2026-12-16T16:50:33Z,scansion,1.0.0,Alexander Tarashansky <atarashansky@openevidence.com>,MIT,2626746,Zero-retrain eukaryotic and prokaryotic gene prediction with zero tuning knobs.
+2026-12-16T16:51:01Z,pasterlink,0.1.0,PasterLink LLC,MIT,59786,Official Python client and CLI for the PasterLink API
+2026-12-16T16:51:35Z,vishwamitra-vedh,1.0.0,Chandan Kumar (Kiran Studio),AGPL-3.0-or-later,72075535,"Vishwamitra Vedh: DE440 astronomy and Jyotish engine (positions, houses, ayanamsas, eclipses, rise/set, panchang building blocks)"
+2026-12-16T16:51:41Z,domaintools-python-sdk,1.0.0,DomainTools <integrations@domaintools.com>,MIT,252230,DomainTools Official Python SDK
+2026-12-16T16:52:07Z,cipherbird,2.0.3,Crdzbird,MIT,12145496,"CipherBird for Python over ctypes: SHA-256, Argon2id, HKDF, AEAD (XChaCha20-Poly1305, AES-256-GCM, key-committing), Ed25519, the hybrid KEM and signature, MolecularVault and composable recipes."
+2026-12-16T16:52:25Z,naip-kg-schema,0.1.0,,MIT,44814,"Neo4j schema as code for Nairn AI Projects: declared constraints and indexes with drift checks and a duplicate preflight, plus versioned migrations recorded in the graph"
+2026-12-16T16:56:57Z,uav-link-budget,0.1.0,Sajid Kabir Saji,MIT,33873,"UAV command and control link budgets in Python: Friis path loss, EIRP, link margin, maximum range, Fresnel zone, radio horizon, and Shannon capacity"
+2026-12-16T16:57:17Z,lidar-mission-planner,0.1.0,Sajid Kabir Saji,MIT,41910,"Airborne LiDAR mission planning in Python: swath geometry, pulse density, USGS 3DEP quality checks, flight lines, and export"
+2026-12-16T16:57:41Z,jarus-sora,0.1.0,Sajid Kabir Saji,MIT,41399,"JARUS SORA 2.5 risk assessment in Python: ground and air risk classes, TMPR, SAIL, and Operational Safety Objectives"
+2026-12-16T17:04:16Z,wolfgang-agent,0.1.0,Kevin Keller <kellerkev@gmail.com>,MIT AND Apache-2.0,1310933,"The security- and privacy-first agent harness: signed checks on every request (OAA), encrypted tools (SMCP), private memory, any model"
+2026-12-16T17:06:07Z,worldcloud,0.1.0,jason@worldclouds.co,MIT,88853,"Lease robots, read sensor data and issue commands with worldcloud"
+2026-12-16T17:08:32Z,drone-autonomy-sim,1.1.0,Sajid Kabir Saji,MIT,42854,"Onboard autonomous decision-making for drones: sense-decide-act loop, A* planning, dynamic replanning, and battery-aware return-to-home"
+2026-12-16T17:08:50Z,solar-uav-sim,1.2.0,Sajid Kabir Saji,MIT,46549,Solar-powered UAV endurance simulator: energy-balance modeling and charge-consumption parity analysis
+2026-12-16T17:09:08Z,counter-uas-sim,1.2.0,Sajid Kabir Saji,MIT,53963,"Counter-UAS defence simulation for research and education: detection, tracking, threat assessment, and low-cost interceptor engagement analysis"
+2026-12-16T17:09:17Z,cloudnsite-ai-process-audit,0.1.0,CloudNSite LLC,MIT,29449,"Audit one business process for AI: hours and dollars back, where to start, where a person checks. Read-only MCP server and command line. Runs locally."
+2026-12-16T17:10:15Z,skillrack-captcha-solver,0.1.0,k-karthikn,,14267,Deterministic bitmap decoder for native SkillRack arithmetic captcha PNGs
+2026-12-16T17:10:51Z,aiogram-schemas,0.1.0,,MIT,12061,Declarative keyboard schemas for aiogram 3.x built on Pydantic models
+2026-12-16T17:11:16Z,torchzimtohrli,0.9.0,Joseph Turian,Apache-2.0,74052,Audio distance for equal-length waveforms with PyTorch and TorchMetrics
+2026-12-16T17:12:10Z,trace-lens-mcp,0.4.0,,,149395,Distributed trace DAG analyzer and bottleneck extractor for Jaeger and Tempo
+2026-12-16T17:13:40Z,drone-mission-planner,1.1.0,Sajid Kabir Saji,MIT,43491,"Multirotor mission planner: leg computation, polygon geofence checks, and energy feasibility with reserve margins"
+2026-12-16T17:13:52Z,isa-aero,1.1.0,Sajid Kabir Saji,MIT,35008,"ISA atmosphere and aerodynamics utilities: layered standard atmosphere model, airspeed conversions, altimetry (pressure/density altitude, QNH/QFE), and basic aero quantities"
+2026-12-16T17:14:06Z,naca-airfoil,1.1.0,Sajid Kabir Saji,MIT,38243,"NACA 4-digit airfoil generator and analyzer: coordinates, thin-airfoil and panel-method aerodynamics, export and plotting"
+2026-12-16T17:14:27Z,polycore-demo,0.1.0,,MIT,1554149,Demo Python SDK built on a shared Rust core (monorepo publishing test)
+2026-12-16T17:14:36Z,remote-arena-game,0.1.0,Remote Arena Game contributors,MIT,19094,Student client SDK for Remote Arena Game
+2026-12-16T17:15:54Z,tribulnation-strategies,0.1.0,Marcel Claramunt <marcel@tribulnation.com>,MIT,12033,Built-in strategies for the Tribulnation trading engine
+2026-12-16T17:16:01Z,yaodoc,0.4.0,yao-api authors,MIT AND BSD-2-Clause AND BSD-3-Clause AND ISC AND BlueOak-1.0.0 AND Zlib,1626221,YaoDoc：面向 FastAPI、Flask 和 Django 的 OpenAPI 文档、在线调试与多服务聚合工具
+2026-12-16T17:16:20Z,carina-asm,0.2.0,Alexander Tarashansky <alec@openevidence.com>,MIT,385616,"Zero-tuning, haplotype-resolved de novo genome assembler unifying short, HiFi, and ONT reads"
+2026-12-16T17:17:57Z,notam-decoder,0.1.0,Sajid Kabir Saji,MIT,31408,Decode ICAO NOTAMs (Notices to Airmen) into structured data and plain English
+2026-12-16T17:17:59Z,e6b-flight-computer,0.1.0,Sajid Kabir Saji,MIT,28713,"E6B flight computer in Python: wind triangle, crosswind, time-speed-distance, fuel, unit conversions, and navlogs"
+2026-12-16T17:18:14Z,metar-decoder-py,1.0.0,Sajid Kabir Saji,MIT,29651,Decode METAR aviation weather reports into structured data and plain English
