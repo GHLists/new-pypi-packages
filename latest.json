@@ -1,62 +1,62 @@
 {
   "list": {
-    "count": 40,
-    "from": "2026-12-17T18:19:52.877229Z",
-    "path": "data/new-packages-2026-12-17T19-20-07-442419Z.csv",
-    "to": "2026-12-17T19:20:07.442419Z"
+    "count": 63,
+    "from": "2026-12-17T19:20:07.442419Z",
+    "path": "data/new-packages-2026-12-17T20-20-55-542405Z.csv",
+    "to": "2026-12-17T20:20:55.542405Z"
   },
   "pending": [
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-17T18:30:44Z",
       "package": "acc-discovery",
       "since": "2026-12-17T18:19:52.877229Z",
       "version": null
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-17T18:24:40Z",
       "package": "akinon-dev",
       "since": "2026-12-17T18:19:52.877229Z",
       "version": null
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-17T18:24:53Z",
       "package": "akinon-omnicore",
       "since": "2026-12-17T18:19:52.877229Z",
       "version": null
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-17T18:28:35Z",
       "package": "akinon-omnishop",
       "since": "2026-12-17T18:19:52.877229Z",
       "version": null
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-17T18:30:11Z",
       "package": "akinon-omnishop-starter",
       "since": "2026-12-17T18:19:52.877229Z",
       "version": null
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-17T18:29:41Z",
       "package": "akinon-omnitron",
       "since": "2026-12-17T18:19:52.877229Z",
       "version": null
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-17T18:30:19Z",
       "package": "akinon-omnitron-starter",
       "since": "2026-12-17T18:19:52.877229Z",
       "version": null
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-17T18:30:37Z",
       "package": "akinon-options-metadata",
       "since": "2026-12-17T18:19:52.877229Z",
@@ -64,20 +64,27 @@
     },
     {
       "attempts": 1,
+      "created_at": "2026-12-17T19:58:36Z",
+      "package": "diffdb-core-github",
+      "since": "2026-12-17T19:20:07.442419Z",
+      "version": null
+    },
+    {
+      "attempts": 2,
       "created_at": "2026-12-17T18:21:44Z",
       "package": "pyhrev201",
       "since": "2026-12-17T18:19:52.877229Z",
       "version": "1.0.0"
     },
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-17T17:22:07Z",
       "package": "takere-ai-runtime",
       "since": "2026-12-17T17:21:13.136717Z",
       "version": null
     }
   ],
-  "serial": 45290179,
+  "serial": 45293472,
   "source_truncated": false,
-  "window": "2026-12-17T19:20:07.442419Z"
+  "window": "2026-12-17T20:20:55.542405Z"
 }

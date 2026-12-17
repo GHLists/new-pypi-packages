@@ -1,0 +1,64 @@
+created_at,package,version,author,license,size,summary
+2026-12-17T19:22:12Z,joint-diffusion,1.0.1,"Andreas Bjerregaard <anje@di.ku.dk>, Ole Winther <ole.winther@bio.ku.dk>",MIT,27065,Exact joint sampling and likelihoods for discrete diffusion language models
+2026-12-17T19:23:06Z,swarmauri_guardrail_domain,0.1.0,Jacob Stewart,Apache-2.0,19742,Check HTTP destinations against a domain allowlist.
+2026-12-17T19:23:29Z,coverage-audit,0.1.1,Xingyao Xiao,MIT,27919,Audit group-conditional coverage of conformal routing in automated scoring.
+2026-12-17T19:23:39Z,lc-watcher,0.1.1,Vishwajeet <vishwajeet.0130@gmail.com>,MIT,20068,Fetch a LeetCode problem straight into a Jupyter notebook as cell 0.
+2026-12-17T19:24:28Z,arbzg-check,1.0.0,"""Marvin Mörsberger (MoersbergerIT)"" <kontakt@moersbergerit.de>",MIT,9360,"Zero-dependency German Working Time Act (ArbZG & JArbSchG) checker for shifts, breaks, and rest periods (Python & JS/ESM)."
+2026-12-17T19:24:29Z,betrkv-catalog,1.0.0,"""Marvin Mörsberger (MoersbergerIT)"" <kontakt@moersbergerit.de>",MIT,9664,Machine-readable catalog of all 17 German operating cost categories (§ 2 BetrKV) and non-allocable cost classifier (§ 1 Abs. 2 BetrKV).
+2026-12-17T19:24:33Z,betrieb-gastro-utils,1.0.0,"""Marvin Mörsberger (MoersbergerIT)"" <kontakt@moersbergerit.de>",MIT,11351,"Zero-dependency utilities for German hospitality, retail, operations, and classrooms: HACCP temperatures, bar inventory, voucher expiry (§§ 195, 199 BGB), fair groups, handover checklists."
+2026-12-17T19:25:33Z,proxy-string-kit,1.0.0,Volt Yazilim <support@hasproxy.com>,MIT,30569,"Zero-dependency Python parser, normalizer, geo/sticky builder, and Chromium MV3 auth extension generator for HTTP(S) & SOCKS5 proxies."
+2026-12-17T19:25:36Z,serp-geo-rank-tracker,1.0.0,Volt Yazilim <support@hasproxy.com>,MIT,27095,"Zero-dependency multi-country localized SEO, hreflang, redirect, and regional price verifier over geo-targeted residential proxies."
+2026-12-17T19:26:36Z,email-security-utils,1.0.0,"""Marvin Mörsberger (MoersbergerIT)"" <kontakt@moersbergerit.de>",MIT,8836,Zero-dependency DMARC (RFC 7489) and SPF (RFC 7208) record parsers plus AES-256-GCM ephemeral note encryption reference.
+2026-12-17T19:26:40Z,handwerk-planung-de,1.0.0,"""Marvin Mörsberger (MoersbergerIT)"" <kontakt@moersbergerit.de>",MIT,11756,"Zero-dependency calculation utilities for German crafts, workshops, procurement (EU thresholds 2026/2027), CNC delivery planning, farrier schedules, and real estate."
+2026-12-17T19:26:43Z,fristen-rechner-de,1.0.0,"""Marvin Mörsberger (MoersbergerIT)"" <kontakt@moersbergerit.de>",MIT,10263,"Zero-dependency calculator for German statutory notice periods (BGB, TKG), administrative appeal deadlines (SGG, VwGO, AO incl. 4-day postal rule), and SGB XI care benefits."
+2026-12-17T19:26:55Z,florast,0.0.1,Felipe Flores <felipe.ignacio.geo@gmail.com>,LicenseRef-FloRast-1.1,8533971,"Motor ráster en Rust para imágenes satelitales a gran escala, que no congela ni cierra la aplicación anfitriona (QGIS)"
+2026-12-17T19:27:06Z,justworks-python-sdk,1.0.0,,Apache-2.0,488089,Typed Justworks OpenAPI client with company API keys and managed OAuth
+2026-12-17T19:27:32Z,atmd-data-tools,0.4.0,CDPHE Air Pollution Control Division,MIT,67950,Lightweight Python discovery and query tools for the CDPHE Air Toxics Monitoring Database (ATMD) AQDx v3 lake.
+2026-12-17T19:28:15Z,mailcheck-api-client,1.0.0,"""Marvin Mörsberger (MoersbergerIT)"" <kontakt@moersbergerit.de>",MIT,9382,Zero-dependency Python and JavaScript/ESM client for the MailCheck disposable email and alias detection JSON API.
+2026-12-17T19:31:26Z,safer-med,1.0.1,"Durgesh Rao, Shirshendu Layek",MIT,302414,"Modality-dependence audits for multimodal hallucination benchmarks (SAFER, ICLR 2027)"
+2026-12-17T19:32:00Z,swarmauri_guardrail_goaladherence,0.1.0,Jacob Stewart,Apache-2.0,19325,Require a minimum goal alignment score.
+2026-12-17T19:32:37Z,odoo-addon-base-tier-validation-delegation-hr,19.0.1.0.0.3,"360 ERP, Odoo Community Association (OCA)",AGPL-3,28274,Allows employees to delegate tier validation tasks when out of office.
+2026-12-17T19:33:11Z,menzoo,2026a0,ltsim,GPL-3.0-or-later,860104,menzoo - Metaheuristic Evolutionary & Nature-inspired Zoo of Optimization
+2026-12-17T19:33:40Z,alembic-post-deploy,0.1.0,,MIT,28869,Run deferred Alembic migration steps after application rollout.
+2026-12-17T19:35:04Z,swarmauri_guardrail_humanapproval,0.1.0,Jacob Stewart,Apache-2.0,18684,Require explicit approval for a pending operation.
+2026-12-17T19:36:10Z,fast-smart-llm,2.4.0,Dmytro K (fobf),MIT,236065,"High-Throughput & Intelligent LLM Client with Radix Prefix Caching, Constrained Decoding, Zero-Token CPU Reality Gate, and Agentic Tool Engine"
+2026-12-17T19:38:26Z,swarmauri_guardrail_iteration,0.1.0,Jacob Stewart,Apache-2.0,18525,Limit one-based model iterations across a checkpointed run.
+2026-12-17T19:40:07Z,muplay,0.1.1,KoukiOg,MIT,354034,Android 自動操作ライブラリ（MuMuPlayer 対応）＋ FGO 火力計算機を内蔵
+2026-12-17T19:42:19Z,swarmauri_guardrail_loopdetection,0.1.0,Jacob Stewart,Apache-2.0,18992,Detect repeated trailing cycles in execution history.
+2026-12-17T19:43:30Z,whyledger,0.1.1,,MIT,24012,"Explicit, project-local decision memory for agents and humans"
+2026-12-17T19:44:53Z,foreman-desk,0.0.1,Cody Bushnell,Apache-2.0,48728,"Turns requests in your issue tracker into tracked, permissioned work on your own infrastructure."
+2026-12-17T19:45:29Z,swarmauri_guardrail_not,0.1.0,Jacob Stewart,Apache-2.0,18493,Invert a guardrail decision without claiming its quota.
+2026-12-17T19:46:05Z,expect-observe-dashboard,0.6.0,Marcos Bressan,MIT,340258,"Watch ExpectObserve machines run, from a local web page."
+2026-12-17T19:46:19Z,prism-ai-acp,0.1.0,Particle Academy,MIT,269426,"Agent Client Protocol (ACP) client for Python: drive the signed-in Claude and Codex CLIs. Windows, zero runtime dependencies."
+2026-12-17T19:47:14Z,pyquotient,0.1.0,"Lamine Diop, Charles A. Kamhoua",MIT,100637,"The methods of the paper Universal Privacy Is All-or-Nothing: exact comparisons of releases, the price of universality, certified hard codes, and the paper's attackers and analyses."
+2026-12-17T19:47:20Z,colmena-mcp,0.2.0,devenir-comun contributors,Apache-2.0,365799,"Colmena — local deterministic, $0-LLM code-intelligence MCP server for coding agents"
+2026-12-17T19:47:22Z,kubed-mcp-kb,0.1.1,Kelly <admin@kellyferrone.com>,MIT,1172331,"An MCP knowledge base: skills, prompts and agent material collected from git, WebDAV and folders into one catalogue, served as resources, or as tools for clients without them."
+2026-12-17T19:48:36Z,swarmauri_guardrail_outputsize,0.1.0,Jacob Stewart,Apache-2.0,18894,Bound response size in bytes.
+2026-12-17T19:48:50Z,pysubshell,2026.12.17.0,Ann T Ropea <bedhanger@gmx.de>,MIT,7251,Run Python code in a subshell
+2026-12-17T19:50:46Z,kubed-selenium-flow,0.4.1,kubed-io,MIT,2903739,"MCP server that drives a Selenium Grid browser, and serves the same actions as plain HTTP endpoints"
+2026-12-17T19:51:38Z,swarmauri_guardrail_path,0.1.0,Jacob Stewart,Apache-2.0,19220,Restrict resolved paths to configured local roots.
+2026-12-17T19:53:01Z,kubed-hotline,0.7.2,kubed-io,MIT,1166684,An A2A and MCP hub that bridges interactive coding agents with cluster and remote agentic backends.
+2026-12-17T19:54:12Z,gbff-toolbox,0.1.0,Jakub Gruszka,,20808615,Fast GenBank Flat File (GBFF) parser with a Rust core and a Python API
+2026-12-17T19:54:36Z,swarmauri_guardrail_pii,0.1.0,Jacob Stewart,Apache-2.0,19111,Check text for common personal data patterns.
+2026-12-17T19:57:35Z,swarmauri_guardrail_progress,0.1.0,Jacob Stewart,Apache-2.0,18583,Limit consecutive steps without recorded progress.
+2026-12-17T19:58:07Z,quantlogix,1.17.0,QuantLogix <support@quantlogix.ai>,MIT,98293,"Python SDK for the QuantLogix market-intelligence API — signals, screener, private markets, and AI agents, pandas-native."
+2026-12-17T20:00:35Z,swarmauri_guardrail_ratelimit,0.1.0,Jacob Stewart,Apache-2.0,19259,Limit admissions using a shared in-process token bucket.
+2026-12-17T20:01:18Z,jmapy-vacationresponse,0.1.0,Nathan Zilora,MIT,16997,JMAP Vacation Response (RFC 8621) capability for the jmapy client
+2026-12-17T20:03:09Z,tapory,0.1.0,,Apache-2.0,48752,"Team memory for coding agents: the Tapory CLI, MCP server and daemon"
+2026-12-17T20:03:11Z,bfx-telemetry,0.0.0,Plasmidsaurus,,1453,Name reserved by Plasmidsaurus. This is an empty placeholder.
+2026-12-17T20:03:12Z,expression-matrix-tools,0.0.0,Plasmidsaurus,,1574,Name reserved by Plasmidsaurus. This is an empty placeholder.
+2026-12-17T20:03:13Z,illumina-core,0.0.0,Plasmidsaurus,,1452,Name reserved by Plasmidsaurus. This is an empty placeholder.
+2026-12-17T20:03:14Z,ont-barcode-demux,0.0.0,Plasmidsaurus,,1499,Name reserved by Plasmidsaurus. This is an empty placeholder.
+2026-12-17T20:04:43Z,swarmauri_guardrail_recursion,0.1.0,Jacob Stewart,Apache-2.0,18575,Reject calls above a configured nesting depth.
+2026-12-17T20:05:00Z,trending-new,0.2.1,Nicolas Schuler,MIT,525285,"GitHub Trending and Best GitHub Repos in your terminal, minus everything you've already seen."
+2026-12-17T20:08:08Z,swarmauri_guardrail_schema,0.1.0,Jacob Stewart,Apache-2.0,19043,Check structured payloads against a JSON Schema Draft 2020-12 document.
+2026-12-17T20:10:19Z,ck-radius,0.1.0,"Seong Woo Ahn, José Lucas De Melo Costa, Alessandro Leite, Raphaël Minato, Fabrice Popineau, Arpad…",MIT,1256577,Exact breakdown radius for causal adjustment sets under background knowledge in CPDAGs/MPDAGs
+2026-12-17T20:11:14Z,hooksplit,0.1.0,Mohammed Hossain,MIT,362712,"Self-hosted inbound webhook gateway: verify, persist, inspect, replay, and split live webhooks to production and localhost."
+2026-12-17T20:11:20Z,swarmauri_guardrail_semanticcontent,0.1.0,Jacob Stewart,Apache-2.0,19267,Reject content above a semantic risk threshold.
+2026-12-17T20:12:09Z,pyragy,0.1.0,pyragy contributors,GPL-3.0-or-later,61968,Turkmen writing-system conversion (Latin/Cyrillic/Arabic) and cross-script fuzzy search.
+2026-12-17T20:13:47Z,swarmauri_guardrail_sideeffect,0.1.0,Jacob Stewart,Apache-2.0,18702,Restrict declared operation side effects.
+2026-12-17T20:15:37Z,rillside-ai,0.1.0,Rillside,MIT,8627,Python SDK for Rillside AI
+2026-12-17T20:16:24Z,redactar,2.0.0,,,2836,La herramienta de Maquina de escribir
+2026-12-17T20:16:25Z,swarmauri_guardrail_time,0.1.0,Jacob Stewart,Apache-2.0,18554,Deny work at or beyond the configured elapsed time limit.
+2026-12-17T20:19:30Z,fmripost,0.1.0,The NiPreps Developers <nipreps@gmail.com>,Apache-2.0,124896,Shared code for the fMRIPost tools that postprocess fMRIPrep derivatives
+2026-12-17T20:20:04Z,swarmauri_guardrail_token,0.1.0,Jacob Stewart,Apache-2.0,18837,"Limit input, planned output and cumulative token usage."
