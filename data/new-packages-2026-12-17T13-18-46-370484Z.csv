@@ -1,0 +1,50 @@
+created_at,package,version,author,license,size,summary
+2026-12-17T12:23:41Z,triagehawk-pro,0.0.1,Chetan,MIT,4428,Name held for TriageHawk Pro. This package contains no code. The free tool is: pip install triagehawk
+2026-12-17T12:25:22Z,phylogyver,0.2.0,Adrián A. Davín,MIT,154159,"Prepare genome-evolution datasets (genomes, species trees, gene families) for reconciliation software"
+2026-12-17T12:26:13Z,zvenoai,0.1.0,ZvenoAI <support@zveno.ai>,Apache-2.0,463650,"Official Python SDK for ZvenoAI: hundreds of AI models behind one API key, billed in rubles"
+2026-12-17T12:28:27Z,kinetiq,0.2.0,Md Rifat Islam,MIT,482526,Reproducible enzyme kinetics and dose-response analysis with uncertainty and model comparison
+2026-12-17T12:30:56Z,faultline-mcp,0.1.0,Faultline Contributors,MIT,80774,"Strictly read-only, provider-agnostic MCP server for automated incident triage and root-cause analysis"
+2026-12-17T12:32:10Z,linkml-incremental-validator,0.2.0,Seokhyeon Kim,Apache-2.0,129310,Relational constraints and dependency-aware incremental checks for LinkML
+2026-12-17T12:35:31Z,circuitpython-adafruit-dht,0.1.0,,MIT,9429,Minimal DHT11/DHT21/DHT22 temperature and humidity driver; a simplified fork of adafruit-circuitpython-dht.
+2026-12-17T12:35:37Z,research-skills-tools,0.1.0,,MIT,40205,"Command-line tools for reproducible research: paper consistency checks, numbers registry, revision diffs, and evidence integrity."
+2026-12-17T12:38:26Z,kubescryer,0.1.0,Spencer Clark,Apache-2.0,5907556,"Local, read-only Kubernetes explorer: ask a question, get an interactive visual answer."
+2026-12-17T12:38:35Z,seaf-receipt,0.1.0,,,44144,Квиток телеметрии запуска инструментов SEAF (seaf.archgov.receipt.v1)
+2026-12-17T12:40:51Z,skytale,0.0.14,,BUSL-1.1,40747,"Checks lockfiles, SBOMs and vendored source against OSV. Every search is FHE-encrypted locally."
+2026-12-17T12:41:02Z,petlium,0.1.0,,MIT,8803,Official Python client for Petlium
+2026-12-17T12:41:30Z,swarmauri_agent_execution,0.1.0,Jacob Stewart,Apache-2.0,33112,"Coordinate bounded task decisions, checkpoints and human review."
+2026-12-17T12:42:10Z,devtestapi,1.0.0,Musab Dawood,MIT,45125,A local-first CLI API testing environment
+2026-12-17T12:42:58Z,bec-binding-tools,0.2.1,,BSD-3-Clause,81461,"Build, audit and test PySide6 (Shiboken6) binding wheels"
+2026-12-17T12:44:30Z,lorefile,0.4.25,,Apache-2.0,141932940,"A team's business knowledge in plain YAML files, for AI agents: check an action against its guardrails from Python, and the lorefile program (MCP server, command line, web page) in the same install."
+2026-12-17T12:44:39Z,swarmauri_browser_extension,0.1.0,Jacob Stewart,Apache-2.0,21370,Control an authorized tab through an extension messaging bridge.
+2026-12-17T12:45:59Z,netbox-backupjobs,0.1.0,Bart Van der Biest <bart@zimmo.be>,MIT,127539,NetBox plugin to document Veeam Backup & Replication backup jobs and backup copy jobs
+2026-12-17T12:46:55Z,tcrkit,0.0.1,celinealbalaa,MIT,4819,"Placeholder release for tcrkit, a T-cell receptor repertoire analysis toolkit (under development)."
+2026-12-17T12:47:19Z,swarmauri_browser_playwright,0.1.0,Jacob Stewart,Apache-2.0,21574,"Control Chromium, Firefox and WebKit pages with Playwright."
+2026-12-17T12:47:37Z,spi-spy,1.2.0,Michael Jahn <jahn@mpusp.mpg.de>,MIT,411243,Detect Salmonella pathogenicity islands in genome assemblies
+2026-12-17T12:47:43Z,findemailapi,1.0.0,FindEmailAPI,,3566,"Work email lookup, bulk verification and domain health checks with FindEmailAPI"
+2026-12-17T12:48:43Z,rb-bing-webmaster,0.1.0,Roman Bolandau,,242975,"Bing Webmaster Tools API and IndexNow: sites, search analytics, URL inspection, URL submission, crawl diagnostics, sitemaps, links."
+2026-12-17T12:49:57Z,x402-cron-poller,0.1.0,,MIT,18655,"Zero-dependency 24/7 cron poller for Radar x402 / MCP data APIs (crypto fear & greed, Solana rug check, IBAN, email-auth, central-bank rates). Free 100-call trial key or $5 Prepaid Pass, or keyless U…"
+2026-12-17T12:50:16Z,swarmauri_browser_selenium,0.1.0,Jacob Stewart,Apache-2.0,19867,Drive browser sessions through Selenium WebDriver.
+2026-12-17T12:52:40Z,relaptop,1.20261217.1191213,Yuan-Yi Chang <changyy.csie@gmail.com>,MIT,102233,"Turn a MacBook Air (2014) into a macOS + Ubuntu 24.04 dual-boot machine over SSH, and switch between them remotely."
+2026-12-17T12:53:14Z,swarmauri_client_a2a,0.1.0,Jacob Stewart,Apache-2.0,18670,Discover agent cards and delegate messages over A2A JSON-RPC.
+2026-12-17T12:55:02Z,triagehawk,0.5.0,Chetan,MIT,179198,"Turn customer requests into a problem, a KPI, a routine-or-creative lane and a priority. Offline rules first, opt-in AI with prompt-injection protection."
+2026-12-17T12:56:21Z,superagent-desktop,0.1.0,Nikolai Rozanov <nikolai.rozanov@gmail.com>,AGPL-3.0-only,157776,SuperAgent - a minimal local desktop app for mini-code (local and SSH hosts)
+2026-12-17T12:56:23Z,swarmauri_client_cdp,0.1.0,Jacob Stewart,Apache-2.0,17991,Correlate Chrome DevTools commands and browser events over WebSocket.
+2026-12-17T12:57:30Z,gersnis-tiny-analyst,0.1.0,GERSNIS Tiny Analyst contributors,MIT,150331,"Interactive, human-in-the-loop dataset cleaning for pandas (deterministic rules only)."
+2026-12-17T12:59:03Z,tinybatch,0.1.0,,,7913,Practice a small movie recommendation challenge offline and score your predictions.
+2026-12-17T12:59:49Z,openmetadata-milvus-connector,0.1.0,brody-0125,Apache-2.0,128494,Read-only Milvus discovery for OpenMetadata with field-scoped vector metadata and verified writes
+2026-12-17T13:01:18Z,wagtail-block-dnd,0.1.0,,MIT,23148,Drag StreamField blocks into any compatible parent block or StreamField of the Wagtail admin. Made for Sites Conformes.
+2026-12-17T13:03:56Z,rag-inspector,0.1.0,Muhammad Jaber,MIT,192124,"LangChain-first Python toolkit to inspect retrieved chunks for duplicates, metadata gaps, relevance, diversity, and conflicts"
+2026-12-17T13:04:11Z,partspec-generators,0.1.0,,MIT,326535,Local parametric mechanical parts and mounting datums for build123d
+2026-12-17T13:04:31Z,truststile,0.2.0,TrustStile authors,MIT,34484,Spending guardrails and pre-payment risk checks for AI agents (x402-ready).
+2026-12-17T13:06:04Z,datals,0.1.0,ilias,MIT,35118,"Terminal browser for scientific data files (NetCDF, HDF5, Parquet)"
+2026-12-17T13:06:34Z,swarmauri_client_graphql,0.1.0,Jacob Stewart,Apache-2.0,20242,Discover GraphQL fields and execute parameterized operations.
+2026-12-17T13:09:21Z,dbzq,0.0.1,1874524491@qq.com,MIT,4081,dbzq
+2026-12-17T13:09:43Z,nescn,0.0.1,1874524491@qq.com,MIT,4095,nescn
+2026-12-17T13:09:44Z,swarmauri_client_grpc,0.1.0,Jacob Stewart,Apache-2.0,19629,Discover protobuf service methods and invoke unary RPCs.
+2026-12-17T13:09:49Z,romomo,0.1.0,RoboParty <tech@roboparty.com>,GPL-3.0-only,2145994,Python bindings for the RoboParty ROMOMO joint module motor SDK
+2026-12-17T13:12:11Z,aiojumbo,0.1.0,Erwin Douna <e.douna@gmail.com>,MIT,83747,Asynchronous Python client for the Jumbo supermarket API
+2026-12-17T13:12:28Z,pytrawl,0.1.0,,,14538,"Search, read, stream and write with PyTrawl."
+2026-12-17T13:12:39Z,zongyuan-axiomgate,1.1.0,ZONGYUAN-ROOT <zongyuangen@atomgit.com>,Apache-2.0,75367,脑洞营业中！——元极恒一 · AxiomGate：一次决策入口贯穿全部请求（SOP × RedTeam × 审批闭环）+ AI 治理内核 + 本地持久层根内核
+2026-12-17T13:12:55Z,swarmauri_client_mcp,0.1.0,Jacob Stewart,Apache-2.0,19939,Discover and invoke MCP tools over stdio or Streamable HTTP.
+2026-12-17T13:15:51Z,swarmauri_client_openapi,0.1.0,Jacob Stewart,Apache-2.0,19716,Discover and invoke operations from OpenAPI documents.
+2026-12-17T13:17:29Z,mcp-desc-lint,0.1.0,,MIT,55411,"Find poisoned MCP tool descriptions, rug pulls and risky MCP server configs. CLI, GitHub Action and MCP server."
