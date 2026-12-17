@@ -1,0 +1,39 @@
+created_at,package,version,author,license,size,summary
+2026-12-17T03:20:50Z,polaris-mist,5.0.0,Ziwen Ma,Apache-2.0,337254,"Polaris-Mist: Enterprise LLM Data-Loss-Prevention Gateway via Selective Bidirectional Unmasking, Decoupled Risk Calibration, and Reversible Pseudonymization"
+2026-12-17T03:21:19Z,learnweave,0.1.0,S MUNI HARISH,Apache-2.0,330742,"A framework-agnostic experience-learning system that transforms execution experience, feedback and validated evidence into reusable, context-aware knowledge."
+2026-12-17T03:21:37Z,tigrbl-container-tar,0.4.0,,Apache-2.0,18686,Read and write tar containers with explicit resource limits.
+2026-12-17T03:25:50Z,saiblo-cli,0.3.0,,,269349,Agent-native CLI and modular Agent Skills for the Saiblo AI competition platform
+2026-12-17T03:26:54Z,atomcorrect,0.1.0,,MIT,34634,Reproducible bias correction and evaluation of atmospheric model outputs
+2026-12-17T03:27:59Z,webexposure,0.1.0,seiryth,Apache-2.0,30296,Read-only scanner that finds what your website exposes to the internet.
+2026-12-17T03:31:58Z,tigrbl-container-wav,0.4.0,,Apache-2.0,18898,Read and write wav containers with explicit resource limits.
+2026-12-17T03:33:35Z,ldr-integrations-google-dfareporting,0.1.0.dev0,Sam Kenney <sam.kenney@louder.com.au>,MIT,170129,Async Google API client library for dfareporting
+2026-12-17T03:36:03Z,phantomdep-pr-gate,0.3.1,RakTikoo,MIT,65677,"Audit only the dependencies a pull request adds: phantom packages, typosquats, and newborn or barely-downloaded names on npm/PyPI. Stdlib-only CLI + GitHub Action."
+2026-12-17T03:36:21Z,stranger-suite,0.1.1,RakTikoo,MIT,38693,Fresh-eyes testing: Fresh-Eyes follows your README like a brand-new user and reports where a stranger gets stuck; Stranger API checks whether an AI agent can use your API from the docs alone.
+2026-12-17T03:37:39Z,dex-connector-heap,0.2.0,,MIT,90882,Heap connector for Dex Flows
+2026-12-17T03:39:18Z,dex-connector-hootsuite,0.2.0,,MIT,114521,Hootsuite connector for Dex Flows
+2026-12-17T03:40:54Z,dex-connector-insightly,0.3.0,,MIT,106951,Insightly connector for Dex Flows
+2026-12-17T03:41:35Z,seer-config-parser,2026.12.17,Nattsu39,MIT,321361,赛尔号 Unity 客户端二进制配置解析器及结果类型定义
+2026-12-17T03:42:15Z,onceagainpdf,1.0,,,27947,
+2026-12-17T03:43:52Z,qiskit-ojanvu,0.1.0,Ojanvu Quantum Labs <hello@ojanvu.com>,Apache-2.0,31144,Official Qiskit BackendV2 provider for Ojanvu Planck 2 room-temperature optical quantum processors.
+2026-12-17T03:44:12Z,reewii-open-data,2.2.0,ReeWii,CC-BY-4.0,54059,"US furniture dimensions and clearance data - 24 tables, 275 rows, inches. Closed size plus the clearance each piece needs in use."
+2026-12-17T03:44:24Z,llama-index-tools-grades,0.1.0,grades,MIT,17597,"Grades.com review management tools for LlamaIndex agents: search Google reviews, summarize ratings, draft replies and send review requests"
+2026-12-17T03:45:10Z,foldjet,0.2.1,Sanggeun Park <psk6950@snu.ac.kr>,MIT AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause,1635285,"Fast biomolecular structure prediction: Boltz-2, OpenFold3, Protenix, Chai-1 and more on one CUDA engine"
+2026-12-17T03:46:05Z,magixs,0.1.0,"""Roy T. Smart"" <roytsmart@gmail.com>",BSD-3-Clause,64665,A Python library for modeling the Marshall Grazing Incidence X-ray Spectrometer (MaGIXS).
+2026-12-17T03:48:15Z,apk-xray,0.0.0,FlyPhantomFly,,3082,Placeholder release. The apk-xray scanner is not published yet.
+2026-12-17T03:50:29Z,agentbuilder-offline,0.1.1,Agent Builder,UNLICENSED,295738,"Local-first Agent Builder CLI: scaffold, validate, and upload LangGraph agents to Agent Builder"
+2026-12-17T03:52:52Z,py2mlog,0.1.1,FranticToaster1024,MIT,186731,A python to mindustry logic (mlog) compiler.
+2026-12-17T03:57:56Z,holoio-swarm,0.4.0,,,788473,"HoloIO Swarm ingestion: real local LoRA training, evaluation and serving; one artifact in, one gated expert out"
+2026-12-17T03:59:09Z,uaraf,2612.0,"""Ahmed H. Bayoumy"" <ahmed.bayoumy@mail.mcgill.ca>",GPL-3.0-or-later,302524,Uncertainty-aware relative adequacy framework: multimodel management for design optimization.
+2026-12-17T04:03:13Z,ttql,0.1.1,Lakshmi Ganapathi Kodi,MIT,41435,Turn natural language questions into validated SQLite queries and local results.
+2026-12-17T04:03:34Z,ai-edge-litert-sdk-nvidia,2.5.0,Google AI Edge Authors,Apache 2.0,8134,NVIDIA TensorRT-RTX SDK for AI Edge LiteRT
+2026-12-17T04:03:36Z,ai-edge-litert-sdk-apple-coreai,2.5.0,Google AI Edge Authors,Apache 2.0,7209,Apple Core AI SDK for AI Edge LiteRT
+2026-12-17T04:04:13Z,mepd,0.0.2,Jan Estrada Pabon,MIT,36789823,"Reaction paths, transition states and reaction networks: path searches, TS optimization with IRC checks, conformer channels and QM/MM"
+2026-12-17T04:06:37Z,lampic,0.1.0,,MIT,198884,"Pre-training data-quality gate for robot learning datasets (LeRobot, MCAP, HDF5)"
+2026-12-17T04:07:09Z,rainborn,0.0.1,Yasas Wijesuriya,MIT,6649,A framework for interactive flood simulation.
+2026-12-17T04:07:13Z,cachetrace,0.1.0,Iftekhar Ahmed Ishan,MIT,61545,Offline zero-dependency CLI that traces prompt-cache invalidations across OpenAI Codex and Claude Code JSONL transcripts.
+2026-12-17T04:10:47Z,agenthands-live,0.2.0,,MIT,42564,"Python SDK for agenthands.sh: live video & world models (open, keep alive, settle a real-time session) and the /v1/videos generation API."
+2026-12-17T04:12:04Z,lendsqr,0.2.0,Lendsqr <engineering@lendsqr.com>,MIT,139507,Official Python library for the Lendsqr API
+2026-12-17T04:13:53Z,glynne-ax-fit,0.1.0,,MIT,42074,Hardware analyzer and local LLM recommender for GLYNNE Open-Weights Library
+2026-12-17T04:13:57Z,tokenscope-ai,0.9.0,,Apache-2.0,831754,"Local-first profiler for AI agent token usage, context waste and cache behaviour (Hermes Agent, Claude Code, OpenTelemetry)"
+2026-12-17T04:15:10Z,modeldock-control,1.0.0,,Apache-2.0,1215344,Your local AI environment. One control center.
+2026-12-17T04:18:02Z,squarivo,0.0.1,,,380,Squarivo — a disk space analyzer. Coming soon.
