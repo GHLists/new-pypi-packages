@@ -1,69 +1,13 @@
 {
   "list": {
-    "count": 41,
-    "from": "2026-12-17T21:21:10.839549Z",
-    "path": "data/new-packages-2026-12-17T22-18-44-910891Z.csv",
-    "to": "2026-12-17T22:18:44.910891Z"
+    "count": 34,
+    "from": "2026-12-17T22:18:44.910891Z",
+    "path": "data/new-packages-2026-12-17T23-18-45-733238Z.csv",
+    "to": "2026-12-17T23:18:45.733238Z"
   },
   "pending": [
     {
       "attempts": 4,
-      "created_at": "2026-12-17T18:30:44Z",
-      "package": "acc-discovery",
-      "since": "2026-12-17T18:19:52.877229Z",
-      "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-17T18:24:40Z",
-      "package": "akinon-dev",
-      "since": "2026-12-17T18:19:52.877229Z",
-      "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-17T18:24:53Z",
-      "package": "akinon-omnicore",
-      "since": "2026-12-17T18:19:52.877229Z",
-      "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-17T18:28:35Z",
-      "package": "akinon-omnishop",
-      "since": "2026-12-17T18:19:52.877229Z",
-      "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-17T18:30:11Z",
-      "package": "akinon-omnishop-starter",
-      "since": "2026-12-17T18:19:52.877229Z",
-      "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-17T18:29:41Z",
-      "package": "akinon-omnitron",
-      "since": "2026-12-17T18:19:52.877229Z",
-      "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-17T18:30:19Z",
-      "package": "akinon-omnitron-starter",
-      "since": "2026-12-17T18:19:52.877229Z",
-      "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-17T18:30:37Z",
-      "package": "akinon-options-metadata",
-      "since": "2026-12-17T18:19:52.877229Z",
-      "version": null
-    },
-    {
-      "attempts": 3,
       "created_at": "2026-12-17T19:58:36Z",
       "package": "diffdb-core-github",
       "since": "2026-12-17T19:20:07.442419Z",
@@ -71,20 +15,27 @@
     },
     {
       "attempts": 1,
-      "created_at": "2026-12-17T22:10:07Z",
-      "package": "mona-mango",
-      "since": "2026-12-17T21:21:10.839549Z",
+      "created_at": "2026-12-17T23:06:20Z",
+      "package": "pypysid",
+      "since": "2026-12-17T22:18:44.910891Z",
       "version": null
     },
     {
-      "attempts": 4,
-      "created_at": "2026-12-17T18:21:44Z",
-      "package": "pyhrev201",
-      "since": "2026-12-17T18:19:52.877229Z",
-      "version": "1.0.0"
+      "attempts": 1,
+      "created_at": "2026-12-17T23:12:17Z",
+      "package": "respan-instrumentation-kernel",
+      "since": "2026-12-17T22:18:44.910891Z",
+      "version": null
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-17T22:56:10Z",
+      "package": "tilpy",
+      "since": "2026-12-17T22:18:44.910891Z",
+      "version": "0.0.1"
     }
   ],
-  "serial": 45298888,
+  "serial": 45301164,
   "source_truncated": false,
-  "window": "2026-12-17T22:18:44.910891Z"
+  "window": "2026-12-17T23:18:45.733238Z"
 }

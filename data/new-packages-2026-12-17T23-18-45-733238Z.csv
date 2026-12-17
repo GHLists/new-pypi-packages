@@ -1,0 +1,35 @@
+created_at,package,version,author,license,size,summary
+2026-12-17T22:10:07Z,mona-mango,0.0.2,"Angel L. P., Maria Barranco-Altirriba, André Ferreira Cunha",GPL-3.0-or-later,51158033,Microbial Association Networks using GMLs on Omics data (MANGO)
+2026-12-17T22:22:47Z,subduing,1.0.0,,,80274,Moteur unifié PST et systèmes d'intelligence AI
+2026-12-17T22:23:40Z,subduing-pst,1.0.5,,,744030,Moteur unifié PST et systèmes complets d'intelligence AI (SUBDUING)
+2026-12-17T22:28:57Z,promptempo,0.1.0,Amol Venkataraman,LGPL-3.0-or-later,1692520,"Usage, cost and habits across every AI coding tool on your machine: local dashboard, CLI, TUI, share posters and signed stats."
+2026-12-17T22:32:30Z,shisa-soku,0.7.0,Shisa AI,Apache-2.0,225432,"Talk to Shisa Soku 2.1, DE-1 and DE-2 decision models: typed questions in, typed answers out"
+2026-12-17T22:32:34Z,platform-encryption,0.2.1,BCBP Solutions FZC LLC,Apache-2.0,711826,"Python implementation of Encryption Protocol v1 for platform services: OpenBao transit unwrap, AES-256-GCM streaming objects and per-tenant key binding, byte-compatible with platform-encryption."
+2026-12-17T22:33:03Z,stoner-measurement-pressure,0.1.0b1,,MIT,184429,Pressure gauge and mass-flow controller extension for Stoner Measurement
+2026-12-17T22:33:12Z,invisibilia,0.1.0,,MIT,1440413,"Self-hosted, open-source personal data removal: send, track and repeat deletion requests to data brokers."
+2026-12-17T22:33:45Z,stoner-measurement-xray,0.1.0b1,,MIT,179237,X-ray diffractometer controller and sequence plugins for Stoner Measurement
+2026-12-17T22:36:14Z,alpha-gpx,0.7.0,DmitryVas123,MIT,4316612,ALPHA: deterministic analysis of GPX planned routes and recorded activities
+2026-12-17T22:39:58Z,skpatch,0.1.0,smilinTux,AGPL-3.0-or-later,121718,"Pin, inventory, scan and patch every image on a schedule. Same-day for critical, weekly for the rest."
+2026-12-17T22:39:59Z,skrender,0.1.0,,MIT,8983,Descriptor→deploy: render one app.yaml into a Swarm stack AND K8s manifests (secrets/HA/networks wired).
+2026-12-17T22:40:07Z,skcot,0.1.0,smilinTux <chefboyrdave2.1@gmail.com>,,126058,
+2026-12-17T22:40:36Z,openai-skydive,0.1.0,,,50469,Unofficial headless WebRTC client for Skydive sessions
+2026-12-17T22:41:41Z,skseal,0.1.0,"""smilinTux.org"" <hello@smilintux.org>",MIT,155064,"Sovereign document signing — PGP-backed, legally binding, no middleman."
+2026-12-17T22:42:01Z,jsongreipr,0.1.0,,ISC,193433,Python 標準の json に準じたインタフェースを持つ純 Python 製の JSON シリアライザ
+2026-12-17T22:42:35Z,kaizen-ai-sdk,0.25.0,Kaizen AI Systems <dev@kaizenaisystems.com>,MIT,122569,"Official Python SDK for Kaizen AI Systems - Akuma, Enzan, Sōzō"
+2026-12-17T22:45:11Z,sksovereign-agent,0.2.0,"""smilinTux.org"" <hello@smilintux.org>",GPL-3.0-or-later,28355,"Sovereign Agent SDK — one package to build AI agents with CapAuth identity, SKMemory persistence, SKChat messaging, and SKComm transport"
+2026-12-17T22:45:19Z,skref,0.1.0,"""smilinTux.org"" <hello@smilintux.org>",GPL-3.0-or-later,113155,"Sovereign encrypted reference vaults — FUSE mount, GPG-at-rest, any backend"
+2026-12-17T22:47:55Z,skmem-core,0.1.0,"Chef (David), Lumina",Apache-2.0,7609344,Rust engine for skmemory (PyO3 bindings): the Python import is skmem_core
+2026-12-17T22:48:57Z,wooddatafeeds-mcp,1.0.1,Wood Data Feeds <contact@wooddatafeeds.com>,MIT,72500,"Model Context Protocol (MCP) server for Wood Data Feeds AWS Marketplace APIs: SEC Form D, Federal Lobbying, Clinical Trials, Email Domain Security, and Website Tech Stack Lookup"
+2026-12-17T22:49:00Z,docx-compiler,1.0.5,G43c65d1,MIT,393479,DFM + TOML -> DOCX 排版编译器
+2026-12-17T22:51:31Z,pickable,0.1.1,Pickable,Apache-2.0,261771,"Deterministic, read-only agent-readiness checks for a site or MCP server, including localhost, plus a local MCP server for coding agents."
+2026-12-17T22:52:08Z,complead-signals,0.1.0rc7,OpenAPI Generator community,Apache-2.0,72449,complead Signals API (v3) client for Python with OAuth client credentials built in
+2026-12-17T22:53:09Z,mickro-factory,0.1.0,Michał Murawski,MIT,141496,"A small DSL for orchestrating agent harnesses, checks and people"
+2026-12-17T22:53:34Z,autopytranslator,2.0.0,Usama Aininou,MIT,1997722,"Autopytranslator is intelligent python library and commandline to translate py projects automatically, with the translation provider of your choice."
+2026-12-17T22:55:59Z,kicad-python-nightly,0.10.0.dev2026121722504800000383,The KiCad Development Team,MIT,674579,KiCad API Python Bindings
+2026-12-17T22:56:51Z,preternix,1.0.0,Preternix,MIT,128839,"Call 17 Apify Actors from Python with typed inputs, per-run spend caps and paginated results. Uses only the standard library."
+2026-12-17T23:02:47Z,tulsi,0.0.2,,,340016,A lightweight Python library for generating and manipulating multidimensional scalar fields.
+2026-12-17T23:06:50Z,execit,0.1.0,Luke Burkholder,MIT,71386,"Run explicit model requests with mandatory constraints, streaming and execution evidence"
+2026-12-17T23:10:45Z,aipass-medic,0.0.1,AIPass,MIT,2052,Reserved for the AIPass project. Code arrives with 0.1.0.
+2026-12-17T23:11:48Z,hegemony-steps-gnmi,0.72.0,,AGPL-3.0-or-later AND Apache-2.0,143015,"gNMI step handlers (get, set) for Hegemony"
+2026-12-17T23:13:03Z,pypsid,0.1.0,Josh Bailey <josh@overlyspecific.com>,Apache-2.0,36095,"Read, write and check PSID/RSID (.sid) C64 music files."
+2026-12-17T23:18:43Z,pteval,1.0.3,Mahdi Amjadi Kolour <Mahdi.Amjadi.k@gmail.com>,"MIT License Copyright (c) 2024 Mahdi Amjadi Kolour Permission is hereby granted, free of charge, to…",119356,"A PyTorch model evaluation toolkit for parameters, FLOPs, MACs, storage size, GPU memory, inference latency, and throughput benchmarking."
