@@ -1,0 +1,29 @@
+created_at,package,version,author,license,size,summary
+2026-12-17T00:21:58Z,bclearer-boro,0.1.0,BORO Solutions Ltd.,AGPL-3.0-or-later,804141,"BORO's packages for bCLEARer, carried unchanged until BORO publishes them."
+2026-12-17T00:24:18Z,tigrbl-codec-mp3,0.4.0,,Apache-2.0,17788,Encode and decode mp3 streams with per-direction state.
+2026-12-17T00:25:19Z,baitmesh,0.1.0,adamgraymon <adamgraymon@users.noreply.github.com>,MIT,19912,"Zero-dependency thin Python CLI & SDK for BaitMesh — polymorphic decoy .env/camouflage lures, real-time intrusion alerts, and Ed25519-signed pay-per-catch forensics."
+2026-12-17T00:29:30Z,agent-trust-gate,1.0.0,Samer Alnemari,MIT,6873,Zero-dependency Python client for AgentTrustGate on-chain AI agent reputation and HTTP 402 access verification on Base.
+2026-12-17T00:29:51Z,tappyPD,0.1.0,Tahereh Zarrat Ehsan,Apache-2.0,11718485,Video-based quantification of motor characteristics in Parkinson's disease
+2026-12-17T00:30:16Z,agentnodes,0.7.0,sn0wfree,MIT,5033669,可自我进化的 Agent 框架 — 四层单向依赖 + 能力端口化 + RSI 闭环
+2026-12-17T00:35:37Z,tigrbl-codec-opus,0.4.0,,Apache-2.0,17797,Encode and decode opus streams with per-direction state.
+2026-12-17T00:40:54Z,linkedin-mcp-server-suite,4.34.0,Rimon Hanna,Apache-2.0,2823162,"MCP server that gives AI assistants like Claude access to LinkedIn profiles, companies, and job postings through the user's own browser session."
+2026-12-17T00:43:07Z,xrdconv,0.1.0,Paulo Ernesto,MIT,101086,"Read, write and convert X-ray powder diffraction file formats (Bruker RAW/BRML, XRDML, Rigaku RAS/RASX, Philips RD/UDF, GSAS, XY and more)"
+2026-12-17T00:43:36Z,shanjing-ecommerce-api,0.1.0,"""Shanjing Inc."" <dream@shanjing-inc.com>",MIT,18615,"Official zero-dependency Python SDK and CLI for Shanjing Ecommerce API — Taobao & Tmall automated procurement and ordering REST gateway for overseas CRMs, ERPs, and AI agents."
+2026-12-17T00:45:01Z,asa-gateway,0.3.0,Kent Badgero (North-Cyber),Apache-2.0,65956,Open-Source Agentic Policy Engine & MCP 2026-07-28 Runtime Security Gateway
+2026-12-17T00:45:39Z,failuremode,0.1.0,FailureMode Contributors,MIT OR Apache-2.0,138727,"Python SDK for FailureMode, silent failure detection for AI agents. No dependencies; scrubs secrets before sending."
+2026-12-17T00:46:41Z,tigrbl-codec-pcm,0.4.0,,Apache-2.0,18301,Encode and decode pcm streams with per-direction state.
+2026-12-17T00:46:49Z,re2-pyodide,1.1.20261208,,BSD-3-Clause AND Apache-2.0,208186,Google's RE2 regular expression engine and Python bindings for Pyodide
+2026-12-17T00:46:58Z,tupl-client,0.1.0,,Apache-2.0,53224,"Python client for tupl, a relationship-based access control server"
+2026-12-17T00:49:11Z,flip-reader,0.1.1,Matt Hurne,MIT,21195,"Read every text file in a directory one at a time, in a sensible order, on a tiny terminal"
+2026-12-17T00:51:56Z,liddie,0.1.0,Liddie <office@liddie.io>,MIT,37897,"Official Python library for the Liddie crypto payment API. Accept Bitcoin, Ethereum, USDT, USDC and 20+ cryptocurrencies with one API call and a signed webhook."
+2026-12-17T00:55:51Z,tigrbl-codec-vorbis,0.4.0,,Apache-2.0,17840,Encode and decode vorbis streams with per-direction state.
+2026-12-17T00:58:04Z,nnbolt,0.1.0,Lyle Hopkins,BSD-3-Clause,172756,Describe and build neural network architectures with compact notation.
+2026-12-17T00:59:53Z,cbpi4-DigitalInputLED,0.2.1,Brian C Thompson,MIT,38510,CraftBeerPi 4 sensor that mirrors a Raspberry Pi GPIO input on a dashboard actor
+2026-12-17T01:02:01Z,open-neon,0.1.0,Kye Gomez <kye@swarms.world>,,647405,"Single-file PyTorch implementation of a Gemini 4 Neon-inspired Sparse MoE Transformer with Gemma 4 hybrid attention, Attention Residuals, optional encoder-free multimodality, and MTP drafter."
+2026-12-17T01:05:48Z,lcm-loader,0.1.0,Jeff Hykin <jeff.hykin@gmail.com>,MIT,32359,"Import LCM types straight from .lcm files: generated like lcm-gen --python, cached on disk, regenerated when a file changes."
+2026-12-17T01:07:04Z,llmpolypqc,1.0.0,Samir Baladi,MIT,105235,LLMPolyPQC: A Measurement Framework for Evaluating LLM-Generated Post-Quantum Cryptography Migration Artifacts
+2026-12-17T01:09:24Z,tldx-cli,1.6.1,,Apache-2.0,30917119,"Check domain availability across many TLDs, with prefix, suffix and regex permutations"
+2026-12-17T01:09:25Z,notshapely,0.1.0,,,23550106,
+2026-12-17T01:10:18Z,paintedfate-bazi,0.7.0,,Apache-2.0 AND CC-BY-SA-4.0,1661068,"Offline BaZi Four Pillars engine, Chinese classics search and MCP server"
+2026-12-17T01:12:51Z,interpolant,0.2.4,,LicenseRef-Proprietary,40900732,"A permission layer for AI agents: scope a job, hold the credential, record every call."
+2026-12-17T01:14:49Z,klarion-guard,1.0.1,,"MIT License Copyright (c) 2026 Klarion Technologies, INC. Permission is hereby granted, free of cha…",20540,Zero-dependency Anti-AI-Agent defense SDK for Klarion Guard Cloud (https://klarion.sh) with FastAPI/Starlette ASGI middleware.
