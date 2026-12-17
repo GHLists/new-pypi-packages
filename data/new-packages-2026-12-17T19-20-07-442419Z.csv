@@ -1,0 +1,41 @@
+created_at,package,version,author,license,size,summary
+2026-12-17T18:21:02Z,timem-core,0.3.0,timem contributors,MIT,123812,Local temporal memory with bounded cross-stream reasoning and traceable evidence
+2026-12-17T18:22:30Z,cvassembler,1.0.0,pvpeuve <userandroidsp@gmail.com>,MIT,25563,A modular CV framework tool
+2026-12-17T18:27:21Z,sprigix,0.0.1,,,2475,"Placeholder for Sprigix, which keeps an app's dependencies up to date. Not released yet: see https://sprigix.com"
+2026-12-17T18:28:07Z,datahose-hyperliquid-fast,0.0.0,,MIT OR Apache-2.0,11600,"Placeholder: the Rust backend of datahose-hyperliquid, first release 1.0.0"
+2026-12-17T18:28:40Z,micrybrowser,0.1.2,,MIT,160838,Stealth browser wrapper around AdsPower SunBrowser for Playwright; each release pins a tested SunBrowser build.
+2026-12-17T18:28:46Z,opencct,0.2.0,,MIT OR Apache-2.0,10493197,Discrete-event simulation of call centers
+2026-12-17T18:29:50Z,open-studio-harness,0.1.1,Open Studio Harness Contributors,Apache-2.0,170675,"Open-source Higgsfield-style multi-model AI image, cinema & Blender 3D studio with decentralized GPU contributor nodes and MECHA (MCH) reward ledger."
+2026-12-17T18:31:33Z,mergereceipt,1.0.0,Gamakon Ltd,Apache-2.0,233384,"The work of one model, checked by a different one — with a one-screen receipt per landing"
+2026-12-17T18:31:41Z,torch-ojanvu,0.1.0,Ojanvu Quantum Labs <contact@ojanvu.com>,Apache-2.0,33321,Quantum-accelerated PyTorch & HuggingFace mixed-precision model compression powered by Ojanvu Planck 2 room-temperature 512-variable all-to-all optical QUBO hardware.
+2026-12-17T18:35:39Z,hecras2d,1.0.0,Ehsan Kahrizi,MIT,371112,"Build, run and analyse HEC-RAS 6.x 2D compound-flood models (surge, rivers, rain) from a YAML config or Python"
+2026-12-17T18:43:02Z,mocaos-cortex,2.0.1,Moca OS,Apache-2.0,156119,"Cortex v2 Python SDK — accountable, signed memory for agents. Zero runtime dependencies."
+2026-12-17T18:43:28Z,docgraph-kg,0.1.1,,Apache-2.0,268489,"Any document in. Evidence-backed, version-aware knowledge graph out."
+2026-12-17T18:43:55Z,wasserstein-distance,0.1.2,,,774923,Kantorovich–Wasserstein distances between multi-dimensional histograms via min-cost flow.
+2026-12-17T18:44:28Z,frkl-versions,0.3.0,Markus Binsteiner <markus@frkl.dev>,Apache-2.0,102935,Declarative dependency version management across repositories
+2026-12-17T18:44:33Z,slopcov,0.1.2,,0BSD,13071,"Estimate Slop Coverage, a share of AI contributions in your codebase."
+2026-12-17T18:46:55Z,dict-pretty,0.1.0,Mark Stouffer <1802850+InTEGr8or@users.noreply.github.com>,MIT,51955,"Syntax-highlighting, auto-paging wrapper and local dictd server setup for dict"
+2026-12-17T18:48:00Z,se-adapter-mmt,0.1.1,Denise Case,MIT,46605,MMT adapter for Structural Explainability MapSpec: reads the structure of native MMT theory morphisms (views) and exposes their declared assignments as MapSpec mapping views.
+2026-12-17T18:51:29Z,crawlgrid,1.1.1,CrawlGrid <contact@crawlgrid.si>,LicenseRef-CrawlGrid-Client,98204,"Official Python SDK for the CrawlGrid web data APIs: Search, Map, Scrape, Batch Scrape, Crawl, Browser, Extract, Monitor, Changes, and business and open-data capabilities."
+2026-12-17T18:52:54Z,langchain-sproutsdata,0.1.0,SproutsData <support@sprouts.ai>,"MIT License Copyright (c) 2026 Sprouts Inc. Permission is hereby granted, free of charge, to any pe…",37272,"The SproutsData tools (search, look-alike, entity lookup) as LangChain tools, and SproutsData search as a retriever"
+2026-12-17T18:57:21Z,swarmauri_guardrail_composite,0.1.2,Jacob Stewart,Apache-2.0,20044,Require every child guardrail to allow an operation. Evaluation stops at the first denial.
+2026-12-17T18:58:25Z,pitstop-queue,0.1.0,,"MIT License Copyright (c) 2026 Recursor Permission is hereby granted, free of charge, to any person…",133246,"Run a coding agent through a queue of tasks, clearing context between each one instead of compacting."
+2026-12-17T18:58:39Z,Eye-of-Greg,0.1.0,Zak. R.,,15260,Terminal rendered eye that tracks your cursor.
+2026-12-17T18:59:38Z,analyzer-agent-api,1.1.2,Analyzer Finance <contact@analyzer.finance>,MIT,21181,"Zero-dependency Python client & MCP stdio bridge for Analyzer Finance Agent API (crypto signals, backtests & optimization over x402 v2 across 7 chains)."
+2026-12-17T19:00:10Z,flecs-capycytor,0.2.1,Derrick Pallas <derrick@pallas.us>,,926743,Add your description here
+2026-12-17T19:00:29Z,swarmauri_guardrail_conditional,0.1.0,Jacob Stewart,Apache-2.0,18916,Select one policy according to a predicate.
+2026-12-17T19:00:38Z,reproit,0.1.0,,MIT,101131,"Repro It shim for Python: op context, deterministic clock, random, UUID, env."
+2026-12-17T19:02:18Z,asept,0.1.0,Mert Akın,Apache-2.0,8352372,Multi-ecosystem dependency and supply-chain control plane
+2026-12-17T19:04:16Z,swarmauri_guardrail_content,0.1.0,Jacob Stewart,Apache-2.0,19060,Reject case-insensitive literal substrings in nested text values.
+2026-12-17T19:04:16Z,voltpass,1.0.0,"""techrelis Sp. z o.o."" <mikolaj@techrelis.com>",MIT,63676,"Deterministic EU Battery Passport (Reg. 2023/1542 & DIN DKE SPEC 99100) validator, Annex XIII tier auditor, GS1 QR checker, and JSON-LD compiler."
+2026-12-17T19:05:51Z,wary-engine,1.0.0a50,Matthew MacKenzie,Apache-2.0,1513746,"One local memory shared across Claude Code, Codex, Antigravity, and MCP so fresh chats inherit your past decisions and corrections, backed by exact quotes from your own transcripts."
+2026-12-17T19:07:21Z,swarmauri_guardrail_conversationsize,0.1.0,Jacob Stewart,Apache-2.0,18949,Limit the number of messages in a transcript.
+2026-12-17T19:08:03Z,stratyper,0.1.0,"Christos Koutras, VIDA Lab, New York University",MIT,64535,Automated semantic type discovery and multi-type annotation for dataset collections
+2026-12-17T19:09:45Z,socks5-udp-checker,1.0.0,Volt Yazilim / HasProxy <support@hasproxy.com>,MIT,29434,"Zero-dependency RFC 1928 SOCKS5 TCP + UDP proxy checker (WebRTC STUN, QUIC/HTTP3, DNS)."
+2026-12-17T19:09:49Z,swarmauri_guardrail_cost,0.1.0,Jacob Stewart,Apache-2.0,22175,Check estimated costs and reserve funds against a fixed or periodically renewed budget.
+2026-12-17T19:13:16Z,pysyshelper201,1.0.4,,,2518,
+2026-12-17T19:13:37Z,typed-ask,0.1.0,,Apache-2.0,5541197,"A narrow, bounded-question decision primitive: ask(question, context, schema) -> {result, confidence}, with pluggable backends. Python bindings for the typed-ask Rust crate."
+2026-12-17T19:13:48Z,swarmauri_guardrail_dataclassification,0.1.0,Jacob Stewart,Apache-2.0,18985,Allow explicitly classified data.
+2026-12-17T19:16:27Z,getscope,1.0.0,Beqa,Apache-2.0,1600416,Scope Guard — local security companion for AI coding agents (CLI: scope)
+2026-12-17T19:16:54Z,swarmauri_guardrail_default,0.1.0,Jacob Stewart,Apache-2.0,18478,Allow explicitly listed operations and deny everything else by default.
+2026-12-17T19:19:58Z,swarmauri_guardrail_delegation,0.1.0,Jacob Stewart,Apache-2.0,18689,Require an approved delegation target.
