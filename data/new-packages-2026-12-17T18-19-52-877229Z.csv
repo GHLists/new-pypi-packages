@@ -1,0 +1,62 @@
+created_at,package,version,author,license,size,summary
+2026-12-17T15:29:19Z,planar-zen,0.1.0,,MIT,44336792,Evaluate GoRules ZEN decision graphs in Planar with HTTP requests blocked
+2026-12-17T17:23:03Z,qnative,1.18.0,Quantag IT Solutions GmbH,LicenseRef-QNative AND Apache-2.0,1833186,"Quantum functions for Python with nothing else to install: circuits, VQE, QAOA and molecules on an exact simulator or IBM Quantum hardware"
+2026-12-17T17:24:56Z,arkism-client,0.2.1,,MIT,53453,Thin client for the Arkism memory server API (generated from api/openapi.yaml)
+2026-12-17T17:25:09Z,sentry-labs,0.2.0,,"MIT License Copyright (c) 2026 swayam Permission is hereby granted, free of charge, to any person o…",223042,SLO-aware reliability runtime for tool-calling LLM agents
+2026-12-17T17:26:07Z,arkism-langchain,0.2.1,,MIT,10160,"Arkism memory adapter for langchain-core: retriever, recall message, conversation capture and memory tools"
+2026-12-17T17:27:58Z,polyact,0.1.0,Waleed Iqbal,MIT,139934,"One action schema for computer-use agents: OpenAI, Anthropic, Gemini, Qwen, UI-TARS, pyautogui output and more, in real screen pixels."
+2026-12-17T17:28:59Z,meds-algorithm-ks-lightgbm,0.1.0,Florent Pollet <ffp2106@cumc.columbia.edu>,MIT,132113,"LightGBM EHR baseline (KineticSystems, ML4H 2026) implemented against the minimal MEDS algorithm contract."
+2026-12-17T17:30:22Z,flagmark,0.2.0a1,Shihaab Alam,Apache-2.0,858096,"FlagMark: offline evidence checker for ML experiment folders: missing files, changed artifacts, and broken claim-to-result links."
+2026-12-17T17:30:55Z,flagmark-mlflow,0.2.0a1,Shihaab Alam,Apache-2.0,48592,FlagMark adapter for local MLflow file stores (mlruns/ directories).
+2026-12-17T17:31:03Z,flagmark-hydra,0.2.0a1,Shihaab Alam,Apache-2.0,30515,"FlagMark adapter for experiment folders written by Hydra (outputs/, multirun/ and .hydra/)."
+2026-12-17T17:33:13Z,flagmark-keras,0.2.0a1,Shihaab Alam,Apache-2.0,19136,FlagMark adapter for Keras training-history CSV files.
+2026-12-17T17:33:15Z,flagmark-tensorboard,0.2.0a1,Shihaab Alam,Apache-2.0,59504,"FlagMark adapter for TensorBoard event files: one run per .tfevents file, every supported scalar as a locator result."
+2026-12-17T17:33:20Z,flagmark-sacred,0.2.0a1,Shihaab Alam,Apache-2.0,23583,"FlagMark adapter for Sacred FileStorageObserver run folders (run.json, config.json and metrics.json)."
+2026-12-17T17:33:31Z,pytest-prompt-test,0.1.1,azidovex,MIT,1300350,pytest for prompts. Catch LLM regressions before your users do.
+2026-12-17T17:34:24Z,suiteaudit,0.1.0,,Apache-2.0,84886,Find the tests that cannot fail. A default-deny verdict on whether a test suite tests anything.
+2026-12-17T17:34:39Z,cambot,0.1.0,Gizmonic Cambot contributors,Apache-2.0,3644379,"Companion app for Gizmonic Cambot cameras: find, set up, watch and ask"
+2026-12-17T17:35:03Z,mcploit,1.0.0,RRD,Apache-2.0,817447,MCPloit — authorized MCP/agent exploitation framework
+2026-12-17T17:35:50Z,flagmark-lightning,0.2.0a1,Shihaab Alam,Apache-2.0,19597,FlagMark adapter for PyTorch Lightning CSVLogger metrics.
+2026-12-17T17:35:50Z,flagmark-wandb,0.2.0a1,Shihaab Alam,Apache-2.0,19917,"FlagMark adapter for local Weights & Biases summary folders (wandb-summary.json, config.yaml and wandb-metadata.json)."
+2026-12-17T17:38:35Z,filewright,0.13.0,Oaklight <oaklight@gmx.com>,MIT,83569,"Atomic file operations toolkit for LLM agents — cross-platform atomic writes, encoding-safe edits, path hardening"
+2026-12-17T17:40:49Z,python-kms-hpke,0.0.16,Sal Rashid,,33515,AWS and GCP KMS python-cryptography HPKE with Post Quantum Cryptography (ML-KEM)
+2026-12-17T17:41:06Z,sarthak-purohit,0.1.1,Sarthak Purohit,,16766,Add your description here
+2026-12-17T17:41:56Z,agora402-check,0.1.0,Actavia LLC <contact@actavia.tech>,MIT,46365,"Check before you pay: compare each x402 402 against Agora402's measured price and payee, sealed in Bitcoin, so your agent doesn't pay a hijacked or changed endpoint."
+2026-12-17T17:42:34Z,gcp-collimator,0.2.0,Francesco Ioli,MIT,300705,"Lightweight browser-based tool to measure GCPs / manual points on images, with predictions from oriented images."
+2026-12-17T17:43:36Z,pidkit-core,0.1.0,Anupam Tiwari <anupamt980@gmail.com>,MIT,43716,"Unified object model, connectivity graph and drawing input adapters for P&ID parsing"
+2026-12-17T17:43:43Z,spectraldr,0.0.1,Rikard Stanić,GPL-2.0-or-later,972206,Spectral dimensionality reduction methods
+2026-12-17T17:44:01Z,postman-utils,0.1.0,Pradip Hudekar,MIT,31802,"Terminal utilities for the Postman API, starting with an interactive, selective collection backup"
+2026-12-17T17:44:10Z,mcp-dbclient,0.1.1,xsismadn3ss,,48993,"Servidor MCP local + CLI interactivo para consultar bases de datos (Postgres, MySQL, SQL Server, MongoDB, Redis) sin que el agente conozca las credenciales."
+2026-12-17T17:44:20Z,agora402-guard,0.1.0,Actavia LLC <contact@actavia.tech>,MIT,22954,"One line to ask Agora402 before the official x402 SDK signs: blocks a payment whose payTo or price differs from what Agora402 measured. Optional, off by default: buy the signed dossier of the URL (pr…"
+2026-12-17T17:45:56Z,raivana,0.2.0,Benjamin Coffinberger,Apache-2.0,2034633,"Read-only NHI & AI agent access audit with OWASP mapping, plus plain-English policy compiled to verified Cedar/Rego. Offline. Reference implementation of US Patent 10,606,957 B1."
+2026-12-17T17:46:52Z,pidkit-iso,0.1.0,Anupam Tiwari <anupamt980@gmail.com>,MIT,19858,ISO 10628 / ISO 14617 standard-specific P&ID parsing on top of pidkit-core
+2026-12-17T17:46:55Z,pidkit-isa,0.1.0,Anupam Tiwari <anupamt980@gmail.com>,MIT,22928,ISA-5.1 / ISA-5.3 standard-specific P&ID parsing on top of pidkit-core
+2026-12-17T17:47:16Z,pidkit-pip,0.1.0,Anupam Tiwari <anupamt980@gmail.com>,MIT,20759,PIP PIC001 standard-specific P&ID parsing on top of pidkit-core and pidkit-isa
+2026-12-17T17:50:45Z,accuard,0.1.0,Accuard,Apache-2.0,57573,"Python client and CLI for Accuard, a firewall between an AI agent and its wallet"
+2026-12-17T17:53:38Z,accelvoice,1.0.0,Accelvoice <support@accelvoice.io>,Apache-2.0,51851,Official Python SDK for the Accelvoice v1 Realtime & Analysis API
+2026-12-17T17:53:55Z,secuveri,0.1.0,secuveri GmbH <hello@secuveri.com>,MIT,554062,Python SDK for the secuveri identity and age verification API
+2026-12-17T17:54:11Z,naratmal-flow,1.0.1,,MIT,70634,한글로 한 가지 기능을 만들고 실행 흐름을 연습하는 파이썬 도구
+2026-12-17T17:56:29Z,pipshravs,0.1.0,pipshravs,MIT,11042,CLI tool to display Lab CIE bioinformatics & data science notebook code cells by problem number
+2026-12-17T17:57:52Z,capstan-ops,2.0.2,,MIT,270587,"Runner-agnostic safety and ops layer for AI coding agents: preflight, isolated secrets, tracker schema checks, and a GitHub-native human gate."
+2026-12-17T17:59:48Z,spatialrefinery,0.0.1rc1,Rushin Gindra,BSD-3-Clause,1849742,A repo to preprocess spatial samples and convert them to a SpatialData object.
+2026-12-17T18:02:28Z,json-extract-eval,0.1.0,Yaru Wang <wangyaru@physik.hu-berlin.de>,Apache-2.0,156471,Domain-agnostic benchmark for evaluating LLM JSON extraction
+2026-12-17T18:03:19Z,pyregtools,0.1.0,Eric Brandão,MIT AND CC-BY-4.0,27809243,"Python tools for solving, regularizing and investigating discrete inverse problems"
+2026-12-17T18:04:02Z,Who-Serves-What,0.0.0,,MIT,22227,Discover which model hosts can serve your LoRA adapters.
+2026-12-17T18:05:17Z,oddslink,0.1.0,OddsLink,MIT,61006,Official Python client for the OddsLink API: odds from 50+ sportsbooks and exchanges in one JSON API.
+2026-12-17T18:06:56Z,ragfuse-ai,1.0.0,Aman Singh Rajput,MIT,90528,"Ask questions about your own documents. Swap the embedding model, vector database or LLM in one setting: Chroma, Pinecone, Weaviate, OpenAI, Ollama, LM Studio or a local Hugging Face model."
+2026-12-17T18:06:59Z,pipecat-accelvoice,1.0.0,Accelvoice <support@accelvoice.io>,Apache-2.0,57361,"Accelvoice for Pipecat: an STT service that also decides, and the processors that act on a decision before the turn ends"
+2026-12-17T18:07:17Z,confwhich,0.1.0,Amir Reza Nazarizadeh,MIT,1015972,"Show which configuration files a command looks for, checks, and opens"
+2026-12-17T18:08:22Z,pyhrev200,1.0.0,,,1361,
+2026-12-17T18:08:36Z,dream-pico-port-api,1.1.3,,,858312,Python bindings for the DreamPicoPort host API
+2026-12-17T18:11:22Z,mailchimp-marketing-sdk,1.0.4,,Apache-2.0,2379094,
+2026-12-17T18:11:34Z,bigconsole-sdk,2026.1217.2,"""Vignesh T.V"" <vignesh@algoshred.com>","Copyright (c) 2025 Burdenoff Consultancy Services Private Limited, Algoshred Technologies Private L…",233386,Python SDK for BigConsole API - A GraphQL-based SDK for quick API integrations
+2026-12-17T18:11:49Z,godot-cpp-cli,0.1.1,WolfieByCampfire <egorluhtin866@gmail.com>,,12530,CLI для создания проектов Godot C++ с godot-cpp
+2026-12-17T18:12:14Z,ranger-adapter,0.7.0,Reliant Labs,Apache-2.0,92899,Thin Python client for Ranger's language-neutral adapter (`ranger adapter`): key routing and ownership over a local gRPC socket.
+2026-12-17T18:12:24Z,inboxtailor,0.1.0,Inboxtailor,MIT,38422,"Send the emails you design in Inboxtailor from Django, Flask, FastAPI or any Python app: fill templates locally, publish from CI, verify webhooks."
+2026-12-17T18:12:57Z,ravenpay,0.1.0a0,RavenPay Contributors,MIT,23385,"Open-source payment integration SDK for African mobile money — Python first, Uganda first."
+2026-12-17T18:14:14Z,scfm-qtl,0.1.0,"Nicholas Mancuso <nmancuso@usc.edu>, Camellia Rui <crui@usc.edu>",MIT,40205,Joint fine-mapping of molecular QTLs across cell types
+2026-12-17T18:16:39Z,clearcaption-hotels,0.1.0,ClearCaption,MIT,13412,"Google Hotels prices from Python for your dates: every booking site (Booking.com, Expedia, Agoda, official site), price calendar, reviews."
+2026-12-17T18:17:32Z,cja-health-duckdb,0.1.0,Brian Au <brian.a.au@gmail.com>,Apache-2.0,926623,"Customer Journey Analytics data view health checks with the CJA API, DuckDB and one HTML report. Unofficial."
+2026-12-17T18:17:44Z,livekit-any-sfu,0.1.0,Mahimai Raja J,Apache-2.0,72535,Run a LiveKit Agents voice agent on any SFU through pluggable transports. Cloudflare Realtime SFU is the first.
+2026-12-17T18:18:15Z,zapfault,0.1.0,,MIT,57738,"Error tracking for Python apps, sent to Zapfault"
+2026-12-17T18:19:48Z,ztl-audio,0.0.1,Patrick Holthaus <patrick.holthaus@googlemail.com>,BSD-2-Clause,17540,ZTL Audio Publisher
