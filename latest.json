@@ -1,20 +1,12 @@
 {
   "list": {
-    "count": 39,
-    "from": "2026-12-17T01:18:42.534501Z",
-    "path": "data/new-packages-2026-12-17T02-18-45-616874Z.csv",
-    "to": "2026-12-17T02:18:45.616874Z"
+    "count": 34,
+    "from": "2026-12-17T02:18:45.616874Z",
+    "path": "data/new-packages-2026-12-17T03-19-28-127931Z.csv",
+    "to": "2026-12-17T03:19:28.127931Z"
   },
-  "pending": [
-    {
-      "attempts": 4,
-      "created_at": "2026-12-16T23:12:11Z",
-      "package": "tixclipublisher",
-      "since": "2026-12-16T22:22:00.995561Z",
-      "version": null
-    }
-  ],
-  "serial": 45243811,
+  "pending": [],
+  "serial": 45245828,
   "source_truncated": false,
-  "window": "2026-12-17T02:18:45.616874Z"
+  "window": "2026-12-17T03:19:28.127931Z"
 }

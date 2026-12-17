@@ -8,50 +8,45 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 02:18 UTC
+## Latest list — 2026-12-17 03:19 UTC
 
-New packages created between 2026-12-17 01:18 UTC and 2026-12-17 02:18 UTC.
+New packages created between 2026-12-17 02:18 UTC and 2026-12-17 03:19 UTC.
 
-[Full CSV](data/new-packages-2026-12-17T02-18-45-616874Z.csv)
+[Full CSV](data/new-packages-2026-12-17T03-19-28-127931Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-12-17 01:09:58 | [agrippa-auth](https://pypi.org/project/agrippa-auth/) | 0.1.0 |  | 129.3 kB | Python client for node-auth-service (generated from the Agrippa docs reference… |
-| 2026-12-17 01:10:15 | [agrippa-authz](https://pypi.org/project/agrippa-authz/) | 0.1.0 |  | 43.8 kB | Python client for node-service-authz (generated from the Agrippa docs reference… |
-| 2026-12-17 01:10:15 | [agrippa-docs](https://pypi.org/project/agrippa-docs/) | 0.1.0 |  | 40.6 kB | Python client for Agrippa Docs GraphQL API (generated from the Agrippa docs ref… |
-| 2026-12-17 01:18:40 | [tigrbl-codec-vp8](https://pypi.org/project/tigrbl-codec-vp8/) | 0.4.0 |  | 17.8 kB | Encode and decode vp8 streams with per-direction state. |
-| 2026-12-17 01:21:38 | [diffplain](https://pypi.org/project/diffplain/) | 0.1.0 | Zainal Nuzuli | 14.3 kB | Explain the difference between two text files in plain language: added/removed/… |
-| 2026-12-17 01:21:51 | [FRBayes](https://pypi.org/project/FRBayes/) | 0.1.3 |  | 165.1 kB | Bayesian parameter estimation for Fast Radio Bursts using JAX and NumPyro |
-| 2026-12-17 01:22:56 | [fbetter-components-mcp](https://pypi.org/project/fbetter-components-mcp/) | 1.1.1 | Fbetter | 8.0 kB | Search BMS components, retrieve PDF datasheets and get Fbetter contact informat… |
-| 2026-12-17 01:29:38 | [tigrbl-codec-vp9](https://pypi.org/project/tigrbl-codec-vp9/) | 0.4.0 |  | 17.8 kB | Encode and decode vp9 streams with per-direction state. |
-| 2026-12-17 01:29:51 | [covane](https://pypi.org/project/covane/) | 0.10.0 |  | 76.6 MB | Static HTML coverage reports from llvm-cov exports |
-| 2026-12-17 01:32:04 | [mcp-seatbelt](https://pypi.org/project/mcp-seatbelt/) | 0.3.4 | Decoded Space LLC | 43.3 kB | Deterministic guardrails for AI agents and MCP tool execution |
-| 2026-12-17 01:32:57 | [napari-bananaseg](https://pypi.org/project/napari-bananaseg/) | 0.1.0 | Hiroki Kawai | 115.5 kB | BananaSeg: prompt-driven 2D/3D segmentation in napari, powered by Nano Banana 3 |
-| 2026-12-17 01:35:22 | [ttl-cache-py](https://pypi.org/project/ttl-cache-py/) | 1.6.0 | dav-tester | 17.9 kB | In-memory cache with per-entry TTL and an LRU size limit |
-| 2026-12-17 01:35:29 | [request-id-logging](https://pypi.org/project/request-id-logging/) | 1.6.0 | dav-tester | 17.0 kB | Logging filter that stamps every record with the current request id |
-| 2026-12-17 01:35:36 | [httpx-retry-kit](https://pypi.org/project/httpx-retry-kit/) | 1.6.0 | dav-tester | 19.0 kB | Retry policy and transport for httpx with exponential backoff and Retry-After s… |
-| 2026-12-17 01:36:45 | [stalenum](https://pypi.org/project/stalenum/) | 0.1.0 | Prawal Pokharel | 118.0 kB | Re-run notebooks and flag numbers in the prose that no longer match what the co… |
-| 2026-12-17 01:39:04 | [cscec-office-mcp](https://pypi.org/project/cscec-office-mcp/) | 0.1.0 | CSCEC | 20.3 kB | 中建通用 Office 生成 stdio MCP：云端跨平台生成 Excel(.xlsx)/Word(.docx)/PPT(.pptx)，供百炼函数计算 uv… |
-| 2026-12-17 01:39:29 | [tigrbl-codec-zstd](https://pypi.org/project/tigrbl-codec-zstd/) | 0.4.0 |  | 18.5 kB | Encode and decode zstd streams with per-direction state. |
-| 2026-12-17 01:39:37 | [tenet-steer](https://pypi.org/project/tenet-steer/) | 0.1.0 |  | 1.4 MB | Steering files for language models, applied at run time on one shared copy of t… |
-| 2026-12-17 01:40:18 | [stuntllm](https://pypi.org/project/stuntllm/) | 0.2.0 |  | 1.2 MB | A mock server for LLM provider APIs: every response is scripted by the test. |
-| 2026-12-17 01:44:41 | [pycorio2](https://pypi.org/project/pycorio2/) | 0.4.0a1 |  | 92.6 kB | Python control library for legacy tvONE CORIO2 video processors |
-| 2026-12-17 01:45:02 | [document-loader-compat](https://pypi.org/project/document-loader-compat/) | 0.1.0rc3 |  | 4.0 MB | Independent compatibility fork for LangChain Community document loaders |
-| 2026-12-17 01:51:33 | [ironlined-lightsail](https://pypi.org/project/ironlined-lightsail/) | 1.0.0 |  | 11.1 kB | Inspect Bitnami Lightsail Magento, Redmine and PrestaShop version markers and p… |
-| 2026-12-17 01:55:15 | [riseonly-sdk](https://pypi.org/project/riseonly-sdk/) | 1.0.2 | vemorr | 1.6 MB | Community-driven Python library for the RiseOnly Bot API, created by vemorr |
-| 2026-12-17 01:56:47 | [bunkhouse](https://pypi.org/project/bunkhouse/) | 0.0.1 |  | 1.9 kB | Placeholder release. The project is under development. |
-| 2026-12-17 01:56:50 | [nonebot-plugin-nonebot](https://pypi.org/project/nonebot-plugin-nonebot/) | 0.1.0 |  | 29.7 kB | 完全匹配 #nb 时发送 NoneBot2 运行状态 |
-| 2026-12-17 01:59:00 | [tree-sitter-dataweave](https://pypi.org/project/tree-sitter-dataweave/) | 1.1.0 | M. Reifschneider | 303.0 kB | Tree-sitter grammar for DataWeave |
-| 2026-12-17 01:59:00 | [tree-sitter-raml](https://pypi.org/project/tree-sitter-raml/) | 1.1.0 | M. Reifschneider | 332.1 kB | Tree-sitter grammar for RAML |
-| 2026-12-17 02:00:20 | [paper-fetch-mcp](https://pypi.org/project/paper-fetch-mcp/) | 0.1.0 | Amano-Tooko | 23.7 kB | MCP server for AI agents to fetch full-text paper PDFs: Unpaywall OA first, ins… |
-| 2026-12-17 02:00:46 | [uvpq](https://pypi.org/project/uvpq/) | 0.1.0rc10 | United Valuta | 21.1 kB | UV-PQ: hybrid post-quantum envelopes and signatures on NIST FIPS 203/204/205 (c… |
-| 2026-12-17 02:04:06 | [boomer-clanks](https://pypi.org/project/boomer-clanks/) | 0.1.0 | prettyjson | 852.5 kB | An AI agent swarm that communicates exclusively through Outlook, Excel, Word an… |
-| 2026-12-17 02:04:45 | [dnastack](https://pypi.org/project/dnastack/) | 1.0.0 |  | 2.6 kB | Alias for dnastack-client-library; installs it so `import dnastack` works. |
-| 2026-12-17 02:06:52 | [teresis](https://pypi.org/project/teresis/) | 0.7.1 | raitoxlol <wright@raitox.tech> | 1.6 MB | Teresis (AI agent memory): local, long-term memory with SQLite full-text search… |
-| 2026-12-17 02:07:45 | [aurora-sdk](https://pypi.org/project/aurora-sdk/) | 0.4.0 | Aurora | 208.0 kB | Official Python client for the Aurora API, a domain-neutral ontology, decision… |
-| 2026-12-17 02:07:47 | [patchferry](https://pypi.org/project/patchferry/) | 0.1.1 | Pedro | 32.5 kB | Hand off unfinished coding work between agents at a verified Git commit. |
-| 2026-12-17 02:10:19 | [gvids-cli](https://pypi.org/project/gvids-cli/) | 0.1.0 | Ray Wong | 542.5 kB | Make short explainer films with Google Vids from the terminal or your coding ag… |
-| 2026-12-17 02:11:02 | [open-admin-py](https://pypi.org/project/open-admin-py/) | 3.4.3rc1 | jiangtao <410518072@qq.com> | 1.3 MB | Pure Python backend compatible with the @jiangood/open-admin frontend |
-| 2026-12-17 02:12:42 | [sport](https://pypi.org/project/sport/) | 0.1.1 | Janosz Dewberry <jdewberry@um… | 1.8 MB | A package for computing the normal modes and driven waves of rapidly rotating s… |
-| 2026-12-17 02:13:17 | [cheatsuite](https://pypi.org/project/cheatsuite/) | 0.1.0 | Prawal Pokharel | 128.5 kB | A deterministic battery of cheating submissions that audits whether a Harbor-fo… |
-| 2026-12-17 02:14:08 | [geotiffy](https://pypi.org/project/geotiffy/) | 0.1.0 |  | 57.8 MB | View, edit and analyse GeoTIFF files |
+| 2026-12-17 02:19:21 | [myllmguard](https://pypi.org/project/myllmguard/) | 0.2.0 | Shahryar Jahangir | 146.3 kB | 100% local, zero-execution security workbench and static analyzer for local LLM… |
+| 2026-12-17 02:19:51 | [handoff-ledger-mcp](https://pypi.org/project/handoff-ledger-mcp/) | 0.1.0 | Klika-Wong | 153.9 kB | Cross-agent MCP server for versioned task handoffs, approval-gated JSONL projec… |
+| 2026-12-17 02:20:04 | [tigrbl-container-matroska](https://pypi.org/project/tigrbl-container-matroska/) | 0.4.0 |  | 17.9 kB | Read and write matroska containers with explicit resource limits. |
+| 2026-12-17 02:25:10 | [taskloom-bridge-mcp](https://pypi.org/project/taskloom-bridge-mcp/) | 0.2.1 | taskloom-hq | 25.8 kB | Lightweight local file-queue MCP bridge for Antigravity |
+| 2026-12-17 02:28:12 | [qcbin](https://pypi.org/project/qcbin/) | 0.2.0 |  | 2.3 MB | QCBin — mô phỏng mạch lượng tử (client Rust/PyO3) |
+| 2026-12-17 02:28:52 | [failtopass-cli](https://pypi.org/project/failtopass-cli/) | 0.1.0 | failtopass contributors | 225.2 kB | Evidence gate for bug-fix pull requests: tests must fail without the fix and pa… |
+| 2026-12-17 02:28:52 | [tigrbl-container-mp4](https://pypi.org/project/tigrbl-container-mp4/) | 0.4.0 |  | 17.8 kB | Read and write mp4 containers with explicit resource limits. |
+| 2026-12-17 02:32:10 | [kalmetra-dashboard](https://pypi.org/project/kalmetra-dashboard/) | 1.1.0 | Nori Silva | 267.7 kB | The Kalmetra dashboard as a program of its own: it serves the pages and passes… |
+| 2026-12-17 02:39:08 | [tigrbl-container-mpegts](https://pypi.org/project/tigrbl-container-mpegts/) | 0.4.0 |  | 17.9 kB | Read and write mpegts containers with explicit resource limits. |
+| 2026-12-17 02:39:43 | [yz-utils](https://pypi.org/project/yz-utils/) | 0.1.3 |  | 3.5 kB | 一个用于学习 Python 公共库构建和发布的示例工程 |
+| 2026-12-17 02:41:07 | [sapphire-lang](https://pypi.org/project/sapphire-lang/) | 0.1.0 | Zach Ziccardi | 1.0 MB | Sapphire programming language compiler and runtime |
+| 2026-12-17 02:41:32 | [profsend](https://pypi.org/project/profsend/) | 0.1.0 | ProfSend | 39.8 kB | Official-style Python client for the ProfSend email submission API |
+| 2026-12-17 02:42:15 | [geo-seo-cron](https://pypi.org/project/geo-seo-cron/) | 0.3.2 |  | 46.9 kB | Read-only weekly answer engine optimization audits with optional LangGraph orch… |
+| 2026-12-17 02:42:16 | [geo-seo-kit](https://pypi.org/project/geo-seo-kit/) | 0.3.2 | ParaProServices, LLC | 350.9 kB | Audit static pages, brand claims, answer citations and source freshness |
+| 2026-12-17 02:42:35 | [geo-seo-setup](https://pypi.org/project/geo-seo-setup/) | 0.3.2 |  | 33.5 kB | Offline multi-client MCP registration, Agent Skills installer, and doctor for P… |
+| 2026-12-17 02:42:37 | [geo-seo-site-verify](https://pypi.org/project/geo-seo-site-verify/) | 0.3.2 |  | 77.2 kB | Public HTTPS site, robots.txt, sitemap, llms.txt, SSR, and DNS trust diagnostic… |
+| 2026-12-17 02:47:36 | [pybee.contrib.firewall](https://pypi.org/project/pybee.contrib.firewall/) | 0.1.0 | riag <riag@163.com> | 1.6 kB | 提供 firewall 相关功能 |
+| 2026-12-17 02:47:42 | [ZerZabar](https://pypi.org/project/ZerZabar/) | 0.1.0 | Tabahi | 370.4 kB | Grapheme-to-phoneme for 91 languages: phonemes with stress, length and tone, di… |
+| 2026-12-17 02:48:01 | [pychemkit](https://pypi.org/project/pychemkit/) | 0.1.0 | Takuro Tsutsumi | 35.0 kB | Atomic data, physical constants, and unit conversions for computational chemist… |
+| 2026-12-17 02:48:49 | [pptx-toolkit](https://pypi.org/project/pptx-toolkit/) | 0.2.0 | AIPPT.org | 24.3 kB | A small command-line toolkit for PowerPoint files: merge decks and compress emb… |
+| 2026-12-17 02:54:01 | [deerflow-extension-tinyfish](https://pypi.org/project/deerflow-extension-tinyfish/) | 0.1.0 |  | 20.1 kB | TinyFish web_search and web_fetch tools for DeerFlow |
+| 2026-12-17 02:55:28 | [qaechi-security](https://pypi.org/project/qaechi-security/) | 0.1.0 | Taeyong Kang | 37.1 kB | Find Korean ID numbers, card numbers and secrets in document text, mask them, o… |
+| 2026-12-17 03:00:19 | [n6k-fusion](https://pypi.org/project/n6k-fusion/) | 0.0.1 | Sean Ross-Ross | 240.5 MB | n6k server on DataFusion |
+| 2026-12-17 03:01:21 | [polytransit](https://pypi.org/project/polytransit/) | 0.1.0a1 |  | 300.1 kB | Contract-governed, language-neutral messaging over RabbitMQ (Python SDK). |
+| 2026-12-17 03:03:04 | [tigrbl-container-ogg](https://pypi.org/project/tigrbl-container-ogg/) | 0.4.0 |  | 17.8 kB | Read and write ogg containers with explicit resource limits. |
+| 2026-12-17 03:03:47 | [spindle-skills](https://pypi.org/project/spindle-skills/) | 0.12.1 | Marc Lavallee <mlavallee@gmai… | 1.1 MB | Choose, hand over, and track the skills coding agents use: a small house, a pin… |
+| 2026-12-17 03:09:22 | [tano-page-protocol](https://pypi.org/project/tano-page-protocol/) | 0.1.0a2 | Zixi Wang | 15.7 kB | Tano Markdown workspace protocol helpers: content hashes, short IDs and portabl… |
+| 2026-12-17 03:10:15 | [tabric](https://pypi.org/project/tabric/) | 0.0.2 | Zhang Yang <freeyourmind@126.… | 2.3 kB | Tabric (Time · Truth · Type · Fabric) — immutable multi-branch timeline databas… |
+| 2026-12-17 03:12:34 | [tigrbl-container-parquet](https://pypi.org/project/tigrbl-container-parquet/) | 0.4.0 |  | 18.5 kB | Read and write parquet containers with explicit resource limits. |
+| 2026-12-17 03:12:55 | [flet-tray](https://pypi.org/project/flet-tray/) | 0.8.3 | Aymene Boudali <boudaliaymene… | 31.4 kB | System tray for Flet 1.x with themes, item icons, checkboxes and live updates |
+| 2026-12-17 03:15:08 | [fontpkg-michroma](https://pypi.org/project/fontpkg-michroma/) | 1.100 |  | 40.4 kB | Michroma font family, packaged for Python by fontpkg |
+| 2026-12-17 03:15:10 | [fontpkg-noto-serif-display](https://pypi.org/project/fontpkg-noto-serif-display/) | 2.3 |  | 2.3 MB | Noto Serif Display font family, packaged for Python by fontpkg |
+| 2026-12-17 03:15:13 | [fontpkg-noto-sans-malayalam](https://pypi.org/project/fontpkg-noto-sans-malayalam/) | 2.104 |  | 299.6 kB | Noto Sans Malayalam font family, packaged for Python by fontpkg |
+| 2026-12-17 03:15:15 | [fontpkg-bad-script](https://pypi.org/project/fontpkg-bad-script/) | 2.0 |  | 108.3 kB | Bad Script font family, packaged for Python by fontpkg |

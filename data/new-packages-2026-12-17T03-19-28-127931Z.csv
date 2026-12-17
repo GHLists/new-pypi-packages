@@ -1,0 +1,35 @@
+created_at,package,version,author,license,size,summary
+2026-12-17T02:19:21Z,myllmguard,0.2.0,Shahryar Jahangir,MIT,146302,"100% local, zero-execution security workbench and static analyzer for local LLM artifacts"
+2026-12-17T02:19:51Z,handoff-ledger-mcp,0.1.0,Klika-Wong,MIT,153948,"Cross-agent MCP server for versioned task handoffs, approval-gated JSONL project memory, hash-pinned context routing, and SHA-256 artifact verification."
+2026-12-17T02:20:04Z,tigrbl-container-matroska,0.4.0,,Apache-2.0,17923,Read and write matroska containers with explicit resource limits.
+2026-12-17T02:25:10Z,taskloom-bridge-mcp,0.2.1,taskloom-hq,MIT,25819,Lightweight local file-queue MCP bridge for Antigravity
+2026-12-17T02:28:12Z,qcbin,0.2.0,,,2343655,QCBin — mô phỏng mạch lượng tử (client Rust/PyO3)
+2026-12-17T02:28:52Z,failtopass-cli,0.1.0,failtopass contributors,MIT,225241,Evidence gate for bug-fix pull requests: tests must fail without the fix and pass with it.
+2026-12-17T02:28:52Z,tigrbl-container-mp4,0.4.0,,Apache-2.0,17838,Read and write mp4 containers with explicit resource limits.
+2026-12-17T02:32:10Z,kalmetra-dashboard,1.1.0,Nori Silva,MIT,267705,The Kalmetra dashboard as a program of its own: it serves the pages and passes the requests for data on to the Kalmetra API.
+2026-12-17T02:39:08Z,tigrbl-container-mpegts,0.4.0,,Apache-2.0,17886,Read and write mpegts containers with explicit resource limits.
+2026-12-17T02:39:43Z,yz-utils,0.1.3,,,3454,一个用于学习 Python 公共库构建和发布的示例工程
+2026-12-17T02:41:07Z,sapphire-lang,0.1.0,Zach Ziccardi,Apache-2.0,1021621,Sapphire programming language compiler and runtime
+2026-12-17T02:41:32Z,profsend,0.1.0,ProfSend,MIT,39783,Official-style Python client for the ProfSend email submission API
+2026-12-17T02:42:15Z,geo-seo-cron,0.3.2,,MIT,46928,Read-only weekly answer engine optimization audits with optional LangGraph orchestration
+2026-12-17T02:42:16Z,geo-seo-kit,0.3.2,"ParaProServices, LLC",MIT AND CC-BY-SA-3.0,350924,"Audit static pages, brand claims, answer citations and source freshness"
+2026-12-17T02:42:35Z,geo-seo-setup,0.3.2,,MIT,33502,"Offline multi-client MCP registration, Agent Skills installer, and doctor for ParaPro AEO"
+2026-12-17T02:42:37Z,geo-seo-site-verify,0.3.2,,MIT,77208,"Public HTTPS site, robots.txt, sitemap, llms.txt, SSR, and DNS trust diagnostics for AEO setup"
+2026-12-17T02:47:36Z,pybee.contrib.firewall,0.1.0,riag <riag@163.com>,,1629,提供 firewall 相关功能
+2026-12-17T02:47:42Z,ZerZabar,0.1.0,Tabahi,GPL-3.0-or-later,370434,"Grapheme-to-phoneme for 91 languages: phonemes with stress, length and tone, dictionary first"
+2026-12-17T02:48:01Z,pychemkit,0.1.0,Takuro Tsutsumi,MIT,35021,"Atomic data, physical constants, and unit conversions for computational chemistry."
+2026-12-17T02:48:49Z,pptx-toolkit,0.2.0,AIPPT.org,MIT,24259,A small command-line toolkit for PowerPoint files: merge decks and compress embedded images.
+2026-12-17T02:54:01Z,deerflow-extension-tinyfish,0.1.0,,MIT,20145,TinyFish web_search and web_fetch tools for DeerFlow
+2026-12-17T02:55:28Z,qaechi-security,0.1.0,Taeyong Kang,Apache-2.0,37102,"Find Korean ID numbers, card numbers and secrets in document text, mask them, or swap them for placeholders before a model call."
+2026-12-17T03:00:19Z,n6k-fusion,0.0.1,Sean Ross-Ross,MIT,240480873,n6k server on DataFusion
+2026-12-17T03:01:21Z,polytransit,0.1.0a1,,Apache-2.0,300051,"Contract-governed, language-neutral messaging over RabbitMQ (Python SDK)."
+2026-12-17T03:03:04Z,tigrbl-container-ogg,0.4.0,,Apache-2.0,17833,Read and write ogg containers with explicit resource limits.
+2026-12-17T03:03:47Z,spindle-skills,0.12.1,Marc Lavallee <mlavallee@gmail.com>,MIT,1062413,"Choose, hand over, and track the skills coding agents use: a small house, a pinned catalog, and an evidence-bearing lifecycle and control plane"
+2026-12-17T03:09:22Z,tano-page-protocol,0.1.0a2,Zixi Wang,Apache-2.0,15698,"Tano Markdown workspace protocol helpers: content hashes, short IDs and portable path classification."
+2026-12-17T03:10:15Z,tabric,0.0.2,Zhang Yang <freeyourmind@126.com>,,2336,Tabric (Time · Truth · Type · Fabric) — immutable multi-branch timeline database and white-box sandbox.
+2026-12-17T03:12:34Z,tigrbl-container-parquet,0.4.0,,Apache-2.0,18467,Read and write parquet containers with explicit resource limits.
+2026-12-17T03:12:55Z,flet-tray,0.8.3,Aymene Boudali <boudaliaymene4@gmail.com>,MIT,31363,"System tray for Flet 1.x with themes, item icons, checkboxes and live updates"
+2026-12-17T03:15:08Z,fontpkg-michroma,1.100,,OFL-1.1,40439,"Michroma font family, packaged for Python by fontpkg"
+2026-12-17T03:15:10Z,fontpkg-noto-serif-display,2.3,,OFL-1.1,2258292,"Noto Serif Display font family, packaged for Python by fontpkg"
+2026-12-17T03:15:13Z,fontpkg-noto-sans-malayalam,2.104,,OFL-1.1,299647,"Noto Sans Malayalam font family, packaged for Python by fontpkg"
+2026-12-17T03:15:15Z,fontpkg-bad-script,2.0,,OFL-1.1,108258,"Bad Script font family, packaged for Python by fontpkg"
