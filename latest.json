@@ -1,34 +1,27 @@
 {
   "list": {
-    "count": 35,
-    "from": "2026-12-16T22:22:00.995561Z",
-    "path": "data/new-packages-2026-12-16T23-21-05-225597Z.csv",
-    "to": "2026-12-16T23:21:05.225597Z"
+    "count": 36,
+    "from": "2026-12-16T23:21:05.225597Z",
+    "path": "data/new-packages-2026-12-17T00-19-03-555509Z.csv",
+    "to": "2026-12-17T00:19:03.555509Z"
   },
   "pending": [
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-16T20:49:48Z",
       "package": "berthkit",
       "since": "2026-12-16T20:18:46.5231Z",
       "version": "0.1.0.dev0"
     },
     {
-      "attempts": 4,
-      "created_at": "2026-12-16T19:25:02Z",
-      "package": "manta-node-supervisor",
-      "since": "2026-12-16T19:21:15.618235Z",
-      "version": null
-    },
-    {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-16T23:12:11Z",
       "package": "tixclipublisher",
       "since": "2026-12-16T22:22:00.995561Z",
       "version": null
     }
   ],
-  "serial": 45238048,
+  "serial": 45240282,
   "source_truncated": false,
-  "window": "2026-12-16T23:21:05.225597Z"
+  "window": "2026-12-17T00:19:03.555509Z"
 }
