@@ -1,0 +1,42 @@
+created_at,package,version,author,license,size,summary
+2026-12-17T21:21:43Z,colmena-graph-mcp,0.2.2,devenir-comun contributors,Apache-2.0,410171,"Colmena — local deterministic, $0-LLM code-intelligence MCP server for coding agents"
+2026-12-17T21:22:36Z,swarmauri_metric_jaccard,0.1.0,Jacob Stewart,Apache-2.0,21418,Jaccard metric on finite sets.
+2026-12-17T21:26:23Z,swarmauri_metric_wasserstein,0.1.0,Jacob Stewart,Apache-2.0,21521,First Wasserstein distance between finite empirical distributions on the real line.
+2026-12-17T21:29:09Z,noburi-send,0.1.0,Jiordi Kengne,MIT,34111,Python client for the Noburi Send transactional email API.
+2026-12-17T21:29:37Z,swarmauri_promptsampler_default,0.1.0,Jacob Stewart,Apache-2.0,18467,Select prompts in input order. Each call starts at the first entry and replacement cycles through the list.
+2026-12-17T21:34:22Z,onism,0.5.1,,MIT,1024490,"Analyze AI usage locally and compare hosted, self-hosted and hybrid strategies."
+2026-12-17T21:35:17Z,demand-radar-mcp,1.0.0,IronPebble Labs <support@ironpebblelabs.com>,MIT,26190,"Zero-dependency local micro-app demand pipeline, SQLite opportunity scorer, and STDIO MCP server for AI coding agents."
+2026-12-17T21:35:38Z,qcs-cli,0.31.0,Rigetti QPU Software <qpu-software@rigetti.com>,Apache-2.0,36999740,Command-line interface to Rigetti QCS
+2026-12-17T21:35:51Z,hibr,0.1.0,Alaa Eldeen Essam,Apache-2.0,119347,"Hibr (حبر): pull, run and compare OCR models locally, in every language."
+2026-12-17T21:37:14Z,audiobook-to-m4b,0.1.1,Mark Richman,MIT,356797,"Merge a folder of audiobook files into one chapterized .m4b, and audit and fix an Audiobookshelf library."
+2026-12-17T21:38:09Z,opennic,0.1.0,Faisal Muzaffar,MIT,24656,A Python toolkit for DNS and the OpenNIC alternative DNS ecosystem.
+2026-12-17T21:39:00Z,pyscratch-engine,1.0.0,angedv,MIT,31494,A Scratch-inspired simplification of Pygame for learning and building 2D games in Python.
+2026-12-17T21:43:22Z,kliques-client,0.0.1,Kliques Development,MIT,30629,Async Python client for the encrypted Kliques external Caller API
+2026-12-17T21:43:23Z,kliques-crypto,0.0.1,Kliques Development,MIT,35147,Schema-4 cryptography for Kliques Python callers
+2026-12-17T21:43:24Z,kliques-protected-store,0.0.1,Kliques Development,MIT,11579,Encrypted protected store for Kliques Python callers
+2026-12-17T21:43:25Z,kliques-mcp,0.0.1,Kliques Development,MIT,20222,Customer-operated stdio MCP adapter for Kliques
+2026-12-17T21:46:31Z,rusticai-router,0.1.0,Dragonscale Industries Inc.,Apache-2.0,22940,"Rustic AI scope agent: decides how an app handles each request, with pluggable routers"
+2026-12-17T21:48:00Z,payloadfox,0.1.0,Stacklab,Apache-2.0,7029,PayloadFox Python SDK - publish events and read them back with bounded retries.
+2026-12-17T21:48:23Z,niah-benchmark,0.8.0,Constantine Kosmachevski,MIT,2048917,Lightweight CLI/GUI tool for running Multi-Needle-In-A-Haystack (NIAH) retrieval benchmarks against local OpenAI-compatible LLM servers
+2026-12-17T21:52:10Z,fast-pytest,0.1.0,xKony,,2005405,"Smart parallel pytest runner with import-affinity bucketing, duration balancing, and changed-test selection"
+2026-12-17T21:52:28Z,mcparr,0.2.0,,MIT,1017175,A read-only MCP server for a self-hosted media stack: it reads only state the apps have stored.
+2026-12-17T21:52:30Z,occam-lint,0.1.0,Martin Velinsky,MIT,14521427,"Syntax-tree linter for prose, Typst papers, and UI microcopy. Shave off needless words."
+2026-12-17T21:52:58Z,anna-p2p,0.1.0,,MIT,38975,anna: anti-censorship null-trust network archiving CLI
+2026-12-17T21:53:12Z,langchain-pinheat,0.1.0,PinHeat <support@pinheat.com>,MIT,15310,"LangChain tools that check where a business ranks on Google Maps from a grid of points around it, with PinHeat."
+2026-12-17T21:53:30Z,kalbio,0.0.0,,,1752,This project is discontinued.
+2026-12-17T21:55:10Z,fastink,0.0.2,hyperrealist,MIT,2941323,"Research inference engine for Apple Silicon: Qwen4-35B-A3B on one 32 GB Mac with up to 524,288 tokens of context, behind an OpenAI- and Anthropic-compatible server."
+2026-12-17T21:56:01Z,terllm,0.3.0,Faruk Valjevac,MIT,84404,"A coding agent in your terminal that runs on free LLM tiers, and switches models when one runs out."
+2026-12-17T21:56:05Z,cage-cli,0.1.1,fheldxyz <41377379+fheldxyz@users.noreply.github.com>,,11791,"Python library and CLI for exploring cubic cage graphs and exporting adjacency lists, edge lists, JSON, and Graphviz DOT"
+2026-12-17T21:56:10Z,sis-effect-probe,0.1.0,,Apache-2.0 AND CC-BY-4.0,16999,Compare acknowledged calls and SQLite effects in Pydantic AI and OpenAI Agents SDK
+2026-12-17T21:56:19Z,softfail-ci,1.0.0,IronPebble Labs <support@ironpebblelabs.com>,MIT,22918,"GitHub Actions allow-failure policy linter (AF001-AF006), quarantine expiry validator, and neutral check-run generator."
+2026-12-17T21:58:00Z,voisolate,1.0.0,tsukumi,MIT,202450,Voisolate: Crystal-clear voice isolation via reference cancellation and Mel-Band Roformer
+2026-12-17T21:58:09Z,datahose-hyperliquid,1.0.0,,MIT OR Apache-2.0,1344857,"Client side of the Datahose Hyperliquid stream: receives and decodes the L2/L4 order book and market data feed on your machine. A datahose.org project, not affiliated with Hyperliquid."
+2026-12-17T22:00:49Z,forgejo-relay,0.0.0,"""Carlos G. Sarmiento"" <carlos@sarmiento.io>",AGPL-3.0-or-later,2174,"Name reserved for forgejo-relay, an in-memory Forgejo open-PR relay. Not a release."
+2026-12-17T22:07:40Z,rootcause-agent,0.5.0,OrenSegal,MIT,505572,"An incident-investigation agent with a hand-written loop, MCP tools, and known-answer evals"
+2026-12-17T22:11:05Z,pyfcstm-native,0.9.0,,GNU Lesser General Public License v3 (LGPLv3),5662116,CPython driver for pyfcstm compiled simulation
+2026-12-17T22:11:23Z,litmus-ci,0.5.0,Oren Segal,MIT,215363,Mutation testing for LLM and agent eval suites. Can your eval fail? Breaks the skill on purpose and checks the evals notice.
+2026-12-17T22:11:24Z,fidopt,0.1.0,"Valentin Boussot, Matt McCormick",Apache-2.0,633785,"fidopt: tune your biomedical image registration, segmentation and synthesis method, or find the very best analysis method for your datasets"
+2026-12-17T22:13:45Z,zephyr-breathing,0.8.0,Bruno Cruz <bruno.cruz@alleninstitute.org>,MIT,1657630,CNN and temporal network for breathing prediction from video
+2026-12-17T22:15:59Z,wall-radar,0.0.1,Two Dollar Shelf,MIT,3526,Wall Radar ��� a forthcoming Two Dollar Shelf tool. This 0.0.1 release reserves the name; the tool is in development and this package contains no functionality yet.
+2026-12-17T22:17:27Z,harakasend,0.1.0,Haraka Send <support@harakasend.com>,MIT,9586,Python client for the Haraka Send email API
+2026-12-17T22:17:54Z,rotr,0.1.0,Gray d'Éon,MIT,25113,"Route Offset Transfer Retimer: turn a transit network's recorded delays into a common event log, then retime routes to cut transfer waits."
