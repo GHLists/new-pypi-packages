@@ -1,34 +1,27 @@
 {
   "list": {
-    "count": 38,
-    "from": "2026-12-17T05:20:06.678627Z",
-    "path": "data/new-packages-2026-12-17T06-18-44-782216Z.csv",
-    "to": "2026-12-17T06:18:44.782216Z"
+    "count": 24,
+    "from": "2026-12-17T06:18:44.782216Z",
+    "path": "data/new-packages-2026-12-17T07-22-20-017443Z.csv",
+    "to": "2026-12-17T07:22:20.017443Z"
   },
   "pending": [
     {
-      "attempts": 1,
-      "created_at": "2026-12-17T06:18:04Z",
-      "package": "dwsim2idaes",
-      "since": "2026-12-17T05:20:06.678627Z",
-      "version": "0.3.0"
-    },
-    {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-17T03:51:11Z",
       "package": "langchain-buildpulse",
       "since": "2026-12-17T03:19:28.127931Z",
       "version": null
     },
     {
-      "attempts": 2,
-      "created_at": "2026-12-17T04:50:54Z",
-      "package": "wano-board",
-      "since": "2026-12-17T04:21:09.338009Z",
+      "attempts": 1,
+      "created_at": "2026-12-17T06:35:01Z",
+      "package": "survey-obstacle-web",
+      "since": "2026-12-17T06:18:44.782216Z",
       "version": null
     }
   ],
-  "serial": 45254554,
+  "serial": 45256963,
   "source_truncated": false,
-  "window": "2026-12-17T06:18:44.782216Z"
+  "window": "2026-12-17T07:22:20.017443Z"
 }

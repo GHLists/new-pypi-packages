@@ -1,0 +1,25 @@
+created_at,package,version,author,license,size,summary
+2026-12-17T04:50:54Z,wano-board,0.1.0,Wano Robotics,Apache-2.0,922030,"Le Board web de l'agent Wano : lancement, suivi, siège de commande, viewer et rapport de validation."
+2026-12-17T06:18:04Z,dwsim2idaes,0.3.0,dwsim2idaes contributors,BSD-3-Clause,220121,"Convert DWSIM flowsheets into equation-oriented IDAES/Pyomo models with cubic & activity-coefficient thermodynamics, EO sensitivity & optimization"
+2026-12-17T06:23:32Z,shopee-aigc-infra-nccl-ep,0.0.0,sc,BSD License,2529,A small example package
+2026-12-17T06:24:24Z,convu,1.1.0,dprezzz,LGPL-3.0-or-later,131621,"A viewer, editor and file comparator for the terminal, built on console-ui."
+2026-12-17T06:24:31Z,contheme,0.1.0,dprezzz,LGPL-3.0-or-later,112692,A theme builder for console-ui: change a colour and see real widgets follow.
+2026-12-17T06:25:25Z,acorde-py,3.3.1,kent-tokyo,MIT OR Apache-2.0,21309774,"Python bindings for acorde: parse, render (SVG), convert and analyze music scores (MusicXML, MIDI, ABC, MuseScore, MEI, Guitar Pro)"
+2026-12-17T06:29:32Z,pyrmathhtconv,0.1.2,Kevin J. Rice,MIT OR Apache-2.0,2430963,"Estimate how well heat moves between a surface and a gas or liquid in pipes, over surfaces and in enclosures."
+2026-12-17T06:30:24Z,mail-security-auditor,2.0.0,Errant Solutions <hello@errant.solutions>,MIT,84553,"Audit a domain's SPF (10-lookup limit), DKIM, DMARC, MTA-STS, TLS-RPT, BIMI and MX email security"
+2026-12-17T06:31:34Z,snowin,0.1.0,"Jack Tarricone, Zachary Hoppinen",Apache-2.0,290558,InSAR-based snow water equivalent change retrievals with xarray
+2026-12-17T06:36:22Z,claim-sieve,0.1.1,tanbopiao,Apache-2.0,23340,陈述分级与来源锚定算子：把输入文本分级为客观事实/推演猜想/主观观点，识别来源锚，过滤无来源断言碎片，输出纯度评分（P4 真值对账通用封装件）
+2026-12-17T06:37:45Z,bloat-tokenizer,0.4.0,Qvinfor,Apache-2.0,203806529,"Offline C++ byte tokenizers for English, code, math and multilingual text"
+2026-12-17T06:40:30Z,survey-obstacle-planner,0.2.0,Batuhan,MIT,100472,"Obstacle-avoiding UAV/drone survey mission planner (Visibility Graph, Dijkstra, 2-Opt, auto-angle optimization) with QGroundControl .plan, KML, GeoJSON, MAVLink WPL 110, GPX, and CSV conversion."
+2026-12-17T06:45:47Z,vairity-automate,0.1.0,Vairity,LicenseRef-Proprietary,44485,"Python client for Vairity Automate: build, run and check agents that work on your business records under your rules."
+2026-12-17T06:48:37Z,xsdata-repro-modification,26.12,Akshat Gaur <akshat.g@reproindialtd.com>,MIT,615729,Python XML Binding config chnages
+2026-12-17T06:52:07Z,openchi,0.1.3,Mosaic Design Labs,MIT,1053977,Native Python driver for CH Instruments 1000-series multi-channel potentiostats (unofficial)
+2026-12-17T07:00:04Z,jlceda-agent-bridge,0.6.0a8,JLCEDA Agent Bridge contributors,"MIT License Copyright (c) 2026 JLCEDA Agent Bridge contributors Permission is hereby granted, free…",192582,Unofficial Protocol v2 MCP agent bridge & Copy-for-AI extension (.eext) for JLCEDA Pro / EasyEDA Pro
+2026-12-17T07:07:21Z,ai-pr-brief,0.1.0,Shipvet Labs,MIT,75031,"Zero-dependency Python 3.10+ offline Git diff PR brief, 9-zone risk scorer, test-coverage gap detector & SOC 2 change ticket generator."
+2026-12-17T07:07:41Z,conceptledger,0.1.0,Conceptledger Contributors,Apache-2.0,170137,Source-aware concept refinement ledger for coding-agent workflows
+2026-12-17T07:09:30Z,aucten,0.11.0,Agustín Arce Martínez <arcemartinez.agustin@gmail.com>,Proprietary - All Rights Reserved (Apache-2.0 planned at public release; see NOTICE.md),1451616,"Your knowledge, rules, and learning system for any AI, any storage, and anyone."
+2026-12-17T07:10:39Z,quantground,0.1.0,,AGPL-3.0-only AND MIT,70532,Recognize English quantities and check numerical claims against textual evidence.
+2026-12-17T07:17:36Z,bos-books-codes-py,0.6.3,Robert Hunt <Freely.Given.org+BOS@gmail.com>,MPL-2.0,1853774,"Bible books codes from the Bible Organisational System (BibleOrgSys), with conversions to and from other systems"
+2026-12-17T07:17:38Z,bibleorgsys-rust,0.5.5,Robert Hunt <Freely.Given.org+BOS@gmail.com>,MPL-2.0,17280563,Rust internals for the Bible Organisational System (BibleOrgSys)
+2026-12-17T07:17:43Z,usfm-markers-py,0.6.0,Robert Hunt <Freely.Given.org+BOS@gmail.com>,MPL-2.0,1305425,USFM marker information from the Bible Organisational System (BibleOrgSys)
+2026-12-17T07:19:11Z,dogfood-vocals,0.1.0,mcp-tool-shop / dogfood-lab,MIT,267440,"Open-source vocal craft lab: standardized vocal mechanics & lyric drills, worldwide public-domain song benchmarks, 5-pillar vocal-critic v3, and 3-staff Intended-vs-Performed sheet-music diffing"
