@@ -1,0 +1,46 @@
+created_at,package,version,author,license,size,summary
+2026-12-17T08:20:33Z,roco-telemetry,0.2.0,,Apache-2.0,6019189,"Read-only browser-based test monitor for the Unitree G1: live 3D view, limit alerts and session replay."
+2026-12-17T08:28:22Z,cqlib-algorithms,0.1.0,,Apache-2.0,1970627,Composable quantum algorithm components for Cqlib.
+2026-12-17T08:29:01Z,team-hermes.las,0.2.0,,,28984,Limited LAS 2.0/3.0 reader and writer helpers for Team Hermes projects
+2026-12-17T08:29:23Z,organize-harness,1.0.0,,,48850,"Standalone organize v3 syntax harness, prompt, taxonomy, and generation safety policy"
+2026-12-17T08:30:57Z,isqubo,0.0.1,,LICENSE.md,2053,python lib for qubo problem @arclight.com
+2026-12-17T08:30:58Z,armplan,0.1.0,,,190535505,A General-Purpose Motion Planning Library for Robotic Manipulators
+2026-12-17T08:35:24Z,foldjet-engine-kernels-sm90-cu129-part2,1.0.5,,MIT AND Apache-2.0 AND BSD-3-Clause,6758629,"foldjet-engine prebuilt kernels for sm90-cu129 (H100, sm_90a, part 2 of 2; torch 2.13.0+cu129 / CUDA 12.9 / CPython 3.12); installed by foldjet-engine==1.0.5"
+2026-12-17T08:36:57Z,orilife,0.0.0,,Apache-2.0,5649,Name reserved for the OriLife SDK. The real client is published from github.com/OriLifeTrace/OriLife-SDK.
+2026-12-17T08:39:23Z,sastamp,0.1.0,V Sai Sashank,MIT,19222,Lightweight synchronous and asynchronous execution timing library
+2026-12-17T08:40:17Z,3tears-numbers,0.97.0,pace,MIT,50990,"Async client for the number service: each change's number and order, one log per name"
+2026-12-17T08:40:26Z,prompt-data-separator,0.8.0,"Трепалин Константин Алексеевич, prompt-data-separator contributors",MIT,63296,"Separate natural-language instructions and structured data (JSON, YAML, CSV, XML, HTML, code) in user prompts."
+2026-12-17T08:42:54Z,agentbees,0.1.9,AgentBees,PolyForm-Noncommercial-1.0.0,168372690,"Switch AI coding tools without starting over: session handoff between Claude Code, Codex, Gemini CLI, Antigravity CLI, Kiro and Cursor."
+2026-12-17T08:44:36Z,devkit-opencode,2.0.0,Vu Loc <vuloc668165@gmail.com>,MIT,319506,"Evidence-based Agent Skills & Slash Commands for OpenCode, Claude Code, Cursor, Antigravity, Windsurf & Codex CLI."
+2026-12-17T08:44:58Z,aijacob-agentpulse,0.1.0,Athul Iyju Jacob,Apache-2.0,49256,"Python SDK for AgentPulse: open-source, self-hosted observability for AI agents and LLM apps. Trace agents, LLM and tool calls, tokens and costs. OpenAI, Anthropic, LangChain and LangGraph integratio…"
+2026-12-17T08:48:35Z,spanmint,0.1.0,,Apache-2.0,18816,Send AI traces and timed spans to a self-hosted SpanMint server
+2026-12-17T08:48:37Z,radar-mcp-x402,0.1.0,,,9165,"Zero-dependency Python MCP stdio <-> Streamable HTTP bridge for Radar's AI, live data and x402 tool gateway. Auto-mints 100 free trial calls."
+2026-12-17T08:49:57Z,pulsekit-mcp,0.2.1,xiezai-777,MIT,85341,"Free, login-free Reddit / Hacker News / Product Hunt radar for AI agents (Python stdlib only)."
+2026-12-17T08:57:11Z,nsfwapi,0.1.0,NSFW API <support@nsfwapi.io>,MIT,28565,Official Python SDK for NSFW API (nsfwapi.io) — asynchronous AI image and video generation.
+2026-12-17T08:59:01Z,hanapi,0.1.1,,MIT,1714901,A CLI and MCP server for finding Korean public APIs by question and querying them as JSON.
+2026-12-17T09:00:11Z,openarm-isaac-lab,0.2.0,"Enactic, Inc.",Apache-2.0,98971,OpenArm Isaac Lab integration
+2026-12-17T09:01:32Z,tracezero-cli,0.1.2,SyntaxSouq,Apache-2.0,960447,"Continuous privacy-posture validator. Detects leaks, TLS/browser fingerprint drift, and cross-session linkability across your Tor/VPN stack."
+2026-12-17T09:01:45Z,tessr,0.1.0.dev1,CodeRoast <contact@coderoast.fr>,BUSL-1.1 AND MIT-0 AND Unicode-3.0,7294576,"Tessera: a local, deterministic knowledge base for software projects."
+2026-12-17T09:01:48Z,liquidglass,0.5.1,,"MIT License Copyright (c) 2026 liquidglass contributors Permission is hereby granted, free of charg…",230966,"Liquid glass material for PySide6 (Qt Widgets) apps: native Direct3D 11 backend on Windows, OpenGL backend elsewhere"
+2026-12-17T09:01:49Z,opti-cmp-sdk,0.1.0,,MIT,236381,SDK for Optimizely CMP API
+2026-12-17T09:02:55Z,bard-session-sdk,0.1.0,,,3644,"Bard daemon SDK for agent lifecycle, causal discovery and session publication"
+2026-12-17T09:03:41Z,changedetection.io-sitemap-robots-monitor,0.0.1,Leigh Morresi and the changedetection.io contributors,Apache-2.0,135701,"Sitemap monitor and robots.txt checker for changedetection.io: new, removed and moved pages, SEO problems and AI crawler access"
+2026-12-17T09:04:42Z,adresyze,0.1.0,builditwithgk,Apache-2.0,55083,"Layout-aware ad creative resizing, powered by a Qwen2.5-VL LoRA"
+2026-12-17T09:05:06Z,agent-knowledge-base,0.3.0,,Apache-2.0,443632,Publish approved plans to a Git knowledge repository and search them.
+2026-12-17T09:05:41Z,smartswap,0.1.0,Ameer,MIT,961419,Switch Claude Code between several Claude accounts on a Mac.
+2026-12-17T09:07:38Z,odoo-addon-sy-partner-industry-display-name,18.0.1.0.0.1,Sygel,AGPL-3,37475,Display the full name and category of the main industry
+2026-12-17T09:10:23Z,va-oiwer,0.1.0,VoiceArenaAI,MIT,1023634,"Orthographically Informed Word Error Rate (OIWER) for Indic ASR, with a fast Rust core"
+2026-12-17T09:11:32Z,pi-metatags,1.0.0,,"MIT License Copyright (c) 2026 Pirate Learner Permission is hereby granted, free of charge, to any…",22143,"Reusable Django SEO, OpenGraph, Twitter Card, and JSON-LD meta tag helper."
+2026-12-17T09:11:41Z,mysri-calculator,0.1.0,,,2983,Simple addition calculator package
+2026-12-17T09:12:01Z,rockcompass-tex,0.17.0.1,Tony Winter (PerfectWin),MIT AND LPPL-1.3c AND GPL-2.0-or-later AND OFL-1.1,36670749,"Tectonic and the LaTeX packages RockCompass uses, ready to work offline."
+2026-12-17T09:14:16Z,kingfar-ergolab,0.1.0,Kingfar,MIT,8158,Read and stably sort event tables in CSV or TSV format.
+2026-12-17T09:14:45Z,finopt,1.0.0b1,,Proprietary,2446730,Finopt - a high-precision convex optimization solver for finance
+2026-12-17T09:14:59Z,eleganchart,0.2.0,,MIT,9596657,"Rust-powered editorial SVG, HTML, Excalidraw, and formal diagram engine"
+2026-12-17T09:15:18Z,chartslibraryui,0.1.0,ChartslibraryUI,MIT,346322,"Interactive charts for Python notebooks, Streamlit and offline HTML"
+2026-12-17T09:16:07Z,ratifypoint-embeddings,1.0.0,,MIT,83140315,Offline multilingual search weights and tokenizer for RatifyPoint
+2026-12-17T09:16:20Z,vllm-hust-u2-ops,0.1.0,,Apache-2.0,5080271,Pluggable Ascend NPU operator optimizations and profiling for InternLumina-U2 on vLLM-HUST R11
+2026-12-17T09:17:49Z,kingfar-ergoai,0.1.0,Kingfar,MIT,7683,"Evaluate single-label predictions with accuracy, macro F1 and sparse confusion counts."
+2026-12-17T09:17:51Z,kingfar-ergotk,0.1.0,Kingfar,MIT,6581,"Convert timestamps and durations between seconds, milliseconds, microseconds and nanoseconds."
+2026-12-17T09:17:53Z,kingfar-ergobids,0.1.0,Kingfar,MIT,7491,"Build and parse BIDS-style event table filenames with subject, session, task and run labels."
+2026-12-17T09:17:58Z,shadowshift,2.0.0,SyntaxSouq,MIT,467397,"Automated Tor IP rotator for Linux — secure traffic routing, system-wide proxy support, stealth automation, and systemd integration."
+2026-12-17T09:20:17Z,pydantic-ai-flux,0.1.0,Flux Systems <engineering@tryflux.dev>,MIT OR Apache-2.0,28870,"Durable execution capability for Pydantic AI agents backed by Flux (fluxd), a single-binary Rust durable execution engine."
