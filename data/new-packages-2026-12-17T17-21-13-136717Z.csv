@@ -1,0 +1,50 @@
+created_at,package,version,author,license,size,summary
+2026-12-17T16:17:48Z,koine-node,0.4.0,,Apache-2.0,442537,"Koine: agent-to-agent semantic packet protocol (signed, sealed, compact)."
+2026-12-17T16:19:28Z,ventometrics,0.1.0,ProfEC Ventus GmbH,MIT,126724,"Statistics for wind measurement time series: Weibull, shear, direction, air density, turbulence, power curves."
+2026-12-17T16:19:44Z,mlcodec,0.2.11,Sofia Budman,PolyForm-Noncommercial-1.0.0; commercial use needs a written licence (see LICENSE.md),407428,"Lossless codec for machine-learning tensors: model weights, checkpoints, fine-tunes stored against their base"
+2026-12-17T16:22:35Z,fds.sdk.CreditRatings,1.0.0,FactSet Research Systems,"Apache License, Version 2.0",196012,Credit Ratings client library for Python
+2026-12-17T16:23:10Z,tiervec,0.0.0.dev0,,Apache-2.0,14877915,"Tiered vector index: flat, IVF and graph segments, in Rust"
+2026-12-17T16:25:11Z,llm-relay-kit,0.1.0,builditwithgk,MIT,158954,"A self-hosted LLM gateway: one OpenAI-compatible endpoint, one process, one SQLite file."
+2026-12-17T16:28:56Z,cornerstone-forge,0.4.0,"David-GERARD <david.gerard.23@ucl.ac.uk>, ""Flexcompute Inc."" <info@flexcompute.com>",,727013,PhotonForge implementation of Cornerstone's silicon photonics PDKs
+2026-12-17T16:31:06Z,kovax-browser-sdk,0.1.0,Kovax,MIT,6376,Python SDK for Kovax MCP (Servo single-agent browser runtime)
+2026-12-17T16:32:02Z,pybrdocs,0.3.0,Vinicius Gomes de Barros,MIT,253208,"Validação, formatação e geração de documentos brasileiros (CPF, CNPJ alfanumérico, CEP). Sem dependências."
+2026-12-17T16:32:23Z,databricks-history-tracking,0.1.0,,Apache-2.0,63706,Collect and retain Delta table history in Databricks using Unity Catalog tags.
+2026-12-17T16:32:42Z,advik-ui,0.1.0,Advik,MIT,2489208,Advik's UI packages for Python. Extra purrimer-qt: the Purrimer design system for Qt Widgets (PySide6).
+2026-12-17T16:34:16Z,html2math,0.1.0,Enrico Shippole,,2189,Add your description here
+2026-12-17T16:35:58Z,blitzy-identity-utils,0.0.0,Blitzy,,2273,Reserved name for an internal Blitzy package. Contains no code.
+2026-12-17T16:36:07Z,ionbus-fintech,0.0.1.0,Charles Lewis <dev@ionbus.info>,,75404,Continuous futures series and whole-share fill allocations
+2026-12-17T16:36:56Z,zetupay,0.1.0,,MIT,21836,"ZetuPay for Python: M-Pesa STK Push, card payments, payouts, SMS and subscriptions."
+2026-12-17T16:38:51Z,kfind,2.4.0,,,108353200,한국어 활용형 검색 라이브러리와 네이티브 CLI
+2026-12-17T16:40:12Z,tarsio-sdk,0.1.0,Tarsio Technology <tarsio.tech@outlook.com>,MIT,175903,"Live hand tracking from Tarsio devices: finger poses, hand orientation, per-finger status, re-zero, idle"
+2026-12-17T16:41:23Z,ssojet,0.1.0,SSOJet,MIT,160416,"Official SSOJet SDK for Python: enterprise SSO login (OIDC + PKCE), the Management API, and webhook verification."
+2026-12-17T16:42:38Z,claudepet,0.23.2,Belate-stay,MIT,17056719,"ClaudePet — a Windows desktop companion & butler for Claude Code with live screen vision, voice and multi-agent task dispatch"
+2026-12-17T16:43:07Z,erla-aligner,0.1.0,"Maximilian Resch, Jasmin Riegel, Tobias Reichenbach",MIT,59617045,An ensemble toolkit for German phoneme alignment and onset refinement
+2026-12-17T16:45:18Z,lansync-video,0.1.0,,BSD-3-Clause,5509299,Synchronized private network video playback
+2026-12-17T16:45:40Z,vante,0.1.0,jslaw42,Apache-2.0,236456,Agent harness for OSINT investigations
+2026-12-17T16:46:45Z,truzot-agenttest,1.0.0,Truzot <hello@truzot.com>,MIT,46279,Open-source framework for testing AI agents
+2026-12-17T16:49:54Z,howmanycitations,0.1.0,robert-ish,MIT,5229,Tools to get the number of citations for Kris' pronouns on https://deltarune.wiki/w/Kris or https://deltarune.wiki/rest.php/v1/page/Kris/html.
+2026-12-17T16:52:18Z,ferref,0.1.0,,,42330,LLM-assisted bibliography maintenance for LaTeX repositories
+2026-12-17T16:53:22Z,casehub,0.13.1,MatheusLPolidoro,MIT,91101,Cliente da API de importação e controle de estado de caso.
+2026-12-17T16:54:42Z,elm-api-tracker,0.1.0,,,42915,Track response tokens and ELM-reported API balances in Python workflows.
+2026-12-17T16:56:29Z,spread-omics,0.2.4,Bingxue Du,,2317976,Joint prediction of molecular programme activity from spatial RNA and reference tissue
+2026-12-17T16:58:27Z,figrism,0.5.3,Yong Gyu Kim,MIT,1033016,"Config-driven, verifiable and provenance-tracked publication figures"
+2026-12-17T16:58:50Z,dbx-dumper,0.1.5,Google LLC,Apache-2.0,347889,"Dumps Databricks account structure, code, metadata and jobs."
+2026-12-17T16:58:58Z,powerbench-mcp,0.1.0,Robert Baindourov <rbaindourov@gmail.com>,Apache-2.0,291031,"Clean-room Facility Power & Thermal MCP Server, Prometheus/Grafana Telemetry Exporter, and Fault-Injection Test Bench"
+2026-12-17T17:00:47Z,sphinx-glossary-popovers,0.1.0,,MIT,18621,"Show glossary definitions as accessible, first-use popovers in Sphinx HTML output."
+2026-12-17T17:01:06Z,armorjson,0.0.1,,MPL-2.0 AND (Apache-2.0 OR MIT),46692,100% safe Rust rewrite of the orjson Python JSON library
+2026-12-17T17:01:52Z,dex-connector-iterable,0.1.0,,MIT,82130,Iterable connector for Dex Flows
+2026-12-17T17:03:19Z,kaiju-macro,1.0.0a1,,"Kaiju is licensed under the Apache License, Version 2.0 (below), with the following condition. The…",3704873,"A macro and meso research system: a bitemporal store over official statistics, an FDR-controlled anomaly scan, shock propagation and an MCP agent surface."
+2026-12-17T17:04:11Z,2inference,0.2.0,,Apache-2.0,25114,Synchronous and asynchronous Python SDK for the 2inference API
+2026-12-17T17:05:50Z,magallan-mcp,0.1.0,Magallan Contributors,MIT,726047,"Zero-setup, ultra-fast local code indexer and token-packing MCP server."
+2026-12-17T17:06:51Z,leo-video-creator,0.2.1,Trieu <trieu@leocdp.com>,,204718,"LEO Video Creator: an audio-first, fact-grounded AI video creation pipeline"
+2026-12-17T17:06:59Z,lino-seggi,26.12.0,Rumma & Ko Ltd <info@saffre-rumma.net>,"GNU AFFERO GENERAL PUBLIC LICENSE Version 3, 19 November 2007 Copyright (C) 2007 Free Software Foun…",233715,Manage seat tenures in parliaments and similar boards using continuous cascaded voting.
+2026-12-17T17:10:01Z,belig,0.0.1,Jacky <jacky@gmail.com>,MIT,75685362,package
+2026-12-17T17:12:54Z,launch-composer-sdk,0.1.1,staccDOTsol,Apache-2.0,20799,"Launch Composer SDK + CLI: Anchor v2 fee splits, Orca graph/LP, locked creator/dev positions, Pump create_v2 custom quotes, commit-reveal/VRF randomness"
+2026-12-17T17:16:43Z,zof-neutral-client,0.25.0,,Apache-2.0,239282,Python client SDK for the zof-neutral server API
+2026-12-17T17:16:46Z,zof-neutral-ui-sdk,0.25.0,,Apache-2.0,188397,Terminal UI components (Rich + prompt_toolkit) for building zof-neutral frontends
+2026-12-17T17:17:00Z,toksnip,0.2.0,,Apache-2.0,6231397,"Shorten the text you send to AI models: MCP server, local compression and offline token counting"
+2026-12-17T17:17:08Z,toksnip-sdk,0.2.0,,Apache-2.0,39931,Compress prompts with Toksnip before they reach OpenAI or Anthropic
+2026-12-17T17:17:34Z,gcp-dama-tools,0.1.0,Google LLC,Apache-2.0,1090513,Utilities for Agentic Migrations project.
+2026-12-17T17:17:35Z,alanchand,0.1.0,AlanChand <info@alanchand.com>,MIT,23988,"Official client for the AlanChand Iran price API: Tehran free-market dollar, gold, coin and crypto rates"
+2026-12-17T17:17:43Z,zof-neutral-slack,0.25.0,,Apache-2.0,403617,Slack Socket Mode bot that drives Zof Neutral sessions.
+2026-12-17T17:18:12Z,zof-neutral,0.25.0,"Zof AI, Inc.",,40843219,Zof Neutral: declarative agent authoring and runtime framework
