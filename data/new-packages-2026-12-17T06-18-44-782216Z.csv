@@ -1,0 +1,39 @@
+created_at,package,version,author,license,size,summary
+2026-12-17T05:20:45Z,ripschart-mystery-pack-odds-2026-data,1.0.0,"Research Team, RipsChart",CC-BY-4.0,8387,"Digital Trading Card Mystery Pack Odds, Expected Value, and Buyback Fee Dataset (2026)"
+2026-12-17T05:20:48Z,tigrbl-framing-header,0.4.0,,Apache-2.0,19516,Incremental record boundaries determined by a fixed header.
+2026-12-17T05:21:03Z,fastapi-startkit-repository,0.1.1,Bedram Tamang,MIT,47605,"Composable Repository, Filter, Loader, and Page read layer for fastapi-startkit applications."
+2026-12-17T05:21:27Z,ratakit,0.0.2,Kact Labs,MIT OR Apache-2.0,1480614,"Orekit-grade flight dynamics, native to Python. No JVM."
+2026-12-17T05:22:10Z,roshi-meta-mcp,0.1.1,"""RIAEvangelist (Roshi)"" <flashevangelist@gmail.com>",MIT,227748,"Roshi's Meta MCP — 100% local unified Meta Suite MCP (Facebook, Messenger, Instagram, Threads, WhatsApp Web & Meta Business Suite) with TWiN's Bridge live sessions, encrypted Graph/Threads/WhatsApp C…"
+2026-12-17T05:22:26Z,roshi-x-mcp,0.1.1,"""RIAEvangelist (Roshi)"" <flashevangelist@gmail.com>",MIT,198484,"Roshi's X MCP — 100% local X (Twitter) MCP powered by TWiN's Bridge MV3: Home Timeline, Posts & Threads, Native Video Uploader, Direct Messages, Bookmarks, Lists, Analytics, Recurring Series Cadence…"
+2026-12-17T05:22:43Z,roshi-linkedin-mcp,0.1.1,"""RIAEvangelist (Roshi)"" <flashevangelist@gmail.com>",MIT,231445,"Roshi's LinkedIn MCP — 100% local LinkedIn MCP powered by TWiN's Bridge MV3: Profile, Feed & Posts, Messaging, Connections, Company Pages, Jobs, Analytics, DPAPI-encrypted Official REST API, Offline…"
+2026-12-17T05:22:44Z,torch-hydra-template,0.12.0,,MIT,170088,Native PyTorch training with Hydra configuration
+2026-12-17T05:23:03Z,huitu,0.6.4,huitu authors,MIT,249493,"Materials science plots with Matplotlib, including XRD, EIS, Rietveld refinement and battery cycling."
+2026-12-17T05:28:57Z,traceract,0.1.1,,MIT,222505,"Trace a web request layer by layer (DNS, TCP, TLS, HTTP), say where and why it breaks, and which CDN/WAF/proxy is on the path."
+2026-12-17T05:31:06Z,tigrbl-framing-media,0.4.0,,Apache-2.0,19381,Encode and decode versioned media envelopes with bounded payloads.
+2026-12-17T05:35:05Z,superaladin,0.1.0,Viren Singh,MIT,111241,"Ergonomic, turbo (no-approval) agentic coding harness in Python backed by a gpt4free (g4f) multi-provider auto-router."
+2026-12-17T05:38:03Z,guiju,0.1.0,tanbopiao,MIT,21244,规矩 guiju — 单文件纯标准库图表结构透镜（Mermaid 生成 / draw.io 转换 / 确定性校验）
+2026-12-17T05:38:11Z,asga,0.2.0,mutedloop,MIT,73028,Agentic Sovereign Governance Architecture (ASGA) — deterministic runtime governance and SKILL.md anti-drift toolkit for AI coding agents.
+2026-12-17T05:38:52Z,siftr,0.1.0,keswel,MIT,12380,Turn Python records into testable spreadsheet keystrokes.
+2026-12-17T05:42:24Z,astrolabel-chart,1.0.0,,Apache-2.0,7076478,"Self-locating halftone charts: encode, decode, locate every cell. Symbology 0.1 is not final."
+2026-12-17T05:42:28Z,pytest-tlaplus,0.1.1,Andy Hsiung,MIT,231600,Check observed pytest traces against TLA+ models with TLC
+2026-12-17T05:46:24Z,fulow-worker,1.4.0,,Apache-2.0,154072,Python worker SDK for the Fulow job scheduler
+2026-12-17T05:49:53Z,ezeas-assure,0.1.0,ezeas,MIT,27753,Python SDK of the ezeas Assure integration API: push payroll source changes to Assure
+2026-12-17T05:49:53Z,variance-bridge,0.2.0,,,38147,Explain budget vs actual with a five-driver profit bridge
+2026-12-17T05:50:13Z,langchain-grades,0.1.0,"""Grades.com"" <support@grades.com>",MIT,27941,"Grades.com reviews for LangChain agents: search Google reviews, summarize ratings, draft replies and send review requests"
+2026-12-17T05:52:18Z,vaultone,0.2.2,,MIT,1260576,"Local-first agent harness: deterministic permission gate, persistent agents, phone approvals, local media generation"
+2026-12-17T05:52:27Z,zuni-search,1.0.1,ssannssarr,GPL-3.0-or-later,37659,Perplexity for the CLI: ask questions and get sourced answers in your terminal.
+2026-12-17T05:52:32Z,ruffp,0.17.7.post3,DoradSoft,MIT,52590780,"Ruff with opt-in Rust checker plugins, an independent fork"
+2026-12-17T05:54:39Z,grades-haystack,0.1.0,"""Grades.com"" <support@grades.com>",MIT,27821,"Grades.com reviews for Haystack agents: search Google reviews, summarize ratings, draft replies and send review requests"
+2026-12-17T05:54:47Z,lawra-bot,0.1.0,,MIT,34164,"Official async Python SDK for Lawra bots with commands, buttons, media and webhooks"
+2026-12-17T05:54:50Z,crewai-grades,0.1.0,"""Grades.com"" <support@grades.com>",MIT,27022,"Grades.com reviews for CrewAI agents: search Google reviews, summarize ratings, draft replies and send review requests"
+2026-12-17T05:59:54Z,luma-graphics,0.2.0,,MIT,18829,A beginner-friendly CPU graphics and path tracing library
+2026-12-17T06:00:19Z,agentsku-ucp,0.1.0,,MIT,205399,"Python client & server runtime for the Universal Commerce Protocol (UCP 2026-08-25) — MCP & REST transports, RFC 9421 signatures, SSRF-safe discovery, and a pluggable extension registry."
+2026-12-17T06:01:22Z,gravion-ai,0.11.0,Priyanshu Kumar Thakur,MIT,1659256,"Gravion AI: a modular AI platform framework — many AI types, four tiers, one module system, with a cryptographic licensing and entitlement layer for commercial deployments."
+2026-12-17T06:02:00Z,qryptik-pqc-audit,0.1.0,,MIT,19166,Zero-trust polyglot Post-Quantum Cryptography (PQC) scanner & crypto-agility CLI
+2026-12-17T06:03:34Z,roamr-mcp,0.9.11,blaz,MIT,224697,MCP server that gives local AI agents token-efficient access to a dedicated Brave browser.
+2026-12-17T06:04:39Z,tenetsq-verifier,0.1.0,Tenet Square,Apache-2.0,28707,"Independent verifier for TrustSpine recorded sessions (hash chain, Ed25519 signatures, RFC 6962 Merkle roots, signed events, org marker)"
+2026-12-17T06:04:42Z,tenetsq-connector-kit,0.1.0,Tenet Square,Apache-2.0,104024,"TrustSpine connector kit: record format, connector interface, local-socket sink to the TrustSpine core, the `trustspine connect` CLI and the conformance suite"
+2026-12-17T06:04:45Z,tenetsq-connector-ros2,0.1.0,Tenet Square,Apache-2.0,70229,"TrustSpine ROS 2 graph connector: read-only raw subscriptions with embedded message definitions, dynamic discovery, per-robot split by namespace or payload, profiles for Nav2, Booster, Open-RMF, PX4…"
+2026-12-17T06:04:47Z,tenetsq-connector-mqtt-fleet,0.1.0,Tenet Square,Apache-2.0,35308,"TrustSpine MQTT fleet connector: read-only capture of VDA 5050 and ISO 21423 fleets (and any MQTT fleet described by a profile), per-robot sessions, both directions"
+2026-12-17T06:08:43Z,treadle,0.1.0,,MIT,4266867,Liftover of genomic coordinates through UCSC chain files
+2026-12-17T06:08:51Z,agentsku-ap2,0.1.0,,MIT,68415,"Agent Payments Protocol (AP2 v0.2) for Python — SD-JWT open/closed checkout & payment mandates, receipts, role verifiers, and the UCP `dev.ucp.common.payment.ap2_mandate` extension."
