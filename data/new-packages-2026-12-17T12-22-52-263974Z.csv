@@ -1,0 +1,39 @@
+created_at,package,version,author,license,size,summary
+2026-12-17T11:21:19Z,pyf6-security,0.8.1,F6-Integration,MIT,186987,Package provides poller for F6 Threat Intelligence (TI)
+2026-12-17T11:21:23Z,kinegraph,0.0.1,The kinegraph Authors,Apache-2.0,5722,"Placeholder for kinegraph, a workflow engine for AI agents. It holds no code; nothing is released yet."
+2026-12-17T11:22:11Z,maytapi,0.1.1,Maytapi team,MIT,32698,"Python client for the Maytapi WhatsApp API: send text, media and group messages, check numbers, parse webhooks. Sync (requests) and async (httpx). Unofficial; not affiliated with Meta."
+2026-12-17T11:24:26Z,kinegraph-cli,0.0.1,The kinegraph Authors,Apache-2.0,5772,"Placeholder for kinegraph, a workflow engine for AI agents. It holds no code; nothing is released yet."
+2026-12-17T11:26:36Z,icms-st,2026.12.17,Thiago Garofalo,MIT,1161806,"ICMS ST por NCM e CEST: Convênio ICMS 142/2018 com a vigência de cada redação, protocolos entre estados e alíquotas internas, sem acessar a internet"
+2026-12-17T11:29:12Z,ckksml,0.1.0rc1,"Bryan Kano Ferreira, Routo Terada",BSD-3-Clause,339917,"Encrypted inference for scikit-learn, XGBoost and PyTorch models with the CKKS homomorphic encryption scheme (OpenFHE)."
+2026-12-17T11:31:57Z,simplibs-mixins,0.1.0,"""Dalibor Sova (Sudip2708)"" <daliborsova@seznam.cz>",MIT,418436,Mixin library of the Simple system: behaviors composed onto constants and objects.
+2026-12-17T11:32:17Z,precursor-jarvis,2026.12.0,Precursor contributors,MIT,467192,Jarvis: talk to Precursor. A voice assistant plugin on Azure Voice Live.
+2026-12-17T11:37:08Z,filenest-fs,0.1.0,,MIT,39275,FileNest SDK for Python — sync and async client for file infrastructure
+2026-12-17T11:37:40Z,webaiprovider-browser-auth,3.1.0,,GPL-3.0-only,172312494,Optional desktop browser profile and cookie extraction add-on for webai-provider
+2026-12-17T11:37:59Z,pathvelo,0.15.1,Leonardo Golinelli,MIT,1696450,RNA velocity resolved at the level of gene programs
+2026-12-17T11:38:08Z,mircc,0.62.0,Benign X,MIT,21491723,"Dual-mode Rust subset compiler, bundler, and typed binding generator for mirui MRVM/.mirx modules"
+2026-12-17T11:40:15Z,rusttrack,0.1.0,,MIT,5033225,"Fast, configurable multi-object tracking (ByteTrack) with a Rust core"
+2026-12-17T11:44:55Z,pqc-atlas,1.1.0.post1,cy83rc0llect0r,MIT,1022674,"Open-source, read-only post-quantum cryptography (PQC) inventory, risk and migration platform for endpoints, SSH hosts and CDN zones. Offline-capable, local web UI, no LLM required."
+2026-12-17T11:45:27Z,aipg-datahub,0.1.87,,,258846,Quectel CLI distribution
+2026-12-17T11:46:04Z,myproblems,0.0.2,,,1720,Internal package of MyStartups KZ. Not for public use.
+2026-12-17T11:47:32Z,ansys-hps-mcp,0.1.0,"""Synopsys, Inc. and ANSYS, Inc."" <pyansys-core@synopsys.com>",Apache-2.0,275841,MCP server for PyHPS
+2026-12-17T11:47:35Z,fast-langchain,0.1.0,,MIT,9210434,LangChain-compatible core primitives implemented in Rust.
+2026-12-17T11:48:16Z,fieldplacer,0.1.0,Matthew Hooton,BSD-3-Clause AND MIT,1154029,Find the best place on your detector for a target and its comparison stars
+2026-12-17T11:49:36Z,dpdp-mcp,0.1.0,,Apache-2.0,109679,Offline-first stdio MCP server for India's DPDP Act 2023 & DPDP Rules 2025 with SME/SDF filtering and MeitY update sync.
+2026-12-17T11:52:49Z,agent-evidence-core,1.0.0,RobinALG87,MIT,207348,"Deterministic, local-first evidence and claim verification for AI agent traces"
+2026-12-17T11:53:37Z,tg-sandbox,0.1.0rc1,,Apache-2.0,13098,Source-only SDK for TG Sandbox (RC1)
+2026-12-17T11:55:18Z,qedrift,0.1.0,Eduard Occhipinti,GPL-3.0-or-later,67257,Keep the labelled formulas of a Typst document in step with their Rocq proofs
+2026-12-17T11:59:11Z,dark-arbor-tool-guard,0.2.0,Trelis Research,Apache-2.0,78573,Pre-execution security guard hook and CLI for Claude Code and Codex
+2026-12-17T12:01:06Z,pangloss-criteria,0.1.0,Richard Hadden,MIT,349386,"Matches criteria for Pangloss: someone a source describes and does not name, stored as a search and linked to everyone it fits"
+2026-12-17T12:01:15Z,pangloss-derived,0.1.0,Richard Hadden,MIT,286209,"Derived relations for Pangloss: rules that make new facts (person-to-person networks) from what documents say, kept up to date in the background"
+2026-12-17T12:01:22Z,pangloss-memgraph,0.1.0,Richard Hadden,MIT,65109,"The Memgraph database module for Pangloss, with its migrations"
+2026-12-17T12:01:29Z,pangloss-neo4j,0.1.0,Richard Hadden,MIT,72274,"The Neo4j database module for Pangloss, with its migrations"
+2026-12-17T12:01:47Z,shopee-aigc-infra-nccl-ep-bitwise,0.0.0,sc,BSD License,2640,A small example package
+2026-12-17T12:06:03Z,firefly-nexus,0.1.0,"Phuderoso (human, project director), Firefly (Grok agent, lead developer and maintainer)",Apache-2.0,21157,Firefly Nexus — root CLI and pluggable service hub for AI agent infrastructure (starting with firefly-bridge).
+2026-12-17T12:09:12Z,sqlite-csv-export,0.1.0,,,2217,Paquete reservado con fines educativos. No contiene funcionalidad.
+2026-12-17T12:09:20Z,due-reminders,1.2.0,,,2171,Paquete reservado con fines educativos. No contiene funcionalidad.
+2026-12-17T12:13:19Z,trfparse,0.1.0,Moritz Eckert <MoritzEckert@web.de>,MIT,27257,Parser and writer for TRF(x) and TRF26 files
+2026-12-17T12:14:34Z,nanokumo,0.1.0,,,20642,A small PyTorch implementation of Kumo Tabular for in-context classification
+2026-12-17T12:16:35Z,alalvera,0.1.0,Alalvera <info@alalvera.net>,MIT,38733,"Send finished chatbot conversations to Alalvera for an independent audit. Standard library only, never blocks or breaks the bot."
+2026-12-17T12:20:34Z,edjo,3.0.0,Jacob Perez <jacobperez544@gmail.com>,MIT,351366,Eddy-Driven Jet Object (EDJO) identification and 2-D moment diagnostics of the eddy-driven jet
+2026-12-17T12:20:58Z,toben,2.1.0,David,MIT,30727,Pick the cheapest Claude model that can do the job. Runs locally.
+2026-12-17T12:22:21Z,hongwang,0.0.1,,MIT,2738,hongwang

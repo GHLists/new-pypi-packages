@@ -1,34 +1,27 @@
 {
   "list": {
     "count": 38,
-    "from": "2026-12-17T10:21:46.834152Z",
-    "path": "data/new-packages-2026-12-17T11-19-49-11144Z.csv",
-    "to": "2026-12-17T11:19:49.11144Z"
+    "from": "2026-12-17T11:19:49.11144Z",
+    "path": "data/new-packages-2026-12-17T12-22-52-263974Z.csv",
+    "to": "2026-12-17T12:22:52.263974Z"
   },
   "pending": [
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-17T10:40:23Z",
       "package": "rust-screen-stream",
       "since": "2026-12-17T10:21:46.834152Z",
       "version": "0.1.0"
     },
     {
-      "attempts": 4,
-      "created_at": "2026-12-17T07:44:11Z",
-      "package": "tronspec",
-      "since": "2026-12-17T07:22:20.017443Z",
-      "version": "0.0.1"
-    },
-    {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-17T09:46:31Z",
       "package": "whoows4",
       "since": "2026-12-17T09:21:19.132096Z",
       "version": null
     }
   ],
-  "serial": 45266986,
+  "serial": 45270160,
   "source_truncated": false,
-  "window": "2026-12-17T11:19:49.11144Z"
+  "window": "2026-12-17T12:22:52.263974Z"
 }
