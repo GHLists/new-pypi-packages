@@ -1,0 +1,40 @@
+created_at,package,version,author,license,size,summary
+2026-12-17T01:09:58Z,agrippa-auth,0.1.0,,Apache-2.0,129268,Python client for node-auth-service (generated from the Agrippa docs reference model)
+2026-12-17T01:10:15Z,agrippa-authz,0.1.0,,Apache-2.0,43757,Python client for node-service-authz (generated from the Agrippa docs reference model)
+2026-12-17T01:10:15Z,agrippa-docs,0.1.0,,Apache-2.0,40580,Python client for Agrippa Docs GraphQL API (generated from the Agrippa docs reference model)
+2026-12-17T01:18:40Z,tigrbl-codec-vp8,0.4.0,,Apache-2.0,17787,Encode and decode vp8 streams with per-direction state.
+2026-12-17T01:21:38Z,diffplain,0.1.0,Zainal Nuzuli,MIT,14266,"Explain the difference between two text files in plain language: added/removed/changed lines, similarity, whitespace-only detection. English/Indonesian, zero dependencies."
+2026-12-17T01:21:51Z,FRBayes,0.1.3,,MIT,165119,Bayesian parameter estimation for Fast Radio Bursts using JAX and NumPyro
+2026-12-17T01:22:56Z,fbetter-components-mcp,1.1.1,Fbetter,MIT,7956,"Search BMS components, retrieve PDF datasheets and get Fbetter contact information."
+2026-12-17T01:29:38Z,tigrbl-codec-vp9,0.4.0,,Apache-2.0,17786,Encode and decode vp9 streams with per-direction state.
+2026-12-17T01:29:51Z,covane,0.10.0,,Apache-2.0,76587467,Static HTML coverage reports from llvm-cov exports
+2026-12-17T01:32:04Z,mcp-seatbelt,0.3.4,Decoded Space LLC,MIT OR Apache-2.0,43267,Deterministic guardrails for AI agents and MCP tool execution
+2026-12-17T01:32:57Z,napari-bananaseg,0.1.0,Hiroki Kawai,BSD-3-Clause,115511,"BananaSeg: prompt-driven 2D/3D segmentation in napari, powered by Nano Banana 3"
+2026-12-17T01:35:22Z,ttl-cache-py,1.6.0,dav-tester,MIT,17939,In-memory cache with per-entry TTL and an LRU size limit
+2026-12-17T01:35:29Z,request-id-logging,1.6.0,dav-tester,MIT,17010,Logging filter that stamps every record with the current request id
+2026-12-17T01:35:36Z,httpx-retry-kit,1.6.0,dav-tester,MIT,19002,Retry policy and transport for httpx with exponential backoff and Retry-After support
+2026-12-17T01:36:45Z,stalenum,0.1.0,Prawal Pokharel,MIT,117986,Re-run notebooks and flag numbers in the prose that no longer match what the code prints.
+2026-12-17T01:39:04Z,cscec-office-mcp,0.1.0,CSCEC,Proprietary,20282,中建通用 Office 生成 stdio MCP：云端跨平台生成 Excel(.xlsx)/Word(.docx)/PPT(.pptx)，供百炼函数计算 uvx 托管接入。
+2026-12-17T01:39:29Z,tigrbl-codec-zstd,0.4.0,,Apache-2.0,18475,Encode and decode zstd streams with per-direction state.
+2026-12-17T01:39:37Z,tenet-steer,0.1.0,,Apache-2.0,1421259,"Steering files for language models, applied at run time on one shared copy of the base weights"
+2026-12-17T01:40:18Z,stuntllm,0.2.0,,Apache-2.0,1209344,A mock server for LLM provider APIs: every response is scripted by the test.
+2026-12-17T01:44:41Z,pycorio2,0.4.0a1,,MIT,92582,Python control library for legacy tvONE CORIO2 video processors
+2026-12-17T01:45:02Z,document-loader-compat,0.1.0rc3,,MIT,4014584,Independent compatibility fork for LangChain Community document loaders
+2026-12-17T01:51:33Z,ironlined-lightsail,1.0.0,,MIT,11057,"Inspect Bitnami Lightsail Magento, Redmine and PrestaShop version markers and plan a migration rehearsal offline"
+2026-12-17T01:55:15Z,riseonly-sdk,1.0.2,vemorr,MIT,1593290,"Community-driven Python library for the RiseOnly Bot API, created by vemorr"
+2026-12-17T01:56:47Z,bunkhouse,0.0.1,,Apache-2.0,1888,Placeholder release. The project is under development.
+2026-12-17T01:56:50Z,nonebot-plugin-nonebot,0.1.0,,,29689,完全匹配 #nb 时发送 NoneBot2 运行状态
+2026-12-17T01:59:00Z,tree-sitter-dataweave,1.1.0,M. Reifschneider,MIT,303009,Tree-sitter grammar for DataWeave
+2026-12-17T01:59:00Z,tree-sitter-raml,1.1.0,M. Reifschneider,MIT,332086,Tree-sitter grammar for RAML
+2026-12-17T02:00:20Z,paper-fetch-mcp,0.1.0,Amano-Tooko,MIT,23747,"MCP server for AI agents to fetch full-text paper PDFs: Unpaywall OA first, institution-subscription direct download (Springer), per-publisher paywall hints."
+2026-12-17T02:00:46Z,uvpq,0.1.0rc10,United Valuta,Apache-2.0 OR MIT,21058,UV-PQ: hybrid post-quantum envelopes and signatures on NIST FIPS 203/204/205 (ctypes over the UV-PQ C ABI). Not yet externally audited.
+2026-12-17T02:04:06Z,boomer-clanks,0.1.0,prettyjson,MIT,852508,"An AI agent swarm that communicates exclusively through Outlook, Excel, Word and meetings."
+2026-12-17T02:04:45Z,dnastack,1.0.0,,Apache-2.0,2614,Alias for dnastack-client-library; installs it so `import dnastack` works.
+2026-12-17T02:06:52Z,teresis,0.7.1,raitoxlol <wright@raitox.tech>,Apache-2.0,1642117,"Teresis (AI agent memory): local, long-term memory with SQLite full-text search and an MCP server."
+2026-12-17T02:07:45Z,aurora-sdk,0.4.0,Aurora,MIT,207955,"Official Python client for the Aurora API, a domain-neutral ontology, decision and data platform: object types, decisions, datasets and webhooks, with optional aviation and maritime packs."
+2026-12-17T02:07:47Z,patchferry,0.1.1,Pedro,MIT,32479,Hand off unfinished coding work between agents at a verified Git commit.
+2026-12-17T02:10:19Z,gvids-cli,0.1.0,Ray Wong,MIT,542531,"Make short explainer films with Google Vids from the terminal or your coding agent: budget first, never charged twice, resumable."
+2026-12-17T02:11:02Z,open-admin-py,3.4.3rc1,jiangtao <410518072@qq.com>,Apache-2.0,1276949,Pure Python backend compatible with the @jiangood/open-admin frontend
+2026-12-17T02:12:42Z,sport,0.1.1,Janosz Dewberry <jdewberry@umass.edu>,GPL-3.0-only,1801656,A package for computing the normal modes and driven waves of rapidly rotating stars and fluid planets
+2026-12-17T02:13:17Z,cheatsuite,0.1.0,Prawal Pokharel,MIT,128540,A deterministic battery of cheating submissions that audits whether a Harbor-format benchmark task can be gamed without doing the work.
+2026-12-17T02:14:08Z,geotiffy,0.1.0,,MIT OR Apache-2.0,57829921,"View, edit and analyse GeoTIFF files"
