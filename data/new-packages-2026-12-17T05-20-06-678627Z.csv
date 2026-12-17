@@ -1,0 +1,46 @@
+created_at,package,version,author,license,size,summary
+2026-12-17T04:25:23Z,ltr8-unicode-identifier,1.1.0,David Ryan <oobles@users.noreply.github.com>,Apache-2.0,597745,"Unicode identifiers (UAX #31), forms (UAX #15), confusables and levels (UTS #39)."
+2026-12-17T04:26:13Z,crawlora-alt,0.1.0,Crawlora,MIT,52659,"Python client for Crawlora's hosted Alt API. Access trading card and auction search, listings, sales history, market trends, and top movers."
+2026-12-17T04:26:21Z,tigrbl-container-webm,0.4.0,,Apache-2.0,18646,Read and write webm containers with explicit resource limits.
+2026-12-17T04:29:10Z,crawlora-snkrdunk,0.1.0,Crawlora,MIT,57631,"Python client for Crawlora's hosted SNKRDUNK API. Access sneakers and trading cards, active and used listings, pricing charts, and sales history."
+2026-12-17T04:29:47Z,mynah-python,1.3.0,Sogwon Choé,MIT,13901,"Run Mynah scripts from Python: get the result, or read the output line by line as it is printed"
+2026-12-17T04:31:32Z,pubsign,0.1.0,,Apache-2.0,20665,Reference Python checker for Public Sign (_pubsign) v1 DNS-anchored HTTP Message Signatures.
+2026-12-17T04:32:18Z,crawlora-futgg,0.1.0,Crawlora,MIT,72765,"Python client for Crawlora's hosted FUT.GG API. Access FC 27 players, managers, prices, evolutions, objectives, and squad-building challenges."
+2026-12-17T04:32:43Z,saux-solver,1.1.0,Saux Protocol,MIT,10292,High-speed Cloudflare Turnstile and anti-bot clearance SDK
+2026-12-17T04:34:32Z,crawlora-fanaticscollect,0.1.0,Crawlora,MIT,58926,"Python client for Crawlora's hosted Fanatics Collect API. Access collectible auctions and listings, sold items, and Instant Rips packs and releases."
+2026-12-17T04:36:41Z,tigrbl-container-zip,0.4.0,,Apache-2.0,18783,Read and write zip containers with explicit resource limits.
+2026-12-17T04:36:47Z,flet-anim,0.8.0,Moeary,Apache-2.0,527720,"Interactive Live2D, Spine, sprite sheet and animated image players for Flet."
+2026-12-17T04:40:27Z,ezgui-win,1.0.0,,MIT,564615,Windows 单平台自绘 GUI 库：Direct2D / 绝对坐标 / 无布局引擎
+2026-12-17T04:41:21Z,ltr8-bytes,1.0.0,David Ryan <oobles@users.noreply.github.com>,Apache-2.0,80483,"A strict reader and writer of RFC 4648: base64, base64url, base32 and base16."
+2026-12-17T04:41:35Z,xier-weather,0.0.2,,,213856798,"Xier Weather CLI, viewer, query API and forecast services"
+2026-12-17T04:41:56Z,ltr8-http,1.0.0,David Ryan <oobles@users.noreply.github.com>,Apache-2.0,92955,"A strict reader of the media type of an HTTP field: RFC 9110, RFC 6838 and RFC 6839."
+2026-12-17T04:43:54Z,ardupilot-log-doctor,0.3.1,Prateek Sarkar,MIT,70487,"Pass / warn / fail health report for ArduPilot DataFlash logs: vibration, clipping, EKF, power, GPS, compass and tuning."
+2026-12-17T04:44:17Z,aegis-gate,1.1.0,PC-LHC1222 <2570192897@qq.com>,MIT,154584,"Enterprise AI/LLM API gateway with multi-provider protocol routing, circuit breaking, multi-tenant RPM/TPM rate limiting, USD budget ledgers, PII guardrails, Prometheus metrics, and a TypeScript SDK…"
+2026-12-17T04:47:22Z,tigrbl-buffering,0.4.0,,Apache-2.0,19358,Bounded retention and independent stream cursors.
+2026-12-17T04:47:57Z,ltr8-uuid,1.0.0,David Ryan <oobles@users.noreply.github.com>,Apache-2.0,63082,"A strict reader of a UUID's text, RFC 9562, and its variant, version and time."
+2026-12-17T04:48:44Z,ltr8-datetime,1.0.0,David Ryan <oobles@users.noreply.github.com>,Apache-2.0,128931,A strict reader and writer of RFC 3339 dates and times and XML Schema 1.1 durations.
+2026-12-17T04:49:31Z,ltr8-jsonpointer,1.0.0,David Ryan <oobles@users.noreply.github.com>,Apache-2.0,91026,"A strict reader and writer of JSON Pointer, RFC 6901, as text and as a URI fragment."
+2026-12-17T04:52:40Z,ltr8-number,1.0.0,David Ryan <oobles@users.noreply.github.com>,Apache-2.0,96323,"Reads a number's text in full against a grammar the caller sets, RFC 8259's by default, and gives its form and its exact value. Zero dependencies."
+2026-12-17T04:52:42Z,ltr8-internet,1.0.0,David Ryan <oobles@users.noreply.github.com>,Apache-2.0,154101,"A strict reader and writer of network identifiers: addresses, networks, host names, hosts, URI and IRI references, URI Templates and mailboxes."
+2026-12-17T04:56:49Z,vicerpf,0.4.0,,MIT,1676537,Read GTA VI RPF9 archives (keys from your own game executable)
+2026-12-17T05:00:36Z,robosled,1.0.2,,MIT,2957274,A memory guard for the heavy jobs of a developer machine
+2026-12-17T05:01:17Z,engram-kg,0.6.0,engram contributors,Apache-2.0,266354,"Agent-maintained Markdown knowledge graph in Git, with deterministic validation, security gates, and hybrid search."
+2026-12-17T05:04:17Z,LexiLock,2.0.0,kakaiba™ <kakaiba+pypi@gmail.com>,GPL-3.0-or-later,162587,"An encrypted, dict-like record store in a single file."
+2026-12-17T05:05:04Z,phobench-cv,0.1.0,Pinnasi Sivakumar <sivakumar.pinnasi@cryptopix.in>,Apache-2.0,54189,Open-source scientific Python framework for reproducible noise sensitivity benchmarking of continuous-variable photonic quantum circuits.
+2026-12-17T05:05:21Z,oxifrost,0.0.0,,,3736,"Read model IDs from OpenAI, Anthropic and Codex model catalogs"
+2026-12-17T05:05:30Z,raindrop-workload-identity,0.1.0,Raindrop AI <sdk@raindrop.ai>,MIT,15457,Short-lived Raindrop credentials for Google Cloud workloads
+2026-12-17T05:05:47Z,prologify,0.1.1,Geoff Skinner,MIT,182054,"Prolog reasoning as pure data structures: unification, backtracking, and saturation without Prolog syntax"
+2026-12-17T05:08:07Z,gdkit-mcp,0.1.1,,,248693,MCP server for Godot 4 GDScript projects
+2026-12-17T05:08:20Z,dataflow-l2,0.1.0,,MIT,22271,A 股历史 Level2 Python SDK：免密样例、逐笔成交、委托、十档行情与本地缓存
+2026-12-17T05:09:24Z,dataflow-l2-mcp,0.1.0,,MIT,19462,A 股历史 Level2 的 stdio MCP 服务：免费试读、有限预览和本地导出
+2026-12-17T05:10:24Z,tigrbl-containers,0.4.0,,Apache-2.0,19214,Container providers for structured byte streams.
+2026-12-17T05:10:30Z,astronode-mcp,1.3.0,AstroNode,MIT,69009,"MCP server for the AstroNode astrology API - every Vedic, KP, Lal Kitab, Western, numerology and tarot endpoint as a tool for Claude, Cursor and other MCP clients."
+2026-12-17T05:15:10Z,scraper-antibot-diagnose-mcp,0.1.0,Open Data Benchmarks <tools@open-data-benchmarks.org>,MIT,32060,"Diagnose 403/429 blocks, Cloudflare/DataDome/PerimeterX/Akamai/AWS WAF signatures, rate-limit headers, and TLS mismatches via MCP or CLI."
+2026-12-17T05:15:13Z,apify-to-everyinfra-migrator,0.1.0,Open Data Benchmarks <tools@open-data-benchmarks.org>,MIT,25189,Parse Apify Actor SDK/REST calls and JSON inputs to generate EveryInfra Python/Node/cURL/MCP replacements and transparent USD TCO comparisons.
+2026-12-17T05:15:17Z,tikhub-dropin-adapter,0.1.0,Open Data Benchmarks <tools@open-data-benchmarks.org>,MIT,21424,"Diagnose TikHub 429/timeout/routing errors, translate api.tikhub.io endpoints to EveryInfra, and run a local drop-in HTTP/MCP adapter."
+2026-12-17T05:15:20Z,xhs-url-debugger-cli,0.1.0,Open Data Benchmarks <tools@open-data-benchmarks.org>,MIT,21875,"Parse Xiaohongshu (RedNote) share text & URLs, decode 24-hex ObjectId timestamps, inspect xsec_token validity, resolve xhslink.com redirects, and diagnose 461/406/login-wall blocks."
+2026-12-17T05:18:51Z,jupyterlite-puter-drive,0.1.0,,AGPL-3.0-or-later,161784,"Students of a JupyterLite site sign in to a Puter host (puter.com, Exosphere Workspace, js2.cloud) to keep their work in their files there."
+2026-12-17T05:19:18Z,trackpy-rs,0.1.0,,,1188133,Link 2D and 3D particle detections into trajectories with Rust and Python
+2026-12-17T05:19:23Z,specroute,1.0.1,Swaroop Vedula,Apache-2.0,47160,Cost-aware greedy speculative decoding and KV-cache replay experiments
+2026-12-17T05:19:25Z,lln-magic-vlsi,8.3.706,,MIT,20518473,Pre-built binaries for venerable VLSI layout tool
+2026-12-17T05:19:29Z,lln-netgen,1.5.336,,GPL-1.0,10120541,Pre-built binaries for general-purpose netlist management system

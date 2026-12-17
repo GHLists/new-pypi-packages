@@ -8,49 +8,56 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 04:21 UTC
+## Latest list — 2026-12-17 05:20 UTC
 
-New packages created between 2026-12-17 03:19 UTC and 2026-12-17 04:21 UTC.
+New packages created between 2026-12-17 04:21 UTC and 2026-12-17 05:20 UTC.
 
-[Full CSV](data/new-packages-2026-12-17T04-21-09-338009Z.csv)
+[Full CSV](data/new-packages-2026-12-17T05-20-06-678627Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-12-17 03:20:50 | [polaris-mist](https://pypi.org/project/polaris-mist/) | 5.0.0 | Ziwen Ma | 337.3 kB | Polaris-Mist: Enterprise LLM Data-Loss-Prevention Gateway via Selective Bidirec… |
-| 2026-12-17 03:21:19 | [learnweave](https://pypi.org/project/learnweave/) | 0.1.0 | S MUNI HARISH | 330.7 kB | A framework-agnostic experience-learning system that transforms execution exper… |
-| 2026-12-17 03:21:37 | [tigrbl-container-tar](https://pypi.org/project/tigrbl-container-tar/) | 0.4.0 |  | 18.7 kB | Read and write tar containers with explicit resource limits. |
-| 2026-12-17 03:25:50 | [saiblo-cli](https://pypi.org/project/saiblo-cli/) | 0.3.0 |  | 269.3 kB | Agent-native CLI and modular Agent Skills for the Saiblo AI competition platform |
-| 2026-12-17 03:26:54 | [atomcorrect](https://pypi.org/project/atomcorrect/) | 0.1.0 |  | 34.6 kB | Reproducible bias correction and evaluation of atmospheric model outputs |
-| 2026-12-17 03:27:59 | [webexposure](https://pypi.org/project/webexposure/) | 0.1.0 | seiryth | 30.3 kB | Read-only scanner that finds what your website exposes to the internet. |
-| 2026-12-17 03:31:58 | [tigrbl-container-wav](https://pypi.org/project/tigrbl-container-wav/) | 0.4.0 |  | 18.9 kB | Read and write wav containers with explicit resource limits. |
-| 2026-12-17 03:33:35 | [ldr-integrations-google-dfareporting](https://pypi.org/project/ldr-integrations-google-dfareporting/) | 0.1.0.dev0 | Sam Kenney <sam.kenney@louder… | 170.1 kB | Async Google API client library for dfareporting |
-| 2026-12-17 03:36:03 | [phantomdep-pr-gate](https://pypi.org/project/phantomdep-pr-gate/) | 0.3.1 | RakTikoo | 65.7 kB | Audit only the dependencies a pull request adds: phantom packages, typosquats,… |
-| 2026-12-17 03:36:21 | [stranger-suite](https://pypi.org/project/stranger-suite/) | 0.1.1 | RakTikoo | 38.7 kB | Fresh-eyes testing: Fresh-Eyes follows your README like a brand-new user and re… |
-| 2026-12-17 03:37:39 | [dex-connector-heap](https://pypi.org/project/dex-connector-heap/) | 0.2.0 |  | 90.9 kB | Heap connector for Dex Flows |
-| 2026-12-17 03:39:18 | [dex-connector-hootsuite](https://pypi.org/project/dex-connector-hootsuite/) | 0.2.0 |  | 114.5 kB | Hootsuite connector for Dex Flows |
-| 2026-12-17 03:40:54 | [dex-connector-insightly](https://pypi.org/project/dex-connector-insightly/) | 0.3.0 |  | 107.0 kB | Insightly connector for Dex Flows |
-| 2026-12-17 03:41:35 | [seer-config-parser](https://pypi.org/project/seer-config-parser/) | 2026.12.17 | Nattsu39 | 321.4 kB | 赛尔号 Unity 客户端二进制配置解析器及结果类型定义 |
-| 2026-12-17 03:42:15 | [onceagainpdf](https://pypi.org/project/onceagainpdf/) | 1.0 |  | 27.9 kB |  |
-| 2026-12-17 03:43:52 | [qiskit-ojanvu](https://pypi.org/project/qiskit-ojanvu/) | 0.1.0 | Ojanvu Quantum Labs <hello@oj… | 31.1 kB | Official Qiskit BackendV2 provider for Ojanvu Planck 2 room-temperature optical… |
-| 2026-12-17 03:44:12 | [reewii-open-data](https://pypi.org/project/reewii-open-data/) | 2.2.0 | ReeWii | 54.1 kB | US furniture dimensions and clearance data - 24 tables, 275 rows, inches. Close… |
-| 2026-12-17 03:44:24 | [llama-index-tools-grades](https://pypi.org/project/llama-index-tools-grades/) | 0.1.0 | grades | 17.6 kB | Grades.com review management tools for LlamaIndex agents: search Google reviews… |
-| 2026-12-17 03:45:10 | [foldjet](https://pypi.org/project/foldjet/) | 0.2.1 | Sanggeun Park <psk6950@snu.ac… | 1.6 MB | Fast biomolecular structure prediction: Boltz-2, OpenFold3, Protenix, Chai-1 an… |
-| 2026-12-17 03:46:05 | [magixs](https://pypi.org/project/magixs/) | 0.1.0 | "Roy T. Smart" <roytsmart@gma… | 64.7 kB | A Python library for modeling the Marshall Grazing Incidence X-ray Spectrometer… |
-| 2026-12-17 03:48:15 | [apk-xray](https://pypi.org/project/apk-xray/) | 0.0.0 | FlyPhantomFly | 3.1 kB | Placeholder release. The apk-xray scanner is not published yet. |
-| 2026-12-17 03:50:29 | [agentbuilder-offline](https://pypi.org/project/agentbuilder-offline/) | 0.1.1 | Agent Builder | 295.7 kB | Local-first Agent Builder CLI: scaffold, validate, and upload LangGraph agents… |
-| 2026-12-17 03:52:52 | [py2mlog](https://pypi.org/project/py2mlog/) | 0.1.1 | FranticToaster1024 | 186.7 kB | A python to mindustry logic (mlog) compiler. |
-| 2026-12-17 03:57:56 | [holoio-swarm](https://pypi.org/project/holoio-swarm/) | 0.4.0 |  | 788.5 kB | HoloIO Swarm ingestion: real local LoRA training, evaluation and serving; one a… |
-| 2026-12-17 03:59:09 | [uaraf](https://pypi.org/project/uaraf/) | 2612.0 | "Ahmed H. Bayoumy" <ahmed.bay… | 302.5 kB | Uncertainty-aware relative adequacy framework: multimodel management for design… |
-| 2026-12-17 04:03:13 | [ttql](https://pypi.org/project/ttql/) | 0.1.1 | Lakshmi Ganapathi Kodi | 41.4 kB | Turn natural language questions into validated SQLite queries and local results. |
-| 2026-12-17 04:03:34 | [ai-edge-litert-sdk-nvidia](https://pypi.org/project/ai-edge-litert-sdk-nvidia/) | 2.5.0 | Google AI Edge Authors | 8.1 kB | NVIDIA TensorRT-RTX SDK for AI Edge LiteRT |
-| 2026-12-17 04:03:36 | [ai-edge-litert-sdk-apple-coreai](https://pypi.org/project/ai-edge-litert-sdk-apple-coreai/) | 2.5.0 | Google AI Edge Authors | 7.2 kB | Apple Core AI SDK for AI Edge LiteRT |
-| 2026-12-17 04:04:13 | [mepd](https://pypi.org/project/mepd/) | 0.0.2 | Jan Estrada Pabon | 36.8 MB | Reaction paths, transition states and reaction networks: path searches, TS opti… |
-| 2026-12-17 04:06:37 | [lampic](https://pypi.org/project/lampic/) | 0.1.0 |  | 198.9 kB | Pre-training data-quality gate for robot learning datasets (LeRobot, MCAP, HDF5) |
-| 2026-12-17 04:07:09 | [rainborn](https://pypi.org/project/rainborn/) | 0.0.1 | Yasas Wijesuriya | 6.6 kB | A framework for interactive flood simulation. |
-| 2026-12-17 04:07:13 | [cachetrace](https://pypi.org/project/cachetrace/) | 0.1.0 | Iftekhar Ahmed Ishan | 61.5 kB | Offline zero-dependency CLI that traces prompt-cache invalidations across OpenA… |
-| 2026-12-17 04:10:47 | [agenthands-live](https://pypi.org/project/agenthands-live/) | 0.2.0 |  | 42.6 kB | Python SDK for agenthands.sh: live video & world models (open, keep alive, sett… |
-| 2026-12-17 04:12:04 | [lendsqr](https://pypi.org/project/lendsqr/) | 0.2.0 | Lendsqr <engineering@lendsqr.… | 139.5 kB | Official Python library for the Lendsqr API |
-| 2026-12-17 04:13:53 | [glynne-ax-fit](https://pypi.org/project/glynne-ax-fit/) | 0.1.0 |  | 42.1 kB | Hardware analyzer and local LLM recommender for GLYNNE Open-Weights Library |
-| 2026-12-17 04:13:57 | [tokenscope-ai](https://pypi.org/project/tokenscope-ai/) | 0.9.0 |  | 831.8 kB | Local-first profiler for AI agent token usage, context waste and cache behaviou… |
-| 2026-12-17 04:15:10 | [modeldock-control](https://pypi.org/project/modeldock-control/) | 1.0.0 |  | 1.2 MB | Your local AI environment. One control center. |
-| 2026-12-17 04:18:02 | [squarivo](https://pypi.org/project/squarivo/) | 0.0.1 |  | 380 B | Squarivo — a disk space analyzer. Coming soon. |
+| 2026-12-17 04:25:23 | [ltr8-unicode-identifier](https://pypi.org/project/ltr8-unicode-identifier/) | 1.1.0 | David Ryan <oobles@users.nore… | 597.7 kB | Unicode identifiers (UAX #31), forms (UAX #15), confusables and levels (UTS #39… |
+| 2026-12-17 04:26:13 | [crawlora-alt](https://pypi.org/project/crawlora-alt/) | 0.1.0 | Crawlora | 52.7 kB | Python client for Crawlora's hosted Alt API. Access trading card and auction se… |
+| 2026-12-17 04:26:21 | [tigrbl-container-webm](https://pypi.org/project/tigrbl-container-webm/) | 0.4.0 |  | 18.6 kB | Read and write webm containers with explicit resource limits. |
+| 2026-12-17 04:29:10 | [crawlora-snkrdunk](https://pypi.org/project/crawlora-snkrdunk/) | 0.1.0 | Crawlora | 57.6 kB | Python client for Crawlora's hosted SNKRDUNK API. Access sneakers and trading c… |
+| 2026-12-17 04:29:47 | [mynah-python](https://pypi.org/project/mynah-python/) | 1.3.0 | Sogwon Choé | 13.9 kB | Run Mynah scripts from Python: get the result, or read the output line by line… |
+| 2026-12-17 04:31:32 | [pubsign](https://pypi.org/project/pubsign/) | 0.1.0 |  | 20.7 kB | Reference Python checker for Public Sign (_pubsign) v1 DNS-anchored HTTP Messag… |
+| 2026-12-17 04:32:18 | [crawlora-futgg](https://pypi.org/project/crawlora-futgg/) | 0.1.0 | Crawlora | 72.8 kB | Python client for Crawlora's hosted FUT.GG API. Access FC 27 players, managers,… |
+| 2026-12-17 04:32:43 | [saux-solver](https://pypi.org/project/saux-solver/) | 1.1.0 | Saux Protocol | 10.3 kB | High-speed Cloudflare Turnstile and anti-bot clearance SDK |
+| 2026-12-17 04:34:32 | [crawlora-fanaticscollect](https://pypi.org/project/crawlora-fanaticscollect/) | 0.1.0 | Crawlora | 58.9 kB | Python client for Crawlora's hosted Fanatics Collect API. Access collectible au… |
+| 2026-12-17 04:36:41 | [tigrbl-container-zip](https://pypi.org/project/tigrbl-container-zip/) | 0.4.0 |  | 18.8 kB | Read and write zip containers with explicit resource limits. |
+| 2026-12-17 04:36:47 | [flet-anim](https://pypi.org/project/flet-anim/) | 0.8.0 | Moeary | 527.7 kB | Interactive Live2D, Spine, sprite sheet and animated image players for Flet. |
+| 2026-12-17 04:40:27 | [ezgui-win](https://pypi.org/project/ezgui-win/) | 1.0.0 |  | 564.6 kB | Windows 单平台自绘 GUI 库：Direct2D / 绝对坐标 / 无布局引擎 |
+| 2026-12-17 04:41:21 | [ltr8-bytes](https://pypi.org/project/ltr8-bytes/) | 1.0.0 | David Ryan <oobles@users.nore… | 80.5 kB | A strict reader and writer of RFC 4648: base64, base64url, base32 and base16. |
+| 2026-12-17 04:41:35 | [xier-weather](https://pypi.org/project/xier-weather/) | 0.0.2 |  | 213.9 MB | Xier Weather CLI, viewer, query API and forecast services |
+| 2026-12-17 04:41:56 | [ltr8-http](https://pypi.org/project/ltr8-http/) | 1.0.0 | David Ryan <oobles@users.nore… | 93.0 kB | A strict reader of the media type of an HTTP field: RFC 9110, RFC 6838 and RFC… |
+| 2026-12-17 04:43:54 | [ardupilot-log-doctor](https://pypi.org/project/ardupilot-log-doctor/) | 0.3.1 | Prateek Sarkar | 70.5 kB | Pass / warn / fail health report for ArduPilot DataFlash logs: vibration, clipp… |
+| 2026-12-17 04:44:17 | [aegis-gate](https://pypi.org/project/aegis-gate/) | 1.1.0 | PC-LHC1222 <2570192897@qq.com> | 154.6 kB | Enterprise AI/LLM API gateway with multi-provider protocol routing, circuit bre… |
+| 2026-12-17 04:47:22 | [tigrbl-buffering](https://pypi.org/project/tigrbl-buffering/) | 0.4.0 |  | 19.4 kB | Bounded retention and independent stream cursors. |
+| 2026-12-17 04:47:57 | [ltr8-uuid](https://pypi.org/project/ltr8-uuid/) | 1.0.0 | David Ryan <oobles@users.nore… | 63.1 kB | A strict reader of a UUID's text, RFC 9562, and its variant, version and time. |
+| 2026-12-17 04:48:44 | [ltr8-datetime](https://pypi.org/project/ltr8-datetime/) | 1.0.0 | David Ryan <oobles@users.nore… | 128.9 kB | A strict reader and writer of RFC 3339 dates and times and XML Schema 1.1 durat… |
+| 2026-12-17 04:49:31 | [ltr8-jsonpointer](https://pypi.org/project/ltr8-jsonpointer/) | 1.0.0 | David Ryan <oobles@users.nore… | 91.0 kB | A strict reader and writer of JSON Pointer, RFC 6901, as text and as a URI frag… |
+| 2026-12-17 04:52:40 | [ltr8-number](https://pypi.org/project/ltr8-number/) | 1.0.0 | David Ryan <oobles@users.nore… | 96.3 kB | Reads a number's text in full against a grammar the caller sets, RFC 8259's by… |
+| 2026-12-17 04:52:42 | [ltr8-internet](https://pypi.org/project/ltr8-internet/) | 1.0.0 | David Ryan <oobles@users.nore… | 154.1 kB | A strict reader and writer of network identifiers: addresses, networks, host na… |
+| 2026-12-17 04:56:49 | [vicerpf](https://pypi.org/project/vicerpf/) | 0.4.0 |  | 1.7 MB | Read GTA VI RPF9 archives (keys from your own game executable) |
+| 2026-12-17 05:00:36 | [robosled](https://pypi.org/project/robosled/) | 1.0.2 |  | 3.0 MB | A memory guard for the heavy jobs of a developer machine |
+| 2026-12-17 05:01:17 | [engram-kg](https://pypi.org/project/engram-kg/) | 0.6.0 | engram contributors | 266.4 kB | Agent-maintained Markdown knowledge graph in Git, with deterministic validation… |
+| 2026-12-17 05:04:17 | [LexiLock](https://pypi.org/project/LexiLock/) | 2.0.0 | kakaiba™ <kakaiba+pypi@gmail.… | 162.6 kB | An encrypted, dict-like record store in a single file. |
+| 2026-12-17 05:05:04 | [phobench-cv](https://pypi.org/project/phobench-cv/) | 0.1.0 | Pinnasi Sivakumar <sivakumar.… | 54.2 kB | Open-source scientific Python framework for reproducible noise sensitivity benc… |
+| 2026-12-17 05:05:21 | [oxifrost](https://pypi.org/project/oxifrost/) | 0.0.0 |  | 3.7 kB | Read model IDs from OpenAI, Anthropic and Codex model catalogs |
+| 2026-12-17 05:05:30 | [raindrop-workload-identity](https://pypi.org/project/raindrop-workload-identity/) | 0.1.0 | Raindrop AI <sdk@raindrop.ai> | 15.5 kB | Short-lived Raindrop credentials for Google Cloud workloads |
+| 2026-12-17 05:05:47 | [prologify](https://pypi.org/project/prologify/) | 0.1.1 | Geoff Skinner | 182.1 kB | Prolog reasoning as pure data structures: unification, backtracking, and satura… |
+| 2026-12-17 05:08:07 | [gdkit-mcp](https://pypi.org/project/gdkit-mcp/) | 0.1.1 |  | 248.7 kB | MCP server for Godot 4 GDScript projects |
+| 2026-12-17 05:08:20 | [dataflow-l2](https://pypi.org/project/dataflow-l2/) | 0.1.0 |  | 22.3 kB | A 股历史 Level2 Python SDK：免密样例、逐笔成交、委托、十档行情与本地缓存 |
+| 2026-12-17 05:09:24 | [dataflow-l2-mcp](https://pypi.org/project/dataflow-l2-mcp/) | 0.1.0 |  | 19.5 kB | A 股历史 Level2 的 stdio MCP 服务：免费试读、有限预览和本地导出 |
+| 2026-12-17 05:10:24 | [tigrbl-containers](https://pypi.org/project/tigrbl-containers/) | 0.4.0 |  | 19.2 kB | Container providers for structured byte streams. |
+| 2026-12-17 05:10:30 | [astronode-mcp](https://pypi.org/project/astronode-mcp/) | 1.3.0 | AstroNode | 69.0 kB | MCP server for the AstroNode astrology API - every Vedic, KP, Lal Kitab, Wester… |
+| 2026-12-17 05:15:10 | [scraper-antibot-diagnose-mcp](https://pypi.org/project/scraper-antibot-diagnose-mcp/) | 0.1.0 | Open Data Benchmarks <tools@o… | 32.1 kB | Diagnose 403/429 blocks, Cloudflare/DataDome/PerimeterX/Akamai/AWS WAF signatur… |
+| 2026-12-17 05:15:13 | [apify-to-everyinfra-migrator](https://pypi.org/project/apify-to-everyinfra-migrator/) | 0.1.0 | Open Data Benchmarks <tools@o… | 25.2 kB | Parse Apify Actor SDK/REST calls and JSON inputs to generate EveryInfra Python/… |
+| 2026-12-17 05:15:17 | [tikhub-dropin-adapter](https://pypi.org/project/tikhub-dropin-adapter/) | 0.1.0 | Open Data Benchmarks <tools@o… | 21.4 kB | Diagnose TikHub 429/timeout/routing errors, translate api.tikhub.io endpoints t… |
+| 2026-12-17 05:15:20 | [xhs-url-debugger-cli](https://pypi.org/project/xhs-url-debugger-cli/) | 0.1.0 | Open Data Benchmarks <tools@o… | 21.9 kB | Parse Xiaohongshu (RedNote) share text & URLs, decode 24-hex ObjectId timestamp… |
+| 2026-12-17 05:18:51 | [jupyterlite-puter-drive](https://pypi.org/project/jupyterlite-puter-drive/) | 0.1.0 |  | 161.8 kB | Students of a JupyterLite site sign in to a Puter host (puter.com, Exosphere Wo… |
+| 2026-12-17 05:19:18 | [trackpy-rs](https://pypi.org/project/trackpy-rs/) | 0.1.0 |  | 1.2 MB | Link 2D and 3D particle detections into trajectories with Rust and Python |
+| 2026-12-17 05:19:23 | [specroute](https://pypi.org/project/specroute/) | 1.0.1 | Swaroop Vedula | 47.2 kB | Cost-aware greedy speculative decoding and KV-cache replay experiments |
+| 2026-12-17 05:19:25 | [lln-magic-vlsi](https://pypi.org/project/lln-magic-vlsi/) | 8.3.706 |  | 20.5 MB | Pre-built binaries for venerable VLSI layout tool |
+| 2026-12-17 05:19:29 | [lln-netgen](https://pypi.org/project/lln-netgen/) | 1.5.336 |  | 10.1 MB | Pre-built binaries for general-purpose netlist management system |
