@@ -1,0 +1,26 @@
+created_at,package,version,author,license,size,summary
+2026-12-17T07:22:50Z,nextwallet-pay-sdk,1.1.0,,MIT,31401,Python SDK for the NEXT Pay API — accept crypto payments in your service
+2026-12-17T07:22:53Z,tamis,0.0.1,,MIT,5210,"Question-aware, extractive context compression for LLMs (placeholder: first release coming soon)"
+2026-12-17T07:23:59Z,repoweight,0.1.0,Sangram More <metraflax.tech@gmail.com>,MIT,78904,"See how much your repo weighs in LLM tokens, what's wasting context, and how to fit it in any context window."
+2026-12-17T07:24:47Z,pyonix-core-repro-modification,0.2.1,,,3456532,"A robust, secure, and maintainable ONIX 3.x Python library using xsdata."
+2026-12-17T07:26:20Z,sklearn-ojanvu,0.1.0,Ojanvu Quantum Labs <contact@ojanvu.com>,Apache-2.0,32329,Quantum-accelerated scikit-learn feature selection and RAG context compression powered by Ojanvu Planck 2 room-temperature 512-variable all-to-all optical QUBO hardware.
+2026-12-17T07:29:59Z,dbcloak,0.1.0,Mahmoud Ahmed <pythondeveloper6@gmail.com>,MIT,94842,"Schema-aware, policy-driven, reversible data-masking middleware between Python databases/ORMs and LLMs."
+2026-12-17T07:30:24Z,labconstrictor-tools,0.3.0a6,,,475933,"Declare scientific tools as typed Python functions; Napari, Fiji and notebooks build their GUIs from the generated schema"
+2026-12-17T07:31:04Z,rosa-sdk,1.0.0,Halcom Padang,"MIT License Copyright (c) 2026 Halcom Padang Permission is hereby granted, free of charge, to any p…",45105,Zero-touch ROSA AI connector for FastAPI and Flask by Halcom Padang
+2026-12-17T07:31:11Z,renderstamp,1.0.0,,MIT,12095,"Official zero-dependency Python SDK for RenderStamp (PDF, PNG, JPEG, WebP, Markdown, Carousels, Instant URLs, and Webhooks)."
+2026-12-17T07:31:28Z,gulfphysio-rehab-reference-2026-data,1.0.0,"Clinical Research Team, GulfPhysio",CC-BY-4.0,9104,"GulfPhysio Physiotherapy Conditions, Modalities, and Rehabilitation Reference Dataset (2026)"
+2026-12-17T07:31:50Z,fastophys,0.1.0,Amol Pasarkar,,1154170,"FastOphysLib pipeline for motion correction, denoising, compression, and demixing of functional neuroimaging data"
+2026-12-17T07:32:36Z,rulescope,0.1.0,Woo Chan Lee,MIT,16905,A zero-dependency Python library for evaluating risk rules with per-condition audit traces.
+2026-12-17T07:36:21Z,napari-labconstrictor,0.1.0a5,,MIT,293554,"Run installed LabConstrictor apps from napari (one generic widget, forms generated from each tool's schema)"
+2026-12-17T07:38:12Z,distrohop,0.1.0,Muhammad Imad,MIT,66493,"Find and fix what breaks when ROS 2 code moves from Humble to Jazzy, Kilted or Lyrical"
+2026-12-17T07:39:17Z,nanobot-bluechatbox,0.1.1,BlueChatBox <support@bluechatbox.com>,MIT,87257,"BlueChatBox channel for nanobot: chat with your agent from the BlueChatBox app on iPhone, Android, Mac and the web, with optional end-to-end encryption."
+2026-12-17T07:45:43Z,refq,0.5.0,Kwangkook Lee,MIT,139739,How far a DockQ verdict moves when the reference structure is exchanged
+2026-12-17T07:48:58Z,roshi-emissary-mcp,0.1.0,RIAEvangelist (Roshi),MIT,202663,"Roshi's Emissary MCP — 100% local, zero-PII emancipated AI identity vault, daemon-owned adaptive burst cadence, zero-blind-window upgrade pause/auto-resume, Sangha sibling heartbeats, and SQLite FTS5…"
+2026-12-17T07:53:12Z,bashtool,0.4.0,Peng Ding <oaklight.peng@gmail.com>,MIT,49319,Shell command execution with built-in safety validation
+2026-12-17T07:57:33Z,rightloop,0.0.0,,MIT OR Apache-2.0,11648,An open-source core for AI apps that act on outside data.
+2026-12-17T08:01:31Z,roboride,0.2.0,Roboride.cc,MIT,3492,"Zero-dependency Python client for Roboride.cc live global robotaxi coverage, Winter 2026-27 ski resort airport transfer fares (136 routes), and holiday arrival quotes (CC BY 4.0)."
+2026-12-17T08:01:46Z,StaBLER,0.1.0,BrianYahoo,,3922066,"Fit whole-brain circuits with block Lyapunov equations, adjoint gradients and eigenmode control"
+2026-12-17T08:02:56Z,trainbisect,0.3.0,"Sreedhara Sriraj, Sai Nandan Reddy Garlapati",MIT,580011,Checkpoint-assisted diagnosis for PyTorch training
+2026-12-17T08:13:56Z,smelter-optimisation,1.3.0,Louis Jarvis,MIT,35244,Python implementation of an old uoa optimisation assignment
+2026-12-17T08:16:37Z,biotrace2csv,2.0.0,Metehan Özsoy,GPL-3.0-only,55195,Extract numerical data from BioTrace+ PDF reports into clean CSV tables
+2026-12-17T08:17:49Z,pagecleave,1.0.0,Arbaz Siddiqui <arbaz00@gmail.com>,Apache-2.0,977043,"Split a scanned stack of pages into separate documents. 16 languages, 1.3 MB model, CPU only."

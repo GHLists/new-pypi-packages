@@ -1,27 +1,27 @@
 {
   "list": {
-    "count": 24,
-    "from": "2026-12-17T06:18:44.782216Z",
-    "path": "data/new-packages-2026-12-17T07-22-20-017443Z.csv",
-    "to": "2026-12-17T07:22:20.017443Z"
+    "count": 25,
+    "from": "2026-12-17T07:22:20.017443Z",
+    "path": "data/new-packages-2026-12-17T08-19-58-693152Z.csv",
+    "to": "2026-12-17T08:19:58.693152Z"
   },
   "pending": [
     {
-      "attempts": 4,
-      "created_at": "2026-12-17T03:51:11Z",
-      "package": "langchain-buildpulse",
-      "since": "2026-12-17T03:19:28.127931Z",
-      "version": null
-    },
-    {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-17T06:35:01Z",
       "package": "survey-obstacle-web",
       "since": "2026-12-17T06:18:44.782216Z",
       "version": null
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-17T07:44:11Z",
+      "package": "tronspec",
+      "since": "2026-12-17T07:22:20.017443Z",
+      "version": "0.0.1"
     }
   ],
-  "serial": 45256963,
+  "serial": 45259005,
   "source_truncated": false,
-  "window": "2026-12-17T07:22:20.017443Z"
+  "window": "2026-12-17T08:19:58.693152Z"
 }

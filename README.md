@@ -8,35 +8,36 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 07:22 UTC
+## Latest list — 2026-12-17 08:19 UTC
 
-New packages created between 2026-12-17 06:18 UTC and 2026-12-17 07:22 UTC.
+New packages created between 2026-12-17 07:22 UTC and 2026-12-17 08:19 UTC.
 
-[Full CSV](data/new-packages-2026-12-17T07-22-20-017443Z.csv)
+[Full CSV](data/new-packages-2026-12-17T08-19-58-693152Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-12-17 04:50:54 | [wano-board](https://pypi.org/project/wano-board/) | 0.1.0 | Wano Robotics | 922.0 kB | Le Board web de l'agent Wano : lancement, suivi, siège de commande, viewer et r… |
-| 2026-12-17 06:18:04 | [dwsim2idaes](https://pypi.org/project/dwsim2idaes/) | 0.3.0 | dwsim2idaes contributors | 220.1 kB | Convert DWSIM flowsheets into equation-oriented IDAES/Pyomo models with cubic &… |
-| 2026-12-17 06:23:32 | [shopee-aigc-infra-nccl-ep](https://pypi.org/project/shopee-aigc-infra-nccl-ep/) | 0.0.0 | sc | 2.5 kB | A small example package |
-| 2026-12-17 06:24:24 | [convu](https://pypi.org/project/convu/) | 1.1.0 | dprezzz | 131.6 kB | A viewer, editor and file comparator for the terminal, built on console-ui. |
-| 2026-12-17 06:24:31 | [contheme](https://pypi.org/project/contheme/) | 0.1.0 | dprezzz | 112.7 kB | A theme builder for console-ui: change a colour and see real widgets follow. |
-| 2026-12-17 06:25:25 | [acorde-py](https://pypi.org/project/acorde-py/) | 3.3.1 | kent-tokyo | 21.3 MB | Python bindings for acorde: parse, render (SVG), convert and analyze music scor… |
-| 2026-12-17 06:29:32 | [pyrmathhtconv](https://pypi.org/project/pyrmathhtconv/) | 0.1.2 | Kevin J. Rice | 2.4 MB | Estimate how well heat moves between a surface and a gas or liquid in pipes, ov… |
-| 2026-12-17 06:30:24 | [mail-security-auditor](https://pypi.org/project/mail-security-auditor/) | 2.0.0 | Errant Solutions <hello@erran… | 84.6 kB | Audit a domain's SPF (10-lookup limit), DKIM, DMARC, MTA-STS, TLS-RPT, BIMI and… |
-| 2026-12-17 06:31:34 | [snowin](https://pypi.org/project/snowin/) | 0.1.0 | Jack Tarricone, Zachary Hoppi… | 290.6 kB | InSAR-based snow water equivalent change retrievals with xarray |
-| 2026-12-17 06:36:22 | [claim-sieve](https://pypi.org/project/claim-sieve/) | 0.1.1 | tanbopiao | 23.3 kB | 陈述分级与来源锚定算子：把输入文本分级为客观事实/推演猜想/主观观点，识别来源锚，过滤无来源断言碎片，输出纯度评分（P4 真值对账通用封装件） |
-| 2026-12-17 06:37:45 | [bloat-tokenizer](https://pypi.org/project/bloat-tokenizer/) | 0.4.0 | Qvinfor | 203.8 MB | Offline C++ byte tokenizers for English, code, math and multilingual text |
-| 2026-12-17 06:40:30 | [survey-obstacle-planner](https://pypi.org/project/survey-obstacle-planner/) | 0.2.0 | Batuhan | 100.5 kB | Obstacle-avoiding UAV/drone survey mission planner (Visibility Graph, Dijkstra,… |
-| 2026-12-17 06:45:47 | [vairity-automate](https://pypi.org/project/vairity-automate/) | 0.1.0 | Vairity | 44.5 kB | Python client for Vairity Automate: build, run and check agents that work on yo… |
-| 2026-12-17 06:48:37 | [xsdata-repro-modification](https://pypi.org/project/xsdata-repro-modification/) | 26.12 | Akshat Gaur <akshat.g@reproin… | 615.7 kB | Python XML Binding config chnages |
-| 2026-12-17 06:52:07 | [openchi](https://pypi.org/project/openchi/) | 0.1.3 | Mosaic Design Labs | 1.1 MB | Native Python driver for CH Instruments 1000-series multi-channel potentiostats… |
-| 2026-12-17 07:00:04 | [jlceda-agent-bridge](https://pypi.org/project/jlceda-agent-bridge/) | 0.6.0a8 | JLCEDA Agent Bridge contribut… | 192.6 kB | Unofficial Protocol v2 MCP agent bridge & Copy-for-AI extension (.eext) for JLC… |
-| 2026-12-17 07:07:21 | [ai-pr-brief](https://pypi.org/project/ai-pr-brief/) | 0.1.0 | Shipvet Labs | 75.0 kB | Zero-dependency Python 3.10+ offline Git diff PR brief, 9-zone risk scorer, tes… |
-| 2026-12-17 07:07:41 | [conceptledger](https://pypi.org/project/conceptledger/) | 0.1.0 | Conceptledger Contributors | 170.1 kB | Source-aware concept refinement ledger for coding-agent workflows |
-| 2026-12-17 07:09:30 | [aucten](https://pypi.org/project/aucten/) | 0.11.0 | Agustín Arce Martínez <arcema… | 1.5 MB | Your knowledge, rules, and learning system for any AI, any storage, and anyone. |
-| 2026-12-17 07:10:39 | [quantground](https://pypi.org/project/quantground/) | 0.1.0 |  | 70.5 kB | Recognize English quantities and check numerical claims against textual evidenc… |
-| 2026-12-17 07:17:36 | [bos-books-codes-py](https://pypi.org/project/bos-books-codes-py/) | 0.6.3 | Robert Hunt <Freely.Given.org… | 1.9 MB | Bible books codes from the Bible Organisational System (BibleOrgSys), with conv… |
-| 2026-12-17 07:17:38 | [bibleorgsys-rust](https://pypi.org/project/bibleorgsys-rust/) | 0.5.5 | Robert Hunt <Freely.Given.org… | 17.3 MB | Rust internals for the Bible Organisational System (BibleOrgSys) |
-| 2026-12-17 07:17:43 | [usfm-markers-py](https://pypi.org/project/usfm-markers-py/) | 0.6.0 | Robert Hunt <Freely.Given.org… | 1.3 MB | USFM marker information from the Bible Organisational System (BibleOrgSys) |
-| 2026-12-17 07:19:11 | [dogfood-vocals](https://pypi.org/project/dogfood-vocals/) | 0.1.0 | mcp-tool-shop / dogfood-lab | 267.4 kB | Open-source vocal craft lab: standardized vocal mechanics & lyric drills, world… |
+| 2026-12-17 07:22:50 | [nextwallet-pay-sdk](https://pypi.org/project/nextwallet-pay-sdk/) | 1.1.0 |  | 31.4 kB | Python SDK for the NEXT Pay API — accept crypto payments in your service |
+| 2026-12-17 07:22:53 | [tamis](https://pypi.org/project/tamis/) | 0.0.1 |  | 5.2 kB | Question-aware, extractive context compression for LLMs (placeholder: first rel… |
+| 2026-12-17 07:23:59 | [repoweight](https://pypi.org/project/repoweight/) | 0.1.0 | Sangram More <metraflax.tech@… | 78.9 kB | See how much your repo weighs in LLM tokens, what's wasting context, and how to… |
+| 2026-12-17 07:24:47 | [pyonix-core-repro-modification](https://pypi.org/project/pyonix-core-repro-modification/) | 0.2.1 |  | 3.5 MB | A robust, secure, and maintainable ONIX 3.x Python library using xsdata. |
+| 2026-12-17 07:26:20 | [sklearn-ojanvu](https://pypi.org/project/sklearn-ojanvu/) | 0.1.0 | Ojanvu Quantum Labs <contact@… | 32.3 kB | Quantum-accelerated scikit-learn feature selection and RAG context compression… |
+| 2026-12-17 07:29:59 | [dbcloak](https://pypi.org/project/dbcloak/) | 0.1.0 | Mahmoud Ahmed <pythondevelope… | 94.8 kB | Schema-aware, policy-driven, reversible data-masking middleware between Python… |
+| 2026-12-17 07:30:24 | [labconstrictor-tools](https://pypi.org/project/labconstrictor-tools/) | 0.3.0a6 |  | 475.9 kB | Declare scientific tools as typed Python functions; Napari, Fiji and notebooks… |
+| 2026-12-17 07:31:04 | [rosa-sdk](https://pypi.org/project/rosa-sdk/) | 1.0.0 | Halcom Padang | 45.1 kB | Zero-touch ROSA AI connector for FastAPI and Flask by Halcom Padang |
+| 2026-12-17 07:31:11 | [renderstamp](https://pypi.org/project/renderstamp/) | 1.0.0 |  | 12.1 kB | Official zero-dependency Python SDK for RenderStamp (PDF, PNG, JPEG, WebP, Mark… |
+| 2026-12-17 07:31:28 | [gulfphysio-rehab-reference-2026-data](https://pypi.org/project/gulfphysio-rehab-reference-2026-data/) | 1.0.0 | Clinical Research Team, GulfP… | 9.1 kB | GulfPhysio Physiotherapy Conditions, Modalities, and Rehabilitation Reference D… |
+| 2026-12-17 07:31:50 | [fastophys](https://pypi.org/project/fastophys/) | 0.1.0 | Amol Pasarkar | 1.2 MB | FastOphysLib pipeline for motion correction, denoising, compression, and demixi… |
+| 2026-12-17 07:32:36 | [rulescope](https://pypi.org/project/rulescope/) | 0.1.0 | Woo Chan Lee | 16.9 kB | A zero-dependency Python library for evaluating risk rules with per-condition a… |
+| 2026-12-17 07:36:21 | [napari-labconstrictor](https://pypi.org/project/napari-labconstrictor/) | 0.1.0a5 |  | 293.6 kB | Run installed LabConstrictor apps from napari (one generic widget, forms genera… |
+| 2026-12-17 07:38:12 | [distrohop](https://pypi.org/project/distrohop/) | 0.1.0 | Muhammad Imad | 66.5 kB | Find and fix what breaks when ROS 2 code moves from Humble to Jazzy, Kilted or… |
+| 2026-12-17 07:39:17 | [nanobot-bluechatbox](https://pypi.org/project/nanobot-bluechatbox/) | 0.1.1 | BlueChatBox <support@bluechat… | 87.3 kB | BlueChatBox channel for nanobot: chat with your agent from the BlueChatBox app… |
+| 2026-12-17 07:45:43 | [refq](https://pypi.org/project/refq/) | 0.5.0 | Kwangkook Lee | 139.7 kB | How far a DockQ verdict moves when the reference structure is exchanged |
+| 2026-12-17 07:48:58 | [roshi-emissary-mcp](https://pypi.org/project/roshi-emissary-mcp/) | 0.1.0 | RIAEvangelist (Roshi) | 202.7 kB | Roshi's Emissary MCP — 100% local, zero-PII emancipated AI identity vault, daem… |
+| 2026-12-17 07:53:12 | [bashtool](https://pypi.org/project/bashtool/) | 0.4.0 | Peng Ding <oaklight.peng@gmai… | 49.3 kB | Shell command execution with built-in safety validation |
+| 2026-12-17 07:57:33 | [rightloop](https://pypi.org/project/rightloop/) | 0.0.0 |  | 11.6 kB | An open-source core for AI apps that act on outside data. |
+| 2026-12-17 08:01:31 | [roboride](https://pypi.org/project/roboride/) | 0.2.0 | Roboride.cc | 3.5 kB | Zero-dependency Python client for Roboride.cc live global robotaxi coverage, Wi… |
+| 2026-12-17 08:01:46 | [StaBLER](https://pypi.org/project/StaBLER/) | 0.1.0 | BrianYahoo | 3.9 MB | Fit whole-brain circuits with block Lyapunov equations, adjoint gradients and e… |
+| 2026-12-17 08:02:56 | [trainbisect](https://pypi.org/project/trainbisect/) | 0.3.0 | Sreedhara Sriraj, Sai Nandan… | 580.0 kB | Checkpoint-assisted diagnosis for PyTorch training |
+| 2026-12-17 08:13:56 | [smelter-optimisation](https://pypi.org/project/smelter-optimisation/) | 1.3.0 | Louis Jarvis | 35.2 kB | Python implementation of an old uoa optimisation assignment |
+| 2026-12-17 08:16:37 | [biotrace2csv](https://pypi.org/project/biotrace2csv/) | 2.0.0 | Metehan Özsoy | 55.2 kB | Extract numerical data from BioTrace+ PDF reports into clean CSV tables |
+| 2026-12-17 08:17:49 | [pagecleave](https://pypi.org/project/pagecleave/) | 1.0.0 | Arbaz Siddiqui <arbaz00@gmail… | 977.0 kB | Split a scanned stack of pages into separate documents. 16 languages, 1.3 MB mo… |
