@@ -1,0 +1,39 @@
+created_at,package,version,author,license,size,summary
+2026-12-17T10:24:36Z,byrote,0.2.0,Lowcodr,Apache-2.0,46339,"Add recurring tasks to an agent platform: the byrote v1 protocol client, signatures and callback handler."
+2026-12-17T10:25:05Z,langchain-alta,0.1.0,Alta AI Inc.,MIT,22602,"LangChain tools for Alta, the AI platform built for go-to-market teams"
+2026-12-17T10:26:25Z,pipecat-voicemaker,0.1.0,Voicemaker,BSD-2-Clause,282024,Voicemaker text-to-speech service for Pipecat
+2026-12-17T10:29:25Z,notificaciones-fehacientes,0.2.0,Notificaciones Fehacientes <clientes@notificacionesfehacientes.es>,MIT,9717,"SDK oficial de la API de Notificaciones Fehacientes: burofax postal, email certificado y SMS certificado en España, con actas selladas (eIDAS)."
+2026-12-17T10:31:36Z,qdct,0.1.0,Shiwen An,MIT,78269,Quantum discrete cosine and sine transforms as matrix product operators.
+2026-12-17T10:35:59Z,acps-history-essay-coach,1.0.0,ACPs History Essay Coach Engineering <team@acps-history-coach.dev>,MIT,107362,基于 acps-sdk 2.1.0 的历史解释与论述题训练多智能体系统：Thesis Agent 负责论点提炼与审题，Evidence Agent 核查史实准确性与史论结合，Structure Grader 按“亮明观点—史实论证—总结升华”三段式评分并给出修改示范；三路协作形成“提炼—论证—结构—评分反馈”闭环。聚焦高考历史小论文提分与历史学科核心素养测评，帮助学生告别答题口语化与史论脱节，兼…
+2026-12-17T10:36:37Z,narthex-tools,0.0.0,,,2408,Placeholder Python package
+2026-12-17T10:36:51Z,acps-artifact-curator,1.0.0,ACPs Artifact Curator Lab <team@acps-artifact-curator.dev>,MIT,111120,面向博物馆社教活动设计、历史文物鉴赏课程与文创产品开发调研的多智能体协作工具。基于 ACPs/AIP v2 协议，Form、Society、Symbol 三个智能体协同完成“器物形制—工艺技术—社会礼制—文化象征”逐层解码：从材质、造型、纹饰与工艺出发，还原使用场景、持有者身份与礼制等级，最终阐释宗教信仰、审美观念与权力象征，让文物开口说话，为文博教育、策展叙事与文创转化提供可追溯、可审计的解读…
+2026-12-17T10:38:41Z,moulds,0.1.0,,Apache-2.0,197368,"moulds CLI: package, check, audit and deploy an agent you already built."
+2026-12-17T10:40:05Z,local-outlook-mcp,2026.12.0,Andreas Martin Aanerud <aaanerud@microsoft.com>,AGPL-3.0,182384,"Outlook Desktop as an MCP server — Windows (COM) and macOS (AppleScript). No Graph API, no Entra app registration — just your local Outlook."
+2026-12-17T10:41:27Z,reptilebot,1.2.2,ReptileBrain Team <support@reptilebot.com>,MIT,47648,"ReptileBot (powered by ReptileBrain) intelligent application integration SDK for Python (FastAPI, Flask, Django)."
+2026-12-17T10:43:37Z,tachyhand,0.4.0,Garv Seth,Apache-2.0,308651,"Talk to your Mac and watch it act: local, voice-first, low-latency computer use for macOS"
+2026-12-17T10:49:00Z,tidaltolabs-agent-runtime-sqlalchemy,1.0.0b9,TidaltoLabs,Apache-2.0,66039,"SQLAlchemy 2.0 isomorphic table adapters (Mode A declarative mapping, Mode B JSONB embedded, Mode C message codec) and optional modular 7-table schema bundle for TidaltoLabs Agent Runtime."
+2026-12-17T10:49:33Z,meirra,1.15.0,,MIT,13750,"The official Python client for the Meirra API, generated from its OpenAPI."
+2026-12-17T10:51:14Z,chematic-names-cjk,1.3.8,"""Kentaro Tanabe (kent-tokyo)"" <kent-tokyo@users.noreply.github.com>",(MIT OR Apache-2.0) AND CC0-1.0,1268410,"Offline Japanese/Chinese/Korean compound-name dictionary (Wikidata, CC0) for chematic.resolve"
+2026-12-17T10:51:23Z,tidaltolabs-agent-eval,1.0.0b9,TidaltoLabs,Apache-2.0,110220,"Golden evaluation runner, rule engine, LLM judge, baseline diffing and AST coverage gate for TidaltoLabs Agent."
+2026-12-17T10:58:05Z,tidaltolabs-agent-runtime-fastapi,1.0.0b9,TidaltoLabs,Apache-2.0,23371,Optional modular FastAPI REST/SSE router with OpenAPI response models and port-aware dynamic endpoint mounting for TidaltoLabs Agent Runtime.
+2026-12-17T10:59:44Z,rust-video-stream,0.1.0,Your Name <plovermr@gmail.com>,MIT,4938057,High-FPS Windows DXGI screen capture and WebRTC H.264 streamer for Python & FastAPI
+2026-12-17T11:00:09Z,inspect-idemcore,0.1.0,Don Wick <dev@idemcore.net>,Apache-2.0,38123,"Inspect AI model provider for the Idemcore API: greedy decoding with a signed, verifiable receipt for every model call."
+2026-12-17T11:00:15Z,lm-eval-idemcore,0.1.1,Don Wick <dev@idemcore.net>,Apache-2.0,38400,"lm-evaluation-harness model backend for the Idemcore API: greedy generation with a signed, verifiable receipt for every request."
+2026-12-17T11:00:54Z,datafortok,0.4.2,,MIT,39075,Python client for the DataForTok public API. Standard library only.
+2026-12-17T11:02:33Z,cadaudit,0.0.0,ONIX INC.,LicenseRef-Onix-Systems-cadaudit,4911,"Name reserved by ONIX INC. The cadaudit SDK is distributed to its licensees from its own index, not from PyPI."
+2026-12-17T11:04:29Z,agent-ram-gate,0.1.2,Kamer96 <129116529+Kamer96@users.noreply.github.com>,MIT,72762,Cross-platform memory admission control and anti-thundering-herd FIFO scheduling for parallel AI coding agents
+2026-12-17T11:04:39Z,inventree-bulk-part-import,0.1.0,Oliver Walters <oliver.henry.walters@gmail.com>,MIT,658970,Bulk part importer tool for InvenTree
+2026-12-17T11:07:06Z,examshell,1.0.0,,MIT,135389,42-style Python exam shell with a stricter grader (~50 tests per exercise)
+2026-12-17T11:09:51Z,cdp-batch-mcp,0.1.0,Kamer96,MIT,130654,"Zero-dependency, safety-first Chrome DevTools Protocol (CDP) batching and compact delta-snapshot MCP server."
+2026-12-17T11:10:13Z,shadowbook,0.1.1,Dev Pratap Singh,MIT,37161910,"A paper exchange that answers like Hyperliquid: the binary, a one-line test server and a pytest fixture"
+2026-12-17T11:10:20Z,tenon-lang,0.1.0,,MIT OR Apache-2.0,14414252,"The Tenon language with its std, run in Python"
+2026-12-17T11:12:41Z,recoverjev,1.0.0,Ali Khalid Ali Khalid,Apache-2.0,194341,"Evidence-aware, cost-sensitive recovery planning for order-feed agents"
+2026-12-17T11:13:39Z,centoculus,0.1.0,Centoculus,MIT,64169,Official Python SDK for the Centoculus monitoring API
+2026-12-17T11:14:38Z,swmansion-legion,0.1.0,Software Mansion,MIT,189666,A Python runtime for AI agents that live inside your application and get things done by writing code
+2026-12-17T11:16:10Z,varpropy,0.1.0,Ben Lear,MIT,206369,Variable Projection (VarPro) algorithm for separable nonlinear least-squares fitting in Python.
+2026-12-17T11:17:19Z,hinoki-api,0.1.0rc1,Giuseppe Casillo,MIT,47769360,"Python API framework with a Rust extension for routing, schemas, cryptography and SQL ORM."
+2026-12-17T11:19:38Z,starccm-mcp,0.1.0,RHerAle,GPL-3.0-only,162015,"Unofficial MCP server for Simcenter STAR-CCM+: read .sim files and logs without a licence, search the local docs, open servers without a GUI, run macros and render images."
+2026-12-17T11:19:40Z,agentteam-contracts,0.1.0,,,12755,Cross-platform JSON Schemas and Python contract validators for AgentTeam
+2026-12-17T11:19:42Z,agentteam-chat,0.1.0,,,16705,Local-First JSONL chat persistence and streaming runtime adapter service
+2026-12-17T11:19:44Z,agentteam-events,0.1.0,,,16646,"Local-First event hub ('World -> AI') with schedules, authenticated webhooks, anti-loop protection, and 0-PII trace"
+2026-12-17T11:19:46Z,agentteam-miniapp-proxy,0.1.0,,,6815,Generic loopback reverse proxy and static miniapp server with fail-closed SSRF/traversal guardrails
