@@ -1,20 +1,34 @@
 {
   "list": {
-    "count": 70,
-    "from": "2026-12-17T14:18:49.072408Z",
-    "path": "data/new-packages-2026-12-17T15-18-47-60759Z.csv",
-    "to": "2026-12-17T15:18:47.60759Z"
+    "count": 47,
+    "from": "2026-12-17T15:18:47.60759Z",
+    "path": "data/new-packages-2026-12-17T16-18-44-224424Z.csv",
+    "to": "2026-12-17T16:18:44.224424Z"
   },
   "pending": [
     {
-      "attempts": 3,
+      "attempts": 1,
+      "created_at": "2026-12-17T16:17:48Z",
+      "package": "koine-node",
+      "since": "2026-12-17T15:18:47.60759Z",
+      "version": "0.3.1"
+    },
+    {
+      "attempts": 4,
       "created_at": "2026-12-17T13:10:50Z",
       "package": "penflow3d-gym",
       "since": "2026-12-17T12:22:52.263974Z",
       "version": null
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-17T15:29:19Z",
+      "package": "planar-zen",
+      "since": "2026-12-17T15:18:47.60759Z",
+      "version": null
     }
   ],
-  "serial": 45279185,
+  "serial": 45281854,
   "source_truncated": false,
-  "window": "2026-12-17T15:18:47.60759Z"
+  "window": "2026-12-17T16:18:44.224424Z"
 }

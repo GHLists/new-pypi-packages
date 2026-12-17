@@ -1,0 +1,48 @@
+created_at,package,version,author,license,size,summary
+2026-12-17T15:19:58Z,ashwitha,0.1.0,Ashwitha,MIT,8035,A tiny Python calculator framework with pipe-range support
+2026-12-17T15:21:07Z,patternenhancer,0.1.0,Soumick Chatterjee,Apache-2.0,3164019,Unified undersampled reconstruction and super-resolution for MRI and CT
+2026-12-17T15:21:19Z,spoletta,0.3.0,Federico Bonfiglio,MIT,150925,"SSTV Robot36 decoder for noisy recordings of weak satellite signals, with measured quality and opt-in cleanups"
+2026-12-17T15:22:34Z,acikpiyasa,0.1.0,,MIT,42260,"TEFAS fonları, KAP bildirimleri ve TCMB kurları için bağımlılıksız Python istemcisi. Resmî değildir."
+2026-12-17T15:23:49Z,documind-extract,0.1.0a2,,Apache-2.0,287456,Extract invoice line items and bank statement transactions from PDFs and images with offline OCR and financial checks.
+2026-12-17T15:24:19Z,cdx-fold,2.10.0,,,34050232,"CDX Fold 2.10 — High-Density Local AI Memory Folding Engine & Companion Proxy for PyTorch, Apple MLX, vLLM, Ollama & LM Studio"
+2026-12-17T15:25:09Z,quimerajax,0.1.0,Marcin Płodzień,MIT,125980,A matrix-free JAX simulator of hybrid quantum registers: qudits of any dimension and bosonic modes with explicit cutoffs
+2026-12-17T15:26:17Z,permit-permiscope,0.5.0,"""Permit.io"" <support@permit.io>",Apache-2.0,899033,"Local-first authentication, authorization, and agent/MCP access reviewer for codebases."
+2026-12-17T15:32:14Z,whisperx-phoneme-tokens,0.1.0,"Maximilian Resch <maximilian.resch@fau.de>, Jasmin Riegel <jasmin.riegel@fau.de>, Tobias Reichenbac…",BSD-2-Clause,32964961,WhisperX fork with tokenizer-based phoneme alignment.
+2026-12-17T15:32:26Z,supercellkit-python,0.1.0,ifuckingjoke,,65258,"Asynchronous Python SDK for the Clash Royale, Brawl Stars and Clash of Clans APIs"
+2026-12-17T15:32:50Z,pgpyt,0.0.1,,"PostgreSQL Database Management System (also known as Postgres, formerly known as Postgres95) Portio…",118954,pytest framework for testing PostgreSQL and PostgreSQL extensions (unofficial)
+2026-12-17T15:35:35Z,claude-net-guard,0.1.0,,MIT,153394,"macOS network guard for Claude Code: let claude reach the internet only through Clash, pause it when the network is not compliant, and an optional pf killswitch for the whole Mac."
+2026-12-17T15:37:36Z,sim2webgl,0.1.0,Haoxiang Li <757495311lhx@gmail.com>,MIT,23928,"Convert 3D FEM, DEM, CFD, and STL meshes into a single self-contained offline WebGL2 HTML file."
+2026-12-17T15:37:58Z,polarwind,0.1.0b1,Simone Balmelli,BSD-3-Clause,52728,Library for mesocyclone detection and tracking based on the algorithm developed by Monika Feldmann.
+2026-12-17T15:38:11Z,deepml-research,0.1.0,,MIT,709970,"Deep-ML Research SDK, CLI and MCP server: track experiments with MLflow, reproduce results, submit evidence."
+2026-12-17T15:40:17Z,pipecat-gmicloud-image,0.1.0,Jayanng,BSD-2-Clause,33391,Pipecat image generation service for GMI Cloud image models.
+2026-12-17T15:42:04Z,downdetector,0.0.1,Ookla,,1569,Name reserved by Ookla. This package intentionally contains no code.
+2026-12-17T15:44:24Z,molrotate,0.1.1,DiegoBarMor,MIT,13016,
+2026-12-17T15:44:34Z,f2toy,0.23.0,f2toy contributors,MIT,106995,"Dependency-free Python toy toolkit: finite F2 layers, 2-adic lifts, filtered-phi-module kernels, period-ring toys and self-reference cost experiments"
+2026-12-17T15:44:57Z,wt901-udp-bridge,0.1.0,Dick Kouwenhoven <dick.kouwenhoven@planet.nl>,MIT,27776,Standalone WT901 UDP -> MQTT adapter for angle sensor readings.
+2026-12-17T15:49:26Z,rubika-cloudflare,0.1.0,Hadi Rostami <jts.hadirostami@gmail.com>,MIT,147406,A Python framework for Rubika bots on Cloudflare Workers
+2026-12-17T15:51:53Z,patchfirst,0.1.0,debasjan,MIT,128257,Rank vulnerability scanner findings by real-world exploitation risk (EPSS + CISA KEV).
+2026-12-17T15:51:54Z,whycite,0.1.0,Oliwia Krzanowska,MIT,90767,Source attribution for RAG: see which retrieved sources actually influenced an LLM answer.
+2026-12-17T15:53:29Z,harness-maze,0.12.0,PaperLantern <paperstudio2077@gmail.com>,"MIT License Copyright (c) 2026 PaperLantern Permission is hereby granted, free of charge, to any pe…",239372,"Audit your agent instructions (AGENTS.md, CLAUDE.md, rules, skills) as a program, and draw one map of the maze."
+2026-12-17T15:53:35Z,renderlabels-renderscan,1.0.2,"""RenderLabels.com"" <info@renderlabels.com>",LicenseRef-RenderLabels-Proprietary,443002,"Industrial Offline 1D/2D Barcode Reader, 541-AI GS1 Validator, Digital Link 1.7.0, Creator & Quality Lab SDK"
+2026-12-17T15:53:53Z,gulla-arrow,0.1.0,Mars Ausili <mars@cruxia.ai>,Apache-2.0,9935,Zero-copy 16 KB page-aligned Apache Arrow to Apple Silicon Metal columnar bridge.
+2026-12-17T15:53:57Z,gulla-spark,0.1.0,Mars Ausili <mars@cruxia.ai>,Apache-2.0,9951,PySpark mapInArrow zero-copy Apple Silicon Metal partition accelerator.
+2026-12-17T15:54:01Z,gulla-polars,0.1.0,Mars Ausili <mars@cruxia.ai>,Apache-2.0,9767,Polars Series and Arrow chunk zero-copy Apple Silicon Metal aggregation and cosine scorer.
+2026-12-17T15:54:05Z,gulla-ray,0.1.0,Mars Ausili <mars@cruxia.ai>,Apache-2.0,10143,Ray distributed Apple Silicon Unified-Memory actor options and MXFP4 GEMV worker bridge.
+2026-12-17T15:56:03Z,readonly-db-mcp,0.1.0,Passendo,MIT,132418,"Read-only MCP server for PostgreSQL, ClickHouse, MySQL, MariaDB, and SQLite — safe database access for AI agents"
+2026-12-17T15:57:13Z,neurocle-synapse-qt,0.1.0,,MIT,14986942,Synapse design system components for Qt Quick (QML)
+2026-12-17T15:57:40Z,workgang,0.1.0,Tom Rutter,MIT,1585974,"Orchestrate Claude Code sessions over a DAG of plans and tasks, with a live local web GUI."
+2026-12-17T16:03:44Z,forge-codin-private,0.0.1,deepjoy.sur,MIT,3532,Name-reservation placeholder - not the real package (no functionality)
+2026-12-17T16:03:53Z,forge-codin-augment,0.0.1,deepjoy.sur,MIT,3541,Name-reservation placeholder - not the real package (no functionality)
+2026-12-17T16:04:21Z,forge-augment,0.0.1,deepjoy.sur,MIT,3449,Name-reservation placeholder - not the real package (no functionality)
+2026-12-17T16:04:49Z,forge-codin-mcp,0.0.1,deepjoy.sur,MIT,3471,Name-reservation placeholder - not the real package (no functionality)
+2026-12-17T16:05:37Z,ctxguard-ai,0.1.0,Manish Kumar Tiwari,MIT,184698,"Diff-first context packing, secret redaction, token budgeting, and AI dependency safety checks for LLMs and coding agents."
+2026-12-17T16:06:22Z,agent-mesh-kit,0.1.0,Alexander Zaikman,MIT,437819,Run AI agents locally with enforced messaging permissions and durable delivery over NATS.
+2026-12-17T16:08:07Z,enswright,1.0.0,EnsStudios,MIT,1681190,"Playwright for Minecraft — observable execution, testing, 3D preview and profiling framework for AI agents and studios"
+2026-12-17T16:08:20Z,legion-of-agents,0.1.0,Subhajeet Das,Apache-2.0,339674,"Let Claude, Codex, Gemini, GitHub Copilot and open models work together on one goal, with no human relaying messages."
+2026-12-17T16:10:49Z,kernel-open-datasets,0.1.0,Kernel,Apache-2.0,64800,Loader for Kernel's open TD-fNIRS datasets
+2026-12-17T16:12:04Z,rysk,0.0.0,Rysk,MIT,1727,Rysk SDK. Placeholder: the first release is on its way.
+2026-12-17T16:12:34Z,log-datasets,0.1.0,Chanh Nguyen,MIT,52003,Download public log anomaly detection datasets by name
+2026-12-17T16:14:09Z,lsytwistedplugin-cas,0.1.0,,,46178,Twisted CAS 3 client with local approval and first administrator enrollment
+2026-12-17T16:15:36Z,popdgp,0.1.0,PolicyEngine,MIT,41385,"The population data-generating process, as a referee: an eval-only harness that scores any candidate synthetic population against the surveys that observe it."
+2026-12-17T16:16:07Z,solarian-kb,0.1.0,Raul Garreta <raul@solarian.dev>,Apache-2.0,27811,A knowledge base of markdown FAQs and documents as a tool for Solarian's agentic controller.
+2026-12-17T16:17:35Z,gcp-spark-utils,0.1.12,Google LLC,Apache-2.0,113120,Emulation layer for Databricks to GCP migrations.
