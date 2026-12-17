@@ -1,0 +1,71 @@
+created_at,package,version,author,license,size,summary
+2026-12-17T14:23:03Z,swarmauri_divergence_reverse,0.1.0,Jacob Stewart,Apache-2.0,18481,Reverse the operands of an injected divergence for directed comparisons.
+2026-12-17T14:24:12Z,aegis-bot-shield,1.1.0,Inception Engine Systems <engineering@inceptionengine.systems>,Apache-2.0,43535,"ARTEX-era and agentic defense toolkit: GitHub AI-slop gate, sliding-window mutation-loop velocity detector, sub-2ms prompt-injection edge filter, short-lived agent passports, and signed SOAR webhooks."
+2026-12-17T14:24:19Z,cnspay,1.0.0,CygnusPay <dev@cygnuspay.org>,MIT,53337,CNSP — A programmable crypto payment language and Python SDK for CygnusPay API v3.
+2026-12-17T14:24:40Z,hectools,0.1.0,aaronchh <aaronhsu219@gmail.com>,MIT,15758,Tools for HEC-RAS projects
+2026-12-17T14:24:44Z,avproof,0.1.5,The avproof Authors,Apache-2.0,146619,Verification gate for rendered audio/video: checks the file against a spec and keeps an in-toto QC receipt bound to it.
+2026-12-17T14:24:50Z,s2fft-cuda12-plugin,1.6.0,"Wassim Kabalan, s2fft contributors",MIT,2258738,CUDA 12 plugin of s2fft: HEALPix ring FFTs on the GPU as JAX FFI custom calls
+2026-12-17T14:24:51Z,s2fft-cuda13-plugin,1.6.0,"Wassim Kabalan, s2fft contributors",MIT,2431574,CUDA 13 plugin of s2fft: HEALPix ring FFTs on the GPU as JAX FFI custom calls
+2026-12-17T14:25:00Z,prj-shrd-checks,1.0.0.dev20261217151846,,,12545,"Checks shared by all projects, run from their Makefiles"
+2026-12-17T14:25:14Z,nuxs,0.1.0a1,,BSD-3-Clause,6334,PyTorch reference routing for adaptive-compute mixture-of-experts models
+2026-12-17T14:25:16Z,nuxs-kernels,0.1.0a1,,BSD-3-Clause,5645,Triton top-k routing and gradients for adaptive-compute mixture-of-experts models
+2026-12-17T14:25:38Z,swarmauri_guard_agent,0.1.0,Jacob Stewart,Apache-2.0,18826,Apply agent policies to matching contexts.
+2026-12-17T14:26:18Z,arc56-generated-potti-69e4b112,1.2.2026072010,Potti1234,,50219,Generated ARC-56 Algorand smart-contract clients for Potti1234/PottiSwap.
+2026-12-17T14:27:22Z,arc56-generated-praha-c82b77ab,1.2.2026072010,praharika26,,109043,Generated ARC-56 Algorand smart-contract clients for praharika26/promptly-contracts.
+2026-12-17T14:28:15Z,mygit-cli,2.0.1,Jesus Palencia <sinfallas@gmail.com>,GPL-2.0-only,125487,"Pure Python stdlib CLI for daily Git automation, multi-remote pushes, GitHub/GitLab mirroring, and token-efficient AI agent workflows"
+2026-12-17T14:28:15Z,swarmauri_guard_default,0.1.0,Jacob Stewart,Apache-2.0,18552,Apply a fixed sequence of guardrails to every operation.
+2026-12-17T14:28:26Z,arc56-generated-prajj-41cb0b69,1.2.2026072010,Prajjwaldevops,,27836,Generated ARC-56 Algorand smart-contract clients for Prajjwaldevops/ALgoRand-Frontend.
+2026-12-17T14:28:47Z,parano,1.0.0,"Daniel Sanchez, Tolga Birdal, Stefanos Zafeiriou, Simone Foti, Massimiliano Esposito",MIT,59591,ParaNO: Paradifferential Neural Operators (arXiv:2612.19029)
+2026-12-17T14:29:02Z,ks-network,0.1.0,KeshavSoft,,8416,A small NetworkManager CLI for discovering and inspecting network connections on Linux.
+2026-12-17T14:30:33Z,s90es-architect,1.0.0b3,Emanuele Merlo,LicenseRef-PolyForm-Noncommercial-1.0.0,201051667,Editor and librarian for the Yamaha S90 ES synthesizer
+2026-12-17T14:31:21Z,swarmauri_guard_model,0.1.0,Jacob Stewart,Apache-2.0,18793,Apply model policies to matching contexts.
+2026-12-17T14:33:40Z,stashed,0.5.0,binado,MIT,45093,Persistent disk memoization for scientific Python functions
+2026-12-17T14:34:12Z,engram-hub,2.1.3,Ahmet Yigit Sarikaya,MIT,771078,"Local-first hub for AI agent skills, persistent SQLite/FTS5 hybrid memory (MCP), multi-language SARIF auditors, and zero-git GitHub installs."
+2026-12-17T14:34:26Z,swarmauri_guard_modelprovider,0.1.0,Jacob Stewart,Apache-2.0,19089,Apply modelprovider policies to matching contexts.
+2026-12-17T14:34:32Z,k11-eval,0.2.0,K11 Software Solutions,Apache-2.0,253734,"Evidence-based scoring of AI-generated patches: trusted Docker test evidence, a five-area rubric, anti-gaming, hallucinated-API and partial-fix checks, and pass@k."
+2026-12-17T14:35:26Z,donglaotts,1.0.0,"Y Hop Nguyen, Van Toi Giap, Nhat Nam Mai",MIT,10756152,DongLao-TTS: Vietnamese + English zero-shot voice-cloning text-to-speech (flow language model on 64-d codec latents).
+2026-12-17T14:35:30Z,paxiom-x402-guard,0.4.0,Driftbound Labs LLC,Apache-2.0,18420,"Zero-dependency x402 buyer wire firewall, offline AMD SEV-SNP silicon enclave verifier, VirTEE snpguest bundle exporter, and atomic split calculator."
+2026-12-17T14:35:35Z,bitfryx-token-optimizer,0.4.0,BIFRYX,MIT,48375,"Save tokens and context with AI agents: local repo index with line-numbered context packs, compact n8n workflows, trimmed logs and session handoffs."
+2026-12-17T14:36:12Z,nl6,1.0.0,"Daniel Sanchez, Tolga Birdal, Stefanos Zafeiriou, Simone Foti, Massimiliano Esposito",MIT,97860,TheNL6: the Non-Linear Six PDE benchmark (arXiv:2612.19029)
+2026-12-17T14:36:52Z,se-adapter-sssom,0.1.0,Denise Case,MIT,27722,SSSOM adapter for Structural Explainability MapSpec: inspects native SSSOM mapping sets with sssom-py and exposes them as MapSpec mapping views.
+2026-12-17T14:37:08Z,pycmore,0.0.1,ssweber <57631333+ssweber@users.noreply.github.com>,MIT,37999,"Readers and writers for AutomationDirect C-more HMI import/export files: tag database, Event Manager, messages and Language Edit."
+2026-12-17T14:37:42Z,swarmauri_guard_operation,0.1.0,Jacob Stewart,Apache-2.0,18721,Select guardrails by exact operation name and deny unconfigured operations.
+2026-12-17T14:37:44Z,safesky-network,0.3.1,SafeSky SRL,Apache-2.0,82973,Client for the SafeSky Network API: send positions and receive the traffic around them over UDP or HTTPS.
+2026-12-17T14:40:46Z,swarmauri_guard_pipeline,0.1.0,Jacob Stewart,Apache-2.0,18918,Apply pipeline policies to matching contexts.
+2026-12-17T14:42:03Z,clips-gui,0.1.0,,MIT,75527,A native desktop GUI front end for the CLIPS expert system engine
+2026-12-17T14:42:39Z,wayslate,0.11.0,Agustín Arce Martínez <arcemartinez.agustin@gmail.com>,Proprietary - All Rights Reserved (Apache-2.0 planned at public release; see NOTICE.md),1457863,"Your knowledge, rules, and learning system for any AI, any storage, and anyone."
+2026-12-17T14:42:40Z,pddl-gui,0.1.0,,GPL-3.0-or-later,74544,A desktop GUI for editing PDDL files and running the FF / Metric-FF planners
+2026-12-17T14:43:56Z,swarmauri_guard_tool,0.1.0,Jacob Stewart,Apache-2.0,18767,Apply tool policies to matching contexts.
+2026-12-17T14:44:24Z,wand-sdk,0.4.0,wandtools.com contributors,MIT,12793,"wandtools.com text pipeline primitives for Python — same block IDs, manifest and AES-GCM token format as the JS wand-sdk"
+2026-12-17T14:44:26Z,flexport,26.12.1,"""MPA Solutions soc. coop."" <info@mpasol.it>, Enogis srl <info@enogis.it>, Arwa <a.regolini@arwa.it>",GPL-3.0-only,512222,"Configurable data export for Django: Excel, CSV, PDF, HTML and geographic files from stored exports."
+2026-12-17T14:45:16Z,datrelo,0.1.1,DustinPT,MIT,166683,个人数据备份与恢复管理工具
+2026-12-17T14:45:39Z,visonx,0.1.0a1,VisonX Inc,MIT,104098,"Official asynchronous Python SDK for VisonX Bots, Gateway, Components API V1, Application Commands, Webhooks, and OAuth 2.0 / OpenID Connect."
+2026-12-17T14:46:38Z,swarmauri_guard_workflow,0.1.0,Jacob Stewart,Apache-2.0,18894,Apply workflow policies to matching contexts.
+2026-12-17T14:49:22Z,swiss-coordinate-transform,1.0.0,Jonas Meyer,MIT AND LicenseRef-swisstopo-OGD,5748867,"Swiss geodetic coordinate and height transformations (LV03/LV95/CHTRF95 & LN02/LHN95/Ellipsoidal), reproducing swisstopo REFRAME"
+2026-12-17T14:50:12Z,swarmauri_guardrail_any,0.1.0,Jacob Stewart,Apache-2.0,18643,Allow the first approving alternative.
+2026-12-17T14:53:11Z,chartingcom,0.4.1,Vadim Mishanin,Apache-2.0,101525,"Official Python SDK of the Charting APIs: algorithmic trading on crypto exchanges and forex/CFD brokers, order execution, and real-time and historical market data"
+2026-12-17T14:53:33Z,pipecat-ema,0.1.0,Erdem Tuna,Apache-2.0,36798,"EMA Lightning Turkish text-to-speech for Pipecat voice agents: a local, streaming TTS service for CPU and GPU."
+2026-12-17T14:55:42Z,pt-snn,0.2.1,Khanh Nguyen Quoc,Apache-2.0,27761,"Experimental research code: PT-Spike, spiking-style neuron blocks for PyTorch with a learnable per-neuron threshold"
+2026-12-17T14:55:49Z,ego-tui,0.49.0,,MIT,2011681,"A terminal workshop for looking into your own files, data, domains, network and security"
+2026-12-17T14:56:05Z,pyslang-netlist,0.14.0,James Hanlon,MIT,11868473,Python bindings for analysing the source-level static connectivity of a SystemVerilog design
+2026-12-17T14:57:54Z,siftflo,0.3.0,Scott Friedman,Apache-2.0,922682,"SIFT's flow canvas for Dash: cards, glyphs, and the edges between their ports, on React Flow."
+2026-12-17T14:58:00Z,saudi-ai-statistics,1.1.2,SaudiWe <info@saudiwe.com>,CC BY 4.0,15515,Saudi Arabia AI Statistics 2026 — open dataset of official Saudi AI indicators (CC BY 4.0)
+2026-12-17T15:00:52Z,tdekit,1.0.0,Changrui Wang <wangchr1617@gmail.com>,MIT,149382,Atomistic recoil simulation and NEP dataset tools
+2026-12-17T15:00:57Z,mlip-tune,0.7.0,Changrui Wang <wangchr1617@gmail.com>,MIT,314100,Fine-tuning workflows for machine-learned interatomic potentials
+2026-12-17T15:01:09Z,ms-web-research-mcp,1.0.0,zzwwrrr,MIT,21990,"MCP server for universal web research: Bing/360 web search, arXiv papers, GitHub code search, page text extraction. No API keys required."
+2026-12-17T15:01:14Z,zeiban-tariff-eu,0.8.0,,Apache-2.0,1277389,Tariff pack (8- and 10-digit codes) for zeiban
+2026-12-17T15:01:28Z,zeiban-tariff-us,0.8.0,,Apache-2.0,2583343,Tariff pack (8- and 10-digit codes) for zeiban
+2026-12-17T15:04:53Z,receipt-toolkit,0.1.0,Jimmy,MIT,28335,"Calculate and verify receipts from the command line: items, discount, tax, tip, total and change. Pure Python, zero dependencies, optional MCP server."
+2026-12-17T15:04:58Z,livephoto-toolkit,0.1.0,Jimmy,MIT,24605,"Inspect Apple Live Photo packages (.pvt.zip/.livp), still+video pairs, and Android Motion Photos locally. Pure stdlib, no uploads."
+2026-12-17T15:05:56Z,amafloat,0.1.0,,Apache-2.0,22685199,"Local LLM chat, serving and lossless weight compression"
+2026-12-17T15:07:00Z,navadeep,0.1.0,Navadeep,,3765,A simple automatic Python calculator framework
+2026-12-17T15:07:48Z,spikeguard,0.1.0,Ewerton Vasconcelos Lopes,MIT,1391921,"Fast streaming smoothing, sliding RMS and spike detection for sensor data, written in Rust"
+2026-12-17T15:10:06Z,lumen-webview,0.16.1,,Apache-2.0,5945,Experimental Lumen WebView SDK
+2026-12-17T15:12:17Z,devcompanion-client,1.0.1,Danny Zhou,MIT,31017,"Lightweight CLI client for DevCompanion: local secret scrubbing, hang detection and remote experiment control."
+2026-12-17T15:12:40Z,memopsy,0.1.0,,Apache-2.0,81451,Offline audit and hygiene for LLM long-term memory stores. fsck for your companion bot's brain.
+2026-12-17T15:12:45Z,clawd-pet,0.2.0,,MIT,206545,Official Clawd mascot as a terminal Tamagotchi pet
+2026-12-17T15:12:50Z,radarsunburst,0.1.0,Muyao Shen,MIT,93110,"Align radar profiles with the sectors of a counted hierarchy, with Matplotlib and optional Plotly output."
+2026-12-17T15:13:25Z,certbot-dns-hodi,1.0.0,Hodi <support@hodi.host>,MIT,17345,Hodi DNS Authenticator plugin for Certbot
+2026-12-17T15:13:26Z,shirina-hello,0.1.0,Shirina,MIT,2696,A tiny example package
+2026-12-17T15:15:24Z,qgisprocess,0.1.0,,GPL-3.0-or-later,69441,Discover and run QGIS Processing algorithms from Python
+2026-12-17T15:16:21Z,yozuv,0.1.0,Umrzoq Primqulov,MIT,26873,"Uzbek text in Cyrillic, the 1995 Latin alphabet and the 2027 alphabet (Ö Ğ Ş Ç): conversion, search keys, sorting and checks"

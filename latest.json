@@ -1,27 +1,20 @@
 {
   "list": {
-    "count": 59,
-    "from": "2026-12-17T13:18:46.370484Z",
-    "path": "data/new-packages-2026-12-17T14-18-49-072408Z.csv",
-    "to": "2026-12-17T14:18:49.072408Z"
+    "count": 70,
+    "from": "2026-12-17T14:18:49.072408Z",
+    "path": "data/new-packages-2026-12-17T15-18-47-60759Z.csv",
+    "to": "2026-12-17T15:18:47.60759Z"
   },
   "pending": [
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-17T13:10:50Z",
       "package": "penflow3d-gym",
       "since": "2026-12-17T12:22:52.263974Z",
       "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-17T10:40:23Z",
-      "package": "rust-screen-stream",
-      "since": "2026-12-17T10:21:46.834152Z",
-      "version": "0.1.0"
     }
   ],
-  "serial": 45276017,
+  "serial": 45279185,
   "source_truncated": false,
-  "window": "2026-12-17T14:18:49.072408Z"
+  "window": "2026-12-17T15:18:47.60759Z"
 }
