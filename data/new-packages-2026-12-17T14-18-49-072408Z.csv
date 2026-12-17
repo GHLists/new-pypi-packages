@@ -1,0 +1,60 @@
+created_at,package,version,author,license,size,summary
+2026-12-17T12:37:24Z,kmipkit-agility,1.0.0,The KMIPKit contributors,Apache-2.0,21883309,"Crypto-agility for KMIPKit: policies kept outside the program, applied to every KMIP request, and keys made by recipe (the KMIPKit crypto-agility C library through ctypes)."
+2026-12-17T13:19:26Z,swarmauri_client_webdriver,0.1.0,Jacob Stewart,Apache-2.0,18506,Control WebDriver Classic sessions over HTTP.
+2026-12-17T13:19:28Z,devlens-analyzer,0.1.0,João Alves,MIT,172616,"Static engineering analysis for code repositories: structure, technologies, architecture, duplication, dependencies and a technical report."
+2026-12-17T13:19:42Z,formula-to-mass,0.1.0,Matthew Doll,MIT,98012,Molecular mass and percentage composition from a chemical formula
+2026-12-17T13:21:44Z,tribulnation-node,0.2.0,Marcel Claramunt Bassegoda <marcel@marcelc.uk>,MIT,145736,"Run the Tribulnation engine on your own machine, reachable only over your tailnet"
+2026-12-17T13:21:50Z,fastaptamer,0.1.0.dev0,,GPL-3.0-only,89357,"Sequence analysis for combinatorial selections (SELEX): count, cluster, enrich and search."
+2026-12-17T13:22:24Z,swarmauri_client_webdriver_bidi,0.1.0,Jacob Stewart,Apache-2.0,18285,Run WebDriver BiDi commands and subscribe to browsing events.
+2026-12-17T13:24:50Z,django-ilangs,0.1.0,,MIT,25436,Template-first internationalization for Django MVT projects without {% trans %} boilerplate.
+2026-12-17T13:24:59Z,swarmauri_client_webmcp,0.1.0,Jacob Stewart,Apache-2.0,20502,Discover document tools and invoke retained WebMCP handles.
+2026-12-17T13:26:07Z,memweave-ai,0.12.0,Zelos02,Apache-2.0,897667,Local-first memory for coding agent decisions and long conversations with source provenance on SQLite or PostgreSQL 16
+2026-12-17T13:27:09Z,smolscribe,0.1.0,,MIT,259458,Tiny TUI transcriber that writes templated notes from speech.
+2026-12-17T13:27:50Z,swarmauri_crypto_openssl,0.1.0,Jacob Stewart,Apache-2.0,34604,OpenSSL EVP authenticated encryption and key wrapping
+2026-12-17T13:28:11Z,pytekt,0.2.1,Aksel Aghajanyan,Apache-2.0,2971775,"Open-source AI library for researchers and data scientists (physics, universe, ML, RAG, vision)"
+2026-12-17T13:29:08Z,taixuan-math,0.1.0,ZONGYUAN-ROOT <zongyuangen@atomgit.com>,Apache-2.0,30254,华夏数理内核·太玄算子库：太玄经三方九州二十七部八十一首拓扑、洛书九宫幻方、干支纪年、九宫飞星、皇极经世元会运世换算、算子登记校验
+2026-12-17T13:30:41Z,swarmauri_decisionprovider_composite,0.1.0,Jacob Stewart,Apache-2.0,19903,Consult decision providers in priority order until one proposes an action.
+2026-12-17T13:31:03Z,factors16-scorer,19.0.3,Nuvix Labs Limited <support@factors16.com>,MIT,21600,"Zero-dependency MIT 16-factor (IPIP-16PF) psychometric scoring engine, Duo profile codec, 6-scale normal converter, and Observed CTT SEM vs. Kelley True-Score Regression toolkit for factors16.com."
+2026-12-17T13:31:28Z,test-neewer-studio,0.1.2,NEEWER Studio Protocol MCP,MIT,158324,"NEEWER Studio (0x78) BLE protocol MCP server: protocol knowledge, frame builder, response parser and local stdio lamp control."
+2026-12-17T13:33:36Z,swarmauri_decisionprovider_llm,0.1.0,Jacob Stewart,Apache-2.0,20555,Resolve structured task decisions from an asynchronous model completion.
+2026-12-17T13:37:04Z,qingpingdiao,1.1.0,QingPingDiao Contributors,MIT,7857220,清平调 (QingPingDiao) — 面向嘉立创EDA专业版的 AI 电路仿真、根因定位与参数/拓扑自动调优 Agent
+2026-12-17T13:39:29Z,conquest-tools,0.99.0,Augustin Lu,MIT AND LGPL-2.1-or-later,2807283,"ASE calculator, graphical user interface and viewers for CONQUEST"
+2026-12-17T13:39:55Z,wonkka,1.1.0,,MIT,99780,The official Python SDK for the Wonkka API.
+2026-12-17T13:42:39Z,pycode-terminal-agent,0.4.0b16,Simon Kamau,MIT,581213,A Claude Code-style terminal coding agent for any OpenAI-compatible API or local model
+2026-12-17T13:43:04Z,ortdoctor,0.1.0,Prawal Pokharel,MIT,176024,Explains why ONNX Runtime fell back to the CPU and prints the fix.
+2026-12-17T13:43:25Z,vuff,0.1.0,,Apache-2.0 AND MIT,81602040,"SystemVerilog formatter, linter and language server"
+2026-12-17T13:46:32Z,hmcperf,0.0.1,Federico Vagnini <vagnini@it.ibm.com>,Apache-2.0,77798,Collect performance data from IBM Power HMCs into Excel reports and SQLite databases.
+2026-12-17T13:48:24Z,rank-confidence-sequences,0.1.0,"Hamed Khosravi, Xiaoming Huo",MIT,73869,"Rank confidence sequences: anytime-valid rank sets, top-k sets and tiers for leaderboards"
+2026-12-17T13:49:16Z,seime,0.2.0,Your Name <you@example.com>,MIT,64008,Terminal app (Textual) for staff lists and meeting attendance extracted from SEI/SIGRH PDF files
+2026-12-17T13:52:58Z,pdfview,0.4.1,Bartolomeo Stellato,MIT,187738,"PDF viewer for terminals that show kitty-graphics images, made for Herdr panes"
+2026-12-17T13:53:10Z,detekpay,0.1.1,,,10334,
+2026-12-17T13:54:03Z,smb-rs,0.14.0,,,3906372,Synchronous and asyncio clients for SMB 2 and 3 shares
+2026-12-17T13:56:26Z,s3d-lossless,1.0.0b4,,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",66410,Bit-exact lossless compression for 3D scientific numerical arrays
+2026-12-17T13:56:42Z,WordOrderAnalyzer,1.0.0,Faishal Danni <faishaldanni24@gmail.com>,MIT,9664,A python package containing a module for word order analysis.
+2026-12-17T13:57:29Z,agmind,0.8.0,,MIT,505831,一个零依赖的命令行编程智能体骨架，用于理解 Agent Loop / 工具 / 上下文 / 权限
+2026-12-17T13:57:53Z,tsema,1.0.1,Andrea Capitanelli <andrea.cap.dev@icloud.com>,GPL-3.0-only,835135,Regular time series and equation-based econometric analysis
+2026-12-17T13:58:07Z,figview,0.1.0,,MIT,110836,"Browse a folder of figures named the BIDS way (sub-*/ses-*), by keyboard, in the browser"
+2026-12-17T14:00:34Z,identifai-sdk,0.0.1,IdentifAI Labs S.p.A.,Apache-2.0,61247,"Python client of the identifAI API: detect AI-generated images, videos and audio"
+2026-12-17T14:00:48Z,swarmauri_decisionprovider_rule,0.1.0,Jacob Stewart,Apache-2.0,19902,Select task transitions with ordered rules and deterministic fallback.
+2026-12-17T14:02:49Z,MomentRT-Studio,0.2.0,Martin Poinsinet de Sivry-Houle <martin.poinsinet.de.sivry@gmail.com>,MIT,275502,Local browser workspace for light transport simulations with MomentRT
+2026-12-17T14:03:58Z,arphonex,0.2.0,,"MIT License Copyright (c) 2026 ArPhonex Contributors Permission is hereby granted, free of charge,…",15314,"Lightweight, deterministic, O(n) Arabic phonetic encoding algorithm for database indexing and fuzzy search."
+2026-12-17T14:04:08Z,swarmauri_divergence_bregman,0.1.0,Jacob Stewart,Apache-2.0,18679,Inject a differentiable strictly convex potential and its matching gradient on finite vectors.
+2026-12-17T14:04:20Z,usir,0.1.0,Marta Błahuta,MIT,115941,"Turn several noisy wave readings into one distance, with an honest limit on the noise it can survive."
+2026-12-17T14:05:29Z,trustglyph,0.1.0,TrustGlyph,MIT,3077,TrustGlyph Protocol Python SDK
+2026-12-17T14:06:49Z,json-flex-config,1.0.0,LeBenco,MIT,38873,A user-friendly JSON configuration manager with flexible rules validation and read/write access.
+2026-12-17T14:07:04Z,swarmauri_divergence_itakura_saito,0.1.0,Jacob Stewart,Apache-2.0,19107,Compare strictly positive finite power spectra using scale invariant directed costs.
+2026-12-17T14:07:53Z,data-platform-logging-structured,0.0.0,,,696,
+2026-12-17T14:08:08Z,testimonia-tools,1.0.0,,MIT,32707,"Six standalone Python tools to create and check public metadata manifests, aggregates, progress series and source registers for Testimonia."
+2026-12-17T14:09:08Z,nec81,2.2.0,Mike Markowski <mike.ab3ap@gmail.com>,MIT,260626,Python and NumPy implementation of NEC-81 (NEC-2)
+2026-12-17T14:09:52Z,swarmauri_divergence_kl,0.1.0,Jacob Stewart,Apache-2.0,18469,Measure information loss in nats with infinity for missing reference support.
+2026-12-17T14:12:20Z,odoo-addon-account-statement-line-clearing-date,18.0.1.0.0.2,"ForgeFlow, Odoo Community Association (OCA)",AGPL-3,29253,Order bank statements by a line's clearing date.
+2026-12-17T14:12:44Z,proxy-monster,0.1.0,"""proxy.monster"" <contact@proxy.monster>",MIT,31162,"Official Python client for the proxy.monster API: residential, ISP, datacenter and IPv6 proxies, with ready proxy URLs for requests, httpx and aiohttp."
+2026-12-17T14:13:11Z,swarmauri_divergence_pearson_chi_squared,0.1.0,Jacob Stewart,Apache-2.0,19100,Compare probability vectors relative to the second operand with infinity for missing support.
+2026-12-17T14:13:46Z,huitu-mcp,0.1.0,kumagallium,MIT,172966,Unofficial MCP server that draws materials-science figures with huitu and shows them in MCP Apps hosts.
+2026-12-17T14:13:54Z,svc-acme,0.0.0,,Proprietary,613,"Placeholder: reserved name, the real package is internal (installed from git)."
+2026-12-17T14:14:51Z,qrng-ojanvu,0.1.0,Ojanvu Quantum Labs <contact@ojanvu.com>,Apache-2.0,28523,"Fast, NIST SP 800-90A/90B/90C & SP 800-22 compliant Quantum Random Number Generator SDK for Python secrets, random, and NumPy BitGenerator powered by Ojanvu Planck 2."
+2026-12-17T14:15:03Z,misp-wrapper,1.0.0,Cato K. Myhre,Apache-2.0,91575,Python SDK and CLI for the MISP 3.0 Automation API
+2026-12-17T14:15:53Z,percival-eval,0.6.0,,Proprietary,84399,"Percival SDK: record agent runs, flag failures and track cost"
+2026-12-17T14:16:23Z,swarmauri_divergence_renyi,0.1.0,Jacob Stewart,Apache-2.0,19293,Measure information loss in nats for positive finite orders including the KL limit at one.
+2026-12-17T14:17:52Z,arc56-generated-premk-c0d7abeb,1.1.2026121714,Premkumar1845,,5956,Generated ARC-56 Algorand smart-contract clients for Premkumar1845/Zero-Knowledge-Proof-Privacy-Compilance-System.
+2026-12-17T14:18:16Z,agent-capability-scanner,0.1.0,Akshay Swaminathan,MIT,950754,Map what an AI agent can actually do when it reads something malicious.

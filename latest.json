@@ -1,41 +1,27 @@
 {
   "list": {
-    "count": 49,
-    "from": "2026-12-17T12:22:52.263974Z",
-    "path": "data/new-packages-2026-12-17T13-18-46-370484Z.csv",
-    "to": "2026-12-17T13:18:46.370484Z"
+    "count": 59,
+    "from": "2026-12-17T13:18:46.370484Z",
+    "path": "data/new-packages-2026-12-17T14-18-49-072408Z.csv",
+    "to": "2026-12-17T14:18:49.072408Z"
   },
   "pending": [
     {
-      "attempts": 1,
-      "created_at": "2026-12-17T12:37:24Z",
-      "package": "kmipkit-agility",
-      "since": "2026-12-17T12:22:52.263974Z",
-      "version": null
-    },
-    {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-17T13:10:50Z",
       "package": "penflow3d-gym",
       "since": "2026-12-17T12:22:52.263974Z",
       "version": null
     },
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-17T10:40:23Z",
       "package": "rust-screen-stream",
       "since": "2026-12-17T10:21:46.834152Z",
       "version": "0.1.0"
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-17T09:46:31Z",
-      "package": "whoows4",
-      "since": "2026-12-17T09:21:19.132096Z",
-      "version": null
     }
   ],
-  "serial": 45272962,
+  "serial": 45276017,
   "source_truncated": false,
-  "window": "2026-12-17T13:18:46.370484Z"
+  "window": "2026-12-17T14:18:49.072408Z"
 }
