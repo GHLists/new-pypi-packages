@@ -1,0 +1,24 @@
+created_at,package,version,author,license,size,summary
+2026-12-18T05:21:22Z,benchtab,0.0.1,,MIT,11748,"A self-filling results table for benchmark runs: wrap any command, get one comparable table."
+2026-12-18T05:29:11Z,jyotish-info,1.0.0,,MIT,7694,Official Python SDK for the Jyotish Info API 1.5
+2026-12-18T05:30:18Z,rapidapi-fallback-mcp,0.2.1,Open Data Benchmarks <tools@open-data-benchmarks.org>,MIT,26013,"Zero-dependency MCP server & CLI to diagnose RapidAPI 429 monthly quota lockouts, 502/504 gateway timeouts & x-ratelimit headroom, and emit automatic fallback wrappers."
+2026-12-18T05:30:25Z,instagram-endpoint-probe,0.1.0,Open Data Benchmarks <datasets@open-data-benchmarks.org>,MIT,21832,"Zero-dependency MCP server & CLI to probe Instagram API/GraphQL endpoints, parse reels/posts/profiles, diagnose 401/429/OAuthException errors & compare USD cost."
+2026-12-18T05:30:33Z,serpapi-cost-auditor-cli,0.1.0,Open Data Benchmarks <datasets@open-data-benchmarks.org>,MIT,18677,"Zero-dependency MCP server & CLI to audit SerpApi monthly USD pricing, detect 429 quota lockouts, map 12+ SERP engines & generate Python/Node/cURL migration code."
+2026-12-18T05:30:41Z,tiktok-rate-limit-tester,0.1.0,Open Data Benchmarks <datasets@open-data-benchmarks.org>,MIT,20006,"Zero-dependency MCP server & CLI to parse TikTok video Snowflake timestamps, diagnose 429/10202/2483/X-Bogus errors, inspect rate-limit headers & compare USD API cost."
+2026-12-18T05:33:35Z,sentriqon,0.1.1,Sandip Mandal,AGPL-3.0-only,2731029,Sentriqon — Universal Security Intelligence & Testing Platform
+2026-12-18T05:34:31Z,dotport,0.1.0,,MIT,60807,"Discover, manage, back up, and move developer settings"
+2026-12-18T05:38:19Z,nonebot-adapter-newtspeak,0.1.0,BalconyJH,MIT,234199,NoneBot 2 adapter for the NewtSpeak Bot API
+2026-12-18T05:38:45Z,eactkit,0.1.0,Samudra Neel Sarkar,MIT,54329,"Convert UTF-8 text into Casio calculator notes (.g1e/.g2e/.g3e, .cat, .g1m, .eam), offline."
+2026-12-18T05:39:30Z,quantkya-sdk,0.0.0,,,4798,
+2026-12-18T05:39:55Z,mpyprof,0.1.3,,,13724,ArduProf framework for MicroPython
+2026-12-18T05:49:50Z,pyintentkit,0.6.2,Li (lgy1027),MIT,2613215,"Portable, pluggable intent recognition framework for agents: contract + intent-definition format + evaluation loop, zero-dependency core"
+2026-12-18T05:55:00Z,token-cost-meter,0.1.0,LpCodes,MIT,10363,"A lightweight, zero-dependency Python utility to calculate real-time LLM token costs."
+2026-12-18T05:55:45Z,wnirs,0.2.0,Ali Rahimpour Jounghani,MIT,387146,"Dense-sampling wearable fNIRS: I/O, QC, preprocessing, reliability, and on-device learning"
+2026-12-18T05:56:43Z,text2shacl,2.0.0,David Chaves Fraga,Apache-2.0,2376216,Ontology-guided translation of natural-language data requirements into SHACL shapes
+2026-12-18T06:01:16Z,esm-embedding,0.1.0,shuuul,MIT,81151,Native PyTorch protein sequence embeddings for ESM-2 and ESM-C
+2026-12-18T06:02:19Z,agent-net-guard,0.2.0,,MIT,181631,"macOS network guard for Claude Code and Codex CLI: let claude and codex reach the internet only through Clash, pause them when the network is not compliant, and an optional pf killswitch for the whol…"
+2026-12-18T06:03:19Z,helmopc,0.8.0,helmopc contributors,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",6288954,"HelmOPC (formerly loadn): the AI workforce platform for one-person companies — self-hosted Claude Code-compatible coding-agent engine (stream-json CLI, pluggable providers, tools, MCP, subagents) + m…"
+2026-12-18T06:07:17Z,precisionwear,0.3.1,Ali Rahimpour Jounghani,MIT,798111,"Dense-sampled multimodal longitudinal analysis of wearable data: wristband, EMA, fNIRS and EEG"
+2026-12-18T06:13:50Z,runguard-train,0.2.0,Archana Suresh Patil,Apache-2.0,386880,"Detect, diagnose and recover failing PyTorch / DeepSpeed training runs, with an auditable recovery report"
+2026-12-18T06:15:11Z,growingupvideoai,0.1.0,Growing Up Video AI <ethancarterbusy5@gmail.com>,MIT,18960,Build a growing-up photo timeline as a self-contained HTML page.
+2026-12-18T06:15:33Z,video-dithering-tool,1.1.0,Michail Semoglou,MIT,37994,A command-line tool that applies six dithering algorithms to video files frame by frame

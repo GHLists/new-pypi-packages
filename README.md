@@ -8,38 +8,34 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 05:22 UTC
+## Latest list — 2026-12-18 06:18 UTC
 
-New packages created between 2026-12-18 04:18 UTC and 2026-12-18 05:22 UTC.
+New packages created between 2026-12-18 05:22 UTC and 2026-12-18 06:18 UTC.
 
-[Full CSV](data/new-packages-2026-12-18T05-22-11-006938Z.csv)
+[Full CSV](data/new-packages-2026-12-18T06-18-48-88789Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-12-18 04:20:29 | [torchtcad](https://pypi.org/project/torchtcad/) | 0.4.0 | Hyoseok Park | 4.8 MB | CUDA semiconductor device simulation in 1D, 2D and 3D with DC and AC transport,… |
-| 2026-12-18 04:23:07 | [splgtcad](https://pypi.org/project/splgtcad/) | 0.4.0 | Hyoseok Park | 1.3 MB | Structure-preserving learned coarse-grid operators for silicon GAA device simul… |
-| 2026-12-18 04:28:02 | [q-local](https://pypi.org/project/q-local/) | 0.1.0 | Aditya Bhoite | 3.6 MB | Q: a terminal assistant that chats with local LLMs through Ollama, all on your… |
-| 2026-12-18 04:31:52 | [aegis-bv](https://pypi.org/project/aegis-bv/) | 0.5.9 | ZeroxLeVrai | 961.1 kB | Lean 4-certified bitvector & LLVM IR superoptimizer — discovery from scratch, p… |
-| 2026-12-18 04:32:34 | [leakagelab](https://pypi.org/project/leakagelab/) | 0.4.0 |  | 94.2 kB | An experimental framework and Python API for auditing data leakage, evaluation… |
-| 2026-12-18 04:34:02 | [lammps2gmx](https://pypi.org/project/lammps2gmx/) | 0.1.0 | Arun Srikanth Sridhar | 97.4 kB | Validated conversion of LAMMPS force-field data to GROMACS topologies and coord… |
-| 2026-12-18 04:40:40 | [hschunk](https://pypi.org/project/hschunk/) | 0.1.1 | harshasuraweera <hi@harshasur… | 66.9 kB | Universal document and text chunking library for RAG, agents, and semantic sear… |
-| 2026-12-18 04:40:46 | [rustlift-django](https://pypi.org/project/rustlift-django/) | 0.1.2 |  | 6.1 kB | Optional Django integration for RustLift. |
-| 2026-12-18 04:44:02 | [browze-rs](https://pypi.org/project/browze-rs/) | 0.1.0 |  | 24.6 MB | Async Python bindings for browze: hosted browser sessions (Steel, Browserbase,… |
-| 2026-12-18 04:48:24 | [rustlift-drf](https://pypi.org/project/rustlift-drf/) | 0.1.2 |  | 4.5 kB | Optional Django REST Framework integration for RustLift. |
-| 2026-12-18 04:52:16 | [dylogger](https://pypi.org/project/dylogger/) | 0.1.1 | mediax1 <fai3001091@gmail.com> | 8.0 kB | Rich-based colored logger with dynamic labels |
-| 2026-12-18 04:53:22 | [neo-axion-15](https://pypi.org/project/neo-axion-15/) | 0.1.0 | Northeasterly One | 8.1 kB | Neo Axion 15 — Türkçe metinden konuşma (TTS) · Northeasterly One |
-| 2026-12-18 04:53:24 | [neo-axion-14-plus](https://pypi.org/project/neo-axion-14-plus/) | 0.1.0 | Northeasterly One | 8.2 kB | Neo Axion 14 Plus — Türkçe metinden konuşma (TTS) · Northeasterly One |
-| 2026-12-18 04:53:26 | [neo-axion-nano](https://pypi.org/project/neo-axion-nano/) | 0.1.0 | Northeasterly One | 8.1 kB | Neo Axion Nano — CPU'da çalışan küçük Türkçe TTS · Northeasterly One |
-| 2026-12-18 04:53:28 | [neo-orion-tiny](https://pypi.org/project/neo-orion-tiny/) | 0.1.0 | Northeasterly One | 7.9 kB | Neo Orion Tiny — küçük Türkçe dil modeli · Northeasterly One |
-| 2026-12-18 04:55:24 | [iamtashanto-bd-geo-info](https://pypi.org/project/iamtashanto-bd-geo-info/) | 1.0.2 | TA Shanto | 2.0 MB | Offline Bangladesh geography, bilingual address search and postal lookup |
-| 2026-12-18 04:55:26 | [crawlora-pinedrama](https://pypi.org/project/crawlora-pinedrama/) | 0.1.0 | Crawlora | 46.1 kB | Python client for Crawlora's hosted PineDrama API. Access short-drama browsing,… |
-| 2026-12-18 04:57:21 | [crawlora-playstation](https://pypi.org/project/crawlora-playstation/) | 0.1.0 | Crawlora | 50.4 kB | Python client for Crawlora's hosted PlayStation API. Access PlayStation Store s… |
-| 2026-12-18 04:59:22 | [crawlora-limitless](https://pypi.org/project/crawlora-limitless/) | 0.1.0 | Crawlora | 72.4 kB | Python client for Crawlora's hosted Limitless TCG API. Access trading-card cata… |
-| 2026-12-18 04:59:52 | [network-lab-mcp](https://pypi.org/project/network-lab-mcp/) | 0.4.0 | Eitaro Uemura | 539.6 kB | An AI Network Engineer Workspace that gives MCP-capable AI clients structured l… |
-| 2026-12-18 05:01:20 | [crawlora-vk](https://pypi.org/project/crawlora-vk/) | 0.1.0 | Crawlora | 86.3 kB | Python client for Crawlora's hosted VK API. Access public groups, profiles, cli… |
-| 2026-12-18 05:13:58 | [toolreplay](https://pypi.org/project/toolreplay/) | 0.1.0 | Mario Ezeh | 20.2 kB | Record and replay LLM agent tool calls in pytest. Test agents offline with asse… |
-| 2026-12-18 05:15:05 | [supply-chain-lab](https://pypi.org/project/supply-chain-lab/) | 0.2.0 | zeldaim | 45.7 kB | Small supply-chain triage tools: Trivy image-age analysis and static pre-load m… |
-| 2026-12-18 05:15:33 | [payplen](https://pypi.org/project/payplen/) | 0.1.0 | PayPlen | 7.4 kB | Python client for PayPlen payment links, payment status and webhook signatures |
-| 2026-12-18 05:17:47 | [nanoinfer](https://pypi.org/project/nanoinfer/) | 0.1.0 | JoeyPatricio | 19.2 kB | Lightweight PyTorch inference engine for small language models on a single cons… |
-| 2026-12-18 05:21:01 | [banner-sql-mcp](https://pypi.org/project/banner-sql-mcp/) | 1.0.0 |  | 6.9 kB | Read-only SQLite MCP tool with a bundled simulated Banner dataset |
-| 2026-12-18 05:21:03 | [injester](https://pypi.org/project/injester/) | 1.0.0 | inJester contributors | 561.4 kB | Ingest anything: scrape, fetch and search online data into usable files. |
+| 2026-12-18 05:21:22 | [benchtab](https://pypi.org/project/benchtab/) | 0.0.1 |  | 11.7 kB | A self-filling results table for benchmark runs: wrap any command, get one comp… |
+| 2026-12-18 05:29:11 | [jyotish-info](https://pypi.org/project/jyotish-info/) | 1.0.0 |  | 7.7 kB | Official Python SDK for the Jyotish Info API 1.5 |
+| 2026-12-18 05:30:18 | [rapidapi-fallback-mcp](https://pypi.org/project/rapidapi-fallback-mcp/) | 0.2.1 | Open Data Benchmarks <tools@o… | 26.0 kB | Zero-dependency MCP server & CLI to diagnose RapidAPI 429 monthly quota lockout… |
+| 2026-12-18 05:30:25 | [instagram-endpoint-probe](https://pypi.org/project/instagram-endpoint-probe/) | 0.1.0 | Open Data Benchmarks <dataset… | 21.8 kB | Zero-dependency MCP server & CLI to probe Instagram API/GraphQL endpoints, pars… |
+| 2026-12-18 05:30:33 | [serpapi-cost-auditor-cli](https://pypi.org/project/serpapi-cost-auditor-cli/) | 0.1.0 | Open Data Benchmarks <dataset… | 18.7 kB | Zero-dependency MCP server & CLI to audit SerpApi monthly USD pricing, detect 4… |
+| 2026-12-18 05:30:41 | [tiktok-rate-limit-tester](https://pypi.org/project/tiktok-rate-limit-tester/) | 0.1.0 | Open Data Benchmarks <dataset… | 20.0 kB | Zero-dependency MCP server & CLI to parse TikTok video Snowflake timestamps, di… |
+| 2026-12-18 05:33:35 | [sentriqon](https://pypi.org/project/sentriqon/) | 0.1.1 | Sandip Mandal | 2.7 MB | Sentriqon — Universal Security Intelligence & Testing Platform |
+| 2026-12-18 05:34:31 | [dotport](https://pypi.org/project/dotport/) | 0.1.0 |  | 60.8 kB | Discover, manage, back up, and move developer settings |
+| 2026-12-18 05:38:19 | [nonebot-adapter-newtspeak](https://pypi.org/project/nonebot-adapter-newtspeak/) | 0.1.0 | BalconyJH | 234.2 kB | NoneBot 2 adapter for the NewtSpeak Bot API |
+| 2026-12-18 05:38:45 | [eactkit](https://pypi.org/project/eactkit/) | 0.1.0 | Samudra Neel Sarkar | 54.3 kB | Convert UTF-8 text into Casio calculator notes (.g1e/.g2e/.g3e, .cat, .g1m, .ea… |
+| 2026-12-18 05:39:30 | [quantkya-sdk](https://pypi.org/project/quantkya-sdk/) | 0.0.0 |  | 4.8 kB |  |
+| 2026-12-18 05:39:55 | [mpyprof](https://pypi.org/project/mpyprof/) | 0.1.3 |  | 13.7 kB | ArduProf framework for MicroPython |
+| 2026-12-18 05:49:50 | [pyintentkit](https://pypi.org/project/pyintentkit/) | 0.6.2 | Li (lgy1027) | 2.6 MB | Portable, pluggable intent recognition framework for agents: contract + intent-… |
+| 2026-12-18 05:55:00 | [token-cost-meter](https://pypi.org/project/token-cost-meter/) | 0.1.0 | LpCodes | 10.4 kB | A lightweight, zero-dependency Python utility to calculate real-time LLM token… |
+| 2026-12-18 05:55:45 | [wnirs](https://pypi.org/project/wnirs/) | 0.2.0 | Ali Rahimpour Jounghani | 387.1 kB | Dense-sampling wearable fNIRS: I/O, QC, preprocessing, reliability, and on-devi… |
+| 2026-12-18 05:56:43 | [text2shacl](https://pypi.org/project/text2shacl/) | 2.0.0 | David Chaves Fraga | 2.4 MB | Ontology-guided translation of natural-language data requirements into SHACL sh… |
+| 2026-12-18 06:01:16 | [esm-embedding](https://pypi.org/project/esm-embedding/) | 0.1.0 | shuuul | 81.2 kB | Native PyTorch protein sequence embeddings for ESM-2 and ESM-C |
+| 2026-12-18 06:02:19 | [agent-net-guard](https://pypi.org/project/agent-net-guard/) | 0.2.0 |  | 181.6 kB | macOS network guard for Claude Code and Codex CLI: let claude and codex reach t… |
+| 2026-12-18 06:03:19 | [helmopc](https://pypi.org/project/helmopc/) | 0.8.0 | helmopc contributors | 6.3 MB | HelmOPC (formerly loadn): the AI workforce platform for one-person companies —… |
+| 2026-12-18 06:07:17 | [precisionwear](https://pypi.org/project/precisionwear/) | 0.3.1 | Ali Rahimpour Jounghani | 798.1 kB | Dense-sampled multimodal longitudinal analysis of wearable data: wristband, EMA… |
+| 2026-12-18 06:13:50 | [runguard-train](https://pypi.org/project/runguard-train/) | 0.2.0 | Archana Suresh Patil | 386.9 kB | Detect, diagnose and recover failing PyTorch / DeepSpeed training runs, with an… |
+| 2026-12-18 06:15:11 | [growingupvideoai](https://pypi.org/project/growingupvideoai/) | 0.1.0 | Growing Up Video AI <ethancar… | 19.0 kB | Build a growing-up photo timeline as a self-contained HTML page. |
+| 2026-12-18 06:15:33 | [video-dithering-tool](https://pypi.org/project/video-dithering-tool/) | 1.1.0 | Michail Semoglou | 38.0 kB | A command-line tool that applies six dithering algorithms to video files frame… |
