@@ -8,40 +8,40 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 22:18 UTC
+## Latest list — 2026-12-18 23:19 UTC
 
-New packages created between 2026-12-18 21:20 UTC and 2026-12-18 22:18 UTC.
+New packages created between 2026-12-18 22:18 UTC and 2026-12-18 23:19 UTC.
 
-[Full CSV](data/new-packages-2026-12-18T22-18-58-083004Z.csv)
+[Full CSV](data/new-packages-2026-12-18T23-19-11-915496Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-12-18 21:21:21 | [wavelet-voice](https://pypi.org/project/wavelet-voice/) | 0.1.0 |  | 27.3 kB | End to end modular voice agent framework |
-| 2026-12-18 21:22:29 | [conjure-sdk](https://pypi.org/project/conjure-sdk/) | 1.0.0 | majikscale | 14.2 kB | Client for the Conjure workflow API by majikscale |
-| 2026-12-18 21:22:51 | [langslice](https://pypi.org/project/langslice/) | 0.3.0 | Nash Baughman <nfbaughman@gma… | 3.1 MB | Agent-driven registration of histological brain sections to BrainGlobe atlases |
-| 2026-12-18 21:23:31 | [scut-cli](https://pypi.org/project/scut-cli/) | 0.8.0 | Konstantin Sidorov | 605.6 kB | A tool for researchers whose CV shouldn't read 'expert in sbatch flags.' |
-| 2026-12-18 21:25:42 | [edgerailmcp](https://pypi.org/project/edgerailmcp/) | 0.6.8 | Binul Nethaka | 19.8 kB | AgentPay / EdgeRail for Python — MCP stdio server and SDK. Sub-50ms USD pay, es… |
-| 2026-12-18 21:26:41 | [mathbridge-py](https://pypi.org/project/mathbridge-py/) | 0.1.0 |  | 8.5 MB | Translation between math notations: Nemeth braille, UEB, LaTeX, AsciiMath, Unic… |
-| 2026-12-18 21:27:21 | [ciada](https://pypi.org/project/ciada/) | 0.0.1 | Bill Sun | 11.9 kB | Forced aligner: word and sound timings for speech in many languages |
-| 2026-12-18 21:28:22 | [github-achievement-tracker](https://pypi.org/project/github-achievement-tracker/) | 0.1.0 | Farooq Azam | 14.4 kB | Check five public GitHub achievements and generate a local Markdown section. |
-| 2026-12-18 21:29:49 | [rampsend](https://pypi.org/project/rampsend/) | 0.1.0 |  | 263.8 kB | The official Python SDK for the Rampsend email API. |
-| 2026-12-18 21:31:00 | [grams-per-token](https://pypi.org/project/grams-per-token/) | 0.5.0 |  | 4.8 MB | Carbon per token for LLM calls: energy, grid intensity and uncertainty bands fo… |
-| 2026-12-18 21:33:38 | [fadobe](https://pypi.org/project/fadobe/) | 1.0.0 |  | 7.7 kB | FAdobe: Global Persian/Arabic Yeh converter (Ctrl+Shift+X) for Adobe Connect |
-| 2026-12-18 21:33:59 | [tokenlite](https://pypi.org/project/tokenlite/) | 0.1.1 |  | 20.4 kB | A free local helper for developers: trims logs and does small coding chores on… |
-| 2026-12-18 21:39:45 | [reduce-ai-costs](https://pypi.org/project/reduce-ai-costs/) | 1.3.0 | Cheaper Inference | 208.3 kB | Compare application token costs with Cheaper Inference. Requires Node.js 18.3+. |
-| 2026-12-18 21:41:25 | [ledgerllama](https://pypi.org/project/ledgerllama/) | 0.0.1 | Tommy Jiang | 6.2 kB | AI bookkeeping that reads your receipts, reconciles to the evidence, and flags… |
-| 2026-12-18 21:41:59 | [panel-mic](https://pypi.org/project/panel-mic/) | 3.1.1 | Maciej Kochanowski <maciej.ko… | 2.2 MB | Deciding whether MIC90, P95 and P99 lie within the dilution panel, from the cou… |
-| 2026-12-18 21:43:23 | [qasm3-qpu-bridge](https://pypi.org/project/qasm3-qpu-bridge/) | 0.2.0 |  | 465.5 kB | Unofficial CUDA-Q backend for IBM Quantum hardware: cudaq.set_target("ibm"). No… |
-| 2026-12-18 21:48:27 | [api-grimoire](https://pypi.org/project/api-grimoire/) | 0.2.3 |  | 178.8 kB | Checks that apps only call the API routes, bodies and parameters their own Open… |
-| 2026-12-18 21:49:07 | [holomem-vsa](https://pypi.org/project/holomem-vsa/) | 0.2.0 | Stefan Rohringer | 79.1 kB | Zero-GPU Semantic Hyperdimensional Memory (VSA/HDC) for AI Agents — 1.25 KB hol… |
-| 2026-12-18 21:50:13 | [khumly](https://pypi.org/project/khumly/) | 0.1.0 | Khumly <hello@khumly.com> | 39.9 kB | Official Python SDK for the Khumly Agent API: your Khumly AI agent inside any s… |
-| 2026-12-18 21:53:38 | [tatsh-rescue](https://pypi.org/project/tatsh-rescue/) | 0.0.1 | Andrew Udvare <audvare@gmail.… | 268.0 kB | Build, write, maintain, and test a signed Gentoo and systemd rescue drive with… |
-| 2026-12-18 22:01:12 | [superdex-learning](https://pypi.org/project/superdex-learning/) | 1.2.0 | SuperDex Team | 126.2 kB | PPO training of SuperDex Lab tasks on the C++ Collector |
-| 2026-12-18 22:01:36 | [radc](https://pypi.org/project/radc/) | 0.4.1 | Konstantinos Plomaritis | 736.1 kB | IBSI radiomics features and IBSI 2 image filters: a C library with a command-li… |
-| 2026-12-18 22:08:29 | [overhead](https://pypi.org/project/overhead/) | 0.2.0 | Akram Zaytar | 347.8 kB | Read Planetary Computer imagery at a place, at native resolution, for agents an… |
-| 2026-12-18 22:11:59 | [zenmap-prepare](https://pypi.org/project/zenmap-prepare/) | 0.0.0 | Zenmap Labs Inc. | 2.4 kB | Not released yet. This name is held for ZenMap Prepare, which gets map data rea… |
-| 2026-12-18 22:12:00 | [zenmap-prepare-desktop](https://pypi.org/project/zenmap-prepare-desktop/) | 0.0.0 | Zenmap Labs Inc. | 2.5 kB | Not released yet. This name is held for the ZenMap Prepare desktop app. |
-| 2026-12-18 22:12:01 | [zenmap-prepare-tools](https://pypi.org/project/zenmap-prepare-tools/) | 0.0.0 | Zenmap Labs Inc. | 2.5 kB | Not released yet. This name is held for the programs ZenMap Prepare uses to bui… |
-| 2026-12-18 22:14:00 | [pxr-usd-semantics](https://pypi.org/project/pxr-usd-semantics/) | 26.11 |  | 5.9 MB | Semantic labeling schemas used in OpenUSD |
-| 2026-12-18 22:15:12 | [kydanet](https://pypi.org/project/kydanet/) | 1.0.0b3 | Maximo AI Ltd <support@kydane… | 53.2 kB | Official Python SDK for Kydanet Platform: Linux computers and Maximo models for… |
-| 2026-12-18 22:17:17 | [fidelpay](https://pypi.org/project/fidelpay/) | 0.1.0a1 | Fidel Platforms | 111.4 kB | Official FidelPay server-side Python SDK |
+| 2026-12-18 22:24:05 | [pxr-usd-semantics-dev](https://pypi.org/project/pxr-usd-semantics-dev/) | 26.11 |  | 6.6 MB | C++ headers and CMake config for developing with pxr-usd-semantics |
+| 2026-12-18 22:27:42 | [optimly](https://pypi.org/project/optimly/) | 0.0.1 |  | 17.9 kB | Client for the public Optimly Brand Index |
+| 2026-12-18 22:29:40 | [selection-calculus](https://pypi.org/project/selection-calculus/) | 1.1.0 |  | 448.3 kB | SEL: a terse language where optimization is first class, on JAX |
+| 2026-12-18 22:29:59 | [blondie-mcp](https://pypi.org/project/blondie-mcp/) | 0.1.0 | EntropicEquanimity | 45.7 kB | Read-only MCP server that lets AI agents understand a Unity project from its YA… |
+| 2026-12-18 22:30:28 | [sellab](https://pypi.org/project/sellab/) | 0.1.0 |  | 118.1 kB | A REPL for sel where the matplotlib figures show up with minimal effort |
+| 2026-12-18 22:30:43 | [sel2rtl](https://pypi.org/project/sel2rtl/) | 0.1.0 |  | 88.4 kB | Compile SEL programs to fixed-point Verilog: float-shadowed registers, z3 no-ov… |
+| 2026-12-18 22:32:13 | [podsu](https://pypi.org/project/podsu/) | 0.0.1 |  | 1.6 kB | Podsu: deployment tool for applications and data stacks. Under development. |
+| 2026-12-18 22:33:23 | [podsu-cli](https://pypi.org/project/podsu-cli/) | 0.0.1 |  | 1.7 kB | Command-line interface for Podsu, a deployment tool for applications and data s… |
+| 2026-12-18 22:38:16 | [formscout](https://pypi.org/project/formscout/) | 0.3.1 | Zaigham Abbas | 57.6 kB | Find contact pages and forms across hundreds of domains — CLI + MCP server for… |
+| 2026-12-18 22:38:54 | [smolagents-grades](https://pypi.org/project/smolagents-grades/) | 0.1.0 | "Grades.com" <support@grades.… | 28.1 kB | Grades.com reviews for Hugging Face smolagents: search Google reviews, summariz… |
+| 2026-12-18 22:39:15 | [openai-agents-grades](https://pypi.org/project/openai-agents-grades/) | 0.1.0 | "Grades.com" <support@grades.… | 27.5 kB | Grades.com reviews for OpenAI Agents SDK agents: search Google reviews, summari… |
+| 2026-12-18 22:40:53 | [motion-studio-qwen](https://pypi.org/project/motion-studio-qwen/) | 1.0.0 |  | 14.7 MB | Qwen3-TTS 1.7B expressive voice for Motion Studio (llama.cpp, CPU) |
+| 2026-12-18 22:40:59 | [janus-tseries](https://pypi.org/project/janus-tseries/) | 0.2.0 | David E. Guerrero | 353.1 kB | janus — forecasting and tracking across the ATSW suite: models judged by their… |
+| 2026-12-18 22:41:09 | [motion-studio-qwen-w01](https://pypi.org/project/motion-studio-qwen-w01/) | 1.0.0 |  | 99.6 MB | Motion Studio Qwen voice weights, part 01 of 18 (install motion-studio-qwen) |
+| 2026-12-18 22:41:21 | [motion-studio-qwen-w02](https://pypi.org/project/motion-studio-qwen-w02/) | 1.0.0 |  | 99.6 MB | Motion Studio Qwen voice weights, part 02 of 18 (install motion-studio-qwen) |
+| 2026-12-18 22:41:22 | [secmesh](https://pypi.org/project/secmesh/) | 0.1.1 | BoogerCheeseOnRye | 15.6 MB | SecMesh post-quantum security UI and defense console (offline web bundle + laun… |
+| 2026-12-18 22:41:37 | [motion-studio-qwen-w03](https://pypi.org/project/motion-studio-qwen-w03/) | 1.0.0 |  | 99.6 MB | Motion Studio Qwen voice weights, part 03 of 18 (install motion-studio-qwen) |
+| 2026-12-18 22:41:38 | [pi-webcam](https://pypi.org/project/pi-webcam/) | 0.3.3 |  | 160.1 kB | 树莓派网页摄像头：浏览器查看 USB 摄像头实时画面、调节参数、拍照与录像 |
+| 2026-12-18 22:42:51 | [atalla-ai](https://pypi.org/project/atalla-ai/) | 0.1.0a18 |  | 527.4 kB | AI data engineering: profile, clean, deduplicate, redact and prepare datasets |
+| 2026-12-18 22:43:15 | [atalla](https://pypi.org/project/atalla/) | 0.1.0a18 |  | 1.8 kB | Install name for the Atalla SDK (atalla-ai) |
+| 2026-12-18 22:43:20 | [pipecat-reson8](https://pypi.org/project/pipecat-reson8/) | 0.1.0 | Resonate Labs B.V. | 70.5 kB | Reson8 speech-to-text for Pipecat: turn detection, realtime, prerecorded, custo… |
+| 2026-12-18 22:46:56 | [logvisor](https://pypi.org/project/logvisor/) | 1.1.1 | Bruno Gómez García <contacto@… | 50.8 kB | Log viewer for the Django admin: search, filter by level, tracebacks, live mode… |
+| 2026-12-18 22:47:47 | [hicola-frontend](https://pypi.org/project/hicola-frontend/) | 2.0.0 | Hi-COLA team <team.hicola@gma… | 7.8 MB | Frontend for Hi-COLA: fast N-body simulations in reduced Horndeski gravity |
+| 2026-12-18 22:48:43 | [foliosift](https://pypi.org/project/foliosift/) | 0.4.0 |  | 195.0 kB | Standalone article extraction from HTML with zero runtime dependencies. |
+| 2026-12-18 22:51:07 | [heracomm-invoice-analyzer](https://pypi.org/project/heracomm-invoice-analyzer/) | 0.6.0 |  | 131.8 kB | Archive and analyse Hera utility bills (electricity, gas, water) |
+| 2026-12-18 22:58:30 | [oodpy](https://pypi.org/project/oodpy/) | 0.1.0 | OOD Project <henryiscool8910@… | 14.9 kB | Python package for the Observed Objects Database (OOD): catalog, sky math, tele… |
+| 2026-12-18 23:02:31 | [infllm](https://pypi.org/project/infllm/) | 0.3.0 | Infmedix | 4.0 MB | Infmedix LLM |
+| 2026-12-18 23:06:03 | [openconv](https://pypi.org/project/openconv/) | 0.1.0 | Oliver Haas <ohaas@e1plus.de> | 109.6 MB | One-dimensional integral transforms of sampled data with singular kernels: trap… |
+| 2026-12-18 23:06:15 | [organic-chemistry-reaction](https://pypi.org/project/organic-chemistry-reaction/) | 2.1.0 | Jiasheng Fu | 756.6 kB | Verified organic reaction mechanisms: curved-arrow electron bookkeeping, conser… |

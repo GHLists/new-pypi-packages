@@ -1,0 +1,30 @@
+created_at,package,version,author,license,size,summary
+2026-12-18T22:24:05Z,pxr-usd-semantics-dev,26.11,,,6560206,C++ headers and CMake config for developing with pxr-usd-semantics
+2026-12-18T22:27:42Z,optimly,0.0.1,,Apache-2.0,17904,Client for the public Optimly Brand Index
+2026-12-18T22:29:40Z,selection-calculus,1.1.0,,MIT,448315,"SEL: a terse language where optimization is first class, on JAX"
+2026-12-18T22:29:59Z,blondie-mcp,0.1.0,EntropicEquanimity,MIT,45670,"Read-only MCP server that lets AI agents understand a Unity project from its YAML files, no Editor needed."
+2026-12-18T22:30:28Z,sellab,0.1.0,,MIT,118061,A REPL for sel where the matplotlib figures show up with minimal effort
+2026-12-18T22:30:43Z,sel2rtl,0.1.0,,MIT,88382,"Compile SEL programs to fixed-point Verilog: float-shadowed registers, z3 no-overflow proofs, bit-exact against Icarus and owaveform"
+2026-12-18T22:32:13Z,podsu,0.0.1,,Apache-2.0,1590,Podsu: deployment tool for applications and data stacks. Under development.
+2026-12-18T22:33:23Z,podsu-cli,0.0.1,,Apache-2.0,1695,"Command-line interface for Podsu, a deployment tool for applications and data stacks. Under development."
+2026-12-18T22:38:16Z,formscout,0.3.1,Zaigham Abbas,MIT,57564,"Find contact pages and forms across hundreds of domains — CLI + MCP server for AI clients, with responsible-automation safeguards"
+2026-12-18T22:38:54Z,smolagents-grades,0.1.0,"""Grades.com"" <support@grades.com>",MIT,28088,"Grades.com reviews for Hugging Face smolagents: search Google reviews, summarize ratings, draft replies and send review requests"
+2026-12-18T22:39:15Z,openai-agents-grades,0.1.0,"""Grades.com"" <support@grades.com>",MIT,27474,"Grades.com reviews for OpenAI Agents SDK agents: search Google reviews, summarize ratings, draft replies and send review requests"
+2026-12-18T22:40:53Z,motion-studio-qwen,1.0.0,,Apache-2.0,14708170,"Qwen3-TTS 1.7B expressive voice for Motion Studio (llama.cpp, CPU)"
+2026-12-18T22:40:59Z,janus-tseries,0.2.0,David E. Guerrero,GPL-2.0-or-later,353067,"janus — forecasting and tracking across the ATSW suite: models judged by their out-of-sample forecasts, and the SPS report"
+2026-12-18T22:41:09Z,motion-studio-qwen-w01,1.0.0,,Apache-2.0,99616884,"Motion Studio Qwen voice weights, part 01 of 18 (install motion-studio-qwen)"
+2026-12-18T22:41:21Z,motion-studio-qwen-w02,1.0.0,,Apache-2.0,99616884,"Motion Studio Qwen voice weights, part 02 of 18 (install motion-studio-qwen)"
+2026-12-18T22:41:22Z,secmesh,0.1.1,BoogerCheeseOnRye,MIT,15582970,SecMesh post-quantum security UI and defense console (offline web bundle + launcher)
+2026-12-18T22:41:37Z,motion-studio-qwen-w03,1.0.0,,Apache-2.0,99616884,"Motion Studio Qwen voice weights, part 03 of 18 (install motion-studio-qwen)"
+2026-12-18T22:41:38Z,pi-webcam,0.3.3,,,160109,树莓派网页摄像头：浏览器查看 USB 摄像头实时画面、调节参数、拍照与录像
+2026-12-18T22:42:51Z,atalla-ai,0.1.0a18,,Apache-2.0,527429,"AI data engineering: profile, clean, deduplicate, redact and prepare datasets"
+2026-12-18T22:43:15Z,atalla,0.1.0a18,,Apache-2.0,1785,Install name for the Atalla SDK (atalla-ai)
+2026-12-18T22:43:20Z,pipecat-reson8,0.1.0,Resonate Labs B.V.,BSD-2-Clause,70451,"Reson8 speech-to-text for Pipecat: turn detection, realtime, prerecorded, custom vocabulary"
+2026-12-18T22:46:56Z,logvisor,1.1.1,Bruno Gómez García <contacto@dumasoft.io>,BSD-2-Clause,50844,"Log viewer for the Django admin: search, filter by level, tracebacks, live mode and downloads, with no dependencies"
+2026-12-18T22:47:47Z,hicola-frontend,2.0.0,Hi-COLA team <team.hicola@gmail.com>,GPL-3.0-only,7764280,Frontend for Hi-COLA: fast N-body simulations in reduced Horndeski gravity
+2026-12-18T22:48:43Z,foliosift,0.4.0,,"MIT License Copyright (c) 2026 TeamNinja999 Permission is hereby granted, free of charge, to any pe…",194973,Standalone article extraction from HTML with zero runtime dependencies.
+2026-12-18T22:51:07Z,heracomm-invoice-analyzer,0.6.0,,,131785,"Archive and analyse Hera utility bills (electricity, gas, water)"
+2026-12-18T22:58:30Z,oodpy,0.1.0,OOD Project <henryiscool8910@gmail.com>,MIT,14900,"Python package for the Observed Objects Database (OOD): catalog, sky math, telescope control"
+2026-12-18T23:02:31Z,infllm,0.3.0,Infmedix,Proprietary,3972871,Infmedix LLM
+2026-12-18T23:06:03Z,openconv,0.1.0,Oliver Haas <ohaas@e1plus.de>,GPL-3.0-or-later,109621385,One-dimensional integral transforms of sampled data with singular kernels: trapezoidal sums with end corrections of arbitrary order
+2026-12-18T23:06:15Z,organic-chemistry-reaction,2.1.0,Jiasheng Fu,AGPL-3.0-only AND CC-BY-SA-4.0,756582,"Verified organic reaction mechanisms: curved-arrow electron bookkeeping, conservation checks, skeletal SVG, ChemDraw CDXML and an MCP server · 有机化学图解：逐帧核验的反应机理与合成路线"
