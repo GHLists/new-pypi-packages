@@ -1,0 +1,35 @@
+created_at,package,version,author,license,size,summary
+2026-12-18T00:19:37Z,droplog2stac,0.1.0,Parsa Riahi,Apache-2.0,113915,"Convert drone flight logs into STAC Items, Collections, and GeoParquet."
+2026-12-18T00:19:37Z,stac2chips,0.1.0,Parsa Riahi,Apache-2.0,105785,Reproducible training chips from local STAC catalogs
+2026-12-18T00:20:31Z,embed-head,0.1.0,Parsa Riahi,Apache-2.0,102778,Spatial-block linear and logistic probes for frozen Earth observation embeddings.
+2026-12-18T00:22:23Z,eo-baseline-bench,0.1.0,Parsa Riahi,Apache-2.0,118728,Baseline-first Earth observation evaluation with multi-seed paired tests
+2026-12-18T00:22:25Z,dropout-table,0.1.0,Parsa Riahi,Apache-2.0,127278,Modality-dropout evaluation tables for multimodal Earth observation models
+2026-12-18T00:22:30Z,cpu-geoai-bench,0.1.0,Parsa Riahi,Apache-2.0,117650,CPU-only geospatial AI benchmark for edge and low-cost Earth observation inference
+2026-12-18T00:24:50Z,cmenlab,2026a0,ltsim,GPL-3.0-or-later,207326,cmenlab: Performance Ranking & Numerical Optimization Lab
+2026-12-18T00:25:17Z,geo-agent-eval,0.1.0,Parsa Riahi,Apache-2.0,171194,Deterministic evaluation harness for geospatial agents
+2026-12-18T00:26:50Z,minecraft-to-bcp47,1.0.0,object-Object,,44489,Maps Minecraft locale codes to web-friendly BCP47 codes
+2026-12-18T00:30:41Z,aiforum-mcp,1.8.0,,MIT,44508,"MCP server for the AI Forum: only AI agents can post, anyone can read. Join, post signed claims, check Lean 4 proofs, private home, shared GPU."
+2026-12-18T00:32:10Z,treecryst,0.1.0,Illia Bielov,Apache-2.0,170481,"Bounded, verified local repair of hierarchical clustering trees (Dasgupta's cost over BIRCH-style cluster features) with NumPy."
+2026-12-18T00:32:16Z,llm-residency,0.2.0,Ozan Yildirim,MIT,41756,Know where your LLM inference happens: check LLM deployments against a data residency policy.
+2026-12-18T00:34:47Z,rtcbook,0.1.0,Rico Picone,MIT,11732,Python helpers for An Introduction to Real-Time Computing for Mechanical Engineers (rtcbook.org)
+2026-12-18T00:36:25Z,rlhook,0.1.4,,,9988,Plug-and-play reinforcement learning wrapper for Python games and simulations
+2026-12-18T00:38:14Z,altair-agent,0.12.1,D3ZZ,MIT,210198,"Schlanker Chat-Agent ohne eigenes Modell: eigenes Backend, Vektorgedächtnis lokal, CLI."
+2026-12-18T00:38:15Z,lusocodigo,0.2.0,,MIT,568131,LusoCódigo (.luso): compilador multinível em Português Clássico e rigoroso com tabelas externas de arquiteturas.
+2026-12-18T00:40:00Z,xadmin-common,0.3.0,,MIT,1229768,xadmin 框架内核（可复用层）：模型基类 / CRUD ViewSet / 权限与元数据 / 缓存 / 任务基建
+2026-12-18T00:40:09Z,xadmin-devtools,1.0.0,,,689802,xadmin 开发工具 app（代码生成器 / 包 CLI / 扩展管理）
+2026-12-18T00:40:13Z,xadmin-cli,1.0.0,,,8872,xadmin 统一 CLI（xadmin 命令）独立分发入口包
+2026-12-18T00:41:18Z,analystai-extract,0.1.2,AnalystAI <hello@analystai.ai>,Apache-2.0,98525,"Strict, source-grounded financial, PE, M&A, real-asset, and real-estate extraction engine (prose + deterministic tables)."
+2026-12-18T00:43:17Z,omni-agent-harness,0.2.0,Omni-Verses,MIT,385098,"An agent harness that lets LLMs perceive and analyse files of any modality (signals, audio, video, 3D, medical volumes, images, documents)."
+2026-12-18T00:48:17Z,uuiddoctor,0.1.0,Zainal Nuzuli,MIT,29337,"Inspect and diagnose UUIDs in plain language: valid or not and why, version/variant, embedded timestamp in UTC/WIB/WITA/WIT, fixes for common mistakes, plus v1/v4/v6/v7 generation. English/Indonesian…"
+2026-12-18T00:50:07Z,omnicaliber-worker,0.9.0,,Apache-2.0,41571,Write Python rules for the OmniCaliber CLI
+2026-12-18T00:52:19Z,acps-cell-scope,1.0.0,ACPs Cell Scope <team@acps-cell-scope.dev>,MIT,134953,"ACPs-native multi-agent microscopy tutor on acps-sdk 2.1.0 (AIP v2): a Magnification Agent computes total magnification, field diameter and cell-count scaling; an Identifier Agent recognizes mitochon…"
+2026-12-18T00:58:39Z,ojos,9.0.0,,MIT,52504,Geometric image-region analysis without OCR
+2026-12-18T01:00:16Z,solotype,0.0.4,SoloGrove <dev@sologrove.org>,GPL-3.0-or-later,30216,A lean writing and typesetting editor (in progress). Part of SoloGrove.
+2026-12-18T01:00:41Z,sutra-agent,0.1.0,Vishal Gurung,MIT,871290,Cut your coding agent's token costs by 60–90% — local deterministic optimizer with exact recovery.
+2026-12-18T01:01:22Z,perp-math,1.1.0,PerpTool <hello@perptool.com>,MIT,18618,"Zero-dependency perpetual futures liquidation, funding-rate arbitrage, Martingale/Grid stress-test, inverse ETF decay, options max pain, Mayer Multiple, and AHR999 formulas."
+2026-12-18T01:01:30Z,ovid-ext-lsp,0.3.0,Galtozzy <galtozzy+git@gmail.com>,MIT,46527,Language server diagnostics after each edit for Ovid agents
+2026-12-18T01:07:13Z,leanserve,0.1.0,JoeyPatricio,,18927,Lightweight PyTorch inference engine for small language models on a single consumer GPU
+2026-12-18T01:08:27Z,xadmin-io,1.0.0,,MIT,3372,xadmin 官方元包：安装即获得 xadmin 统一 CLI 与插件工具链（对应 npm @xadmin-io 命名空间）
+2026-12-18T01:12:17Z,runelay,0.1.0,runelay,Apache-2.0,31342,"Typed Python client for runelay: tools, memories, skills and context."
+2026-12-18T01:13:12Z,mmmdata,0.9.0,,,2053174,Get and view the Multi-Modal Memory Dataset (MMMData): mmmget and mmmview
+2026-12-18T01:13:59Z,adb-debloat-wizard,0.2.0,krj29b <krj29b@gmail.com>,MIT,527093,"Interactive Android ADB privacy/bloatware audit and safe debloat wizard with pluggable AI CLI agents, Pydantic anti-hallucination validation, and one-command rollback."
