@@ -1,0 +1,50 @@
+created_at,package,version,author,license,size,summary
+2026-12-18T15:20:13Z,qc-database,0.1.0,QC-Devs Community <qcdevs@gmail.com>,LGPL-3.0-or-later,98496,qc-database performs data retrieval and caching for QC-Devs packages
+2026-12-18T15:20:28Z,stoner-measurement-daq-magnet,0.1.0b2,,MIT,110143,NI-DAQmx magnet controller extension for Stoner Measurement
+2026-12-18T15:24:04Z,q-cause,0.1.0,Samir Baladi,MIT OR CC-BY-4.0,1921204,Q-CAUSE: Quantum Causal Attribution Under Shifting Environments - a research framework for transferable representations across quantum Hamiltonian families
+2026-12-18T15:25:55Z,hm-device,0.2.0,hm-device contributors,MIT,2836873,HarmonyOS / OpenHarmony 设备 uitest 控制的 Python 实现（hdc + hypium uitest RPC）
+2026-12-18T15:26:32Z,lookatmyquant,0.8.8,,"MIT License Copyright (c) 2026 Shin Megami Boson Permission is hereby granted, free of charge, to a…",3457228,"Quantization compiler and Apple Silicon (MLX) / NVIDIA CUDA runtimes for trellis-quantized models, speculative decoding, and Sentinel monitoring"
+2026-12-18T15:26:57Z,streamscribe,3.0.0,mar3ksoftware,GPL-3.0-only,211482,Schema-driven binary serialization for Python — byte-compatible with the .NET implementation (docs/WIRE-SPEC.md).
+2026-12-18T15:29:42Z,youdahedb,0.1.5,Youdahe Asfaw,MIT,21271,Synchronous and asyncio clients for youdaheDB
+2026-12-18T15:30:27Z,glassdelta,0.1.0,Richard Iannone <riannone@me.com>,"MIT License Copyright (c) 2026 Richard Iannone Permission is hereby granted, free of charge, to any…",1351073,"Meta-analysis in Python: compute and pool effect sizes, explain heterogeneity, check for publication bias, and draw publication-ready forest and funnel plots."
+2026-12-18T15:30:51Z,annealogy,1.0.2,Finlay Maguire <finlaymaguire@pm.me>,GPL-3.0-or-later,114711,Evaluate PCR primer and probe coverage across the public genomes of a viral taxon
+2026-12-18T15:33:12Z,screenbox-mcp,0.17.1,Dmytro Klymentiev,AGPL-3.0-only,10113070,Virtual desktops for AI agents via MCP
+2026-12-18T15:35:00Z,datasette-unsafe-root-for-all,0.1a0,Simon Willison,Apache-2.0,13132,Extremely unsafe plugin: every Datasette visitor is treated as the root user
+2026-12-18T15:35:49Z,agent-mousetrap,0.2.0,Varshkumar Patel,MIT,57827,"Crash-test AI agents in a fake stateful world before they touch real money, inboxes, or production."
+2026-12-18T15:36:14Z,alphanovo,0.0.1,,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",881460,alphanovo: A deep learning model for de novo peptide sequencing
+2026-12-18T15:39:32Z,arc56-generated-prajw-ea60c55c,1.2.2026072010,PrajwalGraj,,28516,Generated ARC-56 Algorand smart-contract clients for PrajwalGraj/BountyHub.
+2026-12-18T15:39:56Z,agymr,1.0.0,,,35353,"Thin, version-decoupled Antigravity CLI (agy) launcher bound to ModelRouter OpenAI gateway"
+2026-12-18T15:40:37Z,arc56-generated-prana-716fce0c,1.2.2026072010,pranay-spec,,20775,Generated ARC-56 Algorand smart-contract clients for pranay-spec/CertiTrust-AI-Algorand.
+2026-12-18T15:40:39Z,fieldcheck-workshop-mpircher,0.1.0,,,187436,Synthetic reflectance analysis for a research software workshop
+2026-12-18T15:40:55Z,datasette-enrichments-json,0.1a0,Simon Willison,Apache-2.0,49693,Unpack JSON objects into columns and expand arrays into related tables in Datasette
+2026-12-18T15:41:30Z,uk-term-dates,0.1.0,UK School Calendar <hello@ukschoolcalendar.co.uk>,MIT,9709,"Comprehensive UK school term dates, half-term holidays, bank holidays, and school-day calculators for England, Wales, Scotland, and Northern Ireland (2026-2027)."
+2026-12-18T15:41:31Z,chatlog-cleaner,0.1.0,oss26-team-07,MIT,64981,"Load multilingual chat logs, clean them, and mask phone numbers and emails"
+2026-12-18T15:41:40Z,arc56-generated-prana-25f9a523,1.2.2026072010,pranayvaddanam,,49196,Generated ARC-56 Algorand smart-contract clients for pranayvaddanam/algoflow.
+2026-12-18T15:42:42Z,aiohttp-di,0.0.1,Mikhail Shagov,MIT,38093,Dependency injection for aiohttp server
+2026-12-18T15:42:44Z,arc56-generated-prasa-14e87521,1.2.2026072010,prasanna-kuracha,,14622,Generated ARC-56 Algorand smart-contract clients for prasanna-kuracha/FractalVault.
+2026-12-18T15:42:59Z,sbxr,0.0.1,Arthur Lui,,2313,Sandboxer
+2026-12-18T15:44:35Z,uscraper,0.2.0,,MIT,26132,Official Python SDK for the uScraper web extraction API
+2026-12-18T15:44:54Z,auryn-tcl,1.7.0,Roi Lipman <roi.lipman@falkordb.com>,MIT,49405,"Tcl language plugin for Auryn: a small built-in Tcl reader (no grammar dependency) extracting the procs a file defines, the procs and commands each proc and each file's own top-level code invokes (CA…"
+2026-12-18T15:46:35Z,plasma-params,0.1.0,Max Lindqvist,,50535,"Shared run parameters of plasma codes: physical units and boundary conditions, read from Python or YAML."
+2026-12-18T15:48:02Z,timeee,0.2.1,timeee,MIT,53159,Hey bro whatsapp catch me if you can
+2026-12-18T15:50:19Z,fraudz,0.1.0,Fraudz <hello@fraudz.io>,MIT,84763,"Official Python client for the Fraudz API: score leads, IPs and sessions, report outcomes and verify webhooks."
+2026-12-18T15:51:39Z,apoptosis-eval,0.2.0a1,Akshay Raju Kulkarni,Apache-2.0,128252,"Automated release-gating engine (SHIP vs. DO NOT SHIP) for ML models, AI agents, and LLM pipelines."
+2026-12-18T15:51:40Z,eve-online-mcp,0.1.0,,,212799,"Local read-only MCP server for EVE Online ESI (industry, trading, market data)"
+2026-12-18T15:52:33Z,nse-india-api,1.0.0,,MIT,53711,Self-hosted REST API & async Python SDK for live NSE India (nseindia.in) stock market data with built-in 20s rate-limit protection and TTL caching.
+2026-12-18T15:54:22Z,loxiax,0.5.0,loxiax contributors,LGPL-3.0-or-later,268113,"Differentiable, GPU-accelerated Jones calculus in JAX"
+2026-12-18T15:54:26Z,gulla-array,0.1.0,Mars Ausili <mars@cruxia.ai>,Apache-2.0,9373,CuPy/NumPy-style Unified-Memory Apple Metal float32 array with zero host-to-device copy.
+2026-12-18T15:54:31Z,gulla-metal-runtime,0.1.0,Mars Ausili,CRUXIA-BINARY-RUNTIME-1.0,12679,Pre-compiled Apple Silicon Unified-Memory zero-copy Metal and AMX binary runtime.
+2026-12-18T15:54:35Z,gulla-duckdb,0.1.0,Mars Ausili <mars@cruxia.ai>,Apache-2.0,9042,DuckDB Arrow-stream zero-copy Apple Silicon Metal Virtual-FP64 column aggregator.
+2026-12-18T15:54:39Z,gulla-fp64,0.1.0,Mars Ausili <mars@cruxia.ai>,Apache-2.0,9886,"Pure-binary32 Virtual-FP64 Knuth TwoSum, Dekker TwoProd, and compensated dot-product library."
+2026-12-18T15:56:19Z,price-fusion,0.0.1,,,2522,Placeholder for the Price Fusion SDK (Fusion Lens API Cloud). Coming with the developer preview.
+2026-12-18T15:56:28Z,volue-powerbot-sdk,1.2.0,,,90521,SDK for building automated trading algorithms on Volue PowerBot
+2026-12-18T15:56:38Z,noeo,0.0.0,S.T. Grond,Apache-2.0,2926,"A local viewer for AI memory: what your agents know about you, where it came from and how it changed over time."
+2026-12-18T15:56:40Z,pgstack-sqlalchemy,0.1.1,Evgeny Li,"GNU LESSER GENERAL PUBLIC LICENSE Version 3, 29 June 2007 Copyright (C) 2007 Free Software Foundati…",27053,Automatic data change tracking for SQLAlchemy
+2026-12-18T16:08:36Z,change-review,0.1.0,tranphuocloc070699,MIT,3883557,"A local page to understand and test what changed in your project, from git diff."
+2026-12-18T16:11:40Z,fastsw,1.0.0,Florian Grützmacher,BSD-3-Clause,357559,Efficient Online Piecewise Linear Approximation for multi-dimensional sensor streams
+2026-12-18T16:13:40Z,shipvoice-plugins-deepgram,0.1.0,,MIT,3285,"Deepgram speech to text, through livekit-plugins-deepgram, for ShipVoice"
+2026-12-18T16:14:22Z,shipvoice-plugins-anthropic,0.1.0,,MIT,3325,"Claude models for the agent's words, through livekit-plugins-anthropic, for ShipVoice"
+2026-12-18T16:14:23Z,shipvoice-plugins-assemblyai,0.1.0,,MIT,3325,"AssemblyAI speech to text, through livekit-plugins-assemblyai, for ShipVoice"
+2026-12-18T16:14:27Z,shipvoice-plugins-baseten,0.1.0,,MIT,3383,"Models hosted on Baseten for speech to text, words and voices, through livekit-plugins-baseten, for ShipVoice"
+2026-12-18T16:15:57Z,pyEdge-snowflake-integration,0.0.0,Zywave <author@example.com>,,2232,A placeholder
+2026-12-18T16:18:08Z,aiooidc,0.0.1a0,Josef Zweck <24647999+zweckj@users.noreply.github.com>,Apache-2.0,14099,"A strict, async OpenID Connect library built on aiohttp"
