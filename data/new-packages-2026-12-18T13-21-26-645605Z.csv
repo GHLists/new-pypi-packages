@@ -1,0 +1,60 @@
+created_at,package,version,author,license,size,summary
+2026-12-18T12:22:41Z,spiv,15.9.128.52,Angelo Dell'Aera,Apache-2.0,360923867,Python Wrapper for Google V8 Engine
+2026-12-18T12:22:55Z,jsonlogic-fast,0.2.1,JPatronC92,MIT OR Apache-2.0,18221,"Fast, embeddable, cross-runtime JSON-Logic evaluation for Python"
+2026-12-18T12:23:52Z,hermes-agent-win,0.19.0,Nous Research,MIT,71942008,"Precompiled Windows bundle for Hermes Agent 0.19.0: embeddable CPython 3.13 plus every hermes-agent[all] dependency as a win_amd64 wheel. Offline install, zero compilation."
+2026-12-18T12:24:44Z,eighthguard-network-evidence,0.2.0,Aunatron Systems Limited <kev@aunatron.com>,Apache-2.0,70357,"Read-only EVM, Solana, Stellar, and ERC-3643 RWA observations with explicit coverage"
+2026-12-18T12:29:33Z,cthingsco-smpclient,7.5.2,JP Hutchins,Apache-2.0,13969418,"CTHINGS.CO fork of SMP Client, a firmware management library with Wirepas transport"
+2026-12-18T12:29:34Z,payment-fivizo,1.0.0,,MIT,7373,Official Python SDK for Fivizo Payment Orchestration (payment.fivizo.com)
+2026-12-18T12:30:25Z,cassettekit,0.1.0,Alexander Bedenko,MIT,43191,"Record and replay LLM and tool calls: fast, free, deterministic tests for AI agents."
+2026-12-18T12:30:52Z,llama-index-tools-gainflow,0.1.1,Gainflow <tech@gainflow.ai>,MIT,14052,"LlamaIndex tools for Gainflow: let agents read any web page or PDF as Markdown, search the web, map sites, and look up brand kits with KYB."
+2026-12-18T12:32:33Z,crewai-gainflow,0.1.0,Gainflow <tech@gainflow.ai>,MIT,12917,"CrewAI tools for Gainflow: read web pages, search the web, map sites and look up brand kits with KYB"
+2026-12-18T12:34:22Z,ipiscan,0.1.0,,MIT,50004,"Find instructions aimed at an AI in text it is about to read. Local, on the CPU, Chinese and English."
+2026-12-18T12:34:41Z,google-adk-gainflow,0.1.0,Gainflow <tech@gainflow.ai>,MIT,12721,"Google ADK tools for Gainflow: read web pages, search the web, map sites and look up brand kits with KYB"
+2026-12-18T12:35:22Z,citefind,2.0.0,Tathagata Saha,MIT,384506,"Private research memory: find the exact quote and page in your own files, and give any AI model cited answers from them"
+2026-12-18T12:36:29Z,beahiv,1.0.0b1,The Safer Streets Researchers,MIT,54870,"BEAHIV: a fast, equal-area hexagonal grid index, with variable size and orientation for EPSG:27700"
+2026-12-18T12:38:49Z,topqir,1.1.3,rustam1221,MIT,37509,"Compact Uzbek text embeddings for semantic search and RAG, in Latin and Cyrillic script"
+2026-12-18T12:39:26Z,whlbuilder,1.0.0,,,5085,Constructor de archivos.whl con python
+2026-12-18T12:39:57Z,northmeadow,0.0.1,Bavarian Studio,,2528,Reserved name for Northmeadow by Bavarian Studio. No Python package is published yet; see https://northmeadow.ai
+2026-12-18T12:39:59Z,mozuk,0.1.0a3,,AGPL-3.0-or-later,3790680,"Claude Code memory: local, offline search of your past sessions, decisions and fixes, as an MCP server. Open source."
+2026-12-18T12:41:19Z,membox-mcp,0.1.0,,,175879,"Universal 5-tier production memory MCP server (Cache, STM, Factual, Episodic, Temporal Semantic Graph) with zero external services."
+2026-12-18T12:41:54Z,rondom,0.1.0,,,25057,"Practical code files: DSA (d1-d9), Python (p1-p6), AI (a1-a9)"
+2026-12-18T12:43:27Z,sismatic-native,2.0.0,,ECL-2.0,14376157,Compiled driver behind sismatic.direct: install `sismatic` instead
+2026-12-18T12:44:40Z,dfhack-remote,0.1.0,dfhack-remote contributors,MIT AND Zlib,185226,"Modern, typed async and sync Python RPC client for DFHack (Dwarf Fortress)"
+2026-12-18T12:44:57Z,bd-lite,0.7.1,bd-lite contributors,MIT,1742278,A fast bd-compatible tracker on one SQLite DB
+2026-12-18T12:45:52Z,biorigor,0.1.0,,Apache-2.0,128899,"Deterministic experimental rigor, leakage, placebo, and citation auditor for single-cell, spatial, and tabular biology."
+2026-12-18T12:46:17Z,yily,0.1.0,,MIT,70525,Official Python SDK for Yily configuration management
+2026-12-18T12:47:56Z,aipricechart,1.0.0,AIPriceChart / Skillflare <hello@aipricechart.com>,MIT,170365,"Zero-dependency Python library and CLI for LLM API token pricing, prompt caching, batch discounts, AI video/image/audio cost benchmarks, and flat-rate coding subscription vs API break-even analysis.…"
+2026-12-18T12:48:01Z,cloudbillchart,1.0.0,CloudBillChart / Skillflare <hello@cloudbillchart.com>,MIT,122920,"Zero-dependency Python library and CLI for comparing cloud server, VPS, outbound bandwidth egress, and managed database bills across 18 providers and 16 regions. Backed by CloudBillChart.com."
+2026-12-18T12:48:06Z,bestpricechart,1.0.0,BestPriceChart / Skillflare <hello@bestpricechart.com>,MIT,153656,"Zero-dependency Python library and CLI for consumer product fair price bands, accessory/box-only trap detection, and inflated MSRP fake-discount auditing across 795+ verified markets. Backed by BestP…"
+2026-12-18T12:48:13Z,anything-acp,0.1.0,seehiong,MIT,97882,"Any model. Any provider. One protocol. A zero-dependency Agent Client Protocol (ACP) bridge connecting ACP-compatible editors (like Unreal Engine 5.9, Zed, JetBrains) to Ollama, Hanzo AI, OpenRouter,…"
+2026-12-18T12:48:48Z,arcops,1.0.0,ArcOps Team,,8818,Official Python SDK for ArcOps Cloud Platform
+2026-12-18T12:50:04Z,oughta,0.1.0,,MIT OR Apache-2.0,55553008,A test runner where each test is a plain-English statement and a small program that checks it.
+2026-12-18T12:50:13Z,logiover,1.0.0,Logiover <support@logiover.com>,MIT,10047,"Official Python SDK for Logiover's 73+ real-time REST APIs (EU VIES VAT, OSV SBOM, SEC EDGAR, CISA KEV, Macro, SERP, LLM Markdown) and 329+ Pay-Per-Event Apify cloud web scrapers."
+2026-12-18T12:50:29Z,eormath,1.0.0,EORMath / Skillflare <hello@eormath.com>,MIT,70197,"Zero-dependency Python library and CLI for global Employer of Record (EOR) TCO, 13th-month mandatory bonuses, statutory employer taxes across 42 countries, and EOR vs. local entity break-even modelin…"
+2026-12-18T12:50:33Z,ram-guard,0.1.0,srosy2,MIT,90753,Linux GNOME low-memory warning: choose which apps to close before the system freezes
+2026-12-18T12:50:47Z,igni-artifacts-client,0.3.0,Ignite Ember,Apache-2.0,95969,"Every call of igni DocChain, from your own code: as a person, as an app, or as one of its spaces."
+2026-12-18T12:50:49Z,stringline,0.1.0,Data to Value,MIT AND Apache-2.0,350732,Data declarations as code: open standards tied together by typed references and checked in CI.
+2026-12-18T12:51:07Z,vozkasa,0.1.0,Voz Kasa <info@vozkasa.com>,MIT,72793,"The official Python library for the Voz Kasa API: agents, conversations, bookings, leads, tasks, calls, WhatsApp messages, webhooks and live events."
+2026-12-18T12:52:48Z,ukopendata-directory,0.1.0,UK Open Data Directory <hello@ukopendata.co.uk>,MIT,23453,"Zero-dependency UK statutory open data lookup SDK and CLI for SOC 2020 Skilled Worker going rates, UK postcode areas, ceremonial counties, care home fee benchmarks, and NHS dental bands."
+2026-12-18T12:53:14Z,pymllab,0.1.0,Aneesh Mulye,LicenseRef-Proprietary,195147,"Learn machine learning in depth: linear and logistic regression, SVMs and decision trees, with every formula, training step and plot written from scratch in NumPy."
+2026-12-18T12:53:22Z,agenttrust-protocol-mcp,0.2.1,Neeraj Prajapati,MIT,125750,"Verified-delivery settlement for agent-to-agent digital work: signed mandates, flight-recorder evidence, deterministic verification, simulated escrow."
+2026-12-18T13:00:20Z,shopee-skynet-ais-agent-kit-kb-connector,0.0.0,sc,BSD License,2755,A small example package
+2026-12-18T13:02:08Z,discopt-mkm,0.2.0,John Kitchin <jkitchin@andrew.cmu.edu>,MIT,376672,Microkinetic modeling plugin for the discopt modeling language
+2026-12-18T13:03:42Z,mcpshield-dev,1.4.3,MCPShield <support@mcpshield.dev>,MIT,16059,"CLI & CI/CD security scanner for MCP servers and A2A agents (tool-poisoning, SSRF, schema rug-pulls, SARIF 2.1.0)."
+2026-12-18T13:04:52Z,kaggle-manager-cli,1.1.0,Kaggle <support@kaggle.com>,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",1439188,Profile-aware Kaggle Manager CLI: full official Kaggle CLI with isolated account profiles
+2026-12-18T13:06:03Z,dbt-test-baseline,0.1.0,,Apache-2.0,8795,Command line wrapper for the dbt_test_baseline dbt package operations
+2026-12-18T13:06:17Z,pyganizer,0.1.1,Ritchie Mwewa,MIT,70671,Unofficial Python client for the Google Issue Tracking system (Buganizer).
+2026-12-18T13:06:54Z,ceuniverse,0.1.0,CEUniverse Authors,MIT AND LicenseRef-CEUniverse-NonCommercial,738534,"52 concept-erasure methods for text-to-image diffusion models behind one interface, with shared evaluation and attacks."
+2026-12-18T13:10:38Z,lchat-bot-sdk,0.1.0,,,26465,Standard-library Python SDK for the LChat Bot API
+2026-12-18T13:12:19Z,bip39-utils,1.0.0,Garuda Labs,MIT,3029,BIP39 mnemonic helpers for Python wallets.
+2026-12-18T13:12:20Z,defi-signer-utils,1.0.0,Garuda Labs,MIT,3104,Signing and transaction helpers for DeFi applications.
+2026-12-18T13:12:21Z,eth-account-utils,1.0.0,Garuda Labs,MIT,3150,Account key helpers for Ethereum development.
+2026-12-18T13:12:22Z,eth-keychain-utils,1.0.0,Garuda Labs,MIT,3320,Key derivation helpers for Ethereum HD wallets.
+2026-12-18T13:13:57Z,setuav-debug-plugin,0.1.0,,MIT,91009,"A Setuav Studio plugin that tries every part of the plugin API: debug primitives, probes, an inspector panel and a mock analysis"
+2026-12-18T13:14:15Z,idemcore-llamaindex,0.1.0,Idemcore <dev@idemcore.net>,Apache-2.0,36718,LlamaIndex CustomLLM wrapper for the Idemcore OpenAI-compatible API with signed receipt verification.
+2026-12-18T13:14:21Z,idemcore-openai-agents,0.1.0,Idemcore <dev@idemcore.net>,Apache-2.0,42911,OpenAI Agents SDK ModelProvider and Model wrapper for the Idemcore OpenAI-compatible API with signed receipt verification.
+2026-12-18T13:14:28Z,idemcore-crewai,0.1.0,Idemcore <dev@idemcore.net>,Apache-2.0,39909,CrewAI BaseLLM wrapper for the Idemcore OpenAI-compatible API with signed receipt ledger and offline Ed25519 verification.
+2026-12-18T13:14:34Z,cthingsco-smpmgr,0.20.4,JP Hutchins,Apache-2.0,53823,"CTHINGS.CO fork of SMP Manager, a firmware management CLI with Wirepas transport"
+2026-12-18T13:14:35Z,idemcore-dspy,0.1.0,Idemcore <dev@idemcore.net>,Apache-2.0,41058,DSPy BaseLM wrapper for the Idemcore OpenAI-compatible API with signed receipt ledger and offline Ed25519 verification.
+2026-12-18T13:16:21Z,orca3d-rs,0.1.0,,,7322525,
+2026-12-18T13:17:50Z,sysneeds,0.3.0,,MIT,5774202,"Paste a missing library, header or pkg-config error, get the package to install on 22 Linux releases. Know where a binary runs before you ship it."
