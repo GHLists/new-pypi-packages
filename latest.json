@@ -1,13 +1,13 @@
 {
   "list": {
-    "count": 59,
-    "from": "2026-12-18T10:18:49.495733Z",
-    "path": "data/new-packages-2026-12-18T11-23-15-347339Z.csv",
-    "to": "2026-12-18T11:23:15.347339Z"
+    "count": 50,
+    "from": "2026-12-18T11:23:15.347339Z",
+    "path": "data/new-packages-2026-12-18T12-21-31-138339Z.csv",
+    "to": "2026-12-18T12:21:31.138339Z"
   },
   "pending": [
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-18T09:33:41Z",
       "package": "jarvis-voice-assistant-kanwar",
       "since": "2026-12-18T09:21:57.048995Z",
@@ -15,41 +15,27 @@
     },
     {
       "attempts": 4,
-      "created_at": "2026-12-18T07:31:17Z",
-      "package": "ojanvu-nx",
-      "since": "2026-12-18T07:18:50.786298Z",
-      "version": "0.2.0"
-    },
-    {
-      "attempts": 3,
       "created_at": "2026-12-18T08:40:02Z",
       "package": "premise-merge",
       "since": "2026-12-18T08:19:55.814632Z",
       "version": "0.1.0"
     },
     {
-      "attempts": 1,
-      "created_at": "2026-12-18T11:10:42Z",
-      "package": "rosfix-plugin",
-      "since": "2026-12-18T10:18:49.495733Z",
-      "version": null
-    },
-    {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-18T10:26:40Z",
       "package": "siragent-release",
       "since": "2026-12-18T10:18:49.495733Z",
       "version": null
     },
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-18T09:53:41Z",
       "package": "verdit-client",
       "since": "2026-12-18T09:21:57.048995Z",
       "version": null
     }
   ],
-  "serial": 45324027,
+  "serial": 45326496,
   "source_truncated": false,
-  "window": "2026-12-18T11:23:15.347339Z"
+  "window": "2026-12-18T12:21:31.138339Z"
 }

@@ -1,0 +1,51 @@
+created_at,package,version,author,license,size,summary
+2026-12-18T11:10:42Z,rosfix-plugin,0.1.0,,MIT OR Apache-2.0,50767,Write rosfix rules as WebAssembly plugins in Python (componentize-py)
+2026-12-18T11:23:26Z,ailoop,0.3.2,selphaware,MIT,337728,"Autonomous, model-routed build loops for Claude Code, with a judge the agents cannot edit."
+2026-12-18T11:23:46Z,openai-agents-genmagic,1.0.0,GenMagic <hello@genmagic.co>,MIT,142470,"Official OpenAI Agents SDK tools for GenMagic: generate AI video (Veo 3.1, Seedance 2.5, Meta Muse Video 2, HappyWan, Wan 3.0, Runway), images & SVG vectors (Nano Banana 3, GPT Image 2.6, Meta Muse I…"
+2026-12-18T11:23:50Z,pydantic-ai-genmagic,1.0.0,GenMagic <hello@genmagic.co>,MIT,223311,"Official Pydantic AI tools for GenMagic: generate AI video (Veo 3.1, Seedance 2.5, Meta Muse Video 2, HappyWan, Wan 3.0, Runway), images & SVG vectors (Nano Banana 3, GPT Image 2.6, Meta Muse Image 2…"
+2026-12-18T11:24:11Z,laravelpy-core,0.1.0,,,112956,"Core LaravelPy framework: Application, Service Container, Kernels"
+2026-12-18T11:24:12Z,laravelpy-cli,0.4.0,,,24812,Artisan CLI for LaravelPy framework
+2026-12-18T11:25:42Z,agno-genmagic,1.0.0,GenMagic <hello@genmagic.co>,MIT,48496,"Official Agno (Phidata) Toolkit for GenMagic: generate AI video (Veo 3.1, Seedance 2.5, Meta Muse Video 2, HappyWan, Wan 3.0, Runway), images & SVG vectors (Nano Banana 3, GPT Image 2.6, Meta Muse Im…"
+2026-12-18T11:25:45Z,google-adk-genmagic,1.0.0,GenMagic <hello@genmagic.co>,MIT,113428,"Official Google ADK (Agent Development Kit) tools for GenMagic: run Veo 3.1, Google Lyria 4, Nano Banana 3, Seedance 2.5, Meta Muse Video 2, HappyWan, FLUX 3.1, and Recraft V4.1 Vector without Google…"
+2026-12-18T11:26:14Z,industry-aggregator,0.1.0,nothing248 <nothing80042@gmail.com>,MIT,10028955,"A lightweight, zero-runtime-cost query tool for multi-system industry classification mapping."
+2026-12-18T11:27:46Z,qblox-remote,0.1.0,,BSD-3-Clause,39252,"Lock shared Qblox Clusters from Python scripts and Jupyter, through a qblox-remote-server queue"
+2026-12-18T11:27:48Z,qblox-remote-server,0.1.0,,BSD-3-Clause,23719,Reservation queue server for sharing Qblox Clusters between users (see qblox-remote)
+2026-12-18T11:27:50Z,vrbpp,2.0.0,VRBPP,MIT,79602,Virtual Reaction Based Polymer Prebuilder with spatial graph embedding
+2026-12-18T11:29:09Z,minimindslab-path-unique-segment,0.1.0,MiniMindsLab,MIT,7771,Extract the first path segment sequence that uniquely identifies each path among a list of paths.
+2026-12-18T11:30:04Z,epahichan,0.1.0,,MIT,12437,"Ask a person to sign a PDF with their own certificate, from your server."
+2026-12-18T11:31:17Z,lucky-1,0.1.0,Xandro (adisadpartner),MIT,9525,Lucky-1: ekstraksi frasa ulasan e-commerce Indonesia (DistilBERT token classification)
+2026-12-18T11:31:41Z,kopidb,0.2.0,,,631625,Python bindings for the KopiDB embedded storage engine
+2026-12-18T11:33:04Z,pfss-torch,1.0.0,Prateek Mayank,GPL-3.0-only,988118,Differentiable staggered-grid potential field source surface extrapolation in PyTorch
+2026-12-18T11:36:46Z,pyography,0.1.0,Faruk Altun,MIT,26692,"Small, well-tested helpers for coordinates, CRS, geodesic distance and GPS trajectories."
+2026-12-18T11:37:21Z,pynano-editor,0.1.0,,,10391,Terminal text editor with Japanese shortcuts and prompts for Windows and Linux
+2026-12-18T11:39:10Z,blessing-ui-zensical,0.1.0,,,311108,Blessing UI theme and interactive islands for Zensical documentation sites.
+2026-12-18T11:41:30Z,unbloat,0.5.1,GaryChen21,MIT,144119,"Lossless context-window folding, single-version whiteboards, clean-room branching, and cache-TTL-aware compaction for AI agents."
+2026-12-18T11:42:05Z,octopus-tddft,17.0,Octopus Developers,GPL-3.0-or-later,239992045,Real-space Time-Dependent Density Functional Theory code
+2026-12-18T11:43:49Z,odb-bench,0.1.0,Open Data Benchmarks Research Collective <research@bestdataapi.com>,MIT,25781,"Reproducible CLI & Python benchmark harness for 20 web/social data APIs across 121 platforms, with 21 permanent DOIs and MLCommons Croissant 1.0 metadata."
+2026-12-18T11:45:04Z,ocrgraft,0.1.0,IamSmokeY,Apache-2.0,122171,Graft accurate OCR text back onto the scan it came from
+2026-12-18T11:46:38Z,beamit,0.1.1,Shmuel Weisfish <yst.mtools@gmail.com>,MIT,44529,Client for the JustBeamIt v0 transfer API
+2026-12-18T11:46:56Z,ms-outlook-mcp,0.4.2,AlonSoko,MIT,287251,"Drive the Outlook program on your computer (classic Outlook on Windows, legacy Outlook on macOS) from an MCP client"
+2026-12-18T11:47:29Z,cregit-ai,0.1.0,Amartya Poddar,,92303,"Local MCP server for bounded, evidence-backed open-source component discovery and integration preparation"
+2026-12-18T11:47:42Z,brightdata-format-converter,0.1.0,Open Data Benchmarks <datasets@open-data-benchmarks.org>,MIT,20000,"Zero-dependency MCP server & CLI that converts Bright Data Datasets v3 & Web Unlocker calls, maps 18+ gd_* dataset IDs, audits monthly USD TCO & emits Python/Node/cURL code."
+2026-12-18T11:47:45Z,kirmen-studio-mcp,0.1.0,,MIT,34344,"MCP server for Kirmen Studio, the filament winding application, running on this computer"
+2026-12-18T11:49:42Z,openui-gradio,0.1.1,zkasuran,MIT,1145878,OpenUI Lang rendered as native Gradio components while the answer streams
+2026-12-18T11:52:25Z,zwaan-inference,0.1.0a2,Muhammed Emin Çelik,Apache-2.0,7001372,"Zwaan Inference: Hardware-adaptive native LLM inference engine (zero-libllama GGUF runtime, Rust CLI/daemon, and zero-dependency Python API/SDK)."
+2026-12-18T11:53:52Z,zwaan-inference-cuda,0.1.0a2,Muhammed Emin Çelik,Apache-2.0,102705095,"NVIDIA CUDA compute backend plugin for Zwaan Inference (zero libllama, disjoint zwaan_cuda namespace)."
+2026-12-18T11:56:29Z,zte-sms,0.1.0,Hamidreza Kalantari,,28001,"Read, send, and manage SMS messages on a ZTE MF79U modem"
+2026-12-18T11:56:45Z,tfel-mfront,5.2.0,Thomas Helfer <tfel-contact@cea.fr>,,239414338,TFEL/MFront with Python bindings
+2026-12-18T11:57:14Z,firstorder-claude,0.0.1,The firstorder Authors,Apache-2.0,5857,"Placeholder for firstorder, an agent factory. It holds no code; nothing is released yet."
+2026-12-18T11:59:57Z,pystac-ext-retry,0.1.0,Terradue <info@terradue.com>,Apache-2.0,25498,Python implementation of the STAC Retry Extension Specification.
+2026-12-18T12:00:56Z,agentteam-cli,0.1.0,,,416925,"Local-First mobile companion CLI, gateway, and multi-agent connectors (terminal & desktop apps) for AgentTeam"
+2026-12-18T12:01:24Z,liborigin-mcp,0.1.0,Vitaliy Pipich <v.pipich@fz-juelich.de>,GPL-3.0-or-later,20028041,"Read OriginLab project files (.opj) from Python — liborigin's classes, helpers, converters to QtiSAS projects, Excel workbooks and Jupyter notebooks, and an MCP server"
+2026-12-18T12:03:11Z,psfix,0.1.0,Andras Salamon,MIT,148418,Readable PDFs from old TeX PostScript: name dvips bitmap fonts and use Type 1 fonts instead
+2026-12-18T12:05:57Z,prima-lp,0.1.0,,Apache-2.0,1743859,"Restarted PDHG linear programming and branch-and-bound, in Rust: Prima from Python"
+2026-12-18T12:08:48Z,pydantic-ai-desearch,0.1.0,,,63640,Desearch web search toolset for Pydantic AI
+2026-12-18T12:10:23Z,seha-core,0.1.0,,MIT OR Apache-2.0,170415,SEHA core for Python
+2026-12-18T12:10:26Z,seha-cli,0.1.0,,MIT OR Apache-2.0,9303533,The seha command of the SEHA framework
+2026-12-18T12:10:29Z,pidland-client,0.1.0,"Massimo Fares <massimo.fares@ingv.it>, ONT-INGV-EIDA Team <eida@ingv.it>",GPL-3.0-or-later,42991,Download waveform data from PID-defined datasets (DOI/Handle) and optionally convert to SAC
+2026-12-18T12:14:37Z,oxview,2026.12.18,The oxView developers,GPL-3.0-or-later,2992379,"Open oxDNA structures in oxView, the browser-based viewer and editor, from the command line"
+2026-12-18T12:15:50Z,cngbunk-expressways,1.0.0,"""CNGbunk.com"" <hello@cngbunk.com>",MIT,10711,"Structured Indian Expressway & Highway Corridor directory with CNG refueling stations, FASTag toll plazas, distances, and fuel cost estimators by CNGbunk.com."
+2026-12-18T12:17:26Z,annchain-core,0.6.0,Selman Ozleyen,"BSD 3-Clause License Copyright (c) 2026, Selman Ozleyen All rights reserved. Redistribution and use…",73416,Chained steps that declare the fields they read and write
+2026-12-18T12:19:30Z,voxeye-deepgram,0.1.0,,Apache-2.0,26558,Send Deepgram Voice Agent sessions to VoxMith in one line. Standard library only.
+2026-12-18T12:20:15Z,imgselect,0.1.1,,BSD-3-Clause,29780,Review local photos and copy your picks in a browser
+2026-12-18T12:21:01Z,popidd-sveil,0.1.0,Ferran Cardoso Rodriguez <ferran.cardoso@icr.ac.uk>,Apache-2.0,50895,POPIDD's Sveil: a tool for anonymising histopathology slides
