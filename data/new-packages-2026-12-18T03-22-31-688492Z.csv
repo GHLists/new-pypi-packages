@@ -1,0 +1,32 @@
+created_at,package,version,author,license,size,summary
+2026-12-18T02:23:35Z,ephysflow-agent,2.0.4,Liu Xiaodong <greg.xd.lau@gmail.com>,MIT,338988,"Zero-Fork AI research skill, reference playbooks, and statistical exit validator for EphysFlow."
+2026-12-18T02:24:06Z,cyberagest,0.1.0,CyberAgest,MIT,6796,Official Python client for the CyberAgest Developer API
+2026-12-18T02:24:12Z,ppyy,0.1.0a1,Tony Lee,,67886,"Pick Paths, Yield Your Way. An interactive, programmable dependency resolver for Unix."
+2026-12-18T02:34:17Z,merkletape,0.1.0,Sushovan Mandal,MIT,635917,"Verifiable deterministic replay, forking and fault injection for tool-using LLM agents"
+2026-12-18T02:34:19Z,dataflow-guard,0.1.0,Sushovan Mandal <122655209+sushovan-gh@users.noreply.github.com>,MIT,920304,Lakehouse/SQL-to-MCP Information-Flow Control & Quantitative Declassification Firewall for Tool-Using Agents
+2026-12-18T02:34:36Z,capweave,0.1.0,Sushovan Mandal <122655209+sushovan-gh@users.noreply.github.com>,MIT,52020,"Decentralized, Sender-Constrained Cryptographic Capability Delegation and Cascade-Revocation Engine for Multi-Agent AI Systems"
+2026-12-18T02:35:38Z,iruka-eval,0.1.0,Preet Sidhu,MIT,109055,"An eval harness for LLM structured extraction: matching, name normalization, polarity, an error taxonomy and a frozen ruler."
+2026-12-18T02:35:45Z,aeroguard,0.2.0,Sifa Aurahman,MIT,886869,"Remaining Useful Life prediction with prediction intervals for turbofan engines (NASA C-MAPSS, simulated data)."
+2026-12-18T02:35:50Z,sdsge-openblas,0.3.34.481.0,,"BSD 2-Clause License Copyright (c) 2021, MacPython All rights reserved. Redistribution and use in s…",29636980,Provides OpenBLAS for python packaging
+2026-12-18T02:36:46Z,licanius-records,0.12.1,,MIT,7181578,Native validation of Python records for Licanius
+2026-12-18T02:37:42Z,baseballpy,0.1.0,Blaine Winslow,GPL-3.0-or-later,3056295,"Fast, modular, and strongly-typed baseball data ingestion layer for Statcast, MLB API, Lahman, Chadwick, and Retrosheet into DuckDB, Polars, PyArrow, and dlt."
+2026-12-18T02:38:33Z,claimproof-sql,0.1.0,Sushovan Mandal,MIT,937337,"Execution-Time Provenance, Silent-Assumption Auditing & Invariant Verification Engine for Autonomous Data and Analytics Agents"
+2026-12-18T02:38:36Z,ach-cli,3.1.0,AshraArc,MIT,195454,"Ach! (Archive Chat History) — Zero-dependency, secret-safe session memory, fuzzy TUI, context handoff, and MCP server for Claude Code, Codex, Gemini CLI, Antigravity, and Aider"
+2026-12-18T02:40:18Z,lobdown,0.0.1,,,1788,Lobdown Client
+2026-12-18T02:41:20Z,pivot-api,0.1.0,,MIT,10619,"Thin Python client for the DocuPivot and PicsPivot API: PDF and image tools, chaining, webhooks."
+2026-12-18T02:41:22Z,mergeodds,0.1.0,Prawal Pokharel,MIT,550953,"How a GitHub repository really treats pull requests from outside contributors, and the rules a newcomer has to meet."
+2026-12-18T02:45:20Z,compliahead,23.0.0,Jeffrey Michael Johnson,Apache-2.0,2182565,"Autonomous socketless AI compliance micro-kernel, gap checker, and multi-vector publishing gate."
+2026-12-18T02:50:11Z,aucc,1.0.0,Pablo Andretta Jaskowiak,BSD-3-Clause,10038,"Area Under the (ROC) Curve for Clustering (AUCC), a clustering validation measure."
+2026-12-18T02:52:08Z,appweft,0.4.1.post1,,Apache-2.0,618531,"Local MCP bridge for Claude Code, ChatGPT Desktop and Codex"
+2026-12-18T02:53:39Z,hillab,0.17.0,Jonathan Beri,Apache-2.0,2046241,"Purpose-built CI/CD for embedded software: plans, stations, hardware tests and reports"
+2026-12-18T02:54:29Z,yoondb,0.4.0,,MIT,6055182,Single-file embedded Rust knowledge graph DBMS & deterministic context compiler
+2026-12-18T03:02:01Z,geo-seo-kit-mcp,0.3.3,"ParaProServices, LLC",MIT AND CC-BY-SA-3.0,174842,"Read-only MCP tools for answer extractability, brand claims and source freshness"
+2026-12-18T03:02:03Z,open-legal-mcp,0.1.1,"ParaProServices, LLC",MIT,45937,"Offline Oklahoma Open Records Act (ORA, 51 O.S. § 24A.1 et seq.) public sources and citation format MCP servers"
+2026-12-18T03:06:04Z,reliwise,0.1.0,Marcos de Paula,MIT,214582,"Reliability engineering in Python: life data analysis, reliability growth, accelerated testing, RBD, FMEA and fault trees, with the method decisions written down where the code makes them."
+2026-12-18T03:11:44Z,saferecover,0.1.0,Abdulaziz Jadeer,Apache-2.0,28687,"Account recovery that is safe by default: race-safe reset codes, per-account locking, waiting period, this-wasn't-me cancel, post-reset freeze. SQLite and PostgreSQL."
+2026-12-18T03:14:25Z,devstats-mcp,0.1.0,Amano-Tooko,MIT,46923,"MCP server for live open-source project stats: GitHub traffic/stars, npm and PyPI downloads."
+2026-12-18T03:14:40Z,epy-ng-reader,2026.12.18,Benawi Adha,GPL-3.0,276738,Terminal ebook reader (epy-ng)
+2026-12-18T03:17:36Z,song16,0.1.0,,Apache-2.0,582891,"Verifiable score notation: parser, lint validator, MIDI/MusicXML export"
+2026-12-18T03:20:10Z,django-saferecover,0.1.0,Abdulaziz Jadeer,Apache-2.0,36025,"Account recovery that is safe by default, for Django (race-safe codes, waiting period, this-wasn't-me, post-reset freeze)."
+2026-12-18T03:20:45Z,henstruct,0.2.0,HENDOI TECHNOLOGIES PRIVATE LIMITED <support@hendoi.com>,LicenseRef-Proprietary,18979,"Official HENSTRUCT Python SDK (HST-SDK-001) — core linear static FEA: capabilities, setup, solve, results."
+2026-12-18T03:21:09Z,licanius-json,0.12.1,,MIT,7069956,Native validation of UTF-8 JSON documents for Licanius
