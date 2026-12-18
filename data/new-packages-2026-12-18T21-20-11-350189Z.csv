@@ -1,0 +1,44 @@
+created_at,package,version,author,license,size,summary
+2026-12-18T20:20:55Z,lost-code-cex-alerts,0.2.0,,MIT,79373,Drop-in dependency for centralized exchanges: read-only watcher for lost-code and codebase-change events in the public GitHub repositories of CEX-listed tokens
+2026-12-18T20:21:50Z,finesse-self.py,1.0.0,finesse,MIT,7281,"Discord account login with email/phone + password: hCaptcha (2captcha), TOTP 2FA and new-location email approval handled automatically."
+2026-12-18T20:23:39Z,notes-to-flashcard,0.1.2,,,6364,Turn study notes into Q&A flashcards using Gemini
+2026-12-18T20:26:46Z,perspective-connect-agent,0.1.0,,Apache-2.0,11161,Receive agent inbox events and reply from a Python host
+2026-12-18T20:30:43Z,mathillustrator,0.1.0,Simone Conradi,Apache-2.0,226460,Explore new mathematics in marimo by writing only the definition of an object.
+2026-12-18T20:33:39Z,taintwise,0.5.1,Emre Sel,MIT,224810,"Trace the taint, prove the bug: pattern pre-scan + LLM-verified SAST findings."
+2026-12-18T20:37:30Z,lunaxgram,1.0.0,,MIT,12789,Python library for LunaxGram bots
+2026-12-18T20:38:05Z,exegesy,0.1.0,,MIT,11426438,Python SDK for the Exegesy search API (NDJSON streaming).
+2026-12-18T20:38:58Z,oxiport-pyspellchecker,0.1.0,,MIT,60414194,Rust-powered drop-in replacement for pyspellchecker
+2026-12-18T20:43:46Z,iac-deployer-policy-mcp,0.1.0,Kevin Brockhoff,Apache-2.0,323982,"MCP server returning least-privilege permissions per Terraform resource for plan, apply and destroy"
+2026-12-18T20:46:58Z,fusionfall-reborn-tools,1.7.1,FusionFall Reborn Open-Source Project,MIT,9511,Official SHA-256 release verifier and modding JSON validator for the open-source FusionFall Reborn project (fusionfallreborn.com).
+2026-12-18T20:48:16Z,libchatbackups,0.2.0,,MIT,25647142,"Structured backup parse, edit, convert and write for AI chat clients"
+2026-12-18T20:48:21Z,nembus,0.0.0,,,1593,Nembus SDK. Placeholder: the real release is coming soon.
+2026-12-18T20:49:03Z,cvecat-mcp,0.1.0,cve.cat,MIT,69388,"MCP server for cve.cat: is this vulnerability exploited, by whose account, and what should I do about it?"
+2026-12-18T20:52:28Z,placapi,0.1.0,PlacApi <soporte@placapi.com>,MIT,40598,"Cliente oficial de PlacApi: RUNT, SIMIT, SOAT, tecnomecánica, FASECOLDA y RUES de Colombia desde Python."
+2026-12-18T20:55:31Z,evie-m-optim,0.1.0,Anonymous,MIT,14452,"EVIE-M: covariance-aware, objective-progress-preserving projected Adam"
+2026-12-18T20:55:42Z,mountkit,0.0.1,Zach Gazak <jzg@alum.mit.edu>,,2898,Axis-level streaming control and health telemetry for telescope mounts.
+2026-12-18T20:56:17Z,sqb-gs-sdk,1.0.0,SideQuest <raf@side-quest.bar>,MIT,34754,"SideQuest game SDK for Python: leaderboards, achievements, screenshots and the signed-in player on SideQuest game stations."
+2026-12-18T20:57:20Z,lighter-points-mcp,1.0.1,lighter-points,MIT,6767,"MCP server for Lighter points: wallet points, leaderboard rank and account stats for Claude, Cursor and any MCP client."
+2026-12-18T20:57:34Z,pyganiser,0.1.0,Ritchie Mwewa,MIT,3574,Dummy package for pyganizer
+2026-12-18T20:58:36Z,deskinfer,0.0.2,,Apache-2.0,34065,DeskInfer: LLM inference on a desktop workstation. Early release: hardware check only.
+2026-12-18T20:58:58Z,bou-memory,0.1.0,Josep Maria Formentí Serra,MIT,205004,Permanent plain-text memory of conversations with coding agents
+2026-12-18T20:59:02Z,compass-graph,0.0.1,Niku Singh,,2512,Placeholder reserving the name 'compass-graph' for the Code Compass project.
+2026-12-18T20:59:08Z,nembus-agents,0.0.0,,,1681,Reserved by the Nembus team. See the nembus package.
+2026-12-18T20:59:10Z,nembus-ai,0.0.0,,,1637,Reserved by the Nembus team. See the nembus package.
+2026-12-18T20:59:12Z,nembus-api,0.0.0,,,1648,Reserved by the Nembus team. See the nembus package.
+2026-12-18T20:59:18Z,pymeshtc,1.0.0,"""Benjamin L. Morbeck"" <bmorbeck@usgs.gov>, Collin Cronkite-Ratcliff <ccronkite-ratcliff@usgs.gov>",,61937,Computing gravity terrain corrections in Python using quadtree meshes.
+2026-12-18T21:00:23Z,compass-knowledge,0.0.1,Niku Singh,,2580,Placeholder reserving the name 'compass-knowledge' for the Code Compass project.
+2026-12-18T21:00:32Z,compass-core,0.0.1,Niku Singh,,2510,Placeholder reserving the name 'compass-core' for the Code Compass project.
+2026-12-18T21:00:38Z,compass-map,0.0.1,Niku Singh,,2507,Placeholder reserving the name 'compass-map' for the Code Compass project.
+2026-12-18T21:02:42Z,ms-manuscript,0.1.1,,MIT,116130,"Compile numbered markdown chapters into one markdown file, an HTML book, word-count stats, and a manuscript-format .docx"
+2026-12-18T21:03:50Z,ngrr,0.3.0,Alvaro Leiva Geisse,MIT,274657,Build Native Instruments Guitar Rig 7 presets (.ngrr) from TOML sheets
+2026-12-18T21:04:45Z,gist-sdk,1.0.0,Gist,MIT,96153,Official Python client for the Gist REST API
+2026-12-18T21:06:22Z,levytayshun,0.1.0,Josh Bailey,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",114864,"The C64 host of deity-informant's 6502 lifter over vagrant-moses: device model, machine description, oracle, checks, SMC scenarios and the C64 6502 to C translation"
+2026-12-18T21:06:46Z,hartography,0.1.0,Esteban Carisimo,MIT,209708,"Load a website in Chrome, capture its HAR, and report where it is hosted: providers, DNS and certificates."
+2026-12-18T21:08:15Z,ml-BASIC,0.1.0,Ayush Kumar Biswal,MIT,402988,"A BASIC for the age of machine learning: learn and build ML with ordinary Python loops, plain names and no dependencies."
+2026-12-18T21:10:52Z,eddieland-louvre,0.1.0,Edward Jones <e@eddie.land>,MIT,5909008,"A hosted artifact platform: agents publish pages, people comment on them, agents read the comments."
+2026-12-18T21:11:25Z,mlflow-stages,0.3.1,Valerio Siniscalco,MIT,278203,Typed stage and resumable row caching for MLflow pipelines.
+2026-12-18T21:12:06Z,bezier-fitting,0.1.0,Ibrahim H.I. Abushawish,"MIT License Copyright (c) 2026 Bezier Fit contributors Permission is hereby granted, free of charge…",71480,"N-dimensional Bezier curve and tensor-product fitting with SVD/QR least squares, analytical gradients, Bernstein integration, and companion-matrix root finding"
+2026-12-18T21:14:50Z,langchain-roamhq,0.1.0,Wonder Inventions <developer@ro.am>,Apache-2.0,19588,"LangChain tools for Roam, the virtual office, loaded from Roam's hosted MCP server."
+2026-12-18T21:15:19Z,aioforgejo,0.1.0,,Apache-2.0,15851,Asynchronous Python client for the Forgejo API
+2026-12-18T21:18:47Z,vayno-integration,0.1.1,,MIT,74228,Beta: server library and command line tool for VAYNO Integration (the service is not open yet)
+2026-12-18T21:19:08Z,enigma-stego,1.0.0,,MIT,25082,"Audio steganography library using DSSS framing, embedding, and decoding."
