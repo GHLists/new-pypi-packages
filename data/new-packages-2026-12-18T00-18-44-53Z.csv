@@ -1,0 +1,25 @@
+created_at,package,version,author,license,size,summary
+2026-12-17T23:19:04Z,pamanslot-sdk,1.0.0,Kingdev88 Owner <tommywayanda@gmail.com>,MIT,4155,Official PAMANSLOT 2027 digital reservation & link status helper SDK for pamanslot-booking.com
+2026-12-17T23:21:06Z,complex-orthant-ode,0.1.0,Jacob Sussman,Apache-2.0,29892,Deterministic Plackett/Schlafli Pfaffian ODE solver for real (high-precision) and complex/oscillatory Gaussian orthant integrals
+2026-12-17T23:21:36Z,hap-watermark,0.1.0,"Superbill, Inc.",Apache-2.0,48722,Telephony-robust DSSS audio watermarking (64/128-bit payloads over 8 kHz phone calls) behind a pluggable embedder/detector SPI
+2026-12-17T23:23:57Z,syncproof,0.2.1,Christian Sada,Apache-2.0,156326,Replay connector failures and reconcile source and destination snapshots
+2026-12-17T23:24:05Z,nxrt-server,0.1.0.dev7,Justin Chu,MIT,29844515,Native ONNX command-line generation tool and OpenAI-compatible server
+2026-12-17T23:25:44Z,plebe,0.1.0,tonyo,Artistic-2.0,43828,"Use two versions of the same library in one Python program, each with its own dependencies. No more dependency hell."
+2026-12-17T23:27:23Z,idwick,0.3.0,NvcLab,MPL-2.0,109216,"Thin OpenAPI-backed Python SDK for idwick (OIDC, EdDSA JWT/JWKS verification, internal APIs, and FastAPI integration)"
+2026-12-17T23:32:07Z,tabgym,1.0.0,"Shoham Grunblat, Alan Arazi, Eilam Shapira, Ofir Lindenbaum, Roi Reichart","MIT License Copyright (c) 2026 Shoham Grunblat Permission is hereby granted, free of charge, to any…",3455523,Post-training and evaluation of LLMs for few-shot tabular learning.
+2026-12-17T23:36:33Z,jennings-handler,0.1.0,Josh Bailey <josh@overlyspecific.com>,Apache-2.0,28163,"The C64 reverse-engineering app: load any C64 file (PRG, VICE snapshot, .sid, disk and tape images, archives), run it for facts and disassemble it with dejennings."
+2026-12-17T23:37:07Z,inspectai-cli,0.1.0,inspectai contributors,MIT,269795,"Watch CPU, memory and GPU usage of chosen lines of Python, trace which AI agent called which, and inspect model files, from the command line."
+2026-12-17T23:40:15Z,mbobook,0.1.0,Forrest G. Henslee,MIT,1328391,"Limit order book reconstruction from market-by-order data, in Python and Rust, validated against Databento."
+2026-12-17T23:40:48Z,airship-warehouse-activation,0.1.0,Airship,Apache-2.0,182830,"Act on your warehouse data in Airship: tags, Custom Events, attributes, Sequence entry and push-to-scene"
+2026-12-17T23:40:50Z,langchain-slfguardian,0.1.1,SLF Guardian <team@slfguardian.com>,MIT,18054,SLF Guardian security-check tools for LangChain agents
+2026-12-17T23:44:33Z,zox,0.1.0,,Apache-2.0,5630370,A uv-native Python task runner that resolves its plan before running anything
+2026-12-17T23:45:05Z,exact-pi,0.1.1,Nobodyasidentity,MIT,11655,"Arbitrary-precision π constant with exact digit indexing, BBP hex jump, search, streaming, and MPFR math."
+2026-12-17T23:45:29Z,ocotillo-shotgun,0.1.1,,,36746,"The ShotGrid Python API for Ocotillo Scheme, with an embedded query language and callable records"
+2026-12-17T23:46:26Z,theme-detect,0.1.0,Al Sweigart <al@inventwithpython.com>,MIT,17987,"Detect whether the OS is set to light mode or dark mode (Windows, macOS, Linux)."
+2026-12-17T23:48:04Z,theocurve,0.1.0,TheoCurve Engineering,MIT,17960,Official Python client and SHA-256 proof verifier for the TheoCurve 0.00%-vig theoretical fair-value & strike-curve API.
+2026-12-17T23:50:38Z,stackfork,0.1.1,,MIT,156001,"Boot your whole dev stack once on Modal, snapshot it, and fork it in under a second for every test run. No local Docker."
+2026-12-17T23:53:25Z,watson-chem,0.1.0,Evert Nasedkin <nasedkinevert@gmail.com>,MIT,88725,Elemental abundances from measured molecular abundances with (quenched) FastChem equilibrium chemistry and MCMC
+2026-12-18T00:03:34Z,openfm,0.2.0,Nuosis,FSL-1.1-MIT,33371,"CLI for openFM — query, edit, run scripts, and author native .fmp12 schema, calculations, scripts, and layouts over HTTPS"
+2026-12-18T00:16:46Z,passplan,0.1.0,Parsa Riahi,Apache-2.0,125041,Vendor-neutral satellite imaging-opportunity and pass planner for Earth observation
+2026-12-18T00:16:47Z,eo-data-mcp,0.1.0,Parsa Riahi,Apache-2.0,128149,Vendor-neutral Earth observation MCP server and a conformance kit for geospatial MCP tools.
+2026-12-18T00:16:47Z,eo-provenance,0.1.0,Parsa Riahi,Apache-2.0,88374,"Per-tile provenance manifests and a licence roll-up for Earth-observation data, plus a register of geospatial model-weight licences."
