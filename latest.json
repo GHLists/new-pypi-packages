@@ -1,20 +1,27 @@
 {
   "list": {
-    "count": 31,
-    "from": "2026-12-18T02:22:06.245199Z",
-    "path": "data/new-packages-2026-12-18T03-22-31-688492Z.csv",
-    "to": "2026-12-18T03:22:31.688492Z"
+    "count": 20,
+    "from": "2026-12-18T03:22:31.688492Z",
+    "path": "data/new-packages-2026-12-18T04-18-57-54294Z.csv",
+    "to": "2026-12-18T04:18:57.54294Z"
   },
   "pending": [
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-18T00:26:07Z",
       "package": "actocodes-template",
       "since": "2026-12-18T00:18:44.53Z",
       "version": "0.1.11"
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-18T03:23:26Z",
+      "package": "browze-py",
+      "since": "2026-12-18T03:22:31.688492Z",
+      "version": null
     }
   ],
-  "serial": 45309129,
+  "serial": 45310813,
   "source_truncated": false,
-  "window": "2026-12-18T03:22:31.688492Z"
+  "window": "2026-12-18T04:18:57.54294Z"
 }

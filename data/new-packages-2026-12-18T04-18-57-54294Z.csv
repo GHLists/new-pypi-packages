@@ -1,0 +1,21 @@
+created_at,package,version,author,license,size,summary
+2026-12-18T03:22:33Z,licanius-arrow,0.12.1,,MIT,11031283,Native validation of CPU Arrow data for Licanius
+2026-12-18T03:23:14Z,harnesstat,0.3.0,,MIT,57729,"Your AI coding stats as a character sheet: level, XP, badges and a story card for Claude Code, Codex, opencode and Antigravity CLI"
+2026-12-18T03:25:27Z,amr-cockpit,0.2.0,,Apache-2.0,1463947,"Drive an autonomous mobile robot from the browser: cameras, keep-out zones, navigation, safety limits."
+2026-12-18T03:28:25Z,wonderland-coldmail-lite,0.1.0,Wonderland Developer Tools <wonderlandai.support@gmail.com>,MIT,23245,"Dependency-free cold email guardrails for Python: SPF/DKIM/DMARC check, one-click unsubscribe headers, compliance footer and a SQLite suppression list."
+2026-12-18T03:31:09Z,cakra-cli,0.1.0,Zyvex,MIT,3400406,Cakra: AI coding agent for the terminal (Rust TUI + Python agent)
+2026-12-18T03:35:09Z,predict-then-compile-mcp,2.3.0,Sudheer Kumar Vallandas <vallandassudheer@gmail.com>,Apache-2.0,1996,MCP server for Predict-then-Compile: check an agent action against a YAML policy over stdio.
+2026-12-18T03:36:19Z,twdiw-verify,0.1.0,Biglup Labs,Apache-2.0,8893965,"Offline verifier for Taiwan Digital Identity Wallet credentials, presentations and status lists. Unofficial."
+2026-12-18T03:38:05Z,pqaudit,1.5.0,PostQuantum Commons,MPL-2.0,179571,"Zero-dependency post-quantum readiness auditing for code, configs, live TLS/STARTTLS, and SSHv2 (PostQuantum Commons)."
+2026-12-18T03:38:59Z,findatrix,0.1.0,,MIT,140336,"Financial and economic data from Alpaca, Alpha Vantage, SEC EDGAR, FRED, Excel, and Yahoo Finance for xlwings Lite and Python"
+2026-12-18T03:39:09Z,second-brain-app,0.0.1a0,Alex Al-Saffar <programmer@usa.com>,,3541,"Local app for your second brain: Markdown memory, voice calls, agent workers, and connectors."
+2026-12-18T03:40:59Z,tmd-grammers,0.6.0,,MIT,19051081,"Async Python client and a local Grammers user-session worker for Windows, Linux and macOS"
+2026-12-18T03:44:50Z,midiscope,0.1.0,,Apache-2.0,26333,"Read and reshape MIDI files from the terminal: summary, diff, mute/solo, loop, transpose, search, score"
+2026-12-18T03:46:13Z,sec-form4-insider,0.1.0,,MIT,9521,"Zero-dependency offline SEC EDGAR Form 4 XML parser, 10b5-1 & C-suite behavioral signal classifier, ticker sentiment rollup, and cluster-buy detector for Python."
+2026-12-18T03:50:56Z,ferric-ppl-offline,0.4.0,The Ferric AI Project Developers,MIT OR Apache-2.0,13589445,"The Rust crates ferric-ppl compiles models with, so that it needs no network access."
+2026-12-18T03:51:05Z,ferric-ppl,0.4.0,The Ferric AI Project Developers,MIT OR Apache-2.0,336022,"Ferric probabilistic models from Python: write a model in Rust, sample from it into pandas."
+2026-12-18T03:51:06Z,ubuntudisk,0.1.1,UbuntuDisk Developers,MIT,46084,"Windows-like disk management for Ubuntu: list, shrink, expand, and create partitions from the terminal (online where supported)."
+2026-12-18T04:02:04Z,citeproof,0.1.0,CiteProof contributors,MIT AND CC-BY-SA-3.0,13998882,"Deterministic, rule-based bibliography verification and citation auditing (no AI/ML at runtime)."
+2026-12-18T04:04:00Z,ndbscan,1.0.0,Kevin Cutler <kevinjohncutler@outlook.com>,MIT,21480148,Exact parallel DBSCAN for points in any number of dimensions
+2026-12-18T04:12:11Z,cosmo-datamind-mcp,1.1.2,Jinze Yu,Apache-2.0,21135,"MCP server for COSMO DataMind: look up business concepts and metric definitions, query certified metrics, and check agent-written SQL before it runs."
+2026-12-18T04:17:48Z,envtrace,0.1.0,Ayush Kumar Biswal,MIT,57405,"Generate a .env.example for any Python project by reading its code, including the variables SDKs like OpenAI read on their own."
