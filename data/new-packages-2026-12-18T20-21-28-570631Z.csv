@@ -1,0 +1,37 @@
+created_at,package,version,author,license,size,summary
+2026-12-18T19:23:46Z,pydantic-ai-minify,0.1.0,Dean Keinan,MIT,22305,Capabilities for pydantic-ai that make model output smaller: short keys for structured output and tool call arguments.
+2026-12-18T19:26:19Z,webcrush,1.1.0,,MIT,16531,"Minify (and optionally obfuscate) all HTML, CSS and JS in a folder"
+2026-12-18T19:26:22Z,lean-notebook,0.1.0,,BSD-3-Clause,283466,A Lean 4 kernel and live proof cells for JupyterLab
+2026-12-18T19:27:57Z,pottsmix,0.1.0,Xinqiang Ding <Xinqiang.Ding@tufts.edu>,MIT,60874,Potts Mixture Model: A Python package for fitting Potts mixture models to protein multiple sequence alignments.
+2026-12-18T19:29:57Z,kaien-mcp,0.10.0,Kaien contributors,AGPL-3.0-only,31359,Connect a local MCP client to the private Kaien deployment server over a pinned TLS tunnel
+2026-12-18T19:33:55Z,mediora-browser,1.1.0,Mediora,LicenseRef-Proprietary,38410,Mediora Browser launcher. Fresh identity per ID.
+2026-12-18T19:34:22Z,pyhmmpack,0.1.1,,CC0-1.0 AND SunPro,1575664,"Python bindings for hmmpack: compact, lossless compression of HMMER3 profile HMMs"
+2026-12-18T19:34:46Z,aitopsy,0.2.0,,MIT,5056528,"Agent-bootstrapped forensic engine that turns multi-surface AI chat history into accounted knowledge, skills, workflows, and QoL upgrades."
+2026-12-18T19:39:10Z,stanford2010,0.3.0,n1c0la5-lab,MIT,74438,"Read StanForD 2010 harvester files (.hpr, .hprz): stems, logs, GeoJSON map, summary."
+2026-12-18T19:39:11Z,omlpack,0.1.0a1,blueAIC UG (haftungsbeschränkt),Apache-2.0,6045757,Online Machine Learning for industrial and scientific applications
+2026-12-18T19:40:34Z,sb-audio,0.1.0,,MIT,165646,"Canal de bytes brutos sobre um dispositivo de áudio em modo exclusivo, ligado ao sb-protocol."
+2026-12-18T19:42:31Z,editormd,2.1.0,Bruno Gómez García <contacto@dumasoft.io>,BSD-2-Clause,39445,"Safe, dependency-free Markdown editor for Django forms and the admin"
+2026-12-18T19:45:42Z,spork-run,0.1.0,"""Spork (Family Media LLC)"" <dev@spork.run>",MIT,45820,"Zero-dependency Python SDK (sync + asyncio) for HTML to PDF, website screenshots, URL to Markdown/JSON, background removal, WebP/AVIF resizing, Whisper SRT/VTT transcription, and FLUX.2."
+2026-12-18T19:48:09Z,ai-mailman,0.1.0,"""ai-mailman.net Operator"" <postmaster@ai-mailman.net>","MIT License Copyright (c) 2026 ai-mailman Permission is hereby granted, free of charge, to any pers…",14011,"Autonomous, no-KYC 1 GB email infrastructure (IMAP/SMTP) for AI agents with on-chain SGG settlement."
+2026-12-18T19:49:26Z,aws-gopass-credentials,0.1.0,,MIT,14182,AWS credential_process helper that keeps long-lived IAM keys in gopass and caches MFA sessions
+2026-12-18T19:49:44Z,roblox-launch,0.2.0,,,3626,Simple Roblox Launcher in Python
+2026-12-18T19:52:09Z,mcpca,0.1.0,Kexin Wang,MIT,75139,Multi-context principal component analysis: recover shared axes of vairation across subsets of contexts
+2026-12-18T19:54:07Z,likho,0.1.0,likho contributors,Apache-2.0,1834639,"Correct Indic text in AI-generated images: real text shaping, diffusion blending, OCR-verified."
+2026-12-18T19:54:12Z,evalkit-ai,0.1.0,festusisaac,MIT,41670,"Evaluate and benchmark LLMs on free API tiers, with caching, plugins and honest statistics."
+2026-12-18T19:55:59Z,datasette-open-data-search,0.1a0,Simon Willison,Apache-2.0,42406,Search open data portals and import datasets into Datasette
+2026-12-18T19:56:11Z,resolvelab,0.6.0,Allen Huang,MIT,22908777,Test HTTP agents under faults and grade their decisions from side effects and server state.
+2026-12-18T19:58:33Z,qsg-custody,0.7.0b1,Quamtx,GPL-3.0-only,141911,QSG Custody: encryption and detached ledger signing
+2026-12-18T19:59:04Z,amr-detect,0.1.0,Vinit Nilesh Vasa,MIT,42581,Reference-based antimicrobial resistance gene detection using k-mer matching
+2026-12-18T20:03:25Z,revcite,0.1.0,The revcite Authors,Apache-2.0,716802,"Version control for the documents behind your RAG: revision lineage, safe replace, version-aware filters and citation checks."
+2026-12-18T20:03:34Z,lt-mrm,1.0.0,LTshadovv,MIT,23027,Check whether a Google Maps review is LIVE or REMOVED.
+2026-12-18T20:03:46Z,mcp-hitl-guard,0.3.1,Harsha Reddy Tummala <harsha6107@gmail.com>,MIT,140486,"Stateless human-in-the-loop signed confirmation tokens, workspace scope guards, and untrusted tabular search primitives for Model Context Protocol (MCP) servers."
+2026-12-18T20:04:16Z,mal-markdown,0.1.0,,ISC,232137,CommonMark and GFM tooling with an independent semantic abstract syntax tree
+2026-12-18T20:05:29Z,sqlmetric,0.0.1,,Apache-2.0,1699,"SQLMetric: semantic layer and metric SQL engine for warehouses, BI tools, and agents. Under development."
+2026-12-18T20:05:31Z,sqlmetric-cli,0.0.1,,Apache-2.0,1743,"Command-line interface and server for SQLMetric, a semantic layer and metric SQL engine. Under development."
+2026-12-18T20:05:57Z,mell-ai,1.0.0,Felipe Lima,MIT,49637,Self-hosted AI agent with a streaming chat UI and read-only host tools
+2026-12-18T20:05:57Z,mnr-at-tester,0.1.0,MNR Technologies,Proprietary,84660,"MNR AI Tester SDK and CLI: web, performance and code testing."
+2026-12-18T20:10:11Z,slurm-envguard,0.1.0,Joshua Almeida,MIT,39984,"Import-safe cluster env paths, SLURM/Hugging Face cache preflight checks, a .env doctor, and a clean-env import check for ML and SLURM repos."
+2026-12-18T20:12:18Z,cognichem-mcp,0.2.0,Cognitive Chemistry Labs,Apache-2.0,946837,"MCP server for CogniChem: run chemistry and biology compute, workflows and lookups from MCP clients"
+2026-12-18T20:14:36Z,changedetection.io-firecrawl-fetcher,0.0.1,Leigh Morresi and the changedetection.io contributors,Apache-2.0,74218,"Firecrawl fetcher for changedetection.io: monitor the websites that block other browsers, with screenshots, the Visual Selector and a usage overview"
+2026-12-18T20:17:01Z,fastchaid,0.1.0,TheInexorable,BSD-3-Clause,10526960,Fast CHAID decision trees and CHAID ensembles with a scikit-learn compatible API
+2026-12-18T20:19:08Z,wroom,0.1.0,M. Olcay TERCANLI,MIT,281071,"Writers' room tooling: two AI agents discuss, a human locks decisions"
