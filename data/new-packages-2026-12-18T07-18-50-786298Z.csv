@@ -1,0 +1,29 @@
+created_at,package,version,author,license,size,summary
+2026-12-18T06:20:20Z,fds-audit,0.2.0,Fengguo Wu,MIT,54783,Static checker for silent geometry failures in Fire Dynamics Simulator (FDS) input files
+2026-12-18T06:20:24Z,beatapi-seedance-2-6,0.1.0,BeatAPI <eric@beatapi.io>,MIT,30006,"Zero-dependency Python SDK & Day-1 probe CLI for Seedance 2.6 & Seedance 2.6 Flash via BeatAPI — GET /v1/models launch probe and live seedance-2.5, seedance-2.5-flash & happywan video baselines."
+2026-12-18T06:20:26Z,beatapi-muse-video-2,0.1.0,BeatAPI <eric@beatapi.io>,MIT,33961,"Zero-dependency Python SDK & CLI for Meta Muse Video 2 ($0.01/s, 87.5% off) and Muse Image 2 ($0.008/img) via BeatAPI."
+2026-12-18T06:28:31Z,open-bodem-index,4.4.2,,GPL-3.0-only,10678504,Python port of the Open Bodem Index soil health calculator.
+2026-12-18T06:29:22Z,hushavia,0.3.1,,MIT,48093,"Official Python library for Hushavia bots: handlers, buttons, polling and webhooks, coin invoices, Login with Hushavia."
+2026-12-18T06:31:15Z,elephant-hunter,0.2.7,,,32233776,
+2026-12-18T06:31:18Z,elipsie,1.0.0,Tetragon4D,MIT,8393,The ElipsiE programming language runtime and plugin manager
+2026-12-18T06:32:22Z,dep-admission,0.1.0,tanbopiao,Apache-2.0,24885,开源依赖准入评审算子：五道硬门槛一票否决、五问量尺三档答、三档分流判定，输入侧供应链闸门（P4 真值对账通用封装件）
+2026-12-18T06:33:25Z,iamtashanto-toastory-django,1.0.0,,MIT,68985,Toastory web feedback for Django messages and templates
+2026-12-18T06:36:36Z,gpt-researcher-deepseek,0.1.0,,MIT,14714,DeepSeek Web Search retriever plugin for GPT Researcher
+2026-12-18T06:38:34Z,tython-strict,0.1.0,mihix9375,MIT,204180,Strict TypeScript-like typed superset transpiler and checker for Python
+2026-12-18T06:40:03Z,goodfence,0.14.1,,Apache-2.0,2199296,"Policy gate and structural ratchet that stops coding agents from quietly weakening tests, linters, budgets, or repo rules — SARIF 2.1.0, git hooks, and blind multi-model review across 11 languages"
+2026-12-18T06:43:40Z,nodii-subscription-core,0.1.0,Nodii <ops@nodii.co>,MIT,8497,"Pure subscription state transitions, entitlement and suspension reasons."
+2026-12-18T06:44:20Z,pynaiad,0.1.0,Benedikt Ziegler,MIT,87601500,"Render Mermaid v13 diagrams to SVG without a browser: Python bindings for naiad, a Rust port of Mermaid."
+2026-12-18T06:48:21Z,markitdown-nano-rs,0.1.0,,MIT,14124944,"Blazing-fast drop-in Rust replacement for Microsoft MarkItDown (PyO3 + Rayon, GIL-free)"
+2026-12-18T06:50:29Z,asei-robot,0.1.0,,,964830,Calibrated microphone and loudspeaker arrays for ASEI
+2026-12-18T06:50:30Z,oleembed,0.1.0,sebsalirrosas,MIT,146495,"Attach files to Word documents programmatically: embed Excel, PDF, ZIP as OLE icons in .docx with Python, in the background, without opening Word."
+2026-12-18T06:50:59Z,bombyx,0.1.0,Bombyx Labs <dev@bombyx.network>,Apache-2.0,123431,"Bombyx client SDK: address, transaction codec, order authorizations, contract IDL, node RPC and wallet bridge"
+2026-12-18T06:52:53Z,agent-kanban,0.7.0,Fluxvane,MIT,849591,"Local task board for multi-agent AI work: atomic claims, leases, heartbeats, MCP + CLI + web."
+2026-12-18T06:58:45Z,mrfrank-ghostscan,1.0.3,mrfr8nk,Proprietary,5264,"Ghost V6 scanner: pip install, run with your access code."
+2026-12-18T06:59:07Z,zqm-bearing-iso,1.0.0,ZQM Bearings Technical Team <info@zqmbearings.com>,MIT,14360,"ISO 281 bearing life, tapered-bore K/K30, and thermal clearance reference toolkit by ZQM Bearings"
+2026-12-18T07:00:05Z,priorset,0.0.1,,,1578,Reserved for Priorset. Not yet released.
+2026-12-18T07:00:36Z,robotway-viewer,1.0.0,机器时代（北京）科技有限公司,Apache-2.0,1588354,机器谱 3D 查看器 — 基于 OpenCASCADE (OCP) 与 Qt 6 的 STEP / STL / 网格三维查看与测量工具
+2026-12-18T07:04:42Z,clickhouse-qdk,0.1.1,Ravi Singh,MIT,107779,"A Query Development Kit for ClickHouse: build SQL and DDL in Python, run it, get rows back. Not an ORM."
+2026-12-18T07:14:12Z,alter-sdk-accelo,0.1.0,Alter Team,MIT,18899,Typed Accelo operations through Alter
+2026-12-18T07:14:33Z,napalm-ipp,0.1.0,Christian Manivong <christian@manivong.de>,Apache-2.0,63327,"NAPALM driver for network printers over IPP, any maker, with Epson Web Config; read-only"
+2026-12-18T07:16:30Z,dex-connector-jotform,0.1.0,,MIT,86030,Jotform connector for Dex Flows
+2026-12-18T07:18:00Z,dex-connector-keap,0.1.0,,MIT,82040,Keap connector for Dex Flows
