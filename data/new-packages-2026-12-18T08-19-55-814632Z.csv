@@ -1,0 +1,52 @@
+created_at,package,version,author,license,size,summary
+2026-12-18T07:19:27Z,dex-connector-kit,0.2.0,,MIT,124564,Kit connector for Dex Flows
+2026-12-18T07:22:27Z,a2ui-spectra,0.1.0,,Apache-2.0,255932492,"A debugging and observation tool for the developer of an A2UI agent: attach to the running agent, see every turn, check and preview it, record and replay it."
+2026-12-18T07:23:37Z,tmastertest-platform,3.0.2,JingLong,Business Source License 1.1,38219916,"TmasterTest platform source bundle with the TmasterTest automation kit (CLI, MCP server, skill docs)."
+2026-12-18T07:24:23Z,phoenix-spatial,0.0.1rc1,Rushin Gindra,PolyForm-Noncommercial-1.0.0,4740372,Pan-cancer virtual spatial transcriptomics from routine histology with Phoenix
+2026-12-18T07:27:31Z,acellera-tensornet,2.0.0,Acellera <info@acellera.com>,MIT,113829,TensorNet provides state-of-the-art neural network potentials for molecular systems
+2026-12-18T07:28:49Z,sourced-core,0.4.0,Bilal Ghalib,MIT,138505,"Keep exact words, let a judge propose, record who reviewed, and track permitted use."
+2026-12-18T07:28:51Z,datasette-import-from-url,0.1a0,Simon Willison,Apache-2.0,73561,"Import CSV, TSV and JSON into Datasette from a URL"
+2026-12-18T07:30:30Z,wafflerack,0.0.1,MochaWaffles <mochawaffles.mw@gmail.com>,MIT,10356,"SCPI drivers for SPD3303, DS1054, and SDM3303"
+2026-12-18T07:31:14Z,cve-patchmon,0.1.1,,MIT,395624,"Lightweight private Linux Server Patch, EOL & CVE Monitor with unpatched CVE detection"
+2026-12-18T07:31:59Z,sideroscope,2.0.0,,MIT,706776,"Annotate siderophore genes, biosynthetic/uptake gene clusters, and candidate compounds from microbial genomes, MAGs, and proteins."
+2026-12-18T07:32:01Z,sk8dvlpr-securepayload,4.0.0,sk8dvlpr,MIT,47812,Python SDK untuk SecurePayload protocol v3 (byte-exact dengan PHP core)
+2026-12-18T07:36:12Z,failradar,1.0.0,FailRadar Engineering,Apache-2.0,143224,Universal CI/CD Failure Intelligence & Auto-Triage Platform (Open-Core + SaaS)
+2026-12-18T07:38:09Z,novabene,0.0.1,,,1575,Sidecar annotations for the Unified Astronomy Thesaurus
+2026-12-18T07:39:57Z,langchain-rdx,0.1.0,RDX Data Network,MIT,18638,"LangChain tools for RDX Data Network: pay-per-call crypto market, Web3 security and web utility data for AI agents."
+2026-12-18T07:43:53Z,langchain-thunderstrike,0.1.0,,,13143,"LangChain stores, chat history, caches and tools for Thunderstrike"
+2026-12-18T07:44:49Z,qq-v2-sdk,0.1.0,,Apache-2.0,165804,"Async HTTP, WebSocket and Webhook SDK for QQ Bot API v2"
+2026-12-18T07:47:33Z,llmserde,0.1.0,llmserde maintainers,MIT OR Apache-2.0,13828876,Parse LLM JSON with explicit acceptance evidence and optional runtime decoding
+2026-12-18T07:48:22Z,radis-check,0.1.0,,MIT OR Apache-2.0,1625391,"OpenRADIS HTTP cache behavioral checker, native CLI for Linux x86-64"
+2026-12-18T07:53:32Z,collectra_yolo,0.1.0,"Robert Turnbull, Natalia Orel, James Quang",AGPL-3.0-or-later,109371,"YOLO tasks for Collectra: object detection, image classification and segmentation with Ultralytics."
+2026-12-18T07:54:48Z,flight-log-analyzer,0.1.0,Sajid Kabir Saji,MIT,43349,"Plain-English health reports from drone flight log CSVs: PX4 ulog2csv, DJI CSV, Betaflight blackbox CSV, and generic CSV"
+2026-12-18T07:56:31Z,causal-finder,0.1.0,The causal-finder authors,Apache-2.0,627047,"Find causes, measure effects, simulate what's next."
+2026-12-18T07:56:31Z,snapmatte,0.1.0,SnapMatte,MIT,18318,Official Python client for the SnapMatte background-removal API. A drop-in remove.bg replacement.
+2026-12-18T07:57:30Z,azmy-ecosystem,2.1.1,AZMY Team <team@azmy-ecosystem.com>,MIT,998215,منظومة عزمي: إطار عمل لتوليد أنظمة الذكاء الاصطناعي متعددة الوكلاء
+2026-12-18T07:58:46Z,mcp-ondemand,0.1.0,Sri Krishna Lingamaneni,MIT,40926,"Start stdio MCP servers on the first tool call instead of at client start-up, and stop them when idle: tools are listed from a cache, so idle servers use no memory, and --watch restarts a server you…"
+2026-12-18T08:00:24Z,codex-chaos-pet,0.1.3,MRPlover <plovermr@gmail.com>,MIT,41021,"Interactive desktop pet with physics, cursor evasion, and UI element stealing"
+2026-12-18T08:00:49Z,trajet,1.2.0,Faris Muhammad,MIT,1097336,"The fastest LAMMPS dump reader: a C core with an MDAnalysis-style API, exact to the bit"
+2026-12-18T08:01:25Z,paper-numbers,0.1.0,Panlin Li,MIT,94031,"Keep the numbers in a LaTeX paper tied to the result files they came from: generate macros, find hand-typed copies, and flag numbers whose source changed."
+2026-12-18T08:01:51Z,hikvx500,1.0.0,Dawn,"MIT License Copyright (c) 2026 Dawn Permission is hereby granted, free of charge, to any person obt…",75935,"Pure-Python control library for Hikrobot VX500 smart camera (GVCP/GenICam reverse-engineered, no vendor SDK required)"
+2026-12-18T08:02:07Z,methodval,0.1.0,Panlin Li,MIT,70659,"Analytical method validation statistics after ICH Q2(R2): linearity, detection and quantitation limits, accuracy, repeatability and intermediate precision, with HTML and Word reports."
+2026-12-18T08:02:21Z,foldleak,0.1.0,Panlin Li,MIT,69399,"Catch data leakage in scikit-learn cross-validation at run time: preprocessing, feature selection or resampling fitted on rows that later serve as test rows."
+2026-12-18T08:02:56Z,envlens,1.0.0,EnvLens contributors,MIT,300862,"EnvLens — detect, explain and safely fix Python environment problems for notebooks, scripts and editors."
+2026-12-18T08:04:25Z,rebuttal-check,0.1.0,Panlin Li,MIT,581326,"Check that the changes a response letter claims are really in the revised manuscript: quoted new text present, old text gone, page and line references right, every comment answered."
+2026-12-18T08:04:37Z,cloudek-email-auth-check,0.1.0,Cloudek Hosting,MIT,22736,"Check SPF (with the 10-lookup limit), DKIM, DMARC, MX, MTA-STS, TLS-RPT and BIMI from the command line. Read-only DNS checks, no dependencies."
+2026-12-18T08:06:03Z,qubiton,0.2.0,Pinnasi Siva Kumar,Apache-2.0,43484,"Drop-in NP-hard graph solvers for NetworkX, backed by Ojanvu Planck 2"
+2026-12-18T08:07:05Z,kes,0.1.0,,,3343,Summarize duration samples from arguments or standard input
+2026-12-18T08:08:13Z,violetta,0.0.1,Minut AB,,2591,Name reserved by Minut AB. Contains no code. Do not install.
+2026-12-18T08:08:16Z,geckotools,0.0.1,Minut AB,,2626,Name reserved by Minut AB. Contains no code. Do not install.
+2026-12-18T08:08:18Z,spsdk-mini,0.0.1,Minut AB,,2655,Name reserved by Minut AB. Contains no code. Do not install.
+2026-12-18T08:08:20Z,aras-redir,0.0.1,Minut AB,,2646,Name reserved by Minut AB. Contains no code. Do not install.
+2026-12-18T08:08:51Z,flightbook,0.1.0,Grapine Intelligence <oss@grapine.ai>,Apache-2.0,10628,Flightbook — flight recorder and logbook for AI agent runs
+2026-12-18T08:09:43Z,playback,0.1.0,Grapine Intelligence <oss@grapine.ai>,Apache-2.0,10568,Playback — record and replay AI agent runs
+2026-12-18T08:09:54Z,gullible,0.0.1,Mohammad Najafi,MIT,9304,How gullible is your AI agent? Harmless prompt-injection traps and a test harness for AI agents.
+2026-12-18T08:09:57Z,ai-crawler-check,0.1.0,Beavers Digital <inbox@beavers.digital>,MIT,32552,"Check whether AI crawlers can actually reach your site, and generate the llms.txt and Markdown layer they read once they can."
+2026-12-18T08:10:12Z,playback-connector,0.1.0,Grapine Intelligence <oss@grapine.ai>,Apache-2.0,10716,Playback Connector — connectors for Playback
+2026-12-18T08:12:32Z,hyper-parallel,1.2.0,The HyperParallel team with the help of all our contributors (https://github.com/mindspore-ai/hyper…,Apache 2.0,28145958,A SuperPod-Affinity Training Acceleration Framework.
+2026-12-18T08:14:33Z,print-preflight-check,1.0.0,"""Marvin Mörsberger (MoersbergerIT)"" <kontakt@moersbergerit.de>",MIT,9204,"Zero-dependency print & signmaking preflight checks: effective DPI, bleed requirements, PNG/JPEG color space (RGB vs CMYK), and SHA-256 checksums."
+2026-12-18T08:14:34Z,vob-bau-checklisten,1.0.0,"""Marvin Mörsberger (MoersbergerIT)"" <kontakt@moersbergerit.de>",CC-BY-4.0,11750,"Open German VOB/DIN construction site inspection checklists before cover-up (SHK, VDE 0100-600, DIN 18534, CM, DIN 1946-6, firestop, DIN 18202)."
+2026-12-18T08:14:50Z,iso-2768-cnc,1.0.0,"""Marvin Mörsberger (MoersbergerIT)"" <kontakt@moersbergerit.de>",MIT,8560,Zero-dependency DIN ISO 2768-1 general tolerances (f/m/c/v) and CNC batch capacity time calculator.
+2026-12-18T08:15:45Z,gespraechsfragen-de,1.0.0,"""Marvin Mörsberger (MoersbergerIT)"" <kontakt@moersbergerit.de>",CC-BY-4.0,46224,"Open German dataset & zero-dependency loader of 405 conversation prompts across 10 contexts (couples, dates, friends, long-distance, family, teams) – CC BY 4.0."
+2026-12-18T08:16:15Z,runalibi,0.1.0,Grapine Intelligence <oss@grapine.ai>,Apache-2.0,10589,Runalibi — verifiable record of AI agent runs
+2026-12-18T08:18:34Z,cf-concept-webui,0.1.0,Cogniflow Maintainers,,7458,Vocabulary and validation shapes for composing CogniFlow WebUI contributions.
