@@ -1,0 +1,50 @@
+created_at,package,version,author,license,size,summary
+2026-12-18T09:23:30Z,jet-lang-runtime,0.4.0,Hans Binderup,MIT,50046,"Jet runtime for Python: load and evaluate readable, CEL-like rules written in JSON"
+2026-12-18T09:23:46Z,music-diffusion,1.2.2,samuel,MIT,52749,Music synthesis with diffusion models
+2026-12-18T09:24:35Z,swarmauri_quasimetric_directed_graph,0.1.0,Jacob Stewart,Apache-2.0,19665,Find shortest paths on strongly connected directed graphs with positive edge costs.
+2026-12-18T09:25:02Z,baiducloud-python-sdk-cfc,0.0.1,Baidu Cloud SDK,Apache License 2.0,115006,Baidu Cloud cfcApi SDK Library for Python
+2026-12-18T09:27:44Z,swarmauri_quasimetric_weighted_set_difference,0.1.0,Jacob Stewart,Apache-2.0,19171,Price additions and removals on finite sets of capabilities.
+2026-12-18T09:29:15Z,veerswap-address-validator,1.0.0,VeerSwap <support@veerswap.com>,MIT,10444,Zero-dependency offline multi-chain cryptocurrency address and destination-tag/memo validator.
+2026-12-18T09:29:50Z,wio-schema,0.0.1,Michal Sitarz,Apache-2.0,11178,Work It Out! Schema
+2026-12-18T09:30:13Z,reflib,0.5.0,Per Kraulis,,35137,"Handle bibliographic data read from BibText, RIS and CSL JSON files, using CSL JSON as native format. Package and CLI tools."
+2026-12-18T09:30:37Z,luma-genoma-minimax,0.1.0,Ana,MIT,43249,"Motor de genoma minimax: zbit fareja a qualidade da sequência, minimax decide sob incerteza sem chutar, relatório registrado com hash."
+2026-12-18T09:30:46Z,langchain-86hc,0.1.0,HC BUSINESS LIMITED <support@86hc.com>,MIT,18303,"LangChain toolkit and MCP client for 86HC Hong Kong company search, 8-digit BRN/UBI verification, ICRIS filings, and corporate bank KYC eligibility."
+2026-12-18T09:30:49Z,llama-index-tools-86hc,0.1.0,HC BUSINESS LIMITED <support@86hc.com>,MIT,12927,"LlamaIndex ToolSpec for 86HC Hong Kong company search, 8-digit BRN/UBI verification, ICRIS filings, and corporate bank KYC eligibility."
+2026-12-18T09:31:03Z,swarmauri_semimetric_bray_curtis,0.1.0,Jacob Stewart,Apache-2.0,18725,Compare nonnegative abundance vectors with zero distance for two empty samples.
+2026-12-18T09:34:18Z,swarmauri_semimetric_chi_squared,0.1.0,Jacob Stewart,Apache-2.0,20997,Symmetric half-scaled chi-squared semimetric on nonnegative vectors.
+2026-12-18T09:35:26Z,render-box-engine,0.2.5,,,4768788,"Self-hosted media rendering with Blender, FFmpeg, web capture, and Typst over HTTP, MCP, and CLI."
+2026-12-18T09:35:59Z,aicookbook,0.1.0,,MIT,113209,"A Python SDK for agentic AI apps on Azure: one sign-in, models from any provider in Microsoft Foundry, search, agents, tracing and LLMOps."
+2026-12-18T09:36:30Z,polizova,0.1.0,PoliZova,Apache-2.0,24570,Check OpenAI agents against your PoliZova policies
+2026-12-18T09:37:29Z,swarmauri_semimetric_fractional_lp,0.1.0,Jacob Stewart,Apache-2.0,18859,Compare finite vectors using a fractional exponent strictly between zero and one.
+2026-12-18T09:37:38Z,odoo-addon-edi-wms-stock-external-inventory-report-oca,19.0.1.0.0.2,"Camptocamp, Odoo Community Association (OCA)",AGPL-3,31766,Receive the inventory reports of a WMS through EDI
+2026-12-18T09:39:11Z,manypens-core,0.4.0rc1,,AGPL-3.0-or-later,1663415,"The platform of ManyPens, a self-hosted collaborative whiteboard for people and agents."
+2026-12-18T09:39:13Z,manypens-draw,0.4.0rc1,,AGPL-3.0-or-later,9346193,"ManyPens Draw, the whiteboard of ManyPens, a self-hosted collaborative whiteboard for people and agents."
+2026-12-18T09:39:15Z,manypens-projects,0.4.0rc1,,AGPL-3.0-or-later,384194,"ManyPens Projects: projects, missions, and tasks for teams of people and agents, a tool of ManyPens."
+2026-12-18T09:40:49Z,image-archive,0.3.0,Pablo Sánchez-Núñez <psancheznunez@outlook.com>,MIT,1144647,"Images across digital archives: access, harmonisation, rights and analysis of museum, library and archive collections."
+2026-12-18T09:41:01Z,raftis,1.0.0,Rene Preusker,BSD-3-Clause,70505,"RAFTIS – Reanalysis And Forecast fields, Tailored In Space-time: cascada (model data) + cumbre (Copernicus DEM) + ladeira (values at the target height) in one install."
+2026-12-18T09:41:24Z,yuanji-axiomkit,0.0.1,,MIT,4058,yuanji-axiomkit: axiom rule-kit component of the yuanji agent stack (developer preview stub).
+2026-12-18T09:42:06Z,ecverify,0.3.0,ecverify contributors,MIT,54361,"Zero-dependency, National-Annex-aware Eurocode structural verification and calculation trace engine for Python."
+2026-12-18T09:43:48Z,pqblocks-ct-verify,0.1.0,Govind Dubey <govinddubeycse+pqblocks@gmail.com>,Apache-2.0,50163,Post-quantum Certificate Transparency SCT verification SDK supporting ML-DSA-65 (FIPS 204) and SLH-DSA-SHA2-128s (FIPS 205).
+2026-12-18T09:48:21Z,swarmauri_semimetric_jensen_shannon,0.1.0,Jacob Stewart,Apache-2.0,18866,Compare aligned probability vectors using Jensen-Shannon divergence in nats.
+2026-12-18T09:51:23Z,swarmauri_semimetric_power,0.1.0,Jacob Stewart,Apache-2.0,18508,Raise an injected metric or distance callable to a finite power greater than one.
+2026-12-18T09:51:45Z,pqblocks-openpgp,0.1.0,Govind Dubey <govinddubeycse+pqblocks@gmail.com>,Apache-2.0,72122,Post-Quantum OpenPGP SDK per RFC 9980 and NIST FIPS 203/204/205
+2026-12-18T09:52:09Z,coppeliasim-python,4.11.0.post2,Coppelia Robotics AG,BSD-2-Clause,83337,Python API for CoppeliaSim (imported as `sim`)
+2026-12-18T09:54:15Z,jarvis-selenium-assistant,0.1.0,,,7048,A voice assistant built with Python and Selenium
+2026-12-18T09:55:10Z,swarmauri_semimetric_sorensen_dice,0.1.0,Jacob Stewart,Apache-2.0,20570,Sorensen-Dice semimetric on finite support sets.
+2026-12-18T09:57:32Z,stagelock-mls-mcp,0.2.2,Valer Labs <support@valerlabs.com>,MIT,45437,"Open Architectural Pixel-Lock Grading Standard (A+ to F), SVG attestation badge minter, and U.S. MLS virtual staging compliance MCP server."
+2026-12-18T09:57:35Z,dimprint,0.2.1,Maixent Chenebaux,MIT,73825,"Fast, calibrated intrinsic dimension estimation (global and per point) over approximate nearest neighbours"
+2026-12-18T09:57:41Z,linkguard-cli,0.2.0,Aws Abdulsattar,MIT,26622,"Check Markdown docs for broken links, missing anchors, and moved/renamed GitHub URLs."
+2026-12-18T09:58:14Z,swarmauri_semimetric_squared_euclidean,0.1.0,Jacob Stewart,Apache-2.0,20222,Squared Euclidean semimetric on equal-length finite real vectors.
+2026-12-18T10:01:00Z,vvz-1csrv-postgres-client,1.0.18,Vasiliy Zdanovskiy <vasilyvz@gmail.com>,,25424,"Client package of the 1csrv-postgres service, built on the mcp-proxy-adapter client."
+2026-12-18T10:01:11Z,swarmauri_semimetric_squared_hellinger,0.1.0,Jacob Stewart,Apache-2.0,18793,Compare aligned probability vectors with squared Hellinger values from zero to one.
+2026-12-18T10:03:29Z,sigeval,0.1.0,nvikou,MIT,269397,Statistically rigorous evaluation and CI regression gating for LLM and RAG systems.
+2026-12-18T10:04:09Z,swarmauri_semimetric_symmetrized,0.1.0,Jacob Stewart,Apache-2.0,18922,Average both directions of a divergence on a domain with finite costs.
+2026-12-18T10:07:18Z,swarmauri_skill_agent_coordination,0.1.0,Jacob Stewart,Apache-2.0,20402,Coordinate task-bound agents using dependencies and observed results.
+2026-12-18T10:09:45Z,otchri,0.1.0,Edi Muskardin,MIT,371890,"Agent-driven active automata learning of stateful systems over MCP, with LLM-in-the-loop abstraction refinement (built on AALpy)."
+2026-12-18T10:10:12Z,swarmauri_skill_delegation,0.1.0,Jacob Stewart,Apache-2.0,20057,Delegate bounded responsibility under an existing authorization grant.
+2026-12-18T10:10:20Z,gulf-middle-east-compliance-server,0.3.0,,,53695,MCP server for the regional compliance skill (deterministic tools over caller-supplied inputs; screening tools are not implemented)
+2026-12-18T10:10:32Z,central-asia-caspian-compliance-server,0.3.0,,,79370,MCP server for the regional compliance skill (deterministic capacity estimator; screening tools are not implemented)
+2026-12-18T10:13:52Z,postmote,0.1.6,Yahya,MIT,33290,"Email inboxes AI agents create for themselves: Python SDK for postmote.com. No sign-up form, no API key."
+2026-12-18T10:14:39Z,taco-tensors,0.2.0,"""Oscar J. Pellicer-Valero"" <oscarj1994@gmail.com>",MIT,490102,"Read TACO containers as typed, decoded arrays, using each collection's ML contract."
+2026-12-18T10:14:44Z,mailst,0.1,Jesus Arias Fisteus,GPL-3.0-only,43744,"""Mailing grades to students"""
+2026-12-18T10:17:46Z,agilequant-common,0.1.0,optionsquant,,29895,Add your description here
