@@ -1,0 +1,52 @@
+created_at,package,version,author,license,size,summary
+2026-12-18T14:20:47Z,qfield-plugin-dev-tools,0.1.0,,GPL-2.0-or-later,52288,"Run, package and install QField plugins while developing them"
+2026-12-18T14:21:42Z,gemseo-mpi,1.0.0,GEMSEO developers <contact@gemseo.org>,,92257,MPI enabler for GEMSEO
+2026-12-18T14:23:25Z,ocppconform,1.0.1,Parijat Biswas,Apache-2.0,1445342,"Standalone OCPP charge-point conformance suite for 2.0.1, 2.1 and 1.6: mock CSMS, Part 6 cases, per-case traces, JSON/Markdown/HTML reports"
+2026-12-18T14:24:25Z,lt-mrt,1.0.0,LTshadovv,MIT,22624,Check whether a Google Maps review is still shown or the page says it is gone.
+2026-12-18T14:24:52Z,cdktn-bundler-dereference,0.1.0,cdktn-io,MPL-2.0,109531,Asset bundler for CDK Terrain that replaces symlinks with their targets' contents
+2026-12-18T14:25:07Z,laguna,0.1.0,Jonathan Larochelle <jonathan.larochelle@h-ka.de>,MIT,54608,(...)
+2026-12-18T14:25:08Z,midhra,0.1.0,MC03,AGPL-3.0-only,897272,Find duplicate functions in AI-bloated code and merge them safely: every merge must pass your tests or it is rolled back.
+2026-12-18T14:26:13Z,oidc-chintuu,0.1.0,,,2270,My first Python package using GitHub OIDC
+2026-12-18T14:32:02Z,replicar-connect,2.0.0,AAI GmbH,Proprietary: ReplicaR terms and conditions,63845,Replicar-Connect for using replicaR as Python Package/SDK
+2026-12-18T14:33:09Z,market-scan-verify,0.1.0,,MIT,50697,"NSE/BSE market scan, volatility screening, financial statement verification, and equity research toolkit"
+2026-12-18T14:34:36Z,infmedix-illm,0.2.0,Infmedix,Proprietary,3887095,Infmedix LLM
+2026-12-18T14:35:50Z,nextpr,0.2.0,Matteo Bachetti <matteo.bachetti@inaf.it>,GPL-3.0-or-later,40253,Guess the next pull/merge request number on GitHub or GitLab (e.g. for towncrier fragments)
+2026-12-18T14:36:37Z,atomweave-data,0.0.0,,,1843,Networks and chemistry tables for AtomWeave. Not yet released.
+2026-12-18T14:37:38Z,atomweave,0.0.0,,,1791,Full-atom model building into X-ray and cryo-EM maps. Not yet released.
+2026-12-18T14:38:14Z,dazsubset,0.1.0,pedrobtz <pedrobtz@gmail.com>,MIT,319807,"Search small, interpretable linear regressions for time series under declared rules"
+2026-12-18T14:38:39Z,heybe,0.1.1,Giray Coşkun,MIT,313914,A personal toolkit for everyday commands and automation.
+2026-12-18T14:38:42Z,imgvibecheck,0.1.0,Radu Beche,Apache-2.0,127103,"Fast, framework-native image complexity metrics (entropy, delentropy, edge density, Laplacian) for NumPy, PyTorch and JAX"
+2026-12-18T14:39:31Z,canyonos-shared,0.2.4,,AGPL-3.0-only,20579,Names and values the canyonos CLI and the CanyonOS runtime share
+2026-12-18T14:39:56Z,watt42-notifications,0.1.0,Chris Oloff,,6000,Notifications support for Watt42 scripts
+2026-12-18T14:40:04Z,rln-sdk,0.2.0,Kaleidoswap <dev@kaleidoswap.com>,MIT,113789,Python SDK for the RGB Lightning Node (rgb-lightning-node) API
+2026-12-18T14:41:15Z,openall,0.1.0,Xavier Corin-Mick,Apache-2.0,89282,"Open portfolio analytics: an open format for allocations (portfolio cards) and an engine to backtest, stress and compare them"
+2026-12-18T14:41:17Z,openallocation,0.1.0,Xavier Corin-Mick,Apache-2.0,11388,Alias of openall (Open Allocation): open portfolio cards and portfolio analytics engine
+2026-12-18T14:41:23Z,adathon,0.12.2,Thiago Braga Nobre <thiagobraganobre@gmail.com>,,59132,Acesso e persistência em Adabas com Python
+2026-12-18T14:42:12Z,spasms,0.3.1,Nicolas Dwi Dharma,MIT,72856,Broadcast WhatsApp messages to consenting contacts through a Fonnte account you control.
+2026-12-18T14:42:16Z,surud,0.1.0,Surud contributors,Apache-2.0,27591,An experimental programming language for LLMs to write and maintain software
+2026-12-18T14:43:53Z,alttool,0.1.0,,,32388,Satellite altimetry processing toolkit for inland hydrological research
+2026-12-18T14:44:41Z,texproof,1.0.1,ZBigFish,"MIT License Copyright (c) 2026 ZBigFish Permission is hereby granted, free of charge, to any person…",2276385,Local-first LaTeX revision review workbench with a browser UI
+2026-12-18T14:45:01Z,igdataapi,0.1.0,,MIT,87273,"Python client for igdataapi.com, a read-only API for public Instagram data: profiles, the posts of an account, posts and reels, and comments (beta). Not affiliated with or endorsed by Instagram or Me…"
+2026-12-18T14:47:25Z,codemap-lint,0.1.0,,MIT,300865,Zero-Dependency Cross-Layer Code Map & Wiring Linter for AI Coding Agents
+2026-12-18T14:47:31Z,training-set-analysis-step,2026.12.18,Paul Saxe,BSD-3-Clause,333719,A SEAMM plug-in for analyzing the data in training sets
+2026-12-18T14:47:40Z,deephaven-plugin-gigaplot,0.1.0,mikebender,Apache-2.0,468251,"Plot Deephaven tables with gigaplot, a GPU accelerated plotting library"
+2026-12-18T14:54:45Z,vaiibu-plumber,0.2.0,Vaiibu,AGPL-3.0-only,98133,Plumber by Vaiibu: deterministic contracts and governance for AI agent workflows.
+2026-12-18T14:54:50Z,swf1,0.1.1,"Fazlourrahman Balouchzahi, Grigori Sidorov, Ildar Batyrshin",MIT,22029,"Similarity Weighted F1: precision, recall, F1 and accuracy in which near-duplicate test items share one vote"
+2026-12-18T14:59:22Z,cocotbext-yavs,0.1.0,,MIT OR Apache-2.0,181923,Run cocotb testbenches on the yavs VHDL simulator
+2026-12-18T15:02:49Z,synthicate,0.6.0,"Mansour T. A. Sharabiani, Alireza S. Mahani, Alex Bottle",MIT,179137,Target-controlled synthetic data generation for investigating conditional average treatment effect estimators
+2026-12-18T15:03:28Z,excalimcp,0.5.1,,MIT,1252782,A local MCP server for creating and editing Excalidraw documents
+2026-12-18T15:05:01Z,podsh,0.1.0,Podsh <sales@podsh.dev>,,14092,Podsh: sub-millisecond microVM shell sandboxes for AI agents. Zero-dependency Python client for the Podsh API.
+2026-12-18T15:05:28Z,flide-ascend,0.1.0,,Apache-2.0,74885,Ascend NPU backend for Flide
+2026-12-18T15:07:56Z,sabio-client-sdk,0.2.4,,,81034,Sabio Python Client SDK
+2026-12-18T15:08:54Z,verifiedmark,0.2.0,Brad Westness,MIT,51453,"Zero-dependency reference Core v0.2 parser, conformance linter, and report validator for VerifiedMark specifications."
+2026-12-18T15:10:09Z,minxi-geo-check,0.1.0,Minxi GEO <mldon1991@users.noreply.github.com>,MIT,37201,Zero-dependency Website GEO (Generative Engine Optimization) & AI Search Engine Readability Auditor CLI & Python SDK
+2026-12-18T15:10:57Z,docargparse,0.4.0b1,Felix Schwarz <felix.schwarz@oss.schwarz.eu>,MIT,98283,Build argparse parsers from docopt-style docstrings.
+2026-12-18T15:11:18Z,meldx,0.1.0,Brett Tolbert <bretttolbert@gmail.com>,GPL-3.0-only,34410,Launch Meld with temporary directory and file exclusions
+2026-12-18T15:11:33Z,ecdlp-lab,0.1.0,Simo Ka,MIT,58323,"A small, tested lab for elliptic curve scalar multiplication (Q = k*P) and the discrete logarithm problem, with measured attacks at toy key sizes."
+2026-12-18T15:11:44Z,ideaspec,0.1.0,Joshua Temple,MIT,6588,Library for processing and analyzing IDEA spec files
+2026-12-18T15:12:16Z,antivenin,0.1.0,Brad Westness,MIT,246740,VerifiedMark for Python
+2026-12-18T15:12:54Z,tech-release-studio,0.3.0,,MIT,36509,Analyze Git changes and generate release-ready content.
+2026-12-18T15:14:46Z,stoner-measurement-motor,0.1.0b2,,MIT,275282,Motor position controller and sequence plugins for Stoner Measurement
+2026-12-18T15:15:17Z,langchain-seltz,0.1.0,Seltz <support@seltz.ai>,MIT,209219,An integration package connecting Seltz and LangChain
+2026-12-18T15:16:44Z,advocacy-share-cli,0.1.0,,,55091,Command-line client for the Advocacy Share API
+2026-12-18T15:18:44Z,xsiar,0.4.0rc2,s-i-a-r-r,Apache-2.0,386844,"Hybrid file encryption, signed archives, verified migration and write-only log capture"
