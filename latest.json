@@ -1,55 +1,62 @@
 {
   "list": {
-    "count": 49,
-    "from": "2026-12-18T15:19:41.425043Z",
-    "path": "data/new-packages-2026-12-18T16-18-47-945677Z.csv",
-    "to": "2026-12-18T16:18:47.945677Z"
+    "count": 42,
+    "from": "2026-12-18T16:18:47.945677Z",
+    "path": "data/new-packages-2026-12-18T17-19-48-393749Z.csv",
+    "to": "2026-12-18T17:19:48.393749Z"
   },
   "pending": [
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-18T14:12:20Z",
       "package": "aruna",
       "since": "2026-12-18T13:21:26.645605Z",
       "version": null
     },
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-18T14:09:03Z",
       "package": "eqty-guardian-sdk",
       "since": "2026-12-18T13:21:26.645605Z",
       "version": null
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-18T15:51:46Z",
       "package": "fieldcheck-workshop528491",
       "since": "2026-12-18T15:19:41.425043Z",
       "version": "0.1.0"
     },
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-18T13:49:46Z",
       "package": "my-first-pypi-package-demo-12345",
       "since": "2026-12-18T13:21:26.645605Z",
       "version": "0.1.0"
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-18T15:51:36Z",
       "package": "my_dlr_tutorial_SE_repo",
       "since": "2026-12-18T15:19:41.425043Z",
       "version": null
     },
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-18T14:20:39Z",
       "package": "oidc-chintu",
       "since": "2026-12-18T14:19:35.60504Z",
       "version": null
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-18T16:25:42Z",
+      "package": "product-speccheck",
+      "since": "2026-12-18T16:18:47.945677Z",
+      "version": "0.3.0"
     }
   ],
-  "serial": 45336989,
+  "serial": 45339394,
   "source_truncated": false,
-  "window": "2026-12-18T16:18:47.945677Z"
+  "window": "2026-12-18T17:19:48.393749Z"
 }

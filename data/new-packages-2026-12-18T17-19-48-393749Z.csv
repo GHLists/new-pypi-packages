@@ -1,0 +1,43 @@
+created_at,package,version,author,license,size,summary
+2026-12-18T16:19:32Z,mega-crit,0.1.0,,,12137,Add your description here
+2026-12-18T16:21:53Z,gnewt,0.1.0,,MIT,95152,Google News article search and collection
+2026-12-18T16:22:59Z,indigo-server,0.0.0,,,1045,Name reservation for Scanntech's indigo platform. No code.
+2026-12-18T16:24:19Z,symposia,0.1.0,,MIT,67181,Text-only multi-agent Symposia rooms over the Model Context Protocol
+2026-12-18T16:28:28Z,mddsp,0.9.0,Mizgin Demir,MIT,19799853,Digital signal processing library implemented from first principles in C++20
+2026-12-18T16:28:44Z,callmiron,0.1.0,philomatheia.org,AGPL-3.0-only,31549,Miron builds and checks financial models for you (coming later). Today: checked finance definitions from Horace. No key.
+2026-12-18T16:28:51Z,modelwithmiron,0.1.0,philomatheia.org,AGPL-3.0-only,31665,Miron builds and checks financial models for you (coming later). Today: checked finance definitions from Horace. No key.
+2026-12-18T16:28:56Z,qmolkit,0.0.2,Girinath Pillai,Apache-2.0,164161,Quantum-native cheminformatics: SMILES/SDF workflows with Qiskit backends as first-class execution targets
+2026-12-18T16:28:57Z,mironai,0.1.0,philomatheia.org,AGPL-3.0-only,31482,Miron builds and checks financial models for you (coming later). Today: checked finance definitions from Horace. No key.
+2026-12-18T16:30:36Z,marketecbanalysis,0.2.1,Marco Zank,Apache-2.0,66511,Financial asset and ECB deposit-rate analysis toolkit
+2026-12-18T16:31:23Z,osintient,0.0.1,,,2053,Name reserved.
+2026-12-18T16:32:01Z,miaosuan,0.1.0,tanbopiao,MIT,21659,庙算 miaosuan — 单文件纯标准库项目估时透镜（PERT/COCOMO/Sprint/CPM/蒙特卡洛）
+2026-12-18T16:36:28Z,ghostbill,0.2.1,Gexiro Global Enterprises Ltd,Apache-2.0,49677,"Official Python SDK for GhostBill, a privacy-first non-custodial Monero payment processor."
+2026-12-18T16:37:27Z,mcp-torture,0.1.0,Antonio Moroño,MIT,412050,Black-box conformance and property-based fuzz testing for Model Context Protocol (MCP) servers
+2026-12-18T16:39:47Z,capsulate,0.1.0,Capsulate,MIT,244854,"Isolated cloud computers for AI agents: launch, run commands, read and write files, drive the desktop, a browser and a phone."
+2026-12-18T16:39:53Z,modelator-render,0.2.1,Cordip <max.14.rg@gmail.com>,,4620888,"Fast, low-memory pure-CPU 3MF & triangle mesh renderer for Python and AI agents (Rust/PyO3)"
+2026-12-18T16:40:11Z,ijson-pyodide,3.6.0,,BSD-3-Clause AND ISC,36888,Streaming JSON parser for Pyodide with ijson's YAJL C backend compiled to WebAssembly
+2026-12-18T16:45:10Z,kare-ai,0.19.0,Kallam <info@kallam.ai>,Apache-2.0,1253599,"KARE, the Kallam Agent Runtime Engine: a durable agent runtime for LangChain models and tools. Runs resume exactly after restarts, pauses and failures, and nothing runs twice. Python and TypeScript,…"
+2026-12-18T16:45:37Z,speceq,0.3.0,pvtulup,MIT,133177,"Explain product specification conflicts, quantity constraints and catalog attributes."
+2026-12-18T16:48:07Z,flipper-zero-mcp,0.1.0,,GPL-3.0-only,672663,"MCP server that lets an AI assistant operate a Flipper Zero over USB or Bluetooth LE: screen, buttons, files, apps, CLI, GPIO and Sub-GHz capture analysis."
+2026-12-18T16:51:26Z,pkgpls,0.4.0,,MIT,5779655,"Paste a missing library, header or pkg-config error, get the package to install on 22 Linux releases. Know where a binary runs before you ship it."
+2026-12-18T16:53:42Z,odoo-addon-project-sale-link,18.0.1.0.0.2,"AvanzOSC, TechnoLibre, Odoo Community Association (OCA)",AGPL-3,26516,Project Sale Link
+2026-12-18T16:56:02Z,sentinel-observability,0.1.0,,MIT,710797,"Watches your data pipeline runs, explains what broke, and offers safe fixes"
+2026-12-18T16:57:17Z,nonebot-plugin-desearch,0.1.0,,MIT,9915,Search the web with Desearch from a NoneBot 2 chat.
+2026-12-18T16:59:39Z,langchain-igdataapi,0.1.0,,MIT,162737,"LangChain tools for igdataapi.com, an API for public Instagram data: read-only profiles, the newest posts of an account, posts and reels, and post comments (beta), as a logged-out visitor sees them."
+2026-12-18T16:59:41Z,llama-index-tools-igdataapi,0.1.0,,MIT,390898,"LlamaIndex tool spec for igdataapi.com, an API for public Instagram data: read-only profiles, the newest posts of an account, posts and reels, and post comments (beta), as a logged-out visitor sees t…"
+2026-12-18T17:00:10Z,devicebasedauth-verify,0.1.0,,MIT,154241,"Verify devicebasedauth.org device credentials, DPoP proofs and status lists, and evaluate their grants."
+2026-12-18T17:02:39Z,hire402,0.1.0,,,19684,Hire402 SDK — the trust layer of the machine economy (Python)
+2026-12-18T17:03:01Z,edgeless,0.1.0,Raphael Reme,MIT,52890,"Fast N-D convolution without edge artefacts: normalized, masked, multithreaded."
+2026-12-18T17:03:59Z,pyhangeul,0.1.0,k2sebeom <moses97@gmail.com>,Apache-2.0,4631576,Read and write HWP 5.0 and HWPX documents in pure Python
+2026-12-18T17:05:57Z,pybekks,0.1.0,BlankerHans <h.dinkela@stud.uni-goettingen.de>,MIT,13237802,Native Python implementation of multivariate BEKK-GARCH models with a C++20/Eigen core
+2026-12-18T17:06:57Z,mobile-thennow,1.0.0,Mayuresh Raut,Apache-2.0,335939,Before and after videos of the mobile screens a pull request changes.
+2026-12-18T17:10:16Z,capzero-mail,0.1.4,,MIT,17734,Python client for the CapZero Mail API
+2026-12-18T17:10:25Z,soniccontour,0.3.0,,GPL-3.0-only,331146,"Offline BPM, key and energy analysis for individual tracks and music libraries"
+2026-12-18T17:14:04Z,awneuron,0.3.0,,Apache-2.0,75356,"Parallel auto-firing cognitive neuron swarms across awpredict, awm, awgraph, awgit, awrecurse, awrepl, and awrise."
+2026-12-18T17:16:01Z,v2mesh,0.5.0,Qianqian Fang <q.fang@neu.edu>,GPL-3.0-or-later,41113955,GPU particle (truss) multi-label and gray-scale tetrahedral mesher
+2026-12-18T17:16:33Z,alibabacloud-qwenb2bmed20261215,1.0.0,Alibaba Cloud SDK,Apache License 2.0,12925,Alibaba Cloud QwenB2BMed (20261215) SDK Library for Python
+2026-12-18T17:16:54Z,space-saving-ssa,0.1.0,Emmanuel Desmontils <emmanuel.desmontils@univ-nantes.fr>,GPL-2.0-only,31809,"Space-Saving : éléments fréquents et top-k dans un flux de données (Metwally, Agrawal, El Abbadi, 2005)"
+2026-12-18T17:17:53Z,nashgamix,0.1.1,Hamed Araab <hamed.araab.02@gmail.com>,MIT,186586,Exact and numerical Nash equilibria of finite static games
+2026-12-18T17:18:24Z,alibabacloud-qwenb2bchat20261215,1.0.0,Alibaba Cloud SDK,Apache License 2.0,64789,Alibaba Cloud QwenB2BChat (20261215) SDK Library for Python
+2026-12-18T17:18:33Z,kest-runtime,2.0.0,eterna2 <ceilingcat@kest.sh>,Apache-2.0,96367,"Kest v2 Python backend SDK, SQLite WAL state/ledger store, and framework boundary adapters"
+2026-12-18T17:19:13Z,partingclouds,0.1.0,BaseCommit LLC,MIT,124082,"Pull shared cloud albums, comments and all, into a local library you own."
