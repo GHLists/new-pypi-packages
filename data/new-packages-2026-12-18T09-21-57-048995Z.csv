@@ -1,0 +1,42 @@
+created_at,package,version,author,license,size,summary
+2026-12-18T08:20:11Z,jupyterlab-resource-culler-extension,1.0.42,Stellars Henson <konrad.jelen@gmail.com>,BSD-3-Clause,1802465,"Jupyterlab extension to kill unused kernels, terminals and workspaces. User can configure the idle time (minutes) after which the resource will be released automatically. This helps with the locked m…"
+2026-12-18T08:24:07Z,texfig,0.1.0,Loic Rouquette <rouquette.loic@gmail.com>,MIT,50987,"Publication-ready matplotlib figures for LaTeX papers: a calibrated two-column style, PGF export, and a registry of reusable scientific charts."
+2026-12-18T08:24:09Z,myna-ocr,1.0.0,,Apache-2.0,587701,"Compact, CPU-first document OCR: text layer + OCR, layout, tables and math, every model under 1M parameters"
+2026-12-18T08:24:53Z,a2ui-spectra-instrumentation,0.1.0,,Apache-2.0,55479,"OpenTelemetry instrumentation of the A2UI agent SDK, reporting the A2UI step to Spectra"
+2026-12-18T08:30:52Z,ordlib,0.1.0,Sam Griesemer <git@ord.sh>,MIT,4975,ord research base entry
+2026-12-18T08:36:06Z,tgmedia,1.0.0,badlinuxuser,MIT,73647,"Beautiful TUI/CLI downloader for media (video, photo, music) from Telegram channels, built on Telethon"
+2026-12-18T08:36:49Z,quantivex,0.1.2,Pinnasi Siva Kumar,Apache-2.0,59059,Precision-Aware Neural Network Optimization
+2026-12-18T08:38:22Z,bpstidy,0.1.1,Helmi Noor Fauzi <helminoorfauzi@gmail.com>,MIT,43378,"Unofficial tidy-data Python SDK & CLI untuk Web API Badan Pusat Statistik (BPS) — export Excel, CSV, pandas + sitasi APA 7."
+2026-12-18T08:41:13Z,hyper-multicore,0.5.0,,Apache-2.0,131676557,Huawei Ascend SuperNode Megakernel Development Framework Based on Heterogeneous Multi-Core Scheduling
+2026-12-18T08:42:48Z,premise-cli,0.1.0,,MIT,320721,Finds the calls that break when two git branches merge without a conflict.
+2026-12-18T08:44:15Z,pyrevit-stubs-27,7.1.0,Erik Frits,,3846647,Autocomplete stubs for Revit API and pyRevit modules.
+2026-12-18T08:45:16Z,spheris,0.0.1,,MIT,2216,Spheris: an open-source local AI model runner. Early development.
+2026-12-18T08:48:42Z,streamviz-probe,0.2.0,StreamViz authors,MIT,489531,Black-box probing of loss and display-freshness contracts in streaming distributed systems
+2026-12-18T08:51:46Z,showflow,0.1.9,Showflow contributors,MIT,4091470,Editable browser walkthroughs and synchronized narration
+2026-12-18T08:52:30Z,swarmauri_promptsampler_random,0.1.0,Jacob Stewart,Apache-2.0,18860,Draw uniformly from prompt positions. Set a seed to reproduce a sequence of draws with a fresh instance.
+2026-12-18T08:53:13Z,argos-en-zh-model,0.1.0,,,70729677,Bundles the Argos Translate English to Chinese (en -> zh) language model so it can be installed through pip with no external network access.
+2026-12-18T08:53:48Z,sound-event-detection-claim-audit,0.1.0,,MIT,20686,Offline static documentation audit
+2026-12-18T08:53:56Z,audio-fingerprinting-claim-audit,0.1.0,,MIT,20369,Offline static documentation audit
+2026-12-18T08:54:05Z,pitch-detection-claim-audit,0.1.0,,MIT,17288,Offline static documentation claim auditor
+2026-12-18T08:54:13Z,key-detection-claim-audit,0.1.0,,MIT,15782,Offline static documentation claim auditor
+2026-12-18T08:55:03Z,swarmauri_pseudometric_kernel,0.1.0,Jacob Stewart,Apache-2.0,18575,Measure feature space separation using a symmetric positive semidefinite kernel.
+2026-12-18T08:58:03Z,swarmauri_pseudometric_mahalanobis,0.1.0,Jacob Stewart,Apache-2.0,19308,Compare vectors using a symmetric positive semidefinite precision matrix.
+2026-12-18T08:59:51Z,wolf-laz,0.1.0,HECE - University of Liege,MIT,19361651,"Interactive 3D viewer of large point clouds (LiDAR, LAZ) for Windows - HECE build of pptk for the WOLF toolkit"
+2026-12-18T09:00:08Z,ipyglcanvas,0.1.0,Martin Renou,Copyright (c) 2026 Martin Renou All rights reserved. Redistribution and use in source and binary fo…,100971,"The browser's WebGL2 API as a Jupyter widget, with frontend-side animations"
+2026-12-18T09:00:37Z,swarmauri_pseudometric_projection,0.1.0,Jacob Stewart,Apache-2.0,18961,Compare vectors after a rectangular linear projection.
+2026-12-18T09:01:08Z,b4ai,0.1.0,,Apache-2.0,42226698,"b4AI, the headless browser for AI agents: the b4ai program and its Python SDK"
+2026-12-18T09:06:27Z,agent-first-ui,0.10.0,,MIT,34474,"When an agent needs a person, AFUI gives it a place to put them: an interface the agent describes by meaning — questions, choices, forms, tables, actions — never by markup or styling, drawn by a rend…"
+2026-12-18T09:06:49Z,careerflow-cli,0.1.0,Danial Yermekov,MIT,141430,Terminal dashboard and CLI for Kazakhstan's IT job market powered by careerflow.live
+2026-12-18T09:08:21Z,swarmauri_pseudometric_pullback,0.1.0,Jacob Stewart,Apache-2.0,18652,Compare deterministic representations using an injected metric or a distance callable.
+2026-12-18T09:11:41Z,swarmauri_pseudometric_weighted_lp,0.1.0,Jacob Stewart,Apache-2.0,19173,Select features with finite nonnegative weights and a finite exponent of at least one.
+2026-12-18T09:11:46Z,lia-module-validator,0.0.1,,MIT,2059,Nom réservé. Ce paquet ne contient rien : l'outil du même nom est distribué par un registre privé.
+2026-12-18T09:13:24Z,rldbg,0.0.1,DataChain <support@dvc.org>,Apache-2.0,2726,RL debugger by DataChain — coming soon.
+2026-12-18T09:14:50Z,swarmauri_quasimetric_asymmetric_edit,0.1.0,Jacob Stewart,Apache-2.0,19084,Find minimum directed edit cost between strings with unit substitution cost.
+2026-12-18T09:15:13Z,just-another-mcp-trino,0.2.0,,,133837,Trino MCP server with structured results and opt-in native SQL execution.
+2026-12-18T09:16:20Z,ajisai,0.3.3,Masayuki Yamaguchi,MIT,1047216,Automated Justification-based Imaging and Self-calibration for ALMA continuum data
+2026-12-18T09:16:42Z,prunekit,0.1.1,bl0nder,Apache-2.0,195999,Prune trained LLMs with PruneNet and Wanda — from Python or the command line.
+2026-12-18T09:16:52Z,gradium-api,0.7.0.dev0,Gradium AI <contact@gradium.ai>,MIT,50853,Low level Python bindings for the Gradium HTTP and WebSocket API
+2026-12-18T09:17:43Z,ohmnicall,0.2.0,,MPL-2.0,357030,"Shared OpenTelemetry instrumentation for LLM agent applications: traces, metrics and logs following one convention"
+2026-12-18T09:18:00Z,swarmauri_quasimetric_asymmetric_hamming,0.1.0,Jacob Stewart,Apache-2.0,19001,Price bit changes on equal length binary vectors.
+2026-12-18T09:19:44Z,kaktekus-ip,0.5.0,kaktekus,MIT,19117,A lightweight cross-platform IP address CLI tool
+2026-12-18T09:20:55Z,swarmauri_quasimetric_asymmetric_l1,0.1.0,Jacob Stewart,Apache-2.0,18784,Price increases and decreases separately on finite vectors.
