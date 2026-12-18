@@ -1,48 +1,41 @@
 {
   "list": {
-    "count": 59,
-    "from": "2026-12-18T12:21:31.138339Z",
-    "path": "data/new-packages-2026-12-18T13-21-26-645605Z.csv",
-    "to": "2026-12-18T13:21:26.645605Z"
+    "count": 52,
+    "from": "2026-12-18T13:21:26.645605Z",
+    "path": "data/new-packages-2026-12-18T14-19-35-60504Z.csv",
+    "to": "2026-12-18T14:19:35.60504Z"
   },
   "pending": [
     {
-      "attempts": 4,
-      "created_at": "2026-12-18T09:33:41Z",
-      "package": "jarvis-voice-assistant-kanwar",
-      "since": "2026-12-18T09:21:57.048995Z",
-      "version": "0.1.0"
-    },
-    {
       "attempts": 1,
-      "created_at": "2026-12-18T12:31:33Z",
-      "package": "moonforge-cli",
-      "since": "2026-12-18T12:21:31.138339Z",
+      "created_at": "2026-12-18T14:12:20Z",
+      "package": "aruna",
+      "since": "2026-12-18T13:21:26.645605Z",
       "version": null
     },
     {
       "attempts": 1,
-      "created_at": "2026-12-18T13:21:22Z",
-      "package": "pywinui3",
-      "since": "2026-12-18T12:21:31.138339Z",
+      "created_at": "2026-12-18T14:09:03Z",
+      "package": "eqty-guardian-sdk",
+      "since": "2026-12-18T13:21:26.645605Z",
+      "version": null
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-18T13:49:46Z",
+      "package": "my-first-pypi-package-demo-12345",
+      "since": "2026-12-18T13:21:26.645605Z",
       "version": "0.1.0"
     },
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-18T10:26:40Z",
       "package": "siragent-release",
       "since": "2026-12-18T10:18:49.495733Z",
       "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-18T09:53:41Z",
-      "package": "verdit-client",
-      "since": "2026-12-18T09:21:57.048995Z",
-      "version": null
     }
   ],
-  "serial": 45329062,
+  "serial": 45331646,
   "source_truncated": false,
-  "window": "2026-12-18T13:21:26.645605Z"
+  "window": "2026-12-18T14:19:35.60504Z"
 }

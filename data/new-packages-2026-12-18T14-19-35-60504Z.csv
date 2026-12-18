@@ -1,0 +1,53 @@
+created_at,package,version,author,license,size,summary
+2026-12-18T12:31:33Z,moonforge-cli,2026.2,Emmanuele Bassi,MIT,64783,Command line tool for Moonforge Linux
+2026-12-18T13:21:22Z,pywinui3,0.1.0,Jasonmine,MIT,563337,A Pythonic Fluent Design System for native WinUI 3 apps on Windows 11.
+2026-12-18T13:22:10Z,kreezalid,0.1.0,Kreezalid,MIT,170921,"Python client for the Kreezalid Front, Admin and Partners APIs."
+2026-12-18T13:22:28Z,jupyterlite-purescript-kernel,0.1.0a3,jupyterlite-purescript-kernel contributors,BSD-3-Clause,21753188,PureScript kernel for JupyterLite: the PureScript compiler as WebAssembly in the browser
+2026-12-18T13:22:35Z,viva-engine-core,0.2.0,,Apache-2.0,21856,"Framework-general base for config-driven simulator wrappers (EngineProcess) + an opt-in run-environment capture helper, for the process-bigraph ecosystem."
+2026-12-18T13:23:18Z,dazmodel,0.1.0,pedrobtz <pedrobtz@gmail.com>,MIT,597476,Portable JSON format and scorer for fitted linear models
+2026-12-18T13:27:06Z,aimanifest,0.1.0,Jagan Raj Raviraja,Apache-2.0,252339,"Know what AI is inside your code: lists the AI models a codebase uses, with provider, location, risks and licenses."
+2026-12-18T13:27:37Z,testcontainers-community,0.1.0,dmi03 <me@dmi03.com>,Apache-2.0,164556,Community-maintained additional modules for testcontainers-python
+2026-12-18T13:28:00Z,jubilee-git,0.1.0,Jubilee Contributors,Apache-2.0,126401,"Git for AI Agent Memory — exact Hot==Cold unlearning, provenance-cascading forgets, Sticky C* anti-resurrection, standing zero-cue rules, and Ed25519 deletion receipts"
+2026-12-18T13:29:21Z,remfold,0.1.0,Maksim Vasic,Apache-2.0,255273,"Open-source agent memory: episodic logs, derived markdown memory and offline dreaming, inspired by the published MemCurrent design."
+2026-12-18T13:31:55Z,roplu,0.2.1,,Apache-2.0,1032423,Self-hosted infrastructure for AI agents to run approved workloads and verify cleanup.
+2026-12-18T13:35:00Z,velvet-vllm,0.1.1,Almawave Labs,Apache-2.0,56219,vLLM plugin for Velvet2-12B-A2.7B: VelvetMoE architecture and MTP speculative decoding.
+2026-12-18T13:35:39Z,qvantum-client,0.1.1,,MIT,93116,Qvantum heat pump client: cloud HTTP API and local Modbus TCP
+2026-12-18T13:35:50Z,qryptex-pki,0.1.0,,Apache-2.0,34543,Python client for the Qryptex PKI API
+2026-12-18T13:37:44Z,etsah,0.7.0,Ryuji Hashimoto (J-PROUT Inc.),MIT,485449,"Etsah: contracts for AI agents. Declare effects and approvals, catch unsafe automations before they run."
+2026-12-18T13:39:04Z,eth-keystore-utils,1.0.1,Garuda Labs,MIT,3498,Helpers for working with Ethereum keystore files.
+2026-12-18T13:39:06Z,eth-seed-utils,1.0.1,Garuda Labs,MIT,3250,Mnemonic and seed utilities for BIP39 wallets.
+2026-12-18T13:39:07Z,eth-signer-utils,1.0.1,Garuda Labs,MIT,3295,Signature normalization helpers for EVM transactions.
+2026-12-18T13:39:09Z,comicbrain,1.1.0,Greg Cooper <greg.cooper@ucl.ac.uk>,MIT,112566734,"Compose and Overlay Multiple Images on Clear Brains: browser-based, scriptable 3D neuroimaging figures"
+2026-12-18T13:39:09Z,eth-wallet-utils,1.0.1,Garuda Labs,MIT,3365,Common helpers for Ethereum wallets and addresses.
+2026-12-18T13:40:10Z,stdpokesim,0.1.0,"PopSim Consortium, stdpokesim contributors",GPL-3.0-or-later,8337527,Population genetic simulation models for all 1025 Pokemon species of the nine generations: a fictional fork of stdpopsim
+2026-12-18T13:43:27Z,vgforma-ui,0.1.0a2,Paam Steps,MIT,853897,"Component library for Python desktop applications, built on PySide6"
+2026-12-18T13:44:49Z,py-eth-keystore,1.0.1,Garuda Labs,MIT,3290,Keystore encryption helpers for Python Ethereum wallets.
+2026-12-18T13:44:50Z,py-eth-wallet,1.0.1,Garuda Labs,MIT,3254,A small Ethereum wallet library for Python applications.
+2026-12-18T13:44:51Z,py-solana-wallet,1.0.1,Garuda Labs,MIT,3508,Solana keypair and address utilities for Python.
+2026-12-18T13:44:52Z,tron-wallet-utils,1.0.1,Garuda Labs,MIT,3456,TRON address and key utilities for Python.
+2026-12-18T13:45:35Z,pyluxpower,0.1.0,crug80,MIT,88593,Async Python library for local communication with LuxPower inverters.
+2026-12-18T13:48:35Z,walletconnect-utils,1.0.1,Garuda Labs,MIT,3440,URI and session helpers for WalletConnect v2.
+2026-12-18T13:48:36Z,web3-wallet-utils,1.0.1,Garuda Labs,MIT,3342,Wallet and address utilities for Web3 Python projects.
+2026-12-18T13:48:59Z,devinspect-by-vishal,0.1.0,,,127797,Automated project inspection pipeline
+2026-12-18T13:52:56Z,pysigma-backend-cloudflare,0.1.0,sifex,MIT,171238,pySigma backend for the Cloudflare Rules language (WAF custom rules)
+2026-12-18T13:54:41Z,hope-sync,0.1,Stefano Apostolico <s.apostolico@gmail.com>,,30248,System-agnostic sync engine with declarative mappings and FK resolution for HOPE services
+2026-12-18T13:56:46Z,launch-via-tunnel,0.1.0,Feng Lin,GPL-3.0-or-later,255093,Run chosen applications through another machine's network over SSH.
+2026-12-18T13:57:59Z,wilga-tts-server,0.4.0,,MIT,72866,Self-hosted Polish/English TTS server (OpenAI Speech API and MCP) powered by Wilga. Unofficial community project.
+2026-12-18T13:58:33Z,agno-grades,0.1.0,"""Grades.com"" <support@grades.com>",MIT,27080,"Grades.com reviews for Agno agents: search Google reviews, summarize ratings, draft replies and send review requests"
+2026-12-18T13:58:34Z,pydantic-ai-grades,0.1.0,"""Grades.com"" <support@grades.com>",MIT,28034,"Grades.com reviews for Pydantic AI agents: search Google reviews, summarize ratings, draft replies and send review requests"
+2026-12-18T14:00:34Z,api-maker-ee-client,4.8.0,,LicenseRef-Proprietary,164025,"supabase-py, with API Maker as the engine : the same client, the engine of the project attached next to the app."
+2026-12-18T14:02:12Z,provenspec,0.1.1.dev20261218140933,Jonathan Warykowski,Apache-2.0,150926,"PRD -> BDD -> tests -> code on Open Knowledge Format bundles: checker, loop gate, MCP server and agent adapters"
+2026-12-18T14:02:22Z,bytebingo-seat,0.1.0,Byte,MIT,20826,Python client for the Byte seat (API key) trading API
+2026-12-18T14:03:31Z,flask-skelly,0.1.0,,,23581,Flask脚手架，类MSI交互式组件生成器，NTP时间锁定mtime，支持CLI + API + Tk图形界面
+2026-12-18T14:04:16Z,ci-cost-guardian,2.0.0,,Apache-2.0,497371,"Offline workflow analysis for GitHub, Gitea, Forgejo Actions, GitLab CI and CircleCI with opt-in GitHub usage and billing reports."
+2026-12-18T14:04:57Z,shipvoice-sdk,0.1.0,,MIT,32120,"The contract a ShipVoice plugin fits, a fake host to test it on, and 'check' and 'new'"
+2026-12-18T14:05:30Z,table-anything,0.1.0,Mohammed Aftab,MIT,171231,"Turn a messy PDF table into a clean CSV, with a report of every row that failed a check."
+2026-12-18T14:11:44Z,ovos-gui-tui,0.1.0a1,emkay-voice,Apache-2.0,77152,"An OpenVoiceOS GUI-1 screen in a terminal: the face, drawn in half blocks, that listens, thinks and talks. Made for Emkay, works on any OpenVoiceOS."
+2026-12-18T14:12:06Z,thinkcat,0.1.0,,,3934,Inspect tabular CSV data from the command line.
+2026-12-18T14:12:07Z,thinkcat-client,0.1.0,,,3958,HTTP JSON client for ThinkCat integrations.
+2026-12-18T14:12:10Z,thinkcat-extensions,0.1.0,,,3023,Prepare tabular records for JSON integrations.
+2026-12-18T14:13:16Z,api-maker-client,4.8.0,,Apache-2.0,158249,"supabase-py, with API Maker as the engine : the same client, the engine of the project attached next to the app."
+2026-12-18T14:13:35Z,cosmotools,0.0.1,Simon Bouchard <simonbouchard47@gmail.com>,MIT,8603,A suite of tools for cosmological analysis.
+2026-12-18T14:13:42Z,ogcapi-records-protocol,0.1.0,Terradue <info@terradue.com>,Apache-2.0,97430,"A Python FastAPI HTTP adapter for OGC API - Records - Part 1: Core + Part 3: Create, Replace, Update, Delete, Harvest."
+2026-12-18T14:16:05Z,django-mcp-admin,0.1.0,Gabriel Chaves <gabriel.chaves@olist.com>,MIT,176704,"Expose the Django admin as a Model Context Protocol (MCP) server, with the same login and permissions"
+2026-12-18T14:18:53Z,py-to-c-to-exe,0.1.0,Mayn,MIT,34931,把 .py 脚本用 Cython + gcc 编译成本地可执行文件（Windows exe / Linux ELF）
