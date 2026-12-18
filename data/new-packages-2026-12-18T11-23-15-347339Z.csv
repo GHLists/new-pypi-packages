@@ -1,0 +1,60 @@
+created_at,package,version,author,license,size,summary
+2026-12-18T10:08:18Z,northbound-xlsx2pdf,1.3.0,northbound-fox,MIT,127041,"Convert Excel workbooks to PDF per worksheet with WPS/CJK font fixes, merging, batch conversion and reports (LibreOffice + pypdf)."
+2026-12-18T10:22:00Z,cryptfed,0.3.0,Adda Akram Bendoukha,MIT,401597,CrypTFed: Federated Learning with Homomorphic Encryption - Research Implementation
+2026-12-18T10:22:43Z,swarmauri_skill_execution_monitoring,0.1.0,Jacob Stewart,Apache-2.0,20483,Observe checkpoint progress and surface actionable blockers.
+2026-12-18T10:23:24Z,scoopdeals,1.0.0,Scoopdeals,MIT,14800,"Scoopdeals API client and CLI: search current US deals and price drops with price history (90-day lows, below usual price) from the free Scoopdeals API."
+2026-12-18T10:23:43Z,agent-reliability-toolkit,0.3.1,ddDewMT,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",32351,Framework-agnostic reliability checks and trace primitives for AI agents.
+2026-12-18T10:24:10Z,urban-traffic,0.1.0,Melting Point (Woop),PolyForm-Noncommercial-1.0.0,243538,Time-of-day urban road speed factors from H3 population density and Corine land cover.
+2026-12-18T10:25:49Z,swarmauri_skill_human_interaction,0.1.0,Jacob Stewart,Apache-2.0,20383,Ask focused questions and separate user intent from permission to act.
+2026-12-18T10:26:02Z,hoppin,0.8.0,,Apache-2.0,72731058,"Lightweight, fast ETL in a single binary: run Hoppin pipelines and read Excel / CSV from Python"
+2026-12-18T10:27:50Z,qubesight,2.0.141,QubeSight,"License text copyright (c) 2017 MariaDB Corporation Ab, All Rights Reserved. ""Business Source Licen…",24780,Installer launcher for QubeSight - database activity monitoring
+2026-12-18T10:28:47Z,swarmauri_skill_replanning,0.1.0,Jacob Stewart,Apache-2.0,20047,"Revise remaining work when inputs, outcomes or constraints change."
+2026-12-18T10:30:22Z,serverpulse,0.1.0,Pinnasi Siva Kumar (Ojanvu Quantum Labs),MIT,55008,"Unified cross-language server monitoring, observability and application intelligence platform."
+2026-12-18T10:30:39Z,argentic-ai,0.6.0,Argentic <hi@getargentic.com>,MIT,67636,"Argentic client for Python. Argentic is an engine that keeps long-running agents accurate for hours and days. Adapters for LangChain / LangGraph, the OpenAI Agents SDK and Pydantic AI."
+2026-12-18T10:31:24Z,swarmauri_skill_task_decomposition,0.1.0,Jacob Stewart,Apache-2.0,20405,Break an objective into ordered units with observable completion criteria.
+2026-12-18T10:34:52Z,mtls-demo-helper,0.6.0,Avnet Silica,Apache-2.0,151010,Offline mutual-TLS demonstration platform: configurable CAs and TLS/mTLS services with a web console
+2026-12-18T10:34:53Z,swarmauri_skill_task_management,0.1.0,Jacob Stewart,Apache-2.0,20331,"Manage task admission, execution boundaries and lifecycle changes."
+2026-12-18T10:36:47Z,ada-translate,1.0.0,ADA contributors,MIT,27662,"ADA-Translate Paalam: Tamil <-> English translation on a laptop CPU, built for speech-to-text output."
+2026-12-18T10:37:37Z,attoya-stack,0.1.3,Trav Schan,,184199,A lightweight Python web framework
+2026-12-18T10:38:05Z,swarmauri_toolkit_client,0.1.0,Jacob Stewart,Apache-2.0,21094,Validate and expose discovered operations as agent tools.
+2026-12-18T10:38:33Z,bb-hwinfo,0.7.0,Taha Huzaifa,MIT,559840,"Reads a computer's hardware (identity, CPU, memory, disks and their health, battery, screen, TPM, Windows licence state) into one JSON document, on Windows, WinPE and Linux."
+2026-12-18T10:38:47Z,verdict-client,0.5.0a1,,Apache-2.0,983901,"Python SDK for the Verdict policy gateway: evaluate a tool call, report its execution, and run the governed agent loop"
+2026-12-18T10:40:23Z,dispatch-client,1.0.0,,MIT,91338,Python client for the Dispatch task-board REST API (/api/v1).
+2026-12-18T10:40:45Z,bivrotha,0.3.0,,,37829,Bivrotha server SDK
+2026-12-18T10:41:55Z,durableintel,0.1.5,,All rights reserved.,19569,Durable Intelligence gateway SDK and paired Free-Week trace replay
+2026-12-18T10:42:15Z,odoo-addon-stock-external-inventory-report-queue,19.0.1.0.0.2,"Camptocamp, Odoo Community Association (OCA)",AGPL-3,26726,Run the comparisons of the external inventory reports in jobs
+2026-12-18T10:42:32Z,frontierchip,1.0.6,Standard Machines,Apache-2.0,78029,CLI for FrontierChip
+2026-12-18T10:42:42Z,safe-table,0.2.0,Aditya Sornapudi,MIT,72922,"Zero-dependency, join-preserving dataset anonymizer for CSV, TSV, JSON, JSONL, and multi-sheet Excel (.xlsx) workflows"
+2026-12-18T10:43:10Z,agenz,0.1.0,,Apache-2.0,41628419,In-process runtime for agents written as YAML (Python binding)
+2026-12-18T10:43:58Z,autkit,0.1.0,"Stergios Koutsioumpas <s.koutsioump@gmail.com>, Mark Webster <mark.acacia@gmail.com>",MIT AND Apache-2.0 AND BSD-3-Clause AND LicenseRef-Leon-Educational-Research-Only,131408627,"Automorphism finding, code isomorphism, and logical Clifford analysis for classical and quantum codes."
+2026-12-18T10:44:16Z,scalexi-keyvault,0.1.0,ScaleX Innovation,Proprietary,14159,"kv: the command-line client for ScaleX Keyvault. Store, share and use secrets without .env files."
+2026-12-18T10:44:36Z,authway,1.0.2,,MIT,548458,"Universal authentication engine: email/password, OAuth, RBAC, API tokens, governed datasources and a read-only query runner."
+2026-12-18T10:44:58Z,sonic-compute,0.1.2,,,4015594,Zero-autograd C++20 multi-backend execution framework for custom fused forward/backward operators
+2026-12-18T10:48:15Z,kick-live-chat,0.1.1,Yerson Perez,MIT,196791,"Read, send and moderate Kick.com live chat from Python (asyncio): typed events, auto-reconnect, connection pooling, OAuth with token refresh, official API + webhooks, AutoMod, command framework, time…"
+2026-12-18T10:48:16Z,sarvam-managed-agents,0.1.0,,MIT,826730,"Sarvam Managed Agents: build, version, deploy and run hosted agents"
+2026-12-18T10:48:25Z,devsentry,0.1.0,,Apache-2.0,4261,Official DevSentry Enterprise Agentic & DevSecOps Security CLI (bundles devsentry-agentcert).
+2026-12-18T10:48:27Z,devsentry-agentcert,0.1.0,,Apache-2.0,100028,"Zero-egress MCP & AI agent crash-tester, cryptographic receipt signer, and stdio runtime lockfile/SSRF firewall."
+2026-12-18T10:49:45Z,ipcraze,1.1.0,Mikael Kraft,MIT,100150,Self-hosted high-concurrency rotating proxy pool microservice and HTTP/HTTPS CONNECT gateway.
+2026-12-18T10:49:53Z,mpltablelayers,0.1.0,Simon Niederberger <s.niederberger@hotmail.com>,MIT,306263,"Tables for matplotlib, built from layers"
+2026-12-18T10:53:40Z,mantrap,1.7.1,mantrap contributors,MIT,144900,OS-enforced sandbox CLI: run untrusted commands inside a deny-by-default bubblewrap sandbox
+2026-12-18T10:53:47Z,tfmkit,0.1.0,,Apache-2.0,10539059,"Native PyTorch implementations, training and inference for tabular foundation models"
+2026-12-18T10:56:57Z,rgdesc,0.2.0,Rohit Goswami <rgoswami@ieee.org>,MIT,5317274,"Differentiable atomistic structural descriptors, exact 1st/2nd-order derivatives, and Riemannian pullback geometry (SOAP, ACE, pair, Steinhardt)."
+2026-12-18T10:57:50Z,gramrs,0.1.0,,,57362386,High-speed Telegram MTProto 2.0 client built from scratch in Rust with a Pyrogram drop-in Python async API (Layer 222)
+2026-12-18T10:58:12Z,firstorder-sdk,0.0.1,The firstorder Authors,Apache-2.0,5866,"Placeholder for firstorder, an agent factory. It holds no code; nothing is released yet."
+2026-12-18T11:00:15Z,portula,0.1.0,,MIT,157821,"Keep one agent coordinator going across Codex, Claude Code, and Antigravity: a single baton, an isolated tmux pane, and quota-aware handoff."
+2026-12-18T11:00:16Z,darkbros,0.1.0,,LicenseRef-PUOL-1.0,54565,A terminal chat client for compatible language model providers
+2026-12-18T11:05:02Z,mcp-meteor,1.1.0,,Apache-2.0,72890185,METEOR MCP server — interact with METEOR API v3 via Model Context Protocol
+2026-12-18T11:06:02Z,winder-surgery,0.1.0b1,Raphael Braun <keyraphi@gmail.com>,MIT,1520270,Minimal-Invasive 3D Mesh Surgery via GPU Generalized Winding Numbers
+2026-12-18T11:06:41Z,firstorder-cli,0.0.1,The firstorder Authors,Apache-2.0,5829,"Placeholder for firstorder, an agent factory. It holds no code; nothing is released yet."
+2026-12-18T11:09:00Z,curs3d,0.1.0,,MIT,1598387,Run any command under hostile but realistic conditions and report what broke.
+2026-12-18T11:11:42Z,neff,1.0.0,yyb,MIT,69208,"Assess confounding, estimate effective sample size and evaluate batch correction in integrated expression atlases."
+2026-12-18T11:11:45Z,imsexscraper,0.1.2,helloitty24-design,GPL-3.0-or-later,36327,Download images from imx.to galleries and save them as a zip archive.
+2026-12-18T11:11:57Z,rewindtrace,0.1.1,,"MIT License Copyright (c) 2026 RewindTrace contributors Permission is hereby granted, free of charg…",103124,Read-only side-effect review for Codex exec JSONL
+2026-12-18T11:13:12Z,qemu-fs-cli,1.5.0,,GPL-2.0-or-later,30457,"Command line front-end for qemu-fs: browse and edit disk images (qcow2, raw, vmdk, vhdx) and the ext4/FAT/NTFS/EROFS/SquashFS filesystems inside them - no root, no mount, no FUSE."
+2026-12-18T11:13:34Z,aximem,1.0.0,Giovanni Manzoni <dev@giovannimanzoni.com>,AGPL-3.0-only AND MIT,652622,"CLI-first memory server for AI agents - persistent, semantically-searchable memory, also served over MCP and REST"
+2026-12-18T11:13:39Z,auto-mas-mcp,0.1.0.dev1,AUTO-MAS Team,AGPL-3.0-or-later,69209,Local MCP service for AUTO-MAS
+2026-12-18T11:14:04Z,jyuneslymer,0.1.0,xp3riencE,MIT,353929,"AI-powered protection layer for cloud object storage: detects and stops data exfiltration, ransomware, brute force and abuse in real time."
+2026-12-18T11:15:51Z,vezutils,1.0.1,vezutils <vezutils@gmail.com>,MIT,100164,"Reusable Python utilities, schemas, and core modules for backend services."
+2026-12-18T11:17:14Z,training-musa-adaptor,3.0.0,training-musa-adaptor maintainers,"MIT License Copyright (c) 2026 Moore Threads Technology Co., Ltd. Permission is hereby granted, fre…",896065,Scoped runtime adaptations for training frameworks on Moore Threads MUSA GPUs
+2026-12-18T11:17:26Z,pysignalduino,0.1.0a1,steigerbalett,GPL-3.0-or-later,280620,Python port of the FHEM SIGNALduino module: talk to a SIGNALduino and decode 433/868 MHz messages
+2026-12-18T11:18:27Z,harness-evolution-lab,0.1.1,Mateusz Kin,Apache-2.0,3210347,"Evaluate AI agent harness changes, replay tool calls and verify their effects in simulated services."
