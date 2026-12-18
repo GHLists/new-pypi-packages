@@ -1,0 +1,56 @@
+created_at,package,version,author,license,size,summary
+2026-12-18T17:21:25Z,empowsec,0.1.0,EmpowSec Corporation <support@empowsec.com>,MIT,173064,"Typed Python client for the EmpowSec Partner API and Company API (security awareness training, phishing simulation and mail security)."
+2026-12-18T17:21:58Z,resultfence,0.1.0rc1,Venkata Manideep Patibandla,MIT,298410,"Deterministic gate for paginated, read-only tool results: release a result set only with evidence that it is complete under a declared contract."
+2026-12-18T17:24:23Z,pyqumo,0.7.1,,Apache-2.0,2177566,"QUMO quantum software stack: circuits, simulators and compiler, written in Mojo"
+2026-12-18T17:26:31Z,kest-kernel,2.0.0,eterna2 <ceilingcat@kest.sh>,Apache-2.0,15496178,PyO3 FFI bindings for the Kest v2 pure-data Rust kernel
+2026-12-18T17:28:26Z,buldi-cli,0.0.1,RASVAI,Apache-2.0,10968,Buldi by RASVAI: name reserved for the first public release.
+2026-12-18T17:30:21Z,nyzro-sdk,0.3.0,Nyeo (Nico Eichhorn),Proprietary - See LICENSE_SDK_COMMERCIAL.md,17105527,"Zero-Disk Game VFS (.nzo), Binary Delta Patching (.nyzd), and AI/ML Model Streaming SDK"
+2026-12-18T17:30:25Z,voiceitt,0.1.0,Voiceitt,Apache-2.0,74101,Python SDK for the Voiceitt Speech API: real-time speech-to-text for atypical speech.
+2026-12-18T17:30:26Z,akko-mcp-atlas,0.1.0,AKKO <contact@akko-ai.com>,Apache-2.0,888259,"Read-only MCP server for Apache Atlas: fifteen GET-only tools (search, entities, lineage, glossary, types), each request sent as the verified user (token exchange or Kerberos impersonation) or one na…"
+2026-12-18T17:30:35Z,diffgw,0.1.0rc2,Xan Morice-Atkinson,MIT,5800975,"High-performance, batched, differentiable gravitational-wave modeling and inference engine in PyTorch (torchwave) and JAX (jaxwave)"
+2026-12-18T17:30:46Z,empowsec-msp,0.1.0,EmpowSec Corporation <support@empowsec.com>,MIT,96774,"Command line tools for MSPs and partners on the EmpowSec Partner API: onboard client companies, reconcile seats with your PSA, export usage for billing, pull portfolio reports."
+2026-12-18T17:31:10Z,gameright-signal,0.3.5,Vira,Apache-2.0,332215,"GameRight signaling toolset: the excludable movement-signaling module — an append-only journal of movement events over the systems of record (issues, PRs, CI, the GPU queue, worker runtimes), the fou…"
+2026-12-18T17:31:38Z,lalitlabs-witness,0.4.0,Lalit Singhal,MIT,75290,Verify agent actions against synthetic business records
+2026-12-18T17:33:07Z,spec2form-openapi,0.0.1,,,25497,Serve validated web forms and submission APIs from OpenAPI YAML
+2026-12-18T17:36:55Z,notion-core,0.1.0,Layline LLC,BSD-3-Clause,66977,"A small, read-only, synchronous Notion reader built on the notion-client Python SDK, with strict response checks, bounded retries and redacted errors."
+2026-12-18T17:37:11Z,swai-worktree,0.1.13,Tanner West,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",175526,"Shared Worktree AI. Git merge previews for agents, plus an optional storage add-on."
+2026-12-18T17:38:29Z,mekoria,0.1.0a1,,Apache-2.0,204707,"Models, validators and export tools for the Mekoria open format"
+2026-12-18T17:39:28Z,easy-knowledge-rag,0.1.0,EasyRAG Contributors,MIT,116068,"Open-source, plug-and-play Python SDK for document ingestion, embedding, vector storage, and semantic retrieval."
+2026-12-18T17:39:35Z,mutual-funds-mcp,0.1.0,1192928,,5787,Add your description here
+2026-12-18T17:39:43Z,ashcombe-conditions-parser,1.0.2,,MIT,13725,Parse Ashcombe Moor Path Trust AC-CR2 trail-conditions reports and explain them in plain language.
+2026-12-18T17:40:54Z,panel-deckgl,0.1.0,HoloViz Developers <developers@holoviz.org>,BSD,2611005,Interactive Deck.gl and PyDeck geospatial visualization pane for Panel.
+2026-12-18T17:41:31Z,diffguard-mcp,0.1.0,,"MIT License Copyright (c) 2026 DiffGuard Contributors Permission is hereby granted, free of charge,…",90696,Zero-dependency deterministic AST-level diff and anti-reward-hacking gate for AI coding agents
+2026-12-18T17:41:58Z,taintgate-mcp,0.2.0,,"MIT License Copyright (c) 2026 TaintGate Contributors Permission is hereby granted, free of charge,…",85165,Zero-dependency deterministic Information-Flow Control and taint-tracking exfiltration firewall for MCP and AI agents
+2026-12-18T17:42:07Z,taskscope,0.4.0,,"MIT License Copyright (c) 2026 TaskScope Contributors Permission is hereby granted, free of charge,…",212955,State-Aware Safe Action Layer and reproducible benchmark for AI agents
+2026-12-18T17:44:40Z,veepick-bot,1.0.0,,,8398,VeePick Bot API client
+2026-12-18T17:44:49Z,spec2form,0.0.1,,,32091,Serve validated web forms and submission APIs from OpenAPI YAML
+2026-12-18T17:45:24Z,mcp-probe-audit,0.1.0,,"MIT License Copyright (c) 2026 MCPAudit Contributors Permission is hereby granted, free of charge,…",51262,"Zero-dependency deterministic protocol conformance, tool-poisoning, and security auditor for MCP servers"
+2026-12-18T17:51:46Z,gf-lite-rs,0.1.0,LibrePDK / Magi TUI gf_lite extract,GPL-3.0-or-later,244905,LibrePDK gf_lite Rust geometry hot path (coalesce/boolean/ortho) for uv add
+2026-12-18T17:52:14Z,pipecat-voiceitt,0.1.0,Voiceitt,BSD-2-Clause,27928,Voiceitt speech-to-text for Pipecat: real-time transcription for atypical speech
+2026-12-18T17:52:56Z,gestnota,0.1.0,Gestnota,MIT,21424,SDK da API de NFS-e da Gestnota: emita nota fiscal de serviço de dentro do seu sistema.
+2026-12-18T17:55:25Z,chatty-litkit,0.6.0,"""William S. Hlavacek"" <hlavacek@lanl.gov>",MIT,618957,Index JATS corpora of papers and documents for two-stage retrieval of cited passages on laptops and HPC clusters.
+2026-12-18T17:55:28Z,chatty-text-fetch,0.6.0,"""William S. Hlavacek"" <hlavacek@lanl.gov>","© 2026. Triad National Security, LLC. All rights reserved. This program was produced under U.S. Gov…",798043,"Search and download scientific papers, follow citations, and convert local PDFs, Markdown and text to JATS XML."
+2026-12-18T17:55:58Z,normgamlss,0.2.1,Nitin Sharma,MIT,229328,Normative modeling with GAMLSS in Python.
+2026-12-18T17:56:12Z,coswic-aipay,0.1.0,Coswic Labs,MIT,79096,"AI Pay SDK for Python: sign in with AI Pay (OAuth 2.0 + PKCE), call AI models with the user's own AI credit, receipts and retry discipline. Sync and asyncio."
+2026-12-18T17:57:49Z,chatty-cli,0.10.0,William S. Hlavacek,"© 2026. Triad National Security, LLC. All rights reserved. This program was produced under U.S. Gov…",19453511,"Build and search a corpus of papers or your own documents with citations, from a terminal chat UI or a JSON CLI."
+2026-12-18T17:58:16Z,openformer,0.1.0,Sanyam Asthana,MIT,64148,Like assembly for transformers
+2026-12-18T17:58:49Z,smgw-theben-conexa,0.2.0,Klaus Aengenvoort,MIT,353420,Standalone Python client for Theben CONEXA 3.0 Smart Meter Gateways (IF_GW_CON)
+2026-12-18T17:59:08Z,axis-blender,0.3.0,Axis contributors,MIT,209868,"Manim-style declarative 3D animation for Blender: explode, x-ray and fly around models from plain Python."
+2026-12-18T17:59:26Z,oi-twins,0.1.0,OI Twins Contributors,,81620,Cross-fitted estimation for program evaluation.
+2026-12-18T18:01:19Z,oi-twins-analysis,0.1.0,,,52149,"Placebo estimates, outcome bias correction and diagnostics for OI Twins."
+2026-12-18T18:02:31Z,geometerdb,0.1.0,Geometer Labs,Apache-2.0,25821670,"Local agent memory, scoped facts, guarded actions and signed receipts"
+2026-12-18T18:03:24Z,chatty-suite,1.0.0,,MIT,5728,"Collect, index and search papers and local documents with Chatty, text-fetch and LitKit."
+2026-12-18T18:04:00Z,unspool,0.0.1,Ryan Chui,MIT,8476,"Explicit, checkable stateful data transformations"
+2026-12-18T18:04:31Z,hiss-anticheat,0.1.0,,,873456,"Native build integrity, protected values and clock checks for pygame and pygame-ce"
+2026-12-18T18:07:45Z,ternguard,0.1.0,Ternium AI LLC,Apache-2.0 AND MIT AND OFL-1.1 AND LicenseRef-Llama-2-Community,2318014,Layered AI conversation safety guardrails for production LLM applications
+2026-12-18T18:09:26Z,apisafe,0.1.0,Tomas Czentner,MIT,30168,"Deterministic cost governance, progressive canary sampling (1 to 10,000), circuit breakers, and human-decision memory gates for AI and data pipelines."
+2026-12-18T18:09:27Z,omnicua,0.0.2,,,1187,
+2026-12-18T18:11:48Z,snoutfox,0.1.0,,Apache-2.0,100165,Proof of concept: requirement-traced test evidence for ML and safety-related software components
+2026-12-18T18:11:56Z,daymark-core,0.15.1,Marc Lavallee,MIT,1311292,"A task system for agents handling real life: deadlines, plans, recurrence, readiness and reminders"
+2026-12-18T18:13:48Z,sb-protocol,0.13.0,,MIT,92469,"Protocolo de transferência de arquivos sobre um canal de bytes de taxa fixa, sem I/O."
+2026-12-18T18:14:02Z,guttersnipe,0.1.0,kalyanrao,MIT,48596524,Layout-aware PDF to Markdown parser with table detection and reading-order analysis
+2026-12-18T18:14:19Z,blurd-tomato,0.1.0,,Apache-2.0,34629,"BLURD ToMATo: density clustering by a short blurring mean shift, a rebuilt kNN graph and a ToMATo persistence merge"
+2026-12-18T18:19:29Z,elearnkit-parser,0.2.0,eLearnKit contributors,Apache-2.0,105854,"Parse and validate SCORM 1.2, SCORM 2004, AICC, cmi5 and xAPI (Tin Can) course packages"
+2026-12-18T18:19:43Z,nflplotpy,1.0.0,Joel Feinberg <jbf302@gmail.com>,MIT,237376,"Python NFL visualization package - nflplotR equivalent for matplotlib, plotly, and seaborn"
+2026-12-18T18:19:53Z,jkent,0.1.0,Free Law Project,BSD-2-Clause,781896,Scraper-driver framework for structured web scraping
+2026-12-18T18:20:45Z,iot-sdk-python,1.0.0,Chiyao IoT,MIT,15115,Chiyao IoT northbound OpenAPI Python SDK (appID + secretKey)
