@@ -1,0 +1,46 @@
+created_at,package,version,author,license,size,summary
+2026-12-18T18:20:05Z,ign-cli,0.1.4,ign-cli contributors,MIT,177839,"Agent-first CLI for official Spanish geospatial services (IGN, CNIG, IDEE)"
+2026-12-18T18:22:14Z,falcon-datahub-sdk,0.1.0,Gustavo Santarosa,MIT,35396,"SDK Python do Falcon DataHub — dados públicos do Brasil (placas, CNPJ, CEP, FIPE, ações, códigos fiscais e mais)."
+2026-12-18T18:24:23Z,ta-indicators,1.0.0,Carter Carlson <pegahcarter@gmail.com>,MIT,87558,TA Charting tool
+2026-12-18T18:25:17Z,snowllm-sandbox,0.1.0.dev1,,,207024,Isolated SnowLLM launcher and model manager
+2026-12-18T18:25:31Z,aegisx.ext.primitives,0.1.0,Cochise Ruhulessin,,8006,Cryptographic primitives for AegisX
+2026-12-18T18:27:05Z,awmodel,0.3.0,Aitherium <hello@aitherium.com>,Apache-2.0,359827,"Unified Aither World Model facade joining awpredict 0.3.0 (AWWM v2 / JEPA), awm tabular dynamics, and live world-model journals behind one API and CLI."
+2026-12-18T18:28:00Z,codebit,0.1.0,,,26001,"Practical code files: DSA (d1-d9), Python (p1-p6), AI (a1-a9)"
+2026-12-18T18:31:18Z,eeglab2mne,0.5.1,Moiz Amer,MIT,113381,Translate EEGLAB pipelines into auditable MNE-Python code
+2026-12-18T18:31:48Z,musealign,0.1.0rc1,Kostas Valeckas,MIT,470918,A Python pipeline for the astrometric registration of astronomical images obtained with MUSE.
+2026-12-18T18:31:48Z,opentelescope,0.1.0rc3,Alioth Latour,BSD-3-Clause,158291,"Search MAST for, download, open, visualize and convert space-telescope images (Roman, JWST, Hubble) from the command line or Python."
+2026-12-18T18:36:18Z,python-winmtp,0.1.3,TermoRadiactiveCat <verrysillvereagle@gmail.com>,MIT,83200,"Synchronous, thread-safe Python wrapper for Windows Portable Devices (MTP/WPD)"
+2026-12-18T18:36:27Z,obpdfhost269432,0.0.13,,,2370,Polyglot host
+2026-12-18T18:38:11Z,carlanomaly,1.0.0,Konstantin Kirchheim,MIT,466648,Data loading and evaluation framework for the CarlAnomaly multimodal anomaly-detection benchmark.
+2026-12-18T18:38:44Z,fespec,0.1.0,Mads Kruse <MEMAndersen@gmail.com>,MIT,166029,"A plain-data model specification for finite element models, built on shapemesh."
+2026-12-18T18:39:02Z,refdesk,0.1.0,Data to Value B.V.,MIT,359066,"MIT-licensed governed BigQuery MCP gateway for GCP with Stringline semantic/policy integration, query telemetry, structured agent+user feedback, and automated engineering ticket synthesis."
+2026-12-18T18:39:05Z,rls-why,0.2.1,,MIT,30866,Show which Postgres row-level security policies let a row through or hid it.
+2026-12-18T18:41:00Z,hyoka-sdk,0.1.0,Hyoka AI,Apache-2.0,22988,"Zero-dependency Python SDK for streaming scrubbed AI agent turns, nested tool spans, and feedback to Hyoka."
+2026-12-18T18:41:03Z,smartwire-speedups,0.2.15,Smart Associates <smartwire-support@smart.associates>,Apache-2.0,1075572,"Optional native row decoder for smartwire, the Python driver for IBM Netezza Performance Server (NPS) and IBM PureData System for Analytics"
+2026-12-18T18:43:18Z,pythoris,0.1.0,eggplants <w10776e8w@yahoo.co.jp>,MIT,46236,"A falling-block puzzle game for the terminal, ported from shtris and compiled to native code with Imre"
+2026-12-18T18:50:05Z,fixswap,0.9.20,,Apache-2.0,83734,Linux adaptive swap preference controller
+2026-12-18T18:50:55Z,mosaic-inset-mapper,0.1.0,Chris Havlin,BSD-3-Clause,3955084,Find where a subset image sits inside a larger mosaic of the same modality.
+2026-12-18T18:52:11Z,mailedge,0.1.1,MailEdge <hello@mailedge.app>,MIT,36030,Official Python SDK for the MailEdge transactional email API
+2026-12-18T18:53:29Z,enterprise_a2a,0.2.1,Georg Boegerl <georg.boegerl@web.de>,MIT,801692,"enterprise_a2a — enterprise capabilities for standard a2a-sdk agents in FastAPI, as plug-ins"
+2026-12-18T18:54:37Z,zugamind,0.8.1,Zuga Technologies,Apache-2.0,657960,A stdlib-only Global Workspace Theory (GWT) cognitive substrate for autonomous agents that routes deliberate work to Claude.
+2026-12-18T18:56:50Z,cobra-netgraph,0.1.0,Miguel Ponce de Leon <miguel.ponce@bsc.es>,"MIT License Copyright (c) 2026 Miguel Ponce de Leon Barcelona Supercomputing Center, Life Sciences…",21244,GPR-to-enzyme-complex decomposition and bipartite metabolite-reaction network construction for COBRApy models
+2026-12-18T18:57:40Z,aiko-sdk,1.18,,MIT,75655,"The API Aiko plugins are written against (aiko.sdk, aiko.device)."
+2026-12-18T19:00:24Z,cctl-cli,0.2.0,Xiaoguang Wang,MIT,116236,"cctl: control Chameleon Cloud and CloudLab from the command line: find hardware, reserve it, launch bare-metal nodes, keep leases alive. Agent friendly (--json)."
+2026-12-18T19:00:27Z,dirigo-newport-stage,0.1.0,"""T. D. Weber"" <tweber@mit.edu>",MIT,10047,Plugin to use Newport stages and motion controllers in Dirigo.
+2026-12-18T19:03:56Z,omada-openapi,0.1.0,,MIT,32755,Read-only client and command line for the TP-Link Omada controller's Open API
+2026-12-18T19:05:47Z,zvuk-client,1.0.0,,MIT,346896,Unofficial async Python client for the Zvuk music service
+2026-12-18T19:09:19Z,mgis,3.2.0,Thomas Helfer <thomas.helfer@cea.fr>,,23557928,MFrontGenericInterfaceSupport with Python bindings
+2026-12-18T19:09:34Z,outsource,0.0.1,,,2047,"MCP server that lets your AI assistant outsource tasks to other agents. Starts with Cursor: hand off coding work in the background or in a session you can watch, and get the results back."
+2026-12-18T19:12:06Z,molsolvkit,0.1.0,Abhishek Tripathi,MIT,124115,"Two-solvent quantum solvation descriptors from SMILES: MOPAC COSMO optimization, ORCA SMD single points, and Multiwfn molecular-surface analysis."
+2026-12-18T19:14:16Z,gpt-researcher-nestdaddy,0.1.0,NestDaddy <hello@nestdaddy.com>,MIT,7767,NestDaddy web search retriever plugin for GPT Researcher
+2026-12-18T19:14:16Z,win-screen-bridge,0.2.0,Leo Kyler Lee,MIT,48226,Lightweight Windows window capture & input HTTP bridge for Linux/WSL2 automation
+2026-12-18T19:15:55Z,ai-renamer,2.2.0,,GPL-3.0-only,1421347,AI-assisted file renaming CLI with rollback
+2026-12-18T19:15:59Z,textdates,0.1.0,Abdul Moueed Alvi,MIT,24064,"Find natural-language dates in text, with their positions: 'tomorrow at 5pm', 'next Friday', 'March 5-7', 'in 2 hours'."
+2026-12-18T19:17:08Z,socialinfrascorepy,0.3.0,Nabira Ahmad,GPL-3.0-only,88958,Python client for the Social Infrastructure Scorecard.
+2026-12-18T19:17:16Z,agent-pr-gate,0.1.0,agent-pr-gate contributors,MIT,55804,Deterministic verification gates for AI-authored pull requests.
+2026-12-18T19:17:21Z,datasette-desearch,0.1.0,,MIT,14182,Import Desearch web results into a SQLite database with Datasette
+2026-12-18T19:19:11Z,floraf-mcp,0.1.0,Rafael Mudafort <rafael@clementinescientific.com>,,25483,MCP server for floraf: differentiable FLORIS wind farm wake modeling for AI assistants.
+2026-12-18T19:20:04Z,genomic-benchmarks-data,1.0.0,,Apache-2.0,63070,Access to quality-curated genomic benchmark datasets.
+2026-12-18T19:20:24Z,genomic-benchmarks-data4agents,1.0.0,,Apache-2.0,56453,Agent-safe access to quality-curated genomic benchmarks datasets.
+2026-12-18T19:20:59Z,dex-connector-lever,0.1.0,,MIT,82086,Lever connector for Dex Flows
+2026-12-18T19:22:03Z,alibabacloud-qwenb2bmed20261218,1.0.0,Alibaba Cloud SDK,Apache License 2.0,23449,Alibaba Cloud QwenB2BMed (20261218) SDK Library for Python
