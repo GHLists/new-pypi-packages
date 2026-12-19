@@ -1,0 +1,37 @@
+created_at,package,version,author,license,size,summary
+2026-12-19T04:22:46Z,rureach,0.4.0,umbrella-at,MIT,112876,"Monitor whether your servers (IP:port) are reachable from Russia via check-host.net and Globalping, with Telegram alerts."
+2026-12-19T04:23:43Z,unofficial-lb-writer,0.1.0,Richard McQuiston,Apache-2.0,70873,Unofficial library for writing LightBurn-compatible (.lbrn2) project files.
+2026-12-19T04:27:59Z,pymbelib,0.2.0,tautcony,GPL-3.0-or-later,143077,"Pure-Python MBE vocoder library (AMBE-2400/2450, IMBE-7200/7100)"
+2026-12-19T04:30:04Z,dflow-llm,0.1.1,szeyu,Apache-2.0,33739,"Add LLM-generated columns to a pandas DataFrame, one model call per row, from a prompt template."
+2026-12-19T04:30:37Z,tunebreac,0.1.0,tunebreac,Apache-2.0,41985,"Open-source CLI to audit dying OpenAI/Anthropic APIs, prepare Unsloth fine-tunes, and benchmark open-weight replacements."
+2026-12-19T04:31:23Z,comradecircle-sdk,2026.1219.1,"""Vignesh T.V"" <vignesh@algoshred.com>","Copyright (c) 2025 Burdenoff Consultancy Services Private Limited, Algoshred Technologies Private L…",27965,Official Python SDK for Comradecircle — thin shell over burdenoff-sdk-libs
+2026-12-19T04:34:05Z,pxr-usd-shade,26.11,,,37738998,Shading schemas used in OpenUSD
+2026-12-19T04:34:41Z,banrep-sen,0.3.0,,,75124,Frontera Eficiente — datos públicos de cierres SEN y reportes HTML
+2026-12-19T04:34:58Z,wheel-portal,0.1.0,,,27732,Cross-build CPython wheels for CMake projects using nanobind and pybind11
+2026-12-19T04:35:08Z,pxr-usd-shade-dev,26.11,,,41670099,C++ headers and CMake config for developing with pxr-usd-shade
+2026-12-19T04:36:24Z,snipcut,0.5.0,snipcut contributors,MIT,177501,"100% local-first Video & Audio Smart Cutter, Loudness Normalizer, Subtitle Burn-In, and NLE Timeline Studio powered by FFmpeg."
+2026-12-19T04:37:09Z,akshara-indic,1.0.0,Sandipan Kundu,Apache-2.0,165676,Akshara — Pan-Indic + English tokenizer covering all 22 scheduled Indian languages (tiktoken + Hugging Face)
+2026-12-19T04:37:48Z,rein-orchestrator,3.5.0,Dmytro Klymentiev,MIT,315914,Declarative YAML workflow orchestrator for multi-agent AI
+2026-12-19T04:38:20Z,srt-cn-translate,1.1.0,c990china,MIT,36133,外文字幕（.srt）→ 纯中文 + 中英双语两份成品：体检 / 对齐参考译文 / 组装 / 独立校验，纯标准库零依赖 | Foreign-language SRT subtitle pipeline: probe / align / assemble / verify (stdlib only)
+2026-12-19T04:39:21Z,truerand,0.1.0,,,6440,Randomness from external physical entropy providers
+2026-12-19T04:39:44Z,omni-md-toolkit,1.4.0,c990china,MIT,214903,"任意文档一键转成干净、合规、可人工审阅的 Markdown：Word / Excel / PPT / PDF / 图片 / 网页 / 邮件 / Kindle 电子书 | Turn any document into clean, reviewable Markdown"
+2026-12-19T04:40:00Z,odoo-addon-l10n-br-cbs-assisted-assessment,18.0.1.0.0.6,"Escodoo, Odoo Community Association (OCA)",AGPL-3,68526,Receita Federal transport for the CBS assisted assessment APIs
+2026-12-19T04:42:40Z,pushsql,0.1.0,,MIT,97485,"git push for SQL: turn .sql files into versioned tables, with branch previews and quarantined bad rows, built on your own machine."
+2026-12-19T04:46:45Z,lifepo4-price-data,0.1.0,Wally Dataworth,CC-BY-4.0,20547,"LiFePO4 battery price tracker data: 175 maker-direct models (12V, 24V, 48V, server rack) with per-kWh costs, plus a tiny loader."
+2026-12-19T04:51:24Z,housingvista-sdk,2026.1219.1,"""Vignesh T.V"" <vignesh@burdenoff.com>",Copyright (c) 2025 Timecampus Technologies Private Limited (Burdenoff Group) and all sister compani…,26219,Official Python SDK for Housingvista — thin shell over burdenoff-sdk-libs
+2026-12-19T04:52:31Z,icso-model-spec,0.1.0,,MIT OR Apache-2.0,8092,Interchange manifest and 32-byte aligned Edge Binary (.icso) spec
+2026-12-19T04:54:18Z,ti84-calculator-online,0.1.0,TI84 Calculator Online contributors,MIT,10919,"Command-line shortcut and practice topics for a free TI 84 Calculator Online for graphing, algebra, statistics, and matrices."
+2026-12-19T04:55:18Z,icso-ml,0.1.0,,MIT OR Apache-2.0,24172,"Layer-3 Python ML objectives, survival, streaming alarms, and *Core bridge"
+2026-12-19T04:55:19Z,icso-dl,0.1.0,,MIT OR Apache-2.0,16791,AMP fp32/fp64-guarded Physics-Informed Deep Learning Blocks for ICSO (Pure-NumPy + optional PyTorch)
+2026-12-19T04:55:51Z,chewcw-artefact,0.1.0,Chew Choon Wei,MIT,24263,Deterministic artefact verification and proof commands
+2026-12-19T04:57:36Z,whoisjsonapi,0.1.0,,Apache-2.0,45005,Typed Python client for the WhoisJSONAPI v1 domain data API
+2026-12-19T04:57:47Z,icso-llm-guard,0.1.0,,MIT OR Apache-2.0,17360,"4-Gate Runtime Verifier, OpenAI Reverse Proxy, MCP Interceptor, and Quantization Drift Auditor"
+2026-12-19T05:00:24Z,adarion,0.1.0a1,,MIT,703945,"Adarion: governed, human-approved changes to a running business application."
+2026-12-19T05:02:19Z,figlint,0.1.0,OpenSciFig <hello@scidrawai.com>,MIT,41421,Zero-dependency pre-submission checker for scientific graphical abstracts and TOC graphics against verified publisher guidelines.
+2026-12-19T05:05:20Z,barhost,0.1.0,,MIT,56782,"Host and join private Beyond All Reason games from the command line, without the lobby server"
+2026-12-19T05:06:52Z,crawlora-tradingview,0.1.0,Crawlora,MIT,38038,"Python client for Crawlora's hosted TradingView API. Access market screeners, symbols and price history, economic calendars, options, and news."
+2026-12-19T05:07:10Z,trigix-connect,0.1.0,Trigix Tecnologia <contato@trigix.com.br>,MIT,14010,"Cliente Python da API p��blica do Trigix Connect (planos, pre��os, funcionalidades e ferramentas gr��tis de atendimento no WhatsApp)."
+2026-12-19T05:10:38Z,taphook,0.2.1,jreami <328153156+jreami@users.noreply.github.com>,Apache-2.0,167326,"Capture, inspect and replay webhooks locally. Zero dependencies."
+2026-12-19T05:13:42Z,mijia-mcp,0.1.0,,GPL-3.0-or-later,86432,Agent-friendly MCP server for controlling Xiaomi Mi Home devices
+2026-12-19T05:14:31Z,packready,0.3.1,PackReady contributors,MIT,792275,Check which project files and linked assets will be available offline.
+2026-12-19T05:20:12Z,wheel-portable,0.1.0,,,27025,Cross-build CPython wheels for CMake projects using nanobind and pybind11
