@@ -1,0 +1,35 @@
+created_at,package,version,author,license,size,summary
+2026-12-18T23:15:38Z,cryptomarkets-cc,0.1.1,CryptoMarkets <contact@cryptomarkets.cc>,MIT,45993,"Python client and CLI for the CryptoMarkets API: crypto exchange listings, delistings, warnings and notices. No key needed."
+2026-12-18T23:21:04Z,portfolio-xray,0.1.1,Luca Bocchi,AGPL-3.0-only,584547,"Broker-agnostic portfolio analysis suite: allocation, risk, stress, Monte Carlo, look-through and a PDF report."
+2026-12-18T23:23:14Z,smellwatch,0.1.1,absoluteace797,MIT,62145,AI writes fast. Smells accumulate faster. A time-series tracker for code smells.
+2026-12-18T23:23:18Z,fabready,0.1.2,,MIT,62441,"Agentic fab-ready packaging for KiCad projects, built on KiCad Preflight."
+2026-12-18T23:23:23Z,pagewatt,0.2.0,,Apache-2.0,28868,"Send batches of AI work (embeddings, transcription, alt text…) to the PageWatt market and get the results back."
+2026-12-18T23:29:22Z,marl-classification,1.3.0,Samuel Berrien,MIT,57003,Multi-agent reinforcement learning for image classification
+2026-12-18T23:32:19Z,stopky,1.0.0,mohana-martin,MIT,9277,A Python Stopwatch Library
+2026-12-18T23:32:59Z,morphing-machine,0.0.1,"Machina Ratiocinatrix <machina.ratio@gmail.com>, Alexander Fedotov <alex.fedotov@aol.com>",,49735,A machine that can morph into many types of machines.
+2026-12-18T23:33:04Z,nvarray,0.9.0,,,148934108,Native NumPy-style arrays for small vectors and batch operations
+2026-12-18T23:33:20Z,toolledger,0.1.0,,Apache-2.0,218494,"An MCP configuration ledger: see what your MCP setup costs in each client, which servers you never use, and what changed, without running or sending anything."
+2026-12-18T23:34:08Z,honeyguide-runtime,0.1.0,agncrow,MIT OR Apache-2.0,110321,"Honeyguide runtime: durable graph execution on a Postgres journal, workers, timers, signals and versioning."
+2026-12-18T23:34:12Z,honeyguide-core,0.1.0,agncrow,MIT OR Apache-2.0,177974,"Honeyguide core: typed contracts, the graph SDK, provenance labels, the trace format and the storage layer."
+2026-12-18T23:34:14Z,honeyguide,0.1.0,agncrow,MIT OR Apache-2.0,56744,"Honeyguide: an open-source Python framework for reliable AI agents. Durable workflows, safe actions, memory, evaluation and model routing on one runtime and one journal."
+2026-12-18T23:37:42Z,sheetmorph,0.1.0,"""Daymar J. de G. Liza"" <sseleman95@gmail.com>",MIT,41178,Robust and flexible spreadsheet conversion library (Excel ↔ CSV ↔ PDF).
+2026-12-18T23:41:20Z,pytest-sql-eval,0.1.0,Moutasem Akkad <moutasemalakkad@gmail.com>,Apache-2.0,37457,"Execution-accurate pytest plugin for SQL agents: result-set comparison, read-only SQL guard, 17-class gold auditing, and paired McNemar regression gating."
+2026-12-18T23:41:22Z,honeyguide-actions,0.1.0,agncrow,MIT OR Apache-2.0,132650,"Honeyguide actions: safe actions for AI agents, with validation, policy, approval of the exact change, an idempotent ledger and reconciliation."
+2026-12-18T23:41:29Z,honeyguide-context,0.1.0,agncrow,MIT OR Apache-2.0,94593,"Honeyguide context: layered agent memory, access-filtered hybrid retrieval, context assembly and provenance labels."
+2026-12-18T23:41:35Z,honeyguide-routing,0.1.0,agncrow,MIT OR Apache-2.0,138135,"Honeyguide routing: one model interface over many providers with filters, scoring, fallback, budgets and eval-measured quality."
+2026-12-18T23:43:25Z,honeyguide-evals,0.1.0,agncrow,MIT OR Apache-2.0,165984,"Honeyguide evals: traces as eval cases, recorded and partial replay, scorers, repeated-run statistics and a CI gate."
+2026-12-18T23:47:44Z,transmute-pdf2docx,0.6.0,"Artifex Software, Inc.",MIT,232334,Convert PDF files to editable Word documents using PyMuPDF and python-docx
+2026-12-18T23:50:57Z,egsnrc-3ddose,2.0.0,"""Thanh-Tai Duong, Ph.D."" <dttai@ntt.edu.vn>",MIT,34203,"Verified Python parser, CODATA-exact energy deposition calculator, and 2D/1D visualizer for EGSnrc / DOSXYZnrc .3ddose files"
+2026-12-18T23:51:03Z,topas-nbio-analyzer,2.0.0,"""Thanh-Tai Duong, Ph.D."" <dttai@ntt.edu.vn>",MIT,34815,"Reproducible Python package, CLI, and Tkinter GUI for analyzing TOPAS-nBio DNA damage phase-space (.phsp) outputs from DBSCAN and Step-by-Step scorers"
+2026-12-18T23:51:07Z,llm-serve-mlx,0.1.0,Tejesh Annavarapu,MIT,23834,"LLM inference server for Apple Silicon with a chunked-prefill continuous-batching scheduler, benchmarked against naive serving and mlx-lm batching"
+2026-12-18T23:51:19Z,cbct-imaging-analysis,2.0.0,"""Thanh-Tai Duong, Ph.D."" <dttai@ntt.edu.vn>",MIT,54733,Stratified NTCP and Secondary Cancer Risk (EAR) modeling framework for daily MV-CBCT imaging dose in radiotherapy
+2026-12-18T23:53:23Z,radiobio-plan-eval,2.0.0,"""Thanh-Tai Duong, Ph.D."" <dttai@ntt.edu.vn>",MIT,39068,"Self-contained Python package for radiotherapy radiobiological plan evaluation: EQD2, BED, gEUD, Logistic/Okunieff Empirical TCP, LKB NTCP, Paddick CI, HI, and multi-center cohort analytics"
+2026-12-18T23:59:29Z,kest-devtools,2.0.0,eterna2 <ceilingcat@kest.sh>,Apache-2.0,128718,"Kest v2 developer CLI, offline ledger verification/explanation, starter templates, and shippable skills"
+2026-12-19T00:01:49Z,tla-python,0.2.0,,MIT,188117,"Formally verify Python with TLA+: every action, every argument, every interleaving, checked by TLC."
+2026-12-19T00:01:54Z,compass-browser,1.1.2,,MIT,2139944,"Browser tasks and lookups for AI agents. Saves the steps that worked, so repeats need little or no model time. MCP server and Python package."
+2026-12-19T00:02:45Z,phoskintime-models,0.1.0,Abhinav Mishra,BSD-3-Clause,282564,"Fitted PhosKinTime models, each tied to the chronosptm data it was fitted to: registry, run cards, bundles."
+2026-12-19T00:04:21Z,GDI-effects-EXTENDED,1.0.0,win32kid <gdikidofficial@gmail.com>,,7301,An extension of the GDI_effects Python library with bytebeat audio.
+2026-12-19T00:07:26Z,ai-visibility-geo-audit,0.1.0,Open Data Benchmarks,MIT,37734,"Open-source 6-engine GEO / AI Visibility audit MCP server, CLI & Agent Skill ($0.05 vs $0.195 per 40-row audit, Named vs Named First score, competitor dominance & exact citation URL leaderboard)."
+2026-12-19T00:07:52Z,pyptpchecker,0.2.0,pyptpchecker contributors,MIT,213637,Layer-2 PTP (gPTP / IEEE 1588-2008) packet checker using libpcap
+2026-12-19T00:09:14Z,gilabs,0.1.0,,Proprietary,28242,GI Labs Platform: Python SDK and command line for processing rig recordings
+2026-12-19T00:09:58Z,bib-curator,0.6.0,INGEOTEC,Apache-2.0,213927,"Curate the bibliography of a LaTeX or Pandoc/Quarto manuscript: find, add, verify, enrich and prune BibTeX entries, from the command line, as an agent plugin or as a Python library."
