@@ -1,0 +1,37 @@
+created_at,package,version,author,license,size,summary
+2026-12-19T19:24:47Z,printools,1.3.0,scantyard <dergas310@gmail.com>,MIT,4521,RGB/ANSI style utilities for terminal output
+2026-12-19T19:25:38Z,assayfit,0.6.0,Sri Gorantla,MIT,52247,Dose-response curve fitting (3PL/4PL/5PL) for plate assays. Stdlib-only.
+2026-12-19T19:26:16Z,dfparity,0.1.0,Kyle-j-bush,Apache-2.0,169873,"Prove two DataFrames, tables, queries or schemas hold the same data. Built for Databricks migrations."
+2026-12-19T19:27:02Z,siliconsig,0.1.0,,MIT,34165,TPM 2.0-backed digital signatures with offline public-key verification
+2026-12-19T19:27:03Z,factmodel,0.7.1,Oleksandr Sluchyk,Apache-2.0,1903471,"A model of your data platform that says which SQL is right, keeps the evidence for every fact, and fails a check when the two disagree."
+2026-12-19T19:27:45Z,magnitudle,1.0.0,Magnitudle contributors,MIT,16402,"Estimation helpers for Python: Fermi decomposition, order-of-magnitude rounding, scale conversions, and error-band scoring for size guesses."
+2026-12-19T19:30:03Z,backedby,0.1.0,Aryan Mori,MIT,62787,"Checks every sentence of a text against your own files and shows the exact quote that backs it, or says that nothing does"
+2026-12-19T19:30:54Z,nativia-passerelle,0.5.1,,Apache-2.0,34943,"Python client for Passerelle, the open source API for mobile money in Africa: MTN MoMo, Orange Money, Wave, M-Pesa and more."
+2026-12-19T19:32:45Z,fantasy-basketball-mcp,0.2.0,,MIT,151894,"Read-only MCP server that lets an LLM analyze your ESPN fantasy basketball league: matchup win probability, two-sided trades, waiver pickups."
+2026-12-19T19:33:02Z,pcc-lab,0.1.0,Simo Ka <Simo.elkassar@gmail.com>,MIT,81524,"A tiny proof-carrying code lab: a language, a compiler, and a verifier that emits machine-checkable certificates."
+2026-12-19T19:36:41Z,adler-osint,0.2.0,adler contributors,MIT,631100,"Username OSINT that proves its hits: every check is paired with a made-up control name, every verdict says why."
+2026-12-19T19:38:43Z,athletics-performance,0.1.0,Guillaume PERRIN (Athletic Club du Lyonnais),,14703098,"Athletics performance management, scoring and club-dashboard tooling."
+2026-12-19T19:42:45Z,claimrepo,0.2.0,Ryan Arman,MIT,57739,"Claims, evidence and visibility for AI agents: a small, deterministic knowledge compiler"
+2026-12-19T19:44:50Z,pyesios-client,0.4.0,Hugo Morão <132693995+hmorao95@users.noreply.github.com>,MIT,211763,"A small, friendly Python client for the ESIOS API (Red Eléctrica de España)."
+2026-12-19T19:45:22Z,gclab,1.0.2,Kirill Kutiavin,GPL-3.0-or-later,22940923,"The GCLab computational core for Python: gene finding, file formats, primers, folding, alignment."
+2026-12-19T19:46:11Z,oxiport-pyphen,0.1.0,,GPL-2.0-or-later OR LGPL-2.1-or-later OR MPL-1.1,19108788,Rust-powered drop-in replacement for Pyphen
+2026-12-19T19:46:28Z,pinky-promise,0.3.0,Ilayanambi Ponramu,Apache-2.0,1273255,PinkyPromise: a local OAuth 2 server for testing your OAuth integration.
+2026-12-19T19:50:20Z,logos-formal-kernel,1.0.0,"Junfu Shi (SJF, xngg1021)",LicenseRef-Source-Lineage-1.0,445742,"Deterministic bounded formal reasoning, portable zero-solver verification receipts, structural clause linting, upstream industry-standard verifiers, external SMT/ATP/Lean4 solver bridge, and source-a…"
+2026-12-19T19:51:42Z,xdefend,0.1.5,Xtarwall,Apache-2.0,158244,"In-app request guard, no network code: ready-made ASGI, WSGI and Django middleware, decide() for anything else. Observe or block (403/429), plus decoy routes, canary keys and honey records. No depend…"
+2026-12-19T19:51:58Z,transponderr,0.0.0,Daniel Spagnol,,1692,Smart PVR for BitTorrent users.
+2026-12-19T19:53:37Z,agentbridge-1c,1.0.0,AgentBridge,,30127,"Read-only MCP server for 1C:Enterprise: counterparties, stock, sales, debts"
+2026-12-19T19:53:44Z,ultrafastq,3.3.2,ultrafastQ developers,MIT,13199228,"Composable research toolkit for extreme quantum optics: quantum-light-driven HHG, QED conditioning, and non-classical state analysis"
+2026-12-19T19:54:30Z,memory-on-steroids,0.1.0,rahhul-1729,,28094,"Memory on Steroids is a modular, framework-agnostic memory management library for AI agents, inspired by CoALA. It provides four memory types: working, episodic, semantic, and procedural, helping age…"
+2026-12-19T19:56:46Z,dittorules,0.1.0,Daniel Maltarollo <daniel@maltarollo.net>,MIT AND BSD-3-Clause AND Unicode-3.0,362488,"Laravel-style validation rules for plain dicts, with the same answers in JavaScript and Python"
+2026-12-19T20:03:50Z,z3l-priceapiru-client,1.0.0,z3l,MIT,24478,"Клиент PriceAPI (priceapi.ru): цена, наличие и характеристики товара по ссылке; сам дожидается загрузки страницы"
+2026-12-19T20:04:55Z,causiva-check,0.1.0,Spanflux LLC,Apache-2.0,92608,"Check every number, quote and citation in a document against its sources, in the Causiva language."
+2026-12-19T20:09:51Z,phoenixconnect,0.1.0,,LicenseRef-PhoenixConnect-SDK,34898,Python bot SDK for Phoenix Connect and compatible self-hosted instances
+2026-12-19T20:11:38Z,textmint,1.0.0,TextMint Contributors,MIT,13779203,"Small, dependency-free helpers for cleaning and formatting text."
+2026-12-19T20:11:46Z,ipycore,0.1.0,Jeremy Howard <github@jhoward.fastmail.fm>,Apache-2.0 AND BSD-3-Clause,179374,Lightweight in-process InteractiveShell replacement for Python
+2026-12-19T20:11:53Z,atlamint-compensation,0.1.0,,MIT,13297,Take-home pay in 25 countries with sources and verification links: a thin client for the AtlaMint calculation API.
+2026-12-19T20:11:55Z,vibecheck-scan,0.1.0,,MIT,111449,Finds common security mistakes in fast-built web apps and explains how to fix them.
+2026-12-19T20:12:03Z,stewartsailingpdf,1.0,,,28044,
+2026-12-19T20:12:13Z,core-special,2.0.0,,MIT,1823391,"Zero-libm, cross-CPU bit-identical C99 + Python/NumPy special functions and strictly monotone Beta/Gamma quantiles with fail-closed checked status API."
+2026-12-19T20:17:32Z,song-structure-mcp,1.0.0,Maya Oakes <kontakt@gryphome.eu>,MIT,22352,"MCP server that gives AI agents ears: song sections, drops, beats, tempo and key from an audio file"
+2026-12-19T20:17:49Z,lynx-share-mcp,0.6.0,,MIT,124553,MCP server for LYNX SHARE: drives the app through its Remote Control API.
+2026-12-19T20:18:19Z,bringalong,0.2.0,evanl666,Apache-2.0,4825028,"Bring your agent along: a shared workspace where everyone's AI agents work together, and people decide."
