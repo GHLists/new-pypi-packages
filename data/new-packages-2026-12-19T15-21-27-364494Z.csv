@@ -1,0 +1,52 @@
+created_at,package,version,author,license,size,summary
+2026-12-19T14:20:10Z,konomanoasa-tree-sitter-xml,0.2.0,,MIT,376922,Tree-sitter grammar for XML.
+2026-12-19T14:20:54Z,bancaditalia-client,0.2.0,Hugo Morão <132693995+hmorao95@users.noreply.github.com>,MIT,63991,A typed Python wrapper for the Banca d'Italia statistical database (BDS) export service.
+2026-12-19T14:20:55Z,arquivo-client,0.2.0,Hugo Morão <132693995+hmorao95@users.noreply.github.com>,MIT,64429,"A typed Python wrapper for the public APIs of Arquivo.pt, the Portuguese web archive."
+2026-12-19T14:20:59Z,bde-client,0.2.0,Hugo Morão <132693995+hmorao95@users.noreply.github.com>,MIT,61241,A typed Python wrapper for the Banco de España (BdE) statistics web service.
+2026-12-19T14:22:06Z,tempest-agents,0.1.0,Mauricio Benjamin <mauricio.benjamin@reloverelations.com>,MIT,1449163,"Framework-free AI building blocks: agents with tools, RAG, hosted and self-hosted providers (Ollama, OpenAI-compatible, Anthropic, HuggingFace), embeddings, speech, image and structured output. Works…"
+2026-12-19T14:22:08Z,pyspirv-stdlib,0.0.1,psychowasp,MIT,93849,"PySpirv's standard library: shaping, color, shapes, patterns, noise and vertex helpers, as PySpirv modules"
+2026-12-19T14:23:01Z,random-fish,0.3.0,Aliaksandr Karotki,Apache-2.0,36095,Generates different random objects according to different strategies
+2026-12-19T14:25:39Z,wpldb,0.3.0,Shamnad Shaji <shamnadshaji516@gmail.com>,MIT,37120,Wavelet Packet Local Discriminant Basis (WP-LDB) feature extraction + a subject-disjoint k-fold PAD evaluation toolkit
+2026-12-19T14:27:12Z,pyspirv,0.0.1,,MIT,5236307,"Python-syntax shader API: typed stubs for the PySpirv compiler, and a build backend that compiles shaders into wheels"
+2026-12-19T14:28:36Z,tree-sitter-sql-polyglot-dialect-oracle,0.0.1,,MIT,1186,Name reservation. Internal component of tree-sitter-sql-polyglot; do not install.
+2026-12-19T14:29:08Z,tree-sitter-sql-polyglot-dialect-postgres,0.0.1,,MIT,1178,Name reservation. Internal component of tree-sitter-sql-polyglot; do not install.
+2026-12-19T14:29:39Z,tree-sitter-sql-polyglot-dialect-redshift,0.0.1,,MIT,1193,Name reservation. Internal component of tree-sitter-sql-polyglot; do not install.
+2026-12-19T14:29:42Z,edifact,0.23.0,hupe1980,MIT OR Apache-2.0,5946713,"Parse, validate, acknowledge and build UN/EDIFACT interchanges: a strict ISO 9735 engine in Rust."
+2026-12-19T14:30:11Z,tree-sitter-sql-polyglot-dialect-snowflake,0.0.1,,MIT,1199,Name reservation. Internal component of tree-sitter-sql-polyglot; do not install.
+2026-12-19T14:32:35Z,deploypia,0.0.2,,MIT,15855,"Deploypia Storage SDK for Python: upload, list, delete, move and build resized picture links."
+2026-12-19T14:34:45Z,pykd4,4.0.0,,,38110740,Modern reimplementation of the pykd API (WinDbg Python API)
+2026-12-19T14:35:27Z,source-robotics-descriptions,3.1.0,Source Robotics,CC-BY-4.0 AND Apache-2.0,52654722,"URDF and MuJoCo models of the Source Robotics PAR6 and PAROL6 arms, the MSG and SSG48 grippers and the RAFT leader arm"
+2026-12-19T14:35:49Z,polars-talibs,2.0.1,,GPL-3.0-only,399900,Technical indicators for Polars DataFrames.
+2026-12-19T14:37:22Z,win-mcp-doctor,0.1.0,Peyman-Neliman,MIT,70718,Read-only Windows diagnostics & SARIF linter for Model Context Protocol (MCP) configs and logs (Google Antigravity & Claude Desktop).
+2026-12-19T14:38:22Z,ixylor-persona,0.1.0,Vikas Patel,MIT,79041,"Server SDK for real-time avatar personas (Anam, Tavus) with your own LLM and automatic failover"
+2026-12-19T14:39:45Z,hawser-agents,0.1.0,David Kulhánek,Apache-2.0,3480953,"Run agents against OpenAI, Anthropic, Gemini or a local model and resume them after a crash, a restart or an approval."
+2026-12-19T14:41:32Z,dgeg-fuel-api,0.5.0,Hugo Morão <132693995+hmorao95@users.noreply.github.com>,MIT,214838,"Python wrapper for the Portuguese DGEG fuel-price portal (precoscombustiveis.dgeg.gov.pt): station prices, station details and daily national averages as tidy pandas DataFrames."
+2026-12-19T14:41:52Z,africa-tts-server,0.1.0,,Proprietary,224506,"Local browser dashboard, HTTP API and licensed ONNX runtime for Africa TTS"
+2026-12-19T14:43:19Z,roundtrip-check,0.1.0,Droppey,MIT,73239,Audit silent serialization roundtrip corruption for pandas DataFrames.
+2026-12-19T14:44:28Z,beligc,0.0.1,Jacky <jacky@gmail.com>,MIT,14816076,package
+2026-12-19T14:46:21Z,refinekey,1.0.0,,MIT,47413,Rewrite selected desktop text with OpenAI
+2026-12-19T14:49:01Z,windive,1.0.0,wang14721529-wq,MIT,65787,"Windows-first real-time computer-use agent with per-line streaming actions, local fast-path verbs, MCP server, and latency/FPS benchmark suite."
+2026-12-19T14:49:04Z,audiotrim,1.0.0,wang14721529-wq,MIT,23247,Batch-trim head/tail silence (keeping inner rests) and normalise loudness to EBU R128 with ffmpeg.
+2026-12-19T14:49:18Z,filelink,1.0.0,wang14721529-wq,MIT,63311,"Cross-platform LAN file transfer with UDP peer discovery, resumable chunked TCP transfers, and end-to-end SHA-256 verification."
+2026-12-19T14:51:59Z,empygrad,0.1.0,Wouter Deleersnyder,Apache-2.0,68200,Analytical resistivity Jacobians for 1D VTI electromagnetic media
+2026-12-19T14:52:47Z,neurivo,0.0.1,Dooblix <dooblix@proton.me>,MIT,12122,Neurivo. Make AI more accessible.
+2026-12-19T14:54:54Z,langchain-oliviadb,0.6.0,,Apache-2.0,21530,LangChain vector store and chat message history backed by OliviaDB
+2026-12-19T14:56:23Z,opami-protect-litellm,0.1.0,Opami,MIT,56187,Opami Protect for the LiteLLM gateway: replaces private data with labels before the model call and puts the real values back in the answer.
+2026-12-19T14:57:17Z,rag-developer-kit,0.1.0,,AGPL-3.0-only OR LicenseRef-Commercial,1384966,"Self-hosted RAG developer kit: answers from your documents with exact citations, a fact graph, REST API and MCP"
+2026-12-19T14:57:56Z,bitferret,1.0.0,,MIT,22895562,"Index torrent collections, search offline and download individual files"
+2026-12-19T15:01:50Z,pykd-mcp,0.1.0,,,50858,Standalone MCP server on top of pykd4 (WinDbg Python API)
+2026-12-19T15:01:51Z,smart-media-sorter,0.0.1,Ejik Labs,MIT,2594,"Smart photo and media sorting utility using EXIF, deduplication, and ML/CV."
+2026-12-19T15:02:59Z,tsegment,0.1.0,Tenzin Delek,Apache-2.0,29565,"Open-source Tibetan word segmenter (tokenizer) for classical, modern and colloquial text."
+2026-12-19T15:03:34Z,agenticfab,0.1.0,cuinixam,MIT,6135,"Run backlog items through agentic workflows: an item queue, agent states, and a live view of every run."
+2026-12-19T15:10:47Z,schemaloom,0.1.0,David del Cerro Domínguez <daviddelcerrod@gmail.com>,MIT,461452,"Domain-agnostic synthetic dataset generator: structural generation (Faker + statistical rules), LLM-based free text (multi-provider), and quality curation."
+2026-12-19T15:10:58Z,yousecure-cli,1.0.0,"""Host You Secure (Gabriel Kemmer)"" <contact@yousecure.io>",MIT,15156,"Official Host You Secure Cloud CLI (VPS, Snapshots, Cloud Firewall, Managed DBaaS, Private VPC, S3 IAM)"
+2026-12-19T15:12:12Z,mapdove,0.1.0,MapDove <support@mapdove.com>,MIT,31206,"Official Python client for the MapDove API: places, modeled foot traffic, markets and site-selection analyses"
+2026-12-19T15:12:15Z,langchain-mapdove,0.1.0,MapDove <support@mapdove.com>,MIT,22587,"LangChain tools for MapDove: places, brands and markets with modeled foot traffic, trade areas, demographics and site selection"
+2026-12-19T15:12:18Z,mapdove-openai-agents,0.1.0,MapDove <support@mapdove.com>,MIT,22097,"MapDove tools for the OpenAI Agents SDK: function tools over the MapDove API, or MapDove's hosted MCP server"
+2026-12-19T15:14:23Z,wallmap,0.1.0,Rachit Asthana,PolyForm-Noncommercial-1.0.0,10390005,"A local-first wall of Images: one infinite canvas per file, with a CLI, an MCP server and a browser dashboard."
+2026-12-19T15:15:51Z,alibabacloud-qwenb2bchat20261218,1.0.0,Alibaba Cloud SDK,Apache License 2.0,63761,Alibaba Cloud QwenB2BChat (20261218) SDK Library for Python
+2026-12-19T15:16:50Z,devafk,0.0.1,Quest Curio LLC,MIT,3208,DevAFK CLI — Keep shipping while you're AFK. Native iOS mission control for local AI coding agents.
+2026-12-19T15:18:26Z,dst-client,0.2.0,Hugo Morão <132693995+hmorao95@users.noreply.github.com>,MIT,73317,A typed Python wrapper for the Statistics Denmark (Danmarks Statistik) StatBank API.
+2026-12-19T15:18:29Z,cso-client,0.2.0,Hugo Morão <132693995+hmorao95@users.noreply.github.com>,MIT,81834,A typed Python wrapper for the Central Statistics Office (CSO) Ireland PxStat API.
+2026-12-19T15:18:41Z,padrig,0.1.0,padrig contributors,MIT,12068,Python API for the padrig deterministic virtual gamepad test lab
+2026-12-19T15:20:22Z,oxox-lib,1.0.0,Vladislav Korecký,MIT,15041,The rules of OXOX as a pure Python library.
