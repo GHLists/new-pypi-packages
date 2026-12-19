@@ -1,0 +1,61 @@
+created_at,package,version,author,license,size,summary
+2026-12-19T12:31:44Z,climp,0.1.1,open-nudge,Apache-2.0,167544,Create Python CLI subcommands and MCP tools from a single function.
+2026-12-19T13:21:52Z,combusta,0.5.0,Alperen Öztel <207943277+alpztel@users.noreply.github.com>,MIT,515324,"Fuel-agnostic engine cycle analysis for CFD and test-bench data: heat release, case comparison at matched CA50 or MBT, two-volume pre-chamber analysis, emissions, and ASME V&V 20 uncertainty and vali…"
+2026-12-19T13:22:41Z,clavis-mcp,0.1.0,Clavis Maintainers <maintainers@clavis-mcp.pages.dev>,Apache-2.0,227053,"Local-first MCP context gateway: token-budgeted code recall, shared AI memory, GDPR firewall, least-privilege CLI runner."
+2026-12-19T13:25:28Z,basal-edge,0.1.0,,Apache-2.0,40844968,Native Gemma 4 decision runtime for basal-engine
+2026-12-19T13:26:44Z,fongbe-numeric-converter,1.0.0,Aulerien TCHANHOUIN,MIT,14130,Conversion nombres/montants entre chiffres et texte Fɔ̀ngbè
+2026-12-19T13:28:01Z,pyazrico-ctx-manager,0.1.0,Azrideus <gebraengineer@gmail.com>,MIT,44204,"Orders LLM context blocks for prompt-cache hits: learned change rates, budgets, dimming and cache breakpoints."
+2026-12-19T13:28:13Z,oj-problem-tools,0.1.0,,,70497,
+2026-12-19T13:30:32Z,tempest-common,0.1.0,Mauricio Benjamin <mauricio.benjamin@reloverelations.com>,MIT,222252,"Framework-free building blocks shared by the Tempest packages: base schema, enum bases, request-id context, async HTTP client with retry and SSRF guard, model lifecycle and text matching."
+2026-12-19T13:31:48Z,pipeline-init,0.1.0,Naoki Kaneko,MIT,342554,"Project scaffolding, naming-convention checks and safe version bumps for game pipelines (Unreal Engine, Houdini, Blender)."
+2026-12-19T13:32:30Z,suikabar,0.19.0,kamihikooki,Apache-2.0,43682479,音源と歌詞から歌声に合わせたカラオケ字幕（ASS）と動画（MP4）を作成する CLI
+2026-12-19T13:32:57Z,bullmodel-mcp,1.1.0,BullModel <system@bullmodel.com>,MIT,35725,"Zero-dependency Python / uvx MCP server for live LLM token pricing (246+ models), throughput benchmarks, $1 budget simulation, and coding agent setup configs via BullModel."
+2026-12-19T13:35:18Z,basal-edge-cuda,0.0.0,Remigiusz Kinas,Apache-2.0,1188,Placeholder release to register basal-edge-cuda on PyPI ahead of file-size limit request
+2026-12-19T13:35:24Z,weltbild,0.0.1.dev0,Leif Markthaler,Apache-2.0,10957,"Reserved name - planning, nothing usable yet."
+2026-12-19T13:35:30Z,lens-audit,0.2.0rc1,Logan <logan@proprioceptiveai.com>,Proprietary,81412,"lens-audit: one command over a local PDF — bibliography resolved against Crossref/Semantic Scholar/arXiv, deterministic numeric laws, honest coverage report."
+2026-12-19T13:36:12Z,qyphra,0.1.1,,Apache-2.0,297643,Qyphra. Agentic cryptographic intelligence and post-quantum migration planning platform.
+2026-12-19T13:37:14Z,django-mcms,0.1.0,7th Pixel Studio <7thpixelstudio@gmail.com>,BSD-3-Clause,1198497,"A component-based website CMS for Django, by 7th Pixel Studio."
+2026-12-19T13:37:19Z,pydantic-ai-srezai,0.1.0,срезAI <support@srezai.ru>,MIT,11294,"Pydantic AI toolset for srezAI web access: search, page reading, extraction, answer search and transcripts"
+2026-12-19T13:37:53Z,protocsp,1.3.0.post1,Rogério Gouvêa <rogeriog.em@gmail.com>,MIT,168900,Prototype-based Crystal Structure Prediction: fast tensor pipeline and combinatorial structure generation from the LeMat-Bulk database
+2026-12-19T13:38:49Z,euphon-vad-r,1.1.2,TetiAI S.r.l.,Apache-2.0,43835,"Streaming turn-taking for voice agents: voice activity, end of turn, barge-in and backchannel timing in one 6.5M-parameter model"
+2026-12-19T13:38:53Z,pipecat-euphon-vad-r,0.1.1,TetiAI S.r.l.,Apache-2.0,32209,"Euphon VAD-R for Pipecat: voice activity, end of turn, real interruptions and backchannel timing from one small local model"
+2026-12-19T13:39:48Z,haystack-srezai,0.1.0,срезAI <support@srezai.ru>,MIT,11118,"Haystack tools for srezAI web access: search, page reading, extraction, answer search and transcripts"
+2026-12-19T13:40:08Z,voice-addon,0.2.0,Lovro Kotnik,MIT,191458,"A natural voice for any agent harness, over the Agent Client Protocol."
+2026-12-19T13:40:32Z,livekit-plugins-euphon-vad-r,0.2.0,TetiAI S.r.l.,Apache-2.0,31748,"Euphon VAD-R for LiveKit Agents: voice activity, end of turn and backchannel timing from audio, on your own CPU"
+2026-12-19T13:40:40Z,gsp-core,1.0.0a1,VisPy developers,BSD-3-Clause,796948,Backend-independent graphics session protocol for scientific visualization.
+2026-12-19T13:40:47Z,langchain-runearc,0.1.1,,MIT,9330,LangChain tools for reading and sending email in Runearc inboxes.
+2026-12-19T13:40:50Z,chemicalite-orm,0.2.0,ronghui <1477180107@qq.com>,MIT,224075,SQLAlchemy ORM helpers for the ChemicaLite SQLite extension (RDKit)
+2026-12-19T13:41:33Z,gsp-matplotlib,1.0.0a1,VisPy developers,BSD-3-Clause,426575,Matplotlib reference backend for GSP.
+2026-12-19T13:41:36Z,opticai-client,0.1.0rc2,,Apache-2.0,8564,Offline spectrum comparison and OpticAI coating client
+2026-12-19T13:42:43Z,gsp-datoviz,1.0.0a1,VisPy developers,BSD-3-Clause,939178,Datoviz v0.4 GPU backend for GSP.
+2026-12-19T13:43:51Z,lens-check,0.1.0rc1,Logan <logan@proprioceptiveai.com>,Proprietary,46136,"lens-check: paste a question + an AI answer, get a per-claim review shortlist. Online-mode RC — ships no directions, no calibration files."
+2026-12-19T13:43:54Z,vispy2,2.0.0a1,VisPy developers,BSD-3-Clause,2395552,High-level scientific plotting producer for GSP.
+2026-12-19T13:45:26Z,yawflow,0.1.0,cuinixam,MIT,6080,"Write workflows in Python: states, transitions with conditions, parallel branches, and a live view of every run."
+2026-12-19T13:47:10Z,crewai-tribunl,0.1.0,Tribunl,MIT,25582,"CrewAI adapter for Tribunl: Precedent check before submit, independent TEE complete/reject verdict guardrail before proceed or pay, reputation and badge lookup"
+2026-12-19T13:49:28Z,causald,0.1.0,,,66840,"Zero-SaaS, framework-agnostic, multi-turn evaluation harness for database querying agents."
+2026-12-19T13:52:21Z,flint-neuro,0.0.1,Karahan Yılmazer,BSD-3-Clause,2808,"FLINT (Fast Library for Inspecting Neural Time Series): name reservation, no code yet"
+2026-12-19T13:58:52Z,litetok,0.0.1,,MIT,1166390,Fast token count estimates by tokenizer name
+2026-12-19T13:58:56Z,openfillet,0.1.0,Amir-Parsian,MIT,3480790,"AI CAD copilot: a desktop app with FreeCAD as its engine, and pluggable LLM providers"
+2026-12-19T14:01:58Z,archiet-guard,0.1.0,Archiet LTD <hello@archiet.ai>,Apache-2.0,26214,"Archiet Guard (by Archiet LTD, makers of Ifiok): Model-Based Systems Engineering (MBSE) business-rule and requirements-traceability release gate for AI-generated Python and Go code."
+2026-12-19T14:02:20Z,regimeforecast,0.1.0,RegimeForecast <admin@regimeforecast.com>,MIT,15313,"Volatility regimes (Calm, Normal, Choppy, Crisis) for the S&P 500, 30 markets and your own baskets, from RegimeForecast."
+2026-12-19T14:04:18Z,reproguard-snapshot,0.15.0,ReproGuard contributors,MIT,42589,Capture redacted ASGI crash snapshots and replay them locally.
+2026-12-19T14:04:19Z,pxweb-api-client,0.2.0,Hugo Morão <132693995+hmorao95@users.noreply.github.com>,MIT,73033,"A typed Python client for PxWeb statistical databases (API v1 and v2), with presets for the Nordic statistics offices."
+2026-12-19T14:04:22Z,snb-client,0.2.0,Hugo Morão <132693995+hmorao95@users.noreply.github.com>,MIT,65899,"A typed Python wrapper for the Swiss National Bank (SNB) data portal API: cubes, dimensions and publication dates as tidy pandas or polars frames."
+2026-12-19T14:04:24Z,riksbank-client,0.2.0,Hugo Morão <132693995+hmorao95@users.noreply.github.com>,MIT,74783,"A typed Python wrapper for the Sveriges Riksbank open APIs: interest and exchange rates (SWEA), SWESTR and monetary policy forecasts."
+2026-12-19T14:05:44Z,gold168,1.0.0,,Apache-2.0,314995,GOLD168 1.0 Prototype file SDK and test-vector tools
+2026-12-19T14:05:51Z,konomanoasa-tree-sitter-openstep,0.2.0,,MIT,96806,Tree-sitter grammar for OpenStep ASCII property lists.
+2026-12-19T14:08:08Z,beligb,0.0.1,Jacky <jacky@gmail.com>,MIT,23742913,package
+2026-12-19T14:08:48Z,pypensieve,0.0.1,Sutanu Bhowmick <sutanu@sutanubhowmick.com>,Apache-2.0,18686,A private photo library that runs on your own computer (early development)
+2026-12-19T14:09:48Z,msgera,0.1.0,Msgera <contact@msgera.io>,MIT,31568,Msgera developer API client for Python
+2026-12-19T14:12:39Z,syncwell-client,0.6.0,Syncwell Labs,MIT,19848,Zero-dependency Python client for the Syncwell realtime collaboration engine
+2026-12-19T14:12:41Z,fixlayer215,1.0.0,,,9899,
+2026-12-19T14:13:54Z,idemcore-inspect-ai,0.1.0,Idemcore <dev@idemcore.net>,Apache-2.0,38077,Inspect AI ModelAPI provider for Idemcore deterministic inference with signed verifiable receipts.
+2026-12-19T14:14:01Z,idemcore-opentelemetry,0.1.0,Idemcore <dev@idemcore.net>,Apache-2.0,50282,OpenTelemetry GenAI instrumentation for Idemcore inference with signed verifiable receipt span attributes.
+2026-12-19T14:14:05Z,idemcore-langfuse,0.1.0,Idemcore <dev@idemcore.net>,Apache-2.0,51545,Langfuse observability integration for Idemcore inference with signed receipt metadata and verification scores.
+2026-12-19T14:14:09Z,idemcore-pydantic-ai,0.1.0,Idemcore <dev@idemcore.net>,Apache-2.0,36087,PydanticAI Model provider for Idemcore deterministic inference with signed verifiable receipts.
+2026-12-19T14:15:20Z,langchain-everyinfra,0.1.0,EveryInfra <hello@everyinfra.com>,MIT,194465,"Official LangChain & LangGraph integration for EveryInfra: 121 platforms (873 structured data APIs), platform-native video transcript loaders, and 17 web search tools behind one API key."
+2026-12-19T14:17:47Z,sinapsis-inference-base,1.0.0,Ariel Ruiz-Garcia <ariel@sinapsis.tech>,MIT OR Apache-2.0,31035,Shared local numeric inference utilities for Sinapsis integrations.
+2026-12-19T14:17:49Z,sinapsis-tensor-tools,1.0.0,Ariel Ruiz-Garcia <ariel@sinapsis.tech>,MIT OR Apache-2.0,30901,Composable numerical packet transformations and DLPack interoperability.
+2026-12-19T14:17:51Z,sinapsis-coreai,1.0.0,Ariel Ruiz-Garcia <ariel@sinapsis.tech>,MIT OR Apache-2.0,30315,Native Core AI graph inference on supported Apple platforms.
+2026-12-19T14:17:53Z,sinapsis-coreml,1.0.0,Ariel Ruiz-Garcia <ariel@sinapsis.tech>,MIT OR Apache-2.0,29367,Persistent Core ML graph inference on macOS.
+2026-12-19T14:18:29Z,lensmd,1.0.0,Andreas Kirsch <blackhc@gmail.com>,MIT,65920,"lensmd: *.lens.md files of falsifiable claims kept next to code, verified by agents in presubmit."
