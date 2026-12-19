@@ -1,0 +1,28 @@
+created_at,package,version,author,license,size,summary
+2026-12-19T22:18:05Z,starloom,0.1.0a1,Digital Leviathan LLC,MIT,92388,Worker runtime for the Starloom durable job queue
+2026-12-19T22:28:57Z,qlearn,0.1.0,Marius Snella Köppel <mkoepp@phys.ethz.ch>,Apache-2.0,153128,Quantization-aware scikit-learn models with bit-exact C / HLS / VHDL export and hardware-aware AutoML
+2026-12-19T22:29:38Z,dinkster-workflow,0.1.1.dev2802,,,133183611,
+2026-12-19T22:31:58Z,callout-test-rst-mdFile,1.0.8,Muhammed Zeynalli <bildiris15@gmail.com>,MIT,2796,Test reStructuredText admonition and directive syntax compatibility on PyPI(in .md file)
+2026-12-19T22:32:40Z,quietfix,0.2.0,sathew,MIT,89032,"Tells you whether a package update quietly fixes a security bug, by reading the code diff between two releases."
+2026-12-19T22:37:07Z,TaskDialog,0.1,Lesserkuma,LGPL-3.0-only,147932,"Customizable task dialogs for PySide6 on Windows, Linux and macOS"
+2026-12-19T22:37:29Z,dex-connector-meta-ads-insights,0.1.0,,MIT,84586,Meta Ads Insights connector for Dex Flows
+2026-12-19T22:39:06Z,valt-sync,0.1.0,Rob Banagale,FSL-1.1-MIT,283894,Cloud sync platform for CLI tools
+2026-12-19T22:39:25Z,mdreadui,1.0.0,pe7ro <44572319+pe7ro@users.noreply.github.com>,GPL-3.0-or-later,55605,A Markdown viewer that keeps the Markdown characters and styles them
+2026-12-19T22:41:57Z,bittensor-jws,1.0.0a1,Cochise Ruhulessin,,7579,Extensible cryptography framework for Python 3.13+
+2026-12-19T22:42:13Z,flet-blue-plus,0.1.1,Gemini Neon,MIT,42052,Bluetooth Low Energy (BLE) extension for Flet powered by flutter_blue_plus.
+2026-12-19T22:43:40Z,agentckpt,0.1.0,,,94038,"Checkpoint and restore the setup and history of AI coding agents (OpenCode, Copilot CLI)."
+2026-12-19T22:44:40Z,firmauy-desktop,0.1.2,"""Carlos A. Planchón"" <carlosplanchon@cognitialabs.com>",Apache-2.0,1433363,"Desktop app to sign and verify documents with the Uruguayan eID (cédula), built on firmauy."
+2026-12-19T22:45:15Z,bloon,0.2.0,Rob Banagale,MIT,1093511,Cross-project task management CLI
+2026-12-19T22:48:44Z,snag-appsec,0.4.3,acimisk,MIT,66296,"Zero-bloat, AI-assisted AppSec pre-commit scanner and auto-patcher for Git diffs and local files."
+2026-12-19T22:50:57Z,hicelltek-3gpp-decoder,1.0.0,Takwa Sebai <takwa.sebai@hicelltek.com>,MIT,32311,"Python ASN.1 UPER parser & 3GPP Rel-19 RRC/NAS CLI client (5G NR TS 38.331, LTE TS 36.331, UMTS, GSM, NAS TLV; zero dependencies)"
+2026-12-19T22:52:04Z,inventree-ai-inventory-assistant,0.5.1,Aflah KM,MIT,102714,"Low stock analysis, stockout forecasting and purchasing reports for InvenTree"
+2026-12-19T22:56:36Z,gift-fusion,0.1.0,Andre Luiz Gazire Maia,MIT,6058,"Gift FUSION: divergent rounds between artificial intelligences, judged by executable proof"
+2026-12-19T22:57:38Z,seshpool,0.1.0,Rohan S Nayak,MIT,23998,List your Claude Code sessions by title and pick one to resume.
+2026-12-19T22:58:17Z,remote-cheat,0.1.0,bsrodrigue <bsrodrigue@gmail.com>,MIT,23657,"Memory scanner/editor for local Linux games, driven over TCP"
+2026-12-19T23:03:36Z,saddletag,0.1.0,atinfinity,Apache-2.0,90535,"Square fiducial marker whose data bits are saddle points, with a detector"
+2026-12-19T23:05:49Z,pyreels,1.4.0,,,6940309,PyReels 1.4.0 — AI-operable 3D & 2D character animation and video production engine
+2026-12-19T23:09:19Z,openbusinessguard,0.2.1,,Apache-2.0,76029,Local-first business incident detection and evidence-based recovery review
+2026-12-19T23:09:31Z,piast-gedcom,0.1.0,Daniel Pęcak,GPL-3.0-or-later,465698,Python library for GEDCOM 5.5.5 genealogy files — a full replacement for python-gedcom.
+2026-12-19T23:10:43Z,atlasx,2026.12.0,MarshalX,Apache-2.0,31392,Find references in your docs to files that no longer exist.
+2026-12-19T23:14:33Z,fencec,0.1.0,Brandon Himpfen,MIT,13051,"Zero-config, stdlib-only NFZ and geofence compiler for MAVLink (.fence) and ArduPilot Lua."
+2026-12-19T23:17:53Z,paramc,1.0.0,Brandon Himpfen <brandon@meala.dev>,Apache-2.0,40787,"Declarative, deterministic airframe and parameter compiler for ArduPilot and PX4."

@@ -1,41 +1,41 @@
 {
   "list": {
-    "count": 24,
-    "from": "2026-12-19T21:20:27.644576Z",
-    "path": "data/new-packages-2026-12-19T22-21-13-300519Z.csv",
-    "to": "2026-12-19T22:21:13.300519Z"
+    "count": 27,
+    "from": "2026-12-19T22:21:13.300519Z",
+    "path": "data/new-packages-2026-12-19T23-19-29-071281Z.csv",
+    "to": "2026-12-19T23:19:29.071281Z"
   },
   "pending": [
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-19T20:35:24Z",
       "package": "PrimusGateway",
       "since": "2026-12-19T20:18:57.107556Z",
       "version": null
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-19T21:48:23Z",
       "package": "certsrv-client",
       "since": "2026-12-19T21:20:27.644576Z",
       "version": null
     },
     {
-      "attempts": 2,
+      "attempts": 1,
+      "created_at": "2026-12-19T23:12:52Z",
+      "package": "oxigram",
+      "since": "2026-12-19T22:21:13.300519Z",
+      "version": null
+    },
+    {
+      "attempts": 3,
       "created_at": "2026-12-19T21:08:04Z",
       "package": "py-frame-helper",
       "since": "2026-12-19T20:18:57.107556Z",
       "version": "0.0.1"
-    },
-    {
-      "attempts": 1,
-      "created_at": "2026-12-19T22:18:05Z",
-      "package": "starloom",
-      "since": "2026-12-19T21:20:27.644576Z",
-      "version": null
     }
   ],
-  "serial": 45392401,
+  "serial": 45393946,
   "source_truncated": false,
-  "window": "2026-12-19T22:21:13.300519Z"
+  "window": "2026-12-19T23:19:29.071281Z"
 }

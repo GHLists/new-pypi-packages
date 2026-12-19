@@ -8,35 +8,38 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 22:21 UTC
+## Latest list — 2026-12-19 23:19 UTC
 
-New packages created between 2026-12-19 21:20 UTC and 2026-12-19 22:21 UTC.
+New packages created between 2026-12-19 22:21 UTC and 2026-12-19 23:19 UTC.
 
-[Full CSV](data/new-packages-2026-12-19T22-21-13-300519Z.csv)
+[Full CSV](data/new-packages-2026-12-19T23-19-29-071281Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-12-19 21:19:26 | [proteoforge](https://pypi.org/project/proteoforge/) | 0.1.0 | Enes Kemal Ergin | 289.2 kB | Differential proteoform discovery for bottom-up proteomics |
-| 2026-12-19 21:26:15 | [pysmard-client](https://pypi.org/project/pysmard-client/) | 0.1.0 | Hugo Morão <132693995+hmorao9… | 69.9 kB | Python wrapper for SMARD, the electricity market data of the Bundesnetzagentur:… |
-| 2026-12-19 21:31:52 | [callout-test](https://pypi.org/project/callout-test/) | 1.0.5 | Muhammed Zeynalli <bildiris15… | 3.1 kB | Test popular callout and admonition syntaxes across Markdown and markup languag… |
-| 2026-12-19 21:32:48 | [vasl-lib](https://pypi.org/project/vasl-lib/) | 0.3.0 | Taha Psycho | 384.8 kB | Python client for vasl.social: official developer API (/api/v1), session API an… |
-| 2026-12-19 21:33:11 | [arb-grammar](https://pypi.org/project/arb-grammar/) | 1.0.0 | coroutinely | 92.3 kB | Lark grammars for ARB vertex and fragment programs (!!ARBvp1.0, !!ARBfp1.0) |
-| 2026-12-19 21:35:07 | [openatm](https://pypi.org/project/openatm/) | 0.2.0 | Luke Sloan | 263.1 kB | High-fidelity atmosphere model for trajectory simulation: mean atmosphere plus… |
-| 2026-12-19 21:35:41 | [zerda-vector-memory](https://pypi.org/project/zerda-vector-memory/) | 2.0.2 | Daniel Accatino | 54.0 kB | Long-term memory for LLM agents: stamped embeddings, add/update/merge dedup, re… |
-| 2026-12-19 21:36:17 | [langchain-xipsign](https://pypi.org/project/langchain-xipsign/) | 0.1.0 | XipSign | 12.9 kB | XipSign's tools for LangChain: who still has to sign, the signed copy, and send… |
-| 2026-12-19 21:37:03 | [joblens](https://pypi.org/project/joblens/) | 0.1.0 | Nagaraju Bondala | 199.8 kB | Explain why a Databricks job run got slower or more expensive. |
-| 2026-12-19 21:38:39 | [seegma](https://pypi.org/project/seegma/) | 1.0.0 | Nathan Faivre, Flore Boscher | 4.1 MB | sEEGma: sEEG Mapping and Analysis - electrode localisation, preprocessing to BI… |
-| 2026-12-19 21:40:11 | [axis-mundial](https://pypi.org/project/axis-mundial/) | 0.1.0 |  | 163.0 kB | Genre-neutral server engine for scene-based multiplayer RPGs |
-| 2026-12-19 21:40:52 | [fit-cv](https://pypi.org/project/fit-cv/) | 0.1.0 |  | 461.5 kB | Evidence-grounded resume compiler (local-first Python CLI) |
-| 2026-12-19 21:43:19 | [tracewipe](https://pypi.org/project/tracewipe/) | 1.0.1 | RedCrew | 909.6 kB | Detect and remove metadata, provenance marks and hidden characters from images,… |
-| 2026-12-19 21:43:29 | [loomy](https://pypi.org/project/loomy/) | 0.1.0 | Clivern <hello@clivern.com> | 48.9 kB | Python Package to Build Scalable Agentic RAG |
-| 2026-12-19 21:52:19 | [aroai](https://pypi.org/project/aroai/) | 0.0.0 |  | 1.8 kB | Reserved for the Python client of Ai. No code yet. |
-| 2026-12-19 21:52:59 | [picaflor](https://pypi.org/project/picaflor/) | 3.0.0 | Sebastian Bonilla | 11.3 MB | Fast solar cell device simulation in Python: silicon in 1D, 2D and 3D by quasi-… |
-| 2026-12-19 21:57:25 | [callout-test-rst](https://pypi.org/project/callout-test-rst/) | 1.0.7 | Muhammed Zeynalli <bildiris15… | 2.7 kB | Test reStructuredText admonition and directive syntax compatibility on PyPI |
-| 2026-12-19 22:00:16 | [potsynth](https://pypi.org/project/potsynth/) | 0.1.0 | Patrick Alken, Johnathan Burc… | 6.4 MB | Fast synthesis of spherical harmonic potential-field models (geomagnetic, gravi… |
-| 2026-12-19 22:00:16 | [tinyquery-py](https://pypi.org/project/tinyquery-py/) | 0.1.0 | TinyQuery Authors | 8.9 MB | The SOTA tiny data compiler — zero-copy SQL & Apache Arrow C Data Interface eng… |
-| 2026-12-19 22:02:29 | [everything-path-walker](https://pypi.org/project/everything-path-walker/) | 1.0.1 | TheTimebreaker | 10.5 kB | An easy frontend for traversing directories using Everything search. |
-| 2026-12-19 22:04:31 | [wavin-calefa-connect](https://pypi.org/project/wavin-calefa-connect/) | 0.0.1rc1 | HairingX | 58.3 kB | Event-driven, async client for the Wavin Calefa II district heating unit: its s… |
-| 2026-12-19 22:06:37 | [research-skills-tools](https://pypi.org/project/research-skills-tools/) | 0.1.1 |  | 40.2 kB | Command-line tools for reproducible research: paper consistency checks, numbers… |
-| 2026-12-19 22:10:27 | [covenant-data](https://pypi.org/project/covenant-data/) | 0.4.0 |  | 26.7 MB | Data contracts enforced where the data flows: check polars, pyarrow and DuckDB… |
-| 2026-12-19 22:12:15 | [callout-test-obsidian](https://pypi.org/project/callout-test-obsidian/) | 1.0.6 | Muhammed Zeynalli <bildiris15… | 2.7 kB | Test GitHub-style Markdown alert syntax compatibility on PyPI |
+| 2026-12-19 22:18:05 | [starloom](https://pypi.org/project/starloom/) | 0.1.0a1 | Digital Leviathan LLC | 92.4 kB | Worker runtime for the Starloom durable job queue |
+| 2026-12-19 22:28:57 | [qlearn](https://pypi.org/project/qlearn/) | 0.1.0 | Marius Snella Köppel <mkoepp@… | 153.1 kB | Quantization-aware scikit-learn models with bit-exact C / HLS / VHDL export and… |
+| 2026-12-19 22:29:38 | [dinkster-workflow](https://pypi.org/project/dinkster-workflow/) | 0.1.1.dev2802 |  | 133.2 MB |  |
+| 2026-12-19 22:31:58 | [callout-test-rst-mdFile](https://pypi.org/project/callout-test-rst-mdFile/) | 1.0.8 | Muhammed Zeynalli <bildiris15… | 2.8 kB | Test reStructuredText admonition and directive syntax compatibility on PyPI(in… |
+| 2026-12-19 22:32:40 | [quietfix](https://pypi.org/project/quietfix/) | 0.2.0 | sathew | 89.0 kB | Tells you whether a package update quietly fixes a security bug, by reading the… |
+| 2026-12-19 22:37:07 | [TaskDialog](https://pypi.org/project/TaskDialog/) | 0.1 | Lesserkuma | 147.9 kB | Customizable task dialogs for PySide6 on Windows, Linux and macOS |
+| 2026-12-19 22:37:29 | [dex-connector-meta-ads-insights](https://pypi.org/project/dex-connector-meta-ads-insights/) | 0.1.0 |  | 84.6 kB | Meta Ads Insights connector for Dex Flows |
+| 2026-12-19 22:39:06 | [valt-sync](https://pypi.org/project/valt-sync/) | 0.1.0 | Rob Banagale | 283.9 kB | Cloud sync platform for CLI tools |
+| 2026-12-19 22:39:25 | [mdreadui](https://pypi.org/project/mdreadui/) | 1.0.0 | pe7ro <44572319+pe7ro@users.n… | 55.6 kB | A Markdown viewer that keeps the Markdown characters and styles them |
+| 2026-12-19 22:41:57 | [bittensor-jws](https://pypi.org/project/bittensor-jws/) | 1.0.0a1 | Cochise Ruhulessin | 7.6 kB | Extensible cryptography framework for Python 3.13+ |
+| 2026-12-19 22:42:13 | [flet-blue-plus](https://pypi.org/project/flet-blue-plus/) | 0.1.1 | Gemini Neon | 42.1 kB | Bluetooth Low Energy (BLE) extension for Flet powered by flutter_blue_plus. |
+| 2026-12-19 22:43:40 | [agentckpt](https://pypi.org/project/agentckpt/) | 0.1.0 |  | 94.0 kB | Checkpoint and restore the setup and history of AI coding agents (OpenCode, Cop… |
+| 2026-12-19 22:44:40 | [firmauy-desktop](https://pypi.org/project/firmauy-desktop/) | 0.1.2 | "Carlos A. Planchón" <carlosp… | 1.4 MB | Desktop app to sign and verify documents with the Uruguayan eID (cédula), built… |
+| 2026-12-19 22:45:15 | [bloon](https://pypi.org/project/bloon/) | 0.2.0 | Rob Banagale | 1.1 MB | Cross-project task management CLI |
+| 2026-12-19 22:48:44 | [snag-appsec](https://pypi.org/project/snag-appsec/) | 0.4.3 | acimisk | 66.3 kB | Zero-bloat, AI-assisted AppSec pre-commit scanner and auto-patcher for Git diff… |
+| 2026-12-19 22:50:57 | [hicelltek-3gpp-decoder](https://pypi.org/project/hicelltek-3gpp-decoder/) | 1.0.0 | Takwa Sebai <takwa.sebai@hice… | 32.3 kB | Python ASN.1 UPER parser & 3GPP Rel-19 RRC/NAS CLI client (5G NR TS 38.331, LTE… |
+| 2026-12-19 22:52:04 | [inventree-ai-inventory-assistant](https://pypi.org/project/inventree-ai-inventory-assistant/) | 0.5.1 | Aflah KM | 102.7 kB | Low stock analysis, stockout forecasting and purchasing reports for InvenTree |
+| 2026-12-19 22:56:36 | [gift-fusion](https://pypi.org/project/gift-fusion/) | 0.1.0 | Andre Luiz Gazire Maia | 6.1 kB | Gift FUSION: divergent rounds between artificial intelligences, judged by execu… |
+| 2026-12-19 22:57:38 | [seshpool](https://pypi.org/project/seshpool/) | 0.1.0 | Rohan S Nayak | 24.0 kB | List your Claude Code sessions by title and pick one to resume. |
+| 2026-12-19 22:58:17 | [remote-cheat](https://pypi.org/project/remote-cheat/) | 0.1.0 | bsrodrigue <bsrodrigue@gmail.… | 23.7 kB | Memory scanner/editor for local Linux games, driven over TCP |
+| 2026-12-19 23:03:36 | [saddletag](https://pypi.org/project/saddletag/) | 0.1.0 | atinfinity | 90.5 kB | Square fiducial marker whose data bits are saddle points, with a detector |
+| 2026-12-19 23:05:49 | [pyreels](https://pypi.org/project/pyreels/) | 1.4.0 |  | 6.9 MB | PyReels 1.4.0 — AI-operable 3D & 2D character animation and video production en… |
+| 2026-12-19 23:09:19 | [openbusinessguard](https://pypi.org/project/openbusinessguard/) | 0.2.1 |  | 76.0 kB | Local-first business incident detection and evidence-based recovery review |
+| 2026-12-19 23:09:31 | [piast-gedcom](https://pypi.org/project/piast-gedcom/) | 0.1.0 | Daniel Pęcak | 465.7 kB | Python library for GEDCOM 5.5.5 genealogy files — a full replacement for python… |
+| 2026-12-19 23:10:43 | [atlasx](https://pypi.org/project/atlasx/) | 2026.12.0 | MarshalX | 31.4 kB | Find references in your docs to files that no longer exist. |
+| 2026-12-19 23:14:33 | [fencec](https://pypi.org/project/fencec/) | 0.1.0 | Brandon Himpfen | 13.1 kB | Zero-config, stdlib-only NFZ and geofence compiler for MAVLink (.fence) and Ard… |
+| 2026-12-19 23:17:53 | [paramc](https://pypi.org/project/paramc/) | 1.0.0 | Brandon Himpfen <brandon@meal… | 40.8 kB | Declarative, deterministic airframe and parameter compiler for ArduPilot and PX… |
