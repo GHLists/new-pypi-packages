@@ -1,0 +1,40 @@
+created_at,package,version,author,license,size,summary
+2026-12-19T05:20:26Z,hayfind,0.1.6,RazorII,MIT AND Apache-2.0,573028,"Private search over what is on your Mac, indexed and searched on the Mac. Ask through a local model and nothing leaves it; Claude is an option and sends what it reads to Anthropic."
+2026-12-19T05:21:47Z,photon-mlx,0.1.0,,Apache-2.0,34578,Experimental hierarchical PHOTON inference engine for Apple Silicon
+2026-12-19T05:26:42Z,deploypia-py,0.0.2,,MIT,15859,"Deploypia Storage SDK for Python: upload, list, delete, move and build resized picture links."
+2026-12-19T05:28:04Z,followerdiff,0.1.1,ProfileMira,MIT,45838,"Offline tools for Instagram's own data download: who doesn't follow back, mutuals, fans, and list comparison. Standard library only."
+2026-12-19T05:28:31Z,kh-tts,0.1.0,Sethar TyKun,MIT,15871,Khmer text to speech: Khmer text to audio with kh-phonemizer (IPA) and an ONNX voice
+2026-12-19T05:34:26Z,foxx-core,6.0.0,arpit arya <arpitarya.me@gmail.com>,MIT,626932,"Foxx's shared core — the record format, the analyzer, config, the source plane and the CLI dispatcher every foxx package uses."
+2026-12-19T05:37:45Z,foxx-reader,6.0.0,arpit arya <arpitarya.me@gmail.com>,MIT,242806,"Foxx's reader — rank, find and answer from a committed foxx index, refer included; no ingest."
+2026-12-19T05:39:53Z,foxx-writer,6.0.0,arpit arya <arpitarya.me@gmail.com>,MIT,185105,"Foxx's writer — ingest, setup, hooks and upkeep for a committed foxx index; no ranking."
+2026-12-19T05:40:21Z,dreamscale-livelink,0.1.0a1,Dreamscale Labs,Apache-2.0,5974889,"Dreamscale live link: the transport 4.1 QUIC-datagram lanes, pacer and FEC (Rust extension)."
+2026-12-19T05:41:23Z,foxx-engine,6.0.0,arpit arya <arpitarya.me@gmail.com>,MIT,52103043,"foxx (pronounced ""fox"") — the index for the playbook of how an AI agent should work: your decisions, rules and runbooks, ranked and cited from a small index committed to git, with freshness verified…"
+2026-12-19T05:42:47Z,foxx-decoder-config,6.0.0,arpit arya <arpitarya.me@gmail.com>,MIT,8876,"Foxx decoder package: configuration files — TOML, YAML, INI."
+2026-12-19T05:43:58Z,foxx-decoder-drawio,6.0.0,arpit arya <arpitarya.me@gmail.com>,MIT,4524,Foxx decoder package: draw.io diagrams.
+2026-12-19T05:45:17Z,foxx-decoder-html,6.0.0,arpit arya <arpitarya.me@gmail.com>,MIT,7569,Foxx decoder package: HTML.
+2026-12-19T05:46:43Z,foxx-decoder-image,6.0.0,arpit arya <arpitarya.me@gmail.com>,MIT,7021,"Foxx decoder package: images — the text and metadata a PNG, JPEG or GIF carries."
+2026-12-19T05:48:05Z,foxx-decoder-json,6.0.0,arpit arya <arpitarya.me@gmail.com>,MIT,9792,Foxx decoder package: JSON and JSON Lines.
+2026-12-19T05:49:36Z,foxx-decoder-mail,6.0.0,arpit arya <arpitarya.me@gmail.com>,MIT,6341,Foxx decoder package: mail — single messages and mbox archives.
+2026-12-19T05:50:36Z,foxx-decoder-office,6.0.0,arpit arya <arpitarya.me@gmail.com>,MIT,8212,Foxx decoder package: Office documents — Word and PowerPoint.
+2026-12-19T05:51:01Z,semantic-search-cli,0.0.1,Esteban Calabria,MIT,97206,Local semantic document search from the command line
+2026-12-19T05:52:02Z,foxx-decoder-pdf,6.0.0,arpit arya <arpitarya.me@gmail.com>,MIT,7165,Foxx decoder package: PDF.
+2026-12-19T05:53:19Z,foxx-decoder-rtf,6.0.0,arpit arya <arpitarya.me@gmail.com>,MIT,5139,Foxx decoder package: Rich Text Format.
+2026-12-19T05:54:34Z,foxx-decoder-sheet,6.0.0,arpit arya <arpitarya.me@gmail.com>,MIT,10568,"Foxx decoder package: spreadsheets — Excel workbooks, CSV and TSV."
+2026-12-19T05:55:51Z,foxx-decoder-svg,6.0.0,arpit arya <arpitarya.me@gmail.com>,MIT,4057,Foxx decoder package: SVG drawings.
+2026-12-19T05:57:00Z,foxx-decoder-xml,6.0.0,arpit arya <arpitarya.me@gmail.com>,MIT,4064,Foxx decoder package: XML.
+2026-12-19T05:57:23Z,strato,0.1.0,Krishna Penukonda <krishna@penukonda.me>,MIT,40765272,"Find blocking calls in async Python, including calls hidden behind synchronous helpers."
+2026-12-19T05:58:22Z,foxx-extension-table,6.0.0,arpit arya <arpitarya.me@gmail.com>,MIT,6714,"Foxx extension package: the table extension the HTML, sheet and office decoders share."
+2026-12-19T05:59:30Z,schlage-ble,0.1.0,,MIT,11580,Local Bluetooth client for Schlage Sense deadbolts
+2026-12-19T05:59:32Z,foxx-fetcher-cdp,6.0.0,arpit arya <arpitarya.me@gmail.com>,MIT,20860,"Foxx fetcher package: your signed-in Chrome, over the DevTools protocol."
+2026-12-19T06:00:53Z,patinir,0.8.0,Wouter Saelens <wouter.saelens@gmail.com>,MIT,186140,"A genome viewer for chromatin landscapes: accessibility per group of cells, genes, motif sites"
+2026-12-19T06:01:13Z,foxx-fetcher-http,6.0.0,arpit arya <arpitarya.me@gmail.com>,MIT,7504,"Foxx fetcher package: a plain HTTP GET, standard library only."
+2026-12-19T06:01:47Z,actmark,0.1.0,,Apache-2.0,381282,"ActMark - signed, timestamped, append-only records anyone can verify offline: protocol, verifier, reference log node, SDK"
+2026-12-19T06:02:10Z,qatlib,0.7.0,,Apache-2.0,1698806,Qatlib Tools for Lean 4 projects
+2026-12-19T06:04:54Z,lunaxgram,2.0.0,,MIT,32453,Python library for LunaxGram bots
+2026-12-19T06:07:45Z,footfault,0.1.0,Takashi Iwamoto,MIT,17533,"Run your code once for each way one of its outside calls can fail, and check what it still promises"
+2026-12-19T06:09:48Z,hanuman-cli,0.1.0a1,shivtej1505,MIT,346327,"Read-only AWS security scanner: one command, an HTML health report with suggested fixes."
+2026-12-19T06:10:14Z,cheesedb,0.1.1,,Apache-2.0,38222,"Python client for the cheesedb server: provenance-aware, revocable memory for AI agents"
+2026-12-19T06:14:54Z,qorin-ui,1.0.0,,,2741,Lightweight Python helpers.
+2026-12-19T06:15:07Z,ostro,0.0.1,,,2140,An agent framework in which everything is a plugin.
+2026-12-19T06:15:09Z,shiftlens,0.2.0,Kinjal Goswami,MIT,13550,"Send chatbot prompts and responses to ShiftLens, which catches regressions and explains them."
+2026-12-19T06:15:41Z,scai-interview-drill,0.1.0,,,4355,An offline CLI for practicing interview questions and follow-ups
