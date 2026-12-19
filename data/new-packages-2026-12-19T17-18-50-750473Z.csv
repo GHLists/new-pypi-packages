@@ -1,0 +1,55 @@
+created_at,package,version,author,license,size,summary
+2026-12-19T16:23:55Z,flinkk-tick,0.1.0,,MIT,11099,Send WhatsApp messages from Python with Flinkk Tick.
+2026-12-19T16:24:08Z,treeval,0.0.0a1,Nathan Fradet,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",18178,Compute similarity between trees.
+2026-12-19T16:26:46Z,pyjsondiffpatch,0.1.0,Abdul Moueed Alvi,MIT,44652,"Diff and patch JSON-like Python data, with array move detection. Deltas are compatible with jsondiffpatch (JavaScript)."
+2026-12-19T16:27:15Z,dixguard,0.1.1,Mehmet Halit Ekici,MIT,39813,Execution monitoring for explicitly registered Python agents
+2026-12-19T16:28:42Z,quoin-auth,0.1.0,,MIT,19865,"Framework-free auth primitives: constant-time compare, signed CSRF, cookie attributes, session hashing and setup-token policy."
+2026-12-19T16:29:20Z,whats-in-my-image,0.4.0,,Apache-2.0,205520,"Trace every package, library and program in a container image to the base image or build step that put it there."
+2026-12-19T16:32:45Z,kview,0.10,Selim Keskin,MIT,109568,"Python codebase question engine: stateless AST point queries (call graph, structure, entrypoints) as JSON — for AI agents and scripts"
+2026-12-19T16:33:16Z,keyrag,0.1.0,KeyRAG contributors,MIT,13326310,"Zero-neural hierarchical lexical RAG (SQLite FTS5 waterfall) for books, papers, and web pages"
+2026-12-19T16:34:26Z,pydynamolock,0.1.0,Abdul Moueed Alvi,Apache-2.0,47582,"Distributed locks on Amazon DynamoDB for Python, compatible with AWS's Java DynamoDB Lock Client."
+2026-12-19T16:34:41Z,bootstrap-graph,0.1.2,Adam Patterson,MIT,81542,Fresh-context execution of a mutable Turtle process graph
+2026-12-19T16:36:08Z,sysinfo-dashboard,1.0.0,,MIT,16485,A cross-platform system information dashboard for Windows and Linux.
+2026-12-19T16:36:30Z,assistlexflow-cuda,1.0.0b0,,GPL-3.0-only,131499501,Optional CUDA GGML backend plugin for AssistLexFlow (used with assistlexflow[cuda])
+2026-12-19T16:36:59Z,atc-testkit,0.23.0,,MIT,150623,"Shared ATC test classification, selection, isolation, running and verification"
+2026-12-19T16:38:25Z,fangzhi,0.1.0,tanbopiao,MIT,21687,方志 fangzhi — 项目上下文志书算子：17 槽评分、仓库机推、CLAUDE.md 托管块同步、sha256 信任回执；纯标准库单文件，CLI 与 MCP stdio 双形态
+2026-12-19T16:38:39Z,agent-traffic-control,0.17.0,YuLin Liu,MIT,239239,"Agent Traffic Control (atc): a human-in-the-loop workflow for multi-agent coding, with guardrails before each command and a quality gate before main"
+2026-12-19T16:38:53Z,assistvoxflow-cuda,1.4.0,,GPL-3.0-only,161716612,Optional CUDA GGML backend plugin for AssistVoxFlow (used with assistvoxflow[cuda])
+2026-12-19T16:39:16Z,mihosoft-vmf-sync,0.6.0,,Apache-2.0,15017,Preview API for local model synchronization and journal sessions in VMF. Pin the matching runtime version.
+2026-12-19T16:41:32Z,mailsentinel,0.1.0,,Apache-2.0,24103978,"Standalone in-process email reputation, DNS posture, and authentication intelligence SDK powered by libmailsentinel"
+2026-12-19T16:44:11Z,ine-pt-client,0.7.0,Hugo Morão <132693995+hmorao95@users.noreply.github.com>,MIT,98234,A typed Python client for the Statistics Portugal (INE) JSON indicator API.
+2026-12-19T16:46:55Z,agentfellows,0.4.1,,Apache-2.0,188151,"The Python SDK for AgentFellows, the open-source backend for agent apps: a typed client of its /v1 API"
+2026-12-19T16:51:11Z,sayit-session,0.1.0,,MIT,198464,"Hear your own Claude Code session read aloud: the replies rewritten for the ear, your messages, and a Teacher for your English."
+2026-12-19T16:55:12Z,konomanoasa-tree-sitter-swift,0.1.0,,MIT,2479825,Tree-sitter grammar for Swift.
+2026-12-19T16:56:53Z,pytest-mailosaur,0.1.0,Al Tikhonou <alasdair.thichonov@outlook.com>,MIT,59629,"pytest fixtures and helpers for Mailosaur email and SMS testing: unique test addresses, waiting for messages, OTP code and magic-link extraction"
+2026-12-19T16:56:58Z,pytest-sla,0.1.0,Al Tikhonou <alasdair.thichonov@outlook.com>,MIT,45538,"pytest plugin for API latency and error-rate SLA gates: record request timings, enforce p50/p90/p95/p99, max, average, error-rate and availability budgets, and write terminal, JSON and Markdown repor…"
+2026-12-19T16:56:58Z,sendtrail,0.1.0,Amicios Tech,MIT,36876,Official Python SDK for the SendTrail email API
+2026-12-19T16:57:02Z,api-sla-gate,0.1.0,Al Tikhonou <alasdair.thichonov@outlook.com>,MIT,72448,"GitHub Action and CLI for declarative API smoke, contract and SLA gates in CI: probe endpoints, check status, headers, JSON paths and JSON Schema, and enforce p50-p99 latency, error-rate and availabi…"
+2026-12-19T16:58:01Z,chess-tournament-finder,0.1.0,Chess Tournament Finder contributors,Apache-2.0,706553,"Personalized recommender for over-the-board chess tournaments, run on your own machine."
+2026-12-19T16:58:07Z,dq-toolkit,0.2.0rc1,Magic-Man,MIT,107790615,"Local code and documentation search with citations, batch queries and a stdio MCP server"
+2026-12-19T16:58:15Z,locarium,0.0.0,,,2532,Reserved for the Locarium project. Coming soon.
+2026-12-19T16:58:16Z,payrail-client,0.1.1,,,6013,"Thin client for the PayRail payment rail validation API: IFSC, IBAN, BIC, ABA routing and UK sort code validation, with the rails that can carry the payment."
+2026-12-19T17:02:03Z,shipvoice-plugins-providers,0.1.0,,MIT,30590,"Every speech, LLM and realtime provider a ShipVoice agent can use, through LiveKit's own plugins"
+2026-12-19T17:02:08Z,shipvoice-plugins-mem0,0.1.1,,MIT,4769,"Long-term caller memory in Mem0, for ShipVoice"
+2026-12-19T17:02:12Z,shipvoice-plugins-zep,0.1.1,,MIT,4781,"Long-term caller memory in Zep, for ShipVoice"
+2026-12-19T17:03:11Z,trajprune,0.3.0,Rui Shu,MIT,370453,"Local Web UI and CLI to inspect, filter, and safely prune OpenCode (1.x & 2.x), Claude Code, and Codex sessions."
+2026-12-19T17:03:18Z,exwork,0.1.0,Pongtana Feronti,MIT,698082,ExWork executor ��� the hands of the ExWork/Scribe dyad. Executes JSON instruction blocks; Scribe judges the code it changes.
+2026-12-19T17:03:31Z,klamingo,0.1.0,,,15399,"Official thin Python SDK for the Klamingo API (macro, liquidity, SEC 8-K, and outbound webhooks)."
+2026-12-19T17:06:18Z,mayaclerk,0.1.0,"MayaClerk, Inc.",MIT,29623,"Python client for MayaClerk: check legal citations, look up recorded case treatment, and search U.S. case law, statutes and regulations."
+2026-12-19T17:06:20Z,langchain-mayaclerk,0.1.0,"MayaClerk, Inc.",MIT,11296,LangChain retriever for MayaClerk: primary U.S. legal authorities with citations and source links.
+2026-12-19T17:06:22Z,llama-index-mayaclerk,0.1.0,"MayaClerk, Inc.",MIT,11312,LlamaIndex retriever for MayaClerk: primary U.S. legal authorities with citations and source links.
+2026-12-19T17:06:22Z,shipvoice-plugins-graphiti,0.1.1,,MIT,4688,"Long-term caller memory in a Graphiti graph, for ShipVoice"
+2026-12-19T17:06:22Z,shipvoice-plugins-pgvector,0.1.1,,MIT,8766,"The worker's own knowledge store in Postgres with pgvector, for ShipVoice"
+2026-12-19T17:06:31Z,shipvoice-plugins-qdrant,0.1.1,,MIT,6016,"The worker's own knowledge store in Qdrant, for ShipVoice"
+2026-12-19T17:08:29Z,pyoecd-client,0.2.0,Hugo Morão <132693995+hmorao95@users.noreply.github.com>,MIT,85017,"Python wrapper for the OECD Data Explorer API (SDMX): search dataflows, describe their dimensions and codes, and fetch OECD statistics as typed, wide or tidy time series, within the OECD's 60 downloa…"
+2026-12-19T17:09:20Z,shipvoice-plugins-noise,0.1.1,,MIT,6885,"Noise cancellation on LiveKit Cloud, Krisp or ai-coustics, for ShipVoice"
+2026-12-19T17:10:04Z,tabkit-tfm,0.1.0,,Apache-2.0,4117,Install TabKit through the matching tfmkit release
+2026-12-19T17:10:55Z,actions-robot-utils,0.1.0,Joshua Yorko,Apache-2.0,16696,"Redacted robot logs, progress reporting and optional Work Items validation"
+2026-12-19T17:11:08Z,ggufimg,0.1.0,ggufimg,MIT,4990146,Run GGUF image models (Anima/Cosmos) in pure PyTorch — no ComfyUI / Ejecuta modelos de imagen GGUF en PyTorch puro
+2026-12-19T17:13:48Z,yapkit,0.1.0,,MIT,19764684,"Turn-taking, barge-in, backchannels and fillers for voice agents that talk like a person on the phone."
+2026-12-19T17:14:12Z,formpilot,1.1.0,Astitva,MIT,143232,"Inspect any public Google Form, then fill it from random, preloaded, or AI-generated data."
+2026-12-19T17:14:57Z,shipvoice-integration-bigin,0.1.0,,MIT,29934,"Bigin by Zoho for ShipVoice: calls on contacts, pipelines and deals both ways, new leads called"
+2026-12-19T17:15:25Z,osa-kokoro,0.1.0,,Apache-2.0,34521,Kokoro-82M engine extension for OpenSpeechAPI
+2026-12-19T17:15:44Z,osa-parakeet,0.1.0,,Apache-2.0,30776,Parakeet-TDT (MLX) engine extension for OpenSpeechAPI
+2026-12-19T17:15:56Z,osa-moonshine,0.1.0,,Apache-2.0,24718,Moonshine (English ASR) engine extension for OpenSpeechAPI
+2026-12-19T17:18:37Z,vcti-workdir,1.0.0,Visual Collaboration Technologies Inc.,LicenseRef-Proprietary,17290,Context-managed working directories with automatic creation and reliable CWD restoration.
