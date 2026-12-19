@@ -1,0 +1,25 @@
+created_at,package,version,author,license,size,summary
+2026-12-19T21:19:26Z,proteoforge,0.1.0,Enes Kemal Ergin,MIT,289165,Differential proteoform discovery for bottom-up proteomics
+2026-12-19T21:26:15Z,pysmard-client,0.1.0,Hugo Morão <132693995+hmorao95@users.noreply.github.com>,MIT,69853,"Python wrapper for SMARD, the electricity market data of the Bundesnetzagentur: generation by source, consumption, forecasts and day-ahead prices for Germany, Austria and Luxembourg, fetched chunk by…"
+2026-12-19T21:31:52Z,callout-test,1.0.5,Muhammed Zeynalli <bildiris15@gmail.com>,MIT,3075,Test popular callout and admonition syntaxes across Markdown and markup languages
+2026-12-19T21:32:48Z,vasl-lib,0.3.0,Taha Psycho,MIT,384846,"Python client for vasl.social: official developer API (/api/v1), session API and realtime socket"
+2026-12-19T21:33:11Z,arb-grammar,1.0.0,coroutinely,MIT,92310,"Lark grammars for ARB vertex and fragment programs (!!ARBvp1.0, !!ARBfp1.0)"
+2026-12-19T21:35:07Z,openatm,0.2.0,Luke Sloan,GPL-3.0-only,263134,"High-fidelity atmosphere model for trajectory simulation: mean atmosphere plus Monte Carlo dispersions from the ground to 200+ km, built only from public models and data."
+2026-12-19T21:35:41Z,zerda-vector-memory,2.0.2,Daniel Accatino,MIT,54004,"Long-term memory for LLM agents: stamped embeddings, add/update/merge dedup, rerank, threshold calibration."
+2026-12-19T21:36:17Z,langchain-xipsign,0.1.0,XipSign,MIT,12883,"XipSign's tools for LangChain: who still has to sign, the signed copy, and sending a PDF for signature."
+2026-12-19T21:37:03Z,joblens,0.1.0,Nagaraju Bondala,Apache-2.0,199751,Explain why a Databricks job run got slower or more expensive.
+2026-12-19T21:38:39Z,seegma,1.0.0,"Nathan Faivre, Flore Boscher",MIT AND BSD-3-Clause AND CC-BY-4.0,4112737,"sEEGma: sEEG Mapping and Analysis - electrode localisation, preprocessing to BIDS, analysis tools"
+2026-12-19T21:40:11Z,axis-mundial,0.1.0,,MIT,163037,Genre-neutral server engine for scene-based multiplayer RPGs
+2026-12-19T21:40:52Z,fit-cv,0.1.0,,,461527,Evidence-grounded resume compiler (local-first Python CLI)
+2026-12-19T21:43:19Z,tracewipe,1.0.1,RedCrew,Apache-2.0,909645,"Detect and remove metadata, provenance marks and hidden characters from images, documents and text."
+2026-12-19T21:43:29Z,loomy,0.1.0,Clivern <hello@clivern.com>,MIT,48915,Python Package to Build Scalable Agentic RAG
+2026-12-19T21:52:19Z,aroai,0.0.0,,Apache-2.0,1763,Reserved for the Python client of Ai. No code yet.
+2026-12-19T21:52:59Z,picaflor,3.0.0,Sebastian Bonilla,PolyForm-Noncommercial-1.0.0,11308712,"Fast solar cell device simulation in Python: silicon in 1D, 2D and 3D by quasi-neutral Fourier series, perovskite cells with mobile ions, tandems. It began as a port of PC3D and PC3S (P. A. Basore),…"
+2026-12-19T21:57:25Z,callout-test-rst,1.0.7,Muhammed Zeynalli <bildiris15@gmail.com>,MIT,2663,Test reStructuredText admonition and directive syntax compatibility on PyPI
+2026-12-19T22:00:16Z,potsynth,0.1.0,"Patrick Alken, Johnathan Burchill",BSD-3-Clause,6368663,"Fast synthesis of spherical harmonic potential-field models (geomagnetic, gravity) at scattered points"
+2026-12-19T22:00:16Z,tinyquery-py,0.1.0,TinyQuery Authors,MIT,8869591,The SOTA tiny data compiler — zero-copy SQL & Apache Arrow C Data Interface engine for Python
+2026-12-19T22:02:29Z,everything-path-walker,1.0.1,TheTimebreaker,"This is free and unencumbered software released into the public domain. Anyone is free to copy, mod…",10465,An easy frontend for traversing directories using Everything search.
+2026-12-19T22:04:31Z,wavin-calefa-connect,0.0.1rc1,HairingX,MIT,58321,"Event-driven, async client for the Wavin Calefa II district heating unit: its sensors, settings and alarms, typed, and told when a value changes - over Modbus TCP."
+2026-12-19T22:06:37Z,research-skills-tools,0.1.1,,MIT,40219,"Command-line tools for reproducible research: paper consistency checks, numbers registry, revision diffs, and evidence integrity."
+2026-12-19T22:10:27Z,covenant-data,0.4.0,,Apache-2.0,26661778,"Data contracts enforced where the data flows: check polars, pyarrow and DuckDB frames, records and files against a contract (covenant or ODCS v3)."
+2026-12-19T22:12:15Z,callout-test-obsidian,1.0.6,Muhammed Zeynalli <bildiris15@gmail.com>,MIT,2702,Test GitHub-style Markdown alert syntax compatibility on PyPI
