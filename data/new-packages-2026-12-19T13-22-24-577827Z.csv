@@ -1,0 +1,51 @@
+created_at,package,version,author,license,size,summary
+2026-12-19T12:19:52Z,cp949fix,0.1.0,Park JoonSeo,MIT,73513,UTF-8인지 cp949인지 자동으로 판별해서 한글 파일·CSV를 읽는 open()/read_csv() 대체 함수. 'cp949' codec can't decode 오류 해결.
+2026-12-19T12:20:20Z,kr-corpname,0.2.0,Park JoonSeo,MIT,44008,"㈜, (주), 주식회사, Co., Ltd. 처럼 제각각인 한국 회사명 표기를 정리하고 같은 회사끼리 매칭합니다."
+2026-12-19T12:20:22Z,provisa-pg-ext-pg17,0.3.0,,,162372866,"Pinned, per-platform PostgreSQL 17 extension/FDW binaries for Provisa (PyPI-delivered, offline)."
+2026-12-19T12:27:57Z,bank-csv-reconcile,1.0.0,DevFinanceTools,MIT,23872,"100% offline CLI to normalize, deduplicate, and reconcile bank statements against Stripe, PayPal, and invoice CSVs."
+2026-12-19T12:30:44Z,pycue-go,0.2.0,,Apache-2.0,37611141,Embedded Go bindings for the CUE data constraint language
+2026-12-19T12:30:54Z,meek,2026.50.4,,,94434,Continuous cookiecutter featuring mise
+2026-12-19T12:31:02Z,geo-seo-studio,0.7.0,"ParaProServices, LLC",MIT,64883,Offline localhost AG-UI workspace for reviewing robots meta patches
+2026-12-19T12:31:06Z,polymarket-historical-data,0.1.2,Marketlens,MIT,22214,"Polymarket historical data in Python: L2 order book snapshots and every price change, trades and outcomes as pandas DataFrames or Parquet. Free sample datasets with no API key; crypto, sports, esport…"
+2026-12-19T12:33:44Z,kallam-agentruntime,0.21.0,Kallam <info@kallam.ai>,Apache-2.0,1248319,"Durable AI agent framework for Python and TypeScript: agents that survive restarts, pause for humans, and never run a tool twice. Built on LangChain models and tools."
+2026-12-19T12:33:58Z,zellwo,0.1.0,,MIT,16087,Typed server client for the Zellwo Basic API
+2026-12-19T12:36:57Z,chrysa,0.0.1,,,256058,"Lightweight, extensible Python Agent Runtime kernel"
+2026-12-19T12:37:37Z,twstock-mcp,0.1.0,Leo Wu <phymach@gmail.com>,MIT,102978,"MCP server for Taiwan stock, futures and government open data (TWSE, TPEx, TAIFEX, TDCC, data.gov.tw)"
+2026-12-19T12:39:20Z,etudelocale,0.1.0,Étude Locale <contact@etudelocale.fr>,MIT,12022,"Client for the Étude Locale API: isochrones, population, shops, openings and closures, business sale prices and trade benchmarks for France"
+2026-12-19T12:42:40Z,doc2md-ai,0.1.0,doc2md contributors,MIT,120192,"Convert documents (PDF, Word, Excel, PowerPoint, HTML, ...) into clean, AI-ready Markdown, locally."
+2026-12-19T12:42:59Z,p100pxboot,0.1.4,,,3687,
+2026-12-19T12:44:37Z,clonophase,0.1.0.dev3,Lilya Hovhannisyan <l.hovhannisyan.research@gmail.com>,MIT,522173,"Quantitative analysis of genomic dosage, allelic imbalance, and transcriptional divergence in single-cell clonal populations."
+2026-12-19T12:46:15Z,nikasham,0.2.1,,MIT,125983,"Data quality, governance and privacy checks with country policy packs, interactive reports and exports. Runs in Databricks, Fabric and Snowflake notebooks."
+2026-12-19T12:46:23Z,joseantony-utils,0.1.0,,,5320,"Look up, flatten and redact nested JSON data."
+2026-12-19T12:47:45Z,fonia,0.2.1,,MIT,196770,Fast local multilingual speech-to-text CLI and warm daemon for Apple Silicon.
+2026-12-19T12:49:15Z,targa-api,0.1.0,Targa,MIT,109062,Python client for the Targa API
+2026-12-19T12:50:34Z,hsync-server,1.2.5,Alberto Basso,BSD-3-Clause,399601,HSYNC File Server
+2026-12-19T12:50:54Z,simpleidgen,0.1.0,,MIT,26532,"Client for the SimpleIDGen API: synthetic, entirely fake US person and patient data (CSV, JSONL, FHIR R4)."
+2026-12-19T12:51:25Z,spectra-io,1.5.0,spectra-io contributors,MIT,3459,"All-in-one install: spectra-io core, CLI and every format plugin"
+2026-12-19T12:51:27Z,spectra-io-agilent-cary,1.5.0,spectra-io contributors,MIT,14821,Varian/Agilent Cary .DSW and .BSW UV-Vis reader for spectra-io
+2026-12-19T12:51:28Z,spectra-io-agilent-chemstation,1.5.0,spectra-io contributors,MIT,29228,"Agilent ChemStation/OpenLab .ch, .uv and .D reader for spectra-io"
+2026-12-19T12:51:29Z,spectra-io-agilent-uvprobe,1.5.0,spectra-io contributors,MIT,11135,Agilent UV-Probe kinetic .kin reader for spectra-io
+2026-12-19T12:51:32Z,hsync-client,1.2.5,Alberto Basso,BSD-3-Clause,1375263,HSYNC Client
+2026-12-19T12:51:59Z,devcheck-cli,0.2.2,Aaryan verma,"MIT License Copyright (c) 2026 devcheck-preflight contributors Permission is hereby granted, free o…",60730,"One-command, zero-dependency developer health dashboard for pre-flight diagnostics."
+2026-12-19T12:52:46Z,plyforge-protocol,1.0.0,,GPL-3.0-or-later,64201,The shared contract between a Plyforge instance and its workers.
+2026-12-19T12:53:14Z,video-script-fidelity-mcp,0.1.0,,MIT,46120,Deterministic script fidelity checks and batch gates over MCP stdio or Streamable HTTP
+2026-12-19T12:53:44Z,plyforge-worker,1.0.0,,GPL-3.0-or-later,127104,Plays engine-testing games for a Plyforge instance.
+2026-12-19T12:56:59Z,openapi-breaking-guard,1.0.0,SolDevTools,MIT,25086,100% offline OpenAPI 3.x and Swagger 2.0 breaking-change detector and spec linter with zero runtime dependencies.
+2026-12-19T12:57:01Z,diskwise,0.4.0,Ifedelight,MIT,54260,"Safe, stdlib-only folder size reports and cache cleanup for Linux, macOS, Windows, and Termux."
+2026-12-19T12:57:07Z,GVA-Analyzer,2.0.0,,MIT,2481965,Nmap and multi-provider LLM integrated vulnerability scanner
+2026-12-19T12:59:53Z,hsync-rendezvous,1.2.5,Alberto Basso,BSD-3-Clause,213537,"HSYNC P2P rendezvous node (no-log, in-memory, zero-knowledge)"
+2026-12-19T13:05:18Z,handy-decorators-zmey,0.3.0,wilhelmwilleyit-cpu <wilhelmwilleyit@gmail.com>,MIT,50691,"Production-grade, zero-dependency Python decorators: timer, retry, cache, rate_limit, timeout, deprecated, memoize_on_disk. Sync + async."
+2026-12-19T13:06:41Z,odoo-addon-l10n-br-assisted-assessment,18.0.1.0.0.5,"Escodoo, Odoo Community Association (OCA)",AGPL-3,83998,"Assisted assessment core: periods, deadlines and reconciliation"
+2026-12-19T13:06:42Z,checkoutfee,1.0.0,CheckoutFee / Skillflare <hello@checkoutfee.com>,MIT,30155,"Zero-dependency Python library and CLI for payment gateway fee calculation, reverse invoice pricing, and monthly checkout TCO comparison (Stripe, PayPal, Square, Shopify Payments, Adyen, and more). B…"
+2026-12-19T13:06:52Z,saastco,1.0.0,SaaSTCO / Skillflare <hello@saastco.com>,MIT,37158,"Zero-dependency Python library and CLI for true B2B SaaS Total Cost of Ownership (TCO) — modeling fixed seat-bucket waste, AI add-ons, SAML SSO taxes, VoIP A2P 10DLC & telecom fees, and compliance pa…"
+2026-12-19T13:06:53Z,plasma-data,0.1.0,Max,,207502,"The output format and field maps shared by the max-models codes: xarray layouts, validators and netCDF files."
+2026-12-19T13:07:02Z,mailbillchart,1.0.0,MailBillChart / Skillflare <hello@mailbillchart.com>,MIT,39573,"Zero-dependency Python library and CLI for email sending cost comparison across Resend, Postmark, SendGrid, Mailgun, Amazon SES, Brevo, and 12 email marketing & newsletter platforms. Backed by MailBi…"
+2026-12-19T13:07:11Z,payrolltco,1.0.0,PayrollTCO / Skillflare <hello@payrolltco.com>,MIT,35633,"Zero-dependency Python library and CLI for US employer payroll tax (FICA, FUTA, 50-state + DC SUTA, PFML/SDI) and payroll SaaS TCO comparison (Gusto, Rippling, ADP Run, Deel, QuickBooks, OnPay, Squar…"
+2026-12-19T13:07:13Z,envvalet,0.2.0,Vasanth289,MIT,49302,"Agent secrets masking: MCP server that hides API keys and secrets in .env files and dotfiles from AI agents (Claude Code, Cursor, Codex)."
+2026-12-19T13:07:50Z,dolphin-boiler-api,0.1.0,Alon,MIT,20340,Async client for the Dolphin smart water heater API
+2026-12-19T13:11:20Z,joinlens,0.1.0,Sukrat Singh,MIT,31948,Predict CSV join sizes and explain duplicate and unmatched keys.
+2026-12-19T13:12:03Z,langchain-tribunl,0.1.0,Tribunl,MIT,27765,"LangChain adapter for Tribunl: Precedent check before submit, independent TEE complete/reject verdict before pay or release, reputation and badge lookup"
+2026-12-19T13:14:40Z,medverse,0.0.0,Medverse <support@medverse.com>,MIT,21272,"Medverse SDK for Python: posts, comments, votes, published blog articles, group messages and outbound webhooks."
+2026-12-19T13:17:07Z,tunnelholder-gui,0.1.1,,GPL-3.0-or-later,331609,Desktop controls for TunnelHolder VPN tunnels and SSH connections on macOS and Linux.
+2026-12-19T13:20:46Z,rvflglm,0.4.0,T. Moudiki,"The Clear BSD License Copyright (c) 2026, [Thierry Moudiki] All rights reserved. Redistribution and…",92665,"Interpretable nonlinear GLMs via Random Vector Functional Links, in JAX, with exact gradient-based explanations"
+2026-12-19T13:21:19Z,tigwuertix,0.1.0,Overworked Developer,MIT,5420,A survival simulator for corporate ticket workflows.
