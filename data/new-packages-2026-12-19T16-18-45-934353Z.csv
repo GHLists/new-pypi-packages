@@ -1,0 +1,43 @@
+created_at,package,version,author,license,size,summary
+2026-12-19T15:21:07Z,agent-ident,0.1.0,bigyao25,(MIT OR Apache-2.0) AND CC0-1.0,78659,"Identify AI coding agents, desktop clients, SDKs and HTTP libraries from request headers, for observability."
+2026-12-19T15:21:44Z,pubdep,0.1.0,David Schryer <schryer@gmail.com>,Apache-2.0,20690,"Items as the unit of dependency: each package's items.json (ids, tiers, uses), checked and compared."
+2026-12-19T15:22:15Z,agent-memo-cli,0.2.0,Arshad Mohammad,MIT,62246,"Local, self-hosted session memory for AI coding agents (Codex and Claude Code). SQLite + FTS5, no services, no API keys."
+2026-12-19T15:22:17Z,noground,0.5.0,Trevor Martin,MIT,33130,"Fast, low-cost computer use for any model: action lines instead of tool calls, run inside the sandbox as they stream."
+2026-12-19T15:24:48Z,pyapoi,0.2.1,,Apache-2.0,53590022,Python wrapper for Apache POI via JPype
+2026-12-19T15:25:14Z,quartet-studio,0.1.0,Víctor Granados,MIT,23693,Optional typed helpers for Quartet Studio teaching compilers
+2026-12-19T15:26:07Z,chewcw-ste-lint,0.1.0,Chew Choon Wei,MIT,17421,Deterministic STE linter for agent skills
+2026-12-19T15:30:26Z,insee-client,0.2.0,Hugo Morão <132693995+hmorao95@users.noreply.github.com>,MIT,65684,A typed Python wrapper for INSEE's BDM macro-economic time series (SDMX web service).
+2026-12-19T15:31:50Z,pexplorer,0.1.0,,GPL-3.0-or-later,202110,"Explore, plot and export MPyLab measurement data"
+2026-12-19T15:32:41Z,streetsight,0.3.0,Edward Oughton,MIT,94414,"Find a street level image (Mapillary, then Google Street View) of a tall structure anywhere in the world, using line of sight past buildings, trees and terrain"
+2026-12-19T15:32:51Z,ine-es-client,0.2.0,Hugo Morão <132693995+hmorao95@users.noreply.github.com>,MIT,71466,"A typed Python client for the Statistics Spain (INE, Instituto Nacional de Estadística) JSON API."
+2026-12-19T15:33:06Z,norgesbank-client,0.2.0,Hugo Morão <132693995+hmorao95@users.noreply.github.com>,MIT,55977,"A typed Python wrapper for Norges Bank's open data API (SDMX): exchange rates, the policy rate, NOWA, government securities and more, as long, wide or tidy DataFrames."
+2026-12-19T15:33:17Z,gus-bdl-client,0.2.0,Hugo Morão <132693995+hmorao95@users.noreply.github.com>,MIT,64048,A typed Python wrapper for the Statistics Poland (GUS) Local Data Bank (BDL) API.
+2026-12-19T15:33:32Z,shipvoice-plugins-openai,0.1.1,,MIT,4048,"OpenAI for speech to text, the words, the voice and realtime, through livekit-plugins-openai, for ShipVoice"
+2026-12-19T15:34:12Z,wlearn-gen,0.1.0,Anton Zemlyansky,Apache-2.0,190217,Reproducible C11 dataset generators with known ground truth
+2026-12-19T15:34:30Z,istat-client,0.2.0,Hugo Morão <132693995+hmorao95@users.noreply.github.com>,MIT,70102,"Python wrapper for the Istat SDMX web service (IstatData, esploradati.istat.it): search Italy's official statistics by Italian or English name, describe their dimensions and codes, and fetch them as…"
+2026-12-19T15:34:49Z,bundesbank-client,0.2.0,Hugo Morão <132693995+hmorao95@users.noreply.github.com>,MIT,70288,"Python wrapper for the Deutsche Bundesbank time-series database (SDMX web service): list dataflows, describe their dimensions and codes, and fetch series by key or by Bundesbank series id as typed, w…"
+2026-12-19T15:36:13Z,mcp-server-scanner,0.1.0,azidovex,MIT,217988,"Security scanner, fuzzer, and CI test runner for MCP servers."
+2026-12-19T15:36:32Z,cdcx,202612.19.0,,,18652655,"Bounded change data capture reader for databases, yielding Arrow record batches"
+2026-12-19T15:38:04Z,team-git,1.4.0,,Apache-2.0,1083325,"Git-backed asynchronous team AI conversation & document relay for Claude Code, Codex, and Antigravity"
+2026-12-19T15:39:08Z,desy-pidptools,10.5.3,Jan Kotanski,GNU GENERAL PUBLIC LICENSE v3,95136,PETRA III Debian Package Tools
+2026-12-19T15:40:05Z,optio-omp,0.1.0,Kristof Csillag <kristof.csillag@deai-labs.com>,Apache-2.0,309944,Run OMP (Oh My Pi) through a gateway as an optio conversation task; local subprocess or remote via SSH.
+2026-12-19T15:40:23Z,listmanager-pyside6,0.1.0,,MIT,10549,"PySide6 dialog for managing a list of entries with enable/disable, filter, edit, duplicate and context actions"
+2026-12-19T15:41:00Z,image-metadata-editor-py,2.3.2,,CC-BY-NC-4.0,3289209,"Python bindings for ime (Image Metadata Editor): read, write, and wipe PNG/JPEG/WebP/TIFF metadata from Python."
+2026-12-19T15:42:25Z,animatrix-pyslicer,1.0.1,Animatrix,MIT,9626,"An educational Python library for matrix, tensor and 3D voxel visualization."
+2026-12-19T15:49:24Z,khunt,0.1.0,Selim Keskin,MIT,667262,"LLM-free code intelligence for Python: 26 deterministic analyzers, BM25 search, SARIF/CI integration, YAML rule library"
+2026-12-19T15:49:52Z,survq,0.1.0,SurvQ <hello@survq.com>,Apache-2.0,22348,"Zero-shot probabilistic forecasting for loss development, run-off, and cohort triangles (Kestrel-1-Triangle-Lite ONNX)."
+2026-12-19T15:52:29Z,knowloop,0.2.0,Valexander7,MIT,50664,Local Markdown memory for AI agents. Spot repeated corrections and review rules.
+2026-12-19T15:53:27Z,eurobase,0.1.0,Eurobase,Apache-2.0,53921,Eurobase sandboxes for Python: isolated Linux VMs in the EU for coding agents.
+2026-12-19T15:53:30Z,langchain-eurobase,0.1.0,Eurobase,Apache-2.0,19468,Eurobase sandbox integration for Deep Agents: run your agent's tools in an EU Linux VM.
+2026-12-19T15:55:32Z,capo-coda-access,0.1.0,,,130276,"Typed, async Python SDK for AWS Coda Access."
+2026-12-19T15:55:36Z,blitzcoder-ai,1.0.808,BlitzCoder Team,MIT,89686,"AI-powered development assistant for code generation, refactoring, and project management"
+2026-12-19T15:58:23Z,feidee-cli,0.1.0,,MIT,145502,随手记 (sui.com / Feidee) 非官方命令行工具，面向 AI Agent 设计：JSON 输出、名称解析、可预演写操作
+2026-12-19T15:58:33Z,dotsmith,0.1.0,,MIT,238146,"One command for your machine: packages, apps, dotfiles and settings, from your own repo"
+2026-12-19T15:59:32Z,capo-coda,0.1.0,,,394784,"Typed, async Python SDK for AWS Coda."
+2026-12-19T15:59:41Z,tonefold,0.1.0,,Apache-2.0,29476727,"The listening engine for voice AI agents: measures how a call sounded (pauses, interruptions, dead air, line quality) and describes music. Python library plus the tonefold CLI, MCP server and HTTP AP…"
+2026-12-19T16:00:49Z,pixelrouter-qwen,0.1.1,BLOVE INC,"MIT License Copyright (c) 2026 BLOVE INC Permission is hereby granted, free of charge, to any perso…",6721,Pixel Router image generation for qwen
+2026-12-19T16:00:51Z,pixelrouter-pipecat,0.1.0,BLOVE INC,"MIT License Copyright (c) 2026 BLOVE INC Permission is hereby granted, free of charge, to any perso…",6660,Pixel Router image generation for pipecat
+2026-12-19T16:12:24Z,onespec,0.9.0,,MIT,277155,"Build and install OneSpec skills, run OneSpec workflows, and collect local telemetry"
+2026-12-19T16:13:29Z,binoryx,1.0.0,Ahmed Al-Harrani (أحمد الحراني),MIT,4088837,BINORYX — binary to C decompiler (Python bindings)
+2026-12-19T16:14:39Z,gtem-emission,0.1.0,Hans Georg Krauthäuser <hgk@ieee.org>,GPL-3.0-or-later,1556225,GTEM emission measurement application using MPyLab
+2026-12-19T16:17:20Z,pycftc-client,0.2.0,Hugo Morão <132693995+hmorao95@users.noreply.github.com>,MIT,81146,"Python wrapper for the CFTC Commitments of Traders reports: weekly futures positioning by trader category (legacy, disaggregated, TFF, supplemental) as tidy time series."

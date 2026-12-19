@@ -8,62 +8,53 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 15:21 UTC
+## Latest list — 2026-12-19 16:18 UTC
 
-New packages created between 2026-12-19 14:18 UTC and 2026-12-19 15:21 UTC.
+New packages created between 2026-12-19 15:21 UTC and 2026-12-19 16:18 UTC.
 
-[Full CSV](data/new-packages-2026-12-19T15-21-27-364494Z.csv)
+[Full CSV](data/new-packages-2026-12-19T16-18-45-934353Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-12-19 14:20:10 | [konomanoasa-tree-sitter-xml](https://pypi.org/project/konomanoasa-tree-sitter-xml/) | 0.2.0 |  | 376.9 kB | Tree-sitter grammar for XML. |
-| 2026-12-19 14:20:54 | [bancaditalia-client](https://pypi.org/project/bancaditalia-client/) | 0.2.0 | Hugo Morão <132693995+hmorao9… | 64.0 kB | A typed Python wrapper for the Banca d'Italia statistical database (BDS) export… |
-| 2026-12-19 14:20:55 | [arquivo-client](https://pypi.org/project/arquivo-client/) | 0.2.0 | Hugo Morão <132693995+hmorao9… | 64.4 kB | A typed Python wrapper for the public APIs of Arquivo.pt, the Portuguese web ar… |
-| 2026-12-19 14:20:59 | [bde-client](https://pypi.org/project/bde-client/) | 0.2.0 | Hugo Morão <132693995+hmorao9… | 61.2 kB | A typed Python wrapper for the Banco de España (BdE) statistics web service. |
-| 2026-12-19 14:22:06 | [tempest-agents](https://pypi.org/project/tempest-agents/) | 0.1.0 | Mauricio Benjamin <mauricio.b… | 1.4 MB | Framework-free AI building blocks: agents with tools, RAG, hosted and self-host… |
-| 2026-12-19 14:22:08 | [pyspirv-stdlib](https://pypi.org/project/pyspirv-stdlib/) | 0.0.1 | psychowasp | 93.8 kB | PySpirv's standard library: shaping, color, shapes, patterns, noise and vertex… |
-| 2026-12-19 14:23:01 | [random-fish](https://pypi.org/project/random-fish/) | 0.3.0 | Aliaksandr Karotki | 36.1 kB | Generates different random objects according to different strategies |
-| 2026-12-19 14:25:39 | [wpldb](https://pypi.org/project/wpldb/) | 0.3.0 | Shamnad Shaji <shamnadshaji51… | 37.1 kB | Wavelet Packet Local Discriminant Basis (WP-LDB) feature extraction + a subject… |
-| 2026-12-19 14:27:12 | [pyspirv](https://pypi.org/project/pyspirv/) | 0.0.1 |  | 5.2 MB | Python-syntax shader API: typed stubs for the PySpirv compiler, and a build bac… |
-| 2026-12-19 14:28:36 | [tree-sitter-sql-polyglot-dialect-oracle](https://pypi.org/project/tree-sitter-sql-polyglot-dialect-oracle/) | 0.0.1 |  | 1.2 kB | Name reservation. Internal component of tree-sitter-sql-polyglot; do not instal… |
-| 2026-12-19 14:29:08 | [tree-sitter-sql-polyglot-dialect-postgres](https://pypi.org/project/tree-sitter-sql-polyglot-dialect-postgres/) | 0.0.1 |  | 1.2 kB | Name reservation. Internal component of tree-sitter-sql-polyglot; do not instal… |
-| 2026-12-19 14:29:39 | [tree-sitter-sql-polyglot-dialect-redshift](https://pypi.org/project/tree-sitter-sql-polyglot-dialect-redshift/) | 0.0.1 |  | 1.2 kB | Name reservation. Internal component of tree-sitter-sql-polyglot; do not instal… |
-| 2026-12-19 14:29:42 | [edifact](https://pypi.org/project/edifact/) | 0.23.0 | hupe1980 | 5.9 MB | Parse, validate, acknowledge and build UN/EDIFACT interchanges: a strict ISO 97… |
-| 2026-12-19 14:30:11 | [tree-sitter-sql-polyglot-dialect-snowflake](https://pypi.org/project/tree-sitter-sql-polyglot-dialect-snowflake/) | 0.0.1 |  | 1.2 kB | Name reservation. Internal component of tree-sitter-sql-polyglot; do not instal… |
-| 2026-12-19 14:32:35 | [deploypia](https://pypi.org/project/deploypia/) | 0.0.2 |  | 15.9 kB | Deploypia Storage SDK for Python: upload, list, delete, move and build resized… |
-| 2026-12-19 14:34:45 | [pykd4](https://pypi.org/project/pykd4/) | 4.0.0 |  | 38.1 MB | Modern reimplementation of the pykd API (WinDbg Python API) |
-| 2026-12-19 14:35:27 | [source-robotics-descriptions](https://pypi.org/project/source-robotics-descriptions/) | 3.1.0 | Source Robotics | 52.7 MB | URDF and MuJoCo models of the Source Robotics PAR6 and PAROL6 arms, the MSG and… |
-| 2026-12-19 14:35:49 | [polars-talibs](https://pypi.org/project/polars-talibs/) | 2.0.1 |  | 399.9 kB | Technical indicators for Polars DataFrames. |
-| 2026-12-19 14:37:22 | [win-mcp-doctor](https://pypi.org/project/win-mcp-doctor/) | 0.1.0 | Peyman-Neliman | 70.7 kB | Read-only Windows diagnostics & SARIF linter for Model Context Protocol (MCP) c… |
-| 2026-12-19 14:38:22 | [ixylor-persona](https://pypi.org/project/ixylor-persona/) | 0.1.0 | Vikas Patel | 79.0 kB | Server SDK for real-time avatar personas (Anam, Tavus) with your own LLM and au… |
-| 2026-12-19 14:39:45 | [hawser-agents](https://pypi.org/project/hawser-agents/) | 0.1.0 | David Kulhánek | 3.5 MB | Run agents against OpenAI, Anthropic, Gemini or a local model and resume them a… |
-| 2026-12-19 14:41:32 | [dgeg-fuel-api](https://pypi.org/project/dgeg-fuel-api/) | 0.5.0 | Hugo Morão <132693995+hmorao9… | 214.8 kB | Python wrapper for the Portuguese DGEG fuel-price portal (precoscombustiveis.dg… |
-| 2026-12-19 14:41:52 | [africa-tts-server](https://pypi.org/project/africa-tts-server/) | 0.1.0 |  | 224.5 kB | Local browser dashboard, HTTP API and licensed ONNX runtime for Africa TTS |
-| 2026-12-19 14:43:19 | [roundtrip-check](https://pypi.org/project/roundtrip-check/) | 0.1.0 | Droppey | 73.2 kB | Audit silent serialization roundtrip corruption for pandas DataFrames. |
-| 2026-12-19 14:44:28 | [beligc](https://pypi.org/project/beligc/) | 0.0.1 | Jacky <jacky@gmail.com> | 14.8 MB | package |
-| 2026-12-19 14:46:21 | [refinekey](https://pypi.org/project/refinekey/) | 1.0.0 |  | 47.4 kB | Rewrite selected desktop text with OpenAI |
-| 2026-12-19 14:49:01 | [windive](https://pypi.org/project/windive/) | 1.0.0 | wang14721529-wq | 65.8 kB | Windows-first real-time computer-use agent with per-line streaming actions, loc… |
-| 2026-12-19 14:49:04 | [audiotrim](https://pypi.org/project/audiotrim/) | 1.0.0 | wang14721529-wq | 23.2 kB | Batch-trim head/tail silence (keeping inner rests) and normalise loudness to EB… |
-| 2026-12-19 14:49:18 | [filelink](https://pypi.org/project/filelink/) | 1.0.0 | wang14721529-wq | 63.3 kB | Cross-platform LAN file transfer with UDP peer discovery, resumable chunked TCP… |
-| 2026-12-19 14:51:59 | [empygrad](https://pypi.org/project/empygrad/) | 0.1.0 | Wouter Deleersnyder | 68.2 kB | Analytical resistivity Jacobians for 1D VTI electromagnetic media |
-| 2026-12-19 14:52:47 | [neurivo](https://pypi.org/project/neurivo/) | 0.0.1 | Dooblix <dooblix@proton.me> | 12.1 kB | Neurivo. Make AI more accessible. |
-| 2026-12-19 14:54:54 | [langchain-oliviadb](https://pypi.org/project/langchain-oliviadb/) | 0.6.0 |  | 21.5 kB | LangChain vector store and chat message history backed by OliviaDB |
-| 2026-12-19 14:56:23 | [opami-protect-litellm](https://pypi.org/project/opami-protect-litellm/) | 0.1.0 | Opami | 56.2 kB | Opami Protect for the LiteLLM gateway: replaces private data with labels before… |
-| 2026-12-19 14:57:17 | [rag-developer-kit](https://pypi.org/project/rag-developer-kit/) | 0.1.0 |  | 1.4 MB | Self-hosted RAG developer kit: answers from your documents with exact citations… |
-| 2026-12-19 14:57:56 | [bitferret](https://pypi.org/project/bitferret/) | 1.0.0 |  | 22.9 MB | Index torrent collections, search offline and download individual files |
-| 2026-12-19 15:01:50 | [pykd-mcp](https://pypi.org/project/pykd-mcp/) | 0.1.0 |  | 50.9 kB | Standalone MCP server on top of pykd4 (WinDbg Python API) |
-| 2026-12-19 15:01:51 | [smart-media-sorter](https://pypi.org/project/smart-media-sorter/) | 0.0.1 | Ejik Labs | 2.6 kB | Smart photo and media sorting utility using EXIF, deduplication, and ML/CV. |
-| 2026-12-19 15:02:59 | [tsegment](https://pypi.org/project/tsegment/) | 0.1.0 | Tenzin Delek | 29.6 kB | Open-source Tibetan word segmenter (tokenizer) for classical, modern and colloq… |
-| 2026-12-19 15:03:34 | [agenticfab](https://pypi.org/project/agenticfab/) | 0.1.0 | cuinixam | 6.1 kB | Run backlog items through agentic workflows: an item queue, agent states, and a… |
-| 2026-12-19 15:10:47 | [schemaloom](https://pypi.org/project/schemaloom/) | 0.1.0 | David del Cerro Domínguez <da… | 461.5 kB | Domain-agnostic synthetic dataset generator: structural generation (Faker + sta… |
-| 2026-12-19 15:10:58 | [yousecure-cli](https://pypi.org/project/yousecure-cli/) | 1.0.0 | "Host You Secure (Gabriel Kem… | 15.2 kB | Official Host You Secure Cloud CLI (VPS, Snapshots, Cloud Firewall, Managed DBa… |
-| 2026-12-19 15:12:12 | [mapdove](https://pypi.org/project/mapdove/) | 0.1.0 | MapDove <support@mapdove.com> | 31.2 kB | Official Python client for the MapDove API: places, modeled foot traffic, marke… |
-| 2026-12-19 15:12:15 | [langchain-mapdove](https://pypi.org/project/langchain-mapdove/) | 0.1.0 | MapDove <support@mapdove.com> | 22.6 kB | LangChain tools for MapDove: places, brands and markets with modeled foot traff… |
-| 2026-12-19 15:12:18 | [mapdove-openai-agents](https://pypi.org/project/mapdove-openai-agents/) | 0.1.0 | MapDove <support@mapdove.com> | 22.1 kB | MapDove tools for the OpenAI Agents SDK: function tools over the MapDove API, o… |
-| 2026-12-19 15:14:23 | [wallmap](https://pypi.org/project/wallmap/) | 0.1.0 | Rachit Asthana | 10.4 MB | A local-first wall of Images: one infinite canvas per file, with a CLI, an MCP… |
-| 2026-12-19 15:15:51 | [alibabacloud-qwenb2bchat20261218](https://pypi.org/project/alibabacloud-qwenb2bchat20261218/) | 1.0.0 | Alibaba Cloud SDK | 63.8 kB | Alibaba Cloud QwenB2BChat (20261218) SDK Library for Python |
-| 2026-12-19 15:16:50 | [devafk](https://pypi.org/project/devafk/) | 0.0.1 | Quest Curio LLC | 3.2 kB | DevAFK CLI — Keep shipping while you're AFK. Native iOS mission control for loc… |
-| 2026-12-19 15:18:26 | [dst-client](https://pypi.org/project/dst-client/) | 0.2.0 | Hugo Morão <132693995+hmorao9… | 73.3 kB | A typed Python wrapper for the Statistics Denmark (Danmarks Statistik) StatBank… |
-| 2026-12-19 15:18:29 | [cso-client](https://pypi.org/project/cso-client/) | 0.2.0 | Hugo Morão <132693995+hmorao9… | 81.8 kB | A typed Python wrapper for the Central Statistics Office (CSO) Ireland PxStat A… |
-| 2026-12-19 15:18:41 | [padrig](https://pypi.org/project/padrig/) | 0.1.0 | padrig contributors | 12.1 kB | Python API for the padrig deterministic virtual gamepad test lab |
-| 2026-12-19 15:20:22 | [oxox-lib](https://pypi.org/project/oxox-lib/) | 1.0.0 | Vladislav Korecký | 15.0 kB | The rules of OXOX as a pure Python library. |
+| 2026-12-19 15:21:07 | [agent-ident](https://pypi.org/project/agent-ident/) | 0.1.0 | bigyao25 | 78.7 kB | Identify AI coding agents, desktop clients, SDKs and HTTP libraries from reques… |
+| 2026-12-19 15:21:44 | [pubdep](https://pypi.org/project/pubdep/) | 0.1.0 | David Schryer <schryer@gmail.… | 20.7 kB | Items as the unit of dependency: each package's items.json (ids, tiers, uses),… |
+| 2026-12-19 15:22:15 | [agent-memo-cli](https://pypi.org/project/agent-memo-cli/) | 0.2.0 | Arshad Mohammad | 62.2 kB | Local, self-hosted session memory for AI coding agents (Codex and Claude Code).… |
+| 2026-12-19 15:22:17 | [noground](https://pypi.org/project/noground/) | 0.5.0 | Trevor Martin | 33.1 kB | Fast, low-cost computer use for any model: action lines instead of tool calls,… |
+| 2026-12-19 15:24:48 | [pyapoi](https://pypi.org/project/pyapoi/) | 0.2.1 |  | 53.6 MB | Python wrapper for Apache POI via JPype |
+| 2026-12-19 15:25:14 | [quartet-studio](https://pypi.org/project/quartet-studio/) | 0.1.0 | Víctor Granados | 23.7 kB | Optional typed helpers for Quartet Studio teaching compilers |
+| 2026-12-19 15:26:07 | [chewcw-ste-lint](https://pypi.org/project/chewcw-ste-lint/) | 0.1.0 | Chew Choon Wei | 17.4 kB | Deterministic STE linter for agent skills |
+| 2026-12-19 15:30:26 | [insee-client](https://pypi.org/project/insee-client/) | 0.2.0 | Hugo Morão <132693995+hmorao9… | 65.7 kB | A typed Python wrapper for INSEE's BDM macro-economic time series (SDMX web ser… |
+| 2026-12-19 15:31:50 | [pexplorer](https://pypi.org/project/pexplorer/) | 0.1.0 |  | 202.1 kB | Explore, plot and export MPyLab measurement data |
+| 2026-12-19 15:32:41 | [streetsight](https://pypi.org/project/streetsight/) | 0.3.0 | Edward Oughton | 94.4 kB | Find a street level image (Mapillary, then Google Street View) of a tall struct… |
+| 2026-12-19 15:32:51 | [ine-es-client](https://pypi.org/project/ine-es-client/) | 0.2.0 | Hugo Morão <132693995+hmorao9… | 71.5 kB | A typed Python client for the Statistics Spain (INE, Instituto Nacional de Esta… |
+| 2026-12-19 15:33:06 | [norgesbank-client](https://pypi.org/project/norgesbank-client/) | 0.2.0 | Hugo Morão <132693995+hmorao9… | 56.0 kB | A typed Python wrapper for Norges Bank's open data API (SDMX): exchange rates,… |
+| 2026-12-19 15:33:17 | [gus-bdl-client](https://pypi.org/project/gus-bdl-client/) | 0.2.0 | Hugo Morão <132693995+hmorao9… | 64.0 kB | A typed Python wrapper for the Statistics Poland (GUS) Local Data Bank (BDL) AP… |
+| 2026-12-19 15:33:32 | [shipvoice-plugins-openai](https://pypi.org/project/shipvoice-plugins-openai/) | 0.1.1 |  | 4.0 kB | OpenAI for speech to text, the words, the voice and realtime, through livekit-p… |
+| 2026-12-19 15:34:12 | [wlearn-gen](https://pypi.org/project/wlearn-gen/) | 0.1.0 | Anton Zemlyansky | 190.2 kB | Reproducible C11 dataset generators with known ground truth |
+| 2026-12-19 15:34:30 | [istat-client](https://pypi.org/project/istat-client/) | 0.2.0 | Hugo Morão <132693995+hmorao9… | 70.1 kB | Python wrapper for the Istat SDMX web service (IstatData, esploradati.istat.it)… |
+| 2026-12-19 15:34:49 | [bundesbank-client](https://pypi.org/project/bundesbank-client/) | 0.2.0 | Hugo Morão <132693995+hmorao9… | 70.3 kB | Python wrapper for the Deutsche Bundesbank time-series database (SDMX web servi… |
+| 2026-12-19 15:36:13 | [mcp-server-scanner](https://pypi.org/project/mcp-server-scanner/) | 0.1.0 | azidovex | 218.0 kB | Security scanner, fuzzer, and CI test runner for MCP servers. |
+| 2026-12-19 15:36:32 | [cdcx](https://pypi.org/project/cdcx/) | 202612.19.0 |  | 18.7 MB | Bounded change data capture reader for databases, yielding Arrow record batches |
+| 2026-12-19 15:38:04 | [team-git](https://pypi.org/project/team-git/) | 1.4.0 |  | 1.1 MB | Git-backed asynchronous team AI conversation & document relay for Claude Code,… |
+| 2026-12-19 15:39:08 | [desy-pidptools](https://pypi.org/project/desy-pidptools/) | 10.5.3 | Jan Kotanski | 95.1 kB | PETRA III Debian Package Tools |
+| 2026-12-19 15:40:05 | [optio-omp](https://pypi.org/project/optio-omp/) | 0.1.0 | Kristof Csillag <kristof.csil… | 309.9 kB | Run OMP (Oh My Pi) through a gateway as an optio conversation task; local subpr… |
+| 2026-12-19 15:40:23 | [listmanager-pyside6](https://pypi.org/project/listmanager-pyside6/) | 0.1.0 |  | 10.5 kB | PySide6 dialog for managing a list of entries with enable/disable, filter, edit… |
+| 2026-12-19 15:41:00 | [image-metadata-editor-py](https://pypi.org/project/image-metadata-editor-py/) | 2.3.2 |  | 3.3 MB | Python bindings for ime (Image Metadata Editor): read, write, and wipe PNG/JPEG… |
+| 2026-12-19 15:42:25 | [animatrix-pyslicer](https://pypi.org/project/animatrix-pyslicer/) | 1.0.1 | Animatrix | 9.6 kB | An educational Python library for matrix, tensor and 3D voxel visualization. |
+| 2026-12-19 15:49:24 | [khunt](https://pypi.org/project/khunt/) | 0.1.0 | Selim Keskin | 667.3 kB | LLM-free code intelligence for Python: 26 deterministic analyzers, BM25 search,… |
+| 2026-12-19 15:49:52 | [survq](https://pypi.org/project/survq/) | 0.1.0 | SurvQ <hello@survq.com> | 22.3 kB | Zero-shot probabilistic forecasting for loss development, run-off, and cohort t… |
+| 2026-12-19 15:52:29 | [knowloop](https://pypi.org/project/knowloop/) | 0.2.0 | Valexander7 | 50.7 kB | Local Markdown memory for AI agents. Spot repeated corrections and review rules. |
+| 2026-12-19 15:53:27 | [eurobase](https://pypi.org/project/eurobase/) | 0.1.0 | Eurobase | 53.9 kB | Eurobase sandboxes for Python: isolated Linux VMs in the EU for coding agents. |
+| 2026-12-19 15:53:30 | [langchain-eurobase](https://pypi.org/project/langchain-eurobase/) | 0.1.0 | Eurobase | 19.5 kB | Eurobase sandbox integration for Deep Agents: run your agent's tools in an EU L… |
+| 2026-12-19 15:55:32 | [capo-coda-access](https://pypi.org/project/capo-coda-access/) | 0.1.0 |  | 130.3 kB | Typed, async Python SDK for AWS Coda Access. |
+| 2026-12-19 15:55:36 | [blitzcoder-ai](https://pypi.org/project/blitzcoder-ai/) | 1.0.808 | BlitzCoder Team | 89.7 kB | AI-powered development assistant for code generation, refactoring, and project… |
+| 2026-12-19 15:58:23 | [feidee-cli](https://pypi.org/project/feidee-cli/) | 0.1.0 |  | 145.5 kB | 随手记 (sui.com / Feidee) 非官方命令行工具，面向 AI Agent 设计：JSON 输出、名称解析、可预演写操作 |
+| 2026-12-19 15:58:33 | [dotsmith](https://pypi.org/project/dotsmith/) | 0.1.0 |  | 238.1 kB | One command for your machine: packages, apps, dotfiles and settings, from your… |
+| 2026-12-19 15:59:32 | [capo-coda](https://pypi.org/project/capo-coda/) | 0.1.0 |  | 394.8 kB | Typed, async Python SDK for AWS Coda. |
+| 2026-12-19 15:59:41 | [tonefold](https://pypi.org/project/tonefold/) | 0.1.0 |  | 29.5 MB | The listening engine for voice AI agents: measures how a call sounded (pauses,… |
+| 2026-12-19 16:00:49 | [pixelrouter-qwen](https://pypi.org/project/pixelrouter-qwen/) | 0.1.1 | BLOVE INC | 6.7 kB | Pixel Router image generation for qwen |
+| 2026-12-19 16:00:51 | [pixelrouter-pipecat](https://pypi.org/project/pixelrouter-pipecat/) | 0.1.0 | BLOVE INC | 6.7 kB | Pixel Router image generation for pipecat |
+| 2026-12-19 16:12:24 | [onespec](https://pypi.org/project/onespec/) | 0.9.0 |  | 277.2 kB | Build and install OneSpec skills, run OneSpec workflows, and collect local tele… |
+| 2026-12-19 16:13:29 | [binoryx](https://pypi.org/project/binoryx/) | 1.0.0 | Ahmed Al-Harrani (أحمد الحران… | 4.1 MB | BINORYX — binary to C decompiler (Python bindings) |
+| 2026-12-19 16:14:39 | [gtem-emission](https://pypi.org/project/gtem-emission/) | 0.1.0 | Hans Georg Krauthäuser <hgk@i… | 1.6 MB | GTEM emission measurement application using MPyLab |
+| 2026-12-19 16:17:20 | [pycftc-client](https://pypi.org/project/pycftc-client/) | 0.2.0 | Hugo Morão <132693995+hmorao9… | 81.1 kB | Python wrapper for the CFTC Commitments of Traders reports: weekly futures posi… |
