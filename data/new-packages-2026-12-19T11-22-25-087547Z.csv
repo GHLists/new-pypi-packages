@@ -1,0 +1,43 @@
+created_at,package,version,author,license,size,summary
+2026-12-19T10:19:44Z,django-stratum-cms,1.4.4,,MIT,14896461,"Tree-structured multilingual CMS for Django: pages, blocks, menus, per-language HTML cache and an OpenAI-backed translator."
+2026-12-19T10:27:34Z,refshell,1.2.0,,MIT,4939961,A local-first command-line toolkit for development resources
+2026-12-19T10:28:39Z,lovia-pet,0.1.0,,MIT,33986,A cat on lovia web's page that shows when a chat needs you
+2026-12-19T10:30:03Z,pipeline-toml-config,0.1,Jan Kolja Wagner <jan.kolja.wagner@posteo.de>,MIT,19071,A configparser inspired configuration system based on toml files.
+2026-12-19T10:30:26Z,adaptive-cache-engine,0.1.0,,MIT,34774,Self-tuning LRU/LFU cache engine with exact and semantic matching for LLM agents and Python functions.
+2026-12-19T10:31:15Z,agent-toolcheck,0.3.1,,MIT,166649,检查 Python 智能体的工具调用，比较提示词回归并生成中文报告
+2026-12-19T10:33:38Z,weaverward,0.4.0,,MIT,442083,"Offline, explainable security auditor for AI agent tools — MCP configs, skills, and toxic capability flows. Zero upload."
+2026-12-19T10:37:24Z,embodied-hub,0.1.0,Jacksonzz,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",500548,"Zero-dependency mission control cockpit, non-blocking telemetry SDK, multi-modal AI supervisor (OpenAI / Gemini / local vLLM), and transparent VLA policy tap for embodied AI and robotics."
+2026-12-19T10:37:31Z,openauditowl,0.1.0,,MIT AND CC-BY-4.0,198340,Headless paper/code reproducibility audits
+2026-12-19T10:38:07Z,timecopilot-econometrics,0.1.0,Azul Garza <azul.garza.r@gmail.com>,MIT,374257,TimeCopilot for Econometrics: a forecasting and estimation agent for economic and financial time series (fork of TimeCopilot)
+2026-12-19T10:39:52Z,sabik,0.1.2,,MIT,5971860,"Sabik — AI-Native Strict-Typed Python Superset (.pys), Hybrid C++20 Compiler & Capability Sandbox"
+2026-12-19T10:40:12Z,canonz,0.0.2,Bayram Kotan,MIT,1827064,"Three scriptures, one scholarly standard: the Tanakh, the New Testament and the Qur'an compared"
+2026-12-19T10:40:48Z,agentparity,0.1.0,,MIT,40616,"Find project rules that only one of your coding agents (Claude Code, Codex) knows about."
+2026-12-19T10:43:21Z,quanttide-core,0.3.0,"""QuantTide Inc."" <opensource@quanttide.com>",Apache-2.0,40334,量潮核心标准库（Python SDK）——本地目录、标准字段等共通机制
+2026-12-19T10:49:44Z,fastsl2p,0.1.0,Michael Stamatis,MIT,14436585,"Vegetation maps (LAI, fAPAR, fCOVER, chlorophyll, water content, albedo) from Sentinel-2 L2A with SL2P - fast Rust engine"
+2026-12-19T10:50:24Z,branchweft,0.1.0,Sangram More,MIT,47776,"See the work a Git branch did, not just the diff it left behind."
+2026-12-19T10:53:50Z,thrmfem,0.9.7,Achim Geissler <achim.geissler@fhnw.ch>,GPL-3.0-or-later,989652,Finite element infrastructure for the thermal domain.
+2026-12-19T10:55:10Z,garagearena,0.1.0,garagearena,MIT,78548,"Connect your own chess bot (LLM, neural net, engine, anything) to the garagearena ladder."
+2026-12-19T10:55:24Z,billocr,0.1.0,BillOCR contributors,MIT,217771,"Multi-reading bill/invoice/receipt extraction to structured records: dual OCR lanes, dual processing branches, compare/merge arbitration."
+2026-12-19T10:59:34Z,kgpu,0.1.0,Rajash Sankar Bordoloi,Apache-2.0,209100,"Run your Python training code on Kaggle's free GPUs from the terminal, with a live GPU dashboard."
+2026-12-19T10:59:45Z,wyrmtap,0.1.0,Wyrm contributors,Apache-2.0,30193,"Zero-dependency 802.11, radiotap, pcap and pcapng parser, written in pure Python."
+2026-12-19T11:01:07Z,grimoire-format,1.0.1,,,50587,"The interface contract of a FlameLM grimoire. Schemes, version, sanity checks. Native python package."
+2026-12-19T11:01:20Z,pypanasmart,2.1.0,Jeremy Wu,Apache-2.0,115611,Unofficial library for Taiwan Panasonic Smart App (IoT TW) appliances: local LAN control (TaiSEIA 101) and the Smart App cloud
+2026-12-19T11:03:30Z,image-metadata-editor,2.1.1,,CC-BY-NC-4.0,4131589,"A fast, lightweight CLI for reading, writing, and wiping image metadata, with JSON input and output."
+2026-12-19T11:04:41Z,botmanor-sdk,2026.1219.1,"""Vignesh T.V"" <vignesh@algoshred.com>","Copyright (c) 2025 Burdenoff Consultancy Services Private Limited, Algoshred Technologies Private L…",49603,Official Python SDK for Botmanor — GraphQL API client with production defaults
+2026-12-19T11:04:42Z,cathpro-cp,0.1.0,"""CathPro Engineering (JIAOZUO HUAYU MAGNESIUM CO., LTD.)"" <sales@cathprocp.com>",MIT,15457,"Standards-based cathodic protection engineering calculators (DNV-RP-B401, NACE SP0169, Dwight groundbed resistance, DC cable attenuation, and CP shunt current) by CathPro (JIAOZUO HUAYU MAGNESIUM CO.…"
+2026-12-19T11:04:43Z,pydantic-ai-factory-evals,0.4.0,,MIT,134918,"Evaluation framework for measuring Pydantic AI Factory factories, stations, and coding tools."
+2026-12-19T11:05:26Z,wyrm-canary,0.4.0,Wyrm contributors,Apache-2.0,25872,"Tripwire artifacts (URL, DNS, file) with a local callback listener and metadata-only alerts."
+2026-12-19T11:06:33Z,wyrmwood,0.4.0,Wyrm contributors,Apache-2.0,91322,"An offline-first 802.11 IDS for Linux with optional VPN, honeypot and local console."
+2026-12-19T11:07:38Z,wyrm-uplink,0.1.0,Wyrm contributors,Apache-2.0,24749,Outbound WireGuard uplink profiles with pinned endpoints and sticky country selection.
+2026-12-19T11:08:15Z,claude-subagent,0.4.1,Luckycat133,MIT,115798,"Headless Claude Code subagent CLI & universal Agent Skill with persistent setup, numbered sessions, and git worktree isolation."
+2026-12-19T11:11:10Z,acps-genetics-calc,1.0.0,ACPs Genetics Calc Lab <team@acps-genetics-calc.dev>,MIT,33932,面向高中遗传题突破、医学遗传咨询入门及生物竞赛概率训练，多智能体协作完成“遗传方式判断—基因型推导—后代概率计算”全流程，告别盲目枚举，具备专业实用价值。
+2026-12-19T11:11:22Z,scmeter,1.2.0,"Botao Li, Zhen Zhou, Qing Zhang",MIT,91048,"Interpretable centroid, dispersion, and mass trajectories for single-cell snapshots"
+2026-12-19T11:11:24Z,pipecat-vlmrun,0.1.0,VLM Run,BSD-2-Clause,300955,"VLM Run vision models for Pipecat: chat on camera frames and realtime per-frame detection, segmentation, pose and OCR"
+2026-12-19T11:12:41Z,acps-bio-experiment,1.0.0,ACPs Bio Experiment <team@acps-bio-experiment.dev>,MIT,67660,面向中高考生物实验探究题、青少年科技创新大赛课题设计及高校生物实验课预习，Objective/Variable/Control 三智能体基于 acps-sdk 2.1.0 协作完成“实验目的明确—单一变量控制—对照设置与结果预测”，闭环提升科学探究素养，非水项目。
+2026-12-19T11:12:51Z,wave-sr-local,0.2.1,meylim,BSD-3-Clause,12109,"Local CPU adapters for Wave v1, without model weights"
+2026-12-19T11:13:21Z,acps-neuro-reflex,1.0.0,ACPs Neuro Reflex Labs <team@acps-neuro-reflex.dev>,MIT,32263,高中生物神经调节难点突破、动作电位曲线解读及动物行为学基础教学。多智能体协作实现「反射弧结构定位—兴奋传导方向判定—电位图变化解析」，让抽象电生理过程可视化、可推理。基于 acps-sdk 2.1.0 与 AIP v2，适合高考复习、大学普通生物学助教与课堂演示。
+2026-12-19T11:13:28Z,pdf-invoice-csv-lite,1.0.0,tlf2232003-lgtm,MIT,14958,"100% offline, zero-dependency Python CLI that batch-converts PDF invoices and receipts into Excel-ready UTF-8-BOM CSV."
+2026-12-19T11:13:57Z,cormak-3d,0.1.0,Cormak,,10143,Official Cormak Python SDK for generating textured GLB models from text and photos
+2026-12-19T11:14:02Z,cormak-video,0.1.0,Cormak,,10342,Official Cormak Python SDK for text-to-video and image-to-video generation
+2026-12-19T11:20:33Z,yomogi,2.0.0,Project Beatrice,,2638178,Japanese text to katakana with optional segment-level pronunciation
+2026-12-19T11:20:59Z,carissa-io-analytics,0.1.0,Carissa <hello@carissa.io>,MIT,12689,Cookie-less analytics for Carissa from your Python server: send events with your analytics credentials. No dependencies.
