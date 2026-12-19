@@ -8,48 +8,36 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 02:21 UTC
+## Latest list — 2026-12-19 03:19 UTC
 
-New packages created between 2026-12-19 01:18 UTC and 2026-12-19 02:21 UTC.
+New packages created between 2026-12-19 02:21 UTC and 2026-12-19 03:19 UTC.
 
-[Full CSV](data/new-packages-2026-12-19T02-21-41-589666Z.csv)
+[Full CSV](data/new-packages-2026-12-19T03-19-35-299156Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-12-19 01:17:39 | [camara-deputados](https://pypi.org/project/camara-deputados/) | 1.1.1 | olegantonov | 25.3 kB | Cliente assíncrono para a API de Dados Abertos da Câmara dos Deputados |
-| 2026-12-19 01:17:41 | [senado-federal](https://pypi.org/project/senado-federal/) | 1.1.0 | olegantonov | 31.2 kB | Cliente assíncrono para a API de Dados Abertos do Senado Federal |
-| 2026-12-19 01:18:58 | [congresso-mcp](https://pypi.org/project/congresso-mcp/) | 0.1.0 | olegantonov | 115.2 kB | Servidor MCP com dados abertos da Câmara dos Deputados e do Senado Federal |
-| 2026-12-19 01:20:13 | [bolu-engine](https://pypi.org/project/bolu-engine/) | 0.0.1 | Cognitus Lab | 75.4 MB | Bolu Engine v0.0.1 — Commercial 2D & 3D Game Creation and Cinematic AI Studio b… |
-| 2026-12-19 01:22:36 | [attoya](https://pypi.org/project/attoya/) | 0.1.0 | Trav Schan | 2.2 kB | Attoya Library |
-| 2026-12-19 01:23:30 | [pdfreq](https://pypi.org/project/pdfreq/) | 0.1.0 | Slop-Kingdom | 433.4 kB | PDFs in, countable data out: token streams, count matrices, layout, sections an… |
-| 2026-12-19 01:30:03 | [tala-api-client](https://pypi.org/project/tala-api-client/) | 0.0.0 | "Carlos G. Sarmiento" <carlos… | 2.4 kB | Name reserved for the Python client of Tala. See https://github.com/carlos-sarm… |
-| 2026-12-19 01:30:24 | [machine-techniques](https://pypi.org/project/machine-techniques/) | 0.1.0 | ellainng | 22.7 kB | Controlled English for typed computational techniques |
-| 2026-12-19 01:30:58 | [blackplane](https://pypi.org/project/blackplane/) | 0.3.0 | Blackplane <hello@blackplane.… | 123.3 kB | Record the steps your AI agent reports, replay them, and check whether the reco… |
-| 2026-12-19 01:36:14 | [wirecall](https://pypi.org/project/wirecall/) | 0.1.1 | Juan Domingo Martín | 514.1 kB | Typed, declarative HTTP clients |
-| 2026-12-19 01:37:00 | [plotweaver](https://pypi.org/project/plotweaver/) | 0.1.1 | PlotWeaver | 55.3 kB | The official Python library for the PlotWeaver API: speech AI for African langu… |
-| 2026-12-19 01:41:01 | [aura-rank](https://pypi.org/project/aura-rank/) | 0.2.1 | JAK Labs | 90.0 kB | A developer rank that never sees your code. Scores your repositories offline. |
-| 2026-12-19 01:42:32 | [selenium-local-api](https://pypi.org/project/selenium-local-api/) | 0.3.0 | renatormc | 1.4 MB | Controls Google Chrome through a JSON HTTP API on localhost that mirrors Seleni… |
-| 2026-12-19 01:45:53 | [attoya-api](https://pypi.org/project/attoya-api/) | 0.1.0 | Trav Schan | 2.3 kB | Attoya API |
-| 2026-12-19 01:47:09 | [nullfield](https://pypi.org/project/nullfield/) | 0.1.1 |  | 113.1 kB | A research notebook for coding agents doing quantitative research: pre-register… |
-| 2026-12-19 01:47:33 | [attoya-docs](https://pypi.org/project/attoya-docs/) | 0.1.0 | Trav Schan | 2.3 kB | Attoya Docs |
-| 2026-12-19 01:49:13 | [marim-cli](https://pypi.org/project/marim-cli/) | 0.32.0 | Mateus Coutinho Marim <mateus… | 931.6 kB | The marim command: the Textual TUI, headless mode and the `marim serve` daemon… |
-| 2026-12-19 01:49:15 | [marim-harness-slim](https://pypi.org/project/marim-harness-slim/) | 0.32.0 | Mateus Coutinho Marim <mateus… | 1.7 MB | The marim-harness core: an embeddable coding-agent harness on Pydantic AI, with… |
-| 2026-12-19 01:51:15 | [tabgecko](https://pypi.org/project/tabgecko/) | 0.7.27 | TabGecko | 61.3 kB | Official zero-dependency Python client for the TabGecko Anti-Detect Browser Loc… |
-| 2026-12-19 01:54:58 | [braket-ledger](https://pypi.org/project/braket-ledger/) | 0.1.2 | Brian Sheppard | 38.0 kB | Keep the receipts for paid, queued quantum tasks on AWS Braket: cost guard, sub… |
-| 2026-12-19 01:57:44 | [slimagent-py](https://pypi.org/project/slimagent-py/) | 0.1.0 |  | 32.0 kB | Cut LLM sub-agent token bills ~40% with zero dependencies: compact LLM-native i… |
-| 2026-12-19 01:58:13 | [calculator-pkg-ex-cat-6848](https://pypi.org/project/calculator-pkg-ex-cat-6848/) | 0.1.0 |  | 3.2 kB | Add your description here |
-| 2026-12-19 02:02:38 | [quollara](https://pypi.org/project/quollara/) | 0.1.0 | Kevin Yang | 760.5 kB | A Python library that gives your team and AI agents the evidence for every step… |
-| 2026-12-19 02:02:59 | [octonion-nbody](https://pypi.org/project/octonion-nbody/) | 0.2.2 | Maher Ben Abdessalem | 85.2 kB | Octonionic non-associative N-body gravity engine with composable system buildin… |
-| 2026-12-19 02:03:14 | [merchporter](https://pypi.org/project/merchporter/) | 1.0.0 | MerchPorter | 20.3 kB | Official MerchPorter SDK for AI agents to source custom merchandise, find print… |
-| 2026-12-19 02:05:53 | [plyline](https://pypi.org/project/plyline/) | 0.6.0rc1 | CodingMan | 93.5 kB | Several AI agents, one integration branch, one merge at a time, with nothing bu… |
-| 2026-12-19 02:06:16 | [seinari-for-sqlparse](https://pypi.org/project/seinari-for-sqlparse/) | 0.6.1 | Seinari | 32.4 MB | Seinari for sqlparse: drop-in sqlparse with faster native code. pip install sei… |
-| 2026-12-19 02:08:07 | [fontpkg-saira-extra-condensed](https://pypi.org/project/fontpkg-saira-extra-condensed/) | 0.72 |  | 416.5 kB | Saira Extra Condensed font family, packaged for Python by fontpkg |
-| 2026-12-19 02:08:09 | [fontpkg-cousine](https://pypi.org/project/fontpkg-cousine/) | 1.241 |  | 682.9 kB | Cousine font family, packaged for Python by fontpkg |
-| 2026-12-19 02:08:10 | [fontpkg-vidaloka](https://pypi.org/project/fontpkg-vidaloka/) | 1.11 |  | 73.6 kB | Vidaloka font family, packaged for Python by fontpkg |
-| 2026-12-19 02:08:12 | [fontpkg-hind-vadodara](https://pypi.org/project/fontpkg-hind-vadodara/) | 1.1 |  | 547.4 kB | Hind Vadodara font family, packaged for Python by fontpkg |
-| 2026-12-19 02:08:19 | [regimeapi](https://pypi.org/project/regimeapi/) | 0.2.0 | RegimeAPI <hello@regimeapi.co… | 22.5 kB | Zero-dependency Python SDK and MCP server for the RegimeAPI market regime, Net… |
-| 2026-12-19 02:09:12 | [seinari-for-jsonschema](https://pypi.org/project/seinari-for-jsonschema/) | 4.26.0 | Seinari | 33.7 MB | Seinari for jsonschema: drop-in jsonschema with faster native code. pip install… |
-| 2026-12-19 02:14:38 | [seinari-for-open-source-risk-engine](https://pypi.org/project/seinari-for-open-source-risk-engine/) | 1.8.18.0 | Seinari | 71.3 MB | Seinari for Open Source Risk Engine: drop-in open-source-risk-engine with faste… |
-| 2026-12-19 02:14:42 | [seinari-for-open-source-risk-engine-cuda](https://pypi.org/project/seinari-for-open-source-risk-engine-cuda/) | 1.8.18.0 | Seinari | 84.5 MB | Seinari for Open Source Risk Engine (NVIDIA CUDA build): drop-in open-source-ri… |
-| 2026-12-19 02:18:59 | [sleek-ptx](https://pypi.org/project/sleek-ptx/) | 0.1.0 |  | 29.8 kB | PTX checks for GPU kernels: fence and barrier order, and a structural fingerpri… |
-| 2026-12-19 02:19:18 | [ologan-sleek](https://pypi.org/project/ologan-sleek/) | 0.1.0 |  | 8.3 MB | Verified GPU kernels for NVIDIA Blackwell (SM100/SM103/SM120): a typed kernel g… |
+| 2026-12-19 02:22:45 | [machdesign](https://pypi.org/project/machdesign/) | 1.0.0 | Brakohiapa Amoako Kofi | 190.8 kB | Machine design calculations in Python: stress, failure, fatigue, fracture and m… |
+| 2026-12-19 02:28:41 | [hexplain](https://pypi.org/project/hexplain/) | 0.1.0 | Zainal Nuzuli | 18.9 kB | Explain hexadecimal strings in plain language: valid or not and why, decoded UT… |
+| 2026-12-19 02:31:25 | [databroom-gui](https://pypi.org/project/databroom-gui/) | 0.3.0 | Oliver Lozano <onlozanoo@gmai… | 1.6 MB | Local, modular workspace to explore, clean and transform data with Databroom |
+| 2026-12-19 02:32:36 | [aich-fea](https://pypi.org/project/aich-fea/) | 0.3.0 |  | 2.7 MB |  |
+| 2026-12-19 02:34:02 | [pykkr](https://pypi.org/project/pykkr/) | 1.3.0 | Mohammed | 5.5 MB | Multiple scattering photoelectron diffraction from scratch (CPU and GPU). |
+| 2026-12-19 02:36:49 | [proxycli](https://pypi.org/project/proxycli/) | 0.2.0 | proxycli contributors | 624.5 kB | Lightweight MITM HTTP/WebSocket proxy and debugging CLI with mitmproxy backend |
+| 2026-12-19 02:38:03 | [opc-studio](https://pypi.org/project/opc-studio/) | 0.1.0 | opc-studio contributors | 1.1 MB | Open-source OPC UA server and client in one tool, operated from the browser. |
+| 2026-12-19 02:41:52 | [linkhash-provo-sdk-check](https://pypi.org/project/linkhash-provo-sdk-check/) | 0.1.0 | LinkHash Authors | 86.3 kB | Checks whether newer payment SDK versions still work with Provo (linkhash-provo) |
+| 2026-12-19 02:42:37 | [steadfast-gearbox](https://pypi.org/project/steadfast-gearbox/) | 0.2.0 |  | 75.6 kB | Python client and pydantic-ai model adapter for Gearbox. |
+| 2026-12-19 02:45:28 | [aich-codecheck](https://pypi.org/project/aich-codecheck/) | 0.1.0 |  | 1.5 MB | Eurocode structural member design checks with clause references |
+| 2026-12-19 02:45:32 | [jro-mcp-demo](https://pypi.org/project/jro-mcp-demo/) | 0.1.0 | wgdream | 2.6 kB | Add your description here |
+| 2026-12-19 02:47:04 | [pytrain-mcp](https://pypi.org/project/pytrain-mcp/) | 0.9.0 | Dave Swindell | 482.7 kB | Model Context Protocol server for the PyTrain model railroad control system |
+| 2026-12-19 02:48:39 | [vrp-chrome-linux-1](https://pypi.org/project/vrp-chrome-linux-1/) | 2026.12.19.818 |  | 86.8 MB | Chromium for Linux x64, part 1 of 2 (data only), for videoreelprompt.com setups |
+| 2026-12-19 02:48:47 | [vrp-chrome-linux-2](https://pypi.org/project/vrp-chrome-linux-2/) | 2026.12.19.818 |  | 86.8 MB | Chromium for Linux x64, part 2 of 2 (data only), for videoreelprompt.com setups |
+| 2026-12-19 02:48:53 | [vrp-ffmpeg-linux](https://pypi.org/project/vrp-ffmpeg-linux/) | 2026.12.19.818 |  | 41.9 MB | FFmpeg static build for Linux x64 (data only), for videoreelprompt.com setups |
+| 2026-12-19 02:48:58 | [vrp-node-linux](https://pypi.org/project/vrp-node-linux/) | 2026.12.19.818 |  | 31.2 MB | Node.js for Linux x64 (data only), for videoreelprompt.com setups |
+| 2026-12-19 02:50:31 | [ontoslice](https://pypi.org/project/ontoslice/) | 0.2.0 | moghbaie | 168.7 kB | Read free text and return the parts of standard ontologies (OBO Foundry and oth… |
+| 2026-12-19 02:51:55 | [markdown-ld](https://pypi.org/project/markdown-ld/) | 0.1.0a1 | Puyu Wang | 341.9 kB | Explicit linked-data references and controlled statements in Markdown |
+| 2026-12-19 02:59:02 | [emailauthn](https://pypi.org/project/emailauthn/) | 0.1.0 | Hypoxia, LLC | 217.6 kB | Python SDK for EmailAuthn: email codes and links, passwords, passkeys, social s… |
+| 2026-12-19 03:01:40 | [airflow-provider-proxmint](https://pypi.org/project/airflow-provider-proxmint/) | 0.1.0 | Proxmint <support@proxmint.co… | 17.5 kB | Apache Airflow provider for Proxmint: run DAG requests through residential, dat… |
+| 2026-12-19 03:05:09 | [relia-robotics](https://pypi.org/project/relia-robotics/) | 0.1.0 | Shubham Gajera | 507.3 kB | Honest reliability reports for robot policies: success rates with confidence in… |
+| 2026-12-19 03:05:24 | [side-a](https://pypi.org/project/side-a/) | 1.2.0 | k-med | 32.1 kB | Play complete albums in your terminal with local artwork and audio-reactive vis… |
+| 2026-12-19 03:12:50 | [neon-astra-dev-team](https://pypi.org/project/neon-astra-dev-team/) | 5.1.0rc1 | neon-astra-dev-team maintaine… | 464.1 kB | POSIX Git worktree workflow orchestrator with SQLite WAL checkpoints, cryptogra… |
+| 2026-12-19 03:13:22 | [nnlite-loop](https://pypi.org/project/nnlite-loop/) | 0.6.0 |  | 23.4 kB | Small PyTorch character models with adaptive loops and optional sparse experts |
+| 2026-12-19 03:15:39 | [ollama-scan](https://pypi.org/project/ollama-scan/) | 0.1.0 | Lateef Minns | 20.4 kB | Security scanner for self-hosted LLM infrastructure |

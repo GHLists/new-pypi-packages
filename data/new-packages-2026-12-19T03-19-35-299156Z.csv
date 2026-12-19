@@ -1,0 +1,26 @@
+created_at,package,version,author,license,size,summary
+2026-12-19T02:22:45Z,machdesign,1.0.0,Brakohiapa Amoako Kofi,MIT,190834,"Machine design calculations in Python: stress, failure, fatigue, fracture and machine elements."
+2026-12-19T02:28:41Z,hexplain,0.1.0,Zainal Nuzuli,MIT,18899,"Explain hexadecimal strings in plain language: valid or not and why, decoded UTF-8 text, magic-byte file type, CSS color, MAC address, integer values, and fixes for common mistakes. English/Indonesia…"
+2026-12-19T02:31:25Z,databroom-gui,0.3.0,Oliver Lozano <onlozanoo@gmail.com>,MIT,1582337,"Local, modular workspace to explore, clean and transform data with Databroom"
+2026-12-19T02:32:36Z,aich-fea,0.3.0,,MIT OR Apache-2.0,2650594,
+2026-12-19T02:34:02Z,pykkr,1.3.0,Mohammed,MIT,5526783,Multiple scattering photoelectron diffraction from scratch (CPU and GPU).
+2026-12-19T02:36:49Z,proxycli,0.2.0,proxycli contributors,,624496,Lightweight MITM HTTP/WebSocket proxy and debugging CLI with mitmproxy backend
+2026-12-19T02:38:03Z,opc-studio,0.1.0,opc-studio contributors,MIT,1132302,"Open-source OPC UA server and client in one tool, operated from the browser."
+2026-12-19T02:41:52Z,linkhash-provo-sdk-check,0.1.0,LinkHash Authors,MIT,86289,Checks whether newer payment SDK versions still work with Provo (linkhash-provo)
+2026-12-19T02:42:37Z,steadfast-gearbox,0.2.0,,Apache-2.0,75600,Python client and pydantic-ai model adapter for Gearbox.
+2026-12-19T02:45:28Z,aich-codecheck,0.1.0,,MIT OR Apache-2.0,1535253,Eurocode structural member design checks with clause references
+2026-12-19T02:45:32Z,jro-mcp-demo,0.1.0,wgdream,,2633,Add your description here
+2026-12-19T02:47:04Z,pytrain-mcp,0.9.0,Dave Swindell,LGPL-3.0-only,482670,Model Context Protocol server for the PyTrain model railroad control system
+2026-12-19T02:48:39Z,vrp-chrome-linux-1,2026.12.19.818,,see the original project of the file,86839026,"Chromium for Linux x64, part 1 of 2 (data only), for videoreelprompt.com setups"
+2026-12-19T02:48:47Z,vrp-chrome-linux-2,2026.12.19.818,,see the original project of the file,86839029,"Chromium for Linux x64, part 2 of 2 (data only), for videoreelprompt.com setups"
+2026-12-19T02:48:53Z,vrp-ffmpeg-linux,2026.12.19.818,,see the original project of the file,41889499,"FFmpeg static build for Linux x64 (data only), for videoreelprompt.com setups"
+2026-12-19T02:48:58Z,vrp-node-linux,2026.12.19.818,,see the original project of the file,31189625,"Node.js for Linux x64 (data only), for videoreelprompt.com setups"
+2026-12-19T02:50:31Z,ontoslice,0.2.0,moghbaie,Apache-2.0,168714,Read free text and return the parts of standard ontologies (OBO Foundry and others) that the text uses.
+2026-12-19T02:51:55Z,markdown-ld,0.1.0a1,Puyu Wang,GPL-3.0-or-later,341925,Explicit linked-data references and controlled statements in Markdown
+2026-12-19T02:59:02Z,emailauthn,0.1.0,"Hypoxia, LLC",Apache-2.0,217575,"Python SDK for EmailAuthn: email codes and links, passwords, passkeys, social sign-in, authenticator apps, users, sessions, and groups."
+2026-12-19T03:01:40Z,airflow-provider-proxmint,0.1.0,Proxmint <support@proxmint.com>,MIT,17500,"Apache Airflow provider for Proxmint: run DAG requests through residential, datacenter and mobile proxies, with country and city targeting and one exit IP per DAG run."
+2026-12-19T03:05:09Z,relia-robotics,0.1.0,Shubham Gajera,MIT,507311,"Honest reliability reports for robot policies: success rates with confidence intervals, trials needed, and a failure taxonomy."
+2026-12-19T03:05:24Z,side-a,1.2.0,k-med,MIT,32097,Play complete albums in your terminal with local artwork and audio-reactive visualizers
+2026-12-19T03:12:50Z,neon-astra-dev-team,5.1.0rc1,neon-astra-dev-team maintainers,MIT,464053,"POSIX Git worktree workflow orchestrator with SQLite WAL checkpoints, cryptographic audit chains, and structured AI review gates"
+2026-12-19T03:13:22Z,nnlite-loop,0.6.0,,,23362,Small PyTorch character models with adaptive loops and optional sparse experts
+2026-12-19T03:15:39Z,ollama-scan,0.1.0,Lateef Minns,,20411,Security scanner for self-hosted LLM infrastructure
