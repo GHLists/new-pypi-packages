@@ -1,0 +1,38 @@
+created_at,package,version,author,license,size,summary
+2026-12-19T01:17:39Z,camara-deputados,1.1.1,olegantonov,MIT,25290,Cliente assíncrono para a API de Dados Abertos da Câmara dos Deputados
+2026-12-19T01:17:41Z,senado-federal,1.1.0,olegantonov,MIT,31158,Cliente assíncrono para a API de Dados Abertos do Senado Federal
+2026-12-19T01:18:58Z,congresso-mcp,0.1.0,olegantonov,MIT,115177,Servidor MCP com dados abertos da Câmara dos Deputados e do Senado Federal
+2026-12-19T01:20:13Z,bolu-engine,0.0.1,Cognitus Lab,Proprietary,75411693,Bolu Engine v0.0.1 — Commercial 2D & 3D Game Creation and Cinematic AI Studio by Cognitus Lab
+2026-12-19T01:22:36Z,attoya,0.1.0,Trav Schan,,2249,Attoya Library
+2026-12-19T01:23:30Z,pdfreq,0.1.0,Slop-Kingdom,MIT,433352,"PDFs in, countable data out: token streams, count matrices, layout, sections and roles from PDFs for numpy, scipy, PyTorch, pandas, polars and Arrow."
+2026-12-19T01:30:03Z,tala-api-client,0.0.0,"""Carlos G. Sarmiento"" <carlos@sarmiento.io>",LGPL-3.0-or-later,2400,Name reserved for the Python client of Tala. See https://github.com/carlos-sarmiento/tala
+2026-12-19T01:30:24Z,machine-techniques,0.1.0,ellainng,MIT,22699,Controlled English for typed computational techniques
+2026-12-19T01:30:58Z,blackplane,0.3.0,Blackplane <hello@blackplane.ai>,Apache-2.0,123268,"Record the steps your AI agent reports, replay them, and check whether the record was changed."
+2026-12-19T01:36:14Z,wirecall,0.1.1,Juan Domingo Martín,GPL-3.0-or-later,514144,"Typed, declarative HTTP clients"
+2026-12-19T01:37:00Z,plotweaver,0.1.1,PlotWeaver,Apache-2.0,55320,The official Python library for the PlotWeaver API: speech AI for African languages
+2026-12-19T01:41:01Z,aura-rank,0.2.1,JAK Labs,MIT,90036,A developer rank that never sees your code. Scores your repositories offline.
+2026-12-19T01:42:32Z,selenium-local-api,0.3.0,renatormc,,1357633,"Controls Google Chrome through a JSON HTTP API on localhost that mirrors Selenium, with a small window"
+2026-12-19T01:45:53Z,attoya-api,0.1.0,Trav Schan,,2307,Attoya API
+2026-12-19T01:47:09Z,nullfield,0.1.1,,MIT,113062,"A research notebook for coding agents doing quantitative research: pre-registered studies, recorded runs, and an evaluation-data ledger"
+2026-12-19T01:47:33Z,attoya-docs,0.1.0,Trav Schan,,2323,Attoya Docs
+2026-12-19T01:49:13Z,marim-cli,0.32.0,Mateus Coutinho Marim <mateus@marim.dev>,"MIT License Copyright (c) 2026 Mateus Coutinho Marim Permission is hereby granted, free of charge,…",931565,"The marim command: the Textual TUI, headless mode and the `marim serve` daemon for marim-harness"
+2026-12-19T01:49:15Z,marim-harness-slim,0.32.0,Mateus Coutinho Marim <mateus@marim.dev>,"MIT License Copyright (c) 2026 Mateus Coutinho Marim Permission is hereby granted, free of charge,…",1661928,"The marim-harness core: an embeddable coding-agent harness on Pydantic AI, without the TUI or the daemon"
+2026-12-19T01:51:15Z,tabgecko,0.7.27,TabGecko,MIT,61303,Official zero-dependency Python client for the TabGecko Anti-Detect Browser Local API
+2026-12-19T01:54:58Z,braket-ledger,0.1.2,Brian Sheppard,MIT,37975,"Keep the receipts for paid, queued quantum tasks on AWS Braket: cost guard, submit-with-manifest, fetch-when-terminal, device snapshots, records with raw data."
+2026-12-19T01:57:44Z,slimagent-py,0.1.0,,MIT,32001,"Cut LLM sub-agent token bills ~40% with zero dependencies: compact LLM-native input formats, pointer-ID replies."
+2026-12-19T01:58:13Z,calculator-pkg-ex-cat-6848,0.1.0,,,3167,Add your description here
+2026-12-19T02:02:38Z,quollara,0.1.0,Kevin Yang,Apache-2.0,760480,A Python library that gives your team and AI agents the evidence for every step of the data incident loop.
+2026-12-19T02:02:59Z,octonion-nbody,0.2.2,Maher Ben Abdessalem,,85212,Octonionic non-associative N-body gravity engine with composable system building.
+2026-12-19T02:03:14Z,merchporter,1.0.0,MerchPorter,MIT,20326,"Official MerchPorter SDK for AI agents to source custom merchandise, find print shops, compare quotes and plan corporate swag."
+2026-12-19T02:05:53Z,plyline,0.6.0rc1,CodingMan,MIT,93506,"Several AI agents, one integration branch, one merge at a time, with nothing but git"
+2026-12-19T02:06:16Z,seinari-for-sqlparse,0.6.1,Seinari,"Free for personal, non-commercial hobby use. Every business, academic, government or paid use needs…",32369963,"Seinari for sqlparse: drop-in sqlparse with faster native code. pip install seinari-for-sqlparse, then import sqlparse as before."
+2026-12-19T02:08:07Z,fontpkg-saira-extra-condensed,0.72,,OFL-1.1,416548,"Saira Extra Condensed font family, packaged for Python by fontpkg"
+2026-12-19T02:08:09Z,fontpkg-cousine,1.241,,OFL-1.1,682909,"Cousine font family, packaged for Python by fontpkg"
+2026-12-19T02:08:10Z,fontpkg-vidaloka,1.11,,OFL-1.1,73558,"Vidaloka font family, packaged for Python by fontpkg"
+2026-12-19T02:08:12Z,fontpkg-hind-vadodara,1.1,,OFL-1.1,547407,"Hind Vadodara font family, packaged for Python by fontpkg"
+2026-12-19T02:08:19Z,regimeapi,0.2.0,RegimeAPI <hello@regimeapi.com>,MIT,22544,"Zero-dependency Python SDK and MCP server for the RegimeAPI market regime, Net Fed Liquidity, compact LLM brief, CFTC COT, crypto, and SEC EDGAR API."
+2026-12-19T02:09:12Z,seinari-for-jsonschema,4.26.0,Seinari,"Free for personal, non-commercial hobby use. Every business, academic, government or paid use needs…",33742586,"Seinari for jsonschema: drop-in jsonschema with faster native code. pip install seinari-for-jsonschema, then import jsonschema as before."
+2026-12-19T02:14:38Z,seinari-for-open-source-risk-engine,1.8.18.0,Seinari,"Free for personal, non-commercial hobby use. Every business, academic, government or paid use needs…",71310178,"Seinari for Open Source Risk Engine: drop-in open-source-risk-engine with faster native code. pip install seinari-for-open-source-risk-engine, then import ORE as before."
+2026-12-19T02:14:42Z,seinari-for-open-source-risk-engine-cuda,1.8.18.0,Seinari,"Free for personal, non-commercial hobby use. Every business, academic, government or paid use needs…",84527446,"Seinari for Open Source Risk Engine (NVIDIA CUDA build): drop-in open-source-risk-engine with faster native code. pip install seinari-for-open-source-risk-engine-cuda, then import ORE as before."
+2026-12-19T02:18:59Z,sleek-ptx,0.1.0,,BSD-3-Clause,29766,"PTX checks for GPU kernels: fence and barrier order, and a structural fingerprint"
+2026-12-19T02:19:18Z,ologan-sleek,0.1.0,,BSD-3-Clause,8306584,"Verified GPU kernels for NVIDIA Blackwell (SM100/SM103/SM120): a typed kernel generator, PTX checks, a lean CUDA runtime, and cheap local/Modal .so execution"
