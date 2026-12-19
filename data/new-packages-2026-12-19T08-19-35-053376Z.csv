@@ -1,0 +1,47 @@
+created_at,package,version,author,license,size,summary
+2026-12-19T07:20:15Z,rasp-cli,0.1.2,Pulkit,MIT,150450105,"One fast binary that keeps any project clean: policy checks, formatters, linters and type checkers across every language"
+2026-12-19T07:23:40Z,wazuh-mcp-server,5.2.4,Aloke Majumder <hello@alokemajumder.com>,MIT,416390,"MCP server for Wazuh SIEM/XDR: alerts, vulnerabilities, compliance, threat hunting and active response over Streamable HTTP"
+2026-12-19T07:23:58Z,envguard-dotenv-check,0.3.0,,MIT,24868,Zero-dependency CLI to validate .env files against schemas and .env.example.
+2026-12-19T07:24:09Z,gitstalgia,0.1.0,vrdn,MIT,118160,"Your repo's year, relived. A wrapped-style HTML review of any local git repository."
+2026-12-19T07:26:01Z,utility-tariff-engine,0.1.0b1,Roving Ronin,MIT,97267,"Australian electricity, gas and water tariffs priced from usage: the engine behind Utility Tariff Assistant and Utility Bill Assistant."
+2026-12-19T07:27:01Z,rdxheal204,1.0.0,,,10077,
+2026-12-19T07:28:09Z,pydantic-ai-apple-container,0.1.0,Jay,MIT,15623,Add your description here
+2026-12-19T07:30:32Z,appium-python-client-espresso-driver,1.0.0b1,Isaac Murchie,Apache-2.0,185488,Appium Python client: Espresso driver (Android)
+2026-12-19T07:30:32Z,appium-python-client-xcuitest-driver,1.0.0b1,Isaac Murchie,Apache-2.0,161752,Appium Python client: XCUITest driver (iOS and tvOS)
+2026-12-19T07:30:33Z,appium-python-client-uiautomator2-driver,1.0.0b1,Isaac Murchie,Apache-2.0,186605,Appium Python client: UiAutomator2 driver (Android)
+2026-12-19T07:31:03Z,pasteclean,0.1.0,,MIT,5940,Clean common artifacts in text copied from PDFs
+2026-12-19T07:32:12Z,gparallax,1.1.0,SpirisDev,MIT,81458,"A Python Test Data Engineering SDK for programmatic test data generation, transformation, validation, and export."
+2026-12-19T07:34:58Z,contract-sentinel,0.1.0,Pooja Kurbetti,MIT,267945,"Open-source contract testing kit: language-agnostic YAML contracts, mock server, provider verification, OpenAPI compatibility/drift/diff, a self-hosted broker with can-i-deploy, Pact import/export, a…"
+2026-12-19T07:36:39Z,appium-python-client-mac2-driver,1.0.0b1,Isaac Murchie,Apache-2.0,39603,Appium Python client: Mac2 driver (macOS desktop automation)
+2026-12-19T07:36:39Z,appium-python-client-wincore-driver,1.0.0b1,Isaac Murchie,Apache-2.0,43651,Appium Python client: WinCore driver (Windows desktop automation)
+2026-12-19T07:36:40Z,appium-python-client-safari-driver,1.0.0b1,Isaac Murchie,Apache-2.0,34904,Appium Python client: Safari driver (macOS and iOS Safari)
+2026-12-19T07:40:42Z,dirgha-savvy,0.1.0,Salik Shah,Apache-2.0,582253,"Savvy: an embeddable, voice-first computer-use layer for agents."
+2026-12-19T07:41:28Z,appium-python-client-gecko-driver,1.0.0b1,Isaac Murchie,Apache-2.0,20694,Appium Python client: Gecko driver (Firefox)
+2026-12-19T07:41:35Z,appium-python-client-flutter-integration-driver,1.0.0b1,Isaac Murchie,Apache-2.0,32548,Appium Python client: Flutter integration driver
+2026-12-19T07:41:40Z,appium-python-client-chromium-driver,1.0.0b1,Isaac Murchie,Apache-2.0,26507,"Appium Python client: Chromium driver (Chrome, Edge and other Chromium-based browsers)"
+2026-12-19T07:47:10Z,appium-python-client-images-plugin,1.0.0b1,Isaac Murchie,Apache-2.0,20193,Appium Python client: images plugin (image comparison and image-based element lookup)
+2026-12-19T07:47:11Z,appium-python-client-execute-driver-plugin,1.0.0b1,Isaac Murchie,Apache-2.0,16094,Appium Python client: execute-driver plugin (batch commands in one request)
+2026-12-19T07:47:21Z,appium-python-client-storage-plugin,1.0.0b1,Isaac Murchie,Apache-2.0,19974,Appium Python client: storage plugin (upload files to the Appium server storage)
+2026-12-19T07:49:49Z,appium-python-client-flutter-plugin,1.0.0b1,Isaac Murchie,Apache-2.0,26004,Appium Python client: Flutter plugin (flutter: scripts and the appium:flutter capability)
+2026-12-19T07:50:15Z,mp-solutions-compat,0.1.0,,Apache-2.0,162782,"Unofficial: brings back mediapipe.solutions (Hands, Pose, FaceMesh, and more) on MediaPipe 0.10.33+ and new Python versions"
+2026-12-19T07:50:36Z,webcompy-data,0.0.19,Kento Niwase <kento.niwase@gmail.com>,MIT,90383,"Pure-Python declarative data contracts, DataSource DI, SWR cache, SqliteWorkerConnection, and local sync for WebComPy"
+2026-12-19T07:51:03Z,webcompy-data-server,0.0.19,Kento Niwase <kento.niwase@gmail.com>,MIT,89039,"CPython server data glue, optional connections.toml config, fail-closed caching, DataServerPlugin, PEP 249 DBAPIConnection, and AsyncClientConnection for WebComPy"
+2026-12-19T07:51:17Z,quartz-tools,1.0.0,quartz labs,MIT,3964,Utility tools and helpers for data pipelines.
+2026-12-19T07:51:22Z,getanyaddress,0.1.0,"""GetAnyAddress.com"" <guaguaguaxia@gmail.com>",MIT,64716,"Zero-dependency valid-format address generator, QA edge-case fixture builder, and multi-country postal validator synced with GetAnyAddress.com."
+2026-12-19T07:53:09Z,wazuh-autopilot,3.3.0,GenSecAI,MIT,3417735,"Agentic SOC platform for Wazuh: a Strands Agents swarm that triages, investigates and proposes response through the Wazuh MCP Server, behind a deterministic policy engine and human approvals."
+2026-12-19T07:54:52Z,ace-controls-qt,2026.12.19,,,36047,"Ace Controls mechanical depth keys for PyQt6, painted natively."
+2026-12-19T07:55:43Z,pfsense-mcp,1.2.1,gensecaihq,"MIT License Copyright (c) 2024 pfSense MCP Server Permission is hereby granted, free of charge, to…",382323,MCP server for pfSense firewall management via the REST API v2
+2026-12-19T07:58:15Z,trine,0.0.1,,,3079,"Split a range into balanced, contiguous slices for parallel workers."
+2026-12-19T07:58:47Z,wxspark,1.3.1,wxspark,MIT,142189,纯 Python 实现的微信桌面客户端 UI Automation 库（免费版：基础内核；高级功能见 wxsparkplus）
+2026-12-19T07:58:53Z,wxsparkplus,0.2.0,wxspark,MIT,67936,wxspark 高级版：在免费内核之上提供通讯录/群全量、好友运营、朋友圈、转发卡片、OCR 等高级功能（需激活码激活）
+2026-12-19T08:02:16Z,orbit-sync,1.0.0,orbit labs,MIT,3965,Sync helpers for orbit-style data workflows.
+2026-12-19T08:02:44Z,theculturepost-sdk,2026.1219.1,"""Vignesh T.V"" <vignesh@algoshred.com>","Copyright (c) 2025 Burdenoff Consultancy Services Private Limited, Algoshred Technologies Private L…",25384,Official Python SDK for TheCulturePost — thin shell over burdenoff-sdk-libs
+2026-12-19T08:03:39Z,fluxc,0.1.0,SpirisDev,MIT,99287,Universal Data Transformation SDK - Transform anything. Preserve everything.
+2026-12-19T08:03:40Z,ocean-code-blue,6.6.0,Thomas Lee Harvey,,220027,Ocean Code - a coding agent on your own Ocean Blue models
+2026-12-19T08:08:37Z,ha-customs,0.2.0,,MIT,120533,Customs control for Home Assistant custom integrations: security and quality risk scoring.
+2026-12-19T08:09:54Z,lovia-inspector,0.1.0,,MIT,85268,"Run inspector for lovia web: what the model was sent on each call, and what changed since the call before"
+2026-12-19T08:13:07Z,beliga,0.0.1,Jacky <jacky@gmail.com>,MIT,69364757,package
+2026-12-19T08:15:34Z,pennyvitre,0.1.0a1,Pennyvitre contributors,MIT,60014,A local vault for bank statements. Every answer carries the line it came from.
+2026-12-19T08:18:15Z,hex8,0.1.0,Alexander Demin,MIT,245665,"Hiew-like console viewer for Radio-86RK files: header, text, hex and 8080/Z80/6502/6800 disassembly views"
+2026-12-19T08:19:19Z,jp-invoice-check-mcp,0.1.0,Tsunagumo,MIT,34415,"MCP server: validate Japanese qualified invoices (適格請求書) offline — required fields, per-rate tax rounding, registration numbers."
+2026-12-19T08:19:27Z,jp-procedures-mcp,0.1.0,Tsunagumo,MIT,56877,"MCP server: which Japanese government procedures to file, where, and by when — for life and business events (starting a business, incorporating, first hire, moving, marriage, birth). Offline."
