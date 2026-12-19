@@ -8,36 +8,43 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 03:19 UTC
+## Latest list — 2026-12-19 04:22 UTC
 
-New packages created between 2026-12-19 02:21 UTC and 2026-12-19 03:19 UTC.
+New packages created between 2026-12-19 03:19 UTC and 2026-12-19 04:22 UTC.
 
-[Full CSV](data/new-packages-2026-12-19T03-19-35-299156Z.csv)
+[Full CSV](data/new-packages-2026-12-19T04-22-23-148367Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-12-19 02:22:45 | [machdesign](https://pypi.org/project/machdesign/) | 1.0.0 | Brakohiapa Amoako Kofi | 190.8 kB | Machine design calculations in Python: stress, failure, fatigue, fracture and m… |
-| 2026-12-19 02:28:41 | [hexplain](https://pypi.org/project/hexplain/) | 0.1.0 | Zainal Nuzuli | 18.9 kB | Explain hexadecimal strings in plain language: valid or not and why, decoded UT… |
-| 2026-12-19 02:31:25 | [databroom-gui](https://pypi.org/project/databroom-gui/) | 0.3.0 | Oliver Lozano <onlozanoo@gmai… | 1.6 MB | Local, modular workspace to explore, clean and transform data with Databroom |
-| 2026-12-19 02:32:36 | [aich-fea](https://pypi.org/project/aich-fea/) | 0.3.0 |  | 2.7 MB |  |
-| 2026-12-19 02:34:02 | [pykkr](https://pypi.org/project/pykkr/) | 1.3.0 | Mohammed | 5.5 MB | Multiple scattering photoelectron diffraction from scratch (CPU and GPU). |
-| 2026-12-19 02:36:49 | [proxycli](https://pypi.org/project/proxycli/) | 0.2.0 | proxycli contributors | 624.5 kB | Lightweight MITM HTTP/WebSocket proxy and debugging CLI with mitmproxy backend |
-| 2026-12-19 02:38:03 | [opc-studio](https://pypi.org/project/opc-studio/) | 0.1.0 | opc-studio contributors | 1.1 MB | Open-source OPC UA server and client in one tool, operated from the browser. |
-| 2026-12-19 02:41:52 | [linkhash-provo-sdk-check](https://pypi.org/project/linkhash-provo-sdk-check/) | 0.1.0 | LinkHash Authors | 86.3 kB | Checks whether newer payment SDK versions still work with Provo (linkhash-provo) |
-| 2026-12-19 02:42:37 | [steadfast-gearbox](https://pypi.org/project/steadfast-gearbox/) | 0.2.0 |  | 75.6 kB | Python client and pydantic-ai model adapter for Gearbox. |
-| 2026-12-19 02:45:28 | [aich-codecheck](https://pypi.org/project/aich-codecheck/) | 0.1.0 |  | 1.5 MB | Eurocode structural member design checks with clause references |
-| 2026-12-19 02:45:32 | [jro-mcp-demo](https://pypi.org/project/jro-mcp-demo/) | 0.1.0 | wgdream | 2.6 kB | Add your description here |
-| 2026-12-19 02:47:04 | [pytrain-mcp](https://pypi.org/project/pytrain-mcp/) | 0.9.0 | Dave Swindell | 482.7 kB | Model Context Protocol server for the PyTrain model railroad control system |
-| 2026-12-19 02:48:39 | [vrp-chrome-linux-1](https://pypi.org/project/vrp-chrome-linux-1/) | 2026.12.19.818 |  | 86.8 MB | Chromium for Linux x64, part 1 of 2 (data only), for videoreelprompt.com setups |
-| 2026-12-19 02:48:47 | [vrp-chrome-linux-2](https://pypi.org/project/vrp-chrome-linux-2/) | 2026.12.19.818 |  | 86.8 MB | Chromium for Linux x64, part 2 of 2 (data only), for videoreelprompt.com setups |
-| 2026-12-19 02:48:53 | [vrp-ffmpeg-linux](https://pypi.org/project/vrp-ffmpeg-linux/) | 2026.12.19.818 |  | 41.9 MB | FFmpeg static build for Linux x64 (data only), for videoreelprompt.com setups |
-| 2026-12-19 02:48:58 | [vrp-node-linux](https://pypi.org/project/vrp-node-linux/) | 2026.12.19.818 |  | 31.2 MB | Node.js for Linux x64 (data only), for videoreelprompt.com setups |
-| 2026-12-19 02:50:31 | [ontoslice](https://pypi.org/project/ontoslice/) | 0.2.0 | moghbaie | 168.7 kB | Read free text and return the parts of standard ontologies (OBO Foundry and oth… |
-| 2026-12-19 02:51:55 | [markdown-ld](https://pypi.org/project/markdown-ld/) | 0.1.0a1 | Puyu Wang | 341.9 kB | Explicit linked-data references and controlled statements in Markdown |
-| 2026-12-19 02:59:02 | [emailauthn](https://pypi.org/project/emailauthn/) | 0.1.0 | Hypoxia, LLC | 217.6 kB | Python SDK for EmailAuthn: email codes and links, passwords, passkeys, social s… |
-| 2026-12-19 03:01:40 | [airflow-provider-proxmint](https://pypi.org/project/airflow-provider-proxmint/) | 0.1.0 | Proxmint <support@proxmint.co… | 17.5 kB | Apache Airflow provider for Proxmint: run DAG requests through residential, dat… |
-| 2026-12-19 03:05:09 | [relia-robotics](https://pypi.org/project/relia-robotics/) | 0.1.0 | Shubham Gajera | 507.3 kB | Honest reliability reports for robot policies: success rates with confidence in… |
-| 2026-12-19 03:05:24 | [side-a](https://pypi.org/project/side-a/) | 1.2.0 | k-med | 32.1 kB | Play complete albums in your terminal with local artwork and audio-reactive vis… |
-| 2026-12-19 03:12:50 | [neon-astra-dev-team](https://pypi.org/project/neon-astra-dev-team/) | 5.1.0rc1 | neon-astra-dev-team maintaine… | 464.1 kB | POSIX Git worktree workflow orchestrator with SQLite WAL checkpoints, cryptogra… |
-| 2026-12-19 03:13:22 | [nnlite-loop](https://pypi.org/project/nnlite-loop/) | 0.6.0 |  | 23.4 kB | Small PyTorch character models with adaptive loops and optional sparse experts |
-| 2026-12-19 03:15:39 | [ollama-scan](https://pypi.org/project/ollama-scan/) | 0.1.0 | Lateef Minns | 20.4 kB | Security scanner for self-hosted LLM infrastructure |
+| 2026-12-19 03:22:25 | [ignav](https://pypi.org/project/ignav/) | 0.1.0 |  | 6.1 kB | Flight searches, airport lookup, cheapest dates and booking links with Ignav. |
+| 2026-12-19 03:23:25 | [amadeus-ignav](https://pypi.org/project/amadeus-ignav/) | 0.1.0 |  | 6.1 kB | Migrate Amadeus flight offers searches to Ignav. |
+| 2026-12-19 03:23:26 | [crewai-ignav](https://pypi.org/project/crewai-ignav/) | 0.1.0 |  | 3.2 kB | Ignav flight search and booking link tools for CrewAI. |
+| 2026-12-19 03:23:27 | [langchain-ignav](https://pypi.org/project/langchain-ignav/) | 0.1.0 |  | 3.3 kB | Ignav flight search and booking link tools for LangChain. |
+| 2026-12-19 03:25:08 | [memecoin-api](https://pypi.org/project/memecoin-api/) | 1.0.0 |  | 22.4 kB | Python client for memecoinapi.com: pump.fun launches, bonding curves, holders,… |
+| 2026-12-19 03:30:25 | [cosens](https://pypi.org/project/cosens/) | 0.11.12 |  | 282.8 kB | CoSens Python SDK for cloud and local RSI and reusable Recipes |
+| 2026-12-19 03:31:17 | [namerite](https://pypi.org/project/namerite/) | 0.1.1 | Leo Vasanko | 87.8 kB | A caching iterative DNS resolver using Trio |
+| 2026-12-19 03:31:36 | [spllib](https://pypi.org/project/spllib/) | 0.0.1 | spllib contributors | 57.4 kB | Pricing library for binary, barrier and Asian options |
+| 2026-12-19 03:35:24 | [GDI-toolkit](https://pypi.org/project/GDI-toolkit/) | 1.1.0 | win32kid <gdikidofficial@gmai… | 10.6 kB | A custom Windows GDI effects and bytebeat audio toolkit. |
+| 2026-12-19 03:36:04 | [handoff-reconciler](https://pypi.org/project/handoff-reconciler/) | 0.2.1 | Rakshit Tikoo | 50.7 kB | Verify AI coding-session handoffs against git ground truth — freeze a structure… |
+| 2026-12-19 03:37:37 | [living-contract-diff](https://pypi.org/project/living-contract-diff/) | 0.3.1 | Rakshit Tikoo | 135.0 kB | Learn what your API actually returns from recorded traffic, then diff that obse… |
+| 2026-12-19 03:37:45 | [epochmatch](https://pypi.org/project/epochmatch/) | 0.1.0 | RakTikoo | 29.8 kB | Cross-match two astronomical catalogues at a common epoch, using proper motions. |
+| 2026-12-19 03:43:05 | [seinari-for-numpy](https://pypi.org/project/seinari-for-numpy/) | 2.5.5.post1 | Seinari | 47.9 MB | Seinari for NumPy: drop-in numpy with faster native code. pip install seinari-f… |
+| 2026-12-19 03:44:13 | [mesh-memory-mcp](https://pypi.org/project/mesh-memory-mcp/) | 1.4.2 | Mesh Contributors | 33.9 kB | MCP server for Mesh, a self-hosted semantic memory for documents and AI agents |
+| 2026-12-19 03:45:19 | [stl-driver](https://pypi.org/project/stl-driver/) | 34.12.0 |  | 2.0 MB | An ego policy whose driving behaviour is written in Signal Temporal Logic and o… |
+| 2026-12-19 03:46:26 | [html-snap](https://pypi.org/project/html-snap/) | 0.5.0 |  | 21.2 MB | Snapshot tests for web pages, as rendered by the browser, on desktop and mobile |
+| 2026-12-19 03:46:28 | [seinari-for-pytest](https://pypi.org/project/seinari-for-pytest/) | 9.2.0 | Seinari | 13.9 MB | Seinari for pytest: drop-in pytest with faster native code. pip install seinari… |
+| 2026-12-19 03:47:49 | [seinari-for-pandas](https://pypi.org/project/seinari-for-pandas/) | 3.1.2 | Seinari | 269.9 MB | Seinari for pandas: drop-in pandas with faster native code. pip install seinari… |
+| 2026-12-19 03:48:05 | [kalino](https://pypi.org/project/kalino/) | 0.0.1 |  | 1.1 kB |  |
+| 2026-12-19 03:48:21 | [mathcite](https://pypi.org/project/mathcite/) | 0.1.0 | libinyam | 787.6 kB | One MCP server over arXiv, Mathlib and math forums: citable sources for mathema… |
+| 2026-12-19 03:48:39 | [oakchet-backup](https://pypi.org/project/oakchet-backup/) | 0.1.0 | Ashley R. Thomas | 570.5 kB | OakChet Backup supports local/cloud backup/restore as well as local file integr… |
+| 2026-12-19 03:49:14 | [rv-garmin-mcp](https://pypi.org/project/rv-garmin-mcp/) | 0.1.0 | Ryan Veach <rveach@gmail.com> | 58.5 kB | Unofficial MCP server for the Garmin Connect Personal API |
+| 2026-12-19 03:49:32 | [rustclip](https://pypi.org/project/rustclip/) | 1.0.0 |  | 4.5 kB | Instalador de RustClip, alternativa ligera a Medal.tv para Windows |
+| 2026-12-19 03:52:54 | [sourcelint](https://pypi.org/project/sourcelint/) | 0.2.0 | SourceLint Maintainer <review… | 123.5 kB | Offline, zero-LLM pre-submission QA for manuscript Source Data (Excel/CSV). |
+| 2026-12-19 03:53:59 | [quantdash-mcp](https://pypi.org/project/quantdash-mcp/) | 0.1.0 |  | 12.5 kB | Read-only QuantDash market data tools for MCP clients |
+| 2026-12-19 04:00:04 | [orbview](https://pypi.org/project/orbview/) | 1.2.0 | QuintessenLabs | 23.5 kB | Dependency-free Python client for OrbView molecular calculations |
+| 2026-12-19 04:02:40 | [system2](https://pypi.org/project/system2/) | 0.1.0 | System 2 Labs | 4.4 kB | System2 - the epistemic gatekeeper for edge AI. Name-reservation release; the f… |
+| 2026-12-19 04:02:43 | [sys2](https://pypi.org/project/sys2/) | 0.1.0 | System 2 Labs | 4.4 kB | sys2 - command-line interface for System2, the epistemic gatekeeper for edge AI… |
+| 2026-12-19 04:06:51 | [geo-check-uy](https://pypi.org/project/geo-check-uy/) | 0.1.0 |  | 46.1 kB | CLI en Python para validar datos geográficos de Uruguay en JSON |
+| 2026-12-19 04:07:44 | [projection-kit](https://pypi.org/project/projection-kit/) | 0.5.2 | Magic-Man-us | 328.7 kB | Keep local SQLite copies of authorized Pydantic records in sync across disconne… |
+| 2026-12-19 04:09:46 | [canon-mcpp](https://pypi.org/project/canon-mcpp/) | 5.0.0 | "Benoit C. Chachuat" <b.chach… | 362.2 MB | Complete-search algorithms for nonlinear and mixed-integer nonlinear optimizati… |
+| 2026-12-19 04:15:34 | [sproutdb](https://pypi.org/project/sproutdb/) | 0.1.0 | CodeStrate | 58.2 kB | SproutDB is a tiny embedded property graph library for knowledge graphs and Gra… |

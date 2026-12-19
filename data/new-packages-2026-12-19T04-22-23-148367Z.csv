@@ -1,0 +1,33 @@
+created_at,package,version,author,license,size,summary
+2026-12-19T03:22:25Z,ignav,0.1.0,,,6057,"Flight searches, airport lookup, cheapest dates and booking links with Ignav."
+2026-12-19T03:23:25Z,amadeus-ignav,0.1.0,,,6123,Migrate Amadeus flight offers searches to Ignav.
+2026-12-19T03:23:26Z,crewai-ignav,0.1.0,,,3172,Ignav flight search and booking link tools for CrewAI.
+2026-12-19T03:23:27Z,langchain-ignav,0.1.0,,,3264,Ignav flight search and booking link tools for LangChain.
+2026-12-19T03:25:08Z,memecoin-api,1.0.0,,MIT,22389,"Python client for memecoinapi.com: pump.fun launches, bonding curves, holders, bundles, dev history, rug checks, wallet PnL and trending memecoins."
+2026-12-19T03:30:25Z,cosens,0.11.12,,Apache-2.0,282751,CoSens Python SDK for cloud and local RSI and reusable Recipes
+2026-12-19T03:31:17Z,namerite,0.1.1,Leo Vasanko,,87834,A caching iterative DNS resolver using Trio
+2026-12-19T03:31:36Z,spllib,0.0.1,spllib contributors,Apache-2.0,57367,"Pricing library for binary, barrier and Asian options"
+2026-12-19T03:35:24Z,GDI-toolkit,1.1.0,win32kid <gdikidofficial@gmail.com>,,10590,A custom Windows GDI effects and bytebeat audio toolkit.
+2026-12-19T03:36:04Z,handoff-reconciler,0.2.1,Rakshit Tikoo,MIT,50652,"Verify AI coding-session handoffs against git ground truth — freeze a structured handoff, then get a traffic-light drift report at resume."
+2026-12-19T03:37:37Z,living-contract-diff,0.3.1,Rakshit Tikoo,MIT,135012,"Learn what your API actually returns from recorded traffic, then diff that observed contract against your OpenAPI spec and report the drift."
+2026-12-19T03:37:45Z,epochmatch,0.1.0,RakTikoo,MIT,29846,"Cross-match two astronomical catalogues at a common epoch, using proper motions."
+2026-12-19T03:43:05Z,seinari-for-numpy,2.5.5.post1,Seinari,"Free for personal, non-commercial hobby use. Every business, academic, government or paid use needs…",47915050,"Seinari for NumPy: drop-in numpy with faster native code. pip install seinari-for-numpy, then import numpy as before."
+2026-12-19T03:44:13Z,mesh-memory-mcp,1.4.2,Mesh Contributors,MIT,33938,"MCP server for Mesh, a self-hosted semantic memory for documents and AI agents"
+2026-12-19T03:45:19Z,stl-driver,34.12.0,,Apache-2.0,2014721,An ego policy whose driving behaviour is written in Signal Temporal Logic and optimised for STL robustness
+2026-12-19T03:46:26Z,html-snap,0.5.0,,MIT,21217178,"Snapshot tests for web pages, as rendered by the browser, on desktop and mobile"
+2026-12-19T03:46:28Z,seinari-for-pytest,9.2.0,Seinari,"Free for personal, non-commercial hobby use. Every business, academic, government or paid use needs…",13886848,"Seinari for pytest: drop-in pytest with faster native code. pip install seinari-for-pytest, then import pytest as before."
+2026-12-19T03:47:49Z,seinari-for-pandas,3.1.2,Seinari,"Free for personal, non-commercial hobby use. Every business, academic, government or paid use needs…",269872698,"Seinari for pandas: drop-in pandas with faster native code. pip install seinari-for-pandas, then import pandas as before."
+2026-12-19T03:48:05Z,kalino,0.0.1,,,1083,
+2026-12-19T03:48:21Z,mathcite,0.1.0,libinyam,Apache-2.0,787596,"One MCP server over arXiv, Mathlib and math forums: citable sources for mathematical statements, checked against the original."
+2026-12-19T03:48:39Z,oakchet-backup,0.1.0,Ashley R. Thomas,Apache-2.0,570478,"OakChet Backup supports local/cloud backup/restore as well as local file integrity diff tool for helping in efforts to manage file integrity, duplication, and bitrot detection."
+2026-12-19T03:49:14Z,rv-garmin-mcp,0.1.0,Ryan Veach <rveach@gmail.com>,BSD-3-Clause,58479,Unofficial MCP server for the Garmin Connect Personal API
+2026-12-19T03:49:32Z,rustclip,1.0.0,,MIT,4505,"Instalador de RustClip, alternativa ligera a Medal.tv para Windows"
+2026-12-19T03:52:54Z,sourcelint,0.2.0,SourceLint Maintainer <review@sourcelint.com>,AGPL-3.0-or-later,123481,"Offline, zero-LLM pre-submission QA for manuscript Source Data (Excel/CSV)."
+2026-12-19T03:53:59Z,quantdash-mcp,0.1.0,,MIT,12476,Read-only QuantDash market data tools for MCP clients
+2026-12-19T04:00:04Z,orbview,1.2.0,QuintessenLabs,"MIT License Copyright (c) 2026 QuintessenLabs Permission is hereby granted, free of charge, to any…",23536,Dependency-free Python client for OrbView molecular calculations
+2026-12-19T04:02:40Z,system2,0.1.0,System 2 Labs,Apache-2.0,4352,System2 - the epistemic gatekeeper for edge AI. Name-reservation release; the full SDK ships under this name.
+2026-12-19T04:02:43Z,sys2,0.1.0,System 2 Labs,Apache-2.0,4380,"sys2 - command-line interface for System2, the epistemic gatekeeper for edge AI. Name-reservation release; the real CLI ships under this name."
+2026-12-19T04:06:51Z,geo-check-uy,0.1.0,,MIT,46071,CLI en Python para validar datos geográficos de Uruguay en JSON
+2026-12-19T04:07:44Z,projection-kit,0.5.2,Magic-Man-us,Apache-2.0,328651,Keep local SQLite copies of authorized Pydantic records in sync across disconnects
+2026-12-19T04:09:46Z,canon-mcpp,5.0.0,"""Benoit C. Chachuat"" <b.chachuat@imperial.ac.uk>",EPL-2.0,362224145,Complete-search algorithms for nonlinear and mixed-integer nonlinear optimization on MC++ factorable-function DAGs
+2026-12-19T04:15:34Z,sproutdb,0.1.0,CodeStrate,MIT,58187,"SproutDB is a tiny embedded property graph library for knowledge graphs and GraphRAG, with majority-vote property merging and snapshot persistence."
