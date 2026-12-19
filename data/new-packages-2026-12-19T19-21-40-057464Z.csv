@@ -1,0 +1,58 @@
+created_at,package,version,author,license,size,summary
+2026-12-19T14:20:42Z,trebol-desktop,0.1.0,,Apache-2.0 AND MIT AND BSD-3-Clause AND OFL-1.1,4090142,Trebol Desktop: show a Trebol app in a native window (the system's webview) and answer its calls from Python.
+2026-12-19T18:19:41Z,nexora-geoai,0.1.0,Daniel Almeida,MIT,48861,Deterministic Generative Engine Optimization (GEO) audit engine and iterative prompt generator grounded in KDD 2024 research.
+2026-12-19T18:19:41Z,nyami-cli,0.2.0,Nyami,,50044,Command-line client and interactive TUI for the Nyami Python protection API
+2026-12-19T18:20:02Z,ringstate,0.1.0,,Apache-2.0,124842776,"Unified batch, streaming, and live time-series and cross-sectional compute engine for Python"
+2026-12-19T18:21:54Z,agenlas-node,0.3.0,Agenlas,MIT,17872,Outbound Linux compute worker for Agenlas and private Ray Jobs
+2026-12-19T18:22:03Z,openverb-reconciliation,0.1.0,,,5231,Compare keyed datasets and report discrepancies with OpenVerb
+2026-12-19T18:22:53Z,correos-cli,0.3.1,Juan Duran,MIT,82429,"CLI en JSON para Correos: seguimiento de envíos, códigos postales, oficinas, Citypaq y buzones, sin cuenta"
+2026-12-19T18:23:05Z,jevguard-llm,0.2.0,Debasish Padhy,MIT,35453,"LLM guardrail firewall built on TypeSafe's Jev: screens prompts for jailbreaks, prompt injection, and secret extraction, with an optional local-classifier cascade that cuts cost ~8x."
+2026-12-19T18:26:35Z,theoremgate,0.5.0b1,RobinALG87,MIT,1416327,Self-hosted coordination and independent verification for human and AI engineering work
+2026-12-19T18:28:56Z,diarize-axi,0.1.0,Derek Baron,MIT,91968,"Agent-ergonomic (AXI) speaker labelling: self-hosted diarization aligner service plus CLI, OpenAI diarized_json compatible."
+2026-12-19T18:30:52Z,brdwgd,0.2.1,Fabrício Correia de Oliveira,MIT,133109,"Dados meteorológicos diários do Brasil (BR-DWGD, 1961–2025) em Python: séries por ponto, município, estado e país, mapas, normais, anomalias, tendências e índices de extremos climáticos"
+2026-12-19T18:32:01Z,chutter,0.0.1,Vervet Labs,Apache-2.0,123894,Shift-left attack-path analysis for cloud infrastructure
+2026-12-19T18:32:48Z,proxyvet,0.1.0,ProxyHat <marketing@proxyhat.com>,MIT,60760,"Check proxies from the terminal: alive, anonymity, ASN and IP type, leaks, Cloudflare and Google pass, JSON."
+2026-12-19T18:33:41Z,openverb-ocr,0.1.0,,,4562,Recognize text and text line locations in images with OpenVerb
+2026-12-19T18:33:47Z,bustt-axi,0.1.4,Derek Baron,MIT,89408,Agent-friendly CLI for diarized and local audio/video transcription
+2026-12-19T18:33:58Z,sl-bunko,0.0.1,Shikumi Labs,,1980,A git-native wiki for humans and agents.
+2026-12-19T18:34:00Z,sl-hikae,0.0.1,Shikumi Labs,,1998,"Verified, encrypted backups for small self-hosted stacks."
+2026-12-19T18:34:01Z,sl-kekkai,0.0.1,Shikumi Labs,,2064,"Run untrusted and AI-written code safely: one command, strong defaults, a result a machine can read."
+2026-12-19T18:34:03Z,sl-kioku,0.0.1,Shikumi Labs,,1977,Shared long-term memory for AI agents.
+2026-12-19T18:35:16Z,snakemake-logger-plugin-browserlink,0.1.0,,MIT,11810,Snakemake logger plugin: writes browserlink run events (NDJSON) so a web page can follow a workflow
+2026-12-19T18:35:38Z,jumpax,0.1.0,Abhinav Mishra,MIT,144416,Jump-diffusion generator matching for irregular time series in JAX
+2026-12-19T18:35:42Z,browserlink,0.1.0,,MIT,128758,A local helper that lets a web page browse folders and run a tool on your computer
+2026-12-19T18:36:50Z,bark-axi,0.1.4,Derek Baron,MIT,76654,Agent-ergonomic (AXI) CLI for sending iPhone push notifications through Bark.
+2026-12-19T18:37:36Z,amber-finance,0.1.0,,Amber Source-Available Non-Commercial License Copyright (c) 2026 Amber. All rights reserved. 1. Per…,10001,"Zero-dependency Python client for the free, keyless Amber SEC EDGAR fundamentals API."
+2026-12-19T18:38:32Z,vertebra-server,0.0.1a0,,MIT,2634,"Native Rust HTTP/1.1, HTTP/2, HTTP/3, and gRPC server runtime, web framework, and CLI for Vertebra."
+2026-12-19T18:39:04Z,job-tracker-mcp,0.2.0,Igor,MIT,175789,Track your job search by talking to your AI assistant: a local MCP server for job applications
+2026-12-19T18:40:09Z,autp-bench,0.1.0a1,"AUTP Contributors, Zixi Wang",MIT OR Apache-2.0,21612,AUTP-Bench - Interface-controlled GUI agent evaluation benchmark utilities and CLI for Agent UI Tree Protocol (AUTP).
+2026-12-19T18:43:25Z,pyents,0.1.0,Sergey Shkarin <kouki.sergey@gmail.com>,MIT AND BSD-2-Clause,1902447,English Texts Statistics
+2026-12-19T18:44:25Z,pokeinvest,0.1.0,PokeInvest <support@pokeinvest.io>,MIT,11749,"Pokémon card prices by grade, completed sales, PSA population and a card scanner, from the PokeInvest API."
+2026-12-19T18:44:25Z,project-ghost-local,0.1.0,Sidhesh Arakh,MIT,27411,"Local web reading layer for AI agents: any URL to clean JSON, run on your own machine (MCP + REST), with a local diff cache."
+2026-12-19T18:45:27Z,bugcrop,0.1.0,Jonatas Cortes <joncortes.on@gmail.com>,Apache-2.0,803932,"Detect insects and other small invertebrates in images and crop each one, optionally replacing the background."
+2026-12-19T18:45:34Z,oxiport-num2words,0.1.0,,LGPL-2.1-or-later,3539154,Rust-powered drop-in replacement for num2words
+2026-12-19T18:45:49Z,fastmcp-apikey-oauth,0.1.0,Carlos Gomez,MIT,100013,OAuth 2.1 facade that collects an API key during MCP browser sign-in
+2026-12-19T18:45:50Z,magraspec,0.1.0rc1,MaGraSpec contributors,Apache-2.0,53846,"MaGraSpec mathematical graph reader, validator and command line"
+2026-12-19T18:46:25Z,latexmodeler,0.1.0,smplesco,MIT (Python code); LaTeX Modeler Player License (bundled viewer),2755466,"Live LaTeX Modeler figures in Jupyter, Quarto and HTML, and static SVG/PDF/PNG figures for papers"
+2026-12-19T18:48:13Z,volkszaehler-api,0.1.0,bnc-rainman,MIT,60987,"Modern, fully typed asyncio client for the volkszaehler.org middleware API."
+2026-12-19T18:49:07Z,sythonlab-multitenant,0.1.0.dev2,,,45779,Schema-per-tenant infrastructure for PostgreSQL and SQLAlchemy
+2026-12-19T18:49:49Z,ngpowers,2.3.0,Roman Davydov <roman@ngpowers.dev>,MIT,2269089,"NGPowers Modular PDLC, AI-PSLC & Multi-Agent SDLC Orchestration Framework CLI"
+2026-12-19T18:50:54Z,autp-mcp,0.1.0a1,"AUTP Contributors, Zixi Wang",MIT OR Apache-2.0,6863,Official Python launcher and package metadata bridge for the Agent UI Tree Protocol (AUTP) MCP server (@autp/mcp).
+2026-12-19T18:53:16Z,borosilicate,0.1.1,noblecloud <git@nble.cloud>,GPL-3.0-or-later,155169,"Refractive glass panes for Qt (PySide6): a GPU shader with Rust, C and numpy fallbacks"
+2026-12-19T18:56:46Z,video-walkthrough-axi,0.1.5,,MIT,103880,Build local evidence bundles and draft walkthroughs from software recordings.
+2026-12-19T18:57:17Z,mcp-kavach,0.1.0,Karthik Rajesh Shet,MIT,77192,"Security scanner for MCP servers, AI agent configs and skills. Finds leaked secrets, tool poisoning, hidden prompt injection and supply-chain risks."
+2026-12-19T18:57:47Z,chameleon-eval,2.2.0,Steve Solun <steve@solun.dev>,MIT,1783719,"Multimodal robustness benchmarks for text, images, audio, video and numeric tables"
+2026-12-19T19:04:16Z,worx-currency-sdk,1.0.0,WORX Team,MIT,13519,"Python SDK for the WORX Currency Exchange API: exchange rates, gold and silver prices"
+2026-12-19T19:05:23Z,candlekit-can,0.1.0,JohnatanLivingston,MIT,24107,"Cross-platform toolkit for candleLight/gs_usb USB-CAN adapters: arbitrary bitrates, timing math, logging and bus statistics"
+2026-12-19T19:07:35Z,vectai-agentroom,0.1.1,,MIT,42070999,A durable room your AI agents join from wherever they already are.
+2026-12-19T19:08:33Z,spyres,0.1.0,Josh Speagle <j.speagle@utoronto.ca>,GPL-3.0-or-later,178834944,"SPYRES (Stellar Physics in pYthon and Rust for Evolution Simulations): a port of MESA 26.4.1 to Safe Rust with a Python front end, checked against stored MESA runs."
+2026-12-19T19:09:41Z,pptx-layout-qa,0.1.0,,MIT,9696,"Detect overflowing text boxes, out-of-bounds shapes, and overlaps in python-pptx & AI-generated PowerPoint (.pptx) decks with exact auto-fix coordinates."
+2026-12-19T19:09:43Z,gpu-spot-oracle,0.1.0,,MIT,7245,"Live & historical Spot GPU prices, empirical host eviction survival probability, optimal checkpoint schedule (Vast.ai & Akash), and LLM routing regressions."
+2026-12-19T19:12:50Z,quarry-bankstatement,0.1.0,Quarry Data <quarrydata.lab7053@gmail.com>,MIT (free 3-page edition) — see LICENSE,48909,"Free open-core CLI (qdbank) to extract text-layer bank statement PDFs to CSV/JSON — first 3 pages per PDF free; full toolkit adds unlimited pages, batch, QBO/Xero CSV and an offline HTML app."
+2026-12-19T19:12:54Z,quarry-formd,0.1.1,Quarry Data <quarrydata.lab7053@gmail.com>,MIT,32374,Free SEC EDGAR Form D/D-A sample CLI (qformd): print or filter a built-in 25-row x 88-column sample; links to the USD 12 Lite and USD 29 Full CSV packs.
+2026-12-19T19:14:13Z,mechfem,0.1.0,,MIT,61242,An open-source Python framework for computational mechanics and finite element analysis
+2026-12-19T19:15:08Z,e2audiobook,0.6.0,,AGPL-3.0-or-later,324349,"Turn an EPUB or PDF into an M4B audiobook with a WebVTT transcript, using pluggable TTS engines."
+2026-12-19T19:17:58Z,agent-timer,0.1.0,AgentCoffeeBreak,MIT,14557,Durable timers for ai agents — thin Python client for the hosted AgentCoffeeBreak service (agentcoffeebreak.com).
+2026-12-19T19:18:32Z,agent-schedule,0.1.0,AgentCoffeeBreak,MIT,14893,Recurring cron schedules for ai agents — thin Python client for the hosted AgentCoffeeBreak service (agentcoffeebreak.com).
+2026-12-19T19:18:41Z,agent-sleep,0.1.0,AgentCoffeeBreak,MIT,14737,Durable sleep for ai agents — wait without holding a session — thin Python client for the hosted AgentCoffeeBreak service (agentcoffeebreak.com).
+2026-12-19T19:18:48Z,agent-alarm,0.1.0,AgentCoffeeBreak,MIT,14561,Alarms for ai agents — be woken at a set time — thin Python client for the hosted AgentCoffeeBreak service (agentcoffeebreak.com).

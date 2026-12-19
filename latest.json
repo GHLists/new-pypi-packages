@@ -1,55 +1,34 @@
 {
   "list": {
-    "count": 54,
-    "from": "2026-12-19T17:18:50.750473Z",
-    "path": "data/new-packages-2026-12-19T18-18-49-974101Z.csv",
-    "to": "2026-12-19T18:18:49.974101Z"
+    "count": 57,
+    "from": "2026-12-19T18:18:49.974101Z",
+    "path": "data/new-packages-2026-12-19T19-21-40-057464Z.csv",
+    "to": "2026-12-19T19:21:40.057464Z"
   },
   "pending": [
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-19T17:06:37Z",
       "package": "maf-sandbox-diagram",
       "since": "2026-12-19T16:18:45.934353Z",
       "version": null
     },
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-19T16:32:02Z",
       "package": "mihosoft-vmf-grpc",
       "since": "2026-12-19T16:18:45.934353Z",
       "version": null
     },
     {
-      "attempts": 4,
-      "created_at": "2026-12-19T15:00:15Z",
-      "package": "selimkeskin-toktest",
-      "since": "2026-12-19T14:18:48.995329Z",
-      "version": "0.0.1"
-    },
-    {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-19T18:02:25Z",
       "package": "tacitax",
       "since": "2026-12-19T17:18:50.750473Z",
       "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-19T14:20:42Z",
-      "package": "trebol-desktop",
-      "since": "2026-12-19T14:18:48.995329Z",
-      "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-19T14:24:18Z",
-      "package": "winsteal216",
-      "since": "2026-12-19T14:18:48.995329Z",
-      "version": "1.0.0"
     }
   ],
-  "serial": 45385643,
+  "serial": 45387703,
   "source_truncated": false,
-  "window": "2026-12-19T18:18:49.974101Z"
+  "window": "2026-12-19T19:21:40.057464Z"
 }
