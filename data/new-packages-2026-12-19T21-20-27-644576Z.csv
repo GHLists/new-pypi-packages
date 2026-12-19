@@ -1,0 +1,46 @@
+created_at,package,version,author,license,size,summary
+2026-12-19T20:19:02Z,pokus,0.0.1,,,1919,"Placeholder for Pokus, a workbench for synthetic data experiments. Not usable yet."
+2026-12-19T20:19:47Z,trebol-designer,0.8.0,,Apache-2.0,1340643,"The visual designer for Trebol, as a desktop app: lays out screens with the mouse and writes the Trebol code back."
+2026-12-19T20:24:05Z,llama-index-tools-everyinfra,0.1.0,EveryInfra <hello@everyinfra.com>,MIT,372935,"Official LlamaIndex ToolSpec for EveryInfra: 121 platforms (873 APIs), 21 sync Xiaohongshu (RedNote) endpoints, platform-native video transcripts across 9 platforms, and 17 web search tools."
+2026-12-19T20:24:09Z,crewai-everyinfra,0.1.1,EveryInfra <hello@everyinfra.com>,MIT,10615,"Official CrewAI tools for EveryInfra: 121 platforms (873 structured data APIs), 21 sync Xiaohongshu (RedNote) endpoints, platform-native video transcripts across 9 platforms, and 17 web search tools."
+2026-12-19T20:24:59Z,capsulate-openai-agents,0.1.0,Capsulate,MIT,26713,Capsulate sandboxes for the OpenAI Agents SDK: a SandboxAgent runs on a real Linux computer.
+2026-12-19T20:26:01Z,strategy-audit,0.4.0,Shivanshu Dixit,MIT,76037,"A lint for trading backtests: look-ahead detection, Deflated Sharpe overfitting check, walk-forward, cost stress test, and NSE/MCX futures charges."
+2026-12-19T20:29:11Z,dbsync-django,0.5,ssjunior,MIT,132018,State-first schema migration and repair tool for Django on MySQL
+2026-12-19T20:29:40Z,ansible-warm,0.1.0,Jan Krueger <git@krueger-jan.de>,GPL-3.0-or-later,3665537,"A faster ssh connection for Ansible: a persistent agent per host, started over the ssh ControlMaster"
+2026-12-19T20:30:53Z,kernwerk,0.1.0,René de Hesselle <dehesselle@web.de>,0BSD,112797,CLI for Gcore cloud instances
+2026-12-19T20:31:32Z,tranosuke,0.1.0,,AGPL-3.0-or-later,1186055,とらのすけ: 会話の録音から日本語の音声コーパスを作る、手元で動くブラウザの作業台
+2026-12-19T20:32:14Z,mesh-repair-mcp,0.3.1,,MIT,2290651,"Check CAD exports, verify through-holes and repair 3D meshes from the CLI, Python or MCP"
+2026-12-19T20:34:36Z,ai-governance-controls,0.3.1,,Apache-2.0,431458,Automatable AI governance controls as MCP tools
+2026-12-19T20:34:49Z,relay-training,0.7.0,,,33862,
+2026-12-19T20:36:33Z,himorogi,0.0.1,,MIT,3806,"Himorogi — a CLI tool for VRM conversion workflows (PMX to VRM), including material conversion and round-trip verification."
+2026-12-19T20:37:08Z,anscipy,0.1.0a1,Oyelayo Seye Daniel,BSD-3-Clause,234990,An open-source scientific computing library for Animal Science.
+2026-12-19T20:37:18Z,plasma-ai-sdk,0.0.1,Plasma AI <eng@plasma.ai>,Apache-2.0,2042,Official Plasma AI Python SDK (under development)
+2026-12-19T20:40:54Z,whyfailed,0.1.0,H y p e r <hacc7223@gmail.com>,MIT,496600,"Debug failed AI agent runs. Deterministic root-cause analysis for LangGraph, OpenTelemetry and OpenInference traces. No LLM calls."
+2026-12-19T20:42:02Z,openapp-apify-mcp,0.1.0,MirasWorldOfficial,MIT,10406,"MCP server exposing five openapp Apify Actors (HN hiring, SAM.gov contracts, YC companies, SEC Form D, Shopify app reviews)."
+2026-12-19T20:44:16Z,pyabs-client,0.2.0,Hugo Morão <132693995+hmorao95@users.noreply.github.com>,MIT,96240,"Python wrapper for the Australian Bureau of Statistics (ABS) Data API (beta, SDMX 2.1): search dataflows, describe their dimensions and codes, and fetch ABS statistics as typed, wide or tidy time ser…"
+2026-12-19T20:46:12Z,ThreatWeaverLib,0.1.0rc1,Gronner,Apache-2.0,126146931,Threat modeling as code
+2026-12-19T20:46:29Z,bina-krokisi,11.0.0,,,29825343,"NCN bina koordinatları ve üç fotoğraftan numarataj bina ölçü krokisi (Netcad NCZ, PDF). Claude Code, Codex, Gemini CLI için skill."
+2026-12-19T20:47:21Z,primus-gateway,0.6.0a3,Primus Gateway contributors,MIT,292921,Local plugin-based tool gateway with pluggable transports
+2026-12-19T20:49:01Z,zack,0.0.1,,,2302,A placeholder package.
+2026-12-19T20:50:34Z,live2sport,0.1.0,Live2Sport LLC <info@live2sport.com>,MIT,14667,"Zero-dependency Python client and CLI for the free Live2Sport / TVEvents Sports API v1 (27 sports: live scores, TV schedules, odds consensus & forecasts, no API key required)."
+2026-12-19T20:52:12Z,pybis-client,0.1.0,Hugo Morão <132693995+hmorao95@users.noreply.github.com>,MIT,101277,"Python wrapper for the Bank for International Settlements (BIS) statistics API (SDMX 2.1 REST): search dataflows, describe their dimensions and codes, fetch BIS statistics (policy rates, exchange rat…"
+2026-12-19T20:52:13Z,pybea-client,0.2.0,Hugo Morão <132693995+hmorao95@users.noreply.github.com>,MIT,68924,"Python wrapper for the U.S. Bureau of Economic Analysis (BEA) Data API: NIPA, GDP by industry, regional, international transactions, investment position and services trade data as tidy pandas or pola…"
+2026-12-19T20:54:20Z,rackmutt,0.10.6,Alexander Richard Towell <lex@metafunctor.com>,MIT,813993,Discover compute nodes and queue work on a self-hosted pool
+2026-12-19T20:56:07Z,mockpilot-python,0.8.0b2,,Apache-2.0,16616,Mock Pilot server client for Python
+2026-12-19T20:56:39Z,mockpilot-web,0.8.0b2,,Apache-2.0,25343,Explicit test-only ASGI/WSGI routing for Mock Pilot companion protocol 1
+2026-12-19T20:57:50Z,hornwork-core,0.4.0,Mohit Kumar <101984997+mk12002@users.noreply.github.com>,Apache-2.0,113796,"Shared spine for the Hornwork security stack: findings model, rule engine, reporters, AI layer."
+2026-12-19T20:58:55Z,hornwork,0.4.0,Mohit Kumar <101984997+mk12002@users.noreply.github.com>,Apache-2.0,32340,"The security stack for agentic AI — one CLI over Bartizan, Keepward, and Muniment."
+2026-12-19T20:59:09Z,muniment,0.4.0,Mohit Kumar <101984997+mk12002@users.noreply.github.com>,Apache-2.0,127969,AI-BOM generator for AI systems — inventory + governance (part of the Hornwork suite).
+2026-12-19T21:05:10Z,x402router-mcp,1.0.0,x402Router Contributors,MIT,12073,MCP Server for x402Router.com — Non-Custodial 8-DEX Safe-Swap Calldata Router & Base USDC HTTP 402 Real-Time Data Oracles.
+2026-12-19T21:10:44Z,escargo,0.1,Paul Erhart,MPL-2.0,138453,Collect electronic structure calculations into ASE databases
+2026-12-19T21:13:10Z,bcra-mcp,0.1.0,Victor Sanabria,MIT,29899,Servidor MCP con datos económicos públicos del Banco Central de la República Argentina
+2026-12-19T21:13:12Z,without-subprocess,0.0.0,,,1777,Placeholder reserving the PyPI project name; the first real release supersedes it.
+2026-12-19T21:13:13Z,without-watch,0.0.0,,,1703,Placeholder reserving the PyPI project name; the first real release supersedes it.
+2026-12-19T21:13:25Z,nembus-sdk,0.0.0,,,1651,Reserved by the Nembus team. See the nembus package.
+2026-12-19T21:13:37Z,nembus-cli,0.0.0,,,1649,Reserved by the Nembus team. See the nembus package.
+2026-12-19T21:13:49Z,nembus-mcp,0.0.0,,,1650,Reserved by the Nembus team. See the nembus package.
+2026-12-19T21:14:01Z,nembusrun,0.0.0,,,1637,Reserved by the Nembus team. See the nembus package.
+2026-12-19T21:15:47Z,pystatcan-client,0.2.0,Hugo Morão <132693995+hmorao95@users.noreply.github.com>,MIT,71855,"Python wrapper for the Statistics Canada Web Data Service (WDS): table search and metadata, series by vector or coordinate, data by reference or release period, changed series, code sets and full-tab…"
+2026-12-19T21:16:49Z,andeshypoheat,0.1.0,Valeria Luz Maucyalli Campos,"MIT License Copyright (c) 2026 Valeria L. Maucaylli Campos Permission is hereby granted, free of ch…",16819,"A curated collection of spatial climate datasets from the Peruvian Andes for data analysis, spatial statistics, and geospatial modeling research. Includes spatial temperature sensitivity analysis, sp…"
+2026-12-19T21:17:12Z,pakebo,0.1.0,François Xegbe,Apache-2.0,70435,"An open-source Python framework for building, deploying, and managing modern data platforms across cloud and on-premises environments."
+2026-12-19T21:19:08Z,promptgress,0.1.0,Shubhamdas-gtr,MIT,103209,Git-aware prompt regression testing for Python teams.
