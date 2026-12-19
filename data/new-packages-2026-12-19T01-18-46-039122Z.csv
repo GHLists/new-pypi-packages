@@ -1,0 +1,24 @@
+created_at,package,version,author,license,size,summary
+2026-12-19T00:22:07Z,axiom-scribe,0.1.2rc5,Farooq Azam,MIT,66955,Public preview. Inspect a local repository and check generated technical references.
+2026-12-19T00:22:11Z,axiom-data,0.1.0rc1,Farooq Azam,MIT,9215,Public preview. Profile recorded values and distinguish missing rows from zeros.
+2026-12-19T00:22:14Z,axiom-decisions,0.1.1rc1,Farooq Azam,MIT,8831,Public preview. Rank eligible alternatives using weighted criteria.
+2026-12-19T00:29:49Z,valid8-check,1.0.0,TyFuGotchu,MIT,30010,"Check a Base ERC-8004 AI agent's live Valid8 health before paying via x402, hiring, or delegating. CLI + zero-dependency Python SDK. 🟦"
+2026-12-19T00:32:53Z,veilix,0.1.0,Perhaps.v4,Apache-2.0,1361920,Relationship-aware privacy gateway with read-only database access and audited masking
+2026-12-19T00:36:31Z,basstler-orchestration,6.13.0,Abdelrhman Bassiouny <bido.bassuny@gmail.com>,Apache-2.0,24065,"The user's delegation to an orchestrator session, which the sessions it starts carry in their system prompt."
+2026-12-19T00:43:12Z,xrocket-pay,0.1.0,,ISC,29370,Python client for the xRocket Pay API v1
+2026-12-19T00:43:47Z,ace-scout,0.1.0,vgharinero,MIT,170063,"Tennis calendar, draws and results from free public sources (Wikipedia, ESPN, Wikidata, Grand Slam feeds), reconciled by consensus. CLI and library, no dependencies."
+2026-12-19T00:45:29Z,distrogent,0.0.1,Aaron Brennan,,1695,Testbed for running LLM agents as distributed actors
+2026-12-19T00:50:57Z,phonebook-sec,0.2.5,pandadevops contributors,Apache-2.0,436181,"Value-free credential index, controlled stdin injection, redaction foundation, and supervised secret rotator."
+2026-12-19T00:51:08Z,xiezhi-organizer,0.1.0,tanbopiao,Apache-2.0,39403,"獬豸 Xiezhi — Agent dispatch runtime with artifact acceptance: layered parallel execution, error-code self-healing, and verify-artifacts gate. 跑完不等于成功。"
+2026-12-19T00:55:01Z,gamma1d-rt,2.0.0,Thanh-Tai Duong <dttai@ntt.edu.vn>,MIT,24468,Open-source 1D Gamma Index verification toolkit (MATLAB archival + vectorized Python Low 1998 / AAPM TG-218 & legacy JKSUS 2023 modes) for radiotherapy dosimetry.
+2026-12-19T00:55:30Z,stonesoup-webgpu,0.2.0,MaxMil45,MIT,224294,Live WebGPU consistency monitor for Stone Soup trackers
+2026-12-19T00:58:48Z,buldoz,0.0.1,,Apache-2.0,10370,Buldoz: a fast infrastructure-as-code engine. Name reserved; see https://buldoz.dev
+2026-12-19T00:58:59Z,cogagent-vm,0.14.0,,,97618,client session management
+2026-12-19T01:01:51Z,hellgate,0.2.0,MadBoy11,Apache-2.0,1601390,"Cross-platform personal command dashboard, Study & AI Pathway builder, multi-platform agent account orchestrator, and external API key router."
+2026-12-19T01:04:02Z,uoit-gravity,0.1.0,Maher Ben Abdessalem,,70800,Octonionic non-associative N-body gravity engine with composable system building.
+2026-12-19T01:04:35Z,sendified,1.0.0,,MIT,15433,"Sendified email, push and webhook SDK"
+2026-12-19T01:04:37Z,moxml,0.1.0,,MIT,442207,The moxml XML processing model — the Python runtime (PyO3 bindings over moxml-rs)
+2026-12-19T01:07:38Z,picodude,0.1.0,ezeabasili ugonna <ezeabasilied15@gmail.com>,,9938,"Tiny CLI to scaffold, build and flash Raspberry Pi Pico C SDK projects"
+2026-12-19T01:14:01Z,dailystore,1.0.0,DailyStore,MIT,15762,Python client for the DailyStore API
+2026-12-19T01:14:16Z,imgui-kit,0.7.0,ruoyu0088,MIT,252188,"Shared Dear ImGui (imgui-bundle 1.93+) Windows desktop shell, global theme registry, CJK font manager, and zero-dependency OpenGL texture toolkit."
+2026-12-19T01:14:36Z,lookatllm,0.1.0,,,186622,Interactive multi-view activation visualization for neural networks
