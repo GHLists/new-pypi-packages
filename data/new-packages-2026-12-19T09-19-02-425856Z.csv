@@ -1,0 +1,36 @@
+created_at,package,version,author,license,size,summary
+2026-12-19T08:19:50Z,vigia-agents,0.3.0,,Apache-2.0,98282,"Reliability framework for AI agents: tracing, cost control and self-healing (LLMOps control plane)."
+2026-12-19T08:19:51Z,jp-market-rates-mcp,0.1.0,Tsunagumo,MIT,55522,"MCP server: Japanese outsourcing market rates (web, SNS, video, design, translation, bookkeeping, secretary) with source URLs and check dates — offline."
+2026-12-19T08:19:56Z,osa-faster-whisper,0.1.0,,Apache-2.0,33054,Faster Whisper (Whisper on CTranslate2) engine extension for OpenSpeechAPI
+2026-12-19T08:19:58Z,rdxhelper209,1.0.0,,,10329,
+2026-12-19T08:21:58Z,aws-diagram-generator,0.1.0,Akshay Swaminathan,MIT,1149124,"Architecture diagrams compiled from your infrastructure code, not imagined by a model."
+2026-12-19T08:22:12Z,vouchard,0.1.2,,Apache-2.0,57919,Knowledge observability: verify dbt claims against your code.
+2026-12-19T08:22:37Z,chalk-it-up,0.1.0,baala3,GPL-3.0-or-later,1302843,Your coding agent explains things out loud while drawing them on a whiteboard
+2026-12-19T08:24:46Z,proofrelay-gate,0.2.2,,,6252,Local deterministic citation integrity preflight for MCP-compatible AI agents
+2026-12-19T08:26:13Z,rdxstealth211,1.0.0,,,9991,
+2026-12-19T08:26:35Z,sqlitesd,0.1.0,Edward Screven,MIT,47153,Generate SQLite schema diagrams.
+2026-12-19T08:29:43Z,livekit-plugins-klassifier,0.1.0,Nevitech,Apache-2.0,27366,Agent Framework plugin for speech to text and text to speech with Klassifier.
+2026-12-19T08:41:25Z,adaptosop,0.22.0,"""D. Nguyen Kien"" <d.nguyenkien@haui.edu.vn>, ""D. Nguyen Kien"" <nkdung@hotmail.com>",MIT,740894,AdaptOSOP - Adaptive Open Structural Optimization Platform (CAD -> Mesh -> FEM -> Optimization -> AMR)
+2026-12-19T08:42:25Z,vers-burst,0.1.0,HDR <support@hdr.is>,Apache-2.0,32641,Zero-dependency Python SDK for Vers Burst sub-millisecond KVM microVM sandboxes
+2026-12-19T08:42:47Z,fixall211,1.0.0,,,9377,
+2026-12-19T08:43:13Z,email-console,0.2.1,JZHJL <JZHJL@users.noreply.github.com>,,45862,"S/MIME mail toolkit: local CA, encrypted/signed/plain send, POP3 fetch, multi-account interactive CLI"
+2026-12-19T08:43:52Z,dex-connector-linkedin-ads,0.2.0,,MIT,108068,Ads connector for Dex Flows
+2026-12-19T08:45:21Z,dex-connector-lucid,0.3.0,,MIT,93771,Lucid connector for Dex Flows
+2026-12-19T08:47:02Z,dex-connector-meistertask,0.2.0,,MIT,140854,MeisterTask connector for Dex Flows
+2026-12-19T08:47:02Z,whiteline,0.1.0,,MIT,84873,Benchmark and manage local inference with llama.cpp and Ollama
+2026-12-19T08:48:00Z,cobweb-clustering,0.2.0,Emmanuel Desmontils,LGPL-2.1-or-later,84384,"COBWEB (Fisher, 1987) : clustering conceptuel incrémental, portage Python de la bibliothèque Java cobweb"
+2026-12-19T08:50:26Z,pdf-to-boxes,0.1.0,manhdt,,17491,Extract text and font bounding boxes from PDF pages.
+2026-12-19T08:52:15Z,hushpixel,1.0.0,Efe Altıntaş,MIT,26931,Hide encrypted messages in images that survive social-media recompression.
+2026-12-19T08:52:31Z,pentimenti,0.1.0,,Apache-2.0,126750,"Check what a code change really does: run the old and the new version and compare responses, database writes, emails, outgoing HTTP and files."
+2026-12-19T08:52:59Z,memfix212,1.0.0,,,14204,
+2026-12-19T08:54:35Z,oqr,0.0.1,Calvin Liang <me@calvin.sh>,Apache-2.0,15311761,"QR code generator and scanner: the smallest code for your data, styled SVG and PNG output, and a camera-grade reader"
+2026-12-19T08:57:10Z,dubant,1.2.0.post1,dkworks108 <dkworks108@gmail.com>,PolyForm-Noncommercial-1.0.0,100924,"DU UI (dubant) — Zero-config, safety-first localhost & terminal controller for ESP32 robots (Non-Commercial Use Only)"
+2026-12-19T08:57:37Z,vgmd,0.0.1,Damien Ciabrini <damien.ciabrini@gmail.com>,GPL-3.0-or-later,55761,VGM decoding library and tools
+2026-12-19T08:59:41Z,ocrmypdf-heocr,0.1.0,,Apache-2.0,31355,Local Hebrew OCR for OCRmyPDF with HeOCR
+2026-12-19T09:00:00Z,docling-heocr,0.1.0,,Apache-2.0,28835,Local Hebrew OCR and right-to-left column ordering for Docling
+2026-12-19T09:00:13Z,tracescript,0.1.0,The tracescript authors,Apache-2.0,215117,"A chronological, non-linear story script writer: comic and manga scripts that keep their timeline, from a brief or a screenplay, with any LLM."
+2026-12-19T09:00:30Z,gpuless-mcp,0.1.0,Landon87,Apache-2.0,21007,GPUless MCP server — run and train small AI models on ordinary CPUs. No GPU required.
+2026-12-19T09:00:49Z,yearscope,0.1.0,suzaku <satorulogic@gmail.com>,MIT,55110,Summarize each month of daily notes and draft a year review
+2026-12-19T09:02:33Z,disc-cleaner,0.1.1,coderaiser,MIT,77067,"Free disk space: clear the Bun cache, remove old Node versions, clear the nvm cache"
+2026-12-19T09:15:12Z,gitai-assistant,0.1.4,Saksham Bansal,MIT,67401,Agentic natural language Git and GitHub assistant powered by FastMCP and Groq
+2026-12-19T09:17:48Z,anima-core-engine,0.4.1,Seranalover,MIT,398026,"Dual-scope memory, hybrid BM25+ONNX retrieval, multi-dimensional affect, and scenario-isolated persona engine."
