@@ -1,0 +1,55 @@
+created_at,package,version,author,license,size,summary
+2026-12-19T17:19:35Z,sapic,0.1.0,Max,,44760,The Python interface of SAPIC.
+2026-12-19T17:20:17Z,sipai,0.1.0,Gustavo Garcia,MIT,136014,A small asyncio SIP stack for connecting phone calls to AI agents
+2026-12-19T17:20:20Z,topicboard-mcp,0.1.1,harry-water,MIT,75742,"Zero-dependency local SQLite-backed shared topic board (MCP + CLI) for multi-agent collaboration across Claude Code, Codex, Cursor, Antigravity, and WorkBuddy."
+2026-12-19T17:20:22Z,yoavl,0.1.4,,,7291,"A lightweight, cross-platform Python utility wrapper built on PyAutoGUI and JSON."
+2026-12-19T17:24:12Z,morrow,1.5.0,,MIT,5589214,"Python bindings for Morrow, a small deterministic sandboxed embeddable language"
+2026-12-19T17:25:40Z,percivalhq,0.2.0,Rijin Raju,,155531,Find and fix security holes in AI-built apps before you deploy. Local-first: your code and keys never leave your machine.
+2026-12-19T17:27:19Z,quantman,0.1.1,QuantMan contributors,GPL-3.0-or-later,1390404,"QuantMan: an open-source quantitative research agent — give it a research task and it returns a report whose every number can be traced to a result file (built on HelmOPC, formerly loadn; finhack / q…"
+2026-12-19T17:29:23Z,citechunk,0.2.1,Xinyang Wu,"MIT License Copyright (c) 2026 Xinyang Wu Permission is hereby granted, free of charge, to any pers…",114071,Turn hierarchical HTML into citation-ready chunks for RAG — standard library only.
+2026-12-19T17:29:50Z,kairnsdb,0.1.0,Keshav Singh,MIT,18106,KairnDB: 1-line drop-in zero-ETL columnar analytics and modular Substrait HTAP for existing SQLite databases
+2026-12-19T17:30:25Z,pyezgeyser,0.2.1,Babar Asghar,MIT,140862,"Async Python client for ezGeyser water heaters over the local network: status, schedules and controls."
+2026-12-19T17:32:31Z,encargos-tui,0.4.3,Marcelo Bezerra,MIT,70185,"Choose which disciplines to teach next term, ranked by your preferences"
+2026-12-19T17:34:55Z,aiov2-ctl,2026.12.19,Shane Rounce <shane@acemedia.ninja>,MIT,7499701,"Controller, tray, Ops app and Ops console for the uConsole HackerGadgets AIO v2 board"
+2026-12-19T17:36:48Z,semcache-sdk,0.1.0,Oonga Studio LTD,MIT,42383,Official Python SDK for Semcache semantic caching with optional client-side AES-256-GCM encryption.
+2026-12-19T17:39:22Z,fixmem,0.2.1,semcod,Apache-2.0,66946,RAM and storage lifecycle inspection plus project .cache declarations
+2026-12-19T17:40:13Z,ak-validation,0.5.0,Aliaksandr Karotki,Apache-2.0,31137,Provides data validation functionality
+2026-12-19T17:42:11Z,pkgvouch,0.1.1,,Apache-2.0,5524,"Polyglot pre-install package integrity, cryptographic provenance, and slopsquatting firewall."
+2026-12-19T17:42:23Z,crontab-lint,0.1.0,Thomas Faivre,MIT,112728,A linter for crontab files
+2026-12-19T17:45:52Z,secrets-kit,0.1.0,,MIT,105277,Typed local credentials for Python applications and command-line tools
+2026-12-19T17:46:38Z,radastra,0.1.0,Stealtharrow90,AGPL-3.0-or-later,1844744,"Persistent memory for AI assistants: Obsidian-compatible Markdown notes, a disposable SQLite index and a local MCP server."
+2026-12-19T17:48:01Z,dasrust,0.0.1,,MIT,45388781,"Rust implementations of dascore's spool, catalog, coordinates and lazy arrays"
+2026-12-19T17:48:19Z,mcp-lockfile-auditor,1.0.0,Sai Prasad Veluru,MIT,45201,"Pin MCP servers in a lockfile and audit them in CI for tool, description, and schema changes — the rug-pull check MCP is missing."
+2026-12-19T17:48:20Z,humanhand2sim,0.0.2,Phil Wang <lucidrains@gmail.com>,"MIT License Copyright (c) 2026 Phil Wang Permission is hereby granted, free of charge, to any perso…",248461,Implementation of HumanHand2Sim
+2026-12-19T17:50:51Z,agenium-document-store,0.1.0,agenium-dev,PolyForm-Noncommercial-1.0.0,26215,"Document Store, versioned documents over a plugin's own PostgreSQL tables: a save against a base, every version kept, one draft, publish, discard, retire, history and diff. A component an Agenium plu…"
+2026-12-19T17:52:47Z,llm-migration-diff,1.0.0,Sai Prasad Veluru,MIT,79456,"Run one golden dataset against an old and a new model and report only what flipped — pass-to-fail regressions, fail-to-pass improvements, and the token, latency, and cost deltas."
+2026-12-19T17:53:08Z,solvus,0.1.0,Alexander Tarashansky <alec@openevidence.com>,Apache-2.0,1696462,"Zero-tuning joint somatic variant, allele-specific copy-number, purity/ploidy, clonal structure, duplex ctDNA, and single-cell CNV caller."
+2026-12-19T17:53:11Z,apsidal,0.1.0,Alexander Tarashansky <alec@openevidence.com>,Apache-2.0,1409181,"Zero-tuning-knob, LD-mismatch-robust statistical fine-mapping, empirical-Bayes multi-trait colocalization, and variant-to-gene linking."
+2026-12-19T17:53:13Z,cupella,0.1.0,Alexander Tarashansky <atarashansky@openevidence.com>,Apache-2.0,154540,"Open-source, zero-tuning, entrapment-audited DIA/DDA mass-spectrometry proteomics engine"
+2026-12-19T17:54:21Z,token-budget-guard,1.0.0,Sai Prasad Veluru,MIT,47704,"Embed a per-user, per-feature, per-tenant token budget in your own application — reserve tokens before a model call, settle the actual usage after it, with no gateway or proxy to run."
+2026-12-19T17:54:28Z,littoral,0.1.0,Alexander Tarashansky <alec@openevidence.com>,Apache-2.0,102424,"Low-RAM, zero-tuning clinical metagenomics profiler, pathogen detector, strain resolver, and AMR profiler via collinear open-syncmer chaining and reverse-decoy FDR."
+2026-12-19T17:54:28Z,septum,0.1.0,Alexander Tarashansky <alec@openevidence.com>,Apache-2.0,5318587,Zero-tuning spatial transcript-to-cell segmentation for 2D and 3D subcellular spatial transcriptomics
+2026-12-19T17:54:46Z,wexample-remote-orm,1.0.1,weeger <contact@wexample.com>,MIT,4528,
+2026-12-19T17:55:00Z,pahoehoe,0.1.0,,MIT,16138706,"Slang-first Vulkan compute runtime, content-addressed SPIR-V cache, live shader editor, and Array API 2023.12"
+2026-12-19T17:55:47Z,llm-cassette-replay,1.0.1,Sai Prasad Veluru,MIT,37482,"Record LLM API calls once into secret-scrubbed cassettes and replay them deterministically in CI — no key, no cost, no flake."
+2026-12-19T17:59:54Z,llm-wf-skills,0.1.0,"Emmanuel Desmontils (adaptations) ; skills d'après Hermes Agent, obra/superpowers et leurs auteurs…",MIT,118134,"Pack de skills « methode » pour llm-wf : débogage, TDD, extraction d'actions, citations, wiki"
+2026-12-19T18:00:40Z,prompt-redactor,1.0.0,Sai Prasad Veluru,MIT,36261,"Reversible redaction for prompts, logs and test fixtures: replace personal data and secrets with stable placeholders before text leaves your process, and restore the originals in the response — local…"
+2026-12-19T18:00:53Z,tietopuu,0.1.0,,MIT,19896,"Tietopuu: a typed, human-readable tree data format"
+2026-12-19T18:00:58Z,tooltrip,0.0.1,Roko Torbarina <rokotorbarina9@gmail.com>,MIT,4575,Declarative invariant checks over LLM agent tool calls.
+2026-12-19T18:01:06Z,fieldscope,0.0.1,Roko Torbarina <rokotorbarina9@gmail.com>,MIT,4675,"Field-evaluation metrics for coding agents, derived from Claude Code hooks."
+2026-12-19T18:02:07Z,agent-config-compiler,1.0.0,Sai Prasad Veluru,MIT,41010,"One source of truth for AI coding-agent configuration: write agent.toml once and compile it to Claude Code, Cursor, VS Code, Codex, Gemini CLI and OpenCode formats, with a linter that fails CI on dri…"
+2026-12-19T18:02:25Z,synapses-pypi,8.0.0,Dimosthenis Michailidis <mrdimosthenis@hotmail.com>,MIT,33969,A lightweight library for neural networks that runs anywhere
+2026-12-19T18:03:24Z,rag-leak-tester,1.0.0,Sai Prasad Veluru,MIT,45324,"Canary-based cross-tenant leak tester for retrieval-augmented generation: plants uniquely marked documents per tenant and role, then probes every retrieval path and reports any document that crosses…"
+2026-12-19T18:04:21Z,prompt-prism,2.2.0,Roberto Sanchez,MIT,732467,"Prompt diagnostics, clause attribution, safe prompt pruning, and agent context-rot auditing (SKILL.md, CLAUDE.md, MCP tools) for LLMs."
+2026-12-19T18:06:32Z,cloudarq,0.0.1,Abdallah Khaldi,,3115,CloudArq command line. This first release only points to the real install.
+2026-12-19T18:06:50Z,pytest-pagewatch,0.1.0,,MIT,24600,"Catch API pagination cursors your code never followed, at runtime and in pytest."
+2026-12-19T18:08:22Z,iletops,0.1.0,Makrops,MIT,27060,İletops işlem e-postası API'si için Python istemcisi
+2026-12-19T18:11:10Z,vcti-profile,1.0.0,Visual Collaboration Technologies Inc.,LicenseRef-Proprietary,36905,Filesystem-backed named profiles with atomic persistence and active-profile selection.
+2026-12-19T18:13:26Z,openverb-tabular,0.1.0,,,5512,Profile and validate CSV and TSV data with OpenVerb
+2026-12-19T18:13:53Z,pzsaveman,0.1.0,Pandu POLUAN <pepoluan@gmail.com>,MPL-2.0,22160,Project Zomboid save manager
+2026-12-19T18:13:54Z,kk-dl,0.1.0,,"GNU AFFERO GENERAL PUBLIC LICENSE Version 3, 19 November 2007 Copyright (C) 2007 Free Software Foun…",1414603,"CLI downloader for KodeKloud courses, videos, resources, and quizzes"
+2026-12-19T18:14:11Z,pyentsoe-client,0.3.0,Hugo Morão <132693995+hmorao95@users.noreply.github.com>,MIT,206602,Python client for the ENTSO-E Transparency Platform API: day-ahead electricity prices by European bidding zone as pandas series.
+2026-12-19T18:15:03Z,pyentsog-client,0.2.0,Hugo Morão <132693995+hmorao95@users.noreply.github.com>,MIT,214261,"Python wrapper for the ENTSOG Transparency Platform: European gas flows, nominations, allocations, capacities, interconnection points and balancing zones."
+2026-12-19T18:15:07Z,avatcado-django,0.1.0,Remco de Jongh,MIT,40499,"Django forms, validators and testing tools for Avatcado VAT, GST and EORI checks"
+2026-12-19T18:15:32Z,medisearch-evidence,0.1.0,MediSearch <michal@medisearch.io>,MIT,34071,"Medical evidence search SDK for AI agents and clinical RAG: cited passages from PubMed/PMC, 1,092 guideline organizations (AHA/ACC, ESC, USPSTF, WHO, KDIGO), and FDA/EMA drug labels."
+2026-12-19T18:16:19Z,paschalion,1.0.0,Sergey Grishakov,MIT,25614,"Orthodox Pascha, moveable feasts and the paschal tables of the Typikon"
