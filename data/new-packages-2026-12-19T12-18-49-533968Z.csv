@@ -1,0 +1,24 @@
+created_at,package,version,author,license,size,summary
+2026-12-19T11:24:45Z,qbr,0.1.0,Gabriel Pires,MIT,42365,"Dados públicos do Banco Central, calendário de dias úteis e contas de CDI, na base 252 do mercado brasileiro."
+2026-12-19T11:25:02Z,worldcash,1.1.0,EURO INVESTING PAY LTD,MIT,57184,Official Python library for the World Cash API
+2026-12-19T11:25:41Z,srednia-ocen,0.1.0,,MIT,7293,"Obliczanie średniej ocen: arytmetyczna, ważona i czerwony pasek (polski system szkolny)"
+2026-12-19T11:29:08Z,minimindslab-csv-blank-cell-group-counts,0.1.0,MiniMindsLab,MIT,7967,"Count blank, null-like, and non-blank cell values per column in a CSV file or CSV text input."
+2026-12-19T11:32:53Z,geneleak,0.1.0,"Jose L. Mellina-Andreu, Alejandro Cisterna-Garcia, Juan A. Botia",MIT,3100360,Audit information leakage and build leakage-controlled splits for gene benchmarks
+2026-12-19T11:36:36Z,altopelago-note,0.1.0,,MIT,2434724,"Native Rust bindings for Note files and AEON, Telex and Film interchange"
+2026-12-19T11:38:16Z,detlab,0.2.0,zerotracedev,MIT,198816,Run attack techniques in throwaway Docker labs and measure which Sigma rules really detect them.
+2026-12-19T11:38:54Z,vld2-reader,0.1.0,,MIT,11849,Unofficial reader for Keyence VL-series .vld2 3D scan project files
+2026-12-19T11:41:45Z,keyhush,0.1.1,Vasanth289,MIT,48661,MCP server that lets AI agents read and edit .env files and dotfiles with every secret value masked.
+2026-12-19T11:48:02Z,aicad,0.1.0,DaniBytes,Apache-2.0,9081100,"AI-native parametric CAD in Python, on OpenCascade: parts that know how they are made, checked and fabricated"
+2026-12-19T11:49:08Z,optimum-ara,1.2.0,,,179562,Optimum Library for Ara Integration
+2026-12-19T11:55:01Z,test-mcp-server-andy,0.1.0,andybo,,9607,Add your description here
+2026-12-19T11:56:58Z,whenwhere,0.0.5,Thor Whalen,MIT,86896,"Spatio-temporal sanity checks for itineraries: dates within a trip, plausible hours and opening times, places consistent with where the traveller is, legs feasible by transport mode."
+2026-12-19T11:58:06Z,smart-face-recognition,1.2.1,,MIT,456024,"Local face search over your own photos (Streamlit, DeepFace/Buffalo_L, ChromaDB) – everything stays on your device."
+2026-12-19T11:59:10Z,guardbee,0.1.1,,Apache-2.0,6972844,Blocks prompt-injected tool calls with signed capabilities and a deterministic gate.
+2026-12-19T12:03:49Z,kosmic,2.0.0,,MIT,1792099,"Unified Kosmic scientific computing platform: C++20 lattice field theory core/stdlib, multi-backend runtime, DSL codegen, KODAT I/O, and Python tooling."
+2026-12-19T12:03:50Z,env-secret-guard,1.0.0,tlf2232003-lgtm,MIT,24230,"100% offline, zero-dependency .env & API key secret leak scanner (OpenAI, Anthropic, AWS, GitHub, Stripe, Slack, Solana, EVM, Binance, PEM) with masked output and .env drift checks."
+2026-12-19T12:05:14Z,pyminisearch,0.1.0,Abdul Moueed Alvi,MIT,51695,"Tiny in-memory full-text search for Python: prefix, fuzzy, boosting, BM25+. Indexes load in MiniSearch (JavaScript)."
+2026-12-19T12:05:46Z,rewindllm-cli,0.2.0,,MIT,141070,Local-first deterministic LLM time-travel debugger with KV-cache forking
+2026-12-19T12:08:17Z,clauq,0.1.0,Danesh Selwal,Apache-2.0,218342,Prediction sets and uncertainty estimates for probabilistic classifiers
+2026-12-19T12:14:10Z,visgrep,0.1.0,JoeyZhou,Apache-2.0,185214,"Zero-OCR local visual grep for scanned PDFs, financial charts & slides with 11.5KB/page 1-bit indexing."
+2026-12-19T12:17:36Z,fbgemm-xpu,0.10.0,"Alberto Gallegos Muro <alberto.gallegos.muro@intel.com>, Felipe Leza Alvarez <felipe.leza.alvarez@i…",BSD 3-Clause License Copyright (c) 2026 Intel Corporation. All Rights Reserved. Redistribution and…,40517207,FBGEMM XPU operators for Intel GPUs
+2026-12-19T12:17:59Z,korelex-aibom,0.6.3,Korelex,Apache-2.0,727950,"Find the AI models in a codebase, with proof."
