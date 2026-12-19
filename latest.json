@@ -1,27 +1,20 @@
 {
   "list": {
-    "count": 39,
-    "from": "2026-12-19T05:20:30.5982Z",
-    "path": "data/new-packages-2026-12-19T06-18-59-093751Z.csv",
-    "to": "2026-12-19T06:18:59.093751Z"
+    "count": 35,
+    "from": "2026-12-19T06:18:59.093751Z",
+    "path": "data/new-packages-2026-12-19T07-19-21-423527Z.csv",
+    "to": "2026-12-19T07:19:21.423527Z"
   },
   "pending": [
     {
       "attempts": 4,
-      "created_at": "2026-12-19T02:54:52Z",
-      "package": "officework-yomi",
-      "since": "2026-12-19T02:21:41.589666Z",
-      "version": null
-    },
-    {
-      "attempts": 3,
       "created_at": "2026-12-19T03:50:06Z",
       "package": "seinari-for-xgboost",
       "since": "2026-12-19T03:19:35.299156Z",
       "version": null
     }
   ],
-  "serial": 45363657,
+  "serial": 45364937,
   "source_truncated": false,
-  "window": "2026-12-19T06:18:59.093751Z"
+  "window": "2026-12-19T07:19:21.423527Z"
 }

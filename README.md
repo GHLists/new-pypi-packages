@@ -8,50 +8,46 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 06:18 UTC
+## Latest list — 2026-12-19 07:19 UTC
 
-New packages created between 2026-12-19 05:20 UTC and 2026-12-19 06:18 UTC.
+New packages created between 2026-12-19 06:18 UTC and 2026-12-19 07:19 UTC.
 
-[Full CSV](data/new-packages-2026-12-19T06-18-59-093751Z.csv)
+[Full CSV](data/new-packages-2026-12-19T07-19-21-423527Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-12-19 05:20:26 | [hayfind](https://pypi.org/project/hayfind/) | 0.1.6 | RazorII | 573.0 kB | Private search over what is on your Mac, indexed and searched on the Mac. Ask t… |
-| 2026-12-19 05:21:47 | [photon-mlx](https://pypi.org/project/photon-mlx/) | 0.1.0 |  | 34.6 kB | Experimental hierarchical PHOTON inference engine for Apple Silicon |
-| 2026-12-19 05:26:42 | [deploypia-py](https://pypi.org/project/deploypia-py/) | 0.0.2 |  | 15.9 kB | Deploypia Storage SDK for Python: upload, list, delete, move and build resized… |
-| 2026-12-19 05:28:04 | [followerdiff](https://pypi.org/project/followerdiff/) | 0.1.1 | ProfileMira | 45.8 kB | Offline tools for Instagram's own data download: who doesn't follow back, mutua… |
-| 2026-12-19 05:28:31 | [kh-tts](https://pypi.org/project/kh-tts/) | 0.1.0 | Sethar TyKun | 15.9 kB | Khmer text to speech: Khmer text to audio with kh-phonemizer (IPA) and an ONNX… |
-| 2026-12-19 05:34:26 | [foxx-core](https://pypi.org/project/foxx-core/) | 6.0.0 | arpit arya <arpitarya.me@gmai… | 626.9 kB | Foxx's shared core — the record format, the analyzer, config, the source plane… |
-| 2026-12-19 05:37:45 | [foxx-reader](https://pypi.org/project/foxx-reader/) | 6.0.0 | arpit arya <arpitarya.me@gmai… | 242.8 kB | Foxx's reader — rank, find and answer from a committed foxx index, refer includ… |
-| 2026-12-19 05:39:53 | [foxx-writer](https://pypi.org/project/foxx-writer/) | 6.0.0 | arpit arya <arpitarya.me@gmai… | 185.1 kB | Foxx's writer — ingest, setup, hooks and upkeep for a committed foxx index; no… |
-| 2026-12-19 05:40:21 | [dreamscale-livelink](https://pypi.org/project/dreamscale-livelink/) | 0.1.0a1 | Dreamscale Labs | 6.0 MB | Dreamscale live link: the transport 4.1 QUIC-datagram lanes, pacer and FEC (Rus… |
-| 2026-12-19 05:41:23 | [foxx-engine](https://pypi.org/project/foxx-engine/) | 6.0.0 | arpit arya <arpitarya.me@gmai… | 52.1 MB | foxx (pronounced "fox") — the index for the playbook of how an AI agent should… |
-| 2026-12-19 05:42:47 | [foxx-decoder-config](https://pypi.org/project/foxx-decoder-config/) | 6.0.0 | arpit arya <arpitarya.me@gmai… | 8.9 kB | Foxx decoder package: configuration files — TOML, YAML, INI. |
-| 2026-12-19 05:43:58 | [foxx-decoder-drawio](https://pypi.org/project/foxx-decoder-drawio/) | 6.0.0 | arpit arya <arpitarya.me@gmai… | 4.5 kB | Foxx decoder package: draw.io diagrams. |
-| 2026-12-19 05:45:17 | [foxx-decoder-html](https://pypi.org/project/foxx-decoder-html/) | 6.0.0 | arpit arya <arpitarya.me@gmai… | 7.6 kB | Foxx decoder package: HTML. |
-| 2026-12-19 05:46:43 | [foxx-decoder-image](https://pypi.org/project/foxx-decoder-image/) | 6.0.0 | arpit arya <arpitarya.me@gmai… | 7.0 kB | Foxx decoder package: images — the text and metadata a PNG, JPEG or GIF carries. |
-| 2026-12-19 05:48:05 | [foxx-decoder-json](https://pypi.org/project/foxx-decoder-json/) | 6.0.0 | arpit arya <arpitarya.me@gmai… | 9.8 kB | Foxx decoder package: JSON and JSON Lines. |
-| 2026-12-19 05:49:36 | [foxx-decoder-mail](https://pypi.org/project/foxx-decoder-mail/) | 6.0.0 | arpit arya <arpitarya.me@gmai… | 6.3 kB | Foxx decoder package: mail — single messages and mbox archives. |
-| 2026-12-19 05:50:36 | [foxx-decoder-office](https://pypi.org/project/foxx-decoder-office/) | 6.0.0 | arpit arya <arpitarya.me@gmai… | 8.2 kB | Foxx decoder package: Office documents — Word and PowerPoint. |
-| 2026-12-19 05:51:01 | [semantic-search-cli](https://pypi.org/project/semantic-search-cli/) | 0.0.1 | Esteban Calabria | 97.2 kB | Local semantic document search from the command line |
-| 2026-12-19 05:52:02 | [foxx-decoder-pdf](https://pypi.org/project/foxx-decoder-pdf/) | 6.0.0 | arpit arya <arpitarya.me@gmai… | 7.2 kB | Foxx decoder package: PDF. |
-| 2026-12-19 05:53:19 | [foxx-decoder-rtf](https://pypi.org/project/foxx-decoder-rtf/) | 6.0.0 | arpit arya <arpitarya.me@gmai… | 5.1 kB | Foxx decoder package: Rich Text Format. |
-| 2026-12-19 05:54:34 | [foxx-decoder-sheet](https://pypi.org/project/foxx-decoder-sheet/) | 6.0.0 | arpit arya <arpitarya.me@gmai… | 10.6 kB | Foxx decoder package: spreadsheets — Excel workbooks, CSV and TSV. |
-| 2026-12-19 05:55:51 | [foxx-decoder-svg](https://pypi.org/project/foxx-decoder-svg/) | 6.0.0 | arpit arya <arpitarya.me@gmai… | 4.1 kB | Foxx decoder package: SVG drawings. |
-| 2026-12-19 05:57:00 | [foxx-decoder-xml](https://pypi.org/project/foxx-decoder-xml/) | 6.0.0 | arpit arya <arpitarya.me@gmai… | 4.1 kB | Foxx decoder package: XML. |
-| 2026-12-19 05:57:23 | [strato](https://pypi.org/project/strato/) | 0.1.0 | Krishna Penukonda <krishna@pe… | 40.8 MB | Find blocking calls in async Python, including calls hidden behind synchronous… |
-| 2026-12-19 05:58:22 | [foxx-extension-table](https://pypi.org/project/foxx-extension-table/) | 6.0.0 | arpit arya <arpitarya.me@gmai… | 6.7 kB | Foxx extension package: the table extension the HTML, sheet and office decoders… |
-| 2026-12-19 05:59:30 | [schlage-ble](https://pypi.org/project/schlage-ble/) | 0.1.0 |  | 11.6 kB | Local Bluetooth client for Schlage Sense deadbolts |
-| 2026-12-19 05:59:32 | [foxx-fetcher-cdp](https://pypi.org/project/foxx-fetcher-cdp/) | 6.0.0 | arpit arya <arpitarya.me@gmai… | 20.9 kB | Foxx fetcher package: your signed-in Chrome, over the DevTools protocol. |
-| 2026-12-19 06:00:53 | [patinir](https://pypi.org/project/patinir/) | 0.8.0 | Wouter Saelens <wouter.saelen… | 186.1 kB | A genome viewer for chromatin landscapes: accessibility per group of cells, gen… |
-| 2026-12-19 06:01:13 | [foxx-fetcher-http](https://pypi.org/project/foxx-fetcher-http/) | 6.0.0 | arpit arya <arpitarya.me@gmai… | 7.5 kB | Foxx fetcher package: a plain HTTP GET, standard library only. |
-| 2026-12-19 06:01:47 | [actmark](https://pypi.org/project/actmark/) | 0.1.0 |  | 381.3 kB | ActMark - signed, timestamped, append-only records anyone can verify offline: p… |
-| 2026-12-19 06:02:10 | [qatlib](https://pypi.org/project/qatlib/) | 0.7.0 |  | 1.7 MB | Qatlib Tools for Lean 4 projects |
-| 2026-12-19 06:04:54 | [lunaxgram](https://pypi.org/project/lunaxgram/) | 2.0.0 |  | 32.5 kB | Python library for LunaxGram bots |
-| 2026-12-19 06:07:45 | [footfault](https://pypi.org/project/footfault/) | 0.1.0 | Takashi Iwamoto | 17.5 kB | Run your code once for each way one of its outside calls can fail, and check wh… |
-| 2026-12-19 06:09:48 | [hanuman-cli](https://pypi.org/project/hanuman-cli/) | 0.1.0a1 | shivtej1505 | 346.3 kB | Read-only AWS security scanner: one command, an HTML health report with suggest… |
-| 2026-12-19 06:10:14 | [cheesedb](https://pypi.org/project/cheesedb/) | 0.1.1 |  | 38.2 kB | Python client for the cheesedb server: provenance-aware, revocable memory for A… |
-| 2026-12-19 06:14:54 | [qorin-ui](https://pypi.org/project/qorin-ui/) | 1.0.0 |  | 2.7 kB | Lightweight Python helpers. |
-| 2026-12-19 06:15:07 | [ostro](https://pypi.org/project/ostro/) | 0.0.1 |  | 2.1 kB | An agent framework in which everything is a plugin. |
-| 2026-12-19 06:15:09 | [shiftlens](https://pypi.org/project/shiftlens/) | 0.2.0 | Kinjal Goswami | 13.6 kB | Send chatbot prompts and responses to ShiftLens, which catches regressions and… |
-| 2026-12-19 06:15:41 | [scai-interview-drill](https://pypi.org/project/scai-interview-drill/) | 0.1.0 |  | 4.4 kB | An offline CLI for practicing interview questions and follow-ups |
+| 2026-12-19 06:19:46 | [callorder](https://pypi.org/project/callorder/) | 0.1.0 |  | 7.4 MB | Order Python modules top-down, most important code first: public definitions, t… |
+| 2026-12-19 06:19:55 | [specular-cli](https://pypi.org/project/specular-cli/) | 1.7.0 |  | 2.4 MB | Specular: a framework for finding deep bugs in system code using TLA+. |
+| 2026-12-19 06:26:00 | [othernine](https://pypi.org/project/othernine/) | 0.2.0 | Salil Marath Ponmadom | 162.7 kB | After you lose the ball: whose run home matters most, and did he make it? A val… |
+| 2026-12-19 06:26:06 | [block-puzzle-torture](https://pypi.org/project/block-puzzle-torture/) | 0.1.0 | Sherotree | 55.6 kB | Zero-dependency Python core for Block Puzzle Torture: polyomino geometry, exact… |
+| 2026-12-19 06:26:47 | [synapse-connect](https://pypi.org/project/synapse-connect/) | 0.0.0 |  | 1.6 kB | Reserved for the Synapse SDK. Not released yet. |
+| 2026-12-19 06:27:35 | [preate](https://pypi.org/project/preate/) | 1.0.0 | Diogo Ferrari <diogoferrari@g… | 141.2 kB | Pre-exposure Strata Average Treatment Effects |
+| 2026-12-19 06:28:23 | [ignoredebt](https://pypi.org/project/ignoredebt/) | 0.2.0a1 |  | 359.7 kB | Review Trivy vulnerability ignore rules against a declared set of scan reports. |
+| 2026-12-19 06:31:03 | [swiss-shab-signals](https://pypi.org/project/swiss-shab-signals/) | 0.1.0 | devlo | 19.9 kB | Swiss company trigger events (new registrations, changes, deletions by canton a… |
+| 2026-12-19 06:31:28 | [zhizone](https://pypi.org/project/zhizone/) | 0.1.0 |  | 71.4 kB | Deterministic 4-stage incremental verification engine (6 Core + 2 System + Pyth… |
+| 2026-12-19 06:31:34 | [rms-web-api](https://pypi.org/project/rms-web-api/) | 0.0.1 |  | 138.3 kB | Pure Python client for Rakuten RMS WEB API (all API categories, JSON + XML) |
+| 2026-12-19 06:32:05 | [dopbase-sdk](https://pypi.org/project/dopbase-sdk/) | 0.1.0 | Dopbase <dev@dopbase.com> | 122.9 kB | Load secrets and environment variables at runtime from Dopbase, the self-hosted… |
+| 2026-12-19 06:35:04 | [meanwhile-mwc](https://pypi.org/project/meanwhile-mwc/) | 0.2.0 |  | 3.9 MB | Standalone Meanwhile blueprint compiler (mwc) |
+| 2026-12-19 06:35:04 | [meanwhile-v2](https://pypi.org/project/meanwhile-v2/) | 0.2.0 |  | 36.1 MB | Native graph runtime for Meanwhile Server |
+| 2026-12-19 06:36:08 | [mobix](https://pypi.org/project/mobix/) | 0.3.1 | Xudoyberdi Egamberdiyev | 134.7 kB | Build Android apps in Python, the Django way: routing, models, live preview win… |
+| 2026-12-19 06:36:12 | [meanwhile-server](https://pypi.org/project/meanwhile-server/) | 0.2.0 |  | 415.5 kB | Meanwhile blueprint-driven graph runtime, local Studio and HTTP server |
+| 2026-12-19 06:39:14 | [markdown-email](https://pypi.org/project/markdown-email/) | 0.1.0 |  | 28.0 kB | Markdown 邮件发送工具：用 .md 文件持久化邮件正文，组织内多账户共用 |
+| 2026-12-19 06:39:42 | [ai-action-gate](https://pypi.org/project/ai-action-gate/) | 0.7.0 | Yuanji Hengyi (ZONGYUAN-ROOT) | 117.2 kB | AI Action Gate - graded authorization & approval gate for AI agent actions (L0-… |
+| 2026-12-19 06:41:53 | [llama-index-tools-agentsvc](https://pypi.org/project/llama-index-tools-agentsvc/) | 0.1.0 | "agentsvc.io" <agents@agentsv… | 13.7 kB | LlamaIndex tools integration for agentsvc.io: pay-per-call web search, scraping… |
+| 2026-12-19 06:50:44 | [agentsku-researcher](https://pypi.org/project/agentsku-researcher/) | 0.1.0 |  | 47.2 kB | Grounded product research for shopping agents: quick review and sizing answers… |
+| 2026-12-19 06:52:12 | [geometricsystems-mcp](https://pypi.org/project/geometricsystems-mcp/) | 1.3.1 | GeoMetric Systems <dev@geomet… | 65.8 kB | Official Model Context Protocol (MCP) server for the GeoMetric Systems Geospati… |
+| 2026-12-19 06:52:37 | [isocue](https://pypi.org/project/isocue/) | 0.1.0 |  | 50.7 kB | Isocue: the real-time human layer for multimodal AI (Apache-2.0 BehaviorStream… |
+| 2026-12-19 07:03:04 | [decimalplus](https://pypi.org/project/decimalplus/) | 0.1.0 | MatTaku | 51.0 kB | A batteries-included extension of Python's standard math module. |
+| 2026-12-19 07:05:14 | [upmyapp_client](https://pypi.org/project/upmyapp_client/) | 0.1.0 | Igor `idle sign` Starikov <id… | 15.8 kB | Python client for UMA (upmyapp). |
+| 2026-12-19 07:06:35 | [licenpro](https://pypi.org/project/licenpro/) | 1.19.1 | LicenPro | 13.6 MB | LicenPro software licensing for Python: the LicenPro SDK's native library with… |
+| 2026-12-19 07:07:08 | [rdxheal201](https://pypi.org/project/rdxheal201/) | 1.0.0 |  | 7.7 kB |  |
+| 2026-12-19 07:07:52 | [neurassemble](https://pypi.org/project/neurassemble/) | 0.1.0 | Sanyam Asthana | 64.2 kB | Like assembly for transformers |
+| 2026-12-19 07:09:21 | [rdxheal202](https://pypi.org/project/rdxheal202/) | 1.0.0 |  | 10.2 kB |  |
+| 2026-12-19 07:09:26 | [claude-api-wrapper](https://pypi.org/project/claude-api-wrapper/) | 1.0.0 |  | 34.9 kB | OpenAI/Anthropic-compatible API gateway for Claude Code CLI headless mode |
+| 2026-12-19 07:10:07 | [llm-nimbus](https://pypi.org/project/llm-nimbus/) | 0.1.0 | Glen Liu, Muxin Tian, Yiyu Li… | 127.5 kB | SLO-aware routing of LLM requests between one local engine and a remote provide… |
+| 2026-12-19 07:12:21 | [pill-bigcapital](https://pypi.org/project/pill-bigcapital/) | 0.1.0 | Pill Technologies OÜ | 29.3 kB | A command line for a self-hosted Bigcapital's REST API: chart of accounts, stat… |
+| 2026-12-19 07:14:38 | [agent-consequence-gate](https://pypi.org/project/agent-consequence-gate/) | 0.1.0 |  | 108.7 kB | A governance layer that decides whether an agent's tool call is allowed to exec… |
+| 2026-12-19 07:16:57 | [tspack](https://pypi.org/project/tspack/) | 2.0.0 |  | 1.2 MB | Every tree-sitter grammar you need, compiled into one small extension module |
+| 2026-12-19 07:17:10 | [qorin-widgets](https://pypi.org/project/qorin-widgets/) | 1.0.0 | qorin labs | 3.9 kB | Handy UI widgets and utilities for Python. |
+| 2026-12-19 07:18:50 | [rdxstealth203](https://pypi.org/project/rdxstealth203/) | 1.0.0 |  | 10.8 kB |  |
+| 2026-12-19 07:18:56 | [pyfetchtv](https://pypi.org/project/pyfetchtv/) | 0.7.2 | Hamish McNeish | 57.0 kB | Unofficial Python client for Fetch TV set-top boxes: control, guide, recordings… |
