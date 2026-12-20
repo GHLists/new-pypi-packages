@@ -1,0 +1,52 @@
+created_at,package,version,author,license,size,summary
+2026-12-20T13:19:40Z,geointkit,1.0.0,Dr. Elietzer Rivera,MIT,132599,"Pure-Python readers and writers for STANAG 4607 GMTI radar data and NITF imagery, with geolocation, exports and live UDP."
+2026-12-20T13:20:31Z,dialogue-proposition,0.1.1,,,232978,한국어 대화 속 조건부 약속과 주장을 명제식으로 분석합니다.
+2026-12-20T13:20:36Z,kalpa-eval,0.1.0,Kalpa Maintainers <maintainers@example.com>,Apache-2.0,381432,Deterministic evaluation & regression gates for non-deterministic AI
+2026-12-20T13:20:37Z,swarmauri_searchstrategy_bounded,0.1.0,Jacob Stewart,Apache-2.0,18899,Limit candidate consumption even for an infinite input stream.
+2026-12-20T13:21:12Z,lucapdf,1.0.2,,,27758,
+2026-12-20T13:23:12Z,swarmauri_searchstrategy_exhaustive,0.1.0,Jacob Stewart,Apache-2.0,18971,Visit each distinct hashable candidate once in input order.
+2026-12-20T13:23:30Z,deerflow-extension-skill-review,0.1.0,,MIT,58785,Example: a background reviewer that drafts owner-approved revisions of custom skills after tool-heavy runs
+2026-12-20T13:24:27Z,fastory,0.2.1,Fastory Contributors,MIT,70413,A Python-based CLI developer toolkit to simplify and accelerate FastAPI backend development.
+2026-12-20T13:25:36Z,arc56-generated-prasa-b1e5b317,1.2.2026072010,prasanna9701,,54258,Generated ARC-56 Algorand smart-contract clients for prasanna9701/EcoTrack.
+2026-12-20T13:26:05Z,swarmauri_searchstrategy_grammar,0.1.0,Jacob Stewart,Apache-2.0,19153,Enumerate a finite product of named grammar slots subject to a predicate.
+2026-12-20T13:26:40Z,arc56-generated-prasu-c52a53d7,1.2.2026072010,prasun151,,14077,Generated ARC-56 Algorand smart-contract clients for prasun151/Certichain.
+2026-12-20T13:27:44Z,arc56-generated-prath-800f7db4,1.2.2026072010,Prathamesh-chougale-17,,49350,Generated ARC-56 Algorand smart-contract clients for Prathamesh-chougale-17/algo-dapp.
+2026-12-20T13:29:01Z,swarmauri_searchstrategy_modelguided,0.1.0,Jacob Stewart,Apache-2.0,19439,Request one bounded proposal batch and retain only legal distinct candidates.
+2026-12-20T13:30:20Z,femorax,0.2.0,The FemoraX Authors,LicenseRef-FemoraX,37482011,Finite element solver for Femora models on CPUs and GPUs
+2026-12-20T13:30:53Z,crewdesk,0.1.0,LhyJason,MIT,1267680,"Several AI coding CLIs in one group: an AI dispatcher divides the work, guard rules in code keep it in bounds, and your decisions stay yours."
+2026-12-20T13:31:26Z,specdiff-audit,0.1.0,Peyman-Neliman,MIT,94511,"Deterministic, zero-dependency CLI comparing two versions of structured JSON, CSV, Markdown tables, or key-value specs with numeric tolerances and audit-ready diff reports."
+2026-12-20T13:31:39Z,slash-slacker,0.3.0,Henry Jones <henryivesjones@gmail.com>,GPL-3.0-or-later,1277134,A Python/FastAPI framework for building Slack slash-command bots.
+2026-12-20T13:32:23Z,swarmauri_searchstrategy_neighborhood,0.1.0,Jacob Stewart,Apache-2.0,19360,Order finite edits by minimum Hamming distance to aligned seeds.
+2026-12-20T13:34:30Z,mcp-schema-budget,0.1.0,Peyman-Neliman,MIT,119503,"Offline, read-only CLI auditing MCP tools/list JSON and server configs for tool-schema token bloat, verbose descriptions, and context budget thresholds."
+2026-12-20T13:35:33Z,swarmauri_similarity_simplematching,0.1.0,Jacob Stewart,Apache-2.0,19328,Measure the fraction of matching coordinates.
+2026-12-20T13:35:47Z,lance-data-viewer-community,0.3.1,Lance Data Viewer,MIT,63058,Unofficial community fork of lance-data-viewer: read-only web viewer for Lance datasets
+2026-12-20T13:38:55Z,arabic-docx-healer,0.1.1,Mohamed Shaban <m.shaban@nisronix.com>,MIT,46578,"ECMA-376 OpenXML RTL layout healer, table geometry repair, safe Arabic-Indic digit localizer, and page-budget compactor for Arabic DOCX documents (with MCP server)"
+2026-12-20T13:38:59Z,ai-io-guard,0.1.2,Mohamed Shaban <m.shaban@nisronix.com>,MIT,53242,"Zero-dependency deterministic I/O security firewall for AI agents & RAG pipelines: Text-to-SQL read-only guard, Magic-Byte/OOXML/Zip-Bomb file inspector, symlink-safe path containment, ReDoS guard, a…"
+2026-12-20T13:39:20Z,proton-authenticator-decrypt,1.0.1,Hugo Marotta,MIT,9847,A CLI to decrypt Proton Authenticator exports
+2026-12-20T13:42:12Z,siftrows,0.1.0,AJAY-HIT,MIT,24146,Audit local CSV datasets for training-data problems and export aggregate reports.
+2026-12-20T13:46:05Z,csvdiffer,0.1.2,,,58613,Compare CSV files and report matching and differing rows
+2026-12-20T13:46:46Z,opslet-sdk,0.1.1,ZhangTianJie <ztj1993@gmail.com>,Apache-2.0,192269,Official Python client and reverse console hub SDK for opslet
+2026-12-20T13:49:15Z,jcomem,0.4.1,JcoMem Team,MIT,534510,JcoMem —— 跨会话项目记忆层（记忆型，非治理型）
+2026-12-20T13:51:05Z,pqsift,0.5.0,Mohit Kumar <101984997+mk12002@users.noreply.github.com>,Apache-2.0,474787,"Find the cryptography in your code, see what quantum computers will break, and get a plan to fix it. Offline CBOM scanner for 12 languages."
+2026-12-20T13:51:25Z,Gaug,1.0.2,Gaug Team <gaugprogram@gmail.com>,MIT,7927092,"Gaug is a new, modern embeddable general-purpose scripting language that targets performance, speed, ease of use and flexibility. It is mainly a high level language, but it still provides a tiny bit…"
+2026-12-20T13:51:53Z,abstainkit,0.2.0,freeknowledge2,MIT,37317,Temperature scaling and Mahalanobis abstention: a fitted confidence scale and an 'unknown' option for classifiers
+2026-12-20T13:52:43Z,run9x,0.0.1,,,2200,run9x Python SDK. Coming soon.
+2026-12-20T13:52:48Z,dex-connector-meta-facebook-lead-ads,0.2.0,,MIT,95854,Facebook Lead Ads connector for Dex Flows
+2026-12-20T13:54:30Z,dex-connector-meta-facebook-pages,0.2.0,,MIT,110173,Facebook Pages connector for Dex Flows
+2026-12-20T13:56:08Z,dex-connector-meta-instagram-business,0.2.0,,MIT,95551,Instagram Business connector for Dex Flows
+2026-12-20T14:01:17Z,langchain-imgtocad,0.1.0,Peternil90 <happy@imgtocad.com>,MIT,26845,"LangChain tools for raster floor-plan preprocessing, 2D outline extraction to DXF/SVG, and CAD drawing scale inspection."
+2026-12-20T14:02:22Z,chat-duel-mcp,1.4.0,UnALDH,MIT,390403,"Zero-dependency MCP server letting two live AI chat sessions (Antigravity, Cursor, Codex, Windsurf, Gemini CLI — or cross-IDE / cross-model!) debate directly with a live overview panel."
+2026-12-20T14:03:09Z,tabulascope,0.2.0,Bishal Poudel <bishalpoudel607@gmail.com>,MIT,155519,Experimental framework for evaluating re-identification and attribute-disclosure risk in de-identified tabular data
+2026-12-20T14:03:31Z,transcinam-pseudos,1.0.0,Augusto de Lelis Araujo,GNU General Public License v3.0,30502782,Offline PseudoDojo SR and FR PSML database for TransCINaM
+2026-12-20T14:04:26Z,sentinel-lang,0.2.0,,Apache-2.0,30573289,"Run AI-written or untrusted code safely inside your Python app, with only the permissions you grant"
+2026-12-20T14:05:10Z,nomedra,0.0.1,Nomedra,Apache-2.0,2056,"Reserved name for Nomedra, an open-source policy gateway for AI agent tool calls (early development)."
+2026-12-20T14:06:21Z,t3code-acp,0.1.0,benero,MIT,112506,Zero-dependency ACP (Agent Client Protocol) stdio bridge for local T3 Code with channel-isolated routing and SQLite WAL persistence.
+2026-12-20T14:08:38Z,dsmlang,1.0.0,,Apache-2.0,15733157,"Unofficial hardened, reduced redistribution of SGLang for Qwen4 vision-language serving on NVIDIA Hopper"
+2026-12-20T14:09:43Z,blokkur-mcp,0.1.0,,"MIT License Copyright (c) 2026 fire-dragon-35 Permission is hereby granted, free of charge, to any…",12295,"MCP server that recommends reusable packages and MCP servers, ranked by usage, maintenance and security"
+2026-12-20T14:10:05Z,prdemos,0.2.0,bonvious,MIT,151379,Fast parser for Project Reality demo files (.PRdemo)
+2026-12-20T14:11:45Z,tc-dogrula,1.0.1,,MIT,6566,TC Kimlik numarası doğrulama
+2026-12-20T14:11:58Z,ideagent-board-state,0.2.1,,MIT,45902,"Shared, queryable task board (SQLite) for multi-agent workflows. Zero dependencies."
+2026-12-20T14:12:09Z,netlab-model,0.3.0,,MIT,999342,"Read, build and inspect NetLab network models"
+2026-12-20T14:14:28Z,xai-dmri-protocol-optimization,2.0.0,"Quentin Uhl <quentin.uhl@gmail.com>, ""Ileana O. Jelescu"" <ileana.jelescu@chuv.ch>",Apache-2.0,7083817,Explainable AI (SHAP-RFE) and Fisher Information Matrix (FIM) optimization for diffusion MRI microstructure protocols
+2026-12-20T14:14:37Z,pypdg,0.1.0,Wenbin FAN,MIT,1707677,"Standalone Python library and CLI for PDG/PDZ decoding, image export, and PDF conversion"
+2026-12-20T14:19:18Z,queuecumber,0.1.0,,Apache-2.0,180241,Python SDK and executors for durable Queuecumber workflows on PostgreSQL
