@@ -1,0 +1,38 @@
+created_at,package,version,author,license,size,summary
+2026-12-20T04:33:07Z,cellenv-envelope,0.1.0,"""myeongjin.ji"" <mjinttt@gmail.com>",Apache-2.0,60907,"Safety envelope for neural stimulation: policy stacking, per-pulse guard and a hash-chained audit log. Standard library only."
+2026-12-20T05:19:01Z,fast-logd-mq,0.3.0,,"MIT License Copyright (c) 2026 fast-logd-mq contributors Permission is hereby granted, free of char…",279927,"Message-queue and task-queue audit logging (Celery, Taskiq, ARQ, Dramatiq, Redis Streams/PubSub, Kafka, RabbitMQ, NATS, manual primitives) with W3C Trace Context, deterministic sampling, and fast-log…"
+2026-12-20T05:19:32Z,swarmauri_distribution_bernoulli,0.1.0,Jacob Stewart,Apache-2.0,18868,Represent two possible outcomes with a fixed probability of success.
+2026-12-20T05:20:04Z,zipsr-adamw,0.1.0,ZipSR-AdamW Authors,Apache-2.0,91415,"Masterless BF16 + 4-bit stochastic-rounded AdamW optimizer with block-128 quantization, Triton v3 kernels, chunked linear cross-entropy, and PyTorch distributed integrations."
+2026-12-20T05:22:30Z,swarmauri_evaluator_package_readiness,0.1.0,Jacob Stewart,Apache-2.0,32121,"Inspect SDK package declarations, workspace membership and evidence without executing package code."
+2026-12-20T05:26:09Z,scilang-algebraical,2026.12.0,René Chenard <rene.chenard.1@ulaval.ca>,MIT,11123541,"AlgebraicAL — a header-only, constexpr C++20 library for exact and algebraic computation: arbitrary-precision integers and rationals, number theory, finite fields, polynomials, exact linear algebra"
+2026-12-20T05:26:43Z,swarmauri_knowledgearchive_capability,0.1.0,Jacob Stewart,Apache-2.0,19589,Track demonstrated capabilities and their source revisions.
+2026-12-20T05:29:27Z,swarmauri_knowledgearchive_negative,0.1.0,Jacob Stewart,Apache-2.0,19477,"Record failed candidates under a fixed parent, policy and case digest."
+2026-12-20T05:32:34Z,swarmauri_measurement_conformance,0.1.0,Jacob Stewart,Apache-2.0,19211,Measure the fraction of satisfied policy rules from explicit compliance decisions.
+2026-12-20T05:35:26Z,swarmauri_measurement_confusionmatrix,0.1.0,Jacob Stewart,Apache-2.0,19485,Count distinct positive labels and optional true negatives in a declared universe.
+2026-12-20T05:36:15Z,finshield-deerflow,0.12.9,FinSAFE maintainers,MIT,42021,FinShield native sandbox provider for DeerFlow
+2026-12-20T05:38:29Z,swarmauri_measurement_consistency,0.1.0,Jacob Stewart,Apache-2.0,19203,Measure the fraction of agreements between two representations of the same fact.
+2026-12-20T05:40:07Z,umbra-cli,0.37.1,,Apache-2.0,2456368,Local context and predictive assistance for coding agents
+2026-12-20T05:41:31Z,swarmauri_measurement_correctness,0.1.0,Jacob Stewart,Apache-2.0,19185,Measure the fraction of matches between observed results and expected outputs.
+2026-12-20T05:41:32Z,DCK-Toolkit,0.3.0a1,DeckCoder,MIT,66760,"Contratos, CQRS, datos, validacion y clientes HTTP de DeckCoder Toolkit"
+2026-12-20T05:44:21Z,swarmauri_measurement_coverage,0.1.0,Jacob Stewart,Apache-2.0,19124,Measure the fraction of exercised units in the declared scope.
+2026-12-20T05:47:03Z,nwx,0.0.1a1,NuwaMatrix Team,Apache-2.0,1487,Official nwx Python package (Alpha pre-release). Coming soon.
+2026-12-20T05:47:05Z,nuwamatrix,0.0.1a1,NuwaMatrix Team,Apache-2.0,1580,Official NuwaMatrix Python package (Alpha pre-release). Coming soon.
+2026-12-20T05:47:14Z,prion-incubation,1.0.0,"Cameron Hopkinson, Thomas Mourier, Kenny Wong",MIT,91248,Branching-process model of prion incubation periods with multiplicative host heterogeneity
+2026-12-20T05:47:23Z,swarmauri_measurement_drift,0.1.0,Jacob Stewart,Apache-2.0,18967,Measure the fraction of values that differ from the approved reference.
+2026-12-20T05:49:59Z,swarmauri_measurement_freshness,0.1.0,Jacob Stewart,Apache-2.0,19353,Measure the fraction of observations at or below their maximum age in seconds.
+2026-12-20T05:52:35Z,swarmauri_measurement_hitrateatk,0.1.0,Jacob Stewart,Apache-2.0,19213,Measure actionable cases with a relevant item among the first k recommendations.
+2026-12-20T05:52:48Z,cellenv-protocol,0.1.0,"""myeongjin.ji"" <mjinttt@gmail.com>",Apache-2.0,26845,"Outbound-only device agent protocol for cellenv-server: hello, heartbeat, assign, results."
+2026-12-20T05:53:15Z,chainlab,0.2.0,Simo Ka,MIT,220899,"Self-hosted multi-chain interaction and analysis over your own nodes. No explorers, no hosted RPC, no paid services."
+2026-12-20T05:54:42Z,konomanoasa-tree-sitter-go,0.1.0,,MIT,171527,Tree-sitter grammar for Go.
+2026-12-20T05:54:49Z,vectorcompiler,6.1.0,VectorCompiler Contributors,Apache-2.0,201610,"Drop-in universal executable head SDK, interleaved latent runtime, and constrained logit-masking oracle for VectorCompiler / Manifold"
+2026-12-20T05:55:00Z,swarmauri_measurement_normalizeddeficiency,0.1.0,Jacob Stewart,Apache-2.0,19720,Calculate weighted root mean square distance from complete quality.
+2026-12-20T06:02:21Z,agsy,0.5.1,stevethetechguy,MIT,22312,"Write your AI coding agents once. Use them in Claude Code, Codex, Gemini CLI and Grok Build."
+2026-12-20T06:06:32Z,belige,0.0.1,Jacky <jacky@gmail.com>,MIT,87904569,package
+2026-12-20T06:07:18Z,posteriorcheck,0.1.0,Ishita Kale,"MIT License Copyright (c) 2026 Ishita Kale Permission is hereby granted, free of charge, to any per…",63046,Calibration and reference-posterior checks for simulation-based inference
+2026-12-20T06:09:42Z,algo-qed,0.1.0,ALGO(qed) Contributors,MIT,167562,ALGO(qed) — Universal Formal Software Verification Engine. Beyond testing. Towards proof.
+2026-12-20T06:10:55Z,tree-sitter-kambr,0.8.0,Kieran Hannigan,LicenseRef-MIT-SLOP,131352,"Tree-sitter grammar for Kambr, a vector-first SIMD language"
+2026-12-20T06:11:04Z,methodtrace,0.2.1,Dae Yun Jeong,MIT,573534,Rule-based tool that finds where papers report their methods (first profile: thematic synthesis)
+2026-12-20T06:11:12Z,ascendrsi,0.0.1,AscendRSI Contributors,Apache-2.0,609492,Server and Client control plane for AscendRSI
+2026-12-20T06:17:19Z,viralpipe,0.1.0,杨珍源,MIT,69391,AI 爆文内容生产流水线：PIL 中文步骤图 + 晓晓神经语音演示视频 + 图文一体公众号 HTML
+2026-12-20T06:17:57Z,acps-dogma-central,1.0.0,ACPs Dogma Central <team@acps-dogma-central.dev>,MIT,30722,面向高中生物基因表达专题、大学分子生物学基础及基因工程入门教学，多智能体协作实现 DNA 复制—转录—翻译全链条碱基推演、密码子查询与突变效应预测，将微观分子机制具象化，非水项目。
+2026-12-20T06:18:27Z,frontier-market,0.1.1,Oliver Njeru,Apache-2.0,1186669,"A deterministic, era-aware simulator of a fictional frontier stock exchange (FME)"
