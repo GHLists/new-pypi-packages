@@ -1,0 +1,50 @@
+created_at,package,version,author,license,size,summary
+2026-12-20T16:19:52Z,yudo,0.1.0,Alberto Pettarin <alberto@albertopettarin.it>,GPL-3.0-or-later,116235,Self-hosted Web application to download video and audio files
+2026-12-20T16:21:30Z,arrolio,0.1.1,,BSD-2-Clause,23147125,"Python runtime for the Arrolio paged-media engine: layout, diagnostics and PDF rendering through the arrolio C ABI"
+2026-12-20T16:22:19Z,evalryx,0.2.0,Evalryx,Apache-2.0,49267,Record the cost of every LLM call and send quality signals to Evalryx
+2026-12-20T16:27:46Z,ghostdeps,0.1.0,proxy-cmd,MIT,19690,"Zero-dependency Python dependency auditor: catch ghost imports, unused packages, duplicate pins, and hidden MB bloat in one command."
+2026-12-20T16:28:11Z,pyanaplan,0.1.0,Leonardo Mota,Apache-2.0,139154,Python SDK for Anaplan APIs
+2026-12-20T16:28:26Z,lfpspy,2.0.0,Ichsan Hibatullah,MIT,51449,"Low-frequency passive seismic (LFPS) processing: V/H and H/V spectral ratios, PSD-IZ, Cox et al. (2020) window rejection and polarization analysis."
+2026-12-20T16:30:43Z,intercut,0.4.1,,Apache-2.0,8411177,"Build, validate and run FFmpeg pipelines in Python. Read video frames with their presentation timestamps."
+2026-12-20T16:32:00Z,whisperkey-win,0.1.0,Batuhan Özkaner <ozkanerbatuhan@gmail.com>,MIT,278387,"Hold a key, talk, and the text lands in whatever window you are in. Local, offline, free."
+2026-12-20T16:35:45Z,pgridkit,0.9.0,,,116652,"Tile coordinates, sprite atlases, movement and timing helpers for Pygame"
+2026-12-20T16:38:04Z,banseki,0.1.0,Alan Vincent,MIT,17836,Minimal Python client SDK and CLI for the Banseki AI agent security firewall
+2026-12-20T16:40:27Z,seleniumbehave-mcp,0.1.1,Ketan Puranik,"MIT License Copyright (c) 2026 Ketan Puranik Permission is hereby granted, free of charge, to any p…",53844,Domain-independent Selenium and Behave automation via MCP
+2026-12-20T16:41:08Z,datacraft-infer,0.1.0,Brian Buxton <bbux.dev@gmail.com>,MIT,79025,Infers datacraft Data Specs from example data
+2026-12-20T16:41:31Z,aziron,0.2.8,MSys Technologies LLC dba Aziro,Proprietary,5089,Launcher for Aziron: downloads and verifies the installer for this computer
+2026-12-20T16:42:14Z,wingbay,0.5.3,,MIT,271657,"Keyboard-driven terminal app for bulk WinGet installs, upgrades, and uninstalls."
+2026-12-20T16:43:42Z,claude-dispatcher,0.7.0,Maksym Karasha,MIT,392010,"Start Claude Code sessions in any project on your Mac from your phone: a Remote Control dispatcher, project cards, live sessions and orphaned processes (macOS + Warp)"
+2026-12-20T16:45:58Z,raywarp,0.4.0,Julien Blanchon,Apache-2.0,238507416,"Batched GPU physically based renderer in NVIDIA Warp for batch RL and dataset generation: MuJoCo / MuJoCo Warp, Newton, Isaac Lab, mjlab, USD and glTF"
+2026-12-20T16:47:09Z,tabjepa,0.1.0,Héctor Martínez,Apache-2.0,478437,"Self-supervised Tabular Joint-Embedding Predictive Architecture (T-JEPA + SADL) with XGBoost-style API, native missing-value latent imputation, zero-label OOD detection, and self-sparsifying retrieva…"
+2026-12-20T16:49:55Z,lunia,0.1.0,,Apache-2.0,292383,"A runtime framework for virtual characters with continuous perception, real-time interaction, and autonomous behavior."
+2026-12-20T16:51:31Z,tolovkit,0.1.0,"""Konstantin K."" <hello@kobzi.dev>",MIT,33764,"Click and Payme payments for Python: async, typed, framework-agnostic, with FastAPI and aiogram adapters"
+2026-12-20T16:51:58Z,ouro-cli,0.5.0,,MIT,171519,A coding agent for your terminal that proves its bug fixes
+2026-12-20T16:52:12Z,uztext,0.1.0,"""Konstantin K."" <hello@kobzi.dev>",MIT,18352,Uzbek phone numbers (+998) and Latin/Cyrillic transliteration that follows the official rules
+2026-12-20T16:52:40Z,se-illumination-kit,0.1.0,Structural Explainability <se@structural-explainability.org>,MIT,22695,"Reusable infrastructure for building interactive investigations of structural relationships, evidence, assumptions, and change."
+2026-12-20T16:54:16Z,microlab-tools,0.1.0,Micro-API Lab (dealerstealer),MIT,16133,"Web page to Markdown, PDF to text and email validation tools for AI agents (LangChain, LlamaIndex, CrewAI), pay-per-use via Apify"
+2026-12-20T16:56:44Z,purl-ecma427,0.1.0,Rootweave,MIT,50745,"Package URL (PURL) parsing, building and validation conforming to ECMA-427 and the registered PURL type definitions"
+2026-12-20T16:57:54Z,packctx,0.1.0,proxy-cmd,MIT,28901,"Zero-dependency context window packer for LLMs: priority budgets, RAG deduplication, JSON compaction, secret redaction, and token X-ray reports."
+2026-12-20T16:59:39Z,agentbait,1.0.0,Dr. Elietzer Rivera,MIT,112098,"Test AI agents for prompt injection: plant attacks in what the agent reads, see if it takes the bait, compare defenses."
+2026-12-20T17:00:33Z,ai-err-slim,0.1.0,PhysMat Lab <hello@physmatlab.com>,MIT,11746,Zero-dependency compiler and traceback log compressor for AI coding workflows
+2026-12-20T17:00:37Z,code-ratchet,0.1.0,PhysMat Lab <hello@physmatlab.com>,MIT,12948,Zero-dependency AST anti-regression ratchet stopping AI coding agents from faking tests or introducing dependency cycles
+2026-12-20T17:00:43Z,validate-dataclass,0.1.0,Karsten Merkle,MIT,26465,"Value validation for dataclasses — import-time constraints, coercion, clear diagnostics."
+2026-12-20T17:02:16Z,surveillanceqc,0.1.1rc2,Raj Bhatta,MIT,101737,"Local, transparent checks for aggregate surveillance count CSVs"
+2026-12-20T17:03:01Z,nbtcode,0.8.0,Igor Titov,Apache-2.0,174737,"BMW NBT EVO + NBT original coding, FSC and root-access tooling over ENET/HSFZ — pure stdlib."
+2026-12-20T17:04:29Z,cve-prioritize,0.2.1,Elias Spiros,MIT,64691,"Prioritize CVEs by real-world risk: CISA KEV, FIRST EPSS, CISA SSVC, CVSS and CISA BOD 26-04."
+2026-12-20T17:05:14Z,se-illuminator-partial-evidence,0.1.0,Structural Explainability <se@structural-explainability.org>,MIT,29027,Investigate which conclusions and witnesses persist across admissible completions of partial evidence.
+2026-12-20T17:05:34Z,bs8666-bbs,0.2.0,Ibrahim Mustafa,MIT,27412,Zero-dependency BS 8666 bar bending schedule calculations and validation
+2026-12-20T17:05:37Z,gpu-roofline-probe,0.1.0,PhysMat Lab <hello@physmatlab.com>,MIT,16926,Empirical GPU memory bandwidth and compute roofline self-check with dark-mode chart export
+2026-12-20T17:06:23Z,linkedin-post-studio,0.1.0,Angelo Buono,MIT,3568678,A local-first AI studio that turns raw ideas into LinkedIn posts in your own voice.
+2026-12-20T17:07:54Z,aesthetic-compress-probe,0.1.0,PhysMat Lab <hello@physmatlab.com>,MIT,15952,Perceptual (<1/255) and aesthetic saliency-focus compression Pareto benchmark
+2026-12-20T17:07:56Z,blackbox-node-bridge,0.1.0,PhysMat Lab <hello@physmatlab.com>,MIT,25323,Zero-dependency local Ed25519 black-box gateway CLI for verifiable orthogonal algorithm exchanges.
+2026-12-20T17:07:59Z,mcp-context-auditor,0.1.0,Sai Prasad Veluru,MIT,29923,"Measure how many context-window tokens an MCP server's tool catalog costs, rank the tools by cost, and gate CI against budgets and a saved baseline."
+2026-12-20T17:08:50Z,alertadata,0.1.0,Alertadata <soporte@alertadata.com>,MIT,9381,"Tiny, dependency-free client for Alertadata public tenders, building permits, jobs and company data."
+2026-12-20T17:09:26Z,chempal,0.2.0,,MIT,101475,"Chemistry animations for Manim Community, including reactions, orbitals and molecular interactions"
+2026-12-20T17:10:45Z,glowpy-cli,2.0.0,Glowpy contributors,MIT,1674785,Small presentation toolkit for Python CLIs.
+2026-12-20T17:11:24Z,wishengine-core,0.1.0,PhysMat Lab <hello@physmatlab.com>,MIT,21575,"Open-source orthogonal verifiable primitive specification, static contract checker, and 8-domain free seed runner for WishEngine (许愿机)."
+2026-12-20T17:11:34Z,kanam,0.2.0,Rajesh Nakka <338rajesh@gmail.com>,MIT,232221,"A Python package for generating 2D or 3D domain containing geometry shapes of interest, following a specified distribution."
+2026-12-20T17:12:42Z,qveil-ai,1.0.0,Tsotchke Corporation <security@tsotchke.ai>,Apache-2.0,6712,1-Line Zero-Knowledge Private AI SDK for api.tsotchke.ai/v1 (RFC 9474 Blind Vouchers + 256B Uniform SSE Depadding)
+2026-12-20T17:13:03Z,llm-sink-xray,0.1.0,PhysMat Lab <hello@physmatlab.com>,MIT,14930,White-box Transformer attention sink & massive activation dual-tower X-Ray probe
+2026-12-20T17:16:11Z,arial-cli,0.1.0,,,6042,"Terminal audio visualiser, cava-style"
+2026-12-20T17:17:22Z,swarmauri_evaluator_verifiability,0.1.0,Jacob Stewart,Apache-2.0,19844,Evaluate the fraction of claims independently reproduced from evidence.
+2026-12-20T17:18:22Z,bean-simulation,0.1.0,,MPL-2.0 AND MIT,87161,"CAD-driven coffee bean flow, contact measurements and replay"
