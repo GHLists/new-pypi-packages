@@ -1,0 +1,70 @@
+created_at,package,version,author,license,size,summary
+2026-12-20T04:49:50Z,cellenv,0.1.0,"""myeongjin.ji"" <mjinttt@gmail.com>",Apache-2.0,75855,"Vendor-neutral experiment templates, runner and CLI for cultured-neuron hardware (simulator included)."
+2026-12-20T07:19:10Z,swarmauri_model_qwencoder,0.1.0,Jacob Stewart,Apache-2.0,21149,Generate code offline with the pinned Qwen2.5-Coder-1.5B-Instruct checkpoint and ChatML framing.
+2026-12-20T07:21:47Z,swarmauri_optimizer_experimentwave,0.1.0,Jacob Stewart,Apache-2.0,20378,Maximize distinct gains minus cost across compatible resource bounded experiments.
+2026-12-20T07:23:42Z,prune-agents-core,0.1.0,,MIT,110369,Framework-free engine for Prune agent audits.
+2026-12-20T07:23:44Z,prune-agents,0.1.0,,MIT,14200,"Find which agents in a multi-agent AI system add nothing, prove it with test runs, and output a smaller team."
+2026-12-20T07:23:45Z,prune-agents-cli,0.1.0,,MIT,24153,Command-line interface for Prune.
+2026-12-20T07:24:24Z,swarmauri_optimizer_pareto,0.1.0,Jacob Stewart,Apache-2.0,19547,Select all nondominated alternatives from aligned finite benefit vectors.
+2026-12-20T07:25:14Z,skyrim-modding-mcp,0.1.0,drLemis,MIT,241771,"Indexed MCP server for Skyrim SE mod development: plugins, archives, NIF meshes, Papyrus scripts, and reverse references."
+2026-12-20T07:27:24Z,swarmauri_optimizer_weightedsetcover,0.1.0,Jacob Stewart,Apache-2.0,19782,Greedily select low cost references per newly covered requirement.
+2026-12-20T07:29:07Z,qianche,0.1.0,tanbopiao,MIT,22092,前车：依赖精确版本的已知开源 bug，编辑前拦一次（landmines 轻量化复刻）
+2026-12-20T07:30:06Z,prune-agents-langgraph,0.1.0,,MIT,16275,LangGraph adapter for Prune.
+2026-12-20T07:30:06Z,prune-agents-openai-agents,0.1.0,,MIT,14142,OpenAI Agents SDK adapter for Prune.
+2026-12-20T07:30:07Z,prune-agents-crewai,0.1.0,,MIT,13140,CrewAI adapter for Prune.
+2026-12-20T07:32:52Z,engineering-memory-hub,0.40.0.dev41,Engineering Memory Hub contributors,Apache-2.0,2062243,Development preview of a local engineering ledger for AI clients to share project decisions and evidence over MCP.
+2026-12-20T07:32:58Z,swarmauri_policy_negativeknowledge,0.1.0,Jacob Stewart,Apache-2.0,19751,Exclude rejected candidate identities only within their matching evidence scope.
+2026-12-20T07:33:22Z,oliviadb-embedded,0.6.1,,Apache-2.0,12437897,"The OliviaDB aggregate engine in the Python process, for tests and tools: the native library of oliviadb.embedded"
+2026-12-20T07:34:30Z,telegram-upload-next,1.0.0b1,Movin Vinusandha,MIT,454233,"Upload files up to 4,000 MiB and download files using your Telegram account."
+2026-12-20T07:35:42Z,beligi,0.0.1,Jacky <jacky@gmail.com>,MIT,46217489,package
+2026-12-20T07:36:03Z,swarmauri_mre_crypto_mlkem,0.1.0,Jacob Stewart,Apache-2.0,31826,ML-KEM-768 multi-recipient encryption
+2026-12-20T07:36:32Z,inputlint,0.0.1,,LicenseRef-Proprietary,3718,"Check AI prompts for quality, security, cost and risk before you run them. Early placeholder: the analyzer is not released yet."
+2026-12-20T07:38:20Z,deerflow-sandbox-pcplace,0.1.1,PC Place <support@pc.place>,MIT,47598,PC Place sandbox provider for DeerFlow: each thread gets its own always-on Linux VM
+2026-12-20T07:38:42Z,swarmauri_authenticator_tba,0.11.0,Jacob Stewart <jacob@swarmauri.com>,Apache-2.0,13681,Translate SDK requests to injected TBA authenticator or challenge implementations
+2026-12-20T07:38:46Z,benchhand,0.0.1,,MPL-2.0,7175,"Placeholder for the benchhand MCP server, preview host and CLI. Contains no code; the first real release replaces it."
+2026-12-20T07:38:47Z,benchhand-contracts,0.0.1,,MPL-2.0,7364,Placeholder for benchhand's generated contract models and validators. Contains no code; the first real release replaces it.
+2026-12-20T07:38:47Z,benchhand-core,0.0.1,,MPL-2.0,7291,"Placeholder for benchhand core: flow engine, guide, record service, jobs and provider host. Contains no code; the first real release replaces it."
+2026-12-20T07:38:48Z,benchhand-freecad,0.0.1,,MPL-2.0,7315,Placeholder for benchhand's FreeCAD provider. Contains no code; the first real release replaces it.
+2026-12-20T07:40:11Z,biclustkit,0.2.0,János Abonyi <janos@abonyilab.com>,MIT,3174319,"Biclustering, multi-way and multi-block clustering of binary, numeric and count data in Python"
+2026-12-20T07:41:05Z,apiwatch-cli,0.1.0,Ama,MIT,11575,An asynchronous CLI tool for checking HTTP API endpoints
+2026-12-20T07:41:43Z,swarmauri_distribution_categorical,0.1.0,Jacob Stewart,Apache-2.0,19392,Look up probability mass by distinct category labels.
+2026-12-20T07:41:53Z,langchain-blinkvm,0.1.0,BlinkVM <support@blinkvm.dev>,MIT,11617,BlinkVM sandbox backend for LangChain Deep Agents: each agent runs its shell and files in a Linux microVM.
+2026-12-20T07:42:35Z,quelldap,0.1.0,,Apache-2.0,45648,"QuellDAP for Python apps: a server-rendered navbar, sign-in, and client calls for search, departments and the org chart."
+2026-12-20T07:42:37Z,kynes,1.0.1,Maitrey Bhute,MIT,84267,"Deterministic AIDLC ledger, gatekeeper, and token-scoped context CLI."
+2026-12-20T07:43:00Z,fadersift,0.3.0a1,,Apache-2.0,113021,Offline mixing assistant: persistent-evidence gain proposals with human approval
+2026-12-20T07:43:29Z,quoin-backup,0.1.0,,MIT,28957,"Framework-free PostgreSQL backup producer helpers: pg_dump discovery, DSN facts, argv/env, staged atomic writes, hashing and manifest envelope."
+2026-12-20T07:44:14Z,pyminette,0.1.4,Yoann NOUVEAU,MIT,43802,"Run Flake8, Mypy and Ruff with a 42-style configuration."
+2026-12-20T07:44:18Z,airframe-harness,0.1.0,Munish Gupta <write2munish@gmail.com>,MIT,251587,"The governance harness for AI agents: executable guards, atomic budget gating, approval gates and audit traces outside the prompt."
+2026-12-20T07:44:21Z,datasette-enrichments-mollusk,0.1.0,"Mollusk, Inc.",MIT,61092,Datasette enrichments that geocode and reverse geocode US addresses with Mollusk Geocoder.
+2026-12-20T07:44:41Z,swarmauri_distribution_empirical,0.1.0,Jacob Stewart,Apache-2.0,18909,Estimate probability mass from repeated observations.
+2026-12-20T07:45:22Z,quoin-net,0.1.0,,MIT,27431,"Framework-free request-trust primitives: trusted proxies, client IP, forwarded scheme, Host and Origin matching."
+2026-12-20T07:45:31Z,quoin-metrics,0.1.0,,MIT,16476,"Prometheus registry bootstrap, HTTP RED metrics and fail-open raw-ASGI middleware for the Quoin ecosystem."
+2026-12-20T07:47:10Z,swarmauri_evaluator_candidate,0.1.0,Jacob Stewart,Apache-2.0,19379,Evaluate candidate checks with revision-aware evidence and mandatory conditions.
+2026-12-20T07:49:47Z,swarmauri_evaluator_discovery,0.1.0,Jacob Stewart,Apache-2.0,19201,Identify persistent failures and features overrepresented in those failures.
+2026-12-20T07:52:54Z,swarmauri_evaluator_repository,0.1.0,Jacob Stewart,Apache-2.0,19719,Check required files in a supplied repository snapshot and distinguish partial scans.
+2026-12-20T07:55:37Z,swarmauri_experiment_controlled,0.1.0,Jacob Stewart,Apache-2.0,19669,Compare candidates only under identical measured experimental conditions.
+2026-12-20T07:56:30Z,openclaw-gym,1.0.0,,MIT,102201,Train and evaluate OpenClaw agents on Harbor tasks
+2026-12-20T07:57:22Z,yt-dlp-smartstream,1.1.0,BMQ-1,MIT,86277,"Standalone yt-dlp plugin for resilient TikTok Live/VOD extraction, universal smart:/sniff: stream sniffing, and interrupted live container fixup."
+2026-12-20T07:58:55Z,swarmauri_experiment_convergence,0.1.0,Jacob Stewart,Apache-2.0,19472,Verify a reconciled candidate and retain previously demonstrated gains.
+2026-12-20T07:59:29Z,permtrail,0.1.0,Mohit Kumar <101984997+mk12002@users.noreply.github.com>,Apache-2.0,409033,"Kubernetes RBAC and pod-security attack-path analyzer. Offline, deterministic, explainable."
+2026-12-20T07:59:30Z,hub-terminal,0.1.0,Rolf Simoes <rolfsimoes@gmail.com>,MIT,74762,Asynchronous Python interface to an existing Jupyter terminal session
+2026-12-20T07:59:37Z,adk-pcplace,0.1.0,PC Place <support@pc.place>,MIT,130186,"PC Place for Google's Agent Development Kit: run an ADK agent's shell, file tools and code on an always-on Linux VM"
+2026-12-20T08:01:49Z,gotm-model,0.0.1,"Karsten Bolding, Hans Burchard, Lars Umlauf, Jorn Bruggeman, Knut Klingbeil",GPL-2.0-only,2710,"GOTM, the General Ocean Turbulence Model: the project's packages (placeholder, nothing to install yet)"
+2026-12-20T08:02:10Z,swarmauri_experiment_holdout,0.1.0,Jacob Stewart,Apache-2.0,19282,Score a frozen development winner once on separate validation checks.
+2026-12-20T08:03:39Z,fuzzymbc,1.2.1,János Abonyi <janos@abonyilab.com>,MIT,1020072,"Fuzzy model identification and fuzzy model-based control: Takagi-Sugeno, MMF, HFCM and fuzzy Hammerstein models, prior-knowledge constraints, local/global identification, inverse control, GPC/MPC, no…"
+2026-12-20T08:03:57Z,transgran-monstr,1.6.0,Valery Kurzemnek <v@kurzemnek.ru>,MIT,125377,"Zero-dependency local PII anonymizer & deterministic HMAC linker for CRM, 1C, Excel exports and call transcripts (152-FZ, MRM .mrm.json)"
+2026-12-20T08:04:25Z,machine-bridge,0.8.0,Valery Kurzemnek <v@kurzemnek.ru>,MIT,683998,"Zero-PII Self-Hosted SQLite & MCP analytics gateway for Bitrix24, amoCRM, 1C, MoySklad, RetailCRM, YCLIENTS, Megaplan & GetCourse"
+2026-12-20T08:04:49Z,python-pyforge,0.0.1,badlinuxuser <258427923+ifuckingjoke@users.noreply.github.com>,MIT,7023,Cross-platform native Python application builder (work in progress)
+2026-12-20T08:05:58Z,apx-hostinger,0.1.0,Action Platform <cloud@actionplatform.io>,Apache-2.0,33938,"Hostinger for Action Platform: the hostinger domain provider, which keeps DNS records and sells domains through the Hostinger public API."
+2026-12-20T08:06:00Z,pedigrees,0.0.1,,MIT,24042,"Cache of the outputs of a computation, keyed by its parameters (its pedigree), written readably next to the outputs"
+2026-12-20T08:06:28Z,pytenscalc,0.0.1,,MIT,1106176,"Python port of TensCalc: symbolic tensor expressions, derivatives and code generation for optimization"
+2026-12-20T08:06:57Z,athenax,0.1.0,Pizeltray Studios,,8508,A shortcut Python utility library for shapes.
+2026-12-20T08:07:33Z,api2mcp-lite,0.2.0,Thomas / Omega,MIT,28021,Turn any HTTP API into an MCP server from its OpenAPI/Swagger spec. One pure-stdlib file.
+2026-12-20T08:09:52Z,swarmauri_experiment_parallel,0.1.0,Jacob Stewart,Apache-2.0,19241,Evaluate independent candidates concurrently and preserve deterministic order.
+2026-12-20T08:12:55Z,femm-mcp-server,1.0.0,Kengo Sugahara,MIT,64080,"MCP server for FEMM 5 (femm-qt): detect, inspect, build, check, run, read results and closed-form benchmarks for 2-D magnetics, electrostatics, heat and current flow."
+2026-12-20T08:12:55Z,swarmauri_experiment_replay,0.1.0,Jacob Stewart,Apache-2.0,19078,Select from archived outcomes without calling the evaluator.
+2026-12-20T08:14:50Z,botember,0.1.0,Rishabh,MIT,70634,"Spark your first AI bot: turn Python functions into AI tools, free-model-first, zero dependencies."
+2026-12-20T08:16:00Z,swarmauri_keyprovider_tpm,0.1.0,Jacob Stewart,Apache-2.0,25678,Windows TPM public key lookup and PS256 signing
+2026-12-20T08:17:33Z,sesar,0.0.1,Selim Keskin,MIT,1269,"Name reserved for Sesar: self-certifying 2-bit KV-cache quantization (Squeeze Encode, Secure And Rotate)."
+2026-12-20T08:19:17Z,swarmauri_knowledgearchive_pareto,0.1.0,Jacob Stewart,Apache-2.0,19422,Identify nondominated revisions among complete observations.
+2026-12-20T08:20:40Z,mercadopago-webhook-guard,0.1.0,Alvaro Leon Estrella <leonalvaro411@gmail.com>,MIT,28811,"HMAC signature verification, replay protection, and pluggable idempotency guard for Mercado Pago webhooks in Python and FastAPI."
