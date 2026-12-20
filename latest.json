@@ -1,20 +1,12 @@
 {
   "list": {
-    "count": 42,
-    "from": "2026-12-20T00:19:54.770354Z",
-    "path": "data/new-packages-2026-12-20T01-19-12-422458Z.csv",
-    "to": "2026-12-20T01:19:12.422458Z"
+    "count": 29,
+    "from": "2026-12-20T01:19:12.422458Z",
+    "path": "data/new-packages-2026-12-20T02-21-39-105178Z.csv",
+    "to": "2026-12-20T02:21:39.105178Z"
   },
-  "pending": [
-    {
-      "attempts": 4,
-      "created_at": "2026-12-19T21:48:23Z",
-      "package": "certsrv-client",
-      "since": "2026-12-19T21:20:27.644576Z",
-      "version": null
-    }
-  ],
-  "serial": 45397272,
+  "pending": [],
+  "serial": 45398555,
   "source_truncated": false,
-  "window": "2026-12-20T01:19:12.422458Z"
+  "window": "2026-12-20T02:21:39.105178Z"
 }

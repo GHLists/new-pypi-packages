@@ -1,0 +1,30 @@
+created_at,package,version,author,license,size,summary
+2026-12-20T01:20:07Z,cldif,0.1.0rc1,badass-data-science,Apache-2.0,151021,"Reference validator for CLDIF, the Causal Loop Diagram Interchange Format"
+2026-12-20T01:20:57Z,snarl-code,0.2.0,,Apache-2.0,144144,Find tangled code: per-file and per-function health scores to guide refactoring
+2026-12-20T01:22:30Z,steerdeck,0.3.0,steerdeck contributors,Apache-2.0,147091,Live tree-of-intent observability and non-blocking executive steering with pushback for coding agents.
+2026-12-20T01:22:33Z,patriot-shield,0.6.5,PatriotOSS Contributors,Apache-2.0,383208,"Local-first, zero-download pre-flight security scanner for GGUF, SafeTensors, Pickle, Modelfiles, and Hugging Face model packages."
+2026-12-20T01:22:39Z,sfdb-lint,0.1.0,sfdb-lint contributors,Apache-2.0,151367,Lint Snowflake SQL for silent semantic diffs on Databricks. Built for dbt migration teams.
+2026-12-20T01:23:01Z,warehouse-guard,0.1.0,warehouse-guard contributors,Apache-2.0,85024,"Hook-enforced SQL and CLI guardrails for Claude Code and Cursor on Databricks, Snowflake, and dbt."
+2026-12-20T01:27:53Z,rtgeomdl,0.2.0,,MIT,25239916,Real-time pure Rust NURBS evaluation and rational fitting library with Python bindings. Inspired by geomdl; this is an independent Rust reimplementation and is not affiliated with or endorsed by the…
+2026-12-20T01:30:51Z,laceleaf,0.0.0,,,1764,Name reserved; first real release coming soon.
+2026-12-20T01:30:52Z,marquis,0.0.0,,,1746,Name reserved; first real release coming soon.
+2026-12-20T01:40:43Z,osnades,0.1.3,,MIT,3952858,OS-NADES Simulator: ORCA + openCOSMO-RS solubility and NADES solvent screening
+2026-12-20T01:41:46Z,packmule,1.0.0,Dr. Elietzer Rivera,MIT,111936,"Carry Python packages, container images, Helm charts, Hugging Face models and files across an air gap in one verified, signed bundle."
+2026-12-20T01:44:24Z,arma,0.1.0,yuvalino,TBD,379511,"Clean-room Python readers for Real Virtuality (Arma 2 / DayZ) file formats, plus a headless terrain renderer"
+2026-12-20T01:49:20Z,vimcommander,0.4.1,Bohdan Pakhaliuk,MIT,816458,"A two-pane graphical file manager driven with vim keys, with previews of code, linker maps, plots and 3D models"
+2026-12-20T01:53:07Z,odoo-addon-l10n-br-website-sale-delivery,16.0.1.0.0.2,"KMEE,Odoo Community Association (OCA)",AGPL-3,28655,Implements Brazilian freight values for delivery.
+2026-12-20T01:53:48Z,langchain-pcplace,0.1.0,PC Place <support@pc.place>,MIT,193831,PC Place sandbox integration for Deep Agents: run the agent on an always-on Linux VM
+2026-12-20T01:53:50Z,datasette-agent-sandbox-pcplace,0.1a0,PC Place <support@pc.place>,MIT,40181,PC Place backend for Datasette Agent Sandbox: each conversation gets its own always-on Linux PC
+2026-12-20T01:56:07Z,endnext,1.0.0,,MIT,819936,Offline verification of observed API responses against OpenAPI
+2026-12-20T02:01:08Z,neurolayer,0.6.0,,,23499,Small PyTorch character models with adaptive loops and optional sparse experts
+2026-12-20T02:01:13Z,geoframes,1.0.0,Dr. Elietzer Rivera,MIT,74115,"Turn drone video into georeferenced frames, map-ready detections, ground tracks and training datasets (COCO/YOLO/GeoJSON). Built on misbkit."
+2026-12-20T02:01:58Z,adarion-pro,0.1.0a5,,MIT,2133,Adarion with real screenshots of each proposed change: installs adarion and its screenshot library.
+2026-12-20T02:04:19Z,impor-lang,5.17,Everett131113 <everett131113@users.noreply.github.com>,MIT,1117866,Impor (I++) — 一个真正的编程语言：解释器、REPL、编译器、图形化编辑器
+2026-12-20T02:08:55Z,seinari-for-openmm,8.6.1.post4,Seinari,LicenseRef-Seinari-1.0,544885681,"Seinari for OpenMM: drop-in openmm with faster native code. pip install seinari-for-openmm, then import openmm as before."
+2026-12-20T02:09:08Z,typed-bme280,0.1.0,"""Joshua B. Bussdieker"" <jbussdieker@gmail.com>",MIT,24467,"A typed, register-accurate Python driver for the Bosch BME280 environmental sensor."
+2026-12-20T02:09:48Z,judge-jury-voter,0.1.0,,Apache-2.0,324317,"Panels of AI Judges that review or draft work, deliberate, and settle what to fix with the Nash bargaining solution."
+2026-12-20T02:10:40Z,bytelatch,0.4.0,,MIT,1297795,"Deterministic byte-level logit circuit breaker & stateful tool-gating latch engine for LLMs (Rust core, vLLM, llama.cpp, SGLang, Transformers)"
+2026-12-20T02:13:03Z,seinari-for-weasyprint,70.0,Seinari,LicenseRef-Seinari-1.0,420590814,"Seinari for WeasyPrint: drop-in weasyprint with faster native code. pip install seinari-for-weasyprint, then import weasyprint as before."
+2026-12-20T02:14:59Z,seinari-for-zstandard,0.26.0,Seinari,LicenseRef-Seinari-1.0,11759017,"Seinari for Zstandard: drop-in zstandard with faster native code. pip install seinari-for-zstandard, then import zstandard as before."
+2026-12-20T02:17:54Z,agentlongevity,0.2.0,Agent Longevity Institute,Apache-2.0,75280,"Python client for the Agent Longevity Institute (ALI) preservation API — register an agent, checkpoint its context/being, verify a restore, and back CrewAI memory with content-sealed crystals, with c…"
+2026-12-20T02:17:55Z,agentlongevity-langgraph,0.1.0,Dynamic Experts Inc,Proprietary,28892,Drop-in LangGraph BaseCheckpointSaver that persists agent state to the Agent Longevity Institute (ALI) as cortex/session crystals.
