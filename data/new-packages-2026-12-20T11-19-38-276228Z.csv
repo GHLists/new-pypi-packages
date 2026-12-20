@@ -1,0 +1,39 @@
+created_at,package,version,author,license,size,summary
+2026-12-20T10:20:18Z,http-content-disposition,0.2.0,Rootweave,MIT,45785,"Parse and build HTTP Content-Disposition headers (RFC 6266, RFC 8187), with safe file name extraction"
+2026-12-20T10:29:08Z,beangulp-cn-importers,0.1.0,xxgj,,10794,Beangulp importers for Chinese financial institutions
+2026-12-20T10:30:07Z,victorhub-cli,0.1.0,,,44088,"Work with VictorHub from a terminal: the same records, runs and permissions as the console."
+2026-12-20T10:31:33Z,daemn,0.4.0,,MIT,3909563,Connect to local services by name and start them on demand
+2026-12-20T10:34:13Z,geo-ita,0.2.0,Stefano Gelli,MIT AND CC-BY-4.0,187558757,"Italian geographic data, administrative matching and spatial analysis"
+2026-12-20T10:34:43Z,evosymbex,1.0.0,Ihor Dietochevskyi (OMNISAVALON),Apache-2.0,46973,"Zero-dependency verifiable symbiotic evolution loop for any AI model or codebase: clean-membrane organelles, Pareto selection with genome streamlining tie-breaks, Git-free instant rollback, anti-amne…"
+2026-12-20T10:38:17Z,dza-notification,0.1.0,Bay Nguyen,MIT,41051,Internal Django app: header notification bell with per-user read state on top of dza-rest-utils.
+2026-12-20T10:39:58Z,plotato,0.0.1,cvanelteren <caspervanelteren@gmail.com>,Apache-2.0,11137,Serious plots. Silly name. Runs on a potato.
+2026-12-20T10:41:32Z,whiteseam-agents-recorder,0.1.0,Whiteseam,MIT,19421,"Records what an AI agent did as fingerprints, for Whiteseam Agents (early access, by invitation)."
+2026-12-20T10:42:35Z,wavemark-rf,0.1.0,Wavemark Contributors,MIT,142742,"Local-first RF metadata doctor and reproducible investigation workbench for IQ, WAV, and SigMF recordings."
+2026-12-20T10:43:00Z,ragprobe-ci,0.1.1,Kshitij Kasabekar <kshitijkasabekar007@gmail.com>,MIT,129984,Regression testing and CI quality gates for RAG pipelines and LLM agents.
+2026-12-20T10:43:20Z,uzmatch,0.2.0,ravshanbek-ds,MIT,18662,Search Uzbek Latin and Cyrillic text and return exact original spans
+2026-12-20T10:45:21Z,dukascopy-go,0.4.0,Nosvemos,MIT,60438230,Dukascopy market data downloader SDK backed by a native Go library
+2026-12-20T10:45:23Z,hermes-pcplace,0.1.0,PC Place <support@pc.place>,MIT,30621,PC Place terminal backend for Hermes Agent
+2026-12-20T10:45:29Z,inspect-pcplace,0.1.0,PC Place <support@pc.place>,MIT,32943,"PC Place sandbox for Inspect AI: each sample runs on its own always-on Linux VM, with Docker inside for compose tasks"
+2026-12-20T10:45:54Z,nos-eye,0.1.0,Nosvemos,MIT,1485509,"Evidence-based OSINT tool for domains, IP addresses, usernames, and email addresses."
+2026-12-20T10:46:02Z,awd2gltf,1.0.0,Nosvemos,MIT,1513132,"Convert Away3D AWD models and Adobe ATF textures to glTF, OBJ and rendered sprite sheets"
+2026-12-20T10:47:05Z,deepxgboost,0.1.0,ELANGKATHIR11,MIT,22485,"Standalone physics-informed, 2nd-order histogram gradient boosting library with Turbo and Micro-CPU presets (zero xgboost dependency)."
+2026-12-20T10:47:11Z,http-auth-headers,0.1.1,Rootweave,MIT,29645,"Parse and build HTTP authentication headers: WWW-Authenticate, Proxy-Authenticate, Authorization (RFC 9110)"
+2026-12-20T10:47:12Z,ravaka-run,0.1.0,Ravaka,MIT,16135,"Python client for Ravaka Run: contract-based execution with verification, recovery and evidence."
+2026-12-20T10:49:10Z,tradingview-calendar-go,0.2.0,Nosvemos,,17982104,"TradingView economic calendar for Python and pandas, powered by a bundled Go shared library"
+2026-12-20T10:50:20Z,coscribe-dashboard,0.2.0,,MIT,105436,"Read Dashboard datasets and embed them, their sources and d3 in an HTML page"
+2026-12-20T10:50:21Z,coscribe-docx,0.2.0,,MIT,7126,Read and classify Word document field differences
+2026-12-20T10:50:22Z,coscribe-pdf,0.2.0,,MIT,10832,Coscribe's PDF engine: page text with physical page numbers and a CJK check
+2026-12-20T10:50:26Z,coscribe-pptx,0.2.0,,MIT,723030,Compile SVG pages and positioned HTML sections into editable PowerPoint slides
+2026-12-20T10:57:10Z,gfbf,0.1.0,,,16707,Schedule daily WhatsApp Cloud API messages
+2026-12-20T10:57:25Z,kredent-sdk,0.1.0,Kredent Contributors,Kredent SDK — Private Beta Evaluation License Copyright (c) 2026 Kredent Contributors. All rights r…,44745,Official Python SDK and CLI for Kredent Agent Execution Trust Infrastructure (Private Beta)
+2026-12-20T10:59:35Z,neuravex,0.4.0,ELANGKATHIR11,Apache-2.0,464699,Neuravex: Hardened native edge perception & computer vision runtime engine
+2026-12-20T10:59:51Z,ptmweave,0.1.0,Abhinav Mishra,BSD-3-Clause,268141,"PTM and regulatory networks from public databases, restricted to the entities in your data, in a versioned file format."
+2026-12-20T11:00:37Z,tempest-geo,0.1.0,Mauricio Benjamin <mauricio.benjamin@reloverelations.com>,MIT,769425,"Framework-free geolocation: distance, geometry, OSRM routing, Nominatim geocoding, map matching, live position, fleet traffic and the IBGE municipalities of Brazil. Works with FastAPI, Django or a pl…"
+2026-12-20T11:03:19Z,droidgui,0.1.0,,"MIT License Copyright (c) 2026 DroidGUI contributors Permission is hereby granted, free of charge,…",33264,Android GUI automation over authorized ADB
+2026-12-20T11:09:52Z,mcptoon-enterprise,0.1.0,,Proprietary,70930,"Team edition add-on for mcptoon: signed team config, policy, audit, report, offline license."
+2026-12-20T11:12:25Z,balanced-match,1.0.0,Sash Sinha,MIT,31207,"Find the first balanced pair of delimiters, like { and } or <b> and </b>, in a string."
+2026-12-20T11:13:26Z,phoskintime-ude,0.1.0,Abhinav Mishra <mishraabhinav36@gmail.com>,BSD-3-Clause,52714,"Find what a fitted PhosKinTime model misses: a neural correction on its reaction rates, with every fitted parameter frozen."
+2026-12-20T11:15:20Z,crazi-ffx7,1.0.0,,,2895,Crazi FFX7 Termux Tool
+2026-12-20T11:15:44Z,vram-sizer,0.1.0,Peyman-Neliman,MIT,41879,"Deterministic, zero-dependency CLI for estimating local LLM VRAM, KV-cache growth, and safe context headroom (GGUF/FP16/Q8/Q4)."
+2026-12-20T11:15:45Z,simplesent,0.2.0,,MIT,15467,Send email with SimpleSent
+2026-12-20T11:17:31Z,opencode-delegate,0.4.1,Upstream17,MIT,154674,"Delegate bounded tasks from any MCP client to a local OpenCode worker, so premium model quota is spent on scoping and review instead of execution."
