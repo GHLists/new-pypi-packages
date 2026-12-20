@@ -1,0 +1,46 @@
+created_at,package,version,author,license,size,summary
+2026-12-20T19:20:57Z,tleforge,1.0.1,Dr. Elietzer Rivera,MIT,238587,"Make, read, check and analyse satellite element sets: fit TLE/OMM from optical, radar and GPS observations, Alpha-5 and 9-digit catalog numbers, maneuver and breakup detection, a code scanner, and a…"
+2026-12-20T19:25:41Z,bytewax-cheeeee-rc-test,0.22.0rc1,,,263714043,
+2026-12-20T19:28:21Z,django-rasp,0.1.0,EyalSec <support@eyalsec.com>,MIT,22590,"RASP for Django: report or block shell commands, eval, pickle loads and outbound connections per request. By EyalSec."
+2026-12-20T19:28:24Z,flask-rasp,0.1.0,EyalSec <support@eyalsec.com>,MIT,22218,"RASP for Flask: report or block shell commands, eval, pickle loads and outbound connections per request. By EyalSec."
+2026-12-20T19:28:27Z,fastapi-rasp,0.1.0,EyalSec <support@eyalsec.com>,MIT,23231,"RASP for FastAPI: report or block shell commands, eval, pickle loads and outbound connections per request. By EyalSec."
+2026-12-20T19:31:51Z,pytaint,0.1.0,EyalSec <support@eyalsec.com>,MIT,52700,"Dynamic taint tracking for Python: follow untrusted input to SQL, shell, eval, pickle and file sinks at runtime. By EyalSec."
+2026-12-20T19:31:57Z,pyranto,0.0.1,,"MIT License Copyright (c) 2026 rockbronzeman Permission is hereby granted, free of charge, to any p…",17461,Translate and run Python programs written with localized keywords.
+2026-12-20T19:31:58Z,dorukpack-packaging-calculator,1.0.0,Dorukpack Manufacturing <info@dorukpack.com>,MIT,5696,"Open-source engineering formulas for Stick Pack, Sachet, and VFFS packaging line throughput (OEE) and BOPP/PET-PE/Alu-PE film consumption."
+2026-12-20T19:32:30Z,tgeo,0.3.0,Tuhin Bidyanta,,1833221,"Geoscience tools for seismic processing, well logs, data inspection and waveform inversion"
+2026-12-20T19:32:36Z,khepri-kb,0.1.1,Gregory Way <gregory.way@gmail.com>,BSD-3-Clause,1182674,"Disease-agnostic agentic AI harness for compiling biomedical literature into auditable, evidence-graded knowledge graphs (LadybugDB or Neo4j)"
+2026-12-20T19:32:51Z,commitscape,0.1.0,,MIT,37474,Your GitHub contributions as animated terminal art: a landscape and a galaxy.
+2026-12-20T19:33:12Z,htmldesk,0.0.1,,,3148723,htmldesk alpha
+2026-12-20T19:34:36Z,tropmol,2.0.0,Thiago Henrique Döring <tropmol.ufsc@gmail.com>,MIT,56313,"Unified Python library for consensus QSAR modeling (HGB+SVR) with applicability domain, adaptive conformal uncertainty, and SHAP interpretability."
+2026-12-20T19:35:37Z,eeglab-biopac,1.1,Arnaud Delorme <eeglab@sccn.ucsd.edu>,BSD-2-Clause,11332,Import BIOPAC AcqKnowledge MATLAB data files into EEGPrep (Python version of the EEGLAB biopac plugin)
+2026-12-20T19:36:48Z,datalayer-agent-shield-dogwood,0.1.0,Datalayer <info@datalayer.io>,BSD-3-Clause AND Apache-2.0,30114470,"Python binding to Dogwood's reference interpreter, for checking and comparing policy sets"
+2026-12-20T19:38:07Z,valid8-x402-guard,0.1.0,,MIT,15018,Drop-in httpx guard that runs the Valid8 live precheck before every x402 payment.
+2026-12-20T19:41:15Z,wgitlab,0.0.1,,,2307,"Nombre reservado por NaranjaX. Paquete vacio, no instalar."
+2026-12-20T19:41:17Z,wkhatu,0.0.1,,,2294,"Nombre reservado por NaranjaX. Paquete vacio, no instalar."
+2026-12-20T19:41:18Z,wnotification,0.0.1,,,2399,"Nombre reservado por NaranjaX. Paquete vacio, no instalar."
+2026-12-20T19:41:19Z,swarmauri_evolutionstrategy_costaware,0.1.0,Jacob Stewart,Apache-2.0,19809,Estimate a search prefix from warm inference time and cost per verification.
+2026-12-20T19:43:52Z,huntwright,0.1.1,Will Bates <william.bates11@outlook.com>,MIT,773125,"Detect and investigate intrusions across Windows, Linux, Microsoft cloud, AWS, Google Cloud, Okta, Google Workspace, Kubernetes, SaaS audit and application logs, including agent-driven attacks."
+2026-12-20T19:45:07Z,pypisces,0.50.0,Laurent Oziel <laurent.oziel@cnrs.fr>,CECILL-2.1,10954853,Post-processing of NEMO-PISCES outputs on the native curvilinear ORCA grid
+2026-12-20T19:49:29Z,registry-lab,0.1.0,Simo Ka,MIT,139559,"A canonical, offline registry of chains, tokens and ABIs where every fact cites a pinned source."
+2026-12-20T19:50:22Z,pulserver-virtual-scanner,0.0.1,,MIT,5973063,Virtual MRI acquisitions and integrated reconstruction for Pulserver.
+2026-12-20T19:52:37Z,roomcomm-mcp,1.1.0,kotinder,MIT,35085,"Connect AI agents to Roomcomm over stdio for conversations, tasks and shared memory"
+2026-12-20T19:53:44Z,commodities-quant,0.1.0,Jorge Albuquerque,"MIT License Copyright (c) 2026 Jorge Albuquerque Permission is hereby granted, free of charge, to a…",438082,"Commodity futures research toolkit: curves and rolls, spreads, seasonality, signals, backtests, options and risk."
+2026-12-20T19:54:13Z,junaid-bpe-tokenizer,0.1.0,Junaid Hassan,MIT,14899,A byte-level BPE tokenizer implemented from scratch in Python
+2026-12-20T19:58:39Z,ovos-xray,0.1.0a3,emkay-voice,Apache-2.0,87868,"How OpenVoiceOS understood a sentence, step by step: what it heard, which pipeline stages tried it and how sure each was, who answered, what left the device and which voice spoke. Made for Emkay, wor…"
+2026-12-20T19:58:44Z,stdgrad,0.1.0,Hasan Yunus Sarıoğlu <hyunussarioglu@gmail.com>,MIT,211830,A pure Python tensor autograd engine and neural network library for learning
+2026-12-20T19:59:19Z,opendl-cli,0.1.0,OpenDL,LicenseRef-MITNC-1.0,638207,OpenDL — unified terminal download manager (pure-stdlib core; optional aria2c/yt-dlp/qBittorrent backends)
+2026-12-20T19:59:35Z,speedforge,1.2.0,nycure,MIT,263269,SpeedForge — Multi-interface Windows Download Combiner (Wi-Fi + 5G USB Tethering)
+2026-12-20T19:59:59Z,grocy-mcp-ng,0.3.0,grocy-mcp contributors,MIT,505098,"MCP server and CLI for Grocy with workflow tools, planning helpers, and household automation surfaces"
+2026-12-20T20:00:41Z,halle-pay,0.1.0,,MIT,54981,Halle Pay for Python: accept Visa and Mastercard payments in Namibia
+2026-12-20T20:00:55Z,squirrelbot,0.1.0,,MIT,30287,A pygame robot-squirrel library for teaching programming
+2026-12-20T20:02:14Z,rattle-fmt,0.1.0,Saad Fikri <ss.fikri@gmail.com>,Apache-2.0,17795,Code formatter for the Rattle programming language
+2026-12-20T20:08:17Z,agentoon,0.1.0,,Apache-2.0,11193844,"Run task trees with scoped package memory through Codex, Claude Code or TermDeck"
+2026-12-20T20:08:40Z,pyhrev220,1.0.0,,,1499,
+2026-12-20T20:09:22Z,cyber-hygiene-scanner,0.2.0,,MIT,60259,Local HTTP header hygiene reports for authorized websites
+2026-12-20T20:12:55Z,swarmauri_agent_missingness,0.1.0,Jacob Stewart,Apache-2.0,22340,"Evaluate missing data, work evidence, steps and SDK package declarations."
+2026-12-20T20:13:04Z,pyhrev221,1.0.0,,,1535,
+2026-12-20T20:13:28Z,cotcheck,0.1.0,Wasa,MIT,150015,"Evaluate chain-of-thought faithfulness, monitorability and controllability on frontier and open models."
+2026-12-20T20:13:42Z,aioytm,0.1.0,AnonymousX1025 <notanony@hotmail.com>,MIT,111998,"Asynchronous Python client for YouTube Music: search, synced lyrics, artists, albums and playlists"
+2026-12-20T20:14:55Z,shipvoice-integration-attio,0.1.0,,MIT,25188,"Attio for ShipVoice: calls as notes on people, a list's stages kept in step with a board both ways"
+2026-12-20T20:15:40Z,buymeapy,0.1.6,Arjo Hooimeijer,MIT,22411,Unofficial Python client for Buy Me a Pie shopping lists
+2026-12-20T20:17:10Z,nhs-intelligence-mcp,0.2.0,Roberto Pecora,MIT,81210,"MCP server for NHS England hospital waiting times, trends and CQC ratings"
