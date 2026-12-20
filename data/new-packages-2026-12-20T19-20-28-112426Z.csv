@@ -1,0 +1,40 @@
+created_at,package,version,author,license,size,summary
+2026-12-20T18:13:18Z,personal-capital-py,1.0.0,Pedro Paulo Vezza Campos <pedro@vezza.com.br>,MIT,454268,"Anti-bot-aware read/write Python client, CLI, and MCP server for Empower Personal Dashboard (ira.empower-retirement.com)"
+2026-12-20T18:19:32Z,everyinfra-cli,0.1.2,EveryInfra <hello@everyinfra.com>,MIT,22508,"Cloud-native zero-dependency CLI for 126+ platforms (954 structured data APIs), 9 per-platform video transcripts & 17 web search tools — zero Chrome, zero cookies, zero account bans."
+2026-12-20T18:20:41Z,routingscience,0.0.1,,MIT,4261,Placeholder: the Routing Science Python SDK is not yet released
+2026-12-20T18:25:14Z,codeai,0.1.0,,,12581,"AI lab practicals: search (BFS, DFS, A*, Greedy), agents, logic, Bayes and Q-learning"
+2026-12-20T18:28:41Z,saml-glovebox,0.2.0,Alexandros Sigalas,Apache-2.0,127394,Typed Python client for the saml-glovebox executable: SAML 2.0 for service providers and identity providers
+2026-12-20T18:29:18Z,uni-plat-kit-core,0.1.0,ejlevin1,MIT,30502,"Stdlib-only building blocks for host tools: platform detection, a sudo privilege model and a dry-run step runner."
+2026-12-20T18:30:07Z,uni-plat-kit-testing,0.1.0,ejlevin1,MIT,29108,"pytest plugin for platform-aware host tools: platform/OS/arch/tool/root markers, folder conventions and fakes for root, sudo, platform and subprocesses."
+2026-12-20T18:30:28Z,unitedstats,0.0.1.dev0,,,3214,UnitedStats is under development; no MCP server is included yet.
+2026-12-20T18:30:44Z,pdfcog,0.1.0,PDFCog <contact@pdfcog.com>,MIT,54664,"PDFCog API client with LangChain and LlamaIndex tools: invoices to JSON with a totals check, PDF conversion, OCR and 51 PDF operations."
+2026-12-20T18:30:46Z,fanowl,0.1.0,FanOwl,MIT,185780,"Python SDK for the FanOwl API: public social media data (TikTok, YouTube, Instagram and more), transcripts and ad libraries."
+2026-12-20T18:31:31Z,uni-plat-kit,0.1.0,ejlevin1,MIT,61020,"Universal Platform Kit CLI: host utilities for build machines (move busy folders onto their own APFS volume with fseventsd logging off, and more)."
+2026-12-20T18:31:32Z,hdesign,0.3.0,Heitor Trindade,MIT,66472,"Minimalist Design System (Dark-first + Light mode) for Python, FastAPI, Flask, Jinja2 and HTMX."
+2026-12-20T18:32:47Z,betterprivacy-sdk,0.2.1,,Apache-2.0,17160,Python client for BetterPrivacy and self-hosted Tarnkappe
+2026-12-20T18:33:09Z,rattlex,0.0.1,,,3366,Check local prerequisites for the Rattle compiler
+2026-12-20T18:33:20Z,cad2surf,0.1.0,Industrial Mathematics Group,MIT,78140,Converts CAD files into surfaces for HyperCloudCore
+2026-12-20T18:33:52Z,mycelr,0.0.2,Athul Mathai <hello@mycelr.com>,MIT,2800,Mycelr open-source libraries (coming soon)
+2026-12-20T18:35:00Z,serverit,0.1.0,Manik Sharma,MIT,14655,Server anything.
+2026-12-20T18:38:24Z,fhl,0.1.0,Wolfgang Langner <tds333@mailbox.org>,MIT,1316429,"FreeHand-Lite: a TUI-only clone of FreeHand, an agent harness that leaves the decisions to the model."
+2026-12-20T18:43:07Z,swarmauri_evaluator_composite,0.1.0,Jacob Stewart,Apache-2.0,38644,Compose evidence-backed evaluations and compare verified capabilities across revisions.
+2026-12-20T18:43:41Z,orvex-ai,0.1.2,,Apache-2.0,68589,"Orvex — Zero-Copy C++20 Tensor Compiler, Causal FlashAttention & Training Runtime"
+2026-12-20T18:46:05Z,wheel-visualizer-mcp,0.4.1,WHEEL SIZE KZ LLP <info@wheel-size.com>,MIT,186432,Try a wheel on a car photo or catalog vehicle with Wheel Size Visualizer
+2026-12-20T18:47:27Z,pg-explorer-mcp,0.17.0,Dmitry Belokursky,MIT,1271678,"Read-only PostgreSQL MCP server for GigaCode CLI and other agents, with no runtime dependencies"
+2026-12-20T18:47:42Z,mcp-for-qgis-protocol,0.1.0,Satlyst,MIT,31754,MCP for QGIS Host Protocol and tool-definition SDK (stdlib only).
+2026-12-20T18:48:14Z,mcp-for-qgis,0.1.0,Satlyst,GPL-2.0-or-later,588463,MCP for QGIS: MCP server that lets AI agents do real GIS work in QGIS.
+2026-12-20T18:50:56Z,chotu-tts,0.3.0,KingNish,Apache-2.0,456093,"Chotu-TTS v0.3: small, fast, streaming text-to-speech (ONNX + PyTorch)."
+2026-12-20T18:59:24Z,cito-golf,1.0.0,Aidan Coit <support@citoapi.com>,MIT,18871,"Typed Cito Golf API client for live scoring, tournaments, rankings, strokes gained and odds"
+2026-12-20T19:03:07Z,parapluie,0.1.0,Mc-Zen,,25689,A stim circuit wrapper with registers
+2026-12-20T19:03:25Z,mycelr-hyphae,0.0.2,Athul Mathai <hello@mycelr.com>,MIT,2827,Mycelr open-source Hyphae protocol (coming soon)
+2026-12-20T19:03:35Z,continuous-assurance,0.3.0rc1,Hirendra Rathor,,151900071,"Build, explore, and validate source-backed software design graphs with Design Graph."
+2026-12-20T19:05:17Z,pyhrev214,1.0.0,,,2216,
+2026-12-20T19:05:47Z,guardvid,1.0.0,GuardVid,MIT,85803,"GuardVid for Python and Django: viewing passes, uploads, students and webhooks."
+2026-12-20T19:07:17Z,pqlatte,0.0.1,MASec Lab,Apache-2.0,31780,Offensive PQC verification framework: implementation attack packs + evidence-backed verdicts.
+2026-12-20T19:07:26Z,oxiport-exifread,0.1.0,,BSD-3-Clause,2748518,Rust-powered drop-in replacement for ExifRead
+2026-12-20T19:09:46Z,citrel-reader,0.1.0,Citrel <reachout@citrel.ai>,MIT,17954,"Read any public web page, PDF or JavaScript app as clean markdown for AI agents and RAG. No key needed to start. LangChain, LlamaIndex and Haystack adapters."
+2026-12-20T19:10:27Z,pyhrev215,1.0.0,,,2195,
+2026-12-20T19:10:31Z,fantasy-ga-rs,0.6.0,,,706587,PyO3 Rust compute backend for fantasy-ga
+2026-12-20T19:13:37Z,pyhrev216,1.0.0,,,1779,
+2026-12-20T19:16:15Z,trajflow,0.2.0,,BSD-3-Clause,2557157,"Trajectory-based traffic analysis: surrogate safety indicators (exact time-time conflict polygon), traffic flow measurement, car-following, lane-change and gap-acceptance models, calibration, optimis…"
+2026-12-20T19:18:58Z,pieria-mcp,0.1.0,,Apache-2.0,98624,MCP server to read and control a Pieria art display through its public API v1
