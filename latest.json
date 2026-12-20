@@ -1,62 +1,55 @@
 {
   "list": {
-    "count": 51,
-    "from": "2026-12-20T20:18:50.327688Z",
-    "path": "data/new-packages-2026-12-20T21-20-48-675192Z.csv",
-    "to": "2026-12-20T21:20:48.675192Z"
+    "count": 45,
+    "from": "2026-12-20T21:20:48.675192Z",
+    "path": "data/new-packages-2026-12-20T22-19-04-953288Z.csv",
+    "to": "2026-12-20T22:19:04.953288Z"
   },
   "pending": [
     {
-      "attempts": 4,
-      "created_at": "2026-12-20T18:06:08Z",
-      "package": "ardor-mermaid",
-      "since": "2026-12-20T17:18:46.455758Z",
-      "version": null
-    },
-    {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-20T19:25:40Z",
       "package": "pyhrev217",
       "since": "2026-12-20T19:20:28.112426Z",
       "version": "1.0.0"
     },
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-20T19:41:47Z",
       "package": "pyhrev218",
       "since": "2026-12-20T19:20:28.112426Z",
       "version": "1.0.0"
     },
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-20T19:50:37Z",
       "package": "pyhrev219",
       "since": "2026-12-20T19:20:28.112426Z",
       "version": "1.0.0"
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-20T20:25:28Z",
       "package": "pyhrev222",
       "since": "2026-12-20T20:18:50.327688Z",
       "version": "1.0.0"
     },
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-20T19:21:35Z",
       "package": "pymetrix-ha",
       "since": "2026-12-20T19:20:28.112426Z",
       "version": null
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-20T21:04:47Z",
       "package": "vps4you-python",
       "since": "2026-12-20T20:18:50.327688Z",
       "version": null
     }
   ],
-  "serial": 45434374,
+  "serial": 45436760,
   "source_truncated": false,
-  "window": "2026-12-20T21:20:48.675192Z"
+  "window": "2026-12-20T22:19:04.953288Z"
 }

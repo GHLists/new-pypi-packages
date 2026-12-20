@@ -1,0 +1,46 @@
+created_at,package,version,author,license,size,summary
+2026-12-20T21:20:54Z,slopvac-plugin,0.2.0,Sjors Robroek,Apache-2.0,159948,Python SDK and conformance suite for slopvac plugin protocol v1.
+2026-12-20T21:24:55Z,swarmauri_benchmark_pythonbindings,0.1.0,Jacob Stewart,Apache-2.0,29678,Evaluate Python binding discovery against fixed public API fixtures.
+2026-12-20T21:27:40Z,brainterm,0.4.0,Amashi Niwarthana,MIT,25968617,"Interactive MRI rendering and GIF export for Python, terminals and Jupyter"
+2026-12-20T21:27:54Z,swarmauri_toolkit_review,0.1.0,Jacob Stewart,Apache-2.0,77145,"Check repository requirements, work evidence and missing data through Python, CLI and local MCP tools."
+2026-12-20T21:28:11Z,pytest-rust,1.0.0,Hugh Han <hughhan1@gmail.com>,MIT,6874087,Python test runner built in Rust
+2026-12-20T21:29:33Z,vps4you,2.2.0,VPS4You <support@vps4you.hu>,MIT,29709,Official zero-dependency Python SDK for the VPS4You REST API v2.
+2026-12-20T21:30:53Z,tealeaves,0.1.0a1,Rishabh Vatsa,Apache-2.0,71373,"Null-model tests for interpretability claims: is it real, or are we reading tea leaves?"
+2026-12-20T21:31:15Z,spatml,0.1.0,Olushina Olawale Awe <olawaleawe@gmail.com>,GPL-3.0-or-later,262971,Spatial Statistics and Machine Learning in Python: from spatial statistics to explainable and responsible geospatial AI
+2026-12-20T21:32:50Z,swarmauri_plugin_review_bench,0.1.0,Jacob Stewart,Apache-2.0,21391,Replay verified development outcomes and score matched trials with isolated local execution.
+2026-12-20T21:35:25Z,swarmauri_plugin_repo_review,0.1.0,Jacob Stewart,Apache-2.0,54647,"Validate and export portable Codex review skills, references and MCP configuration."
+2026-12-20T21:37:08Z,ipyradiacode,0.1.0,Sylvain Corlay <sylvain.corlay@quantstack.net>,BSD-3-Clause,459419,A JupyterLab extension to connect to a RadiaCode radiation detector and spectrometer.
+2026-12-20T21:38:40Z,justsayit,0.4.4,Pedro Furlani <pedrofurlaniQA@gmail.com>,MIT,145023,"Local voice dictation with voice-activity detection for Windows, made for the OpenCode terminal"
+2026-12-20T21:38:45Z,armil,0.0.1a1,Brady T Campbell,,2919,"Placeholder for Armil, a simulation framework under development. Not yet released."
+2026-12-20T21:39:39Z,pretix-tiktok-pixel,1.0.0,Daniel Malik <mail@fronbasal.de>,Apache,99216,TikTok Pixel and Events API tracking for pretix
+2026-12-20T21:42:44Z,jupyter-modernize,0.2.0,,BSD-3-Clause,140870,Make JupyterLab and JupyterLite look and feel like VS Code / Sublime Text
+2026-12-20T21:43:06Z,kernelexplain,0.1.0,Adam He <ayhe@stanford.edu>,MIT,121914,"Exact closed-form Integrated Gradients, DeepLIFT, Shapley, and single-pass ISM for kernel SVMs, SVRs, Kernel Ridge, Gaussian Processes, and ensembles."
+2026-12-20T21:43:52Z,shipvoice-integration-treg,0.1.0,,MIT,19127,"Treg for ShipVoice: a marketplace of paid data and tool APIs, called one tool at a time under a price cap"
+2026-12-20T21:46:00Z,firm3d,2.0.0,Columbia Stellarator Theory <ejp2170@columbia.edu>,LGPL-3.0-only AND MIT AND BSD-3-Clause,6314145,Fast ion reduced models in 3D magnetic fields
+2026-12-20T21:49:19Z,theNeuron,0.0.0,Jason S,,2364,A Python library for creating and training neural networks
+2026-12-20T21:49:43Z,sl-mekiki,0.0.1,Shikumi Labs,,2043,Review and eval harness: measure how good your AI reviewers and workers really are.
+2026-12-20T21:50:05Z,pogoro,0.5.0,Pogoro,Apache-2.0,341362,Python SDK for Pogoro: run commands and Python functions on remote CPUs and GPUs with one call
+2026-12-20T21:50:05Z,sl-sekkei,0.0.1,Shikumi Labs,,1979,Spec tooling: make specs checkable.
+2026-12-20T21:50:12Z,yamlgreipr,0.1.0,ViVi,ISC,58366,標準ライブラリだけで動作する純 Python の YAML 1.2.2 パーサー
+2026-12-20T21:50:27Z,sl-shirube,0.0.1,Shikumi Labs,,2080,"An agent-native tracker: issues and specs in git, for teams that work with AI agents as well as people."
+2026-12-20T21:50:49Z,sl-tamate,0.0.1,Shikumi Labs,MIT,2044,Secure drop: a self-hosted dropbox for sensitive things.
+2026-12-20T21:51:24Z,rebind,0.1.0,,MIT,336522,"Turn messy PDFs and EPUBs into clean, properly structured, publisher-quality EPUBs."
+2026-12-20T21:53:18Z,b4n1-server,0.1.0,,"Business Source License 1.1 License text copyright (c) 2017 MariaDB Corporation Ab, All Rights Rese…",15821,"Thin Python wrapper for the b4n1-server engine: release-asset resolver, process control and HTTP client, stdlib only."
+2026-12-20T21:55:44Z,qodalis-cli-server-plugin-reports,1.0.0b51,Nicolae Lupei <nicolae.lupei@qodalis.com>,MIT,951079,"Reports for Qodalis CLI servers: define a report once (datasets, parameters, charts, tables), view it in the Console, export it as CSV, JSON, HTML or SVG and send it on a schedule"
+2026-12-20T21:55:50Z,qodalis-cli-server-plugin-reports-xlsx,1.0.0b51,Nicolae Lupei <nicolae.lupei@qodalis.com>,MIT,18213,"Excel (XLSX) export for the Qodalis CLI server reports plugin: a Summary sheet and a sheet per dataset with typed cells, number formats, a frozen header and an autofilter (openpyxl)"
+2026-12-20T21:55:56Z,qodalis-cli-server-plugin-reports-pdf,1.0.0b51,Nicolae Lupei <nicolae.lupei@qodalis.com>,MIT,18378,"PDF and PNG export for the Qodalis CLI server reports plugin, through headless Chromium (Playwright)"
+2026-12-20T21:57:11Z,pcb-assist-mcp,0.1.0,,GPL-3.0-only,922139,"Local MCP server for KiCad board inspection, DFM and Grid 2 routing"
+2026-12-20T21:57:46Z,ruxcel,0.1.0,,MIT,44903919,"Python library for creating, reading, and editing Excel workbooks"
+2026-12-20T21:57:53Z,cleanman,0.2.0,,,8682,A lightweight data cleaning and auditing toolkit for Data Analysts
+2026-12-20T21:59:11Z,pxr-usd-skel,26.11,,,46346941,Skeletal animation schemas used in OpenUSD
+2026-12-20T21:59:51Z,arc-examiner,0.1.24,ARC Open Governance,MIT-0,70053,"Examine a claim before it counts: a local, zero-dependency checker that separates claimed from verified in an arc-examiner-case/1 bundle and names the missing witnesses on refusal."
+2026-12-20T21:59:54Z,github-actions-spend-guard-checker,1.0.1,ARC Open Governance,MIT-0,23728,"Audit GitHub Actions workflow files for the four spend patterns behind runaway Actions bills: superseded runs that keep billing, double execution after merge, per-PR burst fan-out, and jobs with no t…"
+2026-12-20T22:01:37Z,preflight-ai-hook,1.0.0,Aaryan Chavan <aaryan19chavan@gmail.com>,,131106361,Autonomous Pre-commit AI Telemetry & Quality Gates
+2026-12-20T22:01:50Z,wager,0.0.1,Thomas Pinder,MIT,16158,Framework-agnostic Bayesian decision analysis and Value of Information in Python.
+2026-12-20T22:04:34Z,aipp-risk,0.22.0,AI Price Patterns,,18508,AI Price Patterns Community SDK for historical and volatility-scaled tail risk research
+2026-12-20T22:07:47Z,runpantheon,1.0.3,,MIT,59262,The official Python client for the Pantheon API
+2026-12-20T22:07:59Z,serpent-langchain,0.1.0,Serpent Co.,,18682,Serpent SERP API tools for LangChain
+2026-12-20T22:11:40Z,arc-toolkit,0.1.0,ARC Open Governance,MIT-0,10394,"The ARC package family in one install: arc-integrations, arc-failure-hook, arc-values, arc-examiner, and the GitHub Actions spend-guard checker, pulled as real dependencies, with a CLI that reports t…"
+2026-12-20T22:14:19Z,openspec-py,2.4.1,govers-dev,MIT,264757,Lean Python implementation of the OpenSpec CLI for spec-driven development
+2026-12-20T22:14:43Z,totie,0.1.0,soa99x,MIT,29629,"Sync remote files (HTTPS or Git) into a repository, pinned and verified by totie.lock."
+2026-12-20T22:17:41Z,consequence-boundary-audit,0.1.12,ARC Open Governance,Apache-2.0,13914,"Can your agent still act after permission is withdrawn? Validate a Consequential Reachability case file (frozen situation, permission graph, revocation events, actions, pre-run oracle) and recompute…"
