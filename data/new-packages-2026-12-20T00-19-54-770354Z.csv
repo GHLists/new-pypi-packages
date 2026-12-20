@@ -1,0 +1,40 @@
+created_at,package,version,author,license,size,summary
+2026-12-19T23:22:46Z,jkopt-cuda,0.1.0,,,50113453,CUDA-enabled jkopt wheel for NVIDIA GPUs (replaces jkopt)
+2026-12-19T23:23:08Z,meala-flightcheck,1.0.0,Brandon Himpfen <brandon@meala.dev>,Apache-2.0,50112,Automated post-flight root-cause diagnostics and incident reporting for UAV flight logs.
+2026-12-19T23:25:20Z,provenancedb,0.1.0,Brandon Himpfen,Apache-2.0,42475,A provenance-first knowledge database for humans and AI systems.
+2026-12-19T23:28:32Z,Pyjoyment-Plugin-JinjaRenderer,0.1.0,Piotr Roszatycki <piotr.roszatycki@gmail.com>,Artistic-2.0,23440,Jinja template renderer plugin for Pyjoyment.
+2026-12-19T23:30:16Z,jkopt,0.1.0,,,88054420,"Linear, mixed-integer linear, convex quadratic, conic and differentiable optimization"
+2026-12-19T23:30:39Z,fluidpower,1.0.0,Brakohiapa Amoako Kofi,MIT,109391,"Hydraulic and pneumatic fluid power calculations in Python: fluids, orifices, lines, pumps, motors, cylinders, valves, accumulators, contamination, pneumatics and system dynamics."
+2026-12-19T23:31:38Z,tiledrive,0.2.0,TileDrive,MIT,18458,Official Python client for the TileDrive REST API
+2026-12-19T23:31:53Z,escudo-mcp,0.1.0,lucasdoreac,MIT,38555,"Auditor de segurança para ferramentas MCP, segredos expostos e publicação segura em pipelines de CI."
+2026-12-19T23:31:54Z,trilha-controle,0.1.0,lucasdoreac,MIT,34495,"Motor declarativo de execução idempotente com política de risco, barreira humana e trilha criptográfica SHA-256."
+2026-12-19T23:32:06Z,crivo-ia,0.1.0,lucasdoreac,MIT,29938,"Motor determinístico de avaliação, invariantes e portão de regressão para fluxos com agentes e modelos de IA."
+2026-12-19T23:33:44Z,melvor-mcp,0.1.0,,AGPL-3.0-or-later,187341,Read-only MCP server for Melvor Idle 2 with zero save/achievement risk and automatic save backups
+2026-12-19T23:36:43Z,jimaku-cli,0.1.0,Jack Kehler,GPL-3.0-or-later,82795,Media-aware CLI downloader for jimaku.cc subtitles with interactive search and download automation.
+2026-12-19T23:36:56Z,portao,0.1.1,lucasdoreac,,9106,"Escudo, crivo e trilha num portão só: CLI, servidor MCP e GitHub Action."
+2026-12-19T23:37:07Z,solstrel-secrets,1.0.0,Solstrel Labs,Apache-2.0,23550,"Fast, zero-PyTorch CPU secret-leak triage for GitHub Actions, Gitleaks/TruffleHog reports, and PR diffs (11-84 MB ONNX)."
+2026-12-19T23:37:19Z,ops-11x,1.0.3,"Jesus Palencia <sinfallas@gmail.com>, Tecno Consultores <soporte@tecnoconsultores.net>",MIT,162362,"Sovereign infrastructure and secure delivery engine (pure Python stdlib, zero external dependencies)."
+2026-12-19T23:37:29Z,kumbalava-errors,0.1.0b1,Tealslabs,MIT,103154,"Error tracking for Python services: errors, steps and trails, with personal data removed before anything is sent"
+2026-12-19T23:37:55Z,citation-needed,0.1.0,Siddharth Nashikkar,MIT,75111,"Trace every claim in a LangGraph multi-agent run back to its source, and flag the ones with none"
+2026-12-19T23:38:10Z,llmimg,0.1.1,,MIT,29237,Images in and out of the super-compressed .llmage text format — let any text LLM 'see' pictures.
+2026-12-19T23:41:25Z,gostlogger,0.1.0,Steppe-Mammoth,MIT,193618,Структуроване логування: JSON-записи зі сталою схемою та маскуванням чутливих даних
+2026-12-19T23:42:45Z,openhood,0.2.0,Achraf EL FAIQ,MIT AND OFL-1.1,623807,"Swagger for FastAPI that shows your code run: every route, what it calls, and each step of a request"
+2026-12-19T23:43:04Z,weigh,0.1.0,,MIT,243009,"Local decisions for images and text on Apple Silicon with MLX, LoRA training and probability calibration"
+2026-12-19T23:43:53Z,flowwaypoint,0.6.0,Shane Coates,LicenseRef-FlowWaypoint-Usage,177943,FlowWaypoint CLI for structured reasoning workflows with AI assistance
+2026-12-19T23:46:14Z,hamlet-radio,0.1.2,"Rich Johnson, W4ERJ",MIT,207687,HAMLET: every station is a hamlet. Any-mode amateur radio microsite + messaging (reference implementation).
+2026-12-19T23:47:06Z,neurivo,0.1.0,Dooblix <dooblix@proton.me>,MIT,13641,Neurivo. Make AI more accessible.
+2026-12-19T23:56:54Z,nexus-causal,1.0.0,Rafael Argentino Romera Cordo,Apache-2.0,1162666,"NEXUS-1: deterministic causal worlds, exact SCM evaluation and Gymnasium-like engine interface"
+2026-12-19T23:57:04Z,czs-utils,0.1.3,,,4512,一个用于学习 Python 公共库构建和发布的示例工程
+2026-12-19T23:59:02Z,se-visualization-kit,0.1.0,Structural Explainability <se@structural-explainability.org>,MIT,15617,"Reusable interactive visualizations for investigating structural relationships, evidence, correspondence, assumptions, and change."
+2026-12-20T00:01:22Z,filepilot-cli,0.1.1,Jallah,MIT,70842,"Intelligent file organization, scanning, and duplicate detection from your terminal"
+2026-12-20T00:01:25Z,fail-anything,0.1.2,,Apache-2.0,1443609,Run a command under observed faults and replay the evidence
+2026-12-20T00:01:40Z,hollyhr,1.0.0,HollyHR <developers@hollyhr.com>,"MIT License Copyright (c) 2026 HollyHR Permission is hereby granted, free of charge, to any person…",817093,Official Python SDK for the HollyHR public REST API v1.
+2026-12-20T00:05:45Z,redos-confirm,0.1.0,Leizhen Zhang,MIT,26504,Confirm regular expression denial of service (ReDoS) by timing a real regex engine
+2026-12-20T00:07:10Z,youtube-transcript-api-cloud-migrator,0.1.0,Open Data Benchmarks <datasets@open-data-benchmarks.org>,MIT,23222,"1-line drop-in CloudYouTubeTranscriptApi wrapper, MCP server & CLI fixing youtube-transcript-api IpBlocked / 429 errors on AWS, GCP, Vercel & Docker ($0.56/1K videos)."
+2026-12-20T00:07:48Z,zetaapi-mcp,0.1.0,Alle-AI <support@zetaapi.cloud>,MIT,21456,"Official MCP server for the Zeta API: MetaTrader 4 and 5 accounts as tools for AI agents, no terminal to run."
+2026-12-20T00:11:18Z,fairforth-align,0.1.0,Fairforth,Apache-2.0,28734,"Word timestamps for audio with a known transcript. 20M-parameter multilingual forced aligner, CPU only, no PyTorch."
+2026-12-20T00:13:51Z,pfund-ibapi,10.50.2.post1,"Interactive Brokers LLC, Stephen Yau",GPL-3.0-or-later,611414,Interactive Brokers TWS Python API repackaged for easy install
+2026-12-20T00:14:13Z,simplan,0.2.0,,MIT,1103958,"Declare a simulation study in YAML; plan it, apply it in parallel, keep it reproducible."
+2026-12-20T00:15:10Z,typst2,0.15.2,,,759700974,"Python binding to Typst, a new markup-based typesetting system that is powerful and easy to learn."
+2026-12-20T00:15:12Z,openverb-data-transform,0.1.0,,,6940,Transform and normalize delimited datasets with OpenVerb
+2026-12-20T00:15:55Z,agent-habits,0.2.0,,Apache-2.0,109789,Learns the follow-ups you keep typing to coding agents and hands them to every new session.
