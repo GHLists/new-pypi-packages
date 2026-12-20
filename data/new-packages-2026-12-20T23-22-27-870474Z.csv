@@ -1,0 +1,40 @@
+created_at,package,version,author,license,size,summary
+2026-12-20T22:19:54Z,nastwin,0.7.0,Juan Pedro Dominguez-Morales,GPL-3.0-or-later,106717,Software replica of the FPGA Neuromorphic Auditory Sensor (NAS / OpenNAS)
+2026-12-20T22:23:52Z,sonar-integrity,1.0.0,,MIT,1458621,Exact first-return sensitivity and replay diagnostics for imaging sonar
+2026-12-20T22:24:20Z,pxr-usd-skel-dev,26.11,,,49108768,C++ headers and CMake config for developing with pxr-usd-skel
+2026-12-20T22:27:15Z,memsketch,0.2.0,NicPWNs,MIT,1209861,Draw a memory-safety bug as a picture a maintainer can read.
+2026-12-20T22:29:03Z,oxxring-elastomer-mcp,1.1.2,OXXRING Technical Applications Team <support@oxxring.com>,MIT,48301,"Zero-dependency O-ring elastomer chemical compatibility, ASTM D395 compression-set benchmark, thermal groove-lock calculator & MCP stdio server (584 compounds, 7,736 pairings)."
+2026-12-20T22:30:53Z,llm-healthcheck,0.1.0,Revanth Reddy Bairi,MIT,22749,"Health checks that read the answer: detect wrong models, degraded answers and silent failures in self-hosted LLM services."
+2026-12-20T22:34:34Z,boopp,0.1.0,blaz,,21482463,Thin Python wrapper around the boopp desktop notifier binary.
+2026-12-20T22:35:27Z,xmd-engine,0.3.0rc7,,LicenseRef-XMD-EULA,11342687,The XMD headless GPU engine (xmd-cli) for the xmd Python package
+2026-12-20T22:36:06Z,pydenstat,0.1.0,"3MP Projekt s.r.o., Denis Voltmann",MIT,205412,Python driver for the DenStat potentiostat/galvanostat
+2026-12-20T22:37:06Z,hostwolf-cli,0.1.58,Kewlify LLC <support@hostwolf.net>,MIT,19461663,"The Hostwolf command-line tool: deploy apps, follow logs and manage databases, volumes and servers from your terminal."
+2026-12-20T22:40:23Z,structdesignpy,0.1.0rc7,,Apache-2.0,449833,StructDesignPy ambient structural analysis for building frames
+2026-12-20T22:41:01Z,rag2g,0.4.1,,MIT,398029,"Graph RAG for your files that runs in 2 GB of RAM: CPU only, no LLM, no GPU. French, English, Arabic. Web UI, HTTP API and MCP server."
+2026-12-20T22:41:59Z,m16t-core,0.0.2,,MIT,11066558,Python bindings for the m16t Rust traceability core.
+2026-12-20T22:42:11Z,commontraces,0.4.3,,MIT,172974,Clean your coding-agent sessions on your own machine and share them on commontraces.org.
+2026-12-20T22:43:46Z,zensical-m16t,0.0.2,,MIT,39544,"Zensical / Python-Markdown extension for m16t traceability anchors, references, section headings, table-kind badges, and terminology."
+2026-12-20T22:45:53Z,cra-clock,0.1.0,Samy DIFALLAH <samy-difallah@outlook.com>,Apache-2.0,136811,"Open-source case management for EU Cyber Resilience Act Article 14 reporting: deadlines, report drafts and evidence."
+2026-12-20T22:46:17Z,ordecomp,0.16.0,Garrett Meek,MIT,409164,Bound the nonadditive share of the predictable signal in tabular (and QSAR) regression from held-out predictions.
+2026-12-20T22:47:55Z,taskbeast,0.1.1,,,20756,"Lightweight asynchronous Redis task queue with delayed execution, retries, and optional payload encryption"
+2026-12-20T22:49:06Z,yampdf,0.15.0,,BSD-3-Clause,39050,"YamPdf Python binding (pre-alpha, contract v0): functional PDF generation from HTML/CSS over the native worker binary. Stdlib only; Python >=3.8; no downloads on import."
+2026-12-20T22:49:53Z,yeny-native,0.2.0,,,11872992,Optional native Rust accelerators for Yeny.
+2026-12-20T22:50:06Z,cython-lsp,0.1.0,Iason Krommydas,MIT,150119,"A language server for Cython, built on Cython's own parser"
+2026-12-20T22:52:56Z,enmorph,0.1.0,Sergey Shkarin <kouki.sergey@gmail.com>,MIT AND CC-BY-SA-4.0,196749146,Fast English morphological analyzer written in Rust with a Python API
+2026-12-20T22:55:14Z,pryscraper,3.0.1,Rug Munch Media LLC,MIT,3307,"Alias for pryscraper-mcp — Pry, the self-hosted web scraping and browser automation MCP"
+2026-12-20T22:55:16Z,dex-connector-meta-whatsapp-business,0.1.0,,MIT,95869,WhatsApp Business connector for Dex Flows
+2026-12-20T22:57:57Z,simularity,0.1.0,Nate Bosma,MIT,164349,"Schwarzschild and Kerr photon tracing, checkerboard rendering and high-precision reference solvers"
+2026-12-20T22:58:17Z,oxbow-touchstone,0.17.0,,,79883,Python client and CLI for the Touchstone HTTP API
+2026-12-20T22:58:39Z,milora-mcp,0.1.0a1,,Apache-2.0,41919,"Milora's MCP server: an AI agent reads and trades your Milora book through the Python SDK, Paper by default"
+2026-12-20T22:59:21Z,oxxring-groove-dxf,1.1.0,OXXRING Technical Applications Team <support@oxxring.com>,MIT,39238,Zero-dependency SAE AS568D (394 sizes) & ISO 3601 O-ring hydraulic gland calculator and 1:1 AutoCAD R12 .DXF cross-section generator with 0/1/2 PTFE backup rings and coupled thermal+swell fill checks.
+2026-12-20T23:01:31Z,fourfold,1.0.0,Michael Doyle <michaeldoyle1994@gmail.com>,LicenseRef-AGPL-3.0-with-Commons-Clause,418288,Score a document's political position on the Political Compass and SapplyValues with a language model (formerly pfc-llm).
+2026-12-20T23:02:04Z,aiquants-platform-sqlalchemy,0.1.0,fehde-k,MIT,4718,"The platform tables services share on SQL Server (tm_system_parameter), as SQLAlchemy tables a host builds in the schema it names; their DDL templates live in @aiquants/platform-drizzle."
+2026-12-20T23:05:12Z,pxr-usd-vol,26.11,,,17300075,Volume schemas used in OpenUSD
+2026-12-20T23:05:48Z,firedesignpy,0.1.0rc1,,Apache-2.0,1058884,"Fire modeling, heat transfer, structural fire analysis and field exchange"
+2026-12-20T23:09:24Z,PySimpleMapView,1.2.2,,BSD-3-Clause,4441220,Python bindings for the SimpleMapView C++ Qt Widget
+2026-12-20T23:09:42Z,oxxring-caliper-id,1.1.0,OXXRING Technical Applications Team <support@oxxring.com>,MIT,41086,"Zero-dependency multi-standard O-ring vernier caliper reverse size identifier covering 618 SAE AS568D (BS 1806), ISO 3601 Metric, and JIS B2401 sizes with worn-seal recovery and ISO 3601-1 Class B to…"
+2026-12-20T23:10:47Z,ovos-bus-names,0.1.0a1,emkay-voice,Apache-2.0,57561,"Hear an OpenVoiceOS bus message under both its names – the Mycroft-era one and the new ovos.* one – and run once, on every release channel. Made for Emkay, works on any OpenVoiceOS"
+2026-12-20T23:11:44Z,pxr-usd-vol-dev,26.11,,,20660185,C++ headers and CMake config for developing with pxr-usd-vol
+2026-12-20T23:12:14Z,claude-code-session-tools,5.0.0,raffishquartan,"MIT License Copyright (c) 2026 raffishquartan Permission is hereby granted, free of charge, to any…",1666304,"Claude Code session management CLI tools (ccd, ccr, ccs, claude-code-usage, ccst) and hook library (hooks package)"
+2026-12-20T23:14:27Z,euphon-backchannel-r,1.0.0,,Apache-2.0,21245,"Euphon Backchannel-R: which short reaction fits what the user has just said, in 98 languages, from the live transcript of any speech recogniser."
+2026-12-20T23:16:26Z,math-rep,0.1.0,,,3588562,"A local-first math and science problem solver: a local language model reads the problem, SymPy and SciPy verify every step, and nothing leaves your machine."

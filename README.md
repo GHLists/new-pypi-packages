@@ -8,56 +8,50 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 22:19 UTC
+## Latest list — 2026-12-20 23:22 UTC
 
-New packages created between 2026-12-20 21:20 UTC and 2026-12-20 22:19 UTC.
+New packages created between 2026-12-20 22:19 UTC and 2026-12-20 23:22 UTC.
 
-[Full CSV](data/new-packages-2026-12-20T22-19-04-953288Z.csv)
+[Full CSV](data/new-packages-2026-12-20T23-22-27-870474Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-12-20 21:20:54 | [slopvac-plugin](https://pypi.org/project/slopvac-plugin/) | 0.2.0 | Sjors Robroek | 159.9 kB | Python SDK and conformance suite for slopvac plugin protocol v1. |
-| 2026-12-20 21:24:55 | [swarmauri_benchmark_pythonbindings](https://pypi.org/project/swarmauri_benchmark_pythonbindings/) | 0.1.0 | Jacob Stewart | 29.7 kB | Evaluate Python binding discovery against fixed public API fixtures. |
-| 2026-12-20 21:27:40 | [brainterm](https://pypi.org/project/brainterm/) | 0.4.0 | Amashi Niwarthana | 26.0 MB | Interactive MRI rendering and GIF export for Python, terminals and Jupyter |
-| 2026-12-20 21:27:54 | [swarmauri_toolkit_review](https://pypi.org/project/swarmauri_toolkit_review/) | 0.1.0 | Jacob Stewart | 77.1 kB | Check repository requirements, work evidence and missing data through Python, C… |
-| 2026-12-20 21:28:11 | [pytest-rust](https://pypi.org/project/pytest-rust/) | 1.0.0 | Hugh Han <hughhan1@gmail.com> | 6.9 MB | Python test runner built in Rust |
-| 2026-12-20 21:29:33 | [vps4you](https://pypi.org/project/vps4you/) | 2.2.0 | VPS4You <support@vps4you.hu> | 29.7 kB | Official zero-dependency Python SDK for the VPS4You REST API v2. |
-| 2026-12-20 21:30:53 | [tealeaves](https://pypi.org/project/tealeaves/) | 0.1.0a1 | Rishabh Vatsa | 71.4 kB | Null-model tests for interpretability claims: is it real, or are we reading tea… |
-| 2026-12-20 21:31:15 | [spatml](https://pypi.org/project/spatml/) | 0.1.0 | Olushina Olawale Awe <olawale… | 263.0 kB | Spatial Statistics and Machine Learning in Python: from spatial statistics to e… |
-| 2026-12-20 21:32:50 | [swarmauri_plugin_review_bench](https://pypi.org/project/swarmauri_plugin_review_bench/) | 0.1.0 | Jacob Stewart | 21.4 kB | Replay verified development outcomes and score matched trials with isolated loc… |
-| 2026-12-20 21:35:25 | [swarmauri_plugin_repo_review](https://pypi.org/project/swarmauri_plugin_repo_review/) | 0.1.0 | Jacob Stewart | 54.6 kB | Validate and export portable Codex review skills, references and MCP configurat… |
-| 2026-12-20 21:37:08 | [ipyradiacode](https://pypi.org/project/ipyradiacode/) | 0.1.0 | Sylvain Corlay <sylvain.corla… | 459.4 kB | A JupyterLab extension to connect to a RadiaCode radiation detector and spectro… |
-| 2026-12-20 21:38:40 | [justsayit](https://pypi.org/project/justsayit/) | 0.4.4 | Pedro Furlani <pedrofurlaniQA… | 145.0 kB | Local voice dictation with voice-activity detection for Windows, made for the O… |
-| 2026-12-20 21:38:45 | [armil](https://pypi.org/project/armil/) | 0.0.1a1 | Brady T Campbell | 2.9 kB | Placeholder for Armil, a simulation framework under development. Not yet releas… |
-| 2026-12-20 21:39:39 | [pretix-tiktok-pixel](https://pypi.org/project/pretix-tiktok-pixel/) | 1.0.0 | Daniel Malik <mail@fronbasal.… | 99.2 kB | TikTok Pixel and Events API tracking for pretix |
-| 2026-12-20 21:42:44 | [jupyter-modernize](https://pypi.org/project/jupyter-modernize/) | 0.2.0 |  | 140.9 kB | Make JupyterLab and JupyterLite look and feel like VS Code / Sublime Text |
-| 2026-12-20 21:43:06 | [kernelexplain](https://pypi.org/project/kernelexplain/) | 0.1.0 | Adam He <ayhe@stanford.edu> | 121.9 kB | Exact closed-form Integrated Gradients, DeepLIFT, Shapley, and single-pass ISM… |
-| 2026-12-20 21:43:52 | [shipvoice-integration-treg](https://pypi.org/project/shipvoice-integration-treg/) | 0.1.0 |  | 19.1 kB | Treg for ShipVoice: a marketplace of paid data and tool APIs, called one tool a… |
-| 2026-12-20 21:46:00 | [firm3d](https://pypi.org/project/firm3d/) | 2.0.0 | Columbia Stellarator Theory <… | 6.3 MB | Fast ion reduced models in 3D magnetic fields |
-| 2026-12-20 21:49:19 | [theNeuron](https://pypi.org/project/theNeuron/) | 0.0.0 | Jason S | 2.4 kB | A Python library for creating and training neural networks |
-| 2026-12-20 21:49:43 | [sl-mekiki](https://pypi.org/project/sl-mekiki/) | 0.0.1 | Shikumi Labs | 2.0 kB | Review and eval harness: measure how good your AI reviewers and workers really… |
-| 2026-12-20 21:50:05 | [pogoro](https://pypi.org/project/pogoro/) | 0.5.0 | Pogoro | 341.4 kB | Python SDK for Pogoro: run commands and Python functions on remote CPUs and GPU… |
-| 2026-12-20 21:50:05 | [sl-sekkei](https://pypi.org/project/sl-sekkei/) | 0.0.1 | Shikumi Labs | 2.0 kB | Spec tooling: make specs checkable. |
-| 2026-12-20 21:50:12 | [yamlgreipr](https://pypi.org/project/yamlgreipr/) | 0.1.0 | ViVi | 58.4 kB | 標準ライブラリだけで動作する純 Python の YAML 1.2.2 パーサー |
-| 2026-12-20 21:50:27 | [sl-shirube](https://pypi.org/project/sl-shirube/) | 0.0.1 | Shikumi Labs | 2.1 kB | An agent-native tracker: issues and specs in git, for teams that work with AI a… |
-| 2026-12-20 21:50:49 | [sl-tamate](https://pypi.org/project/sl-tamate/) | 0.0.1 | Shikumi Labs | 2.0 kB | Secure drop: a self-hosted dropbox for sensitive things. |
-| 2026-12-20 21:51:24 | [rebind](https://pypi.org/project/rebind/) | 0.1.0 |  | 336.5 kB | Turn messy PDFs and EPUBs into clean, properly structured, publisher-quality EP… |
-| 2026-12-20 21:53:18 | [b4n1-server](https://pypi.org/project/b4n1-server/) | 0.1.0 |  | 15.8 kB | Thin Python wrapper for the b4n1-server engine: release-asset resolver, process… |
-| 2026-12-20 21:55:44 | [qodalis-cli-server-plugin-reports](https://pypi.org/project/qodalis-cli-server-plugin-reports/) | 1.0.0b51 | Nicolae Lupei <nicolae.lupei@… | 951.1 kB | Reports for Qodalis CLI servers: define a report once (datasets, parameters, ch… |
-| 2026-12-20 21:55:50 | [qodalis-cli-server-plugin-reports-xlsx](https://pypi.org/project/qodalis-cli-server-plugin-reports-xlsx/) | 1.0.0b51 | Nicolae Lupei <nicolae.lupei@… | 18.2 kB | Excel (XLSX) export for the Qodalis CLI server reports plugin: a Summary sheet… |
-| 2026-12-20 21:55:56 | [qodalis-cli-server-plugin-reports-pdf](https://pypi.org/project/qodalis-cli-server-plugin-reports-pdf/) | 1.0.0b51 | Nicolae Lupei <nicolae.lupei@… | 18.4 kB | PDF and PNG export for the Qodalis CLI server reports plugin, through headless… |
-| 2026-12-20 21:57:11 | [pcb-assist-mcp](https://pypi.org/project/pcb-assist-mcp/) | 0.1.0 |  | 922.1 kB | Local MCP server for KiCad board inspection, DFM and Grid 2 routing |
-| 2026-12-20 21:57:46 | [ruxcel](https://pypi.org/project/ruxcel/) | 0.1.0 |  | 44.9 MB | Python library for creating, reading, and editing Excel workbooks |
-| 2026-12-20 21:57:53 | [cleanman](https://pypi.org/project/cleanman/) | 0.2.0 |  | 8.7 kB | A lightweight data cleaning and auditing toolkit for Data Analysts |
-| 2026-12-20 21:59:11 | [pxr-usd-skel](https://pypi.org/project/pxr-usd-skel/) | 26.11 |  | 46.3 MB | Skeletal animation schemas used in OpenUSD |
-| 2026-12-20 21:59:51 | [arc-examiner](https://pypi.org/project/arc-examiner/) | 0.1.24 | ARC Open Governance | 70.1 kB | Examine a claim before it counts: a local, zero-dependency checker that separat… |
-| 2026-12-20 21:59:54 | [github-actions-spend-guard-checker](https://pypi.org/project/github-actions-spend-guard-checker/) | 1.0.1 | ARC Open Governance | 23.7 kB | Audit GitHub Actions workflow files for the four spend patterns behind runaway… |
-| 2026-12-20 22:01:37 | [preflight-ai-hook](https://pypi.org/project/preflight-ai-hook/) | 1.0.0 | Aaryan Chavan <aaryan19chavan… | 131.1 MB | Autonomous Pre-commit AI Telemetry & Quality Gates |
-| 2026-12-20 22:01:50 | [wager](https://pypi.org/project/wager/) | 0.0.1 | Thomas Pinder | 16.2 kB | Framework-agnostic Bayesian decision analysis and Value of Information in Pytho… |
-| 2026-12-20 22:04:34 | [aipp-risk](https://pypi.org/project/aipp-risk/) | 0.22.0 | AI Price Patterns | 18.5 kB | AI Price Patterns Community SDK for historical and volatility-scaled tail risk… |
-| 2026-12-20 22:07:47 | [runpantheon](https://pypi.org/project/runpantheon/) | 1.0.3 |  | 59.3 kB | The official Python client for the Pantheon API |
-| 2026-12-20 22:07:59 | [serpent-langchain](https://pypi.org/project/serpent-langchain/) | 0.1.0 | Serpent Co. | 18.7 kB | Serpent SERP API tools for LangChain |
-| 2026-12-20 22:11:40 | [arc-toolkit](https://pypi.org/project/arc-toolkit/) | 0.1.0 | ARC Open Governance | 10.4 kB | The ARC package family in one install: arc-integrations, arc-failure-hook, arc-… |
-| 2026-12-20 22:14:19 | [openspec-py](https://pypi.org/project/openspec-py/) | 2.4.1 | govers-dev | 264.8 kB | Lean Python implementation of the OpenSpec CLI for spec-driven development |
-| 2026-12-20 22:14:43 | [totie](https://pypi.org/project/totie/) | 0.1.0 | soa99x | 29.6 kB | Sync remote files (HTTPS or Git) into a repository, pinned and verified by toti… |
-| 2026-12-20 22:17:41 | [consequence-boundary-audit](https://pypi.org/project/consequence-boundary-audit/) | 0.1.12 | ARC Open Governance | 13.9 kB | Can your agent still act after permission is withdrawn? Validate a Consequentia… |
+| 2026-12-20 22:19:54 | [nastwin](https://pypi.org/project/nastwin/) | 0.7.0 | Juan Pedro Dominguez-Morales | 106.7 kB | Software replica of the FPGA Neuromorphic Auditory Sensor (NAS / OpenNAS) |
+| 2026-12-20 22:23:52 | [sonar-integrity](https://pypi.org/project/sonar-integrity/) | 1.0.0 |  | 1.5 MB | Exact first-return sensitivity and replay diagnostics for imaging sonar |
+| 2026-12-20 22:24:20 | [pxr-usd-skel-dev](https://pypi.org/project/pxr-usd-skel-dev/) | 26.11 |  | 49.1 MB | C++ headers and CMake config for developing with pxr-usd-skel |
+| 2026-12-20 22:27:15 | [memsketch](https://pypi.org/project/memsketch/) | 0.2.0 | NicPWNs | 1.2 MB | Draw a memory-safety bug as a picture a maintainer can read. |
+| 2026-12-20 22:29:03 | [oxxring-elastomer-mcp](https://pypi.org/project/oxxring-elastomer-mcp/) | 1.1.2 | OXXRING Technical Application… | 48.3 kB | Zero-dependency O-ring elastomer chemical compatibility, ASTM D395 compression-… |
+| 2026-12-20 22:30:53 | [llm-healthcheck](https://pypi.org/project/llm-healthcheck/) | 0.1.0 | Revanth Reddy Bairi | 22.7 kB | Health checks that read the answer: detect wrong models, degraded answers and s… |
+| 2026-12-20 22:34:34 | [boopp](https://pypi.org/project/boopp/) | 0.1.0 | blaz | 21.5 MB | Thin Python wrapper around the boopp desktop notifier binary. |
+| 2026-12-20 22:35:27 | [xmd-engine](https://pypi.org/project/xmd-engine/) | 0.3.0rc7 |  | 11.3 MB | The XMD headless GPU engine (xmd-cli) for the xmd Python package |
+| 2026-12-20 22:36:06 | [pydenstat](https://pypi.org/project/pydenstat/) | 0.1.0 | 3MP Projekt s.r.o., Denis Vol… | 205.4 kB | Python driver for the DenStat potentiostat/galvanostat |
+| 2026-12-20 22:37:06 | [hostwolf-cli](https://pypi.org/project/hostwolf-cli/) | 0.1.58 | Kewlify LLC <support@hostwolf… | 19.5 MB | The Hostwolf command-line tool: deploy apps, follow logs and manage databases,… |
+| 2026-12-20 22:40:23 | [structdesignpy](https://pypi.org/project/structdesignpy/) | 0.1.0rc7 |  | 449.8 kB | StructDesignPy ambient structural analysis for building frames |
+| 2026-12-20 22:41:01 | [rag2g](https://pypi.org/project/rag2g/) | 0.4.1 |  | 398.0 kB | Graph RAG for your files that runs in 2 GB of RAM: CPU only, no LLM, no GPU. Fr… |
+| 2026-12-20 22:41:59 | [m16t-core](https://pypi.org/project/m16t-core/) | 0.0.2 |  | 11.1 MB | Python bindings for the m16t Rust traceability core. |
+| 2026-12-20 22:42:11 | [commontraces](https://pypi.org/project/commontraces/) | 0.4.3 |  | 173.0 kB | Clean your coding-agent sessions on your own machine and share them on commontr… |
+| 2026-12-20 22:43:46 | [zensical-m16t](https://pypi.org/project/zensical-m16t/) | 0.0.2 |  | 39.5 kB | Zensical / Python-Markdown extension for m16t traceability anchors, references,… |
+| 2026-12-20 22:45:53 | [cra-clock](https://pypi.org/project/cra-clock/) | 0.1.0 | Samy DIFALLAH <samy-difallah@… | 136.8 kB | Open-source case management for EU Cyber Resilience Act Article 14 reporting: d… |
+| 2026-12-20 22:46:17 | [ordecomp](https://pypi.org/project/ordecomp/) | 0.16.0 | Garrett Meek | 409.2 kB | Bound the nonadditive share of the predictable signal in tabular (and QSAR) reg… |
+| 2026-12-20 22:47:55 | [taskbeast](https://pypi.org/project/taskbeast/) | 0.1.1 |  | 20.8 kB | Lightweight asynchronous Redis task queue with delayed execution, retries, and… |
+| 2026-12-20 22:49:06 | [yampdf](https://pypi.org/project/yampdf/) | 0.15.0 |  | 39.0 kB | YamPdf Python binding (pre-alpha, contract v0): functional PDF generation from… |
+| 2026-12-20 22:49:53 | [yeny-native](https://pypi.org/project/yeny-native/) | 0.2.0 |  | 11.9 MB | Optional native Rust accelerators for Yeny. |
+| 2026-12-20 22:50:06 | [cython-lsp](https://pypi.org/project/cython-lsp/) | 0.1.0 | Iason Krommydas | 150.1 kB | A language server for Cython, built on Cython's own parser |
+| 2026-12-20 22:52:56 | [enmorph](https://pypi.org/project/enmorph/) | 0.1.0 | Sergey Shkarin <kouki.sergey@… | 196.7 MB | Fast English morphological analyzer written in Rust with a Python API |
+| 2026-12-20 22:55:14 | [pryscraper](https://pypi.org/project/pryscraper/) | 3.0.1 | Rug Munch Media LLC | 3.3 kB | Alias for pryscraper-mcp — Pry, the self-hosted web scraping and browser automa… |
+| 2026-12-20 22:55:16 | [dex-connector-meta-whatsapp-business](https://pypi.org/project/dex-connector-meta-whatsapp-business/) | 0.1.0 |  | 95.9 kB | WhatsApp Business connector for Dex Flows |
+| 2026-12-20 22:57:57 | [simularity](https://pypi.org/project/simularity/) | 0.1.0 | Nate Bosma | 164.3 kB | Schwarzschild and Kerr photon tracing, checkerboard rendering and high-precisio… |
+| 2026-12-20 22:58:17 | [oxbow-touchstone](https://pypi.org/project/oxbow-touchstone/) | 0.17.0 |  | 79.9 kB | Python client and CLI for the Touchstone HTTP API |
+| 2026-12-20 22:58:39 | [milora-mcp](https://pypi.org/project/milora-mcp/) | 0.1.0a1 |  | 41.9 kB | Milora's MCP server: an AI agent reads and trades your Milora book through the… |
+| 2026-12-20 22:59:21 | [oxxring-groove-dxf](https://pypi.org/project/oxxring-groove-dxf/) | 1.1.0 | OXXRING Technical Application… | 39.2 kB | Zero-dependency SAE AS568D (394 sizes) & ISO 3601 O-ring hydraulic gland calcul… |
+| 2026-12-20 23:01:31 | [fourfold](https://pypi.org/project/fourfold/) | 1.0.0 | Michael Doyle <michaeldoyle19… | 418.3 kB | Score a document's political position on the Political Compass and SapplyValues… |
+| 2026-12-20 23:02:04 | [aiquants-platform-sqlalchemy](https://pypi.org/project/aiquants-platform-sqlalchemy/) | 0.1.0 | fehde-k | 4.7 kB | The platform tables services share on SQL Server (tm_system_parameter), as SQLA… |
+| 2026-12-20 23:05:12 | [pxr-usd-vol](https://pypi.org/project/pxr-usd-vol/) | 26.11 |  | 17.3 MB | Volume schemas used in OpenUSD |
+| 2026-12-20 23:05:48 | [firedesignpy](https://pypi.org/project/firedesignpy/) | 0.1.0rc1 |  | 1.1 MB | Fire modeling, heat transfer, structural fire analysis and field exchange |
+| 2026-12-20 23:09:24 | [PySimpleMapView](https://pypi.org/project/PySimpleMapView/) | 1.2.2 |  | 4.4 MB | Python bindings for the SimpleMapView C++ Qt Widget |
+| 2026-12-20 23:09:42 | [oxxring-caliper-id](https://pypi.org/project/oxxring-caliper-id/) | 1.1.0 | OXXRING Technical Application… | 41.1 kB | Zero-dependency multi-standard O-ring vernier caliper reverse size identifier c… |
+| 2026-12-20 23:10:47 | [ovos-bus-names](https://pypi.org/project/ovos-bus-names/) | 0.1.0a1 | emkay-voice | 57.6 kB | Hear an OpenVoiceOS bus message under both its names – the Mycroft-era one and… |
+| 2026-12-20 23:11:44 | [pxr-usd-vol-dev](https://pypi.org/project/pxr-usd-vol-dev/) | 26.11 |  | 20.7 MB | C++ headers and CMake config for developing with pxr-usd-vol |
+| 2026-12-20 23:12:14 | [claude-code-session-tools](https://pypi.org/project/claude-code-session-tools/) | 5.0.0 | raffishquartan | 1.7 MB | Claude Code session management CLI tools (ccd, ccr, ccs, claude-code-usage, ccs… |
+| 2026-12-20 23:14:27 | [euphon-backchannel-r](https://pypi.org/project/euphon-backchannel-r/) | 1.0.0 |  | 21.2 kB | Euphon Backchannel-R: which short reaction fits what the user has just said, in… |
+| 2026-12-20 23:16:26 | [math-rep](https://pypi.org/project/math-rep/) | 0.1.0 |  | 3.6 MB | A local-first math and science problem solver: a local language model reads the… |
