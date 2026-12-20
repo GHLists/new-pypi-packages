@@ -1,0 +1,37 @@
+created_at,package,version,author,license,size,summary
+2026-12-20T06:20:08Z,wardriver-lite,0.0.3,c.e.hirschauer,MIT,2795676,Lightweight Wi-Fi scanning and signal tuning TUI for Parrot/Linux.
+2026-12-20T06:21:58Z,memora-contract,0.2.0rc2,Daniel Ramonfaur,Apache-2.0,15084,"JSON Schemas and conformance tests for paired retrieval checks, release receipts and attestations. Draft 0.2."
+2026-12-20T06:22:03Z,memora-eval-core,0.2.0rc2,Daniel Ramonfaur,Apache-2.0,15363,"Run paired retrieval checks locally, catch per-question regressions and verify signed release evidence in JavaScript and Python."
+2026-12-20T06:22:27Z,skflow-dsml,0.8.0,,Apache-2.0,122199,CPU-first AutoML for tabular and text data with transparent model selection and offline reports
+2026-12-20T06:23:29Z,upstm,0.1.0a1,upstm,Apache-2.0,118425,Zero-dependency Python SDK for Upstream
+2026-12-20T06:23:57Z,lexrlt-douyin-mcp-server,1.4.1.post1,LeXrLt,Apache-2.0,32095,MCP server for downloading Douyin videos and extracting text
+2026-12-20T06:24:19Z,semalume,0.1.7,,BSD-2-Clause,40062227,"Semalume Python runtime: sealed artifacts, semantic token streams, themes, and serializers"
+2026-12-20T06:29:35Z,comfyui-for-dummies,0.2.0,Mark Bakhit,MIT,679133,A ChatGPT-style assistant that builds and runs ComfyUI workflows for you.
+2026-12-20T06:39:33Z,vestige-mcp,7.2.2,Sam Valladares,AGPL-3.0-only,258749962,"Local Rust safety kernel, signed audit log, and deterministic memory for AI coding agents."
+2026-12-20T06:40:09Z,sudoku-c,0.1.0,"""y.iwaki"" <yasushi.iwaki@gmail.com>",MIT,55939394,A lightning-fast Sudoku solver written in C
+2026-12-20T06:41:22Z,p7kb000q,0.1.0,PQB <13065467080@163.com>,MIT,16776,把日常 Python 写法打包成一套顺手的工具
+2026-12-20T06:42:47Z,patrol-sop,0.1.0,元极恒一 · 火斗云智AIOS,Apache-2.0,30086,四域巡检（服务/资源/真值/账本）→ 三级阈值分级 → JSON+HTML 双格式报告与归档的巡检报告自动化算子包
+2026-12-20T06:43:08Z,social-mcp,0.1.0,asdukw,MIT,139752,面向海内外社媒（小红书、X 等）的 MCP 检索服务：复用本机 Chromium 内核与独立 profile 持久化登录态
+2026-12-20T06:43:49Z,obey-voice-sdk,0.1.0,,Apache-2.0,67842,Build voice agents in Python on the Obey Voice engine
+2026-12-20T06:44:40Z,uupdp-mcp-skill,1.0.1,Muhammad Naza Firmansyah,"MIT License Copyright (c) 2026 Muhammad Naza Firmansyah Permission is hereby granted, free of charg…",118654,"Versioned, article-cited control catalog for Indonesia's Personal Data Protection Law (UU 27/2022), exposed as an MCP server and Agent Skill."
+2026-12-20T06:47:25Z,skudio,0.3.0,Dilip Jain,BSD-3-Clause,139849,A visual development environment for scikit-learn.
+2026-12-20T06:48:34Z,flashfold,0.1.2,the flashfold authors,MIT,320210,"Compact long AI agent conversations in milliseconds, without calling a model."
+2026-12-20T06:50:15Z,wildcardapis,1.0.0,WildCard APIs,MIT,10930,"Client for the WildCard APIs on RapidAPI: link previews, article text extraction, email validation and profanity filtering."
+2026-12-20T06:51:18Z,ruskinfer,0.1.0,"William Martin-Gleason, FlashML Team (upstream FreeToken)",Apache-2.0,17132544,"Low-VRAM MoE inference engine with native GGUF LoRA serving for Qwen4, Inkling 2, and Qwen3.5 (fork of FreeToken)"
+2026-12-20T06:53:14Z,tepantli,0.1.0,DC Corporation,Apache-2.0,2356453,"Encuentra criptografía vieja (RSA, curvas elípticas, SHA-1) y ayuda a pasar a postcuántica."
+2026-12-20T06:55:56Z,rayworker,0.2.1,Raydotac <admin@ray.ac>,MIT,469356,"RayWorker — Remote GPU Worker Backend for Video Generation, RVC Inference, TTS & Stem Separation"
+2026-12-20T06:58:50Z,pv-bess-dg-mcp,0.2.0,changrui9-png,MIT,51863,"8,760-hour off-grid Solar PV + BESS + Diesel Generator microgrid simulator, sizing optimizer, CLI, and Model Context Protocol (MCP) server."
+2026-12-20T07:00:56Z,swarmauri_measurement_precision,0.1.0,Jacob Stewart,Apache-2.0,18890,Measure the fraction of reported labels that are correct.
+2026-12-20T07:04:16Z,swarmauri_measurement_recall,0.1.0,Jacob Stewart,Apache-2.0,18810,Measure the fraction of required labels identified.
+2026-12-20T07:07:16Z,swarmauri_measurement_redundancy,0.1.0,Jacob Stewart,Apache-2.0,19263,Measure the fraction of unnecessary duplicate occurrences after the canonical occurrence.
+2026-12-20T07:08:52Z,aiosctp,0.1.0,Jose Tiago Macara Coutinho <coutinhotiago@gmail.com>,MIT,85084,Pure Python reimplementation of libsctp (blocking and asyncio) for Linux
+2026-12-20T07:10:19Z,swarmauri_measurement_relativereduction,0.1.0,Jacob Stewart,Apache-2.0,19337,Calculate fractional savings relative to a positive baseline.
+2026-12-20T07:12:15Z,beligg,0.0.1,Jacky <jacky@gmail.com>,MIT,90625080,package
+2026-12-20T07:13:14Z,swarmauri_measurement_verifiability,0.1.0,Jacob Stewart,Apache-2.0,19359,Measure the fraction of claims independently reproduced from evidence.
+2026-12-20T07:15:20Z,pam-memory,0.1.0a1,PAM contributors,Apache-2.0,290329,Personal Assistant Memory: a local-first agent that remembers your work and nudges you when you repeat it.
+2026-12-20T07:15:34Z,python-minus-colon,0.2.0,,MIT,14582,Because indentation is enough.
+2026-12-20T07:16:21Z,swarmauri_model_boundedllama,0.1.0,Jacob Stewart,Apache-2.0,19930,Generate text offline from a local Llama checkpoint with bounded greedy decoding.
+2026-12-20T07:16:22Z,repohunter,0.5.0,Brian Gorzelic,MIT,237285,"Reuse, don't reinvent — the reuse-first scout for open source. Evaluate repos for your project and your machine, then plan the integration."
+2026-12-20T07:16:44Z,rynars,1.0.0,,MIT,49363,Rynars - Star Wars themed All-in-One Cybersecurity Reconnaissance & Security Auditing Toolkit
+2026-12-20T07:16:49Z,cellenv-server,0.1.0,"""myeongjin.ji"" <mjinttt@gmail.com>",Apache-2.0,344736,"Lab server for Cellenv: job queue, policy preflight, audit and the built-in console."
+2026-12-20T07:17:42Z,types-user-agents,2.2.0.20261220,,Apache-2.0,15447,Typing stubs for user-agents
