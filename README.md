@@ -8,44 +8,62 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 04:18 UTC
+## Latest list — 2026-12-20 05:18 UTC
 
-New packages created between 2026-12-20 03:18 UTC and 2026-12-20 04:18 UTC.
+New packages created between 2026-12-20 04:18 UTC and 2026-12-20 05:18 UTC.
 
-[Full CSV](data/new-packages-2026-12-20T04-18-45-867693Z.csv)
+[Full CSV](data/new-packages-2026-12-20T05-18-48-871326Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-12-20 03:19:42 | [tba-bases-credential-use](https://pypi.org/project/tba-bases-credential-use/) | 0.1.0 | Jacob Stewart <jacob@swarmaur… | 19.3 kB | BoundCredentialBase validates reference, purpose, validity and binding |
-| 2026-12-20 03:20:17 | [autocruise](https://pypi.org/project/autocruise/) | 0.1.0 |  | 1.6 MB | Mobile automation for humans and AI agents on iOS and Android |
-| 2026-12-20 03:21:59 | [sieve-guide](https://pypi.org/project/sieve-guide/) | 0.1.1 | Kai IWASAKI | 78.9 kB | Sieve-Guide: the tutorial that runs the Sieve engines on the bundled fictional… |
-| 2026-12-20 03:24:11 | [learnable](https://pypi.org/project/learnable/) | 0.0.0b1 |  | 18.1 kB | Learn and evaluate routing policies from paired outcomes. |
-| 2026-12-20 03:24:29 | [zen-rdm](https://pypi.org/project/zen-rdm/) | 0.7.2 | Rolf Simoes <rolfsimoes@gmail… | 167.8 kB | Publish and fetch research data on Zenodo and other InvenioRDM services |
-| 2026-12-20 03:26:25 | [agent-parity-cli](https://pypi.org/project/agent-parity-cli/) | 1.0.1 | MattFor | 71.3 kB | Keep six coding-agent CLIs in step across machines: versions, updates and MCP s… |
-| 2026-12-20 03:27:24 | [caisson-cli](https://pypi.org/project/caisson-cli/) | 0.3.0 | Tetrel Security | 761.6 kB | SSH client for Caisson workspaces |
-| 2026-12-20 03:27:43 | [tba-concrete-credential-oauth-access-token](https://pypi.org/project/tba-concrete-credential-oauth-access-token/) | 0.1.0 | Jacob Stewart <jacob@swarmaur… | 19.9 kB | Issuer, resource, scopes, expiry, token type and optional proof binding |
-| 2026-12-20 03:30:49 | [tba-concrete-credential-oauth-refresh-token](https://pypi.org/project/tba-concrete-credential-oauth-refresh-token/) | 0.1.0 | Jacob Stewart <jacob@swarmaur… | 19.7 kB | Grant, client, issuer, generation and revocation references |
-| 2026-12-20 03:35:59 | [bjd](https://pypi.org/project/bjd/) | 0.1.0 | RakTikoo | 31.9 kB | Batch-convert observation times in a CSV or FITS table to BJD_TDB -- explicitly… |
-| 2026-12-20 03:36:17 | [fitslog](https://pypi.org/project/fitslog/) | 0.1.0 | RakTikoo | 30.0 kB | Turn a folder tree of telescope FITS files into one clean night-log CSV, with h… |
-| 2026-12-20 03:36:43 | [quarry-formd-mcp](https://pypi.org/project/quarry-formd-mcp/) | 0.1.0 | Quarry Data <quarrydata.lab70… | 59.9 kB | Free live SEC EDGAR Form D search MCP server (uvx quarry-formd-mcp): formd_live… |
-| 2026-12-20 03:38:13 | [pytonal-unofficial](https://pypi.org/project/pytonal-unofficial/) | 0.1.0 | PittCaleb | 48.4 kB | An unofficial, reverse-engineered Python client for Tonal. Not affiliated with… |
-| 2026-12-20 03:38:46 | [ownersask](https://pypi.org/project/ownersask/) | 0.1.0 | Natthasith Pongpetch <natthas… | 61.8 kB | Hand off whole tasks to a cheaper model and get a capped, draft-only packet bac… |
-| 2026-12-20 03:40:12 | [core-rs](https://pypi.org/project/core-rs/) | 0.1.0 |  | 14.5 MB | Evaluate CDISC Open Rules and custom YAML rules against Arrow tables |
-| 2026-12-20 03:42:50 | [ftrobotx](https://pypi.org/project/ftrobotx/) | 0.1.0 | Alan Aguiar | 66.8 kB | Control del fischertechnik ROBO TX Controller en Python puro, sin DLL (proyecto… |
-| 2026-12-20 03:45:34 | [frigate-recap](https://pypi.org/project/frigate-recap/) | 0.2.1 | Booyaka101 | 115.7 kB | Turn one day of Frigate NVR events into a single digest MP4 |
-| 2026-12-20 03:46:58 | [tba-concrete-credential-bundle](https://pypi.org/project/tba-concrete-credential-bundle/) | 0.1.0 | Jacob Stewart <jacob@swarmaur… | 19.8 kB | Ordered factor references, required and alternative factors, independence groups |
-| 2026-12-20 03:49:18 | [tba-concrete-credential-database](https://pypi.org/project/tba-concrete-credential-database/) | 0.1.0 | Jacob Stewart <jacob@swarmaur… | 19.5 kB | Driver, authority, database, principal and authentication reference |
-| 2026-12-20 03:49:47 | [beak-duckdb](https://pypi.org/project/beak-duckdb/) | 0.1.0 | Arsalan Bashir | 819.9 kB | Ask questions about a DuckDB database and inspect how Jev turns them into SQL. |
-| 2026-12-20 03:51:49 | [tba-concrete-credential-recovery-code-set](https://pypi.org/project/tba-concrete-credential-recovery-code-set/) | 0.1.0 | Jacob Stewart <jacob@swarmaur… | 19.6 kB | Set identity, generation and opaque member references |
-| 2026-12-20 03:54:39 | [tba-concrete-credential-ssh](https://pypi.org/project/tba-concrete-credential-ssh/) | 0.1.0 | Jacob Stewart <jacob@swarmaur… | 19.3 kB | SSH user, destination, port, host trust reference and signing handle |
-| 2026-12-20 03:54:45 | [glynne-claude-free](https://pypi.org/project/glynne-claude-free/) | 0.1.0 | "GLYNNE S.A.S. (AXGLYNNE)" <c… | 62.3 kB | Dual AI API Gateway (/v1/messages + /v1/chat/completions) with quota-aware fall… |
-| 2026-12-20 03:57:38 | [tba-concrete-credential-ssh-certificate](https://pypi.org/project/tba-concrete-credential-ssh-certificate/) | 0.1.0 | Jacob Stewart <jacob@swarmaur… | 19.8 kB | Certificate identity, principals, validity, CA and signer references |
-| 2026-12-20 04:00:24 | [tba-provider-authenticator-webauthn-local](https://pypi.org/project/tba-provider-authenticator-webauthn-local/) | 0.1.0 | Jacob Stewart <jacob@swarmaur… | 22.3 kB | Implement authenticator-side creation and assertion using injected protected si… |
-| 2026-12-20 04:01:22 | [securebucket-client](https://pypi.org/project/securebucket-client/) | 1.2.0 | SiFi Life | 23.8 kB | Official Python SDK and Django Storage backend with SHA-256 integrity verificat… |
-| 2026-12-20 04:02:45 | [django-cloudflare-access](https://pypi.org/project/django-cloudflare-access/) | 1.2.0 | Lukas Schulze | 101.0 kB | Verify Cloudflare Access JWTs on your Django origin: gate admin paths, optional… |
-| 2026-12-20 04:02:54 | [sessionist](https://pypi.org/project/sessionist/) | 0.1.0a1 | Sessionist | 38.2 kB | Seals the content of OpenTelemetry spans and log records to a public key before… |
-| 2026-12-20 04:03:18 | [flashjson](https://pypi.org/project/flashjson/) | 1.0.1 | ifuto-people | 14.6 kB | Parse JSON and .jsonbin (JustPack, zstd, LZ4, deflate) in Python |
-| 2026-12-20 04:03:43 | [CellM2D](https://pypi.org/project/CellM2D/) | 0.1.0 | Song Jinsheng | 46.0 kB | Spatial domain detection from cell-type motifs on single-cell spatial maps. |
-| 2026-12-20 04:04:10 | [lucid2-toolkit](https://pypi.org/project/lucid2-toolkit/) | 0.1.0 | electroglyph | 629.8 kB | Shared Subspace Steering for language models |
-| 2026-12-20 04:05:36 | [medics-ext-oct-analyzer](https://pypi.org/project/medics-ext-oct-analyzer/) | 0.0.4 | MedICS <medics.support@gmail.… | 5.1 MB | OCT/OCTA Viewer extension for MedICS |
-| 2026-12-20 04:08:51 | [prokrust](https://pypi.org/project/prokrust/) | 0.1.0rc1 |  | 291.1 kB | Synchronous and asynchronous Prokrust control clients |
+| 2026-12-20 04:20:34 | [agentsec-fuzz](https://pypi.org/project/agentsec-fuzz/) | 0.26.0 |  | 114.8 kB | Prompt-injection fuzzer for LLM agents (agentsec fuzz): attack corpus, mutators… |
+| 2026-12-20 04:23:54 | [gthc](https://pypi.org/project/gthc/) | 0.1.0 | Andrei Pomorov | 181.0 kB | Gaussian tensor hypercontraction of molecular electron repulsion integrals |
+| 2026-12-20 04:24:33 | [ruaumoko-horus](https://pypi.org/project/ruaumoko-horus/) | 0.1.0 | Cambridge University Spacefli… | 6.5 MB | Cython ground elevation reader for Tawhiri |
+| 2026-12-20 04:25:05 | [beligd](https://pypi.org/project/beligd/) | 0.0.1 | Jacky <jacky@gmail.com> | 83.2 MB | package |
+| 2026-12-20 04:29:12 | [forgeai-local](https://pypi.org/project/forgeai-local/) | 0.6.0 |  | 412.7 kB | Local tabular learning, time series forecasting, SQLite resources and portable… |
+| 2026-12-20 04:34:03 | [axom-lang](https://pypi.org/project/axom-lang/) | 1.2.0 |  | 209.4 kB | AXOM LANG — Pure Hinglish programming language for websites and scripts |
+| 2026-12-20 04:35:42 | [arrowpath](https://pypi.org/project/arrowpath/) | 0.0.1 | SecuraAI | 1.9 kB | Attack-path analysis for AI agents. Early development; not yet functional. |
+| 2026-12-20 04:40:13 | [yurt](https://pypi.org/project/yurt/) | 0.0.1 | Flavio Amurrio | 2.4 kB | Add your description here |
+| 2026-12-20 04:43:14 | [qainox](https://pypi.org/project/qainox/) | 0.3.0 | Quantum Athletic Intelligence… | 104.0 kB | QAINOX (Quantum Athletic Intelligence - Numerical Optimization and Execution) -… |
+| 2026-12-20 04:44:49 | [fast-logd](https://pypi.org/project/fast-logd/) | 0.9.1 |  | 70.4 MB | Lock-free single-writer Rust log aggregation daemon & GIL-free PyO3 client for… |
+| 2026-12-20 04:46:36 | [octosdk](https://pypi.org/project/octosdk/) | 0.0.1 |  | 75.1 kB | OctoSDK: experiment tracking SDK for machine learning, deep learning, and reinf… |
+| 2026-12-20 04:49:29 | [shift-mcp](https://pypi.org/project/shift-mcp/) | 0.1.0 | Joshua Almeida (fitzyracing1) | 74.9 kB | Zero-dependency MCP server for Termux on Android: stdio and Streamable HTTP tra… |
+| 2026-12-20 04:49:31 | [shift-connect](https://pypi.org/project/shift-connect/) | 0.1.0 | Joshua Almeida (fitzyracing1) | 23.1 kB | Connect a Termux phone running a Streamable HTTP MCP server to remote MCP clien… |
+| 2026-12-20 04:49:33 | [shift-live](https://pypi.org/project/shift-live/) | 0.1.0 | Joshua Almeida (fitzyracing1) | 25.6 kB | Always-on supervised shift-mcp server and tunnel for Termux, with backoff resta… |
+| 2026-12-20 04:49:35 | [shift-bridge](https://pypi.org/project/shift-bridge/) | 0.1.0 | Joshua Almeida (fitzyracing1) | 38.3 kB | MCP adapter (stdio and Streamable HTTP) that exposes the Super Termux phone bri… |
+| 2026-12-20 04:50:08 | [fast-gmssld](https://pypi.org/project/fast-gmssld/) | 0.3.0 |  | 16.7 MB | High-performance Rust GuoMi (SM2/SM3/SM4) cryptography library powered by RustC… |
+| 2026-12-20 04:54:15 | [pytest-selection-audit](https://pypi.org/project/pytest-selection-audit/) | 0.1.0 | Leizhen Zhang | 17.0 kB | Audit offline test selections against complete baseline and full-suite evidence |
+| 2026-12-20 04:54:21 | [csvrepro](https://pypi.org/project/csvrepro/) | 0.1.0 | Leizhen Zhang | 18.1 kB | Reduce raw CSV bytes while preserving a specified local reader discrepancy |
+| 2026-12-20 04:54:21 | [pydantic-source-policy](https://pypi.org/project/pydantic-source-policy/) | 0.1.0 | Leizhen Zhang | 16.1 kB | Audit Pydantic Settings source policies without returning configuration values |
+| 2026-12-20 04:55:52 | [fast-logd-net](https://pypi.org/project/fast-logd-net/) | 0.7.1 |  | 255.0 kB | Inbound web/gRPC/WS/SSE (ASGI/WSGI/aiohttp.web/Tornado/Sanic/gRPC) & outbound H… |
+| 2026-12-20 04:56:13 | [indic-pii-guard](https://pypi.org/project/indic-pii-guard/) | 0.3.0 | Suresh Grandhi | 69.0 kB | Mask Indian PII (Aadhaar, PAN, GSTIN, UPI, phone, names) before prompts reach a… |
+| 2026-12-20 04:56:25 | [riskrated](https://pypi.org/project/riskrated/) | 0.1.0a1 | riskrated maintainers | 3.5 MB | Risk-rated assurance for any codebase: risk register, coverage and traceability… |
+| 2026-12-20 04:57:25 | [rfisher](https://pypi.org/project/rfisher/) | 1.0.1 | Dylan Gormley | 624.2 kB | Interference tolerances from science forecasts: the residual power each channel… |
+| 2026-12-20 04:58:43 | [cuechem](https://pypi.org/project/cuechem/) | 0.1.0 | UNCSciML and cuEChem-sim cont… | 333.3 kB | Batched cyclic voltammetry simulation of reaction mechanisms on CPU and CUDA |
+| 2026-12-20 04:59:36 | [abloops](https://pypi.org/project/abloops/) | 0.0.0 |  | 2.4 kB |  |
+| 2026-12-20 05:03:25 | [kajiya](https://pypi.org/project/kajiya/) | 0.1.0 | Enrico Shippole | 2.1 kB | Add your description here |
+| 2026-12-20 05:05:08 | [sripple](https://pypi.org/project/sripple/) | 0.5.0 | Aser Abbas | 2.7 MB | Seismic wave modelling in layered elastic and viscoelastic media, including Sch… |
+| 2026-12-20 05:05:25 | [dbxdelta](https://pypi.org/project/dbxdelta/) | 0.1.0 | Madhu Sudhan Reddy Puppala | 291.8 kB | Incremental, verified ingestion of Dropbox folders for data pipelines. |
+| 2026-12-20 05:06:24 | [hypothesis-toolstream](https://pypi.org/project/hypothesis-toolstream/) | 0.1.0 | Leizhen Zhang | 15.9 kB | Generate and shrink legal offline tool-call stream variations |
+| 2026-12-20 05:06:36 | [pytest-import-origin](https://pypi.org/project/pytest-import-origin/) | 0.1.0 | Leizhen Zhang | 15.3 kB | Observe actual loaded module origins against distribution manifests |
+| 2026-12-20 05:06:40 | [joinmeasure](https://pypi.org/project/joinmeasure/) | 0.1.0 | Leizhen Zhang | 16.7 kB | Quantify per-key duplication and loss before a pandas equality join |
+| 2026-12-20 05:06:49 | [swarmauri_divergence_jensen_shannon](https://pypi.org/project/swarmauri_divergence_jensen_shannon/) | 0.1.0 | Jacob Stewart | 19.5 kB | Measure Jensen-Shannon divergence in nats for aligned discrete probability vect… |
+| 2026-12-20 05:07:35 | [argvwitness](https://pypi.org/project/argvwitness/) | 0.1.0 | Leizhen Zhang | 12.7 kB | Compare trusted command-line parsers against saved argument arrays |
+| 2026-12-20 05:07:40 | [pytest-runproof](https://pypi.org/project/pytest-runproof/) | 0.1.0 | Leizhen Zhang | 21.9 kB | Compare pytest phase evidence for fixes, regressions and missing coverage |
+| 2026-12-20 05:07:44 | [wheel-readme-check](https://pypi.org/project/wheel-readme-check/) | 0.1.0 | Leizhen Zhang | 16.7 kB | Run explicitly tagged trusted README examples against clean wheel installations |
+| 2026-12-20 05:08:23 | [local-wallpapers](https://pypi.org/project/local-wallpapers/) | 0.1.2 | Zeray | 31.5 kB | Scan local wallpapers on this machine and return a {name: absolute_path} dictio… |
+| 2026-12-20 05:08:46 | [shardorder](https://pypi.org/project/shardorder/) | 0.1.0 | Leizhen Zhang | 13.3 kB | Check local pandas loaders for unintended file-order dependence |
+| 2026-12-20 05:08:54 | [toolarg-witness](https://pypi.org/project/toolarg-witness/) | 0.1.0 | Leizhen Zhang | 15.0 kB | Find argument meaning lost by pure tool-schema conversion adapters |
+| 2026-12-20 05:08:55 | [eval-tipping](https://pypi.org/project/eval-tipping/) | 0.1.0 | Leizhen Zhang | 13.5 kB | Plan deterministic missing-score resolution under an integer budget |
+| 2026-12-20 05:09:33 | [creator-tools-mcp](https://pypi.org/project/creator-tools-mcp/) | 1.0.0 | ARGH | 25.0 kB | MCP server with practical creator utilities: contrast, cron, JSON, narration ti… |
+| 2026-12-20 05:10:27 | [swarmauri_experiment_paired](https://pypi.org/project/swarmauri_experiment_paired/) | 0.1.0 | Jacob Stewart | 19.0 kB | Compare exactly two candidates on aligned checks. |
+| 2026-12-20 05:10:34 | [crawlora-steam](https://pypi.org/project/crawlora-steam/) | 0.1.0 | Crawlora | 70.5 kB | Python client for Crawlora's hosted Steam API. Access store catalogue, app deta… |
+| 2026-12-20 05:10:54 | [notional-hl-python-sdk](https://pypi.org/project/notional-hl-python-sdk/) | 0.1.0 | Notional | 66.0 kB | Trade Hyperliquid perpetuals via Notional. |
+| 2026-12-20 05:12:29 | [crawlora-crunchyroll](https://pypi.org/project/crawlora-crunchyroll/) | 0.1.0 | Crawlora | 70.1 kB | Python client for Crawlora's hosted Crunchyroll API. Access anime discovery, se… |
+| 2026-12-20 05:13:26 | [fita-sh](https://pypi.org/project/fita-sh/) | 0.1.0 |  | 190.7 kB | O SDK da Fita para Python: logs, erros, métricas, Analytics e Flags, sem depend… |
+| 2026-12-20 05:13:31 | [swarmauri_evaluator_convergence](https://pypi.org/project/swarmauri_evaluator_convergence/) | 0.1.0 | Jacob Stewart | 19.0 kB | Choose inspection, reconciliation, discovery or completion from aligned evidenc… |
+| 2026-12-20 05:14:29 | [crawlora-mastodon](https://pypi.org/project/crawlora-mastodon/) | 0.1.0 | Crawlora | 69.0 kB | Python client for Crawlora's hosted Mastodon API. Access public profiles and po… |
+| 2026-12-20 05:15:23 | [fast-logd-db](https://pypi.org/project/fast-logd-db/) | 0.1.0 |  | 101.2 kB | Database & cache audit logging for SQLite, SQLAlchemy, psycopg (v3), and Redis… |
+| 2026-12-20 05:16:25 | [swarmauri_evaluator_preservation](https://pypi.org/project/swarmauri_evaluator_preservation/) | 0.1.0 | Jacob Stewart | 19.3 kB | Accept strict gains only when all prior successes and required evidence survive. |
+| 2026-12-20 05:16:29 | [crawlora-gab](https://pypi.org/project/crawlora-gab/) | 0.1.0 | Crawlora | 61.9 kB | Python client for Crawlora's hosted Gab API. Access public profiles, posts, gro… |
+| 2026-12-20 05:16:42 | [fiko](https://pypi.org/project/fiko/) | 0.1.0 | Fiko SpA | 93.3 kB | SDK de servidor de la API de Fiko (movimientos bancarios, conexiones, webhooks… |

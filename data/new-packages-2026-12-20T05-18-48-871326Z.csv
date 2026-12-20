@@ -1,0 +1,52 @@
+created_at,package,version,author,license,size,summary
+2026-12-20T04:20:34Z,agentsec-fuzz,0.26.0,,MIT,114795,"Prompt-injection fuzzer for LLM agents (agentsec fuzz): attack corpus, mutators, targets and reports."
+2026-12-20T04:23:54Z,gthc,0.1.0,Andrei Pomorov,MIT,181017,Gaussian tensor hypercontraction of molecular electron repulsion integrals
+2026-12-20T04:24:33Z,ruaumoko-horus,0.1.0,Cambridge University Spaceflight,GPL-3.0-or-later,6460375,Cython ground elevation reader for Tawhiri
+2026-12-20T04:25:05Z,beligd,0.0.1,Jacky <jacky@gmail.com>,MIT,83175835,package
+2026-12-20T04:29:12Z,forgeai-local,0.6.0,,,412747,"Local tabular learning, time series forecasting, SQLite resources and portable prediction APIs"
+2026-12-20T04:34:03Z,axom-lang,1.2.0,,,209371,AXOM LANG — Pure Hinglish programming language for websites and scripts
+2026-12-20T04:35:42Z,arrowpath,0.0.1,SecuraAI,Apache-2.0,1949,Attack-path analysis for AI agents. Early development; not yet functional.
+2026-12-20T04:40:13Z,yurt,0.0.1,Flavio Amurrio,,2395,Add your description here
+2026-12-20T04:43:14Z,qainox,0.3.0,Quantum Athletic Intelligence Lab (QAI Lab),Apache-2.0,103972,"QAINOX (Quantum Athletic Intelligence - Numerical Optimization and Execution) - AI-native language for ML and scientific computing, developed by QAI Lab"
+2026-12-20T04:44:49Z,fast-logd,0.9.1,,,70425453,Lock-free single-writer Rust log aggregation daemon & GIL-free PyO3 client for multi-process Python
+2026-12-20T04:46:36Z,octosdk,0.0.1,,Apache-2.0,75063,"OctoSDK: experiment tracking SDK for machine learning, deep learning, and reinforcement learning"
+2026-12-20T04:49:29Z,shift-mcp,0.1.0,Joshua Almeida (fitzyracing1),MIT,74918,Zero-dependency MCP server for Termux on Android: stdio and Streamable HTTP transports with a default-deny security policy.
+2026-12-20T04:49:31Z,shift-connect,0.1.0,Joshua Almeida (fitzyracing1),MIT,23074,Connect a Termux phone running a Streamable HTTP MCP server to remote MCP clients through a tunnel.
+2026-12-20T04:49:33Z,shift-live,0.1.0,Joshua Almeida (fitzyracing1),MIT,25573,"Always-on supervised shift-mcp server and tunnel for Termux, with backoff restarts, status and Termux:Boot autostart."
+2026-12-20T04:49:35Z,shift-bridge,0.1.0,Joshua Almeida (fitzyracing1),MIT,38294,MCP adapter (stdio and Streamable HTTP) that exposes the Super Termux phone bridge.
+2026-12-20T04:50:08Z,fast-gmssld,0.3.0,,,16738573,High-performance Rust GuoMi (SM2/SM3/SM4) cryptography library powered by RustCrypto with Python gmssl-compatible sync & async API
+2026-12-20T04:54:15Z,pytest-selection-audit,0.1.0,Leizhen Zhang,MIT,16994,Audit offline test selections against complete baseline and full-suite evidence
+2026-12-20T04:54:21Z,csvrepro,0.1.0,Leizhen Zhang,MIT,18111,Reduce raw CSV bytes while preserving a specified local reader discrepancy
+2026-12-20T04:54:21Z,pydantic-source-policy,0.1.0,Leizhen Zhang,MIT,16108,Audit Pydantic Settings source policies without returning configuration values
+2026-12-20T04:55:52Z,fast-logd-net,0.7.1,,"MIT License Copyright (c) 2026 fast-logd-net contributors Permission is hereby granted, free of cha…",254955,"Inbound web/gRPC/WS/SSE (ASGI/WSGI/aiohttp.web/Tornado/Sanic/gRPC) & outbound HTTP/gRPC/WS audit logging with W3C Trace Context, sampling, GraphQL/JSON-RPC/MCP semantics, and fast-logd off-GIL redact…"
+2026-12-20T04:56:13Z,indic-pii-guard,0.3.0,Suresh Grandhi,MIT,68997,"Mask Indian PII (Aadhaar, PAN, GSTIN, UPI, phone, names) before prompts reach an LLM, and restore it after."
+2026-12-20T04:56:25Z,riskrated,0.1.0a1,riskrated maintainers,Apache-2.0,3496096,"Risk-rated assurance for any codebase: risk register, coverage and traceability gates, MC/DC gap analysis, assurance-case report."
+2026-12-20T04:57:25Z,rfisher,1.0.1,Dylan Gormley,MIT AND AFL-3.0,624220,Interference tolerances from science forecasts: the residual power each channel of a 21 cm survey tolerates.
+2026-12-20T04:58:43Z,cuechem,0.1.0,UNCSciML and cuEChem-sim contributors,MIT,333260,Batched cyclic voltammetry simulation of reaction mechanisms on CPU and CUDA
+2026-12-20T04:59:36Z,abloops,0.0.0,,,2420,
+2026-12-20T05:03:25Z,kajiya,0.1.0,Enrico Shippole,,2136,Add your description here
+2026-12-20T05:05:08Z,sripple,0.5.0,Aser Abbas,GPL-3.0-or-later,2679273,"Seismic wave modelling in layered elastic and viscoelastic media, including Scholte, Rayleigh and Love waves"
+2026-12-20T05:05:25Z,dbxdelta,0.1.0,Madhu Sudhan Reddy Puppala,MIT,291831,"Incremental, verified ingestion of Dropbox folders for data pipelines."
+2026-12-20T05:06:24Z,hypothesis-toolstream,0.1.0,Leizhen Zhang,MIT,15940,Generate and shrink legal offline tool-call stream variations
+2026-12-20T05:06:36Z,pytest-import-origin,0.1.0,Leizhen Zhang,MIT,15316,Observe actual loaded module origins against distribution manifests
+2026-12-20T05:06:40Z,joinmeasure,0.1.0,Leizhen Zhang,MIT,16734,Quantify per-key duplication and loss before a pandas equality join
+2026-12-20T05:06:49Z,swarmauri_divergence_jensen_shannon,0.1.0,Jacob Stewart,Apache-2.0,19534,Measure Jensen-Shannon divergence in nats for aligned discrete probability vectors.
+2026-12-20T05:07:35Z,argvwitness,0.1.0,Leizhen Zhang,MIT,12682,Compare trusted command-line parsers against saved argument arrays
+2026-12-20T05:07:40Z,pytest-runproof,0.1.0,Leizhen Zhang,MIT,21918,"Compare pytest phase evidence for fixes, regressions and missing coverage"
+2026-12-20T05:07:44Z,wheel-readme-check,0.1.0,Leizhen Zhang,MIT,16668,Run explicitly tagged trusted README examples against clean wheel installations
+2026-12-20T05:08:23Z,local-wallpapers,0.1.2,Zeray,MIT,31466,Scan local wallpapers on this machine and return a {name: absolute_path} dictionary.
+2026-12-20T05:08:46Z,shardorder,0.1.0,Leizhen Zhang,MIT,13294,Check local pandas loaders for unintended file-order dependence
+2026-12-20T05:08:54Z,toolarg-witness,0.1.0,Leizhen Zhang,MIT,15039,Find argument meaning lost by pure tool-schema conversion adapters
+2026-12-20T05:08:55Z,eval-tipping,0.1.0,Leizhen Zhang,MIT,13538,Plan deterministic missing-score resolution under an integer budget
+2026-12-20T05:09:33Z,creator-tools-mcp,1.0.0,ARGH,MIT,25012,"MCP server with practical creator utilities: contrast, cron, JSON, narration timing, safe zones, bitrate, aspect ratio."
+2026-12-20T05:10:27Z,swarmauri_experiment_paired,0.1.0,Jacob Stewart,Apache-2.0,19004,Compare exactly two candidates on aligned checks.
+2026-12-20T05:10:34Z,crawlora-steam,0.1.0,Crawlora,MIT,70508,"Python client for Crawlora's hosted Steam API. Access store catalogue, app details, reviews, charts, community guides, and achievements."
+2026-12-20T05:10:54Z,notional-hl-python-sdk,0.1.0,Notional,MIT,65990,Trade Hyperliquid perpetuals via Notional.
+2026-12-20T05:12:29Z,crawlora-crunchyroll,0.1.0,Crawlora,MIT,70058,"Python client for Crawlora's hosted Crunchyroll API. Access anime discovery, series, seasons and episodes, release schedules, and music videos."
+2026-12-20T05:13:26Z,fita-sh,0.1.0,,MIT,190662,"O SDK da Fita para Python: logs, erros, métricas, Analytics e Flags, sem dependências."
+2026-12-20T05:13:31Z,swarmauri_evaluator_convergence,0.1.0,Jacob Stewart,Apache-2.0,18955,"Choose inspection, reconciliation, discovery or completion from aligned evidence."
+2026-12-20T05:14:29Z,crawlora-mastodon,0.1.0,Crawlora,MIT,69007,"Python client for Crawlora's hosted Mastodon API. Access public profiles and posts, timelines, trends, search, and server directories."
+2026-12-20T05:15:23Z,fast-logd-db,0.1.0,,"MIT License Copyright (c) 2026 fast-logd-db contributors Permission is hereby granted, free of char…",101227,"Database & cache audit logging for SQLite, SQLAlchemy, psycopg (v3), and Redis with SQL normalization, DSN/command redaction, slow-query elevation, and fast-logd off-GIL processing"
+2026-12-20T05:16:25Z,swarmauri_evaluator_preservation,0.1.0,Jacob Stewart,Apache-2.0,19280,Accept strict gains only when all prior successes and required evidence survive.
+2026-12-20T05:16:29Z,crawlora-gab,0.1.0,Crawlora,MIT,61860,"Python client for Crawlora's hosted Gab API. Access public profiles, posts, groups, timelines, business listings, and marketplace listings."
+2026-12-20T05:16:42Z,fiko,0.1.0,Fiko SpA,MIT,93347,"SDK de servidor de la API de Fiko (movimientos bancarios, conexiones, webhooks y conciliación)"
