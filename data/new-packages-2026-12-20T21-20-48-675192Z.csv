@@ -1,0 +1,52 @@
+created_at,package,version,author,license,size,summary
+2026-12-20T20:20:26Z,sinapsis-onnxruntime,1.0.0,Ariel Ruiz-Garcia <ariel@sinapsis.tech>,MIT OR Apache-2.0,38078,Persistent ONNX Runtime inference on preconverted graphs.
+2026-12-20T20:20:29Z,sinapsis-openvino,1.0.0,Ariel Ruiz-Garcia <ariel@sinapsis.tech>,MIT OR Apache-2.0,34636,Persistent OpenVINO inference on Intel and supported devices.
+2026-12-20T20:20:32Z,sinapsis-tensorrt,1.0.0,Ariel Ruiz-Garcia <ariel@sinapsis.tech>,MIT OR Apache-2.0,43618,Native TensorRT inference with persistent CUDA Python resources.
+2026-12-20T20:20:34Z,sinapsis-executorch,1.0.0,Ariel Ruiz-Garcia <ariel@sinapsis.tech>,MIT OR Apache-2.0,33855,ExecuTorch host Python inference for pre-exported programs.
+2026-12-20T20:20:43Z,fastest-ot,0.1.2,Eduardo Goulart Rocha,MIT,171953,The fastest exact network simplex solver for optimal transport
+2026-12-20T20:22:18Z,horizoneval,0.1.0,L. Ma,Apache-2.0,299205,"Evaluate time series forecasts from any tool (horizoneval, TimeCopilot, Nixtla) with formal, reproducible tests"
+2026-12-20T20:22:25Z,unofficial-api-for-leakedzone,1.0.0,Johannes Habel,AGPL-3.0-only,88305,Asynchronous Python client for LeakedZone catalogue metadata and media downloads
+2026-12-20T20:22:31Z,ovos-skill-home-panel,0.1.0a1,emkay-voice,Apache-2.0,246957,"OVOS skill: the home's buttons on the screen - the room you are in first, then Right now, the scenes, the other rooms and the whole house, swiped; tap to turn things on and off. Can be a screensaver.…"
+2026-12-20T20:24:07Z,vord-code,0.0.1,Vordium <dev@vordium.com>,,2294,"Vord Code, the Vordium coding agent for your terminal. This version only holds the name."
+2026-12-20T20:24:09Z,cleandisk,0.2.4,coderaiser,MIT,100807,"Free disk space: clear the Bun cache, remove old Node versions, clear the nvm cache"
+2026-12-20T20:27:40Z,rattle-scales,0.3.3,adamm285-dev,Apache-2.0,299493,"Zero-Bazel package manager, formally proved build planner, and adversarial spec auditor for Anthropic's Rattle"
+2026-12-20T20:28:32Z,bearings-axi,0.1.0,Derek Baron,MIT,128885,"Terminal Kanban TUI and AXI CLI for visualizing Firstmate projects, tasks, and captain decisions."
+2026-12-20T20:31:14Z,gliph2rs,0.1.0,Mayank Gandhi <gandhi.may@northeastern.edu>,MIT,18163952,"Fast, deterministic GLIPH2 convergence groups for TCR repertoires"
+2026-12-20T20:33:14Z,perceptos,1.0.0,Paul Chibueze,Apache-2.0,384868,"PerceptOS Engine: open-source computer vision (detect, classify, OCR, faces, moderation, pose, segmentation, depth) on ONNX Runtime and MediaPipe, with no torch."
+2026-12-20T20:34:39Z,defenderskills,0.1.1,Joe Shenouda,MIT,119982,Defensive Blue-Team & DFIR Agent Skill suite plus read-only offline forensic CLI and stdio MCP server.
+2026-12-20T20:37:02Z,ionbus-build,0.1.0.0,Charles Lewis <dev@ionbus.info>,MIT,61996,Version calculation and build tools for Python projects
+2026-12-20T20:38:50Z,svd-patch,0.1.0,Pavel Revak <pavel.revak@gmail.com>,MIT,61268,"Patches of CMSIS SVD files in TOML, CMSIS-Core header to SVD converter"
+2026-12-20T20:39:09Z,toolfence-gate,0.1.0,ToolFence,MIT,4918650,ToolFence Gate — pause high-impact AI agent tool calls until policy and a human clear them.
+2026-12-20T20:39:30Z,hl-rir,0.1.0,Hanning Labs,MIT,269099,"Realistic architectural RIR environments, robot mic-array synthesis, and acoustic visualization/animation"
+2026-12-20T20:42:11Z,ovos-prospector,0.1.0a1,emkay-voice,Apache-2.0,42803,"OpenVoiceOS' whole ecosystem as answers – OVOS Atlas and OVOS Klondike Mercantile – for an MCP server, a skill or your own code."
+2026-12-20T20:42:51Z,getbrolls,2.6.4,Bruno Moreira,AGPL-3.0-only,1860685,"Human-reviewed b-roll collection: search, preview, approval, rights and delivery."
+2026-12-20T20:43:31Z,maria-notebook,0.1.0,The maria-notebook authors,Apache-2.0,125131,"A laboratory notebook kept as plain files whose entries are chained by hash, so a change after the fact is detectable."
+2026-12-20T20:44:29Z,karun,0.4.0,Ali Rahimpour Jounghani,MIT,796014,"Precision wearable neuroimaging: within-person analysis of densely sampled, multimodal fNIRS, EEG, physiology and EMA data"
+2026-12-20T20:45:11Z,pyfixturecache,0.1.0,,Apache-2.0,28816,"Verified test fixtures from local trees, archives and HTTP mirrors"
+2026-12-20T20:48:29Z,agent-airlock-cli,0.1.2,Joe Shenouda,MIT,75808,"Local-first firewall, secret exfiltration guard, stdio MCP proxy, and hidden-git shadow time-machine for AI coding agents."
+2026-12-20T20:48:33Z,agent-ctxtop,0.1.2,Joe Shenouda,MIT,56774,"Local htop-style live token, context window, MCP bloat and cost X-Ray dashboard for AI coding agents."
+2026-12-20T20:48:36Z,awaykit,2.0.0,Nosvemos,MIT,1803518,"Convert Away3D AWD models, Adobe ATF textures and AWP particle effects to glTF, OBJ, pictures and sprite sheets"
+2026-12-20T20:48:39Z,pronto-raster,0.4.1,,"The MIT License (MIT) Copyright (c) 2015-2017 Alex Hagen-Zanker, University of Surrey Permission is…",51529942,Out-of-core moving-window analysis for raster data
+2026-12-20T20:49:56Z,duckroom,0.2.1,Minh Nguyen,MIT,59790,"Read photo metadata with SQL, and audit and select images in parquet datasets without decoding them"
+2026-12-20T20:50:58Z,webrouter-data-driven,0.2.0,,Apache-2.0,959104,"web-router's data-driven router as a router plugin: web methods and backends ranked from measured tables, with no model call"
+2026-12-20T20:51:50Z,swarmauri_evolutionstrategy_convergencefirst,0.1.0,Jacob Stewart,Apache-2.0,20120,Combine historical evidence into one report before invoking a targeted proposal callback.
+2026-12-20T20:56:01Z,horizon-mcp,0.1.0,pomaxa,MIT,98719,MCP server for Visma Horizon (Latvia): read-only access to any Horizon list or document through the Horizon REST API
+2026-12-20T20:56:02Z,ovos-skill-prospector,0.1.0a1,emkay-voice,Apache-2.0,421137,"OpenVoiceOS' whole ecosystem, asked by voice: which skill would take a sentence, which OVOS channel this device is on, how a skill is doing, what's new and whether a skill for something exists. Made…"
+2026-12-20T20:56:18Z,pyhamiltonian,0.1.0,"Yahya Saleh <yahya.saleh@robochimps.com>, Andrey Yachmenev <andrey.yachmenev@robochimps.com>, Alvar…","GNU GENERAL PUBLIC LICENSE Version 3, 29 June 2007 Copyright (C) 2007 Free Software Foundation, Inc…",806467,A python package for differentiable molecular kinetic and potential energy operators
+2026-12-20T20:56:22Z,jumis-mcp,0.1.0,pomaxa,MIT,21418,"MCP server for Jumis Pro cloud accounting (Latvia): read-only partners, products, financial and warehouse documents"
+2026-12-20T20:57:31Z,gulfo,0.1.1,,MIT OR Apache-2.0,21177299,Python bindings for the Rust implementation of the Gulfo grid data format
+2026-12-20T20:59:07Z,oncecall-mcp,0.1.0,JASHD12,MIT,310008,Tests whether a retried AI-agent tool call repeats its side effect
+2026-12-20T21:00:42Z,diffscope-cli,0.1.1,Joe Shenouda,MIT,60706,"Semantic, risk-first local PR and Git diff reviewer built for the AI-generated code era."
+2026-12-20T21:00:52Z,cistep,0.1.1,Joe Shenouda,MIT,49976,"Interactive local step-debugger, per-step container snapshot cache, and lossless YAML patcher for GitHub Actions."
+2026-12-20T21:00:57Z,stablesent,0.1.0,Stablesent,Apache-2.0,20151,"Stablesent for Python agents and sellers: paid HTTP calls through the local paying proxy, and the seller's signature check. Testnet only."
+2026-12-20T21:01:47Z,oxiport-inflect,0.1.0,,MIT,2519514,Rust-powered drop-in replacement for inflect
+2026-12-20T21:03:57Z,noidle-agent,0.11.0,Bytemender,MIT,94149,"NoIdle Agent: stops your AI agent from idling, dropping tasks, sliding into lazy short answers, and claiming done without proof"
+2026-12-20T21:05:01Z,certbot-dns-vps4you,0.1.0,VPS4You <support@vps4you.hu>,MIT,26541,VPS4You API v2 DNS Authenticator plugin for Certbot
+2026-12-20T21:05:28Z,ofch,0.1.0,One AI Company <hello@oneai.company>,MIT,14545,OFCH: One Fucking Cheap Harness - thin CLI for One AI Company's lean server-side agent harness
+2026-12-20T21:07:06Z,fatfit,0.6.1,"""Gunnstein T. Frøseth"" <gunnstein@mailbox.org>",ISC,68562,Statistical analysis of fatigue test data and endurance (S-N) curves
+2026-12-20T21:08:19Z,speedbin,0.1.0,,Apache-2.0,51378,"Official speedbin.eu client: upload files and folders, manage links. Library and CLI."
+2026-12-20T21:08:36Z,vb64,0.1.1,,MIT,1311502,Strict RFC 4648 base64 with Lean-verified assembly
+2026-12-20T21:09:23Z,shipvoice-integration-instantly,0.1.0,,MIT,23380,"Instantly for ShipVoice: sending mailboxes, campaigns and their steps, and contacts added as leads"
+2026-12-20T21:17:00Z,snappy-12-tets,1.1,Shana Yunsheng Li <yl202@illinois.edu>,GPLv2+,8964,Database of cusped hyperbolic manifolds triangulizable by <= 12 tetrahedra
+2026-12-20T21:17:13Z,tensednet,0.1.0,Your Name,MIT,5417493,A deep learning framework from scratch in C++ with Python bindings
+2026-12-20T21:17:42Z,owasp-gds,0.6.0,OWASP GenAI Data Security Initiative,Apache-2.0,407752,OWASP GDS scanner: deterministic GenAI data-security audit and engineer-mode exploitability scan.
