@@ -1,0 +1,43 @@
+created_at,package,version,author,license,size,summary
+2026-12-19T23:12:52Z,oxigram,0.1.0,Amano LLC <contact@amanoteam.com>,MIT OR Apache-2.0,236525162,"Pyrogram-compatible Telegram MTProto client library, powered by grammers (Rust)"
+2026-12-20T00:19:57Z,mifsift,0.6.0,Ramlen,MIT,801112,"Conditional, information-theoretic and predictive feature screening for classification"
+2026-12-20T00:21:11Z,kicad-verify,0.7.1,,MIT,291601,"Requirements-based verification for KiCad 10 projects: is this PCB ready to manufacture, and what is the evidence?"
+2026-12-20T00:22:55Z,newton-mcp,2.0.0,Kev <kev@gurutechnology.services>,MIT,4274826,Safe OpenWrt change-protocol MCP server
+2026-12-20T00:26:36Z,taskmatch,0.1.0,Tauraco,MIT,45852,Python SDK for the TaskMatch.ai task-orchestration marketplace
+2026-12-20T00:27:43Z,leuca,0.1.0,Ivan Tubert-Brohman <ivan.tubert@gmail.com>,BSD-3-Clause,21363,"A snake game for the terminal, using half-block characters"
+2026-12-20T00:27:59Z,anka-guard,0.1.0,Enes K. Canipek (ANKA Research Team),Apache-2.0,74212,PyTorch training utilities for studying model collapse in recursive synthetic training
+2026-12-20T00:28:35Z,personafile,0.1.0,,MIT OR Apache-2.0,950070,"Official Personafile (PERSONAFILE/1.0) CLI (`personafile`, alias `pf`) and MCP server for humans and AI agents."
+2026-12-20T00:31:48Z,scrutifai,0.0.1,ScrutifAI,,2147,"ScrutifAI: computers for your AI agents. The Python SDK is coming soon, see https://scrutifai.com"
+2026-12-20T00:31:54Z,openverb-audio,0.1.0,,,6855,"Inspect, edit and transcribe local audio with OpenVerb"
+2026-12-20T00:34:26Z,filmstills,0.1.0,filmstills <dev@filmstills.io>,MIT,48221,"Official Python client for the filmstills API: search real film stills by description, image or line of dialogue."
+2026-12-20T00:37:42Z,pytest-overlay,0.1.0,Leizhen Zhang,MIT,11812,Test checkout Python modules with an installed binary wheel
+2026-12-20T00:37:45Z,llm-tool-parser-probe,0.1.0,Leizhen Zhang,MIT,27134,"Probe tool-call parser scaling, exceptions, and streaming equivalence"
+2026-12-20T00:37:56Z,gh-pr-sweep,0.1.0,Leizhen Zhang,MIT,22650,Inspect GitHub pull requests and summarize review and CI work
+2026-12-20T00:37:59Z,health-data-registry,0.1.0,Jason Touleyrou,Apache-2.0,5979871,"Ask Claude about observed public health data (CDC, WHO and more), alongside the GBD connector, in plain English: a read-only MCP server over reviewed dataset contracts."
+2026-12-20T00:40:18Z,wirehawk,2026.12.20,Social Home,Apache-2.0,25655,"Fast HTTP/1.1, HTTP/2, HTTP/3 and WebSocket client and server for Python (C++ core)"
+2026-12-20T00:42:52Z,openverb-forms,0.1.0,,,4866,Validate and collect structured form submissions with OpenVerb
+2026-12-20T00:46:13Z,xlsx-deck-tieout,0.1.0,,MIT,12532,"Audit openpyxl/Excel (.xlsx) financial models for formula errors, circular references, missing/stale caches, and cross-verify numbers against PowerPoint (.pptx) decks with EIP-191 signed receipts."
+2026-12-20T00:48:06Z,aioserin,0.1.0,,Apache-2.0,92865,"Asynchronous client of the Serin Common API, version 1"
+2026-12-20T00:50:01Z,renderdiff,0.1.0,PolyDoc <hello@polydoc.tech>,MIT,333981,"Compare two renders of the same PDFs, layer by layer"
+2026-12-20T00:50:40Z,bisbox,0.0.1,yuvalino,MIT,648515,"Python tools for Bohemia Interactive file formats: PBO, rapified configs, p3d, wrp and the addon build pipeline"
+2026-12-20T00:51:01Z,mscbox,0.1.0,,"MIT License Copyright (c) 2026 Cromon Permission is hereby granted, free of charge, to any person o…",192608,Local music generation and fine-tuning trained on your own recordings
+2026-12-20T00:52:23Z,knossos-cli,0.1.0,,,9808,"Command-line client for Knossos tasks, guides and Orbit runs"
+2026-12-20T00:53:23Z,handoff-md,0.2.0,,MIT,137641,Write HANDOFF.md from Claude Code / Codex session logs + git state when an agent hits its usage limit.
+2026-12-20T00:54:00Z,merotag,0.1.0,MaguBN,Apache-2.0,3139215,"Traditional NLP sequence labelling models (HMM, MEMM, CRF) for training, saving, and executing."
+2026-12-20T00:54:31Z,orderness,0.2.0,Jallah,MIT,71427,"Intelligent file organization, scanning, and duplicate detection from your terminal"
+2026-12-20T00:55:28Z,tts-axi,0.1.1,Derek Baron,MIT,87746,Agent-ergonomic (AXI) CLI for streaming text-to-speech via OpenAI-compatible endpoints.
+2026-12-20T00:56:46Z,misbkit,1.0.0,Dr. Elietzer Rivera,MIT,152725,"MISB KLV (ST 0601) toolkit: read drone metadata from video, files and live UDP/RTP/SRT streams; validate, georeference and export it. Pure Python."
+2026-12-20T00:57:40Z,wirehawk-client,2026.12.20,Social Home,Apache-2.0,75475,"wirehawk HTTP client: requests-style sync and async APIs over HTTP/1.1, HTTP/2 and HTTP/3"
+2026-12-20T00:59:47Z,wirehawk-server,2026.12.20,Social Home,Apache-2.0,84427,"wirehawk web server: HTTP/1.1, HTTP/2, HTTP/3 and WebSockets with async and sync handlers"
+2026-12-20T01:01:54Z,wirehawk-core,2026.12.20,Social Home,Apache-2.0,52685380,"wirehawk native engine: C++ HTTP/1.1, HTTP/2, HTTP/3 and WebSocket transport for Python"
+2026-12-20T01:02:08Z,KittiOdomEval,0.1.1,Mahdi Amjadi Kolour <Mahdi.Amjadi.k@gmail.com>,"MIT License Copyright (c) 2026 Mahdi Amjadi Kolour Permission is hereby granted, free of charge, to…",77508,Evaluate and compare visual-odometry and SLAM trajectories on KITTI-format pose files.
+2026-12-20T01:04:42Z,encorelab,1.1.0,André Santiago,MIT,2991024,"Re-desarrollar software con agentes de IA y gobierno: el agente declara, el kernel verifica."
+2026-12-20T01:05:42Z,agnomis-sdk,0.4.0,4Sure Technologies LLC,MIT,27538,Typed Python client for the Agnomis API: authorize AI agent actions before they run
+2026-12-20T01:06:30Z,plainkit,0.1.1,Ahmed Mohamed Ahmed Ali,MIT,56526,"Small, dependency-light Python helpers for Supabase, Gemini, messy Excel, lead dedupe and WhatsApp templates."
+2026-12-20T01:06:32Z,pytest-wirehawk,2026.12.20,Social Home,Apache-2.0,55279,"pytest plugin for wirehawk: test servers and clients, and mocking of wirehawk.client requests"
+2026-12-20T01:12:10Z,vwin,0.1.0,yuvalino,MIT,168794,"Run a Windows program in a virtual window environment: it believes it is active and owns the mouse, while the real pointer and focus are never touched."
+2026-12-20T01:13:34Z,truemarkdown-mcp,0.1.1,,Apache-2.0,20801,Local stdio MCP adapter for the TrueMarkdown document conversion API
+2026-12-20T01:14:45Z,blk,0.1.0,Flux Tech,,20144,"Blake's engine from Python: open, clean, compare, query and save Excel and CSV. Written in Rust, runs on your computer."
+2026-12-20T01:15:15Z,tapo-term,0.2.1,,GPL-3.0-or-later,96726,Tapo Terminal Power Monitor
+2026-12-20T01:18:08Z,mylo-ml,0.1.0,Ethan Warriner,MIT,58091,An educational machine learning library built for understanding and experimentation.
+2026-12-20T01:18:13Z,riskrated-owasp,0.1.0a1,riskrated maintainers,CC-BY-SA-4.0,296053,"OWASP standard packs for riskrated (an adaptation of OWASP content, licensed CC BY-SA 4.0, kept apart from riskrated's Apache-2.0 code)."
