@@ -1,0 +1,61 @@
+created_at,package,version,author,license,size,summary
+2026-12-20T12:19:58Z,dash-file-uploader,0.1.0,,"MIT License Copyright (c) 2026 Ravi Sharma Permission is hereby granted, free of charge, to any per…",182622,Secure chunked file upload component for Plotly Dash.
+2026-12-20T12:21:43Z,swarmauri_measurement_setoverlap,0.1.0,Jacob Stewart,Apache-2.0,19034,Measure intersection over union for two sets of labels.
+2026-12-20T12:22:56Z,aradockit,0.4.1,Taha Mohammed Mohammed Saleh Dhiab <tahadeab60@gmail.com>,Apache-2.0,1017946,Offline-first Arabic & bilingual document extraction SDK with calibrated confidence and abstention — powered by AraDegDoc-VLM GGUF.
+2026-12-20T12:24:35Z,swarmauri_measurement_shannonentropy,0.1.0,Jacob Stewart,Apache-2.0,19011,Calculate entropy of a probability vector in bits.
+2026-12-20T12:25:59Z,kitsune-rs,0.1.0,vibschdin <370669783+vibschdin@users.noreply.github.com>,MIT,4994032,"High-performance Rust implementation of Kitsune: an online, unsupervised network intrusion detection system (AfterImage + KitNET)"
+2026-12-20T12:26:21Z,fedstatru,0.1.0,Denis Krylov,MIT,716120,Unofficial Python client for Fedstat (ЕМИСС) returning Polars tables
+2026-12-20T12:26:46Z,fast-tabulate-py,0.1.0,,Apache-2.0,3076938,"Drop-in, Rust-accelerated pretty-print table generator for Python"
+2026-12-20T12:26:58Z,formtern-mcp,0.1.0,,,11936,Connect contact forms with browser approval and check delivery from your editor.
+2026-12-20T12:27:48Z,swarmauri_measurement_speedup,0.1.0,Jacob Stewart,Apache-2.0,18938,Compare elapsed time against the original duration as a ratio.
+2026-12-20T12:28:10Z,openping,0.1.1,OpenPing,Apache-2.0,188077,"Python SDK for OpenPing: send WhatsApp messages and broadcasts, manage contacts and templates, and answer chats in a shared inbox"
+2026-12-20T12:30:25Z,swarmauri_measurement_throughput,0.1.0,Jacob Stewart,Apache-2.0,18965,Measure completed outcomes per unit of elapsed time.
+2026-12-20T12:32:08Z,intent-memory,0.6.15,Leon Gao,MIT,70854,"Agent memory that stores the decision with its reason, scope and exceptions, so a stored rule does not get applied where it does not hold."
+2026-12-20T12:32:09Z,strucio,0.1.0,,MIT,13902081,High-performance computational chemistry structure parser and asynchronous exporter powered by Rust.
+2026-12-20T12:32:48Z,shortlens,0.0.1a0,"Catarina Silva, Miriam Santos, Ricardo Pereira",MIT,9689,Lightweight framework to detect shortcut learning in image models.
+2026-12-20T12:33:17Z,swarmauri_measurement_variation,0.1.0,Jacob Stewart,Apache-2.0,18961,Measure total variation between aligned probability vectors.
+2026-12-20T12:33:47Z,dza-taxinvoicesproxy,0.1.0,Bay Nguyen,MIT,12203,Django app: cached proxy to the Vietnamese tax authority invoice API.
+2026-12-20T12:34:32Z,dza-taxid-lookup,0.1.0,Bay Nguyen,MIT,39406,Django app: Vietnamese tax ID (MST) lookup API with caching and optional masothue scraper.
+2026-12-20T12:35:53Z,noodle-fonts,0.2.0,curtismoncoq,MIT AND OFL-1.1 AND Apache-2.0,906466,"Grab, preview, edit and save the fonts a website loads."
+2026-12-20T12:35:58Z,swarmauri_metric_normalizedhamming,0.1.0,Jacob Stewart,Apache-2.0,19322,Measure the fraction of differing coordinates in equal length sequences.
+2026-12-20T12:38:28Z,aimsmodels,0.1.0,,,12037,AIMS-1 language model architecture for PyTorch
+2026-12-20T12:38:41Z,swarmauri_model_replay,0.1.0,Jacob Stewart,Apache-2.0,18931,Replay exact UTF-8 prompt fixtures with deterministic byte accounting.
+2026-12-20T12:40:41Z,aplet,0.1.0,octanima-labs,MIT,551884,Manage app installation across package managers from a YAML inventory.
+2026-12-20T12:42:09Z,swarmauri_model_simulated,0.1.0,Jacob Stewart,Apache-2.0,18826,Simulate generation with a start token and one synthetic token per byte.
+2026-12-20T12:42:38Z,free-blackjack,1.0.1,"""Black-jack.net"" <hello@black-jack.net>",MIT,5339,"Embed responsive HTML5 Blackjack tables, strategy trainers, and card-counting drills into Django, Flask, FastAPI, or Python web apps for free."
+2026-12-20T12:43:31Z,catknows,0.2.1,Niklas Schröer,MIT,334219,"Open-source Skool MCP server for Claude, ChatGPT & Cursor. 83 tools, so you don't need to pay for sh*t."
+2026-12-20T12:43:32Z,trade-calendar,0.1.1,,,40698,中国大陆公共假期、法定节日、调休补班与上期所交易日历
+2026-12-20T12:44:08Z,charta-pdf,0.1.0,,MIT OR Apache-2.0,35323266,"Pure-Rust, fragmentation-first HTML+CSS Paged Media to PDF engine (drop-in WeasyPrint alternative)"
+2026-12-20T12:45:30Z,lineage-provenance,0.1.0,,,94297,Cryptographic provenance layer for AI-written code (C2PA for source code).
+2026-12-20T12:46:25Z,haveibeenartexed,0.2.1,Benjamin Ferlauto,MIT,2247880,"Triage IPs, domains, URLs, hashes, web server logs and IIS hosts for ARTEX agentic-framework activity, against attributed public reporting."
+2026-12-20T12:46:52Z,runalibi-examples,0.1.0,Grapine Intelligence <oss@grapine.ai>,Apache-2.0,10709,Runalibi Examples — examples for Runalibi
+2026-12-20T12:47:35Z,playback-mcp,0.1.0,Grapine Intelligence <oss@grapine.ai>,Apache-2.0,10639,Playback MCP — MCP integration for Playback
+2026-12-20T12:47:55Z,runalibi-mcp,0.1.0,Grapine Intelligence <oss@grapine.ai>,Apache-2.0,10640,Runalibi MCP — MCP integration for Runalibi
+2026-12-20T12:48:09Z,agent-pdb,0.1.0,azidovex,MIT,993032,"pdb for AI agents. Record, inspect, diff, and time-travel replay any agent run."
+2026-12-20T12:50:31Z,kerbiq,0.2.0,KERBIQ <info@kerbiq.de>,MIT,33297,"Tamper-evident timestamps for files, logs and AI output, anchored on Algorand. Hash locally, verify without trusting KERBIQ."
+2026-12-20T12:52:20Z,fleetdeck-mcp,0.1.0,ngenieer <6112572+ngenieer@users.noreply.github.com>,MIT,514253,fleetdeck — session control for Claude Code (unofficial): an MCP server that lets one conversation direct several local Claude Code sessions
+2026-12-20T12:52:48Z,skool-mcp-server,0.2.1,Niklas Schröer,MIT,4386,"Open-source Skool MCP server for Claude, ChatGPT & Cursor. 83 tools, so you don't need to pay for sh*t. Short name for catknows."
+2026-12-20T12:53:40Z,S3DYEH,1.5.1,,MIT AND OFL-1.1 AND Apache-2.0,2018328,"Local Arabic and English document parsing, OCR, table extraction and source-grounded RAG evidence"
+2026-12-20T12:53:56Z,sparkquill,1.2.1,EthicSyber,MIT,980896,"Build, check and play quiz decks: strict deck validation, legacy and CSV conversion, a terminal quiz, and the SparkQuill website build."
+2026-12-20T12:54:50Z,seistrimmer,2.7.2,"Dr. Ade Surya Putra, Dr. Aditya Lesmana, Piero Paris Stefanus, S.T.",Research and Educational Use Only,1105269,"Automated Multi-Sensor Seismic Waveform Detection, Channel Normalization, and Time-Window Segmentation Tool"
+2026-12-20T12:56:21Z,trueparse-client,2.0.0b1,Rituraj Raman,MIT,10994,Lightweight HTTP client for a self-hosted TrueParse server
+2026-12-20T12:56:35Z,mcp-local-oauth-gateway,0.1.0,hsm207 <hsm207@users.noreply.github.com>,AGPL-3.0-or-later,227979,Expose local stdio MCP servers over Streamable HTTP with single-owner OAuth 2.1 + PKCE
+2026-12-20T12:57:25Z,tabsdata-test,2.6.0,Tabsdata Inc.,Tabsdata License,31236,"Tabsdata support for running functions locally, on dataframes, in tests."
+2026-12-20T12:58:06Z,BRATECA-MEDS,0.1.0,Robin van de Water <r.p.vandewater@gmail.com>,,140483,An ETL to extract the BRATECA (Brazilian Tertiary Care Dataset) into the MEDS format.
+2026-12-20T12:59:44Z,langchain-capsulate,0.1.0,Capsulate,MIT,45616,Capsulate sandbox integration for Deep Agents: an agent's shell and files on a real Linux virtual machine.
+2026-12-20T13:00:24Z,inspect-capsulate,0.1.0,Capsulate <hello@capsulate.dev>,MIT,64753,Capsulate sandboxes for Inspect AI: each sample runs in its own cloud virtual machine
+2026-12-20T13:04:17Z,agy-tg,1.6.0,agy-tg Maintainers,AGPL-3.0-only,444383,"Interactive Telegram bridge for Google Antigravity ACP with multi-host SSH backends, Bubblewrap isolation, and local voice STT"
+2026-12-20T13:05:34Z,trackdock,0.1.0,,MIT,9812,"Zero-dependency Python SDK for Trackdock (Product Analytics, LLM Observability, GEO)"
+2026-12-20T13:07:05Z,everyinfra-haystack,0.1.0,EveryInfra <hello@everyinfra.com>,MIT,202613,"Official Haystack 2.0 integration for EveryInfra: structured data ingestion across 126 platforms (954 APIs), 17 web search tools, and per-platform video transcript fetchers behind one API key."
+2026-12-20T13:07:08Z,salience-management,0.2.1,Salience Protocol authors,Apache-2.0,178068,"Score, select and explain what goes into an LLM's context under a token budget. Includes salience-replay (shadow-mode log replay)."
+2026-12-20T13:07:31Z,license-switch,0.1.0,,"MIT License Copyright (c) 2026 license-switch contributors Permission is hereby granted, free of ch…",37597,"Safe, stdlib-only open-source license switcher and repository auditor CLI"
+2026-12-20T13:08:54Z,logsentry,1.6.1,lagunamanuel,GPL-3.0-only,119174,Lightweight CLI for local SSH authentication log analysis with optional VirusTotal enrichment
+2026-12-20T13:09:31Z,swarmauri_model_transformers,0.1.0,Jacob Stewart,Apache-2.0,19385,Generate text using an injected local Transformers engine without retries.
+2026-12-20T13:12:09Z,swarmauri_model_vocabulary,0.1.0,Jacob Stewart,Apache-2.0,19295,Embed a batch as case-sensitive whitespace token counts in fixed vocabulary order.
+2026-12-20T13:12:55Z,curvefit-linear,0.1.0,"""Dr. Dipankar Das"" <ddnew151@gmail.com>, ""Dr. Pritam Chakraborty"" <pritamiiest9@gmail.com>",MIT,44056,"Staged model selection (adjusted R2, residual tests, AICc, RMSE/MAE) for linear-in-parameters curve fitting, with a GUI and CLI"
+2026-12-20T13:14:56Z,json-trunc-heal,0.1.0,Peyman-Neliman,MIT,80947,"Deterministic, zero-dependency Python CLI and library for repairing truncated or markdown-fenced LLM JSON outputs with structured repair reports."
+2026-12-20T13:15:01Z,dotenv-drift-audit,0.1.0,Peyman-Neliman,MIT,101539,"Zero-leak, read-only CLI comparing .env, .env.example, and CI workflows for missing, extra, or type-mismatched environment variables without ever printing secret values."
+2026-12-20T13:15:01Z,swarmauri_optimizer_utility,0.1.0,Jacob Stewart,Apache-2.0,19546,Rank feasible actions by expected weighted benefit per unit of cost.
+2026-12-20T13:15:04Z,rulesmd-lint,0.1.0,Peyman-Neliman,MIT,109713,"Read-only linter for repository coding-agent rule files (AGENTS.md, CLAUDE.md, .cursorrules, copilot-instructions.md) checking token budgets, broken local links, and directive conflicts."
+2026-12-20T13:17:02Z,arc56-generated-cosmi-c16a6764,1.1.2026122013,CosmicMorpheus,,22134,Generated ARC-56 Algorand smart-contract clients for CosmicMorpheus/cozmc.
+2026-12-20T13:17:53Z,swarmauri_policy_tokenbudget,0.1.0,Jacob Stewart,Apache-2.0,21017,Reserve up to three model calls per persistent ledger with framed input and output limits.
