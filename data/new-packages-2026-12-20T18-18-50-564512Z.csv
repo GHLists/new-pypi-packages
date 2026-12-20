@@ -1,0 +1,54 @@
+created_at,package,version,author,license,size,summary
+2026-12-20T17:17:45Z,nucleus-db,0.1.1,,MIT,41092440,"Python driver for the nucleus database (the nucleus protocol, ncp)"
+2026-12-20T17:20:08Z,swarmauri_optimizer_reconciliation,0.1.0,Jacob Stewart,Apache-2.0,19585,Cover observed failures using only independently verified reference successes.
+2026-12-20T17:22:17Z,swarmauri_distribution_mixture,0.1.0,Jacob Stewart,Apache-2.0,19300,Combine finite distributions by label with normalized nonnegative weights.
+2026-12-20T17:22:17Z,zouj-ai-sdlc,0.7.0,zoujagger,AGPL-3.0-or-later,1193499,"Deterministic, local-first, fail-closed AI SDLC governance engine with native adapters for Claude Code, Codex CLI and OpenCode, and a standalone CLI"
+2026-12-20T17:23:29Z,pryscraper-mcp,3.0.0,Rug Munch Media LLC,MIT AND LicenseRef-BSL-1.1,4929539,"Free web scraping + browser automation API — self-hosted, no API keys needed"
+2026-12-20T17:24:37Z,swarmauri_evolutionstrategy_monotonic,0.1.0,Jacob Stewart,Apache-2.0,20269,Retain only candidates that gain at least one check without losing a pass.
+2026-12-20T17:27:08Z,vramfit-cli,0.2.0,obsessed777,MIT,89674,"Estimate LLM VRAM, GPU compatibility, training time, and auto-pick the best local model for your GPU — zero PyTorch required"
+2026-12-20T17:27:30Z,swarmauri_metric_jensenshannon,0.1.0,Jacob Stewart,Apache-2.0,18835,Compare aligned probabilities with Jensen-Shannon distance in square root nats.
+2026-12-20T17:29:47Z,swarmauri_searchstrategy_negativeknowledge,0.1.0,Jacob Stewart,Apache-2.0,19882,Skip disproven edits only in the matching archived evaluation context.
+2026-12-20T17:29:51Z,manjeet-aura-ai,1.0.2,Manjeet Yadav,MIT,8956,Universal Aura AI Python client (import manjeet.aura.ai)
+2026-12-20T17:29:56Z,framequery,0.2.0,,MIT,90550,"Python SDK for the FrameQuery API: scenes, captions and transcripts for video and audio"
+2026-12-20T17:30:54Z,aether-vault-lite,1.14.0,Leon Schwarzkopf (Aether Quant),PolyForm Noncommercial License 1.0.0,93499905,"AV Lite: local-first version control for ML models, datasets and code. No server needed."
+2026-12-20T17:31:46Z,osa-smart-turn-v3,0.1.0,,Apache-2.0,26306,Smart Turn v3.2 (local end-of-turn detection) engine extension for OpenSpeechAPI
+2026-12-20T17:32:04Z,osa-openai-compatible-translation,0.1.0,,Apache-2.0,23761,"Translation through an OpenAI-compatible LLM server (Ollama, LM Studio, vLLM) for OpenSpeechAPI"
+2026-12-20T17:32:09Z,swarmauri_similarity_jensenshannon,0.1.0,Jacob Stewart,Apache-2.0,18969,Compare aligned probabilities with Jensen-Shannon similarity.
+2026-12-20T17:32:19Z,osa-openai-compatible-analysis,0.1.0,,Apache-2.0,22396,"Transcript summary, topics and action items through an OpenAI-compatible LLM server for OpenSpeechAPI"
+2026-12-20T17:34:13Z,swarmauri_mre_crypto_hybrid,0.1.0,Jacob Stewart,Apache-2.0,22502,X25519 and ML-KEM-768 multi-recipient encryption
+2026-12-20T17:34:44Z,werkstatt,0.0.1.dev0,Leif Markthaler,Apache-2.0,16851,Capture and check the Git revision shared by reviewers.
+2026-12-20T17:38:52Z,culpa,0.0.2,Thor Whalen,mit,158578,Find what broke with as few expensive test runs as possible: cost-aware group testing and conflict search over an expensive oracle.
+2026-12-20T17:39:29Z,ueforge,0.3.0a0,ueforge contributors,MIT,82404,"CMake-like declarative, incremental Blender-to-UE5 asset and build pipeline (zero dependencies)."
+2026-12-20T17:39:54Z,mi-subagent,0.1.0,mi contributors,Apache-2.0,534326,"A local subagent that AI agents hand sensitive tasks to: a small on-device LLM, just-in-time secrets, scrubbed results."
+2026-12-20T17:39:59Z,packfetch,1.0.0,Wojciech Duda,MIT,27320155,Run fastfetch with npx: show the system information summary of your machine with one command.
+2026-12-20T17:40:24Z,oarlink,0.1.1,,GPL-3.0-only,1042275,"Bridge rowing machine data (WaterRower S4, SmartRow, FTMS rowers) to apps, watches and platforms via BLE FTMS and ANT+"
+2026-12-20T17:42:00Z,ordy-api,0.1.0a9,,MIT OR Apache-2.0,12626764,The Python package of ordy.
+2026-12-20T17:42:50Z,factpull,0.1.0a1,Liam Selfors,Apache-2.0,231656,"Pull facts from structured, semi-structured and unstructured sources into a working dmt data model."
+2026-12-20T17:43:27Z,kibble-engine,1.0.0a0,,Apache-2.0,156418,"Kibble engine: chunking, hybrid retrieval and freshness for codebase intelligence."
+2026-12-20T17:44:30Z,yuotan,0.1.0,tanbopiao,Apache-2.0,12001,本地优先的凭据扫描与防泄漏工具：正则模式库识别密钥，四档处置（off/detect/redact/block），CLI 与 MCP 同仓
+2026-12-20T17:44:33Z,ductly,0.1.0,Ductly,MIT,7598,Official Python SDK for Ductly
+2026-12-20T17:44:43Z,fast-polyline,0.4.0,Ulysse Buonomo <buonomo.ulysse@gmail.com>,MIT,909474,Fast & Easy Google Polylines
+2026-12-20T17:48:40Z,litsieve,1.0.1,Dr. Elietzer Rivera,MIT,83596,"Systematic literature reviews you can reproduce: logged searches (arXiv, Semantic Scholar, OpenAlex, DBLP), dedupe, dual screening with Cohen's kappa, PRISMA 2020."
+2026-12-20T17:51:05Z,show-receipts,1.0.1,Erick Nascimento,MIT,27361,Your agent said done. Show receipts. A local proof gate for AI agent completion claims.
+2026-12-20T17:51:21Z,graph2ros,0.1.0,graph2ros contributors,Apache-2.0,907730,Compile declarative Graphviz DOT robot descriptions into validated ROS 2 artifacts and runtime reconcile plans.
+2026-12-20T17:52:23Z,pyardor,0.0.31,,MIT,1039588,"UI desktop em Python com visual shadcn: estado no Python, WebView desenhando, sem servidor e sem porta."
+2026-12-20T17:57:00Z,citytsp,0.1.0,Jacopo Farina,MIT,29056,"OSM road graph, geocoding and approximate TSP solver backed by DuckDB"
+2026-12-20T17:57:22Z,jobdeck-dashboard,0.1.1,msadeqsirjani,MIT,1112649,"A terminal dashboard for long-running jobs: training runs, sweeps and hardware sessions."
+2026-12-20T17:58:54Z,alibi-robotics,0.3.1,,MIT AND Apache-2.0 AND BSD-3-Clause,25534407,Find sustained disagreement in robot telemetry and replay competing explanations.
+2026-12-20T17:59:55Z,pyapp-template,0.1.0,,MIT,16005,"Create a Windows app from a Python script with PyApp-Template, or add its launcher to an existing project"
+2026-12-20T17:59:58Z,adam-preflight,0.3.1,,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",250055,"Validate CDISC ADaM specifications and datasets against the ADaM Conformance Rules, on your own machine; CLI and MCP server"
+2026-12-20T18:00:58Z,skillsentry-agent,0.2.0,RakTikoo,MIT,140692,"Remediation layer on SkillScan: fixes the mechanical security problems in AI-agent skills, re-proves each fix with the unchanged scanner, pins the vetted version, and watches it."
+2026-12-20T18:02:04Z,suppressed-table-bounds,0.1.0,Jun Tanimura,BSD-3-Clause,16677,Bounds for inequality and dispersion measures in tables with suppressed counts
+2026-12-20T18:02:09Z,hanime-plugin-jv,2026.9.27,Cynthia <cynthia2048@proton.me>,,21539,A fork of the hanime extractor plugin for yt-dlp
+2026-12-20T18:04:05Z,ozetle,0.3.0,melihturker,MIT,307845,"Metinleri, PDF'leri, Word belgelerini ve resimleri terminalden özetleyen araç (TextRank, Ollama, Claude)"
+2026-12-20T18:05:03Z,gabbro-active,0.0.0,Aaron Girard <aaron.j.girard@gmail.com>,Apache-2.0,1201,Placeholder. active-source processing: near surface and statics (tier 3). See https://github.com/gabbro-ca/gabbro.
+2026-12-20T18:05:03Z,perusalud,0.1.1,Edson J Ascencio <edson.ascencio@upch.pe>,MIT,233906,"Read and clean public Peruvian health data (INEI, SINADEF, MINSA cubes)"
+2026-12-20T18:07:15Z,saml-glovebox-bin,0.2.0,Alexandros Sigalas,Apache-2.0 AND Apache-2.0 WITH LLVM-exception AND BSD-2-Clause AND BSD-3-Clause AND MIT AND Zlib,20844514,The saml-glovebox executable for Linux: SAML 2.0 over JSON-RPC
+2026-12-20T18:09:41Z,agent-steptrace,0.1.0,Gustav Christensen,Apache-2.0,1573985,"Find the step that broke it: bisect, verify and rebuild your coding agent's sessions (Claude Code, Codex, Copilot, omp and more)."
+2026-12-20T18:12:34Z,i18next-py,0.1.0,Abdul Moueed Alvi,MIT,109332,"i18next for Python: read the same i18next JSON translation files as your React, Vue or Svelte frontend, with the same keys, namespaces, CLDR plurals, context, interpolation, $t() nesting and fallback…"
+2026-12-20T18:13:01Z,pyquilldelta,0.1.0,Abdul Moueed Alvi,MIT AND BSD-3-Clause AND Apache-2.0,66983,"Quill's Delta format for Python: compose, transform, diff and invert rich text changes from Quill editors with the same results as quill-delta 5.1.0. Pure Python, no dependencies."
+2026-12-20T18:13:51Z,rex-mcp,0.1.0,Peter Kokosharov <peter.kokosharov@gmail.com>,MIT,33364,"A small MCP (Model Context Protocol) client for Python: stdio and HTTP servers, tools, plain results"
+2026-12-20T18:14:47Z,pytest-fixtureledger,0.1.0,,,10361,Rank cumulative fixture setup costs and detect extra setup calls
+2026-12-20T18:15:59Z,swarmauri_benchmark_repositorydevelopment,0.1.0,Jacob Stewart,Apache-2.0,39536,Score repository changes against paired task expectations and timing observations.
+2026-12-20T18:18:17Z,dejarag,0.1.0,,MIT,286660,Reuse RAG retrieval results only when they are provably still valid: permission- and version-safe caching for your existing search
+2026-12-20T18:18:26Z,privatize-api,0.1.0,The Okay Company,MIT,45887,"Privatize API client: name the companies behind an address, check links privately, read company profiles. No dependencies."
