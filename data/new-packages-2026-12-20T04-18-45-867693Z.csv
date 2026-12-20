@@ -1,0 +1,34 @@
+created_at,package,version,author,license,size,summary
+2026-12-20T03:19:42Z,tba-bases-credential-use,0.1.0,Jacob Stewart <jacob@swarmauri.com>,Apache-2.0,19296,"BoundCredentialBase validates reference, purpose, validity and binding"
+2026-12-20T03:20:17Z,autocruise,0.1.0,,MIT,1550419,Mobile automation for humans and AI agents on iOS and Android
+2026-12-20T03:21:59Z,sieve-guide,0.1.1,Kai IWASAKI,MIT,78880,"Sieve-Guide: the tutorial that runs the Sieve engines on the bundled fictional samples, step by step"
+2026-12-20T03:24:11Z,learnable,0.0.0b1,,,18099,Learn and evaluate routing policies from paired outcomes.
+2026-12-20T03:24:29Z,zen-rdm,0.7.2,Rolf Simoes <rolfsimoes@gmail.com>,MIT,167773,Publish and fetch research data on Zenodo and other InvenioRDM services
+2026-12-20T03:26:25Z,agent-parity-cli,1.0.1,MattFor,MIT,71267,"Keep six coding-agent CLIs in step across machines: versions, updates and MCP server configs."
+2026-12-20T03:27:24Z,caisson-cli,0.3.0,Tetrel Security,,761598,SSH client for Caisson workspaces
+2026-12-20T03:27:43Z,tba-concrete-credential-oauth-access-token,0.1.0,Jacob Stewart <jacob@swarmauri.com>,Apache-2.0,19939,"Issuer, resource, scopes, expiry, token type and optional proof binding"
+2026-12-20T03:30:49Z,tba-concrete-credential-oauth-refresh-token,0.1.0,Jacob Stewart <jacob@swarmauri.com>,Apache-2.0,19743,"Grant, client, issuer, generation and revocation references"
+2026-12-20T03:35:59Z,bjd,0.1.0,RakTikoo,MIT,31900,"Batch-convert observation times in a CSV or FITS table to BJD_TDB -- explicitly, or not at all."
+2026-12-20T03:36:17Z,fitslog,0.1.0,RakTikoo,MIT,29973,"Turn a folder tree of telescope FITS files into one clean night-log CSV, with header keywords normalised across instruments, plus an audit of problem files."
+2026-12-20T03:36:43Z,quarry-formd-mcp,0.1.0,Quarry Data <quarrydata.lab7053@gmail.com>,MIT,59884,"Free live SEC EDGAR Form D search MCP server (uvx quarry-formd-mcp): formd_live_search, formd_live_filing, formd_pack_info (US$19 Enriched v2 pack, x402 paid API), formd_sample."
+2026-12-20T03:38:13Z,pytonal-unofficial,0.1.0,PittCaleb,MIT,48444,"An unofficial, reverse-engineered Python client for Tonal. Not affiliated with or endorsed by Tonal."
+2026-12-20T03:38:46Z,ownersask,0.1.0,Natthasith Pongpetch <natthasithp@users.noreply.github.com>,MIT,61772,"Hand off whole tasks to a cheaper model and get a capped, draft-only packet back."
+2026-12-20T03:40:12Z,core-rs,0.1.0,,AGPL-3.0-or-later,14477198,Evaluate CDISC Open Rules and custom YAML rules against Arrow tables
+2026-12-20T03:42:50Z,ftrobotx,0.1.0,Alan Aguiar,MIT,66774,"Control del fischertechnik ROBO TX Controller en Python puro, sin DLL (proyecto no oficial)"
+2026-12-20T03:45:34Z,frigate-recap,0.2.1,Booyaka101,MIT,115675,Turn one day of Frigate NVR events into a single digest MP4
+2026-12-20T03:46:58Z,tba-concrete-credential-bundle,0.1.0,Jacob Stewart <jacob@swarmauri.com>,Apache-2.0,19839,"Ordered factor references, required and alternative factors, independence groups"
+2026-12-20T03:49:18Z,tba-concrete-credential-database,0.1.0,Jacob Stewart <jacob@swarmauri.com>,Apache-2.0,19510,"Driver, authority, database, principal and authentication reference"
+2026-12-20T03:49:47Z,beak-duckdb,0.1.0,Arsalan Bashir,MIT,819907,Ask questions about a DuckDB database and inspect how Jev turns them into SQL.
+2026-12-20T03:51:49Z,tba-concrete-credential-recovery-code-set,0.1.0,Jacob Stewart <jacob@swarmauri.com>,Apache-2.0,19625,"Set identity, generation and opaque member references"
+2026-12-20T03:54:39Z,tba-concrete-credential-ssh,0.1.0,Jacob Stewart <jacob@swarmauri.com>,Apache-2.0,19308,"SSH user, destination, port, host trust reference and signing handle"
+2026-12-20T03:54:45Z,glynne-claude-free,0.1.0,"""GLYNNE S.A.S. (AXGLYNNE)"" <contact@axglynne.com>",MIT,62269,"Dual AI API Gateway (/v1/messages + /v1/chat/completions) with quota-aware fallback across Groq, Gemini, NVIDIA NIM, and OpenRouter free tiers"
+2026-12-20T03:57:38Z,tba-concrete-credential-ssh-certificate,0.1.0,Jacob Stewart <jacob@swarmauri.com>,Apache-2.0,19843,"Certificate identity, principals, validity, CA and signer references"
+2026-12-20T04:00:24Z,tba-provider-authenticator-webauthn-local,0.1.0,Jacob Stewart <jacob@swarmauri.com>,Apache-2.0,22342,"Implement authenticator-side creation and assertion using injected protected signing, trusted presence and verification, credential storage and cancellation"
+2026-12-20T04:01:22Z,securebucket-client,1.2.0,SiFi Life,MIT,23791,Official Python SDK and Django Storage backend with SHA-256 integrity verification for SecureBucket
+2026-12-20T04:02:45Z,django-cloudflare-access,1.2.0,Lukas Schulze,MIT,100975,"Verify Cloudflare Access JWTs on your Django origin: gate admin paths, optional login, DRF auth and login notifications."
+2026-12-20T04:02:54Z,sessionist,0.1.0a1,Sessionist,MIT,38183,Seals the content of OpenTelemetry spans and log records to a public key before any exporter sees them.
+2026-12-20T04:03:18Z,flashjson,1.0.1,ifuto-people,LicenseRef-FlashJson-1.0,14583,"Parse JSON and .jsonbin (JustPack, zstd, LZ4, deflate) in Python"
+2026-12-20T04:03:43Z,CellM2D,0.1.0,Song Jinsheng,MIT,46018,Spatial domain detection from cell-type motifs on single-cell spatial maps.
+2026-12-20T04:04:10Z,lucid2-toolkit,0.1.0,electroglyph,Apache-2.0,629792,Shared Subspace Steering for language models
+2026-12-20T04:05:36Z,medics-ext-oct-analyzer,0.0.4,MedICS <medics.support@gmail.com>,Proprietary,5077785,OCT/OCTA Viewer extension for MedICS
+2026-12-20T04:08:51Z,prokrust,0.1.0rc1,,Apache-2.0,291120,Synchronous and asynchronous Prokrust control clients
