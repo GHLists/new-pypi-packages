@@ -1,0 +1,56 @@
+created_at,package,version,author,license,size,summary
+2026-12-20T14:19:49Z,lundproxy,0.1.0,LundProxy,,10537,"LundProxy Python SDK for configuring rotating and residential proxies in Requests, HTTPX and Playwright."
+2026-12-20T14:21:45Z,langchain-voicehue,0.1.0,VoiceHue <support@voicehue.com>,MIT,12553,Standard text-to-speech tool for LangChain with MP3 artifacts and VoiceHue quota checks
+2026-12-20T14:22:19Z,qedseal-cli,0.3.1,,Apache-2.0,31191380,"Honest, signed, re-checkable receipts for AI-written code changes. Installs the qedseal command; add qedseal-python for Python projects."
+2026-12-20T14:22:28Z,pacenotes,0.1.0,Toilal,MIT,945934,Development skills for Claude Code that keep their state in a repository's GitHub or GitLab issues
+2026-12-20T14:22:36Z,omnizip,0.21.135,,MIT OR Apache-2.0,10127352,Omnizip — Microsoft container formats (CAB/CHM/HLP/LIT/InstallShield) and nested-archive extraction backed by the Rust engine
+2026-12-20T14:22:43Z,curviz,0.1.0,,Apache-2.0,832974,Local-first viewer for AWS CUR 2.0 Parquet files
+2026-12-20T14:24:31Z,seasonprism,0.2.0,"Sandeep Ram Lekshmanan, Pranoy Ghosh",MIT,80722,Reference-free seasonality discovery and trend study for any multivariate daily series
+2026-12-20T14:29:03Z,concordyn,2.0.1,Emmanuel Fle Chea,Apache-2.0,879212,"Measure how closely clinical AI agents agree with your reference answers, by subgroup, with honest confidence."
+2026-12-20T14:31:24Z,swarmauri_agent_supervisor,0.1.0,Jacob Stewart,Apache-2.0,28015,Assign task-scoped work to SDK agents and coordinate their results.
+2026-12-20T14:32:57Z,jetbrains-mcp-servers-router,0.1.0,,Apache-2.0,42991,Route MCP tool calls to the correct JetBrains IDE based on project path
+2026-12-20T14:33:46Z,nonebot-plugin-heartbeat,1.1,Bail,,4757,机器人心跳，通过每间隔一段时间向指定账号发送1条主动消息的方式，让机器人维护者知道机器人现在在线，以便及时发现机器人掉线的情况
+2026-12-20T14:35:05Z,minbox,0.1.0,,MIT,9674797,"Deterministic-first Gmail filter compiler, stateful curator, and taxonomy auditor"
+2026-12-20T14:37:44Z,tinyhumansai-toolrouter,0.2.0,,MIT,55483,"Python client for ToolRouter: route a task in plain words to the one tool call that does it, and see what it saves."
+2026-12-20T14:38:18Z,primerlab,1.3.0,Engki Nandatama <engkinandatama@outlook.com>,GPL-2.0,798573,"A modular, AI-friendly bioinformatics framework for automated primer and probe design."
+2026-12-20T14:40:24Z,met-analytics,0.1.0,,MIT,24400,"Read the MET transport-demand API, and know what the answer is worth"
+2026-12-20T14:41:26Z,netlab-sim,0.2.0,Andrey Golovanov,MIT,559462,Discrete-event simulation for IP networks.
+2026-12-20T14:41:52Z,sexagesimal,1.0.2,Bala Chandran,,6718,Sexagesimal datatype that is compatible with arthemetic and comparison.
+2026-12-20T14:41:55Z,unifi-cloud-mcp,3.10.0,Ryan Dahlberg (ry-ops),MIT,401897,"MCP server for UniFi: every Network, Site Manager, Protect, InnerSpace and Mobility API call as a tool for AI agents, through api.ui.com. Read-only by default."
+2026-12-20T14:42:46Z,chronosimplex,0.1.0,CHRONO-SIMPLEX Research Team,Apache-2.0,23663276,"CHRONO-SIMPLEX v15: Structurally Mask-Invariant Competing-Risk 3-Simplex AI for Safe ICU CRRT Liberation (Pure-CPU, Zero-GPU)."
+2026-12-20T14:42:59Z,swarmauri_browser_cdp,0.1.0,Jacob Stewart,Apache-2.0,19430,Operate Chromium pages using Chrome DevTools sessions.
+2026-12-20T14:44:29Z,ferry-workspace,1.0.0,Fazin Ahamed,,13138,Portable workspace transfer tool for devs
+2026-12-20T14:46:04Z,efficientloader,0.4.0,,MIT,727903,Memory-aware PyTorch DataLoader tuning for a real training workload
+2026-12-20T14:46:06Z,goosedm,1.0.0,"""GooseDM (Sneakspot Ltd)"" <hello@goosedm.com>",MIT,11878,The official GooseDM SDK: run Instagram comment-to-DM automations from Python.
+2026-12-20T14:46:10Z,swarmauri_browser_remote,0.1.0,Jacob Stewart,Apache-2.0,18163,Connect to a hosted Playwright browser service.
+2026-12-20T14:46:22Z,pyagrifood-client,0.2.0,Hugo Morão <132693995+hmorao95@users.noreply.github.com>,MIT,103729,"Python wrapper for the European Commission's Agri-food Data Portal API: EU weekly and monthly market prices, production and trade for cereals, oilseeds, meat, eggs, dairy, fruit and vegetables, olive…"
+2026-12-20T14:47:52Z,ragequit,0.0.1,Mukhopadhyay,MIT,8784,A command-line tool that turns a folder of documents into a chat server
+2026-12-20T14:50:10Z,qedseal-python,0.3.1,,Apache-2.0,80702,"QEDseal adapter for Python: runs mypy, ruff or flake8, the project's tests, Hypothesis properties and mutmut, and reports results over the QEDseal adapter protocol."
+2026-12-20T14:54:05Z,quantilica-sdk,0.5.0,"""Komesu, D.K."" <daniel@dkko.me>",MIT,71703,"SDK oficial Python da API v2 da Quantilica (séries, lote, busca, divulgações e painéis)."
+2026-12-20T14:55:13Z,html-testrunner-py3,1.0.1,LpCodes,MIT,26069,A unittest test runner that saves test results in human-readable HTML files
+2026-12-20T14:55:15Z,livekit-plugins-limops,0.1.0,LimOps,Apache-2.0,29092,LiveKit Agents plugin for the LimOps Realtime API (speech-to-speech)
+2026-12-20T14:55:16Z,pipecat-limops,0.1.0,LimOps,BSD-2-Clause,27231,Pipecat service for the LimOps Realtime API (speech-to-speech)
+2026-12-20T14:56:38Z,ustaad,0.1.0,Himanshusekharsahoo,MIT,1026226,Your Everyday Developer Companion
+2026-12-20T14:58:00Z,flowgami,0.1.0,,MIT,19845,"Draw flowcharts in Python with indented branches, loops and right-angle arrows."
+2026-12-20T14:58:56Z,videogames-ai,0.1.0,,MIT,36855,Build and benchmark local game-playing agents
+2026-12-20T14:59:07Z,swarmauri_browser_webdriver,0.1.0,Jacob Stewart,Apache-2.0,19702,Navigate and interact through WebDriver Classic sessions.
+2026-12-20T15:02:22Z,clinical-calculator-tooluse,0.0.1,Phil Wang <lucidrains@gmail.com>,"MIT License Copyright (c) 2022 Phil Wang Permission is hereby granted, free of charge, to any perso…",39098,Clinical Calculator Tool Use
+2026-12-20T15:03:26Z,swarmauri_browser_webdriver_bidi,0.1.0,Jacob Stewart,Apache-2.0,19416,Operate browsing contexts through WebDriver BiDi.
+2026-12-20T15:03:38Z,tree-sitter-sql-polyglot-dialect-spanner,0.0.1,,MIT,1199,Name reservation. Internal component of tree-sitter-sql-polyglot; do not install.
+2026-12-20T15:04:09Z,tree-sitter-sql-polyglot-dialect-spark,0.0.1,,MIT,1206,Name reservation. Internal component of tree-sitter-sql-polyglot; do not install.
+2026-12-20T15:04:19Z,inference-selector,0.1.0,,MIT,93893,"Provider-agnostic, local-first SDK for model selection, adaptive reasoning effort, and cost optimization"
+2026-12-20T15:04:21Z,evalgate-mcp,0.1.0,Cyrus Eslamian,MIT,37274,"MCP server that lets coding agents run an LLM eval gate, diff runs and turn bad outputs into regression fixtures."
+2026-12-20T15:04:30Z,morphodem,1.1.0,Jordan Zavaleta,GPL-3.0-or-later,193489,"Terrain analysis, micro-relief visualization and geomorphometry for digital elevation models"
+2026-12-20T15:04:41Z,tree-sitter-sql-polyglot-dialect-sqlite,0.0.1,,MIT,1204,Name reservation. Internal component of tree-sitter-sql-polyglot; do not install.
+2026-12-20T15:05:12Z,tree-sitter-sql-polyglot-dialect-teradata,0.0.1,,MIT,1185,Name reservation. Internal component of tree-sitter-sql-polyglot; do not install.
+2026-12-20T15:06:21Z,swarmauri_crypto_aes,0.1.0,Jacob Stewart,Apache-2.0,22427,AES-256-GCM encryption and key wrapping
+2026-12-20T15:06:47Z,solotaxwise,1.0.0,SoloTaxWise / Skillflare <hello@solotaxwise.com>,MIT,58712,"Zero-dependency Python library and CLI for US freelancer & solo business taxes: 2026/2027 Schedule SE tax, IRS Form 1040-ES quarterly safe harbor, Section 199A QBI deduction, Solo 401(k) ceilings, an…"
+2026-12-20T15:06:57Z,gamehostchart,1.0.0,GameHostChart / Skillflare <hello@gamehostchart.com>,MIT,71839,"Zero-dependency Python library and CLI for multiplayer game server RAM sizing (Minecraft, Palworld, Valheim, Rust, Satisfactory, Terraria + 34 more) and managed game host TCO comparison across 12 pro…"
+2026-12-20T15:09:51Z,swarmauri_crypto_chacha,0.1.0,Jacob Stewart,Apache-2.0,24014,ChaCha20-Poly1305 and optional XChaCha20-Poly1305 encryption
+2026-12-20T15:12:29Z,swarmauri_pop_wimse,0.1.0,Jacob Stewart,Apache-2.0,31288,Ed25519 workload proof signing and verification
+2026-12-20T15:13:15Z,gpufleet,1.0.0,Dr. Elietzer Rivera,MIT,88949,"Every GPU you own on one screen: on-prem boxes over SSH, AWS instances and Slurm jobs, with who's using what and the money idle GPUs are burning. Terminal view, web dashboard, Prometheus."
+2026-12-20T15:13:39Z,vllm-moe-x,2.0.1,,Apache-2.0,344398,Pinned expert caching for vLLM 0.35.0 on NVIDIA CUDA
+2026-12-20T15:15:53Z,biform-dmt,0.1.0a1,Liam Selfors,Apache-2.0,468694,"dmt: the data model as code. Compile, plan and deploy warehouse schemas with constraints and referential integrity."
+2026-12-20T15:16:14Z,swarmauri_promptsampler_template,0.1.0,Jacob Stewart,Apache-2.0,19219,Choose templates at random and fill their named placeholders. Supply trusted templates and provide every required variable.
+2026-12-20T15:18:21Z,evalkit-core,1.0.0,EvalKit Contributors,Apache-2.0,132989,"Reproducible, plugin-based AI evaluation framework with fail-closed contracts and experiment ledgers (EvalKit V1)"
+2026-12-20T15:19:17Z,pipeward,0.2.0,Mohit Kumar <101984997+mk12002@users.noreply.github.com>,Apache-2.0,337333,"Static security analyzer for CI/CD pipelines (GitHub Actions, GitLab CI, Jenkins, Azure Pipelines, Forgejo/Gitea) with attack-path analysis."
