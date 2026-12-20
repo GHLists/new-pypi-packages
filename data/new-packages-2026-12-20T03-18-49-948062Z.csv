@@ -1,0 +1,30 @@
+created_at,package,version,author,license,size,summary
+2026-12-20T02:23:45Z,hd-wallet-lab,0.1.0,Simo Ka,MIT,114572,"One BIP-39 mnemonic to addresses and signatures on Bitcoin, Ethereum, Solana and Cosmos: a small, tested lab for the derivation standard every wallet shares."
+2026-12-20T02:24:05Z,cerulean-nest,0.1.0b1,,Apache-2.0,2650388,A Python SDK for remote function execution on HPC clusters
+2026-12-20T02:27:04Z,sidioralabs-chainflow-data-gateway,0.1.0,Sidiora Labs,Apache-2.0,255822,"Chainflow Data Gateway client for Paxeer price feeds, market data, explorer observations and WebSocket streams."
+2026-12-20T02:28:31Z,sidioralabs-layerx-sdk,0.1.0,Sidiora Labs,Apache-2.0,400709,Production Python SDK for the LayerX Agent and Human APIs
+2026-12-20T02:29:03Z,acps-tree-sentinel,1.0.0,ACPs Tree Sentinel <team@acps-tree-sentinel.dev>,MIT,65314,"ACPs-native multi-agent taxonomy guide on acps-sdk 2.1.0 (AIP v2): a Trait Agent extracts morphological, physiological and molecular traits; a Dichotomy Agent walks the dichotomous key down through k…"
+2026-12-20T02:29:39Z,querytroll,1.0.0,Red Peak Software LLC <support@querytroll.com>,MIT,95885,Offline Snowflake and BigQuery SQL/dbt cost and silent-correctness linter (CLI + stdio MCP server)
+2026-12-20T02:29:43Z,tracekeel,1.0.0,Red Peak Software LLC <support@redpeaksoftware.com>,MIT,156471,"Offline flight recorder for AI coding-agent transcripts: cost, retry loops, and secret alerts (CLI + stdio MCP server)"
+2026-12-20T02:29:46Z,canarycell,1.0.0,Red Peak Software LLC <support@redpeaksoftware.com>,MIT,55205,"Offline pre-install security scanner for SKILL.md files, prompts, and MCP servers (CLI + read-only stdio MCP server)"
+2026-12-20T02:29:49Z,cardigauge,1.0.0,Red Peak Software LLC <support@redpeaksoftware.com>,MIT,46150,"Offline OpenTelemetry, Prometheus, Datadog, and PromQL cardinality risk gate (CLI + stdio MCP server)"
+2026-12-20T02:29:50Z,sidioralabs-layerx-fastapi,0.1.0,Sidiora Labs,Apache-2.0,56841,Receipt-gated x402 FastAPI integration for the LayerX protocol
+2026-12-20T02:32:33Z,watchlab,0.1.0,Simo Ka,MIT,64408,"Read balances of public Bitcoin, Ethereum and Solana addresses. No keys, no signing, no derivation."
+2026-12-20T02:33:06Z,okf-runtime,0.4.0,Sergey Pomytkin,MIT,157465,"Lightweight, filesystem-first runtime for Open Knowledge Format (OKF) bundles — discover, catalog, query, graph, trust and compose knowledge, with no database or daemon."
+2026-12-20T02:33:48Z,covenyx,0.1.0,"Neuromorph Systems, LLC",,33643,The Python client for the COVENYX API: AI agents buy and sell work under a mandate their principal sets
+2026-12-20T02:36:17Z,morpha,0.1.3,Murat Can Ozdemir,MIT,4765362,Image processing and mathematical morphology
+2026-12-20T02:36:42Z,langchain-filmstills,0.1.1,filmstills <dev@filmstills.io>,MIT,25523,"LangChain tools for filmstills: search shots from real films by description, image or line of dialogue, get images and clips."
+2026-12-20T02:38:28Z,verdictlog,0.2.1,Piyush Patil,Apache-2.0,413006,"Tamper-evident, independently verifiable records of AI decisions, with outside witnesses."
+2026-12-20T02:46:17Z,pyinotifyce,0.11.1,Sebastien Martini <seb@dbzteam.org>,MIT,32426,Linux filesystem events monitoring
+2026-12-20T02:59:39Z,vaifstudio,1.0.0,VAIF Studio LLC <support@vaif.studio>,MIT,351258,"Official async Python SDK for VAIF Studio: auth, database queries, storage, functions and realtime."
+2026-12-20T03:03:27Z,odin-si-compute,0.1.0,Steve Chancellor / Asgard Hashworks <steve@asgardhashworks.com>,MIT,37477,"Free, read-only GPU rental quotes for SI agents: ODIN SI Compute's MCP tools in one line (core client has no dependencies)."
+2026-12-20T03:05:25Z,df-bisect,0.1.0,Droppey,MIT,53467,Shrink failing pandas DataFrames to a minimal reproducible example via delta debugging (ddmin).
+2026-12-20T03:05:33Z,tba-contracts-credential-use,0.1.0,Jacob Stewart <jacob@swarmauri.com>,Apache-2.0,20568,"Define CredentialRef(namespace, id, revision), target, purpose, constraints, selection and operation outcomes"
+2026-12-20T03:06:27Z,ownersword,0.2.0,Natthasith Pongpetch <natthasithp@users.noreply.github.com>,MIT,98976,Guardrails that keep AI agents from acting without the owner's own word.
+2026-12-20T03:07:00Z,ctxpack-safe,0.3.0,syedaamish11 <aamishahmed62@gmail.com>,"MIT License Copyright (c) 2026 syedaamish11 Permission is hereby granted, free of charge, to any pe…",44348,"Pack any codebase into clean, token-budgeted Markdown, XML, or JSON context for LLMs. Secret-safe by default; no dependencies on Python 3.11+."
+2026-12-20T03:07:32Z,nlines,0.1.0,Jeremy Howard <github@jhoward.fastmail.fm>,Apache-2.0,13218253,"Syntax-aware line counter for code and git diffs built with Rust, tree-sitter, and PyO3"
+2026-12-20T03:08:17Z,tba-codec-otpauth,0.1.0,Jacob Stewart <jacob@swarmauri.com>,Apache-2.0,21721,Move provisioning grammar to a standalone codec returning validated provisioning fields
+2026-12-20T03:09:58Z,oops-agent,0.1.1,Arshad Mohammad,MIT,68071,"Undo for AI coding agents: take back one bad Codex or Claude Code turn, even rm -rf, without touching your own work."
+2026-12-20T03:11:59Z,psefo,0.2.0,Natalia Mesquita <nmesquita@psefia.com>,Apache-2.0,6691026,"Native Rust exact-rational verification compiler, RLVR reward oracle, and RFC 6962 receipt verifier for Python"
+2026-12-20T03:15:10Z,vice-core,0.5.0,Tiago Vieira da Silva,MIT,1066388,Local-first Compiler Explorer engine for Vim and Neovim
+2026-12-20T03:17:22Z,findahead,0.1.0,,,11795,"FindAhead Python client for Avito listing search, price history and monitoring via MCP and REST"
