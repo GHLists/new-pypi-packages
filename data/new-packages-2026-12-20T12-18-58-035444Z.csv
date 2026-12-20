@@ -1,0 +1,47 @@
+created_at,package,version,author,license,size,summary
+2026-12-20T11:24:45Z,pygie-client,0.3.0,Hugo Morão <132693995+hmorao95@users.noreply.github.com>,MIT,86416,"Python wrapper for GIE transparency platforms: AGSI+ gas storage, ALSI LNG terminals and IIP urgent market messages."
+2026-12-20T11:24:46Z,ocrmypdf-aistudio,0.0.2,,MIT,224979,OCRmyPDF plugin that uses Baidu AI Studio PaddleOCR-VL as its OCR engine
+2026-12-20T11:27:05Z,pizzas,0.1.0,ITRES-LABS,MIT,5233,A tiny Python package that prints a random pizza-slice fortune.
+2026-12-20T11:28:48Z,recon-diff,0.1.0,emmy470,Apache-2.0,279684,"Explain why two reports do not match: key-aligned diff, root-cause attribution, and audit-ready reports."
+2026-12-20T11:31:48Z,lknpd-py,0.1.1,DaDoro,MIT,124864,"Асинхронный Python-клиент неофициального API ФНС «Мой налог» (lknpd.nalog.ru): чеки самозанятых, защита от дублей, Decimal, Pydantic v2"
+2026-12-20T11:37:15Z,stowscan,0.2.0,Mohit Kumar <101984997+mk12002@users.noreply.github.com>,Apache-2.0,1299525,"Is this repository safe to open, install and build? Offline supply-chain scanner for npm, PyPI, Go and Cargo: known malware, typosquats, malicious install hooks, tampered lockfiles, auto-run files."
+2026-12-20T11:38:52Z,win-agent-mcp,0.1.0,mert138,MIT,236188,"Windows desktop control MCP server with a virtual cursor overlay, mouse-free UI Automation clicking, and pixel/state verification."
+2026-12-20T11:40:09Z,httpsign,0.1.0.dev1,Neil Smith,,22742,HTTP Message Signatures (RFC 9421) for Python.
+2026-12-20T11:43:08Z,ps-calibrated-dml,1.0.0,Daniele Ballinari,,34333,Double/debiased machine learning with propensity score calibration.
+2026-12-20T11:44:24Z,eli-codec,0.5.0,,MIT,1416160,"Pure-Rust ELIG v2 neural weight compression codec — zero calibration, zero CUDA."
+2026-12-20T11:45:43Z,nsmbulib,0.0.1,,,3061886,Python library for New Super Mario Bros. U file formats
+2026-12-20T11:46:47Z,readonly-db-mcp-server,1.0.0,,Apache-2.0,135805,"Enterprise Read-Only DBA MCP Server for Oracle (11g/12c/19c RAC), MySQL (5.7/8.0/8.4), PostgreSQL (14-17), and SQLite with 6-layer SQL firewall and declarative YAML diagnostics."
+2026-12-20T11:47:06Z,seriessource,0.0.1,Mike Hull,MIT,385615,"Describe recorded array data where it lies: one specification read by lightspeed, timeseries.basis and limelight."
+2026-12-20T11:51:14Z,antidote-gate,0.1.1,,Antidote Gate Client License Copyright (c) 2026 Antidote SA. All rights reserved. This license cove…,36041,Antidote's CI gate: checks a pull request's change against Antidote's Engineering Signals
+2026-12-20T11:52:10Z,trustbutaudit,0.1.0,sudheerprince,Apache-2.0,205680,"Audits code that uses AI for security, data leakage and DPDP/GDPR points to review, during development."
+2026-12-20T11:52:16Z,ptb-multibot,0.1.0,Rana Universe,,19032,Run many Telegram bots from one Python process
+2026-12-20T11:53:56Z,intel-secure-key,0.1.0,,,17059382,Python bindings for the x86 RDRAND and RDSEED instructions
+2026-12-20T11:55:15Z,figo-format,0.0.1,Mike Hull,MIT,260461,"The .figo figure-package format: one figure, its views and parameters, and the seriessource recordings it draws."
+2026-12-20T11:57:17Z,noredo,0.1.0,Tejo Sridhar M V S,MIT,39635,"Never redo work: loops that survive crashes, and a disk cache that knows when your code changed."
+2026-12-20T11:57:24Z,ghostspec,0.1.0,Rick Dronkers,MIT,279529,"Share what works — portable, fail-closed behavioral specifications for AI rebuilding"
+2026-12-20T11:58:40Z,triton-guard,1.0.0,,Apache-2.0,205723,"Check inference kernel layouts, KV page reuse and speculative state copies. Replay failures offline."
+2026-12-20T11:59:46Z,se-adapter-pypsa,0.1.0,Denise Case,MIT,23624,Inspect PyPSA networks and compare synthetic storage decisions for Structural Explainability.
+2026-12-20T12:00:58Z,excel-difference-library,0.1.0,Shruti Shrivastava,MIT,12348,A Python library to compare Excel worksheets and highlight cell-level differences.
+2026-12-20T12:01:40Z,Shellylibrary,3.0.1,,,27201,Controllo locale dei dispositivi Shelly con timer e misure condivisi tra processi
+2026-12-20T12:02:17Z,gpumedian,0.1.0,GPUMEDIAN LLC <dylan@gpumedian.com>,MIT,9960,Official Python client for the GPUMedian API: daily reference prices for GPU rental compute.
+2026-12-20T12:03:46Z,mailfetch,0.1.0,MailFetch <support@mailfetch.dev>,MIT,96031,"Official Python SDK for MailFetch, the email testing API"
+2026-12-20T12:05:47Z,stophium,0.2.0,,MIT,20164761,Chromium automation for browser testing and document extraction.
+2026-12-20T12:06:37Z,mab73-connection-pool,0.0.1,Mark Bennett <mark@bennettuk.com>,LGPL-3.0-or-later,58852,"Synchronous and asynchronous connection pool library with automatic keepalive, lifecycle management, and context manager support."
+2026-12-20T12:08:14Z,agent2topic,1.1.0,,GPL-3.0-only,205363,"Agents work by time, reason by topic — Deterministic Markdown work-history compiler for AI agents and humans"
+2026-12-20T12:08:43Z,vector-db-native,0.1.3,,Apache-2.0,288089121,Python bindings for the embedded Vector DB C SDK
+2026-12-20T12:09:02Z,baiducloud-python-sdk-rabbitmq,0.0.1,Baidu Cloud SDK,Apache License 2.0,55711,Baidu Cloud rabbitmqApi SDK Library for Python
+2026-12-20T12:09:45Z,supreme-lead,1.0.0,Rishabh Agrawal,Apache-2.0,479611,"Best practices from the first commit, not the fiftieth. Organization-wide. A project generator for AI-agent apps: FastAPI with ADK or LangGraph, Next.js, Docker, Terraform, CI and a Claude Code setup…"
+2026-12-20T12:10:20Z,langchain-opicalc,1.0.0,,MIT,6474,OpiCalc clinical reference tools for LangChain
+2026-12-20T12:10:21Z,llama-index-tools-opicalc,1.0.0,,MIT,6623,OpiCalc clinical reference tools for LlamaIndex
+2026-12-20T12:10:22Z,opicalc-airflow-provider,1.0.0,,MIT,10294,Third-party Apache Airflow provider for the OpiCalc API
+2026-12-20T12:10:45Z,quanttide-operation,0.1.0,Guo Zhang,,9239,产品运营工具箱（Python 包）：产品运营领域的共享能力
+2026-12-20T12:10:58Z,poster-server,1.2.15,Level6me,Apache-2.0,378979,"Self-hosted rich-text push & live data cards server (poster.push.v1, APNs, SSE, Web Push)"
+2026-12-20T12:12:17Z,swarmauri_measurement_profilemean,0.1.0,Jacob Stewart,Apache-2.0,19104,Average verified quality scores while preserving an unknown profile.
+2026-12-20T12:14:39Z,harbor-capsulate,0.1.0,Capsulate <hello@capsulate.dev>,MIT,60792,Capsulate environments for Harbor: each trial runs in its own cloud virtual machine with Docker inside
+2026-12-20T12:14:51Z,sandboxspec,0.1.0,Tomasz Habiger,Apache-2.0,194313,"Project-owned sandbox configuration, catalog and verification for AI coding environments"
+2026-12-20T12:14:58Z,zenith-ai,0.6.0,Arbaz Nafees,Apache-2.0,222566,"Local-first runtime security, privacy gateway, and task-bound authorization for AI agents"
+2026-12-20T12:15:22Z,swarmauri_measurement_reconciliationgap,0.1.0,Jacob Stewart,Apache-2.0,19360,Count current failures with a successful reference revision.
+2026-12-20T12:15:29Z,django-farazsms,1.0.0,Faraz SMS <ghaffari273@gmail.com>,MIT,25201,"Official Django integration and Python client for the Faraz SMS web service (simple SMS, pattern/OTP, balance, lines)."
+2026-12-20T12:15:32Z,normapi,0.14.0,Dmytro Yalanskyi,MIT,160721,"Validate, generate and read German and French e-invoices (XRechnung UBL/CII, ZUGFeRD/Factur-X PDF) against the official rule sets via the NormAPI service."
+2026-12-20T12:17:39Z,pokerender,1.0.0,Delgan,"MIT License Copyright (c) 2026 Delgan Permission is hereby granted, free of charge, to any person o…",3544804,A tool to produce standardized and accurate Pokémon sprites
+2026-12-20T12:18:35Z,swarmauri_measurement_regression,0.1.0,Jacob Stewart,Apache-2.0,19235,Measure the share of prior successes lost after a change.
