@@ -1,0 +1,66 @@
+created_at,package,version,author,license,size,summary
+2026-12-20T15:20:40Z,swarmauri_pseudometric_wasserstein,0.1.0,Jacob Stewart,Apache-2.0,21418,First Wasserstein pseudometric on nonempty sequences of real observations.
+2026-12-20T15:22:05Z,splicairn,1.0.0,Mustafa ElSherif,MIT,934822,"Local, evidence-linked context and persistent memory for coding agents"
+2026-12-20T15:22:52Z,vllm-moe,2.0.1,,Apache-2.0,344332,Pinned expert caching for vLLM 0.35.0 on NVIDIA CUDA
+2026-12-20T15:23:06Z,pyinfinitime,0.1.0,MMK21,MIT-0,10314,Python library for communicating with PineTime watches running Infinitime firmware
+2026-12-20T15:23:18Z,swarmauri_signing_mldsa,0.1.0,Jacob Stewart,Apache-2.0,30050,Detached ML-DSA and SSH composite signatures
+2026-12-20T15:24:17Z,mediaforge-cli,1.0.1,MediaForge contributors,MIT,437302,"A cross-platform Python CLI media downloader powered by yt-dlp, FFmpeg, and Rich."
+2026-12-20T15:24:49Z,ark-mcp,0.1.0,,,75171,MCP server for Ark media metadata via /open API Key
+2026-12-20T15:25:43Z,swarmauri_signing_slhdsa,0.1.0,Jacob Stewart,Apache-2.0,23761,Detached SLH-DSA-SHA2-128s signatures
+2026-12-20T15:25:47Z,squad-nqs,0.0.0,Alpesh Sheth,Apache-2.0,9922,SQUAD (Scalable QUantum Ansätze with Deep learning): name reserved; the first release is in preparation.
+2026-12-20T15:28:28Z,protolens,1.0.0,Kramer Harrison,MIT,4850045,Generative starting points for rotationally symmetric refractive lens design
+2026-12-20T15:28:51Z,sanctions-screening-agent,0.1.0,Antonio Tavares,MIT,53188,Explainable fuzzy sanctions screening (persons and entities) with an MCP server for AI assistants.
+2026-12-20T15:28:57Z,regulatory-rag-assistant,0.1.0,Antonio Tavares,MIT,159270,"Ask about Brazilian Central Bank AML, Pix and cybersecurity rules and get answers that cite the article."
+2026-12-20T15:29:35Z,swarmauri_toolkit_browser,0.1.0,Jacob Stewart,Apache-2.0,25717,"Expose browser navigation, observation and interaction as agent tools."
+2026-12-20T15:29:46Z,mcp-poison-lint,0.2.0,mcp-poison-lint contributors,MIT,127127,"Offline static scanner for poisoned MCP configs, SKILL.md files, agent prompts and tool definitions."
+2026-12-20T15:31:40Z,volc-pixel-code,0.1.2,,Apache-2.0,40242,"VOLC Pixel Code (VPC) — Draw pixel-perfect artwork with code, palettes and a local editor"
+2026-12-20T15:32:14Z,pcapiq,0.2.0,Mohamedaslam227,MIT,135542,MCP server for Wi-Fi (802.11) and network PCAP/PCAPNG analysis with TShark
+2026-12-20T15:34:07Z,physbooth,0.3.0,,Apache-2.0 AND GPL-3.0-or-later,365367,Local Blender portrait photography simulator and Python SDK
+2026-12-20T15:34:18Z,finviz-mcp-server,1.0.0,TraderMonty <noreply@finviz-mcp.com>,MIT,295910,Advanced stock screening and financial analysis MCP server with Finviz integration for AI-powered investment research
+2026-12-20T15:34:23Z,livecore,0.1.0,LiveCore Cloud <support@livecore.cloud>,MIT,8618,LiveCore server SDK for Python: join tokens and room management.
+2026-12-20T15:37:54Z,codemodepy,0.1.0,Carlos Padilla Labella,,114131,Code Mode for Python
+2026-12-20T15:38:25Z,ai-playalong,0.1.0,rbritta,MIT,84991,"Play guitar along with a song: separate it into stems, put its chord chart on the timeline, and flag where the chart and the audio disagree."
+2026-12-20T15:38:26Z,swarmauri_evaluator_missingness,0.1.0,Jacob Stewart,Apache-2.0,28961,"Measure missing data, work and package expectations against aligned reference rates."
+2026-12-20T15:38:34Z,worldprices,0.1.2,World,LicenseRef-Proprietary,20962,"A Python library for retrieving selected currency, cryptocurrency, gold, and market prices."
+2026-12-20T15:40:38Z,privyrex,0.5.0b2,,Apache-2.0,110953,Local-first data privacy engineering framework for structured data
+2026-12-20T15:41:01Z,inspect-ops-mcp,0.1.0,Balajee K,MIT,71080,"MCP server to launch, monitor, and compare Inspect AI evals"
+2026-12-20T15:41:07Z,substack-archiver,0.0.1,Andrew Udvare <audvare@gmail.com>,MIT,32791,Save Substack content you have access to.
+2026-12-20T15:42:17Z,swarmauri_evolutionstrategy_deterministicfirst,0.1.0,Jacob Stewart,Apache-2.0,20961,Search finite edits before requesting one optional batch of proposals and repairs.
+2026-12-20T15:42:25Z,edwharf,0.1.0,Robin van der Noord,MIT,57109,"Keeps server checkouts deployed and runs their periodic tasks, as an edwh plugin"
+2026-12-20T15:45:01Z,swarmauri_benchmark_evolution,0.1.0,Jacob Stewart,Apache-2.0,19505,Measure verified check coverage after non-regressing selection across tasks.
+2026-12-20T15:47:51Z,swarmauri_evaluator_conformance,0.1.0,Jacob Stewart,Apache-2.0,19792,Evaluate the fraction of satisfied policy rules from explicit compliance decisions.
+2026-12-20T15:48:21Z,nikshbridge,1.0.0,Naveen Daniel Kennedy,GPL-3.0-only,3230770,"NikShBridge - Native Interface Kit for Shells & Hardware: one window for the local console, ADB devices, SSH targets and serial ports. Window, commands and Python API."
+2026-12-20T15:49:13Z,saguri,0.1.0,Saguri,MIT,97631,"Saguri's server SDK: evaluate, for every action and failing open, plus labels, deletion and export."
+2026-12-20T15:49:25Z,pyusbls-client,0.1.0,Hugo Morão <132693995+hmorao95@users.noreply.github.com>,MIT,64456,"Python wrapper for the U.S. Bureau of Labor Statistics (BLS) Public Data API: many series over many years in chunked, quota-counted queries, with dates from BLS period codes, footnotes, net and perce…"
+2026-12-20T15:49:45Z,orbis-recon,1.0.0rc2,orbis contributors,Apache-2.0,3071871,"Modüler siber güvenlik keşif ve orkestrasyon platformu (yetkili testler, lab ve CTF için)"
+2026-12-20T15:50:56Z,swarmauri_evaluator_consistency,0.1.0,Jacob Stewart,Apache-2.0,19800,Evaluate the fraction of agreements between two representations of the same fact.
+2026-12-20T15:51:33Z,entityid,1.1.0,,Apache-2.0,20061,"🧬 A pragmatic, friendly and efficient unique identifier package"
+2026-12-20T15:51:43Z,FlowProviders,0.2.0,Kieran Simkin,,352757,"Universal AI provider adapters for language, images, audio, video, 3D, MCP and local inference"
+2026-12-20T15:51:58Z,stromacount,0.6.1,,,914796,Explore tumor and stroma candidates in pancreatic H&E images and measure labeled tissue masks.
+2026-12-20T15:52:06Z,importtrail,0.6.1,ImportTrail contributors,MIT,620688,"Local-first JavaScript and TypeScript dependency graph, static change-impact, and evidence-grounded code search SDK, CLI, and Studio"
+2026-12-20T15:52:37Z,bitpal-sdk,1.0.0,dehnavi,MIT,11875,Server-side Python client for the BitPal merchant API
+2026-12-20T15:52:55Z,kixit,0.1.0,,MIT,53137,"Set up a project once, then keep it set up."
+2026-12-20T15:53:21Z,py-edit-mcp,0.1.0,,MIT,126942,"Token-efficient Python LSP navigation, declarative registry indexing, and type-checked symbol editing MCP server backed by ty."
+2026-12-20T15:54:22Z,swarmauri_evaluator_correctness,0.1.0,Jacob Stewart,Apache-2.0,19801,Evaluate the fraction of matches between observed results and expected outputs.
+2026-12-20T15:55:42Z,brodefender,1.0.0,kravcovtech,MIT,677125,"Read-only cross-IDE security audit MCP server and skill for projects, servers and websites"
+2026-12-20T15:56:42Z,nhentai-client,0.0.1,Just4Dev,MIT,553088,A nhentai client
+2026-12-20T15:56:56Z,swarmauri_evaluator_coverage,0.1.0,Jacob Stewart,Apache-2.0,19682,Evaluate the fraction of exercised units in the declared scope.
+2026-12-20T15:58:45Z,paneldml,0.1.0,Samuel Asumadu Sarkodie <asumadusarkodiesamuel@yahoo.com>,MIT OR Apache-2.0,5981927,"Panel-Native Double/Debiased Machine Learning with HDFE, Interactive Fixed Effects, Multi-Way Clustering, and Wild Bootstrap in Rust."
+2026-12-20T15:58:59Z,hdw-market-data,0.2.0,Hans De Weme,,116704,"Research-oriented market-data orchestration, observation contracts and quality diagnostics."
+2026-12-20T15:59:33Z,swarmauri_evaluator_drift,0.1.0,Jacob Stewart,Apache-2.0,19639,Evaluate the fraction of values that differ from the approved reference.
+2026-12-20T16:01:24Z,jsonschema-sqlite,0.67.0,Dmitry Dygalo <dmitry@dygalo.dev>,MIT,20472759,A SQLite extension for JSON Schema validation.
+2026-12-20T16:02:11Z,swarmauri_evaluator_freshness,0.1.0,Jacob Stewart,Apache-2.0,19756,Evaluate the fraction of observations at or below their maximum age in seconds.
+2026-12-20T16:02:17Z,leafbaton,0.1.0a2,jyothiprajith1323,MIT,166781,Shared project memory for AI coding agents: a local-first MCP server over plain Markdown.
+2026-12-20T16:03:10Z,mcplatch,1.0.0,MCPLatch Contributors,MIT,122414,"A safety latch for AI tool calls: checks MCP tool calls against what the user asked, holds risky ones for approval, and signs a log."
+2026-12-20T16:05:20Z,swarmauri_evaluator_redundancy,0.1.0,Jacob Stewart,Apache-2.0,19810,Evaluate the fraction of unnecessary duplicate occurrences after the canonical occurrence.
+2026-12-20T16:05:27Z,agentsku-ucp,0.1.10,,MIT,102396,"Python client for the Universal Commerce Protocol (UCP 2026-08-25): discovery and negotiation, MCP and REST transports, SSRF-safe profile fetching, and tolerant parsing of real store replies."
+2026-12-20T16:05:33Z,injection-detector-calibrator,1.0.0,Sai Prasad Veluru,MIT,48919,"Calibration harness for prompt-injection detectors: runs a detector against attacks buried in realistic tool outputs plus your own benign traffic, and reports the threshold that meets your false-posi…"
+2026-12-20T16:06:04Z,eth-codeclash,0.0.1,,MIT,5369,Types and the turn loop for bots of the ETH CodeClash games.
+2026-12-20T16:06:22Z,llm-schema-doctor,1.0.0,Sai Prasad Veluru,MIT,30858,"Cross-provider portability linter for structured-output JSON Schemas: shows which constraints OpenAI strict mode, Anthropic, and Gemini will reject, silently drop, or enforce, and rewrites a schema t…"
+2026-12-20T16:06:53Z,agentsku-ap2,0.1.10,,MIT,96725,"Agent Payments Protocol (AP2 v0.2) for Python — SD-JWT open/closed checkout & payment mandates, receipts, role verifiers, and the UCP `dev.ucp.common.payment.ap2_mandate` extension."
+2026-12-20T16:06:59Z,agentsku-flitt,0.1.1,,,22155,"Flitt payment and identity adapter for AgentSKU AP2 (Pay by Link, Saved Card A/B, Bank Deeplinks, Flitt ID)"
+2026-12-20T16:09:29Z,curses-ct,0.0.0,Adam Karpierz <adam@karpierz.net>,,1135,curses-ct.
+2026-12-20T16:09:38Z,getdogbot,0.1.0,DogBot <support@getdogbot.com>,,166829,"The official Python SDK for the DogBot API: send and read texts from your own number, page through lists, and verify webhooks."
+2026-12-20T16:09:54Z,niyamic-ai,0.8.0,DTInfinityAI,Apache-2.0,660242,Policy evaluation harness for physical AI
+2026-12-20T16:13:27Z,rusty-alchemy,0.1.0,,MIT OR Apache-2.0,1657003,"An easier-than-SQLAlchemy, Rust-backed database toolkit and ORM for Python"
+2026-12-20T16:16:54Z,omnistack-gateway,0.1.3,OmniStack Team <engineering@omnistack.org>,Apache-2.0,1098484,"Lightweight, drop-in operational sidecar: 1 YAML manifest -> Human Backoffice + Guardrailed MCP"
