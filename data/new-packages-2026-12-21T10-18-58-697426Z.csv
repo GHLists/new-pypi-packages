@@ -1,0 +1,40 @@
+created_at,package,version,author,license,size,summary
+2026-12-21T09:22:35Z,cryptwalk-crypto,0.1.0a1,,Apache-2.0,19968,Local authenticated envelopes and versioned key handles
+2026-12-21T09:22:36Z,td_algorithm_evaluate_package,0.1.0,,,31776,通用目标检测 / 实例分割评测包
+2026-12-21T09:24:28Z,pydantic-ai-brightdata,0.1.0,Bright Data <support@brightdata.com>,MIT,75483,"Bright Data for Pydantic AI agents: web search, unblocked page reads and structured data from 1,200+ sites."
+2026-12-21T09:28:42Z,dashscope-agenticx-platform,1.1.0,,Apache-2.0,1536801,"AgenticX enterprise governance platform (customer component services, API, workers)"
+2026-12-21T09:29:03Z,qnt,0.0.1,Bruce,MIT,2849,A hello-world package for the qnt namespace on PyPI.
+2026-12-21T09:30:08Z,rpack,0.1.0,,Copyright 2026 Rpack contributors. All rights reserved.,20381,Manage Bazel dependencies for chigwell/rattlex
+2026-12-21T09:30:19Z,tabkv,0.1.0,LL,Fn License Free to use. Free to copy. Free to modify. Free to distribute. THE SOFTWARE IS PROVIDED…,81857,"Plain-text tabular key-value format (.tkv) specification with a zero-dependency Python reference implementation, CLI, and self-contained agent skill."
+2026-12-21T09:31:51Z,oxiport-dateparser,0.1.0,,BSD-3-Clause,6160991,Rust-powered drop-in replacement for dateparser
+2026-12-21T09:33:26Z,gars,0.4.0,Kengo Arao <kengo@hey.com>,MIT,1025363,"Fast generic genetic algorithm solver in Python with a PyO3/Rayon Rust backend and flexible Rust, batched, and Python fitness callbacks"
+2026-12-21T09:33:29Z,jellyfin-music-replay,1.0.0,Jonathan Chiu <quinnqiu0823@icloud.com>,GPL-3.0-only,51343,Generate music replay playlists for Jellyfin over various time periods.
+2026-12-21T09:33:46Z,doxtr-pdf-layout-hslu,0.1.0,Jens Frey <jens.frey@coffeecrew.org>,,35178,HSLU (Hochschule Luzern) academic Sphinx LuaLaTeX PDF layout engine built on doxtr-pdf-layout-core
+2026-12-21T09:33:47Z,doxtr-epub-layout-hslu,0.1.0,Jens Frey <jens.frey@coffeecrew.org>,,17999,HSLU (Hochschule Luzern) Swiss academic EPUB3 layout theme for Sphinx and Doxtr
+2026-12-21T09:34:05Z,doxtr-html-layout-hslu,0.1.0,Jens Frey <jens.frey@coffeecrew.org>,MIT,50321,HSLU (Hochschule Luzern) Swiss academic HTML5 layout for Sphinx and Doxtr
+2026-12-21T09:34:35Z,sealtiel-1,0.1.1,,Apache-2.0 AND LicenseRef-Sealtiel-Community-1.0,238035,"On-device privacy for text that goes to cloud models: finds personal information, replaces it with placeholders, restores the replies."
+2026-12-21T09:35:28Z,deserguard,0.1.0,Matthias Strålman,"MIT License Copyright (c) 2026 Matthias Strålman Permission is hereby granted, free of charge, to a…",52612,"Precision SAST for Python AI/ML: taint-gated detection of UNGUARDED unsafe-deserialization sinks, built on Semgrep."
+2026-12-21T09:37:21Z,price-of-fairness,0.5.0,,MIT,15935,The Price of Fairness: audit a loan model and measure what fair lending costs
+2026-12-21T09:39:45Z,cadsync,0.0.1,Minut AB,,1023,cadsync
+2026-12-21T09:42:28Z,cryptwalk,0.1.0a1,,Apache-2.0,21957,Cryptwalk command line and lazy imports
+2026-12-21T09:44:32Z,cloakix,0.3.0,Cloakix Authors,Apache-2.0,506841,Detect and mask personal identifiers (PII/PHI) in multilingual text.
+2026-12-21T09:44:43Z,api-kagger,0.1.1,,MIT,536739,"Serve the Kagger API reference (a Swagger UI alternative) from FastAPI, Starlette, Flask or Django."
+2026-12-21T09:45:12Z,detperf,0.1.1,"Sameer Hereiki, Mashhour Moukaddem, Jad Chabtini",MIT,5757946,Deterministic Cachegrind performance rewards and anti-gaming verification for AI coding agents and CI.
+2026-12-21T09:45:53Z,simplesilicon,0.0.1,Bruce,MIT,3011,A hello-world package for the simplesilicon namespace on PyPI.
+2026-12-21T09:47:50Z,curvecheck,0.1.1,Simo Ka,MIT,131963,"Curve forensics: verify that elliptic-curve parameters follow from their seeds, run the SafeCurves criteria, and publish a verdict per curve."
+2026-12-21T09:47:50Z,doxtr-theme-hslu,0.1.0,Jens Frey <jens.frey@coffeecrew.org>,,3957118,"HSLU (Hochschule Luzern) academic brand theme for Doxtr across HTML5, EPUB3, and LuaLaTeX PDF, implementing Eulenskript 2023 and T&A eBook guidelines."
+2026-12-21T09:47:52Z,transmission-manage,1.0.0,lmipsum,MIT,97413,"Transmission port of qbit_manage: unregistered/tracker-error handling, tagging, share limits, orphaned-file cleanup and rechecks"
+2026-12-21T09:48:21Z,openmarketing.agency,0.2.11,,Apache-2.0,189898324,The oma command for installing and running Open Marketing Agency (OMA).
+2026-12-21T09:48:47Z,cciwr-mcp,0.1.0,Guillaume Attard,CC-BY-4.0,74147,MCP server for querying the CCIWR multi-model ensemble of climate change impacts on water resources
+2026-12-21T09:52:31Z,telegram-reader,1.2.1,AirVetra,MIT,305533,"Read-only Telegram MCP server for your own account: no send, edit, delete or mark-as-read calls."
+2026-12-21T09:53:34Z,mullvad-tui,0.1.0,Kanishk Pachauri,MIT,69350,"A terminal UI for the Mullvad VPN CLI, built with Textual"
+2026-12-21T09:56:07Z,ff-axi,0.1.0,Madalin-Stefan Titiriga,MIT,659864,"Fama-French factor analysis for AI agents and humans, with a cell-by-cell replication of Volatility-Managed Portfolios (2017)."
+2026-12-21T09:57:32Z,pathshape,0.2.0,Varve Systems Ltd,Apache-2.0,10085798,"Summarize large path listings into a few layout patterns, with exact file counts and bytes."
+2026-12-21T10:06:03Z,dj-micosta,0.0.1,Micosta Partners SL,MIT,1966,"Reserved name. dj-micosta is distributed from the Micosta Partners private package registry, not from PyPI."
+2026-12-21T10:07:34Z,aixand-sentinel,0.1.0a0,,Apache-2.0,1713001,Standalone policy decisions and audit history
+2026-12-21T10:08:23Z,osmanli-tarih,0.5.2,Kadir Can Dilber,MIT,132651,"Osmanlı dönemi Hicrî, Rumî ve Malî tarihlerini Miladî takvime çevirir (Ottoman Hijri, Rumi and fiscal date converter)"
+2026-12-21T10:11:30Z,anniewatch,1.1.0,Annaliese Jones,MIT,22517,Log intelligence for Python. Zero dependencies.
+2026-12-21T10:14:56Z,morrigan,0.1.0,Marta Błahuta,MIT,194552,"Count exactly what ternary (-1, 0, +1) weights cost: bits, operations and energy."
+2026-12-21T10:15:51Z,forgetcode-rsi,0.1.1,,,15599,Compare ML scores offline with SQLite and a local HTML report
+2026-12-21T10:16:50Z,fast-ftfy,0.1.0,Duncan Bentley,Apache-2.0,6769264,"ftfy, rewritten in Rust: fixes mojibake with output identical to python-ftfy 6.3.1, plus batch, Polars and a JSONL CLI"
+2026-12-21T10:18:29Z,gsvault-policy,0.1.0a3,,,4497,"Issue and consume exact, single-use grants with revocation and bounded audit history."
