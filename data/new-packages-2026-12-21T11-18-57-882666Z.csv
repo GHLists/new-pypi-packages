@@ -1,0 +1,53 @@
+created_at,package,version,author,license,size,summary
+2026-12-21T10:19:03Z,blitzeval,0.1.0,Duncan Bentley,Apache-2.0,2700373,"Exact, much faster drop-in replacements for rouge-score, sacrebleu and jiwer, written in Rust"
+2026-12-21T10:19:15Z,rapidub,0.1.0,Duncan Bentley,MIT,6146880,"pydub's API on a Rust engine: same results, much faster silence splitting, no ffmpeg needed for MP3/FLAC/OGG"
+2026-12-21T10:20:42Z,gsvault-core,0.1.0a3,,,3517,
+2026-12-21T10:24:16Z,auto-mas-sra-adapter,0.1.0,AUTO-MAS Team,AGPL-3.0-or-later,66525,SRA (StarRailAssistant) script adapter for AUTO-MAS
+2026-12-21T10:24:19Z,auto-mas-okap-adapter,0.3.0.dev1,,AGPL-3.0-or-later,66246,Schedule ok-ap daily runs in AUTO-MAS
+2026-12-21T10:24:20Z,auto-mas-m7a-adapter,0.1.0,AUTO-MAS Team,AGPL-3.0-or-later AND GPL-3.0-only,469680,三月七小助手（M7A）专项：安装更新、账号/流程绑定与无头调度
+2026-12-21T10:24:25Z,openpyxl-images,0.2.0,skrtk98,MIT,22562,"openpyxl with read access to the pictures on worksheets, without Pillow"
+2026-12-21T10:24:42Z,openpyxl-shapes,0.1.0,skrtk98,MIT,21757,"openpyxl with read access to Excel shapes, text boxes, connectors and groups"
+2026-12-21T10:25:09Z,fast-sqlfmt,0.1.0,Duncan Bentley,Apache-2.0,9135361,"sqlfmt for dbt Jinja-SQL, rewritten in Rust: same output, much faster"
+2026-12-21T10:28:23Z,nbknife,0.1.0,Duncan Bentley,MIT,8350395,"Fast Jupyter notebook toolkit: nbstripout and jupytext compatible strip and convert, secret scanning, compact Markdown export"
+2026-12-21T10:28:47Z,snelkat,0.7.0,Gijs Molenaar,GPL-3.0-only,35004909,"MeerKAT flagging, calibration and imaging on one Rust core, driven from Python (import snel)"
+2026-12-21T10:33:32Z,lutaml,0.1.0,Ribose,BSD-2-Clause,2747496,Python bindings for the LutaML Rust engine
+2026-12-21T10:33:47Z,tandemn-resource-map,0.0.1,,,14054,Generated protobuf messages and gRPC client for the Tandemn resource map service
+2026-12-21T10:37:17Z,euroKitty,0.1.0a1,abliter8.ai,LicenseRef-MITNC-1.0,372952,Multi-platform installer and configurator for Mistral 5 NemoChonk-Nano 95B-A7B
+2026-12-21T10:37:56Z,avowprotocol,0.2.0,Avow Protocol,Apache-2.0,110447,"Python SDK for the Avow trust protocol (Agent Cards, Grants, Envelopes, Receipts) and a guard for agents that use browsers and apps."
+2026-12-21T10:39:47Z,fwcrs,0.0.1,Minut AB,,1004,fwcrs
+2026-12-21T10:47:06Z,pigeonholes-licensing,0.1.0,,Apache-2.0,30622,"Licence checks for Python apps: Ed25519 signatures, expiry, and the 30-day check-in window, behind one check_license call."
+2026-12-21T10:48:48Z,phreeqc-audit,0.1.1,Duncan Bentley,"MIT License Copyright (c) 2026 Duncan Bentley Permission is hereby granted, free of charge, to any…",78597,Consistency checks for PHREEQC thermodynamic database (.dat) files
+2026-12-21T10:49:05Z,aixand-conductor,0.1.0a3,,Apache-2.0,16250,Aixand Conductor Python client for local Runner workflows
+2026-12-21T10:49:10Z,riddlecanon,0.1.1,Duncan Bentley,MIT,59292,"Automatic solver for puzzle (riddle) canons, benchmarked against Bach's accepted solutions"
+2026-12-21T10:49:14Z,polygraphia,0.1.1,Duncan Bentley,MIT AND CC-BY-4.0,277795,"Emulator of Athanasius Kircher's Polygraphia nova (1663): the five-language code, the cover-letter tables and the steganographic chest"
+2026-12-21T10:50:13Z,memfind,1.1.2,Paper-Bag-dev,MIT,21724,"General agent skill: section-level lookup over markdown notes for any AI agent (Codex, Cursor, Claude Code, Aider): the right ~1k tokens instead of the whole file"
+2026-12-21T10:50:51Z,chnosz-supcrt-audit,0.1.1,Duncan Bentley,"MIT License Copyright (c) 2026 Duncan Bentley Permission is hereby granted, free of charge, to any…",55934,Consistency checks for the OBIGT (CHNOSZ) and SUPCRTBL thermodynamic databases
+2026-12-21T10:51:05Z,reaclib-audit,0.1.1,Duncan Bentley,MIT,40394,Consistency checks for the JINA REACLIB rates that pynucastro ships
+2026-12-21T10:51:17Z,xraydb-audit,0.1.1,Duncan Bentley,MIT,44245,Consistency checks for the XrayDB X-ray reference database and its Rust port
+2026-12-21T10:52:58Z,livery-ci,0.1.0,Willem Kokke,MIT,91532,"Host-neutral CI workflow compiler for GitHub Actions, Gitea Actions, and GitLab CI."
+2026-12-21T10:54:12Z,livery-extensions-observatory,0.1.0,Willem Kokke,MIT,96224,"Live project CI, merge queue, runner cost, and schedule health observatory extension for the livery workshop."
+2026-12-21T10:54:51Z,livery-extensions-rust,0.1.0,Willem Kokke,MIT,47451,"Rust as a language and Cargo toolchain, as an extension of the livery workshop."
+2026-12-21T10:55:15Z,coscribe-mcp,0.2.0,,MIT,21510,Coscribe's office engines as tools for any MCP client
+2026-12-21T10:55:16Z,coscribe-xlsx,0.2.0,,MIT,14291,Read and classify Excel workbook field differences
+2026-12-21T10:56:47Z,turbosearch-python,0.1.0,,MIT,14088,"Official Python SDK for Turbosearch - Fast, disk-first cloud-native hybrid search"
+2026-12-21T11:01:17Z,truth-guard,0.1.0,Surya Teja Vajjhala,MIT,29903,"Deterministic hallucination checks for LLM output: terms, numbers and links must come from your facts or sources"
+2026-12-21T11:02:01Z,badoo-tts,0.0.0a0,Bumble Product Security,Proprietary,1025,Reserved by Bumble Product Security to prevent dependency confusion. Contains no code.
+2026-12-21T11:02:11Z,s2s-admission,0.1.0,Timur Davkarayev <timur.davkarayev@gmail.com>,BUSL-1.1,31315,"Evidence-gated, experiment-specific admission and reproducible provenance for interaction datasets"
+2026-12-21T11:03:17Z,bumble-chameleon,0.0.0a0,Bumble Product Security,Proprietary,1073,Reserved by Bumble Product Security to prevent dependency confusion. Contains no code.
+2026-12-21T11:03:25Z,bumble-ds-k8s,0.0.0a0,Bumble Product Security,Proprietary,1055,Reserved by Bumble Product Security to prevent dependency confusion. Contains no code.
+2026-12-21T11:03:33Z,bumble-fairness,0.0.0a0,Bumble Product Security,Proprietary,1070,Reserved by Bumble Product Security to prevent dependency confusion. Contains no code.
+2026-12-21T11:04:46Z,pyxdw,0.6.0,Norimaki Code,MIT,297969,Pure Python reader and writer for DocuWorks XDW documents (unofficial)
+2026-12-21T11:05:49Z,copilotx-trace,0.3.0,,,25769,Local metadata-only tracing for agent sessions and subagents
+2026-12-21T11:06:03Z,oxiport-json5,0.1.0,,Apache-2.0,2391420,Rust-powered drop-in replacement for json5
+2026-12-21T11:09:31Z,sandfort-cli,0.1.0b100,,Apache-2.0,210560,Command line interface for the Sandfort sandbox platform
+2026-12-21T11:10:49Z,xlab-xmd,0.3.0,Matteo Garzelli <factor.gpus@gmail.com>,LicenseRef-XMD-EULA,34004547,"Code-first computational engineering: implicit modelling, lattices, CFD, structures and design studies on the XMD GPU engine"
+2026-12-21T11:11:30Z,clefcore,0.1.0a1,,MIT,486273,"Write, edit, version and verify music scores: a lightweight core for agents and programs"
+2026-12-21T11:11:43Z,maximem-synap-hermes,0.1.1,Synap Team,Apache-2.0,38930,Maximem Synap memory provider for Hermes Agent: per-user memory for multi-user agents
+2026-12-21T11:12:07Z,readtrail-mcp,1.1.0,"""Song Yu (书径 ReadTrail)"" <1101309860@qq.com>",MIT,18942,"Read-only, closed-set anti-hallucination MCP server for ReadTrail (书径): Chinese paper/E-Ink/WeRead book trails and 50-char guarded reading memory."
+2026-12-21T11:13:12Z,gsvault-native,0.1.0a3,,,2318875,
+2026-12-21T11:14:17Z,easyverein,1.0.0,SD Software-Design GmbH,MIT,122645,Python SDK for the easyVerein REST API
+2026-12-21T11:15:02Z,gsvault-keys,0.1.0a3,,,3775,Bind versioned public keys and approved signing operations to a provider.
+2026-12-21T11:16:05Z,gsvault-handoff,0.1.0a3,,,4677,
+2026-12-21T11:16:52Z,mdpforge,0.2.1,Orso Forghieri,MIT AND CC-BY-4.0 AND GPL-2.0-only,7807404,Finite Markov decision processes and reproducible solver benchmarks
+2026-12-21T11:17:22Z,gsvault-os-keyring,0.1.0a3,,,3729,Select explicit platform keyrings and reject file-based or unavailable backends.
+2026-12-21T11:18:42Z,gsvault-pqc,0.1.0a3,,,4432,Preview device envelope migrations against operator-qualified Cryptwalk profiles.

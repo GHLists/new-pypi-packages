@@ -1,20 +1,20 @@
 {
   "list": {
-    "count": 39,
-    "from": "2026-12-21T09:22:10.082906Z",
-    "path": "data/new-packages-2026-12-21T10-18-58-697426Z.csv",
-    "to": "2026-12-21T10:18:58.697426Z"
+    "count": 52,
+    "from": "2026-12-21T10:18:58.697426Z",
+    "path": "data/new-packages-2026-12-21T11-18-57-882666Z.csv",
+    "to": "2026-12-21T11:18:57.882666Z"
   },
   "pending": [
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-21T07:40:40Z",
       "package": "imbue-mngr-antigravity-usage",
       "since": "2026-12-21T07:21:09.189405Z",
       "version": null
     }
   ],
-  "serial": 45461771,
+  "serial": 45464287,
   "source_truncated": false,
-  "window": "2026-12-21T10:18:58.697426Z"
+  "window": "2026-12-21T11:18:57.882666Z"
 }

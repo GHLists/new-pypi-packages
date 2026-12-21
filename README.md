@@ -8,50 +8,63 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 10:18 UTC
+## Latest list — 2026-12-21 11:18 UTC
 
-New packages created between 2026-12-21 09:22 UTC and 2026-12-21 10:18 UTC.
+New packages created between 2026-12-21 10:18 UTC and 2026-12-21 11:18 UTC.
 
-[Full CSV](data/new-packages-2026-12-21T10-18-58-697426Z.csv)
+[Full CSV](data/new-packages-2026-12-21T11-18-57-882666Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-12-21 09:22:35 | [cryptwalk-crypto](https://pypi.org/project/cryptwalk-crypto/) | 0.1.0a1 |  | 20.0 kB | Local authenticated envelopes and versioned key handles |
-| 2026-12-21 09:22:36 | [td_algorithm_evaluate_package](https://pypi.org/project/td_algorithm_evaluate_package/) | 0.1.0 |  | 31.8 kB | 通用目标检测 / 实例分割评测包 |
-| 2026-12-21 09:24:28 | [pydantic-ai-brightdata](https://pypi.org/project/pydantic-ai-brightdata/) | 0.1.0 | Bright Data <support@brightda… | 75.5 kB | Bright Data for Pydantic AI agents: web search, unblocked page reads and struct… |
-| 2026-12-21 09:28:42 | [dashscope-agenticx-platform](https://pypi.org/project/dashscope-agenticx-platform/) | 1.1.0 |  | 1.5 MB | AgenticX enterprise governance platform (customer component services, API, work… |
-| 2026-12-21 09:29:03 | [qnt](https://pypi.org/project/qnt/) | 0.0.1 | Bruce | 2.8 kB | A hello-world package for the qnt namespace on PyPI. |
-| 2026-12-21 09:30:08 | [rpack](https://pypi.org/project/rpack/) | 0.1.0 |  | 20.4 kB | Manage Bazel dependencies for chigwell/rattlex |
-| 2026-12-21 09:30:19 | [tabkv](https://pypi.org/project/tabkv/) | 0.1.0 | LL | 81.9 kB | Plain-text tabular key-value format (.tkv) specification with a zero-dependency… |
-| 2026-12-21 09:31:51 | [oxiport-dateparser](https://pypi.org/project/oxiport-dateparser/) | 0.1.0 |  | 6.2 MB | Rust-powered drop-in replacement for dateparser |
-| 2026-12-21 09:33:26 | [gars](https://pypi.org/project/gars/) | 0.4.0 | Kengo Arao <kengo@hey.com> | 1.0 MB | Fast generic genetic algorithm solver in Python with a PyO3/Rayon Rust backend… |
-| 2026-12-21 09:33:29 | [jellyfin-music-replay](https://pypi.org/project/jellyfin-music-replay/) | 1.0.0 | Jonathan Chiu <quinnqiu0823@i… | 51.3 kB | Generate music replay playlists for Jellyfin over various time periods. |
-| 2026-12-21 09:33:46 | [doxtr-pdf-layout-hslu](https://pypi.org/project/doxtr-pdf-layout-hslu/) | 0.1.0 | Jens Frey <jens.frey@coffeecr… | 35.2 kB | HSLU (Hochschule Luzern) academic Sphinx LuaLaTeX PDF layout engine built on do… |
-| 2026-12-21 09:33:47 | [doxtr-epub-layout-hslu](https://pypi.org/project/doxtr-epub-layout-hslu/) | 0.1.0 | Jens Frey <jens.frey@coffeecr… | 18.0 kB | HSLU (Hochschule Luzern) Swiss academic EPUB3 layout theme for Sphinx and Doxtr |
-| 2026-12-21 09:34:05 | [doxtr-html-layout-hslu](https://pypi.org/project/doxtr-html-layout-hslu/) | 0.1.0 | Jens Frey <jens.frey@coffeecr… | 50.3 kB | HSLU (Hochschule Luzern) Swiss academic HTML5 layout for Sphinx and Doxtr |
-| 2026-12-21 09:34:35 | [sealtiel-1](https://pypi.org/project/sealtiel-1/) | 0.1.1 |  | 238.0 kB | On-device privacy for text that goes to cloud models: finds personal informatio… |
-| 2026-12-21 09:35:28 | [deserguard](https://pypi.org/project/deserguard/) | 0.1.0 | Matthias Strålman | 52.6 kB | Precision SAST for Python AI/ML: taint-gated detection of UNGUARDED unsafe-dese… |
-| 2026-12-21 09:37:21 | [price-of-fairness](https://pypi.org/project/price-of-fairness/) | 0.5.0 |  | 15.9 kB | The Price of Fairness: audit a loan model and measure what fair lending costs |
-| 2026-12-21 09:39:45 | [cadsync](https://pypi.org/project/cadsync/) | 0.0.1 | Minut AB | 1.0 kB | cadsync |
-| 2026-12-21 09:42:28 | [cryptwalk](https://pypi.org/project/cryptwalk/) | 0.1.0a1 |  | 22.0 kB | Cryptwalk command line and lazy imports |
-| 2026-12-21 09:44:32 | [cloakix](https://pypi.org/project/cloakix/) | 0.3.0 | Cloakix Authors | 506.8 kB | Detect and mask personal identifiers (PII/PHI) in multilingual text. |
-| 2026-12-21 09:44:43 | [api-kagger](https://pypi.org/project/api-kagger/) | 0.1.1 |  | 536.7 kB | Serve the Kagger API reference (a Swagger UI alternative) from FastAPI, Starlet… |
-| 2026-12-21 09:45:12 | [detperf](https://pypi.org/project/detperf/) | 0.1.1 | Sameer Hereiki, Mashhour Mouk… | 5.8 MB | Deterministic Cachegrind performance rewards and anti-gaming verification for A… |
-| 2026-12-21 09:45:53 | [simplesilicon](https://pypi.org/project/simplesilicon/) | 0.0.1 | Bruce | 3.0 kB | A hello-world package for the simplesilicon namespace on PyPI. |
-| 2026-12-21 09:47:50 | [curvecheck](https://pypi.org/project/curvecheck/) | 0.1.1 | Simo Ka | 132.0 kB | Curve forensics: verify that elliptic-curve parameters follow from their seeds,… |
-| 2026-12-21 09:47:50 | [doxtr-theme-hslu](https://pypi.org/project/doxtr-theme-hslu/) | 0.1.0 | Jens Frey <jens.frey@coffeecr… | 4.0 MB | HSLU (Hochschule Luzern) academic brand theme for Doxtr across HTML5, EPUB3, an… |
-| 2026-12-21 09:47:52 | [transmission-manage](https://pypi.org/project/transmission-manage/) | 1.0.0 | lmipsum | 97.4 kB | Transmission port of qbit_manage: unregistered/tracker-error handling, tagging,… |
-| 2026-12-21 09:48:21 | [openmarketing.agency](https://pypi.org/project/openmarketing.agency/) | 0.2.11 |  | 189.9 MB | The oma command for installing and running Open Marketing Agency (OMA). |
-| 2026-12-21 09:48:47 | [cciwr-mcp](https://pypi.org/project/cciwr-mcp/) | 0.1.0 | Guillaume Attard | 74.1 kB | MCP server for querying the CCIWR multi-model ensemble of climate change impact… |
-| 2026-12-21 09:52:31 | [telegram-reader](https://pypi.org/project/telegram-reader/) | 1.2.1 | AirVetra | 305.5 kB | Read-only Telegram MCP server for your own account: no send, edit, delete or ma… |
-| 2026-12-21 09:53:34 | [mullvad-tui](https://pypi.org/project/mullvad-tui/) | 0.1.0 | Kanishk Pachauri | 69.3 kB | A terminal UI for the Mullvad VPN CLI, built with Textual |
-| 2026-12-21 09:56:07 | [ff-axi](https://pypi.org/project/ff-axi/) | 0.1.0 | Madalin-Stefan Titiriga | 659.9 kB | Fama-French factor analysis for AI agents and humans, with a cell-by-cell repli… |
-| 2026-12-21 09:57:32 | [pathshape](https://pypi.org/project/pathshape/) | 0.2.0 | Varve Systems Ltd | 10.1 MB | Summarize large path listings into a few layout patterns, with exact file count… |
-| 2026-12-21 10:06:03 | [dj-micosta](https://pypi.org/project/dj-micosta/) | 0.0.1 | Micosta Partners SL | 2.0 kB | Reserved name. dj-micosta is distributed from the Micosta Partners private pack… |
-| 2026-12-21 10:07:34 | [aixand-sentinel](https://pypi.org/project/aixand-sentinel/) | 0.1.0a0 |  | 1.7 MB | Standalone policy decisions and audit history |
-| 2026-12-21 10:08:23 | [osmanli-tarih](https://pypi.org/project/osmanli-tarih/) | 0.5.2 | Kadir Can Dilber | 132.7 kB | Osmanlı dönemi Hicrî, Rumî ve Malî tarihlerini Miladî takvime çevirir (Ottoman… |
-| 2026-12-21 10:11:30 | [anniewatch](https://pypi.org/project/anniewatch/) | 1.1.0 | Annaliese Jones | 22.5 kB | Log intelligence for Python. Zero dependencies. |
-| 2026-12-21 10:14:56 | [morrigan](https://pypi.org/project/morrigan/) | 0.1.0 | Marta Błahuta | 194.6 kB | Count exactly what ternary (-1, 0, +1) weights cost: bits, operations and energ… |
-| 2026-12-21 10:15:51 | [forgetcode-rsi](https://pypi.org/project/forgetcode-rsi/) | 0.1.1 |  | 15.6 kB | Compare ML scores offline with SQLite and a local HTML report |
-| 2026-12-21 10:16:50 | [fast-ftfy](https://pypi.org/project/fast-ftfy/) | 0.1.0 | Duncan Bentley | 6.8 MB | ftfy, rewritten in Rust: fixes mojibake with output identical to python-ftfy 6.… |
-| 2026-12-21 10:18:29 | [gsvault-policy](https://pypi.org/project/gsvault-policy/) | 0.1.0a3 |  | 4.5 kB | Issue and consume exact, single-use grants with revocation and bounded audit hi… |
+| 2026-12-21 10:19:03 | [blitzeval](https://pypi.org/project/blitzeval/) | 0.1.0 | Duncan Bentley | 2.7 MB | Exact, much faster drop-in replacements for rouge-score, sacrebleu and jiwer, w… |
+| 2026-12-21 10:19:15 | [rapidub](https://pypi.org/project/rapidub/) | 0.1.0 | Duncan Bentley | 6.1 MB | pydub's API on a Rust engine: same results, much faster silence splitting, no f… |
+| 2026-12-21 10:20:42 | [gsvault-core](https://pypi.org/project/gsvault-core/) | 0.1.0a3 |  | 3.5 kB |  |
+| 2026-12-21 10:24:16 | [auto-mas-sra-adapter](https://pypi.org/project/auto-mas-sra-adapter/) | 0.1.0 | AUTO-MAS Team | 66.5 kB | SRA (StarRailAssistant) script adapter for AUTO-MAS |
+| 2026-12-21 10:24:19 | [auto-mas-okap-adapter](https://pypi.org/project/auto-mas-okap-adapter/) | 0.3.0.dev1 |  | 66.2 kB | Schedule ok-ap daily runs in AUTO-MAS |
+| 2026-12-21 10:24:20 | [auto-mas-m7a-adapter](https://pypi.org/project/auto-mas-m7a-adapter/) | 0.1.0 | AUTO-MAS Team | 469.7 kB | 三月七小助手（M7A）专项：安装更新、账号/流程绑定与无头调度 |
+| 2026-12-21 10:24:25 | [openpyxl-images](https://pypi.org/project/openpyxl-images/) | 0.2.0 | skrtk98 | 22.6 kB | openpyxl with read access to the pictures on worksheets, without Pillow |
+| 2026-12-21 10:24:42 | [openpyxl-shapes](https://pypi.org/project/openpyxl-shapes/) | 0.1.0 | skrtk98 | 21.8 kB | openpyxl with read access to Excel shapes, text boxes, connectors and groups |
+| 2026-12-21 10:25:09 | [fast-sqlfmt](https://pypi.org/project/fast-sqlfmt/) | 0.1.0 | Duncan Bentley | 9.1 MB | sqlfmt for dbt Jinja-SQL, rewritten in Rust: same output, much faster |
+| 2026-12-21 10:28:23 | [nbknife](https://pypi.org/project/nbknife/) | 0.1.0 | Duncan Bentley | 8.4 MB | Fast Jupyter notebook toolkit: nbstripout and jupytext compatible strip and con… |
+| 2026-12-21 10:28:47 | [snelkat](https://pypi.org/project/snelkat/) | 0.7.0 | Gijs Molenaar | 35.0 MB | MeerKAT flagging, calibration and imaging on one Rust core, driven from Python… |
+| 2026-12-21 10:33:32 | [lutaml](https://pypi.org/project/lutaml/) | 0.1.0 | Ribose | 2.7 MB | Python bindings for the LutaML Rust engine |
+| 2026-12-21 10:33:47 | [tandemn-resource-map](https://pypi.org/project/tandemn-resource-map/) | 0.0.1 |  | 14.1 kB | Generated protobuf messages and gRPC client for the Tandemn resource map service |
+| 2026-12-21 10:37:17 | [euroKitty](https://pypi.org/project/euroKitty/) | 0.1.0a1 | abliter8.ai | 373.0 kB | Multi-platform installer and configurator for Mistral 5 NemoChonk-Nano 95B-A7B |
+| 2026-12-21 10:37:56 | [avowprotocol](https://pypi.org/project/avowprotocol/) | 0.2.0 | Avow Protocol | 110.4 kB | Python SDK for the Avow trust protocol (Agent Cards, Grants, Envelopes, Receipt… |
+| 2026-12-21 10:39:47 | [fwcrs](https://pypi.org/project/fwcrs/) | 0.0.1 | Minut AB | 1.0 kB | fwcrs |
+| 2026-12-21 10:47:06 | [pigeonholes-licensing](https://pypi.org/project/pigeonholes-licensing/) | 0.1.0 |  | 30.6 kB | Licence checks for Python apps: Ed25519 signatures, expiry, and the 30-day chec… |
+| 2026-12-21 10:48:48 | [phreeqc-audit](https://pypi.org/project/phreeqc-audit/) | 0.1.1 | Duncan Bentley | 78.6 kB | Consistency checks for PHREEQC thermodynamic database (.dat) files |
+| 2026-12-21 10:49:05 | [aixand-conductor](https://pypi.org/project/aixand-conductor/) | 0.1.0a3 |  | 16.2 kB | Aixand Conductor Python client for local Runner workflows |
+| 2026-12-21 10:49:10 | [riddlecanon](https://pypi.org/project/riddlecanon/) | 0.1.1 | Duncan Bentley | 59.3 kB | Automatic solver for puzzle (riddle) canons, benchmarked against Bach's accepte… |
+| 2026-12-21 10:49:14 | [polygraphia](https://pypi.org/project/polygraphia/) | 0.1.1 | Duncan Bentley | 277.8 kB | Emulator of Athanasius Kircher's Polygraphia nova (1663): the five-language cod… |
+| 2026-12-21 10:50:13 | [memfind](https://pypi.org/project/memfind/) | 1.1.2 | Paper-Bag-dev | 21.7 kB | General agent skill: section-level lookup over markdown notes for any AI agent… |
+| 2026-12-21 10:50:51 | [chnosz-supcrt-audit](https://pypi.org/project/chnosz-supcrt-audit/) | 0.1.1 | Duncan Bentley | 55.9 kB | Consistency checks for the OBIGT (CHNOSZ) and SUPCRTBL thermodynamic databases |
+| 2026-12-21 10:51:05 | [reaclib-audit](https://pypi.org/project/reaclib-audit/) | 0.1.1 | Duncan Bentley | 40.4 kB | Consistency checks for the JINA REACLIB rates that pynucastro ships |
+| 2026-12-21 10:51:17 | [xraydb-audit](https://pypi.org/project/xraydb-audit/) | 0.1.1 | Duncan Bentley | 44.2 kB | Consistency checks for the XrayDB X-ray reference database and its Rust port |
+| 2026-12-21 10:52:58 | [livery-ci](https://pypi.org/project/livery-ci/) | 0.1.0 | Willem Kokke | 91.5 kB | Host-neutral CI workflow compiler for GitHub Actions, Gitea Actions, and GitLab… |
+| 2026-12-21 10:54:12 | [livery-extensions-observatory](https://pypi.org/project/livery-extensions-observatory/) | 0.1.0 | Willem Kokke | 96.2 kB | Live project CI, merge queue, runner cost, and schedule health observatory exte… |
+| 2026-12-21 10:54:51 | [livery-extensions-rust](https://pypi.org/project/livery-extensions-rust/) | 0.1.0 | Willem Kokke | 47.5 kB | Rust as a language and Cargo toolchain, as an extension of the livery workshop. |
+| 2026-12-21 10:55:15 | [coscribe-mcp](https://pypi.org/project/coscribe-mcp/) | 0.2.0 |  | 21.5 kB | Coscribe's office engines as tools for any MCP client |
+| 2026-12-21 10:55:16 | [coscribe-xlsx](https://pypi.org/project/coscribe-xlsx/) | 0.2.0 |  | 14.3 kB | Read and classify Excel workbook field differences |
+| 2026-12-21 10:56:47 | [turbosearch-python](https://pypi.org/project/turbosearch-python/) | 0.1.0 |  | 14.1 kB | Official Python SDK for Turbosearch - Fast, disk-first cloud-native hybrid sear… |
+| 2026-12-21 11:01:17 | [truth-guard](https://pypi.org/project/truth-guard/) | 0.1.0 | Surya Teja Vajjhala | 29.9 kB | Deterministic hallucination checks for LLM output: terms, numbers and links mus… |
+| 2026-12-21 11:02:01 | [badoo-tts](https://pypi.org/project/badoo-tts/) | 0.0.0a0 | Bumble Product Security | 1.0 kB | Reserved by Bumble Product Security to prevent dependency confusion. Contains n… |
+| 2026-12-21 11:02:11 | [s2s-admission](https://pypi.org/project/s2s-admission/) | 0.1.0 | Timur Davkarayev <timur.davka… | 31.3 kB | Evidence-gated, experiment-specific admission and reproducible provenance for i… |
+| 2026-12-21 11:03:17 | [bumble-chameleon](https://pypi.org/project/bumble-chameleon/) | 0.0.0a0 | Bumble Product Security | 1.1 kB | Reserved by Bumble Product Security to prevent dependency confusion. Contains n… |
+| 2026-12-21 11:03:25 | [bumble-ds-k8s](https://pypi.org/project/bumble-ds-k8s/) | 0.0.0a0 | Bumble Product Security | 1.1 kB | Reserved by Bumble Product Security to prevent dependency confusion. Contains n… |
+| 2026-12-21 11:03:33 | [bumble-fairness](https://pypi.org/project/bumble-fairness/) | 0.0.0a0 | Bumble Product Security | 1.1 kB | Reserved by Bumble Product Security to prevent dependency confusion. Contains n… |
+| 2026-12-21 11:04:46 | [pyxdw](https://pypi.org/project/pyxdw/) | 0.6.0 | Norimaki Code | 298.0 kB | Pure Python reader and writer for DocuWorks XDW documents (unofficial) |
+| 2026-12-21 11:05:49 | [copilotx-trace](https://pypi.org/project/copilotx-trace/) | 0.3.0 |  | 25.8 kB | Local metadata-only tracing for agent sessions and subagents |
+| 2026-12-21 11:06:03 | [oxiport-json5](https://pypi.org/project/oxiport-json5/) | 0.1.0 |  | 2.4 MB | Rust-powered drop-in replacement for json5 |
+| 2026-12-21 11:09:31 | [sandfort-cli](https://pypi.org/project/sandfort-cli/) | 0.1.0b100 |  | 210.6 kB | Command line interface for the Sandfort sandbox platform |
+| 2026-12-21 11:10:49 | [xlab-xmd](https://pypi.org/project/xlab-xmd/) | 0.3.0 | Matteo Garzelli <factor.gpus@… | 34.0 MB | Code-first computational engineering: implicit modelling, lattices, CFD, struct… |
+| 2026-12-21 11:11:30 | [clefcore](https://pypi.org/project/clefcore/) | 0.1.0a1 |  | 486.3 kB | Write, edit, version and verify music scores: a lightweight core for agents and… |
+| 2026-12-21 11:11:43 | [maximem-synap-hermes](https://pypi.org/project/maximem-synap-hermes/) | 0.1.1 | Synap Team | 38.9 kB | Maximem Synap memory provider for Hermes Agent: per-user memory for multi-user… |
+| 2026-12-21 11:12:07 | [readtrail-mcp](https://pypi.org/project/readtrail-mcp/) | 1.1.0 | "Song Yu (书径 ReadTrail)" <110… | 18.9 kB | Read-only, closed-set anti-hallucination MCP server for ReadTrail (书径): Chinese… |
+| 2026-12-21 11:13:12 | [gsvault-native](https://pypi.org/project/gsvault-native/) | 0.1.0a3 |  | 2.3 MB |  |
+| 2026-12-21 11:14:17 | [easyverein](https://pypi.org/project/easyverein/) | 1.0.0 | SD Software-Design GmbH | 122.6 kB | Python SDK for the easyVerein REST API |
+| 2026-12-21 11:15:02 | [gsvault-keys](https://pypi.org/project/gsvault-keys/) | 0.1.0a3 |  | 3.8 kB | Bind versioned public keys and approved signing operations to a provider. |
+| 2026-12-21 11:16:05 | [gsvault-handoff](https://pypi.org/project/gsvault-handoff/) | 0.1.0a3 |  | 4.7 kB |  |
+| 2026-12-21 11:16:52 | [mdpforge](https://pypi.org/project/mdpforge/) | 0.2.1 | Orso Forghieri | 7.8 MB | Finite Markov decision processes and reproducible solver benchmarks |
+| 2026-12-21 11:17:22 | [gsvault-os-keyring](https://pypi.org/project/gsvault-os-keyring/) | 0.1.0a3 |  | 3.7 kB | Select explicit platform keyrings and reject file-based or unavailable backends. |
+| 2026-12-21 11:18:42 | [gsvault-pqc](https://pypi.org/project/gsvault-pqc/) | 0.1.0a3 |  | 4.4 kB | Preview device envelope migrations against operator-qualified Cryptwalk profile… |
