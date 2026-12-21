@@ -1,0 +1,30 @@
+created_at,package,version,author,license,size,summary
+2026-12-21T05:21:24Z,skycrawler,0.1.1,,BSD-3-Clause,6673843,"Rust-powered HTML extraction and resumable web crawling for Markdown, search and RAG pipelines"
+2026-12-21T05:21:49Z,repowise-documents,0.1.0,,AGPL-3.0-or-later,37608,PDF and Word documents for repowise: their text is searchable by page and heading.
+2026-12-21T05:25:42Z,auto-mas-hypergryph-launcher,0.1.0b1,AUTO-MAS Team,AGPL-3.0-only,76748,Hypergryph CN game adapter for AUTO-MAS
+2026-12-21T05:27:11Z,formatgap,0.1.0,Tanmay Shah,Apache-2.0,71474,Tell whether a fine-tune's gain over its base model is output format or task skill.
+2026-12-21T05:28:57Z,ocean-code-cli,6.6.0,Thomas Lee Harvey,,429429,Ocean Code - a coding agent on your own Ocean Blue models
+2026-12-21T05:32:19Z,falak-validate,0.4.1,,Apache-2.0,757726,"Test time series models for data leakage in Python with purged cross-validation, walk-forward splits, calibration checks, and single-use holdouts."
+2026-12-21T05:32:26Z,falak-options,0.4.1,,Apache-2.0,382371,"Price European and American options in Python with Decimal arithmetic, compute Greeks, and solve for implied volatility."
+2026-12-21T05:37:30Z,pyeta-native,0.1.0,Equinox,MIT,98474,Optional native (Zig) accelerator for PyETACore: Aho-Corasick multi-pattern scanning. Value-identical to the pure-Python path; PyETACore stays zero-dependency without it.
+2026-12-21T05:37:41Z,deepseek-web-search-mcp,0.1.0,LS-King,"MIT License Copyright (c) 2026 LS-King Permission is hereby granted, free of charge, to any person…",33820,Standalone Model Context Protocol (MCP) server for DeepSeek official Web Search and Web Fetch APIs.
+2026-12-21T05:40:10Z,rearr,1.1.1,ljw <ljw2017@sjtu.edu.cn>,MIT,7470274,Detect junction ends of CRISPR editing outcomes
+2026-12-21T05:41:15Z,statebar-mcp,0.2.1,statebar-mcp contributors,MIT,309128,"Hermes User State Layer: a lightweight, continuously updated short-term state layer for AI agents (MCP stdio + REST)."
+2026-12-21T05:53:17Z,sharpai,4.0.1,Joel Christner,MIT,18555,Python SDK for SharpAI — a local AI inference server with Ollama- and OpenAI-compatible APIs.
+2026-12-21T05:55:43Z,adodbapi-net,3.1,Vernon Cole,LGPL,279438,"PEP 249 DB-API over ADO.NET, using OLE DB or ODBC, for IronPython 3 and CPython (with pythonnet)."
+2026-12-21T05:57:14Z,vnpy_ftshare,1.0.0,VeighNa <contact@vnpy.com>,MIT,21801,FTShare datafeed for VeighNa quant trading framework.
+2026-12-21T05:57:46Z,full-attack,0.1.0,Curtis Rueden <ctrueden@wisc.edu>,Unlicense,103798,Speed up D&D combat 🎲
+2026-12-21T05:58:33Z,qagaze,0.0.1,sudipnext,MIT,3773,QAGaze: AI-driven QA for web apps. Placeholder; the tool ships on npm as `qagaze`.
+2026-12-21T05:59:24Z,tapsight,0.1.0,Jalaj Jain,MIT,44829,Let a coding agent see and tap a real ESP32 screen over USB serial.
+2026-12-21T06:01:01Z,oxiport-icalendar,0.1.0,,BSD-2-Clause,5027481,Rust-powered drop-in replacement for icalendar
+2026-12-21T06:01:15Z,querytroll-ml,1.0.0,Red Peak Software LLC <support@redpeaksoftware.com>,"MIT License Copyright (c) 2026 Red Peak Software LLC Permission is hereby granted, free of charge,…",52661,Offline SQL cost prediction engine using SQLGlot AST features and dual P50/P90 CatBoost models.
+2026-12-21T06:03:44Z,a13n-desktop,0.0.0.dev0,,,330280,Native desktop window and App Plugin for a13n Harness UI
+2026-12-21T06:05:34Z,mr-mem,0.4.6,Jasonatafricanow,MIT,1890528,Standalone Memory runtime extracted from Mind Runtime
+2026-12-21T06:05:52Z,facetide-mcp,0.6.1,Jasonatafricanow,MIT,300570,Local-first personal life review and evidence projection MCP server
+2026-12-21T06:09:37Z,spuk-sdk,0.1.0,,MIT,22418,"Private escrow for AI agents on EVM chains, Python SDK (test chains only, not audited)"
+2026-12-21T06:10:03Z,hitlgate,0.3.0,hitlgate,MIT,190013,"Self-hosted, transport-agnostic human-in-the-loop gateway with a Telegram adapter"
+2026-12-21T06:13:12Z,mysqlkit-lite,0.1.0,,,6376,"Date formatting, MySQL queries and batch inserts with PyMySQL"
+2026-12-21T06:16:02Z,sieve-work,0.1.0,Kai IWASAKI,MIT,57024,"Sieve-Work: the check that confirms a written task's scope and its verification, and leaves the receipt"
+2026-12-21T06:16:24Z,refuto,0.1.0,,MIT,1409407,Test Lean formalizations against their intended mathematical statements
+2026-12-21T06:16:52Z,muse-video-shot-notes,0.1.0,Muse Video,,5923,Check a video shot log and estimate Muse Video 2.0 credits for planned takes.
+2026-12-21T06:19:20Z,answeringlabs-voice,0.2.0,,MIT,52155,Server-side Python client for the AnsweringLabs voice agent API.

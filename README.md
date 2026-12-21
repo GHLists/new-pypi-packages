@@ -8,37 +8,40 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 05:18 UTC
+## Latest list — 2026-12-21 06:20 UTC
 
-New packages created between 2026-12-21 04:19 UTC and 2026-12-21 05:18 UTC.
+New packages created between 2026-12-21 05:18 UTC and 2026-12-21 06:20 UTC.
 
-[Full CSV](data/new-packages-2026-12-21T05-18-45-827275Z.csv)
+[Full CSV](data/new-packages-2026-12-21T06-20-03-128674Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-12-21 04:34:37 | [kovallent](https://pypi.org/project/kovallent/) | 0.18.0 |  | 28.9 MB | Contract guardrails for data pipelines: missing parameters, hardcoded secrets a… |
-| 2026-12-21 04:37:22 | [baseconsole](https://pypi.org/project/baseconsole/) | 0.0.1 |  | 2.5 kB | The control plane for autonomous AI agents. |
-| 2026-12-21 04:37:25 | [deskcheck](https://pypi.org/project/deskcheck/) | 0.1.0 | deskcheck contributors | 155.2 kB | Find what gets your ML paper desk-rejected before reviewers do: page limit, req… |
-| 2026-12-21 04:38:43 | [datafitch-cli](https://pypi.org/project/datafitch-cli/) | 0.1.1 | DataFitch | 116.3 kB | Write, test and publish DataFitch plugins from your own editor. |
-| 2026-12-21 04:40:49 | [allgas-ai](https://pypi.org/project/allgas-ai/) | 1.0.0 | allgas | 209.1 kB | Python SDK for the allgas API |
-| 2026-12-21 04:42:39 | [shipvoice-integration-meta-leads](https://pypi.org/project/shipvoice-integration-meta-leads/) | 0.1.0 |  | 11.9 kB | Meta Lead Ads for ShipVoice: each new lead from a client's Facebook and Instagr… |
-| 2026-12-21 04:44:55 | [u8g2](https://pypi.org/project/u8g2/) | 0.4.1 |  | 95.5 kB | MicroPython-oriented u8g2 port |
-| 2026-12-21 04:46:45 | [filefairy-sdk](https://pypi.org/project/filefairy-sdk/) | 1.0.0 | FileFairy Engineering | 654.0 kB | Official type-safe Python client SDK for FileFairy REST API |
-| 2026-12-21 04:46:46 | [markorder](https://pypi.org/project/markorder/) | 0.1.0 | charles335cs | 44.6 kB | Estimate the ordered residuals of two watermarks from a single image. |
-| 2026-12-21 04:49:33 | [fastvc](https://pypi.org/project/fastvc/) | 0.1.1 |  | 5.7 MB | Ultra-fast Telegram voice & video chat streaming engine for Python (direct NTgC… |
-| 2026-12-21 04:50:41 | [quant-cbam](https://pypi.org/project/quant-cbam/) | 0.1.1 |  | 2.1 MB | CBAM certificate prices, quarterly holdings, annual surrender, repurchase and c… |
-| 2026-12-21 04:51:59 | [largitdata-social](https://pypi.org/project/largitdata-social/) | 0.2.0 |  | 22.9 kB | Python client and MCP server for the LargitData Social Media Data API: Weibo, X… |
-| 2026-12-21 04:52:34 | [seizu-cartography-worker-plugin](https://pypi.org/project/seizu-cartography-worker-plugin/) | 0.145.0 |  | 64.6 kB | Seizu workflow plugin for scheduled cartography syncs on a separate worker |
-| 2026-12-21 04:53:05 | [rubric-rag](https://pypi.org/project/rubric-rag/) | 0.4.0 | Seongmin Jang <jsm0976@yonsei… | 59.5 kB | Citation-grounded RAG evaluation, arithmetic auditing, tail-latency diagnostics… |
-| 2026-12-21 04:53:05 | [unrm](https://pypi.org/project/unrm/) | 0.1.0 | kindagoatedchud0620 | 158.6 kB | Get back files Claude Code wrote, edited or read, even after rm, from its own l… |
-| 2026-12-21 04:53:38 | [purepix-native](https://pypi.org/project/purepix-native/) | 0.1.0 | Equinox | 557.6 kB | Optional native (Zig) accelerator for PurePix: checksums, DEFLATE, LZW, spatial… |
-| 2026-12-21 04:55:23 | [tin-can-choir](https://pypi.org/project/tin-can-choir/) | 0.2.0 |  | 238.2 kB | A command-line tool for sending tasks and replies between AI agents. |
-| 2026-12-21 04:55:25 | [qqwry-zhy](https://pypi.org/project/qqwry-zhy/) | 0.1.0 | zhy | 26.2 kB | 纯真 IP 库 (ipdata / qqwry.dat) 查询，支持 IPv4 与 IPv6；基于 qqwry-py3 改造 |
-| 2026-12-21 04:56:17 | [vjam](https://pypi.org/project/vjam/) | 0.1.0 | Aaditya Munjal | 188.1 kB | Live visuals as Python code: chain nodes, save the file, see it change. |
-| 2026-12-21 04:59:20 | [researchly](https://pypi.org/project/researchly/) | 2.0.0 | Researchly contributors | 334.3 kB | AI-Powered Autonomous Research Assistant |
-| 2026-12-21 05:05:09 | [upi-intent](https://pypi.org/project/upi-intent/) | 0.1.0 |  | 19.0 kB | Convert a generic UPI link into an app-specific intent link. |
-| 2026-12-21 05:08:14 | [poolfuse](https://pypi.org/project/poolfuse/) | 0.1.0 |  | 181.1 kB | Official Python SDK for the PoolFuse API |
-| 2026-12-21 05:11:27 | [capsule-anchor](https://pypi.org/project/capsule-anchor/) | 0.3.0 | "Action State Group, Inc." <o… | 772.8 kB | Neutral public SCITT Transparency Service — submit digest → RFC9162 COSE Receipt |
-| 2026-12-21 05:13:05 | [py-calls](https://pypi.org/project/py-calls/) | 0.9.7.1 | SUDEEPBOTS | 76.6 MB | Turbo drop-in py-tgcalls 0.9.7 fork by SUDEEPBOTS with Node.js fixes, optional… |
-| 2026-12-21 05:13:27 | [vezapi-voice-batch](https://pypi.org/project/vezapi-voice-batch/) | 0.1.0 | Zhang Bo | 14.1 kB | Select an optimal set of speech clips under a VezAPI credit budget, offline. |
-| 2026-12-21 05:16:46 | [mysri-Banking](https://pypi.org/project/mysri-Banking/) | 0.1.0 | sri1122 <srilakshmi146officia… | 9.1 kB | Authentication and Banking Router Package |
+| 2026-12-21 05:21:24 | [skycrawler](https://pypi.org/project/skycrawler/) | 0.1.1 |  | 6.7 MB | Rust-powered HTML extraction and resumable web crawling for Markdown, search an… |
+| 2026-12-21 05:21:49 | [repowise-documents](https://pypi.org/project/repowise-documents/) | 0.1.0 |  | 37.6 kB | PDF and Word documents for repowise: their text is searchable by page and headi… |
+| 2026-12-21 05:25:42 | [auto-mas-hypergryph-launcher](https://pypi.org/project/auto-mas-hypergryph-launcher/) | 0.1.0b1 | AUTO-MAS Team | 76.7 kB | Hypergryph CN game adapter for AUTO-MAS |
+| 2026-12-21 05:27:11 | [formatgap](https://pypi.org/project/formatgap/) | 0.1.0 | Tanmay Shah | 71.5 kB | Tell whether a fine-tune's gain over its base model is output format or task sk… |
+| 2026-12-21 05:28:57 | [ocean-code-cli](https://pypi.org/project/ocean-code-cli/) | 6.6.0 | Thomas Lee Harvey | 429.4 kB | Ocean Code - a coding agent on your own Ocean Blue models |
+| 2026-12-21 05:32:19 | [falak-validate](https://pypi.org/project/falak-validate/) | 0.4.1 |  | 757.7 kB | Test time series models for data leakage in Python with purged cross-validation… |
+| 2026-12-21 05:32:26 | [falak-options](https://pypi.org/project/falak-options/) | 0.4.1 |  | 382.4 kB | Price European and American options in Python with Decimal arithmetic, compute… |
+| 2026-12-21 05:37:30 | [pyeta-native](https://pypi.org/project/pyeta-native/) | 0.1.0 | Equinox | 98.5 kB | Optional native (Zig) accelerator for PyETACore: Aho-Corasick multi-pattern sca… |
+| 2026-12-21 05:37:41 | [deepseek-web-search-mcp](https://pypi.org/project/deepseek-web-search-mcp/) | 0.1.0 | LS-King | 33.8 kB | Standalone Model Context Protocol (MCP) server for DeepSeek official Web Search… |
+| 2026-12-21 05:40:10 | [rearr](https://pypi.org/project/rearr/) | 1.1.1 | ljw <ljw2017@sjtu.edu.cn> | 7.5 MB | Detect junction ends of CRISPR editing outcomes |
+| 2026-12-21 05:41:15 | [statebar-mcp](https://pypi.org/project/statebar-mcp/) | 0.2.1 | statebar-mcp contributors | 309.1 kB | Hermes User State Layer: a lightweight, continuously updated short-term state l… |
+| 2026-12-21 05:53:17 | [sharpai](https://pypi.org/project/sharpai/) | 4.0.1 | Joel Christner | 18.6 kB | Python SDK for SharpAI — a local AI inference server with Ollama- and OpenAI-co… |
+| 2026-12-21 05:55:43 | [adodbapi-net](https://pypi.org/project/adodbapi-net/) | 3.1 | Vernon Cole | 279.4 kB | PEP 249 DB-API over ADO.NET, using OLE DB or ODBC, for IronPython 3 and CPython… |
+| 2026-12-21 05:57:14 | [vnpy_ftshare](https://pypi.org/project/vnpy_ftshare/) | 1.0.0 | VeighNa <contact@vnpy.com> | 21.8 kB | FTShare datafeed for VeighNa quant trading framework. |
+| 2026-12-21 05:57:46 | [full-attack](https://pypi.org/project/full-attack/) | 0.1.0 | Curtis Rueden <ctrueden@wisc.… | 103.8 kB | Speed up D&D combat 🎲 |
+| 2026-12-21 05:58:33 | [qagaze](https://pypi.org/project/qagaze/) | 0.0.1 | sudipnext | 3.8 kB | QAGaze: AI-driven QA for web apps. Placeholder; the tool ships on npm as `qagaz… |
+| 2026-12-21 05:59:24 | [tapsight](https://pypi.org/project/tapsight/) | 0.1.0 | Jalaj Jain | 44.8 kB | Let a coding agent see and tap a real ESP32 screen over USB serial. |
+| 2026-12-21 06:01:01 | [oxiport-icalendar](https://pypi.org/project/oxiport-icalendar/) | 0.1.0 |  | 5.0 MB | Rust-powered drop-in replacement for icalendar |
+| 2026-12-21 06:01:15 | [querytroll-ml](https://pypi.org/project/querytroll-ml/) | 1.0.0 | Red Peak Software LLC <suppor… | 52.7 kB | Offline SQL cost prediction engine using SQLGlot AST features and dual P50/P90… |
+| 2026-12-21 06:03:44 | [a13n-desktop](https://pypi.org/project/a13n-desktop/) | 0.0.0.dev0 |  | 330.3 kB | Native desktop window and App Plugin for a13n Harness UI |
+| 2026-12-21 06:05:34 | [mr-mem](https://pypi.org/project/mr-mem/) | 0.4.6 | Jasonatafricanow | 1.9 MB | Standalone Memory runtime extracted from Mind Runtime |
+| 2026-12-21 06:05:52 | [facetide-mcp](https://pypi.org/project/facetide-mcp/) | 0.6.1 | Jasonatafricanow | 300.6 kB | Local-first personal life review and evidence projection MCP server |
+| 2026-12-21 06:09:37 | [spuk-sdk](https://pypi.org/project/spuk-sdk/) | 0.1.0 |  | 22.4 kB | Private escrow for AI agents on EVM chains, Python SDK (test chains only, not a… |
+| 2026-12-21 06:10:03 | [hitlgate](https://pypi.org/project/hitlgate/) | 0.3.0 | hitlgate | 190.0 kB | Self-hosted, transport-agnostic human-in-the-loop gateway with a Telegram adapt… |
+| 2026-12-21 06:13:12 | [mysqlkit-lite](https://pypi.org/project/mysqlkit-lite/) | 0.1.0 |  | 6.4 kB | Date formatting, MySQL queries and batch inserts with PyMySQL |
+| 2026-12-21 06:16:02 | [sieve-work](https://pypi.org/project/sieve-work/) | 0.1.0 | Kai IWASAKI | 57.0 kB | Sieve-Work: the check that confirms a written task's scope and its verification… |
+| 2026-12-21 06:16:24 | [refuto](https://pypi.org/project/refuto/) | 0.1.0 |  | 1.4 MB | Test Lean formalizations against their intended mathematical statements |
+| 2026-12-21 06:16:52 | [muse-video-shot-notes](https://pypi.org/project/muse-video-shot-notes/) | 0.1.0 | Muse Video | 5.9 kB | Check a video shot log and estimate Muse Video 2.0 credits for planned takes. |
+| 2026-12-21 06:19:20 | [answeringlabs-voice](https://pypi.org/project/answeringlabs-voice/) | 0.2.0 |  | 52.2 kB | Server-side Python client for the AnsweringLabs voice agent API. |
