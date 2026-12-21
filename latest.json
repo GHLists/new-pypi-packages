@@ -1,55 +1,69 @@
 {
   "list": {
-    "count": 43,
-    "from": "2026-12-21T19:19:34.742414Z",
-    "path": "data/new-packages-2026-12-21T20-20-06-309262Z.csv",
-    "to": "2026-12-21T20:20:06.309262Z"
+    "count": 35,
+    "from": "2026-12-21T20:20:06.309262Z",
+    "path": "data/new-packages-2026-12-21T21-19-13-844638Z.csv",
+    "to": "2026-12-21T21:19:13.844638Z"
   },
   "pending": [
     {
-      "attempts": 4,
-      "created_at": "2026-12-21T16:46:29Z",
-      "package": "apache-airflow-providers-1password",
-      "since": "2026-12-21T16:21:31.129827Z",
+      "attempts": 1,
+      "created_at": "2026-12-21T20:25:31Z",
+      "package": "punt-biff-claude-code",
+      "since": "2026-12-21T20:20:06.309262Z",
       "version": null
     },
     {
-      "attempts": 4,
-      "created_at": "2026-12-21T16:46:41Z",
-      "package": "apache-airflow-providers-onepassword",
-      "since": "2026-12-21T16:21:31.129827Z",
+      "attempts": 1,
+      "created_at": "2026-12-21T20:27:03Z",
+      "package": "punt-biff-cli",
+      "since": "2026-12-21T20:20:06.309262Z",
+      "version": null
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-21T20:23:08Z",
+      "package": "punt-biff-client",
+      "since": "2026-12-21T20:20:06.309262Z",
+      "version": null
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-21T20:23:41Z",
+      "package": "punt-biff-daemon",
+      "since": "2026-12-21T20:20:06.309262Z",
+      "version": null
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-21T20:24:43Z",
+      "package": "punt-biff-harness",
+      "since": "2026-12-21T20:20:06.309262Z",
+      "version": null
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-21T20:27:56Z",
+      "package": "punt-biff-testing",
+      "since": "2026-12-21T20:20:06.309262Z",
+      "version": null
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-21T20:22:24Z",
+      "package": "punt-biff-wire",
+      "since": "2026-12-21T20:20:06.309262Z",
       "version": null
     },
     {
       "attempts": 2,
-      "created_at": "2026-12-21T18:58:37Z",
-      "package": "liquidmetal-physion-share",
-      "since": "2026-12-21T18:18:45.977858Z",
-      "version": null
-    },
-    {
-      "attempts": 1,
-      "created_at": "2026-12-21T19:30:32Z",
-      "package": "llm-pool-manager",
-      "since": "2026-12-21T19:19:34.742414Z",
-      "version": "1.0.1"
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-21T17:00:36Z",
-      "package": "netboxlabs-netbox-netrospective",
-      "since": "2026-12-21T16:21:31.129827Z",
-      "version": null
-    },
-    {
-      "attempts": 1,
       "created_at": "2026-12-21T19:48:48Z",
       "package": "runtimeconditions-object-storage",
       "since": "2026-12-21T19:19:34.742414Z",
       "version": null
     }
   ],
-  "serial": 45488164,
+  "serial": 45490613,
   "source_truncated": false,
-  "window": "2026-12-21T20:20:06.309262Z"
+  "window": "2026-12-21T21:19:13.844638Z"
 }

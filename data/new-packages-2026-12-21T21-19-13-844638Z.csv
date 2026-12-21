@@ -1,0 +1,36 @@
+created_at,package,version,author,license,size,summary
+2026-12-21T18:58:37Z,liquidmetal-physion-share,0.1.710,Physion Team <support@liquidmetal.ai>,Proprietary. See the LICENSE file that ships with Physion.,50122838,Physion: the files of the release that are the same on every platform
+2026-12-21T19:30:32Z,llm-pool-manager,1.0.2,Meet Vyas,MIT,179841,Rate-limit-aware failover pool of LLM endpoints (models x API keys) exposed as a single LangChain chat model.
+2026-12-21T20:21:06Z,handu-flow,1.0.0,Harsh Handoo <handoo.harsh@gmail.com>,MIT,305469,"Configuration-driven Spark and Delta Lake load workflows: validated YAML feeds, data quality checks, dependency-ordered parallel loads and full, append, CDC and SCD Type 2 load types."
+2026-12-21T20:21:14Z,cleitonq,0.3.0,Cleiton Augusto Correa Bezerra <augusto.cleiton@gmail.com>,MIT OR Apache-2.0,1471665,Post-quantum authenticated C2 for embedded and autonomous systems
+2026-12-21T20:21:55Z,ase-quantum-vqe,1.2.0,Wilke Dononelli,GPL-3.0,66076,"ASE calculators for variational quantum eigensolver (VQE) energies, forces, and dipole moments (Qiskit and PennyLane backends)"
+2026-12-21T20:24:59Z,pangolin-app-core,0.2.1b1,,PolyForm Noncommercial 1.0.0,28084,AI Agentic application core using the pangolin-agent library
+2026-12-21T20:25:18Z,pangolin-desktop,0.2.1b1,,PolyForm Noncommercial 1.0.0,596199,AI Agentic desktop app using the pangolin-agent library
+2026-12-21T20:27:41Z,chatmesh-cli,0.2.1,,MIT,11604637,Peer-to-peer file sharing and pooled downloads for a small group of machines (the chatmesh binary)
+2026-12-21T20:28:27Z,pretix-sumup-checkout,0.1.0,Olydorf IT <it@oly-dorf.de>,Apache-2.0,77969,SumUp online payments (Payment Widget and Hosted Checkout) for pretix
+2026-12-21T20:28:28Z,pytest-pluck,0.1.0,,MIT,24374,"Run only the tests your change can break, chosen from measured per-test coverage."
+2026-12-21T20:29:21Z,collatz-phase-lab,0.9.2,,,17351036,"An offline PySide6 lab for Collatz trajectories, exact residue periods and reproducible phase comparisons"
+2026-12-21T20:33:43Z,x402warehouse,0.1.0,x402warehouse <team@x402warehouse.com>,MIT,45109,"Sync and async Python clients for x402warehouse discovery, trust checks and capped x402 payments"
+2026-12-21T20:34:25Z,postnode,0.1.0,,MIT,10287,Official Python library for the Postnode email API
+2026-12-21T20:35:19Z,nlframework-sdk,0.1.0a1,NLFramework contributors,MIT,57399,"Official NLFramework Python SDK: object-oriented UI components, events, and a local-first runtime."
+2026-12-21T20:35:30Z,omnissiah,2.1.1,Rémi Mathevet,Apache-2.0,9462100,"Whole-slide image reader in Rust for MIRAX, DICOM WSI, SVS and NDPI, pixel-identical to OpenSlide and faster"
+2026-12-21T20:44:00Z,gsvault-desktop,0.1.0a3,,,7425,
+2026-12-21T20:45:09Z,gsvault-mcp,0.1.0a3,,,6225,
+2026-12-21T20:46:13Z,gsvault-native-host,0.1.0a3,,,6764,
+2026-12-21T20:46:35Z,eztranscriber,0.1.1,,GPL-3.0-or-later,232586,"Download, convert, and transcribe YouTube videos or local media with faster-whisper."
+2026-12-21T20:47:42Z,equimatch-costlake-sdk,0.1.0,Equimatch,MIT,20846,Synchronous and asynchronous Python ingestion clients for Costlake
+2026-12-21T20:47:49Z,oculi,0.3.0,David Obi,GPL-3.0-or-later,3395976,"Oculi — a self-hosted, offline-first SIEM (server + agent) with SQLite retention, TLS, RBAC, and a Gossamer Web viewer"
+2026-12-21T20:50:00Z,bac-nortia,0.2.1,"Alessio Masoni, Marco Galardini",MIT,454170,ML for bacterial phenotype prediction from microbial genetic variants
+2026-12-21T20:50:21Z,nodejs-runtime-stdcli,26.15.1.dev1,Howard JnB <howjnb@gmail.com>,MIT,3102,A lightweight Python package offering the Node.js runtime via standalone CLI commands and modular library imports
+2026-12-21T20:54:49Z,agentpitwall,0.1.0,AgentPitwall Contributors,MIT,171330,"Your agents' pit wall: telemetry, strategy and tests in one place."
+2026-12-21T21:00:42Z,legion-of-one,0.1.0,Jet Rocket,MIT,1358293,"An AI squad behind one API: different models plan, split the work, audit each other and deliver, live on a 3D sand table. CLI, HTTP, OpenAI-compatible and MCP."
+2026-12-21T21:01:15Z,clg-sam,0.1.0,"Geothermal Energy and Geofluids (GEG), ETH Zurich",Apache-2.0,4129349,Transient wellbore hydraulic-thermal simulator for closed-loop (AGS) geothermal systems coupled to a Slender-Body-Theory rock model with a Rust computational engine
+2026-12-21T21:02:51Z,blender-asset-forge,0.2.0,ahmetcakir,MIT,1358850,"Build, measure, preview and check 3D game assets with headless Blender: made for coding agents."
+2026-12-21T21:06:48Z,falsifiable,0.1.0,Alen Joses R,Apache-2.0,1617517,Proof that a change does what it claims: runs the tests a change touched before and after it.
+2026-12-21T21:07:59Z,oracle-dba-toolkit,0.1.0,,MIT,26052,"Health checks for Oracle Database: tablespaces, temp, FRA, locks, invalid objects, top SQL and more, as text, JSON or HTML."
+2026-12-21T21:09:56Z,liquidmetal-physion-docs,0.1.710,Physion Team <support@liquidmetal.ai>,Proprietary. See the LICENSE file that ships with Physion.,50786446,Physion: the documentation site of the release
+2026-12-21T21:13:07Z,q-epistemic,0.0.1,Samir Baladi,MIT,41450,Q-EPISTEMIC: Epistemic Limits of Large Language Models under Quantum Measurement Uncertainty
+2026-12-21T21:13:42Z,trilha-code,0.0.1,,MIT,46718,"Deterministic, token-free CodeBase skeleton for AI coding agents (tree-sitter), enriched by Claude Code skills."
+2026-12-21T21:16:16Z,wiltech-labs-surveys,1.0.0,Wiliam Ferraciolli,Apache-2.0,38599,"Surveys for Wiltech apps: questions and answers and their checks, a survey's life from draft to closed, and results that never show a group smaller than the survey's minimum, in the shape @wiltech-la…"
+2026-12-21T21:16:55Z,rogo-gravl-mcp,0.1.0,,Apache-2.0,186828,Local stdio MCP bridge to Gravl's hosted MCP server
+2026-12-21T21:18:37Z,cryptorot,1.0.0,rk <rot@cryptorot.tech>,MIT,13907,"Find RSA, elliptic curves and broken crypto in Python and Java, with the year each one has to go."
