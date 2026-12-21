@@ -1,0 +1,52 @@
+created_at,package,version,author,license,size,summary
+2026-12-21T12:19:14Z,atomna,0.0.1.dev0,atomna contributors,,2597,Numerical computation utilities (pre-release placeholder).
+2026-12-21T12:20:09Z,gsvault-notes,0.1.0a3,,,4053,Keep Markdown inert and bind ordered attachment chunks to an encrypted manifest.
+2026-12-21T12:20:22Z,somestuff-camstatestuff,0.0.1,Henning Thieß <ht@xomox.cc>,,74038,"Decide from a camera snapshot whether a swing gate is closed: OpenCV detector, Typer CLI for data collection and evaluation, MQTT / Home Assistant discovery service"
+2026-12-21T12:21:16Z,gsvault-workloads,0.1.0a3,,,4433,Issue one-operation leases restricted to enrolled machine collections.
+2026-12-21T12:24:05Z,farflux,0.0.1.dev0,Farflux Lab,,2607,Numerical computation utilities (pre-release placeholder).
+2026-12-21T12:25:55Z,nuitka-decompiler,1.0.0,أحمد الحراني,MIT,763646,"Recover readable Python modules, constants and structure from Nuitka-compiled binaries"
+2026-12-21T12:25:56Z,meteocalc2,2.0.0,"""Alex (Oleksii) Markov"" <alex@markovs.me>",MIT,21190,Functions for calculation of meteorological variables.
+2026-12-21T12:26:09Z,twoyoo,0.1.0,twoyoo,MIT,16559,"Resolve twoyoo @handles (personal agents addressable by @) to their public identity document, MCP endpoint and contact email."
+2026-12-21T12:28:02Z,vber,0.1.4,"""vber.ai"" <support@vberai.com>",Apache-2.0,94222,"Official Python SDK for the vber.ai API: chat, embeddings, images, audio, video and async tasks behind one key."
+2026-12-21T12:31:15Z,parhelyx,0.2.0,Parhelyx,MIT,18595,Official Python SDK and CLI for the Parhelyx Web-to-LLM API
+2026-12-21T12:32:00Z,llama-index-memory-agent-memory-mini,0.1.0,"Umesh Tharuka Malaviarachchi, Xylos Labs",MIT,9903,"LlamaIndex memory integration for agent-memory-mini: local-first memory block, chat memory and retriever, no server, no API key"
+2026-12-21T12:34:21Z,yellowbox-redis,0.1.2,biocatch ltd,MIT,7654,Yellowbox service that runs Redis for black-box tests
+2026-12-21T12:35:25Z,pretix-auraspay,0.1.0,AurasPay,,1553150,"AurasPay crypto payment gateway for pretix ticket sales: Bitcoin, USDT, USDC and EURC payments with hosted checkout and signed webhooks."
+2026-12-21T12:35:44Z,mcp-lean,0.1.1,Vaishnav <vaishnavsk8804@gmail.com>,Apache-2.0,46799,"Audit MCP servers (HTTP, stdio, mcp.json) and OpenAPI specs for schema token bloat, LLM ergonomics issues, and cost."
+2026-12-21T12:37:07Z,clipwright-studio,1.0.3,Dhia Mahdaoui,AGPL-3.0-only,615584,"Turn long videos and streams into vertical Shorts, TikToks and Reels: auto moments, facecam layout, word-by-word captions. Free and local."
+2026-12-21T12:37:49Z,hdl-scope,0.7.0,Saku Rantamäki,MIT,786662,"Cscope-style indexed exploration of RTL designs and simulation traces, for AI agents and people"
+2026-12-21T12:38:37Z,isnad-translit,0.3.0,,MIT,31600,"Arabic to Latin transliteration in the ISNAD citation style (Turkish and English), as used in Turkish Islamic studies."
+2026-12-21T12:39:13Z,bioenc,0.3.2,Asaf Zorea,MIT,3571444,Fast k-mer tokenization for bioinformatics ML applications
+2026-12-21T12:39:45Z,reactor-dt-tools,0.2.0,"Ben Collins <ben.collins@utexas.edu>, Jonathan Salem <js97242@my.utexas.edu>, Nick Luciano <nichola…",BSD-3-Clause,797269,Digital Twin Tools - A plug-and-play component-based simulation framework
+2026-12-21T12:41:15Z,monkeyterm,1.1.1,FlavienSR,,143528,Minimalistic terminal typing test
+2026-12-21T12:41:27Z,memex-day,0.2.121,,MIT,12302225,"Your calendar and notes as Markdown files in your own git repository, at the terminal and over MCP"
+2026-12-21T12:41:29Z,karyos,0.0.1,QuantStratum,Apache-2.0,1128,Placeholder release for karyos (Python binding for the Karyos IPC library).
+2026-12-21T12:41:57Z,riprendi,0.1.0,,MIT OR Apache-2.0,16931701,"Resumable, segmented HTTP downloads with integrity checks, from Python (Rust core)"
+2026-12-21T12:43:37Z,gsvault-api,0.1.0a3,,,7416,
+2026-12-21T12:44:22Z,altar-gpnstar,0.12.0b1,Riya Sinha,MIT,128997,GPN-Star live model and precomputed annotation-source binding for Altar
+2026-12-21T12:44:26Z,altar-opentargets,0.12.0b1,Riya Sinha,MIT,152913,Open Targets Platform binding for Altar's annotation and variant-gene link contracts
+2026-12-21T12:44:32Z,altar-spliceai,0.12.0b1,Riya Sinha,MIT,104501,Precomputed SpliceAI annotation-source binding for Altar
+2026-12-21T12:44:34Z,altar-spliceai2,0.12.0b1,Riya Sinha,MIT,37636,SpliceAI2 model binding for Altar splice-site and splice-junction variant scoring
+2026-12-21T12:45:18Z,gsvault-qr,0.1.0a3,,,4092,Decode a single local grayscale QR frame into a protected enrollment profile.
+2026-12-21T12:45:30Z,betterprivacy-langchain,0.1.0,,Apache-2.0,15534,BetterPrivacy prompt redaction and document transformation for LangChain
+2026-12-21T12:47:17Z,framelang-ai,0.1.1,FrameLang contributors,MIT,569912,"A declarative, model-agnostic language and deterministic runtime for steering, validating and repairing LLM outputs."
+2026-12-21T12:51:23Z,x2en,1.0.1,,,60477,
+2026-12-21T12:53:45Z,automation-platform-sdk,1.4.0,Automation Platform Contributors,Apache-2.0,170274,Standalone Python client SDK and operator CLI for the automation platform
+2026-12-21T12:56:24Z,bettybench,0.0.1,Marcus Kornmann,MIT,1669,BettyBench: a benchmark for goal-driven robotic tool invention (in development)
+2026-12-21T12:57:38Z,millnorway,0.1.0,Rasmus Karlsson,MIT,17221,"Read Mill devices, such as the Mill Sense, through Mill's cloud API"
+2026-12-21T12:58:59Z,betterprivacy-llamaindex,0.1.0,,Apache-2.0,14661,Redact personal data before LlamaIndex ingestion and embedding
+2026-12-21T13:00:29Z,extreme-mas,0.1.0,Tom Zehle,Apache-2.0,1024007,A lightweight framework for building and optimizing multi-agent systems.
+2026-12-21T13:02:28Z,rich-help,0.1.0,Max Ludden <maxludden@me.com>,MIT,35571,Format and colorize command help pages.
+2026-12-21T13:04:16Z,crewai-agent-memory-mini,0.1.0,Umesh Tharuka Malaviarachchi,MIT,8482,"CrewAI tools for agent-memory-mini: local-first long-term memory, no server, no API key"
+2026-12-21T13:04:39Z,wkwadrans,0.1.0,Jakub Pacocha,MIT,3168074,"Fast 15-minute city street-network accessibility, isochrones, and POI scoring powered by Rust"
+2026-12-21T13:05:32Z,zola-ssg,0.0.4,Guillaume Gauvrit <guillaume@gauvr.it>,,16616,Yet another website generator
+2026-12-21T13:06:05Z,xoenglish-mcp,1.0.1,XO English <support@xoenglish.com>,MIT,28782,"Zero-dependency MCP server & Agent Skill for XO English — search 4.84M+ timestamped English sentences across TV shows, movies, TED talks, and books."
+2026-12-21T13:10:55Z,haystack-agent-memory-mini,0.1.0,Umesh Tharuka Malaviarachchi,MIT,8060,"Haystack integration for agent-memory-mini: local-first memory retriever and writer, no server, no API key"
+2026-12-21T13:11:00Z,promptbench-lite,0.7.0,PromptBench Lite contributors,"MIT License Copyright (c) 2026 PromptBench Lite contributors Permission is hereby granted, free of…",34668,A lightweight toolkit for repeatable prompt evaluation with resilient LLM provider adapters.
+2026-12-21T13:12:26Z,human-mcp,0.2.0,alexfayers,MIT,238755,MCP server that lets agents hand tasks to a human
+2026-12-21T13:12:59Z,cowrie-x,0.5.2,Cowrie-X contributors,MIT,186746,"Next-generation standalone AsyncSSH honeypot with HASSH fingerprinting, MITRE ATT&CK mapping, IsolationForest anomaly detection, and hybrid LLM VFS."
+2026-12-21T13:14:00Z,agentmirage,0.1.0,,Apache-2.0,423605,"Detect and block AI-driven attack tooling (ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI) in front of web services"
+2026-12-21T13:16:28Z,OSLfit,1.0.0,"Billal KHIDER, Chahra-Zed BENKHELIFA",GPL-3.0-or-later,88798,A Python package for Optically Stimulated Luminescence (CW-OSL and LM-OSL) curve fitting and analysis
+2026-12-21T13:16:42Z,vigil-security,0.2.0,,AGPL-3.0-or-later,346349,Open source early warning for your own attack surface: know you're being targeted before the attack.
+2026-12-21T13:17:25Z,cadbuildr-castcraft,0.1.0,CADbuildr Team,MIT,125433,"Foundation <-> SolidCraft: compile a foundation Part or Assembly into native SolidCraft sketches and features (a .sc file or a running app), and read a SolidCraft design's feature tree back, as data…"
+2026-12-21T13:17:53Z,gis2gnd,0.3.0,DF11G2001 <df11g2001@foxmail.com>,LicenseRef-MITNC-1.0,75980,"Elevation kernel: WGS84/UTM conversion, 720 m board snapping, local GeoTIFF/HGT sampling, and Trainz mapfile.gnd (v0x0e) encode/read. No downloads, no GUI."
