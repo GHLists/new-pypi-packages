@@ -1,27 +1,41 @@
 {
   "list": {
-    "count": 55,
-    "from": "2026-12-21T15:21:07.253583Z",
-    "path": "data/new-packages-2026-12-21T16-21-31-129827Z.csv",
-    "to": "2026-12-21T16:21:31.129827Z"
+    "count": 57,
+    "from": "2026-12-21T16:21:31.129827Z",
+    "path": "data/new-packages-2026-12-21T17-21-39-723354Z.csv",
+    "to": "2026-12-21T17:21:39.723354Z"
   },
   "pending": [
     {
-      "attempts": 4,
-      "created_at": "2026-12-21T13:00:21Z",
-      "package": "comfyui-workflow-templates-media-assets-04",
-      "since": "2026-12-21T12:19:13.868582Z",
+      "attempts": 1,
+      "created_at": "2026-12-21T16:46:29Z",
+      "package": "apache-airflow-providers-1password",
+      "since": "2026-12-21T16:21:31.129827Z",
       "version": null
     },
     {
       "attempts": 1,
-      "created_at": "2026-12-21T15:37:08Z",
-      "package": "just-runit",
-      "since": "2026-12-21T15:21:07.253583Z",
+      "created_at": "2026-12-21T16:46:41Z",
+      "package": "apache-airflow-providers-onepassword",
+      "since": "2026-12-21T16:21:31.129827Z",
+      "version": null
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-21T17:21:38Z",
+      "package": "elyvris-multipoles",
+      "since": "2026-12-21T16:21:31.129827Z",
+      "version": null
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-21T17:00:36Z",
+      "package": "netboxlabs-netbox-netrospective",
+      "since": "2026-12-21T16:21:31.129827Z",
       "version": null
     }
   ],
-  "serial": 45477218,
+  "serial": 45480037,
   "source_truncated": false,
-  "window": "2026-12-21T16:21:31.129827Z"
+  "window": "2026-12-21T17:21:39.723354Z"
 }

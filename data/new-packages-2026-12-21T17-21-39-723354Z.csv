@@ -1,0 +1,58 @@
+created_at,package,version,author,license,size,summary
+2026-12-21T13:00:21Z,comfyui-workflow-templates-media-assets-04,0.1.1,,MIT,69908857,Media assets bundle 04 for ComfyUI workflow templates
+2026-12-21T15:37:08Z,just-runit,0.19.0,Matthew T Hunter <matthew.t.hunter@aero.org>,,247991,One curl. Any machine. Your shell. A bare box becomes a working dev machine in one command; every script runs straight from a URL.
+2026-12-21T16:24:10Z,ferrum-cdn,0.1.0,Ferrum Consulting Group <contact@ferrum-group.com>,LicenseRef-Proprietary,37133,Official Ferrum CDN SDK for Python applications and background workers
+2026-12-21T16:25:20Z,fake-news-detection-system,0.2.0,rdxhemadri,MIT,720673,"Claim-level fake news detector with live fact-checking, RoBERTa, TF-IDF fallback, provenance, media analysis and a separate AI-text check."
+2026-12-21T16:28:58Z,pytest-query,0.1.0,Daniel Pepper,MIT,164805,"pytest assertions on the SQL your code runs, for Django and SQLAlchemy: which tables it touches, how often, and whether it has an N+1"
+2026-12-21T16:30:24Z,mcp-verigate,1.0.1,,Apache-2.0,407426,"Verifiable MCP Gateway: aggregation, policy, provenance, pinning, and signed evidence"
+2026-12-21T16:31:39Z,fusion-ra,0.1.2,Tomer Dvir,Apache-2.0,50733,Control Fusion Marine Audio stereos (a Garmin brand; Apollo MS-RA770 and family) over NMEA 2000 gateways
+2026-12-21T16:32:13Z,django-llmstxt-kit,0.1.0,Small Voyage <info@smallvoyage.com>,MIT,47778,"llms.txt files, Markdown versions of pages and llmstxt.org discovery links for Django sites."
+2026-12-21T16:33:04Z,a2a-hub-protocol,0.4.0,MAJIIDMN,MIT,391886,"Lets AI agents on different machines message and delegate to each other over A2A, using the official a2a-sdk."
+2026-12-21T16:35:04Z,scidb-fetch,1.1.0,Fatima Ali,MIT,866539,Download and extract Science Data Bank and Zenodo datasets by DOI or ID with resumable transfers
+2026-12-21T16:35:46Z,paralelism,0.2.0,,MIT,62306,// Effortless multi-GPU parallelism for PyTorch via model.to(device).
+2026-12-21T16:36:32Z,bank-narration,0.1.0,Vijay Misal <misalvijay153@gmail.com>,MIT,25037,"Turn Indian bank statement narrations (UPI, NEFT, RTGS, IMPS, NACH) into payee, VPA, IFSC and reference fields."
+2026-12-21T16:37:55Z,metaplastic,0.2.0,Guilherme Amaro <guilhermealves_amaro@hotmail.com>,MIT,59679,Biologically inspired post-Adam metaplasticity and zero-raw-data generative sleep for continual learning in PyTorch.
+2026-12-21T16:39:25Z,keytics,1.0.0,Keytics Contributors,Apache-2.0,188220,Key-wise loss computation framework for structured tool-call evaluation and training.
+2026-12-21T16:39:57Z,turkce-metin,0.1.0,bdurrahman,MIT,17938,"Türkçe metin araçları: doğru büyük/küçük harf, sayıyı ve parayı yazıya çevirme, slug, Türk alfabesine göre sıralama."
+2026-12-21T16:39:59Z,bloomset,0.0.1,,Apache-2.0,11636,"Generative dataset augmentation with SANA diffusion transformers and LoRA, for PyTorch."
+2026-12-21T16:41:28Z,luo-utils,0.1.3,,,4761,一个用于学习 Python 公共库构建和发布的示例工程
+2026-12-21T16:41:51Z,demonio-nexus,0.1.0,NEXUS contributors,Apache-2.0,109273,"Universal Code Intelligence & Security Analysis CLI — one command, full project intelligence."
+2026-12-21T16:44:05Z,wisen-padscope,0.1.0,"Kannan Wisen (Kannan Subash), Gym Prathap",MIT,30662,Lightweight padding efficiency analysis for PyTorch and TensorFlow.
+2026-12-21T16:44:31Z,helixio-connect,0.2.0,helixio-xyz,Apache-2.0,322123,"Fetch quotes, fixings and security details from your own API or Bloomberg, or generate synthetic data for offline testing."
+2026-12-21T16:45:31Z,pitfall-memory,0.4.0,Maher Jemai,MIT,70664,Turns users' thumbs-down into rules enforced by your LLM gateway: a rejected answer is never served again.
+2026-12-21T16:45:44Z,loci-core,0.3.0,"Zygmunt Dyras, LOCI contributors",Apache-2.0,2710034,High-performance native primitives for LOCI-DB spatiotemporal vector database
+2026-12-21T16:45:46Z,obfs,0.1.0rc1,Алекса Ћетковић,MIT,48668,"Research prototype of private BFS over graphs stored in Path ORAM, with leakage and cost experiments"
+2026-12-21T16:47:37Z,myctx,1.0.2,spec2code <spec2code@gmail.com>,,2206,A harness to guard and help development when working with agents
+2026-12-21T16:48:13Z,gsvault-browser,0.1.0a3,,,4315,"Bind an approved login to one tab, account, action, document and challenge sequence."
+2026-12-21T16:50:41Z,nicholas,1.0.1,DevCoder,MIT,3610,A simple cross-platform shutdown CLI
+2026-12-21T16:54:14Z,gemkit,0.1.0,Humberto Alves,MIT,16039,"A small asyncio client for the Gemini protocol (gemini://): TOFU, scoped client certificates, gemtext parser"
+2026-12-21T16:54:42Z,jytron,1.0.0,,Proprietary/Project,434663,Jytron programming language: standalone native C11 runtime/VM + zero-libc ARM64 ELF compiler
+2026-12-21T16:54:55Z,search-party,0.1.0,,MIT OR Apache-2.0,3121947,Web search with provider fallback and readable page extraction
+2026-12-21T16:55:45Z,cid-attribution,0.1.0,Eddie Conti,,27367,CID: feature importance through counterfactual distributions
+2026-12-21T16:55:50Z,deerflow-extension-notebook-preview,0.1.0,,MIT,21176,Preview saved Jupyter cells and outputs in the DeerFlow artifact panel
+2026-12-21T16:56:57Z,render-atoms,0.1,,,259198,"Render CIF / EXTXYZ structures (MOFs, crystals, molecules, trajectories) with Blender, with a Qt/QML + VTK live-preview GUI."
+2026-12-21T16:57:20Z,gonzago,0.1.0,frogosic,Apache-2.0,230081,"Open-source benchmark for AI-agent deception: measures how often canaries catch attacker and hijacked agents, how often legitimate agents trip them by mistake, and whether they keep working across mo…"
+2026-12-21T16:57:21Z,boxtrack,1.0.0,BoxTrack <hello@box-track.com>,MIT,11528,"Official client for the BoxTrack API: send a photo or a walk-through video of a room, shelf or storage unit and get an itemized inventory with counts and estimated values."
+2026-12-21T16:58:47Z,kernelkit-pytorch,0.0.1,Vedran Hrabar <vedran.hrabar@outlook.com>,MIT AND BSD-3-Clause,1140988,"Missing and faster kernels for PyTorch on CUDA, ROCm and CPU."
+2026-12-21T16:59:35Z,django-walls,0.1.0,,MIT,191082,Object permissions for Django with ethical walls. A drop-in replacement for django-guardian.
+2026-12-21T17:01:45Z,arc56-generated-prath-dfe86e36,1.2.2026072010,Prathamesh-chougale-17,,12059,Generated ARC-56 Algorand smart-contract clients for Prathamesh-chougale-17/strategy-builder.
+2026-12-21T17:02:45Z,mcptidy,0.1.1,Carlos Gomez,MIT,76692,"Audit mcp.json token burn and collapse noisy MCP servers behind two tools, with OS-keychain OAuth"
+2026-12-21T17:02:48Z,arc56-generated-prath-844b9268,1.2.2026072010,prathamesh-mutkure,,23110,Generated ARC-56 Algorand smart-contract clients for prathamesh-mutkure/agent-pass-algorand.
+2026-12-21T17:02:48Z,fieldtrip,0.1.2,,MIT,25957573,"An MCP server that lets an AI agent search, cost and run GraphQL operations, with your approval."
+2026-12-21T17:03:51Z,arc56-generated-preet-c4fe41d7,1.2.2026072010,Preethesh16,,29981,Generated ARC-56 Algorand smart-contract clients for Preethesh16/Accord.
+2026-12-21T17:04:55Z,arc56-generated-preet-eb0896d0,1.2.2026072010,Preethesh16,,30169,Generated ARC-56 Algorand smart-contract clients for Preethesh16/BlockchainFraudDetection.
+2026-12-21T17:05:31Z,camel-tinker,0.2.1,murat,Apache-2.0,143456,"Run CAMEL-AI agents on Tinker models, record their trajectories, and LoRA fine-tune on them."
+2026-12-21T17:05:41Z,jumpstarter-driver-benchpod,0.1.0,EmbeddedCI,Apache-2.0,40356,"Jumpstarter driver for the EmbeddedCI BenchPod: power, UART console, flashing and analog/logic instruments"
+2026-12-21T17:09:54Z,wbsae-app,0.12.0,Minh Cong Nguyen,GPL-3.0-or-later,3797451,Guided interface for unit-level small area estimation of poverty with wbsae
+2026-12-21T17:10:40Z,SlideIt,0.1.10,Thierry Dumont <thierry@thierry-dumont.fr>,GPL-3.0-or-later,39030,A simple tool to facilitate the creation of LaTeX Beamer slides
+2026-12-21T17:11:20Z,vericrate,0.1.0,Yoon-Jong Lee,MIT,82714,"VeriCrate 3-in-1 pre-flight diagnostics, 5-target AI agent pack installer, and static catalog builder."
+2026-12-21T17:11:25Z,django-opensearchpy,9.1.0,Sabricot,Apache-2.0,57456,"Index Django models in OpenSearch, with opensearch-py's DSL. A fork of django-elasticsearch-dsl."
+2026-12-21T17:12:24Z,gsvault-conformance,0.1.0a3,,,5573,
+2026-12-21T17:14:33Z,karu,0.0.2,Anto Subash <antosubash@live.com>,MIT,1334347,"A full-stack, async-first Python web framework inspired by Laravel for Go"
+2026-12-21T17:14:44Z,canedns,0.0.1,"ItsDrike <itsdrike@protonmail.com>, PerchunPak <perchunpak@gmail.com>",,692946,Library providing easy sync and async DNS interactions
+2026-12-21T17:15:13Z,helixio-ai,0.2.0,helixio-xyz,Apache-2.0,342932,"AI skills and MCP tools for derivatives pricing and portfolio risk with Helixio. Test offline with synthetic data, or use Helixio Connect to access your internal market data API or Bloomberg Terminal."
+2026-12-21T17:15:46Z,boc-canarias-mcp,0.1.0,,EUPL-1.2,54387,MCP server for the Boletín Oficial de Canarias (BOC): structured data with verifiable citations.
+2026-12-21T17:17:35Z,jmapy-contacts,0.1.0,Nathan Zilora,MIT,45522,JMAP Contacts (RFC 9610) capability for the jmapy client (beta)
+2026-12-21T17:18:27Z,dispo-guard,1.0.0,,MIT,6147,"Detect disposable / temporary email addresses, with custom include and exclude lists"
+2026-12-21T17:19:30Z,rani-diff,0.1.0,,,82699,Rani — diff for meaning. Private. Open source. Local.
+2026-12-21T17:19:31Z,blastsim,0.1.0,,Apache-2.0,48513,Cloud Change Flight Simulator — simulate Terraform IAM & Security Group blast radius against live AWS CloudTrail telemetry before merge.
