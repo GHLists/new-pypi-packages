@@ -1,0 +1,45 @@
+created_at,package,version,author,license,size,summary
+2026-12-21T17:21:38Z,elyvris-multipoles,0.1.0,Diogo Poeta <diogo.poeta@proton.me>,MIT,108655,"Multipole analysis of light scattering by a single particle, from solver field exports (based on MENP)"
+2026-12-21T17:22:42Z,smolagents-buildpulse,0.1.0,,MIT,26212,BuildPulse sandboxes for smolagents: run a CodeAgent's Python in a private Linux microVM with a persistent kernel.
+2026-12-21T17:23:35Z,sms-viewer,1.0.1,,MIT,187436,A Flask-based SMS backup viewer with threaded conversations and full-text search
+2026-12-21T17:25:06Z,pydantic-ai-buildpulse,0.1.0,,MIT,32386,BuildPulse sandboxes as Pydantic AI workspaces: run an agent's commands and files in a private Linux microVM.
+2026-12-21T17:28:36Z,openhands-buildpulse,0.1.0,,MIT,25300,BuildPulse sandboxes as OpenHands workspaces: run the OpenHands agent server in a private Linux microVM.
+2026-12-21T17:31:05Z,anti-surto,1.0.2,Andre Luiz Gazire Maia,MIT,54769,"Anti Surto (AI Hallucination): robo guarda de trilho contra alucinacao de IA. Confere escopo, ideia e processo antes de a resposta sair."
+2026-12-21T17:32:14Z,litemesh,0.1.1,,,470760,Multi-agent research and TMax terminal harnesses for Verifiers
+2026-12-21T17:33:15Z,openai-agents-buildpulse,0.1.0,,MIT,25284,BuildPulse sandbox backend for the OpenAI Agents SDK: run a SandboxAgent's shell and file tools in a private Linux microVM.
+2026-12-21T17:34:23Z,llama-index-tools-buildpulse,0.1.0,,MIT,12749,"llama-index tools for BuildPulse sandboxes: run commands, Python and files in a private Linux microVM."
+2026-12-21T17:34:24Z,seanpierce-sysmon,0.1.0.post1,Sean Pierce,MIT,20143,A stupid-simple command-line system monitoring utility.
+2026-12-21T17:35:12Z,gsvault-pageant,0.1.0a3,,,5865,Validate bounded Pageant shared-memory requests before SSH agent dispatch.
+2026-12-21T17:35:23Z,crewai-buildpulse,0.1.0,,MIT,25967,"BuildPulse sandbox tools for CrewAI: let your agents run shell commands, Python and file operations in a private Linux microVM."
+2026-12-21T17:36:49Z,pystac-ext-disaster,1.0.0,Terradue <info@terradue.com>,Apache-2.0,27735,Python implementation of the STAC Disaster Extension Specification
+2026-12-21T17:36:56Z,skill-pack,0.31.1,Saifullah Fayyaz,MIT,363268,"Package, validate, find, install, audit, and share reusable skills for AI assistants"
+2026-12-21T17:37:28Z,hyperwisor,0.1.0,NIKOLAINDUSTRY <support@nikolaindustry.com>,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",37435,"Hyperwisor device client for Python — for a Raspberry Pi, an industrial PC or a gateway."
+2026-12-21T17:37:43Z,conexao-viva,1.0.1,Andre Luiz Gazire Maia,MIT,19069,Conexão Viva: interligador de aplicativos. Passa a resposta pelos portões do Anti Surto e da Auditoria Sentinela e entrega um veredito só.
+2026-12-21T17:40:36Z,quantqbit-patterns,0.1.0,QuantQbit,MIT,110179,"Find candlestick, chart and harmonic patterns in OHLC candles, with the exact points to draw them."
+2026-12-21T17:44:56Z,nls-runtime-nxc,3.12.8,Pennyw0rth,BSD-2-Clause AND PSF-2.0 AND MIT AND LicenseRef-Microsoft-Distributable-Code,6636580,Windows x64 embeddable Python runtime that NetExec uploads for its nlsdump method
+2026-12-21T17:45:43Z,notchwork,0.1.0,Jasmin Guberinic,LicenseRef-Proprietary,234429933,Engine of tallystick: explainable two-sided record matching with sum constraints.
+2026-12-21T17:47:02Z,tallystick,0.1.0,Jasmin Guberinic,LicenseRef-Proprietary,80493716,"Explainable two-sided record matching: 1:1 links, N-to-M groups with sum constraints, partial coverage, table diffs and review queues."
+2026-12-21T17:48:28Z,verifieddose-mcp,0.1.0,VerifiedDose,MIT,14591,MCP server for US GLP-1 telehealth prices read and dated by VerifiedDose
+2026-12-21T17:51:37Z,nhwiki,0.6.0,,,109326,Read NetHackWiki offline and track characters from your terminal
+2026-12-21T17:52:36Z,scrapecreators,0.1.0,ScrapeCreators <support@scrapecreators.com>,MIT,452135,"Official Python SDK for the ScrapeCreators real-time public social media scraping API (TikTok, Instagram, YouTube, Reddit, X, Facebook Ad Library, and 20+ platforms)."
+2026-12-21T17:53:29Z,apshield,0.1.0,RakTikoo,MIT,108344,"Offline, deterministic accounts-payable scanner: duplicate invoices, duplicate vendor masters, split invoices, unverified bank-detail changes, statistical flags and BEC signals — with evidence, never…"
+2026-12-21T17:59:15Z,sdklens,0.1.0,Mayuresh Raut,Apache-2.0 AND CC-BY-4.0,1371021,"Find the third-party SDKs in a mobile app, who owns them, and how they are set up."
+2026-12-21T18:00:16Z,slipbox-mcp-server,0.5.0,Othon H.,"MIT License Copyright (c) 2026 Othon H. Permission is hereby granted, free of charge, to any person…",144551,"Model Context Protocol (MCP) server and administrative CLI for granular searching, structured editing, and integrity-preserving note management in Zettelkasten knowledge bases."
+2026-12-21T18:01:39Z,satspuddle,0.2.0,Alan Tessier <alantsr.social@gmail.com>,MIT,478503,"Bitcoin data pipeline: blocks, fees, mempool and fee estimates from your own node, with a C++ core that reads its block files."
+2026-12-21T18:01:50Z,querymind-sql,0.1.0,,MIT,152691,"Workspace-aware natural-language-to-SQL for your terminal. Reads your real schema, verifies queries safely, and works with free LLM APIs."
+2026-12-21T18:04:00Z,interleaf-core,0.2.4,Dylan Shade,MIT,5628825,Zero-dependency native Python bindings for the single-source Rust Interleaf (.leaf) Scripture study engine.
+2026-12-21T18:04:20Z,pcbkit-kicad,0.1.1,,MIT,51689,"Local KiCad design review, pin-level checks and verified schematic edits for MCP and the command line"
+2026-12-21T18:04:26Z,jloops,0.1.0a1,Jose Antony,MIT,10620,Build Python services from registered factories and control how long each dependency lives.
+2026-12-21T18:04:29Z,jldebug,0.1.0a1,Jose Antony,MIT,9861,Measure Python operations and HTTP requests without collecting request bodies or exception messages.
+2026-12-21T18:04:32Z,jlimpact,0.1.0a1,Jose Antony,MIT,6555,Identify which modules depend directly or indirectly on a changed module.
+2026-12-21T18:04:34Z,jlbridge,0.1.0a1,Jose Antony,MIT,7391,Send JSON to a trusted HTTPS service with a socket timeout and a bounded response size.
+2026-12-21T18:10:29Z,magellan-mm,0.0.0,,,1518,Name reserved for a future release. This placeholder contains no code.
+2026-12-21T18:12:55Z,agent-lb,0.1.0,Rails Contributors,"MIT License Copyright (c) 2025 Soju06 Permission is hereby granted, free of charge, to any person o…",3665155,"Open-source multi-provider AI account load balancer & proxy for Claude, Codex, and Gemini with usage tracking, web dashboard, and OpenAI/Anthropic-compatible endpoints"
+2026-12-21T18:13:26Z,pazufa-pdf-parser,0.10.7,Benedikt Schäfer,GPL-3.0-only,168278,"Robust extraction of sanitized text and layout from PDF documents (letters, legal and parliamentary documents)"
+2026-12-21T18:15:21Z,searchfragments,0.1.0,Search Fragments <hello@searchfragments.com>,MIT,18819,"Cross-check answers and research all in one place. Search Fragments tools for Python agents: check a whole document point by point, verify a claim, or find what you half remember. LangChain, CrewAI a…"
+2026-12-21T18:15:42Z,origami-local,1.1.1,,MIT,1556061,"A lightweight relational intelligence framework for pretrained language models, with receiver-aware inference and optional training"
+2026-12-21T18:16:30Z,licanius-api,0.13.0,,MIT,350575,Shared pure-Python reader API for Licanius
+2026-12-21T18:16:48Z,napari-raiw,0.1.0,,MIT,13790,Explore local AI image source scores as a patch heatmap in napari
+2026-12-21T18:17:16Z,centaur-factory,0.5.0,,Apache-2.0,591614,A local software factory CLI that serves its tools over MCP.
+2026-12-21T18:17:29Z,mlcity,0.1.0,,,58739,"Automated CNN, SNN and simulation-based inference for scientific machine learning"
+2026-12-21T18:17:50Z,zwirl,0.2.0,,Apache-2.0,24423743,"Local-first ML experiment versioning, crash-safe checkpointing, and reconstruction"
