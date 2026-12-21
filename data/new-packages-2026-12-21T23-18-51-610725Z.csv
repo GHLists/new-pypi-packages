@@ -1,0 +1,47 @@
+created_at,package,version,author,license,size,summary
+2026-12-21T22:19:07Z,phase-diversity,0.1.0,Eric Gendron,MIT,100830,Phase retrieval from a series of out-of-focus focal plane images
+2026-12-21T22:19:46Z,quadstream-rng,0.3.0,QuadStream Contributors,MIT,25490,Four synchronized LCGs with decimal concatenation and experimental NumPy/PyTorch VAE latent-noise sampling
+2026-12-21T22:20:03Z,apitomy-flow,4.0.1,Apitomy,Apache-2.0,166673,Embeddable Python engine for Apitomy Flow workflow definitions.
+2026-12-21T22:20:35Z,notebook-to-pdf,0.1.2,Furqan Hussayn,MIT,34517,Convert Jupyter notebooks to PDFs while preserving outputs and embedding local images.
+2026-12-21T22:20:36Z,nb2pdf-cli,0.1.2,Furqan Hussayn,MIT,2548,Short-name alias for notebook-to-pdf
+2026-12-21T22:22:46Z,open-decomp-library,0.2.0,,MIT,4083239,"The Open Decompilation Library: clean-room compiler probes, zero-leak multi-ISA diff matching, interactive compiler matrix, and empirical decomp knowledge."
+2026-12-21T22:25:02Z,utq,0.1.0,Scott Biggart,Apache-2.0,37046461,"UTQ (Unified Trellis Quantization, utq.v1): open 1.5-6.0 bpw cross-backend CUDA + Metal quantization format and quantizer"
+2026-12-21T22:25:50Z,llama-index-retrievers-relevan,0.1.0,Relevan,Apache-2.0,55283,"LlamaIndex retriever and agent tools for Relevan search, with feedback on by default"
+2026-12-21T22:29:31Z,drf-jwt-lite,0.1.0,Michael Yair,MIT,33047,"Small JWT authentication for Django REST framework: login, refresh with rotation, logout, logout-all, token-compatible with djangorestframework-simplejwt."
+2026-12-21T22:30:22Z,bijectioneer,0.1.0,Kevin P. Dyer,MIT,151204,Python library for mapping strings to integers and back with regexes and grammars
+2026-12-21T22:32:13Z,mjweb,0.1.0,Tolga Ok,MIT AND MPL-2.0 AND ISC,504101,Render clip bundles of MuJoCo scenes and motion as web pages.
+2026-12-21T22:32:40Z,mastercam-mcp,1.3.1,,MIT,74343,Model Context Protocol server that lets AI agents drive Mastercam (via a NET-Hook bridge add-in).
+2026-12-21T22:32:51Z,phase-diversity-app,0.1.0,Thomas Gendron,MIT,9296809,Web interface for Eric Gendron's phase-diversity algorithm (phase retrieval from defocused images)
+2026-12-21T22:33:53Z,maestr,0.1.0a1,,MIT,11875,Server-side hosted checkout and verified notifications for InstaPay by Maestr
+2026-12-21T22:35:16Z,dicom2pandas,0.1.0,Brandon Hill,MPL-2.0,72493,Convert the header metadata of many DICOM files into typed Parquet for pandas
+2026-12-21T22:42:10Z,maria-cacau-backend,1.0.0,Gui Reis <gui.sreis25@gmail.com>,CC-BY-NC-4.0,354794,Backend of the Maria Cacau app: in-process API with an OpenAPI description.
+2026-12-21T22:44:07Z,almucantar,0.3.0,Andreas Stefl <stefl.andreas@gmail.com>,MPL-2.0,5198102,"Sun position, sun path, and sunrise and sunset times"
+2026-12-21T22:44:13Z,volucra-rebase-tui,0.1.0,Cornelius Hoffmann,,44739,"A terminal sequence editor for git rebase -i, with keyboard and mouse"
+2026-12-21T22:45:53Z,appkit-a2ui,0.2.0,Jens Rehpöhler,,30924,"A2UI v1.0 support for Reflex: catalogs, streaming compiler, FastMCP helper and Mantine-backed renderer"
+2026-12-21T22:45:58Z,imbi-pm,2.87.0,"""Gavin M. Roy"" <gavinr@aweber.com>",BSD-3-Clause,15239,Imbi PM agent service
+2026-12-21T22:46:07Z,muse-abliterated,0.1.0,,Apache-2.0,118736,"vLLM plugin that abliterates Muse-Glimmer models at inference time, without editing their weights"
+2026-12-21T22:47:05Z,stratashift,0.9.3,StrataShift Contributors,Apache-2.0,702478,"Open-source, model-agnostic SAS-to-Databricks migration, hazard triage, and auditable 3-tier data parity engine."
+2026-12-21T22:47:06Z,s2aff-rust,0.301,,,1337150,
+2026-12-21T22:47:49Z,ldiag-cli,0.1.0,Aditya Pidurkar,MIT,91932,"Checks what's slowing down, heating up, or filling up your Linux machine. Python stdlib only."
+2026-12-21T22:48:21Z,floatframe-render,0.2.2,,MIT,20812,Async Python client for the FloatFrame Render API
+2026-12-21T22:50:14Z,parametric-matrix-models,0.0.0,Patrick Cook <cookpat4@msu.edu>,GPL-3.0-or-later,646445,Python package for Parametric Matrix Models
+2026-12-21T22:52:04Z,steamos-tools,0.1.2,Michael DeGuzis,GPL-3.0-or-later,185255,A unified Python tools platform for enhancing Arch-based SteamOS (Steam Deck) and Bazzite installs
+2026-12-21T22:54:17Z,city-drive-rl,0.1.0,,MIT,254794,Seeded 2D racing simulator and Gymnasium environment for reproducible driving-RL research
+2026-12-21T22:54:34Z,pyfairplay,0.1.0,ReiDoBrega,,2194,Reserved.
+2026-12-21T22:55:27Z,speasy-inventory-store,0.1.0,Alexis Jeandet <alexis.jeandet@member.fsf.org>,MIT,4562834,"A native store for speasy's inventory: compact, searchable, readable from C/C++ without the GIL"
+2026-12-21T22:55:34Z,qbtapp-kicad-mcp,0.5.0,,MIT,4155847,"MCP server for KiCad 10: schematic and PCB editing, autorouting, design checks, real parts and prices, manufacturing files, Altium and OrCAD import, schematic PDFs and images"
+2026-12-21T22:57:29Z,fakedone,0.1.0,İlker Çelebi,MIT,57202,Your coding agent said the tests pass. Did it run them? Audits Claude Code session logs for claims with no passing run behind them.
+2026-12-21T22:57:59Z,symfonic-cortex-ui,3.0.0rc1,AmSiDev,MIT,443749,"The built web UI of symfonic-cortex, served by the library."
+2026-12-21T23:00:39Z,swarmauri_credentialbroker_gsvault,0.11.0,Jacob Stewart <jacob@swarmauri.com>,Apache-2.0,12823,Map authorized operations to broker and handoff APIs
+2026-12-21T23:03:09Z,cppn-studio,0.3.0,Heysoos,,4978856,"Layered CPPN art: generate, train, composite and export at any resolution."
+2026-12-21T23:03:16Z,swarmauri_credentialprovider_gsvault,0.11.0,Jacob Stewart <jacob@swarmauri.com>,Apache-2.0,12689,Implement discovery and resolve over an injected metadata-only GSvault client
+2026-12-21T23:03:52Z,advanced-bing-image-downloader,2.1.0,Loglux,MIT,32833,"Bulk image downloader for Bing with resizing, size filters and file type filters"
+2026-12-21T23:05:43Z,swarmauri_crypto_cryptwalk,0.11.0,Jacob Stewart <jacob@swarmauri.com>,Apache-2.0,14066,"Translate AEAD packets, nonce, tag and associated data using Cryptwalk"
+2026-12-21T23:06:00Z,sqlite-kcivec,0.1.0a1,Yukihiro Kimura,MIT,1517133,"Vector search inside SQLite: a loadable extension that takes the SQL of sqlite-vec (float, int8 and bit vectors, exact search by default)"
+2026-12-21T23:08:06Z,swarmauri_keyprovider_cryptwalk,0.11.0,Jacob Stewart <jacob@swarmauri.com>,Apache-2.0,14620,"Adapt create, metadata lookup and destroy to opaque Cryptwalk references"
+2026-12-21T23:10:17Z,swarmauri_signing_cryptwalk,0.11.0,Jacob Stewart <jacob@swarmauri.com>,Apache-2.0,13404,Map byte signing and public verification to Ed25519Keys
+2026-12-21T23:12:36Z,swarmauri_toolkit_gsvault,0.11.0,Jacob Stewart <jacob@swarmauri.com>,Apache-2.0,20165,Nine independently selectable ToolBase implementations composed by one ToolkitBase
+2026-12-21T23:15:03Z,sundancer,1.2.0,,MIT,32580775,Distributed agent harness for machines you own
+2026-12-21T23:15:14Z,swarmauri_vault_gsvault,0.11.0,Jacob Stewart <jacob@swarmauri.com>,Apache-2.0,11997,"Expose state, interactive unlock request, lock and verification over a public client"
+2026-12-21T23:16:04Z,qedfy-mcp,0.1.0,QEDFY <402@qedfy.com>,MIT,19898,"MCP server: signed ALLOW/BLOCK pre-execution checks for AI agents that move money. Pay-per-call x402, 0.25 USDC on Base."
+2026-12-21T23:17:47Z,feedclock-ping,1.0.0,,MIT,15357,Zero-dependency Python CLI & client to report CSV/SFTP partner import freshness and row counts to FeedClock without uploading file data.
