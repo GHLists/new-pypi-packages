@@ -1,0 +1,77 @@
+created_at,package,version,author,license,size,summary
+2026-12-21T14:16:24Z,signflow-notes,0.1.1,AUTO-MAS Team,AGPL-3.0-or-later,119574,在游戏社区页面补充展示各游戏日常便笺的完整内容，不干扰 AUTO-MAS 自带的活动展示。
+2026-12-21T14:19:05Z,signflow-gacha,0.1.1,AUTO-MAS Team,AGPL-3.0-or-later,69555,记录并展示抽卡结果，首批接入森空岛明日方舟，其他游戏按 tag 分页预留。
+2026-12-21T14:20:08Z,gsvault-oauth,0.1.0a3,,,7995,Generate PKCE requests and serialize refresh rotation per grant with stale generation checks.
+2026-12-21T14:20:39Z,smartbench,0.7.1,Xianyu Sheng,MIT,5210027,"Language-agnostic, evidence-grounded code diagnosis with SemanticIR, deterministic GraphRAG, and multi-agent review"
+2026-12-21T14:20:43Z,sanjaypkg,0.2.5,,,6424,A simple package that prints Hello World
+2026-12-21T14:21:08Z,crawlora-flightaware,0.1.0,Crawlora,MIT,56421,"Python client for Crawlora's hosted FlightAware API. Access flight tracking, aircraft and fleet data, airports, delays, cancellations, and aviation advisories."
+2026-12-21T14:22:30Z,shipvoice-integration-setmore,0.1.0,,MIT,25144,"Setmore for ShipVoice: agents book, move and cancel the caller's appointment, and each staff member's calendar shows on the team's"
+2026-12-21T14:22:32Z,shipvoice-integration-gmail,0.1.0,,MIT,14601,"Gmail for ShipVoice: each person's mailbox, read and filed on contacts, and mail sent from it"
+2026-12-21T14:22:35Z,shipvoice-integration-google-calendar,0.1.0,,MIT,17382,"Google Calendar for ShipVoice: each team member's own calendar, and the calendar agents book callers in"
+2026-12-21T14:22:35Z,signflow-token,0.1.1,AUTO-MAS Team,AGPL-3.0-or-later,99634,通过扫码、短信或账密获取各游戏社区 Token，凭据仅保存在本机。
+2026-12-21T14:23:34Z,crawlora-christies,0.1.0,Crawlora,MIT,58236,"Python client for Crawlora's hosted Christie’s API. Access auction calendars, lots, results, artists, departments, and private-sale listings."
+2026-12-21T14:25:19Z,mirros,1.6.3,,"MIT License Copyright (c) 2026 Cristian Torres Permission is hereby granted, free of charge, to any…",460393,"Open-source iPhone screen mirroring, audio streaming, screen recording, and USB HID control for Windows and Linux (scrcpy for iOS)"
+2026-12-21T14:25:30Z,indeng,1.0.0,Brakohiapa Amoako Kofi,MIT,120371,"Industrial engineering in Python: work study, line balancing, facility layout and location, ergonomics (NIOSH, RULA, REBA) and production planning (lot sizing, MRP, scheduling, aggregate planning)."
+2026-12-21T14:26:35Z,ssim-reader,0.1.0,,MIT,26032,"Read IATA SSIM Chapter 7 airline schedule files into Python, JSON or CSV, with structural checks."
+2026-12-21T14:27:08Z,dockitchen,0.5.3,DocKitchen contributors,Apache-2.0,3610606,"DocKitchen: Repeatable content, made by your team with AI."
+2026-12-21T14:27:14Z,crawlora-coinmarketcap,0.1.0,Crawlora,MIT,54964,"Python client for Crawlora's hosted CoinMarketCap API. Access cryptocurrency listings and quotes, asset categories, global metrics, and market indices."
+2026-12-21T14:28:15Z,epigent,0.0.1,,Apache-2.0,11352,"Your coding agent's instructions and skills, evolved from evidence of how it actually worked (new name of honed)."
+2026-12-21T14:28:29Z,idemcore-autogen,0.1.0,Idemcore <dev@idemcore.net>,Apache-2.0,41660,Microsoft AutoGen ChatCompletionClient wrapper for the Idemcore OpenAI-compatible API with signed receipt ledger and offline Ed25519 verification.
+2026-12-21T14:28:34Z,idemcore-lm-eval,0.1.0,Idemcore <dev@idemcore.net>,Apache-2.0,42216,EleutherAI lm-evaluation-harness LM provider for Idemcore deterministic inference with signed verifiable receipts.
+2026-12-21T14:28:38Z,idemcore-haystack,0.1.0,Idemcore <dev@idemcore.net>,Apache-2.0,24856,"Haystack chat generator for the Idemcore API with signed, verifiable receipts."
+2026-12-21T14:28:42Z,idemcore-smolagents,0.1.0,Idemcore <dev@idemcore.net>,Apache-2.0,33775,smolagents Model provider for Idemcore deterministic inference with signed verifiable receipts.
+2026-12-21T14:29:04Z,shipvoice-integration-slack,0.1.0,,MIT,10475,"Slack for ShipVoice: a team hears its alerts in a Slack channel, by bot token or incoming webhook"
+2026-12-21T14:29:07Z,shipvoice-integration-discord,0.1.0,,MIT,7125,"Discord for ShipVoice: a team hears its alerts in a Discord channel, through one webhook"
+2026-12-21T14:29:08Z,shipvoice-integration-teams,0.1.0,,MIT,7580,"Microsoft Teams for ShipVoice: a team hears its alerts in a Teams channel, through a workflow webhook"
+2026-12-21T14:32:02Z,vabi,0.1.0rc1,vabi,MIT,1949400,Python SDK for the vabi API
+2026-12-21T14:32:15Z,bmo-ko-models,0.1.0,T3P (tiger3p),Apache-2.0,28637731,Bundled lexicon and model files for bmo-ko Korean morphological analyzer
+2026-12-21T14:32:18Z,bmo-ko,0.1.0,T3P (tiger3p),Apache-2.0,767568,Fast native Korean morphological analyzer (Python SDK with bundled libbmo)
+2026-12-21T14:32:30Z,uzoocode,0.1.0,,,231411,Terminal coding agent (pi-inspired) on threads + Rich
+2026-12-21T14:32:41Z,daworld,0.2.7,,,6390,A simple package that prints Hello World
+2026-12-21T14:32:44Z,shipvoice-integration-github,0.1.0,,MIT,7290,"GitHub for ShipVoice: a repository's published releases, posted by webhook"
+2026-12-21T14:32:44Z,shipvoice-integration-twilio,0.1.0,,MIT,28148,"Twilio for ShipVoice: a client's numbers, searched, bought and trusted on its own Twilio account"
+2026-12-21T14:32:48Z,shipvoice-integration-x,0.1.0,,MIT,12018,"X for ShipVoice: a client's X account posts, replies and answers direct messages, on X's own SDK"
+2026-12-21T14:33:44Z,falkon,0.10.0,Giacomo Meanti <giacomo.meanti@gmail.com>,MIT,327248,"Fast, GPU enabled, approximate kernel ridge regression solver."
+2026-12-21T14:36:41Z,cardkits,0.1.0,,MIT,992177,"CardKit Python SDK: provider runtime, Canvas and native frame transport helpers"
+2026-12-21T14:37:00Z,pushikoo-sdk,0.1.2,Pushikoo,AGPL-3.0-only,72074,Python SDK and Markdown tools for Pushikoo HTTP plugins
+2026-12-21T14:37:43Z,terma-wylie,0.1.0,Terma Heritage Foundation,Apache-2.0,19871,"Tibetan script <-> Wylie (EWTS) for real text: mixed Wylie, pasted Tibetan and English, round trips that come back unchanged."
+2026-12-21T14:38:44Z,duckpanel,0.1.0,duckpanel,MIT,35872,Track events and capture errors with Duckpanel device and server clients.
+2026-12-21T14:40:16Z,security-vision-alchemy,0.1.0,arielen,Apache-2.0,47228,Declarative SQLAlchemy Core layer for direct SecurityVision PostgreSQL queries
+2026-12-21T14:41:02Z,upi-qr,0.1.0,Vijay Misal <misalvijay153@gmail.com>,MIT,19217,"Create, read and validate UPI payment links (upi://pay) and render them as QR codes."
+2026-12-21T14:43:08Z,taste-compendium,0.1.0,,MIT,101438,"A yaml board of the works you care about, with a journal, rendered to markdown"
+2026-12-21T14:44:50Z,kassay,0.2.0,,Apache-2.0,176761,"A referee for GPU kernels, especially AI-written ones: checks a Triton, CUDA or PyTorch kernel against a float64 reference and catches kernels that cheat the check."
+2026-12-21T14:45:42Z,ragdev,0.2.0,,AGPL-3.0-only OR LicenseRef-Commercial,27619,Install RAG Developer Kit and its ragdev command
+2026-12-21T14:45:54Z,rag-developer-kit-client,0.2.0,,Apache-2.0,21395,Upload documents to a RAG Developer Kit server and get answers with checked sources
+2026-12-21T14:47:05Z,python-lbm-data,0.1.0,,MIT,32938449,Independently reconstructed NOAA NCEP/NCAR R1 and ETOPO5 sample climate data for python-lbm
+2026-12-21T14:47:19Z,python-lbm,0.1.0,shdbl,MIT,6206419,python-lbm (Watanabe & Kimoto 2000) T42L20 Linear Baroclinic Model
+2026-12-21T14:49:16Z,issue-agent-mcp,0.2.0,Tafreed Ahmad,MIT,70894,An AI agent and MCP server that investigates GitHub issues and verifies fixes against the test suite.
+2026-12-21T14:50:11Z,gsvault-passkeys,0.1.0a3,,,6730,Coordinate RP-scoped creation and assertions through an external authenticator.
+2026-12-21T14:50:54Z,trmask,0.3.0,Hüseyin Büyükbayram,MIT,108001,"Turkey-specific PII detection and masking (TCKN, VKN, IBAN, ...) with real checksum validation. Zero dependencies."
+2026-12-21T14:51:43Z,gsvault-recovery,0.1.0a3,,,3443,Rehearse independent recovery before publishing a verified encrypted backup.
+2026-12-21T14:52:21Z,gopythonrunner,0.1.0,,,1891,
+2026-12-21T14:52:44Z,qorkv-client,1.7.0,QorKV Contributors,Apache-2.0,8256,"Zero-dependency Python client for QorKV (Zero-Trust, Multi-Tenant, TLS 1.3, Pipelined RESP2/3)."
+2026-12-21T14:54:16Z,caniscan,0.1.0,Nghia Nguyen Phuoc Huu,MIT,106130,"Security scanner for AI agent and MCP configurations (Claude, Cursor, VS Code, Windsurf, Gemini, Codex)."
+2026-12-21T14:54:23Z,oara-instinct,0.2.0,OAra Labs <support@oara.ai>,Apache-2.0,264967,"Fast, bounded, local System-1 decisions for the OAra Prometheus daemon. It advises; open Prometheus decides."
+2026-12-21T14:56:11Z,nagisafetch,1.1.2,伊吹风子 <fuuko@mcpenav.cn>,MIT,144833,"Zero-dependency, themeable system information tool"
+2026-12-21T14:56:24Z,ovos-skill-bricks,0.1.0a2,emkay-voice,Apache-2.0,212321,"Find LEGO bricks by voice - what a part is, its colours, the sets it's in and its element number for Pick a Brick. Made for Emkay, works on any OpenVoiceOS"
+2026-12-21T14:56:25Z,bookwright,0.1.0,,MIT,103814,Convert PDF documents to EPUB books and CBZ comic archives
+2026-12-21T14:56:49Z,power-electronics-mcp,0.1.0,Georg Kruse <georg.kruse@iisb.fraunhofer.de>,EPL-2.0,1136841,"MCP server for power-electronics design: typed tools over the verified power-electronics-mcp library (no shell, no arbitrary code)"
+2026-12-21T15:00:23Z,sisyphus-redos,0.1.0,,MIT,354171,Decides whether a Python regular expression can be forced into catastrophic backtracking
+2026-12-21T15:01:07Z,taxseedo,0.1.0,Ryan James Kennedy <ryan.kennedy@skane.se>,GPL-3.0-or-later,104652,Rapid classification of bacteria and fungi using taxon-unique gene-start seeds.
+2026-12-21T15:01:14Z,swe-metrics,0.6.2,Sebastian Senge,MIT,270634,"Stateless software metrics: code, IaC, docs and architecture models in, a metric report out"
+2026-12-21T15:02:33Z,oriane,1.0.0,,MIT-0,42610,"Oriane tools for LangChain and other Python agents: search Instagram, TikTok and YouTube posts, reels, shorts and creators by what is shown, said or written, or fetch named accounts and posts live."
+2026-12-21T15:02:44Z,valleyline,0.1.0,Takeshi Nishimatsu,LGPL-3.0-or-later,35904,Trace valley lines on the potential energy surface (PES) around the centrosymmetric cubic perovskite structure using ASE.
+2026-12-21T15:05:14Z,cimhare-cgmes3,0.1.0,Damien Jeandemange <damien.jeandemange@gmail.com>,Apache-2.0,2850233,"Typed classes of cimhare for CGMES 3.0, generated from the ENTSO-E profiles, which come with them"
+2026-12-21T15:05:15Z,cimhare,0.1.0,Damien Jeandemange <damien.jeandemange@gmail.com>,Apache-2.0,9781131,"Read, edit and write IEC CIM models (CGMES, NC and other profiles)"
+2026-12-21T15:05:15Z,cimhare-cgmes24,0.1.0,Damien Jeandemange <damien.jeandemange@gmail.com>,Apache-2.0,1802800,"Typed classes of cimhare for CGMES 2.4.15, generated from the ENTSO-E profiles, which come with them"
+2026-12-21T15:09:14Z,wexample-remote-market-broker,1.0.1,weeger <contact@wexample.com>,MIT,4707,
+2026-12-21T15:11:02Z,neuwalk,1.0.0,Francesco Cavarretta <fcavarretta@ualr.edu>,CC-BY-4.0,181686,"Data-driven synthesis of three-dimensional neuron morphologies using branching-and-annihilating, biased-and-correlated random walks"
+2026-12-21T15:11:06Z,wexample-trading,1.0.1,weeger <contact@wexample.com>,MIT,4480,
+2026-12-21T15:13:36Z,lyricvideomaker-timing-check,0.1.0,nico,"MIT License Copyright (c) 2026 nico Permission is hereby granted, free of charge, to any person obt…",9805,Inspect LRC timestamps and convert to SRT captions offline
+2026-12-21T15:13:39Z,forgegui-asset-check,0.1.0,nico,"MIT License Copyright (c) 2026 nico Permission is hereby granted, free of charge, to any person obt…",8795,Inspect and prepare game thumbnails and icons offline
+2026-12-21T15:16:25Z,cg-spec,0.0.0a0,,MIT,2659,Placeholder that reserves this name. Do not install. It does no work.
+2026-12-21T15:16:34Z,seosc,0.0.0a0,,MIT,2362,Placeholder that reserves this name. Do not install. It does no work.
+2026-12-21T15:17:52Z,csoai-v2,2.0.0,Nicholas Templeman <nicholas@councilof.ai>,Apache-2.0,177694,"CSOAI v2.0 & MEOK: Verifiable AI Measurement, 16-Suite Lean 4 ProofBench (62 Theorems), 35-Axis Plectic GSPC, Layer-0 x402 Seed Capsules & 3KB-Safe Triple-Orthogonal Post-Quantum Governance"
+2026-12-21T15:20:15Z,docaudit-engine,0.1.0a4,,Apache-2.0,50191,Local evidence-first document auditing with deterministic rules
+2026-12-21T15:20:37Z,agno-agent-memory-mini,0.1.0,Umesh Tharuka Malaviarachchi,MIT,7899,"Agno toolkit for agent-memory-mini: local-first long-term memory, no server, no API key"
+2026-12-21T15:20:49Z,cimhare-nc25,0.1.0,Damien Jeandemange <damien.jeandemange@gmail.com>,Apache-2.0,2110452,"Typed classes of cimhare for NC 2.5, generated from the ENTSO-E profiles, which come with them"
