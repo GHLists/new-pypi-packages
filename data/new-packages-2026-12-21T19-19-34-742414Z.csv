@@ -1,0 +1,64 @@
+created_at,package,version,author,license,size,summary
+2026-12-21T18:20:56Z,bisos.av,0.1,Mohsen Banan,AGPL,23005,"bisos.av: Command Services (CS) and libraries for Audio and Video Recording, Processing, Disposition, Streaming and Delivery"
+2026-12-21T18:21:31Z,jmapy-sieve,0.1.0,Nathan Zilora,MIT,23939,JMAP Sieve Scripts (RFC 9661) capability for the jmapy client (beta)
+2026-12-21T18:21:48Z,science-cove,0.0.1,Max Hawkins,Apache-2.0,10603,This project is published as sci-cove. Installing science-cove installs sci-cove.
+2026-12-21T18:23:52Z,AMIE-pytorch,0.0.1,Phil Wang <lucidrains@gmail.com>,"MIT License Copyright (c) 2024 Phil Wang Permission is hereby granted, free of charge, to any perso…",42750,AMIE & ResidencyRL - Pytorch
+2026-12-21T18:24:12Z,strictum,0.0.0,,Apache-2.0,5365,"Name held for Strictum, an open source analytics tool. The first release is not out yet."
+2026-12-21T18:29:37Z,langchain-pixelhook,0.2.1,"""Stitchd, Inc."" <support@pixelhook.dev>",MIT,28088,LangChain integration for Pixelhook: a JavaScript-rendering document loader and agent tools
+2026-12-21T18:30:07Z,dockward,0.1.0,Basha Shaik,MIT,108247,"Audit Dockerfiles for security, reliability and image-size issues such as root users, unpinned base images, baked-in secrets and bloated layers."
+2026-12-21T18:30:21Z,pxr-usd-render-dev,26.11,,,10084284,C++ headers and CMake config for developing with pxr-usd-render
+2026-12-21T18:31:07Z,flowaudit,0.1.0,Basha Shaik,MIT,112884,"Audit GitHub Actions workflow files for script injection, unpinned actions, broad permissions, secret leaks and reliability issues."
+2026-12-21T18:31:46Z,huntx,1.0.0b1,,AGPL-3.0-only,581477,"Self-hosted bug-bounty rig: planner/worker LLM agents that hunt, prove and file bugs in scope, driven from a CLI, a web UI or MCP, one project folder per engagement"
+2026-12-21T18:31:52Z,devvantage,0.2.0,,MIT,175060,"A local, read-only dashboard of your team's GitHub repos: Dependabot alerts, versions against minimums, open PRs and CI."
+2026-12-21T18:32:27Z,llama-index-readers-pixelhook,0.2.1,pixelhook,MIT,19929,llama-index readers pixelhook integration: load JavaScript-rendered web pages as Markdown
+2026-12-21T18:33:28Z,pxr-usd-render,26.11,,,8478211,Render settings schemas used in OpenUSD
+2026-12-21T18:34:35Z,feral-catboost-framework,1.0.0,Timur Mavlikov,MIT,170822,FERAL CatBoost Framework (Fast Explainable Regressor Auto Learner CatBoost Framework): автоматический подбор гиперпараметров и отбор признаков для CatBoostRegressor и Gradient Forest на CatBoost nati…
+2026-12-21T18:34:53Z,routemcp-setup,0.1.0,,MIT,12568,"Connect Claude Code, Claude Desktop, Cursor and Codex to OpenMCP in one command."
+2026-12-21T18:35:20Z,netavail,0.2.0,,,3156501,"Path sets, cut sets and availability of network topologies"
+2026-12-21T18:35:49Z,hoshihash,0.1.0,,MIT,1588308,Python binding for the hoshihash Rust library
+2026-12-21T18:35:59Z,kverification,2026.12.21.1,Muhammad Shoaib,,223227,"Architecture contracts for any codebase: checked by machine, judged by a model only where no checker can reach, and gated before merge."
+2026-12-21T18:36:48Z,suanshu,0.1.0,tanbopiao,MIT,14200,算术：给大模型一套准确的数学/统计/三角 MCP 工具（math-mcp 轻量化复刻）
+2026-12-21T18:38:29Z,tg-hosting-utils,0.1.7,,,2073,
+2026-12-21T18:41:01Z,CTkTree,1.0.2,,MIT,27525,A customtkinter widget that shows data in a foldable view
+2026-12-21T18:42:45Z,pyprodigia,0.1.0,Rigosofttech,MIT,20512,Cliente Python no oficial para el timbrado de CFDI 4.0 con Prodigia (Pade) en México
+2026-12-21T18:42:52Z,bidradar-pro,1.0.1,,Proprietary,15074,"BidRadar Pro MCP server: search every open U.S. government bid and grant, plus who wins similar work and for how much."
+2026-12-21T18:44:03Z,wisen-dtypewatch,0.1.0,"Kannan Wisen (Kannan Subash), Gym Prathap",MIT,44443,Catch unexpected dtype changes in your ML pipelines.
+2026-12-21T18:46:06Z,quicktool,0.1.0,,,56064,Local file synchronization utility
+2026-12-21T18:46:27Z,penny-pax,0.0.0,Les Leslie <les@wedgwoodwebworks.com>,BSD-3-Clause,178672,"Penny: the operator launcher, custom plugins, and home environment for pydantic-ai-pax (project stub and PyPI name reservation)"
+2026-12-21T18:47:21Z,youtube-axi,0.1.0,Alberto-Codes,MIT,324499,AXI agent CLI that lets an agent read a YouTube video in small steps
+2026-12-21T18:47:51Z,snmp-mcp,1.1.0,Shawn Dempsay,Apache-2.0,173135,Local stdio MCP server for SNMPv2c get/walk with CIDR community config
+2026-12-21T18:48:02Z,oldman-server,0.1.0,,MIT AND BSD-3-Clause AND BSL-1.0,8375730,Python web framework (forked from Sanic) on a C++/Asio native HTTP host
+2026-12-21T18:48:08Z,clipmark,0.1.0,,,71739,A small REST API for bookmarking YouTube videos.
+2026-12-21T18:51:01Z,noca-desktop-mcp,1.0.1,Utkarsh Sinha,NOCA Desktop MCP Source-Available & Commercial Dual License (v1.0) Copyright (c) 2026 Utkarsh Sinha…,207701,"Source-available, local-first, cross-OS MCP server for NVIDIA Open Computer Agent (NOCA) unifying Desktop, Browser CDP, and Terminal control with DLP, approvals, and audit logging"
+2026-12-21T18:52:36Z,se-scientific-record-kit,0.1.0,Denise Case,Apache-2.0,50399,Scientific record preservation contract and record integrity checker for Structural Explainability research repositories.
+2026-12-21T18:53:46Z,optomech,0.1.0,F. Emre Yazici,MIT,3485658,"3D optical bench simulator with ray tracing, Gaussian beams, Thorlabs hardware and an MCP server"
+2026-12-21T18:53:53Z,pystagram-mcp,0.1.0,Matthieu THIBAUT <matthieu_thibaut@icloud.com>,MIT,44905,"MCP server for Instagram professional accounts, built on pystagram"
+2026-12-21T18:56:37Z,eeg-nullcheck,2.0.1,Varun Bajpai,BSD-3-Clause,239465,"Shortcut and leakage probes for EEG/BCI decoding results, with a single-file HTML report."
+2026-12-21T18:57:16Z,roguestop,0.3.1,Eshan Pandey,Apache-2.0,242850,"Detect and stop rogue AI agent behaviour: a runtime guard for Claude Code, MCP clients and custom agents."
+2026-12-21T18:57:57Z,data-pipeline-toolkit,0.0.0.dev0,,,1028,Reserved name. This package intentionally contains no code.
+2026-12-21T19:00:03Z,kognos,0.0.1,Ahmed Muzammil,MIT,10480,"Governed knowledge and context layer for AI agents. Markdown vault in Git, zero-Docker embedded SQLite index, and Kognita-enforced MCP access."
+2026-12-21T19:00:07Z,kontexa,0.0.1,Ahmed Muzammil,MIT,9231,"Open-source governed agent runtime built on Kognita. Every model call through kognita serve, every tool call through Kognita's MCP proxy."
+2026-12-21T19:02:18Z,pypilzoo,0.1,Matthias Mittner,MIT,30094,"Load the specimens and recordings of the Pupil Zoo, a field guide to pupillometry artifacts"
+2026-12-21T19:03:14Z,cf-webui-host,0.1.0,Cogniflow Maintainers,GPL-3.0-only,1526880,Local browser host for the installed CogniFlow WebUI composition
+2026-12-21T19:03:19Z,batonmark,0.1.0,,Apache-2.0,67686,Offline evidence for delegated task handovers
+2026-12-21T19:06:53Z,labd,0.1.0,,MIT,45657,Python SDK for the labd API
+2026-12-21T19:07:27Z,layerforge,0.1.0,Footgod,MIT,5287,A simple cross-platform layered directory builder
+2026-12-21T19:07:32Z,httpchat,0.1.0,DANTELX,MIT,208537,"Conversational CLI HTTP client — construct, validate, and inspect raw HTTP requests as chat bubbles."
+2026-12-21T19:07:45Z,cf-webui-layout-standard,0.1.0,CogniFlow Maintainers,GPL-3.0-only,3414,Default workspace layout for installed CogniFlow WebUI features.
+2026-12-21T19:08:41Z,longwhisper,0.1.0,Leo Antunes,MIT,30440,Transcribe audio of any length with the OpenAI Whisper API
+2026-12-21T19:08:52Z,cf-webui-package-manager,0.1.0,CogniFlow Maintainers,GPL-3.0-only,8279,Manage installed packages and signed Knowledge Hub profiles.
+2026-12-21T19:09:23Z,fastsubsync,0.1.0,Duncan Bentley,MIT,13810606,Subtitle synchronization: a Rust port of ffsubsync
+2026-12-21T19:10:39Z,thebes,1.0.0,Ovidio Peña-Rodríguez,GPL-3.0-or-later,18378347,"T-matrix light scattering by axisymmetric, mirror-symmetric particles: spheroids, nanorods and Chebyshev particles"
+2026-12-21T19:11:32Z,trustlayer-evals,0.4.0,Anup Sahoo,Apache-2.0,46503,"Is your agent safe to release? Checks the logs you already have and gives a clear ship or stop. No dependencies, no network."
+2026-12-21T19:11:36Z,investfacts-mcp,1.0.1,Sumbee AB,MIT,14750,Swedish insider trades and short positions for your AI. stdio MCP client for the hosted InvestFacts server (Finansinspektionen open data).
+2026-12-21T19:11:41Z,alerts-dbx,0.0.0.dev0,,,838,Internal package.
+2026-12-21T19:11:50Z,batchpack,0.1.0,Ruslan,GPL-3.0-only,29521,"CLI tool for batch image conversion, optimization, and metadata inspection"
+2026-12-21T19:12:15Z,mirage-pcap,1.3.0,,MIT,291662,"Labelled enterprise PCAPs, Zeek and Windows logs, and Suricata and Sigma rules that are checked to fire, for blue team training and detection engineering"
+2026-12-21T19:12:43Z,alerts-service,0.0.0.dev0,,,869,Internal package.
+2026-12-21T19:13:39Z,brmatch,0.3.0,Leonardo Pizzoquero,MIT,76800,"Brazilian record matching: validate and normalize CPF, CNPJ (incl. alphanumeric), phones, CEPs, names and addresses; deduplicate people records; generate synthetic test data with known duplicates. Li…"
+2026-12-21T19:13:45Z,api-usage-analytics,0.0.0.dev0,,,903,Internal package.
+2026-12-21T19:13:56Z,kerfplan,0.2.0,Leonardo Pizzoquero,MIT,34418,"Cutting plans for bars, tubes and profiles that waste less: saw kerf, offcuts on the rack, reusable leftovers and a proven optimality bound. Library, CLI and MCP server."
+2026-12-21T19:16:30Z,b4n1-enc,0.2.0,Bani Montoya <banimontoya@gmail.com>,BUSL-1.1,13861,Seal a file with a passphrase and open it anywhere: thin Python wrapper around the b4n1-enc binary.
+2026-12-21T19:17:06Z,acadus-kb,3.0.0,Roham Koohestani,Apache-2.0,2884075,"Turn the papers you read into a maintained, queryable knowledge graph of concepts, claims, and open challenges."
+2026-12-21T19:17:37Z,acadus-exp,3.0.0,Roham Koohestani,Apache-2.0,596927,Run a research project's experiments locally or on remote machines and record every run as provenance.
+2026-12-21T19:18:04Z,meshora,0.9.0,Xudoyberdi Egamberdiyev <xudikk.1@gmail.com>,MIT OR Apache-2.0,7320749,3D modeling engine for AI agents: short scripts to textured GLB models with PBR materials
