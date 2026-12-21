@@ -1,0 +1,54 @@
+created_at,package,version,author,license,size,summary
+2026-12-21T20:22:24Z,punt-biff-wire,1.29.0,Punt Labs,MIT,300788,Wire types and pure rules shared by biffd and its clients.
+2026-12-21T20:23:08Z,punt-biff-client,1.29.0,Punt Labs,MIT,87427,"The client side of biffd: the connection, the host link and the local read cache."
+2026-12-21T20:23:41Z,punt-biff-daemon,1.29.0,Punt Labs,MIT,704625,"biffd: the relays, NATS, sessions, commands and talk state."
+2026-12-21T20:24:43Z,punt-biff-harness,1.29.0,Punt Labs,MIT,77107,"The contract every Biff harness distribution implements: the hook, the installer and the deployments each harness reports through it."
+2026-12-21T20:25:31Z,punt-biff-claude-code,1.29.0,Punt Labs,MIT,152975,"The Claude Code harness: hooks, installer, status line and launch support for Biff."
+2026-12-21T20:27:03Z,punt-biff-cli,1.29.0,Punt Labs,MIT,208964,"The biff command line: commands, enablement, key custody, doctor and the REPL."
+2026-12-21T20:27:56Z,punt-biff-testing,1.29.0,Punt Labs,MIT,10058,"Test helpers for Biff: a recording MCP client, caller stamping and notification tracking."
+2026-12-21T21:21:04Z,wasserstein-over-wasserstein,0.4.0,,MIT,68455,"Wasserstein over Wasserstein for token embeddings, point clouds, and hierarchical flow matching"
+2026-12-21T21:21:38Z,deckbook,0.2.2,brookie <bguzder-williams@berkeley.edu>,BSD-3-Clause,8037637,"Build books, presentations and papers from one folder of markdown."
+2026-12-21T21:21:42Z,tracewipe,1.1.0,RedCrew,Apache-2.0,957239,"Detect and remove metadata, provenance marks and hidden characters from images, documents and text."
+2026-12-21T21:22:29Z,google-creative-cli,0.1.1,Munir Adas,MIT,449510,"Unofficial CLI and MCP server for Google Flow (Veo, Nano Banana), Flow Music (Lyria), AI Studio (Gemini) and Pomelli. One browser login, no API key."
+2026-12-21T21:23:15Z,pseudogate,0.1.0,,Apache-2.0,358679,"Agent data gateway: sits between an AI agent and DuckDB, Postgres or BigQuery over MCP, allows read-only queries only, and returns personal data as stable tokens computed in the database."
+2026-12-21T21:24:28Z,fairm8,2026.12.21.post2,ZomkaDEV <zomka@fard.ing>,GPL-3.0-only,138835,A cross-platform way to decrypt FairPlay-encrypted apps.
+2026-12-21T21:26:05Z,pptx-pro,0.2.0,Usman Saleem,MIT,242138,"Universal .pptx linter, OOXML integrity validator, native editable charts, Markdown-to-PPTX, 8 semantic blueprints, MP4-stub optimizer, CLI & 13 MCP tools."
+2026-12-21T21:27:04Z,potato-api,0.1.1,,MIT,99434,Python client for Potato API (goodpotato.io): one API for cloud sandboxes with region-aware routing and automatic failover.
+2026-12-21T21:28:07Z,chitragupta-importer,0.4.0,Prasad Talasila,MIT,109549,Import reference-manager libraries into the papers/ directory chitragupta reads.
+2026-12-21T21:28:24Z,imageblade-sdk,0.1.0,,MIT,42271,Synchronous and asynchronous Imageblade server clients
+2026-12-21T21:31:26Z,b4n1-regex,0.1.0,Bani Montoya <banimontoya@gmail.com>,BUSL-1.1,9102,A regular-expression engine that cannot hang: thin Python wrapper around the b4n1-regex binary.
+2026-12-21T21:34:15Z,docx-from-md,0.1.1,,MIT,197694,"Convert Markdown to Word (.docx) in pure Python: headings, lists, tables, code, links, images and your own .docx template. No pandoc needed."
+2026-12-21T21:34:16Z,pg-health-check,0.2.0,,MIT,506737,"Health checks for PostgreSQL: connections, idle in transaction, locks, cache hit, dead tuples, unused and duplicate indexes, wraparound, replication and top queries."
+2026-12-21T21:35:40Z,llm-cache-audit,0.1.0,GetAPI Engineering <support@getapi.pro>,MIT,28721,"Zero-dependency CLI to audit Anthropic Prompt Caching, thinking.signature integrity, OpenAI Responses, and optional /v1/generation billing receipts."
+2026-12-21T21:40:24Z,turnstile-sdk,0.1.0,May,,8201,Zero-dependency execution locks and monotonic fencing tokens for AI agents
+2026-12-21T21:42:14Z,elastocard,0.1.0,,Apache-2.0,367770,"Fit hyperelastic and Prony-series models to rubber test data and export checked material cards for Abaqus, Ansys, COMSOL, LS-DYNA, CalculiX and FEBio."
+2026-12-21T21:42:38Z,info5,1.1.0,,,7493,Five offline practice helpers for a computer-science mock test
+2026-12-21T21:42:44Z,rcrd,0.1.0,DA-344,MIT,822436001,"A Discord API wrapper for Python, built in Rust."
+2026-12-21T21:46:16Z,dlgt-rooms,0.2.0,,MIT,24829,"Work with Delegate Rooms from your code: rooms, tasks, notes and the steward."
+2026-12-21T21:46:55Z,quizbridge,0.1.0,,MIT,83330,"Convert, validate and analyze quiz question banks across LMS formats"
+2026-12-21T21:47:58Z,timbrica,1.2.0,Timbrica,MIT,100251,"Official Python client for the Timbrica API: run tools, upload files, wait for results, verify webhooks."
+2026-12-21T21:48:03Z,depfloor,0.1.0,,MIT,62465,Statically check that your Python code works with the oldest dependency versions you claim to support
+2026-12-21T21:50:56Z,pfsense-ssh-mcp,1.0.1,Alexandre Alan <alexandre.basto444@gmail.com>,MIT,67222,Read-only MCP (Model Context Protocol) server for pfSense diagnostics and auditing via SSH — zero extra packages required on the firewall.
+2026-12-21T21:51:06Z,traderspost,0.3.1,,Apache-2.0,1605852,The TradersPost API client for Python.
+2026-12-21T21:51:13Z,clausters-editor,0.11.0,Lucas Samaruga,GPL-3.0-or-later,28733513,A lightweight Python editor with an interactive session.
+2026-12-21T21:51:22Z,flaplog,0.1.0,,MIT,45084,"Find flaky tests in CI history with statistics, not guesswork"
+2026-12-21T21:53:32Z,physiocore-engine,2.4.3,,Apache-2.0,122618,"Engineering simulation of an endocrine, blood, receptor, autonomic and vitals layer for embodied software agents. Not a medical model."
+2026-12-21T21:56:55Z,hark-tasks,0.1.0,,FSL-1.1-MIT,25866872,"A project's plan in its repository, as Markdown files that people and agents read, check, and change"
+2026-12-21T21:59:59Z,harness-continuity,0.3.0,Sam Zoloth,MIT,267252,Harness Continuity Protocol: zero-token session checkpoints and quota pressure across coding harnesses
+2026-12-21T22:00:49Z,rewind-harness,0.1.0,Bearddyy,MIT,348467,Rewind. A typed Python agent harness built around rewinding its own context.
+2026-12-21T22:01:12Z,tenetsq-connector-mavlink,0.1.0,Tenet Square,Apache-2.0,57180,"TrustSpine MAVLink connectors: read-only live capture (UDP, TCP, serial) and tlog / DataFlash import for ArduPilot and PX4, per-vehicle sessions, both directions"
+2026-12-21T22:06:58Z,cybergenic,1.11.1,Cybergenic Research <hello@cybergenic.im>,Apache-2.0,355973,"Open-source Python SDK and CLI for Cybergenic's 3-Axis Translational Fidelity Atlas (17,916 genes), Single-Cell DTP/MRD Plasticity Atlas, and Preclinical Cancer Model QC."
+2026-12-21T22:07:29Z,pynail,0.1.0,Matthias Blum <contact@matthiasblum.fr>,MIT AND BSD-3-Clause,6333964,"Python bindings for nail, a fast profile HMM search tool"
+2026-12-21T22:09:57Z,pyseg-brain,0.5,Mathis Fleury <mathis.fleury@pasteur.fr>,MIT,5976712,"ggseg-style brain plots for Python, with significance outlines that stay on top"
+2026-12-21T22:12:22Z,awere,0.9.0,Cocytus Chen,Apache-2.0,2586360,"A framework for reproducible experiments with AI agents: checkpoints, a sandbox and verifiable exports"
+2026-12-21T22:12:22Z,awere-sdk,0.9.0,Cocytus Chen,Apache-2.0,1030823,"A Python SDK for writing, testing and packing AWERE components"
+2026-12-21T22:12:23Z,awere-verify,0.9.0,Cocytus Chen,Apache-2.0,331446,"An independent verifier of AWERE run and experiment exports, written from the AWERE specification alone"
+2026-12-21T22:14:57Z,sabiana-modbus,0.1.0,Andreas Ehn,Apache-2.0,65003,Read and control Sabiana fan coils fitted with an MB/MB-S board over Modbus.
+2026-12-21T22:15:04Z,rlgym-cuda,0.2.0,RLGym-CUDA Contributors,"MIT License Copyright (c) 2026 RLGym-CUDA Contributors Permission is hereby granted, free of charge…",139648,Zero-copy GPU/CUDA modular RLGym v2 environment built on rocketsim-cuda and PyTorch
+2026-12-21T22:15:21Z,texastui-tetra,0.1.0,,,37203,Live Preview of TexusTUI_Tetris
+2026-12-21T22:16:23Z,pysmappee-ng,0.3.0,goossensk,MIT,39590,"Unofficial maintained fork of pysmappee, the Smappee cloud API and MQTT wrapper"
+2026-12-21T22:16:37Z,owl-transport,0.1.0,,MIT,17044,Simulation utilities replicating work in Tchetchgen and Zhao et al.
+2026-12-21T22:16:56Z,squadron-plugin-sdk,1.0.0,Max Lund,MIT,33420,Python SDK for writing Squadron tool plugins (wire-compatible with the Go squadron-sdk)
+2026-12-21T22:17:28Z,liebherr-modbus,0.1.0,Andreas Ehn,Apache-2.0,71292,Read and control Liebherr refrigerators and freezers with an RS-485 interface over Modbus.
+2026-12-21T22:17:53Z,cutcheck,1.0.0rc4,,,51197,"Test video exports in Python, pytest and CI against frame-accurate synthetic edits."
+2026-12-21T22:17:57Z,financialfilings,1.0.0,FinancialFilings API Support <api@financialfilings.com>,MIT,7673,Python SDK for the FinancialFilings API (metapackage for financial-reports-generated-client).
