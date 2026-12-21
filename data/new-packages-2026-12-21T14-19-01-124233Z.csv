@@ -1,0 +1,60 @@
+created_at,package,version,author,license,size,summary
+2026-12-21T13:19:45Z,docstring-drift,0.1.2,ArvtekEarn,MIT,54090,"Fix Python docstring drift in the functions a pull request changed, as one-click GitHub review suggestions."
+2026-12-21T13:19:51Z,shipvoice-integration-notion,0.1.0,,MIT,16692,"Notion for ShipVoice: the pages and databases a client picks, read and written through Notion's own MCP server"
+2026-12-21T13:19:55Z,shipvoice-integration-calcom,0.1.0,,MIT,10277,"Cal.com for ShipVoice: an agent offers open times and books, moves and cancels the caller's booking in the client's own Cal.com"
+2026-12-21T13:20:01Z,shipvoice-integration-photon,0.1.0,,MIT,17719,"Photon for ShipVoice: agents answer iMessage, SMS, WhatsApp, Telegram and email, and message the caller during a call, from the client's own Photon"
+2026-12-21T13:20:51Z,ci-warden,0.1.0,ci-warden maintainers,MIT,10441,Lightweight CI/CD pipeline helpers
+2026-12-21T13:20:53Z,gsvault-credentials,0.1.0a3,,,6349,Link exact HTTPS origins to current password and OTP references inside the encrypted vault.
+2026-12-21T13:23:37Z,billingguard-audit,0.1.0,Algomix Inc.,MIT,40768,Local read-only Stripe billing drift audits
+2026-12-21T13:23:40Z,geohive,0.3.1,,MIT,29237,"Pure hexagonal spatial grid library for city cells, quadrants, rings, and polygons (JS/Python parity)."
+2026-12-21T13:23:44Z,pydantic-ai-agent-memory-mini,0.1.0,Umesh Tharuka Malaviarachchi,MIT,8522,"Pydantic AI toolset for agent-memory-mini: local-first long-term memory, no server, no API key"
+2026-12-21T13:24:56Z,treefactory,1.0.0,Yangyao Chen <yangyaochen.astro@foxmail.com>,,103107,Construct and extend subhalo merger trees in cosmological simulations
+2026-12-21T13:25:00Z,buildforge-cli,0.1.0,buildforge-cli maintainers,MIT,10580,Lightweight CI/CD pipeline helpers
+2026-12-21T13:25:08Z,deploykite,0.1.0,deploykite maintainers,MIT,10468,Lightweight CI/CD pipeline helpers
+2026-12-21T13:25:12Z,stagecraft-ci,0.1.0,stagecraft-ci maintainers,MIT,10550,Lightweight CI/CD pipeline helpers
+2026-12-21T13:25:50Z,xplico,0.1.0,,,531604,Local pull request maps and checked explainers
+2026-12-21T13:26:57Z,catalog-parity,0.2.0,,MIT,23021,Dependency-free structural and placeholder validation for JSON translation catalogs
+2026-12-21T13:28:16Z,leboncoin-mcp,0.1.0,BPiroga <BPiroga@users.noreply.github.com>,"MIT License Copyright (c) 2026 BPiroga Permission is hereby granted, free of charge, to any person…",5195876,"Serveur MCP pour chercher des annonces Leboncoin depuis Claude, via la bibliotheque lbc."
+2026-12-21T13:28:35Z,mlcourse,0.0.1,,,4073067,ML Course · Интерактивный курс машинного обучения
+2026-12-21T13:29:48Z,smolagents-agent-memory-mini,0.1.0,Umesh Tharuka Malaviarachchi,MIT,8538,"smolagents tools for agent-memory-mini: local-first long-term memory, no server, no API key"
+2026-12-21T13:30:03Z,spendtrace-cli,0.2.2,Noah Lund Syrdal,MIT,76663,"Reads Claude Code, Codex and other AI coding agent logs and reports the spend that bought nothing"
+2026-12-21T13:31:34Z,eikomatrix-qr,0.1.0,"""Ribose Inc."" <open.source@ribose.com>",BSD-2-Clause,388773,"Python bindings for eikomatrix-qr: QR Code (ISO/IEC 18004, ISO/IEC 23941) encoding and decoding, matrix access, SVG and PNG output"
+2026-12-21T13:33:05Z,peseta-core,0.3.1,Fabio Salgado,MIT,183071,"Motores deterministas, contratos Pydantic y redacción PII base para peseta"
+2026-12-21T13:33:44Z,peseta,0.3.1,Fabio Salgado,MIT,225850,"Auditor y optimizador local-first de gastos fijos, suministros y rutas en España"
+2026-12-21T13:35:04Z,collective.pins,1.1.0,T. Kim Nguyen,GPL-2.0-only,57873,"Pin / Unpin on Plone pages, and a Pinned pages box for each person's Dashboard (Plone 6 Classic)."
+2026-12-21T13:36:37Z,neatelo,0.2.0,Rishabh,MIT,29933,Messy sheet in. Neat report out. Clean Excel/CSV data and build a client-ready report with charts in a few lines.
+2026-12-21T13:37:51Z,genius-sagemaker,0.0.1,,,1989,Reserved package name. Not for public use.
+2026-12-21T13:37:57Z,autogen-agent-memory-mini,0.1.0,Umesh Tharuka Malaviarachchi,MIT,9027,"AutoGen memory for agent-memory-mini: local-first long-term memory, no server, no API key"
+2026-12-21T13:38:52Z,pymetrix-r,0.1.0a1,Geoffrey Heenan,BSD-3-Clause,122540,"R scripts into pymetrix: a readable script, a report with a row per line, and the same work as recorded steps (no R needed). Not affiliated with or endorsed by the R Foundation."
+2026-12-21T13:41:30Z,gwio,0.1.0,Meesum Qazalbash,Apache-2.0,120779,Extensible loaders for gravitational-wave injection campaigns and GWTC posterior samples
+2026-12-21T13:42:07Z,pymetrix-text,0.1.0a1,Geoffrey Heenan,BSD-3-Clause,220771,"Text as data for pymetrix: corpora with dates and metadata, document-term matrices, tf-idf and similarity, dictionary tone, readability and jargon, topic models and conceptual complexity, and the mea…"
+2026-12-21T13:43:23Z,aionilan,0.1.0b1,,Apache-2.0,69110,Async client for Nilan CTS 700 controllers over Modbus TCP
+2026-12-21T13:44:51Z,modus-light,2.0.0,Modus Labs AI,Apache-2.0,580001,"Sovereign Agentic OS Runtime (Community Edition) with durable SQLite WAL state, OpenAI-compatible FinOps/ReBAC gateway, reactive DAGs, and OTP supervision."
+2026-12-21T13:45:27Z,localats,1.1.3,Cognical Labs,Apache-2.0,205877,Offline LocalATS v1 SDK and UTF-8 text audit CLI
+2026-12-21T13:46:19Z,peptide-coa-toolkit,1.0.0,FoxDock Limited,MIT,68298,"Reference lookup, net peptide content / molarity calculators and B2B COA incoming-lot checks for peptide and NAD+ raw materials (standard library only)."
+2026-12-21T13:46:20Z,openai-agents-agent-memory-mini,0.1.0,Umesh Tharuka Malaviarachchi,MIT,8302,"OpenAI Agents SDK session backend for agent-memory-mini: local-first conversation history, no server, no API key"
+2026-12-21T13:46:48Z,release-coverage,0.0.1,BARS Group <bars@bars.group>,,79956,Сбор и отчёт покрытия ручного релизного тестирования
+2026-12-21T13:46:49Z,pymetrix-official-stats,0.1.0a1,Geoffrey Heenan,BSD-3-Clause,265343,"Official statistics production for pymetrix: consumer price index compilation (classifications, weight sets and price-updating, elementary aggregates, Lowe and Young aggregation, imputation, linking…"
+2026-12-21T13:50:11Z,ipa3,0.1.0,"Alberto Pettarin, Preston Hager",MIT,68829,Work with International Phonetic Alphabet (IPA) strings in Python
+2026-12-21T13:50:34Z,gsvault-ssh-agent,0.1.0a3,,,12293,
+2026-12-21T13:51:00Z,vllm-hust-qwen35-interns2-ops,0.1.0,,Apache-2.0,2426627,Pluggable Ascend 910B2 operator and graph optimizations for Qwen3.5 (35B-A3B / 9B) and Intern-S2 on vLLM-HUST
+2026-12-21T13:54:11Z,unitree-r1-docs,0.1.1,epereez,MIT,138036,"Unofficial offline search engine for everything about the Unitree R1 humanoid: support docs, SDK code, GitHub READMEs and issues."
+2026-12-21T13:54:34Z,google-adk-agent-memory-mini,0.1.0,Umesh Tharuka Malaviarachchi,MIT,13120,"Google ADK memory and session services for agent-memory-mini: local-first, no server, no API key"
+2026-12-21T13:55:03Z,hellbane,0.1.0a1,"Waseem Qureshi, Nihal Reddy, Abdullah, Rage Sruthi, Mohd Nihal",MIT,2283106,Continuous security log verification for audit readiness.
+2026-12-21T13:55:53Z,gsvault,0.1.0a3,,,8076,
+2026-12-21T13:57:14Z,rawtine,0.1.0,Yuriy Pelekh,Apache-2.0,49538,"Photo ingest, date sorting and culling for photographers. Cross-platform."
+2026-12-21T14:00:22Z,cuecontrast,0.1.1,Mariia Iankelevich,,72094,Matched evaluation of preference cues in language model advice
+2026-12-21T14:05:32Z,jokalala-cli,0.4.0,Jokalala Tecnologias,MIT,32293901,Jokalala static code security analyzer (SAST) CLI
+2026-12-21T14:06:42Z,bam-protocol,0.1.0,Bryan Apellanes,MIT,156194,Python client for Bam services: actor authentication and signed requests.
+2026-12-21T14:09:19Z,aiagentpm,0.1.0,,"MIT License Copyright (c) 2026 aiagent.pm contributors Permission is hereby granted, free of charge…",373529,Local project management dashboard for AI agents across Git repositories
+2026-12-21T14:10:17Z,lightqubit,0.1.0,wallee,Apache-2.0,75812,Metal GPU and NumPy CPU statevector simulator
+2026-12-21T14:11:14Z,llm-route-check,0.1.0,,MIT,12588,Verify OpenAI-compatible LLM routes with a real chat call; a catalog listing never proves a model is callable.
+2026-12-21T14:11:46Z,seerapi-assets,200.0.0b1,,MIT,14832,SeerAPI 共享二进制资源路径契约
+2026-12-21T14:12:49Z,semantic-kernel-agent-memory-mini,0.1.0,Umesh Tharuka Malaviarachchi,MIT,8607,"Semantic Kernel plugin for agent-memory-mini: local-first long-term memory, no server, no API key"
+2026-12-21T14:13:01Z,subshim-provider-kion,0.1.0,Subshim Team <phxrus@users.noreply.github.com>,MIT,43819,"KION Music provider for subshim: search, tracks, albums, artists, stream, cover art"
+2026-12-21T14:13:15Z,stonework,0.0.1,Lokendra Kushwaha,Proprietary,18157,"Bare-metal, zero-copy tabular ML engine and self-healing MLOps runtime."
+2026-12-21T14:13:59Z,signflow,0.1.1,AUTO-MAS Team,AGPL-3.0-or-later,646696,SignFlow 游戏社区核心插件：账号、平台协议与社区数据门面
+2026-12-21T14:16:56Z,rosettabular,0.5.0,iotaish,MIT,261939,"Bidirectional transpiler between Excel/Power BI (M, DAX, TMDL) and Parquet/Polars/Malloy (DuckDB) via a canonical IR"
+2026-12-21T14:17:43Z,gsvault-session,0.1.0a3,,,3623,Execute allowlisted HTTPS status checks and named parameterized database operations.
+2026-12-21T14:18:47Z,otakrawl,0.1.1,otakrawl contributors,MIT,291446,"Async web-crawling framework for anime and manga sites, with adaptive selectors, LLM-ready Markdown and Claude-powered extraction."
+2026-12-21T14:18:48Z,mpltablekit,0.3.0,Simon Niederberger <s.niederberger@hotmail.com>,MIT,631521,"Tables for matplotlib, styled the way you select in pandas"
