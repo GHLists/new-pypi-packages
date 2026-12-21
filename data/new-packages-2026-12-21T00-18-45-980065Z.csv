@@ -1,0 +1,30 @@
+created_at,package,version,author,license,size,summary
+2026-12-20T23:29:36Z,quebecgisoo,0.1.0,Alireza Adli,Apache-2.0,105136,Automated geospatial preprocessing and building-level dataset generation for Québec.
+2026-12-20T23:33:53Z,harvestkit,0.1.1a1,JarbasAi <jarbasai@mailfence.com>,Apache-2.0,42879,Resumable bulk-dataset harvesting engine (checkpoint/dedup/paginate/throttle) for LeMetadatarr source clients.
+2026-12-20T23:35:25Z,islam-space-orchestrator,0.2.0,,,1024193,"Local workspace for code analysis, verified repair, and agent runs"
+2026-12-20T23:37:56Z,lping-xnft,1.0.0,,GPL-3.0-or-later,8697,"1:1 Coral xNFT (xnft5aaTo…) manifest validator, base58 tools, and Swig TransactionV1 (0x81) bridge spec."
+2026-12-20T23:39:07Z,termcanvas,0.1.0,Julian Grimm,MIT,32031,Build terminal games with beginner Python.
+2026-12-20T23:39:44Z,timbro-sdk,0.1.0,Timbro contributors,Apache-2.0,220761,"Unified Python SDK for Timbro: payments, refunds, subscriptions, invoices, events, and signed webhooks"
+2026-12-20T23:41:26Z,physanalysis,0.12.2,Giuseppe Mandaglio,MIT,238184,"Physics analysis toolkit — histograms, fit, random generation, kinematics"
+2026-12-20T23:42:34Z,vector-db-py,0.1.4,,Apache-2.0,288090786,Python bindings for the embedded Vector DB C SDK
+2026-12-20T23:43:28Z,sourcefish,2.0.0,"""Paweł Z. Stiasny"" <pavel@source.fish>",,57170,Client for SourceFish
+2026-12-20T23:47:13Z,physcanvas,0.6.1,Giuseppe Mandaglio,MIT,101492,ROOT-inspired physics plotting on top of Matplotlib
+2026-12-20T23:50:19Z,spa-parse,0.1.0,BaritoneDev,MIT,238749,"Read Thermo OMNIC .SPA FTIR spectra, with all their metadata, and convert them to HDF5"
+2026-12-20T23:51:28Z,pustaka,0.2.0,,MIT,77225,"A Markdown knowledge base that AI agents build, keep current and read, while your documents stay where they are."
+2026-12-20T23:54:33Z,daquisu-bbmarker-fixture-1220,0.1.0,Daquisu Security Research,,10187,Harmless security research marker for dependency resolution tests
+2026-12-20T23:57:54Z,oakhq,0.17.2,,Apache-2.0,2568790,"Oak: onboarding and a mentor for every coding agent. Mines your repo's conventions, teaches them to Claude, Codex, Gemini, Cursor and others, and checks every edit."
+2026-12-20T23:59:50Z,manimcanvas,0.0.1,ManimStudio Contributors,MIT,7352509,Animation engine for explanatory math videos with a shared WebGPU renderer
+2026-12-21T00:01:30Z,dlt-source-optoscale,0.1.0,Havbruksdataforeningen,Apache-2.0,57152,"dlt source package for the Optoscale External API v3: camera-based biomass, lice, health and behaviour of farmed fish"
+2026-12-21T00:05:23Z,openhands-oh,0.1.0,Chris Bagwell <chris@cnpbagwell.com>,MIT,183945,A gh-style CLI for OpenHands Cloud and Agent Canvas
+2026-12-21T00:06:40Z,kokkoro,1.0.0,Juha Jeronen <juha.jeronen@jamk.fi>,Apache-2.0,7371308,"Kokoro TTS speaking Finnish, as well as English and German: the inference stack, the training stack and the training recipe."
+2026-12-21T00:06:40Z,ocr-arab-thurats,0.2.1,ahmadbs <kontak@syajarah.com>,MIT,1608928,"OCR for classical Arabic books: scanned PDFs and photos to RTL Word, Markdown, JSON and fixed-layout EPUB, with deterministic checkers for proofreading."
+2026-12-21T00:07:21Z,starlette-fastmin,0.1.0,Hamid FzM <hamidfzm@gmail.com>,MIT,14842,"Minify the HTML responses of FastAPI, Starlette and other ASGI apps with fastmin"
+2026-12-21T00:07:27Z,misp-output,0.3.0,IFIN,AGPL-3.0-or-later,12424,Standalone MISP feed and firewall blocklist generator
+2026-12-21T00:07:28Z,django-fastmin,0.1.0,Hamid FzM <hamidfzm@gmail.com>,MIT,12343,Minify Django's HTML responses with fastmin
+2026-12-21T00:07:31Z,nle-kernels-vs,0.1.1,nle-kernels,MIT,136753,"vskernels (vs-jetpack) compatible kernel classes for 167 NLE/encoder kernels and 198 variants, with scale and descale support."
+2026-12-21T00:08:30Z,read-any,0.1.0,Open Data Benchmarks <tools@bestdataapi.com>,MIT,16034,"100% free, zero-key URL-to-Markdown/JSON extractor for AI agents (YouTube captions, Reddit, Hacker News, GitHub, ArXiv, RSS & any webpage) saving 70-95% tokens."
+2026-12-21T00:09:10Z,skillseco,0.2.0,,MIT,136434,AI skills ecosystem management — every skill has its own niche
+2026-12-21T00:10:04Z,mcpslim-proxy,0.1.1,Open Data Benchmarks <tools@bestdataapi.com>,MIT,11571,"100% free, zero-key transparent MCP proxy wrapper that cuts Claude Code / Cursor MCP token usage by 70-85% via automatic schema compression and JSON payload slimming."
+2026-12-21T00:11:48Z,dropcheck,0.5.0,Gergo Szenegeto,MIT,350626,"Truth-tested acoustic forensics, blind A/B listening studio, and release QC for electronic music producers."
+2026-12-21T00:14:37Z,logforge-out,0.2.0,,Apache-2.0,27368,Tagged lazy structured diagnostics for LogForge
+2026-12-21T00:16:58Z,bmuml,1.1.0,,,343572,Offline UML diagrams and USDP model navigation for BMForge applications
