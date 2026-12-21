@@ -1,0 +1,35 @@
+created_at,package,version,author,license,size,summary
+2026-12-21T02:24:01Z,unitedstats-mcp,0.0.1.dev0,,,3312,UnitedStats is under development; no MCP server is included yet.
+2026-12-21T02:25:34Z,event-spec,0.6.0,Dejan Radmanovic,Apache-2.0,34154,"Python runtime for event-spec: Client, Provider and Hook protocols, context merging, queue, sampling and validation hooks"
+2026-12-21T02:27:21Z,pxr-usd-profiles,26.11,,,11571934,Profile and capability schemas used in OpenUSD
+2026-12-21T02:28:27Z,pxr-usd-profiles-dev,26.11,,,12553554,C++ headers and CMake config for developing with pxr-usd-profiles
+2026-12-21T02:28:59Z,pykit-6107,2027.0.0a8,Chip Boling,BSD-3-Clause,223705,"A logging, telemetry, and replay framework for FRC robots running python"
+2026-12-21T02:31:34Z,ltseq,0.1.0,"""Lychee Technology Inc."" <info@ltbase.dev>",MIT,87285163,"Ordered sequence algebra for Python: window functions, sequential grouping and ordered search over Arrow tables."
+2026-12-21T02:33:02Z,npsn-match,0.2.0,Daffa Muhammad Zidan,MIT,70599,Normalize and match Indonesian school names (SMAN / SMA N / SMA Negeri) to NPSN
+2026-12-21T02:36:28Z,protoforge-sim,1.19.2,suoten <suoten@163.com>,MIT,15574161,IoT Protocol Simulation & Testing Platform - Postman for IoT
+2026-12-21T02:39:44Z,browsitter,0.0.1,Víctor Saldaña,Apache-2.0,2097,A babysitter for your browser. Name reserved: the project is in its design stage.
+2026-12-21T02:44:52Z,typehack,1.0,,Proprietary,15985,"Terminal client for discovering, entering and hosting online hackathons"
+2026-12-21T02:47:27Z,afd-mcp,0.1.0,QzAgent Team <support@qzagent.com>,MIT,29239,"MCP server for AFD (Intelligent Ticket Routing) - receives, classifies, and routes support tickets automatically"
+2026-12-21T02:49:52Z,cutout-qa,0.1.0,,MIT,30146,"Lightweight Python CLI to audit Amazon #FFFFFF product images, transparent PNG alpha channels, and 300 DPI passport/ID photo backgrounds."
+2026-12-21T02:52:15Z,taopreflight,1.6.0,,MIT,53262,"Evidence-linked launch-readiness audit for Bittensor subnet repos. No keys, no network."
+2026-12-21T02:54:00Z,waveweaver-mcp,1.0.0,WaveWeaver Creator Engineering <arone.lijun@gmail.com>,MIT,21819,"Zero-dependency Model Context Protocol (MCP) server & CLI skill for AI video/audio creators: free offline 7-channel & .SRT CPS preflight, exact-second 24kHz .wav voiceovers, and 29-language time-lock…"
+2026-12-21T02:56:08Z,embodied-ai-radar-mcp,1.0.0,hu-zlatan,MIT,116396,"Zero-dependency stdio MCP server & CLI for Embodied AI Radar (2,000+ curated robotics/VLA papers & daily arXiv cs.RO feed)"
+2026-12-21T02:56:11Z,dbos-healthcheck,0.1.0,Michael Bianco,MIT,20193,Lightweight HTTP healthcheck server for standalone DBOS background workers
+2026-12-21T02:56:14Z,tricentis-automation-pack-fiori,0.3.8,Tricentis,Apache-2.0,1159322,"SAP Fiori, SAPUI5, and SAP GUI for HTML (WebGUI) technology pack for the Tricentis Automation SDK."
+2026-12-21T02:57:09Z,tricentis-automation-pack-workday,0.1.8,Tricentis,Apache-2.0,490483,Workday selective-overlay technology pack for the Tricentis Automation SDK.
+2026-12-21T02:57:40Z,ghost-claims,0.1.0,Ghost Signal (ghost.claims),MIT,18391,"Tiny, typed client for the public Ghost Signal EMF + entropy API — true randomness harvested from a living electromagnetic field."
+2026-12-21T02:58:09Z,tricentis-automation-pack-successfactors,0.1.8,Tricentis,Apache-2.0,429381,SAP SuccessFactors technology pack for the Tricentis Automation SDK.
+2026-12-21T02:58:59Z,tricentis-automation-pack-salesforce,0.1.8,Tricentis,Apache-2.0,855071,Salesforce Lightning Experience technology pack for the Tricentis Automation SDK.
+2026-12-21T03:00:49Z,acestep-mlx-trainer,0.1.0,,MIT,38648,Train ACE-Step 1.5 LoRA and LoKr adapters with MLX on Apple Silicon
+2026-12-21T03:02:34Z,game-assets,0.9.1,,MIT,5127359,"MCP server: find free game assets (CC0, and CC-BY with the credits written for you) that fit a project's style, place them, and track license, source and placeholders"
+2026-12-21T03:04:06Z,acps-algo-flow,1.0.0,ACPs AlgoFlow Labs <team@acps-algo-flow.dev>,MIT,46200,面向中小学信息科技算法教学、编程竞赛逻辑梳理及软件工程入门，多智能体协作实现自然语言需求解析—算法步骤拆解—标准流程图生成，帮助学习者将抽象思维具象化，非水项目。
+2026-12-21T03:04:44Z,acps-algo-viz,1.0.0,ACPs AlgoViz Labs <team@acps-algo-viz.dev>,MIT,41931,服务于中学信息科技算法教学、大学数据结构入门及编程面试复习，多智能体协作完成数据序列状态追踪—排序/查找步骤推演—时间空间复杂度分析，让抽象算法过程可视化、可理解，非水项目。
+2026-12-21T03:04:54Z,warmctx,0.1.1,Richard Nevins <199857673+rjnevins@users.noreply.github.com>,MIT,96314,Multi-session context caching for local LLM inference: a session-aware KV cache supervisor for llama-server.
+2026-12-21T03:11:03Z,tam-knowledge,0.1.0,,,98051,TAM 本地知识仓库：抓取多源证据，按 uid / 实例 ID 检索并输出解决方案
+2026-12-21T03:11:11Z,marketsince,0.1.0,"""MarketSince (San Pratobornum LLC)"" <help@marketsince.com>",MIT,26004,"Zero-dependency Python client for the MarketSince MCP API (US economic history, SEC filings, historical NYSE stocks, CFPB credit cards) and CC BY 4.0 open research datasets."
+2026-12-21T03:11:33Z,headroom-control-plane-client,0.4.6,,,143494,Headroom proxy extension and onboarding CLI for the control plane.
+2026-12-21T03:11:33Z,nkuase_hello_package,0.1.0,,,2182,A small hello package for a PyPI publishing lesson.
+2026-12-21T03:11:35Z,headroom-enterprise-cli,0.1.0,,,2142,Headroom Enterprise CLI bootstrap package.
+2026-12-21T03:11:56Z,argos-zh-en-model,0.1.2,,,148934645,Bundles the Argos Translate Chinese to English (zh -> en) language model so it can be installed through pip with no external network access.
+2026-12-21T03:16:09Z,polms,0.3.0,Mohammad Hafidz Rafi' Rabbani,MIT,63517,CLI and MCP server for LMS State Polytechnic of Malang (Polinema)
+2026-12-21T03:16:48Z,python-lib-tmobile-poptoken-builder,0.0.1,tmopy28e5,,1734,Marker package for the T-Mobile TAAP PoP token builder name (harmless; callback marks an install).

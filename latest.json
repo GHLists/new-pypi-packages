@@ -1,20 +1,20 @@
 {
   "list": {
-    "count": 25,
-    "from": "2026-12-21T01:18:48.51786Z",
-    "path": "data/new-packages-2026-12-21T02-21-12-755704Z.csv",
-    "to": "2026-12-21T02:21:12.755704Z"
+    "count": 34,
+    "from": "2026-12-21T02:21:12.755704Z",
+    "path": "data/new-packages-2026-12-21T03-18-49-278724Z.csv",
+    "to": "2026-12-21T03:18:49.278724Z"
   },
   "pending": [
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-21T01:52:23Z",
       "package": "nx-wapi",
       "since": "2026-12-21T01:18:48.51786Z",
       "version": "0.0.1"
     }
   ],
-  "serial": 45445429,
+  "serial": 45447390,
   "source_truncated": false,
-  "window": "2026-12-21T02:21:12.755704Z"
+  "window": "2026-12-21T03:18:49.278724Z"
 }
