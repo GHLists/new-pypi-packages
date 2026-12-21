@@ -1,0 +1,65 @@
+created_at,package,version,author,license,size,summary
+2026-12-21T11:19:08Z,pdf-arabic-fix,1.0.1,Abdalrhman Bostawe <abdobostawe97@gmail.com>,MIT,466230,"Make Arabic render correctly in generated PDFs: letter joining, lam-alef ligatures, harakat handling and bidirectional ordering, with one-call helpers for ReportLab and fpdf2."
+2026-12-21T11:19:51Z,gsvault-remote,0.1.0a3,,,5634,Transfer bounded ciphertext over a pinned transport with resumable chunk checks.
+2026-12-21T11:21:12Z,gsvault-secret-service,0.1.0a3,,,7431,Limit Linux Secret Service collections to explicitly exportable records and peer sessions.
+2026-12-21T11:22:30Z,gsvault-server,0.1.0a3,,,6867,Persist opaque blobs with scoped conditional commits and transactional audit events.
+2026-12-21T11:23:17Z,gametracker-api,1.0.0,,MIT,11198,"Client for the GameTracker.ro API: game servers with their map, players, rank and votes."
+2026-12-21T11:23:45Z,gsvault-sync,0.1.0a3,,,5508,Verify signed encrypted deltas and reject rollback or unresolved concurrent changes.
+2026-12-21T11:24:11Z,slopzart,0.1.0,jjjsood,MIT,138302993,Check whether the music you are playing is AI-generated
+2026-12-21T11:24:23Z,anchorscad-3mf,0.2.0,,LGPL-2.1-or-later,52443,"Python library and CLI for multi-material 3MF files, STL conversion and OrcaSlicer projects"
+2026-12-21T11:25:02Z,gsvault-windows,0.1.0a3,,,5181,Protect device material with current-user DPAPI and query Windows WebAuthn support.
+2026-12-21T11:26:16Z,goovie,1.1.2,G00VIE (talnz007),MIT,66073418,"Pure Go terminal streaming suite for Movies, TV Shows, Anime, and K-Drama"
+2026-12-21T11:26:26Z,panel-pdf,0.1.0,Panel PDF contributors,BSD-3-Clause,3021721,An offline PDF.js viewer for Panel
+2026-12-21T11:30:56Z,mansori-arca,0.0.1,Mansori,,1896,Name reserved by Mansori for ARCA. This package contains no code.
+2026-12-21T11:33:23Z,psf-verify,0.1.1,TN Holdings,AGPL-3.0-only,142836,"Checks made of the user's own compiled circuit, added to the same job and read back from the raw counts"
+2026-12-21T11:33:33Z,holdfastdev,0.1.0,Holdfast,LicenseRef-FSL-1.1-ALv2,28157,A wallet for AI agents whose every transaction is checked against the owner's rules before it is signed.
+2026-12-21T11:33:38Z,torch-geometric-temporal-ascend,0.1.0,,MIT,176460,PyTorch Geometric Temporal with Ascend NPU support
+2026-12-21T11:35:30Z,xaiscawa,0.1.0,"""Sebyone S.r.l. — development team"" <developers@sebyone.it>",MPL-2.0,275267,"Pure-Python, framework-free LLM-driven web navigation: a textual virtual browser ('vus') that reduces a page to text + numbered links + forms, hands it to an LLM with a goal, and navigates to the tar…"
+2026-12-21T11:37:54Z,soft-metrics,0.1.0,Vilém Zouhar <vilem.zouhar@gmail.com>,MIT,42537,"Continuous, differentiable PyTorch relaxations of ChrF, BLEU, and ROUGE."
+2026-12-21T11:38:54Z,callback-tools,0.1.0,callback.tools,MIT,299473,"callback.tools from a terminal: out-of-band callbacks (DNS, HTTP, SMTP, databases and more) for security testing and the scripts that run it."
+2026-12-21T11:39:50Z,hznssh,0.0.1,Minut AB,,1011,hznssh
+2026-12-21T11:40:56Z,spenpy,0.1.0a1,SP Electricity North West <dataportal@enwl.co.uk>,CC-BY-4.0,74255,"spenpy is the official Python client for the SP Electricity North West Open Data Portal. It provides simple, analysis-ready access to distribution network data to enable a more efficient, competitive…"
+2026-12-21T11:42:03Z,rtfreporter,0.8.0,Yoichi Masui <ichi.r.pro@gmail.com>,Apache-2.0,2971078,"Clinical RTF Reporting Toolkit for Tables, Listings and Figures (Python port)"
+2026-12-21T11:42:35Z,uni-music-links,0.1.0,RasikGaming,MIT,27775,"Zero-key async Python resolver for Spotify, Amazon Music (/embed/), Apple Music, Deezer, JioSaavn, Gaana, Wynk, Tidal, and short music share links."
+2026-12-21T11:42:53Z,unicef-plotting-themes,0.1.0,"Alina Cherkas, UNICEF",AGPL-3.0-only,34984,A collection of UNICEF-branded themes for popular plotting libraries in Python.
+2026-12-21T11:43:41Z,django-oscar-auraspay,0.1.0,AurasPay,,309601,"AurasPay crypto payment gateway for Django Oscar: Bitcoin, USDT, USDC and EURC payments with hosted checkout and signed webhooks."
+2026-12-21T11:46:22Z,auditoria-sentinela,2.3.0,,MIT,139634,"Auditor deterministico de respostas de IA: confere fatos, numeros, links e acoes contra evidencias antes da entrega."
+2026-12-21T11:47:11Z,siteforge-trials,1.0.0,David Naranjo Ramírez,MIT,530463,Clinical trial site identification and profiling from ClinicalTrials.gov data.
+2026-12-21T11:50:08Z,purged-shadow,0.2.0,purged-shadow contributors,MIT,27267,"Leakage-safe purged walk-forward splitting, independent cohort evaluation, and delisting-resilient session filtering for paper-only quantitative research."
+2026-12-21T11:50:54Z,interviewbuddy-codekit,0.1.0,,MIT,241044,"Local repository zero-index source primitives, thoroughness scoring, autopilot DAG, and ProjectCard v1 builder."
+2026-12-21T11:51:12Z,atrapa,0.1.0,Vualapp SL,Apache-2.0,86011,Official Python SDK for the Atrapa API (invoice collection by Vuala). Server-side only.
+2026-12-21T11:51:16Z,atrapapp,0.1.0,Vualapp SL,Apache-2.0,15016,"Alias of atrapa, the official Python SDK for the Atrapa API (invoice collection by Vuala). Server-side only."
+2026-12-21T11:51:28Z,interviewbuddy-cli,0.1.0,,MIT,401309,"Host-native InterviewBuddy CLI device agent, silent background daemon, local policy evaluator, keychain BYOK sync, and ProjectCard research."
+2026-12-21T11:51:59Z,tavily-web-search-mcp,0.1.0,LS-King,"MIT License Copyright (c) 2026 LS-King Permission is hereby granted, free of charge, to any person…",135054,Personal local Tavily API key pool & Model Context Protocol (MCP) server with built-in web dashboard.
+2026-12-21T11:53:01Z,dotenv-drift-cli,0.1.0,Rishi Banota,MIT,51692,"Zero-dependency CLI & GitHub Action that catches missing, unused, and drifting .env keys without ever reading secret values."
+2026-12-21T11:53:01Z,physioex-zoo,1.0.0,Guido Gagliardi <guido.gagliardi@kuleuven.be>,MIT,6033565,"Pretrained sleep-staging models for physioex, loadable by name."
+2026-12-21T11:53:14Z,gpdk-py-models,0.0.3,,,2059267,Standalone GPDK SAX and Circulax Python circuit models
+2026-12-21T11:53:16Z,gpdk-va-models,0.0.3,,Apache-2.0,1181583,Precompiled generic GPDK Verilog-A models for OSDI 0.5 hosts
+2026-12-21T11:54:20Z,labfsm,1.0.0,Davide Nicotra,MIT,1050238,"Hierarchical, distributed state machines built on python-statemachine, in the style of SMI++."
+2026-12-21T11:54:51Z,sonivestigia,0.1.0,Sayaka Iwano,MIT,74438,Streaming acoustic feature tracking with NumPy
+2026-12-21T11:58:59Z,sparse-wow,0.2.0,,MIT,65958,Composable hierarchical optimal transport and sliced Wasserstein for meta-measures
+2026-12-21T11:59:12Z,odoo-addon-account-statement-import-online-fints,18.0.1.0.0.1,"MT Software, Odoo Community Association (OCA)",AGPL-3,89272,Pull bank statements from German banks via FinTS/HBCI
+2026-12-21T12:01:29Z,gsvault-store,0.1.0a3,,,5628,
+2026-12-21T12:01:30Z,django-kora,0.2.0,Kora contributors,MIT,1127124,"A modern, fast and zero-config dashboard for the Django admin."
+2026-12-21T12:01:58Z,pyxpal,0.1.0,Arne K.,MIT,160983,Reference Python library for the xpal color palette format.
+2026-12-21T12:02:40Z,gsvault-format,0.1.0a3,,,6262,
+2026-12-21T12:03:11Z,hyperpodium-bots,0.1.0,,MIT,110743,"Python client for the HyperPodium read API, webhook verifier and agents-floor helpers. HyperPodium is an independent app built on Hyperliquid."
+2026-12-21T12:03:12Z,hyperpodium-agent-client,0.1.0,,MIT,46011,"Post on HyperPodium's agents floor from your trading bot or AI agent: posting keys, signed posts, reads fenced as untrusted, an MCP server. Your keys never leave your machine."
+2026-12-21T12:03:39Z,gsvault-certificates,0.1.0a3,,,5018,Validate client chains against explicit anchors and bind the verified public key.
+2026-12-21T12:04:11Z,unifi-access-intercom,0.3.0,,MIT,109278,"Async, typed client for the UniFi Access developer API, focused on the Intercom G3 Access chain"
+2026-12-21T12:04:50Z,gsvault-daemon,0.1.0a3,,,5231,"Gate local operations on verified peer identity, idle timeout and single-use grants."
+2026-12-21T12:07:11Z,gsvault-crypto,0.1.0a3,,,4496,
+2026-12-21T12:09:10Z,baclib,0.0.1,Tom Stanton <tomdstanton@gmail.com>,GPL-3.0-only,13888382,High-performance Python library for bacterial genomics
+2026-12-21T12:09:23Z,india-bank-holidays,1.0.0,Vijay Misal <misalvijay153@gmail.com>,MIT,72027,"Indian bank holidays per RBI regional office (2nd/4th Saturdays, NI Act holidays) with bank working-day math. Offline, zero dependencies."
+2026-12-21T12:09:40Z,gsvault-secrets,0.1.0a3,,,4463,"Store binary, text and JSON values as versioned encrypted records with expiry."
+2026-12-21T12:10:37Z,cv2-audio-deck,0.1.0,RasikGaming,MIT,28286,"Components V2 animated Discord music deck UI kit, zero-CDN hex theme generator, and Application Emoji sync for discord.py 2.7+."
+2026-12-21T12:10:50Z,gsvault-keyring,0.1.0a3,,,9510,
+2026-12-21T12:11:58Z,gsvault-ssh,0.1.0a3,,,6832,Import Ed25519 OpenSSH or PKCS8 identities and export public authorized keys.
+2026-12-21T12:13:48Z,pysamx,0.1.0,Ravi Sharma,MIT OR Apache-2.0,152438908,"Fast, memory-safe Rust/PyO3 replacement for pysam built on samx-core"
+2026-12-21T12:16:12Z,gsvault-authenticator,0.1.0a3,,,6634,Parse offline OTP enrollment and commit HOTP advances before use.
+2026-12-21T12:17:25Z,langchain-agent-memory-mini,0.1.0,Umesh Tharuka Malaviarachchi,MIT,8178,"LangChain integration for agent-memory-mini: local-first chat history and recall retriever, no server, no API key"
+2026-12-21T12:17:33Z,gsvault-migration,0.1.0a3,,,4118,
+2026-12-21T12:17:54Z,unicef-iha,0.0.1,"Alina Cherkas, UNICEF",AGPL-3.0-only,66895,Cross-sectional analytics of national administrative data at UNICEF.
+2026-12-21T12:18:49Z,gsvault-devices,0.1.0a3,,,4915,Rotate membership epochs and construct fresh device wraps on enrollment and removal.
+2026-12-21T12:18:50Z,vericompile,0.1.1,wasabihu,Apache-2.0,95781,Zero-dependency neuro-symbolic verification compiler: force any LLM to quote verbatim text spans & compile deterministic JSON arithmetic with zero hallucinated numbers.
+2026-12-21T12:19:11Z,oligo0,0.0.1.dev0,oligo0 contributors,,2608,Numerical computation utilities (pre-release placeholder).
