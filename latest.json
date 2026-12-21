@@ -1,20 +1,27 @@
 {
   "list": {
-    "count": 76,
-    "from": "2026-12-21T14:19:01.124233Z",
-    "path": "data/new-packages-2026-12-21T15-21-07-253583Z.csv",
-    "to": "2026-12-21T15:21:07.253583Z"
+    "count": 55,
+    "from": "2026-12-21T15:21:07.253583Z",
+    "path": "data/new-packages-2026-12-21T16-21-31-129827Z.csv",
+    "to": "2026-12-21T16:21:31.129827Z"
   },
   "pending": [
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-21T13:00:21Z",
       "package": "comfyui-workflow-templates-media-assets-04",
       "since": "2026-12-21T12:19:13.868582Z",
       "version": null
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-21T15:37:08Z",
+      "package": "just-runit",
+      "since": "2026-12-21T15:21:07.253583Z",
+      "version": null
     }
   ],
-  "serial": 45474638,
+  "serial": 45477218,
   "source_truncated": false,
-  "window": "2026-12-21T15:21:07.253583Z"
+  "window": "2026-12-21T16:21:31.129827Z"
 }

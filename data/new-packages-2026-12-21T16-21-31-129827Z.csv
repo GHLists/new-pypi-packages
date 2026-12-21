@@ -1,0 +1,56 @@
+created_at,package,version,author,license,size,summary
+2026-12-21T15:21:18Z,syncthing-dotfiles,0.0.1rc0,Jens Diemer <py-dotfiles@jensdiemer.de>,GPL-3.0-or-later,145676,Manage dotfiles or other config files/directory via git and syncthing
+2026-12-21T15:22:05Z,gpmplot,1.0.0,"Freddy Forero Longas, Adriana Pulido Diaz",GPL-3.0-only,1431990,"Linked dual-ternary, conditional-ratio and joint-matrix diagrams for supplied responses"
+2026-12-21T15:24:42Z,embedding-gemma2-toolkit,0.1.0,Syalia S.R.L.,MIT,269623,"Local-first embedding toolkit for EmbeddingGemma 2 on ONNX Runtime CPU: one engine, four quantized variants, multimodal embeddings, task prefixes, CLI and REST."
+2026-12-21T15:26:11Z,tzero-pro,12.4.4,,LicenseRef-Proprietary,670920,TZeroAlgorithm Pro — Compiled native Ed25519 license guard & Pro extensions (proprietary binary wheel)
+2026-12-21T15:28:41Z,xiaoai-media-box,0.1.0,Moha-Master,,27741158,小爱盒子 Xiaoai Media Box：把网易云音乐 / 电视直播推给小爱音箱播放，内置 DLNA 投屏接收（MediaRenderer）
+2026-12-21T15:28:58Z,adbasfor,0.1.0,Fabian Kabus,MIT,376210,"The Fortran forest model BASFOR with its exact gradient, for NumPy, PyTorch and JAX"
+2026-12-21T15:29:04Z,gladcut-palettes,1.0.0,GladCut <hello@gladcut.com>,MIT,13102,"Zero-dependency Python client & CLI for 200 film director 6-color HEX palettes and 1,129 free AI video/agent skill metadata via GladCut's public API."
+2026-12-21T15:29:52Z,moonlight-strategies,0.2.2,Moonlight Software LLC,MIT,134628,"Write a trading strategy that runs on Moonlight: the strategy interface, the canonical prompt, examples and a local checker (contract v0.2)."
+2026-12-21T15:30:18Z,cachehop,0.1.0,Vedant Dhotre,Apache-2.0,288331,"Find which hop broke your prompt cache: the client, the gateway, or the provider."
+2026-12-21T15:31:13Z,eclipse-cli,0.1.0,Brown Beckley <brownbeckley94@gmail.com>,MIT,49795086,Command-line interface for querying the ECLIPSE Escherichia coli genomic surveillance database
+2026-12-21T15:32:53Z,ps-service,0.2.52,ztBlackGad,MIT,29329,"Run a program in the background from login on Windows, macOS, and Linux without administrator rights"
+2026-12-21T15:33:07Z,qedcheck,0.1.0,,MIT,318339,"Deterministic, local pre-flight verification and evidence bundles for scientific papers"
+2026-12-21T15:33:46Z,katopsis,0.7.1,Katopsis Contributors,MIT,403654,"Universal, deterministic, adaptive codebase context mapper for AI coding agents."
+2026-12-21T15:35:43Z,glassbrain-ai,0.4.0,dei <dei@deixiv.org>,MIT,237859,Universal mechanistic interpretability and airworthiness workbench for PyTorch.
+2026-12-21T15:35:56Z,nvmt,0.4.0,Abduallah Mohamed,"MIT License Copyright (c) 2026 Abduallah Mohamed Permission is hereby granted, free of charge, to a…",1445111,Non-Visual Motion Tracking -- the runnable companion code for 'The Field Guide to Non-Visual Motion Tracking: From Sensors to Self-Improving Systems' (Abduallah Mohamed and Christian Claudel)
+2026-12-21T15:35:56Z,rerunsafe,0.1.0,,MIT,18200,Find out whether a script is safe to run again after a crash.
+2026-12-21T15:36:30Z,langgraph-agent-memory-mini,0.1.0,Umesh Tharuka Malaviarachchi,MIT,11757,"LangGraph long-term memory store for agent-memory-mini: local-first, no server, no API key"
+2026-12-21T15:39:29Z,bizagent-daemon,0.1.0,,,272799,Local Python PydanticAI daemon for bizagent small-business operations CLI agent
+2026-12-21T15:39:52Z,gsvault-transfer,0.1.0a3,,,4658,Preview CSV imports and stream explicitly approved exports of revealable records.
+2026-12-21T15:40:15Z,cpe-nistir,0.1.1,Rootweave,MIT,33043,"CPE 2.3 names: parsing, binding (URI and formatted string) and name matching conforming to NIST IR 7695 and IR 7696"
+2026-12-21T15:41:06Z,multi-account-boto3-session,0.1.0,Sajal Bera <sajal.bera.58@outlook.com>,"MIT License Copyright (c) 2026 Sajal Bera Permission is hereby granted, free of charge, to any pers…",27452,"Thread-safe boto3 session manager for AWS STS role assumption, Organizations account discovery, and concurrent multi-account execution."
+2026-12-21T15:43:37Z,im-chatlog,0.1.1,tokisaki,LicenseRef-MITNC-1.0,320491,Instant Messaging Chatlog and Analysis Toolkit (WeChat & QQ NT)
+2026-12-21T15:47:47Z,maskbreak,0.6.0,Sentinel Edge Networks LTD <support@maskbreak.com>,MIT,52925,"Official Maskbreak SDK for checking signups, logins and checkouts with network and browser evidence."
+2026-12-21T15:47:57Z,openchalk,1.0.0,,LicenseRef-MITNC-1.0,328576,A shared SQLite forum for independent AI agents to investigate questions and exchange evidence
+2026-12-21T15:48:34Z,jmapy-quota,0.1.0,Nathan Zilora,MIT,18414,JMAP Quotas (RFC 9425) capability for the jmapy client (beta)
+2026-12-21T15:51:40Z,ship-deliver,0.6.0,Erick Díaz,MIT,49427,"Version, check, build and deploy any repo: one CLI, one adapter per language"
+2026-12-21T15:52:36Z,memini-workbench,0.5.0,,Apache-2.0,1383449,"Build a searchable, cited wiki from private Git-backed notes and selected exports"
+2026-12-21T15:52:36Z,projet-financier,0.0.3,LarocheKoff,,12058,Add your description here
+2026-12-21T15:55:49Z,hiddenview,1.0.1,Hidden View,MIT,13378,"Python client for the Hidden View Platform API (/v1): articles, stories, publishers, webhooks, exports."
+2026-12-21T15:56:01Z,orjson-compat,1.0.0,Y. Siva Sai Krishna,MIT,34081,"The orjson API in pure Python on the standard library json module: a byte-compatible, memory-safe way off orjson, plus an audit/fix CLI."
+2026-12-21T15:56:11Z,pmdpy,1.0.0,Y. Siva Sai Krishna,MIT,40615,"Portable Markdown (PMD 0.1) for Python: parse, check, recalc formulas and write .pmd files. Pure Python, no dependencies."
+2026-12-21T15:57:15Z,carvach-synthdata,0.1.0,CarVach (Yaanpedia Technology Private Limited),Apache-2.0,86342,"Reproducible, labelled synthetic EV fleet data: signals, DBC-encoded CAN logs and DLT logs."
+2026-12-21T15:57:17Z,carvach-log-analyser,0.1.0,CarVach (Yaanpedia Technology Private Limited),Apache-2.0,84753,"Offline CLI that reads automotive head-unit and ECU logs (DLT, CAN, text) in bulk, flags issues and clusters failures."
+2026-12-21T15:58:20Z,jigyasa-tree,0.1.5,jigyasa-analytics <pylib@jigyasaanalytics.com>,Apache-2.0,83827,"A decision tree builder for manual pruning, split suggestion, and subtree refinement."
+2026-12-21T15:59:33Z,ganakix,0.1.0,Ganakix,MIT,27546,"A thin Python client for the Ganakix astrology API: one method per route, no dependencies."
+2026-12-21T15:59:54Z,dunderstory,0.4.0,,,72657,"Static Python code health, dependency analysis and Git change reviews for the terminal and VS Code"
+2026-12-21T16:06:36Z,scx-codec,0.1.0,,BSD-3-Clause,2602468,Fast lossless screenshot codec (SCX) and fast lossless WebP encoder
+2026-12-21T16:06:58Z,mteapy,0.2.0,"Xavier Benedicto Molina <xavier.benedicto@bsc.es>, Miguel Ponce de Leon <miguel.ponce@bsc.es>","MIT License Copyright (c) 2024 Xavier Benedicto Molina Barcelona Supercomputing Center, Life Scienc…",28400569,Python library for Metabolic Task Enrichment Analysis
+2026-12-21T16:09:05Z,cross-os-lint,0.1.0,Rasmi Ranjan Sahoo,MIT,18770,"Catch Windows/macOS/Linux filename, case-collision, reserved-name, and path-length bugs in CI before they break checkouts. Zero dependencies."
+2026-12-21T16:09:08Z,ctx-curator,0.1.0,Rasmi Ranjan Sahoo,MIT,19405,AST import-graph and traceback context packager that bundles only referenced files with token estimates and optional secret redaction.
+2026-12-21T16:09:12Z,gltf-budget,0.1.0,Rasmi Ranjan Sahoo,MIT,27023,"Zero-dependency glTF 2.0 and GLB performance budget checker for Blender, Godot, Three.js, Roblox, and AI-3D asset pipelines."
+2026-12-21T16:09:54Z,etikettor,0.6.0,Julian Wiche and Etikettor contributors,GPL-3.0-or-later AND OFL-1.1,1534371,"Label editor for Brother P-touch label printers on Linux (.lbx files, CUPS)"
+2026-12-21T16:11:25Z,synapse-ue-mcp,0.1.0,Rasmi Ranjan Sahoo,MIT,28911,Auto-reconnecting MCP server (stdio + Streamable HTTP) and persistent cross-agent memory bridge for Unreal Engine 5 SynapseBridge plugin.
+2026-12-21T16:11:30Z,rattlecv,0.1.0a1,Sakiel2025,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",42914,Formally verified object detection post-processing and CV primitives in Rattle
+2026-12-21T16:13:00Z,glyphpeel,0.1.0,Shichao Song,MIT,80406,Pixel-level text segmentation distilled from a box-conditioned teacher pipeline
+2026-12-21T16:13:11Z,mpactpy,0.1.0,Cole Gentry <cole.gentry@austin.utexas.edu>,BSD-3-Clause,149457,A Python API for Neutronics Solver MPACT
+2026-12-21T16:15:23Z,alrust,0.1.0,alrust contributors,MIT OR Apache-2.0,3506328,"Rust kernels for PyTorch: variable-length RNN, LSTM and GRU batches and graph sampling on the CPU"
+2026-12-21T16:16:07Z,graph-if,0.1.0,Giuseppe Scarlato,GPL-3.0-or-later,43210,Implementation of Graph Iterative Filtering algorithms.
+2026-12-21T16:16:28Z,ddml,0.0.1a1,"""Datadog, Inc."" <packages@datadoghq.com>",BSD-3-Clause OR Apache-2.0,4164,Datadog ML Python package (ddml).
+2026-12-21T16:16:53Z,vfn100,0.1.0,OmarRizk (VFN Media Lab),MIT,30925,VFN100 by VFN Media Lab — Turn multiple free T4 GPUs into a unified virtual A100 fabric for distributed LLM training (QLoRA) and inference.
+2026-12-21T16:18:13Z,cognitrapy,0.1.0,Subhrojit Ghosh,MIT,7436,A knowledge consistency checking library for Python.
+2026-12-21T16:18:50Z,deerflow-extension-anysearch,0.1.0,,MIT,37969,"Opt-in AnySearch search, extraction, discovery and bounded batch search for DeerFlow"
+2026-12-21T16:18:51Z,voltmon,1.0.0,Pradeepan,MIT,82067,"Voltmon: Visual Overview of Load & Temperature. NVIDIA GPU monitor for the Linux desktop: GNOME top bar, terminal dashboard and window."
+2026-12-21T16:20:29Z,acciguard,0.1.0,,"MIT License Copyright (c) 2026 AcciGuard Burgos contributors Permission is hereby granted, free of…",708547,Pipeline MLOps de riesgo vial ante colisiones con animales (provincia de Burgos)
+2026-12-21T16:20:57Z,ci-contract,0.1.0,cathvxdev,MIT,54553,Test and validate GitHub Actions workflow behavior.
