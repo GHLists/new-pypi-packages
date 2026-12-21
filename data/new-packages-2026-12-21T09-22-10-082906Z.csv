@@ -1,0 +1,63 @@
+created_at,package,version,author,license,size,summary
+2026-12-21T08:21:48Z,applygate,0.0.1,Flurit,Apache-2.0,3743,Name reserved for applygate (https://github.com/Flurit/applygate). This package runs nothing; it prints how to install applygate.
+2026-12-21T08:23:01Z,cryptwalk-concrete,0.1.0a1,,Apache-2.0,19664,Bound encrypted record descriptors
+2026-12-21T08:23:05Z,sqlite-everything,0.1.0,,MIT,22400072,"Python loader for the sqlite-everything SQLite extension (926 functions, vector and column-store virtual tables)."
+2026-12-21T08:23:52Z,netbox-patchmap,0.2.0,Packetflow,Apache-2.0,103165,"A patch map for NetBox: software, versions and dependencies per device and VM"
+2026-12-21T08:23:56Z,anntile,0.1.0,Ning Wang,LGPL-3.0-or-later,1963574,"Tiled storage of an AnnData's raw counts, for fast reads of any cells and genes"
+2026-12-21T08:24:40Z,cryptwalk-secrets,0.1.0a1,,Apache-2.0,21672,Scoped expiring secret leases
+2026-12-21T08:26:07Z,cryptwalk-keyring,0.1.0a1,,Apache-2.0,19979,Scoped hierarchical key references
+2026-12-21T08:26:36Z,patchwork-scan,0.5.1,Deniz Ok,MIT,894092,Authorized web stack vulnerability assessment with actionable remediation
+2026-12-21T08:26:37Z,moee,0.1.0,"Hideomi Gokon, Van-Nam Huynh",MIT,111633,Mixture of Evidential Experts: Differentiable Tensor Dempster-Shafer Combination Rules for PyTorch
+2026-12-21T08:26:48Z,dunder-attributes,1.0.0,Muhəmməd Zeynallı <bildiris15@gmail.com>,MIT,3202,Explore automatically available Python module attributes.
+2026-12-21T08:28:46Z,eeg-vmac-toolbox,4.1.0,"Gopal Chandra Jana, Abhishek Karmakar, Anupam Agrawal",PolyForm-Noncommercial-1.0.0,117178,"EEG VMAC Toolbox: EEG visualisation, manipulation, analysis and classification (Python engine and web app)"
+2026-12-21T08:28:55Z,cryptwalk-kms,0.1.0a1,,Apache-2.0,29215,Authorized key operations
+2026-12-21T08:29:36Z,explorerlab,0.2.0,Simo Ka,MIT,246807,"A trustless block explorer for eleven chains: reads blocks, transactions and addresses from nodes you configure, with no explorer API and no hosted indexer."
+2026-12-21T08:29:55Z,hello-mcp-zw2026,0.1.0,,,4518,A minimal Hello World MCP server runnable via uvx
+2026-12-21T08:30:29Z,cryptwalk-bases,0.1.0a1,,Apache-2.0,20896,Atomic version checks and authenticated domain separation
+2026-12-21T08:30:46Z,osa-nllb-translation,0.1.0,,Apache-2.0,27040,NLLB-200 (local multilingual machine translation) engine extension for OpenSpeechAPI
+2026-12-21T08:31:56Z,cryptwalk-capabilities,0.1.0a1,,Apache-2.0,20952,"Seal, open and rewrap authenticated record versions"
+2026-12-21T08:33:24Z,cryptwalk-envelopes,0.1.0a1,,Apache-2.0,21389,Authenticated recipient slots
+2026-12-21T08:34:53Z,biokernel-ai,0.0.1,Omics-OS <info@omics-os.com>,,1892,Reserved by Omics-OS for BioKernel. Not yet released.
+2026-12-21T08:34:56Z,cryptwalk-provider-pkcs11,0.1.0a1,,Apache-2.0,20187,Token backed signing
+2026-12-21T08:35:22Z,pyscrob,1.0.0,Pedro Emanuel <phatano666@gmail.com>,"GNU GENERAL PUBLIC LICENSE Version 3, 29 June 2007 Copyright (C) 2007 Free Software Foundation, Inc…",147314,A lightweight cross-platform Last.fm CLI scrobbler
+2026-12-21T08:36:36Z,cryptwalk-provider-platform,0.1.0a1,,Apache-2.0,22066,Windows user protection
+2026-12-21T08:37:37Z,alibabacloud-qwenb2bchat20261219,1.0.1,Alibaba Cloud SDK,Apache License 2.0,59487,Alibaba Cloud QwenB2BChat (20261219) SDK Library for Python
+2026-12-21T08:38:13Z,mfnav,0.1.0,,MIT,13773,"Python client for the mfnav.in API: Indian mutual fund NAV history from AMFI, free and without an API key"
+2026-12-21T08:39:19Z,mouthpiece-mcp,0.1.0,,MIT,35263,"A voice for your agents, on the computer you sit at: an MCP server with a chime and local Kokoro speech."
+2026-12-21T08:39:43Z,bme-sphinx,0.0.1,Minut AB,,1052,bme-sphinx
+2026-12-21T08:41:41Z,aliyun-python-sdk-promotion,1.0.0,Aliyun,Apache,12768,The promotion module of Aliyun Python sdk.
+2026-12-21T08:43:04Z,aiovl,0.0.1.dev3,,MIT,82781,Experimental asynchronous VLook cloud-bot client and dispatcher
+2026-12-21T08:44:06Z,buldozer,0.0.2,yuvalino,MIT,173081,"Drive Bohemia's editor viewer (Buldozer) from Python: load terrains, show models, move the camera, take pictures"
+2026-12-21T08:44:18Z,gpu-vram-calculator,0.1.0,EverXCloud,MIT,16851,"Estimate how much GPU memory (VRAM) an LLM needs for inference, and which GPUs can hold it."
+2026-12-21T08:47:13Z,auto-mas-zzzod-adapter,1.0.0b1,AUTO-MAS Team,AGPL-3.0-or-later,683797,Zenless Zone Zero OneDragon adapter for AUTO-MAS
+2026-12-21T08:48:35Z,cryptwalk-provider-local,0.1.0a1,,Apache-2.0,24919,Process-local keys and immutable encrypted secret versions
+2026-12-21T08:48:45Z,pyquickx,1.0.0,pyquick contributors,MIT,12860,Python 개발을 간편하게 만드는 경량 유틸리티 라이브러리
+2026-12-21T08:50:01Z,cryptwalk-kms-server,0.1.0a1,,Apache-2.0,19434,KMS service
+2026-12-21T08:51:04Z,xumer,0.1.0,,Apache-2.0,317226,Host library and tool for the xumer ZoomFloppy firmware
+2026-12-21T08:51:27Z,cryptwalk-pki-server,0.1.0a1,,Apache-2.0,21386,PKI service
+2026-12-21T08:52:48Z,cryptwalk-provider-classical,0.1.0a1,,Apache-2.0,21617,Classical signing and agreement
+2026-12-21T08:53:03Z,qc-meteo,1.2.0,Qingchuan Meteo,MIT,28918,"Zero-dependency CLI, AI Agent Skill & Remote MCP client for Qingchuan Meteo (China 3,577-city weather, real-time NMC warnings, 4 NWP models, 51-member ensemble, ERA5 archive)"
+2026-12-21T08:54:31Z,cryptwalk-secrets-server,0.1.0a1,,Apache-2.0,20606,SECRETS service
+2026-12-21T08:55:15Z,harnyx-sdk,0.1.0,Brightmount / Harnyx <dev@harnyx.ai>,MIT,33379,Official Python SDK for the Harnyx Research API.
+2026-12-21T08:56:09Z,cryptwalk-transit-server,0.1.0a1,,Apache-2.0,19839,TRANSIT service
+2026-12-21T08:58:35Z,discord-kit,1.0.0,,,14482,Korean-friendly Discord bot programming language powered by discord.py
+2026-12-21T08:58:47Z,ains-project-mate,0.2.0,,MIT,201447,"Python client for the Project Mate API: shared work lists, leases, hand-offs and embed tokens for apps that run agents."
+2026-12-21T08:58:58Z,aioatagarage,0.1.0,Oliver Maller,MIT,54273,Async local client for ATA Syncro garage door openers (SmartDoorDevices hub)
+2026-12-21T08:59:56Z,eventrunner-cli,0.1.1,Jan Gabrielsson <jan@gabrielsson.com>,MIT,149251,EventRunner-style home-automation rules for Home Assistant (CLI service)
+2026-12-21T09:02:48Z,venom-upgrade,0.0.1,Venom Contributors,"The MIT License (MIT) Copyright (c) 2026 Venom Contributors Permission is hereby granted, free of c…",121122,"Upgrade a Venom application to a newer release: packages, code, templates and framework files, as one reviewable change."
+2026-12-21T09:03:01Z,prognosx-mcp,1.0.0,PrognosX <support@prognosx.com>,MIT,8650,Official CLI helper & config generator for the free PrognosX Remote MCP Server (Polymarket sports whale tracker & 5-AI sports prediction benchmark).
+2026-12-21T09:03:06Z,threebody,0.1.0,Kai Ruan,MIT,41418,"Newtonian three-body stability and escape tests, with symbolic search for promising velocity directions"
+2026-12-21T09:03:36Z,agenttrap-scanner,1.0.0,PrinceXDev,MIT,224326,"Find traps hidden for AI coding agents: invisible text, hidden prompts, look-alike code and auto-running configs."
+2026-12-21T09:06:27Z,rex-files,0.1.0,kelvin-lc,MIT,27365,A Warp-style file tree sidebar for the Rex terminal that follows your shell's cd.
+2026-12-21T09:06:38Z,aiovkbot,0.1.0,,MIT,59512,Библиотека для создания асинхронных ботов в ВК с синтаксисом cхожим с aiogram.
+2026-12-21T09:09:15Z,bshb,0.1.0,holomekc and the bshb-rs contributors,MIT,11923673,"Bosch Smart Home Controller (SHC) client for Home Assistant: devices, entities, push updates, commands"
+2026-12-21T09:10:46Z,cryptwalk-provider-rust,0.1.0a1,,Apache-2.0,22536,Explicit native AEAD library binding for process-local keys
+2026-12-21T09:11:14Z,azure-mgmt-foundrylocal,0.0.0b1,Microsoft Corporation <azuresdkengsysadmins@microsoft.com>,MIT,3216,This package will be released in the near future. Stay tuned!
+2026-12-21T09:11:15Z,ps-simtoolkit-mcp,1.0.0,PS SimToolkit Team,MIT,3273668,"MCP server for the Plant Simulation line-modeling toolkit: import data, generate plans, build models, run simulation/experiments, and dashboards for PS 2504"
+2026-12-21T09:12:14Z,cryptwalk-platform-server,0.1.0a1,,Apache-2.0,20653,Composed Cryptwalk services
+2026-12-21T09:14:05Z,OptiInterface,0.2.0,,MulanPSL-2.0,3945156,开箱即用的优化建模与求解框架：用 Python 字典描述变量/约束/目标，内置 CasADi + IPOPT，自动微分，无需 Julia
+2026-12-21T09:15:52Z,ecocompute-mlcube,1.0.0,"Hongping Zhang, Amarjith Sah",Apache-2.0,97799,"EcoCompute command line: 30-second CPU demo, Protocol v1.2 report validator, measurement-prerequisite doctor"
+2026-12-21T09:19:54Z,tabular-changes,0.1.1,poyeshsoftware,MIT,12808,Reconcile CSV exports by business keys and produce offline HTML or JSON reports
+2026-12-21T09:20:18Z,gammon-pips,0.1.0,poyeshsoftware,MIT,6675,Count remaining backgammon pips from one side's 24 points and bar.
+2026-12-21T09:21:27Z,pseuda-cli,0.1.0,Brown Beckley <brownbeckley94@gmail.com>,MIT,13632132,Command-line interface for querying the PSEUDA Pseudomonas aeruginosa Unified Database for Analysis
+2026-12-21T09:21:35Z,localkpay,1.0.0,meowbutlerdev <meowbutlerdev@gmail.com>,MIT,401975,"Stateful local PG & webhook mock sandbox CLI for Korean payment gateways (Toss Payments v2, PortOne V2, NicePayments v1, KakaoPay, NaverPay)"
