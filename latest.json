@@ -1,27 +1,27 @@
 {
   "list": {
-    "count": 63,
-    "from": "2026-12-21T18:18:45.977858Z",
-    "path": "data/new-packages-2026-12-21T19-19-34-742414Z.csv",
-    "to": "2026-12-21T19:19:34.742414Z"
+    "count": 43,
+    "from": "2026-12-21T19:19:34.742414Z",
+    "path": "data/new-packages-2026-12-21T20-20-06-309262Z.csv",
+    "to": "2026-12-21T20:20:06.309262Z"
   },
   "pending": [
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-21T16:46:29Z",
       "package": "apache-airflow-providers-1password",
       "since": "2026-12-21T16:21:31.129827Z",
       "version": null
     },
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-21T16:46:41Z",
       "package": "apache-airflow-providers-onepassword",
       "since": "2026-12-21T16:21:31.129827Z",
       "version": null
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-21T18:58:37Z",
       "package": "liquidmetal-physion-share",
       "since": "2026-12-21T18:18:45.977858Z",
@@ -29,20 +29,27 @@
     },
     {
       "attempts": 1,
-      "created_at": "2026-12-21T18:41:09Z",
-      "package": "manim-voiceover-nepali-tts",
-      "since": "2026-12-21T18:18:45.977858Z",
-      "version": "0.1.0"
+      "created_at": "2026-12-21T19:30:32Z",
+      "package": "llm-pool-manager",
+      "since": "2026-12-21T19:19:34.742414Z",
+      "version": "1.0.1"
     },
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-21T17:00:36Z",
       "package": "netboxlabs-netbox-netrospective",
       "since": "2026-12-21T16:21:31.129827Z",
       "version": null
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-21T19:48:48Z",
+      "package": "runtimeconditions-object-storage",
+      "since": "2026-12-21T19:19:34.742414Z",
+      "version": null
     }
   ],
-  "serial": 45485270,
+  "serial": 45488164,
   "source_truncated": false,
-  "window": "2026-12-21T19:19:34.742414Z"
+  "window": "2026-12-21T20:20:06.309262Z"
 }

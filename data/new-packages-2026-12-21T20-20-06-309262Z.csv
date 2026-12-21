@@ -1,0 +1,44 @@
+created_at,package,version,author,license,size,summary
+2026-12-21T18:41:09Z,manim-voiceover-nepali-tts,0.1.1,sbhusal123 <suryabhusal11@gmail.com>,MIT,107893,"Flexible Hugging Face TTS & Nepali STT forced-alignment bookmarks (`kala`, `mms`, `transformers` pipeline) and Devanagari typography for manim-voiceover"
+2026-12-21T19:24:33Z,cookiecut,0.1.0,Duncan Bentley,BSD-3-Clause,21847747,Project templates: a Rust port of cookiecutter
+2026-12-21T19:26:33Z,django-brok,0.1.0,Jhonatan Lopes <jhonatan.dapontelopes@gmail.com>,"MIT License Copyright (c) 2026 Jhonatan da Ponte Lopes Permission is hereby granted, free of charge…",29988,Seed your database with reproducible data tailored to your Django app.
+2026-12-21T19:29:40Z,dspkit-toolbox,0.8.1,,"MIT License Copyright (c) 2026 Luigi Caglio Permission is hereby granted, free of charge, to any pe…",235090,Digital signal processing toolkit for time series data
+2026-12-21T19:31:37Z,youtube-super-mcp,0.1.1,youtube-super-mcp contributors,MIT,484937,"MCP server giving Claude timestamped, chunked, cached access to YouTube data."
+2026-12-21T19:33:43Z,maskering-sdk,0.3.0,Virtuele Gemeente Assistent,EUPL-1.2,85662,"Reversible masking of personal data in Dutch text: detect, replace with numbered placeholders, and restore"
+2026-12-21T19:33:53Z,masonlab-vault-sqlalchemy,0.1.0,MasonLab,MIT OR Apache-2.0,79107,"Database logins from HashiCorp Vault or OpenBao for SQLAlchemy engines, sync and asyncio, that keep working when the vault rotates or replaces them."
+2026-12-21T19:34:06Z,tucodb,0.1.0,,,22500691,"Embedded property graph database with MQL, full-text/BM25, and vector/tensor search"
+2026-12-21T19:36:35Z,fastfork,0.1.0,FastFork <jason@fastfork.cloud>,Apache-2.0,73579,"Zero-dependency Python SDK and RL/eval framework adapters (OpenEnv, Prime Intellect verifiers, NVIDIA NeMo Gym, Open Reward Standard) for FastFork stateful worlds."
+2026-12-21T19:36:47Z,commercelogica-mcp,0.1.0,Commercelogica,MIT,20269,MCP server for e-commerce software prices and marketplace seller fees read and dated by Commercelogica
+2026-12-21T19:38:12Z,courtzide-agent-guard,0.4.0,Courtzide AB,Apache-2.0,68984,"Run agent tools only on a verified Agent Control Room grant (LangGraph, CrewAI, LlamaIndex, LangChain and plain Python)."
+2026-12-21T19:40:10Z,juntagrico-mfa,0.1,juntagrico <python@juntagrico.org>,LGPL-3.0-only,286912,"Two-factor authentication for juntagrico: passkeys, authenticator apps and backup codes."
+2026-12-21T19:43:03Z,slugline,0.1.0,Niels Madan,MIT,7491724,Stateless read-only parsers for local coding-agent session stores.
+2026-12-21T19:45:09Z,starel,0.2.2,Vectigen,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",73250550,Stellar and Atmospheric Retrieval Evaluation Library
+2026-12-21T19:46:34Z,neurokora,0.3.0rc4,Krishna Varma,MIT,180932,Experimental PyTorch ANN-to-SNN conversion toolkit with software backends and offline deployment tooling
+2026-12-21T19:50:01Z,floefield,0.1.0,attilabibok,MIT,397509,Generate synthetic ice floes and surface particle releases from water polygons
+2026-12-21T19:50:15Z,jmapy-mdn,0.1.0,Nathan Zilora,MIT,20798,JMAP MDN (RFC 9007) capability for the jmapy client (beta)
+2026-12-21T19:53:43Z,neuroevo-vis,1.0.72,Fernando Souza da Silveira,MIT,164471,"See how a neuroevolution population moves through weight space: record a run, compute its population redistribution field and explore it in the browser"
+2026-12-21T19:55:27Z,ovos-build-buddy-plugin-ikea,0.1.0a1,emkay-voice,Apache-2.0,32814,"IKEA assembly instructions for Build Buddy (ovos-skill-build-buddy) - find a product, its PDFs and its safety warnings. Made for Emkay, works on any OpenVoiceOS"
+2026-12-21T19:55:34Z,ovos-build-buddy-plugin-lego,0.1.0a1,emkay-voice,Apache-2.0,151852,"LEGO building instructions for Build Buddy (ovos-skill-build-buddy) - find a set by number or name and its booklets. Made for Emkay, works on any OpenVoiceOS"
+2026-12-21T19:55:43Z,ovos-skill-build-buddy,0.1.0a1,emkay-voice,Apache-2.0,373832,"Turns the pages of picture instructions (LEGO, IKEA ...) while your hands are busy, says the safety warnings and remembers where you got to. Made for Emkay, works on any OpenVoiceOS"
+2026-12-21T19:56:34Z,daskr,0.1.0,Hugo Vale <57530119+HugoMVale@users.noreply.github.com>,"MIT License Copyright (c) 2026 Hugo Vale Permission is hereby granted, free of charge, to any perso…",29121100,"Python bindings for DASKR, a solver of differential-algebraic equations."
+2026-12-21T19:58:09Z,algopracticum,4.1.1,,MIT,1185734,Practical algorithms and data structures with standalone Python exercises
+2026-12-21T19:58:57Z,scarfile,0.1.0,zorzalabs,MIT,61072,Local-first git archaeology CLI and MCP server that anchors past bugfixes and reverts to Tree-sitter AST symbols.
+2026-12-21T19:59:40Z,wa-sandbox,0.1.0,,Apache-2.0,11914,Python client for an independent messaging bot test environment
+2026-12-21T20:01:56Z,dex-connector-microsoft-advertising,0.2.0,,MIT,136430,MicrosoftAdvertising connector for Dex Flows
+2026-12-21T20:02:22Z,authoof,0.1.0,,,9829930,"Deterministic authorization and tenant-isolation verifier for backend code, powered by SMT (Z3)."
+2026-12-21T20:02:52Z,mnemos-core,0.0.1,Jason Perlow <jperlow@gmail.com>,Apache-2.0,2632,Name reserved for NCZ MNEMOS. Install MNEMOS from https://gitlab.com/ncz-os/mnemos
+2026-12-21T20:02:53Z,mnemos-knemon,0.0.1,Jason Perlow <jperlow@gmail.com>,Apache-2.0,2646,Name reserved for NCZ MNEMOS. Install MNEMOS from https://gitlab.com/ncz-os/mnemos
+2026-12-21T20:02:55Z,mnemos-hot,0.0.1,Jason Perlow <jperlow@gmail.com>,Apache-2.0,2622,Name reserved for NCZ MNEMOS. Install MNEMOS from https://gitlab.com/ncz-os/mnemos
+2026-12-21T20:02:56Z,mnemos-graeae,0.0.1,Jason Perlow <jperlow@gmail.com>,Apache-2.0,2650,Name reserved for NCZ MNEMOS. Install MNEMOS from https://gitlab.com/ncz-os/mnemos
+2026-12-21T20:03:34Z,dex-connector-microsoft-azure-blob,0.2.0,,MIT,106821,Azure Blob Storage connector for Dex Flows
+2026-12-21T20:04:41Z,nodejs-runtime,26.15.1.dev1,Howard JnB <howjnb@gmail.com>,MIT,12596,A lightweight Python package offering the Node.js runtime via standalone CLI commands and modular library imports
+2026-12-21T20:04:43Z,gsvault-broker,0.1.0a3,,,11338,
+2026-12-21T20:05:28Z,dex-connector-microsoft-azure-devops,0.3.0,,MIT,94580,Azure DevOps connector for Dex Flows
+2026-12-21T20:06:19Z,machinewarden,0.1.3,,Apache-2.0,650887,"Let AI agents read your machines safely: a policy-enforced, audited MCP gateway for OPC UA and Modbus."
+2026-12-21T20:07:27Z,brpii,0.1.0,Leonardo Pizzoquero,MIT,54269,"Find and mask Brazilian personal data (CPF, CNPJ, names, phones, e-mails, addresses and more) in text and spreadsheets, with check-digit validation and consistent pseudonyms. Library, CLI and MCP ser…"
+2026-12-21T20:10:11Z,dflog,0.3.0,Ivan Petrouchtchak,MIT OR Apache-2.0,1066680,Fast ArduPilot dataflash (.bin) log reader
+2026-12-21T20:11:27Z,pytest-observer,0.1.0,Stanislav Fedii,MIT,103293,pytest plugin that streams test lifecycle events to the Stanterprise Observer gRPC collector
+2026-12-21T20:14:19Z,edlicense,0.7.0,,MIT,19863226,CLI that adds copyright license headers to source files and keeps their years current. An alternative to addlicense.
+2026-12-21T20:15:47Z,agent-greenflag,0.2.0,Ray Gilbert,Apache-2.0,300832,"Free, local tooling that keeps AI agents inside rules they cannot break."
+2026-12-21T20:16:38Z,tesla-owner-api,1.0.0,Adam Boulton,"MIT License Copyright (c) 2026 Adam Boulton Permission is hereby granted, free of charge, to any pe…",32755,"Unofficial OpenAPI 3.0.3 spec, documentation, and zero-dependency Python CLI for the Tesla Owner API."
+2026-12-21T20:19:27Z,pygringotts,0.0.1,Sutanu Bhowmick <sutanu@sutanubhowmick.com>,Apache-2.0,25529,"A stock trading simulator: test a list of orders on past prices, after costs"
