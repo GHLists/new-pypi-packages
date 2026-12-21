@@ -1,0 +1,32 @@
+created_at,package,version,author,license,size,summary
+2026-12-20T23:51:58Z,rocketsim-cuda,0.1.9,RocketSim-CUDA Team,"MIT License Copyright (c) 2022 ZealanL Permission is hereby granted, free of charge, to any person…",22659963,Ultra-parallel native C++/CUDA RocketSim physics engine with zero-copy PyTorch/DLPack tensors
+2026-12-21T00:18:46Z,nano-guitar-pitch,0.1.0,,,1590010,"Polyphonic guitar transcription from WAV to MIDI with 208,003 parameters"
+2026-12-21T00:20:45Z,insurance-python,1.1.0,"Gregor Fabjan, Open-Source Modelling",MIT,143611,"Actuarial models in Python: Smith-Wilson, Nelson-Siegel-Svensson, Vasicek, Hull-White, Dothan, Black-Scholes, stationary bootstrap and singular spectrum analysis"
+2026-12-21T00:20:51Z,commandinfer,0.2.0,,"MIT License Copyright (c) 2026 Kewton Permission is hereby granted, free of charge, to any person o…",152633,Cloud GPU inference orchestration platform for high-concurrency open-weight LLMs
+2026-12-21T00:21:50Z,whatisthetime,1.0.0,,MIT,14887,"Client for the whatisthetime.com API: current time, conversion, time zones, holidays, business days, sun and moon"
+2026-12-21T00:22:42Z,uspas-llrf-core,0.1.0,"Qiang Du <QDu@lbl.gov>, Lawrence Doolittle <LRDoolittle@lbl.gov>, Shreeharshini Murthy <SDMurthy@lb…",LicenseRef-Government-Use,157385,"Portable LLRF core: RTL, register-map generator and model"
+2026-12-21T00:23:02Z,chasm-engine,0.0.1.dev0,Google LLC,Apache-2.0,2396,Placeholder package for chasm-engine (Python engine for Chasm).
+2026-12-21T00:23:05Z,vidtune,1.0.1,Dr. Elietzer Rivera,MIT,177953,"Make any model work on video: read what a model expects, lint the footage, build leakage-safe datasets, fine-tune (video models, image models with temporal adapters, detectors) and evaluate over time."
+2026-12-21T00:26:00Z,icloud-remote-mcp,1.3.0,ozzylac,MIT,56500,"Self-hosted remote MCP server giving any MCP client (Claude, ChatGPT, Cursor, VS Code…) your iCloud calendar, mail and contacts, secured with OAuth + TOTP."
+2026-12-21T00:27:29Z,hapke,0.1.0,"""K.-Michael Aye"" <kmichael.aye@gmail.com>",MIT,18973,"Hapke photometric models for planetary surfaces, with published parameter sets"
+2026-12-21T00:29:33Z,ja4ke,0.1.0,,MIT OR Apache-2.0,12965878,"HTTP client that looks exactly like a real browser: TLS, HTTP/2 and headers"
+2026-12-21T00:31:21Z,remlezrd,0.1.0,gp3t1 <jeremy.petit@gmail.com>,,121640,"File-first project knowledge for AI agents: decisions, glossary and external references"
+2026-12-21T00:34:06Z,attestline,0.7.0,Justin Mafie,LicenseRef-Proprietary,712663,Spec-vs-code verification & product engineering intelligence — every claim cited to a file and a line
+2026-12-21T00:38:30Z,the-last-query,0.2.0,frogosic,MIT,256420,A read-only SQL investigation agent with deterministic guardrails and LLM-driven reasoning.
+2026-12-21T00:40:30Z,fcicube,0.1.0,Michael Stamatis,MIT,2806753,"MTG FCI Level-1c satellite data into analysis-ready, cloud-optimized Zarr v3 datacubes (EUMETSAT Data Store -> S3/GCS/local), with scheduled ingest"
+2026-12-21T00:46:45Z,pyfasm2027,0.1.0,eminsk <M_N_N@tut.by>,MIT,2060887,Strict typed Python subset compiler targeting pure standalone FASM 1.73 (x86-64)
+2026-12-21T00:50:56Z,yeg-gtfs,0.1.0,abbas,MIT,45538,A toolkit for working with the Edmonton GTFS-Realtime archive dataset.
+2026-12-21T00:53:38Z,pxr-usd-media,26.11,,,10120066,Media schemas used in OpenUSD
+2026-12-21T00:55:29Z,minepractice,0.5.3,,MIT,25968,Drive the MinePractice Minecraft launcher from Python
+2026-12-21T00:55:48Z,pxr-usd-media-dev,26.11,,,11405008,C++ headers and CMake config for developing with pxr-usd-media
+2026-12-21T00:56:11Z,py-SimKit,0.1.1,,,9748,A lightweight simulation and statistics toolkit built on SimPy
+2026-12-21T00:57:00Z,skuld-genes,0.1.0,"Lauren Michelle Lui, Torben Noerup Nielsen",GPL-3.0-or-later,22405127,Skuld: a gene caller for bacterial and archaeal genomes
+2026-12-21T00:59:35Z,greenlie,0.1.0,ApacheWang <bc15575202581@gmail.com>,MIT,99363,"Catch green lies in AI-written tests — diff-scoped shadow-sandbox mutation verifier, static test-slop auditor & closed-loop Agent Skill."
+2026-12-21T01:03:38Z,resourcerank,1.1.0,Brandon Himpfen,MIT,22925,"Structured resource evaluation for curated lists, directories, newsletters, datasets, and knowledge bases."
+2026-12-21T01:07:21Z,uav-flight-stability,1.0.0,Brandon Himpfen,MIT,22949,Explainable adaptive anomaly scoring for UAV flight stability telemetry.
+2026-12-21T01:07:36Z,stealthops,1.1.71,,MIT,1664834,"Privacy-first infrastructure investigation for threat intel and incident response: 25 intel sources, pivots, cases and an MCP server for AI agents. Tor wherever the target could see you."
+2026-12-21T01:09:47Z,stale-policy-engine,0.1.0,Brandon Himpfen <brandon@inboxshield.ca>,MIT License Copyright (c) 2026 OpenMaintainers (https://github.com/openmaintainers) Permission is h…,18192,Configurable stale issue and pull request governance engine for open-source maintainers.
+2026-12-21T01:10:56Z,oss-health-score,0.1.0,Brandon Himpfen <brandon@inboxshield.ca>,MIT License Copyright (c) 2026 OpenMaintainers (https://github.com/openmaintainers) Permission is h…,21812,Deterministic repository health scoring model for open-source maintainers.
+2026-12-21T01:11:06Z,rolecrawl,4.3.2,Sergio Garcia Gallego,MIT,435359,"Personal job search pipeline: collect adverts, filter, review with Claude, track in Obsidian."
+2026-12-21T01:14:19Z,payven-mcp,2.3.0,"""Payven Inc."" <quentin@payven.ai>",,1034950,"Deterministic Oct 2026 / Jan 2027 Visa, Mastercard, Discover & Amex interchange/network fee truth, Stripe flat-rate margin auditor, and merchant statement reconciler (MCP Server + CLI)"
+2026-12-21T01:15:49Z,rlogscan,0.1.0,Louie Lu <git@louie.lu>,BSD-3-Clause-Clear,4851470,"Fast, scriptable reading of openpilot rlogs at scale: CAN decoded through the car's DBCs, any message by name"

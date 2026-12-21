@@ -1,34 +1,12 @@
 {
   "list": {
-    "count": 29,
-    "from": "2026-12-20T23:22:27.870474Z",
-    "path": "data/new-packages-2026-12-21T00-18-45-980065Z.csv",
-    "to": "2026-12-21T00:18:45.980065Z"
+    "count": 31,
+    "from": "2026-12-21T00:18:45.980065Z",
+    "path": "data/new-packages-2026-12-21T01-18-48-51786Z.csv",
+    "to": "2026-12-21T01:18:48.51786Z"
   },
-  "pending": [
-    {
-      "attempts": 4,
-      "created_at": "2026-12-20T20:25:28Z",
-      "package": "pyhrev222",
-      "since": "2026-12-20T20:18:50.327688Z",
-      "version": "1.0.0"
-    },
-    {
-      "attempts": 1,
-      "created_at": "2026-12-20T23:51:58Z",
-      "package": "rocketsim-cuda",
-      "since": "2026-12-20T23:22:27.870474Z",
-      "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-20T21:04:47Z",
-      "package": "vps4you-python",
-      "since": "2026-12-20T20:18:50.327688Z",
-      "version": null
-    }
-  ],
-  "serial": 45440710,
+  "pending": [],
+  "serial": 45443430,
   "source_truncated": false,
-  "window": "2026-12-21T00:18:45.980065Z"
+  "window": "2026-12-21T01:18:48.51786Z"
 }
