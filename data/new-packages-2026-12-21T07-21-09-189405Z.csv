@@ -1,0 +1,46 @@
+created_at,package,version,author,license,size,summary
+2026-12-21T06:20:18Z,wasiverse,0.1.0,Clay Gendron,Apache-2.0,81886862,"Command-line programs compiled to WebAssembly, run in a sandbox for AI agents"
+2026-12-21T06:20:19Z,civic-policy-deadlines,1.0.0,CivicPolicyDesk Open Policy Contributors,MIT,14480,"Zero-dependency 2026-2027 statutory household tax credit and subsidy deadline reference & CLI (US, DE, JP, UK, AU)."
+2026-12-21T06:23:37Z,rs-file-operation,0.1.37,tekikesyo <tekikesyo@users.noreply.github.com>,Apache-2.0,1627910,"High-performance multi-threaded file operations library (zip/tar/gzip extraction and creation, copy, move, hashing), with GBK filename support and Zip-Slip protection"
+2026-12-21T06:24:14Z,narrowkey,0.1.0,Vsevolod Bazhan,Apache-2.0,47827,"Task-scoped, short-lived AWS credentials for AI agents"
+2026-12-21T06:26:14Z,fplcat,0.1.0,FPL Cat <hello@fplcat.com>,MIT,14648,"Python client for the FPL Cat API: Fantasy Premier League predicted points, projections and injury data"
+2026-12-21T06:28:33Z,ortex-backtrader,2.0.0,Daniel Rodriguez <danjrod@gmail.com>,GPL-3.0-or-later,1251095,BackTesting Engine — modernized fork of backtrader
+2026-12-21T06:30:50Z,pyvartapulseneo,0.1.0,Fabian Hardt,MIT,22550,"Async, read-only client for the VARTA pulse neo home battery (Modbus TCP and local web API)"
+2026-12-21T06:31:05Z,dingwatch,1.3.1,DingKit,MIT,323709,"Local-first universal information hub (folders/SMB, Apple Mail, HTTP/RSS snapshots, Vision OCR) with SQLite FTS5 search and zero-dependency stdio MCP."
+2026-12-21T06:31:22Z,panelary,0.5.2,"""Sov.ai"" <research@sov.ai>",,2788791,"Point-in-time joins, feature engineering, econometrics and machine learning for panel data in Polars."
+2026-12-21T06:35:06Z,simupatient-trace,0.2.1,,"MIT License Copyright (c) 2026 SimuPatient contributors Permission is hereby granted, free of charg…",54851,Offline trace checks and recoverable SQLite sessions for read-only agent inference
+2026-12-21T06:35:12Z,pagegate-rag,0.3.0,,,82765,"Confidence-gated adaptive multimodal document RAG router with score fusion, domain regression audit, and Pareto evaluation."
+2026-12-21T06:35:23Z,rankdrift,1.2.0,Chelsea-19,"MIT License Copyright (c) 2026 Chelsea-19 Permission is hereby granted, free of charge, to any pers…",54285,Standalone statistical auditing tool for binary predictor rankings across control mixtures.
+2026-12-21T06:37:04Z,zoomground-guard,0.3.0,,,43365,"Inference-time GUI grounding safety gateway with anchor calibration, Coarse-to-Fine Crop-Zoom, and abstention auditing."
+2026-12-21T06:37:15Z,orphancure-evidence,1.2.0,OrphanCure Team,MIT,105750,Offline citation validation for OrphanCure-AI
+2026-12-21T06:37:25Z,hydrostudio,1.0.2,,GPL-3.0-only,6647168,"Interactive and reproducible hydrological modeling, calibration, sensitivity analysis, and water-use allocation"
+2026-12-21T06:37:36Z,esmf-trace,0.1.0,Minghang Li <Minghang.Li1@anu.edu.au>,Apache-2.0,2905978,Analyse and visualise ESMF CTF trace outputs
+2026-12-21T06:37:41Z,langchain-prooftask,0.1.1,ProofTask <support@prooftask.com>,,10149,Check delivery evidence coverage against pinned ProofTask templates with LangChain and LangGraph.
+2026-12-21T06:39:00Z,data-fortress,0.0.0,,,2226,Data Fortress. In development.
+2026-12-21T06:39:12Z,django-ai-helper,0.0.1,mathewgeola,Apache-2.0,14133,AI integration helpers for Django applications.
+2026-12-21T06:40:32Z,spPairImpu,0.1.0,,,129578,Three-stage spatial ATAC and DNA methylation reconstruction with paired RNA
+2026-12-21T06:41:13Z,faramir-cli,0.2.5,Gian Baba,MIT,785355,Resilient multi-source signal ingestion and contract-guarded scraping core.
+2026-12-21T06:42:19Z,mcp-shield-llm,0.1.0,"Rishikesh Varma, Vineel Yerubandi, Shivatarak Reddy, ES Heron",Apache-2.0,302236,Semantic LLM firewall for the Model Context Protocol: a local proxy that inspects MCP traffic in both directions.
+2026-12-21T06:42:46Z,ohos-devloop-protocol,1.12.0,guozejun <guozejun@huawei.com>,Apache-2.0,100589,devloop-pc 协议正本：HTTP / MCP 面、PC→服务器回调契约、版本常量与兼容判定
+2026-12-21T06:45:24Z,undone-mcp,0.2.0,Phanindra Sai Bollarapu,MIT,157538,"MCP server for undone: 68 changes a project merged and then undid, plus 54 controls, served to any MCP client"
+2026-12-21T06:46:28Z,trueline-gate,0.4.1,Phanindra Sai Bollarapu,MIT,246010,"A keyless regression test for retrieval: gate a corpus change in CI, name the cause, prescribe the fix."
+2026-12-21T06:47:35Z,shellbridge,0.1.0,tanbopiao,Apache-2.0,20405,Cross-platform command execution adapter: DIRECT / INLINE_ESCAPED / SCRIPT_FILE modes with automatic mode selection and standardized results
+2026-12-21T06:48:26Z,iprzeta,0.1.0,Dapeng Zhang <dapeng.zhang@pcmq.net>,MIT,91754,Exchange-hole participation number (inverse participation ratio of the exchange hole) from wavefunction files
+2026-12-21T06:49:14Z,pyblackwall,0.0.0,,,2205,Blackwall SDK for Python. In development.
+2026-12-21T06:49:44Z,mcp-nrepl,0.1.1,conao3 <conao3@gmail.com>,Apache-2.0,23589,An MCP server for evaluating Clojure over nREPL
+2026-12-21T06:49:59Z,mcp-uuid,0.1.1,conao3 <conao3@gmail.com>,Apache-2.0,16543,An MCP server that generates random version 4 UUIDs
+2026-12-21T06:52:12Z,Flock-RL,0.0.0,,,1729,Flock-RL (placeholder release reserving the package name; real release coming soon).
+2026-12-21T06:54:36Z,antchain-antdigital-cliproduct,1.0.27,Ant Chain SDK,Apache License 2.0,24231,Ant Chain CLIPRODUCT SDK Library for Python
+2026-12-21T06:57:14Z,ostrel,0.1.0,,Apache-2.0,302442,"The Python SDK of Ostrel, an RPC gateway."
+2026-12-21T07:00:18Z,odoo-open-file-upload,0.1.0,,MIT,459716,"Large uploads straight from the browser into an S3 bucket: SigV4 signing, upload tokens, Uppy's S3 protocol."
+2026-12-21T07:01:34Z,wmysqlkit,0.1.0,,,5060,"Date formatting and MySQL query, delete and batch insert helpers using PyMySQL"
+2026-12-21T07:03:02Z,samocr,0.1.0,,Apache-2.0,42267,Text line detection and recognition for scanned pages and PDFs
+2026-12-21T07:03:54Z,konsole-agent-mcp,0.2.0,Ilya Glazkov <santarinto@gmail.com>,GPL-2.0-or-later,108533,MCP server that lets an AI agent drive Konsole tabs through the Konsole Agent Sockets plugin
+2026-12-21T07:06:39Z,terminalyzer,0.1.0,dub1401,,43980,Powerful terminal tools collection.
+2026-12-21T07:07:30Z,brucelau,0.0.1,Bruce,MIT,2709,Placeholder package for the brucelau namespace on PyPI.
+2026-12-21T07:07:59Z,protegrity-agent-sdk,0.9.0,Protegrity,MIT,29437,Protegrity Non-Human Trust (NHT) Python SDK for AI agents connecting through the Protegrity AI Gateway
+2026-12-21T07:11:22Z,datatoai,1.1.0,Data to AI <support@datatoai.app>,"MIT License Copyright (c) 2026 Data to AI (https://datatoai.app) Permission is hereby granted, free…",35163,"Data to AI (datatoai.app) — Zero-cookie Social & Commerce Data API SDK + MCP Server across 25 China & Global platforms (Xiaohongshu/RedNote, Douyin, WeChat, Bilibili, TikTok Shop, YouTube, X, Reddit)."
+2026-12-21T07:12:24Z,vclib,0.1.0,Visual Computing Lab,,306579979,Visual Computing Library
+2026-12-21T07:12:40Z,pdf-citation-verifier,0.1.0,Jabin Song <jabin@filmislandai.com>,MIT,84798,Deterministic verbatim verification and page location of quoted text in PDF and text documents.
+2026-12-21T07:14:08Z,maptrix-audit,0.4.1,Ossama Elkholy,MIT,230580,"Maptrix: deterministic, read-only static inventory of any codebase — elements, links, prioritized duplication/conflict findings with recommendations, impact analysis, and an offline HTML report."
+2026-12-21T07:20:45Z,tudek,0.1.1,,Apache-2.0,818325,"TuDek SDK for Python: an application fetches its own settings from a TuDek vault, once the owner approves"
