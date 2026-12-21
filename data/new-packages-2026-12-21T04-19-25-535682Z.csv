@@ -1,0 +1,35 @@
+created_at,package,version,author,license,size,summary
+2026-12-21T01:52:23Z,nx-wapi,0.0.3,svcdevops,,1223,Name reserved by svcdevops to prevent dependency confusion attacks. Contains no code.
+2026-12-21T03:20:47Z,geo-readonly-mcp,0.1.0,HYNCM,Apache-2.0,101428,Lightweight Read-Only Spatial MCP Server (PostGIS 3.6 / DuckDB 2.0 + H3 + GDAL/Rasterio)
+2026-12-21T03:21:10Z,solstrel-content,1.0.0,Solstrel Labs,Apache-2.0,16355,"Fast, local CPU multilingual content-moderation guardrail (7-head multi-label QUInt8 ONNX, zero PyTorch required)."
+2026-12-21T03:23:46Z,tanglepy-rs,0.0.1,Artitapheiont,MIT,10689,A not very great transpiler of python to rust.
+2026-12-21T03:27:22Z,flect-sdk,0.1.0,Flect,MIT,83041,"Official Flect API client: every action of the Flect WhatsApp, Instagram and Messenger business inbox as a Python method."
+2026-12-21T03:28:22Z,pxr-usd-lux,26.11,,,29147648,Lighting schemas used in OpenUSD
+2026-12-21T03:29:14Z,routekey,1.0.0,Tomás Correia,MIT,576498,Global GPS-free driving video and trajectory geolocation from OpenStreetMap road geometry
+2026-12-21T03:32:36Z,simullus,0.0.1,"""Simullus, Inc."" <jerry@simullus.com>",,6874,Simullus — On-Premises Sim-to-Real Calibration & OOD Reliability Layer for Engineering Thermal & Multiphysics CAE
+2026-12-21T03:34:28Z,nx-wappversion,0.0.2,svcdevops,,1289,Name reserved by svcdevops to prevent dependency confusion attacks. Contains no code.
+2026-12-21T03:34:29Z,nx-waudit,0.0.2,svcdevops,,1241,Name reserved by svcdevops to prevent dependency confusion attacks. Contains no code.
+2026-12-21T03:35:10Z,spf-lookup-counter,0.1.0,,MIT,11108,"SPF lookup counter: count SPF DNS lookups against the RFC 7208 limit of 10, void lookups and PermError 'too many DNS lookups'"
+2026-12-21T03:35:52Z,tonight,0.1.1,RakTikoo,MIT,31045,Rank a list of sky targets into an observing plan for one night at one site.
+2026-12-21T03:36:03Z,fitspeek,0.1.0,RakTikoo,MIT,20246,"Turn a pile of FITS image files into contact-sheet PNGs with header stamps, for quick triage of a night's images."
+2026-12-21T03:42:36Z,pinkypromise-ai,0.0.1,Abhinav Sood,,5481,Work in progress: verify AI agent claims against real records.
+2026-12-21T03:44:30Z,dov-sig-eeg,0.1.0,dov,MIT,49449,"Multimodal EEG + ECG epilepsy analysis toolkit: zero-phase denoising, three-stage biomarkers, 154-dim spectral-spatial features and PyTorch seizure detection models"
+2026-12-21T03:44:44Z,bowline-language,4.5.1,Seif Hamza,MIT,141838,Bowline: a small language that refuses to guess. Type it in a terminal and it runs on your computer.
+2026-12-21T03:47:11Z,dns-spf-dmarc-check,0.1.0,,MIT,9031,"Zero-dependency offline SPF (RFC 7208), DMARC (RFC 7489), and DKIM TXT record parser, email authentication security grader, and disposable/role-based email hygiene checker for Python."
+2026-12-21T03:48:49Z,varna,0.4.0,David256 <wasterdavid@gmail.com>,,185055,Python implementation for the Telegram Bot API (asynchronous)
+2026-12-21T03:50:00Z,event-spec-amplitude,0.7.0,Dejan Radmanovic,Apache-2.0,12676,Amplitude provider for the event-spec Python runtime
+2026-12-21T03:51:31Z,pristine-sdk,0.1.0,Isaacus,LicenseRef-MITNC-1.0,1386737,Generates Python and TypeScript SDKs from an OpenAPI spec and a config.
+2026-12-21T03:53:35Z,event-spec-provider,0.7.0,Dejan Radmanovic,Apache-2.0,11286,event-spec server provider for the event-spec Python runtime: forwards every call to an event-spec server
+2026-12-21T03:55:13Z,semantic-agent,0.1.0b2,Puyu Wang and other contributors,Apache-2.0,2020920,Agents that work on OWL ontologies through a shared toolbox
+2026-12-21T03:59:26Z,pxr-usd-lux-dev,26.11,,,33509860,C++ headers and CMake config for developing with pxr-usd-lux
+2026-12-21T04:01:34Z,leancent,0.2.1,,Apache-2.0,46684,Type-safe money with proven split totals (leanfran Python bindings)
+2026-12-21T04:04:27Z,sigw,0.1.0,,Apache-2.0,381686,"sigw: production tools for AI agents, with least privilege enforced per tool"
+2026-12-21T04:06:40Z,silkline,0.1.0,Silkline <hello@silklinedata.com>,MIT,12300,"Live data from Xiaohongshu, Douyin, Weibo, Taobao, TikTok and 30 more platforms through one API. Pay per record."
+2026-12-21T04:07:39Z,phoneflow,0.0.1,Phoneflow,Apache-2.0,11124,Phoneflow Python SDK
+2026-12-21T04:09:38Z,citeable-sdk,0.1.0,Citeable LLC,MIT,37626,"Official Python client for the Citeable API: web search with full page text, page extraction, site maps and site crawls for AI agents and RAG."
+2026-12-21T04:10:00Z,citeable-mcp,0.1.0,Citeable LLC,MIT,22219,"MCP server for Citeable: live web and news search with full page text, page reading, site maps and site crawls for Claude, Cursor and other MCP clients."
+2026-12-21T04:10:06Z,llm-prompt-injection-test-pack,0.3.0,CodesDevs,MIT,132904,Zero-dependency prompt-injection scanner and evidence-bound CI regression gate for LLM workflows
+2026-12-21T04:11:17Z,nwxpresets,0.0.1a1,NuwaMatrix Team,Apache-2.0,2935,Official nwxpresets Python package (Alpha pre-release). Coming soon.
+2026-12-21T04:11:22Z,nwxhub,0.0.1a1,NuwaMatrix Team,Apache-2.0,2886,Official nwxhub Python package (Alpha pre-release). Coming soon.
+2026-12-21T04:15:32Z,receiptedit,1.0.0,ReceiptEdit <hello@receiptedit.com>,MIT,33660,"Official client for the free ReceiptEdit API: invoice and receipt PDFs, document totals and US sales tax rates."
+2026-12-21T04:18:54Z,llama-index-tools-serpent,0.1.0,Serpent Co.,,4866,Serpent web search for LlamaIndex

@@ -1,20 +1,20 @@
 {
   "list": {
     "count": 34,
-    "from": "2026-12-21T02:21:12.755704Z",
-    "path": "data/new-packages-2026-12-21T03-18-49-278724Z.csv",
-    "to": "2026-12-21T03:18:49.278724Z"
+    "from": "2026-12-21T03:18:49.278724Z",
+    "path": "data/new-packages-2026-12-21T04-19-25-535682Z.csv",
+    "to": "2026-12-21T04:19:25.535682Z"
   },
   "pending": [
     {
-      "attempts": 2,
-      "created_at": "2026-12-21T01:52:23Z",
-      "package": "nx-wapi",
-      "since": "2026-12-21T01:18:48.51786Z",
-      "version": "0.0.1"
+      "attempts": 1,
+      "created_at": "2026-12-21T03:32:51Z",
+      "package": "simple-mysql-kit",
+      "since": "2026-12-21T03:18:49.278724Z",
+      "version": "0.1.0"
     }
   ],
-  "serial": 45447390,
+  "serial": 45449089,
   "source_truncated": false,
-  "window": "2026-12-21T03:18:49.278724Z"
+  "window": "2026-12-21T04:19:25.535682Z"
 }

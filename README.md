@@ -8,45 +8,45 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 03:18 UTC
+## Latest list — 2026-12-21 04:19 UTC
 
-New packages created between 2026-12-21 02:21 UTC and 2026-12-21 03:18 UTC.
+New packages created between 2026-12-21 03:18 UTC and 2026-12-21 04:19 UTC.
 
-[Full CSV](data/new-packages-2026-12-21T03-18-49-278724Z.csv)
+[Full CSV](data/new-packages-2026-12-21T04-19-25-535682Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-12-21 02:24:01 | [unitedstats-mcp](https://pypi.org/project/unitedstats-mcp/) | 0.0.1.dev0 |  | 3.3 kB | UnitedStats is under development; no MCP server is included yet. |
-| 2026-12-21 02:25:34 | [event-spec](https://pypi.org/project/event-spec/) | 0.6.0 | Dejan Radmanovic | 34.2 kB | Python runtime for event-spec: Client, Provider and Hook protocols, context mer… |
-| 2026-12-21 02:27:21 | [pxr-usd-profiles](https://pypi.org/project/pxr-usd-profiles/) | 26.11 |  | 11.6 MB | Profile and capability schemas used in OpenUSD |
-| 2026-12-21 02:28:27 | [pxr-usd-profiles-dev](https://pypi.org/project/pxr-usd-profiles-dev/) | 26.11 |  | 12.6 MB | C++ headers and CMake config for developing with pxr-usd-profiles |
-| 2026-12-21 02:28:59 | [pykit-6107](https://pypi.org/project/pykit-6107/) | 2027.0.0a8 | Chip Boling | 223.7 kB | A logging, telemetry, and replay framework for FRC robots running python |
-| 2026-12-21 02:31:34 | [ltseq](https://pypi.org/project/ltseq/) | 0.1.0 | "Lychee Technology Inc." <inf… | 87.3 MB | Ordered sequence algebra for Python: window functions, sequential grouping and… |
-| 2026-12-21 02:33:02 | [npsn-match](https://pypi.org/project/npsn-match/) | 0.2.0 | Daffa Muhammad Zidan | 70.6 kB | Normalize and match Indonesian school names (SMAN / SMA N / SMA Negeri) to NPSN |
-| 2026-12-21 02:36:28 | [protoforge-sim](https://pypi.org/project/protoforge-sim/) | 1.19.2 | suoten <suoten@163.com> | 15.6 MB | IoT Protocol Simulation & Testing Platform - Postman for IoT |
-| 2026-12-21 02:39:44 | [browsitter](https://pypi.org/project/browsitter/) | 0.0.1 | Víctor Saldaña | 2.1 kB | A babysitter for your browser. Name reserved: the project is in its design stag… |
-| 2026-12-21 02:44:52 | [typehack](https://pypi.org/project/typehack/) | 1.0 |  | 16.0 kB | Terminal client for discovering, entering and hosting online hackathons |
-| 2026-12-21 02:47:27 | [afd-mcp](https://pypi.org/project/afd-mcp/) | 0.1.0 | QzAgent Team <support@qzagent… | 29.2 kB | MCP server for AFD (Intelligent Ticket Routing) - receives, classifies, and rou… |
-| 2026-12-21 02:49:52 | [cutout-qa](https://pypi.org/project/cutout-qa/) | 0.1.0 |  | 30.1 kB | Lightweight Python CLI to audit Amazon #FFFFFF product images, transparent PNG… |
-| 2026-12-21 02:52:15 | [taopreflight](https://pypi.org/project/taopreflight/) | 1.6.0 |  | 53.3 kB | Evidence-linked launch-readiness audit for Bittensor subnet repos. No keys, no… |
-| 2026-12-21 02:54:00 | [waveweaver-mcp](https://pypi.org/project/waveweaver-mcp/) | 1.0.0 | WaveWeaver Creator Engineerin… | 21.8 kB | Zero-dependency Model Context Protocol (MCP) server & CLI skill for AI video/au… |
-| 2026-12-21 02:56:08 | [embodied-ai-radar-mcp](https://pypi.org/project/embodied-ai-radar-mcp/) | 1.0.0 | hu-zlatan | 116.4 kB | Zero-dependency stdio MCP server & CLI for Embodied AI Radar (2,000+ curated ro… |
-| 2026-12-21 02:56:11 | [dbos-healthcheck](https://pypi.org/project/dbos-healthcheck/) | 0.1.0 | Michael Bianco | 20.2 kB | Lightweight HTTP healthcheck server for standalone DBOS background workers |
-| 2026-12-21 02:56:14 | [tricentis-automation-pack-fiori](https://pypi.org/project/tricentis-automation-pack-fiori/) | 0.3.8 | Tricentis | 1.2 MB | SAP Fiori, SAPUI5, and SAP GUI for HTML (WebGUI) technology pack for the Tricen… |
-| 2026-12-21 02:57:09 | [tricentis-automation-pack-workday](https://pypi.org/project/tricentis-automation-pack-workday/) | 0.1.8 | Tricentis | 490.5 kB | Workday selective-overlay technology pack for the Tricentis Automation SDK. |
-| 2026-12-21 02:57:40 | [ghost-claims](https://pypi.org/project/ghost-claims/) | 0.1.0 | Ghost Signal (ghost.claims) | 18.4 kB | Tiny, typed client for the public Ghost Signal EMF + entropy API — true randomn… |
-| 2026-12-21 02:58:09 | [tricentis-automation-pack-successfactors](https://pypi.org/project/tricentis-automation-pack-successfactors/) | 0.1.8 | Tricentis | 429.4 kB | SAP SuccessFactors technology pack for the Tricentis Automation SDK. |
-| 2026-12-21 02:58:59 | [tricentis-automation-pack-salesforce](https://pypi.org/project/tricentis-automation-pack-salesforce/) | 0.1.8 | Tricentis | 855.1 kB | Salesforce Lightning Experience technology pack for the Tricentis Automation SD… |
-| 2026-12-21 03:00:49 | [acestep-mlx-trainer](https://pypi.org/project/acestep-mlx-trainer/) | 0.1.0 |  | 38.6 kB | Train ACE-Step 1.5 LoRA and LoKr adapters with MLX on Apple Silicon |
-| 2026-12-21 03:02:34 | [game-assets](https://pypi.org/project/game-assets/) | 0.9.1 |  | 5.1 MB | MCP server: find free game assets (CC0, and CC-BY with the credits written for… |
-| 2026-12-21 03:04:06 | [acps-algo-flow](https://pypi.org/project/acps-algo-flow/) | 1.0.0 | ACPs AlgoFlow Labs <team@acps… | 46.2 kB | 面向中小学信息科技算法教学、编程竞赛逻辑梳理及软件工程入门，多智能体协作实现自然语言需求解析—算法步骤拆解—标准流程图生成，帮助学习者将抽象思维具象化，非水项… |
-| 2026-12-21 03:04:44 | [acps-algo-viz](https://pypi.org/project/acps-algo-viz/) | 1.0.0 | ACPs AlgoViz Labs <team@acps-… | 41.9 kB | 服务于中学信息科技算法教学、大学数据结构入门及编程面试复习，多智能体协作完成数据序列状态追踪—排序/查找步骤推演—时间空间复杂度分析，让抽象算法过程可视化、可… |
-| 2026-12-21 03:04:54 | [warmctx](https://pypi.org/project/warmctx/) | 0.1.1 | Richard Nevins <199857673+rjn… | 96.3 kB | Multi-session context caching for local LLM inference: a session-aware KV cache… |
-| 2026-12-21 03:11:03 | [tam-knowledge](https://pypi.org/project/tam-knowledge/) | 0.1.0 |  | 98.1 kB | TAM 本地知识仓库：抓取多源证据，按 uid / 实例 ID 检索并输出解决方案 |
-| 2026-12-21 03:11:11 | [marketsince](https://pypi.org/project/marketsince/) | 0.1.0 | "MarketSince (San Pratobornum… | 26.0 kB | Zero-dependency Python client for the MarketSince MCP API (US economic history,… |
-| 2026-12-21 03:11:33 | [headroom-control-plane-client](https://pypi.org/project/headroom-control-plane-client/) | 0.4.6 |  | 143.5 kB | Headroom proxy extension and onboarding CLI for the control plane. |
-| 2026-12-21 03:11:33 | [nkuase_hello_package](https://pypi.org/project/nkuase_hello_package/) | 0.1.0 |  | 2.2 kB | A small hello package for a PyPI publishing lesson. |
-| 2026-12-21 03:11:35 | [headroom-enterprise-cli](https://pypi.org/project/headroom-enterprise-cli/) | 0.1.0 |  | 2.1 kB | Headroom Enterprise CLI bootstrap package. |
-| 2026-12-21 03:11:56 | [argos-zh-en-model](https://pypi.org/project/argos-zh-en-model/) | 0.1.2 |  | 148.9 MB | Bundles the Argos Translate Chinese to English (zh -> en) language model so it… |
-| 2026-12-21 03:16:09 | [polms](https://pypi.org/project/polms/) | 0.3.0 | Mohammad Hafidz Rafi' Rabbani | 63.5 kB | CLI and MCP server for LMS State Polytechnic of Malang (Polinema) |
-| 2026-12-21 03:16:48 | [python-lib-tmobile-poptoken-builder](https://pypi.org/project/python-lib-tmobile-poptoken-builder/) | 0.0.1 | tmopy28e5 | 1.7 kB | Marker package for the T-Mobile TAAP PoP token builder name (harmless; callback… |
+| 2026-12-21 01:52:23 | [nx-wapi](https://pypi.org/project/nx-wapi/) | 0.0.3 | svcdevops | 1.2 kB | Name reserved by svcdevops to prevent dependency confusion attacks. Contains no… |
+| 2026-12-21 03:20:47 | [geo-readonly-mcp](https://pypi.org/project/geo-readonly-mcp/) | 0.1.0 | HYNCM | 101.4 kB | Lightweight Read-Only Spatial MCP Server (PostGIS 3.6 / DuckDB 2.0 + H3 + GDAL/… |
+| 2026-12-21 03:21:10 | [solstrel-content](https://pypi.org/project/solstrel-content/) | 1.0.0 | Solstrel Labs | 16.4 kB | Fast, local CPU multilingual content-moderation guardrail (7-head multi-label Q… |
+| 2026-12-21 03:23:46 | [tanglepy-rs](https://pypi.org/project/tanglepy-rs/) | 0.0.1 | Artitapheiont | 10.7 kB | A not very great transpiler of python to rust. |
+| 2026-12-21 03:27:22 | [flect-sdk](https://pypi.org/project/flect-sdk/) | 0.1.0 | Flect | 83.0 kB | Official Flect API client: every action of the Flect WhatsApp, Instagram and Me… |
+| 2026-12-21 03:28:22 | [pxr-usd-lux](https://pypi.org/project/pxr-usd-lux/) | 26.11 |  | 29.1 MB | Lighting schemas used in OpenUSD |
+| 2026-12-21 03:29:14 | [routekey](https://pypi.org/project/routekey/) | 1.0.0 | Tomás Correia | 576.5 kB | Global GPS-free driving video and trajectory geolocation from OpenStreetMap roa… |
+| 2026-12-21 03:32:36 | [simullus](https://pypi.org/project/simullus/) | 0.0.1 | "Simullus, Inc." <jerry@simul… | 6.9 kB | Simullus — On-Premises Sim-to-Real Calibration & OOD Reliability Layer for Engi… |
+| 2026-12-21 03:34:28 | [nx-wappversion](https://pypi.org/project/nx-wappversion/) | 0.0.2 | svcdevops | 1.3 kB | Name reserved by svcdevops to prevent dependency confusion attacks. Contains no… |
+| 2026-12-21 03:34:29 | [nx-waudit](https://pypi.org/project/nx-waudit/) | 0.0.2 | svcdevops | 1.2 kB | Name reserved by svcdevops to prevent dependency confusion attacks. Contains no… |
+| 2026-12-21 03:35:10 | [spf-lookup-counter](https://pypi.org/project/spf-lookup-counter/) | 0.1.0 |  | 11.1 kB | SPF lookup counter: count SPF DNS lookups against the RFC 7208 limit of 10, voi… |
+| 2026-12-21 03:35:52 | [tonight](https://pypi.org/project/tonight/) | 0.1.1 | RakTikoo | 31.0 kB | Rank a list of sky targets into an observing plan for one night at one site. |
+| 2026-12-21 03:36:03 | [fitspeek](https://pypi.org/project/fitspeek/) | 0.1.0 | RakTikoo | 20.2 kB | Turn a pile of FITS image files into contact-sheet PNGs with header stamps, for… |
+| 2026-12-21 03:42:36 | [pinkypromise-ai](https://pypi.org/project/pinkypromise-ai/) | 0.0.1 | Abhinav Sood | 5.5 kB | Work in progress: verify AI agent claims against real records. |
+| 2026-12-21 03:44:30 | [dov-sig-eeg](https://pypi.org/project/dov-sig-eeg/) | 0.1.0 | dov | 49.4 kB | Multimodal EEG + ECG epilepsy analysis toolkit: zero-phase denoising, three-sta… |
+| 2026-12-21 03:44:44 | [bowline-language](https://pypi.org/project/bowline-language/) | 4.5.1 | Seif Hamza | 141.8 kB | Bowline: a small language that refuses to guess. Type it in a terminal and it r… |
+| 2026-12-21 03:47:11 | [dns-spf-dmarc-check](https://pypi.org/project/dns-spf-dmarc-check/) | 0.1.0 |  | 9.0 kB | Zero-dependency offline SPF (RFC 7208), DMARC (RFC 7489), and DKIM TXT record p… |
+| 2026-12-21 03:48:49 | [varna](https://pypi.org/project/varna/) | 0.4.0 | David256 <wasterdavid@gmail.c… | 185.1 kB | Python implementation for the Telegram Bot API (asynchronous) |
+| 2026-12-21 03:50:00 | [event-spec-amplitude](https://pypi.org/project/event-spec-amplitude/) | 0.7.0 | Dejan Radmanovic | 12.7 kB | Amplitude provider for the event-spec Python runtime |
+| 2026-12-21 03:51:31 | [pristine-sdk](https://pypi.org/project/pristine-sdk/) | 0.1.0 | Isaacus | 1.4 MB | Generates Python and TypeScript SDKs from an OpenAPI spec and a config. |
+| 2026-12-21 03:53:35 | [event-spec-provider](https://pypi.org/project/event-spec-provider/) | 0.7.0 | Dejan Radmanovic | 11.3 kB | event-spec server provider for the event-spec Python runtime: forwards every ca… |
+| 2026-12-21 03:55:13 | [semantic-agent](https://pypi.org/project/semantic-agent/) | 0.1.0b2 | Puyu Wang and other contribut… | 2.0 MB | Agents that work on OWL ontologies through a shared toolbox |
+| 2026-12-21 03:59:26 | [pxr-usd-lux-dev](https://pypi.org/project/pxr-usd-lux-dev/) | 26.11 |  | 33.5 MB | C++ headers and CMake config for developing with pxr-usd-lux |
+| 2026-12-21 04:01:34 | [leancent](https://pypi.org/project/leancent/) | 0.2.1 |  | 46.7 kB | Type-safe money with proven split totals (leanfran Python bindings) |
+| 2026-12-21 04:04:27 | [sigw](https://pypi.org/project/sigw/) | 0.1.0 |  | 381.7 kB | sigw: production tools for AI agents, with least privilege enforced per tool |
+| 2026-12-21 04:06:40 | [silkline](https://pypi.org/project/silkline/) | 0.1.0 | Silkline <hello@silklinedata.… | 12.3 kB | Live data from Xiaohongshu, Douyin, Weibo, Taobao, TikTok and 30 more platforms… |
+| 2026-12-21 04:07:39 | [phoneflow](https://pypi.org/project/phoneflow/) | 0.0.1 | Phoneflow | 11.1 kB | Phoneflow Python SDK |
+| 2026-12-21 04:09:38 | [citeable-sdk](https://pypi.org/project/citeable-sdk/) | 0.1.0 | Citeable LLC | 37.6 kB | Official Python client for the Citeable API: web search with full page text, pa… |
+| 2026-12-21 04:10:00 | [citeable-mcp](https://pypi.org/project/citeable-mcp/) | 0.1.0 | Citeable LLC | 22.2 kB | MCP server for Citeable: live web and news search with full page text, page rea… |
+| 2026-12-21 04:10:06 | [llm-prompt-injection-test-pack](https://pypi.org/project/llm-prompt-injection-test-pack/) | 0.3.0 | CodesDevs | 132.9 kB | Zero-dependency prompt-injection scanner and evidence-bound CI regression gate… |
+| 2026-12-21 04:11:17 | [nwxpresets](https://pypi.org/project/nwxpresets/) | 0.0.1a1 | NuwaMatrix Team | 2.9 kB | Official nwxpresets Python package (Alpha pre-release). Coming soon. |
+| 2026-12-21 04:11:22 | [nwxhub](https://pypi.org/project/nwxhub/) | 0.0.1a1 | NuwaMatrix Team | 2.9 kB | Official nwxhub Python package (Alpha pre-release). Coming soon. |
+| 2026-12-21 04:15:32 | [receiptedit](https://pypi.org/project/receiptedit/) | 1.0.0 | ReceiptEdit <hello@receiptedi… | 33.7 kB | Official client for the free ReceiptEdit API: invoice and receipt PDFs, documen… |
+| 2026-12-21 04:18:54 | [llama-index-tools-serpent](https://pypi.org/project/llama-index-tools-serpent/) | 0.1.0 | Serpent Co. | 4.9 kB | Serpent web search for LlamaIndex |
