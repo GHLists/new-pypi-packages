@@ -1,0 +1,26 @@
+created_at,package,version,author,license,size,summary
+2026-12-21T01:22:39Z,weavecheck,0.1.0,Felix Schnabel,MIT,63136,"Property-based testing for DataWeave scripts and modules, on a real DataWeave engine"
+2026-12-21T01:26:50Z,mrmpy,0.8.1,Alessandro Alberto Oliva <alessandro.oliva@lns.infn.it>,MIT,419788,"Modified R-matrix calculation of THM half-off-energy-shell (HOES) cross sections, designed as a forward model for emcee MCMC fits"
+2026-12-21T01:28:46Z,vacpack,0.1.0,Vacpack Contributors,MIT,17282709,Hermetic standalone Python executables and relocatable archives.
+2026-12-21T01:29:53Z,fracture-ai,0.1.0,Rithik Samanthula,Apache-2.0,6218324,"Find exactly where your vision model breaks: adaptive failure search, counterfactual testing and visual debugging for 2D and 3D models."
+2026-12-21T01:40:34Z,pxr-usd-proc,26.11,,,2882556,Procedural schemas used in OpenUSD
+2026-12-21T01:41:36Z,xaiurag,0.9.0,"""Sebyone S.r.l. — development team"" <developers@sebyone.it>",xaiurag — Public Domain Dedication ================================== The author disclaims copyrigh…,53555214,"Synchronous embedded vector store with a custom binary store and standalone brute-force/HNSW indexes, shaped after the OpenAI Vector Stores API."
+2026-12-21T01:41:40Z,pxr-usd-proc-dev,26.11,,,3448516,C++ headers and CMake config for developing with pxr-usd-proc
+2026-12-21T01:42:00Z,entaip,0.1.0,smart_long,MIT,1540578,sample agent tool
+2026-12-21T01:43:15Z,gribstream,0.1.0,GribStream,MIT,42707,"GribStream weather API client for historical forecasts, model runs and ensemble data"
+2026-12-21T01:45:41Z,deepagents-docker-backend,0.1.0,leoforever,MIT,33244,"Production-grade Docker execution backend for Deep Agents — exec-stream channel, dual-layer timeouts, OOM/truncation semantics, remote docker hosts, audit ledger."
+2026-12-21T01:46:13Z,shipju,0.2.4,Kauan M.,,26854,The Release Assistent
+2026-12-21T01:52:30Z,rockcode,0.1.0,TREMAIR LTD,LicenseRef-Tremair-Proprietary-Beta,35688889,RockCode by Tremair: local-first AI software engineering and cybersecurity agent
+2026-12-21T01:59:28Z,ghostrelay,0.1.13,Ghostrelay contributors,MIT,8907,Telegram bot for automated news delivery and short-link relay.
+2026-12-21T02:02:13Z,fontpkg-palanquin,1.1,,OFL-1.1,1512614,"Palanquin font family, packaged for Python by fontpkg"
+2026-12-21T02:02:18Z,fontpkg-host-grotesk,1.3,,OFL-1.1,94993,"Host Grotesk font family, packaged for Python by fontpkg"
+2026-12-21T02:02:21Z,fontpkg-fira-mono,3.206,,OFL-1.1,277517,"Fira Mono font family, packaged for Python by fontpkg"
+2026-12-21T02:02:23Z,fontpkg-afacad,1.0,,OFL-1.1,121920,"Afacad font family, packaged for Python by fontpkg"
+2026-12-21T02:03:17Z,kingfar-bcilab,0.1.0,Kingfar,MIT,6884,Convert between signed time offsets and sample indices at a fixed sampling rate.
+2026-12-21T02:03:19Z,kingfar-tslab,0.1.0,Kingfar,MIT,7292,"Detect gaps, repeated samples, reversed timestamps and short intervals in a time series."
+2026-12-21T02:03:21Z,kingfar-ergodp,0.1.0,Kingfar,MIT,7872,"Inventory dataset files by relative path and size, optionally with streamed SHA-256 checksums."
+2026-12-21T02:03:23Z,kingfar-fnirslab,0.1.0,Kingfar,MIT,7119,Subtract a per-channel baseline mean from aligned numeric time series.
+2026-12-21T02:03:29Z,pxr-usd-lod,26.11,,,11381516,Level of detail schemas used in OpenUSD
+2026-12-21T02:04:46Z,mintop,0.1.0,Alan Mathew Joby,MIT,10301,"Small, readable top-p (nucleus) and min-p sampling in NumPy"
+2026-12-21T02:07:53Z,pxr-usd-lod-dev,26.11,,,13271920,C++ headers and CMake config for developing with pxr-usd-lod
+2026-12-21T02:08:55Z,sparkray,0.2.0,SparkRay,MIT,117890,"Official Python client for SparkRay — image, video, audio and text generation behind one API."
