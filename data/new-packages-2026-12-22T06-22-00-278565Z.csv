@@ -1,0 +1,33 @@
+created_at,package,version,author,license,size,summary
+2026-12-22T05:21:27Z,exalt-engine,0.1.0,,MIT AND LGPL-2.0-only,47387011,MCP server that lets your own AI theorycraft Path of Exile 2 builds and test them with Path of Building's real game math.
+2026-12-22T05:26:02Z,zoma-ads-mcp,1.0.0,"""AgentWeb, Inc."" <support@agentweb.pro>",MIT,31502,"Zoma: Google Ads MCP with write access (Meta, Google, X). Changes to ads are previewed first."
+2026-12-22T05:27:41Z,whyhang,0.1.0,Harsh Sharma,Apache-2.0,59216,Check on a CPU that every rank gets the same number of batches in multi-GPU PyTorch training.
+2026-12-22T05:28:52Z,ctrlstep,0.0.3,,Apache-2.0,6354727,"Native dependency graphs, bounded parallel work and local or durable workflows"
+2026-12-22T05:30:48Z,vcc-engine,1.2.0,SriGen Media <srikant@srigenmedia.com>,MIT,29681,Zero-IP CLI & Remote MCP bridge for SriGenMedia Verifiable Capability Capsules (vcc.srigenmedia.com)
+2026-12-22T05:30:50Z,rattle-init,0.1.0,,Apache-2.0,20621,Create a Bazel Rattle library with an example contract and AnTT proof setup
+2026-12-22T05:30:52Z,rattle-goals,0.3.1,,Apache-2.0,22929,Extract structured open goals from Rattle diagnostics
+2026-12-22T05:30:55Z,rattle-contracts,0.3.0,,Apache-2.0,41428,Inspect and compare Rattle function signatures and contracts offline
+2026-12-22T05:31:03Z,kumibase,0.1.0,Algomix Inc. <support@algomix.jp>,MIT,94029,"Offline Japanese business apps, CSV migration and approval workflows"
+2026-12-22T05:31:08Z,securehive-saas-telemetry,0.1.0,SecureHive <engineering@securehive.ai>,Apache-2.0,101940,"SecureHive SaaS Telemetry SDK: SaaS vendors send signed, OCSF-shaped security events to their customers' SecureHive tenants and SIEMs."
+2026-12-22T05:31:26Z,flowgram-sdk,1.0.0,Flowgram <support@flowgram.kz>,MIT,12190,"Official zero-dependency Python SDK for Flowgram Omnichannel Social, Messaging, Drip Sequences & Ads API + Remote MCP Bridge"
+2026-12-22T05:35:39Z,jarlift,0.1.0,Kyle Gruel,MIT,112757,"Read one domain's cookies from a local browser profile, in memory"
+2026-12-22T05:35:49Z,onebudgetspec-ui-cli,0.1.0,,,1398138,The onebudgetspec-ui binary: budget history and trends for onebudgetspec.
+2026-12-22T05:36:09Z,sker-cli,0.3.0,ai-timer,Apache-2.0,94659120,Sker CLI: offline-first architectural rule engine and agent gate for AI coding agents
+2026-12-22T05:36:16Z,dragonscan,0.1.1,Mystic Coders,Apache-2.0,116978,"Is your codebase ready for AI agents? Local, read-only readiness scan."
+2026-12-22T05:38:24Z,nimaki,0.3.0,,MIT,18200535,"Mermaid text to SVG diagrams, with no browser and no Node: nimaki, a port of Pele to Nim"
+2026-12-22T05:39:55Z,jupyterlab-course-kit,0.3.1,,BSD-3-Clause,326014,"Course kit for JupyterLab / JupyterLite: a play button on each cell for narration audio, plus a course theme."
+2026-12-22T05:42:47Z,parrotfish,0.1.0,Geoff Walmsley,GPL-3.0-only,6926971,"Length-based fish stock assessment (ELEFAN and more), a Rust port of the R package TropFishR"
+2026-12-22T05:44:35Z,hearthmem,0.3.1,Ishaan Venkat,MIT,504327,Local-first memory engine for voice assistants. Memory that stays home.
+2026-12-22T05:45:17Z,urdu,0.0.1,Falcon Informatics,GPL-3.0-or-later,45630,"Urdu Language Resources & Digital Utilities - a Python framework for Urdu language processing, computational linguistics and digital text intelligence."
+2026-12-22T05:47:36Z,pqc-cbom-mcp,1.0.0,SriGen Media <srikant@srigenmedia.com>,MIT,31204,Post-Quantum Cryptography CBOM (CycloneDX 1.6) & TLS 1.3 X25519MLKEM768 MCP App server
+2026-12-22T05:47:41Z,bharatstatute,1.0.0,SriGen Media <srikant@srigenmedia.com>,MIT,12994,"Zero-IP Python CLI & Remote MCP bridge for BharatStatute India statutory compliance (DPDP 2025, CERT-In, MeitY SGI, FEMA EDF)"
+2026-12-22T05:47:44Z,srigen-mcpgate,1.0.0,SriGen Media <srikant@srigenmedia.com>,MIT,14415,Zero-IP OWASP MCP Top 10 & OAuth 2.1 PKCE security probe CLI and Remote MCP client for MCPGate (mcpgate.srigenmedia.com)
+2026-12-22T05:59:16Z,ndtorch,0.2.0,Kevin Cutler <kevinjohncutler@outlook.com>,BSD-3-Clause,248515,"Fast, reproducible PyTorch operations in 1 to 4 dimensions, for NVIDIA and Apple GPUs"
+2026-12-22T06:01:15Z,koolgee,0.3.1,,BSD-3-Clause,174041,"JupyterLab for courses: narrated lessons, a course home and a friendly theme."
+2026-12-22T06:10:43Z,redrelay-py,1.0.1,Chandan Tripathy,Proprietary Use-Only,10840,Zero-dependency Python SDK for RedRelay Edge Redis Cloud (reads REDRELAY_URI)
+2026-12-22T06:13:11Z,pipecat-fonadalabs,0.1.0,FonadaLabs,BSD-2-Clause,50919,FonadaLabs speech-to-text and text-to-speech services for Pipecat
+2026-12-22T06:15:24Z,pytauri-next,0.9.0,Sean Wang <126865849+WSH032@users.noreply.github.com>,Apache-2.0,104291,Tauri binding for Python through Pyo3.
+2026-12-22T06:20:04Z,cardis,2.0.0a1,Alan Daniel Salas Parada <alandanielsalas@gmail.com>,AGPL-3.0-only,2136303,"CARDIS (CAD And Relative Dimensions In Solids): reader for CATIA V5 .CATPart/.CATProduct binaries, built by evidence-driven reverse engineering."
+2026-12-22T06:20:05Z,auth0-ai-mcp,1.0.0b0,Auth0,Apache-2.0,48090,"Auth0 authentication helpers for MCP servers, built on auth0-api-python."
+2026-12-22T06:20:36Z,runner-media,0.2.0,,MIT,6717,Server-side Python client for playable media and narrated stories
+2026-12-22T06:20:46Z,dj3admin,0.1.0,three-kinds <3179158552@qq.com>,MIT,10425,Some personal utility tools built on Django Admin.
