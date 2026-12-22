@@ -1,20 +1,27 @@
 {
   "list": {
-    "count": 41,
-    "from": "2026-12-22T07:21:13.62202Z",
-    "path": "data/new-packages-2026-12-22T08-18-46-263876Z.csv",
-    "to": "2026-12-22T08:18:46.263876Z"
+    "count": 52,
+    "from": "2026-12-22T08:18:46.263876Z",
+    "path": "data/new-packages-2026-12-22T09-18-49-565182Z.csv",
+    "to": "2026-12-22T09:18:49.565182Z"
   },
   "pending": [
     {
-      "attempts": 3,
+      "attempts": 1,
+      "created_at": "2026-12-22T09:12:44Z",
+      "package": "hurq",
+      "since": "2026-12-22T08:18:46.263876Z",
+      "version": null
+    },
+    {
+      "attempts": 4,
       "created_at": "2026-12-22T06:00:05Z",
       "package": "livekit-plugins-polyai",
       "since": "2026-12-22T05:18:50.621665Z",
       "version": null
     }
   ],
-  "serial": 45515538,
+  "serial": 45517977,
   "source_truncated": false,
-  "window": "2026-12-22T08:18:46.263876Z"
+  "window": "2026-12-22T09:18:49.565182Z"
 }

@@ -1,0 +1,53 @@
+created_at,package,version,author,license,size,summary
+2026-12-22T08:19:31Z,threers,0.1.5,Eugene Hauptmann,MIT AND Apache-2.0,24684430,"Drop-in three.js-shaped 3D toolkit for Python — headless wgpu render, math, animation, physics, finite and boundary elements"
+2026-12-22T08:21:52Z,openjiuwen-finance-digital-avatar,0.0.1,,,395953,OpenJiuwen 金融解决方案特性包
+2026-12-22T08:22:14Z,holdshort,0.34.0,Julian Phillips,Apache-2.0,624269,"A seatbelt for AI coding agents: routine work runs, risky actions wait for you, the dangerous few are refused."
+2026-12-22T08:23:42Z,cortex-meow,1.2.2,,,80012,Lean persistent graph memory MCP server for AI coding agents
+2026-12-22T08:28:07Z,scoop-literature,0.1.0,Roland Herzog <roland.herzog@iwr.uni-heidelberg.de>,MIT,951159,"Fetch, check, clean and update bibliographic records for BibLaTeX (legacy BibTeX on request), and download the PDFs of the references"
+2026-12-22T08:28:12Z,gpuq-cli,0.1.0,BenDLH,MIT,202128,"Start new work while your GPU is busy: a GPU job queue for coding agents, scripts and you, on one Windows PC."
+2026-12-22T08:29:12Z,py-rattle-bridge,0.0.1,,,5186,Run compiled Rattle programs from Python using text or JSON over standard I/O
+2026-12-22T08:30:09Z,fusen-community,0.1.0a4,Fusen contributors <hello@fusensec.dev>,AGPL-3.0-or-later,1407543,Fusen Community — open-source SAST + DAST + SCA + secrets scanner
+2026-12-22T08:30:25Z,pyrattl,0.0.1,,,5111,Run compiled Rattle programs from Python using text or JSON over standard I/O
+2026-12-22T08:31:08Z,rattlex-python,0.1.0,,,592487,Build native CPython extensions from annotated Rattlex functions
+2026-12-22T08:31:17Z,pboot-i18n,0.1.0,,Apache-2.0,16321,Python 家族的 国际化统一抽象：locale 解析/回退链/渲染/请求级绑定（对齐家族 I18N-BEHAVIOR 规范 U01~U20）
+2026-12-22T08:32:09Z,anycore,0.1.0,Jeeha Kim,Apache-2.0,154443,"One agent runtime core for any cloud and any framework: AWS Bedrock, Azure OpenAI and Google Vertex AI behind a single interface, with adapters for LangGraph, Strands and CrewAI."
+2026-12-22T08:32:48Z,style23,1.0.0,,,3424,CSS style library
+2026-12-22T08:33:27Z,unitares,5.1.0,Kenny Wang,Apache-2.0,10429998,"UNITARES single-operator federation kernel: agent identity, claims and evidence, review, outcomes, and reconstruction over MCP"
+2026-12-22T08:34:51Z,stl-cli,0.1.1,,,1684074,"A tiny keyword store for people and agents: words, word+word connections, BM25 search"
+2026-12-22T08:35:44Z,popidd-trim,0.1.0,Ferran <fercr@tuta.io>,Apache-2.0,31922,"Fast, robust tissue segmentation for brightfield histopathology images (H&E and H-DAB)"
+2026-12-22T08:37:07Z,ecvt,2.1.0,,MIT,1263081,AI Quality Engineering Platform — multi-agent edge-case validation
+2026-12-22T08:37:14Z,pboot-context,0.1.0,,Apache-2.0,14020,Python 家族的 请求上下文统一抽象：键值容器、快照跨线程传递、渲染与脱敏（对齐家族 CONTEXT-BEHAVIOR 规范 E01~E20）
+2026-12-22T08:37:59Z,pboot-http,0.1.0,,Apache-2.0,16958,Python 家族的 HTTP 客户端统一抽象：方法/URL/头校验、查询编解码、重试判定、状态映射（对齐家族 HTTP-CLIENT-BEHAVIOR 规范 P01~P20）
+2026-12-22T08:38:12Z,osa-fireredasr,0.1.0,,Apache-2.0,27757,"FireRedASR (Mandarin, dialects, English, lyrics; AED / LLM) engine extension for OpenSpeechAPI"
+2026-12-22T08:38:48Z,pboot-scheduler,0.1.0,,Apache-2.0,18581,Python 家族的 定时任务调度统一抽象：cron 解析/下一次触发、misfire 与并发策略、分片与幂等、异常隔离（对齐家族 SCHEDULER-BEHAVIOR 规范 H01~H20）
+2026-12-22T08:38:54Z,rongagent-sandbox,0.0.0,,Apache-2.0,3137,"Name reserved for the RongAgent SDK sandbox package. The real package is installed from the RongAgent SDK git repository, not from PyPI."
+2026-12-22T08:40:46Z,amrit-mqtt-publisher,1.1.0,LUBAC,,32736,
+2026-12-22T08:43:31Z,mjnax,0.2.0,Tolga Ok,MIT AND Apache-2.0,227987,MuJoCo environments and offline datasets as JAX components.
+2026-12-22T08:45:16Z,rongagent-sdk,0.0.0,,Apache-2.0,2529,"Name reserved for the RongAgent SDK. The real packages are installed from the RongAgent SDK git repository at a release tag, not from PyPI."
+2026-12-22T08:45:59Z,rongagent,0.0.0,,Apache-2.0,2465,"Name reserved for the RongAgent SDK. The real packages are installed from the RongAgent SDK git repository at a release tag, not from PyPI."
+2026-12-22T08:46:19Z,wiley-scraper,0.1.0,Buğrahan Saka,MIT,29573,"Scrape Wiley Online Library issue tables of contents, lists of issues and article metadata (titles, authors, DOIs, access type) with Python."
+2026-12-22T08:48:02Z,advanced-hybrid-rag,1.4.1,Shashank <shashanksingh631@gmail.com>,MIT,160293,"Open-source production Hybrid RAG engine combining BM25, isolated ChromaDB, FlashRank reranking, and Groq/Ollama streaming with FastAPI and Streamlit."
+2026-12-22T08:50:24Z,sterlingcite-ai-exposure,1.0.0,Vinayak Pandey <hello@sterlingcite.com>,MIT,9158,Zero-dependency Python model for estimating B2B organic search traffic and new ARR exposed to AI-summarized search results.
+2026-12-22T08:53:27Z,donglaotts-rs,0.1.0,,MIT,405504,DongLao-TTS on the CPU with the Rust runtime: Vietnamese + English text-to-speech from GGUF weights.
+2026-12-22T08:54:02Z,lesto,0.6.6,the Lesto authors,Apache-2.0,1482140,"A minimal, local, Jira-like tracker for people and their AI agents, with an MCP server."
+2026-12-22T08:54:03Z,voice-conversion-claim-audit,0.1.0,,MIT,19902,Local documentation promise checker
+2026-12-22T08:54:12Z,beat-tracking-claim-audit,0.1.0,,MIT,19755,Offline documentation claim checker
+2026-12-22T08:54:20Z,image-captioning-claim-audit,0.1.0,Documentation claim auditor contributors,MIT,22127,Offline documentation claim auditor
+2026-12-22T08:54:28Z,visual-question-answering-claim-audit,0.1.0,,MIT,22228,Offline documentation claim auditor
+2026-12-22T08:54:34Z,falak-ml,0.6.0,,SUL-1.0 AND Apache-2.0 AND MIT,8913695,"Train, compare and update time series forecasts. Detect leakage, score direction and calibrate uncertainty with release-aware backtests."
+2026-12-22T08:56:44Z,flow-embed,0.1.0rc7,,Apache-2.0,32639429,Flow embedded in a Python process: cells checked and run against typed Python functions.
+2026-12-22T08:58:47Z,facto-rust,0.2.1,Benjamin HIN,MIT,3506851,"Factor analysis (PCA, CA, MCA) in Rust, validated against FactoMineR."
+2026-12-22T09:00:19Z,claudex-swap,0.2.0,"Claudex-swap contributors, Onur Cetinkol (original claude-swap)",MIT,2068839,Multi-account switcher for Claude Code and Codex CLI
+2026-12-22T09:00:50Z,shopee-skynet-de-remote-mcp,0.0.0,sc,BSD License,2548,A small example package
+2026-12-22T09:00:56Z,jkrc,0.0.2,Miguel Villa Floran,,2373,Add your description here
+2026-12-22T09:00:58Z,gello_software,0.0.2,Miguel Villa Floran,,2538,Add your description here
+2026-12-22T09:07:45Z,sheet2pg,0.1.4,,MIT,9906,Load Excel sheets into PostgreSQL tables and run queries with one small class
+2026-12-22T09:08:15Z,python-trino-client-otel-instrumentation,0.2.0,TomyCatomy,Apache-2.0,36832,Unofficial OpenTelemetry instrumentation for the Trino Python client
+2026-12-22T09:11:25Z,accelbyte-py-sdk-service-dshub,1.0.1,,MIT,14969,AccelByte Python SDK v2 dshub WebSocket service (generated).
+2026-12-22T09:12:18Z,esp-gpio-tool,0.2.0,Espressif Systems,Apache-2.0,178233,ESP GPIO Tool
+2026-12-22T09:12:20Z,accelbyte-py-sdk-service-watchdog,1.0.1,,MIT,9795,AccelByte Python SDK v2 watchdog WebSocket service (generated).
+2026-12-22T09:12:23Z,accelbyte-py-sdk-wrappers,1.0.1,,MIT,62381,AccelByte Python SDK v2 wrapper layer: handwritten helpers above the generated services.
+2026-12-22T09:16:27Z,earnings-anatomy,0.1.0,Earnings Anatomy <earningsanatomy@gmail.com>,MIT,12249,Official Python SDK for the Earnings Anatomy SEC 10-K/10-Q & Income Statement REST API.
+2026-12-22T09:16:46Z,odoo-addon-keycloak_base,18.0.1.0.0,Mint System GmbH,AGPL-3,423428,Sync contact data between Odoo and Keycloak.
+2026-12-22T09:17:54Z,indexer-lab,0.2.1,Simo Ka,MIT,165698,"A self-hosted indexer for EVM, Bitcoin, Litecoin, Dogecoin and Solana: address history from your own nodes, every block checked before it is stored. No explorer, no hosted API."
+2026-12-22T09:18:04Z,cytotoxicvision,1.0.0,Elephes Sung,MIT,366978,"Microscopy mask correction in a desktop window or browser, with Python, Jupyter and napari launch"
