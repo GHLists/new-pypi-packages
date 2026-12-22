@@ -1,0 +1,63 @@
+created_at,package,version,author,license,size,summary
+2026-12-22T15:21:29Z,langchain-nodehelix,0.1.1,NodeHelix by Metatech <contact@nodehelix.io>,MIT,12276,"Use DeepSeek, GLM and Seed chat models in LangChain with one NodeHelix API key: streaming, tools and structured output"
+2026-12-22T15:21:44Z,llm-nodehelix,0.1.1,NodeHelix by Metatech <contact@nodehelix.io>,MIT,10346,"Use DeepSeek, GLM and Seed models from your terminal with the LLM command line tool and one NodeHelix API key"
+2026-12-22T15:24:17Z,langchain-meko,0.1.0,Yugabyte,Apache-2.0,36979,"Meko, the context engine for AI agents, for LangChain: one middleware gives an agent memory across sessions."
+2026-12-22T15:24:22Z,auroraview-3dsmax,0.1.2,,MIT,27017,Native Autodesk 3ds Max Qt integration for AuroraView
+2026-12-22T15:24:47Z,agent-data-desk,0.1.0,,MIT,22056,"Data tools for AI agents: crypto regime, token and LP risk, EU power prices, package vulnerabilities. Pay per call with x402, first answers free."
+2026-12-22T15:27:30Z,gaspode,0.0.1,Saranya Balasubramanian,MIT,4183,Placeholder package reserving the gaspode name on PyPI.
+2026-12-22T15:27:37Z,torch-simulate-image,0.7.0rc1,TeamTomo contributors,BSD-3-Clause,6231687,Cryo-EM micrograph simulation from exit waves in PyTorch
+2026-12-22T15:29:04Z,errorbuddy-offline,1.0.0,Muhammad Bilal Sajid,MIT,106694,Explain Python exceptions offline and classify production failures without logging exception text
+2026-12-22T15:29:53Z,foca-plugin-generic-routing-carbon,0.1.0,ELIXIR On-Cloud <cloud-service@elixir-europe.org>,Apache-2.0,86184,FOCA gateway plugin that routes requests to the backends with the lowest estimated carbon emissions first
+2026-12-22T15:33:27Z,papillon-cpt,0.1.0,"Gaetano Romano, Arnaud Liehrmann, Paul Fearnhead, Guillem Rigaill",GPL-3.0-or-later,425986,Pruned dynamic programming for changepoint detection by comparing means
+2026-12-22T15:35:11Z,pyaesng,0.1.0,Yoav Haimov <haimovyoav.work@gmail.com>,MIT,130715,"Fast, maintained pure-Python replacement for pyaes"
+2026-12-22T15:35:15Z,teamtomo-orientation-distribution,0.7.0rc1,Alister Burt <alisterburt@gmail.com>,BSD-3-Clause,16778,Plot the distribution of viewing directions in a cryo-EM particle set
+2026-12-22T15:36:27Z,esp-test-bench,0.1.0,,Apache-2.0,623990,"End-to-end tests for ESP32 firmware on a virtual bench (unofficial, not affiliated with Espressif)"
+2026-12-22T15:38:25Z,harambee-sdk,0.1.0,Harambee Protocol,MIT,24625,Harambee Protocol Python SDK
+2026-12-22T15:38:44Z,foca-plugin-tes-routing-carbon,0.1.0,ELIXIR On-Cloud <cloud-service@elixir-europe.org>,Apache-2.0,87559,FOCA gateway plugin that routes TES tasks to the backends with the lowest estimated carbon emissions first
+2026-12-22T15:40:39Z,laurent-jet,0.2.6,lively-dragon,MIT,66783,Stop coding agents from fixing 0/0 crashes with +1e-8. Adaptive Laurent series & 2D Puiseux singularity CLI.
+2026-12-22T15:41:03Z,foca-plugin-tes-data-placement,0.1.0,ELIXIR On-Cloud <cloud-service@elixir-europe.org>,Apache-2.0,58233,FOCA gateway plugin that maps a logical work dir to the storage of each Node and indexes where task outputs are written
+2026-12-22T15:43:07Z,finance-math-os,2026.0.0,Oliwier Szymanski <oszymanski.business@gmail.com>,,35802,Professional library aimed to help banking and financial analysts calculate
+2026-12-22T15:46:06Z,pratyush-pypi-check,0.0.1,,,374,PyPI token check
+2026-12-22T15:46:13Z,torch-tsa-projection-matching,0.7.0rc1,Josh Dickerson <jdickerson@mrc-lmb.cam.ac.uk>,BSD-3-Clause,22893,Marker-free tilt-series alignment by projection matching in PyTorch
+2026-12-22T15:46:20Z,LipidCalculator,0.5.0,Yannick Zander,MIT AND CC-BY-NC-4.0,1698671,Toolbox for dealing with Intact polar lipids (IPLs)
+2026-12-22T15:46:22Z,cloudlabworks-monitor,0.1.0,Cloud Lab Works,MIT,8605,"Portable HTTPS content, certificate expiry, and heartbeat checks"
+2026-12-22T15:46:57Z,ovos-media-provider-my-radio,0.1.0,emkay-voice,Apache-2.0,48044,"""Play the radio"" with no station named plays your radio – the last one played here, or the one you choose. Made for Emkay, works on any OpenVoiceOS"
+2026-12-22T15:46:58Z,financial-math,2026.0.0,Oliwier Szymanski <oszymanski.business@gmail.com>,,35793,Professional library aimed to help banking and financial analysts calculate
+2026-12-22T15:49:16Z,canonical-audit,0.1.0,markojaadam,MIT,18580,Detect distinct input values that collide after canonicalization.
+2026-12-22T15:50:41Z,docinspector,0.1.0,Harald Hanöfner,MIT,68125,Check that docstrings match the code and strict markup rules.
+2026-12-22T15:50:59Z,epicmail,0.1.0,,MIT,17209,Python client for the EpicMail Sending API
+2026-12-22T15:52:14Z,json-minimize,0.1.0,markojaadam,MIT,18537,Reduce a JSON fixture while preserving a caller-defined failure predicate.
+2026-12-22T15:52:25Z,timestamp-audit,0.1.0,markojaadam,MIT,24281,Diagnose mixed timestamp representations in structured records.
+2026-12-22T15:52:27Z,rule-coverage,0.1.0,markojaadam,MIT,16326,Measure empirical coverage and overlap of named predicates.
+2026-12-22T15:53:07Z,torch-tsa-fiducial-tracking,0.7.0rc1,Josh Dickerson <jdickerson@mrc-lmb.cam.ac.uk>,BSD-3-Clause,21524,Gold fiducial tracking through cryo-ET tilt series in PyTorch
+2026-12-22T15:54:41Z,agenttest-framework,0.1.0,Om Prakash Gupta,MIT,122367,"Python framework for AI agent testing, evaluation, tracing, performance benchmarking and analysis"
+2026-12-22T15:54:47Z,torch-tsa-fit-to-tracks,0.7.0rc1,Josh Dickerson <jdickerson@mrc-lmb.cam.ac.uk>,BSD-3-Clause,19464,Fit tilt-series alignment to tracked 2D positions of 3D points in PyTorch
+2026-12-22T15:56:10Z,girder-mcp-auth,0.2.0,Kacper Kowalik <xarthisius.kk@gmail.com>,Apache-2.0,216155,"Girder as an OAuth 2.1 authorization server for MCP clients, and a resource-server library for MCP servers built on it."
+2026-12-22T15:56:44Z,torch-estimate-tomogram-misalignment,0.7.0rc1,Alister Burt <alisterburt@gmail.com>,BSD-3-Clause,43505,"Score tilt-series misalignment in cryo-ET tomograms with the pretrained MissAlignment network (easymode weights), in PyTorch"
+2026-12-22T15:56:45Z,dataregent,0.1.0,Rakesh Chaudhary <hello@airunsondata.com>,Apache-2.0,35272,"Governed, read-only data access for AI agents, over MCP."
+2026-12-22T15:58:02Z,drums-agentenv,0.3.0,"Drums Labs, Inc.",Apache-2.0,217955,Drums desktops as an AgentEnv sandbox provider
+2026-12-22T15:58:50Z,torch-segment-micrograph,0.7.0rc1,Alister Burt <alisterburt@gmail.com>,BSD-3-Clause,27098,Segment features in cryo-EM micrographs and tilt images
+2026-12-22T15:59:03Z,mailvoidr,0.1.0,,MIT,18455,"Official Mailvoidr SDK for Python. Send email, test in the sandbox, and manage audiences and campaigns."
+2026-12-22T15:59:07Z,contract-warden,0.1.0,Kskow,MIT,118376,Open-source contract testing without a central broker
+2026-12-22T15:59:42Z,ccp-tree,2.0.0,Arad Pilevar Javid,GPL-3.0-or-later,31102801,"ccp: Local-first project context, snapshots, scaffolding, and hybrid code search CLI."
+2026-12-22T16:00:18Z,torch-segment-tomogram,0.7.0rc1,Alister Burt <alisterburt@gmail.com>,BSD-3-Clause,77501,Segment features in cryo-ET tomograms with the best available pretrained network
+2026-12-22T16:00:26Z,ies-sei,0.1.0,,MIT,75870322,CLI Rust para operar o SEI pela interface Web
+2026-12-22T16:00:59Z,eos-light,0.1.0,Hunter Brooks,,61001,"Bolometric luminosities and effective temperatures of ultracool dwarfs from spectra, with intrinsic-scatter SpT relations"
+2026-12-22T16:00:59Z,opensentia,0.0.1a0,Mingyu Huang <bernard3378@gmail.com>,Apache-2.0,4890663,Programmable worlds and causal sensory streams for bio-inspired cognition and machine learning research
+2026-12-22T16:03:04Z,pacevault,0.1.0,PaceVault,MIT,46303,"PaceVault basketball data API (pacevault.dev) — historical point-in-time games, line history, box scores and Ultra realtime live scores"
+2026-12-22T16:03:31Z,concordance-connector,0.1.1,,MIT,28168,Resolves shared identities and cross-identifiers for entities through Wikidata entity records and its SPARQL endpoint.
+2026-12-22T16:04:47Z,genuinote,0.1.0,BoazCohenJ,MIT,31202,"Find AI-generated songs (Suno, Udio and similar) in your own music library, locally"
+2026-12-22T16:06:55Z,lab-ml-notebook,0.2.1,,,22738,Generate a classroom-style machine learning notebook from a CSV.
+2026-12-22T16:09:39Z,cheaptalk-coder,0.1.0,,,427217,"Code chat messages with LLMs (Claude, OpenAI, Gemini), reproducing the paper pipeline."
+2026-12-22T16:10:23Z,trypcom,0.0.0,Tryp.com,,826,Name reserved by Tryp.com. This package intentionally contains no code.
+2026-12-22T16:10:28Z,trypcom-data,0.0.0,Tryp.com,,860,Name reserved by Tryp.com. This package intentionally contains no code.
+2026-12-22T16:10:32Z,trypcomauth,0.0.0,Tryp.com,,856,Name reserved by Tryp.com. This package intentionally contains no code.
+2026-12-22T16:10:36Z,trypcomclasses,0.0.0,Tryp.com,,878,Name reserved by Tryp.com. This package intentionally contains no code.
+2026-12-22T16:11:02Z,engram-cortex,0.1.0,John / engram-cortex contributors,MIT,242765,"A synaptic memory cortex — graph-native engrams, typed synapses, hybrid recall, and Hebbian plasticity, served over MCP."
+2026-12-22T16:11:42Z,soloway,0.0.1,,,2283,"Scientific presentation IDE: LaTeX-style source, live preview, editable PowerPoint export. Not released yet."
+2026-12-22T16:12:04Z,vard-react,0.1.0,Val <valzav@users.noreply.github.com>,Apache-2.0,90406,Vard plugin: the React code of an interface written with WebUI
+2026-12-22T16:12:09Z,vard-webui,0.1.0,Val <valzav@users.noreply.github.com>,Apache-2.0,19710,"Vard plugin: WebUI, the terms of a browser interface"
+2026-12-22T16:12:17Z,vard,0.1.0,Val <valzav@users.noreply.github.com>,Apache-2.0,1445425,"Vard: a notation for formal rules that sit beside prose, with its checks and its evaluator"
+2026-12-22T16:16:42Z,example-package-ryu2026,0.0.1,Example Author <author@example.com>,,4641,A small example package
+2026-12-22T16:17:36Z,vard-tables,0.1.0,Val <valzav@users.noreply.github.com>,Apache-2.0,22352,Vard plugin: the PostgreSQL tables of an application model's states
+2026-12-22T16:17:50Z,auto-iceberg-partitioner,0.1.0,,Apache-2.0,781509,"Workload-driven partitioning and clustering recommendations for Apache Iceberg tables, after AutoLiquid (PVLDB 19(12), 2026)."
