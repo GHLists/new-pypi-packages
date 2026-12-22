@@ -1,0 +1,35 @@
+created_at,package,version,author,license,size,summary
+2026-12-22T02:20:04Z,autoinvo,0.1.1,"Omkar Lande, Siddhesh Wayal, Sharayu Nagre",MIT,69440,"Automated invoice generation: CSV/XLSX import, column mapping, Jinja2 invoice templates and in-memory PDF rendering."
+2026-12-22T02:21:36Z,apiharvest,0.1.0,Celentroft,MIT,183254,"Reverse-engineer web APIs from browser captures (HAR): routes, schemas, auth and pagination as OpenAPI 3.1 or readable reports."
+2026-12-22T02:22:11Z,advis3,0.1.3,ADVIS3 by Everplay,LicenseRef-Proprietary,27637,"Read ADVIS3 by Everplay's offers and prices, and find where a person starts each one. For AI agents and scripts."
+2026-12-22T02:23:27Z,real200,0.5.1,MakePlum <support@makeplum.com>,MIT,63947,"HTTP 200 never proves your site works. Zero-dependency CLI that catches ghost downloads, soft-404 shells, redirect/param traps, empty JSON-LD schemas, and AI crawler blocks — with shareable SVG recei…"
+2026-12-22T02:27:27Z,opendata-debenturescombr,0.1.0,guilhermegor,MIT,117215,"Pacote Python para coletar dados de debêntures do debentures.com.br (SND — Sistema Nacional de Debêntures): características, ofertas primárias, mercado secundário, preços de referência e PU, com cach…"
+2026-12-22T02:28:49Z,prodproxy,0.2.1,Niranjan Ingale,Apache-2.0,493756,"Observability is all your coding agent needs: an MCP server that gives coding agents production's observability and data, read-only, and proves each fix by replaying the outage on a local replica."
+2026-12-22T02:29:42Z,dex-connector-microsoft-dynamics-365-sales,0.1.0,,MIT,85447,Microsoft Dynamics 365 Sales connector for Dex Flows
+2026-12-22T02:31:07Z,aria-kit,0.1.0,,Apache-2.0,73775,"Connector Kit: write a data connector in plain Python (streams, an HTTP client, paging, schemas) that runs on Aria and Growth Nirvana."
+2026-12-22T02:37:36Z,ravaa-drive,1.0.0,,MIT,11588,"Klien API Ravaa-Drive (Python, stdlib saja)"
+2026-12-22T02:39:33Z,qbt-quant,0.1.1,,MIT,1161133,A-share daily backtest engine with raw-price matching and adj-factor valuation
+2026-12-22T02:39:40Z,kitjutsu,0.1.0,,AGPL-3.0-only,241839,Listen to a sample library from the keyboard and build kits for the Elektron Digitakt and Digitakt II.
+2026-12-22T02:39:46Z,pythonnet-stubs,2.2.0,Andrej Fink,MIT License Copyright (c) 2021 Ryan Smith Copyright (c) 2026 Andrej Fink Permission is hereby grant…,4002938,Generate Python type stubs (.pyi) for .NET assemblies using pythonnet
+2026-12-22T02:41:48Z,moonvigil,0.0.1,David Augros,MIT,3809,Placeholder reserving the moonvigil name. No functionality yet.
+2026-12-22T02:44:26Z,mysql-health-check,0.1.1,,MIT,60307,"Health checks for MySQL 8.0 and 8.4: connections, long queries, idle transactions, lock waits, buffer pool, replication, missing primary keys, unused and redundant indexes, AUTO_INCREMENT exhaustion…"
+2026-12-22T02:46:32Z,pet-daily-care,1.0.1,pet-daily-care,MIT,15296,宠物体征与健康评估双 Agent：体征 Agent 记录喂食、排便、精神状态与疫苗时间，发现异常推送健康评估 Agent；评估 Agent 结合品种年龄给出喂养建议与就医参考，回传体征 Agent 持续观察跟进。基于 ACPs 智能体互联协议。
+2026-12-22T02:47:19Z,broad-street-mcp,0.1.0,Black Swan Causal Labs,GPL-3.0-or-later,124992,"Explore Soho's 1854 cholera mortality maps, street network and pump proximity."
+2026-12-22T02:48:01Z,chartography,0.1.0,Bryan Burrowes,MIT,254284,"Load, analyse and draw Clone Hero and YARG charts"
+2026-12-22T02:48:57Z,twoam,0.1.0,,MIT,51667,"Post-auth abuse defense for indie SaaS. Watches sign-ups, logins and signed-in traffic in your FastAPI app."
+2026-12-22T02:49:19Z,chemcli,0.1.1,,,17767,A terminal periodic table lookup and molar mass calculator
+2026-12-22T02:59:27Z,polysacc,0.2.0,Naveen Vasudevan,"MIT License Copyright (c) 2026 Naveen Vasudevan Permission is hereby granted, free of charge, to an…",1690286,PolySacc Studio: polysaccharide structure and simulation-input builder
+2026-12-22T02:59:32Z,markdown-link-templates,1.0.0,Richard Shadrach <rhshadrach@gmail.com>,MIT,59604,"Python Markdown extension that turns references like GH#123 into links, for Zensical and MkDocs."
+2026-12-22T03:00:49Z,datadog-crossplane,0.0.2,,,1341,
+2026-12-22T03:01:44Z,libzimc,1.9.4,scratchcatcodes,CC-BY-SA-4.0,39264,A Unicode text styling library and command-line utility.
+2026-12-22T03:02:06Z,agentcheck-modelb,0.1.0,Model B <modelb2d0zqw@euploading.com>,MIT,8828,"Check whether a website is readable by AI agents: llms.txt, agents.md, JSON API, feeds, Markdown, sitemap, robots, JSON-LD and freshness."
+2026-12-22T03:02:18Z,agentsku-core,3.0.0,,MIT,13117,"Exact money, strict JSON and link safety shared by the AgentSKU packages."
+2026-12-22T03:06:18Z,worldgen,0.11.2,,,675480,Local-first world package prototype
+2026-12-22T03:06:55Z,kingfar,0.1.0,Kingfar,MIT,12449,Command-line event summaries and file inventories with the eight Kingfar Python modules
+2026-12-22T03:06:58Z,sigmoon,0.0.1,David Augros,MIT,3780,Placeholder reserving the sigmoon name. No functionality yet.
+2026-12-22T03:10:27Z,vigilmoon,0.0.1,David Augros,MIT,3807,Placeholder reserving the vigilmoon name. No functionality yet.
+2026-12-22T03:10:59Z,zcap-python,0.7.0,Alex,MIT,145675,"Build agent-native CLIs: bounded JSON envelopes, two-step confirmation, audit, and the zcap installer"
+2026-12-22T03:12:21Z,ferry-rl,0.2.1,,Apache-2.0,361647,"Multi-origin, failure-tolerant weight transfer from RL trainers to rollout engines (NIXL / CUDA IPC; verl and slime integrations)"
+2026-12-22T03:16:00Z,zai-core-python,0.8.0,Alex Zanco,MIT,420930,"Gated agentic workflows: a jailed author writes, checks and an LLM judge decide, trusted code commits"
+2026-12-22T03:16:07Z,hydromcp,0.2.0,Sean Solberg,MIT,314026,"Hydroprocessing MCP server: refinery hydrotreating and hydrocracking data analysis, catalyst loading, deactivation forecasting and catalyst-system proposals"
+2026-12-22T03:17:55Z,stormhook,0.1.0,mjaksn,MIT,465336,Watches public weather data for one location and calls webhooks when configured triggers fire

@@ -1,27 +1,12 @@
 {
   "list": {
-    "count": 31,
-    "from": "2026-12-22T01:20:29.56829Z",
-    "path": "data/new-packages-2026-12-22T02-18-46-159906Z.csv",
-    "to": "2026-12-22T02:18:46.159906Z"
+    "count": 34,
+    "from": "2026-12-22T02:18:46.159906Z",
+    "path": "data/new-packages-2026-12-22T03-18-50-951134Z.csv",
+    "to": "2026-12-22T03:18:50.951134Z"
   },
-  "pending": [
-    {
-      "attempts": 4,
-      "created_at": "2026-12-21T22:39:17Z",
-      "package": "braced",
-      "since": "2026-12-21T22:18:46.905345Z",
-      "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-21T22:19:25Z",
-      "package": "citydrive-rl",
-      "since": "2026-12-21T22:18:46.905345Z",
-      "version": null
-    }
-  ],
-  "serial": 45502004,
+  "pending": [],
+  "serial": 45503934,
   "source_truncated": false,
-  "window": "2026-12-22T02:18:46.159906Z"
+  "window": "2026-12-22T03:18:50.951134Z"
 }
