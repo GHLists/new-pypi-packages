@@ -1,0 +1,38 @@
+created_at,package,version,author,license,size,summary
+2026-12-21T23:19:46Z,cortadis,0.1.0,Cortadis,MIT,136453,"Typed Python SDK for Cortadis: REST client, realtime socket and agent runtime"
+2026-12-21T23:20:31Z,sandrouter,0.1.0,,Apache-2.0,139510,Sandrouter SDK: one API key for sandboxes from every provider
+2026-12-21T23:22:54Z,asysia-inventree-plugin,0.1.0b1,Dinesh Kumar Garg,"MIT License Copyright (c) 2026 Dinesh Kumar Garg Permission is hereby granted, free of charge, to a…",35881,ASYSIA Inventory Intelligence — read-only safety stock and projections for InvenTree
+2026-12-21T23:24:49Z,multifactor-sdk,0.0.1,,MIT,1364,Multifactor SDK
+2026-12-21T23:26:21Z,sigloo,0.0.1,David Augros,MIT,3762,Placeholder reserving the sigloo name. No functionality yet.
+2026-12-21T23:27:05Z,faustcheck,0.1.0,GRAME-CNCM,MIT,70781,"Checks for Faust code: baselines, AOT builds, faustprobe renders, generic suites"
+2026-12-21T23:28:13Z,belaydb,0.1.0,,MIT OR Apache-2.0,14536404,"Durable execution inside your app, on a single SQLite file."
+2026-12-21T23:29:21Z,sigowl,0.0.1,David Augros,MIT,3763,Placeholder reserving the sigowl name. No functionality yet.
+2026-12-21T23:29:50Z,machine-env,0.1.1,Christoph Hader <christoph.hader@gmail.com>,GPL-3.0-or-later,137693,"Set up, check and connect the machines you work on."
+2026-12-21T23:31:07Z,tartan-maker,1.0.0,James Howard,MIT,49310,"Define, validate, render, and export tartan designs from YAML."
+2026-12-21T23:33:06Z,decreta,0.1.1,,Apache-2.0,153604,"Shared decisions for coding agents, with boundaries on who sees what."
+2026-12-21T23:33:10Z,cstarnet,0.2.0,Aria Ghasedi,MIT,38710,C*-algebra nets in PyTorch: neural networks whose parameters are continuous functions
+2026-12-21T23:35:59Z,OptiFEM-Studio,0.1.0,Martin Poinsinet de Sivry-Houle,MIT,1510735,Local browser workspace for optical and multiphysics simulations with OptiFEM
+2026-12-21T23:36:33Z,catcherpy,0.1.1,Miguel Luiz de Oliveira,MIT,9106,Static analysis and predictive risk checks for Python code using Gemini.
+2026-12-21T23:36:44Z,avui,1.0.0rc1,,MIT,3435863,Build terminal dashboards and agent consoles with Python or YAML
+2026-12-21T23:37:33Z,saysdone,0.3.0,,MIT,67269,Your local agent says «done». Is it? An honesty test for agents on local models.
+2026-12-21T23:39:48Z,workdb,0.0.1.dev0,Jeremiah Lowin,,1864,A small SQLite query demonstration.
+2026-12-21T23:40:52Z,oxiport-sqlparse,0.1.0,,BSD-3-Clause,2845810,Rust-powered drop-in replacement for sqlparse
+2026-12-21T23:40:53Z,romgen,0.1.0,,Apache-2.0,155848,Mask ROM generator for the IHP SG13 process family
+2026-12-21T23:41:00Z,cf-service-pipeline-manager,0.1.1,CogniFlow Maintainers,GPL-3.0-only,16244,Manage file exchange and asynchronous runs through the installed pipeline workspace.
+2026-12-21T23:41:08Z,ubn-sdk,0.6.2,EnergyCats,"UBN SDK License Version 1.0, December 17, 2026 Copyright (c) 2026 EnergyCats This is EnergyCats' ow…",93668,SDK for UBN (Ukrainian / Universal Bot Network): API client and plugin for aiogram and python-telegram-bot
+2026-12-21T23:45:32Z,ptmlink,0.1.0,Abhinav Mishra,BSD-3-Clause,18744782,"Link PTM sites to enzymes: Kinase Library motif scores, percentiles and ranks from sequence only (v0.1)"
+2026-12-21T23:49:33Z,tapelint,0.2.0,Mikhail Pavlukhin <michael@pavlukhinlab.com>,MIT,44422619,"Evaluate saved LLM replies, compare regressions, trace JSON field order and lint structured output schemas."
+2026-12-21T23:52:01Z,stealthified,1.0.0,Stealthified <hello@humanize.beer>,MIT,10497,Official zero-dependency Python SDK for Stealthified (stealthified.com) — AI Humanizer & Real Built-In GPTZero Detection REST API
+2026-12-21T23:52:55Z,burnkit,1.1.0,BurnKit contributors,MIT,68364,"Exact graph burning on trees, constructive witnesses and finite conjecture tests"
+2026-12-21T23:54:12Z,chronicle-tracer,0.1.0,Chronicle Team,MIT,17562,Python SDK for Chronicle - AI Agent Observability
+2026-12-21T23:59:45Z,rights-mcp,0.1.0,Joshua Grant,MIT,341737,"An MCP server for music metadata and rights: identifier validation, MusicBrainz lookups, split checks and catalogue reconciliation."
+2026-12-22T00:00:46Z,ptri,0.1.0,"Brainiac — University of Ilorin (UNILORIN), Nigeria",MIT,63522,"PTRI (Primary-Task Resource Isolation): experimental Linux library that suspends registered child processes while a primary task runs, then restores them."
+2026-12-22T00:05:16Z,pqenv,0.3.0b1,,Apache-2.0,1545692,"PQ-Sentinel (pqenv): experimental post-quantum/hybrid envelope, posture scanner and admission workbench (beta, not externally audited)"
+2026-12-22T00:05:20Z,dependency-track-mcp,0.1.0,gauravch-code,MIT,76980,"MCP server for OWASP Dependency-Track: triage vulnerabilities, prioritize by KEV/EPSS, and record VEX analysis decisions with a preview-before-write step."
+2026-12-22T00:05:31Z,civilkit,0.7.0,Fahad Alanazi,MIT,36288,"Small, tested civil-engineering calculation helpers: ACI 318 design, beams, footings, hydraulics, geotech, surveying"
+2026-12-22T00:05:44Z,meta-assess,0.0.1,Piotr Mitros,AGPL-3.0-or-later,2517,Rate a testing program's public documentation against published standards (name reserved; see the repository)
+2026-12-22T00:07:04Z,voc-radar,0.1.0,Open Data Benchmarks <tools@bestdataapi.com>,MIT,85199,"Zero-key VoC & competitor outage radar CLI + MCP server + Agent Skill scanning Reddit, Hacker News, GitHub Issues, RSS, and Statuspage JSON with local SQLite dedup and Slack/Discord/Feishu/Telegram a…"
+2026-12-22T00:07:35Z,tpu-xfer,0.0.2,,Apache-2.0,5108868,"A data-movement library for TPU hosts: moves buffers between host memory, local disk, GCS and peer hosts, and imports no jax"
+2026-12-22T00:09:53Z,openpickleball-client,0.2.0,"OPEN, the Open Pickleball Evaluation Network",Apache-2.0 AND MIT,176351,"Python client for the OPEN partner API: typed calls, tokens, waiting after a 429, and errors by code."
+2026-12-22T00:16:49Z,tpu-xfer-jax,0.0.2,,Apache-2.0,70610,"tpu-xfer's HBM client: the hbm backend (TPU HBM to and from pinned host memory) and the device checksum, over JAX"
+2026-12-22T00:17:03Z,airlean,1.0.0,AIRLean contributors,Apache-2.0,61358163,"Bug finder for Apple Metal GPU compute kernels (MLX, PyTorch MPS, llama.cpp/ggml, custom Metal) on Apple silicon that replays real launches on the GPU and in a Lean 4 evaluator of compiled AIR"
