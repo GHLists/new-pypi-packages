@@ -1,0 +1,50 @@
+created_at,package,version,author,license,size,summary
+2026-12-22T06:22:13Z,legion-mail-telegram,0.1.2,kaluluosi,MIT,40627,Telegram bot as a mail channel for legion — an MCP server
+2026-12-22T06:24:07Z,rust-convert,1.1.0,Tran Hoai Phu <piotran06@gmail.com>,MIT,50503,"Zero-dependency polyglot Rust migration triage, FFI-boundary analyzer, anti-test-weakening guard, redacted differential oracle, and MCP server."
+2026-12-22T06:26:09Z,logbot-ai,0.1.0,logbot-ai contributors,Apache-2.0,830245,ChatOps 形态的 AI 日志取证助手：在钉钉/飞书/企业微信群里 @机器人，说设备号+时间窗，拿回带证据链的分析报告
+2026-12-22T06:30:38Z,pyefcore,0.2.1,pyefcore contributors,MIT,174305,"EF Core style migrations for Python: offline model diff, one history row per migration, and DDL applied in the same transaction as the history write. Supports SQLite and PostgreSQL."
+2026-12-22T06:33:09Z,strands-workflow,0.1.0,Varun DeviReddy <varun.d.reddy@gmail.com>,Apache-2.0,60786,"Durable runs for Strands agents: survive crashes, wait for approvals, resume"
+2026-12-22T06:34:53Z,protegrity-synthetic-data-dev,2.2.0,Protegrity <support@protegrity.com>,MIT,133209,Developer Edition library: in-process DEV-tier synthetic data generation
+2026-12-22T06:37:33Z,callmodal,0.1.0,,MIT,305973,Official Python SDK for the CallModal voice AI platform (sync and async clients)
+2026-12-22T06:37:41Z,konomanoasa-tree-sitter-pbxproj,0.4.0,,MIT,142624,Tree-sitter grammar for pbxproj.
+2026-12-22T06:37:58Z,konomanoasa-tree-sitter-gomod,0.4.0,,MIT,111578,Tree-sitter grammar for gomod.
+2026-12-22T06:38:06Z,konomanoasa-tree-sitter-gosum,0.4.0,,MIT,16283,Tree-sitter grammar for gosum.
+2026-12-22T06:39:15Z,qrcode-gen-tool,1.0.0,Nathan Peng <nathan.peng@qq.com>,MIT,46196,"Dual-mode QR Code generator: CLI + GUI, support logo, SVG, transparent background & custom styles"
+2026-12-22T06:39:52Z,auth0-ai-fastmcp,1.0.0b0,Auth0,Apache-2.0,33414,"Auth0 authentication adapter for Prefect FastMCP servers, built on auth0-ai-mcp."
+2026-12-22T06:40:13Z,cm-mcp,0.1.0,,MIT,39345,"CallModal MCP server: tools, resources and prompts over the public API (callmodal SDK)"
+2026-12-22T06:40:23Z,callmodal-cli,0.1.0,,MIT,122636,The cm command-line interface for the CallModal voice AI platform
+2026-12-22T06:41:02Z,seldon-compiler,0.1.0.dev14,,Apache-2.0,647998,Local optimization and evaluation of explicit LLM Functions
+2026-12-22T06:42:07Z,triweigh,0.1.0,元极恒一 · 火斗云智AIOS,Apache-2.0,19041,三维稳态决策流水线算子包：利益×0.4+风险×0.35+成本×0.25 加权排序＋敏感性分析＋决策备忘录
+2026-12-22T06:43:54Z,dakhni,0.0.1,Falcon Informatics <info@falconinformatics.com>,GPL-3.0-or-later,35664,"Deccani Language Processing & Intelligence Framework - computational linguistics, regional language processing and digital heritage preservation for Dakhni (Deccani)."
+2026-12-22T06:44:39Z,neurobrain-llm,0.1.1,Naveen,Apache-2.0,15971,Strictly O(N) linear hybrid causal language model combining Sliding-Window Local Attention and Low-Rank Hebbian Fast-Weight Memory.
+2026-12-22T06:46:42Z,edaa,0.1.0,Kartikeya Jain,MIT,59674,Automatic exploratory data analysis in a few lines of Python.
+2026-12-22T06:47:50Z,deccani,0.0.1,Falcon Informatics <info@falconinformatics.com>,GPL-3.0-or-later,29544,Deccani Language Processing & Intelligence Framework - alias of the dakhni package. Installing deccani installs dakhni.
+2026-12-22T06:49:39Z,jwst-ifu-extract,0.1.0,Atul Kumar Singh,MIT,60836,"Aperture spectra from JWST IFU cubes (MIRI MRS and NIRSpec), with PSF matching and sub-band stitching"
+2026-12-22T06:49:43Z,konomanoasa-tree-sitter-gowork,0.3.0,,MIT,72876,Tree-sitter grammar for gowork.
+2026-12-22T06:52:21Z,ps-update-watchers,1.0.0,Al Azif,GPL-3.0-or-later,116200,"Cron-friendly, verified PS4 and PS5 system software update watchers"
+2026-12-22T06:55:24Z,zwbrowser-sdk,1.0.0,ZWBrowser Engineering Team,Apache-2.0,30859,"Zero-dependency SOCKS5/HTTP proxy tunnel preflight diagnostics, remote-DNS leak guard, GeoIP-locale alignment checker, and llq-cookies v1 migration SDK for ZWBrowser (指纹浏览器)."
+2026-12-22T06:58:24Z,vernier-gw,0.1.0,Michael Hippke,GPL-3.0-or-later,8194527,"Unified, certified search engine for continuous gravitational waves"
+2026-12-22T06:59:51Z,llama-index-readers-pline,0.1.0,Grepsr,MIT,26765,"llama-index readers pline.ai integration: scrape, batch scrape, crawl, map and search the web"
+2026-12-22T07:00:20Z,octo-feishu-mcp,0.1.1,,,11433,Stdio MCP: send text or a workspace file to a Feishu group.
+2026-12-22T07:00:49Z,shopee-skynet-de-task-manager,0.0.0,sc,BSD License,2580,A small example package
+2026-12-22T07:01:33Z,sinobridge-mcp,1.1.3,SinoBridge Export Compliance Desk <luoxiafeng1990@gmail.com>,MIT,10460,"Public MCP server bridge (v1.1.3, 6 tools) for SinoBridge - China used cars, BYD EVs, heavy trucks, excavators, Xianyu (Goofish) & Alibaba Auction proxy buying, and 80/20 escrow."
+2026-12-22T07:01:44Z,fooocus-prompts,0.1.0,"""Fooocus.one Tools"" <nextcaitools@outlook.com>",MIT,15228,"Structured prompt builder, aspect-ratio presets, negative-prompt packs, and parameter validator for Fooocus AI image generation workflows."
+2026-12-22T07:01:59Z,wan25-prompts,0.1.0,"""Wan25.AI Tools"" <nextcaitools@outlook.com>",MIT,15050,"Structured video prompt builder, camera-motion presets, native audio cue helpers, and parameter validator for Wan 2.5 AI video generation workflows."
+2026-12-22T07:02:14Z,speclify-mcp,0.1.0,Ali Asad,AGPL-3.0-or-later,374538,MCP server that turns a rough product idea into a software requirements specification (SRS) with the MARE multi-agent pipeline
+2026-12-22T07:02:15Z,cashfree-payment-gateway,1.0.0,Harish,MIT,18473,"Unofficial Python client for Cashfree hosted checkout: create orders, check status, verify webhooks and validate UPI IDs."
+2026-12-22T07:02:23Z,adbc-driver-oleander,0.1.0,,MIT,60109475,"ADBC driver for oleander: query the lake into Arrow, pandas or Polars"
+2026-12-22T07:04:49Z,resepplain,0.1.0,Zainal Nuzuli,MIT,7734,"Skala porsi resep dan daftar belanja gabungan, offline, tanpa dependensi."
+2026-12-22T07:06:27Z,craftci,1.0.0,SriGen Media <srikant@srigenmedia.com>,MIT,11645,"Zero-IP Python CLI & Remote MCP bridge for CraftCI — 20-rule UX craft, 5-posture Playwright + Axe, and billing-safety CI gate (craft.srigenmedia.com)"
+2026-12-22T07:08:03Z,jwst-line-maps,0.1.0,Atul Kumar Singh,MIT,191196,Emission-line and line-ratio maps from JWST IFU cubes
+2026-12-22T07:08:05Z,pah-decompose,0.1.0,Atul Kumar Singh,MIT,93978,"Decompose 5-28 micron galaxy spectra into dust continuum, PAH features and extinction"
+2026-12-22T07:08:06Z,pah-local-fits,0.1.0,Atul Kumar Singh,MIT,81560,Local fits of the 3.3/3.4 and 16.4 micron PAH features with Monte Carlo errors
+2026-12-22T07:09:40Z,pagevm,0.8.0,yichen11818,MIT,14648,Zero-dependency Python SDK and RLM recursive workspace for PageVM (Virtual Memory for LLMs).
+2026-12-22T07:09:49Z,camy,1.0.7,CamyAI <support@camy.ai>,LicenseRef-Camy-CLI,26077864,"Camy in your terminal: the same agent, memory, and cloud computer you use at camy.ai."
+2026-12-22T07:11:19Z,bbox-siglip,0.1.0,Shichao Song,Apache-2.0,48364,Find images by what and where: SigLIP2 with a box encoder on the query side
+2026-12-22T07:12:52Z,kvant-scanner,0.1.0,Benjamin Ferlauto <ferlosec@users.noreply.github.com>,MIT,6121152,"Post-quantum cryptography scanner for network services, certificates and code"
+2026-12-22T07:12:58Z,japan-concert-venues,1.0.0,TIXVOY Research,MIT,10275,"Structured dataset and lookup helpers for Japan 5-Dome & arena concert venues, rail transit, and convenience-store (konbini) ticket issuance workflows."
+2026-12-22T07:14:59Z,sovereignroute,1.0.0,SriGen Media <srikant@srigenmedia.com>,MIT,12041,"Zero-IP Python CLI & Remote MCP bridge for SovereignRoute — India DPDP & RBI geo-pinned LLM proxy, volatile PII scrubber, and atomic spend caps (route.srigenmedia.com)"
+2026-12-22T07:17:11Z,seleniummcpservercommunity,1.0.3,,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",22176,A Selenium-backed Model Context Protocol server
+2026-12-22T07:18:01Z,geo-locator-mcp,0.3.1,victorhou80,MIT,811653,"Unified MCP Server + Skill for global & Chinese maps: 14 POI providers, 4 street-view sources (incl. free KartaView & Baidu Panorama v2), road-network intersection topology, CRS conversion (WGS84/CGC…"
+2026-12-22T07:19:28Z,dynast-4d,0.1.0,Yuqiao Gong <gongyq@sjtu.edu.cn>,"MIT License Copyright (c) 2026 Yu & Chen Lab Permission is hereby granted, free of charge, to any p…",528957,Generative four-dimensional spatial transcriptomics from sparse snapshots
+2026-12-22T07:20:00Z,sampire,0.4.0,Jeremy Bell,GPL-3.0-only,126761668,"A btop-style terminal sampler, chopper and drum machine: 16 beveled pads, a mixing console, live knobs and insert FX, drum machine presets, a creative engine and 1,300+ onboard sounds"
