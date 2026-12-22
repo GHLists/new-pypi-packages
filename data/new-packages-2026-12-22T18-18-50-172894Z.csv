@@ -1,0 +1,47 @@
+created_at,package,version,author,license,size,summary
+2026-12-22T17:20:19Z,verified-reasoning,0.1.0,,,5127401,"Verified reasoning and evaluation tooling, shipped with its measurements."
+2026-12-22T17:22:22Z,phylobhl,0.1.1,Denis Jacob Machado <denisjacobmachado@gmail.com>,GPL-3.0-or-later,44173,Color Palettes from Historical Amphibian Plates
+2026-12-22T17:24:58Z,sinuelo,0.2.0,Ernandes Cavalheiro,Apache-2.0,57911,"Python SDK for Sinuelo, a durable runtime for AI agents"
+2026-12-22T17:26:33Z,webscout-agent,0.1.1,Yashvardhan0505,MIT,153029,AI agent that scans websites you own for security issues and proposes reviewed fixes
+2026-12-22T17:27:51Z,proactive-layer,0.1.0,appbuilder2k,MIT,52295,"A lightweight Python framework that makes any AI agent or chatbot proactive using event loops, timers, and a tiny BYOK LLM engine."
+2026-12-22T17:29:34Z,videoshell,0.1.0,,"MIT License Copyright (c) 2026 VideoShell contributors Permission is hereby granted, free of charge…",1457147,Record shell sessions and replay them as terminal-styled MP4 videos
+2026-12-22T17:30:00Z,ida-magic,0.1.0,Paolo Montesel,MIT,14216,Run IPython and Jupyter cells in IDA through ida-nexus
+2026-12-22T17:31:13Z,pvm-serial,0.2.0,,MIT,182990,"RS-232 control of Sony PVM monitors, with one module for each model"
+2026-12-22T17:31:18Z,extend-sheets,0.0.1,Extend,MIT,7041,Parse and format spreadsheet cell references and ranges in A1 notation
+2026-12-22T17:31:33Z,concordia-recon,0.1.0,"""Rémi Verschuur|rverschuur@audit-io.fr|"" <rverschuur@audit-io.fr>",GPL-3.0-only,86241,"Interface en ligne de commande pour Concordia, La réconciliation des données."
+2026-12-22T17:33:44Z,agent-memory-handoff,0.1.0,,MIT,61483,A local MCP server that gives coding agents a shared memory store.
+2026-12-22T17:35:10Z,pip-vm-hostpath,0.1.0,readwithai,,6157,"If running in a pip-vm jail, open shared volumes for collision avoidance. Otherwise transparently open the path."
+2026-12-22T17:35:12Z,ovos-audio-transformer-plugin-noise-level,0.1.0,emkay-voice,Apache-2.0,30017,"OpenVoiceOS audio transformer: how loud is it in the room, in decibels, and is it louder than it should be? Only loudness is measured, nothing recorded or sent. Made for Emkay, works on any OpenVoice…"
+2026-12-22T17:35:26Z,shellproof,0.1.0,,MIT,2315522,Tells you what a bash command will do before you run it
+2026-12-22T17:37:20Z,simstackup,0.1.0b1,Volker Muehlhaus <volker@muehlhaus.com>,Apache-2.0,126369,"Reader and writer for XML stackup files of chip processes, for EM and thermal simulation tools"
+2026-12-22T17:37:24Z,gds2sim,0.1.0b1,Volker Muehlhaus <volker@muehlhaus.com>,GPL-3.0-or-later,1799334,"EM and thermal simulation models from chip layouts (GDSII), for several field solvers"
+2026-12-22T17:37:31Z,setupsim,0.1.0b1,Volker Muehlhaus <volker@muehlhaus.com>,GPL-3.0-or-later,3640663,"setupSim: GUI for gds2sim models (next generation of setupEM, in development)."
+2026-12-22T17:38:20Z,senrix-agent,1.8.2,Senrix,Apache-2.0,4813651,Open-source AI Offensive Security Platform for your apps
+2026-12-22T17:39:30Z,mainblock,0.1.0,Man Panchotiya,Apache-2.0,31421,"Find the main content of a web page and return it as clean Markdown, with a small open model"
+2026-12-22T17:44:09Z,volatilitylab,0.1.0,The VolatilityLab contributors,Apache-2.0,177196,Open-source Python framework for volatility research.
+2026-12-22T17:44:46Z,gridwarden,0.2.0,xp3riencE,MIT,364456,"AI-powered protection layer for cloud object storage: detects and stops data exfiltration, ransomware, brute force and abuse in real time."
+2026-12-22T17:45:59Z,assets-sync,0.1.0,,,1449,Static asset mirror helper for staging builds
+2026-12-22T17:48:49Z,safeledger-client,0.2.0,Gideon Balogun,MIT,11323,Async Python client for the SafeLedger wallet API
+2026-12-22T17:48:57Z,unifi-agent-mcp,0.5.0,,Apache-2.0,247587,Read-only UniFi Network inspection and optional operator-approved firewall management
+2026-12-22T17:49:50Z,revizor-152fz,1.0.1,Valery Kurzemnek <v@kurzemnek.ru>,MIT,80246,"Ревизор 152-ФЗ — локальный open-source сканер сайта на трансграничную передачу ПДн и нарушения 152-ФЗ (нулевая телеметрия, без зависимостей)."
+2026-12-22T17:50:07Z,colab-airlock,0.1.0,eszense,MIT,52548,Modular credential isolation and Linux seccomp/DAC sandboxing for running untrusted code on Google Drive files in Google Colab.
+2026-12-22T17:51:16Z,sungakopay,0.2.0,,Apache-2.0,36867,"Official SungakoPay Python SDK, generated from the Partner API OpenAPI contract."
+2026-12-22T17:52:00Z,session-mcp,0.1.1,Josue Arango,MIT,171996,"MCP server that lets an AI agent use web portals as APIs through your own logged-in browser session (SSO, MFA, cookies), without ever reading your tokens."
+2026-12-22T17:52:28Z,tiffcodec,1.0.0,,MIT,828018,"Strip streaming, compression and packed pixel operations for large 1-bit TIFFs"
+2026-12-22T17:53:05Z,pacekeeper-py,0.1.0,ebraheem,MIT,53810,"Pace outgoing asyncio calls under rolling-window and concurrency limits, per key, with Retry-After pauses."
+2026-12-22T17:53:56Z,saysupdated,0.1.0,Kadir Balalan,MIT,91867,The page says it was updated. See what changed since the last archived copy that still showed the older date.
+2026-12-22T17:54:34Z,waspnest,0.2.0,Ishaan Kumar,MIT,204261,2D and 3D multi-agent sensing simulations and reproducible experiments
+2026-12-22T17:54:56Z,ovos-skill-inside-voice,0.1.0,emkay-voice,Apache-2.0,459661,"How loud are we? Ask how many decibels it is, or let it keep an eye on the noise - in a class, or at home in the evening - and say kindly when we should keep it down a little. Made for Emkay, works o…"
+2026-12-22T17:55:09Z,twinrally,0.1.0,Twinrally contributors,MIT,151375,"A rally between two coding agents: one builds, one inspects, back and forth until it is proven."
+2026-12-22T17:55:32Z,sl-katazuke,0.0.1,Shikumi Labs,,2048,Per-tenant disk budgets and cleanup for self-hosted AI dev servers.
+2026-12-22T17:56:17Z,ovos-tts-plugin-wyoming,0.1.0a1,emkay-voice,Apache-2.0,20553,"A voice from any Wyoming server, such as Home Assistant's Piper. Made for Emkay, works on any OpenVoiceOS"
+2026-12-22T17:57:18Z,ovos-stt-plugin-wyoming,0.1.0a1,emkay-voice,Apache-2.0,19766,"Speech recognition from any Wyoming server, such as Home Assistant's Whisper. Made for Emkay, works on any OpenVoiceOS"
+2026-12-22T18:00:08Z,studio-work,0.3.0,Osborne Saldanha,AGPL-3.0-only,709643,"Build editable, checkable HTML presentations from a JSON file. Made for people and for AI agents."
+2026-12-22T18:07:29Z,qcranknicolson,0.1.0,A. S. Amari Rabah,MIT,37695,Quantum scattering and tunnelling in one dimension with the Crank-Nicolson method and open boundaries
+2026-12-22T18:11:09Z,igel-mcp,0.1.3,Robert Magasi,Apache-2.0,660663,Read-only MCP server for IGEL UMS and IGEL OS endpoints
+2026-12-22T18:12:11Z,stickerbyvin,0.1.0,StickerByVIN <support@stickerbyvin.com>,MIT,9529,"Python client for the StickerByVIN window sticker API: the original Monroney label by VIN as JSON (MSRP, options with prices, paint code, PDF)."
+2026-12-22T18:14:51Z,pydatagrade,0.1.0,Omer Haluk Demirhan <hlk01dn@gmail.com>,MIT,95637,Zero-configuration data quality scores for pandas and polars on the ISO/IEC 25012 model
+2026-12-22T18:15:12Z,proofread-eng,0.2.0,Brandon Rohrer <brohrer@gmail.com>,,361100,An artisanal language model for proofreading prose in the style of classical English science fiction.
+2026-12-22T18:15:52Z,mothtrap,0.1.0,Alejandro Medina,MIT,134128,"The Python SDK of Mothtrap, the self-hosted error tracker."
+2026-12-22T18:16:04Z,water-wrangler,1.0.0,Dr. Alex Barth,MIT3.0,6047506,"Query, format, and visualize Texas coastal water data (hydrodynamic models, hydrology, observed)"
+2026-12-22T18:17:11Z,skycom,0.0.1,,,1014,Placeholder reserving the skycom name.
