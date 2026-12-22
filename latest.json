@@ -1,48 +1,34 @@
 {
   "list": {
-    "count": 46,
-    "from": "2026-12-22T17:19:35.162202Z",
-    "path": "data/new-packages-2026-12-22T18-18-50-172894Z.csv",
-    "to": "2026-12-22T18:18:50.172894Z"
+    "count": 49,
+    "from": "2026-12-22T18:18:50.172894Z",
+    "path": "data/new-packages-2026-12-22T19-19-49-689125Z.csv",
+    "to": "2026-12-22T19:19:49.689125Z"
   },
   "pending": [
     {
-      "attempts": 4,
-      "created_at": "2026-12-22T14:29:59Z",
-      "package": "axima-agent-cache",
-      "since": "2026-12-22T14:20:14.086767Z",
-      "version": "0.1.0"
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-22T14:30:01Z",
-      "package": "axima-agent-cost",
-      "since": "2026-12-22T14:20:14.086767Z",
-      "version": "0.1.0"
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-22T14:30:03Z",
-      "package": "axima-agent-eval",
-      "since": "2026-12-22T14:20:14.086767Z",
-      "version": "0.1.0"
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-22T14:30:05Z",
-      "package": "axima-agent-flow",
-      "since": "2026-12-22T14:20:14.086767Z",
-      "version": "0.1.0"
-    },
-    {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-22T16:22:16Z",
       "package": "hylox",
       "since": "2026-12-22T16:19:08.557865Z",
       "version": "0.2.0"
     },
     {
-      "attempts": 2,
+      "attempts": 1,
+      "created_at": "2026-12-22T18:26:23Z",
+      "package": "limbo-cli",
+      "since": "2026-12-22T18:18:50.172894Z",
+      "version": null
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-22T18:26:10Z",
+      "package": "limbo-sdk",
+      "since": "2026-12-22T18:18:50.172894Z",
+      "version": null
+    },
+    {
+      "attempts": 3,
       "created_at": "2026-12-22T16:22:53Z",
       "package": "nfoftokens",
       "since": "2026-12-22T16:19:08.557865Z",
@@ -50,34 +36,20 @@
     },
     {
       "attempts": 4,
-      "created_at": "2026-12-22T14:47:28Z",
-      "package": "oxiport-tabulate",
-      "since": "2026-12-22T14:20:14.086767Z",
-      "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-22T14:31:20Z",
-      "package": "python-importer-kit",
-      "since": "2026-12-22T14:20:14.086767Z",
-      "version": "0.1.0"
-    },
-    {
-      "attempts": 3,
       "created_at": "2026-12-22T15:43:36Z",
       "package": "slides-slope",
       "since": "2026-12-22T15:19:18.403856Z",
       "version": null
     },
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-22T15:40:20Z",
       "package": "torch-tsa-fit-tracks",
       "since": "2026-12-22T15:19:18.403856Z",
       "version": null
     }
   ],
-  "serial": 45544830,
+  "serial": 45547590,
   "source_truncated": false,
-  "window": "2026-12-22T18:18:50.172894Z"
+  "window": "2026-12-22T19:19:49.689125Z"
 }

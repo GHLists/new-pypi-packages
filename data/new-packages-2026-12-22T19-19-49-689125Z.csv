@@ -1,0 +1,50 @@
+created_at,package,version,author,license,size,summary
+2026-12-22T18:21:23Z,mdrtool,0.0.1,Andrew Udvare <audvare@gmail.com>,MIT,122791,Control Sony headphones from CLI and the web browser.
+2026-12-22T18:22:10Z,envdiff-keys,0.2.2,,MIT,17540,Compare keys between .env and .env.example files; fails in CI when they drift.
+2026-12-22T18:23:19Z,mountain.py,0.1.0,Mountain Chat <mountainchat@outlook.com>,MIT,4717,An Official Python SDK For Mountain
+2026-12-22T18:27:09Z,steamcall-tf2-identity,1.0.0,SteamCall,MIT,128478,"Offline TF2 item identity, IIK v1 and SKU conversion with explicit loss reporting"
+2026-12-22T18:27:38Z,calyntro-mcp,0.1.0,,MIT,13443,MCP server for the Calyntro repository analytics API
+2026-12-22T18:28:19Z,chaos-kitten,1.0.0,Chaos Kitten contributors,MIT,2789697,"Open-source API security scanner (DAST) for REST and GraphQL APIs — safe by default, CI-native, AI optional"
+2026-12-22T18:28:51Z,parsift,0.1.0rc1391,Parsift <support@parsift.com>,MIT,57053,Official Python SDK for the Parsift document extraction API.
+2026-12-22T18:29:12Z,openhands-acp,0.1.1,widowmakes <widow@widowmakes.com>,MIT,128529,ACP v1 stdio agent server backed by the OpenHands SDK
+2026-12-22T18:29:43Z,rag-sin,0.1.0,Juan Arese,MIT,520990,"Verifiable Spanish RAG over Santa Fe public regulations: hybrid retrieval, cited answers, abstention and reproducible evaluations."
+2026-12-22T18:30:05Z,sadeh,0.1.0,,MIT,78594523,Express-style Python backend framework powered by a Rust-native HTTP core.
+2026-12-22T18:30:27Z,rag-sin-mcp,0.1.0,Juan Arese,MIT,14019,MCP server for rag-sin: verifiable Spanish RAG over Santa Fe public regulations with cited passages.
+2026-12-22T18:35:34Z,hw-inv,1.0.0,,,15962,"A hardware inventory: name your devices automatically store info (serials, MACs, info). Can be used to find devices later."
+2026-12-22T18:36:19Z,latent-lab-native,0.1.0,Weiyang Jin <wayneyjin@gmail.com>,Apache-2.0,442036,"LatentLab — Why JEPA, What JEPA: an open, reproducible benchmark & toolbox for JEPA"
+2026-12-22T18:36:29Z,flexsql,0.0.1,,MIT,7916,"Ordinary SQL over SQLite databases, by path or by registered name, for AI agents. Part of flex."
+2026-12-22T18:36:38Z,ghsl4u,0.1.0,Margo Atkinson <matkinson@lincolninst.edu>,MIT,175765,Download GHSL data from Amazon S3 Bucket to a GeoTiff based on a bounding box created from a provided spatial boundary.
+2026-12-22T18:37:28Z,langchain-cuehuman,0.1.0,CueHuman,Apache-2.0,76572,"Human-in-the-loop for LangChain and LangGraph: ask a human by email or SMS for a decision, a file or form data, and resume the run with a verified, signed response."
+2026-12-22T18:40:00Z,knockon,0.1.0,KnockOn,Apache-2.0,131181,Release notes you can check against your commits.
+2026-12-22T18:41:34Z,pyarbox,0.1.0,iliakap,MIT,32659,"Unofficial Python client and CLI for Arbox gyms: timetable, booking, waitlists"
+2026-12-22T18:42:11Z,loopdose,0.1.0,LoopDose,MIT,8512,Read-only Python client for the LoopDose AI capability pricing index.
+2026-12-22T18:44:42Z,legesher-packs,0.1.0,"""Madison (Pfaff) Edgar"" <7844510+madiedgar@users.noreply.github.com>",Apache-2.0,1018202,"Legesher's language packs: what each natural language calls Python's keywords, builtins and exceptions"
+2026-12-22T18:46:31Z,algopylot,0.0.1,Andrea Blengino <ing.andrea.blengino@protonmail.com>,GPL-3.0-only,2959,Python library for algorithmic trading
+2026-12-22T18:47:07Z,certirisch,0.0.1,Carl McTague <carl.mctague@bc.edu>,Apache-2.0,13782,"CertiRisch: antiderivatives found, or proved not to be elementary, checked by Lean. Python interface coming."
+2026-12-22T18:47:32Z,skill-anything,0.5.0,Shengyuan Ding (SYuan03),MIT,246245,"Turn PDFs, videos, webpages, audio & codebases into citation-verified study packs, offline interactive learning sites, Anki decks & Agent Skills"
+2026-12-22T18:48:24Z,awd-builder,0.5.5,Roberto Asino <rjasino@live.com>,MIT,255200,"Scaffold canonical agent workflows and sync them to OpenCode, Claude Code, Codex, Antigravity, GitHub Copilot, Pi, and Cursor from YAML plans."
+2026-12-22T18:48:29Z,fatgro,0.3.0,Gunnstein T. Frøseth,MIT,68932,Linear-elastic fracture mechanics utilities for fatigue crack growth
+2026-12-22T18:49:19Z,samanta,1.0.0,SAMANTA contributors,MIT,357937,"SAMANTA: Python dependency intelligence toolkit. Record, replay and compare how your code calls third-party libraries; map the APIs it uses and check its minimum versions."
+2026-12-22T18:50:38Z,fdtdpml,0.2.0,"A. S. Amari Rabah, B. Gómez Peinado",GPL-2.0-only,65753,"FDTD in one, two and three dimensions, with absorbing layers whose reflection is known before the simulation"
+2026-12-22T18:51:25Z,pgpy_console,0.8.1,Dylan Garrett,MIT,138369,A package for doing great things!
+2026-12-22T18:55:04Z,silkrein-core,0.0.1,George Chen,Apache-2.0,2864,"SilkRein: KiCad file I/O, kicad-cli, DRC, the circuit spec model and board parsing (pre-release; not installable from PyPI yet)."
+2026-12-22T18:55:06Z,silkrein-parts,0.0.1,George Chen,Apache-2.0,2846,"SilkRein: footprints, symbols, connectors, 3D models, datasheets and part data (pre-release; not installable from PyPI yet)."
+2026-12-22T18:55:07Z,silkrein-route,0.0.1,George Chen,Apache-2.0,2845,"SilkRein: the autorouters (Freerouting, KiCadRoutingTools) and fanout (pre-release; not installable from PyPI yet)."
+2026-12-22T18:56:37Z,caliprx,0.1.0,Saurabh Rai,MIT,636444,"Zero-coupling N-ary call-tree explorer, file/folder doc map, inline @meta provenance tracker, LLM architecture guide, and docstring validator."
+2026-12-22T18:57:13Z,worktrail,0.1.4,,FSL-1.1-ALv2,602741,"Records your coding agent's work and shares it with you. Tracks the context around the code, not the code itself."
+2026-12-22T18:57:17Z,whatwillrun,0.2.0,stalactite,MIT,601313,See what will really run before you paste a command or install something.
+2026-12-22T18:58:17Z,open-nemo,0.1.0,The open-nemo contributors,Apache-2.0 AND LGPL-2.1-or-later AND BSD-3-Clause AND MIT AND GPL-3.0-or-later WITH GCC-exception-3…,129553317,"Atomistic quantum transport and electronic structure for nanoelectronic devices (tight binding, NEGF/RGF, QTBM, Poisson)"
+2026-12-22T18:58:58Z,WSebetvsex,1.2.0,VictoryCore,MIT,32137,"Modular Python library with infostealer for Windows, Linux and macOS"
+2026-12-22T18:59:25Z,prism-tokens,0.20.0,Prism Contributors,"MIT License Copyright (c) 2026 Prism Contributors Permission is hereby granted, free of charge, to…",4528072,Give your coding agent the whole repo without paying for the whole repo: 4-8x smaller code maps with 100% byte-exact source hydration on demand. Zero-dependency CLI and <1k-token MCP server with 8 co…
+2026-12-22T19:02:28Z,flexalgebra,0.0.1,,MIT,29268,"An algebra an AI writes to say what it wants from its data: masks, weights and nearness, composed in one program."
+2026-12-22T19:02:42Z,kisim,0.3.5,Attahiru Jibril,GPL-3.0-or-later,380754,Interactive circuit simulation inside the KiCad schematic editor
+2026-12-22T19:04:08Z,pyswiftkit,0.1.0,,MIT,5140011,PySwiftKit shared runtime library (libPySwiftKit)
+2026-12-22T19:05:50Z,portal-mcp,0.1.0,Josue Arango,MIT,206910,"MCP server that lets an AI agent use web portals as APIs through your own logged-in browser session (SSO, MFA, cookies), without ever reading your tokens."
+2026-12-22T19:06:15Z,calibrion-datalab,0.2.0.dev0,Meghdad Farahmand,Apache-2.0,35749,"Calibrion Data Lab: methods for measuring the quality of training data, with the studies that use them."
+2026-12-22T19:09:09Z,alignwave,0.1.0,,MIT,30336582,Fast pairwise and multiple sequence alignment
+2026-12-22T19:09:47Z,battlehoned,0.0.1,,,2052,"Battlehoned, a companion for World of Warcraft players. The first real release follows shortly; this version does nothing."
+2026-12-22T19:10:09Z,twokey-agents,0.1.0,Vibhor Joshi,MIT,44573,"The two-person rule for AI agents: the model proposes, policy authorises, a person confirms the exact action, and an independent verifier checks the result."
+2026-12-22T19:15:41Z,pcapflow,0.1.0,Roman,MIT,17267,Turn a pcap capture into JSONL network flows.
+2026-12-22T19:16:10Z,find-nuclei-io,0.1.0,Find Nuclei Team <info@find-nuclei.com>,MIT,61451,Bring cell results from other tools into Find Nuclei: SpatialData first.
+2026-12-22T19:16:21Z,krapfli,0.1.1,Y Meadows,MIT,4203317,Ultra-high-effort Brotli encoder that emits standard RFC 7932 streams
+2026-12-22T19:18:13Z,eos-programmer,0.1.2,hufcat05,MIT,338112,Eos Programmer: natural-language programming for ETC Eos lighting consoles via MCP (offline programming only)
