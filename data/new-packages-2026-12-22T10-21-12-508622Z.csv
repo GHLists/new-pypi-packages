@@ -1,0 +1,47 @@
+created_at,package,version,author,license,size,summary
+2026-12-22T09:23:53Z,hwurq,0.0.1a2,Frank-Rene Schaefer,MIT,254208,"Requirement management, the side-kick to hwut: requirement tree, requirement_db.csv, coverage of requirements by test runs."
+2026-12-22T09:23:57Z,vparallax,0.1.0,V-Parallax,,4150,Check evidence scope before an agent acts.
+2026-12-22T09:28:36Z,mpx-sdk,0.3.4,,Apache-2.0,248102,"MPX developer CLI — scaffold, build, test and publish robot (WASM), web (AWA) and RL skills for Mini Pupper 4"
+2026-12-22T09:29:35Z,qes,0.1.0,David Yallup,Apache-2.0,51145,Quenched ensemble sampling
+2026-12-22T09:30:45Z,best-vfs,0.1.0,,MIT,69709,Composable async virtual filesystems and storage providers for Python
+2026-12-22T09:30:48Z,rehan-calculator,0.1.0,,,4004,My calculator is a simple interactive command-line calculator built with Python
+2026-12-22T09:37:05Z,kaboa,0.1.0,Ruben Felgenhauer,MIT,51835,A Markdown extension for hacking cooking recipes
+2026-12-22T09:38:35Z,silkrein,0.0.1,George Chen,Apache-2.0,2701,"MCP server that lets AI agents design, verify and manufacture PCBs through KiCad (pre-release; not installable from PyPI yet)."
+2026-12-22T09:45:03Z,hermes-roster,0.1.0,Damien Rubio,MIT,445317,"Picks the best model per Hermes profile, alias and auxiliary slot: quality against price."
+2026-12-22T09:47:49Z,citeproof-bio,0.1.0,Sunny Kant Kumar,MIT,382111,"Check biomedical citations: does the paper exist, are the details right, and has it been retracted or corrected."
+2026-12-22T09:47:54Z,roboroute,0.2.0,RoboRoute <team@roboroute.ai>,Apache-2.0,53414,Python SDK for RoboRoute managed robotics inference
+2026-12-22T09:48:49Z,gonogo-client,0.1.0,Data Jigsaw Limited,MIT,7489,Check a merchant before your AI agent pays it. Client for the GoNoGo API.
+2026-12-22T09:50:31Z,tauhaulity,0.6.5,Tauhaulity contributors,MIT,2842066,"12-pillar project safety scan with containment, OSV advisories, quarantine, undo net and dossier exporter"
+2026-12-22T09:51:23Z,ccm-datamodel-runtime,0.0.0,Vector Informatik GmbH,,1290,This is currently a placeholder only. Please contact www.vector.de to obtain a fully functional version.
+2026-12-22T09:51:25Z,fsp-base,0.0.0,Vector Informatik GmbH,,1164,This is currently a placeholder only. Please contact www.vector.de to obtain a fully functional version.
+2026-12-22T09:51:26Z,fsp-config-foundation,0.0.0,Vector Informatik GmbH,,1291,This is currently a placeholder only. Please contact www.vector.de to obtain a fully functional version.
+2026-12-22T09:51:27Z,fsp-datamodel-comdaemon-iam,0.0.0,Vector Informatik GmbH,,1345,This is currently a placeholder only. Please contact www.vector.de to obtain a fully functional version.
+2026-12-22T09:52:00Z,ivf-tune,0.2.0,Taimur Hasan,Apache-2.0,421613,Learn one bias per list so an existing IVF vector index reaches the same recall with less work.
+2026-12-22T09:52:15Z,minut-owl,0.0.1,Minut AB,,1040,minut-owl
+2026-12-22T09:52:27Z,point-udplog,0.0.1,Minut AB,,1070,point-udplog
+2026-12-22T09:52:33Z,nauth,0.0.0,Samuel Colvin,MIT,1798,"Placeholder for nauth, an identity-aware reverse proxy. This release holds the name and contains no code."
+2026-12-22T09:52:43Z,everygen-video-frame-planner,0.1.0,,"MIT License Copyright (c) 2026 EveryGen Video Studio contributors Permission is hereby granted, fre…",7473,Calculate center crop and fit-inside rectangles for video reframing.
+2026-12-22T09:54:33Z,langchain-zebracat,0.1.0,Zebracat,MIT,16269,"LangChain tools for Zebracat, the AI video generator API: text to video from any LangChain or LangGraph agent, with the price shown before anything is spent"
+2026-12-22T09:54:37Z,bittensor-simnet,0.1.0,,Apache-2.0,100480,"A simulated Bittensor chain for testing subnet code written against SDK v11: in-process, no node, no test TAO"
+2026-12-22T09:56:08Z,roman-scmf,0.1.0,Roman Supernova Project Infrastructure Team,,10413863,Binary classification of Roman HLTDS transients to identify SNe Ia with FPCA light-curve fitting and CatBoost
+2026-12-22T09:57:54Z,mercadolibre-scraper,0.1.0,Buğrahan Saka,MIT,30276,"Scrape Mercado Libre Mexico search results (prices, discounts, shipping, ratings, sold counts, official stores) and product pages with Python."
+2026-12-22T09:59:06Z,samdei-translit,0.1.5,,Apache-2.0 AND MIT,14173820,Offline ranked Khmer transliteration with bundled Samdei Type Mini v4.0
+2026-12-22T10:01:54Z,pdf-accessibility-review,0.1.0,Sahil,Apache-2.0,4245899,"Free, open-source PDF accessibility remediation: tag PDFs for screen readers, review the tags, validate PDF/UA-1"
+2026-12-22T10:02:04Z,myCPSO,2.0.0,Giovanni Giuseppe Iacuzzo,Apache-2.0,25907,Continuous Particle Swarm Optimization with the analytic step of Orlando and Ricciardello
+2026-12-22T10:02:56Z,teletraff-mcp-client,1.0.0,TeleTraff Tools,MIT,16409,"Zero-dependency Python 3.10+ client, config generator, dry-run helper, and TCO estimator for TeleTraff Remote MCP (Streamable HTTP 2025-11-25)."
+2026-12-22T10:03:31Z,arcane-filetools,0.1.0,"Davy Nziengui, Emilie Théotime, Jean Novello",MIT,43610,"A Python library to analyze, compare, search, and secure files and folders."
+2026-12-22T10:05:07Z,kvkk-shield,0.1.0,,MIT,1141363,KVKK ve GDPR uyumlu yüksek performanslı Rust + Python veri anonimleştirme ve maskeleme kütüphanesi
+2026-12-22T10:05:56Z,gatewright-pipeline,0.7.4,Samuel Attila Zemes,PolyForm-Noncommercial-1.0.0,442301,"Gatewright Pipeline: a self-hosted, hardware-aware DevSecOps pipeline with gates, human-readable errors, reports and a terminal UI"
+2026-12-22T10:06:29Z,hikring,0.1.0,Ivan Markov <ivan.markov@gmail.com>,MIT OR Apache-2.0,5726006,"Calls of Hikvision video intercom door stations, without Hikvision's SDK"
+2026-12-22T10:07:23Z,async-human-approval-gate,0.1.0,Tanish,MIT,255620,A small Python component that pauses an agent workflow until a human approves or rejects an action.
+2026-12-22T10:07:27Z,guarded-agent,0.1.1,Tanish,MIT,38830,TripWire + Async Human Approval Gate: agent tool calls that are loop-bounded and human-approved before they run.
+2026-12-22T10:09:29Z,brainrosetta-downloader,0.2.0,hgshi,,10230,Command-line download tool for brainrosetta.
+2026-12-22T10:10:01Z,grassmann-certify,0.1.0,Duncan Bentley,MIT,26374,"Exact rational checks for packings of subspaces in real Grassmannians, with two explicit packings on the simplex bound"
+2026-12-22T10:11:01Z,astra-agents,9.1.0,,MIT,296049,"A typed OpenAI Responses SDK for agents, tools, and multi-agent orchestration."
+2026-12-22T10:11:30Z,chushogi,1.0.0,,MIT,62501,"Chu Shogi rules, move generation, and notation in pure Python"
+2026-12-22T10:13:04Z,async-tripwire,0.1.0,Tanish,MIT,15524,A small circuit breaker for agentic workflows.
+2026-12-22T10:13:16Z,haltdog,0.1.0,LEAF GLOW PTY LTD,Apache-2.0,324073,Haltdog: the sleep-safe kill switch for AI agents. Local-first watchdog that stops runaway loops and token burns.
+2026-12-22T10:18:12Z,inkoxide,2.0.0,,MIT AND OFL-1.1,57398262,"PDFs from Python: a fast Rust engine with flexbox, grid, tables and Tailwind classes. No browser, no system libraries."
+2026-12-22T10:18:33Z,catsieve,0.1.0,LakshmanS27 <slakshman2004@gmail.com>,MIT,119928,2PL IRT evaluation item sieving and Computerized Adaptive Testing (CAT) for LLM benchmarks
+2026-12-22T10:19:14Z,yajcs,0.1.0,,,9598,Listen to three live jazz stations from your terminal or Python.
+2026-12-22T10:19:57Z,decurtain,0.2.1,kn <phykn.kr@gmail.com>,MIT,147792,Automatic adaptive PDHG stripe removal
