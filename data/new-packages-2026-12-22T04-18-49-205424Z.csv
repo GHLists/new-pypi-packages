@@ -1,0 +1,52 @@
+created_at,package,version,author,license,size,summary
+2026-12-22T03:19:22Z,zcap-calctl,0.4.0,Alex,MIT,36967,"Audited, confirmation-bound Google Calendar capability CLI"
+2026-12-22T03:20:24Z,git-advisor,1.1.0,,LicenseRef-MITNC-1.0,4841451,"A fast, zero-GPU, causally calibrated repository impact advisor, smart test selector, and verified refactoring tool (CLI + MCP + local API)"
+2026-12-22T03:20:43Z,agent-backtrack,0.1.2,John Tenkorang Anim,MIT,366651,"Record who changed which Postgres rows (people, apps, AI agents) and undo one session's changes."
+2026-12-22T03:21:52Z,zcap-clickupctl,0.2.1,,MIT,47124,"Audited, confirmation-bound ClickUp lead pipeline capability CLI"
+2026-12-22T03:21:53Z,zcap-mailctl,0.4.0,Alex,MIT,55852,"Audited, confirmation-bound Gmail triage capability CLI"
+2026-12-22T03:21:54Z,zcap-taskctl,0.4.0,Alex,MIT,35232,"Audited, confirmation-bound Google Tasks capability CLI"
+2026-12-22T03:21:55Z,zcap-wactl,0.2.1,,MIT,31563,Read-only WhatsApp capability CLI
+2026-12-22T03:22:39Z,business-review-mcp,0.1.0,,,14279955,Source-grounded business workflow and plan reviews for MCP clients
+2026-12-22T03:24:27Z,tracebench-eval,1.0.0,,"MIT License Copyright (c) 2026 Shervin Permission is hereby granted, free of charge, to any person…",60331,Open benchmark that measures whether AI developer tools actually fix broken code.
+2026-12-22T03:26:38Z,pyautoreduce,2026.12.22.1,James Nightingale <James.Nightingale@newcastle.ac.uk>,MIT,753041,"Data reduction of HST, JWST, Keck and ALMA observations into modelling-ready FITS datasets (data, noise map, PSF), read by PyAutoLens, PyAutoGalaxy and other modelling codes"
+2026-12-22T03:30:19Z,factlot,0.8.0,,Apache-2.0,4556277,"An open fact layer for commercial real estate AI agents: deterministic calculators, FactLot IDs, and fact validation."
+2026-12-22T03:30:19Z,pyeta-native-stubs,0.1.0,Equinox,MIT,7715,"PEP 561 stub-only package for pyeta_native, the optional native accelerator for PyETACore."
+2026-12-22T03:35:18Z,ghwatch,0.1.0,Chijioke Alim <your-email@example.com>,MIT,18118,Terminal dashboard for GitHub Actions workflow runs
+2026-12-22T03:35:41Z,egfr-batch,0.1.0,RakTikoo,MIT,38933,"Batch-compute CKD-EPI 2021 eGFR (creatinine and creatinine-cystatin C) from a CSV -- with explicitly declared units, or not at all."
+2026-12-22T03:37:44Z,audio-translate-summary,1.0.1,audio-translate-summary,MIT,11566,语音转写与摘要提炼双 Agent：转写 Agent 把音频转为带说话人与时间戳的文字，摘要提炼 Agent 梳理核心结论与待办事项，转写 Agent 再将摘要与原音频时间戳绑定以便快速定位原文，留存完整沟通记录。
+2026-12-22T03:38:23Z,openverb-inventory,0.1.0,,,6840,"Manage products, stock locations, and inventory movements with OpenVerb"
+2026-12-22T03:38:30Z,camoureq,0.1.0a1,,LGPL-3.0-or-later,16170974,HTTP requests with Camoufox's network fingerprint that solve the anti-bot challenges they meet
+2026-12-22T03:44:10Z,specola,0.1.1,生信探索 BioQuest <yehior@qq.com>,CC-BY-NC-SA-4.0,74495,"Coordinated distribution, compatibility profiles and data contract for the six-package omics suite"
+2026-12-22T03:44:25Z,bulkscope,0.2.1,,CC-BY-NC-SA-4.0,7051486,"Sample-aligned RNA, small RNA, proteomics and metabolomics on AnnData"
+2026-12-22T03:44:42Z,spatialscope,0.5.1,生信探索 BioQuest <yehior@qq.com>,CC-BY-NC-SA-4.0,107467,Spatial transcriptomics analysis on AnnData
+2026-12-22T03:44:56Z,perturbation,0.1.2,生信探索 BioQuest <yehior@qq.com>,CC-BY-NC-SA-4.0,113469,Virtual gene perturbation and target screening on AnnData
+2026-12-22T03:45:43Z,openverb-invoicing,0.1.0,,,7275,"Create, calculate, and manage invoice records with OpenVerb"
+2026-12-22T03:45:43Z,paginated-document-view,1.0.0,Berkay Gediz,Apache-2.0,63031,"Word-like paginated read/write QTextBrowser for PySide6: table-aware page breaks, 2^23 px wall gates, drag selection."
+2026-12-22T03:47:34Z,teselado,0.1.0,Felipe Santibanez-Leal,MIT,241128,"Error-bounded discrete descriptions of physical fields: tessellations, symbols per patch and certified recovery with conservation."
+2026-12-22T03:47:35Z,paginated-segment-view,1.0.0,Berkay Gediz,Apache-2.0,126598,"Paginated viewer for very large documents on PySide6: ~25k-block segments, warm/cool memory cycling, streaming build, SEGDOC4 save format."
+2026-12-22T03:48:38Z,dynaodt,1.0.0,Berkay Gediz,Apache-2.0,26172,"ODT to HTML converter: inline CSS from styles.xml, headings, lists, tables, base64-embedded images."
+2026-12-22T03:49:17Z,dynartf,1.0.0,Berkay Gediz,Apache-2.0,25709,"RTF and MSG to HTML converter: native RTF state machine, encapsulated HTML RTF, hex images, .msg via extract-msg."
+2026-12-22T03:51:25Z,wingman-memory,0.1.0,,MIT,31358,"Local-first memory for AI agents: one SQLite file, an MCP server over stdio, optional sync to a Wingman Protocol handle."
+2026-12-22T03:52:28Z,matgraphverify,0.2.0,Eugen-Bleck Mbunwo,MIT,185998,Neuro-symbolic and calibrated GNN verification for scientific materials property extraction
+2026-12-22T03:52:32Z,reactor-robot-sdk,0.1.0,,Apache-2.0,81344532,Reactor Robot SDK — Python: connect a robot to a policy model
+2026-12-22T03:52:36Z,matseal,0.1.0,Tanue Eugen-Bleck Mbunwo,MIT,47870,"Post-quantum cryptographic provenance, canonical crystal Merkle proofs, and zero-pickle artifact sealing for materials informatics"
+2026-12-22T03:56:06Z,fontpkg-besley,2.1,,OFL-1.1,126719,"Besley font family, packaged for Python by fontpkg"
+2026-12-22T03:56:08Z,wisen-usagecheck,0.1.1,"Kannan Wisen (Kannan Subash), Gym Prathap",MIT,52502,Validate AI token usage with confidence: offline checks for OpenAI and Anthropic usage metadata.
+2026-12-22T03:56:09Z,fontpkg-averia-serif-libre,1.2,,OFL-1.1,415055,"Averia Serif Libre font family, packaged for Python by fontpkg"
+2026-12-22T03:56:11Z,fontpkg-homemade-apple,1.1,,Apache-2.0,75163,"Homemade Apple font family, packaged for Python by fontpkg"
+2026-12-22T03:56:13Z,fontpkg-alice,2.3,,OFL-1.1,65568,"Alice font family, packaged for Python by fontpkg"
+2026-12-22T03:56:37Z,atempo,0.1.0,"Emma Andrews, Konstantinos Kontras, Keane Ong, Maarten De Vos, Gianmarco Mengaldo",MIT,109706,ATEMPO: Amortized Transfer Entropy Model Per-lag Over-time
+2026-12-22T03:59:12Z,aicontrib,0.1.1,Adeeb <Adeeb5@users.noreply.github.com>,MIT,24993,Lint AI disclosures in commits and pull requests against your project's AI contribution policy.
+2026-12-22T04:02:50Z,budget-monthly-control,1.0.1,budget-monthly-control,MIT,12033,月度预算管控双 Agent：消费采集 Agent 同步支出账单与收入流水，预算管控 Agent 对照月度预算分配识别超支类目并给出节省建议，采集 Agent 接收建议后持续监控后续消费、临近阈值及时提醒。
+2026-12-22T04:03:56Z,orthramp,0.0.1,Hajime Kawahara,MIT,24409,Rank model extensions by projecting residuals and candidate responses in JAX
+2026-12-22T04:03:57Z,pyrverse-parity,0.1.0rc1,Yaoxiang Li,MIT,31794,"Small, reproducible cross-language numerical comparisons"
+2026-12-22T04:04:10Z,mailflat-server,0.1.0,MailFlat <support@mailflat.net>,MIT,16030,Send your MailFlat mail from your own server and IP address.
+2026-12-22T04:06:17Z,plant-growth-track,1.0.1,plant-growth-track,MIT,11903,绿植生长管理双 Agent：环境监测 Agent 持续采集光照、土壤湿度、温度并上报，养护判断 Agent 对照品种需求判断浇水/遮阳/施肥并输出指令，监测 Agent 记录操作时间并持续跟踪长势变化。
+2026-12-22T04:10:17Z,accordant-agents,0.1.2,Abhishek Kankanala <114426604+abhikank90@users.noreply.github.com>,MIT,114586,Deterministic multi-agent coordination for Python
+2026-12-22T04:11:08Z,srcad,0.1.1,Gris Iscomeback <grisiscomeback@gmail.com>,AGPL-NOAI-1.0,89897,Self-Referential Cellular Architecture Discovery in Conway's Game of Life
+2026-12-22T04:11:36Z,csawpy,0.1.0rc2,Yaoxiang Li,GPL-3.0-only,190972,"Native Python window-based differential binding, inspired by csaw"
+2026-12-22T04:11:38Z,surva,0.1.0rc2,Yaoxiang Li,GPL-3.0-or-later,879461,Native Python surrogate variable analysis with pinned R reference checks
+2026-12-22T04:11:41Z,exonara,0.1.0rc2,Yaoxiang Li,GPL-3.0-or-later,198570,Native Python two-condition differential exon usage inference
+2026-12-22T04:12:45Z,runatlas,0.8.0,,MIT,395524,"Local ML experiment tracking with a Python SDK and an interactive dashboard, built entirely on the standard library."
+2026-12-22T04:15:00Z,lumina-kernels,0.1.0,MOVIBALE,AGPL-3.0-only,2052335,Indexed layered surfaces and exact CIEDE2000 material search
+2026-12-22T04:18:36Z,bag-gap-doctor,0.3.0,WJDdidi-1,MIT,93716,Post-recording gap diagnosis for ROS 2 bags (sqlite3 and MCAP) without a ROS 2 install: classifies each gap as recorder_loss or bursty_source.
