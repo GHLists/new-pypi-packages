@@ -1,0 +1,63 @@
+created_at,package,version,author,license,size,summary
+2026-12-22T21:55:46Z,oxiport-ftfy,0.1.0,,Apache-2.0,2376844,Rust-powered drop-in replacement for ftfy
+2026-12-22T22:24:16Z,prompt-token-optimizer,0.7.3,Ronald T. Fernandez,Apache-2.0,6935797,"Reduce AI token usage without quality loss, humanize machine outputs, and track cost savings"
+2026-12-22T22:24:19Z,push-lab-ope,0.3.0,,MIT,50397,Off-policy estimates with cluster bootstrap intervals for logged notification rounds
+2026-12-22T22:24:21Z,ope-checks,0.4.0,,MIT,60171,"Block-bootstrap intervals for off-policy estimates, and a check of their coverage"
+2026-12-22T22:25:19Z,uplift-compare,0.3.0,,MIT,52088,Paired intervals and detectable differences for uplift models compared on one randomised test set
+2026-12-22T22:26:13Z,detaint,0.1.0,detaint contributors,Apache-2.0,171845,"Remove what poisoned inputs left behind in coding agents, and keep everything else."
+2026-12-22T22:27:11Z,algovoi-bubble-production,0.1.0,,Apache-2.0,185425,Additive post-v1 production control overlays for AlgoVoi Bubble
+2026-12-22T22:29:52Z,foundgine-codegen,3.4.10,,Apache-2.0,245600,Generate Foundgine solutions (C# and Java) from a YAML setup
+2026-12-22T22:30:14Z,django-sysmon,0.1.0,Sean Pierce,MIT,26291,"A lightweight, live system monitoring dashboard for Django."
+2026-12-22T22:30:27Z,feelpp-cli,0.1.0,Feel++ Consortium,LGPL-3.0-or-later,73516,"Run Feel++ examples with native packages, Docker, Apptainer or Slurm"
+2026-12-22T22:30:52Z,dex-connector-microsoft-todo,0.2.0,,MIT,101870,Microsoft To Do connector for Dex Flows
+2026-12-22T22:31:23Z,ecosis,0.1.0,Sharad Kumar Gupta <sharadgupta27@gmail.com>,MIT,155630,"Fetch, analyse and visualise spectra from the EcoSIS spectral library (ecosis.org)"
+2026-12-22T22:31:26Z,configbench,0.1.2,,Apache-2.0,221904,Reproducible local LLM inference benchmarks and community configurations
+2026-12-22T22:32:35Z,dex-connector-miro,0.2.0,,MIT,94704,Miro connector for Dex Flows
+2026-12-22T22:33:56Z,datavault-toolkit,0.2.0,Ayomiposi Akinwumi,MIT,304390,A zero-dependency Python library for structured data contracts and validation
+2026-12-22T22:34:15Z,dex-connector-mongodb,0.2.0,,MIT,93558,MongoDB connector for Dex Python Flows
+2026-12-22T22:34:39Z,docs-to-skill,0.1.0,pascalalm <contact@pascalalm.fr>,BSD-3-Clause,42437,"The skill for Claude of a package, assembled from its ProperDocs documentation: its pages copied, their links rewritten, and a check that it follows the versions of the packages it covers."
+2026-12-22T22:34:50Z,easyisapi-sdk,1.0.0,,,11279,easyis-apaas Python SDK
+2026-12-22T22:35:41Z,bgarena,0.1.1,Eran Lambooij,MIT,152264,Connect a backgammon bot to the arena at backgammonengine.com
+2026-12-22T22:35:51Z,geocalval,0.0.1,David Shean,"MIT License Copyright (c) 2026 David Shean Permission is hereby granted, free of charge, to any per…",6279,"Geospatial calibration/validation for DEMs, point clouds and satellite altimetry. Name holder: install the package from GitHub."
+2026-12-22T22:38:26Z,mantis-extractor,0.1.0,,MIT,3989690,"Fast concept extraction from text, inspired by QuickUMLS and SimString"
+2026-12-22T22:39:42Z,warrant-core,0.0.1,Julian Montana Martinez <julian@sevenbox.dev>,Apache-2.0,18517,"Checks the record ids of a Sevenbox store, without the Sevenbox engine."
+2026-12-22T22:39:50Z,aioschulmanager,0.1.0,Robert Wunsch,Apache-2.0,69363,Asynchronous Python client for the Schulmanager Online API
+2026-12-22T22:41:06Z,jbrowsemsa,13.6.3,,MIT,1082758,"Interactive multiple sequence alignment and tree viewer for notebooks, from react-msaview"
+2026-12-22T22:41:53Z,lol-audio-event-semantics,0.1.0,Virace,AGPL-3.0-only,656305,Offline classification of League of Legends audio event names
+2026-12-22T22:42:36Z,flowregent,0.0.1,Rakesh Chaudhary <hello@airunsondata.com>,Apache-2.0,17435,The AI workflow engine that learns from every run.
+2026-12-22T22:44:04Z,feelpp-results,0.1.0,,LGPL-3.0-or-later,161146,"Read Feel++ fields, compare measurements and generate study figures"
+2026-12-22T22:44:04Z,ragpurple,0.1.1,Shashwat Negi,MIT,54219,"Purple-team testing for RAG pipelines: scan documents for hidden prompt injection, generate poisoned test files, and prove whether your pipeline obeys them (OWASP LLM01)."
+2026-12-22T22:45:12Z,bugbait,0.1.1,,MIT,504540,Mutation testing with mutants you name or generate: does a test notice this change?
+2026-12-22T22:46:05Z,zathura-pdf-bookmarks,0.1.2,,,7475,Export Zathura bookmarks into PDF outlines
+2026-12-22T22:46:29Z,sevenbox,0.2.5.post1,Julian Montana Martinez <julian@sevenbox.dev>,Apache-2.0,893839,"Causal audit infrastructure for AI agent decisions -- SDK and 14 framework adapters, built on the warrant-core engine."
+2026-12-22T22:47:18Z,spatialdeck,0.0.1,,Apache-2.0,14492,"Python client for the SpatialDeck API: H3 datasets, layer URLs and downloads"
+2026-12-22T22:47:19Z,xrelearn,0.1.0,Arsalan Kaleem <arsalanabbasi.here@gmail.com>,Apache-2.0,459332,"Test whether LLM unlearning holds across languages and scripts (English, Urdu, Sindhi), anchored on never-taught controls."
+2026-12-22T22:52:43Z,chunkprocessing,0.1.0,Jon Sporring,MPL-2.0,7159322,Low-level scientific image processing and FFT with caller-owned buffers
+2026-12-22T22:53:15Z,regelex,0.1.1,,MIT,64613,"EU law API: read, compare and cite the GDPR, the AI Act and the rest by article, date and language."
+2026-12-22T22:56:25Z,predict-then-compile-pydantic-ai,0.1.0,Sudheer Kumar Vallandas <vallandassudheer@gmail.com>,Apache-2.0,37291,A Pydantic AI capability that checks every tool call against a predict-then-compile YAML policy.
+2026-12-22T22:58:35Z,views-dhurb,0.1.0,Simon Polichinel von der Maase <simmaa@prio.org>,MIT,43030,"Dhurb (Distributional HURdle Boosting): a direct multi-step, multi-target hurdle model for zero-inflated conflict fatality counts, with a gradient-boosted classifier and a natural-gradient distributi…"
+2026-12-22T22:58:56Z,jsonlward,0.1.0,Basha Shaik,MIT,46401,"Validate JSON Lines (.jsonl, .ndjson) files for malformed records, encoding problems, duplicate IDs and inconsistent fields or types."
+2026-12-22T22:59:17Z,robodb,0.2.1,,,38097,"In-context examples for your robot, from the RoboDB API"
+2026-12-22T22:59:51Z,pygendiscal,0.1.0,Thomas Roder,MIT,6981731,"Python bindings to GenDisCal, a k-mer based genome distance calculator (PaSiT, TETRA, approxANI)."
+2026-12-22T23:01:19Z,ocotillo-bamboo,0.1.0,,MIT,46011,"Packed Panda3D geometry, render state and scene ownership for Ocotillo Scheme"
+2026-12-22T23:03:11Z,llama-index-tidybytetools,0.1.0,Tidy Byte Tools,MIT,18694,"LlamaIndex readers for PDF and HTML to Markdown and PDF tables, plus a Markdown node parser that keeps headings, code and tables intact. Runs locally."
+2026-12-22T23:03:13Z,langchain-tidybytetools,0.1.0,Tidy Byte Tools,MIT,19364,"LangChain document loaders for PDF and HTML to Markdown and PDF tables, plus a Markdown splitter that keeps headings, code and tables intact. Runs locally."
+2026-12-22T23:04:38Z,chunkprocessing-hdf5,0.1.0,Jon Sporring,MPL-2.0,10842114,HDF5 dataset region reading and writing
+2026-12-22T23:04:43Z,chunkprocessing-tiff,0.1.0,Jon Sporring,MPL-2.0,2078425,TIFF and BigTIFF page reading and writing
+2026-12-22T23:04:46Z,chunkprocessing-zarr,0.1.0,Jon Sporring,MPL-2.0,7699559,Local Zarr v3 storage blocks and resident arrays
+2026-12-22T23:04:58Z,reportregent,0.0.1,Rakesh Chaudhary <hello@airunsondata.com>,Apache-2.0,18230,"Automated reporting for your data warehouse, with CI/CD built in."
+2026-12-22T23:06:40Z,rabt,0.1.0,,MIT,52666,"Rabt's API for your app's backend: connections, connect sessions, reads, writes, templates and logs."
+2026-12-22T23:07:22Z,forte-sdk-prometheus-adapter,0.1.0,Forte Platforms <support@forteplatforms.com>,MIT,29139,Push prometheus_client metrics from Python apps to Forte Metrics
+2026-12-22T23:07:50Z,feint,0.1.0b1,,Apache-2.0,394068,Assume-breach test harness for AI-agent wallet limits on Robinhood Chain (EVM)
+2026-12-22T23:08:13Z,robodb-mcp,0.1.0,,,25313,An MCP server for RoboDB: an agent finds robot demonstrations and their recorded actions
+2026-12-22T23:09:33Z,vercel-context,0.1.0,,MIT,14037,Vercel Function runtime helpers and system environment parsing
+2026-12-22T23:11:00Z,rabt-management,0.1.0,,MIT,54333,"Rabt's owner API for scripts, CI and internal tools: apps, platforms, credentials, redirect URLs, allowed websites, scopes, operations and provider accounts, signed by an owner API key."
+2026-12-22T23:11:48Z,spicyr,2.0.0,"Sadiq Dohadwalla, Elijah Willie, Nicolas Canete",GPL-2.0-or-later,21427937,Test whether cell types co-localise differently between groups of patients (the Python version of the Bioconductor package spicyR)
+2026-12-22T23:13:27Z,vernot-evidence,0.1.0,Cipher & Row,Apache-2.0,82380,"Prove what your robot or self-driving vehicle sensed and decided: a signed, hash-chained, tamper-evident log of every sensor chunk and decision (MCAP, ROS 2). Post-quantum ML-DSA-44."
+2026-12-22T23:16:15Z,fatemap,0.1.0,David Cooper,Apache-2.0,175105,Find which of your 'independent' Solana RPC providers would fail together.
+2026-12-22T23:17:45Z,mongoease,0.1.0,Soheil,MIT,27288,Tiny typed MongoDB models built on PyMongo and dataclasses
+2026-12-22T23:19:50Z,chronoguard-llm,0.3.1,Sachit Madaan <sachhg21@gmail.com>,MIT,224043,"Point-in-time leakage guard for LLM agents: filter tool results by publication and revision date, and measure what the model already knew."
+2026-12-22T23:20:34Z,gp-agent-chassis,1.0.0,,MIT,16513,"GodParticle stateless MCP, entitlement and discovery helpers"
+2026-12-22T23:20:35Z,w2-obbba-2026,1.0.0,GodParticle,MIT,33406,"Zero-egress 2026 IRS Form W-2 / W-3 OBBBA validator (Code TT overtime, Code TP tips, 71 TD 10044 TTOCs, Code TA, SARIF)."
+2026-12-22T23:20:37Z,w2-obbba-mcp,1.0.0,,MIT,5504,TY 2026 W-2 and W-3 payroll preflight tools
+2026-12-22T23:20:38Z,ec01-1099-mcp,1.0.0,,MIT,10151,TY 2026 state thresholds and IRS IRIS readiness
