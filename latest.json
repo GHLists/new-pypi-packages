@@ -1,27 +1,20 @@
 {
   "list": {
-    "count": 46,
-    "from": "2026-12-22T09:18:49.565182Z",
-    "path": "data/new-packages-2026-12-22T10-21-12-508622Z.csv",
-    "to": "2026-12-22T10:21:12.508622Z"
+    "count": 70,
+    "from": "2026-12-22T10:21:12.508622Z",
+    "path": "data/new-packages-2026-12-22T11-18-49-754757Z.csv",
+    "to": "2026-12-22T11:18:49.754757Z"
   },
   "pending": [
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-22T09:12:44Z",
       "package": "hurq",
       "since": "2026-12-22T08:18:46.263876Z",
       "version": null
-    },
-    {
-      "attempts": 1,
-      "created_at": "2026-12-22T09:58:40Z",
-      "package": "outletwise",
-      "since": "2026-12-22T09:18:49.565182Z",
-      "version": null
     }
   ],
-  "serial": 45520736,
+  "serial": 45523479,
   "source_truncated": false,
-  "window": "2026-12-22T10:21:12.508622Z"
+  "window": "2026-12-22T11:18:49.754757Z"
 }

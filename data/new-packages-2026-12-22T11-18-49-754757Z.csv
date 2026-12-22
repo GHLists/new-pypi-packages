@@ -1,0 +1,71 @@
+created_at,package,version,author,license,size,summary
+2026-12-22T09:58:40Z,outletwise,0.1.0,"Ana-Maria Luisa Mocanu, Ciprian-Octavian Truică, Elena-Simona Apostol",MIT,145483,"Cluster-level inference for comparing two groups of clusters (hospitals, schools, sites, litters, outlets): estimands, studentized permutation tests, checks under your own design, power, audits and f…"
+2026-12-22T10:22:50Z,oropay,0.2.0,OroPay,MIT,30772,"Accept crypto in a Telegram bot or on a website with the OroPay Merchant API: invoices, signed webhooks, subscriptions, payouts. Pure standard library."
+2026-12-22T10:23:16Z,signsecure,1.0.0,SignSecure,MIT,105241,Official Python SDK for the SignSecure e-signature REST API.
+2026-12-22T10:25:09Z,mxw01,0.1.0,Elior Pommier,MIT,44436,Driver for the MXW01 Bluetooth thermal printer that knows when the paper is out and checks that every print arrived whole
+2026-12-22T10:28:38Z,cathedral-witness,0.1.1,,MIT,16705,Cryptographic verification layer for any AI agent memory system
+2026-12-22T10:29:40Z,shroom-sdk,0.8.0,,LicenseRef-Proprietary,95376,"Shroom hand detection pad SDK (lite): list serial ports, activate a license and read pad frames"
+2026-12-22T10:30:02Z,naya-lang,0.1.1,,MIT OR Apache-2.0,159079,"Naya, a small language that compiles to Rust, with Naya Lens: recorded decisions, checks by agents (MCP) and a result page for people"
+2026-12-22T10:30:46Z,fudec,0.1.0,Hiroyuki Deguchi,MIT,77346,A decoding library for diffusion language models.
+2026-12-22T10:32:27Z,py2rust-standalone,0.1.0,,MIT,47737,Standalone Python to Rust transpiler
+2026-12-22T10:32:55Z,slack-text,0.1.1,Eric Schüler <49841878+erixschueler@users.noreply.github.com>,MIT,42715,"The text handling slack_sdk leaves to you: escaping, fitting, splitting, and the plain-text fallback."
+2026-12-22T10:33:12Z,pysimr,0.2.0,Benjamin HIN,MIT,1388632,Simulation-based power analysis for mixed models.
+2026-12-22T10:33:27Z,httpdir,1.0.0,Anar Bastanov,MIT,77168,"An http.server alternative with uploads, folder downloads and text sharing."
+2026-12-22T10:34:37Z,cerafide-decide,0.0.1,Cerafide,LicenseRef-Proprietary,3598,Official name of the Cerafide Decide SDK for Python. The SDK itself is not released yet.
+2026-12-22T10:34:38Z,cerafide-identity,0.0.1,Cerafide,LicenseRef-Proprietary,3640,Official name of the Cerafide Identity SDK for Python. The SDK itself is not released yet.
+2026-12-22T10:34:39Z,cerafide-ledger,0.0.1,Cerafide,LicenseRef-Proprietary,3616,Official name of the Cerafide Ledger SDK for Python. The SDK itself is not released yet.
+2026-12-22T10:34:41Z,mending-qc,1.0.0,"""Mending Sounds (METAG.AI)"" <support@metag-ai.com>",MIT,19260,"Zero-dependency Broadcast Audio (EBU R128, ATSC A/85, True Peak, Phone Mono-Fold, 50/60 Hz Hum) & BT.709 Video Delivery QC CLI."
+2026-12-22T10:35:06Z,ahp-protocol,0.3.0,Ignacio Bares <ignacio@ignaciobares.com>,Apache-2.0,127984,Audio Handshake Protocol (AHP): Encrypted in-band M2M data transport over voice channels for AI voice agents
+2026-12-22T10:37:12Z,diandiantong,0.1.0,,MIT,20951,店店通门店数据 API 的 Python 客户端：按地区、品牌和分类查询餐饮、零售、汽车后市场、五金建材门店 POI，先免费预估条数和费用，再按条取数导出 CSV。Python client for Chinese store location (POI) data.
+2026-12-22T10:38:14Z,eolmendra,0.1.0,jasonfieldkit,MIT,11594,"Check and normalize line endings (CRLF, LF, CR, mixed) (experimental test project)"
+2026-12-22T10:38:28Z,benefit,0.1.1,Tom Sapletta <tom@sapletta.com>,Apache-2.0,45142,Rank projects and tasks by the measured benefit they bring to the other libraries that depend on them
+2026-12-22T10:38:38Z,tsvbrisk,0.1.0,jasonfieldkit,MIT,11223,Profile the columns of a TSV file (experimental test project)
+2026-12-22T10:39:02Z,durquell,0.1.0,jasonfieldkit,MIT,10911,Parse and format duration strings (experimental test project)
+2026-12-22T10:40:25Z,evalpin,0.1.0,The evalpin Authors,Apache-2.0,349578,"A pull-request gate for LLM changes: replay pinned recordings with zero provider calls, fail on stale recordings and low scores."
+2026-12-22T10:42:41Z,streamlit-amcharts,0.1.1,amCharts <contact@amcharts.com>,LicenseRef-amCharts,1166834,"amCharts 5 for Streamlit: world maps and Sankey diagrams from a table, and any chart from a JSON config"
+2026-12-22T10:43:57Z,nikola-gemini-renderer,1.0.0,Gary Gale,MIT,46753,Nikola plugin that renders posts and pages as gemtext for a Gemini capsule
+2026-12-22T10:45:26Z,tg-voice-agent,0.2.0,Denis Dontsov,MIT,338701,"Your AI agent calls you on Telegram, free: MCP server and voice calls for any agent"
+2026-12-22T10:45:59Z,callgrapy,1.0.0,,MIT,359704,Python call graph visualiser: explore the function calls of a program in the browser
+2026-12-22T10:46:20Z,memdio,0.3.0,Azhar <azhar.saec@gmail.com>,MIT,1154935,"AI memory encoded in sound. Lossless, fast, and hardware-adaptive."
+2026-12-22T10:47:58Z,astral-glaucoma,0.1.1,ASTRAL Glaucoma Research Team,MIT,7548193,"ASTRAL-Omni v14: Anatomical Spatiotemporal Trajectory, Wavefront, PAC-Conformal & Zero-OCT Virtual-RNFL Glaucoma Precision Medicine SDK"
+2026-12-22T10:48:10Z,tinkercloud-state-client,0.1.0,,Apache-2.0,1588182,TinkerCloud's client to its state server (Valkey or Redis)
+2026-12-22T10:52:25Z,sharafdg-scraper,0.1.1,Buğrahan Saka,MIT,24722,"Scrape Sharaf DG UAE product data (prices, original prices, discounts, ratings, availability, marketplace sellers) with Python."
+2026-12-22T10:54:26Z,jacp,4.0.0,JueAve,MIT,61529,"Recursive copy with configurable conflict resolution (skip, size, time, hash)"
+2026-12-22T10:56:53Z,divedown,0.1.0,Divedown,MIT,164009,Divedown — Local-first AI coding agent harness CLI for OpenAI-compatible endpoints
+2026-12-22T10:57:17Z,phantom-green-check,0.1.0,ARC Open Governance,MIT,14209,"Verify a claimed completion against the served state at its destination, and get a receipt: landed, phantom, or unverifiable."
+2026-12-22T10:57:40Z,scaffold-forge,0.1.0,,MIT,82479,Genera el esqueleto de un proyecto con un solo comando.
+2026-12-22T10:57:43Z,tr-validators,0.1.0,Dea Teknoloji,MIT,26525,"TC Kimlik No, Vergi No (VKN), TR IBAN, plaka ve telefon doğrulama. Sıfır bağımlılık."
+2026-12-22T10:57:47Z,fortios-parser,0.1.0,Salih Erdem,MIT,29212,"FortiGate (FortiOS) config parser and semantic diff (fortidiff). Ignores ENC re-encryption noise, detects policy reordering. Zero dependencies."
+2026-12-22T10:57:56Z,tutar-yaziyla,0.1.0,Dea Teknoloji,MIT,18581,"Sayıyı ve para tutarını Türkçe yazıya çevirir (fatura, makbuz, çek, senet). Yazıdan sayıya da çevirir."
+2026-12-22T10:59:10Z,attoya-cli,0.1.0,Trav Schan,,2308,Attoya CLI
+2026-12-22T10:59:38Z,vintolque,0.5.0,jasonfieldkit,MIT,11582,Lint INI files (experimental test project)
+2026-12-22T11:01:07Z,rigcircle,0.8.5,,MIT,52645483,"Pool ordinary computers (any CPU, any GPU vendor) over an encrypted peer-to-peer network to serve and train AI models together."
+2026-12-22T11:01:17Z,sknk,0.2.0,Skunkworks / Ruliad <research@ruliad.co>,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",73336,"Official Python SDK, CLI, and 31-tool MCP server for Skunkworks (https://sknk.ai)"
+2026-12-22T11:01:29Z,oxiport-pygments,0.1.0,,BSD-2-Clause,12964954,Rust-powered drop-in replacement for Pygments
+2026-12-22T11:01:56Z,nvd-applicability,0.1.0,Rootweave,MIT,22844,"Which CPE names does an NVD CVE make vulnerable? Evaluates NVD CVE configurations and version ranges, with a version order measured against NVD's own match data"
+2026-12-22T11:02:07Z,account-reconciler,0.1.0,Dhia Eddine Mahdaoui,MIT,27703,"Clean, deduplicate and match a CRM account export against a market dataset, with every data problem reported by row."
+2026-12-22T11:02:10Z,agent-security-eval,0.1.0,Dhia Eddine Mahdaoui,MIT,31065,"Test how well a security classifier catches prompt injection, leaked secrets and dangerous tool calls in AI agent logs."
+2026-12-22T11:02:25Z,attoya-orm,0.1.0,Trav Schan,,2309,Attoya ORM
+2026-12-22T11:02:53Z,dfss-python,0.0.1,"Prof. Dr.-Ing. Manfred Strohrmann, Dr.-Ing. Kawther Aboalam",MIT,173995,"Statistics, experimental design, regression and statistical tolerancing for the lecture Design for Six Sigma"
+2026-12-22T11:03:04Z,netconfig-secrets,0.1.0,Dea Teknoloji,MIT,30910,"Find and redact passwords, keys and SNMP communities in FortiGate, Cisco, Juniper, MikroTik, Aruba and VyOS configs. Works as a pre-commit hook."
+2026-12-22T11:03:05Z,tcmb-kur,0.1.0,Dea Teknoloji,MIT,23279,"TCMB döviz kurları: günlük ve geçmiş tarihli kur, tatil/hafta sonu geri düşme, döviz çevirme. Sıfır bağımlılık."
+2026-12-22T11:03:12Z,tr-isgunu,0.1.0,Dea Teknoloji,MIT,20229,"Türkiye resmi tatilleri ve iş günü hesabı: dini bayramlar, arefe yarım günleri, iş günü ekleme/sayma. Sıfır bağımlılık."
+2026-12-22T11:05:36Z,failproofai,0.0.1,Failproof AI,,5328,"Alias of fp-cloud-cli, the command line client for Failproof AI Cloud"
+2026-12-22T11:05:41Z,failproof,0.0.1,Failproof AI,,5315,"Alias of fp-cloud-cli, the command line client for Failproof AI Cloud"
+2026-12-22T11:05:45Z,failproofai-cli,0.0.1,Failproof AI,,5408,"Alias of fp-cloud-cli, the command line client for Failproof AI Cloud"
+2026-12-22T11:05:50Z,forti-5651,0.1.0,Salih Erdem,MIT,32139,FortiGate için 5651 sayılı kanun kapsamında log yapılandırması kontrolü ve günlük teyit değeri (SHA-256 + RFC 3161 zaman damgası).
+2026-12-22T11:05:54Z,ubl-tr,0.1.0,Dea Teknoloji,MIT,34033,"e-Fatura ve e-Arşiv (UBL-TR) XML okuma, kontrol ve HTML görüntüleme. Fatura no, ETTN, VKN/TCKN ve toplam kontrolleri."
+2026-12-22T11:05:55Z,fortiaudit,0.1.1,Salih Erdem,MIT,30913,Offline security auditor for FortiGate (FortiOS) configuration backups
+2026-12-22T11:07:34Z,fl-billionmail,1.0.0,fl,,41053,BillionMail 邮件发送模块：官方 API 模板发送（单发/批量）+ SMTP 直发双通道
+2026-12-22T11:07:40Z,ovsync,1.1.0,melus <melus@hotmail.com>,MIT,35847,Predictable retry decorator for synchronous and asynchronous functions
+2026-12-22T11:08:36Z,hgszerox,0.1.0,Mauricio Souza de Alencar <mdealencar@gmx.com>,MIT AND BSD-2-Clause,26770407,Hybrid Genetic Search enabling crossing-free routing of capacitated collection and distribution networks
+2026-12-22T11:09:59Z,certmath-c99,1.0.0,Mohamed Ghali <mohamedghali3312@gmail.com>,MIT,3307,Native C99/OpenMP certified numerical solvers with IEEE-754 directed rounding
+2026-12-22T11:10:55Z,chconn,0.1.0,Vahid Sohrabloo,MIT,20507833,A fast ClickHouse client over the native protocol
+2026-12-22T11:12:01Z,oxiport-phonenumbers,0.1.0,,Apache-2.0,33322025,Rust-powered drop-in replacement for phonenumbers
+2026-12-22T11:12:39Z,textclinic,0.1.0,Kashif Rather,MIT,23260,Inspect and clean Unicode text without erasing language or meaning.
+2026-12-22T11:17:03Z,fiboard,0.1.0,Jona Harris,MIT,603793,"A modern, local-first financial dashboard and web UI for Beancount ledgers"
+2026-12-22T11:17:54Z,iris-ai-terminal,0.1.0,Rishit Jain <rishitjain22@gmail.com>,MIT,33115,a cli ai agent
+2026-12-22T11:18:46Z,gm-anon-pixel,0.0.0a1,Globus Medical,LicenseRef-Proprietary,1273,Reserved name. Globus Medical internal package; not distributed on PyPI.
+2026-12-22T11:18:47Z,gm-aws,0.0.0a1,Globus Medical,LicenseRef-Proprietary,1205,Reserved name. Globus Medical internal package; not distributed on PyPI.
+2026-12-22T11:18:48Z,gm-common,0.0.0a1,Globus Medical,LicenseRef-Proprietary,1233,Reserved name. Globus Medical internal package; not distributed on PyPI.
+2026-12-22T11:18:48Z,gm-common-37,0.0.0a1,Globus Medical,LicenseRef-Proprietary,1270,Reserved name. Globus Medical internal package; not distributed on PyPI.
