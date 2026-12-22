@@ -1,0 +1,34 @@
+created_at,package,version,author,license,size,summary
+2026-12-22T00:19:20Z,framecut-audit,0.1.0,,,6934,Compare planned video cuts with annotated or FFmpeg-detected hard cuts
+2026-12-22T00:20:06Z,win16-ne-tools,0.1.0,,GPL-2.0-only,32001,Parser and command-line tools for 16-bit Windows NE executables and libraries
+2026-12-22T00:23:16Z,agentseats,0.0.1,Ken Imoto,MIT,114332,How many more coding agents can this Linux / WSL2 machine seat?
+2026-12-22T00:23:42Z,permit-mcp,1.0.0,Permit.io,MIT,112703,MCP server for Permit.io access requests and operation approvals
+2026-12-22T00:24:14Z,optimap3d,0.0.1,Jan Lebert <jan.lebert@ucsf.edu>,,1501,3D optical mapping and fluorescence imaging toolbox (in development). Companion to optimap.
+2026-12-22T00:25:14Z,pulzros-manager,0.1.1,Pulzar LLC,MIT,107078,"Manage PulzrOS gateways: the gateway management protocol, its spec, and the pieces of a manager built on it"
+2026-12-22T00:27:24Z,wpackagist-mcp,1.0.0,Thames Dev Ltd,MIT,37007,MCP server for WordPress plugin and theme versions on wpackagist.org and wp-packages.org (Composer / Bedrock)
+2026-12-22T00:30:29Z,gas-models,0.0.0,Christoph Hader <christoph.hader@gmail.com>,GPL-3.0-or-later,32026,Thermodynamic and transport models for gases
+2026-12-22T00:31:04Z,atmosphere-models,0.0.0,Christoph Hader <christoph.hader@gmail.com>,GPL-3.0-or-later,32202,"Standard and reference atmosphere models (US76, CIRA86)"
+2026-12-22T00:33:07Z,adk-agentsview,0.0.1,Jesse E.Agbe(JCharis),Apache-2.0,10255,Google ADK plugin to stream agent sessions and tool traces into AgentsView.
+2026-12-22T00:35:47Z,certivyn,0.1.0,Emmanuel Fle Chea,Apache-2.0,74328,"The Measurement Gate for clinical AI agents: allow, refine or human review, with recorded reasons. Built on Concordyn."
+2026-12-22T00:42:15Z,buoyancy-potential-work,0.1.1,,GPL-3.0-only,53602,Compute buoyancy potential work and estimate ocean mixed layer depth from density profiles
+2026-12-22T00:42:20Z,teletraff-tco-benchmark,1.0.0,TeleTraff Open Benchmarks,MIT,17033,Zero-dependency 12-month TCO calculator and pricing dataset for multi-account Telegram automation (10-500 accounts) with Remote MCP configs.
+2026-12-22T00:42:25Z,loknuslabs-lokstep-sdk,0.4.1,Loknus Labs,MIT,1847969,Official LokSTEP Python SDK
+2026-12-22T00:42:35Z,alphalattice,0.2.15.1,Xinglin Li <xinglin789@outlook.com>,Apache-2.0,10477289,A local quantitative research workstation for Claude Code and Codex.
+2026-12-22T00:44:42Z,imgee,1.7.1.2,,MIT AND BSD-3-Clause AND Zlib AND OFL-1.1 AND Apache-2.0,5780348,"ImGee widgets for Python, on top of imgui-bundle"
+2026-12-22T00:45:16Z,alizarin-linked-text,2.0.0a160,,,1778048,Linked-text extension for Alizarin
+2026-12-22T00:47:57Z,openlec,0.2.0,agneya-na,MIT,200510,Yosys-based logic equivalence checking with UPF (IEEE 1801) intent checks
+2026-12-22T00:48:04Z,clw-release-evidence-verifier,0.1.0,,,10128,Read-only evidence verification for GitHub Actions and Cloudflare Workers
+2026-12-22T00:48:35Z,aiquants-enrichment-core,0.1.0,fehde-k,MIT,482476,Transport-agnostic metadata AI enrichment and multimodal RAG core library.
+2026-12-22T00:49:24Z,aiquants-enrichment-governance-core,0.1.0,fehde-k,MIT,45695,Knowledge Governance and Graph Exploration core library.
+2026-12-22T00:51:49Z,fringebpe,0.1.0,,MIT,191178041,A C11 tokenizer and token counter for cl100k_base and o200k_base
+2026-12-22T00:57:10Z,a3dataclass,0.1.0,three-kinds <3179158552@qq.com>,MIT,36890,"a3dataclass is a library for JSON modeling, strict validation, and OpenAPI generation."
+2026-12-22T01:00:46Z,aiquants-enrichment-fastapi,0.1.0,fehde-k,MIT,129166,"FastAPI adapter for aiquants-enrichment-core: router factories over the platform guard, service slots, the search service and the ingestion event stream."
+2026-12-22T01:02:33Z,aiquants-enrichment-governance-fastapi,0.1.0,fehde-k,MIT,23030,"FastAPI adapter for aiquants-enrichment-governance-core: router factories over the platform guard and service slots for governance, simulation and graph administration."
+2026-12-22T01:04:28Z,loknuslabs-lokstep-runtime,0.1.0,Loknus Labs,MIT,303214,"LokSTEP runtime enforcement: signed build manifests, integrity checks and licensing"
+2026-12-22T01:05:06Z,scrapenow,0.0.1,ScrapeNow,MIT,4299,"The official Python client for ScrapeNow: pre-built web scrapers, proxies and a hosted MCP server. Coming soon."
+2026-12-22T01:06:04Z,ligtop,0.4.0,sachinharle,MIT,133603,"Build protein-ligand GROMACS systems with the ligand force field (OpenFF, GAFF2, CGenFF) chosen by evidence, and fit CGenFF parameters to QM data"
+2026-12-22T01:11:50Z,layerweave-math,0.8.1,,MIT,11807656,A local MCP notebook for mathematics and Lean on LayerWeave
+2026-12-22T01:12:05Z,hermes-flock,0.1.0,Usman Saleem,MIT,311694,"Zero-daemon JIT multi-agent orchestrator for Hermes Agent: cross-family councils, git-worktree coding races, build-verify loops, live web UI & MCP server."
+2026-12-22T01:13:01Z,telperion,0.0.1,Hussein Elshowaya,MIT,2188,"Telperion: a typed, append-only ontology of facts for software projects. Early release."
+2026-12-22T01:15:42Z,skpwright,0.8.0,Kurt Granroth <kurt.git@granroth.com>,GPL-3.0-only,12788156,Clean-room reader and writer for SketchUp .skp files
+2026-12-22T01:19:58Z,elastic-dtw,0.1.0,Yvonne Hong,MIT,35514,Dynamic time warping for latitude-longitude paths.
