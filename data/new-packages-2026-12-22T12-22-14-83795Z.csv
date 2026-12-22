@@ -1,0 +1,56 @@
+created_at,package,version,author,license,size,summary
+2026-12-22T11:19:03Z,openverb-accounting,0.1.0,,,7944,"Manage double-entry ledger accounts, journal entries, and trial balances with OpenVerb"
+2026-12-22T11:20:44Z,pytest-xfail,0.1.1,Randolf Scholz,Apache-2.0,23378,A pytest xfail decorator that uses lambda conditions to mark individual test cases as expected failures based on their arguments.
+2026-12-22T11:23:32Z,pornhubdl,0.1.0,Exon101x,MIT,67964,Self-hosted API that resolves PornHub video pages to stream/download links
+2026-12-22T11:25:31Z,pyhanna,0.0.1,Minut AB,,1021,pyhanna
+2026-12-22T11:25:33Z,keel-runtime,0.1.0,Hou Man,Apache-2.0,1160894,"Guardrails for AI agents: spend caps, writes that happen once, permissions, approvals and a record of every run."
+2026-12-22T11:25:37Z,procache,0.2.0,,Apache-2.0,63607,Process-safe TTL caching and request coalescing for provider read APIs.
+2026-12-22T11:27:45Z,rattlex-difflib,0.1.1,,,1213854,Rattlex sequence matching and text differencing for Linux x86-64-v3
+2026-12-22T11:30:01Z,openverb-expenses,0.1.0,,,6863,"Collect, categorize, review, and report expense records with OpenVerb"
+2026-12-22T11:30:33Z,nx-wauth,0.0.1,svcdevops,,1230,Name reserved by svcdevops to prevent dependency confusion attacks. Contains no code.
+2026-12-22T11:30:34Z,nx-wcache,0.0.1,svcdevops,,1241,Name reserved by svcdevops to prevent dependency confusion attacks. Contains no code.
+2026-12-22T11:30:35Z,nx-wconfig,0.0.1,svcdevops,,1250,Name reserved by svcdevops to prevent dependency confusion attacks. Contains no code.
+2026-12-22T11:30:36Z,nx-wgitlab,0.0.1,svcdevops,,1251,Name reserved by svcdevops to prevent dependency confusion attacks. Contains no code.
+2026-12-22T11:31:22Z,openmosced,1.0.2,"Simon Müller, Edgar I. Sanchez Medina",LGPL-3.0-or-later,1725502,Predictive open-source group-contribution MOSCED model for limiting activity coefficients of neutral molecules in molecular solvents and ionic liquids
+2026-12-22T11:31:37Z,exact-cp,0.2.0,Tommaso Grossi <tommaso.grossi@santannapisa.it>,MIT,98673,Exact critical-plane search for multiaxial fatigue criteria under general load histories
+2026-12-22T11:32:39Z,txn-agent,0.5.0,,"MIT License Copyright (c) 2026 txn-agent contributors Permission is hereby granted, free of charge,…",105558,"Safety-first transaction layer for purchasing agents: deterministic policy gate, human approvals, idempotent checkout"
+2026-12-22T11:33:03Z,ttv-companion-finder,0.3.0,Victoria Lopatynska,MIT,305811,TTV Companion Finder: amortized simulation-based inference of hidden exoplanets from Kepler + TESS transit timing variations
+2026-12-22T11:33:05Z,seizu-trivy-worker-plugin,0.1.0,,Apache-2.0,30127,Seizu workflow plugin that scans container images with Trivy on a separate worker
+2026-12-22T11:33:09Z,pltxfile,0.2.0,,Apache-2.0,10511294,"Read PLTX recordings (signals and CAN) into numpy arrays, locally, over HTTP or from S3"
+2026-12-22T11:37:43Z,pp50,0.1.1,,MIT,81724,"The whole code agent. Just 50 lines! One tool, any OpenAI-compatible API, streaming and context compaction included."
+2026-12-22T11:38:02Z,rattle-native,0.1.0,The rattle-macos contributors,Apache-2.0,265874,Build Rattle crates and call them from Python (Apple Silicon macOS only)
+2026-12-22T11:38:23Z,deltapack,0.2.1,elgntl,PolyForm-Noncommercial-1.0.0,124612,"Ship a base model once, then each fine-tune as a small delta pack"
+2026-12-22T11:40:17Z,tivu,0.0.1,Anto Subash <antosubash@live.com>,MIT,205646,"A Python modular-monolith framework: explicit composition, zero global state, batteries-included DX"
+2026-12-22T11:42:24Z,evogbm,0.1.2,"Mustafa Can Nacak <mustafacannacak25@hacettepe.edu.tr>, Duygu İçen <duyguicn@hacettepe.edu.tr>",MIT,89015,EvoGBM: Evolutionary Gradient Boosted Oblique Decision Trees with Second-Order Analytic Leaf Optimization
+2026-12-22T11:43:55Z,mywhoosh-api-client,0.1.0,Pavel Bychko,MIT,43194,Unofficial Python client for a MyWhoosh account.
+2026-12-22T11:45:09Z,openverb-procurement,0.1.0,,,8270,"Manage suppliers, purchase requests, purchase orders, and goods receipts with OpenVerb"
+2026-12-22T11:46:43Z,semlens,0.1.0,Roksana Goworek,MIT,1351086,Interpretable Semantic Change Analysis via Definition-Aligned Embedding Spaces
+2026-12-22T11:48:13Z,pyeceri,1.0.0,"Roy U. Lan, Ibukun G. Awolusi","MIT License Copyright (c) 2026 Roy U. Lan and Ibukun G. Awolusi Permission is hereby granted, free…",286296,"Open-source Python reference implementation of the Elevated Construction Ergonomic Risk Index (ECERI) from Lan & Awolusi (2026), Journal of Safety Research."
+2026-12-22T11:49:11Z,crewai-zebracat,0.1.0,Zebracat,MIT,16083,"CrewAI tools for Zebracat, the AI video generator API: let a crew plan and make text to video, with the exact price shown before anything is spent"
+2026-12-22T11:49:41Z,pynapil,0.0.0,,MIT,449393,Pynapil (Python Node-API Loader) (pronounced pineapple 🍍)
+2026-12-22T11:51:55Z,obziv,0.1.1,Obziv <dev@obziv.com>,MIT,108659,"Application observability, distributed tracing, and AI monitoring SDK for Python"
+2026-12-22T11:53:11Z,nonebot-plugin-qqmusic,2.2.4,zaras123,"MIT License Copyright (c) 2026 ZaraS Permission is hereby granted, free of charge, to any person ob…",26920381,QQ Music multi-source song requests for NoneBot2 and OneBot V11
+2026-12-22T11:56:30Z,cubeans,0.1.0a1,CuBeans Contributors,MIT,580439,"Evolutionarily optimised, formally verified GPU ML kernel library and PyTorch compiler backend powered by Bean"
+2026-12-22T11:56:41Z,openverb-helpdesk,0.1.0,,,7182,"Track support tickets, assignments, comments, and resolutions with OpenVerb"
+2026-12-22T11:57:18Z,dependency-track-api-client,0.1.0,,,25819,Unofficial Dependency-Track REST API Client
+2026-12-22T11:57:52Z,certguard-watch,0.3.0,Oussama Amara,MIT,75406,Self-hosted PKI inventory and certificate expiry monitoring for operators.
+2026-12-22T11:57:54Z,margot-protein,0.1.0,Vincent Blay <vroger@ucsc.edu>,MIT,74897,Mutation-restricted genetic optimization of protein sequences at a fixed evaluation budget
+2026-12-22T12:00:05Z,typedlog,0.1.0,Mark Frawley,MIT + NO CLAUDE License (MITNC-1.0) SPDX-License-Identifier: LicenseRef-MITNC-1.0 Copyright (c) 202…,17435,"An append-only, hash-chained JSON Lines log whose entries are a typed Pydantic model"
+2026-12-22T12:03:30Z,aziron-harness,2.0.12,MSys Technologies LLC dba Aziro,Proprietary,76376418,The Aziron Local harness: one gateway on this computer for your AI coding tools
+2026-12-22T12:05:13Z,puppy-label-clip,1.0,,,2774456,
+2026-12-22T12:05:48Z,openverb-booking,0.1.0,,,7569,Manage resource availability and reservations with OpenVerb
+2026-12-22T12:08:35Z,dontrun,0.1.0,wubeZ,Apache-2.0,125060,"Find code that runs on its own in a folder or zip, without running it"
+2026-12-22T12:10:44Z,machina-intuitionis,0.0.1,"Machina Ratiocinatrix <machina.ratio@gmail.com>, Alexander Fedotov <alex.fedotov@aol.com>",,51124,Machina Intuitionis (Lat.) — Intuition Machine.
+2026-12-22T12:10:56Z,KarakalpakNLP,1.0.0,Rustem Allanyazov,MIT,100143,Lightweight Karakalpak text processing
+2026-12-22T12:11:11Z,qrseal,1.3.2,Korbin,MIT,277885,Verifiable QR codes that still work in every camera app. An open standard by Korbin.
+2026-12-22T12:12:06Z,klyvren,0.1.0a1,The Klyvren contributors,MIT OR Apache-2.0,1007376,"Klyvren: a small, hard-to-misuse cryptography toolkit (experimental, not audited)"
+2026-12-22T12:15:26Z,nerey,0.1.0,NEREY,"Copyright (c) 2026 NEREY. All rights reserved. This software (the ""nerey"" program and the NEREY plu…",86275,Your NEREY memory in the terminal and in coding agents: a CLI and an MCP (stdio) server.
+2026-12-22T12:16:16Z,hookseal,0.1.0,Hamidreza Moghaddam Kohi <h4midrezam@gmail.com>,MIT,32377,"Zero-dependency webhook signature verifier, multi-provider signer (Stripe, GitHub, Slack, Shopify, Standard Webhooks), secret rotation & replay-attack guard for Python 3.12+."
+2026-12-22T12:16:17Z,bumble-feature-store,0.0.0a0,,,1105,
+2026-12-22T12:16:18Z,bumble-firefly,0.0.0a0,,,1063,
+2026-12-22T12:16:19Z,bumble-fraud-classifier,0.0.0a0,,,1124,
+2026-12-22T12:16:20Z,bumble-greenhouse,0.0.0a0,,,1084,
+2026-12-22T12:16:21Z,openverb-project-management,0.1.0,,,8479,"Manage projects, milestones, tasks, dependencies, and progress with OpenVerb"
+2026-12-22T12:17:01Z,relay-queue,0.1.0,,,32639,Official Python SDK for the Relay distributed task processing platform
+2026-12-22T12:18:21Z,cst-studio-cli,0.1.0,hessian-mat <142139320+hessian-mat@users.noreply.github.com>,AGPL-3.0-or-later,401947,Command-line interface for CST Studio Suite
+2026-12-22T12:21:46Z,streamguard-asyncio,0.1.0,Ankit Yadav,"MIT License Copyright (c) 2026 Ankit Yadav Permission is hereby granted, free of charge, to any per…",59136,An asyncio control layer for cancellable LLM streams.
