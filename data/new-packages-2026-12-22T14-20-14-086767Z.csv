@@ -1,0 +1,53 @@
+created_at,package,version,author,license,size,summary
+2026-12-22T13:24:24Z,qulight,0.1.0,,Apache-2.0,22282893,Self-hosted OpenTelemetry tracing for LLM applications and AI agents
+2026-12-22T13:24:43Z,lossy-tracker,1.0.0,,,14222,Python client for logging training metrics and checkpoints to a self-hosted lossy server
+2026-12-22T13:27:21Z,asqueel-migration-engine,0.5.0,,Apache-2.0,51673765,"Rust engine of asqueel-migration: select it with database_for(..., engine='rust')"
+2026-12-22T13:28:10Z,fab-the-deployer,0.0.1,Mike Simkins <mike@g7obs.net>,MIT,4308,"A Deployer for Django, using Fabric"
+2026-12-22T13:29:07Z,lite-code-harness,0.1.0,Zhaolun Yin <zhaolunyin@proton.me>,MIT,25582,A minimal terminal coding assistant for any OpenAI-compatible API
+2026-12-22T13:29:41Z,sanecmp-sanelib,0.2.0,,BSD-3-Clause,28237,Shared wire protocol for sanea and sanex
+2026-12-22T13:31:24Z,paraturbo,1.0.0,,MIT,25523350,"Parametric turbomachinery geometry, rational blade surfaces, shape derivatives, stage restacking and STEP exchange"
+2026-12-22T13:32:38Z,spancast-serving,0.2.0.post1,"Haoyang Su, Weiran Huang",Apache-2.0,207240,"Out-of-tree vLLM and SGLang speculative decoding plugins for Spancast: target-agnostic 98.6M non-Transformer drafter with Batched Multi-Slot CUDA Graphs, roofline-adaptive auto mode, and 127-node tre…"
+2026-12-22T13:34:17Z,quimbleshaw,1.0.0,Mike Lovatt <admin@mandbmarketing.com>,MIT,17946,CLI and library for validating Entity Home JSON-LD @graph markup and auditing snippet overlap.
+2026-12-22T13:35:06Z,formula-analyst-mcp,0.1.1,,MIT,380655,"MCP server for Formula 1 strategy questions, answered from backtested models with their measured error"
+2026-12-22T13:36:52Z,gum-binary,2.0.2.post4,,MIT,125283668,Unofficial binary distribution of gum
+2026-12-22T13:36:57Z,backchannel-logout,0.1.0,,Apache-2.0,164121,"End app sessions and reject issued tokens when Keycloak (or any OIDC provider) says so. For FastAPI, Starlette and FastMCP."
+2026-12-22T13:37:26Z,xmp-sdk,0.0.1,,,1825,Reserved for the XMP platform. First release coming.
+2026-12-22T13:37:32Z,gh-binary,2.108.0.post4,,MIT,362795123,Unofficial binary distribution of gh
+2026-12-22T13:37:43Z,cellprofiler-fast,0.2.0,Jed Hubbs <jedhubbs@users.noreply.github.com>,MIT,4433716,"Run CellProfiler 4.2.8 17–19x faster on CPU (no GPU required) and up to 24x with optional CUDA, with bit-verified numerical parity"
+2026-12-22T13:37:52Z,rclone-binary,1.76.1.post4,,MIT,820925822,Unofficial binary distribution of rclone
+2026-12-22T13:38:17Z,go-toolchain,1.27.5.post4,,BSD-3-Clause,1023977198,Unofficial go toolchain for POSIX
+2026-12-22T13:40:47Z,anic,0.3.0,,MIT,39632,SDK và CLI cho @nc-ai/techai trên Python.
+2026-12-22T13:40:58Z,HMcode2020Emu,0.4.0,Maria Tsedrik,MIT,19255,Emulated HMcode2020 non-linear matter power spectra
+2026-12-22T13:41:42Z,StoreLIB,0.1.0,Ivan Tiwari <ivan.tiwari.twelve@gmail.com>,AGPL-3.0,32305,TXT PYTHON EXCEL!!!
+2026-12-22T13:44:25Z,ibrahim-timer,0.2.0,,,8012,مكتبة مؤقت مع تحقق من الترخيص عبر السيرفر
+2026-12-22T13:44:42Z,chat-tui,0.1.0,Alexandru,MIT,42933,"A Claude-Code-style terminal chat UI for any LLM agent, built on Textual."
+2026-12-22T13:44:46Z,dasta-invoice-benchmark,0.1.0,DASTA GmbH,Apache-2.0,47124,"Generate and score synthetic three-way matching cases for UBL invoices, orders and goods receipts"
+2026-12-22T13:46:11Z,dasta-excel-inspector,0.1.0,DASTA GmbH,Apache-2.0,50017,"Inspect XLSX sheet visibility, hidden ranges and cell notes locally"
+2026-12-22T13:46:24Z,stackweight,1.0.0.dev2,morpheuslord <morpheuslord@protonmail.com>,Apache-2.0,932066,"Cost, load and bottleneck estimation for Terraform and Ansible stacks, with a scan agent."
+2026-12-22T13:47:20Z,dasta-pdf-inspection,0.1.0,DASTA GmbH,Apache-2.0,53290,Generate and inspect controlled PDF publication-review exercises.
+2026-12-22T13:47:37Z,unitsdb,0.1.0,,Licenses & Copyright ==================== This license file adheres to the formatting guidelines of…,77129,Source-pinned UnitsDB register and lookup tables
+2026-12-22T13:49:26Z,dasta-local-ai-benchmark,0.1.0,DASTA GmbH,Apache-2.0,41981,Reproduce a CPU thread-scaling experiment with local llama-bench and verify its raw timings
+2026-12-22T13:49:29Z,Redwatch,1.0.0,Redwatch Contributors,Apache-2.0,159563,"Universal Amazon Redshift Observability Python SDK — deep Redshift metadata, diagnostics, and root-cause analysis"
+2026-12-22T13:53:03Z,consenso,0.0.1,,,3417,Early development release: small utilities for aligning point sets.
+2026-12-22T13:54:49Z,fred-capability-spreadsheet,4.5.6,Thales <noreply@thalesgroup.com>,Apache-2.0,213967,Fred agent capability: create a downloadable Excel workbook from a chat request (spreadsheet).
+2026-12-22T13:54:51Z,fred-capability-technical-diagram,0.1.1,Thales <noreply@thalesgroup.com>,Apache-2.0,50853,Local editable draw.io diagram generation for Fred.
+2026-12-22T13:54:56Z,fred-capability-word-template,4.5.6,Thales <noreply@thalesgroup.com>,Apache-2.0,332544,Word template engine: an addressed map of the document and a small set of operations that fill and write any .docx template.
+2026-12-22T13:57:20Z,ad-build-log,1.2.0b5,Alexander Domnichev,MIT,1003396,"Local acceptance panel for work done by coding agents: criteria checked by tests, agent logs, history and handoff summaries"
+2026-12-22T13:57:55Z,tsarun,0.2.0,,Apache-2.0,262079,"Meta-orchestrator and upstream pipeline catalog for short-read, long-read, and hybrid cancer genomics and tumor-specific antigen (TSA) workflows feeding tsamerge"
+2026-12-22T13:59:51Z,stashkey-sdk,1.0.1,,MIT,19071,Read secrets from your own Stashkey server. Decrypts locally.
+2026-12-22T14:02:43Z,qall-data,0.1.1,,Apache-2.0,27332,Qall data python package
+2026-12-22T14:04:59Z,araven-proxy,1.0.0,Induva Labs PVT LTD,Apache-2.0,80566,Local HTTP(S) proxy. Watch phone and app traffic in any browser.
+2026-12-22T14:05:57Z,cutloom,0.3.0,Christo Bosch <cbosch101@gmail.com>,AGPL-3.0-or-later,452468,"Local raster-to-vector, CAM cut-prep, and embroidery toolkit for Cricut, Silhouette, LightBurn, and Brother/Tajima machines."
+2026-12-22T14:06:54Z,djlint-rs,0.1.1,,GPL-3.0-or-later,9352549,"A fast, drop-in replacement for djLint, the HTML template linter and formatter, written in Rust"
+2026-12-22T14:07:18Z,agentcompass-cli,1.1.0,Bechor Simhaev,MIT,331903,Deterministic AI-readiness scorer for GitHub Copilot and Claude Code repository configuration.
+2026-12-22T14:07:51Z,pratical,0.1.1,fraoustin,MIT,46843,"Basic building blocks for Python projects: extra logging levels and decorators, SQLAlchemy connection pool, attribute dict, HTTP layer for MCP servers."
+2026-12-22T14:08:46Z,ragkit-calibrated,0.1.0,RagKit Contributors,MIT,65477,"A calibrated, abstention-aware RAG toolkit for Python"
+2026-12-22T14:08:55Z,farsguard,0.1.0,farsguard developers,MIT,146221,Advanced offline-first Persian text moderation and offensive language detection library
+2026-12-22T14:10:02Z,sonx-music-hub,0.1.0,,MIT,6763,A modern terminal-based music player
+2026-12-22T14:13:00Z,pyscf-agent,0.3.1rc6,"Tenghui Li <tenghui.li@rutgers.edu>, Chong Sun <chongs0419@gmail.com>",Apache-2.0,8637530,CAFES: A Correlation-Aware Agentic Framework for Electronic Structure
+2026-12-22T14:14:08Z,cafes,0.3.1rc6,"Tenghui Li <tenghui.li@rutgers.edu>, Chong Sun <chongs0419@gmail.com>",Apache-2.0,3872,CAFES: A Correlation-Aware Agentic Framework for Electronic Structure
+2026-12-22T14:14:46Z,openclaw-gym-prime,1.0.0,,MIT,19886,Prime Intellect Verifiers taskset and harness for OpenClaw Gym
+2026-12-22T14:16:23Z,axima-compress,0.1.0,alanchan-io,MIT,5964,Axima 统一可验证压缩：Flux 机制 + 代码/文档/数据适配器
+2026-12-22T14:17:07Z,tennislayer-mcp,0.1.0,,MIT,23261,Official MCP server for the TennisLayer v1 tennis data API.
+2026-12-22T14:17:15Z,sanecmp-sanea,0.1.1,,BSD-3-Clause,692607,Parent application for child computer digital wellbeing
+2026-12-22T14:19:55Z,scopic,0.0.0,,MIT OR Apache-2.0,1909,"ScOpic: zoomable, drift-checked maps of a codebase (pre-release placeholder; first release coming soon)"
