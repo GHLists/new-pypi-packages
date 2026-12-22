@@ -1,0 +1,52 @@
+created_at,package,version,author,license,size,summary
+2026-12-22T19:55:16Z,etcd3-rpy,0.1.0,Petr Bondarenko,MIT,76912340,Async-first Python client for etcd with a Rust core.
+2026-12-22T20:09:28Z,django-secretfield,0.0.1,FelixTheC <fberndt87@gmail.com>,CC-BY-ND-4.0,44235,`django-secretfield` provides Django model fields that encrypt values with Fernet.
+2026-12-22T20:18:54Z,marsx-apx-client,0.27.0,,,107483,Python client for apx.
+2026-12-22T20:20:36Z,mnemos-pantheon,0.0.1,Jason Perlow <jperlow@gmail.com>,Apache-2.0,2659,Name reserved for NCZ MNEMOS. Install MNEMOS from https://gitlab.com/ncz-os/mnemos
+2026-12-22T20:20:37Z,meterhold,0.5.0,,MIT,180621,Zero-dependency Python 3.11+ SDK for MeterHold pre-execution LLM and tool budget enforcement.
+2026-12-22T20:22:07Z,gridyard,0.2.1,,Apache-2.0,85331,Async Python client for the local API of gridyard devices
+2026-12-22T20:22:09Z,volkan-locale-check,0.3.0,,MIT,30050,"Check JSON, YAML and TOML translations, HTML, links and ICU arguments offline"
+2026-12-22T20:23:27Z,virtax,0.1.18,,Apache-2.0,536673,"The SDK for virtax: every call of the control API, blocking and for asyncio"
+2026-12-22T20:24:14Z,cronlens,1.1.0.post1,Carmelo Gargano,GPL-3.0-or-later,71856,"Minimal, zero-dependency, read-only curses TUI viewer for crontab."
+2026-12-22T20:25:31Z,package-grokker,0.5.0,MSYS2 Team,ISC,72476,MSYS2 CI ABI-breakage and reverse-dependency rebuild checker
+2026-12-22T20:26:49Z,kolta-sdk,0.1.0,,Apache-2.0,83861,"Build a bot service for Kolta: verified events, signed Bot API calls, streaming answers (protocol kolta.bot/v1)."
+2026-12-22T20:27:35Z,metalsplat,0.4.1,Thibaut CHAUFFIER,MIT,299795,Differentiable 3D Gaussian Splatting for PyTorch on Apple Metal/MPS
+2026-12-22T20:28:43Z,bean-lang,0.4.0,Hilbert Lam,MIT,2888398,"Bean: Hardware-adaptive, formally verified, evolutionary numerical programming language and GPU/CPU compiler"
+2026-12-22T20:29:27Z,linearcompute,0.2.0.20261222202702,,,18979819,Resume training on Linear Compute without writing checkpoint code
+2026-12-22T20:30:22Z,phase-guard,0.1.0,Semantic Gyroscope Protocol,Apache-2.0,5305,Deterministic context stabilization and zero-LLM loop interceptor for autonomous agents
+2026-12-22T20:31:13Z,glasspane,0.2.4,David Engelmann,MIT,74954,"A pane through which an AI agent can see into a running program. DAP-MCP bridge for real breakpoints, stepping, stack frames, and variable inspection."
+2026-12-22T20:32:51Z,natpy-stdlib-ios-arm64-o0,1.26.0rc1,,MIT,14597770,"The NatPy standard library as precompiled .natpylib bundles, one wheel per target and flavor"
+2026-12-22T20:32:54Z,natpy-stdlib-ios-arm64-o0-shared,1.26.0rc1,,MIT,7062432,"The NatPy standard library as precompiled .natpylib bundles, one wheel per target and flavor"
+2026-12-22T20:32:56Z,natpy-stdlib-ios-arm64-o3-lto,1.26.0rc1,,MIT,21144148,"The NatPy standard library as precompiled .natpylib bundles, one wheel per target and flavor"
+2026-12-22T20:32:58Z,natpy-stdlib-ios-arm64-o3-lto-shared,1.26.0rc1,,MIT,4140712,"The NatPy standard library as precompiled .natpylib bundles, one wheel per target and flavor"
+2026-12-22T20:34:36Z,oddssocket,0.1.1,OddsSocket LLC <support@oddssocket.com>,MIT,10399,"Python client for the OddsSocket odds API: bookmaker odds over REST, with odds maths helpers."
+2026-12-22T20:34:50Z,rich-rs,0.1.0,,,4475508,
+2026-12-22T20:37:06Z,apex-hl-oracle,1.2.0,,MIT,46963,Zero-dependency 4-market Hyperliquid microstructure blueprint & fail-closed Live-Brain oracle SDK (MIT / AS-IS / dry-run default).
+2026-12-22T20:38:17Z,oasys2-compton,1.1.3,Ruslan Feshchenko,GPL-3.0-or-later,420981,Laser-electron Compton (Thomson) X-ray source widgets (linear and non-linear) for OASYS 2.0
+2026-12-22T20:39:29Z,graphql-toolkit,0.0.0.dev0,,,877,Internal package.
+2026-12-22T20:39:29Z,libbane,2.1.0rc51,,,12681343,"Python bindings for BaneLib molecular structures, input generation, quantum-chemistry output parsing and wavefunction analysis"
+2026-12-22T20:40:00Z,company-data-client,0.0.0.dev0,,,904,Internal package.
+2026-12-22T20:40:31Z,location-service,0.0.0.dev0,,,882,Internal package.
+2026-12-22T20:40:57Z,huhlang,1.0.0,devuto GmbH,Apache-2.0 AND MIT AND LicenseRef-devuto-model-1.0,22120665,"Language detection for human messages that contain code and logs: 212 languages, says when it can't tell, with its model inside"
+2026-12-22T20:42:15Z,claimcv,0.1.0,Beichen Xie,MIT,1896228,Job applications where every claim has a receipt. Checks CVs and cover letters against your own evidence.
+2026-12-22T20:44:49Z,bluefoot-dbx,0.0.0.dev0,,,854,Internal package.
+2026-12-22T20:47:48Z,mxc-sdk,0.1.0,Arthur Lui <alui@lanl.gov>,MIT,12243171,Python bindings for Microsoft Execution Containers
+2026-12-22T20:47:57Z,xfeedapi,0.1.0,XFeedAPI,MIT,28361,Official Python SDK for XFeedAPI — Public X (Twitter) Data API & x402 Base USDC client
+2026-12-22T20:48:29Z,marsx-apx-django,0.27.0,,,32001,Django integration for apx.
+2026-12-22T20:48:48Z,lumabadger-server,1.0.0rc1,,Apache-2.0,756959,LumaBadger Server for personal media streaming on Apple Silicon
+2026-12-22T20:48:53Z,market-research-pipeline,2.1.2,Karuisawa-Mrs,Apache-2.0,900323,Portable market research and classical forecasting skill runtime
+2026-12-22T20:52:10Z,scoped-profiler,0.1.1,Ivo Donchev,MIT,21929,Wrap code in a context manager and get a colored line-by-line report of its memory and CPU usage in your logs.
+2026-12-22T20:54:13Z,tmux2rex,0.1.0,Prasad Chalasani <pchalasani@gmail.com>,"MIT License Copyright (c) 2025 Prasad Chalasani Permission is hereby granted, free of charge, to an…",143285,"Move tmux sessions into Rex: same layout, recent scrollback, and resume commands for Claude Code and Codex queued at each prompt"
+2026-12-22T20:59:45Z,survive-kit,0.1.0,,MIT,29891,"One-command fixer for dated model/API shutdowns: scans your repo for model IDs and APIs with a dated shutdown, swaps in the provider-named replacement (dry run first, undo included), and prepares a d…"
+2026-12-22T20:59:56Z,agentcoffeebreak-litellm,0.1.0,AgentCoffeeBreak,MIT,28133,"AgentCoffeeBreak polling hook for LiteLLM gateways: detects an agent session re-sending the same status call, registers a watch at AgentCoffeeBreak instead of forwarding the repeats to the model, and…"
+2026-12-22T21:00:02Z,mcp-wake,0.1.0,AgentCoffeeBreak,MIT,14800,Wake-up calls for mcp agents — thin Python client for the hosted AgentCoffeeBreak service (agentcoffeebreak.com).
+2026-12-22T21:01:44Z,oxiport-xmltodict,0.1.0,,MIT,2104952,Rust-powered drop-in replacement for xmltodict
+2026-12-22T21:03:41Z,diskview-tui,1.0.1,Ted Hyde,MIT,59110,A friendly terminal UI for seeing disk space and usage by folder
+2026-12-22T21:04:46Z,blobhoard,0.1.0,Luke Kurlandski,BSD-3-Clause,372111,"A fast and convenient storage system for machine learning on large, heterogeneous objects."
+2026-12-22T21:09:05Z,nodejs-python,26.15.1.dev1,Howard JnB <howjnb@gmail.com>,MIT,12650,A lightweight Python package offering the Node.js runtime via standalone CLI commands and modular library imports
+2026-12-22T21:09:46Z,launchdarkly-ai-google-adk-agents,0.1.1,LaunchDarkly <team@launchdarkly.com>,Apache-2.0,77580,Google ADK agent handler for LaunchDarkly AI SDK
+2026-12-22T21:09:51Z,flashcat,1.0.0,"Kumar Puran Tripathy, Ashok Kumar Mishra",MIT,175523,"Flash drought Computation and Analysis Toolkit: flash drought indices, event identification, drought indices and PET for point and gridded data"
+2026-12-22T21:14:13Z,connector-kit,0.1.1,,MIT,218001,"Build connectors from their data format to yours: a recipe in code, parameters in YAML, AI on every row through pileorder, a review sheet for what needs a person."
+2026-12-22T21:14:32Z,seamfully,0.1.0,Bor González Usach,MPL-2.0,7535,A tiny dependency locator
+2026-12-22T21:14:41Z,jasper-data-tools,0.0.0,Jasper,,2423,"Name reserved by Jasper. This is a placeholder, not the package used by Jasper services."
+2026-12-22T21:18:39Z,zukunft,0.2.0,,Apache-2.0,42592180,Panel forecasting for Polars
