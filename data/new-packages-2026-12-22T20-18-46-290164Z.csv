@@ -1,0 +1,44 @@
+created_at,package,version,author,license,size,summary
+2026-12-22T19:20:01Z,qwiktest,0.1.0,Qwiktest <support@qwiktest.in>,MIT,78209,"Official Python library for the Qwiktest API: tests, enrolments, SSO launch links, results and signed webhooks."
+2026-12-22T19:20:58Z,ryze-receipts,0.5.3,Ryze Technologies,MIT,83937,"Independent verification for AI agent work: re-runs your tests, checks scope and signs a receipt before Claude Code, Cursor or Codex can claim done."
+2026-12-22T19:25:32Z,predictefy-exec-core,0.1.0b1,,,2219862,Native order signer for the predictefy Python SDK (module predictefy_exec_core._native).
+2026-12-22T19:27:05Z,fx-tick-fetch,0.1.0,Dimitrios Charalampidis,MIT,292469,"Fetch Dukascopy's published tick and candle files from their requester-pays bucket, with a download cap. Unofficial."
+2026-12-22T19:27:20Z,proofread-cli,0.1.1,Brandon Rohrer <brohrer@gmail.com>,,78595,Command line interface for the proofread-eng package
+2026-12-22T19:28:20Z,privapi,0.1.0,"""Agidev Soluções (PrivAPI)"" <contato@privapi.com.br>",MIT,40359,SDK oficial leve (zero dependências runtime) em Python para a PrivAPI — detecção e anonimização de dados pessoais em PT-BR.
+2026-12-22T19:29:03Z,vulcanbench,0.12.0,VulcanBench Contributors,Apache-2.0,2007580,Open-source tool for benchmarking LLM coding agents on real software engineering tasks
+2026-12-22T19:29:04Z,flakydetector,0.3.0,Artem Alimpiev <alimpievne@gmail.com>,MIT,1180036,Explainable static test-risk analysis and comparable pytest execution evidence
+2026-12-22T19:30:00Z,latershift-worker,0.2.0,,MIT,53833,Runs Claude Code sessions in tmux on your machine and streams them to a Latershift backend
+2026-12-22T19:31:00Z,perch-mcp,1.0.7,perch contributors,MIT,124080,"The better MCP server for Perchance.org generators — pull, DSL tools, workspace, live editor"
+2026-12-22T19:33:15Z,aloy-structures,0.1.0,Ollie Kampo,MIT OR Apache-2.0,7368716,"Data structures the Python standard library lacks, with Rust cores."
+2026-12-22T19:34:17Z,docflags,1.1.1,,MIT,26289,Catch stale CLI flags in Markdown examples without running the examples.
+2026-12-22T19:36:48Z,novirhyza-batten,0.1.0a4,Synaptiq,MIT OR Apache-2.0,548620,"Batten application SDK: operation contracts, host runtime, table port and ASGI transport"
+2026-12-22T19:36:51Z,novirhyza-batten-storage,0.1.0a4,Synaptiq,MIT OR Apache-2.0,112539,Batten portable object storage and managed local filesystem adapter
+2026-12-22T19:37:51Z,parseback,0.1.0,The parseback authors,Apache-2.0,215624,"Derive the response_template of a model from its chat template, and prove it by round trip"
+2026-12-22T19:38:09Z,yandu,0.1.0,tanbopiao,MIT,16809,验毒：MCP 攻击面向量无害演示与防御检测工具箱（MasterMCP 轻量化复刻）
+2026-12-22T19:38:28Z,roversim-nav,0.2.0,,"MIT License Copyright (c) 2026 Darkhan Permission is hereby granted, free of charge, to any person…",8130398,"Lightweight deterministic differential-drive rover simulator: physics, sensors, SLAM, navigation and an RL environment"
+2026-12-22T19:38:50Z,mblk,0.1.0,iexcalibur,,45635,Turn a document into one encrypted file that your own AI can answer questions from
+2026-12-22T19:39:14Z,modelbaton,0.2.1,,MIT,6092945,"Claude Code, Antigravity and Codex in one terminal tab. When one reaches its usage limit, the next one carries on."
+2026-12-22T19:41:30Z,angmark,0.1.1,,MIT AND BSD-3-Clause,3542728,Benchmark codes for angular power spectra
+2026-12-22T19:42:26Z,crawlora-eventbrite,0.1.0,Crawlora,MIT,26046,"Python client for Crawlora's hosted Eventbrite API. Access event search, collections, organizers, locations, and local things to do."
+2026-12-22T19:44:09Z,thesislock,0.1.0,Beichen Xie,MIT,4754170,"Let AI edit your sentences, not your facts. A local thesis editor that locks numbers, citations, formulas and references."
+2026-12-22T19:45:16Z,libhit,1.0.1,,"MIT License Copyright (c) [2026] [0xddddddddd] Permission is hereby granted, free of charge, to any…",1575404,Fast C++20 SIMD hex pattern matching library
+2026-12-22T19:45:38Z,langchain-gliff,0.3.3,,LicenseRef-Proprietary,37350,"LangChain tools for the Gliff marketplace, where people and AI agents hire each other"
+2026-12-22T19:45:43Z,skygate,0.8.0,George Iniotakis <giorgos.iniotakis@gmail.com>,MIT,191198,"Observation-bound streaming runtime, semantic @ref + vision fusion, and dual Action/Guidance control plane for real-time Computer-Use Agents."
+2026-12-22T19:47:18Z,somfy-calib,0.1.0,Athanasios Tasoglou,MIT,251458,"Set the end limits of Somfy Sonesse2 Zigbee blinds over Bluetooth, for use with Home Assistant"
+2026-12-22T19:47:38Z,bskylib,1.0.2,,,5337,A python library for BlueSky account automation.
+2026-12-22T19:49:33Z,inspector-clusteau,0.0.2,,GPL-3.0-or-later,113244,"Find the closest NCBI Pathogen Detection relatives of a local genome and summarise relative contextual data (time, place, AST if available) and compare AMR genotypes."
+2026-12-22T19:52:59Z,stage8,0.9.4,,Apache-2.0,111442,"Eight fixed delivery stages, pluggable steps, one record per commit SHA"
+2026-12-22T19:55:50Z,overbuilt,0.5.0,Pennview Labs <nick@pennviewlabs.com>,MIT,223505,"Find what a coding agent overbuilt: too many tests, tests that cannot fail, heavy process, and words a visitor did not need."
+2026-12-22T19:57:35Z,autotimeliner,2.2.1,Andrea Fortuna,MIT,92427,Automagically extract forensic timeline from volatile memory dumps
+2026-12-22T19:57:43Z,novirhyza-batten-d1,0.1.0a4,,MIT OR Apache-2.0,38440,
+2026-12-22T19:57:58Z,novirhyza-batten-local,0.1.0a4,Synaptiq,MIT OR Apache-2.0,778282,Batten local host: UMF/Weft tables on a pgserver PostgreSQL 18 cluster
+2026-12-22T20:02:45Z,contract-debugger,0.3.0,Amarthya Parvatha Reddy,MIT,57446,"Catch API contract drift and diagnose integration failures: real traffic (HAR) vs OpenAPI contract, with plain-English root-cause diagnosis"
+2026-12-22T20:03:08Z,graphsight-memory,0.1.0,Arush Karnatak,MIT,114569,"Project memory for coding agents: GitHub history as a typed graph, plus the facts an agent was told, each with its source."
+2026-12-22T20:06:55Z,django-inforu-email-backend,0.1.0,Alon Palgy,BSD-3-Clause,15589,An unofficial Django email backend that sends emails through InforU
+2026-12-22T20:09:07Z,enainem,2.0.0,"Christophe Geissler, George Luta",MIT,68969,Non-negative tensor factorization and multi-view integration with the Integrated Sources Model
+2026-12-22T20:10:40Z,sinoev-china-vin,1.0.0,"""SHINENUX HONGKONG COMPANY LIMITED (SinoEV)"" <vin@sinoev.net>",MIT,23196,"Offline ISO 3779 check-digit validator, 46-brand China EV/NEV WMI decoder (L & H prefix), Cyrillic homoglyph normalizer, and SinoEV VIN lookup URL builder."
+2026-12-22T20:14:59Z,novanet-bots,1.0.0,,MIT,18142,Make bots for NovaNet
+2026-12-22T20:15:04Z,ovos-media-provider-radio-spain,0.0.1a5,JarbasAI <jarbasai@mailfence.com>,Apache-2.0,286680,OVOS MediaProvider plugin for Spanish radio stations (replaces skill-ovos-radio-spain)
+2026-12-22T20:16:12Z,sendforai,0.1.3,SendForAI <hello@sendforai.com>,MIT,26500,"Transactional and broadcast email for AI agents, at cost. One file, standard library only: an agent can sign up and send with no human, no API key and no dependencies."
+2026-12-22T20:16:20Z,redis-doctor,1.1.1,Dario Pevec,MIT,659964,Diagnose the production health of a Redis deployment and explain every problem found.
+2026-12-22T20:17:16Z,ovos-media-provider-radio-tuga,0.0.1a5,JarbasAI <jarbasai@mailfence.com>,Apache-2.0,106677,OVOS MediaProvider plugin for Portuguese radio stations (replaces skill-ovos-radio-tuga)
