@@ -1,0 +1,48 @@
+created_at,package,version,author,license,size,summary
+2026-12-22T12:22:19Z,toolshift,0.4.2,Asma Hachaichi,MIT,100536,"See whether a pull request changes which MCP tools a model picks, before you merge it."
+2026-12-22T12:22:49Z,ricobrain,0.4.1,,MIT,22195,Local Markdown search and source-linked briefs for coding assistants
+2026-12-22T12:23:33Z,pyocd-p2dap,0.0.1,Minut AB,,1060,pyocd-p2dap
+2026-12-22T12:23:51Z,gossamer-suite,0.2.2,David Obi,Apache-2.0,1194669,The Unified CLI for the Gossamer Supply Chain Security Suite.
+2026-12-22T12:25:38Z,pluginspector,0.0.0,,Apache-2.0,10441,Security scanner for AI agent plugins (pre-release placeholder).
+2026-12-22T12:29:16Z,gengo-to-sakyti,0.1.0,,MIT,92335,Thin MIT adapter mapping Gengo API v2 calls onto Sakyti's /api/v1 localization endpoints.
+2026-12-22T12:31:35Z,mahoosuc-data,0.1.0,Mahoosuc AI <hello@mahoosuc.ai>,Apache-2.0,126956,"Open-source governed data modeling, deterministic 6-stage import, quarantine replay, and connector sync engine."
+2026-12-22T12:31:50Z,pyrolyze-tty,0.1.0,,,223144,"Embeddable Ghostty-backed terminal widgets for PyRolyze Tk and Qt 6, with a Gryth plugin and example launchers"
+2026-12-22T12:33:17Z,ensyntax,0.1.0,Sergey Shkarin <kouki.sergey@gmail.com>,MIT AND CC-BY-SA-4.0,75934883,Fast English dependency parser written in Rust with a Python API
+2026-12-22T12:34:27Z,sign-pad,1.1.0,SignSecure,MIT,105463,Official Python SDK for Sign-Pad by SignSecure. Send documents for e-signature and manage workflows.
+2026-12-22T12:35:11Z,checkleaked-spotify-mcp,0.1.2,Eduardo Airaudo <airaudoeduardo@gmail.com>,MIT,76978,"MCP server for Spotify data: play counts, monthly listeners, charts, artist stats, albums, playlists and ISRC lookup for Claude, Cursor and VS Code."
+2026-12-22T12:36:09Z,gossamer-web-ui,0.1.0,TheVoidThatConsumes,Apache-2.0,2225299,Gossamer Web dashboard assets (owned by gossamer-suite; consumed by Ocelli)
+2026-12-22T12:37:54Z,litrl,0.0.25,Clement Gohlke,,89952,Implementation of RL algorithms in PyTorch Lightning
+2026-12-22T12:39:25Z,sql-preflight,0.4.41,Zeynepkaya28,MIT,309462,Simulate the production impact of PostgreSQL queries without touching production data.
+2026-12-22T12:41:18Z,openhexa-companion,0.4.0,Yann Forget,MIT,278681,"Python client library, CLI (hexa), and MCP server for OpenHEXA workspaces."
+2026-12-22T12:41:32Z,xlcompat,0.1.1,xlcompat contributors,Apache-2.0,10449,"Python client for xlcompat, the Excel-compatible headless spreadsheet engine"
+2026-12-22T12:47:00Z,birefnet-torch,0.1.0,,MIT,29251,"BiRefNet's background-removal network for inference in PyTorch: no transformers, timm, kornia or einops, no code from the hub"
+2026-12-22T12:48:52Z,dfpo,0.1.0,WChao1988 <wangchaoanhui@126.com>,MIT,29039,Dual-filter Parker–Oldenburg bathymetric inversion from marine gravity and ship soundings
+2026-12-22T12:49:21Z,kiro-swap,0.2.1,Guilherme Lacerda,MIT,287514,Multi-account switcher for kiro-cli
+2026-12-22T12:53:02Z,luarecomp,2.1.0,LotusQwQ,MIT,184680,"Compile, convert and validate custom Lua 5.1-5.4 and LuaJIT bytecode with a CLI and Python API"
+2026-12-22T12:54:05Z,real-recording,0.1.1,w21180239,MIT OR Apache-2.0,311984,"Scripted screen recordings with a real cursor, in real apps: one command turns a short Python flow file into a checked 1080p60 clip."
+2026-12-22T12:56:13Z,bourbon-rl,0.1.1,,MIT OR Apache-2.0,8817418,"Easy 3D and 2D reinforcement learning simulator: physics, training, and live viewing in one package"
+2026-12-22T12:56:32Z,larklens,0.1.0,EzraX21,,58404,Out-of-the-box singing and lip-sync analysis: Spleeter vocal separation + Praat pitch contours
+2026-12-22T12:57:17Z,tracksy,0.1.2,,MIT,3777661,"Search, resolve metadata, fetch synced lyrics, and download audio across Spotify, Deezer, SoundCloud, YouTube Music, and iTunes with no API keys."
+2026-12-22T12:59:21Z,agentsec-litellm,1.0.0,,MIT,52315,LiteLLM proxy guardrail for the AI Agent Security Toolkit.
+2026-12-22T12:59:22Z,agentsec-scan,1.0.0,,MIT,79327,"Infrastructure, workflow and inventory scanners for the AI Agent Security Toolkit."
+2026-12-22T12:59:33Z,helm-valuetrace,0.3.0rc6.dev16,Abdulrehman Abulaban,MIT,648597,"Trace, validate, and compare values used by Helm charts"
+2026-12-22T13:00:24Z,carlaverse-tools,0.1.0,Patrick Rebling <patrick.rebling@h-ka.de>,MIT,1234136,CARLAverse tool box package
+2026-12-22T13:00:27Z,carlaverse,0.1.0,Patrick Rebling <patrick.rebling@h-ka.de>,MIT,5037,CARLAverse convenience meta-package (installs carlaverse-tools)
+2026-12-22T13:02:28Z,mcp-switchboard-gateway,0.5.1,David Weik,Apache-2.0,444694,Lazy-loading MCP gateway: agents see a tiny directory of your MCP servers and only start the ones they actually use.
+2026-12-22T13:02:52Z,efm-jsonschema-lint,0.0.1,,,17970,JSON Schema diagnostics for efm-langserver
+2026-12-22T13:05:23Z,brwhere,0.1.0,Leonardo Pizzoquero,MIT,151362,"Read Brazilian addresses written in free text and check them against the 2022 census register: street, neighbourhood, CEP, coordinates and confidence. Library, CLI and MCP server."
+2026-12-22T13:07:00Z,aiogoecharger,0.1.0,vistalba,MIT,59668,Asynchronous Python client for the local HTTP API (v1 and v2) of the go-eCharger
+2026-12-22T13:07:13Z,pipecat-telegram,0.1.0,Denis Dontsov,MIT,22150,Telegram private calls as a Pipecat transport
+2026-12-22T13:07:52Z,laurent-diag,0.2.3,lively-dragon,MIT,57659,Stop coding agents from fixing 0/0 crashes with +1e-8. Adaptive Laurent series & 2D Puiseux singularity CLI.
+2026-12-22T13:09:22Z,skunkworks-cli,0.4.0,Skunkworks / Ruliad <research@ruliad.co>,Apache-2.0,11764,"Official alias metapackage for sknk (Skunkworks Python SDK, CLI & MCP server)"
+2026-12-22T13:09:23Z,skunkworks-mcp,0.4.0,Skunkworks / Ruliad <research@ruliad.co>,Apache-2.0,11754,"Official alias metapackage for sknk (Skunkworks 37-tool MCP server, CLI & SDK)"
+2026-12-22T13:09:24Z,sknk-mcp,0.4.0,Skunkworks / Ruliad <research@ruliad.co>,Apache-2.0,11669,"Official alias metapackage for sknk (Skunkworks 37-tool MCP server, CLI & SDK)"
+2026-12-22T13:09:49Z,driftkit-model-monitor,0.1.0,,MIT,14924,CLI-first tabular ML drift monitoring
+2026-12-22T13:10:03Z,eprel-client,0.1.0,"""Förde-Baumarkt Holger Claussen GmbH & Co. KG"" <service@foerde-baumarkt.de>",Apache-2.0,60314,"Client for EPREL, the EU product registry for energy labelling, and a reader for the registration number in an energy label's QR code"
+2026-12-22T13:11:10Z,langchain-trustscoreagent,0.1.0,TrustScoreAgent,Apache-2.0,32738,"LangChain tools for TrustScoreAgent: check a service's reputation and x402 payee before calling or paying it, rate it after"
+2026-12-22T13:11:50Z,cfar,0.3.0,The cfar Authors,Apache-2.0,92595,"Constant False Alarm Rate: model-agnostic statistical calibration and runtime gating for AI orchestrators, semantic routers, and guardrails."
+2026-12-22T13:14:19Z,markdownyaml,0.2.0,Sciris Development Team <info@sciris.org>,MIT,76637,"Structured data as an ordinary Markdown file: readable text, GitHub rendering, 1:1 with YAML"
+2026-12-22T13:14:22Z,zygote-harness,0.1.0,Mindfire Digital LLP,MIT,11653,Python client for the Zygote JSON-RPC 2.0 Harness
+2026-12-22T13:16:33Z,oposiciones-cli,0.1.0,Oposiciones CLI contributors,MIT,301598,"CLI en JSON para consultar convocatorias de empleo público en España: plazos, requisitos, estadísticas y MCP"
+2026-12-22T13:19:01Z,schtidy,0.1.0,123yoshi,MIT,96437,Rearrange EAGLE and Fusion schematics without changing the circuit
+2026-12-22T13:19:50Z,typehuman,0.3.0,TypeHuman Contributors,MIT,4507,Python integration for TypeHuman (.th) — deterministic polyglot orchestration language
