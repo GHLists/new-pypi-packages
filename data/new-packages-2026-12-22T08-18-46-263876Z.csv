@@ -1,0 +1,42 @@
+created_at,package,version,author,license,size,summary
+2026-12-22T07:19:43Z,allfather,0.2.0,Lajat,MIT,30043669,Universal code search and bug localization engine: BM25 + static embeddings + LambdaMART + call/import/git-co-change graphs + 10-tool MCP server
+2026-12-22T07:22:47Z,kavach-kya,1.0.0,SriGen Media <srikant@srigenmedia.com>,MIT,11725,"Zero-IP Python CLI & Remote MCP bridge for Kavach KYA — zero-custody sovereign agentic spend firewall, 2FA holds, and kill-switch (kavach.srigenmedia.com)"
+2026-12-22T07:23:21Z,privacyhawk,0.2.0,Chetan,Apache-2.0,187193,"Find personal data in your databases, warehouses, NoSQL stores, cloud buckets and files, law by law (India DPDP, GDPR, US, UK, Singapore). Offline, read-only."
+2026-12-22T07:23:58Z,ai-job-search-mcp,0.1.0,Judgeming,MIT,130477,Authenticated MCP server connecting the Gemini desktop app and Gemini web to a local ai-job-search workspace using your Google AI subscription.
+2026-12-22T07:24:50Z,nakhashi,0.1.0,"Kshitij Nakhashi, Manmay Nakhashi",MIT,114150,"Audio data processing library for TTS, STT, STS, and Text-to-Music pipelines."
+2026-12-22T07:25:24Z,mcp-qos,0.1.0b1,Sudharsanselvaraj,MIT,612381,"A Quality-of-Service gateway for multi-agent MCP systems: admission control, priority tiers and online concurrency-limit identification"
+2026-12-22T07:26:56Z,botmanor-agent,2026.1222.1,Burdenoff Consultancy Services Pvt. Ltd.,Proprietary,28711,BotManor AI Agent: chat with and inspect the agents of a BotManor workspace from a terminal
+2026-12-22T07:28:15Z,semagentic,0.1.0rc1,,MIT AND BSD-2-Clause AND OFL-1.1 AND CC-BY-4.0,1164551,Agentic workflow harness designed for agent security and AI safety.
+2026-12-22T07:29:49Z,libresbx,1.0.0,Liraz Siri <liraz@liraz.org>,GPL-3.0-or-later,632034,Run commands in hardware-isolated Microsandbox microVMs with private Git copies and automatic return to host remote-tracking refs
+2026-12-22T07:30:12Z,isodate-rs,0.1.0,Omkar Amrit Surve,BSD-3-Clause,48704551,Fast Rust-powered ISO 8601 parsing and formatting
+2026-12-22T07:30:14Z,kavach-pqc,1.0.0,SriGen Media <srikant@srigenmedia.com>,MIT,11712,Zero-IP Python CLI & Remote MCP bridge for Kavach PQC — TLS 1.3 X25519MLKEM768 hybrid post-quantum readiness & CycloneDX 1.6 CBOM gateway (pqc.srigenmedia.com)
+2026-12-22T07:31:22Z,asciiunits,0.1.0,,,24269845,Native structural parser for edition-2 AsciiUnits expressions
+2026-12-22T07:33:03Z,unitsml,0.1.0,,,7561456,Exact native UnitsML quantity operations
+2026-12-22T07:36:47Z,india-api-mcp,1.0.0,SriGen Media <srikant@srigenmedia.com>,MIT,12151,Zero-IP Python CLI & Remote MCP bridge for India Public APIs MCP — 246 indexed Indian public APIs (india-api.srigenmedia.com)
+2026-12-22T07:38:28Z,langchain-vernot,0.1.0,Cipher & Row,Apache-2.0,39559,"VERNOT for LangChain: tamper-evident, post-quantum signed records of every tool call and result (middleware and callback handler)"
+2026-12-22T07:38:53Z,gamecenter-dl,0.1.0,OpenKorabli,MIT,13391,"Query game catalogs and download patch archives from WGC, LGC and CN360"
+2026-12-22T07:39:09Z,silero-onnx-batched,0.2.1,Knowl,MIT,3912499,Minimal ONNX-only Silero VAD with a batched multi-stream VADBatcher (no torch dependency)
+2026-12-22T07:39:40Z,loopfolk,0.21.0,,,13666286,"Compose, render and play Loopfolk scores offline, then commit with MCP."
+2026-12-22T07:40:42Z,open-archive-mcp,1.3.0,Open Archive MCP Contributors,Apache-2.0,882370,"Open Archive MCP Gateway — 39 registered live adapters, IIIF/OCR reader, historical recovery workflows and an optional local FTS5 index."
+2026-12-22T07:41:14Z,leakdepth,0.1.4,Amani K. Samha,MIT,115752,"Split-unit leakage audits, split-validity checks and cross-corpus lineage detection for security machine-learning datasets"
+2026-12-22T07:44:26Z,chaox,0.14.0,Chaox contributors,Apache-2.0,652747,"Simulations in plain Python: parameters, output channels, runs and recordings for the Chaox player"
+2026-12-22T07:46:57Z,archguard-vlsu,2.6.2,Ерофеев Артём Андреевич,MIT,600489,Выявление архитектурных несоответствий и неоптимальных решений в машинно-генерируемом коде Python-проектов
+2026-12-22T07:47:35Z,memoferry,0.32.0,Haichang Li,Apache-2.0,893460,"A Git-style Agent Context Runtime across agents, sessions, and memory engines"
+2026-12-22T07:52:03Z,formisi,0.1.0,Formisi,LicenseRef-Proprietary,21604,"2FA codes from Formisi for your scripts, with an access token."
+2026-12-22T07:52:30Z,pushrank,0.2.0a2,Antech-Antech-Async (PushRank),Apache-2.0,194424,"Agent-native, evidence-grounded CV tailoring engine, MCP server, and deterministic LaTeX/PDF builder"
+2026-12-22T07:53:27Z,vow-check,0.1.0,NotFully,Apache-2.0,649392,"Finds out whether your code can do something twice: it crashes and races it, and a formally proved program is the judge"
+2026-12-22T07:56:18Z,lilypond-pdf-reader,1.0.0,Jeffrey Dick,MIT,228830,"Read the music out of a LilyPond-made PDF, exactly: MIDI pitch per staff and bar from the named Emmentaler glyphs, with no image recognition."
+2026-12-22T07:56:18Z,yimo-sdpy,0.1.0,溢墨修心（Yimo） <changhongyuan@126.com>,Apache-2.0,725505,Yimo SDPY——组件与工具集：yimo.kit（统一数据库访问层 + 工具集）/ yimo.ai（AI 服务池与 Agent）/ yimo.web（FastAPI 统一 Web 基座）
+2026-12-22T07:56:41Z,sudd-skill,1.18.0,SufarweeDeDev | Growth Engineer • Full-Stack Dev • SEO & SEM Specialist,Apache-2.0,199467,"sudd (sudd-skill) — Auto-translate and compress Thai & non-English prompts into crisp technical English via lite sub-process models for Claude Code, Antigravity (agy CLI), Gemini CLI, OpenCode, Codex…"
+2026-12-22T07:58:15Z,benchhand-flatmat,0.0.1,,MPL-2.0,13861,Placeholder for benchhand's flatmat sheet-metal provider (unfold and flat patterns). Contains no code; the first real release replaces it.
+2026-12-22T07:58:25Z,scrapeweave,0.1.0,ScrapeWeave Contributors,MIT,29606,"A small, dependency-free web scraping toolkit for Python"
+2026-12-22T07:58:41Z,mcp-resource-tools,0.1.0,Sri Krishna Lingamaneni,MIT,39617,"Give an MCP server's resources and prompts to clients that only call tools (GitHub Copilot CLI, agent frameworks, chat platforms): a stdio proxy that adds list_resources, read_resource, list_prompts…"
+2026-12-22T07:59:02Z,baiducloud-python-sdk-agentworks,0.0.1,Baidu Cloud SDK,Apache License 2.0,148860,Baidu Cloud agentworksApi SDK Library for Python
+2026-12-22T08:02:09Z,chi2-apa,1.0.0,"Jonathan Naylor, The Academic Papers UK",MIT,7203,Run a chi-square test of independence and write the result in APA style.
+2026-12-22T08:03:27Z,personal-memory-builder,1.0.0,Kaustav Shinghal,Apache-2.0,523370,"Build private, searchable AI memory from conversation exports."
+2026-12-22T08:06:24Z,sec-lab,0.1.0,Simo Ka,MIT,105412,"Coverage-guided fuzzing, differential testing and timing-leak measurement for the lab repos"
+2026-12-22T08:08:32Z,quickmaffs,1.0.0,Ben Kamholtz,MIT,9127421,"QuickMAFFS (Multi-modal Audited Fast Finite-Sample Statistics): zero-SciPy Python and C++20 statistical inference engine for cluster-robust multi-modal genomics, continuous manifold single-cell DE, s…"
+2026-12-22T08:10:52Z,pytauri-next-wheel,0.9.0,Sean Wang <126865849+WSH032@users.noreply.github.com>,Apache-2.0,293564735,Precompiled wheels for pytauri
+2026-12-22T08:14:26Z,pytauri-next-cli,0.1.0,,Apache-2.0,17167,"Command line for pytauri-next apps: dev mode with hot reload, build"
+2026-12-22T08:14:56Z,nci60-mcp,0.1.0,Damir Iskakov,"MIT License Copyright (c) 2026, Damir Iskakov Permission is hereby granted, free of charge, to any…",132980,"MCP server for NCI-60 drug activity, molecular profiles and drug-gene correlations from the NCI CellMiner database"
+2026-12-22T08:16:01Z,dspkg-pick,0.1.0,,GPL-3.0-only,40013,Extract individual Mir Korabley and World of Warships resources over HTTP Range
