@@ -1,0 +1,63 @@
+created_at,package,version,author,license,size,summary
+2026-12-22T14:21:02Z,titan3d,0.2.1,Martanto,,282518,Refactoring titan2d using python and typescript
+2026-12-22T14:21:35Z,sl-tenken,0.0.1,Shikumi Labs,,2007,"One command to run a repository's checks, with one report."
+2026-12-22T14:21:57Z,sl-tezuna,0.0.1,Shikumi Labs,Apache-2.0,2036,An AI dev team with one lead in charge.
+2026-12-22T14:22:19Z,sl-yagura,0.0.1,Shikumi Labs,,2055,"Agent team observability: see where the time and money of an AI dev team go, and what is stuck."
+2026-12-22T14:22:19Z,vata-sentinel,0.2.0,Leroy H. Mason,MIT,189344,VATA Sentinel: Autonomous AI security investigation agent for MCP and AI agent security events
+2026-12-22T14:24:18Z,liem,0.1.0,LIEM,,4460,Check evidence scope before an agent acts.
+2026-12-22T14:25:21Z,tradeglot,0.1.0,,Apache-2.0,42820,"Python SDK for TradeGlot: Glot code tools, reference prices, money-rule checks and read-only account data. It never places orders."
+2026-12-22T14:25:55Z,wcount,0.1.0,Nivedh Govil,MIT,3929,A lightweight Python command-line utility that counts how often each word appears in the arguments passed to it and prints the results sorted from lowest to highest frequency.
+2026-12-22T14:27:41Z,proofplant,0.2.0,"Baptiste Juran, Dimitri Kachler, Damien Sileo",Apache-2.0,360932,"Controllable logical reasoning data generator for LLMs: synthetic problems with certified proof depth, and audits of reasoning benchmarks"
+2026-12-22T14:28:09Z,stem-tutor,0.7.0,Alex Umeasalugo,MIT,352530,"Offline-first AI tutor for Computer Science, Chemistry and Math: local LLM, hybrid RAG, and deterministic tools."
+2026-12-22T14:30:41Z,lite-coding-agent,0.1.0,Zhaolun Yin <zhaolunyin@proton.me>,MIT,25583,A minimal terminal coding assistant for any OpenAI-compatible API
+2026-12-22T14:30:41Z,ua-power-outage-mcp,0.1.2,0x0mn1,MIT,16120,"Unofficial MCP server for power outage schedules in Kyiv, Kyiv oblast, Dnipro and Odesa"
+2026-12-22T14:30:54Z,sanecmp-sanex,0.1.1,,BSD-3-Clause,259860,System service for child computer digital wellbeing
+2026-12-22T14:31:15Z,gymcraft-llm,0.1.0,,,159488,"LLM environment wrapper, action DSL, observation rendering and MCP server for GymCraft"
+2026-12-22T14:34:46Z,fairclear,0.1.0,Piyush Upadhyay,MIT,49129,Check UK financial promotions against FCA rules before they go live.
+2026-12-22T14:35:12Z,inventree-cli,0.1.2,Patrick Coleman,MIT,140914,"Command-line tool for InvenTree: dry-run writes, no delete, and a log of every change"
+2026-12-22T14:35:57Z,undiff,0.1.0,,MIT,82178,See which lines of a change your tests would never miss.
+2026-12-22T14:37:00Z,gmi-memory,1.0.1,NANDHAKRISHNANNK,MIT,406893,"GMI — Governed Memory Infrastructure: permissioned, bitemporal, traceable, and recoverable memory governance layer for AI agents"
+2026-12-22T14:37:18Z,crawlora-flightradar24,0.1.0,Crawlora,MIT,52085,"Python client for Crawlora's hosted Flightradar24 API. Access flight search and history, airline and aircraft details, airport disruptions, and traffic statistics."
+2026-12-22T14:37:57Z,lazy-coder-debugger,0.2.0,,,18109,"Log complete Python source with local, rule-based suggestions for common exceptions."
+2026-12-22T14:38:28Z,dafeng_test_agents,0.1.0,fenglinfeng,,2647,Add your description here
+2026-12-22T14:38:29Z,dafeng_test_shared,0.1.0,fenglinfeng,,2499,Add your description here
+2026-12-22T14:39:16Z,skywrights,0.76.0,,MIT,1016068,Skywrights by Sky Studio: a lightweight SDLC orchestration engine for AI coding agents
+2026-12-22T14:39:38Z,myscanua-mcp,1.0.1,,"MIT License Copyright (c) 2026 ScanUA (https://myscanua.com) Permission is hereby granted, free of…",15137,"Independent free MyScanUA MCP server for AI monitoring of OLX, Vinted, AUTO.RIA and 15+ marketplace and regional integrations."
+2026-12-22T14:40:25Z,crawlora-dexscreener,0.1.0,Crawlora,MIT,49325,"Python client for Crawlora's hosted DEX Screener API. Access decentralized exchange pairs, multi-chain tokens, profiles, boosts, and orders."
+2026-12-22T14:41:43Z,importer-kit,0.1.0,"""Aalap Shah (aka fishfin)"" <shah.aalap@gmail.com>","MIT License Copyright (c) 2025 Aalap Shah Permission is hereby granted, free of charge, to any pers…",12033,Tools for dynamic imports
+2026-12-22T14:42:19Z,llm-api-adapter-infomaniak,0.1.0,Sergey Inozemtsev,"MIT License Copyright (c) 2025 Sergey Inozemtsev Permission is hereby granted, free of charge, to a…",49386,Infomaniak AI Services integration for the LLM API Adapter Python SDK
+2026-12-22T14:43:06Z,collabkin-sdk,2026.1222.1,"""Vignesh T.V"" <vignesh@algoshred.com>","Copyright (c) 2025 Burdenoff Consultancy Services Private Limited, Algoshred Technologies Private L…",29235,Official Python SDK for Collabkin — thin shell over burdenoff-sdk-libs
+2026-12-22T14:43:11Z,prehole,0.3.0,Alastair Crabtree,BSD-3-Clause,467034,"Local API proxies that handle the hard auth, show you every call, and keep tools on a short leash."
+2026-12-22T14:43:22Z,soundexplorer,0.1.0,Gabriël Beckers,BSD-3-Clause,235087,"Browse, look at, listen to and describe audio recordings, however long they are"
+2026-12-22T14:43:25Z,vwa-mcp,4.2.1,,,589874,Local stdio MCP server for inspecting and editing singing voice scores
+2026-12-22T14:44:59Z,gold-melt-value,1.0.0,,MIT,5267,"Calculate gold melt value and scrap payout from karat, weight and spot price."
+2026-12-22T14:45:07Z,hyperscale-ai,0.1.0,Andy Caine,MIT,61724,"AI calls for Django apps on Amazon Bedrock, with the model chosen by one central setting"
+2026-12-22T14:45:27Z,clocksmith,0.1.0,"Nikolai Tennant, Singh Lab, Brown University",BSD-3-Clause,1238376,"Build, interpret and test aging clocks from single-cell and single-nucleus RNA sequencing data"
+2026-12-22T14:46:37Z,lerobot-medkit,0.8.0,selfpatch,Apache-2.0,91234,"Put a LeRobot policy in ros2_medkit, from inside LeRobot"
+2026-12-22T14:47:23Z,axima,0.1.0,Alan Chan,MIT,101061,Axima meta-package: all 39 Python modules in one install
+2026-12-22T14:48:25Z,phofo-sim,0.4.0,"Menno Jansen, Ewold Verhagen",Apache-2.0,2617176,"3D finite-element simulations of nanophotonic, nanomechanical and optomechanical devices, on NGSolve"
+2026-12-22T14:49:31Z,django-nineradius,0.3.0,LogicArray,MIT,46388,"Django integration of the 9radius SDK: settings, client, transactional outbox with worker and admin, webhook view with signals"
+2026-12-22T14:49:33Z,nineradius,0.3.0,LogicArray,MIT,166612,"Python SDK of the 9radius RADIUS/AAA API: sync and async clients, retries, idempotency, durable outbox, webhook verification"
+2026-12-22T14:50:20Z,git2lore,0.1.0a1,Mahdi Zaied,MIT,301760,Offline Git-to-Lore migration with independent verification
+2026-12-22T14:52:22Z,atomic-wm,0.1.0,RADICAL / ATOMIC,"MIT License Copyright (c) 2025-2026 The RADICAL-Cybertools Team Permission is hereby granted, free…",360499,ATOMIC workflow manager: campaigns of atomistic workflows over an ORBIT federation
+2026-12-22T14:54:15Z,amylosym,0.0.1,Yevheniia Kuznietsova <kuzn0001@e.ntu.edu.sg>,MIT,5408,Measure and validate the helical symmetry of amyloid fibrils (name reservation; full release accompanies the preprint)
+2026-12-22T14:55:16Z,gatekeep-contracts,0.4.0,Oluebube Princess Egbuna,MIT,98169,"Declarative runtime contracts for agent tool calls: intercept before execution, not after."
+2026-12-22T14:55:58Z,reelspec,0.7.1,nuncaeslupus,MIT,902531,"Storyboards an agent can check, rendered to GIF and MP4."
+2026-12-22T14:56:59Z,memorypoint-embeddings,1.0.0,,MIT,83140319,Offline multilingual search weights and tokenizer for Memory Point
+2026-12-22T14:57:31Z,memorypoint,2026.12.7,Memory Point Labs,LicenseRef-PolyForm-Strict-1.0.0,537079,"Local, versioned memory for AI coding agents. Reuse decisions across Codex CLI and Claude Code. Share the reasoning behind your code through Git. Free for noncommercial use under PolyForm Strict 1.0.…"
+2026-12-22T14:58:24Z,surgical-pdf,0.1.0,surgical-pdf contributors,AGPL-3.0-only,214131,"Pixel-verified in-place PDF editing: a Python CLI and MCP server that replaces formulas, code and figures as vectors, then proves nothing else changed."
+2026-12-22T15:02:20Z,auroraview-houdini,0.1.1,,"MIT License Copyright (c) 2025 Hal Long Permission is hereby granted, free of charge, to any person…",75644,Houdini host adapter for AuroraView
+2026-12-22T15:02:23Z,auroraview-nuke,0.2.1,,"MIT License Copyright (c) 2025 Hal Long Permission is hereby granted, free of charge, to any person…",67833,Nuke host adapter for AuroraView
+2026-12-22T15:02:38Z,auroraview-maya,0.1.1,,"MIT License Copyright (c) 2025 Hal Long Permission is hereby granted, free of charge, to any person…",111028,Maya host adapter for AuroraView
+2026-12-22T15:04:11Z,skinnyrag,0.1.0,Jeremy Poulain,MIT,490037,"Multi-hop RAG without a knowledge graph: a simple, fast, graph-free retrieval baseline with no LLM at indexing."
+2026-12-22T15:05:31Z,filecrunch,0.3.0,Ricardo M. P. da Silva,AGPL-3.0-only,254499,"Local-first tool for deterministic data extraction of recurring documents into validated, structured records"
+2026-12-22T15:07:43Z,shaula-skill-router,0.3.0,,AGPL-3.0-only,325048,Find the right agent skill for a task among the skills installed on this machine
+2026-12-22T15:09:51Z,argus-df,0.1.0,Projet ARGUS DF,Apache-2.0,300793,ARGUS DF (Digital Forensics) - plateforme d'investigation numérique (démonstrateur)
+2026-12-22T15:10:44Z,teamtomo-mojo-utils,0.7.0rc1,Alister Burt <alisterburt@gmail.com>,BSD-3-Clause,80708,"Build, load and launch the Mojo kernels of TeamTomo packages."
+2026-12-22T15:12:48Z,indiavalidate,0.1.0,Aman Raghav <amanraghav19722@gmail.com>,MIT,34475,"Check the format of Indian IDs like PAN, IFSC, mobile, pincode, Aadhaar, GSTIN and vehicle numbers"
+2026-12-22T15:13:00Z,open-climate-ai,0.2.0,open-climate.ai,Apache-2.0,96184,"Keep a copy of the open-climate.ai emission factor database (open_ef) current in Postgres or DuckDB, from its Parquet sync feed."
+2026-12-22T15:14:02Z,ferriseye,0.2.1,,MIT OR Apache-2.0,1158865,"Fast template matching (find an image inside another image or on screen), written in Rust. Optional Windows screen capture and OCR."
+2026-12-22T15:15:06Z,cfdna-gen,2.8.0,Kyle Redelinghuys <kyle@eabhaseq.com>,BUSL-1.1,2386945,Deterministic cell-free DNA fragmentomics generator and open liquid-biopsy benchmark suite (v2.7.0+).
+2026-12-22T15:17:30Z,fcvar-restricted,0.2.0,,,23832,"Compact bivariate restricted FCVAR (beta=(1,-1)', d=1) with multi-peak b optimization and joint SEs."
+2026-12-22T15:18:47Z,ci4sci-mcp,0.2.0,Isaac Mattoo,MIT,24457,"Deterministic scientific preprint and equation auditing MCP server (arXiv LaTeX, SymPy sandbox, OpenAlex/Crossref print gate)"
+2026-12-22T15:18:56Z,hua-proof,0.5.0rc0,Richard Kaboré,Apache-2.0,78740,"Native Python port of the trust core of the HUA Proof library (profile 1 Ed25519, profile 2 ML-DSA-65, profile 3 both together, replay, distributed trust)."
