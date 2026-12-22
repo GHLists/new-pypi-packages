@@ -1,0 +1,33 @@
+created_at,package,version,author,license,size,summary
+2026-12-22T04:21:11Z,llm-promote,0.17.0,,"MIT License Copyright (c) 2026 Naveen Permission is hereby granted, free of charge, to any person o…",214896,"CLI-first SRE release, SLO, cost, regression, and independently verified failover gate for AI apps"
+2026-12-22T04:29:52Z,freehand-rs,0.6.4,,MIT,4026,Minimal Rust coding agent harness (prebuilt binaries via GitHub Releases)
+2026-12-22T04:32:32Z,gateburner,0.1.0,,Apache-2.0,108587,Bounded Linux CPU and GPU pipelines with live worker and memory diagnostics
+2026-12-22T04:33:36Z,eidossr,0.1.1,Mingyu Tao <mingyutao020410@gmail.com>,Apache-2.0,1042430,General-purpose symbolic regression with a Python frontend and Julia core
+2026-12-22T04:33:44Z,snitch-ids,0.4.0,,MIT,169453,Extract report-ready intelligence from Suricata EVE JSON logs
+2026-12-22T04:33:59Z,symlogic,0.1.0,voidmain443,MIT,1571202,"Symbolic logic for Python: formulas, Fitch-style proofs, truth tables and models, rendered the way logic textbooks print them."
+2026-12-22T04:39:28Z,clw-cited-knowledge-bench,1.0.1,,,890117,"Offline benchmark for cited keyword, vector, and hybrid retrieval"
+2026-12-22T04:39:43Z,ourapayment,0.1.0,OuraPayment <contact@ourapayment.com>,MIT,18433,"Python SDK for OuraPayment: take eSewa, Khalti and Fonepay payments in Nepal."
+2026-12-22T04:40:04Z,etl-jsonparse,0.1.2,,,5467409,Parse JSON into tabular datasets using pydantic or sqlmodel models.
+2026-12-22T04:41:47Z,advocu,0.1.0,Lukas Karlsson <lukwam@gmail.com>,MIT,259572,"Unofficial Python client, CLI, and MCP server for the Advocu Personal API"
+2026-12-22T04:45:38Z,matryoshka-re,0.6.0,nocoe,MIT,315966,"reverse engineering first pass: apk/ipa/native/pcap/js, entry to dangerous api paths. zero deps"
+2026-12-22T04:46:03Z,offcord,0.1.0,Offcord Contributors,,8958262,NO INTERNET. NO CLOUD. JUST CONNECTION. Offline-first peer-to-peer LAN terminal communication.
+2026-12-22T04:46:07Z,jepa-gramreg,1.1.0,Manuel Boissiere,MIT,326928,"Contact-transitive & Kalman minimal-realization JEPA spectral regularization, holonomic shadow immunity, subspace flow, Noisy-TV curiosity, LeRobot world models, and drift triggers."
+2026-12-22T04:46:10Z,lerobot-policy-jepa-gramreg,0.1.0,Manuel Boissiere,MIT,50708,"Third-party Hugging Face LeRobot v0.7+ policy plugin for Contact-Transitive and Controllability-Gramian JEPA world-model control (CTC-JEPA, KalmanMinimalGramReg, Balanced-GramReg)."
+2026-12-22T04:47:12Z,langchain-kaicalls,0.1.0,KaiCalls <support@kaicalls.com>,MIT,11352,"Give your LangChain agent a phone. Kai calls a business, asks your question and returns the answer."
+2026-12-22T04:49:08Z,ghoshell-dsh,0.1.0.dev0,thirdgerb,MIT,269355,Multi-version dsh compatibility layer — launch and manage several dsh versions from Python
+2026-12-22T04:49:10Z,ghoshell-processes,0.1.0.dev0,thirdgerb,MIT,35733,"Child-process governance for the GhostInShells monorepo — spawn, observe, and reap processes that never outlive their owner"
+2026-12-22T04:55:53Z,searchfix,0.1.0,,Apache-2.0,2500524,"Edit, review and roll back search rankings without retraining your model"
+2026-12-22T04:55:59Z,strata-gateway,0.2.1,,,692687,Unify multiple Strata servers into one OpenAI-compatible endpoint with a monitoring dashboard
+2026-12-22T04:58:05Z,backtest-leak-auditor,0.3.0,Takumu Hata,MIT,351178,"Deterministic look-ahead, survivorship and overfitting checks for trading-strategy code. No LLM or API key needed."
+2026-12-22T05:01:01Z,cn-sdk-atlas,0.5.0,nocoe,MIT,203672,which chinese sdks are inside an apk/aab? fingerprint list + declaration table
+2026-12-22T05:01:02Z,apkhawk,0.6.0,nocoe,MIT,254957,"quick apk/ipa security check in python, no deps"
+2026-12-22T05:02:06Z,memoslate,0.1.0,Kyle Gruel <kylegruel@gmail.com>,MIT,111963,"A memo of expensive function outputs in one SQLite file, keyed on function identity and input digest, with source-rooted erasure"
+2026-12-22T05:03:20Z,kinstep,0.2.0,Xin Lei,GPL-3.0-or-later,1410513,Microkinetic modelling across modalities: Sono / Thermal / Electro / Photo
+2026-12-22T05:05:05Z,osa-vosk,0.1.0,,Apache-2.0,26923,Vosk (lightweight offline Kaldi ASR) engine extension for OpenSpeechAPI
+2026-12-22T05:05:19Z,osa-dolphin,0.1.0,,Apache-2.0,33685,Dolphin (40 Eastern languages + 22 Chinese dialects ASR) engine extension for OpenSpeechAPI
+2026-12-22T05:05:27Z,loan-mcp,0.1.0,,,31394,零依赖的贷款测算 MCP：等额本息/本金、真实年化（IRR）、提前还款、可贷额度
+2026-12-22T05:05:28Z,osa-wenet,0.1.0,,Apache-2.0,23174,"WeNet (WenetSpeech U2++ Conformer, Chinese ASR) engine extension for OpenSpeechAPI"
+2026-12-22T05:09:23Z,safeserve,0.1.0,,Apache-2.0,625554,SafeServe: securing LLM agents via introspective serving
+2026-12-22T05:11:35Z,pyradgui-web,2.0.0a2,Umesh B. Sherkhane,Apache-2.0,1790519,A local-first web application for radiomics extraction and analysis
+2026-12-22T05:17:21Z,evalarium,0.0.1,"""rekursiv.ai"" <hello@rekursiv.ai>",Apache-2.0,535720,"Evals, benchmarks, and skills for research agents."
+2026-12-22T05:17:48Z,neonsat,0.1.0,,MIT,2560373,"Fast, single-threaded bit-blasting SMT solver for QF_FP and QF_BVFP"
