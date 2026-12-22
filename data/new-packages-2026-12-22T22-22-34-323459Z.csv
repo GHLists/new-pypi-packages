@@ -1,0 +1,31 @@
+created_at,package,version,author,license,size,summary
+2026-12-22T21:19:39Z,orthogonalrouting,0.3.0,"""Humberto A. Sanchez II"" <Humbert.A.Sanchez.II@gmail.com>",AGPL-3.0-or-later,83561,Python Implementation of an Orthogonal Routing Algorithm
+2026-12-22T21:21:34Z,rastro-cl,0.1.0,alesobDPL,Apache-2.0 AND CC-BY-4.0,2278840,"Copiloto local de cumplimiento de la Ley 21.719 (Chile): inventaría datos personales en PostgreSQL, MySQL y código."
+2026-12-22T21:21:53Z,nilabs,0.1.0,Jim Coleman <contact@northidaholabs.com>,Apache-2.0,77982,"NILabs (North Idaho Labs) zero-dependency CLI and MCP server for local air-gapped and optional cloud spatial-to-CAD processing (LiDAR, Thermal PV, GPR, Sonar)."
+2026-12-22T21:23:36Z,misaki-ng,0.9.4.post1,Hocine Benkelaya,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",7217990,G2P engine for TTS: a fork of hexgrad/misaki for Python 3.10 to 3.15
+2026-12-22T21:24:33Z,lgpd-scan,0.1.0,,MIT,68246,"Encontra CPF, CNPJ, e-mail e telefone em arquivos CSV, avalia o risco e mascara."
+2026-12-22T21:31:13Z,odoo-addon-l10n-br-fiscal-edi-import-match,18.0.1.1.0,"Akretion,Odoo Community Association (OCA)",AGPL-3,58696,Match the lines of an imported fiscal document with the documents that already exist: purchase orders and receipts
+2026-12-22T21:32:14Z,lanpot,1.2.0,LANpot contributors,MIT,470670,"Small LAN node for sharing messages, links and files through a legacy-friendly web UI."
+2026-12-22T21:39:16Z,gosy,0.1.0rc1,,MIT,118417,"Generate and verify local IP filters for Anthropic crawlers, hosted browsers and platform networks"
+2026-12-22T21:45:35Z,rbps-pocket,0.5.0,"Karim Bouchaara, Costas Bouyioukos",GPL-3.0-only,610972,"Structure, sequence and genomics analyses for RNA-binding protein pockets."
+2026-12-22T21:49:31Z,essay-writer-mcp,0.19.3,Ron <4zhmv6zvj2-afk@users.noreply.github.com>,Apache-2.0,8617088,"Local MCP server for university essays, reports, and reflective diaries with deterministic Camp Cite referencing and Word (.docx) export."
+2026-12-22T21:51:00Z,power-automate-mcp,0.1.0a1,,GPL-3.0-only,4890684,"Unofficial MCP catalog, Console automation and Designer sessions for Power Automate for desktop"
+2026-12-22T21:52:45Z,openverb-mcp,0.1.0,,,5463,Expose governed Python OpenVerb actions as MCP tools
+2026-12-22T21:52:45Z,rexpane,0.1.0,Prasad Chalasani <pchalasani@gmail.com>,"MIT License Copyright (c) 2025 Prasad Chalasani Permission is hereby granted, free of charge, to an…",64535,Type what you need to do; jump to the Rex pane whose agent is working on it
+2026-12-22T21:53:31Z,agent-desktop,0.2.0,,MIT,705795,"Separate Linux desktops for AI agents, over MCP or a CLI, while you keep using your own screen"
+2026-12-22T21:58:27Z,empire-time,1.0.0,,MIT,60905,"Time and dates as they are kept in the Empire of the Star, from the Associated Worlds setting."
+2026-12-22T21:58:50Z,systemevar-hertz-modbus-library,0.1.0,Sergey Astakhov <sergeyastakhov@mail.ru>,MIT,7018869,Modbus RTU device library for the SystemeVar Hertz STV050 variable frequency drives
+2026-12-22T21:59:06Z,descoped-llm-client-otel,0.3.0,,Apache-2.0,43919,OpenTelemetry traces and metrics for descoped-llm-client
+2026-12-22T22:00:19Z,thoughtmap,0.1.0,furkiak,MIT,75855,"Watch a reasoning model think, as a live tree: Ollama, LM Studio, Claude, OpenAI, Gemini, and coding agents like Claude Code, Codex and Gemini CLI."
+2026-12-22T22:02:04Z,mulbio,0.1.0,Matthew J. Leming,Apache-2.0,91138,"Modality-specific JEPA models for EHR, medical imaging, and genomics mapped onto a shared patient latent space."
+2026-12-22T22:03:09Z,benchrep,1.0.0a1,,BSD-3-Clause,7923022,"Configuration-driven training, prediction, and evaluation for representation learning."
+2026-12-22T22:03:35Z,benchrep-leiden,1.0.0a1,,GPL-3.0-or-later,37067,Leiden clustering plugin for BenchRep.
+2026-12-22T22:08:31Z,nodejs-python-stdcli,26.15.1.dev1,Howard JnB <howjnb@gmail.com>,MIT,3080,A lightweight Python package offering the Node.js runtime via standalone CLI commands and modular library imports
+2026-12-22T22:09:59Z,turk-ml,0.5.0,SphereXLabs <turkdilmodeli@gmail.com>,MIT,9619883,TÜRK: Türkçe yapay zeka dili — .turk betiklerini çalıştıran komut satırı aracı
+2026-12-22T22:10:07Z,cardiopulse,1.0.0,Fardin,MIT,88432,"Fast pure-NumPy tabular ML ensemble with histogram subtraction, native NaN routing, auto preprocessing, Platt calibration, and exact additive explanations."
+2026-12-22T22:10:11Z,vmafx,0.1.2,Lusoris <lusoris@pm.me>,EUPL-1.2 AND BSD-2-Clause-Patent AND BSD-3-Clause AND BSD-2-Clause AND ISC AND MIT AND Unlicense AN…,21177418,ctypes binding for the VMAFx C API (standard library only).
+2026-12-22T22:10:57Z,views-markov,0.1.0,Luuk Boekestein,,57620,A Markov-based prediction model for conflict forecasting
+2026-12-22T22:14:13Z,headron,3.69.0,,MIT,4058,"Code verification for developers and AI agents. Select checks by file and record what passed, failed or never ran."
+2026-12-22T22:15:10Z,miracledb-client,1.0.0,MiracleDB contributors,Apache-2.0,291401,"Official Python client (asyncio and sync) for MiracleDB, the SQL database that keeps every version of every row."
+2026-12-22T22:16:39Z,deskline,0.1.0,Deskline LLC <aidansowa@deskline.dev>,"MIT License Copyright (c) 2026 Deskline LLC Permission is hereby granted, free of charge, to any pe…",132020,"Python SDK for Deskline unified API: connectors, Vault, REST dispatch, MCP, custom fields, webhooks, and change feed."
+2026-12-22T22:18:11Z,airunsondata,0.1.0,Rakesh Chaudhary <hello@airunsondata.com>,Apache-2.0,13133,The AI Runs on Data toolset: open-source tools for AI and data engineering.
