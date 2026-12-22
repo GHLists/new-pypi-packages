@@ -1,0 +1,62 @@
+created_at,package,version,author,license,size,summary
+2026-12-22T15:52:31Z,spatialdata-db,0.3.0,Theis Lab,BSD-3-Clause,326444,Lean read client for the spatialdata-db spatial-omics collection.
+2026-12-22T16:18:45Z,llm-http-server,1.0.0,,Apache-2.0,585938,"HTTP server for local inference engines: OpenAI and Anthropic APIs, dashboard and chat"
+2026-12-22T16:19:39Z,jetop,0.1.0,,"MIT License Copyright (c) 2026 zgdllt Permission is hereby granted, free of charge, to any person o…",16341,"A read-only terminal monitor for NVIDIA Jetson, tested on AGX Thor"
+2026-12-22T16:20:19Z,nayan,1.2.0,nayan contributors,MIT,3340152,"See every number inside a language model: tokens, attention, logit lens, KV cache and the exact decision behind each word."
+2026-12-22T16:20:36Z,pyrualean,0.1.0,PyRUA-Lean Contributors,Apache-2.0 AND MPL-2.0,1855078,"Python robot policies, simulation tools and evaluation for RPent, Uni and PyRUA-Coder"
+2026-12-22T16:23:41Z,replaysql,0.1.0,,MIT,95126,"Replay captured MySQL traffic on two servers and explain what an upgrade changes: latency, plans, locks and results"
+2026-12-22T16:24:24Z,lasertensor,0.1.0,Dev Pratap Singh,MIT AND CC-BY-4.0,933143,"The laser method and matrix-multiplication rates of tensors, with exact certificates"
+2026-12-22T16:26:11Z,lauren-jobs,0.1.0,Lauren Contributors,MIT,380445,"Durable background jobs for the Lauren framework with typed payloads, DI-aware handlers, retries, leases, schedules, and pluggable backends"
+2026-12-22T16:27:03Z,nfotokens,0.1.0,,GPL-3.0-or-later,256224,"Name video releases and fill in NFO templates from their files, MediaInfo and TMDB"
+2026-12-22T16:27:57Z,flok-cli,0.9.1,AI CLI Utils Contributors,MIT AND Apache-2.0,2708539,"Unified AI session manager and automation toolkit for Claude Code, Codex, Antigravity (agy), and pi"
+2026-12-22T16:28:01Z,roki-connect,3.0.2,"""ROKI Technologies S.A. de C.V."" <soporte@roki.la>",MIT,28678,"Official client for ROKI Connect, the Honduran payment gateway. Generated from its OpenAPI specification."
+2026-12-22T16:29:00Z,tendcam,0.1.0,Vadim Belov,MIT,107470,Async Python client for live video and two-way audio on Tend TC cameras
+2026-12-22T16:29:02Z,nlcden,0.1.0,"Dohyeong Ki <d.ki@columbia.edu>, ""Arlene K. H. Kim"" <arlenent@korea.ac.kr>, Adityanand Guntuboyina…",MIT,113689,Nearly log-concave density estimation
+2026-12-22T16:29:16Z,mcp-searxng-local,0.1.2,Arek H5n1,,6406,MCP server for local SearXNG web search
+2026-12-22T16:29:22Z,adb-atlas,0.1.0,maxence,MIT,325424,"AI agent library for Android automation over ADB: any LLM finds the path once, then it replays without AI"
+2026-12-22T16:31:33Z,brazbot,2.0.0,BosonsHiggs,MIT,225173,Production-ready native Python library for Discord API v10 and Voice Gateway v8 with zero third-party Discord dependencies.
+2026-12-22T16:34:03Z,glob-audit,0.1.1,markojaadam,MIT,24421,Explain include and exclude glob rules against a directory tree.
+2026-12-22T16:34:58Z,batch-invariance,0.1.1,markojaadam,MIT,24631,Test whether processing output changes with batch partitioning.
+2026-12-22T16:35:44Z,slope-slides,0.3.0,Baptiste Genest,MIT,102934542,3D slides on top of your scientific code
+2026-12-22T16:35:59Z,redaction-audit,0.1.1,markojaadam,MIT,28417,Verify specified invariants of a redacted dataset against its original.
+2026-12-22T16:36:13Z,iceberg-smart-compaction,0.1.0,lawrencemq,Apache-2.0,730395,"Decide which Apache Iceberg partitions are worth compacting, so you only spend compute where it pays off at query time."
+2026-12-22T16:38:25Z,toolmemo,0.1.0,aryanvvemuri,MIT,69627,"Caching proxy for MCP servers: semantic matching gated by exact arguments, TTLs, tag invalidation and single-flight coalescing."
+2026-12-22T16:38:55Z,fishtext,0.1.1,,,20154,Semantic search over text files (model2vec static embeddings)
+2026-12-22T16:39:42Z,promptjit,0.3.2,,MIT,415812,Cut your AI bill. An open source LLM proxy that moves repeat calls from a big AI to a tiny AI you own.
+2026-12-22T16:39:56Z,log-cardinality,0.1.1,markojaadam,MIT,29955,Profile structured log fields for potential high-cardinality labels.
+2026-12-22T16:41:01Z,serialization-audit,0.1.1,markojaadam,MIT,27795,Detect information loss in caller-provided serialization round trips.
+2026-12-22T16:41:13Z,vlogme,0.1.0,,,13703,"Make a photo talk, sing, dance or move from your own code with VlogMe."
+2026-12-22T16:42:33Z,crawlora-truthsocial,0.1.0,Crawlora,MIT,25204,"Python client for Crawlora's hosted Truth Social API. Access public accounts, posts, group timelines, video, and live-show discovery."
+2026-12-22T16:42:53Z,blindapi,0.0.0,BlindAPI,Proprietary,1837,BlindAPI client library. This release reserves the name. See https://blindapi.ai.
+2026-12-22T16:43:16Z,pytest-file-coverage,0.1.1,markojaadam,MIT,25812,Observe which test-data files are opened during pytest runs.
+2026-12-22T16:45:23Z,actions-atlas,0.1.0,Guilherme Reis,Apache-2.0,417108,Generates a static reference documentation site from a GitHub Actions repository.
+2026-12-22T16:46:45Z,parser-regression,0.1.1,markojaadam,MIT,29531,Compare extraction quality of a baseline and a candidate parser on identical fixtures.
+2026-12-22T16:46:47Z,selector-health,0.1.1,markojaadam,MIT,25128,Measure CSS and XPath selector behavior on an offline HTML corpus.
+2026-12-22T16:47:04Z,json-relations,0.1.0,markojaadam,MIT,23927,Discover empirical field dependencies in nested JSON records.
+2026-12-22T16:47:30Z,moobfs,0.1.0,,LGPL-2.1-or-later,184067,"Client library for the MoobFS stacked layer: typed attributes, publishing and QUERY2 with a directory-walk fallback"
+2026-12-22T16:48:23Z,zeiban-vision,0.10.0,,Apache-2.0,35966988,Photo pack for zeiban: lets it use a product photo together with the text
+2026-12-22T16:49:36Z,json-join-audit,0.1.0,markojaadam,MIT,23931,Assess candidate join keys between two structured datasets.
+2026-12-22T16:50:09Z,pykst,3.0.0rc1,The kst developers,GPL-2.0-or-later,258757,Script the kst plotting program from Python
+2026-12-22T16:53:16Z,fastapi-poppy,0.1.0,Switchfrog,MIT,25377,Personal Agent Protocol discovery and OAuth protected resource metadata for FastAPI and Starlette
+2026-12-22T16:54:24Z,extend-office-art,0.3.0,,MIT AND Apache-2.0 AND OFL-1.1,9661964,"Render Office pictures, shapes, text fills and ink to SVG"
+2026-12-22T16:54:33Z,extend-pages,0.6.7,,MIT AND Apache-2.0 AND OFL-1.1,50245806,Parse Word and OpenDocument text documents into a structured model
+2026-12-22T16:54:46Z,extend-slides,0.6.4,,MIT AND Apache-2.0 AND OFL-1.1,39091073,Parse PowerPoint and OpenDocument presentations into a structured model
+2026-12-22T16:55:22Z,xlsx2txt,0.9.12,"""Vladyslav V. Prodan"" <admin@support.od.ua>",BSD-3-Clause,375002,Bidirectional Excel converter (xlsx ↔ text) for Git version control
+2026-12-22T16:55:55Z,zarrget,0.1.0,Lucas Graybuck <lucasg@alleninstitute.org>,MIT,1211187,"Subset AnnData zarr/IceChunk stores by obs metadata, streaming; export zarr, h5ad, BPCells or MTX"
+2026-12-22T16:56:11Z,tooweak,0.6.0,,MIT OR Apache-2.0,4759714,Finds weak Python tests: mutates one expression and reports the changes your tests did not notice.
+2026-12-22T16:59:19Z,qfsplitstep,0.2.0,A. S. Amari Rabah,MIT,42354,"Split-step Fourier solver for the Schrödinger and Gross-Pitaevskii equations in 1D, 2D and 3D"
+2026-12-22T17:00:42Z,genaitic,0.1.0,genaitic.ai,,6089,genaitic.ai utility CLI (also available as `gai`).
+2026-12-22T17:00:45Z,Scalora,0.2.1,Akash Mishra <akash.mishra.researcher@gmail.com>,MIT,93831,One-dimensional optimization solvers with iteration tables and plots
+2026-12-22T17:01:36Z,scikit-rom,2.0.1,Ali Syed,MIT,4675030,"Reduced-order models for finite-element simulations, built on scikit-fem"
+2026-12-22T17:02:22Z,skrom,2.0.1,Ali Syed,MIT,3122,"Installs scikit-rom, whose import name is skrom"
+2026-12-22T17:03:36Z,zweipunkt,0.2.0,Daniel Kraus <daniel@kraus.my>,GPL-3.0-or-later,83659,"Install the Ladybird server zweipunkt, and drive its pages from a shell or a coding agent"
+2026-12-22T17:06:45Z,vmvarela-sql-pipe,0.30.0,,MIT,20243162,"Read CSV from stdin, query with SQL, write CSV to stdout"
+2026-12-22T17:12:10Z,retryforge,0.1.0,Pawan Kumar,MIT,27207,"Smart retries for Python: exponential backoff, jitter, result/exception predicates, circuit breaker, sync + async. Stdlib only."
+2026-12-22T17:12:26Z,env-schema-kit,0.1.0,Pawan Kumar,MIT,29429,".env validation and typed config for Python: schema fields, collect-all errors, secret masking, .env.example generation. Stdlib only."
+2026-12-22T17:13:33Z,oxidrain,0.1.0,,Apache-2.0 AND MIT,30877860,"Unofficial, independent, Drain3-compatible log template miner: same templates, safe state loading, no dependency pins, faster."
+2026-12-22T17:13:37Z,smallprint,0.1.1,Kadir Balalan,MIT,99781,"Find out what your page-to-text step leaves out: lost table cells, glued prices, and hidden text that only the model reads."
+2026-12-22T17:14:17Z,django-poppy,0.1.0,Switchfrog,MIT,31352,Personal Agent Protocol discovery and OAuth protected resource metadata for Django
+2026-12-22T17:16:15Z,callan,0.1.0,James Richmond,Apache-2.0,45342,Evergreen AI fine-tuner harness: any base -> gated corpus -> LoRA/RL train -> three-arm eval -> published with a receipt
+2026-12-22T17:17:13Z,faultline-robotics,0.1.0a1,,Apache-2.0,125095,Behavioral regression tests for robot policies
+2026-12-22T17:17:13Z,futureclinic,0.0.1,FutureClinic,MIT,6083,Checks that a webhook really came from FutureClinic.
+2026-12-22T17:18:28Z,chronoseal,1.0.0,,MIT,62959,"Chronoseal client: sell and buy scored trading calls, and verify results from the chain"
