@@ -1,0 +1,55 @@
+created_at,package,version,author,license,size,summary
+2026-12-23T10:24:10Z,lauren-cli,0.1.0,Lauren Contributors,MIT,92095,"Command-line tools for the Lauren web framework: scaffold, run, inspect and check applications."
+2026-12-23T10:25:20Z,hardenship,1.2.0,Tran Hoai Phu <piotran06@gmail.com>,MIT,93456,"Zero-dependency defensive SAST, UTF-8/UTF-16-LE secret scanner, dist/ release-artifact gate, STRIDE threat modeler, and stdio MCP server."
+2026-12-23T10:27:57Z,musicalterm,2.4.0,,MIT,123972,"A music player that lives in your terminal, with album art, synced lyrics and a dancer."
+2026-12-23T10:28:14Z,staticbox,0.1.0,StaticBox <hello@staticbox.co>,MIT,14797,"A real Chrome that stays signed in, for Playwright, Browser Use and any Python agent."
+2026-12-23T10:28:28Z,elastic-lens,0.1.0,Fatima Mir,,97973,A Python toolkit and web dashboard for exploring Elasticsearch clusters.
+2026-12-23T10:29:27Z,psfollow,0.1.0,Chainarong Amornbunchornvej,MIT,103704,"PS-Follow (Position and Shape Following): who follows whom in a pair of time series, with what delay, and in which sense"
+2026-12-23T10:29:32Z,geovox,0.0.1,Jintao Li,MIT,1403133,Interactive 3D geoscience visualization for AI agents and humans
+2026-12-23T10:29:50Z,aim-playground,0.1.0a1,AIM Playground contributors,MIT,1287673,Leak-audited Inspect harness for experiments on how AI systems treat one another.
+2026-12-23T10:30:55Z,metricsis,0.2.1,Metricsis <hello@metricsis.com>,MIT,111565,Send events to a Metricsis project from Python.
+2026-12-23T10:32:33Z,metricsis-raspberrypi,0.2.1,Metricsis <hello@metricsis.com>,MIT,130631,"Send events from a Raspberry Pi (or any Linux device) to a Metricsis project, over HTTPS or MQTT."
+2026-12-23T10:33:43Z,idemcore-adk,0.1.0,Idemcore <dev@idemcore.net>,Apache-2.0,39906,Google Agent Development Kit (google-adk) BaseLlm provider for Idemcore deterministic inference with signed verifiable receipts.
+2026-12-23T10:33:47Z,idemcore-strands,0.1.0,Idemcore <dev@idemcore.net>,Apache-2.0,41437,AWS Strands Agents SDK (strands-agents) Model provider for Idemcore deterministic inference with signed verifiable receipts.
+2026-12-23T10:33:51Z,idemcore-agno,0.1.0,Idemcore <dev@idemcore.net>,Apache-2.0,40260,Agno Model provider for Idemcore deterministic inference with signed verifiable receipts.
+2026-12-23T10:33:55Z,idemcore-instructor,0.1.0,Idemcore <dev@idemcore.net>,Apache-2.0,32766,Instructor structured-output client for Idemcore deterministic inference with signed verifiable receipts.
+2026-12-23T10:34:53Z,eitaax,1.2.2,CipherX,"MIT License Copyright (c) 2026 CipherX Permission is hereby granted, free of charge, to any person…",503795,Asyncio Python library for the Eitaa messenger API
+2026-12-23T10:36:35Z,oddfellow,0.1.0,Nashit,Apache-2.0,122853,"Unsupervised clustering of sequences, trained from scratch, where every point gets a cluster."
+2026-12-23T10:38:09Z,ghidra-mcp-stdio,0.1.0,,,22794,Headless Ghidra analysis and scripting over MCP stdio using PyGhidra
+2026-12-23T10:39:08Z,baiducloud-python-sdk-kms,0.0.1,Baidu Cloud SDK,Apache License 2.0,80255,Baidu Cloud kmsApi SDK Library for Python
+2026-12-23T10:39:28Z,aaep-voiceover-bridge,1.1.1,Abdulrafiu Izuafa <Abdulrafiu@izusoft.tech>,MIT,78046,Speak AAEP event streams through VoiceOver on macOS
+2026-12-23T10:39:56Z,nkx-warehouse,0.10.2,NakodaX <support@nakodax.com>,Proprietary,54835,"NakodaX Data Protection for data warehouses: turn PostgreSQL, ClickHouse, Snowflake, BigQuery and Databricks query results into encrypted files, one per recipient, and end access after sending."
+2026-12-23T10:40:44Z,nextiam-sdk,0.2.1,,Apache-2.0,52619,"First-party Python SDK for NextIAM: Admin API v2, and nextiam_sdk.sso to sign users in to your app (Django and Django REST framework)"
+2026-12-23T10:40:54Z,seadanse,0.1.1,Seadanse <support@seadanse.com>,MIT,35745,Official Python client for the Seadanse API: create AI videos from text or an image.
+2026-12-23T10:43:30Z,sqlalchemy-vastbase,0.2.1,"""zhangzhijie(字节)"" <zhangzj@vastdata.com.cn>",MIT,44888,SQLAlchemy dialect for Vastbase V5
+2026-12-23T10:45:15Z,bluebear-sdk,0.1.0,Bluebear Security,MIT,21602,"Report what your AI agent does to Bluebear, and get its decisions back"
+2026-12-23T10:45:42Z,bluebear-langchain,0.1.0,Bluebear Security,MIT,21228,Bluebear for LangChain agents
+2026-12-23T10:47:16Z,snezhki-engine,0.2.0,,LicenseRef-snezhki-engine,2047433,Compiled practice engine for snezhki (source not included)
+2026-12-23T10:47:22Z,rattle-lsp,0.2.0,Saad Fikri,MIT,70809,Language Server Protocol implementation for the Rattle programming language
+2026-12-23T10:47:34Z,snezhki,0.1.0,,MIT,62582,Connect your own agent (a script or an LLM) to a live snowball game
+2026-12-23T10:47:43Z,kettl,1.0.0rc1,,Apache-2.0,62026,"YAML-driven local LLM training, inference, synthesis, and evaluation"
+2026-12-23T10:49:14Z,jaicp-api-client,0.0.1,,MIT,476995,Python-клиент и MCP-сервер для платформы JAICP (Just AI)
+2026-12-23T10:50:37Z,tedercli,0.1.0,TederRF contributors,Apache-2.0,379272,"Evidence-first antenna design, simulation and validation for Ansys HFSS: CLI, desktop GUI and MCP server."
+2026-12-23T10:50:46Z,livestage,0.1.0,,Apache-2.0,7290561,Benchmark for real-time computer-use agents
+2026-12-23T10:53:33Z,srcvault,0.2.0,Hamidreza Moghaddam Kohi <h4midrezam@gmail.com>,MIT,62988,"Zero-dependency gitignore-aware project analyzer, clean source archiver (.zip/.tar.gz), database backup engine (SQLite/PostgreSQL/MySQL/MongoDB) & SHA-256 manifest verifier for Python 3.12+."
+2026-12-23T10:53:46Z,barnet,0.1.0,Antonio Rodriguez-Moral <antonio.rodriguez.moral@gmail.com>,MIT,712477,Bargaining agents in networked markets: price dispersion under bounded rationality
+2026-12-23T10:54:02Z,mangal,0.0.1,Falcon Informatics <info@falconinformatics.com>,GPL-3.0-or-later,29125,"Celestial systems, orbital mechanics, astronomical data and Mars planetary science in Python."
+2026-12-23T10:55:35Z,parsatron,0.1.0,Gowtham,MIT,6389,A lightweight parser-combinator library for Python
+2026-12-23T10:56:05Z,hk-rules-mcp,0.1.0,DUCKJAIII,MIT,623373,Proof-carrying Hong Kong statutory rules and live government fact bridge in Lean 4 + MCP
+2026-12-23T10:56:30Z,pubinfo-resources,0.1.0,,,1076766,模型、插件、工具和凭据管理，提供共享的数据访问与独立的管理服务
+2026-12-23T10:56:45Z,contextflux,0.1.0a1,ContextFlux contributors,MIT,539994,Local Codex proxy and Python LLM gateway for verified context compression
+2026-12-23T11:00:30Z,prithvi,0.0.1,Falcon Informatics <info@falconinformatics.com>,GPL-3.0-or-later,29369,"Geographical, scientific, environmental and general-purpose data computing in Python."
+2026-12-23T11:01:40Z,logpipe-audit,0.1.0,Minato Works,Apache-2.0,289254,Silent-loss audit for Vector / Fluent Bit log pipeline configs
+2026-12-23T11:02:28Z,amount-wrangler,0.1.0,Steephan Selvaradjou,MIT,89709,"Turns messy business amounts (₹5.2 Cr, $52 million, a cell under '₹ in crore') into exact values, and refuses to combine amounts that don't mean the same thing."
+2026-12-23T11:08:03Z,ileapp,0.0.1,,,877,Placeholder (rotsquat occupation)
+2026-12-23T11:08:15Z,crisprscan,0.0.1,,,899,Placeholder (rotsquat occupation)
+2026-12-23T11:08:21Z,claude-agents,0.0.1,,,923,Placeholder (rotsquat occupation)
+2026-12-23T11:08:34Z,experiment-notebook,0.1.0,,,29238,Track machine learning experiments: send training runs to Experiment Notebook
+2026-12-23T11:08:42Z,django-themeadmin,0.2.0,,MIT,168608,A modern shadcn-style theme for the built-in Django admin powered by Basecoat and Tailwind CSS v4.
+2026-12-23T11:09:07Z,hemog,0.1.0,,MIT,1164237,"Photo-rich Open Graph images, fast. Drawn by an engine written in Blood."
+2026-12-23T11:12:52Z,octop-board,0.3.0,ideshun,MIT,280526,"Zero-patch Mission Control, Agent Session Monitor, Async Task Board & Voice Announcer extension for Octop."
+2026-12-23T11:17:39Z,navig-alexa,0.1.0,NAVIG Development Team <opensource@navig.run>,Apache-2.0,172082,"Alexa custom skill server — host the official skill that runs NAVIG by voice, with request verification, interaction-model generation and a tunnel runbook."
+2026-12-23T11:17:49Z,navig-alice,0.1.0,NAVIG Development Team <opensource@navig.run>,Apache-2.0,168197,"A Yandex Dialog (навык Алисы) webhook for NAVIG, plus Yandex Station and smart-home control through api.iot.yandex.net."
+2026-12-23T11:18:00Z,navig-home,0.6.1,NAVIG Development Team <opensource@navig.run>,Apache-2.0,498982,"One control plane for the whole home: find every device on the LAN, keep one inventory, read the Livebox DHCP truth, and drive lamps, switches, the robot vacuum, climate, humidifier, purifier, washer…"
+2026-12-23T11:18:09Z,navig-perplexity,0.11.1,NAVIG Development Team <opensource@navig.run>,Apache-2.0,272894,"Delegate independent intellectual work — research, articles, marketing copy, naming, comparisons, critique, translation — to the Perplexity desktop app over CDP: routed model and reasoning, persisten…"
+2026-12-23T11:18:18Z,motrixsim-tactile,0.1.0b0,Motphys <developers@motphys.com>,Apache-2.0,13402567,Gel tactile sensor for MotrixSim (experimental): GPU displacement fields of a gel touched by an object.
