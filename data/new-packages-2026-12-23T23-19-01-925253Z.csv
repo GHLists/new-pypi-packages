@@ -1,0 +1,40 @@
+created_at,package,version,author,license,size,summary
+2026-12-23T21:06:59Z,tricentis-automation-pack-oracle-fusion,0.1.0,Tricentis,Apache-2.0,711870,Oracle Fusion Cloud Applications technology pack for the Tricentis Automation SDK.
+2026-12-23T22:27:05Z,cloudalbumsync,0.0.1,,MIT,515,Reserved name for the cloudalbumsync project. Placeholder release; no functionality yet. https://cloudalbumsync.combsmith.com
+2026-12-23T22:29:01Z,golden-tape,0.5.0,,MIT,122287,Build guard: knows what your app depends on and stops commits that would silently break or expose it
+2026-12-23T22:29:31Z,ai-guardlens,1.2.1,,MIT,75001,Replay AI conversations and gate releases with testable policies
+2026-12-23T22:30:10Z,dataaudit-cli,0.1.0,,MIT,123930,Check access to research data referenced by article DOIs and BibTeX bibliographies
+2026-12-23T22:30:17Z,spendcomb,0.0.1,,MIT,505,Reserved name for the spendcomb project. Placeholder release; no functionality yet. https://spendcomb.combsmith.com
+2026-12-23T22:30:37Z,darnit-amber,0.2.0,Kusari <info@kusari.dev>,Apache-2.0,124551,Scientific reproducibility checks plugin for darnit
+2026-12-23T22:30:38Z,sciers,0.1.0,,MIT,18544935,"SciPy for Python, written in Rust on top of numers.Array"
+2026-12-23T22:34:26Z,benchpress-ai,0.4.1,Abe David,"MIT License Copyright (c) 2026 Abe David Permission is hereby granted, free of charge, to any perso…",105311,"Local-first CLI regression runner for AI prompts, JSON schemas, and agent tool calls."
+2026-12-23T22:35:09Z,python-pidtuner,0.1.0,Rico Picone,MIT,249919,"PI, PID and PIDF tuning by published methods"
+2026-12-23T22:38:33Z,specself-local,0.3.1,,MIT,122530,"Local, read-only MCP server and CLI for a SpecSelf corpus over explicitly selected Markdown files."
+2026-12-23T22:41:34Z,git-see,0.2.0,git-see contributors,MIT,59816,git lol / lola / lolf as a web page
+2026-12-23T22:43:21Z,mycoamr,1.0.0,"Harshini Suresha, Kavitha S H, Sunil K C","MIT License Copyright (c) 2026 Harshini Suresha Permission is hereby granted, free of charge, to an…",517192,Ploidy-aware annotation of fungal antimicrobial resistance variants
+2026-12-23T22:43:35Z,queryahead-client,3.0.0,,LicenseRef-QueryAhead,370033,Python client for QueryAhead secure computation platform
+2026-12-23T22:44:51Z,crawlora-threads,0.1.0,Crawlora,MIT,24365,"Python client for Crawlora's hosted Threads API. Access public post details, replies, profiles and activity, and post and topic search."
+2026-12-23T22:45:39Z,aiproviders,0.2.0,Octolo <dev@octolo.tech>,MIT,89304,Python library for AI provider management. Provides a unified interface to AI providers using ProviderKit.
+2026-12-23T22:46:05Z,django-aiproviders,0.2.0,Octolo <dev@octolo.tech>,MIT,41960,Django integration for AI provider management. Provides Django models and admin for the aiproviders library.
+2026-12-23T22:47:49Z,cad-for-ai,0.1.0a1,CAD_For_AI contributors,Apache-2.0,9644937,"CAD toolkit and MCP server for AI agents: parametric modeling, exact measurements, manufacturing checks, slicing and FEA as JSON."
+2026-12-23T22:51:09Z,kvalve,0.1.0,,Apache-2.0,124689,"MCP server that cleans, profiles and batches datasets on local CPU before they reach an LLM, with KV-cache-warmed parallel workers"
+2026-12-23T22:51:44Z,ais-colab,0.7.0,,MIT,5968022,"Process AIS vessel tracks into maps, trajectories and encounter events with Dask and Datashader"
+2026-12-23T22:53:04Z,machine-pilot-device,0.0.1,,MIT,4731,The program that lets machine-pilot-mcp on another computer work on this machine. Not released yet.
+2026-12-23T22:53:07Z,machine-pilot-mcp,0.0.1,,MIT,4694,"MCP server that lets an AI model work on your other machines: servers, PCs, laptops and phones. Not released yet."
+2026-12-23T22:53:32Z,drf-shapes,0.8.40,pascalalm <contact@pascalalm.fr>,BSD-3-Clause,732404,"Serializer shapes (autocomplete, table, card, details…) with derived prefetching for Django REST Framework"
+2026-12-23T22:54:20Z,tribunl-google-adk,0.1.0,Tribunl,MIT,46974,"Google ADK adapter for Tribunl: Precedent check before submit, independent TEE complete/reject verdict before pay or merge, before-tool gate callback and App plugin, reputation and badge lookup"
+2026-12-23T22:55:13Z,changedon,0.1.0,ChangedOn,MIT,43743,"What changed in a public register, on which day, with the proof: Python client for changedon.com. Standard library only; answers come as tables."
+2026-12-23T22:55:14Z,workroom-agent,0.0.1,,Apache-2.0,11160,"A desktop workroom for AI agents that run on your own GPU. Installed from GitHub releases, not from here."
+2026-12-23T22:55:17Z,desktop-pilot-mcp,0.0.1,,MIT,4552,"Local MCP server that gives an AI model eyes and hands on the desktop. Installed from GitHub for now, not from here."
+2026-12-23T22:55:37Z,langchain-changedon,0.1.0,ChangedOn,MIT,8564,"LangChain tools for changedon.com: what changed in a public register, on which day, with the proof. The same tools as the MCP server, no key."
+2026-12-23T22:56:16Z,llama-index-tools-changedon,0.1.0,ChangedOn,MIT,9973,"LlamaIndex tools for changedon.com: what changed in a public register, on which day, with the proof. The same tools as the MCP server, no key."
+2026-12-23T22:57:21Z,music-identifier,0.1.0,Tyler Barrus,MIT,49710,Python clients for music identification services
+2026-12-23T22:59:48Z,paper-flamingo-engine,0.0.1,eltallerdediego,Apache-2.0,61880,Local-first parser for US bank statement PDFs. Every account is checked against the statement's own balances.
+2026-12-23T23:02:17Z,hikv,0.1.0,Amirouche Boubekki,,45072,"Ordered key-value store on SQLite with a thread-safe connection pool, order-preserving keys, and n-tuple indices"
+2026-12-23T23:07:46Z,gece,0.1.0,Baran Yalçın,Apache-2.0,34472,Small single-voice Turkish text to speech that runs on a CPU
+2026-12-23T23:11:05Z,mwinda,0.1.0,,MIT,17057,"Flags, tests A/B, événements, avis, logs, onboarding, scans et alertes Mwinda."
+2026-12-23T23:11:15Z,ampyre,0.5.0,,Apache-2.0,497592,Forensic investigation of OCPP 1.6J EV-charging incidents
+2026-12-23T23:12:41Z,local-toolbox-cli,1.3.2,Adrian Rodriguez Jorge,MIT,81512,"Convert and compress documents, spreadsheets, images and videos locally from your terminal."
+2026-12-23T23:12:58Z,hallazgo,1.0.1,Jorge Barrera Espinoza,Apache-2.0,247400,"Busca vulnerabilidades en código open source, las cruza con los CVE ya publicados y documenta cada hallazgo para una divulgación coordinada (CVD)."
+2026-12-23T23:13:00Z,tapnaut,0.1.0,,MIT,248810,"Mobile app testing for people and AI agents: scripted steps or plain-language goals, verified on real Android devices."
+2026-12-23T23:17:29Z,wrfic,1.0.0,Arnob Kumar Sen,MIT,40534,Download GFS 0.25 degree initial and boundary condition data for WRF from the terminal

@@ -1,20 +1,27 @@
 {
   "list": {
     "count": 39,
-    "from": "2026-12-23T21:19:49.827681Z",
-    "path": "data/new-packages-2026-12-23T22-21-35-614658Z.csv",
-    "to": "2026-12-23T22:21:35.614658Z"
+    "from": "2026-12-23T22:21:35.614658Z",
+    "path": "data/new-packages-2026-12-23T23-19-01-925253Z.csv",
+    "to": "2026-12-23T23:19:01.925253Z"
   },
   "pending": [
     {
-      "attempts": 2,
-      "created_at": "2026-12-23T21:06:59Z",
-      "package": "tricentis-automation-pack-oracle-fusion",
-      "since": "2026-12-23T20:19:21.358683Z",
+      "attempts": 1,
+      "created_at": "2026-12-23T23:01:27Z",
+      "package": "custodes",
+      "since": "2026-12-23T22:21:35.614658Z",
+      "version": null
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-23T22:35:16Z",
+      "package": "litellm-runtime",
+      "since": "2026-12-23T22:21:35.614658Z",
       "version": null
     }
   ],
-  "serial": 45619768,
+  "serial": 45623540,
   "source_truncated": false,
-  "window": "2026-12-23T22:21:35.614658Z"
+  "window": "2026-12-23T23:19:01.925253Z"
 }
