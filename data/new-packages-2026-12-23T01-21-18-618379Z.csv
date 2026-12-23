@@ -1,0 +1,45 @@
+created_at,package,version,author,license,size,summary
+2026-12-23T00:21:53Z,pycimba,0.12.0,Francisco Barragán Castro <franbarragan87@gmail.com>,PolyForm-Noncommercial-1.0.0 AND Apache-2.0 AND MIT AND BSD-3-Clause,19808808,Independent Python interface to the Cimba discrete-event simulation engine
+2026-12-23T00:26:00Z,sparko,0.1.0b1,Vamshi Krishna Madhavan,Apache-2.0,179085,Scoped observations and typed evidence records for Spark applications
+2026-12-23T00:26:54Z,trendline-core,0.1.0,,AGPL-3.0-only,543660,"Trend weight, TDEE and weekly targets, worked out in C"
+2026-12-23T00:28:59Z,hlm-ng,0.1.0.dev10,Ruben Molina,GPL-3.0-only,109706,"Hillslope–link simulation, channel routing and a BMI adapter for NextGen"
+2026-12-23T00:29:25Z,hlm-models,0.1.0.dev10,Ruben Molina,GPL-3.0-only,35809,Hillslope water balances for Models 252 and 400 in hlm-ng
+2026-12-23T00:30:35Z,skillden,0.5.2,Ary,MIT,54858,"Package manager for agent skills — discover, vet, and install skills into any coding agent"
+2026-12-23T00:30:57Z,timeclock,0.1.0,dbruce-ae05,,1613,
+2026-12-23T00:33:34Z,pylinkdatagen,0.4.0,Stuart Lee,GPL-2.0-or-later,336298,Prepare family SNP genotypes for linkage analysis: a Python port of LINKDATAGEN.
+2026-12-23T00:41:21Z,smitebrain-api,0.1.0,,MIT OR Apache-2.0,213003,Unofficial typed Python client for the SmiteBrain API (SMITE 2 catalogue and ranked Conquest stats)
+2026-12-23T00:43:20Z,emg-export,2.2.0,José Pedro Cândido Lopes Peres <peteryouseph@gmail.com>,MIT,105922,"Agent-ready biomedical EMG (.edf) signal quality verification, DSP preprocessing, and CSV/Excel/Parquet export toolkit with MCP server and FastAPI gateway."
+2026-12-23T00:49:09Z,django-pg-worker,0.3.0,Loïc Bazin,BSD-3-Clause,35860,A PostgreSQL backend and worker for django.tasks.
+2026-12-23T00:49:37Z,fei2-agent-core,0.1.0,,Apache-2.0,71319,"Shared agent-harness contracts: roles, work claims, grants, memory, evidence, cost and executor adapters"
+2026-12-23T00:50:05Z,pygpkg,0.15.0,The GeoRust developers,MIT OR Apache-2.0,35023282,"Read, write, validate and repair OGC GeoPackage files, through the Rust geopackage crate"
+2026-12-23T00:50:59Z,html22text,1.0.3,Adam Twardoch <adam+github@twardoch.com>,MIT,26066,Convert HTML into Markdown or plain text in a smart way
+2026-12-23T00:51:18Z,usagegate,0.1.0,,Apache-2.0,282405,"UsageGate Python SDK: proxyless budget admission, guarded provider calls and durable cost accounting."
+2026-12-23T00:51:19Z,usagegate-core,0.1.0,,Apache-2.0,1002637,"UsageGate financial domain: exact nano-USD money, versioned pricing, usage normalization and cost bounds."
+2026-12-23T00:51:21Z,usagegate-server,0.1.0,,Apache-2.0,604800,"UsageGate server: PostgreSQL transactional budget admission, tenant isolation and the admission API."
+2026-12-23T00:52:05Z,legion-mail-feishu,0.1.0,kaluluosi,MIT,49451,Feishu (Lark) self-built app as a mail channel for legion — an MCP server
+2026-12-23T00:54:17Z,rootbit-solana,3.7.1,,MIT,184033,Experimental binary language compiler for Solana
+2026-12-23T00:54:54Z,ape-blockmachine,0.1.0,BlockMachine,Apache-2.0,29179,ape-blockmachine: blockmachine RPC provider plugin for Ape
+2026-12-23T00:55:34Z,bookpipe,0.2.0,,,357181,"Config-driven book pipeline: covers, PDF, EPUB, wraparounds, store listings and Draft2Digital/KDP form fill. Shared printconfig format with @pandaqi/pq-webprint."
+2026-12-23T01:01:39Z,clearlinepress-us-formulas,0.1.0,Clearline Press <support@clearlinepress.com>,MIT,12129,"Open-source US reference arithmetic formulas (2026 IRS split mileage, Form 1099-K Box 1a COGS, 2027 53-Friday biweekly paychecks, 0% APR cliff, lease net-effective rent, Q1 merit gap, and wedding ven…"
+2026-12-23T01:01:40Z,caladan,0.1.0,Ali Muhsin Alfridawi,MIT,873948,Periodic optical structures for coupled-wave modeling of PCSELs
+2026-12-23T01:02:01Z,solarian-hand-signs,0.1.0,Raul Garreta <raul@solarian.dev>,Apache-2.0,12822970,Hand-sign commands for Solarian robots: recognize signs from a camera and map each one to a skill of the robot.
+2026-12-23T01:04:44Z,zid-devkit-app,0.5.0,,MIT,100582,"Add a Zid (zid.sa) App Market integration to an existing FastAPI, Flask, Django or WSGI app: OAuth install, encrypted tokens, rate-limited API client, authenticated idempotent webhooks, embedded page…"
+2026-12-23T01:04:44Z,zid-devkit-sdk,0.1.0,,MIT,315577,Unofficial Python SDK for the Zid (zid.sa) Merchant and Storefront APIs — Unofficial — generated from docs.zid.sa by Zid DevKit; not affiliated with or endorsed by Zid.
+2026-12-23T01:05:53Z,simpletour,0.1.0,simpletour Developers,LicenseRef-simpletour,44305167,"Simple tour-based travel demand model: highly performant, easy to estimate and calibrate, for small-to-medium cities"
+2026-12-23T01:06:52Z,yemilue,0.1.0,Cognitus Lab <support.team@grrn.io>,MIT,1018387,Ultra-lightweight portable workstation task-capturing engine and real-time ML dataset pipeline
+2026-12-23T01:07:24Z,opennest-mcp,0.1.1,Petras Vestartas,MIT,100392,"MCP server for OpenNest: nest parts on sheets from Claude and other MCP clients. DXF, SVG, three solvers, checked layouts."
+2026-12-23T01:08:41Z,sunshine-continuity-toolkit,0.1.0b1,,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",28034,Offline technical continuity verification
+2026-12-23T01:10:16Z,src2spec,0.2.0,Gordon Messmer <gmessmer@redhat.com>,0BSD,235641,Generate idiomatic Fedora RPM specs for software outside language registries
+2026-12-23T01:11:16Z,ultrafine-migrate,0.4.0,Mika Curylo,MIT,5497827,Converts ultrafine-vec 0.2.x and 0.3.x stores to the 0.4.0 on-disk format
+2026-12-23T01:12:17Z,perturbstats,0.1.0,Po-Kuan Lee,MIT,126445,Tells a model builder whether model A really beats model B on cell-eval scores.
+2026-12-23T01:12:23Z,yuppie-alibabacloud-fc3,0.1.0,yuppie <yidaowanli@gmail.com>,MIT,10660,Alibaba Cloud FC 3.0 (Function Compute) OpenAPI client library
+2026-12-23T01:12:26Z,yuppie-mcp-alibabacloud-fc3,0.1.0,yuppie <yidaowanli@gmail.com>,MIT,13899,MCP Server for Alibaba Cloud FC 3.0 (Function Compute async tasks & invocation)
+2026-12-23T01:14:13Z,licanius.columns,0.14.0,,MIT,8408047,Native validation of Python columns for Licanius
+2026-12-23T01:14:17Z,floati,0.2.4,,Apache-2.0,9046190,Local handoffs with receipts for coding agents
+2026-12-23T01:15:07Z,pricehawk,0.1.0,Chetan,Apache-2.0,44980,Show every discount without fear: a tamper-evident price log that works out India's 30-day prior price and flags inflated strike-through prices. Runs on your machine.
+2026-12-23T01:17:06Z,wonka-factory,0.1.0,mquerol,Apache-2.0,2714966,"Turn labelled GitHub issues into reviewed, tested pull requests with LLM agents"
+2026-12-23T01:18:21Z,synapse-tensor-lang,0.1.0,,Apache-2.0,42188,Python reference interpreter skeleton for SynapseLang
+2026-12-23T01:19:40Z,limblox,0.2.0,,MIT,74297,Official Python SDK for the Limblox Developer API.
+2026-12-23T01:20:26Z,telecode-evals,0.1.2,Vyacheslav Proshchenko,MIT,198398,"Open-source LLM evaluation engine: datasets, scorers, regression gates and HTML reports"
+2026-12-23T01:20:35Z,krita-relay,0.1.0,KritaRelay contributors,MIT,334511,Let AI agents inspect and edit Krita 5 documents on macOS with the krita-relay CLI
+2026-12-23T01:21:02Z,django-unchained-kit,3.0.0,,BSD-3-Clause,301363,"Components for Django on Citry that refresh themselves with htmx, and a safe way to render templates users write."
