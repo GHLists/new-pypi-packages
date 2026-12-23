@@ -1,0 +1,63 @@
+created_at,package,version,author,license,size,summary
+2026-12-23T08:22:30Z,odoo-addon-l10n-cl-dte-caf,18.0.1.0.0.2,Odoo Community Association (OCA),AGPL-3,29314,Register Chilean CAF authorizations and protect their evidence
+2026-12-23T08:22:50Z,orbit-api,0.1.0,KE Forge,MIT,9345,Official Python client for the Orbit API
+2026-12-23T08:24:14Z,perfgym-py,0.1.0,Parth,MIT,20925,PerfGym Python lint pack: shared Ruff base config and stdlib AST guard helpers.
+2026-12-23T08:24:55Z,openspans,1.1.0,,Apache-2.0,21105480,"Router for AI agent traces: redact once, send each tool what it may see"
+2026-12-23T08:26:12Z,modelcompass,0.1.1,onwardever,Apache-2.0,61851,Python client and runtime config provider for ModelCompass model profile management
+2026-12-23T08:27:58Z,delta-exchange-client,0.1.0,Gopal Parashar,,138935,Async and synchronous REST plus WebSocket client for Delta Exchange v2
+2026-12-23T08:28:06Z,caliphflow,0.2.0,Mohammed Kalif T,MIT,86831,"Composable PyTorch transformers for language, vision, and sequence modeling"
+2026-12-23T08:31:28Z,channel-adapter,0.1.0b1,"""wesley.wang"" <whatisjava@hotmail.com>",MIT,936627,A reusable channel gateway SDK for connecting messaging platforms to agents.
+2026-12-23T08:32:15Z,djonglang,0.2.0,sahabatservice <sahabatservice@gmail.com>,MIT,50288,"DjongLang (.djong) — Zero-dependency programming language with Rust-inspired immutability, Result/Option safety, interpreter, REPL, and multi-target transpiler (JS, Python, C)."
+2026-12-23T08:36:36Z,evm-nimiq-bridge-tool,0.0.1,,,2685,Placeholder for the EVM-Nimiq bridge tool. Not for use yet.
+2026-12-23T08:37:18Z,measuring_forgetting,0.1.0,,,10064,Clopper–Pearson confidence bounds and certified factual recall loss
+2026-12-23T08:40:33Z,arkos-sdk,0.1.2,lookfukc,Apache-2.0,23231,Zero-dependency Python SDK for arkos object storage
+2026-12-23T08:41:55Z,spigolature,0.1.0,Carlo Bertini,MIT,185920,"Work dashboards for Obsidian, from the traces that the work already leaves."
+2026-12-23T08:42:20Z,atmoz,0.1.1,Maurice Roots <mrmoroots@gmail.com>,GPL-3.0-only,1333545,Atmospheric science toolkit focused on ground-based datasets
+2026-12-23T08:42:29Z,quant-metrics-lite,0.1.0,,MIT,7978,"Zero-dependency TradingView Strategy Tester CSV parser, Deflated Sharpe Ratio (DSR), Half-Kelly & losing-streak odds in pure Python stdlib"
+2026-12-23T08:42:42Z,impactgraph-lvi,0.3.0,Yusuf Kepir <yusufkepir@hotmail.com>,MIT,53982,"Reproducible low-velocity impact (LVI) signal filtering, FFT spectral diagnostics, Newtonian integration, CLI batch processing, and publication-grade plotting for ASTM D7136 / ISO 6603-2 experiments."
+2026-12-23T08:43:11Z,tensilelab,0.1.0,Yusuf Kepir <yusufkepir@hotmail.com>,MIT,23463,"Open-source Python library and CLI for ASTM D3039 / ASTM E8 / ISO 527 tensile stress-strain analysis (Young's modulus, 0.2% offset yield strength, UTS, toughness, and Mean +/- SD plots)."
+2026-12-23T08:43:39Z,bibdoctor,0.1.0,Yusuf Kepir <yusufkepir@hotmail.com>,MIT,19292,"Zero-dependency Python CLI to audit, deduplicate, normalize, and verify BibTeX (.bib) references against the CrossRef DOI API."
+2026-12-23T08:45:27Z,emqx-mcp-server,0.2.0,EMQ Technologies,Apache-2.0,153557,"Diagnose MQTT delivery problems, inspect clients and check EMQX broker health over MCP."
+2026-12-23T08:46:31Z,langchain-chunkr-rs,0.1.0,Dipankar <dipankarmedhi11@gmail.com>,MIT,13860,LangChain TextSplitter backed by chunkr's Rust chunkers
+2026-12-23T08:46:50Z,osa-native-speech,0.1.0,,Apache-2.0,31989,The operating system's own speech engines (macOS say and SFSpeechRecognizer) as an OpenSpeechAPI engine extension
+2026-12-23T08:47:37Z,ChemInDB-Stock,1.0.0,Philippe Gantzer,LGPL-3.0-or-later,37003,Local chemical stock management system based on ChemInDB
+2026-12-23T08:48:07Z,llama-index-node-parser-chunkr-rs,0.1.0,Dipankar <dipankarmedhi11@gmail.com>,MIT,13770,LlamaIndex node parser backed by chunkr's Rust chunkers
+2026-12-23T08:49:26Z,tandemviz-cli,3.12.0.3,"TandemAI US, LLC",Apache-2.0,410581,"Universal LLM skills for the tandemviz API — works with PydanticAI, OpenAI, Anthropic, Claude Code, OpenCode, GitHub Copilot CLI."
+2026-12-23T08:49:40Z,web3coverage,0.1.0,web3coverage,MIT,26161,"Crypto prices, market overview, news, token unlocks and airdrops from web3coverage.com"
+2026-12-23T08:49:57Z,azure-mgmt-migrateassessmentprojects,0.0.0b1,Microsoft Corporation <azuresdkengsysadmins@microsoft.com>,MIT,3418,This package will be released in the near future. Stay tuned!
+2026-12-23T08:51:10Z,azure-mgmt-migratewaves,0.0.0b1,Microsoft Corporation <azuresdkengsysadmins@microsoft.com>,MIT,3214,This package will be released in the near future. Stay tuned!
+2026-12-23T08:52:25Z,azure-mgmt-migratebusinesscases,0.0.0b1,Microsoft Corporation <azuresdkengsysadmins@microsoft.com>,MIT,3344,This package will be released in the near future. Stay tuned!
+2026-12-23T08:52:28Z,azure-mgmt-migrateavsassessments,0.0.0b1,Microsoft Corporation <azuresdkengsysadmins@microsoft.com>,MIT,3348,This package will be released in the near future. Stay tuned!
+2026-12-23T08:52:29Z,azure-mgmt-migrateaksassessments,0.0.0b1,Microsoft Corporation <azuresdkengsysadmins@microsoft.com>,MIT,3351,This package will be released in the near future. Stay tuned!
+2026-12-23T08:52:47Z,nytro,3.0.0,Nytro Contributors,Apache-2.0 OR MIT,8784647,"Formally verified, proof-carrying, bounds-elided native Python kernels with zero-rustc C11/LLVM & Apple Metal backends, CPython abi3, foundational witness-binding TCB, and No-GIL Active Borrow Regist…"
+2026-12-23T08:56:21Z,manara,7.1.3,mindaas <mindaas@hotmail.com>,MIT,51527,"Load and validate application settings from dotenv, INI and JSON files before startup"
+2026-12-23T08:57:17Z,sakurapath,0.1.0,Eric Lee,GPL-3.0-or-later,120187,A single stop for single-cell spatial multiomics analysis.
+2026-12-23T08:57:35Z,pqx-ext,0.3.0,Rob Tand,MIT,73174874,"Clean-room PQX v1.0 kernels for CUDA and ROCm: UTQ1 cubic trellis serving and encoding, native FP8 E4M3, and ring embedding sidecars"
+2026-12-23T08:59:18Z,kenlm-ng,0.3.0.post1,Hocine Benkelaya,LGPL-2.1-or-later,46784869,"KenLM Python bindings with prebuilt wheels for Linux, macOS, and Windows (Python 3.10 to 3.15)"
+2026-12-23T09:04:32Z,mcp-k8s-safe-triage,0.1.0,Remus Kalathil,Apache-2.0,28099,Read-only Kubernetes and EKS diagnostic MCP server that redacts secrets before output reaches an LLM.
+2026-12-23T09:06:52Z,hmz-cli,0.5.0b1,Zijian Zhang,Apache-2.0,359889,Command-line interface and plugin dispatcher for Humanize.
+2026-12-23T09:07:43Z,vllm-pqx,0.1.0,Rob Tand,MIT,348470,Out-of-tree vLLM plugin for PQX v1.0 trellis and mixed-precision quantization
+2026-12-23T09:07:58Z,hmz-coganchor,0.5.0b1,Zijian Zhang,Apache-2.0,77641763,Coganchor process-fencing controller and harness profile layer for Humanize.
+2026-12-23T09:08:24Z,kleene,0.1.0,,MIT,35137,Three-valued runtime verifier (PASS / FAIL / UNKNOWN) for AI agent tool calls and context consistency
+2026-12-23T09:08:59Z,hmz-connector-p2p,0.5.0b1,Zijian Zhang,Apache-2.0,76207,Standalone WebRTC + TLS 1.3 PSK P2P transport connector for Humanize.
+2026-12-23T09:09:12Z,memdock,0.3.1,Blaze1991124,Apache-2.0,387627,Local-first Markdown memory and context overlay for AI agents over MCP
+2026-12-23T09:09:16Z,cf-webui-pipeline-manager,0.1.0,CogniFlow Maintainers,GPL-3.0-only,12002,Manage portable pipelines and submit approved runs in CogniFlow Desktop.
+2026-12-23T09:09:28Z,kdx-core,0.20.0,Korodexios,MIT,3410452,"Industrial-grade, headless microkernel chassis that seeds every kdx project."
+2026-12-23T09:09:51Z,hmz-connector-stdio,0.5.0b1,Zijian Zhang,Apache-2.0,15783,Standalone stdio transport connector for Humanize.
+2026-12-23T09:10:46Z,hmz-connector-tcp,0.5.0b1,Zijian Zhang,Apache-2.0,21028,Standalone TLS 1.3 PSK TCP transport connector for Humanize.
+2026-12-23T09:11:35Z,aithep,0.0.1,AI THEP,,2677,AI THEP Python SDK: connect your own website or app to the AI THEP brain.
+2026-12-23T09:11:36Z,hmz-core,0.5.0b1,Zijian Zhang,Apache-2.0,1029561,"Core protocol, models, settings, flows, and reachability for Humanize."
+2026-12-23T09:11:56Z,neulume-ocr-mcp,0.1.0,,,43385,"NeuLume OCR stdio tools for images, video, subtitles, URLs, search and Excel"
+2026-12-23T09:12:02Z,vow-core,0.1.0,NotFully,Apache-2.0,601095,"Formally proved cores for refunds, orders, jobs, approvals and more, and a journal in SQLite or Postgres that keeps their decisions through crashes"
+2026-12-23T09:12:48Z,hmz-daemon,0.5.0b1,Zijian Zhang,Apache-2.0,2808719,"Local Unix-socket control plane daemon, flow runtime, and built-in drivers for Humanize."
+2026-12-23T09:13:21Z,roborundiff,0.2.0,,Apache-2.0,193225,Offline robot agent regression testing. Compare LeRobot and other evaluation logs by episode and catch false success claims in CI.
+2026-12-23T09:14:05Z,hmz-sdk,0.5.0b1,Zijian Zhang,Apache-2.0,250010,Thin Python RPC client SDK for Humanize.
+2026-12-23T09:14:59Z,hmz-tui,0.5.0b1,Zijian Zhang,Apache-2.0,1209258,Terminal user interface for Humanize.
+2026-12-23T09:15:37Z,crimson-deploy,0.3.0,,Apache-2.0,304864,Python client and command line for the Crimson Robot API (HTTP + WebSocket).
+2026-12-23T09:15:55Z,hmz-web,0.5.0b1,Zijian Zhang,Apache-2.0,3550591,Local HTTP and WebSocket bridge serving the Humanize web interface.
+2026-12-23T09:15:59Z,adversashield-cli,0.1.0,,MIT,11891,Command line and Python helpers to connect AI agents to AdversaShield Agents
+2026-12-23T09:17:30Z,dock-sdk,3.2.0,Dock Engineering,MIT,76102,Official Python SDK for the Dock public API v1
+2026-12-23T09:17:40Z,jiefeng-amazon-mcp,1.0.0,JieFengXP <hnnu09@gmail.com>,MIT,24297,"Official Python CLI & stdio-to-HTTP bridge for JieFeng Amazon MCP (借风析品) — 68 Amazon seller analytics, keyword research, 24H PPC dayparting & 2026 FBA profit tools across 14 marketplaces. Free upon l…"
+2026-12-23T09:17:41Z,toml-lex,0.1.0,Johannes <johannes.programming@gmail.com>,MIT,8780,...
+2026-12-23T09:19:31Z,oxiport-chardet,0.1.0,,0BSD,14169733,Rust-powered drop-in replacement for chardet
+2026-12-23T09:20:17Z,machhub-sdk,2.0.0b0,Intellogic Technology Sdn Bhd,MPL-2.0,104760,Python SDK for the MACHHUB platform
