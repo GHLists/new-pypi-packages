@@ -1,0 +1,38 @@
+created_at,package,version,author,license,size,summary
+2026-12-23T07:22:08Z,pyexi,0.3.0,Arc Riley,PSF-2.0,192194,XML and EXI access
+2026-12-23T07:22:18Z,schemaviz,0.1.0,SchemaViz contributors,Apache-2.0,911872,"Generate realistic, relationally consistent test data from your database schema."
+2026-12-23T07:23:37Z,archaeology,0.0.1,Falcon Informatics <info@falconinformatics.com>,GPL-3.0-or-later,28098,Archaeology data and research tools for Python.
+2026-12-23T07:26:58Z,swi-iceberg,1.4.0,Sven Pauline,CC-BY-4.0 AND Apache-2.0,907510,"swi_iceberg: a median-centered, MADN-scaled six-band robust distribution glyph for comparing distributions across categories."
+2026-12-23T07:29:18Z,slideawake,1.0.0,h4rithd,MIT,9935,"Keep your screen awake like a slideshow does. One Python file, no dependencies, no fake input."
+2026-12-23T07:32:24Z,context-clash,0.5.0,Aditi Patodiya,MIT,239055,"Find contradictions between AGENTS.md, CLAUDE.md, Cursor rules and other AI coding guides, offline"
+2026-12-23T07:37:34Z,bumpscope,0.3.0,Soulrom,MIT,64694,"See which dependency updates actually affect your Python code, before you upgrade."
+2026-12-23T07:38:26Z,vigilnz,0.1.0,Vigilnz <support@vigilnz.com>,Proprietary,68465,"Vigilnz SDK: security inspection for agents, tools and model calls that run inside your own process."
+2026-12-23T07:38:57Z,anyalgebra,0.1.12,David Chester,AGPL-3.0-only,1989013,"Exact arithmetic for arbitrary algebraic structures: octonions, Lie algebras, representations and branching rules."
+2026-12-23T07:39:03Z,folder2m3u,0.1.0,Vicente Mataix Ferrándiz,"MIT License Copyright (c) 2026 Vicente Mataix Ferrándiz Permission is hereby granted, free of charg…",36364,Recursively scan folders and generate M3U/M3U8 playlists from audio files. CLI + PySide6 GUI.
+2026-12-23T07:41:06Z,neotimo-xpz12013-directory,1.4.0,Avenir Numérique (Neotimo),MIT,358415,Client Python du Directory Service de la norme AFNOR XP Z12-013
+2026-12-23T07:41:07Z,neotimo-xpz12013-flow,1.4.0,Avenir Numérique (Neotimo),MIT,180934,Client Python du Flow Service de la norme AFNOR XP Z12-013
+2026-12-23T07:41:10Z,jokerlei-agent-check,0.4.0,JokerLEI (SunsetSu),MIT,65954,"Zero-dependency golden-set acceptance testing for LLM/Agent outputs. Five minutes to your first CI gate: HTTP runner, LLM-as-judge, cost tracking, baseline regression checks."
+2026-12-23T07:43:58Z,pqx-metal,0.1.0,PrismaQuant Contributors,MIT,974557,Native Apple Silicon Metal and MLX backend for PQX v1.0 UTQ1 cubic trellis quantization
+2026-12-23T07:44:25Z,kicadspice,0.1.0,xdylanm,MIT,1409968,"Run ngspice studies on KiCad schematics from the command line, a local web UI, the KiCad toolbar or an AI agent"
+2026-12-23T07:45:51Z,earthlapse,0.1.0,Pranav Garg,MIT,97878,"Watch any place on Earth change since 2017: cloud-free yearly timelapses from free Sentinel-2 satellite images, no API key."
+2026-12-23T07:47:09Z,oxmodel,0.1.0,,MIT,18050862,"Generate Pydantic v2 models from OpenAPI documents, fast (Rust)"
+2026-12-23T07:49:48Z,rowrule,0.1.0,,MIT,145780,"Write a rule for one record in plain Python. Run it on every row, ask why, and try what-if."
+2026-12-23T07:50:44Z,wecom-py,0.1.0,iDigimon,MIT,1080984,Typed synchronous and asynchronous clients for the WeCom server APIs
+2026-12-23T07:58:28Z,types-ruamel.yaml,0.19.0.20261223,,Apache-2.0,67937,Typing stubs for ruamel.yaml
+2026-12-23T07:58:49Z,ChemInDB,1.0.0,Philippe Gantzer,LGPL-3.0-or-later,74658,Chemical database for molecules and reactions
+2026-12-23T07:59:47Z,baiducloud-python-sdk-waf,0.0.1,Baidu Cloud SDK,Apache License 2.0,18921,Baidu Cloud wafApi SDK Library for Python
+2026-12-23T08:00:34Z,kagglediff,0.1.0,Yasin Kala,MIT,387108,MCP server that turns Kaggle notebook versions into comparable experiment runs
+2026-12-23T08:00:36Z,capsurf,1.0.0,Joseph Yaker,MIT,53142,Surface participation of superconducting circuits from two capacitance calculations
+2026-12-23T08:00:58Z,PySide6-Fluent-Widgets-Liber,1.11.3.post1,liber,GPLv3,5977545,A fluent design widgets library based on PySide6 (liber fork)
+2026-12-23T08:02:17Z,safe-agent-once,0.1.1,Nao,MIT,15408,"Stop your AI agent from sending the same email twice: a one-file, stdlib-only @once idempotency guard for tool calls."
+2026-12-23T08:03:06Z,inspect-agentleak,0.1.0,,MIT,11793,AgentLeak privacy scorer for Inspect AI
+2026-12-23T08:03:19Z,footswitch,0.0.0,,MIT,18116,Read PCsensor USB FootSwitch pedal events and key assignments with HIDAPI.
+2026-12-23T08:04:38Z,tracerecheck,0.1.0,Jianhe Li,MIT,81185,Recheck what an agent run claims against evidence the agent did not write.
+2026-12-23T08:06:13Z,cali-fuzz,0.2.0,Lajat Manekar,MIT,195688,Coverage-guided differential migration & quantization fuzzer for tool-calling AI agents.
+2026-12-23T08:09:49Z,zobo,3.0.0.dev0,Kazoo team <python-zk@googlegroups.com>,Apache-2.0,505799,Higher-level ZooKeeper client for Python (drop-in preview distribution of kazoo)
+2026-12-23T08:10:27Z,xiangqi-pyqt,1.1.0,yanyuandaxia,GPL-3.0-only AND LicenseRef-Pikafish-NNUE,373781289,中国象棋桌面客户端，支持 UCI 引擎、走法提示和棋谱分析
+2026-12-23T08:11:36Z,hello-pkg-111210511,0.1.0,,,3718,My first Python package
+2026-12-23T08:14:39Z,ayudaspilot-mcp,1.0.0,AyudasPilot <hola@ayudaspilot.com>,MIT,14732,"Servidor MCP oficial de AyudasPilot: subvenciones y ayudas públicas de España (BDNS y 17 comunidades autónomas) para Claude, ChatGPT, Cursor y cualquier asistente compatible con MCP."
+2026-12-23T08:19:16Z,pentkit,0.21.0,Ali,MIT,187305,"A modular, extensible penetration-testing toolkit (orchestration + intelligence + reporting)."
+2026-12-23T08:20:11Z,geosync,0.1.0,Umberto Francesco Carolini,Apache-2.0,53988,"Keep Geofabrik OpenStreetMap extracts up to date with diffs, and serve one through a local Overpass API"
+2026-12-23T08:20:42Z,djongpy,0.1.0,sahabatservice <sahabatservice@gmail.com>,MIT,107282,"Zero-dependency, batteries-included full-stack reactive Python framework with built-in RPC, SQLite, Auth, Queue, AI, MCP, and ASGI portability."
