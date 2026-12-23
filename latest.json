@@ -1,34 +1,48 @@
 {
   "list": {
-    "count": 62,
-    "from": "2026-12-22T22:22:34.323459Z",
-    "path": "data/new-packages-2026-12-22T23-21-09-511331Z.csv",
-    "to": "2026-12-22T23:21:09.511331Z"
+    "count": 43,
+    "from": "2026-12-22T23:21:09.511331Z",
+    "path": "data/new-packages-2026-12-23T00-20-48-344465Z.csv",
+    "to": "2026-12-23T00:20:48.344465Z"
   },
   "pending": [
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-22T23:20:41Z",
       "package": "capo-iam-policy-builder",
       "since": "2026-12-22T22:22:34.323459Z",
       "version": null
     },
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-22T22:19:31Z",
       "package": "foungine-codegen",
       "since": "2026-12-22T21:19:05.145602Z",
       "version": null
     },
     {
-      "attempts": 4,
-      "created_at": "2026-12-22T20:16:43Z",
-      "package": "oasys2.0-compton",
-      "since": "2026-12-22T19:19:49.689125Z",
+      "attempts": 1,
+      "created_at": "2026-12-23T00:03:55Z",
+      "package": "projeto-teste",
+      "since": "2026-12-22T23:21:09.511331Z",
+      "version": "0.0.1"
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-23T00:10:58Z",
+      "package": "qdte-lite",
+      "since": "2026-12-22T23:21:09.511331Z",
+      "version": null
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-23T00:10:31Z",
+      "package": "qualcomm-cdi-generator",
+      "since": "2026-12-22T23:21:09.511331Z",
       "version": null
     }
   ],
-  "serial": 45559890,
+  "serial": 45562302,
   "source_truncated": false,
-  "window": "2026-12-22T23:21:09.511331Z"
+  "window": "2026-12-23T00:20:48.344465Z"
 }

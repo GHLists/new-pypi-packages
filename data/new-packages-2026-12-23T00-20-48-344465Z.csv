@@ -1,0 +1,44 @@
+created_at,package,version,author,license,size,summary
+2026-12-22T23:21:14Z,testregent,0.0.2,Rakesh Chaudhary <hello@airunsondata.com>,Apache-2.0,17821,The testing suite that proves its own tests.
+2026-12-22T23:22:51Z,desktop-io,0.1.0,craftware,MIT,535887,"Read and drive the desktop from Python, on macOS and Windows"
+2026-12-22T23:24:18Z,spacegraph-cli,0.3.1,Steven Tomer,MIT,63846,"A disk-usage treemap for the terminal, in the spirit of SpaceMonger"
+2026-12-22T23:24:37Z,doxtr-epub-layout-saffron,0.1.0,Jens Frey <jens.frey@coffeecrew.org>,MIT,20462,Saffron editorial cookbook zero-JS EPUB3 layout theme for Sphinx and Doxtr
+2026-12-22T23:24:38Z,doxtr-html-layout-saffron,0.1.0,Jens Frey <jens.frey@coffeecrew.org>,MIT,78671,Saffron editorial food-blog HTML5 layout with instant recipe finder and any-field live quantity recalculator
+2026-12-22T23:24:39Z,doxtr-pdf-layout-saffron,0.1.0,Jens Frey <jens.frey@coffeecrew.org>,MIT,30350,Saffron editorial cookbook Sphinx LuaLaTeX PDF layout engine built on doxtr-pdf-layout-core
+2026-12-22T23:27:17Z,copulachange,0.1.0,Božidar V. Popović,MIT,41348,Functional-directed change-point detection for bivariate copula time series
+2026-12-22T23:27:45Z,seuratplot,0.1.0,Taeyun Kim <taeyun.kim03@outlook.com>,GPL-3.0-or-later,12957651,"Seurat's plots for AnnData, drawn in Python to match R side by side"
+2026-12-22T23:27:58Z,doxtr-theme-saffron,0.1.0,Jens Frey <jens.frey@coffeecrew.org>,MIT,5338612,"Saffron editorial culinary and recipe brand theme for Doxtr across HTML5, EPUB3, LuaLaTeX PDF, Confluence, Hugo, and plain text."
+2026-12-22T23:28:49Z,optiland-drjit,0.1.0,Kramer Harrison <kdanielharrison@gmail.com>,MIT License,168922,Dr.Jit CPU/GPU backend plugin for Optiland non-sequential ray tracing
+2026-12-22T23:29:04Z,sig2,0.1.0,,"MIT License Copyright (c) 2026 sig2 authors Permission is hereby granted, free of charge, to any pe…",16210,"Email + password + server sub-text auth that returns timestamped, HMAC-signed sensor-coordinate packages"
+2026-12-22T23:30:04Z,datap-3.0.0,3.0.1,Marc Partensky,MIT,2969217,"datap : shell/HTTP/MCP/audio chiffres par le son (binaire Rust) + couche donnees JupyterLab et provider LLM (librairie Python), dans un seul pip install."
+2026-12-22T23:31:59Z,hospitools,0.0.1,Jack Wright,MIT,9653,Analysis and simulation tools for hospital operations. Early development.
+2026-12-22T23:33:21Z,panexam,1.0.5,Jack Huey <jhhuey@icloud.com>,,32840,A test runner for everything.
+2026-12-22T23:41:31Z,ctk-boost,0.1.0,MateusGPe <26400067+MateusGPe@users.noreply.github.com>,MIT,7366242,High-performance C++20 SDF 9-slice rendering backend that monkey-patches CustomTkinter
+2026-12-22T23:42:34Z,yuba,0.1.0,alsimfer,MIT,477933,OpenTofu/Terraform static HCL evaluator and interactive infrastructure diagram visualizer
+2026-12-22T23:42:48Z,hyzmat-core,1.0.0,Hyzmat,MIT,14901,The HTTP core shared by the Hyzmat SDKs for Python. Installed with them; not used on its own.
+2026-12-22T23:42:50Z,hyzmat-sms,1.0.0,Hyzmat,MIT,19707,"Official Python SDK for the Hyzmat SMS gateway: send and receive SMS, with webhooks."
+2026-12-22T23:42:53Z,hyzmat-map,1.0.0,Hyzmat,MIT,40636,"Official Python SDK for Hyzmat Maps: geocoding, routing, live tracking and geofences."
+2026-12-22T23:42:55Z,hyzmat-ota,1.0.0,Hyzmat,MIT,22891,Official Python SDK for Hyzmat OTA: publish Expo over-the-air updates and send push notifications.
+2026-12-22T23:43:51Z,pyqsw,0.0.1,ZhangXin8069 <zhangxin8069@qq.com>,MIT,6099,Placeholder distribution for the PyQSW lattice-QCD port to switp (Sunway).
+2026-12-22T23:46:26Z,robotframework-robotlens,1.0.0rc6.post3,,MIT,5368355,Find shared failures and slow keywords in Robot Framework output.xml
+2026-12-22T23:50:05Z,datap-3.0.1,3.0.1,Marc Partensky,MIT,2969214,"datap : shell/HTTP/MCP/audio chiffres par le son (binaire Rust) + couche donnees JupyterLab et provider LLM (librairie Python), dans un seul pip install."
+2026-12-22T23:51:11Z,unrouting,0.1.0,Oumar Barry,MIT,29258,"Nuxt/Nitro-style file-based routing for FastAPI, Flask, Django and Litestar"
+2026-12-22T23:51:37Z,discovering-machine,0.0.1,"Machina Ratiocinatrix <machina.ratio@gmail.com>, Alexander Fedotov <alex.fedotov@aol.com>",,49887,A machine that discovers.
+2026-12-22T23:52:02Z,ankusdrive-analysis,0.1.0,George Chen,Apache-2.0,795793,"CAD-neutral engineering analysis for AnkusDrive: checks on STEP plus a sidecar file, no FreeCAD needed for the pure-Python tools."
+2026-12-23T00:00:58Z,pactox,0.3.0,José Ramón Simó <jrsimog@users.noreply.github.com>,MIT OR Apache-2.0,23767,"All-in-one Rust auditor for MCP contracts, multi-LLM schema compatibility, token budgets, and surface security."
+2026-12-23T00:03:00Z,netherframe.providers.tf.gitlabhq.gitlab,19.7.0,,MIT,1377178,NF provider for gitlabhq/gitlab
+2026-12-23T00:03:08Z,netherframe.providers.tf.cloudflare.cloudflare,5.30.0,,MIT,4222738,NF provider for cloudflare/cloudflare
+2026-12-23T00:03:22Z,ardur,0.3.0,Gnani Rahul Nutakki <gnani.nutakki@gmail.com>,MIT,2045750,Runtime governance and signed evidence for AI agent tool calls
+2026-12-23T00:04:02Z,netherframe.providers.tf.hashicorp.external,2.4.2,,MIT,32779,NF provider for hashicorp/external
+2026-12-23T00:05:05Z,netherframe.providers.tf.integrations.github,6.13.0,,MIT,665961,NF provider for integrations/github
+2026-12-23T00:08:17Z,brushpass,1.4.2,rayanalpha <73559226+rayanalpha@users.noreply.github.com>,MIT,305161,Local credential broker for AI agents - ephemeral token minting and closed-loop rotation
+2026-12-23T00:10:19Z,skillchk,0.1.0,Open Data Benchmarks <maintainers@open-data-benchmarks.org>,MIT,25545,"Zero-dependency offline Agent Skill (SKILL.md & .zip) supply-chain security scanner: catches curl|sh, obfuscated payloads, secret exfiltration & zero-width prompt smuggling (CLI, SARIF & stdio MCP)."
+2026-12-23T00:11:37Z,fresheyes-cli,0.4.2,arynull <73559226+arynull@users.noreply.github.com>,MIT,108868,Security scanner that finds risky patterns in source code before they ship.
+2026-12-23T00:12:44Z,freiraum,0.0.1.dev0,Leif Markthaler,Apache-2.0,10980,freiraum - planned; this release only reserves the name.
+2026-12-23T00:13:22Z,celeroxide,0.1.0,,MIT,7064291,"A fast, drop-in Prometheus exporter for Celery"
+2026-12-23T00:13:40Z,krok-token,0.1.0,,MIT,894566,Single-threaded o200k_base tokenization for Python
+2026-12-23T00:13:51Z,notebook-autoclean,0.1.0,Yahia Thierno Maiga <yahiathiernom@gmail.com>,MIT,29585,Automatically clean Jupyter notebooks when they are saved.
+2026-12-23T00:14:02Z,spendfence,0.3.2,rayanalpha,"MIT License Copyright (c) 2026 rayanalpha Permission is hereby granted, free of charge, to any pers…",70677,Offline token-spend metering and dollar budget enforcement for coding-agent sessions.
+2026-12-23T00:14:34Z,fulminate,0.63.0a0,Pragadisan,MIT,898924,Local GST purchase register and GSTR-2B reconciliation
+2026-12-23T00:18:59Z,okad,0.12.1,Abmstpha <21007@esp.mr>,MIT,134959,"Story-driven architecture maps for any codebase — UX journeys, request paths, and data flows as readable trees and graphs."
+2026-12-23T00:19:23Z,genderrecognition,1.0.0,MoonSys LTD,MIT,47133,"Official Python client for the GenderRecognition.com API: gender, age, ethnicity and language from names; gender, age, emotion, deepfake, speaker and quality checks from voice; gender and age from ph…"
