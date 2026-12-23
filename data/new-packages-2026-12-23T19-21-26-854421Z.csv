@@ -1,0 +1,49 @@
+created_at,package,version,author,license,size,summary
+2026-12-23T18:22:14Z,gleanpix,0.1.0,Gleanpix contributors,MIT,5936838,"Build image datasets you can prove: per-file license tracking, human review, hard spending limits, and tamper-evident exports."
+2026-12-23T18:23:41Z,ClaudeEyes,1.2.0,Sys0xdbg,MIT,16062,"Persistent context eyes for Claude Code sessions - watches, records, and replays working state"
+2026-12-23T18:24:10Z,quansport,0.2.0,A. S. Amari Rabah,MIT,64109,"Quantum transport: transmission, currents and charge of nanostructures and molecules"
+2026-12-23T18:24:38Z,gnosis-pack,0.4.2,,MIT,7483696,"Native CLI for portable, Git-backed context packs"
+2026-12-23T18:25:03Z,louis-tables,0.4.4,,LGPL-2.1-or-later AND LGPL-3.0-or-later,5750319,The liblouis braille tables
+2026-12-23T18:25:35Z,spsdist,0.1.0,Yuancheng Si,MIT,42418,"Stable power series distributions for random sums, with simulation and tail risk measures"
+2026-12-23T18:27:34Z,instagram-axi,0.1.0,Alberto-Codes,MIT,263108,AXI agent CLI that lets an agent read an Instagram post in small steps
+2026-12-23T18:30:21Z,agent-kairos,0.0.1,Luca Iacopozzi,Apache-2.0,2809,Kairos: an OpenAI-compatible engine that sits in front of any model and cuts token cost. Placeholder release; the engine lands here soon.
+2026-12-23T18:30:49Z,openfood,0.1.0,,MIT OR Apache-2.0,100498463,Provider-independent asynchronous food and nutrition SDK
+2026-12-23T18:32:50Z,openfood-usda,0.1.0,,MIT OR Apache-2.0,5182443,USDA FoodData Central provider for the OpenFood SDK
+2026-12-23T18:32:53Z,openfood-off,0.1.0,,MIT OR Apache-2.0,5204903,Open Food Facts provider for the OpenFood SDK
+2026-12-23T18:35:03Z,kelva-bms,0.0.1,Aionforge Labs Inc.,MIT OR Apache-2.0,23885,"Read-only client for the API of a Kelva BMS site node (open building automation, early development)"
+2026-12-23T18:36:39Z,aws_sdk_startups,0.0.0,,Apache-2.0,1970,Placeholder reserving the aws_sdk_startups name. Not yet functional.
+2026-12-23T18:37:12Z,aws_sdk_coda,0.0.0,,Apache-2.0,1927,Placeholder reserving the aws_sdk_coda name. Not yet functional.
+2026-12-23T18:37:27Z,aws_sdk_coda_access,0.0.0,,Apache-2.0,2003,Placeholder reserving the aws_sdk_coda_access name. Not yet functional.
+2026-12-23T18:40:46Z,openverb-orders,0.1.0,,,5943,Persistent customer orders and retry-safe inventory fulfillment
+2026-12-23T18:43:09Z,langchain-graphql,1.0.0,Naveen Kamrudeen <reachkamrudeen@gmail.com>,MIT,169349,"AST-validated read-only GraphQL schema engine, pinned HTTP executor, LangChain toolkit, and LangGraph agent."
+2026-12-23T18:43:10Z,springedge,1.0.1,Spring Edge <contact@springedge.com>,MIT,73900,"Official SpringEdge SMS and WhatsApp API for Python: DLT SMS with sender IDs and templates, WhatsApp templates, media and buttons, delivery status and signed webhooks. Standard library only."
+2026-12-23T18:45:38Z,memcard-ctx,0.3.1,Rainnnnnnnnny,MIT,650378,"MemCard: White-box anti-amnesia episodic memory engine across Antigravity, OpenAI Codex, and Claude Code."
+2026-12-23T18:47:17Z,air-quality-connector,0.1.1,,MIT,39052,MCP connector for the OpenAQ air-quality station observations.
+2026-12-23T18:49:29Z,octobit,0.4.0,,MIT OR Apache-2.0,2593711,"Deterministic pixel art engine: palettes, indexed canvases, replay of pixel changes, color regions and lint rules"
+2026-12-23T18:49:34Z,mflib,0.2.0,,"MIT License Copyright (c) 2026 mflib contributors Permission is hereby granted, free of charge, to…",66255,"Indian mutual fund portfolio holdings, read from the fund houses' own monthly disclosures"
+2026-12-23T18:50:35Z,nablafem,1.1.0,Maged Shaban <magshaban@gmail.com>,MIT,180762,"A lightweight symbolic finite element library in Python for scientific computing, with symbolic tensor graphs, Einstein-notation weak forms, and exact element-local automatic differentiation."
+2026-12-23T18:51:42Z,nexabase,0.1.0,,Apache-2.0,30366,"Python client for Nexabase: queries written like SQL, database functions and end-user sign-in"
+2026-12-23T18:51:43Z,postcompact,0.0.1,Vedant Pandhare,Apache-2.0,11126,Your rules survive compaction. Finds the user rules that still apply in long AI agent chats. Early placeholder release.
+2026-12-23T18:51:46Z,farna-verifier,1.2.0,,BUSL-1.1,60510,"Offline verifier for Farna Control evidence packs - one dependency, one command"
+2026-12-23T18:51:47Z,lemmata,0.4.0,Lemmata Contributors,MIT,3070604,"Modular theoretical and computational physics research workbench, knowledge graph, verification gate, and HPC bridge"
+2026-12-23T18:52:03Z,vbio-prot,0.3.0,vBio Project Contributors,,609752,"A high-throughput, memory-efficient GPU inference and design engine for protein foundation models (RFantibody, BoltzGen, BindCraft2, Germinal, ProteinMPNN, AlphaFold2, Boltz-2)"
+2026-12-23T18:52:19Z,secforge-finops,0.2.1,Cosme Sousa,Apache-2.0,404547,"AWS FinOps agent: cost reports, explained anomalies, waste hunting and human-approved remediation."
+2026-12-23T18:53:44Z,vbio-core,0.1.0,vBio Project Contributors,,116986,"Universal pure-Python umbrella hub for vBio native GPU inference, design, and serving engines across proteins (vprot), genomics (vdna), and future biomolecular arms"
+2026-12-23T18:54:25Z,oxiport-faker,0.1.0,,MIT,18893259,Rust-powered drop-in replacement for Faker
+2026-12-23T18:57:34Z,rbe-buildkit-doctor,0.2.0,Prafful,Apache-2.0,218391,Clean-room diagnostics CLI and GitHub Action for Bazel Remote Build Execution (RBE) BEP logs and Docker BuildKit builds.
+2026-12-23T18:57:47Z,muxssh-desktop,1.0.0,MuxSSH,MIT,1232814,"Zero-.exe cross-platform Python SSH & tmux workstation for restricted Windows, macOS, and Linux (with AI CLI screenshot upload)"
+2026-12-23T18:58:41Z,otel-net-prober,0.2.0,Prafful,Apache-2.0,77806,OpenTelemetry Synthetic Network & Service Prober with k3s Observability Stack
+2026-12-23T19:01:59Z,openflow3d-gym,0.1.1,David Tufts,Apache-2.0,33378,Gymnasium and PettingZoo environments for openflow3d material-flow scenarios
+2026-12-23T19:04:12Z,odoo-dev-toolkit,0.0.1,Victor Alfonso Moran Gil <sourboy7@gmail.com>,AGPL-3.0-only OR LicenseRef-Commercial,1657634,"Odoo Workbench (odoo-dev): CLI, read-only Owl 3 panel, Python engine, AI skills and optional MCP server"
+2026-12-23T19:04:31Z,iuser,0.0.2,,MIT,21149,Read IBM i user profiles via Mapepire
+2026-12-23T19:06:43Z,scoreriver-sdk,0.1.0,ScoreRiver <support@scoreriver.com>,LicenseRef-Proprietary,431814,"Official typed sync/async Python SDK for ScoreRiver CS2 API — live telemetry, .dem tactical heatmaps, WPA momentum, Sandbox SSE and retained .dem downloads"
+2026-12-23T19:08:43Z,cartomancer,0.0.1,ShadowStrike <r@strategos.au>,Proprietary,3656,ShadowStrike tool. Coming soon.
+2026-12-23T19:08:55Z,freescout-cli,0.1.0,Jacob Bell,MIT,38552,Command-line interface for FreeScout API
+2026-12-23T19:09:55Z,dagward,0.1.0,Basha Shaik,MIT,78074,"Statically audit Apache Airflow DAG files for cycles, duplicate IDs, hardcoded secrets, dynamic start dates, scheduler-slowing top-level code and missing retries or timeouts."
+2026-12-23T19:10:43Z,solarian-agibot-a3,0.1.0,Raul Garreta <raul@solarian.dev>,Apache-2.0,11239094,"Agibot A3 humanoid for Solarian: arms, head, cameras and walking base, their MuJoCo models, and the bridge to its ROS 2 SDK"
+2026-12-23T19:11:07Z,octomap-rs,0.1.0,,BSD-3-Clause,1822767,"Drop-in, cache-linear 3D probabilistic occupancy octree & ESDF engine (Rust + zero-copy NumPy)"
+2026-12-23T19:13:56Z,nestlet,0.8.1,,,63486655,Python client for Nestlet machines
+2026-12-23T19:17:39Z,svashasan,0.1.0,Svashasan Labs <namaste@svashasan.com>,,338235,"Official Python SDK for the Svashasan Developer Platform: vehicle data, CAN analysis, ADAS scenarios, benchmarks and the SDV Compatibility Matrix."
+2026-12-23T19:17:42Z,surfgrowth,0.1.0,A. S. Amari Rabah,MIT,39438,"Surfaces that grow with noise: models, roughness, critical exponents and scaling"
+2026-12-23T19:18:30Z,routune,0.1.0,Routune <developers@routune.com>,MIT,36265,Official Python library for the Routune API
+2026-12-23T19:20:57Z,hidden-prompt-scanner,2.2.0,,MIT,765564,Find instructions hidden in documents for AI to read (prompt injection)
