@@ -1,0 +1,40 @@
+created_at,package,version,author,license,size,summary
+2026-12-23T21:19:02Z,conduiter,0.1.3,,MIT,65689,Send and receive files with Conduiter from a script: a thin client of the local agent
+2026-12-23T21:20:06Z,keylabs-sdk,2.6.7,Keylabs <support@keylabs.ai>,MIT,217246,"Python SDK for Keylabs, a data annotation platform for images and video"
+2026-12-23T21:20:40Z,crawlora-jobs,0.1.0,Crawlora,MIT,123162,"Python client for Crawlora's hosted Jobs API. Access job search, posting details and apply links across employer sites, public employment services, and job boards."
+2026-12-23T21:20:50Z,twinsky,0.0.1.dev0,JarryGabriel <jarry.gabriel@gmail.com>,MIT,1993,Package name reserved — implementation coming soon
+2026-12-23T21:22:29Z,undoket,0.0.1,EigenOrbit <info@eigenorbit.com>,Apache-2.0,100843,"A small experimental language for reversible computing: write an ordinary function, get a quantum circuit and its cost line by line."
+2026-12-23T21:24:07Z,ovos-PHAL-plugin-esphome,0.1.0a6,emkay-voice,Apache-2.0,66034,"OpenVoiceOS as an ESPHome device in Home Assistant: found by itself, no integration to install. Made for Emkay, works on any OpenVoiceOS"
+2026-12-23T21:25:10Z,ledge-rs-py,0.1.0,,MIT OR Apache-2.0,53764820,Git-style version control for data lakes (Python bindings for ledge-rs)
+2026-12-23T21:26:26Z,magmats,0.2.0,A. S. Amari Rabah,MIT,173516,"Magnetic materials: Curie temperature, magnetization and magnetic cooling from exchange constants"
+2026-12-23T21:30:01Z,luseit,0.1.0,Arınç,MIT,1767312,A skill that turns a coding agent's finished run into one page a person can follow.
+2026-12-23T21:38:01Z,hannya,0.0.1,Apoorv Darshan,MIT,6565,"A Hannya mask for your terminal. She says things, angrily."
+2026-12-23T21:38:34Z,voxoracle,0.1.0,Andreas Würl <andi@tryb.de>,MIT,135124,"Headless, voice-only frontend for DocOracle running on a Raspberry Pi"
+2026-12-23T21:39:32Z,pyremoto,4.10.0,,MIT AND Apache-2.0,6639035,"ReMoto from Python: run scenarios, read results, export to Neo and NWB, calibrate, analyse"
+2026-12-23T21:41:34Z,lernr,0.1.1,"""Lernr AI, Inc."" <founders@lernr.ai>",MIT,74380,"Official Python SDK, CLI, and MCP server for Lernr — Desktop & Cloud computer-use and workflow automation."
+2026-12-23T21:44:07Z,latex_plot_styles,0.2.0,Tobias Weiß,MIT,29889,A simple helper package to adjust matplotlib plots to fit in LaTeX documents
+2026-12-23T21:46:01Z,despeckler,0.0.1,Charlie Marshak and OPERA Project Science Team <opera-pst-dev@jpl.nasa.gov>,Apache-2.0,4286763,"Despeckling of large SAR rasters (total variation, MIDAL, BM3D) with a Rust core"
+2026-12-23T21:48:06Z,saffron-browser,0.0.1,Saffron Systems,Apache-2.0,2870,Official Saffron Browser client. First release: package name and links only.
+2026-12-23T21:49:10Z,coachwhip,0.0.1,,,1533,Memory-aware smart loader and out-of-core ML dataset splitter.
+2026-12-23T21:50:05Z,saffron-browser-mcp,0.0.1,Saffron Systems,Apache-2.0,2905,Official Saffron Browser MCP server. First release: package name and links only.
+2026-12-23T21:51:14Z,geofence-ai,0.1.0,,Apache-2.0,44176,Evidence-backed AI placement and residency policy checks
+2026-12-23T21:51:15Z,foilgeom,0.1.0,Su Tian,"MIT License Copyright (c) 2026 Su Tian Permission is hereby granted, free of charge, to any person…",147246,Lightweight and robust geometry processing for airfoil coordinate data.
+2026-12-23T21:51:42Z,banelib,2.1.0rc57,,,64329281,"Python bindings for BaneLib molecular structures, input generation, quantum-chemistry output parsing and wavefunction analysis"
+2026-12-23T21:56:37Z,s1raw,0.1.0,,Apache-2.0,65957,Decode and focus Sentinel-1 Level 0 raw data
+2026-12-23T21:58:41Z,cdk8s-plus-38,2.0.0,Amazon Web Services,Apache-2.0,7430179,cdk8s+ is a software development framework that provides high level abstractions for authoring Kubernetes applications. cdk8s-plus-38 synthesizes Kubernetes manifests for Kubernetes 1.38.0
+2026-12-23T21:58:54Z,pyinsertdylib,2026.12.23.post1,Alisa Vulpes <zomka@fard.ing>,MIT,11790,Pure Python port of insert_dylib: add a dylib load command to Mach-O binaries.
+2026-12-23T22:00:47Z,hola-nano,0.1.0,"Shakeeb Alireza <me@example.org>, geoy <me2@example.org>",AGPL-3.0-or-later,6933995,A nanobind wrapper to adaptagrams HOLA: Human-like Orthogonal Layout Algorithm.
+2026-12-23T22:03:47Z,kfaas-gap,0.1.0,Domingos Pelezo,Apache-2.0,182078,"Find out why your AI agent gets answers wrong, from its LangSmith or Langfuse traces. Works from Claude Code over MCP."
+2026-12-23T22:04:00Z,trustflow-agent-guard,0.2.0,,MIT,12672,Dependency-free policy gate and router for tool-using AI agents
+2026-12-23T22:05:01Z,iplore,0.1.0,,MIT,1970834,"IP lookup offline from one file or online by API: geolocation, ASN, VPN, proxy, Tor"
+2026-12-23T22:06:31Z,youtube-transcript-api-suprsonic,0.1.0,Suprsonic <support@suprsonic.ai>,MIT,20785,"Drop-in youtube-transcript-api replacement that works on AWS, GCP, Vercel, Docker and GitHub Actions without proxies or cookies, powered by Suprsonic ($2/1,000, 0 when a video has no captions)."
+2026-12-23T22:09:21Z,headacheless-local-preview,0.3.2a3,,LicenseRef-Headacheless-Evaluation,948032,Local synthetic CSV workflow and verified result preview
+2026-12-23T22:10:04Z,mayur-splitguard,0.2.0,,,12840,Check machine learning dataset splits for overlap and temporal leakage
+2026-12-23T22:12:14Z,synclith,1.0.1,DevBreak,MIT,72828,"Reference data, always in sync. Versioning, freshness checks and push notifications for reference data in Python web applications."
+2026-12-23T22:12:22Z,qdantic,0.1.0,Corey Senger,MIT,58242,Qt forms generated from Pydantic models
+2026-12-23T22:12:54Z,reachy-mini-safeshell,0.1.0a3,,Apache-2.0,3944572,"Community project, not affiliated with or endorsed by Pollen Robotics. Keeps Reachy Mini's head and Stewart rods off its body shell: filters moves and live head targets against a convex model of the…"
+2026-12-23T22:13:45Z,gpux-ssh,0.1.0,,,24816,"Run PyTorch jobs on NVIDIA and AMD GPUs behind an SSH jump host, from one config file"
+2026-12-23T22:16:33Z,evermatter-core,0.259.0,,FSL-1.1-ALv2 AND Apache-2.0,4115163,Optional native read engine for the Evermatter service of the same version
+2026-12-23T22:17:15Z,dynagram,0.6.0,Sheikh Rahinuzzaman,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",165707,"Local, zero-context-rot, hot-swappable .dgram knowledge cartridges with 4-way claim verification (Yes / No / Both / Unknown), conflict detection, and bi-temporal resolution."
+2026-12-23T22:18:28Z,subhue,0.1.0,,MIT OR Apache-2.0,388843,Multi-engine ASR subtitle production and burn-in CLI
+2026-12-23T22:19:07Z,lyot,0.1.2,,Apache-2.0,6058634,"Let agents filter large JSON responses, measure token costs and share reviewed rules."
