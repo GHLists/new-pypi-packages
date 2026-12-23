@@ -1,0 +1,52 @@
+created_at,package,version,author,license,size,summary
+2026-12-23T09:20:49Z,ctxhub,0.1.0,deepbluemoon,MIT OR Apache-2.0,448284,"cox: git-like labels, verified summaries and a read-only MCP server for agent work context"
+2026-12-23T09:21:19Z,image-match2,2.0.1,Ryan Henderson <ryan@bigchaindb.com>,Apache-2.0,1745605,image_match is a simple package for finding approximate image matches from a corpus.
+2026-12-23T09:23:40Z,mailsdrop,0.1.0,MailsDrop,MIT,33455,Python client for the MailsDrop email API: create real inboxes and read verification codes in automated tests.
+2026-12-23T09:25:44Z,hm-recorder,0.2.2,,,174896,投屏控制 + PC 端记录：把人工设备操作录制为 AutoTest 报告 / 知识库 / workflow 资产
+2026-12-23T09:25:45Z,qqbot-onboard,1.0,Bail,MIT,6765,QQ机器人扫码连接SDK
+2026-12-23T09:26:02Z,maglightpy,0.1.0,Amirhossein Masoudnezhad <ahmasoudnezhad@gmail.com>,,75931,Magneticum light-cone construction and post-processing
+2026-12-23T09:28:00Z,icebrewer,0.1.0,Daeseong Kim,Apache-2.0 AND OFL-1.1,5687639,Local visual pipeline editor and Apache Iceberg runner
+2026-12-23T09:28:23Z,lptune,1.1.0,Simon P. Villani,Apache-2.0,61208,Run Qwen4 with a learned edit to live internal state in llama.cpp or vLLM
+2026-12-23T09:30:31Z,openpyxl-drawings,0.1.0,skrtk98,MIT,32159,"openpyxl with read access to Excel shapes, text boxes, connectors, groups and pictures, without Pillow"
+2026-12-23T09:33:09Z,cadence-ledger,0.1.0,,,139555,"A calm terminal focus ledger with a stopwatch, pomodoro timer, habits, and monthly goals."
+2026-12-23T09:35:41Z,sbom-inventory-diff,1.1.0,,MIT,30966,"Compare CycloneDX or SPDX release inventories, including GitHub SBOM exports"
+2026-12-23T09:35:43Z,agent-sandbox-check,1.1.0,,MIT,18883,Review Docker inspect and Compose JSON for offline agent sandbox risks
+2026-12-23T09:35:45Z,enterprise-pqc-migration,1.1.0,,MIT,43691,Check PQC migration evidence and CycloneDX CBOM coverage
+2026-12-23T09:35:45Z,isotrip,0.1.0,,MIT OR Apache-2.0 OR MulanPSL-2.0,6246889,Exact isotrip operation commands
+2026-12-23T09:36:24Z,n2words,0.1.0,Wael TELLAT,MIT,213366,"Convert numbers to words in 51 languages: cardinals, ordinals and currency. Typed, zero dependencies."
+2026-12-23T09:39:10Z,operantkit-contingency-core,0.1.0,OperantKit contributors,,2540360,contingency-rs reinforcement contingency engine as the contingency_core Python extension module.
+2026-12-23T09:40:12Z,collective.contentrules.htmlmail,1.0.0,CodeSyntax <ilizarazu@codesyntax.com>,GPL-2.0-only,72373,An add-on for Plone
+2026-12-23T09:40:13Z,govllm,0.1.0,Jehanne Dussert,EUPL-1.2,125230,"Measure whether a small LLM judge can be trusted on a governance criterion, before using it: validity against human ground truth, with an identity card per judge."
+2026-12-23T09:41:02Z,redpanda-ai-platform,0.1.0,,Apache-2.0,159619,Redpanda AI Platform SDK: memory store client with agent framework bindings
+2026-12-23T09:41:35Z,claspine,0.48.0,Grahmur <admin@grahmur.com>,Apache-2.0,92791,"Official Python client for Claspine (https://claspine.com): AI, files, payments, messages, sign-in, permissions and audit, for Claspine Atlas and the self-hosted engine."
+2026-12-23T09:46:30Z,kiln-lang,0.2.0.1,,,25567,Config Language!
+2026-12-23T09:48:00Z,persian-name-matcher,0.1.0,Siavash Hakim <siavashakim@gmail.com>,MIT,11911,Persian-first fuzzy matching for personal names
+2026-12-23T09:48:25Z,yellowbox-aerospike,0.1.0,biocatch ltd,MIT,7415,Yellowbox service that runs Aerospike for black-box tests
+2026-12-23T09:51:46Z,hyperforge-a2a,2.0.0a1.post35,Nuclia <nucliadb@nuclia.com>,Apache-2.0,39262,A2A client Hyperforge agent (connects to external A2A servers)
+2026-12-23T09:52:23Z,dephealth-scan,0.1.0,,Apache-2.0,115249,"Find the dependencies in your lockfile (Python, JavaScript, Rust) that are at risk of abandonment or takeover — maintenance risk, not CVEs."
+2026-12-23T09:58:50Z,operantkit-ai-operant-box,0.1.0,OperantKit contributors,"MIT License Copyright (c) OperantKit contributors Permission is hereby granted, free of charge, to…",226739,LLM-as-subject simulator: an LLM or a numerical agent is the organism in a discrete-time three-term-contingency (SD-R-SR) operant chamber.
+2026-12-23T09:58:54Z,mlo-latent,0.1.0,Leonhard Kestel,MIT,102542,"Modular latent operation: read a structured state from a latent, transform it, render it back"
+2026-12-23T10:00:19Z,fv8,0.1.0,,,18620300,High-fidelity V8 + Native WebIDL BOM/DOM runtime for Python
+2026-12-23T10:01:12Z,mcp-plinth,0.1.0,,MIT,29149,"Common core for MCP servers: many operations behind a few tools, strict parameters"
+2026-12-23T10:01:35Z,kaftan-embroidery-mcp,0.1.0,The kaftan-embroidery contributors,MIT,82086,MCP server that turns grid-drawn kaftan ornament and monograms into cross-stitch machine embroidery files (DST)
+2026-12-23T10:03:17Z,peal-social,2.0.0a0,Peal Team,Apache-2.0,766593,Official Peal SDK for scheduling social media posts and managing Meta and Google Ads.
+2026-12-23T10:04:09Z,trustscoreagent-x402,0.1.0,TrustScoreAgent,Apache-2.0,40317,Check an x402 endpoint's payee with TrustScoreAgent before the x402 Python SDK pays it: blocks a payee the endpoint never asked for
+2026-12-23T10:05:54Z,fairshare-mcp,0.1.3,,,20969,Read-only MCP server for FairShare: ask your AI assistant about your groups and balances.
+2026-12-23T10:06:16Z,fsp-datamodel-comdaemon,0.0.0,Vector Informatik GmbH,,1311,This is currently a placeholder only. Please contact www.vector.de to obtain a fully functional version.
+2026-12-23T10:06:18Z,fsp-datamodel-crypto,0.0.0,Vector Informatik GmbH,,1282,This is currently a placeholder only. Please contact www.vector.de to obtain a fully functional version.
+2026-12-23T10:06:19Z,fsp-datamodel-diagappclient,0.0.0,Vector Informatik GmbH,,1347,This is currently a placeholder only. Please contact www.vector.de to obtain a fully functional version.
+2026-12-23T10:06:21Z,fsp-datamodel-diagmanager,0.0.0,Vector Informatik GmbH,,1326,This is currently a placeholder only. Please contact www.vector.de to obtain a fully functional version.
+2026-12-23T10:07:22Z,forkodds,0.1.0,Prasuk Durugkar,Apache-2.0,2855114,"Crash tests for AI agents: how often does yours make a rare, costly mistake?"
+2026-12-23T10:10:59Z,alltick,0.1.0,AllTick,MIT,63981,"Official AllTick Python SDK (pip install alltick) for read-only real-time and historical quotes, K-lines, and order books across stocks, forex, crypto, commodities, and indices via REST and WebSocket."
+2026-12-23T10:11:24Z,ringpine-client,0.1.0,Milvasoft,Apache-2.0,17669,logging handler for the Ringpine log server
+2026-12-23T10:11:28Z,kube-guestpass,0.1.0,Remus Kalathil,Apache-2.0,34466,"Run an AI agent with a temporary, read-only login to one Kubernetes cluster instead of your kubeconfig."
+2026-12-23T10:12:32Z,kp-astrology,0.1.0,Srikanth Dindakurti,AGPL-3.0-only,3434183,"KP (Krishnamurti Paddhati) astrology: sub lords, cuspal sub lords, significators, ruling planets, dasha, horary and transit windows."
+2026-12-23T10:12:37Z,muntai,0.1.1,Junaid Hassan,MIT,29977,A small language model built from scratch using PyTorch.
+2026-12-23T10:13:19Z,xnaot-backup,0.1.0,,MIT,3633,Python bindings for the XNAOT Backup CLI
+2026-12-23T10:13:44Z,revbell,0.1.0,Revbell,Apache-2.0,37937,Write your own pricing rules for Revbell
+2026-12-23T10:14:39Z,nanse,0.1.0,Marta Błahuta,MIT,251612,"Predict the type, shape and bytes of every tensor of a llama.cpp GGUF file from a model's config.json, before the file exists."
+2026-12-23T10:16:52Z,oxiport-humanize,0.1.0,,MIT,3361375,Rust-powered drop-in replacement for humanize
+2026-12-23T10:17:24Z,fileseen,5.2.3,henkaren <henkaren@hotmail.com>,MIT,47019,Portable file and directory monitoring using only the Python standard library
+2026-12-23T10:18:49Z,celigo-api-specs,0.0.0,,,1160,Name held by Celigo. Placeholder only: the real package is private and is not published here.
+2026-12-23T10:20:27Z,inventory-toolkit,0.7.0,Bhargava Sriram P <getsriramp@gmail.com>,MIT,24706,"Classical inventory optimization in Python: EOQ, safety stock, ABC-XYZ segmentation, Monte Carlo, and segment-aware forecasting."
+2026-12-23T10:21:31Z,secai-cli,0.5.1,maulanawirawan,Apache-2.0,1805876,"Security checks that show their proof: Sigma rules on .evtx files, web checks with controls, offline forensics and cloud triage. No dependencies."
