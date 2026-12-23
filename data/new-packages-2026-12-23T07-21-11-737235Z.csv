@@ -1,0 +1,53 @@
+created_at,package,version,author,license,size,summary
+2026-12-23T06:20:21Z,aetherweave,4.1.0,AetherWeave Contributors,MIT,121082,"Post-Quantum Causal Holographic Consensus, O(1) State Folding, 768-bit ZK Privacy & Zero-Fee AI Agent MCP Micro-Payments"
+2026-12-23T06:21:55Z,zdepict,0.5.0,N283T,MIT,25988632,"Pictures of biomolecular structures and small molecules, shown in Jupyter and marimo"
+2026-12-23T06:22:53Z,notsosafety,0.1.0a10,NotSoCompany,Apache-2.0,277263,"Scan text, images, video, audio and attachments locally or through a self-hosted API"
+2026-12-23T06:23:24Z,repo-law,1.1.2,,MIT,126407,The shared law of a set of repositories: the rules that are code.
+2026-12-23T06:24:29Z,reckon-runtime,0.4.0,Sidney Scott,Apache-2.0,292960,"Economic proprioception for autonomous coding agents: live spend, loop breaking, repo memory and delegation to cheaper models, as an MCP server and hooks for Claude Code."
+2026-12-23T06:26:19Z,lsmkit,0.1.0,Zero Knowledge Discovery Laboratory,LicenseRef-UKY-NonCommercial,2760879,LSMkit: Large Science Model toolkit for learning and inference on tabular data
+2026-12-23T06:26:57Z,exchangeos-python-sdk,1.0.1,ExchangeOS SDK Contributors,MIT,114443,"Python SDK for synchronous exchangeOS REST, EIP-712 signing, and WebSocket APIs"
+2026-12-23T06:29:51Z,fancy-inertia-server,0.3.0,Particle Academy,MIT,59002,"ASGI middleware speaking the Inertia SERVER protocol, so a Starlette/FastAPI backend can run @particle-academy/fancy-inertia."
+2026-12-23T06:29:53Z,mcp-server-asusrouter,0.1.0,Nicholas E. Andrade,MIT,433791,"Read-only MCP server for a stock ASUSWRT router and its AiMesh nodes (clients, topology, WAN, Wi-Fi, firmware)"
+2026-12-23T06:29:57Z,mcp-server-omv,0.1.0,Nicholas E. Andrade,MIT,605184,"MCP server for OpenMediaVault 7 and 8: omv-rpc over SSH, staged changes, and a call policy that denies what v1 does not offer"
+2026-12-23T06:29:57Z,mcp-server-rew,0.1.0,Nicholas E. Andrade,MIT,367969,"Automated multi-sub measurement and optimization: a CLI (rew-subopt) and an MCP server over one engine, with REW as the viewer"
+2026-12-23T06:31:46Z,mcp-server-romm,0.4.0,"Nicholas E. Andrade, romm-mcp contributors",MIT,729820,"MCP server for a self-hosted RomM library: compact library tools plus the full RomM API, over stdio or Streamable HTTP"
+2026-12-23T06:33:42Z,rag-agent-lite,0.6.0,sailor <sds819@126.com>,MIT,215931,An agent that answers with the documents it has read
+2026-12-23T06:36:31Z,grace-dr,0.1.0,"Subhojit Mitra, Souparno Paul, Md Ashifuddin Mondal",MIT,20900,"Adaptive GRACE-DR: unsupervised, correlation-aware linear dimensionality reduction with a scikit-learn API"
+2026-12-23T06:37:08Z,lineitempdf,0.1.0,,MIT,8303,Official Python SDK for LineItemPDF — invoice/quote/receipt PDFs with server-computed totals and tax.
+2026-12-23T06:40:22Z,mock-mcp,1.1.1,Harry Dau <harrydau88@gmail.com>,,7440762,"Run the Acme Enterprise Mock Suite as a local service: mock Mail, Jira, SharePoint, Calendar + Teams, Slack, Confluence, ServiceNow, Workday, Salesforce and Okta with a web UI, REST API and MCP serve…"
+2026-12-23T06:40:57Z,zchem,0.3.0,Tsubasa Nagae,MIT,27976588,Cheminformatics toolkit in Zig: Python bindings over the C interface
+2026-12-23T06:41:37Z,ctxwarden,0.1.1,ctxwarden contributors,MIT,118057,"Bidirectional security, privacy-leak, and context-rot firewall for AI coding agents (Codex, Claude Code, Cursor, Copilot, MCP)."
+2026-12-23T06:41:46Z,congrid-sdk,0.1.0,Content Grid Contributors,MIT,60027,Official Python SDK and CLI tools for Content Grid Chain (Congrid)
+2026-12-23T06:42:17Z,sprtk,0.1.0,,,40206,Personal CLI utility toolkit.
+2026-12-23T06:44:16Z,chartmaker,0.5.1,,CC0-1.0,579422,Deterministic business-rule analysis and version comparison
+2026-12-23T06:45:32Z,tripbind,0.0.0,"""M. Gastineau"" <mickael.gastineau@obspm.fr>, ""J. Laskar"" <jacques.laskar@obspm.fr>",,2165,Python interface to TRIP
+2026-12-23T06:46:53Z,oralens,1.2.0,,Apache-2.0,84954,Offline static review for Oracle SQL and PL/SQL
+2026-12-23T06:47:10Z,quack-the-microduck,0.1.0,Cagatay Cali,MIT,29189,Connect your AI app to your MicroDuck: the MCP link to a Quack dashboard.
+2026-12-23T06:47:12Z,litextract,0.1.0,元极恒一 / 火斗云智AIOS,Apache-2.0,16794,litextract -- 文献条目批量抽取与可信度评级算子包（研究工业化流水线第一圈算子化，纯标准库）
+2026-12-23T06:48:37Z,tg-host-helper-99,0.2.5,,,2226,
+2026-12-23T06:48:49Z,jupytrip,0.0.0,"""M. Gastineau"" <mickael.gastineau@obspm.fr>, ""J. Laskar"" <jacques.laskar@obspm.fr>",,2169,Jupyter kernel for TRIP
+2026-12-23T06:49:12Z,axifield,0.2.0,Chris Brunhaver,MIT,4099413,"Transient and static magnetic finite-element solver and mesher for axisymmetric loudspeaker motors. Rust core, used from Python."
+2026-12-23T06:55:06Z,operantkit-session-recorder,0.2.1,operantkit contributors,"MIT License Copyright (c) OperantKit contributors Permission is hereby granted, free of charge, to…",96586,OKL v1 (OperantKitLog v1) writer/reader for OperantKit session events. Implements the wire format specified in OperantKitLog/spec/.
+2026-12-23T06:55:11Z,operantkit-experiment-core,0.2.1,operantkit contributors,"MIT License Copyright (c) OperantKit contributors Permission is hereby granted, free of charge, to…",55853,"Experimental orchestration core for operantkit: Session lifecycle, ExperimentContext, Renewal (ABA/AAB/ABC). Drives contingency-py schedules via step/reset."
+2026-12-23T06:55:19Z,operantkit-session-runner,0.1.2,operantkit contributors,"MIT License Copyright (c) OperantKit contributors Permission is hereby granted, free of charge, to…",26495,Manual session driver for OperantKit (push events into experiment-core.Session and fan out to any EventSink).
+2026-12-23T06:57:02Z,operantkit-session-analyzer,0.1.2,OperantKit contributors,"MIT License Copyright (c) OperantKit contributors Permission is hereby granted, free of charge, to…",2517103,"Cumulative-record visualization, statistical analysis, and behavioral model fitting for OperantKit session logs."
+2026-12-23T06:58:02Z,operantkit-cli,0.1.1,OperantKit contributors,"MIT License Copyright (c) OperantKit contributors Permission is hereby granted, free of charge, to…",60263,Command-line entry point that runs an OperantKit session from one contingency-dsl schedule expression and writes an OKL v1 event log.
+2026-12-23T06:58:24Z,finops-sdk,0.1.0,sandysh,MIT,14163,Official Python SDK for FinOps Nepal Payment Gateway Orchestrator
+2026-12-23T06:59:14Z,operantkit,0.1.2,OperantKit contributors,"MIT License Copyright (c) OperantKit contributors Permission is hereby granted, free of charge, to…",29307,"Meta-package that installs the OperantKit stack: contingency-dsl parser, reinforcement schedule engine, session runner/recorder/analyzer, hardware I/O, and the operant command."
+2026-12-23T07:00:46Z,pipsure,0.1.0,,MIT,9153417,"Checks what changed in a Python package before you install it, and warns you if it looks dangerous"
+2026-12-23T07:01:18Z,nkx-dataguard,0.10.1,Nakodax <support@nakodax.com>,Proprietary,83679,"Licensed chunked-AEAD protection for data files, pipeline streams, and documents"
+2026-12-23T07:02:56Z,operaton-rest-client,0.1.0,the Operaton Extensions contributors,Apache-2.0,1819522,"Calls the whole engine from Python: a typed client for the Operaton REST API, 1.0 to 2.2, generated from its OpenAPI document."
+2026-12-23T07:03:29Z,pm-flake8-checker,1.0.0,morris <cc12703@gmail.com>,MIT,29494,PlayetMgr backend house-style flake8 plugin (PM rules)
+2026-12-23T07:05:21Z,glial-py,0.1.0,,LGPL-2.1-or-later,49364,Scoped persistent values for Python with optional GRIP bindings and live assistance.
+2026-12-23T07:06:51Z,trust-requirements-profile,0.8.0,AI Trust Alliance,Apache-2.0,476457,"Reference gate adapters for the Trust Requirements Profile (TRP), an open standard for stating and verifying the trust requirements of AI and autonomous systems."
+2026-12-23T07:08:05Z,searchmi,0.1.0,Shamim,"MIT License Copyright (c) 2026 Shamim Permission is hereby granted, free of charge, to any person o…",339190,Feature subset selection for microbiome and abundance data using Genetic Algorithm and Simulated Annealing.
+2026-12-23T07:08:42Z,llm-quantcheck,3.7.0,Aditi Patodiya,MIT AND CC-BY-4.0,488871,"Find out in one command if a quantized LLM works at all, before you ship it"
+2026-12-23T07:09:01Z,rdh,0.0.1,Shaik Ahmad,Apache-2.0,26870,Reversible data hiding for 8-bit grayscale images
+2026-12-23T07:10:32Z,lauren-di,0.1.0,Platform Engineering Team,MIT,170335,"A standalone dependency-injection container: explicit registration, typed scopes, lifecycle hooks, module visibility. Standard library only."
+2026-12-23T07:11:35Z,tickcheck,1.0.0,Moksh Siruvani,MIT,228512,"Data-quality checks for market data: ticks, quotes, order books and bars, on Polars and DuckDB."
+2026-12-23T07:11:40Z,ezkosdic,0.1.0a1,,MIT,6172916,Read KOSDIC KOS and STP construction drawings with Python and Rust
+2026-12-23T07:15:12Z,hexmeet-hjt,1.0.0.2,HexMeet-HJT MCP Contributors,MIT,229360,HexMeet-HJT MCP server - manage Dorado video conference login/conferences via WorkBuddy
+2026-12-23T07:15:41Z,elhio-local,0.1.0,Elhio,Apache-2.0,14534809,"The local detection engine of the Elhio Python client, which lets Elhio check images and videos on your own device"
+2026-12-23T07:16:04Z,anchorscad,0.1.2,Gianni Mariani <gianni@mariani.ws>,LGPL-2.1-or-later,730774,"Parametric models in Python and an optional desktop viewer for AnchorSCAD, PythonOpenSCAD, 3MF and STL."
+2026-12-23T07:16:13Z,elhio,0.1.0,Elhio,Apache-2.0,357995,A Python client that lets you integrate content moderation and AI-generated media detection into your applications via the Elhio API or locally
+2026-12-23T07:20:35Z,tg-sync-flash-88,1.0.0,,,2841,
