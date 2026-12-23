@@ -1,0 +1,36 @@
+created_at,package,version,author,license,size,summary
+2026-12-23T05:25:34Z,youtube-hybrid-mcp,0.5.0,youtube-hybrid-mcp contributors,MIT,238185,"Security-hardened, multi-user Hybrid YouTube MCP Server (Data API v3 + Analytics API v2 + 0-Quota Transcripts + FFmpeg + YouTube Studio Browser Skills)"
+2026-12-23T05:30:38Z,agentmagnet-json,1.0.0,,MIT,5715,"Lossless JSON minification for AI agents, with UTF-8 byte savings"
+2026-12-23T05:30:42Z,injection-shield-proxy,1.0.1,Patrick,MIT,264160,"A benchmarked runtime firewall for LLM agents: layered defense against direct and indirect prompt injection, jailbreaks and data exfiltration."
+2026-12-23T05:31:22Z,docx-companion,0.3.0rc2,,MIT,46885,"Build styled paragraphs and tables in batches for python-docx, with optional review comments"
+2026-12-23T05:31:41Z,mspk-auth-client,0.1.0,,,6475,Zero-dependency Python client for MSPK Auth Server with HMAC-SHA256 request signing
+2026-12-23T05:31:52Z,deerflow-extension-trajectory,0.6.2,,MIT,169280,"DeerFlow trajectories, deterministic execution evidence and measured durations"
+2026-12-23T05:31:54Z,mcp-tool-lint,1.0.0,Tidy Byte Tools,MIT,41731,"Lint MCP tool definitions for broken schemas, wasted tokens, missing safety annotations and prompt-injection text."
+2026-12-23T05:32:06Z,omnistream-audio,0.1.0,Aujasya Rajput,MIT,241204,"Play one computer's audio on everyone's phone, in sync, over local Wi-Fi. Listeners only need a browser."
+2026-12-23T05:35:01Z,myai-policy,0.1.0,Adeeb5,MIT,91899,"Machine-readable, source-linked register of Malaysia's AI governance instruments, with a compliance checklist CLI and zero-dependency MCP server."
+2026-12-23T05:35:53Z,myanmar-live-translator,0.1.0,Win Htike,MIT,353023,Local real-time English <-> Burmese speech translation (Gradio GUI + CLI) with an Ollama voice-chat mode and a 3D VRM avatar
+2026-12-23T05:36:04Z,rectpack-native,1.0.0,,MIT,393595,"Parallel 2D rectangle packing with per-axis gaps and optional rotation, powered by a C11 solver"
+2026-12-23T05:39:38Z,zhyd,0.6.0,Tsubasa Nagae,MIT,47758454,"Fast hydrogen placement, H-orientation optimization, and pKa prediction powered by Zig"
+2026-12-23T05:43:33Z,rabaa,0.32.0,Abdelrahman Rabaa,,249307,"Rabaa (رِباع): a programming language whose syntax follows Arabic grammar, with Arabic and English keywords"
+2026-12-23T05:48:21Z,principia-core,1.0.0,,MIT,92774,"Domain-independent, evidence-bounded principle reasoning"
+2026-12-23T05:48:45Z,suiteguard,0.1.0,Isaac C. F. Wong,,259371,Keep a pull request from quietly weakening the tests that judge it
+2026-12-23T05:49:50Z,frontreviewer,1.0.0,,MIT,739130,"Principle-driven functional design, review and browser qualification of front-end interfaces"
+2026-12-23T05:50:01Z,argusglobe-apm,0.1.0,,,7785,ArgusGlobe APM zero-code OpenTelemetry wrapper for Python services (traces + correlated logs)
+2026-12-23T05:56:46Z,ghgrp-link,0.1.0,Suying Song,MIT,104207,"Link EPA GHGRP facilities to parent companies, ownership type and SEC registrants"
+2026-12-23T05:58:08Z,aleftav,0.1.0,Aleftav contributors,MIT AND OFL-1.1,1773017,"Read and study the Bible in Hebrew, Aramaic and Greek, with transliteration, word meanings, parsha readings and a website you run on your own computer."
+2026-12-23T05:59:16Z,gloom-data,0.1.1,Gloom Finance <hello@gloom.sh>,MIT,21399,Python client for the Gloom financial news API: ticker-linked stories over REST and WebSocket.
+2026-12-23T06:00:50Z,lsm-portable,0.1.0rc2,Zero Knowledge Discovery Laboratory,LicenseRef-UKY-NonCommercial,2761034,Standalone static Large Science Model trainer and resident inference runtime
+2026-12-23T06:00:52Z,concrescence,1.0.0,,MIT,25674,Client for the Concrescence API
+2026-12-23T06:01:06Z,frankfurter-tddschn,0.1.4,Teddy Xinyuan Chen,,4876,Add your description here
+2026-12-23T06:02:04Z,rata-rmp,0.0.2,Mark Kim,MIT OR Apache-2.0,50959,"RMP, the rata messaging protocol: client and server"
+2026-12-23T06:02:06Z,parle-sdk,0.0.1,,LicenseRef-Proprietary,2518,Official Python SDK for Parle. In early development: no API yet.
+2026-12-23T06:06:50Z,aleftav-bible,2026.12.0,Aleftav contributors,CC-BY-4.0,62997009,"Data for Aleftav: the Bible in Hebrew, Aramaic and Greek with STEPBible tagging and lexicons, and the BSB, KJV and YLT."
+2026-12-23T06:06:52Z,aleftav-parsha,2026.12.0,Aleftav contributors,CC-BY-4.0,24619,"Data for Aleftav: weekly Torah portions (parsha), aliyot, haftarot and the 2025-2036 schedule."
+2026-12-23T06:06:57Z,aleftav-extra,2026.12.0,Aleftav contributors,CC-BY-SA-4.0,4065611,"Data for Aleftav: extra-biblical reading (not Scripture): 1 Enoch, Jubilees, Jasher and 1-4 Maccabees with Swete's Greek and a word index."
+2026-12-23T06:07:48Z,promeia-audit,0.1.0b1,EralexFl <erickfregozo@gmail.com>,Apache-2.0,113370,Audit dependencies of project
+2026-12-23T06:10:58Z,local-md-rag,0.2.0,local-md-rag contributors,"MIT License Copyright (c) 2026 local-md-rag contributors Permission is hereby granted, free of char…",314506,"Local Markdown AI memory layer for Claude Code, Cursor & Codex — zero-dependency KO/EN SQLite FTS5, 2-Tier auto-rotating worklogs, stdio MCP server & 3D Observatory."
+2026-12-23T06:12:46Z,agent-herald,0.1.0,,MIT,42150,供 AI Agent 使用的统一通知命令行工具
+2026-12-23T06:13:31Z,hemodyn-ai,2.0.0,"""Jace E. Roman"" <jace.roman@temple.edu>",MIT,29513,HemoDyn-AI v2: Production-Grade Physics-Guided Machine Learning Surrogates for 3D Hemodynamics
+2026-12-23T06:15:15Z,cosmos-canvas,0.3.0,,Apache-2.0,225723,"Cosmos world models (OmniDreams, Cosmos3-Nano-Sim-Auto) as carla_canvas renderers"
+2026-12-23T06:17:45Z,youtube-channel-transcripts,1.0.0,tubeagentkit,MIT,22196,Download the transcript of every video on a YouTube channel or playlist: one text file per video plus an index.csv.
+2026-12-23T06:20:30Z,spine-skeleton-toolkit,0.1.0,,Apache-2.0,61318,"Read Spine 3.8 and 4.2 binary skeletons (.skel) and write 4.2 ones, in pure Python"
