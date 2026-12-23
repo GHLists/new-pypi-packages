@@ -1,0 +1,41 @@
+created_at,package,version,author,license,size,summary
+2026-12-23T17:24:07Z,zandrix-persona,0.1.0,,Apache-2.0,129479,"Assistant DNA: trait genome and signed, encrypted, owner-bound .dna bundles"
+2026-12-23T17:25:18Z,depradar-cli,0.0.1,DepRadar <hello@depradar.com>,Apache-2.0,12914,Run the DepRadar CLI from Python tooling. Requires Node.js
+2026-12-23T17:25:51Z,fugashi-ng,1.5.2.post1,Paul O'Leary McCann <polm@dampfkraft.com>,MIT AND BSD-3-Clause,17503748,"Cython MeCab wrapper for fast, pythonic Japanese tokenization."
+2026-12-23T17:31:37Z,vgate-ai,3.1.0,Chidera Onyebu <189501590+Dera219@users.noreply.github.com>,Apache-2.0,295016,Adversarial Pre-Compute Falsification and Validity Kernel for ML and Quant Research
+2026-12-23T17:32:11Z,GemMateria,0.2.1,,,1844854,Gemstone local runtime installer for Gurumoji on Windows x64
+2026-12-23T17:32:12Z,GemMateria-quartz,0.2.1,,,21580,Quartz の用語処理、引用参照とデータ変換
+2026-12-23T17:32:13Z,GemMateria-ruby,0.2.1,,,21281,Ruby のラベル集計・統計と Gurumoji の固定分析プログラム
+2026-12-23T17:32:14Z,GemMateria-sapphire,0.2.1,,,17451,Sapphire の教材候補と評価結果のオフライン検証
+2026-12-23T17:37:02Z,trengy,0.1.0,Trengy,MIT,65077,Official client for the Trengy API: TRON Energy for USDT transfers.
+2026-12-23T17:40:02Z,gripstream,0.5.1,gripstream authors,Apache-2.0,1692316,"On-prem data toolkit for robot learning: ingest, compress into shards, stream into training."
+2026-12-23T17:40:37Z,evocaslab-dossier,0.5.0,,MIT OR Apache-2.0,251691,"Checks that a repo carries its dossier: front door, links and the parts declared in dossier.yaml."
+2026-12-23T17:42:46Z,ashline,0.1.1,Ashline Contributors,Apache-2.0,36254,"Thin, zero-payload LLM usage and attribution probe for Ashline (OpenAI & Anthropic)."
+2026-12-23T17:43:55Z,anzu-spatial,0.1.0,Roy Lardenoije,BSD-3-Clause,892725,"Cell-level analysis of Xenium spatial transcriptomics and multiplexed protein imaging (for example CODEX) of the same tissue section, together or on their own, with distances to stained structures."
+2026-12-23T17:44:45Z,pocket-studio,0.1.0,Pocket Studio contributors,MIT,389329,"A whole game studio inside Claude Code: 33 specialist roles, a producer, evidence checks and a status board for Unity games"
+2026-12-23T17:45:20Z,ocrmypdf-aspic,0.1.0,,MIT,23028,OCRmyPDF plugin that makes the PDF/A with Aspic instead of Ghostscript
+2026-12-23T17:47:20Z,ixtick,0.0.1,,Apache-2.0,13631402,"Command-line tool of ixtick, a fast, regulator-agnostic Inline XBRL processor and validator"
+2026-12-23T17:47:32Z,flare-web3-periphery,0.1.58,Flare Network,MIT,5078822,Periphery package for Flare smart contracts
+2026-12-23T17:49:07Z,cuttape,0.1.0,,MIT,57292,"Read-only part lookup at DigiKey, as a CLI and an MCP server"
+2026-12-23T17:49:14Z,infergrain,0.0.1,,MIT,106847,"Educational GPT-2 inference with PyTorch, greedy decoding and optional KV caching"
+2026-12-23T17:52:28Z,agentfixture,0.1.0a1,Kamal Kumar,Apache-2.0,145126,"Fake worlds for AI agents: stateful stand-ins for chat, email, payments, banks and databases, with simulated humans and checks, so agent evals never touch production."
+2026-12-23T17:55:36Z,venvyard,1.1.0,Khavish Auckaloo <a.khavish.personal@gmail.com>,MIT,173639,"Create, find, repair, rebuild and clean up every Python virtual environment on your machine."
+2026-12-23T17:57:25Z,plantpheno,1.0.0,,MIT,51286,"Literature-first plant gene function, mutant phenotype, and ortholog lookup CLI, library, and MCP server."
+2026-12-23T17:57:58Z,paracell,0.3.0,"David Nguyen, Chao Lab, Sunnybrook Research Institute",BSD-3-Clause,343596,GPU-accelerated morphological profiling platform for high-content fluorescence microscopy.
+2026-12-23T17:58:25Z,vaaf,2.0.0,,Apache-2.0,117566,A firewall for teams of AI agents: keeps secrets from leaking through Claude Code and the Claude Agent SDK.
+2026-12-23T17:59:39Z,applefairplay,0.1.0,,,136647,Python FairPlay SPC and CKC session utilities
+2026-12-23T18:02:57Z,twistpy,0.1.0,The TwistPy Developers,LGPL-3.0-only,181974,Toolbox for Wavefield Inertial Sensing Techniques
+2026-12-23T18:04:08Z,missionglass,0.1.0,Krishna909090,Apache-2.0,37140,Send events from Python AI agents to a local Missionglass.
+2026-12-23T18:06:20Z,visor-cli,0.1.24,,,715412,"The client of Visor: its command, launcher, bridge, hooks and skill"
+2026-12-23T18:06:58Z,mailmanapi-sdk,0.1.0,MailmanAPI <support@mailmanapi.com>,MIT,18895,"Send real US letters, Certified Mail and postcards from Python. A draft is free and needs no key; your key can mail it, or a person can check it and pay."
+2026-12-23T18:06:59Z,svashasan-sdk,0.2.0,Svashasan Labs,Apache-2.0,78934,"Svashasan SDK for vehicle makers: signed, VIN-bound, rollback-protected configuration releases (the production lock), and the vehicle adapter protocol."
+2026-12-23T18:07:23Z,benchhand-solver-calculix,0.0.1,,MPL-2.0,2067,Placeholder for benchhand's CalculiX and gmsh solver provider. Contains no code yet.
+2026-12-23T18:07:41Z,benchhand-topopt-scikit,0.0.1,,MPL-2.0,2044,Placeholder for benchhand's topology optimisation provider. Contains no code yet.
+2026-12-23T18:13:12Z,agentaily-3d,0.1.1,"""Hangzhou Akong Intelligent Technology Co., Ltd."" <hi@akongtech.cn>",MIT,28274,Agent-First CLI & cross-host Skill for Agentaily 3D (3d.agentaily.com) — turn local CT DICOM slices into an interactive offline 3D HTML viewer.
+2026-12-23T18:13:39Z,nemoid,0.1.0,Saigourav Sahoo,Apache-2.0,154548,"Entity resolution for people's records, and an owner-controlled digital footprint"
+2026-12-23T18:13:56Z,tenzan,0.0.0,,MIT,2642,"Reserved for tenzan, a computer algebra library. This version is an empty placeholder."
+2026-12-23T18:14:35Z,alphayou,0.1.0,AlphaYou <info@alphayou.net>,MIT,19063,"Read-only Python client for AlphaYou US stock smart-money filings (SEC Form 4, 13F, 8-K) and Hyperliquid trader research."
+2026-12-23T18:15:20Z,unheld,0.1.0,Denis Lusson <denis.lusson@gmail.com>,MIT,3547402,Finds slow calls made while something meant to be held briefly is held
+2026-12-23T18:15:35Z,core-geocoder,0.1.0,CoRE Stack,MIT,85607,"Offline Pan-India administrative geocoder mapping Indian place names to CoRE Stack SOI, Census 2011, and LGD codes."
+2026-12-23T18:18:47Z,keplaw,0.1.0,Leonardo Pizzoquero,MIT,2563172,"Finds the formula behind a table of numbers: symbolic regression in Rust, with linear algebra instead of evolution. Library, CLI and MCP server."
+2026-12-23T18:20:14Z,content-gap-finder,0.9.0,Christen Jacquottet,Apache-2.0,308899,Find what people search for that your website or docs do not answer
