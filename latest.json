@@ -1,13 +1,13 @@
 {
   "list": {
-    "count": 61,
-    "from": "2026-12-23T11:19:23.659666Z",
-    "path": "data/new-packages-2026-12-23T12-18-49-811455Z.csv",
-    "to": "2026-12-23T12:18:49.811455Z"
+    "count": 66,
+    "from": "2026-12-23T12:18:49.811455Z",
+    "path": "data/new-packages-2026-12-23T13-20-47-58338Z.csv",
+    "to": "2026-12-23T13:20:47.58338Z"
   },
   "pending": [
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-23T09:27:50Z",
       "package": "CPP-SysMLv2",
       "since": "2026-12-23T09:20:22.248545Z",
@@ -15,27 +15,13 @@
     },
     {
       "attempts": 2,
-      "created_at": "2026-12-23T10:39:57Z",
-      "package": "aaep-orca-bridge",
-      "since": "2026-12-23T10:22:03.492014Z",
-      "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-23T09:06:23Z",
-      "package": "adversashield",
-      "since": "2026-12-23T08:22:24.904113Z",
-      "version": "0.1.0"
-    },
-    {
-      "attempts": 1,
       "created_at": "2026-12-23T11:49:25Z",
       "package": "panjo",
       "since": "2026-12-23T11:19:23.659666Z",
       "version": "0.0.1"
     }
   ],
-  "serial": 45591635,
+  "serial": 45594405,
   "source_truncated": false,
-  "window": "2026-12-23T12:18:49.811455Z"
+  "window": "2026-12-23T13:20:47.58338Z"
 }

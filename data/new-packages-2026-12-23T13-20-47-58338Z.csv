@@ -1,0 +1,67 @@
+created_at,package,version,author,license,size,summary
+2026-12-23T10:39:57Z,aaep-orca-bridge,1.1.1,Abdulrafiu Izuafa <Abdulrafiu@izusoft.tech>,MIT,79221,"Speak AAEP event streams through Speech Dispatcher, the speech server Orca uses"
+2026-12-23T12:19:21Z,federal-figures-by-year,0.1.0,referencesource.org,CC0-1.0,83864,"US federal limits, brackets and rates for 2026 and 2027 — 401(k), IRA, HSA and FSA limits, income tax brackets, the standard deduction, mileage rates, Medicare premiums, the Social Security wage base…"
+2026-12-23T12:20:54Z,trajectdb,1.13.0,Future AGI <engineering@futureagi.com>,Apache-2.0,118857,"Zero-dependency Python SDK for TrajectDB — the AI Agent Telemetry, Voice/Robotics Multimodal, Cognitive Memory & RLVR Database by Future AGI"
+2026-12-23T12:21:07Z,upkeep-connector,0.98.0,"""Aidan Timson (Timmo)"" <aidan@timmo.dev>",Apache-2.0,30668,"Talks to an Upkeep server: pairing, requests and their replies, and its status"
+2026-12-23T12:23:09Z,velatir-client,0.1.0,Velatir ApS,MIT,92319,"See the AI applications and agents you build yourself in Velatir: conversations, model calls and tool calls"
+2026-12-23T12:23:56Z,gpux-cli,1.0.2,,MIT,121050,Run any Python script on a free GPU with one command
+2026-12-23T12:26:54Z,trstt,0.1.1,Boran Sert,MIT,31326,"Türkçe, gerçek zamanlı konuşmadan metne çeviri (faster-whisper tabanlı)"
+2026-12-23T12:27:57Z,slen-mcp,0.6.0,,MIT,287747,S-len (Small Language): cross-tokenizer-optimized AI DSL with safety-gated macros and deterministic privacy masking
+2026-12-23T12:30:39Z,bxatlas,0.0.1,"Gregor Lueg <gregorlueg@me.com>, Mi Trinh <mi.k.trinh@gmail.com>",MIT,28930025,"Atlas-scale, cloud-first storage for single cell counts, built on the bixverse v5 format."
+2026-12-23T12:33:45Z,sphinx-codelab,0.1.0,nikkie <takuyafjp+develop@gmail.com>,MIT License,22780,
+2026-12-23T12:34:01Z,gama-harness,1.62.87,GAMA,Apache-2.0,4692256,"GAMA Harness - self-hosted BYOK AI agent workbench: web UI/PWA, tool loop, MCP gateway, memory, sessions, sandbox."
+2026-12-23T12:34:43Z,titrate-ai,0.3.0,Ajinkya Ashokrao Pawar,MIT AND CC-BY-4.0 AND Apache-2.0,2418409,Exactly enough context: tested AI skills that load only when a task needs them.
+2026-12-23T12:35:56Z,beepyio,0.1.0,Joystery Ltd,MIT,80909,Get a ping on your phone when your Python code needs you: the Beepy SDK for Python.
+2026-12-23T12:36:03Z,googly-23,0.1.0a1,,Apache-2.0,27618,Offline authenticated peer communication
+2026-12-23T12:38:35Z,leetrobotics,0.1.0,Leet Robotics <support@leetrobotics.com>,Apache-2.0,17282,Load robots and worlds from the Leet Robotics library by name
+2026-12-23T12:39:01Z,django-turnstile-youreal,1.0.0,zmh-program,MIT,17788,Add Cloudflare Turnstile validator widget to the forms of your Django project
+2026-12-23T12:40:06Z,agentfem-learning,0.1.0,Haoming Luo,Apache-2.0,761140,Official scientific-learning providers and references for AgentFEM.
+2026-12-23T12:42:35Z,keymap-local,0.1.0,,MIT,91649,"A map of every API key on your computer: which project uses it, where it is stored, and if it leaked. Local only."
+2026-12-23T12:42:39Z,langchain-askcrawl,0.1.0,AskCrawl <support@askcrawl.com>,MIT,37897,"LangChain tool and document loader for AskCrawl: ask ChatGPT, Perplexity, Google AI Overviews, Gemini, Doubao (豆包) and more on their real websites and apps, and get the answers, sources and search qu…"
+2026-12-23T12:43:00Z,gotoko-run-client,0.4.0,Stekz <info@stekz.com>,,102392,Python client for the Gotoko Live API
+2026-12-23T12:43:47Z,git-project-journal,0.0.1,Victor Mattos,,26447,
+2026-12-23T12:45:26Z,drthimble-spine,2.0.0,Dr. Thimo-Christian Göllnitz,Apache-2.0,1911498,Spine: collects your AI chats into one append-only log and passes them on to memory banks and wikis
+2026-12-23T12:45:26Z,drthimble-thalamus,2.0.0,Dr. Thimo-Christian Göllnitz,Apache-2.0,1778742,"MCP memory facade: one authenticated endpoint for Hindsight, wikis and more"
+2026-12-23T12:45:33Z,uniqueoss-ing,0.1.2,UniqueOSS,Apache-2.0,88001,Portable requirement graphs and verified local change-impact planning
+2026-12-23T12:46:45Z,flextrace,0.1.1,Antony Kasera,Apache-2.0,44457,"Host tools for flextrace, an event tracer for Cortex-M"
+2026-12-23T12:49:27Z,rex.vdl,1.0.1,Alex Rex,MIT,214314,"Universal video downloader (yt-dlp wrapper): cookies auth, playlists, subtitles normalization, MKV integration"
+2026-12-23T12:49:48Z,surfside,0.0.2,Andrew Udvare <audvare@gmail.com>,MIT,165015,Live dashboard that continuously checks the health of GitHub projects.
+2026-12-23T12:50:49Z,frontier-audit,0.1.0,Mariano Panzano Caballé,AGPL-3.0-only,35998,"Pure-stdlib validator, regime-transition operator, and SVG mapper for the Frontier Method (Panzano, 2026)"
+2026-12-23T12:51:15Z,itk-filtering-extra,6.0rc1,Insight Software Consortium <community@itk.org>,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",119783354,ITK is an open-source toolkit for multidimensional image analysis
+2026-12-23T12:53:19Z,graychemy,0.1.0,Max Elnikov,MIT,72856,Typed async Graylog searches and streaming results with Pydantic models
+2026-12-23T12:54:36Z,gridbound,0.2.0,Viktor Vindevogel (Geospatial Machines),Apache-2.0 AND BSD-2-Clause AND CC-BY-4.0 AND CC0-1.0 AND DL-DE-BY-2.0 AND OGL-Canada-2.0 AND etala…,36544374,"Bounds on the distortion that a coarse datum transformation adds to distances, areas and directions."
+2026-12-23T12:55:17Z,mcp-server-naas,0.1.0a1,Brett Lykins <lykinsbd@gmail.com>,MIT,31388,MCP server for NAAS (Netmiko As A Service) — AI-assisted network operations
+2026-12-23T12:55:33Z,naas-api-client,1.0.0a1,Brett Lykins <lykinsbd@gmail.com>,MIT,55467,Python client library for NAAS (Netmiko As A Service)
+2026-12-23T12:56:31Z,localstack-pytest-tinybird,0.6.0,jlmadurga <jlmadurga@gmail.com>,MIT,13802,A pytest plugin to report test results to Tinybird (LocalStack's fork of pytest-tinybird)
+2026-12-23T12:57:11Z,stophwright,0.1.1,,MIT,66008,A browser library for scraping and AI agents. It drives Chromium or Google Chrome with few signs of automation.
+2026-12-23T12:58:31Z,unlatched,0.1.0,,MIT,393465,"Find out what your self-hosted apps leave open, before someone else does."
+2026-12-23T12:59:31Z,nexnum,1.0.0,NexNum <support@nx1.in>,MIT,96950,"Official Python SDK, SSE streaming client, HMAC webhook toolkit, and CLI for the NexNum Carrier Wire API."
+2026-12-23T12:59:53Z,helper-kit,0.1.0,"""Aalap Shah (aka fishfin)"" <shah.aalap@gmail.com>","MIT License Copyright (c) 2025 Aalap Shah Permission is hereby granted, free of charge, to any pers…",24879,Tools for dynamic imports
+2026-12-23T13:00:28Z,exuvia-rolldown,0.1.0,,Apache-2.0,36830678,"In-process Rolldown bundler bindings for Python (PyO3/abi3), built for Exuvia views."
+2026-12-23T13:02:29Z,itchl3,3.0.0,,MIT AND BSD-3-Clause AND Zlib,5059343,"Nasdaq TotalView-ITCH 5.0 messages as numpy columns, and the order book of every symbol"
+2026-12-23T13:03:24Z,solune,0.1.0,Solune Contributors,MIT,3753813,Solune (拾光) — self-hosted media center kernel & server. Everything is a plugin.
+2026-12-23T13:03:26Z,solune-plugin-ai-openai,0.1.0,,MIT,5155,OpenAI-compatible AI plugin for Solune: natural language search and subtitle translation
+2026-12-23T13:03:27Z,solune-plugin-danmaku-dandanplay,0.1.0,,MIT,4558,Dandanplay (弹弹play) danmaku provider for Solune
+2026-12-23T13:03:28Z,solune-plugin-example-hello-ui,0.1.0,,MIT,4922,Example UI plugin for Solune: registers a 'Daily Quote' section on the home page via remote ESM
+2026-12-23T13:03:53Z,querion,1.0.0,Velofy <hello@velofy.co>,MIT,3476084,"An open source data analyst you can message. It reads your databases and business apps, checks its numbers, and makes charts, slides, spreadsheets and Power BI reports."
+2026-12-23T13:05:39Z,lessonsplice,0.1.0,LessonSplice contributors,MIT,3430310,"Turn short scripts into animated math, coding, and AI lessons"
+2026-12-23T13:06:19Z,driftfix-check,0.1.0,Anastasis Sidiropoulos,MIT,77203,"Detect silent web scraper drift, classify failure causes, and prune/redact HTML locally."
+2026-12-23T13:06:44Z,orange-gualbe-green,0.1.0,Gualberto Asencio Cortés <gualbe@gmail.com>,GPL-3.0-or-later,15006598,"Recomendación de algoritmos de aprendizaje automático con meta-aprendizaje y medida de su tiempo, energía y CO₂, para Orange Data Mining"
+2026-12-23T13:07:27Z,yuvrajbansal30-tracelens,0.1.0,codewithyuvi,MIT,32831,"Trace your AI app's model calls, tokens, costs and errors in TraceLens, with automatic tracing for OpenAI."
+2026-12-23T13:08:01Z,composeui-hpc,0.1.0,El Hadi Moussi <50993404+ehmoussi@users.noreply.github.com>,MIT,3236943,"Send long computations to a server, and get the results back later"
+2026-12-23T13:09:23Z,archivey-compressors,0.0.0,,MIT,1371,More compression formats for archivey. Placeholder: the first release comes with archivey's next minor version
+2026-12-23T13:09:24Z,archivey-disk-images,0.0.0,,MIT,1365,Disc image formats for archivey. Placeholder: the first release comes with archivey's next minor version
+2026-12-23T13:09:25Z,archivey-dmg,0.0.0,,MIT,1267,Apple disk images for archivey. Placeholder: the first release comes with archivey's next minor version
+2026-12-23T13:09:26Z,archivey-legacy-formats,0.0.0,,MIT,1406,Old archive formats for archivey. Placeholder: the first release comes with archivey's next minor version
+2026-12-23T13:09:34Z,replaydeck,0.1.0,red1-for-hek,Apache-2.0,102157,"Record LLM and agent runs into plain JSONL files, replay them offline, and diff where behavior diverged."
+2026-12-23T13:11:19Z,vojtechhojda-register,1.0.0,,,8151,A fast CLI tool for saving and running custom terminal shortcuts using a colon separator.
+2026-12-23T13:11:59Z,fastscan,0.2.0,,Apache-2.0,1659013,"Sub-second fuzzy text deduplication, Type-3 code clone detection, and billion-pair binary/Tanimoto similarity search (drop-in for datasketch, SemHash, text-dedup, FPSim2)"
+2026-12-23T13:14:03Z,inflectrs,0.1.0,,MIT,4747895,A Rust port of the inflection library (Ruby on Rails inflector for Python)
+2026-12-23T13:14:08Z,silkrein-schematic,0.0.1,George Chen,Apache-2.0,2876,"SilkRein: the schematic engine: sch, sch_gd and the trace solver (pre-release; not installable from PyPI yet)."
+2026-12-23T13:14:38Z,deepseek-deepcode,0.1.0,deepcode,MIT,608668,Python SDK for deepcode — the DeepSeek terminal coding agent. Bundles the zero-dependency Node 24 CLI.
+2026-12-23T13:14:50Z,nyknyc,0.1.0,NYKNYC,MIT,55600,"NYKNYC agent wallets for Python: an AI agent's own small wallet, fees paid by its owner (testnets)"
+2026-12-23T13:15:13Z,outagedna,0.3.0,Nishanth,Apache-2.0,202192,Pre-deployment reliability analysis for Kubernetes and Istio: detects cascading failure risks.
+2026-12-23T13:16:25Z,xevyocode,1.0.1,Xevyo,MIT,742087238,xevyocode: Xevyo's coding agent for the terminal
+2026-12-23T13:16:27Z,ErisPulse-OcAdapter,0.1.0,ErisPulse Community,BSD 3-Clause,86729,ErisPulse 旧聊（OldChat / oc）适配器：接入 oc.mcl0.cn 开放网关
+2026-12-23T13:17:03Z,first-passage,0.1.0,Enes Talha Günay,MIT,63029,"First-passage times of stochastic differential equations, without step-size bias"
+2026-12-23T13:19:34Z,tye-mcp,0.2.0,"Goove X Co.,Ltd.",Apache-2.0,198034,Design solid CAD parts with ty\e and save STEP files (MCP server)
