@@ -1,0 +1,59 @@
+created_at,package,version,author,license,size,summary
+2026-12-23T15:24:42Z,sweepgauge,0.2.0,SweepGauge contributors,MIT,1068962,"STEP assembly motion, interference, tolerance and thermal expansion screening for CAD and CI"
+2026-12-23T15:25:11Z,unnoticed,0.1.0,"""Algomix Inc."" <support@algomix.jp>",MIT,61256,Find serious regressions a Python project's tests would miss
+2026-12-23T15:25:38Z,farser,0.1.0,,MIT,26934390,"A fast PDF parser for search, written in Rust."
+2026-12-23T15:27:19Z,args-count,0.1.1,Nivedh Govil,MIT,5781,A lightweight Python command-line utility that counts how often each word appears in the arguments passed to it and prints the results sorted from lowest to highest frequency.
+2026-12-23T15:28:42Z,datalad-get-as-nifti,1.0.0,Duncan Mortimer <duncan.mortimer@ndcn.ox.ac.uk>,MIT,29187,DataLad extension to get DICOM files and convert to NIFTI
+2026-12-23T15:30:45Z,athena-query-toolkit,0.1.0a1,Jeff Gregory <jeffrey.s.gregory@icloud.com>,MIT,149049,Command line tools accessing Lakehouse data with options to save to HEC-DSS.
+2026-12-23T15:33:00Z,aprsd-joke-plugin,2.0.0,"""Walter A. Boring IV"" <waboring@hemna.com>","The MIT License (MIT) Copyright (c) 2025 Walter A. Boring IV Permission is hereby granted, free of…",7205168,APRSD Plugin to get new joke.
+2026-12-23T15:34:38Z,lipi-data,0.3.0,Arin Goel,MIT,53272,"All-in-one offline, zero-LLM cross-language retrieval engine (lipi-lid + normalization + transliteration + Argos Translate + CLI + GUI + web demo)."
+2026-12-23T15:35:36Z,vayrik-proof,0.1.0,Vayrik Labs,Apache-2.0,60562,"Test whether your coding agent's sandbox holds, using your own settings."
+2026-12-23T15:38:54Z,orqestra-inference,0.1.0,,Apache-2.0,32091,"Small, local-first model inference and serving SDK."
+2026-12-23T15:38:59Z,trackpin,0.1.0,TrackPin,MIT,14632,Stdlib-only Python 3.9+ SDK for the TrackPin Amazon price history & deal verdict API.
+2026-12-23T15:39:03Z,readerly,0.2.0,Jesús Navarrete,Apache-2.0,136923,Python port of Mozilla's Readability.js: extract the main content of a web page
+2026-12-23T15:39:37Z,pathspec-rs,0.1.0,Marc Sanz,MPL-2.0,5766474,Rust-accelerated drop-in backend for pathspec (gitignore-style matching)
+2026-12-23T15:40:38Z,vespera-lab,1.4.0,Ian Barda,MIT,844534,"Local test bench for LLM chatbots and tool-using agents in English, Russian and Romanian: rule-based checks, Wilson intervals, CI gate"
+2026-12-23T15:42:34Z,garminconnect-for-agents,0.1.0,Escoto,MIT,32755,Read-only Garmin Connect data for LLM agents. A command line proxy for the python-garminconnect library that prints JSON.
+2026-12-23T15:43:58Z,retrievix,0.1.0,Malcom Mudhungwaza,MIT,23590,"Build, publish and run Retrievix agents from Python."
+2026-12-23T15:44:19Z,auping-connect-bridge,1.0.0,,MIT,78323,Home Assistant / MQTT bridge for Auping motorized beds — reads and drives them over the Auping Connect module's local HTTP API.
+2026-12-23T15:46:09Z,ghostnet-ai,0.5.0,Fato07,MIT,15699513,"A pen-testing harness that leaves the decisions to the model, including what stays in its context."
+2026-12-23T15:46:26Z,kipia-signal,0.1.0,Ruslan Yuldashov,MIT,20263,"4-20 mA, 0-10 V and NAMUR NE 43 signal helpers for process instrumentation (KIPiA)"
+2026-12-23T15:48:16Z,beaconhunter,1.0.0,Samrudh Dwivedula,MIT,387472,"C2 beacon, session, DNS tunnel and TLS fingerprint detector for real packet captures"
+2026-12-23T15:48:52Z,nanogame,0.1.0,Ibrohim Xalilov,Apache-2.0,115301,"Easy games in Python: a circle, a loop, and you have a game. No dependencies."
+2026-12-23T15:48:55Z,gentoo-upgrade,1.0.0,James Cherti,GPL-3.0-or-later,45756,Upgrade Gentoo Linux.
+2026-12-23T15:49:47Z,silicore-dashboard,1.5.2,"Florent Valette, Philippe Thierry",Apache-2.0,556772,Dashboard and audit tools for silicore-toolkit
+2026-12-23T15:50:32Z,hermes-x402,0.1.0,Workflow Alpha,MIT,7180,Python client for Hermes Micro-Agent: 44 pay-per-call x402 micro-tasks for AI agents (USDC on Base).
+2026-12-23T15:53:43Z,vmboot,0.0.20261223155248,pyt3r,MIT,195160,Boot and update a small lab of Vagrant VMs from one inventory file.
+2026-12-23T15:55:18Z,cachonomics,0.1.0,Cachonomics contributors,MIT,60239,"Prompt-cache forensics for coding-agent sessions: find cache breaks, attribute their cost, and stop re-paying for context you already sent."
+2026-12-23T15:55:37Z,pyuqspice,0.1.0,Karol Niewiadomski <niewiadomski.k@wp.pl>,MIT,71053,Tools for uncertainty quantification and LTSpice simulation
+2026-12-23T15:55:43Z,cobolt-ai,0.0.1,CoBolt,Proprietary,7167,CoBolt AI Early Access CLI — check CoBolt endpoint reachability.
+2026-12-23T15:56:05Z,openzoa,0.0.1,,,1823,"OpenZoa: early placeholder release, under development."
+2026-12-23T15:58:00Z,anarn,0.1.0,Soklong HIM,Apache-2.0,29251,"Khmer language tools in one place: normalization, clusters and numbers."
+2026-12-23T15:59:53Z,zoachain,0.0.1,,,1826,"zoachain: early placeholder release, under development."
+2026-12-23T15:59:54Z,openzoa-cli,0.0.1,,,1862,"openzoa-cli: early placeholder release, under development."
+2026-12-23T15:59:54Z,openzoa-sdk,0.0.1,,,1862,"openzoa-sdk: early placeholder release, under development."
+2026-12-23T15:59:54Z,ozoa,0.0.1,,,1781,"ozoa: early placeholder release, under development."
+2026-12-23T15:59:54Z,zoachain-cli,0.0.1,,,1873,"zoachain-cli: early placeholder release, under development."
+2026-12-23T15:59:54Z,zoachain-sdk,0.0.1,,,1875,"zoachain-sdk: early placeholder release, under development."
+2026-12-23T16:03:46Z,jarvis-ai-os,2.0.2,,,231472,"Jarvis AI OS — Unified CLI, Web App, and Two-Lane Execution Bridge"
+2026-12-23T16:06:03Z,django-package-kit,0.1.1,pascalalm <contact@pascalalm.fr>,BSD-3-Clause,77452,"What a reusable Django package declares and checks: its settings, its check codes and their report, its place in the OpenAPI schema"
+2026-12-23T16:06:05Z,candler-evaluator,0.2.0,CrackingShells,AGPL-3.0-or-later,107001,Helper for writing Candler evaluator plug-ins in Python
+2026-12-23T16:06:24Z,ansi-footer,0.5.0,Javier Escalada Gómez,BSD-3-Clause-Clear,110423,ANSI terminal status bars and progress widgets for Python
+2026-12-23T16:07:12Z,tenko-kernel,0.1.0,Vina Works,AGPL-3.0-only,21297,"A package of tenko, the DPE for code (an energy-label-style F-to-A grade): the shared vocabulary (axes, severities, letters), the errors shown to the user and the clock. Standard-library Python only."
+2026-12-23T16:07:14Z,tenko-audit,0.2.0,Vina Works,AGPL-3.0-only,365366,"A package of tenko, the DPE for code (an energy-label-style F-to-A grade): disposable copy of the repository, scanners, merging and masking of findings. It computes no grade."
+2026-12-23T16:07:16Z,tenko-grading,0.1.0,Vina Works,AGPL-3.0-only,85167,"A package of tenko, the DPE for code (an energy-label-style grade): the F-to-A grade, with its public taxonomy, its weights and its cause texts."
+2026-12-23T16:07:17Z,tenko-proofs,0.1.0,Vina Works,AGPL-3.0-only,18239,"A package of tenko, the DPE for code (an energy-label-style F-to-A grade): what proves that an issue is fixed."
+2026-12-23T16:07:37Z,pimatika,0.1.0,Kionowo <support@pimatika.dev>,BUSL-1.1,11946694,In-process Python binding for the pimatika egress enforcer (Rust)
+2026-12-23T16:08:33Z,pts-transfer,0.1.2,,Apache-2.0,93635,"Fast, secure local-network file transfer with a web UI, QR sharing, parallel chunked TCP and reliable UDP"
+2026-12-23T16:09:05Z,loghawk,1.0.0,Samrudh Dwivedula,MIT,203585,"SOC log triage engine: ATT&CK-mapped detections, scored alerts and incident tickets over real public logs"
+2026-12-23T16:09:10Z,phishscope,1.0.1,Samrudh Dwivedula,MIT,241591,"Phishing email triage: header authentication, IOC extraction, risk scoring and analyst verdicts"
+2026-12-23T16:10:47Z,wavez,0.1.0,Michal Zatloukal,MIT,448321,Simulation of light propagation in multimode graded-index (GRIN) fibres
+2026-12-23T16:12:36Z,agentship-memory,0.0.5,,Apache-2.0,32237,"Short-term and long-term memory contracts, built-in stores (in-memory, Postgres/pgvector, Mem0), and conformance kit for AgentShip."
+2026-12-23T16:12:37Z,cheapchat,0.1.0,,MIT,51782,"Official Python client for the cheapChat API — DMs, comments, automations and publishing on Instagram and Facebook."
+2026-12-23T16:13:06Z,wskills,0.1.0,wrran,MIT,6994,Manage and install agent skills.
+2026-12-23T16:14:57Z,forex-factory-calendar,2.1.0,Fizah Khalid,MIT,71067,"Forex Factory economic calendar in Python: events as dicts, CSV or JSON, with Discord, Telegram and webhook alerts"
+2026-12-23T16:16:20Z,fancy-mlm,0.1.0,Particle Academy,MIT,190804,"Multi-level referral engine: compensation plans that pay up unilevel, binary and matrix trees, plus referral codes, scan logging and permanent, audited sponsor attribution. Standard library only."
+2026-12-23T16:16:22Z,fancy-x-files,0.1.0,Particle Academy,MIT,95303,"The well-known files a web app owes bots and agents: robots.txt, security.txt, llms.txt, humans.txt, sitemap.xml and ai.txt, plus a default-open robots.txt evaluator for scrapers. Standard library on…"
+2026-12-23T16:17:37Z,mcp-ai-guardrails,0.3.0,Matei De Saint Leger,MIT,14637,"Zero-dependency MCP server exposing 9 deterministic AI security, compliance & SEO guardrails via RapidAPI."
+2026-12-23T16:18:58Z,traxagent,0.1.0,Iter8.42 AI Labs,MIT,144660,"Flags likely secrets and risky permissions in Claude Code, Cursor and MCP setups. Runs locally."
+2026-12-23T16:20:02Z,loomgrid-algos,3.2.4,LoomGrid <noreply@example.com>,MIT,135413,"C&I energy storage sizing algorithms — TOU tariff periods, charge/discharge space, LP/MILP dispatch, NPV/IRR/payback, load profile generation"
