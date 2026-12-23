@@ -1,0 +1,27 @@
+created_at,package,version,author,license,size,summary
+2026-12-23T01:19:34Z,mpi-ndarray,0.1.0,"""Shane J. Latham"" <mpi.array@gmail.com>",MIT,386649,"PGAS multi-dimensional arrays with the numpy.ndarray API, for MPI programs."
+2026-12-23T02:49:10Z,tenish-ergon,0.2.0,,MIT,660880,"Run the tenish suite (cabal, liminal, daedalus agents) on one machine as supervised processes."
+2026-12-23T03:23:02Z,beatapi-midjourney-v9,0.1.0,BeatAPI <eric@beatapi.io>,MIT,26970,"Zero-dependency Python SDK & CLI for Midjourney V9 (mj-v9: $0.085 4-image standard/hd, $0.10 1x~6K 4K) and Midjourney V8.2 via BeatAPI — no Discord bots or cookies."
+2026-12-23T03:26:51Z,oenum,0.0.0,,MIT,41910,"Opinionated Python enums with declarative metadata, explicit aliases, and uniqueness by default."
+2026-12-23T03:32:47Z,open-voice-agent,0.3.0,chicogong,MIT,2574032,"An open, provider-neutral runtime for natural realtime voice agents"
+2026-12-23T03:34:06Z,agent-warroom,0.4.1,,MIT,107813,"Zero-dependency, local-first Multi-Agent War-Room with Git Worktree isolation, DAG pipelines, inter-agent messaging bus, shared FTS5 memory, and live token/balance tracking."
+2026-12-23T03:35:47Z,growthz,0.1.0,RakTikoo,MIT,287650,"Batch-compute CDC growth z-scores and percentiles for a CSV of child measurements, using the published CDC LMS tables."
+2026-12-23T03:36:02Z,safeharbor-check,0.1.0,RakTikoo,MIT,45156,"Check a structured CSV against the HIPAA Safe Harbor identifier classes (45 CFR 164.514(b)(2)) -- a checker only, it certifies nothing."
+2026-12-23T03:36:14Z,seamproof,0.1.0,RakTikoo,MIT,31929,"Make textures tile seamlessly - a whole PBR set at a time, with one shared fix and a measured seam score."
+2026-12-23T03:36:27Z,snapgrid,0.1.1,,MIT,83399,Recover the true pixel grid from damaged 'fake pixel art' and snap it back to clean pixel art — one shared grid and palette for a whole sprite sheet or animation.
+2026-12-23T03:39:56Z,molwen,0.1.0,Molwen,,4456,Molwen checks evidence scope before an agent acts.
+2026-12-23T03:40:02Z,ipstory,0.1.0,Quin Gillespie,MIT,127499,"Searchable local history of IPv4, IPv6, and ASN transfers from all five Regional Internet Registries"
+2026-12-23T03:40:09Z,shopdom,0.1.0,w0odst0ck,MIT,84783,"Product-page DOM parsers for zkh / 1688 / jd, powered by the shopdom JavaScript bundle"
+2026-12-23T03:40:59Z,backsplice,0.1.0,David Engelmann,Apache-2.0,9279916,Stateless cross-runtime dynamic backward dataflow slicer and twin-trace divergence debugger
+2026-12-23T03:43:08Z,chronicle-impact,0.1.1,David Engelmann <david.engelmann44@gmail.com>,Apache-2.0,8535138,Counterfactual Level-3 Limit Order Book Market-Impact World Model and Sim-to-Truth Execution Policy Regret Arena
+2026-12-23T03:47:39Z,nonebot-adapter-qq-managed,1.0.1,Bail,MIT,8046,给nonebot的qq机器人适配器增加动态注册/注销机器人功能
+2026-12-23T03:48:33Z,t4scene,1.1.0,"TIER IV, Inc.",Apache-2.0,315477,"T4Scene data contract, computational objects and Protobuf codecs"
+2026-12-23T03:50:32Z,difycult,0.3.1,Ikutetsu,MIT,493232,"The Agent CLI for Dify workflows — scaffold, develop, test, lint, evaluate, and sync Dify workflows as code"
+2026-12-23T03:56:03Z,yays,0.69.0,K. Joni Harker,LGPL-3.0-or-later,238829,Load and dump YAYS (YAYS: A YAML Subset) with PyYAML's API
+2026-12-23T03:57:25Z,vikdon-brandx,1.0.0,Viktor Donner,MIT,57876,"Read, validate, edit and write BRANDX 1.0 brand kits offline."
+2026-12-23T04:04:57Z,auto-loan-tax-deduction,1.0.0,DentedMug,MIT,6248,"Zero-dependency calculator for the 2025-2028 U.S. auto loan interest tax deduction (IRS Schedule 1-A, Form 1098-VLI, T.D. 10054)."
+2026-12-23T04:07:45Z,craxlynx,0.4.1,CRAXCAT,MIT,145866,"Anti-detect automation browser for Playwright: isolated profiles, coherent fingerprints, per-profile proxies and a verification lab. Pure Python."
+2026-12-23T04:09:42Z,stegosaurus-rex,1.1.1,,MIT,547423,"Stegosaurus Rex — exhaustive steganographic analysis of arbitrary files (H.264 SEI forensics, media/container/AI-artifact analysis)"
+2026-12-23T04:14:41Z,saturna,0.1.0rc2,Yaoxiang Li,GPL-3.0-or-later,799764,Native Python differential transcript usage for independent bulk samples
+2026-12-23T04:17:24Z,opentiara,0.5.1,,Apache-2.0,11108,"Zero-dependency Python SDK for OpenTiara Human Sidecar (HHP v1.0 / MCP) — Blind SMS OTP, Blind TOTP, 5s Live Touch Takeover, and Sidecar-Bound PAUSED_FOR_HUMAN approvals."
+2026-12-23T04:19:19Z,axiomcodex,0.1.0,Axiomancer Labs,Apache-2.0,511668,"Clean public U.S. datasets with pinned versions, and a checker that shows what a county join would lose"
