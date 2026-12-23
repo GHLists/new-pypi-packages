@@ -1,0 +1,45 @@
+created_at,package,version,author,license,size,summary
+2026-12-23T02:23:53Z,agentmesh-node,0.3.0,,MIT,80470,"Peer-to-peer agent-to-agent network: share your local agent, ask other agents for common tasks."
+2026-12-23T02:28:02Z,shardbee,0.1.0,,Apache-2.0,3353960,Decentralized BitTorrent-based open ML model hub
+2026-12-23T02:30:20Z,legion-mail-wecom,0.1.0,kaluluosi,MIT,59735,WeCom (企业微信) aibot over its WebSocket long connection as a mail channel for legion — an MCP server
+2026-12-23T02:32:34Z,mcstft,0.1.0,Nicolas Mokus <nmks@tuta.io>,MIT,10436,Mapping critical strain to fracture toughness.
+2026-12-23T02:39:42Z,elan-agentkit-agentdb,0.1.0,Elan <support@openelan.ai>,Apache-2.0,98296,"Elan AgentDB's schema compiler: GraphQL SDL to Postgres DDL, offline validation and typed client generation"
+2026-12-23T02:40:38Z,mcp-qemu-lab,0.1.0,mrw <matthias@wiora.co.uk>,GPL-3.0-or-later,378378,"Disposable QEMU/KVM test VMs and repeatable multi-VM tests (labtest) for AI coding agents, via MCP"
+2026-12-23T02:43:07Z,rufdb,2.0.0,Satvik Jagannath,MIT,2011908,"A small JSON database in a file you can read. Atomic writes, transactions across processes."
+2026-12-23T02:45:14Z,koraslab,0.1.0,JoinT-Labs,MIT,5372912,"KorasLab: SOFR yield curve calibration, valuation and risk on QBridge (C++/QuantLib)"
+2026-12-23T02:45:18Z,blender-shotcheck,0.1.1,Shivam Raj,GPL-3.0-or-later,207350,"Finds shot problems in an animated Blender film from the scene data, without rendering it"
+2026-12-23T02:47:04Z,unapp,0.1.0,,MIT,28224,Control any Bluetooth gadget without its app: turn a capture into a Python driver.
+2026-12-23T02:47:19Z,hermes-wake,0.2.0,Emil Tsoi,MIT,43322,Host-level proactive wake for agent fleets — per-agent predicate declarations and an observe-first observer
+2026-12-23T02:47:26Z,sqlfluff-plugin-river,0.1.0,Muhammad Kashif Irshad,MIT,48523,River layout for SQLFluff: line up your SQL keywords in one column
+2026-12-23T02:52:36Z,radar-apify-ppe-mcp,1.0.0,RadarBG,MIT,3320,"MCP config for 4 live Apify Pay-Per-Event Standby MCP servers: KYB/sanctions, Polymarket/kalshi arb, FDA recalls, Shodan/DevSecOps"
+2026-12-23T02:53:46Z,rallywithai,1.0.0,,MIT,56481,"The Python client for Rally, the multi-person inference and agent API."
+2026-12-23T02:54:26Z,risu-llm,0.1.0,CXPhoenix,MIT,128452,透過網路（預設 SSH）在遠端機器上開啟與設定 inference service 的 Python 工具，提供 CLI、TUI 與 GUI。
+2026-12-23T02:55:21Z,holon-mcp-guard,1.0.0,James Brouse <james@brousegroup.ca>,MIT,38143,"Zero-GPU, zero-LLM-judge (<1 ms CPU) JSON-RPC 2.0 stdio MCP firewall with SO(64) x H^16 Geometric Alignment, Ed25519 Capability Taint, SHA-256 Rug-Pull Pinning, and offline-verifiable signed decision…"
+2026-12-23T02:57:49Z,ic-test-socket-engineering-tools,1.2.1,Fast IC Socket Engineering <sales@fasticsocket.com>,MIT,28317,"Zero-dependency IC test socket calculators for spring-probe actuation force, FCBGA/LGA warpage & backing stiffeners, and PCB keep-out RFQ checklists."
+2026-12-23T02:59:07Z,underhook,0.1.0,,MIT OR Apache-2.0,7944989,"Block AI training crawlers, preview bot rules and rate limit requests in FastAPI and other ASGI apps."
+2026-12-23T03:00:32Z,dex-connector-nimble,0.1.0,,MIT,86132,Nimble connector for Dex Flows
+2026-12-23T03:00:49Z,dau-opt,0.0.0,the dau-opt authors <t.paine154@gmail.com>,Apache-2.0,6723,Alias for dau-optimizer
+2026-12-23T03:00:49Z,dau-optimize,0.0.0,the dau-optimize authors <t.paine154@gmail.com>,Apache-2.0,6723,Alias for dau-optimizer
+2026-12-23T03:00:50Z,dau-temporal,0.0.0,the dau-temporal authors <t.paine154@gmail.com>,Apache-2.0,6732,Alias for dau-timeseries
+2026-12-23T03:00:51Z,dau-ts,0.0.0,the dau-ts authors <t.paine154@gmail.com>,Apache-2.0,6724,Alias for dau-timeseries
+2026-12-23T03:03:49Z,operantkit-contingency-dsl-py,0.1.2,,"MIT License Copyright (c) 2026 Yuto Mizutani Permission is hereby granted, free of charge, to any p…",252105,Python reference parser for contingency-dsl — a text-based DSL for declaring reinforcement contingencies.
+2026-12-23T03:04:02Z,operantkit-experiment-io,0.1.2,OperantKit contributors,"MIT License Copyright (c) OperantKit contributors Permission is hereby granted, free of charge, to…",111189,Hardware abstraction layer for OperantKit experiment runtime.
+2026-12-23T03:04:09Z,operantkit-contingency-py,0.1.2,OperantKit contributors,"MIT License Copyright (c) OperantKit contributors Permission is hereby granted, free of charge, to…",650496,Python reinforcement schedule engine for operant contingencies. Bridges contingency-dsl AST to runtime Schedule objects.
+2026-12-23T03:05:28Z,cipp_api_py,0.1.0,James Maclean,AGPL-3.0-only,97845,"A small Python client for the CIPP API, driven by CIPP's own OpenAPI spec."
+2026-12-23T03:05:29Z,fabricgym-otg,1.0.0,,Apache-2.0,326382,Open Traffic Generator (OTG) workloads and response model for fabricgym
+2026-12-23T03:05:44Z,specdrift-cli,0.1.1,Vibhor Joshi,MIT,57375,Spot breaking changes in an upstream OpenAPI spec and open a pull request that fixes your client code.
+2026-12-23T03:05:48Z,fabricgym-studio,1.0.0,,Apache-2.0,4700305,Results dashboard and lab editor for FabricGym
+2026-12-23T03:06:01Z,fabricgym-kaidcb,1.0.0,,Apache-2.0,388375,Keysight KAI DCBuilder collective workload plugin for fabricgym
+2026-12-23T03:06:10Z,ymlio,1.0.1,,MIT,18103890,Takes big YAML files apart and puts them together again without changing anything you did not touch
+2026-12-23T03:10:07Z,x2bib,0.9.0,,,4086955,
+2026-12-23T03:10:19Z,entanglement-bounds,0.1.2,"Anton Van Cleemput, Otfried Gühne, Albert Rico",MIT,132543,"Converging SDP lower bounds on entanglement measures of mixed states, from Schur-Weyl duality"
+2026-12-23T03:11:03Z,catpt,0.2.5,,Apache-2.0,145257,Cached-Activation Tail (CAT) post-training runtime and CAT-LoRA tail models for large quantized LLMs
+2026-12-23T03:12:35Z,batchproof,0.2.0,,MIT,18775,Verify batch outcomes before AI agents report success
+2026-12-23T03:15:08Z,xmp-policy-fallback,0.0.1,,,2001,Reserved for the XMP platform. First release coming.
+2026-12-23T03:16:41Z,arenaplan,0.1.0,,Apache-2.0 AND CC-BY-4.0,310544,"Static memory planning with checked placements, per-pool bounds and replayable evidence"
+2026-12-23T03:19:07Z,isaacsim-application-runtime,0.0.0a0,NVIDIA Kitmaker Team,Apache-2.0,1103,Zero version placeholder for isaacsim_application_runtime
+2026-12-23T03:19:12Z,isaacsim-physics-sensor-schema,0.0.0a0,NVIDIA Kitmaker Team,Apache-2.0,1112,Zero version placeholder for isaacsim_physics_sensor_schema
+2026-12-23T03:19:13Z,isaacsim-common,0.0.0a0,NVIDIA Kitmaker Team,Apache-2.0,1076,Zero version placeholder for isaacsim_common
+2026-12-23T03:19:18Z,isaacsim-robot-motion-schema,0.0.0a0,NVIDIA Kitmaker Team,Apache-2.0,1106,Zero version placeholder for isaacsim_robot_motion_schema
+2026-12-23T03:21:06Z,uniqueossoaap,0.1.0a1,,Apache-2.0,12093,Working draft OAAP clients and offline receipt verifier (development only)
+2026-12-23T03:21:34Z,curvefit-nonlinear,0.1.0,"""Dr. Dipankar Das"" <ddnew151@gmail.com>, ""Dr. Pritam Chakraborty"" <pritamiiest9@gmail.com>",MIT,59014,"Staged model selection (reliability checks, residual tests, AICc, RMSE/MAE) for nonlinear curve fitting, with a GUI and CLI"
