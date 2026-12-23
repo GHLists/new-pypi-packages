@@ -1,0 +1,62 @@
+created_at,package,version,author,license,size,summary
+2026-12-23T11:19:24Z,gamma-sdk,0.0.1,,,893,Placeholder (rotsquat occupation)
+2026-12-23T11:20:08Z,spanish-pii,0.1.0,Carlos Fuentes Navarro,MIT,11823861,"Find and pseudonymize Spanish personal identifiers (DNI, NIE, IBAN, NSS...) in CSV, Parquet and text, with a C++ scanner."
+2026-12-23T11:23:22Z,dagsleuth,0.1.0,Mouad Ait Ha,Apache-2.0,25592,An AI on-call engineer for Apache Airflow. This release: find the failing part of a task log.
+2026-12-23T11:26:04Z,py-crcrsa,0.1.0,Jose Eduardo Perez Najar,MIT,37835,Wavelet-based analysis of cardiorespiratory coupling and respiratory heart rate variability from ECG signals
+2026-12-23T11:28:32Z,backtest-lab,0.3.0,,MIT,230825,Backtesting platform that tests whether a strategy is overfit
+2026-12-23T11:29:40Z,zondex,1.0.0,BuildTM LLC <support@zondex.io>,MIT,24247,"Official Python SDK for the Zondex website technology API: technographics lookup, bulk domain enrichment and lead list export"
+2026-12-23T11:31:46Z,communiktor,1.0.0,Communiktor,MIT,39012,"Send and receive WhatsApp messages, verification codes and payment links with the Communiktor API."
+2026-12-23T11:32:51Z,manjeet-prism,0.1.2,Manjeet <manjeet@example.com>,MIT,38484,"Zero-dependency colorful terminal styling, Unicode fonts, giant block text, list/dict highlighting, and animations."
+2026-12-23T11:38:31Z,paymos-pandas,1.0.0,"Alex Volkov <alex@paymos.io>, Paymos Labs <support@paymos.io>",MIT,165754,"Production-grade Python/pandas analytics, exact-Decimal invoice reconciliation, and batch webhook verification for Paymos (USDT, USDC, USD1, DAI, and gold-backed XAUT across 13 mainnet networks)"
+2026-12-23T11:38:34Z,causilo-explainer,0.1.0,"""Nums AI Inc."" <contact@nums.world>",Apache-2.0,113179,"Explain Causilo predictions with feature and context effects, scenarios and counterfactuals"
+2026-12-23T11:38:41Z,re-omed,0.1.2,Siddharth B N,GPL-3.0-or-later,108872,Local narrated web UI walkthroughs with video and subtitles
+2026-12-23T11:39:49Z,ai-visibility-audit,0.4.0,Moayad Elganzory,MIT,115765,"Audit how visible a website is to AI answer engines (ChatGPT, Claude, Gemini, Perplexity) — AEO/GEO checks with English and Arabic reports. Zero dependencies, CLI + MCP server + GitHub Action."
+2026-12-23T11:40:24Z,hypothesis-paymos,1.0.0,Alex Volkov <alex@paymos.io>,MIT,215801,"Hypothesis property-based testing strategies for Paymos Merchant API v1, webhooks, Hosted Checkout URLs, RFC 9457 ProblemDetails, and secret redaction"
+2026-12-23T11:40:39Z,faker-paymos,1.0.0,Alex Volkov <alex@paymos.io>,MIT,197602,"Faker community provider for Paymos Merchant API v1 test fixtures, webhooks, Hosted Checkout URLs, RFC 9457 ProblemDetails, and secret redaction"
+2026-12-23T11:40:40Z,saude-br,0.8.0,vstiago,MIT,447047,"Ferramentas determinísticas, 100% offline-first (PWA) e Zero-PII para acesso à saúde no Brasil: medicamentos (ANVISA/CMED/RENAME/Farmácia Popular), rede SUS (CNES), planos de saúde (ANS) e vacinação…"
+2026-12-23T11:41:37Z,wisen-agentforensics,0.1.0,"Kannan Wisen (Kannan Subash), Gym Prathap",MIT,375952,"Understand why your AI agents fail: evidence-backed forensic investigation of OpenAI, Claude and custom agent traces."
+2026-12-23T11:41:49Z,python-can-silkit,0.1.0,Janosch Meyer <janosch.code@proton.me>,MIT,54216,Unofficial python-can interface for SIL Kit CAN networks
+2026-12-23T11:42:50Z,robotframework-paymos,1.0.0,Paymos Labs <support@paymos.io>,MIT,131588,"Official zero-dependency Robot Framework library for Paymos custodial crypto payments, sandbox simulations, and X-Webhook-Signature verification"
+2026-12-23T11:43:03Z,pretix-paymos,1.0.0,Paymos Labs <support@paymos.io>,MIT,162565,"Paymos crypto payment provider plugin for pretix (USDT, USDC, USD1, DAI, and gold-backed XAUT across 13 mainnet networks)"
+2026-12-23T11:43:11Z,niquests-paymos,1.0.0,Paymos Labs <support@paymos.io>,MIT,311318,"Niquests extension for the Paymos Merchant API v1: HMAC-SHA256 AuthBase, sync/async HTTP/2 multiplexed sessions, and constant-time webhook verifier"
+2026-12-23T11:43:15Z,cad-assembly,0.1.0,,MIT,85747,"Build CAD assemblies in Python and export them to STEP, without a geometry kernel"
+2026-12-23T11:43:21Z,nezumi,1.0.0,coderaiser,MIT,41274,AI powered linter for Python: names inline expressions with a local LLM and extracts them
+2026-12-23T11:43:57Z,llm-echo-rs,0.1.0,ftnext,Apache-2.0,4902017,Rust implementation of the llm-echo debug plugin
+2026-12-23T11:45:08Z,lektor-paymos,1.0.0,Paymos Labs <support@paymos.io>,MIT,85434,Official Paymos custodial crypto payment plugin for Lektor CMS static sites
+2026-12-23T11:45:15Z,django-payments-paymos,1.0.0,Alex Volkov <alex@paymos.io>,MIT,257889,Hardened Paymos Hosted Checkout & webhook payment backend for django-payments (4 stablecoins + gold-backed XAUT across 13 mainnet deposit networks)
+2026-12-23T11:45:15Z,spark-paymos-connector,1.0.0,Paymos Labs <support@paymos.io>,MIT,328631,"Apache Spark 4.0 Python DataSource API, Structured Streaming deposit watermark reader, and DataFrame webhook verifier for the Paymos Merchant API v1"
+2026-12-23T11:46:38Z,fieldlock,1.2.0,Sai Kamal Kumar Kadarla,MIT,194025,"FieldLock — Lock correct fields. Fill only what's new. Update AI-extracted records when the form changes, without redoing everything."
+2026-12-23T11:47:17Z,trio-paymos,1.0.0,Alex Volkov <alex@paymos.io>,MIT,276609,"Idiomatic Trio structured-concurrency async client, invoice settlement watcher, and webhook verifier for the Paymos Merchant API v1"
+2026-12-23T11:47:20Z,iotdb-paymos-sink,1.0.0,Paymos Labs <support@paymos.io>,Apache-2.0,399935,Zero-dependency Python 3.10+ Apache IoTDB 1.3+/2.0+ time-series telemetry sink and hardened webhook receiver for Paymos Merchant API v1
+2026-12-23T11:47:46Z,daft-paymos,1.0.0,Paymos Labs <support@paymos.io>,MIT,350362,"Daft DataFrame connector, vectorized UDFs, exact-Decimal settlement analytics, and zero-dependency Python 3.10+ toolkit for Paymos Merchant API v1"
+2026-12-23T11:48:59Z,caspary,0.0.1,,,2397,Caspary: finds rules that contradict each other (package reservation)
+2026-12-23T11:49:02Z,chandrayaan,0.0.1,Falcon Informatics <info@falconinformatics.com>,GPL-3.0-or-later,29700,"Lunar science, astronomical calculations, planetary research and Moon data analysis in Python."
+2026-12-23T11:49:45Z,mdit-py-paymos,1.0.0,Paymos Labs <support@paymos.io>,MIT,299531,XSS-hardened markdown-it-py plugin and zero-dependency Python 3.10+ server webhook/API toolkit for Paymos Merchant API v1
+2026-12-23T11:49:55Z,llm-tools-paymos,1.0.0,Alex Volkov <alex@paymos.io>,MIT,190437,"Hardened Paymos Toolbox plugin for the llm CLI (server time, custodial balances, invoices, catalog, and constant-time webhook verification)"
+2026-12-23T11:50:04Z,pyramid-paymos,1.0.0,"Alex Volkov <alex@paymos.io>, Paymos Labs <support@paymos.io>",MIT,170339,"Fail-closed Paymos webhook verification tween, Configurator directives, HMAC-SHA256 API signer, and RFC 9457 ProblemDetails helpers for Pyramid 2.x"
+2026-12-23T11:51:19Z,chandrama,0.0.1,Falcon Informatics <info@falconinformatics.com>,GPL-3.0-or-later,29844,"Lunar science, astronomical computing, Moon phases and Moon-related research in Python."
+2026-12-23T11:52:01Z,drf-paymos-auth,1.0.0,"Alex Volkov <alex@paymos.io>, Paymos Labs <support@paymos.io>",MIT,179502,"Fail-closed Django REST Framework authentication, permissions, webhook verifier, replay stores, RFC 9457 ProblemDetails, and HMAC-SHA256 API signer for Paymos"
+2026-12-23T11:52:01Z,httpx-paymos,1.0.0,"Alex Volkov <alex@paymos.io>, Paymos Labs <support@paymos.io>",MIT,183046,"Idiomatic httpx.Auth HMAC-SHA256 signer, sync/async HTTPX clients, and webhook verifier for the Paymos Merchant API v1 (USDT, USDC, USD1, DAI, and gold-backed XAUT across 13 mainnet networks)"
+2026-12-23T11:52:11Z,aiohttp-paymos,1.0.0,"Alex Volkov <alex@paymos.io>, Paymos Labs <support@paymos.io>",MIT,161292,"Async aiohttp client and aiohttp.web webhook verification middleware for the Paymos Merchant API v1 (USDT, USDC, USD1, DAI, and gold-backed XAUT across 13 mainnet networks)"
+2026-12-23T11:55:40Z,neetechs-ui,0.1.0,,MIT,13106,Neetechs design tokens and Qt Widgets theme adapters (generated from Neetechs_Design_System).
+2026-12-23T11:56:47Z,worldtrace,0.1.0,"WorldTrace Contributors, rk0604",MIT,131351,"Open-source, plug-and-play PyTorch toolkit for explainable AI (XAI) and mechanistic diagnostics of world models and JEPAs."
+2026-12-23T11:57:39Z,gm-soups,0.0.0a1,Globus Medical,LicenseRef-Proprietary,1887,Reserved name. Globus Medical internal package; not distributed on PyPI.
+2026-12-23T11:59:31Z,vektorran,0.1.0,"Gustavo Domingos, The VektorRAN contributors",Apache-2.0,3776639,"Open-source, vectorized system-level simulator for 5G/6G radio access networks (RRM / scheduling / DRL research)."
+2026-12-23T11:59:38Z,gm-venv,0.0.0a1,Globus Medical,LicenseRef-Proprietary,1874,Reserved name. Globus Medical internal package; not distributed on PyPI.
+2026-12-23T12:00:26Z,pr-risk-lens,0.1.0,Rasmi Ranjan Sahoo,MIT,20136,"Zero-LLM deterministic git diff summarizer that classifies risky changes (migrations, CI edits, deleted tests, unsafe patterns) into a PR checklist."
+2026-12-23T12:00:30Z,cross-agent-bus,0.5.1,Rasmi Ranjan Sahoo <158201819+rasmis1235@users.noreply.github.com>,MIT,149508,"Live multi-agent mediator for Antigravity, Claude, ChatGPT, Cursor, and CLI agents with atomic task handoffs, workspace path locks, cross-agent inbox, shared memory, changelog, MCP server, and live w…"
+2026-12-23T12:00:33Z,pyd-doctor,0.1.0,Rasmi Ranjan Sahoo <158201819+rasmis1235@users.noreply.github.com>,MIT,42807,"Zero-dependency Windows .pyd/.dll import & ABI diagnostic CLI for WinError 126, 127, 193, os.add_dll_directory() traps, VC++ runtimes, OpenMP, and CUDA wheels."
+2026-12-23T12:02:00Z,gm-sevenzip,0.0.0a1,Globus Medical,LicenseRef-Proprietary,1921,Reserved name. Globus Medical internal package; not distributed on PyPI.
+2026-12-23T12:03:16Z,agent-governance-sdk,0.1.2,Shreyansh Sharma <shreyanssh31@gmail.com>,Apache-2.0,153404,Privacy-safe governance evidence instrumentation for AI agents and Python workflows.
+2026-12-23T12:03:29Z,chebhelmholtz,0.1.0,A. S. Amari Rabah,MIT,34315,"Spectral solver for the Poisson and Helmholtz equations in 1D, 2D and 3D boxes"
+2026-12-23T12:04:50Z,parlam-tms-contenthub-sdk,1.0.0,Parlam,Apache-2.0,134830,"Python client for the Parlam TMS Content Hub public API. Authenticates with the Content Hub token alone: the zone inside the token resolves the address, so there is nothing else to configure."
+2026-12-23T12:04:52Z,bop-santacruz-mcp,0.1.0,,EUPL-1.2,64189,MCP server for the Boletín Oficial de la Provincia de Santa Cruz de Tenerife (BOP): structured data with verifiable citations.
+2026-12-23T12:06:27Z,kalenderjawa,0.1.2,Zainal Nuzuli,MIT,8913,"Weton, pasaran, dan neptu dari tanggal Masehi, offline, tanpa dependensi."
+2026-12-23T12:07:56Z,yt-proxy,0.1.1,,,9191,Loopback HTTP CONNECT proxy for YouTube and its media hosts
+2026-12-23T12:14:09Z,euler-capital,0.1.0,,MIT,33459,"Financials, KPIs and valuations of public SaaS companies, from Euler"
+2026-12-23T12:14:43Z,neuratrace,0.1.0,,Apache-2.0,2851573,Inspect PyTorch modules and diagnose training batches in a local browser.
+2026-12-23T12:15:50Z,mushroomnet,1.0.0,IamTian-Zi,Apache-2.0,2727478,"Compact online associative memory with a C++17 CPU core, NumPy API and optional PyTorch support"
+2026-12-23T12:16:17Z,evidenarc,0.2.0.dev0,,MIT,181795,Runtime authorization and reproducible adversarial testing for AI coding agents
+2026-12-23T12:16:33Z,oxiport-tldextract,0.1.0,,BSD-3-Clause,2785098,Rust-powered drop-in replacement for tldextract
+2026-12-23T12:17:11Z,fincatch-mcp,0.1.0,,MIT,62040,FinCatch point-in-time financial research and filing verification tools for MCP-compatible agents
+2026-12-23T12:17:37Z,oddfellow,0.0.1,Nashit,,2486,Placeholder for a project in development. Contains no functionality yet.

@@ -1,62 +1,41 @@
 {
   "list": {
-    "count": 54,
-    "from": "2026-12-23T10:22:03.492014Z",
-    "path": "data/new-packages-2026-12-23T11-19-23-659666Z.csv",
-    "to": "2026-12-23T11:19:23.659666Z"
+    "count": 61,
+    "from": "2026-12-23T11:19:23.659666Z",
+    "path": "data/new-packages-2026-12-23T12-18-49-811455Z.csv",
+    "to": "2026-12-23T12:18:49.811455Z"
   },
   "pending": [
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-23T09:27:50Z",
       "package": "CPP-SysMLv2",
       "since": "2026-12-23T09:20:22.248545Z",
       "version": null
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-23T10:39:57Z",
       "package": "aaep-orca-bridge",
       "since": "2026-12-23T10:22:03.492014Z",
       "version": null
     },
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-23T09:06:23Z",
       "package": "adversashield",
       "since": "2026-12-23T08:22:24.904113Z",
       "version": "0.1.0"
     },
     {
-      "attempts": 4,
-      "created_at": "2026-12-23T08:01:55Z",
-      "package": "perfgym-pi",
-      "since": "2026-12-23T07:21:11.737235Z",
-      "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-23T07:33:27Z",
-      "package": "tg-sync-flash-90",
-      "since": "2026-12-23T07:21:11.737235Z",
-      "version": "0.1.1"
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-23T07:37:33Z",
-      "package": "tg-sync-flash-91",
-      "since": "2026-12-23T07:21:11.737235Z",
-      "version": "0.1.0"
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-23T08:06:06Z",
-      "package": "tg-sync-flash-93",
-      "since": "2026-12-23T07:21:11.737235Z",
-      "version": "0.1.0"
+      "attempts": 1,
+      "created_at": "2026-12-23T11:49:25Z",
+      "package": "panjo",
+      "since": "2026-12-23T11:19:23.659666Z",
+      "version": "0.0.1"
     }
   ],
-  "serial": 45588627,
+  "serial": 45591635,
   "source_truncated": false,
-  "window": "2026-12-23T11:19:23.659666Z"
+  "window": "2026-12-23T12:18:49.811455Z"
 }
