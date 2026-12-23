@@ -1,20 +1,12 @@
 {
   "list": {
-    "count": 58,
-    "from": "2026-12-23T15:23:57.715372Z",
-    "path": "data/new-packages-2026-12-23T16-20-34-771576Z.csv",
-    "to": "2026-12-23T16:20:34.771576Z"
+    "count": 47,
+    "from": "2026-12-23T16:20:34.771576Z",
+    "path": "data/new-packages-2026-12-23T17-18-50-477016Z.csv",
+    "to": "2026-12-23T17:18:50.477016Z"
   },
-  "pending": [
-    {
-      "attempts": 1,
-      "created_at": "2026-12-23T16:14:26Z",
-      "package": "actionstate-deal",
-      "since": "2026-12-23T15:23:57.715372Z",
-      "version": null
-    }
-  ],
-  "serial": 45603412,
+  "pending": [],
+  "serial": 45606375,
   "source_truncated": false,
-  "window": "2026-12-23T16:20:34.771576Z"
+  "window": "2026-12-23T17:18:50.477016Z"
 }

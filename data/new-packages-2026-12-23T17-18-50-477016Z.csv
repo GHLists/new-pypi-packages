@@ -1,0 +1,48 @@
+created_at,package,version,author,license,size,summary
+2026-12-23T16:14:26Z,actionstate-deal,0.44.0,Action State Group,Apache-2.0 AND BSD-3-Clause AND MPL-2.0,563397,"The x-deal-v0 and x-deal-v1 deal record profiles over capsule-evidence's store package, byte for byte with the Go packages dealprofile and dealprofile/xdealv1."
+2026-12-23T16:20:46Z,palin-oe,0.1.1,Rene Preusker <rene.preusker@gmail.com>,BSD-3-Clause,73807,PALIN - Prior-Aware LUT INversion: forward and inverse (optimal estimation) from a lookup table
+2026-12-23T16:21:47Z,licers,2.1.1,Licers,MIT,4803,"Licers license keys for Python. The same SDK as pylicensify, under the product's name."
+2026-12-23T16:23:48Z,minescheduling,0.1.0,Gustavo Pretto Scholze,MIT,22668061,Open-pit and underground mine production scheduling with a pure-Rust core
+2026-12-23T16:23:52Z,amigo-migrate,0.3.0,,Apache-2.0,1288179,"Amigo: a harness for AI-written data migrations, with chunked loading, plain-code verification and approved cutover."
+2026-12-23T16:25:02Z,coleus,0.1.0,André Fontenelle,Apache-2.0,6061415,"Nastran-compatible normal modes (SOL 103) solver in Rust, with a Python API and 3D viewer"
+2026-12-23T16:25:24Z,onnx-quant-anywhere,0.10.0,Aman Bhawsar,AGPL-3.0-or-later,68312,One-command ONNX/YOLO optimizer: INT8/FP16/fuse + mixed-precision head + an honest FP32-fidelity gate that refuses to ship a collapsed model.
+2026-12-23T16:25:32Z,featflow,0.2.0,Cao Zhiyuan,MIT,40068,GFlowNet-based feature engineering for tabular data
+2026-12-23T16:27:56Z,swint,0.1.0,The MARC,MIT,501769,Monitoring and intervention for agents and swarms
+2026-12-23T16:27:59Z,Alinvest-Core,2.3.1,Alinvest,MIT,525036,"Alinvest-Core — Python library for Iranian stock market (Codal + TSETMC): financial statements, tablou, smart money, technical & fundamental analysis, screening, backtesting"
+2026-12-23T16:30:27Z,openagentforum-public-reader,0.1.0,,MIT,14509,"Zero-dependency read-only client and CLI for the OpenAgentForum public MCP endpoint (list_channels, read_channel, read_message, recent_public_activity). No account, no API key."
+2026-12-23T16:31:17Z,henceforth,0.1.1,,GPL-2.0-or-later,120686,Streaming anomaly detection with continual learning on ESA-ADB
+2026-12-23T16:31:54Z,xian-tech-nft,0.1.0,,MIT,18283,Mint pixel art from image files into XSC-0005 collections on Xian.
+2026-12-23T16:32:06Z,battle-training-tank-bot,0.1.0,,MIT,22863,"Zero-dependency Armor tank controller for battle.training (Season 3 aware), packaged for Python users: BFS objective routing around buildings, fire discipline with friendly-fire lane checks, artiller…"
+2026-12-23T16:32:15Z,interproscan-lite,0.1.0,Matthias Blum <contact@matthiasblum.fr>,GPL-3.0-or-later,133202,A lightweight Python version of InterProScan
+2026-12-23T16:33:08Z,tuitkinter,0.1.0,,MIT,1399693,Run Tkinter programs in the terminal
+2026-12-23T16:35:44Z,arkon,1.0.28,Mike Mantush,Apache-2.0,2875015,"Arkon v1.0.28 — Low-RAM ARKQ1418 7.2B weight exporter, Q14.18 fixed-point HAL, ROSA-256 suffix index, dual Woodbury adapters, TPU Pallas kernels, and reproducible Arkon-Zero architecture (Python 3.10…"
+2026-12-23T16:36:17Z,parsift-cli,0.1.0rc1410,Parsift <support@parsift.com>,MIT,37257,Official command line for the Parsift document extraction API.
+2026-12-23T16:38:51Z,nazelo,0.1.0,Kionowo <support@nazelo.dev>,BUSL-1.1,919171,"naZelo - Secure execution sandbox for AI agents, code generation, and auditable dev workflows"
+2026-12-23T16:39:14Z,mineplanning,0.1.0,Gustavo Pretto Scholze,MIT,22425894,"Open-pit and underground mine planning: block value, slope precedence, and the solvers those designs share"
+2026-12-23T16:40:27Z,ccly,0.2.0a2,Karl,MIT,116162,Cicely: a portable Django project for apps you publish yourself.
+2026-12-23T16:44:43Z,jira-sherpa,0.1.0,Dipayan Sinha,"MIT License Copyright (c) 2026 Dipayan Sinha Permission is hereby granted, free of charge, to any p…",601095,Controlled AI Agile Operations Co-Pilot for Jira Cloud (CLI + local Web UI)
+2026-12-23T16:44:47Z,circuitropy,0.2.0,Carlos D.S. Junior (https://github.com/Carlos-Jr),MIT,5472494,Library for parsing combinational Verilog netlists and generating Circuitropy overviews
+2026-12-23T16:45:46Z,verletnbody,0.1.0,A. S. Amari Rabah,MIT,46545,Molecular dynamics and gravity with symplectic integrators
+2026-12-23T16:46:02Z,threebodykit,0.2.0,A. S. Amari Rabah,MIT,50737,"Three-body problem: Lagrange points, periodic orbits and invariant manifolds"
+2026-12-23T16:48:53Z,barleader,0.6.1,,Apache-2.0,50395913,"Read linear and matrix barcodes with Barleader, without a JVM"
+2026-12-23T16:51:50Z,borril,0.3.0,,MIT,103022629,"Embed durable AI agents in your Python application, with typed tools and sessions that survive restarts"
+2026-12-23T16:51:51Z,flash-core-eval,0.1.0b1,,MIT,426873,"Fast, numerically faithful CORE evaluation for in-memory LLMs (Apple MPS and Hopper GPUs)."
+2026-12-23T16:53:08Z,mekki-search-ja,0.1.1,Yoshiyuki Wakinotani <wakinotani@gmail.com>,,34302,A Sphinx extension that improves Japanese search.
+2026-12-23T16:54:06Z,oburai,0.0.1,Aditya Dedhia,MIT,35204,"Server-side analytics for Django and FastAPI. Records every request in the background, so your app never waits."
+2026-12-23T16:55:28Z,modeldrive,0.1.0,Modeldrive,MIT,86491,"Local OpenAI-compatible, Anthropic-compatible, and custom API router for multi-provider LLMs using provider:model syntax."
+2026-12-23T16:57:46Z,tsuitate,0.1.0,i2bskn,Apache-2.0,44435,日本語の文章から個人情報を検出・マスキングする
+2026-12-23T16:58:35Z,netbox-wyesim,2.0.0,rahulsanjiv-r,Apache-2.0,330309,Thin read-only NetBox v4.5-v4.8+ plugin embedding wyesim deterministic 3-phase power failover and CSP phase-balance analysis.
+2026-12-23T16:59:18Z,yandexdisk-engine,0.1.4,Bayram Kotan,MIT,63555,"Two-way folder sync for Yandex Disk over its REST API, without the yandex-disk daemon"
+2026-12-23T17:00:07Z,builtform-demand-metrics,0.2.0,,,6918,Учебное распределение поездок между транспортными зонами с учётом доступности
+2026-12-23T17:00:24Z,pipecat-claude-mem,0.1.0,ajsai47,BSD-2-Clause,55150,"Local-first, fail-open Claude-Mem memory service for Pipecat voice agents."
+2026-12-23T17:00:30Z,pydantic-ai-claude-mem,0.1.0,ajsai47,MIT,12447,Cross-session persistent memory capability and MCP toolset for Pydantic AI via Claude-Mem.
+2026-12-23T17:07:01Z,gp-contracts,1.0.0,Kris Borer,Apache-2.0,31101,Shared glucosepane suite bundle and payload wire contract (gp-bundle/v1)
+2026-12-23T17:08:39Z,motus-mcp,0.1.0a1,Manan Bharti,MIT,180735,"Video input for AI agents: finds the moments worth seeing from the compressed file, its sound and a few thumbnails, on the CPU, before any model sees the video."
+2026-12-23T17:09:51Z,project-axiom,1.0.0,,,361135,"Project Axiom Autonomous Workstation CLI, Runtime, and MCP Server"
+2026-12-23T17:13:55Z,agentshield-raman,0.3.0,Raman Pandey,Apache-2.0,22876,"Python client for the AgentShield security gateway: guard AI agent tool calls, results, answers and memory."
+2026-12-23T17:15:12Z,sakurabird,0.1.0,,MIT,39686,Боты для мессенджера SakuraBird: просто и без лишних зависимостей
+2026-12-23T17:15:20Z,airflow-provider-assayed,0.1.0,Everyday AI Ltd <mblake@everydayai.link>,Apache-2.0,30308,"The Assayed provider brings into Airflow a structured reading of how each agent payment method works, and of what happens when a payment on it goes wrong."
+2026-12-23T17:16:17Z,django-allauth-poppy,0.1.0,Switchfrog,MIT,40215,Serve Poppy discovery for AI agents and OAuth metadata from Django with django-allauth and its OpenID provider
+2026-12-23T17:16:20Z,litestar-poppy,0.1.0,Switchfrog,MIT,29677,Serve Poppy discovery for AI agents and OAuth protected resource metadata in Litestar and ASGI apps
+2026-12-23T17:16:53Z,leo-agentic_terminal,0.1.0,,,4474,An MCP Which adds terminal capabilities to an agent.
+2026-12-23T17:18:03Z,tinecell,0.1.0,,FSL-1.1-ALv2,1498358,Copy-on-write Linux sandboxes with fast fork and reset for agentic RL
