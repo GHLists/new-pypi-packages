@@ -1,0 +1,66 @@
+created_at,package,version,author,license,size,summary
+2026-12-23T14:18:38Z,agent-cost-audit,0.4.0,Norynta <support@norynta.com>,MIT,54415,"Zero-dependency AI-agent runtime circuit breaker, MCP tool firewall & trace-cost audit CLI"
+2026-12-23T14:20:50Z,circuit-diagram,0.1.0,Patrick Liu,MIT,824897,"Textbook-style circuit diagrams as SVG, from a netlist"
+2026-12-23T14:21:40Z,acsh,0.0.1,Murat Can Ümit,Apache-2.0,26684,"acsh doctor: reads your computer and says whether it is ready for acsh, a harness for teams of AI coding agents."
+2026-12-23T14:22:07Z,pillow-prodraw,0.2.0,Gareth Davidson <gaz@bitplane.net>,,36815,Professional Draw (Amiga) image plugin for Pillow
+2026-12-23T14:22:31Z,zune-image,0.5.1,,MIT,6383211,The zune-image rust library python bindings
+2026-12-23T14:24:18Z,kaimian,1.0.0,"Shanghai Kaimian Technology Co., Ltd.",MIT,21503,"开面（Kaimian AI, www.kaimian.top）官方求职命令行实战工具箱：本地简历初筛硬伤与JD覆盖扫描、多Offer真实时薪核算、四连追问自测与全周期12大AI求职功能导航。"
+2026-12-23T14:24:23Z,figprep,0.1.0,Yusuf Kepir <yusufkepir@hotmail.com>,MIT,22116,"Open-source academic journal figure preflight checker, colorblind simulator, multi-panel composer, and millimeter-exact 300/600 DPI TIFF/PNG formatter (Nature, Elsevier, IEEE, ACS, Springer, Science)."
+2026-12-23T14:25:00Z,cognee-community-graph-adapter-typedb,0.1.0,TypeDB,,576477,TypeDB graph database adapter for cognee
+2026-12-23T14:25:09Z,cognee-community-vector-adapter-elasticsearch,0.1.0,,,540249,Elasticsearch vector database adapter for cognee
+2026-12-23T14:25:41Z,ai-cli-tokens,0.5.0,LingXi-fur,MIT,1438282,"Private, local-first token analytics for Claude Code, Gemini CLI, Codex, OpenCode, Antigravity, and Cline & Roo Code."
+2026-12-23T14:26:13Z,cognee-community-hybrid-adapter-neptune,0.1.0,,,303880,Amazon Neptune graph and Neptune Analytics hybrid (graph + vector) adapters for cognee
+2026-12-23T14:26:23Z,oximeter,1.0.0,Jack Huey <jhhuey@icloud.com>,,44686,A free uptime page that you don't have to self-host.
+2026-12-23T14:31:12Z,trammel-vm,0.1.1,David Engelmann,Apache-2.0,47290991,Compiled binding-aware context-sensitive attribute-grammar and live-symbol-table logit VM for vLLM V1 and SGLang
+2026-12-23T14:31:46Z,aidbench,0.1.0,,Apache-2.0,614367,"AI-generated text detection benchmark: datasets, tasks, a runner and a shared leaderboard"
+2026-12-23T14:33:58Z,operantkit-contingency-dsl2procedure,0.1.2,,MIT,138557,Compiler from contingency-dsl AST to academic paper Method sections (JEAB/JABA style).
+2026-12-23T14:34:04Z,open-scheduler-ai,0.1.0rc1,Open Scheduler contributors,MIT,290267,"Open Scheduler's optional AI with your own key: providers and settings, AI workspace setup, natural-language booking, an MCP server"
+2026-12-23T14:35:12Z,open-scheduler-app,0.1.0rc1,Open Scheduler contributors,MIT,3572266,"Open Scheduler, the app: accounts, sessions, organizations and the web app on the Open Scheduler library"
+2026-12-23T14:36:03Z,operantkit-contingency-procedure2dsl,0.1.2,,MIT,109964,Extract contingency-dsl AST from academic paper Method sections (JEAB/JABA).
+2026-12-23T14:36:28Z,open-scheduler-products,0.1.0rc1,Open Scheduler contributors,MIT,440891,"Open Scheduler's products: Leave, Equipment & rooms and Resource planning, and the People directory they share"
+2026-12-23T14:37:00Z,wireframes,0.1.0,Gustavo Pretto Scholze,MIT,13746114,"Read, write, plot, measure and combine solids, surfaces and strings for mining, geology and petroleum"
+2026-12-23T14:37:38Z,asbuilt,0.5.0,,MIT,343047,Notes about your code that stay true to it: a commit that changes code a note names stops until the note is right again.
+2026-12-23T14:37:39Z,oxiport-trafilatura,0.1.0,,Apache-2.0 AND BSD-2-Clause,4790897,Rust-powered drop-in replacement for trafilatura
+2026-12-23T14:38:35Z,operantkit-mcp,0.1.0,OperantKit contributors,"MIT License Copyright (c) OperantKit contributors Permission is hereby granted, free of charge, to…",54571,"MCP server (stdio) that lets an AI assistant check, simulate, and describe reinforcement schedules written in contingency-dsl."
+2026-12-23T14:39:05Z,agentvetted,1.0.0,,MIT OR Apache-2.0,27389173,"Verify Web Bot Auth signed agents in FastAPI, and sign and check agents in httpx"
+2026-12-23T14:39:35Z,neoralab-allostery,0.1.0,Neoralab,Apache-2.0,790865,"Allostery of a protein target, from structures to figures: sites, signaling maps, routes, communication times, and several simulations side by side."
+2026-12-23T14:43:59Z,acrer,1.0.1,Georgios Martakis <georgios.martakis@gmail.com>,GPL-3.0-or-later,252195,Accessibility Model for Urban Recreation in Python
+2026-12-23T14:46:16Z,skillsprawl,0.4.0,Gaurav Kumar,MIT,29243,"How many tokens do your AI skills eat before you type hello? Audit SKILL.md sprawl: always-on token tax, duplicates, near-duplicate descriptions."
+2026-12-23T14:46:34Z,ugbio-pypgx,1.37.0,"Gil Hornung <gil.hornung@ultimagen.com>, Avigail Moldovan <avigail.moldovan@ultimagen.com>",Apache-2.0,8581,PyPGx
+2026-12-23T14:46:37Z,ugbio-sv,1.37.0,Maya Levy <maya.levy@ultimagen.com>,Apache-2.0,99610,Ultima Genomics structural variant utils
+2026-12-23T14:47:41Z,saign-tools,0.1.0,"Ron Tapia <ron.tapia@ligo.org>, Chad Hanna <chad.hanna@ligo.org>",MPL-2.0,532323,"Tool declarations for saign teams: HTCondor, SGNL analyses, GraceDB, Mattermost, git repositories, GitLab issues, SQLite files, files behind LIGO's sign-on and a simulated rapid response."
+2026-12-23T14:49:50Z,modsignal,0.1.0,Astra Works <support@modsignal.dev>,MIT,26025,Official zero-dependency Python SDK for ModSignal — 46-signal cross-modal pre-generation & visual content moderation API.
+2026-12-23T14:50:15Z,vergefold,0.2.0,,Apache-2.0,1386304,Python SDK for the Vergefold API
+2026-12-23T14:51:24Z,django-static-bundle,0.1.0,Oliver Andrich <oliver@andrich.me>,MIT,125918,"Native ES modules in development, one esbuild bundle after collectstatic. No Node.js."
+2026-12-23T14:51:25Z,account-service-client,0.0.0a0,,,1121,
+2026-12-23T14:51:28Z,bumble-grove,0.0.0a0,,,1046,
+2026-12-23T14:51:29Z,bumble-halo,0.0.0a0,,,1037,
+2026-12-23T14:51:30Z,bumble-heartbeat,0.0.0a0,,,1075,
+2026-12-23T14:53:24Z,1sync-mcp,0.1.1,,,15200,1SYNC MCP plugin: standard memory plugin for MCP-capable hosts
+2026-12-23T14:54:10Z,jatypo,0.6.1,Toshihiro Kamiya <kamiya@mbj.nifty.com>,MIT,62662,Format Japanese text and check for typos and grammar errors with a local language model
+2026-12-23T14:54:18Z,pytube-suprsonic,0.1.0,Suprsonic <support@suprsonic.ai>,MIT,28746,"pytube's and pytubefix's YouTube class, working on servers: one MP4 with picture and sound, also where YouTube asks to confirm you're not a bot. No FFmpeg, no proxy, no cookies."
+2026-12-23T14:55:34Z,arc56-generated-shore-1ba31ac1,1.2.2026122314,shore-technologies,,122756,Generated ARC-56 Algorand smart-contract clients for shore-technologies/storekit.
+2026-12-23T14:56:38Z,arc56-generated-madin-f34f6476,1.1.2026122214,madinrl,,45053,Generated ARC-56 Algorand smart-contract clients for madinrl/Campus-Ride---Algorand-Escrow-Ridesharing.
+2026-12-23T14:56:56Z,uzbek-nlp-tools,0.4.0,Diyor Jozilov,MIT,20360,Lightweight Python library for Uzbek text processing and Latin-Cyrillic conversion
+2026-12-23T14:57:30Z,win-ssh-gui,2.5.0,Antonii Sarychev,MIT,207884,"Control any Windows 10/11 desktop locally (--local) or remotely over SSH - single <100 KB C# .exe (csc.exe), zero dependencies, ~7 MB idle RAM, CUIAutomation8 + 32bpp DIB/PrintWindow capture, CLI + 1…"
+2026-12-23T14:57:41Z,arc56-generated-madin-7a57e825,1.1.2026122214,madinrl,,45028,Generated ARC-56 Algorand smart-contract clients for madinrl/campus-ride-escrow.
+2026-12-23T14:58:29Z,gaiad,0.0.1,Emma Leonhart,MIT,6478,Tools for the Gaiad and the Gaian calendar. This first release only tells you today's Gaian date.
+2026-12-23T15:02:33Z,mzprotector,1.4.0,Alfredo Casanova Sancho,MIT,23968,"Protector Matriz Cero: complemento para cualquier optimizador de PyTorch (Adam, SGD...) que lo hace resistente a picos de gradiente y NaN, sin umbral que ajustar"
+2026-12-23T15:03:08Z,phoneb,0.0.1,VARNEB developers,"GNU GENERAL PUBLIC LICENSE Version 3, 29 June 2007 Copyright (C) 2007 Free Software Foundation, Inc…",66459,Phonon-guided initial paths and mode projections for variable-cell nudged elastic band calculations
+2026-12-23T15:03:16Z,kemypay,0.1.0,KemyPay Team <hi@kemypay.com>,MIT,78093,"Official Python library for the KemyPay API: get paid in crypto worldwide, and by mobile money."
+2026-12-23T15:03:22Z,aceofalgo,0.1.0,Jaimin Kundal,MIT,62079,"The league library for Ace of Algo: write, test and check a six-player poker bot."
+2026-12-23T15:03:23Z,fluffle,0.0.1,Fluffle contributors,MIT,478193,"Run CodeRabbit CLI reviews in disposable, per-profile Docker containers, with a quota ledger and a local dashboard."
+2026-12-23T15:05:25Z,py-serve-llm,0.1.0,Davide Libenzi,MIT,27965,"Multi-backend OpenAI-compatible LLM server launcher for vLLM, SGLang, and llama.cpp"
+2026-12-23T15:06:29Z,arc56-generated-preet-cc4f2650,1.2.2026072010,Preethesh16,,29996,Generated ARC-56 Algorand smart-contract clients for Preethesh16/Trigger.
+2026-12-23T15:06:39Z,kemypay-django,0.1.0,KemyPay Team <hi@kemypay.com>,MIT,64133,"Official Django integration of KemyPay: get paid in crypto worldwide, and by mobile money."
+2026-12-23T15:07:06Z,actimate,0.2.0,Actimate,LicenseRef-Proprietary,15836739,"Actimate command-line tools for tasks, habits, notes, goals, reminders, and focus."
+2026-12-23T15:07:23Z,sweet-edgecase,0.1.0,Richard Iannone <riannone@me.com>,MIT,9829,"Graphs from EdgeCase in Sweet Data: nodes and edges as linked sheets, and drawings of them"
+2026-12-23T15:07:24Z,sweet-glassdelta,0.1.0,Richard Iannone <riannone@me.com>,MIT,8393,"Meta-analyses from glassdelta in Sweet Data: results as sheets, and their forest plots"
+2026-12-23T15:07:24Z,sweet-greenwood,0.1.0,Richard Iannone <riannone@me.com>,MIT,7790,"Survival models from Greenwood in Sweet Data: results as sheets, and their plots"
+2026-12-23T15:07:25Z,sweet-labs,0.1.0,Richard Iannone <riannone@me.com>,MIT,77906,"Experimental features for Sweet Data: semantic types, synthetic data, conventions, natural-language transforms, recipes, agent memory, and more"
+2026-12-23T15:11:41Z,dj-payments-rest,0.0.0,"""Qcial.Com"" <contact@qcial.com>",MIT,5791,"A payment integration framework for Django REST Framework, simplifying one-time payments, recurring subscriptions, and automated refunds across supported payment gateways."
+2026-12-23T15:13:29Z,pattrick,0.8.5,Jan Vanbuel <jan@lightcone.be>,MIT,16833148,Command line tool for managing Personal Access Tokens (PAT) in Azure DevOps
+2026-12-23T15:13:29Z,servomexlib,0.1.0,Grayson Bellamy <gbellamy@umd.edu>,MIT,265956,Async Python driver for Servomex SERVOPRO 4000-series gas analysers (continuous-ASCII + Modbus RTU/ASCII).
+2026-12-23T15:16:03Z,pixcharts,0.4.0,Tirth Kavar,MIT AND LicenseRef-CC-BY-2.5-IN,4193154,Beautiful data. Simply visualized.
+2026-12-23T15:20:06Z,kouprey,0.1.0,Soklong HIM,Apache-2.0,29286,"Khmer language tools in one place: normalization, clusters and numbers."
+2026-12-23T15:20:46Z,solomon-slm-1,1.0.0,"Joseph ""Joe"" Josue, Paul Soliman, Jason Cruz, BYC Labs",MIT,41201,SLM-1 SDK: local Philippine personal information detection with ONNX Runtime
