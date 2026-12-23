@@ -1,0 +1,24 @@
+created_at,package,version,author,license,size,summary
+2026-12-23T01:31:25Z,gemini-serpens,1.0.1,Samuel De Grace,,29763,"A Python framework to create dynamic Gemini applications, inspired by FastAPI."
+2026-12-23T01:32:16Z,semantic-kernel-everyinfra,0.1.0,EveryInfra <partners@everyinfra.com>,MIT,5907,"Official Microsoft Semantic Kernel plugin for EveryInfra: 145 platforms (1,274 structured data APIs), 17 live web search & Markdown crawl tools, and 9 per-platform video transcript endpoints."
+2026-12-23T01:32:18Z,google-adk-everyinfra,0.1.0,EveryInfra <partners@everyinfra.com>,MIT,5658,"Official Google Agent Development Kit (ADK) async tools for EveryInfra: 145 platforms (1,274 structured data APIs), 17 live web search & Markdown crawl tools, TwitterAPI.io 410 drop-in X search, and…"
+2026-12-23T01:32:20Z,smolagents-everyinfra,0.1.0,EveryInfra <partners@everyinfra.com>,MIT,5878,"Official HuggingFace smolagents Tool collection for EveryInfra: 145 platforms (1,274 structured data APIs), 17 live web search & Markdown crawl tools, TwitterAPI.io 410 drop-in X search, and 9 per-pl…"
+2026-12-23T01:35:36Z,livekit-plugins-olign,0.2.0,"""Olewave, LLC"" <info@olewave.com>",Apache-2.0,24786,"Olign for LiveKit Agents: an STT that times every word, and word timings beside any STT"
+2026-12-23T01:36:50Z,silly-rag,3.0.0,,,39458,Index source code with syntax-aware chunks and search or ask questions from the CLI or MCP.
+2026-12-23T01:39:22Z,minigat-rerank,0.1.1,Aramis Kessler Agostini / AKAMED <akamed@akamed.com.br>,Apache-2.0,179396,"Ultralight graph-aware hybrid reranker (Mini-GATv2 + Global Abstention Gate) for multi-hop, temporal, and agent-memory RAG on CPU."
+2026-12-23T01:40:52Z,pysedpack,0.1.0,Larry Syu-Heng Lai,AGPL-3.0-or-later,15152039,"Sediment granular deposition, compaction, and poroperm simulation"
+2026-12-23T01:41:51Z,diyadata,0.1.1,DiaData (迪雅数据),MIT,13641,DiaData (迪雅数据) official Python SDK — A-share market data API for personal quant & backtesting
+2026-12-23T01:47:46Z,legion-mail-dingtalk,0.1.0,kaluluosi,MIT,52126,DingTalk (钉钉) enterprise bot over Stream mode as a mail channel for legion — an MCP server
+2026-12-23T01:48:10Z,strimcognito-core,0.1.1,,,37400,
+2026-12-23T01:49:32Z,labmemo,0.1.0,Takuto Ohmura,Apache-2.0,673737,Shared memory for AI agents across research projects
+2026-12-23T01:55:50Z,openverb-product-catalog,0.1.0,,,9610,"Manage product descriptions, SKU variants, categories and exact prices with OpenVerb"
+2026-12-23T02:01:44Z,livekit-plugins-selviaai,0.1.0,Selvia AI <contact@selviaai.com>,Apache-2.0,34704,Selvia AI plugin for LiveKit Agents: a realistic 3D avatar for your voice agent
+2026-12-23T02:01:58Z,thumbnail-mcp-benant,0.1.0,Han,MIT,16330818,Local MCP server that generates blog/YouTube thumbnails with Pillow
+2026-12-23T02:02:27Z,cinematic-poster-checker,0.1.0,,MIT,13663,ffprobe quality-gate checker for cinematic poster video exports
+2026-12-23T02:07:07Z,denngl,1.0.0,Denntech LLC <support@denntech.io>,MIT,190328326,DennGL by Denntech LLC — OpenGL 3.3+ physically based 3D renderer for Python built on ModernGL.
+2026-12-23T02:07:13Z,lepro-ble,0.3.0,,MIT,41435,Local Bluetooth control of Lepro B1 bulbs
+2026-12-23T02:11:01Z,sifony,0.1.2,Old Technologies,MIT,85711,One Memory for All Your AI Agents — zero-token cross-host work collector
+2026-12-23T02:11:38Z,fctn,0.1.0,Fracton Labs,Apache-2.0,30538,"Command-line client for Fracton Deploy: fine-tune, deploy and evaluate open-weight models on your own data."
+2026-12-23T02:11:57Z,typeclip,0.1.0,Christian Schürmann <spike@fedoraproject.org>,GPL-2.0-or-later,17610,KRunner runner that types the clipboard with ydotool
+2026-12-23T02:18:23Z,pystoneburner,0.1.0,,,50042,Paired algorithm experiments with independent exploration and promotion
+2026-12-23T02:21:16Z,ytrix,1.0.8,Adam Twardoch <adam+github@twardoch.com>,MIT,254768,YouTube playlist management CLI

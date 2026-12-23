@@ -1,62 +1,62 @@
 {
   "list": {
-    "count": 44,
-    "from": "2026-12-23T00:20:48.344465Z",
-    "path": "data/new-packages-2026-12-23T01-21-18-618379Z.csv",
-    "to": "2026-12-23T01:21:18.618379Z"
+    "count": 23,
+    "from": "2026-12-23T01:21:18.618379Z",
+    "path": "data/new-packages-2026-12-23T02-21-57-22828Z.csv",
+    "to": "2026-12-23T02:21:57.22828Z"
   },
   "pending": [
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-23T00:28:19Z",
       "package": "bb-code-king",
       "since": "2026-12-23T00:20:48.344465Z",
       "version": null
     },
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-22T23:20:41Z",
       "package": "capo-iam-policy-builder",
       "since": "2026-12-22T22:22:34.323459Z",
       "version": null
     },
     {
-      "attempts": 4,
-      "created_at": "2026-12-22T22:19:31Z",
-      "package": "foungine-codegen",
-      "since": "2026-12-22T21:19:05.145602Z",
+      "attempts": 1,
+      "created_at": "2026-12-23T01:26:59Z",
+      "package": "faultweft",
+      "since": "2026-12-23T01:21:18.618379Z",
       "version": null
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-23T01:19:34Z",
       "package": "mpi_ndarray",
       "since": "2026-12-23T00:20:48.344465Z",
       "version": null
     },
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-23T00:03:55Z",
       "package": "projeto-teste",
       "since": "2026-12-22T23:21:09.511331Z",
       "version": "0.0.1"
     },
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-23T00:10:58Z",
       "package": "qdte-lite",
       "since": "2026-12-22T23:21:09.511331Z",
       "version": null
     },
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-23T00:10:31Z",
       "package": "qualcomm-cdi-generator",
       "since": "2026-12-22T23:21:09.511331Z",
       "version": null
     }
   ],
-  "serial": 45564795,
+  "serial": 45567485,
   "source_truncated": false,
-  "window": "2026-12-23T01:21:18.618379Z"
+  "window": "2026-12-23T02:21:57.22828Z"
 }
