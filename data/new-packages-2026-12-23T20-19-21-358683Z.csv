@@ -1,0 +1,45 @@
+created_at,package,version,author,license,size,summary
+2026-12-23T19:21:54Z,atrea-modbus,0.1.0,atrea-modbus contributors,Apache-2.0,49680,Read and control Atrea ventilation units over Modbus as typed Python objects.
+2026-12-23T19:22:22Z,sirwonka-pyanvil,0.2.0,,Apache-2.0,31785,"Deterministic Python Last-30% behavioral ratchet, ASGI/FastAPI SaaS breaker, Spec-to-Benchmark native crossover verifier, SARIF 2.1.0 gate & stdio MCP server"
+2026-12-23T19:22:23Z,pingpong-gate,0.4.1,,Apache-2.0,32087,"Local five-turn adversarial Git diff & design review gate for llama.cpp, Ollama, and vLLM with epistemic ledger presheaf verification, validated line citations, isolated worktree pytest verification,…"
+2026-12-23T19:26:03Z,solana-feed-check,0.4.2,,MIT,71259,"Diagnose Solana RPC replies, size feed workloads and compare market data captures."
+2026-12-23T19:28:26Z,pqchq,0.6.0,,Apache-2.0,2317134,"Post-quantum readiness: the pqc scanner CLI (private beta), a runtime doctor, and hybrid ML-KEM / ML-DSA helpers built on pyca/cryptography."
+2026-12-23T19:28:28Z,irpf-local,0.5.0,Arthur S. Santos,MIT,302297,"Local-first, zero-dependency Brazilian IRPF calculator for B3 average cost, DARF 6015, PGD fichas, Completa vs Simplificada, crypto, foreign investments, malha fina audit, and Lei 15.270/2025 simulat…"
+2026-12-23T19:28:54Z,pimatika-nazelo,0.1.0,Kionowo <support@pimatika.dev>,BUSL-1.1,19441,Compile a signed permit's usage contracts into a naZelo eBPF egress allow-list
+2026-12-23T19:29:10Z,bamboo-forest,0.1.0,,Apache-2.0,5473946,"Fast, accurate tree ensembles: random forests, boosting, density estimation, probabilistic regression, isolation forests and embeddings."
+2026-12-23T19:34:01Z,bamboohr-sdk,2.0.0,BambooHR <support@bamboohr.com>,MIT,3233292,Official Python SDK for the BambooHR API
+2026-12-23T19:35:03Z,verdict-agent,0.2.0,,MIT,794862,"Model-agnostic engineering verdict agent: resolves PR decisions and incident triage from a Markdown knowledge base, escalating risky calls to a human."
+2026-12-23T19:35:36Z,bio-steward-cuts,0.1.0,Muiz Khan,MIT AND OFL-1.1,1364089,"The optional video maker of Bio-STEWARD: from an approved plan to a finished short video, on your own computer."
+2026-12-23T19:38:40Z,nazelo-trust,0.1.0,Kionowo,BUSL-1.1,452530,"Run critical software through the trust stack — naZelo execution, PimaTika policy, Litatoli evidence — sealed by default, correlated by one run_id."
+2026-12-23T19:39:02Z,ipicfix,1.0.1,Johan Tjörnmark <poppe333@hotmail.com>,GPL-3.0-or-later,61383,Fix original capture time of exported iCloud Photos
+2026-12-23T19:39:21Z,clozflow-voice-sdk,0.1.0,ClozFlow AI <developers@clozflow.in>,MIT,14844,"Official Python SDK for ClozFlow Pearl real-time voice & chat agents (11 Indian languages, sub-second latency)."
+2026-12-23T19:39:47Z,obsidian-knowledge-mcp,0.1.0,Dongwoo Goo,MIT,396050,"Local-first, privacy-preserving MCP server for hybrid semantic and BM25 search across Obsidian Vaults"
+2026-12-23T19:41:13Z,pydantic-output-cache,0.1.0,,,10866,Cache async function results as JSON and restore their annotated types with Pydantic.
+2026-12-23T19:41:42Z,agfields-mcp,0.1.1,Repository Maintainers <maintainers@knuckles.team>,MIT,102684,"Agricultural field-intelligence connector: NWS weather, NEXRAD radar archive, USGS 3DEP terrain, NRCS soils, NASS QuickStats"
+2026-12-23T19:42:58Z,headroom-press,0.1.0,Mohit Balecha,MIT,18072,"Squeeze big JSON, logs and reports to ~40% of their tokens before they hit an LLM context window. CPU-only, no model download."
+2026-12-23T19:44:23Z,learntour,0.1.0,Saheed Popoola,MIT,47606,"Learning-aware code tours that are checked against the code, like tests."
+2026-12-23T19:46:13Z,aioaris,0.1.0,"Aris Hydronics, Inc.",Apache-2.0,28190,"Async client for the local API of an Aris heating, cooling and hot water system"
+2026-12-23T19:47:19Z,odoo-addon-mail-message-import-whatsapp,18.0.1.0.0.2,"Binhex, Odoo Community Association (OCA)",AGPL-3,61512,Receive by WhatsApp the messages of Mail Message Import
+2026-12-23T19:47:37Z,lark-parser-formatter,0.1.0,"Dynova Development Team, zodiacfireworks",Apache-2.0,66883,A code formatter for Lark grammar files.
+2026-12-23T19:52:12Z,q2dash,0.1.1,,MIT,15372065,Python bindings for q2dash dashboards
+2026-12-23T19:54:41Z,fairlane,0.1.0,,Apache-2.0,463705,"Fair, resource-aware background jobs for asyncio on the database you already run."
+2026-12-23T19:55:37Z,mithr,0.2.0,kerneldottoday,MIT,1665888,"See everything plugged into your AI agents, clean it up in one click, undo whenever you want."
+2026-12-23T19:56:54Z,moat-audio-wakeword,0.0.1,Matthias Urlichs <matthias@urlichs.de>,,75727,Wake-word models for MoaT
+2026-12-23T19:57:21Z,moat-audio-listen,0.0.1,Matthias Urlichs <matthias@urlichs.de>,,26848,Wake-word listeners for MoaT
+2026-12-23T19:57:23Z,moat-audio-ma,0.0.1,Matthias Urlichs <matthias@urlichs.de>,,14702,Access to Music Assistant
+2026-12-23T19:57:27Z,moat-audio,0.0.1,Matthias Urlichs <matthias@urlichs.de>,,5945,Audio tools for MoaT
+2026-12-23T19:59:08Z,luml-express,0.1.0rc0,,,66940,Train and export LUML Express models in Python and Pyodide
+2026-12-23T20:01:58Z,argus-db-cli,0.1.0,Brown Beckley <brownbeckley94@gmail.com>,MIT,49863,Unified orchestrator for the ARGUS ESKAPE pathogen surveillance CLI family
+2026-12-23T20:02:38Z,reckon-proxy,0.1.0,Sidney Scott,Apache-2.0,44974,"A stdio proxy for any MCP server: hard dollar budgets, loop breaking, tool and path policy, and a spend receipt."
+2026-12-23T20:02:58Z,purrfec-bobcat,2.0.0,Christopher A. Taylor,BSD-3-Clause,908369,Zero-allocation short-frame soft-decision FEC and calibrated posterior verification (BOBCAT_2.0)
+2026-12-23T20:03:04Z,purrfec-caracal,1.0.0,Christopher A. Taylor,BSD-3-Clause,520613,"Occlusion-tolerant Walsh-Hadamard fiducial marker detection, 6-DoF pose estimation, and camera calibration (CARACAL_1.0)"
+2026-12-23T20:03:20Z,purrfec-cheetah,3.0.0,Christopher A. Taylor,BSD-3-Clause,1274352,"High-throughput MDS Reed-Solomon erasure coding, shard-level error correction, and O(R*S) incremental parity updates (AVX-512+GFNI, AVX2+GFNI, AVX-512, AVX2, SSSE3, ARMv9 SVE2, ARMv8.2 SHA3, NEON, WA…"
+2026-12-23T20:03:36Z,purrfec-lynx,2.0.0,Christopher A. Taylor,BSD-3-Clause,851220,Storage-native sub-packetized MSR/Clay and Maximally Recoverable LRC erasure coding (LYNX_2.0)
+2026-12-23T20:06:02Z,neural-medial-axis,0.3.0,Salvatore Esposito,Apache-2.0,115685,Medial axis and skeleton of a triangle mesh from a neural signed distance field
+2026-12-23T20:06:46Z,tidakeep,1.0.1,jazzify,,124422,Download Tidal tracks with CLI downloader.
+2026-12-23T20:08:37Z,open-instagram-api,0.5.1,,MIT,142235,Instagram API that works without a Business account: self-hosted HTTP API + MCP server for your personal account.
+2026-12-23T20:12:15Z,life-model-gym,0.1.0a1,Spencer Williams,MIT,869798,"A training environment for household finance decisions: simulated households, a reward, an oracle and baselines, built on life-model"
+2026-12-23T20:13:08Z,waveflow-reader,2026.12.23.3,Nuclear Instruments <info@nuclearinstruments.eu>,,73138,"Read the waveform files written by Nuclear Instruments WaveFLOW (HDF5, ROOT, NPY, NIDIG, CSV, TXT, MAT)"
+2026-12-23T20:14:28Z,kube-tugofwar,0.1.0,Remus Kalathil,Apache-2.0,31948,"Find Kubernetes controllers that keep overwriting each other, and see who sets what."
+2026-12-23T20:15:58Z,bridge-central-schema,0.1.0rc1,BRIDGE Schema Team <bridge@lbl.gov>,Apache-2.0,900955,The central BRIDGE LinkML schema for harmonized cross-BER data access: shared base elements composing domain modules.
+2026-12-23T20:16:29Z,beets-ui-worker,0.9.0,libussa,MIT,95173,"Beets plugins that report imports to beets UI, and run the ones you review there"
