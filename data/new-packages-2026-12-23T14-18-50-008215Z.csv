@@ -1,0 +1,48 @@
+created_at,package,version,author,license,size,summary
+2026-12-23T13:22:49Z,ai-infra-sec,0.5.4,,Apache-2.0,1720190,"AI Cloud Security Platform: scan ingestion, autonomous agents and lab-only fuzzing (LLM, API, Kubernetes policies)"
+2026-12-23T13:24:22Z,HCB-WDD-MEDS,0.1.0,Robin van de Water <robin.vandewater@hpi.de>,,88907,An ETL to extract the HCB-WDD dataset into the MEDS format.
+2026-12-23T13:25:59Z,django-scraper-check,0.3.0,JDODER260,MIT,186922,"An ""Are you human?"" page for the visitors who look like scrapers and AI crawlers. Never a block."
+2026-12-23T13:26:58Z,yt-dlp-suprsonic,0.1.1,Suprsonic <support@suprsonic.ai>,MIT,24551,"yt-dlp plugin for servers that YouTube blocks: when a site answers ""Sign in to confirm you're not a bot"", the video comes through Suprsonic's API instead. YouTube, TikTok, Instagram, Facebook, X and…"
+2026-12-23T13:27:40Z,swatva,0.1.4,Nirmal Chhodvadiya,MIT,55753,"Find personal data in a small organization's own databases and files, for DPDP Act readiness. Runs locally; nothing leaves your machine."
+2026-12-23T13:28:38Z,storage-toolbox,0.1.0,"""Aalap Shah (aka fishfin)"" <shah.aalap@gmail.com>","MIT License Copyright (c) 2026 Aalap Shah Permission is hereby granted, free of charge, to any pers…",33878,"Tools to seamlessly work with storage system, including local and S3"
+2026-12-23T13:30:08Z,asset3d-hub,0.1.0,asset3d-hub contributors,MIT,146121,"Search Poly Haven and ambientCG, download assets into one shared library, and use them in Blender scenes, all from the terminal."
+2026-12-23T13:30:21Z,fixseal,0.0.2,,Apache-2.0,60180,Producer-side engine for security scanners: stable finding identity and a completeness gate that decides what may be closed.
+2026-12-23T13:30:48Z,gridcat,0.0.1,,,1269,Reserved by gridcat.
+2026-12-23T13:30:50Z,langchain-den,0.0.1,,,1348,Reserved by gridcat.
+2026-12-23T13:30:53Z,openai-agents-den,0.0.1,,,1395,Reserved by gridcat.
+2026-12-23T13:30:56Z,den-autogen,0.0.1,,,1326,Reserved by gridcat.
+2026-12-23T13:31:02Z,rockblock960x,0.1.0,Ground Control,MIT,239568,"Official Python library for the RockBLOCK 9602, 9603 and 9604 Iridium SBD modems"
+2026-12-23T13:35:43Z,aereolabs-memory,0.2.0,Aereo Labs Ltd <hello@aereolabs.co.uk>,LicenseRef-PolyForm-Noncommercial-1.0.0,104375,"Local memory for Claude Code agents: notes in a JSON Lines file on your machine, recalled into each prompt by hooks."
+2026-12-23T13:37:39Z,aiobeurer,0.1.0,xphil-22,MIT,22952,Async client for the beurer HealthManager Pro cloud (unofficial)
+2026-12-23T13:37:40Z,ragleak,0.2.0,Prince Kumar,Apache-2.0,146129,"Test RAG and vector-search systems for permission leaks, stale access and broken metadata filters."
+2026-12-23T13:38:34Z,aggiii-ai-image-editor,0.1.0,AGGIII Team <contact@aggiii.com>,MIT,5805,Prompt-based AI image editing workflow helpers and prompt presets for AGGIII AI Image Editor
+2026-12-23T13:38:44Z,xtbridge,0.1.0,Silas,MIT,181451,让原 miniQMT 策略在修改极少代码的情况下，桥接大 QMT 实现执行。
+2026-12-23T13:39:30Z,black-box-revelations,0.3.1,,MIT,741542,Python-first dataframe research navigator with strict statistical and causal feasibility checks.
+2026-12-23T13:41:15Z,tokenwise-coder,1.0.0,Tuğba Çevik,MIT,490057,"A frugal AI coding assistant: sends less context, writes less code."
+2026-12-23T13:41:36Z,mustql,0.12.0,Rod Trent,MIT,158215,Query code as data with a readable pipeline language.
+2026-12-23T13:41:58Z,mcruft-cadcraft,1.0.5,,Apache-2.0,7530,DXF and DWG drawings as sheets for mcruft
+2026-12-23T13:41:59Z,mcruft-effectcraft,1.0.5,,Apache-2.0,8017,EffectCraft compositions as stills and video for mcruft
+2026-12-23T13:43:29Z,abspack,2.1.0,Giorgio Alfredo Spedicato,Apache-2.0,16392975,"ABS (Abaffy-Broyden-Spedicato) methods for linear systems, least squares and optimisation"
+2026-12-23T13:47:33Z,agent-ratchet,0.2.1,Agent Gateway Contributors,MIT,137041,"Friction-reversing multi-pool dispatch gateway for AI agents — equal-weight routing, hard gates, Little's Law WIP caps, A2A ledger, and MCP/A2A adapters."
+2026-12-23T13:48:31Z,sci-solvers,0.2.0,IBM Research,Apache-2.0,8628243,"Selected configuration interaction (SCI) eigensolvers behind one interface: wrappers for external diagonalizers, native GPU solvers, and build recipes."
+2026-12-23T13:49:31Z,pipecat-packethush,0.1.0,packethush <hello@packethush.ai>,BSD-2-Clause,16697,"packethush voice isolation for Pipecat: keeps the caller, removes other voices and noise, on CPU"
+2026-12-23T13:49:32Z,livekit-plugins-packethush,0.1.0,packethush <hello@packethush.ai>,Apache-2.0,22509,"packethush voice isolation for LiveKit Agents: keeps the caller, removes other voices and noise, on CPU"
+2026-12-23T13:50:10Z,pitstore,1.1.1,Moksh Siruvani,MIT,369546,"Bitemporal point-in-time data store for quant research: as-of queries, corporate actions on read, survivorship-free universes, reproducible snapshots."
+2026-12-23T13:59:04Z,parserkit,0.1.0,Bitgate,MIT,112144,Official Python SDK for the Parserkit document-parsing API
+2026-12-23T14:01:14Z,jijzeptworkflow,0.5.0,"""JIJ Inc."" <info@j-ij.com>",LicenseRef-JijZept-SDK-Terms-of-Use AND Apache-2.0 AND (Apache-2.0 WITH LLVM-exception) AND BSD-2-C…,8619934,"Typed, extensible compiler for portable and durable optimization workflows."
+2026-12-23T14:02:51Z,articulus,0.1.0,Konstantinos Chatzilygeroudis <costashatz@upatras.gr>,BSD-3-Clause,56006645,"Rigid-body dynamics (kinematics, Jacobians, center of mass, RNEA, ABA, CRBA, analytical derivatives) with scalar and SIMD-batched execution"
+2026-12-23T14:02:53Z,gridapi-engine,0.9.0,gridapi-engine,MIT,48285,"Official Python SDK for GridAPI — battery, EV fleet, and industrial thermal optimization."
+2026-12-23T14:03:26Z,articulus-cuda13,0.1.0,Konstantinos Chatzilygeroudis <costashatz@upatras.gr>,BSD-3-Clause,230222638,The CUDA 13 backend of Articulus (articulus.cuda)
+2026-12-23T14:03:30Z,articulus-cuda12,0.1.0,Konstantinos Chatzilygeroudis <costashatz@upatras.gr>,BSD-3-Clause,239273322,The CUDA 12 backend of Articulus (articulus.cuda)
+2026-12-23T14:04:35Z,agents-atlas,0.1.0,Guilherme Reis,Apache-2.0 AND OFL-1.1 AND ISC AND MIT,670062,Generates a static reference documentation site from a Claude Code plugin repository.
+2026-12-23T14:05:37Z,predictstreet-agent,0.2.0,Infinia Labs,MIT,9268,Sign-in tokens and webhook checks for the PredictStreet Super AI Agent
+2026-12-23T14:05:55Z,oh-my-vibe-slim,1.11.0,zwh42,MIT,10013431,Offline-first adaptive workflow plugin and static installer for Mistral Vibe CLI.
+2026-12-23T14:08:46Z,thersi,0.0.1,,Apache-2.0,11059,Thersi: tools for coding agents that learn from how they work. Makers of epigent.
+2026-12-23T14:09:36Z,prowlpay,0.2.0,,MIT,10938,Official Python client for the ProwlPay API
+2026-12-23T14:11:44Z,agiofit,0.2.1,Antonio Ferraioli,Apache-2.0,116274,Reference implementation of the Agio Fit portable fit profile
+2026-12-23T14:14:19Z,building-calculator,0.0.0,,,1145,Temporary test package. Will be deleted soon.
+2026-12-23T14:14:20Z,building-logic-calculator,0.0.0,,,1200,Temporary test package. Will be deleted soon.
+2026-12-23T14:14:21Z,potential-logic-calculator,0.0.0,,,1208,Temporary test package. Will be deleted soon.
+2026-12-23T14:14:22Z,pv-calculator,0.0.0,,,1090,Temporary test package. Will be deleted soon.
+2026-12-23T14:14:23Z,open-scheduler,0.1.0rc1,Open Scheduler contributors,MIT,709792,"Open Scheduler: an embeddable, generic scheduling engine with a mountable REST API"
+2026-12-23T14:17:36Z,mokksy,1.0.0a1,,Elastic-2.0,11225168,Python client for the Mokksy mock server
