@@ -1,0 +1,28 @@
+created_at,package,version,author,license,size,summary
+2026-12-23T04:21:02Z,ai-autotest-framework,0.2.0,Vladimir Sofin,MIT,173818,"Text-first, AI-friendly E2E framework for TypeScript and Python projects"
+2026-12-23T04:21:50Z,HiveMind-telegram-bridge,0.1.1a1,jarbasAI <jarbasai@mailfence.com>,Apache-2.0,28689,Bridge a Telegram bot to a HiveMind node
+2026-12-23T04:23:17Z,mapspatial,0.1.3,Bingjie Dai,Apache,62764,Unifying physical and molecular coordinates systems across modalities in spatial biology
+2026-12-23T04:31:25Z,digital-worker-sdk,1.0.0,Dau Ngoc Hoang (Harry Dau),"MIT License Copyright (c) 2026 Dau Ngoc Hoang (Harry Dau) Permission is hereby granted, free of cha…",467059,Reliable execution runtime SDK for Digital Workers
+2026-12-23T04:31:39Z,mandalathread,0.3.0a1,George C,Apache-2.0,498839,"The run doctor for LibreLane: why a chip hardening run failed, and what can fix it"
+2026-12-23T04:32:20Z,jupyterlab-snippets-zz,1.0.1,,,55157,JupyterLab extension exported from Plugin Playground.
+2026-12-23T04:32:43Z,docx-redline-axi,0.1.0,akchan,MIT,206509,"Word tracked changes for AI agents: minimal, verified redlines in Japanese and English. An AXI (Agent eXperience Interface) CLI."
+2026-12-23T04:33:16Z,beanie-core,0.9.9,Roman Korolev <roman@beanie.one>,BUSL-1.1,1177720,Native accelerator for Beanie (document encoding)
+2026-12-23T04:37:04Z,memcanary,0.1.0,MemCanary contributors,Apache-2.0,936785,Cross-principal memory-leakage test harness for AI agents
+2026-12-23T04:37:25Z,wisen-heatmapguard,0.1.1,"Kannan Wisen (Kannan Subash), Gym Prathap",MIT,77903,Catch inconsistent heatmap color scales before they mislead.
+2026-12-23T04:39:08Z,sparse-epi-cens,6.2.0,Zhenji Xue,MIT,21893,Strictly convex multi-layer Boolean-lattice epistasis inference under left-censoring and double-sided saturation
+2026-12-23T04:40:24Z,sonare,0.0.31,,GPL-2.0-or-later,775219,Desktop SIP softphone with call diagnostics
+2026-12-23T04:47:20Z,sgcc,0.1.3,Teddy Xinyuan Chen,,103410,Add your description here
+2026-12-23T04:50:49Z,mplplots,0.8.0,Zhaoyang Li <zhaoyangli@stanford.edu>,MIT,160985,"Matplotlib styles, layouts in inches, and reproducible export for publication figures"
+2026-12-23T05:01:54Z,vitrobert,1.0.1,Muhammad Arslan Masood <arslan.masood@aalto.fi>,MIT,33702,VitroBERT: Biologically informed molecular BERT representations pretrained on large-scale in vitro assays for DILI and toxicity modeling.
+2026-12-23T05:03:37Z,mana-engine,0.1.0,,Apache-2.0,2101719,Mana Engine: SSD-backed local inference for mixture-of-experts models
+2026-12-23T05:07:07Z,mana-workspace,0.1.0,,Apache-2.0,3194419,Mana for personal AI agents and SSD-backed local model inference
+2026-12-23T05:08:21Z,einsumpp,0.0.1,"""Intertwiner Inc."" <info@intertwiner.ai>",,4183,"einsum++, a just-in-time compiler for einsum expressions in PyTorch. This page only explains how to install it."
+2026-12-23T05:09:25Z,serverside-pivot-apps,0.1.0,Ramzy,MIT,40795,"Turn a CSV, Parquet or Excel file into a checked, interactive pivot dashboard"
+2026-12-23T05:11:30Z,spelllog,1.0.0,Magicians From Earth,Apache-2.0,96463,"SpellLog's Python API: tasks, versions, publishes, reviews and events for pipeline scripts"
+2026-12-23T05:12:03Z,human-approved-firewall-vrr,0.1.0,Neeraj Verma,MIT,33768,"Make sure an AI agent executes only the exact action a human approved - fingerprint, approve, verify, consume, audit."
+2026-12-23T05:13:19Z,osa-voxtral,0.1.0,,Apache-2.0,23980,Voxtral (Mistral audio LLM: transcription + understanding) engine extension for OpenSpeechAPI
+2026-12-23T05:13:30Z,osa-phi4-multimodal,0.1.0,,Apache-2.0,22757,"Phi-4-multimodal (Microsoft multimodal LLM, audio to text) engine extension for OpenSpeechAPI"
+2026-12-23T05:13:45Z,osa-canary-qwen,0.1.0,,Apache-2.0,22762,"Canary-Qwen 2.5B (NVIDIA NeMo, English ASR) engine extension for OpenSpeechAPI"
+2026-12-23T05:17:10Z,pd-detector,0.2.0,Kokoc Group,MIT,174740,"Поиск чувствительных данных в тексте: документы, банковские карты, секреты, ФИО и адреса"
+2026-12-23T05:18:40Z,jsonxml,0.1.2,,LicenseRef-MITNC-1.0,22758861,"Ordered XML ↔ JSON, XSD 1.1 validation and JSON Schema generation in Rust"
+2026-12-23T05:20:18Z,pflang,0.1.0,,MIT,225422,"Python Frontend Language compiler, typed AST and evaluator"
