@@ -1,27 +1,12 @@
 {
   "list": {
-    "count": 49,
-    "from": "2026-12-24T01:18:49.472835Z",
-    "path": "data/new-packages-2026-12-24T02-18-59-122591Z.csv",
-    "to": "2026-12-24T02:18:59.122591Z"
+    "count": 36,
+    "from": "2026-12-24T02:18:59.122591Z",
+    "path": "data/new-packages-2026-12-24T03-18-45-336552Z.csv",
+    "to": "2026-12-24T03:18:45.336552Z"
   },
-  "pending": [
-    {
-      "attempts": 4,
-      "created_at": "2026-12-23T23:01:27Z",
-      "package": "custodes",
-      "since": "2026-12-23T22:21:35.614658Z",
-      "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-23T22:35:16Z",
-      "package": "litellm-runtime",
-      "since": "2026-12-23T22:21:35.614658Z",
-      "version": null
-    }
-  ],
-  "serial": 45630705,
+  "pending": [],
+  "serial": 45633601,
   "source_truncated": false,
-  "window": "2026-12-24T02:18:59.122591Z"
+  "window": "2026-12-24T03:18:45.336552Z"
 }

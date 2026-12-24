@@ -1,0 +1,37 @@
+created_at,package,version,author,license,size,summary
+2026-12-24T02:20:14Z,silkrein-layout,0.0.1,George Chen,Apache-2.0,2856,"SilkRein: placement, BGA escape, board craft and layout recipes (pre-release; not installable from PyPI yet)."
+2026-12-24T02:20:17Z,silkrein-fab,0.0.1,George Chen,Apache-2.0,2825,"SilkRein: fabrication outputs, gerber inspection, quoting and enclosures (pre-release; not installable from PyPI yet)."
+2026-12-24T02:20:18Z,rippletest,0.1.0,,MIT,539663,Test Impact Analysis for pytest — run only the tests your changes affect
+2026-12-24T02:20:19Z,silkrein-em,0.0.1,George Chen,Apache-2.0,2809,SilkRein: openEMS electromagnetic simulation and antenna synthesis (pre-release; not installable from PyPI yet).
+2026-12-24T02:20:36Z,adaqc-cuda12,1.0,Guoqing Zhang,PolyForm-Noncommercial-1.0.0 AND Apache-2.0,2145059,Hardware-adaptive quantum chemistry on GPUs
+2026-12-24T02:20:38Z,adaqc,1.0,Guoqing Zhang,PolyForm-Noncommercial-1.0.0 AND Apache-2.0,2144694,Hardware-adaptive quantum chemistry on GPUs
+2026-12-24T02:24:41Z,sverify-snowflake,0.12.0,,MPL-2.0,95921094,"Snowflake as an engine of sverify: proved plans, written as Snowflake SQL"
+2026-12-24T02:25:04Z,olign-mcp,0.1.0,"""Olewave, LLC"" <info@olewave.com>",Apache-2.0,105862,"Olign as MCP tools: speech recognition and forced alignment, with word and phone timestamps for English speech"
+2026-12-24T02:32:35Z,cpu3drender,0.2.0,Sally Sonia Simmons <s.simmons1@lse.ac.uk>,MIT,106394,"CPU-only 3D renderer, live viewer and scene editor (NumPy + Numba) that runs Blender-style scene scripts without Blender"
+2026-12-24T02:36:29Z,jks-cloudflare-pages,0.2.1,Johannes Schlüter,MIT,38315,"Deploy a static site to Cloudflare Pages by direct upload, without Node.js or Wrangler."
+2026-12-24T02:38:06Z,pygqlcage,1.0.2,draarivpatel-ui contributors,MIT,93040,"Zero-dependency GraphQL query security firewall, iterative parser, and DoS auditor"
+2026-12-24T02:38:43Z,pixelcraft-mcp,0.0.1,,MIT,145200,"Local pixel art MCP server: create, draw, view, and export sprites, GIFs, and spritesheets with Pillow"
+2026-12-24T02:39:01Z,youcisla-swarm,0.9.0,Youcisla Swarm Contributors,MIT,764027,"MCP server, CLI and local daemon that pick, run and log agent skills for Claude Code, Codex, Cursor and other AI coding assistants."
+2026-12-24T02:42:22Z,agent-recovery-bench,1.0.0rc2,Ankit Goel,Apache-2.0,181263,Offline synthetic recovery benchmark
+2026-12-24T02:46:56Z,nautilus-alpaca-adapter,0.1.0,,MIT,223926,Alpaca US equity clients and simulation infrastructure for NautilusTrader
+2026-12-24T02:48:54Z,tribunl-openai-agents,0.1.0,Tribunl <thecapitalmatrixsystems@gmail.com>,MIT,44038,"OpenAI Agents adapter for Tribunl: Precedent check before submit, independent TEE complete/reject verdict before pay or release, output and pay tool guardrails, reputation and badge lookup"
+2026-12-24T02:49:55Z,agentexplain,0.0.1,junaremova,LicenseRef-FSL-1.1-ALv2,7275,"Local-first cost profiler for AI coding agents, starting with Claude Code."
+2026-12-24T02:50:58Z,graphshap,0.4.3,Safi Uddin,MIT,317505,"Counterfactual causal attribution, Tool-Boundary VCR replay, OTel GenAI trace import, and context-slice profiler for LangGraph and multi-agent DAGs."
+2026-12-24T02:52:05Z,crawlora-target,0.1.0,Crawlora,MIT,24699,"Python client for Crawlora's hosted Target API. Access product search and details, categories, filters, customer questions and reviews, and store discovery."
+2026-12-24T02:52:57Z,jenkwatch,0.1.1,,MIT,44473,Cross-platform Vim-style TUI for monitoring and controlling self-hosted Jenkins builds
+2026-12-24T02:53:17Z,clinical-quantum,1.5.0,Arun Nadarasa,Apache-2.0,575677,"Clinical Quantum® — Open-Source Clinical Quantum Middleware (OpenMedQ-MW), Q-Rattle 2.3 Compiler, Rung-3 Real Biomedical Validation, Zero-PHI Governance & Class-41 Workbench"
+2026-12-24T02:54:18Z,fabra-subs,0.3.1,Unai Palma,Apache-2.0,1368748,"Subtítols en català (SRT, VTT, ASS, TXT, JSON) per a vídeo i àudio amb el model FABRA STT, amb puntuació i números en xifres"
+2026-12-24T02:54:55Z,agentrepr,0.1.0,codemaster844,MIT,80313,A tidy way to print any Python object within a token limit.
+2026-12-24T02:56:01Z,variza,0.1.0,Alireza Mohammadi,MIT,35402,Python SDK for the Variza payment gateway — create payment links and verify webhooks.
+2026-12-24T02:59:03Z,IACBKSF,0.1.0,"Insider Operations Sync, LLC",,3872,"I Always Come Back Script Fixer — Self-recovering Python execution by Insider Operations Sync, LLC"
+2026-12-24T03:01:31Z,xiangqi-cl,1.0.0,,,82554,终端里的中国象棋 —— pandas 风格棋盘，支持局域网双人联机（一个 ip:port 一个房间）
+2026-12-24T03:06:36Z,pyssrfcage,1.1.1,draarivpatel-ui contributors,MIT,91295,"Zero-dependency SSRF, cloud metadata, DNS-rebinding, IP-obfuscation and redirect-chain security firewall"
+2026-12-24T03:06:43Z,pyxmlcage,1.1.1,draarivpatel-ui contributors,MIT,104233,"Zero-dependency XML 1.0 security parser, pre-parse threat auditor, safe serializer, and ElementTree bridge"
+2026-12-24T03:06:56Z,gstest,0.3.0,Matt Jenkins,MIT,844314,"Regression tests for Apple IIgs software, run inside an emulator"
+2026-12-24T03:08:39Z,upgrade-report,0.2.0,Atharva,MIT,193639,Compare a baseline and a candidate LLM configuration with paired statistics and get a Ship / Ship with caveats / Don't ship verdict.
+2026-12-24T03:11:11Z,wisen-modelmigration,0.1.0,"Kannan Wisen (Kannan Subash), Gym Prathap",MIT,340097,"Test your model migration before your users do: paired OpenAI and Claude evaluation, compatibility checks, cost and latency evidence, and readiness gates."
+2026-12-24T03:14:58Z,fontpkg-cuprum,3.0,,OFL-1.1,88229,"Cuprum font family, packaged for Python by fontpkg"
+2026-12-24T03:15:00Z,fontpkg-andika,6.101,,OFL-1.1,1418786,"Andika font family, packaged for Python by fontpkg"
+2026-12-24T03:15:02Z,fontpkg-architects-daughter,1.3,,OFL-1.1,30873,"Architects Daughter font family, packaged for Python by fontpkg"
+2026-12-24T03:15:03Z,fontpkg-mr-dafoe,1.0,,OFL-1.1,31565,"Mr Dafoe font family, packaged for Python by fontpkg"
+2026-12-24T03:16:47Z,aarecords,0.1.0,Anime Akashic Records <contact@aarecords.tech>,MIT,26286,"Official lightweight Python SDK for the Anime Akashic Records (AAR) API and open-weight models (AAR-AnimeEmbed, AAR-AnimeRerank, AAR-AnimeReID)."
