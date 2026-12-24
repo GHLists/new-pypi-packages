@@ -1,0 +1,30 @@
+created_at,package,version,author,license,size,summary
+2026-12-24T19:26:16Z,dwax,0.1.0,Nathaniel Starkman <nstarman@users.noreply.github.com>,,410522,"Compensated double-word (float-float, double-double) arithmetic for JAX, via quax"
+2026-12-24T19:33:18Z,geopat3,3.0.0,Paweł Netzel,GPL-3.0-or-later,1371855,GeoPAT 3 (Geospatial Pattern Analysis Toolbox): signatures of raster objects in the .gpsig format
+2026-12-24T19:34:23Z,aegisbreach,0.2.0,Yuvraj Bidarkote,MIT,2454719,Attack your own AI and see what gets through
+2026-12-24T19:37:16Z,hao-verify,1.0.0,Hao Protocol <support@haoprotocol.com>,MIT,11738,Zero-dependency offline Ed25519 cryptographic verifier for Hao Protocol HAO-ATT-1 receipts.
+2026-12-24T19:37:42Z,blooq,0.1.0,,MIT,2936792,Check files against line limits and estimated token budgets with Blood
+2026-12-24T19:40:41Z,rust-re,0.1.0,,MIT,1150286,Rust regex engine development preview (test infrastructure only)
+2026-12-24T19:42:52Z,pyrmathcombinatorics,0.1.0,,MIT OR Apache-2.0,967951,Exact combinatorial functions over the ricemath C library.
+2026-12-24T19:45:28Z,typed-pacifica,0.1.0,Marcel Claramunt <marcel@tribulnation.com>,MIT,300080,"A fully typed, validated async client for the Pacifica API."
+2026-12-24T19:49:25Z,tronergy,1.0.1,Tronergy,MIT,250686,"TRON energy API client: rent energy before a USDT (TRC-20) transfer, or send USDT from a wallet that holds no TRX. Official Tronergy SDK."
+2026-12-24T19:49:31Z,langchain-tronergy,0.1.0,Tronergy,MIT,11830,"LangChain tools that compare the energy cost of a USDT transfer on TRON: burning TRX or renting energy from Tronergy. Read-only, no API key."
+2026-12-24T19:50:00Z,Yfunctools,1.0.0,Yaroslav,MIT,11108,this package add more functions and classes
+2026-12-24T19:50:39Z,game-ship-guard-mcp,0.1.3,Buluku Dream Studio,MIT,36423,"Local MCP server that audits HTML5 game builds (broken links, size limits, junk files), packs a clean zip, and returns a commercial-quality checklist."
+2026-12-24T19:51:40Z,oxiport-markdown-it-py,0.1.0,,MIT,3657647,Rust-powered drop-in replacement for markdown-it-py
+2026-12-24T19:52:59Z,typed-edgex,0.1.0,Marcel Claramunt <marcel@tribulnation.com>,MIT,171788,"A fully typed, validated async client for the edgeX API."
+2026-12-24T19:56:26Z,pybase-io,0.3.0,1sun12,MIT,515498,"A backend you extend in Python: REST API, auth, realtime and hooks."
+2026-12-24T19:56:37Z,cokuyo,0.1.0,,MIT,12966371,"Client of the Cokuyo SCADA platform: follow, read and write the variables of a plant."
+2026-12-24T19:56:41Z,doordie,0.1.0,,MIT,3331067,Do or die: an autonomous agent that works until an independent evaluator accepts the result
+2026-12-24T19:57:43Z,lucid-machines,1.1.1,Lucid Machines,Apache-2.0,3574968,"LucidMachines — High-performance framework for Triune multi-exit Mixture-of-Experts language models, native C/CUDA/Triton operators, layer streaming, and 3-tier optimization"
+2026-12-24T19:59:30Z,riverpulse,0.1.1,Sofia Lazar,"MIT License Copyright (c) 2026 Sofia Lazar Permission is hereby granted, free of charge, to any per…",18764119,GloFAS river discharge animations for any river network
+2026-12-24T20:02:11Z,sqlio,0.0.1,,Apache-2.0,2932613,"Embedded SQL database engine with concurrent write transactions, a DB-API driver"
+2026-12-24T20:05:27Z,recurs,0.1.0,,MIT,1151752,Rust regex engine development preview (test infrastructure only)
+2026-12-24T20:07:22Z,elohim-check,0.5.0,Kiliaan Vanvoorden,MIT,1791043,"A gate for numerical claims: every published number pinned to a checksum, instrument tampering caught before a result is trusted."
+2026-12-24T20:11:23Z,seedundo,0.2.0,Koushik Das,MIT,40883,"Persistent, named seed batches and conservative undo for SQLAlchemy development databases"
+2026-12-24T20:14:11Z,cowtx,0.3.0,,MIT,101109,Zero-daemon Copy-on-Write transactional workspace and semantic merge gate for parallel coding agents.
+2026-12-24T20:14:41Z,oxiport-jsonschema,0.1.0,,MIT,3244233,Rust-powered drop-in replacement for jsonschema
+2026-12-24T20:16:22Z,clusttext,0.1.0,Erdogan Taskesen <erdogant@gmail.com>,MIT,99048,Python package clusttext is for clustering of documents on their content.
+2026-12-24T20:16:52Z,uniapi-framework,1.0.1,,MIT,237133,"Configurable FastAPI application generator with async SQLAlchemy, Alembic and Jinja2"
+2026-12-24T20:17:20Z,dupindex,0.1.0,Jose Alfonso Guerrero Juarez,Apache-2.0,40502,Near-duplicate photo index: int8 multi-crop embeddings fused with a perceptual hash. numpy only.
+2026-12-24T20:18:01Z,lbxd,0.1.0,Ramil Aleshkin,MIT,171891,"Unofficial, agent-oriented Letterboxd CLI with JSON output."
