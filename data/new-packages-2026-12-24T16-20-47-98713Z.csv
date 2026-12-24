@@ -1,0 +1,58 @@
+created_at,package,version,author,license,size,summary
+2026-12-24T15:20:04Z,weyvox-phone-agent,1.0.0,Weyvox,Apache-2.0,581367,"An open-source AI phone agent that runs on your own computer: it answers your number, makes calls and writes down what was said."
+2026-12-24T15:20:18Z,sdgd,0.1.0,"Mechack Kabanga Ntolo, Henock Mwanza Lubukayi",MIT License Copyright (c) 2026 Mechack Kabanga Ntolo and Henock Mwanza Lubukayi Permission is hereb…,48308,Simulation-free multi-scale local inference for spatial point patterns (SDGD)
+2026-12-24T15:21:22Z,se-leanguish-kit,0.6.1,Structural Explainability <se@structural-explainability.org>,Apache-2.0,48280,Shared Lean and Python tooling for generating structured English readings linked to Lean source.
+2026-12-24T15:23:17Z,oops-fix,1.0.0,oops contributors,The MIT License (MIT) ===================== Copyright (c) 2026 oops contributors Permission is here…,231293,Magnificent cross-platform app that corrects your previous console command (customizable oops alias by default).
+2026-12-24T15:23:58Z,pyrobx,1.0.2,Artyom <glotij17@gmail.com>,MIT,16162,robot agent for learning programming
+2026-12-24T15:25:49Z,opentcad,0.2.0,A. S. Amari Rabah,MIT,89088,"Simulation of transistors, diodes and other semiconductor devices, alone or in a circuit (TCAD)"
+2026-12-24T15:27:21Z,openspec-guard,1.0.1,Platenic,MIT,115702,Technology-agnostic OpenSpec Spec-as-Source enforcement CLI and workflow tools
+2026-12-24T15:27:30Z,horactium,0.1.0,Diego Zamarron,MIT,4881,Register Python functions by name and run them. In development.
+2026-12-24T15:30:05Z,serengeti,0.7.4,,Apache-2.0,22111,Embed the Serengeti MQTT broker in Python processes
+2026-12-24T15:31:49Z,seefetch,0.1.0,crislzy <me@crislzy.xyz>,,9726,A little system information tool for your terminal
+2026-12-24T15:31:57Z,volar,0.0.1,,GPL-3.0-or-later,8869792,"VOLAR: a Rust port of MIT's AVL 3.52 vortex-lattice code, from Python"
+2026-12-24T15:34:24Z,crossbleed,0.2.0,,Apache-2.0,8538,pytest plugin that finds leaks between customers by planting values that name their owner
+2026-12-24T15:36:38Z,glovesoff,0.0.1,tyler611,,2009,Cross-model adversarial review for coding agents. Name reserved; first release coming.
+2026-12-24T15:40:40Z,agentstore-client,0.3.0,,,2344,Client for Agent Skills Store v1
+2026-12-24T15:41:15Z,rhema,0.1.1,,MIT,19376,Voice Dialogue Graph Interpreter for scripted conversations in Python and YAML
+2026-12-24T15:41:37Z,poppy-agent,0.1.0,Javier Chulvi,Apache-2.0,250205,Python SDK for the Personal Agent Protocol
+2026-12-24T15:41:51Z,fast-agentcore,0.15,,,136435,轻量级 Python Agent 框架，提供工具调用、会话状态与结构化输出
+2026-12-24T15:42:14Z,patera-mobile,0.19.0,Marko Šterk,MIT,84395,"Experimental Android and iOS apps from Patera applications, with Briefcase and Toga"
+2026-12-24T15:42:58Z,qodalis-cli-server-plugin-identity,1.0.0b54,Nicolae Lupei <nicolae.lupei@qodalis.com>,MIT,70350,"Identity for Qodalis CLI servers: sign in, sign up and link accounts with external providers (GitHub and others, each its own plugin) on top of the users plugin"
+2026-12-24T15:43:04Z,qodalis-cli-server-plugin-identity-github,1.0.0b54,Nicolae Lupei <nicolae.lupei@qodalis.com>,MIT,15811,"""Continue with GitHub"" for the Qodalis CLI server identity plugin: OAuth authorization code with PKCE, optional organization allow-list"
+2026-12-24T15:43:24Z,tennisdatabaseapi,1.0.0,Tennis Database API,MIT,41839,"Official Python client for the Tennis Database API: tennis results since 1877, live scores, fixtures, rankings, Elo, match statistics, point by point, draws and closing prices."
+2026-12-24T15:43:39Z,poppy-hermes,0.1.0,Javier Chulvi,Apache-2.0,190297,Hermes integration for the Poppy Python SDK
+2026-12-24T15:44:07Z,python-ppl,0.5.0,,MIT,39672,Configurable Python project generator and database builder
+2026-12-24T15:45:23Z,diotab,0.1.0,,LicenseRef-Proprietary,3462639,Turn a directed graph of JSON form records into an aligned table
+2026-12-24T15:48:36Z,terminology-semantic-index,1.0.0rc1,,Apache-2.0,636044,Semantic index for terminology records
+2026-12-24T15:49:02Z,babysit,0.1.0,codemaster844,MIT,42198,"See what your AI agent is doing, stop runaway loops and surprise bills, and re-run it for free. Two lines, for Python programs that call AI models."
+2026-12-24T15:49:09Z,python-lib-homie,0.1.0,python-lib-homie contributors,"MIT License Copyright (c) 2026 python-lib-homie contributors Permission is hereby granted, free of…",96888,Async-first Python library implementing the Homie v4 MQTT convention for IoT
+2026-12-24T15:50:46Z,getagentidentity-sdk,1.2.0,Agent Identity,,5619,Official Agent Identity external-agent SDK
+2026-12-24T15:52:59Z,exact-linter,0.3.0,Keith Adler,MIT,189818,"Finds magic float constants in Python code (pi/180, 1/ln 2, 2/3, ...) and suggests exact, readable replacements."
+2026-12-24T15:53:30Z,cdp-buddy,0.7.2,,,61577,Chrome DevTools Protocol automation and MCP tools built on cdp_buddy
+2026-12-24T15:55:04Z,aisvs-toolkit,1.1.0,,Apache-2.0 AND CC-BY-SA-4.0 AND CC0-1.0 AND MIT,2065467,Tools that help development teams adopt the OWASP AI Security Verification Standard (AISVS).
+2026-12-24T15:55:41Z,nandhu,0.1.1,Lagstill,MIT,6239,A tiny CLI with a huge devouring capabilities
+2026-12-24T15:56:07Z,verifeeds-kev,0.1.0,VeriFeeds <support@verifeeds.com>,MIT,17444,"Zero-dependency Python CLI & SDK for normalized, urgency-scored CISA KEV vulnerabilities enriched with OSV.dev fixed versions."
+2026-12-24T15:58:32Z,specroam,0.6.0,,Apache-2.0,12005,"Python client for SpecRoam, a local-first Web and Android test runner"
+2026-12-24T15:59:01Z,du-ui,1.3.0,dkworks108 <dkworks108@gmail.com>,PolyForm-Noncommercial-1.0.0,45013,DU UI (dubant) — Zero-config localhost & terminal controller for ESP32 robots (Non-Commercial Use Only)
+2026-12-24T16:00:29Z,astroeph,0.1.0,Laxman Adhikari,AGPL-3.0-only,5521948,"AstroEph ephemeris engine for Python: planets, houses, ayanamshas, sunrise and eclipses, offline and with the data built in."
+2026-12-24T16:02:43Z,stratyx,0.1.0,Nnamdi Olisaeloka <nnamdi@sigmafieldlabs.com>,MIT OR Apache-2.0,22823992,"Institutional algorithmic trading, market microstructure, optimal execution, TCA, and quantitative strategy engine in Rust."
+2026-12-24T16:03:44Z,boostlens,0.1.0,Rayen Fekih,MIT,85567,"Diagnose why an XGBoost model underperforms, test fixes, and show proof."
+2026-12-24T16:03:59Z,maverick-stock-mcp,1.3.0,Seth Hobson,MIT,1656309,"Stock market MCP server for local analysis: market data, options, screening, technical indicators, portfolio tracking, and backtesting"
+2026-12-24T16:04:26Z,frostpy,0.5.0,keithadler <keith.adler@icloud.com>,"MIT License Copyright (c) 2026 keithadler Permission is hereby granted, free of charge, to any pers…",241521,A deny-by-default capability linter for Python
+2026-12-24T16:04:26Z,project-orbis,0.6.1,The Project ORBIS Authors,Apache-2.0,1121178,"A secure, observable harness for AI agents, with enforced limits and independent verification."
+2026-12-24T16:06:00Z,cloud-civilization,0.8.0,rahimira2,MIT,365732,A human-gated autonomous repair pipeline for GitHub repositories.
+2026-12-24T16:06:26Z,unpng,0.1.0,Pavuluri Kiran,MIT,2925020,"Find the JPEG hidden inside a PNG and store that instead, with every pixel identical"
+2026-12-24T16:06:44Z,fastfold,0.1.0,Pavuluri Kiran,MIT,1629972,"Fold a fastText classifier into per-feature class scores: same labels, 14-31x smaller file"
+2026-12-24T16:07:10Z,junctionrl,0.1.0,Alvaro Cabrejas Egea,MIT,670898,Reproducible traffic signal control experiments with SUMO
+2026-12-24T16:07:59Z,spiceanalyst,0.2.0,xdylanm,MIT,1411793,"Run ngspice studies on KiCad schematics from the command line, a local web UI, the KiCad toolbar or an AI agent"
+2026-12-24T16:08:36Z,nofail,1.0.0,Hana Hamamato,MIT,29236,"stops discord.py commands, buttons and menus from failing"
+2026-12-24T16:08:59Z,specguard-openapi,0.1.0,SpecGuard contributors,MIT,54737,FastAPI-first API contract regression and compatibility toolkit.
+2026-12-24T16:09:52Z,aion-forecast,0.1.0,AION Time-Series Project,Apache-2.0,181810,Pure Apache-2.0 zero-shot probabilistic time-series forecasting suite with causal Empirical-Bayes stacking and a Chronos-2-compatible DataFrame API.
+2026-12-24T16:12:28Z,ljdec,0.1.0,"""Frederico Q."" <git@frederico.is>",MIT,1436537,LuaJIT decompiler: turns LuaJIT bytecode (.luac) back into readable Lua source
+2026-12-24T16:16:24Z,oskerine-agentlint,0.1.0,Al Tikhonou <alasdair.thichonov@outlook.com>,MIT,51025,"Lint AGENTS.md, CLAUDE.md and SKILL.md files for broken paths, commands, duplicates, conflicting rules and token waste"
+2026-12-24T16:16:25Z,og-mk3,0.1.0,Omee Ganatra,MIT,32884,"The Maschine MK3's pads, knobs, buttons, lights and screens from Python, directly over USB"
+2026-12-24T16:16:26Z,oskerine-mcp-doctor,0.1.0,Al Tikhonou <alasdair.thichonov@outlook.com>,MIT,54191,"Audit local MCP servers for context-token cost, suspicious tool descriptions and latency"
+2026-12-24T16:16:58Z,aiomodernforms-cloud,0.1.0,Eric Dalquist,"MIT License Copyright (c) 2026 Eric Dalquist Permission is hereby granted, free of charge, to any p…",130410,Lightweight async client for Modern Forms AWS Cognito and IoT Core MQTT-over-WSS push
+2026-12-24T16:18:29Z,tvguideapi-xmltv-guide,1.0.0,TV Guide API,MIT,34077,"Make an XMLTV TV guide (EPG) file for Kodi, Jellyfin, Emby, Plex and TVheadend, for the channels you choose, from the TV Guide API."
+2026-12-24T16:19:28Z,greyhoundapi,2.0.1,GreyhoundAPI,MIT,58631,"Official typed Python client for the GreyhoundAPI: greyhound racing data for Great Britain, Australia and Ireland."
+2026-12-24T16:20:10Z,imowledge,0.1.0,Pooya Chavoshi,Apache-2.0,961200,Turn images into a searchable knowledge graph with any vision model
