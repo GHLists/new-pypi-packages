@@ -1,0 +1,43 @@
+created_at,package,version,author,license,size,summary
+2026-12-23T23:19:34Z,universityadmissions,0.1.0,notPlancha,MIT,43607,"Python API wrapper for UniversityAdmissions.se (courses, programmes, and search catalog)"
+2026-12-23T23:19:48Z,pdfnix,1.0.0,,MIT,148079,All your PDF tools in one CLI. Fully local.
+2026-12-23T23:20:10Z,pint-lite,0.1.0,,GPL-3.0-or-later,70754,
+2026-12-23T23:22:22Z,mcp-tool-finder,1.0.0,Neuronto,Apache-2.0,26008,"MCP server that finds tools on 40,000 public MCP servers. Runs on your machine: no account, no key, no query leaves your computer."
+2026-12-23T23:24:37Z,cdx-atlas,2.0.0,Cantor Labs <support@cdxengine.com>,Commercial / 7-Day Zero-Key Full Trial (See EULA.md),17209706,"7-Day Free Trial ($5/mo Launch Promo): Save ~60% of overall AI coding session quota with Repo GPS architecture maps, 1-turn blast-radius surgical edit packs, AST/Multilingual Doc/JSON smart slicing,…"
+2026-12-23T23:24:52Z,ovt,0.0.1.dev3,tutosrive <tutosriveorg@gmail.com>,MIT,5924,Coming Soon. By now
+2026-12-23T23:35:19Z,rebveal,1.17.4,"""Ya'el C. Courtney"" <yaelccourtney1@users.noreply.github.com>","MIT License Copyright (c) 2026 Ya'el C. Courtney Permission is hereby granted, free of charge, to a…",1367249,Robust EBV enrichment and latency calling in single-cell RNA-seq
+2026-12-23T23:36:17Z,dex-connector-odoo,0.2.0,,MIT,119447,Odoo connector for Dex Flows
+2026-12-23T23:37:07Z,transfuse,0.0.1,Jon Luo,MIT,481344,"Call Blood from Python: import .blood files, or ship them as wheels"
+2026-12-23T23:37:34Z,venshack,0.1.1,Venshack Technologies Limited,MIT,52300,"Official Venshack developer API library for Python: electricity vending, access codes, meters and address checks."
+2026-12-23T23:37:57Z,dex-connector-onespan-sign,0.2.0,,MIT,112604,OneSpanSign connector for Dex Flows
+2026-12-23T23:39:35Z,dex-connector-opensearch,0.2.0,,MIT,91625,OpenSearch connector for Dex Python Flows
+2026-12-23T23:40:30Z,valdrx,0.0.2,Valdrx,Apache-2.0,15935,"About Valdrx: rules, one clear request and a signed record for AI coding agents. The product is not released yet."
+2026-12-23T23:40:53Z,hpcr,1.0.0,Artem Butusov,MIT,128883,"Cross-platform CLI to discover, download and convert HP Cloud Recovery images"
+2026-12-23T23:41:03Z,uae-validators,1.0.0,Taza <info@taza.ae>,MIT,33252,"Validate and format UAE identifiers: Emirates ID, TRN, IBAN, mobile and landline numbers, vehicle plate codes, P.O. boxes, emirate codes and Makani numbers. Every rule cites its official source. No d…"
+2026-12-23T23:41:53Z,actilo-sdk,0.1.0,Actilo contributors,MIT,12157,Python client for the Actilo voice and screen agent. Standard library only.
+2026-12-23T23:49:12Z,langchain-brain-new,0.1.0,,MIT,11038,"LangChain middleware for cited, per-user agent memory across sessions and tool calls with brain-new."
+2026-12-23T23:56:56Z,map-nano-client,1.0.0,BCC Technologies <bcctechrd@gmail.com>,MIT,14559,Lightweight Python SDK for the MAP-Nano Public API (/v1/nano) — quantitative SEM/TEM/optical microscopy analysis for nanomaterials.
+2026-12-23T23:57:49Z,assize-data,0.1.0,Assize Data Ltd,MIT,20988,"Python client for Assize Data's open UK public datasets: earthquakes, level crossings, protected wrecks, treasure finds, recorded crime since 1898 and more."
+2026-12-23T23:58:27Z,ky-evals,0.3.0rc5,,MIT,364879,"Find out what to test in an AI application, run it and block regressions"
+2026-12-24T00:00:17Z,claude-harness-acp,0.1.0,Abishek Venkateswari Ramesh,MIT,206856,A universal ACP coding agent — a Claude-first tool-calling loop any ACP host can drive (and you can embed).
+2026-12-24T00:01:30Z,zedpl,0.9.0,,MIT,475711764,"Zed programming language toolchain (zedc compiler, zedi interpreter/JIT, zedsh shell)"
+2026-12-24T00:02:50Z,opensao,0.0.1,The OpenSAO Authors,Apache-2.0,23006,Open Studio for Agent Ops: an agent-neutral harness for building games with AI coding agents.
+2026-12-24T00:03:36Z,gramps-web-mcp,0.7.0,,AGPL-3.0-or-later,1455121,Model Context Protocol server for Gramps Web
+2026-12-24T00:03:59Z,safety-engineer-core,0.1.0a5,Sahajiva Research Labs,Apache-2.0,259584,"Contract types, taxonomy registry, protocols, scorecard primitives, configuration base, and error hierarchy for the Safety Engineer framework."
+2026-12-24T00:06:27Z,gcode-thumbnailer,0.1.0,wallace,MIT,46279,"Thumbnails for FDM gcode files: the slicer's embedded thumbnail, or a render of the toolpaths"
+2026-12-24T00:08:50Z,safety-engineer-adapters-mcp,0.1.0a5,Sahajiva Research Labs,Apache-2.0,97681,"MCP eval-server adapter for Safety Engineer: provenance-correct tool routing, declarative ToolPolicy, sandbox/passthrough executors, stdio/HTTP/SSE transports, and a thin CLI for local + remote MCP d…"
+2026-12-24T00:11:07Z,fancy-passkeys,0.1.0,Particle Academy,MIT,103866,"Passkey (WebAuthn) registration, sign-in and management for any Python web framework: single-use challenges, copy detection, and errors that tell a stranger nothing. Verification by python-fido2."
+2026-12-24T00:11:25Z,globstar,0.2.0,sudosubin,MIT,68581304,"Fast, linear-time glob matching and file walking, in Rust"
+2026-12-24T00:11:26Z,inkctl,0.1.0,Marton Paulo,GPL-3.0-or-later,309124,"Let an agent control a Supernote e-ink tablet over ADB with direct calls, JSON answers and stable exit codes, without root."
+2026-12-24T00:11:51Z,fancy-cowork,0.1.0,Particle Academy,MIT,163172,"Co-working sessions for people and agents who share one live UI: intents, presence and ranked, baton or free control, decided on your server and denied by default. Standard library only."
+2026-12-24T00:11:55Z,endstone-homes,1.1.0,,,5553,Homes plugin for Endstone (API 0.11)
+2026-12-24T00:12:25Z,safety-engineer-adapters-replay,0.1.0a5,Sahajiva Research Labs,Apache-2.0,143447,"Replay adapters that convert traces from external observability platforms (LangSmith, Langfuse, Phoenix, OTel GenAI) into the Safety Engineer trace schema."
+2026-12-24T00:12:40Z,safety-engineer-adapters-text,0.1.0a5,Sahajiva Research Labs,Apache-2.0,122669,"Text-based SDK adapters for Safety Engineer. Ships TextAdapterBase plus LangChain, OpenAI Agents SDK, and Anthropic Claude Agent SDK handlers that translate framework callbacks into provenance-tagged…"
+2026-12-24T00:12:42Z,safety-engineer-judges-rule,0.1.0a5,Sahajiva Research Labs,Apache-2.0,158805,Rule-based judge implementations for the Safety Engineer framework. Ships RuleJudgeBase + composable detection primitives + per-domain rule judges that emit Detections with auto-populated L1-L3 enric…
+2026-12-24T00:12:44Z,safety-engineer-scenario-simulators,0.1.0a5,Sahajiva Research Labs,Apache-2.0,24502,Persona simulator implementations for the Safety Engineer persona-driven evaluator.
+2026-12-24T00:13:38Z,latincy-learn,0.1.0,"""Patrick J. Burns"" <patrick@diyclassics.org>",MIT,551563,Latin exercise builder powered by LatinCy models/tools/datasets
+2026-12-24T00:14:38Z,etl-pipeline-tool,0.1.0,kateb7566 <muhamet7138@gmail.com>,MIT,11671,A scaffolding tool for ETL pipelines
+2026-12-24T00:16:00Z,event-spec-otel,0.9.0,Dejan Radmanovic,Apache-2.0,8673,"OpenTelemetry hook for the event-spec Python runtime: a span for every analytics call and provider, and the trace context on provider requests"
+2026-12-24T00:16:16Z,firecrawl-v1-shim,0.1.0,Open Data Benchmarks <tools@bestdataapi.com>,MIT,20315,"100% free, zero-key local Firecrawl v1 HTTP 410 compatibility proxy (/v1/scrape, /v1/map, /v1/search, /v1/crawl), CLI & MCP server."
+2026-12-24T00:16:39Z,pytrendfix,0.1.0,Open Data Benchmarks,MIT,14941,Zero-dependency archived pytrends (HTTP 429) migrator & Google Trends calibration anchor stitcher CLI & MCP.
+2026-12-24T00:18:16Z,leepo,2.0.1,Naveen Kumar Vasudevan,"GNU GENERAL PUBLIC LICENSE Version 3, 29 June 2007 Copyright (C) 2007 Free Software Foundation, Inc…",200138,Liposome Encapsulation Efficiency Predictor & Optimizer: predicts passive encapsulation of hydrophilic drugs in liposomes
