@@ -1,0 +1,48 @@
+created_at,package,version,author,license,size,summary
+2026-12-24T03:18:47Z,pycroncage,1.1.1,draarivpatel-ui contributors,MIT,89117,"Zero-dependency cron expression security firewall, frequency limiter, and deterministic next-run validator"
+2026-12-24T03:18:49Z,pyregexshield,1.1.1,pyregexshield contributors,MIT,132975,"Zero-dependency static ReDoS analyzer, regex AST linter, and safe-compile guard"
+2026-12-24T03:18:51Z,pycorscage,1.0.2,pycorscage contributors,MIT,103324,"Zero-dependency strict CORS origin validation, policy enforcement, middleware, and configuration auditing"
+2026-12-24T03:21:23Z,oxiport-markdown,0.1.0,,BSD-3-Clause,4684773,Rust-powered drop-in replacement for Markdown
+2026-12-24T03:21:43Z,rule0-sdid,0.2.0,Richard Walsh,Apache-2.0,448875,"Twin-Loop Spec-Driven Iterative Development (Design Development + Verified Embodiment), governed evaluation contracts, experiment ledger, and split-audit guardrails."
+2026-12-24T03:22:17Z,embodikai,0.1.0,,MIT,9255,Validate joint-space robot trajectory JSON.
+2026-12-24T03:23:20Z,nequip-jet-triton,0.1.0,,CC-BY-NC-SA-4.0,63324,NequIP inference on generated Triton kernels
+2026-12-24T03:23:25Z,dogflooded,1.4.1,AussieIce,"MIT License Copyright (c) 2026 Permission is hereby granted, free of charge, to any person obtainin…",577998,"Local zero-dependency MCP server and Python/Node code-intelligence toolkit for AST slicing, session SHA-256 read dedup, and zero-target symbol edits."
+2026-12-24T03:25:23Z,isaacsim-sensors-schema,0.0.0a0,NVIDIA Kitmaker Team,Apache-2.0,1096,Zero version placeholder for isaacsim_sensors_schema
+2026-12-24T03:26:26Z,depvoyage,0.3.0,,MIT,919222,"Local dependency analysis, change planning and incident investigation for coding agents"
+2026-12-24T03:28:43Z,natpy-stdlib-ios-arm64,1.26.0rc2,,MIT,69718212,"The NatPy standard library as precompiled .natpylib bundles, one or two wheels per target and linkage"
+2026-12-24T03:28:46Z,natpy-stdlib-ios-arm64-shared,1.26.0rc2,,MIT,21191602,"The NatPy standard library as precompiled .natpylib bundles, one or two wheels per target and linkage"
+2026-12-24T03:28:49Z,natpy-stdlib-ios-simulator-arm64,1.26.0rc2,,MIT,69912651,"The NatPy standard library as precompiled .natpylib bundles, one or two wheels per target and linkage"
+2026-12-24T03:28:52Z,natpy-stdlib-ios-simulator-arm64-shared,1.26.0rc2,,MIT,21170552,"The NatPy standard library as precompiled .natpylib bundles, one or two wheels per target and linkage"
+2026-12-24T03:32:11Z,oxiport-snowballstemmer,0.1.0,,BSD-3-Clause,4036965,Rust-powered drop-in replacement for snowballstemmer
+2026-12-24T03:33:12Z,isaacsim-virtual-gantry-schema,0.0.0a0,NVIDIA Kitmaker Team,Apache-2.0,1119,Zero version placeholder for isaacsim_virtual_gantry_schema
+2026-12-24T03:34:25Z,recensio,0.2.2,,MIT,2766830,A bitemporal knowledge ledger for RAG: version history and point-in-time retrieval for AI agents.
+2026-12-24T03:35:25Z,tele-sender,0.1.0,,,8740,Send Telegram notifications when commands finish.
+2026-12-24T03:35:32Z,stochelo,0.1.22,Michael Ellis,MIT,96273148,"A faster, drop-in Rust engine for the Django ORM."
+2026-12-24T03:36:59Z,ptmcurve,0.5.1,Abhinav Mishra,BSD-3-Clause,35556003,Smooth curves with calibrated uncertainty for sparse PTM time series
+2026-12-24T03:37:05Z,obsbot-tiny2,0.1.0,Doug Calobrisi <doug@calobrisi.com>,MIT,342270,"Control OBSBOT Tiny 2 and Tiny 2 Lite cameras on Linux and macOS: Python library, command, REST server. Pan, tilt, zoom, focus, presets and pictures."
+2026-12-24T03:37:44Z,obsbot-tiny2-mcp,0.1.0,Doug Calobrisi <doug@calobrisi.com>,MIT,34290,"MCP server for the OBSBOT Tiny 2 and Tiny 2 Lite cameras: an AI assistant can aim the camera, zoom, use presets and take pictures."
+2026-12-24T03:38:53Z,isaacsim-performance,0.0.0a0,NVIDIA Kitmaker Team,Apache-2.0,1082,Zero version placeholder for isaacsim_performance
+2026-12-24T03:39:27Z,slonbase,0.2.0,Ayesh Rodrigo,Apache-2.0,96804,"The Python client for slonbase, the open-source backend platform on PostgreSQL"
+2026-12-24T03:41:22Z,eikopixel-png,0.1.0,"""Ribose Inc."" <open.source@ribose.com>",BSD-2-Clause,5695708,"Python bindings for eikopixel-png: PNG chunk-tree model, strict decode, RGBA-8 pixel surface, and byte-faithful serializer"
+2026-12-24T03:41:51Z,pyquerycage,1.1.1,draarivpatel-ui contributors,MIT,96974,"Zero-dependency URL query-string, HPP, prototype pollution, and NoSQL injection security firewall"
+2026-12-24T03:41:58Z,pycookiecage,1.1.1,pycookiecage contributors,MIT,70305,"Zero-dependency hardened RFC 6265 cookie parsing, serialization, and HMAC signing"
+2026-12-24T03:42:19Z,pypathcage,1.1.1,pypathcage contributors,MIT,98193,"Zero-dependency path traversal, zip-slip, tar-slip and decompression-bomb protection for Python"
+2026-12-24T03:42:53Z,pyhookverify,0.2.1,draarivpatel-ui,MIT,51399,Zero-dependency HMAC webhook signature verification and replay protection for Python
+2026-12-24T03:42:57Z,pyhtmlclean,1.1.1,pyhtmlclean contributors,MIT,71683,Zero-dependency allowlist HTML and XSS sanitizer for Python
+2026-12-24T03:43:05Z,pyfilecage,1.1.1,draarivpatel-ui contributors,MIT,104838,"Zero-dependency CWE-434 file-upload security validation with magic-byte verification, polyglot detection, active-content scanning, pixel-bomb guards, and filename sanitization"
+2026-12-24T03:43:49Z,pyjwkcage,1.1.1,pyjwkcage contributors,MIT,71603,"Zero-dependency RFC 7517 and RFC 7518 JWK, JWKS, JWS and JWE key-set security firewall"
+2026-12-24T03:43:54Z,pycspcage,1.1.1,draarivpatel-ui contributors,MIT,102945,"Zero-dependency CSP Level 3 firewall, XSS-bypass auditor, nonce and hash guard, and safe header builder"
+2026-12-24T03:44:00Z,pydotenvcage,1.1.1,pydotenvcage contributors,MIT,68538,"Zero-dependency strict dotenv parser, expansion firewall, secret-leak auditor, schema validator, redactor, differ, and safe environment loader"
+2026-12-24T03:44:26Z,isaacsim-usd,0.0.0a0,NVIDIA Kitmaker Team,Apache-2.0,1073,Zero version placeholder for isaacsim_usd
+2026-12-24T03:46:51Z,dex-connector-oracle-netsuite,0.1.0,,MIT,90841,Oracle NetSuite connector for Dex Flows
+2026-12-24T03:47:22Z,shopify-payout-reconciler,0.1.0,RadarBG <hello@radarbg.com>,MIT,9957,Zero-dependency offline Shopify Payout CSV reconciler and Xero/QuickBooks journal generator
+2026-12-24T03:47:37Z,walkforward-referee,0.1.0,Chris Coleman,MIT,32227,Does the best result of a parameter sweep hold up on data it was never fitted to?
+2026-12-24T03:47:38Z,open-ephemeris,0.2.0,,MIT,5834802,"Planet positions, houses, ayanamsas, eclipses and rise times. An MIT-licensed replacement for the Swiss Ephemeris API."
+2026-12-24T03:53:26Z,shadowzarr,0.1.0,CatalystNeuro,BSD-3-Clause AND MIT,328864,Zarr stores that reference the bytes of existing files without copying them
+2026-12-24T03:53:40Z,pyoauthcage,1.1.1,draarivpatel-ui contributors,MIT,120148,Zero-dependency OAuth 2.0 and OpenID Connect security firewall
+2026-12-24T03:57:48Z,businessaf-agent-sdk,0.1.0,,,12485,Explicitly authorized x402 client and read-only MCP tools for Business AF and ChainPulse
+2026-12-24T03:58:55Z,pillow-imagemaster,0.1.0,Gareth Davidson <gaz@bitplane.net>,,45737,Amiga Imagemaster image plugin for Pillow
+2026-12-24T04:03:17Z,kuih-tts,0.1.6,Suarify <suarify.my@gmail.com>,Apache-2.0,470046,Malaysian rojak text-to-speech (Singlish/BM/Mandarin/Tamil/Hokkien/Cantonese) running locally with Kuih ONNX voices
+2026-12-24T04:05:18Z,sysregister,0.1.2,,Apache-2.0,128045,"Python SDK for SysRegister, the enforced system of record."
+2026-12-24T04:10:44Z,lab-sync-labware,0.1.0,,MIT,126732,"Definitions of plates, tubes, racks and pipette tips, with every field precisely described."
+2026-12-24T04:18:03Z,omni-search-mcp,0.12.12,,MIT,292528,FastMCP-based server that provides comprehensive web search functionality for LLM clients through the Model Context Protocol
