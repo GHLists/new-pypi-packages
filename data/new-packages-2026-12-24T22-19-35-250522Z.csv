@@ -1,0 +1,47 @@
+created_at,package,version,author,license,size,summary
+2026-12-24T21:19:09Z,fridica-scholar,0.6.0,,,15973471,Literature discovery and a shared scholarly library for Zotero and research agents
+2026-12-24T21:19:41Z,inspect-agent37,0.1.0,Agent37,MIT,30272,A Linux VM per Inspect AI sample on Agent37
+2026-12-24T21:20:08Z,dhmaudit,0.1.6,Krutarth Patel,MIT,310401,"Data-derived digital health maturity audit: measure how mature a health organisation's digital data really are, directly from its electronic health record data."
+2026-12-24T21:21:08Z,pave-cli,0.3.1,Matias Miranda Noriega (NullPtrError),MPL-2.0,24930368,"Checks the accessibility of PDFs: PDF/UA-1, PDF/UA-2 and WCAG 2.2"
+2026-12-24T21:21:11Z,distllm-llamaindex,0.1.0,DistLLM Contributors,MIT,16585,"LlamaIndex integration for DistLLM — LLM, Embeddings, and Tool provider"
+2026-12-24T21:23:54Z,distllm-fastapi,0.1.0,DistLLM Contributors,MIT,8105,FastAPI middleware for DistLLM — drop-in LLM proxy for any FastAPI/Flask app
+2026-12-24T21:24:26Z,hybrid-classifier,0.1.0,si4ai contributors,Apache-2.0,139047,General-purpose pre-LLM hybrid classifier engine with multi-classifier and concurrent precision/recall/balanced profile support
+2026-12-24T21:25:39Z,tokencask,0.1.0,Mostafa Mamdouh,MIT,1587217,"Cost-based token bucket rate limiting for Python, FastAPI, and Django powered by Rust, Redis, and PostgreSQL."
+2026-12-24T21:30:07Z,elx-rail-gtfs-engine,1.0.0,Alberto D.,MIT,3680,Motor GTFS y utilidades para horarios de Cercanías C-1 y AVE en Elche (elchesemueve.com)
+2026-12-24T21:30:45Z,vectofable,0.1.0a1,,MIT,128810,A Python toolkit for creating educational animations and videos
+2026-12-24T21:30:55Z,riftavyr-scanner,0.2.0,RIFTAVYR maintainers,Apache-2.0,5593580,"RIFTAVYR — Scope-enforced, evidence-driven web application security assessment pipeline"
+2026-12-24T21:32:22Z,agent-ui-sdk,0.13.2,Markus Ahling,Apache-2.0,622580,"Build, validate and send Agent UI surfaces from Python."
+2026-12-24T21:37:10Z,terminal-renderer,0.1.2,neintonine <contact@iedsoftworks.com>,GPL-3.0-or-later,50804,A small render engine to use for a terminal
+2026-12-24T21:38:36Z,quran-lib,1.0.0,,,1407605,مكتبة القرآن الكريم كاملاً (الرسم العثماني) - جاهزة للاستخدام في أي مشروع بايثون
+2026-12-24T21:38:38Z,mcp-trade,0.0.0,,,1008,"MCP Trade, scraping tools for AI agents."
+2026-12-24T21:38:39Z,mcp-trade-api,0.0.0,,,1062,"The Python client of the MCP Trade API, scraping tools for AI agents."
+2026-12-24T21:38:40Z,mcp-trade-sdk,0.0.0,,,1066,The Python SDK for building scraping tools for AI agents on MCP Trade.
+2026-12-24T21:38:41Z,mcp-trade-toolkit-gateway,0.0.0,,,1172,"The Python gateway of MCP Trade toolkits, scraping tools for AI agents."
+2026-12-24T21:38:46Z,vibe-eng,1.2.3,,MIT,148064,"AUTO-ENGINEERING MODE toolkit, 29 Agent Skills, real hooks, project intelligence mapper, and MCP stdio server for OpenCode and Google Antigravity CLI."
+2026-12-24T21:39:29Z,atlasgeo-ai,0.1.0,AtlasGeo AI,Apache-2.0,15057947,AtlasGeo AI: orquestador de agentes geoespaciales (gateway MCP + CLI determinista sin LLM)
+2026-12-24T21:39:30Z,lume-core,0.5.0rc1,Francesco Pallotta,Apache-2.0,30353,"A Python graphics engine for interactive, real-time presentations."
+2026-12-24T21:40:06Z,cve-verdict,0.1.0,,Apache-2.0,552743,"Triage a CVE against a real project: tools find the facts, code sets the score, a person decides."
+2026-12-24T21:40:32Z,wechat-article-export,1.0.0,"""DataXAPI (Aurevant LLC)"" <support@dataxapi.com>",MIT,67722,"公众号历史文章批量导出成 Markdown 和 CSV：给公众号名字就能跑，不用扫码、不用后台、不用 Cookie，可以整号归档、断点续跑。Export WeChat Official Account articles to Markdown and CSV from the command line, no login."
+2026-12-24T21:40:36Z,douyin-user-videos-export,1.0.0,"""DataXAPI (Aurevant LLC)"" <support@dataxapi.com>",MIT,46083,"抖音博主作品批量导出：主页链接一键导出全部作品表和每条视频逐字稿，CSV/Markdown，不用登录。Export a Douyin creator's videos and transcripts to CSV and Markdown, no login."
+2026-12-24T21:40:40Z,bulk-video-transcripts,1.0.0,"""DataXAPI (Aurevant LLC)"" <support@dataxapi.com>",MIT,60839,"批量视频转文字：小红书、B站、抖音、快手、视频号、TikTok、YouTube 视频链接或博主主页，一次提取全部文案和逐字稿，Markdown、CSV、SRT。Bulk video transcripts for YouTube, TikTok, Bilibili, Douyin, Xiaohongshu (RedNote) and Kuaishou, from links or a creat…"
+2026-12-24T21:40:43Z,social-media-monitor,1.0.0,"""DataXAPI (Aurevant LLC)"" <support@dataxapi.com>",MIT,111222,"小红书、抖音、公众号、视频号、B站、快手、微博竞品监控：盯同行账号、关键词和单条作品，新发的、涨得快的每天写成日报，推到飞书、企业微信、钉钉。Competitor monitoring on TikTok, Instagram, YouTube and X: new and fast-growing posts, daily, in Slack or Discord, no login."
+2026-12-24T21:41:39Z,pv-signal,0.1.0,Hari Murali,,15889,Real-world pharmacovigilance (openFDA FAERS) & ClinicalTrials.gov v2 trial risk engine
+2026-12-24T21:43:23Z,safepit-sdk,0.1.0rc3,,Apache-2.0,46265,"Python SDK for Safepit, sandboxes for AI agents"
+2026-12-24T21:45:32Z,sec-earnings-times,0.1.0,Marc-Corey Faustin,MIT,21591,Historical earnings release times and reaction days from SEC filings
+2026-12-24T21:48:52Z,adalflow-runtime,0.499486.0,,,20867,Runtime metadata for AdalFlow
+2026-12-24T21:49:05Z,navig-r2,0.1.0,navig,MIT,16000,"NAVIG R2 — read and write single objects in a Cloudflare R2 bucket over its S3 endpoint, with vault credentials (read-only by default)."
+2026-12-24T21:49:09Z,navig-router,0.1.0,NAVIG Development Team <opensource@navig.run>,Apache-2.0,135183,"NAVIG Router: one native OpenAI- and Anthropic-compatible LLM endpoint over every provider you already have keys for — aliases, fallbacks, retries, cost and latency accounting."
+2026-12-24T21:49:14Z,navig-signing,0.1.0,navig,MIT,20908,"NAVIG signing — drive a project's Windows signing policy, verifier and release gate from NAVIG (read-only by default)."
+2026-12-24T21:49:19Z,navig-tasks,0.1.2,NAVIG Development Team <opensource@navig.run>,Apache-2.0,266697,"navig-tasks: project-scoped tasks, triggers, actions and a Telegram review loop for NAVIG."
+2026-12-24T21:50:11Z,omnibus-engine,2.2.0,Omnibus Authors and Contributors,Apache-2.0,956943,"Omnibus — Governed multi-tier Knowledge Graph, hierarchical skill override plane, Bell-LaPadula MLS lattice, and local Obsidian vault harvester."
+2026-12-24T21:55:34Z,molic,0.1.1,Kamran Heydarov <kammmran@tutamail.com>,Apache-2.0,133324,"Lightweight, AI-friendly chemistry data format: read, write, validate and convert molecules, proteins and spectra (PDB, CML, SDF, SMILES, XYZ)"
+2026-12-24T21:56:45Z,django-cotizaciones,0.1.0,Jeremi,MIT,53775,"Cotizaciones para Django: numeración por empresa, impuestos, estados y documento imprimible."
+2026-12-24T21:57:48Z,rodlift-mcp,1.1.0,Andre Fellipe,Apache-2.0,12914,"The server of rodlift for AI assistants: sucker-rod pumping, multiphase well flow and black-oil fluid properties as tools of the Model Context Protocol."
+2026-12-24T21:59:19Z,dtxpy,1.0.0,DtXpy Contributors,MIT,23647,"High-speed unified messaging SDK for Telegram, Bale, Soroush+, and Rubika"
+2026-12-24T22:00:01Z,bridrail-fintech,0.2.0,BrdgPay,Apache-2.0,35276,"Payments in the Middle East from Python: a typed client for your own Bridrail gateway (mada, KNET, Apple Pay, Tabby and 17 providers)"
+2026-12-24T22:00:37Z,packed-arena,0.1.0,Lucas Carlson,MIT,1187712,Bounded packed expression arenas and structural rewrites
+2026-12-24T22:02:00Z,litellm-saver,0.1.0,Matthew Busel,MIT,58986,"Cuts the bill of a LiteLLM proxy by itself and shows how much it saved: prompt caching only when it pays, flex prices for calls that can wait, and cheaper models only after they pass trials on your o…"
+2026-12-24T22:06:44Z,recondo,0.1.0,Fangchen Li,Apache-2.0,44350,"A cache for bytes that never change, on local disk or shared memory, with Arrow entries read through a memory map."
+2026-12-24T22:09:03Z,systole-client,0.3.0,,MIT,106861,Python client and worker for the Systole background job server
+2026-12-24T22:10:41Z,tiktokapi-suprsonic,0.1.0,Suprsonic <support@suprsonic.ai>,MIT,20616,"Cloud-ready Python TikTok video, captions, profile, and transcription client without Playwright, Chromium, ms_token, cookies, or residential proxies."
+2026-12-24T22:15:09Z,benefitpredict-native,0.2.0,,MIT,1879164,Optional local calculation engine for the BenefitPredict Python reader
