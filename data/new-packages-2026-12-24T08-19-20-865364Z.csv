@@ -1,0 +1,39 @@
+created_at,package,version,author,license,size,summary
+2026-12-24T07:23:47Z,geoverdict,0.1.0,geoverdict contributors,MIT,493809,Compares geospatial numbers with recorded references and says what was compared.
+2026-12-24T07:24:33Z,tickfold,0.5.0,Tickfold <support@tickfold.dev>,"MIT License Copyright (c) 2026 Tickfold Permission is hereby granted, free of charge, to any person…",24784,Official Python SDK for Tickfold historical cryptocurrency market data
+2026-12-24T07:24:50Z,camposcloud,1.0.0,Campos Cloud,ISC,196255,"SDK oficial da Campos Cloud para Python: aplicações, bancos de dados, times e Campos Storage."
+2026-12-24T07:25:37Z,prompt2box,0.1.0,,Apache-2.0,26787,"Train, score and project Prompt2Box sentence embeddings"
+2026-12-24T07:26:54Z,instaloader-suprsonic,0.1.0,Suprsonic <support@suprsonic.ai>,MIT,24020,"Drop-in Instagram Reels and video downloader for cloud servers where instaloader hits 401 Unauthorized or LoginRequiredException. No cookies, no burner accounts, no proxies."
+2026-12-24T07:27:45Z,ember-llm,0.1.0rc1,,Apache-2.0,4206649,"A small, readable LLM inference engine for CPU and GPU, built from scratch"
+2026-12-24T07:28:36Z,crossfire-rocm,1.0.0,Fay <vampfay@users.noreply.github.com>,MIT,342073,"Zero-GPU CUDA-to-ROCm Wave64 static auditor, multi-provider LLM repair agent, and isolated ROCm sandbox"
+2026-12-24T07:30:47Z,vivut,1.0.0,The ViVút contributors,Apache-2.0,11482881,"Vietnamese text to speech with four voices. Runs offline on the CPU, needs no API key, and speaks while a language model is still writing."
+2026-12-24T07:32:32Z,knork,2026.12.0,Mahmoud Hashemi,MIT,266873,"knork lets you fork, vendor, and agentically maintain a derived dependency."
+2026-12-24T07:33:07Z,pragmo-evcgw,0.1.1,Pragmo Solutions Private Limited,Apache-2.0,41452,Receive live EV charger events from the Pragmo EV Charging Gateway
+2026-12-24T07:33:39Z,TotpCodeGenerate,0.1.0,linyuan,,9118,生成totp一次性验证码。
+2026-12-24T07:35:39Z,godot-qa-mcp,0.1.0,,MIT,88280,Local-first AI QA & playtest toolkit for Godot 4.7+ (MCP server)
+2026-12-24T07:42:46Z,tollywood,0.0.1,Falcon Informatics,GPL-3.0-only,1152730,"Preserving the legacy of Telugu cinema through structured, accessible data."
+2026-12-24T07:42:55Z,baseguard402-mcp,1.6.1,BaseGuard402,MIT,26384,"Zero-dependency MCP Server (stdio + Remote Streamable HTTP) & x402 v2 client for BaseGuard402 — 15 Base Mainnet USDC pay-per-call AI agent APIs (PDF-to-Markdown, Domain/TLS/RDAP Intel, EU-VAT/KYB, x4…"
+2026-12-24T07:44:16Z,trilltts,0.1.0,,Apache-2.0,154914,"Vietnamese text to speech on a CPU: three regional accents, English words mixed in, no GPU"
+2026-12-24T07:44:17Z,tgpaycrypto,0.1.0,TgPay Crypto <team@tgpaycrypto.com>,MIT,27934,"Python client for the TgPay Crypto Merchant API: crypto invoices, payouts, checks, subscriptions and signed webhooks in Telegram"
+2026-12-24T07:44:29Z,a2a-common-form,0.1.0,,MIT,21312,"An independent tool, not part of the A2A project or its SDKs: is an A2A 1.0 Agent Card written so that every reading of section 8.4.1 signs the same bytes?"
+2026-12-24T07:45:32Z,fit-sec-audit-poc-7f3a9b,1.0.0,,,649,
+2026-12-24T07:48:16Z,wexample-behavior,1.0.1,weeger <contact@wexample.com>,MIT,4497,
+2026-12-24T07:48:23Z,stealth-tts,0.1.0,,GPL-3.0-only,859256,Tiny CPU streaming text-to-speech
+2026-12-24T07:52:44Z,shuhari,0.0.2,fecet,,1521,
+2026-12-24T07:53:04Z,evifig,0.6.0,Sung-Woo Kang,Apache-2.0,217117,Agent-friendly compiler for publication-quality biomedical figures
+2026-12-24T07:54:03Z,ai-frontdesk,0.1.0,rbritta,MIT,618853,"An agent for the front desk of an appointment-based business: a hand-written tool loop, guardrails in code, a mode per subject (autonomous, draft, person), the agenda over MCP, and cost per conversat…"
+2026-12-24T07:54:29Z,n80,0.1.0,,Apache-2.0,96633,"Search notes and code comments by meaning, from any number of coding agents, through one shared local model"
+2026-12-24T07:54:41Z,mlip-kk,0.4.0,,"BSD 3-Clause License Copyright (c) 2026, Peter Spackman All rights reserved. Redistribution and use…",52779538,"Unified Kokkos inference for PET, MACE, and MACE-POLAR interatomic potentials on CPU and GPU"
+2026-12-24T07:59:19Z,code-ithax,0.1.0,Akshay Jain,MIT,4602670,"Local-first tool for understanding codebases: code graph, tests-to-code map, notes, history, error tracing and an MCP server for agents."
+2026-12-24T08:01:21Z,skipcap,0.1.0,SkipCap <support@skipcap.io>,MIT,78050,Python client for the SkipCap CAPTCHA solving API
+2026-12-24T08:03:33Z,byteplussdk-audiodrama,3.0.72,byteplus-sdk,Apache License 2.0,397779,BytePlus audiodrama SDK for Python — part of the unified BytePlus Python SDK v2 (byteplus-python-sdk-v2).
+2026-12-24T08:05:31Z,securespace-edge,0.1.0,SecureSpace,LicenseRef-SecureSpace-Proprietary,501261,"SecureSpace Edge for Python: see which AI agents, crawlers and bots use your site or API, and decide what each may do. Fails open."
+2026-12-24T08:10:58Z,papertracked,0.2.0,Mert Senkardesler,MIT AND 0BSD AND Apache-2.0,1719805,"Annotate LaTeX PDFs, review tracked changes and keep a record of each revision in the paper folder."
+2026-12-24T08:11:14Z,bellwise,0.1.0,Leonardo Pizzoquero,MIT,2214549,"School timetables in about a minute, from FET and XHSTT files. A fast search in Rust with a Python package, a command and an MCP server."
+2026-12-24T08:12:41Z,poterie,0.6.0,bonzeye,GPL-3.0-or-later,529466,Development workflow automation CLI
+2026-12-24T08:13:09Z,farinam.lab,0.1.0rc1,Farinam Foghi,MIT,276879,"Notebook toolkit for meaningful chart annotations, EDA and presentation-ready tables."
+2026-12-24T08:15:18Z,ai-year-in-review,0.1.1,,MIT,101878,100% 本地只读跨平台 AI 年度来信与高清 AI 票根生成器（Windows / macOS，支持双机合并）
+2026-12-24T08:15:37Z,quachem,0.9.1,,Apache-2.0 AND LicenseRef-IUPAC-InChI-Trust-1.0,18635847,"An open quantum-chemistry workbench for GPUs, built on PySCF and GPU4PySCF."
+2026-12-24T08:16:57Z,okki-go,1.4.0,Okki AI,MIT,291660,"Install the OKKI Go prospecting skill for Codex, Claude Code, Cursor and other AI agents."
+2026-12-24T08:17:07Z,exploiting-structure,0.1.0,Jakub Marecek,Apache-2.0 AND MIT AND BSD-3-Clause AND LGPL-2.1-or-later AND Zlib,82967131,A concurrent mixed-integer programming solver that finds structure in the model and exploits it
+2026-12-24T08:17:31Z,gnm-tracker,0.2.1,Nyamkhuu Demberelsuren,MIT AND Apache-2.0,13000468,Headless NVIDIA TensorRT 11.5 Python SDK & desktop studio for Google GNM v4.0 (gmr_head & glr_head_large)
