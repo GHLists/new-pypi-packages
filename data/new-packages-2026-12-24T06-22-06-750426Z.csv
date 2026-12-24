@@ -1,0 +1,29 @@
+created_at,package,version,author,license,size,summary
+2026-12-24T05:21:35Z,osa-piper,0.1.0,,Apache-2.0,21063,Piper (fast lightweight local TTS) engine extension for OpenSpeechAPI
+2026-12-24T05:21:56Z,osa-f5-tts,0.1.0,,Apache-2.0,29148,"F5-TTS (zero-shot voice cloning, flow matching) engine extension for OpenSpeechAPI"
+2026-12-24T05:22:17Z,osa-cosyvoice,0.1.0,,Apache-2.0,36634,"CosyVoice (FunAudioLLM TTS: preset speakers, voice cloning, style instructions) engine extension for OpenSpeechAPI"
+2026-12-24T05:32:52Z,swarmauri_tts_hyperbolic,0.1.0,Jacob Stewart,Apache-2.0,19780,Identify retired speech integrations for migration with HyperbolicTTS.
+2026-12-24T05:34:46Z,swarmauri_schemaconverter_groq,0.1.0,Jacob Stewart,Apache-2.0,19271,Convert Swarmauri tool definitions with GroqSchemaConverter.
+2026-12-24T05:40:19Z,tabcompass,1.0.0,"Qi Zhou, Yunhao Su, Yuebei Shi, Zijian Guo, Peter Bühlmann",MIT,1774547,A local workbench for comparing tabular foundation models and baselines
+2026-12-24T05:40:52Z,heardcheck,0.1.1,Ayan Salmani,MIT,3503391,Find the replies your voice agent saved but the caller never heard.
+2026-12-24T05:43:16Z,temperance,0.0.1,Baptiste Delattre,Apache-2.0,14841,"Budgeted, verifier-aware search strategies for LLM and agentic workflows at inference time"
+2026-12-24T05:46:52Z,ares-tools,0.1.0,,MIT,13961,ARES 的 Python 输入输出与配置工具
+2026-12-24T05:49:11Z,django-granian-asgi,0.1.0,Oliver Andrich <oliver@andrich.me>,MIT,67323,"Granian for Django over ASGI: runserver for development, runprodserver for production."
+2026-12-24T05:50:01Z,ddl-fold,0.1.1,ddl-fold contributors,MIT,58410,"Fold scattered MySQL DDL scripts and migrations into one clean, deployable schema."
+2026-12-24T05:51:20Z,mount-hua,0.1.0,,MIT,3322870,"Fast STIX conversion, written in Rust: STIX 2.0 to 2.1"
+2026-12-24T05:52:32Z,hongfan,0.0.1,,,526,洪范（hongfan）—— 道统算子占位包：元法则。
+2026-12-24T05:52:55Z,jiuding,0.0.1,,,539,九鼎（jiuding）—— 道统算子占位包：确权主权。
+2026-12-24T05:54:56Z,mitracode,0.1.0,,,35151,Interactive coding assistant with human-reviewed changes and isolated test runs
+2026-12-24T05:55:09Z,llm-guardrails-gateway,0.1.0,Shravan,MIT,37397,"A security gateway between your users and any LLM: blocks prompt injection, hides personal data and secrets, catches leaks."
+2026-12-24T05:56:53Z,research-ledger,0.6.0,,MIT,747747,"Plan computer science experiments, track runs and trace research claims to evidence with MCP and Agent Skills."
+2026-12-24T05:58:08Z,quick-codex-agent-api-call-cli,0.1.1,,Apache-2.0,432528,"Run one prompt through the OpenAI Agents API with the local machine as the execution environment, using the local Codex CLI as a throwaway self-hosted executor."
+2026-12-24T05:58:48Z,fidiba,0.1.0.dev0,,Apache-2.0,544487,Fidiba SDK: an OpenTelemetry distribution that records real requests and replays them for behaviour diffs
+2026-12-24T05:59:28Z,mopsik,1.0.0,may lee,MIT,10179,Python client for the Mopsik II (mopsik-ii.ai.studio) AI chat / image / video API
+2026-12-24T06:00:52Z,shipsafe-mcp,1.0.0,ShipSafe OSS,Apache-2.0,158625,"Zero-dependency ShipSafe OSS MCP server for license, SBOM, and AI-agent checks."
+2026-12-24T06:01:07Z,economyapi,0.1.0,,MIT,99191,Python client of Economy API: official economic and market data with every revision.
+2026-12-24T06:01:37Z,hikari-wave-codec,0.1.0a1,WilDev Studios,MIT,3158627,Converts audio into Opus for hikari-wave
+2026-12-24T06:04:43Z,hypespy,0.1.0,Paramesh Chandra,MIT,160670,An open-source Python framework for reproducible hyperspectral image analysis.
+2026-12-24T06:06:57Z,segreport,0.2.2,Archon033,MIT,1578305,"Turn segmentation predictions into a self-contained evaluation report with metrics, confidence intervals, and worst-case error analysis."
+2026-12-24T06:09:46Z,image-to-video-ai-net,0.1.0,Image to Video AI <contact@image-to-video-ai.net>,MIT,4845,Lightweight prompt helper and reference package for Image to Video AI.
+2026-12-24T06:10:45Z,openpersist,0.1.0,,Apache-2.0,301127,"Live sessions for open models: video, audio and text go in, text and calls to your functions come out"
+2026-12-24T06:12:50Z,benefitpredict,0.1.0,Timothy Crosley,MIT,72446,"Query public US Marketplace plans, provider prices and Medicaid references offline"
