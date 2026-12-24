@@ -1,0 +1,59 @@
+created_at,package,version,author,license,size,summary
+2026-12-24T16:21:38Z,cdr-billing,0.1.0,Al Tikhonou,MIT,136552,High-throughput CDR rating/billing pipeline for Medio & Sonus VoIP switches
+2026-12-24T16:21:40Z,perf-doctor,1.1.2,Al Tikhonou <alasdair.thichonov@outlook.com>,MIT,1309038,AI-assisted performance diagnostics for distributed systems load tests.
+2026-12-24T16:21:52Z,pagestrata,0.1.0,Silvio Mauro,MIT,90328,"Map a text, source code or PDF file once and let AI agents read only the regions they need."
+2026-12-24T16:22:11Z,ergoforge,1.0.1,Edward Chalk <edward.chalk@sapientronic.ai>,LicenseRef-MIT-with-attribution,379503,"A small library and local page: every answer as a piece of knowledge holds it, with its grounds."
+2026-12-24T16:23:06Z,phoenixkey-sdk,0.2.0,,MIT,74138,Verify-only Python client for PhoenixKey identity: user-key intent/auth-proof verification and app_token (JWKS) verification.
+2026-12-24T16:24:05Z,dash-downloader,0.1.0,Ravi Sharma,"MIT License Copyright (c) 2026 Ravi Sharma Permission is hereby granted, free of charge, to any per…",84886,Secure streaming downloads for Dash and Python web applications
+2026-12-24T16:24:31Z,lerobot-robot-armature,0.1.0,Armature AI Labs,Apache-2.0,15472,LeRobot plugin for Armature open servos: SO-101 follower and leader over the Armature Bus Protocol
+2026-12-24T16:27:35Z,caudals,0.1.0,Caudals <hello@caudals.com>,Apache-2.0,248672,"Caudals SDK: trace, evaluate and monitor AI agents, with the caudals CLI."
+2026-12-24T16:28:16Z,jmrplens-arcane-mcp,3.0.0,José M. Requena Plens <mail@jmrp.eu>,MIT,32507354,MCP server for Arcane (Docker management): every Arcane capability as Model Context Protocol tools
+2026-12-24T16:30:51Z,paperless-esig-ru,0.2.0,"Exerra, Vault404 contributors",GPL-3.0-or-later,109663,Detached CMS/CAdES signatures in ZIP bundles for Paperless-ngx
+2026-12-24T16:31:27Z,pynumbers,0.1.1,Vladimir Hozjan,MIT,1880547,"Read, edit and create Apple Numbers documents in Python, on any platform"
+2026-12-24T16:33:32Z,skill-security-review,0.1.0,,,57957,Read-only static risk scanner for locally supplied Agent Skills
+2026-12-24T16:33:40Z,optio-connector,0.1.0,Kristof Csillag <kristof.csillag@deai-labs.com>,Apache-2.0,320271,"Agents on a machine that dials out to the server: the machine's side, the engine's side, and the wire between them."
+2026-12-24T16:35:00Z,solidthon,0.1.0,,,64526,"Solidthon Security Sandbox, Virtual Filesystem & Architecture Validator"
+2026-12-24T16:35:04Z,solidtm,0.1.0,,,89363,SolidTM Extended Finite State Machine & Transaction Manager
+2026-12-24T16:35:06Z,ursirag,0.2.0,,,43028,"UrsinaSQL State & Persistence Engine: 4-Phase WAL, BLAS & Inverted BM25 Postings"
+2026-12-24T16:35:09Z,ursinas-core,0.1.1,Filo Limantara,,73518,"UrsinaSQL Micro-Kernel: Control Plane, Relational Catalog, VFS & DI Registry"
+2026-12-24T16:35:40Z,whoosh-ng-studio,0.1.0,David Orel <d.orel@free.fr>,MIT,2161533,"Search Studio: a NiceGUI workbench to explore, query and administer whoosh-ng indexes."
+2026-12-24T16:37:52Z,skyc-check,0.1.0,Omee Ganatra,MIT,17486,"An independent second look at a .skyc drone show file: timing, spacing, speed and height as flown"
+2026-12-24T16:38:10Z,minnicode,0.0.1,Minni AI Corp.,MIT,4539,"MinniCode by Minni AI: a low-cost, open-model coding agent for your terminal. This package only points to the installer."
+2026-12-24T16:38:11Z,vision-trust,1.0.0,Ak,MIT,404173,Plug-and-play computer vision trust and robustness layer.
+2026-12-24T16:39:57Z,sancocho,0.1.0,Andrés Felipe García Pedreros,MIT,193063,"Colombian financial open data in one pot: company financial statements, rates and filings, typed and ready for analysis."
+2026-12-24T16:40:01Z,mbitools-storage,0.1.0,Youcef BEN MOHAMMED,MIT,122747,Read-only analysis of scientific and HPC storage
+2026-12-24T16:40:57Z,versimo,0.6.0,Lucasia Ltd,MIT,55844,"Release model with no staging. Resolve last, current and next versions of a module for each user."
+2026-12-24T16:41:02Z,triton-nl,0.1.1,,MIT,39347,"Neighbour lists for atomistic simulations on GPUs, in Triton"
+2026-12-24T16:41:25Z,easy-leasy-rust,1.1.0rc1,Rémy Sanchez <remy.sanchez@hyperthese.net>,WTFPL,1462072,Optional Rust engine for easy-leasy
+2026-12-24T16:42:38Z,jiwon-jjak,0.5.0,kims6305-bjk,MIT,1760787,내 경험만으로 자소서를 쓰고 검사하는 설치형 MCP
+2026-12-24T16:44:40Z,django-dials,0.1.0,django-dials contributors,MIT,135602,"Typed, cached, audited runtime settings for Django — grouped admin, per-environment values and encryption at rest."
+2026-12-24T16:44:46Z,i2rt,1.4.11,,,98610629,"A Python client library for interacting with I2RT products — designed for learning-based robotics, teleoperation, and real-world deployment."
+2026-12-24T16:44:55Z,pydot-rust,0.2.0,,MIT,8280495,A Rust-backed implementation of the PyDOT API
+2026-12-24T16:45:03Z,vectorizerkit,0.1.0,toufikexp,BSD-3-Clause,6275920,"Fast C++ drop-in replacements for scikit-learn's CountVectorizer, TfidfVectorizer and HashingVectorizer, with identical output"
+2026-12-24T16:50:20Z,ctxir,1.15.1,,Apache-2.0,1792973,Prefix-cache-safe Context IR and AI pipeline primitives (Rust core with Python bindings)
+2026-12-24T16:52:31Z,skill-oo,0.1.0,YEUNGCHIE,MIT,318294,A modular Cadence SKILL++ utility library.
+2026-12-24T16:54:30Z,open-uplift,0.0.1,,,2337,Open-source uplift modeling and budget-constrained allocation library.
+2026-12-24T16:55:00Z,oonak-hdm-tax,1.0.0,Oonak / Future Systems LLC <hello@oonak.ai>,MIT,46479,"Typed sync & async Python SDK for HDM.TAX — Armenian SRC (ՊԵԿ) electronic fiscal receipts (e-HDM), refunds, status checks, and testing fakes."
+2026-12-24T16:55:10Z,oonak-armenian-payments,1.0.0,Oonak / Future Systems LLC <hello@oonak.ai>,MIT,99297,"Typed sync & async Python SDK for all 9 Armenian payment gateways — ACBA Bank (WAY4), Ameriabank (vPOS 3.1), Inecobank (PG v1.3), ArCa / BPC IPay (AraratBank, Converse Bank, ArmEconomBank), Idram & R…"
+2026-12-24T16:55:24Z,proofofrun,0.1.0,Prawal Pokharel,MIT,491049,"Run receipts for experiments, and a checker that traces the numbers in a write-up back to a receipt."
+2026-12-24T16:55:34Z,ukku-runtime,0.1.0,,MIT,58254,Signed ukku runtime validator client for Python
+2026-12-24T16:55:50Z,cachebal,0.1.0,Bogdan,MIT,21565,Lightweight async Redis caching library with orjson serialization and optional FastAPI HTTP cache headers.
+2026-12-24T16:56:49Z,secondwitness,0.1.0,Karim Hassan,MIT,56412,Check scientific Python functions against tests written without seeing the code
+2026-12-24T16:57:36Z,tefily,0.1.0,Tech Resourcing SRL <support@tefily.com>,MIT,38098,"Python client for a Tefily database: end-user auth, collections, queries, and files."
+2026-12-24T16:57:53Z,devops-gitpilot,0.1.0,Padmanaban Venkatasubramanian,MIT,36622,CLI toolkit for automating GitHub organization management at scale.
+2026-12-24T16:59:24Z,modelsentry-scanner,1.0.0,Pratik Jeware,Apache-2.0,775213,Supply-chain security scanner for AI model artifacts and MCP servers.
+2026-12-24T16:59:41Z,carelabel-reader,0.1.0a1,Ricardo,MIT AND Apache-2.0,100898696,"Read laundry care symbols and fabric composition from a garment label photo, offline"
+2026-12-24T17:00:36Z,trueform3d,0.0.1,TrueForm3D,Proprietary. All rights reserved.,2182,Placeholder for the Python interface that ships with the TrueForm3D inspection software. Contains no product code.
+2026-12-24T17:03:13Z,aa-fleetcom-space,0.1.0a1,Boris Talovikov,MIT,1463172,"Live fleet management, doctrine audit, and analytics for Alliance Auth."
+2026-12-24T17:03:43Z,hyzmat-pos,1.0.0,Hyzmat,MIT,41260,"Official Python SDK for Hyzmat POS: products, stock, sales and online orders of shops, with webhooks."
+2026-12-24T17:03:46Z,hyzmat-track,1.0.0,Hyzmat,MIT,25697,"Official Python SDK for Hyzmat Track: server events, releases, statistics and status monitors."
+2026-12-24T17:04:10Z,xray-subctl,0.1.0,jopesvpn,MIT,53612,"Разбор подписок Xray (VLESS, Trojan, Shadowsocks, Hysteria2), проверка конфигурации Xray 26, заголовки подписок, маскирование секретов и замер задержки для CI и диагностики."
+2026-12-24T17:07:14Z,cryptointel,2.0.0,Arshad Khatib,MIT,775316,"MCP server for crypto market data, analysis, alerts and realistic paper trading"
+2026-12-24T17:09:11Z,verifcrypto,0.1.0,,Apache-2.0,32490,Shared cryptographic verification and protocols for VerifLabs
+2026-12-24T17:12:53Z,scrapeguard,0.2.0,Nagaraj Totappa Devanagavi,MIT,17133,Send scraper results to ScrapeGuard AI: one data-quality checkpoint for every scraper.
+2026-12-24T17:15:26Z,kyp-verify,0.0.1,NovaCorpAI SpA,Apache-2.0,16673,KYP (Know Your Payment): verify signed pre-payment verdicts for AI agent payments.
+2026-12-24T17:18:28Z,learning-contract,0.1.0a1,,MIT,35488,"Portable semantics for engineering decisions, evidence, and knowledge"
+2026-12-24T17:19:04Z,hl-tax-csv,0.1.0,hl-tax-kit,MIT,18461,Read-only Hyperliquid JSON to CoinTracking CSV converter.
+2026-12-24T17:20:07Z,unsilent,0.2.1,,MIT,102428,"Reports what pandas, SciPy, statsmodels and scikit-learn did to your data without telling you."
+2026-12-24T17:20:20Z,pentool-core,0.7.0,Pentool Team <support@pentool.pro>,AGPL-3.0,505726,"Shared core of Pentool: config, storage, API, services, modules and proxy"
+2026-12-24T17:22:23Z,tvjp,0.7.0,zeroshiki-muse,GPL-3.0-or-later AND CC0-1.0,5280138,TV viewer for Japanese programs (1seg + web channels) — Python API
