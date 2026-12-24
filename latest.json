@@ -1,34 +1,27 @@
 {
   "list": {
-    "count": 50,
-    "from": "2026-12-24T17:22:35.688383Z",
-    "path": "data/new-packages-2026-12-24T18-18-49-363768Z.csv",
-    "to": "2026-12-24T18:18:49.363768Z"
+    "count": 47,
+    "from": "2026-12-24T18:18:49.363768Z",
+    "path": "data/new-packages-2026-12-24T19-22-06-073075Z.csv",
+    "to": "2026-12-24T19:22:06.073075Z"
   },
   "pending": [
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-24T16:50:47Z",
       "package": "Odl-taffy",
       "since": "2026-12-24T16:20:47.98713Z",
       "version": null
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-24T17:50:34Z",
       "package": "tensorshield.ext.models",
       "since": "2026-12-24T17:22:35.688383Z",
       "version": "1.0.0a1"
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-24T15:15:31Z",
-      "package": "tg-pyhost-sync-2",
-      "since": "2026-12-24T14:20:32.634191Z",
-      "version": "0.1.0"
     }
   ],
-  "serial": 45671310,
+  "serial": 45673740,
   "source_truncated": false,
-  "window": "2026-12-24T18:18:49.363768Z"
+  "window": "2026-12-24T19:22:06.073075Z"
 }

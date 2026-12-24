@@ -1,0 +1,48 @@
+created_at,package,version,author,license,size,summary
+2026-12-24T18:21:42Z,livekit-plugins-accelvoice,0.1.0,Accelvoice <support@accelvoice.io>,Apache-2.0,30262,Accelvoice for LiveKit Agents: speech-to-text that also ends the turn and answers your questions while the caller is still speaking
+2026-12-24T18:24:00Z,newtype,1.0.0,,MIT,21202549,"Exact numbers of any size: integers, decimals, fractions, roots, pi and functions, and numbers too long to store"
+2026-12-24T18:25:09Z,whereisanything,0.1.0,Where Is Anything <hello@whereisanything.com>,MIT,9287,"Ask where anything is in plain words and get the place as GeoJSON: places, addresses, trails, lists."
+2026-12-24T18:25:14Z,plausibly,0.1.0,Muhammad Allam Rafi,MIT,84318,"Published limits for heights, blood tests, weather and money, with a check that tells impossible from rare."
+2026-12-24T18:25:20Z,eddieland-canopy-sql,0.19.0,Edward Jones <e@eddie.land>,MIT,42075,"SQL built from literal pieces and bound values, and typed rows, on SQLite or Postgres."
+2026-12-24T18:28:02Z,whykilled,0.1.0,The whykilled contributors,MIT,449934,Explains why a job died with `Killed` or exit code 137.
+2026-12-24T18:28:55Z,copilot-credits,0.1.1,Forthmark,MIT,15639,Estimate the Copilot Credits a Microsoft Copilot Studio agent uses per question and per month.
+2026-12-24T18:28:57Z,pspe-gym,0.2.0,Guruprasad Parasnis,MIT,589489,"Budget-constrained control environments on real Austin flood, fire and heat data, with a fixed held-out evaluation protocol"
+2026-12-24T18:30:37Z,novirhyza-batten-lintel,0.1.0a5,,MIT OR Apache-2.0,54921,
+2026-12-24T18:31:29Z,lazy-hippo,2.1.1,Jesse Almanrode <jesse@almanrode.com>,MIT,22691,Utility for manipulating video files without re-encoding
+2026-12-24T18:31:47Z,oxiport-jmespath,0.1.0,,MIT,2207209,Rust-powered drop-in replacement for jmespath
+2026-12-24T18:32:44Z,novirhyza-batten-tether,0.1.0a5,Synaptiq,MIT OR Apache-2.0,75726,"Batten binding for Tether agent sessions: model aliases, operation tools, workflow states"
+2026-12-24T18:32:55Z,novirhyza-batten-approval-desk,0.1.0a5,Synaptiq,MIT OR Apache-2.0,44773,Batten example: a local approval desk on PostgreSQL 18
+2026-12-24T18:37:44Z,tapekeep,1.0.2,,Apache-2.0,42617340,Records your AI coding sessions into an archive you host
+2026-12-24T18:38:40Z,bulk-video-downloader,0.1.5,Suprsonic <support@suprsonic.ai>,MIT,33288,"Download many videos from a list of links: YouTube, Shorts, TikTok, Instagram Reels, Facebook, X. A command and a Python function that go on where they stopped, also on servers YouTube blocks."
+2026-12-24T18:38:41Z,gramify,1.5.64,Shapex,MIT,59978,"Fast, dependency-light Telegram Bot API framework with optional transport fallback"
+2026-12-24T18:39:13Z,citeprocx,0.3.0,,MIT OR Apache-2.0,8242449,Processor for the Citation Style Language (CSL)
+2026-12-24T18:39:27Z,citeprocx-locales,0.3.0,,CC-BY-SA-3.0 AND (MIT OR Apache-2.0),306882,The locales of the Citation Style Language (CSL) for citeprocx
+2026-12-24T18:40:05Z,video-download-api,0.1.1,Suprsonic <support@suprsonic.ai>,MIT,22842,"A video download API to run yourself: send a link, get the MP4 or MP3. YouTube, Shorts, TikTok, Instagram Reels, Facebook and X, free through yt-dlp, and also on cloud servers YouTube blocks."
+2026-12-24T18:40:08Z,spectramr-io,0.1.0,Adnane Gdihi,Apache-2.0,39319543,"MRI data I/O and loading for spectramr: NIfTI, DICOM, HDF5, ISMRMRD, TWIX and BART readers and writers, loader stages, samplers and kernels, in Rust"
+2026-12-24T18:40:37Z,gridlet,0.1.0,,,21302,Gridlet's command line: persistent GPUs near spot prices
+2026-12-24T18:40:54Z,pynota,1.0.0,,MIT,70613,Symple JSON-like text format.
+2026-12-24T18:41:58Z,neuronpager,0.6.0,Sushovan Mandal,Apache-2.0,60518,Sub-expert 32 KB SSD paging (.npg) and standalone C99/AVX-512 runtime for memory-constrained Mixture-of-Experts LLM inference
+2026-12-24T18:43:37Z,oauthx.types,1.0.0a1,Cochise Ruhulessin <cochiseruhulessin@gmail.com>,,18791,
+2026-12-24T18:45:26Z,mail-provider-detect,0.1.0,BuildTM LLC,MIT,29095,"Find out which mail provider a domain uses (Google Workspace, Microsoft 365, Zoho, Proton, gateways, self-hosted) from its MX and SPF records."
+2026-12-24T18:45:28Z,spf-saas-detect,0.1.0,BuildTM LLC,MIT,30070,"Name the SaaS tools a domain uses (HubSpot, Stripe, Zendesk, Salesforce, Slack and 80+ more) from its public DNS TXT and SPF records, with an open signature catalog."
+2026-12-24T18:45:36Z,beforeitruns,0.1.0,,,13012,"Local MCP checks for OCR limits, Form 470 bid changes, video specs and strict tool schemas"
+2026-12-24T18:45:55Z,circuitpython-audiodetect,1.0.0,Cooper Dalrymple <me@dcdalrymple.com>,MIT,2338170,"CircuitPython helper library to detect frequency, level changes, and notes in audio."
+2026-12-24T18:46:36Z,odoo-addon-delivery-logista,18.0.1.0.0.1,"Acysos S.L., Odoo Community Association (OCA)",AGPL-3,67971,"Delivery Carrier implementation for Logista Parcel REST API v5: expeditions, plaza routing, 34-digit Code 128 PDF/ZPL labels and returns"
+2026-12-24T18:49:02Z,langchain-nodecode,0.1.0,Foresight Labs <hi@nodecode.ai>,MIT,14769,"LangChain chat model for Nodecode Cyber v1, with reasoning, tool calls and structured output."
+2026-12-24T18:49:42Z,remmap-cra-clock,0.1.0,RemMap <contact@remmap.com>,MIT,48874,"Offline-first EU Cyber Resilience Act (Regulation (EU) 2024/2847) Article 14 reporting helper: reportability triage, 24h/72h/final-report deadline clock, paste-ready notification drafts, GitHub Actio…"
+2026-12-24T18:53:45Z,commerce-toolkit,1.0.0,San Francisco Costa Damascena,MIT,86497,"Open-source Python tools for modern commerce and business applications worldwide (stdlib only, 51 languages)."
+2026-12-24T18:54:10Z,rowfast,0.1.0,toufikexp,BSD-3-Clause,6113758,Compile fitted scikit-learn pipelines into native single-row predictors with identical results
+2026-12-24T18:54:22Z,lufs-check,1.0.0,blureshot,MIT,19643,"Check integrated loudness (LUFS) and true peak of audio files against YouTube, Spotify, Apple Podcasts and EBU R128 targets with ffmpeg."
+2026-12-24T18:54:24Z,old-photo-exif-dater,1.0.0,blureshot,MIT,28323,"Set EXIF DateTimeOriginal on scanned old photos from dates in folder and file names, so Google Photos and Apple Photos sort them by when they were taken."
+2026-12-24T18:58:42Z,guardlint,0.1.0,,Apache-2.0,88399068,"A fast, pluggable guardrail linter for Python, written in Rust"
+2026-12-24T19:01:11Z,fogsdk-v2,0.1.0a1,,MIT,164100,Preview Python client for the FOG Project API v2.
+2026-12-24T19:01:12Z,fogsdk,0.2.0,,MIT,3880133,"Python client for the FOG Project API v1, with a credential store."
+2026-12-24T19:06:17Z,oxiport-tomlkit,0.1.0,,MIT,3347904,Rust-powered drop-in replacement for tomlkit
+2026-12-24T19:06:38Z,remmap-telemetry-lint,0.1.0,RemMap <contact@remmap.com>,MIT,59392,"SIEM telemetry readiness linter and pre-SIEM log-injection/secret scrubber for AI agents and MCP servers (Elastic ECS, OCSF 1.9, OpenTelemetry GenAI)."
+2026-12-24T19:07:36Z,vazi-python,3.0.0,Ibrahim,Apache-2.0,67519,Vazi DB Python client SDK over VZP/1 (Phase 8)
+2026-12-24T19:12:08Z,sptc,0.1.4,Victor Kipkemboi,MIT,38901,Parse a project directory into a customizable structure report and chatbot-friendly file bundle.
+2026-12-24T19:13:08Z,idclearly,0.1.0,IDclearly,MIT,37672,Server-side Python client for the IDclearly API — HMAC signing and JWT token refresh handled for you.
+2026-12-24T19:19:22Z,sazba,0.1.0,,MIT,13974346,"Photoshop-compatible text layout and rendering, with layered PSD export"
+2026-12-24T19:19:23Z,iqson,0.1.0,IQ Son <support@iqson.ai>,MIT,24858,"Python client for the IQ Son API: chat with IQ Son models (with streaming and tools), list models, check your wallet and make images."
+2026-12-24T19:20:51Z,vikunja-agent-mcp,0.1.0,,Apache-2.0 AND BSD-3-Clause AND MIT,35932241,MCP server that gives agents an issue workflow on Vikunja
+2026-12-24T19:21:54Z,pyrmathczt,0.1.0,,MIT OR Apache-2.0,1067953,Chirp z-transform and zoom FFT over the ricemath-czt C library.
