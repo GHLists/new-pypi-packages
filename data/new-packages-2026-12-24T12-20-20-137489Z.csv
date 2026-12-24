@@ -1,0 +1,49 @@
+created_at,package,version,author,license,size,summary
+2026-12-24T11:21:07Z,oxiport-jsbeautifier,0.1.0,,MIT,2934016,Rust-powered drop-in replacement for jsbeautifier
+2026-12-24T11:21:56Z,x-thread-md,0.2.5,Semjin,MIT,108552,"Archive an X (Twitter) post, thread, note or article as Markdown or JSON — no account, no API key, no browser."
+2026-12-24T11:23:01Z,hydroweave,0.0.1,Farzad Asgari,MIT,3071,Open-channel hydraulics tools for Python (early development)
+2026-12-24T11:24:06Z,pulse-ui-pyqt,0.2.0,Eric Peng,GPL-3.0-or-later,1530715,Pulse UI - a self-drawn Fluent-style widget library for PyQt5
+2026-12-24T11:24:44Z,open-google-drive-uploader,1.0.0,Sandip Mandal <mr_sandip@zohomail.in>,MIT,20195,"A robust, self-healing Google Drive Uploader for Python with automatic token lifecycle, nested folders, alt=media streaming, and clean-URL serving helpers."
+2026-12-24T11:25:06Z,south-estonian-mcp,0.1.0,South Estonian NLP Contributors,MIT AND Apache-2.0,6758655,"Public South Estonian dictionary, corpus, grammar, and language tools over MCP."
+2026-12-24T11:25:11Z,south-estonian-nltk,0.1.0,,MIT,18235811,A local-first Python NLP toolkit for seven South Estonian varieties
+2026-12-24T11:26:01Z,atomic-gdn2-kernel,0.4.0,Akseleu Omirbay,MIT,135356,Gated DeltaNet-2 training and inference kernels for TPU (JAX/Pallas)
+2026-12-24T11:26:38Z,siliconmind,1.0.0,,Apache-2.0,6879094,"Compare VLSI placement algorithms with simulated annealing, GraphSAGE and OpenROAD timing analysis"
+2026-12-24T11:26:45Z,agent-lineage,0.1.2,Saminathan Sangameswaran,Apache-2.0,86241,"Reference verifier for signed agent delegation chains, with adversarial test vectors in the repository"
+2026-12-24T11:27:35Z,nx-wgolden-tags,0.0.1,svcdevops,,1298,Name reserved by svcdevops to prevent dependency confusion attacks. Contains no code.
+2026-12-24T11:27:36Z,nx-wiostests,0.0.1,svcdevops,,1270,Name reserved by svcdevops to prevent dependency confusion attacks. Contains no code.
+2026-12-24T11:27:37Z,nx-wiru,0.0.1,svcdevops,,1222,Name reserved by svcdevops to prevent dependency confusion attacks. Contains no code.
+2026-12-24T11:27:38Z,nx-wjfrog,0.0.1,svcdevops,,1244,Name reserved by svcdevops to prevent dependency confusion attacks. Contains no code.
+2026-12-24T11:28:16Z,armature-servo,0.1.0,Armature AI Labs,Apache-2.0 AND CERN-OHL-S-2.0,221719,"Python SDK for Armature open servos (OA-S30, OA-D10): Armature Bus Protocol, Feetech STS mode, virtual servos"
+2026-12-24T11:29:24Z,minimindslab-toml-key-diff,0.1.0,MiniMindsLab,MIT,8176,"Compare two TOML documents and report added, removed, and changed keys by dotted path, using only the standard library tomllib."
+2026-12-24T11:34:53Z,neutts-espeak-ng,1.52.0.1.post1,neuphonic <general@neuphonic.com>,GPL-3.0-or-later,57715838,"eSpeak NG 1.52.0.1 (commit 69bfd1ef) built as a shared library with its data, for neutts's phonemizer."
+2026-12-24T11:34:59Z,config-drift,0.1.0,config-drift contributors,MIT,23052,Find configuration drift before it breaks deployment.
+2026-12-24T11:35:01Z,dewesoft-e-mcp,1.0.0,"""Dewesoft d.o.o."" <support@dewesoft.com>",Apache-2.0,53120,MCP server for AI-assisted openDAQ/DewesoftE device management and documentation search
+2026-12-24T11:35:03Z,tkwind,0.1.0,Ahmed Sameh Gad <ahmad.sameh.gad@gmail.com>,MIT,36871,Tailwind-style utility classes for Tkinter widgets.
+2026-12-24T11:36:54Z,codeseed,1.1.0,Jayshil06,MIT,796342,CodeSeed: a small coding assistant for your terminal that runs on your own computer
+2026-12-24T11:38:10Z,adapt-decomp,2.0.0,Irene Mendez Guerra <irene.mendez17@imperial.ac.uk>,MIT,314841,Adaptive EMG decomposition in dynamic conditions based on online learning metrics with tunable hyperparameters
+2026-12-24T11:40:03Z,np4android,2.5.5,Travis E. Oliphant et al.,BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0,22290612,Fundamental package for array computing in Python
+2026-12-24T11:41:39Z,agentic-terminal-aabid,0.1.1,,,5449,"An mcp which adds terminal capabilities to an agent , by Aabid Ali"
+2026-12-24T11:45:08Z,gm-deploy,0.0.0a1,Globus Medical,LicenseRef-Proprietary,1895,Reserved name. Globus Medical internal package; not distributed on PyPI.
+2026-12-24T11:46:24Z,keyturn,0.0.1,Adedamola Adedapo,Apache-2.0,1851,Corroboration gated authority for AI agents in security operations centres
+2026-12-24T11:47:23Z,diffpaths,1.0.0,Ron Webb,MIT,14514,"Extracts the added, modified, and deleted file paths from a Git diff file."
+2026-12-24T11:47:41Z,explorix,0.1.0,Himesh Patil <patilhimesh001@gmail.com>,MIT,59896,"A simple, lightweight Python data visualization library for Pandas DataFrames."
+2026-12-24T11:52:24Z,payloadbench,0.1.0,Nabi Bukhsh,MIT,112878,Regression testing for the outputs your agent's tools return.
+2026-12-24T11:54:12Z,nanornajoint,1.0.0,Xinran Xu <xinranxu0930@gmail.com>,MIT,318254,Read-level joint QTL analysis for pooled Nanopore direct RNA sequencing data
+2026-12-24T11:55:11Z,nodpact,0.1.0,prag-ai,Apache-2.0,3132581,회사의 MCP 서버에 연결해 쓰는 업무 에이전트. 데이터를 바꾸거나 밖으로 내보내는 일은 직원이 승인해야 실행한다
+2026-12-24T11:56:23Z,em-fusion,0.1.0,,MIT,73728,EM-Fusion: SE(3)-equivariant GNN + MatBERT multimodal model for adsorption-energy prediction (MXene HER inference)
+2026-12-24T11:56:57Z,tg-cyber-token-get,0.1.0,,,1555,
+2026-12-24T11:56:59Z,py-osv-scanner,0.1.0,Adam Jackson <adam.jackson@createfuture.com>,MIT,99445,Pure-Python lockfile parser and OSV vulnerability client with differential parity against osv-scanner
+2026-12-24T11:57:09Z,paintmixer,0.0.5,davwi,"GNU AFFERO GENERAL PUBLIC LICENSE Version 3, 19 November 2007 Copyright (C) 2007 Free Software Foun…",519510,PaintMixerPackage
+2026-12-24T11:58:24Z,oakagent-bot,0.1.0,bc1cindy,MIT,1519297,A pull request reviewer that checks each finding before it comments
+2026-12-24T12:00:59Z,dehumanize,1.0.0,Sreejith Raj,MIT,36732,"A terminal media engine for rendering images, videos and live webcams using ASCII and Unicode characters."
+2026-12-24T12:01:15Z,finrel,1.2.0,Balasubrahmanya A G,Apache-2.0 AND CC-BY-4.0,903308,"FinRel: a verifiable benchmark of AI-agent reliability in payment operations, when a tool call's outcome is unknown"
+2026-12-24T12:04:04Z,shebeke-dimers,0.2.0,Aslan Satary Dizaji <aslansatary@gmail.com>,Apache-2.0,110273,"On-device proteome-scale AlphaFold dimer & interactome auditor with directional ipSAE/pDockQ2 calibration, pure-Python mmCIF+PAE auditing, hub steric XOR/AND & competitive-release analysis, paired .h…"
+2026-12-24T12:08:37Z,archlang-roof,0.15.0,,MIT,13306,"Python wrapper for archlang-roof (npm): timber roof frames, roof loads and the masonry below for ArchLang plans"
+2026-12-24T12:10:39Z,huboak,0.1.0,,,11857,"Order-preserving, Anchored, Knot-based (OAK) quantile normalizations and reproducible benchmarks"
+2026-12-24T12:14:47Z,cats-eye,0.1.0,Jihoon Ahn <hoonywise@proton.me>,MIT,840438,"A small job scheduler for one PC, with a forecast of the day."
+2026-12-24T12:15:31Z,oxiport-mistune,0.1.0,,BSD-3-Clause,3664522,Rust-powered drop-in replacement for mistune
+2026-12-24T12:15:42Z,hydrocore-ro,1.0.0,Sagir Mansur Sifawa <sagir.sifawamansur@gmail.com>,MIT,109083,"Industrial Brackish Water Reverse Osmosis Process Simulation, Telemetry & Multi-Variable Optimization Platform"
+2026-12-24T12:15:48Z,ficast,0.0.0,,,2013,Reserved name. This is a placeholder; see https://docs.ficast.app for the real FiCast install steps.
+2026-12-24T12:16:32Z,ugiapi,1.4.0,,MIT,34897,"Unofficial Valorant API client for ugiAPI: rank, RR history, match history, stored matches, agent stats, leaderboards and webhooks."
+2026-12-24T12:18:21Z,sse-splitcheck,0.1.1,idiotlabs,MIT,13924,Test async server-sent event parsers across UTF-8 and CRLF byte boundaries.
+2026-12-24T12:19:26Z,attojsonschema,0.0.2,Erick Fernando Mora Ramirez <erickfernandomoraramirez@gmail.com>,GPL-3.0,31141,Minimalistic Json Schema validation library for python.
