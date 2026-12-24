@@ -8,40 +8,51 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 20:18 UTC
+## Latest list — 2026-12-24 21:18 UTC
 
-New packages created between 2026-12-24 19:22 UTC and 2026-12-24 20:18 UTC.
+New packages created between 2026-12-24 20:18 UTC and 2026-12-24 21:18 UTC.
 
-[Full CSV](data/new-packages-2026-12-24T20-18-45-822912Z.csv)
+[Full CSV](data/new-packages-2026-12-24T21-18-51-708072Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-12-24 19:26:16 | [dwax](https://pypi.org/project/dwax/) | 0.1.0 | Nathaniel Starkman <nstarman@… | 410.5 kB | Compensated double-word (float-float, double-double) arithmetic for JAX, via qu… |
-| 2026-12-24 19:33:18 | [geopat3](https://pypi.org/project/geopat3/) | 3.0.0 | Paweł Netzel | 1.4 MB | GeoPAT 3 (Geospatial Pattern Analysis Toolbox): signatures of raster objects in… |
-| 2026-12-24 19:34:23 | [aegisbreach](https://pypi.org/project/aegisbreach/) | 0.2.0 | Yuvraj Bidarkote | 2.5 MB | Attack your own AI and see what gets through |
-| 2026-12-24 19:37:16 | [hao-verify](https://pypi.org/project/hao-verify/) | 1.0.0 | Hao Protocol <support@haoprot… | 11.7 kB | Zero-dependency offline Ed25519 cryptographic verifier for Hao Protocol HAO-ATT… |
-| 2026-12-24 19:37:42 | [blooq](https://pypi.org/project/blooq/) | 0.1.0 |  | 2.9 MB | Check files against line limits and estimated token budgets with Blood |
-| 2026-12-24 19:40:41 | [rust-re](https://pypi.org/project/rust-re/) | 0.1.0 |  | 1.2 MB | Rust regex engine development preview (test infrastructure only) |
-| 2026-12-24 19:42:52 | [pyrmathcombinatorics](https://pypi.org/project/pyrmathcombinatorics/) | 0.1.0 |  | 968.0 kB | Exact combinatorial functions over the ricemath C library. |
-| 2026-12-24 19:45:28 | [typed-pacifica](https://pypi.org/project/typed-pacifica/) | 0.1.0 | Marcel Claramunt <marcel@trib… | 300.1 kB | A fully typed, validated async client for the Pacifica API. |
-| 2026-12-24 19:49:25 | [tronergy](https://pypi.org/project/tronergy/) | 1.0.1 | Tronergy | 250.7 kB | TRON energy API client: rent energy before a USDT (TRC-20) transfer, or send US… |
-| 2026-12-24 19:49:31 | [langchain-tronergy](https://pypi.org/project/langchain-tronergy/) | 0.1.0 | Tronergy | 11.8 kB | LangChain tools that compare the energy cost of a USDT transfer on TRON: burnin… |
-| 2026-12-24 19:50:00 | [Yfunctools](https://pypi.org/project/Yfunctools/) | 1.0.0 | Yaroslav | 11.1 kB | this package add more functions and classes |
-| 2026-12-24 19:50:39 | [game-ship-guard-mcp](https://pypi.org/project/game-ship-guard-mcp/) | 0.1.3 | Buluku Dream Studio | 36.4 kB | Local MCP server that audits HTML5 game builds (broken links, size limits, junk… |
-| 2026-12-24 19:51:40 | [oxiport-markdown-it-py](https://pypi.org/project/oxiport-markdown-it-py/) | 0.1.0 |  | 3.7 MB | Rust-powered drop-in replacement for markdown-it-py |
-| 2026-12-24 19:52:59 | [typed-edgex](https://pypi.org/project/typed-edgex/) | 0.1.0 | Marcel Claramunt <marcel@trib… | 171.8 kB | A fully typed, validated async client for the edgeX API. |
-| 2026-12-24 19:56:26 | [pybase-io](https://pypi.org/project/pybase-io/) | 0.3.0 | 1sun12 | 515.5 kB | A backend you extend in Python: REST API, auth, realtime and hooks. |
-| 2026-12-24 19:56:37 | [cokuyo](https://pypi.org/project/cokuyo/) | 0.1.0 |  | 13.0 MB | Client of the Cokuyo SCADA platform: follow, read and write the variables of a… |
-| 2026-12-24 19:56:41 | [doordie](https://pypi.org/project/doordie/) | 0.1.0 |  | 3.3 MB | Do or die: an autonomous agent that works until an independent evaluator accept… |
-| 2026-12-24 19:57:43 | [lucid-machines](https://pypi.org/project/lucid-machines/) | 1.1.1 | Lucid Machines | 3.6 MB | LucidMachines — High-performance framework for Triune multi-exit Mixture-of-Exp… |
-| 2026-12-24 19:59:30 | [riverpulse](https://pypi.org/project/riverpulse/) | 0.1.1 | Sofia Lazar | 18.8 MB | GloFAS river discharge animations for any river network |
-| 2026-12-24 20:02:11 | [sqlio](https://pypi.org/project/sqlio/) | 0.0.1 |  | 2.9 MB | Embedded SQL database engine with concurrent write transactions, a DB-API driver |
-| 2026-12-24 20:05:27 | [recurs](https://pypi.org/project/recurs/) | 0.1.0 |  | 1.2 MB | Rust regex engine development preview (test infrastructure only) |
-| 2026-12-24 20:07:22 | [elohim-check](https://pypi.org/project/elohim-check/) | 0.5.0 | Kiliaan Vanvoorden | 1.8 MB | A gate for numerical claims: every published number pinned to a checksum, instr… |
-| 2026-12-24 20:11:23 | [seedundo](https://pypi.org/project/seedundo/) | 0.2.0 | Koushik Das | 40.9 kB | Persistent, named seed batches and conservative undo for SQLAlchemy development… |
-| 2026-12-24 20:14:11 | [cowtx](https://pypi.org/project/cowtx/) | 0.3.0 |  | 101.1 kB | Zero-daemon Copy-on-Write transactional workspace and semantic merge gate for p… |
-| 2026-12-24 20:14:41 | [oxiport-jsonschema](https://pypi.org/project/oxiport-jsonschema/) | 0.1.0 |  | 3.2 MB | Rust-powered drop-in replacement for jsonschema |
-| 2026-12-24 20:16:22 | [clusttext](https://pypi.org/project/clusttext/) | 0.1.0 | Erdogan Taskesen <erdogant@gm… | 99.0 kB | Python package clusttext is for clustering of documents on their content. |
-| 2026-12-24 20:16:52 | [uniapi-framework](https://pypi.org/project/uniapi-framework/) | 1.0.1 |  | 237.1 kB | Configurable FastAPI application generator with async SQLAlchemy, Alembic and J… |
-| 2026-12-24 20:17:20 | [dupindex](https://pypi.org/project/dupindex/) | 0.1.0 | Jose Alfonso Guerrero Juarez | 40.5 kB | Near-duplicate photo index: int8 multi-crop embeddings fused with a perceptual… |
-| 2026-12-24 20:18:01 | [lbxd](https://pypi.org/project/lbxd/) | 0.1.0 | Ramil Aleshkin | 171.9 kB | Unofficial, agent-oriented Letterboxd CLI with JSON output. |
+| 2026-12-24 20:20:48 | [lms-api-wrapper](https://pypi.org/project/lms-api-wrapper/) | 0.1.1 | FuchsCrafter | 9.5 kB | Unofficial Python wrapper for the LMStudio-API |
+| 2026-12-24 20:21:35 | [agentshrink](https://pypi.org/project/agentshrink/) | 0.1.0 | Alex Omra | 59.5 kB | Turn a long failing AI agent run into the shortest one that still fails, and sa… |
+| 2026-12-24 20:22:19 | [decodeusb](https://pypi.org/project/decodeusb/) | 0.0.0 | Adrian Carpenter <adrian@nedr… | 2.2 kB | Coming soon |
+| 2026-12-24 20:24:12 | [expospectral-mcp](https://pypi.org/project/expospectral-mcp/) | 0.6.0 | ExpoSpectral | 15.1 kB | Local Model Context Protocol (MCP) server for ExpoSpectral v0.6.0: 100% SHA-256… |
+| 2026-12-24 20:29:23 | [blurlabs](https://pypi.org/project/blurlabs/) | 0.1.0 | Blur Labs | 59.6 kB | Blur Labs open imaging models: Reconstruct Anything Models (RAM) for computatio… |
+| 2026-12-24 20:33:48 | [selfharden](https://pypi.org/project/selfharden/) | 0.1.0 | Alex Omra | 63.4 kB | Turn an AI agent failure into a policy rule that is mathematically proved to st… |
+| 2026-12-24 20:33:51 | [tron-error-explainer](https://pypi.org/project/tron-error-explainer/) | 0.1.0 | Tronergy <tronergy.io@gmail.c… | 53.0 kB | Explains TRON errors: decodes the reason behind 'REVERT opcode executed', hex m… |
+| 2026-12-24 20:34:01 | [silverlining](https://pypi.org/project/silverlining/) | 0.0.1 | Phil Massyn | 5.4 kB | Cloud-agnostic storage, secrets and messaging for Python apps |
+| 2026-12-24 20:45:28 | [traflume](https://pypi.org/project/traflume/) | 1.0.2 | Traflume | 17.7 kB | Official Python client for the Traflume API: sponsors, subscription checks, ord… |
+| 2026-12-24 20:45:59 | [mishmish](https://pypi.org/project/mishmish/) | 0.1.0 |  | 44.8 kB | Official Python SDK for the Mishmish API: products, checkouts, subscriptions, l… |
+| 2026-12-24 20:46:49 | [nl-income-tax-2026](https://pypi.org/project/nl-income-tax-2026/) | 0.1.0 | Agent Data Desk | 12.6 kB | Exact figures from the Dutch income tax act (Wet IB 2001, tax year 2026), with… |
+| 2026-12-24 20:47:52 | [sweet-whittaker](https://pypi.org/project/sweet-whittaker/) | 0.1.0 | Richard Iannone <riannone@me.… | 16.6 kB | GAMs from Whittaker in Sweet Data: smooth terms' effects as sheets, and their p… |
+| 2026-12-24 20:50:10 | [tron-tx-verdict](https://pypi.org/project/tron-tx-verdict/) | 0.1.0 | Tronergy <tronergy.io@gmail.c… | 31.1 kB | Check a TRON transaction before you act on money: is it safe to resend a payout… |
+| 2026-12-24 20:50:56 | [changepulse-dev](https://pypi.org/project/changepulse-dev/) | 0.1.0 | ChangePulse contributors | 419.2 kB | Daily summaries, standup updates and release notes from your local Git history. |
+| 2026-12-24 20:52:23 | [thermpy](https://pypi.org/project/thermpy/) | 0.2.0 | Atma Mani | 29.1 kB | Python library for converting radiant temperatures to kinetic temperatures usin… |
+| 2026-12-24 20:53:26 | [Scientific-Studio](https://pypi.org/project/Scientific-Studio/) | 0.1.0 | Martin Poinsinet de Sivry-Hou… | 25.1 kB | Share scientific units, dimensional expressions and control behavior across bro… |
+| 2026-12-24 20:53:41 | [leafshap](https://pypi.org/project/leafshap/) | 0.1.0 | Timur Mavlikov | 58.9 kB | LeafShap: exact marginal Shapley values from CatBoost symmetric-tree leaf distr… |
+| 2026-12-24 20:53:55 | [sparkquill-core](https://pypi.org/project/sparkquill-core/) | 1.25.48 | EthicSyber | 1.0 MB | SparkQuill without its content: the code to build your own site of quizzes, sim… |
+| 2026-12-24 20:54:46 | [dimensa](https://pypi.org/project/dimensa/) | 0.1.0 | Edgard Mireles | 108.4 kB | Physical units that catch your mistakes, with uncertainty, equations and a calc… |
+| 2026-12-24 20:55:12 | [Scientific-Renderer](https://pypi.org/project/Scientific-Renderer/) | 0.1.0 | Martin Poinsinet de Sivry-Hou… | 288.9 kB | Render indexed meshes and physical fields in a local Three.js viewport |
+| 2026-12-24 20:56:02 | [sextant-eng](https://pypi.org/project/sextant-eng/) | 1.0.0rc1 | David Conesa Pagán | 701.8 kB | Engineering calculator for the terminal: equations with units, thermodynamics,… |
+| 2026-12-24 20:56:10 | [uppercut-style-check](https://pypi.org/project/uppercut-style-check/) | 1.0.0 | Uppercut Labs <packages@upper… | 375.8 kB | Checks source code against the Uppercut style guides: TypeScript, React, JavaSc… |
+| 2026-12-24 20:57:05 | [event-spec-generic-http](https://pypi.org/project/event-spec-generic-http/) | 0.11.0 | Dejan Radmanovic | 27.7 kB | Generic HTTP provider for the event-spec Python runtime: analytics calls as JSO… |
+| 2026-12-24 20:58:02 | [tiingo-mcp](https://pypi.org/project/tiingo-mcp/) | 2.3.5 | Major 7 Apps | 25.3 MB | Tiingo MCP server for stock market data, forex, crypto, news, and fundamentals |
+| 2026-12-24 20:58:40 | [arma3-query-modpack](https://pypi.org/project/arma3-query-modpack/) | 1.0.0 | thegamecracks | 28.6 kB | Query Arma 3 servers for their modpacks. |
+| 2026-12-24 21:01:34 | [ai-devlease-client-dev](https://pypi.org/project/ai-devlease-client-dev/) | 0.1.79 | Vasiliy Zdanovskiy <vasilyvz@… | 90.7 kB | Typed client of the ai-devlease lease manager of the new fleet - a wrapper over… |
+| 2026-12-24 21:01:57 | [antar-agent](https://pypi.org/project/antar-agent/) | 0.1.0 | Mohamed Elsayad | 99.7 kB | Self-hosted agent that finds LinkedIn hiring posts and applies by email |
+| 2026-12-24 21:02:08 | [roguelm](https://pypi.org/project/roguelm/) | 0.1.0 |  | 885.2 kB | Refusal removal for open-weight LLMs by rotating MLP neurons: no refusal direct… |
+| 2026-12-24 21:03:37 | [backports.frozendict](https://pypi.org/project/backports.frozendict/) | 0.1.0 | Lochana | 53.6 kB | Python 3.15's built-in frozendict (PEP 814) for older Python versions. |
+| 2026-12-24 21:07:18 | [rocket-mobile](https://pypi.org/project/rocket-mobile/) | 0.1.0 |  | 1.3 MB | Automation of mobile apps: tests that wait for themselves |
+| 2026-12-24 21:08:36 | [purrfec-wirehair](https://pypi.org/project/purrfec-wirehair/) | 3.0.0 | Christopher A. Taylor | 380.9 kB | Zero-allocation rateless fountain erasure coding over GF(2) and GF(2^16) (WIREH… |
+| 2026-12-24 21:10:05 | [papyrus-parser](https://pypi.org/project/papyrus-parser/) | 0.2.0 | Pan Haohao | 143.1 kB | Local PDF, Office and HTML reader for the command line and AI agents with page-… |
+| 2026-12-24 21:13:25 | [agentic-governance](https://pypi.org/project/agentic-governance/) | 0.1.0 | Sean Amarasinghe <szaranger@g… | 66.7 kB | A reference framework for agentic AI governance |
+| 2026-12-24 21:13:36 | [distllm-langchain](https://pypi.org/project/distllm-langchain/) | 0.1.0 | DistLLM Contributors | 24.0 kB | LangChain integration for DistLLM — ChatModel, LLM, Embeddings, and Tool provid… |
+| 2026-12-24 21:13:37 | [pyhydrosheds](https://pypi.org/project/pyhydrosheds/) | 0.1.0 |  | 23.5 kB | Load HydroBASINS and HydroRIVERS into Python with one call |
+| 2026-12-24 21:15:03 | [asi-express](https://pypi.org/project/asi-express/) | 0.1.2 | Enterprise.Systems | 10.5 kB | A tiny read-only client for the ASI.EXPRESS search API. |
+| 2026-12-24 21:15:10 | [bb-agent](https://pypi.org/project/bb-agent/) | 2.1.0 |  | 96.1 kB | Fast, aesthetic agentic terminal companion with living Braille art, multi-key b… |
+| 2026-12-24 21:16:09 | [ael-engine](https://pypi.org/project/ael-engine/) | 2.0.0 | Prannessh K. V. A. | 90.6 kB | Ael: Universal Hybrid Frontier Context & API Accelerator powered by ISOM-R2 (2M… |
+| 2026-12-24 21:17:49 | [distllm-ollama-compat](https://pypi.org/project/distllm-ollama-compat/) | 0.1.0 | DistLLM Contributors | 8.8 kB | Ollama-compatible API proxy for DistLLM — use any Ollama client with DistLLM |
+| 2026-12-24 21:18:41 | [raylens](https://pypi.org/project/raylens/) | 0.5.0 | Scott Prahl <scott.prahl@oit.… | 185.4 kB | Ray tracing and third-order Seidel aberrations. |

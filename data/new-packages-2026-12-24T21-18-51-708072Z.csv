@@ -1,0 +1,41 @@
+created_at,package,version,author,license,size,summary
+2026-12-24T20:20:48Z,lms-api-wrapper,0.1.1,FuchsCrafter,,9457,Unofficial Python wrapper for the LMStudio-API
+2026-12-24T20:21:35Z,agentshrink,0.1.0,Alex Omra,MIT,59483,"Turn a long failing AI agent run into the shortest one that still fails, and save it as a pytest test."
+2026-12-24T20:22:19Z,decodeusb,0.0.0,Adrian Carpenter <adrian@nedrysoft.com>,,2159,Coming soon
+2026-12-24T20:24:12Z,expospectral-mcp,0.6.0,ExpoSpectral,Apache-2.0,15090,"Local Model Context Protocol (MCP) server for ExpoSpectral v0.6.0: 100% SHA-256 bit-exact lossless compression for merged LoRA/SFT .safetensors (up to 70x), Parquet + Zero-Copy Arrow C Streams, and R…"
+2026-12-24T20:29:23Z,blurlabs,0.1.0,Blur Labs,GPL-3.0-only,59609,Blur Labs open imaging models: Reconstruct Anything Models (RAM) for computational imaging.
+2026-12-24T20:33:48Z,selfharden,0.1.0,Alex Omra,MIT,63368,Turn an AI agent failure into a policy rule that is mathematically proved to stop it.
+2026-12-24T20:33:51Z,tron-error-explainer,0.1.0,Tronergy <tronergy.io@gmail.com>,MIT,53045,"Explains TRON errors: decodes the reason behind 'REVERT opcode executed', hex messages and codes such as SIGERROR, TAPOS_ERROR and DUP_TRANSACTION_ERROR, and says if the transaction may still land an…"
+2026-12-24T20:34:01Z,silverlining,0.0.1,Phil Massyn,,5419,"Cloud-agnostic storage, secrets and messaging for Python apps"
+2026-12-24T20:45:28Z,traflume,1.0.2,Traflume,,17684,"Official Python client for the Traflume API: sponsors, subscription checks, orders and statistics for Telegram bots."
+2026-12-24T20:45:59Z,mishmish,0.1.0,,MIT,44829,"Official Python SDK for the Mishmish API: products, checkouts, subscriptions, licences, usage metering, credits and webhook verification."
+2026-12-24T20:46:49Z,nl-income-tax-2026,0.1.0,Agent Data Desk,MIT,12623,"Exact figures from the Dutch income tax act (Wet IB 2001, tax year 2026), with article numbers: a free sample of 40 parameters and the box 1 and box 2 bracket tables."
+2026-12-24T20:47:52Z,sweet-whittaker,0.1.0,Richard Iannone <riannone@me.com>,MIT,16583,"GAMs from Whittaker in Sweet Data: smooth terms' effects as sheets, and their plots"
+2026-12-24T20:50:10Z,tron-tx-verdict,0.1.0,Tronergy <tronergy.io@gmail.com>,MIT,31143,"Check a TRON transaction before you act on money: is it safe to resend a payout, and did this USDT (TRC-20) or TRX payment really arrive? Read-only, no API key."
+2026-12-24T20:50:56Z,changepulse-dev,0.1.0,ChangePulse contributors,Apache-2.0,419173,"Daily summaries, standup updates and release notes from your local Git history."
+2026-12-24T20:52:23Z,thermpy,0.2.0,Atma Mani,MIT,29108,Python library for converting radiant temperatures to kinetic temperatures using Planck's laws.
+2026-12-24T20:53:26Z,Scientific-Studio,0.1.0,Martin Poinsinet de Sivry-Houle,MIT,25138,"Share scientific units, dimensional expressions and control behavior across browser applications"
+2026-12-24T20:53:41Z,leafshap,0.1.0,Timur Mavlikov,MIT,58934,"LeafShap: exact marginal Shapley values from CatBoost symmetric-tree leaf distributions, without an external background dataset by default"
+2026-12-24T20:53:55Z,sparkquill-core,1.25.48,EthicSyber,MIT,1038611,"SparkQuill without its content: the code to build your own site of quizzes, simulated terminal labs and lessons."
+2026-12-24T20:54:46Z,dimensa,0.1.0,Edgard Mireles,,108408,"Physical units that catch your mistakes, with uncertainty, equations and a calculator for people and AI"
+2026-12-24T20:55:12Z,Scientific-Renderer,0.1.0,Martin Poinsinet de Sivry-Houle,MIT,288881,Render indexed meshes and physical fields in a local Three.js viewport
+2026-12-24T20:56:02Z,sextant-eng,1.0.0rc1,David Conesa Pagán,MIT,701804,"Engineering calculator for the terminal: equations with units, thermodynamics, psychrometrics, materials and numerical methods"
+2026-12-24T20:56:10Z,uppercut-style-check,1.0.0,Uppercut Labs <packages@uppercut-labs.com>,MIT,375775,"Checks source code against the Uppercut style guides: TypeScript, React, JavaScript, Python, Rust, Kotlin, Swift, Dart, Godot, C and C++, one finding per line with the guide's rule number."
+2026-12-24T20:57:05Z,event-spec-generic-http,0.11.0,Dejan Radmanovic,Apache-2.0,27699,Generic HTTP provider for the event-spec Python runtime: analytics calls as JSON to endpoints you configure
+2026-12-24T20:58:02Z,tiingo-mcp,2.3.5,Major 7 Apps,MIT,25260435,"Tiingo MCP server for stock market data, forex, crypto, news, and fundamentals"
+2026-12-24T20:58:40Z,arma3-query-modpack,1.0.0,thegamecracks,,28557,Query Arma 3 servers for their modpacks.
+2026-12-24T21:01:34Z,ai-devlease-client-dev,0.1.79,Vasiliy Zdanovskiy <vasilyvz@gmail.com>,Proprietary,90706,Typed client of the ai-devlease lease manager of the new fleet - a wrapper over the mcp-proxy-adapter 12 framework client
+2026-12-24T21:01:57Z,antar-agent,0.1.0,Mohamed Elsayad,MIT AND Apache-2.0,99699,Self-hosted agent that finds LinkedIn hiring posts and applies by email
+2026-12-24T21:02:08Z,roguelm,0.1.0,,Apache-2.0,885239,"Refusal removal for open-weight LLMs by rotating MLP neurons: no refusal direction, no training, norm preserving."
+2026-12-24T21:03:37Z,backports.frozendict,0.1.0,Lochana,MIT,53564,Python 3.15's built-in frozendict (PEP 814) for older Python versions.
+2026-12-24T21:07:18Z,rocket-mobile,0.1.0,,Apache-2.0,1256722,Automation of mobile apps: tests that wait for themselves
+2026-12-24T21:08:36Z,purrfec-wirehair,3.0.0,Christopher A. Taylor,BSD-3-Clause,380932,Zero-allocation rateless fountain erasure coding over GF(2) and GF(2^16) (WIREHAIR_3.0)
+2026-12-24T21:10:05Z,papyrus-parser,0.2.0,Pan Haohao,MIT,143069,"Local PDF, Office and HTML reader for the command line and AI agents with page-level citations, Markdown and JSON output"
+2026-12-24T21:13:25Z,agentic-governance,0.1.0,Sean Amarasinghe <szaranger@gmail.com>,Apache-2.0,66655,A reference framework for agentic AI governance
+2026-12-24T21:13:36Z,distllm-langchain,0.1.0,DistLLM Contributors,MIT,23958,"LangChain integration for DistLLM — ChatModel, LLM, Embeddings, and Tool provider"
+2026-12-24T21:13:37Z,pyhydrosheds,0.1.0,,MIT,23492,Load HydroBASINS and HydroRIVERS into Python with one call
+2026-12-24T21:15:03Z,asi-express,0.1.2,Enterprise.Systems,MIT,10452,A tiny read-only client for the ASI.EXPRESS search API.
+2026-12-24T21:15:10Z,bb-agent,2.1.0,,MIT,96128,"Fast, aesthetic agentic terminal companion with living Braille art, multi-key balancing, and smart model tiering"
+2026-12-24T21:16:09Z,ael-engine,2.0.0,Prannessh K. V. A.,Apache-2.0,90593,"Ael: Universal Hybrid Frontier Context & API Accelerator powered by ISOM-R2 (2M-10M+ Token Bounded-Memory Manifold for OpenAI, Claude, Gemini, Ollama, vLLM & Local GPUs)"
+2026-12-24T21:17:49Z,distllm-ollama-compat,0.1.0,DistLLM Contributors,MIT,8827,Ollama-compatible API proxy for DistLLM — use any Ollama client with DistLLM
+2026-12-24T21:18:41Z,raylens,0.5.0,Scott Prahl <scott.prahl@oit.edu>,MIT,185352,Ray tracing and third-order Seidel aberrations.
