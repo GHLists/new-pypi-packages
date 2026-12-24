@@ -1,0 +1,36 @@
+created_at,package,version,author,license,size,summary
+2026-12-24T06:22:18Z,nington-mcp,0.1.1,,,18668,标准 MCP 服务：用宁盾激活码生成当前 6 位动态码（crypto:2 / SM3）。
+2026-12-24T06:22:39Z,aetherhub,0.2.1,mingzi206,Apache-2.0,1386665,"Cross-platform AI compute orchestrator, universal multi-engine model deployer (llama.cpp, Strata, vLLM), unified OpenAI/Anthropic/Responses /v1 gateway, and local MCP server."
+2026-12-24T06:27:14Z,jummal,1.0.0,Ali,Apache-2.0,31685,"Jummal: a compact Arabic-letter language for AI agents, with Abjad check numbers. A2A extension + MCP server."
+2026-12-24T06:29:25Z,tedbrain-vibechip,0.3.2,Tedbrain VibeChip,MIT,101752,"Zero-dependency Python SDK (import tedbrain_vibechip as tbvc), Multi-Agent DAG/Hub Orchestrator & MCP stdio bridge for Tedbrain VibeChip (ChipViewer, Multi-Cursor Canvas, Spatial Locks, Blackboard, W…"
+2026-12-24T06:31:08Z,metalprof,0.1.0,,MIT,511287,"Metal GPU profiler for AI kernels — precise per-kernel timing, roofline analysis, and benchmark comparisons on Apple Silicon"
+2026-12-24T06:33:14Z,lxi-host,1.1.1,,GPL-3.0-or-later,586827,The instrument side of LXI: make a Python program reachable as an LXI device
+2026-12-24T06:33:45Z,dbsay,0.1.0,,Apache-2.0,508723,Ask a database questions in plain English and get checked SQL and real answers.
+2026-12-24T06:34:04Z,pmm-video,0.2.0,,Apache-2.0,178796,Build searchable video memory and answer questions with timestamped evidence
+2026-12-24T06:36:25Z,bioformulas,0.1.0,bioformulas contributors,MIT,170711,"Unit-aware biology, biochemistry, and ecology formulas with publication-ready statistical PDF reports."
+2026-12-24T06:38:40Z,hollowtrace,0.1.1,Hollowtrace contributors,MIT,270400,"Find what your AI agent dropped between a tool result and the model request, and whether deleted memories come back."
+2026-12-24T06:38:44Z,ongkirplain,0.1.1,,MIT,8810,"Hitung ongkir dari tabel tarif milikmu sendiri, offline tanpa dependensi"
+2026-12-24T06:44:38Z,pylogcage,1.1.1,draarivpatel-ui contributors,MIT,106964,"Zero-dependency CWE-117 log sanitization, terminal escape stripping, secret redaction, and safe logging formatters"
+2026-12-24T06:45:30Z,nornir-operations,0.1.0,OpsMill,Apache-2.0,40196,"A catalog of Nornir Operations, with input and output models defined in Pydantic."
+2026-12-24T06:47:38Z,lianshan,0.0.1,,,506,连山（lianshan）—— 道统算子占位包：记忆链。
+2026-12-24T06:49:13Z,agent-soc,0.3.0,cynkai,MIT,922808,"Local-first security audit CLI for AI coding agent sessions (evidence-based findings, masked evidence, no telemetry)."
+2026-12-24T06:52:18Z,invoice-qr-payload,1.0.0,Team Eskillsfy <support@eskillsfy.com>,MIT,23056,"Build payment and e-invoice QR codes: UPI (India), ZATCA Phase 1 (Saudi Arabia), EPC/GiroCode SEPA (Europe), RF references, SVG/PNG output and a CLI."
+2026-12-24T06:54:14Z,runthere,0.1.0,Apoorv Saxena,Apache-2.0,526917,"Run heavy commands on another machine you own, paired with an IP and a one-time code."
+2026-12-24T06:55:14Z,asyncio-http,0.1.0,Justin Capella,Apache-2.0,54750,"HTTP/1.1 client on asyncio: request framing, content-length and chunked bodies, redirects and timeouts, with no third-party dependencies"
+2026-12-24T06:56:03Z,rag-leakgate,0.11.0,Sai Kamal Kumar Kadarla,MIT,83888,"Permission-aware RAG leakage tester: attacks a RAG as different personas and fails the build if restricted facts leak through retrieval, citations, cache, memory, revocation lag, or stale ACLs."
+2026-12-24T06:56:06Z,parity-cli,0.1.0,Parity Science,MIT,30300,"Official CLI for Parity — upload structures, run scientific models, and manage high-throughput batches."
+2026-12-24T06:58:04Z,darwin-handler,0.1.0,darwinalpha,"MIT License Copyright (c) 2026 darwinalpha Permission is hereby granted, free of charge, to any per…",36661,"provider-agnostic handler registration, planning and invocation for pluggable extensions"
+2026-12-24T06:58:05Z,ticksim-server,0.0.0.dev0,,MIT,2726,TickSim 服务端（占位，尚未发布）
+2026-12-24T07:00:21Z,holymoly,0.1.2,Niketh Keshavan,MIT,134822,Find the positions of Lorentzian peaks and troughs in 1D spectra.
+2026-12-24T07:01:03Z,treemodel2cpp,0.2.0,xxmawhu,MIT,247655,"Convert LightGBM, XGBoost and CatBoost tree models into standalone C/C++ inference code and shared libraries"
+2026-12-24T07:01:50Z,qvs,1.0.0,NextAITeam,,40865,QVS sentence-planning neural language model architecture
+2026-12-24T07:02:17Z,dailysoaps,0.0.1,Falcon Informatics <info@falconinformatics.com>,GPL-3.0-or-later,31562,"Preserving global television heritage - serials, daily soaps, actors, characters, episodes and broadcasters in Python."
+2026-12-24T07:04:29Z,imagestovideoai-com,0.1.0,Image to Video AI <contact@imagestovideoai.com>,MIT,4405,Python reference package for Image to Video AI (imagestovideoai.com) — turn still photos into smooth MP4 videos.
+2026-12-24T07:04:51Z,python-ddd-identity-ui,0.1.0rc2,,LicenseRef-hank-repo-Proprietary,10140,Identity management UI permissions for Python DDD Framework
+2026-12-24T07:05:25Z,jiolens,0.1.0,JioLens contributors,MIT,58501,"Toolkit for unpacking, mapping and browsing JIO-format report packages."
+2026-12-24T07:07:47Z,bollywood,0.0.1,Falcon Informatics,GPL-3.0-only,308292,"Hindi cinema, structured: films, people, music and awards in typed Python."
+2026-12-24T07:11:19Z,koicad-sdf,2.1.0,KOICAD Contributors,MIT,203771,Standalone vectorized NumPy Signed Distance Field (SDF) DSL and watertight manifold3d mesh engine
+2026-12-24T07:11:55Z,nethound-evidence,0.2.0rc1,,MIT,157583,Evidence-driven network discovery and asset attribution.
+2026-12-24T07:13:27Z,keepdirect,0.1.0,doidio,MIT,18531,Monitor and promote direct peer connections for xEdge and Tailscale
+2026-12-24T07:20:49Z,amoire,0.0.1,,MIT,44379,"A local memory for AI coding agents, over MCP: your verdicts, the lessons from them, and which ones helped"
+2026-12-24T07:21:11Z,figmol,0.2.1,Qiule Yu <cihebiyql@users.noreply.github.com>,MIT,6992024,"Open-source local-first PyMOL alternative for publication-grade protein & peptide visualization, 3D+2D vector interaction diagrams, AF3/Boltz-2 batch triage (ipSAE/ΔSASA), and 12-tool MCP server"
