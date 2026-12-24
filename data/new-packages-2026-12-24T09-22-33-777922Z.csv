@@ -1,0 +1,47 @@
+created_at,package,version,author,license,size,summary
+2026-12-24T08:19:41Z,bulkfhir,0.1.0,,MIT,46191,"A resumable, streaming client for FHIR Bulk Data ($export)"
+2026-12-24T08:20:58Z,prepshot,1.30.0,Zhanwei Liu <liuzhanwei@u.nus.edu>,GPL-3.0-only,305259,Pathways for Renewable Energy Planning coupling Short-term Hydropower OperaTion (PREP-SHOT)
+2026-12-24T08:22:52Z,vsl-signals,0.8.0,,Apache-2.0,133416,"Runs AI agents inside rules their business wrote: one agent (Node), a team (Field) or many (Cluster)."
+2026-12-24T08:22:55Z,cuenima-core,0.2.0.dev5,Cuenima contributors,Apache-2.0 AND CC-BY-SA-4.0,7516463,French and English acting plans and temporary decoder steering for Qwen3-TTS Base 1.7B
+2026-12-24T08:23:02Z,growth-analytics,0.2.1,Caleb Junwoo Park,MIT,76547,"Unit economics, geo experiments and budget allocation for growth teams, each checked against simulated ground truth."
+2026-12-24T08:23:24Z,cuenima-studio,0.2.0a2,Cuenima contributors,,194464776,"Direct French and English dialogue locally, export lip sync and create paper animation in Blender"
+2026-12-24T08:24:20Z,suncoil,0.0.1,,Apache-2.0,1037418,"Study project: write Solana programs in typed Python, compiled to native Solana programs. Not for production."
+2026-12-24T08:26:04Z,gakko,0.1.0,,MIT,21784,Библиотека Gakko на Python
+2026-12-24T08:27:02Z,blockvectra,0.1.0,BlockVectra,MIT,38157,"Zero-dependency Python SDK for BlockVectra multi-chain JSON-RPC, Data API, SIWE onboarding, and AI agents."
+2026-12-24T08:27:31Z,skipper-maestro,1.4.0,,MIT,12047,Run Maestro flows gated by a Google Spreadsheet with Skipper
+2026-12-24T08:28:10Z,xenlab,0.4.0,,MIT,11847,XenLab — Pure Python TCP port scanner. Zero dependencies.
+2026-12-24T08:28:50Z,matplotlib-journal-styles,0.1.0,,MIT,24976,"Matplotlib styles for 19 journals, with the source of every value."
+2026-12-24T08:29:11Z,rightthreads,0.1.0,Prawal Pokharel,MIT,261246,Size numeric thread pools to the CPUs a container may really use.
+2026-12-24T08:29:47Z,nornir-arista-eos,0.1.0,Damien Garros,Apache-2.0,63773,"Nornir connection plugin for Arista EOS over eAPI, usable from synchronous and asyncio tasks."
+2026-12-24T08:31:17Z,toolpair,0.1.0,Usama Aamir,MIT,17176,"Fix broken tool_use / tool_result and tool_calls pairing in LLM message histories, and trim history without cutting a tool exchange in half."
+2026-12-24T08:31:37Z,qvs-architecture,1.5.0,QVS Research,,39539,QVS (Quantum Vector Space) sentence-planning language model architecture
+2026-12-24T08:33:11Z,bbc-slop-blocker,1.21,,,245511,"Blocks the BBC's TikTok accounts from your own account, from your own computer."
+2026-12-24T08:33:14Z,django-blox,0.9.1,TOSweb,MIT,1851203,"Declare list, detail, create, edit and delete screens for Django models. Rich text and installable web app included."
+2026-12-24T08:37:03Z,ciplnew-bugtracking,3.1.0,CIPL,MIT,1749729,Python SDK for AppRadar bug tracking
+2026-12-24T08:41:12Z,anydecide,0.2.0,Zetian Yu <elekokoro@gmail.com>,MIT,64040,"Turn any logprobs-capable LLM into a fast, typed decision API (yes/no, choice, score) with a Gemini Decisions-style interface."
+2026-12-24T08:42:59Z,envstash,1.0.0,Gourab Mondal,MIT,27094,"A secure, zero-knowledge CLI to encrypt and sync .env files with S3"
+2026-12-24T08:43:08Z,ftbench,0.1.0,Unidroid,BSD-3-Clause,492553,"Benchmark any robot policy in isolated, reproducible Isaac Lab simulation."
+2026-12-24T08:45:33Z,chipzen-sdk,0.0.1,Chipzen Ltd <support@chipzen.ai>,Apache-2.0,10198,"Installs chipzen-bot, the Chipzen SDK for Python."
+2026-12-24T08:46:22Z,penpal-mcp,0.5.0,,Apache-2.0,1418077,Local-first personal activity memory layer for macOS
+2026-12-24T08:46:53Z,mroha,0.1.0,Mukesh Yadav,GPL-3.0-only,39008,Statistical monitoring of count series from event logs
+2026-12-24T08:48:20Z,chinese-public-holidays,2026.12.24,Kbot,"MIT License Copyright (c) 2026 Kbot Permission is hereby granted, free of charge, to any person obt…",44683,中国法定节假日 / 工作日判断，兼容 Python 2.7 与全部 Python 3 版本
+2026-12-24T08:48:48Z,websurgeon-mcp,1.2.0,Nikisha Technologies (Nikky Dhale),MIT,14505,"Official Model Context Protocol (MCP) server for WebSurgeon by Nikisha Technologies — AI Search (GEO), Technical SEO, Security Header audit & fix previews."
+2026-12-24T08:49:25Z,voidly-verify,0.2.2,EmperorMew,MIT,52694,"Zero-dependency CLI and Python library to verify Voidly's multi-source censorship observatory (Voidly Probes + OONI + CensoredPlanet + IODA), DPI midbox fingerprints, circumvention reachability, Sent…"
+2026-12-24T08:49:26Z,useshoal,0.3.1,KloudLite Labs,MIT,30619,Give each of your AI agents its own computer: the Python SDK for Shoal.
+2026-12-24T08:50:08Z,thita-interview-mcp,0.1.0,Thita.ai,AGPL-3.0-or-later AND MIT AND BSD-3-Clause,766282,"Timed coding interview rounds in your own editor, with your own AI held to the help each company allows"
+2026-12-24T08:52:44Z,ngraax,1.0.0,JykGuum <jykguum@proton.me>,MIT,574886,"Offline Spring-Autumn Old Chinese (Ngraax) dictionary, IPA lookup, and text transcription toolkit."
+2026-12-24T08:54:07Z,named-entity-recognition-claim-audit,0.1.0,,MIT,21335,Offline documentation claim auditor
+2026-12-24T08:54:16Z,part-of-speech-tagging-claim-audit,0.1.0,,MIT,20794,Offline documentation claim auditor
+2026-12-24T08:54:24Z,dependency-parsing-claim-audit,0.1.0,,MIT,19990,Offline documentation claim auditor
+2026-12-24T08:54:26Z,osa-cosyvoice3,0.1.0,,Apache-2.0,32991,"CosyVoice3 (FunAudioLLM: voice cloning, style instructions) engine extension for OpenSpeechAPI"
+2026-12-24T08:54:32Z,constituency-parsing-claim-audit,0.1.0,,MIT,25224,Offline documentation claim auditor for nested phrase grouping
+2026-12-24T09:03:40Z,planck-sdk,1.1.0,Planck Technologies <hello@plancktechnologies.xyz>,MIT,61867,"Official Python SDK for the Planck digital twins platform — collateral & liquidity, execution RFQ and risk scenario twins, with honestly labeled quantum-inspired compute."
+2026-12-24T09:06:03Z,statelens-guard,0.1.0,Jaden Furtado,Apache-2.0,65095,"Domain guardrail for LLMs that reads hidden states, with optional encrypted inference"
+2026-12-24T09:07:02Z,tenugui,0.19.0,Kamiya,MIT,282899,chozu出力CSVを TOML ルールで変換する（表記ゆれ・単位・計算）
+2026-12-24T09:09:37Z,python-healthcheck,1.4.1,Frank Stratton,MIT,80379,"Python health checks with optional Flask, FastAPI and Django dashboards"
+2026-12-24T09:09:47Z,random-rational,0.7.0,Daniele Gregori <dangregori@gmail.com>,MIT,21405,Generate a random rational within certain complexity and numeric bounds
+2026-12-24T09:10:27Z,scriptproof,0.1.0,Muhammad Aziz Bahoo,MIT,2895246,"Catch PDFs and charts that silently break Hindi, Bengali, Tamil, Thai, Arabic, Urdu, Persian, Hebrew and other scripts."
+2026-12-24T09:10:39Z,infusion-ir,0.1.0,,"MIT License Copyright (c) 2026 The INFUSION authors Permission is hereby granted, free of charge, t…",12241,INFUSION: offline infrared-to-infrared augmentation
+2026-12-24T09:19:01Z,salama,0.0.1,devitall,MIT,36856512,"FastAPI-style Python web APIs with a Rust core (hyper + tokio): routing, validation and JSON in Rust"
+2026-12-24T09:21:18Z,mcp-silent-guard,0.3.2,MCP Silent Guard Contributors,Apache-2.0,226149,"Deterministic Fail-Closed Gateway, Silent Evasion Detector & Post-Action Receipt Verifier for MCP and AI Agents."
+2026-12-24T09:22:26Z,safeledger-engine,0.4.0,,MIT,9659,SafeLedger peer transfer planner and async posting contract
