@@ -1,0 +1,47 @@
+created_at,package,version,author,license,size,summary
+2026-12-24T12:20:58Z,pid-reviewer,1.0.0,Anupam Tiwari,AGPL-3.0-or-later,81986,"Design review and consistency checks for P&ID PDFs, run locally"
+2026-12-24T12:21:16Z,sippy-astro,0.0.1,,"GNU GENERAL PUBLIC LICENSE Version 3, 29 June 2007 Copyright (C) 2007 Free Software Foundation, Inc…",1189826,"Periodogram of a light curve, fitted together with a basis of systematics"
+2026-12-24T12:22:57Z,relational-profiler,0.1.0,GenerateRealData <support@generaterealdata.com>,Apache-2.0,666355,"Understand a whole database, not one table: find broken links and wrong totals, see charts and statistics, write documentation, compare runs."
+2026-12-24T12:23:58Z,quickmetrics,0.1.0,Divyanshu Yadav,,14248,A lightweight Python library for machine learning evaluation metrics
+2026-12-24T12:27:42Z,driftpath,1.0.1,Krishn Dhola <mythicalmonsters45@gmail.com>,MIT,16537,"Human-like pointer paths. Zero-dependency generator for natural cursor movement between two points: smooth easing, gentle drift, micro tremor and optional overshoot."
+2026-12-24T12:28:41Z,zawenpay-connect,0.1.1,,MIT,13044,"SDK serveur Python pour ZawenConnect (place de marché, commissions, remboursements), événements signés vérifiés, aucune dépendance."
+2026-12-24T12:35:09Z,quantskeptic,0.2.0,Valentin <156466255+valentinproux@users.noreply.github.com>,MIT,473144,"Statistical validation toolkit for systematic trading strategies: deflated Sharpe, purged CV, PBO, multiple-testing control."
+2026-12-24T12:39:56Z,boxfor,1.0.0,,MIT,10796,"Deploy FastAPI, Flask, Django, Node.js, SQLite, or Docker apps to a public HTTPS URL in <1s with zero signup, zero API key, zero CAPTCHA, and zero proof-of-work. Free 72h continuous Linux box; claima…"
+2026-12-24T12:40:14Z,fva,0.1.0a1,,Apache-2.0,35598260,Formally Verify Anything (FVA): checks formal proofs about the software that you actually ship
+2026-12-24T12:41:42Z,waitcade,0.1.0,krnomad,,542897,"Ten resumable terminal games while Claude Code, Codex or Antigravity works"
+2026-12-24T12:42:03Z,mousewright,0.1.0,PC Place,MIT,105413,"Carries out the actions of computer-use models (Claude, OpenAI, Gemini, UI-TARS, Qwen-VL) right on a Linux desktop"
+2026-12-24T12:43:18Z,salience-receipts,0.1.0,Salience Protocol,Apache-2.0,43252,"Signed, replayable records of exactly what an AI model was given, built on the Salience SDK."
+2026-12-24T12:43:38Z,ra-prng,0.1.0,"""Hamas A. Rahman"" <nexthamas95@gmail.com>",Apache-2.0,30889,Array-based deterministic PRNG (ra_prng2/ra_prng3) - CSAI2025 research code
+2026-12-24T12:43:39Z,ra-core,0.1.0,"""Hamas A. Rahman"" <nexthamas95@gmail.com>",Apache-2.0,216982,Addressable/orbit-addressing PRNG (ra_core: orbit + singleblock) - pip binding
+2026-12-24T12:43:56Z,ctpack,0.4.0,Haidar Muhammad Zidan,MIT,50490,Store CT slice datasets as small AVIF files and train PyTorch models from them directly
+2026-12-24T12:44:12Z,compass-sc,1.0.0,Wagner Lab,"BSD 3-Clause License Copyright (c) 2020, YosefLab All rights reserved. Redistribution and use in so…",52139372,In-Silico Modeling of Metabolic Heterogeneity using Single-Cell Transcriptomes (with HiGHS solver support)
+2026-12-24T12:44:35Z,chronos-osint,2.0.0,Tomás Correia <tomas@tomdco.com>,"MIT License Copyright (c) 2026 Tomás Correia Permission is hereby granted, free of charge, to any p…",20322731,Estimate when audio and video recordings began by matching electrical hum and light flicker to historical power grid measurements. Runs locally.
+2026-12-24T12:47:24Z,qrpscan,0.61.0,,Apache-2.0,35445768,"The Rust core of qrp-mcp as a Python module: scan_repo(path) -> dict, the scan result qrp-mcp gives for a source tree"
+2026-12-24T12:49:08Z,ownline,0.2.0,Denis Dontsov,MIT,163700,Experimental AI voice assistant that makes phone calls through your own iPhone from a Mac
+2026-12-24T12:49:54Z,fva-mcp,0.1.0a1,,Apache-2.0,26738,MCP server for FVA (Formally Verify Anything): AI agents prove properties of the compiled program
+2026-12-24T12:50:41Z,citegrid,0.1.0,,MIT,650829,"Open-source, local-first PDF structured extraction workbench with visual bounding-box verification."
+2026-12-24T12:50:53Z,wisp-sandbox,0.1.0,,MIT OR Apache-2.0,53766,"Python SDK for Wisp, a rootless Linux sandbox for disposable command execution"
+2026-12-24T12:52:31Z,agrovia,0.1.0,,,12441,Python client for the Agrovia developer API (preview)
+2026-12-24T12:53:49Z,lipi-data-mini,4.0.1,Arin Goel,MIT,44477,"Gen 4 ultra-light, fast, variable-script offline cross-language retrieval and extractive QA powered by lipi-lid."
+2026-12-24T12:53:52Z,skselect,0.1.1,skselect contributors,Apache-2.0,90015,Feature selection for scikit-learn pipelines with optional XGBoost and LightGBM backends.
+2026-12-24T12:54:19Z,pentus,0.0.1.dev0,fozilyuldoshev <fozilyuldoshew@gmail.com>,,1705,A modern and fast ASGI framework
+2026-12-24T12:54:58Z,fastmongosql,0.1.0,KozyPy,MIT,89595,MongoDB-style document API on top of SQLite and PostgreSQL (Supabase-ready).
+2026-12-24T12:55:45Z,metaclass-tokenizer,0.1.0,shershunov,MIT,10435,Declarative text tokenizers built on Python metaclasses
+2026-12-24T12:57:00Z,blabbermouth,0.1.0,Darshan,MIT,312721,"See everything a command sends to the internet, and catch it leaking your email, your keys or your device ID."
+2026-12-24T12:57:45Z,mucraft,0.1.0,Nodirbek Abdulaxadov,MIT,72153383,"Reads, draws, converts, changes and signs PDF, Office and many other documents"
+2026-12-24T12:58:13Z,sraflow,0.7.0,,,5981677,Download public NCBI SRA runs and stream reads to FASTQ.gz
+2026-12-24T13:03:32Z,unified-bridge,0.1.1,Unified Bridge contributors,MIT,573376,Use the AI tools on your own computer from a messenger.
+2026-12-24T13:04:21Z,zytto,0.3.0b3,,MIT,168005,"Masks private data on your computer before Claude Code or Antigravity CLI sends it to the AI, on Linux, macOS and Windows"
+2026-12-24T13:05:27Z,nodx-log,0.1.0,NODX,MIT,8868,Python logging handler for NODX Log
+2026-12-24T13:05:54Z,inventree-common-viewer,0.1.2,,MIT,14078453,"Preview DXF, KiCad and 3D model attachments in InvenTree"
+2026-12-24T13:06:49Z,license-plate-core,0.1.0,ArAd Beyranvand,MIT,186588,"Licence plates of the world: read a plate from text, validate it, draw it as SVG. Countries are separate packages."
+2026-12-24T13:07:02Z,iran-plate,0.6.1,ArAd Beyranvand,MIT,90687,"Licence plates of Iran: specs, themes and validator for the plates library."
+2026-12-24T13:10:11Z,webhand,0.1.0,vinaypant33,MIT,195786,"Control your own Chrome or Edge from Python, with small tools or with tasks in words for a local AI model."
+2026-12-24T13:12:57Z,litecodegraph,0.2.0,Ravindu Nethsara <ravindu.nethsarara@gmail.com>,MIT,43860,"Local, zero-cloud code-graph indexer for AI agents. tree-sitter + SQLite + FTS5."
+2026-12-24T13:13:03Z,curust,0.8.1,CuRust Contributors,,4004685,Hybrid Rust and NVIDIA CUDA compute library with NumPy buffer protocol interop (prebuilt wheels are CPU-only; build from source for CUDA).
+2026-12-24T13:14:35Z,physresearch,5.6.0,Mankrit Singh <mankrit.singh.physics@gmail.com>,AGPL-3.0-only,1856931,"A research framework for physics and mathematics, centred on differential equations: simulation and plotting, neural and classical solvers, LaTeX and tensor-notation input, complex geometry, inverse…"
+2026-12-24T13:14:58Z,lean-proof-atlas,0.128.1,Igor Moiseev,,7893756,Standalone manuscript and Lean evidence reader for ProofAtlas/2 projects
+2026-12-24T13:16:20Z,splitclip,0.1.1,hgcsama-ctrl,MIT,714456,"Turn long videos into 9:16 clips with bilingual subtitles, from one JSON file. No libass, no GPU, no cloud."
+2026-12-24T13:16:33Z,kestrel-code-sdk,0.8.0,,MIT,21997,"Official Python SDK for Kestrel — universal Rust coding agent harness with Code Mode, Skills, Plugins, and bidirectional custom host tools"
+2026-12-24T13:17:00Z,lipi-data-turbo,4.0.0,Arin Goel,MIT,67724,"Gen 4 Flagship offline cross-language retrieval & reasoning engine: Hybrid BM25 + NumPy LSA/SVD + RRF, Entity Knowledge Graph, Multi-Table Auto-JOIN, Multi-Hop Planner, and Conflict Verifier."
+2026-12-24T13:17:05Z,fark-variants,0.1.0,Aslan Satary Dizaji <aslansatary@gmail.com>,Apache-2.0,110983,"On-device isoform-aware AlphaFold DB v6 structural variant & AlphaMissense pathogenicity microscope with pLDDT IDR gating, Kabsch isoform diffing, 3D spatial hotspot clustering, SIFTS literature anno…"
