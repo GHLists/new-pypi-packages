@@ -1,0 +1,43 @@
+created_at,package,version,author,license,size,summary
+2026-12-24T09:22:38Z,dont-break-the-chain,1.0.0,Fayez Damra (Fizz Orange),MIT,14046,Your boto3 tool picks its AWS profile and Region like the AWS CLI.
+2026-12-24T09:23:22Z,safeledger-postgres,0.4.0,,MIT,58574,Transactional PostgreSQL adapter for SafeLedger Engine
+2026-12-24T09:23:38Z,alibabacloud-qwen2bscan20261109,1.0.0,Alibaba Cloud SDK,Apache License 2.0,18127,Alibaba Cloud Qwen2BScan (20261109) SDK Library for Python
+2026-12-24T09:26:46Z,lakeward,0.1.0,,MIT,117431,"Open MCP servers for data platforms with safe, reversible writes: Azure Data Factory first; Databricks, Fabric, Synapse and dbt next."
+2026-12-24T09:27:05Z,botqraft,0.1.0,tanhHeng,LGPL-3.0-only,531848,"Plugin framework for official QQ bots, built on MCDReforged"
+2026-12-24T09:32:16Z,omega-centauri,0.3.0,Renato Socodato,MIT,83334,"Collapse per-voxel CSV tables of segmented 3D cells into small, verified HDF5 master files"
+2026-12-24T09:32:18Z,proact-omni,0.1.0.dev0,,,95711,Inference for Proact-Omni models based on Qwen3-Omni
+2026-12-24T09:33:10Z,ktradelink,0.1.0a1,,MIT,2430160,Unofficial Python library with one interface for the Open APIs of Korean securities brokers
+2026-12-24T09:33:59Z,jituigeo-audit,1.0.0,JiTui GEO Engineering Team <contact@jituigeo.cn>,MIT,21961,Open-source GEO (Generative Engine Optimization) website readiness & AI crawler audit CLI by JiTui GEO.
+2026-12-24T09:34:21Z,arches-he-descriptors,1.0.0,Historic England <donotreply@historicengland.org.uk>,AGPL-3.0-only,361326,A package for descriptors in Arches
+2026-12-24T09:37:55Z,mpalo-mind,0.2.0,Mpalo Inc.,Proprietary,320864,"Client for the Mpalo memory API, with the palo command."
+2026-12-24T09:37:57Z,mpalo-sdk,0.0.1,Mpalo Inc.,,2242,Placeholder held by Mpalo. It contains no code yet.
+2026-12-24T09:37:57Z,palo-spring,0.0.1,Mpalo Inc.,,2252,Placeholder held by Mpalo. It contains no code yet.
+2026-12-24T09:40:43Z,gummybear,0.1.0,Carlos Rodrigues,Apache-2.0,624403,"Your AI register, in git, with every classification traceable to an article."
+2026-12-24T09:40:52Z,aiclub-prices,1.0.0,AI CLUB <lj1259549061@gmail.com>,MIT,9669,"CLI & Python helper to fetch live official Apple App Store AI subscription prices across 163 countries (ChatGPT Plus, Claude Pro, Gemini, Grok, Perplexity) from AI CLUB (aiclub.center)."
+2026-12-24T09:41:32Z,consilience-tasks,0.1.0,,Apache-2.0,1913112,Connect a computer and its coding agents to a shared Consilience Tasks service
+2026-12-24T09:43:36Z,cycle-aan,1.1.0,,,7777,Cycle AAN discovery SDK for Python
+2026-12-24T09:45:13Z,tianji-mahjong,0.2.1,halfgodxzc,MIT + NO CLAUDE License (MITNC-1.0) SPDX-License-Identifier: LicenseRef-MITNC-1.0 Copyright (c) 202…,27185923,"C++17 Guiyang Catch-Chicken Mahjong engine, Headless JSON protocol, and Multi-LLM duplicate arena"
+2026-12-24T09:46:09Z,vmarea,0.1.1,,Apache-2.0,47800,"Python SDK for the VMArea API: sandboxes, Cloud VMs, CI and billing. Sync and async."
+2026-12-24T09:47:02Z,miyov-ui,0.1.0a1,The MiyovUI Authors,Apache-2.0,17299604,"Small, fast native GUI for Python: declarative widgets, or a canvas and your own loop"
+2026-12-24T09:47:23Z,haql-units,0.1.0,haql,"MIT License Copyright (c) 2026 haql (https://github.com/haql-lab) Permission is hereby granted, fre…",17375,Zero-dependency oil & gas unit conversion library (field <-> SI) with dimension checking
+2026-12-24T09:47:44Z,deerflow-extension-kleene,0.2.0,,MIT,102912,Read-only tool-call and context consistency verifier for DeerFlow (Kleene)
+2026-12-24T09:49:09Z,ai-cli-anonymizer,0.3.0b2,,MIT,157063,Masks private data on your computer before Claude Code or agy sends it to the model provider
+2026-12-24T09:49:58Z,azure-mgmt-migratesqlassessments,0.0.0b1,Microsoft Corporation <azuresdkengsysadmins@microsoft.com>,MIT,3334,This package will be released in the near future. Stay tuned!
+2026-12-24T09:50:22Z,easypeppol,1.1.0,Dashweb B.V.,MIT,44958,"Send UBL and PDF invoices through Peppol from Python, and follow them with a webhook."
+2026-12-24T09:50:34Z,mlcodec-gguf,0.1.0,Sofia Budman,PolyForm-Noncommercial-1.0.0; commercial use needs a written licence (see LICENSE.md),1284777,"Store many GGUF quants as one small recipe, rebuild them byte for byte, and check where a quant comes from"
+2026-12-24T09:54:15Z,py-modi-sdk,0.0.13,,,68664164,MODI robot Python SDK
+2026-12-24T09:54:38Z,azure-mgmt-migratewebappcompoundassessments,0.0.0b1,Microsoft Corporation <azuresdkengsysadmins@microsoft.com>,MIT,3503,This package will be released in the near future. Stay tuned!
+2026-12-24T09:55:01Z,azure-mgmt-migrateheterogenousassessments,0.0.0b1,Microsoft Corporation <azuresdkengsysadmins@microsoft.com>,MIT,3478,This package will be released in the near future. Stay tuned!
+2026-12-24T09:55:53Z,azure-mgmt-migratewebappassessments,0.0.0b1,Microsoft Corporation <azuresdkengsysadmins@microsoft.com>,MIT,3408,This package will be released in the near future. Stay tuned!
+2026-12-24T09:56:34Z,haql-45q,0.1.0,haql,"MIT License Copyright (c) 2026 haql (https://github.com/haql-lab) Permission is hereby granted, fre…",70143,"45Q carbon sequestration credit MRV packager for US operators. Mass-balance, Subpart RR readiness and credit computation from capture, injection, monitoring and lab exports. Offline, no AI, findings…"
+2026-12-24T09:56:38Z,haql-closeout,0.1.0,haql,"MIT License Copyright (c) 2026 haql (https://github.com/haql-lab) Permission is hereby granted, fre…",38217,"Deterministic month-end closeout QC for oil and gas production. Checks well tests vs daily, downtime consistency, field balance, and date continuity. No AI, traceable findings."
+2026-12-24T09:56:39Z,mineru-webui,4.5.0,,LicenseRef-MinerU-Open-Source-License,15822418,"MinerU WebUI with local PDF, Office and Markdown previews"
+2026-12-24T09:56:42Z,haql-dataroom,0.1.0,haql,"MIT License Copyright (c) 2026 haql (https://github.com/haql-lab) Permission is hereby granted, fre…",86330,"A&D dataroom QC scrubber for oil and gas acquisitions. Cross-checks the seller's production, well master, RRC-reported volumes, revenue statements, severance-tax lines and LAS well-log headers before…"
+2026-12-24T09:57:26Z,lekalo14,1.0.0,,MIT,312859,Every file is cut from a pattern: rules for the files of a project that an AI agent can neither forget nor quietly weaken
+2026-12-24T10:02:36Z,vapoursynth-deviceinfo,1.0,pifroggi,MIT,2470025,Exposes more GPU and CPU info than built-in functions.
+2026-12-24T10:04:39Z,de-importer,0.1.1,,,56190,Инструмент для очистки и импорта грязных CSV/Excel данных в PostgreSQL (под ДЭ 09.02.07)
+2026-12-24T10:05:08Z,qedfy-verify,0.1.0,QEDFY,MIT,10246,"Offline verification of QEDFY M4CALL01 receipts, receipt chains and the HTTP 428 X-QEDFY-Receipt header (Ed25519, Intel TDX node)."
+2026-12-24T10:11:00Z,netdyn,0.1.0,A. S. Amari Rabah,MIT,56389,"Dynamics on networks with PyTorch: epidemics, neurons, opinions, ecosystems and power grids"
+2026-12-24T10:11:35Z,noesis-lineage-mcp,0.2.0,Noesis,Apache-2.0,110676,"MCP server for Lineage by Noesis: query, trace impact and render lineage.json locally. Uploads nothing."
+2026-12-24T10:12:32Z,py-covx,0.1.1,Alex Gray,Apache-2.0 AND LicenseRef-ColorBrewer,961592,"Covariate-dependent marginal extremes, Heffernan–Tawn conditional models and environmental contours"
+2026-12-24T10:18:22Z,tg-cyber-sync-2,0.1.0,,,2179,
