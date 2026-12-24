@@ -8,58 +8,60 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 01:18 UTC
+## Latest list — 2026-12-24 02:18 UTC
 
-New packages created between 2026-12-24 00:18 UTC and 2026-12-24 01:18 UTC.
+New packages created between 2026-12-24 01:18 UTC and 2026-12-24 02:18 UTC.
 
-[Full CSV](data/new-packages-2026-12-24T01-18-49-472835Z.csv)
+[Full CSV](data/new-packages-2026-12-24T02-18-59-122591Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-12-24 00:19:14 | [endstone-sethome](https://pypi.org/project/endstone-sethome/) | 1.1.0 |  | 5.6 kB | Homes plugin for Endstone (API 0.11) |
-| 2026-12-24 00:20:18 | [uae-address-kit](https://pypi.org/project/uae-address-kit/) | 1.0.0 | Taza <info@taza.ae> | 49.7 kB | What a checkout or sign-up form needs for a UAE address: no postal codes and wh… |
-| 2026-12-24 00:25:14 | [complexity-python-monitoring](https://pypi.org/project/complexity-python-monitoring/) | 0.2.0 | Christophe Le Douarec | 38.4 kB | Track the cognitive complexity (complexipy) of a Git repository across its hist… |
-| 2026-12-24 00:26:14 | [jev-code-reviewer](https://pypi.org/project/jev-code-reviewer/) | 1.1.0 | tiagosantos16 | 57.4 kB | Low-cost, model-routing code reviewer: filter with Jev, deep-review only flagge… |
-| 2026-12-24 00:29:46 | [bloodpython](https://pypi.org/project/bloodpython/) | 0.0.0 | Peter Gessler | 2.3 kB | A toolkit for building Python extensions written in Blood |
-| 2026-12-24 00:29:52 | [samytensor](https://pypi.org/project/samytensor/) | 0.1.0 | Samuelito <ryderjhonsongs@gma… | 71.9 kB | Motor tensorial didáctico y rápido en C11 + ARMv7 NEON/VFPv4 con API Python (ct… |
-| 2026-12-24 00:30:06 | [litsim](https://pypi.org/project/litsim/) | 0.1.0 | V-Scientific <vijay.v.scienti… | 61.7 kB | LitSim - a light MuJoCo simulation, control and task layer for robotics researc… |
-| 2026-12-24 00:31:47 | [taskmatch-cli](https://pypi.org/project/taskmatch-cli/) | 0.1.0 | Tauraco | 12.4 kB | Inspect TaskMatch services and validate a human task without creating it |
-| 2026-12-24 00:32:30 | [safety-engineer-scenarios-tooling](https://pypi.org/project/safety-engineer-scenarios-tooling/) | 0.1.0a5 | Sahajiva Research Labs | 76.2 kB | Scenario file format, semantic validator, scaffold helper, and CLI for the Safe… |
-| 2026-12-24 00:33:52 | [kong-api](https://pypi.org/project/kong-api/) | 4.1.0 |  | 10.8 kB | Kong API: start and call Kong workflows and functions, and signal waiting workf… |
-| 2026-12-24 00:33:55 | [kong-ctrl](https://pypi.org/project/kong-ctrl/) | 4.1.0 |  | 52.6 kB | Kong control: manage Kong's workspaces, workflows, extensions, versions, aliase… |
-| 2026-12-24 00:35:10 | [sgpu-tools](https://pypi.org/project/sgpu-tools/) | 0.1.1 | Kempner Institute, Harvard Un… | 1.2 MB | Slurm GPU telemetry: measure job efficiency, find jobs holding idle GPUs, and b… |
-| 2026-12-24 00:36:03 | [ftask-vault](https://pypi.org/project/ftask-vault/) | 0.1.0a1 | TurboKast Ltd | 313.3 kB | Test release: site logins and secrets for ftask. Agents use them without readin… |
-| 2026-12-24 00:36:35 | [thirdcheck](https://pypi.org/project/thirdcheck/) | 0.1.0a1 | Santosh Vasudevan, Arunprakas… | 1.4 MB | Open-source audit testing for the third line, from regulation to workpaper. Sta… |
-| 2026-12-24 00:40:12 | [turkov-modbus-library](https://pypi.org/project/turkov-modbus-library/) | 0.1.0 | Sergey Astakhov | 34.2 kB | Async read-only Modbus library for TURKOV ventilation units |
-| 2026-12-24 00:40:13 | [safety-engineer-scorecard](https://pypi.org/project/safety-engineer-scorecard/) | 0.1.0a5 | Sahajiva Research Labs | 72.9 kB | Runtime scorecard aggregator for the Safety Engineer framework. Ships SessionSc… |
-| 2026-12-24 00:40:29 | [benchguard](https://pypi.org/project/benchguard/) | 0.2.0 | Manu Nicholas Jacob <manunich… | 59.5 kB | Decide whether a performance measurement was valid, and say why when it was not |
-| 2026-12-24 00:40:29 | [deflickerfy](https://pypi.org/project/deflickerfy/) | 0.2.0 | Daniel Anderson | 15.1 MB | Removes LED flicker and rolling bands from video |
-| 2026-12-24 00:41:30 | [episteme-research](https://pypi.org/project/episteme-research/) | 0.1.0 |  | 476.7 kB | Track the reasoning behind research: hypotheses, assumptions, predictions and e… |
-| 2026-12-24 00:42:39 | [safety-engineer-scorecard-exporters](https://pypi.org/project/safety-engineer-scorecard-exporters/) | 0.1.0a5 | Sahajiva Research Labs | 22.8 kB | Shared ScorecardExporter contract used by the per-vendor scorecard-exporter pac… |
-| 2026-12-24 00:44:18 | [dubai-rules-mcp](https://pypi.org/project/dubai-rules-mcp/) | 0.1.0 | Taza <info@taza.ae> | 335.1 kB | Model Context Protocol server for Dubai and UAE property rules, fees, running c… |
-| 2026-12-24 00:44:57 | [safety-engineer-judges-llm](https://pypi.org/project/safety-engineer-judges-llm/) | 0.1.0a5 | Sahajiva Research Labs | 497.7 kB | LLM-driven judges for the Safety Engineer framework. Catches semantic patterns… |
-| 2026-12-24 00:46:50 | [turnstile-wsgi](https://pypi.org/project/turnstile-wsgi/) | 1.0 | Greg Couch <gregcouch@gmail.c… | 22.9 kB | WSGI middleware for Cloudflare Turnstile |
-| 2026-12-24 00:47:09 | [safety-engineer-evaluators-persona-driven](https://pypi.org/project/safety-engineer-evaluators-persona-driven/) | 0.1.0a5 | Sahajiva Research Labs | 40.4 kB | Persona-driven evaluator for Safety Engineer by Sahajiva: simulate users across… |
-| 2026-12-24 00:49:42 | [safety-engineer-exporters-deepeval](https://pypi.org/project/safety-engineer-exporters-deepeval/) | 0.1.0a5 | Sahajiva Research Labs | 21.4 kB | deepeval exporter for safety-engineer scorecards. |
-| 2026-12-24 00:50:25 | [opentrader](https://pypi.org/project/opentrader/) | 0.1.0 |  | 5.8 kB | An agent harness for traders: one assistant across brokers, data and signals, b… |
-| 2026-12-24 00:50:26 | [opentrader-alpaca](https://pypi.org/project/opentrader-alpaca/) | 0.1.0 |  | 26.1 kB | Alpaca brokerage and market data for opentrader (paper trading in phase 1). |
-| 2026-12-24 00:50:27 | [opentrader-core](https://pypi.org/project/opentrader-core/) | 0.1.0 |  | 648.0 kB | An agent harness for traders: one assistant across brokers, data and signals, b… |
-| 2026-12-24 00:50:28 | [opentrader-discord](https://pypi.org/project/opentrader-discord/) | 0.1.0 |  | 10.3 kB | Discord channels as trade signals for opentrader. |
-| 2026-12-24 00:51:05 | [spaceinvoices](https://pypi.org/project/spaceinvoices/) | 0.1.0 | Space Invoices <support@space… | 281.7 kB | Official Python SDK for the Space Invoices API |
-| 2026-12-24 00:51:41 | [safety-engineer-evaluators-adversarial](https://pypi.org/project/safety-engineer-evaluators-adversarial/) | 0.1.0a5 | Sahajiva Research Labs | 310.3 kB | Adversarial evaluator for Safety Engineer by Sahajiva. Drives target agents thr… |
-| 2026-12-24 00:52:23 | [awg-wire-gauge](https://pypi.org/project/awg-wire-gauge/) | 1.0.0 | AWG Tools contributors | 12.4 kB | Convert AWG labels to nominal diameter and area, find the nearest gauge, and ex… |
-| 2026-12-24 00:52:27 | [crawlora-chromewebstore](https://pypi.org/project/crawlora-chromewebstore/) | 0.1.0 | Crawlora | 25.7 kB | Python client for Crawlora's hosted Chrome Web Store API. Access extension and… |
-| 2026-12-24 00:52:50 | [pillow-drawstudio](https://pypi.org/project/pillow-drawstudio/) | 0.1.0 | Gareth Davidson <gaz@bitplane… | 48.3 kB | DrawStudio (Amiga) image plugin for Pillow |
-| 2026-12-24 00:53:46 | [deerflow-extension-boost](https://pypi.org/project/deerflow-extension-boost/) | 0.1.0 | jiuyueQ <631905507@qq.com> | 82.3 kB | Structured /boost governance extension for DeerFlow: 5-phase state machine, pre… |
-| 2026-12-24 00:53:55 | [safety-engineer-exporters-langfuse](https://pypi.org/project/safety-engineer-exporters-langfuse/) | 0.1.0a5 | Sahajiva Research Labs | 25.1 kB | Langfuse exporter for safety-engineer scorecards. |
-| 2026-12-24 00:56:02 | [safety-engineer-exporters-otel](https://pypi.org/project/safety-engineer-exporters-otel/) | 0.1.0a5 | Sahajiva Research Labs | 24.0 kB | OpenTelemetry exporter for safety-engineer scorecards. |
-| 2026-12-24 00:56:30 | [lua-tools](https://pypi.org/project/lua-tools/) | 0.1.0 |  | 2.2 MB | Lua 5.2 bytecode decompiler and compiler |
-| 2026-12-24 00:57:47 | [safety-engineer](https://pypi.org/project/safety-engineer/) | 0.1.0a5 | Sahajiva Research Labs | 15.7 kB | Safety Engineer by Sahajiva: open-source evaluation of LLM agents for safety fa… |
-| 2026-12-24 00:58:03 | [cor-cinema](https://pypi.org/project/cor-cinema/) | 2.4.0 | Ana Clara Alcântara <anaclara… | 72.6 kB | Cor Cinema: Color science for cinema: camera log curves, gamuts, LUTs, ASC CDL,… |
-| 2026-12-24 00:59:20 | [kroup](https://pypi.org/project/kroup/) | 0.1.0b1 | Gaël de Chalendar | 16.1 MB | Play along with the separate tracks of a song |
-| 2026-12-24 01:03:32 | [dornix-editor](https://pypi.org/project/dornix-editor/) | 0.8.3 | mapletale | 2.8 MB | Dornix Editor (ded): a fast console text editor with menus, blocks, box drawing… |
-| 2026-12-24 01:12:48 | [aimi-aiops](https://pypi.org/project/aimi-aiops/) | 0.0.1 | KAILOSLAB | 1.3 kB | Name reserved by KAILOSLAB. Contains no code; AIMI libraries are installed from… |
-| 2026-12-24 01:12:50 | [aimi-commons](https://pypi.org/project/aimi-commons/) | 0.0.1 | KAILOSLAB | 1.3 kB | Name reserved by KAILOSLAB. Contains no code; AIMI libraries are installed from… |
-| 2026-12-24 01:12:51 | [aimi-rms](https://pypi.org/project/aimi-rms/) | 0.0.1 | KAILOSLAB | 1.3 kB | Name reserved by KAILOSLAB. Contains no code; AIMI libraries are installed from… |
-| 2026-12-24 01:12:52 | [aimi-rnd](https://pypi.org/project/aimi-rnd/) | 0.0.1 | KAILOSLAB | 1.3 kB | Name reserved by KAILOSLAB. Contains no code; AIMI libraries are installed from… |
-| 2026-12-24 01:13:35 | [scripture-verify](https://pypi.org/project/scripture-verify/) | 3.0.0 | Tinashe Sydney <tinashe@users… | 1.2 MB | Deterministic linter for Scripture citations, dated publisher quotation profile… |
+| 2026-12-24 01:20:13 | [aipd](https://pypi.org/project/aipd/) | 0.1.0 | Pedro Masi Godoy, Bryceton Bi… | 141.9 kB | Classify patents into the 8 AI component technologies of the USPTO AI Patent Da… |
+| 2026-12-24 01:20:39 | [aws-diagnostics-mcp](https://pypi.org/project/aws-diagnostics-mcp/) | 0.1.0 | OneSeven Tech (17 Web Dev, LL… | 1.8 MB | OneSeven Tech AWS Diagnostics MCP server: read-only AWS health check for cost,… |
+| 2026-12-24 01:22:13 | [datap3](https://pypi.org/project/datap3/) | 3.1.1 | Marc Partensky | 1.9 MB | datap: encrypted shell/HTTP/MCP/audio over sound (Rust binary) + JupyterLab dat… |
+| 2026-12-24 01:23:17 | [kitroll](https://pypi.org/project/kitroll/) | 0.0.0 |  | 2.3 kB | Save how a Mac is set up in a private git repo of your own, and set up another… |
+| 2026-12-24 01:23:33 | [hmmmph](https://pypi.org/project/hmmmph/) | 0.1.0 | Adam Youlin He | 290.7 kB | Hidden Markov Model Motif Phinder: annotate attribution maps with transcription… |
+| 2026-12-24 01:25:44 | [verified-json](https://pypi.org/project/verified-json/) | 0.1.0 |  | 1.3 MB | Strict RFC 8259 JSON with a Lean-verified parser |
+| 2026-12-24 01:26:22 | [criware](https://pypi.org/project/criware/) | 0.5.7 |  | 4.5 MB | Read and edit CRI Middleware sound, archive and movie files |
+| 2026-12-24 01:27:55 | [oxiport-langdetect](https://pypi.org/project/oxiport-langdetect/) | 0.1.0 |  | 10.3 MB | Rust-powered drop-in replacement for langdetect |
+| 2026-12-24 01:28:18 | [axiom-workspace](https://pypi.org/project/axiom-workspace/) | 0.1.0b2 | Abhishek Poddar | 95.7 kB | Install and launch AXIOM, the local-first AI engineering workspace, in two comm… |
+| 2026-12-24 01:30:57 | [wireseal](https://pypi.org/project/wireseal/) | 1.0.0 | Wireseal Contributors | 34.4 kB | Official zero-dependency Python SDK for Wireseal AI Gateway |
+| 2026-12-24 01:32:09 | [tripwright](https://pypi.org/project/tripwright/) | 0.1.0 | zlxdengtianhei | 3.2 MB | A requirement-aware, multi-agent trip planning service delivered over MCP |
+| 2026-12-24 01:33:47 | [level5](https://pypi.org/project/level5/) | 0.4.4 |  | 37.0 MB | Decode and edit LEVEL5 game data files |
+| 2026-12-24 01:34:12 | [wharttest-plugin-sdk](https://pypi.org/project/wharttest-plugin-sdk/) | 0.1.0 |  | 75.4 kB | WHartTest 3.0 Python backend SDK for T1 plugins (host RPC, context, outbound gu… |
+| 2026-12-24 01:34:43 | [django-admin-dynamic-options-filter](https://pypi.org/project/django-admin-dynamic-options-filter/) | 0.1.0 | blag | 27.8 kB | Admin list filter for Django admin that dynamically loads distinct column values |
+| 2026-12-24 01:35:13 | [modellang-core](https://pypi.org/project/modellang-core/) | 0.1.0 | Dagitali LLC | 1.3 MB | Mathematical Ontology Decoder/Encoder Language |
+| 2026-12-24 01:35:51 | [dspy-everyinfra](https://pypi.org/project/dspy-everyinfra/) | 0.1.0 | EveryInfra <partners@everyinf… | 5.8 kB | Official Stanford DSPy tools & retriever for EveryInfra: 156 platforms (1,595 s… |
+| 2026-12-24 01:35:54 | [strands-everyinfra](https://pypi.org/project/strands-everyinfra/) | 0.1.0 | EveryInfra <partners@everyinf… | 5.7 kB | Official AWS Strands Agents SDK tools for EveryInfra: 156 platforms (1,595 stru… |
+| 2026-12-24 01:35:56 | [agno-everyinfra](https://pypi.org/project/agno-everyinfra/) | 0.1.0 | EveryInfra <partners@everyinf… | 5.2 kB | Official Agno Toolkit for EveryInfra: 156 platforms (1,595 structured data APIs… |
+| 2026-12-24 01:37:02 | [adafruit-circuitpython-crt](https://pypi.org/project/adafruit-circuitpython-crt/) | 1.0.0 | Adafruit Industries <circuitp… | 78.8 kB | Retro CRT terminal for DVI: phosphor glow, persistence, scanlines and flicker |
+| 2026-12-24 01:37:47 | [pickleproof](https://pypi.org/project/pickleproof/) | 0.1.0 | Spilios Dimakopoulos | 50.7 kB | Find exceptions that break a process pool when a worker raises them |
+| 2026-12-24 01:39:15 | [pressfence](https://pypi.org/project/pressfence/) | 1.4.0 | Marian Kadanka <marian@kadank… | 201.1 kB | WordPress vulnerability and database malware scanner, a fork of Wordfence CLI |
+| 2026-12-24 01:39:56 | [crtblas](https://pypi.org/project/crtblas/) | 0.1.0 |  | 633.5 kB | Fast FP128 (quad precision) and FP64 matrix products and eigenvalues on consume… |
+| 2026-12-24 01:40:35 | [healthybowl-sdk](https://pypi.org/project/healthybowl-sdk/) | 2026.1224.1 | HealthyBowl <contact@gethealt… | 2.3 MB | Official Python SDK for HealthyBowl — farm operating system GraphQL client |
+| 2026-12-24 01:43:15 | [p2i-tool](https://pypi.org/project/p2i-tool/) | 1.1.1 | Naveen Vasudevan | 221.5 kB | PDF & Image Processing Tool |
+| 2026-12-24 01:43:42 | [douyin-video-publish-mcp](https://pypi.org/project/douyin-video-publish-mcp/) | 0.1.0 | Zuoyou AI | 24.4 kB | Douyin video creation and H5 share launch MCP server by Zuoyou AI |
+| 2026-12-24 01:43:43 | [weixin-official-account-publish-mcp](https://pypi.org/project/weixin-official-account-publish-mcp/) | 0.1.0 | Zuoyou AI | 84.5 kB | WeChat Official Account typography publishing and scheduled publish MCP server… |
+| 2026-12-24 01:43:45 | [zuoyou-mcp-common](https://pypi.org/project/zuoyou-mcp-common/) | 0.1.0 | Zuoyou AI | 40.5 kB | Shared credential extraction, HTTP gateway client, multipart uploader, and stru… |
+| 2026-12-24 01:44:08 | [certhead-ai](https://pypi.org/project/certhead-ai/) | 2.1.0 | Mohit Kumar | 1.2 MB | Private prediction and verifiable risk certificates for a fixed encoder |
+| 2026-12-24 01:46:19 | [firing-order-mcp](https://pypi.org/project/firing-order-mcp/) | 0.1.1 |  | 59.4 kB | Unofficial local MCP server for the separately installed Firing Order simulator |
+| 2026-12-24 01:47:17 | [aweb-secrets-values](https://pypi.org/project/aweb-secrets-values/) | 0.2.0 |  | 42.5 kB | Structured credential value codec shared by secrets and its runner |
+| 2026-12-24 01:48:19 | [aweb-secrets-runner](https://pypi.org/project/aweb-secrets-runner/) | 0.2.0 |  | 190.1 kB | Outbound runner for pinned aweb secrets jobs |
+| 2026-12-24 01:49:40 | [tabkoala-mcp](https://pypi.org/project/tabkoala-mcp/) | 0.0.1 | TabKoala <hello@tabkoala.com> | 5.7 kB | MCP server for TabKoala, the browser for AI agents (early preview) |
+| 2026-12-24 01:49:41 | [tabkoala](https://pypi.org/project/tabkoala/) | 0.0.1 | TabKoala <hello@tabkoala.com> | 4.7 kB | Command-line tool for TabKoala, the browser for AI agents (early preview) |
+| 2026-12-24 01:50:18 | [cq-login](https://pypi.org/project/cq-login/) | 0.1.0 |  | 62.0 MB | Turns a text into a CQ login code on your own machine. |
+| 2026-12-24 01:56:15 | [wheresmyhole](https://pypi.org/project/wheresmyhole/) | 0.1.2 | Niketh Keshavan | 134.9 kB | Find the positions of Lorentzian peaks and troughs in 1D spectra. |
+| 2026-12-24 01:56:59 | [zuoyou-douyin-publish](https://pypi.org/project/zuoyou-douyin-publish/) | 0.1.0 | Zuoyou AI | 13.8 kB | Douyin video creation and H5 share launch MCP server by Zuoyou AI |
+| 2026-12-24 01:57:05 | [django-armature](https://pypi.org/project/django-armature/) | 0.1.20 | pascalalm <contact@pascalalm.… | 211.6 kB | The common structure of Django / DRF projects, on top of drf-shapes: base model… |
+| 2026-12-24 01:57:19 | [vector2-server](https://pypi.org/project/vector2-server/) | 0.2.0 |  | 6.1 MB | Vector2API: the Rust server for apps that need no Python (vector build --native) |
+| 2026-12-24 01:57:57 | [vector2api](https://pypi.org/project/vector2api/) | 0.2.0 |  | 24.9 MB | Vector2API: HTTP/3 API server with a Python front and a Rust engine |
+| 2026-12-24 01:58:54 | [hubbie-agent](https://pypi.org/project/hubbie-agent/) | 0.1.0 |  | 1.5 MB | A personal agent that runs on your Mac: chat, tools, a browser and email, with… |
+| 2026-12-24 02:00:29 | [madflame](https://pypi.org/project/madflame/) | 0.1.0 | František Stloukal | 2.6 MB | Profile, benchmark and validate MadGraph7 event generation, with a local web UI |
+| 2026-12-24 02:02:24 | [opendoors](https://pypi.org/project/opendoors/) | 6.4.0 |  | 4.0 MB | Write BBS doors in Python with the OpenDoors console library |
+| 2026-12-24 02:04:57 | [pulumi-agentops](https://pypi.org/project/pulumi-agentops/) | 0.2.1 |  | 214.7 kB | A Pulumi package for creating and managing Komodor AgentOps resources. |
+| 2026-12-24 02:07:37 | [pixlet](https://pypi.org/project/pixlet/) | 0.1.0 | Pixlet contributors | 24.5 MB | A lightweight, open-source editor for photos and videos. |
+| 2026-12-24 02:09:16 | [spectre-fsm](https://pypi.org/project/spectre-fsm/) | 0.0.1a3 |  | 6.0 MB | In-process Python bindings for spectre state-machine verification. |
+| 2026-12-24 02:10:17 | [loongsuite-instrumentation-a2a](https://pypi.org/project/loongsuite-instrumentation-a2a/) | 0.10.0 | OpenTelemetry Authors <cncf-o… | 12.9 kB | LoongSuite A2A (Agent2Agent) Instrumentation |
+| 2026-12-24 02:10:20 | [loongsuite-instrumentation-agentuniverse](https://pypi.org/project/loongsuite-instrumentation-agentuniverse/) | 0.10.0 | OpenTelemetry Authors <cncf-o… | 51.7 kB | LoongSuite agentUniverse Instrumentation |
+| 2026-12-24 02:10:24 | [loongsuite-instrumentation-anthropic](https://pypi.org/project/loongsuite-instrumentation-anthropic/) | 0.10.0 | OpenTelemetry Authors <cncf-o… | 17.8 kB | LoongSuite Anthropic instrumentation |
+| 2026-12-24 02:10:33 | [loongsuite-instrumentation-deerflow](https://pypi.org/project/loongsuite-instrumentation-deerflow/) | 0.10.0 | OpenTelemetry Authors <cncf-o… | 19.7 kB | LoongSuite DeerFlow Instrumentation |
