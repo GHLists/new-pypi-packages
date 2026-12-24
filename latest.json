@@ -1,27 +1,27 @@
 {
   "list": {
-    "count": 40,
-    "from": "2026-12-24T13:18:57.965319Z",
-    "path": "data/new-packages-2026-12-24T14-20-32-634191Z.csv",
-    "to": "2026-12-24T14:20:32.634191Z"
+    "count": 61,
+    "from": "2026-12-24T14:20:32.634191Z",
+    "path": "data/new-packages-2026-12-24T15-19-22-249657Z.csv",
+    "to": "2026-12-24T15:19:22.249657Z"
   },
   "pending": [
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-24T11:32:00Z",
       "package": "tg-flash-cloud-104",
       "since": "2026-12-24T11:19:32.520312Z",
       "version": "0.1.0"
     },
     {
-      "attempts": 4,
-      "created_at": "2026-12-24T10:52:21Z",
-      "package": "tg-flash-cloud-99",
-      "since": "2026-12-24T10:20:39.487865Z",
-      "version": "0.1.1"
+      "attempts": 1,
+      "created_at": "2026-12-24T15:15:31Z",
+      "package": "tg-pyhost-sync-2",
+      "since": "2026-12-24T14:20:32.634191Z",
+      "version": "0.1.0"
     }
   ],
-  "serial": 45660303,
+  "serial": 45662968,
   "source_truncated": false,
-  "window": "2026-12-24T14:20:32.634191Z"
+  "window": "2026-12-24T15:19:22.249657Z"
 }

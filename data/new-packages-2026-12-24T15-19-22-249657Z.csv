@@ -1,0 +1,62 @@
+created_at,package,version,author,license,size,summary
+2026-12-24T14:21:07Z,quantosec-sdk,0.1.1,Winify AG,LicenseRef-Proprietary,16551,"Find quantum-vulnerable cryptography in source code, write a CycloneDX CBOM and connect to the Quantosec platform"
+2026-12-24T14:21:08Z,quantosec,0.1.1,Winify AG,LicenseRef-Proprietary,2023,"Installs quantosec-sdk, the command line tool for finding quantum-vulnerable cryptography in source code"
+2026-12-24T14:22:26Z,half-and-half-prompts,0.1.0,Half and Half <support@halfandhalf.games>,MIT,11660,Prompt deck and picker for the Half & Half blind split-canvas drawing game.
+2026-12-24T14:23:35Z,astrofoto,0.2.0,mos9527,,44001,"Align, select and stack handheld lunar photographs from Sony ARW bursts"
+2026-12-24T14:23:38Z,idemcore-deepeval,0.1.0,Idemcore <dev@idemcore.net>,Apache-2.0,45505,DeepEval judge model for Idemcore deterministic inference with signed verifiable receipts.
+2026-12-24T14:23:42Z,idemcore-ragas,0.1.0,Idemcore <dev@idemcore.net>,Apache-2.0,48626,Ragas LLM for Idemcore deterministic inference with signed verifiable receipts.
+2026-12-24T14:23:47Z,idemcore-mlflow,0.1.0,Idemcore <dev@idemcore.net>,Apache-2.0,57680,MLflow tracing and experiment tracking integration for Idemcore inference with signed receipt verification.
+2026-12-24T14:23:51Z,idemcore-wandb,0.1.0,Idemcore <dev@idemcore.net>,Apache-2.0,53019,Weights & Biases experiment tracking and tracing integration for Idemcore inference with signed receipt verification.
+2026-12-24T14:25:06Z,rustellium,0.1.2,,MIT,2436573,"Website health checks from Python: console errors, failed requests, load time, screenshots. Rust core, no Node.js."
+2026-12-24T14:26:39Z,nyxsynth-mcp,0.2.3,NyxSynth <contact@nyxsynth.com>,MIT,21019,Zero-dependency Python 3.12 MCP server and HTTP 402 SDK with AI agent spend caps and one-call kill switch.
+2026-12-24T14:26:57Z,qcc-py,1.1.0,,MIT,12570241,In-process Python bindings and Qiskit 2.6 transpiler plugin for the Quantum Circuit Compiler (QCC)
+2026-12-24T14:29:11Z,threadhoard,0.3.0,Semjin,MIT,108597,"Archive an X (Twitter) post, thread, note or article as Markdown or JSON — no account, no API key, no browser."
+2026-12-24T14:30:54Z,datoso-plugin-browser,2.0.0b3,Lacides Miranda <laromicas@hotmail.com>,MIT License,28058,Browse and edit the DATs of datoso in the terminal.
+2026-12-24T14:31:19Z,spendlight-local,0.1.0,,MIT,127475,"A private, local expense dashboard for bank statements and UPI exports"
+2026-12-24T14:31:31Z,trajsearch,0.1.0,Abhinav Mishra,MIT,323616,Search millions of trajectories: FAISS candidate retrieval with exact discrete Fréchet reranking
+2026-12-24T14:33:31Z,openai-agents-neuraltrust,0.1.0,NeuralTrust <support@neuraltrust.ai>,MIT,26983,NeuralTrust TrustGuard guardrails and TrustGate LLM/MCP helpers for OpenAI Agents SDK
+2026-12-24T14:33:49Z,hspf-bmi,0.1.1,Northline Hydrology <info@northlinehydrology.com>,BSD-3-Clause,114152,"HSPF through the Basic Model Interface (BMI 2.0), paused at each window inside one unbroken HSPF run, in SI units"
+2026-12-24T14:33:59Z,alizarin-datetime,2.0.0a161,,,350294,Datetime extension for Alizarin
+2026-12-24T14:36:36Z,leafmark,0.1.1,Thomas Braun,MIT OR Apache-2.0,6833349,Fast pure-Rust PDF to Markdown and text extraction: a drop-in for pymupdf4llm's to_markdown and PyMuPDF's text API
+2026-12-24T14:37:14Z,koicad-rig,0.2.0,KOICAD Contributors,MIT,92454,"Standalone parametric rig schema, black-box geometry prober, safe AST formula evaluator, and 3D CAD transform core"
+2026-12-24T14:40:12Z,gsume,0.1.0,Koki Nagatani,MIT,71676,Switch Google Cloud account and project for the current shell only (awsume for GCP).
+2026-12-24T14:42:25Z,domain-expiry,0.1.0,,MIT OR Apache-2.0,58423,"Asks the registry when a domain expires, over RDAP or WHOIS, and never guesses a date"
+2026-12-24T14:43:14Z,patchtrail,0.1.0,,MIT,239609,"Find an open-source issue you can fix, see which files it touches, and prepare a careful pull request from your terminal"
+2026-12-24T14:45:12Z,fixmyerror,0.1.1,Suraj A.M,MIT,15568,An offline programming error explanation tool
+2026-12-24T14:49:32Z,opendock-paddock,0.1.0,OpenDock <aground5@naver.com>,Apache-2.0,18619,Zero-dependency runtime SDK for Paddock and Gearbox serverless GPU notebooks (import paddock)
+2026-12-24T14:49:59Z,blondie-pixelcheck,0.1.0,EntropicEquanimity,MIT,76533,MCP server and command that lets AI agents inspect pixel art and see what looks wrong.
+2026-12-24T14:50:07Z,writable-engram,0.1.0,Shamil Shamiyev,Apache-2.0,90376,"Attachable O(1) RAM-resident conditional memory vaults, RBAC isolation, and CLI for frozen HuggingFace LLMs."
+2026-12-24T14:52:34Z,udbench,0.1.1,Unidroid,BSD-3-Clause,102742,"The Unidroid benchmark bundle format, safe archives and the local bundle cache"
+2026-12-24T14:54:56Z,sendoink,0.1.0,SendOink <support@sendoink.com>,MIT,84509,"The official Python library for SendOink, the email API for developers and AI agents"
+2026-12-24T14:55:11Z,vigia-browser,0.4.0,Newvir,MIT,85739,"Automação de navegador leve e rápida em Python: Chrome direto pelo CDP, sem chromedriver, com API parecida com a do Selenium"
+2026-12-24T14:55:12Z,natyalipi-rl,0.1.0,Arnav and Claude,MIT,72514,Gymnasium environments for games built with the Natyalipi engine
+2026-12-24T14:55:14Z,setup-aiwb,0.1.0,,Apache-2.0,42090,Install and verify the AI Workbench setup Skills for Codex and Claude Code
+2026-12-24T14:57:19Z,flashbrowse,1.14.1,Nowshad Hossain Rahat,Apache-2.0,120848,Python client for the flashbrowse browser controller and MCP server
+2026-12-24T14:57:21Z,flashbrowse-py,1.13.0,Nowshad Hossain Rahat,Apache-2.0,114081,Python client for the flashbrowse browser controller and MCP server
+2026-12-24T14:58:49Z,engram-zero,0.1.0,Shamil Shamiyev,Apache-2.0,90302,"Attachable O(1) RAM-resident conditional memory vaults, RBAC isolation, and CLI for frozen HuggingFace LLMs."
+2026-12-24T15:00:38Z,omphys-gui,1.1.0,"Jânio Anselmo, Afrânio de Castro Antônio Júnior, Thiago Anselmo, Guilherme Brasil Pintarelli, Danie…",BSD-3-Clause,397970,"Desktop interface of Omphys (preview): build, validate and run a model."
+2026-12-24T15:00:39Z,omphys-flow,1.1.0,"Jânio Anselmo, Afrânio de Castro Antônio Júnior, Thiago Anselmo, Guilherme Brasil Pintarelli, Danie…",BSD-3-Clause,51750,Omphys physics module (preview): laminar incompressible flow (Stokes and Navier-Stokes).
+2026-12-24T15:00:48Z,rumbl,1.0.2,Sean K. Terry,GPL-3.0-only,1616468,using Roman to Uncover Moving Bodies in Linked images
+2026-12-24T15:03:35Z,arc56-generated-premk-cd87f239,1.2.2026072010,Premkumar1845,,5956,Generated ARC-56 Algorand smart-contract clients for Premkumar1845/CipherTrust.
+2026-12-24T15:04:38Z,arc56-generated-premk-c0eadee1,1.2.2026072010,Premkumar1845,,19021,Generated ARC-56 Algorand smart-contract clients for Premkumar1845/ProBex.
+2026-12-24T15:04:42Z,django-agents-memory-tool,0.1.0,,,5620,"Persistent, session-scoped memory tools for the OpenAI Agents SDK in Django."
+2026-12-24T15:05:41Z,arc56-generated-prith-554764ea,1.2.2026072010,prithvirajjadhav2266,,20479,Generated ARC-56 Algorand smart-contract clients for prithvirajjadhav2266/lumaaaa.
+2026-12-24T15:06:45Z,arc56-generated-prith-95ef87ca,1.2.2026072010,prithvirajjadhav2266,,23897,Generated ARC-56 Algorand smart-contract clients for prithvirajjadhav2266/prithvi_AlgoTop.
+2026-12-24T15:08:21Z,confpapers-core,0.1.0,The confpapers authors,Apache-2.0,1933741,Optional native speed-ups for confpapers (multi-core citation matching)
+2026-12-24T15:11:14Z,scorelock,0.1.0a1,Shahar Katz <skatz1990@gmail.com>,Apache-2.0,140268,Check that an ML model scores the same after an environment change.
+2026-12-24T15:11:18Z,video-to-skill,0.2.0,video-to-skill contributors,MIT,707407,"Compile courses and tutorial videos into grounded, portable Agent Skills."
+2026-12-24T15:11:23Z,tg-pyhost-sync,0.1.0,,,2282,
+2026-12-24T15:12:08Z,confpapers,0.1.0,The confpapers authors,Apache-2.0,1063849,"Find, read and cite ICML, NeurIPS, ICLR, CVPR, ICCV, ECCV and EMNLP papers by venue and year, offline"
+2026-12-24T15:12:08Z,unsetsox,0.0.1,Quillon Holden (UnsetLab),MIT,3307,"Pure-Rust, zero-C-dependency SoX audio CLI/library (name reservation placeholder; Python bindings coming soon)."
+2026-12-24T15:12:31Z,xreq-client,0.1.0,XReq contributors,MIT,16672,"A small, friendly HTTP client powered by httpx"
+2026-12-24T15:13:26Z,jetsum,0.5.0,jetsum contributors,,2847053,"GPU Efficient Summation of Arbitrary Masks (ESAM) for CuPy, with an FFTW-style planner"
+2026-12-24T15:13:29Z,another-server,0.1.0,s-nt-s <santos82h@gmail.com>,GPL-3.0-or-later,36368,A small WSGI-compatible JSON HTTP server
+2026-12-24T15:13:45Z,scribal-md,0.1.1,Thomas Braun,MIT OR Apache-2.0,2891276,Fast HTML to Markdown in Rust: a drop-in for html2text 2025.4.15 with byte-identical output
+2026-12-24T15:14:23Z,dartsapi,1.0.0,Darts API,MIT,49771,"Official Python client for the Darts API: darts results since 1994, averages, 180s, checkouts, player statistics, ratings, the Order of Merit, fixtures and live scores."
+2026-12-24T15:17:01Z,bumble-hivemind,0.0.0a0,,,1069,
+2026-12-24T15:17:01Z,bumble-networks,0.0.0a0,,,1071,
+2026-12-24T15:17:02Z,bumble-shutterbug,0.0.0a0,,,1084,
+2026-12-24T15:17:04Z,bumble-wasp,0.0.0a0,,,1038,
+2026-12-24T15:17:08Z,scalar-attention-audit,0.1.0,Elena Raikova,MIT,20925,Test whether scalar softmax mixtures can meet an attention error budget.
+2026-12-24T15:17:36Z,django-agents-session,0.1.0,,,7911,Persistent OpenAI Agents SDK sessions backed by the Django ORM.
+2026-12-24T15:19:06Z,aegis-ai-shield,1.1.0,Aegis-AI Shield,LicenseRef-Aegis-Commercial,138336,"AI agent firewall: prompt-injection, data-exfiltration and tool-hijack protection for FastAPI, OpenAI, Anthropic and MCP. Pro: honeypots, Redis behavioral shield, SOC dashboard."
