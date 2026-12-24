@@ -1,0 +1,41 @@
+created_at,package,version,author,license,size,summary
+2026-12-24T12:32:25Z,nitro-python,0.1.0,Arshavir Mirzakhani,MIT,38723,Compiler for the Nitro programming language
+2026-12-24T13:19:42Z,llm-sentinel-gateway,0.2.0,LLM Sentinel Gateway Maintainers,Apache-2.0,527905,"Self-hosted, BYOK multi-provider LLM gateway with OpenAI & Anthropic Messages APIs, atomic micro-USD SQLite budgets, deterministic fallback, and defense-in-depth credential security."
+2026-12-24T13:19:45Z,zawenpay,0.1.0,,MIT,9429,"SDK serveur Python pour l'API ZawenPay : paiements, webhooks signés, aucune dépendance."
+2026-12-24T13:20:04Z,devman-sdk,0.0.1,Ferrisoft OÜ <contact@ferrisoft.com>,MIT,4669,The library of Devman for Python. This early version finds the Devman project your program runs in.
+2026-12-24T13:20:06Z,silkrein-analysis,0.0.1,George Chen,Apache-2.0,2892,"SilkRein: PDN, impedance, IBIS, SPICE, thermal, reliability and traceability (pre-release; not installable from PyPI yet)."
+2026-12-24T13:20:10Z,reminder-cli,0.1.2,,,5327726,Python wrapper for the reminder overdue-check CLI
+2026-12-24T13:21:05Z,packgo,1.0.1,PackGo contributors,MIT,280756,Build a self-contained Windows application from a Python project
+2026-12-24T13:21:16Z,K-MIMIC-MEDS,0.1.0,Robin van de Water <r.p.vandewater@gmail.com>,MIT,91475,An ETL to extract the (Synthetic) K-MIMIC Korean ICU dataset into the MEDS format.
+2026-12-24T13:21:44Z,devman,0.0.1,Ferrisoft OÜ <contact@ferrisoft.com>,MIT,4117,"The same library as devman-sdk, under the short name."
+2026-12-24T13:23:17Z,mapts,0.1.0,Simon Sander,MIT,24063,Smooth pan and zoom over very large time series: M4-downsampled windows from Parquet via DuckDB.
+2026-12-24T13:24:34Z,osiris-exo,0.1.0,Jayshil A. Patel,GPL-3.0-or-later,536999,Light-curve and radial-velocity fits in JAX with a juliet-like front end
+2026-12-24T13:25:17Z,ogp-pilot,1.3.0,Samir Baladi,MIT,49653,Operational Geometry Preservation — v1.3-minimal pilot (learned Bures metric and CPTP contraction)
+2026-12-24T13:25:45Z,tabheal,0.2.0,krinaspil,MIT,187959,Dirty tabular sanitizer and schema healer with deterministic .heal.json replay
+2026-12-24T13:27:37Z,pipecat-truefan,0.1.0,TrueFan AI <support@true-fan.in>,Apache-2.0,57705,Pipecat video service for TrueFan AI avatars
+2026-12-24T13:30:27Z,elhio-mcp,0.1.0,Elhio,Apache-2.0,278139,An MCP server that lets AI agents moderate media and detect AI-generated content via the Elhio API
+2026-12-24T13:31:07Z,vibe-dome,0.0.1,,Apache-2.0,10887,The iron dome for vibecoders: stops fake or malicious npm and PyPI packages before your AI agent installs them. In development.
+2026-12-24T13:36:02Z,planreach,0.1.0,PlanReach Maintainers,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",86382,"Offline, deterministic network reachability diffing, shadowed rule detection, and segmentation invariant verification for Terraform plans and AI coding agents."
+2026-12-24T13:37:25Z,dj-camelot-stem-tagger,0.1.0,,MIT,18029,"Zero-dependency CLI to analyze WAV stems for BPM, musical key, Camelot notation (1A-12B), and loudness (-14 LUFS), batch-rename files, and export Rekordbox XML & Serato/Traktor M3U8 playlists."
+2026-12-24T13:37:26Z,zepa-sdk,0.2.0,ZepaLang-Dev,MIT,21942,"Python SDK + AI-agent tool SDK for the Zepa programming language CLI: check (JSON diagnostics), run, test, build, fmt, lint, doctor, deny-by-default tools with audit log."
+2026-12-24T13:37:50Z,agentship-sandbox,0.0.6,,Apache-2.0,30159,"AgentShip sandboxes — run an agent's generated code outside its process: the runner contract, the isolation check, the run_python/run_shell tools, a conformance kit, and the subprocess and Docker/gVi…"
+2026-12-24T13:40:52Z,humannode-teams,0.11.0,,MIT,27994,Private human review for synthetic HumanNode Teams cases
+2026-12-24T13:41:11Z,preco-na-bomba-mcp,0.1.0,Gerson Freire,MIT,233715,"MCP server for Brazil's ANP fuel and LPG price survey: weekly pump prices by station, city and state."
+2026-12-24T13:41:25Z,objectrover,0.1.0,,LGPL-3.0-or-later,107680,"Inventory, inspect, index, and selectively download authorized object storage"
+2026-12-24T13:41:47Z,nsp-patch,0.1.0,,MIT,3116784,Create and apply patches for official updates of Switch games
+2026-12-24T13:42:17Z,gh-audit-mcp,1.0.1,Romk-a,MIT,209696,"Inspect GitHub updates, risk-ranked diffs and release assets with a local CLI and MCP server"
+2026-12-24T13:44:40Z,lindhard,0.1.0,,MIT,12751559,Python bindings for lindhard: Monte Carlo transport of ions and electrons in matter
+2026-12-24T13:45:18Z,archivey-package-formats,0.0.0,,MIT,2078,Software package formats for archivey. Placeholder: the first release comes with archivey's next minor version
+2026-12-24T13:45:24Z,pandaplot,0.1.0rc1,Youth Research Center,MIT,5181246,PandaPlot is an educational scientific visualization and analysis application built with Python. The project is open source and welcomes contributions.
+2026-12-24T13:46:31Z,mcp-ctx,0.1.0,Antonii Sarychev,MIT,64100,"Measure any MCP server's real context token tax, cold start, RAM, and schema hygiene in 3 seconds. Zero runtime dependencies."
+2026-12-24T13:49:23Z,llmsafeguard-ai,3.0.0,,Apache-2.0,70527,"Keep private data out of AI models, and out of the wrong tools. No account, no dependencies."
+2026-12-24T13:50:15Z,hard-decision,2.0.0,RaitonGG,AGPL-3.0-only,350859,"Hard Decision: human-approved project decisions, given to Claude Code and Codex at the start of every session"
+2026-12-24T13:52:21Z,zeaipc,0.1.0,Arman Ansari <support@zeaipc.in>,MIT,7580,Official Python SDK for ZikriyonAI and ZEAIPC developer tools
+2026-12-24T13:52:36Z,tripwire-mcp,1.6.0,Mithil Pillai,Apache-2.0,3421731,Mora security gateway and auditing tools for Model Context Protocol servers
+2026-12-24T13:52:41Z,arabic-match,0.6.0,Saad Alshamrani,MIT,28222,"Arabic text normalization and fuzzy matching: spelling variants, typos, wrong keyboard layout, and Arabic/English names (Mohammed = محمد)"
+2026-12-24T13:57:31Z,trustbolt-ai,0.0.1,TrustBolt,Proprietary,7250,TrustBolt AI Early Access CLI — check TrustBolt endpoint reachability.
+2026-12-24T13:58:17Z,silex-blast-radius,0.2.0,Silex AI,Apache-2.0,5310555,"See what your AI coding agents can reach. One command, local, no API key."
+2026-12-24T14:02:56Z,pyscan-tcp,1.0.0,Ahmad Zafar,MIT,18573,Fast multithreaded TCP connect port scanner
+2026-12-24T14:03:03Z,humannode-teams-mcp,0.11.0,,MIT,5964,Local MCP server for private human review of approved synthetic cases
+2026-12-24T14:07:40Z,django-backroom,0.1.0b2,Vasil Vangelovski,MIT,6131689,A modern Django admin built on Turbo and Stimulus
+2026-12-24T14:17:39Z,selfkeeper,0.2.2,Claudia Kitova,MIT,2047396,"Reclaim your data: one page of your life from your photos, chats and posts, and answers from your own records."

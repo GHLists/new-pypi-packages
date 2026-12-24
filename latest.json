@@ -1,34 +1,27 @@
 {
   "list": {
-    "count": 46,
-    "from": "2026-12-24T12:20:20.137489Z",
-    "path": "data/new-packages-2026-12-24T13-18-57-965319Z.csv",
-    "to": "2026-12-24T13:18:57.965319Z"
+    "count": 40,
+    "from": "2026-12-24T13:18:57.965319Z",
+    "path": "data/new-packages-2026-12-24T14-20-32-634191Z.csv",
+    "to": "2026-12-24T14:20:32.634191Z"
   },
   "pending": [
     {
-      "attempts": 1,
-      "created_at": "2026-12-24T12:32:25Z",
-      "package": "nitro-python",
-      "since": "2026-12-24T12:20:20.137489Z",
-      "version": null
-    },
-    {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-24T11:32:00Z",
       "package": "tg-flash-cloud-104",
       "since": "2026-12-24T11:19:32.520312Z",
       "version": "0.1.0"
     },
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-24T10:52:21Z",
       "package": "tg-flash-cloud-99",
       "since": "2026-12-24T10:20:39.487865Z",
       "version": "0.1.1"
     }
   ],
-  "serial": 45657574,
+  "serial": 45660303,
   "source_truncated": false,
-  "window": "2026-12-24T13:18:57.965319Z"
+  "window": "2026-12-24T14:20:32.634191Z"
 }
