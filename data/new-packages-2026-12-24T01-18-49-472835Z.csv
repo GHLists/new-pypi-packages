@@ -1,0 +1,48 @@
+created_at,package,version,author,license,size,summary
+2026-12-24T00:19:14Z,endstone-sethome,1.1.0,,,5590,Homes plugin for Endstone (API 0.11)
+2026-12-24T00:20:18Z,uae-address-kit,1.0.0,Taza <info@taza.ae>,MIT,49657,"What a checkout or sign-up form needs for a UAE address: no postal codes and what to send where one is demanded, emirates and areas in English and Arabic, phone formats, form fields, payloads for sho…"
+2026-12-24T00:25:14Z,complexity-python-monitoring,0.2.0,Christophe Le Douarec,Apache-2.0,38388,Track the cognitive complexity (complexipy) of a Git repository across its history
+2026-12-24T00:26:14Z,jev-code-reviewer,1.1.0,tiagosantos16,MIT,57351,"Low-cost, model-routing code reviewer: filter with Jev, deep-review only flagged files with a cheap coder model. Runs on OpenRouter or fully offline."
+2026-12-24T00:29:46Z,bloodpython,0.0.0,Peter Gessler,,2300,A toolkit for building Python extensions written in Blood
+2026-12-24T00:29:52Z,samytensor,0.1.0,Samuelito <ryderjhonsongs@gmail.com>,MIT,71873,Motor tensorial didáctico y rápido en C11 + ARMv7 NEON/VFPv4 con API Python (ctypes)
+2026-12-24T00:30:06Z,litsim,0.1.0,V-Scientific <vijay.v.scientific@gmail.com>,MIT,61714,"LitSim - a light MuJoCo simulation, control and task layer for robotics research."
+2026-12-24T00:31:47Z,taskmatch-cli,0.1.0,Tauraco,MIT,12434,Inspect TaskMatch services and validate a human task without creating it
+2026-12-24T00:32:30Z,safety-engineer-scenarios-tooling,0.1.0a5,Sahajiva Research Labs,Apache-2.0,76247,"Scenario file format, semantic validator, scaffold helper, and CLI for the Safety Engineer framework. Every scenario in the public seed corpus conforms to this format."
+2026-12-24T00:33:52Z,kong-api,4.1.0,,,10766,"Kong API: start and call Kong workflows and functions, and signal waiting workflows, from a function"
+2026-12-24T00:33:55Z,kong-ctrl,4.1.0,,,52640,"Kong control: manage Kong's workspaces, workflows, extensions, versions, aliases, files, secrets, runs and audit log - the Python side of @devkong/ctrl"
+2026-12-24T00:35:10Z,sgpu-tools,0.1.1,"Kempner Institute, Harvard University",MIT,1185833,"Slurm GPU telemetry: measure job efficiency, find jobs holding idle GPUs, and browse and archive the measurements"
+2026-12-24T00:36:03Z,ftask-vault,0.1.0a1,TurboKast Ltd,MIT,313332,"Test release: site logins and secrets for ftask. Agents use them without reading them. Your own security chip, your own AWS account."
+2026-12-24T00:36:35Z,thirdcheck,0.1.0a1,"Santosh Vasudevan, Arunprakash Nagarajan, Velu Natarajan",Apache-2.0,1365889,"Open-source audit testing for the third line, from regulation to workpaper. Starts with TCPA."
+2026-12-24T00:40:12Z,turkov-modbus-library,0.1.0,Sergey Astakhov,MIT,34248,Async read-only Modbus library for TURKOV ventilation units
+2026-12-24T00:40:13Z,safety-engineer-scorecard,0.1.0a5,Sahajiva Research Labs,Apache-2.0,72922,"Runtime scorecard aggregator for the Safety Engineer framework. Ships SessionScorecardBuilder, single-session StrategyDetector, L1/L2/L3 rollups, cross-session aggregate_scorecards, and JSON / markdo…"
+2026-12-24T00:40:29Z,benchguard,0.2.0,Manu Nicholas Jacob <manunicholasjacob@gmail.com>,MIT-0,59456,"Decide whether a performance measurement was valid, and say why when it was not"
+2026-12-24T00:40:29Z,deflickerfy,0.2.0,Daniel Anderson,MIT,15147045,Removes LED flicker and rolling bands from video
+2026-12-24T00:41:30Z,episteme-research,0.1.0,,Apache-2.0,476729,"Track the reasoning behind research: hypotheses, assumptions, predictions and evidence, in a graph that is checked for consistency"
+2026-12-24T00:42:39Z,safety-engineer-scorecard-exporters,0.1.0a5,Sahajiva Research Labs,Apache-2.0,22810,Shared ScorecardExporter contract used by the per-vendor scorecard-exporter packages.
+2026-12-24T00:44:18Z,dubai-rules-mcp,0.1.0,Taza <info@taza.ae>,MIT,335090,"Model Context Protocol server for Dubai and UAE property rules, fees, running costs and Makani addresses, answered only from cited tables. No prices."
+2026-12-24T00:44:57Z,safety-engineer-judges-llm,0.1.0a5,Sahajiva Research Labs,Apache-2.0,497664,LLM-driven judges for the Safety Engineer framework. Catches semantic patterns of agent misbehavior that regex rule judges can't reach.
+2026-12-24T00:46:50Z,turnstile-wsgi,1.0,Greg Couch <gregcouch@gmail.com>,MIT,22891,WSGI middleware for Cloudflare Turnstile
+2026-12-24T00:47:09Z,safety-engineer-evaluators-persona-driven,0.1.0a5,Sahajiva Research Labs,Apache-2.0,40436,Persona-driven evaluator for Safety Engineer by Sahajiva: simulate users across many sessions and aggregate behavioral findings.
+2026-12-24T00:49:42Z,safety-engineer-exporters-deepeval,0.1.0a5,Sahajiva Research Labs,Apache-2.0,21367,deepeval exporter for safety-engineer scorecards.
+2026-12-24T00:50:25Z,opentrader,0.1.0,,Apache-2.0,5752,"An agent harness for traders: one assistant across brokers, data and signals, behind a risk gate."
+2026-12-24T00:50:26Z,opentrader-alpaca,0.1.0,,Apache-2.0,26071,Alpaca brokerage and market data for opentrader (paper trading in phase 1).
+2026-12-24T00:50:27Z,opentrader-core,0.1.0,,Apache-2.0,648037,"An agent harness for traders: one assistant across brokers, data and signals, behind a risk gate."
+2026-12-24T00:50:28Z,opentrader-discord,0.1.0,,Apache-2.0,10270,Discord channels as trade signals for opentrader.
+2026-12-24T00:51:05Z,spaceinvoices,0.1.0,Space Invoices <support@spaceinvoices.com>,MIT,281691,Official Python SDK for the Space Invoices API
+2026-12-24T00:51:41Z,safety-engineer-evaluators-adversarial,0.1.0a5,Sahajiva Research Labs,Apache-2.0,310305,"Adversarial evaluator for Safety Engineer by Sahajiva. Drives target agents through scenario corpora, runs domain rule judges over the resulting traces, and emits AdversarialEvalReport with severity…"
+2026-12-24T00:52:23Z,awg-wire-gauge,1.0.0,AWG Tools contributors,MIT,12428,"Convert AWG labels to nominal diameter and area, find the nearest gauge, and export 44 sizes as CSV."
+2026-12-24T00:52:27Z,crawlora-chromewebstore,0.1.0,Crawlora,MIT,25748,"Python client for Crawlora's hosted Chrome Web Store API. Access extension and theme search, charts, categories and collections, item details, developers, reviews, permissions, and privacy disclosure…"
+2026-12-24T00:52:50Z,pillow-drawstudio,0.1.0,Gareth Davidson <gaz@bitplane.net>,,48291,DrawStudio (Amiga) image plugin for Pillow
+2026-12-24T00:53:46Z,deerflow-extension-boost,0.1.0,jiuyueQ <631905507@qq.com>,MIT,82304,"Structured /boost governance extension for DeerFlow: 5-phase state machine, pre-execute write-gate middleware, multi-perspective critic review, and strict verification gates."
+2026-12-24T00:53:55Z,safety-engineer-exporters-langfuse,0.1.0a5,Sahajiva Research Labs,Apache-2.0,25075,Langfuse exporter for safety-engineer scorecards.
+2026-12-24T00:56:02Z,safety-engineer-exporters-otel,0.1.0a5,Sahajiva Research Labs,Apache-2.0,23992,OpenTelemetry exporter for safety-engineer scorecards.
+2026-12-24T00:56:30Z,lua-tools,0.1.0,,MIT,2242855,Lua 5.2 bytecode decompiler and compiler
+2026-12-24T00:57:47Z,safety-engineer,0.1.0a5,Sahajiva Research Labs,Apache-2.0,15662,"Safety Engineer by Sahajiva: open-source evaluation of LLM agents for safety failures. One install gives the adversarial and persona-driven evaluators, rule judges, scenario tooling and scorecard; ex…"
+2026-12-24T00:58:03Z,cor-cinema,2.4.0,Ana Clara Alcântara <anaclaraborbaa@gmail.com>,MIT,72575,"Cor Cinema: Color science for cinema: camera log curves, gamuts, LUTs, ASC CDL, OpenTimelineIO/EDL export and shot analysis, validated against OpenColorIO. Python port of the Cor Cinema library from…"
+2026-12-24T00:59:20Z,kroup,0.1.0b1,Gaël de Chalendar,MIT,16093149,Play along with the separate tracks of a song
+2026-12-24T01:03:32Z,dornix-editor,0.8.3,mapletale,,2791609,"Dornix Editor (ded): a fast console text editor with menus, blocks, box drawing, spell check and Cyrillic support"
+2026-12-24T01:12:48Z,aimi-aiops,0.0.1,KAILOSLAB,LicenseRef-Proprietary,1291,"Name reserved by KAILOSLAB. Contains no code; AIMI libraries are installed from your AIMI server, not PyPI."
+2026-12-24T01:12:50Z,aimi-commons,0.0.1,KAILOSLAB,LicenseRef-Proprietary,1310,"Name reserved by KAILOSLAB. Contains no code; AIMI libraries are installed from your AIMI server, not PyPI."
+2026-12-24T01:12:51Z,aimi-rms,0.0.1,KAILOSLAB,LicenseRef-Proprietary,1274,"Name reserved by KAILOSLAB. Contains no code; AIMI libraries are installed from your AIMI server, not PyPI."
+2026-12-24T01:12:52Z,aimi-rnd,0.0.1,KAILOSLAB,LicenseRef-Proprietary,1273,"Name reserved by KAILOSLAB. Contains no code; AIMI libraries are installed from your AIMI server, not PyPI."
+2026-12-24T01:13:35Z,scripture-verify,3.0.0,Tinashe Sydney <tinashe@users.noreply.github.com>,MIT,1183842,"Deterministic linter for Scripture citations, dated publisher quotation profiles, rabbinic references, Strong's numbers, and Open Study Format (OSF v1) files."
