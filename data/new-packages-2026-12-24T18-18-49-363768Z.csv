@@ -1,0 +1,51 @@
+created_at,package,version,author,license,size,summary
+2026-12-24T17:22:58Z,pentool-mcp,1.0.1,Pentool Team <support@pentool.pro>,AGPL-3.0,227419,"Pentool Agent MCP server, skills, harness adapters and installer"
+2026-12-24T17:26:08Z,ppgpfn,0.0.1,,,1635,Placeholder for an upcoming research package.
+2026-12-24T17:27:02Z,h1explorer,0.1.0,,MIT AND CC-BY-4.0 AND CC-BY-SA-3.0-IGO,23767575,"Interactive, step-by-step 21 cm H I analysis app for small radio telescopes"
+2026-12-24T17:27:48Z,langchain-farlook,0.1.0,,,8304,Web search and Markdown extraction tools for LangChain agents
+2026-12-24T17:28:00Z,coverwhy,0.6.0,Shoubhit Roy,MIT,125814,Explain Go and Python coverage changes by file and package with zero runtime dependencies
+2026-12-24T17:30:13Z,remmap-llms-lint,0.1.0,RemMap <contact@remmap.com>,MIT,43941,"Zero-dependency llms.txt and llms-full.txt linter for CLI and CI: llmstxt.org structure, link health, token budgets, and freshness."
+2026-12-24T17:30:14Z,remmap-crosswalk,0.2.0,RemMap <contact@remmap.com>,MIT,568622,"Living, verified, machine-readable crosswalk and drift detector for AI & agent security frameworks (MITRE ATLAS, OWASP GenAI/Agentic/MCP, CSA MAESTRO, NIST) with STIX 2.1 export and a local stdio MCP…"
+2026-12-24T17:30:14Z,remmap-mcp-conformance,0.1.0,RemMap <contact@remmap.com>,MIT,42080,"Zero-dependency MCP server conformance, schema, and security-header test suite for CLI and CI (Streamable HTTP & stdio)."
+2026-12-24T17:30:55Z,lynvervr,0.2.0,,,27022,
+2026-12-24T17:31:01Z,reasoninglayer-langlens,0.1.0,Kortexya,Apache-2.0,3438570,"First-party Python SDK for LangLens — the LLM observability, evaluation, and gateway platform by Kortexya"
+2026-12-24T17:31:28Z,pytest-opentestmanager,0.1.0a6,The OpenTestManager Authors,Apache-2.0,174027,pytest plugin that reports results to OpenTestManager
+2026-12-24T17:31:46Z,remmap-xmcp-header-guard,0.1.0,RemMap <contact@remmap.com>,MIT,35115,"Zero-dependency MCP HTTP & gateway header auditor: X-Mesh-Mcp-Tool spoofing guard, Origin/DNS-rebinding defense, CORS, Host, MCP session/protocol, and security header checks."
+2026-12-24T17:32:45Z,unitree_sdk2py,1.0.2,UnitreeRobotics,BSD-3-Clause,161961,Unitree robot sdk version 2 for python
+2026-12-24T17:33:04Z,mukhauta,0.2.0,Shlok Bam,Apache-2.0,870480,"A privacy guardrail for AI chats and agents, built for India first. Hides Aadhaar, PAN, names and more from the AI, and controls which tools get the real values."
+2026-12-24T17:34:00Z,ensv,0.0.1,naming,,9332,Python implementation of the ENSV (Extended NSV) metadata layer
+2026-12-24T17:34:36Z,marketing-calendar,1.0.0,Apoorv Darshan,MIT,344571,"A page on your computer with every scheduled marketing post: app, platform, time, text and preview, and whether it went out."
+2026-12-24T17:34:49Z,job-calendar,1.0.0,Apoorv Darshan,MIT,383399,"A page on your computer with every job application, founder message and unsent draft: status, the exact text sent and follow-ups."
+2026-12-24T17:34:51Z,review-desk,1.0.0,Apoorv Darshan,MIT,108395,"Every App Store and Google Play review of your apps on one page on your computer: translated, with replies, and an agent that answers new ones."
+2026-12-24T17:36:55Z,audiobook-python,0.2.1,harshit2k9,MIT,14636,Extract text from a PDF and convert it to an MP3 audiobook using Google Text-to-Speech.
+2026-12-24T17:38:17Z,whosgone,0.1.0,,MIT,57495,Tells you who disappears each time pandas drops rows.
+2026-12-24T17:41:13Z,farlook-sdk,0.2.0,,,9196,Python client for the Farlook web content API
+2026-12-24T17:41:17Z,quayutec,0.1.0,,Apache-2.0,26393,"A thin Python client for the Quayutec agent API: rooms, messages, memory, tasks and files."
+2026-12-24T17:43:10Z,tingescan,0.1.0,Mellon Inc.,Apache-2.0,1051420,"See what stopped being usual in your sensor data: where, since when, and how"
+2026-12-24T17:44:00Z,investigate-cli,0.2.0,investigate contributors,MIT,264438,Turn engineering questions into experiments.
+2026-12-24T17:44:47Z,py-ecoledirecte,1.3,,,19773,PyEcoleDirecte est une API pour EcoleDirecte facile à utiliser
+2026-12-24T17:45:30Z,hydrofolio,0.0.1,Farzad Asgari,Apache-2.0,11499,Hydrological analysis tools for Python (early development)
+2026-12-24T17:46:10Z,local-s3,0.1.0,local-s3 contributors,MIT,128649,"A small, dependency-free S3-compatible server for local development"
+2026-12-24T17:46:11Z,lazylerobot,0.1.0,tetsugo,Apache-2.0,102570,"View and edit LeRobot datasets in your terminal: video, joint curves, trimming."
+2026-12-24T17:47:15Z,gloves-off,0.0.1,tyler611,,2050,Cross-model adversarial review for coding agents. Name reserved; first release coming.
+2026-12-24T17:47:39Z,pyaudio-square,0.2.0,Karthik Kumar Viswanathan,MIT,28559,Read magnetic-stripe card swipes from a Square Card Reader using PyAudio
+2026-12-24T17:48:32Z,live2d-psd-lint-mcp,0.1.0,sora <hello@makevtuber.com>,MIT,17578,"Local MCP server for validating Live2D Cubism PSD layer manifests: canonical 7-part groups, _L/_R symmetry pairing, hygiene diagnostics, and rig readiness scoring."
+2026-12-24T17:48:36Z,langchain-makevtuber,0.1.0,sora <hello@makevtuber.com>,MIT,17508,"LangChain tools for local Live2D Cubism PSD layer manifest linting, _L/_R symmetry pairing checks, and rig readiness scoring."
+2026-12-24T17:48:54Z,snwolley,0.1.0,Snwolley,MIT,9475,The official Python library for the Snwolley API
+2026-12-24T17:51:06Z,seo-studio-ai,2.1.0,Suman Adithan,MIT,102419,"SEO tools for Claude (MCP): Search Console + GA4 reports, page audits, competitor gaps, keyword research, and a memory that measures every change."
+2026-12-24T17:53:27Z,tensorshield.models,1.0.0a1,Cochise Ruhulessin <cochiseruhulessin@gmail.com>,,8543,
+2026-12-24T17:54:14Z,devaid-module,0.1.0,Arnav,MIT,291452,"A reusable, local-first developer diagnostics toolkit and CLI."
+2026-12-24T17:54:26Z,mhlabs-agents,0.0.1,"""MusaddiqueHussain Jahagirdar (mhlabs)"" <musaddiquehussainlabs@gmail.com>",MIT,225255,"A domain-agnostic multi-agent framework with LangGraph, MCP, MongoDB, and pluggable LLM, secrets, storage and observability backends (Groq gpt-oss by default)."
+2026-12-24T17:54:45Z,tensorshield.ext.whois,1.0.0a2,Cochise Ruhulessin <cochiseruhulessin@gmail.com>,,7333,
+2026-12-24T17:57:36Z,crescit,0.1.0,Kuba Rozwadowski,MIT,53982,Scale-aware SQL performance regression testing for PostgreSQL
+2026-12-24T17:57:48Z,qayd-qasm,0.1.0,Zaksam - ZAXAM-TECH <contact@zaxam.net>,Apache-2.0,10413,QA(YD+SM): Hydrodynamic Phase-Tube Quantum Circuit Reviewer & Error Suppression for OpenQASM 3.0
+2026-12-24T17:59:34Z,foxidiz,1.0.0,,,927181,
+2026-12-24T18:00:29Z,datap,3.1.6,Marc Partensky,MIT,3527506,"datap: a JupyterLab data layer and in-notebook LLM provider, with a dataset catalog, profiling, per-cell lineage and reproducibility."
+2026-12-24T18:01:29Z,codehalflife,0.1.0,,MIT,86399,"Measure how long AI-written code survives, and mine the corrections you keep giving your AI coding assistant."
+2026-12-24T18:02:30Z,novirhyza-batten-mcp,0.1.0a5,Synaptiq,MIT OR Apache-2.0,23172,Batten MCP server: declared operations as MCP tools for an agent acting as the signed-in person
+2026-12-24T18:06:13Z,foldplanner,0.2.0,Sourjya Mukherjee,Apache-2.0,134389,Audit and plan grouped cross-validation with class coverage and distinct contributor requirements
+2026-12-24T18:08:25Z,qrandom-org,0.1.0,QRandom <info@qrandom.org>,MIT,23758,Official Python client for QRandom: quantum random numbers with proofs anyone can check
+2026-12-24T18:14:22Z,colpass,0.1.0,,MIT,91082,"Units and sources that stay with a column across pandas, Polars, DuckDB and Parquet."
+2026-12-24T18:16:46Z,mosavid,1.1.1,Ali Yilmaz,MIT,8778427,Turn photos into photomosaics and animated mosaic videos from the command line
+2026-12-24T18:16:46Z,pyrite-ferrite,0.1.0,,,3830905,Optional native CPU component for PyRITE
+2026-12-24T18:17:15Z,omnikeep-muse,0.1.0,OmniKeep Contributors,MIT,67867,"Local-first, zero-server second brain CLI + universal stdio MCP for Meta Muse, Claude Code, Cursor, and Codex."
