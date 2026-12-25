@@ -1,0 +1,36 @@
+created_at,package,version,author,license,size,summary
+2026-12-25T21:20:46Z,dbt-iceblood,0.1.0,,MIT,45577,The iceblood adapter for dbt: models as Apache Iceberg tables
+2026-12-25T21:24:58Z,reeve-plugin-dev,1.15.0,,MIT,36080,Build Reeve plugins written in Python
+2026-12-25T21:25:02Z,reeve-plugin,1.15.0,,MIT,96084,Write Reeve plugins in Python
+2026-12-25T21:25:04Z,sable-harbor-env,0.5.0,,Apache-2.0,643919,Reproducible enterprise evidence environments for agent training and evaluation
+2026-12-25T21:25:41Z,payzu-onboarding,0.4.0,PayZu <suporte@payzu.com.br>,MIT,236635,"SDK de backend da abertura de conta PayZu: propostas, jornada por link ou embutida e callbacks."
+2026-12-25T21:25:44Z,django-calendar,0.0.1,Octolo <dev@octolo.tech>,MIT,6095,Django calendar library
+2026-12-25T21:26:06Z,skillbisect,0.2.0,,MIT,112165,"Find out which of your installed agent skills to keep, using your own repo."
+2026-12-25T21:28:28Z,palette-thief,0.1.0,Keshav Markan,MIT,33359,"Steal the colours of one picture and repaint another: k-means palettes in CIELAB, with CSS, Tailwind, GIMP and SVG export."
+2026-12-25T21:34:37Z,payzu-hub,0.1.0,PayZu <suporte@payzu.com.br>,MIT,382508,"SDK oficial Python da API PayZu Conta Hub: cobranças e saques Pix, chaves, transferências, extrato, infrações e webhooks."
+2026-12-25T21:34:39Z,payzu-exchange,0.1.0,PayZu <suporte@payzu.com.br>,MIT,109779,"SDK oficial Python da API PayZu Câmbio: compra de USDT, carteiras, retiradas, saldos e webhooks."
+2026-12-25T21:34:46Z,payzu-gateway,0.1.0,PayZu <suporte@payzu.com.br>,MIT,592663,"SDK oficial Python da API PayZu Gateway: faturas, assinaturas, planos, clientes, cartões, links de pagamento, contestações e webhooks."
+2026-12-25T21:35:39Z,kenwea-notary,0.1.0,Kenwea Protocol,MIT,55205,"See what a PyPI or npm package did when it was installed and imported in a sandbox: a signed record, verified on your machine."
+2026-12-25T21:36:45Z,remmap-bgp-audit,0.1.0,RemMap <contact@remmap.com>,MIT,46057,"Zero-dependency offline BGP & RPKI/ROA security auditor for FRR, BIRD, Cisco IOS/NX-OS, Arista EOS, Juniper Junos, and ROA snapshots with SARIF, ASFF, GitHub Action, and MCP server."
+2026-12-25T21:37:03Z,remmap-dns-audit,0.1.0,RemMap <contact@remmap.com>,MIT,51457,"Zero-dependency offline DNS security auditor for BIND zone files, named.conf, Terraform DNS, and JSON snapshots with SARIF, ASFF, GitHub Action, and MCP server."
+2026-12-25T21:37:23Z,factlabel,1.0.0,José Miguel Horcas <horcas@uma.es>,GPL-3.0-or-later,38296,Generic core of the fact labels of software models.
+2026-12-25T21:37:38Z,kenwea,0.1.0,Kenwea Protocol,MIT,7536,"The kenwea command: see the Kenwea notary's signed record of a PyPI or npm package, verified on your machine."
+2026-12-25T21:37:55Z,umlfactlabel,0.1.0,José Miguel Horcas <horcas@uma.es>,GPL-3.0-or-later,41467,UML Fact Label backend to characterize UML class diagrams.
+2026-12-25T21:50:10Z,honmono-ocr,1.0.0,Evan Davis,Apache-2.0,63904,"Small, on-device Japanese OCR for lines of printed text, vertical or horizontal"
+2026-12-25T21:51:54Z,citeprocx-styles,2026.12.25,,CC-BY-SA-3.0 AND (MIT OR Apache-2.0),5961549,The styles of the Citation Style Language (CSL)
+2026-12-25T21:52:18Z,thesmpc,1.3.1,RODMENA LIMITED,Apache-2.0,35466,"Python client of THESMPC, threshold and post-quantum signing. It verifies every key and signature itself."
+2026-12-25T21:56:24Z,alreaidy,1.0.0,Pol García Moreno,MIT,145830,"Your agent has alreAIdy read it: an MCP server that lets Claude Code and Codex read big files without spending tokens, using a local AI (Ollama)"
+2026-12-25T21:58:14Z,pyheston,0.1.0,Lorenzo Guerini <lorenzo.guerini92@gmail.com>,MIT,1222359,A Python package for Heston model option pricing.
+2026-12-25T21:58:26Z,talgir,0.0.1.dev0,Igor Michalak,AGPL-3.0-only,170263,A Python library for diagnosing and certifying numerical precision in tensor computations.
+2026-12-25T22:01:01Z,atagba-adugbo,0.1.0,Àtagbà <atagba.com@gmail.com>,MIT OR Apache-2.0,3145660,"Découpage administratif jusqu'au village : navigation, recherche tolérante aux fautes, GPS vers lieu, rattachement de noms, adresses."
+2026-12-25T22:03:21Z,eri-lang,2.8.0,,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",1198876,"Eri — a programming language for the AI era: vows, grants, examples, and sealed receipt testimony in every program. (Formerly named Ola; renamed 2026-12-21.)"
+2026-12-25T22:03:24Z,versenco-vcoin,0.1.0,Versenco,MIT,14604,vCoin server client for Versenco Python apps
+2026-12-25T22:03:30Z,siteline,0.1.0,slatecipher,MIT,400520,"A third-party, typed Python client for UniFi's APIs, Network, Protect and Site Manager, with AI tools and an MCP server"
+2026-12-25T22:03:46Z,atagba-adugbo-bj,2026.12.0,Àtagbà,ODbL-1.0,547895,"Données Adugbo Bénin : découpage administratif jusqu'au village, positions, contours."
+2026-12-25T22:05:01Z,dbguard-cli,0.1.0,DBGuard Contributors,MIT,49340,Catch dangerous Alembic database migrations before production.
+2026-12-25T22:06:07Z,loveezz-protocol,0.1.0,,,9066,FastAPI-приложение для получения списка заказов из PostgreSQL
+2026-12-25T22:10:10Z,engkit,0.1.0,,MIT,11486,Run engineering calculations on the server from Python.
+2026-12-25T22:12:09Z,contentforge,0.1.0,ContentForge contributors,,74299,"An extensible, provider-agnostic article generation engine."
+2026-12-25T22:12:42Z,trpy-cevirici,1.0.0,Alperen SAĞDIÇ,MIT,14994,Orijinal Python komutlarını engellemeden Türkçe + Python karışık kod çalıştıran ve çeviren kütüphane
+2026-12-25T22:13:00Z,bibctl,0.1.0,James Guillochon,MIT,330279,Command-line tool and MCP server for a BibDesk-style library: one .bib file and a folder of PDFs
+2026-12-25T22:18:23Z,recura,0.2.0,,Apache-2.0,623914,Open-source decision and compliance layer for failed payments. Never sends a message or moves money.
