@@ -1,20 +1,20 @@
 {
   "list": {
-    "count": 46,
-    "from": "2026-12-25T17:19:56.606396Z",
-    "path": "data/new-packages-2026-12-25T18-18-58-238341Z.csv",
-    "to": "2026-12-25T18:18:58.238341Z"
+    "count": 47,
+    "from": "2026-12-25T18:18:58.238341Z",
+    "path": "data/new-packages-2026-12-25T19-20-17-579227Z.csv",
+    "to": "2026-12-25T19:20:17.579227Z"
   },
   "pending": [
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-25T16:34:04Z",
       "package": "DW-AI-SDK",
       "since": "2026-12-25T16:18:57.097108Z",
       "version": null
     }
   ],
-  "serial": 45720777,
+  "serial": 45723040,
   "source_truncated": false,
-  "window": "2026-12-25T18:18:58.238341Z"
+  "window": "2026-12-25T19:20:17.579227Z"
 }

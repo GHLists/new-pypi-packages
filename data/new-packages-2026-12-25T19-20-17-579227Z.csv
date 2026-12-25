@@ -1,0 +1,48 @@
+created_at,package,version,author,license,size,summary
+2026-12-25T18:19:12Z,brokenpage,0.1.0,Paulo Henrique de Souza Gomes,MIT,28494,Damages a saved page in thousands of small ways and reports when your scraper returns wrong data without failing.
+2026-12-25T18:19:12Z,pyjuicebox,0.4.0,,MIT,15057132,Async Python bindings for the Juicebox Rust SDK for PIN-protected secret storage and recovery
+2026-12-25T18:19:42Z,lasermedia,0.2.0,Scott Prahl <scott.prahl@oit.edu>,MIT,2292546,Absorption and fluorescence spectra of laser materials
+2026-12-25T18:22:21Z,futures-session-toolkit,0.2.0,,MIT,40769,"Dependency-free tools for futures analytics, backtesting, and drawdown replay"
+2026-12-25T18:22:49Z,rtsp-server,0.1.0,,MIT,28025,RTSP 1.0 (RFC 2326) server library
+2026-12-25T18:23:29Z,datoso-fetch-internetarchive,2.0.0b4,Lacides Miranda <laromicas@hotmail.com>,MIT License,10061,Download the DAT packs of archive.org for the seeds of datoso.
+2026-12-25T18:24:30Z,rcqr,0.1.0,,MIT,83867,"QR Code, but more reliable with colors"
+2026-12-25T18:25:59Z,norain4,0.0.0,,,6562,Compose virtual devices and check plugin bindings offline for Norain 4
+2026-12-25T18:27:03Z,math-ops-simple-calc-123,0.1.1,,MIT,3628,A simple math operations package
+2026-12-25T18:28:34Z,kuro-veil,0.2.0,Gabriel-nux,MIT,303708,"100% offline PII & secrets sanitizer CLI for prompts, logs, CSVs, and SQL dumps, with reversible local unmapping."
+2026-12-25T18:29:07Z,samebut,0.1.0,SnowDiablo,MIT,45594,"Two values look the same but are not equal? Get the reason in plain words, for one pair or two whole lists."
+2026-12-25T18:32:12Z,manas-dev-engine,1.0.2,Manas Development Team,,800244,"Manas: Autonomous AI Software Development Engine, Multi-Agent Swarm, & MCP Server"
+2026-12-25T18:32:35Z,mcp-replay,0.1.1,,MIT,50510,Record and replay MCP (Model Context Protocol) stdio sessions as deterministic mock servers.
+2026-12-25T18:36:51Z,crawlora-chewy,0.1.0,Crawlora,MIT,27770,"Python client for Crawlora's hosted Chewy API. Access pet product search and details, brands, categories, facets, inventory, variants, identifiers, reviews, and questions."
+2026-12-25T18:40:35Z,num-prettify,1.0.5,Hiruja Edurapola,MIT,14024,Prettify numbers in Python
+2026-12-25T18:44:28Z,bot-daemonize,0.1.0,Gerrit Beine <mail@gerritbeine.com>,BSD-3-Clause,67588,A small framework for bots that provision systems from an LDAP directory
+2026-12-25T18:44:48Z,agentblind,0.8.0,Shahab Zebari,MIT,40893,"Keep secrets out of AI agent context: agents work with secret names, never values."
+2026-12-25T18:45:05Z,xwire-agent,0.1.0,,AGPL-3.0-only,92473,"Write agents that watch cameras, and see what they find in xwire."
+2026-12-25T18:49:08Z,crewai-receiptedit,0.1.0,ReceiptEdit <hello@receiptedit.com>,MIT,19360,"CrewAI tools for ReceiptEdit, the free receipt maker and invoice generator: make receipts and invoices, look up US sales tax by ZIP and VAT rates."
+2026-12-25T18:49:22Z,langchain-receiptedit,0.1.0,ReceiptEdit <hello@receiptedit.com>,MIT,27446,"LangChain tools for ReceiptEdit, the free receipt maker and invoice generator: make receipts and invoices, look up US sales tax by ZIP and VAT rates."
+2026-12-25T18:50:00Z,suitesmith,0.1.0,Dima Rozinski,MIT,109323,Turn Playwright codegen recordings into pytest tests that fit your project
+2026-12-25T18:53:11Z,rooflab,0.6.3,scientist42-lab <scientist42-lab@users.noreply.github.com>,MIT,2423466,"rooflab: Zero-dependency hardware-roofline, telemetry, spill-audit, and statistical A/B benchmarking toolkit for GPU/CPU workloads (with full LLM/VLM/OCR inference support)."
+2026-12-25T18:53:24Z,learnus-sdk,0.1.0rc1,LearnUs SDK contributors,MIT,3184654,Unofficial read-only LearnUs SDK with a Rust core
+2026-12-25T18:53:56Z,sbom-field-check,0.1.0,LegacyMind GmbH,Apache-2.0,94378,"BSI TR-03183-2 field coverage of CycloneDX and SPDX SBOMs, per component, offline."
+2026-12-25T18:55:46Z,heal-mcp,0.1.0a1,,MIT,15547,Evidence-based Playwright locator repair over MCP
+2026-12-25T18:56:43Z,enforra-guard,0.1.1,Enforra <hello@enforra.com>,Apache-2.0,61455,"Checks every tool call of an AI agent with Enforra before it runs: allow, block, or ask a person."
+2026-12-25T18:58:36Z,remmap-tls-audit,0.1.0,RemMap <contact@remmap.com>,MIT,53107,"Zero-dependency TLS, X.509 certificate chain, PKI, mTLS, and server TLS config auditor for CLI, CI, and AI agents."
+2026-12-25T18:58:51Z,gametheorykit,0.1.0,A. S. Amari Rabah,MIT,72139,"Game theory in Python: equilibria for any number of players, people that make mistakes, and populations that evolve"
+2026-12-25T18:59:25Z,ask-chatgpt,0.1.0,,MIT,33757,"Ask ChatGPT from your terminal, Claude Code, or any MCP client, through your own signed-in Chrome."
+2026-12-25T19:01:07Z,fincrypt,0.1.0,Vasu Koduri,Apache-2.0,135058,"Field-level encryption for data and ML pipelines with per-customer keys and crypto-shredding: erase a customer from every file, backup and training set by destroying one key."
+2026-12-25T19:05:48Z,deeds-mcp,0.3.1,maxellmilay,MIT,84049,"MCP server to read, check, simulate, draw and create circuits for the DEEDS (Deeds-DcS) digital circuit simulator."
+2026-12-25T19:07:22Z,ailee-interop,1.0.0,AILEE Protocol Contributors,MIT,105901,Standalone external interoperability SDK and conformance CLI for AILEE Runtime Protocol Wire Spec v1
+2026-12-25T19:08:11Z,ahang,0.2.0,Mohammad Sameer,GPL-3.0-only AND OFL-1.1 AND 0BSD,9203004,"Scansion (aruz, taqti) and rhyme (qafiya) of Urdu poetry: a Python library, command, web app and MCP server"
+2026-12-25T19:08:18Z,finact,0.2.0,Vasu Koduri,Apache-2.0,130366,"Security testing for AI agents in banking: checks whether LLM agents with banking tools can be manipulated into unauthorized transfers, account takeover, step-up bypass or acting on injected instruct…"
+2026-12-25T19:08:58Z,ignore-walk,0.0.3,,MIT,150821,"Walk directory trees, filter files using version control ignore rules, and explain matches."
+2026-12-25T19:10:54Z,brom-robust-tracking-ideas,0.1.0,Wrench Robotics,MIT,23952,"Tracking controllers that fill brom_drake roles, starting with ARMOUR's robust passivity-based controller."
+2026-12-25T19:11:34Z,uremot,0.1.0,Uremot,Apache-2.0,251098,"Hire AI agents from your own program, send them work and get answers your code can use."
+2026-12-25T19:12:47Z,sql-rewrite-scorecard,1.4.1,Zuhal Karadavut,Apache-2.0,133534,"Finds SQL rewrites that change rows when a column is NULL, such as NOT IN to NOT EXISTS. Reads SQLite and PostgreSQL schemas. Rules proved in Lean 4."
+2026-12-25T19:12:49Z,emeans-hcwolfe,0.0.1,hcwolfe,MIT,34377,"NumPy clustering with K-means, mini-batch K-means, and exponentially weighted EMeans."
+2026-12-25T19:12:52Z,oxiport-linkify-it-py,0.1.0,,MIT,2418552,Rust-powered drop-in replacement for linkify-it-py
+2026-12-25T19:13:09Z,tsune,0.0.1,,MIT,1526,Placeholder. Coming soon.
+2026-12-25T19:13:58Z,contexto-proxy,0.6.0,VentureForgre,MIT,1653529,Local proxy that keeps Claude Code and Codex sessions under a token bound so they never compact; old turns stay on disk and the model reads them back over MCP.
+2026-12-25T19:14:43Z,tidesort,0.2.0a1,Ben Dichter,MIT,75270,"Drift-aware spike sorter for high-density probes (research prototype, written by an AI model)"
+2026-12-25T19:16:05Z,mascaron-player,0.1.0,,Apache-2.0,44610,"Shows a living face made of dots: in Qt, in pictures and in video"
+2026-12-25T19:16:07Z,mascaron,0.1.0,,Apache-2.0,7188201,Turn a portrait photo into an animated 3D face made of dots
+2026-12-25T19:16:43Z,pdf-probe,0.6.0,Maxim Shilo <maximshilo.dev@gmail.com>,Apache-2.0,418277,"Turn PDFs into token-efficient Markdown for AI agents, containing only what a person would see: hidden and injected content is detected, explained and removed."
+2026-12-25T19:18:13Z,remmap-firewall-audit,0.1.0,RemMap <contact@remmap.com>,MIT,67301,"Zero-dependency offline auditor for iptables, nftables, ufw, pf, and AWS/Azure/GCP security groups, with SARIF, a GitHub Action, and an MCP server."
