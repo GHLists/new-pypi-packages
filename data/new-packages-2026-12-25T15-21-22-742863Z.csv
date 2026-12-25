@@ -1,0 +1,43 @@
+created_at,package,version,author,license,size,summary
+2026-12-25T14:24:10Z,idemcore-braintrust,0.1.0,Idemcore <dev@idemcore.net>,Apache-2.0,52460,"Braintrust experiment, eval logging, and tracing integration for Idemcore inference with signed receipt verification."
+2026-12-25T14:24:15Z,idemcore-phoenix,0.1.0,Idemcore <dev@idemcore.net>,Apache-2.0,59832,Arize Phoenix / OpenInference tracing and evaluation integration for Idemcore inference with signed receipt verification.
+2026-12-25T14:24:19Z,idemcore-langsmith,0.1.0,Idemcore <dev@idemcore.net>,Apache-2.0,55949,"LangSmith tracing, run metadata, and feedback integration for Idemcore inference with signed receipt verification."
+2026-12-25T14:24:23Z,idemcore-opik,0.1.0,Idemcore <dev@idemcore.net>,Apache-2.0,60538,"Comet Opik tracing, span metadata, and feedback-score integration for Idemcore inference with signed receipt verification."
+2026-12-25T14:24:27Z,auditduck,0.1.0,"""Private.coffee Team"" <support@private.coffee>",MIT,58813,"Run pip-audit, osv-scanner and npm audit with one ignore list that stays visible"
+2026-12-25T14:24:29Z,household-heating-flexibility,0.1.1,Reda El Makroum,MIT,314953,Simulation of household-level demand response in district-heated apartment buildings
+2026-12-25T14:25:18Z,youtube-dataset-downloader,0.1.1,Suprsonic <support@suprsonic.ai>,MIT,52581,"Download the clips of a YouTube video or audio dataset: AudioSet, VGGSound, Kinetics, MusicCaps, AudioCaps, YouCook2, ActivityNet, Panda-70M, or your own list of ids with start and end times. Goes on…"
+2026-12-25T14:25:19Z,buildclue,0.1.0,,MIT,6432411,"Finds how to build a web project: framework, install and build commands, output folder, Node version"
+2026-12-25T14:27:42Z,twinklecalc,0.1.0,,,1206,
+2026-12-25T14:30:13Z,ratch-sarif,0.1.0,Wangyu,Apache-2.0,24685,Convert ratch JSON reports to SARIF 2.1.0 and GitHub workflow-command annotations
+2026-12-25T14:38:24Z,mcp-a2a-lint,0.1.1,Afreed007 <afreed0076@gmail.com>,"MIT License Copyright (c) 2026 agentlint contributors Permission is hereby granted, free of charge,…",28532,"Fast, offline linter, contract tester, and breaking-change detector for MCP tool schemas and A2A Agent Cards."
+2026-12-25T14:39:14Z,eprj3-doctor,1.1.0,naixi000777,MIT,1096520,EPRJ3 Doctor · 改版验收与基线回归 — 面向嘉立创 EDA 专业版工程的声明式硬件验收、语义基线与改版回归工具
+2026-12-25T14:41:25Z,localaiscore,0.1.0,Looks Einkaufs & Verwaltungs GmbH <hello@localaiscore.com>,MIT,9236,"Client for Local AI Score: how often ChatGPT, Claude and Perplexity name a local business. No dependencies."
+2026-12-25T14:42:18Z,xrocket-pay-sdk,0.4.1,,MIT,459071,"Lightweight, typed Python clients for the current xRocket Pay REST API."
+2026-12-25T14:46:56Z,uibc,0.1.0,Xinghua Zhao,Apache-2.0,25980,"The vocabulary and report shape that makes two agent-receipt readers comparable: four structure verdicts, five gate verdicts, deterministic reason codes."
+2026-12-25T14:47:09Z,lisaba-envelope,0.1.0,Kionowo <support@lisaba.dev>,Apache-2.0,20730,"Read the error envelope the licensing engine and the gateways answer with: the sentence for a person, the code to branch on"
+2026-12-25T14:47:12Z,firefly-transitfit,0.71.0,Stephen Charles,GPL-3.0-only,11164955,"Fits the transits of exoplanets from TESS, JWST, HST, Kepler, K2 and CHEOPS with TransitFit, given only the name of a planet."
+2026-12-25T14:50:31Z,marmotta,0.1.0,Gwenolé Quellec,BSD-3-Clause,52700,Resumable execution and monitoring of independent processing units
+2026-12-25T14:51:01Z,sheetsdata,0.1.0,Octoco Ltd <support@sheetsdata.com>,MIT,22370,"Electronic component datasheets as data: pinouts, ratings, specs, stock and design checks, with page citations."
+2026-12-25T14:54:12Z,eversource-api,0.2.0,,MIT,110920,Unofficial async client for Eversource usage and electricity rates
+2026-12-25T14:54:37Z,ignorant-machine,0.0.1,"Machina Ratiocinatrix <machina.ratio@gmail.com>, Alexander Fedotov <alex.fedotov@aol.com>",,49728,A machine that is ignorant.
+2026-12-25T14:56:56Z,aiwb-tools,0.1.0,,Apache-2.0,20365,Install and verify project-scoped AI Workbench Skills
+2026-12-25T14:57:41Z,pseudo-splp,0.1.0,SPLP Contributors,"MIT License Copyright (c) 2026 SPLP Contributors Permission is hereby granted, free of charge, to a…",43197,"Clean, exact-certificate prototype of Strongly Polynomial Linear Programming (SPLP)"
+2026-12-25T14:57:47Z,karu-pages,0.0.3,Anto Subash <antosubash@live.com>,MIT,323059,A drag-and-drop page builder for Karu apps
+2026-12-25T14:58:19Z,playwright-local-bridge,1.66.0.1,,Apache-2.0,176246908,"Playwright Local Bridge, an independent Playwright Python build"
+2026-12-25T15:00:58Z,avallaka-perlin,1.0.0,Jérôme Dumonteil <jerome.dumonteil@gmail.com>,MIT,574385,Cython Perlin simplex noise and map generation library
+2026-12-25T15:04:55Z,rapidaffine,0.1.0,Siming Huang <shuang886@connect.hkust-gz.edu.cn>,LicenseRef-Biopython-License-Agreement,2479928,Exact SIMD-accelerated pairwise affine-gap alignment and batch scoring
+2026-12-25T15:05:26Z,schema-truth,0.1.0,,MIT,5898400,"Generate Pydantic models from JSON Schema and OpenAPI documents, in Rust"
+2026-12-25T15:08:45Z,hypernova-api,0.0.1,,MIT,15228,Client for the Hypernova Public API
+2026-12-25T15:08:52Z,gpuwm-native,3.1.0,,Apache-2.0,101655753,"Prebuilt native programs for gpuwm: GRIB and NetCDF readers, the download backbone, the map renderer and the physics libraries"
+2026-12-25T15:13:34Z,dxfcheck,1.4.0,Tuna Şahin <contact@tunasahin.com>,MIT,66635,"Check a 2D DXF before it goes to the laser or the CNC router, from Python, the command line or Claude"
+2026-12-25T15:14:00Z,pydalionapimqtt,0.1.0,Technologies BACMOVE Inc.,MIT,35412,Python library for the MQTT interface of the DALION DALI gateway
+2026-12-25T15:14:16Z,aethervec,0.1.0,,MIT,66881,Plug-and-play vector database engine built from scratch in plain Python
+2026-12-25T15:15:38Z,epistegraph,0.1.0,Alper Sarıtaş,MIT,410310,"Find the passages in your own books, papers and notes that a question rests on."
+2026-12-25T15:17:32Z,bumble-worm,0.0.0a0,,,1039,
+2026-12-25T15:17:33Z,bumbledata,0.0.0a0,,,1029,
+2026-12-25T15:17:33Z,bumbledna,0.0.0a0,,,1021,
+2026-12-25T15:17:34Z,camaro,0.0.0a0,,,1000,
+2026-12-25T15:18:39Z,ai-automation-toolkit,0.13.0,,MIT,56375,Open-source AI automation tools to help people automate everyday tasks in real life and on the internet
+2026-12-25T15:19:48Z,msw-labwatch,0.2.2,"""Lars B. Rollik"" <code@rollik.me>","BSD-3-Clause-NonCommercial Copyright (c) 2020-present, Lars B. Rollik. All rights reserved. Redistr…",63394,MurineShiftWork post-session hook for LabWatch.
+2026-12-25T15:20:03Z,msw-rce,0.2.0,"""Lars B. Rollik"" <code@rollik.me>","BSD-3-Clause-NonCommercial Copyright (c) 2025-present, Lars B. Rollik. All rights reserved. Redistr…",35273,msw camera backend for rpi-camera-ensemble: one Raspberry Pi camera ensemble as one camera group
+2026-12-25T15:20:30Z,envpatrol,0.1.0,Xan <xanarstic@users.noreply.github.com>,MIT,21097,Catch .env.example drift by AST-scanning your Python code for environment variables.
