@@ -1,27 +1,20 @@
 {
   "list": {
-    "count": 55,
-    "from": "2026-12-25T16:18:57.097108Z",
-    "path": "data/new-packages-2026-12-25T17-19-56-606396Z.csv",
-    "to": "2026-12-25T17:19:56.606396Z"
+    "count": 46,
+    "from": "2026-12-25T17:19:56.606396Z",
+    "path": "data/new-packages-2026-12-25T18-18-58-238341Z.csv",
+    "to": "2026-12-25T18:18:58.238341Z"
   },
   "pending": [
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-25T16:34:04Z",
       "package": "DW-AI-SDK",
       "since": "2026-12-25T16:18:57.097108Z",
       "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-25T14:11:37Z",
-      "package": "private-rust-python-test",
-      "since": "2026-12-25T13:18:49.951694Z",
-      "version": "0.1.0"
     }
   ],
-  "serial": 45718546,
+  "serial": 45720777,
   "source_truncated": false,
-  "window": "2026-12-25T17:19:56.606396Z"
+  "window": "2026-12-25T18:18:58.238341Z"
 }

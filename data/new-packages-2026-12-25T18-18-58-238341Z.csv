@@ -1,0 +1,47 @@
+created_at,package,version,author,license,size,summary
+2026-12-25T17:23:05Z,ldos-export,0.1.0,Fernando Injoque,MIT,17514,"Open quantum transport results from Kwant, or from plain arrays, in the ldos-scope viewer"
+2026-12-25T17:23:11Z,sroiq,0.1.1,Renzo Sanchez-Silva <renzo@tesserai.io>,Apache-2.0,31966690,"Byte-deterministic, source-certified hybrid OWL 2 DL (SROIQ(D)) ontology reasoner in pure Rust with SPARQL 1.1 and Lean 4 proof export."
+2026-12-25T17:25:56Z,nokto,0.0.1,Rithik Samanthula,MIT,6390,"Opens the Nokto Mac app, a terminal for coding agents. In early development."
+2026-12-25T17:26:51Z,safexslt,0.1.0,,MIT OR Apache-2.0,16391576,"Memory-safe XSLT 1.0 processor: sxsltproc, a replacement for xsltproc"
+2026-12-25T17:27:51Z,t3-modes,0.1.0,Hayden Luckenbach,MIT,134159,"Composable, persistent runtime modes for Claude Code, Codex, Antigravity, OMP, and Pi (standalone or inside T3 Code)."
+2026-12-25T17:29:18Z,lagrank,0.8.5,Edward Herranz,MIT,189725,Lag-pair rank tests for unit roots: a two-sided unit-root test from Johansen's rank test on a series and its own lag
+2026-12-25T17:30:10Z,open-agent-governance,0.1.0,Ruiqi Tan,MIT,21855,Open source AI agent governance toolkit for provenance and protected files.
+2026-12-25T17:30:18Z,swarmauri_tracing,0.1.0,Jacob Stewart,Apache-2.0,27410,"Trace calls, variables and chains in memory."
+2026-12-25T17:30:32Z,swarmauri_utils_image,0.1.0,Jacob Stewart,Apache-2.0,28562,"Convert images between Pillow objects, local files, Base64 and HTTP URLs."
+2026-12-25T17:30:45Z,muundo-client,0.1.0,Kionowo,Apache-2.0,17922,Thin HTTP client for the muundo analysis server (muundo-server)
+2026-12-25T17:33:06Z,raclette,0.1.1,cheesege,Apache-2.0,78392,Scrape transaction data from Taiwanese bank and payment app notifications
+2026-12-25T17:33:07Z,ivotrace,0.1.0,Ivoli,MIT,463507,"Open-source data provenance engine: column-level lineage from your code, impact analysis and audit evidence."
+2026-12-25T17:33:57Z,hinglish-srt-fix,0.1.0,Abhay Kumar <jainabhay317@gmail.com>,MIT,26734,"Clean, normalize, re-wrap, and fix timing for Hinglish (Romanized Hindi + English) SRT subtitles."
+2026-12-25T17:35:13Z,openfiqh,0.2.3,Mahmut <dev@openfiqh.org>,MIT,928017,"Open-source Comparative Fiqh & Islamic Jurisprudence SDK for developers (Hanafi, Maliki, Shafi'i, Hanbali)"
+2026-12-25T17:36:02Z,oxiport-pathspec,0.1.0,,MPL-2.0,2616412,Rust-powered drop-in replacement for pathspec
+2026-12-25T17:36:03Z,frangi-gpu,0.1.0,Helya Goharbavang,"MIT License Copyright (c) 2022-2026 Helya Goharbavang Permission is hereby granted, free of charge,…",25109,"3D Frangi vesselness filter on the GPU (CUDA), with a CPU version"
+2026-12-25T17:38:49Z,anybatch,0.0.1,vasilypht,Apache-2.0,353680,"vLLM-style serving for non-LLM models: OCR, YOLO, classifiers and classic ML with async dynamic batching"
+2026-12-25T17:38:49Z,anybatch-client,0.0.1,vasilypht,Apache-2.0,50473,"Python client for anybatch servers: typed results, sync and async"
+2026-12-25T17:41:44Z,tvguideapi,1.0.1,TV Guide API,MIT,40074,"Python client for the TV Guide API: worldwide TV listings, what is on now, sport on TV and schedule history for 250 countries."
+2026-12-25T17:42:02Z,omnifinan,1.0.0,Dongkai <dongkai001@e.ntu.edu.sg>,MIT,589114,Market data and reproducible quantitative research tools
+2026-12-25T17:44:43Z,runcrate-ray,0.1.0,Runcrate <support@runcrate.ai>,MIT,123750,"Ray cluster launcher and autoscaler external NodeProvider for Runcrate, an AI cloud"
+2026-12-25T17:45:14Z,maintainer-desk,1.4.2,Thang Luu,Apache-2.0,167141,Offline auditor and reversible defense kit for repository governance and GitHub Actions risk
+2026-12-25T17:45:37Z,dalal-agent,0.7.0,,MIT,2259650,Dalal(agent): a console AI agent and MCP client
+2026-12-25T17:45:52Z,grpc-gateway-python,0.1.0,RustLangLatam <rust.lang.latam@gmail.com>,Apache-2.0,87527,"HTTP/JSON to gRPC transcoding for ASGI (FastAPI, Starlette, Litestar, Django, Quart), driven by google.api.http annotations"
+2026-12-25T17:46:10Z,automaton-freecad,0.1.0a2,FusedMfg,MIT,405176,Parametric MCP server for FreeCAD with closed-loop OpenCASCADE verification and ISO/ANSI engineering standards.
+2026-12-25T17:49:06Z,auto-mas-okmanager-adapter,0.1.1,"天堂麻麻, 逗芽, 悠闲小子",AGPL-3.0-or-later,466222,在 AUTO-MAS 里统一调度 OK 脚本管家的整条队列，管理项目开关、任务/实例与模拟器目标，并记录运行结果
+2026-12-25T17:52:45Z,termux-keyring-agent,0.1.1,Furkan Karanlıkoğlu,GPL-3.0-or-later,48982,ssh-agent-style encrypted Python keyring backend for Termux
+2026-12-25T17:55:22Z,twiggle,0.1.0b1,,Apache-2.0,2154259,Coordinate reusable Git worktrees for parallel coding agents
+2026-12-25T17:55:42Z,fiduswriter-llm,5.0.0,Johannes Wilm <johannes@fiduswriter.org>,AGPL-3.0-or-later,433696,A Fidus Writer plugin for LLM-powered text improvements.
+2026-12-25T17:57:05Z,nulz-telemetry,0.1.2,,MIT,95515,"Toolkit-free universal declarative telemetry definitions, codecs, derived formulas, and dynamic watch contracts"
+2026-12-25T17:57:16Z,nulz-sm2,0.1.2,,MIT,117127,"Native user-space pyusb driver, python-can backend, hardware ISO-TP, K-Line, pin mux, VBATT, and Vprog support for Scanmatik 2 / 2 Pro (SM2 Pro) USB adapters"
+2026-12-25T17:57:18Z,nulz-gsusb,0.1.1,,MIT,56782,Native pyusb driver and hardware ISO-TP transport for gs_usb / candleLight USB-CAN adapters
+2026-12-25T17:58:05Z,rotaeno-stabilizer,2.0.0,,,13258095,
+2026-12-25T18:00:12Z,harness-racing,1.1.0,Harness Racing API,MIT,76755,"Official Python SDK for the Harness Racing API: trotting and pacing racecards, results, odds, pool games, horse ratings, statistics and a full archive from 19 countries, with webhooks, live streaming…"
+2026-12-25T18:00:28Z,lebanon-data,0.2.0,Tarek Al Khatib and lebanon-data contributors,MIT,101331,"Open Lebanon administrative data (governorates, districts, localities in English and Arabic) with phone validation and LBP formatting."
+2026-12-25T18:00:53Z,atrei,1.0.0,speed4andy,MIT,999342,ATREI — self-hosted pentest tool for authorized web & network security assessments
+2026-12-25T18:03:20Z,oxiport-idna,0.1.0,,BSD-3-Clause,2830588,Rust-powered drop-in replacement for idna
+2026-12-25T18:05:54Z,flickernoise,0.1.0,A. S. Amari Rabah,MIT,152144,Low-frequency (1/f) noise of transistors and other devices: from a measurement to its traps
+2026-12-25T18:08:47Z,kleos-cli,0.1.0,Brown Beckley <brownbeckley94@gmail.com>,MIT,36039646,Command-line interface for querying the KLEOS Klebsiella pneumoniae genomic surveillance database
+2026-12-25T18:09:10Z,gtfs-access,0.7.0,Gabriele Filomena,GPL-3.0-or-later,292353,"Public transport accessibility from GTFS: TfL PTAL, service supply and multiplex networks, as GeoDataFrames."
+2026-12-25T18:11:19Z,mux15,0.5.0,Julien Semaan,Apache-2.0,19802393,Outer tmux cockpit for local and SSH tmux sessions
+2026-12-25T18:11:38Z,codefly,0.1.0,CodeFly contributors,MIT,33713,Python client library for controlling the CodeFly simulator by coordinates
+2026-12-25T18:12:08Z,orange-gualbe-fund,0.1.0,Gualberto Asencio Cortés <gualbe@gmail.com>,GPL-3.0-or-later,1588447,"Modelos fundacionales para tablas, imágenes y series temporales: explorar, descargar, diseñar, entrenar, versionar y validar, para Orange Data Mining"
+2026-12-25T18:12:21Z,orange-gualbe-eqp,0.1.0,Gualberto Asencio Cortés <gualbe@gmail.com>,GPL-3.0-or-later,13613809,"Predicción de terremotos para Orange Data Mining: catálogos sísmicos, completitud, réplicas, indicadores que nunca miran al futuro y pronósticos comparados con las referencias"
+2026-12-25T18:16:09Z,assay-sec,0.1.0,Assay Sec - by WRF,Apache-2.0,2021010,Deterministic security gate and dependency health scanner for CI/CD and engineering teams
+2026-12-25T18:18:28Z,groundcase,0.1.0,The Groundcase Authors,Apache-2.0,137235,Requirements-to-evidence traceability and agent skills for engineering autonomous systems
