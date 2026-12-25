@@ -1,34 +1,20 @@
 {
   "list": {
-    "count": 42,
-    "from": "2026-12-25T14:19:58.958998Z",
-    "path": "data/new-packages-2026-12-25T15-21-22-742863Z.csv",
-    "to": "2026-12-25T15:21:22.742863Z"
+    "count": 35,
+    "from": "2026-12-25T15:21:22.742863Z",
+    "path": "data/new-packages-2026-12-25T16-18-57-097108Z.csv",
+    "to": "2026-12-25T16:18:57.097108Z"
   },
   "pending": [
     {
-      "attempts": 1,
-      "created_at": "2026-12-25T15:20:39Z",
-      "package": "borealwater",
-      "since": "2026-12-25T14:19:58.958998Z",
-      "version": "0.1.0.dev0"
-    },
-    {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-25T14:11:37Z",
       "package": "private-rust-python-test",
       "since": "2026-12-25T13:18:49.951694Z",
       "version": "0.1.0"
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-25T11:55:22Z",
-      "package": "tribulnation-pacifica",
-      "since": "2026-12-25T11:18:49.103726Z",
-      "version": null
     }
   ],
-  "serial": 45713764,
+  "serial": 45716006,
   "source_truncated": false,
-  "window": "2026-12-25T15:21:22.742863Z"
+  "window": "2026-12-25T16:18:57.097108Z"
 }

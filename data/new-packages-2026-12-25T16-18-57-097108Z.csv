@@ -1,0 +1,36 @@
+created_at,package,version,author,license,size,summary
+2026-12-25T15:20:39Z,borealwater,0.1.0.dev0,Farzad Asgari,MIT,317525,"Account-free satellite monitoring of floods, peatland rewetting and lake chlorophyll-a in boreal landscapes, from open Copernicus Sentinel-1 and Sentinel-2 data."
+2026-12-25T15:24:01Z,finvision,0.1.0,,Proprietary,1752870,Python financial modeling library backed by FinVision's Rust engine
+2026-12-25T15:24:45Z,docbin-reader,0.1.17.1,Yury Fedoseev,MIT OR Apache-2.0,5531905,Unofficial fork of OfficeOxide 0.1.17 with a fix for pictures missed in legacy .doc files
+2026-12-25T15:25:31Z,nv-heater,0.1.0,Kahsolt,LicenseRef-MITNC-1.0,26800,Warm up your idle NVIDIA GPUs with a temperature-controlled compute load
+2026-12-25T15:28:04Z,oldman-sanic,0.1.0,,MIT,59295,"Compatible with Sanic 25.12, at nearly 4 times the throughput: the same imports, the same API, no code changes"
+2026-12-25T15:28:16Z,conundrum-py,0.1.0,"""Fluster.IO"" <fluster.eyeoh@gmail.com>",,58621,"Use Fluster from Python: notes, tables, arrays, plots, flashcards and Kanban cards."
+2026-12-25T15:30:21Z,yaaf-ai,0.2.0a1,,Apache-2.0,24359,Python client for the yaaf agent control plane
+2026-12-25T15:30:29Z,weightsweep,0.1.0,haonan-ai <100451453+haonan-ai@users.noreply.github.com>,MIT,117667,"Zero-dependency cross-ecosystem local AI/ML model and developer cache auditor, hardlink-aware physical space calculator, and safe reclaimer CLI."
+2026-12-25T15:30:42Z,searqon,0.1.0,Searqon Team,MIT,25107,Official Python SDK for Searqon - Self-hosted Web Intelligence Engine for AI Agents
+2026-12-25T15:31:03Z,corral-agents,0.1.1,Maialen Berrondo,MIT,254089,"A tmux sidebar for all your Claude Code sessions, with status and daily spend"
+2026-12-25T15:33:34Z,autosynth-audio,0.1.0,,MIT OR Apache-2.0,12861608,"Offline modular synthesizer: JSON patches in, WAV files out. Rust library, command line and MCP server."
+2026-12-25T15:34:05Z,lisaba-llm,0.1.0,Kionowo <support@lisaba.dev>,Apache-2.0,74372,"Provider-agnostic LLM service: chat, streaming and embeddings over OpenAI-compatible APIs and Anthropic, with retry and error classification"
+2026-12-25T15:36:05Z,netdoc-cli,0.2.0,"Andrea Cavazzini <cavazzini.andrea@gmail.com>, Andrea Dainese <andrea.dainese@gmail.com>",GPL-3.0-or-later,306875,Network Documentation Platform - CLI
+2026-12-25T15:36:34Z,vetto,0.2.0,Mustafa Youssef,Apache-2.0,166507,"Contract tests for MCP servers, generated from your tools' own JSON Schemas. A finding is a fact (crash, hang, protocol or outputSchema break, executed payload), with a repro."
+2026-12-25T15:37:42Z,merklecode-engine,0.1.3,MerkleCode <support@merklecode.ai>,LicenseRef-MerkleCode,427585836,The agent engine of the merklecode package.
+2026-12-25T15:38:31Z,axernel,0.2.0,,Apache-2.0,515924,Python SDK for Axernel
+2026-12-25T15:41:32Z,tepcoder,0.1.2,Spleefies,,7283,Test your code with random testcases
+2026-12-25T15:42:09Z,rugbyapi,1.1.0,Rugby API,MIT,44601,"Official Python client for the Rugby API: rugby union results since 1871, sevens and rugby league, fixtures, lineups, scoring timelines, league tables, teams, players and analytics."
+2026-12-25T15:42:11Z,merklecode,0.1.3,MerkleCode <support@merklecode.ai>,LicenseRef-MerkleCode,318549,"Add an AI agent to your Python apps and services, or call a model directly."
+2026-12-25T15:48:59Z,shopfloor-insights,1.3.1.post1,Fares Al-Shubeilat,MIT,27962,"Local-first manufacturing test-log analytics: first-pass yield, retests, shifts and fault Pareto"
+2026-12-25T15:52:02Z,blackro,0.1.0,Juan Orduz <juanitorduz@gmail.com>,Apache-2.0,4472659,Run BlackJAX algorithms on NumPyro models.
+2026-12-25T15:54:03Z,atomparity,0.2.0,Varun Bajpai,MIT,25812,Check whether structure-file readers return the atoms that are in your PDB or mmCIF file
+2026-12-25T15:55:42Z,belaypin,0.1.1,Oleksiy Antonov,MIT,42281,"Requirements traceability, release versioning and a unified development process for repositories"
+2026-12-25T15:56:21Z,nameplease,0.1.0,Scrawlee,MIT,23328,"Check and clean the names people show: real letters of every living script in, styled fonts, zalgo, emoji and invisible characters out."
+2026-12-25T16:02:12Z,crew-logger,2.0.0,,MIT,160757,"A flexible logging library with support for cloud providers, multi-tenancy, and structured logging"
+2026-12-25T16:04:49Z,korva,0.1.0,Jeyaraman <jeyaramanjr7@gmail.com>,"MIT License Copyright (c) 2026 Jeyaraman Permission is hereby granted, free of charge, to any perso…",337758,"KORVA: Open-source engineering intelligence platform, local knowledge graph, and deterministic governance CLI for AI coding agents."
+2026-12-25T16:06:27Z,specleash,0.8.0,Mudit Gauniyal,MIT,185838,"Turn an OpenAPI or GraphQL spec into a local MCP server, safe by default: audit first, read-only tools on, writes gated by policy and approvals."
+2026-12-25T16:07:20Z,slophunter,0.1.0,Divyesh Kamalanaban <divyeshtalkswork@gmail.com>,MIT,31342,code guardrails that enforce strict formatting and code practices to improve code quality.
+2026-12-25T16:08:15Z,ballastd,0.6.2,ballastd contributors,Apache-2.0,2302468,"Agent-first local AI resource manager: memory-pool aware admission, leases and startup gating for heavy local workloads."
+2026-12-25T16:08:34Z,vaagai,0.1.0,,,27966450,"Fast, Akshara-safe, Lossless Tamil Neural Tokenizer"
+2026-12-25T16:10:34Z,frugl,0.5.14,,MIT,25681365,A programming language and compiler for training LLMs
+2026-12-25T16:11:49Z,ordinal-calculus,1.0.0,YXProtocol <YXProtocol@outlook.com>,MIT,71080,A Python package for ordinal arithmetic
+2026-12-25T16:15:11Z,biblioteka-rosik-2026,0.1,,,2669,
+2026-12-25T16:15:18Z,nepsent-engine,2.0.0,,MIT,147794,"Nepali text processing, sentiment annotation and evaluation tools"
+2026-12-25T16:18:25Z,arc56-generated-priya-f8240ed5,1.2.2026072010,PriyanshuXPRT,,74389,Generated ARC-56 Algorand smart-contract clients for PriyanshuXPRT/BLISS.
