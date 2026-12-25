@@ -1,0 +1,60 @@
+created_at,package,version,author,license,size,summary
+2026-12-25T19:25:11Z,pytermix,0.4.0,Parsa Nik Zad,MIT,37924,A lightweight toolkit for building beautiful terminal experiences.
+2026-12-25T19:26:46Z,bettong,1.1.1,,MIT,423950,"Agent-operated harness for frozen, exact, replayable data investigations."
+2026-12-25T19:28:02Z,xlbook,0.7.6,topic2k <topic2k@atlogger.de>,MIT,140086,spreadsheet widget based on wxPython
+2026-12-25T19:28:03Z,stirmhd,0.5.1,Grzegorz Kowal <grzegorz@amuncode.org>,GPL-3.0-or-later,1259038,GPU pseudo-spectral code for incompressible (Hall-)MHD turbulence
+2026-12-25T19:29:48Z,cfdi-to-excel,0.1.0,Carlos Anaya Ruiz,MIT,44212,"Convierte CFDI 4.0 y 3.3 (XML del SAT) a Excel (.xlsx) y CSV, con auditoría local del lote. / Convert Mexican CFDI 4.0 and 3.3 XML invoices to Excel and CSV."
+2026-12-25T19:30:48Z,kagglegdrive,1.0.0,KaggleGDrive contributors,MIT,59094,"Google Drive for Kaggle Notebooks in one line, like Colab's drive.mount()."
+2026-12-25T19:30:48Z,proofvouch,0.1.0,,Apache-2.0,7397,"Local offline Z3 SMT mathematical verification gate for TypeScript/Python contracts, PostgreSQL RLS, AWS IAM, and Kubernetes RBAC."
+2026-12-25T19:31:42Z,proofrun-verifier,1.0.0,,,45825,Verify local test evidence against a Git snapshot
+2026-12-25T19:31:52Z,coupon-code-check,1.0.0,CartMavo <contact@cartmavo.com>,MIT,13021,Monthly open data on how many coupon codes work at US online store checkouts. No dependencies.
+2026-12-25T19:31:57Z,prebit,0.1.0,Prebit,MIT,42428,Prebit's official Python package: read and change a Prebit store with one access token.
+2026-12-25T19:35:01Z,aegisx.protocols,1.0.0a1,,,9939,Abstract protocols for for AegisX
+2026-12-25T19:35:10Z,macos-messages-export,0.1.0,,MIT,66521,"Read-only macOS Messages (iMessage, SMS, RCS, iCloud) exporter to Word (.docx) and PDF with contacts, photos, inline replies, and Tapback reactions."
+2026-12-25T19:35:15Z,browser-player-audio-downloader,1.0.0,Minh Quynh Nguyen,MIT,41461,"Zero-dependency Python CDP toolkit, HTTP/HLS (.m3u8) downloader, MV3 Chrome extension, and userscript for downloading audio from browser-based web players."
+2026-12-25T19:35:16Z,pdf-to-audio-book,0.1.0,,MIT,51579,Convert PDF books (including scanned PDFs via OCR and online flipbooks) to chapter-split MP3 audiobooks with free Microsoft Edge neural voices (Vietnamese & English).
+2026-12-25T19:36:51Z,webpilot-cli-client,3.1.0,luckysolanki902,MIT,11582,Run Chromium workflows from Python through the local Webpilot service. Get structured results for each step with no Python runtime dependencies.
+2026-12-25T19:42:18Z,dl-telegram,0.2.2,,,26057,
+2026-12-25T19:42:26Z,cmdjet,2.0.0,Lucky Solanki,MIT,202420,"Run parallel jobs, follow incremental logs and compare test failures from an MCP client."
+2026-12-25T19:43:26Z,polyquant-labs,0.3.0,PolyQuant Labs <support@polyquantlabs.com>,MIT,23222,"Official Python SDK, L2 Book Replay & MCP Server for PolyQuant Labs — Historical Polymarket & Kalshi L2 Orderbook Parquet Data & Bot API"
+2026-12-25T19:43:28Z,goatmap,0.5.0,dieps13,"MIT License Copyright (c) 2026 dieps13 Permission is hereby granted, free of charge, to any person…",320721,Deterministic agent-first harness CLI connecting coding-agent speed to clean software architecture.
+2026-12-25T19:43:31Z,aegisx.types,1.0.0a1,,,25434,Type library for AegisX
+2026-12-25T19:43:40Z,tensorboard-plugin-metisprism,0.0.1,MetisAI Labs,,1169,Reserved by MetisAI Labs for MetisPrism. Contains no code.
+2026-12-25T19:43:52Z,nrecall,0.2.0,Cédric Tumminello,Apache-2.0,27837,"Client of nrecall, a memory server for people and agents: private and shared memories, with provenance, access rights and forgetting."
+2026-12-25T19:46:46Z,studiomeyer-memory-mcp,0.1.1,StudioMeyer,MIT,17539,Connect MCP clients to the StudioMeyer Memory knowledge graph.
+2026-12-25T19:46:48Z,studiomeyer-rag-mcp,0.1.1,StudioMeyer,MIT,17463,Connect MCP clients to StudioMeyer RAG for document retrieval.
+2026-12-25T19:47:04Z,oauthx.models,1.0.0a1,,,24880,
+2026-12-25T19:48:58Z,tx-county-property-tax-data,1.0.0,Texas Housing Research,MIT,19947,"Texas county property tax rates, homestead exemptions, median home prices and 2026 conforming and FHA loan limits, with a monthly PITI estimator."
+2026-12-25T19:50:07Z,django-asyncopation,0.1.0,,BSD-3-Clause,651629,Truly asynchronous execution layer for the Django ORM (psycopg3 / asyncmy).
+2026-12-25T19:50:19Z,assertguard,0.9.0,Muhammad Bilal Sajid,MIT,190513,Offline review of test-suite changes: did a change remove evidence that a requirement still holds?
+2026-12-25T19:51:39Z,sternly,0.1.0,Sternly,MIT,59224,"Shows the runs of your AI agent in Sternly Lab: every question, step and answer, and what changed between two versions."
+2026-12-25T19:51:42Z,west-tx-building-climate-data,1.0.0,West Texas Building Data,MIT,18668,"West Texas roofing and building envelope climate dataset: elevation, wind, design gusts, summer highs, winter lows, UV index and common roof assemblies for Panhandle, South Plains and Permian Basin c…"
+2026-12-25T19:52:24Z,remmap-a2a-audit,0.1.0,RemMap <contact@remmap.com>,MIT,46611,"Zero-dependency security auditor for Agent-to-Agent (A2A) Agent Cards and multi-agent manifests, with SSRF-safe live fetching, SARIF, GitHub Action, and MCP server."
+2026-12-25T19:52:50Z,secrets-mcp,0.1.0,Fernando Celmer,MIT,29014,Local MCP server that lets an AI use secrets without seeing them.
+2026-12-25T19:53:00Z,pluvioscope,0.1.0,Philipp Hoehn <10443174+philipphoehn@users.noreply.github.com>,GPL-3.0-only,56497,Obstruction and rainfall arithmetic for rain-gauge horizons
+2026-12-25T19:53:20Z,yacooti,0.1.0,,MIT,38830,"Yacooti's API for Python: customers, invoices signed by KRA, payments and webhooks"
+2026-12-25T19:54:57Z,ombryt,0.4.1,,MIT OR Apache-2.0,18715237,Static site generator for blogs and documentation
+2026-12-25T19:54:57Z,unworm,0.0.1,,Apache-2.0,878548,Local-only incident kit for developer machines hit by credential-stealing supply-chain worms. First command: a read-only credential inventory.
+2026-12-25T19:55:32Z,fileverity,0.1.0,"""Entogo Inc."" <hello@fileverity.com>",MIT,19410,"Official Python library for the Fileverity API: AI text, image and voice detection, image verification and document fraud checks."
+2026-12-25T19:55:52Z,okboss,0.1.0,codemaster844,MIT,172546,"Your AI agent asks you before it sends, deletes, pays or publishes anything. Two lines, in the terminal or on your phone."
+2026-12-25T19:56:14Z,ferrosql,0.1.0,,MIT,32496588,"SQL parser and transpiler in Rust, a port of sqlglot"
+2026-12-25T19:56:22Z,takeback,0.1.0,codemaster844,MIT,155621,"Let an AI agent work on your files, see in plain words what it changed, and put it all back with one line. Works with any agent, no Git needed."
+2026-12-25T19:57:05Z,tightlips,0.1.0,codemaster844,MIT,257884,"Keep your AI agent from giving away your keys. Two lines: the model only sees placeholders, and each key only goes to the website it belongs to."
+2026-12-25T19:58:21Z,kumiki-designs,0.1.0,minimaple,MIT,237856,Open source woodworking and timber frame designs built with Kumiki
+2026-12-25T19:58:36Z,checkml,0.1,The Alegre Group <jv.alegre@csic.es>,MIT,6429862,Independent diagnostics and publication-ready reports for existing machine-learning models
+2026-12-25T19:59:13Z,callfix,0.1.0,codemaster844,MIT,106169,"Run the tools your AI agent asks for. Repairs small mistakes in the call, never runs half a call, and tells the model what to change."
+2026-12-25T19:59:23Z,loopdoctor,0.1.0,codemaster844,MIT,415304,"A checkup for the AI agent you wrote. One command finds the mistakes that break it or run up a bill, and explains each fix in plain words."
+2026-12-25T20:00:24Z,groundrules,0.1.0,codemaster844,MIT,159740,"Rules your AI agent can't skip. Write them in plain English, and code checks them before a tool runs. For agents you build in Python."
+2026-12-25T20:01:24Z,tinifly,1.0.0,Samuel Colvin,GPL-3.0-or-later,8926070,"Make PNG and JPEG files smaller, in place, without a web service"
+2026-12-25T20:02:08Z,oopstown,0.1.0,codemaster844,MIT,68139,"Practice apps for AI agents: a pretend inbox, chat, calendar and shop to try your agent in, and a report in plain words of what it got wrong."
+2026-12-25T20:02:11Z,oxiport-xlsxwriter,0.1.0,,BSD-2-Clause,4926912,Rust-powered drop-in replacement for XlsxWriter
+2026-12-25T20:03:19Z,bashd,0.4.5,The bashd Authors,"MIT License Copyright (c) 2026 The bashd Authors Permission is hereby granted, free of charge, to a…",136055,Disconnect-proof local & remote bash for agents: MCP server + CLI over persistent tmux sessions
+2026-12-25T20:03:50Z,nulz-studio-sdk,1.0.0,,MIT,200948,"Toolkit-free Plugin API v1.0 SDK, contracts, registries, PluginHost, UDS/ISO-TP base, MCP contracts, and contract verifier for nulz studio plugins"
+2026-12-25T20:04:31Z,appium-python-client-detox-xcuitest-plugin,1.0.0b1,Isaac Murchie,Apache-2.0,21832,Appium Python client: Detox XCUITest plugin (DETOX context for simulator sessions)
+2026-12-25T20:05:54Z,agentcartoon,0.1.0,codemaster844,MIT,160472,"Turns your AI agent's run into a short cartoon that plays by itself, in one picture file. None of your prompts or data are in it, so it's safe to share."
+2026-12-25T20:12:30Z,agentgate-connect,1.0.0,Ben Brown,MIT,621231,"Host a native ASGI agent gateway, expose private Python tools and inspect websites or local servers with Doctor."
+2026-12-25T20:13:32Z,jef-scad,0.1.0,Jef Wagner,MIT,7885638,"Exact solid modeling in Python: CSG on a Rust b-rep kernel, with STEP and mesh export"
+2026-12-25T20:14:55Z,cyber-defense-skills,0.3.0,CYBER-DEFENSE-SKILLS contributors,"MIT License Copyright (c) 2026 The CYBER-DEFENSE-SKILLS authors Permission is hereby granted, free…",3158786,"Extensible, operator-controlled defensive assessment platform with bounded live operations, offline evidence, curated intelligence and MCP integration; no exploitation or autonomous action"
+2026-12-25T20:15:05Z,vegashield,0.3.0,Embedding Space Private Limited,Apache-2.0,5102146,Guards AI agents that read untrusted pages and act on real accounts.
+2026-12-25T20:15:44Z,mfs-hisab,0.1.0,Muddasir Faiyaj,MIT,11085,"Bangladesh mobile-banking fee calculator: bKash, Nagad, Rocket and upay cash-out and send-money charges, Priyo tiers, caps, inverse and comparison. Zero dependencies."
+2026-12-25T20:18:02Z,esetantra,1.0.0,,,258173,"Complete CS302B Advanced Data Structures package with coding/debugging solutions, detailed theory notes navigation, and 403 MCQs"
