@@ -1,0 +1,45 @@
+created_at,package,version,author,license,size,summary
+2026-12-25T08:21:32Z,llm-regressor,0.3.0,Siddharth Gaur,MIT,194529,"Detect regressions between LLM model versions or prompt changes: factuality, format, tone, latency, cost."
+2026-12-25T08:22:41Z,open-data-products-semantics,0.1.3,,Apache-2.0,181718,Vocabulary search and reviewed payload semantics for Open Data Products
+2026-12-25T08:27:37Z,platos-engine,0.2.0,,MIT,253705,Shared-state asynchronous multi-agent orchestration with deterministic routing.
+2026-12-25T08:28:30Z,memledger-ai,0.1.0,,,115523,"A budgeted, verifiable memory hierarchy for long-horizon language models"
+2026-12-25T08:28:36Z,sawabona-sdk,0.1.0,Kionowo <support@sawabona.dev>,Apache-2.0,1825381,"Python client for the Sawabona licensing engine: licence validation, entitlements, usage and offline tokens"
+2026-12-25T08:29:41Z,start-green-stay-green,1.1.0,Geoff Gallinger,MIT,1940685,"A meta-tool for generating quality-controlled, AI-ready repositories"
+2026-12-25T08:30:38Z,shopee-om-agent-sdk,0.0.0,sc,BSD License,2469,A small example package
+2026-12-25T08:31:32Z,smbpot,1.0.0,Vesselin Bontchev,GPLv3,440221,SMB Honeypot
+2026-12-25T08:31:40Z,mentionsapi,0.3.0,MentionsAPI <support@mentionsapi.com>,MIT,38522,"Official Python SDK for MentionsAPI — unified API for tracking brand mentions across ChatGPT, Claude, Gemini, and Perplexity."
+2026-12-25T08:32:00Z,semidiff-mcp,1.1.0,YFind Digital Studio <youxunzhangjim@gmail.com>,MIT,325718,Read-only MCP Server & Deterministic Cross-Border Semiconductor Supply Chain Diff Engine (100 US/TW/JP/KR/EU entities)
+2026-12-25T08:34:04Z,coere-forge,0.1.0,Coere,MIT,121375,"Python client for Coere Forge, the memory API for AI apps and agents: context before each LLM call, memories after."
+2026-12-25T08:36:48Z,ledgerlens-check,1.0.0,Chenghan Yang,MIT,6468,"Catch invoice math errors, tax mismatches and duplicate invoices before you pay — free CLI + Python library"
+2026-12-25T08:37:29Z,harbor-runcrate,0.1.0,Runcrate <hello@runcrate.ai>,Apache-2.0,75201,Runcrate cloud GPU and CPU VM environment provider for Harbor.
+2026-12-25T08:37:38Z,orylunex,0.1.0,,Apache-2.0,786185,Task and project management for teams that plan their work against dates
+2026-12-25T08:38:13Z,thewavly,0.4.0,TheWavly <rudraswami@thewavly.com>,Apache-2.0,65614,"Check every AI agent purchase against what the user approved, before the money moves."
+2026-12-25T08:38:14Z,ekos-bin,1.9.0,,MIT,219275674,"The ekos command (EKOS, a compiler for enterprise knowledge) as a wheel — what ekos.Project and ekos.Cli run"
+2026-12-25T08:40:36Z,fikso,0.1.0,Fikso,MIT,45815,"End-to-end distributed tracing, crash capture, structured logs, tamper-evident audit logs, and analytics SDK for Fikso."
+2026-12-25T08:40:52Z,mdresume-cli,0.1.0,Jitendra Mishra,MIT,59424,"Turn a Markdown file into a well-structured PDF and HTML resume, styled with CSS."
+2026-12-25T08:43:42Z,javainpy,0.2.0,,,4093,Команды java
+2026-12-25T08:44:20Z,platos-engine-mcp,0.1.0,,MIT,47760,Model Context Protocol server exposing Plato's Engine to agent clients.
+2026-12-25T08:44:23Z,platos-engine-http,0.1.0,,MIT,64909,HTTP API and static console for Plato's Engine.
+2026-12-25T08:44:26Z,gp-einvoice-mcp,1.0.0,,MIT,41070,"Local EN 16931, XRechnung and Peppol invoice preflight"
+2026-12-25T08:46:24Z,zeakrone-utils,0.1.3,,,4865,一个用于学习 Python 公共库构建和发布的示例工程
+2026-12-25T08:49:09Z,yoker-core,0.14.0,Christophe VG <contact@christophe.vg>,MIT,9906141,A Python-first agent harness framework with configurable tools and guardrails - one who yokes agents together
+2026-12-25T08:49:35Z,chaladshop-a2ui-guard,1.0.0,Chaladshop AI Tools <hello@chaladshop.store>,MIT,63315,"Fail-closed A2UI v1.0 generative UI security linter, component catalog validator, SARIF 2.1.0 scanner & stdio MCP server. Zero dependencies."
+2026-12-25T08:49:40Z,chaladshop-agent-session-reaper,1.0.0,Chaladshop AI Tools <hello@chaladshop.store>,MIT,60378,"Fail-closed AI coding-agent session scanner, dry-run reaper & 5-tool stdio MCP server for idle/runaway Claude Code, Codex, Cursor, Aider & MCP workers. Zero dependencies."
+2026-12-25T08:49:43Z,chaladshop-context-diet,0.1.0,Chaladshop AI Tools <hello@chaladshop.store>,MIT,12798,Zero-Dependency Repo Token-Budget Analyzer & .claudeignore/.cursorignore Optimizer + stdio MCP Server
+2026-12-25T08:49:48Z,chaladshop-contract-guard,1.0.0,Chaladshop AI Tools <hello@chaladshop.store>,MIT,40162,"Stop AI agents breaking code contracts in CI. Rattle-inspired @contract(requires/ensures) runtime verifier, AST/diff anti-cheat gate & stdio MCP server."
+2026-12-25T08:51:24Z,shoten-check,0.1.0,Shoten,Apache-2.0,72893,"Offline, deterministic security check for AI agent, MCP and skill files in a repository"
+2026-12-25T08:53:46Z,maruvan-replay,0.3.0,Maruvan contributors,AGPL-3.0-or-later,1194767,"ReplayWeb.page, unmodified, for viewing the web captures of Maruvan without a network"
+2026-12-25T08:54:01Z,mysqlpot,1.0.0,Vesselin Bontchev,GPL-3.0-only,205868,A MySQL Honeypot
+2026-12-25T08:58:18Z,pywar,0.0.1,Corey Dunaway <corey@dunaway.io>,GPL-3.0-or-later,61978,"A Python engine for SPI's monster wargames, linked into one WW2 simulation"
+2026-12-25T08:58:27Z,datasette-sparklines,0.1,Simon Willison,Apache-2.0,14603,Turn JSON arrays of numbers into little charts
+2026-12-25T08:58:42Z,targetfinder,0.1.1,Naro Chatyan,MIT,224498,"Free, open-source bug bounty scope and change tracker that runs on your own machine. HackerOne, Bugcrowd, Intigriti, YesWeHack, HackenProof, Sherlock. CLI, HTTP API, MCP server. No API keys."
+2026-12-25T08:59:58Z,arabic-search,0.4.1,,MIT,8293,Arabic search normalization that matches the arabic-search SQL functions for Postgres.
+2026-12-25T09:01:39Z,clipsave,0.1.0,Himal Joshi,MIT,140238,Open-source media downloader and converter CLI and Python library built on yt-dlp and ffmpeg.
+2026-12-25T09:02:39Z,epw-weather-mcp,0.2.1,Digital Energy Studio,MIT,125316,"Open-source weather data MCP server for AI agents, built for building energy simulation"
+2026-12-25T09:08:35Z,todayaimail,0.1.0,Yuurisandesu,AGPL-3.0-or-later,45259,"Python client for a running TodayAI Mail server, read Gmail and one time codes through its API"
+2026-12-25T09:10:41Z,peyknotif,0.1.1,Fardad Noavar <info@fardadnoavar.ir>,MIT,32028,"Python client for Peyk push notifications (Android, iOS and Web)"
+2026-12-25T09:13:28Z,whobrokekit,0.3.0,Muhammad Shayan Ahmed,MIT,56983,Find out whether a change broke a test by running experiments
+2026-12-25T09:14:14Z,fastapi-rs,0.2.0,NikanHitech,MIT,5273289,"FastAPI-like API in Python, powered by a Rust (tokio/hyper/axum) core"
+2026-12-25T09:14:21Z,feishu-bitable,0.1.0,,MIT,94948,飞书多维表格命令行工具：通过自建应用创建/编辑多维表格、数据表、字段、记录，支持 CSV/Excel 导入导出
+2026-12-25T09:16:32Z,modelpod-cli,0.1.0,,MIT,21403372,"AI creative studio CLI for ModelPod (images, 4K video, avatars, voiceovers)"
+2026-12-25T09:19:23Z,highhxdjango,0.9.0,,,52622,"Reusable Django observability, request analytics and monitoring dashboard"
