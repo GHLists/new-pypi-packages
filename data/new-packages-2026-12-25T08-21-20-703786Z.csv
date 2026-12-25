@@ -1,0 +1,32 @@
+created_at,package,version,author,license,size,summary
+2026-12-25T07:22:43Z,weixin-mp-mcp,1.0.0,weixin-mp-mcp contributors,MIT,44398,微信公众号内容搜索与正文获取 MCP 服务（适配 2026-12 搜狗微信改版）
+2026-12-25T07:25:29Z,agentflit,0.1.0,Flit Labs,MIT,15487,"Check a payout with Flit before you send it, from a Python server"
+2026-12-25T07:27:29Z,storage-toolkit,0.1.0,"""Aalap Shah (aka fishfin)"" <shah.aalap@gmail.com>","MIT License Copyright (c) 2026 Aalap Shah Permission is hereby granted, free of charge, to any pers…",33914,"Tools to seamlessly work with storage system, including local and S3"
+2026-12-25T07:28:35Z,fidalon-sim,0.2.0,,MIT,17200,Local fictional job and prepaid usage exercises with MCP and optional agent frameworks
+2026-12-25T07:31:55Z,ccshj-eam-mcp,0.1.0,like,,39177,MCP server for the CCSHJ EAM ship management system
+2026-12-25T07:32:33Z,sheetback,0.1.0,Ritesh KC <riteshkcdev@gmail.com>,MIT,31958,Check a customer's spreadsheet against a Pydantic model and hand it back with every mistake marked in plain English.
+2026-12-25T07:40:15Z,police,0.0.1.dev0,fozilyuldoshev <fozilyuldoshew@gmail.com>,,1706,"Security, hash, cipher for Pentus Framework"
+2026-12-25T07:40:28Z,ruda,0.0.1.dev0,fozilyuldoshev <fozilyuldoshew@gmail.com>,,1681,Query builder and ORM for Pentus Framework
+2026-12-25T07:41:52Z,colab-mcp-server,0.3.0,Danesh Selwal,Apache-2.0,118673,"MCP server that lets a local coding agent run Python in Google Colab notebooks. Independent, based on googlecolab/colab-mcp."
+2026-12-25T07:43:19Z,baiducloud-python-sdk-cloudflow,0.0.1,Baidu Cloud SDK,Apache License 2.0,65411,Baidu Cloud cloudflowApi SDK Library for Python
+2026-12-25T07:44:19Z,car-warning-lights-uk,1.0.1,CarWarningLights.co.uk,MIT,11286,"Python library for UK car warning lights, OEM dashboard text alerts, and DVSA MOT pass/fail triage."
+2026-12-25T07:44:26Z,enseal-ai,0.0.2,Enseal AI,,3116,Coming soon.
+2026-12-25T07:44:33Z,swrm-cli,0.3.0,,MIT,34989761,One terminal app for all your coding agents
+2026-12-25T07:46:18Z,molforge-pyqt,0.8.1,MolForge Team <yangdw2021@gmail.com>,Apache-2.0,1923249,"MolForge PyQt6 desktop workbench (Indigo 1.49.0 Kekule engine, 5-gate zero-hallucination guardrails, polymer n-mer builder, OPV scaffolds, MCP 2.0)"
+2026-12-25T07:48:46Z,migratus,0.0.1,Nguyễn Hoàng Anh Duy <duy.nguyen@lanhlabs.vn>,Apache-2.0,84744,"Imperative, versioned state migrations for servers and systems: pre-check, apply, post-check."
+2026-12-25T07:49:44Z,cert-airlock-100,1.0.0,,MIT,53156,"Offline X.509, .PFX/.P12/.JKS, K8s cert-manager, Terraform & ACME auditor for the CA/B Forum SC-081v3 100-day TLS cliff"
+2026-12-25T07:51:54Z,curriculum-evals,0.1.0,Hemanth Dhanasekaran,Apache-2.0,2547842,"Open-source evaluation infrastructure for educational content: grade level, phonics, vocabulary, questions, standards and accessibility."
+2026-12-25T07:55:15Z,avin-platform,0.5.0,Alex Avin <mr.alexavin@gmail.com>,MIT,438940,Open source analytical trading platform
+2026-12-25T07:59:20Z,devtools-tui,0.1.0,,,20579,A TUI full of dev shortcuts
+2026-12-25T08:02:00Z,whatfires,0.2.1,Capacitator,MIT,94538,"See what a repo will run when you open, install or build it, before you do."
+2026-12-25T08:02:46Z,thesis-review-agent,0.3.16,,"Copyright (c) 2026 TiumLab. All rights reserved. 본 저장소의 소스 코드, 문서 및 기타 저작물(이하 ""저작물"")에 대해, 저작권자 Tium…",933615,AI-assisted HWPX thesis citation and reference validation
+2026-12-25T08:04:09Z,gameorbit,0.7.0,Aman Raghav <amanraghav19722@gmail.com>,MIT,204124,"A local game-launching platform: import gameorbit, call launch(), and play Python games from a dashboard."
+2026-12-25T08:05:35Z,mcp-on-event,0.1.0,Sri Krishna Lingamaneni,MIT,54515,"Run a command when an MCP server emits an event (MCP Events, SEP-3415): poll or stream a subscription, keep the cursor on disk, skip duplicates, and start claude -p, codex exec or any script per event"
+2026-12-25T08:06:17Z,gitsos,0.2.1,Capacitator,MIT,117970,Stuck in git? gitsos reads your repo's state and tells you what happened and what to type. Read-only.
+2026-12-25T08:08:01Z,easyminecraft,0.1.0,Neco <simon123ky@yandex.ru>,,6397,This package adds new functions - rundedicated and runminecraft. Its a package based on minecraft-launcher-lib.
+2026-12-25T08:12:58Z,shopee-ai-eco-auth,0.0.0,sc,BSD License,2445,A small example package
+2026-12-25T08:13:46Z,pulumi-runcrate,0.1.0,,Apache-2.0,91428,"A Pulumi package for creating and managing Runcrate AI cloud GPU instances, persistent volumes, SSH keys, firewall rules, authenticated HTTPS links, and scheduled jobs."
+2026-12-25T08:13:48Z,mesh-to-micron,1.0.0,AlliedMesh <filter@alliedmesh.com>,MIT,17027,"Convert mesh to micron, and weigh woven mesh, perforated sheet and wedge wire. No dependencies."
+2026-12-25T08:14:20Z,scenevoice,0.10.1,Abhishek Mukherjee <hello@voiceyourscenes.com>,MIT,779504,"Local open-source AI voiceover studio (Web Studio, CLI, and MCP server) for scripted video."
+2026-12-25T08:14:21Z,scenevoice-local,0.10.1,Abhishek Mukherjee <hello@voiceyourscenes.com>,MIT,32174,"Optional offline ONNX voice synthesis, voice cloning, and Whisper alignment companion for SceneVoice."
+2026-12-25T08:16:41Z,pyfigedit,0.4.14,,,23510966,"Interactive Matplotlib figure editor for Python and Jupyter. Edit legends, axes and lines in a local GUI and export reproducible code."
