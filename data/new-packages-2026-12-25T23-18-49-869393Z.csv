@@ -1,0 +1,29 @@
+created_at,package,version,author,license,size,summary
+2026-12-25T22:20:25Z,pqc-vault,0.2.0,carlosmontanor,Apache-2.0,5305819,Hybrid post-quantum encryption (X25519 + ML-KEM-768) and signatures (Ed25519 + ML-DSA-65) for Python.
+2026-12-25T22:20:53Z,slop-sleuth,0.2.0,"Michelle Gill, Eric Tramel",MIT AND OFL-1.1,762106,Rule-based prose linter for formulaic AI writing patterns.
+2026-12-25T22:21:25Z,subnetz,0.0.1,Bayram Kotan,MIT,1401472,Learn IPv4 addressing and subnetting by moving the bits yourself: desktop app and command line
+2026-12-25T22:25:01Z,spinalml,0.1.4a1,JusteLeo,MIT,4235,Lightweight Python runtime for running SpinalML FPGA accelerators.
+2026-12-25T22:26:36Z,django-vanilla-cookieconsent,1.0.0,Maarten Ureel,MIT,97604,"Cookie consent banner for Django with Google Consent Mode v2, built on vanilla-cookieconsent"
+2026-12-25T22:27:59Z,needsfile,0.1.0,Needsfile contributors,Apache-2.0,31423,Declare what your app needs. Let anyone run it anywhere. Validates needsfile.yaml.
+2026-12-25T22:30:55Z,ellmender-numexpr,2.14.3,ellmender,MIT,22396100,"Unofficial ellmender fork of NumExpr, the fast numerical expression evaluator for NumPy"
+2026-12-25T22:35:44Z,ryjin,0.1.0,Koudai Aono <koxudaxi@gmail.com>,MIT,16917346,Formally verified drop-in pytest and unittest execution engine written in Rust
+2026-12-25T22:36:42Z,salute-client,0.4.7,dzerik,MIT,351002,"Async Python client for Sber Smart Home, SBoom speakers and SberCast audio"
+2026-12-25T22:36:46Z,v2ray-engine,0.1.0,Bllare,MIT,44856,Parse proxy links and manage local Xray-core sessions from Python or the command line.
+2026-12-25T22:36:49Z,quod,0.0.1,Musa Hyder <musahyder7@gmail.com>,AGPL-3.0-only,13631,"Quod: maths answers, proved or refused. Placeholder; not yet released."
+2026-12-25T22:40:15Z,harbor-ring0,0.1.0,ring0.run,MIT,27042,"Official Harbor and Terminal-Bench microVM sandbox provider backed by ring0-sdk with Safe YOLO egress, live RAM forks, and freeze-on-failure crash artifacts."
+2026-12-25T22:40:39Z,ndata-sdk,0.1.0,wiztrom,MIT,102040,Python client for the nData extraction and transcription API
+2026-12-25T22:42:50Z,ndata-agent-tools,0.1.0,wiztrom,MIT,48464,nData extraction and transcription tools for Python agent frameworks
+2026-12-25T22:43:34Z,auto-mas-m7a-cloud-adapter,0.1.0,nnnnooob,AGPL-3.0-or-later,528062,三月七小助手（云游戏多账号覆写版）：按账号独立保存配置与云游戏浏览器目录，运行前自动覆盖并在结束后还原
+2026-12-25T22:45:44Z,youtube-transcript-fallback,0.1.0,"""DataXAPI (Aurevant LLC)"" <support@dataxapi.com>",MIT,20273,"Fixes youtube-transcript-api RequestBlocked / IpBlocked on cloud servers: YouTube transcripts free from YouTube first, through an API at $0.002 only when YouTube blocks you. Same FetchedTranscript, n…"
+2026-12-25T22:46:00Z,xiaohongshu-mcp-no-login,0.2.0,"""DataXAPI (Aurevant LLC)"" <support@dataxapi.com>",MIT,20694,"小红书 MCP，不用登录、不用扫码、不用 Cookie：在 Claude Code、Cursor、Codex 里搜小红书笔记、读全文和评论、视频转文字、查博主。Xiaohongshu (RedNote) MCP server without login: search notes, read comments, video transcripts and creators."
+2026-12-25T22:46:14Z,wechat-mcp-no-login,0.1.0,"""DataXAPI (Aurevant LLC)"" <support@dataxapi.com>",MIT,20589,"公众号 MCP，不用扫码、不用公众号后台：在 Claude Code、Cursor、Codex 里读微信公众号文章全文、历史文章、阅读数、点赞和评论，用搜一搜找文章。WeChat Official Accounts MCP server without login: articles, reads, likes, comments and search."
+2026-12-25T22:46:29Z,hot-search-archive,0.1.0,"""DataXAPI (Aurevant LLC)"" <support@dataxapi.com>",MIT,22212,"微博热搜历史数据：查某一天的微博、抖音、知乎、B站、快手热搜榜，某个话题哪天上过榜、最高第几，免费，不用 Key，可导出 CSV。Historical hot search lists of Weibo, Douyin, Zhihu, Bilibili and Kuaishou, free, by date or keyword."
+2026-12-25T22:52:35Z,noise-studio,0.2.0rc1,Alazar <lazarus4142@gmail.com>,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",235959,"A comprehensive, resource-aware audio augmentation toolkit for speech AI and audio machine learning."
+2026-12-25T22:53:55Z,teamregent,0.0.1,Rakesh Chaudhary <hello@airunsondata.com>,Apache-2.0,16892,The workspace for your Claude Code agents.
+2026-12-25T22:54:05Z,wifi-usage-tracker,0.3.1,Bishoy Ehab,MIT,211727,"Track WiFi usage on Linux: live rates, data caps, quota forecasts and per-app traffic"
+2026-12-25T22:57:08Z,swd-mcp,3.3.0,Abhishek Godara,PolyForm-Noncommercial-1.0.0,509835,"SolidWorks MCP server (.NET 8 + Python, SW 2026 verified): 54 local tools, visual/DOF checks & OAuth 2.0 web relay for ChatGPT, Claude & Gemini."
+2026-12-25T23:05:40Z,benchswarm,0.0.1,BenchFlow,,2187,"BenchSwarm, by BenchFlow. This first release reserves the name. The first working version is not out yet."
+2026-12-25T23:06:57Z,alkupera,2026.12.25,Stefan Hagen,MIT AND LicenseRef-OASIS-DPS,754999,Data Provenance Standards (DPS) made actionable.
+2026-12-25T23:10:18Z,benchswarms,0.0.1,BenchFlow,,2168,"BenchSwarms, by BenchFlow. This first release reserves the name. See benchswarm."
+2026-12-25T23:12:38Z,stoiq,0.1.2,,Apache-2.0,25079,O SDK do Stoiq: ler a ontologia como a pessoa e escrever só por ação (/api/sdk/v1).
+2026-12-25T23:18:12Z,zcta-location,0.1.0,referencesource.org,CC0-1.0,2616371,"Where each of 33,791 US ZIP Code Tabulation Areas is: state, county, place, latitude and longitude, from the Census Bureau's 2020 ZCTA boundaries and 2025 Gazetteer, with the share of each ZCTA in ea…"
