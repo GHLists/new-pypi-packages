@@ -1,0 +1,38 @@
+created_at,package,version,author,license,size,summary
+2026-12-25T20:23:01Z,appstructure,0.12.0,,,57607,FastAPI project templates and Russian exam notes
+2026-12-25T20:24:00Z,django-basecoat-admin,0.1.0,Uno-Takashi,MIT,1936183,"A Django admin theme built on Basecoat, with the features of a modern admin"
+2026-12-25T20:24:39Z,chronoseed,1.0.1,Mustafa Elsherif,MIT,147121,"Portable, time-aware memory for AI: facts with the period in which they held, in one encrypted file that you own"
+2026-12-25T20:24:50Z,anypdf2md,0.1.0,Gabriel Lopes Bastos,AGPL-3.0-or-later,417106,"Local-first PDF to Markdown and HTML converter for LLMs, AI agents, RAG, and Obsidian. Built and tested mainly for scientific papers."
+2026-12-25T20:25:37Z,aythsr-ap-cli,0.1.0,wanghaiyang,,19724,Aythsr's personal CLI toolbox
+2026-12-25T20:27:22Z,deleggate,0.1.0,,MIT,68664,"Python SDK for Deleggate, a durable execution engine."
+2026-12-25T20:30:35Z,transmissionbot,0.1.2,,Apache-2.0,30344,TransmissionBot Python SDK: async API client for end-to-end encrypted agent messaging
+2026-12-25T20:33:47Z,bazarr-py,1.6.2,OpenAPI Generator community,,205581,"Unofficial Python client for the Bazarr API, generated from the OpenAPI spec Bazarr serves."
+2026-12-25T20:35:02Z,semframe,1.0.0,"Yasar Mulani, Tanmay Gangurde, Rushikesh Ubale",Apache-2.0,164778,"Turn natural-language text into grounded, verified, directed typed graphs."
+2026-12-25T20:37:38Z,grantdiff,0.5.0,Vivek Kumar Verma,Apache-2.0,75225,"Test AI agent permission policies before release: unsafe allows, false refusals and what changed"
+2026-12-25T20:39:04Z,google-adk-suprsonic,0.1.0,,MIT,12900,"Suprsonic unified API tools for Google Agent Development Kit (google-adk) and Gemini agents: Google Search, Maps, Markdown web scraping, email verification, company enrichment, TTS voice, transcripti…"
+2026-12-25T20:39:07Z,openai-agents-suprsonic,0.1.0,,MIT,12368,"Suprsonic unified API tools for the OpenAI Agents SDK (openai-agents): Google Search, Maps, Markdown web scraping, email verification, company enrichment, TTS voice, transcription, screenshots, and v…"
+2026-12-25T20:40:27Z,animated-fetch,0.2.0,Bishoy Ehab,MIT,168499,"A framework for animated terminal art (vector scenes, GIF, video) next to your fetch output"
+2026-12-25T20:42:27Z,animated-fetch-gallery,0.2.0,Bishoy Ehab,MIT,51085,"Mugs with language logos, spinning OS logos, Asteroids and Pac-Man for animated-fetch"
+2026-12-25T20:44:22Z,clair-sdk,0.1.0,Clair <hello@clair.im>,MIT,160766,The Python SDK for Clair: live web data for AI agents and workflows.
+2026-12-25T20:45:08Z,metisprism-jupyter,0.0.1,MetisAI Labs,,1059,Reserved by MetisAI Labs for MetisPrism. Contains no code.
+2026-12-25T20:46:24Z,sentenceware,0.1.1,Nicholas Carsner,MIT,209756,"Diceware-style passphrases drawn as grammatical sentences, with their entropy measured."
+2026-12-25T20:48:15Z,remmap-triage-pack,0.1.0,RemMap <contact@remmap.com>,MIT,44100,"Safe, 100% read-only first-responder cyber triage checklists and offline incident snapshot & IOC verifier for Linux, macOS, and Windows."
+2026-12-25T20:48:17Z,remmap-ci-audit,0.1.1,RemMap <contact@remmap.com>,MIT,49096,"Zero-dependency offline security auditor for GitHub Actions, GitLab CI, and CircleCI workflows with SARIF, GitHub Action, and MCP server."
+2026-12-25T20:48:39Z,xieqi-python,0.1.3,Oliver Ruebenacker,BSD-3-Clause,15825698,Python bindings for the Xieqi Rust engine
+2026-12-25T20:49:30Z,event-spec-ga4,0.15.0,Dejan Radmanovic,Apache-2.0,25845,"Google Analytics 4 provider for the event-spec Python runtime: analytics calls to GA4 through the Measurement Protocol, with batching and retries"
+2026-12-25T20:50:00Z,reelqc,0.1.0,,MIT,9535,"Pre-post quality checks for short-form vertical video (Reels/Shorts): aspect, resolution, fps, duration, loudness, silence gaps."
+2026-12-25T20:50:49Z,utm-mcp,1.0.1,,PolyForm-Noncommercial-1.0.0 AND MIT,97551,MCP server for managing UTM virtual machines on macOS
+2026-12-25T20:54:32Z,capvant,1.0.0,Capvant <partners@capvant.com>,MIT,14740,"See which kinds of business funding fit a business in nine countries, from the terminal or your own code."
+2026-12-25T20:55:08Z,Pybibka,0.1.0,,,1857,Мой пакетус
+2026-12-25T20:56:29Z,openauthorship,1.1.1,,Apache-2.0,41985,Offline checks of Writence certificates and manuscript receipts
+2026-12-25T20:56:49Z,quarry-ats-jobs,0.1.0,Quarry Data <quarrydata.lab7053@gmail.com>,MIT,35004,"Stdlib-only Python client and CLI for the Quarry Data ATS Jobs Feed: search fresh jobs from 600 Greenhouse, Lever and Ashby boards (free tier up to 25 jobs per request)."
+2026-12-25T20:57:34Z,bigstuff,0.1.0,Roy Nalven,MIT,364077,"Don't sweat the small stuff: several AI model families review your plan, your coding agent fixes what they agree on, and you see only the decisions that need you."
+2026-12-25T20:58:10Z,ashar-cli,0.1.2,Ashar Farooq,MIT,38608,Ashar Farooq's personal command-line tool.
+2026-12-25T21:05:57Z,gprinter,6.0.0,Guilherme,MIT,36404,A practical terminal output and input utility library.
+2026-12-25T21:09:51Z,blendshape-router,0.1.1,Jeka8833,MIT,31867307,Real-time router from Unified Expressions face tracking to VRChat and other programs. All programs.
+2026-12-25T21:13:25Z,blendshape-router-vrcft,0.1.1,Jeka8833,MIT,28691529,"Real-time router from Unified Expressions face tracking to VRChat and other programs. Only VRChat and ChilloutVR, with the calculation without network."
+2026-12-25T21:14:32Z,mkdocs-sequence-plus,0.1.0,Byrne Reese,MIT,37551,Build-time sequence diagrams for MkDocs
+2026-12-25T21:15:04Z,ehri,0.5.0,Elevare Health AI Inc.,Apache-2.0,48545,"Python SDK for Ehri: AI security for healthcare agents. Checks every input before the model reads it, with an MCP guard."
+2026-12-25T21:16:08Z,blendshape-router-general,0.1.1,Jeka8833,MIT,15838592,"Real-time router from Unified Expressions face tracking to VRChat and other programs. Only iFacialMocap, MeowFace, FoxyFace, Live Link Face and Project Babble."
+2026-12-25T21:19:17Z,ravenlog,0.1.0,Ravenlog <support@ravenlog.ai>,MIT,65922,Ravenlog agent observability SDK
+2026-12-25T21:19:28Z,fvlang,0.0.1,,,2764,FVLang — a formal verification language (early stage)
