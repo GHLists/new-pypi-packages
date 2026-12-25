@@ -1,0 +1,39 @@
+created_at,package,version,author,license,size,summary
+2026-12-25T09:22:49Z,eeglab-neuroscanio,1.9,Arnaud Delorme <eeglab@sccn.ucsd.edu>,GPL-3.0-or-later,65564,Import Neuroscan .CNT and .EEG binary recordings into EEGPrep (Python version of the EEGLAB neuroscanio plugin)
+2026-12-25T09:25:36Z,terranova,0.1.1,"Carlos Rodriguez-Pardo, Massimo Tavoni",Apache-2.0,101054,TerraNova: a foundation model for the Anthropocene. Inference and adaptation on the frozen backbone.
+2026-12-25T09:26:24Z,socialscraper-ai,0.1.4,Social Scraper,MIT,37368,"Read public social media: profiles, posts, comments, search and video from 17 networks in one shape."
+2026-12-25T09:27:43Z,pto-serving,0.0.1a0,,MIT,8226,Session-aware HTTP routing for replicated text generation services
+2026-12-25T09:28:31Z,maku,0.59.0,"""Inference Shell Inc."" <hello@inference.sh>",MIT,4767,Maku Python SDK (the inferencesh package under the Maku name)
+2026-12-25T09:30:26Z,sheetlens,0.2.0,sheetlens contributors,MIT,227120,"Schema-directed, deterministic Excel extraction for business models."
+2026-12-25T09:31:06Z,hedgerow,0.1.0,Hedgerow <hello@hedgerow.dev>,MIT,67991,"Unified local proxy, package checker, and model load guard wrapping Buckthorn and Hayward."
+2026-12-25T09:32:19Z,scitex-courier,0.1.0,SciTeX Inc.,AGPL-3.0-only,5842546,Deliver a file through relays that must not be able to read it (prototype)
+2026-12-25T09:35:25Z,crawlora-pinterest,0.1.0,Crawlora,MIT,23808,"Python client for Crawlora's hosted Pinterest API. Access search, pins, boards, ideas, categories, and public user profiles."
+2026-12-25T09:36:48Z,pypto-serving,0.0.1a0,,MIT,5381,Incremental stop-string filtering for streaming text generation
+2026-12-25T09:37:30Z,agentica-contrib-tools,1.7.0,XuMing <xuming624@qq.com>,Apache-2.0,109861,Community & third-party integration tools for the agentica AI agent SDK
+2026-12-25T09:37:41Z,evaltrace,1.1.0,Subhodeep Roy,MIT,80371,"Record and replay AI agent tool calls, detect loops, and enforce cost limits in CI."
+2026-12-25T09:38:03Z,loial,0.0.1a0,,Apache-2.0,2780,A build tool for large Lean 4 projects (early development)
+2026-12-25T09:38:59Z,turbolbm,0.1.1,,MIT,8700161,Lattice Boltzmann flow solver for GPUs (OpenCL)
+2026-12-25T09:41:49Z,verin,0.0.1a0,,MIT OR Apache-2.0 OR BSD-3-Clause,2158,A computer algebra system with a Rust core
+2026-12-25T09:41:55Z,sympy-bela,0.0.1a0,,MIT OR Apache-2.0 OR BSD-3-Clause,2279,"A SymPy-compatible computer algebra system in Rust, not affiliated with the SymPy project"
+2026-12-25T09:42:16Z,feax-cudss,0.1.0,"John Viljoen, Naruki Ichihara",MIT,520438,"cuDSS sparse direct solves for JAX, packaged for FEAX (a build of spineax)"
+2026-12-25T09:43:38Z,arcana-cartomancer,0.3.1,,MIT,53191,Validate and inspect tarot decks
+2026-12-25T09:44:07Z,mira-scenarios,0.1.1,Saai Sudarsanan (0xhunterkiller),Apache-2.0,64378,"Run an agent through a scenario: a story of messages, actions and time, from a plain text file."
+2026-12-25T09:44:13Z,baml-grotto,0.226.3.post1,"Boundary <contact@boundaryml.com>, Grotto <engineering@grotto.ai>",Apache-2.0,120036969,Grotto fork of BAML v0 — Python runtime for baml_client
+2026-12-25T09:49:47Z,reincarn8,0.1.0,Harshdeep Singh,MIT,352598,"Python SDK for Reincarn8, a replay-first debugger for AI agents: tracing, LLM wrappers, replay and cassette tests."
+2026-12-25T09:51:32Z,opensandbox-labs,1.2.1,,LicenseRef-MITNC-1.0,11674,Native Python client for OpenSandbox Labs
+2026-12-25T09:53:09Z,hushed,0.3.0,Srinjoy Ghosh,MIT,8325714,Find the errors your Python code swallowed: run your tests or any script unchanged and see what the except blocks hid.
+2026-12-25T09:55:09Z,haql-coords,0.1.0,haql,"MIT License Copyright (c) 2026 haql (https://github.com/haql-lab) Permission is hereby granted, fre…",15747,"Zero-dependency coordinate and well survey calculation library for oil & gas (minimum curvature, UTM)."
+2026-12-25T09:56:09Z,tsdetect,1.1.0,Kerem Gür,,3639930,"Base type, events and their locations in a univariate time series"
+2026-12-25T09:56:30Z,osa-funasr,0.1.0,,Apache-2.0,60154,"FunASR (Paraformer, SenseVoice and the offline FunASR pipeline) engine extension for OpenSpeechAPI"
+2026-12-25T09:56:52Z,haql-pvt,0.1.0,haql,"MIT License Copyright (c) 2026 haql (https://github.com/haql-lab) Permission is hereby granted, fre…",8337,"PVT fluid property correlations — Standing, Vasquez-Beggs, Beggs-Robinson, Papay Z-factor, Lee-Gonzalez-Eakin gas viscosity."
+2026-12-25T09:56:53Z,crewai-forager,0.1.0,"Forager.ai, LLC",MIT,8029,"Forager API tools for CrewAI: search people, companies and job posts, look up profiles, phones and verified work emails."
+2026-12-25T09:57:25Z,dspy-forager,0.1.0,"Forager.ai, LLC",MIT,7431,"Forager API tools for DSPy: search people, companies and job posts, look up profiles, phones and verified work emails."
+2026-12-25T09:57:56Z,forager-haystack,0.1.0,"Forager.ai, LLC",MIT,8220,"Forager API tools for Haystack: search people, companies and job posts, look up profiles, phones and verified work emails."
+2026-12-25T09:58:28Z,google-adk-forager,0.1.0,"Forager.ai, LLC",MIT,7936,"Forager API tools for Google ADK (Agent Development Kit): search people, companies and job posts, look up profiles, phones and verified work emails."
+2026-12-25T09:59:07Z,video-qa-kit,0.3.0,,"MIT License Copyright (c) 2026 Video QA Kit contributors Permission is hereby granted, free of char…",466860,Local video inspection and evidence for editors and agents
+2026-12-25T10:02:44Z,icosia-livekit-agent,0.1.0,ICOSIA <dev@icosia.ai>,MIT,40283,Official LiveKit Agents plugin for ICOSIA (ICO-1) real-time interactive AI avatars
+2026-12-25T10:04:33Z,tree-sitter-dart-ai,0.2.1,Kasper Overgård Nielsen <kasper@byolimit.com>,MIT,4142095,"Dart grammar for tree-sitter, faster and with better recovery from broken code (fork of nielsenko/tree-sitter-dart)"
+2026-12-25T10:09:45Z,llm-toolcall,0.2.0,,Apache-2.0,505536,"Governed tool calling for LLM agents: the model proposes a call, a deterministic layer decides whether and how it runs."
+2026-12-25T10:18:38Z,annqarib,0.1.0,nsiddiqui248,AGPL-3.0-only,654550,"Vector search index with low memory use, fast builds, live updates and recall targets that tune themselves"
+2026-12-25T10:18:56Z,kmemo,2.4.1,NaCode Studios,Apache-2.0,34078,Refuse the wrong answer from a semantic cache: guards that read two prompts and say whether one answer serves both.
+2026-12-25T10:20:37Z,redhanded,0.3.0,Jan Heinemann,MIT,409452,"Catch your coding agent red-handed: flags deleted, skipped and weakened tests in the git diff."
