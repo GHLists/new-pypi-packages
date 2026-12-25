@@ -1,0 +1,60 @@
+created_at,package,version,author,license,size,summary
+2026-12-25T10:21:05Z,pyuntwine,0.1.0,Aman Ranjan,,50480,A python port of hobuinc/untwine
+2026-12-25T10:23:16Z,scitex-eda,0.1.1,Yusuke Watanabe <ywatanabe@scitex.ai>,AGPL-3.0-only,4256226,Write down what a small circuit on a chip has to do; get a drawing of it and an honest test report. Analog layout with open-source EDA tools on SKY130
+2026-12-25T10:25:31Z,Scientific-Mesh,0.2.0,Martin Poinsinet de Sivry-Houle,MIT,23238,Exchange and audit conforming tetrahedral meshes in SI units
+2026-12-25T10:27:32Z,cocorof-audio-processor,0.1.0,CocoRoF,Apache-2.0,4244021,"Speech audio preprocessing for ASR: a WAV goes in, a clean WAV comes out. No torch."
+2026-12-25T10:30:15Z,haql-forecast,0.1.0,haql,"MIT License Copyright (c) 2026 haql (https://github.com/haql-lab) Permission is hereby granted, fre…",12969,Decline curve analysis — Arps and Duong production forecasting with EUR estimation.
+2026-12-25T10:30:20Z,haql-pipesim,0.1.0,haql,"MIT License Copyright (c) 2026 haql (https://github.com/haql-lab) Permission is hereby granted, fre…",13230,"Multiphase flow in pipes — Beggs-Brill, VLP/IPR, and tubing performance."
+2026-12-25T10:30:27Z,pelican-image-optimizer,0.3.0,Wei Lee,,29029,Optimize Pelican static images and add responsive article markup
+2026-12-25T10:30:45Z,auto-mas-signflow,0.1.3,AUTO-MAS Team,AGPL-3.0-or-later,1283645,SignFlow 游戏社区核心插件：账号、平台协议与社区数据门面
+2026-12-25T10:31:31Z,distillkit-mcp,0.1.1,DistillKit Contributors,MIT,145779,Modular synthetic dataset generation and knowledge distillation framework with MCP server and CLI.
+2026-12-25T10:31:49Z,auto-mas-signflow-notes,0.1.3,AUTO-MAS Team,AGPL-3.0-or-later,119170,在游戏社区页面补充展示各游戏日常便笺的完整内容，不干扰 AUTO-MAS 自带的活动展示。
+2026-12-25T10:36:10Z,brother-label-wifi,0.1.1,Fabian Rigoll,GPL-3.0-or-later,233091,Guide Brother label printers through Wi-Fi and network setup over USB
+2026-12-25T10:37:04Z,aera-quantum-mcp,1.0.0,,,4020,"Classical quantum circuit simulation for AI agents, up to 10 qubits."
+2026-12-25T10:37:05Z,constantine-mcp,1.0.0,,,3511,Read-only Constantine fleet status and fault lookup. Never robot control.
+2026-12-25T10:37:07Z,ferrilint-mcp,1.0.0,,,3626,Audit RPM specs and ELF hardening for AI agents.
+2026-12-25T10:37:08Z,riemann-mcp,1.0.0,,,3968,Time-series anomaly triage and fleet health checks for AI agents.
+2026-12-25T10:37:10Z,esedsa,1.0.9,,,106989,Merged ESE Data Structures and Algorithms question and solution package
+2026-12-25T10:37:13Z,auto-mas-signflow-gacha,0.1.3,AUTO-MAS Team,AGPL-3.0-or-later,69129,记录并展示抽卡结果，首批接入森空岛明日方舟，其他游戏按 tag 分页预留。
+2026-12-25T10:37:59Z,fs-maintained,2.4.17,Will McGugan,MIT,333320,"Drop-in replacement for fs (PyFilesystem2) that works with Python 3.12+ and setuptools 82+, no pkg_resources"
+2026-12-25T10:38:49Z,swiftfetch,2.34.2,swiftfetch contributors,Apache-2.0,862216,Async-ready HTTP for Humans! A requests fork with first-class asyncio support and a persistent connection runtime.
+2026-12-25T10:39:34Z,auto-mas-signflow-token,0.1.3,AUTO-MAS Team,AGPL-3.0-or-later,98578,通过扫码、短信或账密获取各游戏社区 Token，凭据仅保存在本机。
+2026-12-25T10:40:12Z,universal-html-report,2.1.0,Srinjoy Ghosh,MIT,362018,"Turn any Python run into one self-contained, shareable HTML report: prints, logs, tables, plots and crashes."
+2026-12-25T10:40:16Z,fazan,0.1.2,,MIT,819058,"Find official law, see what it said on the dates of a case, and check that an answer quotes it correctly. Spain, EU, UK, European Court of Human Rights, UN."
+2026-12-25T10:41:12Z,fractometry,0.1.2,Habib Ollah Bahramkhani <h.bahramkhani@gmail.com>,Apache-2.0,560858,"Two-photo photogrammetry and roughness analysis (JRC, Z2, profiles, statistics) of rock fracture surfaces."
+2026-12-25T10:42:03Z,bytertc,3.60.1.298572380.2,,,33814406,ByteRTC SDK for Python
+2026-12-25T10:42:07Z,lend,0.1.1,Alen Joses R,Apache-2.0,140258,"Use your Mac's connection, VPN included, on your phone."
+2026-12-25T10:42:21Z,psf-os,0.4.2,TN Holdings,AGPL-3.0-only,659695,"A self-checking layer between a user's circuit and an IBM heavy-hex device, without the calibration map"
+2026-12-25T10:43:02Z,tensorworks-nova,0.1.0,Tensorworks <support@tensorworks.net>,MIT,187988,"Read, search, publish and serve Nova indexes: signed, searchable catalogs of files on a peer-to-peer network."
+2026-12-25T10:44:53Z,tempest-integrations,0.1.0,Mauricio Benjamin,MIT,1394914,"Framework-free clients for third-party services: OpenPix, Mercado Pago, Stripe, WhatsApp (zap), RevenueCat, Google Places, Apify, LinkedIn and Google Drive. Works with FastAPI, Django or a plain scri…"
+2026-12-25T10:45:18Z,tempest-hostbridge,0.1.0,Mauricio Benjamin,MIT,244378,"Framework-free control of the host a process runs on: confined file access, PDF reading, commands and power, in-process under WSL or over HTTP to an agent. Works with FastAPI, Django or a plain scrip…"
+2026-12-25T10:45:40Z,tempest-rooms,0.1.0,Mauricio Benjamin,MIT,237678,"Framework-free multiplayer game rooms: a relay server over raw TCP with room codes, host election, reconnection, rate limits and binary or JSON relay. Runs in a plain asyncio program."
+2026-12-25T10:45:47Z,pipefault,0.1.0,,Apache-2.0,187546,Inject reproducible data faults into a pipeline and check that its data contracts still hold.
+2026-12-25T10:45:51Z,rawbrowse,0.1.0,,,9364,A terminal browser where you have to write the HTTP requests yourself.
+2026-12-25T10:46:08Z,tempest-modelops,0.1.0,Mauricio Benjamin,MIT,509695,"Framework-free model ops: export scikit-learn and torch models to ONNX, quantize, benchmark with energy, serve on the edge and monitor drift. Works with FastAPI, Django or a plain script."
+2026-12-25T10:46:44Z,chimera-morph,1.0.3,Dr. Ralph Clayton,Apache-2.0,23431,"Control the Chimera VPN app from Python: on, off, status and logs"
+2026-12-25T10:47:08Z,releaselag,0.1.1,gvdb,Apache-2.0,41123,"When was this US macro number actually public? Release dates for COT, FINRA short interest and margin debt, official release clocks, and a field guide to the traps in free macro data."
+2026-12-25T10:47:24Z,forcetrace,0.4.0,darshmenon,Apache-2.0,72523,Contact-force metrics and plots for robot manipulation runs (peg-in-hole and similar).
+2026-12-25T10:47:25Z,reachlens,0.5.0,,MIT,70299,"Reachability and IK-success maps for robot arms, in MuJoCo (no ROS needed)."
+2026-12-25T10:47:27Z,percept-doctor,0.3.0,darshmenon,Apache-2.0,51031,"Attach to a running ROS 2 robot and report camera, depth and point cloud health."
+2026-12-25T10:49:08Z,azure-mgmt-migratecollectors,0.0.0b1,Microsoft Corporation <azuresdkengsysadmins@microsoft.com>,MIT,3284,This package will be released in the near future. Stay tuned!
+2026-12-25T10:50:41Z,flagmega,0.1.0,,Apache-2.0,6106057,A staged model compiler and runtime for FlagTree
+2026-12-25T10:50:54Z,ludishtein,1.0.1,John Morris,MIT,96893664,"Did you mean? Fast fuzzy string matching: the closest word in a list, near-duplicates, and the similarity of two strings. No dependencies."
+2026-12-25T10:51:20Z,flk,2.0.0,Orankio,Apache-2.0,37414,Firsthand-Lacking Knowledge: keep what an AI agent lived apart from what it merely knows
+2026-12-25T10:52:57Z,azure-mgmt-migratemachineassessments,0.0.0b1,Microsoft Corporation <azuresdkengsysadmins@microsoft.com>,MIT,3428,This package will be released in the near future. Stay tuned!
+2026-12-25T10:53:05Z,anadata-cli,1.1.0,,,71322,Official Ana data infrastructure CLI
+2026-12-25T11:04:15Z,memoryh,0.1.0,,,24882757,"Embedded, MVCC-versioned memory for AI agents in Rust (Python bindings)"
+2026-12-25T11:06:13Z,qos-lint,0.1.0,,Apache-2.0,43003,Find ROS 2 publisher/subscriber pairs whose QoS settings cannot connect
+2026-12-25T11:06:14Z,bag-diff,0.1.0,,Apache-2.0,46891,Regression check for ROS 2 bags: compare a known-good recording with a new one
+2026-12-25T11:06:15Z,vslam-preflight,0.1.0,,Apache-2.0,38217,"Pre-flight and tracking-loss checks for visual SLAM: intrinsics vs camera_info, depth units, texture, lost-tracking counts"
+2026-12-25T11:08:28Z,roxlib,0.7.9,abdullah-5j,MIT,208729,"An offline Python SDK for running authorized red-team engagements: scope/authorization enforcement, an accountable operation ledger, and pre-execution detection forecasting (OPSEC pre-flight)."
+2026-12-25T11:08:33Z,cvrkode,1.0.0,"""Rishah ApS (cvrkode)"" <support@cvrkode.dk>",MIT,18490,"Klient til cvrkode: danske CVR-data (virksomheder, P-enheder, regnskaber, ejere, roller, ansatte og målgruppesøgning) gennem en enkel API."
+2026-12-25T11:10:31Z,freeline,0.1.0,Abhiram,MIT,548962,Free-tier API quota gateway — never 429 on free tiers again
+2026-12-25T11:10:39Z,grafton-config,0.4.0,Grant Sparks <grant@grafton.ai>,Apache-2.0,1730908,"Typed, layered TOML configuration whose values can refer to each other"
+2026-12-25T11:11:22Z,dex-connector-pinterest,0.1.0,,MIT,91313,Pinterest connector for Dex Flows
+2026-12-25T11:11:46Z,torch2rust,0.1.0,The torch2rust contributors,BSD-3-Clause,45623054,"PyTorch 2.12.1 ported to pure Rust: tensors, autograd, nn and optim, on the CPU and the GPU of a Mac"
+2026-12-25T11:12:32Z,Regressior,1.0.0,,,71284,Machine learning lab code with theory notes
+2026-12-25T11:12:39Z,speedshim,0.1.0,aarav-agarwal331,MIT,19148827,"Makes pdfplumber, pdfminer.six and PyYAML faster without changing your code or their results."
+2026-12-25T11:13:34Z,autosar-she,1.0.0,Nguyen Khac Duy <nkduy.prv@gmail.com>,,74838,Implementation of AUTOSAR-SHE MemoryUpdate protocol in Python
+2026-12-25T11:16:54Z,lisaba-digression,0.1.0,Kionowo,Apache-2.0,5291723,"Tells whether a message stays on the conversation's topic: keyword fast path, optional LLM, drift and follow-up detection (Rust core)"
+2026-12-25T11:17:46Z,typeast,0.2.0a0,Typeast Contributors,Apache-2.0,438615,Extensible Markdown rendering and configurable Word document builds
