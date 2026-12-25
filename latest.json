@@ -1,27 +1,27 @@
 {
   "list": {
-    "count": 53,
-    "from": "2026-12-25T00:20:43.9494Z",
-    "path": "data/new-packages-2026-12-25T01-20-16-573605Z.csv",
-    "to": "2026-12-25T01:20:16.573605Z"
+    "count": 33,
+    "from": "2026-12-25T01:20:16.573605Z",
+    "path": "data/new-packages-2026-12-25T02-18-57-956211Z.csv",
+    "to": "2026-12-25T02:18:57.956211Z"
   },
   "pending": [
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-24T23:36:05Z",
       "package": "adalflow-common",
       "since": "2026-12-24T23:19:06.643363Z",
       "version": "0.1798155361.0"
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-25T00:40:14Z",
       "package": "pyrmathnumconv",
       "since": "2026-12-25T00:20:43.9494Z",
       "version": null
     }
   ],
-  "serial": 45686175,
+  "serial": 45687997,
   "source_truncated": false,
-  "window": "2026-12-25T01:20:16.573605Z"
+  "window": "2026-12-25T02:18:57.956211Z"
 }
