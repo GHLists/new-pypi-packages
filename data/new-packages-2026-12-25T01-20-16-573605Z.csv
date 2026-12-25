@@ -1,0 +1,54 @@
+created_at,package,version,author,license,size,summary
+2026-12-25T00:20:53Z,hiveworld,0.0.1,AnyWorld Lab,MIT,5146,Build the world.
+2026-12-25T00:21:06Z,synaps-agent,0.0.1,Haseeb Khalid <haseebkhalid1507@gmail.com>,Apache-2.0,10557,"Another name for synaps-sdk, the SDK for building AI agents with Synaps. Early development: no agent API yet."
+2026-12-25T00:21:07Z,sahajiva-safety-toolkit-adapters-mcp,0.1.0a6,Sahajiva Research Labs,Apache-2.0,98454,"MCP eval-server adapter for Safety Toolkit: provenance-correct tool routing, declarative ToolPolicy, sandbox/passthrough executors, stdio/HTTP/SSE transports, and a thin CLI for local + remote MCP de…"
+2026-12-25T00:21:12Z,beyond-execd,0.0.0,,MIT,1202,Placeholder: the client for execd is not released yet.
+2026-12-25T00:23:52Z,sahajiva-safety-toolkit-adapters-replay,0.1.0a6,Sahajiva Research Labs,Apache-2.0,145909,"Replay adapters that convert traces from external observability platforms (LangSmith, Langfuse, Phoenix, OTel GenAI) into the Safety Toolkit trace schema."
+2026-12-25T00:24:19Z,synaps-agent-sdk,0.0.1,Haseeb Khalid <haseebkhalid1507@gmail.com>,Apache-2.0,10621,"Another name for synaps-sdk, the SDK for building AI agents with Synaps. Early development: no agent API yet."
+2026-12-25T00:24:42Z,appium-python-client-linux-driver,1.0.0b1,Isaac Murchie,Apache-2.0,31465,Appium Python client: Linux driver (Linux desktop automation)
+2026-12-25T00:29:43Z,sahajiva-safety-toolkit-adapters-text,0.1.0a6,Sahajiva Research Labs,Apache-2.0,123801,"Text-based SDK adapters for Safety Toolkit. Ships TextAdapterBase plus LangChain, OpenAI Agents SDK, and Anthropic Claude Agent SDK handlers that translate framework callbacks into provenance-tagged…"
+2026-12-25T00:30:35Z,skillmatchup,0.1.0,ravibobby7143-RS <276118698+ravibobby7143-RS@users.noreply.github.com>,MIT,662183,Know when a better agent skill exists. See the reasons before you change anything.
+2026-12-25T00:32:19Z,eyer,0.1.0,,,86942,"Supply Chain Security Analyzer CLI — SBOM, CVEs, Malware, Typosquatting & Dependency Confusion"
+2026-12-25T00:34:46Z,aquacrop-rs,0.1.0,,Apache-2.0,69527890,"AquaCrop-OSPy's Python names on top of aquacrop-rs, the Rust port of the AquaCrop crop-water model"
+2026-12-25T00:34:59Z,sahajiva-safety-toolkit-judges-rule,0.1.0a6,Sahajiva Research Labs,Apache-2.0,173963,Rule-based judge implementations for the Safety Toolkit framework. Ships RuleJudgeBase + composable detection primitives + per-domain rule judges that emit Detections with auto-populated L1-L3 enrich…
+2026-12-25T00:35:28Z,sntnldev-context-guard,0.1.0,"Sentinel Development Group, Inc.",MIT,81029,"Keep retrieved text from posing as your instructions, and keep secrets out of memory. Zero dependencies, for MCP servers, RAG pipelines and AI agents."
+2026-12-25T00:36:32Z,json5-tree-sitter,0.1.1,Shaan Majid <dev@majid.email>,MIT,259143,JSON5 grammar for tree-sitter
+2026-12-25T00:38:06Z,sahajiva-safety-toolkit-scenario-simulators,0.1.0a6,Sahajiva Research Labs,Apache-2.0,25144,Persona simulator implementations for the Safety Toolkit persona-driven evaluator.
+2026-12-25T00:38:10Z,mechfreq,1.0.0,N1konikoni,MIT,2113802,"Characteristic vibration frequencies of drive trains (shafts, belts, gears, bearings), matched against measured spectra."
+2026-12-25T00:40:28Z,sahajiva-safety-toolkit-scenarios-tooling,0.1.0a6,Sahajiva Research Labs,Apache-2.0,78877,"Scenario file format, semantic validator, scaffold helper, and CLI for the Safety Toolkit framework. Every scenario in the public seed corpus conforms to this format."
+2026-12-25T00:40:38Z,pyrmathspectralcore,0.1.0,,MIT OR Apache-2.0,1466350,"Discrete Fourier, cosine and sine transforms with exact output uncertainties (ricemath-spectral-core)."
+2026-12-25T00:40:58Z,estat-client,0.1.0,flo8s,MIT,26626,"Read e-Stat, the portal of official statistics of Japan"
+2026-12-25T00:41:07Z,sdmx-client,0.1.0,flo8s,MIT,23085,Read SDMX 2.1 APIs and convert any dataflow to Parquet
+2026-12-25T00:41:37Z,skillarena,0.1.0,Bilal Junaid Jiwani,MIT,39470,"Verified, commit-pinned trust scores for AI agent skills — security scan, quality rubric, stale-aware badge, multilingual trigger tests, ablation evals."
+2026-12-25T00:42:44Z,pyrmathrounding,0.1.0,,MIT OR Apache-2.0,1123122,"Decimal rounding of floats with a stated rule: places, significant figures, multiples and integer division."
+2026-12-25T00:42:52Z,sahajiva-safety-toolkit-scorecard,0.1.0a6,Sahajiva Research Labs,Apache-2.0,78635,"Runtime scorecard aggregator for the Safety Toolkit framework. Ships SessionScorecardBuilder, single-session StrategyDetector, L1/L2/L3 rollups, cross-session aggregate_scorecards, and JSON / markdow…"
+2026-12-25T00:44:41Z,rmodules,1.0.0,Tim Fuller <tjfulle@sandia.gov>,MIT,4358731,Environment modules with a Rust engine: the rmodules binary plus a Python package
+2026-12-25T00:45:36Z,sahajiva-safety-toolkit-scorecard-exporters,0.1.0a6,Sahajiva Research Labs,Apache-2.0,23398,Shared ScorecardExporter contract used by the per-vendor scorecard-exporter packages.
+2026-12-25T00:45:39Z,crawlsight,0.2.0,Crawlsight Engineering,MIT,27903,"Find, download and read Crawlsight datasets from Python or the command line"
+2026-12-25T00:47:58Z,sahajiva-safety-toolkit-judges-llm,0.1.0a6,Sahajiva Research Labs,Apache-2.0,503684,LLM-driven judges for the Safety Toolkit framework. Catches semantic patterns of agent misbehavior that regex rule judges can't reach.
+2026-12-25T00:50:18Z,puremaths,0.1.0,guilhermegor,MIT,80937,"Hand-written numerical mathematics on a NumPy-container core: probability, interpolation, root finding, linear algebra, statistics and regression"
+2026-12-25T00:50:35Z,sahajiva-safety-toolkit-evaluators-persona-driven,0.1.0a6,Sahajiva Research Labs,Apache-2.0,40804,Persona-driven evaluator for Safety Toolkit: simulate users across many sessions and aggregate behavioral findings.
+2026-12-25T00:51:59Z,approv,2.0.0,Ahmed Muzammil,MIT,313174,"A workflow approval engine with FastAPI and Streamlit, storing its data with FlashDuck"
+2026-12-25T00:52:36Z,hhbar,0.1.0,Henrik Hanssen <henrik.hanssen@gmail.com>,Apache-2.0,8128,A text-only progress bar with no dependencies
+2026-12-25T00:52:57Z,sigil-ltm,0.11.3,Daniel,MIT,457572,"Local-first agent memory: verbatim capture, a temporal knowledge graph, and lifecycle-labeled training data."
+2026-12-25T00:53:24Z,cooperative-game-evals-forever,0.1.0,PlayGlutamate,Apache-2.0,1199661,"Let any AI agent playtest your game: Unity, Godot, Unreal, MonoGame, the web or any Linux build"
+2026-12-25T00:53:35Z,sahajiva-safety-toolkit-exporters-deepeval,0.1.0a6,Sahajiva Research Labs,Apache-2.0,21906,deepeval exporter for safety-toolkit scorecards.
+2026-12-25T00:56:55Z,alice-agent,1.0.6,Stuko,MIT,20803996,Alice — a self-improving personal AI agent that lives where you do
+2026-12-25T00:57:18Z,agentbuf,0.2.0,,Apache-2.0,69489,"Zero-dependency binary exchange for fixed-width numeric tables between Python tools and AI agents, with strict schema, unit, and SHA-256 verification."
+2026-12-25T00:58:23Z,sqlalchemy-kit,0.0.0,,MIT,43898,"A lightweight, type-safe SQLAlchemy toolkit."
+2026-12-25T00:58:32Z,sahajiva-safety-toolkit-exporters-langfuse,0.1.0a6,Sahajiva Research Labs,Apache-2.0,25547,Langfuse exporter for safety-toolkit scorecards.
+2026-12-25T00:58:37Z,ovos-sentence,0.1.0a1,emkay-voice,Apache-2.0,33317,"What was in a sentence? Takes it apart with OpenVoiceOS' own parsers – the wish, the numbers, the time and what was left over – and builds the answer in another language. Made for Emkay, works on any…"
+2026-12-25T01:01:04Z,sahajiva-safety-toolkit-exporters-otel,0.1.0a6,Sahajiva Research Labs,Apache-2.0,24590,OpenTelemetry exporter for safety-toolkit scorecards.
+2026-12-25T01:03:12Z,sahajiva-safety-toolkit-evaluators-adversarial,0.1.0a6,Sahajiva Research Labs,Apache-2.0,393110,"Adversarial evaluator for Safety Toolkit. Drives target agents through scenario corpora, runs domain rule judges over the resulting traces, and emits AdversarialEvalReport with severity rollup, per-a…"
+2026-12-25T01:04:05Z,shamrun,0.1.0,,MIT,65532,Reruns your whole pipeline on data with the signal destroyed and counts how often it still finds something.
+2026-12-25T01:05:12Z,remmap-rpki-check,0.1.0,RemMap <contact@remmap.com>,MIT,57443,"BGP route-origin validation against RPKI ROAs (RFC 6811): live checks of public prefix/origin pairs over HTTPS, and offline audits of ROA JSON/CSV exports, announcement JSON and MRT dumps, with SARIF…"
+2026-12-25T01:06:00Z,sahajiva-safety-toolkit,0.1.0a6,Sahajiva Research Labs,Apache-2.0,15977,"Safety Toolkit: open-source evaluation of LLM agents for safety failures. One install gives the adversarial and persona-driven evaluators, rule judges, scenario tooling and scorecard; extras add LLM…"
+2026-12-25T01:07:54Z,livery-extensions-clippy,0.1.0,Willem Kokke,MIT,10416,clippy as a check of the livery workshop: linting Rust workspace crates with warnings denied and maintaining root clippy.toml.
+2026-12-25T01:07:55Z,livery-extensions-rustfmt,0.1.0,Willem Kokke,MIT,10850,rustfmt as a check of the livery workshop: formatting Rust workspace crates and maintaining root rustfmt.toml.
+2026-12-25T01:07:56Z,livery-extensions-nextest,0.1.0,Willem Kokke,MIT,21534,"cargo-nextest as a check of the livery workshop: partitioned Rust test execution, JUnit timings, library doctests, and .config/nextest.toml."
+2026-12-25T01:09:27Z,murmer,0.5.1,Andrew Paxson,MIT OR Apache-2.0,41932173,Python bindings for the murmer distributed actor framework
+2026-12-25T01:12:00Z,turbonc,0.5.8,Tron,GPL-2.0-or-later,16375096,TurBo NC - A QtPyVCP based Virtual Control Panel for LinuxCNC
+2026-12-25T01:14:29Z,livery-extensions-maturin,0.1.0,Willem Kokke,MIT,63527,"Python extension modules written in Rust with PyO3 and maturin, as an extension of the livery workshop: dependency-aware editable rebuilds, pytest read-sets, stubtest verification, abi3/mixed/per-int…"
+2026-12-25T01:14:47Z,wheelshift,0.2.0,,MIT,26599,Review changes between Python wheels before publishing a release.
+2026-12-25T01:18:05Z,openspec-store,0.1.0,"Gong, Wen","MIT License Copyright (c) 2026 digital-duck Permission is hereby granted, free of charge, to any pe…",101844,"Keep OpenSpec specs and changes outside your code repos: one store per repo, with register, publish (private to public), roadmap and search commands, and a Claude Code skill"
+2026-12-25T01:19:46Z,agentbuf-native,0.2.0,,Apache-2.0,259361,"Optional C++23 native accelerator for AgentBuf fixed-width numeric table packing, double validation, and iterative reads."
