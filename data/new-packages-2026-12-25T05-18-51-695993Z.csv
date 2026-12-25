@@ -1,0 +1,30 @@
+created_at,package,version,author,license,size,summary
+2026-12-25T04:21:51Z,tauway,0.2.1,Andi Pangeran,MIT,113343,"Launch kit for Bittensor v11 subnets: scaffold, btauth/1 signing, hardened scoring, red-team gate, MCP facts server"
+2026-12-25T04:22:16Z,takemerge,0.2.0,Anuj Joshi,MIT,53626,"Record in parts. Publish as one. Gain-matched joining, gentle silence tightening and loudness mastering for multi-part voiceovers."
+2026-12-25T04:23:23Z,poseidon-agent,4.8.0,Poseidon Agent contributors,MIT,4272979,Deterministic phase-governed execution engine for Keel Nav.
+2026-12-25T04:24:25Z,platypus-client,2.1.0,,Apache-2.0,1609426,Client for the REST API of a Platypus server
+2026-12-25T04:26:32Z,remmap-k8s-iac-audit,0.1.0,RemMap <contact@remmap.com>,MIT,73464,"Offline, zero-dependency security auditor for Kubernetes manifests, Helm values, and Terraform IaC configs (AWS, GCP, Azure, Cloudflare) with SARIF output, GitHub Action, and stdio MCP server."
+2026-12-25T04:28:44Z,rottenford,0.1.0,Matheus Santos Rodrigues,MIT AND OFL-1.1 AND ISC,1263643,Collect hundreds of responses to the same prompts and measure what repeats and what goes wrong.
+2026-12-25T04:28:57Z,claude-exchange,1.4.2,Cir0cuit,MIT,57561237,"Connects the Claude Code installs on all your computers and operating systems: MCP server, skill and command line"
+2026-12-25T04:38:37Z,ablihub,0.1.0,AbliHub Engineering,MIT,9910,Official Python SDK & CLI for AbliHub (abli-1) — Anonymous Uncensored & Weight-Level Abliterated OpenAI-Compatible LLM API
+2026-12-25T04:42:47Z,lyrito-registry,0.1.15,,"GNU AFFERO GENERAL PUBLIC LICENSE Version 3, 19 November 2007 Copyright (C) 2007 Free Software Foun…",256131,"Search and verify signed Lyrito Registry metadata for agent skills, plugins and MCP servers"
+2026-12-25T04:43:48Z,fire-ai,0.2.0b6,Fire ML Contributors,MIT OR Apache-2.0,22373877,"Fast-compiling, memory-efficient deep learning framework in Rust with Python bindings"
+2026-12-25T04:46:34Z,eikogram-cgm,0.1.0,"""Ribose Inc."" <open.source@ribose.com>",BSD-3-Clause,8394219,"Python bindings for eikogram-cgm: CGM (ISO/IEC 8632) metafile model, clear-text encoding, WebCGM 2.1 validation and Eikogram drawing projection"
+2026-12-25T04:48:48Z,ht8-wiki-mcp,0.1.0,,MIT,380266,HT8 Wiki MCP Server - 为 AI Agent 提供 HT8 MCU 选型与知识检索（BA45F 起步）
+2026-12-25T04:48:48Z,ludishtein-match,1.0.0,John Morris,MIT,96910601,"Did you mean? Fast fuzzy string matching: the closest word in a list, near-duplicates, and the similarity of two strings. No dependencies."
+2026-12-25T04:49:07Z,node804-vcenter,0.2.0,Michael Pope,MIT,222187,"Workflow-shaped, read-first MCP server for VMware vCenter / vSphere"
+2026-12-25T04:49:36Z,brkraw-viewer-accel,0.6.0,,,1328352,Rust 3D engine of the brkraw viewer
+2026-12-25T04:51:40Z,hcslib,0.3.1,Elizabeth Osborn <liz.osborn@humancensys.com>,Apache-2.0,589915,HCSLib: the shared setup library. Sets up new projects and catalogs and publishes generic parts.
+2026-12-25T04:52:42Z,remmap-skill-scan,0.1.0,RemMap <contact@remmap.com>,MIT,51998,"Offline, zero-dependency static security scanner for AI agent skills (SKILL.md), instruction files, agent manifests, and MCP configs."
+2026-12-25T04:53:43Z,portrait-photo-lint-mcp,0.1.0,witte <hello@looksmaxscale.com>,MIT,28923,"Local zero-dependency MCP server for portrait photo capture linting, deterministic 2D facial proportion math, and progress-photo comparability checks."
+2026-12-25T04:53:56Z,selltape,0.2.0,SellTape <hello@selltape.io>,MIT,7444,SellTape client: free token scan and x402-paid sell-side intelligence
+2026-12-25T04:55:43Z,motor-asm-samu,0.1.1,,,7671,"Motor matemático auto-compilable en Assembly SIMD (ARMv7 NEON, ARM64, x86_64) con fallback Python."
+2026-12-25T05:00:24Z,shopee-vllm,0.0.0,sc,BSD License,2359,A small example package
+2026-12-25T05:05:25Z,opentrader-hosted,0.1.0,,Apache-2.0,29312,Host opentrader for several customers: one process per customer behind a sign-in gateway.
+2026-12-25T05:05:26Z,opentrader-ibkr,0.1.0,,Apache-2.0,23914,"Interactive Brokers paper and live trading for opentrader, through TWS or IB Gateway."
+2026-12-25T05:05:27Z,opentrader-schwab,0.1.0,,Apache-2.0,20704,Charles Schwab for opentrader: live US stock trading through Schwab's Trader API.
+2026-12-25T05:05:28Z,opentrader-slack,0.1.0,,Apache-2.0,8466,"Alerts and the morning brief in Slack, through an incoming webhook, for opentrader."
+2026-12-25T05:06:13Z,mx3sw,0.6.0,Subhrojyoti Mandal,MIT,44888,Small helpers for spin-wave analysis of MuMax3 simulations
+2026-12-25T05:06:56Z,md-pele,26.12.0,,MIT,10216,Python-Markdown extension that draws Mermaid diagrams with Pele
+2026-12-25T05:13:47Z,gotu-ai,0.7.1,,"# Functional Source License, Version 1.1, MIT Future License ## Abbreviation FSL-1.1-MIT ## Notice…",450216,Gotu — personal cognitive reliability and governance layer.
+2026-12-25T05:18:11Z,guardrails-ko,1.0.0,,MIT,747286,"Guardrails for Korean LLM applications: PII masking, prompt-injection and profanity detection that survive Hangul obfuscation"
