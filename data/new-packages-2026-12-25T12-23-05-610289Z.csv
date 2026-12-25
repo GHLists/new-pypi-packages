@@ -1,0 +1,54 @@
+created_at,package,version,author,license,size,summary
+2026-12-25T11:24:05Z,zolvane,0.1.0b6,Zolvane contributors,Apache-2.0,585940,Python-first web UI framework — build beautiful interactive web apps in pure Python
+2026-12-25T11:26:42Z,agentvolley,0.1.1,,MIT,81245,"Claude and Antigravity hand each other coding tasks, and nothing lands until it is verified."
+2026-12-25T11:28:56Z,minimindslab-path-suffix-strip,0.1.0,MiniMindsLab,MIT,6742,"Strip one or more trailing path suffix segments from filesystem-like paths in a deterministic, cross-platform way."
+2026-12-25T11:29:52Z,timil,0.1.0,,MIT,45508,Let an AI agent trade a Phoenix account on Solana inside limits its owner set: Python SDK and MCP server.
+2026-12-25T11:30:18Z,nx-wjira,0.0.1,svcdevops,,1232,Name reserved by svcdevops to prevent dependency confusion attacks. Contains no code.
+2026-12-25T11:30:19Z,nx-wk8s,0.0.1,svcdevops,,1222,Name reserved by svcdevops to prevent dependency confusion attacks. Contains no code.
+2026-12-25T11:30:20Z,nx-wkhatu,0.0.1,svcdevops,,1241,Name reserved by svcdevops to prevent dependency confusion attacks. Contains no code.
+2026-12-25T11:30:21Z,nx-wlogger,0.0.1,svcdevops,,1251,Name reserved by svcdevops to prevent dependency confusion attacks. Contains no code.
+2026-12-25T11:31:36Z,Scientific-CAD,0.3.1,Martin Poinsinet de Sivry-Houle,MIT,1687255,Build native parametric solids with optional OpenCASCADE exchange
+2026-12-25T11:33:17Z,trigraph,0.2.31,Rajat Kumar Mondal <rajatmondal925@gmail.com>,AGPL-3.0-or-later,1799034,TriGraph: an RDF quad store with a Rust core and a Python package
+2026-12-25T11:34:53Z,lidar-imu-check,0.1.0,,Apache-2.0,26589,"Quick IMU checks before lidar-inertial SLAM: time lag, yaw-rate scale/bias, yaw offset (constant or not), gravity and gyro bias at rest"
+2026-12-25T11:34:53Z,robot-eval-gate,0.1.0,,Apache-2.0,24401,"Gate a pull request on a hash-locked pass rule for per-seed robot eval results: Wilson lower bound, paired exact McNemar vs a baseline, INVALID and INCONCLUSIVE kept apart from FAIL"
+2026-12-25T11:35:10Z,marker-servo,0.1.0,,MIT,31605,"Marker-based visual servoing: ArUco pose, Kalman filter, PBVS, damped least-squares IK, dual-arm sync"
+2026-12-25T11:36:04Z,spinarc,1.0.0,,Apache-2.0,29403561,"Spinarc: Zero-dependency C++17 / Python microsecond tool & intent router with causal discourse pooling, drift-free online unlearning, and conformal selective triage"
+2026-12-25T11:36:32Z,vietnam-notes,0.1.0,Vietnam Notes <contact@vietnam-notes.com>,MIT,15517,"Monthly weather averages for places in Vietnam: highs, rain and rainy days, 1991-2020. Works offline."
+2026-12-25T11:36:47Z,crawlora-comc,0.1.0,Crawlora,MIT,22590,"Python client for Crawlora's hosted COMC API. Access trading-card categories, listing details, and search."
+2026-12-25T11:39:17Z,farmkit,0.1.0,Lorenzo Sonnino,Apache-2.0,199782,"Run one piece of work over many inputs, on many servers that share only a folder"
+2026-12-25T11:39:34Z,praetorium-connector,0.9.0,Kristof Csillag <kristof.csillag@deai-labs.com>,Apache-2.0,47567,Makes this machine an environment of a praetorium server that cannot reach it: it dials out and stays connected
+2026-12-25T11:40:54Z,slam-score,0.1.0,,Apache-2.0,33994,"Score a recorded SLAM run against true walls (wall accuracy, ghost cells, travel, map->odom gaps), independent of any live probe"
+2026-12-25T11:41:01Z,run-hygiene,0.1.0,,Apache-2.0,28155,"Two small checks for experiment runs: lock a pass rule before the run and verify it was not changed, and flag a frozen probe that reads a flat value while the reference moves"
+2026-12-25T11:41:05Z,nav-bench-kit,0.1.1,darshmenon,Apache-2.0,35494,Compare navigation/exploration benchmark trials and guard shared-machine runs.
+2026-12-25T11:43:45Z,qedfy-agentkit,0.1.0,QEDFY,MIT,13273,"QEDFY ActionProvider for Coinbase AgentKit: pre-execution ALLOW/BLOCK treasury check with an Ed25519 TDX receipt, pay-per-call over x402 (0.25 USDC on Base)."
+2026-12-25T11:44:12Z,hsvc,5.1.0,AI Hispano,MIT,507738,"HSVC — Unified 48 kHz Harmonic-Spectral Voice Suite (Voice-to-Voice, One-Shot Real-Time, and Multilingual HSVC-TTS)"
+2026-12-25T11:44:22Z,xplanung,0.1.1,,,3927,XPlanung alias: re-exports openbim-xplanung.
+2026-12-25T11:44:48Z,q4-api,0.1.1,Q4 <api@q4.sa>,MIT,12509,"Python client for the Q4 API: Saudi stock market (Tadawul) data, financial statements with page-level sources, filings, earnings call transcripts and the trading calendar."
+2026-12-25T11:45:10Z,gm-format-pr,0.0.0a1,Globus Medical,LicenseRef-Proprietary,1930,Reserved name. Globus Medical internal package; not distributed on PyPI.
+2026-12-25T11:45:14Z,gm-inr-project-indexer,0.0.0a1,Globus Medical,LicenseRef-Proprietary,2039,Reserved name. Globus Medical internal package; not distributed on PyPI.
+2026-12-25T11:45:55Z,llm-agent-gate,0.1.0,Shayan Noorullah,Apache-2.0,409396,"Regression testing for LLM agents: record, replay, score and gate agent changes in CI."
+2026-12-25T11:46:07Z,relaytine,0.1.0,,MIT,21836,"Give Android phones an HTTP or SOCKS5 proxy through adb, for uiautomator2 scripts"
+2026-12-25T11:46:20Z,graphalgo-library,0.1.0.dev0,Dharti Raval,"MIT License Copyright (c) 2026 Dharti Raval Permission is hereby granted, free of charge, to any pe…",495996,"An independently implemented Python library for graph theory, algorithms, matrices, and computational graph analysis."
+2026-12-25T11:48:04Z,ownersnumbers,0.1.0,Natthasith Pongpetch <natthasithp@users.noreply.github.com>,MIT,53659,"Your AI wrote a figure. Is it in the data you gave it? Deterministic check of amounts, dates, weekdays and codes."
+2026-12-25T11:49:31Z,jupytour,0.1.0,,BSD-3-Clause,40856414,"Tour famous places in 3D in JupyterGIS, and meet the people you can see across the terrain"
+2026-12-25T11:50:26Z,pullflight,0.4.2,,MIT,101482,"Check pull request evidence, scope and test changes before review"
+2026-12-25T11:53:33Z,cve-triagent,0.4.0,,Apache-2.0 AND OFL-1.1,526950,"Triage a CVE against a real project: tools find the facts, code sets the score, a person decides."
+2026-12-25T11:55:06Z,equaltiles,0.1.0,,MIT,36214,"EqualTiles: equal-area map tiles for the whole globe (HEALPix x ellipsoid). Index math, hpxd elevation decoder, and a reader for the public data"
+2026-12-25T11:56:11Z,bowltop,0.1.1,studysnack,MIT,305278,A terminal aquarium where your running programs swim as fish. Find what is slowing you down and close it
+2026-12-25T11:56:28Z,vehicle-ir,0.1.0,,MIT,74219,通用载具中间表示与快慢双车道执行框架（确定性裁决内核 + 实时输入演示管道）
+2026-12-25T11:57:38Z,realeval,0.1.0,Dualistic,Apache-2.0,220724,"Can you trust this model with your tasks? Tests it on them, and on traps made from them, and gives a plain verdict."
+2026-12-25T11:59:13Z,mini-soc-replay,0.1.0,,MIT,355966,Replay SSH policy changes offline and turn login overlaps into regression tests.
+2026-12-25T12:01:23Z,pathtally,0.2.0,,MIT,6576,Check Git trees and ZIP releases for cross-platform filename conflicts
+2026-12-25T12:02:43Z,cotilla,0.1.0,Parham Alvani,MIT,289352,"Your Microsoft Teams, read and kept in order from a terminal or an AI agent (CLI + MCP server)"
+2026-12-25T12:04:08Z,horuseye,3.0.2,Omar Tamer,MIT,563737,"Active Directory attack-path, exposure and remediation analysis"
+2026-12-25T12:04:52Z,charms-db,1.6.2,,MIT OR Apache-2.0,3754407,Embedded vector database with typed metadata filtering (TurboVec + document log)
+2026-12-25T12:10:03Z,comex-worker,0.1.0,ComEx Engineering,Proprietary,381512,Secure distributed execution runtime between Conductor OSS and private corporate resources
+2026-12-25T12:14:09Z,incentive-ci,0.4.2,Swift Bot Labs,MIT,185603,"Tests whom a Bittensor subnet's scoring code pays: fail CI on the commit that makes cheating pay, and see which real miners a change hits."
+2026-12-25T12:15:44Z,lakescope,0.2.0,,Apache-2.0,328586,"See what happened to a Delta Lake table: history, schema, files and health, read from its transaction log"
+2026-12-25T12:16:28Z,unsim-mfd,0.1.0,,Apache-2.0,214012,UNsim-MFD: Hybrid differentiable traffic simulator with Link Transmission Model and MFD-based bathtub model
+2026-12-25T12:17:10Z,fastplotcompute,0.1.0,,MIT,804966,"FastPlotCompute is a standalone numerical computation library for mathematical expressions, computed data sources, dependency graphs, adaptive sampling, scalar fields, implicit functions, and recurre…"
+2026-12-25T12:17:49Z,omnibci-eeg8,0.4.0,,BSD-3-Clause,14096469,OmniBCI EEG-8 USB and BLE acquisition backend
+2026-12-25T12:17:50Z,omnibci,0.4.0,,BSD-3-Clause,45809,"Direct USB and BLE acquisition for OmniBCI boards, powered by the Rust SDK"
+2026-12-25T12:17:50Z,omnibci-eeg32,0.4.0,,BSD-3-Clause,17237906,"OmniBCI EEG-32 USB, E73 BLE and ESB acquisition backend"
+2026-12-25T12:19:26Z,zendesk-token-check,0.1.0,Structa,MIT,47288,"Offline scanner that finds Zendesk API-token authentication in code and config before tokens stop working on 2027-04-30, and shows the OAuth replacement."
+2026-12-25T12:19:42Z,lean-faith,1.1.1,lean-faith contributors,MIT,351332,"Semantic specification auditor for Lean 4 theorem statements — catches vacuous truths, totalisation traps, and informal-formal drift before and after proof search."
