@@ -1,27 +1,20 @@
 {
   "list": {
-    "count": 53,
-    "from": "2026-12-25T11:18:49.103726Z",
-    "path": "data/new-packages-2026-12-25T12-23-05-610289Z.csv",
-    "to": "2026-12-25T12:23:05.610289Z"
+    "count": 37,
+    "from": "2026-12-25T12:23:05.610289Z",
+    "path": "data/new-packages-2026-12-25T13-18-49-951694Z.csv",
+    "to": "2026-12-25T13:18:49.951694Z"
   },
   "pending": [
     {
-      "attempts": 4,
-      "created_at": "2026-12-25T08:22:56Z",
-      "package": "centaur-sdk",
-      "since": "2026-12-25T08:21:20.703786Z",
-      "version": "1.0.1"
-    },
-    {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-25T11:55:22Z",
       "package": "tribulnation-pacifica",
       "since": "2026-12-25T11:18:49.103726Z",
       "version": null
     }
   ],
-  "serial": 45707604,
+  "serial": 45709445,
   "source_truncated": false,
-  "window": "2026-12-25T12:23:05.610289Z"
+  "window": "2026-12-25T13:18:49.951694Z"
 }
