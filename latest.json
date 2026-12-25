@@ -1,48 +1,41 @@
 {
   "list": {
-    "count": 22,
-    "from": "2026-12-25T02:18:57.956211Z",
-    "path": "data/new-packages-2026-12-25T03-18-46-11918Z.csv",
-    "to": "2026-12-25T03:18:46.11918Z"
+    "count": 40,
+    "from": "2026-12-25T03:18:46.11918Z",
+    "path": "data/new-packages-2026-12-25T04-21-09-703524Z.csv",
+    "to": "2026-12-25T04:21:09.703524Z"
   },
   "pending": [
     {
-      "attempts": 4,
-      "created_at": "2026-12-24T23:36:05Z",
-      "package": "adalflow-common",
-      "since": "2026-12-24T23:19:06.643363Z",
-      "version": "0.1798155361.0"
-    },
-    {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-25T02:45:58Z",
       "package": "bitget-wallet-cli",
       "since": "2026-12-25T02:18:57.956211Z",
       "version": "1.0.0"
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-25T02:45:59Z",
       "package": "bitget-wallet-mcp",
       "since": "2026-12-25T02:18:57.956211Z",
       "version": "1.0.0"
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-25T02:31:34Z",
       "package": "bitget-wallet-skill",
       "since": "2026-12-25T02:18:57.956211Z",
       "version": "1.0.2"
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-25T02:41:30Z",
       "package": "bitget-wallet-skill-cli",
       "since": "2026-12-25T02:18:57.956211Z",
       "version": "1.0.0"
     }
   ],
-  "serial": 45689963,
+  "serial": 45691713,
   "source_truncated": false,
-  "window": "2026-12-25T03:18:46.11918Z"
+  "window": "2026-12-25T04:21:09.703524Z"
 }

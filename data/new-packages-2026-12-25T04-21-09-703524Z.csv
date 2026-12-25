@@ -1,0 +1,41 @@
+created_at,package,version,author,license,size,summary
+2026-12-25T03:20:00Z,otcfeed,0.2.0,OTCFeed Team <support@otcfeed.com>,MIT,59021,"Official Python client for the OTCFeed market-data API: 1-minute OTC and forex candles, payouts, indicators and a live price stream."
+2026-12-25T03:20:25Z,libliving,1.1.1,Shlok Bendkule,"MIT License Copyright (c) 2026 libliving contributors Permission is hereby granted, free of charge,…",137199,"Hybrid Living-GGUF: crash-safe, read-write AI model weights format with atomic LoRA/delta WAL, BF16/INT8/FP32 encodings, DAG branches, anti-collapse guards, and fused SIMD GEMV kernels"
+2026-12-25T03:20:32Z,event-spec-segment,0.13.0,Dejan Radmanovic,Apache-2.0,17806,"Segment provider for the event-spec Python runtime: analytics calls to Segment's HTTP Tracking API, with batching and retries"
+2026-12-25T03:22:11Z,otcfeed-mcp,0.1.0,OTCFeed Team <support@otcfeed.com>,MIT,22329,"Official read-only MCP server (local, stdio) for the OTCFeed market-data API: candles, payouts, indicators and data quality for AI assistants."
+2026-12-25T03:23:35Z,mailpgp,0.1.0,,MIT,11473232,Encrypts outgoing mail end to end when its recipient is on Proton Mail
+2026-12-25T03:28:12Z,dex-connector-paddle,0.2.0,,MIT,144788,Paddle connector for Dex Flows
+2026-12-25T03:29:57Z,dex-connector-pandadoc,0.2.0,,MIT,104009,PandaDoc connector for Dex Flows
+2026-12-25T03:31:40Z,dex-connector-personio,0.2.0,,MIT,96280,Personio connector for Dex Flows
+2026-12-25T03:31:47Z,isaacsim-client,0.0.0a0,NVIDIA Kitmaker Team,Apache-2.0,1065,Zero version placeholder for isaacsim_client
+2026-12-25T03:35:43Z,adifcheck,0.1.0,RakTikoo,MIT,81229,Check an ADIF ham-radio log's contents against the ADIF 3.1.8 spec — the values that get logs rejected by LoTW/eQSL — before upload.
+2026-12-25T03:35:57Z,dwccheck,0.2.0,RakTikoo,MIT,92653,"Pre-flight check a Darwin Core occurrence file (CSV/TSV) locally before upload to GBIF, using GBIF's own issue flags."
+2026-12-25T03:36:09Z,icslint,0.1.0,RakTikoo,MIT,68908,"Lint iCalendar (.ics) files against the requirements RFC 5545 actually states and the import failures Google, Outlook and Apple Calendar are documented to have."
+2026-12-25T03:36:47Z,hiepocr,2.2.2,Lê Duy Hiệp,Apache-2.0,111535,"HiepOCR — Universal Vietnamese Document Intelligence Engine (OCR, PDF Routing, Schema Extraction & 6GB-VRAM Reasoner)"
+2026-12-25T03:37:20Z,labunits-cli,0.1.0,RakTikoo,MIT,46964,Batch-convert lab-result CSV columns between conventional (US) and SI units -- only with factors verified against two authorities.
+2026-12-25T03:40:30Z,fidalon,0.2.1,,MIT,8985,Fidalon Core spending policy checks and expense reports. No payment execution.
+2026-12-25T03:41:31Z,devvit,0.1.0,Alex LeBlanc,,2254,Devvit
+2026-12-25T03:41:41Z,trendestimation,1.0.0,Heriberto Espino-Montelongo,MIT,112150,Spectral finite-difference penalized least-squares trend estimation
+2026-12-25T03:43:18Z,gamstek-forge,1.1.0,,,46834625,Gamstek Forge CLI
+2026-12-25T03:45:50Z,eikogram-emf,0.1.0,"""Ribose Inc."" <open.source@ribose.com>",BSD-2-Clause,10727317,Python bindings for eikogram-emf: EMF (Enhanced Metafile) lossless record parsing and byte-faithful serialization
+2026-12-25T03:46:11Z,remmap-mcp-auth-audit,0.1.0,RemMap <contact@remmap.com>,MIT,60380,"Offline-first OAuth 2.1, PKCE, JWT, JWKS, and scope security auditor for MCP and A2A servers, with SARIF output, a GitHub Action, and a stdio MCP server."
+2026-12-25T03:49:12Z,angevoice,2.7.3,安歌 <angevox@users.noreply.github.com>,Apache-2.0,959820,"AngeVoice: self-hosted speech synthesis with Kokoro, MOSS-TTS-Nano, ZipVoice, CosyVoice 3 and Ming-Omni"
+2026-12-25T03:49:37Z,okafufu-sdk,0.1.0,,,7089,Okafufu Python SDK
+2026-12-25T03:50:05Z,isaacsim-protocol-ovsim,0.0.0a0,NVIDIA Kitmaker Team,Apache-2.0,1093,Zero version placeholder for isaacsim_protocol_ovsim
+2026-12-25T03:51:40Z,mocksmith-rs,0.5.2,Jason Li,MIT OR Apache-2.0,16489924,"Schema-driven synthetic data generator, privacy-hygienic dataset inspector, validator, and referentially-consistent anonymizer."
+2026-12-25T03:53:58Z,isaacsim-sensors-interfaces,0.0.0a0,NVIDIA Kitmaker Team,Apache-2.0,1106,Zero version placeholder for isaacsim_sensors_interfaces
+2026-12-25T03:55:17Z,fjdisp,0.0.1,,,2112,Placeholder for fjdisp: tensor frequency-Bessel dispersion panels on a scattered receiver cloud
+2026-12-25T03:58:56Z,tshue,0.1.0,Takato Honda,Apache-2.0,38975,"Split a time series into states, and find the states that come back. No settings."
+2026-12-25T03:59:05Z,buzzard-code,1.1.0,Balaharish Saravanan <balaharish0202@gmail.com>,MIT,1972608,Buzzard Code — terminal coding agent that must prove its work
+2026-12-25T03:59:33Z,isaacsim-sensors-models,0.0.0a0,NVIDIA Kitmaker Team,Apache-2.0,1095,Zero version placeholder for isaacsim_sensors_models
+2026-12-25T04:00:33Z,dagwrangler,0.1.0,sacdart,,22237752,"Audited, Rust/Arrow-powered DAG data wrangling in notebooks that compiles to clean pandas, polars, and DuckDB code."
+2026-12-25T04:00:36Z,qtransient,1.0.0rc3,Teng Wang,MIT,10141362,"Electromagnetic transient (EMT) and power flow simulation in Python, with optional quantum linear solvers"
+2026-12-25T04:04:51Z,avs-voicesep,0.1.1,Yosuke Amagasu,MIT,136019,Voice separation of piano performance MIDI by reduction to pseudo-Boolean optimization
+2026-12-25T04:06:47Z,witness-diff,1.0.0rc2,,MIT,1200755,"Find small, replayable behavior changes in Python functions and Git revisions."
+2026-12-25T04:09:07Z,yamlgen-django,0.3.0,Hassaan Ahmad <mrmhthegreat@gmail.com>,MIT,184848,"Generate a complete Django REST project (DRF, allauth, JWT, Celery, GeoDjango, HTML pages) from one YAML file"
+2026-12-25T04:11:01Z,misevane,2.9.0,Misevane Contributors,MIT,1079224,"Local-first AI video storyboard generator with optional multi-provider LLM enhancement (Grok, OpenAI, Claude, Gemini, DeepSeek, OpenRouter, custom OpenAI-compatible endpoints), batch project-file mod…"
+2026-12-25T04:13:18Z,create-shipcheck,1.0.0,,MIT,4525,Set up ShipCheck for the GitHub repository you're in.
+2026-12-25T04:16:31Z,ai-proxy-doctor,0.87.0,ai-proxy-doctor contributors,MIT,1877634,"Deterministic verifier for AI-generated proxy configs (sing-box, mihomo, Xray, Hysteria2, TUIC, WireGuard, Shadowsocks, V2Ray): DNS leaks, FakeIP, split routing, mode consistency"
+2026-12-25T04:20:02Z,silkrein-authoring,0.0.1,George Chen,Apache-2.0,2882,"SilkRein: build_project and its stages, design synthesis, review (pre-release; not installable from PyPI yet)."
+2026-12-25T04:20:04Z,silkrein-firmware,0.0.1,George Chen,Apache-2.0,2880,"SilkRein: firmware handoff: pin maps, pinmux, Zephyr devicetree (pre-release; not installable from PyPI yet)."
+2026-12-25T04:21:07Z,curlyb,0.1.0,Varad Gotkhindikar,MIT,22201,A small Python-powered language with C-style curly-brace blocks
