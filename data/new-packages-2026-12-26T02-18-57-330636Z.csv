@@ -1,0 +1,25 @@
+created_at,package,version,author,license,size,summary
+2026-12-26T01:19:29Z,ledgerside,0.0.1,Anne Ridge Advisory LLC,Apache-2.0,45884,"Small double-entry bookkeeping: a chart of accounts, balanced entries and basic reports, from the command line or as a library."
+2026-12-26T01:19:39Z,gpt-researcher-limecrawl,0.2.0,Limecrawl <hello@limecrawl.com>,MIT,28559,"Limecrawl retriever for GPT Researcher: public data from TikTok, Instagram, YouTube, Reddit, X, Facebook, ad libraries, TikTok Shop, web search and more."
+2026-12-26T01:19:49Z,clinesting,1.0.4,,MIT,4037898,Fast 2D sheet nesting CLI (bundled native executable)
+2026-12-26T01:26:20Z,pyrmathlinalgsmall,0.1.0,,MIT OR Apache-2.0,927368,Exact small integer linear algebra through the C library
+2026-12-26T01:26:30Z,pyrstats,0.1.0,numero-uno-jpn,MIT,298429310,"R's statistics in Python: rStats.js converted to C++, with the same numbers"
+2026-12-26T01:29:47Z,govlean,0.1.0,Mehdi Bennaceur,Apache-2.0 AND Apache-2.0 WITH LLVM-exception AND LGPL-3.0-or-later AND MIT,69747702,Delaware corporate law as rules a computer can check
+2026-12-26T01:32:47Z,hearth-reader,0.1.0,Yaroslav Yatsiuk,Apache-2.0,39613557,"A local web reader and search tool for any AI agent: scrape, search, map and crawl."
+2026-12-26T01:32:56Z,recordamur,2.0.0,Michael Martin,Apache-2.0,455343,"Shared memory for coding agents: an MCP server over one SQLite file, with a name and a history on every fact."
+2026-12-26T01:39:33Z,pyrmathhepspectral,0.1.0,,MIT OR Apache-2.0,1533897,Typed spectral recipes for particle physics
+2026-12-26T01:45:24Z,ma-tool,0.1.0,Zsolt Sz,MIT,34966,"Music Assistant CLI for people and AI agents: search, play, queue and volume"
+2026-12-26T01:45:33Z,terrainbuilder,0.0.1,yuvalino,MIT,122539,"Build a Bohemia terrain from plain sources: satellite and mask tiles, tile materials and the world file, from a terrainbuilder.toml"
+2026-12-26T01:46:02Z,pyrmathspectralest,0.1.0,,MIT OR Apache-2.0,1738129,"Spectrum estimation for Python: windows, Welch, short-time Fourier transform, multitaper, Lomb-Scargle and tone frequency, each with uncertainties."
+2026-12-26T01:46:10Z,bashmorph,1.0.0,Boris Orekhov <nevmenandr@gmail.com>,MIT,503473,Morphological analyzer for the Bashkir language: dictionaries plus affix-chain analysis
+2026-12-26T01:59:41Z,govid-validators,1.0.0,BuildTM LLC,MIT,21335,"Offline format and check digit validation for US government IDs: NPI (Luhn), CAGE/NCAGE, SAM.gov UEI and USDOT numbers. No dependencies."
+2026-12-26T01:59:44Z,bank-csv-normalize,1.0.0,BuildTM LLC,MIT,26330,"Convert bank CSV exports (Chase, Bank of America, Wells Fargo, Wise, Revolut or any debit/credit layout) to one clean schema: date, description, amount, currency, balance."
+2026-12-26T02:00:19Z,gestalt-memory,0.2.0,Philip Bui,Apache-2.0,474714,"Search a folder of Markdown notes from the terminal or from Claude Code, on your own machine"
+2026-12-26T02:04:02Z,siteline-mcp,0.2.0,slatecipher,MIT,11689,"A third-party MCP server for UniFi: ask Claude about your network, cameras and internet. Read-only by default."
+2026-12-26T02:04:19Z,allpath-trade,2.0.1,Tian Zhang,MIT,2038904,"Self-hosted stock assistant: it watches your stocks against rules you agreed to, explains each suggestion, and leaves the decision to you unless you say otherwise. Simulated accounts only."
+2026-12-26T02:09:20Z,concord-sdk,0.1.0,"Concord Worldwide, Inc.",MIT,655467,The official Python library for the concord.app API
+2026-12-26T02:09:31Z,concord-agent-toolkit,0.1.0,"Concord Worldwide, Inc.",MIT,26070,"Give your AI agent concord.app: typed tools for documents, signature requests and companies, for LangChain and the OpenAI Agents SDK."
+2026-12-26T02:09:31Z,graphfmt,0.0.1,Jacobus Geluk <jacobus.geluk@ekgf.org>,MIT,14721424,"Canonical formatter for graph files (RDF data, vocabularies, ontologies): small diffs"
+2026-12-26T02:12:46Z,blexplain,0.0.1,Oswaldo Fabrizio De Los Santos Ascencio <hi@oswwwaldo.com>,,2039,Human-readable explanations for Bluetooth Low Energy (BLE) data.
+2026-12-26T02:14:04Z,yonderton,0.1.0,Marvin,Apache-2.0,239822,"End-to-end encrypted postcards between your AI apps: Claude, Cursor, Gemini CLI, Codex and any MCP client."
+2026-12-26T02:15:48Z,ownersedit,0.1.0,Natthasith Pongpetch <natthasithp@users.noreply.github.com>,MIT,62218,"Learns lasting writing rules from the edits a person makes to AI drafts, kept apart per recipient and used only once approved."
