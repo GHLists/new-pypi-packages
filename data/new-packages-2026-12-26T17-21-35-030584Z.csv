@@ -1,0 +1,53 @@
+created_at,package,version,author,license,size,summary
+2026-12-26T16:19:24Z,brain-viewer-mcp,0.3.0,,Apache-2.0,276171,Local MCP server and Python CLI for WorldQuant BRAIN alpha research
+2026-12-26T16:20:28Z,vorca,0.0.1,Jingzhou Xu,MIT OR Apache-2.0,8120,Verifier-driven Orchestrator for Recursive Coding Agents
+2026-12-26T16:20:33Z,vexgate,0.1.0,vexgate contributors,Apache-2.0,654191,"Git-native decision memory, OpenVEX/CycloneDX VEX generator, and fail-closed regression gate for SARIF, Trivy, Grype, OSV-Scanner, npm audit, and pip-audit scans."
+2026-12-26T16:21:02Z,zhiwei,0.1.1,0718lol,"MIT License Copyright (c) 2026 0718lol Permission is hereby granted, free of charge, to any person…",74421,知微 — 给 AI Agent 的中文互联网深度层：知乎 · 微博 · 微信公众号 (public content only)
+2026-12-26T16:24:16Z,pymarauder,0.1.0,Sutanu Bhowmick <sutanu@sutanubhowmick.com>,Apache-2.0,75117,Turn a folder of books into a map of ideas and a path to what you want to learn
+2026-12-26T16:26:07Z,ikewhy,1.0.0,Hungyu Lin,GPL-3.0-or-later,80119,"Find out which setting stops an IPsec VPN (IKEv2) from connecting, without a login on the other side"
+2026-12-26T16:27:31Z,bu-url-extractor-client,0.1.0,,,5105,Python client for URL Extractor provided by Browser Use.
+2026-12-26T16:28:15Z,llm-rate-limiter-kit,0.1.1,,MIT,18744,A reusable rate limiter for LLM API applications
+2026-12-26T16:29:49Z,docetl-barakplasma,0.3.0.post1,Shreya Shankar <shreyashankar@berkeley.edu>,MIT,1056359,ETL with LLM operations.
+2026-12-26T16:30:17Z,kopexa,0.1.0,Kopexa GmbH,Apache-2.0,91004,Python SDK for the Kopexa API
+2026-12-26T16:31:41Z,pocketalert,0.1.0,Pocket Alert <info@pocketalert.app>,MIT,92410,Official Python SDK for the Pocket Alert push-notification API
+2026-12-26T16:32:07Z,turso-mq,0.1.0,,,7689,A lightweight message queue on Turso.
+2026-12-26T16:32:47Z,chronolint,0.1.0,Danyal Fayazi <danyalfayazi7@gmail.com>,MIT,49209,"Fast static analyzer for temporal and target data leakage across SQL (dbt, DuckDB, Postgres, Snowflake) and Python ML pipelines."
+2026-12-26T16:37:38Z,samepic,0.1.2,,MIT,2725452,"Find copies of a picture, even after crops, screenshots, filters and re-saves"
+2026-12-26T16:37:59Z,langchain-giggy,0.1.0,Giggy,ISC,11170,Giggy Batch WAV transcription document loader for LangChain.
+2026-12-26T16:39:27Z,dnastack-client,1.0.0,,Apache-2.0,2843,Install the DNAstack Python client library via dnastack-client-library.
+2026-12-26T16:40:02Z,dnastack-cli,1.0.0,,Apache-2.0,2825,Install the DNAstack and Omics command-line tools via dnastack-client-library.
+2026-12-26T16:41:32Z,tecnod8-embed,0.1.0,,,289986,Tecnod8 compiled multimodal document search engine for Apple Silicon
+2026-12-26T16:42:59Z,opentrader-telegram,0.1.0,,Apache-2.0,29648,Telegram groups and channels as trade signals for opentrader.
+2026-12-26T16:43:00Z,opentrader-yfinance,0.1.0,,Apache-2.0,17987,"Yahoo Finance market data for opentrader, via the unofficial yfinance library. For personal and development use."
+2026-12-26T16:43:59Z,dex-connector-rabbitmq,0.1.0,,MIT,83162,RabbitMQ connector for Dex Flows
+2026-12-26T16:44:20Z,rag-mamori,0.1.0,Md Robiul Islam Sakib,MIT,128034,Deterministic lifecycle resilience tests for RAG ingestion pipelines
+2026-12-26T16:45:09Z,haql-segy,0.1.0,haql,"MIT License Copyright (c) 2026 haql (https://github.com/haql-lab) Permission is hereby granted, fre…",10318,Zero-dependency SEG-Y seismic data reader.
+2026-12-26T16:45:13Z,haql-wireline,0.1.0,haql,"MIT License Copyright (c) 2026 haql (https://github.com/haql-lab) Permission is hereby granted, fre…",13675,"Petrophysical evaluation from well logs — Vsh, porosity, Sw, permeability."
+2026-12-26T16:45:17Z,haql-lasio,0.1.0,haql,"MIT License Copyright (c) 2026 haql (https://github.com/haql-lab) Permission is hereby granted, fre…",8249,LAS 2.0 well log file parser.
+2026-12-26T16:45:21Z,haql-history-match,0.1.0,haql,"MIT License Copyright (c) 2026 haql (https://github.com/haql-lab) Permission is hereby granted, fre…",14901,History matching assistant for the haql reservoir simulator using PSO and grid search.
+2026-12-26T16:49:09Z,whatsthediff,0.1.0,serband,MIT,58544,"Compare Excel data, formulas and saved results in an offline report"
+2026-12-26T16:52:17Z,menage,0.1.0,Manoj Karthick,MIT,60580,TUI for reviewing Claude Code's auto memory.
+2026-12-26T16:52:19Z,uart-tcp-control,0.1.0,skuza.it,MIT,15293,Python client for the ESPHome uart_tcp_control component
+2026-12-26T16:52:40Z,nodget,0.5.0,,MIT,38135866,"Find, check and run developer tools from npm, PyPI, crates.io, Go, Git and GitHub releases"
+2026-12-26T16:55:23Z,ansflow,1.8.0,"Goutam V Narayankar, Anushka V Hiremath",MIT,2416498,"Tiny CPU-first image and video processing that computes only what changed: delta-tile streaming, tile-cached neural inference and verified-surprise adapter learning"
+2026-12-26T16:56:07Z,gravewave-audio,0.1.1,,,57443,"Deterministic original non-musical sound effect synthesis, A/B comparison and offline repair."
+2026-12-26T16:56:09Z,vowel-crypt,0.2.0,,,93086,Deterministic speech-like mumbling in nine languages from recorded vowel transitions.
+2026-12-26T16:56:11Z,trajectory-ir,0.4.1,Coder-s-OG-s contributors,Apache-2.0,918628,"Portable, hash-verifiable intermediate representation for agent runs (seals, effects, .tir packages)"
+2026-12-26T16:56:40Z,mpdata,0.2.0,,,44844,"Live product data from Ozon and Wildberries: search, prices, product cards and reviews"
+2026-12-26T16:59:37Z,agentos-secure,2.0.0b1,AgentOS Team,MIT,3776698,A production-grade multi-agent framework
+2026-12-26T17:00:24Z,pipecat-gmicloud-translation,0.1.0,Jayanng,BSD-2-Clause,51821,Pipecat segmented speech translation service for GMI Cloud models.
+2026-12-26T17:01:10Z,sessiontrove,0.3.0,,MIT,924810,Archive local coding-agent sessions in one place.
+2026-12-26T17:01:30Z,langchain-wrapmyweb,0.1.0,framekit-lab <hello@wrapmyweb.com>,MIT,37324,"LangChain tools for auditing web apps for Android WebView/TWA packaging, generating wrapper configs, and checking iOS Web Clip readiness."
+2026-12-26T17:03:34Z,libgif,1.0.4,im-lemon / riyu / boolyan,,6263,A library with an easy API to create gifs in Python.
+2026-12-26T17:05:40Z,starlette-admin-beercss,0.1.0,Uno-Takashi,MIT,1454922,"A theme for starlette-admin in Material Design 3, built on Beer CSS, light and dark"
+2026-12-26T17:07:40Z,mathscape,0.1.0,Mohammad Sharara,MIT,45088,Create wallpapers from famous shapes in mathematics
+2026-12-26T17:08:28Z,argos-gnc,0.1.0,Andres Rodriguez,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",11104338,ARGOS - Aerospace Research for GNC Operational Scenarios toolkit
+2026-12-26T17:10:11Z,chikoo-cli,0.1.0,Chikoo CLI Contributors,MIT,93897,"Sweetly simple video & playlist downloads — an animated, keyboard-first terminal CLI powered by yt-dlp."
+2026-12-26T17:10:20Z,osimos-harness,0.1.118,,,2366122,"Osimos local harness, onboarding CLI, and Memory Palace client"
+2026-12-26T17:13:43Z,pandarallel2,0.1.1,,BSD-3-Clause,45107,Make pandas use every CPU core by changing one word: apply becomes parallel_apply
+2026-12-26T17:17:59Z,newfield,0.1.0,HabermasReloaded <habermasreloaded@gmail.com>,GPL-3.0-or-later,58661,Minimal stdlib-only coding harness for llama.cpp
+2026-12-26T17:18:04Z,toolframe-mcp,0.1.0,byfb <62798989+byfb@users.noreply.github.com>,Apache-2.0,42689,Streamable HTTP MCP provider for Toolframe
+2026-12-26T17:19:04Z,ovos-tts-plugin-gmicloud,0.1.0,Jayanng,Apache-2.0,36906,OpenVoiceOS text-to-speech plugin for GMI Cloud speech models.
+2026-12-26T17:19:06Z,glowgem,1.2.0,Pawan Kumar (Its2Pawan),,26902,GlowGem — autonomous coding CLI by Pawan Kumar (Its2Pawan) — Vibe Coder
+2026-12-26T17:19:16Z,iptorch-mcp,1.0.1,IPtorch <support@iptorch.com>,MIT,19034,"Patent search for Claude, Cursor, VS Code and other AI assistants. Free search without an account; claim charts with an IPtorch account."
+2026-12-26T17:20:22Z,toolframe-scheduler,0.1.0,byfb <62798989+byfb@users.noreply.github.com>,Apache-2.0,83794,Persistent interval and local calendar schedules for Toolframe plugins
