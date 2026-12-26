@@ -1,0 +1,39 @@
+created_at,package,version,author,license,size,summary
+2026-12-26T06:21:17Z,py-ontology,1.4.0,,Apache-2.0,6755801,"A standalone Python distribution of NVIDIA Auto-Ontology for generating business glossaries, data dictionaries and semantic models from database schemas."
+2026-12-26T06:21:37Z,agent-lens-replay,0.10.1,Agent Lens contributors,MIT,504777,Local-first visual observability and evaluation for AI coding agents
+2026-12-26T06:23:50Z,dovetail-django,2.0.1,Joe Gaudet <joe@joegaudet.com>,MIT,109021,"Dovetail for Django: the WebSocket, SSE and Socket.IO endpoints, settings for the hooks, model decorators, and stores on the ORM, the cache and the channel layer."
+2026-12-26T06:23:53Z,livekit-plugins-giggy,1.9.6,LiveKit <hello@livekit.io>,Apache-2.0,17448,Giggy text-to-speech and speech-to-text plugin for LiveKit Agents
+2026-12-26T06:24:03Z,dovetail-fastapi,2.0.1,Joe Gaudet <joe@joegaudet.com>,MIT,77937,"Dovetail for FastAPI: one middleware gives a FastAPI or Starlette app the WebSocket, SSE and Socket.IO endpoints of dovetail-sync."
+2026-12-26T06:25:46Z,biolabrun,0.1.0,BioLab.run,Apache-2.0,48687,"Python SDK for the BioLab.run public API: workspaces, projects, samples, runs, files, events and webhooks."
+2026-12-26T06:26:18Z,patchquadrant,0.1.0a1,Sandeep Bandakinddi,MIT,21917,Compare four JUnit reports to review AI-assisted bug fixes
+2026-12-26T06:31:56Z,keypool-sop,0.1.0,元极恒一,Apache-2.0,20597,密钥池自动申领算子包：DID 白名单仲裁、一次性发放令牌、关键节点人工审批、哈希链台账与泄露吊销流程（规则版，不触碰真实密钥）
+2026-12-26T06:33:04Z,raidr,0.2.0,Raidr <hello@raidr.in>,MIT,21781,"Unified Raidr Python SDK — telemetry, FastAPI/ASGI error & latency middleware, Raidr Security runtime guardrails, reversible PIIVault, and MCP tool firewall (raidr.in)."
+2026-12-26T06:33:40Z,zuvosign,0.2.0,ZuvoSign <hello@zuvosign.com>,MIT,99257,"The official Python client for the ZuvoSign e-signature API: send documents for signature, follow them, download signed files and verify signed PDFs. Includes the zuvosign command."
+2026-12-26T06:36:04Z,hopweave,1.0.0,,MIT,102004,"Local HTTPX traces, bounded metrics and standalone waterfalls for AI applications"
+2026-12-26T06:36:26Z,testum,2.1.0,Oleksandr Liabakh,MIT,1168336,A modern web-based quiz and testing system built with Python and aiohttp
+2026-12-26T06:36:43Z,infertrim,0.1.2,,MIT,123449,"MCP server for coding agents. Estimate costs, route tasks to models and reuse verified lessons."
+2026-12-26T06:36:52Z,token-siap,0.1.1,DHIRANESH KM <dhiranesh2017@gmail.com>,MIT,2384610,SIMD-accelerated C++17 Qwen3 BPE tokenizer with lightweight Python bindings
+2026-12-26T06:37:39Z,pagedom,0.4.0,,MIT OR Apache-2.0,39285042,"Pure-Rust, fragmentation-first HTML+CSS Paged Media to PDF engine (drop-in WeasyPrint alternative)"
+2026-12-26T06:39:39Z,gossamer-threat-feed,0.1.1,David Obi <lyricalluxor@gmail.com>,Apache-2.0,55097,"Signed, deterministic threat-feed snapshots for the Gossamer supply-chain security suite (OSV + CISA KEV + OSSF malicious packages)."
+2026-12-26T06:40:13Z,excerpt-md,0.2.0,KushagraSharma95,Apache-2.0,121832,"Excerpt: selective reading of Markdown and .exc documents for LLM agents, as a library, CLI and MCP server"
+2026-12-26T06:43:54Z,pyunix-os,0.1.1,pyunix,GPL-3.0-only,80110,Runtime compatibility layer for platform-specific parts of Python's os module
+2026-12-26T06:43:58Z,depbook,0.1.0,,Apache-2.0,29777,"What you know about each third-party dependency and what each project decided about it, in small files an AI agent can query"
+2026-12-26T06:50:16Z,tldscout,0.1.0,Hamidreza Moghaddam Kohi <h4midrezam@gmail.com>,MIT,65597,"Zero-dependency bulk domain availability checker, .ir (IRNIC) & global RDAP/WHOIS scout, DNS verifier & brandable startup name generator for Python 3.12+."
+2026-12-26T06:51:23Z,hesurrogate,0.1.0,Mehdi Ghasemi,MIT,450976,FHE-aware analogue of SKSurrogate: surrogate-assisted AutoML for Fully Homomorphic Encryption models (Concrete / Concrete ML)
+2026-12-26T06:53:24Z,nonebot-plugin-valuecli,0.1.0,,,9569,Manager for plugin-EconomyValue
+2026-12-26T06:56:57Z,allonym,0.6.0a1,Mikhail Iofik,MIT,383461,Local pseudonymization of text before external language-model processing.
+2026-12-26T06:58:00Z,plugpoints,0.1.0,Constantine,Apache-2.0,28079,"Extension points and plug-ins, after Eclipse's platform: consumers declare points, plug-ins contribute by id. Standard library only."
+2026-12-26T06:58:20Z,edinet-client,0.1.0,flo8s,MIT,24762,"Download EDINET filings and read their XBRL as written, without dependencies"
+2026-12-26T07:02:33Z,atlas-context,0.2.2,,Apache-2.0,231092,"A context engine: shared long-term memory for AI tools, in plain Markdown with a local SQLite index."
+2026-12-26T07:03:25Z,sevensilikon,1.0.0,7Silikon API Support,MIT,145098,"Official auto-generated Python SDK for the 7Silikon AI Calling, Speech & Telephony API."
+2026-12-26T07:06:30Z,runtape-cli,1.0.4,彭武城 (lintianran),Apache-2.0,459651,Record once. Replay forever. Byte-exact Agent run recording and replay.
+2026-12-26T07:06:38Z,gha-input-check,0.4.0,Clearline Tools,MIT,44253,Check GitHub Actions with: inputs and workflow_call secrets against the action.yml or reusable workflow at the exact ref you call.
+2026-12-26T07:06:51Z,wheel-isa-check,0.4.0,Clearline Tools,MIT,50451,Check Linux x86-64 and aarch64 Python wheels and ELF shared libraries for unguarded AVX/ARM64 ISA instructions (SIGILL risk) and GLIBC floors above the manylinux tag.
+2026-12-26T07:06:53Z,checkout-script-check,0.3.0,Clearline Tools,MIT,71644,"Offline script and security-header evidence checks for payment pages from a HAR capture, mapped to PCI DSS v4.0.1 Requirements 6.4.3 and 11.6.1."
+2026-12-26T07:08:17Z,megh-mallar,0.5.0,Shvetank Dattatreya,,5813,A Simple CLImate Application
+2026-12-26T07:09:25Z,orbityao,0.4.1,,MIT,8389,Server-side chart API client for six traditional Chinese chart systems
+2026-12-26T07:12:46Z,any-lattigo,0.1.0,"Bryan Kano Ferreira, Routo Terada",BSD-3-Clause AND Apache-2.0 AND MIT AND ISC,18123204,"Lattigo for Python on Linux, Windows and macOS: CKKS, BGV, BFV (not an official Lattigo package)"
+2026-12-26T07:16:02Z,any-openfhe,1.6.2.0,Bryan Kano Ferreira,BSD-2-Clause AND BSD-3-Clause AND GPL-3.0-or-later WITH GCC-exception-3.1 AND MIT,58674116,"OpenFHE for Python on Linux, Windows and macOS (not an official OpenFHE package)"
+2026-12-26T07:16:09Z,fix-ledger,0.1.0,Philip Bui <phi.bui@nyu.edu>,Apache-2.0,26938,"Record a guard command for each fix, and rerun them all later"
+2026-12-26T07:16:10Z,gpu-lease,0.1.0,Philip Bui <phi.bui@nyu.edu>,Apache-2.0,25597,A lock for one shared GPU that lets batch jobs yield between steps
+2026-12-26T07:18:37Z,git-lfs-advisor,0.2.1,taicaile,MIT,33442,Find large and binary files that lack Git LFS tracking rules.
