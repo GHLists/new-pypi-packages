@@ -1,0 +1,51 @@
+created_at,package,version,author,license,size,summary
+2026-12-26T07:22:18Z,agent-eval-studio,1.0.0,,MIT,360479,"Verifiable, rollback-safe acceptance testing for black-box AI agents that mutate state."
+2026-12-26T07:22:34Z,mlopspy,0.1.0,Kirill Kurenkov,MIT,77122,"A lightweight, local-first toolkit for everyday MLOps workflows."
+2026-12-26T07:22:42Z,q2xxe-dtd-18535,1.0.616,Q2 Research,MIT,2168,q2 xxe external dtd host
+2026-12-26T07:24:45Z,crabpot-runtime,1.0.0,,MIT,755140,The runtime support module of code compiled by crabpot (TypeScript to Python).
+2026-12-26T07:25:17Z,workbuddy-mcp,0.2.0,Rick,MIT,78238,Local stdio MCP bridge for WorkBuddy AI scheduled tasks on Windows
+2026-12-26T07:25:19Z,brep-witness-bench,0.1.0,,Apache-2.0,12086225,"BRep Witness Benchmark — parametric CAD geometry benchmark and independent Open CASCADE verification suite for CAD kernels, STEP translators, and AI CAD Agents."
+2026-12-26T07:26:01Z,opensesame-plugin-bitsi,1.0.0,Bob Rosbag,GPL-3.0-or-later,149680,"OpenSesame plugin for the BITSI buttonbox of the Radboud University: button responses, sound and voice key, and triggers"
+2026-12-26T07:26:08Z,dots-score-calculator,1.0.0,DOTS Calculator,MIT,9052,Offline powerlifting DOTS score calculator library and CLI using official 2020 DOTS coefficients.
+2026-12-26T07:26:09Z,doxa-guard,0.1.0,Doxa,LicenseRef-Proprietary,41098,"Doxa Shield guard for Python apps: turnkey, blocking from day one, with FastAPI/Django/Flask adapters."
+2026-12-26T07:26:17Z,saas-agent-sdk,0.2.0,,Apache-2.0,94329,"Official Python SDK for Universal AI Agent Server (REST, AG-UI 1.0 SSE, A2UI, WebSocket & Live BIDI)"
+2026-12-26T07:29:13Z,oe-filter-crossref,1.0.0,,MIT AND CC-BY-4.0,144649,"Offline-ready lookup library and CLI for 1,014 passenger-car cabin, engine air, and oil filter SKUs with 3,316 MANN-FILTER, MAHLE, BOSCH, HENGST, and SOFIMA aftermarket cross-references."
+2026-12-26T07:30:29Z,esrp-test-project,26.1226.70308,ESRP <esrpreldri@microsoft.com>,MIT,3103,A Hello World package for ESRP Release BVTs
+2026-12-26T07:30:42Z,eclyx,0.1.0,,MIT,71710,Local dependency release-activity reports and snapshot collection
+2026-12-26T07:33:06Z,vecscript,0.1.0,Josue N Rivera,MIT,6529743,"SVG 1.1 as Python objects: draw, transform, combine, render and convert vector graphics."
+2026-12-26T07:34:43Z,residential-code-bom,1.0.0,ToTheInch Maintainers,MIT,5132,"Zero-dependency US residential building-code clearances & field BOM calculators (IRC R307/R405, IPC, NKBA, ICPI/CMHA, ASID, SMPTE/THX)."
+2026-12-26T07:38:48Z,npeek,1.0.0,Rajesh Nakka,"MIT License Copyright (c) 2026 Rajesh Nakka Permission is hereby granted, free of charge, to any pe…",79481,Comprehensive CLI inspector for NumPy .npy and .npz files
+2026-12-26T07:38:55Z,fsp-datamodel-diagnostics-doipclient,0.0.0,Vector Informatik GmbH,,1427,This is currently a placeholder only. Please contact www.vector.de to obtain a fully functional version.
+2026-12-26T07:38:57Z,fsp-datamodel-diagnostics-udsgateway,0.0.0,Vector Informatik GmbH,,1429,This is currently a placeholder only. Please contact www.vector.de to obtain a fully functional version.
+2026-12-26T07:38:58Z,fsp-datamodel-doipserver,0.0.0,Vector Informatik GmbH,,1318,This is currently a placeholder only. Please contact www.vector.de to obtain a fully functional version.
+2026-12-26T07:39:00Z,fsp-datamodel-healthmanagement,0.0.0,Vector Informatik GmbH,,1372,This is currently a placeholder only. Please contact www.vector.de to obtain a fully functional version.
+2026-12-26T07:40:16Z,pynav-rs,0.3.0,,Apache-2.0,11659079,"Navigation stack bindings: costmap, A*, RPP, MPPI, safety guard, navigator, goals and missions, mapping and localisation, kinematic simulator"
+2026-12-26T07:40:52Z,karu-content,0.0.7,Anto Subash <antosubash@live.com>,MIT,170010,"Multi-type content collections, Page Builder + Markdown authoring, feeds, and newsletter for Karu apps"
+2026-12-26T07:41:13Z,dequa-sdk,1.0.2,Dequa ETL Team <support@dequa-etl.io>,Apache-2.0,43830,Native Python SDK & Integrations for Dequa ETL Data Quality Engine
+2026-12-26T07:45:24Z,any-seal,4.7.3,Bryan Kano Ferreira,BSD-2-Clause AND MIT AND BSD-3-Clause,9655928,"Microsoft SEAL for Python on Linux, Windows and macOS (not an official SEAL package)"
+2026-12-26T07:45:25Z,HXScope,0.1.0,Chenlin Lu,MIT,197519,"Interactive HDX-MS spectral analysis, peak curation, and isotopic envelope review studio"
+2026-12-26T07:46:24Z,decoyserver,0.1.0,Xavier Puspus,MIT,372590,Find out if your app gives its database or mail password to a fake server.
+2026-12-26T07:49:43Z,pressure-points,0.1.1,Ben Knaster,Apache-2.0,163748,An exact test of whether an AI analysis agent found a real difference in a paired comparison
+2026-12-26T07:50:17Z,kernscan,0.3.0,,MIT,63054,Curated website and codebase security checks - the Python port of the kernscan npm package.
+2026-12-26T07:51:16Z,reknit,0.0.1,,MIT,339850,Standalone evidence-based Python dependency review and code intelligence
+2026-12-26T07:58:06Z,gcode-compress,0.1.0,David Buezas,LGPL-2.1-or-later,439890,Compress G-code for Marlin's binary file transfer: faster uploads over WiFi or serial
+2026-12-26T07:58:47Z,leanpdf,0.1.1,,MIT OR Apache-2.0,1992291,"A small, fast, low-memory HTML-to-PDF renderer that needs no browser: reports, invoices, statements, letters and other documents"
+2026-12-26T08:04:21Z,seer-authority,0.1.0,,Apache-2.0,53625,Same-origin OIDC backend for SEER Authority with Starlette and FastAPI
+2026-12-26T08:04:27Z,tempifi-ble,0.1.0,Paul Makepeace,MIT,28322,"Read tempi.fi Bluetooth temperature and humidity sensors, live and from their stored history"
+2026-12-26T08:04:53Z,brightkiln,0.36.1rc1,EthicSyber,(MIT OR Apache-2.0) AND Unicode-3.0,45966788,A Rust graphics and game-engine core with a stable C ABI and Python bindings.
+2026-12-26T08:05:27Z,brainplot,0.1.0,kyrieove,MIT,16894781,"Figures for EEG papers, one line each, from MNE objects: ERP, scalp maps, time-frequency, clusters, microstates."
+2026-12-26T08:07:35Z,mnn-cli,0.1.0,,MIT AND Apache-2.0,21926338,"Build, convert, benchmark and package MNN LLMs for Linux, macOS and Android"
+2026-12-26T08:08:00Z,loupecam,0.3.2,Cameron Tacklind,MIT OR Apache-2.0,6207857,"Driver for AmScope / ToupTek USB3 microscope cameras: no vendor SDK, no kernel driver"
+2026-12-26T08:10:42Z,gatelet,0.1.0,Naveenkumar,MIT,34156,"A tiny web framework with async, threads and WebSocket support"
+2026-12-26T08:11:59Z,ranklens-lab,0.2.0,RankLens Lab contributors,MIT,392756,"Offline RAG retrieval review, paired evaluation and lightweight reranker training"
+2026-12-26T08:12:09Z,bitcoin-wn,0.1.0,Bitcoin Safe Contributors,MIT,180402054,Minimal Python wrapper and wheel distribution for the official Marmot / White Noise wnd daemon.
+2026-12-26T08:12:38Z,codex-workbuddy-mcp,0.2.1,Rick,MIT,78484,Local stdio MCP bridge for WorkBuddy AI scheduled tasks on Windows
+2026-12-26T08:12:56Z,netcalc-client,0.1.0,NetCalc,MIT,23112,"Heavy math on a network of computers: linear algebra, FFT, Monte Carlo, exact integers and formulas"
+2026-12-26T08:15:19Z,filepin,0.2.0,Peng Wucheng <lintianran@users.noreply.github.com>,MIT,153932,把工程文件钉成确定的字节：xlsx / dxf / 文本的确定性保存与语义 diff
+2026-12-26T08:16:17Z,salute-mqtt-client,0.3.8,dzerik,MIT,44622,Async MQTT partner client for publishing devices to Sber Smart Home and receiving commands
+2026-12-26T08:17:19Z,microtools-ai,0.2.0,,MIT,8915,"Swappable LLM provider, fallback router, and usage metering plugin for Microtools."
+2026-12-26T08:17:20Z,microtools-audit,0.2.0,,MIT,11946,Immutable audit trail plugin for Microtools.
+2026-12-26T08:17:21Z,microtools-auth,0.2.0,,MIT,16351,"Extended authentication flows (magic links, API keys) for Microtools."
+2026-12-26T08:17:39Z,salute-mapper,1.4.2,dzerik,MIT,178474,"Bidirectional mapping of Sber smart home devices, states and commands for Home Assistant"
+2026-12-26T08:18:04Z,openvisionsearch,0.2.0,Leang,MIT,4198505,"Self-hosted visual product search: connect a catalogue, search it with a photo."
+2026-12-26T08:18:44Z,parinfinity,0.1.0,PAR Infinity,MIT,518686,Python SDK for the PAR Infinity CPaaS API
