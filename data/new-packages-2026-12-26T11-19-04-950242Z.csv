@@ -1,0 +1,34 @@
+created_at,package,version,author,license,size,summary
+2026-12-26T10:21:53Z,aegis-prep,0.1.1,Aegis-Prep Maintainers,Apache-2.0,166175,"Local-first, offline CLI that maps static code/IaC patterns to a security-questionnaire starter baseline, with Jidoka Andon-Stop for everything it cannot match."
+2026-12-26T10:24:02Z,datamemento,0.1.0a1,,MIT,29575,"A Python library for discovering, remembering and evolving knowledge about analytical datasets."
+2026-12-26T10:25:42Z,nahw,0.1.0,Yossef Elnggar,MIT,21155,"Arabic number, plural and formatting utilities: correct plural agreement, gender polarity, counted phrases, ordinals and number formatting. Zero dependencies."
+2026-12-26T10:26:45Z,onprem-ai-kit,0.1.0,Anil Nhayade,MIT,1143974,"Size and plan private, on-premise LLM deployments: GPUs, VRAM, power, HA, and cost."
+2026-12-26T10:29:33Z,langchain-askpull,0.1.0,AskPull <support@askpull.app>,MIT,15213,"LangChain tools that collect answers and citations from Doubao, DeepSeek, ChatGPT, Gemini and other AI platforms"
+2026-12-26T10:34:04Z,worksthere,1.0.0,Satyam Shrivastav <satyamshrivastav955@gmail.com>,"MIT License Copyright (c) 2026 Satyam Shrivastav Permission is hereby granted, free of charge, to a…",1375084,Does this project work on somebody else's computer? One command checks it in a clean container and says what is missing.
+2026-12-26T10:34:51Z,savemanim,1.0.6,Muhammed Zeynalli <bildiris15@gmail.com>,MIT,6221,A simple CLI wrapper for Manim video rendering
+2026-12-26T10:36:19Z,pytest-xp-html,0.1.0,xpriens81 <arawat.apple@gmail.com>,GPL-3.0-or-later,160719,"XP: Structured, developer-experience HTML & email reports for pytest"
+2026-12-26T10:37:11Z,django-oat-admin,0.1.0,Uno-Takashi,MIT,1120515,"A Django admin theme built on Oat UI, with the features of a modern admin"
+2026-12-26T10:37:12Z,django-beercss-admin,0.1.0,Uno-Takashi,MIT,1961446,"A Django admin theme built on Beer CSS (Material Design 3), with the features of a modern admin"
+2026-12-26T10:37:49Z,httpfetch,1.1.0,httpfetch contributors,Apache-2.0,723790,"HTTP for humans: sessions, connection pooling and asyncio support."
+2026-12-26T10:38:40Z,django-bugloop,0.1.0,Abdul Wajid,MIT,154427,"In-app bug reports for Django that arrive with the server traceback attached, and tell the reporter when it is fixed."
+2026-12-26T10:39:33Z,seedrive,0.3.0,The SeeDrive Authors,LicenseRef-SeeDrive-Use-Only,559010,See and drive: a from-scratch self-driving model (perception + planning) for camera-only or camera+LiDAR vehicles. Train it on your own driving data.
+2026-12-26T10:39:43Z,netbox-command-palette,0.1.3,ITAMBox Community <community@itambox.io>,Apache-2.0,50207,Keyboard-driven Ctrl/Cmd+K command palette and global search for NetBox.
+2026-12-26T10:42:37Z,idf-exporter,1.0.1,Diederick Niehorster <diederick_c.niehorster@humlab.lu.se>,MIT,61566,"Read SMI eye tracking data files (.idf), from iView X and from SMI's Eye Tracking Glasses"
+2026-12-26T10:43:18Z,zipsr-mlx,0.1.0,A2O Labs,Apache-2.0,87534,Masterless BF16 + 4-bit stochastic-rounded AdamW and INT8-UE8M0 Muon Metal 3.1 kernels for Apple Silicon MLX.
+2026-12-26T10:43:54Z,inspect-runcrate,0.1.0,Runcrate <support@runcrate.ai>,MIT,94487,"External Inspect AI SandboxEnvironment for Runcrate, an AI cloud for on-demand GPU and CPU virtual machines"
+2026-12-26T10:45:35Z,tilo-docx-kit,0.0.1,Tilo Work,MIT,387730,"DOCX toolkit for Python: Markdown/HTML/TipTap to Word, legal document presets, adaptive table layout, template inspection, batch replace, revisions & diff"
+2026-12-26T10:46:03Z,libpixlstash,0.1.0,Gaute Lindkvist <lindkvis@gmail.com>,Apache-2.0 AND MIT-CMU AND BSD-3-Clause AND BSD-2-Clause AND LGPL-3.0-or-later AND ISC AND MIT,11221001,"PixlStash's image and ML preprocessing, byte for byte as Pillow and OpenCV do it"
+2026-12-26T10:51:47Z,pyfe4ai,1.0.1,Spire Studio,Apache-2.0,16109232,Python-based functional encryption for AI security and privacy.
+2026-12-26T10:56:25Z,pywui-core,0.0.1,,Apache-2.0,1702,The pure Python part of Pywui: native apps in Python with a web page
+2026-12-26T10:58:57Z,aioeitaa,0.1.0a1,,,175028,Unofficial async Eitaa personal-account client using layer-135 TL over HTTPS
+2026-12-26T11:00:36Z,octvideo,1.0.0,,MIT,130322,"Adaptive RGB octrees, analytic video reconstruction, and pretrained VAE inference"
+2026-12-26T11:00:55Z,annealkit,0.1.0,A. S. Amari Rabah,MIT,68796,"Optimisation in Python: write what you want to minimise as a function, and simulated annealing finds the best state. With the salesman, the specific heat and a theory"
+2026-12-26T11:03:23Z,dash-streams,0.1.0,Ravi Sharma <ravikr731@gmail.com>,Apache-2.0,2475621,"General-purpose, telemetry-aware streaming component for Plotly Dash"
+2026-12-26T11:03:59Z,e164-phone-country-lookup,1.0.0,blureshot,MIT,41555,"Offline E.164 phone number parser: country, ISO code, calling code, length check and E.164 output. Pure Python, no dependencies."
+2026-12-26T11:06:24Z,branchbox,0.2.0,,Apache-2.0,400597,"Python SDK for virtax (import virtax) plus Branchbox, a forkable AI sandbox built on virtax points"
+2026-12-26T11:07:21Z,bayis-maribuild,0.1.0,Bay Information Systems,MIT,103557,"Small open implementations of common language-model architectures, trained on open data with provenance at every stage."
+2026-12-26T11:11:45Z,stackedapis,1.0.0,Sechno,MIT,13433,"Video downloader API client for YouTube, Instagram, TikTok, Facebook, X, Threads, Pinterest, Snapchat and TeraBox links."
+2026-12-26T11:12:55Z,verdict-cel,0.1.0,VerdictM,Apache-2.0,9736006,"Rust-backed CEL evaluation, static analysis and unknown-aware applicability for Python"
+2026-12-26T11:13:18Z,ex-c-use-me,1.0.0,aertsimon90,MIT,3675968,Run C-syntax formulas and snippets from Python with 4096-bit integers. No compiler needed at run time.
+2026-12-26T11:13:49Z,typo-typer,0.1.0,,,4905,자연스러운 오타 및 수정 타이핑 효과 라이브러리
+2026-12-26T11:16:09Z,speccone,1.1.0,"Qian Peng, Peiwei Wu",MIT,942767,"Lean 4 proof audit and specification drift checks for RLVR, Dafny and Verus"
