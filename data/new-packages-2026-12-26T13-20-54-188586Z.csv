@@ -1,0 +1,42 @@
+created_at,package,version,author,license,size,summary
+2026-12-26T12:20:25Z,tokor-windows-mcp,0.10.1,Jeomon George <jeogeoalukka@gmail.com>,"MIT License Copyright (c) 2025 JEOMON GEORGE Permission is hereby granted, free of charge, to any p…",1064083,Lightweight MCP Server for interacting with Windows Operating System.
+2026-12-26T12:22:04Z,sf-process-governor,0.2.0,,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",165043,"Resource-aware, self-healing, learning process mechanics for the SmartFamily agent fleet (IAIso Layer 0)."
+2026-12-26T12:26:59Z,hemobyte,0.1.0,,MIT AND Unicode-3.0,4793756,"A JavaScript engine for agents. Run scripts with Python tools, limits and checkpoints."
+2026-12-26T12:27:11Z,repofiles,0.1.0,,MIT,195367,"Dotfiles set up your computer. Repofiles set up your repos, and tell your AI agents the rules."
+2026-12-26T12:28:51Z,splusx,0.6.0,MAHDi_Afsarbeki,MIT,149569,"Modern, fast, production-ready async Python framework & client for Soroush Plus Bot API"
+2026-12-26T12:30:52Z,gscore-sdk,0.1.1,"KimigaiiWuyi <444835641@qq.com>, MingxuanGame <MingxuanGame@outlook.com>",GPL-3.0-or-later,89358,Lightweight dual-mode plugin SDK and wire protocol for GsCore.
+2026-12-26T12:31:14Z,astilbe,1.0.0,,Apache-2.0,478307,"Train, evaluate and compress multi-vector (late-interaction, ColBERT-style) retrieval models with Sentence Transformers"
+2026-12-26T12:31:42Z,date10k,1.0.0,,,3309,Y10K Fast Date Calculator
+2026-12-26T12:32:33Z,lagobind,2026.12.0,"""scepticalrabbit (Lloyd Fletcher)"" <thescepticalrabbit@gmail.com>",MIT,64507,"Python bindings to Zig via Cython, for rabbits."
+2026-12-26T12:34:00Z,expertsmith,0.0.2,Thor Whalen,MIT,396443,"Build expert agents from a corpus: a book, an author's articles or a set of papers become a portable Agent Skill bundle, an MCP-servable corpus and a Claude Code plugin."
+2026-12-26T12:37:14Z,hindu-festival-calendar-2027,1.0.0,AstroAum <support@astroaum.in>,CC-BY-4.0,19184,"The 2027 date of 35 Hindu festivals for 234 cities in India and abroad, by each city's own sunrise and time zone."
+2026-12-26T12:38:17Z,aayanall,1.0.1,,,3330,All-in-One Python Toolkit
+2026-12-26T12:38:46Z,bro-xml-parser,0.1.0,Bedrock.engineer,Apache-2.0,674404,"Read BRO-XML files (CPTs, boreholes, monitoring wells) into Python objects or related tables"
+2026-12-26T12:39:40Z,rx580-llm,0.2.0,mohamadkheiry,"MIT License Copyright (c) 2026 mohamadkheiry Permission is hereby granted, free of charge, to any p…",21059,Linux GGUF launcher with llama.cpp Vulkan offload verification
+2026-12-26T12:40:58Z,telegram-premium-emoji,1.1.0,omarjihad,MIT,354436,"Find Telegram premium (custom) emoji IDs by meaning, in English or Arabic. Works offline."
+2026-12-26T12:40:59Z,labweave,0.1.0,"""Labweave (O-mega Enterprise, Inc.)"" <hello@labweave.co>",MIT,29542,"Python client and CLI for Labweave: turn AI findings into wet-lab validation plans, compare US and European core facility and CRO prices, instruments, and workflows, and prepare quote requests."
+2026-12-26T12:41:40Z,tenrilo,0.1.0a1,,MIT,456057,Choose an inference configuration for a PyTorch image classifier under measured quality and latency limits.
+2026-12-26T12:41:55Z,routeway,0.1.0,Routeway,Apache-2.0,158972,"In-process Python LLM gateway with a model registry, heuristic routing, and fallback."
+2026-12-26T12:42:03Z,progresskit,1.0.0,kor127,Apache-2.0,105240,"Local progress displays for loops, pipelines and independent workers"
+2026-12-26T12:45:14Z,ailayoffs,1.0.0,AI Layoffs <hello@ailayoffs.org>,MIT,21518,"US layoff data for research: WARN notices by stock ticker and SEC number, layoffs week by week since 2016, and job cuts checked for AI, as pandas, CSV or Stata files."
+2026-12-26T12:45:18Z,MeraSees,0.1.0a1,MeraSees contributors,,4798,Thermoelastic reference calculations for MeraSees finite-element models
+2026-12-26T12:45:39Z,tellgis,2.1.0,Abdelaali Mouid,MIT,6387446,A linter for satellite data: finds the mistakes in Sentinel-2 and Landsat folders that never show an error.
+2026-12-26T12:46:49Z,karyo,0.1.0,,Apache-2.0,10022784,"The kernel of an agent: one step in, a list of wants out. For asyncio, or stepped by yourself"
+2026-12-26T12:48:23Z,pereg,2.2.0,The contributors of Peregrine and Polars,,186676278,A fork of Polars that uses less memory
+2026-12-26T12:49:49Z,siconfi-mcp,0.1.0,Gerson Freire,MIT,97578,MCP server for Brazil's SICONFI: state and municipal finances in plain language.
+2026-12-26T12:50:00Z,escola-da-minha-cidade-mcp,0.1.0,Gerson Freire,MIT,219109,MCP server for Brazil's INEP open data: schools and IDEB results by city.
+2026-12-26T12:50:24Z,zambo-local,0.1.1,Brennan Zambo,,53183,"Verifiable AER-1 receipts for local model calls (Ollama): the exact model, its digest, the exact request, and the exact response, committed with SHA-256 and cold-checkable offline."
+2026-12-26T12:50:59Z,openhab-mcp-suite,1.0.0,Michael Christian Dörflinger,MIT,116028,"MCP server that lets AI assistants run, configure, repair and explain an openHAB smart home - with approval, checks and undo."
+2026-12-26T12:51:51Z,ppef-eval,3.0.0,,MIT,19728342,"Claim-driven, deterministic evaluation framework for experiments"
+2026-12-26T12:56:07Z,rk-gateway,0.9.1,Rei Kappel <reikappel@gmail.com>,AGPL-3.0-or-later,176130,"RK Gateway (RK Core): open-core OpenAI-compatible multi-model AI gateway with smart routing, cost control, safety and loop guards."
+2026-12-26T12:58:25Z,hubshelf,0.1.1,Muhammed Mahmood,MIT,136489,Keyed local artifact storage with the Hugging Face Hub as the store of truth.
+2026-12-26T13:01:32Z,qualiquery,0.1.2,,MIT,520896,国内资质证照查询的一站式聚合层：一个输入框，一张资质矩阵，一条证据链
+2026-12-26T13:05:13Z,pyrtmpstream,0.2.0,LiHengzhong,"MIT License Copyright (c) 2023 LiHengzhong Permission is hereby granted, free of charge, to any per…",25000,"RTMP live streaming from python, built on PyAV (H.264 + AAC)"
+2026-12-26T13:07:01Z,mpremoteboard,1.29.0,,MIT,39803,Lightweight board and runner API for MicroPython mpremote
+2026-12-26T13:10:14Z,egulu-sdk,0.1.0,,Apache-2.0,263388,Egulu Cloud Python SDK generated from OpenAPI 3.1
+2026-12-26T13:10:23Z,pdfcompose,0.1.1,,AGPL-3.0-only,8335172,"Compose, merge and digitally sign PDFs: place text, tables, images and signatures on pages, with bundled fonts and optional PAdES signing."
+2026-12-26T13:10:31Z,boundvault,0.1.0,Juan Domingo Martín,GPL-3.0-or-later,470824,"Credentials on a removable drive, signed by you, opened only by chosen hosts and only while the drive is present"
+2026-12-26T13:10:44Z,xeauth-sdk,1.0.0,XeAuth <developers@xeauth.com>,MIT,76757,"Official XeAuth SDK for Python & Django — OAuth 2.1 + PKCE, stateless RS256 JWKS verification, 12 SSO providers, Passkeys, 2FA, OTP, Magic Links, Webhooks, and drop-in Django/DRF auth."
+2026-12-26T13:10:51Z,openhab-netmon,1.0.0,Michael Christian Dörflinger,MIT,63092,"Network monitoring with openHAB: things, items, rules, probes and availability reports from one YAML file"
+2026-12-26T13:13:12Z,agent-kwin,1.0.2,Byeonghoon Yoo <bhyoo@bhyoo.com>,MIT,11232107,MCP server for Linux desktop GUI automation on KDE Plasma 6 Wayland — virtual testing and live desktop automation
+2026-12-26T13:20:38Z,a-settlement,0.1.0,"Claude Opus 5.6, Tom Laumen - ARI.engineer",AGPL-3.0-or-later,915200,"Settlement of soft soil under fills: NEN-Bjerrum isotachs, consolidation, vertical drains and submerging"
