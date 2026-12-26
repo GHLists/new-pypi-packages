@@ -1,0 +1,47 @@
+created_at,package,version,author,license,size,summary
+2026-12-26T15:26:56Z,healthevals,0.1.0a1,,,7727,Measure binary classifier performance at a chosen probability threshold.
+2026-12-26T15:26:57Z,openhevals,0.1.0a1,,,7914,"Audit evaluation splits for repeated cases, groups and normalized text."
+2026-12-26T15:26:59Z,oevals,0.1.0a1,,,7704,Compare two evaluation runs by case ID and count gains and regressions.
+2026-12-26T15:30:00Z,niveuler,0.1.0,The niveuler contributors,MPL-2.0,369414,"Personal films as data: a media table, timelines cut on the beat, titles in any script, measured sound and a critic, for people and AI agents."
+2026-12-26T15:30:03Z,openuhi,0.1.0,OpenUHI contributors,MIT,94884,"Detect, quantify and map urban heat micro-islands from open satellite data and OpenStreetMap."
+2026-12-26T15:32:18Z,loqux,0.1.0b1,Ting-I Lu,Apache-2.0,141277,"The fast way to build voice agents that see, speak, and act."
+2026-12-26T15:32:19Z,federal-closings,0.1.0,referencesource.org,CC0-1.0,25217,"US federal holidays and the days the President closed federal offices by executive order (Christmas Eve, days of mourning), each with the statute, OPM schedule or Federal Register sentence that says…"
+2026-12-26T15:32:56Z,lotus-project-sdk,0.1.1,Lotus Project,MIT,61757,"Official Lotus Project Python SDK for typed, read-only access to the Rural Prosperity Map public API"
+2026-12-26T15:34:10Z,qidian-modbus-library,0.1.0,Sergey Astakhov,MIT,39619,Async Modbus library for Qidian QDY30A pressure and level sensors
+2026-12-26T15:34:27Z,cli-json-guard,0.1.0,,MIT,17663,Check the JSON fields your scripts depend on without printing report values.
+2026-12-26T15:35:22Z,repodoctor04,0.1.0,,,17658,An open-source repository health analyzer.
+2026-12-26T15:39:23Z,prop-rule-guard,0.1.1,TradingLookup,MIT,39398,"Stops a trading bot before it breaks a prop firm's rule: maximum loss, daily loss, news window and bot rules, each with its source. No API key. Your account numbers stay on your machine."
+2026-12-26T15:39:24Z,paidwork-connect,1.0.0,,MIT,7980,"Paidwork Connect for Python servers: verify signed calls, build connect links."
+2026-12-26T15:42:11Z,rootzerosec.spectrllm,1.0.1,rootzero,MIT,5075,Le client Python SpectrLLM dans l’espace de noms rootzerosec.
+2026-12-26T15:43:39Z,openstead,0.1.0,,MIT,5038,Python client for Openstead projects
+2026-12-26T15:44:05Z,pySerialX,1.1.2,PredestinatoNew,,17538,SerialXProject
+2026-12-26T15:45:20Z,kaiken,0.8.0,MantakaMahir,Apache-2.0,3176967,"Autonomous, gated security testing for any AI agent: sandboxed recon and exploitation with proof, reports and verified fixes."
+2026-12-26T15:45:27Z,fin-primitives-scanner,1.0.0,Matthew Busel <support@tensorust.com>,MIT,9893,Scan historical OHLC CSV files for short and long path disagreement with Fin Primitives. Local CSV and JSON output.
+2026-12-26T15:47:59Z,downlodly-helper,1.0.0,Siyad,MIT,154948,Tiny local loopback helper for Downlodly Web (runs yt-dlp and FFmpeg on your own IP).
+2026-12-26T15:48:21Z,havenot,0.1.0,Serban Dragne,MIT,3996181,Read ordinary and AES or AES2 protected SAS7BDAT datasets with a supplied key
+2026-12-26T15:48:51Z,isse,0.1.0a1,Alessandro Serra,BSD-3-Clause,202276,Ichnusa Solid State Environment
+2026-12-26T15:50:32Z,py-trcall,0.6.0,Samarth <asatisam053@gmail.com>,MIT,31779,"Retry, timeout, circuit breaker, rate limit, cache and fallback. Zero dependencies."
+2026-12-26T15:50:40Z,sarvi,0.1.0,Yusun Shin,"MIT License Copyright (c) 2026 Yusun Shin and Ok-Nam Bae Permission is hereby granted, free of char…",92943,Structure-Activity Relationship Validation Index (SARVI) for quantifying global SAR trends in molecular similarity space
+2026-12-26T15:50:40Z,cxrcxxt-mcp,1.0.1,callmetechnophile,MIT,278721,CIRCUIT — A tool that connects web agents to local IDEs.
+2026-12-26T15:51:01Z,suppression-review,0.1.0,mfrnd,MIT,56829,Makes sure nobody merges a comment that suppresses a CodeQL finding unseen
+2026-12-26T15:52:05Z,agent-hub-kb,0.14,xuyax,MIT,322385,团队协作的文件夹式知识库服务：给 agent-hub 提供列库、查询、决策代答与入库／整理
+2026-12-26T15:52:07Z,agent-hub-server,0.70,xuyax,MIT,544100,团队协作的消息中枢：Worker、独立知识库服务 agent-kb 与飞书／钉钉 Bot 的消息路由
+2026-12-26T15:52:08Z,agent-hub-suite,0.14,xuyax,MIT,25861,agent-hub 套件安装器：装 hub／kb／worker、写配置、起用户级服务、体检
+2026-12-26T15:52:10Z,agent-hub-worker,0.26,xuyax,MIT,40131,执行器：跑在每台机器上的干活端——中枢通过内网 HTTP 让它在本机起 Claude Code 会话
+2026-12-26T15:57:23Z,imbutus,0.1.0,,MIT,7973,Client for the imbutus API: uncensored LLMs and agentic security runs on one balance
+2026-12-26T16:00:36Z,texoflow,0.1.0,Kanakesh,Apache-2.0,1087658,"Weave AI agents into secure, auditable workflows, on a canvas or in code, inside your own project."
+2026-12-26T16:01:45Z,django-arabic-search,1.0.1,ArabyBot <support@arabybot.com>,MIT,18624,"Arabic search for Django: a lookup that finds أحمد when someone types احمد, in querysets, in the admin, and with an index."
+2026-12-26T16:01:58Z,lekalo14-analyzer,1.4.0,,MIT,633843,The Design Pattern Analyzer: reads the code of seven languages and draws its logic on the lekalo14 map
+2026-12-26T16:02:19Z,tonebank,0.1.0,Bosco Foulsham,MIT,514416,"Turn the corrections you keep giving Claude into reusable style skills, harvested locally from your claude.ai export and Claude Code sessions."
+2026-12-26T16:02:24Z,pipecat-gmicloud-stt,0.1.0,Jayanng,BSD-2-Clause,31027,Pipecat segmented speech-to-text service for GMI Cloud multimodal models.
+2026-12-26T16:02:37Z,fastlob-engine,3.0.0,,MIT,163732,"Ultra-low-latency C++20 Limit Order Book, Multi-Exchange Replay & Apple Metal GPU Backtesting SDK"
+2026-12-26T16:04:20Z,exam-builder,2026.0.0,Gustaf Hendeby,MIT,43616,Generate standalone exam and solution TeX from reusable questions
+2026-12-26T16:04:27Z,langchain-zuvosign,0.1.0,ZuvoSign <hello@zuvosign.com>,MIT,37281,"ZuvoSign tools for LangChain agents: make a signature request, send it only after a person approves, follow it, download the signed PDF and check signed PDFs."
+2026-12-26T16:04:41Z,llama-index-tools-zuvosign,0.1.0,ZuvoSign <hello@zuvosign.com>,MIT,30037,"ZuvoSign tools for LlamaIndex agents: make a signature request, send it only after a person approves, follow it, download the signed PDF and check signed PDFs."
+2026-12-26T16:09:00Z,llm-prices-gate,1.0.0,Matthew Busel <support@tensorust.com>,MIT,10080,"CI budget check for AI batch jobs. Test current LLM list prices with offline fallback, JSON output and exit codes."
+2026-12-26T16:09:44Z,cadvue,0.1.0,aaronchh <aaronhsu219@gmail.com>,MIT,43757,View CAD files and report their dimensions (STEP .stp / .step)
+2026-12-26T16:12:28Z,azolo,0.1.0,,MIT,11842,Cliente de la API de Azolo (licitaciones públicas de España).
+2026-12-26T16:13:33Z,deped-access,0.1.10,Marcelino Veloso III,,49398,"Reusable Django email identity, office memberships, and scope selection."
+2026-12-26T16:13:51Z,deped-charts,0.2.12,,,45477,Server SVG charts and accessible tables for Django.
+2026-12-26T16:14:04Z,deped-ui,0.3.4,,,75649,Native accessible presentation for Django.
+2026-12-26T16:15:22Z,tempest-faces,0.1.0,Mauricio Benjamin <mauricio.benjamin@reloverelations.com>,MIT,201212,"Framework-free face detection and recognition on ONNX Runtime: SCRFD detection, five-point alignment, ArcFace embeddings and pinned model packs, with no OpenCV, torch or system library. The default w…"
