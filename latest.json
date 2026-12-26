@@ -1,20 +1,20 @@
 {
   "list": {
-    "count": 76,
-    "from": "2026-12-26T20:18:39.730238Z",
-    "path": "data/new-packages-2026-12-26T21-19-52-427906Z.csv",
-    "to": "2026-12-26T21:19:52.427906Z"
+    "count": 38,
+    "from": "2026-12-26T21:19:52.427906Z",
+    "path": "data/new-packages-2026-12-26T22-19-56-090253Z.csv",
+    "to": "2026-12-26T22:19:56.090253Z"
   },
   "pending": [
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-26T21:16:26Z",
       "package": "timebuzzer",
       "since": "2026-12-26T20:18:39.730238Z",
       "version": null
     }
   ],
-  "serial": 45776056,
+  "serial": 45778179,
   "source_truncated": false,
-  "window": "2026-12-26T21:19:52.427906Z"
+  "window": "2026-12-26T22:19:56.090253Z"
 }

@@ -1,0 +1,39 @@
+created_at,package,version,author,license,size,summary
+2026-12-26T21:20:53Z,Pyjo-OpenTelemetry,0.1.0,Piotr Roszatycki <piotr.roszatycki@gmail.com>,Artistic-2.0,52339,"OpenTelemetry for Pyjoyment: the metrics of an application sent with OTLP, without an SDK."
+2026-12-26T21:21:04Z,Pyjo-Prometheus,0.1.0,Piotr Roszatycki <piotr.roszatycki@gmail.com>,Artistic-2.0,39975,"Prometheus for Pyjoyment: the metrics of an application in the text format, for a scrape."
+2026-12-26T21:24:40Z,cairn-py,0.1.0,Tin Balloon LLC,Apache-2.0,2524362,"Negation-explicit assumption-based truth maintenance (de Kleer ATMS) with Postgres persistence, REST API, and MCP server"
+2026-12-26T21:26:22Z,optio-storage,0.1.0,Kristof Csillag <kristof.csillag@deai-labs.com>,Apache-2.0,31774,"Where optio keeps its data: the storage object, the errors of its stores and the tests' tools"
+2026-12-26T21:27:07Z,parse-ecma404,0.1.0,wispsy,MIT,19330,"Bounded, source-aware ECMA-404 JSON parsing for Python"
+2026-12-26T21:27:36Z,detect-secrets-rs,0.1.0,,Apache-2.0,21848458,"Fast, drop-in Rust port of Yelp's detect-secrets 1.5.0 with identical output"
+2026-12-26T21:30:53Z,finite-cli,0.1.0,Ayush Kumar,,8992,A memento mori wallpaper generator
+2026-12-26T21:32:20Z,parse-css,0.1.0,wispsy,MIT,21448,"Bounded, source-preserving CSS parsing for Python"
+2026-12-26T21:32:43Z,caddforge-structure,0.1.0,"Manuel Sellner <manuel.sellner@idorsia.com>, Christoph Sager <christoph.sager@idorsia.com>",MIT,373864,Protein-ligand cofolding workflows (Cofoldia) for the CADDForge toolbox.
+2026-12-26T21:33:04Z,open-timebuzzer,1.0.0,,MIT,35069,Python SDK for the usb-timeBuzzer device - https://timebuzzer.com/de/preise/
+2026-12-26T21:36:02Z,ragdebugger-sdk,0.1.0,Vasanth Natarajan <contact@vasanthnatarajan.me>,MIT,17005,"See which half of your RAG failed, retrieval or generation. Sends traces to RAG Debugger."
+2026-12-26T21:37:11Z,kopyon-api,5.0.0,,MIT,655741,A client library for accessing Kopyon Leaderboard API
+2026-12-26T21:37:42Z,exciview,0.6.1,Ruiyi Zhou <ruiyi.zhou@phys.chem.ethz.ch>,BSD-3-Clause,258494,"Exciton and natural transition orbital analysis for FHI-aims, LibBSE, and ABACUS BSE/LR-TDDFT workflows"
+2026-12-26T21:42:05Z,django-chassis-oidc,1.0.0,RDD Lab,MIT,613125,OpenID Connect relying party for Django Chassis
+2026-12-26T21:42:57Z,ynab4,0.1.0,elskewe,MIT,39762,Read local YNAB 4 budget snapshots in Python.
+2026-12-26T21:46:36Z,payzucell,0.1.0,PayzuCell <faleconosco@payzucell.com.br>,MIT,275044,"SDK oficial Python da API PayzuCell: planos, linhas, eSIM, portabilidade, cobranças, faturas, carteira e webhooks."
+2026-12-26T21:46:41Z,dau-crypt,0.0.0,the dau-crypt authors <dev@dau.dev>,Apache-2.0,8199,"Cryptographic cores and software for dau: hashes, keyed hashes, checksums and ciphers over columns"
+2026-12-26T21:46:42Z,dau-crypto,0.0.0,the dau-crypto authors <t.paine154@gmail.com>,Apache-2.0,6726,Alias for dau-crypt
+2026-12-26T21:46:43Z,dau-cryptography,0.0.0,the dau-cryptography authors <t.paine154@gmail.com>,Apache-2.0,6731,Alias for dau-crypt
+2026-12-26T21:50:34Z,sosem,1.0.22,Rohit Patra,Apache-2.0,81871,Modular Self-Organizing Structural Environment Model
+2026-12-26T21:55:24Z,copper-mc,0.1.0,Tanmay Kamboj,MIT,145320,"Set up and run Minecraft servers on your own computer, from a polished terminal UI."
+2026-12-26T21:55:52Z,avero-api,0.1.0,Arbiter Design,MIT,52628,Python client for the Avero API
+2026-12-26T21:56:16Z,archive-tg,10.0.1,Sergio Fernández <sergio@geiser.cloud>,GPL-3.0-or-later,13645,"Installs Archive-TG, which is published as telegram-archive."
+2026-12-26T21:56:36Z,agenticfrog,0.1.1,,MIT,73491,Local-first session analytics for coding agents
+2026-12-26T22:00:42Z,local-intelligence-sdk,0.1.0,,MIT,25380771,"On-device inference, tokenization and retrieval with Local Intelligence"
+2026-12-26T22:01:57Z,fancy-git-github,0.1.0,Particle Academy,MIT,62373,"GitHub adapter for fancy-git: one normalized contract for GitHub reviews, comparisons, checks and issues. Standard library only, with an injectable HTTP transport."
+2026-12-26T22:02:28Z,fancy-git-gitlab,0.1.0,Particle Academy,MIT,65078,"GitLab adapter for fancy-git: one normalized contract for GitLab reviews, comparisons and checks. Standard library only, with an injectable HTTP transport."
+2026-12-26T22:03:00Z,fancy-git-bitbucket,0.1.0,Particle Academy,MIT,44945,"Bitbucket adapter for fancy-git: one normalized contract for Bitbucket reviews, comparisons and checks. Standard library only, with an injectable HTTP transport."
+2026-12-26T22:03:57Z,ledgercomb,0.2.0,Don Petry,MIT,339957,ToS-compliant BYOT financial-data extractor and atomic Beancount / plain-text ledger writer.
+2026-12-26T22:04:04Z,dark-factory-cli,0.8.1,Diego Ferrarini,MIT,735724,"Local factory of hierarchical AI agents (Claude Code, Cursor, OpenCode and Antigravity) with file-based state"
+2026-12-26T22:06:36Z,zpl-printer-client,6.7.0,Shahwaz Khan,ISC,18648,"Test what your application prints on Zebra printers, with ZPL Printer Emulator"
+2026-12-26T22:09:19Z,wautomation,0.0.1,soluty_321,MIT,13686,"Biblioteca Python para automação de GUI no Linux Wayland via ydotool, com suporte a teclado ABNT2"
+2026-12-26T22:13:24Z,scientific-data-factory,0.1.0,Johann Rudi,GPL-3.0-only,279296,"Scientific Data Factory: Reproducible scientific simulations, from laptop to HPC, and provenance for numerical experiments"
+2026-12-26T22:14:07Z,getcoat,0.0.1,,MIT,7479,Opt-in layers of code quality for your projects. Early development.
+2026-12-26T22:15:56Z,mymi-blog,0.1.0,artykiwi,MIT,1842865,"A simple way to create a blog. Write in Markdown, pick a theme."
+2026-12-26T22:16:24Z,isrepo,0.0.1,Bayram Kotan,MIT,14117885,"Search, download and convert Islamic scholarly works"
+2026-12-26T22:16:39Z,margent,0.1.0,,MIT,48733,Publish static builds to Margent (margent push).
+2026-12-26T22:17:16Z,apiforge-sdk-py,0.2.0,Jaycool774,MIT,9751,"Thin Python client for the APIForge /v1 contract: health, models, chat, and streaming with typed errors."
