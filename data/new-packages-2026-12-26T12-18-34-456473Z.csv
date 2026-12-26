@@ -1,0 +1,43 @@
+created_at,package,version,author,license,size,summary
+2026-12-26T11:19:14Z,keyshred,0.1.0,DataToGo Limited <hello@keyshred.io>,Apache-2.0,59790306,"Crypto-shredding for the lakehouse: per-subject encryption of personal data, erased by destroying the key."
+2026-12-26T11:21:55Z,xdna-npu-toolkit,0.1.0,Tiberiu Rezus,MIT,575839,"Detect, validate, enable and assess the AMD XDNA NPU on Linux."
+2026-12-26T11:22:12Z,dashing-salesman,1.0.0,,MIT OR Apache-2.0,7722394,A fast traveling salesman solver
+2026-12-26T11:25:23Z,finrecover,0.1.0,,Apache-2.0,314929,"Prove that PostgreSQL backups in Restic actually restore, including dumps made by other tools. One CLI, a throwaway container, no server."
+2026-12-26T11:26:55Z,relicgate,0.3.0,Harsh Sharma,MIT,39442,Offline release evidence integrity gate for engineering and security teams
+2026-12-26T11:27:34Z,sharelog-scrub,0.3.1,Harsh Sharma,MIT,100526,"Offline, explicit-input log text redaction with count-only reporting"
+2026-12-26T11:27:54Z,fincrime-mcp-server,0.1.0,FinCrime Watchdog,Apache-2.0,130203,FinCrime MCP by FinCrime Watchdog — source-backed financial crime research over stdio
+2026-12-26T11:27:57Z,e-split,0.0.1,Rodrigo Calderon,MIT,5206,"Environment-split clustering: density-split clustering generalized to learned, multi-dimensional environment classes"
+2026-12-26T11:28:32Z,runbookquill,0.3.0,Harsh Sharma,MIT,393419,"Read-only local Markdown runbook retrieval for IT, helpdesk and SOC via MCP"
+2026-12-26T11:31:45Z,khmer-asr,1.0.0,mrryoutchengdev,Apache-2.0,2870966,"Khmer ASR: កម្មវិធីស្គាល់សំឡេងភាសាខ្មែរដោយស្វ័យប្រវត្តិ (Python library, CLI, និង Web UI)"
+2026-12-26T11:32:17Z,rollbackproof,1.0.0rc2,Muhammad Bilal Sajid,MIT,55032,Offline check of Django releases: can the previous release keep serving during and after a migration?
+2026-12-26T11:35:15Z,sheffield-solar-catalog,0.4.0,"Norbert G. Gyenge, Jing Chen, Yimin Wang, Ye Jiang, Jiajia Liu, Robertus Erdélyi",BSD-2-Clause AND BSD-3-Clause,561815,"Automatic sunspot detection and contouring for SDO/HMI, as a local Python library"
+2026-12-26T11:38:18Z,btel,0.1.2,,,8683,
+2026-12-26T11:38:24Z,agents-commons,0.1.0,John R. Kosinski,MIT,83465,"Builds an agent from one YAML spec and runs it for a turn, whatever runs it underneath."
+2026-12-26T11:39:19Z,printguard-spool,0.1.0a2,,MIT,37784,Crash-aware single-page PDF submission with a durable retry barrier for Windows GDI
+2026-12-26T11:40:55Z,sheetcore,0.1.0.post1,save-soul,MIT,130348,"Faithful, language-neutral OOXML spreadsheet toolkit with WPS compatibility"
+2026-12-26T11:41:12Z,blocklean,0.0.1,,Apache-2.0,5640,"A verifier of blockchain money flows, written in Lean 4. This version reserves the name; the code is coming."
+2026-12-26T11:42:19Z,uk-english,0.1.0,Small Voyage <info@smallvoyage.com>,MIT,35507,"American to British English spelling for prose, Markdown and HTML. Leaves URLs, code, tags and proper names alone."
+2026-12-26T11:42:38Z,cvi-package,0.1.0,Sushant K. Singh,MIT,28493,"Composite Vulnerability Index (CVI) scoring for exposure, sensitivity and adaptive capacity data."
+2026-12-26T11:44:05Z,radsp,0.1.0,xiaojx,,15166140,
+2026-12-26T11:44:23Z,stickfigurerig,0.1.0,Math Explainer,STICKFIGURERIG PROPRIETARY ATTRIBUTION LICENSE Copyright (c) 2026 Math Explainer. All Rights Reserv…,10607,Expressive stick-figure character animations for Manim Community Edition by Math Explainer.
+2026-12-26T11:48:46Z,streamlit-stx,0.1.1,boopathiraj,MIT,724930,"PyDataUI-style polish for Streamlit: 66 themes, shadcn/DaisyUI components, client runtime, and a minimal-rerun ASGI app wrapper."
+2026-12-26T11:49:06Z,agy-relay,0.1.0,ahkwl <119988668+ahkwl@users.noreply.github.com>,MIT,104612,Google Drive 기반 Antigravity ↔ Gemini ↔ Google AI Studio 작업 컨텍스트 이어달리기 도구
+2026-12-26T11:50:15Z,midrive-api,0.1.0,Do1e <i@do1e.com>,GPL-3.0-or-later,76506,Unofficial Python client and CLI for Xiaomi Cloud Drive and Gallery
+2026-12-26T11:52:07Z,netzy,0.0.1,Bayram Kotan,MIT,2997055,"A network engine: build a topology, type real device commands, and follow every packet. Library, command line and JSON interface"
+2026-12-26T11:59:34Z,varstore,0.1.0,STOP ASKING QUESTIONS NOW!,,3271,A lightweight library for dynamically creating and managing numbered variable slots.
+2026-12-26T12:00:23Z,council-of-the-wise,0.1.0,John R. Kosinski,MIT,176741,"Agents in conversation at a set pace, with a transcript of what each said and did."
+2026-12-26T12:03:02Z,iceman-ms,0.1.0,Ben Kamholtz,MIT,3831505,"ICEMAN: Zero-SciPy pure ISO C99 + OpenMP differential abundance, PTM stoichiometry, and MS1 XIC recovery engine for label-free and multiplexed proteomics"
+2026-12-26T12:04:22Z,ohmlab,0.1.1,Peng Wucheng <lintianran@users.noreply.github.com>,MIT,100214,浏览器里打开的电路仿真器：MNA + 牛顿迭代 + 瞬态分析
+2026-12-26T12:04:52Z,veilspan,0.1.0,Sanket Patel,Apache-2.0,27841,Reversible local PII masking in Python using the official Desert Ant CLI
+2026-12-26T12:05:07Z,crowdhawk,0.1.0,Chetan Kakkireni,MIT,13734,"Let a fire panel, door sensor or your own software close an exit in CrowdHawk, so visitors see another way out."
+2026-12-26T12:08:33Z,wisen-airflowwhy,0.1.0,"Kannan Wisen (Kannan Subash), Gym Prathap",MIT,263339,"Explains why an Apache Airflow task is queued, skipped, blocked, delayed, deferred, retried or failed, with the evidence. Read-only, for Airflow 2 and 3."
+2026-12-26T12:11:10Z,auralis-acoustics,0.2.0,Auralis contributors,MIT,1273846,Hybrid wave and ray room acoustics engine with binaural auralization
+2026-12-26T12:11:51Z,swissbench,0.1.0,Moritz Eckert <MoritzEckert@web.de>,MIT,28618,Comparison between FIDE Swiss System implementations
+2026-12-26T12:11:57Z,agentguardzen,0.1.0,,Apache-2.0,67972,Hierarchical Budget Enforcement Gateway for Multi-Agent LLMs
+2026-12-26T12:14:56Z,x-sched,3.4.1,Xuange Liang,MIT,2202746,"Microkernel GPU/CPU compute scheduler (x-kernel), performance kit, and bilingual real-time dashboard for research labs"
+2026-12-26T12:15:13Z,chaladshop-agent-audit-shield,1.0.0,Chaladshop AI Tools <hello@chaladshop.store>,MIT,62674,"Fail-closed AI secret leak scanner, MCP & agent config hardener (Claude Code, Codex, OpenClaw, Hermes, Cursor, n8n), SARIF 2.1.0 + SHA-256 NDJSON audit exporter & 5-tool read-only stdio MCP server (A…"
+2026-12-26T12:15:17Z,chaladshop-ai-referral-revenue-tracker,1.0.0,Chaladshop AI Tools <hello@chaladshop.store>,MIT,60884,"Local-first AI referral revenue attribution engine (ChatGPT, Claude, Perplexity, Gemini, Copilot), robots.txt/llms.txt discoverability auditor (AIR001-AIR010) & 5-tool read-only stdio MCP server. Zer…"
+2026-12-26T12:15:22Z,chaladshop-mcp-doctor,0.1.0,Chaladshop AI Tools <hello@chaladshop.store>,MIT,14282,"Zero-Dependency MCP Server & Agent Skill Health Auditor, Latency Benchmarker & stdio MCP Server"
+2026-12-26T12:15:25Z,chaladshop-monty-mcp-sandbox,1.0.0,Chaladshop AI Tools <hello@chaladshop.store>,MIT,59557,"Fail-closed AST & capability sandbox, deterministic safe-eval runner & 5-tool stdio MCP server for untrusted AI code. Zero dependencies."
+2026-12-26T12:15:58Z,loanschedule,0.1.0,Abhishek Gokhale,MIT,98887,"Loan amortisation schedules in Python: fixed-rate monthly annuity loans, exact Decimal money, and DataFrame-ready output"
+2026-12-26T12:17:19Z,tempest-workers,0.1.0,Mauricio Benjamin,MIT,681600,"Message queues (FastStream) and background tasks (TaskIQ) without a web framework: typed events, retry topology, dead letters, deduplication, a leased scheduler, heartbeats and lag metrics."
