@@ -1,0 +1,48 @@
+created_at,package,version,author,license,size,summary
+2026-12-26T18:19:21Z,dbt-agent-gate,0.1.0,KirillBudou,MIT,526710,"Offline Policy-as-Code linter, Snowflake FinOps static analyzer, PII masking lineage auditor, and DuckDB AI-SQL eval harness for dbt."
+2026-12-26T18:19:58Z,remmap-dmarc-report,0.2.0,RemMap Team <contact@remmap.com>,MIT,115242,"Zero-dependency offline DMARC aggregate (RUA), forensic (RUF), and TLS-RPT (RFC 8460) report analyzer with full DMARCbis (RFC 9989/9990/9991) support, sender intelligence, safe policy progression, SA…"
+2026-12-26T18:20:11Z,remmap-ai-crawl-log,0.2.0,RemMap <contact@remmap.com>,MIT,118943,"Zero-dependency offline AI crawler log analyzer for nginx, Apache, Cloudflare Logpush, and AWS CloudFront logs with IP verification, robots.txt/sitemap/llms.txt cross-checks, SARIF 2.1.0, HTML report…"
+2026-12-26T18:20:17Z,remmap-trace-audit,0.2.0,RemMap <contact@remmap.com>,MIT,125555,"Zero-dependency offline security, cost, and reliability auditor for AI agent traces (OTLP JSON/Protobuf, OpenInference, Langfuse, LangSmith, Jaeger, Datadog, CrewAI, AutoGen): prompt injection, exfil…"
+2026-12-26T18:21:26Z,remmap-license-audit,0.2.0,RemMap <contact@remmap.com>,MIT,124491,"Zero-dependency offline OSS license compliance, SPDX expression evaluator, SBOM/lockfile policy engine, and deterministic NOTICE generator."
+2026-12-26T18:21:30Z,remmap-api-audit,0.2.0,RemMap <contact@remmap.com>,MIT,112884,"Zero-dependency offline OpenAPI 3.0-3.2 & Swagger 2.0 security and AI agent usability auditor (35 rules, OWASP API Top 10, webhooks/callbacks, local $ref resolution, --fix, SARIF 2.1.0, MCP server)."
+2026-12-26T18:21:31Z,remmap-model-scan,0.2.0,RemMap Team <contact@remmap.com>,MIT,110242,"Zero-dependency static security scanner and Model Bill of Materials (MBOM) generator for AI/ML model files (Pickle, PyTorch, NumPy, ONNX, Keras, HDF5, Safetensors, GGUF)."
+2026-12-26T18:22:37Z,quickasr,0.8.0a4,,MIT,25304631,"Speech to text on this machine (Qwen3-ASR, Cohere Transcribe 2), offline and streaming"
+2026-12-26T18:22:46Z,remmap-schema-audit,0.2.0,RemMap <contact@remmap.com>,MIT,118133,"Zero-dependency structured-data, schema.org vocabulary, entity-graph, and visible-text alignment auditor for JSON-LD, Microdata, and RDFa."
+2026-12-26T18:23:00Z,quantum-planning,1.0.1,,,167283,"SDD/ODD planning with TDD/EDD task routing, evidence-backed execution and tiered delegation for coding agents."
+2026-12-26T18:23:56Z,antsolve,0.5.0,,Apache-2.0,2332211,Differentiable antenna simulation in PyTorch with a NEC-2 compatibility mode
+2026-12-26T18:24:05Z,sliced-transport,0.1.0,Khai Nguyen,MIT,5624345,"Exact 1D and sliced optimal transport (line and circle) for NumPy, PyTorch and JAX"
+2026-12-26T18:26:22Z,gstudio,0.1.1,John Cairns,BSD-3-Clause,43949,"Animate a render project: a Jinja2 shot template rendered once per frame by the project's own command, joined into a movie with ffmpeg"
+2026-12-26T18:28:11Z,whofrom,0.1.0,Duale AI <hello@duale.ai>,Apache-2.0,177320,"Look up an IP address offline: its city and country, and whether it is a VPN, datacenter, Tor exit or privacy relay"
+2026-12-26T18:30:15Z,clipfetch,1.0.0,,,30223,Video (MP4) and audio (MP3) downloader powered by yt-dlp and ffmpeg.
+2026-12-26T18:30:35Z,gforge,1.8.3,Guilherme,MIT,47591,"A practical terminal output, input, and file utility library."
+2026-12-26T18:31:34Z,pytest-scopeaudit,1.0.0,MemoryXzx,MIT,588293,Review Python test changes and find compensating tests with paired mutation replay
+2026-12-26T18:33:15Z,phobos-discord,0.0.1,artyyykiwi,MIT,509399,An async Discord framework whose parts also work alone.
+2026-12-26T18:34:10Z,openhab-performance-monitor,1.0.0,Michael Christian Dörflinger,MIT,68318,"Performance tests and monitoring for openHAB: latency, load, spikes, rules - always with CPU, memory and JVM as context."
+2026-12-26T18:35:34Z,opengrid-sdk,0.1.1,OpenGrid <support@opengrid.us>,MIT,13504,"Zero-dependency Python SDK and MCP client for OpenGrid — non-custodial automated grid trading on Solana & EVM, free Solana paper trading & paper leverage, and PoW Agent API."
+2026-12-26T18:38:16Z,privatevault,0.7.0,,Apache-2.0,2373272,"Decides what an AI agent may do before it does it, and signs a record of every decision"
+2026-12-26T18:38:50Z,mroute,3.1b2,,"Free to use, also commercially; the compiler is closed source. See the LICENSE file.",44418770,"MRoute: a small language for building APIs, made for AIs to write. Compiler and manual, no other install needed."
+2026-12-26T18:41:25Z,opengams-ipopt,0.4.0,,MIT,122496557,Prebuilt native IPOPT shared libraries (with sequential MUMPS and single-threaded BLAS/LAPACK) for OpenGAMS
+2026-12-26T18:41:57Z,wechatpay-next,0.1.0,iDigimon,MIT,1501794,Typed synchronous and asynchronous clients for the WeChat Pay APIs
+2026-12-26T18:43:08Z,opengams,0.4.0,,MIT,1588728,"Open-source General Algebraic Modeling System (GAMS) compatible optimization engine, Python API, and Web Studio"
+2026-12-26T18:46:48Z,docstring-generator-cli,0.1.0,Ryaan Khawaja,MIT,50777,Find Python functions missing docstrings and fill them with a fine-tuned LoRA model.
+2026-12-26T18:52:22Z,declperm,0.2.1,Christian D'Albano,Apache-2.0,40343,Check what agent tool integrations declare about their own permissions
+2026-12-26T18:54:20Z,nnd-cli,0.0.1,Nom Nom Data Inc <info@nomnomdata.com>,BSD-2-Clause,144766,"The Nom Nom Data CLI: log in, scaffold, validate and deploy engines, and manage nominode tasks from one `nnd` command."
+2026-12-26T18:55:25Z,ask-piazza,0.2.0,mkslge,MIT,76866,"Read-only, unofficial MCP server for Piazza course discussions"
+2026-12-26T18:57:49Z,qml-engine-sm86-sm89,0.1.4,"Korea Platform Service Technology Co., Inc.",AGPL-3.0-only,58838125,"LLM inference engine for NVIDIA GPUs with conversation memory: programs of the GPU generations sm86, sm89"
+2026-12-26T18:57:50Z,qml-engine-sm90-sm100,0.1.4,"Korea Platform Service Technology Co., Inc.",AGPL-3.0-only,73293680,"LLM inference engine for NVIDIA GPUs with conversation memory: programs of the GPU generations sm90, sm100"
+2026-12-26T18:58:23Z,qml-engine,0.1.4,"Korea Platform Service Technology Co., Inc.",AGPL-3.0-only,3710665,LLM inference engine for NVIDIA GPUs with conversation memory
+2026-12-26T19:01:11Z,dishka-heavyswag,0.1.0,Maksim TTW,Apache-2.0,16738,Dishka integration for the heavyswag web framework
+2026-12-26T19:03:33Z,dslabs,0.1.0,,,11463,"Data science lab programs, fetched into a notebook cell with one import"
+2026-12-26T19:04:27Z,pdfgigi,0.1.0,"""Konsepto d.o.o."" <pdfgigi@konsepto.si>",MIT,27278,"Official client for the PDFGigi API: make PDFs from templates and JSON, HTML or a web address."
+2026-12-26T19:07:06Z,openrace,0.0.1,Jonas Eschmann <jonas.eschmann@gmail.com>,GPL-3.0-only,12920,A simple open source drone racing stack.
+2026-12-26T19:09:21Z,dronerace,0.0.1,Jonas Eschmann <jonas.eschmann@gmail.com>,GPL-3.0-only,12923,A simple open source drone racing stack.
+2026-12-26T19:10:52Z,uplock,0.1.0,ivanvia7,MIT,37694,"Upgrade uv project dependencies, relock, test, and explain the changelogs in a PR"
+2026-12-26T19:12:00Z,redpencil,0.2.0,,Apache-2.0,1314129,"Checks and solves accounting, tax and finance work with stored rules and exact calculations, as an MCP server"
+2026-12-26T19:13:34Z,sidsingh-cli-project,0.1.0,,,3116,A simple Python CLI tool
+2026-12-26T19:14:32Z,ArsVincere,0.5.1,Alex Avin <mr.alexavin@gmail.com>,MIT,449233,Open source analytical trading platform
+2026-12-26T19:15:38Z,ergaleia-proto,0.1.0,,Apache-2.0,682629,"Generated Python code for the ergaleia schemas: the transcript contract, vendor log formats and the schema catalogue"
+2026-12-26T19:16:00Z,ezfiling,0.0.0,,,1774,"Placeholder for ezfiling, a tool to file downloaded documents. First release coming soon."
+2026-12-26T19:16:23Z,remmap-mcp-oauth-proxy,0.2.0,RemMap <contact@remmap.com>,MIT,137243,"Zero-dependency self-hosted OAuth 2.1 + PKCE + RFC 8707 + per-tool scope reverse proxy for remote MCP servers, with config security checks and live compliance auditor."
+2026-12-26T19:16:49Z,tribulnation-edgex,0.1.0,,MIT,54461,Tribulnation SDK implementation for edgeX perpetuals.
+2026-12-26T19:17:30Z,agent-payment-chain,0.22.1,Roberto Locatelli,Apache-2.0,1091893,"Offline verifier of AI-agent payments: AP2 mandate, x402 payment and on-chain settlement, checked end to end"
+2026-12-26T19:18:13Z,zipsr-silicon,0.1.0,A2O Labs,Apache-2.0,177579,"Near-SRAM Optimizer Hard-IP: 0-DSP SystemVerilog RTL, formal proofs, 392-bit golden reference, 16x16 checkerboard BRAM simulator, and LPDDR5X vs HBM Roofline model."
