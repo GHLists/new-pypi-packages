@@ -1,0 +1,34 @@
+created_at,package,version,author,license,size,summary
+2026-12-26T13:22:21Z,kranial,0.1.0a4,kranial-dev,Apache-2.0,166813,Harness-agnostic lease/checkpoint/resume ledger over SQLite for agent work in progress.
+2026-12-26T13:23:35Z,disaster-footprint,0.1.0,Daoping Wang,MIT,151198,Agent-based disaster footprint assessment on multi-regional production networks
+2026-12-26T13:24:27Z,strategoscore,0.1.0,,MIT OR Apache-2.0,649399,PyO3 bindings for StrategosCore no_std risk & calibration kernel
+2026-12-26T13:25:07Z,loophound,0.1.1,Manas Mehta,Apache-2.0,909620,Finds and proves loopholes in RL environments before they ship
+2026-12-26T13:27:20Z,pdfs-to-epub,2.2.1,Vijay Mahrra <vijay@yoyo.org>,MIT,208017,"Convert PDFs to Markdown + EPUB3 books (OCR via Surya 2.5 (surya_ocr), EPUB via Pandoc)"
+2026-12-26T13:27:58Z,falsify-lab,0.2.0,Zixuan Li <lizixuanweiruan@outlook.com>,MIT,79152,The Incremental Falsification & Experiment Compounding Engine: turn disposable R&D experiments into permanent falsification assets that reject bad future hypotheses at zero experimental cost.
+2026-12-26T13:31:13Z,ai-agent-project-starter,0.1.0,,,26009,"Scaffold a clean, runnable Python AI agent project."
+2026-12-26T13:33:25Z,skscout,0.1.0,Jigyasu,BSD-3-Clause,57133,LLM-driven scouting for scikit-learn and compatible estimators
+2026-12-26T13:35:38Z,tinkerforge-warp-mcp,1.2.0,,AGPL-3.0-only,182194,MCP server for the Tinkerforge WARP wallbox: read status and control charging directly over MQTT or HTTP.
+2026-12-26T13:36:11Z,shipvet-agent-pay,0.1.0,Shipvet Labs <tychebe2@gmail.com>,MIT,284613,"Zero-dep Python 3.10+ x402 v2 & IETF MPP (Tempo 4217/Base) SDK with LangChain, OpenAI Agents, CrewAI, PydanticAI & AgentKit adapters for 33 tools across 4 live services (Live Oracle, Attest Notary, W…"
+2026-12-26T13:37:58Z,fair-validate,0.1.0,Kshitij Raj Sharma,AGPL-3.0-or-later,41293,Builds the features and imagery of a fAIr Validate project from a YAML file.
+2026-12-26T13:38:33Z,zvelte,0.5.0,,MIT,18856903,"Reactive web apps with a Rust compiler, a built-in HTTP server and optional Python functions."
+2026-12-26T13:38:37Z,a-foundations,0.1.0,Tom Laumen,AGPL-3.0-or-later,1641378,Funderingspalen: draagkracht volgens NEN 9997-1 (Koppejan) en horizontaal belaste palen
+2026-12-26T13:41:13Z,proj-flow-cov,0.2.0,Marcin Zdun <marcin.zdun@gmail.com>,MIT,44591,This proj_flow extension gathers and reports code coverage with github.com/mzdun/cov
+2026-12-26T13:42:42Z,klyvex-codeguard,0.1.0,,MPL-2.0,392070,Klyvex Security (CodeGuard) local-first deterministic developer security CLI
+2026-12-26T13:42:43Z,repoctx-search,0.1.0,,MIT,249895,Local code search and MCP server for coding agents such as Claude Code
+2026-12-26T13:44:10Z,noglobe,0.4.0,,Apache-2.0,25964,Client for the management API of noglobe object storage
+2026-12-26T13:46:27Z,drive-gate,0.1.0,YIMENGLAOSHI,MIT,117586,有出处的物理量 + 只能说话的 LLM：任意车档案自动生成、影子模式可复算回执、非执行建议通道
+2026-12-26T13:51:09Z,shortify-sdk,0.1.0,Shortify,Apache-2.0,26400,Shortify v1 Python server SDK
+2026-12-26T13:51:25Z,xzero-darkzero,1.0.0,XvisionOffc,MIT,16490,Decoder library and CLI for DARK_ZERO ZERO v6+ files
+2026-12-26T13:51:57Z,i10-sdk,0.1.0,i10,MIT,228172,Python library for the i10 API.
+2026-12-26T13:53:54Z,mcp-remedy,0.2.0,zhachenzhi-code <zhachenzhi@gmail.com>,MIT,80118,"Diagnose, live-probe, auto-fix, and sync MCP server configurations across AI coding clients (Windows-first, cross-platform)."
+2026-12-26T14:00:21Z,evidence-receipt-verify,0.1.0,,Apache-2.0,26104,"Offline verifier for 01010101.ai signed evidence receipts. Standard library only, no network."
+2026-12-26T14:01:55Z,zplly,0.1.1,Very Concerned Citizens,MIT,174020,REST server for rendering ZPL templates and printing to local USB label printers
+2026-12-26T14:02:39Z,pubbias,1.2.0,PubBias <audit@pubbias.com>,MIT,58427,"Zero-dependency Python SDK, CLI, and MCP stdio bridge for PubBias (pubbias.com) — auditing 5,355 NIH ClinicalTrials.gov trial denominators, >24m unreported participant shares, 5-Tier Primary Result G…"
+2026-12-26T14:02:51Z,dezorkify,0.1.0,,Apache-2.0,3564550,"Decoder, disassembler and virtual machine for Z-machine story files, made for parallel search."
+2026-12-26T14:04:58Z,deped-dataset-reader,1.0.0,Marcelino Veloso III,,59724,"Verified, lightweight access to Dataset SQLite publications"
+2026-12-26T14:06:47Z,sentirix-data,0.1.0,"""Sentirix.ai"" <contact@sentirix.ai>",MIT,39309,"Official Python SDK for Sentirix.ai — Structured Amazon & E-Commerce Data API (500M+ products, 1B+ historical reviews, 10B+ price & BSR points)."
+2026-12-26T14:07:36Z,gaussamer,0.1.1,Sarthak Consul <sarthakconsul@gmail.com>,(MIT OR Apache-2.0) AND Apache-2.0,13456898,Gaussian splat renderer built on wgpu
+2026-12-26T14:09:18Z,persona-entanglement-matrices,1.2.0,Anna Lulushi,MIT AND Apache-2.0,134032,"Which persona traits move together when a language model is steered with persona vectors: extraction, steering, LLM judging and matrix statistics"
+2026-12-26T14:12:47Z,nadir-astro,0.0.1,Enrique Vasallo,MIT,809694,Solar-first astronomy calculations and observing plans for MCP clients and the CLI.
+2026-12-26T14:18:37Z,thence,0.1.0,Nico Lindenlauf,MIT,113976,"Sync APIs, CSV files and web pages into your database, with one JSON file per source."
+2026-12-26T14:19:14Z,cadparts-witness,0.2.0,xqj0423,MIT,106438,Generate mechanical parts and verify Z-axis bores in STEP plates
