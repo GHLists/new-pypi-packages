@@ -1,0 +1,19 @@
+created_at,package,version,author,license,size,summary
+2026-12-26T00:21:11Z,macrotome,0.2.1,Cancer Center AI,Apache-2.0,51699,"Tissue, pen and image-quality segmentation for whole-slide images"
+2026-12-26T00:22:21Z,decodelogic,0.0.0,Adrian Carpenter <adrian@nedrysoft.com>,,2173,Coming soon
+2026-12-26T00:25:01Z,sba-size-standards,0.1.0,referencesource.org,CC0-1.0,53925,"The US Small Business Administration's size standard for all 979 NAICS industries from 13 CFR 121.201: the receipts, employee or asset limit at or below which a business counts as small, with the reg…"
+2026-12-26T00:31:54Z,pytippingtrace,2.1.0,Samuel Asumadu Sarkodie <asumadusarkodiesamuel@yahoo.com>,Apache-2.0,142631,"Causal Compound-Risk, Regime-Tipping, and Telecoupled Spillover Econometrics (Python engine)"
+2026-12-26T00:32:37Z,little-rl-worlds,0.1.0,,,2668645,"Train and record Gymnasium agents in Ski Mountain, SF Circuit and Campus Hide and Seek"
+2026-12-26T00:33:42Z,astraqt-sdk,1.3.0rc1,Astra Qt,Apache-2.0,670973,Astra Bot Engine SDK: write bots for Android games and apps that run inside Astra Qt
+2026-12-26T00:37:44Z,plugsay,0.3.0,Juo Company,Apache-2.0,498261,"Connect an ESP-IDF project to the cloud: login, init, flash, check"
+2026-12-26T00:45:14Z,hartigan-wong,0.1.0a1,Roy R. Lederman,MIT,8939255,"Hartigan-Wong k-means (AS 136), clean-room Cython implementation reproducing R's stats::kmeans bit for bit"
+2026-12-26T00:47:49Z,hartigan,0.1.0a1,Roy R. Lederman,MIT,39367642,"Exact Hartigan-type k-means (sequential, Hartigan-Wong, multithreaded mini-batch, Smartigan) with a scikit-learn compatible API"
+2026-12-26T00:48:23Z,mockcord-pycord,0.1.0,FanaticExplorer,MIT,1343759,"Offline Pycord bot testing with pytest. No network, token, or test server."
+2026-12-26T00:48:55Z,hartigan-gpu,0.1.0a1,Roy R. Lederman,MIT,117467,"CUDA backend for hartigan: mini-batch ('hogwild') Hartigan k-means on GPUs, with decisions identical to the CPU engine"
+2026-12-26T00:50:11Z,hartigan-testkit,0.1.0a1,Roy R. Lederman,MIT AND BSD-3-Clause,13168810,"Implementation-agnostic conformance tests (R oracle fixtures, ported scikit-learn KMeans tests, property tests) and benchmark harness for Hartigan-type k-means implementations"
+2026-12-26T00:53:01Z,megadetector-yolov5,0.1.2,Ultralytics <hello@ultralytics.com>,GPL-3.0-only,1669804,"A frozen, GPL-licensed snapshot of YOLOv5 (forked from ultralytics-yolov5 0.1.1), used by MegaDetector and SpeciesNet."
+2026-12-26T00:53:43Z,graphsat,0.2.0,"Vaibhav Karve, Anil N. Hirani",GPL-3.0-or-later,83949,"A Python package for graph satisfiability: multi-hypergraphs, their CNFs, and local graph rewriting"
+2026-12-26T01:01:48Z,hexaqueue-executors,0.17.0,Richard West,Apache-2.0,37651,"Drop-in distributed executors (concurrent.futures, joblib, DuckDB, Polars, Optuna) backed by Hexaqueue"
+2026-12-26T01:05:53Z,superphreak,1.0.0,Collaborative Dynamics,LicenseRef-MITNC-1.1,3752154,"Own the phone you paid $1,000 for. Local-only X-Ray, reversible debloat, tracker cage, EXIF scrub & 72-tool MCP for Android, stock iOS, and jailbroken iOS."
+2026-12-26T01:10:06Z,orochimaru,0.1.0,Michael Pöhn,GPL-3.0-or-later,37078,daemon for collecting time series
+2026-12-26T01:13:51Z,hargapasar,0.1.0,,MIT,10521,"Baca dan cari harga pasar dari file JSON/CSV milik pengguna, tanpa dependensi"
