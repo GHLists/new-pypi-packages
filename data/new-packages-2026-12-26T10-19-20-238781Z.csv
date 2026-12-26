@@ -1,0 +1,54 @@
+created_at,package,version,author,license,size,summary
+2026-12-26T09:16:24Z,deepgenefinder,0.2.4,"Asaf Zorea, David Burstein",GPL-3.0-or-later AND CC-BY-NC-4.0,25683788,Deep-learning gene prediction for prokaryotic genomes and metagenomes
+2026-12-26T09:21:12Z,divorce-tax-settlement,1.0.0,SettleBasis Maintainers,MIT,7475,"Zero-dependency 50-state after-tax divorce settlement calculator (House vs 401k parity, IRC 121 exclusion cliff, QDRO 72t2c rules)."
+2026-12-26T09:21:22Z,kaycue,0.1.0,,Apache-2.0,469510,Lets an application's users query its database in Kusto Query Language (KQL)
+2026-12-26T09:21:56Z,simpyjobshop,0.1.0,Joost Berkhout <joost.berkhout@vu.nl>,MIT License,107915,Solving stochastic scheduling problems with constraint programming.
+2026-12-26T09:22:13Z,academiccheck-cli,0.1.0,,,248765,AcademicCheck thesis format checker CLI for the Doubao Work local CLI connector.
+2026-12-26T09:26:44Z,purrfec-serval,3.0.0,Christopher A. Taylor,BSD-3-Clause,439222,Unified causal sliding-window streaming forward error correction with built-in 3-tier Priority UEP and 67-byte Tiny framing (SERVAL_1.0)
+2026-12-26T09:27:01Z,queuehawk,0.1.1,Chetan Kakkireni,MIT,15899,"Connect your own software to a QueueHawk queue: add customers, call the next person, book appointments, read reports."
+2026-12-26T09:27:05Z,mini-marmaray,0.1.1,mini-marmaray contributors,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",4033309,A modern Python-based data ingestion and dispersal framework inspired by Uber Marmaray.
+2026-12-26T09:27:50Z,freecrawlermcp,0.1.2,Ragul,MIT,11453,"The $0, local Ollama-powered alternative to Firecrawl & Jina Reader for AI agents."
+2026-12-26T09:27:59Z,anarchy-dorks,1.0.1,Anarchy Dorks Contributors,MIT,130827,Unified Python SDK for the Anarchy API with legacy ZAnarchy compatibility
+2026-12-26T09:28:41Z,deepgenefinder-cpp-cu12,0.2.4,"Asaf Zorea, David Burstein",GPL-3.0-or-later,12043032,C++/TensorRT engine of DeepGeneFinder (CUDA 12); install it as deepgenefinder[cuda12]
+2026-12-26T09:30:13Z,codegraph-tree-sitter-zig,1.2.0,twn39 <twn39@163.com>,MIT,327947,"Zig grammar for tree-sitter (ABI 15, Zig 0.15-0.17 support) maintained for codegraph-gen"
+2026-12-26T09:30:21Z,bangladesh-geo,0.4.0,Arcyn Tech <contact@arcyntech.com>,MIT,13958,"The 8 divisions and 64 districts of Bangladesh for Python, with English and Bangla names, old spellings, fuzzy lookup and search. Zero dependencies."
+2026-12-26T09:30:22Z,bd-phone,0.4.0,Arcyn Tech <contact@arcyntech.com>,MIT,9338,"Bangladeshi mobile numbers for Python: normalize, validate, detect the operator, E.164, formatting and masking. Zero dependencies."
+2026-12-26T09:30:23Z,bd-taka,0.4.0,Arcyn Tech <contact@arcyntech.com>,MIT,14057,"Bangladeshi Taka (BDT) for Python: lakh/crore formatting, Bangla digits, parsing and amounts in words in English and Bangla. Zero dependencies."
+2026-12-26T09:31:21Z,deepgenefinder-cpp-cu13,0.2.4,"Asaf Zorea, David Burstein",GPL-3.0-or-later,9659173,C++/TensorRT engine of DeepGeneFinder (CUDA 13); install it as deepgenefinder[cuda13]
+2026-12-26T09:31:57Z,bangladesh-mcp,0.4.0,Arcyn Tech <contact@arcyntech.com>,MIT,13038,"MCP server for Bangladesh: Taka formatting and amounts in words, mobile number checks, and division and district lookup, for Claude and any MCP client."
+2026-12-26T09:35:52Z,captlyr,0.1.1,watashi-00,MIT,8341,"Python SDK for the Captlyr screenshot, HTML-to-image and PDF API"
+2026-12-26T09:37:22Z,odfkit,0.1.0,odfkit contributors,MIT,59826,Pure-Python extraction of structured text from ODF files (.odt/.ods/.odp)
+2026-12-26T09:37:46Z,subnetlint,0.5.0,LNV Research,MIT,629805,"Forecast, lint and test Bittensor subnets: what a change would do before you make it (read-only)"
+2026-12-26T09:38:28Z,quadterm,0.1.0,sumoward,MIT,60382,"Four live terminals in a framed 2x2 grid, written in Python with Textual"
+2026-12-26T09:38:56Z,kirimoji,0.1.1,John Morris,MIT AND BSD-3-Clause,28852461,"Kirimoji 切り文字 — Japanese words: splits Japanese text into words with readings, furigana and dictionary forms. Small download, no dependencies."
+2026-12-26T09:40:14Z,hmacprobe,1.0.0,Chandra Mouli K A,MIT,66065,"Black-box webhook signature, tampering, and replay-protection conformance tester."
+2026-12-26T09:40:35Z,authwright,0.1.0a1,,MIT,152034,"Standalone auth package for FastAPI, modeled on better-auth (unofficial)."
+2026-12-26T09:40:42Z,quadterm-herdr,0.1.0,sumoward,Apache-2.0,10192813,Pip-installable Python wrapper for Herdr: four-pane terminal workspace preconfigured for GitHub Copilot CLI
+2026-12-26T09:41:43Z,devin-plugin-lint,0.1.1,sumoward,MIT,24387,Lint plugin files and optionally fix SKILL.md files for Devin CLI compatibility
+2026-12-26T09:42:46Z,qassert,0.1.0,,Apache-2.0,236773,"Deterministic checks for quantum circuits, built for AI coding agents and CI"
+2026-12-26T09:42:55Z,simpleidevice,1.4.0,simpleidevice contributors,LGPL-2.1-or-later,36924435,pymobiledevice3-shaped Python API over the simpleidevice libimobiledevice fork
+2026-12-26T09:43:26Z,insbench,1.0.0,The insbench contributors,MIT,14198286,"Synthetic insurance datasets with known ground truth and tunable difficulty, plus oracle-relative model evaluation."
+2026-12-26T09:43:26Z,sr-vulkan-plugin-heif,1.0.0,mengnitj,LGPL-3.0-or-later,8216434,Optional HEIF/HEIC runtime decoder plugin (libheif + libde265) for sr-vulkan.
+2026-12-26T09:43:52Z,mloda-community-eforms,0.17.0,Martin Kaiser,Apache-2.0,29034,"EU public tenders from TED eForms notices: lots with corrections applied and every value cited, for mloda"
+2026-12-26T09:44:25Z,proxy-finder,1.3.0,Abbaloch,MIT,65358,"Find, check and rotate working free proxies by country. Python CLI and library."
+2026-12-26T09:44:57Z,law-scrapper-mcp,4.7.2,,,394516,"MCP server for searching, reading and tracking Polish legal acts published by the Sejm (ELI API)."
+2026-12-26T09:46:48Z,pathreed-cli,0.0.1,Turocrates.ai,Apache-2.0,12000,The PathReed command line tool for whole-slide pathology images. First release coming soon.
+2026-12-26T09:47:24Z,ferric-nmr,0.24.0,Debashish Sahu <debashish.sahu@gmail.com>,MIT,81855813,Pure-Rust Python bindings for FERRIC biomolecular and analytical NMR workflows
+2026-12-26T09:54:55Z,gnbg-benchmark,0.1.0rc5,,GPL-3.0-only,3990653,Unified GNBG numerical optimization benchmark API
+2026-12-26T09:58:50Z,osa-nemotron-diarization,0.1.0,,Apache-2.0,47366,NVIDIA Nemotron 3 Diarization (NeMo-Speech.cpp) local speaker diarization engine extension for OpenSpeechAPI
+2026-12-26T09:59:26Z,render-broker,1.0.0,m-abdullah-codes,MIT,292332,"MCP server that lets any AI agent render Blender scenes on the cheapest rented GPUs, and shuts them down the moment they are done."
+2026-12-26T09:59:29Z,osa-clearer-voice-enhancement,0.1.0,,Apache-2.0,27515,ClearerVoice-Studio (MossFormer2 / FRCRN / MossFormerGAN) local speech enhancement engine extension for OpenSpeechAPI
+2026-12-26T09:59:50Z,llama-index-tools-forager,0.1.0,"Forager.ai, LLC",MIT,8464,"Forager API tools for LlamaIndex: search people, companies and job posts, look up profiles, phones and verified work emails."
+2026-12-26T10:00:06Z,osa-coqui,0.1.0,,Apache-2.0,37626,Coqui TTS (XTTS-v2 cloning + the Coqui model registry) engine extension for OpenSpeechAPI
+2026-12-26T10:00:22Z,openai-agents-forager,0.1.0,"Forager.ai, LLC",MIT,7687,"Forager API tools for the OpenAI Agents SDK: search people, companies and job posts, look up profiles, phones and verified work emails."
+2026-12-26T10:00:41Z,osa-whisperlivekit-stt,0.1.0,,Apache-2.0,39536,"WhisperLiveKit (local streaming Whisper, an OSA-managed service) engine extension for OpenSpeechAPI"
+2026-12-26T10:00:54Z,pydantic-ai-forager,0.1.0,"Forager.ai, LLC",MIT,7480,"Forager API tools for Pydantic AI: search people, companies and job posts, look up profiles, phones and verified work emails."
+2026-12-26T10:02:12Z,basemark,0.1.0,David Obi,Apache-2.0,94314,"Configuration drift detection tool with multi-supported config canonicalization (IAM JSON, Dockerfiles, Kubernetes, nginx)."
+2026-12-26T10:03:06Z,dep-time-machine,0.2.1,Simon (joe10897),MIT,36265,Run the same Python snippet under different dependency versions / eras and diff the behaviour side by side.
+2026-12-26T10:08:37Z,crossagent-guard,0.1.0,Grey1ng,"MIT License Copyright (c) 2026 Grey1ng Permission is hereby granted, free of charge, to any person…",115132,Static security scanner for multi-AI-Agent collaborative workspaces
+2026-12-26T10:11:47Z,vivar,0.0.1,,MIT,5096,"Vivar: the future name of sandbox-ai - runs AI coding agents in sandboxes with a network allow-list, approvals and a connection proxy."
+2026-12-26T10:14:00Z,noa-conform,0.1.0,Xinghua Zhao,Apache-2.0,20247,"Read AI-agent action receipts as defined by draft-noa-scitt-ai-agent-receipt-01, with four verdicts and an exit code that keeps unchecked apart from bad."
+2026-12-26T10:14:03Z,uibc-conformance,0.1.0,Xinghua Zhao,Apache-2.0,22804,Run a receipt vector spec through the reader and emit a conformance report two implementations can compare row by row.
+2026-12-26T10:14:29Z,cognilens,0.1.0,,Apache-2.0,232469,"CogniLens is an open-source, model-agnostic Python framework for studying the internal representations, information flow, and computational mechanisms of AI models through six complementary interpret…"
+2026-12-26T10:16:35Z,metropolis-sdk,1.0.0rc1,"""Architectural Artificial Intelligence Research Laboratory (AAIRL)"" <sdk@aairl.com>",MIT,917540,"Python SDK for the Metropolis Urban Digital Twin platform. Build AI models that simulate urban interventions and forecast their impact on a city's digital twin, where municipalities, planners, and co…"
+2026-12-26T10:18:08Z,pytopyx,2.2.2,TimmeitX48,MIT,393662,"Python to Cython converter with automatic type inference. Builds .pyx, .pyd, standalone .exe files and installers on Windows."
