@@ -1,27 +1,20 @@
 {
   "list": {
-    "count": 50,
-    "from": "2026-12-26T03:18:48.734532Z",
-    "path": "data/new-packages-2026-12-26T04-23-09-322115Z.csv",
-    "to": "2026-12-26T04:23:09.322115Z"
+    "count": 51,
+    "from": "2026-12-26T04:23:09.322115Z",
+    "path": "data/new-packages-2026-12-26T05-22-03-205223Z.csv",
+    "to": "2026-12-26T05:22:03.205223Z"
   },
   "pending": [
     {
-      "attempts": 1,
-      "created_at": "2026-12-26T04:23:08Z",
-      "package": "sentinel-llm-gateway",
-      "since": "2026-12-26T03:18:48.734532Z",
-      "version": null
-    },
-    {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-26T02:41:10Z",
       "package": "tuxedostools-leonkatze1",
       "since": "2026-12-26T02:18:57.330636Z",
       "version": "0.0.1"
     }
   ],
-  "serial": 45740722,
+  "serial": 45742962,
   "source_truncated": false,
-  "window": "2026-12-26T04:23:09.322115Z"
+  "window": "2026-12-26T05:22:03.205223Z"
 }

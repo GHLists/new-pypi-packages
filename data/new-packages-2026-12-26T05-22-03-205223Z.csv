@@ -1,0 +1,52 @@
+created_at,package,version,author,license,size,summary
+2026-12-26T04:23:08Z,sentinel-llm-gateway,2.1.0,Muhammad Naza Firmansyah,MIT,227696,"OpenAI-compatible AI Guardrails, Indonesian/Global PII Redaction, UU PDP Compliance, Semantic Cache, Multi-Tenant Budget, and Observability Proxy."
+2026-12-26T04:24:02Z,isaacsim-rendering,0.0.0a0,NVIDIA Kitmaker Team,Apache-2.0,1082,Zero version placeholder for isaacsim_rendering
+2026-12-26T04:26:05Z,automarketapi,1.0.0,AutoMarketAPI <support@automarketapi.com>,MIT,28226,"Official Python SDK for AutoMarketAPI — Query 8M+ live verified vehicles across 21 countries & 28 portals with multi-currency pricing, EV specs, and cross-portal deduplication."
+2026-12-26T04:26:16Z,automarketapi-mcp,2.0.0,AutoMarketAPI <support@automarketapi.com>,MIT,25627,"Official AutoMarketAPI MCP Server — Search 8M+ live verified used & new cars across 21 countries from Claude, Cursor, ChatGPT, Windsurf & n8n."
+2026-12-26T04:26:38Z,pombo,0.1.0,,Apache-2.0,342497,Send and receive WhatsApp messages through a Pombo server.
+2026-12-26T04:26:49Z,AstraF0,0.1.0,KdaiP,MIT,8120751,"Fast, lightweight vocal pitch (F0) estimation with PyTorch"
+2026-12-26T04:29:25Z,mcpproof,0.2.1,,MIT,92281,MCP security scanner that only reports what it can prove
+2026-12-26T04:29:34Z,shuqi,0.1.0,tanbopiao,MIT,18375,书契：Office 文档（OOXML）纯标准库最小读写 MCP 工具箱（office-editor-mcp 轻量化复刻）
+2026-12-26T04:34:46Z,ngesend,0.1.1,ngesend <support@ngesend.dev>,MIT,36960,Official Python SDK (sync & async) for the ngesend transactional email API.
+2026-12-26T04:35:02Z,pier-sdk,0.0.1,,Apache-2.0,1776,Python SDK for Pier. This release is a placeholder: the SDK is in development and not yet published.
+2026-12-26T04:35:26Z,cnpjmatch,0.1.0,Yury Cavalcante,Apache-2.0,33200,Evidence-based Brazilian establishment matching with human review
+2026-12-26T04:37:12Z,pianoize,0.27.2,zeikar,MIT,304743,"Turn a song recording into a piano arrangement, rendered as falling notes."
+2026-12-26T04:42:42Z,aimtool-make-3d,0.1.0,GGN_2015,MIT,564579,Inspect CBCT marker arrays and export aligned AimTool and STL files.
+2026-12-26T04:46:25Z,uuaid,0.0.1,UUAID,Apache-2.0,17608,Parse and validate UUAID identifiers. UUAID is the trust layer for AI agents.
+2026-12-26T04:47:27Z,balt-etl,0.2.0,,Apache-2.0,240532,"Bounded Arrow Loading Transport — a thin Apache 2.0 connector contract for loading external sources into Iceberg and Delta from Airflow, with no Fivetran or Airbyte server required"
+2026-12-26T04:47:46Z,swarmauri_schemaconverter_openai,0.1.0,Jacob Stewart,Apache-2.0,19498,Convert Swarmauri tool definitions with OpenAISchemaConverter.
+2026-12-26T04:48:03Z,swarmauri_schemaconverter_anthropic,0.1.0,Jacob Stewart,Apache-2.0,19491,Convert Swarmauri tool definitions with AnthropicSchemaConverter.
+2026-12-26T04:48:47Z,reparquet,0.1.0,Leonardo Pizzoquero,MIT,14703030,Makes Parquet files smaller without losing a row: finds the row order and the column encodings that compress best.
+2026-12-26T04:50:48Z,swarmauri_schemaconverter_gemini,0.1.0,Jacob Stewart,Apache-2.0,19951,Convert Swarmauri tool definitions with GeminiSchemaConverter.
+2026-12-26T04:50:49Z,swarmauri_schemaconverter_cohere,0.1.0,Jacob Stewart,Apache-2.0,19537,Convert Swarmauri tool definitions with CohereSchemaConverter.
+2026-12-26T04:51:43Z,viva-compiler,0.2.0,Eran Agmon <agmon.eran@gmail.com>,Apache-2.0,64978,A semantic→executable compiler for process-bigraph: install conforming handlers for draft-process signatures while preserving the interface.
+2026-12-26T04:53:44Z,swarmauri_schemaconverter_mistral,0.1.0,Jacob Stewart,Apache-2.0,19343,Convert Swarmauri tool definitions with MistralSchemaConverter.
+2026-12-26T04:53:59Z,swarmauri_schemaconverter_shuttleai,0.1.0,Jacob Stewart,Apache-2.0,19469,Convert Swarmauri tool definitions with ShuttleAISchemaConverter.
+2026-12-26T04:56:27Z,swarmauri_stt_openai,0.1.0,Jacob Stewart,Apache-2.0,21953,Transcribe audio with OpenaiSTT.
+2026-12-26T04:56:39Z,swarmauri_stt_groq,0.1.0,Jacob Stewart,Apache-2.0,21910,Transcribe audio with GroqSTT.
+2026-12-26T04:56:59Z,crypshift,0.2.0,QuantumNode-Labs,MIT OR Apache-2.0,8800651,Shift-Left Post-Quantum Crypto-Agility SDK with strict zeroization and hybrid-by-default PQC
+2026-12-26T04:57:42Z,swarmauri_stt_whisperlarge,0.1.0,Jacob Stewart,Apache-2.0,22902,Transcribe audio with WhisperLargeSTT.
+2026-12-26T04:58:04Z,cnaescout,0.1.0,Yury Cavalcante,Apache-2.0,792352,"Offline CNAE subclass suggestions for Brazilian business activity descriptions, with evidence"
+2026-12-26T04:58:49Z,wgridrs,0.1.0rc1,Alec Thomson,GPL-3.0-or-later,77019735,Gridding and degridding of radio interferometric visibilities
+2026-12-26T04:59:24Z,swarmauri_tts_playht_retired,0.1.0,Jacob Stewart,Apache-2.0,32778,Identify retired speech integrations for migration with PlayhtTTS.
+2026-12-26T04:59:35Z,swarmauri_agent_tool,0.1.0,Jacob Stewart,Apache-2.0,19916,Run conversational workflows with ToolAgent.
+2026-12-26T04:59:47Z,first-light-eda,0.3.0,Coisini-duck,MIT,151589,first-light: 从嘉立创 EDA .eprj3 工程到能上板的 STM32 固件（引脚→固件→上板验收）
+2026-12-26T05:00:26Z,swarmauri_agent_qa,0.1.0,Jacob Stewart,Apache-2.0,18964,Run conversational workflows with QAAgent.
+2026-12-26T05:01:50Z,swarmauri_agent_rag,0.1.0,Jacob Stewart,Apache-2.0,20473,Run conversational workflows with RagAgent.
+2026-12-26T05:02:03Z,swarmauri_agent_simpleconversation,0.1.0,Jacob Stewart,Apache-2.0,19498,Run conversational workflows with SimpleConversationAgent.
+2026-12-26T05:04:21Z,petal-workspace,2.0.1,,MIT,5609848,"Track coding agents across projects, find sessions waiting for input and review task evidence locally."
+2026-12-26T05:04:36Z,swarmauri_tool_fleschkincaid,0.1.0,Jacob Stewart,Apache-2.0,21454,Calculate text readability with FleschKincaidTool.
+2026-12-26T05:04:43Z,swarmauri_tool_automatedreadabilityindex,0.1.0,Jacob Stewart,Apache-2.0,21144,Calculate text readability with AutomatedReadabilityIndexTool.
+2026-12-26T05:04:51Z,swarmauri_tool_colemanliauindex,0.1.0,Jacob Stewart,Apache-2.0,20882,Calculate text readability with ColemanLiauIndexTool.
+2026-12-26T05:08:04Z,swarmauri_tool_gunningfog,0.1.0,Jacob Stewart,Apache-2.0,20839,Calculate text readability with GunningFogTool.
+2026-12-26T05:08:22Z,swarmauri_tool_fleschreadingease,0.1.0,Jacob Stewart,Apache-2.0,20580,Calculate text readability with FleschReadingEaseTool.
+2026-12-26T05:08:27Z,swarmauri_toolllm_default,0.1.0,Jacob Stewart,Apache-2.0,28007,Run tool calls with the configurable ToolLLM client.
+2026-12-26T05:10:09Z,ferric-terf-tables,1.0.0,Matthew Goldey,MIT OR Apache-2.0,41391859,Interpolation tables for ferric's terf and terfc attenuated Coulomb integrals
+2026-12-26T05:11:04Z,pytest-aeo-inspector,1.0.0,Orion CMD LLC,MIT,15018,"Offline pytest checks for business names, locations and citation URLs in saved AI answers"
+2026-12-26T05:11:49Z,swarmauri_llm_default,0.1.0,Jacob Stewart,Apache-2.0,28058,Send chat requests with the configurable LLM client.
+2026-12-26T05:12:02Z,swarmauri_toolkit_accessibility,0.1.0,Jacob Stewart,Apache-2.0,19309,Combine five readability metrics in AccessibilityToolkit.
+2026-12-26T05:16:25Z,radarbench,0.4.0,Fahim Ahmed,MIT,2501229,"Open-source radar toolkit: a Python toolkit for pulsed, FMCW, MIMO and CW radars: simulation, processing, CFAR, beamforming, 3-D point clouds, micro-Doppler, SAR, tracking, device readers and the Stu…"
+2026-12-26T05:17:03Z,strtm,0.1.1,Tanishq Kumar,MIT,1441343,"Low-memory, high-performance layered (Sugiyama) graph layout engine written in Blood with zero-copy Python C-ABI bindings, WebAssembly JS/TS SDK, and native CLI"
+2026-12-26T05:17:13Z,tablepact,0.1.0,Yury Cavalcante,Apache-2.0,34343,Versioned data contracts that block inconsistent CSV and Parquet files
+2026-12-26T05:19:15Z,q2xxe-dtd-18119,1.0.0,Q2 Research,MIT,435,q2 xxe external dtd host
+2026-12-26T05:20:19Z,fl-studio-mcp-tool,0.1.5,Noirmiles,MIT,779630,"FL Studio MCP server: lets Claude, ChatGPT and other AI apps mix, write notes and arrange in FL Studio on Windows"
