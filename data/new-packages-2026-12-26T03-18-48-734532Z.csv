@@ -1,0 +1,46 @@
+created_at,package,version,author,license,size,summary
+2026-12-26T02:19:48Z,tokenlatch,0.1.0,Chris <chrisghanna-debug@users.noreply.github.com>,MIT,49193,In-process execution latch and runtime circuit breaker for LLM agent spend velocity and recursion loops.
+2026-12-26T02:23:03Z,pboot-client,0.4.0,pboot-org,Copyright 2010 Pallets Copyright 2018 Sebastián Ramírez Copyright 2026 pboot-org Redistribution and…,33399,"Call other Pboot services by name: load balancing, retries, circuit breaking, tracing."
+2026-12-26T02:23:12Z,pboot-bus,0.1.0,pboot-org,Copyright 2010 Pallets Copyright 2018 Sebastián Ramírez Copyright 2026 pboot-org Redistribution and…,23167,"Message bus for Pboot services: in-process and Redis Streams, at-least-once with retry and dead letters."
+2026-12-26T02:23:21Z,pboot-outbox,0.1.0,pboot-org,Copyright 2010 Pallets Copyright 2018 Sebastián Ramírez Copyright 2026 pboot-org Redistribution and…,17853,"Transactional outbox for Pboot services: enqueue in the same DB transaction, relay in the background."
+2026-12-26T02:24:53Z,pboot-oss,1.0.0,pboot-org,BSD-3-Clause,28435,"The object storage unified abstraction of the pboot stack: key rules, error mapping, multipart model. Zero-dependency."
+2026-12-26T02:34:26Z,agentmailer-toolkit,0.1.0,Aadi Labs <support@agentmailer.ai>,MIT,76240,"Official Python Agent Framework Toolkit for AgentMailer (Email, Drafts, Smart Labels, Deliverability, Contacts, Peer Routing, and A2A 1.0)."
+2026-12-26T02:37:10Z,agentmailer,0.1.0,Aadi Labs,MIT,492525,Official Python SDK for the AgentMailer API.
+2026-12-26T02:40:15Z,oplet-scriptguard,0.1.0,Oplet <support@oplet.nz>,MIT,46451,Real-browser PCI DSS v4.0.1 (6.4.3 & 11.6.1) payment-page script inventory and drift-detection CLI.
+2026-12-26T02:42:10Z,opticalagent-core,0.9.0,MR-AMJAD,MIT,47610,"Shared foundation for optical engineering packages: units, provenance, reproducible runs, reports, Zernike polynomials and Gaussian beams"
+2026-12-26T02:42:24Z,tuxedostools,0.0.2,Leonkatze1,MIT,13287,A Project with all of my favourite utilities.
+2026-12-26T02:44:23Z,markitdown-suprsonic,0.1.0,Suprsonic <support@suprsonic.ai>,MIT,38184,"MarkItDown plugin for servers: YouTube transcripts when YouTube blocks your IP, and web pages that answer 403 or a bot check. MarkItDown's own free way first, Suprsonic only when it is refused."
+2026-12-26T02:44:27Z,wavefrontlab,0.9.0,MR-AMJAD,MIT,1690766,"Zernike wavefronts, synthetic aberrations, sensorless adaptive optics and spatial light modulator calibration"
+2026-12-26T02:44:56Z,hotfix-lite,0.16.3,"""James A. Rolfsen"" <james@think.dev>","MIT License Copyright (c) 2026 James A. Rolfsen Permission is hereby granted, free of charge, to an…",12488,Lean single-generation Hotfix harness for serverless and other small installs.
+2026-12-26T02:45:30Z,swipejobs,0.1.1,SwipeJobs <hello@swipejobs.ru>,MIT,15940,"Python SDK, CLI, and MCP stdio bridge for SwipeJobs (swipejobs.ru) Public Job Vacancies, Salary Benchmarks, and Anti-Scam API"
+2026-12-26T02:46:12Z,arabyhost,1.0.0,ArabyHost <support@arabyhost.com>,MIT,20241,"Official Python client of the ArabyHost domain reseller API: check, register, transfer and renew domain names, and manage their DNS, nameservers, owner and privacy."
+2026-12-26T02:50:24Z,storyseed,0.1.4,Priceless Youth,MIT,15712307,"StorySeed MCP-native AI drawing engine — lets your AI assistant create, edit, and export images"
+2026-12-26T02:50:54Z,the-music-tree-geohistory,0.11.0,,Apache-2.0,52956,"Geographic evidence, historical scope and reference land processing"
+2026-12-26T02:53:54Z,optomechanicaldesigner,0.9.0,MR-AMJAD,MIT,1142776,"Parametric lens cells and tubes, clearances, STEP export and Monte Carlo tolerance analysis"
+2026-12-26T02:54:39Z,onomark,1.0.0,ONOMARK,MIT,13197,"Thin Python client for the ONOMARK API: trademark answers for nine registers (US & EU live; Canada, Singapore, Brazil, Chile, Colombia, Peru and Ecuador from ONOMARK's own register databases), plus E…"
+2026-12-26T02:55:09Z,pipeline-ue-import-validator,0.3.0,Naoki Kaneko,MIT,200409,"Checks Unreal Engine assets against shared project limits: naming, scale, triangles, LODs, collision, texture size and material slots. The Unreal Engine part is not verified in a real engine yet."
+2026-12-26T02:56:36Z,threephotonsim,0.9.1,MR-AMJAD,MIT,2803468,"Vectorial focusing and one-, two- and three-photon excitation point-spread functions"
+2026-12-26T02:56:50Z,omit-guard,0.1.0,,MIT,137127,Redacts sensitive content before an AI agent's model reads it.
+2026-12-26T02:57:50Z,pyink-react,0.0.1,pyink-react contributors,MIT,234299,"React for interactive command-line apps, in Python. A port of Ink."
+2026-12-26T02:58:27Z,opticalagent,0.9.1,MR-AMJAD,MIT,4787431,"Local optical engineering application: requirements, component selection, diagnosis, verified redesign and reports"
+2026-12-26T02:58:29Z,xuanji-mcp,0.1.0,XuanJi Team,Proprietary,9877,XuanJi agent security gateway - thin MCP client (core detection stays on your own server)
+2026-12-26T02:58:39Z,pyrmathnufft,0.1.0,,MIT OR Apache-2.0,1707532,"Non-uniform fast Fourier transform with uncertainties, over the ricemath-nufft C library."
+2026-12-26T02:58:59Z,fontpkg-arapey,1.2,,OFL-1.1,38280,"Arapey font family, packaged for Python by fontpkg"
+2026-12-26T02:59:01Z,fontpkg-blinker,1.15,,OFL-1.1,302769,"Blinker font family, packaged for Python by fontpkg"
+2026-12-26T02:59:03Z,fontpkg-varela,1.0,,OFL-1.1,85928,"Varela font family, packaged for Python by fontpkg"
+2026-12-26T02:59:04Z,fontpkg-monda,2.200,,OFL-1.1,92305,"Monda font family, packaged for Python by fontpkg"
+2026-12-26T03:02:05Z,yint32,0.1.0,Phillip Charles O'Brien,MIT,54927,"Two signed 32-bit planes for 64-bit exact fixed-point arithmetic, native AVX2/__int128 dot products, certified decisions, seekable archives and 64-bit BGF bitboard certificates."
+2026-12-26T03:04:21Z,rove-sdk,1.0.0,alexkkork,LicenseRef-Rove-License,285431,"Python SDK for the Rove API: clients, Luau, logs, events, webhooks and scripted player input"
+2026-12-26T03:04:22Z,leadmark,0.1.0,erdcpatel,MIT,288560,"Local-first Markdown + YAML + Git work hub for managers, leads, and AI agents"
+2026-12-26T03:04:40Z,patchpal-claude-bridge,0.1.0,Arun S. Maiya,Apache-2.0,86411,"PatchPal extension that uses Claude Code (via the Claude Agent SDK) as a model provider, so PatchPal can run on a Claude subscription."
+2026-12-26T03:08:37Z,detectaudit,0.1.0,Prabhu Rangaraju <prabhu.evals@gmail.com>,MIT,53214,"Paired Stability Audit of Detector and Judge Scores: control (resampling) flip, benign edit flip, excess flip, drift, within class ICC(A,1)."
+2026-12-26T03:08:38Z,parseaudit,0.1.0,Prabhu Rangaraju <prabhu.evals@gmail.com>,MIT,55139,Rescore saved generations under stated extraction rules
+2026-12-26T03:08:50Z,dj-md,0.1.0,Adam Hill,MIT,92186,Serve and include Markdown files in Django
+2026-12-26T03:09:47Z,wireloom,0.3.1,Peng Wucheng,MIT,136371,把接线表变成能下料的生产文件包：护套线建模、17 条规则校验、8 份互相对账的产物（线表/下料/BOM/标签/DXF/SVG/可搜索报告）
+2026-12-26T03:10:45Z,ecg-analyzer,0.1.0,ajmeier2,MIT,46636,Single-lead ECG beat detection and raw RR interval analysis
+2026-12-26T03:11:48Z,openspec-editor,0.1.0,,,6160415,"本地 Web 應用:管理本機 OpenSpec 專案中變更的生命週期(檔案為權威資料源,歸檔委訖 openspec CLI)"
+2026-12-26T03:12:04Z,tlt-protocol,0.2.0a1,Michael McCoyd,MIT,68784,"Schemas, invariants, and version metadata for the typing-latency tester firmware-to-host JSON protocol."
+2026-12-26T03:12:30Z,typing-latency,0.1.0a10,Michael McCoyd,MIT,98363,Graph and log typing latency and underlying screen brightness parsed from USB serial JSON from a microcontroller testing keyboard.
+2026-12-26T03:12:45Z,crprohub,0.1.0,CRPRO,MIT,31519,"SDK oficial do CRPRO Hub para Python: API oficial do WhatsApp e do Instagram, envio de mensagens e verificação de webhooks."
+2026-12-26T03:13:17Z,upwell-kernels,1.0.0,,,287606,Optional compiled rolling kernels for Upwell.
+2026-12-26T03:14:43Z,moceg-analytics,0.3.0,Tiganama,MIT,178405,"Local, deterministic data profiling, formula discovery, audit and anomaly detection. No AI, no internet."
