@@ -8,39 +8,44 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 23:18 UTC
+## Latest list — 2026-12-26 00:18 UTC
 
-New packages created between 2026-12-25 22:18 UTC and 2026-12-25 23:18 UTC.
+New packages created between 2026-12-25 23:18 UTC and 2026-12-26 00:18 UTC.
 
-[Full CSV](data/new-packages-2026-12-25T23-18-49-869393Z.csv)
+[Full CSV](data/new-packages-2026-12-26T00-18-48-275327Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-12-25 22:20:25 | [pqc-vault](https://pypi.org/project/pqc-vault/) | 0.2.0 | carlosmontanor | 5.3 MB | Hybrid post-quantum encryption (X25519 + ML-KEM-768) and signatures (Ed25519 +… |
-| 2026-12-25 22:20:53 | [slop-sleuth](https://pypi.org/project/slop-sleuth/) | 0.2.0 | Michelle Gill, Eric Tramel | 762.1 kB | Rule-based prose linter for formulaic AI writing patterns. |
-| 2026-12-25 22:21:25 | [subnetz](https://pypi.org/project/subnetz/) | 0.0.1 | Bayram Kotan | 1.4 MB | Learn IPv4 addressing and subnetting by moving the bits yourself: desktop app a… |
-| 2026-12-25 22:25:01 | [spinalml](https://pypi.org/project/spinalml/) | 0.1.4a1 | JusteLeo | 4.2 kB | Lightweight Python runtime for running SpinalML FPGA accelerators. |
-| 2026-12-25 22:26:36 | [django-vanilla-cookieconsent](https://pypi.org/project/django-vanilla-cookieconsent/) | 1.0.0 | Maarten Ureel | 97.6 kB | Cookie consent banner for Django with Google Consent Mode v2, built on vanilla-… |
-| 2026-12-25 22:27:59 | [needsfile](https://pypi.org/project/needsfile/) | 0.1.0 | Needsfile contributors | 31.4 kB | Declare what your app needs. Let anyone run it anywhere. Validates needsfile.ya… |
-| 2026-12-25 22:30:55 | [ellmender-numexpr](https://pypi.org/project/ellmender-numexpr/) | 2.14.3 | ellmender | 22.4 MB | Unofficial ellmender fork of NumExpr, the fast numerical expression evaluator f… |
-| 2026-12-25 22:35:44 | [ryjin](https://pypi.org/project/ryjin/) | 0.1.0 | Koudai Aono <koxudaxi@gmail.c… | 16.9 MB | Formally verified drop-in pytest and unittest execution engine written in Rust |
-| 2026-12-25 22:36:42 | [salute-client](https://pypi.org/project/salute-client/) | 0.4.7 | dzerik | 351.0 kB | Async Python client for Sber Smart Home, SBoom speakers and SberCast audio |
-| 2026-12-25 22:36:46 | [v2ray-engine](https://pypi.org/project/v2ray-engine/) | 0.1.0 | Bllare | 44.9 kB | Parse proxy links and manage local Xray-core sessions from Python or the comman… |
-| 2026-12-25 22:36:49 | [quod](https://pypi.org/project/quod/) | 0.0.1 | Musa Hyder <musahyder7@gmail.… | 13.6 kB | Quod: maths answers, proved or refused. Placeholder; not yet released. |
-| 2026-12-25 22:40:15 | [harbor-ring0](https://pypi.org/project/harbor-ring0/) | 0.1.0 | ring0.run | 27.0 kB | Official Harbor and Terminal-Bench microVM sandbox provider backed by ring0-sdk… |
-| 2026-12-25 22:40:39 | [ndata-sdk](https://pypi.org/project/ndata-sdk/) | 0.1.0 | wiztrom | 102.0 kB | Python client for the nData extraction and transcription API |
-| 2026-12-25 22:42:50 | [ndata-agent-tools](https://pypi.org/project/ndata-agent-tools/) | 0.1.0 | wiztrom | 48.5 kB | nData extraction and transcription tools for Python agent frameworks |
-| 2026-12-25 22:43:34 | [auto-mas-m7a-cloud-adapter](https://pypi.org/project/auto-mas-m7a-cloud-adapter/) | 0.1.0 | nnnnooob | 528.1 kB | 三月七小助手（云游戏多账号覆写版）：按账号独立保存配置与云游戏浏览器目录，运行前自动覆盖并在结束后还原 |
-| 2026-12-25 22:45:44 | [youtube-transcript-fallback](https://pypi.org/project/youtube-transcript-fallback/) | 0.1.0 | "DataXAPI (Aurevant LLC)" <su… | 20.3 kB | Fixes youtube-transcript-api RequestBlocked / IpBlocked on cloud servers: YouTu… |
-| 2026-12-25 22:46:00 | [xiaohongshu-mcp-no-login](https://pypi.org/project/xiaohongshu-mcp-no-login/) | 0.2.0 | "DataXAPI (Aurevant LLC)" <su… | 20.7 kB | 小红书 MCP，不用登录、不用扫码、不用 Cookie：在 Claude Code、Cursor、Codex 里搜小红书笔记、读全文和评论、视频转文字、查博主… |
-| 2026-12-25 22:46:14 | [wechat-mcp-no-login](https://pypi.org/project/wechat-mcp-no-login/) | 0.1.0 | "DataXAPI (Aurevant LLC)" <su… | 20.6 kB | 公众号 MCP，不用扫码、不用公众号后台：在 Claude Code、Cursor、Codex 里读微信公众号文章全文、历史文章、阅读数、点赞和评论，用搜一搜… |
-| 2026-12-25 22:46:29 | [hot-search-archive](https://pypi.org/project/hot-search-archive/) | 0.1.0 | "DataXAPI (Aurevant LLC)" <su… | 22.2 kB | 微博热搜历史数据：查某一天的微博、抖音、知乎、B站、快手热搜榜，某个话题哪天上过榜、最高第几，免费，不用 Key，可导出 CSV。Historical hot… |
-| 2026-12-25 22:52:35 | [noise-studio](https://pypi.org/project/noise-studio/) | 0.2.0rc1 | Alazar <lazarus4142@gmail.com> | 236.0 kB | A comprehensive, resource-aware audio augmentation toolkit for speech AI and au… |
-| 2026-12-25 22:53:55 | [teamregent](https://pypi.org/project/teamregent/) | 0.0.1 | Rakesh Chaudhary <hello@airun… | 16.9 kB | The workspace for your Claude Code agents. |
-| 2026-12-25 22:54:05 | [wifi-usage-tracker](https://pypi.org/project/wifi-usage-tracker/) | 0.3.1 | Bishoy Ehab | 211.7 kB | Track WiFi usage on Linux: live rates, data caps, quota forecasts and per-app t… |
-| 2026-12-25 22:57:08 | [swd-mcp](https://pypi.org/project/swd-mcp/) | 3.3.0 | Abhishek Godara | 509.8 kB | SolidWorks MCP server (.NET 8 + Python, SW 2026 verified): 54 local tools, visu… |
-| 2026-12-25 23:05:40 | [benchswarm](https://pypi.org/project/benchswarm/) | 0.0.1 | BenchFlow | 2.2 kB | BenchSwarm, by BenchFlow. This first release reserves the name. The first worki… |
-| 2026-12-25 23:06:57 | [alkupera](https://pypi.org/project/alkupera/) | 2026.12.25 | Stefan Hagen | 755.0 kB | Data Provenance Standards (DPS) made actionable. |
-| 2026-12-25 23:10:18 | [benchswarms](https://pypi.org/project/benchswarms/) | 0.0.1 | BenchFlow | 2.2 kB | BenchSwarms, by BenchFlow. This first release reserves the name. See benchswarm. |
-| 2026-12-25 23:12:38 | [stoiq](https://pypi.org/project/stoiq/) | 0.1.2 |  | 25.1 kB | O SDK do Stoiq: ler a ontologia como a pessoa e escrever só por ação (/api/sdk/… |
-| 2026-12-25 23:18:12 | [zcta-location](https://pypi.org/project/zcta-location/) | 0.1.0 | referencesource.org | 2.6 MB | Where each of 33,791 US ZIP Code Tabulation Areas is: state, county, place, lat… |
+| 2026-12-25 23:20:14 | [lab-meeting](https://pypi.org/project/lab-meeting/) | 0.14.14 | Michelle Gill | 1.3 MB | Code review personas and bounded review cycles for Claude Code, Codex, and Anti… |
+| 2026-12-25 23:22:38 | [ltparser](https://pypi.org/project/ltparser/) | 0.3.0 | Scott Prahl <scott.prahl@oit.… | 64.8 kB | Convert LTspice schematics to netlists for symbolic circuit analysis with lcapy |
+| 2026-12-25 23:28:29 | [remmap-container-audit](https://pypi.org/project/remmap-container-audit/) | 0.1.0 | RemMap <contact@remmap.com> | 46.0 kB | Zero-dependency offline security auditor for Dockerfiles, Containerfiles, Docke… |
+| 2026-12-25 23:28:36 | [remmap-sbom-validator](https://pypi.org/project/remmap-sbom-validator/) | 0.1.0 | RemMap <contact@remmap.com> | 37.0 kB | Zero-dependency offline SBOM quality, NTIA Minimum Elements, CISA 2025 baseline… |
+| 2026-12-25 23:29:07 | [heleket-down](https://pypi.org/project/heleket-down/) | 1.0.0 | Zeynep Turna <turnazeynep081@… | 2.5 kB | Is Heleket down or off? Dated status of the Heleket brand — heleket.com on clie… |
+| 2026-12-25 23:29:10 | [heleket-off](https://pypi.org/project/heleket-off/) | 1.0.0 | Zeynep Turna <turnazeynep081@… | 2.2 kB | Heleket is off: what changed at Heleket (heleket.com on clientHold 13 Nov 2026,… |
+| 2026-12-25 23:29:13 | [heleket-sanctions](https://pypi.org/project/heleket-sanctions/) | 1.0.0 | Zeynep Turna <turnazeynep081@… | 2.5 kB | Heleket sanctions timeline: Xeltox Enterprises Ltd designated by the UK on 8 Oc… |
+| 2026-12-25 23:29:22 | [pepegun-1shot](https://pypi.org/project/pepegun-1shot/) | 1.0.0rc1 |  | 206.5 kB | Swaps on TON at the best price over six exchanges at once: a quote, a transacti… |
+| 2026-12-25 23:30:39 | [heleket-alternative](https://pypi.org/project/heleket-alternative/) | 1.0.0 | Zeynep Turna <turnazeynep081@… | 2.3 kB | Heleket alternative that answers today: the live Heleket invoice gateway (build… |
+| 2026-12-25 23:31:16 | [itambox-plugin-icecat](https://pypi.org/project/itambox-plugin-icecat/) | 0.2.0 | ITAMbox Community | 79.4 kB | Preview ITAMbox plugin for creating and enriching Asset Types and Components fr… |
+| 2026-12-25 23:32:38 | [vetlayer](https://pypi.org/project/vetlayer/) | 0.1.0 | Nick Wisehart | 1.0 MB | The vetting layer for MCP servers. |
+| 2026-12-25 23:33:34 | [relva](https://pypi.org/project/relva/) | 0.1.1 | Reverb Designs | 248.3 kB | A programming language with undo built in: change the real data, read the answe… |
+| 2026-12-25 23:34:07 | [qadar](https://pypi.org/project/qadar/) | 0.2.0 | Qadar Contributors | 3.0 MB | Deterministic Past-Time FO-LTL temporal verifier for multi-step AI agent trajec… |
+| 2026-12-25 23:35:18 | [bcn-bicing](https://pypi.org/project/bcn-bicing/) | 0.1.1 | Felipe Allegretti | 12.5 kB | Unofficial typed SDK for Barcelona Bicing station data |
+| 2026-12-25 23:38:11 | [layrs](https://pypi.org/project/layrs/) | 0.1.0 | angeldevmobile | 40.1 MB | Native desktop interfaces for Python: responsive, animated and fast, with a Rus… |
+| 2026-12-25 23:42:07 | [newcomer](https://pypi.org/project/newcomer/) | 0.1.0a0 | Kamal Sherawat | 1.1 MB | Experimental: reproduces, diagnoses and tries to repair failing projects in Doc… |
+| 2026-12-25 23:43:01 | [recursion-foundry-ci](https://pypi.org/project/recursion-foundry-ci/) | 0.2.1 | RecursionFoundry | 458.6 kB | Fail-closed foundry harness for autonomous software factories — a deterministic… |
+| 2026-12-25 23:45:34 | [live-agent-review](https://pypi.org/project/live-agent-review/) | 0.1.0 |  | 192.7 kB | Live reviewer for coding agents: a second agent reviews code and process while… |
+| 2026-12-25 23:49:46 | [polycparser](https://pypi.org/project/polycparser/) | 0.1.0 | aita | 53.1 MB | A C parser (C89 to C23, GNU C) with a C preprocessor, generated by polypact |
+| 2026-12-25 23:50:11 | [plyrix](https://pypi.org/project/plyrix/) | 0.1.0 |  | 407.1 kB | Lyrics for your Plex music library from your own self-hosted LRCLIB database, w… |
+| 2026-12-25 23:50:32 | [zeromem-multilingual](https://pypi.org/project/zeromem-multilingual/) | 0.4.4 | gas | 12.8 MB | Multilingual fork of zeromem: zero-token local memory with a multilingual embed… |
+| 2026-12-25 23:56:12 | [miharu](https://pypi.org/project/miharu/) | 0.3.0 | Haashiraaa | 109.5 kB | Watches a Linux server's services and logs: alarms, cleaned daily summaries and… |
+| 2026-12-26 00:01:27 | [salute-c2c-spec](https://pypi.org/project/salute-c2c-spec/) | 0.2.5 | dzerik | 133.5 kB | Offline Sber Smart Home C2C device catalogue and message validation for Python |
+| 2026-12-26 00:02:03 | [neo2p](https://pypi.org/project/neo2p/) | 0.9.7 |  | 50.7 MB | neo2p from Python: runs the neo2p two-photon processing program and reads its s… |
+| 2026-12-26 00:05:42 | [ssh-secret-env](https://pypi.org/project/ssh-secret-env/) | 0.1.0 |  | 48.5 kB | Encrypts and decrypts secrets and environment variables with an SSH key |
+| 2026-12-26 00:06:36 | [unheardbell](https://pypi.org/project/unheardbell/) | 0.3.0 | Forex Robotics Co., Ltd. | 97.0 kB | Per-product backups and one-command restores for Linux servers, on an append-on… |
+| 2026-12-26 00:07:15 | [superinstance-elephant](https://pypi.org/project/superinstance-elephant/) | 0.3.0 |  | 531.5 kB | The inter-model temperature. A bank of JEPA dials perceiving a room's vibes — m… |
+| 2026-12-26 00:07:49 | [cseshift](https://pypi.org/project/cseshift/) | 0.1.0 | Open Data Benchmarks <maintai… | 18.8 kB | 100% free, zero-key offline scanner & migrator for Google Custom Search JSON AP… |
+| 2026-12-26 00:08:03 | [extshift](https://pypi.org/project/extshift/) | 0.1.0 | Open Data Benchmarks <maintai… | 16.8 kB | 100% free, zero-key offline scanner & schema migrator for deprecated Firecrawl… |
+| 2026-12-26 00:10:17 | [paa](https://pypi.org/project/paa/) | 0.0.1 | yuvalino | 75.9 kB | Read and write PAA textures of Bohemia Interactive's games (Arma, DayZ), with n… |
+| 2026-12-26 00:16:31 | [pydatrix](https://pypi.org/project/pydatrix/) | 0.3.0 |  | 56.5 kB | CSV/Excel -> PostgreSQL + backend |
+| 2026-12-26 00:16:31 | [wherebox-sdk](https://pypi.org/project/wherebox-sdk/) | 0.1.0 | Wherebox contributors | 56.0 kB | Python client for the Wherebox static locator-map image API: build and sign map… |
+| 2026-12-26 00:18:24 | [microtools-core](https://pypi.org/project/microtools-core/) | 0.1.0 |  | 8.2 kB | Core contracts, plugin registry, and event bus for Microtools. |
