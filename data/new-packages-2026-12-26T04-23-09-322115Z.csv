@@ -1,0 +1,51 @@
+created_at,package,version,author,license,size,summary
+2026-12-26T02:58:49Z,flask-wel,0.2.4,playerla <playerla.94@gmail.com>,MIT,66737,Simple Webcomponents with flask
+2026-12-26T03:20:22Z,viaxchat,1.0.0,,MIT,112646,Async bots for ViaxChat
+2026-12-26T03:26:21Z,aioredis-maintained,2.0.2,Hariharan A T,MIT,188842,Drop-in replacement for aioredis that works on Python 3.11 to 3.14 (fixes duplicate base class TimeoutError)
+2026-12-26T03:26:39Z,ratelimiter-maintained,2.0.0,Frazer McLean,Apache-2.0,18986,"Drop-in replacement for ratelimiter that works on Python 3.11 to 3.14 (fixes ""asyncio has no attribute coroutine"")"
+2026-12-26T03:28:10Z,fixedpy,0.1.0,,MIT,195039,"Vectorized exact fixed-point arrays for Python, powered by Odin."
+2026-12-26T03:29:05Z,dex-connector-plaid,0.2.0,,MIT,90827,Plaid connector for Dex Flows
+2026-12-26T03:30:08Z,dex-connector-posthog,0.3.0,,MIT,98194,PostHog connector for Dex Python Flows
+2026-12-26T03:30:15Z,conan-server-ui,0.1.0,,"The MIT License (MIT) Copyright (c) 2019 JFrog LTD Permission is hereby granted, free of charge, to…",50993,Minimalist nginx-style directory browser add-on for conan_server
+2026-12-26T03:30:30Z,parqlens,0.1.0,Yury Cavalcante,Apache-2.0,26772,Parquet footer schema and integrity analyzer
+2026-12-26T03:31:57Z,dex-connector-productboard,0.3.0,,MIT,111937,Productboard connector for Dex Flows
+2026-12-26T03:31:57Z,django-customer-domains,1.0.1,ArabyHost <support@arabyhost.com>,MIT,51563,"Let the customers of your Django site use their own domains: DNS check, proof of ownership, certificates and routing."
+2026-12-26T03:32:36Z,lepro-bluetooth,0.1.1,alexistb2904,MIT,46988,"Control Lepro LED strips over Bluetooth Low Energy, without the Lepro app or its servers"
+2026-12-26T03:32:43Z,ashva,0.1.0,Aaron,MIT OR Apache-2.0,3250054,"See what a Python package depends on, and how heavily, in milliseconds"
+2026-12-26T03:34:46Z,pyprints,0.1.0,,,4796,Print labelled status messages with colour in the terminal
+2026-12-26T03:35:07Z,dspace-tui,0.2.0,Vítor,MIT,60373,Explore and manage any DSpace repository from the terminal
+2026-12-26T03:35:34Z,puppetroid,0.0.0,Seungwon Lee,AGPL-3.0-or-later,2393,Run an Android phone as infrastructure. Not installable from PyPI yet; see the repository.
+2026-12-26T03:35:54Z,patchproof-cli,0.1.0,RakTikoo,MIT,38410,"Detect 9-slice borders of game UI panels, prove each detection by resynthesis, and export Unity .meta, Godot .tres and Android .9.png files."
+2026-12-26T03:36:24Z,skillscan-vet,0.10.8,RakTikoo,MIT,611708,"Deterministic, offline scanner for AI-agent skills and MCP servers — check a skill before you install it."
+2026-12-26T03:36:32Z,isaacsim-sensors-outputs,0.0.0a0,NVIDIA Kitmaker Team,Apache-2.0,1097,Zero version placeholder for isaacsim_sensors_outputs
+2026-12-26T03:39:05Z,grrrds,0.7.0,dotco.dev,Apache-2.0,452768,"Checks AI skills, plugins, connectors and editor extensions for warning signs before your agent uses them"
+2026-12-26T03:40:04Z,kerbside-client,0.10.0,Michael Still <mikal@stillhq.com>,Apache-2.0,136937,The command line and API client for the Kerbside SPICE VDI proxy
+2026-12-26T03:40:14Z,dns-zone-check,1.0.3,ArabyHost <support@arabyhost.com>,MIT,36783,"Finds the mistakes in a DNS zone file before they are live: names, CNAME, MX, SPF, DKIM and DMARC."
+2026-12-26T03:40:52Z,nexus-monitoring,0.1.2,,,27048,Nonblocking aggregate monitoring sender for Nexus Monitoring
+2026-12-26T03:43:02Z,langchain-kookabox,0.1.0,KookaBox <hello@kookabox.dev>,MIT,12106,KookaBox sandboxes for LangChain Deep Agents.
+2026-12-26T03:45:10Z,spzhifu,0.1.0,,,351431,Python bindings for native batch scheduling and sequence evaluation
+2026-12-26T03:45:38Z,Upwell,1.0.1,RioluMeltan,MIT,826351,"A quant research harness for the terminal - point-in-time data, auditable results, artifacts with hashes."
+2026-12-26T03:51:22Z,langchain-fileverity,0.1.0,"""Entogo Inc."" <hello@fileverity.com>",MIT,18288,"LangChain tools for the Fileverity API: AI text, image and voice detection, image verification, document fraud checks, grammar and plagiarism."
+2026-12-26T03:52:11Z,sqlite-wal-compactor-cli,1.0.0,,,3532,SQLite_WAL_Compactor_CLI
+2026-12-26T03:52:17Z,bazzite-system-diag-cli,1.0.0,,,3487,Bazzite_System_Diag_CLI
+2026-12-26T03:52:19Z,ollama-thermal-cgroup-guard-cli,1.0.0,,,3727,Ollama_Thermal_Cgroup_Guard_CLI
+2026-12-26T03:52:29Z,isaacsim-physics,0.0.0a0,NVIDIA Kitmaker Team,Apache-2.0,1081,Zero version placeholder for isaacsim_physics
+2026-12-26T03:52:43Z,oauthx.ext.fastapi,1.0.0a1,,,14435,OAuth 2.x integration with FastAPI
+2026-12-26T03:54:10Z,markdesk,0.1.0,Dhaval Patel,MIT,4116539,"Local-first Markdown documentation viewer & editor with FTS5 search, Mermaid diagrams, callouts, live sync, and multi-folder workspaces."
+2026-12-26T03:54:19Z,lzdropsync,0.1.1,lapis-lanzuli,,7486,an audio player CLI that syncs specific moments in audio to a precise timestamp
+2026-12-26T03:58:50Z,envmask,0.1.0a2,Sidharth N.,MIT,105117,Local reverse proxy that keeps .env secrets away from AI model APIs.
+2026-12-26T04:00:48Z,fast-mcp-gears,0.1.0,abhiTronix <abhi.una12@gmail.com>,Apache-2.0,1527106,"Video tools for AI agents: watch, edit, package and stream video from any MCP client. Fast, local, no cloud."
+2026-12-26T04:05:00Z,llm-gateway-doctor,0.3.0,Manas Jena,MIT,19578,Health-check CLI for OpenAI-compatible LLM gateways
+2026-12-26T04:05:14Z,integrations-b3,0.1.1,guilhermegor,MIT,53723,"Clientes Python para os sistemas da B3: LINE 5.0, simulador de margem CORE e iMercado (Risco de Capital do Fundo e IMBARQ014)"
+2026-12-26T04:05:53Z,ovos-tts-transformer-FlashSR,0.0.3a1,JarbasAi <jarbasai@mailfence.com>,Apache-2.0,17116,FlashSR audio super-resolution TTS transformer for OpenVoiceOS
+2026-12-26T04:08:11Z,bota-api-sdk,0.1.0b0,Bota,MIT,75059,Experimental async Bota API client for the reviewed eleven-read cohort
+2026-12-26T04:08:20Z,wayqueue,0.2.0,Oghonazarovpm,MIT,12920,SQLite scheduling for small Python reminder workers
+2026-12-26T04:08:28Z,isaacsim-physics-engines,0.0.0a0,NVIDIA Kitmaker Team,Apache-2.0,1098,Zero version placeholder for isaacsim_physics_engines
+2026-12-26T04:09:25Z,anything-mcp,0.1.0,seehiong,MIT,419580,A local-first MCP knowledge server for portable OKF bundles
+2026-12-26T04:09:40Z,qurany,0.0.1,Bayram Kotan,MIT AND CC-BY-3.0 AND CC-BY-4.0,46666491,"The Qur'an as a library and a command line: text, translations, search, tajweed, structure, statistics, memorising and khatm plans"
+2026-12-26T04:11:14Z,ownersthai,0.1.1,Natthasith Pongpetch <natthasithp@users.noreply.github.com>,MIT,40054,"Thai mail with a wrong, missing or unknown charset name (windows-874, tis-620): readable text, or an honest ""not sure""."
+2026-12-26T04:12:33Z,tensorproof,0.1.0,,MIT,53841,"Numerical and symbolic auditing tools for energy conditions in GR spacetimes: orthonormal frames, Hawking-Ellis spectrum margins, Einstein tensor cores, arbitrary-precision stress-energy reads, and a…"
+2026-12-26T04:12:56Z,niandian,0.1.1,,LicenseRef-Proprietary AND CC-BY-SA-4.0,1237440,念典中文读音标注与离线推理 SDK
+2026-12-26T04:13:57Z,repick,0.6.0a1,Kazu Labs,MIT,1947724,Local code history and selective undo for AI coding sessions
+2026-12-26T04:14:20Z,soccerai-mcp,0.1.0,,MIT,41119,"SoccerAI MCP server: football predictions, filters, and bet journal for LLM agents"
+2026-12-26T04:19:51Z,loopmetry,0.1.0,Loopmetry,MIT,14944,"Official Python SDK for Loopmetry, the reliability layer for AI customer support agents. Send support conversations and get weekly reports on what is going wrong."

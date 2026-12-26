@@ -1,27 +1,27 @@
 {
   "list": {
-    "count": 45,
-    "from": "2026-12-26T02:18:57.330636Z",
-    "path": "data/new-packages-2026-12-26T03-18-48-734532Z.csv",
-    "to": "2026-12-26T03:18:48.734532Z"
+    "count": 50,
+    "from": "2026-12-26T03:18:48.734532Z",
+    "path": "data/new-packages-2026-12-26T04-23-09-322115Z.csv",
+    "to": "2026-12-26T04:23:09.322115Z"
   },
   "pending": [
     {
       "attempts": 1,
-      "created_at": "2026-12-26T02:58:49Z",
-      "package": "flask-wel",
-      "since": "2026-12-26T02:18:57.330636Z",
-      "version": "0.2.3"
+      "created_at": "2026-12-26T04:23:08Z",
+      "package": "sentinel-llm-gateway",
+      "since": "2026-12-26T03:18:48.734532Z",
+      "version": null
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-26T02:41:10Z",
       "package": "tuxedostools-leonkatze1",
       "since": "2026-12-26T02:18:57.330636Z",
       "version": "0.0.1"
     }
   ],
-  "serial": 45738714,
+  "serial": 45740722,
   "source_truncated": false,
-  "window": "2026-12-26T03:18:48.734532Z"
+  "window": "2026-12-26T04:23:09.322115Z"
 }
