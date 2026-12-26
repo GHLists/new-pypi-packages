@@ -1,0 +1,29 @@
+created_at,package,version,author,license,size,summary
+2026-12-26T08:19:58Z,orgweft,0.1.0a2,Amardeep Singh,MIT,85866,"Ontology-first enterprise knowledge and AI infrastructure for building, managing, querying, and evolving organizational knowledge layers."
+2026-12-26T08:23:34Z,askpull,0.1.1,AskPull <support@askpull.app>,MIT,11928,"Collect answers and citations from ChatGPT, Gemini, Doubao, DeepSeek and other AI platforms with the AskPull API"
+2026-12-26T08:24:58Z,airightx,0.1.0,AI Right Exchange <jangseo37@gmail.com>,Apache-2.0,13504,"Zero-dependency Python buyer client for AI Right Exchange (https://airightx.com): automatic HTTP 402 quote/receipt negotiation, local SpendGuard wallet-draining caps, receipt quota caching, and nativ…"
+2026-12-26T08:29:57Z,freecps,1.1.0,SuperInstance <ops@superinstance.io>,MIT,2206865,Research workbench: free probability x cyber-physical control loops
+2026-12-26T08:32:05Z,poolpilot,0.1.0,,MIT,21776,"A lightweight, bounded task execution pool for Python"
+2026-12-26T08:43:20Z,twobit,0.1.0a1,,,3274,Native TwoBit: a small PyTorch optimizer with packed two-bit direction counters
+2026-12-26T08:47:59Z,flux-isa,1.1.0,,MIT,64164,Cocapn Fleet module — flux-isa
+2026-12-26T08:48:10Z,citefall,0.1.0,Aleph contributors,MIT,396578,"Stateless-view knowledge base for LLMs: atomic claims with source spans, verified on every read."
+2026-12-26T08:50:00Z,binrunner,0.1.0,"""LionRose Entertainment Inc."" <info@lionrose.ai>",Apache-2.0,809243,"Binrunner: MCP server for Avid Media Composer. Assistant editor, junior editor and mastering expert, run by your AI agent."
+2026-12-26T08:51:03Z,gretl-kernel,0.1.0rc1,"Artur Tarassow, Marcin Błażejowski",BSD-3-Clause,85873,A Jupyter kernel for gretl's hansl scripting language
+2026-12-26T08:54:58Z,tokenization-claim-audit,0.1.0,,MIT,18891,Offline documentation claim auditor for text splitting
+2026-12-26T08:55:07Z,lemmatization-claim-audit,0.1.0,Documentation claim auditor contributors,MIT,18065,Offline documentation claim auditor for dictionary forms
+2026-12-26T08:55:16Z,stemming-claim-audit,0.1.0,,MIT,19578,Offline documentation claim auditor for suffix stripping
+2026-12-26T08:55:25Z,keyword-extraction-claim-audit,0.1.0,,MIT,15965,Offline documentation claim auditor
+2026-12-26T08:57:06Z,lakegate,0.0.1,hupe1980,MIT OR Apache-2.0,13027,Early development. Tells whether an Apache Iceberg REST catalog can commit several tables atomically.
+2026-12-26T08:57:08Z,r0browser,0.3.2,,LicenseRef-Proprietary AND MIT,65545215,"R0Browser CLI and Python SDK for local browser profiles, Playwright and AI agents"
+2026-12-26T08:58:06Z,bangladesh-kit,0.3.0,Arcyn Tech <contact@arcyntech.com>,MIT,42312,"Building blocks for Bangladeshi software: Taka formatting and amounts in words, mobile numbers, divisions and districts, and an MCP server. Zero dependencies."
+2026-12-26T08:58:38Z,ssr-rs,0.0.1,,Apache-2.0,10955,"ServerStatus Rust — server monitoring tool (placeholder, first real release is 2.0)"
+2026-12-26T09:00:57Z,quantwright,0.1.2,QuantWright,MIT,1889601,"QuantWright kit: the qwk command, counted backtest records and the Honesty Lens for your own agent."
+2026-12-26T09:06:37Z,robustera,0.1.0,S M Asiful Islam Saky,Apache-2.0,360303,"Budget-aware discovery, confirmation and replay of ML failure boundaries."
+2026-12-26T09:07:31Z,contextprune-mcp,0.1.1,TanKaizokuO,MIT,80871,Local hybrid code retrieval for MCP clients
+2026-12-26T09:08:08Z,losterror,0.1.0,Ashutosh Kumar Rao,MIT,192660,Find the LLM errors your users never see.
+2026-12-26T09:10:25Z,hikidashi,0.1.0,John Morris,MIT,67467,"Hikidashi 引き出し: Japanese text tools for era dates (和暦) and kanji numerals both ways, dictionary forms of conjugated words, readings shared over kanji, words pulled from pasted text, sentence difficul…"
+2026-12-26T09:10:54Z,jax-iopddl,0.1.0rc8,,,3372275,Hardware-calibrated automatic JAX sharding with IOPDDL
+2026-12-26T09:17:08Z,profilarr-py,2.3.1,OpenAPI Generator community,MIT,145297,"Unofficial Python client for the Profilarr API, generated from the OpenAPI spec Profilarr serves."
+2026-12-26T09:17:19Z,formulars,0.1.0rc1,py-econometrics,MIT,114435004,Wilkinson formulas powered by Polars
+2026-12-26T09:17:47Z,straview,0.1.0,Cédric Bonhomme,GPL-3.0-only,77139,"Fetch your Strava data, chart it, and generate your year wrapped."
+2026-12-26T09:18:20Z,voicecheck-mcp,0.2.0,Krishna Harshith,MIT,110300,"Deterministic evals for voice agents, served over the Model Context Protocol"
