@@ -1,0 +1,41 @@
+created_at,package,version,author,license,size,summary
+2026-12-26T14:24:32Z,cregis-cdk-openplatform,0.1.0,Cregis,MIT,124694,"Cregis Custody OpenPlatform official Python SDK (server side): signing, HTTP, error model, callback verification and all business endpoints."
+2026-12-26T14:26:03Z,dpspec,0.1.0,,Apache-2.0,289879,"Lint, test, and translate data product specifications written in open standards"
+2026-12-26T14:31:52Z,logolith,0.3.0,Alejandro Meza,"MIT License Copyright (c) 2026 Alejandro Meza Permission is hereby granted, free of charge, to any…",663094,ASCII logo sample sheets for terminal CLIs
+2026-12-26T14:32:01Z,treesitter-chunker-typescript-grammar,0.1.0,,MIT,2437645,Pinned TypeScript and TSX Tree-sitter grammars for treesitter-chunker
+2026-12-26T14:32:07Z,apextick,1.0.0,ApexTick <support@apextick.com>,MIT,22835,"Official Python client for the ApexTick market data API: batched quotes, OHLCV candles, technical indicators, fundamentals, and options chains with Greeks."
+2026-12-26T14:33:59Z,compaction-repair,0.1.0,,MIT,76875,"Verify what survived context compaction, and repair what did not."
+2026-12-26T14:34:13Z,pdf-parse-guard,0.2.1,Su-Yulin,MIT,174822,"Lightweight preflight font probe, invariant QA rules, and element-level crop fallback for PDF parsers (Docling, MinerU, and others)."
+2026-12-26T14:35:33Z,treesitter-chunker-plpgsql-grammar,0.1.0,,MIT AND BSD-3-Clause AND PostgreSQL,354379,Pinned PL/pgSQL Tree-sitter grammar for treesitter-chunker
+2026-12-26T14:36:05Z,cuttings,0.1.0,Ahmed Essyad,MIT,1104380,"A research desk for Claude: a script or article in, sourced pictures, videos and reporting out."
+2026-12-26T14:41:51Z,lookafter,0.1.0,Tokenless,MIT,345179,"See what your AI agent is doing, stop runaway loops and surprise bills, and re-run it for free. Two lines, for Python programs that call AI models."
+2026-12-26T14:42:03Z,pagebird,0.1.0,Tech-no-guy,MIT,28736,"Hybrid AI web automation and scraping built on Playwright with self-healing selectors, compressed DOM context, and Pydantic structured extraction."
+2026-12-26T14:42:04Z,dpspec-aws-lakehouse,0.1.0,,Apache-2.0,27786,dpspec translator: Iceberg tables and Lake Formation tags for terraform-aws-lakehouse
+2026-12-26T14:45:22Z,runproof-tape,0.1.2,Runproof contributors,Apache-2.0,79294,"Portable records of AI and agent runs: what was sent, what ran, and what it cost."
+2026-12-26T14:45:58Z,rampboost,0.1.0,Léo Laborie,Apache-2.0,355886,"Boosted fuzzy IF-THEN rules for tabular regression and binary classification. CPU only, scikit-learn compatible."
+2026-12-26T14:45:59Z,research-repro-pack,0.2.0,Research Repro Pack contributors,"MIT License Copyright (c) 2026 Research Repro Pack contributors Permission is hereby granted, free…",71158,"Capture real experiment inputs, environments, parameters, and artifacts into reproducible research packages."
+2026-12-26T14:47:37Z,dpspec-dbt,0.1.0,,Apache-2.0,26295,"dpspec translator: dbt sources, model properties, contracts, and data tests"
+2026-12-26T14:50:34Z,wlspivot,0.1.0,"Yuancheng Si, chunming Xu",MIT,41473,Pivot geometry and single-observation weight paths for ordinary and weighted least squares
+2026-12-26T14:51:55Z,healthrisk,0.1.0,Sushant Kumar Singh <sushantsingh15@gmail.com>,MIT,58474,"USEPA human health risk assessment for contaminated water: chronic daily intake, cancer risk and hazard quotient."
+2026-12-26T14:53:40Z,multipoleLM,0.1.0,,MIT,147305,Profile likelihoods for gamma-ray multipole mixing and nuclear alignment
+2026-12-26T14:53:52Z,agent-efficiency-dashboard,0.1.0,,Apache-2.0,183233,Declarative agent token efficiency and priors review dashboard with a zero-skill CLI (aed).
+2026-12-26T14:55:14Z,intrixlabs-ilam,0.1.6,IntrixLabs,MIT,9042,IntrixLabs Application Manager
+2026-12-26T14:55:39Z,robotorchan-mpc,0.1.0,,BSD-3-Clause,188302,"Model predictive control, simulation and learning-based control research"
+2026-12-26T14:59:42Z,memcisive-client,0.1.0,,,33987,"Python client for memcisive, memory for AI agents"
+2026-12-26T15:00:42Z,kp26kit,1.2.4,KEYUR SHAILESHKUMAR PATEL <kp26.research.lab@gmail.com>,AGPL-3.0-only,823087,"Reference toolkit for the KP26 Method: seeds, freeze, SHA-256 fingerprints, Merkle roots, and preregistration checks."
+2026-12-26T15:01:45Z,chunkdiff,0.1.0,Aryan <raxorateam@gmail.com>,MIT,66796,"Zero-dependency RAG chunking and retrieval debugger with CLI evaluation, CI regression gates, and an interactive local web UI."
+2026-12-26T15:01:45Z,lorascope,0.1.2,Aryan <monoguildteam@gmail.com>,MIT,59635,"Fast CPU-only X-ray diagnostics, exact low-rank SVD analysis, and checkpoint diffing for LoRA and PEFT adapters."
+2026-12-26T15:01:52Z,rad2v,0.6.0,rad2v contributors,Apache-2.0,803789,"Deterministic facts about Rattle crates: contracts, proofs, tests, and where they disagree"
+2026-12-26T15:02:05Z,crewai-suprsonic,0.1.0,,MIT,9648,"Suprsonic unified API tools for CrewAI multi-agent crews: Google Search, Maps, Markdown web scraping, email verification, company enrichment, TTS voice, transcription, screenshots, and video tools on…"
+2026-12-26T15:04:02Z,loop-sarvesh,0.1.0,,MIT,1410749,"LOOP — Autonomous AI Agent Platform with AI provider management, a layered malware/vulnerability scanner, safe remediation, connectors, and a local GUI."
+2026-12-26T15:04:06Z,dicom-docs-mcp,0.1.0rc1,Sinitca Aleksandr <siniza.s.94@gmail.com>,AGPL-3.0-or-later,887380,MCP server that gives AI agents offline access to the DICOM Standard
+2026-12-26T15:09:55Z,pipecat-gmicloud-vision,0.1.0,Jayanng,BSD-2-Clause,51639,Pipecat vision service for GMI Cloud vision-language models.
+2026-12-26T15:10:42Z,kp26-shrink,1.3.0,Keyur Shaileshkumar Patel,AGPL-3.0-only,198392,Verifiable adaptive storage and reconstruction engine (KP26 Research Lab)
+2026-12-26T15:10:59Z,aimocker,0.1.0,axiner,,57956,"AI Mock Server — 模拟 OpenAI / Anthropic 文本、图片、音频、视频接口的 Mock 服务（AI mock server for OpenAI / Anthropic-style text, image, audio and video APIs, no real models required.）"
+2026-12-26T15:12:02Z,nvevals,0.1.0a1,,,7868,Validate JSONL evaluation records and score exact matches offline.
+2026-12-26T15:13:11Z,ai-audit-act-kp26,0.1.1,Keyur Shaileshkumar Patel,AGPL-3.0-only,190433,"Research pipeline for auditing ML systems against EU AI Act duties, compared with UK principles. Not legal advice."
+2026-12-26T15:15:03Z,bamboosheet,0.1.0,fdiskl,MIT,1760524,A spreadsheet for people for whom Excel is too limited and pandas too scary: every click is written down as pandas code.
+2026-12-26T15:16:24Z,tf-predeploy-firewall,1.20.0,foadtalsi,MIT,2006481,"Reviews Terraform changes before apply: unknown arguments, replacement risks, hardcoded credentials and unsafe configuration, without Terraform or cloud credentials."
+2026-12-26T15:18:52Z,readtwice,0.3.0,"""Necsion, Inc."" <hello@usereadtwice.com>","Copyright (c) 2026 Readtwice. All rights reserved. This software, including its source code, docume…",29457,"Proof of done for AI agents: every tool call that changes something is read back, and the result is a signed verdict."
+2026-12-26T15:19:07Z,spectrllm,1.0.0,rootzero,,28439,"Python client for the SpectrLLM model catalogue, credits and text generation."
+2026-12-26T15:19:53Z,file-duplicate-checker,1.0.0,Aza/xz,MIT,17846,A fast CLI tool and library to find duplicate files.
