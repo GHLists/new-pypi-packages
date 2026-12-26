@@ -1,0 +1,77 @@
+created_at,package,version,author,license,size,summary
+2026-12-26T20:20:38Z,hyjobs,0.1.0,HyJobs,MIT,21801,"Official Python client for the HyJobs API: structured, deduplicated job postings from 11 European countries."
+2026-12-26T20:21:28Z,langchain-kryptera-ethalys,0.1.0,Kryptera GP Cloud <contacto@krypteragp.com>,MIT,11740,"Deterministic Post-Quantum Security (Kryptera GP) & Verifiable Payment/Action Guardrails (Ethalys) for LangChain, LangGraph, and CrewAI."
+2026-12-26T20:21:52Z,capibr-banks,0.1.1,Felipe Sauer,MIT,45798,"Bancos e instituições participantes do STR, pela lista do Banco Central: busca pelo código de três dígitos (COMPE) e pelo ISPB."
+2026-12-26T20:21:54Z,capibr-bank-account,0.1.1,Felipe Sauer,MIT,20881,"Validação, formatação e geração de agência e conta corrente com dígito verificador dos bancos brasileiros cuja regra é publicada pelo próprio banco (Banco do Brasil, Bradesco, Itaú e Santander)."
+2026-12-26T20:22:06Z,buildernet,1.0.2,,,4454,BuilderNet - Modified .NET development platform
+2026-12-26T20:22:19Z,hexaqueue-client,0.18.0,Richard West,Apache-2.0,22644,"Typed Python HTTP client SDK for submitting and monitoring Hexaqueue jobs, runs, and teams"
+2026-12-26T20:22:40Z,capibr-boleto,0.1.1,Felipe Sauer,MIT,23317,"Validação, conversão e geração de boletos (bancários e de arrecadação): linha digitável, código de barras, vencimento e valor."
+2026-12-26T20:25:01Z,polyglav-hub,0.13.0,Evgenij Myasnikov,MIT,734273,Self-hosted app platform with Polyglav as the agent runtime
+2026-12-26T20:25:10Z,akshdb,0.2.0,,MIT,22882,Python client for an AkshDB server
+2026-12-26T20:26:05Z,riskchoice,0.7.1,Mauricio Ricardo Delgado,"MIT License Copyright (c) 2026 riskchoice contributors Permission is hereby granted, free of charge…",192055,"Decision analysis under risk and uncertainty: decision trees, Monte Carlo simulation, Bayesian networks, cash flows, utility theory and group AHP, with interactive reports."
+2026-12-26T20:26:43Z,wardlint,1.0.0,Kushal Pradhan,MIT,1511157,
+2026-12-26T20:31:09Z,sis-first-check,0.1.4,Signal Intelligence Systems Ltd,Apache-2.0,112272,"SIS First Check - local, read-only AI coding session screening"
+2026-12-26T20:32:03Z,rule0-poweruser,0.1.0,Richard Walsh,Apache-2.0,264053,"Level-3 multi-worker SDLC orchestration (queue, rolling train, worktree, bootstrap), Antigravity quota auditing, multi-model effort benchmarking, and continuous SQLite subagent telemetry & routing."
+2026-12-26T20:32:22Z,sterlingcite-ai-readiness,1.0.0,Vinayak Pandey <hello@sterlingcite.com>,MIT,17916,"Zero-dependency Python CLI auditing B2B SaaS websites for /llms.txt, robots.txt AI crawler directives, and JSON-LD entity schema — companion to the Sterling Cite N=100 study."
+2026-12-26T20:32:26Z,limes-mesh,0.1.10,ParticleCannon,AGPL-3.0-only,981418,Self-hosted WireGuard mesh configuration manager
+2026-12-26T20:35:01Z,ontograph-mcp,2.0.0,,MIT,1455701,"Local-first, read-only, model-agnostic MCP code intelligence engine."
+2026-12-26T20:35:53Z,infer-insights,0.3.8,Clive Bostock,MIT,896209,Read-only Ollama monitor with terminal and optional web dashboards
+2026-12-26T20:36:38Z,ticketed-filestore,0.1,Souheil Chelfouh <trollfot@gmail.com>,MIT,31068,"Store files under a ticket, on the disk, in memory or on S3"
+2026-12-26T20:38:22Z,nas2audio,0.2.1,Juan Pedro Dominguez-Morales,PolyForm-Noncommercial-1.0.0,85178799,Audio reconstruction from the spikes of a Neuromorphic Auditory Sensor (NAS / OpenNAS / NAStwin)
+2026-12-26T20:41:41Z,oauthx.protocols,1.0.0a1,Cochise Ruhulessin <cochiseruhulessin@gmail.com>,,4542,Protocols for OAuth 2.x implementations
+2026-12-26T20:42:16Z,wosb-search,0.1.0,WOSB,MIT,11902,Официальный минималистичный клиент WOSB Search
+2026-12-26T20:42:29Z,celery-inflight,0.1.0,Faisal Karim,MIT,60938,Find Celery task changes that break jobs already waiting in the queue.
+2026-12-26T20:47:08Z,pydantic-ai-suprsonic,0.1.0,,MIT,11841,"Suprsonic unified API tools for PydanticAI agents (Claude, Gemini, OpenAI): Google Search, Maps, Markdown web scraping, email verification, company enrichment, TTS voice, transcription, screenshots,…"
+2026-12-26T20:47:10Z,video-ad-breakdown,0.1.0,Suprsonic <support@suprsonic.ai>,MIT,22834,"Bulk reverse-engineer TikTok, Instagram Reels, and YouTube video ads into structured hooks, scripts, transcripts, pacing metrics, and scene-by-scene storyboards (CSV, Markdown, JSON)."
+2026-12-26T20:47:15Z,uppercut-text-replace,1.0.0,Uppercut Labs <packages@uppercut-labs.com>,MIT,16664,"Replace exact text in files, all or nothing: every old text must occur the expected number of times, line endings are kept, and a miss names the closest line."
+2026-12-26T20:48:20Z,oikonomia-mcp-preflight,1.0.0,"""Oikonomia Architektur, Inc."" <contact@oikonomia-platform.com>",MIT,8873,Zero-dep OIK-TRACE-v1 MCP preflight logger & AWS F2 FPGA in-toto Ed25519 receipt gate.
+2026-12-26T20:48:31Z,recruiter-mailer,0.1.1,VJnCode,MIT,54778,"Terminal app to send personalised emails (with your resume) to recruiters from Gmail, in bulk or one by one, with follow-ups."
+2026-12-26T20:49:18Z,wosb-ai,0.1.0,WOSB,MIT,11540,Официальный потоковый клиент WOSB AI
+2026-12-26T20:49:30Z,oikonomia-gate,1.0.0,"""Oikonomia Architektur, Inc."" <contact@oikonomia-platform.com>",MIT,12533,Zero-dependency AI agent spend/action circuit breaker & OIK-TRACE-v1 bare-metal AWS F2 FPGA verification SDK.
+2026-12-26T20:52:59Z,dialfar,0.1.0,Dialfar,MIT,15701,"Python client for the Dialfar API: prices for international calls, numbers that work from abroad, and your Dialfar account."
+2026-12-26T20:53:17Z,adaptercloud-sdk,2026.1226.1,"""Vignesh T.V"" <vignesh@algoshred.com>","Copyright (c) 2025 Burdenoff Consultancy Services Private Limited, Algoshred Technologies Private L…",36874,Official Python SDK for Adaptercloud — thin shell over burdenoff-sdk-libs
+2026-12-26T20:54:14Z,minimal-viable-cloud,0.1.0,,,108713,Airgapped IaC (Butane -> Ignition -> Terraform + Istio + Gitless Flux) and mvc CLI for on-prem and hybrid Kubernetes
+2026-12-26T20:56:24Z,sendnf,0.1.0,SendNF <suporte@sendnf.com>,MIT,71471,"Cliente oficial da API do SendNF: emita NFS-e, NFC-e e NF-e (nota fiscal eletrônica) pelo seu sistema em Python, com pré-emissão, webhooks assinados e ambiente de teste."
+2026-12-26T20:56:57Z,capibr-cnpj,0.1.1,Felipe Sauer,MIT,15937,"Validação, formatação e geração de CNPJ, numérico e alfanumérico (Cadastro Nacional da Pessoa Jurídica)."
+2026-12-26T20:57:18Z,capibr-core,0.1.1,Felipe Sauer,MIT,23151,"Base compartilhada dos validadores Capibr: ReasonCode, ValidationResult, contrato e classe base de documentos."
+2026-12-26T20:57:24Z,capibr-cpf,0.1.1,Felipe Sauer,MIT,13141,"Validação, formatação e geração de CPF (Cadastro de Pessoas Físicas)."
+2026-12-26T20:57:25Z,veritmint,0.0.1,VeritMint <support@veritmint.com>,,2164,VeritMint. Nobody holds the wallet. Only you.
+2026-12-26T20:57:46Z,ouroboros-sentinel,3.10.0,Ouroboros Sentinel <security@ouroboros-sentinel.dev>,MIT,50467,"Zero-dependency MCP security CLI, local stdio Rug-Pull & DLP proxy, Cursor/Claude config auditor, and Cloudflare Edge attestation client."
+2026-12-26T20:58:09Z,filtersql-autoforms,0.1.0,Federico Thiella,MIT,46854,HTTP gateway + schema-driven autoforms on top of filtersql
+2026-12-26T20:58:53Z,capibr-cep,0.1.1,Felipe Sauer,MIT,11403,"Validação, formatação e geração de CEP (Código de Endereçamento Postal)."
+2026-12-26T20:59:04Z,capibr-certidao,0.1.1,Felipe Sauer,MIT,13710,"Validação e geração da matrícula das certidões do registro civil (nascimento, casamento e óbito)."
+2026-12-26T20:59:14Z,capibr-business-days,0.1.1,Felipe Sauer,MIT,14513,"Dias úteis no Brasil: confere, soma e conta dias úteis considerando feriados nacionais, estaduais e pontos facultativos."
+2026-12-26T20:59:36Z,odoo-addon-restricted-party-screening,20.0.1.0.0,Tensorust LLC,LGPL-3,29379,"Screen vendors and customers against US restricted-party lists (DoD 1260H, Section 889, FCC Covered List, UFLPA, BIOSECURE) and hold their orders for review"
+2026-12-26T20:59:40Z,odoo-addon-restricted-party-screening-purchase,20.0.1.0.0,Tensorust LLC,LGPL-3,15241,Hold purchase orders with companies on US restricted-party lists until a reviewer releases them
+2026-12-26T21:00:46Z,capibr-cfop,0.1.1,Felipe Sauer,MIT,88497,"Tabela de CFOP (Código Fiscal de Operações e Prestações) do Brasil, do Informe Técnico 2023.002 do Portal da NF-e: consulta, vigência, indicadores, formatação e busca sem acentos."
+2026-12-26T21:00:50Z,capibr-cnh,0.1.1,Felipe Sauer,MIT,11992,Validação e geração do número de registro da CNH (Carteira Nacional de Habilitação).
+2026-12-26T21:00:53Z,capibr-chave-nfe,0.1.1,Felipe Sauer,MIT,20974,"Validação, formatação, leitura e geração da chave de acesso de 44 posições da NF-e, NFC-e, CT-e, MDF-e e outros documentos fiscais eletrônicos."
+2026-12-26T21:02:56Z,capibr-fake-data,0.1.1,Felipe Sauer,MIT,31186,"Gerador de dados de teste coerentes do Brasil (pessoa, empresa, veículo e cartão), com documentos válidos, UF consistente e geração determinística por semente, igual em TypeScript e PHP."
+2026-12-26T21:03:03Z,capibr-cns,0.1.1,Felipe Sauer,MIT,13095,"Validação, formatação e geração de CNS (Cartão Nacional de Saúde)."
+2026-12-26T21:03:05Z,capibr-ddd,0.1.1,Felipe Sauer,MIT,17211,"Códigos DDD (Códigos Nacionais) do Brasil conforme o plano de numeração da Anatel, com a UF e as principais cidades de cada código."
+2026-12-26T21:04:24Z,ctapi,0.1.0,CTapi.io,MIT,19739,"Client and command line tool for the CTapi.io Certificate Transparency API: look up the live TLS certificates of a hostname, or the certificate behind a SHA-256 fingerprint."
+2026-12-26T21:04:43Z,capibr-ibge,0.1.1,Felipe Sauer,MIT,155311,"Estados e municípios do Brasil pela Divisão Territorial Brasileira (DTB) do IBGE: códigos IBGE, siglas, nomes, regiões geográficas e o dígito verificador do código de município."
+2026-12-26T21:04:58Z,capibr-holidays,0.1.1,Felipe Sauer,MIT,36404,"Feriados nacionais e estaduais do Brasil e pontos facultativos federais, para qualquer ano a partir de 1950."
+2026-12-26T21:04:59Z,capibr-ie,0.1.1,Felipe Sauer,MIT,23923,Validação e geração de IE (Inscrição Estadual) dos 27 estados.
+2026-12-26T21:06:21Z,capibr-license-plate,0.1.1,Felipe Sauer,MIT,13354,"Validação, formatação e geração de placas de veículos, Mercosul e modelo antigo."
+2026-12-26T21:06:24Z,capibr-ncm,0.1.1,Felipe Sauer,MIT,405957,"Nomenclatura Comum do Mercosul (NCM): a tabela vigente embutida, com consulta por código, hierarquia, formatação, busca por texto e as vigências desde 2022."
+2026-12-26T21:06:27Z,capibr-number-to-words,0.1.1,Felipe Sauer,MIT,17432,"Números, valores em reais e ordinais por extenso em português do Brasil."
+2026-12-26T21:08:07Z,capibr-phone,0.1.1,Felipe Sauer,MIT,21026,"Validação, formatação e geração de números de telefone do Brasil (fixo, celular, 0800 e serviços de utilidade pública) pelas regras de numeração da Anatel."
+2026-12-26T21:08:07Z,capibr-pis,0.1.1,Felipe Sauer,MIT,12120,"Validação, formatação e geração de PIS/PASEP/NIT (Programa de Integração Social)."
+2026-12-26T21:08:17Z,capibr-payment-card,0.1.1,Felipe Sauer,MIT,17004,"Validação, formatação e geração de números de cartão de pagamento (Luhn), com a bandeira."
+2026-12-26T21:08:27Z,gaugelink,0.1.0,Sofia Lazar,MIT,97732,"Put river gauges on their river, and find the gauges upstream and downstream"
+2026-12-26T21:09:29Z,wndfc,4.6.0,Leon Copeland,MIT AND BSD-3-Clause-LBNL,19509157,Spectral density and edge-length variance of weighted periodic tessellation networks (2D/3D)
+2026-12-26T21:09:51Z,capibr-pix-copia-e-cola,0.1.1,Felipe Sauer,MIT,24841,"Leitura, validação e geração do Pix copia e cola (BR Code): campos, chave, valor, txid e CRC16."
+2026-12-26T21:09:55Z,capibr-renavam,0.1.1,Felipe Sauer,MIT,12120,Validação e geração de RENAVAM (Registro Nacional de Veículos Automotores).
+2026-12-26T21:09:56Z,capibr-pix,0.1.1,Felipe Sauer,MIT,16659,"Validação e geração de chaves PIX: CPF, CNPJ, e-mail, telefone e chave aleatória (EVP)."
+2026-12-26T21:11:14Z,capibr-rg,0.1.1,Felipe Sauer,MIT,16442,"Validação, formatação e geração de RG (carteira de identidade) e da Carteira de Identidade Nacional (CIN), que usa o número do CPF."
+2026-12-26T21:11:18Z,capibr-titulo-eleitor,0.1.1,Felipe Sauer,MIT,12622,Validação e geração de título de eleitor (número de inscrição eleitoral).
+2026-12-26T21:11:19Z,unofficial-whattomine,1.0.0,Archer Pergande,MIT,79408,Unofficial typed synchronous and asynchronous clients for the WhatToMine v1 API
+2026-12-26T21:11:25Z,vcti-shader-outline,1.0.0,Visual Collaboration Technologies Inc.,LicenseRef-Proprietary,40528,The outline shader feature: the full-screen pass that draws an outline around the selected geometry on screen.
+2026-12-26T21:12:11Z,paretoswarm,0.1.0,Tomás Macrade,MIT,60024,"Automatic extreme value detection in time series: peaks over threshold, particle swarm optimization and goodness-of-fit tests."
+2026-12-26T21:12:20Z,seqframe,0.2.1,"""Lychee Technology Inc."" <info@ltbase.dev>",MIT,87551698,"Ordered sequence algebra for Python: window functions, sequential grouping and ordered search over Arrow tables."
+2026-12-26T21:13:48Z,qtyparse,0.1.0,xue_lxng,MIT,47144,"Extract mass, volume and count from product names in Russian, English and Kazakh"
+2026-12-26T21:15:41Z,xgsp-renter,0.5.2,,MIT,120406,Command line client for renting and operating Xiotic game servers
+2026-12-26T21:18:57Z,geochem,0.8.0,Jose Luis Palma <jose@udec.cl>,MIT,316782,"A Python package for exploration, description, and analysis of geochemical data."
+2026-12-26T21:19:17Z,dj-fresco,0.1.0,Adam Hill,MIT,178590,"Byte-identical fast paths for Django's UI layer: widget rendering, date and number formatting. Same templates, fewer microseconds."
+2026-12-26T21:19:46Z,gempub,0.1.0,Humberto Alves,MIT,54991,"Create, check and read Gempub (.gpub) e-books, and convert EPUB books to Gempub or Gemini capsules"
