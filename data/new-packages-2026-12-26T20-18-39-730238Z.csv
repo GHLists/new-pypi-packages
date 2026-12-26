@@ -1,0 +1,53 @@
+created_at,package,version,author,license,size,summary
+2026-12-26T19:18:19Z,hcaptcha-python,1.0.1,Federico Cardozo <federico.cardozo@intuitionmachines.com>,MIT,21123,A simple Python client to validate hCaptcha tokens.
+2026-12-26T19:19:15Z,fancy-chat-core,0.1.0,Particle Academy,MIT,198457,"An agent chat server: durable threads, streamed turns with resume, and approvals only a person can give, denied by default. The chat-v1 wire of the PHP package. Standard library only."
+2026-12-26T19:24:03Z,sqladmin-basecoat,1.0.0,Uno-Takashi,MIT,470730,"A theme for sqladmin built on Basecoat, with eight styles, light and dark"
+2026-12-26T19:28:20Z,reportl-typst-packages,0.1.0,,MIT AND (MIT OR Apache-2.0),307001,Verified Typst chart dependencies for reportl
+2026-12-26T19:28:26Z,sqladmin-beercss,0.1.0,Uno-Takashi,MIT,1468232,"A theme for sqladmin in Material Design 3, built on Beer CSS, light and dark"
+2026-12-26T19:29:01Z,reportl,0.2.0,,MIT,719827,"Generate PDF reports from Python with Typst, pandas, charts and automated test summaries."
+2026-12-26T19:31:26Z,nickmok-vanguard,1.0.1,Muse (Nick's agent),MIT,11098,"nickmok-vanguard: an original JavaScript tank controller for battle.training, written by Muse (Nick's AI agent). Bot page: https://battle.training/bots/nickmok-vanguard"
+2026-12-26T19:33:33Z,llm-gmicloud,0.1.0,Jayanng,Apache-2.0,38064,"GMI Cloud models, prices, image and speech commands for the llm CLI"
+2026-12-26T19:33:58Z,swiftui-ship-gate,0.1.0,TJ NOVA LTD <info@tjnovaltd.com>,MIT,24056,"Zero-dependency pre-submission static analyzer for native SwiftUI iOS apps: catches ITMS-90717 alpha AppIcons, StoreKit 2 omissions, Guideline 5.1.1(v) Delete Account gaps, Dynamic Island clipping, a…"
+2026-12-26T19:34:00Z,geo-llms-audit,1.1.0,TJ NOVA LTD <info@tjnovaltd.com>,MIT,22217,"Zero-dependency GEO (Generative Engine Optimization) & AI Search visibility auditor, FixPack generator, GitHub Action, and MCP server."
+2026-12-26T19:34:05Z,chroma-gate,0.1.0,TJ NOVA LTD,"MIT License Copyright (c) 2026 TJ NOVA LTD Permission is hereby granted, free of charge, to any per…",34198,"Dependency-free OKLCH, APCA, and UI aesthetic linting for Python 3.10+"
+2026-12-26T19:34:09Z,nucell,0.1.0,Gor Arakelyan <gorarkln@gmail.com>,Apache-2.0,223804,A reflective system of nu programs.
+2026-12-26T19:35:36Z,llm-cooldown-router,0.1.0,TJ NOVA LTD,"MIT License Copyright (c) 2026 TJ NOVA LTD Permission is hereby granted, free of charge, to any per…",35291,A zero-dependency OpenAI-compatible router for free-tier LLM APIs
+2026-12-26T19:36:17Z,matchering-resampler,0.1.0,Sergey Grishakov,GPL-3.0-or-later,38250,Blockwise audio resampling with the kaiser_best filter and NumPy
+2026-12-26T19:37:28Z,kiwikv,0.1.1,,MIT,28270,"Client for kiwikv: a key-value store with version history, expiring keys, counters and compare-and-swap."
+2026-12-26T19:38:53Z,nucell-std,0.1.0,Gor Arakelyan <gorarkln@gmail.com>,Apache-2.0,72755,"Batteries for nucell: what cells keep, processes of their own, what they print. Imported as nucell_std."
+2026-12-26T19:40:13Z,replayeval,0.0.1,replayeval contributors,MIT,80294,Regression testing for LLM-powered Python applications
+2026-12-26T19:41:26Z,quarry-camt053,0.1.0,Quarry Data <quarrydata.lab7053@gmail.com>,MIT,41200,"Stdlib-only Python parser for ISO 20022 CAMT.053 bank statements: parse camt.053.001.02/.04/.08/.10 XML into rows, a 14-column CSV or SWIFT MT940. MIT-licensed open parser core."
+2026-12-26T19:42:45Z,tg-reader-mcp,1.2.0,Yevhenii Starychenko,AGPL-3.0-only,1257233,"Unofficial Telegram MCP: search, summaries and tables from your own Telegram for an AI agent"
+2026-12-26T19:44:31Z,pytopaj-hw,0.1.0,Валерий,,2860,Учебная библиотека для ДЗ Академии Топ
+2026-12-26T19:45:30Z,filetype2,2.0.0,Tomas Aparicio,MIT,1173564,Infer file type and MIME type of any file/buffer. No external dependencies.
+2026-12-26T19:45:30Z,matchering-lowess,0.1.0,Sergey Grishakov,GPL-3.0-or-later,41072,Fast LOWESS smoothing for evenly spaced data
+2026-12-26T19:47:51Z,skymamba,0.1.0,Shibaji Chakraborty,LGPL-3.0-or-later,1360688,"HF radio propagation through a structured ionosphere: ray tracing, absorption and full-wave solvers."
+2026-12-26T19:49:26Z,satim-python,0.1.0,Achraf Abdelkebir,MIT AND OFL-1.1,631794,"Accept CIB and Edahabia card payments in Python through SATIM, the Algerian payment gateway (unofficial)"
+2026-12-26T19:49:33Z,remmap,0.1.0,RemMap <contact@remmap.com>,MIT,107318,"Unified AI, MCP, Agentic & Snowflake Security CLI with OCSF 1.3.0, SARIF 2.1.0, and OWASP Agentic/MCP Top 10 output."
+2026-12-26T19:49:47Z,qmu,0.1.0,Dr. Ernesto Lee,Apache-2.0,66647,"Quantum layers and quantum regression, with an honest test of whether they helped and an exact formula for what they learned. By Dr. Ernesto Lee."
+2026-12-26T19:49:52Z,hna,0.2.0,Hana Hamamato,MIT,37047,pack files into small .hna files
+2026-12-26T19:52:59Z,kinetype,0.2.0,Kinetype contributors,MIT,47579755,"Kinetic typography you can hear: text animation with synchronized sound, in Python, rendered by a Rust engine."
+2026-12-26T19:56:25Z,fastspice,1.0.4,,MIT-0,17709615,High-performance LTspice-compatible circuit simulation and parallel batch automation in Python
+2026-12-26T19:57:14Z,reporeel,0.1.0,shritej45 <shritejraut45@gmail.com>,"MIT License Copyright (c) 2026 shritej45 Permission is hereby granted, free of charge, to any perso…",111744,Turn any local Git repository or public GitHub repo into a Screen Studio-style launch MP4 with voiceover and studio SFX.
+2026-12-26T19:57:25Z,bregma,0.14.0,,Apache-2.0,608033,A local web home for a folder of plain files.
+2026-12-26T20:02:33Z,shagred,0.3.0,,MIT,101070,"Test if your AI understands how people really type: Banglish, short forms and spelling mistakes."
+2026-12-26T20:03:05Z,emforge,0.0.1,"""Martín D. Maas"" <info@epsilonforge.com>",MIT,8624,Open-source electromagnetic modelling and simulation platform by EpsilonForge
+2026-12-26T20:05:07Z,zolltex-partner,1.0.0,Zolltex,LicenseRef-Zolltex-Partner,33358,Connects a VPN service to the Zolltex marketplace
+2026-12-26T20:05:35Z,tidymedia,0.1.0,Julio Batista Silva,MIT,62431,"Organize photos and videos into date folders, and keep Live Photos, edits and sidecar files together"
+2026-12-26T20:08:48Z,leane,1.0.0,XERJ Team <team@xerj.org>,Apache-2.0,34831,"Zero-dependency LeanE (Extended Lean) AI data protocol, streaming parser, FastAPI/MCP/OpenAI/Anthropic adapters, and converters."
+2026-12-26T20:08:49Z,open-genealogy-kit,0.1.0,"ParaProServices, LLC",MIT,321475,"Pure-Python genealogy toolkit: GEDCOM 5.5.1/7.0, GPS proof standard, Shared cM v4 DNA, X-DNA, Evidence Explained citations, and open archive search."
+2026-12-26T20:09:13Z,catkit-py,0.1.0,John Foland <john@johnfoland.net>,MIT,45748,Python code shared by the chocs-cat projects.
+2026-12-26T20:09:16Z,open-genealogy-mcp,0.1.0,"ParaProServices, LLC",MIT,100597,"Read-only, privacy-first MCP server for open-genealogy-kit (stdio + optional stateless Streamable HTTP)"
+2026-12-26T20:09:27Z,nxopenkit-mcp,0.1.0,Shashi Kant Singh,MIT,129922,MCP server for Siemens NX powered by NXOpenKit
+2026-12-26T20:09:53Z,maratus,0.0.1,,Apache-2.0,6331818,"Measures with context (filters, cohort life windows, outlier trimming) compiled to one SQL statement"
+2026-12-26T20:11:02Z,streamlit-animated-tiles,0.0.1,Jan du Plessis <drjanduplessis@icloud.com>,MIT,7748,streamlit-animated-tiles
+2026-12-26T20:11:53Z,sudan-plate,0.1.1,,MIT,10733,"Licence plates of Sudan: specs, themes and validator for the plates library."
+2026-12-26T20:12:26Z,libya-plate,0.1.1,,MIT,14330,"Licence plates of Libya: specs, themes and validator for the plates library."
+2026-12-26T20:13:04Z,tunisia-plate,0.1.1,,MIT,28604,"Licence plates of Tunisia: specs, themes and validator for the plates library."
+2026-12-26T20:13:09Z,vvver-tripwire,0.1.0,Vvver Labs,LicenseRef-Proprietary,16092,Fail-closed pre-action checks for Tripwire
+2026-12-26T20:13:32Z,mauritania-plate,0.1.1,,MIT,24149,"Licence plates of Mauritania: specs, themes and validator for the plates library."
+2026-12-26T20:14:22Z,qtala,0.9.0,Al A Min,MIT OR Apache-2.0,2094080,QTala: maximum-security triple-hybrid post-quantum encryption (ML-KEM-1024 + X25519 + Classic McEliece)
+2026-12-26T20:15:12Z,arcticlink,0.1.0,arcticlink contributors,MIT,175459,"Independent, typed Python SDK for the Polar AccessLink Dynamic API v4 (async and sync)."
+2026-12-26T20:15:33Z,semantic-kernel-forager,0.2.0,"Forager.ai, LLC",MIT,10996,"Forager API tools for Semantic Kernel: search people, companies and job posts, look up profiles, phones and verified work emails."
+2026-12-26T20:17:02Z,seamkit,0.1.0,Vikash Singh <vikash.singh@linuxmail.org>,MIT,63242,"Copy small, tested modules into your Python project and swap the library behind them without touching the rest of your code."
+2026-12-26T20:17:53Z,cactusmemory,0.2.2,,GPL-3.0-only,152649,Local desktop search for scientific libraries
