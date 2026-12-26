@@ -8,62 +8,40 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 05:22 UTC
+## Latest list — 2026-12-26 06:21 UTC
 
-New packages created between 2026-12-26 04:23 UTC and 2026-12-26 05:22 UTC.
+New packages created between 2026-12-26 05:22 UTC and 2026-12-26 06:21 UTC.
 
-[Full CSV](data/new-packages-2026-12-26T05-22-03-205223Z.csv)
+[Full CSV](data/new-packages-2026-12-26T06-21-35-633943Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-12-26 04:23:08 | [sentinel-llm-gateway](https://pypi.org/project/sentinel-llm-gateway/) | 2.1.0 | Muhammad Naza Firmansyah | 227.7 kB | OpenAI-compatible AI Guardrails, Indonesian/Global PII Redaction, UU PDP Compli… |
-| 2026-12-26 04:24:02 | [isaacsim-rendering](https://pypi.org/project/isaacsim-rendering/) | 0.0.0a0 | NVIDIA Kitmaker Team | 1.1 kB | Zero version placeholder for isaacsim_rendering |
-| 2026-12-26 04:26:05 | [automarketapi](https://pypi.org/project/automarketapi/) | 1.0.0 | AutoMarketAPI <support@automa… | 28.2 kB | Official Python SDK for AutoMarketAPI — Query 8M+ live verified vehicles across… |
-| 2026-12-26 04:26:16 | [automarketapi-mcp](https://pypi.org/project/automarketapi-mcp/) | 2.0.0 | AutoMarketAPI <support@automa… | 25.6 kB | Official AutoMarketAPI MCP Server — Search 8M+ live verified used & new cars ac… |
-| 2026-12-26 04:26:38 | [pombo](https://pypi.org/project/pombo/) | 0.1.0 |  | 342.5 kB | Send and receive WhatsApp messages through a Pombo server. |
-| 2026-12-26 04:26:49 | [AstraF0](https://pypi.org/project/AstraF0/) | 0.1.0 | KdaiP | 8.1 MB | Fast, lightweight vocal pitch (F0) estimation with PyTorch |
-| 2026-12-26 04:29:25 | [mcpproof](https://pypi.org/project/mcpproof/) | 0.2.1 |  | 92.3 kB | MCP security scanner that only reports what it can prove |
-| 2026-12-26 04:29:34 | [shuqi](https://pypi.org/project/shuqi/) | 0.1.0 | tanbopiao | 18.4 kB | 书契：Office 文档（OOXML）纯标准库最小读写 MCP 工具箱（office-editor-mcp 轻量化复刻） |
-| 2026-12-26 04:34:46 | [ngesend](https://pypi.org/project/ngesend/) | 0.1.1 | ngesend <support@ngesend.dev> | 37.0 kB | Official Python SDK (sync & async) for the ngesend transactional email API. |
-| 2026-12-26 04:35:02 | [pier-sdk](https://pypi.org/project/pier-sdk/) | 0.0.1 |  | 1.8 kB | Python SDK for Pier. This release is a placeholder: the SDK is in development a… |
-| 2026-12-26 04:35:26 | [cnpjmatch](https://pypi.org/project/cnpjmatch/) | 0.1.0 | Yury Cavalcante | 33.2 kB | Evidence-based Brazilian establishment matching with human review |
-| 2026-12-26 04:37:12 | [pianoize](https://pypi.org/project/pianoize/) | 0.27.2 | zeikar | 304.7 kB | Turn a song recording into a piano arrangement, rendered as falling notes. |
-| 2026-12-26 04:42:42 | [aimtool-make-3d](https://pypi.org/project/aimtool-make-3d/) | 0.1.0 | GGN_2015 | 564.6 kB | Inspect CBCT marker arrays and export aligned AimTool and STL files. |
-| 2026-12-26 04:46:25 | [uuaid](https://pypi.org/project/uuaid/) | 0.0.1 | UUAID | 17.6 kB | Parse and validate UUAID identifiers. UUAID is the trust layer for AI agents. |
-| 2026-12-26 04:47:27 | [balt-etl](https://pypi.org/project/balt-etl/) | 0.2.0 |  | 240.5 kB | Bounded Arrow Loading Transport — a thin Apache 2.0 connector contract for load… |
-| 2026-12-26 04:47:46 | [swarmauri_schemaconverter_openai](https://pypi.org/project/swarmauri_schemaconverter_openai/) | 0.1.0 | Jacob Stewart | 19.5 kB | Convert Swarmauri tool definitions with OpenAISchemaConverter. |
-| 2026-12-26 04:48:03 | [swarmauri_schemaconverter_anthropic](https://pypi.org/project/swarmauri_schemaconverter_anthropic/) | 0.1.0 | Jacob Stewart | 19.5 kB | Convert Swarmauri tool definitions with AnthropicSchemaConverter. |
-| 2026-12-26 04:48:47 | [reparquet](https://pypi.org/project/reparquet/) | 0.1.0 | Leonardo Pizzoquero | 14.7 MB | Makes Parquet files smaller without losing a row: finds the row order and the c… |
-| 2026-12-26 04:50:48 | [swarmauri_schemaconverter_gemini](https://pypi.org/project/swarmauri_schemaconverter_gemini/) | 0.1.0 | Jacob Stewart | 20.0 kB | Convert Swarmauri tool definitions with GeminiSchemaConverter. |
-| 2026-12-26 04:50:49 | [swarmauri_schemaconverter_cohere](https://pypi.org/project/swarmauri_schemaconverter_cohere/) | 0.1.0 | Jacob Stewart | 19.5 kB | Convert Swarmauri tool definitions with CohereSchemaConverter. |
-| 2026-12-26 04:51:43 | [viva-compiler](https://pypi.org/project/viva-compiler/) | 0.2.0 | Eran Agmon <agmon.eran@gmail.… | 65.0 kB | A semantic→executable compiler for process-bigraph: install conforming handlers… |
-| 2026-12-26 04:53:44 | [swarmauri_schemaconverter_mistral](https://pypi.org/project/swarmauri_schemaconverter_mistral/) | 0.1.0 | Jacob Stewart | 19.3 kB | Convert Swarmauri tool definitions with MistralSchemaConverter. |
-| 2026-12-26 04:53:59 | [swarmauri_schemaconverter_shuttleai](https://pypi.org/project/swarmauri_schemaconverter_shuttleai/) | 0.1.0 | Jacob Stewart | 19.5 kB | Convert Swarmauri tool definitions with ShuttleAISchemaConverter. |
-| 2026-12-26 04:56:27 | [swarmauri_stt_openai](https://pypi.org/project/swarmauri_stt_openai/) | 0.1.0 | Jacob Stewart | 22.0 kB | Transcribe audio with OpenaiSTT. |
-| 2026-12-26 04:56:39 | [swarmauri_stt_groq](https://pypi.org/project/swarmauri_stt_groq/) | 0.1.0 | Jacob Stewart | 21.9 kB | Transcribe audio with GroqSTT. |
-| 2026-12-26 04:56:59 | [crypshift](https://pypi.org/project/crypshift/) | 0.2.0 | QuantumNode-Labs | 8.8 MB | Shift-Left Post-Quantum Crypto-Agility SDK with strict zeroization and hybrid-b… |
-| 2026-12-26 04:57:42 | [swarmauri_stt_whisperlarge](https://pypi.org/project/swarmauri_stt_whisperlarge/) | 0.1.0 | Jacob Stewart | 22.9 kB | Transcribe audio with WhisperLargeSTT. |
-| 2026-12-26 04:58:04 | [cnaescout](https://pypi.org/project/cnaescout/) | 0.1.0 | Yury Cavalcante | 792.4 kB | Offline CNAE subclass suggestions for Brazilian business activity descriptions,… |
-| 2026-12-26 04:58:49 | [wgridrs](https://pypi.org/project/wgridrs/) | 0.1.0rc1 | Alec Thomson | 77.0 MB | Gridding and degridding of radio interferometric visibilities |
-| 2026-12-26 04:59:24 | [swarmauri_tts_playht_retired](https://pypi.org/project/swarmauri_tts_playht_retired/) | 0.1.0 | Jacob Stewart | 32.8 kB | Identify retired speech integrations for migration with PlayhtTTS. |
-| 2026-12-26 04:59:35 | [swarmauri_agent_tool](https://pypi.org/project/swarmauri_agent_tool/) | 0.1.0 | Jacob Stewart | 19.9 kB | Run conversational workflows with ToolAgent. |
-| 2026-12-26 04:59:47 | [first-light-eda](https://pypi.org/project/first-light-eda/) | 0.3.0 | Coisini-duck | 151.6 kB | first-light: 从嘉立创 EDA .eprj3 工程到能上板的 STM32 固件（引脚→固件→上板验收） |
-| 2026-12-26 05:00:26 | [swarmauri_agent_qa](https://pypi.org/project/swarmauri_agent_qa/) | 0.1.0 | Jacob Stewart | 19.0 kB | Run conversational workflows with QAAgent. |
-| 2026-12-26 05:01:50 | [swarmauri_agent_rag](https://pypi.org/project/swarmauri_agent_rag/) | 0.1.0 | Jacob Stewart | 20.5 kB | Run conversational workflows with RagAgent. |
-| 2026-12-26 05:02:03 | [swarmauri_agent_simpleconversation](https://pypi.org/project/swarmauri_agent_simpleconversation/) | 0.1.0 | Jacob Stewart | 19.5 kB | Run conversational workflows with SimpleConversationAgent. |
-| 2026-12-26 05:04:21 | [petal-workspace](https://pypi.org/project/petal-workspace/) | 2.0.1 |  | 5.6 MB | Track coding agents across projects, find sessions waiting for input and review… |
-| 2026-12-26 05:04:36 | [swarmauri_tool_fleschkincaid](https://pypi.org/project/swarmauri_tool_fleschkincaid/) | 0.1.0 | Jacob Stewart | 21.5 kB | Calculate text readability with FleschKincaidTool. |
-| 2026-12-26 05:04:43 | [swarmauri_tool_automatedreadabilityindex](https://pypi.org/project/swarmauri_tool_automatedreadabilityindex/) | 0.1.0 | Jacob Stewart | 21.1 kB | Calculate text readability with AutomatedReadabilityIndexTool. |
-| 2026-12-26 05:04:51 | [swarmauri_tool_colemanliauindex](https://pypi.org/project/swarmauri_tool_colemanliauindex/) | 0.1.0 | Jacob Stewart | 20.9 kB | Calculate text readability with ColemanLiauIndexTool. |
-| 2026-12-26 05:08:04 | [swarmauri_tool_gunningfog](https://pypi.org/project/swarmauri_tool_gunningfog/) | 0.1.0 | Jacob Stewart | 20.8 kB | Calculate text readability with GunningFogTool. |
-| 2026-12-26 05:08:22 | [swarmauri_tool_fleschreadingease](https://pypi.org/project/swarmauri_tool_fleschreadingease/) | 0.1.0 | Jacob Stewart | 20.6 kB | Calculate text readability with FleschReadingEaseTool. |
-| 2026-12-26 05:08:27 | [swarmauri_toolllm_default](https://pypi.org/project/swarmauri_toolllm_default/) | 0.1.0 | Jacob Stewart | 28.0 kB | Run tool calls with the configurable ToolLLM client. |
-| 2026-12-26 05:10:09 | [ferric-terf-tables](https://pypi.org/project/ferric-terf-tables/) | 1.0.0 | Matthew Goldey | 41.4 MB | Interpolation tables for ferric's terf and terfc attenuated Coulomb integrals |
-| 2026-12-26 05:11:04 | [pytest-aeo-inspector](https://pypi.org/project/pytest-aeo-inspector/) | 1.0.0 | Orion CMD LLC | 15.0 kB | Offline pytest checks for business names, locations and citation URLs in saved… |
-| 2026-12-26 05:11:49 | [swarmauri_llm_default](https://pypi.org/project/swarmauri_llm_default/) | 0.1.0 | Jacob Stewart | 28.1 kB | Send chat requests with the configurable LLM client. |
-| 2026-12-26 05:12:02 | [swarmauri_toolkit_accessibility](https://pypi.org/project/swarmauri_toolkit_accessibility/) | 0.1.0 | Jacob Stewart | 19.3 kB | Combine five readability metrics in AccessibilityToolkit. |
-| 2026-12-26 05:16:25 | [radarbench](https://pypi.org/project/radarbench/) | 0.4.0 | Fahim Ahmed | 2.5 MB | Open-source radar toolkit: a Python toolkit for pulsed, FMCW, MIMO and CW radar… |
-| 2026-12-26 05:17:03 | [strtm](https://pypi.org/project/strtm/) | 0.1.1 | Tanishq Kumar | 1.4 MB | Low-memory, high-performance layered (Sugiyama) graph layout engine written in… |
-| 2026-12-26 05:17:13 | [tablepact](https://pypi.org/project/tablepact/) | 0.1.0 | Yury Cavalcante | 34.3 kB | Versioned data contracts that block inconsistent CSV and Parquet files |
-| 2026-12-26 05:19:15 | [q2xxe-dtd-18119](https://pypi.org/project/q2xxe-dtd-18119/) | 1.0.0 | Q2 Research | 435 B | q2 xxe external dtd host |
-| 2026-12-26 05:20:19 | [fl-studio-mcp-tool](https://pypi.org/project/fl-studio-mcp-tool/) | 0.1.5 | Noirmiles | 779.6 kB | FL Studio MCP server: lets Claude, ChatGPT and other AI apps mix, write notes a… |
+| 2026-12-26 05:25:26 | [tabletopcv](https://pypi.org/project/tabletopcv/) | 0.21.0 |  | 1.5 MB | Universal open-source card detection and recognition for trading-card game vide… |
+| 2026-12-26 05:25:45 | [younesa](https://pypi.org/project/younesa/) | 0.1.0 | Younesa | 23.1 kB | Python client for Younesa: US SEC EDGAR filings, XBRL financial statements, poi… |
+| 2026-12-26 05:27:09 | [younesa-mcp](https://pypi.org/project/younesa-mcp/) | 0.1.0 | Younesa | 16.4 kB | Connect Claude, ChatGPT, Cursor or any MCP client to Younesa, the hosted MCP se… |
+| 2026-12-26 05:30:46 | [langchain-memora-checks](https://pypi.org/project/langchain-memora-checks/) | 0.1.0 |  | 9.4 kB | Retrieval regression testing for LangChain: record what a retriever or chain re… |
+| 2026-12-26 05:36:15 | [tieba-search](https://pypi.org/project/tieba-search/) | 0.1.0 | infinityf4p | 188.5 kB | 给 AI 用的百度贴吧检索 MCP：搜帖、找吧、看吧内列表、读帖、读楼中楼。非官方，只读，不用登录。 |
+| 2026-12-26 05:37:43 | [cloudy-email](https://pypi.org/project/cloudy-email/) | 0.1.0 | Cloudy.Email | 13.4 kB | Cloudy.Email Python SDK for email simulation, delivery, lists and contacts |
+| 2026-12-26 05:41:10 | [survx](https://pypi.org/project/survx/) | 1.0.0 | Habib Ezzatabadipour <habibez… | 29.5 MB | Survival and competing-risks analysis: estimation, regression, absolute risks,… |
+| 2026-12-26 05:43:49 | [brexal](https://pypi.org/project/brexal/) | 0.1.0 |  | 7.7 kB | BREXAL Error Tracking, Breadcrumbs, Request Context & Monitoring SDK |
+| 2026-12-26 05:45:19 | [iva2k-site-hosting](https://pypi.org/project/iva2k-site-hosting/) | 1.0.0 |  | 268.3 kB | Deploy and operate static sites behind Traefik and Apache |
+| 2026-12-26 05:45:46 | [watch-until](https://pypi.org/project/watch-until/) | 0.1.0 | Philip Bui <phi.bui@nyu.edu> | 37.5 kB | Wait for something in the background and end with one line that says how it end… |
+| 2026-12-26 05:47:42 | [ai-reviewkit](https://pypi.org/project/ai-reviewkit/) | 0.1.0 |  | 123.7 kB | Model routing, cost previews and optional verified memory for coding agents |
+| 2026-12-26 05:47:55 | [anime365-cli](https://pypi.org/project/anime365-cli/) | 0.2.1 | gridness | 246.9 kB | AI-first Anime365 (Smotret-Anime) and AniList CLI, 2-way sync daemon, public su… |
+| 2026-12-26 05:48:57 | [safari-cli](https://pypi.org/project/safari-cli/) | 0.2.1 | gridness | 204.0 kB | AI-first CLI for controlling live macOS Safari via JXA and Typer |
+| 2026-12-26 05:51:42 | [cenini-engine](https://pypi.org/project/cenini-engine/) | 0.0.1 |  | 181.2 kB | Cenini image generation engine: model catalog, prompt pipeline, image providers… |
+| 2026-12-26 05:51:53 | [rl-controlbench](https://pypi.org/project/rl-controlbench/) | 1.12.0 | RL-ControlBench Contributors | 1.5 MB | Reproducible robustness evaluation and visualization for reinforcement learning… |
+| 2026-12-26 05:52:00 | [cenini-local](https://pypi.org/project/cenini-local/) | 0.0.1 |  | 696.9 kB | Cenini image generation on your own computer, with your own provider keys, as a… |
+| 2026-12-26 05:55:22 | [dekobon-tree-sitter-perl](https://pypi.org/project/dekobon-tree-sitter-perl/) | 2.0.0 |  | 7.5 MB | Perl grammar for Tree-sitter |
+| 2026-12-26 06:03:31 | [jarvis-dedup](https://pypi.org/project/jarvis-dedup/) | 0.3.0 | Abhijit Chaudhry <abhijit.cha… | 180.2 kB | Privacy-preserving duplicate and near-duplicate detection for documents, with O… |
+| 2026-12-26 06:03:52 | [karu-teams](https://pypi.org/project/karu-teams/) | 0.0.6 | Anto Subash <antosubash@live.… | 204.5 kB | Teams, roles and permissions for Karu apps |
+| 2026-12-26 06:05:47 | [arithseal](https://pypi.org/project/arithseal/) | 0.1.2 | Dico Angelo | 203.2 kB | Cross-silicon matrix-core fingerprinting, hole-free Radix-16 Q32 arithmetic, ma… |
+| 2026-12-26 06:07:16 | [pytest-rigproof](https://pypi.org/project/pytest-rigproof/) | 0.1.0 |  | 109.4 kB | Tamper-evident sealed pytest runner to prevent AI coding agent reward hacking |
+| 2026-12-26 06:08:36 | [denn-computer-use](https://pypi.org/project/denn-computer-use/) | 0.1.0 | Denn Liang | 181.9 kB | Accessibility-tree-first computer use for AI agents (eyes and hands, no model i… |
+| 2026-12-26 06:09:14 | [seamforge](https://pypi.org/project/seamforge/) | 0.5.0 | Dico Angelo | 683.4 kB | Formal-to-Physical Counterexample-Guided Scientific Compiler Across Continuum P… |
+| 2026-12-26 06:09:38 | [dovetail-sync](https://pypi.org/project/dovetail-sync/) | 2.0.1 | Joe Gaudet <joe@joegaudet.com> | 119.1 kB | The Python server of Dovetail: the protocol, rooms, the store feed, the doc rel… |
+| 2026-12-26 06:10:08 | [ctp-protocol](https://pypi.org/project/ctp-protocol/) | 0.1.0 |  | 14.2 MB | Local reversible context packing and privacy filters |
+| 2026-12-26 06:10:39 | [pinforge-qec](https://pypi.org/project/pinforge-qec/) | 1.6.0 | Dico Angelo | 514.5 kB | Autonomous cross-silo R&D compiler with orthogonal filtering, metastable Pareto… |
+| 2026-12-26 06:13:08 | [faradeye](https://pypi.org/project/faradeye/) | 0.10.0 | Mohamoud Ali, Drew Maatman | 3.0 MB | Power and signal integrity for PCBs in 3D: DC IR drop, thermal, PDN impedance,… |
+| 2026-12-26 06:18:07 | [yamlkeep](https://pypi.org/project/yamlkeep/) | 0.1.0 | Ahmad Hilani | 2.3 MB | Change one value in a YAML file and get a one-line diff. Comments, quotes and s… |
+| 2026-12-26 06:18:40 | [garim](https://pypi.org/project/garim/) | 0.1.0 | colamong | 117.0 kB | Mask Korean personal data and secrets in LLM input and streaming output |

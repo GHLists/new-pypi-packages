@@ -1,0 +1,30 @@
+created_at,package,version,author,license,size,summary
+2026-12-26T05:25:26Z,tabletopcv,0.21.0,,Apache-2.0,1467523,Universal open-source card detection and recognition for trading-card game video.
+2026-12-26T05:25:45Z,younesa,0.1.0,Younesa,MIT,23055,"Python client for Younesa: US SEC EDGAR filings, XBRL financial statements, point-in-time restatements, ratios, screener, ownership filings, daily prices, macro series and GPU rental prices"
+2026-12-26T05:27:09Z,younesa-mcp,0.1.0,Younesa,MIT,16383,"Connect Claude, ChatGPT, Cursor or any MCP client to Younesa, the hosted MCP server for US SEC EDGAR filings and stock data."
+2026-12-26T05:30:46Z,langchain-memora-checks,0.1.0,,Apache-2.0,9376,"Retrieval regression testing for LangChain: record what a retriever or chain returns, then see which questions lost their source after a change"
+2026-12-26T05:36:15Z,tieba-search,0.1.0,infinityf4p,GPL-3.0-only,188527,给 AI 用的百度贴吧检索 MCP：搜帖、找吧、看吧内列表、读帖、读楼中楼。非官方，只读，不用登录。
+2026-12-26T05:37:43Z,cloudy-email,0.1.0,Cloudy.Email,MIT,13438,"Cloudy.Email Python SDK for email simulation, delivery, lists and contacts"
+2026-12-26T05:41:10Z,survx,1.0.0,Habib Ezzatabadipour <habibezati@outlook.com>,GPL-3.0-or-later,29505394,"Survival and competing-risks analysis: estimation, regression, absolute risks, validation of predictions, trial design and simulation"
+2026-12-26T05:43:49Z,brexal,0.1.0,,,7686,"BREXAL Error Tracking, Breadcrumbs, Request Context & Monitoring SDK"
+2026-12-26T05:45:19Z,iva2k-site-hosting,1.0.0,,MIT,268317,Deploy and operate static sites behind Traefik and Apache
+2026-12-26T05:45:46Z,watch-until,0.1.0,Philip Bui <phi.bui@nyu.edu>,Apache-2.0,37453,Wait for something in the background and end with one line that says how it ended
+2026-12-26T05:47:42Z,ai-reviewkit,0.1.0,,MIT,123749,"Model routing, cost previews and optional verified memory for coding agents"
+2026-12-26T05:47:55Z,anime365-cli,0.2.1,gridness,LicenseRef-KPLNC-1.0,246941,"AI-first Anime365 (Smotret-Anime) and AniList CLI, 2-way sync daemon, public subtitle/FTS5 toolkit, and bundled agent skill"
+2026-12-26T05:48:57Z,safari-cli,0.2.1,gridness,LicenseRef-KPLNC-1.0,204048,AI-first CLI for controlling live macOS Safari via JXA and Typer
+2026-12-26T05:51:42Z,cenini-engine,0.0.1,,AGPL-3.0-only,181212,"Cenini image generation engine: model catalog, prompt pipeline, image providers and MCP shell"
+2026-12-26T05:51:53Z,rl-controlbench,1.12.0,RL-ControlBench Contributors,MIT,1520021,Reproducible robustness evaluation and visualization for reinforcement learning and classical control policies.
+2026-12-26T05:52:00Z,cenini-local,0.0.1,,AGPL-3.0-only,696891,"Cenini image generation on your own computer, with your own provider keys, as an MCP server"
+2026-12-26T05:55:22Z,dekobon-tree-sitter-perl,2.0.0,,MIT,7501755,Perl grammar for Tree-sitter
+2026-12-26T06:03:31Z,jarvis-dedup,0.3.0,Abhijit Chaudhry <abhijit.chaudhry@seclore.com>,MIT,180237,"Privacy-preserving duplicate and near-duplicate detection for documents, with OCR, storing only irreversible fingerprints"
+2026-12-26T06:03:52Z,karu-teams,0.0.6,Anto Subash <antosubash@live.com>,MIT,204467,"Teams, roles and permissions for Karu apps"
+2026-12-26T06:05:47Z,arithseal,0.1.2,Dico Angelo,Apache-2.0,203168,"Cross-silicon matrix-core fingerprinting, hole-free Radix-16 Q32 arithmetic, margin-gated LLM escalation, and Ed25519/Merkle determinism receipts."
+2026-12-26T06:07:16Z,pytest-rigproof,0.1.0,,MIT,109411,Tamper-evident sealed pytest runner to prevent AI coding agent reward hacking
+2026-12-26T06:08:36Z,denn-computer-use,0.1.0,Denn Liang,MIT,181891,"Accessibility-tree-first computer use for AI agents (eyes and hands, no model inside)"
+2026-12-26T06:09:14Z,seamforge,0.5.0,Dico Angelo,Apache-2.0,683384,Formal-to-Physical Counterexample-Guided Scientific Compiler Across Continuum Physics and Fault-Tolerant Quantum Codes
+2026-12-26T06:09:38Z,dovetail-sync,2.0.1,Joe Gaudet <joe@joegaudet.com>,MIT,119087,"The Python server of Dovetail: the protocol, rooms, the store feed, the doc relay, awareness and notifications, as an ASGI app with WebSocket, SSE and Socket.IO."
+2026-12-26T06:10:08Z,ctp-protocol,0.1.0,,MIT OR Apache-2.0,14172971,Local reversible context packing and privacy filters
+2026-12-26T06:10:39Z,pinforge-qec,1.6.0,Dico Angelo,MIT,514544,"Autonomous cross-silo R&D compiler with orthogonal filtering, metastable Pareto search, and Ed25519/Merkle experiment ledgers."
+2026-12-26T06:13:08Z,faradeye,0.10.0,"Mohamoud Ali, Drew Maatman",GPL-3.0-or-later,3012439,"Power and signal integrity for PCBs in 3D: DC IR drop, thermal, PDN impedance, coupled noise and eye diagrams, as a KiCad plugin or standalone"
+2026-12-26T06:18:07Z,yamlkeep,0.1.0,Ahmad Hilani,MIT,2322206,"Change one value in a YAML file and get a one-line diff. Comments, quotes and spacing stay byte for byte the same."
+2026-12-26T06:18:40Z,garim,0.1.0,colamong,Apache-2.0,117025,Mask Korean personal data and secrets in LLM input and streaming output
