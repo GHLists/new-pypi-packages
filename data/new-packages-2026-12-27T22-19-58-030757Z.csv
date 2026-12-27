@@ -1,0 +1,57 @@
+created_at,package,version,author,license,size,summary
+2026-12-27T21:19:32Z,aiogram-calendar-buttons,0.1.0,Igor,MIT,149946,"Typed, configurable inline date-picker calendar for aiogram 3"
+2026-12-27T21:21:12Z,repomoor,0.3.2,Karan Pandya,"MIT License Copyright (c) 2026 Karan Pandya Permission is hereby granted, free of charge, to any pe…",198041,"See which instruction files (AGENTS.md, CLAUDE.md, Cursor rules, Copilot instructions) each AI coding agent really reads, and find the broken ones"
+2026-12-27T21:22:05Z,typesbase,0.1.0,Abbas Faramarzi <abbasfaramarzi068@gmail.com>,MIT,1977583,"A Python utility library for working with data types, mappings, sets, conversion, hashing, chaining, and navigation."
+2026-12-27T21:23:12Z,zurihub,0.1.0,,MIT,5835,Official ZuriHub server SDK for Python
+2026-12-27T21:23:43Z,supply-chain-networks,0.3.0,Elioth Sanabria,Apache-2.0,301224,Large-scale supply chain simulation and disruption analysis in Python for multi-tier supplier networks
+2026-12-27T21:27:10Z,myopenfund-central-bank-corpus,0.1.0,Marc Jeulin,MIT AND CC-BY-4.0,8949244,"List and download 40,000 official documents of 61 central banks: decisions, minutes, speeches, working papers, reports."
+2026-12-27T21:28:46Z,llm-finops,0.1.1,Anuj Agrawal,MIT,24626,"Compare, estimate, and optimize LLM API costs across multiple AI providers."
+2026-12-27T21:30:22Z,otaf,0.3.0,"""Kristof Attila S."" <ksimady@sigma-clermont.fr>",MIT,361116,OTAF : Open (mechanical) tolerance analysis framework - A comprehensive framework for modeling 3 dimensional overconstrained mechanical assemblies and doing statistical tolerance analysis.
+2026-12-27T21:31:34Z,depbisect-cli,0.5.0,,MIT,62524,Isolate dependency regressions with real test-driven delta debugging
+2026-12-27T21:32:35Z,forward-laplacian-torch,0.1.0,Ole Morten Gården,MIT,57043,Forward-mode Laplacians and damped Gauss-Newton optimisation for second-order PDEs and PINNs in PyTorch
+2026-12-27T21:32:36Z,nester-naz,1.0.0,,,2589,A simple printer of nested lists
+2026-12-27T21:33:01Z,raspberryjuice,3.0.0,RaspberryJuice contributors,Apache-2.0,33542,"A friendly, typed Python client for the RaspberryJuice Minecraft plugin (mcpi protocol) - great for teaching Python with Minecraft."
+2026-12-27T21:33:02Z,raspberryjuice-mcpi,0.1.0,RaspberryJuice contributors,Apache-2.0,38027,"A modern, typed, drop-in mcpi library so classic Minecraft-Pi curriculum runs against RaspberryJuice on current Minecraft."
+2026-12-27T21:33:50Z,fedramp-lint,0.2.0,Jack Hansen,Apache-2.0,324832,Lint FedRAMP 20x machine-readable package files and get plain-English findings.
+2026-12-27T21:35:45Z,agentux-kit,0.3.0,Sarvesh Khodwe,,2863980,Inspect coding sessions and compare task-level outcomes with AgentUX Kit
+2026-12-27T21:36:15Z,matador-chat,0.1.1,,MIT,35657,Unofficial async library for bots on Matador (matador.chat)
+2026-12-27T21:37:49Z,behavelock,0.1.0,Mark Mansour,MIT,73772,"Regression tests for LLM agents: record model calls and tool runs once, replay them deterministically in CI, and assert on behavior."
+2026-12-27T21:38:15Z,solidtony-psync,0.0.0,solidtony,"MIT License Copyright (c) 2023 solidtony Permission is hereby granted, free of charge, to any perso…",6955276,Cross-platform file synchronization CLI and Python bindings with pluggable storage backends
+2026-12-27T21:38:28Z,audacity-studio-mcp,0.1.0,Yashkumar Navadiya,MIT,24442,Token-efficient Model Context Protocol (MCP) server for Audacity (mod-script-pipe + headless FFmpeg/SoX audio engine)
+2026-12-27T21:38:30Z,kdenlive-studio-mcp,0.1.0,,MIT,22860,Token-efficient Model Context Protocol (MCP) server for Kdenlive & MLT video editing
+2026-12-27T21:38:41Z,krita-studio-mcp,0.1.0,,MIT,25087,Model Context Protocol (MCP) server and live GUI bridge plugin for Krita
+2026-12-27T21:39:22Z,ovos-tv-provider-dk-regions,0.1.0a1,emkay-voice,Apache-2.0,57909,"Danish regional television, live, for ovos-skill-tv: TV 2 Fyn, TV2 Bornholm, TV 2 Kosmopol, tvSyd and TV2 Østjylland. Off until you have read the terms."
+2026-12-27T21:41:27Z,shinas-marketing-analytics-mcp,0.1.0,Shinas AR,MIT,25959,"Read-only MCP reports for Meta Ads, Google Analytics, Google Ads and Search Console"
+2026-12-27T21:41:43Z,svt-render,0.0.1,Ali Albazroun <aia@illinois.edu>,MIT,19809277,Python software for scientific visualizations and renderings.
+2026-12-27T21:44:15Z,solidtony-psync-plugin-gitlab,1.0.0,solidtony,"MIT License Copyright (c) 2023 solidtony Permission is hereby granted, free of charge, to any perso…",9023841,GitLab Generic Package Registry filesystem plugin for psync
+2026-12-27T21:45:11Z,winnotch,2.5.0,,,473598,"A small notch at the top of your Windows screen: one task at a time, with Claude Code one click away"
+2026-12-27T21:47:04Z,massnaijaz-kasauti,0.1.0,Massna Ijaz,MIT,183436,RAG hallucination detection in Python without an LLM or API key: checks every sentence of an answer against its passages. By Massna Ijaz.
+2026-12-27T21:47:51Z,solidtony-psync-plugin-artifactory,1.0.0,solidtony,"MIT License Copyright (c) 2023 solidtony Permission is hereby granted, free of charge, to any perso…",9008936,JFrog Artifactory Generic Repository filesystem plugin for psync
+2026-12-27T21:47:53Z,libreoffice-studio-mcp,0.1.0,Yashkumar Navadiya,MIT,17746,"Token-efficient Model Context Protocol (MCP) server for LibreOffice headless conversion, document creation, and OOXML inspection"
+2026-12-27T21:47:56Z,pkes-alg,0.0.3,Pawel Kaminski <p.kaminski@pkes.pl>,MIT,130102,Algorithm to solve 3sat expressions
+2026-12-27T21:48:01Z,hyperghost,0.13.0,,MIT OR Apache-2.0,61988136,"Execution simulator for Hyperliquid's order-by-order (L4) book: replay your own node's files or the Oxford L4 dataset, verified against L4 checkpoints, with exact queue position and simulated fills"
+2026-12-27T21:48:03Z,imagemagick-mcp,0.1.0,Yashkumar Navadiya,MIT,17609,"Token-efficient Model Context Protocol (MCP) server for ImageMagick image processing, thumbnails, GIFs, and batch compositing"
+2026-12-27T21:50:21Z,nuhlis,1.0,Dr. Ango Fomuso Ekellem,,101663,"Lights, sensors, motors and robots in simple words, for Arduino, ESP32, mBot and smart house kits"
+2026-12-27T21:50:54Z,pr-collector,0.1.1,,Apache-2.0,227414,"Archive merged GitHub pull requests, reviews, comments and diffs as JSON and Markdown."
+2026-12-27T21:51:27Z,skill-share-client,0.3.1,,Apache-2.0,12348,Install verified releases from a Skill-Share deployment
+2026-12-27T21:52:26Z,agentlens-collector,0.1.0,AgentLens contributors,Apache-2.0,26323,"Local AI usage reports for Claude Code, Codex and Cursor, with optional AgentLens team sync"
+2026-12-27T21:52:35Z,pesarail,1.0.0,PesaRail Technologies Ltd,MIT,3433,Official Python SDK for PesaRail non-custodial Kenyan payment orchestration APIs.
+2026-12-27T21:53:03Z,kamerton,0.1.2,Kernadium,Apache-2.0 AND MIT,776157,"Readable reference implementation of a small neural network, from the Kamerton project (preview)"
+2026-12-27T21:54:04Z,stashcc,1.0.0,elkhaff,MIT,9395,"Python client for stash.cc.cd — free anonymous file sharing, no signup, expiring links. Klien Python untuk stash.cc.cd."
+2026-12-27T21:57:19Z,ccnav,0.1.0,Francisco Cachón,MIT,65820,"Browse, pin and resume your Claude Code sessions from the terminal"
+2026-12-27T21:59:13Z,molly-os,0.1.0,CoreLabs,MIT,9036,Thin Python SDK for the Molly OS OpenAI-compatible API
+2026-12-27T21:59:32Z,xtr-warp-rs-cuda,3.0.0,Pau Montserrat <pau.mopuig@gmail.com>,,5335625,XTR-Warp
+2026-12-27T22:01:17Z,btrfs-mcp,0.1.0,Yashkumar Navadiya,MIT,10308,"Token-efficient Model Context Protocol (MCP) server for Btrfs filesystems (usage, subvolumes, snapshots, scrub, device stats)"
+2026-12-27T22:01:21Z,tcpdump-mcp,0.1.0,Yashkumar Navadiya,MIT,10114,"Token-efficient Model Context Protocol (MCP) server for tcpdump (interface discovery, bounded packet capture, and .pcap inspection)"
+2026-12-27T22:01:31Z,ghostscript-mcp,0.1.0,Yashkumar Navadiya,MIT,12506,"Token-efficient Model Context Protocol (MCP) server for Ghostscript (PDF/PS compression, merging, splitting, rasterizing, PDF/A)"
+2026-12-27T22:01:34Z,beets-fakelossless,0.1.0,,MIT,13554919,beets plugin: warn about lossless files made from lossy or 16-bit sources
+2026-12-27T22:02:40Z,typst-mcp,0.1.1,Yashkumar Navadiya,MIT,10427,"Token-efficient Model Context Protocol (MCP) server for Typst (compile .typ to PDF/PNG/SVG, inline markup compilation, and templates)"
+2026-12-27T22:02:40Z,wireguard-mcp,0.1.0,Yashkumar Navadiya,MIT,10665,"Token-efficient Model Context Protocol (MCP) server for WireGuard VPN (mesh status, peers, keygen, and config generation)"
+2026-12-27T22:03:26Z,byeclaude,0.1.0,,"MIT License Copyright (c) 2026 ByeClaude contributors Permission is hereby granted, free of charge,…",71770,Audit and remove Claude co-author attribution from Git history.
+2026-12-27T22:07:44Z,playlistinator,1.0.1,Brenden Naumovski <bnaumovski@proton.me>,,46052,A m3u playlist generator that can match your tracks and let you know what's missing.
+2026-12-27T22:11:18Z,fitq-rs,0.1.0,Niko,Apache-2.0,935093,"Zero-dependency Rust decoder for the FITQ 2.0 trellis-quantization format (0.5-6.0 bpw): bit-exact FP32/INT8 decode, runtime AVX2/AVX-512/NEON SIMD with a scalar fallback, C ABI and Python bindings.…"
+2026-12-27T22:12:57Z,agent-cleave,0.1.0,anfreire,MIT,36564,"One command that runs any job and shares the machine's CPU, memory and GPU between all of them"
+2026-12-27T22:14:28Z,boxmyagent,0.1.0a6,MVPLAB AI,Apache-2.0,30639,"Python SDK for self-hosted BoxMyAgent sandboxes, test reports and reinforcement learning"
+2026-12-27T22:16:17Z,atb-market-api,0.2.0,Artur Lys,MIT,83398,"Неофіційний Python-клієнт і CLI для АТБ: ціни, акції, залишки, кошик. Unofficial ATB Market (Ukraine) API client: prices, stock, promos, cart, pickup."
+2026-12-27T22:16:26Z,atb-mcp,0.2.0,Artur Lys,MIT,51624,"АТБ у Claude: ціни, акції, залишки, список під бюджет, кошик, самовивіз. MCP server for ATB Market, Ukraine: live prices, stock, promos, cart, pickup."
+2026-12-27T22:18:21Z,gtd-core,0.1.17,,,2792,
