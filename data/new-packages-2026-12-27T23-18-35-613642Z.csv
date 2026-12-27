@@ -1,0 +1,34 @@
+created_at,package,version,author,license,size,summary
+2026-12-27T21:28:42Z,snodo-tracker-notion,0.41.0,,,30715,Notion tracker plugin for Snodo
+2026-12-27T22:19:55Z,omxcore,1.0.0,Abhishek Sreesaila <abhisheksreesaila@users.noreply.github.com>,MIT AND LicenseRef-Modular-MAX-License,12524972,"omxcore: native Mojo SQL, Arrow, and GPU compute engine (CUDA & Apple Metal) with a zero-dependency Python front-end."
+2026-12-27T22:22:25Z,finpii,0.2.0,,Apache-2.0,199940,"Find and grade personal data in finance, e-commerce and crypto documents (Korea, Singapore, UK, US)"
+2026-12-27T22:22:56Z,compkeeper,0.1.0,James Liebel,Apache-2.0,99088,"Let your AI agent run your Kaggle competition without burning your submissions: guarded submits, leaderboard history, MCP server."
+2026-12-27T22:24:49Z,isds-mcp,0.1.1,Vojtěch Říha,MIT,59619,"MCP server and Python library for Czech data boxes (ISDS, datové schránky)"
+2026-12-27T22:25:52Z,pulumi-pantech,0.1.0,,Apache-2.0,686596,A Pulumi package for creating and managing Pantech cloud resources.
+2026-12-27T22:28:41Z,denguedata,0.1.0,Renzo Enrique Diaz Bautista,MIT,2739480,"A curated collection of 27 open dengue datasets for data analysis, statistical modeling, and epidemiological research."
+2026-12-27T22:32:40Z,zram-page-reclaim-tuner-cli,1.0.0,,,3298,ZRAM_Page_Reclaim_Tuner_CLI
+2026-12-27T22:33:01Z,kde-wayland-clipboard-guard-cli,1.0.0,,,3375,KDE_Wayland_Clipboard_Guard_CLI
+2026-12-27T22:33:04Z,podman-quadlet-health-auditor,1.0.0,,,3318,Podman_Quadlet_Health_Auditor
+2026-12-27T22:34:31Z,githubgraph,0.1.1,,MIT,20345,Snapshot GitHub repository access in SQLite and compare permissions offline
+2026-12-27T22:37:11Z,llmlint-ui-cli,0.4.30,,MIT,15644242,"Browse llmlint's rules, runs and rule history in a browser, and mount the API behind it in a server of your own."
+2026-12-27T22:37:12Z,oryxllmeval,26.12.27,Oryx Intelligence LLC <dev@oryxintel.com>,MIT,146766,"Cheap, durable LLM evals: free and local, every arm cached so re-runs pay only for what changed, with confidence intervals and a verdict."
+2026-12-27T22:37:39Z,django-dynamodb,0.1.0a1,,MIT,86505,A Django database backend for DynamoDB
+2026-12-27T22:37:50Z,puskra,0.3.0,"""Дмитрий (Dimkvin)"" <dimkvin@ya.ru>",MIT,489969,"Запуск, сборка и публикация Python-проектов / Run, build and publish Python projects with uv"
+2026-12-27T22:41:54Z,thegeodesy,0.0.1,Ilya Oshchepkov,MIT,55106,Basic algorithms for geodesy and related fields
+2026-12-27T22:43:23Z,mosaic-sandbox-agentenv,0.15.12,Mosaic,Apache-2.0,12788,Mosaic Sandbox as a sandbox provider for Scale AI's AgentEnv
+2026-12-27T22:47:00Z,gpt-researcher-serpwiz,0.1.0,SerpWiz <info@serpwiz.com>,MIT,11737,GPT Researcher retriever plugin for SerpWiz Google Search.
+2026-12-27T22:47:10Z,serpwiz-haystack,0.1.0,SerpWiz <info@serpwiz.com>,Apache-2.0,34923,Haystack integration for SerpWiz Google Search and Google Maps
+2026-12-27T22:49:36Z,plainllm,0.4.0,,MIT,150599,"An idiomatic, zero-dependency Python LLM library inspired by RubyLLM."
+2026-12-27T22:51:29Z,snodo-tracker-linear,0.41.0,,,29007,Linear tracker plugin for Snodo
+2026-12-27T22:52:23Z,studytext-ops,0.1.1,Yihan Wang <wyh13@example.com>,"MIT License Copyright (c) 2026 Yihan Wang Permission is hereby granted, free of charge, to any pers…",10598,面向中文学习场景的字符处理工具包（实验10发布作品）
+2026-12-27T22:52:48Z,improc-mcp,0.1.0,Reilly J. Perovich,Apache-2.0,336587,ImProc (microscope vendor files to verified OME-TIFF) as a Model Context Protocol server
+2026-12-27T22:53:46Z,syncdirector,0.0.1,Ryan Chapin <rchapin@nbinteractive.com>,"This software is released under the Revised BSD License. Copyright (c) 2019-2026, Ryan Chapin, http…",107776,A tool to orchestrate rsyncing of data between multiple machines and instances of syncdirector
+2026-12-27T22:55:22Z,sw-aero-mcp,0.1.0,Mohmedsafwan,MIT,774804,"MCP server for SolidWorks: wings, fuselages, surfaces, mates, materials, drawings and aircraft sizing, driven by an AI agent."
+2026-12-27T22:57:56Z,mempalace-lancedb,0.2.0,"Six After, Inc",Apache-2.0,55217,A LanceDB storage backend for MemPalace.
+2026-12-27T22:59:10Z,massnaijaz-fehrist,0.1.0,Massna Ijaz,MIT,90891,"Full-text search for Notion in Python: searches the text inside pages, offline, from an export zip or the API, with an MCP server. By Massna Ijaz."
+2026-12-27T23:03:07Z,gtd-toolkit,0.1.17,,,2826,
+2026-12-27T23:08:03Z,syncdirector-deploy,0.0.1,Ryan Chapin <rchapin@nbinteractive.com>,"This software is released under the Revised BSD License. Copyright (c) 2019, Ryan Chapin, https//:w…",47740,Deployment tools for syncdirector
+2026-12-27T23:09:01Z,dev-tools-mcp,0.4.1,David Evaristo,MIT,66120,"Sandboxed MCP server providing filesystem, live code search (ripgrep/glob), git, terminal, dependency, and observability tools."
+2026-12-27T23:09:10Z,myonepin,0.1.0,MyOnePin,MIT,39815,Python SDK for MyOnePin agent integrations.
+2026-12-27T23:12:42Z,git-webui,0.0.0,Casper da Costa-Luis <casper.dcl@physics.org>,MPL-2.0,65252,Browser-based git mergetool/difftool
+2026-12-27T23:18:15Z,neuronpool,0.1.0,Danny Mota,MIT,24153,"Ask open models on your own computers, your pool's or the network's, and manage pools, computers and keys."
