@@ -1,0 +1,42 @@
+created_at,package,version,author,license,size,summary
+2026-12-27T02:29:08Z,wolves,0.1.3,Lupum <hello@lupum.io>,MIT OR Apache-2.0,2818807,"Deterministic fail-closed policy kernel for agents: capabilities, egress, taint, leases, gates, and delegation"
+2026-12-27T02:30:17Z,rezio,0.1.0,,MIT,16543116,Production multi-provider terminal agent CLI (Python CLI + PyO3/Maturin Rust core)
+2026-12-27T02:31:23Z,error-metrics,0.2.0,Chayan Roychoudhury,MIT,799136,Statistical error metrics for predictions and observations
+2026-12-27T02:31:24Z,docker-slim-doctor,0.1.0,Manas Jena,MIT,27448,"Analyze a Dockerfile for image bloat, security risk and cache waste — score, waste estimate, fix per finding, HTML report. No Docker daemon needed."
+2026-12-27T02:34:36Z,vllm-automantis,0.1.0,vllm-automantis contributors,MIT,25130,Hardware-agnostic hysteresis controller for adaptive vLLM worker concurrency
+2026-12-27T02:38:44Z,quantum-lightning,0.5.0,,Apache-2.0,890280,Quantum cryptanalysis risk and post-quantum migration platform
+2026-12-27T02:39:34Z,idemcore-weave,0.1.0,Idemcore <dev@idemcore.net>,Apache-2.0,61270,"W&B Weave tracing, call metadata, and evaluation scoring integration for Idemcore inference with signed receipt verification."
+2026-12-27T02:39:39Z,idemcore-helicone,0.1.0,Idemcore <dev@idemcore.net>,Apache-2.0,57586,Helicone gateway and observability logging integration for Idemcore inference with signed receipt verification.
+2026-12-27T02:39:44Z,idemcore-portkey,0.1.0,Idemcore <dev@idemcore.net>,Apache-2.0,67228,Portkey AI Gateway and observability integration for Idemcore inference with signed receipt verification.
+2026-12-27T02:39:49Z,idemcore-guardrails,0.1.0,Idemcore <dev@idemcore.net>,Apache-2.0,60435,Guardrails AI structured-validation wrapper for Idemcore inference with signed receipt verification.
+2026-12-27T02:41:34Z,lockfile-time-machine,0.1.0,Manas Jena,MIT,25268,"Diff two lockfiles and score supply-chain risk: tampered hashes, typosquats, install scripts, source moves, major jumps"
+2026-12-27T02:41:45Z,efect,0.1.1,Matthias König,MIT,16305537,EFECT: the reproducibility of stochastic simulations by the empirical characteristic function equality convergence test
+2026-12-27T02:45:21Z,statemap,0.1,Souheil Chelfouh <trollfot@gmail.com>,ZPL-2.1,21164,"Workflows: states, and transitions guarded by constraints"
+2026-12-27T02:46:11Z,package-pypi-1,0.0.0.dev0,,,2164,Reserved name
+2026-12-27T02:49:44Z,libravdb,1.6.56,LibraVDB Team,,40320490,Python SDK for LibraVDB
+2026-12-27T02:50:14Z,peeks,0.1.0,World's Smallest Studio,MIT OR Apache-2.0,68955,"A little pixel face for every person, made from their email or user id. The same on the web, in Rust and in Python."
+2026-12-27T02:51:56Z,diavlos,0.1.0,Yiannis Papadopoulos,Apache-2.0,369548,"Crash-safe local and remote sessions in Docker, tmux, and dtach, with recovery and cleanup"
+2026-12-27T02:52:48Z,prompt-regression-lab,0.1.0,Manas Jena,MIT,39019,"Compare prompt variants, score outputs, and catch drift/regressions against a baseline"
+2026-12-27T02:53:14Z,shiftkit,0.1.0,Biringanine Destin,MIT,43514,Simulate and measure domain shift in images.
+2026-12-27T02:53:18Z,wisen-airflowxcomguard,0.1.0,"Kannan Wisen (Kannan Subash), Gym Prathap",MIT,186992,"Finds oversized, unserializable and sensitive Apache Airflow XCom payloads before they are pushed. TaskFlow decorator, CLI and DAG linter, no dependencies."
+2026-12-27T02:53:53Z,so-there-i-was,0.1.0,,,1321654,Create and present stories on an interactive globe with the so-there-i-was command.
+2026-12-27T02:56:45Z,swarm-coordinator,0.1.0,Brandon Himpfen,MIT,19720,Multi-UAV coordination primitives for simulation and research workflows.
+2026-12-27T02:59:03Z,rootcause-log-detective,0.1.0,Manas Jena,MIT,36001,"Cluster log errors, score root-cause candidates, render an incident timeline"
+2026-12-27T02:59:43Z,urim-search,0.1.3,Dylan Shade,MIT,18219632,"Offline, portable, zero-ML deterministic Scripture search engine (native Rust C-FFI + pre-aligned BSB/KJV bundle, zero runtime dependencies)."
+2026-12-27T03:00:13Z,whytls,0.1.2,jeeleonard9-art,MIT,233643,"Read-only CLI that explains why the same HTTPS URL works in your browser but fails in curl, git, pip, and Node — comparing proxy decisions, NO_PROXY rules, and CA trust stores side by side."
+2026-12-27T03:01:05Z,demurely,0.1.0,,MIT,14171,Resolve secret references in dotenv files
+2026-12-27T03:02:13Z,izimarket,0.1.0,zelenkalgbt,MIT,112662,"Explicit, typed Python SDK for the IziMarket Seller Public API."
+2026-12-27T03:02:17Z,verdictdelta,0.1.0a3,Sandeep Bandakinddi,,48287,Compare agent and policy releases against expected decisions and observed effects
+2026-12-27T03:03:14Z,amberscope,1.0.0,piskuliche <piskulichz@gmail.com>,MIT,600293,"Trajectory analysis worknodes, artifacts, and flows built on top of amberstudio"
+2026-12-27T03:04:04Z,norr,0.3.1,,MIT,986781,"Norr — Dê norte aos seus dados: contratos zero-config, quarentena e copiloto Polars/DuckDB + MCP"
+2026-12-27T03:04:10Z,quadrafiles,1.0.0,John Donaghy,MIT,1436626,A cross-backend file manager built on quadraui's Python bindings — the same code runs in the terminal (TUI) and as a native desktop window.
+2026-12-27T03:04:34Z,oauthx.bases,1.0.0a1,Cochise Ruhulessin <cochiseruhulessin@gmail.com>,,6803,Base classes for OAuth 2.x implementations
+2026-12-27T03:05:49Z,oauthx.core,1.0.0a1,Cochise Ruhulessin <cochiseruhulessin@gmail.com>,,2849,Core OAuth 2.x implementation
+2026-12-27T03:07:03Z,whyisitslow,0.1.0,,MIT,50795,Zero-dependency live process-tree and AI-agent leak diagnostics for macOS and Linux.
+2026-12-27T03:07:13Z,stareys,0.1.0,Stareys contributors,MIT,634200,Python library for WhatsApp.
+2026-12-27T03:14:46Z,videolint,0.1.1,Duy1312,MIT,2430807,"Fix what TikTok, Reels and Shorts will hide or break in your rendered video, and show the before and after."
+2026-12-27T03:15:21Z,filetweek,0.1.0,Kaiwalya Kshirsagar,MIT,22967,Safe offline file comparison and rule-based replacement for folders
+2026-12-27T03:18:03Z,ministry-of-silly-docs,0.1.0,Kohl Jary,"# Hippocratic License 3.0 **Copyright 2026 Kohlbern Jary** Permission is hereby granted, free of ch…",37900,Make technical documents funnier without making them wronger. Every translation gets a blind fidelity check.
+2026-12-27T03:19:58Z,Compio,0.1.0,Fantix King <fantix.king@gmail.com>,Apache-2.0 OR MulanPSL-2.0,75222,An asyncio event loop implementation powered by Rust's compio.
+2026-12-27T03:20:21Z,nomorindonesia,0.1.0,,MIT,7766,"Rapikan nomor HP Indonesia ke format lokal, +62, dan link wa.me, tanpa dependensi"
+2026-12-27T03:20:49Z,thumbready,0.1.0,Henrik Reusch,MIT,66377,Check a website with real touches in real iOS Safari
