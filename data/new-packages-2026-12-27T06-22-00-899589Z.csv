@@ -1,0 +1,33 @@
+created_at,package,version,author,license,size,summary
+2026-12-27T05:23:02Z,genro-localization,0.1.0,,Apache-2.0,69575,Genro localization library
+2026-12-27T05:24:19Z,noteflow-cli,0.1.1,Seahill Studio,MIT,19160144,Standalone CLI and Python API to validate and render NoteFlow (.noteflow) scores to OGG and WAV.
+2026-12-27T05:25:35Z,raptorqr,0.1.0,raptorqr contributors,MIT,90903,Wire-compatible Python library and terminal CLI for RaptorQR animated-QR transfers
+2026-12-27T05:27:30Z,dsatool,1.0.1,K Basanth,,7545,Making dsa easy for python users
+2026-12-27T05:27:55Z,iaiso-integrations,0.1.0,SmartTasks Lab,Apache-2.0,32597,"Snap-in governance for AI agent frameworks (MCP, LangChain, ...) and the IAIso Layer-0 governor: fail-closed consent, pressure, and a tamper-evident audit at each framework's native extension point,…"
+2026-12-27T05:33:03Z,mcp-guardian-cli,0.1.0,Manas Jena,MIT,32449,"Deterministic security scanner for MCP configs and tool definitions — tool poisoning, rug pulls, secret exposure, lethal trifecta. Offline, no LLM."
+2026-12-27T05:34:37Z,wokwokich-dev,0.1.0,wokwokich,LGPL-3.0-only,42010,Краткое описание проекта
+2026-12-27T05:39:56Z,mochie,0.1.0,Mochie <developer@mochie.im>,Apache-2.0,19775,Official Mochie brand palette and WCAG 2.2 contrast checker.
+2026-12-27T05:43:31Z,langchain-capvant,1.0.0,Capvant <partners@capvant.com>,MIT,9802,"LangChain tools that show which kinds of business funding fit a business, with a link to start on capvant.com."
+2026-12-27T05:47:42Z,puppy-autolabel,0.1.1,daiyuxiang <1477127478@qq.com>,,876279,Add your description here
+2026-12-27T05:49:25Z,flowgc-netloc,0.3.0,Chenyu Wang <wangchenyu@stu.hebtu.edu.cn>,MIT,245684,Pluggable flow-dependent multi-scale Schur-Gram neural localization for ensemble data assimilation
+2026-12-27T05:51:03Z,maceditkit,0.1.0,,,68136,"On-device shot, silence, text and speech analysis for Apple Silicon Macs"
+2026-12-27T05:55:00Z,intarsia,0.1.0,intarsia contributors,MIT,2343119,"Composable process mining for Python: any event data in, beautiful process models and experiments out"
+2026-12-27T05:56:54Z,centaur-sdk-py,1.0.2,Centaur SDK Maintainers,Apache-2.0 OR MIT,2733,Lightweight SDK for building Centaur-compatible tools
+2026-12-27T05:57:00Z,allrgb-foundhidden,3.1.0,,MIT,8148578,"FoundHidden algorithm: turn every color in a reduced RGB cube into an arbitrary target image, with exact or approximate assignment and a Voronoi animation."
+2026-12-27T05:58:08Z,stellium-cli,0.1.2,,Apache-2.0,10925528,"Command-line client for Stellium boxes: sync your folders into a box, connect Claude Code to it, and check that it answers."
+2026-12-27T06:00:11Z,spat,0.3.0,,GPL-3.0-or-later,173995732,Spatial data analysis with raster and vector data: the Python version of the R package terra
+2026-12-27T06:02:45Z,astrimo-lab,0.1.1,,,25383,Python client for the Astrimo Lab training workspace
+2026-12-27T06:02:50Z,chronofy-mcp,0.1.0,Muntaser Syed,MIT,124606,"Read-only temporal evidence tools for MCP clients, powered by Chronofy"
+2026-12-27T06:04:49Z,reprotape,0.4.1,Wucheng Peng <1363351185@qq.com>,Apache-2.0,71184,"Record a desktop bug as a replayable, inspectable trace file"
+2026-12-27T06:04:55Z,pybrowserlogin,0.1.0,Chris Birch <datapointchris@gmail.com>,MIT,70776,"OIDC login for the browser front end of a Python web API: pushed authorization requests with PKCE, server-side sessions, and a cookie and CSRF policy"
+2026-12-27T06:09:15Z,firecrawl-suprsonic,0.1.0,Suprsonic <support@suprsonic.ai>,MIT,12233,"Drop-in Firecrawl Python SDK and CLI backed by Suprsonic ($1-$5/1k scrapes, JS/anti-bot fallback, $0 on failures, zero dependencies)."
+2026-12-27T06:10:22Z,bloodkit,0.1.2,,MIT,1492899,"Native image, audio, text and data processing for Apple Silicon on macOS 15+"
+2026-12-27T06:12:56Z,mcp-break-fix,0.1.0,,,92889,"Attacks an MCP server in a sandbox, proposes a fix, and re-verifies it before touching the real file."
+2026-12-27T06:15:49Z,agentcrux,0.0.1,,Apache-2.0,137964,"Build AI agents locally, with observability and metrics built in."
+2026-12-27T06:19:47Z,relp-lm,1.0.0,treetowntree,MIT,173204,"RelP (Relevance Propagation) derivative rules, pure-tensor decoder-layer specs, fast linearized maps, and conservative circuit tracing in PyTorch."
+2026-12-27T06:19:47Z,sprout-lm,1.0.0,treetowntree,MIT,98719,"Clean reference implementation of Bilinear Triply Gated Attention (bTGA), Bilinear Gated DeltaNet (bGDN), Block Attention Residuals (BAR), NorMuonH/NAdam optimizers, and basis-privilege diagnostics."
+2026-12-27T06:20:13Z,rslens,1.0.0,treetowntree,MIT,106686,"Dual R/S/J/K Jacobian lenses, full-covariance residual metrics, static unit readouts, batched FastICA basis discovery, hidden-state KL, and safetensors lens bundles."
+2026-12-27T06:20:44Z,loro-sync,1.0.9,,MIT,116237,
+2026-12-27T06:21:11Z,tendios,0.1.0,Tendios Technologies SL,MIT,23989,"Official Tendios SDK and CLI for public procurement discovery, CPV codes and tender search."
+2026-12-27T06:21:37Z,ux-ui-studio-mcp,0.3.0,Aditya Sharma,MIT,8247599,"MCP server for UX/UI Studio: design workflow, catalogue search, planning, scaffolding, chart specs and rendered inspection."
+2026-12-27T06:21:41Z,gptscrapers-mcp,1.0.0,2Space,MIT,11707,"Generate Claude, ChatGPT, and Cursor MCP configurations for 55+ hosted GPTscrapers web scrapers."
