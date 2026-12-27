@@ -1,0 +1,47 @@
+created_at,package,version,author,license,size,summary
+2026-12-27T13:24:09Z,hookreel,1.0.0,Ujwal A Krishna,MIT,59510,"Record, replay and diff local webhook deliveries with a small reverse proxy."
+2026-12-27T13:24:20Z,sydravalidate,0.1.0,Md. Sajedur Rahman,MIT,12990,SydraValidate: Schema validation for API/form input in pure Sydra (import sydravalidate as v;)
+2026-12-27T13:24:31Z,chunkvet,1.0.0,Ujwal A Krishna,MIT,59509,"Lint text chunks for broken structure, such as split tables, code fences and orphaned headings, before you embed them."
+2026-12-27T13:24:33Z,sydracache,0.1.0,Md. Sajedur Rahman,MIT,16613,SydraCache: LRU cache with TTL in pure Sydra (import sydracache as cache;)
+2026-12-27T13:24:57Z,sydravector,0.1.0,Md. Sajedur Rahman,MIT,15639,SydraVector: Chroma-like vector store with chunking in pure Sydra (import sydravector as vec;)
+2026-12-27T13:25:12Z,ferrec,0.0.1,,MIT,10903455,CPU recommenders for implicit feedback with a Rust core
+2026-12-27T13:28:07Z,osa-mms,0.1.0,,Apache-2.0,60986,Meta MMS (1000+ language speech recognition) engine extension for OpenSpeechAPI
+2026-12-27T13:28:36Z,bazi-mcp,0.1.0,ilcherry,MIT,114436,八字排盘与命理分析 MCP Server（确定性计算，不调用大模型）
+2026-12-27T13:28:44Z,osa-moss-live,0.1.0,,Apache-2.0,22201,MOSS-Live (OpenMOSS) full-duplex realtime conversation for OpenSpeechAPI
+2026-12-27T13:29:19Z,laplace-dust,0.1.0,Suchetha Cooray,BSD-3-Clause,1000638,"Galaxy dust attenuation as a Laplace transform of the star-dust geometry: minimal implementation, tutorial, and paper figures"
+2026-12-27T13:29:31Z,dj-mint,0.1.0,Adam Hill,MIT,2305410,"A Rust fast path for Django ORM reads. Same ORM, fewer nanoseconds."
+2026-12-27T13:31:59Z,squirrel-signaling,0.1.1,,,7272,Room-based WebSocket signaling for FastAPI applications
+2026-12-27T13:33:29Z,orgwarrior-tui,0.1.0,Aleks Ozolins <aleks@ozolins.xyz>,GPL-3.0-or-later,358214,The org agenda in a terminal: a full-screen app over orgwarrior's engine and your running Emacs
+2026-12-27T13:33:34Z,ai-council-cli,0.2.1,,Apache-2.0,205844,"Cross-platform, read-only multi-model engineering council for design review and decision support."
+2026-12-27T13:33:54Z,tyrocraft,0.1.0,Tyrocraft Team,Apache-2.0,4061315,"Workflows for AI, tools and people. They learn from experience, you stay in control."
+2026-12-27T13:34:12Z,sydraqueue,0.1.0,Md. Sajedur Rahman,MIT,14693,SydraQueue: Priority job queue with retry in pure Sydra (import sydraqueue as queue;)
+2026-12-27T13:34:34Z,sydracsv,0.1.0,Md. Sajedur Rahman,MIT,17954,SydraCSV: CSV parse/stringify in pure Sydra (import sydracsv as csv;)
+2026-12-27T13:34:39Z,sydralog,0.1.0,Md. Sajedur Rahman,MIT,11659,SydraLog: Structured logging in pure Sydra (import sydralog as log;)
+2026-12-27T13:34:50Z,eu-battery-passport-2027,1.0.0,,MIT,36350,"Offline Regulation (EU) 2023/1542 Battery Passport, GS1 Digital Link, carbon footprint, and recycled content preflight"
+2026-12-27T13:36:29Z,oxiport-jsonpatch,0.1.0,,BSD-3-Clause,2616869,Rust-powered drop-in replacement for jsonpatch
+2026-12-27T13:38:24Z,nassakh,0.2.1,"Abu Bakr Soliman, Ahmed ElZainy",Apache-2.0,33048910,"Time-Accurate Automatic Speech Recognition using Cohere Transcribe, with word-level timestamps and speaker diarization."
+2026-12-27T13:42:10Z,safesight-agent,0.1.0,"Safe Sight Analytics, LLC",Apache-2.0,335911,"Open-source agent runtime, evaluation harness, and opt-in trajectory sharing toolkit for SEC/CVE research and CVE-Fix coding tasks."
+2026-12-27T13:44:02Z,ssdi-core,0.1.0,,Apache-2.0,167611,"SSDI storage model: hashing, naming, H3 placement, item records, metadata containers, storage backend, keying extraction"
+2026-12-27T13:44:06Z,npawapi,0.0.1,NPAW,"NPAW Software Licence Version 1.0 Copyright (c) NicePeopleAtWork, S.L. (NPAW). All rights reserved.…",5080,Name held by NPAW. The NPAW API client is not distributed on PyPI.
+2026-12-27T13:44:35Z,ssdi-api,0.1.0,,Apache-2.0,59803,"SSDI HTTP API: upload, query, download (FastAPI)"
+2026-12-27T13:45:03Z,ssdi-cli,0.1.0,,Apache-2.0,65078,SSDI command-line client (ssdi cp/ls/query/info/meta/dataset)
+2026-12-27T13:45:28Z,aksir,0.1.0,Aaf Afiatna,Apache-2.0,61910,"AI writes one graph. Aksir builds the whole system, on budget."
+2026-12-27T13:49:15Z,bloodpy,0.1.0,,"MIT License Copyright (c) 2026 Loamfy Permission is hereby granted, free of charge, to any person o…",87601,PEP 517 build backend and CLI toolchain for building Python extensions in Blood.
+2026-12-27T13:49:52Z,eva-emergent-agent,0.0.1,mythosxyz,MIT,3246,Eva — the emergent agent harness (placeholder claim; the first public release lands with the launch)
+2026-12-27T13:51:12Z,papilio-files,0.1.0,,MIT,273553,"File inspection, conversion and streaming storage"
+2026-12-27T13:53:34Z,generativemd,0.2.0,,GPL-3.0-or-later,5798635,"Compiler-generated, GPU-resident molecular dynamics across force fields, MLIPs, and QM/MM"
+2026-12-27T13:53:46Z,diasso-scan,0.5.17,Diasso,MIT,18304109,"Lists the AI vendors and models a codebase calls, with the file and line for each."
+2026-12-27T13:57:00Z,wisen-sparkreplay,0.1.0,"Kannan Wisen (Kannan Subash), Gym Prathap",Apache-2.0,558701,"Execution recording, dataset snapshots, time-travel debugging, selective replay and reproducibility validation for Apache PySpark."
+2026-12-27T13:57:26Z,ai-config-doctor-mcp,0.1.0,,MIT,18025,"Compare MCP settings in Codex TOML, VS Code JSON and Claude Desktop JSON offline"
+2026-12-27T14:02:21Z,leafprop,0.1.0,Hilbert Yuen In Lam,"MIT License Copyright (c) 2026 Hilbert Lam Permission is hereby granted, free of charge, to any per…",39042,"Single-file, pure-PyTorch optimiser wrapper for unbiased subsampled weight backpropagation (dW)."
+2026-12-27T14:02:49Z,glasspack,0.1.0,,MIT,3275394,"Packs folders of logs, CSV, JSON and text into small archives that can still be read, searched and queried"
+2026-12-27T14:03:51Z,eva-code-agent,0.5.6,,,1676660,Minimal coding agent
+2026-12-27T14:05:25Z,aptmizer,0.3.0,Finsa-SC,,49546,A lightweight asynchronous mirror discovery and benchmarking tool for Debian-based distributions.
+2026-12-27T14:05:49Z,flashback-torch,0.2.1,Hilbert Yuen In Lam,"MIT License Copyright (c) 2026 Chokyotager Permission is hereby granted, free of charge, to any per…",78877,"Triton primitives for exact-forward, unbiased Horvitz-Thompson sparse-backward softmax operators (Attention, Cross-Entropy, KL-Div, InfoNCE, Retrieval)."
+2026-12-27T14:07:08Z,tensor-xray,0.1.0a4,Tensor X-Ray contributors,MIT,108258,"Preflight Safetensors headers, catch broken LoRA merges, and audit live PyTorch reloads"
+2026-12-27T14:07:45Z,flarepayments,0.1.0,Flare Payments <developers@flarepayments.com>,MIT,30087,SDK Flare Payments para Python
+2026-12-27T14:10:49Z,zeroharness,0.4.0,TrixSec,MIT,6406141,"ZeroHarness: ultra-lightweight, zero-dependency Python agent runtime with 225+ built-in providers, OAuth logins, grounded SQLite memory, live WebSocket browser, workspace file explorer & editor, non-…"
+2026-12-27T14:11:21Z,shearadio,0.3.0,Jeremy Bell,GPL-3.0-only,13032097,"All the world on one dial: a terminal radio with a globe, tens of thousands of stations, ham radio and a DJ"
+2026-12-27T14:12:03Z,nirabal,0.2.0,nirabal contributors,MIT,315716,Skor data pendaftaran yang tampak dummy atau spam
+2026-12-27T14:15:25Z,flagman,1.1.0,,,77710,Automated AUR package flagging
+2026-12-27T14:17:43Z,mazaj,0.1.0,Mohammed Almutairi,MIT,58036,A tiny tea timer for your terminal.
