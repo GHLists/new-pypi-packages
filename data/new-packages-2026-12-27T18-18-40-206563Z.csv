@@ -1,0 +1,36 @@
+created_at,package,version,author,license,size,summary
+2026-12-27T17:23:29Z,infradna,0.1.5,Vineet Kumar Upadhyay,Apache-2.0,2632981,"Local-first Linux infrastructure inventory, history and recovery drafts"
+2026-12-27T17:23:38Z,ovos-broadcast-guide,0.1.0a1,emkay-voice,Apache-2.0,26638,"Programme guides for OpenVoiceOS skills: read XMLTV, find what is on and when, and understand ""tonight"" and ""on Friday"". Shared by the television and the radio skill. No dependencies."
+2026-12-27T17:26:27Z,dortmund,0.1.0,Klaas Schoute,MIT,17462,Asynchronous Python client for Dortmund's public disabled parking data
+2026-12-27T17:27:19Z,quad2vec,0.1.0,Brett Tolbert <bretttolbert@gmail.com>,GPL-3.0-only,62599,Convert scanned graph-paper outlines to millimeter SVG silhouettes
+2026-12-27T17:28:56Z,phoenixme,0.0.1,tylerbrianhughes,,3830,"Long-lived agent missions in tmux with session freezing, crash recovery, and fact-watching decisions. Full release coming shortly."
+2026-12-27T17:29:25Z,itreachesout,0.0.1,tylerbrianhughes,,3873,Durable two-way Discord control and auto-provisioned agent channels across coding agent harnesses. Full release coming shortly.
+2026-12-27T17:29:50Z,sanegcp,0.0.1,tylerbrianhughes,,3849,"Fail-closed, budget-capped, machine-image-first, pull-before-delete Google Cloud Platform compute for AI agents. Full release coming shortly."
+2026-12-27T17:30:03Z,gitaside,0.0.1,tylerbrianhughes,,3850,"Lock-free versioned object store beside Git with crash-safe promotion, working-tree symlinks, and a live event stream. Full release coming shortly."
+2026-12-27T17:32:37Z,spark-eventlog-insights,0.1.1,Vinicius Pereira <vp.vinicius.pereira@gmail.com>,Apache-2.0,87437,Analyze Spark event logs without a History Server: why a run failed and where its time went
+2026-12-27T17:35:27Z,ovos-skill-radio,0.1.0a4,emkay-voice,Apache-2.0,191960,"A radio guide you can ask: what is on, when a programme is on and on which station, played through OCP. Stations and programmes come from providers you install or add yourself. Made for Emkay, works…"
+2026-12-27T17:36:25Z,driftogram,0.1.0,Shobhit Verma,Apache-2.0,657474,"A local picture of what you use Claude Code for: a tree of topics, with what changed flagged."
+2026-12-27T17:37:06Z,anno-computatri,0.1.0,Gabor Mayer,MIT,13133,"Convert between Gregorian (CE), Anno Computatri (AC) and Unix time. AC counts years from 1970, the Unix epoch used by Unix, Linux, macOS, Android and iOS, so 1970 CE is year 0 AC."
+2026-12-27T17:37:54Z,ovos-radio-provider-dr,0.1.0a2,emkay-voice,Apache-2.0,71412,"Danmarks Radio for ovos-skill-radio: P1 to P8 with their programmes a week ahead, and the newest recordings. Off until you have read DR's terms and turn it on."
+2026-12-27T17:39:15Z,agentreplay-lab,4.1.0,Anurag Jaiswal,MIT,973910,"Deterministic flight recorder, time-travel fork engine, chaos tester, and 3-tier regression eval platform for AI agents."
+2026-12-27T17:40:34Z,cav-runtime,0.2.0,Bit Lake Lab <admin@bitlakelab.com>,Apache-2.0 AND LicenseRef-CAV-Runtime-Binaries,64896899,"CAV Runtime for Python: AI models downloaded, checked and run on your own machine, on its CPU or GPU."
+2026-12-27T17:41:38Z,copyscope,0.1.0,,MIT,61499,Inspect storage sharing and logical conversion bytes in local Python pipelines
+2026-12-27T17:44:08Z,pytest-discovery-lab,0.2.0,,MIT,9744,Detect missing pytest tests by comparing collection snapshots
+2026-12-27T17:44:23Z,scrapescout,2.0.0,,MIT,247619,"Lead generation CLI with self-healing scrapers: find, scrape, verify and rank leads from social platforms and any website."
+2026-12-27T17:48:26Z,companion-importguard,0.1.0,Companion Hub contributors,MIT,48153,Audit CSV imports for unaccounted records and unexplained value changes
+2026-12-27T17:49:09Z,progressive-overload,0.1.1,Thomas Leese,,4305,Python library for calculating progressive overload
+2026-12-27T17:53:03Z,scrapy-blackbox,0.1.0a1,,MIT,220039,"A flight recorder for Scrapy spiders: record a crawl, and find out why an item is missing."
+2026-12-27T17:56:56Z,appvendor,0.1.1,,,8578,"Add to an app zip the libraries of its vendor.txt, and your own files."
+2026-12-27T17:58:30Z,visitorx,0.0.1,yuvalino,MIT,310962,"A terrain editor for Bohemia terrains that works on plain files: 2D map, layers, objects and a live 3D viewer, from a terrainbuilder.toml"
+2026-12-27T18:04:41Z,reapmd,1.2.1,Viktar Hryhoryeu <contact@jackdojade.top>,PolyForm-Noncommercial-1.0.0,223814,"Offline PDF-to-Markdown tool for LLMs with table, LaTeX equation, and figure preservation and automatic boilerplate removal."
+2026-12-27T18:04:53Z,oroflow,0.1.0,Divieleisch Ranjan <DivieleischRanjan19052005@gmail.com>,Apache-2.0,98044,Terrain-Aware Residual Rectified Flow for 25 km to 3 km ERA5-to-HRRR Weather Downscaling
+2026-12-27T18:05:11Z,seqmake-annotate,0.4.95,"David Bikard, Institut Pasteur",Apache-2.0,532484,Annotate a DNA record against a parts catalog: the annotation engine of seqmake.
+2026-12-27T18:09:35Z,tg-rizzu-sync,0.1.0,,,2417,
+2026-12-27T18:12:50Z,ovos-tv-provider-dr,0.1.0a1,emkay-voice,Apache-2.0,56887,"DR1, DR2 and DR Ramasjang, live and in Denmark, for ovos-skill-tv. Off until you have read DR's terms and turn it on."
+2026-12-27T18:13:18Z,pidailey-workflow,0.1.0,Pidailey,,15931,Python client for the Pidailey Workflow account portal
+2026-12-27T18:13:33Z,mc-datagen-py,1.21.1.0.1.0,Footdablit2310,"MIT License Copyright (c) 2026 Footdablit2310 Permission is hereby granted, free of charge, to any…",54312,Pythonic Minecraft data generation.
+2026-12-27T18:14:54Z,chanproof-verify,0.1.0,ChanProof Open Research Lab <ceo@chanproof.com>,MIT,99986,Zero-dependency offline cryptographic verifier for ChanProof Ed25519 + SHA-256 + Merkle public proofs.
+2026-12-27T18:14:57Z,chanlun-bench,0.1.0,ChanProof Open Source Contributors,"MIT License Copyright (c) 2026 ChanProof Open Source Contributors Permission is hereby granted, fre…",125699,Open-source causal replay (sub[:K+1]) look-ahead bias benchmark and 108-lesson canon edge-case suite for ChanLun (Chan Theory) engines.
+2026-12-27T18:15:12Z,tm88,0.1.0,RenaudG,MIT,31533,"Print text, images and cards on an Epson TM-T88III receipt printer over serial (RS-232), on Linux"
+2026-12-27T18:17:23Z,exqueues,0.0.0a0,,,1018,
+2026-12-27T18:17:52Z,sdr-dsp,1.0.0,LC-Linkous,GPL-2.0-or-later,347639,A device-agnostic digital signal processing library for software-defined radio IQ.

@@ -1,20 +1,90 @@
 {
   "list": {
-    "count": 45,
-    "from": "2026-12-27T16:19:36.212004Z",
-    "path": "data/new-packages-2026-12-27T17-22-56-049286Z.csv",
-    "to": "2026-12-27T17:22:56.049286Z"
+    "count": 35,
+    "from": "2026-12-27T17:22:56.049286Z",
+    "path": "data/new-packages-2026-12-27T18-18-40-206563Z.csv",
+    "to": "2026-12-27T18:18:40.206563Z"
   },
   "pending": [
     {
       "attempts": 1,
+      "created_at": "2026-12-27T18:12:15Z",
+      "package": "apache-airflow-providers-google-ads",
+      "since": "2026-12-27T17:22:56.049286Z",
+      "version": null
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-27T18:14:16Z",
+      "package": "apache-airflow-providers-google-analytics",
+      "since": "2026-12-27T17:22:56.049286Z",
+      "version": null
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-27T18:11:41Z",
+      "package": "apache-airflow-providers-google-cloud",
+      "since": "2026-12-27T17:22:56.049286Z",
+      "version": null
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-27T18:12:31Z",
+      "package": "apache-airflow-providers-google-firebase",
+      "since": "2026-12-27T17:22:56.049286Z",
+      "version": null
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-27T18:12:46Z",
+      "package": "apache-airflow-providers-google-leveldb",
+      "since": "2026-12-27T17:22:56.049286Z",
+      "version": null
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-27T18:13:18Z",
+      "package": "apache-airflow-providers-google-suite",
+      "since": "2026-12-27T17:22:56.049286Z",
+      "version": null
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-27T18:13:43Z",
+      "package": "apache-airflow-providers-google-workspace",
+      "since": "2026-12-27T17:22:56.049286Z",
+      "version": null
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-27T18:12:59Z",
+      "package": "apache-airflow-providers-leveldb",
+      "since": "2026-12-27T17:22:56.049286Z",
+      "version": null
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-27T18:08:08Z",
+      "package": "apache-airflow-providers-oracle-oraclecloud",
+      "since": "2026-12-27T17:22:56.049286Z",
+      "version": null
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-27T18:07:19Z",
+      "package": "apache-airflow-providers-oracle-oracledb",
+      "since": "2026-12-27T17:22:56.049286Z",
+      "version": null
+    },
+    {
+      "attempts": 2,
       "created_at": "2026-12-27T16:44:36Z",
       "package": "opsec-cli",
       "since": "2026-12-27T16:19:36.212004Z",
       "version": "0.1.0"
     }
   ],
-  "serial": 45817019,
+  "serial": 45819320,
   "source_truncated": false,
-  "window": "2026-12-27T17:22:56.049286Z"
+  "window": "2026-12-27T18:18:40.206563Z"
 }
