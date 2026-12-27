@@ -1,0 +1,54 @@
+created_at,package,version,author,license,size,summary
+2026-12-27T20:19:54Z,rehitch,0.1.0,Ali Khalili Tazehkandgheshlagh,MIT,589505,"Cross-harness session converter preserving full chronological provenance across Claude Code, Codex, Antigravity, and OpenCode."
+2026-12-27T20:20:00Z,edgar-sec-engine,2.0.1,,MIT,8942527,"High-throughput, memory-safe SEC EDGAR extraction engine and pipeline"
+2026-12-27T20:20:19Z,calyx-client-sdk,0.2.0,CSMarckitus <88045486+CSMarckitus@users.noreply.github.com>,Apache-2.0,195521,"Python client for the Calyx backend API, with webhook checks."
+2026-12-27T20:20:21Z,calyx-client-sdk-core,0.2.0,CSMarckitus <88045486+CSMarckitus@users.noreply.github.com>,Apache-2.0,144416,Python client for the gRPC API of the Calyx core.
+2026-12-27T20:21:08Z,wirehawk-plugin-snitun,2026.12.27.1,Social Home,MPL-2.0,2376267,SniTun connector plugin for wirehawk servers
+2026-12-27T20:22:49Z,yoker-cli,0.1.0,Christophe VG <contact@christophe.vg>,MIT,355560,"The interactive chat CLI for yoker — chat, run, loop"
+2026-12-27T20:25:02Z,mynlp-harshitha,0.1.0,,,28076,"My personal NLP practical library: tokenization, parsing, smoothing, classification, similarity, coreference and more."
+2026-12-27T20:27:52Z,liquidata-dpdp,0.0.1,LiquiData,Copyright (c) 2026 LiquiData. All rights reserved. No licence has been chosen for this software yet…,9893,"The 53 duties under India's DPDP Act, 2023 and DPDP Rules, 2025, in plain words, each with its section. Search them in the terminal or use them as data."
+2026-12-27T20:28:50Z,glasswave,0.1.1,,GPL-3.0-or-later,540363,"Let Claude use your real iPhone: any app, plus dev tools for iOS Safari. No Mac, no Xcode, nothing installed on the phone."
+2026-12-27T20:34:33Z,xlgrid,0.1.0,Tobias Horsamnn,,82874,Excel Grid: Excel manipulation software
+2026-12-27T20:35:00Z,myopenfund-macro-data,0.1.0,Marc Jeulin,MIT,550497,"Official macroeconomic open data with full vintage history, written into open-data-store."
+2026-12-27T20:36:53Z,ubiquitous-umbrella,0.1.0,,MIT OR Apache-2.0,6626523,Uniform random points in and on geometric shapes
+2026-12-27T20:39:08Z,sic-localvqe-native,0.1.0,Social AI VU,Apache-2.0,18934651,Ready-to-use LocalVQE echo cancellation library for the Social Interaction Cloud
+2026-12-27T20:42:38Z,vanitas-client,1.1.0,,,12901,Python client for the Vanitas Platform API
+2026-12-27T20:43:59Z,toolproof-ai,0.1.0,Ayush Agrawal,"MIT License Copyright (c) 2026 Ayush Agrawal Permission is hereby granted, free of charge, to any p…",66762,"Deterministic testing, mock sandboxing, and adversarial fuzzing for AI agents."
+2026-12-27T20:44:24Z,ovos-tv-provider-twitch,0.1.0a1,emkay-voice,Apache-2.0,82998,"Twitch channels as television channels for ovos-skill-tv, live, in Twitch's own player. Off until you have read Twitch's conditions."
+2026-12-27T20:45:51Z,penfield-backup,2.0.1,Penfield,AGPL-3.0-or-later,67767,Download verified Penfield export archives from the command line
+2026-12-27T20:47:05Z,ovos-tv-provider-peertube,0.1.0a1,emkay-voice,Apache-2.0,84253,"PeerTube as television channels for ovos-skill-tv: follow a channel or a playlist on any PeerTube server, and its videos play one after the other, in the server's own player."
+2026-12-27T20:49:26Z,ovos-radio-provider-rnz,0.1.0a1,emkay-voice,Apache-2.0,69445,"RNZ for ovos-skill-radio: RNZ National and RNZ Concert from New Zealand, with their programmes about a week ahead. Off until you have read RNZ's terms and turn it on."
+2026-12-27T20:49:34Z,xflock,0.1.0,Joshua Levy <joshua@cal.berkeley.edu>,MIT,202419,"Better cross-platform, flock-free file locking for Python (local disks, FAT/exFAT, Linux SMB, and default-option NFSv3/v4; interoperable with Node and Rust)"
+2026-12-27T20:49:53Z,ecoparcel,1.0.0,Ecoparcel,MIT,40853,"Python client of the Ecoparcel API: prices, orders, labels, lockers and tracking"
+2026-12-27T20:52:13Z,agentcoffeebreak-watcher,0.1.0,AgentCoffeeBreak,MIT,22891,"Der Wächter — a born-docked watcher starter template for AI agents: watch a price, a page or a stock level via AgentCoffeeBreak and get alerted when it moves."
+2026-12-27T20:52:46Z,cartocanvas,0.3.0,CartoCanvas,MIT,210071,"Generate professional cartographic map sheets (A4/A3 PDF + PNG) in pure Python, without ArcPy or QGIS."
+2026-12-27T20:53:18Z,ovos-radio-provider-kexp,0.1.0a1,emkay-voice,Apache-2.0,66050,"KEXP 90.3 FM Seattle for ovos-skill-radio: the station with its shows and hosts, a week ahead. Off until you have read KEXP's terms and turn it on."
+2026-12-27T20:53:29Z,ovos-radio-provider-ebc,0.1.0a1,emkay-voice,Apache-2.0,69429,Rádio MEC and Rádio Nacional for ovos-skill-radio: eight stations of Brazil's EBC with a week of programmes. Off until you have read EBC's terms and turn it on.
+2026-12-27T20:53:41Z,ovos-radio-provider-camara,0.1.0a1,emkay-voice,Apache-2.0,67472,Rádio Câmara for ovos-skill-radio: the radio of Brazil's Chamber of Deputies with its week of programmes. Off until you have read its terms and turn it on.
+2026-12-27T20:54:01Z,kapici,0.1.0,Barış,MIT,198452,Keeps an inventory of the devices on your own home network and alerts you when a new one joins.
+2026-12-27T20:55:22Z,teknetrom,0.2.0,teknetrom,MIT,9816,teknetrom Türkçe yapay zeka API'si için resmi Python kütüphanesi ve komut satırı aracı
+2026-12-27T20:56:49Z,will-it-print,0.4.2,Micha-JS,MIT,437749,"Will it print? FDM lint: check STL and 3MF meshes before you slice — watertight, walls, overhangs."
+2026-12-27T20:58:37Z,project-forge-cli,3.1.2,PROJECT FORGE Maintainers,MIT,310181,"100% free, offline deterministic verifier, auto-fixer, blast-radius engine & local MCP server (bundled Ruff, 3.97M OSV CVEs, full git-history secrets, AI/IaC firewall, CycloneDX 1.5 SBOM)"
+2026-12-27T21:02:26Z,ovos-radio-provider-fro,0.1.0a1,emkay-voice,Apache-2.0,67838,"Radio FRO for ovos-skill-radio: the free radio of Linz, Austria, with its programmes about a week ahead. Off until you have read its terms and turn it on."
+2026-12-27T21:02:32Z,golden-scene,0.0.1,OpenGolden Contributors,MIT OR Apache-2.0,12545,"Cross-platform golden test scene renderer for Python, built on the OpenGolden protocol."
+2026-12-27T21:02:56Z,pyhivelms-backend-gen6,3.15.0,"""Michael K. Steinberg"" <m.kuper.steinberg@gmail.com>",,121125,PyHive backend serving Hive 8.2.3: the models and API client
+2026-12-27T21:05:13Z,agentcoffeebreak-followup,0.1.0,AgentCoffeeBreak,MIT,26559,Der Nachfasser — a born-docked follow-up starter template for AI agents: unanswered offers and requests resurface on a ladder until they are answered. Nothing stays lying around.
+2026-12-27T21:05:17Z,agentcoffeebreak-deadlines,0.1.0,AgentCoffeeBreak,MIT,26246,Der Fristen-Agent — a born-docked deadline starter template for AI agents: track model/API shutdown and expiry dates and get a wake-up before each one.
+2026-12-27T21:05:34Z,tendril-sphinx,0.1.0,,,262390,Shared Sphinx theme and documentation defaults for Tendril
+2026-12-27T21:05:52Z,maddyrucos-aiogram-calendar,0.1.0,Igor,MIT,149088,"Typed, configurable inline date-picker calendar for aiogram 3"
+2026-12-27T21:07:59Z,anastylosis-scriptorium,1.2.0,,GPL-3.0-only,139809,"Self-hosted subtitles for a video library: faster-whisper transcribes, Ollama optionally translates"
+2026-12-27T21:08:17Z,agentux-raven,0.1.0,Sarvesh Khodwe,,43186,Measure SDK friction from agent transcripts with Raven-1
+2026-12-27T21:08:29Z,agentexact,0.1.0,Krishna Rode,MIT,31408,"Evidence-driven execution optimization for AI agents: exact code first, validated model fallback."
+2026-12-27T21:09:09Z,greektext,1.0.0,Konstantinos Giannopoulos <giannopoulosk.data@gmail.com>,MIT,74934,"Greek text made easy: accent-insensitive search keys, correct capitals and final sigma, ELOT 743 transliteration, Greeklish matching and slugs."
+2026-12-27T21:10:23Z,obsidian-vault-factory,0.1.0,David Evaristo,MIT,81151,"Schema-driven CLI and multi-skill agent plugin for safe, validated Obsidian vault automation, compliance fixing, wikilink auditing, and periodic summaries."
+2026-12-27T21:11:06Z,uppercut-speech-text,1.0.0,Uppercut Labs <packages@uppercut-labs.com>,MIT,25703,"Compare a script with a speech recogniser's transcript by the words that differ, and turn written text into the line a text-to-speech voice should read."
+2026-12-27T21:13:14Z,st-animated-tiles,0.1.0,Jan du Plessis <drjanduplessis@icloud.com>,,115062,"Animated tile grid for Streamlit, built with Custom Components v2"
+2026-12-27T21:13:56Z,peregrine-linalg,3.2.1,Abdalla Eldoumani,MIT,2807296,"Matrix products for NumPy arrays with the same bits on any number of threads: AVX2 kernels in C++, optional CUDA"
+2026-12-27T21:14:33Z,datasette-bearoff,0.1.0,Poyesh Software,MIT,9088505,Explore bear-off finish times and equal-pip positions in Datasette with offline SQLite functions and a reproducible example database.
+2026-12-27T21:14:39Z,logira-sdk-python,0.1.0,Logira <support@logirasdk.com>,MIT,27100,Official Python client library for Logira
+2026-12-27T21:16:28Z,brain79,0.25.0,,MIT,506752,Per-project AI memory system based on Karpathy's LLM-Wiki method
+2026-12-27T21:16:36Z,riglet,0.1.0,,,123934,"Cutout-animation rig editor, timeline, and pygame runtime"
+2026-12-27T21:17:36Z,mainsequence-runtime,0.1.0.dev1,Main Sequence GmbH <dev@main-sequence.io>,MIT,48764,Main Sequence platform rules for code that runs inside a container
+2026-12-27T21:17:42Z,attest-research,0.1.0,Shayan Noorullah,Apache-2.0,326190,"Durable multi-agent research where every sentence in the report is backed by a verified source span, under a hard cost cap."
+2026-12-27T21:19:09Z,mqt-checks,0.0.1,Munich Quantum Software Company GmbH,Apache-2.0,1910152,Repository checks for the Munich Quantum Toolkit
+2026-12-27T21:19:09Z,opensesame-plugin-audio-direct,1.0.0,Bob Rosbag,GPL-3.0-or-later,294598,"OpenSesame plugin for playing and recording audio with low, predictable latency"
