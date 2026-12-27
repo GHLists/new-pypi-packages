@@ -1,0 +1,32 @@
+created_at,package,version,author,license,size,summary
+2026-12-27T00:22:41Z,paysig-server,0.2.0b2,PaySig Technologies Ltd <support@paysig.io>,MIT,12398,Server-side PaySig checkout and webhook SDK
+2026-12-27T00:22:55Z,free-api-doctor,0.1.0,Manas Jena,MIT,16664,Check many OpenAI-compatible API providers at once: which keys and models work right now?
+2026-12-27T00:22:56Z,portability-receipt,0.4.0,,MIT,1379862,Find environment-sensitive failures in committed Git projects with a differential smoke-test matrix.
+2026-12-27T00:23:00Z,trs-mcp,0.4.0,,MIT,46110,"TRS (Token Reducer Software) connector: give AI agents only the parts of your files that answer the question, over MCP"
+2026-12-27T00:23:05Z,github-pr-radar,0.1.0,Manas Jena,MIT,20522,"See all your open GitHub PRs in one place: approved, changes requested, stale, merged count"
+2026-12-27T00:23:27Z,saltext-onec,1.0.0,,,119507,Salt extension for 1C:Enterprise
+2026-12-27T00:24:16Z,mandaterail,0.1.0,MandateRail contributors,MIT,14399,Two-line MandateRail SDK for agent spend limits and circuit breakers
+2026-12-27T00:31:16Z,pydeepgraph,0.2.0,Kai Erlenbusch <erlenbusch@uchicago.edu>,CC-BY-NC-4.0,631490,"WebGPU billion-point spatial pyramid, embedding, and ego-network widget for Jupyter, Marimo, and DuckDB (.arrowtiles)"
+2026-12-27T00:32:46Z,plainkitbin-statements,1.0.0,PlainKitBin,MIT,74456,"Convert MT940, camt.053, BAI2, CODA, Norma 43 and OFX bank statements to CSV and check the balances. Offline, standard library only."
+2026-12-27T00:40:18Z,lockdoc,0.1.0,Sabih Khalid,MIT,3688190,Docs from your lockfile: an offline MCP server that gives AI coding agents the exact API of the package versions installed in your project.
+2026-12-27T00:42:05Z,mysql-readonly-dba-mcp,1.4.0,David Evaristo,MIT,70582,"Read-only MySQL DBA MCP server with QueryGuard, EXPLAIN FORMAT=JSON, Teleport mTLS & Direct TLS support"
+2026-12-27T00:42:15Z,chunkpoint,1.0.0,Hassan Touayouch,Apache-2.0,34083,Multilingual semantic text chunking with a small token classification model.
+2026-12-27T00:42:32Z,hampter,0.0.1,Omri,GPL-3.0-or-later,38535,A quick & dirty persistent function output memoizer
+2026-12-27T00:44:48Z,uppercut-av-align,1.0.0,Uppercut Labs <packages@uppercut-labs.com>,MIT,29971,"Line up two recordings of the same event by their sound, and find where speech starts and stops by pitch."
+2026-12-27T00:44:50Z,uppercut-video-checks,1.0.0,Uppercut Labs <packages@uppercut-labs.com>,MIT,40250,"Find the faults of a rendered video that show between frames: jitter, stutter, one-frame spikes, ungraded first frames, blank stretches, drift against the mix and the captions, and changes outside a…"
+2026-12-27T00:44:52Z,uppercut-caption-groups,1.0.0,Uppercut Labs <packages@uppercut-labs.com>,MIT,22866,"Caption lines from word timings: numbers as numerals, names kept together, every line up long enough to read, the same for burned captions, SRT and WebVTT."
+2026-12-27T00:47:16Z,laminardb-process,0.47.0,LaminarDB Contributors,Apache-2.0,70553,"Stateful process functions for LaminarDB, written in Python"
+2026-12-27T00:48:28Z,wirestride,0.4.0,Marcus Korinth,MIT,1237902,"Run and monitor jobs over multi-hop SSH, automate interactive sessions and collect results with Python."
+2026-12-27T00:52:26Z,llm-provider-race,0.1.0,Manas Jena,MIT,18521,Race one prompt across OpenAI-compatible LLM providers; rank by speed and cost
+2026-12-27T00:52:58Z,actions-pr-guard,0.1.0,Manas Jena,MIT,25489,"Scan GitHub Actions workflows for PR/CI security risks: secret exposure, script injection, unpinned actions, duplicate PRs"
+2026-12-27T01:02:04Z,bloodwright,0.1.0a0,Bloodwright contributors,Apache-2.0,37631,Browser-agnostic CDP launcher and Playwright adapter
+2026-12-27T01:04:41Z,qyrtom,0.1.0,Qyrtom <contact@qyrtom.ca>,MIT,151277,Zero-dependency Python SDK and CLI for the Qyrtom Quantum Compiler & Verification API.
+2026-12-27T01:04:51Z,gpuprep,1.0.0,kor127,Apache-2.0,1315424,A Python library for preprocessing large raw data on the GPU
+2026-12-27T01:06:04Z,shrike-proxy,0.3.1,ghastlyhanter,AGPL-3.0-only,1707843,"A local bug bounty workbench for you and your AI agent: intercepting proxy, repeater, access tests and scope radar, with scope and speed limits built in."
+2026-12-27T01:08:00Z,piqit,2.1.1,,MIT,5750737,Query files and resolver records with piq
+2026-12-27T01:08:33Z,env-file-doctor,0.1.0,Manas Jena,MIT,27627,"Compare .env, .env.example, GitHub workflow env/secrets and code usage; find missing, extra, empty, duplicate and unsafe variables without printing values"
+2026-12-27T01:09:31Z,sagegrass,0.1.0.dev3,Oatgrass Workshop,0BSD,128398,Shared pacing and budgets for Gazelle API clients. Standalone; needs no other tool.
+2026-12-27T01:09:55Z,configkeep,0.2.0,ConfigKeep,MIT,63148,"Version, diff and roll back AI agent prompts and configs from the command line. JSON output and stable exit codes, built for coding agents."
+2026-12-27T01:10:58Z,fastgeoapi-portolan,0.5.0,Francesco Bartoli <francesco.bartoli@geobeyond.it>,MIT,275591,Ingest Portolan catalogs into a fastgeoapi configuration
+2026-12-27T01:17:58Z,wisen-airflowdagdiff,0.1.0,"Kannan Wisen (Kannan Subash), Gym Prathap",MIT,321842,"Semantic diff for Apache Airflow DAGs: see what changed, what it may lead to, and enforce a deployment policy in CI."
+2026-12-27T01:18:04Z,x410fix,0.1.0,Open Data Benchmarks <maintainers@open-data-benchmarks.org>,MIT,17839,"100% free, zero-key offline scanner & migrator for discontinued kaitoeasyapi Apify Actors & api.twitterapi.io (HTTP 410 Gone) with CLI, flat MCP & 5 Skills."
