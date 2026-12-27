@@ -1,0 +1,25 @@
+created_at,package,version,author,license,size,summary
+2026-12-27T02:44:30Z,certified-binary-intervals,1.0.0,Al Rey Villagracia,LicenseRef-Academic-Noncommercial-1.0,308389,"Pure-Python certified real, complex, interval and validated numerical computing"
+2026-12-27T03:27:40Z,everytrace,0.1.1,,MIT,150036,"Record AI agent runs, replay failures locally, and turn them into pytest regression tests."
+2026-12-27T03:28:15Z,crawlora-metacritic,0.1.0,Crawlora,MIT,24769,"Python client for Crawlora's hosted Metacritic API. Access game, movie, and TV browsing, title details, and critic and user reviews."
+2026-12-27T03:29:49Z,code-is-world,0.1.0,,Apache-2.0,2279846,Reproducible experiments in writing algorithms and facts into neural weights
+2026-12-27T03:30:13Z,polydeukes-antigravity,0.29.0,,MIT,4246408,The Polydeukes host adapter that connects Antigravity to the pdks covenant judge.
+2026-12-27T03:30:16Z,abliterant-eval,0.1.0,Abliterant,Apache-2.0,548979,"Reproducible, provenance-tracked evaluation harness for refusal, false-refusal, capability, sandboxed code, tool-use, vision, and quantization fidelity benchmarking."
+2026-12-27T03:31:28Z,oh-my-tau,0.1.1,Tetsuo Koyama,MIT,8960,"Batteries-included distribution for Tau, the small readable coding agent."
+2026-12-27T03:31:55Z,loomstack-sdk,0.2.0,Loomstack,LicenseRef-Proprietary,28789,loomstack Python SDK for business application integration
+2026-12-27T03:36:01Z,ai-memory-gate,0.40.1,ai-memory-gate contributors,MIT,954255,"Multi-agent shared memory (conversation + knowledge + memory stores), MCP, stdlib only; propose/approve gate, audit chain, verifiable erasure."
+2026-12-27T03:42:34Z,isaacsim-sensors-participant,0.0.0a0,NVIDIA Kitmaker Team,Apache-2.0,1106,Zero version placeholder for isaacsim_sensors_participant
+2026-12-27T03:48:12Z,stripe-payout-reconciler,0.1.0,RadarBG <hello@radarbg.com>,MIT,8681,Zero-dependency offline Stripe Balance Transactions CSV reconciler and FX fee auditor
+2026-12-27T03:48:20Z,saltstack-formula-tester,0.2.0,Irving Leonard <irvingleonard@gmail.com>,Unlicense,266466,A test harness for SaltStack formulas.
+2026-12-27T03:52:46Z,imgomni-pil,1.0.0,Berkay Gediz,Apache-2.0,24586,"Qt-based inline image processor for text editors: resize, rotate, filters and Base64 embedding, powered by PIL."
+2026-12-27T03:57:34Z,isaacsim-sensors-physics,0.0.0a0,NVIDIA Kitmaker Team,Apache-2.0,1085,Zero version placeholder for isaacsim_sensors_physics
+2026-12-27T04:00:00Z,tapewatch,0.1.0,maschad96,MIT,283672,Real-time equities shares & options tape TUI with bullish/bearish order-flow classification
+2026-12-27T04:02:16Z,dbx-finops-audit,0.1.0,Herbert Sousa <herbert.vieira.de.sousa@gmail.com>,"MIT License Copyright (c) 2026 Herbert Sousa Permission is hereby granted, free of charge, to any p…",22366,"Read-only, zero-dependency Databricks FinOps & Serverless SQL audit CLI."
+2026-12-27T04:03:29Z,cachegate-oracle,1.5.0,CacheGate Oracle <pranavp541@gmail.com>,"MIT License Copyright (c) 2026 CacheGate Oracle Permission is hereby granted, free of charge, to an…",15122,"Zero-dependency Python SDK for CacheGate Oracle: Solana Token-2022 exit-trap simulator (SPL getEpochFee + Jupiter unwind), multi-relay Jito/0Slot/NextBlock tip oracle, and OpenRouter ZDR/429 host hea…"
+2026-12-27T04:04:44Z,whatsapp-mcp-rs,0.5.0,José Ramón Simó <jrsimog@users.noreply.github.com>,MIT,17079,Zero-dependency PyPI wrapper for the official whatsapp-mcp-rs native Rust WhatsApp daemon and MCP server.
+2026-12-27T04:06:57Z,anarchy-dorks,1.1.1,Anarchy Dorks Contributors,MIT,134817,Unified Python SDK for the Anarchy API with legacy ZAnarchy compatibility
+2026-12-27T04:08:31Z,quantwave-nn,0.2.0,,MIT,43764,"PyTorch neural network models, learnable TIN/KAN bridges, and leakage-free benchmarks built on QuantWave."
+2026-12-27T04:10:49Z,ai-code-review-gate,0.1.0,Manas Jena,MIT,19103,"Deterministic gate for AI-written diffs: risk score, missing tests, auth, secrets, timeouts, complexity, reviewer checklist."
+2026-12-27T04:12:39Z,laplace-computer,0.1.0,Mani Tofigh,MIT,20806,Laplace Python SDK
+2026-12-27T04:13:15Z,isaacsim-sensors-rendered,0.0.0a0,NVIDIA Kitmaker Team,Apache-2.0,1098,Zero version placeholder for isaacsim_sensors_rendered
+2026-12-27T04:13:40Z,ownersfix,0.1.0,Natthasith Pongpetch <natthasithp@users.noreply.github.com>,MIT,84713,"Checks a fix an AI made by itself before it may go in: protected areas need a person, tests may only be added to, any doubt is a refusal."
