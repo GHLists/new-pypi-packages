@@ -1,0 +1,39 @@
+created_at,package,version,author,license,size,summary
+2026-12-27T15:20:28Z,aether-vault-driver,1.0.0,Leon Schwarzkopf (Aether Quant),PolyForm Noncommercial License 1.0.0,12460056,"AV Driver: open any Aether-Vault version as a folder, with a verified cache, fast I/O and GPU loading."
+2026-12-27T15:22:00Z,ai-crystallization,0.1.0,pyultrasync,Apache-2.0,338200,"Turn a repeated LLM call into plain Python code once it has earned it: record, compare in shadow, then serve with a canary"
+2026-12-27T15:22:52Z,renocore,0.1.0,Cunxi Gong,,327513,"CPU kernels for dense, differentiable and block-sparse tensor networks"
+2026-12-27T15:23:39Z,stake-api-library,0.1.0,,MIT,267911,Unofficial Python client and GUI for the stake.com API
+2026-12-27T15:24:52Z,timessm,0.2.2,Yvann VINCENT <yvann.vincent@gmail.com>,Apache-2.0,349013,"TimeSSM: zero-shot time series forecasting with covariates, a 9.62M-parameter state space model"
+2026-12-27T15:26:22Z,validemail-client,0.1.0,ValidEmail <info@validemail.net>,MIT,17660,Official Python client for the ValidEmail email verification API
+2026-12-27T15:28:04Z,doneness,0.2.0,,MIT,433841,"A placebo test for agent-written code: if the tests still pass with the code stubbed out, it isn't done."
+2026-12-27T15:32:30Z,macau-data-mcp,0.1.1,,MIT,52213,Read-only MCP tools for Macau government open data
+2026-12-27T15:33:06Z,xito,0.1.0,Bedram Tamang,MIT,58109,"An async web framework with Starlette's API, compiled to a native binary with Codon."
+2026-12-27T15:33:34Z,acme-tooling,3.29.8,,,1774617,Herramientas compartidas de desarrollo de Acme
+2026-12-27T15:36:26Z,dolfinhos,0.7.0,,MIT,2110817,"Adds an AI assistant to FastAPI applications: it uses your existing routes, with rules, human approval and an audit log."
+2026-12-27T15:36:27Z,product-export-checker,1.0.0,Kansas City SEO Pros,MIT,18284,"Checks a Shopify product export (CSV) for missing alt text, repeated titles and other search listing problems."
+2026-12-27T15:38:01Z,voicedrop,0.1.0,VoiceDrop <support@voicedrop.ai>,MIT,39470,Send ringless voicemails and texts with the VoiceDrop API.
+2026-12-27T15:40:47Z,latincy,0.3.0,Patrick J. Burns,MIT,42500,Package installer for the LatinCy pipelines
+2026-12-27T15:42:15Z,xlast,0.1.0,Tobias Horsmann,Apache-2.0,137469,Parse and recalculate Excel formulas in pure Python.
+2026-12-27T15:42:30Z,bucker-sdk,0.0.0,,,2541,Name reserved for Bucker (bucker.io). Not yet released.
+2026-12-27T15:42:37Z,kotidam,0.7.0,Kotidam contributors,Apache-2.0 AND CC-BY-SA-4.0,1762854,"A private, local-first application security workspace: requirements, threat modelling, scan triage, lessons and a release check, all on your own computer."
+2026-12-27T15:42:55Z,smm-api-v2,0.1.0,AZET LLC <support@rootsmm.com>,MIT,9361,"Small, dependency-free Python client for the standard SMM panel API v2: services, add, status, balance, refill and cancel."
+2026-12-27T15:45:05Z,bucker,0.0.0,,,2465,Name reserved for Bucker (bucker.io). Not yet released.
+2026-12-27T15:49:17Z,octom-mcp,2.0.0,Lucas Skarp <support@skarptech.org>,MIT,55246,Official MCP stdio server and AgentSkills (SKILL.md) package for OCTOM-AI v2.0 — deterministic 1-to-200 GUI fleet automation for AI orchestrator agents.
+2026-12-27T15:51:32Z,zunoo-authguard,1.0.0,,MIT,16796,Zero-dependency Python SDK for the AuthGuard MFA integration API and webhooks.
+2026-12-27T15:53:53Z,kpi-gate,0.1.0,,Apache-2.0,60442,"Offline Excel and CSV contracts, drift and KPI reconciliation"
+2026-12-27T15:55:17Z,hspe,1.0.0,Pascal Aznar,MIT,129926,"HSPE (Harmonic-Spectral Pitch Estimation): fast, noise-robust 100 Hz neural fundamental frequency (F0) and voicing-confidence estimator."
+2026-12-27T15:56:47Z,sphinxext-kroki,0.1.0,Inqi <me@inqi.me>,MIT,78752,"Write Mermaid, PlantUML, Graphviz and other diagrams as text in your Sphinx docs, and Kroki draws them"
+2026-12-27T16:00:12Z,reinwright-mobile,0.1.0,Reinwright Contributors,MIT,268730,Zero-Trust AI Mobile Testing Framework for Android & iOS (Appium 2 W3C) built on Reinwright.
+2026-12-27T16:02:08Z,ghoshell-dolores-kernel-runtime-bin,0.2.2rc1,DeepSeek,MIT,189823667,Bundled dsh CLI runtime for the DeepSeek Harness Python SDK
+2026-12-27T16:03:01Z,ghoshell-dolores-kernel,0.2.2rc1,DeepSeek,MIT,30592,Python SDK for DeepSeek Harness
+2026-12-27T16:05:40Z,pawse,0.1.1,Grayy,MIT,2530183,"Stops a chatbot, and shows help, when somebody may be in danger. Experimental."
+2026-12-27T16:08:59Z,lansary,0.2.0,Lansary Limited,MIT,18353,"Python client for Lansary company intelligence: free search and briefs, API-key dossiers, and $0.50 PDF report checkout. Standard library only."
+2026-12-27T16:08:59Z,mc-datagen-py-crrc,1.0.0.1,Footdablit2310,MIT,45877,A Python library for generating Minecraft resources and CRRRC behaviour definitions.
+2026-12-27T16:09:19Z,giribiomd,1.0.1,"""Girinath G. Pillai"" <giribio@aol.in>",LicenseRef-GiriBioMD-Proprietary,1889124,"Offline molecular dynamics suite: prepare, parameterise, simulate and analyse proteins, ligands and membranes (OpenMM + OpenFF)"
+2026-12-27T16:09:57Z,gardpy,1.0.3,Mohammad Latifi <katghj3@gmail.com>,GPL-3.0-or-later,54218,All-in-one Python security toolkit
+2026-12-27T16:10:17Z,skelett,0.7.0,F-One Future of Work GmbH,MIT,74369,"What the apps' backends are made of: the API's contract, lists, sessions, permissions and the audit trail, for Litestar, SQLAlchemy and Postgres."
+2026-12-27T16:12:57Z,lamfria,3.0.0,Carlos Andrés Delgado Saavedra,Apache-2.0,82624,Análisis de multifractalidad y robustez de redes complejas con algoritmos de inteligencia artificial
+2026-12-27T16:13:32Z,gpt-researcher-gainflow,0.1.0,Gainflow <tech@gainflow.ai>,Apache-2.0,22894,"Gainflow plugins for GPT Researcher: read web pages as Markdown with SCRAPER=gainflow, search the web with RETRIEVER=gainflow."
+2026-12-27T16:15:46Z,apprelease,0.1.0,,,4979,"Test, build and upload the tagged version of a Python project. usage: | apprelease [-h] [--upload] [folder] [version] | apprelease : show the version | apprelease . : test and build the tag on the cu…"
+2026-12-27T16:17:29Z,ovos-tv-provider-youtube,0.1.0a1,emkay-voice,Apache-2.0,72249,"YouTube channels as television channels for ovos-skill-tv: follow a channel, and its newest videos play one after the other, in YouTube's own player."
+2026-12-27T16:17:57Z,kproc,0.1.0,Ravikirana Byadarahalli,MIT,2183580,"High-performance interactive OS process & console control with reliable millisecond timeouts, direct prompt waiting (read_until), regex expect, and asyncio support — powered by KiranaLang."
