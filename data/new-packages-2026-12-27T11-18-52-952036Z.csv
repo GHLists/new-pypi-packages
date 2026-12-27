@@ -1,0 +1,66 @@
+created_at,package,version,author,license,size,summary
+2026-12-27T10:21:48Z,restore-point-lab,0.1.0,Manas Jena,MIT,44925,"Your backup jobs are green. Can you actually restore? Offline restore-chain, RPO/RTO, 3-2-1-1-0 and disaster-scenario analysis for backup manifests. Deterministic, zero dependencies."
+2026-12-27T10:23:27Z,llmlint-test-sdk,0.2.6,,MIT,19619,"llmlint-test's suite runs, cases and rule examples as typed functions, asked of the installed llmlint-test."
+2026-12-27T10:23:45Z,oneofn-proof,0.1.0,1ofN,MIT,483212,Makes the zero-knowledge proofs of 1ofN on your own computer. Used by the package oneofn.
+2026-12-27T10:24:13Z,hiok-cloud,0.7.1,HIOK,MIT,110191,Official Python SDK for HIOK Cloud
+2026-12-27T10:26:27Z,taiwan-forum-mcp,0.3.2,,,13460,Search public Taiwan forum posts for AI agents
+2026-12-27T10:26:43Z,khmer-pii,0.1.1,kimhorP,MIT,374950,Presidio-compatible PII detection and redaction for Khmer text
+2026-12-27T10:27:08Z,bytetrack-rs,0.1.1,,,5738524,Pure Rust ByteTrack multi-object tracker with Python bindings
+2026-12-27T10:28:35Z,indian-stock-market-backtesting-mcp,1.0.2,Tapetide <hello@tapetide.com>,MIT,31729,"Indian stock market strategy backtesting MCP server. Backtest NIFTY, BANKNIFTY and SENSEX options, futures and NSE stocks in plain English from Claude, Cursor, Codex or any MCP client."
+2026-12-27T10:29:51Z,marauders-scrape,0.1.0,,MIT OR Apache-2.0,24935093,Web scraping library with a Rust core
+2026-12-27T10:32:08Z,ddos-shield-ai,2.1.0a1,AI DDoS Protection Team,MIT,5672760,"AI-Powered DDoS Detection, Packet Inspection & Autonomous Mitigation Firewall System (Rust-powered)"
+2026-12-27T10:36:51Z,everxcloud-mcp,0.1.0,EverXCloud <contact@everxcloud.ai>,MIT,10256,"MCP server that lets an AI agent find a cloud GPU to rent: live EverXCloud prices per GPU-hour, GPU catalog and steps to rent. Read-only, no key."
+2026-12-27T10:37:19Z,industrial-ai-kit,0.5.1,Ali Haider,MIT,83115,Visual quality inspection for people and AI assistants. Code decides pass or fail; AI is optional. By KitProof.
+2026-12-27T10:37:23Z,pinfold-cli,0.1.2,"""Hedgerow.dev"" <hello@hedgerow.dev>",MIT,50828,Thin pure-stdlib CI runner and live validation client for Pinfold
+2026-12-27T10:37:46Z,sparky-pyspark,0.3.0,,Apache-2.0,4182114,"Fast Apache Spark, Delta Lake, Apache Iceberg, and Docker Kafka for PySpark tests."
+2026-12-27T10:43:11Z,ownerssecret,0.1.0,Natthasith Pongpetch <natthasithp@users.noreply.github.com>,MIT,51296,"Hides secret values in what an AI coding agent reads back from its tools. A hook for Claude Code; when it breaks, nothing gets through."
+2026-12-27T10:43:40Z,qr-code-generator-python-hk,1.0.0,,,12877,A configurable Python QR code generator with CLI and reusable API
+2026-12-27T10:43:59Z,nocompiler-cloud,0.1.0,,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",31267,Python CLI for remote NoCompiler equivalence proofs
+2026-12-27T10:44:04Z,kotoba-words,0.1.0,John Morris,MIT AND CC-BY-SA-4.0 AND CC-BY-4.0,2816924,"Kotoba 言葉: word lists and word-game rules in English, French, German and Japanese kana. Guess marking, scoring, romaji input, daily words, shiritori. No dependencies."
+2026-12-27T10:44:05Z,bushu,0.1.0,John Morris,MIT AND CC-BY-SA-4.0 AND CC-BY-4.0,260380,"Bushu 部首: find kanji by their radicals. Intersects RADKFILE parts for 6,355 kanji, with Japanese radical names, stroke counts and search by kind. No dependencies."
+2026-12-27T10:44:49Z,maskstride,0.3.0,Harshit Gupta,MIT,235423,Computer vision and mask overlap in Blood for x86-64-v3 CPUs
+2026-12-27T10:45:01Z,ulmium,0.1.0,,Apache-2.0,191369,Fast LLM inference engine for Apple silicon with hand-written Metal kernels
+2026-12-27T10:46:04Z,medivision,0.1.1,Subham Divakar,MIT,28760,"Pretrained PyTorch models for medical images: brain MRI, blood cells, malaria and chest X-rays. For research only."
+2026-12-27T10:49:22Z,snapvault,0.8.0,,MIT,134134,Turn shared captures into Markdown notes in your own repository.
+2026-12-27T10:50:04Z,offline-tts,0.2.2,Lucifer-02,MIT,33099,Offline text-to-speech on Linux with Google's on-device voices (unofficial)
+2026-12-27T10:51:44Z,narry,0.2.1,,MIT,6489318,"An array library written in Nim, with the functions of the Python array API standard and NumPy's values"
+2026-12-27T10:52:39Z,langflow-neomundi,0.1.0,NeoMundi <contact@neomundi.org>,Apache-2.0,26023,NeoMundi measurement component for LangFlow: call the connected model and measure the call
+2026-12-27T10:53:00Z,jisho-data,0.1.0,John Morris,MIT AND CC-BY-SA-4.0 AND CC-BY-4.0,28209911,"Jisho 辞書: an offline Japanese dictionary from JMdict and KANJIDIC2. Look up words by reading, written form, meaning or kanji, with JLPT and school grades. No dependencies."
+2026-12-27T10:54:36Z,llamaindex-neomundi,0.1.0,Sebastien FAVRE <sebastien@neomundi.org>,Apache-2.0,37673,Measure the LLM calls of a LlamaIndex application with the NeoMundi measurement API
+2026-12-27T10:55:04Z,strokeload,0.1.0,,,28217,
+2026-12-27T10:56:17Z,opengatellm-neomundi,0.1.0,,Apache-2.0,600040,"External, non-intrusive NeoMundi measurement connector for OpenGateLLM (the open-source engine behind DINUM's Albert API)."
+2026-12-27T10:56:19Z,nanori-names,0.1.0,John Morris,MIT AND CC0-1.0 AND Unicode-3.0 AND CC-BY-SA-4.0,3949908,"Nanori 名乗り: realistic Japanese people for test data, made from real family and given names, with kanji, katakana furigana, romaji, gender and birth date, seeded; and helpers to split, convert, sort a…"
+2026-12-27T10:56:33Z,pytest-suspect,1.0.1,Adhiraj Madan,MIT,181397,"When your pytest suite fails, rank the functions most likely to contain the bug (spectrum-based fault localization)."
+2026-12-27T10:57:11Z,dokokana,0.1.1,John Morris,MIT,530073,"Dokokana どこかな finds Japanese names in a list by kanji, kana or romaji, while typing and with typing mistakes. No dependencies."
+2026-12-27T10:58:34Z,azure-content-safety-neomundi,0.1.0,,Apache-2.0,44482,Read-only NeoMundi measurement connector for Microsoft Azure AI Content Safety: carries the severity scale and the blocklist-halt caveat that the response itself omits.
+2026-12-27T11:00:20Z,austringer,0.1.0,KishenG,Apache-2.0,237311,"Drive a logged-in browser and read the page as markdown, in one session, for AI agents."
+2026-12-27T11:00:35Z,model-armor-neomundi,0.1.0,,Apache-2.0,48077,"Read-only NeoMundi measurement connector for Google Cloud Model Armor: reads the sanitization verdict a scan already produced, and never lets an incomplete scan read as a clean one."
+2026-12-27T11:01:34Z,lightkeel-sdk,0.6.0,,MIT OR Apache-2.0,42905,"Client and worker for Lightkeel, a task orchestrator"
+2026-12-27T11:02:30Z,cloudflare-one-neomundi,0.1.0,,Apache-2.0,50814,"Shadow AI network-discovery connector for Cloudflare One (Gateway/DLP): classifies Logpush gateway_http/gateway_network records against a known-AI-service domain list, entirely locally, with no NeoMu…"
+2026-12-27T11:02:31Z,sqlvouch,0.1.0,Paras Jain,MIT,94544,Checks your SQL before your code runs.
+2026-12-27T11:04:15Z,csdojo,0.0.1a1,zheyuanzhou@zju.edu.cn,,6669,Align Counter-Strike demo events to a reference tick and export relative times as CSV
+2026-12-27T11:04:16Z,defender-cloud-apps-neomundi,0.1.0,,Apache-2.0,42669,"Shadow AI discovery connector for Microsoft Defender for Cloud Apps: classifies Cloud App Discovery's aggregated per-app report against a known-AI-service reference list, metadata only, with no NeoMu…"
+2026-12-27T11:04:37Z,quickset-native,0.2.0,Yasser Shkeir,MIT,3045823,"The native executor of quickset, for Django-Bolt native routes."
+2026-12-27T11:06:07Z,netskope-neomundi,0.1.0,,Apache-2.0,38514,"Shadow AI network-discovery connector for Netskope: classifies general REST API v2 cloud-app visibility events against a known-AI-service reference list, metadata only, with no NeoMundi API call."
+2026-12-27T11:06:24Z,Qompiler,0.2.2,,,39755793,"Quantum circuit compiler: Python API, Mojo backend"
+2026-12-27T11:07:58Z,fsp-datamodel-idsm-impl,0.0.0,Vector Informatik GmbH,,1311,This is currently a placeholder only. Please contact www.vector.de to obtain a fully functional version.
+2026-12-27T11:08:00Z,fsp-datamodel-msgauthsecoc,0.0.0,Vector Informatik GmbH,,1337,This is currently a placeholder only. Please contact www.vector.de to obtain a fully functional version.
+2026-12-27T11:08:02Z,fsp-datamodel-persistency,0.0.0,Vector Informatik GmbH,,1326,This is currently a placeholder only. Please contact www.vector.de to obtain a fully functional version.
+2026-12-27T11:08:03Z,fsp-datamodel-socomif,0.0.0,Vector Informatik GmbH,,1291,This is currently a placeholder only. Please contact www.vector.de to obtain a fully functional version.
+2026-12-27T11:08:51Z,nx-wmetrics,0.0.1,svcdevops,,1260,Name reserved by svcdevops to prevent dependency confusion attacks. Contains no code.
+2026-12-27T11:08:52Z,nx-wnotification,0.0.1,svcdevops,,1306,Name reserved by svcdevops to prevent dependency confusion attacks. Contains no code.
+2026-12-27T11:08:53Z,nx-wquality,0.0.1,svcdevops,,1261,Name reserved by svcdevops to prevent dependency confusion attacks. Contains no code.
+2026-12-27T11:08:54Z,nx-wsonarq,0.0.1,svcdevops,,1251,Name reserved by svcdevops to prevent dependency confusion attacks. Contains no code.
+2026-12-27T11:09:21Z,palo-alto-ai-access-neomundi,0.1.0,,Apache-2.0,42161,"Shadow AI network-discovery connector for Palo Alto Networks AI Access Security: classifies Strata Logging Service AI Conversation Log records, metadata only, with no NeoMundi API call. Never reads c…"
+2026-12-27T11:10:55Z,squid-neomundi,0.1.0,,Apache-2.0,54231,"Shadow AI network-discovery connector for Squid: classifies access.log destinations against a known-AI-service domain list, entirely locally, with no NeoMundi API call."
+2026-12-27T11:12:58Z,thermal-printer-ble,0.1.0,Martin Vidner,MIT,26818,"Print black-and-white images on the Tronic Mini Pocket Printer (""Thermo Printer"") over Bluetooth LE"
+2026-12-27T11:12:59Z,bionemo-neomundi,0.1.0,,Apache-2.0,38952,"Read-only NeoMundi provenance reader for NVIDIA BioNeMo's published resource registry: reports, per artefact, whether its integrity can be verified and whether it is reachable outside NVIDIA."
+2026-12-27T11:13:17Z,tensogram-earthkit,0.25.0,ECMWF <software@ecmwf.int>,Apache-2.0,72585,earthkit-data source and encoder plugins for tensogram .tgm files
+2026-12-27T11:14:05Z,ctxbridge-mcp,1.0.0,Vedant Vasundekar,MIT,262595,"Local, zero-cloud MCP server for cross-IDE developer memory and session handoff."
+2026-12-27T11:14:29Z,thiswayup,0.1.0,,MIT,10780834,"Finds out which way is up in a photo or a scan, and turns it upright"
+2026-12-27T11:15:27Z,eegpfn,0.0.1,,,2068,Early development. First full release to follow.
+2026-12-27T11:16:00Z,chemprop-neomundi,0.1.0,,Apache-2.0,40773,"Read-only NeoMundi provenance reader for Chemprop training runs: reports under what conditions a result was produced, and names what the run does not record about itself."
+2026-12-27T11:16:20Z,afn-cli,0.4.1,Andrea Borruso,MIT,96108,CLI e libreria Python per cercare le fotografie aeree dell'Aerofototeca Nazionale (ICCD)
+2026-12-27T11:16:45Z,subbit-runtime,0.4.1,Parth Rastogi,MIT,70018,Sub-1-bit LLM compression and fused Triton inference engine for low-VRAM GPUs
+2026-12-27T11:17:01Z,deltavram,0.2.2,Parth Rastogi,MIT,114475,"Zero-JVM direct Delta Lake to GPU VRAM streaming engine with pinned-memory ring buffers, overlapped CUDA DMA, DLPack DataLoader, and Delta CDF support."
+2026-12-27T11:17:01Z,subbit-databricks,0.2.1,,MIT,34474,Azure Databricks Auto Loader Medallion ETL and PySpark Arrow-to-GPU conduit for subbit-runtime
