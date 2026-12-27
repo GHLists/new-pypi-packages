@@ -1,0 +1,42 @@
+created_at,package,version,author,license,size,summary
+2026-12-27T14:18:53Z,yubar,0.4.0,,Apache-2.0,155967,"Menu bar items from the output of scripts, as SwiftBar and xbar make them, on macOS, Windows and Linux"
+2026-12-27T14:18:54Z,qldpc-fusion,5.0.0,Roshan Kumar <roshansingh11yt@gmail.com>,Apache-2.0,112865,Zero-dependency C++20 4-stage hybrid fusion qLDPC & circuit-level DEM decoder with Stim/Sinter integration.
+2026-12-27T14:19:59Z,PathDoc,0.1.0rc1,,MIT,57312,Evidence-based local connectivity diagnostics
+2026-12-27T14:21:51Z,hotn,0.3.0,,MIT,4929969,"Hack old things new: a small 3D renderer that looks like an old console, with light that no old console had"
+2026-12-27T14:25:14Z,oxiport-langchain-text-splitters,0.1.0,,MIT,2616473,Rust-powered drop-in replacement for langchain-text-splitters
+2026-12-27T14:27:29Z,cn-mobile-preview,0.1.0,,,14418,Preview mainland China mobile number imports with masked output and duplicate row references.
+2026-12-27T14:27:42Z,thriftgate,0.6.0,herinpatel15,MIT,96863,An LLM gateway that tries a cheap local model first and pays for a hosted one only when a check fails.
+2026-12-27T14:29:44Z,arc56-generated-prath-b8d0a0ea,1.1.2026122714,PrathamKalburgi,,123188,Generated ARC-56 Algorand smart-contract clients for PrathamKalburgi/AlgoPay-Oracle.
+2026-12-27T14:35:39Z,chjepa,0.1.5,Nandha Kishor M,Apache-2.0,106412,"CH-JEPA: Causal-Hierarchical Audio-Visual Occlusion-Aware JEPA World Model with Kernel-CME Uncertainty, Hierarchical CVaR Planning, and Zero-Backprop Continual Adaptation"
+2026-12-27T14:35:40Z,irlingo,4.1.1,,MIT,5421862,"Send and receive infrared remote codes, and record remotes, through a Raspberry Pi or an ESPHome device"
+2026-12-27T14:37:12Z,cdrpipe,0.1.0,"Xinyu Tang, Marina Sirota",MIT,20874,Python client for the CDRPipe transcriptional drug-repurposing API
+2026-12-27T14:37:38Z,energy-ai-kit,0.2.0,Ali Haider,MIT,1268187,Finds unusual electricity use in buildings from meter readings. Runs on your own computer. By KitProof.
+2026-12-27T14:38:03Z,openqmd,0.1.0,,Apache-2.0,76938,Quantum force provider for OpenMM: QM/MM dynamics with sample-based quantum diagonalization on IBM Quantum
+2026-12-27T14:38:13Z,catchr,0.1.0,,MIT,136107,Catchr public API client
+2026-12-27T14:38:38Z,arc56-generated-purva-2e4dca1f,1.2.2026072010,purvacode-80,,21049,Generated ARC-56 Algorand smart-contract clients for purvacode-80/IntegriKey-Algorand.
+2026-12-27T14:38:57Z,moe-picker,0.1.0,Andrea Rossetti,MIT,199679,"Pick the best llama.cpp offload flags for an MoE GGUF under your VRAM cap — enumerates candidates, benchmarks them, recommends a command."
+2026-12-27T14:39:41Z,arc56-generated-qmrkt-0ac918b1,1.2.2026072010,qmrkt,,42853,Generated ARC-56 Algorand smart-contract clients for qmrkt/contracts.
+2026-12-27T14:40:45Z,arc56-generated-qmrkt-ts-sdk,1.2.2026072010,qmrkt,,30214,Generated ARC-56 Algorand smart-contract clients for qmrkt/ts-sdk.
+2026-12-27T14:42:21Z,penfield-import,2.0.2,Penfield,AGPL-3.0-or-later,247337,Import Obsidian vault notes or Penfield export ZIPs into Penfield
+2026-12-27T14:48:34Z,oxiport-openpyxl,0.1.0,,MIT,5846000,Rust-powered drop-in replacement for openpyxl
+2026-12-27T14:48:49Z,machi-postal,1.20261130.0,"""Tomohiro Kaneda (Kurashina Design)"" <oss@kurashina.jp>",MIT,3728654,"Offline Japanese postal code lookup and address autocomplete for Java, Node.js, and Python, built from the official Japan Post data / 日本郵便の公式データによる、郵便番号の住所検索と住所補完のオフラインライブラリ（Java・Node.js・Python）"
+2026-12-27T14:52:23Z,dj-bebop,0.1.0,Adam Hill,MIT,66942,"Faster Django in one line: dj-mint (ORM reads) and dj-fresco (UI layer), plus dj-spry (dev server) as an extra."
+2026-12-27T14:52:57Z,narrative-ai,0.5.0,Narrative AI Team,MIT,1325237,"AI-powered voice diary framework: STT, TTS, LLM, RAG, and voice-agent engines"
+2026-12-27T14:54:38Z,fuel-local,0.0.1b5649,Circles,MIT,10879,PyPI fuel-local Python Package owned by Circlez.ai
+2026-12-27T14:55:28Z,wechat-rss-minimal,0.1.0,,MIT,74217,"Minimal, low-attack-surface WeChat Official Account to RSS/OPML service for Miniflux."
+2026-12-27T14:55:36Z,aamio-sign,0.1.0,AI SENSE AS,MIT,77983,"Sign files and web pages with Ed25519, verify a publisher's JWS against a JWKS, and optionally anchor the signature with Verifyum."
+2026-12-27T14:58:45Z,nexaio,0.1.1,Vikash Singh <vikash.singh@linuxmail.org>,MIT,80026,next generation I/O for Python.
+2026-12-27T14:59:44Z,dspy-kosa8,0.1.0,kosa8,MIT,16753,"Run DSPy's code interpreters (dspy.RLM, ProgramOfThought, CodeAct) in kosa8 Cloud microVM sandboxes."
+2026-12-27T15:01:16Z,typed-ondo-perps,0.1.0,Marcel Claramunt <marcel@tribulnation.com>,MIT,251907,"A fully typed, validated async client for the Ondo Perps API."
+2026-12-27T15:02:13Z,nextjs-gradio,0.1.1,,Apache-2.0,40409,"Run a Next.js app and a Gradio API on one URL, also in a Hugging Face ZeroGPU Space."
+2026-12-27T15:02:45Z,ovos-skill-tv,0.1.0a1,emkay-voice,Apache-2.0,201413,"A television for OpenVoiceOS: channels from providers you install or add yourself, played through OCP, and a TV guide you can ask. It comes with no channels. Made for Emkay, works on any OpenVoiceOS."
+2026-12-27T15:04:01Z,django-stockhold,0.1.1,Sangit B M,MIT,21041,Hold stock during checkout so a shop never oversells.
+2026-12-27T15:04:32Z,sentinel-wallet,0.1.0,Ankit Sahoo <sahooankit833@gmail.com>,MIT,129226,"Local-first security & spending control plane for any AI commerce MCP server — deterministic caps, durable HITL approvals, idempotency locks, kill switch, audit chain, and DPDP-aligned PII redaction."
+2026-12-27T15:04:39Z,django-shelf-life,0.5.0,pascalalm <contact@pascalalm.fr>,BSD-3-Clause,546716,"How long personal data stays in a Django project, and how it leaves: retention declared per model, automatic erasure, erasure on request."
+2026-12-27T15:05:54Z,ovos-tv-provider-archive,0.1.0a5,emkay-voice,Apache-2.0,131440,"Old television for ovos-skill-tv, from the Internet Archive: cartoons, space, trains, silent comedy and the first films ever made. Chosen by hand and free to show."
+2026-12-27T15:09:59Z,jsonschema-colander,0.4,Novareto GmbH <ck@novareto.de>,MIT,154117,Colander schema from jsonschema
+2026-12-27T15:10:07Z,emailchaser,0.1.0,Emailchaser <support@emailchaser.com>,MIT,40098,"The official Python client for the Emailchaser API: campaigns, leads, replies, mailboxes, webhooks, email verification and lead search."
+2026-12-27T15:12:08Z,ovos-tv-provider-public,0.1.0a1,emkay-voice,Apache-2.0,76325,"Television from public institutions for ovos-skill-tv: the United Nations and the European Union, with what is on. Each is shown the way its sender allows."
+2026-12-27T15:12:53Z,laaf,0.2.0,"Ken Huang, Manish Bhatt, Kamal Ahmed, Muhammad Aziz Ul Haq, Yasir Mehmood",Apache-2.0,2949077,Logic-layer Automated Attack Framework — Enterprise LPCI Red-Teaming for Agentic LLM Systems
+2026-12-27T15:13:39Z,rangefind,2.0.0,Xavier Jodoin <xavier@jodoin.me>,MIT,25442572,"Zero-server static HTTP-Range search, hybrid IVF vectors, and geo/OSM in Rust for Python."
+2026-12-27T15:15:20Z,moolbase,0.4.0,RASVAI,Apache-2.0,580011,Local embedded agent memory with automatic MCP setup
