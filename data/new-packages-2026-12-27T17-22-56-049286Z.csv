@@ -1,0 +1,46 @@
+created_at,package,version,author,license,size,summary
+2026-12-27T16:04:19Z,serial-port,0.1.2,Danny Vaca <danny270793@icloud.com>,MIT,13677,"A serial communication library for Python, a wrapper around pyserial"
+2026-12-27T16:20:18Z,jay-sdk,0.1.0,JIDAI LABS LLC,Apache-2.0,543513,"Build agents on your company's Jay with your own functions; read its data, ask it questions and report your programs' runs."
+2026-12-27T16:20:29Z,sharkly,0.1.0,,,5158127,
+2026-12-27T16:20:29Z,tranformers-ttl,0.1.0,Package Maintainer,MIT,17579,Copy and display NLP SEE Part B practical programs in Jupyter notebooks
+2026-12-27T16:22:28Z,struaxis,1.0.0,Kyaxris Labs,Apache-2.0,507543,"Local-first, adapter-driven DAG runtime for AI data, training, evaluation and GPU workflows"
+2026-12-27T16:22:38Z,ckksml-engine,0.1.0,Bryan Kano Ferreira,BSD-3-Clause,4900099,Encrypted prediction engine for machine learning models (experimental)
+2026-12-27T16:23:32Z,ovos-media-output-plugin-kodi,0.1.0a2,emkay-voice,Apache-2.0,26258,"Kodi as one of the house's screens for OpenVoiceOS (ovos-PHAL-plugin-media-output): films, streams and music on a Kodi in a room, found on the network"
+2026-12-27T16:24:02Z,devenui,1.0.1,DevEN Systems,,50559420,DevEN 1.0.0 (devenui) — Desktop Power System Analysis Workstation with all integrated engines
+2026-12-27T16:25:29Z,penfield-liberate,0.1.1,Penfield,AGPL-3.0-or-later,528939,Liberate your Claude and ChatGPT archives into an open local Markdown + YAML Obsidian vault (with optional Penfield bundle/push).
+2026-12-27T16:25:36Z,msan-research,0.1.0,Debmalya Ray,MIT AND CC-BY-4.0,25628,Frozen ordinal threshold diagnostics and experimental candidate fitting
+2026-12-27T16:26:48Z,atomdb-sdk,0.4.0,,Apache-2.0,6275695,ATOM DB native embedded developer preview
+2026-12-27T16:30:44Z,thymexam,0.1.0,thymexam contributors,MIT,36752,Генератор стартовых FastAPI-проектов для учёта студентов и заказа обуви
+2026-12-27T16:31:30Z,econometrics-replication-lab,0.5.0,Mohamed Abdullahi Shaiye,MIT,28553,"Econometrics methods from first principles in Python and Stata, with formulas, examples, tests and clear notes on assumptions"
+2026-12-27T16:31:53Z,django-image-annotation,1.0.0,SnapApp <hello@snapapp.im>,LicenseRef-SnapApp-Annotate,75586,"Image annotation for Django forms and the admin: people draw arrows, boxes, text and numbered steps on an uploaded image, crop it and cover what is private."
+2026-12-27T16:32:45Z,pinmcp,0.1.0,Rohan Dhar,MIT,52963,"Zero-cloud cryptographic lockfile, OWASP MCP03 scanner, and real-time STDIO firewall for Model Context Protocol (MCP) servers."
+2026-12-27T16:32:49Z,astrbot-plugin-sdk,0.0.1a1,,,618841,Public SDK and plugin runtime for AstrBot
+2026-12-27T16:32:57Z,spinalatlas,0.0.1,Alexander Bakhshiev,MIT,111310984,"Cat spinal cord atlas and section mapping: segment level, laminae and nuclei, neurons. Web interface, job queue and offline course."
+2026-12-27T16:33:52Z,squidex,1.0.0,Squidex,MIT,684554,"The official Python SDK for Squidex, the open source headless CMS."
+2026-12-27T16:34:11Z,ratecenter,0.5.0,,MIT,712033,"Offline telecom intelligence for US and Canadian phone numbers: carrier of record, corporate identity, and FCC enforcement from a local warehouse of public numbering data"
+2026-12-27T16:36:23Z,thalovant-skill-sonos,0.5.2,Thalovant <support@thalovant.com>,BSD-3-Clause,3776815,"Control a household's Sonos speakers by voice from any Thalovant device, through the hub's home router"
+2026-12-27T16:39:00Z,bazi-paipan,0.1.0,kinsenam,MIT,38033,"Zero-dependency single-file Bazi chart casting (paipan): four pillars, luck cycles, solar terms, true solar time. Calendar layer only, no interpretation."
+2026-12-27T16:39:55Z,project-call-handoff,0.1.0,Almira Wicaksono,,8151,Route project call notes to responsible teams and track callback deadlines offline.
+2026-12-27T16:44:57Z,netherframe.mcp,0.1.0,Sourabh Cheedella,MIT,288855,Model Context Protocol (MCP) server for Netherframe (Tier 0 static and isolated Tier 1/2 inspection)
+2026-12-27T16:44:58Z,netherframe.inventory,0.1.0,Sourabh Cheedella,MIT,130727,"Confidentiality-preserving unified cloud asset inventory, shadow-IT coverage, and safe adoption for Netherframe"
+2026-12-27T16:45:00Z,netherframe.permissions.hashicorp.aws,0.1.0,Sourabh Cheedella,MIT,195907,"AWS IAM permission catalog, pure-Python three-valued evaluator, and policy synthesizer for Netherframe"
+2026-12-27T16:45:02Z,netherframe.backends.cloudflare,0.4.0,Sourabh Cheedella,MIT,16106,Cloudflare R2 state and bucket bootstrap for Netherframe
+2026-12-27T16:48:17Z,langchain-lawpanels,0.1.0,,MIT,31353,"LangChain tools for LawPanels 50-state law data, SanctionScout sanctions screening, Global Tariff duty and landed cost, and StorefrontPulse store data."
+2026-12-27T16:49:35Z,langchain-portrait-photo-lint,0.1.0,witttpeter <hello@looksmaxscale.com>,MIT,29391,"LangChain tools for offline portrait capture quality linting, roll-normalized 2D facial proportion math, and progress-photo comparability checks."
+2026-12-27T16:51:12Z,evillab-kit,0.1.0,ElderEvil,MIT,20334,"Reusable FastAPI/SQLModel primitives: UTC datetime contract, model mixins, partial models, pagination, generic responses, request-id middleware."
+2026-12-27T16:53:01Z,ropaca,0.4.1,The ropaca contributors,Apache-2.0,18859092,Run any robot skill with one command
+2026-12-27T16:53:25Z,anthroreweight,0.1.0,Kannan Anil Kumar,MIT,97061,Nearest-neighbour reweighting of anthropometric data to a target population
+2026-12-27T16:53:39Z,odoo-upgrade-readiness,0.1.0,VersionBridge,LGPL-3.0-or-later,24654,Quick heuristic scan of custom Odoo addons for well-known upgrade-break patterns
+2026-12-27T16:54:45Z,rspat,1.0.0,"""Robert J. Hijmans"" <r.hijmans@gmail.com>",GPL-3.0-or-later,14532,Example data for the spatial data analysis tutorials for Python at rspatial.org
+2026-12-27T16:55:35Z,repotruth,0.1.0,Mohammad Zain Bhat,MIT,210985,Verify whether a software repository actually delivers what its documentation promises.
+2026-12-27T16:56:20Z,agente-reversing,0.1.0,Samuelito,MIT,32007,Agente CLI de ingenieria inversa para binarios ELF ARMv7 (.so) asistido por IA y kernels NEON.
+2026-12-27T16:58:48Z,double-charge-lab,0.1.0,Manas Jena,MIT,29509,"Will your retry charge the customer twice? Offline simulation of duplicate payments from timeouts, double-clicks and broken idempotency keys, plus a code scan for the anti-patterns. Deterministic, ze…"
+2026-12-27T16:59:18Z,multicolor-name-sign,1.0.0,spatchip,MIT License Copyright (c) 2026 spatchip and multicolor-name-sign contributors Permission is hereby…,6597845,Config-driven multi-colour 3D name sign and door hanger generator for Bambu Lab AMS printers.
+2026-12-27T17:01:30Z,cav-hub,0.4.0,Bit Lake Lab <admin@bitlakelab.com>,Apache-2.0,52786,"Official Python SDK for CAVS Hub — the deduplicating, content-addressed artifact store for AI, CI/CD and build pipelines."
+2026-12-27T17:02:52Z,fishmesh,0.1.0,Fishmesh <support@fishmesh.ai>,MIT,10359,"Live data and image, video, sound and 3D models through one Fishmesh API key."
+2026-12-27T17:06:27Z,cmdr-registry,1.1.1,,MIT,45272,"Fast, strictly typed command registry for Python functions"
+2026-12-27T17:10:03Z,fastapi-instant-deploy,1.0.0,,MIT,23972,"Deploy FastAPI, Flask, ASGI & persistent /data SQLite apps to a live public HTTPS URL in 1 command with no signup or API key. 72-hour non-sleeping Ubuntu 24.04 Linux VM preview with 0600 claim URL."
+2026-12-27T17:13:07Z,pitot-sdk,0.0.0.dev0,,,1690,The Python client of Pitot. This version reserves the name and has no code.
+2026-12-27T17:15:20Z,x-tangent-lab-clic,0.1.0,,MIT OR Apache-2.0,2679557,"Python bindings for clic: unified CLI, environment variables, config files, and interactive prompts from a single dataclass."
+2026-12-27T17:22:24Z,openipdata,1.0.0,,MIT,26483,"Free IP geolocation, ASN and IP risk data: download the CC0 openipdata.org MMDB (GeoLite2 layout, rebuilt twice a day) or use the free JSON API. No key."
+2026-12-27T17:22:35Z,ring-size-ru,0.1.0,Anna Belova,MIT,9615,"Ring size converter: Russian (mm diameter), circumference, EU and US sizes, size from a measured finger."
