@@ -1,0 +1,52 @@
+created_at,package,version,author,license,size,summary
+2026-12-27T08:20:07Z,sreeja-agentic-terminal,0.1.0,,,2275,Agentic Terminal MCP Server
+2026-12-27T08:20:08Z,telepyro-plus,1.1.0,Kamal Kumar,MIT,135253,"TelePyro+ (telepyro-plus) — a complete, easy-to-call wrapper for Kurigram/Pyrogram Rich Messages (Bot API 10.1+), native colored Inline & Reply keyboards, streaming drafts, UI components, and safe bo…"
+2026-12-27T08:22:36Z,ecgflip,0.1.0,Muhammad Allam Rafi,MIT,24702,"Find ECG machine statements, such as an acute infarct alarm, that vanish on the next recording."
+2026-12-27T08:23:06Z,querypilot-ai,0.1.0,,MIT,36246,Ask plain-English questions about SQL databases using Gemini
+2026-12-27T08:23:30Z,sightclick,0.2.0,Aryavvij,MIT,60483,"Stops AI browser agents from being clickjacked: every Playwright click lands on what is visible, or is refused with a reason."
+2026-12-27T08:27:23Z,cinepy,0.2.0,cinepy contributors,MIT,198906,"Local-first, code-first video editing and motion graphics engine for Python."
+2026-12-27T08:28:11Z,snakekam,0.1.0,"Claude (Anthropic), Jack Qiao",LGPL-3.0-only,363454,Python port of MakerCAM/PartKAM — SVG vector art to CNC G-code toolpaths
+2026-12-27T08:28:18Z,room-match,0.1.0,Lumonopolis,MIT,67900,"Blind De-Room -> Re-Room ADR dialogue acoustics, minimum-phase match EQ, and living 60 s room-tone matcher"
+2026-12-27T08:30:00Z,phase-match,0.1.0,Lumonopolis,MIT,59326,"Dynamic time-varying multi-mic, multi-actor crosstalk, and stereo tape azimuth phase aligner (pure physics DSP, zero ML)."
+2026-12-27T08:30:33Z,check-paper-numbers,0.1.0,FLORN AI <contact@florn.ai>,MIT,34507,Check the numbers in a research paper against the Excel workbook or CSV behind its figures and tables.
+2026-12-27T08:31:01Z,migration-gate,0.1.0,Manas Jena,MIT,25489,"Deterministic database-migration safety gate: expand/contract phases, lock risk, old-code compatibility, reversibility and a safer split plan. Offline, never executes SQL."
+2026-12-27T08:31:01Z,slowsiren,0.1.0,Muhammad Allam Rafi,MIT,30761,"Splits a change in response time between two periods into dispatch, travel and case mix, from any dispatch CSV."
+2026-12-27T08:32:30Z,nemochonk-abliterated,0.3.0,,Apache-2.0,7434627,"vLLM plugin that abliterates NemoChonk-Nano-95B-A7B at inference time, without editing its weights"
+2026-12-27T08:32:40Z,fossils,0.6.5,,MIT,246925,"A Git-native tool that timestamps private work on Bitcoin, syncs it with age encryption, and publishes verifiable proofs without exposing the work itself."
+2026-12-27T08:34:37Z,khmer-klt,1.0.1,mrryoutchengdev <mrryoutchengdev@gmail.com>,MIT,53191,"KLT (Khmer-Latin Transliteration): Khmer-to-Latin (English) name transliteration library covering all 33 consonants (ក–អ), subscripts, vowels, diacritics, and bulk conversion."
+2026-12-27T08:36:30Z,portmole,0.2.0,Kanishk Pachauri <itskanishkp.py@gmail.com>,MIT OR Apache-2.0,3042604,A tiny (and pretty) program for viewing + killing ports.
+2026-12-27T08:37:28Z,im-delivery,0.1.0,,,98525,Copied housekeeping WeCom delivery / nightly chain mechanisms with registry and host adapters
+2026-12-27T08:39:48Z,shocksort,0.1.0,Muhammad Allam Rafi,MIT,25070,"Score published blood sepsis signatures exactly as published, or refuse. For research, not diagnosis."
+2026-12-27T08:40:53Z,paralix,2026.12.27,,,1204739,Single-node C++ and Python execution with dynamic inputs and reusable teams
+2026-12-27T08:40:54Z,opellect,0.1.0,,,34026,
+2026-12-27T08:41:21Z,parley-vous,0.4.0,James Ross,Apache-2.0,896482,"The thin Python adapter (parley_vous) over the Parley-vous Rust/WebAssembly core, with generated message and bridge TypedDicts."
+2026-12-27T08:41:36Z,bytacloud,0.1.0,BytaCloud <hello@bytacloud.com>,MIT,11163,"One API for AI images, video, music, sound effects, speech and text"
+2026-12-27T08:42:34Z,envwhere,0.1.1,Ahmed Ayman,MIT,24157,"Show where an environment variable comes from, in the order your shell applies it"
+2026-12-27T08:44:41Z,qi-agent-client,0.1.0,,,28673,Lightweight async Python SDK for the Qi-Agent Product Server (/v1 API)
+2026-12-27T08:46:04Z,synth-match,0.1.0,Lumonopolis,MIT,91244,"Audio-to-DX7 FM inverse synthesizer: turn any single-note audio clip into a playable, velocity- and keyboard-scaled Yamaha DX7 / Dexed .syx patch on CPU."
+2026-12-27T08:46:09Z,burin-vec,0.2.0,Lumonopolis,MIT,84196,"Zero-ML deterministic anisotropic flow-field copperplate, woodcut, laser slate & 3D CNC V-carve engraving vectorizer"
+2026-12-27T08:46:09Z,cel-fill,0.3.0,Lumonopolis,MIT,93481,Zero-ML deterministic 2D cel animation flat-color gap-closing and cross-frame region propagation
+2026-12-27T08:46:14Z,keel-evals,0.4.0,Preston Jones,MIT,84630,"Regression gate for LLM agents: fail the build when one case breaks, even if the average holds."
+2026-12-27T08:48:40Z,indoslang-nlp,1.0.0,IndoSlang Contributors,MIT,283254,"Fast, deterministic, and modular Python library for Indonesian social media slang, live-commerce script signals, transcript cleaning, elongation, leetspeak, and abbreviation normalization."
+2026-12-27T08:49:33Z,sigcheck,1.0.0,Ahmed Ayman,MIT,19322,"Report what each Solidity signature check binds: nonce, deadline, chain id, verifying contract"
+2026-12-27T08:49:53Z,sshwhy,0.2.0,Ahmed Ayman,MIT,27174,"Explain why an SSH login failed, in one cause and one fix"
+2026-12-27T08:50:16Z,tlsdoctor,0.2.0,Ahmed Ayman,MIT,29477,"Explain why a TLS connection fails, with the chain the server actually sent"
+2026-12-27T08:50:26Z,tennislayer,0.1.0,,MIT,27836,"Official Python SDK for the TennisLayer v1 tennis data API (REST, point-by-point, draws, and live SSE streams)."
+2026-12-27T08:50:29Z,aioonedrive,0.3.0,Josef Zweck <josef@zweck.dev>,MIT,53429,"Async Python library for the files in a OneDrive, through the Microsoft Graph API."
+2026-12-27T08:52:13Z,logrotategen,0.1.1,Ahmed Ayman,MIT,19298,"Write a logrotate config for your logs, check it with logrotate -d, then print it"
+2026-12-27T08:52:25Z,csvref,0.2.0,Ahmed Ayman,MIT,19417,Check that CSV keys exist where they should: referential integrity across files
+2026-12-27T08:52:45Z,phybora-benchmark,1.0.0rc7,Rohit Salgotra,GPL-3.0-only,118625,Physics-derived benchmark generation for continuous optimization
+2026-12-27T08:55:44Z,moob,1.0.0,Mohammadreza Amani,MIT,156684,"Use your phone as a wireless keyboard, touchpad, media remote and microphone for your computer over WebSocket (Wayland/X11/macOS/Windows)."
+2026-12-27T08:56:07Z,django-pdfgate,1.0.0,PDFGate <support@pdfgate.com>,MIT,24377,"Django integration for the PDFGate API. Generate PDFs from HTML, process PDFs and collect signatures."
+2026-12-27T08:56:10Z,gradekit-202513093026,0.1.0,郭笑宇 <202513093026@mails.cuc.edu.cn>,MIT,11938,A lightweight grade evaluation and score statistics toolkit for teaching demos.
+2026-12-27T08:58:11Z,nomos-agent,0.45.0,Xinghua Zhao <zhaoxinghua07@126.com>,Proprietary,650557,nomos agent: a governance-first general agent built and run entirely on the LGD/UIBC theory stack
+2026-12-27T09:00:00Z,borrowed-signal,1.0.0,"Lies Dina Liastuti, Muhammad Allam Rafi, Averina Geffanie Suwana",MIT,2475779,Ask whether a blood gene panel for myocardial infarction does any better in infarction than in sepsis or trauma
+2026-12-27T09:00:35Z,dxb-textkit,1.0.0,丁秀斌 <3523144370@qq.com>,MIT,12542,"A tiny text toolkit: count characters, clean text and summarize statistics."
+2026-12-27T09:01:19Z,pulse-or-age,1.0.0,"Lies Dina Liastuti, Muhammad Allam Rafi, Averina Geffanie Suwana",MIT,1120119,"Heart rate against ECG age as predictors of death, with the locked Cox models, a fast C-index and 57,116 patients to check them on"
+2026-12-27T09:01:27Z,countedtwice,0.1.0,"Lies Dina Liastuti, Muhammad Allam Rafi, Averina Geffanie Suwana",MIT,1258103,Find arrays that appear in two expression datasets before you call one of them external validation.
+2026-12-27T09:03:15Z,zcash-shielded-trade,0.1.0,Nelkon Hermann <nhermann830@gmail.com>,MIT,21534,"Non-custodial Python SDK for Zcash ZIP-321 payment request URIs, 512-byte encrypted memos, and Unified Full Viewing Key (UFVK) selective-disclosure audit proofs."
+2026-12-27T09:07:13Z,cdr-mcp-victor2026,1.0.0,,,14426,CDR MCP server: AI 按毫米坐标画图，导出 SVG / CorelDRAW X4 可打开的 CDR version 14
+2026-12-27T09:09:17Z,tectixbase,0.4.0,TecTixBase EURL <contact@tectixbase.com>,LicenseRef-Proprietary,206992,"TecTixBase standalone SDK — pre-execution evaluation of wrapped AI tool calls with locally signed, offline-verifiable receipts"
+2026-12-27T09:09:45Z,signal-gating,0.1.0,Signal Gating Protocol,Apache-2.0,868725,"Decide which events reach which agent, and keep a record of every decision."
+2026-12-27T09:11:31Z,qucert,0.1.0,Abhinav Gautam <abhinav@codebuckets.in>,Apache-2.0,203695,"Independent checker for qassert proof certificates (exact arithmetic, standard library only)"
+2026-12-27T09:17:02Z,futuremail-sdk,0.1.0,,MIT,7051,"Python client for FutureMail email, inboxes and agents"

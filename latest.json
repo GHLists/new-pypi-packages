@@ -1,27 +1,20 @@
 {
   "list": {
-    "count": 35,
-    "from": "2026-12-27T07:20:31.314043Z",
-    "path": "data/new-packages-2026-12-27T08-18-39-943175Z.csv",
-    "to": "2026-12-27T08:18:39.943175Z"
+    "count": 51,
+    "from": "2026-12-27T08:18:39.943175Z",
+    "path": "data/new-packages-2026-12-27T09-18-39-071358Z.csv",
+    "to": "2026-12-27T09:18:39.071358Z"
   },
   "pending": [
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-27T06:11:00Z",
       "package": "agnetcrux",
       "since": "2026-12-27T05:22:59.796966Z",
       "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-27T04:37:21Z",
-      "package": "marthardwareguard",
-      "since": "2026-12-27T04:18:39.58534Z",
-      "version": null
     }
   ],
-  "serial": 45797188,
+  "serial": 45799220,
   "source_truncated": false,
-  "window": "2026-12-27T08:18:39.943175Z"
+  "window": "2026-12-27T09:18:39.071358Z"
 }
