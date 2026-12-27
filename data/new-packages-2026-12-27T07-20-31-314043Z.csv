@@ -1,0 +1,50 @@
+created_at,package,version,author,license,size,summary
+2026-12-27T06:25:54Z,safetrim,1.0.0,"""Juwon Seo (서주원, OMEGA SYSTEMS)"" <seodes105@gmail.com>",MIT,112056,"Make PyInstaller folders, virtual environments and Lambda packages smaller: remove unused files, run the app, put back what broke."
+2026-12-27T06:27:40Z,bc-db,0.1.28,Kotan Tech,GPL-3.0-or-later,7632848,"BoardCraft game databases from the command line: import, list, search and explore records of 18 board games (PGN, PDN, SGF, KIF)"
+2026-12-27T06:30:05Z,narrareel,2.2.0,SanTiwari07 and NarraReel contributors,MIT,6323831,"Turn your script into a Reel, Short or YouTube video - free AI voices or your own cloned voice, exact duration, viral-style captions. Local and open source."
+2026-12-27T06:31:45Z,crawlora-boxofficemojo,0.1.0,Crawlora,MIT,29827,"Python client for Crawlora's hosted Box Office Mojo API. Access box office grosses, release calendars, weekend and annual charts, titles, franchises, brands, genres, and showdowns."
+2026-12-27T06:33:41Z,rundelta-cli,0.1.0,,MIT,39896,"Compare command performance, output, files and experiment metrics locally."
+2026-12-27T06:34:29Z,exchange-pipeline,0.1.0,yuankihengyi,Apache-2.0,15501,兑换流水线五环算子包：登记-提炼-兑换-分发-回写闭环状态机（规则版）
+2026-12-27T06:39:05Z,strata-supplier-risk-radar,0.2.20261227,,,845566,Zero-leak salted SHA-256 multi-agency supplier risk radar & MCP screening tool
+2026-12-27T06:39:51Z,horo-webterm,0.7.1,,MIT,712224,"Open a Hermes session from a button on your own website, as a chat or a terminal."
+2026-12-27T06:40:00Z,dex-connector-razorpay,0.2.0,,MIT,114374,Razorpay connector for Dex Flows
+2026-12-27T06:41:30Z,dex-connector-recurly,0.2.0,,MIT,117805,Recurly connector for Dex Flows
+2026-12-27T06:43:03Z,dex-connector-reddit,0.3.0,,MIT,130152,Reddit connector for Dex Flows
+2026-12-27T06:44:01Z,danielverse-dictionary-mcp,0.2.0,Chenghan Yang,MIT,1064560,Dictionary lookup tools for AI agents over MCP-style JSON-RPC
+2026-12-27T06:44:02Z,danielverse-idiomcheck,0.2.0,Chenghan Yang,MIT,1064586,"Collocation and idiom-usage checking with a 20,000-entry rewritten lexicon"
+2026-12-27T06:44:04Z,danielverse-lexiconguard,0.2.0,Chenghan Yang,MIT,1064628,Wording-risk scanner for absolute claims in AI and customer-facing text
+2026-12-27T06:44:05Z,danielverse-pronunciationdesk,0.2.0,Chenghan Yang,MIT,1064552,Batch IPA lookup and unknown-word review queue (no speech scoring)
+2026-12-27T06:44:05Z,streamlit-image-editor,1.0.0,SnapApp <hello@snapapp.im>,LicenseRef-SnapApp-Annotate,80902,"Interactive image annotation, cropping, numbered steps, and irreversible Safe Redact component for Streamlit (1.20 through 1.69+). Zero external CDN dependencies, works offline."
+2026-12-27T06:45:22Z,delta-vitals,1.0.0,,MIT,80336,Read-only Delta Lake health diagnostics for Databricks workspaces
+2026-12-27T06:47:14Z,mnemogate,0.2.1,Sasha Mamaev <161672526+master5d@users.noreply.github.com>,MIT,389707,Screen memory notes before admission and keep a hash-chained record of decisions.
+2026-12-27T06:47:15Z,instagrapi-relaxed-types,3.2.26.post1,hyeonseungkang,MIT,556037,Unofficial fork of instagrapi with relaxed pydantic response schemas
+2026-12-27T06:47:17Z,creatorsignal-mcp,0.1.0,,MIT,152242,"Cross-silo creator & topic intelligence CLI, MCP server, and agent skills with primary-URL verification."
+2026-12-27T06:47:20Z,swarmpatch,0.3.1,lofnyy,MIT,9934215,"Peer-to-peer updater that you embed in your program: users pass new versions on to each other, like a torrent"
+2026-12-27T06:48:15Z,intone,0.1.0,Ben Gubler,Apache-2.0,16392996,"Fast, zero-ML-dependency multilingual TTS text normalizer, markup/tag handler, pronunciation lexicon, sentence chunker, and compact English POS tagger"
+2026-12-27T06:49:16Z,prismalign-bwamem3,0.3.1,,,9799296,Python interface for BWA-MEM3 indexing and batch alignment
+2026-12-27T06:49:57Z,pathmatrix,0.1.0rc1,,MIT,113487,"Check Windows CLI output filenames and file contents, even on exit code zero."
+2026-12-27T06:50:06Z,gistory-sync,1.3.0,Gistory contributors,MIT,23387,Transport-only Python client for the Gistory sync relay
+2026-12-27T06:56:30Z,diffstory-cli,0.3.1,DiffStory Contributors,Apache-2.0,336398,Turn any Git diff or PR into a zero-hallucination interactive impact map and step-by-step review story.
+2026-12-27T06:56:33Z,mc2sleepnet,1.1.0,Younghoon Na,CC-BY-NC-4.0,47110161,"Automatic sleep stage classification (sleep staging) from one EEG channel, with a pretrained model"
+2026-12-27T06:57:02Z,bwa3,0.3.2,,,9800088,Python interface for BWA-MEM3 indexing and batch alignment
+2026-12-27T06:57:20Z,ogensec-python,1.0.0,Tal Sperling <tal@ogensec.com>,LicenseRef-Proprietary,88721,"Runtime security middleware for Python web apps (Django, Flask, FastAPI, any WSGI/ASGI) that applies vulnerability hotfixes from your OgenSec server. Dual-use: runs remote code by design, see DISCLOS…"
+2026-12-27T06:57:31Z,scrumpy,0.1.1,,MIT,112104,Apple Content Caching for non-Mac hosts
+2026-12-27T07:01:31Z,cimhare-entsoe,0.2.0,Damien Jeandemange <damien.jeandemange@gmail.com>,Apache-2.0,5712603,"Read, edit and write ENTSO-E grid models with typed classes: CGMES 2.4.15, CGMES 3.0 and NC 2.5, profiles included"
+2026-12-27T07:01:35Z,douyin-comments-export,1.0.0,"""DataXAPI (Aurevant LLC)"" <support@dataxapi.com>",MIT,38456,"抖音评论导出：视频链接或分享口令一键导出评论和楼中楼回复到 CSV/Excel，不用登录抖音，1,000 条约 $0.10。Export Douyin (TikTok China) comments and replies to CSV, no login, about $0.10 per 1,000."
+2026-12-27T07:01:58Z,bilibili-comments-export,1.0.0,"""DataXAPI (Aurevant LLC)"" <support@dataxapi.com>",MIT,38211,"B站评论导出：视频链接或 BV 号一键导出评论和楼中楼回复到 CSV/Excel，不用登录 B 站，1,000 条约 $0.10。Export Bilibili comments and replies to CSV, no login, about $0.10 per 1,000."
+2026-12-27T07:02:34Z,slidegen-mcp,0.1.0,Sujin S,MIT,263711,"Cross-platform, pure-OOXML PowerPoint MCP server with real font-metrics QA, semantic slide builders, atomic saves, and pluggable visual rendering."
+2026-12-27T07:02:52Z,llmlint-sdk,0.4.28,,MIT,15896,"llmlint's rules, runs and rule history as typed functions, asked of the installed llmlint."
+2026-12-27T07:03:21Z,socialdebrief,0.1.0,Debashish Ghosal,MIT,214959,"Learn what works in your own LinkedIn posts, on your own computer."
+2026-12-27T07:06:32Z,adel-hua,0.1.0,LIghtJUNction,MIT,1961255,"470.49 KiB 1.58-bit Wavelet-Isometric Rectified Flow image generator & editor (2-4 step generation, mask inpainting, exact ODE flow inversion, CLI, Python & 22.7 KiB WASM)"
+2026-12-27T07:07:40Z,zh-text-tools,0.1.0,shrh80206,MIT,6192,中文文字處理小工具：字數統計、全形轉換、標點正規化
+2026-12-27T07:09:39Z,tracestore,0.1.0,,MIT,26181987,"Fast readers (Rust) for the conversations coding agents keep on disk: Claude Code, Zed"
+2026-12-27T07:10:08Z,paoding-skillforge,0.1.0,元极恒一,MIT,29473,庖丁 · 可进化的记忆技能库：技能库+Controller选择+Designer从失败案例进化技能+快照回滚+禁重复清单，纯标准库轻量化复刻
+2026-12-27T07:10:16Z,gk-lang,0.2.1,Girish Ramesh Kukreja,MIT,38364,"Minimalist, security-first scripting language with built-in taint tracking, capability gates, static checking, and a C ABI interop architecture."
+2026-12-27T07:11:27Z,telestorage,0.1.0,M4hbod,MIT,22279,Pluggable session storage for Telethon
+2026-12-27T07:12:17Z,discord-profile-studio,1.0.0,KamilKlimas,"MIT License Copyright (c) 2026 MattFor, KamilKlimas Permission is hereby granted, free of charge, t…",2136410,"Discord profiles worth a second look. Design, save and switch whole profiles on Windows, macOS and Linux, with Rich Presence, widgets, addons and an MCP server."
+2026-12-27T07:12:54Z,scenariomark,0.3.0,eric,MIT,451350,Compare three-scenario forecasts on shared events and audit revisions offline.
+2026-12-27T07:13:01Z,all-crawl-system,2.1.0,,AGPL-3.0-only,1828471,A web-access router for AI agents: one MCP server that tries the cheapest way to read a page first and moves up only when it is blocked.
+2026-12-27T07:13:37Z,circuitflow-finetune,0.1.0,John Wylie,MIT,170404,"Domain fine-tuning for CircuitFlow: Hugging Face downloads, typed training records, loss-masked rendering, evals, quant variants, serving, and browser-ready chat."
+2026-12-27T07:16:39Z,agentstepcheck,0.5.0,,MIT OR Apache-2.0,1542316,Test recorded AI agent steps with the local AgentStepCheck Rust evaluator
+2026-12-27T07:17:02Z,expecto-agent,0.1.1,,Apache-2.0,196243,Transparent TTY wrapper with LLM-powered command assistance
+2026-12-27T07:20:05Z,oceanmesh-rs,0.1.0,oceanmesh-rs contributors,MIT,14817773,"Fast, pure-Rust unstructured coastal ocean mesh generation with Python bindings"
