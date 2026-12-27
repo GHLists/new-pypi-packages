@@ -1,0 +1,33 @@
+created_at,package,version,author,license,size,summary
+2026-12-26T23:19:24Z,open-golden,0.1.0,OpenGolden Contributors,MIT OR Apache-2.0,45923,"Cross-platform PNG metadata protocol for golden and snapshot testing. Losslessly reads, writes, strips, and validates OpenGolden iTXt chunks with zero runtime dependencies."
+2026-12-26T23:19:55Z,py-cavalier-contours,0.1.0,Jan Mrázek <email@honzamrazek.cz>,MIT,3706752,Native-speed 2D polyline geometry with line and circular-arc segments
+2026-12-26T23:21:26Z,crawlora-mapgenie,0.1.0,Crawlora,MIT,24958,"Python client for Crawlora's hosted Map Genie API. Access game and map discovery, map data and heatmaps, location search, and checklists."
+2026-12-26T23:21:56Z,pdfminer-rs,0.1.0,Hexay,MIT,16615081,"Faster, bit-exact drop-in replacements for pdfminer.six and pdfplumber"
+2026-12-26T23:23:39Z,matrix-alertmanager-py,0.1.0,JesseBot,AGPL,38608,Bot for prometheus alertmanager into Matrix chat rooms.
+2026-12-26T23:25:38Z,zann,0.1.0,Breno Colom,MIT,853339,"Take a song apart to learn how it's made: stems, tempo, sections, bass lines and drums, on your own computer."
+2026-12-26T23:25:45Z,zann-mcp,0.1.0,Breno Colom,MIT,2401,"Installs zann and its MCP server, zann-mcp: study a song on your own computer with your AI assistant."
+2026-12-26T23:25:54Z,tinyagent-bot,0.1.2,Xiaoguang Wang,MIT,57527,"A tiny personal agent on WhatsApp, powered by your Claude / Codex subscription CLIs. Memory, scheduled tasks, shared sessions."
+2026-12-26T23:25:57Z,sandcord,0.0.2,,MIT,805531,"Test your Discord bot on your own computer: a local Discord sandbox with no alt account. For discord.py, hikari, py-cord, disnake, nextcord and discord.js."
+2026-12-26T23:29:58Z,sato-agent,0.7.1,Sato Hub <satohub88@gmail.com>,MIT,47619,Drive the Sato Agent kit (Node) from Python: its command line and its local read-only MCP server.
+2026-12-26T23:33:00Z,synapse3d,0.3.0,Zulfiqar Ahmad Khan,MIT,392686,"Declarative, AI-native 3D modeling, layout, animation and rendering for Python."
+2026-12-26T23:33:09Z,softbotpy,1.0.0,SoftBotPy Contributors,MIT,31882,"High-speed unified messaging SDK for Telegram, Bale, Soroush+, and Rubika"
+2026-12-26T23:39:20Z,multi-vendor-infrastructure-automation,0.1.0,berkeleyo,MIT,34192,Read-only multi-vendor infrastructure discovery and drift analysis
+2026-12-26T23:45:14Z,jfonts,0.1.0,,,16282,
+2026-12-26T23:47:07Z,infrastructure-mcp-server,0.1.0,berkeleyo,MIT,41665,Secure read-only MCP server for multi-vendor infrastructure operations
+2026-12-26T23:47:19Z,netbox-kopexa,0.1.1,Kopexa GmbH,Apache-2.0,177802,"Syncs devices, virtual machines, clusters and sites from NetBox to Kopexa"
+2026-12-26T23:48:33Z,splitends,0.0.1,"""Geoffrey R. Scheller"" <geoffrey@scheller.com>",,12825,Mutable stack datastructures that can safely share data.
+2026-12-26T23:51:14Z,suze,0.1.0,Moist-Cat <moistanonpy@gmail.com>,MIT,260303,All-in-one orchestrator. Build I/O bound pipelines that are safe to run twice.
+2026-12-26T23:51:38Z,openapi-codemode,0.1.0,,MIT,79574,Turn an OpenAPI spec into a two-tool MCP server (search + execute) with a Docker sandbox.
+2026-12-26T23:51:45Z,rust-adaptive-compute-engine,0.4.0,,Apache-2.0,13831355,"Runs one computation on the CPU, the GPU, or both, whichever is fastest on this machine. Rust core with integer and f32 kernels, causal attention, and safe GPU probing."
+2026-12-26T23:51:58Z,lorybird,0.1.0a1,Joao Lopes,MIT,67851,Local client and native source for a consent-bound Apple Silicon VM workspace
+2026-12-27T00:00:49Z,vramstoker,0.8.0,smk762,MIT,1122738,"VRAM-aware GPU lease broker for NVIDIA homelabs and small fleets: share GPUs across Ollama, ComfyUI, llama.cpp, vLLM, and SGLang with priority queues, idle eviction, and NVML-verified memory tracking."
+2026-12-27T00:03:07Z,agent-changeset,0.1.1,,Apache-2.0,19323013,"Isolate, merge and safely land file changes from parallel agents"
+2026-12-27T00:04:00Z,hitari,0.3.2,,Apache-2.0,4843083,"Sets the levels of a running service's logs and traces for a while, without a restart"
+2026-12-27T00:10:02Z,dagster-ai,0.1.0,Jeremiah Lowin,Apache-2.0,186548,A standard library of small AI operations for data pipelines.
+2026-12-27T00:13:42Z,irrephon,0.1.0,Wei Xie,MIT,460689,Phonons and anharmonicity from space-group irreducible derivatives
+2026-12-27T00:14:05Z,scifig-palettes,0.1.0,"""SciFig.ai"" <hello@scifig.ai>",MIT,13841,"Publication-ready, colorblind-safe scientific figure palettes and journal figure dimension calculators (Nature, Science, Cell, Lancet, PNAS, IEEE)."
+2026-12-27T00:14:41Z,sangam-cfd,0.0.1.dev0,,,2026,"SANGAM: Scalable, Adaptive, Neural-augmented, Gradient-enabled, Accelerated Multiphysics CFD solver (pre-alpha)"
+2026-12-27T00:15:03Z,coloraide-explorer,0.1.0a1,Isaac Muse <Isaac.Muse@gmail.com>,MIT,217396,An interactive environment to explore color spaces with ColorAide.
+2026-12-27T00:17:36Z,photo-upright,0.1.0,Woody Chow,Apache-2.0,32228,"Tells which way up a scanned film photo goes, from what is in the picture."
+2026-12-27T00:19:26Z,approvecode,0.5.0,,MIT,1162056,"Approval-gated coding assistant CLI for local projects, using models hosted on NVIDIA's API."
+2026-12-27T00:19:34Z,cloudflare-challenge-solver,1.0.0,ProofOfBot,MIT,27522,"Solve Cloudflare Turnstile and Managed Challenges on your own machine, without a browser. Includes a local HTTP server."
