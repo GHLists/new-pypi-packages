@@ -1,0 +1,26 @@
+created_at,package,version,author,license,size,summary
+2026-12-27T01:20:11Z,crawlora-xbox,0.1.0,Crawlora,MIT,26148,"Python client for Crawlora's hosted Xbox API. Access Xbox Store search and browsing, collections, game details, and reviews."
+2026-12-27T01:22:54Z,blackbox-engine,0.1.0,juanesuarezr,Apache-2.0,49458,Durable execution journal and recovery for BLACKBOX
+2026-12-27T01:22:55Z,blackbox-policy,0.1.0,juanesuarezr,Apache-2.0,14149,Policy rules and decisions for BLACKBOX
+2026-12-27T01:22:56Z,ontology-query-templates,0.2.3,Arthur Keen,Apache-2.0,99634,"Checked, typed, composable SPARQL query templates kept with an ontology."
+2026-12-27T01:22:57Z,blackbox-recovery,0.1.0,juanesuarezr,Apache-2.0,37162,Crash recovery for AI agents without repeating external actions
+2026-12-27T01:29:47Z,soroushgram,1.2.0,,"MIT License Copyright (c) 2026 Soroushgram contributors Permission is hereby granted, free of charg…",64683,"Soroush Plus in one Python library: Bot API token and MTProto self-bot, Pyrogram-style"
+2026-12-27T01:32:57Z,api-contract-guardian,0.1.0,Manas Jena,MIT,40344,"Direction-aware OpenAPI diff: breaking changes, risk score, rename detection and client migration guide"
+2026-12-27T01:36:56Z,calendarts,1.0.0,,MIT,28970,"Darts API client: PDC results, every visit and dart, player statistics, checkouts, rankings and forecasts. No dependencies."
+2026-12-27T01:37:48Z,gemini-desktop-control,8.5.0,Gemini Desktop Control Contributors,MIT,524082,"Windows Glass-Box, Muscle Memory & Golden Channels Autonomous Desktop OS MCP Server (16 lean schemas / 75 tools)"
+2026-12-27T01:39:24Z,voydpy,1.2.0,,"MIT License Copyright (c) 2026 Voydpy contributors Permission is hereby granted, free of charge, to…",64211,"Soroush Plus in one Python library: Bot API token and MTProto self-bot, Pyrogram-style"
+2026-12-27T01:39:57Z,actions-flaky-hunter,0.1.0,Manas Jena,MIT,35287,"CI Time Machine: replay GitHub Actions history to prove flaky jobs (same commit pass+fail), find duration regressions and the commit where they started, and cluster failures"
+2026-12-27T01:45:23Z,checkmate-py,0.3.0,Jeremiah Lowin,Apache-2.0,336804,Declarative data models and quality checks for Python and Dagster.
+2026-12-27T01:46:18Z,pinbridge-eda,0.2.1,PinBridge-EDA Contributors,MIT,1047345,面向嘉立创EDA专业版的原理图到嵌入式引脚定义、板级自检代码与改版同步 AI Agent
+2026-12-27T01:53:41Z,hush-sms,0.1.0,Hush SMS,MIT,11774,Python client for the Hush SMS API
+2026-12-27T01:53:50Z,ezvwx,0.1.0a4,,MIT,4497795,Read 2D geometry from Vectorworks drawing files with a native Rust reader
+2026-12-27T01:55:36Z,konomanoasa-tree-sitter-mathjax,0.1.0,,MIT,518858,Tree-sitter grammar for MathJax.
+2026-12-27T01:55:50Z,dexploit,0.1.0,Dexploit,MIT,116179,"Python client for the Dexploit API: Solana DEX swaps, candles, tokens, wallets and live streams"
+2026-12-27T01:57:37Z,kogumo,1.6.0,Francis Thomas Hull <frankiethull@proton.me>,Apache-2.0,2477392,"Kogumo: nano-scale tabular foundation models for regression (micro 3.67M to zepto 0.18M params, 99-quantile in-context learning)"
+2026-12-27T01:59:46Z,wardrik,0.1.0,,Apache-2.0,187517,"The Python client for Wardrik, the open-source server for running agents. Talk to agents, and give them tools from your app."
+2026-12-27T02:00:06Z,croncierge,0.1.0a1,,Apache-2.0,196666,Simple callbacks for AI agents.
+2026-12-27T02:06:33Z,chekkd,0.1.0,Chekkd,MIT,18149,"Let your members prove they are real people. Your site gets a yes or a no, never their ID. Early test version."
+2026-12-27T02:06:40Z,repo-xray-scan,0.1.0,Manas Jena,MIT,37757,"X-ray a local git repo: hotspots, churn, ownership, bus factor, risky files, hidden coupling, dependency graph"
+2026-12-27T02:11:07Z,usenet-mcp,2.0.0rc1,Usenet MCP contributors,MIT,298579,Search Newznab indexers and compare paged reader listings over local MCP stdio
+2026-12-27T02:11:25Z,oxi-ito,0.1.1,,BSD-3-Clause,5839573,"Fast, thread-safe derivatives pricing in Rust. A port of QuantLib, not affiliated with it."
+2026-12-27T02:15:06Z,led-zone-notation,0.1.0,Avi Miller <me@dje.li>,UPL-1.0,270436,A device-neutral notation for the colors across the zones of LED strips and matrices
