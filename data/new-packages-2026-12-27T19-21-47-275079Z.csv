@@ -1,0 +1,32 @@
+created_at,package,version,author,license,size,summary
+2026-12-27T18:19:19Z,wakequill,0.2.0,Ankit Dash,MIT,304635,"Local MCP server for checking public deployments, diagnosing incidents and verifying recovery."
+2026-12-27T18:19:30Z,opennv-graph-engine,0.1.0a7,OpenNV contributors,Apache-2.0,341712,Declarative graph model tooling for Nautobot and Neo4j
+2026-12-27T18:21:56Z,langchain-script-pacing-lint,0.1.0,framekit-lab <hello@sagacut.com>,MIT,20503,"LangChain tools for offline spoken narration duration estimation, storyboard shot pacing audits, and deterministic SRT/VTT subtitle cue chunking."
+2026-12-27T18:22:16Z,deployagram-core,0.1.0,,LicenseRef-Deployagram-Proprietary,9487,"Proxy configuration and recording of the test's own HTTP calls, for Deployagram"
+2026-12-27T18:23:06Z,deid-audit,0.1.0,deid-audit Contributors,,179079,"An independent, offline-first FHIR privacy regression testing, policy verification, and residual-identifier detection tool."
+2026-12-27T18:26:07Z,sod-cli,1.0.0,Laitei,MIT,300397,"Offline video branding, animated credits, QR codes and social overlays"
+2026-12-27T18:28:26Z,pamyat,0.6.2,Память contributors,MIT,110194,"Память — local-first search and summaries for WhatsApp, Telegram, Discord, and Signal chats"
+2026-12-27T18:29:59Z,agy-bridge,2.8.5,,MIT,1479310,"Bridge NEAR AI Cloud (including hardware-attested TEE models), Google Colab GPU, Grok, and local/cloud LLM providers with Google Antigravity CLI, IDE, and Desktop App."
+2026-12-27T18:30:13Z,nextgenpb-lite,1.0.0,"Vincenzo Di Florio, Carlo de Falco, Martina Politi",GPL-3.0-or-later,2417469,"NextGenPB Lite: pip-installable linearized Poisson-Boltzmann solver without MPI, MUMPS, or Octave"
+2026-12-27T18:40:01Z,liberaqt,0.1.0.dev8,Sargis Khachatryan <khachatryansargis2000@gmail.com>,Apache-2.0,562641,"Modern UI automation for Qt desktop applications (Qt 5.15, 6.5 and 6.7), Python-only."
+2026-12-27T18:41:09Z,maska,0.1.0,Nryyy,MIT,197454,"Pseudonymize personal data before it reaches an LLM, and restore it in the reply. Ukrainian first."
+2026-12-27T18:43:24Z,tarkodaya,0.37.0,,,6708,Tarkodaya: offline Android forensic examination for police laboratories (needs a licence code)
+2026-12-27T18:45:01Z,piacere,0.1.1,,MIT,46641,Generate a personal website from a YAML configuration
+2026-12-27T18:48:07Z,contextshaper,0.3.0,Stacey Farias,MIT,480442,You define the blocks; ContextShaper shapes your context over time.
+2026-12-27T18:53:29Z,tmol-core,1.2.0,,BSD-3-Clause AND Apache-2.0,1635876,Framework-independent chemistry and host preparation for TMol
+2026-12-27T18:55:42Z,oktopios-security,0.1.0,Mouanwiya Ali Soule,MIT,16244,"Boîte à outils de cybersécurité éducative pour le langage Oktopios (crypto, mots de passe, scan réseau, forensique)"
+2026-12-27T18:57:49Z,subnet-auditor,1.1.0,,MIT,1387010,"Holds a Bittensor subnet's code against the live chain: before a launch, at every update, and through the move to bittensor 11."
+2026-12-27T18:59:47Z,xmp-policy-engine,0.0.1,,,1972,Reserved for the XMP platform. First release coming.
+2026-12-27T19:01:26Z,cld-privacy,0.1.0,,MIT,36129,"Experimental local sensitive-text detection and redaction for English, Hindi and Hinglish"
+2026-12-27T19:05:06Z,ai-glasses-stop-authority,0.1.0,Myles Saulibio,MIT,53588,"Stop control, consent gating and agent action cutoff for AI glasses apps. Hard stop, capture pause, consent checks and a tamper-evident local log, built on stop-authority."
+2026-12-27T19:05:25Z,juniper-logging,0.1.1,Paul Calnon,MIT,45713,Stdlib-only shared logging foundation for the Juniper ML platform
+2026-12-27T19:05:48Z,subhajit-workflow,1.0.0,Subhajit Maji,,30099,Python client for the Subhajit Workflow account portal
+2026-12-27T19:08:43Z,navig-distribution,0.8.3,NAVIG Development Team <opensource@navig.run>,Apache-2.0,772909,"Distribution for NAVIG OS: project-scoped channel research, eligibility, campaigns, block-level content, identities, approvals and a publication journal."
+2026-12-27T19:08:52Z,navig-unity,0.1.3,NAVIG Development Team <opensource@navig.run>,Apache-2.0,99302,"Build, deploy and verify a Unity Android or Meta Quest project from the command line — toolchain check, batch tests, a build that proves which APK it made, in-place install, a launch smoke test, and…"
+2026-12-27T19:13:09Z,dex-connector-rippling,0.1.0,,MIT,82012,Rippling connector for Dex Flows
+2026-12-27T19:13:27Z,panreview,0.4.0,Anthony Kougkas,LicenseRef-Panmorphic-1.0,8340730,"Local-first multi-agent deliberation: panels of language models review documents, weigh decisions and revise manuscripts with auditable evidence."
+2026-12-27T19:16:07Z,context-xray,0.1.0,azidovex,MIT,1346470,ncdu for your AI coding agent's context window. See what's eating your tokens in 1 second.
+2026-12-27T19:16:19Z,flynnel,0.8.0,Mark Newton,MIT,14414672,"Runs operations on arrays, text and files on all the processors of a computer."
+2026-12-27T19:16:55Z,cargo-router,0.1.0,Karthik Nandakumar,MIT,18590,Weather-aware cargo routing: assess a route's weather risk and recommend a safer one.
+2026-12-27T19:21:05Z,aegisx.ext.jws,1.0.0a1,,,14761,JSON Web Signature (JWS) schema validation
+2026-12-27T19:21:05Z,rata-dev,0.11.0,Mark Kim,MIT OR Apache-2.0,32259568,"rata's library for Python: a rata install and its services, the monitor and jobs, REX, and RMP (client and server)"
