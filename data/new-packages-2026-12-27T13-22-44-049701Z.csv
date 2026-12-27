@@ -1,0 +1,69 @@
+created_at,package,version,author,license,size,summary
+2026-12-27T12:14:33Z,gazebo-mcp,0.4.1,Koen van Gorkom <gorkom.projects@gmail.com>,MIT,573658,ROS2 Model Context Protocol Server for Gazebo Simulation
+2026-12-27T12:22:06Z,localhost-atlas,0.2.0,Shiv Jani,MIT,31957,"See everything running on your localhost — ports, processes and Docker containers in one map."
+2026-12-27T12:23:39Z,econ-utils-co,0.3.0,Daniel Molina Barrios <dm0025900@gmail.com>,MIT,82541,"Microdatos del DANE (Colombia): estadística ponderada, precisión con diseño complejo, mercado laboral, informalidad, pobreza e IPM."
+2026-12-27T12:25:50Z,py-c8-cov,0.1.0,Adam Jackson <adam.jackson@createfuture.com>,MIT,113608,"Zero-dependency pure-Python 3.12+ port of c8, v8-to-istanbul, Istanbul, Bun LCOV, and TS/JS coverage reachability"
+2026-12-27T12:26:23Z,upmahi,0.1.0,upmahi,MIT,3570,UPMA animated terminal portrait
+2026-12-27T12:27:12Z,py-llvm-cov,0.1.0,Adam Jackson <adam.jackson@createfuture.com>,MIT,112356,Zero-dependency pure-Python 3.12+ port of cargo-llvm-cov (llvm-cov export) and cargo-tarpaulin coverage engine with Rust lexer and Cargo workspace reachability
+2026-12-27T12:28:41Z,memverifier,0.1.0,,MIT,111689,"Deterministic security, provenance, quarantine, and retrieval-time RBAC for enterprise AI agent memory."
+2026-12-27T12:28:50Z,py-coverlet,0.1.0,Adam Jackson <adam.jackson@createfuture.com>,MIT,116066,"Zero-dependency pure-Python 3.12+ port of Coverlet coverage analysis, filtering, and .NET/C# project graph resolution"
+2026-12-27T12:29:15Z,flawtrail-cli,0.1.0,Flawtrail,MIT,27397825,"Hand in pentest findings with proof, and keep the activity log, in Flawtrail from a terminal"
+2026-12-27T12:30:05Z,llama-index-readers-inferrail,0.1.0,Inferrail,Apache-2.0,19509,"LlamaIndex reader: web pages and PDFs to clean Markdown Documents with author, dates and content hash. $0.002 per delivered page, failed pages free, no subscription."
+2026-12-27T12:30:43Z,devops-control-plane,0.2.0b1,jfortin,MIT,8189998,A general-purpose project control plane for DevOps automation
+2026-12-27T12:30:52Z,verifiers-kosa8,0.1.1,kosa8,MIT,44098,kosa8 Cloud microVM sandboxes as a verifiers runtime
+2026-12-27T12:31:21Z,etarange,0.1.0,,MIT,291535,"Run long jobs detached from your session, watch their progress and get an honest time range."
+2026-12-27T12:31:38Z,travelcost,0.1.0,Sushant Kumar Singh,MIT,45172,"Travel cost method in Python: value a park, lake or forest from the trips people make"
+2026-12-27T12:31:57Z,sagad,0.1.0,,Apache-2.0,12534,Zero-dependency Python client SDK for Sagad MCP 2026-07-28 gateway
+2026-12-27T12:32:41Z,strands-kosa8,0.1.0,kosa8,MIT,41735,kosa8 Cloud microVM sandboxes for Strands Agents
+2026-12-27T12:33:09Z,py-go-cover,0.1.0,Adam Jackson <adam.jackson@createfuture.com>,MIT,78677,Zero-dependency pure-Python 3.12+ port of go tool cover and go-test-coverage with Go package reachability analysis
+2026-12-27T12:34:02Z,py-jacoco,0.1.0,Adam Jackson <adam.jackson@createfuture.com>,MIT,119605,"Zero-dependency pure-Python 3.12+ port of JaCoCo (.exec, XML, CSV) and Scoverage with multi-module JVM reachability"
+2026-12-27T12:34:10Z,apive-collector,0.6.0,,Apache-2.0,2222041,Device collection and remote CLI for Apive
+2026-12-27T12:35:54Z,hmlc,0.1.1,Julian Schelb,MIT,495845,"Hierarchical multilabel text classification in Python with one API for training, prediction and evaluation."
+2026-12-27T12:38:16Z,opds-mcp,0.1.0,Serghei Cebotari <serghei@cebotari.ru>,MIT,47072,"MCP server: search books in open OPDS catalogs (Flibusta, IKnigi, Project Gutenberg, Textos.info, Wolne Lektury) and download them to disk."
+2026-12-27T12:38:24Z,aws-cli-query-validator,1.0.0,Code Ninety <engineering@codeninety.com>,MIT,117312,Finds wrong field names in the --query part of AWS CLI commands in your scripts
+2026-12-27T12:39:25Z,flawtrail,0.1.0,Flawtrail,MIT,150653,"Hand in pentest findings with proof, and keep the activity log, in Flawtrail from Python"
+2026-12-27T12:43:54Z,cproof,0.2.0,Canvass CFD <admin@canvass.cfd>,MIT,46053,Canvass CFD cryptographic simulation and wind-tunnel receipt verifier
+2026-12-27T12:44:46Z,hermes-kosa8,0.1.0,kosa8,MIT,63062,kosa8 Cloud terminal backend for Hermes Agent: commands run in a kosa8 Cloud microVM sandbox
+2026-12-27T12:45:41Z,hoolock,0.1.1,Vikash Singh <vikash.singh@linuxmail.org>,MIT,83982,"Copy small, tested modules into your Python project and swap the library behind them without touching the rest of your code."
+2026-12-27T12:45:42Z,parviso-mcp,0.2.1,Parviso,MIT,15607,"Check your CV against a job post, fix lines and track jobs from your coding agent, in your own Parviso account."
+2026-12-27T12:46:15Z,changeplus-dev,0.2.0,ChangePlus contributors,Apache-2.0,720420,"Daily summaries, code history and release notes from your local Git history, also for AI coding assistants."
+2026-12-27T12:46:23Z,py-pytest-cov,0.1.0,Adam Jackson <adam.jackson@createfuture.com>,MIT,102617,"Zero-dependency pure-Python 3.12+ coverage.py / pytest-cov artifact, config, and AST reachability analyzer"
+2026-12-27T12:46:26Z,emailroyal,0.1.0,EmailRoyal,MIT,33154,"Send password resets, sign-in codes and receipts with EmailRoyal, and see what happened to each email."
+2026-12-27T12:46:26Z,factorio-rl-gym,0.1.0,LepsyMikolaj3301,MIT,34003,Building blocks for reinforcement learning environments in Factorio 2.0
+2026-12-27T12:47:36Z,glyphpress,0.1.0,GlyphPress contributors,MIT AND OFL-1.1 AND Bitstream-Vera,4770359,"Generate, inspect and edit PDF documents with an API that small AI models can use."
+2026-12-27T12:48:07Z,kite-cli-trader,0.0.1,Prasad <mr.xprasadx@gmail.com>,MIT,40906,"Unofficial: bracket orders, dashboard, alerts and menus for Zerodha Kite, built on the official kite CLI."
+2026-12-27T12:51:32Z,ezt-lint,0.1.0,tison <wander4096@gmail.com>,Apache-2.0,34674,Zero-dependency static analyzer and linter for EZT (.ezt) and ASF Pelican EZMD (.ezmd) templates
+2026-12-27T12:55:49Z,djconf,0.1.0,Mahdi Shirani <shirani9882@gmail.com>,MIT,54833,"Schema-driven live runtime configuration for Django with PM-friendly Admin, 4-layer caching, audit log, ETag/304, DRF and Django Ninja adapters."
+2026-12-27T12:57:06Z,typing-speed-tester,0.1.1,Alex Jurow,MIT,76494,"Terminal typing speed tester with Net/Gross CPM, live accuracy, adjustable duration, and custom online text sources."
+2026-12-27T12:57:28Z,osa-gemma4,0.1.0,,Apache-2.0,49916,"Google Gemma 4 (speech recognition / translation and an omni-modal chat, an OSA-managed service) engine extension for OpenSpeechAPI"
+2026-12-27T12:57:42Z,agmodelselect,0.1.0,S MUNI HARISH,Apache-2.0,626061,Framework-independent registry and selection intelligence for LLM deployments.
+2026-12-27T12:59:13Z,osa-mlx-audio,0.1.0,,Apache-2.0,116863,mlx-audio (Apple Silicon's shared MLX speech service: recognition and synthesis) engine extension for OpenSpeechAPI
+2026-12-27T12:59:23Z,netapi-africa,0.1.0,Ngugi Kariuki <ngugikariukid@gmail.com>,MIT,267186,"NetAPI Africa SDK for Python: GSMA Open Gateway / CAMARA APIs (SIM Swap, Number Verification, Device Location, KYC, OTP SMS, Quality on Demand and more) with automatic OAuth2, CIBA and token refresh."
+2026-12-27T13:01:48Z,lockdownctl,2.0.3,Akilesh Jayaraman (0xtan3),MIT,140773,"Data-at-rest encryption and database infrastructure manager for PostgreSQL, MongoDB, MySQL/MariaDB, Supabase, Redis, Qdrant, and custom services."
+2026-12-27T13:01:58Z,fit-or-faint,1.0.0,Muhammad Allam Rafi,MIT,20240468,"Read an ECG for heart findings that can mimic a seizure, with small neural networks that need only numpy"
+2026-12-27T13:02:31Z,failmatrix,0.1.0,,Apache-2.0,108856,Local diagnostics for GitHub pull request CI failures.
+2026-12-27T13:03:31Z,eth-xmss-vrf,0.2.0,,MIT OR Apache-2.0,1456336,Python bindings for Ethereum post-quantum leanXMSS signatures and leanVRF
+2026-12-27T13:03:58Z,tcralign,0.3.0,"Jianhong Gan, Wanxin Hu, Fanjie Zong",LGPL-2.1-or-later AND MIT AND CC-BY-4.0,3954585,"Multiple sequence alignment, IMGT numbering, V/J gene assignment and clonotype analysis for T-cell receptor alpha and beta chains"
+2026-12-27T13:04:34Z,ifrs18-esef-validator,1.0.0,,MIT,36507,"Deterministic offline IFRS 18 (2027) P&L, MPM reconciliation, and ESEF esef_ifrs_18.xsd iXBRL validator"
+2026-12-27T13:04:56Z,svtagent,0.14.0,,Apache-2.0,605287,"Python agent framework with tool approval, sessions, MCP and offline evaluations"
+2026-12-27T13:06:32Z,zikradb,0.1.20,Mikrodb,Apache-2.0,18358,"Client for ZikraDB, a light SQL database for application data and time series"
+2026-12-27T13:08:01Z,swarmauri_provenance_intoto,0.1.0,Jacob Stewart,Apache-2.0,21656,Bind in-toto v1 statements to artifact digests with Ed25519 DSSE envelopes.
+2026-12-27T13:08:03Z,swarmauri_provenance_c2pa,0.1.0,Jacob Stewart,Apache-2.0,22821,"Embed, inspect and verify C2PA Content Credentials in media with X.509 trust policies."
+2026-12-27T13:08:04Z,swarmauri_provenance_jws,0.1.0,Jacob Stewart,Apache-2.0,20926,Sign and verify detached Swarmauri artifact manifests with compact JWS and Ed25519.
+2026-12-27T13:08:20Z,guarded-vault-mcp,0.1.0,,Apache-2.0,211645,An MCP server that lets an AI agent use an Obsidian vault within limits that you set
+2026-12-27T13:09:54Z,swarmauri_provenance_slsa,0.1.0,Jacob Stewart,Apache-2.0,20909,Sign and verify SLSA v1 build provenance in in-toto DSSE envelopes.
+2026-12-27T13:09:54Z,swarmauri_provenance_solid,0.1.0,Jacob Stewart,Apache-2.0,22532,Store and retrieve signed provenance as immutable resources in Solid pods.
+2026-12-27T13:10:10Z,rad-sdb,0.1.0,UDIP Contributors,MIT,722941,"RAD-SDB (Universal Database Intelligence Platform) — deterministic schema discovery, immutable metadata catalog, Reference Model semantics, API, SDK, CLI, MCP server, and dashboard."
+2026-12-27T13:10:30Z,swarmauri_provenance_vc,0.1.0,Jacob Stewart,Apache-2.0,22728,Issue and verify artifact credentials using W3C VC 2.0 and Ed25519 JOSE.
+2026-12-27T13:12:20Z,swarmauri_tool_inspectcontent,0.1.0,Jacob Stewart,Apache-2.0,19961,Read unverified provenance claims from a configured artifact.
+2026-12-27T13:12:21Z,swarmauri_tool_signcontent,0.1.0,Jacob Stewart,Apache-2.0,20038,Sign a configured artifact and send the result to application storage.
+2026-12-27T13:12:36Z,swarmauri_provenance_w3c,0.1.0,Jacob Stewart,Apache-2.0,21076,"Record PROV-O entities, activities and agents in signed JSON-LD graphs."
+2026-12-27T13:13:07Z,tg-folder-mcp,0.1.0,andy-takker,MIT,457631,Local MCP server that lets a coding agent read one Telegram folder and ask you questions
+2026-12-27T13:13:41Z,swarmauri_tool_verifycontent,0.1.0,Jacob Stewart,Apache-2.0,19933,Verify an artifact against an application-defined provenance policy.
+2026-12-27T13:17:37Z,ovos-skill-archive-tv,0.1.0a1,emkay-voice,Apache-2.0,209191,"Old television with channels, from the Internet Archive: cartoons, space, trains, silent comedy and the first films ever made – chosen by hand, free to show, and the same on every device at the same…"
+2026-12-27T13:17:41Z,jigspec,0.1.0,Diego Rossi Mafioletti,MIT,206276,Contract-driven meta-framework separating deterministic codegen from a capability-scoped LLM sandbox verified by Pyright strict and Hypothesis.
+2026-12-27T13:17:54Z,icm-core,0.1.0,,Apache-2.0,121726,"Route only the rules an AI coding agent needs for the current request, locally."
+2026-12-27T13:18:45Z,railguard-cli,0.2.0,Sandro Covo,MIT,283439,"Hook-first guardrail linter for AI coding agents: import cycles, layer rules, test hygiene and fast Stop checks via tree-sitter"
+2026-12-27T13:19:30Z,em-ray-tracer,0.1.0,"Stijn Kempen, Georgios Varnavides",MIT,226638,"Differentiable (torch) electron ray tracing: transfer matrices, field solvers, and aberration fitting."
+2026-12-27T13:20:47Z,riny,0.1.0,Abiral Bhattarai,MIT,61654,"Lightweight, framework-agnostic schema validation for async WebSockets."
+2026-12-27T13:21:39Z,causant-core,2.0.0,Causant AI Security Team <security@causant.com>,Apache-2.0,901616,Universal Security & Execution Integrity Engine for Multi-Agent Systems
