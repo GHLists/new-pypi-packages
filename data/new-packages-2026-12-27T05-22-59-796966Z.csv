@@ -1,0 +1,27 @@
+created_at,package,version,author,license,size,summary
+2026-12-27T04:18:33Z,refledger,0.1.2rc1,,MIT,44437,Read-only Git history preflight and ref-by-ref migration verification
+2026-12-27T04:21:18Z,seedpath,0.1.0,"""B.T. Franklin"" <brandon.franklin@gmail.com>","MIT License Copyright (c) 2026 B.T. Franklin Permission is hereby granted, free of charge, to any p…",8264,Portable hierarchical seeds and deterministic random streams.
+2026-12-27T04:22:29Z,aiocapi,0.1.0,Vizonex <VizonexBusiness@gmail.com>,,15942529,Low Level Helper Library for exposing underlying asyncio functionality.
+2026-12-27T04:25:23Z,nirayana,1.2.0,,MIT AND CC-BY-4.0,109054,"Sidereal ephemeris for Python on NASA JPL DE440: positions, rise and set, eclipses, calendars and chart angles."
+2026-12-27T04:29:00Z,isaacsim-server-simulation,0.0.0a0,NVIDIA Kitmaker Team,Apache-2.0,1097,Zero version placeholder for isaacsim_server_simulation
+2026-12-27T04:29:33Z,oom-blame,0.1.0,,,21130,Zero-config PyTorch CUDA OutOfMemoryError autopsy tool with caller-site attribution
+2026-12-27T04:29:51Z,gutenberg-kg,1.47.1,"Eric G. Suchanek, PhD",Elastic-2.0,2888963,The Knowledge Press — universal ingestion engine for digitized text corpora
+2026-12-27T04:29:54Z,mcp-verify-gate,0.1.0,Somnira,MIT,206604,Deterministic verification gate CLI and MCP/Skill server for AI coding agents
+2026-12-27T04:31:19Z,metabo-kg,0.18.1,"Eric G. Suchanek, PhD",Elastic-2.0,321236,Metabolic pathway parser and semantic knowledge graph with MCP support
+2026-12-27T04:31:39Z,wenjin,0.1.0,tanbopiao,MIT,18365,问津 wenjin：AI 技能依赖预检 MCP——四维探测＋硬兼容协议，纯标准库单文件
+2026-12-27T04:37:05Z,sf-smartfallback,0.2.0,SmartTasks Lab,Apache-2.0,37118,"Policy-driven failover orchestration, enforced from outside the workload: SmartFeed/SmartSim signals -> propose -> IAIso Layer 0 governor authorizes -> signed audit."
+2026-12-27T04:37:14Z,sf-consentsync,0.1.0,SmartTasks Lab,Apache-2.0,25246,"Convergent, fail-closed consent synchronisation for the SmartFamily agent fleet: a CRDT LWW-register of who-may-do-what, with fail-closed queries and a signed hash-chained audit."
+2026-12-27T04:38:35Z,mohazab,0.1.1,,MIT,106044,"Multilingual, evasion-resistant profanity filter. 50 languages, strong Arabic and Arabizi support."
+2026-12-27T04:42:20Z,boto-maintained,2.50.0,Mitch Garnaat,MIT,2877632,"Maintained fork of boto 2 that works on Python 3.12, 3.13 and 3.14"
+2026-12-27T04:47:16Z,koalas-evo,0.1.1,,,7039,Tree and AVL tree classes
+2026-12-27T04:49:52Z,leant,1.0.0,XERJ Team <team@xerj.org>,Apache-2.0,45319,"Zero-dependency LeanT (Extended Lean) AI data protocol, streaming parser, deterministic to_text and to_markdown serializers, FastAPI/MCP/OpenAI/Anthropic adapters, and converters."
+2026-12-27T04:53:20Z,sf-smarthardwareguard,0.1.0,SmartTasks Lab,Apache-2.0,35756,"Layer 0 attestation authority: verify TPM/SEV/measured-boot, issue short-lived tokens, emit offline-verifiable in-toto evidence mapped to NIST/ISO/OWASP/TORK controls."
+2026-12-27T04:54:06Z,oft-arrival-check,1.0.0,"""Weio, Inc."" <sales@weio.ai>",MIT,42647,"Does your LayerZero v2 token (OFT) still arrive on Ethereum after the Glamsterdam upgrade? Measures it on a local copy, without a key."
+2026-12-27T05:00:27Z,langchain-inferrail,0.1.0,Inferrail,Apache-2.0,26990,"LangChain document loader and agent tools: web pages and PDFs to clean Markdown with author, dates and content hash, plus package vulnerability and domain checks. $0.002 per delivered result, failed…"
+2026-12-27T05:03:39Z,gemaskeerd-sdk,0.12.0,Virtuele Gemeente Assistent,EUPL-1.2,178562,"Reversible masking of personal data in Dutch text: detect, replace with numbered placeholders, and restore"
+2026-12-27T05:08:48Z,epub2cbz,1.0.0,kongolou,MIT,8666,convert comic books from epub format to cbz format
+2026-12-27T05:09:36Z,langchain-qubrid,0.1.0,Qubrid AI,MIT,14679,"LangChain chat model for Qubrid AI: GPT-OSS, Nemotron, Qwen, DeepSeek, GLM, Kimi, and MiniMax models"
+2026-12-27T05:10:29Z,holehe-ng,2.1.1,"megadose, Anshuman Atrey",GPL-3.0-only,157604,"Find which sites an email address is registered on, without alerting its owner. The maintained continuation of Holehe."
+2026-12-27T05:10:45Z,layerscope,0.1.0,"Furkan Mumcu, Yasin Yilmaz",MIT,216940,Reproducible PyTorch analysis library for studying how input perturbations change neural representations.
+2026-12-27T05:13:48Z,treepack4,0.1.1,,,5102171,"Random access to TreePack archives, immutable v4 export and local work files"
+2026-12-27T05:18:23Z,lengjing-engine,0.1.0,,,23362025,Lengjing Engine - Native V8 browser runtime for Python
