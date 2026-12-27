@@ -1,0 +1,36 @@
+created_at,package,version,author,license,size,summary
+2026-12-27T07:21:10Z,fosvirta-sea-rescue,0.1.1,,LicenseRef-fosvirta-Freeware,93386838,"Realistic pictures of a night sea rescue: give positions, get images"
+2026-12-27T07:22:32Z,judgeleague,0.1.0,JudgeLeague contributors,Apache-2.0,516189,Evaluate LLM apps with scores you can trust.
+2026-12-27T07:23:56Z,labclaw,0.3.0,Tony Hu,AGPL-3.0-or-later,308610,"Evidence-first academic weekly group-meeting PPTX & experiment post-mortem engine + BYOK research agent CLI (with isolated Git worktree --repo mode), MCP Server, and Agent Skill."
+2026-12-27T07:24:01Z,vehicleimagery,1.0.0,Vehicle Imagery,MIT,16931,"Car images by brand, model, year, factory paint color and view: Python client for the Vehicle Imagery API"
+2026-12-27T07:25:41Z,zensical-folio,0.0.4,Fabio Souza,MIT,191785,"A documentation theme for Zensical, styled after the shadcn docs."
+2026-12-27T07:26:04Z,pinfold,1.10.0,"""Hedgerow.dev"" <hello@hedgerow.dev>",MIT,2175511,"Local security dashboard, static AI-BOM, attack paths, and MCP server for code repositories"
+2026-12-27T07:30:37Z,intentbench,1.0.0,,Apache-2.0,2618425,"Reproducible operator benchmarks, baselines and numerical validation"
+2026-12-27T07:31:45Z,aidata-broker,2026.12.28,"""AIData.Broker"" <hello@aidata.broker>",MIT,37682,"Official Python client and CLI for AIData.Broker: AI training data market rates, anonymized Q1 commercial supply, Hugging Face licence checks, buyer terms, valuations, and self-serve buyer-list cover…"
+2026-12-27T07:31:55Z,ThermoElectric,2.2.0,S. Aria Hosseini,MIT,524373,Electron transport in bulk and nanostructured thermoelectric materials
+2026-12-27T07:33:33Z,just-more,0.3.0,Martin Mahner,MIT,4270445,"Grouped help, nested commands and shell completion for just recipes"
+2026-12-27T07:35:23Z,mcu-io-data,2026.12.27.0,Pavel Revak <pavel.revak@gmail.com>,MIT AND Apache-2.0 AND BSD-3-Clause,1416640,"Register, peripheral and MCU data for ARM Cortex-M microcontrollers"
+2026-12-27T07:38:21Z,lens-gateway,0.2.23,,MIT,208866,"Gateway engine for Lens: protocol conversion, routing, privacy, and upstream rules"
+2026-12-27T07:38:33Z,pidstack,0.1.0,,MIT,1725976,Python bindings for the pidstack Rust PID control library
+2026-12-27T07:39:31Z,freevideo,0.1.0,FreeVideo,Apache-2.0,8585,Find and open the FreeVideo app on your computer
+2026-12-27T07:41:51Z,attos-sdk,0.1.0,,Apache-2.0,71134,Python client SDK for Attos with OpenAPI-generated types and WebSocket stream cache
+2026-12-27T07:42:25Z,shenstrkit,0.1.0,shen,MIT,10773,轻量级中英文字符处理工具包：字符统计、词频分析、回文判断、命名转换与文本截断。
+2026-12-27T07:44:57Z,lepus-agent,1.0.0,Eternally72,MIT,1065403,"A local-first personal AI agent with a CLI, a full-screen terminal UI and persistent memory"
+2026-12-27T07:54:59Z,redprobe-cli,0.5.0,Muhammad Dani Noar,MIT,155103,"Automated AI red-team and OWASP LLM security gate for CI/CD with deterministic canary checks, baseline diffing, and SARIF 2.1.0 reporting."
+2026-12-27T07:57:02Z,onefeedapi-rednote-comments,0.1.0,OneFeedAPI,,5957,RedNote (Xiaohongshu) comments to CSV
+2026-12-27T07:57:24Z,infinity-filesystem,0.3.0,infinity_system: yin_bailiang,MIT,105983,InfinitySystem 的路径与虚拟文件系统原语（语言内 POSIX 路径、可组合 VFS）
+2026-12-27T07:57:48Z,onefeedapi-bilibili-comments,0.1.0,OneFeedAPI,,5937,Bilibili BV comments to CSV
+2026-12-27T07:57:49Z,onefeedapi-douyin-comments,0.1.0,OneFeedAPI,,5921,Douyin video comments to CSV
+2026-12-27T07:58:34Z,mapsql,2.2.0,Awwab Wadekar,MIT,22254817,MapSQL for Python: a SQL database whose storage layout you choose (DB-API 2.0)
+2026-12-27T07:58:46Z,onefeedapi-channels-transcript,0.1.0,OneFeedAPI,,6084,WeChat Channels transcripts and timed segments
+2026-12-27T07:58:50Z,onefeedapi-wechat-articles,0.1.0,OneFeedAPI,,6048,WeChat Official Account article history and read counts
+2026-12-27T08:05:13Z,distllm-crewai,0.1.0,DistLLM Contributors,MIT,14866,"CrewAI integration for DistLLM — Tools, LLM, Embeddings, and Knowledge Source"
+2026-12-27T08:05:28Z,misdispatch,0.1.0,Muhammad Allam Rafi,MIT,35013,"How often was an emergency first dispatched as something else, and how much later did help arrive?"
+2026-12-27T08:07:12Z,microtools-ai,0.3.0,,MIT,9469,"Swappable LLM provider, fallback router, and usage metering plugin for Microtools."
+2026-12-27T08:07:26Z,image-guided-ptz,0.3.0,Armin Fabritzek,Apache-2.0,721445,"Drive cheap PTZ cameras to named places, on patrol or after a target, steered only by the camera image"
+2026-12-27T08:08:39Z,hbhelper,0.2.0,,,11185,
+2026-12-27T08:08:50Z,distllm-litellm,0.1.0,DistLLM Contributors,MIT,6873,LiteLLM provider for DistLLM — use DistLLM as a backend in LiteLLM's unified proxy
+2026-12-27T08:11:02Z,distllm-haystack,0.1.0,DistLLM Contributors,MIT,5908,"Haystack integration for DistLLM — LLM, Embeddings, and Generator components"
+2026-12-27T08:16:39Z,distllm-autogen,0.1.0,DistLLM Contributors,MIT,6062,AutoGen integration for DistLLM — use DistLLM as an LLM backend for AutoGen agents
+2026-12-27T08:16:40Z,kichow,1.2.2,"Hydr0neFN, Clay Nicholson",Apache-2.0 AND MIT,3687223,KiChow — lets an AI draw readable KiCad schematics and lay out the board from the same design intent.
+2026-12-27T08:16:43Z,unautopsied,0.1.0,Muhammad Allam Rafi,MIT,105225,"Compare how often a diagnosis is recorded in deaths with and without autopsy, and how many may be missing"
