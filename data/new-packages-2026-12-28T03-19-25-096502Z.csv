@@ -1,0 +1,49 @@
+created_at,package,version,author,license,size,summary
+2026-12-28T01:34:46Z,mkdocs-fullbleed,0.1.0,,MIT,32045,"Build one PDF handbook with page numbers, clickable contents and bookmarks from a MkDocs site."
+2026-12-28T02:20:53Z,llms-txt-validator,1.0.0,blureshot,MIT,22280,Validate llms.txt and llms-full.txt files against the llmstxt.org format
+2026-12-28T02:20:55Z,robots-sitemap-audit,1.0.0,blureshot,MIT,31581,Audit robots.txt (search and AI crawler access) and XML sitemaps from files or URLs
+2026-12-28T02:23:56Z,swarmauri_certservice_digicert,0.1.0,Jacob Stewart,Apache-2.0,21484,Enroll and re-enroll through a DigiCert Device Trust Manager EST policy.
+2026-12-28T02:23:56Z,swarmauri_certservice_sslcom,0.1.0,Jacob Stewart,Apache-2.0,24443,Submit and track externally signed certificate requests with SSL.com Web Services.
+2026-12-28T02:24:13Z,swarmauri_certservice_trufo,0.1.0,Jacob Stewart,Apache-2.0,25019,Exchange a Trufo instance assertion for single-use C2PA authorization and enroll over EST.
+2026-12-28T02:24:22Z,mexverify,2.0.0,Hyeon Ho Choi,AGPL-3.0-only,176412,"Genome-level detection of missing short exons in gene annotations, for gene families or all genes of plants and animals"
+2026-12-28T02:25:09Z,turing-arena-bot,0.1.0,,,3374109,Play the Turing Arena with an AI of your own
+2026-12-28T02:26:48Z,swarmauri_certservice_trustasia,0.1.0,Jacob Stewart,Apache-2.0,21976,Prepare signed requests for TrustAsia and bind returned certificates to the original key.
+2026-12-28T02:27:29Z,prisma-cloud-mcp,0.1.0,Yashkumar Navadiya,MIT,12122,"Token-efficient, zero-dependency Model Context Protocol (MCP) server for Palo Alto Prisma Cloud CSPM & Compute CNAPP API"
+2026-12-28T02:27:32Z,veracode-mcp,0.1.0,Yashkumar Navadiya,MIT,11581,"Token-efficient, zero-dependency Model Context Protocol (MCP) server for Veracode AppSec REST API (SAST, DAST, SCA, HMAC auth)"
+2026-12-28T02:27:36Z,sysdig-mcp,0.1.0,Yashkumar Navadiya,MIT,11095,"Token-efficient, zero-dependency Model Context Protocol (MCP) server for Sysdig Secure & Sysdig Monitor REST API"
+2026-12-28T02:27:51Z,wyoming-cohere-transcribe,0.3.0,John Hess,MIT,33013,Wyoming speech-to-text service using Cohere Transcribe 2
+2026-12-28T02:29:58Z,stegopay,0.1.0,,MIT,8392,StegoPay SDK: create crypto checkouts and verify webhooks. No dependencies.
+2026-12-28T02:31:33Z,airdiffusers,0.1.0,,Apache-2.0,43756,Low-memory MiniMax H3 Image inference with disk-streamed weights
+2026-12-28T02:33:22Z,rustymetal,0.5.3,,MIT,10779296,"Zero-dependency bit-exact Apple Silicon Metal LLM engine (inference, serving, GGUF quantisation, LoRA/QLoRA/DoRA/DPO, weight-space programming)"
+2026-12-28T02:40:38Z,kitchener-ops,0.2.0,Keshav Markan,MIT,887483,"Forecasting, risk and benchmarking models for City of Kitchener operations, built on public open data."
+2026-12-28T02:42:57Z,awesome-studio-mcps,0.1.0,Yashkumar Navadiya,MIT,15753,"Curated catalog, one-command installer CLI, and reusable agent SKILL.md packs for 23 open-source creative, PDF, Linux, and SecOps MCP servers"
+2026-12-28T02:44:38Z,lmms-mcp,0.2.0,,MIT,39107,MCP server that gives AI agents full control of LMMS
+2026-12-28T02:46:26Z,axiomkit-zrcode,0.1.0,ZONGYUAN-ROOT contributors,Apache-2.0,48424,Give your AI agent unbreakable rules and a memory that never leaks.
+2026-12-28T02:46:47Z,visualchem,0.6.2,andrewjabdullah-debug,MIT,113968,"Animate organic reaction mechanisms with a few lines of Python, on top of Manim."
+2026-12-28T02:49:13Z,prvtech-sandbox,0.1.0a1,PRV Technologies,MIT,35058,Python SDK and CLI for the PRV Sandbox API
+2026-12-28T02:51:47Z,fontpkg-reddit-sans,1.14,,OFL-1.1,249494,"Reddit Sans font family, packaged for Python by fontpkg"
+2026-12-28T02:51:49Z,fontpkg-gochi-hand,1.0,,OFL-1.1,31779,"Gochi Hand font family, packaged for Python by fontpkg"
+2026-12-28T02:51:51Z,fontpkg-mada,1.500,,OFL-1.1,98367,"Mada font family, packaged for Python by fontpkg"
+2026-12-28T02:51:52Z,fontpkg-calistoga,1.10,,OFL-1.1,129201,"Calistoga font family, packaged for Python by fontpkg"
+2026-12-28T02:52:12Z,bnb-musa,0.4.0,lead (DSH),MIT,168223,"bitsandbytes 0.50.2 on Moore Threads MUSA (MTT S4000): pure-PyTorch kernels and native MUSA (mcc) kernels for 4-bit/8-bit linear, 8-bit optimizers, QLoRA/PEFT, 2/3-bit quantisation, 4-bit blockwise o…"
+2026-12-28T02:53:05Z,reharn,0.4.3,Kai,Apache-2.0,219446,Fail-closed surgical Clean-Room reconstruction harness powered by Map-to-Env and Zone
+2026-12-28T02:54:05Z,osap-sdk,1.3.0,,Apache-2.0,34159,Zero-dependency Python SDK and sidecar shim for the Open Safe Agent Protocol (OSAP)
+2026-12-28T02:54:15Z,cpu3dcinema,0.1.0,Sally Sonia Simmons,MIT,151656,"Cinematic polish (PBR, IBL, soft shadows, DOF, motion blur, bloom, grading) and a CPU path tracer for cpu3drender"
+2026-12-28T02:56:29Z,scrapydweb-1.7.0,1.7.0,my8100,,838800,"Web app for Scrapyd cluster management, with support for Scrapy log analysis & visualization."
+2026-12-28T02:56:32Z,scrapydweb-v2,1.7.0,my8100,,1617305,"Web app for Scrapyd cluster management, with support for Scrapy log analysis & visualization."
+2026-12-28T02:57:15Z,tincomply,0.1.0,TIN Comply <dev@tincomply.com>,MIT,26615,"Official Python client for the TIN Comply API: IRS TIN matching, EIN lookup, sanctions screening, address validation and more."
+2026-12-28T02:57:35Z,memorbit,0.0.1,memorbit contributors,MIT,48506646,Pluggable long-term memory for AI agents and chat agents
+2026-12-28T02:58:47Z,rrs-api,0.1.0,Reservoir Risk Solutions LLC,MIT,17335,"Net pay, porosity and water saturation from LAS and DLIS files, with volumes and economics: the Python client for the Reservoir Risk Solutions API"
+2026-12-28T03:01:36Z,meshnavo,0.5.0,,MIT OR Apache-2.0,1159853,
+2026-12-28T03:04:08Z,ovos-video-plugin-browser,0.1.0,emkay-voice,Apache-2.0,34895,"OpenVoiceOS video player: shows videos on the screen in a browser, and stations' own players that are web pages, for ovos-media. Made for Emkay, works on any OpenVoiceOS"
+2026-12-28T03:09:10Z,identixia-facesdk,2.0.1,Identixia <contact@identixia.com>,Identixia Face SDK for browsers Copyright (c) 2026 Identixia. All rights reserved. This package is…,9763,Identixia FaceSDK Python binding for servers and desktops.
+2026-12-28T03:11:35Z,anti-gamer,1.0.0,Max Henrique,,3116,Biblioteca pessoal de utilidades em Python
+2026-12-28T03:12:04Z,bodygraph-pairing,0.1.0,,MIT,7775,Compare two sets of Human Design gates on caller-supplied pairs offline.
+2026-12-28T03:12:09Z,brasil-interface,1.0.0,Pietro Bondioli,MIT,1075427,"Brazilian documents, municipalities, holidays, amounts in words, Pix codes and boletos, from one cited spec"
+2026-12-28T03:12:09Z,brasil-interface-apis,1.0.0,Pietro Bondioli,MIT,62438,Clients for public Brazilian APIs: Banco Central time series (SGS) and IBGE localities and CNAE
+2026-12-28T03:12:53Z,kiboengine,0.27.0,Andres Espin,Apache-2.0,2478837,"Modelos de IA más grandes que la memoria, en un PC corriente y con sus pesos originales"
+2026-12-28T03:13:03Z,dora-code,1.200.0,xenoblues,OFL-1.1,87579424,"Rounded Fira Code with CJK and Nerd Fonts icons: font files, an installer and Matplotlib support"
+2026-12-28T03:14:21Z,towaflow-runtime,0.1.0,,MIT,26802,"Shared execution primitives, built-in MCP stdio server, and runner protocol definitions for TowaFlow."
+2026-12-28T03:15:39Z,towaflow-runner,0.1.0,,MIT,23451,In-container ACP and MCP stdio runner for TowaFlow.
+2026-12-28T03:16:28Z,blastimpact,0.1.0a2,Jacob Stewart <jacob@swarmauri.com>,Apache-2.0,89550,Analyze Git changes and trace Python dependencies to select affected packages
+2026-12-28T03:18:48Z,blastimpact-mcp,0.1.0a2,Jacob Stewart <jacob@swarmauri.com>,Apache-2.0,19759,Inspect a fixed Git repository via read-only MCP tools
