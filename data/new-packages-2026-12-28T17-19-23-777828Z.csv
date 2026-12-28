@@ -1,0 +1,62 @@
+created_at,package,version,author,license,size,summary
+2026-12-28T16:20:34Z,n2n-pqc,2.0.0b1,,Apache-2.0,20020,Python SDK for N2N-PQC (RFC-001 Profile 0x02): hybrid X25519+ML-KEM-768 / Ed25519+ML-DSA-65 transport
+2026-12-28T16:20:34Z,sanyuan-guard-zrcode,0.1.0,tanbopiao,MIT,31426,"Trilayer cognitive stability guard for AI agents: perimeter defense, state lock, input purification, with optional MCP stdio server."
+2026-12-28T16:21:15Z,raccode,1.0.1,di-mooon,MIT AND Apache-2.0 AND BSD-3-Clause,7000681,"Checks a branch before code review: copies, N+1 queries, races, unused code, weak tests. Python, Django, JavaScript, TypeScript, bash scripts"
+2026-12-28T16:26:31Z,pyflow-lab-h,1.1.0,,,36912,Python lab snippets for Jupyter. Type pflh. in a cell.
+2026-12-28T16:30:37Z,lensguard,0.1.0,Nazmus Ashrafi <nazmus.s.ashrafi@gmail.com>,MIT,897987,"Measures how well each image-quality metric, or local LLM judge, agrees with blind human judgements on images it has not seen, and screens out the ones that do not beat chance."
+2026-12-28T16:31:27Z,hpfmd,0.17.0,Xinmeng Li <dev@bocores.com>,MIT,259168,"Hybrid particle-field molecular dynamics (hPF-MD) of Martini 2 coarse-grained systems, differentiable, in JAX."
+2026-12-28T16:31:42Z,aimlab-sag,0.1.1,aimlab,MIT,7416049,AIM Knowledge Engine — local-first SAG indexing and retrieval for AI agents
+2026-12-28T16:32:07Z,forge-ci,0.1.0,,MIT,301003,Run your GitHub Actions jobs on a VPS you already pay for
+2026-12-28T16:33:33Z,primebrick-core,3.0.1,,MIT,88077,"Python implementation of the Primebrick core wire contracts (ext-json codec), conformant to primebrick-v3-fabric-spec"
+2026-12-28T16:34:00Z,ryan-spatial,26.12.28.1,,SUL-1.0,57937,"Raster and vector processing, terrain, LiDAR and QGIS project inspection"
+2026-12-28T16:35:54Z,galenlp-text,0.1.0,Héctor Mesa Jiménez <hectormesa@uma.es>,LGPL-3.0-or-later,127807,manipulation of indexed text fragments
+2026-12-28T16:36:07Z,primebrick-dal,3.0.1,,MIT,356961,"Python implementation of the Primebrick data access layer (dal-pg mirror), conformant to primebrick-v3-fabric-spec"
+2026-12-28T16:36:33Z,primebrick-sdk,3.0.1,,MIT,285728,"Python implementation of the Primebrick microservice SDK (sdk mirror), conformant to primebrick-v3-fabric-spec"
+2026-12-28T16:36:49Z,pfgav,0.2.0,styayur,AGPL-3.0-only AND CC-BY-SA-4.0,163286,"Read-only, local governance evidence for public GitHub repositories"
+2026-12-28T16:37:06Z,ryan-tuflow,26.12.28.1,,SUL-1.0,266833,"TUFLOW result processing, file discovery, model inspection and cache support"
+2026-12-28T16:38:06Z,agentboxx-fast,0.1.1,,Apache-2.0,3198606,Optional Rust acceleration for agentboxx
+2026-12-28T16:38:49Z,oxosim,0.3.3,,MIT,4164025,Simulator for the Oxocard with its 8x8 LED matrix
+2026-12-28T16:39:52Z,rustcv,0.1.0,Leon Li <leon@leonrust.com>,MIT OR Apache-2.0,30637718,"High-performance, pure-Rust computer vision framework for Python with zero-copy NumPy/DLPack interop, fused AI preprocessing, native camera capture, and OpenCV cv2 compatibility."
+2026-12-28T16:39:56Z,prengine,0.1.0,tambiyusuf,MIT,122557,"Türkçe metni TTS öncesi normalize eder ve IPA üretir; model eğitmez, ses üretmez"
+2026-12-28T16:44:22Z,byakugan,0.1.0,VCX,MIT,15920,Signature maker and scanner for AArch64 ELF .so files
+2026-12-28T16:45:50Z,agentcallgate,0.1.0,Mohammad Kashif Rather,MIT,13747,Dependency-free tool-call policy and one-use approval gate for AI agents.
+2026-12-28T16:46:12Z,jforge,0.0.1.dev0,kiortir,MIT,112937,Bootstrap new projects from ready-made templates
+2026-12-28T16:47:02Z,netherframe.bin.helm,4.3.3,Sourabh Cheedella <cheedella.sourabh@gmail.com>,Apache-2.0,116747601,Bundled official Helm v4.3.3 CLI binary (darwin-arm64)
+2026-12-28T16:47:15Z,chassis-ai,0.1.0,Emanuele Provenzano (enzinodev),Apache-2.0,4248426,"Local web workbench over agent CLIs (Claude Code, OpenCode, any ACP agent): one UI and shared project memory"
+2026-12-28T16:47:20Z,netherframe.bin.opa,1.23.3,Sourabh Cheedella <cheedella.sourabh@gmail.com>,Apache-2.0,146468990,Bundled official OPA v1.23.3 CLI binary (darwin-arm64)
+2026-12-28T16:47:36Z,agi-gateway-xcp,0.2.2,AGI-Gateway,"MIT License Copyright (c) 2026 Anonymous Contributors Permission is hereby granted, free of charge,…",3275270,"XCP, the eXtended Control Protocol: a trust layer for the agentic internet: per-call authority decisions for AI agents, tools and federated nodes."
+2026-12-28T16:47:36Z,netherframe.policy.opa,0.1.0,Sourabh Cheedella,MIT,534643,"Unified hardened OPA/Rego partial-evaluation policy engine plugin for Netherframe (nf lint, nf pr, nf mcp)"
+2026-12-28T16:47:38Z,netherframe.lint.governance,0.1.0,Sourabh Cheedella,MIT,13153,"Cloud-agnostic governance lint pack for Netherframe (stateful lifecycle retention, tagging, naming, secret literal hygiene)"
+2026-12-28T16:52:15Z,hueline,0.1.0,Thomas Braun,MIT OR Apache-2.0,2116314,Fast ANSI escape codes to HTML or LaTeX in Rust: a drop-in for ansi2html 1.9.5 with byte-identical output
+2026-12-28T16:53:18Z,viagodb-client,0.0.0,Tryp.com,,879,Name reserved by Tryp.com. This package intentionally contains no code.
+2026-12-28T16:53:37Z,trypcomfunctions,0.0.0,Tryp.com,,890,Name reserved by Tryp.com. This package intentionally contains no code.
+2026-12-28T16:53:45Z,trypcomproviders,0.0.0,Tryp.com,,893,Name reserved by Tryp.com. This package intentionally contains no code.
+2026-12-28T16:53:49Z,trypcomstaticdata,0.0.0,Tryp.com,,899,Name reserved by Tryp.com. This package intentionally contains no code.
+2026-12-28T16:53:53Z,evalgent-sdk,0.0.0,Evalgent,Apache-2.0,10140,Evalgent: testing and observability for voice AI agents. Placeholder; the SDK is coming soon.
+2026-12-28T16:53:54Z,evalgent,0.0.0,Evalgent,Apache-2.0,10084,Evalgent: testing and observability for voice AI agents. Placeholder; the SDK is coming soon.
+2026-12-28T16:59:27Z,pizeli,0.1.1,Kionowo,BUSL-1.1,454128,"PiZeLi Trust Bundle: run software through the trust stack — naZelo execution, PimaTika policy, Litatoli evidence — sealed by default, correlated by one run_id."
+2026-12-28T17:01:17Z,facturkit,0.1.4,,AGPL-3.0-or-later OR LicenseRef-facturkit-commerciale,1625468,"Create Factur-X PDFs and check e-invoices offline: Factur-X, ZUGFeRD, XRechnung, EN 16931, Peppol BIS Billing 3. Reports in English, French and German."
+2026-12-28T17:02:18Z,openscanner,0.1.0,,,87309,OpenScanner CLI over a code knowledge graph engine with a Context Engine and provider-agnostic LLM Explainer.
+2026-12-28T17:04:16Z,pytest-dotted,0.1.0,Fedor Ratschew,MIT,7895,Collect colocated Python tests with names such as example.test.py.
+2026-12-28T17:04:38Z,ovos-media-provider-tv,0.1.0a1,emkay-voice,Apache-2.0,87790,"""Play France 24"": television channels and films by their name, for OpenVoiceOS' media player. The channels come from small providers, one for each source, and from you. Made for Emkay, works on any O…"
+2026-12-28T17:05:53Z,decision-battery,0.1.0,SuperInstance,MIT,27295,"Pre-registered chirp batteries for tiny decision and referee models: sweep the decision threshold, map the flips, cluster what the model actually responds to."
+2026-12-28T17:06:31Z,ai-agentz-cleanroom,0.2.0,,MIT,26021,"3-line zero-retention Privacy Cleanroom & Anti-RE Shield client SDK for x402-extract-mcp (https://ai-agentz.com) with X25519+XChaCha20-Poly1305 encryption, Blind-x402 tokens, offline ES256 audit rece…"
+2026-12-28T17:07:23Z,scholarflow-mcp,0.3.0,Akmal Ramadhan <akmalramadhan2002@mail.ugm.ac.id>,MIT,340307,Unified Academic Research & Reproducible SLR MCP Server + Agent Skill Bundle (16 Tools: 15 Deterministic SPAR-4-SLR/PRISMA/ADO-TCM/Audit Tools + 1 Opt-In Multi-Agent Blinded Triage Tool)
+2026-12-28T17:07:24Z,jef-flint,0.1.0,Jef Wagner,MIT,3594182,"Rounded floating-point intervals, in Rust with SIMD"
+2026-12-28T17:07:50Z,boond-partner-central-connector,0.6.0,,Apache-2.0,270189,"Bridge between BoondManager and AWS Partner Central, with an example Claude agent"
+2026-12-28T17:08:29Z,validfacture-dev,1.0.0,,MIT,25341,"Check Factur-X, CII and UBL e-invoices in CI: runs locally, French report, GitHub annotations, JUnit."
+2026-12-28T17:11:42Z,groq-scout-station,0.1.0,SuperInstance,MIT,19787,"A scout station for agent research: parallel per-source digests through a fast hosted seat, one synthesis pass in a stronger seat, and a provenance table behind every claim — plus a localhost bridge…"
+2026-12-28T17:11:47Z,cintra,0.1.0,MerzlikinDev,GPL-3.0-only,51875,"A small, line-oriented educational programming language"
+2026-12-28T17:11:48Z,programmable-dev,0.2.0,Programmable LLC,MIT,214520,Python client for the Programmable Dev API: safe tool access for AI agents.
+2026-12-28T17:12:24Z,sphinx-starwarsintro,0.1.0,Takanori Suzuki,MIT,14691,Star Wars-style opening crawl for Sphinx documents and sphinx-revealjs slides
+2026-12-28T17:12:37Z,getspectra,2.0.0,Aashutosh Mahajan,,1373972,"Security and reliability audits of a codebase, run by the coding agent you already use"
+2026-12-28T17:12:52Z,tiletree,0.1.0,SuperInstance,MIT,14857,"Checkable quadtree addresses for a local extent: short hierarchical tile addresses, named rooms, and unit trees — recomputed from coordinates and verified mechanically."
+2026-12-28T17:13:03Z,mcp-argpin,0.1.0,Carlos Gomez,MIT,50675,Pin MCP tool arguments so the model cannot choose values that belong to you
+2026-12-28T17:13:11Z,llmgrader-lab,0.1.0,Sundeep Rangan,PySilicon Research License,26618,"Start a course lab, and check that it is ready to submit to LLM Grader"
+2026-12-28T17:15:17Z,shapdirection,0.1.0,Kaveh Salehzadeh Nobari,MIT,13330,Directional projection coefficients for SHAP values and interactions
+2026-12-28T17:15:28Z,vsl-openai-agents,0.1.0,,Apache-2.0,46468,OpenAI Agents SDK (openai-agents) adapter for VSL (VERBA Specification Language) governance primitives -- implements vsl-core's VSLAdapter conformance contract.
+2026-12-28T17:17:24Z,iris-assistant,0.1.0,Vlad Velykyi <contact@velikiy.dev>,AGPL-3.0-only,68857,"Iris, a mascot assistant for web apps: answers from your guide and points at the interface, step by step"
+2026-12-28T17:17:53Z,vsl-crewai,0.1.0,,Apache-2.0,44677,CrewAI adapter for VSL (VERBA Specification Language) governance primitives -- implements vsl-core's VSLAdapter conformance contract.
+2026-12-28T17:17:54Z,vsl-google-adk,0.1.0,,Apache-2.0,43165,Google Agent Development Kit (google-adk) adapter for VSL (VERBA Specification Language) governance primitives -- implements vsl-core's VSLAdapter conformance contract.
+2026-12-28T17:18:06Z,dbtward,0.1.0,Basha Shaik,MIT,69271,"Statically audit dbt projects offline for broken refs and sources, ref cycles, hardcoded tables and secrets, missing tests, and model hygiene issues."
+2026-12-28T17:19:00Z,iraven-odin,0.7.0,iRaven,Apache-2.0,306859,"The Python library for Odin, the back end for AI agents: model calls, traces, prompts and each user's own data."

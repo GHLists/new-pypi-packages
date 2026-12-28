@@ -1,41 +1,41 @@
 {
   "list": {
-    "count": 45,
-    "from": "2026-12-28T15:18:41.720798Z",
-    "path": "data/new-packages-2026-12-28T16-19-23-959726Z.csv",
-    "to": "2026-12-28T16:19:23.959726Z"
+    "count": 61,
+    "from": "2026-12-28T16:19:23.959726Z",
+    "path": "data/new-packages-2026-12-28T17-19-23-777828Z.csv",
+    "to": "2026-12-28T17:19:23.777828Z"
   },
   "pending": [
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-28T14:59:00Z",
       "package": "gnuhealth-do",
       "since": "2026-12-28T14:18:40.857334Z",
       "version": null
     },
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-28T14:59:11Z",
       "package": "odoo-do",
       "since": "2026-12-28T14:18:40.857334Z",
       "version": null
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-28T15:51:09Z",
       "package": "pia-sdk",
       "since": "2026-12-28T15:18:41.720798Z",
       "version": null
     },
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-28T14:58:52Z",
       "package": "tryton-do",
       "since": "2026-12-28T14:18:40.857334Z",
       "version": null
     }
   ],
-  "serial": 45869068,
+  "serial": 45871858,
   "source_truncated": false,
-  "window": "2026-12-28T16:19:23.959726Z"
+  "window": "2026-12-28T17:19:23.777828Z"
 }
