@@ -1,0 +1,49 @@
+created_at,package,version,author,license,size,summary
+2026-12-28T00:19:18Z,limune,1.1.1,Omid Shams Solari,MIT,138053,LIMUNE: Likelihood-Integrated MUlti-scale Neighbour Embedding
+2026-12-28T00:20:42Z,apparmor-profile-drift-auditor,1.0.0,,,3476,AppArmor_Profile_Drift_Auditor
+2026-12-28T00:20:49Z,chrony-ntp-stratum-watchdog,1.0.0,,,3403,Chrony_NTP_Stratum_Watchdog
+2026-12-28T00:20:51Z,systemd-timer-jitter-auditor,1.0.0,,,3386,Systemd_Timer_Jitter_Auditor
+2026-12-28T00:21:04Z,vega-compute,0.2.0,Orlando Selenu,MIT,113540,NumPy-first compute kernels with measured CPU/GPU and thread-count policies
+2026-12-28T00:21:08Z,siglint,0.4.0,Andrew Merritt,MIT,55151,Scan logs against Sigma-style detection rules; emit SARIF for GitHub's Security tab.
+2026-12-28T00:22:28Z,tenko-translation,0.1.0,Vina Works,AGPL-3.0-only,42718,"A package of tenko, the DPE for code (an energy-label-style F-to-A grade): the causes of the grade, written in plain French."
+2026-12-28T00:22:30Z,tenko,0.1.8,Vina Works,AGPL-3.0-only,337543,"The tenko command, the DPE for code (an energy-label-style grade): grades a repository from F to A and explains each issue in plain French. Only setup, login, logout, scan, mcp and signals (through O…"
+2026-12-28T00:23:39Z,foldparse,0.1.0,Demiurge,BSD-3-Clause AND (0BSD OR Apache-2.0 OR MIT) AND (Apache-2.0 OR MIT OR Zlib) AND (Apache-2.0 OR MIT…,1118849,"Parse BinaryCIF, PDBx/mmCIF and legacy PDB structure files into numpy columns or biotite AtomArrays, with float64 coordinates kept as decoded."
+2026-12-28T00:27:35Z,langchain-compatify,0.1.0,Compatify <hello@compatify.io>,MIT,8690,"LangChain tool that checks whether an accessory, part or refill works with a device or appliance."
+2026-12-28T00:28:52Z,acta-probata-mcp,1.1.3,Acta Probata <editorial@actaprobata.org>,MIT,75483,"Model Context Protocol server exposing eight deterministic forensic tools for dietary supplement documents, aligned with the AP-M taxonomy of actaprobata.org."
+2026-12-28T00:29:29Z,mcpweld,0.1.0,w0odst0ck <3092683927@qq.com>,MIT,27866,Weld FastAPI routes and FastMCP tools into one MCP server: a reusable integration layer
+2026-12-28T00:29:42Z,wireguard-mesh-failover-cli,1.0.0,,,3401,WireGuard_Mesh_Failover_CLI
+2026-12-28T00:29:53Z,btrfs-snapshot-retention-cli,1.0.0,,,3508,Btrfs_Snapshot_Retention_CLI
+2026-12-28T00:29:53Z,linux-journald-vacuum-cli,1.0.0,,,3474,Linux_Journald_Vacuum_CLI
+2026-12-28T00:31:59Z,seismosoil-kernels,0.1.0,,,1440435,Compiled kernels for nonlinear 1D seismic site response analysis
+2026-12-28T00:35:58Z,bazzite-ostree-rollback-cli,1.0.0,,,3513,Bazzite_OSTree_Rollback_CLI
+2026-12-28T00:36:11Z,macos-launchagent-auditor,1.0.0,,,3404,MacOS_LaunchAgent_Auditor
+2026-12-28T00:36:14Z,ubuntu-apt-hold-auditor,1.0.0,,,3301,Ubuntu_APT_Hold_Auditor
+2026-12-28T00:38:22Z,sra-firewall,0.1.0,Viomind,MIT,7974,"Pre-flight CLI validator for NCBI SRA, BioProject, and BioSample submissions."
+2026-12-28T00:38:51Z,boltz-physical-validity,0.1.0,Qurat-ul-Ain,MIT,516895,Boltz-2 with inference-time physical-validity projection (derived from jwohlwend/boltz v2.2.1)
+2026-12-28T00:39:50Z,gonexar,0.1.0,Gonexar,Apache-2.0,55132,SDK do Gonexar para Python: análise geoespacial de imóveis rurais (CAR).
+2026-12-28T00:41:07Z,proxmox-lxc-ram-watchdog,1.0.0,,,3347,Proxmox_LXC_RAM_Watchdog
+2026-12-28T00:41:13Z,wsl2-vhdx-compactor-cli,1.0.0,,,3530,WSL2_VHDX_Compactor_CLI
+2026-12-28T00:41:16Z,kde-plasma-memory-watchdog,1.0.0,,,3536,KDE_Plasma_Memory_Watchdog
+2026-12-28T00:46:58Z,podman-venv-bridge-cli,1.0.0,,,3449,Podman_Venv_Bridge_CLI
+2026-12-28T00:46:58Z,wayland-clipboard-sanitizer,1.0.0,,,3486,Wayland_Clipboard_Sanitizer
+2026-12-28T00:47:01Z,bazzite-flatpak-backup-cli,1.0.0,,,3537,Bazzite_Flatpak_Backup_CLI
+2026-12-28T00:49:03Z,surestream,0.1.0,The surestream Authors,Apache-2.0,177390,"Make broken LLM streams fail loudly, and resume them: truncation and stall detection, continuation and hedging for any Python LLM client."
+2026-12-28T00:50:35Z,wayland-window-audit-cli,1.0.0,,,3480,Wayland_Window_Audit_CLI
+2026-12-28T00:50:54Z,systemd-cgroup-watcher,1.0.0,,,3421,Systemd_Cgroup_Watcher
+2026-12-28T00:53:07Z,aegisx.x509,1.0.0a1,,,14258,X.509 integration for aegisx core packages
+2026-12-28T00:57:33Z,oportal,0.2.0,"Open WebUI, Inc.",AGPL-3.0-only,233049,Open WebUI Portal turns any screen into a visual interface for your agents.
+2026-12-28T01:03:17Z,admitq,0.1.0,The admitq Authors,Apache-2.0,237730,"Token-aware admission control, load shedding and tenant fairness for self-hosted LLM inference endpoints, as a pure-ASGI middleware."
+2026-12-28T01:05:32Z,open-fansync,0.1.0,rotinom <rotinom@gmail.com>,GPL-2.0-only,44742,Open library to control Fanimation Fansync compatible devices
+2026-12-28T01:06:01Z,loomstack-agent,0.1.0,Loomstack,LicenseRef-Proprietary,10022,Run your own Python agent on the loomstack platform
+2026-12-28T01:09:45Z,hardrules,0.1.0,Tokenless,MIT,212239,"Rules your AI agent can't skip. Write them in plain English, and code checks them before a tool runs. For agents you build in Python."
+2026-12-28T01:11:12Z,uppercut-screen-text,1.0.1,Uppercut Labs <packages@uppercut-labs.com>,MIT,25829,"OCR the text on video frames: fail a video when private text is readable past a cover, and measure whether screen text reads on a phone."
+2026-12-28T01:11:14Z,uppercut-publish-scan,1.0.2,Uppercut Labs <packages@uppercut-labs.com>,MIT,68611,"Look for text that must not leave (private names, home folders, emails, tokens, values from an env file) in a tree, staged changes, a commit range, the whole history, a commit message, a built bundle…"
+2026-12-28T01:11:16Z,uppercut-transcript,1.0.0,Uppercut Labs <packages@uppercut-labs.com>,MIT,43612,"One shape for timed words and captions: reads the word JSON that speech recognisers write, breaks words into captions by width, reading speed and pauses, and reads and writes SRT and WebVTT with corr…"
+2026-12-28T01:13:09Z,orca-gateway,0.0.1,,Copyright (c) 2026 Orca Gateway. All rights reserved. This package is a placeholder. It holds a nam…,2316,Placeholder for an upcoming Orca Gateway package.
+2026-12-28T01:13:11Z,orca-gateway-cli,0.0.1,,Copyright (c) 2026 Orca Gateway. All rights reserved. This package is a placeholder. It holds a nam…,2370,Placeholder for an upcoming Orca Gateway package.
+2026-12-28T01:13:13Z,orca-gateway-server,0.0.1,,Copyright (c) 2026 Orca Gateway. All rights reserved. This package is a placeholder. It holds a nam…,2417,Placeholder. The Orca Gateway package you want is orca-gateway.
+2026-12-28T01:15:34Z,hydel-inference-bench,0.1.0,"Arslan Siddiqui, Hydel",MIT,77988,"OpenAI-compatible inference benchmark for latency, throughput, errors and GPU energy across concurrency levels"
+2026-12-28T01:15:51Z,soul-desktop,20261228.2,Cong Zhang <13283869+congzhangzh@users.noreply.github.com>,Apache-2.0,740408,"A small Wayland desktop in Python, with asyncio as its main loop: in a window, or over RDP"
+2026-12-28T01:17:41Z,scrape-migrator,0.1.1,Open Data Benchmarks <maintainers@open-data-benchmarks.org>,MIT,10847,"Zero-key, 6-language 1-click code migrator converting Apify, SerpApi & Outscraper snippets into pay-as-you-go Python, Node.js & cURL code with USD TCO diff."
+2026-12-28T01:18:13Z,cinder-ai,0.1.0a1,,,26318,Experimental offline defensive evidence workflow runtime
+2026-12-28T01:19:22Z,ballistic-correction-model,0.1.0,S. Aria Hosseini,MIT,4868897,Ballistic Correction Model (BCM): closed-form thermal conductivity of nanostructured dielectrics
