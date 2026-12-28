@@ -1,0 +1,66 @@
+created_at,package,version,author,license,size,summary
+2026-12-28T17:20:12Z,licenchain-sdk,1.0.0,,"MIT License Copyright (c) 2026 LicenChain UAB Permission is hereby granted, free of charge, to any…",31089,"Server-side LicenChain client: licence Verify, licensing requests, Request Status and signed licence.issued webhooks."
+2026-12-28T17:20:38Z,shotcache,0.1.0a1,Zaid Abu Baker,MIT,876127,Local-first incremental builds for creative media workflows
+2026-12-28T17:21:08Z,geomulticorr,0.9.6,"Diego Cusicanqui <diego.cusicanqui@univ-grenoble-alpes.fr>, Thibaut Duvanel <thibaut.duvanel@unil.c…",AGPL-3.0-or-later,11449503,"End-to-end Python pipeline for measuring earth-surface displacements from multi-sensor optical images and DEMs, from image correlation with the Ames Stereo Pipeline to time-series inversion."
+2026-12-28T17:26:07Z,isis-sdk,0.1.0,,GPL-3.0-only,121605,Verify isis gate assertions and access tokens in Python
+2026-12-28T17:26:45Z,teselia,0.1.0,,Apache-2.0,257289,Infraestructura de IA a demanda
+2026-12-28T17:27:23Z,licenchain-aws-lambda,1.0.0,,"MIT License Copyright (c) 2026 LicenChain UAB Permission is hereby granted, free of charge, to any…",10915,AWS Lambda (API Gateway v2 / Function URL) adapter for licenchain-sdk: licence-protected handlers and the signed licence.issued receiver.
+2026-12-28T17:28:42Z,latam-pii,0.1.0,,Apache-2.0,5212298,Detecta y oculta documentos de identidad latinoamericanos antes de enviar texto a un modelo de IA (núcleo en Rust).
+2026-12-28T17:28:51Z,licenchain-mcp,1.0.0,,"MIT License Copyright (c) 2026 LicenChain UAB Permission is hereby granted, free of charge, to any…",5372,MCP server middleware for licenchain-sdk: licence-protected tools for the official Python MCP SDK (FastMCP).
+2026-12-28T17:30:38Z,weld-patch,1.0.1,wohcam,MIT AND 0BSD AND BSD-2-Clause AND BSD-3-Clause AND CC0-1.0,7330487,"Binary diff and patch: small, safe updates for programs, archives and folders"
+2026-12-28T17:30:44Z,hasloss,1.0,Miguel de Magalhães <miguel.magalhaes@lps.ufrj.br>,MIT,7516,Implementation of HasLosses in PyTorch
+2026-12-28T17:30:52Z,memo2,1.1.0,MEMO²,MIT,10545,"The MEMO² library for Python: ask your assistant, add its files, and check webhooks"
+2026-12-28T17:31:04Z,hfcaracara,1.0.0,,AGPL-3.0-only AND CC-BY-SA-4.0,21283593,"The trained nets of caracara, hfmodem's FreeDV voice mode"
+2026-12-28T17:32:33Z,vsl-strands,0.1.0,,Apache-2.0,38702,Strands Agents (strands-agents) adapter for VSL (VERBA Specification Language) governance primitives -- implements vsl-core's VSLAdapter conformance contract.
+2026-12-28T17:32:43Z,ut682,0.1.1,,,1514,Спільний модуль Pixel і Paper: серверна частина
+2026-12-28T17:32:54Z,vsl-agentcore,0.1.0,,Apache-2.0,40100,Amazon Bedrock AgentCore Gateway interceptor for VSL (VERBA Specification Language) governance primitives -- implements vsl-core's VSLAdapter conformance contract.
+2026-12-28T17:33:35Z,toffie,1.0.1,Rene Preusker,BSD-3-Clause,4035007,"A small tool for infrared radiative transfer without scattering: cross sections, spectral responses, brightness temperatures"
+2026-12-28T17:33:53Z,langchain-sidehop,0.1.0,Sidehop,MIT,15705,"LangChain chat models from Sidehop: 40+ open models, 17 of them uncensored, through one API."
+2026-12-28T17:34:47Z,jolt-agent,0.1.2,Mieszko Syty <mieszko@ms1design.pl>,AGPL-3.0-or-later,493834,On-device monitoring agent for NVIDIA Jetson / DGX Spark hosts (Home Assistant companion).
+2026-12-28T17:35:50Z,ovos-tv-provider-ebc,0.1.0a1,emkay-voice,Apache-2.0,192210,"TV Brasil, Canal Gov and Canal Educação, live, for ovos-media-provider-tv. Off until you have read EBC's terms and turn it on."
+2026-12-28T17:35:58Z,ovos-tv-provider-parliaments,0.1.0a2,emkay-voice,Apache-2.0,164814,"Eight parliaments' own television, live, for ovos-media-provider-tv. Off until you have read their terms and turn it on."
+2026-12-28T17:36:26Z,oneclick-harness,0.1.0,LatentStack Contributors,MIT,554021,"One-line, model-adaptive, production-grade AI Agent Harness — plug in any model key and tool folder for automatic pricing-cliff context control, prompt-cache breakpoint synergy, 400 self-healing, str…"
+2026-12-28T17:36:53Z,pytest-appdaemon,0.1.0,Paul Warwicker,MIT,16143,Utilities for testing AppDaemon applications
+2026-12-28T17:37:05Z,tstack,0.0.1,tylerbrianhughes,,3805,Modular multi-agent infrastructure stack: pick individual primitives or install and wire the full stack together. Full release coming shortly.
+2026-12-28T17:38:16Z,apiverve-cvelookup,1.2.9,APIVerve <hello@apiverve.com>,MIT,25295,"CVE Lookup returns a vulnerability by its CVE id: description, status, dates, severity, CVSS score, CWE weaknesses and whether it is known to be exploited (CISA KEV). Search by product or vendor, fil…"
+2026-12-28T17:38:19Z,alviss-backup,0.2.0,Marcel Hofer,MIT,93090,Backup one big directory to multiple disks that can be unmounted when full
+2026-12-28T17:38:24Z,apiverve-domainrank,1.2.9,APIVerve <hello@apiverve.com>,MIT,21442,"Domain Rank returns the popularity rank of a domain among 145 million registered domains, measured by harmonic centrality in Common Crawl's open web graph, with its percentile, band and the crawl it…"
+2026-12-28T17:38:28Z,apiverve-useconomicindicators,1.2.9,APIVerve <hello@apiverve.com>,MIT,21824,"US Economic Indicators is an economic indicators API for the monthly US Census Bureau releases: retail sales, housing starts, building permits, new home sales, construction spending, durable goods or…"
+2026-12-28T17:38:29Z,statecharts,0.0.1,Rafael Rego <crafards@gmail.com>,,1964,Reserved for future statechart library
+2026-12-28T17:38:57Z,apiverve-etfholdings,1.2.9,APIVerve <hello@apiverve.com>,MIT,24085,"ETF Holdings returns the portfolio an exchange-traded fund reported to the SEC on Form N-PORT: net assets, every position with its value, weight, CUSIP, ISIN, quantity and asset type, plus asset and…"
+2026-12-28T17:41:08Z,lightmachine,0.0.1,Rafael Rego <crafards@gmail.com>,,2341,Reserved for future statechart library
+2026-12-28T17:42:22Z,rendip-walpole,0.1.1,,,304697,"Map your repository locally, and capture and recall your ideas and decisions in Rendip from the terminal."
+2026-12-28T17:46:49Z,arc56-generated-prath-df75cc99,1.1.2026122817,PrathamKalburgi,,156642,Generated ARC-56 Algorand smart-contract clients for PrathamKalburgi/AlgoPay.
+2026-12-28T17:47:48Z,tuck-it-away,0.1.0,Charan,MIT,10836,A Python CLI that sorts messy folders by extension with a colored tree preview
+2026-12-28T17:47:53Z,arc56-generated-prane-4085fbf2,1.1.2026122817,Pranet20,,18050,Generated ARC-56 Algorand smart-contract clients for Pranet20/voting-dapp.
+2026-12-28T17:51:36Z,policyengine-simulation-output-files,0.20261228.543,PolicyEngine <hello@policyengine.org>,AGPL-3.0-only,34363,The layout and decoder of the simulation output files that PolicyEngine's API v2 workers write
+2026-12-28T17:56:51Z,arc56-generated-rahul-f3528172,1.2.2026072010,RahulScripts,,24376,Generated ARC-56 Algorand smart-contract clients for RahulScripts/LiveHack.
+2026-12-28T17:57:44Z,disambiguate-me,1.0.0,Suhail Mughal,Apache-2.0,232545717,A machine learning model to find the right person among similar names. Runs on your own computer.
+2026-12-28T17:57:55Z,arc56-generated-rajsh-d346f4d5,1.2.2026072010,rajshekar1206,,22958,Generated ARC-56 Algorand smart-contract clients for rajshekar1206/algosplit.
+2026-12-28T18:02:30Z,sinapsis-litert,1.0.0,Ariel Ruiz-Garcia <ariel@sinapsis.tech>,MIT OR Apache-2.0,31601,LiteRT CompiledModel inference without TensorFlow.
+2026-12-28T18:02:34Z,sinapsis-litert-lm,1.0.0,Ariel Ruiz-Garcia <ariel@sinapsis.tech>,MIT OR Apache-2.0,25609,Local LiteRT-LM inference using the native Python API.
+2026-12-28T18:02:36Z,sinapsis-mlx,1.0.0,Ariel Ruiz-Garcia <ariel@sinapsis.tech>,MIT OR Apache-2.0,25900,Local MLX-LM inference on Apple Silicon.
+2026-12-28T18:02:37Z,kora-ai,0.1.3,Andrey Karchevsky <karych@karych.ru>,Apache-2.0,889014,Python SDK for defining Kora graphs and calling the Kora API
+2026-12-28T18:02:45Z,sinapsis-lm-eval,1.0.0,Ariel Ruiz-Garcia <ariel@sinapsis.tech>,MIT OR Apache-2.0,57847,Packet-native language model evaluation and checkpoint comparison with Sinapsis.
+2026-12-28T18:02:55Z,3ds-api,0.1.0,,MIT,30364,Контроль игровой зоны и датчики движения через одну или две обычные камеры / Play-area tracking and motion sensors with one or two webcams
+2026-12-28T18:06:32Z,attestix-core,0.0.0,VIBETENSOR PRIVATE LIMITED <info@vibetensor.com>,Apache-2.0,2679,Reserved name for the native core of Attestix. This release contains no code.
+2026-12-28T18:06:49Z,eukapay,1.0.0b0,EukaPay <support@eukapay.com>,MIT,91671,Official Python SDK for the EukaPay API
+2026-12-28T18:07:13Z,arabic-cmd-pro,2.0.0,hffhassan,,10092,"Arabic Shell for CMD, PowerShell, macOS and Programming Languages"
+2026-12-28T18:07:31Z,macumba-svg,0.1.1,Dawid Wasowski <contact@dav.one>,MIT,2402069,Black magic for silhouettes: mono-pictogram and flat raster to clean SVG.
+2026-12-28T18:07:43Z,rlease,0.1.0,Valentyn Shybanov,Apache-2.0,21285,Take turns on shared GPUs and model servers: client for resource-leased
+2026-12-28T18:08:17Z,netblock-validator,0.1.0,,MIT AND MPL-2.0,255899,"Check DNS blocklist updates for lost entries and unsafe domain rules, offline."
+2026-12-28T18:08:46Z,rapidon-bin-macos,2027.1.0.1,AhmedAlhrrani,Apache-2.0,2533,"RAPIDON macos driver marker (no binary): pip install ""rapidon[macos]"" pins the first-run, SHA-256-verified driver download to macos."
+2026-12-28T18:08:49Z,rapidon-bin-android,2027.1.0.1,AhmedAlhrrani,Apache-2.0,2572,"RAPIDON android driver marker (no binary): pip install ""rapidon[android]"" pins the first-run, SHA-256-verified driver download to android."
+2026-12-28T18:08:50Z,rapidon-bin-linux-arm64,2027.1.0.1,AhmedAlhrrani,Apache-2.0,2631,"RAPIDON linux-arm64 driver marker (no binary): pip install ""rapidon[linux-arm64]"" pins the first-run, SHA-256-verified driver download to linux-arm64."
+2026-12-28T18:08:51Z,rapidon-bin-linux-x86_64,2027.1.0.1,AhmedAlhrrani,Apache-2.0,2648,"RAPIDON linux-x86_64 driver marker (no binary): pip install ""rapidon[linux-x86_64]"" pins the first-run, SHA-256-verified driver download to linux-x86_64."
+2026-12-28T18:10:29Z,opennv-nautobot-models,0.1.0a1,OpenNV contributors,Apache-2.0,285899,Nautobot 3.0.11 graph model and synthetic offline extension for OpenNV Graph Engine
+2026-12-28T18:12:05Z,ebay-order-management-python-sdk,0.0.1,,,2752,Security research placeholder - authorized dependency confusion proof
+2026-12-28T18:13:34Z,albuminator,0.1.0,Bryan Burrowes,MIT,122601,"Join an album's Clone Hero charts into one full album chart, in sync with its audio."
+2026-12-28T18:13:37Z,llmprism,0.6.0,llmrouter contributors,Apache-2.0,455945,"Cache-aware LLM routing: picks the (model, backend) pair, keeps sessions sticky, and chooses prompt-cache TTL per breakpoint."
+2026-12-28T18:16:45Z,gpu-mama,1.0.0,Ashraful Islam Tanzil <ahmedtanzil174@gmail.com>,MIT,291259,"Run notebooks and scripts on Kaggle GPUs/TPUs from your terminal - guided TUI, complete Kaggle toolbox, automatic versioned output fetch."
+2026-12-28T18:17:03Z,alphatab,0.0.1a1,Daniel Kuschny,MPL-2.0 AND OFL-1.1,1494876,"Show and play Guitar Pro, MusicXML, Capella, TablEdit and alphaTex files. Early preview of alphaTab for Python."
+2026-12-28T18:17:04Z,alphatab-qt,0.0.1a1,Daniel Kuschny,MPL-2.0,17200,"Show and play Guitar Pro, MusicXML and other scores in PySide6 and PyQt6 applications. Early preview of the alphaTab Qt control."
+2026-12-28T18:17:08Z,alphatab-soundfont,0.0.1a1,Daniel Kuschny,MPL-2.0 AND LicenseRef-GeneralUser-GS-2.0,7532233,The default SoundFont of alphaTab: the General MIDI set of GeneralUser GS as a 4.3 MB SF3 file.
+2026-12-28T18:17:11Z,alphaskia,0.0.1a1,Daniel Kuschny,BSD-3-Clause,22884987,"Draw shapes, text and images with Skia, through an API similar to the HTML canvas."
+2026-12-28T18:17:41Z,hesam-pass-generator,0.1.0,Hesam Alvandi,,3643,A simple Python package for calculating averages
+2026-12-28T18:18:12Z,oddrow,0.1.0,,Apache-2.0,41038,Find unusual rows in any table with a small pretrained network. Drop-in replacement for IsolationForest.
