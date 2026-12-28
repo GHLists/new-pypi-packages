@@ -8,44 +8,54 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 23:18 UTC
+## Latest list — 2026-12-28 00:19 UTC
 
-New packages created between 2026-12-27 22:19 UTC and 2026-12-27 23:18 UTC.
+New packages created between 2026-12-27 23:18 UTC and 2026-12-28 00:19 UTC.
 
-[Full CSV](data/new-packages-2026-12-27T23-18-35-613642Z.csv)
+[Full CSV](data/new-packages-2026-12-28T00-19-10-26123Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-12-27 21:28:42 | [snodo-tracker-notion](https://pypi.org/project/snodo-tracker-notion/) | 0.41.0 |  | 30.7 kB | Notion tracker plugin for Snodo |
-| 2026-12-27 22:19:55 | [omxcore](https://pypi.org/project/omxcore/) | 1.0.0 | Abhishek Sreesaila <abhisheks… | 12.5 MB | omxcore: native Mojo SQL, Arrow, and GPU compute engine (CUDA & Apple Metal) wi… |
-| 2026-12-27 22:22:25 | [finpii](https://pypi.org/project/finpii/) | 0.2.0 |  | 199.9 kB | Find and grade personal data in finance, e-commerce and crypto documents (Korea… |
-| 2026-12-27 22:22:56 | [compkeeper](https://pypi.org/project/compkeeper/) | 0.1.0 | James Liebel | 99.1 kB | Let your AI agent run your Kaggle competition without burning your submissions:… |
-| 2026-12-27 22:24:49 | [isds-mcp](https://pypi.org/project/isds-mcp/) | 0.1.1 | Vojtěch Říha | 59.6 kB | MCP server and Python library for Czech data boxes (ISDS, datové schránky) |
-| 2026-12-27 22:25:52 | [pulumi-pantech](https://pypi.org/project/pulumi-pantech/) | 0.1.0 |  | 686.6 kB | A Pulumi package for creating and managing Pantech cloud resources. |
-| 2026-12-27 22:28:41 | [denguedata](https://pypi.org/project/denguedata/) | 0.1.0 | Renzo Enrique Diaz Bautista | 2.7 MB | A curated collection of 27 open dengue datasets for data analysis, statistical… |
-| 2026-12-27 22:32:40 | [zram-page-reclaim-tuner-cli](https://pypi.org/project/zram-page-reclaim-tuner-cli/) | 1.0.0 |  | 3.3 kB | ZRAM_Page_Reclaim_Tuner_CLI |
-| 2026-12-27 22:33:01 | [kde-wayland-clipboard-guard-cli](https://pypi.org/project/kde-wayland-clipboard-guard-cli/) | 1.0.0 |  | 3.4 kB | KDE_Wayland_Clipboard_Guard_CLI |
-| 2026-12-27 22:33:04 | [podman-quadlet-health-auditor](https://pypi.org/project/podman-quadlet-health-auditor/) | 1.0.0 |  | 3.3 kB | Podman_Quadlet_Health_Auditor |
-| 2026-12-27 22:34:31 | [githubgraph](https://pypi.org/project/githubgraph/) | 0.1.1 |  | 20.3 kB | Snapshot GitHub repository access in SQLite and compare permissions offline |
-| 2026-12-27 22:37:11 | [llmlint-ui-cli](https://pypi.org/project/llmlint-ui-cli/) | 0.4.30 |  | 15.6 MB | Browse llmlint's rules, runs and rule history in a browser, and mount the API b… |
-| 2026-12-27 22:37:12 | [oryxllmeval](https://pypi.org/project/oryxllmeval/) | 26.12.27 | Oryx Intelligence LLC <dev@or… | 146.8 kB | Cheap, durable LLM evals: free and local, every arm cached so re-runs pay only… |
-| 2026-12-27 22:37:39 | [django-dynamodb](https://pypi.org/project/django-dynamodb/) | 0.1.0a1 |  | 86.5 kB | A Django database backend for DynamoDB |
-| 2026-12-27 22:37:50 | [puskra](https://pypi.org/project/puskra/) | 0.3.0 | "Дмитрий (Dimkvin)" <dimkvin@… | 490.0 kB | Запуск, сборка и публикация Python-проектов / Run, build and publish Python pro… |
-| 2026-12-27 22:41:54 | [thegeodesy](https://pypi.org/project/thegeodesy/) | 0.0.1 | Ilya Oshchepkov | 55.1 kB | Basic algorithms for geodesy and related fields |
-| 2026-12-27 22:43:23 | [mosaic-sandbox-agentenv](https://pypi.org/project/mosaic-sandbox-agentenv/) | 0.15.12 | Mosaic | 12.8 kB | Mosaic Sandbox as a sandbox provider for Scale AI's AgentEnv |
-| 2026-12-27 22:47:00 | [gpt-researcher-serpwiz](https://pypi.org/project/gpt-researcher-serpwiz/) | 0.1.0 | SerpWiz <info@serpwiz.com> | 11.7 kB | GPT Researcher retriever plugin for SerpWiz Google Search. |
-| 2026-12-27 22:47:10 | [serpwiz-haystack](https://pypi.org/project/serpwiz-haystack/) | 0.1.0 | SerpWiz <info@serpwiz.com> | 34.9 kB | Haystack integration for SerpWiz Google Search and Google Maps |
-| 2026-12-27 22:49:36 | [plainllm](https://pypi.org/project/plainllm/) | 0.4.0 |  | 150.6 kB | An idiomatic, zero-dependency Python LLM library inspired by RubyLLM. |
-| 2026-12-27 22:51:29 | [snodo-tracker-linear](https://pypi.org/project/snodo-tracker-linear/) | 0.41.0 |  | 29.0 kB | Linear tracker plugin for Snodo |
-| 2026-12-27 22:52:23 | [studytext-ops](https://pypi.org/project/studytext-ops/) | 0.1.1 | Yihan Wang <wyh13@example.com> | 10.6 kB | 面向中文学习场景的字符处理工具包（实验10发布作品） |
-| 2026-12-27 22:52:48 | [improc-mcp](https://pypi.org/project/improc-mcp/) | 0.1.0 | Reilly J. Perovich | 336.6 kB | ImProc (microscope vendor files to verified OME-TIFF) as a Model Context Protoc… |
-| 2026-12-27 22:53:46 | [syncdirector](https://pypi.org/project/syncdirector/) | 0.0.1 | Ryan Chapin <rchapin@nbintera… | 107.8 kB | A tool to orchestrate rsyncing of data between multiple machines and instances… |
-| 2026-12-27 22:55:22 | [sw-aero-mcp](https://pypi.org/project/sw-aero-mcp/) | 0.1.0 | Mohmedsafwan | 774.8 kB | MCP server for SolidWorks: wings, fuselages, surfaces, mates, materials, drawin… |
-| 2026-12-27 22:57:56 | [mempalace-lancedb](https://pypi.org/project/mempalace-lancedb/) | 0.2.0 | Six After, Inc | 55.2 kB | A LanceDB storage backend for MemPalace. |
-| 2026-12-27 22:59:10 | [massnaijaz-fehrist](https://pypi.org/project/massnaijaz-fehrist/) | 0.1.0 | Massna Ijaz | 90.9 kB | Full-text search for Notion in Python: searches the text inside pages, offline,… |
-| 2026-12-27 23:03:07 | [gtd-toolkit](https://pypi.org/project/gtd-toolkit/) | 0.1.17 |  | 2.8 kB |  |
-| 2026-12-27 23:08:03 | [syncdirector-deploy](https://pypi.org/project/syncdirector-deploy/) | 0.0.1 | Ryan Chapin <rchapin@nbintera… | 47.7 kB | Deployment tools for syncdirector |
-| 2026-12-27 23:09:01 | [dev-tools-mcp](https://pypi.org/project/dev-tools-mcp/) | 0.4.1 | David Evaristo | 66.1 kB | Sandboxed MCP server providing filesystem, live code search (ripgrep/glob), git… |
-| 2026-12-27 23:09:10 | [myonepin](https://pypi.org/project/myonepin/) | 0.1.0 | MyOnePin | 39.8 kB | Python SDK for MyOnePin agent integrations. |
-| 2026-12-27 23:12:42 | [git-webui](https://pypi.org/project/git-webui/) | 0.0.0 | Casper da Costa-Luis <casper.… | 65.3 kB | Browser-based git mergetool/difftool |
-| 2026-12-27 23:18:15 | [neuronpool](https://pypi.org/project/neuronpool/) | 0.1.0 | Danny Mota | 24.2 kB | Ask open models on your own computers, your pool's or the network's, and manage… |
+| 2026-12-27 23:19:42 | [pipewire-echo-cancel-profiler](https://pypi.org/project/pipewire-echo-cancel-profiler/) | 1.0.0 |  | 3.3 kB | PipeWire_Echo_Cancel_Profiler |
+| 2026-12-27 23:19:44 | [rpm-ostree-layer-inspector-cli](https://pypi.org/project/rpm-ostree-layer-inspector-cli/) | 1.0.0 |  | 3.4 kB | RPM_Ostree_Layer_Inspector_CLI |
+| 2026-12-27 23:19:56 | [verifier-kit](https://pypi.org/project/verifier-kit/) | 2.5.1 |  | 98.4 kB | A grading kit for agent tasks that run on Harbor. |
+| 2026-12-27 23:24:16 | [slovoprav-mcp](https://pypi.org/project/slovoprav-mcp/) | 0.1.0 | Делосвод <info@slovoprav.ru> | 42.7 kB | Thin stdio MCP server for Slovoprav SEO analysis API (/api/v1) |
+| 2026-12-27 23:24:23 | [dau-boards](https://pypi.org/project/dau-boards/) | 0.0.1 | the dau-boards authors <dev@d… | 56.3 kB | Board registry for dau: platform options for FPGA cards |
+| 2026-12-27 23:25:28 | [safetodelete](https://pypi.org/project/safetodelete/) | 0.1.0a1 |  | 21.1 kB | Read-only, fail-closed 3-valued Git pre-deletion safety check (CLI: std / safet… |
+| 2026-12-27 23:26:01 | [dau-hardware](https://pypi.org/project/dau-hardware/) | 0.0.0 | Tim Paine <t.paine154@gmail.c… | 6.5 kB | dau-hardware |
+| 2026-12-27 23:26:41 | [paritygate](https://pypi.org/project/paritygate/) | 0.1.0 | Akshit Joshi <akshitcasual1@g… | 93.3 kB | Behavioral-equivalence conformance gate for ANN-to-neuromorphic conversion |
+| 2026-12-27 23:28:50 | [apx-gcp](https://pypi.org/project/apx-gcp/) | 0.2.0 | Action Platform <cloud@action… | 107.6 kB | Google Cloud for Action Platform, keyless: the gcp/cloud-run deploy target, the… |
+| 2026-12-27 23:28:52 | [audiolabtools-livekit](https://pypi.org/project/audiolabtools-livekit/) | 0.1.0 |  | 14.8 kB | Watch the caller and the agent in a LiveKit Agents session (Python) with the Au… |
+| 2026-12-27 23:29:37 | [vohic-sdk](https://pypi.org/project/vohic-sdk/) | 0.1.0 |  | 55.5 kB | Check what an AI agent is about to do, before it does it. |
+| 2026-12-27 23:34:32 | [automod-api](https://pypi.org/project/automod-api/) | 0.8.0 |  | 42.6 kB | Python client for the AutoMod API |
+| 2026-12-27 23:35:42 | [psychopy-bitsi](https://pypi.org/project/psychopy-bitsi/) | 0.3.0 | Bob Rosbag | 196.6 kB | PsychoPy plugin for the BITSI buttonbox of the Radboud University: button respo… |
+| 2026-12-27 23:41:04 | [fieldfare-engine-x24329274](https://pypi.org/project/fieldfare-engine-x24329274/) | 0.1.0 |  | 10.2 kB | Whole-case stock replenishment and wholesale order pricing |
+| 2026-12-27 23:42:18 | [opex-cli](https://pypi.org/project/opex-cli/) | 0.1.0 |  | 46.8 MB | Unified Opex Protocol client CLI (ops) with compiled-in opex-alpha-1 trusted va… |
+| 2026-12-27 23:43:00 | [ptysim](https://pypi.org/project/ptysim/) | 0.1.2 | Chia-Hao Lee <cl2696@cornell.… | 148.7 kB | 4D-STEM and PACBED simulation built on abTEM, with a faster Dask-free GPU forwa… |
+| 2026-12-27 23:43:15 | [hermine](https://pypi.org/project/hermine/) | 0.1.0 | Gwenolé Quellec | 226.6 kB | Remote orchestration of reproducible scientific and data-processing experiments |
+| 2026-12-27 23:45:09 | [kelick](https://pypi.org/project/kelick/) | 1.0.0 | Obi Emeka <01kelick@gmail.com> | 6.5 kB | Obi Emeka (Kelick) — bio, works, links and KELICK services, from your terminal |
+| 2026-12-27 23:50:22 | [rbx-asset-lint](https://pypi.org/project/rbx-asset-lint/) | 0.1.0 |  | 45.7 kB | Check FBX, GLB and texture files against Roblox's documented limits, before you… |
+| 2026-12-27 23:51:58 | [evidica](https://pypi.org/project/evidica/) | 1.2.6 | Jeong-Pyo Han | 12.2 MB | Local literature-review workspace: search, screening, citations, and claim-leve… |
+| 2026-12-27 23:52:27 | [systemd-cgroup-memory-cap-cli](https://pypi.org/project/systemd-cgroup-memory-cap-cli/) | 1.0.0 |  | 3.3 kB | Systemd_Cgroup_Memory_Cap_CLI |
+| 2026-12-27 23:52:30 | [wayland-kwin-window-audit-cli](https://pypi.org/project/wayland-kwin-window-audit-cli/) | 1.0.0 |  | 3.3 kB | Wayland_KWin_Window_Audit_CLI |
+| 2026-12-27 23:52:32 | [fedora-atomic-ostree-diff-cli](https://pypi.org/project/fedora-atomic-ostree-diff-cli/) | 1.0.0 |  | 3.3 kB | Fedora_Atomic_Ostree_Diff_CLI |
+| 2026-12-27 23:53:42 | [reviewcensus](https://pypi.org/project/reviewcensus/) | 1.0.0 | ReviewCensus <hello@reviewcen… | 34.0 kB | Trustpilot scores, reviews, score history and company lists: a client and a loc… |
+| 2026-12-27 23:53:44 | [preciocenso](https://pypi.org/project/preciocenso/) | 1.0.1 | PrecioCenso <admin@checkleake… | 31.3 kB | Mercado Libre products, prices and price history in 18 countries: a client and… |
+| 2026-12-27 23:54:09 | [api-telethon](https://pypi.org/project/api-telethon/) | 3.0.1 | ibryaev | 13.3 MB | Asynchronous client library for https://github.com/ibryaev/api_telethon |
+| 2026-12-27 23:55:26 | [tiny9](https://pypi.org/project/tiny9/) | 1.0 |  | 6.6 MB | Run, check and pack games for Tiny9, a 1-bit game engine for ESP32 boards and t… |
+| 2026-12-27 23:57:31 | [ragbricks](https://pypi.org/project/ragbricks/) | 0.1.0 | w0odst0ck <3092683927@qq.com> | 69.5 kB | Reusable RAG building blocks: Milvus storage, reranking, query expansion, conte… |
+| 2026-12-27 23:58:00 | [RiccyLogs](https://pypi.org/project/RiccyLogs/) | 0.0.2 | riccy10210 | 8.9 kB | A small & simple logging utility |
+| 2026-12-28 00:00:27 | [pipewire-quantum-xrun-guard-cli](https://pypi.org/project/pipewire-quantum-xrun-guard-cli/) | 1.0.0 |  | 3.4 kB | PipeWire_Quantum_XRUN_Guard_CLI |
+| 2026-12-28 00:00:43 | [sqlite-fts5-knowledge-index-cli](https://pypi.org/project/sqlite-fts5-knowledge-index-cli/) | 1.0.0 |  | 3.7 kB | SQLite_FTS5_Knowledge_Index_CLI |
+| 2026-12-28 00:02:03 | [napari-cripser](https://pypi.org/project/napari-cripser/) | 0.1.0 | Shizuo Kaji | 1.0 MB | Inspect persistent homology, representative cycles and zigzag barcodes in napar… |
+| 2026-12-28 00:02:18 | [swarmauri_signing_openbao](https://pypi.org/project/swarmauri_signing_openbao/) | 0.1.0 | Jacob Stewart | 23.7 kB | Sign and verify ES256 payloads using version-pinned OpenBao Transit keys and an… |
+| 2026-12-28 00:03:44 | [wayback2wacz](https://pypi.org/project/wayback2wacz/) | 0.1.1 | xmlans | 62.1 kB | Save Wayback Machine captures as a WACZ file |
+| 2026-12-28 00:04:34 | [novel-name](https://pypi.org/project/novel-name/) | 0.3.0 |  | 2.0 MB | Programmatic and agentic naming engine: zero-token bulk generation, async regis… |
+| 2026-12-28 00:07:21 | [mcpcraft-kit](https://pypi.org/project/mcpcraft-kit/) | 0.1.0 | w0odst0ck <3092683927@qq.com> | 27.8 kB | Reusable FastAPI + FastMCP integration layer: build MCP servers from pluggable… |
+| 2026-12-28 00:10:21 | [bazzite-wayland-kwin-profiler](https://pypi.org/project/bazzite-wayland-kwin-profiler/) | 1.0.0 |  | 3.6 kB | Bazzite_Wayland_KWin_Profiler |
+| 2026-12-28 00:10:40 | [multios-boot-latency-profiler](https://pypi.org/project/multios-boot-latency-profiler/) | 1.0.0 |  | 3.3 kB | MultiOS_Boot_Latency_Profiler |
+| 2026-12-28 00:10:46 | [firewalld-rich-rule-auditor](https://pypi.org/project/firewalld-rich-rule-auditor/) | 1.0.0 |  | 3.4 kB | Firewalld_Rich_Rule_Auditor |
+| 2026-12-28 00:11:36 | [qodalis-cli-server-plugin-flows](https://pypi.org/project/qodalis-cli-server-plugin-flows/) | 1.0.0b59 | Nicolae Lupei <nicolae.lupei@… | 1.6 MB | Flows for Qodalis CLI servers: automations of triggers, conditions and actions… |
+| 2026-12-28 00:11:42 | [qodalis-cli-server-plugin-tasks](https://pypi.org/project/qodalis-cli-server-plugin-tasks/) | 1.0.0b59 | Nicolae Lupei <nicolae.lupei@… | 749.1 kB | Tasks for Qodalis CLI servers: projects with a board and a list, tasks with peo… |
+| 2026-12-28 00:12:17 | [qodalis-cli-server-plugin-cache-redis](https://pypi.org/project/qodalis-cli-server-plugin-cache-redis/) | 1.0.0b59 | Nicolae Lupei <nicolae.lupei@… | 19.0 kB | Redis as the cache of Qodalis CLI servers: every copy sees the same entries, wi… |
+| 2026-12-28 00:12:27 | [qodalis-cli-server-plugin-events-database](https://pypi.org/project/qodalis-cli-server-plugin-events-database/) | 1.0.0b59 | Nicolae Lupei <nicolae.lupei@… | 22.8 kB | Events over a database for Qodalis CLI servers: broadcast between copies and de… |

@@ -1,0 +1,44 @@
+created_at,package,version,author,license,size,summary
+2026-12-27T23:19:42Z,pipewire-echo-cancel-profiler,1.0.0,,,3332,PipeWire_Echo_Cancel_Profiler
+2026-12-27T23:19:44Z,rpm-ostree-layer-inspector-cli,1.0.0,,,3350,RPM_Ostree_Layer_Inspector_CLI
+2026-12-27T23:19:56Z,verifier-kit,2.5.1,,,98367,A grading kit for agent tasks that run on Harbor.
+2026-12-27T23:24:16Z,slovoprav-mcp,0.1.0,Делосвод <info@slovoprav.ru>,MIT,42655,Thin stdio MCP server for Slovoprav SEO analysis API (/api/v1)
+2026-12-27T23:24:23Z,dau-boards,0.0.1,the dau-boards authors <dev@dau.dev>,Apache-2.0,56339,Board registry for dau: platform options for FPGA cards
+2026-12-27T23:25:28Z,safetodelete,0.1.0a1,,"MIT License Copyright (c) 2026 safetodelete contributors Permission is hereby granted, free of char…",21114,"Read-only, fail-closed 3-valued Git pre-deletion safety check (CLI: std / safetodelete)"
+2026-12-27T23:26:01Z,dau-hardware,0.0.0,Tim Paine <t.paine154@gmail.com>,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",6471,dau-hardware
+2026-12-27T23:26:41Z,paritygate,0.1.0,Akshit Joshi <akshitcasual1@gmail.com>,Apache-2.0,93252,Behavioral-equivalence conformance gate for ANN-to-neuromorphic conversion
+2026-12-27T23:28:50Z,apx-gcp,0.2.0,Action Platform <cloud@actionplatform.io>,Apache-2.0,107613,"Google Cloud for Action Platform, keyless: the gcp/cloud-run deploy target, the gcp-cloud-sql database provider, the gcp-dns domain provider and the gcp-secret-manager secrets backend."
+2026-12-27T23:28:52Z,audiolabtools-livekit,0.1.0,,MIT,14817,"Watch the caller and the agent in a LiveKit Agents session (Python) with the AudioLab live monitor: gaps, clipping, level drops, dead air, hum. The audio stays on your machine."
+2026-12-27T23:29:37Z,vohic-sdk,0.1.0,,LicenseRef-Proprietary,55508,"Check what an AI agent is about to do, before it does it."
+2026-12-27T23:34:32Z,automod-api,0.8.0,,MIT,42638,Python client for the AutoMod API
+2026-12-27T23:35:42Z,psychopy-bitsi,0.3.0,Bob Rosbag,GPL-3.0-or-later,196555,"PsychoPy plugin for the BITSI buttonbox of the Radboud University: button responses, sound and voice key, and triggers"
+2026-12-27T23:41:04Z,fieldfare-engine-x24329274,0.1.0,,,10241,Whole-case stock replenishment and wholesale order pricing
+2026-12-27T23:42:18Z,opex-cli,0.1.0,,Apache-2.0,46763223,Unified Opex Protocol client CLI (ops) with compiled-in opex-alpha-1 trusted validators
+2026-12-27T23:43:00Z,ptysim,0.1.2,Chia-Hao Lee <cl2696@cornell.edu>,GPL-3.0-or-later,148700,"4D-STEM and PACBED simulation built on abTEM, with a faster Dask-free GPU forward pass"
+2026-12-27T23:43:15Z,hermine,0.1.0,Gwenolé Quellec,BSD-3-Clause,226604,Remote orchestration of reproducible scientific and data-processing experiments
+2026-12-27T23:45:09Z,kelick,1.0.0,Obi Emeka <01kelick@gmail.com>,MIT,6532,"Obi Emeka (Kelick) — bio, works, links and KELICK services, from your terminal"
+2026-12-27T23:50:22Z,rbx-asset-lint,0.1.0,,MIT,45688,"Check FBX, GLB and texture files against Roblox's documented limits, before you import them."
+2026-12-27T23:51:58Z,evidica,1.2.6,Jeong-Pyo Han,MIT AND OFL-1.1,12224002,"Local literature-review workspace: search, screening, citations, and claim-level evidence records."
+2026-12-27T23:52:27Z,systemd-cgroup-memory-cap-cli,1.0.0,,,3327,Systemd_Cgroup_Memory_Cap_CLI
+2026-12-27T23:52:30Z,wayland-kwin-window-audit-cli,1.0.0,,,3330,Wayland_KWin_Window_Audit_CLI
+2026-12-27T23:52:32Z,fedora-atomic-ostree-diff-cli,1.0.0,,,3321,Fedora_Atomic_Ostree_Diff_CLI
+2026-12-27T23:53:42Z,reviewcensus,1.0.0,ReviewCensus <hello@reviewcensus.com>,MIT,34025,"Trustpilot scores, reviews, score history and company lists: a client and a local MCP server for Claude, Cursor and other AI apps, with no dependencies."
+2026-12-27T23:53:44Z,preciocenso,1.0.1,PrecioCenso <admin@checkleaked.cc>,MIT,31297,"Mercado Libre products, prices and price history in 18 countries: a client and a local MCP server for Claude, Cursor and other AI apps, with no dependencies."
+2026-12-27T23:54:09Z,api-telethon,3.0.1,ibryaev,GPL-3.0-or-later,13297419,Asynchronous client library for https://github.com/ibryaev/api_telethon
+2026-12-27T23:55:26Z,tiny9,1.0,,MIT,6643166,"Run, check and pack games for Tiny9, a 1-bit game engine for ESP32 boards and the browser"
+2026-12-27T23:57:31Z,ragbricks,0.1.0,w0odst0ck <3092683927@qq.com>,MIT,69454,"Reusable RAG building blocks: Milvus storage, reranking, query expansion, context compression"
+2026-12-27T23:58:00Z,RiccyLogs,0.0.2,riccy10210,MIT,8905,A small & simple logging utility
+2026-12-28T00:00:27Z,pipewire-quantum-xrun-guard-cli,1.0.0,,,3387,PipeWire_Quantum_XRUN_Guard_CLI
+2026-12-28T00:00:43Z,sqlite-fts5-knowledge-index-cli,1.0.0,,,3672,SQLite_FTS5_Knowledge_Index_CLI
+2026-12-28T00:02:03Z,napari-cripser,0.1.0,Shizuo Kaji,MIT,1003238,"Inspect persistent homology, representative cycles and zigzag barcodes in napari."
+2026-12-28T00:02:18Z,swarmauri_signing_openbao,0.1.0,Jacob Stewart,Apache-2.0,23692,Sign and verify ES256 payloads using version-pinned OpenBao Transit keys and an injected Swarmauri HTTP transport.
+2026-12-28T00:03:44Z,wayback2wacz,0.1.1,xmlans,GPL-2.0-or-later,62090,Save Wayback Machine captures as a WACZ file
+2026-12-28T00:04:34Z,novel-name,0.3.0,,MIT,1979656,"Programmatic and agentic naming engine: zero-token bulk generation, async registry collision verification, and persistent taste memory."
+2026-12-28T00:07:21Z,mcpcraft-kit,0.1.0,w0odst0ck <3092683927@qq.com>,MIT,27848,Reusable FastAPI + FastMCP integration layer: build MCP servers from pluggable modules
+2026-12-28T00:10:21Z,bazzite-wayland-kwin-profiler,1.0.0,,,3598,Bazzite_Wayland_KWin_Profiler
+2026-12-28T00:10:40Z,multios-boot-latency-profiler,1.0.0,,,3338,MultiOS_Boot_Latency_Profiler
+2026-12-28T00:10:46Z,firewalld-rich-rule-auditor,1.0.0,,,3392,Firewalld_Rich_Rule_Auditor
+2026-12-28T00:11:36Z,qodalis-cli-server-plugin-flows,1.0.0b59,Nicolae Lupei <nicolae.lupei@qodalis.com>,MIT,1574378,"Flows for Qodalis CLI servers: automations of triggers, conditions and actions drawn as a graph, run by the server"
+2026-12-28T00:11:42Z,qodalis-cli-server-plugin-tasks,1.0.0b59,Nicolae Lupei <nicolae.lupei@qodalis.com>,MIT,749120,"Tasks for Qodalis CLI servers: projects with a board and a list, tasks with people, comments and a history, and My work, one inbox per person"
+2026-12-28T00:12:17Z,qodalis-cli-server-plugin-cache-redis,1.0.0b59,Nicolae Lupei <nicolae.lupei@qodalis.com>,MIT,19019,"Redis as the cache of Qodalis CLI servers: every copy sees the same entries, with a two-level mode (memory in front, Redis behind)"
+2026-12-28T00:12:27Z,qodalis-cli-server-plugin-events-database,1.0.0b59,Nicolae Lupei <nicolae.lupei@qodalis.com>,MIT,22836,"Events over a database for Qodalis CLI servers: broadcast between copies and delivery groups with retries and dead letters, on the databases plugin's SQLite, PostgreSQL, MySQL or SQL Server database"

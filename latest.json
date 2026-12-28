@@ -1,20 +1,27 @@
 {
   "list": {
-    "count": 33,
-    "from": "2026-12-27T22:19:58.030757Z",
-    "path": "data/new-packages-2026-12-27T23-18-35-613642Z.csv",
-    "to": "2026-12-27T23:18:35.613642Z"
+    "count": 43,
+    "from": "2026-12-27T23:18:35.613642Z",
+    "path": "data/new-packages-2026-12-28T00-19-10-26123Z.csv",
+    "to": "2026-12-28T00:19:10.26123Z"
   },
   "pending": [
     {
-      "attempts": 3,
+      "attempts": 1,
+      "created_at": "2026-12-27T23:56:47Z",
+      "package": "RiccyLogs-riccy10210",
+      "since": "2026-12-27T23:18:35.613642Z",
+      "version": "0.0.8.5"
+    },
+    {
+      "attempts": 4,
       "created_at": "2026-12-27T21:12:16Z",
       "package": "logira-sdk",
       "since": "2026-12-27T20:18:40.468193Z",
       "version": "0.1.0"
     }
   ],
-  "serial": 45829865,
+  "serial": 45831762,
   "source_truncated": false,
-  "window": "2026-12-27T23:18:35.613642Z"
+  "window": "2026-12-28T00:19:10.26123Z"
 }
