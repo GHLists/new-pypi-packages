@@ -1,20 +1,27 @@
 {
   "list": {
-    "count": 48,
-    "from": "2026-12-28T00:19:10.26123Z",
-    "path": "data/new-packages-2026-12-28T01-19-47-665844Z.csv",
-    "to": "2026-12-28T01:19:47.665844Z"
+    "count": 42,
+    "from": "2026-12-28T01:19:47.665844Z",
+    "path": "data/new-packages-2026-12-28T02-18-40-626695Z.csv",
+    "to": "2026-12-28T02:18:40.626695Z"
   },
   "pending": [
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-27T23:56:47Z",
       "package": "RiccyLogs-riccy10210",
       "since": "2026-12-27T23:18:35.613642Z",
       "version": "0.0.8.5"
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-28T01:34:46Z",
+      "package": "mkdocs-fullbleed",
+      "since": "2026-12-28T01:19:47.665844Z",
+      "version": null
     }
   ],
-  "serial": 45833768,
+  "serial": 45835873,
   "source_truncated": false,
-  "window": "2026-12-28T01:19:47.665844Z"
+  "window": "2026-12-28T02:18:40.626695Z"
 }

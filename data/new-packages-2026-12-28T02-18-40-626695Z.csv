@@ -1,0 +1,43 @@
+created_at,package,version,author,license,size,summary
+2026-12-28T01:21:46Z,runtoon,0.1.0,Tokenless,MIT,175710,"Turns your AI agent's run into a short cartoon that plays by itself, in one picture file. None of your prompts or data are in it, so it's safe to share."
+2026-12-28T01:22:28Z,django-fullbleed,0.1.0,Fullbleed contributors,MIT,15235,Render Django templates as PDF responses and email attachments with Fullbleed.
+2026-12-28T01:25:50Z,deerflow-extension-vicevox,0.1.0,,MIT,56460,Post the images and PDFs a DeerFlow run makes to your own social accounts through ViceVox
+2026-12-28T01:27:21Z,shinku-sim,0.1.1,Takuya Ishibashi,BSD-3-Clause,14163117,"Vacuum-system simulation for accelerators, driven by SAD lattices"
+2026-12-28T01:29:02Z,cache-stampede-lab,0.1.0,Manas Jena,MIT,19366,"Will one hot key expiring take your origin down? Offline simulation of cache stampedes, request coalescing, stale-while-revalidate and TTL jitter. Deterministic, zero dependencies."
+2026-12-28T01:30:05Z,oollim,0.6.0,Richard Rose,LicenseRef-Oollim-NonProduction,10313112,"Local English pronunciation, fluency and prosody scoring with optional OpenPronounce ensembles"
+2026-12-28T01:33:44Z,cpf-cnpj-br,1.0.0,Adriano Margarin <adriano.margarin@gmail.com>,MIT,32384,"Validate, clean, format and generate Brazilian CPF and CNPJ numbers, including the new alphanumeric CNPJ."
+2026-12-28T01:34:04Z,tree-sitter-blood,0.1.1,"Graphify Labs, Anomaly (original grammar)",MIT,2334010,Blood grammar for tree-sitter (Graphify Labs fork of anomalyco/blood)
+2026-12-28T01:34:12Z,trywhodis,0.3.1,,MIT,15856,Tells you which requests to your server come from people and which from AI agents
+2026-12-28T01:38:18Z,splunk-mcp,0.1.0,Yashkumar Navadiya,MIT,12050,"Token-efficient, zero-dependency Model Context Protocol (MCP) server for Splunk Enterprise & Splunk Cloud REST API"
+2026-12-28T01:38:21Z,artifactory-mcp,0.1.0,Yashkumar Navadiya,MIT,11473,"Token-efficient, zero-dependency Model Context Protocol (MCP) server for JFrog Artifactory REST API & AQL search"
+2026-12-28T01:38:29Z,burpsuite-mcp,0.1.0,Yashkumar Navadiya,MIT,11692,"Token-efficient, zero-dependency Model Context Protocol (MCP) server for Burp Suite Professional & Enterprise REST API"
+2026-12-28T01:38:41Z,jma-gpv,0.1.1,TOMI Yoichi <tomiyoichi@gmail.com>,"MIT License Copyright (c) 2026 <TOMI Yoichi> Permission is hereby granted, free of charge, to any p…",100702,気象庁 GPV（GRIB2標準・RLE・BUFR4・Shapefile）汎用判読・解析・可視化ライブラリ
+2026-12-28T01:39:00Z,pydantic-ai-tribunl,0.1.0,Tribunl <thecapitalmatrixsystems@gmail.com>,MIT,38791,"PydanticAI adapter for Tribunl: typed tools, Precedent check before submit, independent TEE complete/reject verdict in the output validation loop before pay or release, Runtime Guard, reputation and…"
+2026-12-28T01:41:15Z,git-inbox,0.2.0,,Apache-2.0,244698,"Messages between AI coding sessions on different machines, carried by git refs"
+2026-12-28T01:44:42Z,doc97,0.1.1,liubing-w5098c <ismasher@gmail.com>,Apache-2.0,62231,"Pure-Python, zero-dependency Word 97-2003 (.doc) text and structure extractor that works on any OS without Word, LibreOffice or antiword."
+2026-12-28T01:47:25Z,quaill-records,0.0.4,Quaill LLC,Apache-2.0,333683,"Open checker for robot logs: who was in control, was it edited, what's missing."
+2026-12-28T01:49:29Z,astor-memory,1.17.128,Astor-Memory Maintainers <astor-memory@users.noreply.github.com>,MIT,4270809,"Self-owned memory system for AI agents: 3-tier × 3-store × 3-scope = 9+ SQLite layout, multi-user ACL, WeChat/Telegram/Discord token manager, MCP server"
+2026-12-28T01:50:10Z,bloodpdf,1.0.0,İlyas Akın <ashnwor@gmail.com>,MIT,394935,"Pure-Blood, zero-import WebAssembly HTML5/CSS3 Paged Media to PDF 1.7 engine for Python (0.9989 SSIM Chrome 159 parity, SSRF-impossible)."
+2026-12-28T01:50:13Z,bloodkit-bash,1.2.0,İlyas Akın <ashnwor@gmail.com>,MIT,697336,"Sandboxed virtual Bash interpreter and in-memory VFS written in pure Blood, running over zero-import WebAssembly via Wasmtime."
+2026-12-28T01:50:13Z,bloodywasm,1.0.0,İlyas Akın <ashnwor@gmail.com>,MIT,161452,"Pure-Blood WebAssembly 1.0 + WASI Preview 1 interpreter with deterministic instruction fuel metering, bundled as a zero-import Wasm-in-Wasm module via Wasmtime."
+2026-12-28T01:51:26Z,bloodywasm-optimizer,1.0.0,İlyas Akın <ashnwor@gmail.com>,MIT,140351,"Pure-Blood, zero-import WebAssembly binary optimizer for Python (30.8x faster than Binaryen wasm-opt 134, smaller raw & Brotli-11 output, 100% SHA-256 deterministic)."
+2026-12-28T01:52:34Z,sodeyomi,0.4.2,,MIT,101797,Offline action selection for Japanese-speaking AI VTubers
+2026-12-28T01:53:54Z,paloalto-mcp,0.1.0,Yashkumar Navadiya,MIT,10556,"Token-efficient, zero-dependency Model Context Protocol (MCP) server for Palo Alto Networks PAN-OS firewall API"
+2026-12-28T01:54:11Z,rapid7-mcp,0.1.0,Yashkumar Navadiya,MIT,10342,"Token-efficient, zero-dependency Model Context Protocol (MCP) server for Rapid7 InsightVM / InsightIDR REST API"
+2026-12-28T01:54:33Z,sumologic-studio-mcp,0.1.0,Yashkumar Navadiya,MIT,10678,"Token-efficient, zero-dependency Model Context Protocol (MCP) server for Sumo Logic REST API (log search jobs, collectors, sources, monitors)"
+2026-12-28T01:56:28Z,lora-check,0.1.0,The lora-check Authors,Apache-2.0,200845,"Verify that an inference server is really applying the LoRA adapter you asked for: black-box endpoint probing, reference fingerprints and adapter linting."
+2026-12-28T01:56:52Z,firewalld-mcp,0.1.0,Yashkumar Navadiya,MIT,9589,"Token-efficient, zero-dependency Model Context Protocol (MCP) server for firewalld (zones, ports, services, rich rules)"
+2026-12-28T01:56:55Z,smartctl-mcp,0.1.0,Yashkumar Navadiya,MIT,9197,"Token-efficient, zero-dependency Model Context Protocol (MCP) server for smartctl (NVMe/SSD/HDD SMART health, temperature, wear level)"
+2026-12-28T01:56:57Z,journalctl-mcp,0.1.0,Yashkumar Navadiya,MIT,9252,"Token-efficient, zero-dependency Model Context Protocol (MCP) server for systemd journalctl logs"
+2026-12-28T01:58:08Z,pdf-studio-mcp,0.1.0,Yashkumar Navadiya,MIT,19696,"Local, zero-dependency Model Context Protocol (MCP) server for all-in-one PDF editing (merge, split, compress, rotate, protect, unlock, OCR/text, convert) — private offline alternative to cloud PDF t…"
+2026-12-28T02:02:41Z,paysig-cli,0.1.0b1,PaySig Technologies Ltd <support@paysig.io>,MIT,9483,PaySig Technologies Ltd signed backend merchant API CLI
+2026-12-28T02:02:59Z,skydesk,5.0.0,Antonii Sarychev,MIT,365825,"SkyDesk (formerly win-ssh-gui): Open-source 112.5 KB C# Windows 10/11 GUI bridge (local + SSH fleet, 0 pip deps, 23.7 MB idle / 87.2 MB peak WS), native CUIAutomation8 patterns + 32bpp DIB/PrintWindo…"
+2026-12-28T02:05:07Z,ichvol,0.1.0,"John O.R. Aoga, P.N. Hounkponou",MIT,43764,3D reconstruction and volume estimation of intracranial hematomas from three 2D brain-scan views
+2026-12-28T02:05:21Z,ovos-people-plugin,0.1.0a1,emkay-voice,Apache-2.0,57528,"Knows who is talking to OpenVoiceOS and how sure it is, for a device everybody shares. Made for Emkay, works on any OpenVoiceOS"
+2026-12-28T02:09:25Z,chartsonar-mcp,0.2.1,,MIT,25416,Read-only stdio MCP proxy for five ChartSonar market and risk checks
+2026-12-28T02:14:28Z,servercost-tco,0.1.0,ServerCostIndex <corrections@servercostindex.online>,MIT,6413,"24-month VPS/Cloud TCO, renewal jump, and 730-hour GPU pricing calculator from ServerCostIndex.online"
+2026-12-28T02:15:16Z,swarmauri_certservice_est,0.1.0,Jacob Stewart,Apache-2.0,25991,Enroll externally signed certificate requests over HTTPS with EST and inspect pending or issued orders.
+2026-12-28T02:15:16Z,swarmauri_certservice_openbao,0.1.0,Jacob Stewart,Apache-2.0,24093,Generate and verify P-256 CSRs using version-pinned OpenBao Transit keys without exporting private material.
+2026-12-28T02:15:58Z,ubestarfm,3.0.0,Yi Yu <yi.yu.phd@gmail.com>,MIT,45004937,"Unbiased spatiotemporal fusion of coarse and fine satellite images, with STARFM and ESTARFM"
+2026-12-28T02:16:26Z,swarmauri_certs_c2pa,0.1.0,Jacob Stewart,Apache-2.0,25340,"Validate C2PA Level 1 ES256 claim certificates against pinned product identities, trust anchors and OCSP evidence."
+2026-12-28T02:17:03Z,langgraph-agent-common,1.0.0,Aegon <1006785434@qq.com>,Apache-2.0,144895,"Serve any LangGraph graph as an A2A agent or an OpenAI-compatible Chat Completions API, with Postgres persistence, HITL and trace callbacks."
