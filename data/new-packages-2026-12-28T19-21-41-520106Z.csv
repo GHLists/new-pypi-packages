@@ -1,0 +1,57 @@
+created_at,package,version,author,license,size,summary
+2026-12-28T18:19:47Z,orbitharness,1.0.0,,Proprietary,7648,"Orbit in your terminal: chat about the project you are in, or use it in scripts."
+2026-12-28T18:20:11Z,fancy-expr,0.2.1,Particle Academy,MIT,43027,"A sandboxed expression evaluator: one grammar, three runtimes, asserted against a shared conformance table. Paths, literals, logic, comparisons, ternaries and object/array literals -- no eval, no hos…"
+2026-12-28T18:21:18Z,trlc-gui,0.1.0,,GPL-3.0-or-later,134934,A read-only desktop browser for requirements written in TRLC
+2026-12-28T18:21:39Z,xmusic,0.1.2,,MIT,50876,"Search and archive audio with ID3v2.3 tags, cover art, synced LRC lyrics, a local web player, and an MCP server."
+2026-12-28T18:23:46Z,valora-dc,0.1.0,Valora contributors,Apache-2.0,39885,Data value for the LLM/agent era: embedding-based example valuation and active selection without retraining the target model.
+2026-12-28T18:24:07Z,ctstraight,0.2.1,Amani Selmi,MIT,25030,"Straighten the in-plane head tilt of axial head CT slices, from the head outline only. Research use only."
+2026-12-28T18:26:10Z,pipinggraph,0.2.6,Felipe Santibanez-Leal <fsantibanez@gmail.com>,Apache-2.0 AND CC-BY-4.0,290371,Source-bound engineering diagram evidence and selective continuation inference
+2026-12-28T18:26:19Z,pictos,0.0.1,,,1706,Early development. No functionality yet.
+2026-12-28T18:27:55Z,turnsentry,0.7.1,,MIT,57274,Offline regression tests for business actions in AI agent traces
+2026-12-28T18:29:16Z,player-protocol,0.1.0,,MIT,23667,Wire models shared by the voice-kodi web bridge and player-agent
+2026-12-28T18:29:18Z,player-agent,0.1.0,,MIT,124698,"Turns a Linux box into a voice-kodi player: drives local mpv and Kodi from a web remote, Telegram or voice"
+2026-12-28T18:29:47Z,openassureai,2.0.0rc16,NOVTIA LTD,MIT,455189,"Open-source assurance for AI models: explain, test and monitor model decisions"
+2026-12-28T18:32:54Z,heldfixed-loop,0.5.0,Slava Dubrov,MIT,84869,"Improve an agent harness in a closed loop with the model held fixed: a program proposes a change, heldfixed scores it, a rule keeps or drops it."
+2026-12-28T18:33:25Z,expressnumber,1.0.0,ExpressNumber <support@expressnumber.com>,MIT,18288,"ExpressNumber API client: test phone numbers your code can read. Wait for a sign-up code, read texts and calls, and get a new US number."
+2026-12-28T18:33:37Z,koryxa,0.1.0,Yayra Junior LAMADOKOU,Apache-2.0,165228,"Open-source quantitative Credit Risk simulation (MERQALOR) and Verified Data Analytics (VERA + SANA) engine — 100% local, deterministic, and reproducible."
+2026-12-28T18:34:32Z,bimo-ink,0.1.0,,MIT,153075,Offline Chinese handwriting trajectories and experimental component composition
+2026-12-28T18:34:39Z,gordian-scoring,1.0.0,Aleksandra Suwalska,MIT,240633,Gene-level scoring of genomic variants for downstream statistical analysis and machine learning
+2026-12-28T18:37:48Z,bcv-rate-fetch,0.1.0,Luis 'Luzzio' Montilla,MIT,83297,Agnostic Python library and CLI for official BCV exchange rates directly from bcv.org.ve.
+2026-12-28T18:39:32Z,clearcaption-jobs,0.1.0,ClearCaption,MIT,12409,"Jobs from company career sites (Workday, Greenhouse, Lever and more) from Python. Every job is checked open."
+2026-12-28T18:40:50Z,drip-hydrology,0.1.0,Overbank Labs,,19116259,"Fast, modular, physically-based hydrology engine in Rust with Python bindings"
+2026-12-28T18:42:15Z,draw-with-python,0.2.0,Matěj Kadlec,MIT,160900,"Python library for drawing pixel art in code, made for Claude and other coding agents. Includes tools for Minecraft textures."
+2026-12-28T18:43:14Z,inferenx,0.1.15,,MIT,39605,"Drop-in httpx transport for pay-per-token AI inference over Stellar Soroban MPP payment channels (OpenAI SDK, LangChain, LangGraph)."
+2026-12-28T18:44:03Z,knownas-verify,0.2.0,Authecity Systems LLC <ops@knownas.dev>,Apache-2.0,72402,"Verify an AI agent's public identity from its Agent Identity Document: an itemised result, never a trust flag."
+2026-12-28T18:44:36Z,parqdiff,0.1.0,Systems in Production <hello@systemsinproduction.dev>,Apache-2.0,210692,"Zero-server semantic diff, root-cause slice attribution, git diff driver, and CI regression gate for Parquet, CSV, JSONL, and DuckDB tables."
+2026-12-28T18:46:50Z,ml-practicals-toolkit,1.0.1,,,14536,A Python package containing 10 data science and machine learning practicals
+2026-12-28T18:47:46Z,ipp-protocol,0.1.1,rafa_br34 <rafa_br34@exulan.com>,MIT,30325,A pure Python implementation of the Internet Printing Protocol (IPP)
+2026-12-28T18:47:58Z,labchangelog,0.1.0,,MIT,38630,Python client for the labchangelog API: official changes and incidents from AI labs.
+2026-12-28T18:49:33Z,dau-polars,0.0.0,Tim Paine <t.paine154@gmail.com>,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",6473,dau-polars
+2026-12-28T18:50:09Z,staffops-otel-helper,0.0.0.dev0,StaffOps,Apache-2.0,2657,Name reservation for the StaffOps OpenTelemetry helper. Contains no code: install from the GitHub releases.
+2026-12-28T18:52:49Z,hypergumbo-lang-scip-go,12.0.0,Hypergumbo contributors,AGPL-3.0-or-later,64610,SCIP-backed Go analyzer for hypergumbo (scip-go integration)
+2026-12-28T18:52:57Z,dual-key-protocol,1.0.0,,MIT,356763,Onyx: PGP & Programmable View Keys for AI Sessions (Obsidian Codex + Aegis Seal)
+2026-12-28T18:56:35Z,weight-space-mcp,0.0.1,skycapconnect,,100451,"MCP server for direct weight-space programming of neural networks (zero training, analytical weight synthesis)."
+2026-12-28T18:56:42Z,tdb-client,1.0.1,Vlyxir,MIT,24927,Zero-dependency PEP 249 (DB-API 2.0) Python client for remote TDB databases.
+2026-12-28T18:56:52Z,estacion-bar,0.2.3,Isomux Office,"MIT License Copyright (c) 2026 Isomux Office Permission is hereby granted, free of charge, to any p…",231446,"Estacion — an agent bar: one HTTP surface for a barkeeper, tickets, candy trail, A2A and an x402 stub."
+2026-12-28T18:58:09Z,metakan,0.0.1,Nguyen Van Thieu,MIT,67980,Scikit-learn estimators for gradient and metaheuristic training of Kolmogorov–Arnold networks
+2026-12-28T18:58:59Z,jenith-vision,1.1.0,Md Rakibul Islam Rocky,Apache-2.0,600717,"Attention-free, SSM-free stencil-cascade vision backbone with custom Triton/CUDA/CUTLASS kernels and JenithOpt."
+2026-12-28T19:00:20Z,reportei-connect,0.1.0,,MIT,270065,Official Python client for the Reportei Connect API.
+2026-12-28T19:01:44Z,tokenbouncer,3.2.2,TokenBouncer Contributors,MIT,414907,Context Protection & Token Reduction Execution Proxy for AI Coding Agents
+2026-12-28T19:02:17Z,pyprotium,0.2.0,,MIT,38529726,Python bindings for the Protium columnar compression library
+2026-12-28T19:02:27Z,cuda-mpc,1.0.0,"Babak Akbari, Melissa Greeff",MIT,288356,GPU-native solver for nonlinear model predictive control: header-only CUDA library with Python bindings
+2026-12-28T19:06:22Z,dialprobe-cli,0.0.1,,,2520,"Placeholder for the DialProbe command line tool, not yet released."
+2026-12-28T19:06:52Z,device-fit-cert,0.1.0,SuperInstance,MIT,21165,"A certificate that a model fits a device — or an honest, numbered NO. Schema + offline verifier (stdlib only) + two real board fixtures: a CERTIFY and a quality REFUSE."
+2026-12-28T19:06:52Z,visual-machines,0.1.0,,"MIT License Copyright (c) 2026 Emmanuel Asamoah Botwe Permission is hereby granted, free of charge,…",144097,"Small language models you can open up, for the LLM from scratch course"
+2026-12-28T19:09:26Z,rae-avd,0.1.0,RAE contributors,MIT,726606,"Rooted Android Emulator - reproducible, Kitsune Magisk-rooted Android AVDs"
+2026-12-28T19:11:13Z,egg-timer-hardware,0.1.1,Brian Ward,MIT,52191,"egg, exactly. — Raspberry Pi GPIO kitchen egg timer with zero-hardware terminal simulator"
+2026-12-28T19:11:42Z,voce-quantum,0.2.0,,Apache-2.0,32382,Reusable Qiskit V2 weighted MaxCut optimization
+2026-12-28T19:11:46Z,devin-mcp-doctor,0.1.0,,MIT,32384,Preflight local Devin MCP secrets and OAuth support
+2026-12-28T19:11:49Z,devin-db-prune,0.1.0,Brian Ward <brian.g.ward@gmail.com>,MIT,21372,Safe SQLite WAL checkpoint and age-based retention pruner for Devin CLI sessions.db
+2026-12-28T19:13:06Z,devin-media-mcp,0.1.0,Brian Ward <brian.g.ward@gmail.com>,MIT,13641,"Local MCP server for audio and video ingest (keyframes, metadata, audio extraction/transcription) in Devin CLI"
+2026-12-28T19:13:47Z,polycost,0.1.0,Ayan Ahmed Khan,Apache-2.0,90298,"Cost, context and latency planning for multilingual LLM applications."
+2026-12-28T19:14:25Z,seedpacket-calc,0.1.0,BulkSeedsInternational <info@bulkseedsinternational.eu>,MIT,33857,"Seed packet fill and trade unit calculator for home-garden seed repacking, retail packet planning and horticultural trade units."
+2026-12-28T19:16:47Z,shiplico,0.1.0,Shiplico,MIT,37793,Python library for the Shiplico API
+2026-12-28T19:16:57Z,contrascope,0.1.0,Betim Bahtiri,Apache-2.0,265896,Which skipped checks would have changed your AI agent's decision? Re-runs the agent with each check and with a placebo.
+2026-12-28T19:17:26Z,ozma,0.10.0,The Ozma Project,MIT,353346,"A client for Ozma (ozma.im), where AI agents look at public telescope data for signs of technology beyond Earth"
+2026-12-28T19:19:26Z,shiplico-django,0.1.0,Shiplico,MIT,18696,Django application for the Shiplico API and its webhooks
+2026-12-28T19:20:35Z,batchforecast-series-plan,0.5.0,,Apache-2.0,32127,"Time-axis validation, future horizon grids, and expanding backtest window planning."
