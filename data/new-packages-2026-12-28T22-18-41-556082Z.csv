@@ -1,0 +1,43 @@
+created_at,package,version,author,license,size,summary
+2026-12-28T21:20:34Z,astro-render,0.4.1,Brian Jordan,MIT,2309505,"Grade, check and join astronomical images, write HDR stills and films, and publish them with their sources"
+2026-12-28T21:21:05Z,simpleneuron,0.1.0,Dillan Notice <noticedillan2@gmail.com>,MIT,39071,A small and simple machine learning library. Very different from everything else
+2026-12-28T21:21:46Z,guardrails-core,1.1.0,"""Framers Lab, Inc."" <team@manic.agency>",Apache-2.0,46023,"Zero-dependency Python standard-library CLI, policy parser, pre-commit scanner, and streaming secret/PII redactor for GUARDS.md 1.0."
+2026-12-28T21:21:47Z,guardrails-md,1.1.0,"""Framers Lab, Inc."" <team@manic.agency>",Apache-2.0,45988,"Zero-dependency Python standard-library CLI, policy parser, pre-commit scanner, and streaming secret/PII redactor for GUARDS.md 1.0."
+2026-12-28T21:21:48Z,guards-cli,1.1.0,"""Framers Lab, Inc."" <team@manic.agency>",Apache-2.0,45974,"Zero-dependency Python standard-library CLI, policy parser, pre-commit scanner, and streaming secret/PII redactor for GUARDS.md 1.0."
+2026-12-28T21:21:49Z,guards-core,1.1.0,"""Framers Lab, Inc."" <team@manic.agency>",Apache-2.0,45982,"Zero-dependency Python standard-library CLI, policy parser, pre-commit scanner, and streaming secret/PII redactor for GUARDS.md 1.0."
+2026-12-28T21:27:42Z,jawshift,0.1.0,Tedd Schreiner,MIT,86360,"Predict how the face changes when jaw bones are moved, in Python and Blender"
+2026-12-28T21:28:10Z,sworkflow-hpc,0.1.0,Pavan Siligam,MIT,51843,workflow for job dependency with slurm
+2026-12-28T21:28:15Z,otzarsave,2.0.0,,AGPL-3.0-only,17246340,Save OTZAR source books as PDF files on Windows
+2026-12-28T21:29:17Z,lifemem,0.1.1,Kerecsen Szabó,Apache-2.0,189991,"Your life, remembered by any AI. An open-source MCP server for persistent, evidence-cited personal memory."
+2026-12-28T21:35:45Z,pyhapax,0.1.0,Philip Klop,MIT,449596,Python library and JSON converter for Squarp Instruments Hapax projects
+2026-12-28T21:37:00Z,repodoctor-local,0.2.0,,MIT,1416024,Diagnose local development environments for Python and Node.js projects
+2026-12-28T21:41:22Z,xlwings-chess,1.0.0,Zoomer Analytics GmbH,GPL-3.0-or-later,532559,Play chess against the computer in the Excel grid: a plugin for xlwings Studio
+2026-12-28T21:43:26Z,cysqlite-sqlcipher,0.5.0,Charles Leifer <coleifer@gmail.com>,,323258130,sqlite3 binding
+2026-12-28T21:43:43Z,odeem,0.1.0a2,Uriel Curiel,Apache-2.0,90763,The metadata-first MongoDB ODM for modern Python
+2026-12-28T21:44:08Z,nuga,0.15.0,Ahmad Hosny Eid <ga.computing.eg@gmail.com>,"MIT License Copyright (c) 2026 Ahmad Hosny Eid Permission is hereby granted, free of charge, to any…",12883636,Numerical geometric algebra over real quadratic spaces (Python port of NuGA.NET)
+2026-12-28T21:44:14Z,kalamdb,0.9.2,,Apache-2.0,9849464,Python SDK for KalamDB — SQL-first realtime database
+2026-12-28T21:44:37Z,cysqlite-sqlite3mc,0.5.0,Charles Leifer <coleifer@gmail.com>,,266832149,sqlite3 binding
+2026-12-28T21:46:15Z,lastgood,0.1.0,Fahad Iqbal,MIT,186896,"Paste a Python import error, get the release that broke it and the version to install"
+2026-12-28T21:47:14Z,ovos-radio-provider-abc,0.1.0a1,emkay-voice,Apache-2.0,73726,"Australia's public radio, ABC, for Emkay and OpenVoiceOS: Radio National, triple j, Classic, NewsRadio and the local stations with their programmes, and recordings. Off until you have read ABC's term…"
+2026-12-28T21:50:21Z,lakepreflight,0.1.0,The LakePreflight Authors,Apache-2.0,133200,"Test Databricks notebooks offline with pytest. No cluster, no token."
+2026-12-28T21:51:40Z,ecobr-core,0.1.0,Tiago,MIT,83195,"Shared deterministic Python runtime primitives for Ecossistema Aberto BR (Decimal money, Zero-PII policies, citations, versioned TOML normativa, stdlib snapshot security, RFC 5545 ICS, and optional M…"
+2026-12-28T21:53:35Z,forklite,0.2.0,,MIT OR Apache-2.0,7581897,Forkable in-memory SQLite databases with copy-on-write snapshots
+2026-12-28T21:53:44Z,terbo,0.1.1,Kian Khooban,Apache-2.0,2185727,TER and chrF of sacreBLEU in Rust
+2026-12-28T21:54:37Z,mcp-replay-proxy,0.1.0,Abderrahim Boussyf,MIT,760672,"Protocol-level deterministic CI record-replay, seeded chaos & prompt-injection evaluation, live policy firewall, and static forensic diff inspector for MCP agents."
+2026-12-28T21:55:51Z,regauge,0.1.0,Sofia Lazar,MIT,623874,Complete the flow record of a river gauge with the help of its neighbours
+2026-12-28T21:57:42Z,zyntra-api,1.0.0,,MIT,8772,"SDK oficial em Python para a Zyntra API (741 endpoints de IA, Mídia, Canvas, Consultas, Buscas, Games e Ferramentas)."
+2026-12-28T21:58:36Z,naskit-torch,0.1.0,Mohamed Shahawy,MIT,237252,A modular research toolkit for Neural Architecture Search
+2026-12-28T21:58:48Z,worthapr,0.1.0,Mohammed Almutairi,MIT,31831,Check if a GitHub issue is worth your time before you write any code.
+2026-12-28T21:59:22Z,prolifot,0.1.0,Jimena Segura,MIT,114110,"Forecasting proliferating cell populations with optimal transport: Wasserstein-Fisher-Rao geometry, Schrodinger bridges and the ProlifOT prediction engine."
+2026-12-28T22:01:07Z,pyfidelity,4.0.0,Jonathan Carter,MIT,353168,"Async Python library that drives Fidelity's website in a Camoufox browser: login with 2FA, accounts, positions, balances and orders."
+2026-12-28T22:03:48Z,postquantumindex-data,1.0.0,,CC-BY-4.0,39312,Compact Post-Quantum Index verdict data (schema postquantumindex.verdicts v1)
+2026-12-28T22:04:17Z,interop-cm-lib-transforms,1.0.0,David Raker,Apache-2.0,88561,"Transform expressions for interoperability: a function library, a pattern grammar and compiled pipelines."
+2026-12-28T22:04:59Z,siftleaf,1.0.1,,MIT,1224322,Local HTML to Markdown and compact HTML for web scraping and LLM extraction
+2026-12-28T22:06:41Z,holdsup,0.1.0,,Apache-2.0,88563570,"Contracts for Python functions, proven for every input by holdsup"
+2026-12-28T22:07:08Z,mighty-health,0.1.0,,Apache-2.0,16199,"Official Python SDK for Health by Mighty: stateless B2B health AI enrichment, A2A 1.0 agents, and Open Workout / Open Food Log webhook verification."
+2026-12-28T22:11:16Z,textprefbench,0.1.0,"André F. Cruz, Andreas Bjerre-Nielsen, Jon Kleinberg, Rediet Abebe",MIT,453958,"TextPrefBench: download the benchmark, score models of user preferences, and evaluate them"
+2026-12-28T22:14:19Z,odeem-adapters,0.1.0a1,Uriel Curiel,Apache-2.0,16109,"Adapters of Odeem for web frameworks, such as FastAPI"
+2026-12-28T22:17:51Z,ovos-radio-provider-freie-radios,0.1.0a1,emkay-voice,Apache-2.0,73541,"Free radios in Austria for Emkay and OpenVoiceOS: AGORA in Carinthia and CR 94.4 in St. Pölten with their programmes, and recordings. Off until you have read about it and turn it on."
+2026-12-28T22:18:29Z,novi-de-subsurface,0.dev0,Novi Labs <devops@novilabs.com>,,829,Name held by Novi Labs to prevent dependency confusion. Not installable.
+2026-12-28T22:18:30Z,novi-de-surveys,0.dev0,Novi Labs <devops@novilabs.com>,,824,Name held by Novi Labs to prevent dependency confusion. Not installable.
+2026-12-28T22:18:31Z,novi-gas-forecasting-poc,0.dev0,Novi Labs <devops@novilabs.com>,,836,Name held by Novi Labs to prevent dependency confusion. Not installable.
