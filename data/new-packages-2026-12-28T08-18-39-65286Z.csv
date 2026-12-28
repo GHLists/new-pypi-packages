@@ -1,0 +1,45 @@
+created_at,package,version,author,license,size,summary
+2026-12-28T07:21:15Z,acrostic-decipher,1.0.1,jasperan,Apache-2.0,2300621,"Find messages hidden in the first letters of a text, and the odds that they are a coincidence"
+2026-12-28T07:24:31Z,ownersmask,0.1.0,Natthasith Pongpetch <natthasithp@users.noreply.github.com>,MIT,64560,"Turns a database dump into a copy with made-up names, addresses, phones and numbers, and counts what is left. PostgreSQL and MariaDB; knows Thai and ERPNext."
+2026-12-28T07:24:32Z,tree2c,1.0.0,Seokwoo Yang,MIT,233538,"XGBoost, LightGBM and scikit-learn tree ensembles to one C header, verified bit-identical to the original library"
+2026-12-28T07:24:49Z,ogai,0.1.0,Wednesday Solutions,MIT,27192,"Local AI in three lines. One typed client for chat, vision, embeddings, rerank, image, video, speech-to-text and text-to-speech on your own chip, and every reply says where it ran."
+2026-12-28T07:26:49Z,parquet-preflight,0.1.1,Hemanth Reddy Annem,MIT,43422,"Zero-dependency preflight CLI for Parquet small-file audits, S3 503 SlowDown risk checks, and Spark write planning."
+2026-12-28T07:28:15Z,wanna-split,0.1.2,,,13744761,Find groups of Python statements worth extracting into private helpers.
+2026-12-28T07:30:13Z,briefwire,0.1.0,Hamidreza Moghaddam Kohi <h4midrezam@gmail.com>,MIT,87736,"Zero-dependency async AI & tech news radar monitoring official AI labs, arXiv, Hacker News & RSS/Atom/JSON feeds with story clustering, topic scoring, SQLite archive & daily digests for Python 3.12+."
+2026-12-28T07:30:22Z,pytwincat,0.1.0,,MIT,266062,Community Python toolkit for automating TwinCAT through its COM interfaces. Not affiliated with or endorsed by Beckhoff Automation.
+2026-12-28T07:32:00Z,subatomic,0.0.5,Bayram Kotan,MIT,1250209,"SubAtomic: an educational particle-physics simulator — Standard Model, Feynman diagrams, decay chains and detector events, as a desktop app and a Python library."
+2026-12-28T07:33:53Z,nikan-orm,0.2.0,NikanHitech,MIT,13157333,Async Python ORM with a Rust core (PyO3 + sqlx) — the database layer for fastapi-rs
+2026-12-28T07:34:13Z,pitchclimate,0.1.1,Kevin Webb,MIT,43536,"Enrich soccer match schedules and DataFrames with stadium geospatial metadata, travel distance, timezone fatigue, fixture congestion, and kickoff weather."
+2026-12-28T07:34:29Z,mls-cap,0.1.1,Kevin Webb,MIT,33146,"MLS salary, roster designation, and salary cap compliance Python package and auto-updated dataset framework."
+2026-12-28T07:34:35Z,usfootballpy,0.1.1,Kevin Webb,MIT,40192,"Native Python client for US soccer (MLS, NWSL, USL) play-by-play data from ESPN and ASA/ESPN/MLSPA/Reep entity crosswalks."
+2026-12-28T07:40:20Z,meypori,0.5.0,Chandrashekar Babu <chandra@slashprog.com>,MIT,6248446,"Narrated videos, decks and handouts from one Markdown lesson whose code really runs"
+2026-12-28T07:40:40Z,us-insurance-surcharge-rules,1.0.0,ClaimOrPay Research Desk,CC-BY-4.0,12011,2026 U.S. auto & homeowners insurance surcharge multipliers (10 major carriers) and 50-state statutory surcharge thresholds dataset by ClaimOrPay
+2026-12-28T07:41:38Z,snookerapi,1.0.0,Snooker API,MIT,41891,"Official Python client for the Snooker API: snooker results since 1927, frame scores, live scores, players, draws, world rankings, century breaks and 147s."
+2026-12-28T07:43:03Z,nsl-market,0.1.0,,ISC,34715,Python client (sync & async) for the NSL Market REST API v1
+2026-12-28T07:46:14Z,crudstamp,1.0.0,lxshen,MIT,23997,fastapi脚手架，封装了基本curd、excel处理、异常
+2026-12-28T07:47:41Z,xuexitong-cli,2.2.0,Wu Jiale,MIT,191193,接进 AI 的超星学习通命令行工具与 MCP Server，纯 Python 轻量跨平台，支持查课表、盯作业截止、下题干模板与课件、看成绩和进度
+2026-12-28T07:49:01Z,koha-api-client,1.0.0,Koha Solutions,MIT,53086,"Open source SDK and command line for the REST API of the Koha library system: sign-in, paging, clear errors"
+2026-12-28T07:49:19Z,gravion,0.0.1,,MIT,11297,"Describe, check and list the modules of an AI agent harness"
+2026-12-28T07:51:05Z,bamdgpu-top,0.2.1,T-Dynamos,MIT,66422,"A btop-inspired AMD GPU monitor for Linux with native btop theme support, sysfs/fdinfo telemetry, and optional amdgpu_top GRBM enrichment"
+2026-12-28T07:52:57Z,prompt-diff-kit,0.3.0,Junaid Jameel,MIT,35310,"A/B compare prompts or models on a YAML test set, with cached outputs, side-by-side diffs, scoring, and markdown reports."
+2026-12-28T07:57:08Z,visa-acceptance-developer-mcp,0.0.4,"""VisaAcceptanceDeveloper@visa.com"" <VisaAcceptanceDeveloper@visa.com>",MIT,327306,Visa Acceptance Developer MCP: AI-powered integration assistant providing real-time SDK documentation and code generation for Visa Acceptance APIs
+2026-12-28T07:57:22Z,llm-gateway-mcp,0.1.0,,MIT,76807,"MCP server for LLM-Gateway: ask pooled models, check provider health and usage from any MCP client"
+2026-12-28T07:58:04Z,hage,0.1.0,Max Huang,MIT,3522519,"Create, prompt, monitor and manage coding-agent sessions."
+2026-12-28T07:59:32Z,polyhangul,0.1.0,,MIT,1355140,"한글 처리 라이브러리: 자모 분해·조합, 초성 검색, 조사, 표준 발음, 로마자, 숫자 읽기, 한영 자판 변환, NFD 정규화, 획수"
+2026-12-28T08:00:30Z,gpuqueue-scheduler,1.0.0rc2,mkamranr,Apache-2.0,3003552,"Open-source, self-hosted GPU workload scheduling for Python applications on Linux/NVIDIA hardware."
+2026-12-28T08:00:47Z,wecyber-assistant,1.0.0,,,3373,Wecyber AI assistant SDK
+2026-12-28T08:00:48Z,shopee-phdg-compass,0.0.0,sc,BSD License,2451,A small example package
+2026-12-28T08:01:18Z,specfactory,0.10.0,,MIT,504234,"Guided installer for the interactive Software Factory (Spec Kit, GitHub Copilot, and Claude Code)."
+2026-12-28T08:01:24Z,viral-video-finder,1.0.0,"""DataXAPI (Aurevant LLC)"" <support@dataxapi.com>",MIT,84074,找低粉爆款：一个关键词，找出小红书、抖音上粉丝不多却火了的内容，按赞是粉丝的几倍排，导出 CSV。Viral video finder and outlier finder for TikTok and YouTube: videos in any niche that far outran their creator's followers.
+2026-12-28T08:01:57Z,wechat-channels-videos-export,1.0.0,"""DataXAPI (Aurevant LLC)"" <support@dataxapi.com>",MIT,63764,"视频号数据导出：给名字或一条作品链接，导出一个视频号的全部视频到 CSV，含点赞、转发、收藏、评论，可补逐字稿、存视频，不用登录微信。Export every video of a WeChat Channels account to CSV, no login."
+2026-12-28T08:02:32Z,xiaohongshu-search-comments,1.0.0,"""DataXAPI (Aurevant LLC)"" <support@dataxapi.com>",MIT,37437,"小红书搜索和评论导出：关键词搜笔记，取同一篇的正文和评论到 CSV，不用登录、不用 Cookie，每步 $0.02。Search Xiaohongshu (RedNote) by keyword, export a note's text and comments to CSV, no login."
+2026-12-28T08:02:56Z,reddit-thread-export,1.0.0,"""DataXAPI (Aurevant LLC)"" <support@dataxapi.com>",MIT,20502,"Export a Reddit thread to CSV: the post, its comments and who replied to whom, no login or API app, about $0.006 a run. Reddit 帖子和评论导出到 CSV，带回复层级，不用登录。"
+2026-12-28T08:03:09Z,atfpm,0.1.7,,AGPL-3.0-only,972717,Agentic AI and transfer learning for pattern mining in fuzzy datasets
+2026-12-28T08:04:18Z,manyspeech-processing,1.0.0,ManySpeech contributors,Apache-2.0,45190320,Core Python API for ManySpeech.Processing: ctypes bindings and offline/online/2-pass speech processing pipelines.
+2026-12-28T08:04:23Z,manyspeech-cli,1.0.0,ManySpeech contributors,Apache-2.0,37575,"Official command line interface for ManySpeech.Processing (offline, simulated online streaming and 2-pass)."
+2026-12-28T08:04:23Z,manyspeech-preprocess,1.0.0,ManySpeech contributors,Apache-2.0,23239,"Audio input preprocessing for ManySpeech: WAV PCM decoding, streaming chunk helpers and optional microphone capture."
+2026-12-28T08:07:05Z,tmuxpy,0.1.0,Haina Zhu <juhayna@qq.com>,,15946,A small tmux-style CLI for pytermwm
+2026-12-28T08:08:58Z,anveshi,0.18.0,,MIT,285119,"See what is inside any Indian mutual fund or ETF, and how much your funds overlap. From a fund name to official facts: command line, browser page and MCP server."
+2026-12-28T08:11:29Z,infradiagram,0.1.0,Mori Isaac,MIT,526538,"Draw architecture diagrams from Terraform, CloudFormation, and Kustomize."
+2026-12-28T08:13:49Z,oilapi,1.0.0,OilAPI,MIT,38873,"Official Python client for OilAPI: fuel prices at the pump by country, state and station, fuel taxes, government set prices, Brent and WTI, with history since 1979."
+2026-12-28T08:16:56Z,fabric-maps-sdk,0.0.1.dev1,Microsoft Corporation,LicenseRef-Microsoft-Software-License-Terms,8262,Placeholder release. It has no features yet.

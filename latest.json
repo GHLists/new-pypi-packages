@@ -1,55 +1,41 @@
 {
   "list": {
-    "count": 30,
-    "from": "2026-12-28T06:21:11.515333Z",
-    "path": "data/new-packages-2026-12-28T07-18-34-630484Z.csv",
-    "to": "2026-12-28T07:18:34.630484Z"
+    "count": 44,
+    "from": "2026-12-28T07:18:34.630484Z",
+    "path": "data/new-packages-2026-12-28T08-18-39-65286Z.csv",
+    "to": "2026-12-28T08:18:39.65286Z"
   },
   "pending": [
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-28T06:34:17Z",
       "package": "cordiskit-cli",
       "since": "2026-12-28T06:21:11.515333Z",
       "version": "0.1.0"
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-28T06:34:18Z",
       "package": "cordiskit-cli-cordis",
       "since": "2026-12-28T06:21:11.515333Z",
       "version": "0.1.0"
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-28T06:34:20Z",
       "package": "cordiskit-control",
       "since": "2026-12-28T06:21:11.515333Z",
       "version": "0.1.0"
     },
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-28T04:33:18Z",
       "package": "fraiser.gh",
       "since": "2026-12-28T04:18:38.76315Z",
       "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-28T03:20:08Z",
-      "package": "mermaid-geocsv",
-      "since": "2026-12-28T03:19:25.096502Z",
-      "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-28T04:11:00Z",
-      "package": "rpi-ws281x-ledfx",
-      "since": "2026-12-28T03:19:25.096502Z",
-      "version": null
     }
   ],
-  "serial": 45846009,
+  "serial": 45848209,
   "source_truncated": false,
-  "window": "2026-12-28T07:18:34.630484Z"
+  "window": "2026-12-28T08:18:39.65286Z"
 }
