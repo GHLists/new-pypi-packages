@@ -1,0 +1,38 @@
+created_at,package,version,author,license,size,summary
+2026-12-28T13:20:07Z,symbrel-integrations,0.1.0,Symbrel,,16786,Scoped company decision context and task freshness for agent workflows
+2026-12-28T13:21:05Z,big-data-analytics-toolkit,0.2.0,Fariborz Ghavamian,MIT,28378,Helpers for reading from and writing to BigQuery from pandas.
+2026-12-28T13:21:19Z,deterministic-pixel-art,1.7.1,,MIT,647760,"Free, zero-Aseprite pixel art & zero-drift editing for AI agents (MCP + Skill): sprites, autotiles, animations, editable .aseprite & Godot .tres."
+2026-12-28T13:21:38Z,varvo,0.1.0,,Apache-2.0,8440404,Disk-native memory for AI agents
+2026-12-28T13:22:10Z,korvo,1.0.1,Volodymyr Boiko <600apples@gmail.com>,MIT,108018,"Python-native framework for building typed, distributed services from ordinary classes"
+2026-12-28T13:22:12Z,darkelf-bittorrent,0.1.1,Darkelf Labs,LGPL-3.0-only,31016307,Darkelf BitTorrent native desktop client
+2026-12-28T13:25:57Z,pangkeng-denoising,0.1.0,pangkeng123,MIT,32115,Four-gate null-misspecification control under multiple testing (Pangkeng Denoising)
+2026-12-28T13:27:34Z,uno-sandbox,0.1.0,Uno / Uno4 Labs,MIT,24863,Zero-dependency official Python client and CLI for Uno's Instant Sandbox REST API (keyless 30-minute microVMs and paid plans).
+2026-12-28T13:31:59Z,ah-harness,2.0.0rc1,,,1334997,Agent workflows with acceptance gates for software projects
+2026-12-28T13:32:31Z,envmap,0.1.0,Nabil Haddad,MIT,64977,"Find your Python environments, see what is installed in them, and spot the GPU builds."
+2026-12-28T13:36:35Z,nonebot-plugin-what2listen,0.1.0,DMCSWCG,GPL-3.0-only,51266,NoneBot2 今天听什么，群友共建歌单，随机推荐 QQ 音乐和网易云音乐歌曲。
+2026-12-28T13:40:51Z,quire-pdf-engine,1.60.9,,LicenseRef-Quire-Attribution,44279957,"Merge, split, edit, fill, redact, compress, render and extract text from PDFs"
+2026-12-28T13:42:02Z,waland,0.3.0,Waland <hi@waland.com>,MIT,24393,Official Python SDK for the Waland WhatsApp API
+2026-12-28T13:44:24Z,ovos-skill-my-music,0.1.0a1,emkay-voice,Apache-2.0,234524,"""Play some music"" plays music you like - your styles and artists, and else more of what was played last. Made for Emkay, works on any OpenVoiceOS"
+2026-12-28T13:46:12Z,pipecat-lingospeak,0.3.15,SHi-ON,MIT,16279,"LingoSpeak avatar video service for Pipecat - send your agent's speech audio in, stream a lip-synced talking avatar out."
+2026-12-28T13:49:36Z,eye-web-cli,0.7.5,,MIT,1566705,Search the web and read focused excerpts within a token budget.
+2026-12-28T13:50:31Z,a-stability,0.1.0,"Claude Opus 5.6, Tom Laumen - ARI.engineer",AGPL-3.0-or-later,1096311,"Slope stability of staged fills, with an own kernel or D-Stability: groundwater, consolidation and yield stress per stage"
+2026-12-28T13:51:55Z,caecilia-scribe,0.1.0,Christian Bagus Prasetya,Apache-2.0,106384,"PDF to AI-ready Markdown converter: clean structure, no noise, RAG-ready chunks."
+2026-12-28T13:54:19Z,witness-torch,0.1.0,,LicenseRef-SoftPrior-1.0,27368,Train PyTorch models to abstain when supporting evidence is missing.
+2026-12-28T13:54:25Z,pyochain-prelude,0.1.0,,,2089,"Makes the most used pyochain names available everywhere, without imports."
+2026-12-28T13:57:13Z,neuron-sim,0.1.0,Hokin Deng,Apache-2.0,18022680,Batched physics and rendering on AWS Trainium: NKI kernels with a NumPy reference.
+2026-12-28T14:00:37Z,youtube-music-assistant-mcp,0.2.0,Shivashish Bhunia,MIT,121336,"YouTube Music MCP server: search, library, playlists, brand channels and local playback for any AI assistant."
+2026-12-28T14:01:07Z,shielding-effectiveness,0.1.0,Hans Georg Krauthäuser <hgk@ieee.org>,GPL-3.0-or-later,902767,"Plan, run and evaluate shielding effectiveness measurements with MPyLab."
+2026-12-28T14:01:09Z,ctxflow-haystack,0.7.1a39,ctxflow,Apache-2.0,50692,"ctxflow for Haystack: every agent run as a turn, with its model calls, tool calls and retrieved documents."
+2026-12-28T14:01:12Z,smolagents-forager,0.2.0,"Forager.ai, LLC",MIT,10261,"Forager API tools for smolagents: search people, companies and job posts, look up profiles, phones and verified work emails."
+2026-12-28T14:01:44Z,strands-forager,0.2.0,"Forager.ai, LLC",MIT,9781,"Forager API tools for Strands Agents: search people, companies and job posts, look up profiles, phones and verified work emails."
+2026-12-28T14:02:10Z,zettcode-wire,0.7.1,Chang-LeHung,MIT,22502,"Pure standard-library wire, process, lock, logging, and message-mode leaves shared across ZettCode"
+2026-12-28T14:02:33Z,pyadmiral,0.0.1,,BSD-3-Clause-Attribution,336932414,Fast Fourier transforms in the memory of numpy arrays
+2026-12-28T14:02:44Z,epoch-gate,0.2.0,Betim Bahtiri,Apache-2.0,725284,"MCP gate for agent writes to PostgreSQL: checked, only once, and every refusal is retested until its reason is gone."
+2026-12-28T14:03:40Z,zettcode-jit-harness-tui,0.7.1,Chang-LeHung,MIT,36594,The terminal /harness browser and command for ZettCode's just-in-time tool harness
+2026-12-28T14:04:50Z,django-audit-trail-events,0.3.0,django-audit-trail-events contributors,MIT,151119,"Append-only, hash-chained audit/auth/access event trail for Django (GxP, FDA 21 CFR Part 11 style tamper evidence)."
+2026-12-28T14:06:09Z,django-wtrust,0.1.1,django-wtrust contributors,MIT,153893,"Encrypted model fields, digital signatures on database entries and a PKI for Django."
+2026-12-28T14:06:42Z,django-wsecurity,0.1.1,django-wsecurity contributors,MIT,545675,"Bug bounty programs, vulnerability findings, security incidents and evidence as a pluggable Django app."
+2026-12-28T14:07:24Z,astra-x-core,0.1.0,Mayank Awake,MIT,84158,Scientific computing and educational astronomy toolkit
+2026-12-28T14:07:43Z,simlad,1.0.0,,MIT,89222,Fast numerical simulation of semiconductor laser dynamics using rate equations
+2026-12-28T14:15:21Z,trusted-database-migrations,1.0.0rc1,,MIT,6381,Runs the trusted-database-migrations tools for PostgreSQL and MongoDB from a Python project.
+2026-12-28T14:16:34Z,llm-gapcheck,0.1.0,amirhsn,MIT,23773,"Check if concurrent LLM streams stalls at the same time, and measure how much they overlap."

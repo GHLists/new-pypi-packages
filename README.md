@@ -8,68 +8,48 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 13:20 UTC
+## Latest list — 2026-12-28 14:18 UTC
 
-New packages created between 2026-12-28 12:18 UTC and 2026-12-28 13:20 UTC.
+New packages created between 2026-12-28 13:20 UTC and 2026-12-28 14:18 UTC.
 
-[Full CSV](data/new-packages-2026-12-28T13-20-05-48288Z.csv)
+[Full CSV](data/new-packages-2026-12-28T14-18-40-857334Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-12-28 11:51:12 | [eess](https://pypi.org/project/eess/) | 1.0.6 |  | 50.1 kB | The kernel of eess for Python: what its dialects' rules are written on. Install… |
-| 2026-12-28 12:08:59 | [eess-binding](https://pypi.org/project/eess-binding/) | 1.1.0 |  | 28.7 MB | eess's native engines for Python: one abi3 wheel per platform the release ships… |
-| 2026-12-28 12:19:29 | [pocket-guard](https://pypi.org/project/pocket-guard/) | 0.3.0 | zhrl55-svg | 65.5 kB | Deterministic guardrails, anti-false-claim verification gate and tamper-evident… |
-| 2026-12-28 12:19:53 | [turbo-spdx](https://pypi.org/project/turbo-spdx/) | 2.0.0 | nexB. Inc. and others | 124.2 kB | Fast and lightweight Python library for parsing and writing SPDX JSON documents… |
-| 2026-12-28 12:21:01 | [lag-atlas](https://pypi.org/project/lag-atlas/) | 1.2.2 | Olaoluwa Akinloluwa, Access L… | 281.0 kB | AI-native, byte-provenance-verified global health Access Lag Atlas engine, SDK,… |
-| 2026-12-28 12:23:21 | [rodmena-jumper](https://pypi.org/project/rodmena-jumper/) | 0.1.0 | Farshid Ashouri | 13.8 MB | A durable task queue inside PostgreSQL |
-| 2026-12-28 12:24:48 | [caveat](https://pypi.org/project/caveat/) | 0.0.1 | Shayan Bhowmik | 128.0 kB | Tells you whether a change broke your AI agent, at which step, and which edit c… |
-| 2026-12-28 12:25:18 | [futuretensor](https://pypi.org/project/futuretensor/) | 0.0.0 |  | 2.3 kB | Placeholder package reserving the futuretensor name. |
-| 2026-12-28 12:25:19 | [tokenspeed-futuretensor](https://pypi.org/project/tokenspeed-futuretensor/) | 0.0.0 |  | 2.5 kB | Placeholder package reserving the tokenspeed-futuretensor name. |
-| 2026-12-28 12:27:10 | [maidbox](https://pypi.org/project/maidbox/) | 0.2.0 |  | 90.9 kB | Run Python plugins in TeleBox |
-| 2026-12-28 12:27:16 | [openhab-install-scripts-suite](https://pypi.org/project/openhab-install-scripts-suite/) | 1.0.0 | Michael Christian Dörflinger | 92.3 kB | Install scripts for openHAB bindings: discover, generate, deploy and verify |
-| 2026-12-28 12:27:50 | [py-throws](https://pypi.org/project/py-throws/) | 3.0.0 | profitroll | 9.1 kB | An attempt to bring @throws to Python |
-| 2026-12-28 12:28:24 | [eess-crossvalidate](https://pypi.org/project/eess-crossvalidate/) | 1.0.6 |  | 11.2 kB | Two dialects held to each other, written in Python and judged by eess's native… |
-| 2026-12-28 12:28:38 | [vaultproxy](https://pypi.org/project/vaultproxy/) | 0.3.5 | Aniket Chaudhary | 843.5 kB | Local-first, OpenAI-compatible privacy proxy for LLM apps focused on Indian data |
-| 2026-12-28 12:31:27 | [eess-gherkin](https://pypi.org/project/eess-gherkin/) | 1.0.1 |  | 9.1 kB | Rules about Gherkin feature files, written in Python and judged by eess's nativ… |
-| 2026-12-28 12:32:07 | [adaona](https://pypi.org/project/adaona/) | 1.0.0 | Laitei | 54.4 kB | Interactive video and audio downloader powered by yt-dlp |
-| 2026-12-28 12:33:07 | [fon-mcp](https://pypi.org/project/fon-mcp/) | 0.2.2 | Serhat Mutlu Durmaz <serhat.m… | 267.2 kB | Local Turkish investment fund data server & MCP (TEFAS + BEFAS + KAP) with Duck… |
-| 2026-12-28 12:33:45 | [dex-connector-sage-intacct](https://pypi.org/project/dex-connector-sage-intacct/) | 0.2.0 |  | 96.2 kB | Sage Intacct connector for Dex Flows |
-| 2026-12-28 12:34:05 | [trading-agent-data](https://pypi.org/project/trading-agent-data/) | 0.4.1 | WU Capital Limited <contact@t… | 5.6 kB | Trading Agent Data: private company annual accounts and financial statements, 1… |
-| 2026-12-28 12:34:41 | [heppu-dev](https://pypi.org/project/heppu-dev/) | 0.18.9 | "Heppu.dev" <hello@heppu.dev> | 100.5 kB | Zero-dependency CLI and local stdio MCP server for Heppu.dev EU voice AI agents… |
-| 2026-12-28 12:35:26 | [dex-connector-shortcut](https://pypi.org/project/dex-connector-shortcut/) | 0.2.0 |  | 98.7 kB | Shortcut connector for Dex Flows |
-| 2026-12-28 12:35:27 | [krakatao](https://pypi.org/project/krakatao/) | 0.2.0 | Nathan Lucas <280705803+Natha… | 19.6 kB | Catalog CLI and grid viewer for marine hazard Parquet datasets. |
-| 2026-12-28 12:37:01 | [dex-connector-surveymonkey](https://pypi.org/project/dex-connector-surveymonkey/) | 0.2.0 |  | 113.3 kB | SurveyMonkey connector for Dex Flows |
-| 2026-12-28 12:37:31 | [cuptrace](https://pypi.org/project/cuptrace/) | 1.0.0 | cuptrace contributors | 158.4 kB | Request tracing, structured logging and readiness checks for Python workers and… |
-| 2026-12-28 12:40:12 | [recordshredding](https://pypi.org/project/recordshredding/) | 0.1.1 |  | 105.4 MB | Fast real-time append meets zero-copy columnar compute. recordshredding pairs w… |
-| 2026-12-28 12:40:41 | [eess-md](https://pypi.org/project/eess-md/) | 1.0.6 |  | 43.5 kB | Rules about a corpus of Markdown, written in Python and judged by eess's native… |
-| 2026-12-28 12:41:49 | [rinpush-mail](https://pypi.org/project/rinpush-mail/) | 0.1.0 |  | 17.4 kB | Official Python SDK for the Rinpush transactional email API (zero runtime depen… |
-| 2026-12-28 12:42:57 | [kariz-sdk-python](https://pypi.org/project/kariz-sdk-python/) | 0.2.0 |  | 63.5 kB | Official Python SDK for KARIZ Queue |
-| 2026-12-28 12:43:31 | [towaflow](https://pypi.org/project/towaflow/) | 0.1.0 |  | 4.4 MB | A local-first context orchestration platform for human-AI collaboration. |
-| 2026-12-28 12:44:17 | [eess-mermaid](https://pypi.org/project/eess-mermaid/) | 1.0.2 |  | 9.9 kB | Rules about Mermaid class diagrams, written in Python and judged by eess's nati… |
-| 2026-12-28 12:44:18 | [heldfixed](https://pypi.org/project/heldfixed/) | 0.10.0 | Slava Dubrov | 181.5 kB | Evaluate an agent harness with the model held fixed: check the tasks, repeat th… |
-| 2026-12-28 12:47:25 | [eess-py](https://pypi.org/project/eess-py/) | 1.0.0 |  | 39.7 kB | Rules about Python code, written in Python and judged by eess's native engine (… |
-| 2026-12-28 12:49:07 | [powerstatebench](https://pypi.org/project/powerstatebench/) | 0.2.0rc1 | Junquan Gu | 124.0 kB | Retrospective electrical state inference with explicit observation limits |
-| 2026-12-28 12:49:52 | [local-german-stt](https://pypi.org/project/local-german-stt/) | 0.1.0 |  | 950.6 kB | Self-hosted German speech-to-text with PII redaction |
-| 2026-12-28 12:50:57 | [rfg](https://pypi.org/project/rfg/) | 2.0.0 |  | 805 B | Installation alias for remappable-file-gateway |
-| 2026-12-28 12:51:51 | [benchlint](https://pypi.org/project/benchlint/) | 0.1.0 |  | 76.5 kB | Offline data-contract and evaluation-sensitivity audits for tabular regression… |
-| 2026-12-28 12:52:36 | [taintseal](https://pypi.org/project/taintseal/) | 0.1.0 | TaintSeal Contributors | 411.3 kB | Deterministic Information-Flow Control (IFC) scanner, policy engine, and runtim… |
-| 2026-12-28 12:52:52 | [haruka-parser-rs](https://pypi.org/project/haruka-parser-rs/) | 1.5.1 |  | 30.7 MB | In-process Haruka HTML extraction for Python |
-| 2026-12-28 12:53:54 | [manifestproof](https://pypi.org/project/manifestproof/) | 1.0.1 |  | 30.7 kB | Tells what a Kubernetes upgrade will do, before you merge it |
-| 2026-12-28 12:54:28 | [proctab](https://pypi.org/project/proctab/) | 0.1.0a1 | Michael Bagalman | 254.5 kB | Executive-ready summary tables and crosstabs from business data. |
-| 2026-12-28 12:55:01 | [intent-labeler](https://pypi.org/project/intent-labeler/) | 0.5.0 | Roman Rozenberger | 140.7 kB | Label search intent and recommended content form from a SERP or a set of pages,… |
-| 2026-12-28 12:56:40 | [lognes-ai](https://pypi.org/project/lognes-ai/) | 0.1.0 |  | 17.2 kB | See who did what. Human or AI agent. You run the agents. We keep the record. Ta… |
-| 2026-12-28 12:57:19 | [kivrenza-lang-prototype](https://pypi.org/project/kivrenza-lang-prototype/) | 1.0.0 |  | 927.5 kB | Test statistical claims and compare uncertain scenarios |
-| 2026-12-28 12:58:00 | [crawlora-stockx](https://pypi.org/project/crawlora-stockx/) | 0.1.0 | Crawlora | 23.9 kB | Python client for Crawlora's hosted StockX API. Access product search, details,… |
-| 2026-12-28 12:58:29 | [axiomniphi](https://pypi.org/project/axiomniphi/) | 0.0.1 |  | 2.2 kB | Reserved. |
-| 2026-12-28 12:58:30 | [arginitrix](https://pypi.org/project/arginitrix/) | 0.0.1 |  | 2.2 kB | Reserved. |
-| 2026-12-28 12:58:51 | [funda-auth](https://pypi.org/project/funda-auth/) | 0.1.0 | FUNDA | 34.3 kB | Sign in to FUNDA once and read the FUNDA Data API with requests or httpx, witho… |
-| 2026-12-28 13:00:44 | [nx-wsummary](https://pypi.org/project/nx-wsummary/) | 0.0.1 | svcdevops | 2.1 kB | Name reserved by svcdevops to prevent dependency confusion attacks. Contains no… |
-| 2026-12-28 13:00:45 | [nx-wvault](https://pypi.org/project/nx-wvault/) | 0.0.1 | svcdevops | 2.1 kB | Name reserved by svcdevops to prevent dependency confusion attacks. Contains no… |
-| 2026-12-28 13:02:22 | [labsnap](https://pypi.org/project/labsnap/) | 0.6.0 | labsnap contributors | 210.8 kB | Snapshot, list and inspect a single-GPU experiment in one command. Zero server,… |
-| 2026-12-28 13:02:59 | [chainpit](https://pypi.org/project/chainpit/) | 2.0.4 |  | 6.1 MB | Build, test and run blockchain CTF challenges with a Rust CLI, Python SDK and p… |
-| 2026-12-28 13:04:03 | [fluxer-bot](https://pypi.org/project/fluxer-bot/) | 0.1.0 |  | 29.5 kB | An async Python library for Fluxer bots |
-| 2026-12-28 13:04:57 | [devayana](https://pypi.org/project/devayana/) | 0.0.1 | Dev (dev2180) | 5.6 kB | Draw pixels in the terminal in full colour. Early preview. |
-| 2026-12-28 13:06:14 | [tender-to-proposal](https://pypi.org/project/tender-to-proposal/) | 0.1.0 | Anil Nhayade | 57.3 kB | Turn a tender, RFP or requirements document into a compliance matrix, gap list,… |
-| 2026-12-28 13:10:09 | [mehver-rfg](https://pypi.org/project/mehver-rfg/) | 2.0.0 |  | 854 B | Installation alias for remappable-file-gateway |
-| 2026-12-28 13:17:39 | [pytest-imnot](https://pypi.org/project/pytest-imnot/) | 1.0.0 | Eduardo Sanhueso <edu2105@use… | 7.0 kB | Mock the third-party APIs your code calls: webhooks, polling jobs, OAuth, pagin… |
-| 2026-12-28 13:19:04 | [langchain-supertoken](https://pypi.org/project/langchain-supertoken/) | 0.1.0 | Muhammad Dian (yanstd888) | 7.3 kB | LangChain chat model integration for SuperToken — prepaid AI API credits behind… |
+| 2026-12-28 13:20:07 | [symbrel-integrations](https://pypi.org/project/symbrel-integrations/) | 0.1.0 | Symbrel | 16.8 kB | Scoped company decision context and task freshness for agent workflows |
+| 2026-12-28 13:21:05 | [big-data-analytics-toolkit](https://pypi.org/project/big-data-analytics-toolkit/) | 0.2.0 | Fariborz Ghavamian | 28.4 kB | Helpers for reading from and writing to BigQuery from pandas. |
+| 2026-12-28 13:21:19 | [deterministic-pixel-art](https://pypi.org/project/deterministic-pixel-art/) | 1.7.1 |  | 647.8 kB | Free, zero-Aseprite pixel art & zero-drift editing for AI agents (MCP + Skill):… |
+| 2026-12-28 13:21:38 | [varvo](https://pypi.org/project/varvo/) | 0.1.0 |  | 8.4 MB | Disk-native memory for AI agents |
+| 2026-12-28 13:22:10 | [korvo](https://pypi.org/project/korvo/) | 1.0.1 | Volodymyr Boiko <600apples@gm… | 108.0 kB | Python-native framework for building typed, distributed services from ordinary… |
+| 2026-12-28 13:22:12 | [darkelf-bittorrent](https://pypi.org/project/darkelf-bittorrent/) | 0.1.1 | Darkelf Labs | 31.0 MB | Darkelf BitTorrent native desktop client |
+| 2026-12-28 13:25:57 | [pangkeng-denoising](https://pypi.org/project/pangkeng-denoising/) | 0.1.0 | pangkeng123 | 32.1 kB | Four-gate null-misspecification control under multiple testing (Pangkeng Denois… |
+| 2026-12-28 13:27:34 | [uno-sandbox](https://pypi.org/project/uno-sandbox/) | 0.1.0 | Uno / Uno4 Labs | 24.9 kB | Zero-dependency official Python client and CLI for Uno's Instant Sandbox REST A… |
+| 2026-12-28 13:31:59 | [ah-harness](https://pypi.org/project/ah-harness/) | 2.0.0rc1 |  | 1.3 MB | Agent workflows with acceptance gates for software projects |
+| 2026-12-28 13:32:31 | [envmap](https://pypi.org/project/envmap/) | 0.1.0 | Nabil Haddad | 65.0 kB | Find your Python environments, see what is installed in them, and spot the GPU… |
+| 2026-12-28 13:36:35 | [nonebot-plugin-what2listen](https://pypi.org/project/nonebot-plugin-what2listen/) | 0.1.0 | DMCSWCG | 51.3 kB | NoneBot2 今天听什么，群友共建歌单，随机推荐 QQ 音乐和网易云音乐歌曲。 |
+| 2026-12-28 13:40:51 | [quire-pdf-engine](https://pypi.org/project/quire-pdf-engine/) | 1.60.9 |  | 44.3 MB | Merge, split, edit, fill, redact, compress, render and extract text from PDFs |
+| 2026-12-28 13:42:02 | [waland](https://pypi.org/project/waland/) | 0.3.0 | Waland <hi@waland.com> | 24.4 kB | Official Python SDK for the Waland WhatsApp API |
+| 2026-12-28 13:44:24 | [ovos-skill-my-music](https://pypi.org/project/ovos-skill-my-music/) | 0.1.0a1 | emkay-voice | 234.5 kB | "Play some music" plays music you like - your styles and artists, and else more… |
+| 2026-12-28 13:46:12 | [pipecat-lingospeak](https://pypi.org/project/pipecat-lingospeak/) | 0.3.15 | SHi-ON | 16.3 kB | LingoSpeak avatar video service for Pipecat - send your agent's speech audio in… |
+| 2026-12-28 13:49:36 | [eye-web-cli](https://pypi.org/project/eye-web-cli/) | 0.7.5 |  | 1.6 MB | Search the web and read focused excerpts within a token budget. |
+| 2026-12-28 13:50:31 | [a-stability](https://pypi.org/project/a-stability/) | 0.1.0 | Claude Opus 5.6, Tom Laumen -… | 1.1 MB | Slope stability of staged fills, with an own kernel or D-Stability: groundwater… |
+| 2026-12-28 13:51:55 | [caecilia-scribe](https://pypi.org/project/caecilia-scribe/) | 0.1.0 | Christian Bagus Prasetya | 106.4 kB | PDF to AI-ready Markdown converter: clean structure, no noise, RAG-ready chunks. |
+| 2026-12-28 13:54:19 | [witness-torch](https://pypi.org/project/witness-torch/) | 0.1.0 |  | 27.4 kB | Train PyTorch models to abstain when supporting evidence is missing. |
+| 2026-12-28 13:54:25 | [pyochain-prelude](https://pypi.org/project/pyochain-prelude/) | 0.1.0 |  | 2.1 kB | Makes the most used pyochain names available everywhere, without imports. |
+| 2026-12-28 13:57:13 | [neuron-sim](https://pypi.org/project/neuron-sim/) | 0.1.0 | Hokin Deng | 18.0 MB | Batched physics and rendering on AWS Trainium: NKI kernels with a NumPy referen… |
+| 2026-12-28 14:00:37 | [youtube-music-assistant-mcp](https://pypi.org/project/youtube-music-assistant-mcp/) | 0.2.0 | Shivashish Bhunia | 121.3 kB | YouTube Music MCP server: search, library, playlists, brand channels and local… |
+| 2026-12-28 14:01:07 | [shielding-effectiveness](https://pypi.org/project/shielding-effectiveness/) | 0.1.0 | Hans Georg Krauthäuser <hgk@i… | 902.8 kB | Plan, run and evaluate shielding effectiveness measurements with MPyLab. |
+| 2026-12-28 14:01:09 | [ctxflow-haystack](https://pypi.org/project/ctxflow-haystack/) | 0.7.1a39 | ctxflow | 50.7 kB | ctxflow for Haystack: every agent run as a turn, with its model calls, tool cal… |
+| 2026-12-28 14:01:12 | [smolagents-forager](https://pypi.org/project/smolagents-forager/) | 0.2.0 | Forager.ai, LLC | 10.3 kB | Forager API tools for smolagents: search people, companies and job posts, look… |
+| 2026-12-28 14:01:44 | [strands-forager](https://pypi.org/project/strands-forager/) | 0.2.0 | Forager.ai, LLC | 9.8 kB | Forager API tools for Strands Agents: search people, companies and job posts, l… |
+| 2026-12-28 14:02:10 | [zettcode-wire](https://pypi.org/project/zettcode-wire/) | 0.7.1 | Chang-LeHung | 22.5 kB | Pure standard-library wire, process, lock, logging, and message-mode leaves sha… |
+| 2026-12-28 14:02:33 | [pyadmiral](https://pypi.org/project/pyadmiral/) | 0.0.1 |  | 336.9 MB | Fast Fourier transforms in the memory of numpy arrays |
+| 2026-12-28 14:02:44 | [epoch-gate](https://pypi.org/project/epoch-gate/) | 0.2.0 | Betim Bahtiri | 725.3 kB | MCP gate for agent writes to PostgreSQL: checked, only once, and every refusal… |
+| 2026-12-28 14:03:40 | [zettcode-jit-harness-tui](https://pypi.org/project/zettcode-jit-harness-tui/) | 0.7.1 | Chang-LeHung | 36.6 kB | The terminal /harness browser and command for ZettCode's just-in-time tool harn… |
+| 2026-12-28 14:04:50 | [django-audit-trail-events](https://pypi.org/project/django-audit-trail-events/) | 0.3.0 | django-audit-trail-events con… | 151.1 kB | Append-only, hash-chained audit/auth/access event trail for Django (GxP, FDA 21… |
+| 2026-12-28 14:06:09 | [django-wtrust](https://pypi.org/project/django-wtrust/) | 0.1.1 | django-wtrust contributors | 153.9 kB | Encrypted model fields, digital signatures on database entries and a PKI for Dj… |
+| 2026-12-28 14:06:42 | [django-wsecurity](https://pypi.org/project/django-wsecurity/) | 0.1.1 | django-wsecurity contributors | 545.7 kB | Bug bounty programs, vulnerability findings, security incidents and evidence as… |
+| 2026-12-28 14:07:24 | [astra-x-core](https://pypi.org/project/astra-x-core/) | 0.1.0 | Mayank Awake | 84.2 kB | Scientific computing and educational astronomy toolkit |
+| 2026-12-28 14:07:43 | [simlad](https://pypi.org/project/simlad/) | 1.0.0 |  | 89.2 kB | Fast numerical simulation of semiconductor laser dynamics using rate equations |
+| 2026-12-28 14:15:21 | [trusted-database-migrations](https://pypi.org/project/trusted-database-migrations/) | 1.0.0rc1 |  | 6.4 kB | Runs the trusted-database-migrations tools for PostgreSQL and MongoDB from a Py… |
+| 2026-12-28 14:16:34 | [llm-gapcheck](https://pypi.org/project/llm-gapcheck/) | 0.1.0 | amirhsn | 23.8 kB | Check if concurrent LLM streams stalls at the same time, and measure how much t… |
