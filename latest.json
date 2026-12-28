@@ -1,55 +1,27 @@
 {
   "list": {
-    "count": 34,
-    "from": "2026-12-28T09:20:50.578622Z",
-    "path": "data/new-packages-2026-12-28T10-18-34-740117Z.csv",
-    "to": "2026-12-28T10:18:34.740117Z"
+    "count": 60,
+    "from": "2026-12-28T10:18:34.740117Z",
+    "path": "data/new-packages-2026-12-28T11-18-39-108754Z.csv",
+    "to": "2026-12-28T11:18:39.108754Z"
   },
   "pending": [
     {
-      "attempts": 4,
-      "created_at": "2026-12-28T06:34:17Z",
-      "package": "cordiskit-cli",
-      "since": "2026-12-28T06:21:11.515333Z",
-      "version": "0.1.0"
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-28T06:34:18Z",
-      "package": "cordiskit-cli-cordis",
-      "since": "2026-12-28T06:21:11.515333Z",
-      "version": "0.1.0"
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-28T06:34:20Z",
-      "package": "cordiskit-control",
-      "since": "2026-12-28T06:21:11.515333Z",
-      "version": "0.1.0"
-    },
-    {
-      "attempts": 2,
-      "created_at": "2026-12-28T09:20:34Z",
-      "package": "django_image_optimize",
-      "since": "2026-12-28T08:18:39.65286Z",
-      "version": null
-    },
-    {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-28T09:07:07Z",
       "package": "raft-encrypt",
       "since": "2026-12-28T08:18:39.65286Z",
       "version": null
     },
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-28T09:08:45Z",
       "package": "uipath-evals",
       "since": "2026-12-28T08:18:39.65286Z",
       "version": null
     }
   ],
-  "serial": 45852833,
+  "serial": 45855486,
   "source_truncated": false,
-  "window": "2026-12-28T10:18:34.740117Z"
+  "window": "2026-12-28T11:18:39.108754Z"
 }

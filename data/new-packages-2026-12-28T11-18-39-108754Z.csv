@@ -1,0 +1,61 @@
+created_at,package,version,author,license,size,summary
+2026-12-28T09:20:34Z,django-image-optimize,0.1.0,,MIT,15387,Reusable Django middleware and utilities for optimizing uploaded images.
+2026-12-28T10:18:40Z,massnaijaz-baaz,0.1.1,Massna Ijaz,MIT,8256719,"Aerial and satellite image classification in Python: tells which of 46 places a picture from above shows, offline, without PyTorch or TensorFlow. By Massna Ijaz."
+2026-12-28T10:24:26Z,acoord,0.1.0,,"MIT License Copyright (c) 2024 wxia529 Permission is hereby granted, free of charge, to any person…",69403,Orthographic crystal and charge-density rendering with ModernGL
+2026-12-28T10:25:12Z,pybiometric,2.1.0,PyBiometric Contributors,MIT,110960,Native biometric approval gates and isolated app vaults for Python.
+2026-12-28T10:25:26Z,PyIOKitX,1.2.3,,,21942,A Python toolkit for building colourful and interactive CLI applications
+2026-12-28T10:25:31Z,deepcheck-vuln-mcp,0.1.0,,,21160,Local MCP server for dependency vulnerability checks
+2026-12-28T10:25:54Z,ruda,0.0.1.dev2,fozilyuldoshev <fozilyuldoshew@gmail.com>,,1684,Ruda Framework is a modern and fast ASGI framework
+2026-12-28T10:27:21Z,ownersread,0.1.0,Natthasith Pongpetch <natthasithp@users.noreply.github.com>,MIT,100996,"Reads whole books and documents (PDF, EPUB, web) into notes that a second AI model checks, and finds the answers in them in English and Thai."
+2026-12-28T10:27:32Z,tao-agent,0.1.0rc4,,MIT,1792078,通用 agent
+2026-12-28T10:27:44Z,lightengine-ai,1.0.0,Harshit Kumar,MIT,2074919,Low-memory image classification with a from-scratch NumPy MLP and web dashboard.
+2026-12-28T10:28:46Z,fisherman-agent-eval,0.5.1,AIZEN-Hado,MIT,273283,"Regression evaluation harness for LLM agents: OTel tracing, SQLite storage, rule assertions, CI gate"
+2026-12-28T10:29:09Z,motrix-bench,0.6.0,,Apache-2.0,9083,Lightweight benchmark measurement primitives for MotrixLab.
+2026-12-28T10:30:31Z,motrix-rl-supermimic,0.6.0,Motphys,Apache-2.0,80359,MotrixLab SuperMimic world-model MBRL provider.
+2026-12-28T10:30:34Z,motrix-rl-appo,0.6.0,Motphys,Apache-2.0,40919,Torch APPO asynchronous actor-learner provider for MotrixLab.
+2026-12-28T10:33:03Z,python-highcharts-sambrightman,0.5.1,Kyper Developers,MIT,1469539,Python Highcharts wrapper (maintained fork of python-highcharts)
+2026-12-28T10:33:50Z,fibreplan,0.7.0,hupe1980,MIT OR Apache-2.0,9275903,Check broadband network plans of the German Gigabitförderung against the GIS-Nebenbestimmungen 5.1 and 6.0
+2026-12-28T10:34:09Z,serial-bridge-mcp,2.0.0,Tarun Tej V.S,Apache-2.0,14632,9-tool closed-loop USB serial bridge MCP server with pre-flash ESP32 pin auditing and offline crash decoding.
+2026-12-28T10:34:15Z,fs-polystore,0.1.0,Jiho Andrew Lee <search5@gmail.com>,MIT,90440,"PyFilesystem2 backends for S3-compatible storage (S3, RustFS), GCP Firestore, and PostgreSQL"
+2026-12-28T10:34:31Z,chatlift,0.2.0,Anik,MIT,136446,"Save all your LibreChat chats to one file, and put them back."
+2026-12-28T10:34:35Z,preeti_agentic_terminal,0.1.0,preeti9311 <174781309+preeti9311@users.noreply.github.com>,,5381,An mcp agentic terminal which adds terminal capabilites to an agent
+2026-12-28T10:34:52Z,beatapi,0.1.0,,MIT,26545,"Python SDK and CLI for BeatAPI: AI video, image, LLM, social scraper, SEO, and web search APIs."
+2026-12-28T10:34:56Z,beatapi-langchain,0.1.0,,MIT,12928,"LangChain tools for BeatAPI media generation, live social scrapers, SEO data, and web search APIs."
+2026-12-28T10:35:01Z,beatapi-nano-banana-3,0.1.0,BeatAPI <eric@beatapi.io>,MIT,17569,Nano Banana 3 API Python client via BeatAPI for image generation with one BEATAPI_API_KEY.
+2026-12-28T10:35:04Z,beatapi-neon-banana,0.1.0,BeatAPI <eric@beatapi.io>,MIT,17001,Neon Banana (Nano Banana 3 API) Python client via BeatAPI for image generation workflows.
+2026-12-28T10:35:18Z,oud,0.1.5,"Zabiullah Khan, Syeda Zoya, Juveria Talha, Insiya Maryam, RajuKumar Allam, Sasi Kumar A",GPL-3.0-or-later,437290,OUD - Enterprise Master Data Quality Toolkit: pre-ERP master data cleansing and migration
+2026-12-28T10:36:28Z,typed-variational,0.1.0,Marcel Claramunt <marcel@tribulnation.com>,MIT,59980,"A fully typed, validated async client for the Variational API."
+2026-12-28T10:37:56Z,gread,0.1.0,Kai Tan,MIT,659111,Estimate prediction risk and select regression iterates with automatic differentiation in PyTorch
+2026-12-28T10:40:33Z,swiss-address-autocomplete,1.1.0,Gregory Favre,MPL-2.0,49097,"Swiss address autocompletion from the Confederation's official register (swisstopo, geo.admin.ch)."
+2026-12-28T10:43:36Z,mcda-pfn,0.1.0,Gilles Dejaegere <gilles.dejaegere@ulb.be>,MIT,72172,MCDA_PFN: a prior-data fitted network that elicits an MCDA method and its parameters from pairwise answers
+2026-12-28T10:46:29Z,hboost,0.1.0,Erik B. Myklebust,Apache-2.0,7222543,Gradient boosting that maps a lookback window to a whole forecast horizon
+2026-12-28T10:46:30Z,linekit-dev,0.1.0,,MIT,18076,Official zero-dependency Python SDK for the Linekit communications infrastructure API
+2026-12-28T10:47:15Z,seyr-kinetics,0.1.0,Aslan Satary Dizaji <aslansatary@gmail.com>,MIT,94923,"AlphaEvolve Adaptive Weighted Ensemble (WE) Molecular Dynamics Path-Sampling Workbench: immutable weight conservation, cross-landscape trap falsification, WESTPA export, and cryptographic provenance."
+2026-12-28T10:47:25Z,base-rugcheck,0.1.0,Cam Williams <x.cameron.x@gmail.com>,MIT,21470,"Base rug-check / pre-trade safety x402 API client + MCP server (USDC on Base, pay per call)"
+2026-12-28T10:52:20Z,pairax-bpe,1.0.0rc5,,MIT,1658216,Exact byte-pair encoding for cl100k_base and o200k_base with a native Rust engine
+2026-12-28T10:52:56Z,amidou-notify,0.7.3,Leo Germond,MIT,59967,"Client Telegram Amidou (annonces CD, publications firmware)"
+2026-12-28T10:53:56Z,faster-drama3,0.1.0rc3,,MIT,13692360,"Local Drama-3 speech synthesis with native streaming, voice references and an optional HTTP server"
+2026-12-28T10:55:07Z,pyrobonet,0.1.2,,,1960430,
+2026-12-28T10:57:45Z,solar-ai-kit,0.2.0,Ali Haider,MIT,91552,Finds lost solar production from inverter files and satellite sunlight. Runs on your own computer. By KitProof.
+2026-12-28T10:58:19Z,osacc-cli,0.3.1,os/acc,LicenseRef-MITNC-1.0,211667,"Search, capture and publish AI experiments on os/acc, the crowd-sourced research log for open source AI."
+2026-12-28T11:02:15Z,moonoceans,0.2.0,Nikolai Rozanov <nikolai.rozanov@gmail.com>,AGPL-3.0-only,1430663,MoonOceans - a minimal local desktop app for mini-code (local and SSH hosts)
+2026-12-28T11:02:26Z,moonoceans-agent,0.0.1,Nikolai Rozanov <nikolai.rozanov@gmail.com>,AGPL-3.0-only,27183,Reserved name - the MoonOceans Agent desktop app is published as 'moonoceans'
+2026-12-28T11:04:40Z,piddy,0.1.0,Agra Yuda <hub.agrayuda@gmail.com>,MIT,71974,Zero-dependency C99 PID controller library with Python ctypes binding and pure-Python fallback.
+2026-12-28T11:06:15Z,connective,0.14.0,Mohammad Raziei <mohammadraziei@gmail.com>,MIT,110440,"Helper for hybrid C++/Python projects: one project version, native dependencies, and type-dispatching Python classes from .pyi stubs"
+2026-12-28T11:06:22Z,crablet,0.1.0,,MIT,178443,Python SDK for Crablet: cloud Linux sandboxes for your agents
+2026-12-28T11:08:35Z,simpleresumerenderer,0.1.0,,,5788,Render a PDF resume from a LaTeX template and JSON data
+2026-12-28T11:08:49Z,spudnik-adapters,0.1.0,skhas,LicenseRef-Proprietary,117758,"Out-of-tree NautilusTrader adapters for retail FX/CFD platforms (cTrader, Match-Trader, TradeLocker)"
+2026-12-28T11:10:22Z,usequity,1.0.0,,Apache-2.0,1544757,"Open-source, local CRSP & Compustat alternative on DuckDB and DuckLake — survivorship-bias-free, point-in-time US equity data for Python, SQL, and AI agents (MCP)."
+2026-12-28T11:11:34Z,openbb-usequity,1.0.0,,Apache-2.0,16716,OpenBB provider that reads a local USEquity lake
+2026-12-28T11:11:34Z,usequity-yahoo,1.0.0,,Apache-2.0,25675,"Yahoo Finance as a usequity source: a watchlist's daily bars, splits and dividends, unofficial"
+2026-12-28T11:12:25Z,g1-practice-test,1.0.0,G1 Practice Test,MIT,51215,"Build and score Ontario G1-style practice tests (20 road signs + 20 rules of the road) from an original 120-question bank, with section scores against the 80% mark."
+2026-12-28T11:13:00Z,fsp-datamodel-system-topology,0.0.0,Vector Informatik GmbH,,1361,This is currently a placeholder only. Please contact www.vector.de to obtain a fully functional version.
+2026-12-28T11:13:02Z,fsp-datamodel-timesync-client,0.0.0,Vector Informatik GmbH,,1361,This is currently a placeholder only. Please contact www.vector.de to obtain a fully functional version.
+2026-12-28T11:13:04Z,fsp-datamodel-timesync-daemon,0.0.0,Vector Informatik GmbH,,1360,This is currently a placeholder only. Please contact www.vector.de to obtain a fully functional version.
+2026-12-28T11:13:05Z,fsp-datamodel-tlsif,0.0.0,Vector Informatik GmbH,,1272,This is currently a placeholder only. Please contact www.vector.de to obtain a fully functional version.
+2026-12-28T11:14:50Z,pynteracta-dtm,0.2.0,Simone Dalla,Apache-2.0,328481,Unofficial third-party Python client (library + CLI) for the Interacta BigQuery datamart.
+2026-12-28T11:15:06Z,pumpwood-deploy-crawler-apitube,0.0.1,André Andrade Baceti,BSD-3-Clause License,23746,Package to assist deploy Pumpwood Crawler APITube on K8s
+2026-12-28T11:15:27Z,mechcalc-mcp,0.2.0,,MIT,2975863,"212 deterministic mechanical-design formulas (ball screws, servo sizing, bearings, pneumatics, fluids, beams, shafts, fatigue, gears, belts, chains, springs, fits, brakes...) with calculation sheets…"
+2026-12-28T11:15:31Z,pumpwood-deploy-crawler-bitfinex,0.0.1,André Andrade Baceti,BSD-3-Clause License,23868,Package to assist deploy Pumpwood Crawler Bitfinex on K8s
+2026-12-28T11:15:44Z,mooha,0.3.0,PowerNible,MIT,345134,"Group chat with several local AI agents, powered by Ollama. They can read and edit files in a folder you choose, and ask first."
+2026-12-28T11:18:04Z,mold-humidity-risk,1.0.0,"""Ft. Lauderdale Mold Remediation"" <support@ftlauderdalemoldremediation.com>",MIT,12603,"Indoor dew point, mold growth risk band, condensation margin, and dehumidifier sizing calculator."
