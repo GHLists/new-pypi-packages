@@ -1,0 +1,35 @@
+created_at,package,version,author,license,size,summary
+2026-12-28T09:21:36Z,tabletennisapi,1.0.0,Table Tennis API,MIT,40033,"Official Python client for the Table Tennis API: table tennis results, game scores, live scores, points, draws, world rankings, players and head to head."
+2026-12-28T09:21:48Z,llm-atmorouter,0.1.0,AtmoRouter <admin@atmorouter.dev>,MIT,13235,LLM plugin for models available through AtmoRouter
+2026-12-28T09:21:51Z,atmorouter-haystack,0.1.0,AtmoRouter <admin@atmorouter.dev>,MIT,15136,Haystack chat generator for the AtmoRouter OpenAI-compatible API.
+2026-12-28T09:24:06Z,dragonmcp,0.1.0,,Apache-2.0,6058118,A Dragonfly diagnostic MCP server
+2026-12-28T09:25:18Z,sgini,0.1.1,Hao Liang,MIT,20262,Spatial Gini Index for spherical latitude-longitude grids
+2026-12-28T09:26:41Z,mallops-py,0.2.0,,Apache-2.0,20505,Python SDK for the mallops std/external CLI contract v1
+2026-12-28T09:28:28Z,fira-cli,0.3.0,,,54630,"Connect to Fira tenants, manage courses and upload course assets from the command line."
+2026-12-28T09:31:24Z,resume-automation,0.4.2,,GPL-3.0-only,60106,Cross-platform scheduled resume updates for job portals
+2026-12-28T09:32:36Z,fira-cli-skill,0.3.0,,,63433,Install the Fira CLI skill for Codex.
+2026-12-28T09:36:57Z,funcaway,0.1.0,u-haru,MIT,99738,"Run Python functions, modules and scripts on another machine, over SSH or in a container"
+2026-12-28T09:39:10Z,calculatepac,1.0.0,YOUR NAME <you@example.com>,MIT,10995,轻量级纯 Python 数值计算工具库：阶乘、最大公约数、最小公倍数、均值/方差/标准差/中位数与二分法求根
+2026-12-28T09:39:17Z,ovos-skill-kitchen-basics,0.1.0a1,emkay-voice,Apache-2.0,551498,"The plain, everyday recipes, what goes in them, and what to use instead when something is missing. Made for Emkay, works on any OpenVoiceOS."
+2026-12-28T09:39:31Z,zerez,0.0.1,,MIT OR Apache-2.0,12843,"ZEREZ for Python: the German register of unit and component certificates, and the proofs a generating plant needs under NELEV"
+2026-12-28T09:40:18Z,meydan,0.110.0,pehlivan.ai,Apache-2.0,778670,"Primitives for running instances of personal and planning agents that coordinate people, one-to-one and in groups."
+2026-12-28T09:40:49Z,eth-abi-impact,0.1.0,eth-abi-impact contributors,MIT,31845,Find the Python lines that break when an Ethereum contract's event ABI changes
+2026-12-28T09:41:16Z,eth-log-audit,0.1.0,eth-log-audit contributors,MIT,27228,"Find missing, duplicated or altered Ethereum event rows by checking an export against receipts"
+2026-12-28T09:42:49Z,memoquay,0.1.1,kirie123,MIT,17766141,"Local Markdown memory, source-linked search and a read-only by default MCP server for AI assistants"
+2026-12-28T09:43:25Z,unifi-unofficial-sdk,0.1.0,,MIT,195351,Community SDK for the official UniFi APIs. Not affiliated with Ubiquiti.
+2026-12-28T09:44:41Z,ovos-skill-cooking-practice,0.1.0a1,emkay-voice,Apache-2.0,371225,"Practise everyday food knowledge: what goes in the plain dishes, what yeast does, and what replaces what. Made for Emkay, works on any OpenVoiceOS."
+2026-12-28T09:49:50Z,fastapi-heimdall,0.1.0,Achyut Madhawan,MIT,97581,"Rate limiting for FastAPI: multiple identities per endpoint, lockouts, failure-only counting and shared budgets, atomic on Redis"
+2026-12-28T09:51:26Z,fingerprint-storage,0.1.0,,Apache-2.0,32458,Отпечаток СХД по файлам томов и LUN (seaf-storage-volumes/1)
+2026-12-28T09:52:50Z,stromkennzeichnung,0.0.1,,MIT OR Apache-2.0,13134,"German electricity labelling (Stromkennzeichnung, § 42 EnWG) for Python: company, product and residual energy mix, CO₂ and radioactive waste per kWh"
+2026-12-28T09:54:00Z,delin,0.1.0,tison <wander4096@gmail.com>,MIT OR Apache-2.0,36617,"Zero-dependency parser, canonical formatter, and JSON converter for Delin (.dln)"
+2026-12-28T09:57:07Z,basedpython-pygments,0.1.0,KotlinIsland,MIT,10166,a pygments lexer for basedpython
+2026-12-28T09:57:53Z,typed-gmx,0.1.0,Marcel Claramunt <marcel@tribulnation.com>,MIT,497056,"A fully typed, validated async client for the GMX API."
+2026-12-28T10:02:14Z,ashu-agentic-terminal,0.1.0,,,5218,An MCP which adds terminal capabilities to an angent
+2026-12-28T10:02:21Z,ithax-ml,0.2.0b1,Gravelaw,GPL-3.0-only,4196087,"Ithax-ML: a local low-code workbench for tabular data: explore, test, model, export and serve."
+2026-12-28T10:03:12Z,techassist,0.2.2,Om Tripathi,MIT,294030,"Local-first PC doctor and command safety layer (CLI, FastAPI, GitHub Action, and static web studio)."
+2026-12-28T10:04:34Z,Nick,0.1.0.dev0,Samarth,AGPL-3.0-or-later,961093,"NICK (No Information from Coming Knowledge): a trading-strategy language whose compiler rejects look-ahead bias, implementing the availability types of Fonseca (2026)."
+2026-12-28T10:05:39Z,frayed,0.1.0a1,Florian Natterer,MIT OR Apache-2.0,65180,Find thread-safety bugs in Python with the tests you already have
+2026-12-28T10:08:58Z,apple-health-ai-bridge,1.4.0,,Apache-2.0,3729531,Open-source receiver and read-only CLI/MCP package for Apple Health AI Bridge.
+2026-12-28T10:10:47Z,zsl-ai-cli,0.3.0,,MIT,47648,"Install and upgrade the AI workflow skills for requirement, design, task implementation and code review in a Git project"
+2026-12-28T10:10:55Z,easy-to-markdown,0.1.0,xuanjinliang,,144790,
+2026-12-28T10:16:41Z,provequote,0.1.0,Mohamed Menshawi,MIT,42606,Check that a quote is really on a web page and that the numbers in a claim match it. Reads pages safely (SSRF protection).
