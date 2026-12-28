@@ -1,0 +1,46 @@
+created_at,package,version,author,license,size,summary
+2026-12-28T15:18:37Z,hournull,0.1.0,David Kogan,Apache-2.0,938800,"Read-only access to security logs for AI agents, and a benchmark that grades how well they use it."
+2026-12-28T15:20:01Z,jobfishing-agent,0.8.0,,MIT,185822,"jobfishing MCP: application sessions plus local job discovery (crawl, score, recommend)"
+2026-12-28T15:22:39Z,nanoka-py,1.0.0,,,94864,"Typed async clients for Nanoka game data, starting with Honkai: Star Rail"
+2026-12-28T15:23:38Z,dwg-docx,0.1.0,SuigintouAi,"MIT License Copyright (c) 2026 SuigintouAi Permission is hereby granted, free of charge, to any per…",211847,"Embed DWG drawings with previews in DOCX files, extract drawings and resize objects on Windows."
+2026-12-28T15:24:49Z,pensero-litellm,0.1.0,Pensero,MIT,242647,"LiteLLM callback that sends tokens, cost, models and edited lines as OpenTelemetry log events"
+2026-12-28T15:25:15Z,qaz-lang,0.1.0,Nurseiit,MIT,77116,"Qaz: қазақша бағдарламалау тілі. A programming language with Kazakh keywords, its own autograd and a GPT written in it"
+2026-12-28T15:28:56Z,aster-client,1.4.0,,AGPL-3.0-or-later,20065,Python client for the Aster vector database
+2026-12-28T15:30:00Z,venvutils,0.1.0,Synapsia Cogotl,Apache-2.0,13022,Python Library for managing Virtual Environments
+2026-12-28T15:30:14Z,delay-gym,0.1.0,Jules Sintes,MIT,100211,"Constant observation, action and reward delays for Gymnasium and PettingZoo environments"
+2026-12-28T15:31:01Z,fpc-flask,0.1.1,Roger Padrell,,4789,Add your description here
+2026-12-28T15:31:02Z,fpc-py,0.1.0,Roger Padrell,,8302,Add your description here
+2026-12-28T15:32:37Z,moof,0.1.0,Samuel Keeley,MIT AND Unicode-3.0 AND ICU AND MPL-2.0,6418563,"NSPredicate, NSRegularExpression and other parts of Apple's Foundation, with the same answers that Apple's give"
+2026-12-28T15:32:43Z,parqscope,0.1.0,David Bustos,Apache-2.0,9786,"Visualize, compare, and CI-gate what SQL and dataframe engines actually download from Parquet files over HTTP."
+2026-12-28T15:32:49Z,corpusward,0.1.0,,LicenseRef-Proprietary,21038,Python client for the Corpusward API.
+2026-12-28T15:36:01Z,scietex.vxi11,0.2.0,Anton Bondarenko <bond.anton@gmail.com>,MIT,37360,Scietex VXI-11 client package
+2026-12-28T15:36:30Z,agent-toolguard-runtime,0.1.0,ZengYixin,MIT,176004,面向 LLM Agent 工具调用链的运行时检测与干预系统（状态机风险累积 + 锚点评分 + 白名单 + 审计）
+2026-12-28T15:36:40Z,knnect,0.1.0,Philipp Schlegel,GPL-3.0-or-later,1949516,"Neighbours, layouts and dendrograms for large sparse tables"
+2026-12-28T15:38:02Z,ovos-media-provider-radio,0.1.0a1,emkay-voice,Apache-2.0,104536,"""Play P1"": radio stations by their name, for OpenVoiceOS' media player. The stations come from small providers, one for each source, and from you. Made for Emkay, works on any OpenVoiceOS"
+2026-12-28T15:40:48Z,pyswark,0.1.20261228153936,pyt3r,MIT,1441531,"Python swiss army knife for serialization, unified I/O, data catalogs, and workflows."
+2026-12-28T15:44:37Z,menu-ussd,0.1.0,Gilles MEDENOU,MIT,39536,"Décrire un menu USSD en YAML ou en JSON, trouver ses défauts (182 caractères, impasses, boucles, délais) et l'essayer sans code court. Zéro dépendance."
+2026-12-28T15:45:03Z,tontine-calcul,0.1.0,Gilles MEDENOU,MIT,36402,"Moteur de tontine rotative : ordre fixe, tirage à graine ou enchères, pénalités, défauts, avantage du premier servi. Montants entiers en FCFA, zéro dépendance."
+2026-12-28T15:46:22Z,tidyspan,0.1.0,,MIT,6655,Merge overlapping intervals and compute spans
+2026-12-28T15:47:48Z,scribist-sdk,0.1.0,,MIT,23675,"Create ScribistIQ books from your server: start a book, follow it, get the PDF, and check signed events."
+2026-12-28T15:48:34Z,dispositionEffect,1.0.2,"Lorenzo Mazzucchelli, Marco Zanotti",MIT,1505500,Analysis of the disposition effect on financial portfolios
+2026-12-28T15:48:49Z,molumi,0.1.0,Luis Walter,MIT,49469257,Molecular structure viewer
+2026-12-28T15:53:34Z,asdkg,0.2.0,,,239064,"Build an autism knowledge graph from PubMed abstracts or your own papers: extraction, concept IDs, LLM checks and export"
+2026-12-28T15:53:45Z,fivelaverify,1.0.0,5LA Cloud <admin@new5la.com>,MIT,10747,Zero-dependency server-side SDK for 5laVerify captcha token validation.
+2026-12-28T15:55:11Z,ryan-core,26.12.28.1,,SUL-1.0,63580,"Unit conversion, validation, file handling, ensemble statistics and process support"
+2026-12-28T15:55:33Z,garmin-ssf,0.1.2,,,104471,Fill SSF training plans with Garmin Connect results
+2026-12-28T15:57:14Z,growwithai-website-connector,1.0.0,,MIT,33626,"Official GrowWithAI Custom Website Connector SDK for Python, FastAPI, and Django implementing Protocol v1."
+2026-12-28T15:58:14Z,ryan-hydrology,26.12.28.1,,SUL-1.0,165075,"Regional flood estimates, rainfall inputs, storms and closure calculations"
+2026-12-28T15:58:16Z,ryan-crossings,26.12.28.1,,SUL-1.0,86901,"Culvert alternatives, uncertainty, floodway assessment and solver adapters"
+2026-12-28T16:03:41Z,bse-hpc-run,0.3.1,Mifra Burneo,MIT,63665,"Run a command, log what the machine did. Self-check and evidence harness for the BSE course Cloud and High Performance Computing (26D025)."
+2026-12-28T16:05:04Z,dockenv-check,0.1.0,Temur Adilbekov <temuradilbekov468@gmail.com>,MIT,54112,"Audit .env, .env.example and Docker Compose files for missing variables, drift, duplicate keys and leaked secrets."
+2026-12-28T16:06:46Z,proxyscore,0.2.0,Michael,MIT,312667,"Construct, validate, and monitor proxy scores for latent business constructs - for when the business needs a number for something it cannot directly observe."
+2026-12-28T16:07:32Z,bfftools,2.3.0,Manuel Rueda <manuel.rueda@cnag.eu>,GPL-3.0-or-later,8239166,Convert and validate Beacon Friendly Format (BFF) data for Beacon v2
+2026-12-28T16:07:44Z,khatkhan,1.0.0,Reza Roustaei,Apache-2.0,461903,"Free, small, private text recognition for printed Persian"
+2026-12-28T16:07:58Z,groq-term,0.1.0,groq-term contributors,MIT,25475,A polished terminal chat client for Groq models
+2026-12-28T16:09:00Z,typed-phoenix,0.1.0,Marcel Claramunt <marcel@tribulnation.com>,MIT,342147,"A fully typed, validated async client for the Phoenix API."
+2026-12-28T16:09:25Z,niobium-sdk,0.0.0,"Niobium Microsystems, Inc.",Apache-2.0,1659,"Placeholder for Niobium's SDK, which is not released yet"
+2026-12-28T16:13:31Z,toolparity,0.1.0,,MIT,93293,Contract tests that keep an application's REST API and MCP tools consistent.
+2026-12-28T16:14:33Z,dockwall,0.1.0,Shiv Jani,MIT,58863,What UFW says vs what Docker actually published — read-only exposure scan for Docker hosts
+2026-12-28T16:16:33Z,mapcli,1.9.3,"""INCE.io ltd"" <support@map.audio>",LicenseRef-MAP-Audio-EULA,74332285,"Terminal, background daemon and AI agent tools"
+2026-12-28T16:17:00Z,honkdb,0.1.0,Alexander Tyagunov,Apache-2.0,157051,"Client for a HonkDB server, with a sync and an async interface"
+2026-12-28T16:18:36Z,pdfblood,0.2.0,Omar Hernandez,MIT,17349974,"Read PDFs from Python and the command line: text, words, tables, Markdown, and what needs OCR"
