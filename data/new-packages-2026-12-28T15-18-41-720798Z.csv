@@ -1,0 +1,56 @@
+created_at,package,version,author,license,size,summary
+2026-12-28T14:05:19Z,hust-u2-cohort,0.2.0,,,45120,Synchronous InternLumina-U2 text scheduling and exact-length prefill graphs on Ascend
+2026-12-28T14:19:13Z,opengo,0.11.0,,MIT,1308452,"A coding agent for your terminal and browser, on a free local model or any cloud model, that proves its bug fixes"
+2026-12-28T14:21:54Z,ninjutsu,0.0.1,,MIT,8934,Toolkit for tabular machine learning competitions
+2026-12-28T14:22:08Z,kinjutsu,0.0.1,,MIT,8524,The forbidden technique: small AutoML for tabular data
+2026-12-28T14:22:36Z,sigma-uncertainty,1.0.1,Ramon Obdam,MIT,137666,Measurement uncertainty calculations using Sigma
+2026-12-28T14:22:49Z,chemilva,0.1.0,"""Kentaro Tanabe (kent-tokyo)"" <kent-tokyo@users.noreply.github.com>",MIT OR Apache-2.0,34598420,"Offline SDS, GHS, chemical regulation and mixture screening (not a compliance decision)"
+2026-12-28T14:23:07Z,survprice,0.1.0a1,Egor Tishchenko,MIT,12380,Price elasticity through survival analysis for analysts and AI agents
+2026-12-28T14:23:38Z,neo-rife,0.2.0,CyanKe,MIT,1050528,"Zero-PyTorch, Zero-CuPy RIFE video frame interpolation engine (NVIDIA TensorRT FP16 + CUDA Graph & Apple Silicon native Metal/MPSGraph; Python SDK, CLI, and ComfyUI custom node)."
+2026-12-28T14:24:08Z,tikiapi,0.1.0,TikiAPI <noreply@tikiapi.com>,MIT,55691,"Official Python client for TikiAPI: a cheaper video generation API for Seedance, Kling, Wan, Gemini Omni and more, plus images, music and text."
+2026-12-28T14:24:39Z,sopsproof,1.0.0,,MIT,33793,"Checks a repository that uses SOPS without any key: what is not encrypted, who can read it, what .sops.yaml gets wrong"
+2026-12-28T14:24:52Z,costshape,1.0.0,,MIT,26677,"Shows what makes a Terraform plan cost more, without prices, an account or network"
+2026-12-28T14:25:58Z,torch-qpu,0.1.0,,,55322,QUBO training backend for PyTorch
+2026-12-28T14:26:53Z,pydocwarden,0.1.0,Yogesh Dewangan,MIT,436117,"Local-first AI Python documentation generator, AST drift detector, and web dashboard powered by Ollama."
+2026-12-28T14:27:44Z,stackemic-fastmcp-relay,2.0.0,Lunistic Labs,MPL-2.0,3553295,Native stdio relay for installed Stackemic MCP servers
+2026-12-28T14:30:24Z,ondesk,0.1.1,,MIT,1433701,"Keep each project's links, logins, notes and prompts in one place. Free and offline."
+2026-12-28T14:33:40Z,gpu-utilizer,0.2.0b1,GPU Utilizer contributors,MIT,1658956,Redis-backed GPU jobs with dynamic batching and model-aware scheduling
+2026-12-28T14:36:23Z,crawlora-mercari,0.1.0,Crawlora,MIT,45009,"Python client for Crawlora's hosted Mercari API. Access public marketplace search, item details, categories and search suggestions."
+2026-12-28T14:36:34Z,crawlora-shop-app,0.1.0,Crawlora,MIT,53869,"Python client for Crawlora's hosted Shop.app API. Access cross-merchant product discovery, variants, reviews, shops and collections."
+2026-12-28T14:37:18Z,unstarv,0.1.0a1,,Apache-2.0,55057,Diagnose why a GPU waits for data in PyTorch training.
+2026-12-28T14:37:22Z,jumeau,0.1.0,Gilles MEDENOU,MIT,31005,"Retrouver les fiches en double quand un même nom s'écrit de plusieurs façons : noms béninois, inversions, fautes de saisie."
+2026-12-28T14:37:23Z,sieve-recall,0.1.0,Kai IWASAKI,MIT,64974,"Local memory for AI work: design decisions and session checkpoints in one SQLite database, with human review and note drift observation"
+2026-12-28T14:39:02Z,kya-check,0.1.0,,MIT,84893,"Ask AI agents for proof before a route or an action runs: who the agent is, its owner's approval, or a person's signed permission. For FastAPI, Flask or one call inside your code. No dependencies."
+2026-12-28T14:39:15Z,damier,0.1.0,Gilles MEDENOU,MIT,37937,"Construire l'emploi du temps d'un établissement scolaire sans conflit, en une minute, depuis des fichiers CSV."
+2026-12-28T14:39:41Z,graphrag-rt,0.2.0,,Apache-2.0,61894,"Real-time incremental graph-vector RAG engine: paragraph-diff re-indexing, temporal versioning, hybrid BM25/cosine/PageRank retrieval, tamper-evident audit."
+2026-12-28T14:41:20Z,agent-harness-tax,0.1.0,Jacob Jiang,MIT,49955,"Estimate the static per-turn Harness Token Tax of a coding-agent repo: rule files, MCP tool schemas, cache-busting prefixes, and monthly cost."
+2026-12-28T14:42:29Z,rofyk,0.2.0,Fabian Winter <5821180+fdw@users.noreply.github.com>,MIT,49871,Rofi frontend for ykman
+2026-12-28T14:45:16Z,rschunk,0.1.0,awanmh,MIT,12708421,High-performance Pre-LLM Privacy Sanitizer & Text Chunking Engine built in Rust (PyO3 + Rayon)
+2026-12-28T14:46:48Z,django-oracle11,0.1.0,Christian González <christian.gonzalez@nerdocs.at>,MIT,28977,Django database backend for legacy Oracle Database 11.2 (read-only friendly)
+2026-12-28T14:56:13Z,python-cepat,0.1.0,Zubir Jamal,MIT,13367,Asynchronous Python client for Selangor CEPat (Citizen E-Payment) API
+2026-12-28T14:56:24Z,waylink-kernel,0.0.0,,Apache-2.0,10592,Placeholder for the Waylink framework's kernel package. The first release follows.
+2026-12-28T14:56:38Z,waylink-distro,0.0.0,,Apache-2.0,10603,Placeholder for the Waylink framework's distro package. The first release follows.
+2026-12-28T14:56:39Z,waylink-apps,0.0.0,,Apache-2.0,10570,Placeholder for the Waylink framework's apps package. The first release follows.
+2026-12-28T14:57:36Z,massnaijaz-braid,0.1.0,Massna Ijaz,MIT,6228285,"Feature fusion and model ensembles in Python: picks the networks that help, joins them into one classifier, and tells whether the gain over the best single network is real. By Massna Ijaz."
+2026-12-28T14:58:09Z,freefermions,0.4.3,Alessandro Santini,MIT,47728,"Ground states, correlations and quench dynamics of free-fermion spin chains"
+2026-12-28T15:00:50Z,easydb391bydebesh,0.1.0,Debesh Halder,MIT,11024,Python SDK for the EasyDB database service
+2026-12-28T15:02:04Z,llm-nodewatch,0.3.0,Lucas Servi <lucasservi@gmail.com>,MIT,226521,"Per-node token, cost and latency tracking for LangGraph agents. One SQLite file, no infrastructure."
+2026-12-28T15:03:22Z,stedra,0.1.2,,MIT License Copyright (c) 2026 Miguel Gaspar <miguel.ferreira.gaspar@gmail.com> (https://github.com…,797854,"stedra: spec-driven development workflows for coding engines, with traceability and cost tracking"
+2026-12-28T15:03:59Z,anyall,0.1.0rc0,Valentin Calomme,MIT,101866,Hobby project: find a good order for the checks in all and any.
+2026-12-28T15:05:30Z,nfkn,0.1.0,Vitaliy Kolodyazhniy,MIT,78438,Neuro-fuzzy Kolmogorov's networks in PyTorch with a scikit-learn interface
+2026-12-28T15:06:17Z,squarewheel,0.0.1,Zongjian Li,Apache-2.0,2553957,Shared foundations for some Python projects.
+2026-12-28T15:06:18Z,stellaloom,0.0.1,Zongjian Li,Apache-2.0,1685661,The Python SDK for jobs run by the Stellaloom job scheduler.
+2026-12-28T15:06:20Z,magistery,0.0.1,Zongjian Li,Apache-2.0,8236133,An elastic distributed computing framework.
+2026-12-28T15:06:22Z,calibre-web-automated,5.0.0,CrocodileStick,GPLv3+,22833399,Calibre-Web but Automated and with Many New Features! Fully automate and simplify your eBook set up!
+2026-12-28T15:07:04Z,langchain-varvo,0.1.0,,Apache-2.0,15011,"Varvo, disk-native memory for AI agents, as a LangChain vector store"
+2026-12-28T15:07:05Z,llama-index-vector-stores-varvo,0.1.0,,Apache-2.0,17383,"Varvo, disk-native memory for AI agents, as a LlamaIndex vector store and chat store"
+2026-12-28T15:07:59Z,snipplot,0.1.0,Mattia Mangia,MIT AND OFL-1.1,3758582,"Charts made of cut paper: bars, lines and dots as SVG, PNG, GIF or MP4"
+2026-12-28T15:08:22Z,frontroom,0.1.0b1,Vasil Vangelovski,MIT AND BSD-2-Clause AND 0BSD AND OFL-1.1,858740,Data-driven websites with Wagtail for the pages and Django Backroom for the data
+2026-12-28T15:10:20Z,chronos-sdk,1.1.0,,MIT,15781,"Python client and worker SDK for Chronos, a durable workflow engine on Postgres"
+2026-12-28T15:10:22Z,gaia-dr4-rv-vet,0.1.9,Kartik Hulmukh,MIT,301053,Deterministic radial-velocity self-consistency veto and ESA CDN Parquet shard locator for Gaia DR4 astrometric orbits.
+2026-12-28T15:10:56Z,visionparity,0.0.1,"Ege Izgi, Efe Izgi",MIT,4372,Detect preprocessing mismatches between training and deployment in computer vision models.
+2026-12-28T15:11:14Z,mathpluspy,0.6.0,MATH+ contributors,MIT,18130,"MATH+ is like the normal math thing in the Python console, but now with more mathematical functions, and a 2D graphing calculator."
+2026-12-28T15:12:25Z,desmic,0.1.0,,MIT OR Apache-2.0,1682261,Editable parametric plates with Arris solid geometry and Estema regeneration
+2026-12-28T15:15:27Z,dwh-data-profiler,0.3.0,,,20941,Daily coverage and business metrics for PostgreSQL data marts
+2026-12-28T15:15:52Z,eval52,1.0.0,ISTC,MIT,24677,"Poker hand scoring for any number of cards, up to the whole deck"
+2026-12-28T15:17:21Z,celltide,0.3.1,,GPL-3.0-or-later,2762322,A multiplayer cellular automata game with local programmable species
