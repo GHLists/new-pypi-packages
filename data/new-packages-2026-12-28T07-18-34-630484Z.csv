@@ -1,0 +1,31 @@
+created_at,package,version,author,license,size,summary
+2026-12-28T06:24:25Z,agent-healer,0.5.0,,MIT,17344,Record agent and tool calls in Python for replay with the Agent Healer CLI
+2026-12-28T06:25:00Z,charutils,0.1.0,姚玲 <example@example.com>,MIT,4836,一个轻量级的字符与文本处理工具包
+2026-12-28T06:25:44Z,memowagon,1.0.0,,MIT,51599085,"Share project history across Claude Code, Codex and local models. Review changes and run tests in one local console and MCP server."
+2026-12-28T06:33:38Z,khokey-sdk,0.1.1,KHO KEY,MIT,45759,KHO KEY runtime licensing client
+2026-12-28T06:33:39Z,molrs,0.1.0,Nobuya Tanaka,MIT,11320596,Python interface for the molrs Rust cheminformatics library
+2026-12-28T06:34:16Z,cordiskit,0.1.0,bitswall,MIT,48746,"A Python implementation of Cordis, a meta-framework of spatiotemporal composability"
+2026-12-28T06:36:07Z,mns-enum,1.0.0.0,,,5843,
+2026-12-28T06:36:58Z,uca-lemma-soc,0.1.0,XS-MLVP <unitychip@bosc.ac.cn>,Apache-2.0,369039,"Clean-room Tier-1 CPU, cache, interconnect, ISA, and SoC constraint lemma packs and skills for UCAgent / ToffeeUT"
+2026-12-28T06:37:17Z,uca-lemma-riscv-spec,0.1.0,XS-MLVP <unitychip@bosc.ac.cn>,CC-BY-4.0,27607567,Optional CC-BY-4.0 official RISC-V specification PDF reference bundle and skill for UCAgent / ToffeeUT
+2026-12-28T06:39:25Z,docforge-py,0.1.0,元极恒一 · 火斗云智AIOS,Apache-2.0,17613,文档锻造算子包：6 种内置模板 + JSON 内容注入 + Markdown/HTML/JSON 多格式导出 + 自动确权（DID + Ω溯源 + SHA256 内容哈希）
+2026-12-28T06:41:33Z,blood-bindgen,0.4.0,,MIT,213211,Generate Blood bindings from a C header and check them against C
+2026-12-28T06:48:31Z,sindreqtstyle,0.1.0,,,10748739,Reversible application-wide themes for PySide6 and PyQt5 widgets.
+2026-12-28T06:48:54Z,AllTick-Real-time-Market-Data-API,0.1.1,AllTick,MIT,64593,"Official AllTick Python SDK for read-only real-time and historical quotes, K-lines, and order books across stocks, forex, crypto, commodities, and indices via REST and WebSocket."
+2026-12-28T06:55:09Z,haql-pyres,0.1.0,haql,"MIT License Copyright (c) 2026 haql (https://github.com/haql-lab) Permission is hereby granted, fre…",42896,"Single-cell reservoir modelling — material balance, pressure dynamics, CO₂/H₂ storage"
+2026-12-28T06:55:16Z,indian-medicine-graph,0.1.0,Nitin Kain,MIT AND CC-BY-4.0,8176504,"Compare two Indian medicine brands by name: same ingredients, strength and form, and the price gap."
+2026-12-28T06:55:18Z,graphaxis,0.3.0,Dim Works,,15037589,"Cartesian, graph-indexed, zero-diffusion graphics engine for LLMs with GPU/CPU dual backends and multi-channel outputs"
+2026-12-28T06:55:20Z,haql-moho,0.1.0,haql,"MIT License Copyright (c) 2026 haql (https://github.com/haql-lab) Permission is hereby granted, fre…",25480,Gravity & Magnetic Potential-Fields Inversion Toolkit
+2026-12-28T06:55:23Z,haql-insight,0.2.0,haql,MIT,58609,Pipeline Data Intelligence — Anomaly Detection & Pattern Recognition
+2026-12-28T06:55:29Z,haql-rs,0.1.6,haql,"MIT License Copyright (c) 2026 haql (https://github.com/haql-lab) Permission is hereby granted, fre…",478373,"Physics-informed neural network reservoir simulator (C++20, zero-dependency)"
+2026-12-28T06:56:27Z,feed-qec,0.2.0,"Mingxin He, Chao Xu",MIT,15928898,"FEED, the free energy estimator for decoding, for quantum error correction"
+2026-12-28T06:58:00Z,unknot,0.2.0,G B Abhilash <gbabhi125@gmail.com>,MIT,504902,"See where your AI agent went wrong, change that step, and run it again from there. No code changes."
+2026-12-28T06:59:03Z,manual-bilibili-loop,0.1.0,GGN_2015,MIT,125368,"Supervised, online-only Bilibili playlist playback with a CLI, Python API and desktop UI"
+2026-12-28T07:01:18Z,verilox,0.0.2,,Apache-2.0,15401751,"Verilog and SystemVerilog parser, elaborator and dataflow analyzer, a modern Pyverilog alternative"
+2026-12-28T07:03:31Z,punchy,0.1.0,Sarvesh Madullapalli,MIT,289836,"Peer-to-peer links between any two Python programs: NAT hole punching, every direct-connection method raced at once, and an encrypted async data layer"
+2026-12-28T07:03:53Z,xpx,0.1.0,,MIT,28124094,Fast native Python analyzer written in Rust on Astral's parser and semantic crates.
+2026-12-28T07:04:11Z,konomanoasa-tree-sitter-ghexpr,0.1.0,,MIT,113365,Tree-sitter grammars for GitHub Actions expressions.
+2026-12-28T07:04:32Z,project-brain-memory,1.2.0,,MIT,99358,"Portable, branch-scoped project memory"
+2026-12-28T07:06:36Z,aioasr,0.2.0,AYMEN A <let.me.code.safe@gmail.com>,GPL-3.0-or-later,8665270,"Async, on-device speech recognition for Python using tinyasr."
+2026-12-28T07:14:58Z,bimpolars,0.1.0,Joost Gevaert <dev@joost.engineer>,Apache-2.0,269001,Building Information Models in polars DataFrames with geometry columns
+2026-12-28T07:15:20Z,paxeer-xdk,0.0.0,Sidiora Labs Inc.,,1464,"Name held for the Paxeer XDK by Sidiora Labs. In preparation, contains no working code yet."
