@@ -1,48 +1,48 @@
 {
   "list": {
-    "count": 64,
-    "from": "2026-12-28T19:21:41.520106Z",
-    "path": "data/new-packages-2026-12-28T20-18-42-59792Z.csv",
-    "to": "2026-12-28T20:18:42.59792Z"
+    "count": 47,
+    "from": "2026-12-28T20:18:42.59792Z",
+    "path": "data/new-packages-2026-12-28T21-20-26-226863Z.csv",
+    "to": "2026-12-28T21:20:26.226863Z"
   },
   "pending": [
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-28T19:49:24Z",
       "package": "81bx",
       "since": "2026-12-28T19:21:41.520106Z",
       "version": "1.0.0"
     },
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-28T19:15:50Z",
       "package": "PYPI_PAMI",
       "since": "2026-12-28T18:19:32.390191Z",
       "version": null
     },
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-28T17:24:35Z",
       "package": "hfcreance",
       "since": "2026-12-28T17:19:23.777828Z",
       "version": null
     },
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-28T18:31:10Z",
       "package": "litellm-agent-mcp",
       "since": "2026-12-28T18:19:32.390191Z",
       "version": null
     },
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-28T17:26:28Z",
       "package": "reagnt-bio",
       "since": "2026-12-28T17:19:23.777828Z",
       "version": null
     }
   ],
-  "serial": 45881706,
+  "serial": 45884139,
   "source_truncated": false,
-  "window": "2026-12-28T20:18:42.59792Z"
+  "window": "2026-12-28T21:20:26.226863Z"
 }

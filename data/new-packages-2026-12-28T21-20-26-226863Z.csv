@@ -1,0 +1,48 @@
+created_at,package,version,author,license,size,summary
+2026-12-28T20:19:25Z,goe-connect,0.1.0,HairingX,MIT,67172,"Async library for go-e EV chargers: what the charger is doing, when it means to charge and every value it has - over its local HTTP API."
+2026-12-28T20:22:12Z,ovos-tv-provider-voa,0.1.0a1,emkay-voice,Apache-2.0,190476,"Voice of America's television, live, for ovos-media-provider-tv. Says who is behind it, and is off until you have read that and turn it on."
+2026-12-28T20:25:21Z,spatial-trees,0.1.5,Matt Piekenbrock <matt.piekenbrock@gmail.com>,,8675135,"Spatial, metric, and ordered indexing trees backed by a pure-Rust core."
+2026-12-28T20:26:01Z,legal-function-os,0.5.1,Sebastian Förste,MIT,645461,"How an in-house legal team runs: intake, risk bands, routing, SLAs, approvals and a board-ready report, from tested rules with no LLM in the decision path. Synthetic data only."
+2026-12-28T20:26:53Z,chronoweave,0.0.1,KiroByte LLC,LicenseRef-Proprietary,4387,"Web data for AI agents, with history. Early release: fetch a page and fingerprint its content."
+2026-12-28T20:30:25Z,inferry,0.1.0,Lord Smaug,MIT,152719,Router and GPU scheduler for local inference engines
+2026-12-28T20:30:37Z,bayaz,0.1.0,Deven Mistry,,321780,A local-first Urdu poetry and listening notebook
+2026-12-28T20:30:39Z,bisos.netbox,0.1,Mohsen Banan,AGPL,56498,bisos.netbox: NetBox (DCIM/IPAM) via BISOS Capability Bundles
+2026-12-28T20:32:38Z,rwdeploytools,0.1.0,,Apache-2.0,82774,"Python tools for Terraform provisioning, verified SSH, and deployment transfers"
+2026-12-28T20:33:39Z,somatic-biopsy,0.2.0,Somatic Security <contact@somatic-security.com>,Apache-2.0,173431,"Pre-execution static security scanner for local AI models (GGUF/Pickle), Ollama Modelfiles, MCP configs, and agent instruction files."
+2026-12-28T20:34:35Z,web-prompt-guard,0.1.0,TJ NOVA LTD <info@tjnovaltd.com>,MIT,22324,"Zero-dependency indirect prompt-injection sanitizer for AI agents: strips hidden CSS/HTML comment traps, invisible Unicode tag smuggling, and bilingual LLM hijack directives (CLI + Python API + Stdio…"
+2026-12-28T20:35:22Z,yoda-studio,3.1.0,"""A. Kerem Uysal"" <info@keremuysal.com>",MIT,470155,"Open-source biomolecular 3D visualization, structural bioinformatics, docking, and trajectory analysis studio."
+2026-12-28T20:35:23Z,ahold,0.0.0a0,Frontmatter <innovative.fowler@mask.pro.fmtr.dev>,,900,Coming soon
+2026-12-28T20:36:33Z,playwright-utils-python,0.1.0,Murat Ozcan,Apache-2.0,74348,API test utilities for Playwright Python and pytest
+2026-12-28T20:36:58Z,behavior2jsonl,0.1.0,Komal Sharan,MIT,28080,Zero-boilerplate synthetic QA JSONL generator for LLM fine-tuning from a plain-English behavior rule.
+2026-12-28T20:37:17Z,sluicestream,0.0.1,Echelon One,MIT,6309,Sluice by Echelon One — Python SDK for freshness-guarded real-time Streamhouse context and AI agent endpoints.
+2026-12-28T20:37:35Z,rlgym-lab,0.0.1,,GPL-3.0-or-later,28437,"A desktop app for understanding RLGym agents, built from pip-installable plugins."
+2026-12-28T20:38:03Z,verhulst,0.3.0,Michael Bagalman,MIT,143296,"Estimate whether a positive growing time series is accelerating, steady, or leveling off."
+2026-12-28T20:38:33Z,clewkit,0.1.1,,,864880,Stitch human-written UI scenarios into guided paths for AI-driven UIs.
+2026-12-28T20:39:06Z,lunarsfs,0.3.0,LunarSFS Contributors,MIT,254749,"Differentiable lunar photometric stereo, ShadowCam PSR radiosity, and sub-meter 3D reconstruction in PyTorch (MPS / CUDA / CPU)."
+2026-12-28T20:39:54Z,dummy-matrix,1.0.0,Hyromy,MIT,14520,Pure-Python algebraic matrix operations
+2026-12-28T20:44:43Z,spend-envelope,0.1.0,Jashvitha <jashvitha1917@gmail.com>,MIT,83144,"A spend envelope for AI agents: dry run, human approval bound to exact IDs and amounts, idempotent commit."
+2026-12-28T20:46:53Z,qivot,0.2.0,,Apache-2.0,327045,Vendor-neutral reliability and execution intelligence for quantum workloads (V1: Quantum CI).
+2026-12-28T20:50:48Z,imainet,1.0.0,Thieu,MIT,614702,IMAINET: An Immune Algorithm-Inspired Neural Network Framework for Machine Learning
+2026-12-28T20:54:53Z,slimtui,0.0.1,,MIT,506931,
+2026-12-28T20:55:40Z,codechronicle-mcp,0.1.0,CodeChronicle <support@codechronicle.ca>,MIT,16904,Official Model Context Protocol (MCP) server for CodeChronicle historical Canadian Building Code search.
+2026-12-28T20:57:05Z,email-validation-flask,1.1.7,"""email-validation.org"" <support@email-validation.org>",MIT,44838,"Flask extension, WTForms validator and JSON-route check for email-validation.org: refuses addresses that cannot receive email."
+2026-12-28T20:57:08Z,email-validation-django,0.2.8,"""email-validation.org"" <support@email-validation.org>",MIT,33641,Django validator and form fields for email-validation.org: rejects undeliverable addresses in forms.
+2026-12-28T20:57:10Z,email-validation-fastapi,1.1.7,"""email-validation.org"" <support@email-validation.org>",MIT,51362,FastAPI field type and dependency for email-validation.org: refuses addresses that cannot receive email.
+2026-12-28T20:57:12Z,email-validation-wagtail,0.1.1,"""email-validation.org"" <support@email-validation.org>",MIT,17333,Wagtail form builder for email-validation.org: form pages refuse addresses that cannot receive email.
+2026-12-28T20:57:20Z,beehaus,1.1.0,Beehaus <hello@beehaus.dev>,Apache-2.0,4185561,"Lets your coding agent search your old chats. Runs only on your computer, with no network code."
+2026-12-28T20:59:30Z,lupaxa-exitpoint,0.1.0,The Lupaxa Project <info@thelupaxaproject.org>,MIT,1914523,"Coordinate application shutdown, resource cleanup, and dependency-aware termination."
+2026-12-28T21:00:19Z,charon-io,0.1.1,,MIT OR Apache-2.0,82087907,Completion-based system calls
+2026-12-28T21:00:26Z,geoverio,0.1.1,GeoVerio,MIT,9848,"GeoVerio IP, US address, sales tax and payroll API client"
+2026-12-28T21:01:25Z,stock-message,1.0.0,Grothen,MIT,7229,Stock rows <-> WhatsApp/Telegram/SMS messages grouped by store. Parse chat stock messages back into rows or CSV.
+2026-12-28T21:01:33Z,tidyfields-catalog,0.1.1,,"MIT License Copyright (c) 2026 TidyFields Permission is hereby granted, free of charge, to any pers…",10263,"Review catalog text rows and flag risky SKU, price and image fields"
+2026-12-28T21:01:55Z,wanamaker,0.1.0a1,Wanamaker contributors,MIT,912444,Open-source Bayesian marketing mix model for mid-market teams. Knowing which half.
+2026-12-28T21:02:38Z,odoo-conf-check,0.1.0,Ulonia <hello@ulonia.com>,MIT,26566,"Zero-dependency CLI to size odoo.conf workers and memory, test Odoo dbfilter regexes, and audit production config files (Odoo 19 and 20)."
+2026-12-28T21:03:16Z,langgraph-stoppable,0.1.0a1,,MIT,67052,"Stop a LangGraph run at any moment, keep what it had done, and send the next message as if nothing had happened."
+2026-12-28T21:04:31Z,routstock,1.0.0,Grothen,MIT,7141,Stock rows <-> WhatsApp/Telegram/SMS messages grouped by store. Parse chat stock messages back into rows or CSV.
+2026-12-28T21:06:05Z,cerebral-ipsum,1.0.0,Giovani Roat,MIT,59255,Placeholder text from Cerebral Genocide. Lorem ipsum replacement with deterministic seeds.
+2026-12-28T21:08:36Z,ecr-publisher,0.1.0,,MIT,32496,"CLI que construye, escanea y publica tus imágenes Docker en Amazon ECR Public"
+2026-12-28T21:09:57Z,markextend,0.1.0,antnardo <antnardo@users.noreply.github.com>,MIT,67412,"Markdown with classes, boxes, formulas, sized images and file tags, rendered to HTML that is safe under a strict CSP."
+2026-12-28T21:10:43Z,stratadb-client,0.1.0,Brad Westness <brad@westness.cc>,MIT,21777,"Zero-dependency Python SDK for StrataDB (Connect/HTTP-JSON client, canonical key tuple codec, field encryptor, and change-feed processor)"
+2026-12-28T21:11:40Z,uppercut-speech-check,1.0.0,Uppercut Labs <packages@uppercut-labs.com>,MIT,51261,"Compare what a speech recogniser heard with the script: missing, changed and repeated words, wrong names, clipped starts and ends, long silences and pace, with numbers, letters and spelling treated a…"
+2026-12-28T21:15:43Z,guards-md,1.1.0,"""Framers Lab, Inc."" <team@manic.agency>",Apache-2.0,45927,"Zero-dependency Python standard-library CLI, policy parser, pre-commit scanner, and streaming secret/PII redactor for GUARDS.md 1.0."
+2026-12-28T21:17:38Z,atheneiot,0.1.0,Jimena Segura,MIT,146186,"Optimal transport for cell populations: exact, entropic and unbalanced OT, Bures-Wasserstein geometry and population trajectories."
