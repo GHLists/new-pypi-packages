@@ -1,0 +1,47 @@
+created_at,package,version,author,license,size,summary
+2026-12-28T03:19:51Z,rid-v3-core,0.1.1,,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",362751,"Research-stage RID v3 native CPU tensor, autodiff, and transformer core"
+2026-12-28T04:19:50Z,gingugu-xray,0.1.0,Brian Speagle,"MIT License Copyright (c) 2026 Brian Speagle Permission is hereby granted, free of charge, to any p…",1143387,"Codebase X-ray for gingugu: what a file reaches, who calls it, and what an edit can break, read straight from a git checkout."
+2026-12-28T04:21:58Z,altissimo-mcp-auth,0.1.0,Lukas Karlsson <karlsson@altissimo.io>,Apache-2.0,312589,OAuth 2.1 authentication layer for remote Streamable HTTP MCP servers
+2026-12-28T04:23:58Z,catflooded,1.0.2,AussieIce,"MIT License Copyright (c) 2026 AussieIce Permission is hereby granted, free of charge, to any perso…",57860,"Zero-dependency growth marketing engine, live Trend Radar, Viral Post Deconstructor, 100-point GitHub Repo Auditor, and Anti-Slop Copy Linter."
+2026-12-28T04:26:18Z,yoao-plugin-sdk,0.1.0,,"MIT License Copyright (c) YOAO-Labs contributors Permission is hereby granted, free of charge, to a…",371084,"Universal Python SDK for YOAO plugins across inference, trainers, format adapters, and declarative themes."
+2026-12-28T04:26:53Z,make-space,0.1.0,Colin Kennedy <colinvfx@gmail.com>,,6890478,Add blank lines around Python control flow
+2026-12-28T04:27:14Z,toolmend,0.1.0,Tokenless,MIT,120878,"Run the tools your AI agent asks for. Repairs small mistakes in the call, never runs half a call, and tells the model what to change."
+2026-12-28T04:27:45Z,lamellar-pack-omesong,0.1.1,Ome Song & Lamellar Authors,Apache-2.0,120921,"Lightweight pure-Python music quality, Cantonese 0243 tone-melody alignment, KL01-KL07 kill-lines, and 20-pt Poetics pre-composition armor plate for Lamellar and Ome Song."
+2026-12-28T04:28:34Z,fitprint,0.1.0,Tokenless,MIT,182791,A tidy way to print any Python object within a token limit.
+2026-12-28T04:28:38Z,askmefirst,0.1.0,Tokenless,MIT,332579,"Your AI agent asks you before it sends, deletes, pays or publishes anything. Two lines, in the terminal or on your phone."
+2026-12-28T04:30:35Z,playtown,0.1.0,Tokenless,MIT,124254,"Practice apps for AI agents: a pretend inbox, chat, calendar and shop to try your agent in, and a report in plain words of what it got wrong."
+2026-12-28T04:30:36Z,isaacsim-context,0.0.0a0,NVIDIA Kitmaker Team,Apache-2.0,1070,Zero version placeholder for isaacsim_context
+2026-12-28T04:30:41Z,botcheckup,0.1.0,Tokenless,MIT,656968,"A checkup for the AI agent you wrote. One command finds the mistakes that break it or run up a bill, and explains each fix in plain words."
+2026-12-28T04:31:41Z,qingce,0.1.0,tanbopiao,MIT,18255,青册 qingce：XLSX 引用级解析 MCP——格格可溯＋内容哈希，纯标准库单文件
+2026-12-28T04:32:00Z,sealedkeys,0.1.0,Tokenless,MIT,282609,"Keep your AI agent from giving away your keys. Two lines: the model only sees placeholders, and each key only goes to the website it belongs to."
+2026-12-28T04:33:44Z,putback,0.1.0,Tokenless,MIT,358538,"Let an AI agent work on your files, see in plain words what it changed, and put it all back with one line. Works with any agent, no Git needed."
+2026-12-28T04:35:21Z,molqm,0.1.0.dev1,,,2311,SMILES validation and molecular input diagnostics for molqm (development preview)
+2026-12-28T04:36:47Z,badlib,0.1.0.post1,,,22806,This is a library that includes 'seemingly' bad functions and classes. You may use them freely in your code.
+2026-12-28T04:39:17Z,pytest-pin,0.1.1,,MIT,66125,"Pin selected pytest functions by AST hash and fail CI when pinned tests are changed, skipped, deleted, or renamed."
+2026-12-28T04:39:19Z,tensorust-costlens,0.2.0,Tensorust LLC,Apache-2.0,326928,"Check AI bills: compare provider invoices with your usage at the list price of each day, and see which pricing rule explains a difference."
+2026-12-28T04:42:44Z,erratadb,0.2.0,Ben Kamholtz,MIT,347407,"Unified CLI, lockfile scanner, submission validator, and stdio MCP server for the ErrataDB execution-verified scientific software bug registry."
+2026-12-28T04:43:35Z,finaudit-benchmark,0.9.0,Robert Tolan <robertmtolan1@gmail.com>,MIT,1266260,"FinAudit-Benchmark: Year-agnostic, global multi-jurisdiction, SHA-256-pinned primary-filing benchmark measuring Silent Failure Rate, selective abstention, and $/1k-task routing efficiency for financi…"
+2026-12-28T04:52:14Z,onthepage,0.1.0,Tokenless,MIT,77248,"Did the AI make that number up? See where every value in a table stands in your documents, and which ones aren't there."
+2026-12-28T04:54:54Z,omesong,0.1.2,Ome Song Authors,Apache-2.0,66035,"Ome Song (omesong.org): Open-source Cantonese & Multilingual AI Song Quality, 0243 Real-Ear Diagnosis, 4-Window Repaint, Auto Sheet Music (MIDI + LilyPond PDF), and 0% GPU 1080p Karaoke MV Factory."
+2026-12-28T04:54:54Z,zanauth,2026.12.0,ZanHosting Corporation,Apache-2.0,94442,"Official ZanAuth SDK for Python: sign-in, sealed sessions, token verification, and the management API."
+2026-12-28T04:55:07Z,markmot,0.1.0,,MIT OR Apache-2.0,14029573,"A Markdown formatter made for AI agents, for pages read on GitHub, GitLab and MkDocs"
+2026-12-28T04:55:12Z,font-setup,0.1.1,오정민,MIT,6759,matplotlib 그래프의 한글이 깨지지 않도록 글꼴을 정해 주는 모듈
+2026-12-28T04:56:03Z,sarlab,0.1.0,Sarlab Contributors,Apache-2.0,76127,"Zero-SNAP, zero-Java native Python SAR & InSAR processing engine with optional CUDA GPU acceleration"
+2026-12-28T04:57:24Z,caesarcipher-org,0.1.0,Owen Mitchell,MIT,1625,"Small Python helper for classical Caesar cipher encoding and decoding, with links to free browser cipher tools"
+2026-12-28T04:58:56Z,faiser.gh,1.0,CoreTree,MIT,108562,An MIT-licensed Python client for the GitHub REST API.
+2026-12-28T05:03:23Z,django-quickforge,0.1.0,,MIT,55862,"One command to create a Django project with JWT auth, a configured database and your choice of admin."
+2026-12-28T05:07:47Z,types-aiobotocore-abuse-signal,3.11.0,Vlad Emelianov <vlad.emelianov.nz@gmail.com>,MIT,41759,Type annotations for aiobotocore AbuseSignal 3.11.0 service generated with mypy-boto3-builder 8.12.0
+2026-12-28T05:07:49Z,types-aiobotocore-account-access-runtime,3.11.0,Vlad Emelianov <vlad.emelianov.nz@gmail.com>,MIT,38431,Type annotations for aiobotocore AccountAccessRuntime 3.11.0 service generated with mypy-boto3-builder 8.12.0
+2026-12-28T05:07:54Z,types-aiobotocore-agent-discovery,3.11.0,Vlad Emelianov <vlad.emelianov.nz@gmail.com>,MIT,38528,Type annotations for aiobotocore AgentDiscovery 3.11.0 service generated with mypy-boto3-builder 8.12.0
+2026-12-28T05:08:01Z,types-aiobotocore-amplifygen3,3.11.0,Vlad Emelianov <vlad.emelianov.nz@gmail.com>,MIT,102109,Type annotations for aiobotocore AmplifyGen3 3.11.0 service generated with mypy-boto3-builder 8.12.0
+2026-12-28T05:08:38Z,ocultalog,0.1.0,,MIT,31281,Oculta dados pessoais brasileiros antes que sejam gravados nos logs
+2026-12-28T05:12:01Z,nonebot-plugin-random-role,0.1.0,Bluaarchives,MIT,6250,NoneBot2 插件：随机生成你的角色，巫师、猎人、普通人、奥特曼、老师、学生、领导等等
+2026-12-28T05:12:24Z,Yeshua,0.0.1,Frank Vega,MIT License,43969,Compute the Approximate Independent Dominating Set for an undirected bipartite graph encoded in DIMACS format.
+2026-12-28T05:13:57Z,binto,0.0.1,,MIT,4668,"One checked list of your self-hosted web apps, with health checks"
+2026-12-28T05:14:48Z,magist,0.0.1,,MIT,3691,Show Beads issues as a task board in the terminal
+2026-12-28T05:15:09Z,trading-bot-checker,1.2.0,0DTE Bot <hello@0dtebot.com>,MIT,88101,"Offline safety scan for your own Python trading bot: finds exits that never confirm a fill, hard-coded close times that break on half days, empty position reads that 'close' positions, duplicate orde…"
+2026-12-28T05:15:12Z,mezzi,0.0.1,,MIT,3869,Run a list of steps in dependency order and resume after a failure
+2026-12-28T05:17:39Z,tnn-toolkit,0.8.0,Hiroto Funasaki <hifunsk@gmail.com>,MIT,141449,"Verified white-box morphological neural circuits (GeoNet), SHA-256 reversible BFP16 weight ledgers, frozen-model Exact-Delta rescue, and hardware fault shields from TNN Monograph v8."
+2026-12-28T05:17:55Z,mindthedragons,0.3.0,,Apache-2.0,137118,The Mind the Dragons Hatchling for Python. It shows the owner of an MCP server how AI apps use its tools.
+2026-12-28T05:17:58Z,my-package-learning-2026-48271,0.1.0,,,2497,
+2026-12-28T05:18:13Z,dspy-dsml-adapter,0.1.0,Drew Breunig <dbreunig@gmail.com>,MIT,39123,"A drop-in DSPy 3.5+ adapter using DeepSeek Markup Language (DSML) for DeepSeek-V4 series models across Predict, ReAct, and RLM."
