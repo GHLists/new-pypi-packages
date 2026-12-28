@@ -1,0 +1,58 @@
+created_at,package,version,author,license,size,summary
+2026-12-28T11:51:12Z,eess,1.0.6,,MIT,50091,"The kernel of eess for Python: what its dialects' rules are written on. Install a dialect, such as eess-py, which brings it."
+2026-12-28T12:08:59Z,eess-binding,1.1.0,,MIT,28744238,"eess's native engines for Python: one abi3 wheel per platform the release ships, judge(request) -> answer."
+2026-12-28T12:19:29Z,pocket-guard,0.3.0,zhrl55-svg,MIT,65542,"Deterministic guardrails, anti-false-claim verification gate and tamper-evident audit ledger for AI coding agents (Claude Code, Codex, Cursor)."
+2026-12-28T12:19:53Z,turbo-spdx,2.0.0,nexB. Inc. and others,Apache-2.0,124188,Fast and lightweight Python library for parsing and writing SPDX JSON documents correctly.
+2026-12-28T12:21:01Z,lag-atlas,1.2.2,"Olaoluwa Akinloluwa, Access Lag Atlas Contributors",MIT,281009,"AI-native, byte-provenance-verified global health Access Lag Atlas engine, SDK, and anti-hallucination MCP/REST server."
+2026-12-28T12:23:21Z,rodmena-jumper,0.1.0,Farshid Ashouri,Apache-2.0,13767403,A durable task queue inside PostgreSQL
+2026-12-28T12:24:48Z,caveat,0.0.1,Shayan Bhowmik,Apache-2.0,128043,"Tells you whether a change broke your AI agent, at which step, and which edit caused it."
+2026-12-28T12:25:18Z,futuretensor,0.0.0,,,2322,Placeholder package reserving the futuretensor name.
+2026-12-28T12:25:19Z,tokenspeed-futuretensor,0.0.0,,,2464,Placeholder package reserving the tokenspeed-futuretensor name.
+2026-12-28T12:27:10Z,maidbox,0.2.0,,,90868,Run Python plugins in TeleBox
+2026-12-28T12:27:16Z,openhab-install-scripts-suite,1.0.0,Michael Christian Dörflinger,MIT,92345,"Install scripts for openHAB bindings: discover, generate, deploy and verify"
+2026-12-28T12:27:50Z,py-throws,3.0.0,profitroll,GPL-2.0-only,9082,An attempt to bring @throws to Python
+2026-12-28T12:28:24Z,eess-crossvalidate,1.0.6,,MIT,11238,"Two dialects held to each other, written in Python and judged by eess's native engine (in the making)."
+2026-12-28T12:28:38Z,vaultproxy,0.3.5,Aniket Chaudhary,MIT,843468,"Local-first, OpenAI-compatible privacy proxy for LLM apps focused on Indian data"
+2026-12-28T12:31:27Z,eess-gherkin,1.0.1,,MIT,9068,"Rules about Gherkin feature files, written in Python and judged by eess's native engine (in the making)."
+2026-12-28T12:32:07Z,adaona,1.0.0,Laitei,MIT,54420,Interactive video and audio downloader powered by yt-dlp
+2026-12-28T12:33:07Z,fon-mcp,0.2.2,Serhat Mutlu Durmaz <serhat.md@gmail.com>,"MIT License Copyright (c) 2026 Serhat Mutlu Durmaz Permission is hereby granted, free of charge, to…",267247,"Local Turkish investment fund data server & MCP (TEFAS + BEFAS + KAP) with DuckDB warehouse, background catch-up sync, Streamable HTTP daemon, and stdio bridge."
+2026-12-28T12:33:45Z,dex-connector-sage-intacct,0.2.0,,MIT,96171,Sage Intacct connector for Dex Flows
+2026-12-28T12:34:05Z,trading-agent-data,0.4.1,WU Capital Limited <contact@tradingagentapp.com>,MIT,5556,"Trading Agent Data: private company annual accounts and financial statements, 14 markets. The same Python client as pit-fundamentals, under the company's product name."
+2026-12-28T12:34:41Z,heppu-dev,0.18.9,"""Heppu.dev"" <hello@heppu.dev>",Proprietary,100524,"Zero-dependency CLI and local stdio MCP server for Heppu.dev EU voice AI agents, SIP telephony, and GDPR controls"
+2026-12-28T12:35:26Z,dex-connector-shortcut,0.2.0,,MIT,98720,Shortcut connector for Dex Flows
+2026-12-28T12:35:27Z,krakatao,0.2.0,Nathan Lucas <280705803+Nathan-BioRes@github.com>,MIT,19641,Catalog CLI and grid viewer for marine hazard Parquet datasets.
+2026-12-28T12:37:01Z,dex-connector-surveymonkey,0.2.0,,MIT,113288,SurveyMonkey connector for Dex Flows
+2026-12-28T12:37:31Z,cuptrace,1.0.0,cuptrace contributors,MIT,158351,"Request tracing, structured logging and readiness checks for Python workers and ASGI apps"
+2026-12-28T12:40:12Z,recordshredding,0.1.1,,Apache-2.0,105420144,"Fast real-time append meets zero-copy columnar compute. recordshredding pairs wait-free SWMR in-memory/mmap storage with ringstate for unified storage-compute and stream-batch workloads, and plugs se…"
+2026-12-28T12:40:41Z,eess-md,1.0.6,,MIT,43511,"Rules about a corpus of Markdown, written in Python and judged by eess's native engine (in the making)."
+2026-12-28T12:41:49Z,rinpush-mail,0.1.0,,MIT,17412,Official Python SDK for the Rinpush transactional email API (zero runtime dependencies).
+2026-12-28T12:42:57Z,kariz-sdk-python,0.2.0,,Apache-2.0,63506,Official Python SDK for KARIZ Queue
+2026-12-28T12:43:31Z,towaflow,0.1.0,,MIT,4396173,A local-first context orchestration platform for human-AI collaboration.
+2026-12-28T12:44:17Z,eess-mermaid,1.0.2,,MIT,9885,"Rules about Mermaid class diagrams, written in Python and judged by eess's native engine (in the making)."
+2026-12-28T12:44:18Z,heldfixed,0.10.0,Slava Dubrov,MIT,181507,"Evaluate an agent harness with the model held fixed: check the tasks, repeat the runs, compare with intervals, decide."
+2026-12-28T12:47:25Z,eess-py,1.0.0,,MIT,39697,"Rules about Python code, written in Python and judged by eess's native engine (in the making)."
+2026-12-28T12:49:07Z,powerstatebench,0.2.0rc1,Junquan Gu,"MIT License Copyright (c) 2026 Junquan Gu Permission is hereby granted, free of charge, to any pers…",124030,Retrospective electrical state inference with explicit observation limits
+2026-12-28T12:49:52Z,local-german-stt,0.1.0,,MIT,950611,Self-hosted German speech-to-text with PII redaction
+2026-12-28T12:50:57Z,rfg,2.0.0,,BSD-3-Clause AND LicenseRef-MITNC-1.0,805,Installation alias for remappable-file-gateway
+2026-12-28T12:51:51Z,benchlint,0.1.0,,MIT,76467,Offline data-contract and evaluation-sensitivity audits for tabular regression datasets.
+2026-12-28T12:52:36Z,taintseal,0.1.0,TaintSeal Contributors,Apache-2.0,411346,"Deterministic Information-Flow Control (IFC) scanner, policy engine, and runtime guard for AI agents and MCP toolchains."
+2026-12-28T12:52:52Z,haruka-parser-rs,1.5.1,,MIT,30730323,In-process Haruka HTML extraction for Python
+2026-12-28T12:53:54Z,manifestproof,1.0.1,,MIT,30727,"Tells what a Kubernetes upgrade will do, before you merge it"
+2026-12-28T12:54:28Z,proctab,0.1.0a1,Michael Bagalman,"MIT License Copyright (c) 2026 Michael Bagalman Permission is hereby granted, free of charge, to an…",254516,Executive-ready summary tables and crosstabs from business data.
+2026-12-28T12:55:01Z,intent-labeler,0.5.0,Roman Rozenberger,MIT,140655,"Label search intent and recommended content form from a SERP or a set of pages, with transparent, code-computed metrics."
+2026-12-28T12:56:40Z,lognes-ai,0.1.0,,Apache-2.0,17184,See who did what. Human or AI agent. You run the agents. We keep the record. Tamper-evident audit log for software and AI agents.
+2026-12-28T12:57:19Z,kivrenza-lang-prototype,1.0.0,,LicenseRef-Kivrenza-Private,927527,Test statistical claims and compare uncertain scenarios
+2026-12-28T12:58:00Z,crawlora-stockx,0.1.0,Crawlora,MIT,23942,"Python client for Crawlora's hosted StockX API. Access product search, details, brands, categories, and releases."
+2026-12-28T12:58:29Z,axiomniphi,0.0.1,,,2236,Reserved.
+2026-12-28T12:58:30Z,arginitrix,0.0.1,,,2231,Reserved.
+2026-12-28T12:58:51Z,funda-auth,0.1.0,FUNDA,LicenseRef-Proprietary,34296,"Sign in to FUNDA once and read the FUNDA Data API with requests or httpx, without an API key."
+2026-12-28T13:00:44Z,nx-wsummary,0.0.1,svcdevops,,2116,Name reserved by svcdevops to prevent dependency confusion attacks. Contains no code.
+2026-12-28T13:00:45Z,nx-wvault,0.0.1,svcdevops,,2098,Name reserved by svcdevops to prevent dependency confusion attacks. Contains no code.
+2026-12-28T13:02:22Z,labsnap,0.6.0,labsnap contributors,MIT,210843,"Snapshot, list and inspect a single-GPU experiment in one command. Zero server, zero runtime dependencies, git-friendly."
+2026-12-28T13:02:59Z,chainpit,2.0.4,,,6058967,"Build, test and run blockchain CTF challenges with a Rust CLI, Python SDK and pytest fixtures"
+2026-12-28T13:04:03Z,fluxer-bot,0.1.0,,MIT,29543,An async Python library for Fluxer bots
+2026-12-28T13:04:57Z,devayana,0.0.1,Dev (dev2180),,5597,Draw pixels in the terminal in full colour. Early preview.
+2026-12-28T13:06:14Z,tender-to-proposal,0.1.0,Anil Nhayade,MIT,57290,"Turn a tender, RFP or requirements document into a compliance matrix, gap list, effort sizing and proposal outline."
+2026-12-28T13:10:09Z,mehver-rfg,2.0.0,,BSD-3-Clause AND LicenseRef-MITNC-1.0,854,Installation alias for remappable-file-gateway
+2026-12-28T13:17:39Z,pytest-imnot,1.0.0,Eduardo Sanhueso <edu2105@users.noreply.github.com>,MIT,7024,"Mock the third-party APIs your code calls: webhooks, polling jobs, OAuth, pagination, rate limits and failures, over real HTTP."
+2026-12-28T13:19:04Z,langchain-supertoken,0.1.0,Muhammad Dian (yanstd888),MIT,7272,"LangChain chat model integration for SuperToken — prepaid AI API credits behind one OpenAI-compatible endpoint, no subscription (supertoken.id)"
