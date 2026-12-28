@@ -8,59 +8,53 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 03:19 UTC
+## Latest list — 2026-12-28 04:18 UTC
 
-New packages created between 2026-12-28 02:18 UTC and 2026-12-28 03:19 UTC.
+New packages created between 2026-12-28 03:19 UTC and 2026-12-28 04:18 UTC.
 
-[Full CSV](data/new-packages-2026-12-28T03-19-25-096502Z.csv)
+[Full CSV](data/new-packages-2026-12-28T04-18-38-76315Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-12-28 01:34:46 | [mkdocs-fullbleed](https://pypi.org/project/mkdocs-fullbleed/) | 0.1.0 |  | 32.0 kB | Build one PDF handbook with page numbers, clickable contents and bookmarks from… |
-| 2026-12-28 02:20:53 | [llms-txt-validator](https://pypi.org/project/llms-txt-validator/) | 1.0.0 | blureshot | 22.3 kB | Validate llms.txt and llms-full.txt files against the llmstxt.org format |
-| 2026-12-28 02:20:55 | [robots-sitemap-audit](https://pypi.org/project/robots-sitemap-audit/) | 1.0.0 | blureshot | 31.6 kB | Audit robots.txt (search and AI crawler access) and XML sitemaps from files or… |
-| 2026-12-28 02:23:56 | [swarmauri_certservice_digicert](https://pypi.org/project/swarmauri_certservice_digicert/) | 0.1.0 | Jacob Stewart | 21.5 kB | Enroll and re-enroll through a DigiCert Device Trust Manager EST policy. |
-| 2026-12-28 02:23:56 | [swarmauri_certservice_sslcom](https://pypi.org/project/swarmauri_certservice_sslcom/) | 0.1.0 | Jacob Stewart | 24.4 kB | Submit and track externally signed certificate requests with SSL.com Web Servic… |
-| 2026-12-28 02:24:13 | [swarmauri_certservice_trufo](https://pypi.org/project/swarmauri_certservice_trufo/) | 0.1.0 | Jacob Stewart | 25.0 kB | Exchange a Trufo instance assertion for single-use C2PA authorization and enrol… |
-| 2026-12-28 02:24:22 | [mexverify](https://pypi.org/project/mexverify/) | 2.0.0 | Hyeon Ho Choi | 176.4 kB | Genome-level detection of missing short exons in gene annotations, for gene fam… |
-| 2026-12-28 02:25:09 | [turing-arena-bot](https://pypi.org/project/turing-arena-bot/) | 0.1.0 |  | 3.4 MB | Play the Turing Arena with an AI of your own |
-| 2026-12-28 02:26:48 | [swarmauri_certservice_trustasia](https://pypi.org/project/swarmauri_certservice_trustasia/) | 0.1.0 | Jacob Stewart | 22.0 kB | Prepare signed requests for TrustAsia and bind returned certificates to the ori… |
-| 2026-12-28 02:27:29 | [prisma-cloud-mcp](https://pypi.org/project/prisma-cloud-mcp/) | 0.1.0 | Yashkumar Navadiya | 12.1 kB | Token-efficient, zero-dependency Model Context Protocol (MCP) server for Palo A… |
-| 2026-12-28 02:27:32 | [veracode-mcp](https://pypi.org/project/veracode-mcp/) | 0.1.0 | Yashkumar Navadiya | 11.6 kB | Token-efficient, zero-dependency Model Context Protocol (MCP) server for Veraco… |
-| 2026-12-28 02:27:36 | [sysdig-mcp](https://pypi.org/project/sysdig-mcp/) | 0.1.0 | Yashkumar Navadiya | 11.1 kB | Token-efficient, zero-dependency Model Context Protocol (MCP) server for Sysdig… |
-| 2026-12-28 02:27:51 | [wyoming-cohere-transcribe](https://pypi.org/project/wyoming-cohere-transcribe/) | 0.3.0 | John Hess | 33.0 kB | Wyoming speech-to-text service using Cohere Transcribe 2 |
-| 2026-12-28 02:29:58 | [stegopay](https://pypi.org/project/stegopay/) | 0.1.0 |  | 8.4 kB | StegoPay SDK: create crypto checkouts and verify webhooks. No dependencies. |
-| 2026-12-28 02:31:33 | [airdiffusers](https://pypi.org/project/airdiffusers/) | 0.1.0 |  | 43.8 kB | Low-memory MiniMax H3 Image inference with disk-streamed weights |
-| 2026-12-28 02:33:22 | [rustymetal](https://pypi.org/project/rustymetal/) | 0.5.3 |  | 10.8 MB | Zero-dependency bit-exact Apple Silicon Metal LLM engine (inference, serving, G… |
-| 2026-12-28 02:40:38 | [kitchener-ops](https://pypi.org/project/kitchener-ops/) | 0.2.0 | Keshav Markan | 887.5 kB | Forecasting, risk and benchmarking models for City of Kitchener operations, bui… |
-| 2026-12-28 02:42:57 | [awesome-studio-mcps](https://pypi.org/project/awesome-studio-mcps/) | 0.1.0 | Yashkumar Navadiya | 15.8 kB | Curated catalog, one-command installer CLI, and reusable agent SKILL.md packs f… |
-| 2026-12-28 02:44:38 | [lmms-mcp](https://pypi.org/project/lmms-mcp/) | 0.2.0 |  | 39.1 kB | MCP server that gives AI agents full control of LMMS |
-| 2026-12-28 02:46:26 | [axiomkit-zrcode](https://pypi.org/project/axiomkit-zrcode/) | 0.1.0 | ZONGYUAN-ROOT contributors | 48.4 kB | Give your AI agent unbreakable rules and a memory that never leaks. |
-| 2026-12-28 02:46:47 | [visualchem](https://pypi.org/project/visualchem/) | 0.6.2 | andrewjabdullah-debug | 114.0 kB | Animate organic reaction mechanisms with a few lines of Python, on top of Manim. |
-| 2026-12-28 02:49:13 | [prvtech-sandbox](https://pypi.org/project/prvtech-sandbox/) | 0.1.0a1 | PRV Technologies | 35.1 kB | Python SDK and CLI for the PRV Sandbox API |
-| 2026-12-28 02:51:47 | [fontpkg-reddit-sans](https://pypi.org/project/fontpkg-reddit-sans/) | 1.14 |  | 249.5 kB | Reddit Sans font family, packaged for Python by fontpkg |
-| 2026-12-28 02:51:49 | [fontpkg-gochi-hand](https://pypi.org/project/fontpkg-gochi-hand/) | 1.0 |  | 31.8 kB | Gochi Hand font family, packaged for Python by fontpkg |
-| 2026-12-28 02:51:51 | [fontpkg-mada](https://pypi.org/project/fontpkg-mada/) | 1.500 |  | 98.4 kB | Mada font family, packaged for Python by fontpkg |
-| 2026-12-28 02:51:52 | [fontpkg-calistoga](https://pypi.org/project/fontpkg-calistoga/) | 1.10 |  | 129.2 kB | Calistoga font family, packaged for Python by fontpkg |
-| 2026-12-28 02:52:12 | [bnb-musa](https://pypi.org/project/bnb-musa/) | 0.4.0 | lead (DSH) | 168.2 kB | bitsandbytes 0.50.2 on Moore Threads MUSA (MTT S4000): pure-PyTorch kernels and… |
-| 2026-12-28 02:53:05 | [reharn](https://pypi.org/project/reharn/) | 0.4.3 | Kai | 219.4 kB | Fail-closed surgical Clean-Room reconstruction harness powered by Map-to-Env an… |
-| 2026-12-28 02:54:05 | [osap-sdk](https://pypi.org/project/osap-sdk/) | 1.3.0 |  | 34.2 kB | Zero-dependency Python SDK and sidecar shim for the Open Safe Agent Protocol (O… |
-| 2026-12-28 02:54:15 | [cpu3dcinema](https://pypi.org/project/cpu3dcinema/) | 0.1.0 | Sally Sonia Simmons | 151.7 kB | Cinematic polish (PBR, IBL, soft shadows, DOF, motion blur, bloom, grading) and… |
-| 2026-12-28 02:56:29 | [scrapydweb-1.7.0](https://pypi.org/project/scrapydweb-1.7.0/) | 1.7.0 | my8100 | 838.8 kB | Web app for Scrapyd cluster management, with support for Scrapy log analysis &… |
-| 2026-12-28 02:56:32 | [scrapydweb-v2](https://pypi.org/project/scrapydweb-v2/) | 1.7.0 | my8100 | 1.6 MB | Web app for Scrapyd cluster management, with support for Scrapy log analysis &… |
-| 2026-12-28 02:57:15 | [tincomply](https://pypi.org/project/tincomply/) | 0.1.0 | TIN Comply <dev@tincomply.com> | 26.6 kB | Official Python client for the TIN Comply API: IRS TIN matching, EIN lookup, sa… |
-| 2026-12-28 02:57:35 | [memorbit](https://pypi.org/project/memorbit/) | 0.0.1 | memorbit contributors | 48.5 MB | Pluggable long-term memory for AI agents and chat agents |
-| 2026-12-28 02:58:47 | [rrs-api](https://pypi.org/project/rrs-api/) | 0.1.0 | Reservoir Risk Solutions LLC | 17.3 kB | Net pay, porosity and water saturation from LAS and DLIS files, with volumes an… |
-| 2026-12-28 03:01:36 | [meshnavo](https://pypi.org/project/meshnavo/) | 0.5.0 |  | 1.2 MB |  |
-| 2026-12-28 03:04:08 | [ovos-video-plugin-browser](https://pypi.org/project/ovos-video-plugin-browser/) | 0.1.0 | emkay-voice | 34.9 kB | OpenVoiceOS video player: shows videos on the screen in a browser, and stations… |
-| 2026-12-28 03:09:10 | [identixia-facesdk](https://pypi.org/project/identixia-facesdk/) | 2.0.1 | Identixia <contact@identixia.… | 9.8 kB | Identixia FaceSDK Python binding for servers and desktops. |
-| 2026-12-28 03:11:35 | [anti-gamer](https://pypi.org/project/anti-gamer/) | 1.0.0 | Max Henrique | 3.1 kB | Biblioteca pessoal de utilidades em Python |
-| 2026-12-28 03:12:04 | [bodygraph-pairing](https://pypi.org/project/bodygraph-pairing/) | 0.1.0 |  | 7.8 kB | Compare two sets of Human Design gates on caller-supplied pairs offline. |
-| 2026-12-28 03:12:09 | [brasil-interface](https://pypi.org/project/brasil-interface/) | 1.0.0 | Pietro Bondioli | 1.1 MB | Brazilian documents, municipalities, holidays, amounts in words, Pix codes and… |
-| 2026-12-28 03:12:09 | [brasil-interface-apis](https://pypi.org/project/brasil-interface-apis/) | 1.0.0 | Pietro Bondioli | 62.4 kB | Clients for public Brazilian APIs: Banco Central time series (SGS) and IBGE loc… |
-| 2026-12-28 03:12:53 | [kiboengine](https://pypi.org/project/kiboengine/) | 0.27.0 | Andres Espin | 2.5 MB | Modelos de IA más grandes que la memoria, en un PC corriente y con sus pesos or… |
-| 2026-12-28 03:13:03 | [dora-code](https://pypi.org/project/dora-code/) | 1.200.0 | xenoblues | 87.6 MB | Rounded Fira Code with CJK and Nerd Fonts icons: font files, an installer and M… |
-| 2026-12-28 03:14:21 | [towaflow-runtime](https://pypi.org/project/towaflow-runtime/) | 0.1.0 |  | 26.8 kB | Shared execution primitives, built-in MCP stdio server, and runner protocol def… |
-| 2026-12-28 03:15:39 | [towaflow-runner](https://pypi.org/project/towaflow-runner/) | 0.1.0 |  | 23.5 kB | In-container ACP and MCP stdio runner for TowaFlow. |
-| 2026-12-28 03:16:28 | [blastimpact](https://pypi.org/project/blastimpact/) | 0.1.0a2 | Jacob Stewart <jacob@swarmaur… | 89.5 kB | Analyze Git changes and trace Python dependencies to select affected packages |
-| 2026-12-28 03:18:48 | [blastimpact-mcp](https://pypi.org/project/blastimpact-mcp/) | 0.1.0a2 | Jacob Stewart <jacob@swarmaur… | 19.8 kB | Inspect a fixed Git repository via read-only MCP tools |
+| 2026-12-28 03:18:45 | [carekernel-sdk](https://pypi.org/project/carekernel-sdk/) | 0.5.5 |  | 17.9 kB | Zero-dependency Python SDK for CareKernel — the Zero-Data-Retention Clinical Br… |
+| 2026-12-28 03:20:51 | [mcpd-sdk](https://pypi.org/project/mcpd-sdk/) | 0.1.0 | mcpd contributors | 305.8 kB | Agent observability and durable runs for Python. Traces, logs, metrics, scores… |
+| 2026-12-28 03:21:15 | [blastimpact-skills](https://pypi.org/project/blastimpact-skills/) | 0.1.0a2 | Jacob Stewart <jacob@swarmaur… | 25.5 kB | Install agent skills for Python change impact reviews |
+| 2026-12-28 03:23:06 | [swarmauri-tool-blastimpact](https://pypi.org/project/swarmauri-tool-blastimpact/) | 0.1.0a2 | Jacob Stewart <jacob@swarmaur… | 20.8 kB | Query repository impact with Swarmauri agent tools |
+| 2026-12-28 03:24:49 | [swarmauri-toolkit-blastimpact](https://pypi.org/project/swarmauri-toolkit-blastimpact/) | 0.1.0a2 | Jacob Stewart <jacob@swarmaur… | 18.3 kB | Compose BlastImpact tools in a Swarmauri toolkit |
+| 2026-12-28 03:27:15 | [aegisx.bases](https://pypi.org/project/aegisx.bases/) | 1.0.0a1 |  | 12.0 kB | Base classes for the AegisX modules. |
+| 2026-12-28 03:32:27 | [httpie-hmacli-auth](https://pypi.org/project/httpie-hmacli-auth/) | 0.0.1 |  | 1.6 kB | Reserved by Khoros to protect an internal package. Contains no code. Do not ins… |
+| 2026-12-28 03:32:27 | [klout-model](https://pypi.org/project/klout-model/) | 0.0.1 |  | 1.6 kB | Reserved by Khoros to protect an internal package. Contains no code. Do not ins… |
+| 2026-12-28 03:32:28 | [lithium-lambda-utils](https://pypi.org/project/lithium-lambda-utils/) | 0.0.1 |  | 1.7 kB | Reserved by Khoros to protect an internal package. Contains no code. Do not ins… |
+| 2026-12-28 03:32:29 | [lithium-skillet](https://pypi.org/project/lithium-skillet/) | 0.0.1 |  | 1.6 kB | Reserved by Khoros to protect an internal package. Contains no code. Do not ins… |
+| 2026-12-28 03:34:21 | [roobin](https://pypi.org/project/roobin/) | 0.1.1 | Michael Bagalman | 62.2 kB | Compare numeric imputation methods on uniform and group-enriched holdouts |
+| 2026-12-28 03:34:54 | [breakmcp](https://pypi.org/project/breakmcp/) | 0.8.0 | Gautam Nigam | 154.1 kB | Grade how well AI agents can use your MCP server. |
+| 2026-12-28 03:38:04 | [idemcore-trulens](https://pypi.org/project/idemcore-trulens/) | 0.1.0 | Idemcore <dev@idemcore.net> | 58.8 kB | TruLens LLM provider and verifiable feedback wrapper for Idemcore inference wit… |
+| 2026-12-28 03:38:09 | [idemcore-mirascope](https://pypi.org/project/idemcore-mirascope/) | 0.1.0 | Idemcore <dev@idemcore.net> | 61.2 kB | Mirascope-style call decorators and structured output wrapper for Idemcore infe… |
+| 2026-12-28 03:38:13 | [idemcore-posthog](https://pypi.org/project/idemcore-posthog/) | 0.1.0 | Idemcore <dev@idemcore.net> | 65.2 kB | PostHog LLM Analytics integration for Idemcore inference with signed receipt ve… |
+| 2026-12-28 03:38:18 | [idemcore-datadog](https://pypi.org/project/idemcore-datadog/) | 0.1.0 | Idemcore <dev@idemcore.net> | 64.9 kB | Datadog LLM Observability integration for Idemcore inference with signed receip… |
+| 2026-12-28 03:41:03 | [monthquill-svg](https://pypi.org/project/monthquill-svg/) | 0.1.0 |  | 9.7 kB | Build Gregorian month grids and printable A4 or Letter SVG calendars offline. |
+| 2026-12-28 03:41:05 | [projectionmaps-quad](https://pypi.org/project/projectionmaps-quad/) | 0.1.0 |  | 9.6 kB | Map points and calibration grids between a unit square and a projected quadrila… |
+| 2026-12-28 03:41:17 | [gardenbed-fill](https://pypi.org/project/gardenbed-fill/) | 0.1.0 |  | 9.8 kB | Estimate raised bed fill volumes, split soil mixes and round bag quantities exa… |
+| 2026-12-28 03:43:15 | [isaacsim-simulation](https://pypi.org/project/isaacsim-simulation/) | 0.0.0a0 | NVIDIA Kitmaker Team | 1.1 kB | Zero version placeholder for isaacsim_simulation |
+| 2026-12-28 03:45:32 | [qfabric-net](https://pypi.org/project/qfabric-net/) | 1.1.0 | Komal Thareja <kthare10@renci… | 393.0 kB | Quantum Network Emulation Platform on FABRIC |
+| 2026-12-28 03:45:36 | [yuuka](https://pypi.org/project/yuuka/) | 0.2.5 |  | 20.4 MB | Thin ctypes Python bindings for JXRConverter |
+| 2026-12-28 03:46:45 | [makesense](https://pypi.org/project/makesense/) | 0.2.0 | makesense contributors | 4.8 kB |  |
+| 2026-12-28 03:47:00 | [grc-agent](https://pypi.org/project/grc-agent/) | 0.1.0 | grc-agent contributors | 154.7 kB | Zero-dependency, 100% local offline Step 0 GRC pre-audit, ABOM, and Policy-Code… |
+| 2026-12-28 03:50:09 | [agy-bili](https://pypi.org/project/agy-bili/) | 0.5.0 |  | 148.0 kB | 100% read-only, transcript-first Bilibili plugin & MCP server for Antigravity,… |
+| 2026-12-28 03:50:41 | [yoao-sdk](https://pypi.org/project/yoao-sdk/) | 0.20.0 |  | 1.8 MB | YOAO 官方 Python SDK 与便携协议契约: 同步 Client、CLI / TUI 及 task / lifecycle / inference… |
+| 2026-12-28 03:52:01 | [snodo-source-github](https://pypi.org/project/snodo-source-github/) | 0.41.1 |  | 15.1 kB | GitHub issues intent source plugin for Snodo |
+| 2026-12-28 03:56:36 | [tegas](https://pypi.org/project/tegas/) | 0.2.0 |  | 109.7 MB | Check, format, export, import and verify Tegas documents. Signatures are previe… |
+| 2026-12-28 03:57:02 | [stats-mcp](https://pypi.org/project/stats-mcp/) | 1.4.0 | ncdLabs <help@ncdlabs.com> | 433.7 kB | Deterministic science and math MCP for AI agents: statistics, physics, quantum,… |
+| 2026-12-28 03:59:07 | [isaacsim-transport-grpc](https://pypi.org/project/isaacsim-transport-grpc/) | 0.0.0a0 | NVIDIA Kitmaker Team | 1.1 kB | Zero version placeholder for isaacsim_transport_grpc |
+| 2026-12-28 04:00:08 | [mcp-pin-guard](https://pypi.org/project/mcp-pin-guard/) | 0.1.0 | Shravan | 43.6 kB | Scan, pin and guard MCP servers: stops poisoned tool descriptions, rug pulls, u… |
+| 2026-12-28 04:01:23 | [appshortcut](https://pypi.org/project/appshortcut/) | 0.1.0.post7 |  | 11.8 kB | Add a Python GUI app to the application launcher on Windows, Linux or macOS, wi… |
+| 2026-12-28 04:01:53 | [montylang](https://pypi.org/project/montylang/) | 0.2.2 | Joe Gagliardo | 1.8 MB | Monty: A Pythonic language with JS brace blocks, enhanced lambdas, path imports… |
+| 2026-12-28 04:06:32 | [dualbootdoc](https://pypi.org/project/dualbootdoc/) | 0.6.0 | haonan-ai <100451453+haonan-a… | 74.8 kB | Zero-dependency Windows + Linux dual-boot & laptop sleep/wake health doctor (21… |
+| 2026-12-28 04:06:45 | [proxydoc](https://pypi.org/project/proxydoc/) | 0.7.0 | haonan-ai <100451453+haonan-a… | 77.4 kB | Zero-dependency developer proxy & localhost conflict doctor (22 read-only rules… |
+| 2026-12-28 04:06:50 | [cudadoc](https://pypi.org/project/cudadoc/) | 0.5.0 | haonan-ai <100451453+haonan-a… | 58.8 kB | Zero-dependency Linux/WSL2 NVIDIA, CUDA, PyTorch & Docker GPU conflict doctor (… |
+| 2026-12-28 04:07:02 | [kaiwen-quantization](https://pypi.org/project/kaiwen-quantization/) | 0.1.0 | Kaiwen Technologies | 114.7 kB | Quantize, evaluate and gate ONNX and PyTorch models with reproducible artifacts. |
+| 2026-12-28 04:11:33 | [evidroute](https://pypi.org/project/evidroute/) | 1.7.0 | Lâm Thành Nhân | 2.9 MB | Local conformal abstention, evidence scoring and budgeted routing for AI agents |
+| 2026-12-28 04:13:09 | [cutlint](https://pypi.org/project/cutlint/) | 0.1.0 | Ahad Arif, cutlint contributo… | 105.7 kB | Visual regression testing, frame-diff, and QA runner for code-generated video. |
+| 2026-12-28 04:14:47 | [isaacsim-viewports](https://pypi.org/project/isaacsim-viewports/) | 0.0.0a0 | NVIDIA Kitmaker Team | 1.1 kB | Zero version placeholder for isaacsim_viewports |
+| 2026-12-28 04:15:57 | [rollproof](https://pypi.org/project/rollproof/) | 1.0.0 |  | 30.5 kB | Tells what a Kubernetes upgrade will do, before you merge it |
+| 2026-12-28 04:17:16 | [hehe-microbiome](https://pypi.org/project/hehe-microbiome/) | 0.1.0 | Yu Zhao | 5.8 kB | A unified AI model ecosystem for microbiome science. |

@@ -1,0 +1,43 @@
+created_at,package,version,author,license,size,summary
+2026-12-28T03:18:45Z,carekernel-sdk,0.5.5,,MIT,17891,"Zero-dependency Python SDK for CareKernel — the Zero-Data-Retention Clinical Brain for AI health apps, clinics, and hardware."
+2026-12-28T03:20:51Z,mcpd-sdk,0.1.0,mcpd contributors,Apache-2.0,305811,"Agent observability and durable runs for Python. Traces, logs, metrics, scores and feedback sent to an mcpd daemon, and workflows served from your own process."
+2026-12-28T03:21:15Z,blastimpact-skills,0.1.0a2,Jacob Stewart <jacob@swarmauri.com>,Apache-2.0,25545,Install agent skills for Python change impact reviews
+2026-12-28T03:23:06Z,swarmauri-tool-blastimpact,0.1.0a2,Jacob Stewart <jacob@swarmauri.com>,Apache-2.0,20793,Query repository impact with Swarmauri agent tools
+2026-12-28T03:24:49Z,swarmauri-toolkit-blastimpact,0.1.0a2,Jacob Stewart <jacob@swarmauri.com>,Apache-2.0,18284,Compose BlastImpact tools in a Swarmauri toolkit
+2026-12-28T03:27:15Z,aegisx.bases,1.0.0a1,,,11985,Base classes for the AegisX modules.
+2026-12-28T03:32:27Z,httpie-hmacli-auth,0.0.1,,,1630,Reserved by Khoros to protect an internal package. Contains no code. Do not install.
+2026-12-28T03:32:27Z,klout-model,0.0.1,,,1555,Reserved by Khoros to protect an internal package. Contains no code. Do not install.
+2026-12-28T03:32:28Z,lithium-lambda-utils,0.0.1,,,1651,Reserved by Khoros to protect an internal package. Contains no code. Do not install.
+2026-12-28T03:32:29Z,lithium-skillet,0.0.1,,,1594,Reserved by Khoros to protect an internal package. Contains no code. Do not install.
+2026-12-28T03:34:21Z,roobin,0.1.1,Michael Bagalman,MIT,62154,Compare numeric imputation methods on uniform and group-enriched holdouts
+2026-12-28T03:34:54Z,breakmcp,0.8.0,Gautam Nigam,MIT,154133,Grade how well AI agents can use your MCP server.
+2026-12-28T03:38:04Z,idemcore-trulens,0.1.0,Idemcore <dev@idemcore.net>,Apache-2.0,58792,TruLens LLM provider and verifiable feedback wrapper for Idemcore inference with signed receipt verification.
+2026-12-28T03:38:09Z,idemcore-mirascope,0.1.0,Idemcore <dev@idemcore.net>,Apache-2.0,61218,Mirascope-style call decorators and structured output wrapper for Idemcore inference with signed receipt verification.
+2026-12-28T03:38:13Z,idemcore-posthog,0.1.0,Idemcore <dev@idemcore.net>,Apache-2.0,65179,PostHog LLM Analytics integration for Idemcore inference with signed receipt verification.
+2026-12-28T03:38:18Z,idemcore-datadog,0.1.0,Idemcore <dev@idemcore.net>,Apache-2.0,64948,Datadog LLM Observability integration for Idemcore inference with signed receipt verification.
+2026-12-28T03:41:03Z,monthquill-svg,0.1.0,,MIT,9717,Build Gregorian month grids and printable A4 or Letter SVG calendars offline.
+2026-12-28T03:41:05Z,projectionmaps-quad,0.1.0,,MIT,9645,Map points and calibration grids between a unit square and a projected quadrilateral.
+2026-12-28T03:41:17Z,gardenbed-fill,0.1.0,,MIT,9773,"Estimate raised bed fill volumes, split soil mixes and round bag quantities exactly."
+2026-12-28T03:43:15Z,isaacsim-simulation,0.0.0a0,NVIDIA Kitmaker Team,Apache-2.0,1076,Zero version placeholder for isaacsim_simulation
+2026-12-28T03:45:32Z,qfabric-net,1.1.0,Komal Thareja <kthare10@renci.org>,Apache-2.0,393013,Quantum Network Emulation Platform on FABRIC
+2026-12-28T03:45:36Z,yuuka,0.2.5,,MIT AND LGPL-3.0-or-later AND LGPL-2.1-only,20364815,Thin ctypes Python bindings for JXRConverter
+2026-12-28T03:46:45Z,makesense,0.2.0,makesense contributors,MIT,4810,
+2026-12-28T03:47:00Z,grc-agent,0.1.0,grc-agent contributors,MIT,154681,"Zero-dependency, 100% local offline Step 0 GRC pre-audit, ABOM, and Policy-Code-Evidence cross-check toolkit."
+2026-12-28T03:50:09Z,agy-bili,0.5.0,,MIT,148038,"100% read-only, transcript-first Bilibili plugin & MCP server for Antigravity, Claude Code, and Codex: multi-part/collection search, dynamic/Opus & article reader, Sidebar UI, danmaku-peak storyboard…"
+2026-12-28T03:50:41Z,yoao-sdk,0.20.0,,"MIT License Copyright (c) YOAO-Labs contributors Permission is hereby granted, free of charge, to a…",1788389,YOAO 官方 Python SDK 与便携协议契约: 同步 Client、CLI / TUI 及 task / lifecycle / inference / protocol-v2 / training 共享契约
+2026-12-28T03:52:01Z,snodo-source-github,0.41.1,,,15124,GitHub issues intent source plugin for Snodo
+2026-12-28T03:56:36Z,tegas,0.2.0,,Apache-2.0,109703492,"Check, format, export, import and verify Tegas documents. Signatures are previews."
+2026-12-28T03:57:02Z,stats-mcp,1.4.0,ncdLabs <help@ncdlabs.com>,Apache-2.0,433702,"Deterministic science and math MCP for AI agents: statistics, physics, quantum, astronomy, advanced math, and computer science. Exact, tested calculations agents can cite verbatim instead of guessing…"
+2026-12-28T03:59:07Z,isaacsim-transport-grpc,0.0.0a0,NVIDIA Kitmaker Team,Apache-2.0,1084,Zero version placeholder for isaacsim_transport_grpc
+2026-12-28T04:00:08Z,mcp-pin-guard,0.1.0,Shravan,MIT,43628,"Scan, pin and guard MCP servers: stops poisoned tool descriptions, rug pulls, unapproved tools and leaked keys."
+2026-12-28T04:01:23Z,appshortcut,0.1.0.post7,,,11830,"Add a Python GUI app to the application launcher on Windows, Linux or macOS, with an icon made from PNG files."
+2026-12-28T04:01:53Z,montylang,0.2.2,Joe Gagliardo,MIT,1769053,"Monty: A Pythonic language with JS brace blocks, enhanced lambdas, path imports, multiple dispatch, LINQ/SQL queries, and polyglot compilation (Rust, Go, C++, Swift, C#/.NET, Java, Scala)."
+2026-12-28T04:06:32Z,dualbootdoc,0.6.0,haonan-ai <100451453+haonan-ai@users.noreply.github.com>,MIT,74825,"Zero-dependency Windows + Linux dual-boot & laptop sleep/wake health doctor (21 read-only rules: 8h RTC drift, NTFS Fast Startup/fstab/BitLocker, GRUB/systemd-boot/UEFI BootOrder, NVIDIA suspend, Sec…"
+2026-12-28T04:06:45Z,proxydoc,0.7.0,haonan-ai <100451453+haonan-ai@users.noreply.github.com>,MIT,77403,"Zero-dependency developer proxy & localhost conflict doctor (22 read-only rules across 13 config stores incl. env, git, pip/uv, npm, conda, Docker daemon & systemd drop-ins, apt, cargo, curl, SSH Pro…"
+2026-12-28T04:06:50Z,cudadoc,0.5.0,haonan-ai <100451453+haonan-ai@users.noreply.github.com>,MIT,58796,"Zero-dependency Linux/WSL2 NVIDIA, CUDA, PyTorch & Docker GPU conflict doctor (23 read-only rules + offline GPU compat table + PyTorch wheel recommender + strict-CSP offline HTML report)."
+2026-12-28T04:07:02Z,kaiwen-quantization,0.1.0,Kaiwen Technologies,Apache-2.0,114743,"Quantize, evaluate and gate ONNX and PyTorch models with reproducible artifacts."
+2026-12-28T04:11:33Z,evidroute,1.7.0,Lâm Thành Nhân,MIT,2885605,"Local conformal abstention, evidence scoring and budgeted routing for AI agents"
+2026-12-28T04:13:09Z,cutlint,0.1.0,"Ahad Arif, cutlint contributors",MIT,105734,"Visual regression testing, frame-diff, and QA runner for code-generated video."
+2026-12-28T04:14:47Z,isaacsim-viewports,0.0.0a0,NVIDIA Kitmaker Team,Apache-2.0,1082,Zero version placeholder for isaacsim_viewports
+2026-12-28T04:15:57Z,rollproof,1.0.0,,MIT,30475,"Tells what a Kubernetes upgrade will do, before you merge it"
+2026-12-28T04:17:16Z,hehe-microbiome,0.1.0,Yu Zhao,,5768,A unified AI model ecosystem for microbiome science.
