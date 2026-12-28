@@ -1,0 +1,58 @@
+created_at,package,version,author,license,size,summary
+2026-12-28T22:18:53Z,pubpypack-harmony-LuckyPAL,0.0.1,Given family,MIT,151958,This package does amazing things.
+2026-12-28T22:19:53Z,odeem-filters,0.1.0a1,Uriel Curiel,Apache-2.0,23094,"Declared filters, orders and pages for external input, on top of Odeem"
+2026-12-28T22:19:57Z,convmd-cli,0.1.0,,MIT,922557,ConvMD: convert web pages and Japanese business documents to Markdown with source provenance
+2026-12-28T22:19:57Z,manivelle,0.1.1,,MIT,163616,"A very minimal, extensible coding agent harness in Python"
+2026-12-28T22:20:19Z,provenra,1.22.0,Ali Ibrahim,MIT,797332,Provenra (SBVF): static taint analysis plus search-based dynamic confirmation for web application vulnerabilities.
+2026-12-28T22:22:45Z,tempad,0.2.1,,MIT,75812,Stateful time-travel and branching engine for AI agents
+2026-12-28T22:22:54Z,compatify-sdk,0.1.0,Compatify <hello@compatify.io>,MIT,9444,"Python SDK for the Compatify API. Checks whether an accessory, part or refill works with a device or appliance."
+2026-12-28T22:24:59Z,vori,0.1.1,,MIT,27699,"VORI crypto payments for Python servers: create and look up payments, and check webhooks."
+2026-12-28T22:25:53Z,novilabs-de-subsurface,0.dev0,Novi Labs <devops@novilabs.com>,,830,Name held by Novi Labs to prevent dependency confusion. Not installable.
+2026-12-28T22:29:46Z,coding-kit,0.5.0,,MIT,171654,Finds mistakes in Python that Ruff and ty accept.
+2026-12-28T22:32:25Z,statsforge,0.1.0,Kevin Mills,Apache-2.0,49149,"Find out what your SAS programs use, and how hard each one is to move to Python"
+2026-12-28T22:36:13Z,ovos-radio-provider-err,0.1.0a1,emkay-voice,Apache-2.0,71959,"Estonia's public radio, ERR, for Emkay and OpenVoiceOS: Vikerraadio, Raadio 2, Klassikaraadio, Raadio 4 and Raadio Tallinn with their programmes, music streams, and recordings. Off until you have rea…"
+2026-12-28T22:36:43Z,klaudeus-core,0.1.0,neimad1985,MIT,34859,"Core library of the klaudeus framework, providing the essentials to extend Claude Code: hook handling, session transcript reading, workspace utilities and more."
+2026-12-28T22:37:59Z,whattrack,0.1.2,HiveCore Ltd <support@whattrack.io>,MIT,22267,Pokémon card prices in pounds: a small client for the WhatTrack price API
+2026-12-28T22:41:16Z,maynot,0.1.1,Ojasvi Poonia <i.ojasvipoonia@gmail.com>,Apache-2.0,115868,"Verify that what your AI coding agents may not do is actually blocked across Claude Code, Codex, and Gemini CLI."
+2026-12-28T22:42:12Z,interop-cm-lib-resources,1.0.0,David Raker,Apache-2.0,182837,"Resource models, resource clients and wire codecs for interoperability agents."
+2026-12-28T22:42:20Z,steb,1.0.0,"Rafael A. Rivera Soto, Anna Wegmann, Cristina Aggazzotti",Apache-2.0,535949,STEB: Style Text Embedding Benchmark
+2026-12-28T22:44:36Z,qjoule,0.2.0,Everett Whidden,MIT,30370,"Estimates whether quantizing a PyTorch model saves energy on a given chip, layer by layer"
+2026-12-28T22:44:39Z,interop-cm-lib-models-ieee1815-2,1.0.0,David Raker,Apache-2.0,431701,"IEEE 1815.2 (DNP3) point models as pydantic classes, generated from the standard's own definitions."
+2026-12-28T22:48:31Z,deployagram-logger-client,0.1.0,,LicenseRef-Deployagram-Proprietary,9667,Client for the Deployagram Collector's HTTP API
+2026-12-28T22:48:55Z,interop-cm-lib-models-ieee2030-5,1.0.0,David Raker,Apache-2.0,220509,"IEEE 2030.5 (SEP2) models as pydantic classes, generated from the standard's own definitions."
+2026-12-28T22:48:59Z,librenauty,0.1.0,Caleb Helbling,Apache-2.0,5496889,"Canonical labelling, isomorphism and automorphism groups of NetworkX graphs, using nauty and Traces"
+2026-12-28T22:49:53Z,deployagram-environment,0.1.0,,LicenseRef-Deployagram-Proprietary,17597,Finds or starts the Deployagram Collector and HTTP Proxy for a test run
+2026-12-28T22:49:57Z,davecron,0.2.0,daveskura,MIT,44079,Cron in pure Python: run crontab files and scheduled functions the same way on Linux and Windows.
+2026-12-28T22:50:45Z,fujisampler,0.1.0,Justin Kinney,MIT,146445,Sample diverse sequences subject to constraints on additive traits
+2026-12-28T22:51:06Z,trailway,0.1a1,Souheil Chelfouh <trollfot@gmail.com>,MIT,22956,Object resolution through path traversing and routing
+2026-12-28T22:51:14Z,deployagram-kafka,0.1.0,,LicenseRef-Deployagram-Proprietary,5922,Connects the Deployagram Collector to a Kafka broker and Schema Registry that a test starts itself
+2026-12-28T22:53:18Z,interop-cm-lib-models-openfmb,1.0.0,David Raker,Apache-2.0,99899,"OpenFMB profile models as pydantic classes, generated from the standard's own definitions."
+2026-12-28T22:53:58Z,deployagram-kafka-python,0.1.0,,LicenseRef-Deployagram-Proprietary,8478,"Records the Kafka messages that kafka-python's producer has acknowledged, and that its consumer has read, for Deployagram"
+2026-12-28T22:55:13Z,deployagram-confluent-kafka,0.1.0,,LicenseRef-Deployagram-Proprietary,8098,"Records each Kafka message that confluent-kafka's producer has acknowledged, for Deployagram"
+2026-12-28T22:55:21Z,evalmany-core,0.1.0a0,,MIT,338795,"LLM evals as repeated trials with a verdict per case, errors kept apart from wrong answers, and the same JSON Lines record as @evalmany/core. No dependencies."
+2026-12-28T22:55:28Z,evalmany,0.1.0a0,,MIT,354783,"The evalmany command line without Node.js: report and compare eval runs, gate pull requests on regressions, and set up pytest evals with a pull-request workflow."
+2026-12-28T22:55:34Z,interop-cm-lib-models-sunspec,1.0.0,David Raker,Apache-2.0,340721,"SunSpec information models as pydantic classes, generated from the standard's own definitions."
+2026-12-28T22:55:35Z,pytest-evalmany,0.1.0a0,,MIT,81650,"Run evalmany LLM evals as pytest tests: one test per case, a verdict from repeated trials."
+2026-12-28T22:55:42Z,evalmany-judge,0.1.0a0,,MIT,464246,"Model-graded scorers, model clients and a case generator for evalmany evals."
+2026-12-28T22:57:16Z,aiquants-storage-api,0.1.0,fehde-k,MIT,21103,"Async Python client of the storage-api ConnectRPC service over a UNIX domain socket: Connect calls in Protobuf binary, server-streamed reads, resumable uploads verified by SHA-256, and the X-Storage-…"
+2026-12-28T22:57:26Z,deployagram-aiokafka,0.1.0,,LicenseRef-Deployagram-Proprietary,7812,"Records the Kafka messages that aiokafka's producer has acknowledged, and that its consumer has read, for Deployagram"
+2026-12-28T22:57:46Z,cubo-billing,0.1.0,,MIT,42388,"Cliente de Python para billing, el servicio de cobros de Cubo (cubo.pe)"
+2026-12-28T22:58:39Z,purse-sdk,0.1.0,,,63559,Async Python client for the Purse tools and wallet API
+2026-12-28T22:58:57Z,deployagram-aioresponses,0.1.0,,LicenseRef-Deployagram-Proprietary,6189,"Records the calls an application makes to services the test stubs with aioresponses, for Deployagram"
+2026-12-28T23:00:11Z,deployagram-behave,0.1.0,,LicenseRef-Deployagram-Proprietary,5694,"Starts Deployagram for a behave run, and marks each scenario's end on the Collector"
+2026-12-28T23:01:28Z,deployagram-robot,0.1.0,,LicenseRef-Deployagram-Proprietary,7266,"Starts Deployagram for a Robot Framework run, and marks each test's end on the Collector"
+2026-12-28T23:02:38Z,deployagram-requests-mock,0.1.0,,LicenseRef-Deployagram-Proprietary,6374,"Records the calls an application makes to services that the test stubs with requests-mock, for Deployagram"
+2026-12-28T23:03:18Z,klaudeus,0.1.0,neimad1985,MIT,20910,The klaudeus suite: installs every package of the klaudeus framework to extend Claude Code in one go.
+2026-12-28T23:03:51Z,deployagram-responses,0.1.0,,LicenseRef-Deployagram-Proprietary,6464,"Records the calls an application makes to services the test stubs with the responses library, for Deployagram"
+2026-12-28T23:04:13Z,dex-connector-teamwork,0.1.0,,MIT,82089,Teamwork connector for Dex Flows
+2026-12-28T23:05:04Z,deployagram-respx,0.1.0,,LicenseRef-Deployagram-Proprietary,6231,"Records the calls an application makes to services the test stubs with respx, for Deployagram"
+2026-12-28T23:06:17Z,deployagram-unittest-mock,0.1.0,,LicenseRef-Deployagram-Proprietary,6369,"Records the calls an application makes to services that the test replaces with unittest.mock, for Deployagram"
+2026-12-28T23:06:21Z,regulations-public-comments,3.0.0,,MIT,175859,"Download public comments, documents, and dockets from Regulations.gov."
+2026-12-28T23:07:28Z,deployagram-pytest-httpx,0.1.0,,LicenseRef-Deployagram-Proprietary,6524,"Records the calls an application makes to services that the test stubs with pytest-httpx, for Deployagram"
+2026-12-28T23:08:02Z,polyglue,0.0.1,Paulo Coutinho,MIT,2053956,Typed interface compiler for native and managed runtimes
+2026-12-28T23:09:46Z,deployagram-pytest-httpserver,0.1.0,,LicenseRef-Deployagram-Proprietary,6453,"Records the calls an application makes to a real local server that the test runs with pytest-httpserver, for Deployagram"
+2026-12-28T23:10:50Z,qhubsim-lite,0.0.1,Shusen Liu <liushusen@qhub.cn>,AGPL-3.0-or-later,805944,"Pure-Python (NumPy / CuPy) OpenQASM 3 simulator: state vector, density matrix and stabilizer tableau"
+2026-12-28T23:10:55Z,deployagram-vcrpy,0.1.0,,LicenseRef-Deployagram-Proprietary,6358,"Records the calls an application makes through requests, while VCR.py records or replays them, for Deployagram"
+2026-12-28T23:11:14Z,validacion-instrumentos,1.0.1,Rodrigo Garcia,MIT,102099,"Crea encuestas, formatos para expertos y el cálculo de la V de Aiken con un modelo local de Ollama"
+2026-12-28T23:12:03Z,deployagram-wiremock,0.1.0,,LicenseRef-Deployagram-Proprietary,8674,"Runs WireMock in its official Docker image with the Deployagram extension, and stubs it so each call is recorded on the Collector"
+2026-12-28T23:13:13Z,deployagram-pytest,0.1.0,,LicenseRef-Deployagram-Proprietary,7748,pytest plugin that instruments service tests with Deployagram
