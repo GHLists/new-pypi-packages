@@ -1,0 +1,65 @@
+created_at,package,version,author,license,size,summary
+2026-12-28T19:22:05Z,batchforecast-baselines,0.5.0,,Apache-2.0,31316,Standalone baseline and intermittent-demand forecasting models for single and batch series.
+2026-12-28T19:24:34Z,modeldisk,0.1.0,,MIT,58864,"Read-only, cross-cache disk accounting for local AI weights"
+2026-12-28T19:25:00Z,mfml,0.1.0,mfml contributors,MIT,43664,Mixed-frequency machine learning with explicit publication delays and rolling forecasts
+2026-12-28T19:25:02Z,lakeward-core,0.3.0,,MIT,41754,"Shared parts of the Lakeward MCP servers: audit log, undo history, tool search, HTTP mode."
+2026-12-28T19:25:58Z,batchforecast-calibration,0.5.0,,Apache-2.0,18776,Per-step conformal prediction interval calibration from historical absolute errors.
+2026-12-28T19:26:28Z,lakeward-adf,0.3.0,,MIT,101962,"MCP server for Azure Data Factory: diagnose, fix and roll back pipelines, with a reason, approval, snapshot and audit on every change."
+2026-12-28T19:26:35Z,batchforecast-eval,0.5.0,,Apache-2.0,19498,Paired MAE/MSE evaluation and deterministic rule-based model selection.
+2026-12-28T19:26:42Z,nodepfn,0.1.0,,MIT,25327,NodePFN: node classification with a prior-data fitted network
+2026-12-28T19:27:31Z,nucell-select,0.0.1,Gor Arakelyan <gorarkln@gmail.com>,Apache-2.0,8121,Selectors for nucell: text that says which cells are meant. Not built yet. Imported as nucell_select.
+2026-12-28T19:27:39Z,lakeward-databricks,0.3.0,,MIT,62804,"MCP server for Databricks jobs and clusters: diagnose failed runs, fix and roll back changes, with a reason, approval, snapshot and audit on every change."
+2026-12-28T19:27:53Z,qfbmf,1.0.3,,LicenseRef-QFBMF-Research-Use,33263,Structure-aware Bayesian matrix factorization for incomplete plant trait matrices
+2026-12-28T19:29:40Z,authority-mcp,0.1.0,Open Honest Foundation <contact@openhonest.org>,Apache-2.0,156714,"Guided MCP server for scholarly, web, and AI entity authority (ORCID, OpenAlex, Zenodo, Wikidata, ROR, JSON-LD, GEO)."
+2026-12-28T19:30:19Z,pii-masking-system,0.1.0,,Apache-2.0,1049695,Detect and pseudonymize personal information in documents
+2026-12-28T19:30:53Z,batchforecast-ets,0.5.0,,Apache-2.0 AND MPL-2.0 AND BSD-3-Clause AND (Apache-2.0 WITH LLVM-exception),756431,Optional standalone AutoETS forecasting package with a compiled C++20 kernel.
+2026-12-28T19:31:32Z,batchforecast-arima,0.5.0,,Apache-2.0 AND MPL-2.0 AND BSD-3-Clause AND (Apache-2.0 WITH LLVM-exception),785364,Optional standalone AutoARIMA forecasting package with a compiled C++20 kernel.
+2026-12-28T19:34:48Z,technospam-sdk,2026.1228.2,"""Vignesh T.V"" <vignesh@algoshred.com>","Copyright (c) 2025 Burdenoff Consultancy Services Private Limited, Algoshred Technologies Private L…",30492,Official Python SDK for Technospam — thin shell over burdenoff-sdk-libs
+2026-12-28T19:35:00Z,library-desk,1.0.0,,,56320,"Library Management System in Python and MySQL, with a terminal menu, a simple GUI and an interactive GUI."
+2026-12-28T19:35:01Z,gaara-sh,0.1.0,Raeth Corporation,MIT,42409,"Create Gaara sandboxes, run commands and manage files."
+2026-12-28T19:36:37Z,tribulnation-ondo-perps,0.1.0,,MIT,40036,Tribulnation SDK implementation for Ondo Perps perpetuals.
+2026-12-28T19:37:21Z,batchforecast,0.5.0,,Apache-2.0,93048,"Batch time-series forecasting, backtesting, and per-series model selection."
+2026-12-28T19:37:23Z,freeflow-labeling,0.1.0,,Apache-2.0,165678,Computer-vision dataset platform: fast manual labeling for object detection
+2026-12-28T19:39:30Z,memvm,0.1.1,Betim Bahtiri,Apache-2.0,429440,"Executable, drift-aware, and anytime-valid experience compiler and advisory rule engine for AI agents"
+2026-12-28T19:39:37Z,precisionscale,1.0.0,PrecisionScale contributors,MIT,47714,Verifiable arbitrary-precision online learning with deterministic parallel training
+2026-12-28T19:41:25Z,neural-swarms,0.1.0,Avishek Biswas,MIT,216941,A minimal harness that gives birth to swarms of coding agents
+2026-12-28T19:41:47Z,sftpx,0.1.0,vieiradsousa <14282727+vieiradsousa@users.noreply.github.com>,Apache-2.0,125318,"SFTP client with host-key verification on by default, atomic uploads and verified resume; includes a pysftp-shaped compatibility module"
+2026-12-28T19:41:55Z,lakehouse-erase,0.1.0,vieiradsousa <14282727+vieiradsousa@users.noreply.github.com>,Apache-2.0,164838,Read-only scanner that finds where a data subject's identifiers physically survive in Apache Iceberg and Delta Lake tables after a DELETE.
+2026-12-28T19:42:04Z,pyhive-ng,0.1.0,vieiradsousa <14282727+vieiradsousa@users.noreply.github.com>,Apache-2.0,170198,"Typed, pure-Python HiveServer2 client (DB-API 2.0) for Hive and Spark Thrift Server"
+2026-12-28T19:43:07Z,pbip-documenter,6.3.1,Jakub Holasek,Apache-2.0,616758,"Power BI documentation generator: turns PBIP, PBIR and TMDL projects into editable Word specifications"
+2026-12-28T19:43:37Z,pathtube,0.1.1,"Hao Zhang, Matthew Otten",MIT,11636070,"A classical algorithm for quantum dynamics, based on Feynman paths"
+2026-12-28T19:46:11Z,rath-cli,0.1.1,UltraInstinct21,MIT,405773,"Rath — You steer. Intelligence drives. Open-source, provider-agnostic coding agent harness built in Python."
+2026-12-28T19:47:08Z,llmvega,0.1.0,,Apache-2.0,17549908,Python SDK for the LLMVega LLM gateway
+2026-12-28T19:47:30Z,pnlagents-mcp,2.13.1,,MIT,211614,"Zero-dependency Python stdio MCP servers (70 Grade-A tools): PnLAgents Open Net-PnL Arena, 20 zero-key open APIs/scrapers, and Bring-Your-Own-Tor defensive OSINT."
+2026-12-28T19:48:17Z,mcp-security-eu-compliance-cli,0.2.0,,MIT,33050,"Zero-dependency Python stdio MCP server & CLI: EU AI Act Art. 12 log redaction, NIS2 Art. 21 headers, MCP JSON Schema validation, prompt-injection scanning, and GitHub Actions SHA-pin audits."
+2026-12-28T19:48:21Z,n8n-mcp-workflow-security-auditor,0.2.0,,MIT,12194,"Zero-dependency Python 3.9+ CLI auditing n8n workflow JSONs & MCP tool schemas for hardcoded secrets, unauthenticated webhooks, SSRF URLs & loose schemas."
+2026-12-28T19:48:59Z,stark-quant,1.0.0,StaRK Systems,MIT,41053,"Zero-dependency, fully typed quant formulas for crypto perpetuals, funding, liquidation, Kelly sizing, Polymarket, DeFi, DCA, tax and CAGR - the math behind tools.stark-bot.com."
+2026-12-28T19:49:40Z,saas-cfo-unit-economics-cli,0.2.0,,MIT,12682,"Zero-dependency Python 3.9+ CLI for SaaS & AI-Agency unit economics: MRR, Gross Margin, LTV:CAC, Burn Multiple, Cash Runway & Tax Reserve."
+2026-12-28T19:49:42Z,spf-dmarc-mta-sts-auditor-cli,0.2.0,,MIT,12168,"Zero-dependency Python 3.9+ CLI auditing SPF TXT records against RFC 7208's 10-lookup limit, validating DMARC policies & generating RFC 8461 mta-sts.txt."
+2026-12-28T19:49:57Z,webhook-hmac-idempotency-verifier-cli,0.2.0,,MIT,11908,"Zero-dependency Python 3.9+ CLI for constant-time HMAC-SHA256 webhook signature verification (Stripe, GitHub, Standard Webhooks) with replay-window checks."
+2026-12-28T19:51:19Z,cloudflare-ai-crawler-firewall-cli,0.2.0,,MIT,10853,"Zero-dependency Python 3.9+ CLI generating Cloudflare WAF expressions, NGINX user-agent blocks & robots.txt rules for AI training vs. search bots."
+2026-12-28T19:51:19Z,rag-faithfulness-eval-cli,0.2.0,,MIT,11171,"Zero-dependency Python 3.9+ deterministic RAG evaluator ($0/run) checking numeric faithfulness, context token overlap & citation presence in JSONL suites."
+2026-12-28T19:51:32Z,telekinesis-babynav,0.1.0,Telekinesis <support@telekinesis.ai>,,518082,A lightweight NavStack-style navigation framework built on BabyROS
+2026-12-28T19:51:40Z,eu-ai-act-art12-log-redactor-cli,0.2.0,,MIT,11840,"Zero-dependency Python 3.9+ CLI that redacts PII/secrets (emails, IBANs, JWTs, API keys, IPv4) and emits SHA-256 hash-chained EU AI Act Art. 12 audit logs."
+2026-12-28T19:52:32Z,k2m,1.0.0rc1,Eyob Nebyou,MIT,359353,Train on Kaggle's free GPU and fail over to Modal from the last checkpoint when Kaggle stops.
+2026-12-28T19:52:57Z,github-actions-sha-pin-auditor-cli,0.2.0,,MIT,11980,"Zero-dependency Python 3.9+ CLI auditing GitHub Actions workflows for unpinned action tags, unsafe pull_request_target checkouts & missing permissions."
+2026-12-28T19:52:57Z,mcp-json-schema-validator-cli,0.2.0,,MIT,11452,"Zero-dependency Python 3.9+ CLI validating MCP tools/list JSON schemas for additionalProperties: false, maxLength/maxItems bounds & destructiveHint."
+2026-12-28T19:53:15Z,nis2-security-header-auditor-cli,0.2.0,,MIT,11435,Zero-dependency Python 3.9+ CLI scoring HTTP security headers against EU NIS2 Art. 21 baselines and outputting hardened NGINX/Cloudflare/Firebase rules.
+2026-12-28T19:54:22Z,telenot-api,1.0.0b1,flashjmp,EPL-2.0,110369,Asynchronous API for Telenot Complex alarm systems (GMS) over a TCP-to-serial bridge
+2026-12-28T19:54:26Z,gwifi,0.5.0,Edmond Abraham,MIT + NO CLAUDE License (MITNC-1.0) SPDX-License-Identifier: LicenseRef-MITNC-1.0 Copyright (c) 202…,166270,"Cross-platform Python CLI, Web UI, Desktop app, MCP server, and REST/gRPC/local client for Google Wifi and Nest Wifi"
+2026-12-28T19:54:31Z,llm-prompt-injection-mcp-scanner-cli,0.2.0,,MIT,11120,"Zero-dependency Python 3.9+ CLI scanning prompts, RAG chunks & MCP tool descriptions for prompt injection, invisible Unicode smuggling & data exfiltration."
+2026-12-28T19:55:28Z,redline-llm,0.2.0,Aidan E Shin Tan Teh,MIT,372933,"Prompt-injection red-teaming for LLM apps: attack corpus, detectors, ASR metrics, CI gate."
+2026-12-28T19:55:52Z,satsforge-mcp,1.2.1,Paggayoue,MIT,1224858,MCP stdio server and L402 client for the SatFetch L402 Web Tools API.
+2026-12-28T19:56:37Z,refsentinel,0.2.0,Sunny Kant Kumar,MIT,443148,"Check biomedical citations: does the paper exist, are the details right, and has it been retracted or corrected."
+2026-12-28T20:00:08Z,reentrix,0.4.1,Mariano Aguero,MIT,72089,"Security checks for Foundry and Hardhat projects: scanners, access control, test quality, mutation and fuzzing in one report"
+2026-12-28T20:00:22Z,procuratornodus,0.1.0a1,Procurator Nodus,Apache-2.0,379753,Consumer SDK for Procurator Nodus (REST).
+2026-12-28T20:04:51Z,hank-codesets,0.0.0,,,2525,Reserved name. This package contains no code. The real library is not on PyPI.
+2026-12-28T20:05:56Z,ajolote,0.1.0,,MIT,64918,Control local de cobros e impuestos estimados para freelancers mexicanos en RESICO.
+2026-12-28T20:06:24Z,eventobj,0.1,Souheil Chelfouh <trollfot@gmail.com>,MIT,11172,"Events, handled by their type and by the types of the values they carry"
+2026-12-28T20:09:06Z,tonal-harness,0.1.0,Búho Zurdo,"MIT License Copyright (c) 2026 Buho Zurdo Permission is hereby granted, free of charge, to any pers…",16650,"A unified, hermetic, fully deterministic execution harness for Devs, DevOps, and DataOps."
+2026-12-28T20:09:59Z,roci-py,1.0.0,Jonathan Enzinna <hello@jonnyfunfun.ninja>,MIT,129390,"A small, fast, Jekyll-ish static site generator."
+2026-12-28T20:15:04Z,predalpha,0.3.0,selphaware,MIT,49357,"Forecasts how far prices will move, and shows how much of it is more than luck"
+2026-12-28T20:16:00Z,prompt-compressor-spru,1.3.1,Spru <szhmi@pm.me>,MIT,45663,"Prompt Compressor: сжатие длинных промптов без потери фактов. Установка и подключение MCP к Claude Code, Claude Desktop, Cursor, VS Code, Windsurf и Continue одной командой."
+2026-12-28T20:17:50Z,shotpost,0.1.0,,MIT,149871,"Turn phone clips into finished short videos: fit, crop, caption, cut to the beat and post. No GPU, no paid services."
+2026-12-28T20:18:05Z,lupaxa-terminalboard,0.0.1,The Lupaxa Project,"MIT License Copyright (c) The Lupaxa Project Permission is hereby granted, free of charge, to any p…",88533,"Configurable terminal information boards built from widgets, layouts, and themes."
+2026-12-28T20:18:22Z,crimsonbrowser,0.2.0.dev2,CrimsonBrowser,MIT,839858,Anti-detect Chromium launcher and SDK for Playwright and Selenium
