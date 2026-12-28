@@ -1,0 +1,48 @@
+created_at,package,version,author,license,size,summary
+2026-12-28T05:20:16Z,aft-language,2.0.0,Aft Team,MIT,33877647,"Aft — linguagem de programação interpretada, construída sobre Python"
+2026-12-28T05:22:53Z,voiceaeg,0.4.0,,,119411,VoiceAEGis: reproducible red-teaming and evidence harness for EN/TH/AR/MS/TR/ZH code-switched voice and RAG agents.
+2026-12-28T05:24:07Z,pewpew-muninn,0.2.13,Pewpew,Apache-2.0 AND BSD-3-Clause,25108841,Muninn agent messaging CLI for Linux x86_64
+2026-12-28T05:24:14Z,chess-line-interface,0.2.1,,GPL-3.0-or-later,2550304,"Chess Line Interface: a chessboard, real clocks, and a little room to think — in your terminal."
+2026-12-28T05:25:07Z,cyxel,0.0.1.dev0,,MIT,2642,Cyxel — 3D motion & video engine (C++ core) built for AI Agents. Everything is just lines of code.
+2026-12-28T05:26:44Z,rask-cli,0.3.0,,MIT OR Apache-2.0,6236606,A task runner configured in KDL
+2026-12-28T05:29:43Z,apputil,0.1.1,,,8239,Utility functions for desktop apps.
+2026-12-28T05:30:02Z,ml4sci-contributor,0.1.0,,,37653,Two Codex skills for contributing to DeepLense and understanding GitHub issues and pull requests.
+2026-12-28T05:33:02Z,avikala,0.7.0a1,Sourav Dhar,Apache-2.0,295963,"Turn PDF, PNG and JPEG documents into Markdown and structured elements with small open-weight models you run yourself."
+2026-12-28T05:33:05Z,avikala-app,0.7.0a1,Sourav Dhar,Apache-2.0 AND BSD-3-Clause AND OFL-1.1,2407364,"The web app of Avikala: a document beside what was read on it, served to your own computer alone."
+2026-12-28T05:33:06Z,avikala-mcp,0.7.0a1,Sourav Dhar,Apache-2.0,72741,An MCP tool that parses a document in a workspace folder with a running Avikala target.
+2026-12-28T05:36:43Z,retryledger,0.1.0.dev1,Adrael Daniel Girma,Apache-2.0,189858,"A durable Python SDK for safe API retries, operation tracking, and evidence-driven reconciliation."
+2026-12-28T05:37:22Z,adam-tts,1.1.0,,,8968443,Local English ADAM speech synthesis
+2026-12-28T05:41:29Z,spec2sim,0.2.2,Anurag Jaiswal,MIT,145882,"Compile system specs into sandboxed executable state machines, attack them with bounded model checking and fault simulation, and emit verified minimized counterexamples."
+2026-12-28T05:43:50Z,uske-gate,0.1.0,uskedev,MIT,22845,"Client for gate: license activation, device limits and offline Ed25519 license verification."
+2026-12-28T05:45:44Z,code-performance,0.2.0,Yasar Ayhan Kaya,Apache-2.0,385897,"Check whether a code change cuts CPU time and memory, to speed up code or lower a cloud bill. Measures before and after. MCP server and CLI for coding agents."
+2026-12-28T05:46:09Z,auto-mas-storage-cleaner,0.1.0,悠闲小子,LicenseRef-MITNC-1.0,41005,AUTO-MAS 空间分析与清理工具插件：可视化查看 history 与 data 目录占比，按风险分级与影响说明安全清理至系统回收站
+2026-12-28T05:48:45Z,lidar-imu-calib,0.1.0,TakSeungJun,MIT,118978,"Fast, ROS 2-native targetless LiDAR-IMU spatiotemporal calibration tool with HTML diagnostics"
+2026-12-28T05:50:31Z,pgc-ri2-conformance,12.0.0,Bhash Ganti <bachipeachy@gmail.com>,Apache-2.0,1076276,"RI-2 conformance systems: five domains, one federation, their cases and the demo"
+2026-12-28T05:50:33Z,pgc-ri2-construction,12.0.0,Bhash Ganti <bachipeachy@gmail.com>,Apache-2.0,715704,"RI-2 construction: admits or refuses a proposal, and seals what it admits into a snapshot"
+2026-12-28T05:50:40Z,pgc-ri2-execution,12.0.0,Bhash Ganti <bachipeachy@gmail.com>,Apache-2.0,14957809,"RI-2 runtime: runs and serves what a sealed snapshot declares, with WebAssembly components"
+2026-12-28T05:50:42Z,pgc-ri2-platforms,12.0.0,Bhash Ganti <bachipeachy@gmail.com>,Apache-2.0,349627,"RI-2 platform signed_federated: its dossier, registry, proposal and built components"
+2026-12-28T05:51:47Z,safecodecs,0.0.1,,Apache-2.0,10132,Reserved name. An upcoming project will publish memory-safe compression codecs for chunked array data here. This version contains no code.
+2026-12-28T05:52:54Z,kijkdoos,0.1.0,Bedrock.engineer,Apache-2.0,3016961,"A good-looking 3D viewer for georeferenced BIM in Python notebooks, on a map with terrain and 3D Tiles"
+2026-12-28T05:55:16Z,just-another-auditor,0.1.0,,Apache-2.0,451704,Multi-agent vulnerability research pipeline for Python and JavaScript repositories
+2026-12-28T06:01:05Z,d8lang,0.0.1,,MIT,6054,"A dense, versioned codebook language for AI agents, with English alongside"
+2026-12-28T06:01:27Z,vault-keys,0.1.0,,,149324,轻量 Vault 密钥管理引擎：渲染 YAML → diff 远端现状 → apply（Vault HTTP API + kubectl），无本地 state
+2026-12-28T06:01:42Z,aksara-ocr,2.9.1,,Apache-2.0,110137,"Open-source OCR for Javanese (Hanacaraka) and Sundanese script: CRNN+CTC models, training pipeline and the Aksara Lens web app"
+2026-12-28T06:04:12Z,mcpjam,0.0.1,Sunny Singh <sunny@firstlightdog.com>,,1303,Placeholder held for the MCPJam team. Contains no code.
+2026-12-28T06:04:18Z,pyproven,0.1.0,,Apache-2.0,46732,"Contracts for Python functions, proved for every input with Z3."
+2026-12-28T06:04:28Z,airprompter-datastore-azure-blob,0.4.10,AirPrompter,BSD-3-Clause,11906,"The AirPrompter release datastore over an Azure Blob Storage container: a KvStore with Blob Storage's own conditional writes (If-None-Match, If-Match), for kv_release_datastore — the puller writes se…"
+2026-12-28T06:04:30Z,datalensapt,0.1.0,Adithya P T,MIT,9865,Profile pandas tables and validate customer-level churn rates
+2026-12-28T06:05:58Z,airprompter-datastore-gcs,0.4.10,AirPrompter,BSD-3-Clause,11696,"The AirPrompter release datastore over a Google Cloud Storage bucket: a KvStore with Cloud Storage's own generation preconditions (ifGenerationMatch), for kv_release_datastore — the puller writes sea…"
+2026-12-28T06:08:52Z,lowertier,0.0.6,,,81516801,Peer-to-peer VPN with routed IP and optional Layer 2 Ethernet bridging
+2026-12-28T06:08:57Z,buckettrace,0.1.0,Systems in Production <hello@systemsinproduction.dev>,Apache-2.0,249418,"strace for S3, GCS, and Cloudflare R2 — block accidental production writes, expose hidden request-amplification bills, and gate storage regressions in CI with zero runtime dependencies."
+2026-12-28T06:09:20Z,codrone-sim,0.1.0,오정민,MIT,24876,코드론에듀(CoDrone EDU) 실기체를 날리기 전에 코드를 미리 확인하는 수업용 가상 드론 (충남드론항공고등학교)
+2026-12-28T06:09:52Z,munigguf3,1.0.0,Tsukasa OI,MIT,71399,"Small yet Unified, Purpose-built GGUF library"
+2026-12-28T06:09:54Z,munigguf3-cli,1.0.0,Tsukasa OI <floss_llm@irq.a4lg.com>,MIT,29214,CLI utilities to handle/inspect GGUF files
+2026-12-28T06:11:02Z,h2run,0.1.0,Aaditya Kumar,MIT,127977,Reproducible research runs on UCLA's Hoffman2 cluster
+2026-12-28T06:12:05Z,generic-embedding-local,0.0.1b5667,Circles,MIT,3854,PyPI generic-embedding-local Python Package owned by Circlez.ai
+2026-12-28T06:13:13Z,tinver,1.0.0,,MIT,9263,"틴버 문자 API (Korean SMS/LMS/MMS) — zero-dependency client: send, reserve, results, idempotent retries"
+2026-12-28T06:13:24Z,wellkit-mcp,0.10.0,Esteban Isea,Apache-2.0,356954,Local MCP server: ask Wellkit petroleum engineering questions about your wells from an AI assistant.
+2026-12-28T06:15:38Z,milliframe-guard,0.1.1,Milliframe,Apache-2.0,102049,"Check PDFs, Office files and agent payloads with Milliframe on the Cloud API or your own server, with one result type and every custody record recomputed."
+2026-12-28T06:15:41Z,milliframe-mcp,0.1.0,Milliframe,Apache-2.0,40121,"An MCP server that checks PDFs, Office files and agent payloads before your model acts on them: hidden text, prompt injections, fake redactions, and destructive PDF redaction."
+2026-12-28T06:15:43Z,langchain-milliframe,0.1.0,Milliframe,Apache-2.0,28109,"LangChain tools, agent middleware and a document transformer that check PDFs, Office files and tool results with Milliframe before a model reads them."
+2026-12-28T06:15:45Z,llama-index-postprocessor-milliframe,0.1.0,Milliframe,Apache-2.0,16798,LlamaIndex node postprocessor and ingestion transform that check passages and their source files with Milliframe before a model reads them.
+2026-12-28T06:16:08Z,proof-mcp,0.2.0,Balanov.PRO,MIT,105096,Exit code 0 is not proof. An MCP server that gives your agent the ability to prove its work.
