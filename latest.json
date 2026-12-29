@@ -1,20 +1,20 @@
 {
   "list": {
-    "count": 54,
-    "from": "2026-12-29T03:21:57.763213Z",
-    "path": "data/new-packages-2026-12-29T04-18-44-115016Z.csv",
-    "to": "2026-12-29T04:18:44.115016Z"
+    "count": 39,
+    "from": "2026-12-29T04:18:44.115016Z",
+    "path": "data/new-packages-2026-12-29T05-20-34-787634Z.csv",
+    "to": "2026-12-29T05:20:34.787634Z"
   },
   "pending": [
     {
-      "attempts": 4,
-      "created_at": "2026-12-29T01:14:07Z",
-      "package": "fieldseal-sqlalchemy",
-      "since": "2026-12-29T00:18:37.733355Z",
-      "version": null
+      "attempts": 1,
+      "created_at": "2026-12-29T05:00:21Z",
+      "package": "khmer-names-py",
+      "since": "2026-12-29T04:18:44.115016Z",
+      "version": "1.0.0"
     }
   ],
-  "serial": 45899076,
+  "serial": 45901230,
   "source_truncated": false,
-  "window": "2026-12-29T04:18:44.115016Z"
+  "window": "2026-12-29T05:20:34.787634Z"
 }

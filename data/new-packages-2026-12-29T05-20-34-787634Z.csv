@@ -1,0 +1,40 @@
+created_at,package,version,author,license,size,summary
+2026-12-29T04:22:56Z,eric-education-mcp-server,1.0.1,SMABoundless,MIT,59368,"MCP server for searching ERIC — 2M+ education research records, no API key required"
+2026-12-29T04:22:58Z,worldcat-mcp-server,1.0.1,SMABoundless,MIT,46158,"MCP server for WorldCat — 500M+ library records with LCSH subjects, LC/Dewey classification, and citation export"
+2026-12-29T04:28:16Z,uids,0.0.0,,,1814,
+2026-12-29T04:31:53Z,isaacsim-rendering-lite-gl,0.0.0a0,NVIDIA Kitmaker Team,Apache-2.0,1101,Zero version placeholder for isaacsim_rendering_lite_gl
+2026-12-29T04:32:43Z,dunjia,0.1.0,tanbopiao,MIT,16691,遁甲：LLM 隐私防火墙，规则检测＋脱敏＋假名还原（masquerade 轻量化复刻）
+2026-12-29T04:33:31Z,flake8-tmo,0.3.0,,MIT,270887,"Find database, Redis and network clients created without a timeout (command and flake8 plugin)"
+2026-12-29T04:34:04Z,geo-keywords-sdk,0.1.0,,,9608,Server-side Python client for the GEO Keywords REST API
+2026-12-29T04:34:41Z,mpl-arabic,1.0.0,ArabyBot <support@arabybot.com>,MIT,31252,"Right-to-left charts for Matplotlib: mirrored layout, Arabic digits, month names by country and Hijri dates."
+2026-12-29T04:35:04Z,example-app4,0.1.0,alwy95,,2545,Add your description here
+2026-12-29T04:36:55Z,epitaxy,0.2.2,AIPPS LLC <support@epitaxy.dev>,MIT,15496,"Test firmware on a real ESP32-S3 board: flash it, drive and measure its pins, and get pass or fail"
+2026-12-29T04:37:19Z,vidrecall,0.1.0,Harsh,MIT,169592,Search inside videos by what is said and what is seen. Fully offline.
+2026-12-29T04:38:07Z,numenomics,0.8.0,Maximilian Scholz,Apache-2.0,21774959,Native Rust probabilistic programming language (Numenomics PPL) and Cascade Bayesian inference engine with zero-copy NumPy views
+2026-12-29T04:39:22Z,fontpkg-darker-grotesque,1.0,,OFL-1.1,55808,"Darker Grotesque font family, packaged for Python by fontpkg"
+2026-12-29T04:39:24Z,fontpkg-syncopate,1.1,,Apache-2.0,110819,"Syncopate font family, packaged for Python by fontpkg"
+2026-12-29T04:39:27Z,fontpkg-racing-sans-one,1.1,,OFL-1.1,65877,"Racing Sans One font family, packaged for Python by fontpkg"
+2026-12-29T04:39:28Z,fontpkg-mrs-saint-delafield,1.0,,OFL-1.1,33646,"Mrs Saint Delafield font family, packaged for Python by fontpkg"
+2026-12-29T04:39:35Z,repo-recall-mcp,0.2.1,Priyanshu Singh,MIT,331627,"Local MCP server for finding code locations, design decisions and Git history"
+2026-12-29T04:42:38Z,delta-trace-db-disk,0.11.3,Masahide Mori,Apache-2.0,279161,A disk-based database that executes the same queries as delta-trace-db.
+2026-12-29T04:42:56Z,comic-loc-eval,0.1.0,Ethan Lin <hello@mangatranslate.com>,"MIT License Copyright (c) 2026 Ficory LLC Permission is hereby granted, free of charge, to any pers…",114024,"Standalone MIT evaluation and Document v5 validation toolkit for multimodal comic, manga, and webtoon localization."
+2026-12-29T04:42:56Z,tokenrhythm-jev-router,0.2.0,,Apache-2.0,5784,"TokenRhythm model routing client, LangChain middleware and optional LLM CLI adapter"
+2026-12-29T04:43:03Z,manga-ocr-bench,3.3.0,"""MangaTranslate.com (Ficory LLC)"" <hello@mangatranslate.com>",MIT,74148,"MangaTranslate.com — Open, copyright-free (CC0-1.0 data / MIT code) multilingual single-page evaluation benchmark (24 plates, 109 regions, 28 SFX) & zero-dependency NFKC CLI for manga, manhwa, manhua…"
+2026-12-29T04:46:03Z,blz-evidence,0.1.2,BlazerOps <contact@hyades.space>,Apache-2.0,72832,"Module-extensible pipeline contracts, execution bills of materials (RunBom), and verifiable acceptance records."
+2026-12-29T04:46:55Z,irs-csed-codes,1.0.1,PDFWorkpapers Maintainers,CC-BY-4.0,7889,Structured open dataset of 57 official IRS IDRS Transaction Codes (TC 150-977) and 7 statutory CSED tolling rules (IRC 6502/6331k/6330e) for tax pros and CPA tooling.
+2026-12-29T04:47:08Z,juzhen-bench,0.1.0,,GPL-3.0-or-later,58043,Cross-platform ML benchmark suite (CPU / CUDA / ROCm / Metal) powered by Juzhen
+2026-12-29T04:49:30Z,ideal-pwm-generator,0.1.0,"Science Solutions International Laboratory, Inc.",MIT,2769139,Ideal SPWM/SVM voltage functions for three-phase and multiphase motors and converters
+2026-12-29T04:49:53Z,axon-nn,1.0.0,,MIT,769636,Dense neural networks in C with a Python interface
+2026-12-29T04:51:00Z,aiorepetier,0.1.1,Zack Cornelius <zcorneli.iit@gmail.com>,MIT,125457,Asynchronous Python client for Repetier-Server using aiohttp WebSockets and REST.
+2026-12-29T04:51:19Z,maildns-check,1.0.0,,MIT,7505,"Check a domain's MX, SPF, DMARC and DKIM records from the command line. No dependencies."
+2026-12-29T04:55:09Z,auto-mas-maanikki-adapter,0.1.0b2,半糖咖啡 (CoffeeRong),AGPL-3.0-or-later,512095,AUTO-MAS MaaNikki 专项适配插件（基于公开自动化契约与纯声明式 UI）
+2026-12-29T04:55:39Z,humanhands,0.1.1,gsscala,MIT AND CC-BY-4.0,50231,"One simulated person who moves, clicks, scrolls, and types like real people, on the desktop or in Playwright"
+2026-12-29T04:57:24Z,vsop87-astrocartography,1.0.0,HoroscopeMap Maintainers,CC-BY-4.0,17405,VSOP87 Astrocartography 200-city relocation atlas and zero-dependency spherical-trigonometry ASC/MC/planetary-line solver.
+2026-12-29T04:58:04Z,kvlens,0.1.0,Dhaval Lunagariya,MIT,291307,"Lightweight, non-blocking web workbench for Redis and Redis Cluster"
+2026-12-29T04:58:41Z,docx-pilot,0.1.0,TheBarli,MIT,207876,"Multi-backend FastMCP server for .docx editing across live Microsoft Word (COM), live LibreOffice Writer (PyUNO), and headless python-docx/lxml."
+2026-12-29T04:59:28Z,shadow-mcp-scanner,0.1.0,zuwardo-zero,MIT,110625,Offline-first CLI scanner that discovers AI agents and Model Context Protocol (MCP) servers and evaluates security risks.
+2026-12-29T05:00:42Z,nexcloud,0.4.0,Physion Labs <support@physionlabs.ai>,Apache-2.0,301636,Official Python client for the NexCloud fine-tuning API.
+2026-12-29T05:00:50Z,tribecacredit,0.1.0,Tribeca Credit,MIT,22109,Typed Python client for the Tribeca Credit API and MCP
+2026-12-29T05:03:14Z,blademaster,0.0.1,,,4995,A framework for RPG item systems.
+2026-12-29T05:13:08Z,ai-security-gate,0.1.3,Sumit Purandare,MIT,42377,Local-first static security checks for AI agent repositories
+2026-12-29T05:15:21Z,names-khmer,1.0.0,,MIT,26929,"Generate random Khmer full, first, and last names (~298k unique combinations, unlimited with repeats), inspired by the Python names package."
