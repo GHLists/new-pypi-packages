@@ -1,27 +1,27 @@
 {
   "list": {
-    "count": 74,
-    "from": "2026-12-29T16:18:41.991511Z",
-    "path": "data/new-packages-2026-12-29T17-19-49-306512Z.csv",
-    "to": "2026-12-29T17:19:49.306512Z"
+    "count": 72,
+    "from": "2026-12-29T17:19:49.306512Z",
+    "path": "data/new-packages-2026-12-29T18-20-21-958178Z.csv",
+    "to": "2026-12-29T18:20:21.958178Z"
   },
   "pending": [
     {
       "attempts": 1,
-      "created_at": "2026-12-29T17:15:18Z",
-      "package": "execlabshq-exstrip",
-      "since": "2026-12-29T16:18:41.991511Z",
-      "version": null
+      "created_at": "2026-12-29T18:19:25Z",
+      "package": "crushml",
+      "since": "2026-12-29T17:19:49.306512Z",
+      "version": "0.1.0"
     },
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-29T15:08:46Z",
       "package": "tenspile",
       "since": "2026-12-29T14:18:51.940651Z",
       "version": null
     }
   ],
-  "serial": 45930940,
+  "serial": 45933968,
   "source_truncated": false,
-  "window": "2026-12-29T17:19:49.306512Z"
+  "window": "2026-12-29T18:20:21.958178Z"
 }

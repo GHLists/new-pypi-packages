@@ -1,0 +1,73 @@
+created_at,package,version,author,license,size,summary
+2026-12-29T17:15:18Z,execlabshq-exstrip,0.1.4,,MIT,10726264,"Local-first PII detection, identity-aware replacement, and optional encrypted restoration SDK powered by ExStrip Nano."
+2026-12-29T17:21:47Z,agentshield-zero,1.0.0,AgentShield Maintainers,MIT,100102,"Zero-dependency, sub-millisecond security firewall for AI agents, OpenAI Agents SDK, and MCP servers."
+2026-12-29T17:22:07Z,sdv-org-cert,0.1.3,Uwe,,114905,SDV SSH certificate client and server
+2026-12-29T17:24:09Z,junk-reader,0.1.0,Saifullah Jailani,MIT,312925,"Read rows from messy CSV, JSON, XML and SQL dumps, packed or not, as a stream, and tell every issue on the way"
+2026-12-29T17:26:00Z,atomic-mail-manager,0.0.1,TanmoyTheBoT <tanmoysarkershuvo@gmail.com>,MIT,321846,Local multi-account login and browser-session manager for atomicmail.io
+2026-12-29T17:29:45Z,snowrt,0.1.0,,Apache-2.0,119990,Linux runtime for AMD gfx11 kernel dispatch and graph replay
+2026-12-29T17:29:46Z,preddata-sdk,0.2.0,Sardaukar Data,MIT,26802,Open-source Python client & deterministic multi-venue L2 order-book replayers for Sardaukar Data Parquet archives
+2026-12-29T17:30:38Z,keptgate,0.1.0,,Apache-2.0,39149622,A gate between AI agents and their tools. It stops an action when a stranger chose where the money or data goes.
+2026-12-29T17:30:47Z,droidhub,0.9.0,DroidHub,MIT,129473,"Connect any app to a DroidHub room: send and receive video, audio and real-time data, call methods across the room, and manage rooms, connections, keys and orgs."
+2026-12-29T17:31:05Z,nirrylabs-labgate,0.1.0,Nirry <labs@nirry.net>,MIT,47335,"Unified zero-dependency OPSEC, binary metadata, Track-1/Track-2 air-gap, and Git authorship gatekeeper CLI and pre-push hook."
+2026-12-29T17:31:10Z,nirrylabs-evalbox,0.1.0,Nirry <labs@nirry.net>,MIT,46864,Rootless cross-OS Linux container grader and hidden-test mutation-kill auditor. Pure standard library.
+2026-12-29T17:31:10Z,pairedstat,0.1.0,Nirry <labs@nirry.net>,MIT,55966,"Zero-dependency matched-budget statistical inference CLI and library for AI evaluations: stratified BCa cluster bootstrap, Welch-Satterthwaite paired tests, exact Wilcoxon signed-rank, Holm-Bonferron…"
+2026-12-29T17:33:15Z,canaryseal,0.1.0,Nirry <labs@nirry.net>,MIT,37006,"Benchmark contamination canary stamper, Merkle holdout anchor, and min-k% memorization-gap tester. Pure standard library."
+2026-12-29T17:33:20Z,nirry-inspect-bridge,0.1.0,Nirry <labs@nirry.net>,MIT,65201,"Zero-dependency interop bridge between Nirry benchmarks, Inspect AI / SWE-bench, OpenTelemetry GenAI spans, playable HTML swarm replays, and NBS-v1 schemas."
+2026-12-29T17:33:36Z,residprobe,0.1.0,Nirry <labs@nirry.net>,MIT,41697,Hybrid Gated-DeltaNet / Sparse MoE / Dense GGUF architecture inspector and PyTorch residual-stream activation hook extractor.
+2026-12-29T17:35:35Z,pymarten,0.1.0a2,Babu Annamalai,MIT,844704,Marten for Python: a document database and event store on PostgreSQL
+2026-12-29T17:35:51Z,pyvessy,0.1.0,SezarTheGreat <jyotishmanjbbarman@gmail.com>,"MIT License Copyright (c) 2026 SezarTheGreat Permission is hereby granted, free of charge, to any p…",252978,An interactive TUI & CLI dashboard for Python virtual environments and dependencies.
+2026-12-29T17:36:49Z,claimgraph,0.1.1,jperod,MIT AND OFL-1.1 AND BSD-2-Clause AND BSD-3-Clause AND Zlib AND Unicode-3.0,11719519,"Build models from first principles, where every number has a reason"
+2026-12-29T17:37:05Z,qq-bot-python-sdk,0.1.0,,,274845,"Async Python SDK for QQ Bot OpenAPI, WebSocket, Webhook and QR registration"
+2026-12-29T17:37:23Z,sparkward,0.1.0,Basha Shaik,MIT,59724,"Statically audit PySpark code for driver-side collect calls, SQL injection, hardcoded secrets, single-partition writes, Python UDFs, cross joins and other job pitfalls, without installing PySpark."
+2026-12-29T17:38:16Z,automata-platform-sdk,0.0.0,,,964,Reserved name to prevent dependency confusion. Contains no code.
+2026-12-29T17:40:37Z,stackemic-core,0.3.0,Lunistic Labs,MPL-2.0,2799260,"The core of Stackemic, the agent-first framework for Python and TypeScript"
+2026-12-29T17:40:58Z,pushary-temporal,0.1.0,Pushary <business@pushary.com>,MIT,28692,"Phone approvals for Temporal Workflows. Your Workflow asks, your user taps Approve or Deny. Miss the push and Pushary can call them."
+2026-12-29T17:40:59Z,eugene-plexus,0.7.6,Eugene Plexus contributors,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",20576,"Self-hosted control plane for organized local AI inference: zero-copy model folders, hardware-fit scoring, supervised upstream engines, and unified OpenAI/Anthropic/Gemini endpoints."
+2026-12-29T17:41:00Z,eugene-plexus-agent,0.7.6,Eugene Plexus contributors,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",1410976,"Per-host node agent for Eugene Plexus: component and engine supervision, runtime admission, engine acquisition, and node enrollment."
+2026-12-29T17:41:02Z,eugene-plexus-common,0.7.6,Eugene Plexus contributors,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",60589,"Shared internal runtime primitives for Eugene Plexus: machine TLS transport, HTTP client factory, token signing/verification, egress guard, GPU probing, and private file helpers."
+2026-12-29T17:41:03Z,eugene-plexus-control,0.7.6,Eugene Plexus contributors,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",556527,"Eugene Plexus control root: the install's trust root, node registry, install-wide topology and replicated control-state log. Exactly one active, plus warm standbys. Spawns nothing."
+2026-12-29T17:41:20Z,rakedb,1.0.0,rakeDB Contributors,Apache-2.0,3005551,"General-purpose SQL workbench and Parquet converter for large nested JSON/JSONL, CSV/TSV and Parquet datasets, powered by DuckDB."
+2026-12-29T17:42:05Z,stackemic-audit,0.3.0,Lunistic Labs,MPL-2.0,8349,Audit plugin for Stackemic applications
+2026-12-29T17:42:06Z,stackemic-auth,0.3.0,Lunistic Labs,MPL-2.0,29587,Authentication plugin for Stackemic applications
+2026-12-29T17:42:07Z,stackemic-caching,0.3.0,Lunistic Labs,MPL-2.0,18293,Caching plugin for Stackemic applications
+2026-12-29T17:42:12Z,msc-rpa,0.1.2,msc <msc.mail@foxmail.com>,MIT,4307295,Windows RPA 工具库：日志、装饰器、Chrome CDP 控制、桌面录屏
+2026-12-29T17:42:48Z,mcp-duckduckgo-kit,1.0.2,Nick Clyde <nick@clyde.tech>,,87544,MCP Server for searching via DuckDuckGo
+2026-12-29T17:42:52Z,mcp-fetch-kit,1.0.2,"Anthropic, PBC.",MIT,72371,A Model Context Protocol server providing tools to fetch and convert web content for usage by LLMs
+2026-12-29T17:42:56Z,mcp-git-kit,1.0.2,"Anthropic, PBC.",MIT,76776,"A Model Context Protocol server providing tools to read, search, and manipulate Git repositories programmatically via LLMs"
+2026-12-29T17:42:59Z,mcp-time-kit,1.0.2,Mariusz 'maledorak' Korzekwa <mariusz@korzekwa.dev>,MIT,51287,A Model Context Protocol server providing tools for time queries and timezone conversions for LLMs
+2026-12-29T17:43:53Z,mage-numworks,1.1.0,"Gauthier Malfilatre, Lucas Cialdella",MIT,5829,PC bindings for the Alpha OS NumWorks' Mage Python module
+2026-12-29T17:44:43Z,aspose-barcode-foss,0.6.0,Aspose Pty Ltd,MIT,271998,"Pure-Python barcode generator for linear and 2D symbologies (Code 128, GS1-128, Code 39, EAN/UPC, QR Code, Data Matrix) with SVG and PNG output."
+2026-12-29T17:45:36Z,pushary-google-adk,0.1.0,Pushary <business@pushary.com>,MIT,23646,"Phone approvals for Google ADK agents. Your agent asks, a person taps Approve or Deny. Miss the push and Pushary can call them."
+2026-12-29T17:46:14Z,elm-model,0.1.0,,,60927,ELM (ExpertLayerModel): Hierarchical 4 -> 16 -> 1 Narrowing Funnel MoE architecture with native GGUF support
+2026-12-29T17:47:40Z,reb-agents,0.2.0,"samimeseik, REB contributors",MIT,415872,"REB: Reverse Engineer any Business. Evidence-graded analysis of how companies, workshops and non-profits actually work, for AI agents (MCP) and the terminal."
+2026-12-29T17:48:07Z,whypip,0.1.0,DevSpecOps,MIT,36162,Zero-runtime-dependency Python dependency graph inspector and environment diagnostic CLI
+2026-12-29T17:50:42Z,fastpeec,0.1.4,Fast-PEEC Authors,,3362917,Sub-second 3D surface-panel PEEC EM screener for pre-EMX RF/mmWave passives and AI-agent loops
+2026-12-29T17:50:59Z,python-apicall,0.1.0,,MIT,60658,Reusable asynchronous REST and GraphQL operations for HTTPX
+2026-12-29T17:51:54Z,tarja-comprehend,0.1.0,Maria Alice Maia <tarja@micah6ai.com>,Apache-2.0,37643,"Amazon Comprehend-compatible PII detection for Brazilian IDs in Portuguese text (CPF, CNPJ incl. alphanumeric, and more), powered by tarja."
+2026-12-29T17:53:46Z,encardata,0.1.0,"""encardata.com"" <support@encardata.com>",MIT,28758,"Encar API client: Encar.com (Korea) used cars as JSON - prices, HD photos, options, inspection and insurance history, VIN."
+2026-12-29T17:54:42Z,codigo-em-dupla-cli,0.1.0,Ederson da Cruz,"Copyright (c) 2026 Ederson da Cruz Este material de apoio do livro ""Código em Dupla: Engenharia de…",36924,Ferramenta local de apoio ao Método DUPLA
+2026-12-29T17:55:25Z,redaktpii,0.1.0,Lukas Burtscher,MIT,107920,Offline GDPR PII redaction for DE/FR/IT/ES combining deterministic rules with a fine-tuned sovereign EU LLM
+2026-12-29T17:58:02Z,fusewall,0.2.0,,"MIT License Copyright (c) 2026 FuseWall Contributors Permission is hereby granted, free of charge,…",92368,"Local MCP stdio firewall, live JSON-RPC inspector, DLP secret redactor, and loop circuit breaker."
+2026-12-29T17:59:34Z,trtvideo,0.8.0,Egor Fyodorov,Apache-2.0,323192,GPU-resident TensorRT video upscaling from compressed input to muxed output
+2026-12-29T17:59:46Z,ssh-mac-healer,0.1.0,TJ NOVA LTD <info@tjnovaltd.com>,MIT,19895,Zero-dependency cross-platform LAN SSH healer: finds machines by physical NIC MAC address after router DHCP changes and updates ~/.ssh/config HostName entries automatically.
+2026-12-29T17:59:52Z,paraxyte,0.12.2,Haashiraaa,Apache-2.0,749282,"Checks a Python web project before it goes live: security holes, bugs and slow code, with fixes."
+2026-12-29T17:59:53Z,browser-agent-guard,0.1.0,TJ NOVA LTD <info@tjnovaltd.com>,MIT,19596,Zero-dependency reliability & compliant human-handoff guardrails for CDP/Playwright/WebBridge browser agents: prevents beforeunload dialog hangs and coordinates strictly human-clicked challenge hando…
+2026-12-29T18:00:16Z,honest-core,0.1.0,SuperInstance (Casey DiGennaro),MIT,785411,"Shared studs for honest building blocks: one verdict and refusal vocabulary, typed certificates, provenance labels and a SHA-256 record chain whose verifier names the first bad record. Rust core, Pyt…"
+2026-12-29T18:01:01Z,code-cleaner-ml,2.0.1,"Michael L. McKnight (ML Innovations Research Lab), Korg (AI assistant, Grok Bot)",Apache-2.0,1318246,"Code Cleaner: multi-language static analyzer with taint tracking, AI-generated-code checks, SARIF output and an LLM fix loop."
+2026-12-29T18:01:27Z,pytest-es-python,1.0.0,EyalSec <support@eyalsec.com>,"MIT License Copyright (c) 2026 EyalSec Permission is hereby granted, free of charge, to any person…",16912,"pytest security plugin: run your tests under es-python (RASP and IAST for Python) and fail the run when outside input reaches a SQL query, a shell command, a file path or a deserializer. One flag: py…"
+2026-12-29T18:01:28Z,e-fixed,0.1.0,SuperInstance (Casey DiGennaro),MIT,1009826,"Anytime-valid e-processes in integer fixed point: a betting martingale in Q16 log2 units with tables rounded down, so Ville's inequality still holds. No floats in the update. Rust core, Python wheel."
+2026-12-29T18:02:40Z,honest-silence,0.1.0,SuperInstance (Casey DiGennaro),MIT,798214,"Tell a quiet stream from a dead one: certified deadband states, a receiver-clock watch that never merges NOT-REPORTING with calm, and the beacon period derived from staleness, latency, tick and drift…"
+2026-12-29T18:02:56Z,crucible-kit,0.79.0,,MPL-2.0,2680423,"A library for building agent applications on coding-agent runtimes: gateways, runtime drivers, typed tools, interactivity, storage — each behind a neutral port."
+2026-12-29T18:06:09Z,neo4j-graph-ltm,0.1.0,,MIT,64927,Neo4j-backed long-term memory for chatbots
+2026-12-29T18:07:20Z,openbuild-ontario,0.1.0,Fathers Contracting,Apache-2.0 AND CC-BY-4.0,186779,Offline construction tools for Python and the command line
+2026-12-29T18:09:40Z,tenon-lean,0.23.0,,Apache-2.0,2581777,"Goal planning, agent orchestration and proof verification for Lean 4"
+2026-12-29T18:09:46Z,tenon-panel,0.23.0,,MIT,8292663,"Local web interface for Tenon proof projects, Lean dependencies and replay"
+2026-12-29T18:11:23Z,ebay-other-apis-python-sdk,0.1.0,eBay Inc.,Apache-2.0,689804,eBay Other APIs SDK for Python.
+2026-12-29T18:11:27Z,Gmail-Organizer,0.1.0,Dev-Raj-2,MIT,102424,"Sort your Gmail into tidy labels on your own computer. Reads senders and subjects only, previews first, undoes anything, never deletes."
+2026-12-29T18:12:23Z,quarry-ofxqif,0.1.0,Quarry Data <quarrydata.lab7053@gmail.com>,MIT,71427,"Stdlib-only Python parser and CLI for OFX 1.x/2.x, QFX and QIF bank statements: 14-column CSV + Summary, exact decimals, MIT."
+2026-12-29T18:12:30Z,livekit-plugins-lookalike,0.5.0,Lookalike,Apache-2.0,55058,Lookalike avatars for LiveKit Agents
+2026-12-29T18:14:49Z,lejepa,0.0.1,Randall Balestriero <randallbalestriero@gmail.com>,MIT,3898035,ToDo
+2026-12-29T18:17:03Z,stafett,0.1.0,OpsMill <info@opsmill.com>,Apache-2.0,172884,"Python library that adds async tasks, events and schedules to any application, without a separate orchestration service."
+2026-12-29T18:18:09Z,vassi,0.1.0,Paul Nührenberg,MIT,1936235,"Verifiable, automated scoring of social interactions in animal groups"
+2026-12-29T18:19:17Z,siftml,0.1.0,Yash Mehla <84175999+yashmehla@users.noreply.github.com>,MIT,174678,"One-command ML model arena & failure explorer: compare models, calibrate confidence, inspect Grad-CAM/saliency errors, and export winners."
+2026-12-29T18:19:47Z,detixapp,0.2.0,Detix,Apache-2.0,599293,Detix test-results CLI and pytest plugin that live-streams CI test runs into Detix.
