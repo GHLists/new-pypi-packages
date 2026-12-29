@@ -1,0 +1,33 @@
+created_at,package,version,author,license,size,summary
+2026-12-29T00:57:29Z,storefront-py,0.1.0,"Resplix, Inc.",Apache-2.0,13572761,Python bindings for Storefront path helpers and provider-backed object storage
+2026-12-29T01:21:06Z,purecore-b3,0.1.0,guilhermegor,MIT,83034,"Implementação independente, em Python, do CORE, o método de margem da câmara da B3"
+2026-12-29T01:22:13Z,spey-olll,0.0.2,"Wolfgang Waltenberger, Anja Butter, Joaquin Iturriza, Sabine Kraml, Rafal Maselek, Humberto Reyes-G…",GPL-3.0,37613,OLLL plugin for spey interface
+2026-12-29T01:24:21Z,tuimoledit,0.5.3,ss0832,Apache-2.0,2015416,"Terminal (TUI) viewer and editor for molecular structures, with vi-like keys"
+2026-12-29T01:26:11Z,mimicneoai,0.2.0b0,Tao Chen,Apache-2.0,1022754,"Discover and prioritise cryptic, microbial and mutation-derived epitopes and assess potential molecular mimicry."
+2026-12-29T01:27:54Z,agentconvoy,0.2.0,Luiz Ribeiro,MIT,1707508,"A terminal dashboard to lead Claude Code, Codex and Antigravity agents across one or many machines."
+2026-12-29T01:30:11Z,procedo,0.3.0,procedo,MIT,1857973,"An embeddable BPM workflow engine for Python — token-based kernel, standalone deployment, pluggable REST/MCP surfaces and expression functions."
+2026-12-29T01:30:38Z,grimoire-lorebook,0.1.0,Juha Jeronen <juha.jeronen@jamk.fi>,BSD-2-Clause,48111,"The lorebook of Raven, for other LLM frontends."
+2026-12-29T01:31:05Z,cavvylab-wirerates,1.0.0,CavvyLab Media <hello@cavvylab.com>,MIT,7396,Zero-dependency client for WireRates.com live international bank wire vs. FX specialist transfer quotes and ECB mid-market benchmarks.
+2026-12-29T01:31:07Z,cavvylab-sweeprates,1.0.0,CavvyLab Media <hello@cavvylab.com>,MIT,7099,"Zero-dependency client for SweepRates.com live NY Fed SOFR, EFFR, and U.S. 13-Week & 4-Week T-Bill benchmarks for brokerage cash-sweep audits."
+2026-12-29T01:31:08Z,cavvylab-iftarates,1.0.0,CavvyLab Media <hello@cavvylab.com>,MIT,7285,Zero-dependency client for IFTARates.com live U.S. EIA weekly PADD diesel prices and official 48-state quarterly IFTA diesel fuel tax rates.
+2026-12-29T01:31:10Z,cavvylab-swipespreads,1.0.0,CavvyLab Media <hello@cavvylab.com>,MIT,7217,Zero-dependency client for SwipeSpreads.com live FRED U.S. Prime rate and Visa/Mastercard interchange & Regulation II Durbin debit benchmarks.
+2026-12-29T01:31:16Z,pysifau,0.1.0,Dheebz,Apache-2.0,651399,"Typed Python data objects for SIF AU: parse, validate and serialise XML and PESC JSON"
+2026-12-29T01:31:56Z,acumenwright,0.28.0,Farhan Zaidi <farhan.zaidi@dreamai.io>,MIT,5287702,"An open-source engine for building AI-native products that know your field: knowledge from your documents, answers with their sources, an agent harness, and connection through ARD and MCP."
+2026-12-29T01:36:03Z,dishdoctor,0.3.0,,MIT,184378,"Read-only tools that find out what is wrong with a Starlink connection, for people and AI agents"
+2026-12-29T01:36:10Z,mandgrid,0.2.0,OrbitalWake,Apache-2.0,638343,"Mandate-enforced execution substrate for AI agents: capability sandbox (bubblewrap/Landlock/seatbelt), information-flow labels, signed metered receipts"
+2026-12-29T01:37:40Z,corelx,1.0.2,TheJarv1s,MIT,253824,"Local CorelDRAW automation CLI with AXI, MCP and REST interfaces"
+2026-12-29T01:39:16Z,batlas,0.1.0,,MIT,34589,Search and play Broadcast Atlas from a terminal
+2026-12-29T01:45:23Z,tritkit,0.0.1,onlygummy,Apache-2.0,119294,Pretrain ternary language models on CPU or CUDA from streamed documents
+2026-12-29T01:50:47Z,pytest-ast-impact,0.1.0,Jason McSwain,Apache-2.0,58679,"Stateless, worktree-safe AST-based Regression Test Selection plugin for pytest."
+2026-12-29T01:54:50Z,adk-agent37,0.1.0,Agent37,MIT,25572,Agent37 sandboxes as an environment for Agent Development Kit (ADK) agents
+2026-12-29T01:56:08Z,prowise-cli,0.2.0,,,38839,Discovery-driven CLI for the Prowise public API
+2026-12-29T01:57:56Z,merge-lease,1.0.1,Jon Meitz,MIT,119853,"Multi-agent symbol lock, AST blast-radius, pre-merge semantic conflict detector, and structured handoff MCP server"
+2026-12-29T01:57:57Z,splice-lab,1.0.0,Jon Meitz,MIT,118798,"Offline multi-agent neural splicing workbench for .safetensors weight, layer, and LoRA merging"
+2026-12-29T01:57:58Z,tool-gate-cli,1.1.0,Jon Meitz,MIT,106060,"Live runtime stdio MCP proxy, spend/loop circuit breaker, and secret/PII firewall"
+2026-12-29T01:57:59Z,context-shield-cli,1.1.1,Jon Meitz,MIT,98384,"Deterministic, local-first untrusted-data sanitizer and prompt-injection defense MCP server, CLI, and CI gate"
+2026-12-29T01:58:02Z,lulumelon,0.2.0,Damla Su Bilge,MIT,867419,"Measure how an answer engine talks about a brand, with the uncertainty attached."
+2026-12-29T01:58:44Z,vislumiq,0.4.0,Vislumiq,LicenseRef-Proprietary,73848431,Compares two photos of faces on your own computer.
+2026-12-29T01:58:46Z,selagraph,0.0.1,"""Ribose Inc."" <open.source@ribose.com>",MIT,8226,"Python runtime for Selagraph — the one engine, bound through its C ABI"
+2026-12-29T01:59:19Z,lastcopy,0.1.0,Sasha Mamaev <161672526+master5d@users.noreply.github.com>,MIT,72965,Find the Git work that exists only on this disk before you wipe it.
+2026-12-29T02:10:04Z,muart-api,0.1.0,Robin Chen <support@muart.ai>,MIT,14658,"Lightweight zero-dependency Python REST & Streamable HTTP MCP client for Muart API (multimodal image, video, music, and voice generation)"
+2026-12-29T02:14:10Z,pre-recursion-guard,0.1.1,,,9699,
