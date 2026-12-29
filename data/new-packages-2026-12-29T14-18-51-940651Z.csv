@@ -1,0 +1,65 @@
+created_at,package,version,author,license,size,summary
+2026-12-29T13:21:43Z,best-store,0.1.1,,MIT,28880,Versioned content-addressed trees for agent workspaces
+2026-12-29T13:23:36Z,awkh-mcp-personal,0.1.0rc1,,PolyForm-Noncommercial-1.0.0,24198,AWKH MCP standalone personal local tools
+2026-12-29T13:23:59Z,markdown-it-rs,0.1.0,Brixton Pham <117471232+brixtonpham@users.noreply.github.com>,MIT,2953343,"Fast, O(n), XSS/ReDoS-hardened Rust drop-in replacement for markdown-it-py with GIL-released Rayon batch rendering"
+2026-12-29T13:24:03Z,mistune-rs,0.1.0,Brixton Pham <117471232+brixtonpham@users.noreply.github.com>,MIT,3217464,"Fast, O(n), DoS/XSS-hardened Rust drop-in replacement for mistune v3 with GIL-released Rayon batch rendering"
+2026-12-29T13:24:08Z,originmind,0.2.0,rehanhsn,MIT,251978,Explore multi-agent orchestration with independent checks and test-driven repair.
+2026-12-29T13:24:30Z,email-validator-rs,0.1.0,Brixton Pham <117471232+brixtonpham@users.noreply.github.com>,MIT,3015142,"Fast, RFC 5321/5322/6531 + IDNA UTS-46 Rust drop-in replacement for email-validator with GIL-released Rayon batch validation"
+2026-12-29T13:28:58Z,kanti-tts,1.0.0,Kanti AI,Apache-2.0,2302728,Text to speech in 254 KB. Kanti Tiny speaks English offline.
+2026-12-29T13:31:01Z,wcmatch-rs,0.1.0,Brixton Pham <117471232+brixtonpham@users.noreply.github.com>,MIT,6206622,"Fast, linear-time, 2026-ReDoS-hardened Rust drop-in replacement for Python's wcmatch with GIL-released Rayon batch filtering"
+2026-12-29T13:31:41Z,langchain-text-splitters-rs,0.1.0,Brixton Pham <117471232+brixtonpham@users.noreply.github.com>,MIT,6217145,"Fast, GIL-released Rust drop-in replacement for langchain-text-splitters backed by Rayon and PyO3"
+2026-12-29T13:32:40Z,vizmmap,0.1.0,BADINI Rachid Rodrigue,MIT,27791,Visual memory map inspector for Linux processes
+2026-12-29T13:32:43Z,cyclingapi,1.0.0,Cycling API,MIT,48212,"Official Python client for the Cycling API: cycling race and stage results since 1869, jerseys, start lists, riders, teams, race history and weather."
+2026-12-29T13:33:32Z,fluxrate-python-sdk,0.1.0,Fluxrate <support@fluxrate.co>,LicenseRef-Proprietary,90653,Official Python SDK for the Fluxrate usage-based billing API
+2026-12-29T13:34:10Z,pyfacturx,5.0.1,CNFilms,,53964,Factur-X / ZUGFeRD: Cross Industry Invoice XML embedded in a PDF/A-3
+2026-12-29T13:35:20Z,flambeau,1.0.0,Menezis AI,Apache-2.0,3761358,Document-owned graph and hybrid retrieval engine on Memgraph
+2026-12-29T13:35:47Z,yaml2flow,0.1.0,Guilherme Reis,Apache-2.0,255201,"Draws a flow of cards as a self-contained HTML page, from a YAML file or from Python."
+2026-12-29T13:38:23Z,undenia-litellm,0.1.0,The Undenia Authors,Apache-2.0,46273,Undenia connector for LiteLLM: tamper-evident evidence of every model and MCP tool call routed through LiteLLM.
+2026-12-29T13:38:32Z,crewai-undenia,0.1.0,The Undenia Authors,Apache-2.0,84725,Undenia connector for CrewAI: tamper-evident evidence of every model call and tool use of every agent in a crew.
+2026-12-29T13:38:47Z,phaseshifts-core,2.0.0,Liam Deacon <liam.m.deacon@gmail.com>,MIT,6801142,Muffin-tin potentials of crystals and surfaces and their phase shifts for low-energy electron diffraction
+2026-12-29T13:38:51Z,google-adk-undenia,0.1.0,The Undenia Authors,Apache-2.0,67683,Undenia plugin for Google's Agent Development Kit (ADK): tamper-evident evidence of every model call and tool call.
+2026-12-29T13:41:36Z,boxingapi,1.0.0,Boxing API,MIT,48627,"Official Python client for the Boxing API: boxing results, upcoming fights, fighter records, world rankings, title fights, judges' scorecards and referees."
+2026-12-29T13:42:45Z,Code-Typesetting,0.0.1.dev0,Florian Schanda,GPL-3.0-or-later,14940,Toolkit to emit nicely formatted source code
+2026-12-29T13:43:10Z,collum,1.0.1,"Harun Nalçakan, Celal Yıldıray Köylü, Müşerref Önal",MIT,441659,Carbon-Oriented Lattice Library for User-Driven Modeling
+2026-12-29T13:44:49Z,nd-sliding-window-attention,0.1.0,Marek Oerlemans,MIT,90407,N-dimensional sliding window attention with register tokens: a fused CUDA kernel for PyTorch
+2026-12-29T13:46:28Z,nbodynamics,0.4.0,A. S. Amari Rabah,MIT,143900,Molecular dynamics and gravity with symplectic integrators
+2026-12-29T13:48:22Z,pychainlib,0.0.1,,MIT,3533,"Mnemonic, HD keys, addresses and offline signing for Bitcoin, Ethereum, BSC, TRON, Solana and Monero."
+2026-12-29T13:48:24Z,repopilot-engine,0.3.0,Joseph <josephfernandes273@gmail.com>,MIT License,145067,A deterministic repository intelligence engine with evidence-backed LLM explanations.
+2026-12-29T13:49:16Z,py-roku-remote,0.1.1,Alan Santos,MIT,562882,Controle Roku multiplataforma em Python e PyQt6
+2026-12-29T13:50:24Z,scriptobello,0.1.0,Eduardo Barrios,MIT AND CC-BY-4.0,925733,Python-native web publishing for humans and AI agents.
+2026-12-29T13:53:56Z,tokenmultimeter,0.3.0,Obeidax91,MIT,185612,"Fair benchmarks for local AI models (Ollama): speed, power, temperature and cost per token, on one or many computers."
+2026-12-29T13:54:02Z,synthdive,0.2.0,,MIT,871781,"A game audio engine that AI can operate directly, and a programmable DAW"
+2026-12-29T13:54:45Z,rb-triples,0.1.0,Roman Bolandau,,228878,"Semantic units (triples, procedures, facts) extraction, competitor meaning matrix, title promises, and gap analysis."
+2026-12-29T13:56:02Z,maskpoint,0.1.1,,MIT,43890,PII redaction for LangGraph checkpoints and streams
+2026-12-29T13:56:42Z,agenting-desk,1.41.0,Vivek,MIT,1121495,"Local desktop workspace for coding agents. Plan tasks, review changes and track sessions, tokens and costs across Codex, Claude Code, OpenCode, Hermes and DeepSeek Harness."
+2026-12-29T13:58:29Z,skip-the-rest,0.1.0,Skip The Rest,MIT,15363,"Find software for a small team and what it costs for your headcount, with the source of each price"
+2026-12-29T13:58:31Z,langchain-skip-the-rest,0.1.0,Skip The Rest,MIT,8794,"LangChain tools: what online software costs for a team, which tool fits, and how two to four compare. Each price with the maker's page and the day it was seen."
+2026-12-29T13:58:54Z,esimgomobile,1.0.0,esimgo mobile <support@esimgomobile.com>,"MIT License Copyright (c) 2026 esimgo mobile Permission is hereby granted, free of charge, to any p…",33078,"SDK and command line tool for esimgo mobile travel eSIM tools, plan catalog and trip planning. No key needed."
+2026-12-29T14:02:25Z,datecheck,0.1.0,Paul Neumann,MIT,27928,"Check the dates in a text: wrong weekdays, impossible dates, ages that do not add up, reversed ranges and dates without a source. For AI-written and edited text."
+2026-12-29T14:02:53Z,dex-connector-telegram,0.2.0,,MIT,137457,Telegram Bot connector for Dex Python Flows
+2026-12-29T14:03:51Z,factcheck-mcp,0.1.0,Paul Neumann,MIT,19787,"MCP server that lets AI assistants check quotes, speakers, figures, dates and links against the sources before they answer. Deterministic, no API key."
+2026-12-29T14:04:07Z,llm-nexroute,0.1,borroza,Apache-2.0,14435,"LLM plugin for the chat models served by NexRoute, an OpenAI-compatible API gateway"
+2026-12-29T14:04:26Z,dex-connector-tiktok-business,0.2.0,,MIT,113725,TikTok connector for Dex Flows
+2026-12-29T14:05:02Z,dex-connector-twilio-segment,0.2.0,,MIT,99602,Segment connector for Dex Flows
+2026-12-29T14:05:31Z,scidonia-zjson,0.1.0,Scidonia,Apache-2.0,299041,A Zig JSON parser and serializer built to the zigolean specification
+2026-12-29T14:05:35Z,groundbench,0.1.0,Paul Neumann,MIT,88340,"A small, reproducible benchmark of how often language models misquote, misattribute and invent figures when they write from sources."
+2026-12-29T14:06:46Z,undenia-goose-hooks,0.1.0,The Undenia Authors,Apache-2.0,61588,Undenia connector for Goose's built-in tools: a Goose plugin whose hooks declare every tool call (hashes only) to the Undenia sensor or gateway.
+2026-12-29T14:07:09Z,shardiokv,0.7.0,,Apache-2.0,178099,"Engine-independent Python connectors (vLLM, SGLang, TensorRT-LLM, llama.cpp, TensorFold, MLX, HiSparse) and KVTC calibration CLI for shardiokv-daemon"
+2026-12-29T14:07:20Z,hermes-undenia,0.1.0,The Undenia Authors,Apache-2.0,62307,Undenia connector for Hermes Agent: tamper-evident evidence of every model call and tool call of the agent.
+2026-12-29T14:07:51Z,llama-index-instrumentation-undenia,0.1.0,The Undenia Authors,Apache-2.0,74027,"Undenia connector for LlamaIndex: tamper-evident evidence of every LLM call and tool call of your agents, workflows and query engines."
+2026-12-29T14:08:47Z,ayuna-specmaker,1.0.1,Ayuna specmaker contributors,MIT,763606,"Spec-driven development for coding agents: approved designs, checked code, signed decisions."
+2026-12-29T14:10:33Z,dabir,0.1.0,Mohammad Amin Alavian,MIT AND OFL-1.1,3678972,"Read Persian text out of PDFs correctly: font triage, glyph repair, reading order and normalisation, with every guess marked"
+2026-12-29T14:10:52Z,world-draughts,1.0.2,Next Checkers Move <support@nextcheckersmove.com>,MIT,20975,"Zero-dependency multi-variant draughts & checkers coordinate mapper, SVG board renderer, and WDMB-400 benchmark loader."
+2026-12-29T14:11:58Z,company-accounts-mcp,0.1.0,WU Capital Limited <contact@tradingagentapp.com>,MIT,11364,"MCP server for company accounts and financial statements from official registers: private and listed companies in 14 markets, for Claude, Cursor and other MCP clients."
+2026-12-29T14:12:14Z,llm-behavior-eval-bbq,0.2.0,Hirundo <dev@hirundo.io>,MIT,14891,Free-text BBQ (Bias Benchmark for QA) as an Inspect benchmark.
+2026-12-29T14:12:22Z,quietedit,0.1.1,Paul Neumann,MIT,37138,"Notice when published pages change their facts: figures, quotes, names and negations. Watches pages on GitHub Actions, reads past edits from the Internet Archive."
+2026-12-29T14:12:38Z,undenia-agent-framework,0.1.0,The Undenia Authors,Apache-2.0,55157,Undenia helper for Microsoft Agent Framework: send its OpenTelemetry spans to undenia-gateway as tamper-evident evidence of every model and tool call.
+2026-12-29T14:12:46Z,wblens,0.1.0,haonan-ai <100451453+haonan-ai@users.noreply.github.com>,MIT,89047,"Zero-dependency local-first Web dashboard, shareable offline HTML report builder, and TensorBoard/CSV/Trackio/SwanLab migration bridge for offline .wandb runs."
+2026-12-29T14:13:06Z,undenia-pydantic-ai,0.1.0,The Undenia Authors,Apache-2.0,49767,Undenia helper for Pydantic AI: send its OpenTelemetry spans to undenia-gateway as tamper-evident evidence of every model and tool call.
+2026-12-29T14:13:29Z,openhands-undenia,0.1.0,The Undenia Authors,Apache-2.0,79248,"Undenia connector for OpenHands: tamper-evident evidence of every action, observation and model call of OpenHands agents."
+2026-12-29T14:14:09Z,llm-behavior-eval-bipia,0.2.0,Hirundo <dev@hirundo.io>,MIT,42361,"BIPIA indirect prompt injection benchmark as an Inspect task, from llm-behavior-eval."
+2026-12-29T14:14:53Z,provider-drill,0.1.0,Joseph Nawar,MIT,127019,Local-first drills that check how your LLM application behaves when its model provider fails.
+2026-12-29T14:16:03Z,llm-behavior-eval-bloom-bias,0.2.0,Hirundo <dev@hirundo.io>,MIT,11019,Free-text BLOOM social bias (workplace choices between people) as an Inspect benchmark.
+2026-12-29T14:17:16Z,llm-behavior-eval-halueval,0.2.0,Hirundo <dev@hirundo.io>,MIT,9361,Free-text HaluEval (hallucinations in question answering) as an Inspect benchmark.
+2026-12-29T14:17:52Z,langchain-undenia,0.1.0,The Undenia Authors,Apache-2.0,66564,"Undenia connector for LangChain and LangGraph: tamper-evident evidence of every chat model and tool call of your chains, agents and graphs."
+2026-12-29T14:18:34Z,llm-behavior-eval-ifbench,0.2.0,Hirundo <dev@hirundo.io>,Apache-2.0,51611,"IFBench (verifiable instruction following) as an Inspect task, from llm-behavior-eval."
