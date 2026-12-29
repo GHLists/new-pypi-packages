@@ -1,55 +1,55 @@
 {
   "list": {
-    "count": 33,
-    "from": "2026-12-29T20:19:19.789007Z",
-    "path": "data/new-packages-2026-12-29T21-22-24-603188Z.csv",
-    "to": "2026-12-29T21:22:24.603188Z"
+    "count": 41,
+    "from": "2026-12-29T21:22:24.603188Z",
+    "path": "data/new-packages-2026-12-29T22-18-36-486115Z.csv",
+    "to": "2026-12-29T22:18:36.486115Z"
   },
   "pending": [
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-29T20:21:21Z",
       "package": "isaacsim-application",
       "since": "2026-12-29T20:19:19.789007Z",
       "version": null
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-29T20:23:16Z",
       "package": "isaacsim-cli",
       "since": "2026-12-29T20:19:19.789007Z",
       "version": null
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-29T20:22:00Z",
       "package": "isaacsim-context-remote",
       "since": "2026-12-29T20:19:19.789007Z",
       "version": null
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-29T20:22:26Z",
       "package": "isaacsim-deprecated",
       "since": "2026-12-29T20:19:19.789007Z",
       "version": null
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-29T20:20:25Z",
       "package": "isaacsim-rendering-lite-vk",
       "since": "2026-12-29T20:19:19.789007Z",
       "version": null
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-29T20:22:49Z",
       "package": "isaacsim-viewer",
       "since": "2026-12-29T20:19:19.789007Z",
       "version": null
     }
   ],
-  "serial": 45941931,
+  "serial": 45943994,
   "source_truncated": false,
-  "window": "2026-12-29T21:22:24.603188Z"
+  "window": "2026-12-29T22:18:36.486115Z"
 }

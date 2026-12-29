@@ -1,0 +1,42 @@
+created_at,package,version,author,license,size,summary
+2026-12-29T21:24:48Z,fcs-raw,0.1.0,,MIT OR Apache-2.0,19629361,"Camera RAW decoding, editing, metadata and export, in Rust."
+2026-12-29T21:27:11Z,sequana-telomerfix,0.1.0,Sequana Team,BSD-3,394027,Trim unsupported telomeric extensions from long-read assemblies
+2026-12-29T21:28:36Z,bazzite-pipewire-lowlatency-guide,1.0.2,,,1714,Bazzite_PipeWire_LowLatency_Guide
+2026-12-29T21:28:38Z,bazzite-zram-swap-latency-csv,1.0.2,,,1673,Bazzite_ZRAM_Swap_Latency_CSV
+2026-12-29T21:28:39Z,intel-11thgen-noturbo-thermal-guide,1.0.2,,,1738,Intel_11thGen_NoTurbo_Thermal_Guide
+2026-12-29T21:28:52Z,cd3kit,0.1.0,,Apache-2.0,25472,A CLI kit for capability-driven command families
+2026-12-29T21:35:42Z,mesh-term,1.0.7,Jean-Pierre Martineau,Apache-2.0,8870217,"MeshTerm is a full-featured TUI MeshCore client for your terminal. Connects to a companion over USB, Bluetooth, or TCP. For Windows, macOS, and Linux."
+2026-12-29T21:36:55Z,blogger-toolkit-python,0.1.0,Brandon Himpfen,MIT,28611,"Practical Python tools for bloggers, content creators, and SEO workflows."
+2026-12-29T21:37:27Z,numzyme,0.5.0,"Yousof Mardoukhi, Lawrence Berry",Apache-2.0 WITH LLVM-exception,56312021,"Differentiate Numba functions on CPUs, NVIDIA GPUs and AMD GPUs with the standalone Enzyme LLVM plugin."
+2026-12-29T21:41:11Z,zambo-otel,0.1.0,Brennan Zambo,,25593,"Stamp OpenTelemetry spans with Zambo verifiable receipts (AER-1, the open standard for AI agent execution receipts)."
+2026-12-29T21:41:39Z,zambo-a2a,0.1.0,Brennan Zambo,,23018,"Stamp Google A2A task artifacts with Zambo verifiable receipts (AER-1, the open standard for AI agent execution receipts)."
+2026-12-29T21:41:53Z,youtube-transcript-api-importly,0.1.0,Importly <support@importly.io>,MIT,18814,"Drop-in for youtube-transcript-api on servers where it fails with RequestBlocked or IpBlocked. Same names, same results, through the Importly API. Unofficial."
+2026-12-29T21:43:12Z,tiktokapi-importly,0.1.0,Importly <support@importly.io>,MIT,19207,"TikTok videos, video details and profile listings in Python from any server, with TikTokApi's names. For where TikTokApi fails with EmptyResponseException. No browser or ms_token. Unofficial."
+2026-12-29T21:43:50Z,mfxml,0.1.0,David Jackson,Apache-2.0,42665,"Inspect, compact, and edit Gmail mailFilters.xml export files"
+2026-12-29T21:46:12Z,ytcast,0.1.1,,Apache-2.0,8525270,Cast from the YouTube Music app to the players of Music Assistant (program for its ytcast plugin)
+2026-12-29T21:48:37Z,skyline-3d,0.1.1,AtaCanYmc <atacanymc@gmail.com>,MIT,66018,Generate watertight 3D-printable STL/3MF city silhouette and building relief models from OpenStreetMap data.
+2026-12-29T21:49:51Z,faildiff,0.2.1,,MIT,916378,"git diff for runs of the same program on Windows, based on Process Monitor logs"
+2026-12-29T21:53:07Z,oxyz-sdk,0.1.0,,,232945,o.xyz testnet REST and WebSocket client
+2026-12-29T21:56:01Z,verdictan,0.6.97,,Proprietary,206626404,"Self-hosted AI gateway and CLI for policy enforcement, provider routing and decision records"
+2026-12-29T21:57:23Z,bubblegam,0.6,,GPL-2.0-or-later,272440,"Generalized additive models with spline smooths, REML and AR(1)"
+2026-12-29T21:58:05Z,density-based-clustering-metrics,0.1.0,Davide Chicco,Apache-2.0 AND MIT AND BSD-3-Clause,395682,"AUCC, DISCO and DBCV internal validation scores for density-based clustering, in one package"
+2026-12-29T21:58:26Z,netrazor,0.1.0,NetRazor,,8166,A TCP network scanner written in C with a Python interface
+2026-12-29T21:59:03Z,flowreplay,0.1.0,Gonzaa21,MIT,16947,"Regression testing for AI agents: record tool calls, replay with the live model."
+2026-12-29T22:00:21Z,miracles,0.1.0,,,676936,"Review cloud exposure, GitHub and GitLab API routes, and post-quantum readiness in an offline HTML report."
+2026-12-29T22:01:21Z,oikotie,2026.12.30,Stefan Hagen,MIT,109663,Shortcuts on the command line.
+2026-12-29T22:01:45Z,odaflow,1.0.0,,PolyForm-Noncommercial-1.0.0,469077,Unattended data analysis on GitHub Actions: the oda client
+2026-12-29T22:01:57Z,cortege,0.3.1,Stefan Schönberger,Apache-2.0,625728,"Radio station for a personal music library, with playlists that branch"
+2026-12-29T22:02:13Z,vecdsl,0.2.0,Elena Akik,Apache-2.0,962625,"VDBC 0.1 core for Python: prepare, inspect and execute vecDSL programs for 14 vector databases (VDBC Core; VDBC Execute with a vendor driver)"
+2026-12-29T22:02:16Z,django-telltale,0.1.0,pascalalm <contact@pascalalm.fr>,BSD-3-Clause,116414,"The bugs of a Django site: one entry per bug, one line per occurrence, and one notice when a bug is new or comes back"
+2026-12-29T22:03:03Z,agent-boundary-audit,1.0.2,Alexander Constanza <alexanderjconstanza@gmail.com>,MIT,18394,"Zero-dependency static security scanner for Model Context Protocol (MCP) servers, agent tool boundaries, Docker sandboxes, and empirical LLM evaluation noise-floor calibration."
+2026-12-29T22:05:04Z,pycombina,0.4.0,"Adrian Bürger <adrian.buerger@pathtozero.de>, Clemens Zeile <clemens.zeile@ovgu.de>",LGPL-3.0-or-later,6775499,Python module for solving Combinatorial Integral Approximation problems
+2026-12-29T22:05:31Z,requests-native,1.1.2,Puneet Chandna,,83579649,Unofficial native Rust implementation of Requests with strict Python API compatibility.
+2026-12-29T22:07:58Z,vecdsl-toolchain,0.1.0,Elena Akik,Apache-2.0 AND EPL-2.0 AND BSD-3-Clause AND GPL-2.0-only WITH Classpath-exception-2.0 AND BSD-2-Cla…,238076219,"The vecDSL toolchain (vecdsl-cli 0.1.0) with a bundled Java runtime, for the vecdsl core without a JDK"
+2026-12-29T22:12:57Z,veto-ai,0.8.0,Arun Siddardha,Apache-2.0,257921,A small local model that checks each action your AI coding agent is about to take.
+2026-12-29T22:14:14Z,dlmkit-torch,0.5.1,,Apache-2.0,1342076,Discrete and continuous diffusion language models on the Hugging Face ecosystem.
+2026-12-29T22:15:16Z,vecdsl-driver-duckdb,0.1.0,Elena Akik,Apache-2.0,36291,"VDBC 0.1 vendor driver for DuckDB (embedded, vss and fts): executes vecDSL programs through the vecdsl core"
+2026-12-29T22:15:20Z,vecdsl-mcp,0.1.0,Elena Akik,Apache-2.0,293951,"The vecDSL MCP server: validate, explain, generate and execute vecDSL programs for 14 vector databases through VDBC"
+2026-12-29T22:15:39Z,algodown,0.1.0a1,Ayan Chatterjee,MIT,10764910,Turns one Markdown algorithm specification into tested code in multiple languages.
+2026-12-29T22:16:06Z,carnet,0.1.0,,MIT,100951,Stores and fetches the records of a project wiki. Never calls an AI and never judges relevance.
+2026-12-29T22:17:07Z,twigor-x-utils,0.1.0,Twigor,MIT,34836,"X (Twitter) helpers and command line tool: post ID to date, weighted character count, thread splitting and link parsing. No dependencies."
+2026-12-29T22:18:16Z,cyber-skill-mcp,0.1.0,Julia7856,MIT,21994,Sandbox-First MCP Server для безопасного реверс-инжиниринга
