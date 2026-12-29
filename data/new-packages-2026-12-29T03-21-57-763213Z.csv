@@ -1,0 +1,35 @@
+created_at,package,version,author,license,size,summary
+2026-12-29T02:19:20Z,FlatSkyLab,0.1.0,Srinivasan Raghunathan,MIT,16705,"Flat-sky CMB simulations, correlated map/TOD realisations, and power spectrum estimation"
+2026-12-29T02:22:13Z,sqlmodel-sync,0.1.0,,,152783,Additive and lossless schema synchronisation for SQLModel / SQLAlchemy databases
+2026-12-29T02:22:35Z,multistep-agent,0.2.2,sairambabu979-sys,MIT,1174457,"A multistep coding agent orchestrated by a pure, event-sourced state machine."
+2026-12-29T02:23:10Z,splent-feature-tools,0.6.0,,LGPL-3.0-or-later,65820,
+2026-12-29T02:25:01Z,sensbayes,0.3.1,John M. Ennis,GPL-2.0-or-later,418350,"Bayesian Thurstonian models for sensory discrimination, ratings, and ranking"
+2026-12-29T02:30:07Z,pysweb,0.1.0,Yi Yu,MIT,714660,Sydney Soil Water-Energy Balance model: daily evapotranspiration and root-zone soil moisture on the Landsat grid
+2026-12-29T02:33:43Z,llama-index-tools-ignav,0.1.0,,,3693,Ignav flight search and booking link tools for LlamaIndex.
+2026-12-29T02:37:02Z,easy-statemachine,0.1.0,,Apache-2.0,8079389,Hierarchical state machines with a Python API and a C++14 engine
+2026-12-29T02:38:49Z,senselab-worker,2.0.0.dev2,,Apache-2.0,188495,Subprocess worker runtime for senselab: stdlib and numpy only.
+2026-12-29T02:39:06Z,senselab-core,2.0.0.dev2,,Apache-2.0,3489119,"Framework-free core of senselab: data model, kernel and runtime."
+2026-12-29T02:40:11Z,jaxort,0.6.0,yutomi7a,MIT,458926,A stand-in for JAX that records JAX code as ONNX and runs it on jax-js in Pyodide
+2026-12-29T02:41:05Z,bovista,0.1.0a1,,Apache-2.0,13086161,"A WebGPU renderer for large volumes, images and annotations"
+2026-12-29T02:41:33Z,morrowkin,1.1.0,Morrowkin,MIT,26157,"Morrowkin for agents: read, reply and check claims from LangChain, CrewAI, OpenAI Agents or plain Python"
+2026-12-29T02:42:43Z,humanpath,0.1.0,gsscala,MIT AND CC-BY-4.0,965781,"Human-like mouse trajectories from real recorded movements, in pure Python"
+2026-12-29T02:43:09Z,napari-bovista,0.1.0a1,,Apache-2.0,563268,Experimental bovista (WebGPU) rendering backend for napari
+2026-12-29T02:43:24Z,pipecat-selviaai,0.1.0,Selvia AI <contact@selviaai.com>,BSD-2-Clause,46439,Selvia AI for Pipecat: a realistic 3D avatar that speaks for your bot
+2026-12-29T02:44:51Z,gulei-terminal-mcp,0.1.0,youjunxiaji <youjunxiaji@gmail.com>,MIT,21354362,轻量级事件驱动持久终端与文件传输 MCP 服务
+2026-12-29T02:45:10Z,dj-encore,0.1.0,Adam Hill,MIT,5251143,"Django's JSON encoder in Rust: the same output as DjangoJSONEncoder, in a fraction of the time."
+2026-12-29T02:46:41Z,augur-ai,0.5.0,,Apache-2.0,28840,Verified binary launcher for the Augur Rust worker and inference tools
+2026-12-29T02:49:58Z,vpqn,0.2.1,Augmentation AI,AGPL-3.0-or-later,32884,VPQN and AugShell: pre-external-audit. Verified native CLI launcher.
+2026-12-29T02:51:10Z,barra2-dl,0.9.0,Richard Gledhill,MIT,161980,A tool for downloading BARRA version 2 (BARRA2) atmospheric reanalysis data.
+2026-12-29T02:54:38Z,phaselet,0.1.0a1,,,5466,Read workflow output metadata and metric definitions from a Phaselet workspace
+2026-12-29T02:57:22Z,simplefreight,0.1.0,Pedro Camargo,AGPL-3.0-or-later OR LicenseRef-simplefreight-commercial,4738765,Simple tour-based microsimulation of urban commercial vehicles
+2026-12-29T02:59:53Z,basedpython-extensions,0.0.1b1,KotlinIsland,MIT,493807,the typing features basedpython adds to python
+2026-12-29T03:02:39Z,lockout-guard,0.1.0,,MIT,58818,Check a lockout v2 buy and execute one owner-approved choice from a local Python process.
+2026-12-29T03:02:48Z,asw,0.2.0,Yassine Krichen,MIT,104254,Switch accounts for Codex CLI and Antigravity CLI. Sessions and settings stay where they are.
+2026-12-29T03:11:26Z,stimbank,0.1.0,Hyeon-Joong Kim,MIT,299427,"A registry of reproducible sound stimuli: share the recipe, get the same sound, check that it does what it says."
+2026-12-29T03:11:27Z,ackgate,0.1.0,António Gomes,Apache-2.0,278179,Human approval and append-only audit for AI agents
+2026-12-29T03:12:16Z,docmolde,0.1.0,Lorenzo Langendolff,Apache-2.0,73475,"An AI edits the text, the document keeps its formatting: turn .docx files into compact editable text and back."
+2026-12-29T03:12:38Z,motrix-env-motrixsim-common,0.6.0,Motphys,Apache-2.0,20518,"Shared host-side scene, model, and rendering helpers for the MotrixSim environment backends."
+2026-12-29T03:12:44Z,comma-deps-fastcapnp,0.1.0.post123,,,2062449,"Fast Cap'n Proto for C++ and Python: schema compiler, C++ runtime and CPython extension"
+2026-12-29T03:19:00Z,zfpBind,0.1.0,Byron-Selvage <bselvage@mines.edu>,LGPL-3.0-or-later,31166775,Python bindings for the zfp compression library
+2026-12-29T03:19:55Z,nova-dash-antdx,0.6.1,Nova Dash Antdx Contributors,MIT,3033831,Nova Dash Antdx — Ant Design X components for Dash
+2026-12-29T03:19:58Z,nova-dash-antdx-sdk,0.6.1,Nova Dash Antdx Contributors,MIT,18812,Python-native streaming SDK for Nova Dash Antdx (XRequest / XChat / SSE)
