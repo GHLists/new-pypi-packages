@@ -1,0 +1,34 @@
+created_at,package,version,author,license,size,summary
+2026-12-29T20:24:23Z,ag2-extension,0.1.0,,Apache-2.0,290356,Extensions for the AG2 agent framework
+2026-12-29T20:27:33Z,sibon,0.2.0a2,,Apache-2.0,697564,Python you can prove
+2026-12-29T20:27:36Z,iskra-tech,0.0.1,"Iskra Technologies, Inc",,1714,Iskra Technologies Python package (in development)
+2026-12-29T20:27:37Z,iskra-sdk,0.0.1,"Iskra Technologies, Inc",,1744,Python SDK for the Iskra process-simulation platform (in development)
+2026-12-29T20:28:44Z,OpticEZ,0.9.0,MR-AMJAD,MIT,816941,"Interactive, physics-based optical alignment laboratory: thirteen experiments in your web browser, offline."
+2026-12-29T20:30:31Z,open-webui-prometheus-exporter,0.2.0,Herbert Woisetschläger <herbert.woisetschlaeger@tum.de>,AGPL-3.0-only,69827,"Prometheus exporter for Open WebUI usage: tokens, replies and active users per model and user, from the analytics API (no chat content)"
+2026-12-29T20:32:09Z,monodons,0.3.0,The Monodons Authors,Apache-2.0,22485891,"Embedded analytical SQL engine for Parquet and Arrow, written in Blood"
+2026-12-29T20:35:50Z,crossgraph,0.2.0,CrossGraph contributors,MIT,371172,Multi-repo code and system graph engine with an MCP server for AI coding agents.
+2026-12-29T20:38:13Z,kp26-world-ledger,0.1.0,KEYUR SHAILESHKUMAR PATEL,AGPL-3.0-only,146081,"KP26 World Ledger: validate, ingest, seal, chunk, pack, query and score a checkable world-decision ledger"
+2026-12-29T20:46:29Z,rilaq,0.1.0,,MIT,8768,Find and download the free gun models of rilaq.com
+2026-12-29T20:46:31Z,fibremorphnet,1.1.2,,BSD-3-Clause AND CC-BY-4.0,94921250,Desktop inference for measuring fibre diameter and orientation in SEM images
+2026-12-29T20:50:23Z,exhibitday,0.1.0,"""ExhibitDay, Inc."" <support@exhibitday.com>",MIT,228966,"Python client for the ExhibitDay API: trade show planning, project management, and event team collaboration software for exhibitors."
+2026-12-29T20:51:02Z,evalintegrity-audit,0.3.0,Rahmatulloh Toirov,MIT,119673,"Audit paired model evaluations for missing or repeated examples, incorrect averages and ranking reversals."
+2026-12-29T20:51:20Z,awxr,0.2.0,Aitherium,Apache-2.0,1177101,"Aither World XR: standalone spatial computer-use engine, XREAL glasses bridge, Air-Runes, Stratagems, IMU gestures, and MCP server."
+2026-12-29T20:52:55Z,microcaustics,1.0.1,Joshua Fagin <faginjoshua@gmail.com>,MIT,2636288,Fast static and dynamic gravitational microlensing simulations
+2026-12-29T20:57:03Z,shrinkee,1.0.0,"""Kodee s. r. o."" <info@shrinkee.com>",MIT,40417,"Official Python SDK for the Shrinkee image API. Compress, convert, and resize images."
+2026-12-29T21:00:02Z,b3-ir,0.13.2,Anthony Oliveira <staffetoxic@gmail.com>,MIT,5451246,"Imposto de Renda de ações, FIIs e ETFs da B3: preço médio, apuração mensal, DARF e declaração anual."
+2026-12-29T21:00:17Z,agmemo,0.1.0,Philipp Thumfart <philipp@thumfart.eu>,MIT,112587,"Inline provenance for Markdown-based AI agent memory — harness-agnostic skill, deterministic CLI guardrails, and benchmarks"
+2026-12-29T21:01:01Z,redteam-eval,0.1.5,leppardwang,MIT,48052,Starter harness for synthetic red-team evaluations of LLM safety and compliance behaviour
+2026-12-29T21:01:05Z,usedto,0.4.0,Dima Livak,MIT,332807,"A git diff that shows what your Python code used to do, and what it does now"
+2026-12-29T21:01:06Z,graphspotlight,0.1.0a0,GraphSpotlight contributors,MIT,787385,Interactive network graphs for Jupyter that stay put when your data changes
+2026-12-29T21:01:29Z,play-kit-2d,0.1.0,Play-Kit contributors,MIT,981128,"A friendly Python framework for 2D graphics, animation, and games."
+2026-12-29T21:01:44Z,faultcap,0.1.2,"Kareem, Faultcap contributors",Apache-2.0,186478,"Turn any failing command into a portable, privacy-safe report, and find out why it does or doesn't reproduce somewhere else."
+2026-12-29T21:04:00Z,awblackbox,0.1.0,Aitherium,Apache-2.0,206640,"Zero-Video Perception Flight Recorder & Shadow-Replay Self-Tuner for XR, voice, robotics, and computer-use agents."
+2026-12-29T21:07:15Z,cognity,0.1.0,,,15507784,Multi-language cognitive complexity tool
+2026-12-29T21:09:18Z,iresiphi,0.1.1,,Apache-2.0,249476691,"Reusable, reviewable recipes that join and transform datasets in their native layouts"
+2026-12-29T21:11:00Z,mccli2,0.1.0,Florent de Lamotte <florent@frizoncorrea.fr>,MIT,117783,Command line interface to meshcore companion radios and repeaters
+2026-12-29T21:11:46Z,phreeqpy-slim,0.7.0,Mike Müller,BSD-3-Clause,1678617,Python tools for PHREEQC without dependencies
+2026-12-29T21:14:56Z,uppercut-run-receipt,1.0.1,Uppercut Labs <packages@uppercut-labs.com>,MIT,45136,"Write and verify one JSON record of a run: the commit, whether the tree had changes and which, tool versions, and every input and output with its SHA-256."
+2026-12-29T21:15:27Z,zut-shield,1.0.0,,MIT,3110,Zero-dependency Python client for ZUT AI Security: prompt-injection filter and package verifier.
+2026-12-29T21:15:45Z,musdk-ai,0.1.0a1,Matt,AGPL-3.0-only,490367,"Typed decisions for any app: a tiny model answers typed questions with calibrated probabilities, plain code runs the loop."
+2026-12-29T21:16:35Z,awboot,0.1.0,Aitherium <dev@aitherium.com>,MIT,85587,"Verifiable PXE, iPXE, UEFI HTTP Boot, and in-place bootc bare-metal provisioning for x86_64 and aarch64 fleets."
+2026-12-29T21:19:13Z,arbiter-whatsapp,0.9.4.dev6,,MIT,60131,WhatsApp Agent Platform service plugin for Arbiter (under development)
