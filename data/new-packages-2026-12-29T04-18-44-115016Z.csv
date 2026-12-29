@@ -1,0 +1,55 @@
+created_at,package,version,author,license,size,summary
+2026-12-29T03:23:20Z,tidaltolabs-agent-evolve,1.3.0rc1,TidaltoLabs,Apache-2.0,203505,"Offline Harness² self-evolution engine with epoch-reset Git workspace, persistent cross-epoch experience library, shadow-write isolation, and deterministic checkpoint archives."
+2026-12-29T03:23:25Z,portside,0.4.1,,MIT,64204,MCP connector for Android devices over the adb CLI.
+2026-12-29T03:26:26Z,evalcheckverse,0.1.1,Prabhu Rangaraju <prabhu.evals@gmail.com>,MIT,13097,One install for separate and citable AI evaluation audit packages
+2026-12-29T03:26:41Z,pgwrite,0.1.1,SALUS,MIT,68104,将 Polars 或 pandas 数据写入 PostgreSQL 的同步/异步工具包，基于 asyncpg。
+2026-12-29T03:27:12Z,interop-cm-resource-bridge,1.0.0,The VOLTTRON Development Team,Apache-2.0,54275,The VOLTTRON Resource Bridge Agent bridges one device into another across protocols.
+2026-12-29T03:27:15Z,km-names,0.3.0,,MIT,27473,"Generate random Khmer full, first, and last names (~298k unique combinations, unlimited with repeats), inspired by the Python names package."
+2026-12-29T03:27:39Z,basanite,0.1.0,Sasha Mamaev <161672526+master5d@users.noreply.github.com>,MIT,79427,Check that a faster version of your Python code still gives the right answer.
+2026-12-29T03:28:36Z,wenxianji-mcp,1.2.0,WenXianJi Team,MIT,24902,"Zero-dependency stdio-to-Streamable-HTTP MCP bridge for WenXianJi (问先机) — China B2B company intelligence, 7-sector public org charts, and 6 real-publication-date business signals."
+2026-12-29T03:29:12Z,skill-toggle,0.5.0,n1khy,Apache-2.0,36822,Context-budget governor & reversible on-demand skill manager for AI coding agents.
+2026-12-29T03:30:51Z,humankeys,0.1.0,gsscala,MIT AND CC-BY-4.0,1955970,"Human-like typing from real recorded keystrokes, in pure Python"
+2026-12-29T03:31:34Z,microtriad,0.1.0,Victor Silveira Caricatte De Araújo,BSD-3-Clause,712075,Environment-aware microbial association networks
+2026-12-29T03:31:43Z,choros,0.1.0,Tabularium Orbis,Apache-2.0 AND LGPL-2.1-or-later AND Unicode-3.0,347412,"Offline country, currency, and subdivision catalogs from a pinned Choros data export"
+2026-12-29T03:34:30Z,relaycode-local,0.50.1,,Apache-2.0,284594,Terminal coding assistant with project memory and free-route failover
+2026-12-29T03:35:12Z,gha-fleetguard-2027,1.0.0,,MIT,36958,"Offline GitHub Actions 2027 CI Sunset (ubuntu-22.04 EOS), 40-char SHA pinning, OIDC hardening, and Node 24 migration auditor"
+2026-12-29T03:35:13Z,nx-flint,0.1.0,Aseem Khandekar,Apache-2.0,31636,A NetworkX backend that runs graph algorithms as native code compiled by Flint
+2026-12-29T03:35:16Z,flintlang,0.1.0,Aseem Khandekar,Apache-2.0,188989,"Python syntax compiled to native code, with a CPython fallback for everything else"
+2026-12-29T03:37:18Z,py-context-fs,0.1.1,zhangyo,,39770,A Python implementation of the Agentic File System (AFS) pattern and context engineering pipeline.
+2026-12-29T03:39:00Z,bulkcrawl,0.1.0,,MIT,71469648,"Native crawling, self-hosted REST and Bulkgrid Cloud for Python"
+2026-12-29T03:39:19Z,dorade-reader,1.0,adennison2009,0BSD,6934604,Read and update DORADE weather radar sweep files.
+2026-12-29T03:39:20Z,lithium-skillet-tocoma,0.0.1,,,1667,Reserved by Khoros to protect an internal package. Contains no code. Do not install.
+2026-12-29T03:39:21Z,lithium-skillet-enigma,0.0.1,,,1671,Reserved by Khoros to protect an internal package. Contains no code. Do not install.
+2026-12-29T03:39:23Z,lithium-skillet-gdpr,0.0.1,,,1654,Reserved by Khoros to protect an internal package. Contains no code. Do not install.
+2026-12-29T03:39:24Z,lithium-skillet-elasticsearch,0.0.1,,,1741,Reserved by Khoros to protect an internal package. Contains no code. Do not install.
+2026-12-29T03:43:41Z,amplicon-variant-mcp,0.2.2,,MIT,55930,MCP server and client config generator for amplicon variant analysis
+2026-12-29T03:44:15Z,isaacsim-physics-engines-newton,0.0.0a0,NVIDIA Kitmaker Team,Apache-2.0,1112,Zero version placeholder for isaacsim_physics_engines_newton
+2026-12-29T03:47:45Z,idemcore-sentry,0.1.0,Idemcore <dev@idemcore.net>,Apache-2.0,68258,Sentry AI monitoring integration for Idemcore inference with signed receipt verification.
+2026-12-29T03:50:19Z,openxml-cpp,0.4.2,,AGPL-3.0-or-later OR LicenseRef-OpenXML-CPP-Commercial,16620911,Native Python bindings over the OpenXML-CPP single-boundary C ABI v4 (with optional L3 protocol adapter).
+2026-12-29T03:51:54Z,xodlabs-cortex-memory,0.1.0,,Apache-2.0,95624,"The memory engine of Cortex: a vector store, embedders, and the service an agent searches by meaning (ADR-016)."
+2026-12-29T03:53:50Z,fasty-safety,0.3.0,,,75471,"Inspect, audit and declare FastAPI endpoints."
+2026-12-29T03:53:50Z,umoe,0.0.1,,,3939,Plan GPU memory allocations for MoE expert slots and KV cache pages
+2026-12-29T03:53:53Z,uvllm,0.0.1,,,4510,Command-line GPU memory planning for uMoE expert and KV cache workloads
+2026-12-29T03:55:24Z,kzm,0.0.1,,MIT,2520,Held by the Kazma project: contains no code. The name is kept for Kazma's short command. Kazma installs from its GitHub releases.
+2026-12-29T03:55:38Z,vm-lab,1.1.2,KpihX,BUSL-1.1,70727,"Agnostic KVM/libvirt lab CLI: declarative OS assets, unattended guests, CoW clones and snapshots."
+2026-12-29T03:56:43Z,laststand,0.1.2,d3vn0mi,MIT,108798,Spend your expiring AI tokens well: plan and run the most valuable jobs a token budget can buy
+2026-12-29T03:57:08Z,osa-minicpm-o-realtime,0.1.0,,Apache-2.0,20107,MiniCPM-o (ModelBest) full-duplex realtime conversation for OpenSpeechAPI
+2026-12-29T03:57:20Z,osa-openmoss-soundeffect,0.1.0,,Apache-2.0,31860,"MOSS-SoundEffect v2 (OpenMOSS) local sound-effect generation through the openmoss C++/GGML runtime, for OpenSpeechAPI"
+2026-12-29T03:57:26Z,zeroaid,0.1.0,Maximilian Wolf,MIT,161188,"LLM advisor for 0 A.D.: rule-based alerts, voice questions and strategy tips"
+2026-12-29T03:57:35Z,osa-moshi-realtime,0.1.0,,Apache-2.0,31444,Moshi MLX (Kyutai) local full-duplex speech-to-speech realtime engine extension for OpenSpeechAPI
+2026-12-29T03:58:59Z,reme-app,0.1.0,EconML team of Alibaba Tongyi Lab,Apache-2.0,323224,"Application framework for Python jobs, components, agents and long-running services."
+2026-12-29T04:00:06Z,tailsvm,0.2.1,Saad Qacif,MIT,141694,"Risk-aware support vector machines: ordinal SVMs with calibrated predictive distributions, CVaR-SVM, tail-risk ranking and conformal risk control"
+2026-12-29T04:00:15Z,isaacsim-physics-engines-physx,0.0.0a0,NVIDIA Kitmaker Team,Apache-2.0,1114,Zero version placeholder for isaacsim_physics_engines_physx
+2026-12-29T04:01:07Z,teleonomy,0.1.0,Teleonomy,Apache-2.0,229498,Typed Python client for the public Teleonomy API
+2026-12-29T04:01:36Z,aurion,0.2.0,Tejas Tatode <tejastatode449@gmail.com>,MIT,3419525,Aurion: a self-tuning vector database in C++. Ask for the accuracy you want; it tunes itself.
+2026-12-29T04:02:06Z,tenet-spec,0.5.1,Peter Ajemba,MIT,115410,"Tenet, a requirements language that people and coding agents read the same way: checker, reconciler and compiler"
+2026-12-29T04:02:39Z,parlay-quant,0.1.0,Artur Saradzhyan,MIT,204528,"Python SDK for the Parlay Quant API: NFL stats, betting lines, model projections and bet tracking."
+2026-12-29T04:10:04Z,bizbooks-pro,1.0.0,BizBooks LLC <support@bizbooks.pro>,MIT,14992,"Connect your app to BizBooks Pro accounting. Report a sale, refund, fee or payout and the double-entry bookkeeping is done for you."
+2026-12-29T04:10:23Z,astro-tengri,0.1.0a1,Suchetha Cooray <astro.tengri@gmail.com>,BSD-3-Clause,9847602,Differentiable SED fitting with IFT star formation history priors
+2026-12-29T04:11:56Z,bisos.kvm,0.1,Mohsen Banan,AGPL,25858,bisos.kvm: kvm and libvirt as a BISOS capability --- a bare-metal platform becomes a Host of guests
+2026-12-29T04:12:08Z,nova-safety,0.1.0,eagleye-china <zdt168@sina.cn>,MIT,14287,"An adaptive cross-device application framework built with PySide6 and QML, automatically detecting desktop, mobile, and tablet."
+2026-12-29T04:12:22Z,axiom-native,1.0.1,,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",13751320,AxIom Python host binding over the stable C ABI
+2026-12-29T04:13:21Z,n3e,0.5.0,,Apache-2.0,1183052,"n³, a flexible and efficient engine for local adaptive systems: devices that learn from a little feedback, where the sensors are"
+2026-12-29T04:13:30Z,pylibdoc,0.2.0,,,810870,"A reference for Python data work in a test: tutorials and cards on safe installs, AutoGluon, PyCaret, PyTorch, pandas, scikit-learn, files, NumPy, Pillow, Matplotlib and Seaborn."
+2026-12-29T04:15:50Z,vexov-verify,0.1.0,veXov <vexov.app@gmail.com>,Apache License — Version 2.0 (Thin Client Scope) Copyright (c) 2026 veXov (https://www.vexov.app) L…,22484,"Zero-dependency thin HTTP client & CLI for veXov(TM) deterministic physics sign-off, 9-domain compliance audits, MCP tools, and VX1 verification shields."
+2026-12-29T04:16:07Z,isaacsim-rendering-full-rtx,0.0.0a0,NVIDIA Kitmaker Team,Apache-2.0,1094,Zero version placeholder for isaacsim_rendering_full_rtx
