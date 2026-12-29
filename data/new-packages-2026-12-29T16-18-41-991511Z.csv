@@ -1,0 +1,56 @@
+created_at,package,version,author,license,size,summary
+2026-12-29T15:24:39Z,l7stress,0.1.0,L7Stress Engineering,MIT,8861,Lightweight Python client and HTTP/TLS telemetry probe for the L7Stress resilience testing platform.
+2026-12-29T15:26:05Z,sanctikey,0.1.0,"SanctiKey, LLC",Apache-2.0,52819,Typed Python client for the SanctiKey Custody API.
+2026-12-29T15:27:15Z,muffin-mcp,0.3.0,Kirill Klenov,MIT,19292,MCP (Model Context Protocol) server for Muffin Framework
+2026-12-29T15:28:02Z,anyagent-cli,0.3.0,,MIT,145623,"Local coding agent (Ollama today, any provider tomorrow) with a Claude Code-style terminal UI"
+2026-12-29T15:28:37Z,sanctikey-mcp,0.1.0,"SanctiKey, LLC",Apache-2.0,24996,"MCP server for the SanctiKey Custody API, over the SanctiKey Python SDK."
+2026-12-29T15:29:00Z,recap-punct,0.1.0,,MIT,62854,Lightweight punctuation and casing restoration for English speech transcripts
+2026-12-29T15:29:08Z,ariax-formers,0.1.0,"""Ariax Bio, LLC"" <engineering@ariax.bio>",LicenseRef-AriaxBio-SAL-1.1,8408679,"Standalone, multi-architecture native engine for biomolecular folding, protein design, and protein language models across CUDA, Cloud TPU, and Apple Metal."
+2026-12-29T15:29:13Z,braidworks-string,0.3.8,,MIT,45802,STRING protein-protein interactions (accession -> partners + scores) — a Braidworks weaver.
+2026-12-29T15:29:14Z,braidworks-uniprot,0.2.22,,MIT,81683,UniProt protein identity (gene/protein query -> accession + taxid + annotation) — a Braidworks weaver.
+2026-12-29T15:29:15Z,braidworks-wikidata,0.1.17,,MIT,52434,"Wikidata taxon names (scientific name -> QID, vernacular names, enwiki title) — a Braidworks weaver."
+2026-12-29T15:29:16Z,braidworks-wikipedia,0.2.6,,MIT,55216,Wikipedia pageviews (enwiki article title -> recent pageview count) — a Braidworks weaver.
+2026-12-29T15:29:46Z,open-azure-scanner,0.1.2,acmebeans <luge-sud-0q@icloud.com>,MIT,61626,Read-only Azure resource waste checks using the Azure SDK for Python.
+2026-12-29T15:29:46Z,open-gcp-scanner,0.1.2,acmebeans <luge-sud-0q@icloud.com>,MIT,72423,Read-only Google Cloud resource waste checks using official SDKs.
+2026-12-29T15:29:49Z,decrypthub-vmp-core,0.1.1,DecryptHub,MIT,248841,"Shared PC-side ARM64 VMP static analysis, Unicorn hybrid emulation, symbolic lifting, and Oracle verification core for DecryptHub (ADH & IDH)"
+2026-12-29T15:33:39Z,cloverbin,1.0.0,Rasmus,MIT,310534,"Metagenomic genome binning with contrastive learning, overlap-linked co-assembly and recruitment"
+2026-12-29T15:33:55Z,moss-sqlite-connector,0.0.1,"""InferEdge Inc."" <contact@moss.dev>",BSD-2-Clause,11773,SQLite source connector for moss-connectors.
+2026-12-29T15:34:29Z,moss-connector-zeroentropy,0.0.1,"""InferEdge Inc."" <contact@moss.dev>",BSD-2-Clause,16323,ZeroEntropy source connector for moss-connectors: migrate a ZeroEntropy collection into Moss.
+2026-12-29T15:34:30Z,moss-connector-s3,0.0.1,"""InferEdge Inc."" <contact@moss.dev>",BSD-2-Clause,30785,"Amazon S3 source connector for moss-connectors, with watch-based incremental sync."
+2026-12-29T15:38:19Z,ojp-client-python-dbapi,1.2.0a1,,Apache-2.0,129991,OJP DB-API 2.0 client for JDBC-backed databases
+2026-12-29T15:38:22Z,heldstate,0.7.0,,MIT,125472,Local verification and opt-in retry protection for write-capable Python tools.
+2026-12-29T15:42:04Z,do-fleet-os,2.0.1,,,2602,Global Execution Index & Multi-Brand Robot Fleet Coordination Protocol
+2026-12-29T15:42:41Z,pydantic-ai-skip-the-rest,0.1.0,Skip The Rest,MIT,44502,"Pydantic AI capability: what online software costs for a team, which tool fits, and how two to four compare. Each price with the maker's page and the day it was seen."
+2026-12-29T15:46:39Z,capsidpy,0.1.0a6,,Apache-2.0,172571,"Run Python functions in Capsid sandboxes, and call the Capsid API from inside one"
+2026-12-29T15:52:35Z,artificial-persona,1.0.0,Artificial Persona <contact@artificialpersona.org>,MIT,19233,Zero-dependency Python SDK for the Artificial Persona Context Layer Runtime API.
+2026-12-29T15:54:18Z,lob0tomy-cli,0.3.1,7h30th3r0n3,MIT,137753,"Find the memories that make your AI agent flag harmless questions, and move them out of the way"
+2026-12-29T15:54:35Z,model-terrarium,0.1.0,Niranjan Ingale,Apache-2.0,117097,"Observability for what happens inside a language model: which features fired at each layer, how hard each pushed toward the answer, proof by switching them off, and OpenTelemetry spans."
+2026-12-29T15:55:47Z,unroll-sdk,0.2.0,The Unroll team,MIT,156503,"Pairs of your model's tries in, people's votes out: the Unroll Python SDK, local server and CLI."
+2026-12-29T15:55:59Z,svlean,0.1.0a1,ETH Zurich and University of Bologna,Apache-2.0,277665,A framework for formalizing and verifying parameterized SystemVerilog hardware in Lean 4
+2026-12-29T15:56:11Z,youtube-to-mp4-api,0.1.0,Suprsonic <support@suprsonic.ai>,MIT,13012,"YouTube to MP4 API for Python: a link in, one MP4 with picture and sound out, 360p to 1080p. Lists, playlists and channels too. No FFmpeg, also on servers YouTube blocks."
+2026-12-29T15:56:37Z,kubecompare,0.1.0,,,162560,Compare two Kubernetes environments and explain meaningful configuration drift.
+2026-12-29T15:56:57Z,pulp-formal,0.1.0a1,ETH Zurich and University of Bologna,Apache-2.0,538008,Fail-closed formal verification runner and acceptance gate for PULP IPs
+2026-12-29T15:56:58Z,qiskit-pqc-resource,0.1.0,Satvik Joshi,Apache-2.0,44369,Framework-agnostic quantum resource estimation and Qiskit adapter for ML-KEM/ML-DSA NTT and modular arithmetic (Montgomery/Barrett).
+2026-12-29T15:57:04Z,despacho,0.1.1,Despacho <suporte@despacho.dev.br>,MIT,74521,SDK oficial do Despacho: e-mail transacional com cobrança em real.
+2026-12-29T15:57:22Z,plainwright,0.1.0,Sudarshan Srinath,MIT,258776,"Write web tests as plain sentences, and run them with pytest and Playwright."
+2026-12-29T15:58:07Z,rosetta-ptf,0.1.0,,GPL-2.0-or-later,14377927,Rosetta3 H2–H5 soil hydraulic properties computed in Rust
+2026-12-29T16:00:56Z,partup,0.2.23,,Apache-2.0 AND Bitstream-Vera,86028276,Independent Rust command-line compiler for Partdown 2 & 3 designs and STEP solids
+2026-12-29T16:01:33Z,prisma-recall,0.9.0.dev1,Prisma,LicenseRef-Proprietary,179903,Keeps what has been decided about a product consistent between the documents that people read and the model that agents search.
+2026-12-29T16:01:54Z,drexel-canvas-tools,0.1.2,"""Cameron F. Abrams"" <cfa22@drexel.edu>",MIT,210521,"Command-line tools for instructors running courses on Canvas LMS: grades, content, staff, announcements."
+2026-12-29T16:04:55Z,nextrack,1.0.1,,GPL-3.0-or-later,81029,Downloads the tracks of a YouTube Music playlist as audio files for a DJ library
+2026-12-29T16:07:11Z,cmake-guru,0.1.0,,,1743030,"CMake parser, syntax & semantic analyser, linter and language server"
+2026-12-29T16:08:14Z,schemafirst-cli,2.3.2,Oran McClintock,MIT,141325,"SchemaFirst: Read-only schema auditor, shadow FK inference, and dbt compiler"
+2026-12-29T16:08:14Z,youtube-to-mp3-api,0.1.0,Suprsonic <support@suprsonic.ai>,MIT,11083,"YouTube to MP3 API for Python: a link in, an MP3 or M4A file out, for Whisper, podcasts and audio datasets. Lists, playlists and channels too. No FFmpeg, also on servers YouTube blocks."
+2026-12-29T16:10:54Z,VibeFCA,0.1.0,Yury Kashnitsky <kashnitsky@google.com>,MIT,66065,Experimental algorithms for enumerating formal concepts and constructing their Hasse diagrams
+2026-12-29T16:11:46Z,sandboxapi-sdk,0.1.0.dev0,"""SandboxAPI (Omnimarkt)"" <hello@sandboxapi.dev>",MIT,108036,"Official zero-dependency Python SDK for SandboxAPI (v1 REST, 4.3.0+ with v4.4 persistent Python session support)"
+2026-12-29T16:12:26Z,streamlit-instant-deploy,1.0.0,,MIT,29777,"Free always-on Streamlit, DuckDB & persistent /data SQLite dashboard hosting without credit card or signup (no Streamlit Community Cloud Zzz sleep). 72-hour Ubuntu 24.04 HTTPS/WSS VM alternative to S…"
+2026-12-29T16:12:28Z,gradio-instant-deploy,1.0.0,,MIT,32333,Permanent & 72-hour always-on Gradio AI demo hosting without credit card or signup — replaces dying Gradio share=True laptop tunnels & HuggingFace Spaces cold starts on an Ubuntu 24.04 HTTPS/WSS VM w…
+2026-12-29T16:12:31Z,flask-instant-deploy,1.0.0,,MIT,28875,"Free always-on Flask, Gunicorn, Flask-SQLAlchemy & persistent /data SQLite hosting without credit card or signup (no 15m Render idle sleep, full outbound internet unlike PythonAnywhere free tier). 72…"
+2026-12-29T16:12:35Z,pychainwallet,0.0.1,,MIT,194926,"Console HD wallet for Bitcoin, Ethereum, USDT, and TRON."
+2026-12-29T16:12:54Z,super-admin-python,0.2.0,,MIT,1864016,"Admin panel for Django, FastAPI, Flask and every other WSGI or ASGI framework: lists, forms, users, roles, permissions and menu."
+2026-12-29T16:13:22Z,graphcode-cli,0.1.0,,,756031,Minimal coding agent (LangGraph + LangChain) with a FastAPI web UI
+2026-12-29T16:15:53Z,calldelta,0.1.0rc1,calldelta contributors,Apache-2.0,306612,Deterministic runtime execution graphs and behavioral diffs for Python.
+2026-12-29T16:16:10Z,langchain-seif,0.1.0,SEIF <contato@seifprotocol.com>,MIT,1044510,Governed LangChain and LangGraph agent framework with optional SEIF protocol adapters.
+2026-12-29T16:16:17Z,phantom-curl,0.3.0,Vislyy <visslyxd@gmail.com>,"MIT License Copyright (c) 2026 Visslyx Permission is hereby granted, free of charge, to any person…",252506,HTTP client with TLS impersonation and an embedded JavaScript/DOM runtime
+2026-12-29T16:16:56Z,metamoo,0.1.0,Thieu Nguyen <nguyenthieu2102@gmail.com>,GPL-3.0-only,139980,Multi-objective and many-objective optimization with evolutionary and swarm algorithms
+2026-12-29T16:17:40Z,gadsby,1.1.0,Anthony Maio <anthony@making-minds.ai>,Apache-2.0,365159,Local Markdown AI-slop linter and Apache-2.0 Gemma 4 E4B neuro-symbolic prose editor.
