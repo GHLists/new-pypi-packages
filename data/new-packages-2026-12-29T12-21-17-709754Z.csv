@@ -1,0 +1,32 @@
+created_at,package,version,author,license,size,summary
+2026-12-29T11:20:21Z,wellkept,0.1.0,Hafiz Fasih,AGPL-3.0-only,3225611,"Your Claude Code setup, well kept: a local dashboard for everything in ~/.claude."
+2026-12-29T11:22:06Z,wpokemon,2.0.0,Wisrovi Rodriguez,MIT,11174,"FastMCP server for wPokemon — query passive developer productivity ranks, Pomodoro flow metrics, and record QA quality gates for Boss Raid 2.0."
+2026-12-29T11:22:25Z,light-se2,0.1.0,Josu Bernal,MIT,2932994,Fast batched SE(2) operations on NumPy arrays
+2026-12-29T11:24:48Z,internet-archive-mcp,0.1.0,Surendran B <reachsuren@gmail.com>,MIT,83660,"Keyless MCP server for the Internet Archive: search items, read books, audio, film and software from archive.org, and explore the Wayback Machine."
+2026-12-29T11:31:54Z,hboost-cuda,0.3.0,Erik B. Myklebust,Apache-2.0,1516579,Trains hBoost models on an NVIDIA GPU
+2026-12-29T11:32:36Z,tensor-cext,0.1.0,wxrayut,MIT AND LGPL-2.1-or-later,234749,"A tool for building, testing and packaging Python C extensions for Windows, Linux, macOS, Android and iOS."
+2026-12-29T11:34:39Z,fbatchex-mcp,0.1.0,,,74237,Read the FbatchEx market and trade with test money over MCP.
+2026-12-29T11:35:59Z,common-crawl-mcp,0.1.0,Surendran B <reachsuren@gmail.com>,MIT,90732,"MCP server for Common Crawl: search the CC index by URL, list crawl collections, fetch archived page content (WARC), and summarize domain coverage."
+2026-12-29T11:38:57Z,byteclear-sdk,0.1.0,ByteClearLabs <hello@byteclear.dev>,MIT,5074,HMAC-SHA256 signed action receipts for AI agents (open action event protocol v0.1)
+2026-12-29T11:43:33Z,ruff-linter-odoo,0.7.0,Skysize <baa@skysize.io>,AGPL-3.0-or-later,112316,"A modern, standalone linting tool for Odoo modules with Ruff-compatible output"
+2026-12-29T11:45:11Z,django-agents-rag,0.1.0,,,15625,Django model embeddings and semantic search tools for the OpenAI Agents SDK with pgvector.
+2026-12-29T11:47:26Z,pagefacet,0.1.0,PageFacet <support@pagefacet.dev>,MIT,13508,"Official sync and async Python SDK for PageFacet — Website Screenshot, Clean Markdown, ComputedDesign Tokens & Site Diagnostics API."
+2026-12-29T11:48:45Z,splent-feature-audit,0.3.1,,LGPL-3.0-or-later,74228,
+2026-12-29T11:52:24Z,guidevault,0.2.0,,Apache-2.0,592737,"Domain-agnostic Guidance Vault, Guidance Runtime, and domain-expert evaluation companion for Python, MCP, and Google ADK agents."
+2026-12-29T11:54:19Z,codex-model-catalog,0.1.1,codex-model-catalog contributors,MIT,44095,"Self-hosted, zero-dependency local service converting OpenAI-compatible /models responses into Codex model catalogs."
+2026-12-29T11:54:49Z,ag-ui-kit,0.1.0,Jaehyeon Kim,MIT,264482,"Put any AG-UI agent on the web and in the terminal from Python: chat, tool results as cards, shared state and approvals."
+2026-12-29T11:56:27Z,agentwal,0.2.0,Varad Rajiv Pandare,MIT,68464,Crash-safe agent runs via a write-ahead journal: replayed LLM calls and exactly-once tool effects behind idempotency keys.
+2026-12-29T11:57:53Z,zecora,0.1.0,,,53599,Zipfian Entities with Causal Operators and Rational Ambiguity
+2026-12-29T11:58:43Z,pyzxdec,0.2.0,"""ZhenXiang (Wuxi) Technology Co., Ltd."" <support@zxcodec.com>",Apache-2.0,1469074,Read six ZX formats from files or memory with NumPy and libzxdec
+2026-12-29T11:58:46Z,xuma,0.1.0a1,,MIT OR Apache-2.0,12314482,Match a context against rules written as an xDS Matcher
+2026-12-29T11:59:47Z,istc-pkbots-guillotine,1.0.0,,MIT,363446,ISTC Pokerbots: the Guillotine Hold'em engine and participant kit
+2026-12-29T12:00:27Z,seamoney-monitoring-tools,0.0.0,sc,BSD License,2537,A small example package
+2026-12-29T12:02:46Z,apollume-cglib,0.2.0,Zakariae Mrabet,MIT AND OFL-1.1,246557,"A lightweight Camera Geometry Library for calibration, undistortion and measuring on a plane"
+2026-12-29T12:06:44Z,netschema-ui,1.5.1,Abhinay Mylavarapu <abhinay@netautomate.dev>,MIT AND OFL-1.1,268153,"Discover a network over SSH and get an editable draw.io topology diagram, from a local web app."
+2026-12-29T12:09:19Z,rife-cpp,0.2.0,playeriv65,Apache-2.0,39387607,"The pictures between two pictures: RIFE frame interpolation on GPUs, with Vulkan or CUDA, and on the processor"
+2026-12-29T12:09:20Z,eredes-api,0.2.0,Hugo Morão <132693995+hmorao95@users.noreply.github.com>,MIT,82279,A typed Python wrapper for the E-REDES open data portal: Portuguese electricity distribution data (Opendatasoft Explore API v2.1).
+2026-12-29T12:16:59Z,shortcut-audit,0.1.0,Amir Hezekiah Espanto,MIT,25369,How much of a benchmark score is reachable without the features
+2026-12-29T12:17:58Z,spack-framework,1.0.0,Sardor Babakulov,MIT,123324,"Lightweight Python full-stack framework with 1 GET + 1 WS, AI Vault, 3D WebGL, and zero-Docker deploy"
+2026-12-29T12:18:18Z,cloudprint-sdk,0.1.0,CloudPrint,MIT,101985,"Official CloudPrint SDK for Python. Print PDFs, ZPL shipping labels and receipts on local printers from synchronous and async applications."
+2026-12-29T12:18:18Z,numglot,0.2.0,Amir Hashemi,MIT,43794,"Find out whether your LLM grader can read 2,5 and ۴۲"
+2026-12-29T12:19:26Z,quantum-collapse,0.6.0,Samir Baladi,MIT,57861,Symmetry breaking and dephasing in 1D discrete-time quantum walks (numerical audit)
