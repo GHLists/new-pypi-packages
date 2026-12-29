@@ -1,0 +1,53 @@
+created_at,package,version,author,license,size,summary
+2026-12-29T06:22:35Z,pyagent-conformance,0.1.0,PyAgent Team <team@pyagent.org>,MIT,225914,"Behavioral conformance and runtime evidence for agent systems — normalized events, evidence bundles and deterministic digests"
+2026-12-29T06:23:15Z,rpr-fom-semantics,0.0.1a0,,MIT,1762306,Independent RPR FOM 3.0 semantic records and wire codecs
+2026-12-29T06:24:03Z,llm-reranker,0.1.0,Dev Nirwal,MIT,34798,"Rerank RAG retrieval results with an LLM. Groq by default, any OpenAI-compatible API supported. Sync and async."
+2026-12-29T06:24:49Z,geo-monitor,0.1.0,AskCrawl <support@askcrawl.com>,MIT,1351857,开源的 GEO 监测系统：把题问遍豆包、DeepSeek、元宝、千问，看它们推荐谁、用了哪些网页，下周再问一遍自动对比。中文报告，手机能看，能打印成 PDF 给客户；手里已有的回答也能导入。
+2026-12-29T06:31:59Z,numpy-apl,0.1.0,Greg Johnson <gregfjohnson@gmail.com>,,240757,Interactive flat-array APL interpreter on Python and NumPy
+2026-12-29T06:33:04Z,asserttrace,0.3.0,,MIT,35091,Find checks that disappear inside passing pytest cases.
+2026-12-29T06:34:09Z,context-fern,0.1.0,,Apache-2.0,252971044,"Local, manual-first context manager for coding agents. Free and open source."
+2026-12-29T06:35:13Z,papilio-cli,0.0.1,,MIT,31980,Shared Rich terminal presentation for Papilio
+2026-12-29T06:35:17Z,privateemail-mcp,0.1.0,,MIT,35488,Local Windows MCP server for Namecheap Private Email
+2026-12-29T06:35:44Z,verdict-ci,0.1.0,,,18629,Deterministic CI/PR regression gate for AI agent tool calls and MCP servers
+2026-12-29T06:37:13Z,papilio-cache,0.0.1,,MIT,137176,"Typed memory, Redis, and layered caching for Python applications"
+2026-12-29T06:37:13Z,papilio-celery,0.0.1,,MIT,72516,"Broker configuration, task composition and schedules for Celery"
+2026-12-29T06:37:21Z,numpilio,0.0.1,,MIT AND BSD-3-Clause AND BSD-3-Clause-Attribution,7828128,Typed one-dimensional arrays and native numeric operations
+2026-12-29T06:37:37Z,pgc-ri2-snapshot,12.0.0,Bhash Ganti <bachipeachy@gmail.com>,Apache-2.0,732528,RI-2 inspector: answers the reads a sealed snapshot declares
+2026-12-29T06:37:39Z,pgc-ri2-transformation,12.0.0,Bhash Ganti <bachipeachy@gmail.com>,Apache-2.0,721032,"RI-2 tools and catalogs: check a dossier, generate its artifacts and draft its proposals"
+2026-12-29T06:37:41Z,pgc-ri2,12.0.0,Bhash Ganti <bachipeachy@gmail.com>,Apache-2.0,14565,"RI-2, a reference realization of the Open Protocol-Governed Computing Standard: installs every part, verifies it and runs the demo"
+2026-12-29T06:38:40Z,my-package-Muhammadjon,0.1.0,,,1802,
+2026-12-29T06:40:44Z,vobiz,0.1.0,Vobiz <support@vobiz.ai>,MIT,1143490,The official Python SDK for the Vobiz voice & telephony platform.
+2026-12-29T06:40:59Z,context-fern-model,1.0.0,,Apache-2.0,16426119,"Local, manual-first context manager for coding agents. Free and open source."
+2026-12-29T06:42:01Z,frameindex,0.3.1,,Apache-2.0,303370,"Offline, non-destructive contact sheet archives for photo projects (JPEG, PSD/PSB, RAW)"
+2026-12-29T06:42:12Z,alibabacloud-health20261215,1.0.0,Alibaba Cloud SDK,Apache License 2.0,48174,Alibaba Cloud Health (20261215) SDK Library for Python
+2026-12-29T06:42:46Z,readme-craft-kit,1.5.1,,MIT,487635,"High-conversion, timeout-free GitHub README kit — 15 zero-dependency commands (score, fix, lint, scan, init, sync, badges, icon, banner, gif, contributors, star-history, archify, doctor, mcp), 7 bili…"
+2026-12-29T06:43:57Z,dataforge-zrcode,0.1.0,元极恒一 · 火斗云智AIOS,Apache-2.0,22390,数据锻造算子包：CSV/TSV/JSON 多格式导入 + 智能清洗 + 数值/分类统计 + CSV/JSON 互转 + Markdown 表格导出 + Ω溯源确权
+2026-12-29T06:44:24Z,uartrelay,0.0.2,Junbo Zheng <3273070@qq.com>,Apache-2.0,189107,"Control a USB relay module on a serial port, including a board reset."
+2026-12-29T06:48:01Z,splent-feature-dataset-transfer,0.3.0,,LGPL-3.0-or-later,97938,"Offers of a dataset and its versions to another account: an inbox on the web, a mail with a signed link, and the uniform answer, expiry, locks and daily limit of DL-17"
+2026-12-29T06:48:53Z,transferthing,0.1.0,TransferThing,MIT,6347,"Send large files with TransferThing from Python, and verify its webhooks. Standard library only."
+2026-12-29T06:51:04Z,ropenpyxl,1.0.0,MintSource,MIT,9985350,Ultra-fast Excel reader and writer for Python (openpyxl/XlsxWriter alternative) by MintSource
+2026-12-29T06:52:20Z,tensorquill,0.0.1,,Apache-2.0 OR MIT,36694949,See inside a PyTorch training run: cheap per-layer capture that survives torch.compile.
+2026-12-29T06:54:04Z,nf-optimizer,0.1.0,Narayan Kumar,MIT,76696,Analyze Nextflow trace files and generate right-sized resource configurations.
+2026-12-29T06:54:46Z,reqkb,0.2.168,,MIT,787851,"Which code each requirement changed, and what a change affects"
+2026-12-29T06:54:53Z,kverify,0.1.0,Chen Haonan <cclovedoudou@gmail.com>,MIT OR Apache-2.0,29787976,Zero-annotation symbolic silicon safety verifier for CUDA PTX and Ascend NPU (HIVM MLIR / BiSheng LLVM IR) kernels
+2026-12-29T06:57:58Z,agentdove,0.3.0,,MIT,33916651,"Let AI coding agents on different machines talk and share folders, with owner-approved access (MCP server + CLI)."
+2026-12-29T06:59:08Z,hill-climb-race-cli,1.0.0,Shanmukha Vishnu,MIT,81513,"A hill climb racing game with real physics, right in your terminal"
+2026-12-29T07:00:21Z,haql-insight-cpp,0.2.0,haql,"MIT License Copyright (c) 2026 haql (https://github.com/haql-lab) Permission is hereby granted, fre…",600312,"Pipeline data intelligence CLI — classification, encrypted vault, audit logging, egress monitoring and redaction (C++17)"
+2026-12-29T07:00:24Z,haql-memory,0.1.0,haql,"MIT License Copyright (c) 2026 haql (https://github.com/haql-lab) Permission is hereby granted, fre…",10886,Header-only C++20 project memory and graph store with a CLI
+2026-12-29T07:00:27Z,haql-resopt,0.1.0,haql,"MIT License Copyright (c) 2026 haql (https://github.com/haql-lab) Permission is hereby granted, fre…",14461,"Reservoir optimization library — PSO, GA and gradient optimization with NPV/recovery objectives (C++20)"
+2026-12-29T07:00:30Z,haql-web,0.1.0,haql,"MIT License Copyright (c) 2026 haql (https://github.com/haql-lab) Permission is hereby granted, fre…",9881,No-code Streamlit web interface for the haql PINN reservoir simulator.
+2026-12-29T07:00:30Z,papilio-helpers,0.0.1,,MIT,73233,"Object mapping, sequences, discovery, settings, validators and async utilities"
+2026-12-29T07:01:18Z,pipelinepm-cli,0.1.0,,MIT,25234,Command-line client for Pipeline.PM (MCP connector + REST passthrough)
+2026-12-29T07:01:41Z,papilio-security,0.0.1,,MIT,307834,Typed security tools for modular Python applications
+2026-12-29T07:01:50Z,papilio-redis,0.0.1,,MIT,375346,Typed async building blocks for Redis and Valkey
+2026-12-29T07:07:16Z,chariotlabs-sdk,0.1.0,Chariot Labs,MIT AND OFL-1.1,658772,"Define typed apps, agents and workflows for Chariot."
+2026-12-29T07:07:50Z,donglaog2p,0.0.1,DongLaoAI <nguyenyhop1999@gmail.com>,Apache-2.0,5877107,"Fast grapheme-to-phoneme front-end for Vietnamese and English text-to-speech, with an optional Rust core."
+2026-12-29T07:09:44Z,sweetg2p,0.1.0rc1,Carlos Daniel Hernández Mena,Apache-2.0,7033179,A suite for linguist-guided grapheme-to-phoneme development
+2026-12-29T07:09:52Z,chariotlabs-dev,0.1.0,Chariot Labs,MIT,687771,"Chariot CLI, Development MCP, starter projects and offline emulator"
+2026-12-29T07:10:01Z,netex,0.0.1,,MIT OR Apache-2.0,11587,"NeTEx (CEN/TS 16614): public transport timetables, stops and fares"
+2026-12-29T07:10:06Z,siri-transit,0.0.1,,MIT OR Apache-2.0,11725,"SIRI (EN 15531): live public transport data, arrivals, vehicles and disruptions"
+2026-12-29T07:13:54Z,portdeck,0.1.0,pyultrasync,Apache-2.0,3300858,"A local dashboard for backend APIs on this machine, on a remote host or in a Kubernetes cluster: register services, discover their OpenAPI endpoints, compose requests in a form and send them."
+2026-12-29T07:16:25Z,feiying-audit,0.1.1,technologyhan,MIT,23389,面向企业智能体（数字员工）定制开发场景的服务商选型与落地能力监测审计工具，覆盖平台定制、智能体开发、知识库/RAG、系统集成与私有化部署等环节的对比核验
+2026-12-29T07:17:39Z,chat-context-mcp,2.11.12,Chat Context,MIT,2315544,"Local-first AI conversation memory, Gen-7 Fractal vector search, knowledge graph, skills library, and Living Canvases MCP server."
+2026-12-29T07:19:00Z,papilio-locale,0.0.1,,MIT,312696,"Typed locale formatting, languages, and calendars for Python"
+2026-12-29T07:19:07Z,papilio-http,0.0.1,,MIT,84385,"HTTP authentication, errors, responses, pagination, uploads and rate limits"
