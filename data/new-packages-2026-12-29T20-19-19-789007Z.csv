@@ -1,0 +1,44 @@
+created_at,package,version,author,license,size,summary
+2026-12-29T19:22:54Z,ufriends,1.0.0,Ufriends IT <support@ufriends.com.ng>,MIT,16783,"Official Python SDK (sync & async) for Ufriends Developer API v1 (Nigerian VTU, Cheap Data, Airtime, Bills, NIN/BVN Identity Verification & Webhooks)"
+2026-12-29T19:22:57Z,awpatch,0.1.0,,Apache-2.0,56980,"Cryptographically signed security patch verification, approval-gated rollout, atomic rollback, and .awpack supply-chain packaging."
+2026-12-29T19:25:31Z,dataveric-mcp,0.3.0,Marios Fok,MIT,131445,Local Model Context Protocol (MCP) server exposing DataVeric AI data quality analysis tools
+2026-12-29T19:28:26Z,visual-quality-system,0.15.0,VQS contributors,,1595559,"Put many Power BI reports into your company colours, and check what a change broke. For people and AI agents."
+2026-12-29T19:28:39Z,mowa-adapter-core,0.1.0,Bruce Gardiner (ScrAtcH),Apache-2.0,47468,Shared core of the MO·WA agent-framework adapters
+2026-12-29T19:29:06Z,mowa-langgraph,0.1.0,Bruce Gardiner (ScrAtcH),Apache-2.0,23359,MO·WA profile for LangGraph
+2026-12-29T19:31:02Z,thejobsnearme,0.3.0,,MIT,7297,SDK for TheJobsNearMe job search and writing tools
+2026-12-29T19:34:34Z,scarpetta,1.0.0,Example Author <author@example.com>,,3932,A small example package
+2026-12-29T19:35:47Z,sharedgraph,1.3.0,Hector Arrechea,Apache-2.0,259011534,"Build code graphs once, share them through Git and query them from your coding agent"
+2026-12-29T19:35:55Z,pungere,1.0.0,Example Author <author@example.com>,,3694,A small example package
+2026-12-29T19:37:34Z,zerolemma,0.3.0,ZeroLemma,MIT,323479,peep — deterministic local guard that stops AI coding tools from quietly breaking your code (by ZeroLemma).
+2026-12-29T19:37:48Z,cipu-client,0.2.1,"CIPU <jjb2271@columbia.edu>, CIPU <aja200@georgetown.edu>",Apache-2.0,129883,"The robot side of CIPU: connect robots and cameras to a CIPU node, bring your own model"
+2026-12-29T19:40:47Z,qurangallery-prayer-times,0.1.3,Quran Gallery <support@qurangallery.com>,MIT,63609,"Islamic prayer times (salah, namaz, adhan) for Python: offline, no API, 37 calculation methods by country."
+2026-12-29T19:42:48Z,labstats,0.1.0,Yusuf Kepir <yusufkepir@hotmail.com>,MIT,23489,"Automatic scientific statistical test selector (Shapiro-Wilk, Levene, t-test, Welch, Mann-Whitney, ANOVA+Tukey, Kruskal-Wallis), significance plots, and APA manuscript reporter."
+2026-12-29T19:43:41Z,ob-oracle,3.4.0,Ralf Becher <info@orionbelt.ai>,BUSL-1.1,36022,OrionBelt Semantic Layer driver for Oracle Database (DB-API 2.0)
+2026-12-29T19:43:48Z,pregcalc,1.0.0,Javed Iqbal,MIT,17114,"Pregnancy due date and obstetric dating formulas: Naegele's rule with cycle-length adjustment, conception and IVF embryo-transfer dating, gestational age, trimester, and weeks-to-months conversion."
+2026-12-29T19:45:00Z,dockitchen-ghost,0.1.0,DocKitchen contributors,Apache-2.0,26483,"A DocKitchen publish destination for Ghost: drafts, images, update and unpublish through the Admin API"
+2026-12-29T19:48:15Z,reflex-ty,0.1.1,Jens Rehpöhler,MIT,14381,"Type checking for Reflex state vars with ty, as a ty-extended plugin"
+2026-12-29T19:48:34Z,tencentcloud-sdk-python-cmr,3.1.236,Tencent Cloud,Apache License 2.0,16482,Tencent Cloud Cmr SDK for Python
+2026-12-29T19:50:13Z,eng-dna,1.1.0,Eng DNA,,163351,"Local engineering provenance, simulation history and shared memory for AI agents via MCP, Python and CLI"
+2026-12-29T19:50:54Z,hindsight-gate,2.10.1,,MIT,904125,A counterfactual release gate: judge a new decision model from logged decisions before customers see it.
+2026-12-29T19:51:13Z,datathor,0.4.3,,MIT,973392,Build and test integrations without calling the live API. Use its docs to create a local mock server with repeatable data and errors you control.
+2026-12-29T19:51:24Z,attackagent-detect,0.2.0,AttackAgentDetect contributors,MIT,143547,Open research tools for security trace normalization and behavior-based association
+2026-12-29T19:54:35Z,lupaxa-password-generator,0.1.0,The Lupaxa Project <info@thelupaxaproject.org>,MIT,27233,Generate passwords with optional class rules and strength scoring.
+2026-12-29T19:59:35Z,estitch,0.1.0,,GPL-3.0-or-later,5940795,E-graph based library learning modulo rewrite rules
+2026-12-29T19:59:41Z,pysmobot,0.1.0,Greg Fisbeck,MIT,86118,"Async, typed Python client for the Smobot kamado smoker controller's local API"
+2026-12-29T20:01:50Z,docker-bindwhy,0.1.0,BindWhy contributors,MIT,57115,Diagnose Docker bind mount permission errors on Linux
+2026-12-29T20:02:01Z,findings-correlation-engine,0.1.0,Ansh,MIT,158883,Findings Correlation Engine - local explainable security finding deduplication
+2026-12-29T20:03:07Z,contextslim-mcp,1.0.0,ContextSlim,,130081,Model Context Protocol (MCP) server for ContextSlim context optimization and web scraping.
+2026-12-29T20:04:02Z,booked-services-kit,0.2.0,Sascha Witaseck,Apache-2.0,128165,Check a booking API or MCP server against the lifecycle of a booked service
+2026-12-29T20:04:10Z,arafatcodexgen,1.0.1,,,34615,OB56 single + multi account generator with 20 device profiles
+2026-12-29T20:05:09Z,shoutory,0.2.0,,Apache-2.0,41216,Python client of the public API of a Shoutory server
+2026-12-29T20:06:19Z,parserf-ak,0.1.0,asarmy <asarmy@users.noreply.github.com>,,21716791,Parser for the USGS NSHM Alaska 2023 earthquake rupture forecast data.
+2026-12-29T20:06:27Z,gk_agentic_terminal,0.1.0,,,5282,An MCP which adds terminal capabilities to an agent.
+2026-12-29T20:06:53Z,qsr-gym,0.1.0,Pawas Shastri,MIT,54969,A SimPy quick-service restaurant as a Gymnasium environment
+2026-12-29T20:08:57Z,diy-command-line-tool,0.2.0,Brandon Rohrer <brohrer@gmail.com>,,3028,Examples of command line tools
+2026-12-29T20:10:58Z,vryx,0.1,Badrudin Magomedov,"MIT License Copyright (c) 2026 Badrudin Magomedov Permission is hereby granted, free of charge, to…",41549,Minimalist full-screen text editor for Linux inspired by MS-DOS EDIT.COM
+2026-12-29T20:12:00Z,oxiport-xlrd,0.1.0,,BSD-3-Clause AND BSD-4-Clause,2835204,Rust-powered drop-in replacement for xlrd
+2026-12-29T20:13:17Z,etalara,0.0.1,"""Tensora, Inc."" <data-pypi@tensora.io>",LicenseRef-Proprietary,2561,"Reserved: Etalara, the subsurface simulation and visualization platform by Tensora."
+2026-12-29T20:14:14Z,typed-toolset,0.1a1,Souheil Chelfouh <trollfot@gmail.com>,MIT,12581,"What an object can do: typed, optional and replaceable tools"
+2026-12-29T20:15:06Z,pytest-pseudo,1.0.0,Zaid,MIT,82535,"Find functions your tests run but would never notice breaking: extreme mutation testing for pytest, scoped to your git diff."
+2026-12-29T20:15:48Z,pmukit,0.1.0,Subal Beura,MIT,22787,"IEEE C37.118.2 synchrophasor frames in Python: parse, build, stream"
+2026-12-29T20:19:08Z,django-telemetry-explorer,0.1.0,Arkadii Yakovets,MIT,44014,"Read metrics and logs from Django: VictoriaMetrics and VictoriaLogs out of the box, any other store through a small backend."
