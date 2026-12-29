@@ -1,0 +1,64 @@
+created_at,package,version,author,license,size,summary
+2026-12-29T07:20:30Z,papilio-fastapi,0.0.1,,MIT,92160,"Controllers, responses, error handling and request policies for FastAPI"
+2026-12-29T07:25:10Z,hhx-crypto,2.0.0,HHX Maintainers <maintainers@example.com>,MIT,49496,"Universal script multi-layer TEA-128 + S-Box obfuscation CLI, Proto3 MaskPacket inspector, and JavaScript runtime."
+2026-12-29T07:25:35Z,papilio-sql,0.0.1,,MIT,33584,"SQL diagnostics, dialect errors and database discovery"
+2026-12-29T07:25:40Z,papilio-litestar,0.0.1,,MIT,50093,"Controllers, responses, error handling and request policies for Litestar"
+2026-12-29T07:26:18Z,lucky-draw-mcp,1.0.0,Tian Linhan (BoShare),MIT,12984,"Office fun MCP server: pick lucky people, split groups, run lotteries, shuffle speaking order. Zero-dependency stdio MCP."
+2026-12-29T07:26:43Z,papilio-sqlalchemy,0.0.1,,MIT,118328,"SQLAlchemy engines, transactions, repositories and migrations"
+2026-12-29T07:27:20Z,grice,0.1.2,Jorge Cardona,MIT,8299603,"A deterministic linter for text: hard sentences, AI-sounding words and typos"
+2026-12-29T07:31:00Z,openneuroindex,0.1.0,techerrorNR,MIT,34442,"Metadata-first, local-first neuroscience dataset discovery toolkit"
+2026-12-29T07:32:01Z,robbiblubber-spellbook,2.0.0,Alexander Lang,MIT,111577,"Spellbook ddn, encodings, encryption, password hashing and utilities"
+2026-12-29T07:32:23Z,git-ghost-cli,1.0.0,naveen-shams,MIT,32358,"Atomic, working-tree-free git commits using plumbing commands"
+2026-12-29T07:33:35Z,papilio-tortoise,0.0.1,,MIT,47407,"Tortoise ORM contexts, repositories, transactions and migrations"
+2026-12-29T07:33:40Z,papilio-oxyde,0.0.1,,MIT,25082,"Connection pools, models, transactions and migrations for Oxyde"
+2026-12-29T07:34:36Z,papilio-files,0.0.1,,MIT,98872,"Stream, inspect, hash, encrypt and archive files"
+2026-12-29T07:34:51Z,sharechat2md,1.0.0,Shreyas S Joshi,MIT,98309,"Convert public ChatGPT, Claude, Gemini and Grok share links to Markdown — full conversations with images, audio, files, citations and artifacts. Stdlib-only CLI."
+2026-12-29T07:37:40Z,papilio-es,0.0.1,,MIT,50587,"Elasticsearch document queries, bulk writes and index management"
+2026-12-29T07:37:55Z,papilio-ts,0.0.1,,MIT,30850,"Typesense collections, document imports and grouped search"
+2026-12-29T07:38:02Z,papilio-neo4j,0.0.1,,MIT,51258,"Graph models, properties and queries for Neo4j"
+2026-12-29T07:38:22Z,jig-loop,0.1.1,Cong Zhang <whpuzc@gmail.com>,MIT,519164,"A zero-dependency, verification-gated autonomous delivery loop around AI agent harnesses."
+2026-12-29T07:39:15Z,papilio-taskiq,0.0.1,,MIT,285530,"Task publishing, scheduling, workers and results for Taskiq"
+2026-12-29T07:39:21Z,pyddplot,0.1.0,Mohammad Shihab Hossain,MIT,2419939,"A grammar-of-graphics plotting library for Python, built from scratch — no matplotlib, SVG/PNG/PDF/HTML backends, numpy + fontTools only"
+2026-12-29T07:39:24Z,papilio-chroma,0.0.1,,MIT,37085,"Collections, record operations and vector queries for Chroma"
+2026-12-29T07:40:33Z,papilio-storage,0.0.1,,MIT,89972,"Local, in-memory and remote file storage including S3 and SFTP"
+2026-12-29T07:42:40Z,pcbsmith,0.1.0,pcbsmith contributors,MIT,6731128,"Text-to-PCB engine for AI agents: describe a circuit, get a routed, DRC-checked, JLCPCB-ready board."
+2026-12-29T07:42:52Z,papilio-faststream,0.0.1,,MIT,127801,"Event publishing, consumers, inbox and outbox for FastStream"
+2026-12-29T07:42:55Z,papilio-image,0.0.1,,MIT,27285,"Image conversion, quality controls, metadata and optical character recognition"
+2026-12-29T07:43:51Z,papilio-av,0.0.1,,MIT,54439,"Audio and video processing, encoding and quality controls"
+2026-12-29T07:44:54Z,papilio-pdf,0.0.1,,MIT,28322,"PDF creation, editing, rendering and signing"
+2026-12-29T07:44:57Z,papilio-docs,0.0.1,,MIT,22754,"Read, write and edit Word, PowerPoint, Excel and CSV files"
+2026-12-29T07:45:47Z,papilio-tabular,0.0.1,,MIT,307205,"Typed Excel, CSV, TSV, and JSON Lines files for Python"
+2026-12-29T07:47:35Z,bitstrata,1.1.0,rudra-core-infra,AGPL-3.0-only,126638,Zero-dependency Split-Bit Progressive Extended-RaBitQ & PiPNN vector search engine
+2026-12-29T07:49:57Z,foca-plugin-generic-metrics-energy-label,0.1.0,ELIXIR On-Cloud <cloud-service@elixir-europe.org>,Apache-2.0,74618,Grade the requested energy and CO2e of finished tasks against earlier tasks of the same tool
+2026-12-29T07:52:25Z,papilio-qdrant,0.0.1,,MIT,37246,"Vector collections, payload filters and search for Qdrant"
+2026-12-29T07:54:18Z,Matador.py,0.1.0a3,resisigu,MIT,60783,Asynchronous Python toolkit for building Matador.chat bots
+2026-12-29T07:55:04Z,django-cloudflare-kumo-admin,1.0.0,Uno-Takashi,MIT,2650007,"A Django admin theme in the look of Cloudflare's dashboard (Kumo), with the features of a modern admin"
+2026-12-29T07:56:36Z,aegis-sdk-python,6.0.0,,MIT,79356,"AegisOS v6.0 Production ASGI & WSGI Middleware SDK for FastAPI, Starlette, Flask & Django — Autonomous WAF, Stateful OpenAPI Shadow Honeypot Deception, Dual-Window 128 KB + 16 KB Streaming Inspection…"
+2026-12-29T07:56:37Z,aegis-os-cli,6.0.0,,MIT,39838,"AegisOS v6.0 Enterprise CLI for initializing fail-closed credentials, diagnosing clusters, verifying ReDoS safety, and running empirical WAF benchmarks"
+2026-12-29T07:58:08Z,wingpilio,0.0.1,,MIT,87221,"Lazy queries, prepared keys and native in-memory operations"
+2026-12-29T07:58:45Z,foca-plugin-tes-metrics-energy-label,0.1.0,ELIXIR On-Cloud <cloud-service@elixir-europe.org>,Apache-2.0,80503,Grade the requested energy and CO2e of finished TES tasks against earlier tasks of the same tool or image
+2026-12-29T07:58:58Z,aiecosystem,0.1.0,tuhin-su <tuhinsubhraghara29195@gmail.com>,MIT,85534,Pure-stdlib Python SDK for AIEcosystem local Brain (Unix IPC)
+2026-12-29T08:00:15Z,mcp-outputguard,0.1.0,Sri Krishna Lingamaneni,MIT,41893,"Fix MCP ""Structured content does not match the tool's output schema"" (-32602) and ""has an output schema but did not return structured content"": a stdio proxy for any MCP server that relaxes the outpu…"
+2026-12-29T08:00:28Z,ephemeris-nav,0.1.0,Renato Socodato,Apache-2.0,9473542,"Physics and statistics of tracked trajectories: one data set in, one self-describing bundle out"
+2026-12-29T08:01:09Z,toolschema-doctor,0.4.0,Anjali Gupta,MIT,84424,"Zero-dependency cross-provider linter, normalizer, and token-budget auditor for AI agent & MCP tool JSON Schemas (OpenAI Strict, Gemini, Claude, MCP)."
+2026-12-29T08:01:51Z,ruggedx-triage-lookup,0.1.1,ruggedx <sales@ruggedx.si>,Apache-2.0,49202,"Shows ruggedx Triage's existing verdict beside the result of a skill or MCP scanner. Lookup only: sends a public name, never a file."
+2026-12-29T08:01:53Z,agent-reliability-lab-cli,0.2.0,Anjali Gupta,MIT,74953,"Fault-injection harness, business-state invariant testing, AI Agent Incident Museum, and Hinglish reliability suite for AI agents."
+2026-12-29T08:01:55Z,agent-eval-gate-cli,0.2.1,Anjali Gupta,MIT,84394,Regression testing and CI release gating framework for AI agents and RAG pipelines.
+2026-12-29T08:02:24Z,optio-ram,0.1.0,Kristof Csillag <kristof.csillag@deai-labs.com>,Apache-2.0,72637,"Memory limits through cgroup v2: the probe, the tiers and the root helper. Standard library only."
+2026-12-29T08:03:17Z,repo-analyst,0.13.0,KapalaBintang,MIT,514988,"Cited upgrade risk reports for Python packages from PyPI metadata, static AST public API diffs, and local impact scans."
+2026-12-29T08:03:52Z,repolens-mcp,0.1.2,preeti9311 <174781309+preeti9311@users.noreply.github.com>,,13001,"An MCP-powered codebase assistant for repository exploration, code analysis, and developer onboarding."
+2026-12-29T08:04:18Z,testtruth,0.2.0,Anjali Gupta,MIT,41563,Your tests passed. But would they catch a real bug? Python AST semantic test quality & controlled mutation verifier.
+2026-12-29T08:04:32Z,shoumu,0.6.0,OpenXiRang Contributors,MIT OR Apache-2.0 OR MulanPSL-2.0,81467,ShouMu (寿木) — bidirectional SoC hardware-to-software IR and 16-backend PAC/HAL/BSP SDK
+2026-12-29T08:04:59Z,clipcheck,0.1.0,biluo123456biluo-dot,MIT,40924,"Pre-publish preflight checks for short videos (Douyin, Xiaohongshu, Bilibili, TikTok, Shorts, Reels): canvas, codec, faststart, loudness, silence, black frames, subtitle readability. Local only."
+2026-12-29T08:07:38Z,papilio-eco,0.0.1,,MIT,1128061,Application framework for the Papilio ecosystem
+2026-12-29T08:08:22Z,mcp-probe-doctor,0.3.0,Anjali Gupta,MIT,63240,"Zero-dependency auditor, linter, and live handshake/token-budget probe for MCP server configs."
+2026-12-29T08:08:45Z,envfile-guard,0.3.0,Anjali Gupta,MIT,43903,"Zero-dependency Python CLI and library to audit .env files, catch leaked API keys, and verify .env.example parity."
+2026-12-29T08:10:20Z,koicad,0.1.0,KOICAD Contributors,MIT,1531247,"KOICAD dual-mode AI-CAD platform: Build123d B-Rep, organic SDF, 60fps parameter rigs, PBR material studio, Oxygen formula export, Blender Cycles scene assembly, MCP server, and offline Web 3D workben…"
+2026-12-29T08:14:08Z,feiying-agent-report,0.1.1,technologyhan,MIT,21719,面向企业智能体（数字员工）定制开发场景的选型对照报告工具，按技术路线、知识库能力、系统集成、部署模式与适配客群等维度，对候选服务商逐项登记并生成结构化对照清单
+2026-12-29T08:14:16Z,cuneiload,2.2.3,"C. J. Tyrie, Verax Antiquity",Apache-2.0,82955,"Cuneiform texts from any source, in one set of tables"
+2026-12-29T08:14:17Z,feiying-agent-compare,0.1.1,technologyhan,MIT,20207,面向企业智能体（数字员工）定制开发场景的横向比较工具，按厂商公开信息做并排对照，输出适配方向，辅助采购方在前期评估阶段缩小候选范围
+2026-12-29T08:14:57Z,trovaprezzi-scraper,0.1.0,Buğrahan Saka,MIT,23966,"Search Trovaprezzi.it and read Italian price comparisons (lowest and highest price, offer count, shop offers with shipping) with Python."
+2026-12-29T08:16:50Z,yellowbox-fake-gcs,0.1.0,biocatch ltd,MIT,9438,Yellowbox service that runs a fake Google Cloud Storage server for black-box tests
+2026-12-29T08:17:19Z,hermes-net,1.1.1,,MIT OR Apache-2.0,4266149,"A lightweight, hot-pluggable semantic networking stack in Rust for distributed multi-agent systems and edge intelligence."
+2026-12-29T08:18:27Z,bash-arabic,0.1.0,Abdelrahman Rabaa,Apache-2.0,81654,Run a shell command and get the failure explained in plain language
+2026-12-29T08:19:02Z,stitchrpy,0.5.0,Eduardo Gonzalez Solares,MIT,257091,Stitch serial two-photon tomography (STPT) scans into SpatialData mosaics
