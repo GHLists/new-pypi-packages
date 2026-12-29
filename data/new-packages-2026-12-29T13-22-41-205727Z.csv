@@ -1,0 +1,37 @@
+created_at,package,version,author,license,size,summary
+2026-12-29T12:21:37Z,handfast,0.2.2,Handfast contributors,Apache-2.0,184299,"Make your AI agent safer with one line: a plugin for LangGraph, Google ADK, MCP and A2A. The agent safety protocol."
+2026-12-29T12:22:46Z,octopick,1.0.0,,MIT AND BSD-3-Clause AND SunPro AND Unicode-3.0,537458,"A zero-runtime-dependency, embeddable adaptive retrieval engine. One engine. Many ways to find."
+2026-12-29T12:24:07Z,asusual,1.0.1,naveen-shams,MIT,44706,"Run a command, and hear when something about it was not as usual, even if it says it succeeded."
+2026-12-29T12:24:36Z,xdefend-console,0.1.0,Xtarwall,Apache-2.0,112267,"The optional console plug-in for the XDefend Python guard: the only part of XDefend that talks to the network. Signs and sends the guard's events, decoy touches and slam events to your Xtarwall conso…"
+2026-12-29T12:26:37Z,rsi-upload,2.0.0,Radio Science Institute,GPL-3.0-or-later,94705,Uploads ezCol drift-scan files from amateur radio telescopes to the RSI drift-scan data portal
+2026-12-29T12:27:50Z,ezgif,2.0.3,Meiraba,ISC,32221,An unofficial Python API for ezgif.com
+2026-12-29T12:30:51Z,judican,0.1.0,Judican,Apache-2.0,2960565,Judican Harness: black-box adversarial testing for tool-using AI agents
+2026-12-29T12:31:24Z,file-stepper,0.1.0,,MIT,19461,"behave steps that reference files, with editor links via a manifest"
+2026-12-29T12:36:32Z,cuzo,1.5.0,Yiğit Gölebatmaz,GPL-3.0-or-later,759947,2D quasi-static field solver for PCB transmission-line cross-sections
+2026-12-29T12:37:03Z,etven-guard,0.2.0,ETVEN,Apache-2.0,64578,"Catch AI coding agents weakening tests in Claude Code, Cursor, and CI. Offline, without dependencies."
+2026-12-29T12:38:20Z,conewise,0.3.1,Samarth Sharma,Apache-2.0,511667,Interpretability infrastructure that recomputes only what an intervention can change.
+2026-12-29T12:39:09Z,booktranslate,1.0.0,,MIT,11971,Python client for BookTranslate.ai
+2026-12-29T12:41:14Z,lemoncake,0.5.0a4,,Apache-2.0,2065240,A local CPU model server and command-line client for coding agents
+2026-12-29T12:42:05Z,axilentra,0.1.0,Mateusz Jakub Bała,MIT,287871,"Pre-alpha foundation of a unified Python API for mathematical, scientific, and numerical computing"
+2026-12-29T12:42:22Z,fast-spsolve,0.1.0,,BSD-3-Clause AND Apache-2.0 AND MIT,3286254,Faster replacement for scipy.sparse.linalg.spsolve
+2026-12-29T12:45:25Z,glotlabs,0.1.0,,,44993,"Glot Labs streaming speech recognition, translation and synthesis for Pipecat and LiveKit Agents"
+2026-12-29T12:45:41Z,n4c-weather,2.2.2,,MIT,15433,Nature4Cast weather data client
+2026-12-29T12:46:57Z,khmer-voice,0.1.1,Khmer Voice Contributors,MIT,72831,Custom Khmer Text-to-Speech (TTS) and Voice Cloning toolkit powered by VoxCPM2 (and optional F5-TTS).
+2026-12-29T12:47:15Z,mutebug,0.1.1,flerk3n,FSL-1.1-ALv2,6103127,Finds the bugs your tests stay silent about
+2026-12-29T12:47:18Z,bank-desk,1.0.1,,,71474,Bank Management System in pure Python that keeps its records in binary files.
+2026-12-29T12:49:55Z,argus-eval,0.2.0,,Apache-2.0,1681884,"CI/CD adversarial security & policy regression testing for tool-using AI agents (LangGraph, MCP, LTLf invariants)."
+2026-12-29T12:53:23Z,scietex.hal.scope,0.1.0,Anton Bondarenko <bond.anton@gmail.com>,MIT,192111,Async HAL for digital oscilloscopes: Uni-T UPO1204 and Rigol DS1074Z over VXI-11 (SCPI)
+2026-12-29T12:53:54Z,rlvr-qa-harness,0.2.0,melih3774,MIT,288027,Adversarial quality-assurance toolkit for RLVR environments and rubric-graded benchmarks.
+2026-12-29T12:55:57Z,docling-cvfile,0.1.0,cvfile.org,Apache-2.0,8008,Convert .cv resume files with Docling from the Markdown or HTML they embed.
+2026-12-29T12:58:01Z,sync360,0.2.0,,,6124,Python client for the Sync360 developer API
+2026-12-29T13:00:59Z,water-extraction-planner,1.0.0,nbkdevs,MIT,13088,"Estimate standing water volume, pump capacity, extraction hours, and baseline drying equipment."
+2026-12-29T13:04:43Z,acronous,0.1.0,Hritesh Kumar Patro <hritesh0214@users.noreply.github.com>,Apache-2.0,387577,"Self-hosted, benchmark-driven open-source LLM runtime with MCP and auto-upgrading Ollama models"
+2026-12-29T13:04:50Z,matrix-bot-mcp,0.0.0,,GPL-3.0-or-later,65973,
+2026-12-29T13:07:50Z,opentcad-hub,0.1.0,Abhineet Agarwal <iamabhineetagarwal@gmail.com>,Apache-2.0,1867977,Open-source TCAD framework for semiconductor process and device simulation
+2026-12-29T13:08:21Z,llama-langchain-chatmodel,0.0.0,,GPL-3.0-or-later,66652,
+2026-12-29T13:08:52Z,nuoRobloxAPI,1.0.1,"Zayn ""Nut""",MIT,13396,An unofficial Roblox API SDK for python
+2026-12-29T13:09:39Z,docsistent,1.0.0,ninja7v,MIT,166805,"Find contradictions, impossible cases and boundary gaps in documentation, with quotes and solver evidence."
+2026-12-29T13:17:11Z,devforge-mcp,0.6.0,Anas Siddiqui,MIT,547855,Local-first Personal Engineering Intelligence and Ed25519-signed Official Knowledge MCP server.
+2026-12-29T13:17:37Z,koalas-evolution,0.1.0,,,16647,
+2026-12-29T13:18:42Z,postfast,0.1.0,PostFast <support@postfa.st>,MIT,27248,"Official Python client for PostFast (postfa.st), the social media scheduler. Upload media and schedule posts to Instagram, TikTok, YouTube, Facebook, LinkedIn, X, Threads, Pinterest, Bluesky, Telegra…"
+2026-12-29T13:21:12Z,aurels-control-plane,0.1.0,,Apache-2.0,8129,Aurels v1 authorization and signed permit client
