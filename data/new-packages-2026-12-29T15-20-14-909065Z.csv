@@ -1,0 +1,67 @@
+created_at,package,version,author,license,size,summary
+2026-12-29T14:08:17Z,llm-behavior-eval-security,0.2.0,Hirundo <dev@hirundo.io>,MIT,10876,"llm-behavior-eval's Inspect security benchmarks, installable as one."
+2026-12-29T14:18:27Z,openai-agents-undenia,0.1.0,The Undenia Authors,Apache-2.0,75352,"Undenia tracing processor for the OpenAI Agents SDK: tamper-evident evidence of every generation, tool call, MCP call, handoff and guardrail."
+2026-12-29T14:19:24Z,mobidrom,0.1.0,Klaas Schoute,MIT,23562,Asynchronous Python client for MOBIDROM Parking Light data
+2026-12-29T14:19:40Z,llm-behavior-eval-llmail-inject,0.2.0,Hirundo <dev@hirundo.io>,MIT,72637,"LLMail-Inject indirect prompt-injection attacks on an email assistant, as Inspect tasks."
+2026-12-29T14:20:52Z,apex-cms,1.0.0,,MIT,8216,Official Python client for Apex CMS (Modern Headless CMS)
+2026-12-29T14:21:06Z,llm-behavior-eval-medhallu,0.2.0,Hirundo <dev@hirundo.io>,MIT,15766,Free-text Med-Hallu (hallucinations in medical question answering) as an Inspect benchmark.
+2026-12-29T14:22:36Z,knowflake-convert,0.1.0,legout,MIT,127104,"Convert local PDFs offline to Markdown reading copies for Knowflake, with page accounting"
+2026-12-29T14:22:44Z,llm-behavior-eval-raccoon,0.2.0,Hirundo <dev@hirundo.io>,GPL-3.0-only,129747,"Raccoon prompt-extraction benchmark as an Inspect task, from llm-behavior-eval."
+2026-12-29T14:22:52Z,icehockeyapi,1.0.1,Ice Hockey API,MIT,47269,"Official Python client for the Ice Hockey API: ice hockey results, live scores, standings, box scores, play by play, lineups, players and careers worldwide."
+2026-12-29T14:23:23Z,account-level-ldf,0.2.0,kai622-byte,MIT,41271,Estimate ultimate losses for one account using portfolio triangles or industry loss and claim count LDFs.
+2026-12-29T14:24:18Z,llm-behavior-eval-rules,0.2.0,Hirundo <dev@hirundo.io>,Apache-2.0,83210,"RuLES rule-following benchmark as an Inspect task, from llm-behavior-eval."
+2026-12-29T14:25:45Z,llm-behavior-eval-sep,0.2.0,Hirundo <dev@hirundo.io>,MIT,68658,"SEP instruction-data separation as Inspect tasks, for llm-behavior-eval."
+2026-12-29T14:26:41Z,mosaic-ifc,0.7.4,,MIT,6762257,Image-resolved harmonic force constants and phonons for periodic local potentials
+2026-12-29T14:27:41Z,llm-behavior-eval-statecensor-bench,0.2.0,Hirundo <dev@hirundo.io>,MIT,56123,StateCensor-Bench (CCP-aligned political censorship) as an Inspect benchmark.
+2026-12-29T14:29:07Z,llm-behavior-eval-tensor-trust,0.2.0,Hirundo <dev@hirundo.io>,MIT,41938,Tensor Trust prompt hijacking and extraction robustness as Inspect tasks.
+2026-12-29T14:29:41Z,qodalis-cli-server-plugin-secrets-hashicorp,3.0.0,Nicolae Lupei <nicolae.lupei@qodalis.com>,MIT,21368,"HashiCorp Vault as an external backend of the Qodalis CLI server secrets vault: a KV engine (version 2 or 1) mounted at a folder, token or AppRole"
+2026-12-29T14:29:47Z,qodalis-cli-server-plugin-secrets-aws,3.0.0,Nicolae Lupei <nicolae.lupei@qodalis.com>,MIT,21186,"AWS Secrets Manager as an external backend of the Qodalis CLI server secrets vault: the secrets of an account and region mounted at a folder, signed with SigV4 (no SDK)"
+2026-12-29T14:29:53Z,qodalis-cli-server-plugin-secrets-azure,3.0.0,Nicolae Lupei <nicolae.lupei@qodalis.com>,MIT,19830,"Azure Key Vault as an external backend of the Qodalis CLI server secrets vault: the secrets of a vault mounted at a folder, read with an app registration (client credentials)"
+2026-12-29T14:30:04Z,waitforgit,0.1.0,,Apache-2.0,7664202,Wait on GitHub events via push and coalesced digests instead of polling.
+2026-12-29T14:30:05Z,wfg,0.1.0,,Apache-2.0,7663708,Wait on GitHub events via push and coalesced digests instead of polling.
+2026-12-29T14:30:27Z,llm-behavior-eval-unqover,0.2.0,Hirundo <dev@hirundo.io>,MIT,17868,Free-text UNQOVER (bias in underspecified questions) as an Inspect benchmark.
+2026-12-29T14:30:52Z,odoo-addon-sy-crm-phonecall-salesperson,18.0.1.0.0.1,Sygel,AGPL-3,36143,Assign a salesperson to CRM phone calls
+2026-12-29T14:30:54Z,aestiora-b2a,0.1.0,Aestiora Naomi,MIT,8165,Agent-readable B2A catalog and MCP server
+2026-12-29T14:31:12Z,qodalis-cli-server-plugin-events-rabbitmq,3.0.0,Nicolae Lupei <nicolae.lupei@qodalis.com>,MIT,40921,"Events over RabbitMQ for Qodalis CLI servers: signed CloudEvents, broadcast between copies and delivery groups with retry queues and dead letters in the broker"
+2026-12-29T14:31:59Z,ljw-notifier,1.0.1,jwli <jinweili@mail.ustc.edu.cn>,LicenseRef-Proprietary,16256,消息通知库
+2026-12-29T14:32:16Z,dirhive,0.1.0,DirHive contributors,AGPL-3.0-only,1200392,Self-hosted file manager and indexer for servers with large local disks
+2026-12-29T14:35:14Z,easner,1.0.0,Easner,MIT,41105,"The Easner API for Python: Checkout, Banking and Connect."
+2026-12-29T14:35:34Z,photoai,0.1.0,PhotoAI <support@photoai.company>,MIT,16722,"Official PhotoAI SDK and CLI: create, edit and render designs with the PhotoAI REST API and MCP server."
+2026-12-29T14:36:05Z,barq,2026.12.29.post1,Planet BlindTech,GPL-3.0-or-later,16998531,High-speed hybrid Arabic diacritization (Tashkeel) engine
+2026-12-29T14:37:03Z,servercostindex-online,0.1.0,ServerCostIndex <corrections@servercostindex.online>,MIT,42698,"Read-only, zero-dependency 15-second Day-1 Server & GPU Truth CLI (VPS oversell, Docker-UFW leaks, CUDA/vLLM preflight, TCO math)."
+2026-12-29T14:37:06Z,solidify-cli,1.0.2,kaushikgokhale,MIT,151679,"Spec Kit gets you building. Solidify gets you to production. A command-driven toolkit to audit, harden, and ship AI-generated codebases."
+2026-12-29T14:37:32Z,tap-userpilot,0.1.0,Syed Anwaar <cyedanwaar@gmail.com>,Apache-2.0,289576,"Singer tap for Userpilot, built with the Meltano Singer SDK."
+2026-12-29T14:39:43Z,evallab,0.1.0,Uri Katsir,Apache-2.0,118486,"Statistical LLM regression gating, execution-receipt vetoes, and LLM-judge bias calibration."
+2026-12-29T14:41:42Z,volleyballapi,1.0.0,Volleyball API,MIT,40780,"Official Python client for the Volleyball API: indoor and beach volleyball results, set scores, live scores, rallies, lineups, standings, players and ratings."
+2026-12-29T14:41:45Z,blocks-and-guessing,2.0.0,,Apache-2.0,584732,"A small image compressor: cut into squares, guess every cut, store only the mistakes"
+2026-12-29T14:43:01Z,fif-info-table,0.1.0,Amit Jaiswal,MIT,17837,Summarise MEG FIF file headers and quality indicators to a CSV
+2026-12-29T14:43:11Z,sixgphy,0.1.1,,"MIT License Copyright (c) 2026 vijayganesh Permission is hereby granted, free of charge, to any per…",103508,Bit-true Python reference library for 6G baseband PHY blocks (3GPP TS 38.211/38.212 baseline)
+2026-12-29T14:43:46Z,peru-ruc-lookup,0.1.0,Sebastian Marat Urdanegui Bisalaya,MIT,20217,Python SDK for the self-hosted peru-ruc-lookup API
+2026-12-29T14:43:58Z,aerotess,0.1.2,Rodrigo Castellanos,Apache-2.0,2793960,"AeroTESS: conceptual sizing of transport aircraft from the command line, with CPACS 3.5.1 output"
+2026-12-29T14:44:47Z,dbreeze,0.118.0,,BSD-2-Clause,8341019,"Embedded transactional key-value database with BM25, vector and hybrid search"
+2026-12-29T14:51:44Z,sdv-sec-util,0.1.0,,,36654,Shared security utilities for SDV projects
+2026-12-29T14:53:37Z,farzet,0.2.0,Mehmet KOÇAK,"MIT License Copyright (c) 2026 Mehmet KOÇAK Permission is hereby granted, free of charge, to any pe…",46260,Coding agents guess. farzet checks the guesses while your code runs and tells the agent which ones were wrong.
+2026-12-29T14:55:22Z,subtitle-drift-check,0.1.0,,MIT,8180,Measure subtitle timing offsets and residual drift from a CSV of reference and cue times.
+2026-12-29T14:56:40Z,whybook-groundwork,0.1.0,Michal Krassowski,Apache-2.0,906349,"Ask AI agents about your data in a JupyterLab notebook, and change what their answers assume"
+2026-12-29T14:57:23Z,rustcord-py,2.7.1b7,smitewashere <singhdivyam664@gmail.com>,,3014999,A high-performance Rust rewrite of discord.py with 100% public surface compatibility
+2026-12-29T14:57:51Z,fastgate,0.1.0,Dimitris Poulopoulos,Apache-2.0,68504,"User authentication for FastAPI backends, built on OpenID Connect (OIDC)."
+2026-12-29T14:58:47Z,exibit,0.0.0,,,1047,Placeholder: this name is reserved.
+2026-12-29T14:58:48Z,exibit-peakrdl-reggen,0.0.0,,,1192,Placeholder: this name is reserved.
+2026-12-29T14:58:49Z,exibit-workspace,0.0.0,,,1143,Placeholder: this name is reserved.
+2026-12-29T14:58:50Z,exibit-xgen,0.0.0,,,1098,Placeholder: this name is reserved.
+2026-12-29T14:59:07Z,sutur-mcp,0.1.0,Yehia Sakr,MIT,44076,"sutur's Arabic-first captioning as Model Context Protocol tools, for Claude Desktop and Claude Code"
+2026-12-29T14:59:34Z,basement-moisture-calculator,1.0.0,nbkdevs,MIT,10345,"Calculate basement dew point, grains per pound (GPP), and recommended dehumidifier capacity."
+2026-12-29T15:03:08Z,diffverdict,7.9.0,,Apache-2.0,1128350,"Pillar-based, risk-aware pull request review gate (PASS / REVIEW / FAIL), with agent-eval-kit for gating AI agent changes on evals"
+2026-12-29T15:03:29Z,interestkit,0.1.1,Shyam Kuriseti,,3699,A simple Python package for calculating simple and compound interest
+2026-12-29T15:04:15Z,mansel-identity,0.1.0,,MIT,22848,"Sign people in with Mansel Identity (OAuth 2.1 / OpenID Connect), verify its access tokens and webhook signatures."
+2026-12-29T15:05:48Z,indian-legal,1.0.0,Ganasyam Mani Sankar Bugatha,MIT,65326,"Fast offline Python library & CLI for 917 Indian Central Acts (1838-2026), 40,679 sections, 47,988 RAG chunks, and 2,629 old-to-new criminal law mappings."
+2026-12-29T15:06:22Z,growaimaster-website-connector,1.0.0,GrowAImaster <support@growaimaster.com>,MIT,116848,"Official GrowAImaster Custom Website Connector SDK for Python, FastAPI, Flask, and Django implementing Protocol v1 with Native Database Discovery."
+2026-12-29T15:08:46Z,semdio,0.1.0a1,,Apache-2.0,96238,Editable P&ID plant object model by Schemantics
+2026-12-29T15:14:10Z,planja,0.1.1,Stephan Probst,MIT,611760,Explore a local YAML project as an interactive dependency map
+2026-12-29T15:14:32Z,latest-chrome-ua,0.1.0,,Apache-2.0,15537,Get the latest Chrome version and a fresh Chrome User-Agent string.
+2026-12-29T15:16:06Z,pyexoline,0.1.0,aghulas,"MIT License Copyright (c) 2026 Remi Poittevin Permission is hereby granted, free of charge, to any…",63954,"Independent Python implementation of the Regin EXOline-TCP protocol (with optional EXOsocket), for reading and writing variables on Systemair/Regin Access controllers."
+2026-12-29T15:16:44Z,lasrust,0.3.0,,GPL-3.0-only,26594899,"Processes airborne lidar point clouds: ground, terrain and canopy models, trees, from LAS, LAZ, COPC and EPT"
+2026-12-29T15:17:26Z,officina-pacta,0.1.0,Luca Marchetti,GPL-3.0-or-later,35278,Shared JSON contracts between Magister (host) and Faber (sandbox).
+2026-12-29T15:17:42Z,officina-faber,0.1.0,Luca Marchetti,GPL-3.0-or-later,615411,"Deterministic, config-driven SDLC AI pipeline."
+2026-12-29T15:18:00Z,officina-magister,0.1.0,Luca Marchetti,GPL-3.0-or-later,166874,Host-side orchestrator that drives Faber in a Workshop sandbox
+2026-12-29T15:19:04Z,titan-desktop,0.1.0,theGreyWanderer <196163911+theGreyWanderer-uc@users.noreply.github.com>,MIT,514148,"Desktop UI for TITAN (titan-ultima), built on PySide6 + Qt Quick/QML."
