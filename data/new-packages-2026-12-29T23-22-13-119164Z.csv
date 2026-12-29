@@ -1,0 +1,49 @@
+created_at,package,version,author,license,size,summary
+2026-12-29T22:24:52Z,lupaxa-tls-scanner,0.1.0,The Lupaxa Project <info@thelupaxaproject.org>,MIT,35777,Probe a TLS server and report accepted protocol versions and cipher suites.
+2026-12-29T22:25:08Z,somnaguard,0.6.0,SomnaGuard Contributors,MIT,395320,Verified wake/sleep continual learning kernel with anti-reward-hacking defenses and Orthogonal-LoRA (O-LoRA) consolidation for autonomous AI agents.
+2026-12-29T22:25:10Z,specledger,0.3.0,Oscar Jor,"MIT License Copyright (c) 2026 Oscar Jor Permission is hereby granted, free of charge, to any perso…",263592,Anti-specification-satisficing and semi-formal proof ledger harness for AI coding agents.
+2026-12-29T22:27:04Z,micropython-steami-stubs,0.96.1,,GPL-3.0-or-later AND MIT,118751,Typing stubs of the MicroPython modules of the STeaMi board.
+2026-12-29T22:27:18Z,amqpstorm-protocol,1.0.0,Erik Olof Gunnar Andersson <amqpstorm@eandersson.net>,MIT,47452,"AMQP 0-9-1 protocol layer generated from the RabbitMQ spec, for Python 3.15+."
+2026-12-29T22:28:04Z,gj-auth-api-client,0.1.0,Goran Jovanovic,MIT,30858,"Python client for the Auth API: auth flows, OIDC, SSO, self-service, 2FA, activity logs and webhooks."
+2026-12-29T22:30:37Z,godoo-sudo,0.1.0,,MIT,8608,Managed Odoo RPC credentials for trusted issuers
+2026-12-29T22:31:52Z,hunchcard,0.5.2,Hunchcard contributors,Apache-2.0,69673,"A shared, cautious way for AI agents to say what they think they know about a person."
+2026-12-29T22:32:45Z,concilium,0.0.1a0,JJBon,Apache-2.0,10712,Concilium: an open data reconciliation (MDM) library. Early placeholder; the first real release follows.
+2026-12-29T22:34:03Z,mirch,0.1.0,,MIT,29978625,Mirch SPICE circuit simulator and Python interface
+2026-12-29T22:37:20Z,hematex,0.2.1,,MIT,3711540,"KaTeX without JavaScript: TeX maths to HTML and MathML, the same bytes as KaTeX, for Sphinx, MkDocs and any HTML page"
+2026-12-29T22:37:46Z,finetuneeval-cli,0.1.0,,Apache-2.0,248597,"Compare a base model with its fine-tune: your own test set, over-refusal, safety, general skills and speed"
+2026-12-29T22:40:39Z,daqifi,0.3.0,DAQiFi,MIT,1078991,Python API for DAQiFi Nyquist devices
+2026-12-29T22:41:57Z,smart-plotters,0.0.1,,,36982,
+2026-12-29T22:42:25Z,sarstack,0.0.1a1,sarstack <noreply@sarstack.dev>,Apache-2.0,37265,Coregistered Sentinel-1 SAR stacks. Early development: this release only reads burst ids.
+2026-12-29T22:43:16Z,paracelsus-harness,0.5.2,Yevhenii Kolesnyk <131604617+razin-core@users.noreply.github.com>,Apache-2.0,1234749,Deterministic clinical parameter extraction and verification harness for research evaluation of medical LLMs.
+2026-12-29T22:43:44Z,fallback-check,0.3.0,,MIT,30061,Check whether a simulator decision can stand in for a quantum device
+2026-12-29T22:43:50Z,bloodparse,0.1.0,,Apache-2.0,25067468,"Text, layout, tables and Markdown from PDF and Office files, with the interface of LiteParse"
+2026-12-29T22:44:17Z,fastlca,0.1.0,Miguel García-Casas,MPL-2.0,38048972,A sparse LU solver for life cycle assessment and input-output matrices.
+2026-12-29T22:46:43Z,koda-mcp-security,0.4.0.post1,,Apache-2.0,354607,"Local security review for MCP clients, Git changes and offline Open WebUI"
+2026-12-29T22:47:05Z,silex-httpx,0.1.0,With Silex <admin@withsilex.com>,MIT,96982,"Self-custodial pure-$XNO HTTP 402 (x402 v2 Path-A state blocks + Path-B txHash/top-ups + IETF MPP decimals=30) sync & async httpx client, 24h sxr5_* receipt cache, and fund CLI."
+2026-12-29T22:47:13Z,metreco,1.0.0rc1,"Matteo Neel Colombo, Luca Presotto",MIT,4742010,Simulation and PET / Compton reconstruction for a cylindrical LYSO:Ce detector with depth of interaction
+2026-12-29T22:47:28Z,cache-abstraction-layer,0.1.0,Kooroush Masoumi <kooroushmasoumi@gmail.com>,MIT,22464,"Tiered cache with pluggable backends, TTL, LRU eviction, stats, and decorator API."
+2026-12-29T22:49:20Z,chaturbate-events,0.1.0,,MIT,15620386,Typed asyncio client for the Chaturbate Events API with a Rust HTTP backend
+2026-12-29T22:49:38Z,add-mcp,0.1.1,add-mcp contributors,Apache-2.0,43677,"Add Python, local and remote MCP servers to AI agents."
+2026-12-29T22:49:55Z,qqef,0.1.0,VanillaMeow,,9330228,An opinionated QML formatter with sane line wrapping
+2026-12-29T22:50:22Z,crawlora-yelp,0.1.0,Crawlora,MIT,24157,"Python client for Crawlora's hosted Yelp API. Access local business search, business details, reviews, menus, photos, and geocoding."
+2026-12-29T22:53:02Z,verdictan-client,0.1.0,,MIT,5744,Verdictan gateway and control-plane API client
+2026-12-29T22:53:04Z,verdictan-hy,0.1.0,,MIT,5268,Hy bindings for the Verdictan gateway and API
+2026-12-29T22:53:06Z,verdictan-cython,0.1.0,,MIT,2558,Cython bindings for the Verdictan gateway and API
+2026-12-29T22:56:55Z,gluecksrad-online-wheel-picker,0.1.0,Glücksrad Online <umusab801@gmail.com>,MIT,13238,"A small wheel picker for random decisions, companion to Glücksrad Online (Berlin)"
+2026-12-29T22:59:03Z,pyxbrz-scaler,0.1.0,,GPL-3.0-only,505077,Command-line xBRZ pixel-art image scaler
+2026-12-29T22:59:21Z,tamper-lock,0.1.0,Bas Nijholt <bas@nijho.lt>,MIT,143334,A reactive macOS guard for unattended desktop sessions
+2026-12-29T23:01:41Z,evalmany-scorers,0.1.0a0,,MIT AND Unicode-3.0,143696,Deterministic scorers for evalmany evals.
+2026-12-29T23:01:48Z,evalmany-replay,0.1.0a0,,MIT,65701,Record and replay HTTP replies through your app's transport.
+2026-12-29T23:01:55Z,evalmany-cases,0.1.0a0,,MIT,56240,"Read evalmany eval cases from YAML and TOML files, and write drafts to YAML or JSON Lines."
+2026-12-29T23:02:02Z,evalmany-redteam,0.1.0a0,,MIT,45505,"Rewrite red-team attack cases with fixed rules (encodings, look-alike and invisible characters, rules, stories, fake documents) and expand them into one case per transform, or give each trial its own…"
+2026-12-29T23:02:15Z,ladder-cnab240,0.2.0,Tracy Web Technologies,MIT,111793,Geração de remessa e leitura de retorno de cobrança no padrão CNAB 240
+2026-12-29T23:07:18Z,otelaudit,0.1.0,,Apache-2.0,831498,"Local-first LLM agent trace audit and fault localization tool — OTel-native, DuckDB, zero egress"
+2026-12-29T23:09:48Z,xitosql,0.2.0,Bedram Tamang,MIT,27990,A non-blocking MySQL driver for Xito.
+2026-12-29T23:13:49Z,newrelic-sb-nrql-grammar,0.1.0,"Dynova Development Team, zodiacfireworks",Apache-2.0,39334,Canonical GA Lark grammars for New Relic Query Language (NRQL).
+2026-12-29T23:14:09Z,fcf-code-manager,1.0.0,VladimirMarkin <v.o.markin221@gmail.com>,GPL-3.0-only,1858289,CLI tool neural network client for code management
+2026-12-29T23:16:07Z,tavrego-connector,0.1.0b1,,MIT,27119,Shared Tavrego version 1 Python connector protocol
+2026-12-29T23:16:09Z,tavrego-django,0.1.0b1,,MIT,13593,"Version 1 Tavrego connector kit for Django: connector routes, envelope and schema checks, receipts, cookie delegation and signed change notifications."
+2026-12-29T23:17:28Z,sgi3,0.1.0,Rohit Patra,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",70216,Geometry Intelligence: a geometry-first adaptive structural learning framework
+2026-12-29T23:17:58Z,aegis-pqc-iam,0.1.0,Security Engineering Team,MIT,45616,Post-quantum hardened Identity Management wrapper for Okta with dual-channel Email and Phone authenticator verification.
+2026-12-29T23:18:30Z,pgvector-hybrid-rag-mcp,0.1.0,David Evaristo,MIT,106546,"Persistent, incremental, multilingual (PT-BR/EN) hybrid RAG MCP server and CLI backed by PostgreSQL + pgvector (HNSW), tsvector/unaccent + pg_trgm, RRF fusion, and lazy CPU ONNX cross-encoder reranki…"
+2026-12-29T23:18:58Z,pytest-expressnumber,1.0.0,ExpressNumber <support@expressnumber.com>,MIT,16717,pytest fixture with a real US phone number of yours: wait for the code your app texts to it.
