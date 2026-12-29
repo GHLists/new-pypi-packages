@@ -1,41 +1,41 @@
 {
   "list": {
-    "count": 57,
-    "from": "2026-12-28T22:18:41.556082Z",
-    "path": "data/new-packages-2026-12-28T23-18-51-590296Z.csv",
-    "to": "2026-12-28T23:18:51.590296Z"
+    "count": 31,
+    "from": "2026-12-28T23:18:51.590296Z",
+    "path": "data/new-packages-2026-12-29T00-18-37-733355Z.csv",
+    "to": "2026-12-29T00:18:37.733355Z"
   },
   "pending": [
     {
-      "attempts": 4,
-      "created_at": "2026-12-28T19:49:24Z",
-      "package": "81bx",
-      "since": "2026-12-28T19:21:41.520106Z",
-      "version": "1.0.0"
+      "attempts": 1,
+      "created_at": "2026-12-29T00:09:11Z",
+      "package": "bswitch",
+      "since": "2026-12-28T23:18:51.590296Z",
+      "version": null
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-28T22:42:59Z",
       "package": "limbo-sdk-iscc",
       "since": "2026-12-28T22:18:41.556082Z",
       "version": null
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-28T22:43:06Z",
       "package": "limbo-sdk-mxf",
       "since": "2026-12-28T22:18:41.556082Z",
       "version": null
     },
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-28T21:57:08Z",
       "package": "modellang-cli",
       "since": "2026-12-28T21:20:26.226863Z",
       "version": null
     }
   ],
-  "serial": 45889007,
+  "serial": 45891082,
   "source_truncated": false,
-  "window": "2026-12-28T23:18:51.590296Z"
+  "window": "2026-12-29T00:18:37.733355Z"
 }

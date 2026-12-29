@@ -1,0 +1,32 @@
+created_at,package,version,author,license,size,summary
+2026-12-28T23:20:22Z,relflow-battlebots,0.1.0,,Apache-2.0,109287,relflow's models for RelArena
+2026-12-28T23:21:47Z,wald-ml,0.1.0,Theo Wolf,MIT,1063673,"Lightweight, self-hosted experiment tracker with controlled sweeps and hardware profiling."
+2026-12-28T23:22:52Z,ovos-radio-provider-vatican,0.1.0a1,emkay-voice,Apache-2.0,69512,"Vatican Radio for Emkay and OpenVoiceOS, in fourteen languages with their programmes. Off until you have read its terms and turn it on."
+2026-12-28T23:23:22Z,RattleSQL,0.2.2,,,1320165,Experimental read-only SQLite snapshot reader for Linux x86-64 with AVX2
+2026-12-28T23:24:12Z,makerlib,0.34.1,aluminum-ice,LGPL-3.0-or-later,642915,Reusable parametric building blocks for 3D-printed parts (Python + solid2 -> OpenSCAD)
+2026-12-28T23:24:29Z,natisan-simpledb,0.1.0,,,11356,A small dot-path storage library built on shelve
+2026-12-28T23:26:55Z,aiquants-enrichment-sqlalchemy,0.1.0,fehde-k,MIT,37385,"The tables of a document enrichment store on SQL Server as SQLAlchemy models, and the statements that read and write them. A host names its own schemas on the engine."
+2026-12-28T23:27:07Z,tiny-agent-harness,0.1.0,,MIT,113218,"Lightweight Python agent harness: turn your own functions into AI tools, run them with any OpenAI-compatible model (such as local Ollama), and approve risky calls"
+2026-12-28T23:27:44Z,ndev-apoc,0.1.0,Tim Monko <timmonko@gmail.com>,BSD-3-Clause,351676,Train and batch-apply APOC pixel and object classifiers in napari.
+2026-12-28T23:27:52Z,ovos-radio-provider-rtbf,0.1.0a1,emkay-voice,Apache-2.0,71083,"Belgium's French-language public radio, RTBF, for Emkay and OpenVoiceOS: La Première, VivaCité, Musiq3, Classic 21 and Tipik with today's programmes. Off until you have read RTBF's terms and turn it…"
+2026-12-28T23:27:54Z,ovos-radio-provider-rts,0.1.0a1,emkay-voice,Apache-2.0,70681,"French-speaking Switzerland's public radio, RTS, for Emkay and OpenVoiceOS: RTS Première, Espace 2 and Option Musique with today's programmes, and Couleur 3. Off until you have read RTS' terms and tu…"
+2026-12-28T23:28:00Z,ndev-measure,0.1.0,Tim Monko <timmonko@gmail.com>,BSD-3-Clause,1355750,"Measure labels in batch and map them to an experiment, in napari or Python."
+2026-12-28T23:29:24Z,ovos-radio-provider-romania,0.1.0a1,emkay-voice,Apache-2.0,70911,"Romania's public radio for Emkay and OpenVoiceOS: Radio România Actualități with its programmes, Cultural, Muzical, Antena Satelor and more. Off until you have read its terms and turn it on."
+2026-12-28T23:30:36Z,vs-agent-runtime,0.3.0,,Apache-2.0,311138,"Durable execution runtime for agents and backends: journaled steps, timers, signals, keyed state, workflows, schedules, a console."
+2026-12-28T23:30:49Z,langchain-approval-binding,0.1.0a1,Yong Zhang,MIT,51957,Approval binding and optional single-use enforcement for LangChain agents.
+2026-12-28T23:35:59Z,ashline-sec,0.1.0,Ethan Martinez,Apache-2.0,303635,"Finds leaked secrets, rewrites them blind, and checks with the provider that the old keys are revoked."
+2026-12-28T23:39:50Z,animesubinfo2,0.1.0,ownadi,MIT,87477,Async Python client for searching and downloading anime subtitles from AnimeSub.info
+2026-12-28T23:46:13Z,fasteit-lib,1.0.0,Riccardo Del Signore,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",308708,"EIT data parsing, preprocessing, and clinical feature extraction for Dräger PulmoVista"
+2026-12-28T23:47:28Z,vekol,0.1.1,Darvan Shvan,MIT,114197,"Official Python SDK for the Vekol API - AI for the Kurdish language: text-to-speech, speech-to-text, translation, spelling, grammar, OCR, subtitles and dubbing."
+2026-12-28T23:49:31Z,ckanext-hvd,0.3.0,Bjorn Hagstrom,MIT,287602,"High-value datasets (HVD) in CKAN: a form field with the EU category vocabulary, a display, and the DCAT markers"
+2026-12-28T23:49:46Z,rate-limiter-engine,0.1.0,Seemant Tripathi,MIT,19248,A configurable and extensible Python rate-limiting library
+2026-12-28T23:53:54Z,agentic-workflow-architecture,2.0.0,Yannick HUCHARD,Apache-2.0,737032,Python SDK for Agentic Workflow Architecture (AWA)
+2026-12-28T23:54:10Z,cocoa-connectomics,1.0.0rc1,Philipp Schlegel,GPL-3.0-or-later,3907083,Toolkit for comparative connectomics
+2026-12-28T23:57:29Z,aiquants-enrichment-runtime,0.1.0,fehde-k,MIT,369120,"A document enrichment that runs in any host: document sources, search, tenant settings, authorization and tracing over the host's own SQL Server, Qdrant and Neo4j, with everything it needs of the hos…"
+2026-12-29T00:04:04Z,splent-feature-workgroups,0.2.2,,LGPL-3.0-or-later,73388,
+2026-12-29T00:04:54Z,axon-cmd,0.4.0,,MIT,42566,Programmatic Python and TypeScript clients for sending commands to a local Axon daemon.
+2026-12-29T00:12:42Z,candice-verify,0.1.0,Candice contributors,MIT,75159,Verify Python changes and hand off test results between Codex and Claude Code.
+2026-12-29T00:14:53Z,wildberries-parser,0.1.0,mpdata <support@mpdata.dev>,MIT,85508,"Парсер Wildberries: весь магазин продавца в Excel. Цены, остатки, рейтинг. Карточки и отзывы без ключа"
+2026-12-29T00:14:59Z,ozon-parser,0.1.0,mpdata <support@mpdata.dev>,MIT,76107,"Парсер Ozon в Excel: товары, цены, остатки и рейтинг по запросу, категории или продавцу. Без браузера и прокси"
+2026-12-29T00:15:43Z,pynarwalrobot,0.1.0,daxingplay,MIT,30492,Async Python library for controlling Narwal robot vacuums (CN cloud & J1 encrypted WebSocket API)
+2026-12-29T00:17:02Z,portabilityguard,0.1.0,"Clovis Tiemtoré, Erwan Vangu",MIT,100098,A static analysis library to detect cross-platform compatibility issues in Python code.
