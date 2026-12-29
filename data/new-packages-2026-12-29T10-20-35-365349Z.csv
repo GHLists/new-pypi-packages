@@ -1,0 +1,48 @@
+created_at,package,version,author,license,size,summary
+2026-12-29T09:18:45Z,hf-stats,0.1.1,Sinhal Joshi,MIT,73351,"Detailed stats for any Hugging Face model, dataset or Space, in your terminal. No token needed."
+2026-12-29T09:20:55Z,eduid-sdk,1.1.1,EduID,MIT,14942,Sign in with EduID — an OpenID Connect (Authorization Code + PKCE) client for Python web backends.
+2026-12-29T09:22:10Z,beangate-mcp,0.1.0,KNOTS-oribo,"MIT License Copyright (c) 2026 KNOTS-oribo Permission is hereby granted, free of charge, to any per…",24306,Zero-Trust Excel formula guardrail and Ed25519 signed audit receipt MCP server for AI agents
+2026-12-29T09:24:21Z,mainsequence-command-center,0.1.0,Main Sequence GmbH <dev@main-sequence.io>,LicenseRef-PolyForm-Shield-1.0.0,60251,Python models and builders for the Command Center backend contracts.
+2026-12-29T09:25:53Z,entangle-qec,0.2.0,PHM-Audit,MIT,26050,"Deterministic entanglement & quantum-error-correction validation kernel: toric-code ground state, topological entanglement entropy, spacetime decode graph, time code-deformation channel, quench entan…"
+2026-12-29T09:28:30Z,eleven-vox,0.1.0,,GPL-3.0-only,136026,"Python SDK for Vox transcription, speech synthesis and conversation calls over gRPC"
+2026-12-29T09:28:35Z,NamsHarness,0.1.0,,,48607,"A simple, extensible agent harness"
+2026-12-29T09:29:21Z,mutov,1.0.0,Clause Eight,Apache-2.0,205179,"Shows which lines run in your tests but are not really checked, by joining coverage and mutation testing reports"
+2026-12-29T09:32:03Z,covenant-sh,0.0.1,,Apache-2.0,6187,Run a command many times in parallel and report its pass rate.
+2026-12-29T09:36:54Z,caido2har,0.11,Lukasz Wierzbicki,MIT,46317,Convert a Caido proxy JSON export into a HAR (HTTP Archive 1.2) file
+2026-12-29T09:36:56Z,theseus-rsi,0.1.0,,,168453,Theseus — autonomous code optimization and experiment verification.
+2026-12-29T09:37:24Z,virasta,1.0.0,Sina Effati,MIT,4942098,"Virasta: Persian/RTL Word (.docx) and PDF toolkit for AI agents — Markdown in, DOCX/PDF out, in-place editing, browser-free PDF"
+2026-12-29T09:37:44Z,botx-client,0.2.0,Seraf-seraf,LicenseRef-PolyForm-Strict-1.0.0,43589,"Асинхронный клиент BOTX для Python. Оплата товаров, выкуп и награды в BC по Telegram ID."
+2026-12-29T09:38:22Z,aiready-checker,0.2.0,nurmdrafi,MIT,48712,"Free, open-source AI crawler readiness checker for websites."
+2026-12-29T09:40:04Z,chandelle,0.1.0,PineForge contributors,Apache-2.0,25757,Colours Chandelle text with Pygments.
+2026-12-29T09:41:09Z,solipse,0.2.0,,,44176020,"Solipse — Multi-agent coding harness: Aroma (planner), Feminas (builder), Esbiro (verifier)."
+2026-12-29T09:42:46Z,blockwright,0.0.1,,,2447,BlockWright: reusable AI blocks behind one import. In development.
+2026-12-29T09:43:02Z,post-review-utils,0.1.1,Urvil,MIT,3709,Utilities for social post and product review records
+2026-12-29T09:43:12Z,quodlang,1.11.0,,Apache-2.0 AND MIT,42941999,"Rules proved for every input, or refused with an example that breaks them: a verified language that builds to Python, C# and Rust"
+2026-12-29T09:48:56Z,chronikon,0.1.0,Ivan Makarov,"MIT License Copyright (c) 2026 Ivan Makarov Permission is hereby granted, free of charge, to any pe…",189663,"Schema-driven, event-sourced work chronicle and kanban engine for AI agents and host applications."
+2026-12-29T09:49:33Z,xtreme-hawk-sdk,1.0.0,,,6038,"Official Python SDK for NFT Hawk XRPL NFT Data, Real-Time WebSocket & 1% Broker Buy API"
+2026-12-29T09:49:36Z,rclone-bisync-manager,0.4.0b6,Gunther Schulz,MIT,432673,"A daemon-based solution for automated, bidirectional synchronization of files using RClone"
+2026-12-29T09:50:19Z,avvo-scraper,0.1.0,Buğrahan Saka,MIT,20596,"Read Avvo lawyer directory pages by practice area and city: Avvo Rating, review score and count, years licensed and practice areas, with Python."
+2026-12-29T09:50:19Z,clawml,0.1.0,Karthik Joshi,MIT,18166,Machine learning algorithms written from scratch for learning
+2026-12-29T09:51:42Z,tkpager,1.0.0,Hamza Qadeer <sh.hamza.qadeer@gmail.com>,MIT,5390,A simple animated page navigation container for Tkinter.
+2026-12-29T09:52:06Z,hsllmtest,0.2.0,Harsha Suraweera,,44550,Scaffold and run pytest suites for LLM and RAG applications with golden cases and evidence assertions.
+2026-12-29T09:52:50Z,json-huang,0.1.0,,,2475844,Decoder-only JSON package backed by hardware GPU compute
+2026-12-29T09:53:27Z,social-security-calculator,1.0.1,hasibataldaman,MIT,4215,Estimate the expected monthly pension from the Saudi social security program using family size and income.
+2026-12-29T09:53:28Z,quadra-ascii,0.1.0,"Laurent Bertaux, Innofinn",MIT,32247,"Lire, manipuler et générer les fichiers ASCII d'import de Quadra Comptabilité (Cegid)"
+2026-12-29T09:53:34Z,dataroute,0.1.0,DataRoute <support@dataroute.dev>,MIT,24164,Official zero-dependency Python SDK for the DataRoute unified public data API and MCP gateway.
+2026-12-29T09:54:54Z,formitra,0.1.0,Formitra / Trelis Research <support@formitra.com>,MIT,18569,Zero-dependency Python verifier and read-only API client for Formitra European electricity demand and residual load forecasts.
+2026-12-29T09:55:06Z,xwasser,0.0.1,,MIT OR Apache-2.0,13287,"XWasser for Python: German drinking-water test reports for the health office, read, written and checked"
+2026-12-29T09:56:55Z,omega-sr,1.11.1,Alexander Kuznetsov <alex@5steps.edu.sg>,MIT,182264,"General-factor composite reliability adjusted for item-text semantic and lexical similarity (omega_SR, omega_SR_cat, omega_eff)"
+2026-12-29T09:57:43Z,pyapihelper,0.8.0,PyAPIHelper contributors,MIT,87114,"Lightweight helpers for API responses, validation, errors, JSON, pagination and logging."
+2026-12-29T09:58:26Z,omega-delta,2.2.1,Alexander Kuznetsov <alex@5steps.edu.sg>,MIT,68522,"Bivariate congeneric difference-score reliability (omega_Delta), O(k) partial-identification sensitivity bounds, and unit-level influence-function inference"
+2026-12-29T10:03:27Z,raise-mcp,0.1.0,Marios Fok,MIT,124204,Local Model Context Protocol (MCP) server exposing RAISE AI Data Quality analysis tools
+2026-12-29T10:04:00Z,yellowbox-vault,0.1.0,biocatch ltd,MIT,9426,Yellowbox service that runs HashiCorp Vault for black-box tests
+2026-12-29T10:04:52Z,kedgespec,0.9.0,,Apache-2.0,1199436,Agent Controls as Code reference evaluator and cross-plane compiler
+2026-12-29T10:06:23Z,portrait-source-audit,0.1.0,Face Lookup Team <support@facelookup.net>,MIT,16735,Zero-dependency Python library and CLI for inspecting portrait image headers and auditing visual-search public source links.
+2026-12-29T10:06:33Z,chrona,0.1.0,Shishir,MIT,425082,Proof-based leakage auditing for time-series machine learning
+2026-12-29T10:11:45Z,burp2har,0.2.0,Lukasz Wierzbicki,MIT,38358,Convert a Burp Suite XML export (Save items -> XML) into a HAR 1.2 file
+2026-12-29T10:15:01Z,freecad-mcp-server,2.5.0,,MIT,2282231,"MCP Server for FreeCAD with Sketcher, Part, and PartDesign tools"
+2026-12-29T10:15:30Z,bencha,0.0.1,Mure Data,MIT,227826,A tiny benchmarking toolbox for query engines.
+2026-12-29T10:16:01Z,rwebly,1.0.0,MintSource,MIT,1505459,"Lightweight async Chrome DevTools Protocol browser automation for Python — no injected scripts, no Node driver"
+2026-12-29T10:17:27Z,har2disk,0.3.1,Lukasz Wierzbicki,MIT,38531,"Extract HTTP responses and raw requests from HAR files onto disk, mirroring the URL structure"
+2026-12-29T10:17:56Z,aivoicedb-audit,0.1.0,AIVoiceDB,MIT,24409,"Find ElevenLabs voice IDs in your code that expire December 31, 2026 or already return a different voice. Runs offline."
+2026-12-29T10:18:52Z,cp2k-bonddos,2.0.1,,MIT,1712299,"DOS/PDOS and k-point COHP/COOP/COBI bonding analysis for CP2K 2026.2+ (GUI on Windows, command line everywhere)"
