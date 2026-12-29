@@ -1,0 +1,75 @@
+created_at,package,version,author,license,size,summary
+2026-12-29T15:08:15Z,tensformats,0.1.0,Nick Reynolds (goldnode),MIT OR Apache-2.0,2828174,"Open language models from Python: every tensor of a Hugging Face folder, a safetensors file or a GGUF file as a NumPy array, read when you ask for it."
+2026-12-29T16:19:22Z,fast-bertopic,0.0.2,洛卡 <15682528829@163.com>,MIT,427521,Rust-accelerated BERTopic-compatible topic modeling with matching public APIs and numerical results.
+2026-12-29T16:19:48Z,subfp4,0.6.1,Thalient Labs,Apache-2.0,1015396,"SubFP4: 2-bit E8 lattice CUDA kernels, compressed E8-KV cache, and vLLM plugin for NVIDIA Blackwell"
+2026-12-29T16:20:00Z,aws_sdk_kiro_admin,0.0.0,,Apache-2.0,1998,Placeholder reserving the aws_sdk_kiro_admin name. Not yet functional.
+2026-12-29T16:21:33Z,lightstim,1.0.0,Xiang Fang,Apache-2.0,5283009,"Build, verify and simulate quantum error correction protocols with Stim"
+2026-12-29T16:21:50Z,error-tongkrongan,0.1.0,Your Name <you@example.com>,MIT,21298,Translate Python errors into casual Indonesian slang for beginner programmers.
+2026-12-29T16:21:53Z,request-a-human-mcp,1.0.0,,MIT,20382,"MCP server that lets an AI agent ask a real person: judgment, approval, native-speaker checks, real-world tasks."
+2026-12-29T16:26:05Z,paredoc,1.0.0,Viktar Hryhoryeu <contact@jackdojade.top>,PolyForm-Noncommercial-1.0.0,126934,Independent BYO-spec ASD-STE100 Issue 9 authoring-aid CLI and agent skill for local STE checking with minimal LLM token usage.
+2026-12-29T16:26:14Z,mplbridge,0.0.1,Simon Niederberger <s.niederberger@hotmail.com>,MIT,260634,"Read matplotlib figures into chartir, a neutral, versioned format for charts and tables, and write them to other targets through clients."
+2026-12-29T16:27:54Z,amazon-niche-intent-mcp,1.3.0,Mobfish,MIT,9518,"Keyless MCP server: free public word-face of Amazon search-term niche research (Brand Analytics, delayed & aggregated). Decision layer never exposed."
+2026-12-29T16:28:22Z,tap-skip-the-rest,0.1.0,Skip The Rest,MIT,14280,"Singer tap: what the online software your team uses costs for your number of people, and what changed, each price with the maker's page and the day it was seen."
+2026-12-29T16:29:25Z,mx-fiscal-validators,0.1.0,Carlos Anaya Ruiz,MIT,43830,"Valida RFC, CURP, CLABE, NSS, códigos postales y catálogos CFDI 4.0 de México, desde Python o la terminal, sin dependencias externas."
+2026-12-29T16:30:46Z,mediaquery-mediainfo,0.1.6,Tamel Selvam,,5748,MediaQuery is a wrapper for mediainfo tool
+2026-12-29T16:31:42Z,django-tasks-email,0.1.0,Tom Carrick <tom@carrick.eu>,MIT,15697,"A Django email backend that sends email in the background with Django Tasks, RQ or Django Q2"
+2026-12-29T16:33:42Z,polaris-guard,1.1.0,Polaris One (Ursa Holdings),MIT,23463,"Drop-in multimodal transaction verification and Ed25519 receipt guardrail SDK for AI agents (LangChain, OpenAI Agents, CrewAI)."
+2026-12-29T16:34:13Z,lossless-exif,0.1.0,Rafael Rocha Ribeiro,MIT,76693,"Write EXIF metadata (author, date, GPS location) to HEIC, AVIF, JPEG, PNG, WebP and TIFF photos without re-encoding. Pure Python."
+2026-12-29T16:34:19Z,marlcoop,0.1.3,,,18939539,Temporal cooperation graphs and SAT certification for multi-agent tasks
+2026-12-29T16:35:58Z,elsa-ovd,0.2.0rc1,,,7820,PyTorch implementations of ELSA's DBA evaluation and N-LSE scoring methods
+2026-12-29T16:36:28Z,mplfigurekit,0.1.0,Simon Niederberger <s.niederberger@hotmail.com>,MIT,229792,"Lay out what goes around the axes of a matplotlib figure: titles, notes, logos, legends"
+2026-12-29T16:37:46Z,discopop-microbenchmark,1.0.0,TU Darmstadt and Iowa State University <discopop@lists.parallel.informatik.tu-darmstadt.de>,"Copyright © 2015-2020 Technische Universitaet Darmstadt, Darmstadt, Germany Copyright © 2018-2020 I…",33912,DiscoPoP OpenMP Microbenchmark: start-up delays of parallel loops and speedup of the machine it runs on
+2026-12-29T16:38:35Z,youtube-to-s3,0.1.1,Suprsonic <support@suprsonic.ai>,MIT,14576,"YouTube to S3: save YouTube videos straight into your own S3 bucket (or R2, B2, Spaces, MinIO) with one command or API call. No Lambda, no disk, no FFmpeg."
+2026-12-29T16:38:38Z,omicsds,1.0.0,,GPL-3.0-or-later,350697,"OmicsDS — local omics data asset manager: libraries, dataset catalogs, Excel indexes, and read-only migration planning."
+2026-12-29T16:39:12Z,humanrail-mcp-server,2.0.0,Erik Anderson,MIT,46993,Give an AI agent an ask_human tool that a person answers from a link
+2026-12-29T16:39:24Z,gravitas-adjust,2.0.0,"Franco S. Sobrero, Demián D. Gómez, Kevin Ahlgren, Michael G. Bevis",MIT,1614369,GRAVITAS: adjustment of relative gravity lines and absolute gravity stations into a gravity network
+2026-12-29T16:39:55Z,ontrack,0.1.0,Saifullah Jailani,MIT,76295,"Durable Celery steps recorded in Postgres: a finished step never runs twice, lost steps are sent again, long jobs resume from their last save"
+2026-12-29T16:44:41Z,archsage,0.1.0,Roman Fedorov,Apache-2.0 AND MPL-2.0 AND EPL-2.0 AND MIT,21399658,"Polyglot structural-analysis platform: extract dependency graphs, visualize coupling, track architectural drift."
+2026-12-29T16:46:47Z,rapidshot-ort,0.1.0,RapidShot Contributors <imzaatra@gmail.com>,MIT,34756,"RapidShot's GPU tensors straight into ONNX Runtime with DirectML: inference on Intel, AMD or NVIDIA without a copy through the CPU"
+2026-12-29T16:47:17Z,wrpl,0.1.0,,MIT OR Apache-2.0,2616355,Python bindings for the WRPL replay parser and reconstruction library
+2026-12-29T16:48:07Z,open-house,1.0.0,,MIT,140330,"Score and rank property listings with an AI model. And from the ads: what a home costs with everything that must be bought, which ads are of one home, what counts when they disagree, and the hours of…"
+2026-12-29T16:48:43Z,clonegram,3.1.0,guilhermeheats,MIT,214924,Resumable Telegram channel/group clone tool powered by tdl
+2026-12-29T16:48:49Z,task-shield,0.1.0,,MIT,37839,Unofficial implementation of Task Shield: a test-time defense against indirect prompt injection in LLM agents
+2026-12-29T16:49:28Z,crumbforge,0.1.0,joe10897,MIT,30257,"Search for ultra-compact classifier programs (a few hundred bytes, weights included)"
+2026-12-29T16:49:50Z,a7data,0.0.1,,,137744,"A7_DATA unified market data access library: code + suffix quotes, config routing and failover"
+2026-12-29T16:50:39Z,taintwall,0.4.0,Oscar Jor,MIT,266597,Deterministic Information-Flow Taint-Tracking Firewall & Skill/MCP Poisoning Scanner for AI Agents
+2026-12-29T16:51:50Z,aioidokep,0.1.0,Fábián Gábor,MIT,36415,Async client for the weather data of Időkép (idokep.hu)
+2026-12-29T16:53:11Z,proxylens,1.4.0,Robin Singh <robs12134@gmail.com>,"MIT License Copyright (c) 2026 robs12134 Permission is hereby granted, free of charge, to any perso…",4887172,"AI-native multi-protocol HTTP/HTTPS/HTTP2/WebSocket/gRPC/MQTT/DNS debugging proxy CLI, Live Web Inspector & 33-tool MCP server with built-in secret redaction (open-source Charles Proxy & Proxyman alt…"
+2026-12-29T16:53:33Z,chisel-mcp,0.3.0,,MIT AND GPL-3.0-or-later,486690,"Lean Blender modeling tools for AI agents, over MCP"
+2026-12-29T16:54:50Z,pqc-migration-skill,1.0.1,Sujal Mallick,MIT,174310,Post-Quantum Cryptography (PQC) audit and migration CLI + Agent Skill (stdlib only).
+2026-12-29T16:55:25Z,mslab-utils,0.1.1,MSLab,MIT,187934,"Reusable Python utilities for education, research, and development."
+2026-12-29T16:56:26Z,standard-atmosphere,0.1.0,Anthony Ricciardi,MIT,32836,"U.S. Standard Atmosphere 1976 and air data, with C1 smoothing, analytic derivatives, and OpenMDAO components"
+2026-12-29T16:57:37Z,pyantt,0.1.0,,Apache-2.0,473362,"A small, statically analyzed subset of Python verified through Anthropic's AnTT proof assistant"
+2026-12-29T16:58:06Z,solidnumber,0.0.2,Adam Campbell <sales@solidnumber.com>,BUSL-1.1,14471,"Official Python SDK for Solid# — AI business infrastructure (CRM, payments, voice AI, agents)"
+2026-12-29T16:58:25Z,wakebit,0.7.0,Ibusa-T,AGPL-3.0-or-later,526802,"Attach to an already-running, unmodifiable Windows console AI agent and knock it awake — focus-free, by PID, via CONIN$. The attach-to-existing half of desktop multi-agent orchestration."
+2026-12-29T16:59:18Z,beforeword-reading,1.0.0rc2,Kirill Shebetov,MIT,13960,Exact UTF-8 records and single-use editing sessions
+2026-12-29T16:59:20Z,xmp-forge,0.0.1,,,1848,Reserved for the XMP platform. First release coming.
+2026-12-29T16:59:39Z,leap-agent-studio-runtime,3.0.0,,MIT,189719,"Embed agent loops, tool budgets and asynchronous conversation summaries in Python applications"
+2026-12-29T17:00:43Z,bundled-library-audit,0.1.0,Rootweave,MIT,410026,"Finds the native libraries bundled in Python wheels, npm packages and JARs, and the browsers Playwright and Puppeteer install, with their known vulnerabilities"
+2026-12-29T17:00:46Z,tokrate,0.1.0,Nirry <labs@nirry.net>,MIT,18527,"Benchmark a local, OpenAI-compatible LLM endpoint: time-to-first-token, tokens/sec, and throughput under concurrency. Pure standard library."
+2026-12-29T17:01:06Z,vramlease,0.1.0,Nirry <labs@nirry.net>,MIT,27658,"Cooperative GPU memory leasing for local processes — a tiny, dependency-free broker that lets several jobs share one GPU by VRAM budget."
+2026-12-29T17:01:28Z,evalnix,0.0.1,Sanjeev Kumar,Apache-2.0,53686,"Truthful, human-validated evaluation for AI: evidence-first metrics for LLM and RAG outputs."
+2026-12-29T17:02:23Z,neodesk-cdap,1.0.0,,AGPL-3.0,52747,Python SDK for NeoDesk CDAP (Connected Device Automation Protocol)
+2026-12-29T17:03:36Z,pywac,0.2.0,Balaji Seshadri,MIT,83617,A pure-Python compiler targeting WebAssembly with AST optimization and linear arena memory.
+2026-12-29T17:05:42Z,sonnia-hx,0.8.10,Sonnia AI Limited,Apache-2.0,564012,"A coding agent: a small model does the work, rules that you can read decide around it. Runs on your machine with your own models."
+2026-12-29T17:05:51Z,basetypes,0.1.0,Abbas Faramarzi <abbasfaramarzi068@gmail.com>,MIT,1993506,"Python utilities for data conversion, hashing, mappings, sets, and navigation."
+2026-12-29T17:06:03Z,voicelabel,0.1.0,,Apache-2.0,54760,"Rebrand open-source voice AI platforms as your own product, on your own server: a guided setup for AWS, Azure, Google Cloud or any Ubuntu server."
+2026-12-29T17:06:16Z,ascendrepro,0.2.0,Jacoaaaa <zhaoyg@wztsai.com>,Apache-2.0,137424,"Academic & research-oriented GPU-to-Ascend CANN migration auditor, affinity rewriter, layer-wise precision parity pinpointer, and reproducibility workbench."
+2026-12-29T17:07:37Z,xtract-slim,0.1.0,Isaac Onagh <hellboynaz@gmail.com>,MIT,38190,"Modern extractive text summarization: sentence embeddings + TextRank + MMR, with a dependency-free TF-IDF fallback."
+2026-12-29T17:08:17Z,heinerbox-api,0.0.1rc2,"Julian Euler <euler@emergencity.de>, Frank Hessel <fhessel@seemoo.tu-darmstadt.de>",,35207,Add your description here
+2026-12-29T17:09:00Z,govee-ble-plug,0.1.0,,MIT,28125,Asynchronous Bluetooth discovery and control for supported Govee smart plugs
+2026-12-29T17:09:12Z,arcesium,0.0.2,"""Arcesium Inc."" <help@arcesium.com>",LicenseRef-Proprietary,5769,Unsupported PyPI placeholder for the Arcesium Python Client
+2026-12-29T17:09:59Z,unreal-context-summary,0.3.0,,MIT,27479,"Compact Unreal Engine log summaries for developers, CI, and coding agents"
+2026-12-29T17:10:35Z,skinsmoney,1.0.0,SkinsMoney,MIT,19084,Python SDK for the SkinsMoney API: pay out CS2 skins to a Steam Trade URL without your own Steam bots
+2026-12-29T17:10:42Z,xmp-platform,0.0.1,,,1884,Reserved for the XMP platform. First release coming.
+2026-12-29T17:11:46Z,riverwhy,0.1.0,Sofia Lazar,MIT AND CC-BY-4.0 AND LicenseRef-HydroSHEDS,24185723,"Why is this river dirty? Finds the wastewater plants, the people and the flow above any place on a river"
+2026-12-29T17:11:54Z,ski-terrain,0.1.0,,MIT,93167,"Turn a bounding box in the United States into ski terrain, with trails and lifts from OpenStreetMap."
+2026-12-29T17:13:20Z,nirrylabs-evalkit,0.1.0,Nirry <labs@nirry.net>,MIT,22295,"A tiny offline eval harness for local LLMs: run a prompt suite against an endpoint, score each output, and report pass-rates with variance. Pure standard library."
+2026-12-29T17:13:25Z,nirrylabs-sealedlog,0.1.0,Nirry <labs@nirry.net>,MIT,20085,"A tamper-evident, append-only log: every entry is hash-chained to the one before it, so any change breaks the seals. Pure standard library."
+2026-12-29T17:16:19Z,dart-vtc,1.0.0,"Bao Nhan Chau, Tam Khoi Tran, Phuoc Tran",MIT,56498,DART-VTC: drift-aware replay and temporal adaptation for text classification
+2026-12-29T17:16:52Z,netherframe.backends.s3,0.10.0,Sourabh Cheedella,MIT,76705,AWS backend implementations for Netherframe
+2026-12-29T17:16:54Z,netherframe.backends.azurerm,0.10.0,Sourabh Cheedella,MIT,31347,Azure backend implementations for Netherframe
+2026-12-29T17:16:55Z,netherframe.backends.r2,0.5.0,Sourabh Cheedella,MIT,16372,Cloudflare R2 state and bucket bootstrap for Netherframe
+2026-12-29T17:16:57Z,netherframe.backends.gcs,0.10.0,Sourabh Cheedella,MIT,35869,Google Cloud Platform backend implementations for Netherframe
+2026-12-29T17:17:37Z,italian-payroll-engine,0.1.0,Lucas Puerari <puerari.lucas@gmail.com>,MIT,19907099,Open-source Italian payroll engine: CCNL gross-to-net and employer cost from versioned rules with cited sources.
+2026-12-29T17:18:07Z,pioreactor-gravimetric,1.2.2,Milo Lab (G.I. Goldberg),MIT,208543,Weigh the media bottle of a Pioreactor: measure every dose and show the effective dilution rate

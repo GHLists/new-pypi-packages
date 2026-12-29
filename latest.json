@@ -1,27 +1,27 @@
 {
   "list": {
-    "count": 55,
-    "from": "2026-12-29T15:20:14.909065Z",
-    "path": "data/new-packages-2026-12-29T16-18-41-991511Z.csv",
-    "to": "2026-12-29T16:18:41.991511Z"
+    "count": 74,
+    "from": "2026-12-29T16:18:41.991511Z",
+    "path": "data/new-packages-2026-12-29T17-19-49-306512Z.csv",
+    "to": "2026-12-29T17:19:49.306512Z"
   },
   "pending": [
     {
-      "attempts": 2,
-      "created_at": "2026-12-29T15:08:15Z",
-      "package": "tensformats",
-      "since": "2026-12-29T14:18:51.940651Z",
+      "attempts": 1,
+      "created_at": "2026-12-29T17:15:18Z",
+      "package": "execlabshq-exstrip",
+      "since": "2026-12-29T16:18:41.991511Z",
       "version": null
     },
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-29T15:08:46Z",
       "package": "tenspile",
       "since": "2026-12-29T14:18:51.940651Z",
       "version": null
     }
   ],
-  "serial": 45927846,
+  "serial": 45930940,
   "source_truncated": false,
-  "window": "2026-12-29T16:18:41.991511Z"
+  "window": "2026-12-29T17:19:49.306512Z"
 }
