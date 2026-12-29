@@ -1,0 +1,40 @@
+created_at,package,version,author,license,size,summary
+2026-12-29T00:09:11Z,bswitch,1.0.0,,MIT,45740,Incremental CMake testing and FTLC/GCC verification
+2026-12-29T00:19:01Z,spf-dmarc-record-lint,1.0.0,BuildTM LLC,MIT,28428,"Offline SPF and DMARC record linter: syntax, the 10 DNS lookup limit, 255 byte TXT strings. CLI and library, no dependencies."
+2026-12-29T00:19:04Z,us-npi-luhn-check,1.0.0,BuildTM LLC,MIT,16819,"Validate US NPI numbers with the CMS Luhn check digit (prefix 80840), one by one or a whole CSV column. CLI and library, no dependencies."
+2026-12-29T00:20:15Z,robotdatabuilder,0.1.0a1,Zainab RABII,MIT,136728,Data-driven testing for Robot Framework: independent tests from CSV and Excel files
+2026-12-29T00:21:47Z,offline-protocol-tak,0.1.2,"Offline Protocol, Inc.",AGPL-3.0-only,223832,"Gateway that carries TAK Cursor-on-Target traffic (ATAK, iTAK, WinTAK, TAK Server) over the Offline Protocol mesh when there is no shared network."
+2026-12-29T00:22:15Z,transcriptyt-client,0.1.0,,MIT,24926,"YouTube transcripts fetched from your own machine, with an opt-in fallback to the Transcriptyt API when YouTube blocks you."
+2026-12-29T00:22:38Z,netsot,0.1.0,Mohamed Alaa,Apache-2.0,29846,The UNSO network snapshot format: check and show what is really in a network
+2026-12-29T00:23:43Z,django-mui-admin,1.0.0,Uno-Takashi,MIT,1923687,"A Django admin theme in the look of Material UI (MUI), with the features of a modern admin"
+2026-12-29T00:25:29Z,karrio-mailwoman,0.1.0,Teffen Ellis,MIT,22114,Karrio address validation plugin powered by self-hosted Mailwoman
+2026-12-29T00:25:43Z,mailwoman-oed,0.1.0,Teffen Ellis,MIT,33109,Offline Open Exposure Data (OED) batch geocoder CLI for Oasis LMF powered by Mailwoman
+2026-12-29T00:26:10Z,fullmere,0.1.0,Fullmere <contact@fullmere.com>,MIT,24256,"Brazil's market, economic and public data as pandas DataFrames: the Python client of the Fullmere API"
+2026-12-29T00:29:00Z,kontextwerk,0.0.1,rondiplomatico,MIT,3907,"Entry point to kontextwerk, a knowledge and context service for AI agents"
+2026-12-29T00:29:01Z,kontextwerk-cli,0.0.1,rondiplomatico,MIT,4087,Find the matching kontextwerk command line for an instance
+2026-12-29T00:29:02Z,kontextwerk-client,0.0.1,rondiplomatico,MIT,3417,Fetch the public discovery document of a kontextwerk instance
+2026-12-29T00:29:03Z,kontextwerk-common,0.0.1,rondiplomatico,MIT,4172,Read the public discovery document of a kontextwerk instance
+2026-12-29T00:31:38Z,ticklake,0.1.0,,Apache-2.0,259630923,"Live and historical time series on an object store, in Apache Iceberg"
+2026-12-29T00:33:17Z,batchforecast-models,0.6.0,,Apache-2.0 AND MPL-2.0 AND BSD-3-Clause AND (Apache-2.0 WITH LLVM-exception),2083406,"Optional standalone AutoETS, AutoARIMA, and AutoTheta forecasting models with compiled C++20 kernels."
+2026-12-29T00:34:11Z,anytok,0.12.1,,MIT,218599473,"Ultra-fast, 100% offline pre-flight LLM & RAG token counter, multimodal X-Ray, 809-model cost matrix, and AST-safe budget fitter in Rust (49 embedded official vocabularies, zero downloads)"
+2026-12-29T00:37:06Z,pwnpanda-hackbot,0.1.0,PwnPanda,MIT,44581,PwnPanda CLI — drive the agent-recon-harness hackbots from your terminal; scans and results flow to the web app via an API key.
+2026-12-29T00:37:31Z,privatable,0.16.1,Bas Nijholt,MIT,4554306,A Python module privacy checker for keeping public interfaces intentional.
+2026-12-29T00:37:51Z,avana-nanban,1.0.0,Touch N Feel E-Commerce Private Limited <ranganathpaveda@avanananban.com>,MIT,8503,"Official zero-dependency Python SDK & MCP client for Avana Nanban — 36-State Indian Stamp Duty, 82 Statutory Deeds, SRO Rule 55A, Advocate Case/Bank/Lease APIs, 13-Market TrueMargin, WriteTrue Deep I…"
+2026-12-29T00:40:06Z,feagi-python-ffi,0.1.0,"""Neuraville Inc."" <feagi@neuraville.com>",Apache-2.0,57598134,"Rust-powered Python libraries for FEAGI data processing, sensorimotor encoding, and agent communication"
+2026-12-29T00:41:33Z,aa-anomtracker,0.1.1,Phillip <phillip@philderbeast.com>,MIT,54686,Mining anomaly tracker plugin app for Alliance Auth.
+2026-12-29T00:41:48Z,aa-corpsrp,1.0.4,Phillip <phillip@philderbeast.com>,MIT,51609,Corp SRP plugin app for Alliance Auth.
+2026-12-29T00:43:44Z,taikun-ci,0.3.1,,Apache-2.0,98184,Budget-controlled disposable GitHub Actions runners on Google Cloud Run Jobs
+2026-12-29T00:44:26Z,ruledrift,0.1.0,Valexander7,MIT,65776,"Audit CLAUDE.md and AGENTS.md rules against real Claude Code and Codex session logs, and turn broken rules into hard hooks."
+2026-12-29T00:52:33Z,taskshift,1.0.0,Zaid Basharat,MIT,146775,"Find what breaks when a Django project moves from Celery to django.tasks, and rewrite what can move safely."
+2026-12-29T00:53:02Z,prolifot-gym,0.2.0,Jimena Segura,MIT,431055,"An agentic forecasting environment for bioreactor runs: procedural tasks with ground truth, ProlifOT tools, verifiable rewards, baselines and trace-level failure attribution."
+2026-12-29T01:00:18Z,agentfellows-workspace,0.1.0,,Apache-2.0,33510,Client for Agent Workspace's service API
+2026-12-29T01:00:52Z,protomantis,0.1.0rc1,Christophe Van Dijck <christophe.vdijck@gmail.com>,MIT,895944,"Visual, node-based design of geometry in Python"
+2026-12-29T01:00:59Z,filonite,0.1.0,Filonite <hello@filonite.fr>,MIT,24175,"L'API pour les annonces Leboncoin : recherche, radars, prix et webhooks. Service indépendant, non affilié à Leboncoin."
+2026-12-29T01:01:11Z,stoneburner-mlir,0.1.0,,,20065,Bounded MLIR pipeline search with paired Stoneburner evidence
+2026-12-29T01:01:58Z,edukitai,0.0.1,,,63724,Create a personal learning workspace and teach with Codex
+2026-12-29T01:08:31Z,atheneiot-gym,0.1.0,Jimena Segura,MIT,143031,"An agentic trajectory-inference environment for cell populations: hidden-day reconstruction with optimal transport, verifiable rewards, baselines and trace-level failure attribution."
+2026-12-29T01:11:47Z,uppercut-speech-cut,1.0.0,Uppercut Labs <packages@uppercut-labs.com>,MIT,63073,"Cut pauses, repeated takes and marked parts out of a talk with frame-exact cuts in silence and short fades, keep its words, captions and chapters in time, and lay narration takes on a track or over a…"
+2026-12-29T01:11:49Z,uppercut-actions-policy,1.0.1,Uppercut Labs <packages@uppercut-labs.com>,MIT,27468,"Checks GitHub Actions workflow files against a written policy: no GitHub-hosted runner in a private repository, no larger runner anywhere, no self-hosted runner in a public one, actions pinned to a c…"
+2026-12-29T01:11:51Z,uppercut-env-file,1.0.1,Uppercut Labs <packages@uppercut-labs.com>,MIT,15496,"Read named keys from a .env file with one written rule, name every key that is missing, empty or malformed, and never put a value in an error."
+2026-12-29T01:16:39Z,pyologger,0.1.0,Jessica Kendall-Bar <jkendallbar@ucsd.edu>,MIT,1047174,"Python package for loading, aligning, and processing multi-logger biologging data."
+2026-12-29T01:18:26Z,xiaohongshu-rednote-mcp-cli,0.1.0,Open Data Benchmarks Contributors,MIT,25051,"Neutral CLI & MCP server for Xiaohongshu (RedNote) note search, comment export, Pugongying creator filtering, and brand sentiment auditing."
