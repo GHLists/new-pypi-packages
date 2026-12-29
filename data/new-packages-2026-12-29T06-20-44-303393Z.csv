@@ -1,0 +1,37 @@
+created_at,package,version,author,license,size,summary
+2026-12-29T05:21:48Z,alt-text-generator,0.1.0,Brandon Da Silva,MIT,152130,"Generate complete, length-aware alt text for images using a vision model."
+2026-12-29T05:22:36Z,interop-cm-message-bus-adapter,1.0.0,The VOLTTRON Development Team,Apache-2.0,41109,The VOLTTRON Message Bus Adapter Agent relays data between VOLTTRON and a foreign message bus.
+2026-12-29T05:22:58Z,chemp,0.0.1.dev0,,,2287,Placeholder release that reserves the name
+2026-12-29T05:27:07Z,bindvo,1.0.0,,MIT,19406,Bindvo insurance distribution API client for agencies and brokers
+2026-12-29T05:27:22Z,empqp-cuda,1.0.0,,LicenseRef-MITNC-1.0 AND LicenseRef-NVIDIA-CUDA-EULA,121174963,Prebuilt NVIDIA CUDA runtime library for the empqp Python package.
+2026-12-29T05:27:40Z,empqp,1.0.0,,LicenseRef-MITNC-1.0,15257449,"Explicit multi-parametric QP/LP solver, linear MPC builder, embedded C99 exporter, and differentiable PyTorch/CUDA layer."
+2026-12-29T05:27:45Z,processgrid,0.1.0a1,,Apache-2.0,1150461,"The Python engine of ProcessGrid: typed, versioned process manifests, validated before they run and executed by a pure interpreter."
+2026-12-29T05:28:27Z,setmyvibe,0.3.5,Lunistic Labs,MPL-2.0,297355,Read and change the configuration of coding agents through host adapters.
+2026-12-29T05:37:18Z,geo-keywords-cli,0.1.1,,,13001,"Check credits, quote keywords and retrieve GEO Keywords scores from a terminal"
+2026-12-29T05:37:57Z,pykrieg-console,0.4.0,Corey Dunaway <corey@dunaway.io>,GPL-3.0-or-later,87576,The terminal demo for pykrieg — Guy Debord's Le Jeu de la Guerre in the console
+2026-12-29T05:40:52Z,doctestkit,0.2.0,DocTestKit contributors,MIT,243690,"Local-first document AI testing, OCR, source verification and regression analysis"
+2026-12-29T05:44:05Z,PyPinBridge,1.1.0,Geoffrey T. Falk,MIT,142220,Python client for remote procedure calls and GPIO on PinBridge microcontrollers
+2026-12-29T05:44:24Z,crux-tui,0.6.0,,MIT,1545075,"A modern, high-performance TUI application framework (C++20 / C11 ABI / Python / Go)"
+2026-12-29T05:45:46Z,isbncheck,1.0.0,Efficienteer <support@efficienteer.com>,MIT,7522,Offline ISBN-10 and ISBN-13 validation and conversion
+2026-12-29T05:46:41Z,brainkin,0.3.1,,MIT,45470,"A private, local memory shared by your AI apps, running on your Mac"
+2026-12-29T05:48:11Z,pyforix,0.1.1,,Apache-2.0,2416817,"Record Python execution, inspect historical state, and compare failing runs"
+2026-12-29T05:52:39Z,test-weakening-check,0.2.1,capmasa,MIT,42839,"Reads a git diff and reports Python tests that an AI coding agent (or anyone) weakened, deleted or skipped. For pytest and unittest, locally and in CI. Python 3.9+, no dependencies."
+2026-12-29T05:55:42Z,whatsapp-template-lint,1.0.0,ArabyBot <support@arabybot.com>,MIT,32685,"Checks WhatsApp message template files against Meta's published rules, offline, before you submit them."
+2026-12-29T05:55:59Z,atlas-corrections-experimental,1.0.0a1,,,9200140,Experimental ATLAS jet and electron corrections on jagged arrays
+2026-12-29T05:57:28Z,deltastitch,0.2.0,Yunfeng Wang,Apache-2.0,7002507,Build and run the Qwen4-derived DeltaStitch Beam research model on Apple Silicon
+2026-12-29T05:57:41Z,hseval,0.1.0,Harsha Suraweera,,14909,Turn RAG responses into local checks and DeepEval test cases.
+2026-12-29T05:57:50Z,hsrank,0.1.0,Harsha Suraweera,,7285,Score ranked retrieval results against reviewed relevance labels.
+2026-12-29T05:58:16Z,hsrag,0.1.0,Harsha Suraweera,,8954,Ask questions over HSChunk files or an existing LangChain vector store.
+2026-12-29T05:59:54Z,prompt-patrol,0.1.0,,MIT,15008324,"Cross-agent hook router CLI and Python DSL for Claude Code, Codex CLI, Antigravity, and OpenCode"
+2026-12-29T06:02:15Z,agentproof-eval,0.1.1,Thomas Lee Harvey,MIT,16525,Sign your model's eval results (Ed25519 + SHA-256 hash chain) so anyone can verify them in their browser.
+2026-12-29T06:05:51Z,hsgolden,0.1.0,Harsha Suraweera,,12000,Generate reviewable golden test cases from documents for HSEval.
+2026-12-29T06:06:57Z,cswap-rust,0.3.0,,MIT,5828235,Fast multi-account switcher for Claude Code: a single-binary Rust port of claude-swap
+2026-12-29T06:07:56Z,sanitize-gateway-mcp,1.0.0,Tian Linhan (BoShare),MIT,20185,"Zero-dependency stdio MCP server that masks sensitive info (phone, ID card, email, bank card, IP, keywords, amounts) with local restore mappings."
+2026-12-29T06:10:09Z,do-ecf-ri,0.1.0,,MIT,78655,Representación impresa (RI) de e-CF de República Dominicana a partir del XML firmado.
+2026-12-29T06:14:28Z,vime,0.4.0,Vime Team,,2026286,LLM reinforcement learning with Megatron and vLLM
+2026-12-29T06:16:18Z,types-aiobotocore-apiportal,3.11.0,Vlad Emelianov <vlad.emelianov.nz@gmail.com>,MIT,67790,Type annotations for aiobotocore APIPortal 3.11.0 service generated with mypy-boto3-builder 8.12.0
+2026-12-29T06:16:18Z,types-aiobotocore-appconfigcloudextension,3.11.0,Vlad Emelianov <vlad.emelianov.nz@gmail.com>,MIT,35129,Type annotations for aiobotocore AppConfigCloudExtension 3.11.0 service generated with mypy-boto3-builder 8.12.0
+2026-12-29T06:16:20Z,types-aiobotocore-appmonetization,3.11.0,Vlad Emelianov <vlad.emelianov.nz@gmail.com>,MIT,79663,Type annotations for aiobotocore AppMonetization 3.11.0 service generated with mypy-boto3-builder 8.12.0
+2026-12-29T06:16:27Z,types-aiobotocore-assurance,3.11.0,Vlad Emelianov <vlad.emelianov.nz@gmail.com>,MIT,102645,Type annotations for aiobotocore Assurance 3.11.0 service generated with mypy-boto3-builder 8.12.0
+2026-12-29T06:17:25Z,wetrain,0.1.0,Xu Lin,MIT,1186757,Agent-native training control plane for managed and framework-owned loops.
+2026-12-29T06:19:57Z,breezex,0.10.0,Devendra Deogharkar,MIT,727403,"Unofficial Python client for the ICICI Direct Breeze API with live quotes, options analytics, order management, portfolio analytics, risk controls, execution reporting and offline backtesting"
