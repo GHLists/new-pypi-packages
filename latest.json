@@ -1,34 +1,27 @@
 {
   "list": {
-    "count": 63,
-    "from": "2026-12-29T07:19:55.630726Z",
-    "path": "data/new-packages-2026-12-29T08-19-16-604929Z.csv",
-    "to": "2026-12-29T08:19:16.604929Z"
+    "count": 46,
+    "from": "2026-12-29T08:19:16.604929Z",
+    "path": "data/new-packages-2026-12-29T09-18-42-793901Z.csv",
+    "to": "2026-12-29T09:18:42.793901Z"
   },
   "pending": [
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-29T07:43:26Z",
       "package": "aidome-gateway-sdk",
       "since": "2026-12-29T07:19:55.630726Z",
       "version": null
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-29T07:54:21Z",
       "package": "aiecosystem-python-sdk",
       "since": "2026-12-29T07:19:55.630726Z",
       "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-29T05:00:21Z",
-      "package": "khmer-names-py",
-      "since": "2026-12-29T04:18:44.115016Z",
-      "version": "1.0.0"
     }
   ],
-  "serial": 45907919,
+  "serial": 45910365,
   "source_truncated": false,
-  "window": "2026-12-29T08:19:16.604929Z"
+  "window": "2026-12-29T09:18:42.793901Z"
 }

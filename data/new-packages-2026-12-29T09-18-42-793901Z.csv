@@ -1,0 +1,47 @@
+created_at,package,version,author,license,size,summary
+2026-12-29T08:19:43Z,pyvscpmulticast,1.0.0,"Ake Hedman, Grodans Paradis AB",MIT,41679,"VSCP over multicast: send and receive VSCP events (AES, HMAC authentication, IPv4/IPv6)"
+2026-12-29T08:19:46Z,pyvscpws1,1.0.0,"Ake Hedman, Grodans Paradis AB",MIT,31554,VSCP websocket ws1 (text protocol) client
+2026-12-29T08:19:47Z,pyvscpws2,1.0.0,"Ake Hedman, Grodans Paradis AB",MIT,31717,VSCP websocket ws2 (JSON protocol) client
+2026-12-29T08:20:04Z,gatherelay,0.1.0,dieidos <contact@dieidos.io>,MIT OR Apache-2.0,6849893,A PettingZoo environment with a Rust core. Two agents relay far fruit to camp on the benchmark maps.
+2026-12-29T08:20:05Z,puvinoise,0.4.0,PUVI Labs Private Limited <reachus@puvilabs.com>,LicenseRef-Proprietary,12645,"Installs puvinoise-sdk, the PUVINOISE agent SDK. Contains no code of its own."
+2026-12-29T08:21:47Z,ganitchakshu,0.0.1,Madhav Rimal,,15118,Simple tool for data handle taking sklearn pandas and plot into one view
+2026-12-29T08:23:11Z,dah,0.0.1,,,6471309,Add your description here
+2026-12-29T08:25:25Z,simulo-record,0.1.0,Simulo Team <team@simulo.ai>,BSD-3-Clause,183404,"Portable Execution Record writer, reader, and offline checks."
+2026-12-29T08:25:50Z,distllm-semantic-kernel,0.1.0,DistLLM Contributors,MIT,7605,Semantic Kernel integration for DistLLM — use DistLLM as an AI backend in Microsoft Semantic Kernel
+2026-12-29T08:27:30Z,midorianki,4.1.0,Stefan Greve <greve.stefan@outlook.jp>,GPL-3.0-only,118010,Tool for converting CSV files from Midori into APKG decks.
+2026-12-29T08:27:47Z,yellowbox-webserver,0.1.0,biocatch ltd,MIT,41612,Yellowbox service that runs a mock HTTP and websocket server for black-box tests
+2026-12-29T08:28:16Z,hana-order-check,0.2.0,,MIT,64797,Offline input checks for Hana Securities order and account requests.
+2026-12-29T08:29:46Z,hana-secure,0.4.0,,MIT,99811,Manage Hana Securities REST requests and subscribe to public market data.
+2026-12-29T08:30:34Z,hana-symbol,0.2.0,,MIT,54688,Search Hana Securities instrument masters and preview the closest matches.
+2026-12-29T08:31:06Z,wechat-channels-video-comments,1.0.0,"""DataXAPI (Aurevant LLC)"" <support@dataxapi.com>",MIT,30029,"视频号评论导出：贴一条作品的分享链接，取评论和谁回复谁到 CSV，不用扫码登录微信，默认一次最多 $0.055。Export WeChat Channels video comments and replies to CSV from a share link, no WeChat login."
+2026-12-29T08:31:29Z,xiaohongshu-douyin-influencer-rates,1.0.0,"""DataXAPI (Aurevant LLC)"" <support@dataxapi.com>",MIT,71938,"小红书、抖音达人报价批量查询：按类目、粉丝数、报价找蒲公英和星图达人，导出 CSV，不用登录，40 位 $0.008 起。Find RedNote (Xiaohongshu) and Douyin influencers with their rates, export to CSV, no login."
+2026-12-29T08:31:53Z,competitor-ads-finder,1.0.0,"""DataXAPI (Aurevant LLC)"" <support@dataxapi.com>",MIT,55714,"Find a competitor's ads: one website or brand, four ad libraries (Facebook/Meta, Google, TikTok, LinkedIn) in one CSV. No login, about $0.02 for 40 ads from each. 竞品广告查询：一个官网同时查四个广告库，导出 CSV，不用登录。"
+2026-12-29T08:37:20Z,distllm-grpc-client,0.1.0,DistLLM Contributors,MIT,14926,gRPC client SDK for DistLLM — high-performance inference via gRPC
+2026-12-29T08:40:41Z,ltx,0.1.0,,MIT,57786367,"LaTeX in one small program: packages on demand, and errors you can act on."
+2026-12-29T08:43:23Z,ks3torchconnector,1.0.0b1,,,10635002,KS3 Connector for PyTorch
+2026-12-29T08:46:27Z,deployagram-unittest,0.1.0,,LicenseRef-Deployagram-Proprietary,7899,unittest adapter that instruments service tests with Deployagram
+2026-12-29T08:46:50Z,atliq-sdk,1.0.0,Atliq AI,"MIT License Copyright (c) 2026 Atliq AI Permission is hereby granted, free of charge, to any person…",756923,"Atliq SDK: code-first agents, programmable RAG pipelines and the engine behind Atliq AgentBuilder and Atliq Enterprise RAG."
+2026-12-29T08:47:31Z,linefind,0.1.0,linefind contributors,MIT,474333,"Fast line-oriented file search for words, URLs and email addresses"
+2026-12-29T08:47:47Z,koetaba,0.1.0,,MIT,1908513,Silero voice activity detection for many concurrent calls on one CPU session
+2026-12-29T08:49:37Z,yellowbox-rabbitmq,0.1.0,biocatch ltd,MIT,8843,Yellowbox service that runs RabbitMQ for black-box tests
+2026-12-29T08:51:03Z,extractai,1.0.0,Scrape.do,Apache-2.0,695082,"Small AI models that turn web pages into JSON on your own machine: products, articles, jobs, homes and more. No parser per site, no big model per page."
+2026-12-29T08:54:21Z,gateaegis,0.1.0a1,,Apache-2.0,180061678,GateAegis standalone CLI and in-process Python reverse proxy
+2026-12-29T08:54:50Z,ravenwiki,0.7.183,,MIT,2199455,"Local-first markdown PKM vault with CLI, API, dashboard and MCP server."
+2026-12-29T08:55:36Z,deferloom,1.0.0,Andree Carmona <andree.carmonag@gmail.com>,MIT,24529,"Deferred job execution for Python: decorate a function, run it later, survive restarts."
+2026-12-29T08:56:15Z,yellowbox-azurite,0.1.0,biocatch ltd,MIT,9123,"Yellowbox service that runs Azurite, the Azure Storage emulator, for black-box tests"
+2026-12-29T08:56:50Z,neurotrader,0.1.0b6.post1,Sigmastone OÜ,MPL-2.0,143344,Write trading algorithms for Neurotrader in Python
+2026-12-29T09:02:13Z,rsdd-cli,1.14.1,Roberto Lavalle,"MIT License Copyright (c) 2026 Roberto Lavalle Permission is hereby granted, free of charge, to any…",255419,Risk-Scaled Spec-Driven Development (R-SDD) — CLI ligera y motor determinista sin dependencias externas
+2026-12-29T09:02:21Z,yellowbox-logstash,0.1.0,biocatch ltd,MIT,12274,Yellowbox service that runs a fake Logstash server for black-box tests
+2026-12-29T09:03:14Z,fastkiln,0.1.0,Omar Faruk Sazib <ofsazib@gmail.com>,MIT,327739,"Generate FastAPI backends (modular monoliths, microservices, AI agents) and scaffold inside them"
+2026-12-29T09:06:06Z,mlflow-runcrate-deploy,0.1.0,"""Aeonmind, LLC"" <engineering@runcrate.ai>",MIT,84277,MLflow deployment plugin for deploying and serving models on Runcrate GPU instances.
+2026-12-29T09:06:49Z,ty-lsp,0.6.0,,MIT,89532,"ty as the Python language server for coding agents: a relay for LSP clients, and a read-only MCP server"
+2026-12-29T09:09:46Z,enum-gg,0.7.0,,MIT,54817,"Live game server events and status for your own Discord bot, dashboard or script. Typed, for asyncio."
+2026-12-29T09:10:32Z,piu-cli,0.1.0,,,8893,Генератор учебного проекта Django с Records и PostgreSQL
+2026-12-29T09:10:34Z,opotopo-seller-api,1.0.0,ООО «МАССТЕХ»,MIT,1027895,Клиент Seller API Опотопо на Python: операции и типы публичной спеки
+2026-12-29T09:13:20Z,local-official-languages,0.3.0,Sascha Brawer,MIT AND CC0-1.0,39618,"Official languages of countries, subdivisions and municipalities"
+2026-12-29T09:14:13Z,esoccer-battle-mcp,1.1.0,,MIT,75360,MCP server with Esoccer Battle (8 and 12 minute) match results for strategy research
+2026-12-29T09:14:20Z,jupyterlab-microchat-extension,0.6.43,Stellars Henson <konrad.jelen@gmail.com>,BSD-3-Clause,8381325,"Microchat (GalaxaHub team chat) web client in JupyterLab: a registered client with its own device and keys in the lab, encrypted rooms and direct chats"
+2026-12-29T09:14:24Z,yellowbox-postgresql,0.1.0,biocatch ltd,MIT,8312,Yellowbox service that runs PostgreSQL for black-box tests
+2026-12-29T09:15:33Z,ideagrasp-mcp,1.0.0,Hua Sun <support@ideagrasp.io>,MIT,21765,"Zero-dependency Python stdio-to-Streamable-HTTP MCP bridge for Idea Grasp — 83 AI video, image, voice, music & 3D creative tools inside Claude, ChatGPT, Cursor & Codex."
+2026-12-29T09:17:28Z,hempin,0.1.0,HEMPIN <support@hempin.org>,MIT,11247,"Industrial hemp facts in Python: companies, public tenders, hemp law by country, encyclopedia, events. Uses the free Hemp'in API."
+2026-12-29T09:18:12Z,pileus,0.1.1,The Pileus authors,LGPL-3.0-or-later,13154449,"A client for iCloud Photos: read libraries and changes, download, upload, and attach RAW files"
