@@ -1,27 +1,27 @@
 {
   "list": {
-    "count": 33,
-    "from": "2026-12-30T03:21:30.761406Z",
-    "path": "data/new-packages-2026-12-30T04-18-39-769974Z.csv",
-    "to": "2026-12-30T04:18:39.769974Z"
+    "count": 43,
+    "from": "2026-12-30T04:18:39.769974Z",
+    "path": "data/new-packages-2026-12-30T05-20-47-589831Z.csv",
+    "to": "2026-12-30T05:20:47.589831Z"
   },
   "pending": [
     {
-      "attempts": 4,
-      "created_at": "2026-12-30T01:13:59Z",
-      "package": "apache-airflow-providers-cncf-oras",
-      "since": "2026-12-30T00:18:39.641788Z",
+      "attempts": 1,
+      "created_at": "2026-12-30T04:22:32Z",
+      "package": "adtx",
+      "since": "2026-12-30T04:18:39.769974Z",
       "version": null
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-30T03:51:10Z",
       "package": "myultidev",
       "since": "2026-12-30T03:21:30.761406Z",
       "version": "0.0.1"
     }
   ],
-  "serial": 45958705,
+  "serial": 45961199,
   "source_truncated": false,
-  "window": "2026-12-30T04:18:39.769974Z"
+  "window": "2026-12-30T05:20:47.589831Z"
 }

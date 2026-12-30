@@ -1,0 +1,44 @@
+created_at,package,version,author,license,size,summary
+2026-12-30T04:21:26Z,rouge-flint,0.1.1,Aseem Khandekar,Apache-2.0,27271,Google's rouge-score with its LCS and n-gram loops compiled to native code by Flint; identical scores
+2026-12-30T04:23:17Z,rtdata,0.4.5,,,467892,实时行情数据 SDK - 连接 Cloud Gateway 透传网关
+2026-12-30T04:26:46Z,deity-informant-emitc,0.1.0,,Apache-2.0,41903,Emit standalone C99 from integer and control-flow MLIR
+2026-12-30T04:29:39Z,wred-cache,0.2.1,,BSD-3-Clause,19615,Optional cache integration for Wred
+2026-12-30T04:29:42Z,wred-cors,0.2.1,,BSD-3-Clause,19545,"Explicit ASGI CORS policy for Wred, powered by Starlette"
+2026-12-30T04:29:45Z,wred-errors,0.1.2,,BSD-3-Clause,6780,Optional errors integration for Wred
+2026-12-30T04:30:31Z,adtX-Manager,1.0.0,Xavier Clemente García Cevallos,MIT,227025,"A cross-platform, dependency-free command-line manager and virtual screening front-end for AutoDock Vina and AutoDock-GPU"
+2026-12-30T04:31:24Z,pm3py,0.1.0,Dangerous Things <ops@dangerousthings.com>,MIT,819958,Pure-Python async client for the Proxmark3 NG wire protocol over USB serial.
+2026-12-30T04:31:54Z,odoo-addons-oca-triple-discount,20.0.20261229.0,,,1344,
+2026-12-30T04:33:06Z,recursiveai,99.0.0,,,1763,utility package
+2026-12-30T04:33:09Z,fake-bpy-module-5.3,20261230,nutti,,2096259,Collection of the fake Blender Python API module for the code completion.
+2026-12-30T04:33:10Z,tenpureto,99.0.0,,,1725,utility package
+2026-12-30T04:33:22Z,wmu,0.1.0,Mahreen,MIT,486478,Wake Me Up — a chime when an AI agent needs you or a terminal command finishes.
+2026-12-30T04:33:30Z,recursive-common,99.0.0,,,1792,utility package
+2026-12-30T04:33:31Z,recursiveai-cli,99.0.0,,,1790,utility package
+2026-12-30T04:33:37Z,dora-roi-xbrl,0.1.0,Everlasting Data Labs <11703100+cuhuuhoang@users.noreply.github.com>,MIT,80797,Zero-dependency EBA DPM 4.0 DORA Register of Information (RoI) xBRL-CSV pre-submission validator CLI (ITS (EU) 2024/2956)
+2026-12-30T04:33:49Z,matdecl-xml,0.1.0,Everlasting Data Labs <11703100+cuhuuhoang@users.noreply.github.com>,MIT,102515,"Zero-dependency, XXE-safe IPC-1752A/B & IEC 62474 Material Declaration XML parser and RoHS 3 / REACH SVHC (Feb 2026) / EU PFAS & POPs compliance screener CLI."
+2026-12-30T04:33:54Z,pci643,1.0.1,Everlasting Data Labs <11703100+cuhuuhoang@users.noreply.github.com>,MIT,24964,Zero-dependency PCI-DSS v4.0.1 Req 6.4.3 & 11.6.1 payment-page script and HTTP header integrity monitor.
+2026-12-30T04:35:10Z,focusscore-mcp,0.1.1,FocusScore,MIT,11022,Read-only MCP server for your own FocusScore data — ask an assistant when you focus best.
+2026-12-30T04:37:27Z,openi-bridge,0.2.0,,MIT,401435,MCP server that opens and manages OpenI (启智社区) compute tasks
+2026-12-30T04:41:30Z,reelpull,0.1.1,reelpull contributors,MIT,28941,"Download Instagram Reels, TikTok videos and YouTube Shorts from the terminal — one command, no account, no watermark."
+2026-12-30T04:41:40Z,userhunt,0.1.1,userhunt contributors,MIT,26847,"Find a username across 15+ social sites from the terminal — one command, no API keys, no login."
+2026-12-30T04:46:32Z,launch-anything,0.1.0,Mohammed Aftab,MIT,162185,"Check whether a GitHub repo is ready to launch: README, demo GIF, social preview, links, licence and secrets."
+2026-12-30T04:46:40Z,henchy,0.12.0,Henchy contributors,MIT,229976,"Persistent, provider-agnostic local subagents over ACP"
+2026-12-30T04:48:43Z,axon-ucx,0.0.1,He Jia,Apache-2.0,7645557,A high-performance C++/Python runtime for UCX active messages and Axon RPC.
+2026-12-30T04:51:41Z,kvs-client,0.0.1,,,4362,Local SQLite-backed key-value storage for JSON data
+2026-12-30T04:53:16Z,lighthouse-sorter,0.2.1,Dragos Rezeanu <DRezeanu@uw.edu>,MIT,59733,Spike sorting for Litke and binary MEA recordings using joint spike amplitudes on neighboring electrodes.
+2026-12-30T04:54:02Z,crawlora-fiverr,0.1.0,Crawlora,MIT,22559,"Python client for Crawlora's hosted Fiverr API. Access freelance gig search, gig details, and public seller profiles."
+2026-12-30T04:56:13Z,calcSat,1.0.1,,,22348,"Estimate sequencing saturation, regional molecular depth and resequencing yield from BAM files"
+2026-12-30T04:58:09Z,skillworth,0.1.0,,MIT,237104,"Find out what is broken in your agent skill, and what each of its files is worth."
+2026-12-30T04:59:17Z,langchain-avikala,0.8.0a1,Sourav Dhar,Apache-2.0,74423,"Pre-release: a LangChain document loader that reads PDF, PNG and JPEG documents with Avikala, on your own computer only."
+2026-12-30T04:59:35Z,wayfern-sdk,0.1.0,Wayfern <contact@wayfern.com>,MIT,31569,"Client for the Wayfern API: scrape, crawl, search, extract and monitor websites, with anti-detect browsers, from Python."
+2026-12-30T04:59:37Z,room-water-damage-cost,1.0.0,nbkdevs,MIT,9066,Per-room water damage restoration cost estimator and drying timeline calculator.
+2026-12-30T05:03:26Z,uvlight,0.1.0,Harold Cohen,Apache-2.0,80085,"Detect spoofing, smuggling and path attacks hidden in text"
+2026-12-30T05:12:37Z,orthotile,0.2.0,Abhishek Thakur <abhi.una12@gmail.com>,Apache-2.0,26523,"A python library for splitting high-res Orthomosaic TIFF images into tiles for Computer Vision tasks, and stitching them back."
+2026-12-30T05:13:03Z,mistune-toc,0.1.0,tenuki,BSD-3-Clause,33968,"Table of contents plugin for mistune, analogous to the [TOC] extension of Python-Markdown"
+2026-12-30T05:13:10Z,parse-zhex,0.1.0,ZERO HEX - Sistemas & Forense <contato@zerohex.com.br>,MIT,28492,"Parser para arquivos .zhex (formato ZEROHEX), com corpo INI compatível com parse_ini_string do PHP"
+2026-12-30T05:17:02Z,bloodgraph,0.38.1,,MIT,721326,"Fast network analysis: PageRank, communities, centrality and more, on graphs up to 100M+ edges"
+2026-12-30T05:18:00Z,microtools-audit,0.3.0,,MIT,13631,Immutable audit trail plugin for Microtools.
+2026-12-30T05:18:12Z,microtools-auth,0.3.0,,MIT,22560,"Extended authentication flows (magic links, API keys) for Microtools."
+2026-12-30T05:18:23Z,microtools-billing,0.3.0,,MIT,18161,"Plans, subscriptions, and payment provider ports plugin for Microtools."
+2026-12-30T05:18:39Z,microtools-orgs,0.3.0,,MIT,13184,"Organizations, memberships, and invitations plugin for Microtools."
+2026-12-30T05:18:39Z,pyroboquant,2.1.0,,,347232,RoboInfer 离线量化、校准、产物校验与评测工具
