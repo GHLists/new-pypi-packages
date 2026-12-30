@@ -1,0 +1,33 @@
+created_at,package,version,author,license,size,summary
+2026-12-30T19:23:01Z,nodlatch,0.1.1,Nodlatch,MIT,51058,"Server-side client for the Nodlatch API: allow / review / block at sign-up, with fail-open built in."
+2026-12-30T19:23:32Z,qgis-plugin-build,1.0.0,SinTh0r4s,MIT,80134,Builds and uploads QGIS plugins. All plugin metadata comes from pyproject.toml.
+2026-12-30T19:23:43Z,p115ecdhcipher,0.0.4,ChenyangGao,MIT,29377,115 ecdh+aes cipher module.
+2026-12-30T19:28:40Z,ajazz-deck,0.4.1,,MIT,870661,"Terminal editor, daemon and MCP server for the AJAZZ AKP153 macro pad and its rebrands"
+2026-12-30T19:30:29Z,transport-mesher,0.8.0,,MIT OR Apache-2.0,20260747,Watertight triangle and conformal tetrahedral meshing of CAD for particle transport
+2026-12-30T19:31:01Z,zizzupay,0.1.0,,MIT,230062,Zizzupay API v3 SDK for Python
+2026-12-30T19:40:42Z,ostrich-case,1.0.0,Osman Quddusi,MIT,6459,"Convert strings to oSTRICHcASE, oSTRICH-kEBAB-cASE, and oSTRICH_sNAKE_cASE (head in the sand, body sticking up)."
+2026-12-30T19:40:48Z,datadog-profiling,0.1.0,"""Datadog, Inc."" <package@datadoghq.com>",BSD-3-Clause OR Apache-2.0,15282854,Internal Datadog Python package: the Python profiler used by ddtrace.
+2026-12-30T19:40:54Z,fulgur-compress,0.1.0,Fulgur contributors,BSD-3-Clause,3307405,"Lossless GPU and CPU compression for Python buffers, streams, and CUDA device arrays"
+2026-12-30T19:41:11Z,maple-sdk,0.1.0,,MIT,29888764,"Python client for attested, encrypted inference with Maple"
+2026-12-30T19:42:44Z,spreen-bump,0.1.0,hayat01sh1da,MIT,65811,"Bump the Python runtime and the pip libraries of a repository, with a pull request description that explains every change."
+2026-12-30T19:42:45Z,handballapi,1.0.0,Handball API,MIT,46393,"Official Python client for the Handball API: handball results, fixtures, league tables, player and goalkeeper statistics, squads, head to head and team ratings."
+2026-12-30T19:46:21Z,cricketdatabase,1.0.0,Cricket Database API,MIT,47585,"Official Python client for the Cricket Database API: cricket scorecards, ball by ball data, live scores, players, teams, grounds, records and analytics."
+2026-12-30T19:47:07Z,armadakv,0.4.0,,MIT,133430,Asyncio Python client for the Armada key-value store
+2026-12-30T19:48:28Z,mdkson,0.1.0,,,29194,"Markdown <-> KSON note conversion (delimited, section-tree) with query CLI"
+2026-12-30T19:48:59Z,synosdk,0.1.0a0,,Apache-2.0,180319,"Python SDK for the SynoRing smart ring: IMU, orientation and touch over BLE"
+2026-12-30T19:49:47Z,codelamp,0.1.0,ishyverma,MIT,228568,"Finds the code that matters for a task, within a strict token budget"
+2026-12-30T19:50:40Z,engine-ready,1.0.2,labzero contributors,MIT,37414,Check a chess engine before you ask a rating list to test it
+2026-12-30T19:52:17Z,commit-or-ask,0.6.0,Omid Golchin,MIT,619995,A priced commit-or-ask gate between candidate scores and acting on them
+2026-12-30T19:56:14Z,massif-estate,0.2.0,,MIT,16736,"Commands for a repository that runs a product at its sites: machine, secrets, host, stack."
+2026-12-30T19:57:17Z,viafold,0.1.0,,MIT AND Apache-2.0 AND BSD-3-Clause AND CC-BY-4.0 AND Unicode-3.0 AND Zlib AND LicenseRef-Viafold-A…,11236293,Compute multimodal travel-time matrices and routes in Python with OpenStreetMap and GTFS
+2026-12-30T20:01:25Z,newscience,0.1.0,"""NewScience (O-mega Enterprise, Inc.)"" <hello@newscience.ac>",MIT,25597,"Zero-dependency Python SDK and CLI for NewScience primary-source biotech catalyst, FDA PDUFA, ClinicalTrials.gov, SEC Form 13F biotech fund, and JPM 2027 conference data."
+2026-12-30T20:01:32Z,unpaismejor-party,8.2.4.post5,Fundación Un País Mejor Inc,GPL-3.0-or-later,488522,Parties and addresses for Tryton
+2026-12-30T20:04:10Z,beancount-receivables,0.1.0,,MIT,45369,"Beancount plugin and Fava extension that tracks money you expect back: refunds, reimbursements, insurance claims, deposits and loans"
+2026-12-30T20:08:31Z,ecgfree,0.1.0,Md Fahim Anjum,Apache-2.0,63057,ECG artifact removal from LFP
+2026-12-30T20:10:57Z,turboimg,0.1.0,,MIT AND MIT-CMU,4984488,"Fast image processing for Python with Pillow's API, on a multithreaded SIMD engine"
+2026-12-30T20:12:09Z,pytest-pinout,1.0.1,Jason <1102978+jasonwmcswain@users.noreply.github.com>,Apache-2.0,304170,Static and runtime fixture contract verifier and DAG auditor for pytest 8/9+
+2026-12-30T20:15:09Z,fastapi-scraper-check,0.1.0,JDODER260,MIT,20203,"An ""Are you human?"" page for the visitors of a FastAPI or Starlette site who look like scrapers and AI crawlers, and only for them."
+2026-12-30T20:15:33Z,mm-pr-guard,0.13.1,,Apache-2.0 AND BSD-3-Clause AND MIT,45744421,MCP server and CLI for pull request checks and isolated workspace workflows
+2026-12-30T20:17:33Z,vismrit-techSDK,1.0.0,Vismrit Tech <developers@vismrit.tech>,MIT,26662,"Official all-in-one SDK for Vismrit Tech: Meta Suite v3, API Gateway, Ed25519 Licensing, OAuth2/OIDC SSO, and VTS Ads Network (Publisher & Advertiser)."
+2026-12-30T20:20:15Z,skin-cancer-ai,1.0.0,Kshama Mishra,Apache-2.0,44599,Official Python SDK for the Skin Cancer Classification AI Platform API (v1.2.6).
+2026-12-30T20:20:38Z,xpipe-to-ssh,1.7.0,Zacklack <contact@zacklack.de>,AGPL-3.0-only,166007,Convert an XPipe SSH connection into a standalone OpenSSH command.
