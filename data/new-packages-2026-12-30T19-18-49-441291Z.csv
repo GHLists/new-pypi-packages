@@ -1,0 +1,39 @@
+created_at,package,version,author,license,size,summary
+2026-12-30T18:20:58Z,muhashira,0.0.1,aki-moto,Apache-2.0,2488,Reserved name: Muhashira - six pillars of AI-native development (coming soon)
+2026-12-30T18:22:05Z,detix,0.1.0,Detix Group,Apache-2.0,10717,"Installs detixapp, the Detix command and Pytest plugin."
+2026-12-30T18:22:51Z,musical-ai,0.1.0,,,637939,"Make songs with any AI, one marked-up version at a time."
+2026-12-30T18:23:17Z,kickoffapi,0.2.0,KickoffAPI <contact@kickoffapi.com>,MIT,8883,"Official Python client for KickoffAPI football data, historical archives (1872-2026), odds, and predictions."
+2026-12-30T18:25:02Z,fireweed-guard,0.3.0,Sanyam Sood,Apache-2.0,43432,"Drop-in anti-poisoning middleware, MCP server, blind-first HITL triage UI, and OpenCTI/MISP STIX 2.1 exporter for RAG pipelines."
+2026-12-30T18:25:57Z,grnatlas,0.1.0,Elephes Sung,MIT,3128879,Reproducible forward simulation of gene regulatory networks
+2026-12-30T18:31:10Z,boxman-rl,0.1.0,Steven James,MIT,2508104,"BoxMan: a fast pixel gridworld for reinforcement learning in JAX, with Gymnasium and gymnax interfaces"
+2026-12-30T18:32:01Z,szp,0.4.0,,Apache-2.0,507275,"Lossless compression for AI tensors: model weights, KV cache, training checkpoints"
+2026-12-30T18:34:56Z,o0lp-fetchly,0.1.0,o0lp,MIT,42018,"HTTP for API tests in Python, with failures you can paste into a bug tracker as they are: request, response and a curl command, secrets masked."
+2026-12-30T18:36:14Z,strapdown-viewer,0.1.0,James Brodovsky,MIT OR Apache-2.0,106501,"Shows strapdown's logs in the Rerun viewer, recorded or while they are written."
+2026-12-30T18:38:23Z,waitr,0.1.0,o0lp,MIT,17717,"Wait for a condition in Python tests, with a clear message when time runs out."
+2026-12-30T18:38:30Z,softly,0.1.0,o0lp,MIT,54766,"Soft assertions for Python tests: one run reports every failure, in a report you can paste."
+2026-12-30T18:39:37Z,langchain-wayfern,0.1.0,Wayfern <contact@wayfern.com>,MIT,16226,"LangChain tools, retriever and loader for Wayfern: web search, page scraping and data extraction in hosted anti-detect browsers."
+2026-12-30T18:41:09Z,scrapy-wayfern,0.1.0,Wayfern <contact@wayfern.com>,MIT,15230,Scrapy download handler for Wayfern: your spiders read pages through hosted anti-detect browsers and keep their selectors.
+2026-12-30T18:44:01Z,rl-language-lsp-wasm,0.6.3,Massimo Fioravanti,,1286285,"The language server of Rulebook, compiled to WebAssembly for web pages"
+2026-12-30T18:45:02Z,pytest-strata,1.0.1,,Apache-2.0,103705,Full-lifecycle pytest profiler and optimization advisor
+2026-12-30T18:48:03Z,cec-playback,0.1.1,Richard Wooding,MIT,93303,"A small HDMI-CEC playback device for Linux in pure Python: kernel CEC ioctls, no libcec."
+2026-12-30T18:48:32Z,fontlab-python-lessons,1.2.19,,Apache-2.0 AND CC0-1.0 AND OFL-1.1,43857951,"Useful current-font list, table and Designer-form lessons for FontLab"
+2026-12-30T18:52:48Z,projectfence,0.1.0,,Apache-2.0,431669,Run Claude Code on a protected copy of your project.
+2026-12-30T18:52:55Z,NotTwice,0.1.0,Muskan Pandey,MIT,198391,"Stops AI agents from doing the same action twice when a tool call fails, and measures what that safety costs."
+2026-12-30T18:54:10Z,quotasleep,0.1.2,Brendan Englehart <brendantenglehart@gmail.com>,MIT,9570,A simple Sleep Library to create a quota for sleep functions
+2026-12-30T18:54:56Z,softly-automation,0.1.0,o0lp,MIT,48452,"QA automation for Python: soft assertions, API requests and waits in pytest, with reports you can trust."
+2026-12-30T19:00:45Z,gammatrade,1.0.0,GammaTrade contributors,MIT,2959969,"Modularized algorithmic trading library for designing, verifying, and deploying systematic strategies in Python and C++."
+2026-12-30T19:01:40Z,newrelic-sb-nrql-parser,0.1.0,"Dynova Development Team, zodiacfireworks",Apache-2.0,96730,"Typed immutable AST parser, language catalog, contextual validator, and query introspector for New Relic Query Language (NRQL)."
+2026-12-30T19:03:43Z,kipferl,0.1.0,Lukas Plank,,2377,Add your description here
+2026-12-30T19:06:11Z,open-media-tools,0.3.0,Javier Rodeiro,MIT,169483,"Local PDF, image, audio, video and Office tools (100+), as a CLI and an MCP server"
+2026-12-30T19:08:21Z,metamask_mcp,0.1.1,,,7278,
+2026-12-30T19:08:59Z,stackemic-commands,0.3.0,Lunistic Labs,MPL-2.0,18979,Run programs in the workspace of a Stackemic application under one policy
+2026-12-30T19:08:59Z,stackemic-events,0.3.0,Lunistic Labs,MPL-2.0,8357,Model event plugin for Stackemic applications
+2026-12-30T19:09:00Z,stackemic-files,0.3.0,Lunistic Labs,MPL-2.0,11864,Directories and files of a workspace for Stackemic applications
+2026-12-30T19:09:01Z,stackemic-git,0.3.0,Lunistic Labs,MPL-2.0,29531,"Git repositories, worktrees, and commits for Stackemic applications"
+2026-12-30T19:09:41Z,probantia-admission,0.1.0,Miroslav Šotek,AGPL-3.0-or-later,194138,"The gates, records and claim ceilings of a deterministic evidence-admission engine: whether a submission may support a claim, and the strongest claim its procedure allows."
+2026-12-30T19:10:25Z,attestari-agent-guard,2.10.0,,LicenseRef-Proprietary,24875,Runs a Claude Agent SDK program's MCP servers under your organization's Attestari policy.
+2026-12-30T19:14:06Z,phantom_mcp,0.1.0,,,7272,
+2026-12-30T19:14:13Z,okx_mcp,0.1.0,,,7264,
+2026-12-30T19:14:28Z,rabby_mcp,0.1.0,,,7269,
+2026-12-30T19:17:14Z,gaiaxpy-batch,2.2.0,W. J. Cooper,BSD-3-Clause,116492,"Bulk download of Gaia DR4 and DR3 BP/RP (XP) spectra, mean and epoch, with GaiaXPy; command line and MCP server"
+2026-12-30T19:18:21Z,gigstack,0.1.0,gigstack <developers@gigstack.io>,MIT,113458,"Official Python SDK for the gigstack API v2 (CFDI 4.0 invoicing, payments, receipts, payroll, SAT bulk downloads, and webhooks)."

@@ -1,48 +1,12 @@
 {
   "list": {
-    "count": 53,
-    "from": "2026-12-30T17:18:36.292559Z",
-    "path": "data/new-packages-2026-12-30T18-20-55-03928Z.csv",
-    "to": "2026-12-30T18:20:55.03928Z"
+    "count": 38,
+    "from": "2026-12-30T18:20:55.03928Z",
+    "path": "data/new-packages-2026-12-30T19-18-49-441291Z.csv",
+    "to": "2026-12-30T19:18:49.441291Z"
   },
-  "pending": [
-    {
-      "attempts": 4,
-      "created_at": "2026-12-30T14:50:41Z",
-      "package": "astronomer-kubernetes-executor",
-      "since": "2026-12-30T14:18:46.000581Z",
-      "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-30T14:50:59Z",
-      "package": "astronomer-providers-logging",
-      "since": "2026-12-30T14:18:46.000581Z",
-      "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-30T14:52:01Z",
-      "package": "astronomer-runtime",
-      "since": "2026-12-30T14:18:46.000581Z",
-      "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-30T14:50:18Z",
-      "package": "astronomer-runtime-extensions",
-      "since": "2026-12-30T14:18:46.000581Z",
-      "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-30T14:55:25Z",
-      "package": "pyextre",
-      "since": "2026-12-30T14:18:46.000581Z",
-      "version": "0.1.0"
-    }
-  ],
-  "serial": 45994218,
+  "pending": [],
+  "serial": 45996726,
   "source_truncated": false,
-  "window": "2026-12-30T18:20:55.03928Z"
+  "window": "2026-12-30T19:18:49.441291Z"
 }
