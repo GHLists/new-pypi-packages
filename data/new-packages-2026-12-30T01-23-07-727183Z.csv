@@ -1,0 +1,33 @@
+created_at,package,version,author,license,size,summary
+2026-12-29T20:22:26Z,isaacsim-deprecated,0.0.0a0,NVIDIA Kitmaker Team,Apache-2.0,1087,Zero version placeholder for isaacsim_deprecated
+2026-12-29T20:22:49Z,isaacsim-viewer,0.0.0a0,NVIDIA Kitmaker Team,Apache-2.0,1073,Zero version placeholder for isaacsim_viewer
+2026-12-30T00:18:54Z,pitchtrap,0.1.1,Leonard Haddad <haddad@isratech.software>,MIT,99183,"Active HTTP deception & defensive bot-tarpit middleware for FastAPI and Flask — streaming decompression bombs, byte-by-byte drip tarpits, deterministic infinite mazes, live canary credentials, and AI…"
+2026-12-30T00:19:00Z,pretix-arabybot,1.0.0,ArabyBot <support@arabybot.com>,MIT,103332,"pretix plugin: tickets and event reminders by WhatsApp, for buyers who ask for them"
+2026-12-30T00:27:59Z,parallax-runtime,1.0.1,,MIT,21521,Python client for the Parallax coordinator
+2026-12-30T00:31:47Z,conquest-lsp,0.1.1,Chung <dev.chpxu@outlook.com>,MIT,276798,"LSP and syntax highlighter for the linear scaling DFT program, CONQUEST."
+2026-12-30T00:36:08Z,svc-runner,0.1.0,,MIT,40554,Start/stop named commands as transient systemd user units
+2026-12-30T00:38:33Z,abracadapi,0.1.0,,MIT OR Apache-2.0,22145251,"Turn any OpenAPI file into SDKs, a command line program, an MCP server or an agent skill"
+2026-12-30T00:40:29Z,org-atlas,0.1.0,Org Atlas Contributors,"MIT License Copyright (c) 2026 Org Atlas Contributors Permission is hereby granted, free of charge,…",132317,"Self-hostable MCP server and Python package for async org responsibility mapping, ownership discovery, and agent-contributed team knowledge."
+2026-12-30T00:41:59Z,airflow-provider-exchangerates-dev,0.1.0,Lavrox,MIT,30019,"Apache Airflow provider for the exchangerates.dev currency rates API: a hook, operators and a sensor."
+2026-12-30T00:42:03Z,exchangerates-dev-haystack,0.1.0,Lavrox,MIT,25502,Haystack components and an Agent toolset for the exchangerates.dev currency rates API.
+2026-12-30T00:43:19Z,propertiesmodel,0.1.0,abbasfaramarzi <abbasfaramarzi6868@gmail.com>,MIT,15504,A Python utility library for property-based models and data validation.
+2026-12-30T00:46:01Z,spring-sdk,0.1.0,Spring Silicon,,18676,Spring Silicon model SDK and CLI
+2026-12-30T00:47:07Z,sloptrap,0.1.0,,MIT,6494758,Deterministic Rust + tree-sitter diff gate that traps AI coding slop in milliseconds with 0 LLM tokens.
+2026-12-30T00:47:23Z,crater-mesh,1.1.1,,MIT,50347247,"Fast mesh library: exact Booleans, repair, simplify and more, on the CPU and the GPU"
+2026-12-30T00:48:19Z,sendforth,0.4.0,ExaDev,MIT,79053063,"Release your repository: versions from commits, tags, GitHub releases, registries, Homebrew and Scoop"
+2026-12-30T00:51:35Z,rawsky,0.1.0,Andrew Koster,MPL-2.0,674818,"Measured corrections for deep-sky stacks with Siril: sub length, streak masks, walking noise, transparency, HDR, star colour and colour agreement"
+2026-12-30T00:55:38Z,crawlora-courtyard,0.1.0,Crawlora,MIT,31526,"Python client for Crawlora's hosted Courtyard API. Access collectible marketplace listings, offers, recent sales, vault activity, and price guides."
+2026-12-30T00:57:36Z,stopframe,0.1.1,Jacer Omri,MIT,64749,Trap post-mortems and GDB pretty-printers for the Blood programming language
+2026-12-30T00:59:05Z,didintpy,1.0.0,"Eric Jamieson, Matthew D. Webb",MIT,475176,"Integrated difference-in-differences: ATT estimates when covariate effects vary by region, by time, or by both"
+2026-12-30T01:02:40Z,blood-lookback,0.1.1,Jacer Omri,MIT,145460,"Known bugs in Blood releases, measured, and a CLI that tells you which ones apply to yours."
+2026-12-30T01:06:08Z,adapt-gate,0.1.1,adapt-gate contributors,MIT,190058,Risk-aware adaptation gate for self-updating time-series agents: ALLOW / ABSTAIN / ESCALATE with calibrated confidence and typed evidence.
+2026-12-30T01:08:43Z,molorchestra,0.0.1,Gonzalo Lopez,GPL-3.0-or-later,2943,Defensive name reservation for Molechestra - Molecular Simulation Framework. Install molechestra instead.
+2026-12-30T01:08:45Z,moleorchestra,0.0.1,Gonzalo Lopez,GPL-3.0-or-later,2950,Defensive name reservation for Molechestra - Molecular Simulation Framework. Install molechestra instead.
+2026-12-30T01:09:41Z,wiseretry,0.1.0,,MIT,45444,"Budget-aware retries for Python: full jitter, HTTP Retry-After, deadlines, and retry budgets."
+2026-12-30T01:11:04Z,fuel-leak-detection-ml,1.1.0,"Rafael Arnay <rarnayde@ull.edu.es>, Javier Hernández Aceituno <jhernaac@ull.edu.es>, Marta Sigut Sa…",MIT,191793,LeakSense: ML-based fuel leak detection in storage tanks from inventory data (UNE-EN 13160-5)
+2026-12-30T01:15:04Z,uppercut-public-tree-export,1.0.1,Uppercut Labs <packages@uppercut-labs.com>,MIT,36696,"Build the public copy of a private repository from one commit and a list that places every file, scan it, and make one clean commit under a given identity. It pushes nothing, and a failed export leav…"
+2026-12-30T01:15:06Z,uppercut-planted-breaks,1.0.1,Uppercut Labs <packages@uppercut-labs.com>,MIT,50886,"Prove that a check can fail: plant one named break in a scratch copy of a project, run the check, and require it to fail with the expected words. Also finds test files that a check never runs."
+2026-12-30T01:15:09Z,uppercut-agent-cli-run,1.0.1,Uppercut Labs <packages@uppercut-labs.com>,MIT,63897,"Run one headless turn of Claude Code, Codex, Grok Build or Antigravity with the model and effort named, a time limit that stops everything the run started, and one result shape."
+2026-12-30T01:16:04Z,pinduoduo-product-review-mcp,0.1.0,Open Data Benchmarks Contributors,MIT,18783,"Zero-dependency CLI & MCP server for Pinduoduo goods_id parsing, SKU price analysis, review defect extraction, and USD TCO auditing."
+2026-12-30T01:19:36Z,honestsweep,0.1.0,Vir Trivedi,MIT,333678,Parameter sweep runner that keeps a ledger of every trial and deflates the winner.
+2026-12-30T01:22:40Z,calametra-sdk,0.3.2,,MIT,62453,Native VMCALL Python SDK for deterministic simulation on the Calametra System Runtime
