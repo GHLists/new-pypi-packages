@@ -1,0 +1,41 @@
+created_at,package,version,author,license,size,summary
+2026-12-30T20:23:34Z,ergodis,0.3.1,Tavis Rudd <tavis@damnsimple.com>,AGPL-3.0-only,11412664,"Exact solving for assignments, budgeted selections, SMT-LIB scripts and rules over facts"
+2026-12-30T20:24:51Z,smdk-core,0.2.1.dev1,Nanohmics Inc <support@nanohmics.com>,,665323,smdk-core
+2026-12-30T20:29:02Z,footballsoccerapi,1.1.0,Football Soccer API,MIT,26371,"Official Python client for the Football Soccer API: football results since 2012, live scores, fixtures, league tables, lineups and team statistics."
+2026-12-30T20:29:12Z,utotepy,0.15.1,utote contributors,Apache-2.0,205909,"utotepy: the reference daemon for utote, a document store for small household apps"
+2026-12-30T20:30:54Z,volksbuch,0.2.0,Danny Elfanbaum,MIT,2807524,A CLI tool for generating chapbooks
+2026-12-30T20:31:32Z,orbelis,0.1.0,Aldenir Flauzino,Apache-2.0,88485,Vendor-neutral instrumentation for Python services and distributed systems
+2026-12-30T20:33:10Z,amigadebug,1.2.0,Roc Vallès Domènech <vallesroc@gmail.com>,MIT AND Zlib AND Unlicense,1393929,"Instrument and control an Amiga over serial, through its kickstart ROM's debugger."
+2026-12-30T20:33:12Z,amigaxfer,1.2.0,Roc Vallès Domènech <vallesroc@gmail.com>,MIT,3305,"Wrapper that installs amigadebug with its GUI, amigaXfer, for disk and file transfers with an Amiga over serial."
+2026-12-30T20:34:15Z,vgn-sandbox,1.0.0,VGNCloud,MIT,12466,"Client for VGNCloud Sandbox: isolated Linux VMs for AI coding agents, hosted in Helsinki."
+2026-12-30T20:35:40Z,orch2act,0.1.0,"Reza Barati, Qinmin Vivian Hu",MIT,915125,"Before you build an orchestrator: measure whether choosing among experts, models, tools or agents can pay off."
+2026-12-30T20:36:34Z,paymegate,1.0.0,Paymegate,MIT,7858,Accept card and crypto payments with Paymegate: create orders and verify signed webhooks.
+2026-12-30T20:38:24Z,originwitness,0.2.0,Roberto Locatelli,Apache-2.0 AND CC-BY-4.0 AND LGPL-2.1-or-later AND LicenseRef-Natural-Earth-public-domain AND Licen…,3017854,"Offline-verifiable supply-chain evidence: EUDR due diligence, Italian anti-mafia white lists, legality protocols, public procurement links, W3C Verifiable Credentials 2.0"
+2026-12-30T20:40:20Z,grad-cli,0.13.1,,MIT,147453445,"Grad CLI and local server for training, evaluating and serving models"
+2026-12-30T20:41:00Z,mergeclips,1.1.3,,,16049,A tool that allows you to merge multiple videos effortlessly into a single file
+2026-12-30T20:41:20Z,yaakov-belch-fly-io-sprites,0.0.3,Yaakov Belch,MIT,5441,Tools for Fly.io Sprites. Placeholder release: only a hello-world command so far.
+2026-12-30T20:42:31Z,darts-compare,1.0.0,Darts API,MIT,25503,"Compare two darts players side by side: averages, 180s, checkouts, form and every meeting, in the terminal or as a picture to share."
+2026-12-30T20:43:11Z,undidpy,1.0.0,Eric Jamieson,MIT,271250,Difference-in-differences with unpoolable data (UN-DID)
+2026-12-30T20:43:45Z,srishti,0.1.1,Embedding Space Private Limited,Apache-2.0,150131,"Pure C99 SIMD .ch runtime, quantizer, speculative MTP decoder, O(1) 128K+ context, and Continuous Learning engine."
+2026-12-30T20:46:08Z,defender-parley,0.1.0,,MIT,136879,Defender Parley: local messenger MCP server for AI coding sessions
+2026-12-30T20:47:06Z,python-circuit-studio,0.21.1,,,7016957,Build circuits in Python and open them in a local interactive electronics lab
+2026-12-30T20:48:30Z,omega-sigillo-strati,0.2.0,Roberto Locatelli,Apache-2.0,258611,"Layered bound seal over data: Ed25519 + ML-DSA (+ SLH-DSA), all bound to every public key, valid only if every layer verifies"
+2026-12-30T20:51:00Z,git-wax,9.0.0,,,95710,"Provider-agnostic prompt/styling toolkit for LLM-powered git workflow tools (commit messages, MR descriptions)"
+2026-12-30T20:51:00Z,trpii,0.1.1,Hatice Baydemir,Apache-2.0,273052,"Hide personal data in Turkish text before it reaches an LLM, and put it back in the answer."
+2026-12-30T20:53:58Z,chrome-lockout-fix,1.0.0,,MIT,17359,"Stops automated Chrome and Edge from locking your Windows account. For Playwright, Selenium and any other tool that starts them."
+2026-12-30T20:54:44Z,claimchecks,0.2.1,,Apache-2.0,316802,"How sure can you be about AI-built work? Verify AI-generated code against what you asked for, and see which AI models reviewed it."
+2026-12-30T20:55:32Z,edgecheck-placebo,0.1.1,Ethan Kramer,Apache-2.0,49754,"Is your backtest's edge in the rules, or in the names? A placebo test for trading strategies."
+2026-12-30T20:57:19Z,stapel-longrun,0.1.0,,MIT,18760,"Run a long command while no AI agent waits for it: detach, hand off, continue in a fresh context"
+2026-12-30T20:58:44Z,crake,0.1.0,,Apache-2.0,1263037,An inference engine for tabular foundation models
+2026-12-30T20:59:39Z,feusz,0.3.0,,GPL-3.0-or-later,171257102,"Scientific plotting (Veusz successor): documents from Python, drawn without a screen"
+2026-12-30T21:00:19Z,nogpu,0.8.1,"""Sov.ai"" <research@sov.ai>",,3265863,"CPU models for series, tables and panels with automatic input detection and reproducible model selection."
+2026-12-30T21:01:09Z,geomagcast,0.1.1,Vrushal More,Apache-2.0,21471,Sol Python Package
+2026-12-30T21:05:08Z,xmp-egress-gateway,0.0.1,,,1983,Reserved for the XMP platform. First release coming.
+2026-12-30T21:05:23Z,bloodyorange,0.1.0a1,BuildersArk LLC,MIT,97642,"Did porting this to Blood pay off? Race Blood against Rust, Python and Node.js on your own machine."
+2026-12-30T21:05:31Z,xmp-request-guard,0.0.1,,,1971,Reserved for the XMP platform. First release coming.
+2026-12-30T21:06:32Z,knotpy,1.0.0,Boštjan Gabrovšek,BSD-3-Clause AND Apache-2.0,3446349,"KnotPy: a Python library for knot theory (knots, links, knotoids, spatial graphs)"
+2026-12-30T21:08:37Z,agy-quota-widget,1.3.0,shikhar,MIT,58767,Tiny floating desktop widget for Google Antigravity CLI (agy) 5-hour and weekly usage limits and quota.
+2026-12-30T21:09:09Z,epitext,0.0.0a1,Leonid Shpaner <lshpaner@ucla.edu>,MIT,49810,"Measure how common a clinical outcome is in free text, using a written definition, LLM raters and a calibrated classifier"
+2026-12-30T21:10:07Z,brongersmai,0.0.1,Release.art Ltd,Apache-2.0,207417,"Write Python extension modules in Blood: functions, classes, type stubs and wheels"
+2026-12-30T21:15:47Z,uppercut-agent-transcripts,1.0.1,Uppercut Labs <packages@uppercut-labs.com>,MIT,50346,"Find the session files that Claude Code, Codex, Grok Build, Cursor and Antigravity write, and read their messages, tool calls, token usage and subagents into one shape."
+2026-12-30T21:16:22Z,stellasora-monolith-det,0.1.0,undefined,MIT,17591,星塔旅人 星塔探索 UI检测
