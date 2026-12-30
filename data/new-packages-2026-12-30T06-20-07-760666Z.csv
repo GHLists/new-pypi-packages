@@ -1,0 +1,34 @@
+created_at,package,version,author,license,size,summary
+2026-12-30T05:22:14Z,servo-workflow,0.0.1,Brandon Burrus,FSL-1.1-MIT,5743,"The Python helper for workflow scripts of the Servo coding agent, which ships with Servo"
+2026-12-30T05:27:24Z,minimindslab-path-relative-depth,0.1.0,MiniMindsLab,MIT,7556,"Compute the relative directory depth change between two POSIX-style paths or path lists, using only lexical normalization and parent/child segment counting."
+2026-12-30T05:28:00Z,pyzest,0.1.2,,MIT,8483,Run Python tests through Rustest with automatic or explicit worker counts
+2026-12-30T05:30:33Z,autessa-webinars,0.5.0,"Autessa, Inc.",Apache-2.0,56389,"Run Autessa Webinars from your own code: webinars, speakers, registrants, polls, recordings, clips, translations, registration sync, teleprompter and the embed."
+2026-12-30T05:32:19Z,mane-fuzz,1.0.0,,MIT,251705,"Autonomous evolutionary AI users powered by Novelty Search (NSLC) that explore your agent, uncover unpredictable multi-turn bugs, and file reproducible GitHub Issues before your users do"
+2026-12-30T05:32:44Z,auto-house,0.7.2,,LicenseRef-MITNC-1.1,7939,AutoHouse Python @ah structural annotation and zero-overhead runtime metadata helpers ( from auto_house import ah )
+2026-12-30T05:34:43Z,freeshift,0.3.0,Daniel Rodriguez Herrera,MIT,214621,"A night shift for coding agents: test-gated task queue, model-pool fallback on 429, Docker sandbox, and offline local-model lab."
+2026-12-30T05:35:39Z,biu-x402,0.1.0,,MIT,82244,"Zero-dependency Python SDK for the BIU x402 settlement verifier: unified prepay-check + verify-payment super-tools and replay guard, for LangChain/CrewAI/FastAPI/OpenAI Agents/PydanticAI."
+2026-12-30T05:38:36Z,autessa-connectors,0.5.0,"Autessa, Inc.",Apache-2.0,28711,"Connect Autessa to any service that has an API, and call it with the sign-in handled for you."
+2026-12-30T05:39:56Z,pytest-api-mutation,0.1.0,Partheshkumar Patel,MIT,35454,Mutation testing for API tests: changes the JSON replies your pytest tests receive and shows which mistakes they miss
+2026-12-30T05:39:59Z,signedtools,0.1.0,SignedTools,Apache-2.0,304804,"Exact, signed answers for AI models: a client for SignedTools, plus maths and physics tools that run locally"
+2026-12-30T05:42:28Z,clinicaltensorsepsis,1.0.0,Priyanshu Kumar,MIT,660659,"A harmonized multi-cohort temporal resource for Sepsis-3 research, built from databases the user is approved to use"
+2026-12-30T05:46:14Z,x402-markettwits-langchain,0.1.0,Croomee,MIT,46023,"LangChain tools for the x402 MarketTwits API: 52 pay-per-call market, crypto, prediction-market, stock, SEC, news and web endpoints plus combo briefs, paid automatically in USDC on Base via x402."
+2026-12-30T05:48:08Z,tourniquet-mas,1.0.0,Ram Belitkar,MIT,106918,Check and repair the actions of language-model agents before they are carried out
+2026-12-30T05:48:11Z,magma-py,0.2.0,magmacrunch media,PolyForm-Noncommercial-1.0.0,207853,"Shared Python code for texastoast, the magmacrunch arcade and other magmacrunch projects"
+2026-12-30T05:48:20Z,threegates,0.1.0,Zhi Li,MIT,78915,"Evidence-to-claim framework for trustworthy AI agent evaluation: claim licensing, fallback conclusions, and conditional pricing of resolution."
+2026-12-30T05:49:32Z,omniscreen-agent,0.9.6b0,Aditya Chavan <aditya.h.chavan@gmail.com>,GPL-3.0-only,413197,"Local-first cross-device screen time tracker for Windows, macOS, Linux, and Android using exact interval union math."
+2026-12-30T05:51:37Z,parakeet-110m,0.1.0,Kyle Gottfried,LGPL-3.0-or-later AND CC-BY-4.0,86836388,Unofficial wheel of NVIDIA's Parakeet TDT-CTC 110M speech model: offline English speech to text for Python.
+2026-12-30T05:56:05Z,contextcommit,0.1.0,ContextCommit contributors,MIT,29026,Synchronous and asynchronous Python clients for ContextCommit agent context delivery
+2026-12-30T05:56:12Z,computer-vision-kit,0.1.0,"""Aalap Shah (aka fishfin)"" <shah.aalap@gmail.com>","MIT License Copyright (c) 2026 Aalap Shah Permission is hereby granted, free of charge, to any pers…",130939,"Tools to seamlessly work with storage system, including local and S3"
+2026-12-30T05:56:35Z,watchtower-eval,0.2.0,Nischal Bhattarai,MIT,45129,"Deterministic AI-agent security, MCP rug-pull, license, and anti-reward-hacking CI scanner with SARIF 2.1.0 output."
+2026-12-30T05:58:37Z,agent-sink-guard,0.1.0,Shehroz Ahmad,"MIT License Copyright (c) 2026 Shehroz Ahmad Permission is hereby granted, free of charge, to any p…",26086,"Deterministic verification, tamper-evident audit ledger, and MCP pinning for AI agents."
+2026-12-30T06:01:22Z,warmane-wrapper,0.7.0,,MIT,66170,Read-only public Warmane data and local progression tools
+2026-12-30T06:10:24Z,nanoka-cards,0.1.0,,,1383224,Async Pillow card rendering for Nanoka game data
+2026-12-30T06:12:11Z,mcpstamp-verifier,0.3.4,,MIT,21895,"Zero-dependency MIT Python CLI for auditing Model Context Protocol servers, OAuth 2.1 PKCE S256, RFC 9728, RFC 8707, SARIF 2.1.0, path safety, CSV formula injection, and npm lockfile diffs."
+2026-12-30T06:12:12Z,eu-cra-ci-kit,0.1.2,OpenMCP Verifier Maintainers,MIT,33863,"Pure-MIT, zero-dependency EU Cyber Resilience Act (CRA) compliance toolkit: CycloneDX 1.6 SBOM, OpenVEX v0.2.0, BSI TR-03183-2 preflight, ENISA 24h/72h Article 14 reporting, and audit dossier generat…"
+2026-12-30T06:12:13Z,mcp-security-benchmark,1.1.0,OpenMCP Verifier Maintainers,MIT,50270,"Pure-MIT, zero-dependency MCP security benchmark matrix, CycloneDX 1.6 / EU CRA Annex I compliance suite, and Official MCP Registry security leaderboard generator."
+2026-12-30T06:13:34Z,neuralprop,0.0.1,Santhosh Kumar,MIT,11052,"Standard propeller formulas: thrust, power and torque coefficients, advance ratio, tip Mach number, efficiency."
+2026-12-30T06:15:13Z,sovereign-dc,1.4.0,Ilias Chrysovergis <ilias@metatopia.gr>,MIT,627803,"Sovereign Mini Datacenter — Self-Powered Micro-Grid, AI Cluster, Delay-Tolerant Space Comms & Autonomous Agents"
+2026-12-30T06:15:59Z,mistune-footnotes,0.1.0,David Weil,BSD-3-Clause,37829,"Footnotes plugin for mistune, with the syntax and the HTML of the footnotes extension of Python-Markdown"
+2026-12-30T06:18:14Z,django-class-based-urls,26.53.0,Mikhail Podgurskiy <mikhail@viewflow.io>,AGPL-3.0-or-later,61828,"Organize Django URL patterns with classes, inheritance and composition."
+2026-12-30T06:18:16Z,subshim-provider-zvuk,0.1.0,Subshim Team <phxrus@users.noreply.github.com>,MIT,43097,"Zvuk (SberZvuk) provider for subshim: search, tracks, albums, artists, stream, cover art"
+2026-12-30T06:19:17Z,aurora-sauce-language,2.70.1,ASL Contributors,Apache-2.0,894965,"Aurora Sauce Language, a cooking-themed programming language for learning"
