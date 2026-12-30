@@ -1,0 +1,36 @@
+created_at,package,version,author,license,size,summary
+2026-12-30T22:24:03Z,kutubxona-uz,0.0.1,Antigravity & Q.S@RDOR,MIT,119111,"Kutubxona.uz — Uzbekistan National Digital Library CLI, Telegram Bot & Mini App (UniLibrary, ZiyoNET, Kitob.uz, NatLib, Diss, Press)"
+2026-12-30T22:24:38Z,qnum,0.1.0a1,Mohamed Cherif,,4332,Plan and validate finite-width XY8 pulse schedules in seconds
+2026-12-30T22:25:32Z,estilei-schema,0.1.0,,MIT,4531,The open data standard for circular fashion (FashionItemV1).
+2026-12-30T22:27:24Z,runcove-openai-agents,0.1.0,,Apache-2.0,125889,Run OpenAI Agents SDK sandbox agents in Cove VMs
+2026-12-30T22:27:42Z,langchain-cove,0.1.0,,Apache-2.0,238462,Run LangChain Deep Agents in a Cove VM
+2026-12-30T22:28:28Z,hexbuild,0.23.0,Boettiger Lab <cboettig@berkeley.edu>,Apache-2.0,845026,Cloud-native geospatial dataset processing toolkit
+2026-12-30T22:29:14Z,superbrain-z,0.1.0,Kiliaan Vanvoorden,AGPL-3.0-only,181348,Ask questions about your own notes. Every answer must quote them.
+2026-12-30T22:37:30Z,domaintrips,0.1.0,DomainTrips <support@domaintrips.com>,MIT,10705,"Official Python client for the DomainTrips API: WHOIS, DNS, SSL, email, security and SEO checks for any domain."
+2026-12-30T22:38:04Z,danielverse-wordrisk,0.2.0,Chenghan Yang,MIT,1064495,"Brand-name wording pre-screen (not trademark clearance, not legal advice)"
+2026-12-30T22:39:11Z,mm-deploy-guard,0.1.0,,Apache-2.0 AND BSD-3-Clause,11847200,"Automated delivery coordinator, durable deploy queue, manifest runner, and drift engine"
+2026-12-30T22:42:26Z,xray-general-io,0.2.0,"Chen Shen <chen.shen@desy.de>, Florian Bertram <florian.bertram@desy.de>",CC-BY-NC-4.0,23415,"general io for Xray: e.g. general ORSO IO for reflectometry, or general Nexus IO for GIXS, etc"
+2026-12-30T22:46:26Z,qodalis-server-abstractions,3.3.0,Nicolae Lupei <nicolae.lupei@qodalis.com>,MIT,517008,Shared interfaces and base classes for Qodalis CLI command processors — zero framework dependencies
+2026-12-30T22:46:34Z,qodalis-server,3.3.0,Nicolae Lupei <nicolae.lupei@qodalis.com>,MIT,6825995,"The Qodalis server for Python (FastAPI): extend it with plugins, operate it from the Qodalis Console and the Qodalis CLI"
+2026-12-30T22:46:47Z,qodalis-server-plugin-filesystem,3.3.0,Nicolae Lupei <nicolae.lupei@qodalis.com>,MIT,231265,"Filesystem abstraction layer for Qodalis CLI servers — interfaces, models, errors, and built-in providers (in-memory, OS)"
+2026-12-30T22:46:53Z,qodalis-server-plugin-filesystem-json,3.3.0,Nicolae Lupei <nicolae.lupei@qodalis.com>,MIT,15751,JSON file-based storage provider for the Qodalis CLI filesystem plugin
+2026-12-30T22:48:45Z,surface-solar-load-statistics,1.0.0,Jeroen van 't Ende,MIT,947498,"Learn the cloud pattern of any place on earth and calculate the sun on windows, walls and solar panels, split into its parts"
+2026-12-30T22:50:51Z,ha-smoketest,0.9.0,,MIT,113272,Run custom integrations in a disposable Home Assistant instance
+2026-12-30T22:51:50Z,sambvca-desktop,1.1.2,,GPL-3.0-only,1076550,Local GUI for SambVca buried-volume calculations and steric maps
+2026-12-30T22:52:39Z,keyorix,0.4.0,,Apache-2.0,39509,Python client for Keyorix — lightweight on-premise secrets manager
+2026-12-30T22:58:45Z,ibm-watson-quotes,0.1.0,IBM,Apache-2.0,16086,Famous quotes from Thomas Watson and other IBMers.
+2026-12-30T23:00:17Z,trypatch,0.9.0,Sandi Režonja <sandi@trypatch.dev>,Apache-2.0,29697883,Recovers failed function calls at runtime
+2026-12-30T23:00:20Z,bpy-compat,0.1.0,,MIT,789192,"Check which Blender versions an add-on really works with, without running Blender"
+2026-12-30T23:00:37Z,vatuta,0.7.0rc1,JuanFran Adame,Apache-2.0,406690,Personal AI Assistant
+2026-12-30T23:00:45Z,infera-sec,5.5.1,Youness Moufleh,MIT,684482,Offline deterministic static security scanner for Cloud AI & LLM infrastructure.
+2026-12-30T23:01:15Z,quoin-client,0.1.0,,MIT,99244,"Shared Python client runtime for the Quoin ecosystem: transport, retry, operation execution, plugins, pagination, errors and testing helpers."
+2026-12-30T23:01:16Z,quoin-web,0.1.0,,MIT,57151,"Shared structured logging, secret redaction, request-id correlation and RFC 9457 problem envelopes, with an optional FastAPI adapter."
+2026-12-30T23:01:17Z,quoin-devtools,0.1.0,,MIT,106929,"Shared development and CI tooling: migration lint, CI parity, verify/PostgreSQL runners, OpenAPI/versioning/client helpers and test database guards."
+2026-12-30T23:01:27Z,nagg,0.1.0a0,Frazer McLean <frazer@frazermclean.co.uk>,MIT,195090,"A linter and formatter for GDScript, written in Rust"
+2026-12-30T23:02:04Z,pynumbra,0.1.0,Amir Mina,Apache-2.0,2034609,Model-agnostic scientific infrastructure for biomedical AI research (research use only).
+2026-12-30T23:10:13Z,khatm,0.1.0,,MIT,13886,Khatm signature API client and webhook verification
+2026-12-30T23:10:33Z,kbdclean,0.2.2,Doncho Nikolaev Gunchev <dgunchev@gmail.com>,Unlicense,35279,Grab all keyboards for safe physical cleaning
+2026-12-30T23:12:34Z,wagtail-birchseek,1.0.0,BirchSeek <contact@birchseek.com>,MIT,61665,"Saves SEO articles from BirchSeek as Wagtail pages, with images, tags, SEO fields and structured data. Needs a paid BirchSeek plan."
+2026-12-30T23:15:37Z,evalmany-report-mlflow,0.1.0a0,,MIT,81519,Send evalmany eval runs to MLflow (open source or Databricks) with the standard library only.
+2026-12-30T23:15:44Z,evalmany-report-otel,0.1.0a0,,MIT,28248,Send evalmany eval runs as OpenTelemetry spans through your app's own tracer provider.
+2026-12-30T23:20:11Z,mousenoise,0.6.0,Código Roxo,MIT,60014,"Humanized mouse movement: natural curves, organic noise and human timing. Zero dependencies."
