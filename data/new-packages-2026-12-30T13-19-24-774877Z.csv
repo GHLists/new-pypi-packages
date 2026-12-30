@@ -1,0 +1,56 @@
+created_at,package,version,author,license,size,summary
+2026-12-30T12:14:10Z,geomio,0.0.2,Xiang CHEN <xiangchen.ai@outlook.com>,,172102,"A python package to read, write, convert, and visualize 3D files."
+2026-12-30T12:20:23Z,osvault,1.1.0,,LicenseRef-MITNC-1.0,345927,"Store small binary values in Windows Credential Manager, macOS Keychain, or Linux Secret Service."
+2026-12-30T12:20:32Z,datacastle-open,2.0.0,Data Genius LLC <ghazwan@datacastle.eu>,AGPL-3.0-only,75594,"Open-source self-hosted EU freight 3-way reconciliation, TARIC validator, EU AI Act CI scanner & SQLite hash-chained audit ledger (AGPL-3.0 + /ee/)."
+2026-12-30T12:20:35Z,wsphub,2.1.0,Ghazwan Alemara <ghazwan@wsphub.dev>,Apache-2.0,71425,WSP Hub CLI & .wsp v2.1 Cryptographic Safetensors/Config Patch Engine
+2026-12-30T12:20:38Z,erisa-rules-mcp,1.0.0,Data Genius LLC <support@erisaledger.com>,Apache-2.0,27728,"Open-source deterministic IRS Form 8881, SECURE 2.0 Roth Catch-Up & 15-State Auto-IRA rules calculator & local stdio MCP server (Apache-2.0)."
+2026-12-30T12:20:42Z,oncocite-mcp,1.0.0,Data Genius LLC <ghazwan@datagenius.io>,Apache-2.0,21952,Open-source zero-dependency CLI and MCP stdio server for cited oncology clinical trial benchmarks (oncocite.com)
+2026-12-30T12:22:15Z,agent-blinders,0.1.1,Haiyi Dong,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",1222507,"A deterministic multi-agent engineering harness for high-concurrency, long-horizon coding: per-agent context isolation, cross-family cold code review, and version-bound audit & experiment logs."
+2026-12-30T12:24:11Z,conformance-core,0.0.3,,MIT AND CC-BY-SA-4.0,7147957,"Test a Python product with the conformance suites for RDF, OWL, SHACL, SPARQL and rules"
+2026-12-30T12:26:01Z,moon-phase-render,0.5.0,,MIT,7318145,"Render Moon phases for a date and time locally with NumPy and Pillow, or optionally Blender"
+2026-12-30T12:30:16Z,binance-p2p-rate-fetch,0.1.0,Luis 'Luzzio' Montilla,MIT,75865,Agnostic Python library and CLI for Binance P2P exchange rates with exact Decimal precision.
+2026-12-30T12:30:23Z,arcgis-portal-mcp,1.15.1,Asem Daaboul <asem.daaboul@gmail.com>,MIT,193562,"MCP server for ArcGIS Portal and Online. Lets AI assistants search content, query features, manage users, and administer ArcGIS deployments."
+2026-12-30T12:30:29Z,grammalecte-dictionary-generator,1.0.0,,,46655,CLI to generate Grammalecte JSON dictionaries from a tsv file.
+2026-12-30T12:30:52Z,hyperlake-sdk,0.13.0,,MIT,10849275,"Hyperliquid order books, trades, candles, liquidations and chain data"
+2026-12-30T12:32:16Z,handoffstone,0.1.0a4,handoffstone contributors,Apache-2.0,82130,"Portable, verifiable, decision-aware context handoffs for AI agents."
+2026-12-30T12:33:12Z,unipolmove-mcp,0.1.0,,MIT,36775,MCP server for UnipolMove toll movements and spending analytics
+2026-12-30T12:33:25Z,sandwich-sys,0.1.0,"Aditya ""Aadi"" (AROM)",Apache-2.0,46377,"AI step-decision explainability, proof/design failure localization, and token-waste monitoring SDK"
+2026-12-30T12:34:59Z,llmcosting,1.0.0,LLMCosting <support@llmcosting.com>,MIT,10375,"Zero-dependency Python CLI & helper to estimate monthly LLM API costs with prompt caching, VRAM sizing, and cloud GPU break-even."
+2026-12-30T12:35:15Z,chargekit,0.0.0,Lemonito,,1040,Reserved name. The real chargekit is a private Lemonito package installed from Lemonito's AWS CodeArtifact.
+2026-12-30T12:35:42Z,mekrix,0.2.0,,MIT,12800,"Quote, order and track physical manufacturing (3D printing, PCBs, sheet metal, books, merch, packaging) from Python or AI agents."
+2026-12-30T12:36:31Z,iconbundle,0.0.2,,,688529,"Icons with tags, as PNG bytes. usage: | png(name_tag_or_file, size=16, color=""#6b7280"") : bytes | find(tag) : names of the icons with this tag | tags(name), names()"
+2026-12-30T12:37:26Z,kaggle-terminal,0.1.0,Aditya Bavadekar,Apache-2.0,22882,"Zero-dependency cross-platform CLI (kssh) for Kaggle and Google Colab SSH over Tailscale, Cloudflare, and Pinggy."
+2026-12-30T12:39:51Z,ripcode-annotate,0.1.0,Ripu,MIT,20187,Image annotation library and GUI for learning data annotation
+2026-12-30T12:40:08Z,shipmyapp,1.0.0,Hana Hamamato,MIT,50843,turn your python project into an app people can install
+2026-12-30T12:40:50Z,beatapi-magi-2-5,0.2.0,,MIT,19352,MAGI-2.5 API Python SDK for 4-30s 1080p synced-audio video generation and @video1 remakes.
+2026-12-30T12:42:47Z,nisata,0.0.1,,,2235,Nisata - Official package placeholder
+2026-12-30T12:43:26Z,earthcrop,0.0.1,Abdelrahman Saleh,MIT,4712,Tools for designing and exploring crop simulations
+2026-12-30T12:44:47Z,mechanoko,0.0.1,,,2261,Mechanoko - Official package placeholder
+2026-12-30T12:48:48Z,nanopub-cito-creator,0.1.0,Christian Meesters <meesters@uni-mainz.de>,Apache-2.0,61454,An application for creating citation ontologies (CiTOs) from academic papers
+2026-12-30T12:49:21Z,qgis-plugin-runtime,1.0.0,SinTh0r4s,MIT,59179,Provides runtime dependencies to run your plugin for easy debugging without any fuss. Be aware that this is quite hacky and should never be used in production!
+2026-12-30T12:49:22Z,cassette-bio,0.1.1,Cassette contributors,Apache-2.0,5499254,"Perturbation-screen (Perturb-seq / CRISPR screen) data curation: design schema, validation, comparability notes, leakage-safe splits, provenance-tracked export and an MCP server."
+2026-12-30T12:49:35Z,intrpt,0.0.1,,MIT,1854,"Reserved name: CLI security scanner for smart contracts (not yet published, see github.com/nrvxvn/intrpt)"
+2026-12-30T12:49:39Z,admexa-pack-tdc-gbm,1.0.0,ADMExA project,LicenseRef-Proprietary,29420851,"Trained ADMET model pack for ADMExA: 26 endpoints on the TDC benchmark group's official scaffold splits, with conformal intervals"
+2026-12-30T12:50:15Z,grantrace,0.1.0,Kabiir Mathur,MIT,180522,Finds permission bugs in AI-agent gateways while access is changing and things are failing.
+2026-12-30T12:51:05Z,admexa,0.1.0,ADMExA project,LicenseRef-Proprietary,1136127,ADMExA - offline ADMET desktop predictor with integrated multiparameter optimisation scoring
+2026-12-30T12:51:40Z,pysatl-experiment,1.0.0,PYSATL Team,Apache-2.0,585653,package for PySATL math statistics experiments
+2026-12-30T12:51:48Z,agent-bridge-mcp,0.4.0,TonPC64,MIT,1373829,Agent Bridge connects coding agents to remote A2A and local ACP agents through one MCP server.
+2026-12-30T12:52:13Z,mcp-curb,0.0.1,Fabian Nonnenmacher,MIT,99555,"Local guardrails for coding-agent MCP tools: one entry point, read/write policy, approval, rate limits and an audit log."
+2026-12-30T12:52:32Z,lupaxa-security-headers,0.1.0,The Lupaxa Project <info@thelupaxaproject.org>,MIT,66672,Inspect and report the HTTP security headers of a website
+2026-12-30T12:53:22Z,variantgate-openai-agents,0.1.0,,MIT,12500,Ask for human approval before an OpenAI Agents SDK function tool runs.
+2026-12-30T12:55:11Z,ssb-interphase,0.2.0,Interphase Contributors,MIT,477525,"Coupled chemo-mechanical, electronic passivation, and coating screening for solid-state battery interfaces."
+2026-12-30T12:56:26Z,nirs4all-recipes,0.3.0,Gregory Beurier <gregory.beurier@cirad.fr>,CECILL-2.1 OR AGPL-3.0-or-later,480459,"Public, versioned collection of pre-configured, tested NIRS pipelines: store, validate, secure and serve nirs4all + dag-ml pipelines by name, across languages."
+2026-12-30T12:57:16Z,dmittru-autoharness,0.2.0,Dmitry Kuzmichenko,MIT,268450,Local project rules and review planning for AI-assisted development
+2026-12-30T12:57:22Z,siphai-mcp,0.2.0,,,228575,SiphAI MCP Server — exposes siphai-core over the Model Context Protocol
+2026-12-30T12:57:53Z,klearly,0.1.0,OpenAPI Generator community,,77965,Klearly API
+2026-12-30T13:00:13Z,ontodraft,4.1.0,Timothy W. Cook,Apache-2.0,21144,"Draft an ontology from your documents with a language model, then finish it in a graph editor"
+2026-12-30T13:00:28Z,piopiy-pcmo-client,0.1.0,,,4906,Practice client for Piopiy PCMO actions
+2026-12-30T13:00:40Z,mr-review,0.2.0,Barani kumar N,MIT,87354,"AI-powered merge request / pull request review agent (GitLab + GitHub, Gemini free tier)"
+2026-12-30T13:03:15Z,lamflow,0.12.0,laomou <rui.mou@foxmail.com>,Apache-2.0,39746046,"Real-time multimodal & AI dataflow-graph engine (pure-Rust core, C ABI v6, C++/Python/DLPack kernels)"
+2026-12-30T13:03:51Z,simpac,0.2.0,,MIT,120962,"Zero-dependency, single-file AI-native database and anti-poisoning causal memory ledger: SQL, JSON documents, content-synced FTS5, taint-aware rollback, optional local ONNX vectors, and stdio MCP."
+2026-12-30T13:06:24Z,dwork-mcp,0.1.0,Hayyan Hami,MIT,30044,Read-only MCP integration for Dwork development workspaces
+2026-12-30T13:07:47Z,odoo-addon-partner-personal-vat,18.0.1.0.0.1,Sygel,AGPL-3,33284,Add a personal tax ID number to individual contacts
+2026-12-30T13:10:19Z,roc-comparison,1.0.1,Nikita Kazeev,MIT,12050,Compare correlated ROC AUCs and estimate ROC AUC variance using DeLong's method.
+2026-12-30T13:10:39Z,neon-rife,0.5.1,CyanKe,MIT,17993854,"Clean-room, zero-PyTorch, zero-TensorRT, zero-CuPy universal RIFE 4.x video frame interpolation engine (NVIDIA sm_75..sm_120 fused Tensor Core CUDA + CUDA Graph & Apple Silicon native Metal/MPSGraph;…"
+2026-12-30T13:11:21Z,insilico-derm,0.1.0,"""Nitin B."" <agmpbl17.nitinb@iima.ac.in>",MIT,483535,"Machine-learning-assisted in silico molecular docking, dermo-cosmetic skin-layer pharmacology, ADME/T and cosmetic safety profiling with automated statistical reporting."
+2026-12-30T13:17:38Z,praisonai-agent37,0.1.0,Agent37,MIT,40484,Agent37 sandbox backend for PraisonAI
