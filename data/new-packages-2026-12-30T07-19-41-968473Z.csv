@@ -1,0 +1,39 @@
+created_at,package,version,author,license,size,summary
+2026-12-30T06:09:35Z,copack-agents,1.0.0,Avinash Patnala,Apache-2.0,483713,"Elastic unified-memory KV-sandbox coordinator, phase-aware slab pool, and QoS admission proxy for co-located AI agents and local LLMs"
+2026-12-30T06:19:44Z,sabalang,0.37.1,i-mabu,MIT,1868663,"SabaLang, a beginner-friendly language for Discord bots inside a safety mechanism"
+2026-12-30T06:25:03Z,mcp-jsonrpc-fuzz-gate,0.1.0,OpenMCP Verifier Contributors,MIT,16993,Deterministic zero-LLM JSON-RPC 2.0 protocol fuzzer and schema boundary gate for MCP servers.
+2026-12-30T06:27:06Z,kirinki,0.3.0,Feanor Labs,Apache-2.0,100883,Ultra-compact on-device speech recognition and disfluency-cleaning SDK for Apple Silicon Core ML and cross-platform runtimes.
+2026-12-30T06:28:08Z,omnipower,0.1.0,,MIT,5577759,"Sample size planning for cross-omics studies, by simulation or formula"
+2026-12-30T06:29:41Z,njfu-mcp,1.3,ZilaiWang <zilaiw957@gmail.com>,LicenseRef-MITNC-1.0,478731,南京林业大学 MCP 服务器与稳定 Python SDK（纯 Python 标准库，零依赖，支持任意标准 MCP AI 客户端与 Python 脚本调用）
+2026-12-30T06:31:36Z,ja-proxy-sdk,0.2.1,JA Proxy,,10919,Look up JA Proxy API errors offline and validate HTTP proxy settings for Python Requests.
+2026-12-30T06:35:45Z,sovereign-kb,1.5.6,Ilias Chrysovergis <me@iliachry.com>,MIT,1329911,"Searchable, local-first Markdown memory and quality gate for developers and AI coding agents (Python 3.10+ stdlib, SQLite FTS5, [[wikilink]] graph, zero runtime dependencies)."
+2026-12-30T06:36:42Z,fereld-verify,1.15.0,Fereld contributors,Apache-2.0,81428,"Checks an AI assistant's answers, sources and permissions before a release"
+2026-12-30T06:37:24Z,spkeep-mcp,0.1.0,spkeep,MIT,39723,"MCP server to search spkeep's X Spaces archive and get X video and image download links, free with no login or API key"
+2026-12-30T06:37:43Z,ocp-sdk,0.1.0,,Apache-2.0,587719,"Python SDK for the Optimization Context Protocol (OCP): build OCP servers around a solver, and call them"
+2026-12-30T06:43:05Z,self-evolution-operator,0.1.0,元极恒一 · 火斗云智AIOS,MIT,38762,自进化驱动算子包：六段闭环自治进化 · 24 枚治理算子 · 三公理熔断（治理层定义，纯标准库）
+2026-12-30T06:44:21Z,yap-mcp,1.0.0,"""Yap (O-mega Enterprise Inc.)"" <hello@yapapp.cc>",MIT,24218,"Private, on-device speech-to-text MCP server and CLI for Yap: search local dictations, sync codebase terms to local Custom Words, and transcribe local audio with zero cloud uploads."
+2026-12-30T06:45:01Z,azu-workflows,0.2.0,AZUSTOCK,MIT,5110228,"Reusable GitHub Actions workflows, log-driven release engine, and zero-dependency local GUI Project Hub."
+2026-12-30T06:47:49Z,agopenbench,0.0.1rc1,AceGuardian Technologies,Apache-2.0,49300,Python SDK for AGOpenBench: play your poker bot against AGBot
+2026-12-30T06:49:14Z,boshare-market-mcp,1.1.1,Tian Linhan (BoShare),MIT,14465,BoShare skill-market connector: list/search market skills and fetch SKILL.md via BoShare market API. Zero-dependency stdio MCP.
+2026-12-30T06:54:22Z,mplchartkit,0.0.1,Simon Niederberger <s.niederberger@hotmail.com>,MIT,397015,"Charts for comparing with matplotlib: in rows, over time, by parts or at places"
+2026-12-30T06:55:07Z,basisrisk,0.1.0,view-chulachak,MIT AND LicenseRef-Thai-rice-data-CC-BY-NC,74145,"Does a crop insurance index pay in the right years, or is it just lucky? Test yours against past losses."
+2026-12-30T06:55:59Z,mailmodel-sdk,0.2.0,LDCLabs,Apache-2.0,3472103,"Compact statistical and heuristic email spam, phishing, BEC lookalike, and HTML sanitization model"
+2026-12-30T06:58:50Z,medical-rag-builder,0.2.0,Kaustav Shinghal,Apache-2.0,467842,Review local records and investigate dated evidence through read-only tools
+2026-12-30T07:02:53Z,dcp-python,0.1.0,DataCompressionPrimitives,"# MIT License Copyright (c) 2019-Present DataCompressionPrimitives Permission is hereby granted, fr…",50452,"Data Compression Primitives for Python: streaming bit I/O, variable-length integers, and compression codecs"
+2026-12-30T07:05:04Z,toolorder,0.1.0,th00masml,MIT,206069,Compare two AI agent runs and ignore only the tool-call reorderings that cannot matter.
+2026-12-30T07:05:10Z,holdmydewar,0.1.0,,Apache-2.0,10340020,"Calculate heat loads, temperatures and cooldown times in cryostats."
+2026-12-30T07:07:59Z,prokura-verify,0.4.0,,Apache-2.0,60194,"Offline verifier for Prokura Nachweis exports, authorisation evidence, signed roots and checkpoints, and Merkle inclusion proofs."
+2026-12-30T07:08:58Z,gpt-researcher-anysearch,0.1.0,AnySearch Team,MIT,48242,AnySearch web search and content extraction plugin for GPT Researcher (GPTR).
+2026-12-30T07:10:04Z,automatio,0.1.0,Automatio <support@automatio.ai>,MIT,18834,"Client for the Automatio API: give an AI agent a task, search the web, read a page, take a screenshot"
+2026-12-30T07:10:09Z,airflow-provider-automatio,0.1.0,Automatio <support@automatio.ai>,MIT,24862,"Apache Airflow provider for Automatio: run agent tasks, search the web, read pages and take screenshots from a DAG"
+2026-12-30T07:10:20Z,langchain-automatio,0.1.0,Automatio <support@automatio.ai>,MIT,160447,"Automatio tools for LangChain: hand web research to a separate agent, search the web, read pages, take screenshots"
+2026-12-30T07:11:50Z,automatio-haystack,0.1.0,Automatio <support@automatio.ai>,MIT,13998,"Automatio components for Haystack: give a task to an agent, search the web, read pages"
+2026-12-30T07:12:06Z,mysri-outbound-calls-pcmo,0.1.0,Sri1122 <srilakshmi146official@gmail.com>,MIT,7257,Outbound PCMO and Voice Calls
+2026-12-30T07:12:20Z,via54download,2.4.4,Devin Wei <veawho@gmail.com>,MIT,2210433,"Zero-dependency multi-connection download engine with a desktop GUI, REST and MCP control planes for agents"
+2026-12-30T07:12:56Z,via54sciforge,1.0.0,"""via54 (veawho)"" <via54@via54.org>",MIT,339205,"via54SciForge — Unified Autonomous Scientific Research, Experiment Simulation, Algorithm Evolution, Sovereign KB Linking, Academic Authoring & Deliverable Suite"
+2026-12-30T07:13:03Z,bonnx,0.1.0,Ponraaj,MIT,7478612,"Zero-dependency Python ctypes SDK for bonnx, a pure-Blood ONNX runtime."
+2026-12-30T07:13:05Z,biblioflow-mcp,0.5.1,pathvector-studio,MIT,22970,"MCP server (stdio) for a BiblioFlow library: search, read pages, annotations, notes"
+2026-12-30T07:13:26Z,llama-index-tools-automatio,0.1.0,Automatio <support@automatio.ai>,MIT,8525,"Automatio tools for LlamaIndex: give a task to an agent, search the web, read a page, take a screenshot"
+2026-12-30T07:14:39Z,arrivy-credit-bill,1.11.1,,Apache-2.0,185386,"Arrivy prepaid credits, run in the host's own process"
+2026-12-30T07:16:49Z,moxml-canon,0.1.0,,MIT,8102123,"Canonical forms, canonical digests and canonical-equivalence comparison for XML, JSON, YAML and HTML — the Python runtime of canon (PyO3 bindings over canon-rs)"
+2026-12-30T07:19:21Z,mplbrandkit,0.2.0,Simon Niederberger <s.niederberger@hotmail.com>,MIT,303722,"Corporate design for matplotlib charts and tables, in one Python file of values"

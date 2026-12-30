@@ -8,44 +8,49 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-30 06:20 UTC
+## Latest list — 2026-12-30 07:19 UTC
 
-New packages created between 2026-12-30 05:20 UTC and 2026-12-30 06:20 UTC.
+New packages created between 2026-12-30 06:20 UTC and 2026-12-30 07:19 UTC.
 
-[Full CSV](data/new-packages-2026-12-30T06-20-07-760666Z.csv)
+[Full CSV](data/new-packages-2026-12-30T07-19-41-968473Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-12-30 05:22:14 | [servo-workflow](https://pypi.org/project/servo-workflow/) | 0.0.1 | Brandon Burrus | 5.7 kB | The Python helper for workflow scripts of the Servo coding agent, which ships w… |
-| 2026-12-30 05:27:24 | [minimindslab-path-relative-depth](https://pypi.org/project/minimindslab-path-relative-depth/) | 0.1.0 | MiniMindsLab | 7.6 kB | Compute the relative directory depth change between two POSIX-style paths or pa… |
-| 2026-12-30 05:28:00 | [pyzest](https://pypi.org/project/pyzest/) | 0.1.2 |  | 8.5 kB | Run Python tests through Rustest with automatic or explicit worker counts |
-| 2026-12-30 05:30:33 | [autessa-webinars](https://pypi.org/project/autessa-webinars/) | 0.5.0 | Autessa, Inc. | 56.4 kB | Run Autessa Webinars from your own code: webinars, speakers, registrants, polls… |
-| 2026-12-30 05:32:19 | [mane-fuzz](https://pypi.org/project/mane-fuzz/) | 1.0.0 |  | 251.7 kB | Autonomous evolutionary AI users powered by Novelty Search (NSLC) that explore… |
-| 2026-12-30 05:32:44 | [auto-house](https://pypi.org/project/auto-house/) | 0.7.2 |  | 7.9 kB | AutoHouse Python @ah structural annotation and zero-overhead runtime metadata h… |
-| 2026-12-30 05:34:43 | [freeshift](https://pypi.org/project/freeshift/) | 0.3.0 | Daniel Rodriguez Herrera | 214.6 kB | A night shift for coding agents: test-gated task queue, model-pool fallback on… |
-| 2026-12-30 05:35:39 | [biu-x402](https://pypi.org/project/biu-x402/) | 0.1.0 |  | 82.2 kB | Zero-dependency Python SDK for the BIU x402 settlement verifier: unified prepay… |
-| 2026-12-30 05:38:36 | [autessa-connectors](https://pypi.org/project/autessa-connectors/) | 0.5.0 | Autessa, Inc. | 28.7 kB | Connect Autessa to any service that has an API, and call it with the sign-in ha… |
-| 2026-12-30 05:39:56 | [pytest-api-mutation](https://pypi.org/project/pytest-api-mutation/) | 0.1.0 | Partheshkumar Patel | 35.5 kB | Mutation testing for API tests: changes the JSON replies your pytest tests rece… |
-| 2026-12-30 05:39:59 | [signedtools](https://pypi.org/project/signedtools/) | 0.1.0 | SignedTools | 304.8 kB | Exact, signed answers for AI models: a client for SignedTools, plus maths and p… |
-| 2026-12-30 05:42:28 | [clinicaltensorsepsis](https://pypi.org/project/clinicaltensorsepsis/) | 1.0.0 | Priyanshu Kumar | 660.7 kB | A harmonized multi-cohort temporal resource for Sepsis-3 research, built from d… |
-| 2026-12-30 05:46:14 | [x402-markettwits-langchain](https://pypi.org/project/x402-markettwits-langchain/) | 0.1.0 | Croomee | 46.0 kB | LangChain tools for the x402 MarketTwits API: 52 pay-per-call market, crypto, p… |
-| 2026-12-30 05:48:08 | [tourniquet-mas](https://pypi.org/project/tourniquet-mas/) | 1.0.0 | Ram Belitkar | 106.9 kB | Check and repair the actions of language-model agents before they are carried o… |
-| 2026-12-30 05:48:11 | [magma-py](https://pypi.org/project/magma-py/) | 0.2.0 | magmacrunch media | 207.9 kB | Shared Python code for texastoast, the magmacrunch arcade and other magmacrunch… |
-| 2026-12-30 05:48:20 | [threegates](https://pypi.org/project/threegates/) | 0.1.0 | Zhi Li | 78.9 kB | Evidence-to-claim framework for trustworthy AI agent evaluation: claim licensin… |
-| 2026-12-30 05:49:32 | [omniscreen-agent](https://pypi.org/project/omniscreen-agent/) | 0.9.6b0 | Aditya Chavan <aditya.h.chava… | 413.2 kB | Local-first cross-device screen time tracker for Windows, macOS, Linux, and And… |
-| 2026-12-30 05:51:37 | [parakeet-110m](https://pypi.org/project/parakeet-110m/) | 0.1.0 | Kyle Gottfried | 86.8 MB | Unofficial wheel of NVIDIA's Parakeet TDT-CTC 110M speech model: offline Englis… |
-| 2026-12-30 05:56:05 | [contextcommit](https://pypi.org/project/contextcommit/) | 0.1.0 | ContextCommit contributors | 29.0 kB | Synchronous and asynchronous Python clients for ContextCommit agent context del… |
-| 2026-12-30 05:56:12 | [computer-vision-kit](https://pypi.org/project/computer-vision-kit/) | 0.1.0 | "Aalap Shah (aka fishfin)" <s… | 130.9 kB | Tools to seamlessly work with storage system, including local and S3 |
-| 2026-12-30 05:56:35 | [watchtower-eval](https://pypi.org/project/watchtower-eval/) | 0.2.0 | Nischal Bhattarai | 45.1 kB | Deterministic AI-agent security, MCP rug-pull, license, and anti-reward-hacking… |
-| 2026-12-30 05:58:37 | [agent-sink-guard](https://pypi.org/project/agent-sink-guard/) | 0.1.0 | Shehroz Ahmad | 26.1 kB | Deterministic verification, tamper-evident audit ledger, and MCP pinning for AI… |
-| 2026-12-30 06:01:22 | [warmane-wrapper](https://pypi.org/project/warmane-wrapper/) | 0.7.0 |  | 66.2 kB | Read-only public Warmane data and local progression tools |
-| 2026-12-30 06:10:24 | [nanoka-cards](https://pypi.org/project/nanoka-cards/) | 0.1.0 |  | 1.4 MB | Async Pillow card rendering for Nanoka game data |
-| 2026-12-30 06:12:11 | [mcpstamp-verifier](https://pypi.org/project/mcpstamp-verifier/) | 0.3.4 |  | 21.9 kB | Zero-dependency MIT Python CLI for auditing Model Context Protocol servers, OAu… |
-| 2026-12-30 06:12:12 | [eu-cra-ci-kit](https://pypi.org/project/eu-cra-ci-kit/) | 0.1.2 | OpenMCP Verifier Maintainers | 33.9 kB | Pure-MIT, zero-dependency EU Cyber Resilience Act (CRA) compliance toolkit: Cyc… |
-| 2026-12-30 06:12:13 | [mcp-security-benchmark](https://pypi.org/project/mcp-security-benchmark/) | 1.1.0 | OpenMCP Verifier Maintainers | 50.3 kB | Pure-MIT, zero-dependency MCP security benchmark matrix, CycloneDX 1.6 / EU CRA… |
-| 2026-12-30 06:13:34 | [neuralprop](https://pypi.org/project/neuralprop/) | 0.0.1 | Santhosh Kumar | 11.1 kB | Standard propeller formulas: thrust, power and torque coefficients, advance rat… |
-| 2026-12-30 06:15:13 | [sovereign-dc](https://pypi.org/project/sovereign-dc/) | 1.4.0 | Ilias Chrysovergis <ilias@met… | 627.8 kB | Sovereign Mini Datacenter — Self-Powered Micro-Grid, AI Cluster, Delay-Tolerant… |
-| 2026-12-30 06:15:59 | [mistune-footnotes](https://pypi.org/project/mistune-footnotes/) | 0.1.0 | David Weil | 37.8 kB | Footnotes plugin for mistune, with the syntax and the HTML of the footnotes ext… |
-| 2026-12-30 06:18:14 | [django-class-based-urls](https://pypi.org/project/django-class-based-urls/) | 26.53.0 | Mikhail Podgurskiy <mikhail@v… | 61.8 kB | Organize Django URL patterns with classes, inheritance and composition. |
-| 2026-12-30 06:18:16 | [subshim-provider-zvuk](https://pypi.org/project/subshim-provider-zvuk/) | 0.1.0 | Subshim Team <phxrus@users.no… | 43.1 kB | Zvuk (SberZvuk) provider for subshim: search, tracks, albums, artists, stream,… |
-| 2026-12-30 06:19:17 | [aurora-sauce-language](https://pypi.org/project/aurora-sauce-language/) | 2.70.1 | ASL Contributors | 895.0 kB | Aurora Sauce Language, a cooking-themed programming language for learning |
+| 2026-12-30 06:09:35 | [copack-agents](https://pypi.org/project/copack-agents/) | 1.0.0 | Avinash Patnala | 483.7 kB | Elastic unified-memory KV-sandbox coordinator, phase-aware slab pool, and QoS a… |
+| 2026-12-30 06:19:44 | [sabalang](https://pypi.org/project/sabalang/) | 0.37.1 | i-mabu | 1.9 MB | SabaLang, a beginner-friendly language for Discord bots inside a safety mechani… |
+| 2026-12-30 06:25:03 | [mcp-jsonrpc-fuzz-gate](https://pypi.org/project/mcp-jsonrpc-fuzz-gate/) | 0.1.0 | OpenMCP Verifier Contributors | 17.0 kB | Deterministic zero-LLM JSON-RPC 2.0 protocol fuzzer and schema boundary gate fo… |
+| 2026-12-30 06:27:06 | [kirinki](https://pypi.org/project/kirinki/) | 0.3.0 | Feanor Labs | 100.9 kB | Ultra-compact on-device speech recognition and disfluency-cleaning SDK for Appl… |
+| 2026-12-30 06:28:08 | [omnipower](https://pypi.org/project/omnipower/) | 0.1.0 |  | 5.6 MB | Sample size planning for cross-omics studies, by simulation or formula |
+| 2026-12-30 06:29:41 | [njfu-mcp](https://pypi.org/project/njfu-mcp/) | 1.3 | ZilaiWang <zilaiw957@gmail.co… | 478.7 kB | 南京林业大学 MCP 服务器与稳定 Python SDK（纯 Python 标准库，零依赖，支持任意标准 MCP AI 客户端与 Python 脚本调用） |
+| 2026-12-30 06:31:36 | [ja-proxy-sdk](https://pypi.org/project/ja-proxy-sdk/) | 0.2.1 | JA Proxy | 10.9 kB | Look up JA Proxy API errors offline and validate HTTP proxy settings for Python… |
+| 2026-12-30 06:35:45 | [sovereign-kb](https://pypi.org/project/sovereign-kb/) | 1.5.6 | Ilias Chrysovergis <me@iliach… | 1.3 MB | Searchable, local-first Markdown memory and quality gate for developers and AI… |
+| 2026-12-30 06:36:42 | [fereld-verify](https://pypi.org/project/fereld-verify/) | 1.15.0 | Fereld contributors | 81.4 kB | Checks an AI assistant's answers, sources and permissions before a release |
+| 2026-12-30 06:37:24 | [spkeep-mcp](https://pypi.org/project/spkeep-mcp/) | 0.1.0 | spkeep | 39.7 kB | MCP server to search spkeep's X Spaces archive and get X video and image downlo… |
+| 2026-12-30 06:37:43 | [ocp-sdk](https://pypi.org/project/ocp-sdk/) | 0.1.0 |  | 587.7 kB | Python SDK for the Optimization Context Protocol (OCP): build OCP servers aroun… |
+| 2026-12-30 06:43:05 | [self-evolution-operator](https://pypi.org/project/self-evolution-operator/) | 0.1.0 | 元极恒一 · 火斗云智AIOS | 38.8 kB | 自进化驱动算子包：六段闭环自治进化 · 24 枚治理算子 · 三公理熔断（治理层定义，纯标准库） |
+| 2026-12-30 06:44:21 | [yap-mcp](https://pypi.org/project/yap-mcp/) | 1.0.0 | "Yap (O-mega Enterprise Inc.)… | 24.2 kB | Private, on-device speech-to-text MCP server and CLI for Yap: search local dict… |
+| 2026-12-30 06:45:01 | [azu-workflows](https://pypi.org/project/azu-workflows/) | 0.2.0 | AZUSTOCK | 5.1 MB | Reusable GitHub Actions workflows, log-driven release engine, and zero-dependen… |
+| 2026-12-30 06:47:49 | [agopenbench](https://pypi.org/project/agopenbench/) | 0.0.1rc1 | AceGuardian Technologies | 49.3 kB | Python SDK for AGOpenBench: play your poker bot against AGBot |
+| 2026-12-30 06:49:14 | [boshare-market-mcp](https://pypi.org/project/boshare-market-mcp/) | 1.1.1 | Tian Linhan (BoShare) | 14.5 kB | BoShare skill-market connector: list/search market skills and fetch SKILL.md vi… |
+| 2026-12-30 06:54:22 | [mplchartkit](https://pypi.org/project/mplchartkit/) | 0.0.1 | Simon Niederberger <s.niederb… | 397.0 kB | Charts for comparing with matplotlib: in rows, over time, by parts or at places |
+| 2026-12-30 06:55:07 | [basisrisk](https://pypi.org/project/basisrisk/) | 0.1.0 | view-chulachak | 74.1 kB | Does a crop insurance index pay in the right years, or is it just lucky? Test y… |
+| 2026-12-30 06:55:59 | [mailmodel-sdk](https://pypi.org/project/mailmodel-sdk/) | 0.2.0 | LDCLabs | 3.5 MB | Compact statistical and heuristic email spam, phishing, BEC lookalike, and HTML… |
+| 2026-12-30 06:58:50 | [medical-rag-builder](https://pypi.org/project/medical-rag-builder/) | 0.2.0 | Kaustav Shinghal | 467.8 kB | Review local records and investigate dated evidence through read-only tools |
+| 2026-12-30 07:02:53 | [dcp-python](https://pypi.org/project/dcp-python/) | 0.1.0 | DataCompressionPrimitives | 50.5 kB | Data Compression Primitives for Python: streaming bit I/O, variable-length inte… |
+| 2026-12-30 07:05:04 | [toolorder](https://pypi.org/project/toolorder/) | 0.1.0 | th00masml | 206.1 kB | Compare two AI agent runs and ignore only the tool-call reorderings that cannot… |
+| 2026-12-30 07:05:10 | [holdmydewar](https://pypi.org/project/holdmydewar/) | 0.1.0 |  | 10.3 MB | Calculate heat loads, temperatures and cooldown times in cryostats. |
+| 2026-12-30 07:07:59 | [prokura-verify](https://pypi.org/project/prokura-verify/) | 0.4.0 |  | 60.2 kB | Offline verifier for Prokura Nachweis exports, authorisation evidence, signed r… |
+| 2026-12-30 07:08:58 | [gpt-researcher-anysearch](https://pypi.org/project/gpt-researcher-anysearch/) | 0.1.0 | AnySearch Team | 48.2 kB | AnySearch web search and content extraction plugin for GPT Researcher (GPTR). |
+| 2026-12-30 07:10:04 | [automatio](https://pypi.org/project/automatio/) | 0.1.0 | Automatio <support@automatio.… | 18.8 kB | Client for the Automatio API: give an AI agent a task, search the web, read a p… |
+| 2026-12-30 07:10:09 | [airflow-provider-automatio](https://pypi.org/project/airflow-provider-automatio/) | 0.1.0 | Automatio <support@automatio.… | 24.9 kB | Apache Airflow provider for Automatio: run agent tasks, search the web, read pa… |
+| 2026-12-30 07:10:20 | [langchain-automatio](https://pypi.org/project/langchain-automatio/) | 0.1.0 | Automatio <support@automatio.… | 160.4 kB | Automatio tools for LangChain: hand web research to a separate agent, search th… |
+| 2026-12-30 07:11:50 | [automatio-haystack](https://pypi.org/project/automatio-haystack/) | 0.1.0 | Automatio <support@automatio.… | 14.0 kB | Automatio components for Haystack: give a task to an agent, search the web, rea… |
+| 2026-12-30 07:12:06 | [mysri-outbound-calls-pcmo](https://pypi.org/project/mysri-outbound-calls-pcmo/) | 0.1.0 | Sri1122 <srilakshmi146officia… | 7.3 kB | Outbound PCMO and Voice Calls |
+| 2026-12-30 07:12:20 | [via54download](https://pypi.org/project/via54download/) | 2.4.4 | Devin Wei <veawho@gmail.com> | 2.2 MB | Zero-dependency multi-connection download engine with a desktop GUI, REST and M… |
+| 2026-12-30 07:12:56 | [via54sciforge](https://pypi.org/project/via54sciforge/) | 1.0.0 | "via54 (veawho)" <via54@via54… | 339.2 kB | via54SciForge — Unified Autonomous Scientific Research, Experiment Simulation,… |
+| 2026-12-30 07:13:03 | [bonnx](https://pypi.org/project/bonnx/) | 0.1.0 | Ponraaj | 7.5 MB | Zero-dependency Python ctypes SDK for bonnx, a pure-Blood ONNX runtime. |
+| 2026-12-30 07:13:05 | [biblioflow-mcp](https://pypi.org/project/biblioflow-mcp/) | 0.5.1 | pathvector-studio | 23.0 kB | MCP server (stdio) for a BiblioFlow library: search, read pages, annotations, n… |
+| 2026-12-30 07:13:26 | [llama-index-tools-automatio](https://pypi.org/project/llama-index-tools-automatio/) | 0.1.0 | Automatio <support@automatio.… | 8.5 kB | Automatio tools for LlamaIndex: give a task to an agent, search the web, read a… |
+| 2026-12-30 07:14:39 | [arrivy-credit-bill](https://pypi.org/project/arrivy-credit-bill/) | 1.11.1 |  | 185.4 kB | Arrivy prepaid credits, run in the host's own process |
+| 2026-12-30 07:16:49 | [moxml-canon](https://pypi.org/project/moxml-canon/) | 0.1.0 |  | 8.1 MB | Canonical forms, canonical digests and canonical-equivalence comparison for XML… |
+| 2026-12-30 07:19:21 | [mplbrandkit](https://pypi.org/project/mplbrandkit/) | 0.2.0 | Simon Niederberger <s.niederb… | 303.7 kB | Corporate design for matplotlib charts and tables, in one Python file of values |
