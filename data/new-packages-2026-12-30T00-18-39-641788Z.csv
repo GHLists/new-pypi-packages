@@ -1,0 +1,44 @@
+created_at,package,version,author,license,size,summary
+2026-12-29T20:20:25Z,isaacsim-rendering-lite-vk,0.0.0a0,NVIDIA Kitmaker Team,Apache-2.0,1101,Zero version placeholder for isaacsim_rendering_lite_vk
+2026-12-29T20:21:21Z,isaacsim-application,0.0.0a0,NVIDIA Kitmaker Team,Apache-2.0,1088,Zero version placeholder for isaacsim_application
+2026-12-29T20:22:00Z,isaacsim-context-remote,0.0.0a0,NVIDIA Kitmaker Team,Apache-2.0,1093,Zero version placeholder for isaacsim_context_remote
+2026-12-29T23:22:35Z,biosanas,0.1.0,,MIT,109878,Bio-inspired surrogate-assisted neural architecture search
+2026-12-29T23:25:45Z,mistune-smarty,0.1.0,David Weil,BSD-3-Clause,31519,"Typographic punctuation plugin for mistune, analogous to the smarty extension of Python-Markdown"
+2026-12-29T23:27:16Z,gdb-reader,0.1.0,Jordan Zavaleta,MIT,89086,"Clean-room, read-only pure-Python Geosoft GDB (!CBD) reader with GeoPackage, OGR VRT, and GDAL/QGIS support"
+2026-12-29T23:32:26Z,fastfetch,0.1.2,,MIT,5034,Python wrapper for the original Fastfetch system information tool
+2026-12-29T23:33:13Z,flightrec-capture,0.1.0,Datt Goswami,MIT,9045,"Event emitter for the Agent Flight Recorder: your agent writes JSON lines, and the flightrec CLI chains, signs and verifies them."
+2026-12-29T23:33:13Z,learning-layer,0.1.0,Datt Goswami,MIT,99273,"The learning layer for deployed agents: episode capture -> distillation -> eval-gated promotion, with signed receipts."
+2026-12-29T23:34:15Z,opendataiq,0.2.3,Iek Lei,MIT,225056,"MCP server for any CKAN open data portal: search, freshness-aware dataset selection, datastore queries, charts and maps"
+2026-12-29T23:37:42Z,callguard-mcp,0.1.0,Datt Goswami,Apache-2.0,151680,"MCP firewall / agent security gateway: policy enforcement, secret & PII redaction, prompt-injection defense, and audit for Model Context Protocol traffic."
+2026-12-29T23:38:11Z,xitoapi,0.1.0,Bedram Tamang,MIT,61506,"FastAPI's API, compiled to a native binary with Codon."
+2026-12-29T23:41:03Z,tiktokrapi,0.1.1,Oyetomi,MIT,1738836,"Unofficial TikTok client: read profiles, videos, search, LIVE, and analytics from Python, the terminal, or your browser"
+2026-12-29T23:41:08Z,repo-census,0.1.0,Denise Case,MIT,45169,"Collect, preserve, and report GitHub repository observations, activity, and traffic data."
+2026-12-29T23:41:44Z,fool-the-decoder,0.2.0,,MIT,576167,Exact benchmarks for an AI + matching hybrid decoder on the distance-5 surface code
+2026-12-29T23:41:50Z,post-align,0.2.0,Philip Tzou,MIT,3381855,A post alignment toolkit for refining pairwise/multiple alignment sequences.
+2026-12-29T23:42:52Z,kantesti,1.0.0,Kantesti Ltd <api@kantesti.net>,MIT,48839,The official Python library for the Kantesti API
+2026-12-29T23:47:07Z,mistune-admonition,0.1.0,tenuki,BSD-3-Clause,22697,"Admonition plugin for mistune, analogous to the admonition extension of Python-Markdown"
+2026-12-29T23:47:31Z,apiverve-travelentryrequirements,1.2.9,APIVerve <hello@apiverve.com>,MIT,23243,"Travel Entry Requirements returns what a destination asks of a visitor's passport and health documents: how long the passport must stay valid and from when, and whether a yellow fever certificate is…"
+2026-12-29T23:47:34Z,apiverve-filmography,1.2.9,APIVerve <hello@apiverve.com>,MIT,22297,"Filmography returns the films a person worked on, newest first, from their name or id: each film's title, year and the person's roles in it, such as director and writer. Filter by role to get only th…"
+2026-12-29T23:47:37Z,apiverve-evchargingstations,1.2.9,APIVerve <hello@apiverve.com>,MIT,23549,"EV Charging Stations finds electric vehicle charging stations within a radius of a point, a ZIP or postal code, or a city, across the US and Canada, sorted by distance. Each station returns its addre…"
+2026-12-29T23:48:09Z,apiverve-executivecompensation,1.2.9,APIVerve <hello@apiverve.com>,MIT,22836,"Executive Compensation returns the pay-versus-performance table US companies file in their proxy statements: CEO total compensation from the Summary Compensation Table, compensation actually paid, th…"
+2026-12-29T23:49:45Z,jitternaut,0.2.0,,MIT,75813,"Compare kernel timings against randomized, repeated baselines"
+2026-12-29T23:52:18Z,insidefolio,0.2.9,Luca Bocchi,AGPL-3.0-only,755143,"Broker-agnostic portfolio analysis suite: allocation, risk, stress, Monte Carlo, look-through and a PDF report."
+2026-12-29T23:58:30Z,upigz,0.1.0,Louis Maddox <louismmx@gmail.com>,,1244127,A parallel gzip decoder in safe Rust that decodes even a single-member file on every core
+2026-12-30T00:02:07Z,settvo,0.1.0a1,Settvo,MIT,34010,The Settvo payments API for Python
+2026-12-30T00:02:23Z,mistune-md-in-html,0.1.0,tenuki,BSD-3-Clause,35796,"Markdown inside of HTML tags for mistune, analogous to the md_in_html extension of Python-Markdown"
+2026-12-30T00:02:36Z,pyfjdisp,0.0.1,,,2120,Placeholder for pyfjdisp: tensor frequency-Bessel dispersion panels on a scattered receiver cloud
+2026-12-30T00:06:36Z,langchain-flashalpha,0.2.0,FlashAlpha,MIT,56041,"LangChain tools for the FlashAlpha options analytics API: GEX, DEX, VEX and CHEX by strike, key levels, expected move, 0DTE, volatility, max pain, a screener, expiry impact on gamma exposure and earn…"
+2026-12-30T00:06:54Z,strands-imagera,0.1.0,,MIT,24485,"Imagera's image, video, audio and 3D models as tools for Strands agents"
+2026-12-30T00:08:27Z,airflow-provider-imagera,0.1.0,Imagera <support@imagera.ai>,MIT,37076,"Make images, videos, audio and 3D models in an Apache Airflow DAG with the Imagera API"
+2026-12-30T00:09:17Z,mistune-attr-list,0.1.0,David Weil,BSD-3-Clause,26080,"Attribute lists for mistune, analogous to the attr_list extension of Python-Markdown"
+2026-12-30T00:09:40Z,pipecat-imagera,0.1.0,,BSD-2-Clause,19114,Image generation for Pipecat with the text-to-image models on the Imagera API
+2026-12-30T00:09:58Z,cage-uei-lint,1.0.0,BuildTM LLC,MIT,18045,"Offline format check and normalizer for CAGE codes and SAM.gov UEI, with CSV batch lint. CLI and library, no dependencies."
+2026-12-30T00:10:21Z,osha-trir-calc,1.0.0,BuildTM LLC,MIT,21307,"Offline OSHA safety rate calculator: TRIR, DART, LTIR and Severity Rate, BLS industry comparison, CSV batch by site. CLI and library, no dependencies."
+2026-12-30T00:10:35Z,mistune-compact-headings,0.1.0,David Weil,BSD-3-Clause,13400,"Plugin for mistune to accept headings without a space after the #, as Python-Markdown does"
+2026-12-30T00:11:28Z,flighty-mcp,0.3.0,swiftyspiffy,MIT,1854246,Unofficial MCP server for Flighty flight tracking
+2026-12-30T00:13:38Z,remotelock,0.0.1,RemoteLock,MIT,3444,Not released yet. Don't install this. RemoteLock's SDK will be published under this name.
+2026-12-30T00:14:43Z,qrace,2027.1.0rc2,Chalmers Next Labs AB,Apache-2.0,15640180,"Quantum circuits on OpenQASM 3: built, drawn, simulated and fitted to a device"
+2026-12-30T00:14:49Z,qrace-backend,2027.1.0rc2,Chalmers Next Labs AB,Apache-2.0,33984229,"Runs quantum circuits on a quantum computer, or on a simulated one: a server of jobs"
+2026-12-30T00:14:57Z,qrace-control,2027.1.0rc2,Chalmers Next Labs AB,Apache-2.0,15169154,"Turns OpenQASM 3 programs into instructions for radio frequency controllers, and runs them"
+2026-12-30T00:15:02Z,qrace-tuner,2027.1.0rc2,Chalmers Next Labs AB,Apache-2.0,9882680,Tunes superconducting qubits through qrace-control
+2026-12-30T00:15:35Z,snakemake-logger-plugin-arabybot,1.0.0,ArabyBot <support@arabybot.com>,MIT,16822,Snakemake logger plugin that sends a WhatsApp message when a workflow has finished or failed.
