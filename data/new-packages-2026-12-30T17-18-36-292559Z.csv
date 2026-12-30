@@ -1,0 +1,31 @@
+created_at,package,version,author,license,size,summary
+2026-12-30T16:22:48Z,droidpy,0.2.0,,MIT,398458,Embed pure-Python service cores into Android libraries with one command
+2026-12-30T16:27:21Z,gitapprove-sdk,0.1.0,,Apache-2.0,7910432,Python client for the GitApprove REST API — generated from openapi.yaml
+2026-12-30T16:28:11Z,aa-devtools,0.1.0a3,,MIT,293235,Generate and inspect Alliance Auth modules
+2026-12-30T16:29:18Z,plainmetrics,0.1.0,Numbers Simply Explained,MIT,112712,"Econometrics tests that explain their results in plain English: the verdict, what it means and what to do next."
+2026-12-30T16:30:21Z,beatapi-qwen-image-3-5,0.1.0,BeatAPI,MIT,21384,Qwen-Image-3.5 API planning CLI for offline briefs and opt-in paid 2.1 tasks
+2026-12-30T16:30:56Z,EasyLib2Kicad,1.0.0,MiniProjectDIY,MIT,157681,"Create KiCad symbols, footprints and 3D models from LCSC / JLCPCB part numbers, with the data of LCEDA / EasyEDA"
+2026-12-30T16:31:46Z,dupeGuru,4.3.1.20261220.post46,Virgil Dupras,GPL-3.0-only,30999108,dupeGuru is a tool to find duplicate files on your computer.
+2026-12-30T16:33:35Z,pybbsterm,1.0.0,Roc Vallès Domènech <vallesroc@gmail.com>,MIT,148064,Terminal emulator for calling BBSs.
+2026-12-30T16:34:01Z,alabubu,1.0.1,vIDzet,MIT,5857,"Alabuba is a collection of educational Python functions for working with products, customers, and calculations."
+2026-12-30T16:41:11Z,ora-vllm,0.1.0,Ora Computing,Apache-2.0,1114482,Third-party exact-wire GGUF and EXL3 CUDA kernel plugin for vLLM by Ora Computing
+2026-12-30T16:46:38Z,paideia-mcp,0.1.1,Charles Brugh,AGPL-3.0-only,7922192,"Paideia: an MCP tutor that speaks only from a stocked shelf of held texts, and refuses by name where the shelf is empty."
+2026-12-30T16:47:30Z,forexizer-connect,0.1.0,Forexizer Connect <connect@forexizer.com>,MIT,10977,"Read MetaTrader 4 and 5 accounts from Python on any OS: trades, positions, balance and webhooks. Read-only."
+2026-12-30T16:52:30Z,simpleeai,1.0.0,SimpleeAI contributors,MIT,29723,Beginner-friendly Python AI practicals with a source-display command line
+2026-12-30T16:52:37Z,parsersql-python,0.1.0,nathacof,GPL-3.0-only,7181020,"Python bindings for ProxySQL's ParserSQL, with readers for MySQL logs"
+2026-12-30T16:52:56Z,blender-studio-mcp-server,1.0.1,,GPL-3.0-or-later,6507177,Three-tool stdio frontend for Blender MCP
+2026-12-30T16:54:18Z,lossaudit,0.1.0,Andreas Svanberg Hummelmose,MIT,69528,"What does your loss function ask for? A decision check for classification losses, and label smoothing that keeps the decision under class weights."
+2026-12-30T16:58:19Z,odoo-addon-website-sale-product-accessory-hide-price,19.0.1.0.0.1,"ForgeFlow, Odoo Community Association (OCA)",AGPL-3,18296,Hide prices of the suggested accessories on the product page
+2026-12-30T16:58:24Z,agentleisure-guard,0.1.0,AgentLeisure,MIT,18895,"Ask a local guard before a Python agent runs a tool: allow, deny or review. Adapters for LangChain, OpenAI Agents SDK and AutoGen."
+2026-12-30T17:04:04Z,mcp-agentwall,3.1.0,Ye Yongping <yepinggu6@gmail.com>,MIT,101061,"Stop Claude Code & Cursor from burning $300 overnight in MCP retry loops. Zero-dependency local firewall, circuit breaker & 1s file rollback for MCP."
+2026-12-30T17:04:15Z,healthvault-connector,0.1.0,,MIT,7588,"Connects an AI agent device to HealthVault on the same home network (MCP, stdio)"
+2026-12-30T17:05:57Z,shakemap,4.5.2,"Bruce Worden <cbworden@usgs.gov>, Mike Hearne <mhearne@usgs.gov>, Eric Thompson <emthompson@usgs.go…",CC0-1.0,17544935,USGS Near-Real-Time Ground Motion Mapping
+2026-12-30T17:10:47Z,molho-core,0.1.0,Daniel Flores Díaz <danielfloresdiaz17@gmail.com>,"GNU GENERAL PUBLIC LICENSE Version 3, 29 June 2007 Copyright (C) 2007 Free Software Foundation, Inc…",140568,Import hooks and high-performance Python ↔ Mojo data movement runtime for Molho.
+2026-12-30T17:11:36Z,usersmap,0.1.0,,MIT,52081,"Official UsersMap Python SDK with synchronous and asynchronous clients for customer enrichment, orders and webhooks."
+2026-12-30T17:13:20Z,pqstamp,0.1.0,Umair Inam,MIT,8835,ML-DSA-65 detached signatures compatible with PQStamp for Node.js
+2026-12-30T17:14:06Z,yuyutsava,1.0.0rc3,Abhinav,Apache-2.0,1465679,"An AI agent that works on your computer, from your terminal, with the models you choose"
+2026-12-30T17:17:50Z,verified-bibtex-mcp,0.1.0,Jonas De Schouwer,MIT,123101,MCP server that searches Crossref and OpenAlex for scholarly papers and fetches verified BibTeX from DOI and arXiv infrastructure.
+2026-12-30T17:18:10Z,netherframe.k8s,0.2.0,Sourabh Cheedella,MIT AND Apache-2.0,1809749,"Typed Kubernetes constructs, deterministic YAML synthesis, and locked Helm lifting for Netherframe"
+2026-12-30T17:18:12Z,netherframe.providers.native.arsenal.kubernetes,0.1.0,Sourabh Cheedella,MIT,1025848,Native Python Kubernetes SSA provider for Netherframe
+2026-12-30T17:18:15Z,netherframe.lint.arsenal.kubernetes,0.1.0,Sourabh Cheedella,MIT,53729,Netherframe offline and post-plan security and compliance lint pack for the native Kubernetes SSA provider
+2026-12-30T17:18:16Z,netherframe.permissions.arsenal.kubernetes,0.1.0,Sourabh Cheedella,MIT,85603,"Kubernetes RBAC permission catalog, offline three-valued evaluator, live SelfSubjectAccessReview simulator, and RBAC policy synthesizer for Netherframe"
