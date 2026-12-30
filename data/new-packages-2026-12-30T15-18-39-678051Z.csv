@@ -1,0 +1,64 @@
+created_at,package,version,author,license,size,summary
+2026-12-30T13:51:19Z,costnative,0.1.0.post1,Costnative,Apache-2.0,1597182,Python client for the Costnative Public API
+2026-12-30T14:03:36Z,qi-guard,0.1.0,QI-Guard Contributors,Apache-2.0,11087,Official Python SDK for QI-Guard Quantum Smart Contract Security on Stellar/Soroban
+2026-12-30T14:19:31Z,pact-verify-sdk,0.2.0,,MIT,27872,"Check extracted settlement amounts against the printed period, row and arithmetic."
+2026-12-30T14:23:49Z,prenup,0.0.1,,MIT,7964,Inspect PreNuP archives
+2026-12-30T14:23:49Z,titanexplain,0.2.0,S. Vignesh Kumar,MIT,71412,Evidence-graded explanations of Python execution (in development)
+2026-12-30T14:24:20Z,seismicx-hash,0.1.2,cangyeone,GPL-3.0-or-later,12576389,"HASH first-motion focal mechanisms with a C++17 core, friendly Python/JSON API, and SAC/MSEED waveform preprocessing"
+2026-12-30T14:24:48Z,masktally,1.0.0,"Mohammed Rahmouni-Hassani, Mohammed Ouanan, Brahim Aksasse",Apache-2.0,83078,Local research tools for segmentation scoring and mathematical audits
+2026-12-30T14:27:17Z,nex-compact,0.1.0,The Trinity <inquiries@houseoflawpc.com>,AGPL-3.0-or-later,73468,"Deterministic KV-Cache-Safe Compaction Guards, Wire Hygiene & Mutable Pin-GC Engine for OpenAI Responses API (AGPL-3.0 Open-Core)"
+2026-12-30T14:27:27Z,nex-ingest,0.1.0,The Trinity <inquiries@houseoflawpc.com>,MIT OR Apache-2.0,46618,"Zero-Bloat Polyglot Dataroom & Document Ingestion Engine with SHA-256 Page Lineage, Stdlib OOXML/XLSX/DOCX/PPTX & Trinity Bridges"
+2026-12-30T14:27:35Z,clogd-spec,0.2.0,,MIT,39578,"The CLOGD (Compact Log Directives) conformance vectors, for implementations' tests."
+2026-12-30T14:29:19Z,whisper-voice-assistant,0.2.0,Kushal Dave,MIT,26701,"Self-hosted voice assistant: Whisper speech-to-text, a local LLM, and Kokoro text-to-speech behind one FastAPI app."
+2026-12-30T14:31:05Z,muse-tg,0.2.0,Chris Maguire,MIT,152119,"Telegram front door to one Rex pane via muse-rex-bridge, approval-gated"
+2026-12-30T14:31:57Z,lupaxa-port-scanner,0.1.0,The Lupaxa Project <info@thelupaxaproject.org>,MIT,77478,Scan hosts for open TCP ports and report their state
+2026-12-30T14:31:59Z,rustify-server,6.3.0,Pablo Soage,GPL-3.0-only,112053269,Rustify's server: your music player in a browser
+2026-12-30T14:32:10Z,qwell,0.0.3,Bayram Kotan,MIT,1360604,"The one-dimensional Schrödinger equation in an infinite well: eigenstates, potential barriers, tunnelling and energy bands — solver, CLI and desktop app"
+2026-12-30T14:35:20Z,sylphd-bin,0.12.0,"Thomas Roder, Abrinca Genomics",AGPL-3.0-or-later,13051835,"The sylphd-client binary (native command line client for a sylphd server), packaged as a wheel."
+2026-12-30T14:35:45Z,sylphd,0.12.0,"Thomas Roder, Abrinca Genomics",AGPL-3.0-or-later,361140,A long-running sylph server and its command line: a pure-Python wrapper around the native sylphd-client.
+2026-12-30T14:41:01Z,tqenergymanager,4.1.0,stieler .IT,,22013,"Client for TQ-Automation Energy Manager 100, 210, 300 and 420 JSON API"
+2026-12-30T14:41:17Z,local-clickup-mcp,0.2.0,,MIT,516241,Local MCP access to ClickUp's complete public API catalog
+2026-12-30T14:41:56Z,burnish-client,0.2.5,,MIT,8648225,Python ctypes SDK for Burnish over the native TLS libburnish_client C ABI
+2026-12-30T14:42:31Z,pydoll-cloudflare,0.1.0rc1,,MIT,34427,Sync and async PyDoll navigation with checked HTTP status and optional Turnstile interaction.
+2026-12-30T14:43:25Z,detra-auth,0.1.0,David Thapa <david.thapa.2005@gmail.com>,MIT,50449,Deterministic Runtime Authorization for AI agents. A pure-function kernel that decides what an agent can do — no AI in the loop.
+2026-12-30T14:43:36Z,masstamilan-mcp,0.1.1,Hirthik Balaji C,MIT,36944,"MCP server to search, browse, and download Tamil songs and albums from masstamilan.dev"
+2026-12-30T14:43:58Z,aimika-bridge,1.2.0,,MIT,166032,威芯米 AI 米卡 Python SDK：点亮 OLED、放音乐、读传感器、等按键
+2026-12-30T14:44:19Z,singopt,0.4.0,,MIT,2215752,SingOpt: Fast and Robust Single-Lens Microlensing Light Curve Optimization
+2026-12-30T14:45:10Z,benchplot,0.1.0,Ramona C. Truta,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",66445,"Zero-dependency, schema-driven <bench-plot> Web Component and Pydantic V2 contract for slicing, plotting, and exporting multi-dimensional benchmark cubes."
+2026-12-30T14:45:52Z,igvplot,0.1.2,Yecheng,MIT,2634390,"IGV-style BAM read pileup, coverage, gene-feature and base-modification plots in matplotlib, built on pysam and dna_features_viewer."
+2026-12-30T14:49:01Z,graphsql,0.1.1,Pavel Groshev,MIT,77902,Compile Strawberry GraphQL selections into SQLAlchemy queries and map results to typed objects
+2026-12-30T14:50:01Z,llm-cloud-batch,0.0.1,Orlin Corea,Apache-2.0,26933,"Run LLM batch inference on Amazon Bedrock from pandas DataFrames: JSONL generation, S3 upload, parallel job splitting, dry-run cost estimates, and progress tracking."
+2026-12-30T14:50:12Z,astrafit,1.4.2,"Zehao Jin, Mohammad Ali-Dib, Benjamin Davis",MIT,6652004,"Linear and nonlinear regression with multiple predictors, measurement errors and intrinsic scatter"
+2026-12-30T14:57:17Z,prozesswerk,0.2.0,"""martin f. krafft"" <prozesswerk@pobox.madduck.net>",,969017,A human-in-the-loop process coordination engine
+2026-12-30T14:58:05Z,platmia,0.1.1,Platmia,MIT,55216,SDK oficial de la API de Platmia: cobra en terminales de pago (POS) con una sola integración.
+2026-12-30T14:59:34Z,greencert,0.1.0,Yifan Zhang,MIT,503055,"Certified causality auditing, minimum error-inflation bounds, and causal projection for correlated multi-orbital Matsubara Green's functions"
+2026-12-30T14:59:37Z,clona,0.3.0,Clona <support@clonahq.com>,MIT,75558,Zero-dependency Python SDK for the Clona isolated Linux sandbox API
+2026-12-30T14:59:52Z,emvqr-kit,0.1.0,,MIT,17569,"Parse, validate and build merchant-presented payment QR payloads (EMV QRCPS MPM). No dependencies."
+2026-12-30T15:00:29Z,eternitas,0.1.0,Eternitas LLC <support@eternitas.ai>,MIT,50260,"Official Python SDK for Eternitas, the independent identity authority for AI agents: passport lookup, trust checks, and offline EPT verification with revocation (CRL) checking."
+2026-12-30T15:00:31Z,eternitas-mcp,0.1.0,Eternitas LLC <support@eternitas.ai>,MIT,12846,"MCP server for Eternitas, the independent identity authority for AI agents: check a passport, read its Integrity Index, search the registry."
+2026-12-30T15:00:34Z,topology-optimization,0.5.0,William Hunter,,59053,Topology optimization with Python
+2026-12-30T15:03:09Z,rta-harness,1.0.0,,MIT,49039,"Config-driven agent orchestration with Copilot, Ollama and MCP tools."
+2026-12-30T15:03:20Z,review-lens,0.1.0,Aldio Lisafron,Apache-2.0,75809,Deterministic Indonesian-first review clustering and reporting toolkit
+2026-12-30T15:03:21Z,wbspn,0.1.0,Alex <alex@puer-robustus.eu>,,50976,CLI tool to interact with the Wayback Machine's SPN2 API
+2026-12-30T15:05:54Z,inklint,0.1.0,emiribrahimm,MIT,135065,"Artifact-agnostic, zero-browser visual-geometry and pagination linter for compiled PDFs, SVGs, and Matplotlib figures."
+2026-12-30T15:06:40Z,rail0-sdk,0.2.0,,MIT,167809,Python SDK for the RAIL0 stablecoin payment gateway
+2026-12-30T15:07:03Z,eventstack,0.1.0,,,16435,A modular Python framework for MQTT and WebSocket applications
+2026-12-30T15:07:03Z,crossfireai,0.1.0,Kannan Dharmalingam,MIT,28844,"Structured multi-agent LLM debate: agents argue, a judge decides."
+2026-12-30T15:07:27Z,pkpdiff,0.0.1,YOUR NAME,Apache-2.0,10430,"Placeholder for pkpdiff, differentiable population PK/PD modelling in PyTorch. First release planned for early 2027."
+2026-12-30T15:08:05Z,mintme-api,1.0.0,MintMe,MIT,438734,"Official MintMe API library for Python: live prices, order books, candles, trading, wallet and token creation"
+2026-12-30T15:09:12Z,pyfock-gui,0.1.0,Manas Sharma,MIT,1314092,Graphical interface for PyFock: interactive Gaussian-basis DFT calculations on your own computer
+2026-12-30T15:09:25Z,opengams-fast,0.7.0,,MIT AND ISC AND Zlib AND LGPL-3.0-or-later,23959769,Optional whole-program engine for OpenGAMS
+2026-12-30T15:09:45Z,starlightsearch-workflows,0.1.0,Starlight Search,MIT,50703,Python client for the Pulsar Workflows run API.
+2026-12-30T15:11:19Z,pyantt-binary,0.3.0,,,56486510,Vendored antt binary payload for pyantt[binary]
+2026-12-30T15:12:05Z,fma-exact,0.2.0,Yifan Zhang,MIT,1579862,"Globally certified discrete synthesis of native low-precision FMA polynomial programs (BF16, FP16, OCP FP8)"
+2026-12-30T15:12:47Z,agent-boundary-guard,0.1.0,Andrew Jerry,Apache-2.0,62079,AST-enforced architectural import boundary guardrails for AI coding agents.
+2026-12-30T15:13:55Z,audit-gated-holdout,0.1.0,Andrew Jerry,Apache-2.0,68795,"Capability-token holdout isolation, fsync hash-chained audit logs, non-bypassable promotion gates, and fail-closed kill switch for autonomous evaluation loops."
+2026-12-30T15:14:09Z,bugcrowd-mcp,0.1.0,Andrew Jerry,Apache-2.0,115710,Async FastMCP server for the Bugcrowd REST API with strict ID validation and optional read-only mode
+2026-12-30T15:14:14Z,uiforge-connect-mcp,0.1.0,Prathap Pandian <mprathappandian@gmail.com>,MIT,30561,Universal UI Components MCP Server - Domain-agnostic interactive visualizations through MCP Apps
+2026-12-30T15:15:00Z,auto-mas-azas-adapter,0.1.0,AzurAssistant,GPL-3.0-only,102041,在 AUTO-MAS 中运行蔚蓝助手的一条龙任务组，查看每项耗时及执行结果。
+2026-12-30T15:15:00Z,fury-rgb,0.1.0,,MIT,11281,Lightweight Linux CLI controller for Kingston FURY Beast/Renegade DDR5 RGB
+2026-12-30T15:15:22Z,axlp-server,1.0.0,"""DDOK Inc."" <contact@ddok.ai>",Apache-2.0,18222876,"AXLP 서버 번들(Next standalone + 서버 실행 파일) — `uvx ""axlp[server]""` 가 함께 설치한다"
+2026-12-30T15:15:27Z,axlp,1.0.0,"""DDOK Inc."" <contact@ddok.ai>",Apache-2.0,387806,AXLP(AX Learning Platform) — 실시간 강의·실습 학습 지원 플랫폼 CLI
+2026-12-30T15:15:49Z,arc56-generated-rakha-d6722792,1.2.2026072010,rakhargo,,22570,Generated ARC-56 Algorand smart-contract clients for rakhargo/event_ticket.
+2026-12-30T15:16:53Z,arc56-generated-ramch-cdff6406,1.2.2026072010,Ramcharan1706,,19369,Generated ARC-56 Algorand smart-contract clients for Ramcharan1706/LedgerSeal.
+2026-12-30T15:17:57Z,arc56-generated-ramch-9c937aad,1.2.2026072010,Ramcharan1706,,17391,Generated ARC-56 Algorand smart-contract clients for Ramcharan1706/Pit-Crew.
