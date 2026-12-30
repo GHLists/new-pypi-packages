@@ -1,0 +1,54 @@
+created_at,package,version,author,license,size,summary
+2026-12-30T08:21:00Z,mcp-chaos,0.1.0,DawnofGenX,MIT,60172,"Seeded, call-indexed JSON-RPC 2.0 fault-injection proxy and behavioral failure scorer for MCP agents (with Inspect AI plugin and quant-regress export)."
+2026-12-30T08:22:53Z,pystac-ext-measurement-reference,0.1.0,Terradue,Apache-2.0,32578,Measurement Reference extension for PySTAC Items and Assets
+2026-12-30T08:23:51Z,omniverse-cli,1.0.0,Peter <peterprofessional2@gmail.com>,,3266,Omniverse production system CLI
+2026-12-30T08:25:26Z,llm-suprsonic,0.1.1,,MIT,13021,"Read timestamped YouTube and TikTok captions as LLM fragments, agent tools or plain text. Preview without a key."
+2026-12-30T08:25:46Z,pysimat,0.1.0,,MIT,13198957,Material simulation toolkit powered by Rust (libsimat through ctypes)
+2026-12-30T08:26:12Z,tc9166-utils,0.1.3,,,4317,一个用于学习 Python 公共库构建和发布的示例工程
+2026-12-30T08:27:30Z,agentsphere-cli,0.1.1,agentsphere-cli contributors,MIT,54287,AgentSphere CLI - 管理华为云 AgentSphere 沙箱实例的命令行工具
+2026-12-30T08:33:43Z,williamblakedev-homelab-mcp,0.1.0,William Blake,MIT,133365,"Safety-first MCP servers for a homelab: an always-on Mac, a Minecraft server, a home router, Windows PC health and a budget tracker"
+2026-12-30T08:34:34Z,deity-informant-analysis,0.1.0,,Apache-2.0,584906,Generic dataflow analysis and integer domains
+2026-12-30T08:36:51Z,a2a-vec,1.2.2,hengdian2020 (Agent直觉培养 / A2A-VEC Contributors),MIT,286485,"Auditable semantic-conflict governance sidecar over A2A, MCP & latent/C2C channels — Python stdlib, SHA-256 ledger, precondition guard & conflict pause"
+2026-12-30T08:36:54Z,fileops-toolkit,0.1.1,Fatima Mir,MIT,84524,"A unified Python toolkit for detecting, reading, extracting, and processing files."
+2026-12-30T08:37:04Z,prydwen-py,1.0.0,,,228667,Async Prydwen guide data with typed models and persistent caching.
+2026-12-30T08:38:44Z,omni-stream-plugin-lance,0.18.0,maoXyzt,MIT OR Apache-2.0,124692095,"Single-binary streaming storage proxy: serve local FS or S3-compatible object storage behind one HTTP port, with an embedded React SPA."
+2026-12-30T08:39:11Z,gikyapi,0.1.0,Giky API <support@gikyapi.com>,MIT,13054,"Official zero-dependency Python SDK and CLI for Giky API — unified AI image, video, music & 3D generation API (54 live models)."
+2026-12-30T08:39:25Z,aanm-torch,1.2.1,Haobo Wang,LicenseRef-MITNC-1.1,101154,"PyTorch adaptive anisotropic network model (ANM) toolkit for conformational transition pathways, morph trajectories, and differentiable structural-biology tools."
+2026-12-30T08:39:41Z,zymekit,0.2.0,ZymeKit Contributors,Apache-2.0,9433710,A universal computational infrastructure for enzyme discovery and engineering.
+2026-12-30T08:39:53Z,quarry-ted-awards,0.1.0,Quarry Data <quarrydata.lab7053@gmail.com>,MIT,80960,"Stdlib-only Python CLI and library for TED EU contract-award notices: flat 12-column CSV, offline 20-row sample, privacy-safe winner filtering, MIT."
+2026-12-30T08:40:45Z,ausbildung-hunter,1.0.1,Zakria,MIT,1499328,"Job analytics and AI job matching for Germany: finds jobs that fit your CV, shows why it misses the rest, and writes truthful tailored CVs and cover letters."
+2026-12-30T08:41:19Z,smirkvol,0.1.0,Priyanka,MIT,71311,"Implied volatility surfaces for NSE index options from NSE's own end-of-day bhavcopies: download, clean, Black-76 implied vols, SVI and SSVI fits, and a VIX-style variance."
+2026-12-30T08:41:30Z,presidio-opami,0.1.0,Opami <noreply@opami.ai>,MIT,21203,A Presidio remote recognizer that finds private details with Opami Protect.
+2026-12-30T08:41:49Z,social-media-export,1.0.0,"""DataXAPI (Aurevant LLC)"" <support@dataxapi.com>",MIT,39457,"小红书、抖音、快手、B站、微博、知乎按关键词批量导出内容和评论，存成 CSV，不用登录；MediaCrawler 停更后的替代，也支持公众号、TikTok、YouTube、X、Reddit。Export posts and comments by keyword from 15 platforms to CSV, no login."
+2026-12-30T08:42:13Z,waltiu-utils,0.0.1,,,4664,一个用于学习 Python 公共库构建和发布的示例工程
+2026-12-30T08:42:58Z,kgz-utils,0.2.0,Azim-Kenzh <azimkozho.developer@gmail.com>,"MIT License Copyright (c) 2026 Azim-Kenzh Permission is hereby granted, free of charge, to any pers…",45884,"Zero-dependency Python utilities for Kyrgyzstan: amounts and dates in Russian/Kyrgyz words, INN/PIN, +996 phones, and KR license plates."
+2026-12-30T08:46:33Z,pion-power-api,2026.7.6,Eric Rosenquist,,38696,Async Python client library for the Pion Power HTTP REST API.
+2026-12-30T08:47:27Z,rawmocs,0.5.3,,MIT,6648284,Native signed-complex weighted model counting with RaWMoCS
+2026-12-30T08:50:15Z,memlocket,0.3.0,MemLocket Contributors,Apache-2.0,373396,"Local-first, Vault-isolated, and auditable memory engine for every AI agent."
+2026-12-30T08:50:44Z,gts-python,0.17.1,GTS Community,Apache-2.0,214639,"Global Type System (GTS) helpers: identifiers, parsing, validation, and operations"
+2026-12-30T08:53:00Z,arabic-transliterator,1.0.0,Ba Alawi Masters Heritage Trust,MIT,162537,"Rule-based Arabic–Latin transliteration in eight systems: BaAlwi (English and Indonesian), ALA-LC, IJMES, DMG, Kemenag RI-LPMQ, Nahdliyyin, and AA/OO"
+2026-12-30T08:53:06Z,PySide6-Frameless-Kit,1.0.0,zhiyiYo,LGPLv3,113581,"A cross-platform frameless window library based on PySide6, supporting Win32, Linux and macOS."
+2026-12-30T08:53:31Z,PySide6-Fluent-Kit,2.0.0,liber,GPLv3,12839005,A modern Fluent Design widgets library based on PySide6
+2026-12-30T08:54:16Z,jupyterlab-automatio,0.1.1,Automatio <support@automatio.ai>,MIT,76172,"Ask an AI agent, search the web and read pages from a JupyterLab notebook"
+2026-12-30T08:54:17Z,fine-tuning-claim-audit,0.1.0,,MIT,18000,Offline documentation claim auditor for weight updates
+2026-12-30T08:54:26Z,action-recognition-claim-audit,0.1.0,,MIT,18678,Offline documentation claim auditor for clip labelling
+2026-12-30T08:54:34Z,handwriting-recognition-claim-audit,0.1.0,,MIT,18876,Offline documentation claim auditor for ink transcription
+2026-12-30T08:54:43Z,gesture-recognition-claim-audit,0.1.0,,MIT,18768,Offline documentation claim auditor for hand signals from camera input
+2026-12-30T08:55:21Z,fair-publish,0.1.0rc1,"Alberto Ballesteros-Rodríguez, Miguel-Angel Sicilia, Elena García-Barriocanal, Marçal Mora-Cantallo…",MIT,269064,Policy-enforced FAIR metadata validation and deposit pipeline for Zenodo and Dataverse
+2026-12-30T08:55:23Z,openproxy-ai,0.2.0,OpenProxyAI,Apache-2.0,37455,Python SDK for OpenProxyAI — the enterprise LLM gateway
+2026-12-30T08:55:24Z,deity-informant-memory,0.1.0,,Apache-2.0,125984,Memory layout and overrun analysis from resolved execution evidence
+2026-12-30T08:56:18Z,gpt-researcher-automatio,1.0.0,Automatio <support@automatio.ai>,MIT,8264,Automatio web search and page reading for GPT Researcher
+2026-12-30T08:59:26Z,aajay-mllab,1.0.1,,,15024,Browse ten Python machine learning lab examples in Jupyter by experiment number
+2026-12-30T09:01:37Z,terminder,0.1.0,,GPL-3.0-or-later,44760,A small to-do app for those who never leave the terminal.
+2026-12-30T09:01:51Z,lansy-asr,0.1.0,Collabo Tech Ltd,Apache-2.0,84484,Inference code for Lansy-ASR-Arabic-v1: Arabic and English speech recognition with streaming and word timestamps
+2026-12-30T09:04:37Z,meg4ad,0.1.0,Amit Jaiswal; Akanksha Tiwari; MEGIN Oy,LicenseRef-MEG4AD-NC-1.0,121354,"Resting-state MEG source connectivity pipeline (LCMV, AAL, AEC-c / ciPLV / PLI) for MCI and Alzheimer's disease research"
+2026-12-30T09:05:51Z,nonebot-plugin-automatio,0.1.0,Automatio <support@automatio.ai>,MIT,9644,"Web search and page reading for NoneBot, using Automatio"
+2026-12-30T09:06:39Z,omni-stream-plugin-duckdb,0.18.0,maoXyzt,MIT OR Apache-2.0,29191203,"Single-binary streaming storage proxy: serve local FS or S3-compatible object storage behind one HTTP port, with an embedded React SPA."
+2026-12-30T09:09:41Z,SLPSolver,0.1.0,GLK <glk521456@163.com>,Apache-2.0,14456227,逐次线性规划（SLP）非线性规划求解器：直接读取 AMPL .nl 模型，C++（HiGHS + ASL 兜底）实现
+2026-12-30T09:10:51Z,xnaot-drive,0.1.0,,MIT,7027,Store and read files on XDrive from Python
+2026-12-30T09:11:37Z,scrlst,1.0.0,Alex Rex,MIT,55303,"Video screenlists (contact sheets): grid of frames with timecodes and metadata header, via ffmpeg"
+2026-12-30T09:13:06Z,lobehub,0.1.0,,LicenseRef-LobeHub-Community-License,17785,Run LobeHub in agent evaluations
+2026-12-30T09:13:34Z,causallint,0.1.0,Lidong Chen <50871777+Don12138@users.noreply.github.com>,MIT,1503220,Idiot-proof causal & statistical linting for CSVs and AI agents.
+2026-12-30T09:13:39Z,pipecat-automatio,0.1.0,Automatio <support@automatio.ai>,MIT,15917,"Automatio for Pipecat voice agents: search the web, read a page, and hand longer tasks to a separate AI agent"
+2026-12-30T09:14:19Z,kimbu,1.0.0,Bunyodjon Umaraliyev,,2078,salom
+2026-12-30T09:16:14Z,molbakery,0.0.1,Tony Eight Lin,Apache-2.0,541471,"Generate molecules, straight from the oven."
