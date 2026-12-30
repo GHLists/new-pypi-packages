@@ -1,0 +1,43 @@
+created_at,package,version,author,license,size,summary
+2026-12-30T21:20:06Z,py-bdq-qc,1.0.0,,Apache-2.0,618152,Python implementation of the TDWG Biodiversity Data Quality (BDQ) tests
+2026-12-30T21:21:11Z,urireactor,0.1.0.dev0,,Apache-2.0,348107,A durable reactor for URI Bus
+2026-12-30T21:22:04Z,all-cases,1.0.2,Muhammed Zeynalli <bildiris15@gmail.com>,MIT,3363,Generate all possible uppercase and lowercase combinations of a string
+2026-12-30T21:25:03Z,reviewlake,0.1.0,ReviewLake <hello@reviewlake.io>,MIT,25423,"ReviewLake Python SDK: Google reviews API, Tripadvisor, Booking.com and 50+ review sites in one format"
+2026-12-30T21:25:25Z,paintvid,0.1.1,mayank <mayankchoudharysept17@gmail.com>,,72869,"Structured, script-driven video generator with animated technical diagrams"
+2026-12-30T21:25:54Z,py-bdq-workbench,1.0.0,,Apache-2.0,567481,Execution framework for the TDWG Biodiversity Data Quality (BDQ) tests on Darwin Core data
+2026-12-30T21:28:56Z,spectre-net,0.4.2,EthicSyber,MIT,365981,"Simulate realistic networks and devices in pure Python, for any project."
+2026-12-30T21:29:28Z,ocotillo-css,0.2.0,,MIT,22571,Compose CSS as Scheme values and write native stylesheets
+2026-12-30T21:34:13Z,timer-tui,0.1.0,,MIT,398853,A cute little terminal timer with a companion
+2026-12-30T21:34:31Z,xtarwall-sdk,0.1.0,Xtarwall,Apache-2.0,26234,"Client for the Xtarwall public API: start a check, read findings and mute them. Standard library only."
+2026-12-30T21:35:40Z,flyby,0.2.1,,Apache-2.0,235292,"Tumor genome, expression and immune profiling from partial or paired evidence"
+2026-12-30T21:36:31Z,pratfall,0.1.0,Gaurav Sood,MIT,23454,"Zero-dependency, privacy-safe GitHub Issue crash reports with structural data context for Python packages"
+2026-12-30T21:41:20Z,factwarden,0.3.1,,MIT,99424,"Measure each fact with a command, then check every file, PDF, live page and GitHub profile that repeats it."
+2026-12-30T21:41:39Z,sortie-kit,1.0.0,,MIT,536816,Give your coding agent's work a second opinion from an agent that can actually run it.
+2026-12-30T21:42:13Z,bmw-vin-decoder,0.1.0,Anton Timashev <timconcern@ya.ru>,MIT,30802,"Zero-dependency BMW, MINI, Rolls-Royce, and BMW Motorrad 17-character VIN decoder (ISO 3779, WMI, plants, Typschlüssel models, and factory S-codes)."
+2026-12-30T21:42:41Z,rastropy,0.13.0,,BSD-3-Clause,21244146,"Measured, compatibility-first accelerators for common Astropy workflows"
+2026-12-30T21:43:17Z,cloud639,0.0.0,,Apache-2.0,9873,Reserved for the official 639 Cloud SDK. First release coming soon.
+2026-12-30T21:46:11Z,email-typo,1.0.0,Mailvetted <support@mailvetted.com>,MIT,11333,"Did you mean jane@gmail.com? Suggests the right email address when the domain is mistyped. Offline, no dependencies."
+2026-12-30T21:46:18Z,bounce-reason,1.0.0,Mailvetted <support@mailvetted.com>,MIT,28562,"Explains SMTP bounce messages: the code, whether to remove the address (hard bounce) or retry, and how to fix it. Offline."
+2026-12-30T21:46:46Z,ResidueComp,2026.12.31,,,1260727,Exact pair counting and sparse search for amino acid compositions
+2026-12-30T21:46:51Z,formalrv,0.1.0,"John Zhuoyang Ye, Xiaodi Wu, Jens Palsberg",MIT,42070593,"Write, compile, check and draw fault-tolerant quantum programs"
+2026-12-30T21:47:37Z,variantgate-fastmcp,0.1.0,,MIT,13028,Ask for human approval before a FastMCP server tool runs.
+2026-12-30T21:48:14Z,slideviewer-wsi,0.1.0,,Apache-2.0,852412,Lightweight whole-slide image (WSI) viewer for histology and digital pathology
+2026-12-30T21:50:14Z,fuitometre,0.1.1,Fuitomètre contributors,Apache-2.0,299824,Local-first measurement of residual leaks left by a pseudonymization pipeline.
+2026-12-30T21:50:49Z,resolute-photo,0.0.1,,MIT,4523,Placeholder for the Python client for the Resolute API. The client itself starts at version 0.1.0.
+2026-12-30T21:51:07Z,iltero-schemas,0.1.0,Iltero Team,Apache-2.0,17930652,"Shared contract for Iltero: schemas, canonicalization, assertion compiler and the pinned OPA evaluator"
+2026-12-30T21:52:27Z,sshjobs,0.1.0,Christophe Van Dijck,Apache-2.0,83488,Run Python scripts on another computer over SSH
+2026-12-30T21:53:19Z,smf-openmm,0.1.1,Camilo Tayac,MIT,43517,"Unified GPU-ready magnetic field framework (Lorentz Boris-BAOAB, Diamagnetic Anisotropy, Kelvin Gradient, Faraday) for OpenMM 8"
+2026-12-30T21:54:32Z,openstreet3d,0.1.0,Cyvl and contributors,Apache-2.0,2376241,"Open any US street in 3D: LiDAR, road conditions, signs and street photos"
+2026-12-30T21:55:56Z,analysis-rcs,0.1.0,Md Fahim Anjum,MIT,198839,Load Summit RC+S Device JSON into pandas tables (Python port of Analysis-rcs-data)
+2026-12-30T21:56:27Z,aether-vault-plugin-sdk,1.0.0,Leon Schwarzkopf (Aether Quant),Apache-2.0,45281,"Write plugins for Aether-Vault: migration sources, export destinations and their conformance tests."
+2026-12-30T22:02:57Z,ocotillo-roadrunner,0.1.0,,MIT,138316,Scheme-native HTTP applications and SXML responses for Ocotillo
+2026-12-30T22:05:42Z,webtiktok,0.1.0,,,7450,Python utilities for working with X-signature payloads
+2026-12-30T22:07:55Z,p2gx-schemas,0.1.1,Nico Matentzoglu <nicolas.matentzoglu@gmail.com>,MIT,364269,LinkML schemas and a validator for the HPOA and MAxOA annotation files
+2026-12-30T22:08:22Z,kicad-mcp-bridge,0.1.0,PontusO,MIT,344034,MCP server that gives AI assistants live control of KiCad via the official IPC API
+2026-12-30T22:08:48Z,elpris,1.0.2,,,10259,Command line tool for fetching Danish electricity prices from ElprisAPI
+2026-12-30T22:12:11Z,pyside-hmi,0.1.0,eagleye-china <zdt168@sina.cn>,MIT,17487,"An adaptive cross-device application framework built with PySide6 and QML, automatically detecting desktop, mobile, and tablet."
+2026-12-30T22:14:20Z,nett,0.1.0,,MIT,14359,Rate limits and backoff for polite network clients.
+2026-12-30T22:16:03Z,jaam,0.2.0,,MIT,71424,"Just Another Ai Memory (JAAM) — portable cross-session entity memory for AI agents: PostgreSQL entity graph, structured-English write path, OpenCode plugin + MCP server"
+2026-12-30T22:17:37Z,mcp-mydata-gr,0.1.0,Christophe Mendez,Apache-2.0,359960,"MCP server for Greek e-invoicing on AADE myDATA v2.0.2: build for your licensed provider, or call AADE directly"
+2026-12-30T22:19:45Z,pqprobe,0.0.1,,MIT,2214,Post-quantum cryptography readiness probe from pqprobe.com
+2026-12-30T22:21:08Z,mintplayer-polyglot-std,0.13.0,,MIT,18810,The standard library types that Polyglot (.pg) libraries share in Python
