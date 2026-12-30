@@ -1,0 +1,54 @@
+created_at,package,version,author,license,size,summary
+2026-12-30T17:11:23Z,pg-ocr,2.2.0,loay,Apache-2.0,539190,"Pretty Good OCR: pure-CPU Apache-2.0 ONNX OCR (21–54 MB, zero PyTorch) across 20+ scripts with layout analysis, reading-order reasoning, HTML5 tables, and LaTeX formulas."
+2026-12-30T17:19:32Z,afterq,0.2.0,,MIT OR Apache-2.0,2257594,"Post-quantum envelope encryption for files and messages with ML-KEM and X-Wing (experimental, unaudited)"
+2026-12-30T17:21:03Z,bromate-sdk,0.1.0,,MIT,57618,"Work in the browsers of the people in your Bromate workspace, from your own programs"
+2026-12-30T17:21:29Z,mt-code,0.1.0,ArsenMiq,MIT,270861,"Analyze, diagnose, and question a code repository without modifying it"
+2026-12-30T17:23:42Z,bank-exchange-rates,1.0.0,AllRatesToday <info@allratestoday.com>,MIT,120904,"Bank exchange rates API for Python: live buy and sell rates from 1,223 commercial banks in 124 countries (TT, cash and card boards), with spread and the official central bank rate. Zero dependencies."
+2026-12-30T17:23:44Z,p4py,0.1.0rc2,OMNET Systems,Apache-2.0,184100,"Write packet processors in Python, simulate frames, and compile to P4₁₆"
+2026-12-30T17:24:05Z,nanuquant-blood,0.4.0,Trade Conductor,MIT,811888,NanuQuant with native Blood kernels and Polars fallbacks.
+2026-12-30T17:25:00Z,odoo-addon-pos-blind-session-closing-hr,18.0.1.0.0.2,"Binhex, Odoo Community Association (OCA)",AGPL-3,23331,Keep POS closing amounts hidden when pos_hr is installed
+2026-12-30T17:25:44Z,dcmViewer,0.1.0,Dominic Kuschmierz <dominic@kuschmierz.org>,MIT,37133,View and edit automotive DCM calibration files with Qt
+2026-12-30T17:26:59Z,odoo-addon-pos-restricted-customer-list,19.0.1.0.0.3,"Therp BV, Odoo Community Association (OCA)",AGPL-3,66525,This module will limit the download of customer data to only those customers where this has been specifically requested.
+2026-12-30T17:27:34Z,mongrelkv,1.0.0,,MIT OR Apache-2.0,138439,"Reference Python codec, verifier, and conformance suite for the MongrelKV (.mkkv v1/v2, MHSP, CHSP) open standard"
+2026-12-30T17:27:36Z,mongrelkv-mlx,0.1.0,,MIT,142943,"Mindfall MongrelKV (.mkkv v1/v2), MHSP, and CHSP cache hydration for stock mlx-lm on Apple Silicon"
+2026-12-30T17:41:57Z,xiaomi-cloud-qr,0.1.0,,MIT,20110,Sign in to the Xiaomi cloud with a QR code and list devices with their local tokens
+2026-12-30T17:42:50Z,dubsync,0.1.0,DubSync <support@dubsync.me>,"MIT License Copyright (c) 2026 BEINTOUCH PTE. LTD. Permission is hereby granted, free of charge, to…",31956,"Dub video and audio into 30 languages from Python: upload, quote, approve, download. Official DubSync client."
+2026-12-30T17:43:09Z,isparse,0.1.0,bnu-sys,MulanPSL-2.0,2888032,Native C++/CUDA sparse linear solver toolkit with a Python host Adapter.
+2026-12-30T17:43:15Z,veneer-core,0.0.0,Joe Gaudet,MIT,134747,"The Python core of Veneer: the client of the render sidecar, the state script, islands, and WSGI and ASGI helpers."
+2026-12-30T17:43:19Z,veneer-django,0.0.0,Joe Gaudet,MIT,57247,The Django adapter of Veneer: render an Ember app on the server with the Veneer render sidecar.
+2026-12-30T17:43:23Z,veneer-fastapi,0.0.0,Joe Gaudet,MIT,42827,The FastAPI adapter of Veneer: render an Ember app on the server with the Veneer render sidecar.
+2026-12-30T17:49:35Z,lumopaw,0.0.0,ByteWizards Pte. Ltd.,MIT,3422,Reserved for the official Lumopaw package. The first release is coming soon.
+2026-12-30T17:49:51Z,lumopaw-core,0.0.0,ByteWizards Pte. Ltd.,MIT,3478,Reserved for the official Lumopaw package. The first release is coming soon.
+2026-12-30T17:49:53Z,lumopaw-cli,0.0.0,ByteWizards Pte. Ltd.,MIT,3467,Reserved for the official Lumopaw package. The first release is coming soon.
+2026-12-30T17:49:56Z,lumopaw-workspace-cloud,0.0.0,ByteWizards Pte. Ltd.,MIT,3591,Reserved for the official Lumopaw package. The first release is coming soon.
+2026-12-30T17:50:51Z,yourcall,0.1.0,Sam Zoloth,MIT,123727,A person rules on the taste and design decisions an agent made without being asked
+2026-12-30T17:54:39Z,ovos-skill-emkay-out-loud,0.1.0a2,emkay-voice,Apache-2.0,223109,"Reads Emkay Out Loud, the magazine about Emkay, aloud and shows its pictures. Made for Emkay, works on any OpenVoiceOS"
+2026-12-30T17:55:53Z,opentrain-cli,0.4.0,,Apache-2.0,9702985,"An agent that post-trains open models: give it a goal, and it finds the data, trains the model and ships it."
+2026-12-30T17:56:27Z,starkfield,1.3.0,McCoy Lim,GPL-3.0-only AND MIT AND OFL-1.1,5604764,"Crystal-field levels, spectra and fits for open-shell (4f, 5f, 3d, 4d, 5d) ions"
+2026-12-30T17:56:35Z,investment-office-data,2026.12.30,,,26659835,"Company accounts from SEC EDGAR, as filed. Data only."
+2026-12-30T17:57:27Z,darkflowsim,0.0.2,Bayram Kotan,MIT,21473,"2D toy dark matter N-body simulator: NFW halos, Barnes-Hut gravity, adaptive leapfrog, SPH density, Hubble flow. Library and CLI."
+2026-12-30T17:58:57Z,grain-geo,1.0.0,Anas Hafid,MIT,99199644,"2D geotechnical finite elements: C++20 kernel, Python API"
+2026-12-30T18:00:59Z,vunly,0.2.0,,Apache-2.0,85596,"Vunly client for Python: usage-based billing for AI products. Sandbox only. Sync and async, typed, retries only what is safe."
+2026-12-30T18:02:03Z,gaugenmf,0.2.0,"Laura Jareño, Juan Ferrer-Bonsoms, Angel Rubio",MIT,126363,"Spectral gauge alignment for non-negative matrix factorization (GPU, PyTorch); Python port of the R package gaugeNMF"
+2026-12-30T18:02:32Z,adoption-gate,0.1.0,SuperInstance,MIT,31816,"Adoption gate for model-proposed changes: PARAMS surface authority, hashed INVARIANT blocks, clamp-recording resolve, deterministic mint checks, rejected.jsonl evidence."
+2026-12-30T18:02:36Z,determinism-cert,0.1.0,SuperInstance,MIT,35306,"Claim-classed cross-device consistency certificates (bit-identical or bounded-agreement), shipped as an in-toto predicate plus verifier."
+2026-12-30T18:03:36Z,codeseams,0.1.0,,MIT,6478660,"Find out how lost a newcomer gets in your code, split the big files and prove nothing changed."
+2026-12-30T18:03:54Z,ishanx-helper,1.0.1,,,2265,helper
+2026-12-30T18:05:40Z,scriptc,0.1.1,scriptc <oss@illo.fyi>,,1907,Placeholder package for scriptc.
+2026-12-30T18:06:16Z,bispub,0.0.2,yuvalino,MIT,45668,Check DayZ mods and publish them to the Steam Workshop from the command line
+2026-12-30T18:06:52Z,pywind-css,0.1.0,TitanHold,MIT,877863,Pure-Python rewrite of Tailwind CSS v4 with zero runtime dependencies.
+2026-12-30T18:07:07Z,gridz,0.2.1,,,148693708,"Open, calculate, query with SQL, pivot, filter, sort and save Excel, CSV and .gridz workbooks. No Excel needed. API 0.x: names may still change before 1.0."
+2026-12-30T18:07:28Z,dex-connector-wave,0.2.0,,MIT,120914,Wave connector for Dex Flows
+2026-12-30T18:08:19Z,scraper-check,0.1.0,JDODER260,MIT,119066,"An ""Are you human?"" page for visitors who look like scrapers and AI crawlers, and only for them. For any WSGI or ASGI site."
+2026-12-30T18:08:51Z,bank-sms-ir,0.3.2,Abolfazl Ranjbaran,MIT,35514,"Parse Iranian bank SMS (Mellat, Melli, Saderat, Saman, Blu, Pasargad...) into structured transactions. Offline, zero dependencies."
+2026-12-30T18:09:08Z,dex-connector-wise,0.2.0,,MIT,117059,Wise connector for Dex Flows
+2026-12-30T18:09:27Z,continuous-product,0.1.0,Continuous Product,MIT,37910,"Sends server errors, slow requests and slow queries to Continuous Product"
+2026-12-30T18:10:01Z,flask-scraper-check,0.1.0,JDODER260,MIT,17936,"An ""Are you human?"" page for the visitors of a Flask site who look like scrapers and AI crawlers, and only for them."
+2026-12-30T18:10:53Z,dex-connector-wordpress,0.2.0,,MIT,119629,WordPress connector for Dex Python Flows
+2026-12-30T18:14:07Z,mlkit-core,0.1.0,maran13 <maremianin@gmail.com>,MIT,4388538,Custom implementation of CS229 (and more) ML algorithms
+2026-12-30T18:14:55Z,refactor-time,0.0.1,Quality-time team,Apache-2.0,35366,It's time to refactor your code
+2026-12-30T18:15:02Z,seqe-guard,0.1.0,,MIT,8328,"SeqE-Guard: online closed testing with sequential e-values — simultaneous true-discovery lower bounds (Fischer & Ramdas, arXiv:2407.15733)"
+2026-12-30T18:16:21Z,constellation-eval,1.3.5,TheGalaxy404,MIT,233487,"Constellation: Multi-core invariant-drift, provenance, composure, PII, and divergent-invariant benchmark & deterministic runtime harness"
+2026-12-30T18:18:33Z,python-scriptc,0.1.0,scriptc,,2510,Placeholder package for python-scriptc.
+2026-12-30T18:18:47Z,py-scriptc2,0.1.0,scriptc,,2455,Placeholder package for scriptc.
+2026-12-30T18:18:51Z,scripc,0.1.0,scriptc,,2354,Placeholder package for scriptc.
