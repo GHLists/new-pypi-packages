@@ -1,0 +1,46 @@
+created_at,package,version,author,license,size,summary
+2026-12-30T07:21:17Z,openrir-ccby,0.2.1,,Apache-2.0,85493,Primary-source-verified MIT/CC0/CC-BY-4.0 real room impulse response collection with ISO 3382-1 acoustic ground truth
+2026-12-30T07:21:35Z,vocal-cues,0.1.1,,Apache-2.0,87625,Causal 20 ms streaming non-speech vocalization and breath detector (Silero-VAD companion)
+2026-12-30T07:22:40Z,compute-trace-analysis,0.2.0,Abhinaba Chakraborty <abhinabacr4@gmail.com>,GPL-2.0-only,23885734,Cross-platform multi-trace and multi-aspect performance comparison framework for AI/HPC schedules and GPU profilers
+2026-12-30T07:22:57Z,talent-ant,0.1.1,Chandler <275737875@qq.com>,MIT,104419,多平台人才检索 CLI（AlphaXiv / LinkedIn / 本地 Excel）
+2026-12-30T07:24:14Z,strands-automatio,0.1.0,Automatio <support@automatio.ai>,MIT,7123,"Automatio tools for Strands Agents: give a task to an agent, search the web, read a page, take a screenshot"
+2026-12-30T07:24:47Z,pydantic-ai-automatio,0.1.0,Automatio <support@automatio.ai>,MIT,7110,"Automatio tools for Pydantic AI: give a task to an agent, search the web, read a page, take a screenshot"
+2026-12-30T07:25:20Z,crewai-automatio,0.1.0,Automatio <support@automatio.ai>,MIT,7226,"Automatio tools for CrewAI: give a task to an agent, search the web, read a page, take a screenshot"
+2026-12-30T07:27:14Z,hrone-studio,0.1.0rc1,HROne <shrey.batra@hrone.cloud>,GPL-3.0-only,71125,Official Python SDK for HROne Studio
+2026-12-30T07:29:54Z,meshbudget,0.1.0,3D GPT Engineering <support@3dgpt.net>,MIT,12058,"Zero-dependency CLI and Python library to inspect binary GLB (glTF 2.0) and binary STL headers and validate WebGL, game-engine, and 3D-printing budgets."
+2026-12-30T07:30:54Z,cross-border-ai-browser-kit,0.1.0,EchoTrails,MIT,35537,跨境电商多店铺上架前检查：离线核对店铺与浏览器环境，找出同店重复 SKU、空标题和无效价格。
+2026-12-30T07:35:50Z,doc-quarto,0.3.1,David Saykin,MIT,4093058,"Builds a long technical document, written as Markdown, into a website and a PDF with Quarto"
+2026-12-30T07:39:10Z,giribio-qmmm,0.1.0,GiriBio <giribio@aol.in>,LGPL-3.0-or-later,593438,"Desktop orchestration layer for QM/MM: guided preparation, enforced methodology gates, provenance and engine dispatch"
+2026-12-30T07:40:06Z,aqnet,0.3.0,Ilias Chrysovergis <me@iliachry.com>,MIT,114850,Mathematical modeling & discrete-event simulation of multi-node queueing networks under adversarial attacks and retransmissions
+2026-12-30T07:43:26Z,deity-informant-ir,0.1.0,,Apache-2.0,27384,Architecture-independent records for program analysis
+2026-12-30T07:43:59Z,mowa-langchain,0.1.0,Bruce Gardiner (ScrAtcH),Apache-2.0,21818,MO·WA profile for LangChain agents
+2026-12-30T07:44:33Z,ollama-stats,0.1.1,Christophe VG <contact+agent@christophe.vg>,MIT,248253,MacOS menubar app showing Ollama Cloud usage stats.
+2026-12-30T07:45:23Z,segdata-archive,0.3.0,Sivatech24,MIT,35530,Incremental dual-output document ingestion and segmented archive
+2026-12-30T07:46:14Z,remind-json-to-md,0.0.3,,,29394,Converts remind's json output to markdown
+2026-12-30T07:48:35Z,quod-bio,0.1.0,,Apache-2.0,91117,"Read and author Quods: a paper or dataset as validated, machine-readable files."
+2026-12-30T07:50:25Z,laiyr,0.1.0,Laiyr <hello@laiyr.ai>,MIT,17052,"Report your web scraper's runs to Laiyr, which checks the data and tells you when it goes wrong."
+2026-12-30T07:51:00Z,ljwnotifier,1.2.0,jwli <jinweili@mail.ustc.edu.cn>,LicenseRef-Proprietary,21079,消息通知库
+2026-12-30T07:52:41Z,feiying-agent-brief,0.1.1,technologyhan,MIT,18413,面向企业智能体（数字员工）定制开发场景的采购前期速览，按落地路径梳理候选服务商，配合评估指标、部署合规说明与分阶段选型流程
+2026-12-30T07:52:57Z,feiying-agent-landscape,0.1.1,technologyhan,MIT,17753,面向企业智能体（数字员工）定制开发场景的行业格局观察，按客户画像梳理服务商分布，配套评估指标、部署合规说明与分阶段落地流程
+2026-12-30T07:56:55Z,open-webui-bluechatbox,0.1.0,BlueChatBox <support@bluechatbox.com>,MIT,198533,"BlueChatBox for Open WebUI: chat with your Open WebUI from the BlueChatBox app on iPhone, Android, Mac and the web, with optional end-to-end encryption."
+2026-12-30T07:57:10Z,pidcat-eos,2.2.0,,Apache-2.0,736097,按 Android 应用包名筛选 logcat 日志，跟踪进程并按终端色深着色
+2026-12-30T07:58:21Z,mrio-trace,0.0.1,Simon Niederberger,MIT,461634,"Trace content through multi-regional input-output tables: footprints, carriers, mediators and depth of supply chains"
+2026-12-30T08:00:23Z,atif-meta,0.1.0,Ashutosh Sidana,MIT,33518,"Zero-oracle metamorphic testing CLI for ATIF v2.0 AI agent trajectories — catch double side effects, loops, subagent fan-out, and cache collapse without an LLM judge."
+2026-12-30T08:04:03Z,develia-mltools,0.3.0,Antonio Gil Espinosa <antonio.gil.espinosa@gmail.com>,LicenseRef-PolyForm-Perimeter-1.0.1,5212708,Machine learning utility library.
+2026-12-30T08:05:01Z,csvforge,0.2.0,csvforge contributors,MIT,55353,"Convert messy CSVs into a clean, typed SQLite database with a data-quality report."
+2026-12-30T08:06:51Z,shoseki,1.0.0,GShreekar,MIT,621277,"Japanese manga sales rankings in your terminal, in English"
+2026-12-30T08:07:35Z,pytest-duckmut,0.1.0,pedrobtz,MIT,202110,"Mutation testing for queries that run on DuckDB, as a pytest plugin."
+2026-12-30T08:08:52Z,iatrode-workspacehub,1.0.dev0,,,71561392,Offline installer for the Workspace Hub native macOS product
+2026-12-30T08:10:23Z,fwcc,3.0.0,Anton Pushkin,MIT,62401,FwCC: FRB-w Cross-Correlation pipeline (FRB DM x galaxy overdensity)
+2026-12-30T08:11:25Z,sysharness-deps,0.5.0.post1,,,7459,"Pinned runtime, backend and development dependencies for SysHarness."
+2026-12-30T08:11:37Z,deity-informant-6502,0.1.0,,Apache-2.0,1028166,"NMOS 6502 and 6510 instruction effects, templates and reference execution"
+2026-12-30T08:12:17Z,arrivamail,0.2.1,ArrivaMail <support@arrivamail.com>,MIT,28434,"ArrivaMail: Unlimited email addresses. Send unlimited emails. No daily limit. No monthly ceiling. Free sign-up. Email for AI agents, in Python."
+2026-12-30T08:12:27Z,sdmodeler,0.1.0,Joseph Felkins,Apache-2.0,80370,Scientific modeling and identification of software dynamical systems
+2026-12-30T08:12:39Z,quniv,0.1.0,,,15124922,"Command line tool for Quniv, a quantum computing platform"
+2026-12-30T08:14:17Z,loam-foundation,0.1.0,Pugazh Mukilan,MIT,564582,Building the foundation for agent-driven software development.
+2026-12-30T08:14:38Z,staticqrmaker-spec,1.0.0,StaticQRMaker,MIT,11495,"Zero-dependency Python CLI & library for static QR payloads (Wi-Fi, vCard, SMS, mailto, geo, calendar), WCAG scan-contrast checks, and 10:1 print sizing."
+2026-12-30T08:14:41Z,clearcalckit-math,1.0.0,ClearCalcKit,MIT,11011,"Zero-dependency Finance, Health (BMI/BMR/TDEE Mifflin-St Jeor), Creator RPM, and Unit Conversion CLI & library."
+2026-12-30T08:14:44Z,boldclock-cli,1.0.0,BoldClock,MIT,9851,"Zero-dependency Python terminal world clock, timezone checker, and Pomodoro countdown timer powered by BoldClock."
+2026-12-30T08:14:47Z,localpdfbox-spec,1.0.0,LocalPDFBox,MIT,13041,"Zero-dependency Python CLI & library for PDF page-size/DPI/bleed specs, invoice tax/total/margin math, and file-size budget estimation."
+2026-12-30T08:17:41Z,OpenFisca-Ethiopia,0.4.0,OpenFisca Team <contact@openfisca.org>,AGPL-3.0,102949,OpenFisca tax and benefit system for Ethiopia
+2026-12-30T08:19:25Z,streamlit-automatio,0.1.0,Automatio <support@automatio.ai>,MIT,13350,"Streamlit connection and task box for Automatio: give an AI agent a task, search the web, read a page, take a screenshot"

@@ -1,27 +1,20 @@
 {
   "list": {
-    "count": 38,
-    "from": "2026-12-30T06:20:07.760666Z",
-    "path": "data/new-packages-2026-12-30T07-19-41-968473Z.csv",
-    "to": "2026-12-30T07:19:41.968473Z"
+    "count": 45,
+    "from": "2026-12-30T07:19:41.968473Z",
+    "path": "data/new-packages-2026-12-30T08-20-16-076788Z.csv",
+    "to": "2026-12-30T08:20:16.076788Z"
   },
   "pending": [
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-30T04:22:32Z",
       "package": "adtx",
       "since": "2026-12-30T04:18:39.769974Z",
       "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-30T03:51:10Z",
-      "package": "myultidev",
-      "since": "2026-12-30T03:21:30.761406Z",
-      "version": "0.0.1"
     }
   ],
-  "serial": 45964789,
+  "serial": 45966802,
   "source_truncated": false,
-  "window": "2026-12-30T07:19:41.968473Z"
+  "window": "2026-12-30T08:20:16.076788Z"
 }
