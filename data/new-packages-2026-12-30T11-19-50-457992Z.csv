@@ -1,0 +1,53 @@
+created_at,package,version,author,license,size,summary
+2026-12-30T08:55:50Z,aetos-erp-adapter,0.3.2,,,23441,Connects an on-premise ERP (TallyPrime today) to the Aetos platform. Requires access issued by Aetos.
+2026-12-30T10:20:52Z,cosmoclosure,0.0.1,Arun Kumar Pandey,MIT,28779,"Testing the reliability of reconstructed functions in cosmology: bias, coverage, false alarms and signal recovery on mock data"
+2026-12-30T10:25:13Z,ai-seo,0.1.0,Lucas Vance <research@showinai.com>,MIT,112341,"Open-source zero-dependency AI SEO, Generative Engine Optimization (GEO), and Answer Engine Optimization (AEO) evaluation toolkit for AI search visibility, 4-engine brand citation tracking (ChatGPT,…"
+2026-12-30T10:25:18Z,via54adieahub,0.1.1,Devin Wei <veawho@gmail.com>,MIT,519286,"via54ADIdeahub MCP server: advertising and medical-communication creative case knowledge base with TF-IDF RAG search, exposed as Model Context Protocol tools over stdio"
+2026-12-30T10:25:35Z,rulecosi,0.1.1,J. Obregon,MIT,139442,A machine learning algorithm to combine and simplify rules from classification tree ensembles.
+2026-12-30T10:26:48Z,langin,0.1.0,Kun Lu,Apache-2.0,135146,A corpus library to fetch common data sources such as scientific papers.
+2026-12-30T10:27:27Z,openhub-tui,0.2.1,24KaratAu,MIT,99744,"Terminal discovery hub and package manager for AI coding tools, MCP servers, and agent skills."
+2026-12-30T10:30:49Z,audivane-stems,1.0.0,,,1211911,Separate stereo music into four or six stems with Audivane's native CPU engine.
+2026-12-30T10:33:03Z,pdh-tools,0.1.0a3,Ghodrat Allah Modirian (OTMega),MIT,118905,"Validators and reference reader/writer for PDH, an open format for portable, history-preserving personal knowledge (draft)."
+2026-12-30T10:34:14Z,semantido-mcp,0.1.0,Dragos Crintea <dragos.crintea@semantido.ai>,Apache-2.0,91011,"MCP server for semantido semantic layers: context for agents, plus optional guarded read-only SQL"
+2026-12-30T10:34:27Z,flask-csv-visualizer,0.1.0,S. Karki,MIT,13359,Upload CSV files and explore them as tables and charts.
+2026-12-30T10:35:31Z,effectonce,0.1.0,,MIT,165190,Local-first guard and fault harness for side-effecting Python agent tool calls
+2026-12-30T10:37:13Z,fpc-fastapi,0.1.0,Roger Padrell,,4908,Add your description here
+2026-12-30T10:39:41Z,sec-true-fcf-auditor,0.1.0,Movo Market <hello@movo.market>,MIT,15324,Zero-dependency Python CLI for auditing US stock Headline FCF vs. SBC-Adjusted True Free Cash Flow (ex-SBC) and 10-Year Reverse DCF directly from official SEC EDGAR XBRL filings.
+2026-12-30T10:40:08Z,django-queryset-pagination,0.1.0,,MIT,41914,"Bounded queryset iteration, count budgets and responsive page links for Django"
+2026-12-30T10:40:10Z,hyperliquid-l2-whale-monitor,0.1.0,Movo Market <hello@movo.market>,MIT,13878,"Zero-dependency Python CLI for monitoring real-time Hyperliquid L2 resting whale limit walls, orderbook imbalance %, Open Interest, and 1-hour annualized Funding APR via the public Info API."
+2026-12-30T10:40:17Z,holup,0.2.0,Ashwin Kumar,MIT,406307,Static inspector for GGUF model files: structure checks and chat-template analysis.
+2026-12-30T10:40:33Z,django-record-picker,0.1.0,,MIT,28007,"Searchable, paginated record picker for Django forms"
+2026-12-30T10:40:35Z,django-rule-query,0.1.0,,MIT,25620,Compile typed rules into Django queryset predicates
+2026-12-30T10:40:38Z,django-search-query-language,0.1.0,,MIT,15987,Parse search expressions and match literal text in Django querysets
+2026-12-30T10:42:05Z,robots-ai-check,0.1.0,TechAuditPros <info@techauditpros.com>,MIT,10529,"Check which AI crawlers a website's robots.txt blocks, using the RFC 9309 rules."
+2026-12-30T10:44:33Z,roskva,0.1.0rc2,M. Amin Safavi,Apache-2.0,4567534,Observe ROS 2 Lyrical with a bundled native OpenTelemetry agent
+2026-12-30T10:49:14Z,unsouped,0.1.1,Unsouped Contributors,"MIT License Copyright (c) 2026 Unsouped Contributors Permission is hereby granted, free of charge,…",48423,Official Python SDK (sync & async) for the Unsouped v1 API — European web data and Markdown API for AI. Pay only for usable pages.
+2026-12-30T10:49:45Z,langchain-unsouped,0.1.1,Unsouped Contributors,"MIT License Copyright (c) 2026 Unsouped Contributors Permission is hereby granted, free of charge,…",16652,Standalone LangChain document loader and tools for Unsouped — European web data and Markdown API for AI.
+2026-12-30T10:49:46Z,llama-index-unsouped,0.1.1,Unsouped Contributors,"MIT License Copyright (c) 2026 Unsouped Contributors Permission is hereby granted, free of charge,…",15719,Standalone LlamaIndex reader and tool spec for Unsouped — European web data and Markdown API for AI.
+2026-12-30T10:53:00Z,reprova-cli,0.1.0a1,Priyanshu Gupta,MIT,374824,"Reproduce bugs and verify changes in Python, JavaScript, TypeScript, Go and Java."
+2026-12-30T10:54:08Z,fifty-rag,0.2.0,fifty.dev,MIT,189289,"Plug-and-play RAG pipeline: load, chunk, embed, store, search and rerank documents, with citations."
+2026-12-30T10:54:13Z,pytest-automatio,0.1.0,Automatio <support@automatio.ai>,MIT,6196,"pytest fixtures for Automatio: read a live page as Markdown, take a screenshot, search the web or run an AI agent task from a test"
+2026-12-30T10:54:20Z,zoho-terminal,0.2.0,Leon Kasdorf,MIT,427213,Keyboard-driven terminal interface for Zoho Books and Zoho Expense. Not affiliated with Zoho.
+2026-12-30T10:54:25Z,lektor-automatio,0.1.0,Automatio,MIT,7435,Lektor plugin for Automatio: read a web page as Markdown or take its screenshot while the site builds
+2026-12-30T10:54:30Z,taiko-mapping-mcp,0.1.0,okaerialice,MIT,124254,MCP server and CLI for agent-assisted osu!taiko beatmap authoring (offline .osu toolchain)
+2026-12-30T10:56:07Z,strata-erisa5500-screener,1.0.0,Strata Data LLC,MIT,1030060,Offline Bloom screen of US EINs against the public DOL/ERISA Form 5500 large-plan index
+2026-12-30T10:56:18Z,strata-gleif-lei-screener,1.0.0,Strata Data LLC,MIT,1030040,Offline Bloom screen of LEIs against a GLEIF relationship/parent-consolidation index
+2026-12-30T10:56:23Z,strata-osha-enforcement-screener,1.0.0,Strata Data LLC,MIT,1030181,Offline Bloom screen of US EINs against public OSHA/EPA enforcement records
+2026-12-30T10:56:28Z,strata-uk-epr-screener,1.0.0,Strata Data LLC,MIT,1029984,Offline Bloom screen of UK company numbers against UK waste/EPR/insolvency records
+2026-12-30T10:56:46Z,yapayzannet-csv-report-reconcile,0.1.0,YapayZannet contributors,MIT,16285,"Local CSV report reconciliation by record ID, group membership and exact decimal totals"
+2026-12-30T10:56:51Z,sof-kernel,0.1.0,"Sai Rishi Gangarapu <sairishigangarapu@gmail.com>, Narendra Kanchi <kanchinarendra07@gmail.com>",MIT,61987,"Formal Semantic Kernel, @sof.gate SDK, and MCP Guardrail Server for AI Knowledge and Software Factories"
+2026-12-30T10:58:11Z,tile-sdk-python,0.11.1,Gregory Gaudin,0BSD AND Apache-2.0 AND BSD-3-Clause AND MIT,13203012,"Python bindings for the Tile SDK: desktop applications with windows, forms and plots"
+2026-12-30T11:02:05Z,epubchecker,5.4.0,Hajime Nakagami,BSD-3-Clause,109745,A Python EPUB 3 and EPUB 2 validator compatible with EPUBCheck 5.4.0
+2026-12-30T11:03:43Z,wpxmcp,2.1.4,wpxmcp contributors,MIT,1426875,"MCP server for managing self-hosted WordPress sites: content, SEO, security, profiling, plugins, themes, WP-CLI and SQL. Multi-site."
+2026-12-30T11:04:39Z,blue-silence,0.1.0,,Apache-2.0,624248,Local agent control harness with scoped approvals and independent execution evidence
+2026-12-30T11:05:41Z,chromia,0.2.0,Yury Fedoseev,LicenseRef-MITNC-1.1,109507724,"Chromia — stealth headless browser engine in Rust (Python bindings) — real HTML/CSS/DOM/JS, own BoringSSL TLS, native fingerprint, no Chromium"
+2026-12-30T11:08:34Z,mica-mcp,1.0.0,科秒智创科技 <support@krmeow.com>,MIT,5018,米卡 Mica：微信公众号 MCP 发布服务，让 AI 自动生成封面和配图、排版，一键存进公众号草稿箱
+2026-12-30T11:10:34Z,sublatch,0.1.1,Bomatoo,MIT,33922,One-shot subtitle fetcher and audio-sync engine for mpv and local media.
+2026-12-30T11:11:13Z,multifloat,3.0.0,Ivan K. (Simple Rose),AGPL-3.0-only OR LicenseRef-MF-Commercial,33234482,"MultiFloat (MF, BSMF): integer number formats for low-precision inference and exact integer kernels for them"
+2026-12-30T11:12:11Z,orochi-sandbox,0.23.0,,MIT,78829337,"Run Python code that you do not trust, such as the code of an AI agent, in a sandbox without containers"
+2026-12-30T11:13:21Z,openfiliate,1.1.1,OpenFiliate,MIT,16788,"Official Python Server SDK for OpenFiliate — Web Affiliate Links, Mobile Creator Promo Codes & Double-Entry Payouts"
+2026-12-30T11:14:26Z,reviewer0,0.1.0,Chen7514,MIT,235163,"Zero-API-key, local-first deterministic manuscript & report auditor. Let Reviewer 0 roast your draft before Reviewer 2 does."
+2026-12-30T11:14:47Z,srtar,0.2.0,Saif Fikry <santadisx@gmail.com>,MIT,26073,"Clean, shift and inspect SRT subtitle files from the command line."
+2026-12-30T11:15:00Z,variantgate-mcp,0.1.0,,MIT,11600,Connect a stdio MCP client to the VariantGate human approval inbox.
+2026-12-30T11:16:52Z,gikyapi-langchain,1.0.0,Giky API <support@gikyapi.com>,MIT,9401,"LangChain tools & agent integration for Giky API (gikyapi.com) — generate AI videos, images, 3D assets, and music across 54 live models."
+2026-12-30T11:19:29Z,portus-pay-fees,0.1.0,Portus Payment Ops,MIT,14607,"Zero-dependency Python calculator and CLI for digital-product payment fees (Whop, Stripe Managed Payments, Paddle, Shopify, Lemon Squeezy 2027 shutdown, Gumroad, Patreon)."
