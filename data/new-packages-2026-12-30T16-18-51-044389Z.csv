@@ -1,0 +1,53 @@
+created_at,package,version,author,license,size,summary
+2026-12-30T15:18:33Z,stadia,0.1.0,Alexander Tarashansky <alec@openevidence.com>,MIT,2595256,"Universal zero-tuning genomic DNA read aligner across long reads, short reads, and assemblies"
+2026-12-30T15:18:54Z,zenodo-cli-mcp,0.1.0,Moritz Mähr,AGPL-3.0-only,95060,"Create, update, version, and publish Zenodo records from the command line or an AI agent."
+2026-12-30T15:19:01Z,arc56-generated-ranad-26532163,1.2.2026072010,ranadebsaha,,14803,Generated ARC-56 Algorand smart-contract clients for ranadebsaha/algorand-risein.
+2026-12-30T15:19:01Z,quemailer,0.1.1,Rajinsharwar,MIT,26840,Official Python SDK for the QueMailer email API.
+2026-12-30T15:20:20Z,pulsar-workflows,0.1.1,Starlight Search,MIT,50485,Python client for the Pulsar Workflows run API.
+2026-12-30T15:20:27Z,lupaxa-kms-vault,0.1.0,The Lupaxa Project,MIT,30353,List usable AWS KMS keys and encrypt or decrypt data with KMS from the terminal.
+2026-12-30T15:20:38Z,punkt,0.2.0,,MIT,32037127,Dotfiles that live in ~/.config
+2026-12-30T15:21:42Z,indodatakit,0.1.0,wauprianto and IndoDataKit contributors,MIT,1616746,"Parse, validate and join Indonesian data in Python, pandas and CSV files"
+2026-12-30T15:21:55Z,pdf-expunge,0.0.1,pdf-expunge contributors,Apache-2.0,15838,PDF redaction tools. This first release checks whether words are still readable in a PDF; removing them comes next.
+2026-12-30T15:22:03Z,mpl-rs,0.1.0,,MIT OR Apache-2.0,24129215,"High-performance static 2D scientific plotting engine in Rust with GIL-free Python/NumPy bindings (PNG, SVG, PDF)"
+2026-12-30T15:22:06Z,papyrus-tautomers,0.1.0,Olivier J. M. Béquignon,MIT,121129,Fast Sayle-Delany tautomer enumeration and canonicalization with RDKit
+2026-12-30T15:23:22Z,besflash,0.1.1,The besflash contributors,MIT,35644,"Open, cross-platform firmware flasher for Bestechnic (BES) Bluetooth earbuds, with verified device profiles."
+2026-12-30T15:23:44Z,pytest-async-diag,0.1.0,Jason McSwain,Apache-2.0,93465,"Unified async lifecycle hygiene, event-loop diagnostics, and cancellation fault injection for pytest."
+2026-12-30T15:25:08Z,rtljet,0.1.0a1,RTLJet Contributors,Apache-2.0,164004,GPU-Accelerated Batch RTL Simulation & Python-Native Parallel Verification Engine
+2026-12-30T15:25:36Z,sis-execution-witness,0.1.0,Signal Intelligence Systems Ltd,Apache-2.0,36045,Local cooperative Python code-entry evidence for trusted Python scripts
+2026-12-30T15:26:29Z,foxdali,0.1.0,,Apache-2.0,199222,"Foxtron DALI converters (DALI2net, DALInet over TCP; DALI232, DALIusb over a serial port), on top of python-dali"
+2026-12-30T15:26:38Z,gluetun-recon-mcp,0.1.0,Andrew Jerry,Apache-2.0,136065,Containerized security reconnaissance MCP orchestrator bound to a Gluetun VPN killswitch with strict argument validation and subprocess exit-code tracking.
+2026-12-30T15:27:50Z,spanlock,0.1.1,Spanlock <info@spanlock.app>,Apache-2.0,108909,"Spanlock Python SDK: Deterministic Runtime Action Gate, Durable HITL Approvals, Kill Switch, and EU AI Act Audit Vault for Production AI Agents"
+2026-12-30T15:28:05Z,sis-live-check,0.2.0,Signal Intelligence Systems Ltd,Apache-2.0,163066,Project-local Python test evidence for Codex and Claude Code (free beta)
+2026-12-30T15:28:23Z,baler-engine,0.0.0,,Apache-2.0,2768,Name reservation for Baler (baler-engine) - model-agnostic compress-then-correct inference engine.
+2026-12-30T15:28:51Z,qvx-search,0.1.1,,MIT,75063,"100% local, privacy-first semantic file and screen memory engine"
+2026-12-30T15:29:15Z,beforewear,0.2.0,"Algorithmic Labs, LLC",Apache-2.0,145327,"Official Python SDK and CLI for Beforewear: garments, fabrics, designs, on-model mockups, print files, and parametric garment builds"
+2026-12-30T15:29:50Z,pyrecslot,0.14.1,7rikazhexde,MIT,986072,"Schedule screen recordings on Windows, macOS and Linux, then crop and resize them with ffmpeg."
+2026-12-30T15:31:02Z,mailvetted,0.1.0,Mailvetted <support@mailvetted.com>,MIT,20934,"Official Python client for the Mailvetted email verification API: verify addresses, bulk lists, find emails."
+2026-12-30T15:33:21Z,picostpy-cli,0.1.0,,MIT,227942,Live AI token and spend watchdog TUI and local proxy
+2026-12-30T15:33:32Z,tenet-litellm,1.2.2,Tenet Security <support@tenetsecurity.ai>,Apache-2.0,65403,Fail-open Tenet security middleware callback for LiteLLM Proxy
+2026-12-30T15:34:34Z,wimble,0.2.2,,MIT,6287176,"In-process embedded full-text, vector (HNSW/sparse), and aggregation search engine powered by Wimble (Zig)"
+2026-12-30T15:34:46Z,lupaxa-nqueens,0.1.0,The Lupaxa Project,"MIT License Copyright (c) The Lupaxa Project Permission is hereby granted, free of charge, to any p…",15312,A small library and command-line tool that solves the N-Queens puzzle.
+2026-12-30T15:35:20Z,naudi,0.1.0,syvixor,GPL-3.0-only,40071,command-line tool to convert image folders into .cbz archives.
+2026-12-30T15:39:14Z,jorex,0.1.0,,LGPL-3.0-or-later AND Apache-2.0,1060996,"Tokamak equilibria, differentiable MHD timesteps and reduced stellarator models in JAX"
+2026-12-30T15:43:02Z,django-launch-readiness,0.1.0,LaunchYay <directory@launchyay.com>,MIT,28843,"Is this Django site ready for visitors? Checks its settings and its pages as they are served, before and after it goes live."
+2026-12-30T15:43:24Z,agent-guardrails-harness,0.1.0,Maciej Chrzuszcz,MIT,33823,"Deterministic tool-call policy gate, kill switch, and baseline regression eval harness for AI agents."
+2026-12-30T15:43:37Z,layersmith,0.14.0,,MIT,179976,"Look at how Hugging Face language models are built, side by side."
+2026-12-30T15:44:32Z,telluris-clm,4.1.1,Samuel Asumadu Sarkodie <samuel.sarkodie@el99link.com>,Apache-2.0,11871,"Causal-stochastic contaminated land decision science: split-conformal censoring bounds, Tobit inference, and 2D reactive transport PDEs."
+2026-12-30T15:46:47Z,bitweave-ai,0.1.1,Okechukwu Nwaozor <okechukwu@okeymeta.com.ng>,MPL-2.0,404243,"Hardware-agnostic, zero-float, zero-MatMul, O(1)-RAM bitwise neural circuit framework for single-CPU intelligence."
+2026-12-30T15:48:37Z,brawler-client,0.1.0,Daniel Flores Díaz,GPL-3.0-only,110608,Official Python client for the Brawler API
+2026-12-30T15:49:50Z,authzdrift,0.1.1,,MIT,67114,Finds authorization drift: data an app's MCP tools hand to a user that its own REST API refuses.
+2026-12-30T15:50:11Z,ninsaba,0.1.0,AmaraZone,MIT,157907,Open-source coding CLI for any OpenAI-compatible API
+2026-12-30T15:50:42Z,dinrail,0.0.1,ssweber <57631333+ssweber@users.noreply.github.com>,MPL-2.0,16372,"Control panel layouts as code: rails, wire duct and devices, drawn to scale from Python. Companion to ferrule."
+2026-12-30T15:52:00Z,lupaxa-knights-tour,0.1.0,The Lupaxa Project,"MIT License Copyright (c) The Lupaxa Project Permission is hereby granted, free of charge, to any p…",21710,A small library and command-line tool that solves the knight's tour puzzle.
+2026-12-30T15:55:40Z,contextanvil,0.1.0,binaryCoder-101,MIT,195918,"Fits chat history, documents and tools into a strict LLM token budget, and tells you what it kept and why."
+2026-12-30T15:57:19Z,whyflagged,0.5.0,Niall Giblin,MIT AND CC-BY-3.0 AND CC-BY-4.0,7062484,"Measures what could make an AI-music detector flag a file, and explains it. Gives no AI score."
+2026-12-30T15:59:40Z,texprism,0.0.1,Sergiu Deitsch <sergiu.deitsch@gmail.com>,Apache-2.0,10767,
+2026-12-30T16:04:55Z,deeperc-mcp,0.1.0,DeepERC <contact@deeperc.dev>,MIT,23223,Lets your coding agent check a KiCad netlist with DeepERC (deeperc.dev). Free runs only.
+2026-12-30T16:09:27Z,haystack-tribunl,0.1.0,Tribunl,MIT,12270,"Haystack component for Tribunl: independent TEE complete or reject verdicts with Merkle evidence, before you pay, merge, or release"
+2026-12-30T16:11:10Z,csp-headers-check,1.1.0,FerryYdst12,MIT,31020,Validate and safely update Content Security Policy (CSP) hashes for inline HTML scripts and styles in _headers files.
+2026-12-30T16:12:27Z,trenderguipp,0.4.3,,,3165,A simple Python GUI toolkit
+2026-12-30T16:14:32Z,anyagent-worker,1.1.0,Guilherme Bianeck,MIT,32083,"Async Python Worker SDK for AnyAgent Protocol v3 (mutual Ed25519, parallel TaskHandle, zero inbound ports)"
+2026-12-30T16:15:03Z,foreshock,0.1.1,,MIT,9484627,"Draw a model as a graph, read the PyTorch it generates, train it on your own GPU and see which node broke first."
+2026-12-30T16:15:22Z,krausflow,0.2.0a2,Stuart Flannigan,MIT,1227942,C++17 kernels for sampling single-qubit noise on dense quantum state vectors
+2026-12-30T16:16:22Z,dza-rollout,0.1.0,Bay Nguyen,MIT,29098,"Internal Django app: roll out views and API versions per organization or percentage, on top of dza-rest-utils."
+2026-12-30T16:16:23Z,meafolia,0.1.0,MeaFolia,MIT,16143,Zero-dependency Python SDK for MeaFolia public RFC 9727 discovery and stateless scheduling.
