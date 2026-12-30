@@ -1,0 +1,42 @@
+created_at,package,version,author,license,size,summary
+2026-12-30T01:23:23Z,sellsar,0.1.0,Sellsar,MIT,124847,Official Sellsar SDK for Python — build storefronts and manage stores remotely via the Sellsar API.
+2026-12-30T01:24:03Z,foldcert,0.1.0,Prabhu Rangaraju <prabhu.evals@gmail.com>,MIT,71249,Metric-aware cross-validation feasibility certificates: repairable failed split vs impossible design
+2026-12-30T01:24:18Z,twigd,0.1.0,Max Rukhlyadko,MIT,64952,A lightweight web interface for Git repositories
+2026-12-30T01:24:37Z,nullcontract,0.1.0,Prabhu Rangaraju <prabhu.evals@gmail.com>,MIT,73070,Executable null acceptance policies with explicit key and unknown semantics across engine encodings
+2026-12-30T01:24:52Z,open-dory,0.1.0,Joey Salisbury,MIT,437706,"OpenDory: an independent, unofficial Python SDK for the CHASING DORY ROV"
+2026-12-30T01:24:53Z,evallineage,0.1.0,Prabhu Rangaraju <prabhu.evals@gmail.com>,MIT,42174,"Membership, lineage and provenance reconciliation for completed evaluations"
+2026-12-30T01:25:23Z,3analytics-ae-triage,0.1.1,3Analytics,MIT,12104,A tiny adverse event text classifier and an auditable triage agent for drug and device safety teams. No dependencies.
+2026-12-30T01:27:39Z,glaz,0.0.0,Arsenii Zinkevich,,2583,Genome Language Analysis Zoo.
+2026-12-30T01:30:03Z,scrubrs,0.1.0,vieiradsousa <14282727+vieiradsousa@users.noreply.github.com>,Apache-2.0,2377916,Deterministic redaction of structured personal data in logs and LLM prompts
+2026-12-30T01:34:14Z,bensays,1.0.1,Ben Allen <ben@njinx.co>,BSD-3-Clause,6038,Cowsays but nerd-emojified
+2026-12-30T01:39:38Z,muroorkit,0.3.0,Fahad Alanazi,MIT,2424468,"Traffic engineering helpers for Saudi/Gulf context: median U-turns, mosque peaks, Hajj crowds, heat pedestrians. Arabic-first companion to CivilKit."
+2026-12-30T01:39:42Z,driftmend,0.1.0,Luis Cieza,MIT,247234,"Finds what changed in the Excel files that your scripts read, and repairs the scripts"
+2026-12-30T01:40:21Z,dallah,0.4.0,Ahmed,MIT,33989,"Dependency-free coffee brewing calculations, brew log, and saved recipes: ratios, pour schedules, extraction yield, and Saudi qahwa scaling."
+2026-12-30T01:41:09Z,workroom,0.0.1,,Apache-2.0,5591,"Workroom Agent: AI agents that work in your folders, with the model you choose. Says which file of the app to take for your system."
+2026-12-30T01:41:13Z,workroom-cli,0.0.1,,Apache-2.0,3233,Workroom Agent in the terminal: installs the command workroom.
+2026-12-30T01:41:17Z,workroom-app,0.0.1,,Apache-2.0,3238,"Workroom Agent, the desktop app: installs the command workroom."
+2026-12-30T01:41:28Z,statcore-labs,1.0.0,,MIT,49101,"Local statistical inference with structured, reproducible results"
+2026-12-30T01:43:23Z,genlab,1.0.0,,,12888,Helpers shared by the scripts of 'Train Your Own Generative AI'
+2026-12-30T01:45:33Z,ledgerroom,0.1.0b4,Vasil Vangelovski,MIT,52893,Append-only event streams for Python with optional Django persistence
+2026-12-30T01:46:35Z,tai42-tools-elevenlabs,1.0.0,tai42 <oss@tai42.ai>,Apache-2.0,29065,ElevenLabs speech-to-text tool for the TAI ecosystem: one manifest-loaded REST tool that takes the address of a sound file and returns the text spoken in it.
+2026-12-30T01:46:40Z,cacheoncue,3.0.0,Valentin Telegin,Apache-2.0,22849,Async snapshot caching and a loopback Prediction Engine client
+2026-12-30T01:49:19Z,tinyasr-kit,0.1.0,Ahmet Öner,MIT AND Apache-2.0,3579572,"Fast offline speech recognition and language detection for 70+ languages on any CPU, based on TinyASR"
+2026-12-30T01:50:23Z,tinyasr-speakers,0.1.0,Ahmet Öner,MIT,17616,"Offline transcripts that say who spoke, and in which language: speaker diarization for TinyASR"
+2026-12-30T01:50:24Z,aws-agent-toolkit-auth,0.2.0,Ryan Parman,MIT,10934,"Launcher that runs `aws sso login` for a profile, then starts the AWS MCP proxy."
+2026-12-30T01:52:59Z,lox-bagel,0.1.0,Extelligence AI,Apache-2.0,48148,"Ask an AI assistant about Lox robot security findings, through Bagel"
+2026-12-30T01:52:59Z,lox-security,0.1.0,Extelligence AI,Apache-2.0,73157,"Tells you who can command a ROS 2 robot, and whether it runs only the software and models its owner approved"
+2026-12-30T01:55:14Z,lever-secondbrain,0.1.1,,AGPL-3.0-only,887322,"Local-first, plain-Markdown personal memory, knowledge & digital asset sovereignty kernel with 3-channel MCP server (Python 3.9+ stdlib only)"
+2026-12-30T01:55:15Z,blood-json-schema,0.2.1,,MIT,3012430,Fast JSON Schema draft 2020-12 validation via a native Blood library
+2026-12-30T01:56:52Z,litmus-bio,0.5.0,Joe Petrich,"MIT License Copyright (c) 2026 Joe Petrich Permission is hereby granted, free of charge, to any per…",3107107,"Standalone experimental provenance, contextual assay-interference, and 3-regime model-discrimination platform for small-molecule drug discovery."
+2026-12-30T01:58:24Z,fractal-media,0.0.1,Mitchell Gerrard,MIT,9735,A package to explore fractals and apply them to diffrent media sources
+2026-12-30T02:03:39Z,vtr-engine,0.1.1,,Apache-2.0,163129,"Two-pass Viewport Text Renderer (VTR) engine for browser agents. Turns live web viewports into compact, structured text with stable [el-X] handles. Zero runtime dependencies."
+2026-12-30T02:06:50Z,only-a-chat,0.1.0,Locked-chess-official <13140752715@163.com>,MIT,11877,Translate between normal text and only-a text (a string made entirely of 'a' characters).
+2026-12-30T02:07:39Z,vertex-ai-proxy,0.6.0,entr0pia,MIT,138213,轻量级 Google Cloud Vertex AI（Gemini Enterprise Agent Platform）OpenAI 协议反向代理网关
+2026-12-30T02:10:51Z,comfy-native,0.1.0,,,496283,CPU image conversion for ComfyUI
+2026-12-30T02:10:58Z,survey-mcp,1.0.0,Tian Linhan (BoShare),MIT,31987,"Survey MCP server: render questionnaire.json (Survey Design Desk format) into a fillable web survey, tally answer JSONs into a charted HTML report. Zero-dependency stdio MCP."
+2026-12-30T02:11:15Z,daily-english-coach,0.1.0,Chandler <275737875@qq.com>,MIT,124877,AI 驱动的个人英语地道表达训练系统：每日生成、分时推送、反馈驱动个性化
+2026-12-30T02:15:15Z,riemannion-fast,0.1.0,OOXGN-OOX,MIT-0,372244,Riemannion for LoRA in PyTorch with batched updates and optional Triton kernels
+2026-12-30T02:16:20Z,rotatrix-integration,0.1.0,,Elastic-2.0 OR GPL-3.0-only,62724,Build and run independently released Rotatrix integration managers
+2026-12-30T02:17:20Z,neuralne,0.1.0a1,Andrew Jones <andrewthomasjones@gmail.com>,GPL-3.0-or-later,588694,Neural posterior estimation of contemporary effective population size (Ne) from genepop files
+2026-12-30T02:17:49Z,astro-accel,4.0.0,Brian Jordan,MIT,2898667,"Batched astronomical time series, imaging and template fits on CPU and CUDA"
+2026-12-30T02:18:30Z,stackpicks,0.1.0,OG Green,Apache-2.0,2692017,"Measures which libraries coding agents (Claude Code, Codex, OpenCode) pick, and whether the code they write with them works."
