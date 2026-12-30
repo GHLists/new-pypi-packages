@@ -1,0 +1,43 @@
+created_at,package,version,author,license,size,summary
+2026-12-30T11:20:45Z,foca-plugin-tes-metrics-usage,0.1.0,ELIXIR On-Cloud <cloud-service@elixir-europe.org>,Apache-2.0,60671,"FOCA gateway plugin that measures the CPU time, peak memory and block I/O of TES executors from inside their containers"
+2026-12-30T11:23:07Z,fsp-tls,0.0.0,Vector Informatik GmbH,,1155,This is currently a placeholder only. Please contact www.vector.de to obtain a fully functional version.
+2026-12-30T11:23:09Z,occ-datamodel-runtime,0.0.0,Vector Informatik GmbH,,1290,This is currently a placeholder only. Please contact www.vector.de to obtain a fully functional version.
+2026-12-30T11:23:10Z,um-datamodel-uds-sequence-tmc,0.0.0,Vector Informatik GmbH,,1363,This is currently a placeholder only. Please contact www.vector.de to obtain a fully functional version.
+2026-12-30T11:23:12Z,um-datamodel-update-runtime,0.0.0,Vector Informatik GmbH,,1346,This is currently a placeholder only. Please contact www.vector.de to obtain a fully functional version.
+2026-12-30T11:24:57Z,s-organiser,0.1.2,Siza,MIT,24784,"Safe, reversible file organizer for Windows"
+2026-12-30T11:31:17Z,eth-xmss-vrf-gpu,0.5.0,,MIT OR Apache-2.0,13359107,GPU-accelerated leanXMSS and leanVRF key generation for eth-xmss-vrf via WebGPU (wgpu)
+2026-12-30T11:31:54Z,tritandb,0.2.1,,Apache-2.0,9793662,"TritanDB: a fast, compact time-series database, embedded in Python"
+2026-12-30T11:32:32Z,minimindslab-json-null-prune,0.1.0,MiniMindsLab,MIT,7128,"Recursively remove null, empty-string, and optionally empty-container values from JSON-compatible Python objects with stable, deterministic output."
+2026-12-30T11:33:10Z,korvena-edge,0.2.0,Korvena Technologies Pvt. Ltd.,Apache-2.0,488192,On-device operator AI for machines: every action the model picks is checked against your limits and rules before it runs.
+2026-12-30T11:36:38Z,pip-vm-hostserve,0.1.0,readwithai,,21403,"Have the host open a listening socket for a program in a jail (a container), through one unix socket, with a policy and your approval"
+2026-12-30T11:36:54Z,fastapi-saml2-client,0.1.0,Adam Hassan,MIT,101230,SAML 2.0 single sign-on for FastAPI
+2026-12-30T11:43:44Z,mantissa-rnn,0.1.0,Tekin Ertekin,MIT,29078,A simple recurrent network and a character-level language model on the mantissa C engine
+2026-12-30T11:44:54Z,subactor-twin-graph,0.1.0,,Apache-2.0,23008,Review conditional dependency graphs against offline evidence snapshots
+2026-12-30T11:45:52Z,mantissa-gru,0.1.0,Tekin Ertekin,MIT,17278,A gated recurrent unit (GRU) and a character-level language model on the mantissa C engine
+2026-12-30T11:49:55Z,watchtower-ai,0.2.0,BastionLab Security <info@bastionlabsecurity.com>,Apache-2.0,42014,"Zero-dependency CLI scanner for Shadow AI, model checkpoints, MCP server configs, and hardcoded AI secrets."
+2026-12-30T11:50:29Z,reductq,0.0.1,ReductQ contributors,Apache-2.0,12420,Embedded query engine for robot and physical AI data. Early release: time alignment only.
+2026-12-30T11:50:47Z,tracetape,0.6.2,TraceTape Contributors,MIT,189514,Record agent traces once. Replay offline. Diff behavior.
+2026-12-30T11:51:53Z,bw-tls-requests,0.2.0,bw.xie,MIT AND Apache-2.0,14637782,Source-controllable TLS/HTTP2 client library with Zero-MITM mobile profiles for ANA
+2026-12-30T11:52:22Z,tempmailcheck,1.0.0,Ganesh Bagaria <support@tempmailcheck.com>,MIT,41207,"Official Python client for the TempMailCheck API: detect disposable, invalid and undeliverable email addresses."
+2026-12-30T11:55:09Z,momainf,0.0.1,MoMaInf contributors,Apache-2.0,43178350,"MoMaInf: mobile-manipulation simulation, data collection and benchmarking (robot bundles 2.0, MuJoCo, cuRobo)"
+2026-12-30T11:56:05Z,depcred,1.0.0,DepCred <security@depcred.com>,MIT,29744,"Zero-dependency Python SDK, CI gate CLI, and stdio MCP bridge for DepCred (depcred.com) de-inflated dependency adoption & survival telemetry."
+2026-12-30T11:56:53Z,tidysentry,0.1.0,Kamsala Vinay Kumar,MIT,67453,"Find CSV data quality problems, explained in plain English"
+2026-12-30T12:01:43Z,defaultpick,0.2.0,OG Green,Apache-2.0,2695517,"Measures which libraries coding agents (Claude Code, Codex, OpenCode) pick, and whether the code they write with them works."
+2026-12-30T12:01:58Z,physicalai-basler-plugin,0.1.0,,Apache-2.0,25507,Basler camera driver and catalog plugin for Physical AI
+2026-12-30T12:01:59Z,physicalai-ip-camera-plugin,0.1.0,,Apache-2.0,25689,IP camera driver and catalog plugin for Physical AI
+2026-12-30T12:02:00Z,physicalai-realsense-plugin,0.1.0,,Apache-2.0,26373,Intel RealSense RGB-D camera driver and catalog plugin for Physical AI
+2026-12-30T12:02:01Z,physicalai-uvc-plugin,0.1.0,,Apache-2.0,64929,USB camera drivers and catalog integration for Physical AI
+2026-12-30T12:05:46Z,priops2,2.0.0b5,Friedrich Romstedt <friedrichromstedt@gmail.com>,MIT,43826,A mechanism for Python to choose implementations for operators
+2026-12-30T12:06:29Z,s-organizer-tool,0.1.3,Siza,MIT,24859,"Safe, reversible file organizer for Windows"
+2026-12-30T12:08:43Z,zambo-trading-certifier,0.1.0,Brennan Zambo,,41924,"MCP server that binds a trading agent's pre-trade thesis to its reported fill as linked AER-1 verifiable receipts on Zambo (AER-1, the open standard for AI agent execution receipts), with free keyles…"
+2026-12-30T12:09:33Z,datavyn,0.1.0,,MIT,148164,Self-hosted multi-agent SQL and ETL framework built on LangGraph
+2026-12-30T12:09:58Z,courseops,0.1.0,Stephen Singer,MIT,175843,"Validate, test, build and distribute Git-based programming courses"
+2026-12-30T12:10:46Z,pytest-doubles,0.1.0,Charles-Meldhine Madi Mnemoi,Apache-2.0,56966,A pytest plugin that builds the object you want to test and passes it the fakes you wrote.
+2026-12-30T12:12:01Z,dibidb,1.0.0,Arastu Thakur,LicenseRef-All-Rights-Reserved,61587,"A from-scratch vector database with HNSW, IVF, PQ, persistence, and a documented REST API"
+2026-12-30T12:13:16Z,splent-feature-backup,0.3.2,,LGPL-3.0-or-later,90519,
+2026-12-30T12:14:22Z,claveunica,0.2.0,,Apache-2.0,2344,"Alias of claveunica-sdk, the official ClaveÚnica SDK."
+2026-12-30T12:14:31Z,innofound-geo,0.1.0,InnoFound GEO <support@innofound.com>,MIT,38771,Zero-dependency AI crawler & GEO readability checkup CLI (RFC 9309 + llms.txt SPA guard) and offline SHA-256 evidence pack verifier by InnoFound GEO.
+2026-12-30T12:16:35Z,splent-feature-dataset-api,0.5.4,,LGPL-3.0-or-later,177241,
+2026-12-30T12:16:44Z,runeocr,0.1.0,samueljayasingh,,600371,"Text, layout and tables from images and PDFs"
+2026-12-30T12:17:02Z,splent-feature-hubfile,0.15.2,,LGPL-3.0-or-later,477455,
+2026-12-30T12:17:04Z,splent-feature-icons,0.1.1,,LGPL-3.0-or-later,288086,
