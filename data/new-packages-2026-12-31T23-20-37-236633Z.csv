@@ -1,0 +1,42 @@
+created_at,package,version,author,license,size,summary
+2026-12-31T22:19:19Z,dex-connector-x-twitter,0.2.0,,MIT,93312,X connector for Dex Flows
+2026-12-31T22:20:01Z,swarmauri_message_function,0.1.0,Jacob Stewart,Apache-2.0,22045,Associate a tool response with its call identifier.
+2026-12-31T22:20:07Z,swarmauri_parameter_default,0.1.0,Jacob Stewart,Apache-2.0,22148,A tool parameter that describes accepted input types and required arguments.
+2026-12-31T22:20:30Z,swarmauri_message_agent,0.1.0,Jacob Stewart,Apache-2.0,22204,"An assistant response with content, tool calls and optional usage data."
+2026-12-31T22:20:53Z,dex-connector-zendesk-sell,0.2.0,,MIT,109751,Zendesk Sell connector for Dex Flows
+2026-12-31T22:21:21Z,kanones,0.1.0,Denis Hakszer <denis@epistemeresearchstudio.com>,MIT,90031,"Dates as scholars write them, read into year ranges with a stated reason: centuries, parts of centuries, archon years, Olympiads, named periods. Aoristic weights over time slices."
+2026-12-31T22:22:49Z,swarmauri_authoritystrategy_delegated,0.1.0,Jacob Stewart,Apache-2.0,19394,Issue a child grant and a signed credential for an authorized recipient.
+2026-12-31T22:22:50Z,swarmauri_message_system,0.1.0,Jacob Stewart,Apache-2.0,21825,Carry system instructions in a conversation.
+2026-12-31T22:22:54Z,swarmauri_message_human,0.1.0,Jacob Stewart,Apache-2.0,22585,Represent user input without reading attachment paths during validation.
+2026-12-31T22:23:28Z,llama-index-tools-chronovm,0.1.0,ChronoVM Contributors <akul@medexfinance.com>,MIT,8746,ChronoVM bare-metal Linux 6.12 KVM microVM sandbox ToolSpec for LlamaIndex agents & workflows
+2026-12-31T22:25:21Z,swarmauri_measurement_meandelta,0.1.0,Jacob Stewart,Apache-2.0,19603,Measure mean absolute channel change over affected pixels.
+2026-12-31T22:25:36Z,swarmauri_measurement_falsepositiverate,0.1.0,Jacob Stewart,Apache-2.0,19696,Measure any detected ID on unmarked controls.
+2026-12-31T22:25:44Z,swarmauri_invocationendpoint_default,0.1.0,Jacob Stewart,Apache-2.0,23450,Admit delegated and workload requests and correlate invocation results.
+2026-12-31T22:26:27Z,heardright,0.2.0,Ratik Arora,MIT,332367,"Check that quotes an AI model gives were really said, and transcribe and speak locally for free."
+2026-12-31T22:26:49Z,noblecloak-langgraph,0.0.0,NobleCloak,Apache-2.0,12399,"Approvals for LangGraph (Python): decide, pause, verify, resume."
+2026-12-31T22:27:58Z,swarmauri_measurement_payloadrecovery,0.1.0,Jacob Stewart,Apache-2.0,19455,Measure exact ID recovery across marked trials.
+2026-12-31T22:28:20Z,githook-forge,0.4.2,Jon Allen,MIT,119302,"General git hook manager: install/register/enable/disable units, chained dispatch, execution logs, TUI, remote installs"
+2026-12-31T22:28:22Z,swarmauri_measurement_psnr,0.1.0,Jacob Stewart,Apache-2.0,19328,Compute full-reference peak signal-to-noise ratio.
+2026-12-31T22:28:46Z,swarmauri_measurement_ssim,0.1.0,Jacob Stewart,Apache-2.0,19349,Measure structural similarity across RGB channels.
+2026-12-31T22:30:00Z,tiny-fts,0.1.0,Juan Guerrero,MIT,70964,"Add full text search to your Python project in three lines, without a server"
+2026-12-31T22:31:07Z,orderbook-engine,0.2.1,yash1thsa <syashwanth87@gmail.com>,MIT,1714052,Python bindings for orderBookEngine — high-performance NASDAQ ITCH protocol parser
+2026-12-31T22:33:13Z,crewai-chronovm,0.1.0,ChronoVM Contributors <akul@medexfinance.com>,MIT,9880,ChronoVM bare-metal Linux 6.12 KVM microVM sandbox tools for CrewAI agents & swarms
+2026-12-31T22:37:39Z,purpleguard,1.1.1,juan,MIT,635402,"Local-first deterministic AppSec (7 engines: SAST, Secrets, IaC, SCA, DAST, IAST, Pentest) + model-agnostic code review."
+2026-12-31T22:40:42Z,crawlora-reverb,0.1.0,Crawlora,MIT,25047,"Python client for Crawlora's hosted Reverb API. Access musical instrument listings, categories, shops, and price guides."
+2026-12-31T22:40:58Z,unbuned,2.0.0,Vibhek Soni,MIT,1166448,"Reverse the JavaScript inside Bun executables, Bun AOT builds, Electron apps and obfuscated scripts. Zero dependencies."
+2026-12-31T22:44:43Z,smolagents-chronovm,0.1.0,ChronoVM Contributors <akul@medexfinance.com>,MIT,15008,ChronoVM bare-metal Linux 6.12 KVM microVM RemotePythonExecutor & Tool for Hugging Face smolagents
+2026-12-31T22:46:44Z,stagerail,1.4.0,Jason McSwain,Apache-2.0,1451054,Stage every ticket. Guard every transition. A configuration-driven agentic software factory orchestrator.
+2026-12-31T22:47:50Z,gw-mf-engine,2.1.0,Daniel Javier Castrillón Pertuz,MIT AND BSD-2-Clause AND BSD-3-Clause AND GPL-2.0-or-later AND (GPL-3.0-or-later WITH GCC-exception…,7334402,"Multi-detector matched filtering for GWOSC strain with FFTW, AMD HIP or NVIDIA CUDA"
+2026-12-31T22:48:37Z,jamie-swarm,0.1.8,,Apache-2.0,265182,"Model-agnostic, closed-loop Active Defense & Hardening Swarm"
+2026-12-31T22:49:46Z,astrea-hx,0.2.0,lesteya,MIT,9145145,Astrea — strict and fast HTML templating engine for Python
+2026-12-31T22:50:29Z,syllabundle,0.1.0,RubberDucke825,MIT,55477,"Your Columbia CourseWorks (Canvas) courses as tidy folders, with one list of what is due next"
+2026-12-31T22:53:00Z,jax-llvm,0.0.4,The JAX-LLVM authors,Apache-2.0,2013907,Compiles the programs of JAX for CPUs with LLVM and divides their loops among threads
+2026-12-31T22:53:22Z,brestur,0.1.0a3,,"MIT, see the LICENSE file",50509262,A Python-scriptable load testing tool (Go binary wrapper)
+2026-12-31T23:05:44Z,openteam,0.1.0,Pankaj Rajdeo,Apache-2.0,7023303,"Your human and AI team: Claude Code, Codex, Antigravity and other agents work together on your project, with the subscriptions you have."
+2026-12-31T23:06:11Z,bearing-register,0.1.0a1,,Apache-2.0,288188,"Open-source, GRC-as-code risk register"
+2026-12-31T23:07:23Z,antwire,0.1.1,Ivan Andrescov,Apache-2.0,85938,"AntWire: Epistemic Wire Protocol & Total Policy DSL — Root-CA attested Ed25519, E2E X25519/AES-256-GCM, cross-family & source independence, stagnation guard, and EU AI Act traceability for multi-mode…"
+2026-12-31T23:07:45Z,sphinxext-book,0.1.0,Inqi <me@inqi.me>,MIT AND OFL-1.1,4260747,"Print your Sphinx docs as a PDF, as a report or a book, with Chrome, Chromium or Edge instead of LaTeX. No formulas yet."
+2026-12-31T23:09:07Z,pyavermedia,0.1.0,,Apache-2.0 AND MIT,89569,Linux GC553G2 controls and frame-accounted V4L2 recording
+2026-12-31T23:12:04Z,mirapgl,1.1.0,Girish Babu Boddu,MIT,1126253,"MiraPGL — Safety-Critical Domain Engineering Language, Verifier, VM, AOT Rust Compiler, and IDE Workbench"
+2026-12-31T23:18:46Z,pyatemctl,0.1.0,,Apache-2.0,44159,Blackmagic ATEM Mini Pro ISO control over USB and Ethernet on Linux
+2026-12-31T23:20:26Z,notattle-vllm,0.1.1,,Apache-2.0,89022,"Keeps the saved context of vLLM's users apart, with a proved block manager"
