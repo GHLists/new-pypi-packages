@@ -1,0 +1,50 @@
+created_at,package,version,author,license,size,summary
+2026-12-31T14:25:14Z,loopmaster,0.2.0,Jinu Jang,Apache-2.0,196202,"Advise coding agents what to loop, plan once, or never loop, with stop rules and separate verification"
+2026-12-31T14:30:51Z,grammardiff,0.1.0,Chidera Onyebu,MIT,59439,"Differential soundness, BPE bitmask deadlock, and compile-latency verifier for LLM constrained-decoding engines (XGrammar and LLGuidance)."
+2026-12-31T14:30:58Z,loblint,0.1.0,Chidera Onyebu,MIT,62421,"Zero-allocation C++20 + Python L2/L3 orderbook feed verifier, phantom-fill estimator, and gap-fenced Parquet/hftbacktest sanitizer for Databento DBN, Polymarket CLOB, Hyperliquid, and Binance tapes."
+2026-12-31T14:33:06Z,veribom,0.2.0,Moacir Filho,MIT,815166,"Lists the AI inside your project: models, companies, and the data each one receives, with the line of code"
+2026-12-31T14:38:12Z,licitd,0.0.0,,Apache-2.0,2952,licit
+2026-12-31T14:38:16Z,licit-cli,0.0.0,,Apache-2.0,2991,licit
+2026-12-31T14:38:18Z,licit-ai,0.0.0,,Apache-2.0,2982,licit
+2026-12-31T14:38:21Z,licit-sdk,0.0.0,,Apache-2.0,2994,licit
+2026-12-31T14:38:36Z,evidence-wiki-core,0.1.0,,MIT,668707,"Building blocks of EvidenceWiki verification: quotes, anchors, records, packets and snapshots, and checks on claims and answers."
+2026-12-31T14:40:00Z,asm-scanner,1.1.1,Anggasukmana Adisastra,MIT,95585,"Automated attack surface scanner: DNS, ports, TLS, HTTP exposure, diff-based monitoring"
+2026-12-31T14:41:59Z,pyacdm,0.2.0,,Apache-2.0,221009,Automated crack detection and measurement from digital image correlation data in real time
+2026-12-31T14:42:16Z,bulkphonevalidator,1.2.0,BulkPhoneValidator <support@bulkphonevalidator.com>,MIT,25828,"Official zero-dependency Python SDK, Pandas DataFrame scrubber & CLI for BulkPhoneValidator (Live NPAC LRN Porting, 3,066 Carrier OCNs & VoIP Risk)"
+2026-12-31T14:45:08Z,mcharness,0.1.0.post1,MIT Critical Data,MIT,315665,"Zero-dependency five-wall isolation, out-of-sandbox host interception, and provenance harness for reproducible LLM and agent evaluation."
+2026-12-31T14:48:06Z,domscout,0.1.0,,MIT,23393,"domscout API client: render pages in real Chromium and get Markdown, screenshots, PDFs and structured data."
+2026-12-31T14:48:43Z,kyacert,0.1.0,,MIT,10901,Python SDK & FastAPI guard for KyaCert cryptographic AI agent identity verification.
+2026-12-31T14:48:53Z,xps-analyst,0.0.1,"TU Wien, Institute of Applied Physics",AGPL-3.0-or-later,2878,The Analyst | XPS: analysis of X-ray photoelectron spectra (placeholder; the program follows as version 1.1.0)
+2026-12-31T14:48:57Z,spurolabe,0.1.0,elir-elirlab,Apache-2.0,1662494,Know what your AI built.
+2026-12-31T14:49:09Z,akari-bot-adapter-discord,0.1.0,,AGPL-3.0-only,96147,Discord 平台适配器
+2026-12-31T14:53:06Z,drit-mail,26.12.0,DR-IT Ltd.,MIT,792896,"Read, write and convert MSG, PST, EML, mbox, TNEF, iCalendar and vCard, and send and receive mail"
+2026-12-31T14:53:38Z,agentguard-fw,0.9.2,Mohamed Gabsi <gabsimedlaroussi21@gmail.com>,"MIT License Copyright (c) 2026 Mohamed Gabsi Permission is hereby granted, free of charge, to any p…",184199,Layered security firewall for tool-calling AI agents with reproducible attack benchmarks.
+2026-12-31T14:55:08Z,hips-sonic,0.1.0,HIPS <engineering@hips.com>,MIT,224224,Run Python functions and classes on HIPS's serverless GPUs.
+2026-12-31T14:56:32Z,yaakov-belch-discover-peer-sprites,0.0.2,Yaakov Belch,MIT,6116,Discover peer Sprites. Placeholder release: only hello-world commands so far.
+2026-12-31T14:58:49Z,bloodvector,0.1.0,Abhinaba Dey,MIT,560782,Local vector database and memory for AI agents
+2026-12-31T14:58:53Z,G1-Control,1.3.2,,Apache-2.0 AND BSD-3-Clause,241567,"G1 Lab Python client for local MuJoCo sessions, offline replay and configured robot connections"
+2026-12-31T14:59:40Z,koha-assistant,1.0.0,Koha Solutions,MIT,166802,"Ask a Koha library system by voice or typing: books, loans, overdues and holds, with a person confirming every change"
+2026-12-31T14:59:53Z,fostry,0.4.0,Foste IT,MIT,35554,"Fostry's API from Python: scripts, pipelines and the apps Fostry runs"
+2026-12-31T15:00:11Z,trench-ai,1.0.0,FreshGame,MIT,106915,"Modular AI factory: training, distillation, upscaling, RLVR, and zero-copy .ltc runtime"
+2026-12-31T15:00:39Z,arodam,1.0.0,BUCHO,LicenseRef-BUCHO-Free-Public-Arodam-1.0,1612962,"Shared long-term memory, document index and 3D atlas for AI coding and chat agents, backed by your own cloud or local folder."
+2026-12-31T15:00:55Z,suitesentry,0.1.0,,MIT,19038,Detect missing and newly skipped tests across JUnit XML shards
+2026-12-31T15:02:21Z,akari-bot-s3,0.1.0,,AGPL-3.0-only,39580,AkariBot 的 S3 兼容对象存储客户端
+2026-12-31T15:02:39Z,yosr-json-kit,0.0.1,Wael Zohny,Apache-2.0,1573,Name reservation for Yosr AI. Real releases come later.
+2026-12-31T15:06:44Z,kill-claude,0.3.1,Dan Barrett <dan@thoughtpunch.com>,MIT,140595,"Migrate Claude/Anthropic configs to vendor-neutral AGENTS.md/.agents/.codex, scrub git history safely, and enforce CI/hook bans across the top 20 languages and frameworks."
+2026-12-31T15:08:30Z,guards-sdk,1.3.3,,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",14450,
+2026-12-31T15:08:46Z,guards-mcp-server,1.3.3,,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",14573,
+2026-12-31T15:08:48Z,ip-checker-xethhung,0.0.1,Xeth Hung <admin@xethh.me>,GPL-3.0-only,79854,A small package targeting to help on python project packaging process
+2026-12-31T15:08:50Z,guardrails-mcp-server,1.3.3,,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",14629,
+2026-12-31T15:08:54Z,mcp-guards-md,1.3.3,,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",14495,
+2026-12-31T15:08:56Z,git-tui,0.1.0,Jacob Chapman,0BSD,449874,"Small Git workflow commands for reviewing, fixing, inspecting, and rearranging history."
+2026-12-31T15:09:30Z,akari-bot-smtp,0.1.0,,AGPL-3.0-only,33523,AkariBot 的 SMTP 邮件发送工具
+2026-12-31T15:11:29Z,ErisPulse-UnifiedBlacklist,1.1.0,Teddyxiongtdx <3311291660@qq.com>,"BSD 3-Clause License Copyright (c) 2026, Teddyxiongtdx Redistribution and use in source and binary…",26189,ErisPulse 云湖统一黑名单 专用接口模块
+2026-12-31T15:12:02Z,pypistats-excel-report,1.0.0,Wing Kui Tsoi,MIT,15864,Fetch PyPI download statistics and generate an Excel report with charts.
+2026-12-31T15:12:25Z,rustgp,1.0.0,,MIT,2831497,"Fast genetic programming for symbolic regression, written in Rust"
+2026-12-31T15:12:28Z,salience-mcp,0.1.0,Salience Protocol,Apache-2.0,33294,Local MCP server (stdio only) that gives AI agents a project memory picked by the Salience SDK.
+2026-12-31T15:12:51Z,tensrun,0.1.0,Nick Reynolds (goldnode),MIT OR Apache-2.0,42437,"AI models on your own machine, the easy way: ask one, chat with it, or serve it to other programs."
+2026-12-31T15:13:41Z,bareapk,0.1.0,,Apache-2.0,182499296,"Run and automate Android apps on macOS, Windows and Linux without an emulator."
+2026-12-31T15:14:52Z,rag-inspect,0.1.0,Mannu Jha <jhamannukumar0@gmail.com>,MIT,58629,"An open-source, local-first Python SDK for diagnosing failures in RAG pipelines"
+2026-12-31T15:17:42Z,xlinx-fx,0.1.0,,Apache-2.0,67093,"What a small Python service needs around its own work: logs, settings, MQTT that comes back by itself, Home Assistant discovery, and a command line"
+2026-12-31T15:18:23Z,langchain-originchaindb,0.1.0,OriginChainDB Team <support@originchaindb.com>,MIT,49980,"Official LangChain integration for OriginChainDB — unified vector store, Cypher graph store, ACID SQL chat history, and hybrid GraphRAG retriever."
+2026-12-31T15:18:25Z,llama-index-originchaindb,0.1.0,OriginChainDB Team <support@originchaindb.com>,MIT,46257,Official LlamaIndex integration for OriginChainDB — HNSW vector store with native BM25 RRF hybrid search and openCypher PropertyGraphStore.
