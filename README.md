@@ -8,44 +8,47 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 20:18 UTC
+## Latest list — 2026-12-31 21:19 UTC
 
-New packages created between 2026-12-31 19:22 UTC and 2026-12-31 20:18 UTC.
+New packages created between 2026-12-31 20:18 UTC and 2026-12-31 21:19 UTC.
 
-[Full CSV](data/new-packages-2026-12-31T20-18-35-898518Z.csv)
+[Full CSV](data/new-packages-2026-12-31T21-19-50-390335Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-12-31 19:24:23 | [solana-stream-sdk](https://pypi.org/project/solana-stream-sdk/) | 0.1.0 | ELSOUL LABO B.V. | 77.4 kB | Real-time Solana data for asyncio: transactions, accounts, slots and blocks ove… |
-| 2026-12-31 19:32:27 | [penshape](https://pypi.org/project/penshape/) | 0.1.1 |  | 3.2 MB | Shapes for pen plotters and how they combine: union, difference, intersection,… |
-| 2026-12-31 19:37:12 | [krm-demo-pg-tool](https://pypi.org/project/krm-demo-pg-tool/) | 21.104.1 | krm-demo | 97.7 MB | pg-tool from Python: SQL on PostgreSQL and compatible databases, rows as dicts,… |
-| 2026-12-31 19:37:17 | [hi-vibes-compliance-mcp](https://pypi.org/project/hi-vibes-compliance-mcp/) | 0.6.1 | Hi Vibes LLC | 184.0 kB | Read-only MCP server for AI-hiring scope checks, U.S. citation format checks, a… |
-| 2026-12-31 19:37:53 | [he2020-portable](https://pypi.org/project/he2020-portable/) | 0.1.2 | Anthony Peter | 18.3 kB | He2020 Portable is a computational systems biology framework for mechanistic mo… |
-| 2026-12-31 19:38:01 | [kred](https://pypi.org/project/kred/) | 0.1.0 | Reece Hart <reecehart@gmail.c… | 2.2 MB | Resolve kred:// URIs to credentials in Keeper and other vaults |
-| 2026-12-31 19:39:40 | [pyrojson](https://pypi.org/project/pyrojson/) | 0.5.0 | Renato Oliva | 13.1 MB | Stores and transports data in .rojson files. Each field name is written once, a… |
-| 2026-12-31 19:42:39 | [nbward](https://pypi.org/project/nbward/) | 0.1.0 | Basha Shaik | 61.3 kB | Statically audit Jupyter notebooks for leaked secrets in saved outputs, out-of-… |
-| 2026-12-31 19:43:05 | [provmeta](https://pypi.org/project/provmeta/) | 2026.12.31 | Stefan Hagen | 932.9 kB | Data Provenance Standards (DPS) made actionable. |
-| 2026-12-31 19:43:57 | [bokeh-contour](https://pypi.org/project/bokeh-contour/) | 0.1.0 |  | 1.7 MB | Native contour extraction for NumPy |
-| 2026-12-31 19:48:59 | [cmdproof](https://pypi.org/project/cmdproof/) | 0.3.0 | Majid Asghari Tabrizi <596477… | 2.6 MB | Validate CLI commands before AI agents execute them. Catch invalid flags, subco… |
-| 2026-12-31 19:49:02 | [quantsion](https://pypi.org/project/quantsion/) | 0.1.0 | Quantsion Software LLC <info@… | 20.4 kB | Official read-only Python client for the Quantsion Market Data API (v1). |
-| 2026-12-31 19:49:25 | [injectsamau](https://pypi.org/project/injectsamau/) | 0.1.0 | Nishant Joshi | 6.0 MB | Find prompt injections in a screenshot, and mask them, before an AI agent sees… |
-| 2026-12-31 19:50:32 | [hexhound](https://pypi.org/project/hexhound/) | 1.0.1 |  | 242.3 kB | Static analyzer for suspicious files, for the command line |
-| 2026-12-31 19:50:47 | [dax-parse](https://pypi.org/project/dax-parse/) | 0.6.1 |  | 3.1 MB | Parse, validate, format and rewrite DAX locally, with optional Arrow and PySpar… |
-| 2026-12-31 19:54:59 | [livetranslate](https://pypi.org/project/livetranslate/) | 0.3.0 |  | 249.3 kB | Sprache live mitschreiben, übersetzen und vorlesen, komplett lokal |
-| 2026-12-31 19:56:10 | [mcp-understudy](https://pypi.org/project/mcp-understudy/) | 0.2.0 |  | 128.6 kB | Record an MCP server once, test your agent against the stand-in offline, and fi… |
-| 2026-12-31 19:57:15 | [manyan-kernel](https://pypi.org/project/manyan-kernel/) | 0.1.0 |  | 41.0 kB | A Jupyter kernel that checks TLA+ specifications with Manyan |
-| 2026-12-31 19:57:50 | [runtory](https://pypi.org/project/runtory/) | 0.1.0 | Rohan Sardar | 63.1 kB | Lightweight ML runtime & hardware diagnostic report for developers and research… |
-| 2026-12-31 19:58:25 | [drdoom](https://pypi.org/project/drdoom/) | 0.0.1 | NewYorkImperialist | 2.5 MB | The world's first formally verifying agentic reverse engineer. |
-| 2026-12-31 20:00:46 | [hashscript](https://pypi.org/project/hashscript/) | 1.0.1 | Hashcod | 260.5 kB | Import HashScript .hs files in Python and use their encryption algorithms. / Us… |
-| 2026-12-31 20:00:54 | [git-structdiff](https://pypi.org/project/git-structdiff/) | 0.1.0 |  | 21.1 kB | Show structural changes in Python files tracked by Git |
-| 2026-12-31 20:01:39 | [rag-grounding-gate](https://pypi.org/project/rag-grounding-gate/) | 0.5.0 | Milad Saraf <info@miladsaraf.… | 28.7 kB | Zero-dependency RAG grounding, numeric-hallucination, and prompt-injection CI g… |
-| 2026-12-31 20:01:45 | [baseballapi](https://pypi.org/project/baseballapi/) | 1.0.0 | Baseball API | 40.1 kB | Official Python client for the Baseball API: MLB, NPB, KBO and more. Games, box… |
-| 2026-12-31 20:01:46 | [agent-approval](https://pypi.org/project/agent-approval/) | 0.5.0 | Milad Saraf <info@miladsaraf.… | 45.4 kB | Human-in-the-loop approval gate and SHA-256/HMAC hash-chained audit log for AI… |
-| 2026-12-31 20:01:48 | [pqc-cbom-scan](https://pypi.org/project/pqc-cbom-scan/) | 0.3.0 | Milad Saraf <info@miladsaraf.… | 30.9 kB | Zero-dependency Post-Quantum Cryptography inventory (CBOM) and NIST IR 8547-ori… |
-| 2026-12-31 20:02:29 | [llm-edge-runtime](https://pypi.org/project/llm-edge-runtime/) | 1.0.0 | Milad Saraf <info@miladsaraf.… | 336.3 kB | RAM-governed local LLM runtime, sub-2ms prompt cache, persistent memory, native… |
-| 2026-12-31 20:05:31 | [unpaismejor-product-cost-warehouse](https://pypi.org/project/unpaismejor-product-cost-warehouse/) | 8.0.1.post5 | Fundación Un País Mejor Inc | 50.3 kB | Product cost per warehouse for Tryton |
-| 2026-12-31 20:06:58 | [pydotnet-host](https://pypi.org/project/pydotnet-host/) | 2.0.0 | Zoltan Csizmadia | 282.0 kB | Call C# classes from Python: starts .NET in this process and loads PyDotNet int… |
-| 2026-12-31 20:10:39 | [ffiec-pq](https://pypi.org/project/ffiec-pq/) | 0.1.0 | Ian D. Gow | 1.7 MB | Convert FFIEC Call Report bulk archives to Parquet. |
-| 2026-12-31 20:12:55 | [golfingapi](https://pypi.org/project/golfingapi/) | 1.0.0 | Golfing API | 58.9 kB | Official Python client for the Golfing API: golf results, leaderboards, hole by… |
-| 2026-12-31 20:17:17 | [arbordb](https://pypi.org/project/arbordb/) | 0.1.0 |  | 93.0 kB | Python client for ArborDB, a managed database that learns which results helped. |
-| 2026-12-31 20:17:51 | [esp32-can-telemetry-node](https://pypi.org/project/esp32-can-telemetry-node/) | 2.0.0rc1 | Ercüment Çavuşoğlu | 31.8 kB | Hardware-free CAN telemetry simulation, decoding, and CSV logging for embedded… |
+| 2026-12-31 19:48:04 | [forge-locker](https://pypi.org/project/forge-locker/) | 0.4.0 | Kunal Mamgai | 1.0 MB | Local-first, privacy-preserving engineering memory graph with hybrid search, ev… |
+| 2026-12-31 20:19:44 | [python-calculation-suite](https://pypi.org/project/python-calculation-suite/) | 4.0.0 | Ercüment Çavuşoğlu | 197.2 kB | A modular collection of mathematical and scientific calculation tools. |
+| 2026-12-31 20:21:13 | [pydanfoss-heating](https://pypi.org/project/pydanfoss-heating/) | 0.1.0 |  | 93.6 kB | Python client for Danfoss Icon and DEVIreg Smart heating over SecureDeviceGrid |
+| 2026-12-31 20:22:10 | [farsec-hudhud](https://pypi.org/project/farsec-hudhud/) | 0.8.2 | "FarSec Cyber Security (SMC-P… | 144.7 kB | FarSec Hudhud Community - defensive drone flight-log security analyzer (GNSS sp… |
+| 2026-12-31 20:22:53 | [ouroboros-evo](https://pypi.org/project/ouroboros-evo/) | 2.4.0 | Roshan Kumar <rudra-core-infr… | 997.5 kB | 4-Language Self-Specializing AVX-512F Micro-JIT & Zero-Copy Apache Arrow Analyt… |
+| 2026-12-31 20:25:11 | [abr-au](https://pypi.org/project/abr-au/) | 0.1.1 | DeepCivic | 108.6 kB | MCP server for Australian Business Register (ABN Lookup) data: offline ABN/ACN… |
+| 2026-12-31 20:26:28 | [csvdb-editor](https://pypi.org/project/csvdb-editor/) | 0.1.0 | zenith <atthezenith@proton.me> | 423.0 kB | Edit any SQLite database like a CSV file, with ergonomic inline TEXT editing. |
+| 2026-12-31 20:39:41 | [crawlora-espn](https://pypi.org/project/crawlora-espn/) | 0.1.0 | Crawlora | 28.0 kB | Python client for Crawlora's hosted ESPN API. Access scores, standings, schedul… |
+| 2026-12-31 20:40:45 | [x402-paycheck](https://pypi.org/project/x402-paycheck/) | 0.1.0 | "Lumière L.L.C." <hello@lumie… | 14.0 kB | Check every x402 payment with Lumière PayCheck before your agent pays: trust gr… |
+| 2026-12-31 20:41:47 | [salarydataapi](https://pypi.org/project/salarydataapi/) | 1.0.0 | Salary Data API | 48.5 kB | Official Python client for the Salary Data API: median, mean and hourly pay by… |
+| 2026-12-31 20:44:32 | [ggm](https://pypi.org/project/ggm/) | 0.0.1 | gguf <info@gguf.org> | 3.6 kB | mesh builder |
+| 2026-12-31 20:45:05 | [guion](https://pypi.org/project/guion/) | 0.18.0 |  | 80.8 MB | The Guion programming language: compiler, runtime and tools |
+| 2026-12-31 20:45:53 | [DOEpt](https://pypi.org/project/DOEpt/) | 0.1.0 | Mehdi Mashayekhi | 45.0 kB | Black-box optimization that starts from an experimental design: definitive scre… |
+| 2026-12-31 20:46:08 | [trainformer](https://pypi.org/project/trainformer/) | 0.1.0 | Sourabh Sharma <sour4bh@pm.me> | 138.5 kB | Python-first PyTorch training library for Vision, NLP, and Multimodal models |
+| 2026-12-31 20:50:29 | [bloodpill](https://pypi.org/project/bloodpill/) | 0.1.0 | Gabriel Kent | 2.0 MB | A Python imaging library for agents, written in Blood. Pillow's command names a… |
+| 2026-12-31 20:54:20 | [bloodmap](https://pypi.org/project/bloodmap/) | 0.1.0 | Jacob Schreiber | 1.1 MB | Maps ATAC-seq and single-cell ATAC-seq reads to fragments, peaks and signal |
+| 2026-12-31 20:56:06 | [interlatent-trellis](https://pypi.org/project/interlatent-trellis/) | 0.1.0rc1 |  | 72.8 kB | Move data in and out of Trellis, Interlatent's video database, from code and sc… |
+| 2026-12-31 20:58:59 | [ugoku](https://pypi.org/project/ugoku/) | 0.2.0 | so1ve | 134.4 kB | Deterministic video QA, frame inspection, visual regression diff, and delivery… |
+| 2026-12-31 20:59:11 | [unop](https://pypi.org/project/unop/) | 0.1.0 |  | 366.7 kB | File-first, unopinionated workflow runtime |
+| 2026-12-31 21:00:12 | [conflo-TDI](https://pypi.org/project/conflo-TDI/) | 0.2.6 | Sen-wen Deng <senwen.deng@l2i… | 40.5 MB | Declarative, validated configuration for LISA TDI response and noise models (GB… |
+| 2026-12-31 21:00:58 | [jiglink](https://pypi.org/project/jiglink/) | 0.4.0 | Eventee s.r.o. | 25.7 kB | The Jiglink API from Python: deep links that survive the install. One class, no… |
+| 2026-12-31 21:03:31 | [pytest-ctrf-report](https://pypi.org/project/pytest-ctrf-report/) | 0.1.0 | vovanmix | 26.2 kB | Zero-dependency pytest 8/9+ plugin emitting CTRF v0.0.4 JSON, drop-in pytest-js… |
+| 2026-12-31 21:03:37 | [prek-lint](https://pypi.org/project/prek-lint/) | 0.1.0 | vovanmix | 18.4 kB | Zero-dependency supply-chain security and configuration linter for .pre-commit-… |
+| 2026-12-31 21:03:38 | [pydantic-money](https://pypi.org/project/pydantic-money/) | 0.1.0 | vovanmix | 19.2 kB | Zero-dependency immutable ISO-4217 Decimal & minor-unit Money arithmetic with l… |
+| 2026-12-31 21:03:41 | [sqlitedict-async](https://pypi.org/project/sqlitedict-async/) | 0.1.0 | vovanmix | 14.8 kB | Zero-dependency stdlib sqlite3 WAL-mode sync & asyncio JSON-safe key-value and… |
+| 2026-12-31 21:04:50 | [vecdsl-driver-qdrant](https://pypi.org/project/vecdsl-driver-qdrant/) | 0.1.0 | Elena Akik | 88.5 kB | VDBC 0.1 vendor driver for Qdrant (server over REST, or qdrant-client's local m… |
+| 2026-12-31 21:04:55 | [vecdsl-driver-pgvector](https://pypi.org/project/vecdsl-driver-pgvector/) | 0.1.0 | Elena Akik | 39.2 kB | VDBC 0.1 vendor driver for PostgreSQL with pgvector (psycopg 3): executes vecDS… |
+| 2026-12-31 21:04:59 | [vecdsl-driver-chroma](https://pypi.org/project/vecdsl-driver-chroma/) | 0.1.0 | Elena Akik | 51.7 kB | VDBC 0.1 vendor driver for Chroma (a server over HTTP, through chromadb-client)… |
+| 2026-12-31 21:05:04 | [vecdsl-driver-milvus](https://pypi.org/project/vecdsl-driver-milvus/) | 0.1.0 | Elena Akik | 94.1 kB | VDBC 0.1 vendor driver for Milvus (a server over gRPC, or Milvus Lite in a loca… |
+| 2026-12-31 21:09:54 | [ci-burst](https://pypi.org/project/ci-burst/) | 0.27.0 | ci-burst maintainers | 1.2 MB | Bounded AWS Spot runner capacity for one Forgejo repository queue |
+| 2026-12-31 21:10:38 | [khr3](https://pypi.org/project/khr3/) | 0.43.0 |  | 440.2 kB | Parametric KHR3 CAD documents and editable glTF rigid-body assets |
+| 2026-12-31 21:10:58 | [ergynta](https://pypi.org/project/ergynta/) | 0.0.1 | Ergynta | 16.2 kB | Python client for Ergynta, a control plane for autonomous workers. Early previe… |
+| 2026-12-31 21:13:10 | [dataset-shield](https://pypi.org/project/dataset-shield/) | 0.1.1 | dataset-shield contributors | 54.6 kB | Fast, local-first secret, PII, and prompt-injection scanner & redactor for AI/M… |
+| 2026-12-31 21:13:15 | [tourismapi](https://pypi.org/project/tourismapi/) | 1.0.0 | Tourism API | 66.9 kB | Official Python client for the Tourism API: visitor arrivals, overnight stays a… |
+| 2026-12-31 21:16:41 | [uppercut-sqlite-schema-ladder](https://pypi.org/project/uppercut-sqlite-schema-ladder/) | 1.0.1 | Uppercut Labs <packages@upper… | 16.7 kB | Brings an app's own SQLite file up to its newest schema by PRAGMA user_version,… |
+| 2026-12-31 21:17:23 | [hf-datastore](https://pypi.org/project/hf-datastore/) | 0.2.1 | Charles Fettinger | 669.8 kB | Modular Hugging Face dataset + Storage Bucket storage for Python apps: batched… |

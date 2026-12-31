@@ -1,0 +1,37 @@
+created_at,package,version,author,license,size,summary
+2026-12-31T19:48:04Z,forge-locker,0.4.0,Kunal Mamgai,Apache-2.0,1007200,"Local-first, privacy-preserving engineering memory graph with hybrid search, evidence linking, and MCP server."
+2026-12-31T20:19:44Z,python-calculation-suite,4.0.0,Ercüment Çavuşoğlu,MIT,197158,A modular collection of mathematical and scientific calculation tools.
+2026-12-31T20:21:13Z,pydanfoss-heating,0.1.0,,GPL-3.0-or-later,93602,Python client for Danfoss Icon and DEVIreg Smart heating over SecureDeviceGrid
+2026-12-31T20:22:10Z,farsec-hudhud,0.8.2,"""FarSec Cyber Security (SMC-Private) Ltd"" <info@farsec.com.pk>",MIT,144666,"FarSec Hudhud Community - defensive drone flight-log security analyzer (GNSS spoofing/jamming, C2 link, integrity, Remote ID)"
+2026-12-31T20:22:53Z,ouroboros-evo,2.4.0,Roshan Kumar <rudra-core-infra@users.noreply.github.com>,AGPL-3.0-only,997506,4-Language Self-Specializing AVX-512F Micro-JIT & Zero-Copy Apache Arrow Analytical Execution Engine
+2026-12-31T20:25:11Z,abr-au,0.1.1,DeepCivic,Apache-2.0,108633,"MCP server for Australian Business Register (ABN Lookup) data: offline ABN/ACN validation, a local bulk-extract index, and optional live ABR web services."
+2026-12-31T20:26:28Z,csvdb-editor,0.1.0,zenith <atthezenith@proton.me>,MIT,423004,"Edit any SQLite database like a CSV file, with ergonomic inline TEXT editing."
+2026-12-31T20:39:41Z,crawlora-espn,0.1.0,Crawlora,MIT,27965,"Python client for Crawlora's hosted ESPN API. Access scores, standings, schedules, rosters, player statistics, and sports news."
+2026-12-31T20:40:45Z,x402-paycheck,0.1.0,"""Lumière L.L.C."" <hello@lumierepaycheck.org>",MIT,14012,"Check every x402 payment with Lumière PayCheck before your agent pays: trust grade, price, payout-wallet hijack and OFAC checks. One line on the official x402 Python client."
+2026-12-31T20:41:47Z,salarydataapi,1.0.0,Salary Data API,MIT,48520,"Official Python client for the Salary Data API: median, mean and hourly pay by occupation, area, age, sex and schooling, in more than 60 countries."
+2026-12-31T20:44:32Z,ggm,0.0.1,gguf <info@gguf.org>,,3624,mesh builder
+2026-12-31T20:45:05Z,guion,0.18.0,,MIT,80756885,"The Guion programming language: compiler, runtime and tools"
+2026-12-31T20:45:53Z,DOEpt,0.1.0,Mehdi Mashayekhi,MIT,44987,"Black-box optimization that starts from an experimental design: definitive screening, Plackett-Burman and fractional factorial designs, followed by Bayesian optimization or sequential zooming."
+2026-12-31T20:46:08Z,trainformer,0.1.0,Sourabh Sharma <sour4bh@pm.me>,MIT,138503,"Python-first PyTorch training library for Vision, NLP, and Multimodal models"
+2026-12-31T20:50:29Z,bloodpill,0.1.0,Gabriel Kent,MIT,2041280,"A Python imaging library for agents, written in Blood. Pillow's command names and pixels, faster and smaller. Experimental."
+2026-12-31T20:54:20Z,bloodmap,0.1.0,Jacob Schreiber,MIT AND BSD-3-Clause,1145737,"Maps ATAC-seq and single-cell ATAC-seq reads to fragments, peaks and signal"
+2026-12-31T20:56:06Z,interlatent-trellis,0.1.0rc1,,Apache-2.0,72825,"Move data in and out of Trellis, Interlatent's video database, from code and scheduled jobs."
+2026-12-31T20:58:59Z,ugoku,0.2.0,so1ve,MIT,134372,"Deterministic video QA, frame inspection, visual regression diff, and delivery toolkit (CLI, Python API, and MCP)."
+2026-12-31T20:59:11Z,unop,0.1.0,,Apache-2.0,366720,"File-first, unopinionated workflow runtime"
+2026-12-31T21:00:12Z,conflo-TDI,0.2.6,Sen-wen Deng <senwen.deng@l2it.in2p3.fr>,,40478711,"Declarative, validated configuration for LISA TDI response and noise models (GB, MBHB, StBHB, noise backgrounds)."
+2026-12-31T21:00:58Z,jiglink,0.4.0,Eventee s.r.o.,MIT,25734,"The Jiglink API from Python: deep links that survive the install. One class, nothing beyond the standard library."
+2026-12-31T21:03:31Z,pytest-ctrf-report,0.1.0,vovanmix,MIT,26165,"Zero-dependency pytest 8/9+ plugin emitting CTRF v0.0.4 JSON, drop-in pytest-json-report v1 compatible JSON, and OASIS SARIF 2.1.0 with xdist, rerunfailures, and stdout streaming support."
+2026-12-31T21:03:37Z,prek-lint,0.1.0,vovanmix,MIT,18435,Zero-dependency supply-chain security and configuration linter for .pre-commit-config.yaml and prek.toml with OASIS SARIF 2.1.0 and GitHub Actions output.
+2026-12-31T21:03:38Z,pydantic-money,0.1.0,vovanmix,MIT,19225,Zero-dependency immutable ISO-4217 Decimal & minor-unit Money arithmetic with lossless Largest-Remainder allocation and native Pydantic v2 core/JSON schema hooks (modern replacement for py-moneyed &…
+2026-12-31T21:03:41Z,sqlitedict-async,0.1.0,vovanmix,MIT,14754,Zero-dependency stdlib sqlite3 WAL-mode sync & asyncio JSON-safe key-value and point-in-time reversible agent checkpoint store (modern pickle-free replacement for sqlitedict).
+2026-12-31T21:04:50Z,vecdsl-driver-qdrant,0.1.0,Elena Akik,Apache-2.0,88533,"VDBC 0.1 vendor driver for Qdrant (server over REST, or qdrant-client's local mode): executes vecDSL programs through the vecdsl core"
+2026-12-31T21:04:55Z,vecdsl-driver-pgvector,0.1.0,Elena Akik,Apache-2.0,39230,VDBC 0.1 vendor driver for PostgreSQL with pgvector (psycopg 3): executes vecDSL programs through the vecdsl core
+2026-12-31T21:04:59Z,vecdsl-driver-chroma,0.1.0,Elena Akik,Apache-2.0,51673,"VDBC 0.1 vendor driver for Chroma (a server over HTTP, through chromadb-client): executes vecDSL programs through the vecdsl core"
+2026-12-31T21:05:04Z,vecdsl-driver-milvus,0.1.0,Elena Akik,Apache-2.0,94055,"VDBC 0.1 vendor driver for Milvus (a server over gRPC, or Milvus Lite in a local file): executes vecDSL programs through the vecdsl core"
+2026-12-31T21:09:54Z,ci-burst,0.27.0,ci-burst maintainers,GPL-3.0-only,1202346,Bounded AWS Spot runner capacity for one Forgejo repository queue
+2026-12-31T21:10:38Z,khr3,0.43.0,,MIT,440250,Parametric KHR3 CAD documents and editable glTF rigid-body assets
+2026-12-31T21:10:58Z,ergynta,0.0.1,Ergynta,Apache-2.0,16175,"Python client for Ergynta, a control plane for autonomous workers. Early preview."
+2026-12-31T21:13:10Z,dataset-shield,0.1.1,dataset-shield contributors,MIT,54623,"Fast, local-first secret, PII, and prompt-injection scanner & redactor for AI/ML datasets."
+2026-12-31T21:13:15Z,tourismapi,1.0.0,Tourism API,MIT,66946,"Official Python client for the Tourism API: visitor arrivals, overnight stays and tourism spending by country and month, public holidays and exchange rates."
+2026-12-31T21:16:41Z,uppercut-sqlite-schema-ladder,1.0.1,Uppercut Labs <packages@uppercut-labs.com>,MIT,16689,"Brings an app's own SQLite file up to its newest schema by PRAGMA user_version, all steps in one transaction, and refuses a file from a newer build or from another app without touching it."
+2026-12-31T21:17:23Z,hf-datastore,0.2.1,Charles Fettinger,MIT,669787,"Modular Hugging Face dataset + Storage Bucket storage for Python apps: batched commits, bucket fallback, sync, encryption, MCP server."
