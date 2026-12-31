@@ -1,0 +1,41 @@
+created_at,package,version,author,license,size,summary
+2026-12-31T10:25:58Z,tokenloop-bridge,0.1.1,TokenLoop Contributors,MIT,26482,Zero-dependency OpenAI Responses API <-> Chat Completions bridge library and local proxy for Codex CLI 0.180+
+2026-12-31T10:28:12Z,open-skill-eval,0.1.0,Evan Song,MIT AND Apache-2.0 AND ISC,362500,Install the Luma Skill Eval workbench and standalone evaluation workers
+2026-12-31T10:28:59Z,oport,1.0.1,Alberto Gallini,LicenseRef-OpenPort-NonCommercial,345195,"Portfolio analytics engine: daily performance, return attribution, risk and fixed income analytics over a holdings and transaction history."
+2026-12-31T10:30:39Z,agenteval-ci,0.1.0,,MIT,1374852,"Find out which change broke your AI agent, why, and what it costs"
+2026-12-31T10:37:43Z,emote-py,1.0.0,巧克力Chocola,MIT,155541,"A Python library for rendering E-mote models with OpenGL, featuring built-in PSB parsing and texture preprocessing."
+2026-12-31T10:40:18Z,livekit-plugins-tinyasr,0.1.1,Jaffar Jawed,MIT AND Apache-2.0,2652235,"Self-hosted TinyASR streaming speech-to-text for LiveKit Agents, on CPU"
+2026-12-31T10:42:40Z,jupyter-claude-acp,0.119.2,Michal Krassowski,BSD-3-Clause,35957,Use Claude Code in Jupyter AI without installing Node.js
+2026-12-31T10:42:49Z,jupyter-codex-acp,2.17.0,Michal Krassowski,BSD-3-Clause AND Apache-2.0 AND ISC AND MIT,6015490,Use Codex in Jupyter AI without installing Node.js
+2026-12-31T10:42:51Z,ankitx-helper,1.0.1,,,2151,helper
+2026-12-31T10:42:54Z,jupyter-pi-acp,0.0.36,Michal Krassowski,BSD-3-Clause AND Apache-2.0 AND ISC AND MIT,2050306,Use Pi in Jupyter AI without installing Node.js
+2026-12-31T10:43:48Z,spreen-readme,0.1.0,hayat01sh1da,MIT,49239,Create README.md from the repository it documents and keep it up to date.
+2026-12-31T10:44:03Z,selkie-ml,0.1.0,Solomon Matthews <smat@selkie-ml.org>,Apache-2.0,5923958,"Hardware-aware ML compiler, verifier, and multi-backend inference runtime"
+2026-12-31T10:45:11Z,dof-mod-tianque-item-noperiod,1.0.1,天阙,,3117,Python reader and S8A7E data patch for item 490713359
+2026-12-31T10:46:03Z,picpio,0.1.0,CURIOUS WORM,PICPIO — END USER LICENSE AGREEMENT (EULA) PIC Microcontroller IDE for Visual Studio Code Copyright…,15811,PICPIO Link: drive a PIC microcontroller's pins from Python over the USB cable - no C code
+2026-12-31T10:47:32Z,ai-privacy-mask,0.1.13,,Apache-2.0 AND OFL-1.1,57845516,폴더의 개인정보를 가린 채 Claude Code나 Codex를 여는 명령
+2026-12-31T10:49:40Z,ones-web-pentest,1.0.0,Onesinus Tamba <onesinustamba@gmail.com>,MIT,1267846,"Self-hosted web application penetration-testing platform with a FastAPI backend, native async scanning engine and bundled web UI."
+2026-12-31T10:52:08Z,tachles,0.2.0,Alexander Zaikman,MIT,525404,Run AI agents locally with enforced messaging permissions and durable delivery over NATS.
+2026-12-31T10:54:01Z,belong,0.3.0,,MIT,103265,Score microbial community membership using gene content and a community profile
+2026-12-31T10:55:46Z,clauq-btm,0.1.0,Mihir Karandikar <mihirkkarandikar@gmail.com>,MIT,45923,Claude-Queue Background Task Manager
+2026-12-31T10:55:57Z,palier,1.0.1,,Apache-2.0,11679766,Reactive Python data apps with a Rust server and Arrow tables.
+2026-12-31T10:56:33Z,sidechain,0.4.2,dfam13,Apache-2.0,107960,"See what a token saver would really take off your Claude Code bill, from your own history."
+2026-12-31T10:57:57Z,darkmeter,0.1.0,,MIT,15436,"Darkmeter for Python servers: report sign-ins and AI usage in the background, without slowing or breaking your app."
+2026-12-31T10:58:52Z,schemaguard-engine,0.1.0a1,SchemaGuard contributors,MIT,116011,"A data reliability, profiling, and CI contract engine for Python data pipelines."
+2026-12-31T10:58:56Z,neustars,0.1.0,,,9143000,"Nuclear Equations, Unified Structure, Tides And Relativistic Solver"
+2026-12-31T11:03:40Z,brink-slope,0.4.0,brink contributors,MIT,824140,"Slope stability by limit equilibrium for AI agents and Python: Bishop, Janbu, Spencer, GLE, slip surface search, MCP server"
+2026-12-31T11:04:28Z,hyfer,0.1.0,,Apache-2.0,84547,"Python SDK for Hyfer sandboxes: Firecracker microVMs for code and agents, paid by the second"
+2026-12-31T11:04:50Z,quafumind,0.1.0,,,5199,Install the QUAFU SDK and quantum algorithms together for local and cloud computing
+2026-12-31T11:07:29Z,serena-plus-plugin,0.1.1,Matheus Cunha,MIT,11773,Run externally managed language servers with Serena's SolidLSP backend
+2026-12-31T11:07:30Z,serena-plus,0.1.1,Matheus Cunha,GPL-3.0-or-later,2168604,"Serena with read-only settings, private runtime state and managed language servers"
+2026-12-31T11:07:48Z,veiled.py,0.1.0a0,,MIT,432851,Python bot library for Veiled with a discord.py style API
+2026-12-31T11:09:34Z,chess-analysis-mcp,0.1.0,,GPL-3.0-or-later,97452,An MCP server that answers questions about chess positions with Stockfish
+2026-12-31T11:09:54Z,lab-molarity-calc,1.0.0,NBK Devs <nbkdevs@gmail.com>,MIT,8919,"Analytical chemistry molarity, serial dilution, and amino acid sequence MW calculator for laboratory research."
+2026-12-31T11:10:19Z,plumber-in-yorba-linda,1.0.0,,,9385,"Plumber in Yorba Linda — 24/7 emergency plumbing, drain cleaning, water heater repair and leak detection in Yorba Linda, CA. Licensed #1116332, 20+ years. Call (877) 862-1755."
+2026-12-31T11:15:34Z,sokketter,0.0.0,,,2470,Placeholder: the sokketter bindings will be published here.
+2026-12-31T11:17:12Z,trc-perception-benchmark,0.0.1,,,481,Reserved name.
+2026-12-31T11:17:29Z,archkeep,0.12.0,Lior Halfon,MIT,2734789,Architecture viewer and dependency-rules checker for Python and TypeScript code bases
+2026-12-31T11:17:49Z,auto-draw-realtime,0.1.0,,LicenseRef-All-Rights-Reserved,64357,"Redraw a whole video scene by scene, with an agent directing every prompt from the subtitles and sampled frames"
+2026-12-31T11:18:10Z,tr-unslop,0.6.0,Mustafa Can Nacak,MIT,115622,"Türkçe metinlerdeki Yapay Zekâ Türkçesini (AI-slop), çeviri kokusunu, stilometrik tekdüzeleşmeyi ve TDK hatalarını tespit edip temizleyen sıfır bağımlılıklı Python tarayıcı ve Agent Skill paketi."
+2026-12-31T11:18:57Z,mowa-openai-agents,0.1.0,Bruce Gardiner (ScrAtcH),Apache-2.0,25338,MO·WA profile for the OpenAI Agents SDK
+2026-12-31T11:20:41Z,usestatemachines,0.1.0rc1,,,217093,Start disposable State Machines apps and clean them up after use.
