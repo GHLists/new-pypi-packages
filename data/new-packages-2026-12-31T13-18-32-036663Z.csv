@@ -1,0 +1,49 @@
+created_at,package,version,author,license,size,summary
+2026-12-31T12:24:44Z,HxoyNii2Dcm,0.2.0,HxoyCodeRepo <haixiang20201213@gmail.com>,BSD-3-Clause,56220,HxoyNii2Dcm: Convert 3D NIfTI (.nii / .nii.gz) medical images to standards-compliant CT/MR/SVR DICOM series
+2026-12-31T12:26:23Z,agent-transcript-audit,0.1.0,Peyman-Neliman,MIT,149078,"Deterministic, zero-dependency CLI auditing AI coding-agent transcripts (Claude Code, Codex, generic JSON/JSONL) for silent re-read loops, retry storms, token burn spikes, uncapped tool dumps, and ca…"
+2026-12-31T12:27:35Z,crondial,0.1.0,jreami,MIT,126841,"See when cron jobs will really run: DST traps, overlaps and a local dashboard."
+2026-12-31T12:29:11Z,multi-language-cmd,6.4.8,,,241676,"Universal Multilingual Shell for CMD, PowerShell, macOS, Linux & 109 Languages"
+2026-12-31T12:30:41Z,patch-tournament,0.3.0a2,Patch Tournament contributors,MIT,73174,Three-agent patch comparison with independent grading and factual diff guards
+2026-12-31T12:32:26Z,agent-storefront,0.2.0,RoamLoop Maintainers,Apache-2.0,121514,"A local product catalog, UCP search profile, MCP tools and scoped checkout simulator."
+2026-12-31T12:33:21Z,dazsqlcheck,0.1.0,pedrobtz,MIT,182140,"Check the queries your PySpark functions build, without Spark or access to the data."
+2026-12-31T12:35:26Z,tiny-tracer,0.1.0,R. J. Moerland,GPL-3.0-only,349459,A tiny ray tracer for geometrical optics in 3D
+2026-12-31T12:35:38Z,thirdperimeter,0.0.1,Third Perimeter,,5577,Checks that a Third Perimeter API key is whole. The Third Perimeter library for Python will be released under this name.
+2026-12-31T12:38:37Z,jupyterlab-shadcn-theme,0.1.0,erkin98 <erkinqara@proton.me>,BSD-3-Clause AND MIT,688976,"shadcn/ui themes for JupyterLab, light and dark"
+2026-12-31T12:38:38Z,evidence-grounding,0.6.0,Aegean AI,MIT,233797,Check that every quote and value in an Open Knowledge Format (OKF) bundle is really in the PDF or spreadsheet it cites
+2026-12-31T12:40:22Z,isparse-cu11,0.1.0,bnu-sys,MulanPSL-2.0,43721688,Native C++/CUDA sparse linear solver toolkit with a Python host Adapter.
+2026-12-31T12:40:34Z,isparse-cu13,0.1.0,bnu-sys,MulanPSL-2.0,63029476,Native C++/CUDA sparse linear solver toolkit with a Python host Adapter.
+2026-12-31T12:40:38Z,isparse-cu12,0.1.0,bnu-sys,MulanPSL-2.0,61317775,Native C++/CUDA sparse linear solver toolkit with a Python host Adapter.
+2026-12-31T12:41:36Z,hierscope,0.1.9,"Huu Dat Nguyen, Thi Len Ho",GPL-3.0-or-later,308423,Analysis of nested microscopy data and prediction of type I error rates
+2026-12-31T12:42:02Z,napari-hierscope,0.1.9,"Huu Dat Nguyen, Thi Len Ho",GPL-3.0-or-later,317342,napari plugin for hierscope: quantify confocal stacks and compare groups with the animal as the experimental unit
+2026-12-31T12:43:47Z,helix-solver,0.1.1,,LGPL-3.0-or-later,29293161,Python API for the Helix SMT solver (Z3-compatible interface with Craig interpolation and Resolute proofs)
+2026-12-31T12:44:18Z,llm-access,0.8.1,Stuart Gow,MIT,104012,"One registry of language models and one way to call them, for any Python project"
+2026-12-31T12:46:24Z,grakone,0.2.0,,Apache-2.0,353469,PyTorch-native GPU conic optimization solver for Decision-Focused Learning
+2026-12-31T12:46:42Z,mceg-rules,0.0.1,Hajime Kawahara,MIT,19502,Portable inference rules and optional Lean checks for MCEG studies
+2026-12-31T12:46:47Z,rune-lang,0.2.0,,MIT,96093,"The compiler chooses your algorithm, and proves it -- a closed-vocabulary DSL over collections and graphs."
+2026-12-31T12:46:54Z,physiqz,0.0.1,Bayram Kotan,MIT,3999337,"Physics simulation engine: validated models, unit-checked scenarios, sweeps and uncertainty analysis"
+2026-12-31T12:47:45Z,chaoxing-fc,0.1.1,"ArchivalEra <archivalera@users.noreply.github.com>, Daoqingfeng Cai <cdqf486@nuaa.edu.cn>",AGPL-3.0-or-later,229501,"Read-only personal course data, accessibility & archival CLI client for Chaoxing (AGPL-3.0)"
+2026-12-31T12:48:21Z,html-to-markdown-converter,0.1.0,,MIT OR Apache-2.0,63258194,"Convert HTML to Markdown: the main content for language models, or the whole page."
+2026-12-31T12:48:26Z,variantgate-agno,0.1.0,,MIT,12745,Review paused Agno tool calls in a VariantGate inbox.
+2026-12-31T12:48:49Z,mailshepherd-mcp,0.2.0,Tobias Jul Kastrup,MIT,208854,"MCP server for Apple Mail on macOS. Fast, token-efficient mailbox insight straight from Mail's own index, plus safe, reversible bulk actions with role-based permissions."
+2026-12-31T12:49:11Z,bhshot,0.1.0,Adam Hassan <adamkadaban@gmail.com>,MIT,687571,Report-ready figures from BloodHound CE
+2026-12-31T12:50:46Z,cogerra-finetune,0.2.0,John Wylie,MIT,174493,"Domain fine-tuning for Cogerra: Hugging Face downloads, typed training records, loss-masked rendering, evals, quant variants, serving, and browser-ready chat."
+2026-12-31T12:50:59Z,cogerra,1.7.0,John Wylie,MIT,1361381,"The AI stack for Python: agents, workflows, evals, fine-tuned models, and a ready-made software factory."
+2026-12-31T12:53:34Z,aeos,0.1.0,Aegean AI,Apache-2.0,5914,Aegean AI OS from Python: run your own code on a GPU cluster and get the results.
+2026-12-31T12:56:28Z,django-abx-search,0.1.0,,MIT,198077,"Django search fields, Boolean queries, ranked pages, streaming results and optional admin controls"
+2026-12-31T12:56:52Z,django-rules-engine,0.1.0,,MIT,28002,Compile typed rules into Django queryset predicates
+2026-12-31T12:56:57Z,kelson-sdk,0.1.0,Kelson Contributors <hello@kelsonfs.dev>,MIT OR Apache-2.0,102573,Zero-dependency Python SDK (sync + async) and framework adapters for Kelson
+2026-12-31T12:57:01Z,kelson-harbor,0.1.0,Kelson Contributors <hello@kelsonfs.dev>,MIT OR Apache-2.0,46073,Drop-in Harbor / Terminal-Bench BaseEnvironment backend for Kelson with zero-VM verification and Ed25519 signed execution receipts
+2026-12-31T12:58:26Z,django-admin-change-form,0.1.0,,MIT,35005,"Action toolbar, fieldsets and diagrams for Django admin change forms"
+2026-12-31T12:58:51Z,django-compact-uuid,0.1.0,,MIT,9830,"Compact UUIDs, UUIDv7 generation and suffix lookups for Django"
+2026-12-31T12:59:29Z,mountkeeper,0.1.0,mountkeeper contributors,MIT,11641023,"Find NFS mounts, rank space use, link or move files to local disk"
+2026-12-31T13:00:28Z,mowa-pydantic-ai,0.1.0,Bruce Gardiner (ScrAtcH),Apache-2.0,27251,MO·WA profile for Pydantic AI
+2026-12-31T13:01:27Z,mcp-caseforge,0.1.0,saichandra nerella,MIT,33648,Generate reviewable MCP tool-call test fixtures from tool schemas
+2026-12-31T13:02:59Z,binpacking-solver,0.1.0,Saito Tsutomu,Apache-2.0,27955,A one-dimensional bin packing solver that also returns a lower bound (ビンパッキング問題のソルバー)
+2026-12-31T13:03:44Z,saltext.saltcheck,0.1.0,Andru Cherny <a.cherny@rndteam.net>,Apache Software License,110224,Salt Extension for Saltcheck: unit testing of Salt states
+2026-12-31T13:04:20Z,docxtplrs,0.3.5,,,14660082,Rust implementation of python-docx-template (docxtpl) with Python bindings
+2026-12-31T13:06:05Z,mp3marq,0.1.0,Xaeian,MIT,66371,Speech recordings with fluent API and optional markdown support
+2026-12-31T13:09:01Z,weierstrass,0.1.0,Gabriel Barberini,MIT,275164,"Self-verifying meta software factory with trusted-base ratchets, Topos PLATINUM gates, Pydantic interface invariants, and Lean 4 symbolic complexity bounds."
+2026-12-31T13:11:28Z,wardcage,0.5.1,yingzhongshuoqi,Apache-2.0,44785283,Local zero-trust MCP security proxy and policy gateway for AI coding agents
+2026-12-31T13:12:01Z,wormsieve,0.1.3,,Apache-2.0,271468,Defensive scanner for malicious packages and supply-chain worms
+2026-12-31T13:17:34Z,ocs-validator,1.0.2,,CC0-1.0,72746,Offline Open Changelog Standard 1.0 validation and release-note conversion
+2026-12-31T13:18:00Z,universal-database,1.0.0,Abhinav Priyadarshi,PolyForm-Small-Business-1.0.0 OR PolyForm-Noncommercial-1.0.0,3648467,"Multi-model database (row, column, time-series, blob, vector) in pure Python, no dependencies"
