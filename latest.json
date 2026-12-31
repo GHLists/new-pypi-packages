@@ -1,62 +1,34 @@
 {
   "list": {
-    "count": 38,
-    "from": "2026-12-31T03:18:47.432764Z",
-    "path": "data/new-packages-2026-12-31T04-19-51-622955Z.csv",
-    "to": "2026-12-31T04:19:51.622955Z"
+    "count": 39,
+    "from": "2026-12-31T04:19:51.622955Z",
+    "path": "data/new-packages-2026-12-31T05-18-31-636077Z.csv",
+    "to": "2026-12-31T05:18:31.636077Z"
   },
   "pending": [
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-31T02:44:34Z",
       "package": "coinbase_mcp",
       "since": "2026-12-31T02:22:02.290893Z",
       "version": "0.4.0"
     },
     {
-      "attempts": 4,
-      "created_at": "2026-12-31T00:55:56Z",
-      "package": "evm_mcp",
-      "since": "2026-12-31T00:18:31.457859Z",
-      "version": "0.3.0"
+      "attempts": 1,
+      "created_at": "2026-12-31T05:18:28Z",
+      "package": "torca-cli",
+      "since": "2026-12-31T04:19:51.622955Z",
+      "version": null
     },
     {
-      "attempts": 4,
-      "created_at": "2026-12-31T00:47:22Z",
-      "package": "evm_wallet_mcp",
-      "since": "2026-12-31T00:18:31.457859Z",
-      "version": "0.3.0"
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-31T00:56:00Z",
-      "package": "mcp_wallet",
-      "since": "2026-12-31T00:18:31.457859Z",
-      "version": "0.3.0"
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-31T00:48:05Z",
-      "package": "mcp_wallet_kit",
-      "since": "2026-12-31T00:18:31.457859Z",
-      "version": "0.3.0"
-    },
-    {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-31T02:44:31Z",
       "package": "trustwallet_mcp",
       "since": "2026-12-31T02:22:02.290893Z",
       "version": "0.4.0"
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-31T00:53:06Z",
-      "package": "yiaw",
-      "since": "2026-12-31T00:18:31.457859Z",
-      "version": null
     }
   ],
-  "serial": 46016067,
+  "serial": 46018207,
   "source_truncated": false,
-  "window": "2026-12-31T04:19:51.622955Z"
+  "window": "2026-12-31T05:18:31.636077Z"
 }

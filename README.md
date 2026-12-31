@@ -8,49 +8,50 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 04:19 UTC
+## Latest list — 2026-12-31 05:18 UTC
 
-New packages created between 2026-12-31 03:18 UTC and 2026-12-31 04:19 UTC.
+New packages created between 2026-12-31 04:19 UTC and 2026-12-31 05:18 UTC.
 
-[Full CSV](data/new-packages-2026-12-31T04-19-51-622955Z.csv)
+[Full CSV](data/new-packages-2026-12-31T05-18-31-636077Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2026-12-31 03:20:40 | [ufactory-mujoco](https://pypi.org/project/ufactory-mujoco/) | 0.3.0 |  | 112.8 MB | MuJoCo simulation suite for UFACTORY robot arms (xArm 5/6/7, UF850, Lite 6), gr… |
-| 2026-12-31 03:21:27 | [launch-readiness](https://pypi.org/project/launch-readiness/) | 1.1.0 | LaunchYay | 21.7 kB | Looks at your home page before a launch, the way a stranger, a chat app and a s… |
-| 2026-12-31 03:24:31 | [carf-xml](https://pypi.org/project/carf-xml/) | 0.1.0 | Everlasting Data Labs | 53.2 kB | Local-first OECD CARF v2.0, EU DAC8, and EU DAC7 AEOI XML validator, 35-country… |
-| 2026-12-31 03:25:41 | [chesstensors](https://pypi.org/project/chesstensors/) | 0.1.0 |  | 6.1 MB | Chess games as arrays, ready for training |
-| 2026-12-31 03:26:26 | [anpay](https://pypi.org/project/anpay/) | 0.1.1 |  | 37.1 kB | anpay from Python servers: create checkouts, confirm returns, verify webhooks (… |
-| 2026-12-31 03:27:32 | [verge-3d](https://pypi.org/project/verge-3d/) | 0.2.0 |  | 3.9 MB | Programmable & hybrid 3D printing toolpaths, physical verifier, and 3D previewe… |
-| 2026-12-31 03:27:36 | [b2b-outbound-mcp-workflows](https://pypi.org/project/b2b-outbound-mcp-workflows/) | 1.0.0 | Austin Tai | 18.7 kB | MCP server for daily B2B buying-signal monitors (Shopify churn leads, SEC Form… |
-| 2026-12-31 03:27:41 | [aiomt](https://pypi.org/project/aiomt/) | 0.1.1 | AYMEN A <let.me.code.safe@gma… | 7.7 MB | Fast, private async translation for Python. 82 languages in any direction, no G… |
-| 2026-12-31 03:28:12 | [unilean](https://pypi.org/project/unilean/) | 1.1.1 |  | 47.7 kB | UniLean remote Lean builds and interactive proof sessions |
-| 2026-12-31 03:28:44 | [rain-atlas](https://pypi.org/project/rain-atlas/) | 0.1.0 | Vers3Dynamics | 11.0 MB | R.A.I.N. ATLAS: a local-first scientific instrument with executable skills, bou… |
-| 2026-12-31 03:30:21 | [ipc9988](https://pypi.org/project/ipc9988/) | 1.0.0 | Your Name | 59.8 kB | Control NHD-865-class IP cameras (RaySharp 9988 protocol) over the network, wit… |
-| 2026-12-31 03:32:33 | [causalsim](https://pypi.org/project/causalsim/) | 0.2.0 | Dili Maduabum <maduabumdili@g… | 44.7 kB | Easy data simulation for causal inference researchers |
-| 2026-12-31 03:32:59 | [pimitly](https://pypi.org/project/pimitly/) | 0.0.1 | pimitly | 2.8 kB | pimitly encryption SDK for Python (placeholder: reserves the pimitly name on Py… |
-| 2026-12-31 03:33:05 | [gfql](https://pypi.org/project/gfql/) | 0.63.4 |  | 23.5 kB | Embeddable Graph dataFrame Query Language |
-| 2026-12-31 03:34:20 | [verisql-mcp](https://pypi.org/project/verisql-mcp/) | 0.1.0 | VeriSQL Maintainers | 201.8 kB | Enterprise-grade, zero-trust Model Context Protocol (MCP) server for verified T… |
-| 2026-12-31 03:35:08 | [hexlabs-self-destruct](https://pypi.org/project/hexlabs-self-destruct/) | 1.3.9 | HexLabs | 22.9 kB | Impending doom, indefinitely postponed. A harmless terminal countdown. |
-| 2026-12-31 03:41:13 | [ekmessage](https://pypi.org/project/ekmessage/) | 0.1.0 | EK Ra Sunya Inc | 18.4 kB | Official Python SDK for the EK Message API: SMS, OTP and WhatsApp messaging in… |
-| 2026-12-31 03:41:23 | [codex-control](https://pypi.org/project/codex-control/) | 1.1.2 | Rob Vella <me@robvella.com> | 39.5 kB | codexctl: headless control of Codex desktop and CLI sessions. |
-| 2026-12-31 03:41:27 | [l2fx-analysis](https://pypi.org/project/l2fx-analysis/) | 0.1.1 |  | 67.4 MB | L2FX Linux x86_64 直读分析、历史 JIT 回放与独立复算 |
-| 2026-12-31 03:42:33 | [fontpkg-taviraj](https://pypi.org/project/fontpkg-taviraj/) | 1.1 |  | 1.7 MB | Taviraj font family, packaged for Python by fontpkg |
-| 2026-12-31 03:42:35 | [fontpkg-fira-sans-extra-condensed](https://pypi.org/project/fontpkg-fira-sans-extra-condensed/) | 4.203 |  | 3.9 MB | Fira Sans Extra Condensed font family, packaged for Python by fontpkg |
-| 2026-12-31 03:42:37 | [fontpkg-gabarito](https://pypi.org/project/fontpkg-gabarito/) | 1.0 |  | 82.7 kB | Gabarito font family, packaged for Python by fontpkg |
-| 2026-12-31 03:42:39 | [fontpkg-mona-sans](https://pypi.org/project/fontpkg-mona-sans/) | 2.0 |  | 436.8 kB | Mona Sans font family, packaged for Python by fontpkg |
-| 2026-12-31 03:45:43 | [tachyon-ops](https://pypi.org/project/tachyon-ops/) | 0.2.1 | Zmang-Tech <xiaoteng@zmang-te… | 242.4 kB | TachyonOps (超光算子库) — 705 ATen operators implemented in TileLang for NVIDIA CUDA… |
-| 2026-12-31 03:48:34 | [iltero](https://pypi.org/project/iltero/) | 0.1.0 | Iltero Team | 1.8 kB | Installs the Iltero CLI, which is published as iltero-cli. |
-| 2026-12-31 03:49:12 | [fba-fee-auditor](https://pypi.org/project/fba-fee-auditor/) | 0.1.0 | RadarBG <hello@radarbg.com> | 8.8 kB | Zero-dependency offline Amazon FBA Fee Preview overcharge and Cubiscan anomaly… |
-| 2026-12-31 03:52:16 | [vapoursynth-fmtc](https://pypi.org/project/vapoursynth-fmtc/) | 31.1 | Laurent de Soras <laurent.de.… | 18.2 MB | Format conversion tools for Vapoursynth and Avisynth+ |
-| 2026-12-31 03:53:47 | [uv-ws-release](https://pypi.org/project/uv-ws-release/) | 0.1.0 | Hao | 56.9 kB | Zero-dependency topological release planner, pre-flight auditor, and wave-by-wa… |
-| 2026-12-31 03:55:15 | [skilos](https://pypi.org/project/skilos/) | 0.5.0 |  | 29.6 kB | Sync AI agent skills from GitHub into many workspaces, with commit pinning, has… |
-| 2026-12-31 03:56:11 | [rosmedic](https://pypi.org/project/rosmedic/) | 0.1.0 | Muhammad Imad | 185.7 kB | Find out why a ROS 2 build or launch failed, fix it, and prove the fix by runni… |
-| 2026-12-31 03:56:14 | [eu-data-act-jan12-switching-airlock](https://pypi.org/project/eu-data-act-jan12-switching-airlock/) | 1.0.1 | GodParticle | 30.8 kB | Offline deterministic Regulation (EU) 2023/2854 (EU Data Act) Chapter VI Articl… |
-| 2026-12-31 03:56:49 | [pyv-model](https://pypi.org/project/pyv-model/) | 0.1.0 | Kyran Tan | 585.3 kB | Formal verification in plain Python |
-| 2026-12-31 04:04:41 | [uvo](https://pypi.org/project/uvo/) | 0.1.0 | Leo Vasanko | 8.0 kB | Run uv with a shared, user-managed installation directory |
-| 2026-12-31 04:05:56 | [datapro-x402-mcp](https://pypi.org/project/datapro-x402-mcp/) | 4.0.1 | Abdou <saloumas12345@gmail.co… | 10.0 kB | Official MCP server for DataPro x402: 42 pay-per-call KyA/KYT security, Token S… |
-| 2026-12-31 04:09:36 | [test-utils-lele](https://pypi.org/project/test-utils-lele/) | 0.1.0 | Your Name <you@example.com> | 9.8 kB | 一个用于学习 Python 工程化的示例工程 |
-| 2026-12-31 04:10:14 | [pipecat-ciada](https://pypi.org/project/pipecat-ciada/) | 0.1.0 |  | 71.7 kB | Word times for the Pipecat voices that do not report them, measured on your own… |
-| 2026-12-31 04:16:15 | [critica](https://pypi.org/project/critica/) | 0.1.0 |  | 109.2 kB | A strict critic for software projects and designs that tells you what to fix fi… |
-| 2026-12-31 04:16:16 | [ac-drift](https://pypi.org/project/ac-drift/) | 0.7.0 |  | 176.3 kB | Find tests that still assert acceptance criteria that have changed. |
+| 2026-12-31 04:24:00 | [margile](https://pypi.org/project/margile/) | 0.7.8 |  | 190.6 kB | Agile boards made of Markdown files, for solo developers and their AI assistant… |
+| 2026-12-31 04:24:22 | [tick-tape](https://pypi.org/project/tick-tape/) | 0.1.0 | SuperInstance (Casey DiGennar… | 839.9 kB | A fixed-step clock kept apart from rendering: an integer accumulator that runs… |
+| 2026-12-31 04:25:20 | [omiclamp-mcp](https://pypi.org/project/omiclamp-mcp/) | 0.4.0 |  | 885.2 kB | MCP server for Omiclamp: cited pharmacogenomic guideline evidence and graded nu… |
+| 2026-12-31 04:25:23 | [procurement-grants-au](https://pypi.org/project/procurement-grants-au/) | 0.1.2 | DeepCivic | 4.4 MB | MCP server for people outside government on how the Australian Government buys… |
+| 2026-12-31 04:25:24 | [viewbolt-ui](https://pypi.org/project/viewbolt-ui/) | 0.8.1 | Tanmay Sakhuja | 9.0 MB | A browser-first Python frontend framework |
+| 2026-12-31 04:25:29 | [orionsleep](https://pypi.org/project/orionsleep/) | 0.1.0 | Eric Udlis <udlis.eric@gmail.… | 29.3 kB | Async client for Orion Sleep Smart Bed |
+| 2026-12-31 04:28:05 | [pybox2d](https://pypi.org/project/pybox2d/) | 2026a0 | Algaves | 15.0 MB | Python bindings (CPython C-API) for Box2D, a 2D physics engine |
+| 2026-12-31 04:28:44 | [deslopper](https://pypi.org/project/deslopper/) | 0.4.1 | Siva Rajesh Kasa, Santhosh Ka… | 21.6 kB | Official Python client and CLI for Deslopper — corpus-relative academic writing… |
+| 2026-12-31 04:30:13 | [pico-studio](https://pypi.org/project/pico-studio/) | 0.1.1 | daiyuxiang | 3.5 MB | 基于 PyQt6 的 ONNX 目标检测验证工具 |
+| 2026-12-31 04:31:42 | [luciu](https://pypi.org/project/luciu/) | 0.1.1 | robyroro | 91.0 kB | Summer water area of any lake, year by year, from free Sentinel-2 images |
+| 2026-12-31 04:36:57 | [raylith](https://pypi.org/project/raylith/) | 0.0.1 | ArkheOx | 12.9 MB | Virtual petrographic microscope: physically based thin-section simulation |
+| 2026-12-31 04:37:23 | [xx-to-pypi](https://pypi.org/project/xx-to-pypi/) | 0.1.0 | whw | 4.7 kB | A tiny math utility library (is_prime, fibonacci, gcd). |
+| 2026-12-31 04:38:19 | [annocrew](https://pypi.org/project/annocrew/) | 0.1.0 | Tianyi Ma | 94.1 kB | Task assignment, annotator isolation and inter-annotator agreement for Label St… |
+| 2026-12-31 04:38:32 | [phrour-sef](https://pypi.org/project/phrour-sef/) | 1.0.0 | Phrourios Security | 57.1 kB | Validate and canonical-hash Security Evidence Format (SEF) 1.0 records |
+| 2026-12-31 04:38:51 | [pytinyasr](https://pypi.org/project/pytinyasr/) | 0.1.0 |  | 3.6 MB | Python bindings for tinyasr: on-device speech recognition, live or from a recor… |
+| 2026-12-31 04:40:40 | [gatedock](https://pypi.org/project/gatedock/) | 0.0.1 | Kevin Ferrero <kevin@ferrero.… | 11.9 kB | Python SDK for building GateDock Docked Apps (pre-release placeholder) |
+| 2026-12-31 04:44:19 | [coursework-mcp](https://pypi.org/project/coursework-mcp/) | 0.1.2 | Evan Litzer | 253.9 kB | An MCP server that helps AI assistants choose algorithms from my graduate cours… |
+| 2026-12-31 04:49:36 | [jiaba-rapid](https://pypi.org/project/jiaba-rapid/) | 0.0.2 | 洛卡 | 16.2 MB | 对 jieba 中文分词进行 Rust 底层重构的高性能实现，接口与默认行为保持完全一致。 |
+| 2026-12-31 04:50:25 | [locuslens](https://pypi.org/project/locuslens/) | 0.4.0 | Fanlin Maxim Wang | 691.3 kB | Publication-quality linear DNA feature maps with recursive local zoom and seque… |
+| 2026-12-31 04:50:55 | [deerflow-extension-bots](https://pypi.org/project/deerflow-extension-bots/) | 0.1.1 |  | 186.8 kB | A Bots page for the DeerFlow workspace, in front of a Bot Host |
+| 2026-12-31 04:51:00 | [kev-time-mcp](https://pypi.org/project/kev-time-mcp/) | 0.1.0 | Kev | 4.1 kB | Add your description here |
+| 2026-12-31 04:51:48 | [designoptpy-mdo](https://pypi.org/project/designoptpy-mdo/) | 0.2.0 | Eduardo Rodrigues Della Noce | 393.5 kB | DesignOptPy multidisciplinary design optimization |
+| 2026-12-31 04:53:08 | [vidskim](https://pypi.org/project/vidskim/) | 0.2.1 | Silas | 218.5 kB | Local-first, token-efficient audio/video skimming engine for AI agents. |
+| 2026-12-31 04:53:44 | [unpaismejor-account-invoice-stock](https://pypi.org/project/unpaismejor-account-invoice-stock/) | 8.2.1.post5 | Fundación Un País Mejor Inc | 79.1 kB | Link stock and invoice for Tryton |
+| 2026-12-31 04:54:05 | [unpaismejor-account-stock-landed-cost](https://pypi.org/project/unpaismejor-account-stock-landed-cost/) | 8.2.2.post5 | Fundación Un País Mejor Inc | 118.2 kB | Landed cost for Tryton |
+| 2026-12-31 04:54:33 | [unpaismejor-account-stock-shipment-cost](https://pypi.org/project/unpaismejor-account-stock-shipment-cost/) | 8.2.2.post5 | Fundación Un País Mejor Inc | 107.3 kB | Shipment cost allocation for Tryton |
+| 2026-12-31 04:59:13 | [ayzo](https://pypi.org/project/ayzo/) | 1.2.0 | Krish Jain | 457.6 kB | Red teaming for the LLM app you built, on your own machine |
+| 2026-12-31 04:59:36 | [pyjmpc](https://pypi.org/project/pyjmpc/) | 0.1.0 | Iput Kasiyanto | 746.3 kB | Linear model predictive control in Python, with C code generation (a port of th… |
+| 2026-12-31 04:59:48 | [apitez.gotm](https://pypi.org/project/apitez.gotm/) | 0.1.0 | Apitez.Gotm Contributors | 218.4 kB | Lightweight, 100% local-only OpenAPI documentation UI and same-origin API workb… |
+| 2026-12-31 05:04:15 | [totame-lead-outcome-audit-mcp](https://pypi.org/project/totame-lead-outcome-audit-mcp/) | 0.1.0 |  | 6.7 kB | MCP server wrapping the TOTAME Lead Outcome Audit API (anonymised CSV reconcili… |
+| 2026-12-31 05:04:52 | [zuuu](https://pypi.org/project/zuuu/) | 26.12.1 | ZackaryW | 56.8 kB | Python utilities for file handling, Git, Markdown tables, and nested data. |
+| 2026-12-31 05:06:16 | [recurringstack](https://pypi.org/project/recurringstack/) | 0.1.0 | Hawkins Technology Group LLC… | 37.1 kB | Official Python client for the RecurringStack API |
+| 2026-12-31 05:08:05 | [planetlib-mceg](https://pypi.org/project/planetlib-mceg/) | 0.0.1 | Hajime Kawahara | 252.7 kB | Planetary science equations and partial models in MCEG format |
+| 2026-12-31 05:11:09 | [arr-sac-tool](https://pypi.org/project/arr-sac-tool/) | 4.1.0 |  | 1.2 MB | Local OpenReview dashboard for ARR and commitment-stage Senior Area Chairs |
+| 2026-12-31 05:11:30 | [scorekit-wjq-72639](https://pypi.org/project/scorekit-wjq-72639/) | 0.1.0 |  | 5.8 kB | A Python package for student score analysis |
+| 2026-12-31 05:12:02 | [backsimlabs](https://pypi.org/project/backsimlabs/) | 0.3.0 |  | 339.4 kB | Technical indicators, market data cleaned into bars, and the client of the stop… |
+| 2026-12-31 05:14:35 | [ai-content-studio](https://pypi.org/project/ai-content-studio/) | 0.3.0 | Abror Kushshiyev <abrorkushsh… | 14.3 MB | From a topic to a finished film: AI script, images or video per scene, narratio… |
+| 2026-12-31 05:16:44 | [tokxray](https://pypi.org/project/tokxray/) | 0.4.0 | haonan-ai <100451453+haonan-a… | 61.8 kB | Zero-dependency local-first Coding Agent token economics X-Ray: pinpoint O(N^2)… |
+| 2026-12-31 05:16:53 | [atheon-sdk](https://pypi.org/project/atheon-sdk/) | 0.2.0 | Hanwha Systems Co., Ltd. | 35.3 kB | Read-only Python client for Atheon ontology services |

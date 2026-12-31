@@ -1,0 +1,40 @@
+created_at,package,version,author,license,size,summary
+2026-12-31T04:24:00Z,margile,0.7.8,,MIT,190597,"Agile boards made of Markdown files, for solo developers and their AI assistants. No server, no account."
+2026-12-31T04:24:22Z,tick-tape,0.1.0,SuperInstance (Casey DiGennaro),MIT,839899,"A fixed-step clock kept apart from rendering: an integer accumulator that runs every owed tick, hashed checkpoints, rewind by snapshot plus input tape, and a comparison that proves two runs identical…"
+2026-12-31T04:25:20Z,omiclamp-mcp,0.4.0,,,885161,"MCP server for Omiclamp: cited pharmacogenomic guideline evidence and graded nutrigenomics, as an educational reference."
+2026-12-31T04:25:23Z,procurement-grants-au,0.1.2,DeepCivic,Apache-2.0,4350286,"MCP server for people outside government on how the Australian Government buys things and gives grants: the Commonwealth Procurement Rules, the Commonwealth Grants Rules and Principles, the PGPA Act…"
+2026-12-31T04:25:24Z,viewbolt-ui,0.8.1,Tanmay Sakhuja,,8959430,A browser-first Python frontend framework
+2026-12-31T04:25:29Z,orionsleep,0.1.0,Eric Udlis <udlis.eric@gmail.com>,MIT,29325,Async client for Orion Sleep Smart Bed
+2026-12-31T04:28:05Z,pybox2d,2026a0,Algaves,Zlib,14964175,"Python bindings (CPython C-API) for Box2D, a 2D physics engine"
+2026-12-31T04:28:44Z,deslopper,0.4.1,"Siva Rajesh Kasa, Santhosh Kasa, Owais Makroo",Apache-2.0,21640,Official Python client and CLI for Deslopper — corpus-relative academic writing style diagnostics (Slop Index)
+2026-12-31T04:30:13Z,pico-studio,0.1.1,daiyuxiang,,3516208,基于 PyQt6 的 ONNX 目标检测验证工具
+2026-12-31T04:31:42Z,luciu,0.1.1,robyroro,MIT,91026,"Summer water area of any lake, year by year, from free Sentinel-2 images"
+2026-12-31T04:36:57Z,raylith,0.0.1,ArkheOx,Apache-2.0,12927452,Virtual petrographic microscope: physically based thin-section simulation
+2026-12-31T04:37:23Z,xx-to-pypi,0.1.0,whw,MIT,4663,"A tiny math utility library (is_prime, fibonacci, gcd)."
+2026-12-31T04:38:19Z,annocrew,0.1.0,Tianyi Ma,Apache-2.0,94114,"Task assignment, annotator isolation and inter-annotator agreement for Label Studio Community"
+2026-12-31T04:38:32Z,phrour-sef,1.0.0,Phrourios Security,Apache-2.0,57071,Validate and canonical-hash Security Evidence Format (SEF) 1.0 records
+2026-12-31T04:38:51Z,pytinyasr,0.1.0,,Apache-2.0,3579612,"Python bindings for tinyasr: on-device speech recognition, live or from a recording, in 75 languages"
+2026-12-31T04:40:40Z,gatedock,0.0.1,Kevin Ferrero <kevin@ferrero.bz>,Apache-2.0,11937,Python SDK for building GateDock Docked Apps (pre-release placeholder)
+2026-12-31T04:44:19Z,coursework-mcp,0.1.2,Evan Litzer,MIT,253925,"An MCP server that helps AI assistants choose algorithms from my graduate coursework, cite the lecture, and ask before going beyond it"
+2026-12-31T04:49:36Z,jiaba-rapid,0.0.2,洛卡,MIT,16219409,对 jieba 中文分词进行 Rust 底层重构的高性能实现，接口与默认行为保持完全一致。
+2026-12-31T04:50:25Z,locuslens,0.4.0,Fanlin Maxim Wang,MIT,691332,Publication-quality linear DNA feature maps with recursive local zoom and sequence display.
+2026-12-31T04:50:55Z,deerflow-extension-bots,0.1.1,,MIT,186824,"A Bots page for the DeerFlow workspace, in front of a Bot Host"
+2026-12-31T04:51:00Z,kev-time-mcp,0.1.0,Kev,,4057,Add your description here
+2026-12-31T04:51:48Z,designoptpy-mdo,0.2.0,Eduardo Rodrigues Della Noce,MIT OR Apache-2.0,393485,DesignOptPy multidisciplinary design optimization
+2026-12-31T04:53:08Z,vidskim,0.2.1,Silas,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ Copyright 2026 vidskim con…",218467,"Local-first, token-efficient audio/video skimming engine for AI agents."
+2026-12-31T04:53:44Z,unpaismejor-account-invoice-stock,8.2.1.post5,Fundación Un País Mejor Inc,GPL-3.0-or-later,79075,Link stock and invoice for Tryton
+2026-12-31T04:54:05Z,unpaismejor-account-stock-landed-cost,8.2.2.post5,Fundación Un País Mejor Inc,GPL-3.0-or-later,118202,Landed cost for Tryton
+2026-12-31T04:54:33Z,unpaismejor-account-stock-shipment-cost,8.2.2.post5,Fundación Un País Mejor Inc,GPL-3.0-or-later,107278,Shipment cost allocation for Tryton
+2026-12-31T04:59:13Z,ayzo,1.2.0,Krish Jain,MIT,457603,"Red teaming for the LLM app you built, on your own machine"
+2026-12-31T04:59:36Z,pyjmpc,0.1.0,Iput Kasiyanto,BSD-3-Clause,746267,"Linear model predictive control in Python, with C code generation (a port of the jMPC Toolbox)"
+2026-12-31T04:59:48Z,apitez.gotm,0.1.0,Apitez.Gotm Contributors,MIT,218372,"Lightweight, 100% local-only OpenAPI documentation UI and same-origin API workbench for FastAPI."
+2026-12-31T05:04:15Z,totame-lead-outcome-audit-mcp,0.1.0,,Proprietary,6690,MCP server wrapping the TOTAME Lead Outcome Audit API (anonymised CSV reconciliation)
+2026-12-31T05:04:52Z,zuuu,26.12.1,ZackaryW,MIT,56797,"Python utilities for file handling, Git, Markdown tables, and nested data."
+2026-12-31T05:06:16Z,recurringstack,0.1.0,Hawkins Technology Group LLC <clientsupport@recurringstack.com>,MIT,37074,Official Python client for the RecurringStack API
+2026-12-31T05:08:05Z,planetlib-mceg,0.0.1,Hajime Kawahara,MIT,252726,Planetary science equations and partial models in MCEG format
+2026-12-31T05:11:09Z,arr-sac-tool,4.1.0,,Apache-2.0,1206923,Local OpenReview dashboard for ARR and commitment-stage Senior Area Chairs
+2026-12-31T05:11:30Z,scorekit-wjq-72639,0.1.0,,MIT,5752,A Python package for student score analysis
+2026-12-31T05:12:02Z,backsimlabs,0.3.0,,Apache-2.0,339449,"Technical indicators, market data cleaned into bars, and the client of the stops-only API."
+2026-12-31T05:14:35Z,ai-content-studio,0.3.0,Abror Kushshiyev <abrorkushshiyev@gmail.com>,MIT,14253601,"From a topic to a finished film: AI script, images or video per scene, narration, FFmpeg montage and publishing to YouTube and Instagram."
+2026-12-31T05:16:44Z,tokxray,0.4.0,haonan-ai <100451453+haonan-ai@users.noreply.github.com>,MIT,61830,"Zero-dependency local-first Coding Agent token economics X-Ray: pinpoint O(N^2) context explosions, prompt-cache breaks, hidden reasoning-token inflation, and noisy tool-output amplification in JSONL…"
+2026-12-31T05:16:53Z,atheon-sdk,0.2.0,"Hanwha Systems Co., Ltd.",LicenseRef-HanwhaSystems-NonCommercial,35311,Read-only Python client for Atheon ontology services
