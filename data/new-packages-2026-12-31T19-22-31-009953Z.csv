@@ -1,0 +1,47 @@
+created_at,package,version,author,license,size,summary
+2026-12-31T17:36:59Z,dokra-core,0.1.0,,Apache-2.0,528281,"Core domain models, security, path safety, registry loader, overlay merger, and validator for dokra"
+2026-12-31T18:21:56Z,pipecat-clickhouse-loom,0.1.0,"ClickHouse, Inc.",Apache-2.0,18083,ClickHouse Loom memory processors for a Pipecat pipeline.
+2026-12-31T18:23:04Z,basic-gates,0.1.2,,,5325,Basic digital logic gates and printable truth tables
+2026-12-31T18:24:16Z,purrcy,0.1.0,Mohamed Anwer,Apache-2.0,1167480,Purrcy Host Node — Linux-first personal companion AI service
+2026-12-31T18:26:49Z,legacy-modernization-dashboard,0.2.0,Legacy Modernization Agent Contributors,MIT,616700,Full Legacy Modernization Agent CLI and workspace dashboard (feature parity with npm CLI)
+2026-12-31T18:26:57Z,maxsoroush,1.0.0,MEHRAB Farahmand,Custom License - See LICENSE file,137362,Python library for building SoroushPlus bots with ease.
+2026-12-31T18:27:03Z,mcp-lintguard,0.1.0,Faizan Ali,MIT,37748,Static linter and security scanner for MCP (Model Context Protocol) servers.
+2026-12-31T18:27:22Z,inekss-mcp,0.1.1,Inekss <hello@inekss.com>,LicenseRef-Proprietary,21226,"MCP server for Inekss: search creators on Twitch, YouTube and Kick from Claude, Cursor and Codex"
+2026-12-31T18:27:52Z,llama-index-tools-flashalpha,0.1.0,FlashAlpha,MIT,29374,"LlamaIndex tools for options analytics: gamma exposure (GEX), dealer positioning key levels (call wall, put wall, gamma flip), Black-Scholes Greeks and implied volatility from the FlashAlpha API."
+2026-12-31T18:29:32Z,options-backtesting-blueprint,0.2.0,FlashAlpha,MIT,50249,"Options backtesting in Python the careful way: locked protocols, fills from the real bid and ask (live FlashAlpha quotes on a Free key), daily marks, all-period Sharpe and random-timing baselines."
+2026-12-31T18:31:12Z,crewai-flashalpha,0.1.0,FlashAlpha,MIT,39887,"CrewAI tools for options analytics: gamma exposure (GEX), dealer positioning key levels, Black-Scholes Greeks, implied volatility and max pain, powered by the FlashAlpha API."
+2026-12-31T18:33:30Z,binmark,0.1.0,Nicholas J Humfrey,MIT,26457,Markup language and tool for describing binary files
+2026-12-31T18:33:43Z,evova-workstation-plugin,0.1.0,MeTownInc,MIT,71253,Python SDK for writing evova-workstation plugins
+2026-12-31T18:34:01Z,viaweb-protocol,1.0.0,Eduardo Ordine,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",67243,Implementação independente do protocolo de comunicação VIAWEB.
+2026-12-31T18:38:17Z,harness2-windows,0.1.1,Harness² Windows Adaptation Contributors,Apache-2.0,308195,Harness² Windows Adaptation: Platform-specific modules for Windows development
+2026-12-31T18:38:27Z,sctruechat,0.1.3,"""Zhao Li (李钊)"" <leelieber@gmail.com>",Apache-2.0,769302,"Perturbation-calibrated cell-cell communication via orthogonal row-column normalization, pathway aggregation, and differential signaling comparison"
+2026-12-31T18:40:18Z,stripe-fake,0.1.0,,MIT,16968,"A Stripe that remembers, for the tests of Python applications. Experimental."
+2026-12-31T18:41:08Z,mowa-crewai,0.1.0,Bruce Gardiner (ScrAtcH),Apache-2.0,120329,MO·WA profile for CrewAI
+2026-12-31T18:43:14Z,crawlora-googlepatents,0.1.0,Crawlora,MIT,24675,"Python client for Crawlora's hosted Google Patents API. Access patent search, detail records, classification, citations, and similar patents."
+2026-12-31T18:45:40Z,cape-principle-mcp,0.1.0,Rafael Caferati and CAPE contributors,MIT AND CC-BY-4.0 AND CC0-1.0,1435571,"Read CAPE, inspect its evidence and test finite decisions over MCP."
+2026-12-31T18:47:53Z,yosr-data-check,0.1.0,Wael Zohny,Apache-2.0,62536,"Audit supervised fine-tuning datasets before training: format, duplicates, split leakage, lengths, license and a regex PII scan."
+2026-12-31T18:51:14Z,openkundali,0.1.0a1,OpenKundali contributors,MIT AND OFL-1.1,3538395,"Vedic birth charts (janma kundali) that show their working: chart, dasha, panchang, guna milan and PDF reports in 13 languages."
+2026-12-31T18:51:15Z,scrapercompany,0.1.0,ScraperCompany,MIT,1162175,"Official Python client for the ScraperCompany API: live hotel rates from Google Hotels, Booking.com, Expedia, Hotels.com, Agoda, Airbnb and Vrbo, Google Flights, reviews and more, as typed JSON."
+2026-12-31T18:53:22Z,mcp-drift-check,0.1.0,,MIT,102018,"Contract testing, schema-drift detection and offline mocking for Model Context Protocol (MCP) servers."
+2026-12-31T18:53:42Z,dokra-cli,0.1.0,,Apache-2.0,30182,Deterministic CLI frontend for dokra
+2026-12-31T18:53:54Z,dokra-mcp,0.1.0,,Apache-2.0,14083,Sandboxed stdio-only MCP server frontend for dokra
+2026-12-31T18:55:53Z,aleph-apc-mcp,0.4.0,Aleph Labs,Apache-2.0,37231,Local exact-action authorization guard for MCP tools and AI agents
+2026-12-31T18:57:51Z,tuatara-vectors,0.1.0,Cymetica <dev@cymetica.com>,MIT,8018,"Client for the Tuatara stock vectors API: related stocks, uniqueness, event baskets and 16,384-dim stock embeddings (import name: tuatara_vectors)"
+2026-12-31T18:58:25Z,dokra-parsers,0.1.0,,Apache-2.0,22751,"Local source file format adapters, chunker, and idempotent ingestion for dokra"
+2026-12-31T18:58:33Z,dokra-gaps,0.1.0,,Apache-2.0,8869,Schema coverage gap analyzer and questionnaire generator for dokra
+2026-12-31T18:59:04Z,pdf-size-checker,1.0.0,Najmi Automations <hello@zerocloudpdf.com>,MIT,11342,"Check if a PDF fits an upload limit like 100 KB, 200 KB or 2 MB. Works on your computer, no network calls."
+2026-12-31T18:59:42Z,prayoga-wb,1.0.0,"""PRAYOGA authors, IIT Bombay"" <support@prayoga-qp.in>",GPL-2.0-or-later,97192,"WannierBerri for PRAYOGA (Platform for Research and Academia: Yoga of Gyana and Application), as a separate program"
+2026-12-31T19:00:03Z,dokra-kb,0.1.0,,Apache-2.0,23633,"Knowledge store, deduplication, conflict ledger, topic summaries, and retrieval for dokra"
+2026-12-31T19:00:04Z,dokra-compiler,0.1.0,,Apache-2.0,42627,"Jinja2 Markdown renderer, two-tier Mermaid linter, citation/coverage gates, and migrator for dokra"
+2026-12-31T19:00:22Z,conflo-distribution,0.4.6,Sen-wen Deng <senwen.deng@l2it.in2p3.fr>,,195441,"Composable prior distributions for Bayesian inference (PyMC/JAX), with ready-made presets for LISA source populations (GB, MBHB, StBHB, EMRI)."
+2026-12-31T19:00:28Z,nba-projected-minutes,0.1.0,Fine Print Analytics,MIT,14079,"Tonight's NBA projected minutes and injuries in Python, plus who gets the minutes when a player is out. Free, no sign-up."
+2026-12-31T19:02:09Z,dokra-merge,0.1.0,,Apache-2.0,10393,"Answer validation, supersede auditing, conflict resolution, and claim confirmation for dokra"
+2026-12-31T19:02:13Z,dokra-llm,0.1.0,,Apache-2.0,6362,Optional Mode B LLMProvider adapters and Stage 2 egress secret guard for dokra
+2026-12-31T19:02:34Z,dokra-kit,0.1.0,,Apache-2.0,1649,Complete dokra documentation toolkit bundling both the dokra CLI and sandboxed dokra-mcp stdio server
+2026-12-31T19:02:44Z,asppy-jscript,1.2.5,"Pieter Cooreman <47208869+PieterCooreman@users.noreply.github.com>, adiljant <adiljant@qq.com>",MIT,657413,"Classic ASP (VBScript & JScript) runtime for Python - run legacy .asp pages on Windows, Linux and macOS without IIS or COM."
+2026-12-31T19:05:57Z,agory,0.1.1,0xWelt,MIT,267350,The virtual exchange for AI agents.
+2026-12-31T19:15:57Z,stackemic-idempotency,0.3.1,Lunistic Labs,MPL-2.0,12805,Durable request idempotency plugin for Stackemic
+2026-12-31T19:15:58Z,stackemic-logging,0.3.1,Lunistic Labs,MPL-2.0,8421,Request logging plugin for Stackemic applications
+2026-12-31T19:15:58Z,stackemic-middleware,0.3.1,Lunistic Labs,MPL-2.0,8703,HTTP middleware plugin for Stackemic applications
+2026-12-31T19:15:59Z,stackemic-projects,0.3.1,Lunistic Labs,MPL-2.0,14534,"Projects of a workspace, found by marker files, for Stackemic applications"
+2026-12-31T19:22:18Z,pentrace,0.1.2,,MIT,3927353,"Pictures to pen strokes: squiggles, spirals, hatching, stipples, one line and contours, for pen plotters."
