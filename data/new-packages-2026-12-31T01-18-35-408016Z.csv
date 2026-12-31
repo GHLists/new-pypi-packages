@@ -1,0 +1,47 @@
+created_at,package,version,author,license,size,summary
+2026-12-31T00:21:12Z,dont-lock-me-out,0.1.0,CloudLab Works,MIT,47885,A local household recovery dashboard with a read-only MCP companion
+2026-12-31T00:23:08Z,trustaudit,0.2.1,Ahmed Ayman,MIT,23320,"See which root certificates this machine trusts, and where each one came from"
+2026-12-31T00:23:19Z,nginxmatch,0.1.1,bugshunter666,MIT,26614,"Say which nginx server block and location block answer a request, and why"
+2026-12-31T00:23:26Z,schedaudit,0.2.3,Ahmed Ayman,MIT,17200,"Audit the scheduled jobs on this machine: dead commands, failing timers, duplicates"
+2026-12-31T00:23:41Z,rehone,0.1.0,Hunter Mills,MIT,78832,Repeated hyperparameter search for models that are retrained as their data changes
+2026-12-31T00:23:52Z,homonymos,0.2.0,Denis Hakszer <denis@epistemeresearchstudio.com>,MIT,74401,"Are these attestations the same person? Transparent record linkage for prosopography, archives and genealogy."
+2026-12-31T00:25:21Z,selcheck,0.1.1,bugshunter666,MIT,26566,"Check what a deployed contract actually contains: function selectors, event topics, and proxy targets, from a public RPC."
+2026-12-31T00:25:35Z,claimaudit,0.1.1,bugshunter666,"MIT License Copyright (c) 2026 bugshunter666 Permission is hereby granted, free of charge, to any p…",18160,"Audit the links, paths, addresses and transaction hashes a document claims"
+2026-12-31T00:25:38Z,accessmap,0.1.0,bugshunter666,MIT,28933,"Who actually holds power at a deployed address: owner, admin, proxy admin and role holders, against what the documentation claims."
+2026-12-31T00:25:40Z,walletprotected,1.0.1,Aleksei Surnov <asurnovsurnov@gmail.com>,MIT,29873,Secure EVM wallet management for Web3 apps using PIN-code and salt encryption for keys and mnemonics.
+2026-12-31T00:27:03Z,papyrus-conformers,0.1.0,"""Olivier J. M. Béquignon"" <olivier.bequignon.maintainer@gmail.com>",MIT,206950,"Fast, deterministic generation of 3D coordinates of molecules with RDKit"
+2026-12-31T00:27:19Z,databook,2.0.0,Kurt Cagle,Apache-2.0,7859986,"Read, write, convert, query and store DataBooks"
+2026-12-31T00:28:40Z,destin-cli,0.1.0,parneetsingh022,,11849,"A simple, cross-platform task runner for project automation."
+2026-12-31T00:28:53Z,indexradar-mcp,1.0.0,nghqqa,"MIT License Copyright (c) 2026 nghqqa Permission is hereby granted, free of charge, to any person o…",73281,Zero-dependency 14-point SEO & GEO (AI Search) audit & Nginx AI crawler log MCP server
+2026-12-31T00:30:41Z,abidiff,0.1.0,bugshunter666,MIT,20813,Compare two contract ABIs and report the differences that break existing callers.
+2026-12-31T00:32:20Z,upgradediff,0.1.0,bugshunter666,MIT,23343,"Compare two deployed implementations of a proxy: which functions an upgrade removes, and whether the proxy actually points at the new code."
+2026-12-31T00:37:41Z,gitignore-why,0.2.0,Ahmed Ayman,MIT,22328,"Why a file is not showing up in git: the rule or setting hiding it, and the command that undoes it"
+2026-12-31T00:37:55Z,solguard,0.1.0,Ahmed Ayman,MIT,51311,"Read-only risk audit for Solana wallets and tokens: authorities, Token-2022 extensions and real sell routes."
+2026-12-31T00:38:16Z,storagediff,0.1.0,bugshunter666,MIT,20863,Compare the storage layout of two compiled Solidity contracts and flag the changes that corrupt an upgrade.
+2026-12-31T00:38:20Z,uyota,0.1.0,VFGL Tech <sdk@uyotasi.com>,MIT,15562,Official Python SDK for the Uyota Super Intelligence API
+2026-12-31T00:39:11Z,burnerdev,0.1.0,"""burner.dev"" <hello@burner.dev>",MIT,45971,"Real email inboxes for automated tests. Give each pytest, Playwright or Selenium test a new user with its own address, then read the verification code or magic link from its email."
+2026-12-31T00:39:46Z,deploymatch,0.1.0,bugshunter666,MIT,18821,Check that the code deployed at an address is the code this build produces.
+2026-12-31T00:40:00Z,auditlab-preflight,0.1.0,Ahmed Ayman <ahmedayman1234dsa@gmail.com>,LicenseRef-Auditlab-Preflight,46545,"The four pre-flight checks from auditlab: scope, duplicates, the gate, and the program's own severity table."
+2026-12-31T00:40:09Z,testgaps,0.1.0,bugshunter666,MIT,25077,Which external and public functions of a Foundry project no test ever calls.
+2026-12-31T00:40:24Z,agentpulse-si,0.1.0,AgentPulse <vishwajitsinh@pulseof.si>,MIT OR Apache-2.0,82410,"Records agent runs, model calls and tool calls, and never prompts, answers, tool inputs or outputs."
+2026-12-31T00:40:38Z,omniproof-skill,0.5.5,,MIT,364448,"Agent Skill that settles what done means before the work, with an evidence-based verification engine"
+2026-12-31T00:41:37Z,solmut,0.1.0,bugshunter666,MIT,21287,Mutation testing for Solidity: which changes to a contract would the Foundry tests not notice?
+2026-12-31T00:42:29Z,pdf-embedded-image-dpi-auditor,1.0.0,,MIT,37731,PDF Embedded Image DPI Auditor
+2026-12-31T00:43:01Z,ebus-devicekit,0.2.0,Clark Communications Corporation,MIT,95633,"Build eBus Homie 5 device trees from declarative profiles, vendored spec catalogs and mapping descriptors, on top of ebus-sdk"
+2026-12-31T00:43:29Z,bincfi,0.4.0,Mingwei Zhang,BSD-2-Clause AND 0BSD,575851,"Control-flow integrity for x86-64 ELF binaries by static binary rewriting (a clean implementation of BinCFI, USENIX Security 2013, written from the paper)"
+2026-12-31T00:43:44Z,prettytwig,1.0.0,William Smith Edward,MIT,262644,"An opinionated, configurable formatter for Twig templates, in the spirit of Prettier"
+2026-12-31T00:45:34Z,epinumerics,0.1.0,,Apache-2.0,78199,Epidemiological statistics reworked from Epi Info 7. Not a CDC product.
+2026-12-31T00:45:35Z,softably-assay,1.3.0,Softably,MIT,264970,"Softably Assay: verify AI-written code locally with real compilers, a security scan and a repair loop"
+2026-12-31T00:45:51Z,swarmauri_specs,0.1.0,Jacob Stewart,Apache-2.0,22736,"Dependency-free wire shapes for SDK certificates, cipher suites, ASGI messages and queued lip-sync events."
+2026-12-31T00:50:33Z,swarmauri_values,0.1.0,Jacob Stewart,Apache-2.0,197572,"Portable Swarmauri records for authorization, billing, execution, model inputs, tools, messages, vectors and provenance."
+2026-12-31T00:51:19Z,ipmodels,0.1.4,Mike Pennington <mike@pennington.net>,MIT,5188,Python IPv4 / IPv6 management - simplified
+2026-12-31T00:52:36Z,countdown-fireworks,0.1.1,Johnny Santamaria,MIT,97823,A lightweight terminal-native event countdown with animated ASCII fireworks.
+2026-12-31T00:55:35Z,newrelic-sb-nrql-formatter,0.1.0,"Dynova Development Team, zodiacfireworks",Apache-2.0,72528,"Deterministic, idempotent, comment-preserving CST formatter and CLI for New Relic Query Language (NRQL)."
+2026-12-31T00:56:05Z,minimindslab-csv-missing-field-summary,0.1.0,MiniMindsLab,MIT,8425,Summarize missing values per named CSV column using deterministic offline parsing.
+2026-12-31T00:57:29Z,newrelic-sb-nrql-language-server,0.1.0,"Dynova Development Team, zodiacfireworks",Apache-2.0,94302,"Language Server Protocol (LSP) server for New Relic Query Language (NRQL) built on pygls, newrelic-sb-nrql-grammar, and newrelic-sb-nrql-parser."
+2026-12-31T01:01:58Z,sphinx-tracey,2026.12.31.1,,MIT,1339543,Engineering traceability for Sphinx documentation
+2026-12-31T01:02:46Z,ai-agents-marketplace,0.1.0,TrillionAgent,MIT,13548,"Python client for the AI Agents Marketplace API: search AI agents, list categories and roles."
+2026-12-31T01:12:23Z,langdraw,0.1.0,YoHaiYo,MIT,43455,"Watch your LangGraph agent's flow live in a browser tab. Local, no account, one line to start."
+2026-12-31T01:15:57Z,uppercut-model-prices,1.0.0,Uppercut Labs <packages@uppercut-labs.com>,MIT,27009,"Token prices of language models, each with the vendor's page and the day it was read, a cost function that refuses an unknown model, and a check that fails when a price is too old."
+2026-12-31T01:15:58Z,uppercut-canonical-json,1.0.0,Uppercut Labs <packages@uppercut-labs.com>,MIT,15530,"One JSON text and SHA-256 for a value, by RFC 8785 with two extra refusals, so that everyone who hashes, signs or compares it gets the same bytes."
+2026-12-31T01:16:01Z,uppercut-committed-tree-gate,1.0.1,Uppercut Labs <packages@uppercut-labs.com>,MIT,32270,"Run a repository's checks on a commit in a clean checkout, not on what happens to be on disk, by hand or as a pre-push hook that stops a push of a commit that fails."
