@@ -1,0 +1,43 @@
+created_at,package,version,author,license,size,summary
+2026-12-31T06:21:09Z,geonel,0.2.0,,Apache-2.0,55956576,"B-rep modelling: curves, solids, sweeps, lofts, Booleans, fillets and the other commands of a CAD, STEP in and out. A C++17 kernel."
+2026-12-31T06:27:05Z,a11y-auditor,0.13.0,,LicenseRef-Proprietary,373772,"Scans web pages and sites for accessibility problems (WCAG), with reports and a release gate."
+2026-12-31T06:28:26Z,kimdoosi-agent-tools,0.1.0,Kim Doosi <noivan000@gmail.com>,MIT,16179,"Pay-per-call APIs for AI agents (Korean web grounding, x402 trust verdicts, Korea crypto risk) settled with x402 USDC on Base. Free sample-first, no account, no API key."
+2026-12-31T06:30:00Z,pylionsimba,0.1.0,Iput Kasiyanto,MIT,745875,"Python port of the LIONSIMBA Li-ion battery toolbox, built on CasADi and PyBaMM"
+2026-12-31T06:30:00Z,validator-gauntlet,0.9.0,Dhanial Anthony,MIT,61875,Adversarial stress tests for Bittensor subnet incentive mechanisms
+2026-12-31T06:31:13Z,agenting-hub,0.3.0,,,63101,"A local macOS desktop manager for MCP servers, skills and plugins across Codex, Claude Code and Cursor."
+2026-12-31T06:32:04Z,starlette-paymos,1.0.0,"Alex Volkov <alex@paymos.io>, Paymos Labs <support@paymos.io>",MIT,159411,"Pure-ASGI streaming Paymos webhook verification middleware, route factory, HMAC-SHA256 signer, and RFC 9457 ProblemDetails helpers for Starlette and FastAPI"
+2026-12-31T06:32:17Z,channels-paymos,1.0.1,Alex Volkov <alex@paymos.io>,MIT,262183,"Django Channels 4.x ASGI consumers for real-time Paymos payment status WebSockets, verified webhook ingestion, partitioned group broadcasting, HMAC-SHA256 signing, and fail-closed secret redaction"
+2026-12-31T06:33:43Z,safehaven-py,0.1.0,Viardex,MIT,67157,"Hardened sync & async Python SDK for the SafeHaven MFB API with optional Django, FastAPI, Flask, and offline mock adapters"
+2026-12-31T06:34:49Z,django-debug-toolbar-paymos,1.0.1,"Alex Volkov <alex@paymos.io>, Paymos Labs <support@paymos.io>",MIT,224906,"Django Debug Toolbar panel for tracing Paymos Merchant API v1 calls, webhook signature verifications, RFC 9457 ProblemDetails errors, and environment sanity with fail-closed secret redaction"
+2026-12-31T06:34:57Z,django-cotton-paymos,1.0.2,Paymos Labs <support@paymos.io>,MIT,361478,XSS-hardened Django Cotton component library and zero-dependency Python 3.10+ webhook/API toolkit for Paymos Merchant API v1
+2026-12-31T06:35:10Z,cogmait-job-sdk,0.2.0,,,65050,Minimal Python executor SDK for CogmAIT Job
+2026-12-31T06:37:18Z,paymos-charts,1.0.1,"Alex Volkov <alex@paymos.io>, Paymos Labs <support@paymos.io>",MIT,165989,"Headless-safe Matplotlib financial charts, exact-Decimal balance and settlement visualizations, and Merchant API v1 client for Paymos (4 stablecoins and gold-backed XAUT across 13 mainnet networks)"
+2026-12-31T06:41:05Z,nimblehands,0.6.0,harry-sandhu,MIT,151879,"Desktop-control MCP server for Claude Code (Linux/Wayland via grim/slurp/ydotool/hyprctl, swaymsg, or KWin scripting; Windows via pyautogui/pywin32)"
+2026-12-31T06:41:12Z,litespan,2.4.7,litespan author,GPL-3.0-only,273464,Non-overlapping leftmost-longest literal matching over Unicode text
+2026-12-31T06:43:08Z,sfmp-std,0.1.0,元极恒一 / 火斗云智AIOS,Apache-2.0,26399,联邦记忆池治理算子包：语义去重、冲突消解、记忆分层、联邦汇聚（纯标准库）
+2026-12-31T06:43:13Z,llama-index-tools-paymos,1.0.1,Alex Volkov <alex@paymos.io>,MIT,108155,LlamaIndex tools integration for Paymos custodial stablecoin and XAUT crypto payments
+2026-12-31T06:43:42Z,mddwg,0.0.1,MD Technology <opensource@mdtechnology.example>,Apache-2.0,31540,"Clean-room DWG to DXF converter (pure Python, Apache-2.0)"
+2026-12-31T06:44:30Z,openphysics-cad-worker,0.0.2,Yongha Kim,Apache-2.0,196092390,"The Studio CAD worker of OpenPhysics, built from SolidCraft v0.55.0"
+2026-12-31T06:47:55Z,pup-sit,0.1.0,Denise Case,MIT,24316,Command-line tool for the opinionated guide to professional python projects; get a project situated for push or release.
+2026-12-31T06:49:16Z,mcp-stdio-sandbox-audit,0.1.1,openmcp-verifier contributors,MIT,32409,Zero-dependency pure-MIT MCP stdio Subprocess Sandbox & Secret-Leak Auditor
+2026-12-31T06:51:56Z,sdl3-python,2026a1,,,34704650,Python bindings for SDL3 3.4
+2026-12-31T06:53:06Z,ym-papermodels,0.1.0,Connor Ferster <connor@structuralpython.com>,Apache-2.0,67726,"A _papermodels block for ymprint: build papermodels framing models from a drawing, declaratively."
+2026-12-31T06:53:51Z,errant-json-schema-diff,1.5.1,Errant Solutions <hello@support.errant.solutions>,MIT,78456,"Classify JSON Schema and OpenAPI changes as breaking, compatible or informational for CI gates"
+2026-12-31T06:54:01Z,cipherion-cli,0.1.0,Diptodeep Biswas <87961483+diptodeepb@users.noreply.github.com>,Apache-2.0,47273,A robust CLI tool for encrypting and securely storing sensitive information using AES-256-GCM and ChaCha20-Poly1305 with local SQLite storage.
+2026-12-31T06:55:48Z,c-clearly,0.11.2,Josh Bailey,Apache-2.0,487472,"Lower the cognitive complexity of C function bodies, keeping what they do, and census C readability defects"
+2026-12-31T06:57:46Z,ibas-aiagent-sdk,1.2.0,AVACloud Team,Apache-2.0,59962,IBAS AI Agent 对话协议、流式传输及 FastAPI 接入工具
+2026-12-31T06:58:26Z,state-loop-client,0.1.0,State-Loop Contributors,Apache-2.0,25124979,"Let AI agents change data safely: rules, human approval, audit trail, and undo."
+2026-12-31T06:59:33Z,os-render,0.3.3,,MIT,339092,"Headless rendering, geometric picking and durable local render queues for agents"
+2026-12-31T06:59:36Z,eyeclean,0.1.1,Kleanthis Avramidis,MIT,68860,"Eye movement and blink correction for EEG, guided by an eye tracker, EOG, frontal electrodes or ICLabel"
+2026-12-31T07:01:39Z,pythonarmour,0.2.0,,MPL-2.0 AND PSF-2.0,30361,A dependency-free Python source code obfuscator
+2026-12-31T07:01:45Z,toolscout,0.3.1,Raghav Singla,MIT,174598,"Turn approved Python functions into agent tools, found by search over MCP."
+2026-12-31T07:01:55Z,tapirflow,0.0.1,Megatus,,2661,Reserved for the Tapir Flow function SDK by Megatus
+2026-12-31T07:05:46Z,bms-mpc-dashboard,0.1.0,Iput Kasiyanto,BSD-3-Clause,88244,Live dashboard for battery management and model predictive control
+2026-12-31T07:06:18Z,hgbench,0.1.0,,MIT,869965,HGBench: Benchmarking Goal-Conditioned RL for Humanoid Manipulation
+2026-12-31T07:08:13Z,prism-flow-lang,1.1.0,,Apache-2.0,2171973,"Sandboxed, contract-verified Flow scripting runtime for Python and AI agents"
+2026-12-31T07:10:52Z,faultline-client,0.1.0,,,42848,Official Faultline Python SDK for application error tracking and performance monitoring
+2026-12-31T07:11:51Z,benchhand-dynamics-mujoco,1.0.0,,MPL-2.0,96655,"The dynamics provider: dynamics/hold with MuJoCo (mujoco-core), pinned exactly."
+2026-12-31T07:13:03Z,ftlc-kernel,0.1.0,,MIT,410742,C++ notebooks that answer in milliseconds: a Jupyter kernel and an MCP server on the FTLC compiler
+2026-12-31T07:14:24Z,chemilva-mcp,0.9.0,"""Kentaro Tanabe (kent-tokyo)"" <kent-tokyo@users.noreply.github.com>",MIT OR Apache-2.0,13752,"MCP server for offline chemical regulation, GHS, SDS, HS code and UN number checks (not a compliance decision)"
+2026-12-31T07:19:13Z,hips-serverless,0.1.0,HIPS <engineering@hips.com>,MIT,41309,Run your handler as a serverless worker on HIPS's GPUs.
+2026-12-31T07:19:20Z,fzfer,0.1.0,aaltatan,MIT,36078,"Find the folder of every name in a list, with fd and fzf"
