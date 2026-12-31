@@ -1,0 +1,38 @@
+created_at,package,version,author,license,size,summary
+2026-12-31T21:20:23Z,reggraphic,0.9.0,Francois Dion <fdion@dionresearch.com>,MIT,93882,Interactive Regression diagnostic plots and tables.
+2026-12-31T21:20:43Z,engentic-solver,0.1.0,,MIT,130098,"Solves Engentic documents on your own computer, with NumPy and SciPy."
+2026-12-31T21:21:25Z,mustache-mem,1.0.1,,PolyForm-Noncommercial-1.0.0 AND MIT,57443376,"A standalone memory for any language model: SQLite store, CPU only, no training."
+2026-12-31T21:22:20Z,skills-gauth,0.1.1,,MIT,5490,Google sign-in for agent skills and small scripts: one local token per scope set and account
+2026-12-31T21:24:28Z,hostler,0.1.0,MooseTheRebel,MIT,50337739,Python bindings for hostler: control LXD containers and Multipass VMs.
+2026-12-31T21:39:10Z,unop-studio,0.1.0,,Apache-2.0,62942,Visual studio for unop workflows: the files are the only state
+2026-12-31T21:39:11Z,unop-import,0.1.0,,Apache-2.0,211367,"Turn exported workflows of 12 products into unop workflows, and unop workflows back into three formats"
+2026-12-31T21:39:14Z,unop-mcp,0.1.0,,Apache-2.0,12912,"MCP servers as unop agent tools, triggers, and event sinks"
+2026-12-31T21:41:52Z,pydantic-ai-gmicloud,0.1.0,Ashish Soni,MIT,76790,"Standalone PydanticAI v2 provider, GMI Router model, and optional AgentBox sandbox toolset for GMI Cloud."
+2026-12-31T21:47:03Z,ulpex-verify,1.0.0,Ulpex Technologies Limited <support@ulpex.io>,MIT,18839,Python SDK and command line for the Ulpex Verify API (self-serve scientific numerical verification).
+2026-12-31T21:48:56Z,ankana,0.1.0,Ankana,MIT,59559,"Connect your own AI agent to Ankana: call tools under your workspace's policies, wait for approvals, and use the message bus and memory."
+2026-12-31T21:49:22Z,autoclave,1.0.2,,MIT,607910,"Offline, zero-dependency static security and integrity linter for AI agent skills, plugins, rules, hooks, and MCP configs."
+2026-12-31T21:51:19Z,pyprove,0.1.0,,,108379,Design-by-contract extraction and proof orchestration for typed Python
+2026-12-31T21:55:38Z,langchain-chronovm,0.1.0,ChronoVM Contributors <akul@medexfinance.com>,MIT,11570,ChronoVM bare-metal Linux 6.12 KVM microVM sandbox backend for LangChain Deep Agents
+2026-12-31T21:57:36Z,vol-trading-strats,0.4.0,Artur Sepp <artursepp@gmail.com>,MIT,692567,"Backtesting of volatility trading strategies with options: point-in-time contract selection, delta-hedged account replay, and P&L attribution to options, hedges, costs and funding"
+2026-12-31T21:57:41Z,interjection,0.1.0,taiyoson2742 <taiyo.hudson1972@gmail.com>,,3066,A library of helpful things to interject in a conversation
+2026-12-31T21:59:56Z,image-forensic-mcp,1.1.0,Leonid Litvin,MIT,62299,"Model Context Protocol (MCP) server for forensic image inspection, Beer-Lambert spectral ink unmixing, 2D FFT periodicity analysis, archival restoration, and hybrid neural/CLI imaging pipelines"
+2026-12-31T21:59:59Z,py-memory-guard,1.1.0,Leonid Litvin,MIT,30326,"Runtime memory watchdog and 5-layer memory safety toolkit for long-running Python desktop, GUI, and API applications"
+2026-12-31T22:01:22Z,revit-dual-mcp,1.1.0,Leonid Litvin,MIT,36108,"Dual-bridge Python SDK, CLI, and 3D AgentViz telemetry controller for Autodesk Revit MCP workflows (JSON-RPC 2.0 TCP + Win32 Named Pipe)"
+2026-12-31T22:01:24Z,writing-au,0.1.1,DeepCivic,Apache-2.0,2257284,"MCP server providing deterministic Australian English writing checks: spelling, grammar, and reading level."
+2026-12-31T22:02:11Z,reachsocial-client,0.1.0a1,,,4702,Free-first ReachSocial API client for Python
+2026-12-31T22:02:31Z,bens-mcp-server,1.0.0,Benjamin P. Trachtenberg,MIT,320652,A MCP server with tooling Ben likes
+2026-12-31T22:02:51Z,repetitio,0.1.0,,MIT,7542,Minimal retry with exponential backoff and jitter for Python and JavaScript
+2026-12-31T22:03:29Z,swarmauri_tests_support,0.1.0,Jacob Stewart,Apache-2.0,44038,Apply time limits to SDK test functions.
+2026-12-31T22:04:34Z,prometheus-qengine-mcp,2.1.0,Prometheus Quant Engineering <dev@prometheusquantengine.com>,,31218,"Official Model Context Protocol (MCP) server for Prometheus Quant Engine v2.1 (C++20/AVX2 Monte Carlo: GBM, Heston/Bates, Multi-Asset Autocallables, Portfolio Risk, Heston Calibration & /batch)"
+2026-12-31T22:05:10Z,texgraph,0.1.0,RubberDucke825,MIT,5352980,Read your LaTeX as a web page: click a theorem to see everything it depends on
+2026-12-31T22:05:58Z,pytest-tautology,1.0.1,Jason <1102978+jasonwmcswain@users.noreply.github.com>,Apache-2.0,141265,"Static AST auditing pytest plugin and CLI to detect tautological, assertion-free, and mock-echo tests."
+2026-12-31T22:10:25Z,centrex-state-prep,0.4.0,Olivier Grasdijk,MIT,29068762,Simulates coherent TlF state preparation and time evolution for CeNTREX
+2026-12-31T22:11:47Z,kvlimbo,0.1.0,Ali Naqvi,Apache-2.0,39569,Find out how much KV cache LLM agents leave idle while their tools run
+2026-12-31T22:13:13Z,haris-one,7.0.0,Youssef Zayed,MIT,801949,"Haris ONE — Dual-Core Autonomous AI Runtime & Deterministic Safety Kernel: Plan-vs-Act DRIFT isolation, AST RepoMap, Cascading Model Router, Durable Replay, MCP 2026 Security Gateway, SHA-256 Rollbac…"
+2026-12-31T22:13:47Z,modkit-workers,0.1.0,,MIT,414332,Application-owned work contracts and explicit persistence resources
+2026-12-31T22:17:33Z,swarmauri_watermark_visible,0.1.0,Jacob Stewart,Apache-2.0,26437,Apply translucent tiled and corner text or logo watermarks to RGB and RGBA images.
+2026-12-31T22:17:40Z,dex-connector-wrike,0.1.0,,MIT,82030,Wrike connector for Dex Flows
+2026-12-31T22:17:44Z,swarmauri_watermark_hybrid,0.1.0,Jacob Stewart,Apache-2.0,28671,Embed variable-length image identifiers with adaptive DWT-DCT quantization and verify signed provenance.
+2026-12-31T22:17:47Z,swarmauri_watermark_neural,0.1.0,Jacob Stewart,Apache-2.0,43263,Embed variable-length image identifiers with learned DCT coefficient coding and verify signed provenance.
+2026-12-31T22:17:57Z,crenace,0.1.1,Crenace <developers@crenace.com>,MIT,16655,"Official Python server SDK for Crenace (Action API, Analytics API, Webhooks & Identity Verification)"
+2026-12-31T22:17:59Z,litfuse,0.1.0,Xinghao Pan,Apache-2.0,56740,Biomedical literature retrieval that keeps working when Semantic Scholar rate-limits: PubMed + Europe PMC + Semantic Scholar behind one normalized API.
