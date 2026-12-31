@@ -1,0 +1,61 @@
+created_at,package,version,author,license,size,summary
+2026-12-31T09:14:25Z,syrx-security-sdk,2.2.5,,"MIT License Copyright (c) 2026 Artify24 Permission is hereby granted, free of charge, to any person…",592851,Syrx AI Security & Governance SDK — local MicroBrain defense-in-depth for AI agents
+2026-12-31T10:39:28Z,capo-kiro-admin,0.1.0,,,334350,"Typed, async Python SDK for AWS Kiro Admin."
+2026-12-31T11:14:08Z,quorix,0.1.0,Sivakumar Pinnasi <sivakumar.pinnasi@cryptopix.in>,Apache-2.0,143093,"Quorix — A Modular, Hardware-Agnostic Python Ecosystem for Quantum Computing"
+2026-12-31T11:20:39Z,grid-convergence-index,1.0.1,Sharif Project,MIT,11490,"Grid Convergence Index (GCI), observed order and extrapolated value from three grids"
+2026-12-31T11:21:12Z,survey-sample-size,1.0.1,Sharif Project,MIT,11629,"Sample size for a survey of a finite population: Cochran, Krejcie and Morgan, and an exact check"
+2026-12-31T11:22:03Z,east-asian-solar-terms,0.1.0,MingShu Studio,MIT,39560,"Deterministic East Asian 24 solar terms (apparent solar longitude), Lichun sexagenary boundaries, RFC 5545 .ics export, and 24 historical IANA DST benchmarks."
+2026-12-31T11:22:17Z,velotick-mcp,0.1.2,VeloTick contributors,MIT,66083,"Read-only MCP server for Polymarket & Predict.fun millisecond L2 data, settlement rules, execution TCA, and free Parquet samples"
+2026-12-31T11:22:31Z,ai-feelings,0.1.2,,Apache-2.0,339727,Offline emotional simulation and voice guidance for conversational hosts
+2026-12-31T11:22:34Z,quantumconnect,0.1.0,Sivakumar Pinnasi <sivakumar.pinnasi@cryptopix.in>,Apache-2.0,11948,"Hardware connectivity, provider registration, and capability discovery SDK for Quorix"
+2026-12-31T11:24:41Z,ingot-otel,0.1.0,Aliaksandr Karotki,Apache-2.0,35281,OpenTelemetry for Ingots: the operations measured and traced.
+2026-12-31T11:24:54Z,small-language,0.0.1,,,2151,A minimal test package
+2026-12-31T11:25:35Z,aircode,0.1.1,Savvy,ISC,43128,Python compiler for the Aircode language
+2026-12-31T11:25:35Z,quorix-core,0.1.0,Sivakumar Pinnasi <sivakumar.pinnasi@cryptopix.in>,Apache-2.0,10058,"Shared core models, contracts, exceptions, and security utilities for Quorix"
+2026-12-31T11:27:04Z,relleer,0.0.0,,,2413,Placeholder: relleer will be published here.
+2026-12-31T11:27:41Z,vpflux,0.1.1,,MIT OR Apache-2.0,968538,A variable-precision CFD solver
+2026-12-31T11:27:45Z,yawn-inference,0.1.14,,Apache-2.0,87447,"Asynchronous model routing, streaming and provider transports"
+2026-12-31T11:29:12Z,yawn-agent,0.7.0rc5,,Apache-2.0,512140,"Asynchronous agent runs, tool orchestration and model ports"
+2026-12-31T11:30:21Z,yawn-agent-inference,0.7.0rc3,,Apache-2.0,28028,Model adapter from yawn-agent to yawn-inference
+2026-12-31T11:31:09Z,crawlora-apple-maps,0.1.0,Crawlora,MIT,29641,"Python client for Crawlora's hosted Apple Maps API. Access place search and lookup, geocoding, directions, transit, and curated guides."
+2026-12-31T11:31:13Z,yawn-agent-mcp,0.1.0rc1,,Apache-2.0,26454,Optional local MCP stdio tools for YawnAgent
+2026-12-31T11:31:19Z,votli,0.1.0,,MIT,779915,The trading framework for AI agents.
+2026-12-31T11:31:36Z,minimindslab-integer-range-compact,0.1.0,,MIT,10343,"Convert integers into sorted, disjoint inclusive ranges."
+2026-12-31T11:32:14Z,jasperan-draw-realtime,1.0.0,,Apache-2.0,233819,"Draw, film or drop in a clip and watch a diffusion model redraw it on your own GPU"
+2026-12-31T11:33:46Z,cyberreliability,1.2.0,Dimitrios Galiatsatos,MIT,19307,Research-only Bayesian network reliability and aggregate audit tools
+2026-12-31T11:33:51Z,envirobn-transition,1.0.0rc1,Dimitrios Galiatsatos,MIT,12075,Four-state Bayesian transition estimator for PM2.5 research
+2026-12-31T11:33:55Z,cera-clustering-research,0.1.0,Dimitrios Galiatsatos,MIT,27998,CERA: holdout-checked projection screening for exploratory clustering
+2026-12-31T11:35:37Z,sivacore,0.1.0,SivaCore,MIT,28297,"Official Python client for the Siva API: crypto candles, indicators, charts and hosted backtests."
+2026-12-31T11:35:58Z,vial-dilution-bench,1.0.0,Peptides Costa Rica,MIT,8006,"Laboratory stock concentration, molarity, serial dilution, and aliquot planner for lyophilized research vials."
+2026-12-31T11:37:40Z,qmlmathplot-core,0.1.0,,GPL-3.0-only,52601,Shared QSB/shader and camera-motion runtime for QMLMathPlot and QMLMathPlot3D
+2026-12-31T11:37:49Z,sleepbn-profile-aware,1.0.0,Dimitrios Galiatsatos,MIT,30536,Profile-aware Bayesian network research code for a synthetic sleep-health benchmark
+2026-12-31T11:37:51Z,rcast-c,1.0.0,Dimitrios Galiatsatos,MIT,25304,Research-only hospital aggregate risk-transfer evaluation
+2026-12-31T11:38:10Z,cirga,0.13.0,Dimitrios Galiatsatos,MIT,17666,Research prototype: paired-operator evolutionary optimizer with an external BBOB validation harness
+2026-12-31T11:38:42Z,nonebot-plugin-newyear,0.1.0,MovFish,MIT,11397,在各时区迎来元旦零点时，向指定 QQ 群发送新年祝福。
+2026-12-31T11:39:00Z,sakha,0.0.0.dev1,,Apache-2.0,2958,"Sakha, an agent-first runtime. Early placeholder release; not usable yet."
+2026-12-31T11:40:19Z,miniscikit,0.1.0,CloudHolic <cloudholic@pm.me>,MIT,918218,Classical machine learning algorithms written from scratch with NumPy
+2026-12-31T11:40:29Z,wexample-wex-addon-tracks,1.0.1,weeger <contact@wexample.com>,MIT,4626,
+2026-12-31T11:40:49Z,welltaut,0.0.1,Aliif Software (Waanfeetan LLC),MIT,415698,"WellTaut rules, validation and plugins on WebAssembly"
+2026-12-31T11:42:30Z,awx-mcp,1.1.0,"""argon (LY Corporation)"" <dl_oss_dev@lycorp.co.jp>",Apache-2.0,514480,MCP server and client proxy for AWX REST API v2 with 145 tools
+2026-12-31T11:42:44Z,qmlmathplot3d,0.2.0,I-AM-A-NOOB,GPL-3.0-only,217714,"3D mathematical plotting for Qt Quick (MVVM model, adaptive meshes, implicit surfaces)"
+2026-12-31T11:44:03Z,netsec-mini-tools,0.1.0,Mubashir Mushtaq,MIT,13593,"Small dependency-free networking and security utilities: subnet, RTSP URL builder, DNS, TLS, headers, hash-id"
+2026-12-31T11:47:35Z,biblitide-mcp,0.5.3,Storydrift,MIT,24010,"MCP server (stdio) for a Biblitide (formerly BiblioFlow) library: search, read pages, annotations, notes"
+2026-12-31T11:50:07Z,wangyuno-genai,0.1.0,,MIT,6180,Multi-provider GenAI library
+2026-12-31T11:51:05Z,pygments-koji,0.1.0,Felipe Coletti,BSD-2-Clause,9700,Pygments lexer for the Koji programming language
+2026-12-31T11:51:37Z,primat-api,0.3.0,Primat <kontakt@primat.nu>,MIT,20163,"Swedish grocery prices API: daily prices per store from ICA, Coop, Willys, Hemköp, Lidl and City Gross, with EAN barcodes"
+2026-12-31T11:52:07Z,datalayer-boards,1.0.0,Datalayer <info@datalayer.io>,Datalayer License Do not distribute without prior agreement from Datalayer Inc. (c) Datalayer Inc.…,104103,"Datalayer Boards: kanban boards described as data, edited together, served with their Reactor interface by one command"
+2026-12-31T11:52:10Z,aeos-sdk,0.3.0,Aegean AI,Apache-2.0,46059,Aegean AI OS for programs: the Python client of its API and the command `aeosctl`. Today it has the jobs.
+2026-12-31T11:54:52Z,triage-engine-sdk,0.2.0,Nayan Chellani,MIT,29796,Exception capture and source uploads for Triage Engine
+2026-12-31T11:56:24Z,instantsurfer,1.0,InstantSurfer developers,LicenseRef-MGB-Open-Access-1.0,152269,"Multi-task neural network for MRI segmentation, reconstruction, and cortical surface prediction."
+2026-12-31T11:58:32Z,komodo-tts,0.1.0,Marvin Salimi,Apache-2.0,80550,"Small, natural text-to-speech that runs on a normal computer: 107 M parameters, no big GPU, open weights."
+2026-12-31T11:59:43Z,vial-aliquot-planner,1.0.0,NBK Devs <nbkdevs@gmail.com>,MIT,7976,"Offline laboratory vial reconstitution, micro-aliquot splitting, and serial dilution planner."
+2026-12-31T12:00:59Z,shopee-ai-eco-toolhub-google,0.0.0,sc,BSD License,2558,A small example package
+2026-12-31T12:02:03Z,galenlp-brat,0.1.0,Héctor Mesa Jiménez <hectormesa@uma.es>,LGPL-3.0-or-later,300844,manipulation of BRAT .ann files
+2026-12-31T12:02:24Z,morra-segreta-tuonickname,0.1.0,,,4576,Un easter egg di Morra Cinese imbattibile per Python
+2026-12-31T12:07:35Z,pyorge,0.1.1,,Apache-2.0,2008314,"Boosted trees with XGBoost's training and CatBoost's categorical features, and scikit-learn's linear models, trees and forests, for the CPU"
+2026-12-31T12:10:05Z,godprotocol-vm,0.1.1,Savvy,ISC,52736,Python runtime for the GodProtocol virtual machine
+2026-12-31T12:13:06Z,tinyasr-lite,0.1.0,Harsha,Apache-2.0,1831484,"Unofficial, small Python wrapper around the TinyASR speech recognition engine"
+2026-12-31T12:13:37Z,braggwater,0.1.0,Marvin Poul,BSD-3-Clause,73650,Assert structural continuity of MD and MC trajectories from time-sliced diffractograms
+2026-12-31T12:15:34Z,gambit-ai,0.7.0,,GPL-3.0-or-later,416019,Finds the recurring weaknesses in your own chess games
+2026-12-31T12:17:41Z,nlce-cli,0.1.1,NLCE contributors,"MIT License Copyright (c) 2026 Cmdora contributors Permission is hereby granted, free of charge, to…",421632,A secure natural-language PowerShell and Git assistant powered by Gemini.
+2026-12-31T12:19:07Z,sciconst,0.1.0,,,6380,"Fast CLI and Python lookup for physics, astronomy, math, and periodic table constants."
