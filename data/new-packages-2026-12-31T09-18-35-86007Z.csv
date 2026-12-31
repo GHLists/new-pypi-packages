@@ -1,0 +1,48 @@
+created_at,package,version,author,license,size,summary
+2026-12-31T08:21:56Z,jellytui,0.1.1,,MIT,666229,"A keyboard-driven Jellyfin TUI with mpv playback, music playback and queue management"
+2026-12-31T08:23:05Z,gower-metric,0.1.0a1,"Michał Szafarczyk <adammichal657@gmail.com>, Jakub Adamczyk <jadamczy@agh.edu.pl>, Bartłomiej Krucz…",MIT,32473219,A Python implementation of the Gower distance metric for mixed data types.
+2026-12-31T08:25:48Z,dza-onboarding,0.1.0,Bay Nguyen,MIT,29528,"Internal Django app: a getting-started checklist configured in settings, on top of dza-rest-utils."
+2026-12-31T08:26:17Z,sudoku-1b,0.1.0,,MIT,454779,Generate and load the Sudoku-1B dataset
+2026-12-31T08:26:47Z,django-health-metrics,1.0.0,Mou Sam Dahal,,18962,A Django app providing /metrics and /health endpoints for monitoring and health checks.
+2026-12-31T08:27:45Z,nondum,0.0.0,,Apache-2.0,1835,"Placeholder for nondum, a CLI that will check and list TODO comments. Not released yet."
+2026-12-31T08:33:50Z,MediaVault,2.3.0,MrAmirRezaie <MrAmirRezaie70@gmail.com>,MediaVault Attribution License,105691,"Download music, video, audio, subtitles, clips and thumbnails from YouTube and other yt-dlp supported sites."
+2026-12-31T08:35:50Z,odoo-addon-dms-directory-state,18.0.1.0.0.2,"PyTech, Odoo Community Association (OCA)",AGPL-3,26038,Track and update Directory State.
+2026-12-31T08:36:11Z,polyglot-tui,0.1.1,Emiel Kollof <emiel@kollof.nl>,MIT,166424,Real-time multilingual transcription and translation TUI
+2026-12-31T08:37:07Z,gdrive-prune,0.1.0,,,60567,"Delete Google Drive files only if a copy of each exists on disk in every backup, with the same size and MD5"
+2026-12-31T08:38:13Z,osechi-kazunoko,0.33.0,"""Shota Takahashi (KMI)"" <shotakaha@kmi.nagoya-u.ac.jp>",MPL-2.0,223083,Serial communication library and CLI for OSECHI cosmic ray detector
+2026-12-31T08:38:35Z,israel-data-mcp,0.2.3,,MIT,11966,"Israel CPI indexation (hatzmada), business days, holidays, VAT, Hebrew date, Shabbat times and validation for AI agents. Requires your own RapidAPI key (free tier available)."
+2026-12-31T08:38:53Z,israel-vehicle-mcp,0.4.0,,MIT,10732,"Israeli vehicle check by licence plate: recalls, mileage, WLTP specs, licence-fee estimate and batch. Requires your own RapidAPI key (free tier available)."
+2026-12-31T08:39:22Z,israel-company-mcp,0.2.0,,MIT,10581,"Israeli company, partnership and nonprofit (amuta) verification by number or name, incl. violating-company and proper-management flags. Requires your own RapidAPI key (free tier available)."
+2026-12-31T08:40:20Z,depcheckup,0.1.0,depcheckup contributors,MIT,53422,"A read-only checkup for the packages your coding agent installs: hallucinated names, suspiciously new releases, almost-no downloads."
+2026-12-31T08:41:32Z,superopt-quantum,2.1.0,"Al Waleed Baydoun, Rayen Tabet",MIT,17018907,"Compiles Qiskit circuits, also with mid-circuit measurements, so that they finish sooner, with exactly proved rewrite rules"
+2026-12-31T08:42:32Z,pyfemu,3.0.1,Bjørn T. Svendsen,MIT,26335,FE model updating in Python for structural dynamics applications.
+2026-12-31T08:43:41Z,lowpress,0.1.0,Brennan Brown,AGPL-3.0-or-later,189853,"One markdown folder, two protocols: a static site generator for both the web and gemini"
+2026-12-31T08:44:13Z,tierrow-cli,1.0.0,TierRow,MIT,16977,"Zero-dependency Python CLI converting CSV/JSON lists into S-to-F Markdown, ASCII, HTML tier boards, and TierRow-compatible JSON draft backups."
+2026-12-31T08:44:32Z,passportphotosheet-specs,1.0.0,PassportPhotoSheet,MIT,23606,"Zero-dependency offline CLI & library for 54 official passport, visa, and ID photo specifications (mm, inches, px @ 300 DPI) and 4x6 sheet tiling."
+2026-12-31T08:44:50Z,faceindexlab-ratios,1.0.0,FaceIndexLab,MIT,29418,"Zero-dependency offline CLI & library for facial-thirds, fifths, symmetry, golden-ratio (phi = 1.618), PD card calibration math, and 12-season color-analysis reference."
+2026-12-31T08:45:09Z,playoncemore-puzzles,1.0.0,PlayOnceMore,MIT,19019,"Zero-dependency offline CLI & library for the PlayOnceMore puzzle catalog, daily date-seed generator, and deterministic 1v1 share-seed links."
+2026-12-31T08:46:58Z,pyazrael-core,0.1.0,james-levander <4141871+james-levander@users.noreply.github.com>,Apache-2.0,72584,Core data retention and treatment rule engine
+2026-12-31T08:47:00Z,pyazrael-sqlite,0.1.0,james-levander <4141871+james-levander@users.noreply.github.com>,Apache-2.0,45259,SQLite storage backend and CSV config loader for Azrael
+2026-12-31T08:47:02Z,pyazrael-duckdb,0.1.0,james-levander <4141871+james-levander@users.noreply.github.com>,Apache-2.0,64287,DuckDB + Parquet storage backend and CSV config loader for Azrael
+2026-12-31T08:48:41Z,alibabacloud-push20261118,1.0.0,Alibaba Cloud SDK,Apache License 2.0,81825,Alibaba Cloud Push (20261118) SDK Library for Python
+2026-12-31T08:48:56Z,inmind-hub,0.1,buaafuyujian,Apache-2.0,626436,"Dataset upload/download SDK for InMind platform (Gitea backend), standard git + Git LFS transport"
+2026-12-31T08:49:20Z,bgwin-mcp,0.2.3,bgwin-mcp contributors,MIT,89940,Background-first Windows GUI automation MCP server — controls apps without stealing your mouse or focus.
+2026-12-31T08:49:27Z,numerical-diff,0.0.1,numerical-diff contributors,Apache-2.0,115985,Numerical Diff: Numerical Program Differencing via Value-Based Trace Alignment and Intervention
+2026-12-31T08:50:48Z,docfence,0.2.0,liuhaolin07 <liuhaolin07@users.noreply.github.com>,MIT,293211,"Deterministic X-Ray scanner and sanitizer for hidden prompt injections in PDF, HTML/DOM, DOCX, SVG, image metadata, EML, Markdown, and Unicode — zero LLM required."
+2026-12-31T08:51:49Z,modelinputprotocol,0.1.1,,Apache-2.0,29380,"Model Input Protocol (MIP v0.1) — zero-dependency Python SDK, fail-closed server, client, and 10-check conformance suite."
+2026-12-31T08:53:32Z,datahub-v2-mcp,0.1.0,big-storage,MIT,60545,"MCP server for the Data Hub v2 API: 5 domains, 10 US public datasets, 3-year full-text search."
+2026-12-31T08:53:46Z,ww-extension,1.0.0,WTech,Apache-2.0,15068,We-Work workspace extensions manager (python -m ww-ext add ww-dom)
+2026-12-31T08:55:07Z,zabterm,1.0.1,Emiel Kollof <emiel@example.com>,MIT,53025,A terminal-based Zabbix alerts monitor built with Textual
+2026-12-31T08:55:38Z,lonthoon,0.2.0,,,27644,"Look up a business before your AI agent visits it, and report what happened afterward."
+2026-12-31T08:56:52Z,deepgs,0.2.0,Wenxiang Song,MIT,477907,"Data-driven discovery of soil water flow equations: group sparsity, physics-informed learning and spline regularization"
+2026-12-31T08:57:24Z,autodelegate,0.2026.12.310844,,GPL-3.0-or-later,77151,
+2026-12-31T08:57:52Z,centarisone,0.1.0,,MIT,76467,"CentarisOne SDK for Python: sign-in for web and desktop applications, access token checks and permission checks."
+2026-12-31T08:58:15Z,notex-sdk,0.1.1,,,13314,Queue Notex events using the paired work PC's local notex CLI
+2026-12-31T09:00:44Z,pyazrael-cli,0.1.0,james-levander <4141871+james-levander@users.noreply.github.com>,Apache-2.0,55229,Command-line runner and CSV report exporters for Azrael
+2026-12-31T09:01:16Z,osmvn,1.0.0,,MIT,1437593,"Tải bản đồ OpenStreetMap Việt Nam và tự sửa biển đảo, tỉnh thành theo quy định của Việt Nam"
+2026-12-31T09:02:38Z,wtech-wework,1.0.0,WTech,Apache-2.0,40679,"We-Work Python SDK: MiniProgram Controller, Agent (OpenAI/Claude formats), ww CLI"
+2026-12-31T09:03:30Z,pmp-toolkit,26.12.31.6,,LicenseRef-Sustainable-Use-1.0,469033,Australian probable maximum precipitation assessment toolkit
+2026-12-31T09:04:18Z,uc-manager-cuda-cu132,0.11.0,Unified Cache Team,"The MIT License Copyright (c) 2025 Huawei Technologies Co., Ltd. All rights reserved. Permission is…",9740189,Persist and reuse KV Cache to speedup your LLM.
+2026-12-31T09:06:41Z,segglm,0.1.1,Walis Martins Ribeiro Junior <walismartins71@gmail.com>,MIT,56754,"Segmented (joinpoint) regression for generalized linear models, with estimated breakpoints, confidence intervals, APC and AAPC"
+2026-12-31T09:15:53Z,punched-media-format,0.1.0,,MIT,36692,"Read, write and validate Punched Media Format (.pmf) files"
+2026-12-31T09:18:17Z,volcenginesdk-agentkit,5.0.66,volc-engine,Apache License 2.0,3828298,Volcengine agentkit SDK for Python — part of the unified Volcengine Python SDK (volcengine-python-sdk).
