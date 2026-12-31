@@ -1,0 +1,26 @@
+created_at,package,version,author,license,size,summary
+2026-12-31T01:19:49Z,freenet,0.2.0b1,,MIT,479333,Async Python client for Freenet contracts over WebSockets
+2026-12-31T01:20:42Z,cigua-sdk,0.1.0,The Cigua authors,Apache-2.0,289616,"Plugin SDK for Cigua detectors, scanners and target adapters"
+2026-12-31T01:24:04Z,eikogram-ps,0.1.1,"""Ribose Inc."" <open.source@ribose.com>",BSD-2-Clause,502798,"Python bindings for eikogram-ps: PostScript/EPS tokenizer, DSC header parser, typed page model, serializer, and Eikogram Drawing Model projection"
+2026-12-31T01:26:16Z,tamagoapi,0.1.0,Tamago,MIT,28469,Lets your application talk to the Tamago API
+2026-12-31T01:37:48Z,daemond,0.1.0,Daemond contributors,MIT,251256,"Persistent, provider-agnostic local subagents over ACP"
+2026-12-31T01:44:37Z,chain_tools_mcp,0.1.0,,,3782,
+2026-12-31T01:44:49Z,envfuzz,0.1.0,Abatye Andarg,MIT,57969,Property-based testing for reinforcement learning environments
+2026-12-31T01:46:24Z,antchain-antdigital-offers,1.0.0,Ant Chain SDK,Apache License 2.0,19862,Ant Chain OFFERS SDK Library for Python
+2026-12-31T01:50:29Z,rusty-gym,0.1.1,,(MIT OR Apache-2.0) AND Apache-2.0,6900222,Steps large batches of reinforcement learning environments
+2026-12-31T01:52:02Z,sinapsis-benchmarking,1.0.0,Ariel Ruiz-Garcia <ariel@sinapsis.tech>,MIT OR Apache-2.0,132004,"Comparable latency, model footprint and packet-output evidence for Sinapsis agents."
+2026-12-31T01:55:12Z,innodigym-ble,0.2.1,Aulos,MIT,157899,Async Python BLE library and CLI for Innodigym smart gyms (P1 Max/Plus/Lite and Omni read-only) using Bleak
+2026-12-31T01:55:58Z,heatzy-local,0.1.0a1,,MIT,55987,Control Heatzy devices over the local network.
+2026-12-31T01:56:28Z,sluicegate,0.4.4,,,125246,Bus + storage foundation for embedded gateways (pure standard library)
+2026-12-31T01:56:39Z,hardline-mcp,0.7.0,sushiHex,"MIT License Copyright (c) 2026 sushiHex Permission is hereby granted, free of charge, to any person…",481531,"MCP server for inter-agent messaging between Claude Code, Hermes, and Codex."
+2026-12-31T01:59:53Z,livery-os,0.1.0,Willem Kokke <mail@willem.net>,MIT OR Apache-2.0,1136573,"Cross-platform OS and filesystem primitives, compiled in Rust."
+2026-12-31T02:00:30Z,powerlib,0.0.1,Theorelec,Apache-2.0,25015,"Python tools for PowerLib, a Lean 4 and Agda theorem library for power systems and power electronics (early ATP/ATD demonstration)."
+2026-12-31T02:00:52Z,aiodaikin-one-local,2026.12.1,A. Cassidy Napoli,Apache-2.0,30183,Async Python client for the Daikin One Local API
+2026-12-31T02:01:45Z,livery-extensions-kani,0.1.0,Willem Kokke,MIT OR Apache-2.0,24130,Kani as a check of the livery workshop: proving #[kani::proof] bounded model-checking harnesses across Rust workspace crates.
+2026-12-31T02:06:15Z,renlo,0.3.40,,,79622,Scan a project locally and set up Renlo server monitoring
+2026-12-31T02:10:42Z,aiosamsungtv,0.1.0b1,,LGPL-3.0-only,338845,Local control and state for Samsung Tizen TVs over the LAN.
+2026-12-31T02:11:00Z,chain_wallet_mcp,0.1.0,,,5111,
+2026-12-31T02:11:56Z,asobu-ia-port,0.1.0,,MIT,54910,"Let a person's AI assistant use your desktop app, under rules your app enforces."
+2026-12-31T02:12:22Z,amrita-plugin-ssh,0.1.0,,MIT,41167,"SSH access plugin for Amrita: predefined servers, permission nodes, per-scope isolation"
+2026-12-31T02:13:32Z,ass-sub-profiler,0.1.0,Alex H.,MIT,13669677,Profiles how expensive ASS subtitles are to render with libass
+2026-12-31T02:15:47Z,antchain-antdigital-sgsk-sktest,1.1.1,Ant Chain SDK,Apache License 2.0,13207,Ant Chain SGSK_SKTEST SDK Library for Python
