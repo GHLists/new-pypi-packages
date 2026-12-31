@@ -1,0 +1,48 @@
+created_at,package,version,author,license,size,summary
+2026-12-31T07:21:41Z,filonical,0.0.1,DeepLime,MIT,6542,True thickness of a vein from a drillhole intersection
+2026-12-31T07:21:50Z,os-mech,0.1.0,OpenSci,MIT,2195062,"Headless mechanical CAD for AI agents, powered by Open CASCADE"
+2026-12-31T07:25:05Z,seedvideo-mcp,0.1.2,"""SeedVideoAPI (LUMOS AI Limited)"" <support@seedvideo.space>",MIT,10927,"Official MCP Server for SeedVideoAPI — discounted pay-as-you-go AI video & 4K image generation (Seedance 2.6, MAGI-2 1080P, Kling 4.5, Hailuo H3, PixVerse V7, Image 2.6 4K)"
+2026-12-31T07:25:14Z,graphifydb,1.2.0,,Apache-2.0,1618374,General-purpose database knowledge graph & low-token SQL planning engine for AI coding agents (PostgreSQL / SQLite / MySQL / Oracle / Dameng DM8)
+2026-12-31T07:27:00Z,dex-connector-workday,0.1.0,,MIT,90193,Workday connector for Dex Flows
+2026-12-31T07:29:55Z,codebase-diagnostics-mcp,0.1.0,OneSeven Tech,MIT,2046054,"OneSeven Tech Codebase Diagnostics MCP server: read-only GitHub engineering audit, technical debt, due diligence, QA maturity, DORA, and stack inventory."
+2026-12-31T07:30:49Z,paperref,0.1.0,yin37,MIT,30105,Markdown 论文的参考文献核验：结构检查、引用上下文对照、Crossref DOI 题录比对
+2026-12-31T07:30:54Z,ontology-spec,0.1.0,wxd123 <wxd123@users.noreply.github.com>,MIT,8747,占位包：ontology-spec:受控AI框架（即将推出）
+2026-12-31T07:30:59Z,hedgedelta,0.1.0,HedgeDelta,MIT,3350878,"delta: Indian market data from NSE and BSE in one terminal, with HedgeDelta Research. Your data stays on your computer."
+2026-12-31T07:32:00Z,wakuframe,0.8.1,,MIT,300947,"Neo-brutalist admin UI kit in plain HTML, CSS and JavaScript."
+2026-12-31T07:34:15Z,specforge-ai,0.1.0,wxd123 <wxd123@users.noreply.github.com>,MIT,8575,占位包：specforge-ai 受控AI框架（即将推出）
+2026-12-31T07:35:08Z,epura,0.9.0,Ekaansh Jain,MIT,1787022,Developer disk cleaner for macOS that explains every folder it finds and never deletes your files without asking
+2026-12-31T07:37:29Z,whatsappy-sdk,0.1.0,Musa Adamu Wakili,MIT,18389,"WhatsAppy — Build WhatsApp applications, not HTTP requests."
+2026-12-31T07:38:40Z,dne-taac,0.0.1,,,952,"Empty placeholder, no code. Not an official Meta package."
+2026-12-31T07:38:41Z,dne-taac-runtime,0.0.1,,,1008,"Empty placeholder, no code. Not an official Meta package."
+2026-12-31T07:40:56Z,finewisdom,0.1.0,Finewisdom <support@finewisdom.top>,MIT,5329,"Official Python SDK & CLI for Finewisdom API Hub (204 social media & e-commerce data endpoints across 22 platforms: Douyin, Xiaohongshu/RedNote, PGY, WeChat, TikTok, LinkedIn, Taobao, JD, 1688)"
+2026-12-31T07:41:18Z,qianzhi-harness,0.4.0.dev8,Qianzhi Contributors,Apache-2.0,344781,"A thin, deterministic embedded Python Agent Runtime & Harness SDK"
+2026-12-31T07:42:52Z,flexible-accelerated-beamformer,0.0.1,Wren Wightman <wren.wightman@gmail.com>,,2455,Initial release to claim the name on pypi
+2026-12-31T07:44:12Z,todo-ai-memory,0.1.0,,,7068,"Python client for the AI Memory API with persistent memories, search and session context"
+2026-12-31T07:44:24Z,offerradar,0.1.0,yin37,MIT,68824,AI 实习/校招雷达：在 jobradar 数据上做画像匹配、截止提醒与批量投递队列
+2026-12-31T07:45:07Z,atheon-ontology-sdk,0.2.0,"Hanwha Systems Co., Ltd.",LicenseRef-HanwhaSystems-NonCommercial,36021,Read-only Python client for Atheon ontology services
+2026-12-31T07:45:19Z,pycartograph,0.1.0,Henok Asaye <henokasaye77@gmail.com>,MIT,352236,Local-first program graph construction and change-impact analysis for Python repositories.
+2026-12-31T07:48:40Z,hwucon,0.1.0a1,Frank-Rene Schaefer,MIT,613186,"HWUCON, a configuration language: the reference parser, converters to and from JSON, TOML, XML, CSV and HOCON, and the parser in sixteen more languages as source files"
+2026-12-31T07:49:21Z,mcp-sbom-attestation,0.1.0,OpenMCP Verifier Contributors,MIT,31587,"Zero-dependency pure-Python MCP server dependency parser, CycloneDX 1.6 SBOM, and SLSA-style SHA-256 provenance attestation generator."
+2026-12-31T07:51:38Z,turkpii,0.1.0,Mahammad Aarif Ansari,MIT,72685,"Find and mask personal data in Turkish text: names (NER), T.C. Kimlik numbers, phone numbers, e-mails and IBANs."
+2026-12-31T07:53:28Z,year-utils,0.1.1,Emeric Auger <emericauger@yahoo.fr>,MIT,8359,A small Python library for working with Gregorian calendar years.
+2026-12-31T07:53:55Z,kgz-aimak,0.2.0,kgz-aimak contributors,MIT,150705,Kyrgyzstan administrative division reference directory (SOATE) and search
+2026-12-31T07:54:03Z,datahub-v2-cli,0.1.0,big-storage,MIT,46511,"Zero-dependency CLI + Python client for US public data: CISA KEV, NVD CVE, SEC Form D/8-K, FDA/CPSC recalls."
+2026-12-31T07:54:47Z,ax-launchpad,0.1.0,Rahul R,Apache-2.0,1667324,"Open-source, self-hosted lab for testing how AI agents handle your customer journeys: access, accuracy, safety and handoff, with evidence."
+2026-12-31T07:55:02Z,brain-memory,0.28.0,Omelas <onur@omelas.tech>,MIT,1562608,"Persistent memory for AI agents, stored as Markdown files on your machine."
+2026-12-31T07:56:05Z,pinggrid,0.1.0,Hamidreza Moghaddam Kohi <h4midrezam@gmail.com>,MIT,52582,"Zero-dependency multi-source network, ping & domain intelligence toolkit for Python 3.12+: Check-Host.net, Globalping, DoH DNS, RDAP/.ir WHOIS, IP/ASN & TLS/SSL inspector."
+2026-12-31T07:57:00Z,soaprender,1.1.0,,,39677,Свой движок рендера на видеокарте
+2026-12-31T07:58:36Z,satroom,0.1.0,Keiko Nomura,Apache-2.0,370785,"Where Landsat, Sentinel, NISAR, SWOT and the ISS are right now, and when they last captured a place and will next, in the terminal"
+2026-12-31T08:01:45Z,kerkov,0.3.0,"Sean Naughton, JianYi Huang",Apache-2.0,4904763,Security-focused conversational AI for penetration testing and security analysis
+2026-12-31T08:01:46Z,dof-mod-career-core,1.0.0rc1,开发组,,4323,职业基础插件的离线 RC 样例，仅用于验证分发流程，随附的测试 DLL 不提供职业功能。
+2026-12-31T08:02:24Z,dof-mod-index,1.0.0rc1,开发组,,4274,S8A7E MOD 商城离线测试索引，含一件职业基础插件 RC 样例。
+2026-12-31T08:07:30Z,turtle-panda-abacus-mcp,1.0.0,,MIT,7544,Abacus calculator MCP server: arithmetic and soroban bead representation
+2026-12-31T08:07:55Z,taiwanlex-mcp,1.0.0,,MIT,7241,"MCP server wrapping the TaiwanLex API for Taiwan Mandarin dictionary lookup, search and text audit"
+2026-12-31T08:08:38Z,ckpt-preflight,0.1.0,,MIT,42425,"Sub-second, zero-weight-loading pre-flight validator for LLM checkpoints (transformers vs vLLM) and cross-entropy VRAM estimator"
+2026-12-31T08:09:02Z,privacyshot,0.4.0,,MIT,81845,"Local-only screenshot privacy redaction — detect phone numbers, IDs, bank cards, emails and secrets in images and cover them. Zero upload."
+2026-12-31T08:09:47Z,vaibhav-data-cleaner,0.1.0,Vaibhav,MIT,21857,"Universal CSV & Excel data cleaner with a file-picker GUI, auto encoding fallback, date standardization, and formatted Excel summary reports."
+2026-12-31T08:09:58Z,kgz-aimak-geo,0.2.0,kgz-aimak contributors,MIT,2869768,"Kyrgyzstan administrative boundaries (GeoJSON WGS84), locate(), and OSM settlement layer for kgz-aimak"
+2026-12-31T08:11:08Z,roombapy-cloud,0.1.0b1,,LGPL-3.0-only,409778,Async Python client for iRobot Home (Classic) cloud services.
+2026-12-31T08:12:26Z,marl-escape,0.1.0,,,68629,Cooperative doors and hold buttons for MARLEnv
+2026-12-31T08:12:33Z,ledgergate,0.1.0,,Apache-2.0,33360,"Single-file, zero-login Crypto CSV Health Check & Koinly Pre-Import Sanitizer"
+2026-12-31T08:13:20Z,payloadgate,0.1.0,PayloadGate Contributors,Apache-2.0,27655,"Air-Gapped, Zero-Key, Deterministic Smart Contract Deployment Bytecode Analysis & Transaction Payload Security Engine"
+2026-12-31T08:16:15Z,mcp-attack-vector-suite,0.3.0,OpenMCP Verifier Maintainers,MIT,32662,"Pure-MIT, zero-LLM deterministic MCP Attack-Vector Test Suite covering JSON-RPC protocol, stdio transport, OAuth 2.1 PKCE, and tool poisoning with SARIF 2.1.0, JUnit XML, and HTML reports."
