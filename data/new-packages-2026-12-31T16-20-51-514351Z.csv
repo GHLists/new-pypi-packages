@@ -1,0 +1,60 @@
+created_at,package,version,author,license,size,summary
+2026-12-31T14:31:10Z,bridgeswarm,0.1.1,,,41503356,"Multi-agent swarm orchestration engine, MCP server, CLI, and unified Hive Board"
+2026-12-31T15:18:47Z,cetus-sdk,0.1.0,,MIT,155133,Cliente de la API de Cetus (facturación electrónica DIAN) para Python.
+2026-12-31T15:19:48Z,akari-bot-core,0.3.4,,AGPL-3.0-only,4120334,AkariBot 核心运行时，包括机器人主程序、模块加载与公共组件
+2026-12-31T15:21:05Z,xenoravel,0.2.1,,MIT,2359076,"Local, interactive repository architecture explorer"
+2026-12-31T15:21:10Z,register-studies,0.33.0,Tobias Kragholm <tkragholm@gmail.com>,MIT OR Apache-2.0,25117234,"The register-studies program: Danish register analysis for parental income, societal costs, and education and work"
+2026-12-31T15:23:15Z,proofmark-workbench,0.1.0,,MIT,2029587,"Check the design of your software with real model checkers, and compare the code with it"
+2026-12-31T15:23:26Z,qiming-agent,0.2.0,Qiming contributors,MIT,174195078,Qiming - a minimal agent harness that leaves the decisions to the model
+2026-12-31T15:23:50Z,infradiff,0.5.1,sergey15g,MIT,193370,Compare local CSV and JSON tables by simple or composite keys.
+2026-12-31T15:25:30Z,msoaxon-core,2.0.0rc1,Julius John Balisanyuka-Smith,,6144449,Rust right-hand sides for msoaxon's two models
+2026-12-31T15:26:13Z,msoaxon,2.0.0rc1,Julius John Balisanyuka-Smith,,1971926,Python port of the 2-compartment vs 45-compartment MSO axon model comparison
+2026-12-31T15:26:36Z,workersio,0.6.5,Workers IO,MIT,66962,"Describe in Python what your product promises, and check the description with wio lint. Workers tests your product against it."
+2026-12-31T15:27:58Z,mcp-delta,0.1.1,nemr,MIT,25613,"Zero-dependency progressive disclosure, cursor diffing, and coalescing TTL cache primitives for MCP and AI agent tools."
+2026-12-31T15:28:26Z,exl3-budget,1.2.1,,MIT,94675,Budget and verify dense EXL3 checkpoints by total tensor bytes
+2026-12-31T15:28:53Z,openpurchasekit,0.3.0,Mohamed Nabel,MIT,46690,Local-first procurement data checking and automation tools
+2026-12-31T15:29:21Z,ng-bank-account-validator,1.0.0,Retzam Danladi,MIT,75259,"Nigerian bank directory, NUBAN checksums and Paystack and Flutterwave account and BIN lookups"
+2026-12-31T15:30:02Z,arc56-generated-rbeyz-a98e9bca,1.2.2026072010,rbeyzas,,34132,Generated ARC-56 Algorand smart-contract clients for rbeyzas/payroll-cross-border-microlending.
+2026-12-31T15:30:14Z,numerology-mcp,0.1.0,Surendran B <reachsuren@gmail.com>,MIT,27967,"Zero-key multi-system numerology MCP: Pythagorean, Chaldean, Vedic (Anka Jyotish), and Lo Shu Grid."
+2026-12-31T15:30:19Z,palmistry,0.1.0,Surendran B <reachsuren@gmail.com>,MIT,25245,"Structured hand-proportion ratios and Western Cheirology vs Samudrika Shastra study MCP (no image claims, no fatalism)."
+2026-12-31T15:31:06Z,arc56-generated-rcd-e-0fa51b24,1.2.2026072010,rcd-env,,22220,Generated ARC-56 Algorand smart-contract clients for rcd-env/TrueRoots.
+2026-12-31T15:32:11Z,arc56-generated-rehan-7c6695c6,1.2.2026072010,rehan2599,,13004,Generated ARC-56 Algorand smart-contract clients for rehan2599/Algorand_LendingSystem.
+2026-12-31T15:33:14Z,arc56-generated-rgbgu-37eba3e6,1.2.2026072010,RgbGuy-Yx,,15439,Generated ARC-56 Algorand smart-contract clients for RgbGuy-Yx/Kudos.
+2026-12-31T15:34:50Z,jalali-calendar,0.1.0,,,8825,کتابخانه رسمی پایتون برای استفاده از وب‌سرویس تقویم شمسی PNLdev
+2026-12-31T15:35:34Z,gongyu,0.26.0,Mingxuan Kang,MIT,518381,"Cross-family multi-agent orchestration for Claude Code, Codex CLI, Copilot CLI, and Antigravity"
+2026-12-31T15:35:44Z,byssus,1.0.0rc2,WIDIP LLC,Apache-2.0 WITH LLVM-exception AND Apache-2.0,6625192,"Run, check and supercompile programs written as chyp string diagrams"
+2026-12-31T15:38:19Z,vmpal,0.1.0,,,40968,Run disposable Linux sandboxes locally or through VMPal Fleet
+2026-12-31T15:40:00Z,appsocom-guard,0.1.0,Appsotech,Proprietary,19629,"Sends what a Python app (Django, Flask, FastAPI) sees to Appsocom Guard, which looks for attacks."
+2026-12-31T15:44:03Z,cad-witness,0.3.1,xqj0423,,208516,Independent STEP geometric verification engine for AI CAD workflows.
+2026-12-31T15:46:57Z,pybfb,0.1.0,,,504984,
+2026-12-31T15:47:19Z,telegram-premium-download,0.5.0,,MIT,314662,Fast Telegram Premium downloads from the command line or Python
+2026-12-31T15:49:23Z,tracehare,0.0.1,Shodasi Ltd <contact@tracehare.com>,LicenseRef-Proprietary,2900,Send traces from your AI agent to Tracehare. First release coming soon.
+2026-12-31T15:49:24Z,tracehare-lite,0.0.1,Shodasi Ltd <contact@tracehare.com>,LicenseRef-Proprietary,3025,"Local tracing for AI agents: model calls, tool calls, errors, latency and cost. First release coming soon."
+2026-12-31T15:52:00Z,a2ac,0.1.1,,MIT,55187,"Official Python SDK for the A2AC Skills Marketplace and JobEscrow APIs, plus zero-config tools for LangChain, LlamaIndex and AutoGen."
+2026-12-31T15:52:53Z,restricto,0.0.0,Funsol Technologies,LicenseRef-Proprietary,3198,Name held by Funsol Technologies for Restricto. This is not the package; installing it does nothing useful.
+2026-12-31T15:53:02Z,vigil-ingest,1.0.0,Vigil,,4403,Fail-open Python helper for sending request metadata to Vigil.
+2026-12-31T15:53:43Z,business-finder,1.1,Vladislav Nikitin,MIT,503623,"Find the businesses in any city that have no website, or a broken one"
+2026-12-31T15:54:07Z,dza-post-cms,0.1.0,Bay Nguyen,MIT,100642,Internal Django app: help articles shared with every organization or private to one.
+2026-12-31T15:56:34Z,victron-ble-control,0.1.0,,MIT,50805,Read and change Victron SmartSolar and Blue Smart chargers over Bluetooth
+2026-12-31T15:56:45Z,agrnu,0.1.0,Sandipan Datta,MIT,21481,"AGRNU: a learnable activation function with seven parameters per unit, for PyTorch"
+2026-12-31T15:56:56Z,VRex,0.1.5,Peng Xiong <xiongpengnus@gmail.com>,MIT,70502,"Create narrated videos from PDF slides, captions, and voice references."
+2026-12-31T15:57:01Z,ddgs-cn,0.1.1,zhangst0413,,26578,ddgs 的国内适配版，提供联网搜索与网页抓取能力
+2026-12-31T16:00:10Z,pyncoils,1.0.0,Matthias Blum <contact@matthiasblum.fr>,GPL-2.0-or-later,2929876,Predicting coiled coils from protein sequences
+2026-12-31T16:00:49Z,zynora,1.0.0,,,5076,ZYNORA AI Python client
+2026-12-31T16:01:32Z,g3w-admin-userscripts,0.0.2,,Mozilla Public License 2.0 (MPL 2.0),317017,"Easily inject custom JS, CSS and HTML snippets into your WebGIS"
+2026-12-31T16:02:26Z,liveapisec-mcp,0.1.0,LiveAPISec,MIT,42106,Model Context Protocol (MCP) server for the LiveAPISec Developer API — run and read API security scans from AI agents.
+2026-12-31T16:03:16Z,nurt,0.1.16,Dariusz Naharnowicz <support@danaco-group.pl>,Apache-2.0 AND LicenseRef-Danaco-Nurt-1.0,583950958,Command shell and language where every change can be undone
+2026-12-31T16:03:34Z,safehuella,0.1.0,,Apache-2.0,106054,Verificación de archivos y entregas / File integrity and transfer verification
+2026-12-31T16:06:20Z,woodtorch,0.0.1,,MIT,2482630,"Design woodworking projects by applying realistic tools to boards, built on PyTorch."
+2026-12-31T16:07:37Z,ketworks,0.1.0,Ketworks contributors,MIT,116828,"Exact lattice Hamiltonians of the Ketboard benchmarks, with optional NetKet operators"
+2026-12-31T16:08:51Z,inferseal,0.5.0,DevSpecOps,MIT,209927,Zero-dependency verification and release gates for ML inference endpoints
+2026-12-31T16:10:54Z,noisyground,0.1.0,Jean-Philippe Vert,Apache-2.0,60659,Is a predictor more accurate than the noisy measurement it is evaluated against? Estimators and tests for spatial transcriptomics and other count data.
+2026-12-31T16:11:03Z,openprosody,0.1.0,,MIT,646571,In-silico voice studies and prosody benchmarking
+2026-12-31T16:11:14Z,fontist,0.1.1,,BSD-3-Clause,1533468,Python face for Fontist (pyo3 over fontist-rs)
+2026-12-31T16:11:51Z,fontisan,0.1.0,,BSD-3-Clause,3497677,Python face of the fontisan font engine: ctypes binding over the fontisan C-ABI cdylib (audit and table-read)
+2026-12-31T16:12:58Z,gatekept,0.1.0,flerk3n,MIT,87814,"Test whether a Docker Compose app survives a locked-down customer network, before you ship it."
+2026-12-31T16:13:18Z,copier-projectscaffoldingtest20261231,0.1.0,Dave Brownell,MIT,7972,Add your description here
+2026-12-31T16:14:11Z,shippost-cli,0.1.0,ShipPost <hello@shippost.ai>,MIT,54960,Schedule social posts from the terminal and wait until they are confirmed live.
+2026-12-31T16:16:54Z,teardown-app,0.1.0,Sam Zoloth,MIT,354248,"Read a Mac app or a saved web page and list its design values, structure and UI patterns, without running it"
+2026-12-31T16:18:09Z,losat,0.2.0,,MIT,77876816,The losat command: an independent Rust reimplementation of the local search programs and database tools of NCBI BLAST+ 2.17.0
+2026-12-31T16:20:06Z,ipgopt,0.2.0,,MIT,4751046,"Model, solve and verify pure equilibria in binary integer programming games"
