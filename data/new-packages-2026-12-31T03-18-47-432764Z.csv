@@ -1,0 +1,40 @@
+created_at,package,version,author,license,size,summary
+2026-12-31T02:22:40Z,clause-lang,0.1.0,David Moore <david@datamathcode.dev>,MIT,745952,"A small, total, deterministic language for contracts that decide, built for agents to write"
+2026-12-31T02:26:09Z,goosie-diff,0.1.1,,MIT,15295,Detect declared changes between saved MCP tool inventories.
+2026-12-31T02:27:17Z,peop,0.2.0,,MIT,17646,"Who somebody is: the current person, as the sources that know them say"
+2026-12-31T02:30:02Z,neuromeka-mimicx,0.3.0,,,27191,NUC에서 동작하는 MiMicX를 호출하는 파이썬 클라이언트.
+2026-12-31T02:30:41Z,agent-ci-suite,2.0.1,Jon Meitz,MIT,1310368,"Free local check that runs MCPLock, TraceReplay and LoopLedger gates in one pass (Agent CI Suite Lite)."
+2026-12-31T02:30:43Z,dera-pq,0.1.0,Ian D. Gow,MIT,819977,Download SEC DERA archives and convert financial statements to Parquet.
+2026-12-31T02:30:44Z,fleet-ledger,1.2.2,Jon Meitz,MIT,100517,"Free offline multi-agent ledger, collision audit (lost updates, clobbers, rule drift, unattributed changes) and rule blame (FleetLedger Lite)."
+2026-12-31T02:31:22Z,beatapi-pixverse-v7,0.1.0,BeatAPI <eric@beatapi.io>,MIT,19684,PixVerse V7 API Python client via BeatAPI for AI video generation with one BEATAPI_API_KEY.
+2026-12-31T02:32:01Z,beatapi-lyria-4,0.1.0,BeatAPI <eric@beatapi.io>,MIT,20489,Lyria 4 API Python client via BeatAPI for AI audio and music generation with one BEATAPI_API_KEY.
+2026-12-31T02:34:10Z,apelock,1.11.91,ApeLock,ApeLock Dual License (Non-Commercial Free / Commercial Paid),14245453,ApeLock 猿锁 — Python/Java/C# 源码混淆（Python 字节码加壳 + Nuitka 原生编译 + C 运行时 + 项目级 RFT + Ed25519 许可证 + 机器绑定；Java/C# 源码级预处理 + ProGuard/R8/ConfuserEx 适配）
+2026-12-31T02:34:47Z,pgcompany,0.1.1,PostgreSQLCompany Contributors,Apache-2.0,1209694,General-purpose organization simulation platform backed by PostgreSQL 17
+2026-12-31T02:40:46Z,metricwave,0.1.0,John Hodge,Apache-2.0,268498,"Transformation electromagnetics: from a coordinate map to material targets, and how much of the result survives real materials and an independent solver"
+2026-12-31T02:40:52Z,exam-paper-review,1.0.1,exam-paper-review,MIT,11899,试卷审核双 Agent：试卷采集 Agent 接收上传试卷文件并提取题目、分值与参考答案；复核 Agent 检查分值合计、题目重复、答案疏漏并回传校验结果；采集 Agent 标记异常点供老师确认修改。
+2026-12-31T02:41:06Z,tinyaccent,0.6.1,,Apache-2.0,1751472,Offline context-aware Ukrainian lexical stress for Python
+2026-12-31T02:41:17Z,cloudsketch,0.1.0,Emaad Paracha,MIT,37511,"Draw cloud architecture diagrams in a few lines of Python, with draw.io export. AWS, Azure, Google Cloud and IBM Cloud."
+2026-12-31T02:42:44Z,viewportatlas,2.0.0,,MIT,424271,Offline Unity UI previews and layout verification
+2026-12-31T02:44:56Z,ionepal-nepali-date,1.0.0,"""Jyotis Patro (ionepal.com)"" <info@ionepal.com>","ionepal Nepali Date Licence, version 1.0 Copyright (c) 2026 Three Sixty Media House Pvt. Ltd. (Jyot…",30672,"Official Bikram Sambat (Nepali) date library by Jyotis Patro: BS 1000-5001 under the Surya-Dhruva 1.0 calendar standard. Date arithmetic, fiscal year, formatting in English, Nepali and Hindi."
+2026-12-31T02:45:51Z,aegis-network-recon,0.2.3,,MIT,86733,A modular network reconnaissance framework
+2026-12-31T02:46:59Z,score-analysis-report,1.0.1,score-analysis-report,MIT,11128,教务通知分发与追踪双 Agent：通知分发 Agent 接收教务通知内容并按年级班级分组推送；追踪 Agent 统计已读/未读名单并汇总未读人员信息回传；分发 Agent 对未读人员二次定向提醒，保障通知触达。
+2026-12-31T02:47:09Z,image-translator,0.1.0,"Ethan Lin <hello@mangatranslate.com>, Kely Jian <hello@mangatranslate.com>, Richard Long <hello@man…",MIT,25179,"Multilingual image and screenshot text-box layout fitter (CJK/Latin/vertical-rl), WCAG 2.1 contrast and stroke color picker, and multi-backend image translation pipeline."
+2026-12-31T02:47:32Z,image-text-remover,0.1.0,"Kely Jian <hello@mangatranslate.com>, Richard Long <hello@mangatranslate.com>, Ethan Lin <hello@man…",MIT,3481014,"Halftone-preserving image text remover, manga speech bubble cleaning reference algorithm (2D FFT spectral synthesis + boundary halo suppression), and Manga-Halftone-Inpaint-Bench v1.0 evaluation metr…"
+2026-12-31T02:50:39Z,asset-inventory-check,1.0.1,asset-inventory-check,MIT,10837,教室资产录入与盘点双 Agent：资产录入 Agent 录入教室设备编号、位置、使用状态；盘点 Agent 比对台账和现场上报信息，找出缺失、损坏资产并回传；录入 Agent 更新资产台账，形成盘点闭环。
+2026-12-31T02:51:35Z,visionary-pocket3,1.0.0rc7,,MIT,327728,Control a DJI Osmo Pocket 3 over USB from Python on macOS
+2026-12-31T02:54:53Z,score-analysis-brief,1.0.1,score-analysis-brief,MIT,11085,成绩归集与学情分析双 Agent：成绩归集 Agent 收集各班考试分数整理原始成绩表；分析 Agent 计算平均分、失分知识点分布并生成学情简报；简报回传归集 Agent 归档，方便老师查看班级薄弱项。
+2026-12-31T02:55:09Z,najd-hami,1.0.post1231,,Apache-2.0,306088,Local PII detection and reversible substitutions with Hami Sans
+2026-12-31T02:57:39Z,oqalis,0.1.2,,,13358305,OQALIS command-line client: end-to-end encrypted .env sync.
+2026-12-31T02:58:23Z,forgent3d-cadkit,0.1.0,Forgent3D,Apache-2.0,533960,"Safe booleans and fillets, selectors, named bodies and joints, and printable components for build123d"
+2026-12-31T02:59:23Z,year-wrap,0.1.0,Arkadii Yakovets,MIT,1108391,"Year-in-review card from your own LinkedIn or GitHub data, computed offline."
+2026-12-31T02:59:32Z,openannotate-server,1.0.0,,Apache-2.0,105501760,"Label images, video, medical scans, time series, text, chats, audio, documents and 3D data with your team"
+2026-12-31T02:59:41Z,openannotate-sdk,1.0.0,,Apache-2.0,146142,"OpenAnnotate from Python, the shell and agents: add data, start projects, get labels"
+2026-12-31T03:00:20Z,chatgpt-seo,0.1.0,Lucas Vance <research@showinai.com>,MIT,56243,"Zero-dependency ChatGPT Search & AI citation readiness toolkit: RFC 9309 OpenAI crawler auditor (OAI-SearchBot, ChatGPT-User, GPTBot), offline HTML/Markdown Answer Capsule & JSON-LD analyzer, GA4/Big…"
+2026-12-31T03:04:05Z,tyrosine,0.13.0a2,Terrior,MPL-2.0,4230724,"Evolve neural networks with NEAT: fast, deterministic, and every generation saved."
+2026-12-31T03:04:43Z,nativane,0.1.0,,Apache-2.0,8346361,"Native user interfaces, written as code"
+2026-12-31T03:06:21Z,tyrosine-manager,0.1.0a1,Terrior,MPL-2.0,135876,"Desktop app to browse, manage and share the neural networks evolved with Tyrosine (NEAT)."
+2026-12-31T03:08:31Z,ai-stat-cli,0.2.0,livi-live,MIT,6167760,"On-demand AI plan limits and session token use (Claude Code, Codex, Grok)"
+2026-12-31T03:08:45Z,overai-harness,0.1.0,JMK,MIT,164544,Enterprise runtime harness built on top of the OverAI SDK
+2026-12-31T03:11:30Z,ai-sergeant-team,0.1.0,RAPCorp,LicenseRef-Proprietary,658799,"A team of AI agents on your own computer that builds, repairs and gets things done"
+2026-12-31T03:13:56Z,brewery-ai,2.0.0,Empero <hello@empero.org>,LicenseRef-Empero-Research-1.0,1203405,Brewery by Empero: a guided agent that helps anyone fine-tune ('brew') their own language model.
+2026-12-31T03:17:57Z,attunellm,0.1.0,,Apache-2.0,59617675,"A fast LLM inference engine that tunes itself to your model and GPU, with OpenAI, Anthropic and Ollama APIs"
