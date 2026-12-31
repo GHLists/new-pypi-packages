@@ -1,76 +1,76 @@
 {
   "list": {
-    "count": 47,
-    "from": "2026-12-31T08:18:36.583276Z",
-    "path": "data/new-packages-2026-12-31T09-18-35-86007Z.csv",
-    "to": "2026-12-31T09:18:35.86007Z"
+    "count": 36,
+    "from": "2026-12-31T09:18:35.86007Z",
+    "path": "data/new-packages-2026-12-31T10-22-35-95856Z.csv",
+    "to": "2026-12-31T10:22:35.95856Z"
   },
   "pending": [
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-31T08:46:00Z",
       "package": "centarisone-python",
       "since": "2026-12-31T08:18:36.583276Z",
       "version": null
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-31T08:38:36Z",
       "package": "fi-ai-evaluation",
       "since": "2026-12-31T08:18:36.583276Z",
       "version": null
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-31T08:38:31Z",
       "package": "fi-instrumentation-langchain-community",
       "since": "2026-12-31T08:18:36.583276Z",
       "version": null
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-31T08:38:34Z",
       "package": "fi-instrumentation-langchain-openai",
       "since": "2026-12-31T08:18:36.583276Z",
       "version": null
     },
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-31T06:21:48Z",
       "package": "livekit-plugins-breezeblue",
       "since": "2026-12-31T06:21:03.387777Z",
       "version": null
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-31T09:14:25Z",
       "package": "syrx-security-sdk",
       "since": "2026-12-31T08:18:36.583276Z",
       "version": "2.2.3"
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-31T08:38:28Z",
       "package": "traceAI-agentspec",
       "since": "2026-12-31T08:18:36.583276Z",
       "version": null
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-31T08:38:16Z",
       "package": "traceAI-grafi",
       "since": "2026-12-31T08:18:36.583276Z",
       "version": null
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-31T08:38:30Z",
       "package": "traceai-harbor",
       "since": "2026-12-31T08:18:36.583276Z",
       "version": null
     }
   ],
-  "serial": 46026639,
+  "serial": 46030307,
   "source_truncated": false,
-  "window": "2026-12-31T09:18:35.86007Z"
+  "window": "2026-12-31T10:22:35.95856Z"
 }
