@@ -1,0 +1,47 @@
+created_at,package,version,author,license,size,summary
+2026-12-31T17:23:37Z,founderstuff-sdk,1.0.0,FounderStuff <founderstuff@outlook.com>,MIT,6190,"Zero-dependency Python SDK for FounderStuff SEO, AdTech & Web Extraction API"
+2026-12-31T17:23:42Z,ucif,0.1.0,nayzawhtatnaing <you@example.com>,MIT,37549,"Universal Computing Invariant Fingerprint — one function, one vector, every computing-engineering field."
+2026-12-31T17:24:07Z,synter-ads-mcp,1.0.0,Synter <hello@synterai.com>,MIT,11261,"Official MIT-licensed Universal Ads MCP server for Python & uvx across 30+ ad platforms (Google, Meta, LinkedIn, Microsoft, TikTok, Reddit, Amazon Ads/DSP, StackAdapt, TTD, Shopify)."
+2026-12-31T17:24:09Z,synter-amazon-ads-mcp,1.0.0,Synter <hello@synterai.com>,MIT,11326,"MIT-licensed Amazon Ads & Amazon DSP MCP server for Python & uvx. Sponsored Products, Brands, Display, and DSP alongside Walmart Connect, Instacart, and Target Roundel."
+2026-12-31T17:24:11Z,synter-google-ads-mcp,1.0.0,Synter <hello@synterai.com>,MIT,11320,"MIT-licensed Google Ads MCP server for Python & uvx. Read+write Search & PMax campaigns, arbitrary GAQL queries, negative keyword shields, PAUSED staging, and unlimited $0 reads."
+2026-12-31T17:24:14Z,synter-linkedin-ads-mcp,1.0.0,Synter <hello@synterai.com>,MIT,11361,"MIT-licensed LinkedIn Ads MCP server for Python & uvx. Full Campaign Manager read+write, ABM company engagement, Lead Gen Forms, agency workspace isolation, and unlimited $0 reads."
+2026-12-31T17:26:00Z,akari-bot-adapter-milky,0.1.0,,AGPL-3.0-only,70563,Milky 平台适配器
+2026-12-31T17:26:09Z,akari-bot-adapter-onebot,0.1.0,,AGPL-3.0-only,73161,OneBot 平台适配器
+2026-12-31T17:26:20Z,akari-bot-adapter-qqbot,0.1.0,,AGPL-3.0-only,124920,QQ 平台适配器
+2026-12-31T17:33:45Z,setupmedic,0.1.0,SetupMedic contributors,MIT,815921,"Understand why your code won't run, then fix it safely. Local, private developer environment diagnostics."
+2026-12-31T17:35:29Z,justyaml,0.1.0,,MIT,92646,"YAML 1.2 events, safe Core loading and source-preserving edits"
+2026-12-31T17:37:23Z,quantumpatch-engine,0.1.0,QuantumPatch contributors,Apache-2.0,552318,"Pure Post-Quantum Cryptography scanning, scoring, CBOM, SARIF, TLS probe, and self-verifying remediation engine."
+2026-12-31T17:37:50Z,quantumpatch-mcp,0.1.0,QuantumPatch contributors,Apache-2.0,67593,"Official Model Context Protocol (MCP) server exposing QuantumPatch PQC scanning, verification, CBOM, dependency audit, and TLS 1.3 ML-KEM tools."
+2026-12-31T17:38:18Z,quantumpatch,0.1.0,QuantumPatch contributors,Apache-2.0,43656,"Deterministic Post-Quantum Cryptography CLI, SARIF 2.1.0 exporter, CBOM generator, and TLS 1.3 ML-KEM probe."
+2026-12-31T17:38:37Z,gex-explained,0.2.0,FlashAlpha,MIT,67334,"Gamma exposure (GEX) calculator in Python: GEX by strike, gamma flip, call wall and put wall from an options chain, compared with live dealer gamma and dealer positioning from the FlashAlpha API."
+2026-12-31T17:40:27Z,crystalform-spectra,0.1.0,SUSAN Panjugula,BSD-3-Clause,70480,Exact ambiguity witnesses for small translated line patterns
+2026-12-31T17:41:34Z,mcp-eracun-hr,0.1.0,Christophe Mendez,Apache-2.0,296399,"Croatian eRacun (CIUS-HR): build, validate and read UBL invoices"
+2026-12-31T17:41:38Z,mcp-fawtara-om,0.1.0,Christophe Mendez,Apache-2.0,232649,"MCP server for Oman Fawtara e-invoicing: PINT OM invoices, offline validation, parsing"
+2026-12-31T17:41:50Z,cintest,0.1.0,DIMBINIAINA ANDRIAMANANA Faharetana Tsiory,MIT,376271,"Record a web application once in the browser, then replay it as functional tests (Playwright) and load tests (Locust)."
+2026-12-31T17:44:40Z,diffkitsune,1.0.0,,MIT,190486,Local Python snapshot debugger with deterministic diffs and read-only MCP tools
+2026-12-31T17:48:56Z,clickhouse-loom-server,1.5.0,"ClickHouse, Inc.",Apache-2.0,38421103,"ClickHouse Loom is the context plane for coding agents: memory, code and docs linked on one self-hosted ClickHouse server. A lesson that names a function or file is flagged when that code changes. A…"
+2026-12-31T17:49:05Z,ekgf,0.0.1,Enterprise Knowledge Graph Forum,MIT,14078,"Read and check a program's dependencies on versioned ontologies, taxonomies and other EKGF packages"
+2026-12-31T17:49:42Z,teebi-sql,0.2.0rc1,,MIT,4176800,"Embedded SQL for CSV, Excel, JSON and XML files"
+2026-12-31T17:55:23Z,af-atrial-replication,1.1.0,"Lies Dina Liastuti, Muhammad Allam Rafi, Averina Geffanie Suwana",MIT AND CC-BY-4.0,4510073,"Look up atrial fibrillation genes, score patients and check whether disease and batch are separable"
+2026-12-31T17:55:23Z,odwarden,0.1.0,Siddharth Chaudhari,Apache-2.0 AND LGPL-3.0-only,12021606,Checks Odoo code before it is committed and reports only confirmed problems
+2026-12-31T17:56:17Z,redteam-ai,0.3.0,Creova,Apache-2.0,2571270,Continuous adversarial testing for LLM agents — planted-canary detection with verifiable audit chains
+2026-12-31T18:02:43Z,second-ecg,1.0.0,Muhammad Allam Rafi,MIT AND CC-BY-4.0 AND ODbL-1.0,1398135,Repeatability of ECG age and the prognostic value of a second recording
+2026-12-31T18:02:44Z,opentoolroom-core,0.0.1,Deepak Bhole,Apache-2.0,148907,Reads mechanical drawings from CAD PDFs
+2026-12-31T18:03:51Z,netbox-iscsi,0.2.0,,Apache-2.0,82386,Document iSCSI multipath (MPIO) storage in NetBox
+2026-12-31T18:04:00Z,pydbc-contracts,0.1.0,,,105572,Design-by-contract extraction and proof orchestration for typed Python
+2026-12-31T18:04:11Z,fetchgrid,0.1.0,FetchGrid Team,MIT,8021,"Zero-dependency Python SDK & CLI for FetchGrid & SocialGrid API: 58 real-time Instagram (Reels save_count, Stories, account country), LinkedIn (Proxycurl replacement), Facebook & Meta Ad Library EU r…"
+2026-12-31T18:05:16Z,opentoolroom-packs,0.0.1,Deepak Bhole,Apache-2.0,35631,Engineering rules for each part type
+2026-12-31T18:05:50Z,tendmemory,0.1.0a1,Conor Bronsdon,Apache-2.0,2076062,"Agent memory that reads the source before it answers, and expires what it cannot check."
+2026-12-31T18:07:11Z,opentoolroom,0.0.1,Deepak Bhole,AGPL-3.0-only,30220,Turns mechanical drawings into checked data
+2026-12-31T18:07:26Z,f1-start-tuonickname,0.1.0,,,5336,Un easter egg di Formula 1 sui riflessi al semaforo per Python
+2026-12-31T18:08:18Z,cryospectra,0.1.0rc1,Michael O'Brien <michaelobrien@g.harvard.edu>,"GNU AFFERO GENERAL PUBLIC LICENSE Version 3, 19 November 2007 Copyright (C) 2007 Free Software Foun…",396336,Higher-order Fourier statistics for cryo-EM in JAX: polyspectra and shell correlations beyond the FSC.
+2026-12-31T18:08:23Z,clickhouse-loom-lite,1.5.0,"ClickHouse, Inc.",Apache-2.0 AND Unicode-3.0,12814010,"Loom Lite: ClickHouse Loom for one user on this machine, with no Docker and no database to run. Memory linked to code, a code index, document search, decision records, and run history, on embedded ch…"
+2026-12-31T18:09:38Z,fpcad,0.1.0,,MIT,28793,"Plots what the components of fpCAD draw, in 2D and in 3D"
+2026-12-31T18:10:01Z,aiofunpay,0.1.0b1,denzyve,MIT,78065,Неофициальный асинхронный клиент официального API FunPay для любых Python-приложений
+2026-12-31T18:11:07Z,kanti-tts-pygame,1.0.1,Kanti AI,Apache-2.0,19615,"Your pygame characters talk: a small English voice that runs offline, with a loudness value for the mouth"
+2026-12-31T18:15:04Z,reverseme,0.1.0,Radosław Wysocki <4170533+Radexito@users.noreply.github.com>,MIT,410076,Fast Unicode grapheme-cluster reversal for Python (Rust/PyO3)
+2026-12-31T18:15:26Z,strip-check,0.1.0,SuperInstance (Casey DiGennaro),MIT,973858,"Typed scripts whose expected outcomes can never drive the engine: ORDER, OUTCOME and GLOSS lines, a declared policy that refuses result verbs, forced results and point-in-time outcomes, and the strip…"
+2026-12-31T18:15:57Z,langchain-kanti,1.0.0,Kanti AI <desk@kantiai.com>,Apache-2.0,9720,"Let your LangChain agent speak. Offline English text to speech in 254 KB, no API key."
+2026-12-31T18:16:42Z,pairhelm,0.6.2,PairHelm,LicenseRef-Proprietary AND MIT AND EPL-2.0 AND Apache-2.0 AND OFL-1.1,4458027,"Your coding agents, together with your team: the program of PairHelm on your computer."
+2026-12-31T18:18:12Z,cogi,1.0.0rc1,Divyajyoti Oraon,MIT,238905,Cogi: a calm desktop companion for your AI agents workspace (Windows)
+2026-12-31T18:18:43Z,kumbukumbu-rag-sdk-py,0.1.0,Kionowo <support@kumbukumbu.dev>,Apache-2.0,45830,Python SDK for the Kumbukumbu RAG server
