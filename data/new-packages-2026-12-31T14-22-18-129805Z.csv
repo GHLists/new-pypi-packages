@@ -1,0 +1,44 @@
+created_at,package,version,author,license,size,summary
+2026-12-31T13:20:29Z,mcp-efactura-ro,0.1.0,Christophe Mendez,Apache-2.0,285159,"Romanian RO e-Factura (CIUS-RO): build, validate and read UBL invoices"
+2026-12-31T13:24:10Z,sanctions-au,0.3.2,DeepCivic,Apache-2.0,955976,"MCP server for screening against Australian sanctions data (the DFAT Consolidated List and the ABF Register of Sanctioned Sponsors, from local versioned snapshots), plus optional GLEIF LEI lookups."
+2026-12-31T13:28:50Z,kafiye,0.3.0,,,3999,Türkçe şiirler için kafiye analiz motoru
+2026-12-31T13:30:46Z,flashtda,0.1.0,Sergei Kudriashov,MIT,3281052,"Differentiable persistent homology on the GPU, for PyTorch and JAX"
+2026-12-31T13:30:52Z,finalfigure,0.1.0,David Wu,MIT,1951875,"Publication figures from data to finished page, at exact printed size"
+2026-12-31T13:35:14Z,smart-eta,0.1.1,QubaPra,MIT,23324,"Zero-dependency, empirically tuned ETA and speed estimator for progress bars and downloads"
+2026-12-31T13:35:37Z,geosm,0.1.0,,MIT,16494,"Client officiel de l'API publique GeOsm : cartes, recherche, itinéraires, logistique, bilan de zone, webhooks, extractions."
+2026-12-31T13:38:56Z,ctnerf,1.0.1,Qhy23 <qianhy23@mails.tsinghua.edu.cn>,MIT,35005,A NeRF-based CT reconstruction package
+2026-12-31T13:39:13Z,mcp-registry-lite,0.1.0,tanbopiao,MIT,16022,"A lightweight MCP registry: one JSON file is the whole catalog, with a read-only discovery API on top."
+2026-12-31T13:39:50Z,django-maishapay,0.1.0,MaishaPay <support@maishapay.online>,MIT,88834,"Package Django officiel pour la gateway MaishaPay : Mobile Money, carte bancaire, transferts B2C, statut et solde"
+2026-12-31T13:41:59Z,assistant-gateway,0.1.0,Mihir Karandikar <mihirkkarandikar@gmail.com>,MIT,106132,Assistant gateway for orchestrating AI agents with FastAPI and Celery
+2026-12-31T13:43:44Z,autoscout,0.2.0,Oliver Stanley,MIT,154712,Football scouting and analytics platform using pannadata data
+2026-12-31T13:45:50Z,majra,0.1.0,,,152665,"Majra Python SDK & Ibis backend plugin for federated SQL, DataFrames, and Volumes"
+2026-12-31T13:45:51Z,majraos,0.1.0,,,152701,"Majra Python SDK & Ibis backend plugin for federated SQL, DataFrames, and Volumes"
+2026-12-31T13:46:02Z,memento-vaultsync,0.1.0,Arnav Prakash,,38811,CLI to automate Obsidian vaults synced with Syncthing and backed up to GitHub
+2026-12-31T13:46:24Z,batchrift,1.0.0,,Apache-2.0,846344,Find the batch boundary that changes the output of an incremental dbt model.
+2026-12-31T13:49:59Z,tinyasr-indic-models-north,0.1.0,,Apache-2.0 AND MIT,75939133,"Speech models for tinyasr-indic: Hindi, Marathi, Urdu, Bengali, Gujarati, Punjabi, Odia and Assamese, and speech and language detection"
+2026-12-31T13:50:32Z,tinyasr-indic-models-south,0.1.0,,Apache-2.0,70977446,"Speech models for tinyasr-indic: Tamil, Telugu, Kannada, Malayalam and English"
+2026-12-31T13:50:55Z,tinyasr-indic,0.1.0,,Apache-2.0,3628887,"On-device speech to text for Indian languages, built on Telegram's tinyasr"
+2026-12-31T13:53:16Z,jkt48connect,1.0.0,JKT48Connect,MIT,21982,Modul resmi JKT48Connect untuk Python. Cukup pakai API key.
+2026-12-31T13:54:09Z,walkscape,0.7.0,Gabriele Filomena <gabriele.filomena@liverpool.ac.uk>,GPL-3.0-or-later,388325,"Pedestrian networks from OpenStreetMap, and measures along them"
+2026-12-31T13:55:13Z,asv-fossil,0.1.0,"""mesotron.dev"" <packages@mesotron.dev>",Apache-2.0,20814,Local Fossil SCM repository plugin (dvcs = 'fossil') for Airspeed Velocity.
+2026-12-31T13:57:20Z,testguard,0.1.1,,MIT OR Apache-2.0,16649896,Stops AI coding agents from making tests pass by weakening the Python tests
+2026-12-31T14:02:40Z,counterarc,0.1.0,Jovan Drenovčanin <j.drenovcanin@gmail.com>,Apache-2.0,935916,"Domain-general online epistemic agent runtime with env plugins, self-play league and isolated harness evolution."
+2026-12-31T14:03:30Z,langchain-scrapebeaver,0.1.0,ScrapeBeaver <dev@scrapebeaver.com>,MIT,29425,"LangChain tools for ScrapeBeaver: live Google Search, News, Images, Videos and AI Overview results, and answers from ChatGPT, Gemini and Meta AI with their sources"
+2026-12-31T14:04:44Z,sci-drawing-workflow,0.5.1,,MIT AND GPL-3.0-or-later,1784905,AI coding agent end-to-end scientific figure creation: prompt -> 2D/2.5D/real-3D original assets -> native editable SVG/PPTX -> publication delivery
+2026-12-31T14:05:06Z,agentsku-ucp-core,1.0.0,,MIT,125424,"Python client for the Universal Commerce Protocol (UCP 2026-08-25): discovery and negotiation, MCP and REST transports, SSRF-safe profile fetching, and tolerant parsing of real store replies."
+2026-12-31T14:09:34Z,ism-requirements-au,0.1.2,DeepCivic,Apache-2.0,305917,"MCP server that helps a project team build a system that can be authorised under the Australian Government Information Security Manual (ISM): derives the obligations, controls, Essentials actions and…"
+2026-12-31T14:09:59Z,timezoom,0.1.0,dorukarslan,MIT,180859,"Zoomable, token-efficient time series for LLMs. Works with Claude, GPT, Mistral, Gemini, LangChain and MCP."
+2026-12-31T14:11:31Z,llm-airlock,1.0.0,the llm-airlock contributors,Apache-2.0,438076,"A data boundary for AI agents over SQL: the LLM plans blind, the boundary validates, labels, approves and audits. Data stays home. Plans cross."
+2026-12-31T14:12:18Z,banter-voice,0.1.0a1,,Apache-2.0,55985,Local runtime for full-duplex voice models on Apple Silicon
+2026-12-31T14:12:29Z,crewai-scrapebeaver,0.1.0,ScrapeBeaver <dev@scrapebeaver.com>,MIT,28436,"CrewAI tools for ScrapeBeaver: Google Search, News, Images, Videos and AI Overview, and answers from ChatGPT, Gemini and Meta AI with their sources"
+2026-12-31T14:12:36Z,vesper-sypherscore-mcp,1.8.0,,MIT,61037,"Read-only MCP server for 29-exchange funding, 24/7 Imperial WTI and BRENTOIL perps on Solana, QFEX and RISEx AXIS delta-neutral routes, and execution costs."
+2026-12-31T14:12:55Z,akari-bot-assets-brand,0.1.0,,LicenseRef-Proprietary,12152974,AkariBot 品牌资源包，包含角色立绘、像素动画、标志与制作人员名单
+2026-12-31T14:12:55Z,pangloss-rdf,0.1.0,Richard Hadden,MIT,124175,"Optional RDF export for Pangloss: every document and entity as RDF, and the project's ontology, generated from its models"
+2026-12-31T14:13:02Z,pangloss-vectors,0.1.0,Richard Hadden,MIT,185677,"Similarity for Pangloss: vectors of documents and entities, made by parts that other packages give, stored, kept current and searched"
+2026-12-31T14:13:04Z,akari-bot-assets-emotes,0.1.0,,AGPL-3.0-only,78774288,AkariBot 表情资源包，包含按钮验证码、输入状态与通用场景使用的表情 GIF
+2026-12-31T14:13:11Z,pangloss-library,0.1.0,Richard Hadden,MIT,229381,"Ready-made models for Pangloss: alternatives weighted by how likely each is, their percentages kept to 100"
+2026-12-31T14:13:15Z,akari-bot-assets-fonts,0.1.0,,OFL-1.1,57402306,AkariBot 字体资源包，包含 Noto Sans CJK 与 Noto Sans Symbols2 字体
+2026-12-31T14:13:17Z,pangloss-dates-vectors,0.1.0,Richard Hadden,MIT,30454,"The time part of similarity for Pangloss: the dates of a document as soft bumps along the years, a part of pangloss-vectors"
+2026-12-31T14:13:25Z,akari-bot-html2text,0.1.0,,GPL-3.0,64833,AkariBot 维护的 html2text 分支，用于将 HTML 转换为 Markdown 文本
+2026-12-31T14:18:11Z,clogd,0.1.0,,MIT,99990,CLOGD (Compact Log Directives): logging configuration from LOG_* environment variables.
+2026-12-31T14:21:53Z,w4a16-triton,1.3.0,Ying Zhang (SCDO Laboratory),MIT,224710,"Fused W4A16 (INT4 weight, FP16/BF16 activation) Triton decode kernels with AWQ/GPTQ loading, CUDA-Graph INT8 KV cache, benchmark CLI, and an OpenAI-compatible local streaming server"
