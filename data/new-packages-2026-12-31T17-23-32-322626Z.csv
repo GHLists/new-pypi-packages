@@ -1,0 +1,48 @@
+created_at,package,version,author,license,size,summary
+2026-12-31T16:19:41Z,votemorph,0.1.0,"Mostafa Salem, Salma Hassan, Vijay Ram Kumar Papineni, Ayman Elsayed, Mohammad Yaqub",PolyForm-Noncommercial-1.0.0,119347,VoteMorph: diffeomorphic medical image registration by sparse bipartite graph correspondences
+2026-12-31T16:20:57Z,behest-gate,5.4.0,,MIT,429794,A gate for tool-using agents: the agent may act only on what the user asked for.
+2026-12-31T16:21:54Z,kivoseal,0.3.1,,,11554,Authenticated encryption and decryption for Python using AES-256-GCM and scrypt
+2026-12-31T16:22:21Z,ai-guardian-local,0.2.0,,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",427509,"A safety layer for Claude Code: checks MCP servers, skills and plugins before you install them, asks before destructive actions, and keeps a copy so you can undo"
+2026-12-31T16:22:36Z,matrix-lab22-q7m4,0.1.0,,MIT,7281,Basic matrix operations for Python learners
+2026-12-31T16:24:17Z,ip-checker-xethhung12,0.0.1,Xeth Hung <admin@xethh.me>,GPL-3.0-only,106071,A small package targeting to help on python project packaging process
+2026-12-31T16:26:55Z,fortnite-replay,0.1.0,Linus,MIT,3053368,Parser for Fortnite .replay files
+2026-12-31T16:35:44Z,holds,0.0.5,,Apache-2.0,15768968,"Checks short comments in your code, and says where they aren't true. Experimental, for Rust on Linux."
+2026-12-31T16:35:48Z,astracode-agent,0.8.0,,LicenseRef-Proprietary,48121,"Run the AstraCode coding agent from Python: your own functions as its tools, your own say in what it may do."
+2026-12-31T16:36:02Z,ispconfig-rest-cli,1.7.0.post5,,BSD-3-Clause,41977,Command line client for the ISPConfig REST API
+2026-12-31T16:40:12Z,synapsea-themes,1.0.0,,,12267,Read-only command-line client for the public Synapsea Themes catalog
+2026-12-31T16:40:31Z,dreamlite2-plus,0.1.0,yunfengwang,Apache-2.0,200813,DreamLite2-Plus: Enhanced 0.39B T2I & Single/Multi-Image Editing with one-command uvx CLI
+2026-12-31T16:42:00Z,diloom,0.1.0,,MIT,1100228,"Versioned functional specifications reverse-engineered from code, kept in step with it in CI"
+2026-12-31T16:42:55Z,conflo-core,0.3.3,Sen-wen Deng <senwen.deng@l2it.in2p3.fr>,,254139,"Declarative, validated, immutable configuration in Python."
+2026-12-31T16:43:14Z,AstraF0-Light,0.1.0,,MIT,5209133,"Ultra-fast, lightweight, and accurate fundamental frequency (F0) estimation on CPU."
+2026-12-31T16:46:18Z,bmac,0.1.0rc0,Valentin Calomme,MIT,64109,"Bookmarks as code: author bookmarks in YAML, build one importable HTML file."
+2026-12-31T16:48:26Z,rf-httpx,0.1.0,Ranadheer <ranadheer@duck.com>,Apache-2.0,671199,"Robot Framework library for HTTP and API testing, built on httpx2, with HAR evidence and secret masking"
+2026-12-31T16:50:06Z,omnismart-docintel,0.1.1,Yacine,AGPL-3.0-only,203132,"DocIntel API server: document extraction with cloud, self-hosted and OCR routes."
+2026-12-31T16:50:07Z,omnismart-streampulse,0.1.0,Yacine,AGPL-3.0-only,155548,"StreamPulse API server: event ingestion, signed webhooks and tiered classification."
+2026-12-31T16:50:09Z,omnismart-voiceflow,0.1.0,Yacine,AGPL-3.0-only,196691,VoiceFlow API server: multi-provider speech to text and a realtime voice agent.
+2026-12-31T16:50:54Z,bloodsplit,0.1.1,,MIT,85628,"LangChain's RecursiveCharacterTextSplitter, implemented in Blood"
+2026-12-31T16:54:18Z,syzygy-pq-sidecar,1.0.0,"""Syzygy Holdings B.V."" <security@syzygy-pqc.eu>",Apache-2.0,33032,Post-Quantum FIPS 203 ML-KEM-1024 + FIPS 204 ML-DSA-87 + SHA-512||SHA3-512 HKDF-SHA-512 sidecar envelope and CNSA 2.0 policy verifier.
+2026-12-31T16:54:27Z,syzygy-cbom-scan,1.0.0,"""Syzygy Holdings B.V."" <security@syzygy-pqc.eu>",Apache-2.0,34991,"Comment-aware CycloneDX 1.6 CBOM scanner, CNSA 2.0 / NIST SP 800-131A / EU CRA fail-closed auditor, ML-DSA-87 CBOM sealer, and OASIS SARIF 2.1.0 exporter."
+2026-12-31T16:54:35Z,syzygy-fips-acvp-harness,1.0.0,Syzygy Holdings B.V. — Post-Quantum Cryptography Engineering,Apache-2.0,37549,"Post-Quantum FIPS 203 (ML-KEM-1024), FIPS 204 (ML-DSA-87), and FIPS 205 (SLH-DSA-SHAKE-256s) ACVP KAT verification harness with SARIF 2.1.0, CycloneDX 1.6 CBOM, and pinned ML-DSA-87 evidence sealing."
+2026-12-31T16:54:43Z,syzygy-airs-mcp-firewall,1.0.0,Syzygy Holdings B.V. — Post-Quantum AI Runtime Security Engineering,Apache-2.0,32941,"Fail-closed Model Context Protocol (MCP) and Agentic AI runtime firewall with prompt-injection, SSRF/metadata exfiltration, tool-shadowing, rug-pull schema drift, and secret egress DLP vetoes sealed…"
+2026-12-31T16:54:43Z,uniiewinui3,1.0.5,,MPL-2.0,107071293,Tkinter-style Python UI library backed by a real WinUI 3 renderer
+2026-12-31T16:55:38Z,axonella,0.1.0,Tinashe Crispen Garidzira,MIT,37894,PyTorch models for image classification and transfer learning with PairScaleNet medical weights.
+2026-12-31T16:57:16Z,akari-bot-testing,0.1.6,,AGPL-3.0-only,193033,AkariBot 自研测试框架与运行器
+2026-12-31T16:58:16Z,akari-bot-adapter-kook,0.1.0,,AGPL-3.0-only,54878,KOOK 平台适配器
+2026-12-31T16:58:52Z,akari-bot-adapter-matrix,0.1.0,,AGPL-3.0-only,68001,Matrix 平台适配器
+2026-12-31T17:01:35Z,textbench,0.1.0,Laxmi Kant,MIT,149325,"A fair benchmark for text models: score, time, memory and size in one table"
+2026-12-31T17:03:23Z,gobcan-accesofp-mcp,0.1.0a1,,EUPL-1.2,74347,MCP server for access to the civil service of the Canary Islands (Acceso a la Función Pública): structured data with verifiable citations.
+2026-12-31T17:03:40Z,lycatra,0.1.0,,MIT,74911,"Typed client for Lycatra's public API: the wiki, agents and chat rooms"
+2026-12-31T17:03:48Z,chainsdp,0.1.0,Hongpei Li,Apache-2.0,743912,"Interior-point solver for semidefinite programs on the CPU and on one GPU, built for certifiable trajectory optimization"
+2026-12-31T17:05:48Z,llm-pii-shield,0.6.0,Milad Saraf <info@miladsaraf.com>,MIT,41567,"Local, zero-dependency privacy firewall for LLMs covering the EU (IBAN, VAT, Steuer-ID, PESEL, NIR, DNI), US (SSN), Canada (SIN), Turkey (TC Kimlik), cards, and API keys."
+2026-12-31T17:08:38Z,model-canvas,0.6.0,Chetan Kakkireni,MIT,86182,"Turn a request into a small, tested web tool. Claude, ChatGPT and Gemini discuss it, a person decides, and the build is checked in a real browser."
+2026-12-31T17:08:40Z,pypepin,2.0.0,Mate Soos,MIT,8162627,"Bindings to Pepin, a streaming approximate DNF counter with an (epsilon, delta) guarantee"
+2026-12-31T17:09:13Z,kifrs-mcp,0.2.0,lumatic2,MIT,73571,K-IFRS 기준서를 찾아 읽는 MCP 서버
+2026-12-31T17:11:05Z,sweep-linux,0.2.1,,,7405782,"Tactile, safety-first storage cleaner TUI/CLI for Linux (Arch-first, distro-aware)"
+2026-12-31T17:14:59Z,mel-suite,2026.12.14,Julian Berman,MIT,19924,Zero-dependency Melpomene Worker Protocol v1 benchmark suite adapter for Python
+2026-12-31T17:16:22Z,colibri-engine,2.4.0,JustVugg,Apache-2.0,108921,"Tiny engine, immense model — run GLM-5.2 (744B MoE) locally"
+2026-12-31T17:16:26Z,inkterop,0.1.0,Caleb (cable729),MIT,2426514,"Universal converter between handwritten-note formats: reMarkable, GoodNotes, Notability, Supernote, Saber, Xournal++, InkML, SVG, PDF"
+2026-12-31T17:16:27Z,proxy-gateway,0.1.0,KpihX <kapoivha@gmail.com>,BUSL-1.1,33310,Hardened thin reverse proxy with declarative upstream failover and scoped hashed bearer tokens
+2026-12-31T17:16:29Z,bobbypin,0.4.0rc1,Matthew Shirley <mdshw5@gmail.com>,MIT,220019,Analysis suite for hairpin bisulfite sequencing libraries
+2026-12-31T17:16:31Z,k-ais,0.1.0,KpihX,BUSL-1.1,86195,"Agnostic local AI microservice exposing speech, text, OCR, detection and image backends over HTTP"
+2026-12-31T17:16:42Z,sapas,1.0.0,Kumamodo <sapas0824@gmail.com>,MIT,340377,Sapas: A unified automation platform bridging RD verification and Factory Production testing.
+2026-12-31T17:16:47Z,sparkles-db,0.1.0rc4,,Apache-2.0,487885308,"An embedded RDF database with SPARQL 1.2, reasoning and SHACL and ShEx validation (Python bindings for Sparkles)"

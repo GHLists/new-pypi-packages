@@ -1,34 +1,20 @@
 {
   "list": {
-    "count": 59,
-    "from": "2026-12-31T15:18:46.990343Z",
-    "path": "data/new-packages-2026-12-31T16-20-51-514351Z.csv",
-    "to": "2026-12-31T16:20:51.514351Z"
+    "count": 47,
+    "from": "2026-12-31T16:20:51.514351Z",
+    "path": "data/new-packages-2026-12-31T17-23-32-322626Z.csv",
+    "to": "2026-12-31T17:23:32.322626Z"
   },
   "pending": [
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2026-12-31T14:03:06Z",
       "package": "akari-bot",
       "since": "2026-12-31T13:18:32.036663Z",
       "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2026-12-31T12:26:16Z",
-      "package": "gent-storefront",
-      "since": "2026-12-31T12:19:26.132212Z",
-      "version": null
-    },
-    {
-      "attempts": 1,
-      "created_at": "2026-12-31T16:19:41Z",
-      "package": "votemorph",
-      "since": "2026-12-31T15:18:46.990343Z",
-      "version": "0.1.0"
     }
   ],
-  "serial": 46044576,
+  "serial": 46047258,
   "source_truncated": false,
-  "window": "2026-12-31T16:20:51.514351Z"
+  "window": "2026-12-31T17:23:32.322626Z"
 }
