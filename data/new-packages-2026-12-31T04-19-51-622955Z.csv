@@ -1,0 +1,39 @@
+created_at,package,version,author,license,size,summary
+2026-12-31T03:20:40Z,ufactory-mujoco,0.3.0,,MIT AND BSD-3-Clause AND Apache-2.0,112814729,"MuJoCo simulation suite for UFACTORY robot arms (xArm 5/6/7, UF850, Lite 6), grippers, depth cameras, F/T sensor, base plates, and linear motor"
+2026-12-31T03:21:27Z,launch-readiness,1.1.0,LaunchYay,MIT,21707,"Looks at your home page before a launch, the way a stranger, a chat app and a search engine get it"
+2026-12-31T03:24:31Z,carf-xml,0.1.0,Everlasting Data Labs,MIT,53176,"Local-first OECD CARF v2.0, EU DAC8, and EU DAC7 AEOI XML validator, 35-country TIN checksum verifier, and CSV-to-CARF XML converter."
+2026-12-31T03:25:41Z,chesstensors,0.1.0,,MIT OR Apache-2.0,6120440,"Chess games as arrays, ready for training"
+2026-12-31T03:26:26Z,anpay,0.1.1,,MIT,37091,"anpay from Python servers: create checkouts, confirm returns, verify webhooks (Django and FastAPI helpers), refunds. Secret keys: server side only."
+2026-12-31T03:27:32Z,verge-3d,0.2.0,,MIT,3910325,"Programmable & hybrid 3D printing toolpaths, physical verifier, and 3D previewer (Rust/PyO3)"
+2026-12-31T03:27:36Z,b2b-outbound-mcp-workflows,1.0.0,Austin Tai,MIT,18676,"MCP server for daily B2B buying-signal monitors (Shopify churn leads, SEC Form D newly funded startups, US NANP carrier & State Mini-TCPA compliance, active podcast hosts, Chrome Web Store leads)."
+2026-12-31T03:27:41Z,aiomt,0.1.1,AYMEN A <let.me.code.safe@gmail.com>,Apache-2.0,7711262,"Fast, private async translation for Python. 82 languages in any direction, no GPU and no API key needed."
+2026-12-31T03:28:12Z,unilean,1.1.1,,,47722,UniLean remote Lean builds and interactive proof sessions
+2026-12-31T03:28:44Z,rain-atlas,0.1.0,Vers3Dynamics,MIT,10993183,"R.A.I.N. ATLAS: a local-first scientific instrument with executable skills, bounded execution and an append-only evidence ledger."
+2026-12-31T03:30:21Z,ipc9988,1.0.0,Your Name,"MIT License Copyright (c) 2026 Your Name Permission is hereby granted, free of charge, to any perso…",59830,"Control NHD-865-class IP cameras (RaySharp 9988 protocol) over the network, without an NVR."
+2026-12-31T03:32:33Z,causalsim,0.2.0,Dili Maduabum <maduabumdili@gmail.com>,MIT,44706,Easy data simulation for causal inference researchers
+2026-12-31T03:32:59Z,pimitly,0.0.1,pimitly,MIT,2766,pimitly encryption SDK for Python (placeholder: reserves the pimitly name on PyPI; the real SDK publishes from dev as 0.1.0)
+2026-12-31T03:33:05Z,gfql,0.63.4,,BSD-3-Clause,23527,Embeddable Graph dataFrame Query Language
+2026-12-31T03:34:20Z,verisql-mcp,0.1.0,VeriSQL Maintainers,Apache-2.0,201779,"Enterprise-grade, zero-trust Model Context Protocol (MCP) server for verified Text-to-SQL and two-phase safe database mutations."
+2026-12-31T03:35:08Z,hexlabs-self-destruct,1.3.9,HexLabs,,22918,"Impending doom, indefinitely postponed. A harmless terminal countdown."
+2026-12-31T03:41:13Z,ekmessage,0.1.0,EK Ra Sunya Inc,MIT,18412,"Official Python SDK for the EK Message API: SMS, OTP and WhatsApp messaging in Nepal"
+2026-12-31T03:41:23Z,codex-control,1.1.2,Rob Vella <me@robvella.com>,MIT,39538,codexctl: headless control of Codex desktop and CLI sessions.
+2026-12-31T03:41:27Z,l2fx-analysis,0.1.1,,,67380530,L2FX Linux x86_64 直读分析、历史 JIT 回放与独立复算
+2026-12-31T03:42:33Z,fontpkg-taviraj,1.1,,OFL-1.1,1670070,"Taviraj font family, packaged for Python by fontpkg"
+2026-12-31T03:42:35Z,fontpkg-fira-sans-extra-condensed,4.203,,OFL-1.1,3940412,"Fira Sans Extra Condensed font family, packaged for Python by fontpkg"
+2026-12-31T03:42:37Z,fontpkg-gabarito,1.0,,OFL-1.1,82665,"Gabarito font family, packaged for Python by fontpkg"
+2026-12-31T03:42:39Z,fontpkg-mona-sans,2.0,,OFL-1.1,436811,"Mona Sans font family, packaged for Python by fontpkg"
+2026-12-31T03:45:43Z,tachyon-ops,0.2.1,Zmang-Tech <xiaoteng@zmang-tech.com.cn>,MIT,242383,"TachyonOps (超光算子库) — 705 ATen operators implemented in TileLang for NVIDIA CUDA and Huawei Ascend CANN, with PyTorch performance baselines"
+2026-12-31T03:48:34Z,iltero,0.1.0,Iltero Team,Apache-2.0,1844,"Installs the Iltero CLI, which is published as iltero-cli."
+2026-12-31T03:49:12Z,fba-fee-auditor,0.1.0,RadarBG <hello@radarbg.com>,MIT,8804,Zero-dependency offline Amazon FBA Fee Preview overcharge and Cubiscan anomaly auditor
+2026-12-31T03:52:16Z,vapoursynth-fmtc,31.1,Laurent de Soras <laurent.de.soras@free.fr>,WTFPL,18203795,Format conversion tools for Vapoursynth and Avisynth+
+2026-12-31T03:53:47Z,uv-ws-release,0.1.0,Hao,MIT,56933,"Zero-dependency topological release planner, pre-flight auditor, and wave-by-wave publisher for uv workspaces"
+2026-12-31T03:55:15Z,skilos,0.5.0,,MIT,29578,"Sync AI agent skills from GitHub into many workspaces, with commit pinning, hash verification, and per-target state."
+2026-12-31T03:56:11Z,rosmedic,0.1.0,Muhammad Imad,MIT,185662,"Find out why a ROS 2 build or launch failed, fix it, and prove the fix by running it again"
+2026-12-31T03:56:14Z,eu-data-act-jan12-switching-airlock,1.0.1,GodParticle,MIT,30823,"Offline deterministic Regulation (EU) 2023/2854 (EU Data Act) Chapter VI Articles 23-31 compliance airlock for Jan 12, 2027 cloud switching and zero-egress validation."
+2026-12-31T03:56:49Z,pyv-model,0.1.0,Kyran Tan,MIT,585316,Formal verification in plain Python
+2026-12-31T04:04:41Z,uvo,0.1.0,Leo Vasanko,Unlicense,8014,"Run uv with a shared, user-managed installation directory"
+2026-12-31T04:05:56Z,datapro-x402-mcp,4.0.1,Abdou <saloumas12345@gmail.com>,MIT,9969,"Official MCP server for DataPro x402: 42 pay-per-call KyA/KYT security, Token Shield, and headless Chromium tools settled in Base USDC via x402 v2."
+2026-12-31T04:09:36Z,test-utils-lele,0.1.0,Your Name <you@example.com>,,9830,一个用于学习 Python 工程化的示例工程
+2026-12-31T04:10:14Z,pipecat-ciada,0.1.0,,Apache-2.0,71670,"Word times for the Pipecat voices that do not report them, measured on your own machine with Ciada"
+2026-12-31T04:16:15Z,critica,0.1.0,,MIT,109210,A strict critic for software projects and designs that tells you what to fix first
+2026-12-31T04:16:16Z,ac-drift,0.7.0,,MIT,176328,Find tests that still assert acceptance criteria that have changed.
