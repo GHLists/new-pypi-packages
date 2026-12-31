@@ -1,55 +1,62 @@
 {
   "list": {
-    "count": 35,
-    "from": "2026-12-30T22:21:13.670247Z",
-    "path": "data/new-packages-2026-12-30T23-20-55-017842Z.csv",
-    "to": "2026-12-30T23:20:55.017842Z"
+    "count": 52,
+    "from": "2026-12-30T23:20:55.017842Z",
+    "path": "data/new-packages-2026-12-31T00-18-31-457859Z.csv",
+    "to": "2026-12-31T00:18:31.457859Z"
   },
   "pending": [
     {
       "attempts": 1,
+      "created_at": "2026-12-30T23:25:26Z",
+      "package": "bellstate",
+      "since": "2026-12-30T23:20:55.017842Z",
+      "version": null
+    },
+    {
+      "attempts": 2,
       "created_at": "2026-12-30T22:52:49Z",
       "package": "ibm-python-watson-quotes",
       "since": "2026-12-30T22:21:13.670247Z",
       "version": null
     },
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-30T21:59:17Z",
       "package": "iltero-cli",
       "since": "2026-12-30T21:18:48.649123Z",
       "version": "0.0.1.dev0"
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-30T23:14:25Z",
       "package": "metamask_wallet_mcp",
       "since": "2026-12-30T22:21:13.670247Z",
       "version": "0.2.0"
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-30T23:15:33Z",
       "package": "okx_wallet_mcp",
       "since": "2026-12-30T22:21:13.670247Z",
       "version": "0.2.0"
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-30T23:15:29Z",
       "package": "phantom_wallet_mcp",
       "since": "2026-12-30T22:21:13.670247Z",
       "version": "0.2.0"
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2026-12-30T23:15:37Z",
       "package": "wallet_tools_mcp",
       "since": "2026-12-30T22:21:13.670247Z",
       "version": "0.2.0"
     }
   ],
-  "serial": 46005602,
+  "serial": 46007807,
   "source_truncated": false,
-  "window": "2026-12-30T23:20:55.017842Z"
+  "window": "2026-12-31T00:18:31.457859Z"
 }
