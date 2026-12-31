@@ -1,0 +1,34 @@
+created_at,package,version,author,license,size,summary
+2026-12-31T19:24:23Z,solana-stream-sdk,0.1.0,ELSOUL LABO B.V.,Apache-2.0,77403,"Real-time Solana data for asyncio: transactions, accounts, slots and blocks over Geyser gRPC"
+2026-12-31T19:32:27Z,penshape,0.1.1,,MIT,3170490,"Shapes for pen plotters and how they combine: union, difference, intersection, lines cut to a shape, outlines at a distance, joined strokes."
+2026-12-31T19:37:12Z,krm-demo-pg-tool,21.104.1,krm-demo,Apache-2.0,97737963,"pg-tool from Python: SQL on PostgreSQL and compatible databases, rows as dicts, results as HTML and SVG"
+2026-12-31T19:37:17Z,hi-vibes-compliance-mcp,0.6.1,Hi Vibes LLC,MIT,184033,"Read-only MCP server for AI-hiring scope checks, U.S. citation format checks, and the Hi Vibes LLC service catalog."
+2026-12-31T19:37:53Z,he2020-portable,0.1.2,Anthony Peter,MIT (original Python contributions); CC BY 4.0 (adapted materials),18283,"He2020 Portable is a computational systems biology framework for mechanistic modeling of breast cancer cell proliferation, estrogen receptor signaling, cell cycle regulation, endocrine therapy, CDK4/…"
+2026-12-31T19:38:01Z,kred,0.1.0,Reece Hart <reecehart@gmail.com>,MIT,2249499,Resolve kred:// URIs to credentials in Keeper and other vaults
+2026-12-31T19:39:40Z,pyrojson,0.5.0,Renato Oliva,MIT,13051742,"Stores and transports data in .rojson files. Each field name is written once, and you can open only the fields you need"
+2026-12-31T19:42:39Z,nbward,0.1.0,Basha Shaik,MIT,61271,"Statically audit Jupyter notebooks for leaked secrets in saved outputs, out-of-order execution, hardcoded local paths, large outputs and other notebook pitfalls, without installing Jupyter."
+2026-12-31T19:43:05Z,provmeta,2026.12.31,Stefan Hagen,MIT AND LicenseRef-OASIS-DPS,932874,Data Provenance Standards (DPS) made actionable.
+2026-12-31T19:43:57Z,bokeh-contour,0.1.0,,BSD-3-Clause,1733934,Native contour extraction for NumPy
+2026-12-31T19:48:59Z,cmdproof,0.3.0,Majid Asghari Tabrizi <59647784+MajidAsghariTabrizi@users.noreply.github.com>,MIT,2604191,"Validate CLI commands before AI agents execute them. Catch invalid flags, subcommands and version mismatches with MCP, native hooks and CI integrations."
+2026-12-31T19:49:02Z,quantsion,0.1.0,Quantsion Software LLC <info@quantsion.com>,MIT,20442,Official read-only Python client for the Quantsion Market Data API (v1).
+2026-12-31T19:49:25Z,injectsamau,0.1.0,Nishant Joshi,MIT,5985559,"Find prompt injections in a screenshot, and mask them, before an AI agent sees the page. Early research tool."
+2026-12-31T19:50:32Z,hexhound,1.0.1,,GPL-3.0-or-later,242317,"Static analyzer for suspicious files, for the command line"
+2026-12-31T19:50:47Z,dax-parse,0.6.1,,MIT,3092055,"Parse, validate, format and rewrite DAX locally, with optional Arrow and PySpark batch support"
+2026-12-31T19:54:59Z,livetranslate,0.3.0,,AGPL-3.0-or-later,249287,"Sprache live mitschreiben, übersetzen und vorlesen, komplett lokal"
+2026-12-31T19:56:10Z,mcp-understudy,0.2.0,,MIT,128616,"Record an MCP server once, test your agent against the stand-in offline, and find out when the real one changes."
+2026-12-31T19:57:15Z,manyan-kernel,0.1.0,,MIT,41000,A Jupyter kernel that checks TLA+ specifications with Manyan
+2026-12-31T19:57:50Z,runtory,0.1.0,Rohan Sardar,"MIT License Copyright (c) 2026 Rohan Sardar Permission is hereby granted, free of charge, to any pe…",63131,"Lightweight ML runtime & hardware diagnostic report for developers and researchers (CUDA, autocast, bf16, VRAM, frameworks)."
+2026-12-31T19:58:25Z,drdoom,0.0.1,NewYorkImperialist,Apache-2.0,2457703,The world's first formally verifying agentic reverse engineer.
+2026-12-31T20:00:46Z,hashscript,1.0.1,Hashcod,LicenseRef-Proprietary,260466,Import HashScript .hs files in Python and use their encryption algorithms. / Usa en Python los algoritmos de tus .hs.
+2026-12-31T20:00:54Z,git-structdiff,0.1.0,,,21125,Show structural changes in Python files tracked by Git
+2026-12-31T20:01:39Z,rag-grounding-gate,0.5.0,Milad Saraf <info@miladsaraf.com>,MIT,28704,"Zero-dependency RAG grounding, numeric-hallucination, and prompt-injection CI gate."
+2026-12-31T20:01:45Z,baseballapi,1.0.0,Baseball API,MIT,40053,"Official Python client for the Baseball API: MLB, NPB, KBO and more. Games, box scores, play by play, standings, leaders, players, career statistics and park factors."
+2026-12-31T20:01:46Z,agent-approval,0.5.0,Milad Saraf <info@miladsaraf.com>,MIT,45354,Human-in-the-loop approval gate and SHA-256/HMAC hash-chained audit log for AI agent tool calls. Zero dependencies.
+2026-12-31T20:01:48Z,pqc-cbom-scan,0.3.0,Milad Saraf <info@miladsaraf.com>,MIT,30936,Zero-dependency Post-Quantum Cryptography inventory (CBOM) and NIST IR 8547-oriented readiness scanner.
+2026-12-31T20:02:29Z,llm-edge-runtime,1.0.0,Milad Saraf <info@miladsaraf.com>,Apache-2.0,336265,"RAM-governed local LLM runtime, sub-2ms prompt cache, persistent memory, native vision/voice workspace, and Datanito Stack integration."
+2026-12-31T20:05:31Z,unpaismejor-product-cost-warehouse,8.0.1.post5,Fundación Un País Mejor Inc,GPL-3.0-or-later,50288,Product cost per warehouse for Tryton
+2026-12-31T20:06:58Z,pydotnet-host,2.0.0,Zoltan Csizmadia,MIT,282044,Call C# classes from Python: starts .NET in this process and loads PyDotNet into it.
+2026-12-31T20:10:39Z,ffiec-pq,0.1.0,Ian D. Gow,MIT,1651647,Convert FFIEC Call Report bulk archives to Parquet.
+2026-12-31T20:12:55Z,golfingapi,1.0.0,Golfing API,MIT,58866,"Official Python client for the Golfing API: golf results, leaderboards, hole by hole scorecards, shot by shot data, strokes gained, golfers, majors and courses."
+2026-12-31T20:17:17Z,arbordb,0.1.0,,Apache-2.0,92964,"Python client for ArborDB, a managed database that learns which results helped."
+2026-12-31T20:17:51Z,esp32-can-telemetry-node,2.0.0rc1,Ercüment Çavuşoğlu,MIT,31756,"Hardware-free CAN telemetry simulation, decoding, and CSV logging for embedded engineering"
