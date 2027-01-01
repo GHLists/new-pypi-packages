@@ -1,0 +1,36 @@
+created_at,package,version,author,license,size,summary
+2027-01-01T15:21:56Z,converse-local,0.3.5,gorbenborgen-maker,Apache-2.0,117851,"Local AWS Bedrock Converse, ConverseStream, ApplyGuardrail, and CountTokens emulator with Ollama/OpenAI bridge, prompt-cache drift auditor, VCR cassettes, and mid-stream fault injection."
+2027-01-01T15:23:18Z,ats-resume-linter,1.0.0,ILoveResume <support@iloveresume.tech>,MIT,13305,"Deterministic 0-100 ATS Resume Hygiene Linter CLI & library (checks sections, quantified metrics, action verbs & parse safety) — by ILoveResume"
+2027-01-01T15:23:19Z,akari-bot-module-bugtracker,0.1.0,OasisAkari,AGPL-3.0-only,234911,按漏洞编号查询 Mojira 上的问题记录。
+2027-01-01T15:24:06Z,ats-resume-templates,1.0.0,ILoveResume <support@iloveresume.tech>,MIT,11184,"Generate clean, ATS-safe Jake's LaTeX, Harvard Business & Markdown resume templates via CLI or API — by ILoveResume"
+2027-01-01T15:24:53Z,ats-portal-detector,1.0.0,ILoveResume <support@iloveresume.tech>,MIT,11267,"Detect which ATS platform (Workday, Greenhouse, Lever, Ashby, Oracle HCM, SAP, iCIMS, Keka, Darwinbox) any job URL uses — by ILoveResume"
+2027-01-01T15:27:52Z,gauntlet-harness,0.1.0,Dileepa Bandara <contact@dileepa.dev>,MIT,836666,An adversarial test harness for AI agent systems.
+2027-01-01T15:29:40Z,gitjob-data,0.1.0,Maxim Kulgin <abuse@gitjob.ru>,MIT,8975,Zero-dependency Python client & CLI for live anonymized Russian & CIS IT job market open data (CC BY 4.0) and read-only MCP search from gitjob.ru.
+2027-01-01T15:29:42Z,sitepulse-scrub,0.1.0,SitePulse by INLUX <support@sitepulsefoundry.com>,Apache-2.0,97880,"Zero-dependency AEC/Civil AI privacy scrubber, forensic binary leak gate, CAD/site-photo redactor, deterministic VLM eval harness, and local MCP server by SitePulse by INLUX."
+2027-01-01T15:32:15Z,CommonL,5.1.0,TeesternMC <taxfaxgames@gmail.com>,,5600,Common Libraries 5.0 - Rtpy utility library
+2027-01-01T15:32:15Z,svg-verify-mcp,0.2.0,Liang Ding,MIT,233226,"Find SVG objects, verify local edits, catch clipped text and test a second edit after export."
+2027-01-01T15:33:58Z,payouttrace,0.2.0a1,Prianto Sanema Wau,MIT,48547,Offline marketplace payout reconciliation for whole Indonesian rupiah
+2027-01-01T15:36:47Z,tide-api-client,0.1.0,"Keel, Inc.",Apache-2.0,80393,"Tide's API from Python: ask, search, look up, follow what changes, and send in what your own system holds."
+2027-01-01T15:38:43Z,effectport,0.2.0a1,,Apache-2.0,83125,Compare observed workflow effects across applications
+2027-01-01T15:39:56Z,jabir-pse,0.0.1,Damdae Park,,1628,Jabir: an AI-powered studio for designing process equipment and autonomous control systems - first release in preparation
+2027-01-01T15:41:25Z,inlux-civcalc,3.5.0,INLUX <support@sitepulsefoundry.com>,MIT,25021,"Deterministic civil, structural, hydraulic, geotechnical & electrical engineering CLI + MCP bridge — 2,113 AISC/JIS/EN steel shapes, 38 SI/US code kernels, and SHA-256 claim auditor."
+2027-01-01T15:41:56Z,MarkMePlot,0.1.4,,,19761,MarkMePlot Python plotting utilities
+2027-01-01T15:42:24Z,txtab,1.0.0b1,,MIT,149016,"Text Tables (.txtab): plain text tables that describe themselves. Reads, checks, writes and changes them, and makes SQL."
+2027-01-01T15:43:05Z,dusk-tui,0.1.0,xeisenberg,,7349,Analyse what's eating up your disk
+2027-01-01T15:43:46Z,tide-agent-toolkit,0.1.0,"Keel, Inc.",Apache-2.0,31935,"Tide as tools for AI agents: LangChain, OpenAI Agents, CrewAI, Google ADK and Claude."
+2027-01-01T15:47:08Z,datalavka-mcp,0.1.0,DATALAVKA / OOO NOTISSIMUS <info@notissimus.com>,MIT,13663,"Official MCP server for DATALAVKA.com — search Russian commercial & B2B tenders, AI summaries, and counterparty profiles by INN."
+2027-01-01T15:56:12Z,wechat-auto-ops-mcp,1.0.1,coocier,MIT,270996,"Core stdio MCP server for multi-account WeChat Official Account draft operations, paired with a Muse-only automation pipeline."
+2027-01-01T15:56:51Z,alphakitcn,0.2.50,AlphaKit Team,MIT,77892,AlphaKitCN 是用于 A 股与 ETF 研究的 Python SDK。部分 A 股日线可查至 1995 年，支持复权因子、历史与盘中分钟线、估值和财务报表。
+2027-01-01T15:59:40Z,arc56-generated-riagma-voto3,1.2.2026072010,riagma,,17688,Generated ARC-56 Algorand smart-contract clients for riagma/voto3.
+2027-01-01T16:00:44Z,arc56-generated-rkdev-20f9b763,1.2.2026072010,rkdev19,,28631,Generated ARC-56 Algorand smart-contract clients for rkdev19/InvoiceChain.
+2027-01-01T16:01:49Z,arc56-generated-rohan-d176cea9,1.2.2026072010,rohan911438,,41338,Generated ARC-56 Algorand smart-contract clients for rohan911438/algoverse-log-track.
+2027-01-01T16:02:53Z,arc56-generated-rohit-9cc3db53,1.2.2026072010,rohit-debnath24,,14063,Generated ARC-56 Algorand smart-contract clients for rohit-debnath24/AlgoSlice.
+2027-01-01T16:03:09Z,agent-review-coordinator,0.2.2,Andrey Borisovich,MIT,297745,"Coordinate concurrent agent reviews, share duplicate work and reject stale answers."
+2027-01-01T16:04:34Z,bear-governed,0.7.0,Scott N. Hwang,LicenseRef-OCVSAL-1.0,881267,Behavioral Evolution And Retrieval (BEAR) — a framework for retrieving and composing behavioral instructions to shape LLM behavior
+2027-01-01T16:06:31Z,gapwire,0.0.1,GapWire,,2053,Official GapWire Python package (coming soon).
+2027-01-01T16:07:59Z,voidx-helper,1.0.0,,,2132,helper
+2027-01-01T16:08:31Z,alibi-forensics,0.2.0,ALIBI contributors,Apache-2.0,171073,"Watch Python agents run, rewind tool calls and inspect failures in a local dashboard."
+2027-01-01T16:10:40Z,vocula,0.1.0,Denis Malimonov,MIT,1363838,Tiny text-to-speech that can be trained for any language
+2027-01-01T16:11:51Z,oortia,0.3.1,,Apache-2.0,422234,"An open-source AI cloud engineer. It checks your cloud, explains problems, and guards it from other agents."
+2027-01-01T16:13:53Z,xsieve-mcp,3.0.0,"ISCV | Isocurve Research Lab (@iscvlab), Napat (Tan) Phasundhiae",MIT,272163,"XSieve (formerly XLaya): 5-profile multi-chunk code-graph sieve (A1+MC), entropy-calibrated selective cascade & conformal triage MCP server"
+2027-01-01T16:17:39Z,dipropaul-agenttrace,1.6.0,AgentTrace contributors,MIT,19464,"Decision tracing, evidence auditing and selective replay for multi-agent workflows"
