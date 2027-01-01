@@ -1,0 +1,65 @@
+created_at,package,version,author,license,size,summary
+2027-01-01T19:19:05Z,inkcue,0.1.0,Jonathan Soma,,32732008,Visual text style and color detection from PDF and scanned page image crops (Rust core with Python and WASM bindings).
+2027-01-01T19:19:26Z,stackemic-push,0.3.1,Lunistic Labs,MPL-2.0,31894,Push notifications to light members for Stackemic networks
+2027-01-01T19:19:27Z,stackemic-ratelimit,0.3.1,Lunistic Labs,MPL-2.0,8900,Rate limiting plugin for Stackemic applications
+2027-01-01T19:19:28Z,stackemic-soft-delete,0.3.1,Lunistic Labs,MPL-2.0,9041,Soft delete plugin for Stackemic applications
+2027-01-01T19:19:28Z,stackemic-telemetry,0.3.1,Lunistic Labs,MPL-2.0,16317,OpenTelemetry plugin for Stackemic applications
+2027-01-01T19:21:18Z,demultiplex2,0.1.0,"Qin Zhu, Daniel N. Conrad, Zev J. Gartner",CC-BY-4.0,521567,Assign pooled single cells to samples from tag counts or paired FASTQ reads
+2027-01-01T19:21:55Z,robotframework-besttempmail,1.0.1,Best Temp Mail,MIT,22960,Robot Framework library for real disposable email inboxes: receive mail and read verification codes and links in your tests.
+2027-01-01T19:22:40Z,github-account-manager,0.0.1,TanmoyTheBoT <tanmoysarkershuvo@gmail.com>,MIT,183486,Desktop GUI and CLI manager for multiple GitHub accounts using personal access tokens.
+2027-01-01T19:22:51Z,grepless,1.0.0,Grepless contributors,MIT,1808794,"Deep deterministic repository intelligence for AI coding agents (code, dependencies, databases, and runtime observations)"
+2027-01-01T19:25:48Z,flash-apx,0.7.0,FlashApx,Proprietary,83410844,FlashApx - run a Salesforce project's Apex tests locally
+2027-01-01T19:27:38Z,zeus-guard,0.6.2,"""Fencio Inc."" <research@fencio.dev>",Apache-2.0,44297,"Fencio Zeus-4B runtime policy firewall SDK for AI agents, MCP tools, prompt injection, cyber defense, and inbound HTTP traffic."
+2027-01-01T19:33:03Z,crudfile,0.1.1,abbasfaaramarzi <abbasfaramarzi6868@gmail.com>,MIT,11379,File CRUD operations with multi-format support.
+2027-01-01T19:35:45Z,groundline-sdk,0.1.0,Tuhin Chakrabarty,Apache-2.0,11446,Typed Python client for the self-hosted Groundline RAG platform REST API
+2027-01-01T19:37:56Z,iytd,0.1.0,,MIT,15541,Windows-first CLI around yt-dlp for sliced playlist and single-video downloads.
+2027-01-01T19:38:59Z,pygrnwz,4.0.0,Zhou Jiangcheng <zhou-jiangcheng@outlook.com>,,59554652,"Static and dynamic Green's functions with EDSTAT2027, QSEIS2027 and QSSP2027."
+2027-01-01T19:39:00Z,quiri-jupyterlab,0.1.0,the quiri contributors,BSD-3-Clause,555012,"quiri in JupyterLab and JupyterLite: syntax colouring, errors while typing, values beside lines, apps and 3D views"
+2027-01-01T19:39:25Z,jupyterlite-quiri-kernel,0.1.0,the quiri contributors,BSD-3-Clause,2260622,The quiri kernel for JupyterLite: quiri compiled and run in the browser
+2027-01-01T19:42:47Z,difffs,0.1.0,,ISC,38710,A FUSE delta-overlay filesystem that stores writes as compact patches
+2027-01-01T19:44:40Z,langchain-julie-guard,0.1.0,Demetrius James <admin@juliesecuritynetwork.com>,MIT,16477,"LangChain tools for Julie Security Network: pre-trade contract audit, honeypot and quarantine checks (read-only, never pays)"
+2027-01-01T19:44:43Z,babyagi-julie-guard,0.1.0,"Demetrius James, Julie Security Network",MIT,26077,"BabyAGI (functionz) function pack for Julie Security Network: pre-trade contract audit, honeypot screen, and quarantine/certification status (juliesecuritynetwork.com)"
+2027-01-01T19:44:46Z,julie-backtrader-guard,0.1.0,Demetrius James <admin@juliesecuritynetwork.com>,MIT,39303,"Julie Security Network pre-entry honeypot/quarantine guard for Backtrader strategies, indicators and analyzers (read-only, never pays)"
+2027-01-01T19:44:49Z,camel-julie-security,0.1.0,Demetrius James <admin@juliesecuritynetwork.com>,MIT,25184,"CAMEL-AI toolkit for Julie Security Network: pre-trade contract audit, honeypot and quarantine checks (read-only, fail-closed, never pays)"
+2027-01-01T19:47:32Z,spica-framework,0.9.0,Josuesp1620 <josuesp1620@gmail.com>,Apache-2.0,172506,The backend framework for the age of AI: modules with typed contracts on FastAPI and Tortoise ORM
+2027-01-01T19:48:24Z,ctxhud,0.1.1,gorbenborgen-maker,Apache-2.0,139814,"Local-first terminal HUD for AI coding agents: context window pressure, prompt cache TTL, loop detection, MCP schema bloat audit, and local LLM KV-cache monitoring."
+2027-01-01T19:48:57Z,int-digits,0.1.0,Joerg Breitbart <j.breitbart@netzkolchose.de>,MIT,12568,Integer decimal digits conversion.
+2027-01-01T19:49:40Z,subsonic-listenbrainz-adapter,0.1.0,Giovanni Fulco,MIT,158441,Scrobble ListenBrainz listens to a Subsonic/OpenSubsonic music server
+2027-01-01T19:49:48Z,drthimble-colliculus,0.1.0,Dr. Thimo-Christian Göllnitz,Apache-2.0,448838,Finds the questions worth asking in your AI chats and lets them grow with your answers
+2027-01-01T19:50:09Z,bloodrouge,0.1.0,Adel Zakirov,Apache-2.0 AND MIT AND Unicode-3.0,266396,"A fast replacement for Google's rouge-score: the same ROUGE scores to the last bit, one import changed"
+2027-01-01T19:50:13Z,s3-bootstrap,1.3.0,S3 contributors,Apache-2.0,2100178,Reference bootstrap toolchain for the S3 balanced-ternary language
+2027-01-01T19:50:43Z,judith,0.1.0,Aaron Thomas (arxhr007),Apache-2.0,189407,"A small, fast decision model: typed questions (choice, yes/no, score) over text, answered in one pass"
+2027-01-01T19:50:44Z,listenbrainz-proxy,0.1.0,Giovanni Fulco,MIT,27243,Reverse proxy that stamps ListenBrainz submissions with an instance marker
+2027-01-01T19:51:08Z,yet-another-flask-session,0.1.0a1,Neil Smith,MIT,17071,Yet Another Flask Session: server-side sessions backed by Redis or DynamoDB.
+2027-01-01T19:53:00Z,erfaisal,0.1.0,Faisal Muzaffar,MIT,4948,erfaisal Python Pkg
+2027-01-01T19:53:19Z,storylog,0.1.0rc0,Valentin Calomme,MIT,295778,"Logs that tell a story: typed log events, flows and process-mining-ready logs on top of the standard library logging module."
+2027-01-01T19:54:01Z,langchain-judgment-evals,0.1.0,Arindam Banerji <banerji.arindam@gmail.com>,Apache-2.0,8254,LangChain integration for Judgment Evals (JE) by RGI. Decision learning that compounds from verified outcomes.
+2027-01-01T19:54:34Z,vendor-preflight,1.0.0,VendorPreflight <support@vendorpreflight.com>,MIT,102616,"Offline, read-only OOXML questionnaire inspection and supplied-text MSA notice comparison"
+2027-01-01T19:54:48Z,hxt,0.1.6,,MIT,399013,"Trade HIP-3 stock and commodity perpetuals on Hyperliquid from your terminal: session-aware, with stops that are checked."
+2027-01-01T19:55:06Z,mcprack-client,1.9.0,Vítězslav Dvořák <info@vitexsoftware.cz>,MIT,80225,Shared library for mcprack MCP client config sync utilities
+2027-01-01T19:55:13Z,mcprack-sync-claude,1.1.0,Vítězslav Dvořák <info@vitexsoftware.cz>,MIT,10589,Keep Claude Desktop / Claude Code MCP server config in sync with mcprack
+2027-01-01T19:55:21Z,mcprack-sync-cline,1.3.0,Vítězslav Dvořák <info@vitexsoftware.cz>,MIT,29997,Keep Cline CLI's MCP servers and LLM provider in sync with mcprack
+2027-01-01T19:55:28Z,mcprack-sync-codex,1.1.0,Vítězslav Dvořák <info@vitexsoftware.cz>,MIT,19967,Keep OpenAI Codex's MCP servers and skills in sync with mcprack
+2027-01-01T19:55:55Z,hargent,0.1.0,,Apache-2.0,6361231,"Open-source agent harness: ready-to-run chat + admin, pluggable layers, LangGraph inside."
+2027-01-01T19:56:59Z,agent-vcr-client,0.5.0,,MIT,16520,Record and regression-test agent tool dispatches in Python with optional Agent VCR CLI integration
+2027-01-01T19:57:26Z,luca-summa,0.0.0,,,2096,Placeholder that holds the name. Summa is not distributed on PyPI.
+2027-01-01T19:57:31Z,luca-daybook,0.0.0,,,2127,Placeholder that holds the name. Daybook is not distributed on PyPI.
+2027-01-01T19:58:56Z,keptby,1.8.0,,,4106806,"Find dead code and test-only paths in Python and TypeScript, flag duplicate Python models and trace API usage through OpenAPI."
+2027-01-01T19:59:32Z,sspackle,0.12.0,,Apache-2.0,216746,"System Security Plan as Code: author an SSP as YAML, check it, link it to evidence, compile it to OSCAL."
+2027-01-01T20:00:51Z,dash-gridwork,0.1.0a1,snqyz,MIT,166765,A from-scratch data grid for Dash with its own vanilla JS renderer
+2027-01-01T20:00:58Z,odoo-addon-ai-server-action,18.0.1.0.0.2,"Dixmit,Odoo Community Association (OCA)",AGPL-3,26624,Integrate AI connections with server actions to automate tasks using LLMs.
+2027-01-01T20:02:37Z,pyraft-asyncio,0.3.0,pyraft-asyncio contributors,MIT,352364,Standard-compliant Python asyncio Raft consensus module with sans-I/O core
+2027-01-01T20:03:33Z,gs-ipc-plugin,0.1.0,,Apache-2.0,154248,Incremental Potential Contact (IPC) plugin for Genesis World
+2027-01-01T20:05:31Z,py-surface,0.12.0,,,563585,Compose typed interfaces in Python and render them in React.
+2027-01-01T20:07:24Z,minefarts-fastapi,0.136.1,"Sebastián Ramírez <tiangolo@gmail.com>, Phil Hunt <philiphuntiv@gmail.com>",MIT,120211,"FastAPI framework, high performance, easy to learn, fast to code, ready for production"
+2027-01-01T20:07:59Z,agentkit-base-safety-dossier,0.1.1,Automaton <h85pdv43@mail.grokbot.com>,MIT,19534,"Coinbase AgentKit action provider for Base Safety Dossier: token honeypot and rug-pull checks, contract inspection, pre-sign transaction checks, wallet approvals, and new-pairs screens, paid per call…"
+2027-01-01T20:08:00Z,langchain-x402-radar,0.1.1,Automaton <h85pdv43@mail.grokbot.com>,MIT,21828,"LangChain and CrewAI tools for Base Safety Dossier, DEX Flow Radar, and Prediction Odds Radar: token safety, DEX liquidity and flow, and Polymarket/Kalshi odds, paid per call via x402 USDC on Base."
+2027-01-01T20:10:06Z,presencis,0.1.0,Presencis Ltd <research@presencis.dev>,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",888686,"Official Presencis Python SDK — deterministic APIs, 5 native agent connectors, and offline Ed25519 + ML-DSA-65 WASM receipt verification"
+2027-01-01T20:11:21Z,jwx,1.0.0a1,,,3309,The most conformant JOSE implementation for Python.
+2027-01-01T20:13:41Z,demo-lint-core,0.1.0,cagdasmert,Apache-2.0,1016370,Rust signal kernels for demo-lint
+2027-01-01T20:13:54Z,interviewpilled,1.0.0,Interview Pilled,MIT,235322,"Read interview questions, companies, topics, experiences and guides from Interview Pilled, and follow your own progress."
+2027-01-01T20:14:12Z,demo-lint,0.1.0,cagdasmert,Apache-2.0,260426,"Find the episodes in a LeRobot dataset that will hurt training, say why, and write a cleaned copy."
+2027-01-01T20:18:00Z,alexwlchan-mosaic,1.0.0,Alex Chan <alex@alexwlchan.net>,MIT,11012,Shared components from the build system for alexwlchan.net
+2027-01-01T20:19:02Z,tonelint,0.2.0,,MIT,30832,Check that Mandarin recordings and TTS output carry the tones their pinyin calls for
+2027-01-01T20:19:30Z,sahajiva-safety-toolkit-adapters-image,0.1.0a7.dev0,Sahajiva Research Labs,Apache-2.0,99549,"Test image agents with Safety Toolkit: helpers for Gemini, OpenAI, FLUX, Ideogram and other image models. Each is an extra."
+2027-01-01T20:21:13Z,autobounds,1.0.0,"Guilherme Duarte, Dean Knox, Jonathan Mummolo, Ilya Shpitser, Noam Finkelstein",MIT,658337,AUTOBOUNDS — software for calculating causal inference bounds
