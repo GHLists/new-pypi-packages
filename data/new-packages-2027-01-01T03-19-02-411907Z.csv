@@ -1,0 +1,59 @@
+created_at,package,version,author,license,size,summary
+2027-01-01T02:21:03Z,swarmauri_storage_imgbb,0.1.0,Jacob Stewart,Apache-2.0,20557,"Upload base64 data, image files or Pillow images to ImgBB through an injectable HTTP client."
+2027-01-01T02:21:04Z,swarmauri_tool_calculator,0.1.0,Jacob Stewart,Apache-2.0,23923,Evaluate supported arithmetic expressions.
+2027-01-01T02:21:09Z,teppen-auth-core,0.1.0,Yasufumi Kamiyama,MIT,77408,What teppen-fastauth and teppen-flask-auth share. Install one of those instead.
+2027-01-01T02:21:14Z,swarmauri_tool_addition,0.1.0,Jacob Stewart,Apache-2.0,22361,Add two numbers and return the sum.
+2027-01-01T02:22:54Z,qtless,0.1.1,Innolingua-apps,MIT,2217894,"Quantum circuit simulator that picks the right method for your GPU, with a web app"
+2027-01-01T02:24:17Z,swarmauri_tool_codeextractor,0.1.0,Jacob Stewart,Apache-2.0,24171,Extract and clean Python source using the syntax tree.
+2027-01-01T02:24:19Z,swarmauri_tool_codeinterpreter,0.1.0,Jacob Stewart,Apache-2.0,29758,Run Python snippets in a resource-limited Docker container.
+2027-01-01T02:24:19Z,swarmauri_tool_contextdevsearch,0.1.0,Jacob Stewart,Apache-2.0,31354,Third-party community package for web search and highlights through the Context.dev API.
+2027-01-01T02:26:53Z,swarmauri_tool_createindex,0.1.0,Jacob Stewart,Apache-2.0,24427,Index declarations across a set of Python modules without importing them.
+2027-01-01T02:26:57Z,swarmauri_tool_createimagevectorstore,0.1.0,Jacob Stewart,Apache-2.0,32545,Build an in-memory image collection for cosine similarity search.
+2027-01-01T02:27:01Z,swarmauri_tool_dynamic,0.1.0,Jacob Stewart,Apache-2.0,33366,A runtime tool that evaluates a validated expression with declared parameters.
+2027-01-01T02:27:41Z,modeva-gbdt-core,0.1.7,Agus Sudjianto,LicenseRef-PolyForm-Internal-Use-1.0.0,8977478,"Gradient-boosted trees as purified functional-ANOVA models, up to two-way interactions, and mixtures of such models (Core edition; free for internal use, commercial included, under PolyForm Internal…"
+2027-01-01T02:28:15Z,modeva-gms-core,0.1.5,"Agus Sudjianto, Wingyan Lau",LicenseRef-PolyForm-Internal-Use-1.0.0 AND Apache-2.0,103093566,"Geometric Memory Systems with OntoDisc, DynaQuery and GraphDoE: Core edition, up to 1,000 entities and 128 embedding dimensions, free for internal use under the PolyForm Internal Use License 1.0.0"
+2027-01-01T02:29:03Z,modeva-core,0.1.0,Knowlytix LLC,LicenseRef-PolyForm-Internal-Use-1.0.0,8319,"Installs the MoDeVa Core packages for tabular models, boosted trees and evidence tracing"
+2027-01-01T02:29:14Z,swarmauri_tool_jsonrequests,0.1.0,Jacob Stewart,Apache-2.0,31625,Send JSON requests within configured HTTP origin and method restrictions.
+2027-01-01T02:29:17Z,swarmauri_tool_importmemorymodule,0.1.0,Jacob Stewart,Apache-2.0,23908,Load trusted application code as an in-memory Python module.
+2027-01-01T02:29:29Z,kipila-starlark-pyo3,0.1.0,"Andreas Kloeckner <inform@tiker.net>, Kipila Ltd <hello@kipila.dev>",,108265845,Wraps starlark-rust into Python
+2027-01-01T02:29:38Z,swarmauri_tool_getclassinfo,0.1.0,Jacob Stewart,Apache-2.0,25460,"Describe a Python class, its members and source references without importing the module."
+2027-01-01T02:29:54Z,topoptcomec,5.0,Luc Prevost,MIT,433702,Interactive topology optimization for compliant mechanisms
+2027-01-01T02:31:05Z,beatapi-gpt-6-3-astra,0.1.0,BeatAPI <eric@beatapi.io>,MIT,12696,GPT 6.3 Astra API Python client via BeatAPI for text and Responses API calls.
+2027-01-01T02:31:51Z,swarmauri_measurement_theil_sen_slope,0.1.0,Jacob Stewart,Apache-2.0,20010,Estimate a robust slope from ordered observations.
+2027-01-01T02:32:36Z,swarmauri_tool_temperatureconverter,0.1.0,Jacob Stewart,Apache-2.0,23293,Convert temperature measurements between supported units.
+2027-01-01T02:32:41Z,gpt-image2-net,0.1.0,Chloe Bennett,MIT,8564,"Prompt helpers for GPT Image 2: build text-accurate prompts for posters, labels, UI mockups and infographics."
+2027-01-01T02:33:33Z,teppen-flask-auth,0.1.0,Yasufumi Kamiyama,MIT,31572,Sign in to Flask and Dash apps with the IT-TEPPEN auth app
+2027-01-01T02:34:09Z,swarmauri_toolkit_default,0.1.0,Jacob Stewart,Apache-2.0,21689,Manage an explicit collection of tools.
+2027-01-01T02:34:11Z,source-release-notifier,0.1.0,DrTexx,,2975,Get notifications when there are new releases available for applications you've installed using GitHub/GitLab releases
+2027-01-01T02:34:15Z,iqstock,0.0.1,"DNL Capital, Luong Duc Minh, Do Huu Quan",MIT,65404,"Thư viện cung cấp các công cụ mạnh mẽ và dữ liệu chi tiết hỗ trợ phân tích tài chính, thị trường chứng khoán"
+2027-01-01T02:34:18Z,shot-motion-prompt-builder,0.1.0,Chloe Bennett <contact@flux3-ai.com>,MIT,10458,Build and check short image-to-video motion prompts from the command line.
+2027-01-01T02:35:52Z,mnimost,0.2.2,,MPL-2.0,130084,Deterministic program-in-weights compiler targeting Hugging Face LlamaForCausalLM
+2027-01-01T02:36:25Z,swarmauri_measurement_filler_ratio,0.1.0,Jacob Stewart,Apache-2.0,19187,Measure the fraction of avoidable text units.
+2027-01-01T02:36:29Z,image-aspect-ratio-check,0.1.0,Chloe Bennett <contact@imageeditor-ai.com>,MIT,10716,"Read image dimensions and check aspect ratios for PNG, JPEG, GIF, BMP and WebP files."
+2027-01-01T02:36:29Z,swarmauri_selector_elitist,0.1.0,Jacob Stewart,Apache-2.0,18933,Keep feasible candidates in declared objective priority order.
+2027-01-01T02:36:44Z,swarmauri_measurement_semantic_retention,0.1.0,Jacob Stewart,Apache-2.0,19731,Measure weighted preservation of meaning.
+2027-01-01T02:41:37Z,deity-informant-6809,0.1.0,,Apache-2.0,29427,6809 instruction effects for Deity Informant IR
+2027-01-01T02:45:47Z,andesops,0.1.0a9,Alex Valencia Amancio,Apache-2.0,297352,Infrastructure change intelligence for Terraform plans
+2027-01-01T02:46:31Z,blueei-agentguard,0.1.1,BLUEEI,MIT,28384,Local-first safety primitives for AI-agent workflow jobs and structured policy checks
+2027-01-01T02:48:11Z,snowdreamtech-unipkg,0.5.0,snowdreamtech <snowdreamtech@qq.com>,,92748755,"UniPkg: A fast, flexible, and enterprise-grade Golang CLI template"
+2027-01-01T02:48:41Z,interop-cm-resource-config,1.0.0,,Apache-2.0,276807,"Configuration UI for the interoperability control framework: resources, devices, formats, transforms, bridges and agents on a VOLTTRON or der-control-fastlib platform."
+2027-01-01T02:48:43Z,interop-cm-stack,1.0.0,,Apache-2.0,231203,"Install, start and stop the interoperability control framework and its test devices from one command line"
+2027-01-01T02:51:19Z,twitstractormf,1.0.4,ExtractorsMF,GPL-3.0-only,322087,ExtractorsMF Twitter/X extractor (early development)
+2027-01-01T02:52:53Z,frazer,0.1.0,Frazer AI LLC,Apache-2.0,14499,"Check names against Frazer's naming rules: resource IDs, project IDs and service IDs."
+2027-01-01T02:52:53Z,manga-upscaler,0.1.0,"Kely Jian <hello@mangatranslate.com>, Richard Long <hello@mangatranslate.com>, Ethan Lin <hello@man…",MIT,33504,"Deterministic manga and line-art image upscaler toolkit: raised-cosine seamless tile planner/stitcher, 2D FFT halftone/moire energy detector & anti-moire 2x/4x sharpening pipeline, and no-reference s…"
+2027-01-01T02:53:17Z,retrochipmap,0.1.0,,Apache-2.0,74092,"Hardware maps of retro machines: CPUs, chips, address decoding, banking and video timing"
+2027-01-01T02:54:41Z,virtualvr-py,0.2.1,VirtualVR-Py Community,MIT,30273,Open-source Python VR simulation and developer toolkit
+2027-01-01T02:57:37Z,chronograph-vg,0.5.0,,MIT OR Apache-2.0,272311809,"Versioned graphs with O(1) branches, merges, repositories and exact incremental indexes; Cypher, SPARQL, Datalog, RDF, OWL 2 RL, SHACL and 300+ algorithms."
+2027-01-01T02:58:05Z,dashcv,1.0.0,Amir Pourshafiee,MIT,1918519,"DASH: finds the same points in two photos, on a CPU, without a neural network"
+2027-01-01T02:58:54Z,qlay,0.0.3,plutoniumm,MIT,18553273,Quantum physics simulator: a simple Python API on a fast core that runs on CPU and GPU.
+2027-01-01T03:00:03Z,datacheck-mcp,0.1.0,,MIT,42005,Local thin stdio MCP server for the DataCheck Public API v1.
+2027-01-01T03:00:27Z,honeypaste,0.0.1,,,27507,Check visitor bans and protect Django forms with Honeypaste.
+2027-01-01T03:04:34Z,variantlabs,0.2.0a0,The VariantLabs Authors,Apache-2.0,155184,"VariantLabs Python SDK — dynamic config, feature flags, experiments, and agent variants."
+2027-01-01T03:05:46Z,polyglyph,0.1.0,,MIT OR Apache-2.0,12991549,Fit and draw text inside any shape
+2027-01-01T03:08:51Z,mpirical,1.0.0,David Kipping,"MIT License Copyright (c) 2026 David Kipping Permission is hereby granted, free of charge, to any p…",6747291,"Empirical mass, radius, mean density and log g of M dwarfs from parallax and Ks (Gaia DR4 calibration)"
+2027-01-01T03:09:21Z,console-ui-svg,1.2.0,,LGPL-3.0-or-later,19399129,"Optional compiled module for console-ui: SVG pictures (Rust, PyO3, resvg). console-ui works without it."
+2027-01-01T03:09:56Z,connav,0.1.0,,LGPL-3.0-or-later,54415646,"A dual-pane file manager for the terminal, built on console-ui."
+2027-01-01T03:11:21Z,blendstead-core,0.9.0,,,40502,"Shared models, REST client and .blend header parser for BlendStead"
+2027-01-01T03:11:22Z,blendstead-coordinator,0.9.0,,,168706,"BlendStead coordinator: API, scheduler and dashboard"
+2027-01-01T03:11:28Z,blendstead-worker,0.9.0,,,47211,BlendStead worker agent
+2027-01-01T03:18:12Z,blendstead-mcp,0.9.0,,,19456,MCP server that lets AI agents drive a BlendStead render farm
