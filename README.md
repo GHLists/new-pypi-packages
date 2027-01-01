@@ -8,47 +8,50 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 08:18 UTC
+## Latest list — 2027-01-01 09:19 UTC
 
-New packages created between 2027-01-01 07:18 UTC and 2027-01-01 08:18 UTC.
+New packages created between 2027-01-01 08:18 UTC and 2027-01-01 09:19 UTC.
 
-[Full CSV](data/new-packages-2027-01-01T08-18-42-486819Z.csv)
+[Full CSV](data/new-packages-2027-01-01T09-19-31-372562Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2027-01-01 07:20:36 | [watcad](https://pypi.org/project/watcad/) | 0.1.0 |  | 28.2 MB | Simulation-driven 3D CAD with assembly design, static analysis and engineering… |
-| 2027-01-01 07:21:05 | [cutaway](https://pypi.org/project/cutaway/) | 0.1.0 | Saatvik P Dixit | 68.2 kB | Draw a PyTorch CNN as a 3D diagram with one line of code |
-| 2027-01-01 07:22:08 | [hextol](https://pypi.org/project/hextol/) | 0.3.0 | MLMecham | 47.8 kB | Hexadecimal comparison utilities |
-| 2027-01-01 07:25:06 | [syncredit](https://pypi.org/project/syncredit/) | 0.1.0 | IQX | 20.7 kB | Async-first SDK for AI agent cost attribution |
-| 2027-01-01 07:36:49 | [piistrip](https://pypi.org/project/piistrip/) | 0.1.0 | Capitol Hill Consulting (Prop… | 347.4 kB | Take the personal details out of text, and put them back later from a key. No o… |
-| 2027-01-01 07:37:51 | [loki-mcp](https://pypi.org/project/loki-mcp/) | 0.1.1 | Yashkumar Navadiya | 19.1 kB | Zero-dependency MCP server for Grafana Loki LogQL search and labels. |
-| 2027-01-01 07:39:05 | [kvmeter](https://pypi.org/project/kvmeter/) | 0.1.1 | starfallhour | 39.3 kB | Zero-dependency LLM VRAM & KV-cache planner with offline GGUF header inspection… |
-| 2027-01-01 07:39:59 | [certbot-mcp](https://pypi.org/project/certbot-mcp/) | 0.1.0 | Yashkumar Navadiya | 13.1 kB | Zero-dependency MCP server for Certbot TLS certificates and renewal previews. |
-| 2027-01-01 07:40:16 | [ffuf-mcp](https://pypi.org/project/ffuf-mcp/) | 0.1.0 | Yashkumar Navadiya | 13.2 kB | Zero-dependency MCP server for ffuf fast web fuzzing and endpoint discovery. |
-| 2027-01-01 07:40:25 | [rclone-mcp](https://pypi.org/project/rclone-mcp/) | 0.1.0 | Yashkumar Navadiya | 13.2 kB | Zero-dependency MCP server for Rclone cloud storage listing and sync previews. |
-| 2027-01-01 07:41:38 | [naabu-mcp](https://pypi.org/project/naabu-mcp/) | 0.1.0 | Yashkumar Navadiya | 13.7 kB | Zero-dependency MCP server for ProjectDiscovery Naabu fast port scanning. |
-| 2027-01-01 07:41:49 | [feroxbuster-mcp](https://pypi.org/project/feroxbuster-mcp/) | 0.1.0 | Yashkumar Navadiya | 13.7 kB | Zero-dependency MCP server for Feroxbuster fast recursive web content discovery. |
-| 2027-01-01 07:42:32 | [openmcpbuild](https://pypi.org/project/openmcpbuild/) | 0.1.0 | OpenMCPBuilder Contributors <… | 729.7 kB | OpenMCPBuilder - Unified MCP Server Builder with Web UI |
-| 2027-01-01 07:45:22 | [auto-mas-baas-adapter](https://pypi.org/project/auto-mas-baas-adapter/) | 2.0.0b1 | beichen24a1 | 49.2 kB | BAAS Tauri 专项托管与账号调度 |
-| 2027-01-01 07:45:31 | [dpdp-shield](https://pypi.org/project/dpdp-shield/) | 0.1.0 |  | 46.7 kB | India-focused PII detection and masking SDK (Aadhaar, PAN, UPI, phone, email) f… |
-| 2027-01-01 07:45:34 | [finfaithful](https://pypi.org/project/finfaithful/) | 2.4.0 | Aman Atar <ataraman9@gmail.co… | 112.2 kB | Zero-API deterministic GAAP & numeric verification SDK, CLI, and SARIF v2.1.0 g… |
-| 2027-01-01 07:46:32 | [asrci](https://pypi.org/project/asrci/) | 0.2.2 | Aditya Gupta | 79.4 kB | Zero-model-call statistical rigor for agent attack-success-rate and security-ev… |
-| 2027-01-01 07:47:18 | [consent-ledger](https://pypi.org/project/consent-ledger/) | 0.1.1 | Aditya Gupta | 190.3 kB | Approval-gate reference monitor and tamper-evident action ledger for AI agents. |
-| 2027-01-01 07:48:42 | [crowdsec-mcp](https://pypi.org/project/crowdsec-mcp/) | 0.1.0 | Yashkumar Navadiya | 13.6 kB | Zero-dependency MCP server for CrowdSec IPS decisions, alerts, bouncers, and hu… |
-| 2027-01-01 07:49:03 | [xpagesclient](https://pypi.org/project/xpagesclient/) | 1.0.0 |  | 11.1 kB | Python client for the XPages scrape server (submit jobs, retrieve results). |
-| 2027-01-01 07:50:21 | [zexgram](https://pypi.org/project/zexgram/) | 2.2.28 | rohon_x04 | 8.7 MB | Zexgram: asynchronous Telegram MTProto framework with rich-message integrations. |
-| 2027-01-01 07:56:06 | [falco-mcp](https://pypi.org/project/falco-mcp/) | 0.1.0 | Yashkumar Navadiya | 13.1 kB | Zero-dependency MCP server for Falco eBPF runtime security rules and validation. |
-| 2027-01-01 07:57:15 | [trendquant](https://pypi.org/project/trendquant/) | 0.0.1 | TrendQuant Lab | 3.7 kB | Open-source quantitative non-time bars and market data baseline toolkit by Tren… |
-| 2027-01-01 07:57:20 | [trendquantpro](https://pypi.org/project/trendquantpro/) | 0.0.1 | TrendQuant Lab | 4.0 kB | Official PyPI namespace reservation and subscriber installation guide for Trend… |
-| 2027-01-01 07:57:58 | [servo-agent-sdk](https://pypi.org/project/servo-agent-sdk/) | 0.0.1 |  | 1.8 kB | Build agents that run on Servo |
-| 2027-01-01 07:58:25 | [servo-agent-plugin-sdk](https://pypi.org/project/servo-agent-plugin-sdk/) | 0.0.1 |  | 1.9 kB | Write harness plugins for the Servo agent |
-| 2027-01-01 08:00:50 | [tradeiq-lab-pro](https://pypi.org/project/tradeiq-lab-pro/) | 1.0.0 |  | 63.9 MB | MCP server for backtesting Indian stock strategies: write a strategy, backtest… |
-| 2027-01-01 08:03:17 | [argocd-mcp](https://pypi.org/project/argocd-mcp/) | 0.1.0 | Yashkumar Navadiya | 19.7 kB | Zero-dependency MCP server for Argo CD GitOps apps, sync, diff, and rollbacks. |
-| 2027-01-01 08:03:55 | [mcp-tool-overrides](https://pypi.org/project/mcp-tool-overrides/) | 0.1.0 | Sri Krishna Lingamaneni | 42.6 kB | Override MCP tool names, descriptions and parameters for any client: a stdio pr… |
-| 2027-01-01 08:09:03 | [sscm](https://pypi.org/project/sscm/) | 0.1.0 | Zach Boldyga | 25.7 MB | SSCM (Succinct Sparse Count Matrix): succinct sparse count arrays with native C… |
-| 2027-01-01 08:11:38 | [consul-mcp](https://pypi.org/project/consul-mcp/) | 0.1.0 | Yashkumar Navadiya | 19.8 kB | Zero-dependency MCP server for HashiCorp Consul KV, services, and health checks. |
-| 2027-01-01 08:12:29 | [reruncheck](https://pypi.org/project/reruncheck/) | 0.1.0 |  | 97.9 kB | Offline partial rerun diagnostics for GitHub Actions |
-| 2027-01-01 08:14:42 | [context-tw](https://pypi.org/project/context-tw/) | 1.1.0 |  | 80.9 kB | Standalone public self-evaluation runner for Context-TW 1.1. |
-| 2027-01-01 08:16:17 | [kaepora](https://pypi.org/project/kaepora/) | 0.1.0 |  | 235.0 kB | Zero-dependency Telegram Bot SDK for Cloudflare Python Workers. |
-| 2027-01-01 08:16:24 | [edge-mem-core](https://pypi.org/project/edge-mem-core/) | 0.2.0 | Praveen Bala <praveen.bala@sa… | 4.3 MB | Lightweight, zero-LLM, CPU-first embedded agent memory library with optional 5-… |
-| 2027-01-01 08:16:56 | [imagecategorizer](https://pypi.org/project/imagecategorizer/) | 1.0.0 | Fazri Gading | 39.3 kB | Add your description here |
+| 2027-01-01 08:21:08 | [soilwadi](https://pypi.org/project/soilwadi/) | 0.3.0 | Wenxiang Song | 506.0 kB | Soil Water Discovery: from data to models to prediction |
+| 2027-01-01 08:21:25 | [reglex](https://pypi.org/project/reglex/) | 0.4.0 |  | 32.2 MB | Syntax highlighting with the lexers of chroma v3.1.1, compiled to C |
+| 2027-01-01 08:22:26 | [minicoding](https://pypi.org/project/minicoding/) | 0.12.2 | li202412 | 466.9 kB | A small, readable coding agent with a zero-dependency kernel, provider layer, a… |
+| 2027-01-01 08:24:37 | [envcert-tool](https://pypi.org/project/envcert-tool/) | 0.1.1 | Aditya Gupta | 466.9 kB | Mutation-based PR test review and patch verification gate for Python |
+| 2027-01-01 08:24:48 | [arabic-pdf-check](https://pypi.org/project/arabic-pdf-check/) | 0.2.0 |  | 737.6 kB | Where does Arabic copy-paste break in a PDF, and in which reader? A thin layer… |
+| 2027-01-01 08:29:22 | [agent-foundation](https://pypi.org/project/agent-foundation/) | 0.1.1 | pxm168168 | 40.4 kB | Modular, extensible, and reusable foundations for building AI agents. |
+| 2027-01-01 08:30:37 | [fireants-fused-ops-cu118](https://pypi.org/project/fireants-fused-ops-cu118/) | 1.3.0 | Rohit Jena | 84.9 MB | Fused CUDA operations for FireANTs |
+| 2027-01-01 08:30:44 | [fireants-fused-ops-cu121](https://pypi.org/project/fireants-fused-ops-cu121/) | 1.3.0 | Rohit Jena | 85.1 MB | Fused CUDA operations for FireANTs |
+| 2027-01-01 08:30:52 | [fireants-fused-ops-cu124](https://pypi.org/project/fireants-fused-ops-cu124/) | 1.3.0 | Rohit Jena | 85.1 MB | Fused CUDA operations for FireANTs |
+| 2027-01-01 08:35:21 | [loambase-osdk](https://pypi.org/project/loambase-osdk/) | 0.2.0 | LoamBase Engineering <osdk@lo… | 194.4 kB | Official Python Ontology SDK runtime for LoamBase Foundry (governed REST + Pola… |
+| 2027-01-01 08:35:21 | [moziwiki](https://pypi.org/project/moziwiki/) | 0.1.1 | FutureworkLab | 3.8 MB | A wiki server over a folder of Markdown files, with git, RCS or SimpleRCS histo… |
+| 2027-01-01 08:35:57 | [fijera](https://pypi.org/project/fijera/) | 0.7.0 | A. Seeber | 26.1 MB | Fijera — a pure-Python reimplementation of ImageJ 1.x with a Fiji-style GUI and… |
+| 2027-01-01 08:35:58 | [fijera-accel](https://pypi.org/project/fijera-accel/) | 0.2.0 | A. Seeber | 1.8 MB | Optional pure-C11 bit-exact native accelerator kernels for Fijera Layer-A Image… |
+| 2027-01-01 08:43:27 | [elixcee-mcp](https://pypi.org/project/elixcee-mcp/) | 0.1.14 |  | 27.8 MB | MCP server that lets AI assistants read, edit, recalculate and save Excel workb… |
+| 2027-01-01 08:43:58 | [sscm-methods](https://pypi.org/project/sscm-methods/) | 0.1.0 | Zach Boldyga | 4.3 MB | Differential expression, spatial autocorrelation, marker panel selection, and p… |
+| 2027-01-01 08:44:24 | [asympanel](https://pypi.org/project/asympanel/) | 0.1.0 | asympanel developers | 412.6 kB | Asymmetric dynamic models for macro panels: panel NARDL (PMG, MG, CS-ARDL), asy… |
+| 2027-01-01 08:45:12 | [sendlib-sdk](https://pypi.org/project/sendlib-sdk/) | 0.1.0 |  | 67.7 kB | Send email and manage contacts, campaigns and journeys with SendLib |
+| 2027-01-01 08:47:59 | [debloat-kit](https://pypi.org/project/debloat-kit/) | 2.2.1 | deba608 | 413.0 kB | Safely remove preinstalled bloatware from Android phones and Windows PCs. |
+| 2027-01-01 08:49:25 | [makucut-agent-health](https://pypi.org/project/makucut-agent-health/) | 0.2.2 |  | 36.5 kB | Agent Health CLI for role inventories and workspace skills |
+| 2027-01-01 08:49:55 | [flowtroupe](https://pypi.org/project/flowtroupe/) | 0.4.5 | MachineryAEO | 295.1 kB | FlowTroupe: cross-framework multi-agent orchestration control layer with an app… |
+| 2027-01-01 08:50:07 | [rlgym-cartpole](https://pypi.org/project/rlgym-cartpole/) | 1.0.0 | Mathieu Suchet <msuchet63@gma… | 20.8 kB | The RLGym implementaton of the cartpole environment |
+| 2027-01-01 08:51:25 | [rlgym-lunar-lander](https://pypi.org/project/rlgym-lunar-lander/) | 1.0.0 | Mathieu Suchet <msuchet63@gma… | 33.5 kB | The RLGym implementaton of the lunar lander environment |
+| 2027-01-01 08:54:57 | [lip-reading-claim-audit](https://pypi.org/project/lip-reading-claim-audit/) | 0.1.0 | Documentation Claim Auditor c… | 18.2 kB | Offline documentation claim auditor for mouth-movement decoding |
+| 2027-01-01 08:55:00 | [taiwaneval-cli](https://pypi.org/project/taiwaneval-cli/) | 0.1.0 |  | 26.5 kB | Evaluate OpenAI-compatible endpoints on public TaiwanEval datasets. |
+| 2027-01-01 08:55:06 | [emotion-recognition-claim-audit](https://pypi.org/project/emotion-recognition-claim-audit/) | 0.1.0 |  | 19.2 kB | Offline documentation claim auditor |
+| 2027-01-01 08:55:15 | [text-generation-claim-audit](https://pypi.org/project/text-generation-claim-audit/) | 0.1.0 | Documentation claim auditor c… | 23.2 kB | Offline documentation claim auditor for Python repositories |
+| 2027-01-01 08:55:24 | [image-classification-claim-audit](https://pypi.org/project/image-classification-claim-audit/) | 0.1.0 |  | 20.5 kB | Offline documentation claim auditor for whole-image labelling |
+| 2027-01-01 08:56:40 | [vivek-desk-checks](https://pypi.org/project/vivek-desk-checks/) | 2.2.0 | Vivek Patel | 9.2 kB | Compare restored files and assess service desk snapshots offline |
+| 2027-01-01 08:59:33 | [object-uploads](https://pypi.org/project/object-uploads/) | 0.1.0 |  | 36.5 kB | Signed uploads straight to object storage, checked on the server |
+| 2027-01-01 09:01:30 | [fourcutbooth-specs](https://pypi.org/project/fourcutbooth-specs/) | 1.0.0 | FourCutBooth | 19.9 kB | Zero-dependency offline CLI & library for 4-cut photo strip 2x6/4x6 300-DPI pri… |
+| 2027-01-01 09:05:33 | [beatapi-grok-5](https://pypi.org/project/beatapi-grok-5/) | 0.1.0 | BeatAPI | 16.1 kB | Grok 5 API preview (beta disabled) · Python client for Grok 4.5, 4.6 and 4.7 on… |
+| 2027-01-01 09:07:52 | [zajelo](https://pypi.org/project/zajelo/) | 0.1.0 |  | 12.6 kB | Send email with Zajelo: single emails, templates, contacts, events and webhooks. |
+| 2027-01-01 09:08:11 | [langchain-tamis](https://pypi.org/project/langchain-tamis/) | 0.1.0 |  | 7.3 kB | LangChain integration for Tamis: question-aware, extractive compression of retr… |
+| 2027-01-01 09:10:19 | [agentclearance](https://pypi.org/project/agentclearance/) | 0.1.0 | Arpan Kanyakubja | 151.2 kB | Release gate for tool-using AI agents: pre-execution policy enforcement, advers… |
+| 2027-01-01 09:11:24 | [aegisgx](https://pypi.org/project/aegisgx/) | 0.4.0 | RepoIntel Contributors | 269.4 kB | aegisGX: Deterministic repository intelligence, pre-execution safety guardrails… |
+| 2027-01-01 09:12:59 | [llama-index-postprocessor-tamis](https://pypi.org/project/llama-index-postprocessor-tamis/) | 0.1.0 |  | 9.7 kB | LlamaIndex node postprocessor for Tamis: question-aware, extractive compression… |
+| 2027-01-01 09:16:45 | [aruuz](https://pypi.org/project/aruuz/) | 0.1.0 | Dr. Tarique Sani | 13.6 MB | Urdu poetry scansion, meter matching, and kafiya lookup |
+| 2027-01-01 09:17:00 | [kiri-opt](https://pypi.org/project/kiri-opt/) | 0.7.0 | Yieldspace | 3.1 MB | KIRI: PyTorch model compression, quantization, and Graph IR optimizing compiler… |
+| 2027-01-01 09:17:29 | [midflight](https://pypi.org/project/midflight/) | 0.2.0 | Fides Innova | 965.7 kB | An LLM router that switches from your small model to your large model in the mi… |
