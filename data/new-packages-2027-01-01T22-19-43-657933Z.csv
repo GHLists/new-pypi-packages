@@ -1,0 +1,61 @@
+created_at,package,version,author,license,size,summary
+2027-01-01T21:22:51Z,tripwire-proxy,0.1.0,Tripwire Contributors,MIT,167006,A defense-in-depth security proxy for the Model Context Protocol (MCP)
+2027-01-01T21:24:54Z,proximo-pmg,0.60.0,"John Broadway, Claude (Anthropic)",AGPL-3.0-or-later,418913,"The governed client for Proxmox Mail Gateway: plans, keeps the receipts, puts things back."
+2027-01-01T21:26:29Z,rankability,0.1.0,Rankability <support@rankability.com>,MIT,59944,"Official Python SDK for the Rankability Agent API — AI visibility tracking, answer accuracy, page/site audits, keyword research, content generation, and webhooks."
+2027-01-01T21:29:42Z,pktveil,3.0.0,Mahmoud Tolba,MIT,156702,"The packet analyzer that is safe to connect to an AI: local detectors, redacted views, no raw payloads to the model."
+2027-01-01T21:29:55Z,netleash,3.0.0,Mahmoud Tolba,MIT,187086,"Network automation an AI can use but cannot break your network with: read-only by default, policy-checked commands, human-approved changes."
+2027-01-01T21:30:37Z,django-allauth-oat,0.1.0,Uno-Takashi,MIT,237258,"The pages of django-allauth in the design of Oat UI, light and dark"
+2027-01-01T21:30:48Z,firstfault,0.3.1,Adrian Mititean,MIT,709399,"An AI agent that finds the root cause of Kubernetes incidents, and shows the evidence"
+2027-01-01T21:30:54Z,drf-oat,0.1.0,Uno-Takashi,MIT,215465,"The browsable API of Django REST framework in the design of Oat UI, light and dark"
+2027-01-01T21:31:17Z,swagger-custom-themes,0.1.0,Uno-Takashi,MIT,206274,"Themes for Swagger UI from UI libraries, for FastAPI, Django and other servers: Ant Design, Basecoat, Beer CSS, Bootstrap, Bulma, daisyUI, Element Plus, Oat UI, Primer CSS, Tabler"
+2027-01-01T21:36:04Z,connected-tv-support-lookup,1.0.1,IPTVPros editorial project,MIT AND CC-BY-4.0,18334,Offline documentary lookup of connected-TV compatibility for US and UK
+2027-01-01T21:36:18Z,deity-informant-zcode,0.1.0,,Apache-2.0,42694,Z-machine semantic lowering and structured C export for Deity Informant
+2027-01-01T21:37:04Z,oparel,0.1.0,MPS,MIT,3446815,"An open-source, file-first operational graph for data engineers."
+2027-01-01T21:37:51Z,manipulapy-meshes,1.0.0,Mohamed Aboelnasr,Apache-2.0 AND BSD-3-Clause AND BSD-2-Clause AND Zlib,55826197,Meshes of the robots that ManipulaPy bundles
+2027-01-01T21:38:56Z,lineagepilot-core,0.8.0,,MIT,1625307,"What a dbt change breaks, from the dbt artifacts and the repository's files: LineagePilot's engine and its command line, lineagepilot."
+2027-01-01T21:39:01Z,agent-ceo-mcp,0.1.0,diacristian,MIT,26280,"MCP server that exposes the agent-ceo paywalled micro-APIs as tools, handling the x402 USDC-on-Base payment flow."
+2027-01-01T21:39:27Z,scoutwall,1.0.0,"""Blue Shift Technologies Inc."" <info@blueshifttechnologies.com>",LicenseRef-ScoutWall,48566,"Shows every request, error, and attacker of your app, and turns attackers away. For Django, Flask, FastAPI, and every other WSGI or ASGI app."
+2027-01-01T21:41:03Z,sigdiff,1.0.0,gorbenborgen-maker,Apache-2.0,75697,"Zero-dependency statistical CI regression gate for LLM & AI agent evals (Wilson CI, McNemar exact, paired bootstrap, Holm-Bonferroni matrix, Wald SPRT)."
+2027-01-01T21:42:31Z,androidtrash,0.1.0,Abdul Samad,MIT,7215,A simple trash bin for files and folders on Android (Pydroid 3).
+2027-01-01T21:42:53Z,agent-evolution-framework,0.1.0,,MIT,471229,"Evidence-based reflection, memory and governance for coding agents"
+2027-01-01T21:45:05Z,openai-agents-flashalpha,0.1.2,FlashAlpha,MIT,42103,"OpenAI Agents SDK tools for options analytics: gamma exposure (GEX), dealer positioning key levels, Black-Scholes Greeks and implied volatility from the FlashAlpha API"
+2027-01-01T21:45:46Z,pydantic-ai-flashalpha,0.1.1,FlashAlpha,MIT,41553,"PydanticAI toolset for options analytics: gamma exposure (GEX), dealer positioning, call wall, put wall, gamma flip, options Greeks and implied volatility from the FlashAlpha API."
+2027-01-01T21:46:17Z,smolagents-flashalpha,0.1.1,FlashAlpha,MIT,44919,"Hugging Face smolagents tools for options analytics: gamma exposure (GEX), dealer positioning, call wall, put wall, gamma flip, max pain, options Greeks and implied volatility from the FlashAlpha API."
+2027-01-01T21:46:30Z,vellum-cli,0.2.1,Tyler Landis,MIT,306998,"Model-agnostic residential architectural marketing PDF, CAD overlay QA, and interactive 3D scroll walkthrough CLI"
+2027-01-01T21:46:53Z,flashalpha-examples,1.0.0rc2,,,65356,"FlashAlpha cookbook: Python notebooks for gamma exposure (GEX), dealer positioning, implied volatility surfaces, 0DTE and options Greeks, with a key-safe notebook runner."
+2027-01-01T21:47:29Z,utility-devices-lib,0.1.0,macuistin,MIT,40201,"What each device of a home cost, when it ran and when it would have been cheaper"
+2027-01-01T21:50:27Z,nousbridge,1.0.0,NousFrames,MIT,725381,Open-source local-first Any-to-Any Multi-Agent Studio & MCP Hub by NousFrames
+2027-01-01T21:51:24Z,utility-ha-lib,0.1.0,macuistin,MIT,33284,Home Assistant code shared by integrations that cost a home's devices
+2027-01-01T21:51:55Z,vidtoframes,1.0.0,,MIT,50731,Sample frames from local videos with Python or export JPEG and PNG images from the CLI.
+2027-01-01T21:52:36Z,certbot-dns-autodns,0.1.0,,MIT,9441796,DNS-01 authenticator for AutoDNS.sh
+2027-01-01T21:52:59Z,ucmagic,0.1.0,Marc Rivero,MIT,171390,Python library and CLI for the Unknown Cyber MAGIC REST API
+2027-01-01T21:53:20Z,rowfox,0.7.4,,MIT,5626917,Catch silent changes in AI-generated data and reports.
+2027-01-01T21:54:55Z,drpa-statistics,1.8.0,Dimitrios Galiatsatos,"MIT License Copyright (c) 2027 Dimitrios Galiatsatos Permission is hereby granted, free of charge,…",142765,"Research prototype for definition-robust coverage, hypothesis testing and study design"
+2027-01-01T21:55:15Z,junitshift,1.1.0,,MIT,7741,Compare JUnit XML snapshots and gate CI on selected changes
+2027-01-01T21:55:17Z,tbscape,1.0.0,Benny Alexander Maisa <alexmaisa@fk.unp.ac.id>,"MIT License Copyright (c) 2026 Benny Maisa Permission is hereby granted, free of charge, to any per…",197089,"Deterministic, offline Python CLI and library for auditing Mycobacterium tuberculosis WGS diagnostic escape, large deletions, epistasis, and compensatory mutations."
+2027-01-01T21:55:57Z,pbelib,0.1.0,Hugo Vale <57530119+HugoMVale@users.noreply.github.com>,MIT,2882461,"Population balance equations: aggregation, breakage, growth, sources and flow."
+2027-01-01T21:56:10Z,medics-headless,0.0.8,MedICS <medics.support@gmail.com>,MIT,4986066,Headless Python API and CLI for MedICS medical image computing
+2027-01-01T21:56:41Z,provegate,0.3.1,Toyyib Olamilekan <allahumuhyy767@gmail.com>,MIT,84095,Promote a model or agent update only when it proves it is better on held-out cases it never saw.
+2027-01-01T21:57:15Z,runhatch,0.1.0,,MIT,65568,Python SDK for runhatch.dev: isolated Linux sandboxes for AI agents.
+2027-01-01T21:58:11Z,k-fluid,0.1.0,KpihX,,319471,P2P meta-placement orchestrator for Docker Compose stacks across Tailscale nodes
+2027-01-01T21:58:14Z,fluid-board,1.0.0,KpihX,,25110,Control plane web UI and authenticated BFF for Fluid P2P placement
+2027-01-01T22:00:54Z,tinyfused-runtime,0.1.16,,MIT,2396696,"In-place patching, guarded dispatch, and status for tinyfused blocks"
+2027-01-01T22:00:56Z,tinyfused-metal,0.1.0,,MIT,7809346,Unified bare-Metal Apple Silicon inference suite (zero PyTorch/MLX/ONNX Runtime)
+2027-01-01T22:00:58Z,tinyfused-cuda,0.1.0,,MIT,14739066,Unified Bare-CUDA NVIDIA GPU inference suite (zero PyTorch/ONNX Runtime/TensorRT/nvcc CLI)
+2027-01-01T22:00:59Z,tinyfused,0.1.0,,MIT,92408,Discover and activate installed tinyfused blocks
+2027-01-01T22:02:35Z,bloodtest,0.3.0,,MIT,35632333,Experimental JavaScript and TypeScript test runner built with Blood
+2027-01-01T22:04:09Z,pyptr,0.1.0,Wanjun Gu,Apache-2.0,1275581,"A coding agent that lives inside your Python session: live objects, typed decisions, replayable notebooks."
+2027-01-01T22:04:17Z,sscm-scverse,0.1.0,Zach Boldyga,BSD-3-Clause,43847,"Scverse (anndata, fast-array-utils, scanpy, squidpy) runtime dispatch and IOSpec integration for SSCM"
+2027-01-01T22:04:53Z,cfast,1.2.0,Dhruv Shah,GPL-3.0-only,133023,Test and submit Codeforces solutions without leaving your terminal.
+2027-01-01T22:05:14Z,sscm-torch,0.1.0,Zach Boldyga,BSD-3-Clause,77681,PyTorch Dataset and DataLoader integration for SSCM (Succinct Sparse Count Matrix)
+2027-01-01T22:06:13Z,u2vault,0.1.0,DollarMates Dev <dev@dollarmates.com>,MIT,61125,"U2 Secured Password Vault SDK for Python: read, rotate and sync vault secrets as a machine member"
+2027-01-01T22:07:04Z,unop-plugins,0.1.0,,Apache-2.0,1088814,"The official plugins of the unop workflow runtime, with one extra for each plugin"
+2027-01-01T22:08:32Z,sap-simulator,0.7.5,egroeg121,MIT,320533,Zero-dependency Super Auto Pets battle and shop simulator
+2027-01-01T22:10:25Z,sap-bots,0.3.3,egroeg121,MIT,45596,"Simple Policy interface, universal Random & Greedy baselines, and paired-seed evaluator for Super Auto Pets"
+2027-01-01T22:12:49Z,laundramatic_bot,0.1.0,Thorn Parker,,4992,Discord bot for laundry alerts
+2027-01-01T22:13:03Z,musicar,0.4.9,Dmytro Hilei,MIT,494643,"Writes MIDI one note at a time: continues a MIDI file, or writes a piece from a caption in English or Ukrainian"
+2027-01-01T22:13:06Z,checkout-adapters,0.1.0,Shekhar Maheshwari,Apache-2.0,40279,"Provider-neutral hosted checkout adapters: create and close payment pages, verify webhooks, read common payment events. Stripe first."
+2027-01-01T22:14:02Z,sap-capture,0.8.0,egroeg121,MIT,494919,"Live WebGL game capture, canvas screen navigation, and pixel-to-ShopState reader for Super Auto Pets"
+2027-01-01T22:14:18Z,secure-zkdb,0.1.0,Fides Trust · Solutions and Products,Apache-2.0,4704066,Secure zk-Database: a record store that proves its writes and range queries with Halo2 zero-knowledge proofs
+2027-01-01T22:14:28Z,runcove-crewai,0.1.0,,Apache-2.0,124167,Give CrewAI agents a Cove VM to work in
+2027-01-01T22:16:19Z,odcs-covenant,0.6.0,Jason Touleyrou,Apache-2.0,1965121,"Contract-driven ELT: ODCS data contracts in, a tested dbt project and a gated build out."
