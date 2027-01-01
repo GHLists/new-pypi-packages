@@ -1,0 +1,59 @@
+created_at,package,version,author,license,size,summary
+2027-01-01T14:18:35Z,smartcatalog-search,0.1.0,,MIT,70463,Explainable bilingual technical catalog search
+2027-01-01T14:20:51Z,f1-start-gabro,0.2.0,,,5590,Un easter egg di Formula 1 sui riflessi al semaforo per Python
+2027-01-01T14:21:45Z,ontopunk,2.3.1,MardokHPC,MIT,317169,"A local knowledge graph for repositories worked on by coding agents: statements, proofs, signed human doubts and computed states."
+2027-01-01T14:22:56Z,session-bridge-hub,0.2.0,,MIT,250659,"Cross-agent MCP server, shared SQLite task ledger, mailbox, and read-only session adapters for Claude Code, Antigravity, Codex CLI, and Gemini CLI."
+2027-01-01T14:27:15Z,paperlens,0.5.0,Yuan,MIT,189385,"Zero-dependency local academic paper analysis, multi-domain methodological distillation, hybrid FTS5+TF-IDF retrieval, and empirical journal benchmarking toolkit."
+2027-01-01T14:29:25Z,yarez,0.5.0,,MIT,143657,"Probabilistic forecasting and failure risk for electrical machines (induction motor for now), in the spirit of foundation time-series models."
+2027-01-01T14:29:57Z,place-dr,1.1.0,Doudou Zhou <ddzhou@nus.edu.sg>,MIT,2939386,PLACE: a foundation model for dimension reduction
+2027-01-01T14:31:03Z,witt,0.1.0,,MIT,805596,"Wittgenstein: read, edit and differentiate the hidden states of language models, at engine speed"
+2027-01-01T14:31:10Z,tierdock,0.1.0,TierDock contributors,MIT,21786,"Server-side Python SDK for TierDock checkout, subscriptions, entitlements and usage."
+2027-01-01T14:31:20Z,kodser-doc-parser,0.1.0,Kodser,,56175,Deterministic tag-based document retrieval service
+2027-01-01T14:33:42Z,cellstine,3.2.0,Sarwin Chandran,MIT,3473635,"Commensurate moire cells, surfaces, interfaces, adsorbates and point defects for first-principles calculations"
+2027-01-01T14:34:10Z,pytest-homeassistant-app,0.1.0,Franck Nijhof <opensource@frenck.dev>,MIT,421133,Test Home Assistant Apps with pytest
+2027-01-01T14:34:19Z,discordpy-voice-command,1.1.2027,Pawan Kumar <pawankumar@its2pawan.online>,MIT,13358,Real-time Discord.py voice commands using Telegram TinyASR - Hindi Hinglish English
+2027-01-01T14:39:05Z,flaxsegment,0.1.0,Quan Wang <quanw@google.com>,Apache-2.0,138093,"Apache-2.0 neural speaker segmentation, VAD, OSD, and speaker change detection (SCD) framework in JAX/Flax with zero-JAX ONNX and standalone PyTorch inference."
+2027-01-01T14:39:16Z,galantis,1.1.0,Galantis,MIT,111529,Send email and WhatsApp messages with one API. The Python package of Galantis Engine.
+2027-01-01T14:39:17Z,django-anymail-galantis-engine,1.0.0,Galantis <support@galantis.com>,MIT,28218,"Send your Django email with Galantis Engine and keep Anymail: tags, metadata, templates, batch sending and signed webhooks."
+2027-01-01T14:40:37Z,otagent,0.1.0,noodzhan@163.com,Apache-2.0,166034,"Agent-friendly CLI for industrial protocols (Modbus, OPC UA, BACnet, S7). Stable JSON output, read-only by default, MCP-ready."
+2027-01-01T14:42:22Z,siltpm,0.1.0,,MIT,6646,"Silt (CLI: siltpm) — local-first terminal project manager with agent-native snapshot VCS, MCP, and optional team sync"
+2027-01-01T14:44:09Z,LH-Utilities,0.3,,,2712,
+2027-01-01T14:45:09Z,shuji-engine,0.2.0,火斗云智AIOS,Apache-2.0,57246,枢机：外置推理引擎的最小总装件——统一契约、上下文信封、只认落盘证据的验收、带支撑追踪的失败回炉、可选记忆层
+2027-01-01T14:45:36Z,tabulex-ai,2.1.0,juhyeonglee0409,MIT,402083,Keep project decisions in Git and hand current rules and observed changes to AI agents.
+2027-01-01T14:51:19Z,mailslit,0.1.0,Thomas Braun,MIT OR Apache-2.0,3032325,"Reads Outlook .msg files: the reading API of extract-msg on a core written in Rust, with no Python dependencies"
+2027-01-01T14:51:38Z,zugpferdchen,0.0.2,Henning Thieß <ht@xomox.cc>,MIT,111227,zugpferdchen: web UI and HTTP API that validates and creates ZUGFeRD and XRechnung e-invoices
+2027-01-01T14:51:50Z,ratelattice,0.1.0,Faizan Ali,MIT,15224,Composable token-bucket and Retry-After policies for Python clients
+2027-01-01T14:52:45Z,douil,0.1.0,Taqiyeddin Maatlia,MIT OR Apache-2.0,4077042,"Deterministic, stateless prioritization and re-ranking with explainable dynamic rules"
+2027-01-01T14:54:40Z,inlux-siliconcraft,2.0.0,INLUX Studio <support@sitepulsefoundry.com>,MIT,29419,"AI-Agent-Native Zero-CUDA ComfyUI Doctor/Linter, 6-Track DaVinci Resolve .otio J/L-Cut Compiler & 10-Bit Broadcast QC CLI + MCP Server"
+2027-01-01T14:55:37Z,django-storeroom,0.1.0b2,,MIT,401264,Python revision histories and optional recoverable Django uploads
+2027-01-01T15:00:14Z,understudy-cli,1.0.2,Tuhin Chakrabarty,MIT,105973,"Record tool calls once, replay them deterministically: hash-chained cassettes, secret redaction and drift diffs for agent tests."
+2027-01-01T15:01:25Z,asyncgauge,0.1.0,Faizan Ali,MIT,12814,Concurrent sync and async health probes with cooperative deadlines
+2027-01-01T15:01:39Z,moker-tools,0.1.1,,,5068,一个实用小工具
+2027-01-01T15:01:42Z,fragalyseqt,0.5.4,Alexandr Dorif <dorif11@gmail.com>,AGPL-3.0-or-later,935961,Tool for DNA fragment analysis data handling.
+2027-01-01T15:02:54Z,zuffi,0.5.4,Hive Network LLC,LicenseRef-Zuffi-Gateway,293575234,"Unbiased scoring and failover for the AI models and tools your app uses, judged on its own real calls."
+2027-01-01T15:03:36Z,prodlift,0.9.0,Alexey Voronko,MIT,755977,"Causal inference for product rollouts, A/B tests and advertising experiments"
+2027-01-01T15:03:45Z,svn-mcp-server,0.1.0,anclp,Apache-2.0,39085,"Production-ready, read-only-by-default Model Context Protocol (MCP) server for Apache Subversion (SVN)."
+2027-01-01T15:04:07Z,ako,0.0.0,,,1406,
+2027-01-01T15:04:17Z,shaded-dependency-index,0.1.0,Rootweave,MIT,299337,"An index of the libraries Maven artifacts embed (shaded, relocated or not), with their versions and advisories, and a CLI that adds them to SBOMs"
+2027-01-01T15:04:44Z,relkb,0.5.10,shogo-hs,MIT,933191,"A knowledge base for AI agents: sourced, dated claims that are flagged when they go stale"
+2027-01-01T15:06:09Z,intervals-icu-tools,0.1.0,,MIT,22179,"Read your training and plan workouts on Intervals.icu (and your COROS, Garmin, Suunto, Wahoo… watch) from any AI assistant: MCP server, CLI and Python library."
+2027-01-01T15:07:50Z,india-ctc-calculator,1.0.0,ILoveResume <support@iloveresume.tech>,MIT,12318,India FY 2026-27 CTC to In-Hand Salary & Income Tax Calculator (New vs Old Tax Regime) CLI and library — by ILoveResume
+2027-01-01T15:09:18Z,pyhabitats,1.0.0a0,"Mateusz Karandys, Aleksander Luckner",,32561,Library for habitat segmentation from medical images.
+2027-01-01T15:09:36Z,tawami,0.1.0,modeling_design,MIT,124501,"Beam strength calculator: bending stress, deflection, safety factors, and fatigue（梁の曲げ応力、たわみ、安全率、疲労の計算）"
+2027-01-01T15:09:59Z,nso-mn,0.1.0,,MIT,30047,Browse and download Mongolian NSO PxWeb statistics
+2027-01-01T15:10:05Z,mechfaber-cad-kernel,2.0.0,Argentron Technologies,LGPL-2.1-only,18735,One Python interface to B-rep CAD kernels
+2027-01-01T15:10:09Z,wheelfor,0.1.0,Reference Source <hello@referencesource.org>,MIT,23888,"Which version of a PyPI package has a binary wheel for this Python and platform, with the wheel filename as proof."
+2027-01-01T15:10:21Z,mechfaber-build123d,0.14.0.post16,Roger Maitland,LGPL-2.1-only AND Apache-2.0,600864,A Kernel Independent implementation for build123d
+2027-01-01T15:11:36Z,runspare,0.1.0,,MIT,132593,Run heavy commands on the freest of your machines. Works with any AI coding agent.
+2027-01-01T15:12:17Z,akari-bot-adapter-satori,0.1.0,,AGPL-3.0-only,67436,Satori 平台适配器
+2027-01-01T15:14:54Z,neb-sdk,0.1.0,,Apache-2.0,147228,"The models that the NEB chain trains, checked against the blocks that commit to them"
+2027-01-01T15:15:57Z,wheel-license-audit,0.8.0,,MIT,29771,Inspect Python wheel license metadata offline and verify or enrich CycloneDX SBOMs
+2027-01-01T15:18:08Z,akari-bot-module-ai,0.1.0,"DoroWolf, Dianliang233",AGPL-3.0-only,164912,有事为什么不问问小可呢？
+2027-01-01T15:18:08Z,plimsoll-loadline,1.0.0,Tuhin Chakrabarty,MIT,103876,"A load line for training loops: gradient checks, NaN, vanishing and exploding-gradient detection, and a machine-readable numerical health report."
+2027-01-01T15:18:10Z,akari-bot-module-arcaea,0.1.0,OasisAkari,AGPL-3.0-only,424951,AkariBot 的 Arcaea 模块，用于查询最新游戏版本与游玩排行榜、随机抽取曲目并计算单曲潜力值。
+2027-01-01T15:18:20Z,akari-bot-module-arcaea-rss,0.1.0,SkyEye_FAST,AGPL-3.0-only,37977,追踪 Arcaea 版本更新并推送更新消息。
+2027-01-01T15:18:27Z,nanopb-mcpp,0.1.0rc1,The nanopb-mcpp authors,Zlib,350057,C++ classes with the protobuf C++ API over nanopb's static storage
+2027-01-01T15:19:44Z,trawl-batch,1.0.0,Tuhin Chakrabarty,MIT,83150,"Bounded parallel map for batch jobs: a concurrency cap, per-task timeouts and retries, results in input order, and a structured report."
+2027-01-01T15:19:51Z,murmind,0.2.0,Tianfu Zhang,Apache-2.0,1214140,Large-scale agent-based simulator for embodied swarms with foundation-model-based controllers
+2027-01-01T15:20:39Z,lorecite,0.1.0,,Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND MIT,74680018,"Search Markdown in repositories and Obsidian vaults, read one section and cite it. Command line and MCP server for AI agents."
+2027-01-01T15:21:48Z,traceveil-audit,1.0.0,Traceveil contributors,MIT,105097,Evidence-first privacy deletion auditing across distributed systems
