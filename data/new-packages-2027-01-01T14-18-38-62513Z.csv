@@ -1,0 +1,49 @@
+created_at,package,version,author,license,size,summary
+2027-01-01T13:21:43Z,agent-release-check,0.1.0,Serban Tica,MIT,39484,"Before you release a project with AI agents: lists what its passing tests do not prove, by planting errors and looking whether the tests notice."
+2027-01-01T13:22:11Z,chinum-wml,0.1.0,Wang Miaolin,"MIT License Copyright (c) 2026 Wang Miaolin Permission is hereby granted, free of charge, to any pe…",11638,中文数字与整数、人民币大写金额之间的互相转换工具
+2027-01-01T13:23:01Z,fupc-base-app,0.1.5,,,135089,FuPC 的 Django 项目基座：用户认证、导航、访问统计等通用功能
+2027-01-01T13:23:01Z,registro-cadena-frio-lab,0.1.0,,MIT,5197,"Laboratory cold-chain temperature excursion calculator: minutes out of range, degree-minutes, longest excursion and compliance status from timestamped readings."
+2027-01-01T13:24:46Z,pyradiosim,0.6.0,Kartik Mandar <kartik4321mandar@gmail.com>,MIT,5579709,Radio interferometric Visibility Simulator
+2027-01-01T13:25:02Z,burgq,3.0.0,Obscuro Studio,MIT,6207315,"BURG Q — Industrial Hybrid Quantum-Classical AI, VLM, Agentic & FTQC/QEC Library (Python, Rust, Q#)"
+2027-01-01T13:26:02Z,bootbench,0.1.0a1,,GPL-2.0-or-later,141976,Boot real ARM firmware on a board you write in Python
+2027-01-01T13:27:24Z,ferrasage,0.0.0,,,1122,Reserved by Ferrasage. This package is empty.
+2027-01-01T13:31:01Z,ko-phrase,0.1.0,,MIT,295880,한국어 랜덤 구절 생성
+2027-01-01T13:31:30Z,mastaba,0.1.0,,MIT,252645,A Python CLI for generating AI engineering project foundations
+2027-01-01T13:31:50Z,anything-sec,0.2.0,seehiong,MIT,100783,Web security checks that leave a record you can audit and replay
+2027-01-01T13:32:38Z,flightspect-mcp,0.1.1,rodricksz4h5,MIT,5902,MCP server that finds what went wrong in PX4 flight logs (ULog): run it with uvx flightspect-mcp
+2027-01-01T13:33:40Z,qlinalg,0.1.0,Nihar Shah,MIT,43439,Block encodings and quantum linear algebra primitives built on Qiskit
+2027-01-01T13:34:18Z,agentvalcon,0.2.0,AgentValCon,MIT,23624,"Find AI agents (MCP and A2A) for a task, call a free one, and read free fact notes. No key, no dependencies."
+2027-01-01T13:36:32Z,opdat-schema,0.1.0,Tobias Witter,MIT,224827,"Discover, profile, structure and drift-check open (geo)data sources: WFS, Overpass, CSV, GeoJSON, Parquet"
+2027-01-01T13:38:09Z,xrMHW,3.2.0,"Frédéric Cyr, Eric C. J. Oliver, Nancy Soontiens",GPL-3.0-only,2300552,"Parallel, out-of-core detection of surface and subsurface marine heatwaves and cold spells on xarray datasets"
+2027-01-01T13:38:41Z,enterprise-integration-engine,0.2.5,berkeleyo,MIT,105824,Vendor-neutral enterprise integration and workflow orchestration platform with MCP support
+2027-01-01T13:40:59Z,awmusic,0.1.0,Aitherium,Apache-2.0,30622,"Sovereign Aither Deck music brick — local song generation (ACE Music V1 Flash / Iris), library playback, and Share Vault artifact publishing (Public / Signed / Private SSO)."
+2027-01-01T13:45:21Z,easymsa-mcp,0.1.0,EasyMSA Team <zouquan@nclab.net>,MIT,174053,MCP server and Agent Skill for large-scale nucleotide and protein multiple sequence alignment powered by EasyMSA and local aligners.
+2027-01-01T13:46:50Z,soc-log-analyser,1.0.1,Anggasukmana <asukmana723@gmail.com>,MIT,27031,"Free, lightweight Tier 1 SOC log analyser — parses auth.log + OSSEC alerts, flags brute-force and integrity changes."
+2027-01-01T13:48:52Z,retrieve-kit-python,0.1.0,红温的鼠鼠7891,,5775,A Python library that download file(s) with progress bars
+2027-01-01T13:51:44Z,yadist,0.1.0,Mohamed Laib,MIT,47173,Exact pairwise distances and k-nearest neighbors with bounded memory
+2027-01-01T13:51:47Z,naturust,0.1.0,,MIT,12329749,Drop-in Rust port of NatuPy: breast sway model for adult 3D characters
+2027-01-01T13:52:21Z,thistlegate,0.1.0,,MIT,56750,Proof-Carrying Taint & Receipt Gate: check what an AI agent claims before the user sees it
+2027-01-01T13:54:49Z,pyloco-kakao,0.3.0,killywilly,UNLICENSED,74520,"Async Python client for KakaoTalk LOCO protocol (booking/checkin, chat, media, voice)"
+2027-01-01T13:57:06Z,hc-runtime,0.3.2,si4ai contributors,Apache-2.0,106362,standalone zero-training runtime and hc-artifactd daemon for verified hybrid-classifier bundles
+2027-01-01T13:57:37Z,commitwit,0.1.0,,Apache-2.0,11686324,Verify AI coding agent test claims and sign allowlist-only PR receipts
+2027-01-01T13:57:47Z,tradefloor-mcp-server,0.1.0,Simon Coombes,MIT OR Apache-2.0,4419,"Starts the MCP server for tradefloor, Simon Coombes's open-source market simulator for testing AI trading agents."
+2027-01-01T13:58:33Z,neuroboy-verifiers,1.0.0,NEUROBOY,MIT,25144,"Zero-dependency deterministic math & parser verifiers for AI agents (SEC DCF, Hyperliquid L2/isolated liquidation, XRPL XLS-30 AMM vs CLOB hybrid split, Cargo.lock crates.io parser, Vancomycin AUC24/…"
+2027-01-01T13:58:51Z,nbcart-spec,1.0.0,NEUROBOY,MIT,13145,Open .nbcart v1 AI cartridge manifest specification and constant-time SHA-256 / Ed25519 read-only verifier.
+2027-01-01T14:01:41Z,nativane-canvas,0.2.0,,Apache-2.0,1312860,"A drawing by the application, for Nativane: charts, ratings and diagrams"
+2027-01-01T14:02:24Z,nora-cli,8.0.135,,MIT,168352,"Run Nora on your own computer with Docker, and call her API from the command line"
+2027-01-01T14:02:37Z,anyta,0.0.1,xgboosted,MIT,2378,"Placeholder, not usable yet: candidate new name for pandas-ta-classic. Install pandas-ta-classic instead."
+2027-01-01T14:02:40Z,omnita,0.0.1,xgboosted,MIT,2391,"Placeholder, not usable yet: candidate new name for pandas-ta-classic. Install pandas-ta-classic instead."
+2027-01-01T14:03:54Z,schemashift,0.1.0,Faizan Ali,MIT,16777,Offline JSON-like schema inference and breaking-change detection
+2027-01-01T14:04:11Z,ats-hiring-signals,0.1.0,Everlasting Data Labs,MIT,74226,"Track B2B hiring surges, leadership hires, and tech-stack shifts across Greenhouse, Lever, Ashby, SmartRecruiters, Workable & Recruitee via CLI, Python SDK, SARIF 2.1.0, and GitHub Actions."
+2027-01-01T14:09:04Z,mechfaber-cad-solidcore,2.3.9,Argentron Technologies,LGPL-2.1-only AND Apache-2.0,148084818,"The solidcore CAD kernel for Python, used by mechfaber-build123d"
+2027-01-01T14:11:18Z,rowkite,0.2.1,Yaiphaba189,MIT,167396,"Trace PDF tables back to the page, preserve spans and review extraction offline."
+2027-01-01T14:11:26Z,saltext.rabbitmq,0.1.0,Andru Cherny <a.cherny@rndteam.net>,Apache Software License,115990,"Salt Extension for managing RabbitMQ users, vhosts, policies, plugins, upstreams and clusters"
+2027-01-01T14:11:28Z,pyemt,0.4.0,,BSD-3-Clause,8341785,"NumPy algorithms for evolutionary multitasking, multi-objective optimization and policy search"
+2027-01-01T14:11:43Z,smsafzar,1.0.0,SmsAfzar,LicenseRef-SmsAfzar-SDK,8497,Client for the SmsAfzar REST API v1
+2027-01-01T14:14:32Z,vflite,0.1.0,Quan Wang <quanw@google.com>,Apache-2.0,138532,"Open-source streaming & offline VoiceFilter-Lite for target speaker extraction, multi-user speech enhancement, and modern ASR frontends (JAX/Flax training, zero-JAX ONNX/TFLite deployment)."
+2027-01-01T14:15:19Z,zcoer-ty-practicals,1.0.0,toeeshchaudhary,MIT,196258,Interactive CLI that gives you the code for ZCOER TY B.Tech Computer practicals
+2027-01-01T14:15:58Z,fabric-spark-advisor,0.3.0,rabinjais7,MIT,127687,"Simple, read-only PySpark and Delta Lake optimization advisor tailored for Microsoft Fabric and standard Spark runtimes."
+2027-01-01T14:16:41Z,secondpass,0.2.0,Rehan Haider,"MIT License Copyright (c) 2026 AmazingDude Permission is hereby granted, free of charge, to any per…",329229,Executable code-review memory and policy guardrails for AI coding agents and PRs
+2027-01-01T14:17:15Z,distribution-estimator,0.1.0,Saito Tsutomu,Apache-2.0,38138,数値データから確率分布を推定するツール
+2027-01-01T14:17:49Z,structveil,0.1.0,Faizan Ali,MIT,17638,"Path-aware redaction for Python mappings, sequences, and telemetry payloads"
+2027-01-01T14:18:14Z,gigakv,0.5.0,Dario Albers,Apache-2.0,579048,"GigaKV: training-free 2-5 bit paged KV-cache compression for stock vLLM V1 (giga_4b4b, giga_5b5b, FP8-MMA decode, absorbed value rotation, and full manifold_kv compatibility)"
