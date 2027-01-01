@@ -1,0 +1,39 @@
+created_at,package,version,author,license,size,summary
+2027-01-01T09:19:29Z,polars-pipe-sql,0.1.0,,MIT,23177,Pipe syntax (|>) for Polars SQL
+2027-01-01T09:20:05Z,depth-pruning,0.7.0,Westbound AI <contact@westboundai.org>,Apache-2.0,570940,Model-agnostic depth pruning for PyTorch
+2027-01-01T09:20:24Z,aiimageto3d-mesh-pycli,1.0.0,Alex Carter <chinesetonegym@gmail.com>,MIT,10595,Generate gltf-transform inspection and Draco compression commands for 3D GLB/STL meshes (companion CLI for AI Image to 3D)
+2027-01-01T09:20:31Z,audiocleaner-lufs-pycli,1.0.0,Alex Carter <chinesetonegym@gmail.com>,MIT,10489,Generate ready-to-run FFmpeg EBU R128 loudness (-16/-14 LUFS) and 48kHz voice cleanup commands (companion CLI for AudioCleaner)
+2027-01-01T09:20:38Z,fiximage-exif-pycli,1.0.0,Alex Carter <chinesetonegym@gmail.com>,MIT,10550,"Generate ImageMagick batch resolution, color profile, and EXIF orientation check commands before AI photo repair (companion CLI for FixImage)"
+2027-01-01T09:20:46Z,lyricslab-lrc-pycli,1.0.0,Alex Carter <chinesetonegym@gmail.com>,MIT,10477,Convert timestamped .LRC lyric files into .SRT video subtitles cleanly in Node.js (companion CLI for LyricsLab)
+2027-01-01T09:23:13Z,assistent,0.2.0,aleksmir-dev,MIT,563709,assistent — бесплатная библиотека ИИ-ассистента (MIT): модули платформы assistent-ai.ru для neurocad-dev.
+2027-01-01T09:24:02Z,lunorbit,0.86.0,"""Luna Space Ltd."" <info@lunaspace.eu>",MPL-2.0,78890024,"lunorbit, next-gen flight dynamics: propagation with derivatives, orbit determination from GNSS fixes, CCSDS OEM products"
+2027-01-01T09:27:24Z,forge-orm,0.1.11,Athul Nandaswaroop,MIT,6476,"Forge ORM for Python — Pydantic models, sync and async queries, database migrations and a FastAPI admin board"
+2027-01-01T09:27:34Z,prewarn,0.5.0,RepoIntel Contributors,MIT,274919,Prewarn: Know what breaks before it does. Warns early. Stops the risky stuff.
+2027-01-01T09:32:11Z,voxerase-audio-provenance,1.0.0,Amine (VoxErase / ABT Commerce LLC),MIT,24757,"Zero-dependency Python CLI for C2PA/JUMBF audio container inspection, ITU-R BS.1770-4 LUFS, 16 kHz Nyquist cutoffs, OBS noise-gate chops, and 6-gate Audible ACX checks."
+2027-01-01T09:33:45Z,airflow-provider-bedrock-observability,0.2.0,Haravind Rajula <haravind.rajula18@gmail.com>,Apache-2.0,49365,"Apache Airflow provider that records every Amazon Bedrock request made inside a DAG task, including SDK retries, back-off time, throttling, cache tokens and cost."
+2027-01-01T09:40:21Z,askshlok,0.1.0,AskShlok,MIT,22151,Client for the free AskShlok API: Hindu texts with their translations and commentaries.
+2027-01-01T09:40:38Z,gitrun-desktop,0.4.0,,MIT,7743,Download GitRun installers and verify release checksums
+2027-01-01T09:42:16Z,magix-sketchup-mcp,0.16.1,"""Alexander V. Zinin"" <mail@zinin.ru>",MIT,281170,Sketchup integration through Model Context Protocol
+2027-01-01T09:47:27Z,fastapi-routelens,0.1.0,Nadav Avisar,MIT,359997,"Explore FastAPI's declared dependency graph with an interactive, self-contained dashboard."
+2027-01-01T09:48:00Z,tojikit,0.1.0,,MIT,171072,"Create a backend you own, with login built in."
+2027-01-01T09:48:40Z,sods,0.2.0,SODS contributors,GPL-3.0-or-later,502686,"SOftware Distribution System: a Guix-shaped, Python-implemented derivation system"
+2027-01-01T09:49:12Z,winslow-django,0.1.0,Can Bascil,MIT,28196,"Winslow sessions, batches and task results in Postgres, through the Django ORM"
+2027-01-01T09:49:27Z,pyoptc,0.1.0,"Saurav Kumar (@cyberhavik), Axiurgy Contributors",Apache-2.0,7761421,Python Optimizing Compiler by Axiurgy (initiated by IDevSec) - Cross-platform Rust + Cranelift native compilation layer for the Python ecosystem
+2027-01-01T09:51:48Z,syncrag,1.0.0,Sambhav Dwivedi,Apache-2.0,5741330,Incremental RAG indexing: re-embed only what changed.
+2027-01-01T09:53:41Z,office-proof-mcp,0.1.1,Balanov.PRO,MIT,146277,"Local-first MCP server that creates, edits and proves Microsoft Office files."
+2027-01-01T09:59:03Z,aa-api-client,1.0.0,,MIT,14065,Client for the Audience Acuity API.
+2027-01-01T10:01:42Z,comanda,0.1.0,aleksmir <aleksmir@list.ru>,MIT,1700002,"«Команда» — площадка видео-конференц-связи (VKS): вебинары, запись, Jitsi Meet"
+2027-01-01T10:03:12Z,wisemem,1.1.0,Artur Schaback,MIT,468041,"Wise Memory — Self-Improvement Memory: zero-dependency, harness-agnostic experiment & automatic model-switch memory layer for coding agents (after arXiv:2611.18856)"
+2027-01-01T10:03:45Z,atmos-studio,0.1.1,Huiyeol Lee,MIT,11285573,ATMOS — Scriptable OpenGL and Blender Cycles studio for atomistic and crystal visualization
+2027-01-01T10:03:47Z,swiss-weather-api,1.0.0,Swiss Weather Contributors,MIT,22108,Async Python client for MeteoSwiss Open Government Data (SwissMetNet) and localized Swiss PLZ weather forecasts
+2027-01-01T10:05:04Z,shaded-jar-audit,0.1.0,Rootweave,MIT,47785,"Finds the Maven dependencies shaded (copied and relocated) into fat JARs, which metadata-based scanners miss, with their versions and known vulnerabilities"
+2027-01-01T10:08:58Z,trailmix,0.1.0rc0,Valentin Calomme,MIT,50655,"A seekable, invertible pseudorandom permutation: random order without a stored list."
+2027-01-01T10:10:48Z,skein-drivers-files,0.3.4,iRaven,Apache-2.0,45405,The files driver.
+2027-01-01T10:10:49Z,skein-drivers-model,0.5.0,iRaven,Apache-2.0,92300,The model driver.
+2027-01-01T10:10:50Z,skein-drivers-openapi,0.9.0,iRaven,Apache-2.0,107369,"Make a driver from the OpenAPI description of a service, and the base class of such drivers."
+2027-01-01T10:10:51Z,skein-drivers-search,0.3.4,iRaven,Apache-2.0,31413,The search driver.
+2027-01-01T10:10:55Z,tracecarbon-otel,0.2.0,TraceCarbon contributors,Apache-2.0,10288418,"Connect OpenTelemetry traces with transparent, standards-aligned energy and carbon evidence."
+2027-01-01T10:15:28Z,fanamespliter,0.1.0,,MIT,361417,"Lightweight, dependency-free splitter for Persian full names (first name / last name)"
+2027-01-01T10:16:20Z,xxautoenv,0.1.0,,MIT,43156,Local deployment nodes for native SpiffWorkflow graphs
+2027-01-01T10:17:10Z,myctx-guard,1.0.8,spec2code <spec2code@gmail.com>,,366001,A harness to guard and help development when working with agents
+2027-01-01T10:19:48Z,ohlryn,0.1.0a1,zeroam,LicenseRef-Ohlryn-AGPL-3.0-Strategy-Exception,3521534,A trading framework for strategy research and live trading
