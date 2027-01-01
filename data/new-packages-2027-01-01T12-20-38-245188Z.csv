@@ -1,0 +1,31 @@
+created_at,package,version,author,license,size,summary
+2027-01-01T11:19:25Z,beton,0.1.0,,MIT,8087492,"A private, configurable daily journal that runs on your own computer."
+2027-01-01T11:21:27Z,sentry-tikv-nodestore,0.7.1,,MIT,3741512,Sentry NodeStorage backend for TiKV RawKV with a native PyO3 client
+2027-01-01T11:23:51Z,mowa-agent-framework,0.1.0,Bruce Gardiner (ScrAtcH),Apache-2.0,30035,MO·WA profile for Microsoft Agent Framework
+2027-01-01T11:29:06Z,futurecut,0.4.4,AmirHosein Mirzanejad,MIT,72906,Your features saw the future. Cut it out. Causality-first data-leakage audit for signal & ML code.
+2027-01-01T11:31:26Z,minimindslab-integer-interval-merge,0.1.0,,MIT,8949,Merge overlapping or touching half-open integer intervals.
+2027-01-01T11:32:32Z,uat-sdk,2027.101.0,,MIT OR Apache-2.0,28554031,"Async Python bindings for UAT on Linux, macOS and Windows"
+2027-01-01T11:37:00Z,fntune,0.0.1,"""fntune, Inc."" <hi@fntune.ai>",Apache-2.0,12673,fntune — open-source durable workflows for AI agents you can edit mid-flight
+2027-01-01T11:39:09Z,fragify,1.0.0,Fragify,MIT,103008,"Official Python SDK for the Fragify API: buy Telegram Stars, Premium, NFT gifts, giveaways and Ads balance on Fragment, send Telegram gifts and transfer TON."
+2027-01-01T11:45:18Z,cbes,0.1.0,Imaaann,,13454,Clustering-Based Expert Selection for Dynamic Ensemble Selection
+2027-01-01T11:45:28Z,mirrorlake,0.0.3,Dimitris Traskas,Apache-2.0,33756,"Test Databricks SDK workflows offline with isolated, in-memory workspaces."
+2027-01-01T11:46:31Z,puc-cli,0.4.0,,MIT,8916980,PvZ's Ultimate Calculator
+2027-01-01T11:47:39Z,llmcarpool,0.1.0,Pratik kodag,Apache-2.0,78585,"A small LLM inference engine with continuous batching, a live dashboard and an MCP server, built from scratch on PyTorch."
+2027-01-01T11:51:16Z,askcrawl-mcp,0.1.2,AskCrawl <support@askcrawl.com>,MIT,32351,Official Python stdio bridge to AskCrawl’s hosted MCP server. AskCrawl 官方 Python MCP 桥接程序，可查豆包、元宝、DeepSeek 等平台的回答、来源与分享凭证。
+2027-01-01T11:53:04Z,cityrings,1.0.0,abdelaalimouid,MIT,5718621,Map posters that show how your city grew: every street coloured by the year its area was first built up.
+2027-01-01T11:54:03Z,re-harness,0.1.0,Junaid Hassan,MIT,116680,"A minimal, extensible agent harness for research and production."
+2027-01-01T11:54:05Z,dex-connector-chukou1,0.1.0,,MIT,84051,Chukou1 connector for Dex Flows
+2027-01-01T11:54:58Z,veriprep,0.1.0,,Apache-2.0,120752,"Local, single-input extraction and page checks over CLI and stdio MCP"
+2027-01-01T11:55:25Z,sla-ucb,0.2.0,"Song Lai, Shunyu Yao, Ji Cheng",MIT,41880,Retargetable LLM routing under request-level outcome constraints
+2027-01-01T11:55:45Z,kelvost,0.1.0,Hungyu Lin,GPL-3.0-or-later,138552,Find privilege escalation paths from one HashiCorp Vault or OpenBao token
+2027-01-01T11:56:14Z,bamdude-tunnel,2026.12.2.1,Valeriy V. Pushkar,Apache-2.0,53748046,A Cloudflare Tunnel client that can reach BamDude on this machine and nothing else
+2027-01-01T12:03:52Z,mcp-http-probe,0.1.1,Everlasting Data Labs <11703100+cuhuuhoang@users.noreply.github.com>,MIT,34329,"Zero-dependency CLI and GitHub Action to probe MCP Streamable HTTP (/mcp) endpoints, lint tool JSON Schemas (Draft 2020-12), measure latency, and emit SARIF 2.1.0 or mcp.json snippets"
+2027-01-01T12:04:02Z,ai-crawler-audit,0.1.1,Everlasting Data Labs <11703100+cuhuuhoang@users.noreply.github.com>,MIT,31490,"Zero-dependency CLI and GitHub Action to audit robots.txt AI-crawler access (GPTBot, ClaudeBot, PerplexityBot), validate /llms.txt (llmstxt.org), and measure HTML-to-Markdown token bloat"
+2027-01-01T12:06:46Z,plurex,0.11.0,Plurex Technologies Ltd,Apache-2.0,182742,The Python client of the Plurex SDK: one trading API for many exchanges and brokers.
+2027-01-01T12:07:54Z,pytest-context,0.3.2,Ruchir Chawdhry,MIT,136845,"Failure-first, agent-oriented pytest diagnostics"
+2027-01-01T12:11:03Z,pythoc-runtime,0.0.1,,MIT,322460,"Run PythoC tasks from Python with futures, asyncio and parallel loops"
+2027-01-01T12:12:58Z,corp,0.0.1,"Zabiullah Khan, Syeda Zoya, Juveria Talha, Insiya Maryam, Raju Kumar Allam, Sasi Kumar A",GPL-3.0-or-later,284716,"Self-hosted workplace messaging, requests and announcements."
+2027-01-01T12:17:08Z,duoplus-market-notes,0.1.0,Ethan Zhang,MIT,9332,Field notes and cost helpers for running several small cross-border storefronts with isolated device environments
+2027-01-01T12:19:54Z,moat-audio-radio,0.0.4,Matthias Urlichs <matthias@urlichs.de>,,31932,A gesture-controlled radio for Music Assistant
+2027-01-01T12:20:03Z,openai-agents-grafomem,0.1.0,"""Ulissy s.r.l."" <hello@grafomem.com>",Apache-2.0,14485,Signed erasure receipts for OpenAI Agents SDK sessions
+2027-01-01T12:20:07Z,moat-audio-radio-front,0.0.1,Matthias Urlichs <matthias@urlichs.de>,,10762,"The front-end of the gesture-controlled radio, on a host"
