@@ -1,0 +1,74 @@
+created_at,package,version,author,license,size,summary
+2027-01-01T01:19:39Z,lasthuman-canary,0.1.1,Foundation LastHuman,Apache-2.0,1173154,"Find out whether a model has seen your test set: marked copies, sealed test sets and contamination tests with exact statistics."
+2027-01-01T01:20:03Z,skillpack-diff,1.0.0,Abdallah Mosulhy,MIT,25316,Compare files reachable from SKILL.md with an installed directory or ZIP
+2027-01-01T01:20:08Z,chunktrail,1.0.0,Abdallah Mosulhy,MIT,22492,Check repeated RAG chunk offsets across every feasible ordered alignment
+2027-01-01T01:21:52Z,marketbar-guard,0.1.1,,MIT,21681,Dependency-free OHLCV data validation and point-in-time checks for market research.
+2027-01-01T01:24:21Z,DynamicsX,1.0.0,Xavier Clemente García Cevallos,MIT,192721,"Molecular dynamics preparation and post-processing for any engine (GROMACS, NAMD, AMBER, OpenMM, CHARMM), powered by MDAnalysis"
+2027-01-01T01:24:27Z,lasthuman-evidence,0.1.1,Foundation LastHuman,Apache-2.0,1295983,"Proof of what an AI agent did: a tamper-evident log, receipts for one action, deletion with proof and witnesses."
+2027-01-01T01:24:51Z,smelt-doc,1.0.3,mhdztr <zakkithoriq@gmail.com>,,18596145,"Melt any document into any other: single-binary Rust document converter CLI, TUI, and local studio"
+2027-01-01T01:26:51Z,swarmauri_measurement_embeddinglatency,0.1.0,Jacob Stewart,Apache-2.0,19484,Measure elapsed milliseconds for embedding.
+2027-01-01T01:26:54Z,swarmauri_measurement_distinctimagecount,0.1.0,Jacob Stewart,Apache-2.0,19917,Count distinct canonical rendered pixel digests.
+2027-01-01T01:27:07Z,swarmauri_measurement_detectionconfidence,0.1.0,Jacob Stewart,Apache-2.0,19603,Average absolute normalized vote margins within a detection.
+2027-01-01T01:27:46Z,gaslang,0.7.0,"Pajar Hidayat (Marko), XDIRGA LABS",MIT,75094,GasLang: bahasa pemrograman Indonesia santai
+2027-01-01T01:28:26Z,lasthuman-forget,0.1.1,Foundation LastHuman,Apache-2.0,1194812,"Check whether an AI agent really forgot what it was asked to delete, in files, databases, backups and vectors, and that it stays gone."
+2027-01-01T01:29:29Z,swarmauri_measurement_errorcorrectionrate,0.1.0,Jacob Stewart,Apache-2.0,19831,Measure the share of initially wrong symbols restored by decoding.
+2027-01-01T01:29:30Z,swarmauri_measurement_exportstrongcoverage,0.1.0,Jacob Stewart,Apache-2.0,19896,Measure strong overlay coverage after matched export.
+2027-01-01T01:30:33Z,swarmauri_measurement_extractionlatency,0.1.0,Jacob Stewart,Apache-2.0,19508,Measure elapsed milliseconds for extraction.
+2027-01-01T01:31:32Z,lasthuman-leak,0.1.1,Foundation LastHuman,Apache-2.0,1162785,"Measure how much of its training data a fine-tuned model gives back: planted secrets, repeated tries and a lower bound on epsilon."
+2027-01-01T01:32:40Z,swarmauri_measurement_failurecount,0.1.0,Jacob Stewart,Apache-2.0,19214,Count unsuccessful boolean observations.
+2027-01-01T01:32:55Z,swarmauri_measurement_falsepositiveconfidence,0.1.0,Jacob Stewart,Apache-2.0,20054,Compute exact binomial confidence limits for false detections.
+2027-01-01T01:33:40Z,swarmauri_measurement_incorrectpayloadrate,0.1.0,Jacob Stewart,Apache-2.0,19663,Count incorrect nonmissing IDs as a fraction of all trials.
+2027-01-01T01:36:02Z,swarmauri_measurement_lpips,0.1.0,Jacob Stewart,Apache-2.0,20388,Measure learned perceptual distance with SqueezeNet LPIPS v0.1.
+2027-01-01T01:36:03Z,swarmauri_measurement_maximumrecoverablepayload,0.1.0,Jacob Stewart,Apache-2.0,20157,Find the largest tested bit length meeting a recovery threshold.
+2027-01-01T01:36:17Z,swarmauri_measurement_issuerverificationrate,0.1.0,Jacob Stewart,Apache-2.0,19737,Measure correct issuer decisions against expected issuer policies.
+2027-01-01T01:37:34Z,lasthuman-oversight,0.1.1,Foundation LastHuman,Apache-2.0,1082244,"Measure whether the people who approve an AI agent's actions catch mistakes, with planted test items that never run."
+2027-01-01T01:38:40Z,swarmauri_measurement_missrate,0.1.0,Jacob Stewart,Apache-2.0,19165,Measure the fraction of marked trials with no decoded ID.
+2027-01-01T01:38:42Z,swarmauri_measurement_noisesurvival,0.1.0,Jacob Stewart,Apache-2.0,20037,Measure exact ID recovery after additive Gaussian noise.
+2027-01-01T01:38:54Z,swarmauri_measurement_msssim,0.1.0,Jacob Stewart,Apache-2.0,19910,Measure five-scale structural similarity with Gaussian windows.
+2027-01-01T01:39:02Z,badcad,0.2.2,wrongbad,MIT,241752,Pythonic CSG CAD with live Jupyter previews. API: python -m badcad.docs --short
+2027-01-01T01:39:19Z,helixforge,1.0.0,TekLot,Apache-2.0,145456,Pythonic hardware abstraction and deterministic simulation for .NET's HelixForge concepts
+2027-01-01T01:40:26Z,lasthuman-permit,0.1.1,Foundation LastHuman,Apache-2.0,1482767,"Compare what an AI agent may do with what it did, rate the risk and propose a minimal policy, tested on past sessions."
+2027-01-01T01:41:15Z,swarmauri_measurement_percentile,0.1.0,Jacob Stewart,Apache-2.0,19247,Measure a linearly interpolated percentile.
+2027-01-01T01:41:24Z,swarmauri_measurement_opacityconsistency,0.1.0,Jacob Stewart,Apache-2.0,19698,Measure agreement between target and observed alpha levels.
+2027-01-01T01:41:27Z,skill-or-skip,0.1.0,Kirk Clarke,MIT,88616,"Test AI skills before you install them: a safety scan, then a blind test with and without the skill."
+2027-01-01T01:41:40Z,swarmauri_measurement_ocrreadability,0.1.0,Jacob Stewart,Apache-2.0,19783,Score OCR transcription against the intended text by edit distance.
+2027-01-01T01:42:47Z,lasthuman-redteam,0.1.1,Foundation LastHuman,Apache-2.0,1183019,"Measure how easily an AI agent is turned against its user: prompt injection in five languages, judged by rules, not by a model."
+2027-01-01T01:44:07Z,swarmauri_measurement_perspectivesurvival,0.1.0,Jacob Stewart,Apache-2.0,20065,Measure exact ID recovery after perspective distortion.
+2027-01-01T01:44:28Z,swarmauri_measurement_placementaccuracy,0.1.0,Jacob Stewart,Apache-2.0,19762,Compute intersection over union for expected and observed mark bounds.
+2027-01-01T01:44:35Z,swarmauri_measurement_peakmemory,0.1.0,Jacob Stewart,Apache-2.0,19238,Measure the maximum observed memory consumption in bytes.
+2027-01-01T01:45:01Z,sici-client,0.3.0,D-SICI,Apache-2.0,19935,Opt-in request monitoring for FastAPI and ASGI
+2027-01-01T01:45:14Z,lasthuman-swarm,0.1.1,Foundation LastHuman,Apache-2.0,1362479,"Find out how far one poisoned input can travel between your AI agents, and where guards stop it. Checks A2A cards and MCP tools too."
+2027-01-01T01:46:45Z,swarmauri_measurement_regionalcoverage,0.1.0,Jacob Stewart,Apache-2.0,19945,Measure the proportion of image regions touched by a mark.
+2027-01-01T01:46:47Z,swarmauri_measurement_repeatability,0.1.0,Jacob Stewart,Apache-2.0,19468,Measure exact agreement of repeated runs with an initial result.
+2027-01-01T01:46:58Z,swarmauri_measurement_renderinglatency,0.1.0,Jacob Stewart,Apache-2.0,19497,Measure elapsed milliseconds for visible rendering.
+2027-01-01T01:47:38Z,lasthuman-verify,0.1.1,Foundation LastHuman,Apache-2.0,1347620,"Check every quotation and number in an AI answer against its sources: value, place and arithmetic. Rules, not a model."
+2027-01-01T01:49:28Z,swarmauri_measurement_rotationsurvival,0.1.0,Jacob Stewart,Apache-2.0,19856,Measure exact ID recovery after arbitrary-angle rotation.
+2027-01-01T01:49:33Z,swarmauri_measurement_rocauc,0.1.0,Jacob Stewart,Apache-2.0,19486,Measure ranking performance using tie-adjusted ROC area.
+2027-01-01T01:49:45Z,swarmauri_measurement_screenshotsurvival,0.1.0,Jacob Stewart,Apache-2.0,20124,Measure exact ID recovery after screen capture.
+2027-01-01T01:49:56Z,lasthuman-skills,0.1.1,Foundation LastHuman,Apache-2.0,1230344,"Agent Skills for security reviews of AI agent systems, with the evidence of every finding checked and the gaps listed."
+2027-01-01T01:51:22Z,openai-agents-gmicloud,0.1.0,Ashish Soni,MIT,72231,OpenAI Agents SDK provider for GMI Cloud Inference Engine and GMI Router (/autoroute)
+2027-01-01T01:51:50Z,smolagents-gmicloud,0.1.0,Ashish Soni,MIT,68133,Hugging Face smolagents model providers for GMI Cloud Inference Engine and GMI Router.
+2027-01-01T01:52:14Z,swarmauri_measurement_signatureverificationrate,0.1.0,Jacob Stewart,Apache-2.0,19686,Measure the share of genuine records passing signature verification.
+2027-01-01T01:52:15Z,swarmauri_measurement_symbolerrorrate,0.1.0,Jacob Stewart,Apache-2.0,19577,Measure incorrect byte symbols per compared byte.
+2027-01-01T01:52:27Z,swarmauri_measurement_successcount,0.1.0,Jacob Stewart,Apache-2.0,19193,Count successful boolean observations.
+2027-01-01T01:54:49Z,swarmauri_measurement_tileuniformity,0.1.0,Jacob Stewart,Apache-2.0,20059,Measure equality of coverage across a tile grid.
+2027-01-01T01:54:50Z,swarmauri_measurement_tamperdetectionrate,0.1.0,Jacob Stewart,Apache-2.0,19561,Measure the fraction of altered records rejected by verification.
+2027-01-01T01:54:51Z,swarmauri_measurement_watermark,0.1.0,Jacob Stewart,Apache-2.0,21472,"Measure exact watermark recovery, false detections and RGB image fidelity."
+2027-01-01T01:55:55Z,dataforge-ml-client,0.3.0,Zikrullah Faizan,MIT,15378,Lightweight Python client and CLI for DataForge ML benchmark inference
+2027-01-01T01:56:39Z,molprops,0.1.0,Andrea Giuseppe Landella,LicenseRef-PolyForm-Strict-1.0.0,98632,Quick property estimator: databank values and group-contribution estimates from a SMILES string
+2027-01-01T01:57:29Z,meshferry,0.1.0,Scott Sibole,Apache-2.0,116349,"Slim, typed mesh file translation (Gmsh, VTU/VTP, Abaqus .inp, MED, STL, PLY, OBJ) for finite element work, FEBio in particular."
+2027-01-01T02:00:41Z,py-telegram-bot-creator,0.1.0,ropydev,"MIT License Copyright (c) 2026 Ronald Bello Permission is hereby granted, free of charge, to any pe…",397379,A simple Python library for creating Telegram bots
+2027-01-01T02:01:27Z,ukrainebuilders-mcp,1.0.0,,MIT,4186,"Local MCP bridge to Ukraine Builders: Ukraine reconstruction tenders, contracts and companies (free, no API key)."
+2027-01-01T02:03:43Z,homeespressoplan-mcp,1.0.0,,MIT,8822,"MCP server for HomeEspressoPlan — home espresso setup planning: equipment dimensions, cabinet fit, 54mm/58mm compatibility, budget split and worked cases, with dated reference prices and sources."
+2027-01-01T02:03:48Z,craftsellergear-mcp,1.0.0,,MIT,9207,"MCP server for CraftSellerGear — sticker-seller production economics: printer/cutter equipment, per-unit cost, equipment payback vs outsourcing and worked cases, with dated reference prices and sourc…"
+2027-01-01T02:04:20Z,u2pctl,0.1.0a1,Josh Bailey,Apache-2.0,269071,"Manage 1541 Ultimate-II+ cartridges over Ethernet: discovery, configuration, files, drives and firmware staging"
+2027-01-01T02:06:03Z,dayo,0.0.1,,,1912,Command line tool for Tallyman. Early development.
+2027-01-01T02:07:35Z,hexagon-agent-sdk,0.3.0,Mikhail,Apache-2.0,64067,Python client for the Hexagon Agent API
+2027-01-01T02:14:37Z,swarmauri_measurement_watermarklatency,0.1.0,Jacob Stewart,Apache-2.0,19505,Measure elapsed milliseconds for a complete watermark operation.
+2027-01-01T02:14:53Z,swarmauri_measurement_watermarkcontrast,0.1.0,Jacob Stewart,Apache-2.0,19964,Measure local luminance contrast between marked pixels and their clean counterparts.
+2027-01-01T02:15:10Z,swarmauri_measurement_watermarkretention,0.1.0,Jacob Stewart,Apache-2.0,20027,Measure which fraction of altered pixels remains inside a crop.
+2027-01-01T02:17:17Z,modeva-tfm-core,0.1.3,Agus Sudjianto,LicenseRef-PolyForm-Internal-Use-1.0.0,25350148,"Interpretable modeling, explanations, weakness detection and uncertainty with tabular and time-series foundation models (Core edition with usage limits; free for internal use)"
+2027-01-01T02:17:18Z,serpbase,0.1.0,SerpBase <support@serpbase.dev>,MIT,4315,"Official Python SDK for SerpBase — Real-Time Google Search, AI Mode, Amazon, YouTube & Web Scraping SERP JSON API"
+2027-01-01T02:17:32Z,swarmauri_skill_image_verification,0.1.0,Jacob Stewart,Apache-2.0,20230,Package the Agent Skill for verifying image signatures with VerifyImageTool.
+2027-01-01T02:17:41Z,swarmauri_message_question,0.1.0,Jacob Stewart,Apache-2.0,22546,"A structured question with a correlation ID, choices and a response schema."
+2027-01-01T02:17:45Z,swarmauri_message_answer,0.1.0,Jacob Stewart,Apache-2.0,22233,A user response linked to a structured question by its correlation ID.
