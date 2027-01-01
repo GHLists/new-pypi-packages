@@ -1,0 +1,72 @@
+created_at,package,version,author,license,size,summary
+2026-12-31T23:25:10Z,bb-research-contracts,0.1.0,,MIT,23205,Versioned data contracts for reproducible AI experiments
+2026-12-31T23:25:39Z,bb-research-bench,0.1.0,,MIT,11012,Intervals and paired comparisons for AI benchmarks
+2026-12-31T23:26:01Z,scheduley,0.0.1,Scheduley,MIT,5582,Early preview of the Python package for Scheduley.
+2026-12-31T23:30:29Z,phlo-airflow,0.0.0,phlo Team <team@phlo.dev>,AGPL-3.0-or-later,1227,"Holds the place of phlo-airflow, whose first release comes with the next phlo release"
+2026-12-31T23:31:48Z,phlo-bigquery,0.0.0,phlo Team <team@phlo.dev>,AGPL-3.0-or-later,1238,"Holds the place of phlo-bigquery, whose first release comes with the next phlo release"
+2026-12-31T23:31:49Z,phlo-azure,0.0.0,phlo Team <team@phlo.dev>,AGPL-3.0-or-later,1207,"Holds the place of phlo-azure, whose first release comes with the next phlo release"
+2026-12-31T23:31:49Z,phlo-databricks,0.0.0,phlo Team <team@phlo.dev>,AGPL-3.0-or-later,1254,"Holds the place of phlo-databricks, whose first release comes with the next phlo release"
+2026-12-31T23:32:41Z,phlo-dbos,0.0.0,phlo Team <team@phlo.dev>,AGPL-3.0-or-later,1198,"Holds the place of phlo-dbos, whose first release comes with the next phlo release"
+2026-12-31T23:32:42Z,phlo-gcs,0.0.0,phlo Team <team@phlo.dev>,AGPL-3.0-or-later,1188,"Holds the place of phlo-gcs, whose first release comes with the next phlo release"
+2026-12-31T23:32:42Z,phlo-github,0.0.0,phlo Team <team@phlo.dev>,AGPL-3.0-or-later,1214,"Holds the place of phlo-github, whose first release comes with the next phlo release"
+2026-12-31T23:33:25Z,phlo-monitor,0.0.0,phlo Team <team@phlo.dev>,AGPL-3.0-or-later,1228,"Holds the place of phlo-monitor, whose first release comes with the next phlo release"
+2026-12-31T23:33:29Z,phlo-reports,0.0.0,phlo Team <team@phlo.dev>,AGPL-3.0-or-later,1226,"Holds the place of phlo-reports, whose first release comes with the next phlo release"
+2026-12-31T23:33:41Z,picobo,0.4.1.0,R. Sala,MIT,37196972,"picoBO — a small, fast C/LAPACK engine for Bayesian optimization"
+2026-12-31T23:33:42Z,phlo-jira,0.0.0,phlo Team <team@phlo.dev>,AGPL-3.0-or-later,1199,"Holds the place of phlo-jira, whose first release comes with the next phlo release"
+2026-12-31T23:34:27Z,phlo-seaweedfs,0.0.0,phlo Team <team@phlo.dev>,AGPL-3.0-or-later,1246,"Holds the place of phlo-seaweedfs, whose first release comes with the next phlo release"
+2026-12-31T23:34:28Z,phlo-s3,0.0.0,phlo Team <team@phlo.dev>,AGPL-3.0-or-later,1176,"Holds the place of phlo-s3, whose first release comes with the next phlo release"
+2026-12-31T23:34:30Z,phlo-snowflake,0.0.0,phlo Team <team@phlo.dev>,AGPL-3.0-or-later,1246,"Holds the place of phlo-snowflake, whose first release comes with the next phlo release"
+2026-12-31T23:34:58Z,phlo-stencil,0.0.0,phlo Team <team@phlo.dev>,AGPL-3.0-or-later,1227,"Holds the place of phlo-stencil, whose first release comes with the next phlo release"
+2026-12-31T23:35:09Z,biton,0.1.0,Biton contributors,MIT,343188,"Computational optics with explicit SI sampling, optical adjoints, and built-in physics self-checks"
+2026-12-31T23:35:37Z,ovos-skill-funny-faces,0.1.0a2,emkay-voice,Apache-2.0,193064,"The face on the screen shows its faces, one at a time, with a dry remark for each, and a game of guessing them. Made for Emkay, works on any OpenVoiceOS"
+2026-12-31T23:37:27Z,swarmauri_measurement_watermarkcoverage,0.1.0,Jacob Stewart,Apache-2.0,19799,Measure the fraction of RGB pixels changed by an overlay.
+2026-12-31T23:37:40Z,swarmauri_measurement_strongcoverage,0.1.0,Jacob Stewart,Apache-2.0,19719,Measure the fraction of pixels changed by at least 16 RGB levels.
+2026-12-31T23:38:02Z,qodalis-server-plugin-databases,3.5.0,Nicolae Lupei <nicolae.lupei@qodalis.com>,MIT,386230,"Databases for Qodalis CLI servers — stats (size, connections, load, largest tables) and versioned schema migrations of PostgreSQL, MySQL, SQL Server and SQLite, with history, API, terminal and MCP"
+2026-12-31T23:38:09Z,qodalis-server-plugin-content,3.5.0,Nicolae Lupei <nicolae.lupei@qodalis.com>,MIT,552742,"Content for Qodalis CLI servers — articles and news links with slugs, scheduling, categories, tags and revisions, feed importers, moderated comments, a public API with RSS/Atom feeds and a sitemap, t…"
+2026-12-31T23:38:10Z,swarmauri_reflection,0.1.0,Jacob Stewart,Apache-2.0,40563,Inspect Python objects and method signatures for SDK integrations.
+2026-12-31T23:38:21Z,qodalis-server-plugin-site,3.5.0,Nicolae Lupei <nicolae.lupei@qodalis.com>,MIT,8265069,"Site builder for Qodalis CLI servers: block-based pages, menus, forms and media, validated and published as static files"
+2026-12-31T23:38:29Z,qodalis-server-plugin-reports,3.5.0,Nicolae Lupei <nicolae.lupei@qodalis.com>,MIT,1365262,"Reports for Qodalis CLI servers: define a report once (datasets, parameters, charts, tables), view it in the Console, export it as CSV, JSON, HTML or SVG and send it on a schedule"
+2026-12-31T23:40:30Z,swarmauri_schemaconverter_tool,0.1.0,Jacob Stewart,Apache-2.0,18289,"Describe a Swarmauri tool with a name, description and JSON Schema parameters."
+2026-12-31T23:40:38Z,swarmauri_toolexecutor_default,0.1.0,Jacob Stewart,Apache-2.0,29362,A tool executor with synchronous and asynchronous dispatch and execution policy checks.
+2026-12-31T23:40:43Z,swarmauri_authoritystrategy_broker,0.1.0,Jacob Stewart,Apache-2.0,21937,Acquire delegated credentials through a remote authorization broker.
+2026-12-31T23:43:14Z,swarmauri_conversation_default,0.1.0,Jacob Stewart,Apache-2.0,21926,Store an ordered conversation history in memory.
+2026-12-31T23:43:21Z,swarmauri_schemaconverter_chatcompletions,0.1.0,Jacob Stewart,Apache-2.0,20094,Encode a tool as a Chat Completions function declaration.
+2026-12-31T23:43:23Z,nalogx,0.1.1,,GPL-3.0-only,97240,Асинхронный клиент для веб-кабинета «Мой налог»
+2026-12-31T23:43:43Z,swarmauri_authoritystrategy_workload,0.1.0,Jacob Stewart,Apache-2.0,19486,Issue workload credentials under explicit service permissions.
+2026-12-31T23:46:00Z,swarmauri_conversation_sessioncache,0.1.0,Jacob Stewart,Apache-2.0,28284,Track a conversation session separately from its retained history.
+2026-12-31T23:46:02Z,swarmauri_conversation_maxsize,0.1.0,Jacob Stewart,Apache-2.0,22627,Limit conversation history to the configured message count.
+2026-12-31T23:46:04Z,swarmauri_conversation_maxsystemcontext,0.1.0,Jacob Stewart,Apache-2.0,29165,Reserve system context while trimming conversation history.
+2026-12-31T23:48:29Z,swarmauri_evaluator_watermark_composite,0.1.0,Jacob Stewart,Apache-2.0,19947,Combine watermark decisions while retaining failures and missing evidence.
+2026-12-31T23:48:34Z,swarmauri_evaluator_watermark_detection,0.1.0,Jacob Stewart,Apache-2.0,20637,Evaluate watermark detection observations against explicit thresholds.
+2026-12-31T23:48:37Z,swarmauri_evaluator_watermark_fidelity,0.1.0,Jacob Stewart,Apache-2.0,19571,Evaluate watermark fidelity observations against explicit thresholds.
+2026-12-31T23:51:05Z,swarmauri_evaluator_watermark_provenance,0.1.0,Jacob Stewart,Apache-2.0,19637,Evaluate watermark provenance observations against explicit thresholds.
+2026-12-31T23:51:06Z,swarmauri_evaluator_watermark_performance,0.1.0,Jacob Stewart,Apache-2.0,19671,Evaluate watermark performance observations against explicit thresholds.
+2026-12-31T23:51:08Z,swarmauri_evaluator_watermark_robustness,0.1.0,Jacob Stewart,Apache-2.0,20467,Evaluate watermark robustness observations against explicit thresholds.
+2026-12-31T23:51:17Z,cronheron,0.1.0,jreami,MIT,145862,"See when cron jobs will really run: DST traps, overlaps and a local dashboard."
+2026-12-31T23:52:56Z,suitetalk,0.0.1,Daniel J. Dufour,,10705,Unofficial Client for Oracle NetSuite SuiteTalk REST API
+2026-12-31T23:53:15Z,boxscore,0.3.0,,GPL-3.0-or-later,217740,비공식 개인용 메이저리그(MLB) 박스스코어 요점 정리 CLI 및 MCP 서버 (MLB-StatsAPI 기반)
+2026-12-31T23:53:33Z,swarmauri_factory_agent,0.1.0,Jacob Stewart,Apache-2.0,22311,Build registered agent types by name.
+2026-12-31T23:53:35Z,passive-osint-kit,0.1.0,developer-az,MIT,250249,"A passive, lawful OSINT toolkit: follower diffs, DNS/WHOIS recon, header and log analysis, and more."
+2026-12-31T23:53:37Z,swarmauri_factory_resource,0.1.0,Jacob Stewart,Apache-2.0,22820,Construct registered resources by family and type.
+2026-12-31T23:53:42Z,swarmauri_evaluator_watermark_visibility,0.1.0,Jacob Stewart,Apache-2.0,19749,Evaluate watermark visibility observations against explicit thresholds.
+2026-12-31T23:55:26Z,feliu-agent-bus-mcp,0.1.0,Luis Feliu,MIT,17474,Minimal local SQLite WAL stdio message bus for coordinating CLI coding agents.
+2026-12-31T23:56:17Z,swarmauri_measurement_acceptancerate,0.1.0,Jacob Stewart,Apache-2.0,19331,Measure the fraction of observations satisfying the configured criterion.
+2026-12-31T23:56:19Z,swarmauri_measurement_bitsperpixel,0.1.0,Jacob Stewart,Apache-2.0,19439,Measure payload bit density per image pixel.
+2026-12-31T23:56:39Z,swarmauri_measurement_biterrorrate,0.1.0,Jacob Stewart,Apache-2.0,19525,Measure flipped bits per compared bit.
+2026-12-31T23:58:15Z,fraktal,1.0.0,t0b3,MIT AND BSD-2-Clause,759929,Interactive viewer for Mandelbrot and Julia fractals in the browser
+2026-12-31T23:58:57Z,swarmauri_measurement_blursurvival,0.1.0,Jacob Stewart,Apache-2.0,19729,Measure exact ID recovery after Gaussian blur.
+2026-12-31T23:58:58Z,swarmauri_measurement_crossplatformconsistency,0.1.0,Jacob Stewart,Apache-2.0,20015,Measure exact agreement with a reference on another platform.
+2026-12-31T23:58:58Z,swarmauri_measurement_deltae,0.1.0,Jacob Stewart,Apache-2.0,19342,Compute mean CIEDE2000 color difference in CIELAB.
+2027-01-01T00:00:57Z,zero-harm-ai-probe,0.1.0,Zero Harm AI,Apache-2.0,544070,"Authorized, human-supervised security testing for websites, APIs and AI (LLM and MCP) endpoints"
+2027-01-01T00:02:13Z,tiktok-ad-library-cli,0.1.0,Open Data Benchmarks <maintainers@open-data-benchmarks.org>,MIT,27255,"Zero-dependency TikTok Ad Library failure debugger, URL parser, USD TCO calculator, JSON/CSV normalizer, zero-signup sandbox runner & stdio MCP server."
+2027-01-01T00:05:18Z,django-easymcp,0.1.0,Caio Moura,MIT,261897,Expose selected functions and Django REST Framework operations over MCP.
+2027-01-01T00:06:37Z,easyp-validate-runtime,0.2.1,EasyP <support@easyp.tech>,Apache-2.0,49849,"Zero-reflection, zero-CEL-runtime validation helpers for protoc-gen-easyvalidate Python validators"
+2027-01-01T00:07:38Z,caotcha,1.1.0,,MIT,14670,"Caotcha bot protection for Python, with Django, Flask and FastAPI support."
+2027-01-01T00:08:47Z,sms-gsm7-split,1.0.1,BuildTM LLC,MIT,9213,"Inspect SMS encoding, split segments and check phone number syntax offline"
+2027-01-01T00:08:47Z,subpermit-ti-calc,1.0.1,BuildTM LLC,MIT,8754,"Estimate tenant improvement costs, allowance gaps and schedules offline"
+2027-01-01T00:10:30Z,softbotpy,1.0.1,SoftBotPy Contributors,MIT,52880,"Ultra-fast unified Python SDK for Telegram, Bale, Soroush+, and Rubika supporting Bot API, OTP/MTProto sessions, AES-256-GCM SessionVault, and built-in anti-filter failover"
+2027-01-01T00:10:37Z,winapi-reference-py,1.0.0,,MIT,24821,"Read official Microsoft Learn Windows API references from Python, with separate ctypes type suggestions"
+2027-01-01T00:14:11Z,popjax,0.1.0,David Nidever,MIT,247995,"Fast, differentiable synthetic stellar populations in JAX for fitting CMDs (SFH, IMF, binaries, isochrone corrections)"
+2027-01-01T00:14:14Z,ofxkit,0.1.0,Paul Sladek,MIT,183305,"Parse OFX and QFX bank, credit card, and investment statements"
+2027-01-01T00:14:17Z,donutbrowser,0.1.0,Donut Browser <contact@donutbrowser.com>,AGPL-3.0,87400,"Python client of Donut Browser, an open-source anti-detect browser: start and drive browser profiles with their own fingerprint, cookies and proxy"
+2027-01-01T00:15:39Z,protoc-gen-mcp-runtime,1.2.1,EasyP <support@easyp.tech>,Apache-2.0,49258,Runtime for Python MCP servers generated by protoc-gen-mcp.
