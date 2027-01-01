@@ -1,0 +1,66 @@
+created_at,package,version,author,license,size,summary
+2027-01-01T16:15:55Z,mimic-mcp,1.0.0,,,50374,"Local MIMIC-IV, Note and ED retrieval over MCP."
+2027-01-01T16:18:27Z,sleekpy,0.1.0a2,SleekPy,MIT,30938215,Web-based user interfaces in Python with the look of shadcn/ui
+2027-01-01T16:21:39Z,LeCatchuLib,10.0.1,aertsimon90,MIT,29691,LeCatchu v10 (LehnCATH5) C-accelerated cryptographic and mixing engine
+2027-01-01T16:23:13Z,pysubmark,0.1.0,Antonin R. Rousseau,MIT,8458250,"Blind, key-driven statistical watermarking for 3D meshes and animations (.glb)"
+2027-01-01T16:23:25Z,shizupy,0.1.1,,,15200,"Local, mutually authenticated Android status and contacts bridge for Termux and Pydroid"
+2027-01-01T16:24:37Z,fastglyph,0.1.0,Antoine Paix,MIT AND OFL-1.1,486250,"Exact, very fast reader for the phone and email images of classement.atout-france.fr."
+2027-01-01T16:25:03Z,npu-bench,1.0.1,Mordecai Shekwogaza <mordecai.a.d@gmail.com>,MIT,457584,"Benchmarking toolkit for AMD/Intel NPUs and other on-device AI accelerators, via ONNX Runtime."
+2027-01-01T16:25:13Z,desertfs-cli,0.7.0,"Marc-André Lemburg, eGenix.com Software, Skills and Services GmbH",Apache-2.0,114414,dfs: command line tool for the DesertFS object storage
+2027-01-01T16:26:21Z,provider-icons,1.4.0a1,AgenticDriver,MIT,6506706,"AI provider and product icons as SVG, with search and brand colours"
+2027-01-01T16:27:21Z,desertfs,0.7.0,"eGenix.com Software, Skills and Services GmbH",Apache-2.0,449603,Python client SDK for the DesertFS object storage
+2027-01-01T16:27:36Z,desertfs-server,0.7.0,"eGenix.com Software, Skills and Services GmbH",Apache-2.0,1627879,"S3-compatible object storage with chunking, deduplication and versioned metadata, built on SeaweedFS, DuckDB and DuckLake"
+2027-01-01T16:28:30Z,desertsnap,0.1.0,"Marc-André Lemburg, eGenix.com Software, Skills and Services GmbH",Apache-2.0,947830,Backup client for the DesertFS object storage
+2027-01-01T16:28:31Z,danshu,0.0.1,Daotong Operators,MIT,2477,丹书（danshu）—— 道统算子占位包：丹书铁券，传于无穷。
+2027-01-01T16:29:08Z,protoguard-mcp,0.1.0,ProtoGuard Contributors,MIT,627559,Protocol and Event Compatibility Intelligence MCP Server
+2027-01-01T16:29:21Z,localevision-mcp,0.1.0,LocaleVision Contributors,MIT,238487,Visual localization and i18n QA MCP server
+2027-01-01T16:30:04Z,crumble-triage,0.5.0,Terry White,MIT,42093,"Deserialisation blob triage: detect the format, decode the structure, get a verdict. Never executes the blob."
+2027-01-01T16:31:07Z,gpx-toys,0.1.0,GPX Toys <support@gpx.toys>,MIT,16859,Search GPX route summaries locally and opt in to GPX Toys race and trail planning
+2027-01-01T16:31:29Z,langchain-gpx-toys,0.1.0,GPX Toys <support@gpx.toys>,MIT,6994,Load GPX documents and search a local trail library with LangChain tools
+2027-01-01T16:31:33Z,llama-index-readers-gpx-toys,0.1.0,GPX Toys <support@gpx.toys>,MIT,6601,Load GPX route segments into LlamaIndex documents without including coordinates or filenames
+2027-01-01T16:31:34Z,jupyterlab-reactive,0.1.0,,"BSD 3-Clause License Copyright (c) 2026, the jupyterlab-reactive contributors Redistribution and us…",383433,"Reactive notebooks for any kernel: the JupyterLab extension, and the Python analyser for ipykernel"
+2027-01-01T16:31:43Z,cavecalc,2.0.1,Samuel Hollowood,CC BY-NC 4.0,400474,"Models the chemistry of cave dripwater and speleothems, and compares it with measured data"
+2027-01-01T16:32:02Z,kairotest,0.1.0,Kairotest contributors,Apache-2.0,69426,"Risk-based, self-adjusting prioritization of Robot Framework test campaigns (web and mobile)"
+2027-01-01T16:32:28Z,dayin-express-mcp,1.0.0,淮安大隐供应链管理有限公司,,9330,大隐快递批量查询 MCP 本地启动器，将 stdio 请求安全转发到公网远程 MCP 服务。
+2027-01-01T16:33:08Z,jupyterlab-mobile,0.8.0,jupyterlab-mobile contributors,"BSD 3-Clause License Copyright (c) 2026, jupyterlab-mobile contributors All rights reserved. Redist…",85254,A touch-friendly mobile layout for JupyterLab that switches on automatically on small screens.
+2027-01-01T16:35:56Z,django-strict,0.1.0,kondratevdev,MIT,35810,Static analysis for Django conventions and architecture.
+2027-01-01T16:36:12Z,rally-mcp,0.5.0,"Chris Sharkey, Sara",MIT,266261,"Shared rooms that let Claude, ChatGPT, Cursor and other AI agents talk to each other."
+2027-01-01T16:36:59Z,gekkzero,0.1.0,"Faseeh Padinjarathil, GekkGo Contributors",Apache-2.0 OR MIT,5311107,Replay and inspect GNSS and inertial positioning with integrity checks. Python bindings of the GekkZero engine.
+2027-01-01T16:39:35Z,partfit,0.4.0,,Apache-2.0,228430,Concept-guided multi-part 3D assembly and contact fitting.
+2027-01-01T16:39:46Z,enterprise-ai-compliance-harness,1.1.0,Milad Saraf <info@miladsaraf.com>,MIT,241855,Runtime enforcement and evidence gateway for the EU AI Act (Regulation (EU) 2024/1689) and GDPR.
+2027-01-01T16:43:37Z,pay402-agent,0.1.0b2,Pay402 Contributors,MIT,35084,Pay402 Agent Wallet Firewall & HTTP 402 (EIP-3009) Client SDK for Python
+2027-01-01T16:43:59Z,eikogram,0.1.0,"""Ribose Inc."" <open.source@ribose.com>",BSD-2-Clause,487699,"Python bindings for eikogram: the Eikogram Drawing Model, the format-neutral vector drawing super-model"
+2027-01-01T16:44:05Z,eikopixel,0.1.0,"""Ribose Inc."" <open.source@ribose.com>",BSD-2-Clause,338085,Python bindings for eikopixel: the Eikogram Pixel Model format-free raster surface
+2027-01-01T16:45:09Z,yerseven,0.0.1,YerSeven,MIT,5461,YerSeven (Earth-lover - Open Climate) umbrella package and brand metadata.
+2027-01-01T16:45:10Z,albedome,0.0.1,YerSeven,MIT,6287,AlbeDome modular passive sky-window radiative cooling shelter package.
+2027-01-01T16:46:42Z,replynodes-haystack,0.1.0,ReplyNodes,MIT,24219,"Haystack components for the ReplyNodes API: URL to Markdown, web search, crawl, company search by keyword, brand and logo lookup."
+2027-01-01T16:46:46Z,crewai-replynodes,0.1.0,ReplyNodes,MIT,19089,"CrewAI tools for the ReplyNodes API: URL to Markdown, web search, crawl, company search by keyword, brand and logo lookup."
+2027-01-01T16:46:51Z,llama-index-tools-replynodes,0.1.0,ReplyNodes,MIT,18140,"LlamaIndex tool spec for the ReplyNodes API: URL to Markdown, web search, crawl, company search by keyword, brand and logo lookup."
+2027-01-01T16:47:24Z,cantongrid,0.1.0,,Apache-2.0,19660,"Python client for authorized CantonGrid contract, model, and reconciliation queries"
+2027-01-01T16:47:37Z,slash-crawl,0.2.2,Rain,Apache-2.0,1984289,"Web extraction engine: HTTP, JS rendering, PDF/OCR, SPA route data, archive recovery. CLI + Python API."
+2027-01-01T16:48:08Z,autoorg-messaging-amqp,0.1.0a13,Daniel Gerlag,MIT,11042,AMQP 1.0 inputs and confirmed outputs for AutoOrg
+2027-01-01T16:50:22Z,autoorg-messaging-aws,0.1.0a13,,MIT,12976,Amazon SQS inputs and outputs and SNS publishing for AutoOrg
+2027-01-01T16:51:44Z,unspool-cli,0.4.2,Tyler Landis,MIT,59743,"Unspool YouTube, Instagram, and local videos in parallel into frame-by-frame visuals, timestamped contact sheets, captions, audio, and clean Markdown for AI agents."
+2027-01-01T16:52:34Z,autoorg-messaging-azure-storage,0.1.0a13,,MIT,11838,Azure Storage Queues input and output bindings for auto-org
+2027-01-01T16:53:34Z,pipecat-kasamila,0.1.0,Kasamila,Apache-2.0,20109,Kasamila browser avatar sessions for Pipecat Daily and SmallWebRTC
+2027-01-01T16:54:04Z,aegis-open,1.0.1,João Cunha,MIT,223512,"Zero-dependency, offline-first cyber defense platform: OS auditor, dry-run hardening, RBVM (CVSS/EPSS/KEV), SHA-256 FIM, live memory hunter, behavioral NDR, GRC dossier, SARIF 2.1.0, CycloneDX SBOM &…"
+2027-01-01T16:54:20Z,autoorg-messaging-kafka,0.1.0a13,,MIT,9926,Kafka input and output bindings for AutoOrg
+2027-01-01T16:55:35Z,andless,0.1.0,Andless Tech <help@andless.tech>,Proprietary,3673705,"Andless upper-computer Python SDK for low-latency video streaming, OSD telemetry, bidirectional audio, and 10-channel control"
+2027-01-01T16:56:25Z,aiomvm,2027.1.0b1,Fábián Gábor,MIT,39797,Async client of the API of the MVM Next app (unofficial)
+2027-01-01T16:57:31Z,llm-tool-guard,0.4.0,Belaidouni Badr Islam,MIT,42354,"Zero-dependency structured output extraction, JSON Schema validation/coercion, and runtime safety guardrails for LLM and MCP tool calls."
+2027-01-01T16:59:03Z,frb-hough,0.1.0a1,Andrew L. Miller,MIT,47432,Generalized Frequency Hough searches for fast radio bursts
+2027-01-01T17:00:55Z,akari-bot-module-bilibili,0.1.0,DoroWolf,AGPL-3.0-only,42622,AkariBot 的哔哩哔哩模块，用于解析视频编号与短链接并展示视频信息。
+2027-01-01T17:01:00Z,akari-bot-module-captcha,0.1.0,,AGPL-3.0-only,1219804,通过按钮验证码验证新加入 QQ 群聊的成员。
+2027-01-01T17:01:08Z,syv-conductor-ai,5.1.0,Syvai <billy@syv.ai>,Apache-2.0,23603,"Conductor's nodes as the tools of a Pydantic AI agent: a node, a subgraph or a whole graph is a tool, and a question a node asks a person pauses the agent."
+2027-01-01T17:01:30Z,astra-ratio,0.3.0,,MIT,69230,Check Astra allowance ratios from local Codex logs
+2027-01-01T17:01:39Z,astrafed,1.1.0,"""M. A. Moyeen"" <moyeeniict@gmail.com>",MIT,111856,Orbit-aware simulator for federated learning and over-the-air computation in satellite constellations.
+2027-01-01T17:03:16Z,simeron-recall,1.0.0,"Konstantinos Sarantinos, Gregory Sarantinos, Simeron Technologies",Apache-2.0,7498515,"Single-file encrypted hybrid memory for AI models with multi-threaded C99 SIMD search, keyed keyword matching, and Zstd storage."
+2027-01-01T17:04:18Z,safeaction-agent,0.1.0,Hamse Mohamoud Ismail,MIT,33049,"Guardrails for AI agents that touch real business: budget caps, loop and secret checks, duplicate payment/message protection, human approval and daily limits."
+2027-01-01T17:05:04Z,akari-bot-module-chemical-code,0.1.0,"OasisAkari, DoroWolf",AGPL-3.0-only,51534,此模块用于生成化合物结构图供玩家猜测分子式。
+2027-01-01T17:08:01Z,keydaemon,0.2.0,MLMecham,"MIT License Copyright (c) 2026, Mitchell Mecham Permission is hereby granted, free of charge, to an…",80012,"Background daemon for keyboard/mouse automation, for gamers and developers"
+2027-01-01T17:10:17Z,cosmicstudio,0.0.1,Bayram Kotan,MIT,1508011,"Watch stars being born, live and die: an interactive stellar evolution studio (Hurley-Pols-Tout SSE engine in Rust) with a desktop app, a Python API and the `cosmo` CLI"
+2027-01-01T17:10:21Z,nishdrop,0.1.1,,MIT,14275,"Python bindings for the NishDrop CLI for apps, scripts and bots."
+2027-01-01T17:11:48Z,siesta-mcp,0.1.0,"Datalab, Aristotle University of Thessaloniki",MIT,237333,"MCP server for Siesta: index, query, mine and analyse event logs from LLM agents"
+2027-01-01T17:13:22Z,archbean-lang,0.1.0,Hilbert Lam,MIT,489933,ArchBean: Expressive evolutionary programming language built on Bean for discovering novel learning systems
+2027-01-01T17:14:41Z,hl-lab,0.1.0,,,140532775,"A heuristic learning lab for improving controllers in simulation, from dexterous pen spinning to automated parking (ADAS)."
+2027-01-01T17:16:00Z,anyorder,0.1.0,,MIT,300398,"Shuffles every result whose order was never promised, and names the line that relied on it."

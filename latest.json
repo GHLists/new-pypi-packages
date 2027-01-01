@@ -1,41 +1,27 @@
 {
   "list": {
-    "count": 35,
-    "from": "2027-01-01T15:21:53.184919Z",
-    "path": "data/new-packages-2027-01-01T16-18-38-209486Z.csv",
-    "to": "2027-01-01T16:18:38.209486Z"
+    "count": 65,
+    "from": "2027-01-01T16:18:38.209486Z",
+    "path": "data/new-packages-2027-01-01T17-18-43-346628Z.csv",
+    "to": "2027-01-01T17:18:43.346628Z"
   },
   "pending": [
     {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2027-01-01T14:34:14Z",
       "package": "Utillities",
       "since": "2027-01-01T14:18:38.62513Z",
       "version": null
     },
     {
-      "attempts": 4,
-      "created_at": "2027-01-01T13:01:55Z",
-      "package": "document_indexer",
-      "since": "2027-01-01T12:20:38.245188Z",
-      "version": null
-    },
-    {
       "attempts": 1,
-      "created_at": "2027-01-01T16:15:55Z",
-      "package": "mimic-mcp",
-      "since": "2027-01-01T15:21:53.184919Z",
-      "version": null
-    },
-    {
-      "attempts": 1,
-      "created_at": "2027-01-01T16:18:27Z",
-      "package": "sleekpy",
-      "since": "2027-01-01T15:21:53.184919Z",
-      "version": "0.1.0a1"
+      "created_at": "2027-01-01T16:42:03Z",
+      "package": "cryptonia",
+      "since": "2027-01-01T16:18:38.209486Z",
+      "version": "0.0.1"
     }
   ],
-  "serial": 46094259,
+  "serial": 46096703,
   "source_truncated": false,
-  "window": "2027-01-01T16:18:38.209486Z"
+  "window": "2027-01-01T17:18:43.346628Z"
 }
