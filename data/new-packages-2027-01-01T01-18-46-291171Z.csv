@@ -1,0 +1,34 @@
+created_at,package,version,author,license,size,summary
+2027-01-01T00:23:22Z,ultraf-api,0.1.1,UltraF contributors,Apache-2.0,15206880,A typed Python web framework with native and Studio integrations
+2027-01-01T00:24:33Z,solstrel-shell,1.0.0,Solstrel Labs,Apache-2.0,24062,"Fast, local CPU shell & coding-agent command safety guardrail (3-way allow/ask/deny QUInt8 ONNX, zero PyTorch required)."
+2027-01-01T00:25:47Z,physloom,0.1.0,,,8441,"Lightweight physical modeling helpers for strings, tubes, and audio prototyping"
+2027-01-01T00:26:17Z,brushcraft,0.1.0,Sally Sonia Simmons,MIT,32004,"A CPU-only painting agent: paints a photo stroke by stroke with bristle brushes, impasto lighting, and erase-and-correct. No GPU needed."
+2027-01-01T00:26:32Z,flarehound,0.1.0,Flarehound,MIT,39931,Sends the logs and errors of a Python application to Flarehound over OpenTelemetry.
+2027-01-01T00:28:29Z,gridk,0.2.0,Akira Sosa,MIT,14869550,"Fast exact exchange and Coulomb matrices, and their forces, for PySCF on CPUs"
+2027-01-01T00:30:44Z,highnative,0.1.1,Md-nexus,LicenseRef-HighNative-Source-Available-1.0,3045208,A programming language you can read before you learn it.
+2027-01-01T00:34:59Z,deity-informant-z80,0.2.0,,Apache-2.0,48319,Z80 instruction effects for Deity Informant IR
+2027-01-01T00:41:22Z,sciregress,0.1.0,,Apache-2.0,317959,Paired benchmarks and numerical regression checks for scientific executables
+2027-01-01T00:41:23Z,catppify-reborn,0.1.0,,Unlicense,52595263,Convert images to the Catppuccin color palette
+2027-01-01T00:41:54Z,osechi-datemaki,0.22.0,"""Shota Takahashi (KMI)"" <shotakaha@kmi.nagoya-u.ac.jp>",MPL-2.0,98534,Data converter and dashboard library for OSECHI cosmic ray detector
+2027-01-01T00:44:43Z,yoagent-plugin,0.1.0,,MIT,17582,"Write a yoagent plugin in Python: hooks and tools that run outside the agent, as a process or at a URL"
+2027-01-01T00:44:58Z,awdiscourse,0.1.0,Aitherium <hello@aitherium.com>,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",154862,"Aither World Discourse — drive any Discourse forum from an agent over CLI, MCP, and HMAC-verified webhooks, with fail-closed write gates, OpenID Connect wiring, and Podman Quadlet deployment."
+2027-01-01T00:48:25Z,tfbrain-wm,1.0.0,,Apache-2.0,1512643,Forecast time series with inspectable state updates and portable TFBrain models
+2027-01-01T00:48:33Z,harrab-cloud,0.1.0,Harrab Cloud,Proprietary,19106,Official Python client for the Harrab Cloud Developer API
+2027-01-01T00:48:54Z,interop-cm-presentation-service,1.0.0,David Raker,Apache-2.0,457772,"The interoperability service: resources, formats and the transforms between them, with discovery."
+2027-01-01T00:49:08Z,loreline,0.2.0,,MIT,116606,git blame tells you who. loreline tells you why. A local-first agent that turns any repo into a living knowledge base.
+2027-01-01T00:50:11Z,lpdfdev-lpdf,0.42.1,"""lpdf.dev"" <support@lpdf.dev>",# Lpdf License Version of 2026-12-31 Required Notice: Copyright © 2026 Codesense LLC (https://lpdf.…,4748277,"Lpdf Python SDK: render PDF documents from XML or from code. With data binding, PDF/A, PDF/UA, PDF/X and Factur-X / ZUGFeRD."
+2027-01-01T00:51:15Z,determino,0.117.0,Rich Dougherty <rich@rd.nz>,Apache-2.0,36159500,"An emulated machine that runs Java programs one step at a time, in the order you say"
+2027-01-01T00:58:47Z,fixreg,0.6.4,Leo Liu <auleo.liu@gmail.com>,MIT,406909211,"Fast high-dimensional fixed-effects regressions (OLS, IV, Poisson, logit) with pyfixest-compatible results"
+2027-01-01T01:00:59Z,astro-sim,0.5.0,Brian Jordan,MIT AND BSD-3-Clause AND CC-BY-SA-4.0,848497,"GPU and CPU astrophysics simulation, HDR rendering and physical forward models: Kerr ray tracing, hydrodynamics, radiative transfer and telescope PSFs"
+2027-01-01T01:02:57Z,llvm-irbridge,0.1.0,,Apache-2.0,37076,"Read, transform and verify MLIR and run matched LLVM toolchains"
+2027-01-01T01:03:04Z,tfbrain,1.0.0,,Apache-2.0,22281,Forecast time series with inspectable state updates and portable TFBrain models
+2027-01-01T01:05:07Z,focus-quest,2.1.0,,MIT,2086028,"A gamified daily-focus app: three quests a day, one pomodoro at a time. Runs entirely on your machine."
+2027-01-01T01:05:44Z,plankalkul2027,1.0.0,,,898846,Plankalkül 2027: A parser and interpreter for a flattened Plankalkül notation
+2027-01-01T01:07:05Z,hictda-mp,0.1.0,Alamin Mustafa,Apache-2.0,41994,Multiparameter persistent homology descriptors of Hi-C chromatin contact data
+2027-01-01T01:10:35Z,aiogsqc,0.1.0,Jonathan Ehwald,MIT,84179,Asynchronous game server query clients
+2027-01-01T01:13:03Z,artalized,0.1.0,,Apache-2.0,5004633,"Artalized: orchestrate AI agents through configurable pipelines -- server, engine and CLI"
+2027-01-01T01:16:43Z,skill-eval-rescue,1.1.0,Abdallah Mosulhy,MIT,51296,Audit saved skill-creator grades and Claude Code skill requests offline.
+2027-01-01T01:16:47Z,delegate-latch,1.0.0,Abdallah Mosulhy,MIT,27415,Coordinate local coding agents over MCP or CLI and invalidate reviews when files change.
+2027-01-01T01:16:53Z,uppercut-sqlite-backup-set,1.0.1,Uppercut Labs <packages@uppercut-labs.com>,MIT,36817,"Back up a SQLite database that is in use: a checked copy with a checksum, a verified second copy in another folder or on an rclone remote, daily, weekly and monthly rotation, and a safe restore."
+2027-01-01T01:16:55Z,uppercut-win-ssh,1.0.1,Uppercut Labs <packages@uppercut-labs.com>,MIT,24702,"Runs PowerShell or cmd on a Windows machine over ssh: no quoting layer, readable errors, and the script's real exit code."
+2027-01-01T01:16:58Z,uppercut-tailscale-serve-mac,1.0.1,Uppercut Labs <packages@uppercut-labs.com>,MIT,30624,"Add, remove and list Tailscale Serve path mappings from macOS or Linux, tailnet only: refuses a path that points elsewhere and a port with Funnel on, reads the result back, and touches nothing else."

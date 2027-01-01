@@ -1,34 +1,27 @@
 {
   "list": {
-    "count": 71,
-    "from": "2026-12-31T23:20:37.236633Z",
-    "path": "data/new-packages-2027-01-01T00-18-47-936555Z.csv",
-    "to": "2027-01-01T00:18:47.936555Z"
+    "count": 33,
+    "from": "2027-01-01T00:18:47.936555Z",
+    "path": "data/new-packages-2027-01-01T01-18-46-291171Z.csv",
+    "to": "2027-01-01T01:18:46.291171Z"
   },
   "pending": [
     {
-      "attempts": 4,
-      "created_at": "2026-12-31T20:59:42Z",
-      "package": "MyoTorch",
-      "since": "2026-12-31T20:18:35.898518Z",
-      "version": null
-    },
-    {
-      "attempts": 2,
+      "attempts": 3,
       "created_at": "2026-12-31T22:53:56Z",
       "package": "copier-projectscaffoldingtest20261231-2",
       "since": "2026-12-31T22:18:34.871962Z",
       "version": "0.1.1"
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2027-01-01T00:13:39Z",
       "package": "grok-sdk",
       "since": "2026-12-31T23:20:37.236633Z",
       "version": null
     }
   ],
-  "serial": 46064492,
+  "serial": 46066346,
   "source_truncated": false,
-  "window": "2027-01-01T00:18:47.936555Z"
+  "window": "2027-01-01T01:18:46.291171Z"
 }
