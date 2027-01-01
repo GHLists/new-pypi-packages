@@ -1,27 +1,27 @@
 {
   "list": {
-    "count": 65,
-    "from": "2027-01-01T16:18:38.209486Z",
-    "path": "data/new-packages-2027-01-01T17-18-43-346628Z.csv",
-    "to": "2027-01-01T17:18:43.346628Z"
+    "count": 45,
+    "from": "2027-01-01T17:18:43.346628Z",
+    "path": "data/new-packages-2027-01-01T18-21-43-050026Z.csv",
+    "to": "2027-01-01T18:21:43.050026Z"
   },
   "pending": [
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2027-01-01T14:34:14Z",
       "package": "Utillities",
       "since": "2027-01-01T14:18:38.62513Z",
       "version": null
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2027-01-01T16:42:03Z",
       "package": "cryptonia",
       "since": "2027-01-01T16:18:38.209486Z",
       "version": "0.0.1"
     }
   ],
-  "serial": 46096703,
+  "serial": 46099385,
   "source_truncated": false,
-  "window": "2027-01-01T17:18:43.346628Z"
+  "window": "2027-01-01T18:21:43.050026Z"
 }

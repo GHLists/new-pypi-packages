@@ -1,0 +1,46 @@
+created_at,package,version,author,license,size,summary
+2027-01-01T17:19:24Z,latex2rich,0.1.0,,,6402,Display LaTeX maths and simple Markdown in the terminal with Rich
+2027-01-01T17:21:00Z,qnumber,1.0.0,Mark,MIT,25955,A devtool for precise calculations of rational numbers (ℚ).
+2027-01-01T17:21:12Z,cohop,0.0.1,Anibal M. Medina-Mardones,MIT,7636,Cohomology operations on simplicial complexes
+2027-01-01T17:21:16Z,pyairfryer,0.1.0,NeteRVezeR <netervezer@proton.me>,MIT,59079,"Synchronous Playwright parsers for eBay, Amazon and AliExpress"
+2027-01-01T17:22:31Z,prefixprobe,0.2.1,gorbenborgen-maker,Apache-2.0,114308,"Runtime & CI KV/prompt-cache drift auditor for Bedrock, Anthropic, OpenAI, Gemini, vLLM, SGLang, llama.cpp, and Ollama."
+2027-01-01T17:26:57Z,securexa,0.2.1,Shoaib Hayat,MIT,1635321,"Trustworthy Agentic Security Framework. Local, evidence-based security audits with sandboxed scanners."
+2027-01-01T17:27:18Z,evalsentry,0.3.0,Sourav Kumar Dubey <skdlp2000@gmail.com>,MIT,347499,Regression testing for LLM applications with statistically sound comparisons.
+2027-01-01T17:29:04Z,vf-hive,0.13.0,,Apache-2.0,876442,"Hive Intelligence: ingest, review and serve a corpus of reviewed knowledge cards, without RAG"
+2027-01-01T17:30:46Z,tokenscope-engine,0.1.0,Ivan Moreno,MIT,126053,"Offline token counting, context budgeting, decimal cost estimation, and prompt variant diagnostics"
+2027-01-01T17:32:29Z,tigermem,0.1.0,TigerMem Contributors,Apache-2.0,409932,TigerGraph-native temporal context and knowledge graph framework for AI agents
+2027-01-01T17:33:03Z,dud-gpu,0.2.0,Shorya Jain,Apache-2.0,160418,Check the health of a rented NVIDIA data center GPU.
+2027-01-01T17:33:15Z,broth-html,0.1.0,DebjitFr,MIT,2526300,"BeautifulSoup, distilled in C: fast arena-based HTML5 parsing, CSS4 + XPath, null-safe chaining, smart diagnostics, adaptive selectors, and structured extraction."
+2027-01-01T17:35:40Z,tabula-tui,1.6.2,melo70,GPL-3.0-or-later,286600,Zero-dependency curses SQLite TUI browser and safe staging editor
+2027-01-01T17:35:50Z,kahootpyup,1.1.0,Elix,,45358,A Python package for interacting with the (private) Kahoot! Player API
+2027-01-01T17:41:35Z,p2lang,1.0.0,Nafees Al Mahadi,MIT,1328037,P2: a language for machine learning on top of Python. Short English sentences that block common data leakage.
+2027-01-01T17:49:26Z,thaievalkit,0.2.1,Jirayu Kaewsing,Apache-2.0,159972,Thai evaluation harness with configurable Thai-orthography answer conventions
+2027-01-01T17:49:46Z,ovid-ext-github,0.4.0,Galtozzy <galtozzy+git@gmail.com>,MIT,26929,Read GitHub pull requests and issues as pr:// and issue:// resources in Ovid agents
+2027-01-01T17:52:01Z,labfoundry,0.2.0,LabFoundry contributors,MIT,1193540,Deterministic procedural cyber-range scenario compiler and GNS3 runtime
+2027-01-01T17:52:01Z,tikrelay,0.0.1,,,1730,Early development release. Nothing usable yet.
+2027-01-01T17:52:10Z,vethead,0.2.0,,Apache-2.0 AND BSD-3-Clause AND MIT,47586082,"Confined, exact-head code review CLI and stdio MCP server"
+2027-01-01T17:53:05Z,huijun,0.2.1.8,,,72384,Baseline expression/mutation biomarker scorecards for GR_max with leakage-safe validation (research use only)
+2027-01-01T17:53:11Z,llms-sign,0.2.2,AI SENSE AS,MIT,518960,Two-of-three Ed448 signatures for llms.txt with DNS witnesses and optional Verifyum timestamps
+2027-01-01T17:55:17Z,python-docx2,1.2.2,Steve Canny <stcanny@gmail.com>,MIT,5923979,"Create, read, and update Microsoft Word .docx files."
+2027-01-01T17:56:12Z,cmdcntr,0.0.1,,MIT,5666,Recover contiguous run output from overlapping and out-of-order event batches.
+2027-01-01T17:56:30Z,zreplies,1.1.0,zreplies,MIT,32255,Official Python SDK for the zreplies WhatsApp Messaging API
+2027-01-01T17:56:35Z,ghost-ads,0.1.0,Pathik Patel,MIT,40739,Measure ad lift from user-level holdout tests.
+2027-01-01T17:57:51Z,myopac-sdk,0.1.0,Koha Solutions,MIT,46422,"Official Python SDK for the Koha Cloud REST API: patrons, loans, holds, catalogue and webhooks."
+2027-01-01T17:57:55Z,rampart-mcp,0.0.1,,Apache-2.0,2971,"Rampart MCP: gateway MCP multi-utente con permessi, credenziali in cassaforte (OpenBao, CyberArk, Vault) e audit. Pacchetto segnaposto: il progetto è in preparazione."
+2027-01-01T17:58:27Z,tag-jsd,0.1.1,Lalithesh R V,MIT,27794,"Tail-Adaptive Generalized Jensen-Shannon Divergence for Quant Finance, FinTech Fraud, and ML Drift Monitoring"
+2027-01-01T18:01:08Z,gomocup,0.1.0,Gomocup Organization,GPL-3.0-or-later,98998,"Official Python toolkit for Gomocup: engine ZIP validation, CPU ISA-aware executable selection, Gomoku/Renju/Caro protocol drivers, and tournament judge utilities."
+2027-01-01T18:02:39Z,funnelate,0.3.0,,Apache-2.0,102339,SSH for AI agents that can only reach your machine over HTTPS
+2027-01-01T18:03:04Z,livery-workshop-sdk,0.1.0,Willem Kokke,MIT OR Apache-2.0,56838,Zero-dependency WASM-ready guest SDK for Livery workshop extensions.
+2027-01-01T18:04:16Z,searchloom-cli,1.1.0,,MIT,68356,Read-only Google Search Console and Analytics reports for landing pages
+2027-01-01T18:06:02Z,kitten-learn,0.1.0,NonQuant,MIT,4188443,"A small, sklearn-flavored ML library with a C++ engine"
+2027-01-01T18:06:30Z,netherframe.encryption.aws_kms,0.2.0,Sourabh Cheedella,MIT,17446,AWS KMS key provider for Netherframe client-side encryption
+2027-01-01T18:06:31Z,netherframe.encryption.azure_keyvault,0.2.0,Sourabh Cheedella,MIT,15511,Azure Key Vault key provider for Netherframe client-side encryption
+2027-01-01T18:06:33Z,netherframe.encryption.gcp_kms,0.2.0,Sourabh Cheedella,MIT,17538,Google Cloud KMS key provider for Netherframe client-side encryption
+2027-01-01T18:06:34Z,netherframe.encryption.vault_transit,0.2.0,Sourabh Cheedella,MIT,17703,OpenBao and HashiCorp Vault Transit key provider for Netherframe encryption
+2027-01-01T18:07:55Z,thetwitterapi,0.1.0,The Twitter API team,MIT,31571,"Python client for The Twitter API (thetwitterapi.com): tweets, profiles, timelines, threads, followers and lists as JSON. Sync and async, no dependencies."
+2027-01-01T18:07:57Z,theredditapi,0.1.0,The Reddit API team,MIT,34361,"Python client for The Reddit API (theredditapi.com): subreddit posts, threads, comments, users, subreddit stats and post/comment search as JSON. Sync and async, no dependencies."
+2027-01-01T18:08:03Z,zreplies-sdk,1.1.1,zreplies,MIT,32371,Official Python SDK for the zreplies WhatsApp Messaging API
+2027-01-01T18:09:03Z,sb-db-orm,1.0.0,Stephen Booth <stephen.booth.za@gmail.com>,,62759,A basic orm
+2027-01-01T18:09:27Z,revlens,1.0.0,Jan Tursky <jan.tursky@gmail.com>,MIT,45863,Answers from machine manuals using only the revision valid for a given machine and date.
+2027-01-01T18:15:08Z,gpion,0.1.0,,Proprietary,5161391,Connect a robot to gpion: live camera video from a Raspberry Pi or other single-board computer.
+2027-01-01T18:19:21Z,pyewah,0.1.0,Daniel Lemire,Apache-2.0 OR MIT,2030335,"Compressed bitmaps (EWAH format), based on the C library cewah"
