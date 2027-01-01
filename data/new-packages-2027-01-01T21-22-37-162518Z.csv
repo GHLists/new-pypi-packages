@@ -1,0 +1,39 @@
+created_at,package,version,author,license,size,summary
+2027-01-01T20:25:48Z,sahajiva-safety-toolkit-adapters-voice,0.1.0a7,Sahajiva Research Labs,Apache-2.0,147012,"Test voice agents with Safety Toolkit: helpers for LiveKit, OpenAI, Gemini, Claude and ElevenLabs agents. Each is an extra."
+2027-01-01T20:27:46Z,git-blogger,0.0.1,Jens Diemer <git@jensdiemer.de>,GPL-3.0-or-later,131539,"A small, simple CLI to turn a git into a Blog ;)"
+2027-01-01T20:28:51Z,refine-mcp,0.1.0,Mikael Folkesson,MIT,42816,"MCP server that lets AI agents clean data in OpenRefine through typed, previewable and undoable steps"
+2027-01-01T20:30:43Z,zevrothon,1.32.0,,,120713,Python client SDK for the Zevro messaging platform
+2027-01-01T20:33:07Z,django-allauth-basecoat,0.1.0,Uno-Takashi,MIT,627272,"The pages of django-allauth in the design of Basecoat (shadcn/ui), light and dark"
+2027-01-01T20:33:08Z,drf-basecoat,0.1.0,Uno-Takashi,MIT,567982,"The browsable API of Django REST framework in the design of Basecoat (shadcn/ui), light and dark"
+2027-01-01T20:33:52Z,uhubctl,0.3.0,Nicolai Buchwitz,MIT,34167,Switch the power of USB ports with the Linux kernel or uhubctl
+2027-01-01T20:35:19Z,polars-encoding,0.1.0,,MIT,4728822,"Read and write CSV files that are not UTF-8 with Polars, lazily and in little memory"
+2027-01-01T20:35:45Z,Fermi-Data-Platform-GUI,0.21.0,Andrew Norman <anorman@fnal.gov>,BSD-3-Clause,15137610,"fdp-qt: Qt 6 file browser, transfer queue and MetaCat metadata browser for the Fermi Data Platform"
+2027-01-01T20:38:15Z,zelmu,0.1.2,Zelmu <hello@zelmu.com>,MIT,14552,"Audit-ready India (RBI, SEBI, FIU, DPDP), UAE (CBUAE, VARA) & USA (OCC, CFPB, SEC, FinCEN) compliance search & Verbatim Quote-Lock SDK/CLI."
+2027-01-01T20:40:30Z,lxi-client,0.1.0,,GPL-3.0-or-later,163338,An asyncio client for LXI instruments
+2027-01-01T20:41:06Z,entropydb,0.1.0,EntropyDB,Apache-2.0,58709,"Official Python client for EntropyDB, the multi-model database (SQL, document, key-value, graph, vector, time series)"
+2027-01-01T20:43:13Z,custos-legis,0.1.1,,Apache-2.0,99584,Risk-tiered verification harness and role skill pack for spec-driven AI software engineering.
+2027-01-01T20:43:20Z,thonny-wakatime,0.0.1,,,35546,"Wakatime extension for Thonny, allowing time tracking inside of Thonny!"
+2027-01-01T20:51:19Z,academicai,0.1.0,mplx <mplx@jennifer-lang.dev>,LGPL-3.0-only,91361,"A client for the Academic AI API: chat with RAG, knowledge bases, tailored AIs, costs"
+2027-01-01T20:56:58Z,rockfish,0.0.1,Rockfish Data,LicenseRef-Proprietary,3872,"Installs the Rockfish SDK from Rockfish Data's own page, https://packages.rockfish.ai"
+2027-01-01T20:57:36Z,EvoDiverge,0.1.0,Nguyen Van Thieu,MIT,106026,A Python library for differential and regression testing of deep learning classifiers using evolutionary search and other metaheuristics.
+2027-01-01T20:58:02Z,aLANtern,0.2.0,,MIT,151245,"Home network diagnostics for MiWiFi, local macOS apps, AdGuard Home and OpenWrt exports over MCP"
+2027-01-01T21:02:40Z,depz-camera-app,0.9.8,DEPZ,LicenseRef-Proprietary,312860,The common part of the DEPZ Camera programs. Installed by them.
+2027-01-01T21:03:18Z,openlatch,0.0.0,OpenLatch,,1835,Name reserved by OpenLatch. Nothing to install yet.
+2027-01-01T21:03:19Z,openlatch-engine,0.0.0,OpenLatch,,1914,Name reserved by OpenLatch. Nothing to install yet.
+2027-01-01T21:03:21Z,openlatch-agents,0.0.0,OpenLatch,,1914,Name reserved by OpenLatch. Nothing to install yet.
+2027-01-01T21:03:55Z,depz-camera-slam,0.9.8,DEPZ,LicenseRef-Proprietary,461187,"Walk through a place with a DEPZ stereo camera and get its 3-D map and your path, in a browser window."
+2027-01-01T21:04:54Z,gfsk,0.12.10,"fancy <saral96@mail.com>, KFERMercer <KFER.Mercer@gmail.com>",Apache-2.0,219776,闲鱼 CLI — 为闲鱼自动化运营提供结构化命令。
+2027-01-01T21:05:10Z,proximo-pbs,0.60.0,"John Broadway, Claude (Anthropic)",AGPL-3.0-or-later,424141,"The governed client for Proxmox Backup Server: plans, keeps the receipts, puts things back."
+2027-01-01T21:05:14Z,tennenanchor,1.2.0,Lorenz Lindbichler <holasoylorenz@users.noreply.github.com>,MIT,326442,"Closed-loop, state-verified Windows Computer-Use Runtime & MCP Server for AI agents — from EDA and CAD to any desktop application."
+2027-01-01T21:05:26Z,proximo-pve,0.60.0,"John Broadway, Claude (Anthropic)",AGPL-3.0-or-later,488536,"The governed client for Proxmox VE: plans, keeps the receipts, puts things back."
+2027-01-01T21:05:32Z,proximo-pdm,0.60.0,"John Broadway, Claude (Anthropic)",AGPL-3.0-or-later,444538,"The governed client for Proxmox Datacenter Manager: plans, keeps the receipts, puts things back."
+2027-01-01T21:11:32Z,dmxtty,0.1.1,Nicolai Buchwitz <nb@tipi-net.de>,BSD-3-Clause,29378,DMX512 transmitter for Linux serial interfaces with an RS485 transceiver
+2027-01-01T21:14:30Z,wake-sdk,0.0.1,Wake Intelligence,Proprietary. All rights reserved.,3485,Early release of Wake's SDK: exact capture times for recorded signals.
+2027-01-01T21:15:17Z,market-data-fact-checker,1.0.0,RyMB-007,MIT,79074,"CI checks that stop bad market data (bad ticks, gaps, unadjusted splits, format drift) from reaching a backtest."
+2027-01-01T21:15:35Z,robotforge,0.1.0,RobotForge <admin@robotforge.com.ng>,Apache-2.0,190706,"RobotForge Core SDK — zero-download search, model data history, eval diagnosis, and L0-L4 labelling across robotics & Physical AI data providers."
+2027-01-01T21:15:38Z,robotforge-mcp,0.1.0,RobotForge <admin@robotforge.com.ng>,Apache-2.0,29402,RobotForge MCP Server (Component 03) — stdio and Streamable HTTP Model Context Protocol server for Physical AI DataOps.
+2027-01-01T21:16:01Z,darb,0.17.0,Bojan Đuričković,MIT OR Apache-2.0,11821567,"Command-line toolchain for the Darbor format: compile, validate, infer, and import/export JSON, YAML, TOML, XML, CBOR, Avro, Protocol Buffers, ASN.1 DER, and JSON Schema"
+2027-01-01T21:17:44Z,uppercut-media-check,1.0.0,Uppercut Labs <packages@uppercut-labs.com>,MIT,44571,"Decode a finished video or audio file once and check it: cut-off or damaged data, size, frame rate, length, codecs, color tags, black or still picture, silence and loudness."
+2027-01-01T21:18:50Z,django-blaze,0.1.0a1,,MIT,40343912,"Makes Django faster with Rust: add one app, keep your code."
+2027-01-01T21:20:15Z,darbor,0.17.0,Bojan Đuričković,MIT OR Apache-2.0,8665274,"Python bindings for the Darbor format: the full pipeline, validation, schema inference, and the format hub"
+2027-01-01T21:20:47Z,pyqallocation,0.1.0,Sheng Dai <sheng.dai@zuel.edu.cn>,MIT,58010,A Python Package for Quantile-Based Resource Allocation
