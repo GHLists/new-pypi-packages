@@ -1,0 +1,37 @@
+created_at,package,version,author,license,size,summary
+2027-01-01T07:20:36Z,watcad,0.1.0,,MIT,28185794,"Simulation-driven 3D CAD with assembly design, static analysis and engineering reports"
+2027-01-01T07:21:05Z,cutaway,0.1.0,Saatvik P Dixit,MIT,68176,Draw a PyTorch CNN as a 3D diagram with one line of code
+2027-01-01T07:22:08Z,hextol,0.3.0,MLMecham,MIT,47789,Hexadecimal comparison utilities
+2027-01-01T07:25:06Z,syncredit,0.1.0,IQX,LicenseRef-Proprietary,20731,Async-first SDK for AI agent cost attribution
+2027-01-01T07:36:49Z,piistrip,0.1.0,Capitol Hill Consulting (Proprietary) Limited,MIT,347383,"Take the personal details out of text, and put them back later from a key. No other packages, and nothing is sent anywhere."
+2027-01-01T07:37:51Z,loki-mcp,0.1.1,Yashkumar Navadiya,MIT,19111,Zero-dependency MCP server for Grafana Loki LogQL search and labels.
+2027-01-01T07:39:05Z,kvmeter,0.1.1,starfallhour,MIT,39325,Zero-dependency LLM VRAM & KV-cache planner with offline GGUF header inspection and hybrid attention support.
+2027-01-01T07:39:59Z,certbot-mcp,0.1.0,Yashkumar Navadiya,MIT,13101,Zero-dependency MCP server for Certbot TLS certificates and renewal previews.
+2027-01-01T07:40:16Z,ffuf-mcp,0.1.0,Yashkumar Navadiya,MIT,13221,Zero-dependency MCP server for ffuf fast web fuzzing and endpoint discovery.
+2027-01-01T07:40:25Z,rclone-mcp,0.1.0,Yashkumar Navadiya,MIT,13233,Zero-dependency MCP server for Rclone cloud storage listing and sync previews.
+2027-01-01T07:41:38Z,naabu-mcp,0.1.0,Yashkumar Navadiya,MIT,13652,Zero-dependency MCP server for ProjectDiscovery Naabu fast port scanning.
+2027-01-01T07:41:49Z,feroxbuster-mcp,0.1.0,Yashkumar Navadiya,MIT,13740,Zero-dependency MCP server for Feroxbuster fast recursive web content discovery.
+2027-01-01T07:42:32Z,openmcpbuild,0.1.0,OpenMCPBuilder Contributors <rajajayarubant@gmail.com>,MIT,729733,OpenMCPBuilder - Unified MCP Server Builder with Web UI
+2027-01-01T07:45:22Z,auto-mas-baas-adapter,2.0.0b1,beichen24a1,AGPL-3.0-or-later,49182,BAAS Tauri 专项托管与账号调度
+2027-01-01T07:45:31Z,dpdp-shield,0.1.0,,MIT,46717,"India-focused PII detection and masking SDK (Aadhaar, PAN, UPI, phone, email) for sanitising prompts before they reach an LLM."
+2027-01-01T07:45:34Z,finfaithful,2.4.0,Aman Atar <ataraman9@gmail.com>,MIT,112248,"Zero-API deterministic GAAP & numeric verification SDK, CLI, and SARIF v2.1.0 guardrail for financial RAG"
+2027-01-01T07:46:32Z,asrci,0.2.2,Aditya Gupta,Apache-2.0,79415,Zero-model-call statistical rigor for agent attack-success-rate and security-eval claims
+2027-01-01T07:47:18Z,consent-ledger,0.1.1,Aditya Gupta,Apache-2.0,190267,Approval-gate reference monitor and tamper-evident action ledger for AI agents.
+2027-01-01T07:48:42Z,crowdsec-mcp,0.1.0,Yashkumar Navadiya,MIT,13642,"Zero-dependency MCP server for CrowdSec IPS decisions, alerts, bouncers, and hub."
+2027-01-01T07:49:03Z,xpagesclient,1.0.0,,,11130,"Python client for the XPages scrape server (submit jobs, retrieve results)."
+2027-01-01T07:50:21Z,zexgram,2.2.28,rohon_x04,LGPL-3.0-or-later,8666935,Zexgram: asynchronous Telegram MTProto framework with rich-message integrations.
+2027-01-01T07:56:06Z,falco-mcp,0.1.0,Yashkumar Navadiya,MIT,13132,Zero-dependency MCP server for Falco eBPF runtime security rules and validation.
+2027-01-01T07:57:15Z,trendquant,0.0.1,TrendQuant Lab,MIT,3724,Open-source quantitative non-time bars and market data baseline toolkit by TrendQuant Lab.
+2027-01-01T07:57:20Z,trendquantpro,0.0.1,TrendQuant Lab,,3969,Official PyPI namespace reservation and subscriber installation guide for TrendQuant Pro by TrendQuant Lab.
+2027-01-01T07:57:58Z,servo-agent-sdk,0.0.1,,FSL-1.1-MIT,1796,Build agents that run on Servo
+2027-01-01T07:58:25Z,servo-agent-plugin-sdk,0.0.1,,FSL-1.1-MIT,1883,Write harness plugins for the Servo agent
+2027-01-01T08:00:50Z,tradeiq-lab-pro,1.0.0,,LicenseRef-TradeIQ-Commercial,63935916,"MCP server for backtesting Indian stock strategies: write a strategy, backtest it, export a report."
+2027-01-01T08:03:17Z,argocd-mcp,0.1.0,Yashkumar Navadiya,MIT,19723,"Zero-dependency MCP server for Argo CD GitOps apps, sync, diff, and rollbacks."
+2027-01-01T08:03:55Z,mcp-tool-overrides,0.1.0,Sri Krishna Lingamaneni,MIT,42560,"Override MCP tool names, descriptions and parameters for any client: a stdio proxy that hides tools (globs, read-only mode), renames or prefixes them, rewrites or shortens descriptions, edits paramet…"
+2027-01-01T08:09:03Z,sscm,0.1.0,Zach Boldyga,BSD-3-Clause,25699006,SSCM (Succinct Sparse Count Matrix): succinct sparse count arrays with native CPU & GPU execution
+2027-01-01T08:11:38Z,consul-mcp,0.1.0,Yashkumar Navadiya,MIT,19757,"Zero-dependency MCP server for HashiCorp Consul KV, services, and health checks."
+2027-01-01T08:12:29Z,reruncheck,0.1.0,,MIT,97905,Offline partial rerun diagnostics for GitHub Actions
+2027-01-01T08:14:42Z,context-tw,1.1.0,,MIT,80918,Standalone public self-evaluation runner for Context-TW 1.1.
+2027-01-01T08:16:17Z,kaepora,0.1.0,,MIT,235042,Zero-dependency Telegram Bot SDK for Cloudflare Python Workers.
+2027-01-01T08:16:24Z,edge-mem-core,0.2.0,Praveen Bala <praveen.bala@saneforce.io>,MIT OR Apache-2.0,4290047,"Lightweight, zero-LLM, CPU-first embedded agent memory library with optional 5-Gate API guard"
+2027-01-01T08:16:56Z,imagecategorizer,1.0.0,Fazri Gading,,39302,Add your description here
