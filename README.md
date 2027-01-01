@@ -8,39 +8,58 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 05:18 UTC
+## Latest list — 2027-01-01 06:21 UTC
 
-New packages created between 2027-01-01 04:19 UTC and 2027-01-01 05:18 UTC.
+New packages created between 2027-01-01 05:18 UTC and 2027-01-01 06:21 UTC.
 
-[Full CSV](data/new-packages-2027-01-01T05-18-47-518362Z.csv)
+[Full CSV](data/new-packages-2027-01-01T06-21-20-837565Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2027-01-01 04:09:36 | [bblink](https://pypi.org/project/bblink/) | 1.0.0 |  | 9.2 MB | High-performance Bayesian record linkage for two files, with matching models yo… |
-| 2027-01-01 04:21:05 | [macicascan](https://pypi.org/project/macicascan/) | 0.0.1 | Nanigashi Uji <53845049+nanig… | 164.7 kB | Native macOS document scanning, searchable PDFs, Vision OCR, and batch processi… |
-| 2027-01-01 04:21:07 | [searchpool](https://pypi.org/project/searchpool/) | 0.3.0 |  | 247.5 kB | Multi-provider web search router (CLI + MCP server) with automatic rate-limit f… |
-| 2027-01-01 04:21:35 | [kusto-query-cli](https://pypi.org/project/kusto-query-cli/) | 2.1.0 |  | 70.3 kB | Query Azure Data Explorer with KQL from a JSON/CSV CLI or an MCP stdio server |
-| 2027-01-01 04:23:41 | [stampsim](https://pypi.org/project/stampsim/) | 0.1.0 | Thanuja Withanage | 16.7 MB | A circuit simulator with DC/transient analysis and schematic drawing |
-| 2027-01-01 04:27:02 | [raptaboardlib](https://pypi.org/project/raptaboardlib/) | 0.1.0a1 | FRC Team 3200 (Raptacon) | 123.3 kB | Robot code library for raptaboard, an FRC driver dashboard |
-| 2027-01-01 04:29:13 | [semantic-model-rot](https://pypi.org/project/semantic-model-rot/) | 0.1.2 | Karth Kathas | 31.1 kB | Detect context rot in semantic models: governed definitions drifting from the p… |
-| 2027-01-01 04:33:21 | [tw-balance](https://pypi.org/project/tw-balance/) | 0.2.0 | Adam Noonan | 51.7 kB | Balanced A/B covariate matching via Bisection SDP + Top-Waterfill rounding with… |
-| 2027-01-01 04:37:32 | [sapya](https://pypi.org/project/sapya/) | 0.1.0 |  | 5.7 MB | Sapya — a fast, dependency-free computer algebra engine |
-| 2027-01-01 04:44:10 | [rendercanvasdawn](https://pypi.org/project/rendercanvasdawn/) | 3.1.2.1 | Almar Klein, Korijn van Golen | 274.2 kB | One canvas API, multiple backends. A fork of rendercanvas for wgpudawn. |
-| 2027-01-01 04:45:33 | [pygfxdawn](https://pypi.org/project/pygfxdawn/) | 0.18.0.1 | Almar Klein, Korijn van Golen | 2.4 MB | Powerful and versatile visualization for Python. A fork of pygfx on Dawn. |
-| 2027-01-01 04:47:53 | [fastplotlibdawn](https://pypi.org/project/fastplotlibdawn/) | 0.7.1.1 | Kushal Kolar, Caitlin Lewis | 675.3 kB | Next-gen fast plotting library running on WGPU using the Pygfx rendering engine… |
-| 2027-01-01 04:49:59 | [jc-paper-brief](https://pypi.org/project/jc-paper-brief/) | 0.1.0 | juncheng-tech | 13.7 kB | 把 arXiv 论文变成一份可读的 Markdown 简报（零第三方依赖） |
-| 2027-01-01 04:53:47 | [pylab-science](https://pypi.org/project/pylab-science/) | 0.6.0 | jinhao mo | 333.6 kB | 集成 NumPy、SciPy、Matplotlib 与物理化学库生态的第三方科学计算库 |
-| 2027-01-01 04:53:56 | [sidlifter](https://pypi.org/project/sidlifter/) | 0.2.0 | Josh Bailey | 1.5 MB | Lifts C64 SID playroutines from 6502 machine code to C. |
-| 2027-01-01 04:57:42 | [mesh-tinc](https://pypi.org/project/mesh-tinc/) | 20270101.2 |  | 4.1 MB | The engine of a light, fast mesh of your own computers: a changed tinc 1.1, bui… |
-| 2027-01-01 04:59:42 | [takdiff](https://pypi.org/project/takdiff/) | 0.6.0 | Alexander Zaikman | 9.2 MB | Keep the decisions a team approved in Git, short and cited by revision, for cod… |
-| 2027-01-01 05:05:01 | [gerasql](https://pypi.org/project/gerasql/) | 0.1.0 |  | 10.7 kB | Conector de GeraSQL para Python |
-| 2027-01-01 05:06:35 | [unpaismejor-purchase](https://pypi.org/project/unpaismejor-purchase/) | 8.2.1.post5 | Fundación Un País Mejor Inc | 255.2 kB | Purchases for Tryton |
-| 2027-01-01 05:07:03 | [unpaismejor-sale](https://pypi.org/project/unpaismejor-sale/) | 8.2.1.post5 | Fundación Un País Mejor Inc | 270.2 kB | Sale for Tryton |
-| 2027-01-01 05:07:32 | [unpaismejor-sale-advance-payment](https://pypi.org/project/unpaismejor-sale-advance-payment/) | 8.2.1.post5 | Fundación Un País Mejor Inc | 70.1 kB | Advance payments for sales in Tryton |
-| 2027-01-01 05:07:53 | [cagepixel-mcp](https://pypi.org/project/cagepixel-mcp/) | 0.1.0 |  | 2.7 kB | Thin client for the free CagePixel MCP puzzle tools (no puzzle data bundled) |
-| 2027-01-01 05:09:22 | [simlyx](https://pypi.org/project/simlyx/) | 1.0.0 | SimlyX Ltd <support@simlyx.co… | 18.4 kB | Official zero-dependency Python SDK for the SimlyX REST API — private SMS & Ema… |
-| 2027-01-01 05:10:26 | [mafold](https://pypi.org/project/mafold/) | 1.0.0 | Mafold | 8.1 kB | Mafold from your terminal: a command-line client, and the service that runs you… |
-| 2027-01-01 05:10:45 | [django-tinyasr](https://pypi.org/project/django-tinyasr/) | 0.1.0 | Ankit Poudel | 42.7 kB | A Django model field that transcribes uploaded audio in the background |
-| 2027-01-01 05:13:46 | [pacing-law](https://pypi.org/project/pacing-law/) | 0.1.0 | Reza Barati, Qinmin Vivian Hu… | 185.9 kB | Decide which steps of an AI agent to check when you can afford only a few check… |
-| 2027-01-01 05:14:07 | [memularity](https://pypi.org/project/memularity/) | 0.1.0 |  | 29.8 kB | Python SDK for the Memularity developer API: one memory per end user of your app |
-| 2027-01-01 05:17:53 | [silentwatch-sentinel-mcp](https://pypi.org/project/silentwatch-sentinel-mcp/) | 0.1.0 | Cenote Softworks <dev@cenotes… | 19.7 kB | 100% local, read-only stdio MCP server for SilentWatch Sentinel hardware health… |
+| 2027-01-01 05:18:52 | [rge-guard](https://pypi.org/project/rge-guard/) | 0.1.0 | Krishna Karanth, K S Archish,… | 599.4 kB | RGE Guard: checks every tool call an AI coding agent makes against a rule file… |
+| 2027-01-01 05:25:55 | [gas-facility-robot-sim](https://pypi.org/project/gas-facility-robot-sim/) | 0.1.0a2 | Ugwiyeon Lee | 20.8 MB | Composable inspection-study APIs, offline results and external robot/gas-runtim… |
+| 2027-01-01 05:26:43 | [mesh-controller](https://pypi.org/project/mesh-controller/) | 20270101.1 |  | 98.6 kB | The control desk of a light, fast mesh of your own computers: one file describe… |
+| 2027-01-01 05:26:50 | [mesh-node](https://pypi.org/project/mesh-node/) | 20270101.1 |  | 57.7 kB | Your seat at one computer of a light, fast mesh: see who is connected and how,… |
+| 2027-01-01 05:27:36 | [tingchao](https://pypi.org/project/tingchao/) | 0.1.1 | tanbopiao | 21.6 kB | 听潮：纯标准库 PCAP/PCAPNG 解析与流量摘要 MCP（SharkMCP 轻量化复刻） |
+| 2027-01-01 05:37:48 | [omnipython-gamelibs](https://pypi.org/project/omnipython-gamelibs/) | 0.11.0 |  | 181.7 kB | A small game engine in the shape of Pygame Zero |
+| 2027-01-01 05:38:06 | [omnipython-games](https://pypi.org/project/omnipython-games/) | 0.11.0 |  | 5.9 MB | The PyDevices Games launcher and Slingshot Moon |
+| 2027-01-01 05:38:50 | [kxco-blazon](https://pypi.org/project/kxco-blazon/) | 0.1.0 | KXCO | 14.2 MB | Draw images from a JSON scene, built for AI coding agents, plus fast image prep… |
+| 2027-01-01 05:42:00 | [star-blood](https://pypi.org/project/star-blood/) | 3.0.0 | Star | 166.0 kB | Star - easy, light and very fast Python library: website, API, bot and Discord… |
+| 2027-01-01 05:42:11 | [nuclei-mcp](https://pypi.org/project/nuclei-mcp/) | 0.3.0 | Yashkumar Navadiya | 13.8 kB | Token-efficient, zero-dependency MCP server for ProjectDiscovery Nuclei templat… |
+| 2027-01-01 05:42:12 | [handbrake-mcp](https://pypi.org/project/handbrake-mcp/) | 0.3.0 | Yashkumar Navadiya | 13.9 kB | Token-efficient, zero-dependency MCP server for HandBrakeCLI headless video tra… |
+| 2027-01-01 05:42:17 | [trivy-mcp](https://pypi.org/project/trivy-mcp/) | 0.3.0 | Yashkumar Navadiya | 13.7 kB | Token-efficient, zero-dependency MCP server for Trivy container, filesystem, Ia… |
+| 2027-01-01 05:43:12 | [rife-superboost-model-4-25-scale8](https://pypi.org/project/rife-superboost-model-4-25-scale8/) | 0.1.0 |  | 20.4 MB | RIFE 4.25-scale8 standard ONNX graphs for RIFE-SuperBoost |
+| 2027-01-01 05:43:15 | [rife-superboost-ort](https://pypi.org/project/rife-superboost-ort/) | 0.1.0 |  | 35.0 kB | Two-stage RIFE interpolation for ONNX Runtime |
+| 2027-01-01 05:43:16 | [rsb](https://pypi.org/project/rsb/) | 0.1.0 |  | 3.8 kB | RIFE-SuperBoost video frame interpolation |
+| 2027-01-01 05:43:18 | [wazuh-mcp](https://pypi.org/project/wazuh-mcp/) | 0.3.0 | Yashkumar Navadiya | 19.7 kB | Token-efficient, zero-dependency MCP server for Wazuh SIEM/XDR agents, alerts,… |
+| 2027-01-01 05:43:21 | [tailscale-mcp](https://pypi.org/project/tailscale-mcp/) | 0.3.0 | Yashkumar Navadiya | 19.8 kB | Token-efficient, zero-dependency MCP server for Tailscale tailnet devices, DNS,… |
+| 2027-01-01 05:43:34 | [tenable-mcp](https://pypi.org/project/tenable-mcp/) | 0.3.0 | Yashkumar Navadiya | 19.9 kB | Token-efficient, zero-dependency MCP server for Tenable.io / Tenable Vulnerabil… |
+| 2027-01-01 05:44:15 | [claricle](https://pypi.org/project/claricle/) | 0.1.0 | "Ribose Inc." <open.source@ri… | 22.2 MB | Python bindings for claricle: conversion and conformance over the 17-format vec… |
+| 2027-01-01 05:44:29 | [eikomatrix](https://pypi.org/project/eikomatrix/) | 0.1.0 | "Ribose Inc." <open.source@ri… | 267.0 kB | Python bindings for eikomatrix: the Eikomatrix Matrix Symbol super-model |
+| 2027-01-01 05:48:36 | [rife-superboost-model-4-25](https://pypi.org/project/rife-superboost-model-4-25/) | 0.1.0 |  | 20.4 MB | RIFE 4.25 standard ONNX graphs for RIFE-SuperBoost |
+| 2027-01-01 05:48:53 | [kicad-waymark](https://pypi.org/project/kicad-waymark/) | 0.1.0 | Alex Tait | 358.8 kB | Lets an AI agent route copper on the board you have open in KiCad 10, while you… |
+| 2027-01-01 05:49:26 | [loglo-fno](https://pypi.org/project/loglo-fno/) | 1.0.0 | Marimuthu Kalimuthu, David Ho… | 50.1 kB | LOGLO-FNO: Efficient Learning of Local and Global Features in Fourier Neural Op… |
+| 2027-01-01 05:49:58 | [subfinder-mcp](https://pypi.org/project/subfinder-mcp/) | 0.2.0 | Yashkumar Navadiya | 12.9 kB | Zero-dependency MCP server for ProjectDiscovery Subfinder subdomain discovery. |
+| 2027-01-01 05:50:00 | [katana-mcp](https://pypi.org/project/katana-mcp/) | 0.2.0 | Yashkumar Navadiya | 13.0 kB | Zero-dependency MCP server for ProjectDiscovery Katana web crawling and endpoin… |
+| 2027-01-01 05:50:00 | [types-aiobotocore-credentialbroker](https://pypi.org/project/types-aiobotocore-credentialbroker/) | 3.11.0 | Vlad Emelianov <vlad.emeliano… | 35.9 kB | Type annotations for aiobotocore CredentialBroker 3.11.0 service generated with… |
+| 2027-01-01 05:50:00 | [types-aiobotocore-credentialbroker-control](https://pypi.org/project/types-aiobotocore-credentialbroker-control/) | 3.11.0 | Vlad Emelianov <vlad.emeliano… | 52.9 kB | Type annotations for aiobotocore CredentialBrokerControl 3.11.0 service generat… |
+| 2027-01-01 05:50:01 | [gitleaks-mcp](https://pypi.org/project/gitleaks-mcp/) | 0.2.0 | Yashkumar Navadiya | 12.8 kB | Zero-dependency MCP server for Gitleaks secret and credential scanning in repos. |
+| 2027-01-01 05:50:03 | [types-aiobotocore-elb-proxy](https://pypi.org/project/types-aiobotocore-elb-proxy/) | 3.11.0 | Vlad Emelianov <vlad.emeliano… | 52.1 kB | Type annotations for aiobotocore ELBProxy 3.11.0 service generated with mypy-bo… |
+| 2027-01-01 05:51:13 | [checkov-mcp](https://pypi.org/project/checkov-mcp/) | 0.2.0 | Yashkumar Navadiya | 12.7 kB | Zero-dependency MCP server for Checkov IaC security scanning (Terraform, K8s, D… |
+| 2027-01-01 05:52:22 | [engpilot-mcp-server](https://pypi.org/project/engpilot-mcp-server/) | 0.1.1 | Sagar <sagarsamanta8261@gmail… | 1.2 MB | Universal Software Engineering Intelligence and Workflow Engine |
+| 2027-01-01 05:52:42 | [types-aiobotocore-opensearchmemory](https://pypi.org/project/types-aiobotocore-opensearchmemory/) | 3.11.0 | Vlad Emelianov <vlad.emeliano… | 53.5 kB | Type annotations for aiobotocore OpenSearchMemory 3.11.0 service generated with… |
+| 2027-01-01 05:54:15 | [contextvoyage](https://pypi.org/project/contextvoyage/) | 1.1.79 |  | 5.1 MB | Local-first codebase context engine for developers and coding agents |
+| 2027-01-01 05:54:39 | [nomos-mcp](https://pypi.org/project/nomos-mcp/) | 0.0.1 | Xinghua Zhao <zhaoxinghua07@1… | 7.8 kB | Name-reservation placeholder for the planned nomos-mcp stdio adapter (not yet f… |
+| 2027-01-01 05:56:28 | [karakuri-bot](https://pypi.org/project/karakuri-bot/) | 0.3.0 |  | 79.7 kB | Write bots for karakuri, in Python |
+| 2027-01-01 06:01:31 | [tandemtwister](https://pypi.org/project/tandemtwister/) | 0.8.3 | Lion Ward Al Raei | 5.4 MB | Genotyping of tandem repeats in long reads |
+| 2027-01-01 06:06:33 | [nomos-agent-mcp](https://pypi.org/project/nomos-agent-mcp/) | 0.0.1 | Xinghua Zhao <zhaoxinghua07@1… | 7.7 kB | Name-reservation placeholder for the planned nomos-agent-mcp alias of nomos-mcp… |
+| 2027-01-01 06:06:34 | [nomos-mcp-server](https://pypi.org/project/nomos-mcp-server/) | 0.0.1 | Xinghua Zhao <zhaoxinghua07@1… | 7.6 kB | Name-reservation placeholder for the planned nomos-mcp-server alias of nomos-mc… |
+| 2027-01-01 06:09:45 | [dmscripts](https://pypi.org/project/dmscripts/) | 0.3.0.dev2 | DrTexx | 19.5 kB | View and manage scripts in dmscripts. |
+| 2027-01-01 06:10:57 | [blood-diff](https://pypi.org/project/blood-diff/) | 0.1.0 | Chris Vaillancourt | 647.4 kB | Fast line diffs, patches and three-way merges, written in Blood |
+| 2027-01-01 06:11:25 | [crowdserve](https://pypi.org/project/crowdserve/) | 0.1.0 | Vineeth Karthikeya Varanasi,… | 932.1 kB | An LLM inference engine that computes a reply once when many users ask the same… |
+| 2027-01-01 06:12:42 | [aether-research](https://pypi.org/project/aether-research/) | 0.1.0 |  | 83.5 kB | Autonomous Exploration of Theoretical and Empirical Relativity |
+| 2027-01-01 06:13:00 | [traceguard-agent](https://pypi.org/project/traceguard-agent/) | 0.2.0 | Junseong Park | 1.7 MB | A guarded tool-calling agent traced with Sentry Agent Tracing, plus an offline… |
+| 2027-01-01 06:16:18 | [mcp-oauth-pkce-verifier](https://pypi.org/project/mcp-oauth-pkce-verifier/) | 0.1.0 | OpenMCP Verifier Maintainers | 37.3 kB | Pure-MIT, zero-dependency OAuth 2.1 + PKCE S256 + RFC 9728 + RFC 8707 security… |
+| 2027-01-01 06:16:47 | [starrail-cards](https://pypi.org/project/starrail-cards/) | 0.1.0a1 |  | 109.3 MB | Asynchronous, multilingual Honkai Star Rail cards for Enka and HoYoLAB |
+| 2027-01-01 06:17:14 | [nucifraga](https://pypi.org/project/nucifraga/) | 0.1.1 |  | 611.1 kB | Shared, auditable memory ledger for AI coding agents, backed by DuckDB 2.0 and… |
+| 2027-01-01 06:21:08 | [restic-mcp](https://pypi.org/project/restic-mcp/) | 0.1.0 | Yashkumar Navadiya | 13.7 kB | Zero-dependency MCP server for Restic encrypted backups, snapshots, and checks. |

@@ -1,41 +1,41 @@
 {
   "list": {
-    "count": 28,
-    "from": "2027-01-01T04:19:29.443361Z",
-    "path": "data/new-packages-2027-01-01T05-18-47-518362Z.csv",
-    "to": "2027-01-01T05:18:47.518362Z"
+    "count": 47,
+    "from": "2027-01-01T05:18:47.518362Z",
+    "path": "data/new-packages-2027-01-01T06-21-20-837565Z.csv",
+    "to": "2027-01-01T06:21:20.837565Z"
   },
   "pending": [
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2027-01-01T02:24:57Z",
       "package": "jurisdictions",
       "since": "2027-01-01T02:18:31.827774Z",
       "version": "99.0.0"
     },
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2027-01-01T02:22:51Z",
       "package": "nb-micromamba-kernels",
       "since": "2027-01-01T02:18:31.827774Z",
       "version": "99.0.0"
     },
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2027-01-01T02:24:50Z",
       "package": "wbi-jurisdictions",
       "since": "2027-01-01T02:18:31.827774Z",
       "version": "99.0.0"
     },
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2027-01-01T02:24:54Z",
       "package": "wbi-security",
       "since": "2027-01-01T02:18:31.827774Z",
       "version": "99.0.0"
     }
   ],
-  "serial": 46073142,
+  "serial": 46075588,
   "source_truncated": false,
-  "window": "2027-01-01T05:18:47.518362Z"
+  "window": "2027-01-01T06:21:20.837565Z"
 }

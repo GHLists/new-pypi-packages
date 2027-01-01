@@ -1,0 +1,48 @@
+created_at,package,version,author,license,size,summary
+2027-01-01T05:18:52Z,rge-guard,0.1.0,"Krishna Karanth, K S Archish, Athish Suhas M",MIT,599435,"RGE Guard: checks every tool call an AI coding agent makes against a rule file (Antigravity, Claude Code)"
+2027-01-01T05:25:55Z,gas-facility-robot-sim,0.1.0a2,Ugwiyeon Lee,GPL-3.0-only,20820737,"Composable inspection-study APIs, offline results and external robot/gas-runtime integration"
+2027-01-01T05:26:43Z,mesh-controller,20270101.1,,GPL-2.0-or-later,98592,"The control desk of a light, fast mesh of your own computers: one file describes them all; see what would change, apply it, watch every link"
+2027-01-01T05:26:50Z,mesh-node,20270101.1,,GPL-2.0-or-later,57669,"Your seat at one computer of a light, fast mesh: see who is connected and how, choose the paths, go back to an older setting"
+2027-01-01T05:27:36Z,tingchao,0.1.1,tanbopiao,MIT,21636,听潮：纯标准库 PCAP/PCAPNG 解析与流量摘要 MCP（SharkMCP 轻量化复刻）
+2027-01-01T05:37:48Z,omnipython-gamelibs,0.11.0,,MIT,181713,A small game engine in the shape of Pygame Zero
+2027-01-01T05:38:06Z,omnipython-games,0.11.0,,MIT,5909776,The PyDevices Games launcher and Slingshot Moon
+2027-01-01T05:38:50Z,kxco-blazon,0.1.0,KXCO,MIT OR Apache-2.0,14246654,"Draw images from a JSON scene, built for AI coding agents, plus fast image preparation for AI pipelines"
+2027-01-01T05:42:00Z,star-blood,3.0.0,Star,MIT,165970,"Star - easy, light and very fast Python library: website, API, bot and Discord music with blood.*"
+2027-01-01T05:42:11Z,nuclei-mcp,0.3.0,Yashkumar Navadiya,MIT,13832,"Token-efficient, zero-dependency MCP server for ProjectDiscovery Nuclei template scanning and triage."
+2027-01-01T05:42:12Z,handbrake-mcp,0.3.0,Yashkumar Navadiya,MIT,13933,"Token-efficient, zero-dependency MCP server for HandBrakeCLI headless video transcoding and presets."
+2027-01-01T05:42:17Z,trivy-mcp,0.3.0,Yashkumar Navadiya,MIT,13732,"Token-efficient, zero-dependency MCP server for Trivy container, filesystem, IaC, and SBOM vulnerability scanning."
+2027-01-01T05:43:12Z,rife-superboost-model-4-25-scale8,0.1.0,,MIT,20448085,RIFE 4.25-scale8 standard ONNX graphs for RIFE-SuperBoost
+2027-01-01T05:43:15Z,rife-superboost-ort,0.1.0,,MIT,34973,Two-stage RIFE interpolation for ONNX Runtime
+2027-01-01T05:43:16Z,rsb,0.1.0,,MIT,3848,RIFE-SuperBoost video frame interpolation
+2027-01-01T05:43:18Z,wazuh-mcp,0.3.0,Yashkumar Navadiya,MIT,19726,"Token-efficient, zero-dependency MCP server for Wazuh SIEM/XDR agents, alerts, and syscheck."
+2027-01-01T05:43:21Z,tailscale-mcp,0.3.0,Yashkumar Navadiya,MIT,19797,"Token-efficient, zero-dependency MCP server for Tailscale tailnet devices, DNS, and ACLs."
+2027-01-01T05:43:34Z,tenable-mcp,0.3.0,Yashkumar Navadiya,MIT,19917,"Token-efficient, zero-dependency MCP server for Tenable.io / Tenable Vulnerability Management."
+2027-01-01T05:44:15Z,claricle,0.1.0,"""Ribose Inc."" <open.source@ribose.com>",BSD-2-Clause,22193743,"Python bindings for claricle: conversion and conformance over the 17-format vector, raster and matrix hub"
+2027-01-01T05:44:29Z,eikomatrix,0.1.0,"""Ribose Inc."" <open.source@ribose.com>",BSD-2-Clause,267031,Python bindings for eikomatrix: the Eikomatrix Matrix Symbol super-model
+2027-01-01T05:48:36Z,rife-superboost-model-4-25,0.1.0,,MIT,20447779,RIFE 4.25 standard ONNX graphs for RIFE-SuperBoost
+2027-01-01T05:48:53Z,kicad-waymark,0.1.0,Alex Tait,Apache-2.0,358815,"Lets an AI agent route copper on the board you have open in KiCad 10, while you watch (MCP server)"
+2027-01-01T05:49:26Z,loglo-fno,1.0.0,"Marimuthu Kalimuthu, David Holzmüller, Mathias Niepert",MIT,50144,LOGLO-FNO: Efficient Learning of Local and Global Features in Fourier Neural Operators (TMLR 2025)
+2027-01-01T05:49:58Z,subfinder-mcp,0.2.0,Yashkumar Navadiya,MIT,12862,Zero-dependency MCP server for ProjectDiscovery Subfinder subdomain discovery.
+2027-01-01T05:50:00Z,katana-mcp,0.2.0,Yashkumar Navadiya,MIT,12972,Zero-dependency MCP server for ProjectDiscovery Katana web crawling and endpoints.
+2027-01-01T05:50:00Z,types-aiobotocore-credentialbroker,3.11.0,Vlad Emelianov <vlad.emelianov.nz@gmail.com>,MIT,35854,Type annotations for aiobotocore CredentialBroker 3.11.0 service generated with mypy-boto3-builder 8.12.0
+2027-01-01T05:50:00Z,types-aiobotocore-credentialbroker-control,3.11.0,Vlad Emelianov <vlad.emelianov.nz@gmail.com>,MIT,52945,Type annotations for aiobotocore CredentialBrokerControl 3.11.0 service generated with mypy-boto3-builder 8.12.0
+2027-01-01T05:50:01Z,gitleaks-mcp,0.2.0,Yashkumar Navadiya,MIT,12839,Zero-dependency MCP server for Gitleaks secret and credential scanning in repos.
+2027-01-01T05:50:03Z,types-aiobotocore-elb-proxy,3.11.0,Vlad Emelianov <vlad.emelianov.nz@gmail.com>,MIT,52119,Type annotations for aiobotocore ELBProxy 3.11.0 service generated with mypy-boto3-builder 8.12.0
+2027-01-01T05:51:13Z,checkov-mcp,0.2.0,Yashkumar Navadiya,MIT,12707,"Zero-dependency MCP server for Checkov IaC security scanning (Terraform, K8s, Docker)."
+2027-01-01T05:52:22Z,engpilot-mcp-server,0.1.1,Sagar <sagarsamanta8261@gmail.com>,Apache-2.0,1166105,Universal Software Engineering Intelligence and Workflow Engine
+2027-01-01T05:52:42Z,types-aiobotocore-opensearchmemory,3.11.0,Vlad Emelianov <vlad.emelianov.nz@gmail.com>,MIT,53530,Type annotations for aiobotocore OpenSearchMemory 3.11.0 service generated with mypy-boto3-builder 8.12.0
+2027-01-01T05:54:15Z,contextvoyage,1.1.79,,MIT,5092718,Local-first codebase context engine for developers and coding agents
+2027-01-01T05:54:39Z,nomos-mcp,0.0.1,Xinghua Zhao <zhaoxinghua07@126.com>,Proprietary,7820,Name-reservation placeholder for the planned nomos-mcp stdio adapter (not yet functional).
+2027-01-01T05:56:28Z,karakuri-bot,0.3.0,,MIT,79684,"Write bots for karakuri, in Python"
+2027-01-01T06:01:31Z,tandemtwister,0.8.3,Lion Ward Al Raei,LicenseRef-BSD-3-Clause-Non-Commercial,5361092,Genotyping of tandem repeats in long reads
+2027-01-01T06:06:33Z,nomos-agent-mcp,0.0.1,Xinghua Zhao <zhaoxinghua07@126.com>,Proprietary,7652,Name-reservation placeholder for the planned nomos-agent-mcp alias of nomos-mcp (not yet functional).
+2027-01-01T06:06:34Z,nomos-mcp-server,0.0.1,Xinghua Zhao <zhaoxinghua07@126.com>,Proprietary,7618,Name-reservation placeholder for the planned nomos-mcp-server alias of nomos-mcp (not yet functional).
+2027-01-01T06:09:45Z,dmscripts,0.3.0.dev2,DrTexx,,19489,View and manage scripts in dmscripts.
+2027-01-01T06:10:57Z,blood-diff,0.1.0,Chris Vaillancourt,MIT,647439,"Fast line diffs, patches and three-way merges, written in Blood"
+2027-01-01T06:11:25Z,crowdserve,0.1.0,"Vineeth Karthikeya Varanasi, Abhinav Krishna Diddigam",Apache-2.0,932100,An LLM inference engine that computes a reply once when many users ask the same question
+2027-01-01T06:12:42Z,aether-research,0.1.0,,,83514,Autonomous Exploration of Theoretical and Empirical Relativity
+2027-01-01T06:13:00Z,traceguard-agent,0.2.0,Junseong Park,MIT,1668925,"A guarded tool-calling agent traced with Sentry Agent Tracing, plus an offline envelope replay viewer"
+2027-01-01T06:16:18Z,mcp-oauth-pkce-verifier,0.1.0,OpenMCP Verifier Maintainers,MIT,37308,"Pure-MIT, zero-dependency OAuth 2.1 + PKCE S256 + RFC 9728 + RFC 8707 security verifier for Model Context Protocol (MCP) servers with SARIF 2.1.0, JSON, HTML, and SVG badge output."
+2027-01-01T06:16:47Z,starrail-cards,0.1.0a1,,,109337279,"Asynchronous, multilingual Honkai Star Rail cards for Enka and HoYoLAB"
+2027-01-01T06:17:14Z,nucifraga,0.1.1,,AGPL-3.0-or-later,611140,"Shared, auditable memory ledger for AI coding agents, backed by DuckDB 2.0 and served over Quack."
+2027-01-01T06:21:08Z,restic-mcp,0.1.0,Yashkumar Navadiya,MIT,13685,"Zero-dependency MCP server for Restic encrypted backups, snapshots, and checks."
