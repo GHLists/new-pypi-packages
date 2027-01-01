@@ -8,41 +8,39 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 12:20 UTC
+## Latest list — 2027-01-01 13:20 UTC
 
-New packages created between 2027-01-01 11:18 UTC and 2027-01-01 12:20 UTC.
+New packages created between 2027-01-01 12:20 UTC and 2027-01-01 13:20 UTC.
 
-[Full CSV](data/new-packages-2027-01-01T12-20-38-245188Z.csv)
+[Full CSV](data/new-packages-2027-01-01T13-20-52-546066Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2027-01-01 11:19:25 | [beton](https://pypi.org/project/beton/) | 0.1.0 |  | 8.1 MB | A private, configurable daily journal that runs on your own computer. |
-| 2027-01-01 11:21:27 | [sentry-tikv-nodestore](https://pypi.org/project/sentry-tikv-nodestore/) | 0.7.1 |  | 3.7 MB | Sentry NodeStorage backend for TiKV RawKV with a native PyO3 client |
-| 2027-01-01 11:23:51 | [mowa-agent-framework](https://pypi.org/project/mowa-agent-framework/) | 0.1.0 | Bruce Gardiner (ScrAtcH) | 30.0 kB | MO·WA profile for Microsoft Agent Framework |
-| 2027-01-01 11:29:06 | [futurecut](https://pypi.org/project/futurecut/) | 0.4.4 | AmirHosein Mirzanejad | 72.9 kB | Your features saw the future. Cut it out. Causality-first data-leakage audit fo… |
-| 2027-01-01 11:31:26 | [minimindslab-integer-interval-merge](https://pypi.org/project/minimindslab-integer-interval-merge/) | 0.1.0 |  | 8.9 kB | Merge overlapping or touching half-open integer intervals. |
-| 2027-01-01 11:32:32 | [uat-sdk](https://pypi.org/project/uat-sdk/) | 2027.101.0 |  | 28.6 MB | Async Python bindings for UAT on Linux, macOS and Windows |
-| 2027-01-01 11:37:00 | [fntune](https://pypi.org/project/fntune/) | 0.0.1 | "fntune, Inc." <hi@fntune.ai> | 12.7 kB | fntune — open-source durable workflows for AI agents you can edit mid-flight |
-| 2027-01-01 11:39:09 | [fragify](https://pypi.org/project/fragify/) | 1.0.0 | Fragify | 103.0 kB | Official Python SDK for the Fragify API: buy Telegram Stars, Premium, NFT gifts… |
-| 2027-01-01 11:45:18 | [cbes](https://pypi.org/project/cbes/) | 0.1.0 | Imaaann | 13.5 kB | Clustering-Based Expert Selection for Dynamic Ensemble Selection |
-| 2027-01-01 11:45:28 | [mirrorlake](https://pypi.org/project/mirrorlake/) | 0.0.3 | Dimitris Traskas | 33.8 kB | Test Databricks SDK workflows offline with isolated, in-memory workspaces. |
-| 2027-01-01 11:46:31 | [puc-cli](https://pypi.org/project/puc-cli/) | 0.4.0 |  | 8.9 MB | PvZ's Ultimate Calculator |
-| 2027-01-01 11:47:39 | [llmcarpool](https://pypi.org/project/llmcarpool/) | 0.1.0 | Pratik kodag | 78.6 kB | A small LLM inference engine with continuous batching, a live dashboard and an… |
-| 2027-01-01 11:51:16 | [askcrawl-mcp](https://pypi.org/project/askcrawl-mcp/) | 0.1.2 | AskCrawl <support@askcrawl.co… | 32.4 kB | Official Python stdio bridge to AskCrawl’s hosted MCP server. AskCrawl 官方 Pytho… |
-| 2027-01-01 11:53:04 | [cityrings](https://pypi.org/project/cityrings/) | 1.0.0 | abdelaalimouid | 5.7 MB | Map posters that show how your city grew: every street coloured by the year its… |
-| 2027-01-01 11:54:03 | [re-harness](https://pypi.org/project/re-harness/) | 0.1.0 | Junaid Hassan | 116.7 kB | A minimal, extensible agent harness for research and production. |
-| 2027-01-01 11:54:05 | [dex-connector-chukou1](https://pypi.org/project/dex-connector-chukou1/) | 0.1.0 |  | 84.1 kB | Chukou1 connector for Dex Flows |
-| 2027-01-01 11:54:58 | [veriprep](https://pypi.org/project/veriprep/) | 0.1.0 |  | 120.8 kB | Local, single-input extraction and page checks over CLI and stdio MCP |
-| 2027-01-01 11:55:25 | [sla-ucb](https://pypi.org/project/sla-ucb/) | 0.2.0 | Song Lai, Shunyu Yao, Ji Cheng | 41.9 kB | Retargetable LLM routing under request-level outcome constraints |
-| 2027-01-01 11:55:45 | [kelvost](https://pypi.org/project/kelvost/) | 0.1.0 | Hungyu Lin | 138.6 kB | Find privilege escalation paths from one HashiCorp Vault or OpenBao token |
-| 2027-01-01 11:56:14 | [bamdude-tunnel](https://pypi.org/project/bamdude-tunnel/) | 2026.12.2.1 | Valeriy V. Pushkar | 53.7 MB | A Cloudflare Tunnel client that can reach BamDude on this machine and nothing e… |
-| 2027-01-01 12:03:52 | [mcp-http-probe](https://pypi.org/project/mcp-http-probe/) | 0.1.1 | Everlasting Data Labs <117031… | 34.3 kB | Zero-dependency CLI and GitHub Action to probe MCP Streamable HTTP (/mcp) endpo… |
-| 2027-01-01 12:04:02 | [ai-crawler-audit](https://pypi.org/project/ai-crawler-audit/) | 0.1.1 | Everlasting Data Labs <117031… | 31.5 kB | Zero-dependency CLI and GitHub Action to audit robots.txt AI-crawler access (GP… |
-| 2027-01-01 12:06:46 | [plurex](https://pypi.org/project/plurex/) | 0.11.0 | Plurex Technologies Ltd | 182.7 kB | The Python client of the Plurex SDK: one trading API for many exchanges and bro… |
-| 2027-01-01 12:07:54 | [pytest-context](https://pypi.org/project/pytest-context/) | 0.3.2 | Ruchir Chawdhry | 136.8 kB | Failure-first, agent-oriented pytest diagnostics |
-| 2027-01-01 12:11:03 | [pythoc-runtime](https://pypi.org/project/pythoc-runtime/) | 0.0.1 |  | 322.5 kB | Run PythoC tasks from Python with futures, asyncio and parallel loops |
-| 2027-01-01 12:12:58 | [corp](https://pypi.org/project/corp/) | 0.0.1 | Zabiullah Khan, Syeda Zoya, J… | 284.7 kB | Self-hosted workplace messaging, requests and announcements. |
-| 2027-01-01 12:17:08 | [duoplus-market-notes](https://pypi.org/project/duoplus-market-notes/) | 0.1.0 | Ethan Zhang | 9.3 kB | Field notes and cost helpers for running several small cross-border storefronts… |
-| 2027-01-01 12:19:54 | [moat-audio-radio](https://pypi.org/project/moat-audio-radio/) | 0.0.4 | Matthias Urlichs <matthias@ur… | 31.9 kB | A gesture-controlled radio for Music Assistant |
-| 2027-01-01 12:20:03 | [openai-agents-grafomem](https://pypi.org/project/openai-agents-grafomem/) | 0.1.0 | "Ulissy s.r.l." <hello@grafom… | 14.5 kB | Signed erasure receipts for OpenAI Agents SDK sessions |
-| 2027-01-01 12:20:07 | [moat-audio-radio-front](https://pypi.org/project/moat-audio-radio-front/) | 0.0.1 | Matthias Urlichs <matthias@ur… | 10.8 kB | The front-end of the gesture-controlled radio, on a host |
+| 2027-01-01 12:21:07 | [luneor](https://pypi.org/project/luneor/) | 0.1.0 | "Luna Space Ltd." <info@lunas… | 10.5 MB | luneor: low-thrust transfers of many revolutions (electric orbit raising) desig… |
+| 2027-01-01 12:22:42 | [xtts-core](https://pypi.org/project/xtts-core/) | 0.1.0 | daswer123 | 93.5 kB | Shared XTTS v2 inference, streaming, voice caching, and fine-tuning core for xt… |
+| 2027-01-01 12:26:23 | [portable-maker](https://pypi.org/project/portable-maker/) | 2.0.0 | Danil Boldyrev | 59.6 kB | Package any Python, ML, FastAPI, or bot project into a truly relocatable portab… |
+| 2027-01-01 12:29:01 | [calculadora-dilucion-molar-cr](https://pypi.org/project/calculadora-dilucion-molar-cr/) | 1.0.0 |  | 3.4 kB | Calculadora de dilución seriada y conversión de molaridad para laboratorio en e… |
+| 2027-01-01 12:30:09 | [ferriskit](https://pypi.org/project/ferriskit/) | 0.4.0 |  | 32.9 MB | 254 offline tools for PDFs, images, data, text and more, for the terminal and f… |
+| 2027-01-01 12:31:06 | [zarr-checkup](https://pypi.org/project/zarr-checkup/) | 0.1.0 |  | 114.4 kB | Is this Zarr store complete? Finds gaps and suspicious chunks from the object l… |
+| 2027-01-01 12:31:53 | [aliquot-dilution-bench](https://pypi.org/project/aliquot-dilution-bench/) | 1.0.0 |  | 3.7 kB | Analytical laboratory stock concentration, aliquot transfer volume, and serial… |
+| 2027-01-01 12:32:20 | [jocforge](https://pypi.org/project/jocforge/) | 2.0.0 |  | 21.8 MB | JOCForge fixed-speaker PCM encoder and ADM BWF file interface |
+| 2027-01-01 12:34:23 | [awharness](https://pypi.org/project/awharness/) | 0.1.0 | Aitherium | 23.6 kB | The Aither World super agent harness umbrella — composes awdk, awsh, cognitive… |
+| 2027-01-01 12:38:05 | [dbtv](https://pypi.org/project/dbtv/) | 1.0.1 | Stanley Law | 1.1 MB | A portable dbt catalog and interactive column lineage viewer |
+| 2027-01-01 12:41:34 | [rustchunk](https://pypi.org/project/rustchunk/) | 0.1.0 |  | 25.9 MB | Structure-aware, token-budgeted text, Markdown, and AST code chunker powered by… |
+| 2027-01-01 12:45:11 | [enhanced-image-processor](https://pypi.org/project/enhanced-image-processor/) | 1.0.0 | Michail Semoglou | 1.5 MB | CLAHE-based image contrast enhancement with batch processing and a command-line… |
+| 2027-01-01 12:47:19 | [anbo-proxy-check](https://pypi.org/project/anbo-proxy-check/) | 0.1.0 | AnBo Network Tools <noreply@a… | 97.9 kB | Zero-dependency async Python SDK, CLI & MCP server for SOCKS5/HTTP proxy verifi… |
+| 2027-01-01 12:50:04 | [metricist](https://pypi.org/project/metricist/) | 0.1.0 |  | 166.0 kB | On-demand observability for people and AI agents. |
+| 2027-01-01 12:53:00 | [repoweave-cli](https://pypi.org/project/repoweave-cli/) | 1.0.0 | adityadebnath009 | 224.0 kB | Local-first terminal feature reverse-engineering and transposition engine for P… |
+| 2027-01-01 12:53:50 | [xca-mcp](https://pypi.org/project/xca-mcp/) | 0.1.0 |  | 28.4 kB | MCP server for XCA (X Certificate and Key management): manage keys and certific… |
+| 2027-01-01 12:53:58 | [fa-text-tools](https://pypi.org/project/fa-text-tools/) | 0.1.0 |  | 33.8 kB | Small, dependency-free Persian text utilities: normalization, digits, slugs, nu… |
+| 2027-01-01 12:54:01 | [crunja](https://pypi.org/project/crunja/) | 0.1.0 | Arne B. Hölter | 718.5 kB | Differentiable finite-difference time-domain framework for acoustics and fluid… |
+| 2027-01-01 12:57:12 | [agent-fit-cli](https://pypi.org/project/agent-fit-cli/) | 0.1.4 | Jon Meitz | 93.9 kB | Free local-first pre-run capability, context, permission and rate-limit checks… |
+| 2027-01-01 13:00:51 | [betterprivacy-openai-agents](https://pypi.org/project/betterprivacy-openai-agents/) | 0.2.0 |  | 8.5 kB | BetterPrivacy input and output guardrails and check tools for the OpenAI Agents… |
+| 2027-01-01 13:03:19 | [kaelon-preswap-guard](https://pypi.org/project/kaelon-preswap-guard/) | 1.2.10 |  | 27.0 kB | Fail-closed KaelOn pre-swap guard and stdio MCP bridge |
+| 2027-01-01 13:03:34 | [esthien-argus](https://pypi.org/project/esthien-argus/) | 0.1.0 |  | 19.3 MB | Argus checks what a connected coding agent hands to it before it runs, and keep… |
+| 2027-01-01 13:04:04 | [giry](https://pypi.org/project/giry/) | 1.0.0 |  | 4.1 kB | Язык программирования Giry |
+| 2027-01-01 13:05:02 | [esthien-argus-native](https://pypi.org/project/esthien-argus-native/) | 1.1.0 | Esthien Labs <contact@esthien… | 6.3 MB | The Argus Core decision engine as a Python extension, official build: canonical… |
+| 2027-01-01 13:07:19 | [surveyreplay](https://pypi.org/project/surveyreplay/) | 0.1.0a3 | Prianto Sanema Wau | 113.3 kB | Compare two XLSForms and measure eligibility and indicator changes on the same… |
+| 2027-01-01 13:10:21 | [antibug](https://pypi.org/project/antibug/) | 0.1.0 | Nickunj Chopra | 40.1 kB | Hear about it when your app breaks. Errors, scheduled jobs and deploys for Anti… |
+| 2027-01-01 13:11:40 | [authzero](https://pypi.org/project/authzero/) | 0.1.0 | AuthZero | 57.9 kB | Check tokens and webhooks from AuthZero, get tokens for services, and ask for a… |
+| 2027-01-01 13:20:20 | [personal-context](https://pypi.org/project/personal-context/) | 0.4.1 | justinzm | 182.3 kB | Local-first Markdown memory shared across Claude Code, Codex, Cursor, Antigravi… |

@@ -1,0 +1,29 @@
+created_at,package,version,author,license,size,summary
+2027-01-01T12:21:07Z,luneor,0.1.0,"""Luna Space Ltd."" <info@lunaspace.eu>",MPL-2.0,10461420,"luneor: low-thrust transfers of many revolutions (electric orbit raising) designed, flown and budgeted, on lunorbit"
+2027-01-01T12:22:42Z,xtts-core,0.1.0,daswer123,MPL-2.0,93458,"Shared XTTS v2 inference, streaming, voice caching, and fine-tuning core for xtts-api-server, xtts-webui, and xtts-finetune-webui."
+2027-01-01T12:26:23Z,portable-maker,2.0.0,Danil Boldyrev,"MIT License Copyright (c) 2024 Danil Boldyrev Permission is hereby granted, free of charge, to any…",59641,"Package any Python, ML, FastAPI, or bot project into a truly relocatable portable bundle powered by uv and Astral standalone Python."
+2027-01-01T12:29:01Z,calculadora-dilucion-molar-cr,1.0.0,,MIT,3429,Calculadora de dilución seriada y conversión de molaridad para laboratorio en español.
+2027-01-01T12:30:09Z,ferriskit,0.4.0,,MIT,32870666,"254 offline tools for PDFs, images, data, text and more, for the terminal and for AI agents over MCP"
+2027-01-01T12:31:06Z,zarr-checkup,0.1.0,,MIT,114359,"Is this Zarr store complete? Finds gaps and suspicious chunks from the object listing, without reading the data."
+2027-01-01T12:31:53Z,aliquot-dilution-bench,1.0.0,,MIT,3716,"Analytical laboratory stock concentration, aliquot transfer volume, and serial dilution planner."
+2027-01-01T12:32:20Z,jocforge,2.0.0,,Apache-2.0,21813927,JOCForge fixed-speaker PCM encoder and ADM BWF file interface
+2027-01-01T12:34:23Z,awharness,0.1.0,Aitherium,Apache-2.0,23645,"The Aither World super agent harness umbrella — composes awdk, awsh, cognitive bricks (awpredict, awm, awgraph, awrepl, awrecurse, awgit, awrise), awneuron, awmodel, awengine, and MicroSec behind one…"
+2027-01-01T12:38:05Z,dbtv,1.0.1,Stanley Law,MIT,1120275,A portable dbt catalog and interactive column lineage viewer
+2027-01-01T12:41:34Z,rustchunk,0.1.0,,MIT OR Apache-2.0,25934454,"Structure-aware, token-budgeted text, Markdown, and AST code chunker powered by Rust"
+2027-01-01T12:45:11Z,enhanced-image-processor,1.0.0,Michail Semoglou,MIT,1513865,CLAHE-based image contrast enhancement with batch processing and a command-line interface.
+2027-01-01T12:47:19Z,anbo-proxy-check,0.1.0,AnBo Network Tools <noreply@anbolink.com>,MIT,97891,"Zero-dependency async Python SDK, CLI & MCP server for SOCKS5/HTTP proxy verification, residential/native IP grading, and AI platform reachability checks."
+2027-01-01T12:50:04Z,metricist,0.1.0,,Apache-2.0,165956,On-demand observability for people and AI agents.
+2027-01-01T12:53:00Z,repoweave-cli,1.0.0,adityadebnath009,MIT,224043,Local-first terminal feature reverse-engineering and transposition engine for Python backends.
+2027-01-01T12:53:50Z,xca-mcp,0.1.0,,MIT,28373,MCP server for XCA (X Certificate and Key management): manage keys and certificates with AI agents
+2027-01-01T12:53:58Z,fa-text-tools,0.1.0,,MIT,33758,"Small, dependency-free Persian text utilities: normalization, digits, slugs, number words, Iranian mobile numbers, and Jalali dates."
+2027-01-01T12:54:01Z,crunja,0.1.0,Arne B. Hölter,BSD-3-Clause,718503,"Differentiable finite-difference time-domain framework for acoustics and fluid dynamics, written with JAX"
+2027-01-01T12:57:12Z,agent-fit-cli,0.1.4,Jon Meitz,MIT,93867,"Free local-first pre-run capability, context, permission and rate-limit checks for multi-model agent workflows (AgentFit Lite)."
+2027-01-01T13:00:51Z,betterprivacy-openai-agents,0.2.0,,Apache-2.0,8482,BetterPrivacy input and output guardrails and check tools for the OpenAI Agents SDK
+2027-01-01T13:03:19Z,kaelon-preswap-guard,1.2.10,,MIT,26968,Fail-closed KaelOn pre-swap guard and stdio MCP bridge
+2027-01-01T13:03:34Z,esthien-argus,0.1.0,,LicenseRef-Esthien-Community,19287109,"Argus checks what a connected coding agent hands to it before it runs, and keeps a signed record you can verify"
+2027-01-01T13:04:04Z,giry,1.0.0,,,4120,Язык программирования Giry
+2027-01-01T13:05:02Z,esthien-argus-native,1.1.0,Esthien Labs <contact@esthien.com>,LicenseRef-Esthien-Community,6301506,"The Argus Core decision engine as a Python extension, official build: canonical proposal bytes in, a decision out, each decision counted against the trial or the account's plan."
+2027-01-01T13:07:19Z,surveyreplay,0.1.0a3,Prianto Sanema Wau,MIT,113285,Compare two XLSForms and measure eligibility and indicator changes on the same historical responses.
+2027-01-01T13:10:21Z,antibug,0.1.0,Nickunj Chopra,MIT,40072,"Hear about it when your app breaks. Errors, scheduled jobs and deploys for AntiBug."
+2027-01-01T13:11:40Z,authzero,0.1.0,AuthZero,Apache-2.0,57937,"Check tokens and webhooks from AuthZero, get tokens for services, and ask for access decisions"
+2027-01-01T13:20:20Z,personal-context,0.4.1,justinzm,"MIT License Copyright (c) 2026 草根之明 Permission is hereby granted, free of charge, to any person obt…",182259,"Local-first Markdown memory shared across Claude Code, Codex, Cursor, Antigravity, and Orca."
