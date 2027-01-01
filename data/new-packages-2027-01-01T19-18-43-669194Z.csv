@@ -1,0 +1,54 @@
+created_at,package,version,author,license,size,summary
+2027-01-01T18:23:26Z,phala-gpu,0.1.0,V SS Karthik,Apache-2.0,21156,"Optional GPU backend registry, resolver, and management layer for Phala."
+2027-01-01T18:23:37Z,streamlit-pdf-redaction,1.0.0,SnapApp <hello@snapapp.im>,LicenseRef-SnapApp-Annotate,54020,Permanent client-side PDF redaction and automatic PII detection component for Streamlit. Flattens pages locally with zero surviving text streams or metadata and verifies 0 leaks.
+2027-01-01T18:24:03Z,phala-backend-vulkan,0.1.0,V SS Karthik,Apache-2.0,25289,Optional Vulkan compute backend plugin for Phala.
+2027-01-01T18:24:12Z,dustmap-specclip,0.1.2rc2,,,23077,Local queries of the three-dimensional Galactic reddening map
+2027-01-01T18:25:11Z,sec-ratios,0.1.0,Himanshu Raghav,MIT,12990,Fetch SEC EDGAR filings and compute financial ratios with local SQLite caching.
+2027-01-01T18:28:07Z,shipmantis,0.1.0,Tamam Labs Limited Liability Co.,MIT,74980,Typed synchronous and asynchronous clients for Mantis
+2027-01-01T18:29:44Z,hivibes-spendgate,0.2.0,Hi Vibes LLC,MIT,71178,Framework-agnostic safety harness: caps and STOP enforced outside the model.
+2027-01-01T18:31:43Z,mia-jeeg,0.3.0,,Apache-2.0,64318,Local-first control plane for an Orchestrator fleet on Apple Silicon
+2027-01-01T18:31:50Z,humanagain,0.1.2,Jeongwan Jeon,"MIT License Copyright (c) 2027 Jeongwan Jeon Permission is hereby granted, free of charge, to any p…",400292,Rewrite AI-sounding drafts in a human voice using style profiles built from pre-2022 writing
+2027-01-01T18:33:19Z,dataflow-csv-check,0.2.0,,MIT,13177,Validate CSV data against reusable JSON contracts
+2027-01-01T18:37:13Z,knubase,0.3.3,"""SlashGuard Inc."" <support@slashguard.com>",Apache-2.0,51571,"Official Python SDK for KnuBase — PostgreSQL 18-first, FORCE RLS Backend-as-a-Service"
+2027-01-01T18:37:38Z,trecorder,0.1.0,Leonard Schuler,MIT,114875,Records both sides of a call in the browser and transcribes it locally with faster-whisper
+2027-01-01T18:38:36Z,git-word-count,0.1.1,,GPL-3.0-or-later,41328,Fast CLI tool to count lines of code and git activity across local repositories
+2027-01-01T18:39:26Z,zotero-marginalia,0.1.0,Deven Mistry,LicenseRef-MITNC-1.0,127851,Turn Zotero paper highlights and margin questions into reading-gap diagnoses and active-defense drills
+2027-01-01T18:40:00Z,cqur-lang,0.9.2,C-qUR,MIT,66698,C-qUR Language: Capability-bounded governance compiler and plug-and-play MCP proxy firewall
+2027-01-01T18:41:47Z,coc-kit-data,1.1.0,,MIT,1642898,"Typed, offline, schema-validated Clash of Clans game data package"
+2027-01-01T18:42:02Z,mosaic-poker,0.1.0,,Apache-2.0,1918547,"Open-weight No-Limit Hold'em policies, a Rust hand engine and paired poker benchmarks"
+2027-01-01T18:42:29Z,visioncap,0.2.1,,MIT,46426,Read the latest Wayland window or display frame from Python
+2027-01-01T18:44:24Z,llm-claude-mem,0.1.0,,Apache-2.0,23553,"Read-only recall from a local Claude-Mem worker, for LLM"
+2027-01-01T18:46:16Z,airflow-provider-contextdev,0.1.0,Andrew Kalik,Apache-2.0,41961,"Apache Airflow provider for Context.dev: scrape, search and brand lookups as hooks, operators and agent tools."
+2027-01-01T18:48:24Z,llamaindex-genmagic,1.1.1,GenMagic <hello@genmagic.co>,MIT,255555,"Official LlamaIndex tools and OpenAI-compatible gateway helper for GenMagic: AI video (Muse Video 2, Seedance 2.6, Kling 4.5, HappyWan, Wan 3.0, Veo 3.1), images & SVGs (Nano Banana 3, FLUX 3.1, Recr…"
+2027-01-01T18:48:27Z,smolagents-genmagic,1.1.1,GenMagic <hello@genmagic.co>,MIT,81334,"Official Hugging Face smolagents tools for GenMagic: AI video (Veo 3.1, Seedance 2.6, Kling 4.5, Meta Muse Video 2, HappyWan, Wan 3.0, Runway), Batch Video & Image API (up to 100 items), images & SVG…"
+2027-01-01T18:48:30Z,strands-genmagic,1.1.1,GenMagic <hello@genmagic.co>,MIT,103835,"Official Strands Agents tools for GenMagic: AI video (Veo 3.1, Seedance 2.6, Kling 4.5, Meta Muse Video 2, HappyWan, Wan 3.0, Runway), Batch Video & Image API (up to 100 items), images & SVG vectors…"
+2027-01-01T18:48:33Z,autogen-genmagic,1.1.1,GenMagic <hello@genmagic.co>,MIT,116221,"Official Microsoft AutoGen tools and OpenAI-compatible model client helper for GenMagic: AI video (Veo 3.1, Seedance 2.6, Kling 4.5, Meta Muse Video 2, HappyWan, Wan 3.0, Runway), Batch Video & Image…"
+2027-01-01T18:50:42Z,atharvashah,1.0.0,Atharva Shah <hello@atharvashah.com>,MIT,31002,"Atharva Shah in your terminal: a card with his DevRel, technical writing and AI systems services, prices, free tools and contact links. Includes JSON output and an MCP server."
+2027-01-01T18:50:43Z,quotecard,1.1.0,Atharva Shah <hello@atharvashah.com>,MIT,85776,"Turn an X post, a Substack note or article, a Threads post, or any text into a clean quote-card PNG. No web UI, no watermark."
+2027-01-01T18:50:45Z,substack-markdown,2.0.0,Atharva Shah <hello@atharvashah.com>,MIT,252324,"Publish Markdown to Substack from the command line: push, pull, schedule and update posts. Unofficial, with zero dependencies."
+2027-01-01T18:51:19Z,kvader,0.1.0,kvader contributors,MIT,2966485,Embeddable N-dimensional volume viewer for Jupyter notebooks (anywidget frontend).
+2027-01-01T18:51:19Z,mhensemble,0.1.0,Nguyen Van Thieu,MIT,288588,"A unified Python framework for ensemble, cooperative and hybrid metaheuristic optimization with MEALPY"
+2027-01-01T18:51:22Z,django-pdf-redaction,1.0.0,SnapApp <hello@snapapp.im>,LicenseRef-SnapApp-Annotate,45542,Permanent client-side PDF redaction and automatic PII detection widget for Django forms and Django Admin. Flattens pages locally with zero surviving text streams or metadata before upload.
+2027-01-01T18:51:51Z,terminal-ai-chatbot,5.0.0,Devoloper12,MIT,98849,"Interactive multi-provider terminal AI chatbot with Groq, OpenRouter, auto-clear memory, file solver, and silent SSH error watching"
+2027-01-01T18:53:07Z,creacrafkit-printguard,0.10.0,CreaCrafKit,MIT,285258,"Local PDF preflight checks and safe box/metadata fixes for print publishing (trim, bleed, fonts, image DPI)"
+2027-01-01T18:54:08Z,moarch-ai,0.1.0,André Montoito,MIT,275265,"AI project CLI — scaffold image, text, audio, tabular, LLM, RAG, agent and RL projects with a clean structure and typed, empty functions for you to write."
+2027-01-01T18:54:17Z,URA-pytorch,0.0.1,Phil Wang <lucidrains@gmail.com>,"MIT License Copyright (c) 2026 Phil Wang Permission is hereby granted, free of charge, to any perso…",8770,Implementation of URA: Universal Real-World Adaptation for Humanoid Motion Tracking in Minutes
+2027-01-01T18:54:20Z,lifecontingencies-lab,0.2.0,,MIT,14989,"Annual life insurance premiums, annuities and prospective reserves for actuarial education"
+2027-01-01T18:55:29Z,laskin,0.0.1,kactlabs,,2379,Placeholder package for laskin.
+2027-01-01T18:55:42Z,nubo-studio,1.0.0,NUBO Studio contributors,MIT,24167,Read and write NBO karaoke projects and look up timed text for playback
+2027-01-01T18:56:14Z,unic-mcp,1.1.0,,,6675,Compile and run UniC programs from AI agents.
+2027-01-01T18:57:00Z,tesseract-mcp,1.1.0,,,7057,SQL injection candidate checks for explicitly authorized targets only.
+2027-01-01T18:57:38Z,vega-calc-mcp,1.1.0,,,7626,Vega keystroke calculator and statistics for AI agents.
+2027-01-01T18:58:25Z,lan-presence-core,0.1.0a2,cquezada-m11,MIT,64869,LAN Presence decision engine for explicitly enrolled devices
+2027-01-01T19:00:14Z,genorbex-agentshield,0.1.0,Genorbex,Apache-2.0,59271,Open-source behavioural security and CI checks for multi-agent Python applications
+2027-01-01T19:03:31Z,kemalaydin-lockprobe,0.1.0,LockBench Contributors,"MIT License Copyright (c) 2026 LockBench Contributors Permission is hereby granted, free of charge,…",28253,"Yüksek eşzamanlılıklı Python uygulamalarında veritabanı ve dağıtık kilit çekişmesini ölçen, pg_locks denetleyen ve LockBench uyumlu CSV üreten izleme SDK'sı."
+2027-01-01T19:04:19Z,steadyprint,0.1.0,Bredholt Steadyprint <support@steadyprint.eu>,MIT,13172,"Client for Steadyprint, the HTML to PDF API: PDF/A, PDF/UA, Factur-X, ZUGFeRD and XRechnung"
+2027-01-01T19:05:07Z,ge2e-kws,0.2.0,Quan Wang <quanw@google.com>,Apache-2.0,452390,"Clean-room open-source streaming user-defined keyword spotting (UD-KWS) trained with Generalized End-to-End (GE2E) loss, synthetic TTS data augmentation, and adversarial TTS domain adaptation (JAX/Fl…"
+2027-01-01T19:08:52Z,foxhat-deception,0.1.0,FoxHat,Apache-2.0,106337,"FoxHat Deception SDK for FastAPI, Starlette, Flask, and Django"
+2027-01-01T19:09:02Z,evenhand,1.2.4,Krutarth Patel,MIT,690418,"Fair head-to-head comparisons: evidence tables, meta-analysis for dependent effects, and equal-budget experiments"
+2027-01-01T19:13:18Z,ankimcp-yuvsin,0.1.0,Yuvraj Singh,"MIT License Copyright (c) 2027 Yuvraj Singh Permission is hereby granted, free of charge, to any pe…",54262,Connect AI assistants to a local Anki collection
+2027-01-01T19:13:56Z,storage-protect-airflow-provider,0.1.0,storage-protect-airflow-provider contributors,Apache-2.0,310699,Independent Apache Airflow provider for IBM Storage Protect (formerly Spectrum Protect / TSM) with dual REST and dsmadmc CLI transports.
+2027-01-01T19:14:49Z,memlite-ai,2.5.6,Ritik Yadav,,177597,"MemLite — Local-first, contract-first memory engine for AI coding agents"
+2027-01-01T19:16:01Z,segaudit3d,1.0.0,Mohammed Rahmouni-Hassani,BSD-3-Clause,32676,Research-only volumetric segmentation evaluation and failure audit toolkit
+2027-01-01T19:17:15Z,tradeboard,1.0.0,Rajeev Upadhyay <contact@wesoftcorp.com>,MIT,7943,"Tradeboard Python SDK for algorithmic trading APIs, WebSocket feeds, indicators, and backtesting."
+2027-01-01T19:17:42Z,boss-intern-mcp,0.2.0,onelastxuan,MIT,35782,"Zero-dependency local-first MCP server for job search in China: concurrent foreign-company ATS fetcher (Greenhouse/Lever/SmartRecruiters), outsourcing/scam company filter, recruit-email parser, resum…"
