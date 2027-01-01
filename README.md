@@ -8,44 +8,39 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 04:19 UTC
+## Latest list — 2027-01-01 05:18 UTC
 
-New packages created between 2027-01-01 03:19 UTC and 2027-01-01 04:19 UTC.
+New packages created between 2027-01-01 04:19 UTC and 2027-01-01 05:18 UTC.
 
-[Full CSV](data/new-packages-2027-01-01T04-19-29-443361Z.csv)
+[Full CSV](data/new-packages-2027-01-01T05-18-47-518362Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2027-01-01 03:18:11 | [blendstead-cli](https://pypi.org/project/blendstead-cli/) | 0.9.0 |  | 24.3 kB | Command-line client for a BlendStead render farm |
-| 2027-01-01 03:21:03 | [agent-trading](https://pypi.org/project/agent-trading/) | 0.1.0 | Rivus Contributors | 7.9 MB | Quantitative trading core for AI agents: custom financial alpha DSL, Ledoit-Wol… |
-| 2027-01-01 03:21:37 | [permscope-cli](https://pypi.org/project/permscope-cli/) | 1.0.0 | Jon Meitz | 84.8 kB | Observe real AI agent & command behavior and generate least-privilege ToolGate… |
-| 2027-01-01 03:23:38 | [mineimator-mcp](https://pypi.org/project/mineimator-mcp/) | 1.34.3 |  | 4.4 MB | MCP server that writes, checks and renders Minecraft animations in Mine-imator,… |
-| 2027-01-01 03:24:54 | [boxselect](https://pypi.org/project/boxselect/) | 0.1.0 | Jonathan Soma | 5.4 MB | Provider-agnostic 2D document selector and directional region engine (Rust core… |
-| 2027-01-01 03:25:21 | [mybodyshield-sdk](https://pypi.org/project/mybodyshield-sdk/) | 2027.101.1 | "Vignesh T.V" <vignesh@burden… | 44.3 kB | Official Python SDK for Mybodyshield — thin shell over burdenoff-sdk-libs |
-| 2027-01-01 03:28:30 | [led-protocols](https://pypi.org/project/led-protocols/) | 0.12.0 | LedFx Developers | 56.8 MB | Send LED frames over E1.31 (sACN), Art-Net, DDP, OPC, OSC, Hue, LIFX, Nanoleaf… |
-| 2027-01-01 03:31:43 | [uju](https://pypi.org/project/uju/) | 0.40.0 |  | 1.9 MB | A framework for writing actuarial models in Python and running them as a compil… |
-| 2027-01-01 03:32:06 | [canadian-bank-metrics-mcp](https://pypi.org/project/canadian-bank-metrics-mcp/) | 0.1.0 |  | 7.7 kB | Add your description here |
-| 2027-01-01 03:34:07 | [ujuboard](https://pypi.org/project/ujuboard/) | 0.9.0 |  | 1.3 MB | A dashboard for exploring the dependency graph and computed values of a uju mod… |
-| 2027-01-01 03:35:12 | [ujucluster](https://pypi.org/project/ujucluster/) | 0.2.0 |  | 574.9 kB | A job scheduler that spreads uju model runs across Windows compute nodes. |
-| 2027-01-01 03:36:37 | [hadi-mdsearch](https://pypi.org/project/hadi-mdsearch/) | 0.1.0 | Hadi Kianirad | 13.6 kB | Offline keyword search for small Markdown collections |
-| 2027-01-01 03:37:05 | [deity-informant-68000](https://pypi.org/project/deity-informant-68000/) | 0.1.0 |  | 35.8 kB | 68000 instruction effects for Deity Informant IR |
-| 2027-01-01 03:37:21 | [pyvidcapturectl](https://pypi.org/project/pyvidcapturectl/) | 0.1.0 |  | 63.0 kB | Multi-source video capture sessions, timelines and replay |
-| 2027-01-01 03:37:56 | [corpus-tem](https://pypi.org/project/corpus-tem/) | 1.3.0 | Luis Gerardo Ochoa Balderrama | 312.3 kB | Nanoparticle metrology for transmission electron microscopy images |
-| 2027-01-01 03:41:45 | [yanma](https://pypi.org/project/yanma/) | 1.0.1 | Michal Ptaszynski | 2.1 MB | Finds and masks names of persons and other personal information in Japanese text |
-| 2027-01-01 03:44:05 | [taketurn-host](https://pypi.org/project/taketurn-host/) | 1.0.0 | Favur <hello@favur.dev> | 1.9 MB | Plays the game you are building by rules that your coding agent writes. Browser… |
-| 2027-01-01 03:46:36 | [rsis-sdk](https://pypi.org/project/rsis-sdk/) | 0.1.0 | archivesteak | 99.3 kB | Zero-dependency Python SDK for building RSIS Windows installers (rsis-sdk/v1) |
-| 2027-01-01 03:48:13 | [bloodmotion](https://pypi.org/project/bloodmotion/) | 0.1.1 | Jinhwan Kim | 92.6 kB | Python interface and fluent HTML/GSAP/matplotlib film builder for the bloodmoti… |
-| 2027-01-01 03:48:28 | [qmh](https://pypi.org/project/qmh/) | 1.0.0 |  | 20.0 kB | QMH-max-flash 模型 Python 客户端库（纯标准库，OpenAI 兼容接口） |
-| 2027-01-01 03:48:48 | [fontpkg-cabin-condensed](https://pypi.org/project/fontpkg-cabin-condensed/) | 2.200 |  | 198.6 kB | Cabin Condensed font family, packaged for Python by fontpkg |
-| 2027-01-01 03:48:49 | [fontpkg-ultra](https://pypi.org/project/fontpkg-ultra/) | 1.1 |  | 38.5 kB | Ultra font family, packaged for Python by fontpkg |
-| 2027-01-01 03:48:51 | [fontpkg-economica](https://pypi.org/project/fontpkg-economica/) | 1.101 |  | 71.1 kB | Economica font family, packaged for Python by fontpkg |
-| 2027-01-01 03:48:53 | [fontpkg-libre-bodoni](https://pypi.org/project/fontpkg-libre-bodoni/) | 2.5 |  | 118.9 kB | Libre Bodoni font family, packaged for Python by fontpkg |
-| 2027-01-01 03:49:37 | [eval-diff-cli](https://pypi.org/project/eval-diff-cli/) | 1.0.1 | Jon Meitz | 150.2 kB | Free deterministic behavioral diff for AI model, prompt and tool upgrades (Eval… |
-| 2027-01-01 03:49:40 | [hypothesis-swarm](https://pypi.org/project/hypothesis-swarm/) | 2.4.1 | Jon Meitz | 164.9 kB | Free local-first offline five-role hypothesis swarm with confidence, evidence p… |
-| 2027-01-01 03:50:46 | [scitex-specsheet](https://pypi.org/project/scitex-specsheet/) | 0.2.0 |  | 499.2 kB | Verify that a sheet quotes a specification completely and word for word. |
-| 2027-01-01 03:52:00 | [retrochipformat](https://pypi.org/project/retrochipformat/) | 0.3.0 |  | 55.8 kB | Binary file layouts of retro machines: cartridge, disk, tape, snapshot and musi… |
-| 2027-01-01 03:57:26 | [fractal-planner](https://pypi.org/project/fractal-planner/) | 0.1.0 |  | 273.5 kB | Find misplaced files from their imports, preview moves and update references. |
-| 2027-01-01 04:09:41 | [driveeffect](https://pypi.org/project/driveeffect/) | 0.3.1 | Jewel Benny | 286.2 kB | Does a driving world model learn the correct effect of an action? |
-| 2027-01-01 04:12:51 | [pyvidaesthetics](https://pypi.org/project/pyvidaesthetics/) | 0.4.0 |  | 105.5 kB | Perceptual video and audio metrics, flash analysis and novelty detection |
-| 2027-01-01 04:13:37 | [simulusion-cli](https://pypi.org/project/simulusion-cli/) | 0.1.0 | Param Thakkar | 47.0 kB | The `simulusion` command for the Simulusion Platform: sessions, recordings, mac… |
-| 2027-01-01 04:16:22 | [kiri-runtime](https://pypi.org/project/kiri-runtime/) | 0.2.1 |  | 2.1 MB | Lightweight inference runtime for KIRI-family quantized models with static-aren… |
+| 2027-01-01 04:09:36 | [bblink](https://pypi.org/project/bblink/) | 1.0.0 |  | 9.2 MB | High-performance Bayesian record linkage for two files, with matching models yo… |
+| 2027-01-01 04:21:05 | [macicascan](https://pypi.org/project/macicascan/) | 0.0.1 | Nanigashi Uji <53845049+nanig… | 164.7 kB | Native macOS document scanning, searchable PDFs, Vision OCR, and batch processi… |
+| 2027-01-01 04:21:07 | [searchpool](https://pypi.org/project/searchpool/) | 0.3.0 |  | 247.5 kB | Multi-provider web search router (CLI + MCP server) with automatic rate-limit f… |
+| 2027-01-01 04:21:35 | [kusto-query-cli](https://pypi.org/project/kusto-query-cli/) | 2.1.0 |  | 70.3 kB | Query Azure Data Explorer with KQL from a JSON/CSV CLI or an MCP stdio server |
+| 2027-01-01 04:23:41 | [stampsim](https://pypi.org/project/stampsim/) | 0.1.0 | Thanuja Withanage | 16.7 MB | A circuit simulator with DC/transient analysis and schematic drawing |
+| 2027-01-01 04:27:02 | [raptaboardlib](https://pypi.org/project/raptaboardlib/) | 0.1.0a1 | FRC Team 3200 (Raptacon) | 123.3 kB | Robot code library for raptaboard, an FRC driver dashboard |
+| 2027-01-01 04:29:13 | [semantic-model-rot](https://pypi.org/project/semantic-model-rot/) | 0.1.2 | Karth Kathas | 31.1 kB | Detect context rot in semantic models: governed definitions drifting from the p… |
+| 2027-01-01 04:33:21 | [tw-balance](https://pypi.org/project/tw-balance/) | 0.2.0 | Adam Noonan | 51.7 kB | Balanced A/B covariate matching via Bisection SDP + Top-Waterfill rounding with… |
+| 2027-01-01 04:37:32 | [sapya](https://pypi.org/project/sapya/) | 0.1.0 |  | 5.7 MB | Sapya — a fast, dependency-free computer algebra engine |
+| 2027-01-01 04:44:10 | [rendercanvasdawn](https://pypi.org/project/rendercanvasdawn/) | 3.1.2.1 | Almar Klein, Korijn van Golen | 274.2 kB | One canvas API, multiple backends. A fork of rendercanvas for wgpudawn. |
+| 2027-01-01 04:45:33 | [pygfxdawn](https://pypi.org/project/pygfxdawn/) | 0.18.0.1 | Almar Klein, Korijn van Golen | 2.4 MB | Powerful and versatile visualization for Python. A fork of pygfx on Dawn. |
+| 2027-01-01 04:47:53 | [fastplotlibdawn](https://pypi.org/project/fastplotlibdawn/) | 0.7.1.1 | Kushal Kolar, Caitlin Lewis | 675.3 kB | Next-gen fast plotting library running on WGPU using the Pygfx rendering engine… |
+| 2027-01-01 04:49:59 | [jc-paper-brief](https://pypi.org/project/jc-paper-brief/) | 0.1.0 | juncheng-tech | 13.7 kB | 把 arXiv 论文变成一份可读的 Markdown 简报（零第三方依赖） |
+| 2027-01-01 04:53:47 | [pylab-science](https://pypi.org/project/pylab-science/) | 0.6.0 | jinhao mo | 333.6 kB | 集成 NumPy、SciPy、Matplotlib 与物理化学库生态的第三方科学计算库 |
+| 2027-01-01 04:53:56 | [sidlifter](https://pypi.org/project/sidlifter/) | 0.2.0 | Josh Bailey | 1.5 MB | Lifts C64 SID playroutines from 6502 machine code to C. |
+| 2027-01-01 04:57:42 | [mesh-tinc](https://pypi.org/project/mesh-tinc/) | 20270101.2 |  | 4.1 MB | The engine of a light, fast mesh of your own computers: a changed tinc 1.1, bui… |
+| 2027-01-01 04:59:42 | [takdiff](https://pypi.org/project/takdiff/) | 0.6.0 | Alexander Zaikman | 9.2 MB | Keep the decisions a team approved in Git, short and cited by revision, for cod… |
+| 2027-01-01 05:05:01 | [gerasql](https://pypi.org/project/gerasql/) | 0.1.0 |  | 10.7 kB | Conector de GeraSQL para Python |
+| 2027-01-01 05:06:35 | [unpaismejor-purchase](https://pypi.org/project/unpaismejor-purchase/) | 8.2.1.post5 | Fundación Un País Mejor Inc | 255.2 kB | Purchases for Tryton |
+| 2027-01-01 05:07:03 | [unpaismejor-sale](https://pypi.org/project/unpaismejor-sale/) | 8.2.1.post5 | Fundación Un País Mejor Inc | 270.2 kB | Sale for Tryton |
+| 2027-01-01 05:07:32 | [unpaismejor-sale-advance-payment](https://pypi.org/project/unpaismejor-sale-advance-payment/) | 8.2.1.post5 | Fundación Un País Mejor Inc | 70.1 kB | Advance payments for sales in Tryton |
+| 2027-01-01 05:07:53 | [cagepixel-mcp](https://pypi.org/project/cagepixel-mcp/) | 0.1.0 |  | 2.7 kB | Thin client for the free CagePixel MCP puzzle tools (no puzzle data bundled) |
+| 2027-01-01 05:09:22 | [simlyx](https://pypi.org/project/simlyx/) | 1.0.0 | SimlyX Ltd <support@simlyx.co… | 18.4 kB | Official zero-dependency Python SDK for the SimlyX REST API — private SMS & Ema… |
+| 2027-01-01 05:10:26 | [mafold](https://pypi.org/project/mafold/) | 1.0.0 | Mafold | 8.1 kB | Mafold from your terminal: a command-line client, and the service that runs you… |
+| 2027-01-01 05:10:45 | [django-tinyasr](https://pypi.org/project/django-tinyasr/) | 0.1.0 | Ankit Poudel | 42.7 kB | A Django model field that transcribes uploaded audio in the background |
+| 2027-01-01 05:13:46 | [pacing-law](https://pypi.org/project/pacing-law/) | 0.1.0 | Reza Barati, Qinmin Vivian Hu… | 185.9 kB | Decide which steps of an AI agent to check when you can afford only a few check… |
+| 2027-01-01 05:14:07 | [memularity](https://pypi.org/project/memularity/) | 0.1.0 |  | 29.8 kB | Python SDK for the Memularity developer API: one memory per end user of your app |
+| 2027-01-01 05:17:53 | [silentwatch-sentinel-mcp](https://pypi.org/project/silentwatch-sentinel-mcp/) | 0.1.0 | Cenote Softworks <dev@cenotes… | 19.7 kB | 100% local, read-only stdio MCP server for SilentWatch Sentinel hardware health… |
