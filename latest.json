@@ -1,34 +1,41 @@
 {
   "list": {
-    "count": 35,
-    "from": "2027-01-02T03:19:46.884311Z",
-    "path": "data/new-packages-2027-01-02T04-18-42-125655Z.csv",
-    "to": "2027-01-02T04:18:42.125655Z"
+    "count": 60,
+    "from": "2027-01-02T04:18:42.125655Z",
+    "path": "data/new-packages-2027-01-02T05-21-09-477866Z.csv",
+    "to": "2027-01-02T05:21:09.477866Z"
   },
   "pending": [
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2027-01-02T02:04:42Z",
       "package": "fogwright",
       "since": "2027-01-02T01:18:42.799252Z",
       "version": null
     },
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2027-01-02T01:41:17Z",
       "package": "pios-sdl",
       "since": "2027-01-02T01:18:42.799252Z",
       "version": "0.2.0"
     },
     {
-      "attempts": 3,
+      "attempts": 1,
+      "created_at": "2027-01-02T05:20:45Z",
+      "package": "suricata-mcp",
+      "since": "2027-01-02T04:18:42.125655Z",
+      "version": "0.1.0"
+    },
+    {
+      "attempts": 4,
       "created_at": "2027-01-02T01:37:42Z",
       "package": "tupleproof",
       "since": "2027-01-02T01:18:42.799252Z",
       "version": "0.1.2"
     }
   ],
-  "serial": 46120302,
+  "serial": 46122577,
   "source_truncated": false,
-  "window": "2027-01-02T04:18:42.125655Z"
+  "window": "2027-01-02T05:21:09.477866Z"
 }

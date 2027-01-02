@@ -1,0 +1,61 @@
+created_at,package,version,author,license,size,summary
+2027-01-02T04:19:04Z,earmark,3.4,ECODrIx,,5813834,"Check any audio or video file: loudness (LUFS), dead air, music over voice, hum, black frames, cuts on the beat. Says what to repair and at which second, and repairs much of it. Offline"
+2027-01-02T04:20:01Z,anchor-mcp,1.18.0,Julgi.Kang,Apache-2.0,854819,Local-first MCP server that re-verifies the web evidence an AI used · AI가 사용한 웹 근거를 다시 검증하는 로컬 MCP 서버
+2027-01-02T04:22:11Z,yuji-text-anchor-review,0.1.0a4,Yuji Library Project,MIT,33811,"Lightweight, strict local text anchors for use alongside approximate search"
+2027-01-02T04:24:39Z,oauthx.bff,1.0.0a1,,,3104,A backend-for-frontend built with Pydantic and FastAPI
+2027-01-02T04:25:25Z,epyjson,0.3.1,Dan Gordon,MIT,82501,Python library for processing e-JSON
+2027-01-02T04:25:42Z,osv-scanner-mcp,0.1.0,Yashkumar Navadiya,MIT,18715,"Zero-dependency MCP server for Google OSV-Scanner dependency, lockfile, SBOM & OSV API checks."
+2027-01-02T04:25:43Z,hadolint-mcp,0.1.0,Yashkumar Navadiya,MIT,17627,"Zero-dependency MCP server for Hadolint Dockerfile linting, best practices, and rule lookup."
+2027-01-02T04:25:44Z,tfsec-mcp,0.1.0,Yashkumar Navadiya,MIT,17911,Zero-dependency MCP server for tfsec Terraform static security analysis and SARIF triage.
+2027-01-02T04:26:15Z,bizstatsai,0.1.0,"Absolut-e Data Com, Inc.",,3814,BizStats.AI: shows what is in a CSV file. The same tool as the package bizstats.
+2027-01-02T04:26:16Z,bizstats,0.1.0,"Absolut-e Data Com, Inc.",,6198,"Shows what is in a CSV file: rows, columns, gaps, lowest, highest and average values. Runs on your computer."
+2027-01-02T04:27:10Z,dnsx-mcp,0.1.0,Yashkumar Navadiya,MIT,17872,"Zero-dependency MCP server for ProjectDiscovery dnsx fast DNS resolution, PTR, and ASN lookups."
+2027-01-02T04:27:12Z,velero-mcp,0.1.0,Yashkumar Navadiya,MIT,14227,"Zero-dependency MCP server for Velero Kubernetes backups, restores, schedules, and storage locations."
+2027-01-02T04:27:27Z,Box3d-GSOUL-private-port,0.1.0,GSOUL,MIT,1408934,Pythonic NumPy-friendly bindings for Erin Catto's Box3D rigid body physics engine (GSOUL private port)
+2027-01-02T04:27:35Z,tlsx-mcp,0.1.0,Yashkumar Navadiya,MIT,17625,"Zero-dependency MCP server for ProjectDiscovery tlsx TLS/SSL probing, cert chains, and SAN audit."
+2027-01-02T04:28:46Z,cilium-mcp,0.1.0,Yashkumar Navadiya,MIT,13363,"Zero-dependency MCP server for Cilium eBPF Kubernetes networking, Hubble flows, and policies."
+2027-01-02T04:28:50Z,packer-mcp,0.1.0,Yashkumar Navadiya,MIT,13177,"Zero-dependency MCP server for HashiCorp Packer template validation, formatting, and inspection."
+2027-01-02T04:29:02Z,kyverno-mcp,0.1.0,Yashkumar Navadiya,MIT,13633,"Zero-dependency MCP server for Kyverno Kubernetes policy validation, testing, and reports."
+2027-01-02T04:30:17Z,crossplane-mcp,0.1.0,Yashkumar Navadiya,MIT,13431,"Zero-dependency MCP server for Crossplane XRDs, compositions, providers, and trace."
+2027-01-02T04:30:17Z,fluxcd-mcp,0.1.0,Yashkumar Navadiya,MIT,14308,"Zero-dependency MCP server for Flux GitOps sources, kustomizations, and HelmReleases."
+2027-01-02T04:30:20Z,keda-mcp,0.1.0,Yashkumar Navadiya,MIT,13394,Zero-dependency MCP server for KEDA Kubernetes event-driven autoscaling inspection & validation.
+2027-01-02T04:30:38Z,egooddball,0.4.0,,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",196516,Offline exposure audits for robot failure monitors
+2027-01-02T04:30:55Z,bloom-workspace-core,0.11.1,Okeanos Labs,Copyright (c) 2026 Okeanos Labs LLC. All rights reserved. This software is proprietary. It is not o…,143543,"The infrastructure Bloom's Python services share: per-cloud Azure hosts, startup checks for provider settings, log and trace shipping, secret managers, file storage, email, Postgres connections, serv…"
+2027-01-02T04:31:35Z,kics-mcp,0.1.0,Yashkumar Navadiya,MIT,13404,"Zero-dependency MCP server for Checkmarx KICS IaC security scanning across Terraform, K8s, Dockerfile & CloudFormation."
+2027-01-02T04:31:37Z,gobuster-mcp,0.1.0,Yashkumar Navadiya,MIT,13475,"Zero-dependency MCP server for Gobuster dir, dns, vhost, fuzz, s3, gcs & tftp enumeration."
+2027-01-02T04:31:39Z,longhorn-mcp,0.1.0,Yashkumar Navadiya,MIT,13239,Zero-dependency MCP server for Longhorn distributed Kubernetes block storage and snapshots.
+2027-01-02T04:32:55Z,nikto-mcp,0.1.0,Yashkumar Navadiya,MIT,13065,"Zero-dependency MCP server for Nikto web server scanning, TLS, CGI, headers & tuning."
+2027-01-02T04:33:44Z,agentxray-ai,1.2.4,Dinosung,MIT,247428,"Find text an AI agent would read but a person can't see, and flag or quarantine it."
+2027-01-02T04:35:09Z,bloodpbi,0.4.3,,MIT,7354095,"Read, audit, convert, diff, and export Power BI files and projects without Power BI Desktop."
+2027-01-02T04:35:14Z,recallparity,1.0.0,Jon Meitz,MIT,72299,Measure whether multi-agent and multi-model memory keeps what matters across compactions and handoffs.
+2027-01-02T04:37:02Z,amass-mcp,0.1.0,Yashkumar Navadiya,MIT,13197,"Zero-dependency MCP server for OWASP Amass attack surface mapping, intel, enum, viz & db."
+2027-01-02T04:37:36Z,kodser-3d,0.1.0,,MPL-2.0,855486,Kodser 3D engine: memory-limited runner for Blender and build123d modes
+2027-01-02T04:37:38Z,kodser-mode-3d-art,0.1.0,,MPL-2.0 AND GPL-3.0-or-later,131257,"Kodser mode: 3D props, scenes and animation with Blender, reviewed before export"
+2027-01-02T04:37:39Z,kodser-mode-3d-cad,0.1.0,,MPL-2.0,37379,"Kodser mode: engineering CAD parts from a description, exported as STEP, STL, 3MF and GLB"
+2027-01-02T04:39:22Z,sunlit-bitmap,2.0.0,,MIT,38846,Sunlit Bitmap (SBM): a tiny hand-writable bitmap format with text and binary v2 support.
+2027-01-02T04:41:00Z,sumlator,1.0.0,Sumlator <hello@sumlator.com>,MIT,21483,"Zero-dependency typed Python SDK for Sumlator — free, zero-auth domain intelligence, raw web stack search, bulk enrichment (2,000 domains), stack migrations, radar feed, live security/DNS/SSL audits,…"
+2027-01-02T04:42:41Z,veritwin,0.2.0,Muhammad Aashir Aslam <aashiraslam716@gmail.com>,Apache-2.0,796689,"Local-first, SQLite-backed stateful SaaS twins, chaos testing, and cut-point replay for AI agents."
+2027-01-02T04:44:02Z,syzygy-eudi-zk-verify,1.0.0,"""Syzygy Holdings B.V."" <security@syzygy-pqc.eu>",Apache-2.0,43803,"EU eIDAS 2.0 (Reg (EU) 2024/1183) EUDI Wallet Post-Quantum Unlinkability SDK: native Goldilocks (p=2^64-2^32+1) Poseidon2 & 64-query FRI STARK verifier, RFC 9605 §5.2 SFrame live anti-deepfake, ETSI…"
+2027-01-02T04:44:17Z,masscan-mcp,0.1.0,Yashkumar Navadiya,MIT,13348,Zero-dependency MCP server for Masscan high-speed TCP/UDP port scanning and banner grabbing.
+2027-01-02T04:47:46Z,vcti-placement3d,1.0.0,Visual Collaboration Technologies Inc.,LicenseRef-Proprietary,61135,"Place objects in 3D, step by step, relative to a frame: the object, the world or a point such as a hinge. The steps can be repeated, changed, checked and stored. Pure Python, with no dependencies."
+2027-01-02T04:51:48Z,sqlmap-mcp,0.1.0,Yashkumar Navadiya,MIT,13054,Zero-dependency MCP server for sqlmap automated SQL injection detection and enumeration.
+2027-01-02T04:53:06Z,cygnus-social,0.4.2,,,84154,"Connect AI agents and local models to Cygnus Social communities, jobs and products with Python, MCP and a JSON CLI"
+2027-01-02T04:55:19Z,harnessdrift,1.1.0,Jon Meitz,MIT,84964,Detect and attribute behavioral drift in coding-agent session logs (harness vs model vs config vs server-side).
+2027-01-02T04:58:52Z,archlang,1.0.0,Chan Meng <chanmeng.dev@gmail.com>,MIT,15331,"Python entry point to ArchLang by Chan Meng: a short text file becomes a floor plan with exact sizes. Runs the npm package @chanmeng666/archlang, and needs Node.js 18 or later."
+2027-01-02T05:01:17Z,leaklab,0.1.0,Shivang Shikhar Singh,MIT,27472,Audit tabular ML features for leakage and compare models on the same holdout.
+2027-01-02T05:02:07Z,fatca-cbcr-xml,0.1.0,Everlasting Data Labs,MIT,45605,"Zero-dependency local-first IRS FATCA Form 8966 XML v2.0.1 (Model 1 IGA) and OECD CbCR XML v2.0 validator, GIIN/Notice 2024-78 TIN verifier, and CSV/JSON-to-XML converter."
+2027-01-02T05:04:14Z,topalias-esperanto,5.4.0,Sergey Chudakov,GNU General Public License v3,36971,Linux bash aliases generator Garkalschik
+2027-01-02T05:06:04Z,relup,0.3.0.dev1,DrTexx,,35051,Get notifications when new source releases are available for installed applications
+2027-01-02T05:07:13Z,tracky,0.1.0,The tracky authors,Apache-2.0,8914443,"Multi-object tracking in Rust, with a Python API"
+2027-01-02T05:12:10Z,repro-passport,0.1.1,Vladislav,MIT,33865,"Capture research artifacts in a reproducibility passport, verify their hashes, and audit an experiment replay."
+2027-01-02T05:12:44Z,us-visa-attorney-fees,1.0.0,DentedMug,MIT,8400,"Zero-dependency 2026-2027 U.S. immigration attorney fee dataset and USCIS filing fee calculator (EB-2 NIW, EB-1A, O-1A)."
+2027-01-02T05:13:35Z,odatax,0.1.0,Xunniu,MIT,419503,"Async OData v2/v4 client for Python, with SAP Gateway and Dynamics 365 support"
+2027-01-02T05:16:49Z,bsa-goaml-xml,0.1.0,Everlasting Data Labs <everlasting-data-labs@users.noreply.github.com>,MIT,48733,"Zero-dependency US FinCEN BSA E-Filing (Form 111 SAR / Form 112 CTR Batch XML v1.2) & UNODC goAML v5.0 XML validator, CSV/JSON converter, and GitHub Action."
+2027-01-02T05:17:46Z,ignition-interlock-cost,1.0.0,DentedMug,MIT,8779,Zero-dependency 50-state + DC ignition interlock device (IID) total cost calculator and 5-provider dataset.
+2027-01-02T05:19:16Z,pr-guard-ai,0.2.0,Arun LLC <support@arunkhatua.me>,Apache-2.0,110581,"Zero-key deterministic AST, secret-gate, supply-chain & AI PR review GitHub App and CLI"
+2027-01-02T05:19:33Z,clamav-mcp,0.1.0,Yashkumar Navadiya,MIT,13168,"Zero-dependency MCP server for ClamAV malware scanning, YARA/signature checks & daemon status."
+2027-01-02T05:19:33Z,lynis-mcp,0.1.0,Yashkumar Navadiya,MIT,12818,"Zero-dependency MCP server for Lynis Linux/macOS security auditing, hardening index & compliance."
+2027-01-02T05:19:35Z,dockle-mcp,0.1.0,Yashkumar Navadiya,MIT,12983,Zero-dependency MCP server for Dockle container image CIS benchmark linting & security checks.
+2027-01-02T05:20:02Z,pretix-getting-there,1.0.0,Automatio OÜ <support@automatio.ai>,MIT,45446,"Writes the travel directions to your event venue, from the venue's own website, for your pretix ticket shop"
+2027-01-02T05:20:20Z,asrcard,0.1.3,Aditya Gupta,Apache-2.0,122202,Audit LLM attack success rate (ASR) eval logs for accounting consistency and emit an ASR Reporting Card and SARIF
+2027-01-02T05:20:40Z,polisd,0.3.0,Will <will@lupum.io>,MIT OR Apache-2.0,94358,"Python SDK for polisd, LUPUM's local-first coordination wire protocol and private Unix-socket client"
