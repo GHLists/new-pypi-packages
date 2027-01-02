@@ -1,0 +1,55 @@
+created_at,package,version,author,license,size,summary
+2027-01-02T13:21:49Z,python-blood,0.7.0.dev2,BloodPy contributors,MIT,1093179,"Python syntax, compiled through the Blood toolchain: native + WASM, no garbage collector"
+2027-01-02T13:23:13Z,devstamp,0.3.0,Ruchir Chawdhry,MIT,78533,Language-aware source attribution and developer identity checks.
+2027-01-02T13:23:50Z,lsec,0.3.0,"Akash Sharma (Shwetambara FOSS Labs), Aarpan Garg",MIT,987082,"Python ctypes binding for lsec: page-locked secret buffers, envelope vault encryption and RFC 6238 TOTP."
+2027-01-02T13:26:04Z,cli-atlas,0.1.0,Marvin M Varghese,MIT,67802,"Discover installed commands, search their purposes and open documentation from the terminal."
+2027-01-02T13:27:58Z,tidycredits,0.1.0,,,11164,"Tidy tools for credit risk modeling, in Python with a Rust core"
+2027-01-02T13:28:49Z,stilltrue,0.1.0,Anish Laddha,Apache-2.0,405944,"Tells your coding agent when a file, pull request, ticket or deployment it has read has changed in the meantime, and holds back the next write once."
+2027-01-02T13:29:16Z,paired-agent-runs,0.7.0,Rahmatulloh Toirov,MIT,21314,Compare success and repeatability across matched AI agent runs
+2027-01-02T13:29:17Z,classifier-review,0.6.0,Rahmatulloh Toirov,MIT,25901,Queue uncertain classifier predictions and record human decisions in SQLite
+2027-01-02T13:30:38Z,second-floor,0.1.1,theabgupta1,MIT,195560,A software factory on your own computer: persistent agents that work on tickets within a budget and learn from your edits.
+2027-01-02T13:31:10Z,innerfetch,0.1.0,,MIT,34633,Official Python SDK for the Innerfetch B2B company data API.
+2027-01-02T13:32:36Z,touchpad-gesture-macros-daemon,1.0.0,,,9078817,Linux evdev/uinput Session D-Bus daemon for the Touchpad Gesture Macros GNOME Shell extension
+2027-01-02T13:35:26Z,QuantRig-Viz,0.1.1,,,1221835,"Interactive charts, tables and reports for QuantRig backtests"
+2027-01-02T13:36:48Z,migrationlens,1.0.0,Suryanandan Babbar,MIT,142084,"Detect database migration risks across schemas, SQL, and application code before deployment."
+2027-01-02T13:37:30Z,brandpkg,0.0.1,,MIT,5171,Convert a named hex color palette into CSS custom properties.
+2027-01-02T13:38:16Z,cf-concept-settings,0.1.0,CogniFlow Maintainers,GPL-3.0-only,14680,Registered settings and revision-checked updates for a CogniFlow instance.
+2027-01-02T13:40:31Z,kikpin-presets,1.0.0,Faraz Xavier <contact@kikpin.me>,MIT,17803,"Zero-dependency Python library for Pinterest and Open Graph image dimension presets, aspect-ratio fit math, and Pin safe-zone coordinates."
+2027-01-02T13:41:02Z,cf-service-settings,0.1.0,CogniFlow Maintainers,GPL-3.0-only,22745,Read and update registered preferences and personal themes for a verified production instance.
+2027-01-02T13:41:17Z,cf-webui-renderer-graph,0.3.0,CogniFlow Maintainers,GPL-3.0-only,60377,Explore connected objects and edit authorized graph drafts in CogniFlow WebUI.
+2027-01-02T13:41:20Z,cf-webui-settings,0.1.0,CogniFlow Maintainers,GPL-3.0-only,14661,"Choose global preferences, module defaults and saved themes in CogniFlow Settings."
+2027-01-02T13:41:52Z,pynotes-toast,1.0.0,,,871302,"Fast, zero-dependency native Windows toast notifications written in C++"
+2027-01-02T13:41:52Z,welii-guardian-runtime,0.1.0,,,31118,Minimal local runtime for WELII AI Guardian
+2027-01-02T13:41:59Z,vn-lpr,0.4.0a0,,MIT AND OFL-1.1,100919320,Small deterministic synthetic crop datasets and OCR evaluation tools
+2027-01-02T13:44:53Z,supabase-access-review,0.2.0,AhmedSec8,MIT,2609377,"Who can reach what in a Supabase app: people, other companies, and AI assistants that act for somebody. Tried at two layers, with a report in English and Arabic."
+2027-01-02T13:45:26Z,mcp-schema-tester,0.1.0,Matías Cárdenas,MIT,237044,Catch MCP contract drift in your existing tests.
+2027-01-02T13:48:01Z,disnets,0.0.0,,,1137,Name reserved.
+2027-01-02T13:48:02Z,distincter,0.0.0,,,1175,Name reserved.
+2027-01-02T13:48:03Z,distincters,0.0.0,,,1188,Name reserved.
+2027-01-02T13:48:03Z,semioscope,0.0.0,,,1174,Name reserved.
+2027-01-02T13:50:54Z,tool-from-anything,0.1.0,Kedar Dabhadkar,MIT,216580,"Turn a calculator you trust into a tool an AI agent can call, and prove the answers match."
+2027-01-02T13:51:15Z,pypdfchunker,0.1.1,WuiiiGithub,GPL-3.0-only,977149,Native C PDF extraction and semantic chunking with Python bindings
+2027-01-02T13:51:21Z,verimargin,0.1.0,,Apache-2.0,537185,Pure-Python RLVR verifier auditing SDK and static reward-hack detector
+2027-01-02T13:56:09Z,codeaudit-harness,0.3.0,,MIT,429410,"Fail-closed static quality gate for Python code, including AI-generated changes"
+2027-01-02T13:57:14Z,startupdiff,0.1.1,Murshid,MIT,76072,See what installers and agents leave behind: compare startup and access settings before and after a command
+2027-01-02T13:59:19Z,cytodxrx,0.1.0,Gregory P. Way,BSD-3-Clause,8047299,Diagnose and correct technical artifacts in image-based profiles.
+2027-01-02T13:59:49Z,marshal-ai,0.33.0,Aryan Madaan,Apache-2.0,1133867,"The open-source security framework for AI agents: see what your agents do, stop what they shouldn't, and prove it afterwards."
+2027-01-02T14:02:08Z,madder,0.1.0,Jonathan Soma,MIT OR Apache-2.0,22139761,Parser-agnostic PDF table layout and guide engine.
+2027-01-02T14:04:00Z,basegrad,0.3.15,Gridline,Proprietary,1420436,Python SDK and CLI for Basegrad. Turn the work you do most into a small model you own that continuously improves.
+2027-01-02T14:04:51Z,phonolite,0.1.1,"Oliver Wilkes, Phonolite contributors",MIT,153009,Typed Lavalink v4 REST and voice clients for Python.
+2027-01-02T14:06:16Z,kayleelang,0.1.0,John Mitchell,Apache-2.0,4242738,An open-source declarative language for building real backend software with AI
+2027-01-02T14:06:55Z,deedum,0.1.0,,,155622,"Static HTML for small sites: templates from the target repo, head tags, favicons, sitemaps and feeds from deedum."
+2027-01-02T14:07:03Z,hoi4-army-mcp,1.0.1,zzwwrrr,MIT,98441,"MCP server for Hearts of Iron IV: read an army from the save file and command it - move divisions, regroup them into army groups, give a group an attack or defend order. No game process needed."
+2027-01-02T14:10:48Z,shottrick,0.1.0,,Apache-2.0,5494332,Ultra-fast Rust-backed RL environment and agent suite for PUKEY GODDESS SHOT TRICK (PGST)
+2027-01-02T14:10:52Z,chatbridge-kit,0.3.1,Ahmed Salem,MIT,125625,"Reusable multi-channel messaging toolkit: WhatsApp (WAHA) and Messenger (Meta) behind one clean interface, with Celery task queue."
+2027-01-02T14:11:36Z,hxdk,0.5.0,Hexel Studio,Copyright (c) 2026 Hexel Studio. All rights reserved. This software and its documentation are propr…,486376,"One Python SDK for every Hexel service: Titan (policy, approvals, the Agent Ledger, registry, tools), CIAM, Managed Memory, the Skills Registry, Billing, the Harness, Sandboxes, the Router and Atlas."
+2027-01-02T14:12:46Z,qinetik,0.1.0,Md. Abid Hasan Rafi,Apache-2.0,1266276,Unified Scientific Visualization & Design Framework
+2027-01-02T14:12:51Z,zyppr,1.2.1,Zyppr,MIT,64926,"Put a local app online with one command, or open tunnels from Python. The zyppr program and its SDK."
+2027-01-02T14:13:27Z,roman-core-action-gate,0.1.1,ROMAN CORE contributors,MIT,11478,"A minimal policy gate for actions proposed by local AI agents, from ROMAN CORE"
+2027-01-02T14:15:11Z,token-optimiser,0.1.0,Dwaipayan Dutta,MIT,37703,Install agent-agnostic token-optimisation rules and run A/B coding agent benchmarks.
+2027-01-02T14:16:14Z,machina-realitatis,0.0.1,"Machina Ratiocinatrix <machina.ratio@gmail.com>, Alexander Fedotov <alex.fedotov@aol.com>",,54624,Machina Realitatis (Lat.)—reality machine.
+2027-01-02T14:16:37Z,liquidation-rs,0.7.0,Joaquin Bejar <jb@taunais.com>,MIT,1634313,"Deterministic sans-I/O liquidation, backstop, and analytics engine for Python (backed by liquidation-rs)"
+2027-01-02T14:16:50Z,wattifact,0.5.0,Wattifact contributors,MIT AND CC-BY-4.0,1233499,"Measure, monitor, and report the energy consumption of computational experiments."
+2027-01-02T14:17:22Z,gguf-all,0.1.0,,,105831,Train LoRA on a frozen GGUF base and evaluate any GGUF against a clean HF reference.
+2027-01-02T14:17:52Z,quantinvariant,0.1.0,,MIT,963984,Property-based software verification for Python using Hypothesis.
+2027-01-02T14:20:23Z,falconinformatics,0.0.1,"Zabiullah Khan, Syeda Zoya, Juveria Talha, Insiya Maryam, Raju Kumar Allam, Sasi Kumar A",GPL-3.0-or-later,31226,Falcon Informatics: company details and quick links to falconinformatics.com.

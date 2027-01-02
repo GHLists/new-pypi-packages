@@ -8,52 +8,65 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-02 13:21 UTC
+## Latest list — 2027-01-02 14:22 UTC
 
-New packages created between 2027-01-02 12:19 UTC and 2027-01-02 13:21 UTC.
+New packages created between 2027-01-02 13:21 UTC and 2027-01-02 14:22 UTC.
 
-[Full CSV](data/new-packages-2027-01-02T13-21-35-040592Z.csv)
+[Full CSV](data/new-packages-2027-01-02T14-22-41-399507Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2027-01-02 12:22:25 | [cloudflare-network-diagnostic-tool](https://pypi.org/project/cloudflare-network-diagnostic-tool/) | 1.1.1 | John Conteh | 68.0 kB | Python MCP server for Cloudflare Network Diagnostic Tool |
-| 2027-01-02 12:23:37 | [wesnets](https://pypi.org/project/wesnets/) | 0.1.3 | To_ri239 | 22.1 kB | Wavelet-Enhanced Sinusoidal Neural Networks (WESNets) for Sharp-Edge Interpolat… |
-| 2027-01-02 12:25:57 | [tailscale-exit](https://pypi.org/project/tailscale-exit/) | 0.1.0 | Doehyun Baek | 33.6 kB | Route public traffic via a Tailscale exit node on macOS (works around the CLI d… |
-| 2027-01-02 12:31:43 | [maitian-imgforge](https://pypi.org/project/maitian-imgforge/) | 0.1.2 | imgforge contributors | 130.7 kB | 统一封装 27 个图像库的惰性图片处理聚合库：核心仅依赖 numpy 与 Pillow，其余按功能组可选安装 |
-| 2027-01-02 12:35:09 | [ricil-agent](https://pypi.org/project/ricil-agent/) | 0.1.0 |  | 65.6 kB | Small modular AI agent with locked modules and verifiable receipts |
-| 2027-01-02 12:36:16 | [saltext.postgres](https://pypi.org/project/saltext.postgres/) | 0.1.0 | Andru Cherny <a.cherny@rndtea… | 228.3 kB | Salt Extension for managing PostgreSQL databases, roles and privileges, with Po… |
-| 2027-01-02 12:36:30 | [manimgx-slides](https://pypi.org/project/manimgx-slides/) | 0.3.0 | TetewHeroez | 77.5 kB | Browser presentations with reversible ManimGX animations and frame review |
-| 2027-01-02 12:39:53 | [polystat](https://pypi.org/project/polystat/) | 0.1.1 |  | 1.1 MB | Credit risk modeling, model audit and validation, statistics, machine learning,… |
-| 2027-01-02 12:40:55 | [pymigo-netatmo](https://pypi.org/project/pymigo-netatmo/) | 0.3.0 | tomahoax | 131.1 kB | Async client for the MiGO Netatmo thermostat API |
-| 2027-01-02 12:44:05 | [voxmith-pii](https://pypi.org/project/voxmith-pii/) | 0.1.0 |  | 255.7 kB | Hide personal data in voice and chat agent conversations. |
-| 2027-01-02 12:45:08 | [bittern](https://pypi.org/project/bittern/) | 0.2.0 | Bittern contributors | 933.6 kB | Evidence-first, self-hosted web intelligence: capture, preserve and verify publ… |
-| 2027-01-02 12:45:09 | [bittern-sdk](https://pypi.org/project/bittern-sdk/) | 0.2.0 |  | 20.4 kB | Apache-2.0 Python client for the Bittern evidence API |
-| 2027-01-02 12:45:10 | [agentnet-context](https://pypi.org/project/agentnet-context/) | 1.7.0 |  | 708.7 kB | Local business rules and code evidence for coding agents |
-| 2027-01-02 12:46:16 | [re-coder-agent](https://pypi.org/project/re-coder-agent/) | 0.1.0 | Junaid Hassan | 72.2 kB | ReCoder: a coding agent on re-harness, for hosted and Hugging Face models. |
-| 2027-01-02 12:51:10 | [pngx-sdk](https://pypi.org/project/pngx-sdk/) | 0.1.0 | Steven England <github@steven… | 337.1 kB | Command line client for Paperless-ngx, built for people and agents |
-| 2027-01-02 12:54:14 | [vulnfixer](https://pypi.org/project/vulnfixer/) | 0.1.0 | Prajwal Hage | 132.7 kB | Check Python and npm dependencies against OSV, trace imports and test targeted… |
-| 2027-01-02 12:54:32 | [singbox-doctor](https://pypi.org/project/singbox-doctor/) | 0.1.0 | AnBo Network Tools <noreply@a… | 78.0 kB | Zero-dependency Python SDK, CLI & MCP server for sing-box 1.11-1.14 config lint… |
-| 2027-01-02 12:56:21 | [grep-py-files](https://pypi.org/project/grep-py-files/) | 0.4.0 | Brandon Rohrer <brohrer@gmail… | 3.2 kB | Cammand line grep variant for searching .py files only |
-| 2027-01-02 12:56:21 | [retirement-flywheel](https://pypi.org/project/retirement-flywheel/) | 0.7.0 |  | 1.6 MB | Retirement planning model: Roth conversions, taxes and Social Security, run loc… |
-| 2027-01-02 12:56:24 | [touchstone-cli](https://pypi.org/project/touchstone-cli/) | 0.1.0 |  | 76.4 kB | 试金石：给 Agent 的单场景离线 cassette 回归夹具（录一次、离线回放、任何漂移标红） |
-| 2027-01-02 12:56:27 | [tiira](https://pypi.org/project/tiira/) | 0.0.1 |  | 2.7 kB | Tiira IDE: a fast, light IDE for AI coding agents. This package holds the name;… |
-| 2027-01-02 12:56:56 | [paintpilot](https://pypi.org/project/paintpilot/) | 0.3.0 | waldo | 1.3 MB | Point and paint tools for PrusaSlicer 3.0 projects, driven by an AI over MCP or… |
-| 2027-01-02 12:58:29 | [manon](https://pypi.org/project/manon/) | 2.3.0 | brandonzyy | 217.6 kB | Pure-local code knowledge graph CLI — incremental AST indexing, call graphs, bl… |
-| 2027-01-02 12:58:42 | [82sh-relay](https://pypi.org/project/82sh-relay/) | 0.1.0 | Relentless Labs AI Inc. | 54.6 kB | Relay for Python: sends errors, slow requests and feature tags as OTLP/HTTP JSO… |
-| 2027-01-02 13:00:25 | [shearpin](https://pypi.org/project/shearpin/) | 0.3.0 |  | 598.6 kB | ShearPin: fail-closed runtime firewall, OS sandbox, and tamper-evident audit pl… |
-| 2027-01-02 13:01:36 | [tays](https://pypi.org/project/tays/) | 0.14.2 | Faizal Sahebdin <2151114+ille… | 3.6 MB | AI voice dictation - privacy-first local dictation for Linux desktops. |
-| 2027-01-02 13:02:44 | [clerical](https://pypi.org/project/clerical/) | 0.1.1 |  | 3.1 MB | Checks a command-line tool against clig.dev and the AXI principles |
-| 2027-01-02 13:03:33 | [mcp-menshen](https://pypi.org/project/mcp-menshen/) | 0.1.0 |  | 82.6 kB | 门神：MCP 运行时策略代理与链式审计台账 |
-| 2027-01-02 13:07:51 | [oxiport-pdfminer-six](https://pypi.org/project/oxiport-pdfminer-six/) | 0.1.0 |  | 57.0 MB | Rust-powered drop-in replacement for pdfminer-six |
-| 2027-01-02 13:07:52 | [oneport-bouncer](https://pypi.org/project/oneport-bouncer/) | 0.2.0 | OnePort | 126.3 kB | A bouncer for your API. Decide what AI agents can do in your product, ask your… |
-| 2027-01-02 13:09:44 | [giggity-go](https://pypi.org/project/giggity-go/) | 0.1.0 |  | 149.1 kB | A terminal agent harness for local and OpenAI-compatible models |
-| 2027-01-02 13:12:09 | [saliniai](https://pypi.org/project/saliniai/) | 0.0.1 | Saliniai contributors | 3.2 kB | Saliniai — open-source Malayalam-first foundation model initiative (placeholder… |
-| 2027-01-02 13:13:48 | [drillbind](https://pypi.org/project/drillbind/) | 0.0.0.dev0 | BindFoundry | 2.0 kB | Rehearse agent decisions against time-correct measurements and verify saved res… |
-| 2027-01-02 13:13:49 | [evalbind](https://pypi.org/project/evalbind/) | 0.0.0.dev0 | BindFoundry | 2.0 kB | Plan agent evaluations, rerun what changed and explain every release decision. |
-| 2027-01-02 13:13:50 | [factbind](https://pypi.org/project/factbind/) | 0.0.0.dev0 | BindFoundry | 2.0 kB | Typed, verifiable comparisons for AI responses. |
-| 2027-01-02 13:13:50 | [replaybind](https://pypi.org/project/replaybind/) | 0.0.0.dev0 | BindFoundry | 2.0 kB | Test stateful tools, delayed data and agent retries with a virtual clock. |
-| 2027-01-02 13:14:25 | [noctune](https://pypi.org/project/noctune/) | 0.1.1 | MakajiAI | 251.8 kB | Finds faster settings for a local LLM engine (Strata) overnight, and checks tha… |
-| 2027-01-02 13:18:20 | [nerpa-ui](https://pypi.org/project/nerpa-ui/) | 0.1.0 | "Elshan A. Malikmammadov" <em… | 2.8 MB | Nerpa Studio UI — the React frontend for Nerpa, packaged with its production bu… |
-| 2027-01-02 13:18:38 | [nerpa](https://pypi.org/project/nerpa/) | 0.1.0 | "Elshan A. Malikmammadov" <em… | 845.1 kB | Nerpa — a self-hosted BI semantic layer: the DashML modeling language (.dashml… |
-| 2027-01-02 13:19:56 | [mearstone](https://pypi.org/project/mearstone/) | 0.1.0 | Mearstone contributors | 181.3 kB | Audit AI agent traces: where each outside tool call's destination came from, an… |
-| 2027-01-02 13:21:12 | [aetherion-sdk](https://pypi.org/project/aetherion-sdk/) | 0.0.1 | Animesh Varma <202616449+Anim… | 167.6 kB | Python SDK and plugin framework for the Aetherion open-source Instagram client… |
+| 2027-01-02 13:21:49 | [python-blood](https://pypi.org/project/python-blood/) | 0.7.0.dev2 | BloodPy contributors | 1.1 MB | Python syntax, compiled through the Blood toolchain: native + WASM, no garbage… |
+| 2027-01-02 13:23:13 | [devstamp](https://pypi.org/project/devstamp/) | 0.3.0 | Ruchir Chawdhry | 78.5 kB | Language-aware source attribution and developer identity checks. |
+| 2027-01-02 13:23:50 | [lsec](https://pypi.org/project/lsec/) | 0.3.0 | Akash Sharma (Shwetambara FOS… | 987.1 kB | Python ctypes binding for lsec: page-locked secret buffers, envelope vault encr… |
+| 2027-01-02 13:26:04 | [cli-atlas](https://pypi.org/project/cli-atlas/) | 0.1.0 | Marvin M Varghese | 67.8 kB | Discover installed commands, search their purposes and open documentation from… |
+| 2027-01-02 13:27:58 | [tidycredits](https://pypi.org/project/tidycredits/) | 0.1.0 |  | 11.2 kB | Tidy tools for credit risk modeling, in Python with a Rust core |
+| 2027-01-02 13:28:49 | [stilltrue](https://pypi.org/project/stilltrue/) | 0.1.0 | Anish Laddha | 405.9 kB | Tells your coding agent when a file, pull request, ticket or deployment it has… |
+| 2027-01-02 13:29:16 | [paired-agent-runs](https://pypi.org/project/paired-agent-runs/) | 0.7.0 | Rahmatulloh Toirov | 21.3 kB | Compare success and repeatability across matched AI agent runs |
+| 2027-01-02 13:29:17 | [classifier-review](https://pypi.org/project/classifier-review/) | 0.6.0 | Rahmatulloh Toirov | 25.9 kB | Queue uncertain classifier predictions and record human decisions in SQLite |
+| 2027-01-02 13:30:38 | [second-floor](https://pypi.org/project/second-floor/) | 0.1.1 | theabgupta1 | 195.6 kB | A software factory on your own computer: persistent agents that work on tickets… |
+| 2027-01-02 13:31:10 | [innerfetch](https://pypi.org/project/innerfetch/) | 0.1.0 |  | 34.6 kB | Official Python SDK for the Innerfetch B2B company data API. |
+| 2027-01-02 13:32:36 | [touchpad-gesture-macros-daemon](https://pypi.org/project/touchpad-gesture-macros-daemon/) | 1.0.0 |  | 9.1 MB | Linux evdev/uinput Session D-Bus daemon for the Touchpad Gesture Macros GNOME S… |
+| 2027-01-02 13:35:26 | [QuantRig-Viz](https://pypi.org/project/QuantRig-Viz/) | 0.1.1 |  | 1.2 MB | Interactive charts, tables and reports for QuantRig backtests |
+| 2027-01-02 13:36:48 | [migrationlens](https://pypi.org/project/migrationlens/) | 1.0.0 | Suryanandan Babbar | 142.1 kB | Detect database migration risks across schemas, SQL, and application code befor… |
+| 2027-01-02 13:37:30 | [brandpkg](https://pypi.org/project/brandpkg/) | 0.0.1 |  | 5.2 kB | Convert a named hex color palette into CSS custom properties. |
+| 2027-01-02 13:38:16 | [cf-concept-settings](https://pypi.org/project/cf-concept-settings/) | 0.1.0 | CogniFlow Maintainers | 14.7 kB | Registered settings and revision-checked updates for a CogniFlow instance. |
+| 2027-01-02 13:40:31 | [kikpin-presets](https://pypi.org/project/kikpin-presets/) | 1.0.0 | Faraz Xavier <contact@kikpin.… | 17.8 kB | Zero-dependency Python library for Pinterest and Open Graph image dimension pre… |
+| 2027-01-02 13:41:02 | [cf-service-settings](https://pypi.org/project/cf-service-settings/) | 0.1.0 | CogniFlow Maintainers | 22.7 kB | Read and update registered preferences and personal themes for a verified produ… |
+| 2027-01-02 13:41:17 | [cf-webui-renderer-graph](https://pypi.org/project/cf-webui-renderer-graph/) | 0.3.0 | CogniFlow Maintainers | 60.4 kB | Explore connected objects and edit authorized graph drafts in CogniFlow WebUI. |
+| 2027-01-02 13:41:20 | [cf-webui-settings](https://pypi.org/project/cf-webui-settings/) | 0.1.0 | CogniFlow Maintainers | 14.7 kB | Choose global preferences, module defaults and saved themes in CogniFlow Settin… |
+| 2027-01-02 13:41:52 | [pynotes-toast](https://pypi.org/project/pynotes-toast/) | 1.0.0 |  | 871.3 kB | Fast, zero-dependency native Windows toast notifications written in C++ |
+| 2027-01-02 13:41:52 | [welii-guardian-runtime](https://pypi.org/project/welii-guardian-runtime/) | 0.1.0 |  | 31.1 kB | Minimal local runtime for WELII AI Guardian |
+| 2027-01-02 13:41:59 | [vn-lpr](https://pypi.org/project/vn-lpr/) | 0.4.0a0 |  | 100.9 MB | Small deterministic synthetic crop datasets and OCR evaluation tools |
+| 2027-01-02 13:44:53 | [supabase-access-review](https://pypi.org/project/supabase-access-review/) | 0.2.0 | AhmedSec8 | 2.6 MB | Who can reach what in a Supabase app: people, other companies, and AI assistant… |
+| 2027-01-02 13:45:26 | [mcp-schema-tester](https://pypi.org/project/mcp-schema-tester/) | 0.1.0 | Matías Cárdenas | 237.0 kB | Catch MCP contract drift in your existing tests. |
+| 2027-01-02 13:48:01 | [disnets](https://pypi.org/project/disnets/) | 0.0.0 |  | 1.1 kB | Name reserved. |
+| 2027-01-02 13:48:02 | [distincter](https://pypi.org/project/distincter/) | 0.0.0 |  | 1.2 kB | Name reserved. |
+| 2027-01-02 13:48:03 | [distincters](https://pypi.org/project/distincters/) | 0.0.0 |  | 1.2 kB | Name reserved. |
+| 2027-01-02 13:48:03 | [semioscope](https://pypi.org/project/semioscope/) | 0.0.0 |  | 1.2 kB | Name reserved. |
+| 2027-01-02 13:50:54 | [tool-from-anything](https://pypi.org/project/tool-from-anything/) | 0.1.0 | Kedar Dabhadkar | 216.6 kB | Turn a calculator you trust into a tool an AI agent can call, and prove the ans… |
+| 2027-01-02 13:51:15 | [pypdfchunker](https://pypi.org/project/pypdfchunker/) | 0.1.1 | WuiiiGithub | 977.1 kB | Native C PDF extraction and semantic chunking with Python bindings |
+| 2027-01-02 13:51:21 | [verimargin](https://pypi.org/project/verimargin/) | 0.1.0 |  | 537.2 kB | Pure-Python RLVR verifier auditing SDK and static reward-hack detector |
+| 2027-01-02 13:56:09 | [codeaudit-harness](https://pypi.org/project/codeaudit-harness/) | 0.3.0 |  | 429.4 kB | Fail-closed static quality gate for Python code, including AI-generated changes |
+| 2027-01-02 13:57:14 | [startupdiff](https://pypi.org/project/startupdiff/) | 0.1.1 | Murshid | 76.1 kB | See what installers and agents leave behind: compare startup and access setting… |
+| 2027-01-02 13:59:19 | [cytodxrx](https://pypi.org/project/cytodxrx/) | 0.1.0 | Gregory P. Way | 8.0 MB | Diagnose and correct technical artifacts in image-based profiles. |
+| 2027-01-02 13:59:49 | [marshal-ai](https://pypi.org/project/marshal-ai/) | 0.33.0 | Aryan Madaan | 1.1 MB | The open-source security framework for AI agents: see what your agents do, stop… |
+| 2027-01-02 14:02:08 | [madder](https://pypi.org/project/madder/) | 0.1.0 | Jonathan Soma | 22.1 MB | Parser-agnostic PDF table layout and guide engine. |
+| 2027-01-02 14:04:00 | [basegrad](https://pypi.org/project/basegrad/) | 0.3.15 | Gridline | 1.4 MB | Python SDK and CLI for Basegrad. Turn the work you do most into a small model y… |
+| 2027-01-02 14:04:51 | [phonolite](https://pypi.org/project/phonolite/) | 0.1.1 | Oliver Wilkes, Phonolite cont… | 153.0 kB | Typed Lavalink v4 REST and voice clients for Python. |
+| 2027-01-02 14:06:16 | [kayleelang](https://pypi.org/project/kayleelang/) | 0.1.0 | John Mitchell | 4.2 MB | An open-source declarative language for building real backend software with AI |
+| 2027-01-02 14:06:55 | [deedum](https://pypi.org/project/deedum/) | 0.1.0 |  | 155.6 kB | Static HTML for small sites: templates from the target repo, head tags, favicon… |
+| 2027-01-02 14:07:03 | [hoi4-army-mcp](https://pypi.org/project/hoi4-army-mcp/) | 1.0.1 | zzwwrrr | 98.4 kB | MCP server for Hearts of Iron IV: read an army from the save file and command i… |
+| 2027-01-02 14:10:48 | [shottrick](https://pypi.org/project/shottrick/) | 0.1.0 |  | 5.5 MB | Ultra-fast Rust-backed RL environment and agent suite for PUKEY GODDESS SHOT TR… |
+| 2027-01-02 14:10:52 | [chatbridge-kit](https://pypi.org/project/chatbridge-kit/) | 0.3.1 | Ahmed Salem | 125.6 kB | Reusable multi-channel messaging toolkit: WhatsApp (WAHA) and Messenger (Meta)… |
+| 2027-01-02 14:11:36 | [hxdk](https://pypi.org/project/hxdk/) | 0.5.0 | Hexel Studio | 486.4 kB | One Python SDK for every Hexel service: Titan (policy, approvals, the Agent Led… |
+| 2027-01-02 14:12:46 | [qinetik](https://pypi.org/project/qinetik/) | 0.1.0 | Md. Abid Hasan Rafi | 1.3 MB | Unified Scientific Visualization & Design Framework |
+| 2027-01-02 14:12:51 | [zyppr](https://pypi.org/project/zyppr/) | 1.2.1 | Zyppr | 64.9 kB | Put a local app online with one command, or open tunnels from Python. The zyppr… |
+| 2027-01-02 14:13:27 | [roman-core-action-gate](https://pypi.org/project/roman-core-action-gate/) | 0.1.1 | ROMAN CORE contributors | 11.5 kB | A minimal policy gate for actions proposed by local AI agents, from ROMAN CORE |
+| 2027-01-02 14:15:11 | [token-optimiser](https://pypi.org/project/token-optimiser/) | 0.1.0 | Dwaipayan Dutta | 37.7 kB | Install agent-agnostic token-optimisation rules and run A/B coding agent benchm… |
+| 2027-01-02 14:16:14 | [machina-realitatis](https://pypi.org/project/machina-realitatis/) | 0.0.1 | Machina Ratiocinatrix <machin… | 54.6 kB | Machina Realitatis (Lat.)—reality machine. |
+| 2027-01-02 14:16:37 | [liquidation-rs](https://pypi.org/project/liquidation-rs/) | 0.7.0 | Joaquin Bejar <jb@taunais.com> | 1.6 MB | Deterministic sans-I/O liquidation, backstop, and analytics engine for Python (… |
+| 2027-01-02 14:16:50 | [wattifact](https://pypi.org/project/wattifact/) | 0.5.0 | Wattifact contributors | 1.2 MB | Measure, monitor, and report the energy consumption of computational experiment… |
+| 2027-01-02 14:17:22 | [gguf-all](https://pypi.org/project/gguf-all/) | 0.1.0 |  | 105.8 kB | Train LoRA on a frozen GGUF base and evaluate any GGUF against a clean HF refer… |
+| 2027-01-02 14:17:52 | [quantinvariant](https://pypi.org/project/quantinvariant/) | 0.1.0 |  | 964.0 kB | Property-based software verification for Python using Hypothesis. |
+| 2027-01-02 14:20:23 | [falconinformatics](https://pypi.org/project/falconinformatics/) | 0.0.1 | Zabiullah Khan, Syeda Zoya, J… | 31.2 kB | Falcon Informatics: company details and quick links to falconinformatics.com. |
