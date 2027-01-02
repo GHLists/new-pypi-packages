@@ -1,0 +1,36 @@
+created_at,package,version,author,license,size,summary
+2027-01-02T14:25:51Z,sysflux,0.1.0,Sanjay Kirupaharan,MIT,27683,A Linux-first network diagnostics toolkit evolving towards adaptive network monitoring and intelligent troubleshooting.
+2027-01-02T14:27:04Z,ukiyo-unsloth,0.1.1,Ukiyo <dev@u-kiyo.ai>,MIT,69577,"Fine-tune with Unsloth on a rented Ukiyo GPU: Unsloth Studio in your browser, the GPU on Ukiyo."
+2027-01-02T14:27:18Z,gitup-ng,0.6.0,spider1163,MIT,71005,Easily update multiple git repositories at once
+2027-01-02T14:29:19Z,hullstat,1.0.0,Andrea Serani,BSD-3-Clause,8799635,"Hydrostatics of floating bodies at an imposed pose, from meshes, STL and CAD."
+2027-01-02T14:29:28Z,dokra-exporters,0.2.0,,Apache-2.0,41574,"Deterministic offline deliverable exporters (HTML, Site, optional PDF/DOCX) for dokra"
+2027-01-02T14:30:51Z,tavern-openapi,0.1.0,Uno-Takashi,MIT,38486,Checks every HTTP response of your Tavern tests against an OpenAPI description
+2027-01-02T14:32:19Z,tavern-report,0.1.0,Uno-Takashi,MIT,945743,"HTML report for Tavern tests with every stage, request and response, in eight designs"
+2027-01-02T14:32:30Z,tavern-websocket,0.1.0,Uno-Takashi,MIT,36630,"WebSocket backend for Tavern: connect, send and expect messages in YAML"
+2027-01-02T14:33:23Z,contractmap,1.0.0,SwarmSec <security@swarmsec.app>,MIT,895634,"EVM attack-surface mapper: architecture, dependency and access-control discovery for Solidity systems."
+2027-01-02T14:34:53Z,fixedb-doctor,0.1.0,Ahmet Furkan Aylaç,Apache-2.0 AND LicenseRef-PolyForm-Shield-1.0.0,5333325,"Read-only PostgreSQL incident doctor for the terminal: watches a database, names the likely cause, shows the evidence"
+2027-01-02T14:35:46Z,redteam-agent,0.1.0,Northrail AI,Apache-2.0,9601,Local relay agent for RedTeam AI scans against private/localhost AIs
+2027-01-02T14:36:11Z,governloop,0.2.0,Htunn <htunnthuthu.linux@gmail.com>,MIT,66810,"Framework-free Python 3.12+ Loop Engineering library with strict typed state, composable verifiers, bounded execution, and HITL pause/resume."
+2027-01-02T14:36:19Z,graphsentinel,0.1.0,Manish Ballav,MIT,98641,Framework-neutral memoization and causal invalidation for GenAI graph runs.
+2027-01-02T14:39:32Z,circuitpython-sefr,1.1.0,Hamidreza Keshavarz <32555614+hamidkm9@users.noreply.github.com>,MIT,97920,"SEFR, a linear classifier that learns on the board in a single pass"
+2027-01-02T14:43:10Z,xorq-catalog-auth,0.1.0,,,139061,"Sign-in and catalog tokens for hosted xorq catalogs, run by xorq and git through uv"
+2027-01-02T14:43:40Z,doorkeep,0.1.0a1,Shubham Bengani,Apache-2.0,303037,"Production-grade authentication for Python: one auditable security model for Django, plain Python and more."
+2027-01-02T14:45:09Z,ehop,0.1.0a3,,Apache-2.0,66788,Lightweight training probe and checkpoint SDK for ehop (Ephemeral Hop)
+2027-01-02T14:45:10Z,ehop-cli,0.1.0a3,,Apache-2.0,122281260,Native ehop and ehopa commands for Ephemeral Hop
+2027-01-02T14:45:29Z,mutex-ai,0.1.0a1,,Apache-2.0,140708,Google ADK and A2A runtime for scoped security investigations
+2027-01-02T14:48:54Z,jeeves-egress-guard,0.1.0,,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",41373,Local revision-bound authorization and budget reservations for outgoing AI JSON requests
+2027-01-02T14:50:40Z,layman-agent,1.0.0,,"MIT License Copyright (c) 2026 Layman contributors Permission is hereby granted, free of charge, to…",211781,"An optimization and execution layer for easier, less wasteful, and more reliable Codex development"
+2027-01-02T14:55:42Z,wada,0.1.0,Amogh Kinikar,MIT,2486415,"Choose, check and repair the colors of matplotlib figures, so that every reader can tell them apart"
+2027-01-02T15:00:39Z,wayvz,1.0.0,WAYVZ,MIT,66620,"Official Python SDK for the WAYVZ API: SMS, Verify, pricing and WhatsApp."
+2027-01-02T15:02:32Z,vcti-viewport-overlay,0.1.0,Visual Collaboration Technologies Inc.,LicenseRef-Proprietary,40219,"Describe and check the layout of windows over a 3D viewport: where each one sits, relative to the viewport or another window, how big it is, and its leader line, kept as rules that fit any size of vi…"
+2027-01-02T15:03:16Z,traceoath,0.4.0,TraceOath Contributors,Apache-2.0,536164,TraceOath — regression tests for AI agent tool calls
+2027-01-02T15:04:01Z,feataz,0.1.0,,Apache-2.0,647056,"Automated feature engineering for relational/temporal data, compiled to DuckDB SQL, with native pandas and polars input/output"
+2027-01-02T15:04:06Z,modelaz,0.1.0,,Apache-2.0,307491,"Point-in-time modeling layer: labels, leak-free cross-validation, backtests, tuning, model-to-SQL"
+2027-01-02T15:04:10Z,agentaz,0.1.0,,Apache-2.0,90751,"Typed tool surface for AI agents over the mlaz ecosystem: guardrails, handles, structured failures"
+2027-01-02T15:04:14Z,creditaz,0.1.0,,Apache-2.0,160675,"Credit-scoring policy layer over the mlaz ecosystem: bad definitions, maturity gates, WoE bins, scorecards, cutoffs, documents"
+2027-01-02T15:05:40Z,ros2-lingua-core,0.3.0,ros2_lingua contributors,Apache-2.0,140226,Turn natural language instructions into checked plans of robot capabilities with an LLM
+2027-01-02T15:05:55Z,testbrowser,0.4.0,,MIT,166394445,A Python test client that embeds the Servo browser engine
+2027-01-02T15:08:00Z,msscapytaine,1.3.0,Thor I. Fossen,MIT AND Apache-2.0,631798,Compute Capytaine hydrodynamics and export MSS vessel MAT-files
+2027-01-02T15:11:14Z,taza-research,1.0.1,Taza Research <info@taza.ae>,MIT,13043,"Dubai housing indicators and credited charts for notebooks, newsrooms and reports"
+2027-01-02T15:12:27Z,avitosearch-links,1.0.0,AvitoSearch Links contributors,MIT,27230,"Clean and deduplicate Avito search URLs offline, with Russian labels and JSON Lines export"
+2027-01-02T15:15:22Z,dotignore-cli,0.3.0,,MIT OR Apache-2.0,18329924,Create and manage .gitignore and other ignore files from ready-made templates
