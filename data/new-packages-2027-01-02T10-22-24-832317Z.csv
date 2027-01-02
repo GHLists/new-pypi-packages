@@ -1,0 +1,47 @@
+created_at,package,version,author,license,size,summary
+2027-01-02T09:21:49Z,aec-lab,0.1.0,Your Name,MIT,17838,Interactive terminal-based AEC laboratory experiments
+2027-01-02T09:22:22Z,crawlora-skyscanner,0.1.0,Crawlora,MIT,40370,"Python client for Crawlora's hosted Skyscanner API. Access flight and hotel search, flight status, price calendars, car hire, and market settings."
+2027-01-02T09:22:50Z,molap,2027.1.0,Macrofocus GmbH,Apache-2.0,13591953,"Fast data frames with an expression language and SQL: CSV, JSON and Parquet, grouping, joins, reshaping, statistics"
+2027-01-02T09:25:06Z,dianke,0.0.1,Daotong Operators,MIT,2459,典客（dianke）—— 道统算子占位包：典客掌宾，四方有籍。
+2027-01-02T09:26:01Z,pyligon,1.0.0,Paul Dobryak,,14843,A playful internal DSL for polygons in a math-friendly style
+2027-01-02T09:26:25Z,before-launch-xmpp,1.0.0,LaunchYay,MIT,22794,"An XMPP bot for the room of a web team: looks at a page when you ask, and tells the room when one of yours breaks."
+2027-01-02T09:28:50Z,rekvizity,0.1.0,rekvizity contributors,MIT,31392,"Российские реквизиты: поиск в тексте, проверка, сумма прописью, рабочие дни, госномера"
+2027-01-02T09:30:38Z,qready,0.4.0,Dania Ciampalini,Apache-2.0,328005,Post-quantum readiness scanner: finds quantum-vulnerable cryptography and emits a CycloneDX CBOM
+2027-01-02T09:31:56Z,openauthz,0.1.0,,Apache-2.0,488019,"Authorization service: RBAC, ABAC and ReBAC behind the OpenID AuthZEN API, fed by SCIM 2.0"
+2027-01-02T09:32:10Z,telos-live,0.2.0,Telos <developers@teloslab.com>,Apache-2.0,41851,Official Python SDK and CLI for the Telos Live full-duplex Realtime API (/v1/realtime).
+2027-01-02T09:32:33Z,regbo-cmdctr,0.2.0,,MIT,14466,Command Center agent SDK for live requests and optional handoffs.
+2027-01-02T09:32:35Z,ariondb,0.1.0,,MIT,14180951,"Embedded context database for AI agents, with time travel and provable forgetting"
+2027-01-02T09:32:35Z,regbo-cmdctr-host,0.2.0,,MIT,24721,"Pynect inbox, agent tools and workstation connector."
+2027-01-02T09:33:28Z,bloodengine,0.1.0b4,"Jinho Jang, Blackwellboy",MIT,12329393,"Native hardware-first LLM & omnimodal inference engine written in Blood (Apple Metal, NVIDIA DGX Spark, Blackwell, Vulkan)"
+2027-01-02T09:33:31Z,vibelogisim,27.1.3,,GPL-3.0-only,19693289,"Build, check, simulate and edit Logisim circuits from Python or the command line"
+2027-01-02T09:33:45Z,dr-tako,0.8.0,The Dr.Tako authors,CECILL-2.1,1190573,Supervised Docker Sandboxes for coding agents
+2027-01-02T09:33:54Z,operantkit-py,0.1.4,OperantKit contributors,"MIT License Copyright (c) OperantKit contributors Permission is hereby granted, free of charge, to…",30923,"Meta-package that installs the OperantKit stack: contingency-dsl parser, reinforcement schedule engine, session runner/recorder/analyzer, hardware I/O, and the operantkit-py command."
+2027-01-02T09:35:17Z,pgsync-agent,0.1.0,Tolu Aina,MIT,92578,"Health agent for PGSync Cloud. Sends health numbers only: no rows, no values, no passwords."
+2027-01-02T09:35:18Z,tokenloop-pool,1.0.0,TokenLoop Contributors,MIT,82420,TokenLoop 共享额度池 MCP 服务器：查询模型状态、接入共享池借用或出借闲置包月额度（纯标准库 MCP stdio，零第三方依赖）
+2027-01-02T09:38:37Z,phroneticlabs-payments,0.1.0,Phronetic Labs,MIT,19163,"Take payments with Khalti, eSewa, Fonepay and NepalPay through one API."
+2027-01-02T09:41:38Z,tennis-analysis,1.0.0,Tennis Database API,MIT,98069,"Tennis analysis in Python: player records, head to head, ranking upsets, tiredness after long matches, hard draws, and the statistics that win matches."
+2027-01-02T09:42:33Z,ihui-ai,0.1.0,李春川 (Li Chunchuan) · IHUI AI (智汇AI),Apache-2.0,132812,IHUI AI Platform Python SDK - 105 endpoints across 13 modules
+2027-01-02T09:42:46Z,harness-racing-analysis,1.0.0,Harness Racing API,MIT,146037,"Harness racing analysis in Python: horse, driver and trainer statistics, ratings, driver and trainer pairs, stable form, racing abroad, careers, and times through the years."
+2027-01-02T09:43:22Z,langchain-agsc,0.1.0,Andrei N. Besleaga,Apache-2.0,25011,"LangChain document loader for AgenticSystemCore knowledge nodes: one document per passage, with its address and a checked digest."
+2027-01-02T09:46:42Z,pyorchestrate-framework,0.4.0a1,giulio333 <digiagiulio@gmail.com>,MIT,1518118,Framework to orchestrate multi-process and multi-thread Python applications made of agents
+2027-01-02T09:46:47Z,punt-lux-files,0.42.0,Punt Labs,MIT,95468,Browse one repository in Lux.
+2027-01-02T09:53:45Z,kfhua-texttools,1.0.0,Kong FanHua <kfhua7998@163.com>,MIT,8557,一个简单的中英文文本处理工具包，用于 Python 实验演示打包与发布。
+2027-01-02T09:55:08Z,facegrid,1.2.0,mani1028,MIT,36358,"FaceGrid — Universal Face Recognition API using InsightFace ArcFace, FastAPI, and ONNX Runtime"
+2027-01-02T09:56:48Z,fem3d,0.1.0,Abinash Mandal <abinashmandal33486@gmail.com>,MIT,332743,A 3D frame and truss finite element analysis library based on the direct stiffness matrix method
+2027-01-02T09:56:53Z,unitroot,0.8.0,Murat Öztürkmen,MIT,241143,"Modern unit root and stationarity tests (Fourier, breaks, nonlinear, quantile, bootstrap, bubbles) with one consistent API"
+2027-01-02T09:56:58Z,fsdp2-verifier,0.1.0,,MIT,79473,"Oracle-backed differential correctness fuzzer and minimal repro generator for PyTorch FSDP2, DTensor, and DCP."
+2027-01-02T09:58:29Z,pythonfixerclient,0.2.0,DEEPU P,MIT,32013,A small command-line helper for common Python development tasks
+2027-01-02T09:58:48Z,arraypact,0.1.0,Sphesihle Makhathini <sphemakh@gmail.com>,Apache-2.0,297346,"Declarative scientific schemas for xarray datasets, DataTree nodes and tables"
+2027-01-02T09:59:08Z,arraypact-radio,0.1.0,Sphesihle Makhathini <sphemakh@gmail.com>,Apache-2.0,28233,Radio astronomy types and schema profiles for ArrayPact
+2027-01-02T09:59:36Z,homokdf,0.1.0,元极恒一,Apache-2.0,29669,零落盘同源密钥派生算子包：PBKDF2-HMAC-SHA512 派生与重建、四层鉴权校验、外源审核队列（纯标准库）
+2027-01-02T09:59:59Z,quantbrace,1.0.0,gorbenborgen-maker,Apache-2.0,122288,Local-first quantization regression and GGUF differential audit gate with zero runtime dependencies.
+2027-01-02T10:00:48Z,rt-verify,1.2.0,jiangguohong,Apache-2.0,230485,Verification layer for AI agents: judge + perception + reverse. Six faces (fact / claim / code / steps / sense / pbt) with a zero-dependency MCP server.
+2027-01-02T10:01:03Z,teruji,0.1.0,,MIT,678176,"Makes your code keep its promises. Tests what your app promises, fixes and revalidates the broken pieces, and keeps the promise."
+2027-01-02T10:05:01Z,fast-trigger,0.2.0,Aman Singh,Apache-2.0,658949,High-performance seismic event detection using C++23
+2027-01-02T10:06:02Z,prezis-scraperx,1.14.0,prezis,MIT,889715,"Universal scraper + video intelligence + GitHub deep analyzer — X/Twitter, YouTube, Vimeo, video discovery, impersonation detection, and trust-scored GitHub repo analysis with community mentions. No…"
+2027-01-02T10:07:30Z,xlnc-aim-deploy,2.3.0,XLNC LLC <matt@xlnc.co>,Apache-2.0,6518241,"Score LLM judge ratings with a many-facet Rasch model: judge severity separated from the text, with a standard error."
+2027-01-02T10:13:09Z,table-tennis-analysis,1.0.0,Table Tennis API,MIT,66782,"Table tennis analysis in Python: player statistics, ratings, the chances of a match, close games and what the first game is worth."
+2027-01-02T10:14:28Z,ohmyfin,1.1.0,Ohmyfin <support@ohmyfin.ai>,MIT,23958,"Sanctions screening and payment checks from Python: the official Ohmyfin SDK. Screen a name against sanctions and PEP lists, check a payment before you send it."
+2027-01-02T10:14:51Z,thermo-fem,0.4.0,,MIT,46973463,Finite elements for heat conduction and thermo-elasticity of precision assemblies
+2027-01-02T10:19:09Z,assistantslab,0.1.1,,Apache-2.0,47090,"AssistantsLab models (Beryllium) for Hugging Face transformers, no trust_remote_code needed"
+2027-01-02T10:22:00Z,atomsilico,0.0.1,Faisal <faisal@atomsilico.com>,,2174,Atomsilico Sciences - Computational Biology & Molecular Data Tools
