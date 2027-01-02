@@ -1,0 +1,32 @@
+created_at,package,version,author,license,size,summary
+2027-01-02T10:25:04Z,numinos,1.0.0,NUMINOS <info@numinosnumerology.com>,MIT,44687,"Numerology and astrology API client for Python: life path, destiny, gematria, Chaldean, Vedic birth chart, panchanga and 16 traditions as JSON. Official NUMINOS SDK, sync and async."
+2027-01-02T10:33:48Z,knowlet,0.1.0,,Apache-2.0,19030,Local file search and model download cache
+2027-01-02T10:36:44Z,stuckpoint,0.1.0,OmerCan,MIT,193880,Synthetic personas try a task on your site in a real browser and report where they get stuck.
+2027-01-02T10:38:20Z,maitian-easy-math,1.0.0,麦田朗朗 <15388096887@163.com>,MIT,45775,Easy Math：原样转发 Python 标准库 math（C 实现），并封装向量、矩阵、统计、方程求解、数值积分等常用数学工具，可选集成 numpy/scipy/sympy。
+2027-01-02T10:39:12Z,wrkl-cortex,0.1.0a1,Workloom Labs <dev@useworkloom.com>,MIT,7240,Python SDK & CLI for wrkl-cortex — Workloom Labs' Dual-Attention 8-in-1 Edge Brain for AI coding agents.
+2027-01-02T10:39:18Z,wrkl,0.1.0a1,Workloom Labs <dev@useworkloom.com>,MIT,4811,Workloom Labs Python helper & CLI for wrkl coding agent and wrkl-cortex.
+2027-01-02T10:39:24Z,wrkl-moka,0.1.0a1,Workloom Labs <dev@useworkloom.com>,MIT,4653,Python helpers for Moka — Workloom Labs' cache-aware coding-agent harness.
+2027-01-02T10:39:30Z,diffuse-agent-contract-check,1.1.0,diffuse,,13208,Compare two JSON files and create a restorable ZIP snapshot in one command. Compare JSON deliverables from multiple agents against a reference contract and locate discrepancies. 成果物の整合性検査。
+2027-01-02T10:39:35Z,diffuse-agent-journal,1.1.0,diffuse,,13024,Detect repeated plain text log lines and generate a Markdown handoff for AI agents. Record progress and resume blocked tasks from a local JSONL history. 作業履歴と引き継ぎ。
+2027-01-02T10:39:42Z,diffuse-agent-loop-guard,1.1.0,diffuse,,13109,Detect repeated plain text log lines and generate a Markdown handoff for AI agents. Prevent repeated failed actions and multi-step retry loops with a local preflight gate. 反復検知と停止判定。
+2027-01-02T10:39:47Z,diffuse-agent-recovery,1.1.0,diffuse,,13050,Compare two JSON files and create a restorable ZIP snapshot in one command. Save selected project files in a local checkpoint and recover into a new directory with SHA-256 verification. 復旧と再開。
+2027-01-02T10:39:58Z,psycheval,0.0.1rc1,,MIT AND Apache-2.0,3746818,"Agent evaluation, Harbor integration, and trajectory analysis tools"
+2027-01-02T10:40:30Z,phish-analyzer,0.3.0,MrNoisyBoy,MIT,48244,"Inspect EML files offline and explain suspicious sender, link and attachment signals."
+2027-01-02T10:40:41Z,bloodrag,0.1.0,Adel Zakirov,Apache-2.0 AND MIT AND BSD-3-Clause AND Unicode-3.0,733716,"The text side of RAG: a tokenizer, a text splitter and BM25 search; the core is written in Blood"
+2027-01-02T10:41:29Z,bloodbm25,0.1.0,Adel Zakirov,MIT,415003,"BM25 with rank_bm25's interface and scores, as an inverted index written in Blood"
+2027-01-02T10:44:40Z,flyai-compute,0.1.1,alextitonis,MIT,26088,Train small models and run batch jobs on the fly.ai browser compute network
+2027-01-02T10:46:46Z,knotrail,0.11.1,,Apache-2.0,12266818,"An embedded, versioned computational graph engine"
+2027-01-02T10:54:41Z,pashto-faker,0.2.1,Khairullah Ibrahim Khail,MIT,618269,"Realistic Afghan test data in Pashto script and Latin script, with no dependencies"
+2027-01-02T11:01:14Z,smudgyview,0.1.0,Mauro Bernardini <mauro.bernardini1313@gmail.com>,MIT,665122,"GPU particle viewer for simulation snapshots: notebook widget, browser page and command line."
+2027-01-02T11:03:53Z,inti-sfe,0.1.0,"Ricardo Angelo Quispe Mendizabal, Erick Montoya",MIT,680593,Detect solar flare effects (SFE) in ground magnetograms with a pretrained machine-learning detector
+2027-01-02T11:04:28Z,elytra-core,0.1.0,Yang Yupeng <yangyupeng290@gmail.com>,"GNU AFFERO GENERAL PUBLIC LICENSE Version 3, 19 November 2007 Copyright (C) 2007 Free Software Foun…",731168,Modern Python workflow helpers for Honeybee Energy and Radiance simulations.
+2027-01-02T11:04:31Z,pyfileprovider,0.1.0,Nico Trummer <nictru32@gmail.com>,MIT,37341,"macOS FileProvider Python library for non-materializing inspection, upload confirmation, and local eviction"
+2027-01-02T11:04:56Z,fsspec-fileprovider,0.1.0,Nico Trummer <nictru32@gmail.com>,MIT,17072,fsspec filesystem plugin for macOS FileProvider cloud drives
+2027-01-02T11:05:13Z,dvc-fileprovider,0.1.0,Nico Trummer <nictru32@gmail.com>,MIT,15408,Daemonless DVC remote plugin for macOS FileProvider cloud drives
+2027-01-02T11:06:06Z,clearcote-jet,0.5.15,,MIT,491128,"Goal-driven browser agent for Clearcote: a fast decision model picks each step, Clearcote carries it out with human-paced input. MCP server, CLI and Python API."
+2027-01-02T11:08:08Z,redlyne,0.3.0,Redlyne <info@redlyne.io>,FSL-1.1-ALv2,536166,"Finds vulnerabilities in Python code, above all in what AI assistants write: a pasted piece, a file or only the new lines"
+2027-01-02T11:13:01Z,pashto-stemmer,0.1.1,Khairullah Ibrahim Khail <ibrahimkhil975@gmail.com>,MIT,225648,A grammar-driven rule-based stemmer for the Pashto language (no ML).
+2027-01-02T11:17:24Z,wiredpy,0.1.0,Nathan Cerisara,MIT,741274,WiredPy: a visual scripting layer on top of Python.
+2027-01-02T11:18:34Z,Mopidy-Wejay,0.1.0b1,grasdk,Apache-2.0,615518,A lightweight Mopidy web extension for shared spaces
+2027-01-02T11:19:40Z,git-push-guard,0.1.0,Yukihiko Shinoda <yuk.hik.future@gmail.com>,MIT,28713,Provides a Claude Code hook that blocks dangerous git push commands.
+2027-01-02T11:21:28Z,mcp-gateway-cli,0.1.0,mcp-gateway contributors,MIT,617015,"Local MCP governance gateway: stop rules, write approvals, auditable hash-chain traces"
