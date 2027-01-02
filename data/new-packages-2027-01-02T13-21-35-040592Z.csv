@@ -1,0 +1,42 @@
+created_at,package,version,author,license,size,summary
+2027-01-02T12:22:25Z,cloudflare-network-diagnostic-tool,1.1.1,John Conteh,LicenseRef-Proprietary,68024,Python MCP server for Cloudflare Network Diagnostic Tool
+2027-01-02T12:23:37Z,wesnets,0.1.3,To_ri239,MIT,22108,Wavelet-Enhanced Sinusoidal Neural Networks (WESNets) for Sharp-Edge Interpolation and Music Generation
+2027-01-02T12:25:57Z,tailscale-exit,0.1.0,Doehyun Baek,MIT,33554,Route public traffic via a Tailscale exit node on macOS (works around the CLI daemon not installing the route)
+2027-01-02T12:31:43Z,maitian-imgforge,0.1.2,imgforge contributors,MIT,130748,统一封装 27 个图像库的惰性图片处理聚合库：核心仅依赖 numpy 与 Pillow，其余按功能组可选安装
+2027-01-02T12:35:09Z,ricil-agent,0.1.0,,Apache-2.0,65611,Small modular AI agent with locked modules and verifiable receipts
+2027-01-02T12:36:16Z,saltext.postgres,0.1.0,Andru Cherny <a.cherny@rndteam.net>,Apache Software License,228291,"Salt Extension for managing PostgreSQL databases, roles and privileges, with PostgreSQL returners and ext_pillar"
+2027-01-02T12:36:30Z,manimgx-slides,0.3.0,TetewHeroez,MIT,77481,Browser presentations with reversible ManimGX animations and frame review
+2027-01-02T12:39:53Z,polystat,0.1.1,,,1143115,"Credit risk modeling, model audit and validation, statistics, machine learning, survival analysis, time series, financial markets, derivatives pricing, asset management, climate risk, ESG and interac…"
+2027-01-02T12:40:55Z,pymigo-netatmo,0.3.0,tomahoax,MIT,131126,Async client for the MiGO Netatmo thermostat API
+2027-01-02T12:44:05Z,voxmith-pii,0.1.0,,MIT,255746,Hide personal data in voice and chat agent conversations.
+2027-01-02T12:45:08Z,bittern,0.2.0,Bittern contributors,AGPL-3.0-only,933616,"Evidence-first, self-hosted web intelligence: capture, preserve and verify public web sources"
+2027-01-02T12:45:09Z,bittern-sdk,0.2.0,,Apache-2.0,20440,Apache-2.0 Python client for the Bittern evidence API
+2027-01-02T12:45:10Z,agentnet-context,1.7.0,,Apache-2.0,708725,Local business rules and code evidence for coding agents
+2027-01-02T12:46:16Z,re-coder-agent,0.1.0,Junaid Hassan,MIT,72155,"ReCoder: a coding agent on re-harness, for hosted and Hugging Face models."
+2027-01-02T12:51:10Z,pngx-sdk,0.1.0,Steven England <github@steven-england.info>,MIT,337080,"Command line client for Paperless-ngx, built for people and agents"
+2027-01-02T12:54:14Z,vulnfixer,0.1.0,Prajwal Hage,LicenseRef-VulnFixer-Free-Use-1.0 AND MIT,132691,"Check Python and npm dependencies against OSV, trace imports and test targeted upgrades"
+2027-01-02T12:54:32Z,singbox-doctor,0.1.0,AnBo Network Tools <noreply@anbolink.com>,MIT,77972,"Zero-dependency Python SDK, CLI & MCP server for sing-box 1.11-1.14 config linting, automatic deprecation migration, Xray-to-sing-box conversion, and offline route tracing."
+2027-01-02T12:56:21Z,grep-py-files,0.4.0,Brandon Rohrer <brohrer@gmail.com>,,3194,Cammand line grep variant for searching .py files only
+2027-01-02T12:56:21Z,retirement-flywheel,0.7.0,,,1567854,"Retirement planning model: Roth conversions, taxes and Social Security, run locally."
+2027-01-02T12:56:24Z,touchstone-cli,0.1.0,,,76406,试金石：给 Agent 的单场景离线 cassette 回归夹具（录一次、离线回放、任何漂移标红）
+2027-01-02T12:56:27Z,tiira,0.0.1,,MIT,2723,"Tiira IDE: a fast, light IDE for AI coding agents. This package holds the name; the program is an app, not a library."
+2027-01-02T12:56:56Z,paintpilot,0.3.0,waldo,MIT,1290330,"Point and paint tools for PrusaSlicer 3.0 projects, driven by an AI over MCP or by hand"
+2027-01-02T12:58:29Z,manon,2.3.0,brandonzyy,MIT,217553,"Pure-local code knowledge graph CLI — incremental AST indexing, call graphs, blast-radius impact, and optional semantic search."
+2027-01-02T12:58:42Z,82sh-relay,0.1.0,Relentless Labs AI Inc.,82sh Developer Kit License Copyright (c) 2025-2026 Relentless Labs AI Inc. All rights reserved. Thi…,54644,"Relay for Python: sends errors, slow requests and feature tags as OTLP/HTTP JSON. Standard library only."
+2027-01-02T13:00:25Z,shearpin,0.3.0,,Apache-2.0,598561,"ShearPin: fail-closed runtime firewall, OS sandbox, and tamper-evident audit plane for AI coding agents."
+2027-01-02T13:01:36Z,tays,0.14.2,Faizal Sahebdin <2151114+iller7@users.noreply.github.com>,AGPL-3.0-only,3629715,AI voice dictation - privacy-first local dictation for Linux desktops.
+2027-01-02T13:02:44Z,clerical,0.1.1,,Apache-2.0,3120177,Checks a command-line tool against clig.dev and the AXI principles
+2027-01-02T13:03:33Z,mcp-menshen,0.1.0,,,82590,门神：MCP 运行时策略代理与链式审计台账
+2027-01-02T13:07:51Z,oxiport-pdfminer-six,0.1.0,,MIT,57046758,Rust-powered drop-in replacement for pdfminer-six
+2027-01-02T13:07:52Z,oneport-bouncer,0.2.0,OnePort,MIT,126279,"A bouncer for your API. Decide what AI agents can do in your product, ask your customer before anything risky, and keep a record."
+2027-01-02T13:09:44Z,giggity-go,0.1.0,,MIT,149089,A terminal agent harness for local and OpenAI-compatible models
+2027-01-02T13:12:09Z,saliniai,0.0.1,Saliniai contributors,Apache-2.0,3232,Saliniai — open-source Malayalam-first foundation model initiative (placeholder release)
+2027-01-02T13:13:48Z,drillbind,0.0.0.dev0,BindFoundry,Apache-2.0,2022,Rehearse agent decisions against time-correct measurements and verify saved results.
+2027-01-02T13:13:49Z,evalbind,0.0.0.dev0,BindFoundry,Apache-2.0,1997,"Plan agent evaluations, rerun what changed and explain every release decision."
+2027-01-02T13:13:50Z,factbind,0.0.0.dev0,BindFoundry,Apache-2.0,1968,"Typed, verifiable comparisons for AI responses."
+2027-01-02T13:13:50Z,replaybind,0.0.0.dev0,BindFoundry,Apache-2.0,2021,"Test stateful tools, delayed data and agent retries with a virtual clock."
+2027-01-02T13:14:25Z,noctune,0.1.1,MakajiAI,MIT,251827,"Finds faster settings for a local LLM engine (Strata) overnight, and checks that the answers stay right"
+2027-01-02T13:18:20Z,nerpa-ui,0.1.0,"""Elshan A. Malikmammadov"" <emalikma295@gmail.com>",MIT,2808440,"Nerpa Studio UI — the React frontend for Nerpa, packaged with its production build (served at / by the nerpa backend)"
+2027-01-02T13:18:38Z,nerpa,0.1.0,"""Elshan A. Malikmammadov"" <emalikma295@gmail.com>",MIT,845057,"Nerpa — a self-hosted BI semantic layer: the DashML modeling language (.dashml views, models and dashboards) with SQL generation, warehouse connectors and analytics studio"
+2027-01-02T13:19:56Z,mearstone,0.1.0,Mearstone contributors,Apache-2.0,181287,"Audit AI agent traces: where each outside tool call's destination came from, and whether it should go through."
+2027-01-02T13:21:12Z,aetherion-sdk,0.0.1,Animesh Varma <202616449+Animesh-Varma@users.noreply.github.com>,GPL-3.0-or-later,167621,Python SDK and plugin framework for the Aetherion open-source Instagram client for Android.

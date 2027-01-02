@@ -8,45 +8,52 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-02 12:19 UTC
+## Latest list — 2027-01-02 13:21 UTC
 
-New packages created between 2027-01-02 11:21 UTC and 2027-01-02 12:19 UTC.
+New packages created between 2027-01-02 12:19 UTC and 2027-01-02 13:21 UTC.
 
-[Full CSV](data/new-packages-2027-01-02T12-19-07-138734Z.csv)
+[Full CSV](data/new-packages-2027-01-02T13-21-35-040592Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2027-01-02 11:22:00 | [prime-table-illusive44](https://pypi.org/project/prime-table-illusive44/) | 1.0.0 | Stefan Esslinger | 4.5 kB | Fast prime count and prime sum queries (odd-only sieve, block prefix sums) |
-| 2027-01-02 11:23:32 | [logarchfit](https://pypi.org/project/logarchfit/) | 0.1.0 |  | 71.5 kB | Local log compression benchmarks and constraint-aware archive recommendations |
-| 2027-01-02 11:24:14 | [fusion-domain-factory](https://pypi.org/project/fusion-domain-factory/) | 0.1.16 | dahai80 | 44.3 MB | Factory-ai — local delivery-pipeline control plane daemon (intake, dispatch, ou… |
-| 2027-01-02 11:24:33 | [crawlora-depop](https://pypi.org/project/crawlora-depop/) | 0.1.0 | Crawlora | 24.8 kB | Python client for Crawlora's hosted Depop API. Access fashion listing and selle… |
-| 2027-01-02 11:24:51 | [sito](https://pypi.org/project/sito/) | 0.1.0 |  | 152.5 kB | Static test and CI job selection for Python projects with native extensions |
-| 2027-01-02 11:25:42 | [portable-markdown](https://pypi.org/project/portable-markdown/) | 0.1.0 | Gianluca Esposito | 178.0 kB | Reads and checks Portable Markdown (PMD) files |
-| 2027-01-02 11:26:08 | [cirdan-agent](https://pypi.org/project/cirdan-agent/) | 0.1.0 | OrderLab <orderlab@umich.edu> | 3.1 MB | An AI agent that traces distributed system failures to the code that caused the… |
-| 2027-01-02 11:29:35 | [formatpy](https://pypi.org/project/formatpy/) | 0.2.0 | Georgy Skorobogatov | 162.0 kB | Configurable formatter of Python code with aligned layouts |
-| 2027-01-02 11:30:25 | [aip-runner](https://pypi.org/project/aip-runner/) | 0.1.0 | Jorge Moreno | 306.0 kB | An orchestrator-driven runner for Agent Instruction Protocol (AIP) procedures,… |
-| 2027-01-02 11:30:59 | [nominal-sets](https://pypi.org/project/nominal-sets/) | 0.40.14 | Murdoch J. Gabbay | 766.0 kB | Fresh names, alpha-equivalence and capture-avoiding substitution for Python data |
-| 2027-01-02 11:31:12 | [minimindslab-integer-interval-subtract](https://pypi.org/project/minimindslab-integer-interval-subtract/) | 0.1.0 |  | 10.3 kB | Subtract closed integer intervals from one closed integer interval. |
-| 2027-01-02 11:33:47 | [citematerial](https://pypi.org/project/citematerial/) | 1.0.0 | CiteMaterial <hello@citemater… | 26.6 kB | Python client for the CiteMaterial industrial supply early-warning API and MCP… |
-| 2027-01-02 11:34:24 | [pynesys-pynecore-yahoo](https://pypi.org/project/pynesys-pynecore-yahoo/) | 0.1.0 | PYNESYS LLC <hello@pynesys.co… | 48.7 kB | Unofficial Yahoo Finance stock bars, dividends and splits for PyneCore, no acco… |
-| 2027-01-02 11:35:47 | [inkcell](https://pypi.org/project/inkcell/) | 0.1.1 | Anshu Kumar | 625.2 kB | Reads financial PDFs into Markdown and tables, on your Mac. |
-| 2027-01-02 11:43:17 | [pidanaihelper](https://pypi.org/project/pidanaihelper/) | 0.2.0 | Bret Ren | 14.1 kB | Add your description here |
-| 2027-01-02 11:43:59 | [getnereus-nereid-sdk](https://pypi.org/project/getnereus-nereid-sdk/) | 0.16.0 |  | 77.3 kB | The shared library of the Nereids of Nereus (#754): the standard metrics on /me… |
-| 2027-01-02 11:45:46 | [invergent](https://pypi.org/project/invergent/) | 0.1.0 |  | 2.4 MB | Numerical inverse problems and parameter estimation. |
-| 2027-01-02 11:46:47 | [invergent-cu13](https://pypi.org/project/invergent-cu13/) | 0.1.0 |  | 2.5 MB | Numerical inverse problems and parameter estimation. |
-| 2027-01-02 11:47:46 | [hopscope](https://pypi.org/project/hopscope/) | 0.4.0 | Evgeny Kiryak <evgeny@masecla… | 500.8 kB | Adversarial measurement range for authority creep in multi-hop A2A delegation c… |
-| 2027-01-02 11:52:24 | [tokentill](https://pypi.org/project/tokentill/) | 0.2.0 | Prathmesh Nesarikar | 49.1 kB | Customer-safe tools, budgets and release checks for Claude agents in multi-tena… |
-| 2027-01-02 11:55:11 | [lineagepilot](https://pypi.org/project/lineagepilot/) | 0.8.0 |  | 4.7 kB | What a dbt change breaks, as Markdown for a pull request: installs lineagepilot… |
-| 2027-01-02 11:57:21 | [mongolia-companies](https://pypi.org/project/mongolia-companies/) | 0.1.0 |  | 45.8 kB | Search Mongolian legal entities offline with Python, SQLite, a CLI and MCP |
-| 2027-01-02 11:58:58 | [scadalgeria](https://pypi.org/project/scadalgeria/) | 0.1.0 | SCADALGERIA | 97.2 kB | Connect a device to SCADALGERIA: send values and receive commands. |
-| 2027-01-02 11:59:58 | [yz_argx](https://pypi.org/project/yz_argx/) | 0.1.1 | Go2Jv | 7.4 kB | A lightweight, zero-dependency Python CLI helper library |
-| 2027-01-02 12:02:14 | [skein-drivers-github](https://pypi.org/project/skein-drivers-github/) | 0.1.3 | iRaven | 194.3 kB | Every operation of the GitHub REST API, and GraphQL, for a Skein step. |
-| 2027-01-02 12:02:16 | [skein-drivers-gitlab](https://pypi.org/project/skein-drivers-gitlab/) | 0.1.3 | iRaven | 264.4 kB | Every operation of the GitLab REST API, and GraphQL, for a Skein step. |
-| 2027-01-02 12:02:17 | [skein-drivers-http](https://pypi.org/project/skein-drivers-http/) | 0.1.3 | iRaven | 22.6 kB | Call any REST API from a Skein step. |
-| 2027-01-02 12:02:18 | [skein-drivers-local](https://pypi.org/project/skein-drivers-local/) | 0.1.3 | iRaven | 38.4 kB | A model server that runs beside a Skein run, for models on your own machine. |
-| 2027-01-02 12:02:28 | [django-error-monitor-local](https://pypi.org/project/django-error-monitor-local/) | 1.0.0 |  | 29.2 kB | Saves Django errors, with file, line and traceback, to one log folder per proje… |
-| 2027-01-02 12:03:57 | [bundled-c-audit](https://pypi.org/project/bundled-c-audit/) | 0.1.0 | Rootweave | 79.6 kB | Finds the C libraries that Go modules bundle (SQLite, OpenSSL, zlib, zstd, ...)… |
-| 2027-01-02 12:09:22 | [buyproxy](https://pypi.org/project/buyproxy/) | 1.2.0 | BuyProxy <support@buyproxy.or… | 74.4 kB | Official BuyProxy Python SDK: residential, mobile, ISP and datacenter proxy API… |
-| 2027-01-02 12:12:03 | [tkbeautify](https://pypi.org/project/tkbeautify/) | 1.0.0 | Fish子酱 <yushimiao_wise@hotmai… | 38.2 kB | 零依赖 Canvas 自绘美化组件库，支持运行时主题切换与扩展 |
-| 2027-01-02 12:16:20 | [quadmint](https://pypi.org/project/quadmint/) | 0.4.0 | Florent Delbey | 168.0 kB | QuadMint: MCP server, CLI and Claude Code skill for all-quad, auto-rigged, wate… |
-| 2027-01-02 12:18:23 | [alfarouqai-native](https://pypi.org/project/alfarouqai-native/) | 0.7.2 | Khaled Salman | 1.7 MB | Optional Rust acceleration for AlFarouqAI with exact parity to the pure-Python… |
+| 2027-01-02 12:22:25 | [cloudflare-network-diagnostic-tool](https://pypi.org/project/cloudflare-network-diagnostic-tool/) | 1.1.1 | John Conteh | 68.0 kB | Python MCP server for Cloudflare Network Diagnostic Tool |
+| 2027-01-02 12:23:37 | [wesnets](https://pypi.org/project/wesnets/) | 0.1.3 | To_ri239 | 22.1 kB | Wavelet-Enhanced Sinusoidal Neural Networks (WESNets) for Sharp-Edge Interpolat… |
+| 2027-01-02 12:25:57 | [tailscale-exit](https://pypi.org/project/tailscale-exit/) | 0.1.0 | Doehyun Baek | 33.6 kB | Route public traffic via a Tailscale exit node on macOS (works around the CLI d… |
+| 2027-01-02 12:31:43 | [maitian-imgforge](https://pypi.org/project/maitian-imgforge/) | 0.1.2 | imgforge contributors | 130.7 kB | 统一封装 27 个图像库的惰性图片处理聚合库：核心仅依赖 numpy 与 Pillow，其余按功能组可选安装 |
+| 2027-01-02 12:35:09 | [ricil-agent](https://pypi.org/project/ricil-agent/) | 0.1.0 |  | 65.6 kB | Small modular AI agent with locked modules and verifiable receipts |
+| 2027-01-02 12:36:16 | [saltext.postgres](https://pypi.org/project/saltext.postgres/) | 0.1.0 | Andru Cherny <a.cherny@rndtea… | 228.3 kB | Salt Extension for managing PostgreSQL databases, roles and privileges, with Po… |
+| 2027-01-02 12:36:30 | [manimgx-slides](https://pypi.org/project/manimgx-slides/) | 0.3.0 | TetewHeroez | 77.5 kB | Browser presentations with reversible ManimGX animations and frame review |
+| 2027-01-02 12:39:53 | [polystat](https://pypi.org/project/polystat/) | 0.1.1 |  | 1.1 MB | Credit risk modeling, model audit and validation, statistics, machine learning,… |
+| 2027-01-02 12:40:55 | [pymigo-netatmo](https://pypi.org/project/pymigo-netatmo/) | 0.3.0 | tomahoax | 131.1 kB | Async client for the MiGO Netatmo thermostat API |
+| 2027-01-02 12:44:05 | [voxmith-pii](https://pypi.org/project/voxmith-pii/) | 0.1.0 |  | 255.7 kB | Hide personal data in voice and chat agent conversations. |
+| 2027-01-02 12:45:08 | [bittern](https://pypi.org/project/bittern/) | 0.2.0 | Bittern contributors | 933.6 kB | Evidence-first, self-hosted web intelligence: capture, preserve and verify publ… |
+| 2027-01-02 12:45:09 | [bittern-sdk](https://pypi.org/project/bittern-sdk/) | 0.2.0 |  | 20.4 kB | Apache-2.0 Python client for the Bittern evidence API |
+| 2027-01-02 12:45:10 | [agentnet-context](https://pypi.org/project/agentnet-context/) | 1.7.0 |  | 708.7 kB | Local business rules and code evidence for coding agents |
+| 2027-01-02 12:46:16 | [re-coder-agent](https://pypi.org/project/re-coder-agent/) | 0.1.0 | Junaid Hassan | 72.2 kB | ReCoder: a coding agent on re-harness, for hosted and Hugging Face models. |
+| 2027-01-02 12:51:10 | [pngx-sdk](https://pypi.org/project/pngx-sdk/) | 0.1.0 | Steven England <github@steven… | 337.1 kB | Command line client for Paperless-ngx, built for people and agents |
+| 2027-01-02 12:54:14 | [vulnfixer](https://pypi.org/project/vulnfixer/) | 0.1.0 | Prajwal Hage | 132.7 kB | Check Python and npm dependencies against OSV, trace imports and test targeted… |
+| 2027-01-02 12:54:32 | [singbox-doctor](https://pypi.org/project/singbox-doctor/) | 0.1.0 | AnBo Network Tools <noreply@a… | 78.0 kB | Zero-dependency Python SDK, CLI & MCP server for sing-box 1.11-1.14 config lint… |
+| 2027-01-02 12:56:21 | [grep-py-files](https://pypi.org/project/grep-py-files/) | 0.4.0 | Brandon Rohrer <brohrer@gmail… | 3.2 kB | Cammand line grep variant for searching .py files only |
+| 2027-01-02 12:56:21 | [retirement-flywheel](https://pypi.org/project/retirement-flywheel/) | 0.7.0 |  | 1.6 MB | Retirement planning model: Roth conversions, taxes and Social Security, run loc… |
+| 2027-01-02 12:56:24 | [touchstone-cli](https://pypi.org/project/touchstone-cli/) | 0.1.0 |  | 76.4 kB | 试金石：给 Agent 的单场景离线 cassette 回归夹具（录一次、离线回放、任何漂移标红） |
+| 2027-01-02 12:56:27 | [tiira](https://pypi.org/project/tiira/) | 0.0.1 |  | 2.7 kB | Tiira IDE: a fast, light IDE for AI coding agents. This package holds the name;… |
+| 2027-01-02 12:56:56 | [paintpilot](https://pypi.org/project/paintpilot/) | 0.3.0 | waldo | 1.3 MB | Point and paint tools for PrusaSlicer 3.0 projects, driven by an AI over MCP or… |
+| 2027-01-02 12:58:29 | [manon](https://pypi.org/project/manon/) | 2.3.0 | brandonzyy | 217.6 kB | Pure-local code knowledge graph CLI — incremental AST indexing, call graphs, bl… |
+| 2027-01-02 12:58:42 | [82sh-relay](https://pypi.org/project/82sh-relay/) | 0.1.0 | Relentless Labs AI Inc. | 54.6 kB | Relay for Python: sends errors, slow requests and feature tags as OTLP/HTTP JSO… |
+| 2027-01-02 13:00:25 | [shearpin](https://pypi.org/project/shearpin/) | 0.3.0 |  | 598.6 kB | ShearPin: fail-closed runtime firewall, OS sandbox, and tamper-evident audit pl… |
+| 2027-01-02 13:01:36 | [tays](https://pypi.org/project/tays/) | 0.14.2 | Faizal Sahebdin <2151114+ille… | 3.6 MB | AI voice dictation - privacy-first local dictation for Linux desktops. |
+| 2027-01-02 13:02:44 | [clerical](https://pypi.org/project/clerical/) | 0.1.1 |  | 3.1 MB | Checks a command-line tool against clig.dev and the AXI principles |
+| 2027-01-02 13:03:33 | [mcp-menshen](https://pypi.org/project/mcp-menshen/) | 0.1.0 |  | 82.6 kB | 门神：MCP 运行时策略代理与链式审计台账 |
+| 2027-01-02 13:07:51 | [oxiport-pdfminer-six](https://pypi.org/project/oxiport-pdfminer-six/) | 0.1.0 |  | 57.0 MB | Rust-powered drop-in replacement for pdfminer-six |
+| 2027-01-02 13:07:52 | [oneport-bouncer](https://pypi.org/project/oneport-bouncer/) | 0.2.0 | OnePort | 126.3 kB | A bouncer for your API. Decide what AI agents can do in your product, ask your… |
+| 2027-01-02 13:09:44 | [giggity-go](https://pypi.org/project/giggity-go/) | 0.1.0 |  | 149.1 kB | A terminal agent harness for local and OpenAI-compatible models |
+| 2027-01-02 13:12:09 | [saliniai](https://pypi.org/project/saliniai/) | 0.0.1 | Saliniai contributors | 3.2 kB | Saliniai — open-source Malayalam-first foundation model initiative (placeholder… |
+| 2027-01-02 13:13:48 | [drillbind](https://pypi.org/project/drillbind/) | 0.0.0.dev0 | BindFoundry | 2.0 kB | Rehearse agent decisions against time-correct measurements and verify saved res… |
+| 2027-01-02 13:13:49 | [evalbind](https://pypi.org/project/evalbind/) | 0.0.0.dev0 | BindFoundry | 2.0 kB | Plan agent evaluations, rerun what changed and explain every release decision. |
+| 2027-01-02 13:13:50 | [factbind](https://pypi.org/project/factbind/) | 0.0.0.dev0 | BindFoundry | 2.0 kB | Typed, verifiable comparisons for AI responses. |
+| 2027-01-02 13:13:50 | [replaybind](https://pypi.org/project/replaybind/) | 0.0.0.dev0 | BindFoundry | 2.0 kB | Test stateful tools, delayed data and agent retries with a virtual clock. |
+| 2027-01-02 13:14:25 | [noctune](https://pypi.org/project/noctune/) | 0.1.1 | MakajiAI | 251.8 kB | Finds faster settings for a local LLM engine (Strata) overnight, and checks tha… |
+| 2027-01-02 13:18:20 | [nerpa-ui](https://pypi.org/project/nerpa-ui/) | 0.1.0 | "Elshan A. Malikmammadov" <em… | 2.8 MB | Nerpa Studio UI — the React frontend for Nerpa, packaged with its production bu… |
+| 2027-01-02 13:18:38 | [nerpa](https://pypi.org/project/nerpa/) | 0.1.0 | "Elshan A. Malikmammadov" <em… | 845.1 kB | Nerpa — a self-hosted BI semantic layer: the DashML modeling language (.dashml… |
+| 2027-01-02 13:19:56 | [mearstone](https://pypi.org/project/mearstone/) | 0.1.0 | Mearstone contributors | 181.3 kB | Audit AI agent traces: where each outside tool call's destination came from, an… |
+| 2027-01-02 13:21:12 | [aetherion-sdk](https://pypi.org/project/aetherion-sdk/) | 0.0.1 | Animesh Varma <202616449+Anim… | 167.6 kB | Python SDK and plugin framework for the Aetherion open-source Instagram client… |
