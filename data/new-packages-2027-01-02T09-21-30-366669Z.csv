@@ -1,0 +1,48 @@
+created_at,package,version,author,license,size,summary
+2027-01-02T08:19:37Z,sluice-web,0.1.0,Sri Vishnu,MIT,317663,"Local-first web knowledge engine for AI agents: scrape, crawl, map, extract, search and a local BM25 knowledge base. Zero dependencies."
+2027-01-02T08:20:09Z,agentfs-docker,0.0.1,ByteWizards,MIT,2104,AgentFS by ByteWizards. This name is reserved; the first release is coming soon.
+2027-01-02T08:20:10Z,agentfs-core,0.0.1,ByteWizards,MIT,2075,AgentFS by ByteWizards. This name is reserved; the first release is coming soon.
+2027-01-02T08:20:13Z,bytewizards-agentfs,0.0.1,ByteWizards,MIT,2165,AgentFS by ByteWizards. This name is reserved; the first release is coming soon.
+2027-01-02T08:21:52Z,crewfoundry-sdk,2027.102.1,"CrewFoundry <contact@crewfoundry.com>, ""Vignesh T.V"" <vignesh@algoshred.com>","Copyright (c) 2025 Burdenoff Consultancy Services Private Limited, Algoshred Technologies Private L…",29936,Official Python SDK for Crewfoundry — thin shell over burdenoff-sdk-libs
+2027-01-02T08:22:42Z,nats-mcp,0.1.0,Yashkumar Navadiya,MIT,16394,"Zero-dependency MCP server for NATS & JetStream monitoring, streams, consumers, routes, leafnodes & OAuth+PKCE."
+2027-01-02T08:27:13Z,zipinspector,0.1.0,University Information Security Project,MIT,32772,A standard-library-only byte-level ZIP metadata inspector
+2027-01-02T08:27:35Z,heliumcl,0.1.0,Adhavan Yuvaraj <helloadhavan@gmail.com>,Apache-2.0,37922,A lightweight Python DSL for OpenCL kernels
+2027-01-02T08:27:40Z,agentfs-sandbox,0.0.1,ByteWizards,MIT,2114,AgentFS by ByteWizards. This name is reserved; the first release is coming soon.
+2027-01-02T08:30:51Z,oas-bench,0.2.1,Joseph Axisa,Apache-2.0,1215457,"Conformance cases for tools that resolve, compare and generate code from OpenAPI descriptions."
+2027-01-02T08:30:52Z,kognita-ontologies,0.1.0,,MIT,206488,"Ontology packs for Kognos, generated from the Kognita OWL and SHACL sources"
+2027-01-02T08:31:49Z,aurevouch-fiscal-validators,1.9.3,Aurevouch <support@aurevouch.com>,MIT,19424,"Zero-dependency EU VAT, German Leitweg-ID (ISO 7064), Belgian 0208 KBO Peppol, ZATCA Phase 2 TLV QR, UAE/KSA TRN, IBAN, and EU Art. 6 territory validators."
+2027-01-02T08:33:58Z,redpanda-mcp,0.1.0,Yashkumar Navadiya,MIT,16513,"Zero-dependency MCP server for Redpanda streaming Admin API, Kafka topics, consumer groups, schemas & OAuth+PKCE."
+2027-01-02T08:36:23Z,mailsarecheap,1.0.0,,MIT,62213,"The mailsarecheap API: transactional email, newsletters, domains and webhooks."
+2027-01-02T08:37:27Z,minio-mcp,0.1.0,Yashkumar Navadiya,MIT,13683,"Zero-dependency MCP server for MinIO S3 object storage buckets, policies, replication, admin info & lifecycle."
+2027-01-02T08:37:34Z,penzo,0.1.0,coldsofttech,Apache-2.0,95179025,"The core library of Penzo: families, accounts and money in local encrypted databases."
+2027-01-02T08:38:24Z,solar-lease-escalator-audit,1.0.0,SolarLeaseAudit Research Desk,CC-BY-4.0,22051,"CC BY 4.0 dataset covering 17 U.S. utility rate environments (EIA 10-yr CAGR, NEM export ratios), 5 solar lease/PPA contract profiles, and 25-year escalator multipliers."
+2027-01-02T08:39:32Z,nse-data-terminal,0.6.0,Surjith <mwsurjith51@gmail.com>,MIT,271071,A clean Python library for fetching Indian stock market data from NSE India
+2027-01-02T08:40:44Z,fastcpuinfer,1.2.0,fastcpuInfer Team,MIT,1213865,"Ultra-fast pure-CPU LLM inference engine, Python SDK, built-in Web Chat UI, and OpenAI-compatible server (C++20 / AVX-512 / AVX2 / GGUF)."
+2027-01-02T08:44:44Z,opentofu-mcp,0.1.0,Yashkumar Navadiya,MIT,13647,"Zero-dependency MCP server for OpenTofu IaC init, validate, plan, state, providers, graph & drift."
+2027-01-02T08:46:36Z,seedance-3-api-mcp,1.0.0,,"MIT License Copyright (c) 2026 MuAPI Permission is hereby granted, free of charge, to any person ob…",17378,Seedance 3 API MCP server via MuAPI (runs Seedance 2.5 until Seedance 3.0 routes ship)
+2027-01-02T08:46:37Z,seedance-3-api,0.1.0,,"MIT License Copyright (c) 2026 Anil Matcha Permission is hereby granted, free of charge, to any per…",9801,Seedance 3 API client via MuAPI (runs Seedance 2.5 until Seedance 3.0 routes ship)
+2027-01-02T08:47:06Z,recon-detector,1.0.2,Anggasukmana Adisastra <asukmana723@gmail.com>,MIT,33952,"Free, lightweight network reconnaissance detector — flags port scans, ping sweeps, and ARP scans in real time using Python + Scapy."
+2027-01-02T08:49:08Z,ptmweight,0.1.0,,BSD-3-Clause,41549185,KinOpt and TFOpt in Rust: kinase and TF weights
+2027-01-02T08:50:05Z,open-code-provenance-sdk,0.9.0,,Apache-2.0,4219,Read-only OCP public API and local CLI integration
+2027-01-02T08:52:16Z,deploy-anything-mcp,0.2.0,Aniketh Galla,MIT,145911,"Local-first MCP server to deploy any folder to Vercel, Cloudflare Pages, Netlify, Railway, Fly.io, AWS EKS (+ ECR), or Kubernetes — with auto-scaffolding, safe .env syncing, and Neon Postgres provisi…"
+2027-01-02T08:52:25Z,pulumi-mcp,0.1.0,Yashkumar Navadiya,MIT,13646,"Zero-dependency MCP server for Pulumi IaC stacks, previews, outputs, state export & drift detection."
+2027-01-02T08:54:57Z,lektor-before-launch,1.0.0,LaunchYay,MIT,11314,"Names what visitors would trip over in the pages Lektor built, each with its source file: a default title, noindex, localhost links, missing files."
+2027-01-02T08:55:36Z,mcpbrace,1.0.0,gorbenborgen-maker,Apache-2.0,116447,Zero-dependency local stdio security proxy and sandbox wrapper for Model Context Protocol (MCP) servers.
+2027-01-02T08:59:27Z,istio-mcp,0.1.0,Yashkumar Navadiya,MIT,13548,"Zero-dependency MCP server for Istio service mesh istioctl analysis, proxy-status, mTLS & config."
+2027-01-02T09:04:35Z,kafka-lag-diff,0.3.0,,MIT,91022,"Compare Kafka consumer group snapshots offline or live, partition by partition"
+2027-01-02T09:06:59Z,prefixbrace,0.3.0,gorbenborgen-maker,Apache-2.0,115129,"Runtime & CI KV/prompt-cache drift auditor for Bedrock, Anthropic, OpenAI, Gemini, vLLM, SGLang, llama.cpp, and Ollama."
+2027-01-02T09:07:11Z,good-joe,0.1.0,imliuruiqi <imliuruiqi@gmail.com>,Apache-2.0,509676,"More human than human — pure-vision, local-first, cross-platform GUI hand-eye & visual QA engine."
+2027-01-02T09:08:04Z,orbithub-client,0.0.1,,MIT,42824,Python client for the Orbit service registry and configuration center
+2027-01-02T09:08:46Z,askii,0.1.0,Z00Li <zolika.bus@gmail.com>,"MIT License Copyright (c) 2026 Z00Li Permission is hereby granted, free of charge, to any person ob…",169514,Friendly command line interfaces with UTF-8 icons and ANSI colors
+2027-01-02T09:10:12Z,spikeplace,0.1.0,Nguyen Van Thieu,MIT,159676,Communication-aware partitioning and placement of spiking neural networks on neuromorphic architectures
+2027-01-02T09:11:28Z,nmap-mcp,0.1.0,Yashkumar Navadiya,MIT,13717,"Zero-dependency MCP server for Nmap network discovery, service/OS detection, NSE scripts & XML output."
+2027-01-02T09:11:45Z,unimem-client,1.0.1,UniMem,Apache-2.0,26766,Thin Apache-2.0 remote HTTP client for UniMem Gateways and UniMem Hub (no bundled engine source).
+2027-01-02T09:11:49Z,unimem-ai,1.0.1,UniMem,LicenseRef-FCL-1.0-ALv2,191244578,"Measure whether agent memory actually helps: randomized per-memory holdouts, anytime-valid outcome measurement, automatic withdrawal of harmful memories, signed proof reports. Self-hosted engine and…"
+2027-01-02T09:12:27Z,foxy-audit-pictures,1.0.0,Foxy Audit,Apache-2.0,40667188,"The text-reading models for foxy-audit[pictures]: PP-OCR by PaddlePaddle, unchanged, run on your own computer."
+2027-01-02T09:12:34Z,foxy-audit-sound-2,1.0.0,Foxy Audit,MIT,93376095,"The speech model for foxy-audit[sound]: Whisper small by OpenAI, in the form of whisper.cpp, unchanged, run on your own computer. The second of two halves."
+2027-01-02T09:12:42Z,foxy-audit-sound,1.0.0,Foxy Audit,MIT,90772711,"The speech model for foxy-audit[sound]: Whisper small by OpenAI, in the form of whisper.cpp, unchanged, run on your own computer. The first of two halves."
+2027-01-02T09:12:46Z,darts-analysis,1.0.0,Darts API,MIT,96475,"Darts analysis in Python: player statistics, averages, consistency, ratings, upsets by match length, busy weeks and scoring through the years."
+2027-01-02T09:14:22Z,gpt-image-2-api,0.1.0,,"MIT License Copyright (c) 2026 MuAPI Permission is hereby granted, free of charge, to any person ob…",9032,GPT Image 2 API client via MuAPI
+2027-01-02T09:14:23Z,gpt-image-2-api-mcp,0.1.0,,"MIT License Copyright (c) 2026 MuAPI Permission is hereby granted, free of charge, to any person ob…",8459,GPT Image 2 API MCP server via MuAPI
+2027-01-02T09:15:56Z,audinium,1.0.0,,MIT,3296463,Per-app Windows audio routing CLI
+2027-01-02T09:17:24Z,bloodlens,0.3.0,Ritik Goswami,MIT,10622,Offline Git and workspace checks and diagnostic explanations for Blood

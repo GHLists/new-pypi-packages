@@ -8,42 +8,58 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-02 08:19 UTC
+## Latest list — 2027-01-02 09:21 UTC
 
-New packages created between 2027-01-02 07:18 UTC and 2027-01-02 08:19 UTC.
+New packages created between 2027-01-02 08:19 UTC and 2027-01-02 09:21 UTC.
 
-[Full CSV](data/new-packages-2027-01-02T08-19-33-397589Z.csv)
+[Full CSV](data/new-packages-2027-01-02T09-21-30-366669Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2027-01-02 07:21:10 | [ftml-md](https://pypi.org/project/ftml-md/) | 0.0.1 | SuperHero2010 | 54.3 kB | Bidirectional converter between Markdown and Wikidot / Modern SCP FTML. |
-| 2027-01-02 07:23:29 | [dotenvclinic](https://pypi.org/project/dotenvclinic/) | 0.1.0 | Judethadavus1111-sys | 17.1 kB | Zero-dependency CLI and library to lint, validate, and diff .env files against… |
-| 2027-01-02 07:23:54 | [keepappup](https://pypi.org/project/keepappup/) | 0.2.3 |  | 690.5 kB | Monitors deployed web apps, moves them between providers and restores stopped o… |
-| 2027-01-02 07:25:12 | [syncthing-mcp](https://pypi.org/project/syncthing-mcp/) | 0.1.0 | Yashkumar Navadiya | 17.6 kB | Zero-dependency MCP server for Syncthing P2P sync status, folders, devices, eve… |
-| 2027-01-02 07:25:13 | [okta-mcp](https://pypi.org/project/okta-mcp/) | 0.1.0 | Yashkumar Navadiya | 17.2 kB | Zero-dependency MCP server for Okta IAM users, groups, apps, MFA factors, polic… |
-| 2027-01-02 07:25:17 | [sentinelone-mcp](https://pypi.org/project/sentinelone-mcp/) | 0.1.0 | Yashkumar Navadiya | 17.3 kB | Zero-dependency MCP server for SentinelOne Singularity XDR threats, agents, exc… |
-| 2027-01-02 07:25:34 | [josna](https://pypi.org/project/josna/) | 1.2.0 | Josna Technologies Ltd | 4.8 MB | জোছনা — বাংলায় লেখা যায় এমন পাইথন-ভিত্তিক প্রোগ্রামিং ভাষা |
-| 2027-01-02 07:29:41 | [rug-guard](https://pypi.org/project/rug-guard/) | 0.1.0 |  | 21.6 kB | Rug Guard client: free rug-pull / honeypot token checks on Solana + 12 EVM chai… |
-| 2027-01-02 07:31:37 | [checkmarx-mcp](https://pypi.org/project/checkmarx-mcp/) | 0.1.0 | Yashkumar Navadiya | 17.0 kB | Zero-dependency MCP server for Checkmarx One SAST, SCA, IaC & API security scan… |
-| 2027-01-02 07:33:33 | [livekit-plugins-kanti](https://pypi.org/project/livekit-plugins-kanti/) | 1.0.0 | Kanti AI <desk@kantiai.com> | 21.7 kB | A voice for your LiveKit agent in 254 KB. Offline English text to speech, no AP… |
-| 2027-01-02 07:33:35 | [llama-index-tools-kanti](https://pypi.org/project/llama-index-tools-kanti/) | 1.0.0 | Kanti AI <desk@kantiai.com> | 17.2 kB | Let your LlamaIndex agent speak. Offline English text to speech in 254 KB, no A… |
-| 2027-01-02 07:33:37 | [ovos-tts-plugin-kanti](https://pypi.org/project/ovos-tts-plugin-kanti/) | 1.0.0 | Kanti AI <desk@kantiai.com> | 16.3 kB | A 254 KB English voice for OpenVoiceOS and Neon. Runs on the device, no API key. |
-| 2027-01-02 07:33:39 | [pipecat-kanti](https://pypi.org/project/pipecat-kanti/) | 1.0.0 | Kanti AI <desk@kantiai.com> | 22.8 kB | A voice for your Pipecat bot in 254 KB. Offline English text to speech, no API… |
-| 2027-01-02 07:37:12 | [peak-dca75](https://pypi.org/project/peak-dca75/) | 0.1.0 |  | 83.4 kB | A Peak Atlas DCA Pro (DCA75) semiconductor analyzer from Linux: tests, curves,… |
-| 2027-01-02 07:38:50 | [clickhouse-mcp](https://pypi.org/project/clickhouse-mcp/) | 0.1.0 | Yashkumar Navadiya | 17.7 kB | Zero-dependency MCP server for ClickHouse OLAP SQL queries, system tables, part… |
-| 2027-01-02 07:44:33 | [oas-mcp-check](https://pypi.org/project/oas-mcp-check/) | 0.1.0 | Purnanga Borah | 98.2 kB | Offline validator: can an agent supply the inputs that a generated MCP tool's s… |
-| 2027-01-02 07:46:58 | [duckdb-studio-mcp](https://pypi.org/project/duckdb-studio-mcp/) | 0.1.0 | Yashkumar Navadiya | 13.7 kB | Zero-dependency MCP server for DuckDB analytical SQL over Parquet/CSV/JSON, sch… |
-| 2027-01-02 07:49:47 | [create-polytranspiler-app](https://pypi.org/project/create-polytranspiler-app/) | 0.1.0 |  | 8.7 kB | Create Python + JavaScript or TypeScript projects using PolyTranspiler |
-| 2027-01-02 07:55:57 | [harbor-mcp](https://pypi.org/project/harbor-mcp/) | 0.1.0 | Yashkumar Navadiya | 17.1 kB | Zero-dependency MCP server for CNCF Harbor OCI registry projects, repos, Trivy… |
-| 2027-01-02 07:58:18 | [loopniverse](https://pypi.org/project/loopniverse/) | 0.1.0 |  | 119.3 kB | Reusable robot tasks, embodiments, and simulation episode APIs |
-| 2027-01-02 07:59:16 | [appsec-skills-suite](https://pypi.org/project/appsec-skills-suite/) | 2.8.0 | VyxorDev | 286.9 kB | Zero-dependency AppSec, AI supply-chain, AST taint, CycloneDX 1.7 BOM, and MCP… |
-| 2027-01-02 07:59:26 | [sonnet-plugins](https://pypi.org/project/sonnet-plugins/) | 0.1.0 | Wolfgang Miller <wolfgang.mil… | 32.9 kB | Plugins and hooks for Python applications: found, checked, ordered and loaded a… |
-| 2027-01-02 08:00:53 | [dynatrace-mcp](https://pypi.org/project/dynatrace-mcp/) | 0.1.0 | Yashkumar Navadiya | 17.0 kB | Zero-dependency MCP server for Dynatrace problems, entities, metrics, SLOs, Gra… |
-| 2027-01-02 08:04:10 | [climate-diary-mcp](https://pypi.org/project/climate-diary-mcp/) | 0.1.0 |  | 46.4 kB | A local MCP server for Climate Diary's published climate data. |
-| 2027-01-02 08:04:17 | [ix100](https://pypi.org/project/ix100/) | 1.2.0 | Salvador Escobedo <svdrecbd@g… | 118.1 MB | Physics-conditioned 3D organelle segmentation, Beer-Lambert dry-mass morphometr… |
-| 2027-01-02 08:06:25 | [va-acc-engine](https://pypi.org/project/va-acc-engine/) | 0.1.0 | Lalithesh R V <lalitheshstar2… | 23.3 kB | Volatility-Adaptive Asymmetric Conformal Calibration (VA-ACC) — Distribution-Fr… |
-| 2027-01-02 08:08:22 | [appdynamics-mcp](https://pypi.org/project/appdynamics-mcp/) | 0.1.0 | Yashkumar Navadiya | 16.9 kB | Zero-dependency MCP server for Cisco AppDynamics APM apps, BTs, health rules, s… |
-| 2027-01-02 08:13:28 | [langchain-hips](https://pypi.org/project/langchain-hips/) | 0.1.0 | HIPS <engineering@hips.com> | 19.1 kB | LangChain integration for HIPS: chat and embedding models |
-| 2027-01-02 08:15:27 | [opsgenie-mcp](https://pypi.org/project/opsgenie-mcp/) | 0.1.0 | Yashkumar Navadiya | 16.7 kB | Zero-dependency MCP server for Atlassian Opsgenie alerts, incidents, on-call sc… |
-| 2027-01-02 08:17:10 | [ghost-request](https://pypi.org/project/ghost-request/) | 0.1.0b1 | Ghost Request | 30.1 kB | Official Python SDK for Ghost Request telemetry, distributed tracing, and error… |
-| 2027-01-02 08:18:18 | [pytgcore](https://pypi.org/project/pytgcore/) | 0.1.0 | nieisac | 80.2 kB | Unified async Telegram client wrapping Telethon, PyTgCalls, and opentele around… |
+| 2027-01-02 08:19:37 | [sluice-web](https://pypi.org/project/sluice-web/) | 0.1.0 | Sri Vishnu | 317.7 kB | Local-first web knowledge engine for AI agents: scrape, crawl, map, extract, se… |
+| 2027-01-02 08:20:09 | [agentfs-docker](https://pypi.org/project/agentfs-docker/) | 0.0.1 | ByteWizards | 2.1 kB | AgentFS by ByteWizards. This name is reserved; the first release is coming soon. |
+| 2027-01-02 08:20:10 | [agentfs-core](https://pypi.org/project/agentfs-core/) | 0.0.1 | ByteWizards | 2.1 kB | AgentFS by ByteWizards. This name is reserved; the first release is coming soon. |
+| 2027-01-02 08:20:13 | [bytewizards-agentfs](https://pypi.org/project/bytewizards-agentfs/) | 0.0.1 | ByteWizards | 2.2 kB | AgentFS by ByteWizards. This name is reserved; the first release is coming soon. |
+| 2027-01-02 08:21:52 | [crewfoundry-sdk](https://pypi.org/project/crewfoundry-sdk/) | 2027.102.1 | CrewFoundry <contact@crewfoun… | 29.9 kB | Official Python SDK for Crewfoundry — thin shell over burdenoff-sdk-libs |
+| 2027-01-02 08:22:42 | [nats-mcp](https://pypi.org/project/nats-mcp/) | 0.1.0 | Yashkumar Navadiya | 16.4 kB | Zero-dependency MCP server for NATS & JetStream monitoring, streams, consumers,… |
+| 2027-01-02 08:27:13 | [zipinspector](https://pypi.org/project/zipinspector/) | 0.1.0 | University Information Securi… | 32.8 kB | A standard-library-only byte-level ZIP metadata inspector |
+| 2027-01-02 08:27:35 | [heliumcl](https://pypi.org/project/heliumcl/) | 0.1.0 | Adhavan Yuvaraj <helloadhavan… | 37.9 kB | A lightweight Python DSL for OpenCL kernels |
+| 2027-01-02 08:27:40 | [agentfs-sandbox](https://pypi.org/project/agentfs-sandbox/) | 0.0.1 | ByteWizards | 2.1 kB | AgentFS by ByteWizards. This name is reserved; the first release is coming soon. |
+| 2027-01-02 08:30:51 | [oas-bench](https://pypi.org/project/oas-bench/) | 0.2.1 | Joseph Axisa | 1.2 MB | Conformance cases for tools that resolve, compare and generate code from OpenAP… |
+| 2027-01-02 08:30:52 | [kognita-ontologies](https://pypi.org/project/kognita-ontologies/) | 0.1.0 |  | 206.5 kB | Ontology packs for Kognos, generated from the Kognita OWL and SHACL sources |
+| 2027-01-02 08:31:49 | [aurevouch-fiscal-validators](https://pypi.org/project/aurevouch-fiscal-validators/) | 1.9.3 | Aurevouch <support@aurevouch.… | 19.4 kB | Zero-dependency EU VAT, German Leitweg-ID (ISO 7064), Belgian 0208 KBO Peppol,… |
+| 2027-01-02 08:33:58 | [redpanda-mcp](https://pypi.org/project/redpanda-mcp/) | 0.1.0 | Yashkumar Navadiya | 16.5 kB | Zero-dependency MCP server for Redpanda streaming Admin API, Kafka topics, cons… |
+| 2027-01-02 08:36:23 | [mailsarecheap](https://pypi.org/project/mailsarecheap/) | 1.0.0 |  | 62.2 kB | The mailsarecheap API: transactional email, newsletters, domains and webhooks. |
+| 2027-01-02 08:37:27 | [minio-mcp](https://pypi.org/project/minio-mcp/) | 0.1.0 | Yashkumar Navadiya | 13.7 kB | Zero-dependency MCP server for MinIO S3 object storage buckets, policies, repli… |
+| 2027-01-02 08:37:34 | [penzo](https://pypi.org/project/penzo/) | 0.1.0 | coldsofttech | 95.2 MB | The core library of Penzo: families, accounts and money in local encrypted data… |
+| 2027-01-02 08:38:24 | [solar-lease-escalator-audit](https://pypi.org/project/solar-lease-escalator-audit/) | 1.0.0 | SolarLeaseAudit Research Desk | 22.1 kB | CC BY 4.0 dataset covering 17 U.S. utility rate environments (EIA 10-yr CAGR, N… |
+| 2027-01-02 08:39:32 | [nse-data-terminal](https://pypi.org/project/nse-data-terminal/) | 0.6.0 | Surjith <mwsurjith51@gmail.co… | 271.1 kB | A clean Python library for fetching Indian stock market data from NSE India |
+| 2027-01-02 08:40:44 | [fastcpuinfer](https://pypi.org/project/fastcpuinfer/) | 1.2.0 | fastcpuInfer Team | 1.2 MB | Ultra-fast pure-CPU LLM inference engine, Python SDK, built-in Web Chat UI, and… |
+| 2027-01-02 08:44:44 | [opentofu-mcp](https://pypi.org/project/opentofu-mcp/) | 0.1.0 | Yashkumar Navadiya | 13.6 kB | Zero-dependency MCP server for OpenTofu IaC init, validate, plan, state, provid… |
+| 2027-01-02 08:46:36 | [seedance-3-api-mcp](https://pypi.org/project/seedance-3-api-mcp/) | 1.0.0 |  | 17.4 kB | Seedance 3 API MCP server via MuAPI (runs Seedance 2.5 until Seedance 3.0 route… |
+| 2027-01-02 08:46:37 | [seedance-3-api](https://pypi.org/project/seedance-3-api/) | 0.1.0 |  | 9.8 kB | Seedance 3 API client via MuAPI (runs Seedance 2.5 until Seedance 3.0 routes sh… |
+| 2027-01-02 08:47:06 | [recon-detector](https://pypi.org/project/recon-detector/) | 1.0.2 | Anggasukmana Adisastra <asukm… | 34.0 kB | Free, lightweight network reconnaissance detector — flags port scans, ping swee… |
+| 2027-01-02 08:49:08 | [ptmweight](https://pypi.org/project/ptmweight/) | 0.1.0 |  | 41.5 MB | KinOpt and TFOpt in Rust: kinase and TF weights |
+| 2027-01-02 08:50:05 | [open-code-provenance-sdk](https://pypi.org/project/open-code-provenance-sdk/) | 0.9.0 |  | 4.2 kB | Read-only OCP public API and local CLI integration |
+| 2027-01-02 08:52:16 | [deploy-anything-mcp](https://pypi.org/project/deploy-anything-mcp/) | 0.2.0 | Aniketh Galla | 145.9 kB | Local-first MCP server to deploy any folder to Vercel, Cloudflare Pages, Netlif… |
+| 2027-01-02 08:52:25 | [pulumi-mcp](https://pypi.org/project/pulumi-mcp/) | 0.1.0 | Yashkumar Navadiya | 13.6 kB | Zero-dependency MCP server for Pulumi IaC stacks, previews, outputs, state expo… |
+| 2027-01-02 08:54:57 | [lektor-before-launch](https://pypi.org/project/lektor-before-launch/) | 1.0.0 | LaunchYay | 11.3 kB | Names what visitors would trip over in the pages Lektor built, each with its so… |
+| 2027-01-02 08:55:36 | [mcpbrace](https://pypi.org/project/mcpbrace/) | 1.0.0 | gorbenborgen-maker | 116.4 kB | Zero-dependency local stdio security proxy and sandbox wrapper for Model Contex… |
+| 2027-01-02 08:59:27 | [istio-mcp](https://pypi.org/project/istio-mcp/) | 0.1.0 | Yashkumar Navadiya | 13.5 kB | Zero-dependency MCP server for Istio service mesh istioctl analysis, proxy-stat… |
+| 2027-01-02 09:04:35 | [kafka-lag-diff](https://pypi.org/project/kafka-lag-diff/) | 0.3.0 |  | 91.0 kB | Compare Kafka consumer group snapshots offline or live, partition by partition |
+| 2027-01-02 09:06:59 | [prefixbrace](https://pypi.org/project/prefixbrace/) | 0.3.0 | gorbenborgen-maker | 115.1 kB | Runtime & CI KV/prompt-cache drift auditor for Bedrock, Anthropic, OpenAI, Gemi… |
+| 2027-01-02 09:07:11 | [good-joe](https://pypi.org/project/good-joe/) | 0.1.0 | imliuruiqi <imliuruiqi@gmail.… | 509.7 kB | More human than human — pure-vision, local-first, cross-platform GUI hand-eye &… |
+| 2027-01-02 09:08:04 | [orbithub-client](https://pypi.org/project/orbithub-client/) | 0.0.1 |  | 42.8 kB | Python client for the Orbit service registry and configuration center |
+| 2027-01-02 09:08:46 | [askii](https://pypi.org/project/askii/) | 0.1.0 | Z00Li <zolika.bus@gmail.com> | 169.5 kB | Friendly command line interfaces with UTF-8 icons and ANSI colors |
+| 2027-01-02 09:10:12 | [spikeplace](https://pypi.org/project/spikeplace/) | 0.1.0 | Nguyen Van Thieu | 159.7 kB | Communication-aware partitioning and placement of spiking neural networks on ne… |
+| 2027-01-02 09:11:28 | [nmap-mcp](https://pypi.org/project/nmap-mcp/) | 0.1.0 | Yashkumar Navadiya | 13.7 kB | Zero-dependency MCP server for Nmap network discovery, service/OS detection, NS… |
+| 2027-01-02 09:11:45 | [unimem-client](https://pypi.org/project/unimem-client/) | 1.0.1 | UniMem | 26.8 kB | Thin Apache-2.0 remote HTTP client for UniMem Gateways and UniMem Hub (no bundl… |
+| 2027-01-02 09:11:49 | [unimem-ai](https://pypi.org/project/unimem-ai/) | 1.0.1 | UniMem | 191.2 MB | Measure whether agent memory actually helps: randomized per-memory holdouts, an… |
+| 2027-01-02 09:12:27 | [foxy-audit-pictures](https://pypi.org/project/foxy-audit-pictures/) | 1.0.0 | Foxy Audit | 40.7 MB | The text-reading models for foxy-audit[pictures]: PP-OCR by PaddlePaddle, uncha… |
+| 2027-01-02 09:12:34 | [foxy-audit-sound-2](https://pypi.org/project/foxy-audit-sound-2/) | 1.0.0 | Foxy Audit | 93.4 MB | The speech model for foxy-audit[sound]: Whisper small by OpenAI, in the form of… |
+| 2027-01-02 09:12:42 | [foxy-audit-sound](https://pypi.org/project/foxy-audit-sound/) | 1.0.0 | Foxy Audit | 90.8 MB | The speech model for foxy-audit[sound]: Whisper small by OpenAI, in the form of… |
+| 2027-01-02 09:12:46 | [darts-analysis](https://pypi.org/project/darts-analysis/) | 1.0.0 | Darts API | 96.5 kB | Darts analysis in Python: player statistics, averages, consistency, ratings, up… |
+| 2027-01-02 09:14:22 | [gpt-image-2-api](https://pypi.org/project/gpt-image-2-api/) | 0.1.0 |  | 9.0 kB | GPT Image 2 API client via MuAPI |
+| 2027-01-02 09:14:23 | [gpt-image-2-api-mcp](https://pypi.org/project/gpt-image-2-api-mcp/) | 0.1.0 |  | 8.5 kB | GPT Image 2 API MCP server via MuAPI |
+| 2027-01-02 09:15:56 | [audinium](https://pypi.org/project/audinium/) | 1.0.0 |  | 3.3 MB | Per-app Windows audio routing CLI |
+| 2027-01-02 09:17:24 | [bloodlens](https://pypi.org/project/bloodlens/) | 0.3.0 | Ritik Goswami | 10.6 kB | Offline Git and workspace checks and diagnostic explanations for Blood |
