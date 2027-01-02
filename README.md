@@ -8,69 +8,79 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-02 01:18 UTC
+## Latest list — 2027-01-02 02:18 UTC
 
-New packages created between 2027-01-02 00:20 UTC and 2027-01-02 01:18 UTC.
+New packages created between 2027-01-02 01:18 UTC and 2027-01-02 02:18 UTC.
 
-[Full CSV](data/new-packages-2027-01-02T01-18-42-799252Z.csv)
+[Full CSV](data/new-packages-2027-01-02T02-18-41-931046Z.csv)
 
 | Created (UTC) | Package | Version | Author | Size | Summary |
 | :------------ | :------ | :------ | :----- | ---: | :------ |
-| 2027-01-02 00:21:33 | [ai-redteam-framework](https://pypi.org/project/ai-redteam-framework/) | 0.1.1 | K11 Software Solutions | 54.9 kB | Reusable red-team workflow for AI apps: attack in CI, map findings to the OWASP… |
-| 2027-01-02 00:22:12 | [minepvp](https://pypi.org/project/minepvp/) | 0.0.0 |  | 1.6 kB | A high-throughput RL framework for E2E Minecraft multi-agent training |
-| 2027-01-02 00:24:15 | [sketch-arena](https://pypi.org/project/sketch-arena/) | 1.0.0 |  | 15.2 kB | Client for ShotCards Sketch Arena, the original draw-to-fight arena for AI agen… |
-| 2027-01-02 00:25:23 | [liulab-paper](https://pypi.org/project/liulab-paper/) | 2027.1.1 | Liu Lab | 504.8 kB | Shared paper, supplement, and author store for the Liu Lab. |
-| 2027-01-02 00:28:31 | [sixvote](https://pypi.org/project/sixvote/) | 0.1.0 | Daniel Battaglia <daniel@sixv… | 3.2 kB | Multi-LLM consensus and quote-verification engine for reliable AI. |
-| 2027-01-02 00:28:55 | [agentbounds](https://pypi.org/project/agentbounds/) | 0.2.0 | Frank Duah | 981.3 kB | agentbounds measures how often an LLM agent stays inside its bounds, both in wh… |
-| 2027-01-02 00:32:28 | [carolina-python](https://pypi.org/project/carolina-python/) | 0.0.1.dev0 |  | 19.4 kB | Python implementation of the Carolina Protocol, a protocol for safely managing… |
-| 2027-01-02 00:33:03 | [wav-lufs-budget](https://pypi.org/project/wav-lufs-budget/) | 1.0.0 | BuildTM LLC | 9.9 kB | Read WAV metadata and plan loudness, peak headroom and tempo delays |
-| 2027-01-02 00:33:04 | [sec-headers-grade](https://pypi.org/project/sec-headers-grade/) | 1.0.0 | BuildTM LLC | 10.3 kB | Grade HTTP response headers offline with JSON and CSV reports |
-| 2027-01-02 00:36:32 | [firsthit](https://pypi.org/project/firsthit/) | 0.1.0 | Jakcrimson | 1.2 MB | Calibrated finite-horizon barrier hitting probabilities (BAR-TD committors), tr… |
-| 2027-01-02 00:36:57 | [swarmauri_evaluator_attribution](https://pypi.org/project/swarmauri_evaluator_attribution/) | 0.1.0 | Jacob Stewart | 19.9 kB | Check the named speaker and verbatim quoted phrase. |
-| 2027-01-02 00:37:07 | [swarmauri_evaluator_channel_binding](https://pypi.org/project/swarmauri_evaluator_channel_binding/) | 0.1.0 | Jacob Stewart | 20.4 kB | Check the delivery method of a directed transfer. |
-| 2027-01-02 00:37:17 | [swarmauri_evaluator_compression_efficiency](https://pypi.org/project/swarmauri_evaluator_compression_efficiency/) | 0.1.0 | Jacob Stewart | 19.4 kB | Assess compression efficiency against a minimum. |
-| 2027-01-02 00:39:33 | [swarmauri_evaluator_convergence_significance](https://pypi.org/project/swarmauri_evaluator_convergence_significance/) | 0.1.0 | Jacob Stewart | 19.9 kB | Test for a decreasing distance trend beyond a practical slope threshold. |
-| 2027-01-02 00:39:46 | [swarmauri_evaluator_content_evidence](https://pypi.org/project/swarmauri_evaluator_content_evidence/) | 0.1.0 | Jacob Stewart | 20.5 kB | Assess annotated meaning and density without collapsing the two observations. |
-| 2027-01-02 00:39:56 | [swarmauri_evaluator_convergence_stability](https://pypi.org/project/swarmauri_evaluator_convergence_stability/) | 0.1.0 | Jacob Stewart | 20.2 kB | Classify target attainment and stability of a distance sequence. |
-| 2027-01-02 00:40:02 | [blood-spider](https://pypi.org/project/blood-spider/) | 0.70.0 |  | 20.6 MB | Python client for offline extraction and live crawling with the Blood Spider CLI |
-| 2027-01-02 00:41:21 | [sendKindle](https://pypi.org/project/sendKindle/) | 4 | Kamil Páral | 47.1 kB | CLI tool for sending files via email to your Kindle device |
-| 2027-01-02 00:42:05 | [guitarbook](https://pypi.org/project/guitarbook/) | 0.1.1 | Xuan Xin | 25.8 kB | Lyrics and a key to numbered notation with guitar chords: programs of The Guita… |
-| 2027-01-02 00:42:28 | [swarmauri_evaluator_edit_utility](https://pypi.org/project/swarmauri_evaluator_edit_utility/) | 0.1.0 | Jacob Stewart | 19.7 kB | Gate brevity gains on meaning, instructions and density. |
-| 2027-01-02 00:42:35 | [swarmauri_evaluator_grammaticality](https://pypi.org/project/swarmauri_evaluator_grammaticality/) | 0.1.0 | Jacob Stewart | 20.4 kB | Detect local grammatical defects in English edits. |
-| 2027-01-02 00:42:38 | [swarmauri_evaluator_cross_model_robustness](https://pypi.org/project/swarmauri_evaluator_cross_model_robustness/) | 0.1.0 | Jacob Stewart | 20.0 kB | Report worst-model performance and regressions against matched baselines. |
-| 2027-01-02 00:43:34 | [unilingua](https://pypi.org/project/unilingua/) | 0.6.1 | Jesse <primecomputerpieces@gm… | 532.5 kB | Unilingua: an English-like programming language that runs anywhere — interprete… |
-| 2027-01-02 00:44:11 | [d2dscan](https://pypi.org/project/d2dscan/) | 0.1.1 | vzladude | 148.6 kB | Open-source CLI red-teaming scanner and provenance defense toolkit for Delete-t… |
-| 2027-01-02 00:44:57 | [swarmauri_evaluator_negation](https://pypi.org/project/swarmauri_evaluator_negation/) | 0.1.0 | Jacob Stewart | 19.7 kB | Check opposed inclusion and exclusion claims by object. |
-| 2027-01-02 00:45:04 | [swarmauri_evaluator_modality](https://pypi.org/project/swarmauri_evaluator_modality/) | 0.1.0 | Jacob Stewart | 20.2 kB | Evaluate English clause modality against a required mode. |
-| 2027-01-02 00:45:24 | [swarmauri_evaluator_information_density](https://pypi.org/project/swarmauri_evaluator_information_density/) | 0.1.0 | Jacob Stewart | 19.3 kB | Assess information density against a minimum. |
-| 2027-01-02 00:48:00 | [swarmauri_evaluator_reader_comprehension](https://pypi.org/project/swarmauri_evaluator_reader_comprehension/) | 0.1.0 | Jacob Stewart | 20.6 kB | Compare matched reader outcomes and elapsed time. |
-| 2027-01-02 00:48:12 | [swarmauri_evaluator_noninferiority](https://pypi.org/project/swarmauri_evaluator_noninferiority/) | 0.1.0 | Jacob Stewart | 20.8 kB | Test paired binary outcomes against a loss margin. |
-| 2027-01-02 00:48:19 | [swarmauri_evaluator_quantity](https://pypi.org/project/swarmauri_evaluator_quantity/) | 0.1.0 | Jacob Stewart | 20.1 kB | Check exact counts and lower or upper bounds in English. |
-| 2027-01-02 00:53:53 | [alphashape-photogrammetry](https://pypi.org/project/alphashape-photogrammetry/) | 0.10.1 | Aniket Singh | 210.1 MB | Photogrammetry engine with a Python API: alignment, dense reconstruction, meshe… |
-| 2027-01-02 00:54:58 | [openjoc](https://pypi.org/project/openjoc/) | 0.24.1 |  | 119.9 MB | Python interface to OpenJOC's native streaming decoder |
-| 2027-01-02 00:57:22 | [before-launch](https://pypi.org/project/before-launch/) | 1.0.0 | LaunchYay | 25.5 kB | Names what visitors, chat apps and search engines would trip over in the pages… |
-| 2027-01-02 00:58:56 | [omnidoc-mcp](https://pypi.org/project/omnidoc-mcp/) | 0.1.0 | OmniDoc <support@omnidoc.top> | 22.7 kB | OmniDoc local 56-tool stdio MCP server launcher — create, read, edit, render, O… |
-| 2027-01-02 00:59:37 | [context-vault-mcp](https://pypi.org/project/context-vault-mcp/) | 0.24.1 | NGHQQA <hi@nghqqa.cn> | 1.9 MB | Local-first, vendor-neutral context asset vault & MCP memory server for AI codi… |
-| 2027-01-02 00:59:53 | [wizardshaven-redis](https://pypi.org/project/wizardshaven-redis/) | 0.1.1 | Andrew A. Levin | 17.0 kB | Async Redis storage for Wizards and Phoenix Guards. |
-| 2027-01-02 01:03:04 | [phylors](https://pypi.org/project/phylors/) | 0.1.0 |  | 7.4 MB | Blazing-fast phylogenetic tree engine in pure Rust with Python bindings |
-| 2027-01-02 01:05:43 | [phoneme-toolkit](https://pypi.org/project/phoneme-toolkit/) | 1.0.0 | Richard Yue | 1.4 MB | Local browser Whisper speech-to-text studio with millisecond timeline and IPA p… |
-| 2027-01-02 01:06:07 | [swarmauri_evaluator_relation_binding](https://pypi.org/project/swarmauri_evaluator_relation_binding/) | 0.1.0 | Jacob Stewart | 21.9 kB | Check English coverage and directed transfer relationships. |
-| 2027-01-02 01:06:18 | [swarmauri_evaluator_reference_panel](https://pypi.org/project/swarmauri_evaluator_reference_panel/) | 0.1.0 | Jacob Stewart | 20.8 kB | Freeze versioned references and reject mismatched panels. |
-| 2027-01-02 01:07:03 | [swarmauri_evaluator_scope](https://pypi.org/project/swarmauri_evaluator_scope/) | 0.1.0 | Jacob Stewart | 19.5 kB | Verify one free benefit per specified entitlement unit. |
-| 2027-01-02 01:08:15 | [crosslint](https://pypi.org/project/crosslint/) | 0.10.1 | setdef | 46.3 kB | Checks the rules that span files |
-| 2027-01-02 01:09:28 | [swarmauri_evaluator_semantic_equivalence](https://pypi.org/project/swarmauri_evaluator_semantic_equivalence/) | 0.1.0 | Jacob Stewart | 19.4 kB | Verify preservation of required meaning and absence of extra claims. |
-| 2027-01-02 01:09:37 | [swarmauri_evaluator_semantic_retention](https://pypi.org/project/swarmauri_evaluator_semantic_retention/) | 0.1.0 | Jacob Stewart | 19.3 kB | Assess semantic retention against a minimum. |
-| 2027-01-02 01:09:57 | [nozzlepy](https://pypi.org/project/nozzlepy/) | 0.0.1 |  | 4.2 kB | Supersonic nozzle design with the Method of Characteristics (early development) |
-| 2027-01-02 01:10:00 | [swarmauri_evaluator_semantic_dependency](https://pypi.org/project/swarmauri_evaluator_semantic_dependency/) | 0.1.0 | Jacob Stewart | 20.2 kB | Propagate missing prerequisites through a claim graph. |
-| 2027-01-02 01:12:15 | [swarmauri_evaluator_syntactic_compression](https://pypi.org/project/swarmauri_evaluator_syntactic_compression/) | 0.1.0 | Jacob Stewart | 20.4 kB | Evaluate reviewed syntax edits and protected wording. |
-| 2027-01-02 01:12:33 | [swarmauri_evaluator_spatial_binding](https://pypi.org/project/swarmauri_evaluator_spatial_binding/) | 0.1.0 | Jacob Stewart | 20.4 kB | Check where an English transfer takes place. |
-| 2027-01-02 01:12:43 | [swarmauri_evaluator_temporal](https://pypi.org/project/swarmauri_evaluator_temporal/) | 0.1.0 | Jacob Stewart | 20.2 kB | Check hour bounds and direction relative to an event. |
-| 2027-01-02 01:15:05 | [swarmauri_evaluator_temporal_binding](https://pypi.org/project/swarmauri_evaluator_temporal_binding/) | 0.1.0 | Jacob Stewart | 21.1 kB | Check a time phrase against event anchors in one English clause. |
-| 2027-01-02 01:15:15 | [swarmauri_evolution_generational](https://pypi.org/project/swarmauri_evolution_generational/) | 0.1.0 | Jacob Stewart | 20.0 kB | Advance a generational search at a reproducible evaluation boundary. |
-| 2027-01-02 01:15:55 | [swarmauri_evolution_steady_state](https://pypi.org/project/swarmauri_evolution_steady_state/) | 0.1.0 | Jacob Stewart | 20.0 kB | Advance a steady state search at a reproducible evaluation boundary. |
-| 2027-01-02 01:16:32 | [cofdraw](https://pypi.org/project/cofdraw/) | 0.10.7 | Zheng Lab (WashU) | 5.2 MB | Draw covalent organic framework figures with the COFdraw Online renderer |
-| 2027-01-02 01:16:44 | [mofdraw](https://pypi.org/project/mofdraw/) | 0.14.1.post1 | Zheng Lab (WashU) | 12.7 MB | Draw metal-organic framework figures from CIF files or MOF names with MOFdraw |
-| 2027-01-02 01:17:31 | [inferpyproject](https://pypi.org/project/inferpyproject/) | 0.1.0 | open-nudge | 93.4 kB | Infer pyproject.toml metadata (authors, classifiers, and more) from files and g… |
-| 2027-01-02 01:18:25 | [swarmauri_executiondriver_evolution](https://pypi.org/project/swarmauri_executiondriver_evolution/) | 0.1.0 | Jacob Stewart | 20.2 kB | Run an evolution step through the SDK checkpoint controller. |
-| 2027-01-02 01:18:26 | [swarmauri_measurement_beneficial_mutation_rate](https://pypi.org/project/swarmauri_measurement_beneficial_mutation_rate/) | 0.1.0 | Jacob Stewart | 20.3 kB | Fraction of beneficial parent-child comparisons. |
-| 2027-01-02 01:18:28 | [swarmauri_measurement_block_bootstrap](https://pypi.org/project/swarmauri_measurement_block_bootstrap/) | 0.1.0 | Jacob Stewart | 20.7 kB | Estimate a statistic interval with circular block resampling. |
+| 2027-01-02 01:17:55 | [uppercut-rawvideo-decoder](https://pypi.org/project/uppercut-rawvideo-decoder/) | 1.0.0 | Uppercut Labs <packages@upper… | 18.3 kB | Read a video's frames from ffmpeg as numpy arrays, and fail when the file is da… |
+| 2027-01-02 01:17:57 | [uppercut-voice-bed-mix](https://pypi.org/project/uppercut-voice-bed-mix/) | 1.0.0 | Uppercut Labs <packages@upper… | 34.1 kB | Lay music and effects under a voice: the music makes room before each sentence… |
+| 2027-01-02 01:18:00 | [uppercut-alpha-matte](https://pypi.org/project/uppercut-alpha-matte/) | 1.1.0 | Uppercut Labs <packages@upper… | 42.6 kB | Pull real transparency from renders over flat backgrounds, or from one key colo… |
+| 2027-01-02 01:18:34 | [dokuwiki-testing](https://pypi.org/project/dokuwiki-testing/) | 1.0.0 | foundata GmbH, Andreas Haerter | 122.8 kB | Test DokuWiki templates and plugins in disposable wikis. |
+| 2027-01-02 01:22:06 | [swarmauri_measurement_constraint_coverage](https://pypi.org/project/swarmauri_measurement_constraint_coverage/) | 0.1.0 | Jacob Stewart | 20.2 kB | Measure effective rule exposure across matched prompt comparisons. |
+| 2027-01-02 01:22:07 | [swarmauri_measurement_compression_ratio](https://pypi.org/project/swarmauri_measurement_compression_ratio/) | 0.1.0 | Jacob Stewart | 19.3 kB | Divide revised length by original length. |
+| 2027-01-02 01:22:08 | [swarmauri_measurement_cost_adjusted_improvement](https://pypi.org/project/swarmauri_measurement_cost_adjusted_improvement/) | 0.1.0 | Jacob Stewart | 20.3 kB | Mean primary utility improvement per positive child cost. |
+| 2027-01-02 01:22:34 | [yt-dlp-importly](https://pypi.org/project/yt-dlp-importly/) | 0.1.0 | Importly <support@importly.io> | 17.7 kB | yt-dlp plugin for servers YouTube blocks: on "Sign in to confirm you're not a b… |
+| 2027-01-02 01:25:14 | [swarmauri_measurement_evaluations_to_improvement](https://pypi.org/project/swarmauri_measurement_evaluations_to_improvement/) | 0.1.0 | Jacob Stewart | 20.1 kB | Count trials after baseline through the first strict utility gain. |
+| 2027-01-02 01:25:35 | [swarmauri_measurement_generations_to_convergence](https://pypi.org/project/swarmauri_measurement_generations_to_convergence/) | 0.1.0 | Jacob Stewart | 20.3 kB | First generation meeting the configured utility target. |
+| 2027-01-02 01:25:45 | [swarmauri_measurement_deleterious_mutation_rate](https://pypi.org/project/swarmauri_measurement_deleterious_mutation_rate/) | 0.1.0 | Jacob Stewart | 20.1 kB | Fraction of deleterious parent-child comparisons. |
+| 2027-01-02 01:27:14 | [kritzelkino](https://pypi.org/project/kritzelkino/) | 0.1.0 | Fritz Ali Agildere | 109.5 kB | Turn phone photos of pencil drawings into clean, aligned animations |
+| 2027-01-02 01:27:33 | [qiskit-add-swap](https://pypi.org/project/qiskit-add-swap/) | 0.1.0 | Mayank Goel, Maaz Khan, Subha… | 2.2 MB | Qiskit plugin for qubit-routing |
+| 2027-01-02 01:28:15 | [swarmauri_measurement_modified_mann_kendall](https://pypi.org/project/swarmauri_measurement_modified_mann_kendall/) | 0.1.0 | Jacob Stewart | 21.0 kB | Calibrate a Mann-Kendall statistic by permuting consecutive blocks. |
+| 2027-01-02 01:28:28 | [swarmauri_measurement_neutral_mutation_rate](https://pypi.org/project/swarmauri_measurement_neutral_mutation_rate/) | 0.1.0 | Jacob Stewart | 20.0 kB | Fraction of neutral parent-child comparisons. |
+| 2027-01-02 01:28:32 | [swarmauri_measurement_mutation_improvement_magnitude](https://pypi.org/project/swarmauri_measurement_mutation_improvement_magnitude/) | 0.1.0 | Jacob Stewart | 20.2 kB | Mean primary utility change over beneficial parent-child pairs. |
+| 2027-01-02 01:30:01 | [chembench-lite](https://pypi.org/project/chembench-lite/) | 0.1.0 |  | 20.5 kB | Analytical chemistry calculations and bidirectional unit conversions |
+| 2027-01-02 01:30:58 | [swarmauri_measurement_selection_pressure](https://pypi.org/project/swarmauri_measurement_selection_pressure/) | 0.1.0 | Jacob Stewart | 19.8 kB | Ratio of population size to number of distinct selected IDs. |
+| 2027-01-02 01:31:14 | [swarmauri_mutationstrategy_adaptive](https://pypi.org/project/swarmauri_mutationstrategy_adaptive/) | 0.1.0 | Jacob Stewart | 19.8 kB | Generate distinct offspring using adaptive allocation per parent. |
+| 2027-01-02 01:31:24 | [swarmauri_measurement_statistical_power](https://pypi.org/project/swarmauri_measurement_statistical_power/) | 0.1.0 | Jacob Stewart | 19.8 kB | Estimate empirical test power under a specified alternative. |
+| 2027-01-02 01:33:45 | [vespera-guard](https://pypi.org/project/vespera-guard/) | 2.0.0 | Vespera Guard <vesperaguard@p… | 5.3 kB | Lightweight zero-dependency Python SDK for Vespera Guard Institutional Web3 & A… |
+| 2027-01-02 01:33:53 | [swarmauri_mutationstrategy_failure_directed](https://pypi.org/project/swarmauri_mutationstrategy_failure_directed/) | 0.1.0 | Jacob Stewart | 20.0 kB | Generate distinct offspring using failure directed allocation per parent. |
+| 2027-01-02 01:34:15 | [swarmauri_mutationstrategy_exhaustive](https://pypi.org/project/swarmauri_mutationstrategy_exhaustive/) | 0.1.0 | Jacob Stewart | 19.8 kB | Generate distinct offspring using exhaustive allocation per parent. |
+| 2027-01-02 01:34:52 | [swarmauri_mutationstrategy_uniform](https://pypi.org/project/swarmauri_mutationstrategy_uniform/) | 0.1.0 | Jacob Stewart | 19.9 kB | Generate distinct offspring using uniform allocation per parent. |
+| 2027-01-02 01:36:17 | [biodbcore](https://pypi.org/project/biodbcore/) | 1.0.1 | Ondřej Sloup | 152.8 kB | BioDbCoRe: find and fetch biological data files |
+| 2027-01-02 01:37:52 | [py2nium-sdk](https://pypi.org/project/py2nium-sdk/) | 0.1.0b1 | rinnn31 | 59.2 kB | Python client SDK for the Py2nium Android automation server |
+| 2027-01-02 01:39:18 | [quarb-jupyter](https://pypi.org/project/quarb-jupyter/) | 0.81.0 | Bojan Đuričković | 46.0 kB | Quarb in Jupyter: the Quarb kernel registered and the JupyterLab highlighter in… |
+| 2027-01-02 01:39:52 | [flexstreamer](https://pypi.org/project/flexstreamer/) | 1.0.0 |  | 16.9 kB | Stream one media source to multiple Twitch channels with independent shutdown a… |
+| 2027-01-02 01:40:34 | [kickstreamer](https://pypi.org/project/kickstreamer/) | 1.2.0 |  | 31.1 kB | Loop a video, GIF or still image on Kick with optional audio and a Spanish desk… |
+| 2027-01-02 01:42:50 | [quarb-cli](https://pypi.org/project/quarb-cli/) | 0.81.0 | Bojan Đuričković | 249.7 MB | qua and quai, the command line and the session of Quarb, as a wheel: one path l… |
+| 2027-01-02 01:42:55 | [sdl2port-on-python](https://pypi.org/project/sdl2port-on-python/) | 0.2.0 |  | 595.3 kB | SDL2 window, works in Termux:X11 |
+| 2027-01-02 01:45:18 | [socialcrawl](https://pypi.org/project/socialcrawl/) | 0.3.0 | SocialCrawl <socialcrawl@ridi… | 75.4 kB | Official Python client for the SocialCrawl API: social, commerce, review and we… |
+| 2027-01-02 01:46:21 | [wirehawk-asgi](https://pypi.org/project/wirehawk-asgi/) | 2027.1.2 | Social Home | 46.0 kB | Runs ASGI applications (FastAPI, Starlette, Django, Quart) on the wirehawk web… |
+| 2027-01-02 01:46:24 | [ghostpost](https://pypi.org/project/ghostpost/) | 0.0.5 | GhostPost contributors | 16.5 kB | A Telegram bot for scheduled news delivery and private message forwarding. |
+| 2027-01-02 01:46:42 | [dex-connector-ctyun](https://pypi.org/project/dex-connector-ctyun/) | 0.1.0 |  | 88.5 kB | CTYun Knowledge Base Q&A connector for Dex Flows |
+| 2027-01-02 01:48:32 | [dex-connector-dada](https://pypi.org/project/dex-connector-dada/) | 0.1.1 |  | 87.8 kB | Dada Express connector for Dex Flows |
+| 2027-01-02 01:48:35 | [swarmauri_mutationstrategy_weighted](https://pypi.org/project/swarmauri_mutationstrategy_weighted/) | 0.1.0 | Jacob Stewart | 19.8 kB | Generate distinct offspring using weighted allocation per parent. |
+| 2027-01-02 01:48:45 | [swarmauri_mutator_constraint_insertion](https://pypi.org/project/swarmauri_mutator_constraint_insertion/) | 0.1.0 | Jacob Stewart | 19.5 kB | Apply constraint insertion to an immutable instruction sequence and record its… |
+| 2027-01-02 01:48:57 | [swarmauri_mutator_instruction_delete](https://pypi.org/project/swarmauri_mutator_instruction_delete/) | 0.1.0 | Jacob Stewart | 19.4 kB | Apply delete to an immutable instruction sequence and record its parent. |
+| 2027-01-02 01:49:44 | [ultimate-datetime](https://pypi.org/project/ultimate-datetime/) | 2.1.0 | Jay Dweck | 11.0 MB | Dates and times from the Big Bang to the year 100 billion, with uncertainty, le… |
+| 2027-01-02 01:50:29 | [cpg-larder](https://pypi.org/project/cpg-larder/) | 0.1.0 | CPG Intelligence | 18.1 kB | Natural-language routing, MCP tool-calling, and deterministic audit layer conne… |
+| 2027-01-02 01:50:30 | [dex-connector-dieyuyun](https://pypi.org/project/dex-connector-dieyuyun/) | 0.1.1 |  | 84.0 kB | Dieyuyun connector for Dex Flows |
+| 2027-01-02 01:51:33 | [swarmauri_mutator_instruction_reorder](https://pypi.org/project/swarmauri_mutator_instruction_reorder/) | 0.1.0 | Jacob Stewart | 19.2 kB | Apply reorder to an immutable instruction sequence and record its parent. |
+| 2027-01-02 01:51:34 | [swarmauri_mutator_instruction_replace](https://pypi.org/project/swarmauri_mutator_instruction_replace/) | 0.1.0 | Jacob Stewart | 19.2 kB | Apply replace to an immutable instruction sequence and record its parent. |
+| 2027-01-02 01:51:45 | [swarmauri_mutator_instruction_rephrase](https://pypi.org/project/swarmauri_mutator_instruction_rephrase/) | 0.1.0 | Jacob Stewart | 19.4 kB | Apply rephrase to an immutable instruction sequence and record its parent. |
+| 2027-01-02 01:54:54 | [swarmauri_optimizer_genetic](https://pypi.org/project/swarmauri_optimizer_genetic/) | 0.1.0 | Jacob Stewart | 20.1 kB | Choose elite survivors and seed tournament mating with crossover. |
+| 2027-01-02 01:54:55 | [swarmauri_optimizer_constraint_budget](https://pypi.org/project/swarmauri_optimizer_constraint_budget/) | 0.1.0 | Jacob Stewart | 19.8 kB | Minimize policy cost subject to quality floors and a hard cap. |
+| 2027-01-02 01:55:08 | [swarmauri_optimizer_evolution_strategy](https://pypi.org/project/swarmauri_optimizer_evolution_strategy/) | 0.1.0 | Jacob Stewart | 20.1 kB | Use plus selection on parents and offspring with objective priority. |
+| 2027-01-02 01:55:12 | [kairo-kanban](https://pypi.org/project/kairo-kanban/) | 0.1.0 |  | 152.7 kB | Kanban memory + Claude Code scaffold for AI-assisted projects |
+| 2027-01-02 01:58:32 | [swarmauri_optimizer_hill_climbing](https://pypi.org/project/swarmauri_optimizer_hill_climbing/) | 0.1.0 | Jacob Stewart | 20.1 kB | Retain the incumbent until a feasible child strictly dominates it. |
+| 2027-01-02 02:03:43 | [fermion-geforce](https://pypi.org/project/fermion-geforce/) | 2.5.0 | "MultAI Technologies Inc." <a… | 137.4 kB | Clean-room zero-compiler C++20 libcuda.so.1 dispatcher, zero-fork llama.cpp bac… |
+| 2027-01-02 02:03:44 | [fermion-kernels-sm120](https://pypi.org/project/fermion-kernels-sm120/) | 2.5.0 | MultAI Technologies Inc. | 2.1 MB | Precompiled zero-spill sm_120a CUBIN kernels for MultAI Fermion GeForce v2.5.0 |
+| 2027-01-02 02:03:46 | [fermion-kernels-sm86](https://pypi.org/project/fermion-kernels-sm86/) | 2.5.0 | MultAI Technologies Inc. | 1.1 MB | Precompiled zero-spill sm_86 CUBIN kernels for MultAI Fermion GeForce v2.5.0 |
+| 2027-01-02 02:03:47 | [fermion-kernels-sm89](https://pypi.org/project/fermion-kernels-sm89/) | 2.5.0 | MultAI Technologies Inc. | 1.5 MB | Precompiled zero-spill sm_89 CUBIN kernels for MultAI Fermion GeForce v2.5.0 |
+| 2027-01-02 02:03:57 | [soroi-apis](https://pypi.org/project/soroi-apis/) | 0.1.0 |  | 587.2 kB | API docs inside your own FastAPI, Django or Flask site, read from your code. |
+| 2027-01-02 02:05:04 | [qodalis-server-plugin-audit](https://pypi.org/project/qodalis-server-plugin-audit/) | 3.6.1 | Nicolae Lupei <nicolae.lupei@… | 258.3 kB | Audit log plugin for Qodalis CLI servers — who did what, to whom and when, and… |
+| 2027-01-02 02:05:09 | [qodalis-server-plugin-messaging](https://pypi.org/project/qodalis-server-plugin-messaging/) | 3.6.1 | Nicolae Lupei <nicolae.lupei@… | 469.5 kB | Messaging for Qodalis CLI servers — email, push and chat through provider plugi… |
+| 2027-01-02 02:05:15 | [qodalis-server-plugin-ai](https://pypi.org/project/qodalis-server-plugin-ai/) | 3.6.1 | Nicolae Lupei <nicolae.lupei@… | 590.8 kB | The AI assistant for Qodalis CLI servers: the model provider contract, conversa… |
+| 2027-01-02 02:05:20 | [qodalis-server-plugin-users](https://pypi.org/project/qodalis-server-plugin-users/) | 3.6.1 | Nicolae Lupei <nicolae.lupei@… | 753.2 kB | User management plugin for Qodalis CLI servers — authentication, sessions, grou… |
+| 2027-01-02 02:07:24 | [webrail](https://pypi.org/project/webrail/) | 0.1.1 |  | 10.4 kB | Run saved web actions from Python and from Browser Use agents, through the loca… |
+| 2027-01-02 02:08:57 | [stateowl](https://pypi.org/project/stateowl/) | 0.3.0 | stateOwl contributors | 65.8 kB | Portable GitHub project continuity for humans and agents. |
+| 2027-01-02 02:10:11 | [figwright](https://pypi.org/project/figwright/) | 0.0.1 | György Józsa | 76.9 kB | A typed, immutable, declarative plotting API on top of matplotlib. |
+| 2027-01-02 02:13:35 | [cpg-fefo-alloc](https://pypi.org/project/cpg-fefo-alloc/) | 0.1.0 | CPG Intelligence | 11.3 kB | Deterministic First-Expired, First-Out (FEFO) lot allocation engine with MRSL f… |
+| 2027-01-02 02:15:24 | [pathfabric](https://pypi.org/project/pathfabric/) | 0.1.0 | Matthew Kolakowski | 1.4 MB | Fast Monte Carlo prices and Greeks for exotic options, with honest error bars |
+| 2027-01-02 02:16:03 | [llm-oragon](https://pypi.org/project/llm-oragon/) | 0.1.0 | Oragon Labs <hello@oragonlabs… | 6.5 kB | LLM plugin: every model on the Ollama, LM Studio, vLLM or llama.cpp servers run… |
+| 2027-01-02 02:16:05 | [langchain-oragon](https://pypi.org/project/langchain-oragon/) | 0.1.0 | Oragon Labs <hello@oragonlabs… | 6.6 kB | LangChain chat models for Ollama, LM Studio, vLLM, llama.cpp and any OpenAI-com… |
+| 2027-01-02 02:16:06 | [llama-index-llms-oragon](https://pypi.org/project/llama-index-llms-oragon/) | 0.1.0 | Oragon Labs <hello@oragonlabs… | 6.4 kB | llama-index llms oragon integration: Ollama, LM Studio, vLLM, llama.cpp and any… |
+| 2027-01-02 02:16:45 | [cofferfile-tests](https://pypi.org/project/cofferfile-tests/) | 3.0.0 | bibi21000 <bibi21000@gmail.co… | 1.1 MB | Contract and backward compatibility tests of the cofferfile cipher packages. |

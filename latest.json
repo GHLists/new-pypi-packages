@@ -1,20 +1,20 @@
 {
   "list": {
-    "count": 58,
-    "from": "2027-01-02T00:20:29.099026Z",
-    "path": "data/new-packages-2027-01-02T01-18-42-799252Z.csv",
-    "to": "2027-01-02T01:18:42.799252Z"
+    "count": 68,
+    "from": "2027-01-02T01:18:42.799252Z",
+    "path": "data/new-packages-2027-01-02T02-18-41-931046Z.csv",
+    "to": "2027-01-02T02:18:41.931046Z"
   },
   "pending": [
     {
       "attempts": 1,
-      "created_at": "2027-01-02T01:18:34Z",
-      "package": "dokuwiki-testing",
-      "since": "2027-01-02T00:20:29.099026Z",
-      "version": "1.0.0"
+      "created_at": "2027-01-02T02:04:42Z",
+      "package": "fogwright",
+      "since": "2027-01-02T01:18:42.799252Z",
+      "version": null
     },
     {
-      "attempts": 3,
+      "attempts": 4,
       "created_at": "2027-01-01T22:49:15Z",
       "package": "pashto-toolkit",
       "since": "2027-01-01T22:19:43.657933Z",
@@ -22,27 +22,27 @@
     },
     {
       "attempts": 1,
-      "created_at": "2027-01-02T01:18:00Z",
-      "package": "uppercut-alpha-matte",
-      "since": "2027-01-02T00:20:29.099026Z",
-      "version": "1.1.0"
+      "created_at": "2027-01-02T01:41:17Z",
+      "package": "pios-sdl",
+      "since": "2027-01-02T01:18:42.799252Z",
+      "version": "0.2.0"
     },
     {
       "attempts": 1,
-      "created_at": "2027-01-02T01:17:55Z",
-      "package": "uppercut-rawvideo-decoder",
-      "since": "2027-01-02T00:20:29.099026Z",
-      "version": "1.0.0"
+      "created_at": "2027-01-02T02:10:41Z",
+      "package": "provagate",
+      "since": "2027-01-02T01:18:42.799252Z",
+      "version": null
     },
     {
       "attempts": 1,
-      "created_at": "2027-01-02T01:17:57Z",
-      "package": "uppercut-voice-bed-mix",
-      "since": "2027-01-02T00:20:29.099026Z",
-      "version": "1.0.0"
+      "created_at": "2027-01-02T01:37:42Z",
+      "package": "tupleproof",
+      "since": "2027-01-02T01:18:42.799252Z",
+      "version": "0.1.2"
     }
   ],
-  "serial": 46114938,
+  "serial": 46117070,
   "source_truncated": false,
-  "window": "2027-01-02T01:18:42.799252Z"
+  "window": "2027-01-02T02:18:41.931046Z"
 }

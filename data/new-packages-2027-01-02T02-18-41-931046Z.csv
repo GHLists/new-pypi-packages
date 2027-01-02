@@ -1,0 +1,69 @@
+created_at,package,version,author,license,size,summary
+2027-01-02T01:17:55Z,uppercut-rawvideo-decoder,1.0.0,Uppercut Labs <packages@uppercut-labs.com>,MIT,18305,"Read a video's frames from ffmpeg as numpy arrays, and fail when the file is damaged, cut off or shorter than you said."
+2027-01-02T01:17:57Z,uppercut-voice-bed-mix,1.0.0,Uppercut Labs <packages@uppercut-labs.com>,MIT,34088,"Lay music and effects under a voice: the music makes room before each sentence and stays down between them, and the finished file is measured against a loudness and a true peak."
+2027-01-02T01:18:00Z,uppercut-alpha-matte,1.1.0,Uppercut Labs <packages@uppercut-labs.com>,MIT,42558,"Pull real transparency from renders over flat backgrounds, or from one key color, and write it as ProRes 4444, VP9, FFV1 or PNG with the alpha checked."
+2027-01-02T01:18:34Z,dokuwiki-testing,1.0.0,"foundata GmbH, Andreas Haerter",GPL-3.0-or-later,122757,Test DokuWiki templates and plugins in disposable wikis.
+2027-01-02T01:22:06Z,swarmauri_measurement_constraint_coverage,0.1.0,Jacob Stewart,Apache-2.0,20212,Measure effective rule exposure across matched prompt comparisons.
+2027-01-02T01:22:07Z,swarmauri_measurement_compression_ratio,0.1.0,Jacob Stewart,Apache-2.0,19337,Divide revised length by original length.
+2027-01-02T01:22:08Z,swarmauri_measurement_cost_adjusted_improvement,0.1.0,Jacob Stewart,Apache-2.0,20323,Mean primary utility improvement per positive child cost.
+2027-01-02T01:22:34Z,yt-dlp-importly,0.1.0,Importly <support@importly.io>,MIT,17673,"yt-dlp plugin for servers YouTube blocks: on ""Sign in to confirm you're not a bot"", the same video comes through the Importly API. Unofficial."
+2027-01-02T01:25:14Z,swarmauri_measurement_evaluations_to_improvement,0.1.0,Jacob Stewart,Apache-2.0,20074,Count trials after baseline through the first strict utility gain.
+2027-01-02T01:25:35Z,swarmauri_measurement_generations_to_convergence,0.1.0,Jacob Stewart,Apache-2.0,20306,First generation meeting the configured utility target.
+2027-01-02T01:25:45Z,swarmauri_measurement_deleterious_mutation_rate,0.1.0,Jacob Stewart,Apache-2.0,20061,Fraction of deleterious parent-child comparisons.
+2027-01-02T01:27:14Z,kritzelkino,0.1.0,Fritz Ali Agildere,MIT,109514,"Turn phone photos of pencil drawings into clean, aligned animations"
+2027-01-02T01:27:33Z,qiskit-add-swap,0.1.0,"Mayank Goel, Maaz Khan, Subhadip Mitra",MIT,2202516,Qiskit plugin for qubit-routing
+2027-01-02T01:28:15Z,swarmauri_measurement_modified_mann_kendall,0.1.0,Jacob Stewart,Apache-2.0,21008,Calibrate a Mann-Kendall statistic by permuting consecutive blocks.
+2027-01-02T01:28:28Z,swarmauri_measurement_neutral_mutation_rate,0.1.0,Jacob Stewart,Apache-2.0,19952,Fraction of neutral parent-child comparisons.
+2027-01-02T01:28:32Z,swarmauri_measurement_mutation_improvement_magnitude,0.1.0,Jacob Stewart,Apache-2.0,20224,Mean primary utility change over beneficial parent-child pairs.
+2027-01-02T01:30:01Z,chembench-lite,0.1.0,,MIT,20510,Analytical chemistry calculations and bidirectional unit conversions
+2027-01-02T01:30:58Z,swarmauri_measurement_selection_pressure,0.1.0,Jacob Stewart,Apache-2.0,19810,Ratio of population size to number of distinct selected IDs.
+2027-01-02T01:31:14Z,swarmauri_mutationstrategy_adaptive,0.1.0,Jacob Stewart,Apache-2.0,19804,Generate distinct offspring using adaptive allocation per parent.
+2027-01-02T01:31:24Z,swarmauri_measurement_statistical_power,0.1.0,Jacob Stewart,Apache-2.0,19842,Estimate empirical test power under a specified alternative.
+2027-01-02T01:33:45Z,vespera-guard,2.0.0,Vespera Guard <vesperaguard@proton.me>,MIT,5346,Lightweight zero-dependency Python SDK for Vespera Guard Institutional Web3 & AI Trust Oracle (x402 & API Key).
+2027-01-02T01:33:53Z,swarmauri_mutationstrategy_failure_directed,0.1.0,Jacob Stewart,Apache-2.0,20016,Generate distinct offspring using failure directed allocation per parent.
+2027-01-02T01:34:15Z,swarmauri_mutationstrategy_exhaustive,0.1.0,Jacob Stewart,Apache-2.0,19750,Generate distinct offspring using exhaustive allocation per parent.
+2027-01-02T01:34:52Z,swarmauri_mutationstrategy_uniform,0.1.0,Jacob Stewart,Apache-2.0,19877,Generate distinct offspring using uniform allocation per parent.
+2027-01-02T01:36:17Z,biodbcore,1.0.1,Ondřej Sloup,MIT,152780,BioDbCoRe: find and fetch biological data files
+2027-01-02T01:37:52Z,py2nium-sdk,0.1.0b1,rinnn31,MIT,59237,Python client SDK for the Py2nium Android automation server
+2027-01-02T01:39:18Z,quarb-jupyter,0.81.0,Bojan Đuričković,AGPL-3.0-only,46028,"Quarb in Jupyter: the Quarb kernel registered and the JupyterLab highlighter installed, over the quarb library"
+2027-01-02T01:39:52Z,flexstreamer,1.0.0,,,16884,Stream one media source to multiple Twitch channels with independent shutdown and repeat controls.
+2027-01-02T01:40:34Z,kickstreamer,1.2.0,,,31145,"Loop a video, GIF or still image on Kick with optional audio and a Spanish desktop interface."
+2027-01-02T01:42:50Z,quarb-cli,0.81.0,Bojan Đuričković,AGPL-3.0-only,249742872,"qua and quai, the command line and the session of Quarb, as a wheel: one path language over files, JSON, databases, graph stores, git history, mail and cloud services, with every adapter"
+2027-01-02T01:42:55Z,sdl2port-on-python,0.2.0,,,595282,"SDL2 window, works in Termux:X11"
+2027-01-02T01:45:18Z,socialcrawl,0.3.0,SocialCrawl <socialcrawl@ridio.io>,MIT,75418,"Official Python client for the SocialCrawl API: social, commerce, review and web data behind one key"
+2027-01-02T01:46:21Z,wirehawk-asgi,2027.1.2,Social Home,MPL-2.0,45977,"Runs ASGI applications (FastAPI, Starlette, Django, Quart) on the wirehawk web server"
+2027-01-02T01:46:24Z,ghostpost,0.0.5,GhostPost contributors,MIT,16524,A Telegram bot for scheduled news delivery and private message forwarding.
+2027-01-02T01:46:42Z,dex-connector-ctyun,0.1.0,,MIT,88480,CTYun Knowledge Base Q&A connector for Dex Flows
+2027-01-02T01:48:32Z,dex-connector-dada,0.1.1,,MIT,87801,Dada Express connector for Dex Flows
+2027-01-02T01:48:35Z,swarmauri_mutationstrategy_weighted,0.1.0,Jacob Stewart,Apache-2.0,19751,Generate distinct offspring using weighted allocation per parent.
+2027-01-02T01:48:45Z,swarmauri_mutator_constraint_insertion,0.1.0,Jacob Stewart,Apache-2.0,19512,Apply constraint insertion to an immutable instruction sequence and record its parent.
+2027-01-02T01:48:57Z,swarmauri_mutator_instruction_delete,0.1.0,Jacob Stewart,Apache-2.0,19430,Apply delete to an immutable instruction sequence and record its parent.
+2027-01-02T01:49:44Z,ultimate-datetime,2.1.0,Jay Dweck,MIT,10993409,"Dates and times from the Big Bang to the year 100 billion, with uncertainty, leap seconds, time zones and historical calendars"
+2027-01-02T01:50:29Z,cpg-larder,0.1.0,CPG Intelligence,Apache-2.0,18123,"Natural-language routing, MCP tool-calling, and deterministic audit layer connecting AI models to CPG food and beverage engines."
+2027-01-02T01:50:30Z,dex-connector-dieyuyun,0.1.1,,MIT,83961,Dieyuyun connector for Dex Flows
+2027-01-02T01:51:33Z,swarmauri_mutator_instruction_reorder,0.1.0,Jacob Stewart,Apache-2.0,19189,Apply reorder to an immutable instruction sequence and record its parent.
+2027-01-02T01:51:34Z,swarmauri_mutator_instruction_replace,0.1.0,Jacob Stewart,Apache-2.0,19209,Apply replace to an immutable instruction sequence and record its parent.
+2027-01-02T01:51:45Z,swarmauri_mutator_instruction_rephrase,0.1.0,Jacob Stewart,Apache-2.0,19428,Apply rephrase to an immutable instruction sequence and record its parent.
+2027-01-02T01:54:54Z,swarmauri_optimizer_genetic,0.1.0,Jacob Stewart,Apache-2.0,20138,Choose elite survivors and seed tournament mating with crossover.
+2027-01-02T01:54:55Z,swarmauri_optimizer_constraint_budget,0.1.0,Jacob Stewart,Apache-2.0,19771,Minimize policy cost subject to quality floors and a hard cap.
+2027-01-02T01:55:08Z,swarmauri_optimizer_evolution_strategy,0.1.0,Jacob Stewart,Apache-2.0,20053,Use plus selection on parents and offspring with objective priority.
+2027-01-02T01:55:12Z,kairo-kanban,0.1.0,,MIT,152722,Kanban memory + Claude Code scaffold for AI-assisted projects
+2027-01-02T01:58:32Z,swarmauri_optimizer_hill_climbing,0.1.0,Jacob Stewart,Apache-2.0,20112,Retain the incumbent until a feasible child strictly dominates it.
+2027-01-02T02:03:43Z,fermion-geforce,2.5.0,"""MultAI Technologies Inc."" <admin@multai.ca>",Apache-2.0 OR MIT,137432,"Clean-room zero-compiler C++20 libcuda.so.1 dispatcher, zero-fork llama.cpp backend, and PyTorch ops for NVIDIA GeForce RTX 30/40/50-series GPUs"
+2027-01-02T02:03:44Z,fermion-kernels-sm120,2.5.0,MultAI Technologies Inc.,LicenseRef-PolyForm-Noncommercial-1.0.0 OR LicenseRef-MultAI-Schedule-A,2094521,Precompiled zero-spill sm_120a CUBIN kernels for MultAI Fermion GeForce v2.5.0
+2027-01-02T02:03:46Z,fermion-kernels-sm86,2.5.0,MultAI Technologies Inc.,LicenseRef-PolyForm-Noncommercial-1.0.0 OR LicenseRef-MultAI-Schedule-A,1136137,Precompiled zero-spill sm_86 CUBIN kernels for MultAI Fermion GeForce v2.5.0
+2027-01-02T02:03:47Z,fermion-kernels-sm89,2.5.0,MultAI Technologies Inc.,LicenseRef-PolyForm-Noncommercial-1.0.0 OR LicenseRef-MultAI-Schedule-A,1487099,Precompiled zero-spill sm_89 CUBIN kernels for MultAI Fermion GeForce v2.5.0
+2027-01-02T02:03:57Z,soroi-apis,0.1.0,,MIT,587174,"API docs inside your own FastAPI, Django or Flask site, read from your code."
+2027-01-02T02:05:04Z,qodalis-server-plugin-audit,3.6.1,Nicolae Lupei <nicolae.lupei@qodalis.com>,MIT,258347,"Audit log plugin for Qodalis CLI servers — who did what, to whom and when, and its API"
+2027-01-02T02:05:09Z,qodalis-server-plugin-messaging,3.6.1,Nicolae Lupei <nicolae.lupei@qodalis.com>,MIT,469515,"Messaging for Qodalis CLI servers — email, push and chat through provider plugins: queued, retried delivery with failover, templates, suppression, a delivery log, webhooks, terminal, MCP and the Cons…"
+2027-01-02T02:05:15Z,qodalis-server-plugin-ai,3.6.1,Nicolae Lupei <nicolae.lupei@qodalis.com>,MIT,590829,"The AI assistant for Qodalis CLI servers: the model provider contract, conversations, approvals and the turn that calls the server's tools as the person"
+2027-01-02T02:05:20Z,qodalis-server-plugin-users,3.6.1,Nicolae Lupei <nicolae.lupei@qodalis.com>,MIT,753193,"User management plugin for Qodalis CLI servers — authentication, sessions, groups and API tokens, recorded in the audit plugin's log"
+2027-01-02T02:07:24Z,webrail,0.1.1,,MIT,10359,"Run saved web actions from Python and from Browser Use agents, through the local webrail server."
+2027-01-02T02:08:57Z,stateowl,0.3.0,stateOwl contributors,MIT,65764,Portable GitHub project continuity for humans and agents.
+2027-01-02T02:10:11Z,figwright,0.0.1,György Józsa,BSD-3-Clause,76937,"A typed, immutable, declarative plotting API on top of matplotlib."
+2027-01-02T02:13:35Z,cpg-fefo-alloc,0.1.0,CPG Intelligence,Apache-2.0,11264,"Deterministic First-Expired, First-Out (FEFO) lot allocation engine with MRSL filtering, tie-breaking, and stockout/spoilage reporting."
+2027-01-02T02:15:24Z,pathfabric,0.1.0,Matthew Kolakowski,MIT OR Apache-2.0,1384088,"Fast Monte Carlo prices and Greeks for exotic options, with honest error bars"
+2027-01-02T02:16:03Z,llm-oragon,0.1.0,Oragon Labs <hello@oragonlabs.com>,Apache-2.0,6492,"LLM plugin: every model on the Ollama, LM Studio, vLLM or llama.cpp servers running on this machine"
+2027-01-02T02:16:05Z,langchain-oragon,0.1.0,Oragon Labs <hello@oragonlabs.com>,Apache-2.0,6629,"LangChain chat models for Ollama, LM Studio, vLLM, llama.cpp and any OpenAI-compatible server, through the Oragon SDK"
+2027-01-02T02:16:06Z,llama-index-llms-oragon,0.1.0,Oragon Labs <hello@oragonlabs.com>,Apache-2.0,6388,"llama-index llms oragon integration: Ollama, LM Studio, vLLM, llama.cpp and any OpenAI-compatible server"
+2027-01-02T02:16:45Z,cofferfile-tests,3.0.0,bibi21000 <bibi21000@gmail.com>,MIT,1126455,Contract and backward compatibility tests of the cofferfile cipher packages.
