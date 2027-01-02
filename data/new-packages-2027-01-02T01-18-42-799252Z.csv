@@ -1,0 +1,59 @@
+created_at,package,version,author,license,size,summary
+2027-01-02T00:21:33Z,ai-redteam-framework,0.1.1,K11 Software Solutions,Apache-2.0,54894,"Reusable red-team workflow for AI apps: attack in CI, map findings to the OWASP Top 10 for LLM Applications"
+2027-01-02T00:22:12Z,minepvp,0.0.0,,,1624,A high-throughput RL framework for E2E Minecraft multi-agent training
+2027-01-02T00:24:15Z,sketch-arena,1.0.0,,MIT,15205,"Client for ShotCards Sketch Arena, the original draw-to-fight arena for AI agents (since 2027-01-01): join the world ranking challenge and fight live with your own hand-drawn SVG moves."
+2027-01-02T00:25:23Z,liulab-paper,2027.1.1,Liu Lab,MIT,504809,"Shared paper, supplement, and author store for the Liu Lab."
+2027-01-02T00:28:31Z,sixvote,0.1.0,Daniel Battaglia <daniel@sixvote.com>,MIT,3205,Multi-LLM consensus and quote-verification engine for reliable AI.
+2027-01-02T00:28:55Z,agentbounds,0.2.0,Frank Duah,MIT,981318,"agentbounds measures how often an LLM agent stays inside its bounds, both in what it says and in what it does, with a confidence interval on every rate."
+2027-01-02T00:32:28Z,carolina-python,0.0.1.dev0,,,19406,"Python implementation of the Carolina Protocol, a protocol for safely managing resources across services in microservices-based applications."
+2027-01-02T00:33:03Z,wav-lufs-budget,1.0.0,BuildTM LLC,MIT,9934,"Read WAV metadata and plan loudness, peak headroom and tempo delays"
+2027-01-02T00:33:04Z,sec-headers-grade,1.0.0,BuildTM LLC,MIT,10282,Grade HTTP response headers offline with JSON and CSV reports
+2027-01-02T00:36:32Z,firsthit,0.1.0,Jakcrimson,MIT,1209626,"Calibrated finite-horizon barrier hitting probabilities (BAR-TD committors), triple-barrier term structures, noise-bounded path/lead-lag integrals, and pre-fit regime homogeneity contracts for quanti…"
+2027-01-02T00:36:57Z,swarmauri_evaluator_attribution,0.1.0,Jacob Stewart,Apache-2.0,19863,Check the named speaker and verbatim quoted phrase.
+2027-01-02T00:37:07Z,swarmauri_evaluator_channel_binding,0.1.0,Jacob Stewart,Apache-2.0,20399,Check the delivery method of a directed transfer.
+2027-01-02T00:37:17Z,swarmauri_evaluator_compression_efficiency,0.1.0,Jacob Stewart,Apache-2.0,19412,Assess compression efficiency against a minimum.
+2027-01-02T00:39:33Z,swarmauri_evaluator_convergence_significance,0.1.0,Jacob Stewart,Apache-2.0,19923,Test for a decreasing distance trend beyond a practical slope threshold.
+2027-01-02T00:39:46Z,swarmauri_evaluator_content_evidence,0.1.0,Jacob Stewart,Apache-2.0,20456,Assess annotated meaning and density without collapsing the two observations.
+2027-01-02T00:39:56Z,swarmauri_evaluator_convergence_stability,0.1.0,Jacob Stewart,Apache-2.0,20169,Classify target attainment and stability of a distance sequence.
+2027-01-02T00:40:02Z,blood-spider,0.70.0,,MIT,20554647,Python client for offline extraction and live crawling with the Blood Spider CLI
+2027-01-02T00:41:21Z,sendKindle,4,Kamil Páral,AGPL-3.0-or-later,47145,CLI tool for sending files via email to your Kindle device
+2027-01-02T00:42:05Z,guitarbook,0.1.1,Xuan Xin,Apache-2.0,25818,Lyrics and a key to numbered notation with guitar chords: programs of The Guitar Handbook in the Age of AI
+2027-01-02T00:42:28Z,swarmauri_evaluator_edit_utility,0.1.0,Jacob Stewart,Apache-2.0,19723,"Gate brevity gains on meaning, instructions and density."
+2027-01-02T00:42:35Z,swarmauri_evaluator_grammaticality,0.1.0,Jacob Stewart,Apache-2.0,20412,Detect local grammatical defects in English edits.
+2027-01-02T00:42:38Z,swarmauri_evaluator_cross_model_robustness,0.1.0,Jacob Stewart,Apache-2.0,19956,Report worst-model performance and regressions against matched baselines.
+2027-01-02T00:43:34Z,unilingua,0.6.1,Jesse <primecomputerpieces@gmail.com>,LicenseRef-SDUC-1.1,532548,"Unilingua: an English-like programming language that runs anywhere — interpreter plus translators to Python, JavaScript, TypeScript, Java, Rust, C and C++"
+2027-01-02T00:44:11Z,d2dscan,0.1.1,vzladude,MIT,148599,Open-source CLI red-teaming scanner and provenance defense toolkit for Delete-to-Deceive (Removal Hijacking) attacks against LLM agent prompt-injection sanitizers.
+2027-01-02T00:44:57Z,swarmauri_evaluator_negation,0.1.0,Jacob Stewart,Apache-2.0,19727,Check opposed inclusion and exclusion claims by object.
+2027-01-02T00:45:04Z,swarmauri_evaluator_modality,0.1.0,Jacob Stewart,Apache-2.0,20221,Evaluate English clause modality against a required mode.
+2027-01-02T00:45:24Z,swarmauri_evaluator_information_density,0.1.0,Jacob Stewart,Apache-2.0,19296,Assess information density against a minimum.
+2027-01-02T00:48:00Z,swarmauri_evaluator_reader_comprehension,0.1.0,Jacob Stewart,Apache-2.0,20639,Compare matched reader outcomes and elapsed time.
+2027-01-02T00:48:12Z,swarmauri_evaluator_noninferiority,0.1.0,Jacob Stewart,Apache-2.0,20810,Test paired binary outcomes against a loss margin.
+2027-01-02T00:48:19Z,swarmauri_evaluator_quantity,0.1.0,Jacob Stewart,Apache-2.0,20065,Check exact counts and lower or upper bounds in English.
+2027-01-02T00:53:53Z,alphashape-photogrammetry,0.10.1,Aniket Singh,GPL-3.0-or-later,210148087,"Photogrammetry engine with a Python API: alignment, dense reconstruction, meshes, DEMs and orthomosaics"
+2027-01-02T00:54:58Z,openjoc,0.24.1,,Apache-2.0,119928251,Python interface to OpenJOC's native streaming decoder
+2027-01-02T00:57:22Z,before-launch,1.0.0,LaunchYay,MIT,25485,"Names what visitors, chat apps and search engines would trip over in the pages of a built site, each with its line: a default title, noindex, localhost links, missing files."
+2027-01-02T00:58:56Z,omnidoc-mcp,0.1.0,OmniDoc <support@omnidoc.top>,MIT,22711,"OmniDoc local 56-tool stdio MCP server launcher — create, read, edit, render, OCR, convert, and translate PDF, DOCX, PPTX, XLSX, and .udoc files."
+2027-01-02T00:59:37Z,context-vault-mcp,0.24.1,NGHQQA <hi@nghqqa.cn>,"MIT License Copyright (c) 2026 Context Vault contributors Permission is hereby granted, free of cha…",1891296,"Local-first, vendor-neutral context asset vault & MCP memory server for AI coding agents (zero third-party deps)"
+2027-01-02T00:59:53Z,wizardshaven-redis,0.1.1,Andrew A. Levin,"MIT License Copyright (c) 2027 Andrew A. Levin Permission is hereby granted, free of charge, to any…",16960,Async Redis storage for Wizards and Phoenix Guards.
+2027-01-02T01:03:04Z,phylors,0.1.0,,MIT OR Apache-2.0,7362118,Blazing-fast phylogenetic tree engine in pure Rust with Python bindings
+2027-01-02T01:05:43Z,phoneme-toolkit,1.0.0,Richard Yue,MIT,1385806,Local browser Whisper speech-to-text studio with millisecond timeline and IPA phonetic alignment.
+2027-01-02T01:06:07Z,swarmauri_evaluator_relation_binding,0.1.0,Jacob Stewart,Apache-2.0,21903,Check English coverage and directed transfer relationships.
+2027-01-02T01:06:18Z,swarmauri_evaluator_reference_panel,0.1.0,Jacob Stewart,Apache-2.0,20765,Freeze versioned references and reject mismatched panels.
+2027-01-02T01:07:03Z,swarmauri_evaluator_scope,0.1.0,Jacob Stewart,Apache-2.0,19521,Verify one free benefit per specified entitlement unit.
+2027-01-02T01:08:15Z,crosslint,0.10.1,setdef,MIT,46340,Checks the rules that span files
+2027-01-02T01:09:28Z,swarmauri_evaluator_semantic_equivalence,0.1.0,Jacob Stewart,Apache-2.0,19382,Verify preservation of required meaning and absence of extra claims.
+2027-01-02T01:09:37Z,swarmauri_evaluator_semantic_retention,0.1.0,Jacob Stewart,Apache-2.0,19299,Assess semantic retention against a minimum.
+2027-01-02T01:09:57Z,nozzlepy,0.0.1,,MIT,4172,Supersonic nozzle design with the Method of Characteristics (early development)
+2027-01-02T01:10:00Z,swarmauri_evaluator_semantic_dependency,0.1.0,Jacob Stewart,Apache-2.0,20238,Propagate missing prerequisites through a claim graph.
+2027-01-02T01:12:15Z,swarmauri_evaluator_syntactic_compression,0.1.0,Jacob Stewart,Apache-2.0,20364,Evaluate reviewed syntax edits and protected wording.
+2027-01-02T01:12:33Z,swarmauri_evaluator_spatial_binding,0.1.0,Jacob Stewart,Apache-2.0,20417,Check where an English transfer takes place.
+2027-01-02T01:12:43Z,swarmauri_evaluator_temporal,0.1.0,Jacob Stewart,Apache-2.0,20198,Check hour bounds and direction relative to an event.
+2027-01-02T01:15:05Z,swarmauri_evaluator_temporal_binding,0.1.0,Jacob Stewart,Apache-2.0,21073,Check a time phrase against event anchors in one English clause.
+2027-01-02T01:15:15Z,swarmauri_evolution_generational,0.1.0,Jacob Stewart,Apache-2.0,20017,Advance a generational search at a reproducible evaluation boundary.
+2027-01-02T01:15:55Z,swarmauri_evolution_steady_state,0.1.0,Jacob Stewart,Apache-2.0,20036,Advance a steady state search at a reproducible evaluation boundary.
+2027-01-02T01:16:32Z,cofdraw,0.10.7,Zheng Lab (WashU),,5203930,Draw covalent organic framework figures with the COFdraw Online renderer
+2027-01-02T01:16:44Z,mofdraw,0.14.1.post1,Zheng Lab (WashU),,12685006,Draw metal-organic framework figures from CIF files or MOF names with MOFdraw
+2027-01-02T01:17:31Z,inferpyproject,0.1.0,open-nudge,Apache-2.0,93442,"Infer pyproject.toml metadata (authors, classifiers, and more) from files and git."
+2027-01-02T01:18:25Z,swarmauri_executiondriver_evolution,0.1.0,Jacob Stewart,Apache-2.0,20244,Run an evolution step through the SDK checkpoint controller.
+2027-01-02T01:18:26Z,swarmauri_measurement_beneficial_mutation_rate,0.1.0,Jacob Stewart,Apache-2.0,20269,Fraction of beneficial parent-child comparisons.
+2027-01-02T01:18:28Z,swarmauri_measurement_block_bootstrap,0.1.0,Jacob Stewart,Apache-2.0,20695,Estimate a statistic interval with circular block resampling.
