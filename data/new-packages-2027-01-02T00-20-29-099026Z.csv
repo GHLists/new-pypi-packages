@@ -1,0 +1,62 @@
+created_at,package,version,author,license,size,summary
+2027-01-01T23:22:21Z,zayed-shield,0.1.0,Ahmed Hassan Ahmed <asrarmared@gmail.com>,Apache-2.0,81259,Zayed Shield - independent experimental cybersecurity research platform
+2027-01-01T23:23:54Z,udgrep,0.1.0,,MIT,4612429,Fast search of Universal Dependencies treebanks with Grew-compatible requests
+2027-01-01T23:24:06Z,mcp-config-review,0.2.0,,MIT,28413,"Offline, redacted MCP configuration review for developers and CI"
+2027-01-01T23:24:29Z,kamiki-sphinx-theme,0.1.0,Akshay Mestry <xa@mes3.dev>,MIT AND OFL-1.1,830360,Sphinx theme and extension.
+2027-01-01T23:26:14Z,mcp-for-mcp,1.0.0,,Apache-2.0,2648417,Single-endpoint LAN MCP proxy/gateway with per-machine and per-agent deny-by-default permissions
+2027-01-01T23:28:50Z,frc-factor-graph,0.1.0a1,FRC Team 4774 and 1880 <enquiries@thedropbears.org.au>,BSD-3-Clause,261542126,GTSAM based factor graphs for FRC
+2027-01-01T23:29:26Z,ablatus,1.0.0,,Apache-2.0,176318,"Point at an open-weight model, measure where its alignment lives, and ablate it with rank-k LoRA adapters."
+2027-01-01T23:31:27Z,pytest-mocksend,0.1.0,Galantis Engine <support@galantis.com>,MIT,21526,"Pytest fixture that waits for the email or WhatsApp message your app sends, and gives your test the login code and the links in it."
+2027-01-01T23:32:41Z,yggdrasil-di,0.1.0,XYZRequiem,MIT,305374,Yggdrasil DI dependency injection framework
+2027-01-01T23:32:54Z,openvpn3-controller,2.0.0,,AGPL-3.0-or-later,5613169,"Manage OpenVPN 3 Linux from GTK, a terminal or the command line"
+2027-01-01T23:33:04Z,sleipnir-queue,0.6.0,XYZRequiem,MIT,936967,Database-backed task queue and scheduler
+2027-01-01T23:34:15Z,hl7hippo,0.1.3,,Apache-2.0,10488907,"SIMD-accelerated, zero-allocation HL7 v2 & FHIR R4/R5 engine with zero-copy Arrow/Polars/DuckDB/Parquet support."
+2027-01-01T23:35:20Z,pwnflow,0.4.251,,,2317553,"Capability-driven CTF exploit planning, execution and compact solve-script compilation"
+2027-01-01T23:37:03Z,morfeo,0.3.0,Michele Sblendorio,Apache-2.0,2196940,MORFEO: a morphological input that replaces the subword tokenizer for Italian text embeddings
+2027-01-01T23:39:42Z,swarmauri_measurement_directional_alignment,0.1.0,Jacob Stewart,Apache-2.0,19888,Measure movement along the direction to a target.
+2027-01-01T23:39:51Z,swarmauri_measurement_equivalence,0.1.0,Jacob Stewart,Apache-2.0,19303,Test interval containment within practical equivalence bounds.
+2027-01-01T23:40:10Z,kedi-durable,0.0.1,"Mert Sırakaya, Doğukan Yiğit Polat",MIT,535758,Durable execution for Kedi programs: a run that crashes resumes where it stopped
+2027-01-01T23:40:15Z,swarmauri_measurement_dispensable_article_ratio,0.1.0,Jacob Stewart,Apache-2.0,19825,Measure dispensable articles per text unit.
+2027-01-01T23:41:41Z,percuss,0.1.0a2,Hamed Nourhani,MIT,487830,"See how your service actually behaves under valid stress: where it holds, gets slow, fails or hangs, with replayable proof."
+2027-01-01T23:41:52Z,mycelr-retroot,0.0.1,Athul Mathai <hello@mycelr.com>,Apache-2.0,11867,"Holds the name for the Python version of Retroot, not released yet. JavaScript: @mycelr/retroot on npm"
+2027-01-01T23:42:31Z,meloaude,0.1.0,Meloaude Inc,MIT,37933,"Client of the Meloaude API: payments, payouts, orders, messages, verifications"
+2027-01-01T23:42:51Z,swarmauri_measurement_lineage_survival,0.1.0,Jacob Stewart,Apache-2.0,19828,Fraction of immediate parent IDs represented by surviving offspring.
+2027-01-01T23:42:53Z,swarmauri_measurement_paired_bootstrap,0.1.0,Jacob Stewart,Apache-2.0,20557,Estimate uncertainty by resampling complete task pairs.
+2027-01-01T23:42:56Z,swarmauri_measurement_pareto_hypervolume,0.1.0,Jacob Stewart,Apache-2.0,19922,Measure exact dominated volume for maximization objectives.
+2027-01-01T23:45:38Z,swarmauri_measurement_relative_convergence,0.1.0,Jacob Stewart,Apache-2.0,19685,Measure the fraction of an initial gap closed.
+2027-01-01T23:45:43Z,swarmauri_measurement_population_diversity,0.1.0,Jacob Stewart,Apache-2.0,19855,Fraction of distinct objective vectors in a population.
+2027-01-01T23:46:43Z,swarmauri_measurement_recoverable_copula_ratio,0.1.0,Jacob Stewart,Apache-2.0,19805,Measure recoverable copulas per text unit.
+2027-01-01T23:48:52Z,interleave-sdk,0.3.0a6,,Apache-2.0,11009635,Cooperative async tools and pytest integration for Interleave
+2027-01-01T23:49:04Z,swarmauri_measurement_syntactic_compression_efficiency,0.1.0,Jacob Stewart,Apache-2.0,20115,Measure the share of removable syntax eliminated safely.
+2027-01-01T23:49:07Z,swarmauri_measurement_unnecessary_function_word_ratio,0.1.0,Jacob Stewart,Apache-2.0,19991,Measure unnecessary function words per text unit.
+2027-01-01T23:49:37Z,swarmauri_measurement_theil_sen_intercept,0.1.0,Jacob Stewart,Apache-2.0,19975,Estimate the intercept of a robust trend line.
+2027-01-01T23:50:22Z,interleave-integrations,0.3.0a6,,Apache-2.0,10236,"Explicit test boundaries for LangGraph, LangChain, OpenAI Agents and MCP"
+2027-01-01T23:52:02Z,swarmauri_evaluator_trend,0.1.0,Jacob Stewart,Apache-2.0,19867,Fit a robust line and test monotonic association.
+2027-01-01T23:52:02Z,swarmauri_mutator_instruction_prepend,0.1.0,Jacob Stewart,Apache-2.0,19764,Apply prepend to an immutable instruction sequence and record its parent.
+2027-01-01T23:52:09Z,swarmauri_mutator_instruction_append,0.1.0,Jacob Stewart,Apache-2.0,19783,Apply append to an immutable instruction sequence and record its parent.
+2027-01-01T23:52:35Z,apiverve-historicalfigures,1.2.9,APIVerve <hello@apiverve.com>,MIT,22910,"Historical Figures returns facts about famous people from history: birth and death dates and places, nationality, occupations, era and the centuries they lived in. Search by name, or browse the best-…"
+2027-01-01T23:52:38Z,apiverve-randomhobbygenerator,1.2.9,APIVerve <hello@apiverve.com>,MIT,21694,"Random Hobby Generator returns a random hobby from a curated list of 162 hobbies, optionally from one category: creative, crafts, collecting, sports, outdoors, nature, games, music, food, learning, t…"
+2027-01-01T23:52:42Z,apiverve-usdahardinesszone,1.2.9,APIVerve <hello@apiverve.com>,MIT,21279,"USDA Hardiness Zone looks up the plant hardiness zone by ZIP code, mapping any US ZIP code to its temperature range. Paid plans add the zone classification code and zone title, Celsius values, and pl…"
+2027-01-01T23:53:16Z,apiverve-htmlentitiesencoderdecoder,1.2.9,APIVerve <hello@apiverve.com>,MIT,21405,HTML Entities Encoder/Decoder converts special characters into safe HTML entities or restores encoded strings back to standard text. Pass any HTML markup or text snippet to receive the converted stri…
+2027-01-01T23:54:18Z,swarmauri_selector_pareto,0.1.0,Jacob Stewart,Apache-2.0,19405,Keep nondominated feasible candidates up to the requested limit.
+2027-01-01T23:54:52Z,swarmauri_evaluator_trajectory_convergence,0.1.0,Jacob Stewart,Apache-2.0,24076,Assess distance changes across ordered observations.
+2027-01-01T23:55:09Z,swarmauri_selector_constraint_budget,0.1.0,Jacob Stewart,Apache-2.0,21124,Minimize feasible cost and break ties by objective priority.
+2027-01-01T23:58:08Z,swarmauri_analyzer_convergence,0.1.0,Jacob Stewart,Apache-2.0,19933,Estimate signed Theil-Sen progress from ordered utility observations.
+2027-01-01T23:58:22Z,swarmauri_analyzer_diversity,0.1.0,Jacob Stewart,Apache-2.0,19288,Summarize distinct fitness vectors.
+2027-01-01T23:58:27Z,swarmauri_archive_pareto,0.1.0,Jacob Stewart,Apache-2.0,21401,Maintain an immutable pareto archive with membership history.
+2027-01-02T00:00:50Z,swarmauri_analyzer_failure,0.1.0,Jacob Stewart,Apache-2.0,19480,Count each failure at most once per candidate.
+2027-01-02T00:00:52Z,swarmauri_analyzer_interaction,0.1.0,Jacob Stewart,Apache-2.0,19731,Report a factorial contrast from a complete design.
+2027-01-02T00:01:25Z,swarmauri_analyzer_interference,0.1.0,Jacob Stewart,Apache-2.0,19748,Count losses on matched observations.
+2027-01-02T00:03:59Z,swarmauri_analyzer_mutation_effectiveness,0.1.0,Jacob Stewart,Apache-2.0,20271,Count outcomes by operator against actual parents.
+2027-01-02T00:03:59Z,swarmauri_analyzer_pareto,0.1.0,Jacob Stewart,Apache-2.0,19923,Identify feasible frontier members and optionally measure volume in utility space.
+2027-01-02T00:04:14Z,swarmauri_analyzer_lineage,0.1.0,Jacob Stewart,Apache-2.0,19353,Identify surviving parent lines.
+2027-01-02T00:05:54Z,ouioui-chocolatine-mcp,1.0.0,,Apache-2.0,3153769,"Zero-Java, zero-network local stdio MCP server for French (fr-FR) prose checking and surgical micro-patching."
+2027-01-02T00:06:19Z,aether-compute,1.0.0,"""AETHER COMPUTE a series of AETHER Enterprises, LLC"" <support@aethercomputeseries.com>",MIT,19023,"Zero-dependency Python 3.9+ SDK for AETHER COMPUTE batch verification, scientific workloads, and OpenAI-compatible AI APIs with SHA-256 SLA receipts."
+2027-01-02T00:07:06Z,swarmauri_analyzer_population,0.1.0,Jacob Stewart,Apache-2.0,19613,Summarize each objective in its original units.
+2027-01-02T00:07:18Z,swarmauri_analyzerpool_default,0.1.0,Jacob Stewart,Apache-2.0,20597,Collect independent named analyses of a single study.
+2027-01-02T00:07:18Z,swarmauri_archive_elite,0.1.0,Jacob Stewart,Apache-2.0,19032,Maintain an immutable elite archive with membership history.
+2027-01-02T00:07:49Z,xonduct,0.1.0,Xonduct project,Apache-2.0,13061,Xonduct: an agentic executive orchestrator. Code does the work; agents build it and explain the results.
+2027-01-02T00:08:38Z,rxls-py,0.1.0,Hyunjo Jung <j96263732@gmail.com>,MIT,11903397,"Native Rust spreadsheet toolkit for Python: read .xls/.xlsx/.xlsb/.ods, author .xlsx, and preserve-edit .xlsx/.xlsm without Excel or JVM."
+2027-01-02T00:13:28Z,derv,0.1.0,Punith,MIT OR Apache-2.0,15495,A small key-value store that does not lose saved data in a crash
+2027-01-02T00:13:54Z,duoplus-market-notes-mcp,0.1.1,Ethan Zhang,MIT,11570,MCP server: weekly device-isolation checklist and roster audit for multi-storefront cloud-phone sellers (guide: https://www.duoplus.net/share/market)
+2027-01-02T00:18:03Z,ai-eval-framework,1.2.1,K11 Software Solutions,Apache-2.0,51224,"Reusable evaluation framework for AI apps (chatbots, RAG, agents) using DeepEval and Hugging Face"

@@ -1,27 +1,20 @@
 {
   "list": {
-    "count": 55,
-    "from": "2027-01-01T22:19:43.657933Z",
-    "path": "data/new-packages-2027-01-01T23-20-42-806876Z.csv",
-    "to": "2027-01-01T23:20:42.806876Z"
+    "count": 61,
+    "from": "2027-01-01T23:20:42.806876Z",
+    "path": "data/new-packages-2027-01-02T00-20-29-099026Z.csv",
+    "to": "2027-01-02T00:20:29.099026Z"
   },
   "pending": [
     {
-      "attempts": 4,
-      "created_at": "2027-01-01T19:58:35Z",
-      "package": "davidai",
-      "since": "2027-01-01T19:18:43.669194Z",
-      "version": null
-    },
-    {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2027-01-01T22:49:15Z",
       "package": "pashto-toolkit",
       "since": "2027-01-01T22:19:43.657933Z",
       "version": null
     }
   ],
-  "serial": 46110725,
+  "serial": 46112662,
   "source_truncated": false,
-  "window": "2027-01-01T23:20:42.806876Z"
+  "window": "2027-01-02T00:20:29.099026Z"
 }
