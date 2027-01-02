@@ -1,0 +1,36 @@
+created_at,package,version,author,license,size,summary
+2027-01-02T06:22:39Z,packethush-inspect,0.1.2,packethush <hello@packethush.ai>,Apache-2.0,3958649,"Find the calls whose audio breaks your voice agent: another voice on the caller's line, noise, echo, packet loss, clipping, talk-over and dead air, from your call recordings."
+2027-01-02T06:22:50Z,python-to-blood,0.7.0.dev1,BloodPy contributors,MIT,707111,"Python syntax, compiled through the Blood toolchain: native + WASM, no garbage collector"
+2027-01-02T06:23:17Z,parallm-pybamm,0.2.0b1,Harshith Bhardwaz Kenkary <harshithkenkary@gmail.com>,MIT,616869,"PARALLM: LLM-assisted, provenance-grounded parameterization for PyBaMM (research beta)"
+2027-01-02T06:26:08Z,thanos-mcp,0.1.0,Yashkumar Navadiya,MIT,17597,"Zero-dependency MCP server for Thanos global PromQL queries, StoreAPI peers, rules & OAuth+PKCE."
+2027-01-02T06:33:54Z,claude-ccs,0.5.3,,MIT,22960,"Pick a Claude Code credential at launch, and switch it mid-conversation"
+2027-01-02T06:34:17Z,fleet-testkit,0.7.0,,Apache-2.0,550834,A pytest plugin that makes a test unable to leak a process it started
+2027-01-02T06:34:55Z,wagtail-page-screenshots,0.1.1,Automatio <support@automatio.ai>,MIT,31533,"Screenshots of web pages in Wagtail's image library, taken again on a schedule when the page has changed."
+2027-01-02T06:36:10Z,pinmap-mcp,1.2.0,heognito,MIT AND BSD-2-Clause AND BSD-3-Clause AND ISC,135167,MCP server that shows places on an interactive map (GSI and OpenStreetMap) inside the chat
+2027-01-02T06:40:53Z,serena-cangjie,0.1.0,spock-wen <wenspock@gmail.com>,MIT,176373,External Serena/SolidLSP adapter for the Cangjie programming language (.cj)
+2027-01-02T06:41:07Z,vtpass,0.1.0,Solomon Olatunji,MIT,64330,"Hardened sync & async Python SDK for the VTpass API (airtime, data, electricity, cable TV, internet, education, insurance, international airtime, bank deposit) with Django, FastAPI, Flask, and offlin…"
+2027-01-02T06:41:13Z,fluentbit-mcp,0.1.0,Yashkumar Navadiya,MIT,17333,"Zero-dependency MCP server for Fluent Bit telemetry, plugins, storage metrics, config validation & OAuth+PKCE."
+2027-01-02T06:41:13Z,mimir-studio-mcp,0.1.0,Yashkumar Navadiya,MIT,17838,"Zero-dependency MCP server for Grafana Mimir multi-tenant PromQL, ruler, alertmanager, rings & OAuth+PKCE."
+2027-01-02T06:41:17Z,duokin,1.0.2,,,10761,Dual Kinase Inhibition Model
+2027-01-02T06:41:21Z,ranonce,0.1.0,,Apache-2.0,84329,"Crash-test AI agent CLIs: kill one mid-task, resume it, and check that each action ran once"
+2027-01-02T06:41:22Z,bioss-cov,0.1.0,Lalithesh R V <lalitheshstar2426@gmail.com>,MIT,22700,Bounded-Influence Online Spectral Shrinkage (BIOSS) — Crash-Proof O(d^2) Streaming Covariance Engine in Python & Rust
+2027-01-02T06:42:22Z,elitho,0.1.0,,MIT,67296,Python-based EUV simulation tool for lithography process development and research.
+2027-01-02T06:46:31Z,inkulator,0.1.0,,MIT,643267,Write maths by hand in a Jupyter notebook and get the answer in your own handwriting. Runs offline.
+2027-01-02T06:48:01Z,telegraf-mcp,0.1.0,Yashkumar Navadiya,MIT,17064,"Zero-dependency MCP server for InfluxData Telegraf config testing, plugin discovery, health & OAuth+PKCE."
+2027-01-02T06:48:59Z,aec-lab-material,0.1.0,,,5799,AEC Laboratory Experiments and Python Programs
+2027-01-02T06:55:17Z,borgbackup-mcp,0.1.0,Yashkumar Navadiya,MIT,14332,"Zero-dependency MCP server for BorgBackup deduplicated encrypted backups, pruning, diff & verification."
+2027-01-02T06:55:40Z,ym-sizer,0.1.0,,MIT,146228,"Lumber and EWP member design to CSA O86, with ymprint documents"
+2027-01-02T06:56:42Z,ambient-context,0.1.0,Mi Turno Labs,Apache-2.0,58228,"Read, write, update and remove weather metadata in photos and videos"
+2027-01-02T06:58:24Z,dmts,0.4.0.dev2,DrTexx,,20507,View and manage scripts in dmscripts.
+2027-01-02T06:58:35Z,spectre-web,0.3.2,EthicSyber,MIT,345841,"Build websites, fetch, read and edit web pages, and control real browsers, in pure Python with no dependencies."
+2027-01-02T07:00:20Z,luna-pm,0.2.0,FLT18355,,357058,统一多个包管理器的命令行工具
+2027-01-02T07:02:25Z,kopia-mcp,0.1.0,Yashkumar Navadiya,MIT,13483,"Zero-dependency MCP server for Kopia encrypted snapshots, policies, maintenance & blob storage."
+2027-01-02T07:05:17Z,erispulse-next-runtime,0.1.0,,,215287,Initial ErisPulse Next modular runtime vertical slice
+2027-01-02T07:09:49Z,unipie,0.1.0,SkyEye_FAST <skyeyefast@foxmail.com>,GPL-3.0-or-later,138303,Unifont Pixel Interactive Editor — a terminal glyph editor and library for GNU Unifont
+2027-01-02T07:10:18Z,nimpbox,0.1.0,,MIT,21568,Python client for the local Nimpbox daemon
+2027-01-02T07:10:24Z,stallrun,0.1.0,Hemanth Reddy Annem,MIT,31193,"Deterministic non-interactive CLI wrapper with idle-stall detection, wall timeout, and guaranteed process-tree cleanup."
+2027-01-02T07:13:07Z,goldpan-ai,3.6.1,Hoang Kim Phat Tai <phattai09052006@gmail.com>,"MIT License Copyright (c) 2026 ptai-eng Permission is hereby granted, free of charge, to any person…",505820,"Privacy-First Multimodal Data Refinery, Repo Context Firewall, Offline Vietnamese OCR, Multilingual E5 ONNX + SQLite FTS5 RAG & MCP Server"
+2027-01-02T07:15:14Z,transferit-download,0.1.0,,,12346,Standalone Transfer.it downloader using curl and OpenSSL
+2027-01-02T07:15:37Z,haiac,0.15.0,,MIT,279694,"A Python library, with a command line, for managing Home Assistant configuration as code."
+2027-01-02T07:16:00Z,akari-bot-module-color,0.1.0,Dianliang233,AGPL-3.0-only,86373,解析颜色代码与颜色名称，返回色值、最接近的颜色名称与色卡图片。
+2027-01-02T07:16:07Z,akari-bot-module-coin,0.1.0,Light-Beacon,AGPL-3.0-only,39647,按权重抛掷任意枚硬币。

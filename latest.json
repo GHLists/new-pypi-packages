@@ -1,55 +1,48 @@
 {
   "list": {
-    "count": 33,
-    "from": "2027-01-02T05:21:09.477866Z",
-    "path": "data/new-packages-2027-01-02T06-22-42-469973Z.csv",
-    "to": "2027-01-02T06:22:42.469973Z"
+    "count": 35,
+    "from": "2027-01-02T06:22:42.469973Z",
+    "path": "data/new-packages-2027-01-02T07-18-30-58495Z.csv",
+    "to": "2027-01-02T07:18:30.58495Z"
   },
   "pending": [
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2027-01-02T06:01:53Z",
       "package": "ark-coded-agent",
       "since": "2027-01-02T05:21:09.477866Z",
       "version": "1.0.0"
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2027-01-02T06:01:49Z",
       "package": "arrow-text-codecs",
       "since": "2027-01-02T05:21:09.477866Z",
       "version": null
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2027-01-02T05:49:14Z",
       "package": "lumio-optic",
       "since": "2027-01-02T05:21:09.477866Z",
       "version": null
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2027-01-02T05:41:00Z",
       "package": "mode_3d_art",
       "since": "2027-01-02T05:21:09.477866Z",
       "version": null
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2027-01-02T05:51:28Z",
       "package": "mode_3d_cad",
       "since": "2027-01-02T05:21:09.477866Z",
       "version": null
-    },
-    {
-      "attempts": 1,
-      "created_at": "2027-01-02T06:22:39Z",
-      "package": "packethush-inspect",
-      "since": "2027-01-02T05:21:09.477866Z",
-      "version": null
     }
   ],
-  "serial": 46124610,
+  "serial": 46125934,
   "source_truncated": false,
-  "window": "2027-01-02T06:22:42.469973Z"
+  "window": "2027-01-02T07:18:30.58495Z"
 }
