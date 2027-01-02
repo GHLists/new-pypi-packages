@@ -1,0 +1,36 @@
+created_at,package,version,author,license,size,summary
+2027-01-02T03:20:17Z,veriharness,0.4.0,dbqmdl0,MIT,69352,"Deterministic-first verification guards, immutable approval ledgers, and chaos evaluation suites for production AI agents."
+2027-01-02T03:22:24Z,scfast,0.3.1,Qin Zhu,MIT,5966580,"Fast sparse gene selection, normalization and PCA for single-cell RNA counts"
+2027-01-02T03:22:41Z,scfast-workflow,0.4.0b1,,MIT,88854,Optional capture-aware single-cell workflows for scFAST
+2027-01-02T03:23:16Z,python-mympkj4u,0.1.0,Zubir Jamal,MIT,12966,Asynchronous Python client for MyMPKj4u (Majlis Perbandaran Kajang) portal API
+2027-01-02T03:24:05Z,relay-em,1.0.0,,MIT,70294759,Relay: cryo-EM data processing workflows in the browser
+2027-01-02T03:25:17Z,modellane,0.1.0,,MIT,11409,"Python client for ModelLane inference, routing policy and developer access"
+2027-01-02T03:25:34Z,schemaforge-mcp,0.1.2,Jahn Hashemi,MIT,25428,Zero-dependency MCP server and Python client for SchemaForge 128MB B2B data extractors on Apify.
+2027-01-02T03:27:07Z,flask-contract-check,0.1.0,,MIT,24197,Declarative response contracts and route coverage for Flask APIs
+2027-01-02T03:28:43Z,bloom-workspace-integrations,0.15.0,Okeanos Labs,Copyright (c) 2026 Okeanos Labs LLC. All rights reserved. This software is proprietary. It is not o…,173723,"Server-side client for Bloom: application feedback, how fast each route is, the key actions people take, what paid calls cost, and how automated tests went. Runs Bloom Evaluation Studio's tests from…"
+2027-01-02T03:29:39Z,punktoza-py,0.1.0,Paweł Lenartowicz,GPL-3.0-or-later,6371542,Search the Polish ministry's scored lists of journals and conferences
+2027-01-02T03:31:28Z,piccoload,0.1.3,Claudia Pellegrino <clau@tiqua.de>,Apache-2.0,151031,Convert ebooks to OPUB files and push them to a Picco e-reader
+2027-01-02T03:37:23Z,crawlora-twitch,0.1.0,Crawlora,MIT,28440,"Python client for Crawlora's hosted Twitch API. Access channel profiles, categories, live streams, clips, videos, and schedules."
+2027-01-02T03:37:52Z,py-projecter,0.1.0,,,6419,Structures files and directories for a project.
+2027-01-02T03:38:04Z,changesafety,0.7.1,,Apache-2.0,403002,Change-impact analysis and trusted local verification
+2027-01-02T03:42:12Z,ctdbnn,2027.1.2.2,Ninan Sajeeth Philip <nsp@airis4d.com>,MIT,701234,"CT-DBNN: Complex Tensor Difference Boosting Bayesian Neural Network, with adaptive training, a Tk window, a training monitor and survey (SDSS/Gaia) tools"
+2027-01-02T03:42:17Z,magpie-scraper,0.1.0,Motherlode Lab,MIT,598551,Thin Python SDK and agent framework adapters for the Magpie web scraper
+2027-01-02T03:43:36Z,data-ferry,0.0.1,Garvan Institute of Medical Research,Apache-2.0,1439,"Placeholder: Data Ferry, a desktop app for moving research data with rclone, is coming soon"
+2027-01-02T03:45:11Z,hermes-otel,2.4.0,Brian Caffey <briancaffey2010@gmail.com>,Apache-2.0,1496453,"OpenTelemetry plugin for Hermes Agent — auto-export LLM traces to Phoenix, Langfuse, LangSmith, SigNoz, Jaeger, Tempo, and W&B Weave."
+2027-01-02T03:54:45Z,blood-web-compiler,0.1.0,,Apache-2.0,17802,"Browser-runnable Blood compiler and VM assets, ASGI/Jupyter integration, and wasmtime runtime."
+2027-01-02T03:55:21Z,ceviri-izi,0.5.0,Kadir Can Dilber,MIT,145809,Çeviri İzi / Translation Trace: kaynak metin ile çeviri arasındaki kültürel ve anlatısal kaymalar için kanıtlı inceleme adayları (evidence-grounded annotation of cultural and narrative shifts in tran…
+2027-01-02T03:57:45Z,sea-otter-cli,1.0.1,Sea-Otter Contributors,MIT,285400,面向新一代 AI 编程工具与 Agent CLI 的精细化清理与体检工具 (DevSweep Engine)
+2027-01-02T03:58:44Z,agent-council-cli,2.2.2,,,71497,A decision council of specialist AI agents
+2027-01-02T03:58:51Z,uncanvas-sak,1.11.0,Benjamin Reed,Unlicense,4009,"The commands of canvas-sak for a course without Canvas, on GitHub and Google"
+2027-01-02T03:58:54Z,dirlock-cli,0.1.0,,"MIT License Copyright (c) 2027 y0ungsavage Permission is hereby granted, free of charge, to any per…",108013,"Local-first, 0-token workspace auditor, safe cache slimmer, and reversible archiver for developer code directories."
+2027-01-02T03:59:58Z,peereval-debiaser,1.0.0,Seungwon An <seungwon@wonbrand.co.kr>,MIT,85085,"Spectral and block-homophily thresholds, identifiability diagnostics, and bias-decomposed hypergraph MLE for endogenous peer-evaluation graphs (DOI: 10.5281/zenodo.25691791)."
+2027-01-02T04:00:14Z,forgetting-lens,1.0.0,Seungwon An <seungwon@wonbrand.co.kr>,MIT,66544,"Spectral diagnostics separating reversible spurious forgetting from catastrophic erasure, paired with finite-particle SVGD critical-step guards."
+2027-01-02T04:02:08Z,inlux-civesg,5.0.0,INLUX <support@sitepulsefoundry.com>,MIT,70752,"Deterministic Taiwan Public Works Carbon Accounting (PCC eid=9599: 14,841 official records), Offline Native .ifc 3D STEP BIM QTO Extractor, 2027/7/1 LEBR CFR Pre-Assessment & MOEA 2026-11-04 Electric…"
+2027-01-02T04:03:32Z,blueprintcheck,0.1.0,Rakshit Tikoo,MIT,63069,"Pre-flight checker for Home Assistant blueprints: schema, !input references, and a simulation of the generated automation, mirrored on Home Assistant 2025.1."
+2027-01-02T04:03:50Z,uncounted,0.1.0,Uri Katsir,Apache-2.0,138495,"AI workload profiler and agent trace auditor for the 9 uncounted LLM behaviors, latency/retry attribution, and PII-redacted FinOps reports."
+2027-01-02T04:04:01Z,soc2-evidence,0.1.0,Everlasting Data Labs,MIT,45932,Zero-server SOC 2 (CC6.1-CC8.1) and ISO/IEC 27001:2022 (Annex A.8.4-A.8.32) GitHub + Cloudflare SDLC audit evidence collector and evaluator with SARIF 2.1.0 output.
+2027-01-02T04:05:52Z,latchmere,0.1.0,GFM Holdings,Apache-2.0,348795,Deterministic CI merge gate & anti-tamper verifier for AI-coded apps
+2027-01-02T04:11:42Z,mica-xbrl,0.1.0,Everlasting Data Labs <everlasting-data-labs@users.noreply.github.com>,MIT,53891,"Zero-dependency EU MiCA Supervisory Reporting (EBA Framework 4.1/4.2 ART/EMT/CASP) xBRL-CSV validator, PKZIP builder, Article 23 threshold checker, and GitHub Action."
+2027-01-02T04:15:28Z,corpus-transfer,0.3.0,"Dinh-Hong Vu <vudinhhong@tdtu.edu.vn>, Cam-Quang Dung <dungcamquang@tdtu.edu.vn>, Anh-Cuong Le <lea…",Apache-2.0,516914,"Mapping-aware conversion and verification of annotated text corpora across annotation tools (BRAT, Label Studio, INCEpTION)."
+2027-01-02T04:15:37Z,effectparity,1.0.0,Jon Meitz,MIT,72244,"Policy-effect regression tester for AI agent permission gates — tests real effects, not command text."
+2027-01-02T04:16:02Z,python-pbtpay,0.1.0,Zubir Jamal,MIT,15660,Asynchronous Python client for Malaysia PBTPay (KPKT) portal
