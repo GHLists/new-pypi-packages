@@ -1,41 +1,55 @@
 {
   "list": {
-    "count": 60,
-    "from": "2027-01-02T04:18:42.125655Z",
-    "path": "data/new-packages-2027-01-02T05-21-09-477866Z.csv",
-    "to": "2027-01-02T05:21:09.477866Z"
+    "count": 33,
+    "from": "2027-01-02T05:21:09.477866Z",
+    "path": "data/new-packages-2027-01-02T06-22-42-469973Z.csv",
+    "to": "2027-01-02T06:22:42.469973Z"
   },
   "pending": [
     {
-      "attempts": 4,
-      "created_at": "2027-01-02T02:04:42Z",
-      "package": "fogwright",
-      "since": "2027-01-02T01:18:42.799252Z",
-      "version": null
-    },
-    {
-      "attempts": 4,
-      "created_at": "2027-01-02T01:41:17Z",
-      "package": "pios-sdl",
-      "since": "2027-01-02T01:18:42.799252Z",
-      "version": "0.2.0"
+      "attempts": 1,
+      "created_at": "2027-01-02T06:01:53Z",
+      "package": "ark-coded-agent",
+      "since": "2027-01-02T05:21:09.477866Z",
+      "version": "1.0.0"
     },
     {
       "attempts": 1,
-      "created_at": "2027-01-02T05:20:45Z",
-      "package": "suricata-mcp",
-      "since": "2027-01-02T04:18:42.125655Z",
-      "version": "0.1.0"
+      "created_at": "2027-01-02T06:01:49Z",
+      "package": "arrow-text-codecs",
+      "since": "2027-01-02T05:21:09.477866Z",
+      "version": null
     },
     {
-      "attempts": 4,
-      "created_at": "2027-01-02T01:37:42Z",
-      "package": "tupleproof",
-      "since": "2027-01-02T01:18:42.799252Z",
-      "version": "0.1.2"
+      "attempts": 1,
+      "created_at": "2027-01-02T05:49:14Z",
+      "package": "lumio-optic",
+      "since": "2027-01-02T05:21:09.477866Z",
+      "version": null
+    },
+    {
+      "attempts": 1,
+      "created_at": "2027-01-02T05:41:00Z",
+      "package": "mode_3d_art",
+      "since": "2027-01-02T05:21:09.477866Z",
+      "version": null
+    },
+    {
+      "attempts": 1,
+      "created_at": "2027-01-02T05:51:28Z",
+      "package": "mode_3d_cad",
+      "since": "2027-01-02T05:21:09.477866Z",
+      "version": null
+    },
+    {
+      "attempts": 1,
+      "created_at": "2027-01-02T06:22:39Z",
+      "package": "packethush-inspect",
+      "since": "2027-01-02T05:21:09.477866Z",
+      "version": null
     }
   ],
-  "serial": 46122577,
+  "serial": 46124610,
   "source_truncated": false,
-  "window": "2027-01-02T05:21:09.477866Z"
+  "window": "2027-01-02T06:22:42.469973Z"
 }

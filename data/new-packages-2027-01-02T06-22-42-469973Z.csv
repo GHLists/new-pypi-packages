@@ -1,0 +1,34 @@
+created_at,package,version,author,license,size,summary
+2027-01-02T05:20:45Z,suricata-mcp,0.1.0,Yashkumar Navadiya,MIT,12927,"Zero-dependency MCP server for Suricata IDS/IPS config validation, PCAP replay & rule inspection."
+2027-01-02T05:25:12Z,navig-deck,0.1.0,NAVIG <hello@navig.run>,Proprietary. Free to use with NAVIG; see https://navig.run/terms,1009671,NAVIG Deck: the phone and browser screen of NAVIG.
+2027-01-02T05:25:20Z,navig-signals,0.1.0,NAVIG,MIT,7418,Send signed events from your website or app to your own NAVIG.
+2027-01-02T05:27:28Z,apify-web-intel,0.1.0,Everlasting Data Labs <everlasting-data-labs@users.noreply.github.com>,MIT,57855,"Zero-dependency Python CLI, SDK & GitHub Action for Everlasting Data Labs' 4 pure-HTTP Apify web intelligence Actors (App Store/Google Play reviews, website contacts & JSON-LD, domain tech-stack/RDAP…"
+2027-01-02T05:27:52Z,zeek-mcp,0.1.0,Yashkumar Navadiya,MIT,12696,"Zero-dependency MCP server for Zeek network security monitor PCAP parsing, script checks & logs."
+2027-01-02T05:28:56Z,mongol-kit,0.2.0,,MIT,72888,"Evidence-aware utilities for Mongolia: registration numbers, phone numbers, money in words, MNS 5217 transliteration, public holidays"
+2027-01-02T05:30:01Z,rx-part-d-cap,1.0.0,DentedMug,MIT,4874,"Zero-dependency 2026-2027 Part D out-of-pocket cap ($2,100/$2,400), M3P smoothing calculator, and 25 CMS-negotiated drug prices dataset."
+2027-01-02T05:30:12Z,sultanset,0.2.0,,MIT OR Apache-2.0,16163436,Exact integer sets with adaptive storage and symbolic rules over 1 to 1024 bits
+2027-01-02T05:31:49Z,snitchdiff,0.1.1,SnitchDiff Contributors,MIT,817259,Forensic diff autopsy for detecting silent AI sabotage in code changes.
+2027-01-02T05:35:02Z,clair-mcp,0.1.0,Yashkumar Navadiya,MIT,12671,Zero-dependency MCP server for Quay Clair container vulnerability scanning & manifest reports.
+2027-01-02T05:42:13Z,holomemory,0.1.0,Seynath Thenura,MIT,31854,"Hybrid structural memory for AI agents: Holographic Reduced Representations + BM25 + local embeddings, with provenance"
+2027-01-02T05:42:18Z,calico-mcp,0.1.0,Yashkumar Navadiya,MIT,13426,"Zero-dependency MCP server for Project Calico networking, IPAM, BGP peering & NetworkPolicies."
+2027-01-02T05:42:23Z,nova-time-decoder,1.2.0,Andrew Norman <normanajn@gmail.com>,MIT,46613,"Self-contained, pure-Python encoder/decoder for NOvA DAQ timestamps"
+2027-01-02T05:43:35Z,caughtpeeking,0.1.0,Ranjit Somasekharan,MIT,61613,See when AI apps peek at your personal data.
+2027-01-02T05:49:03Z,wechat-timemachine,2.0.0,Garrett HE <garrett.he@outlook.com>,MIT,190789,A command-line tool to read and export WeChat chat history on macOS.
+2027-01-02T05:51:46Z,lumio-optics,0.5.0,Lumio Contributors,Apache-2.0,276433,"Local-first, open-source parsing and deterministic analysis infrastructure for optoelectronic and spectroscopic measurement data."
+2027-01-02T05:54:47Z,oxiport-parso,0.1.0,,MIT AND PSF-2.0,3123614,Rust-powered drop-in replacement for parso
+2027-01-02T05:57:25Z,haproxy-mcp,0.1.0,Yashkumar Navadiya,MIT,17432,"Zero-dependency MCP server for HAProxy config validation, Data Plane API stats, backends & health."
+2027-01-02T05:57:28Z,envoy-mcp,0.1.0,Yashkumar Navadiya,MIT,17188,"Zero-dependency MCP server for Envoy Proxy admin telemetry, clusters, listeners, certs & config validation."
+2027-01-02T06:04:06Z,boundary-mcp,0.1.0,Yashkumar Navadiya,MIT,17774,"Zero-dependency MCP server for HashiCorp Boundary zero-trust scopes, targets, sessions & OAuth+PKCE."
+2027-01-02T06:04:12Z,hyperl4-mcp,0.2.0,LiquidationWall L4 <beta@liquidationwall.com>,MIT,55788,"Zero-dependency MCP stdio server and Python client for Hyperliquid L4 microstructure, liquidation walls, TP/SL maps, Lean 4 audit proofs, and self-serve USDC checkout."
+2027-01-02T06:06:05Z,ark-coding-agent,1.0.0,,,12834,
+2027-01-02T06:09:24Z,edrift-engine,0.1.0,Lalithesh R V <lalitheshstar2426@gmail.com>,MIT,25470,"Anytime-Valid Martingale Betting & Heavy-Tail-Safe Change-Point Engine for Quant Finance, A/B Testing, and AI Drift"
+2027-01-02T06:10:15Z,licanius.csv,0.21.0,,MIT,8138055,Native validation of CSV streams for Licanius
+2027-01-02T06:11:16Z,vagrant-mcp,0.1.0,Yashkumar Navadiya,MIT,13839,"Zero-dependency MCP server for HashiCorp Vagrant VM lifecycle, snapshots, provisioning & boxes."
+2027-01-02T06:14:14Z,osmates,0.1.0,,MIT,84605,"Drive OSMates virtual machines from Python, and from Anthropic's and OpenAI's computer-use tools."
+2027-01-02T06:16:20Z,crawlora-letterboxd,0.1.0,Crawlora,MIT,30673,"Python client for Crawlora's hosted Letterboxd API. Access film discovery, ratings and reviews, public member activity, lists, and people."
+2027-01-02T06:16:49Z,motionproof,0.1.0,,"Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR U…",180640,Open-source active face liveness detection library and HTTP API.
+2027-01-02T06:16:57Z,secret-filter,0.14.0,,MIT,4927938,Finds and masks secrets in text
+2027-01-02T06:18:37Z,victoriametrics-mcp,0.1.0,Yashkumar Navadiya,MIT,18106,"Zero-dependency MCP server for VictoriaMetrics PromQL/MetricsQL queries, TSDB cardinality, rules & OAuth+PKCE."
+2027-01-02T06:19:10Z,mossflux,0.1.0,mossflux <contact@mossflux.com>,MIT OR Apache-2.0,4273401,"Exact molecular search for Python: Tanimoto similarity, SMARTS substructure, exact structure and formula, with RDKit and pandas"
+2027-01-02T06:19:36Z,handbrake-wrapper,1.0.0,Zairon Jacobs <zaironjacobs@gmail.com>,MIT,45215,Convert all videos in a directory with HandBrake.
+2027-01-02T06:19:39Z,gotrutax-mcp,0.4.0,GoTruTax,Proprietary,26328,MCP (stdio) server for the GoTruTax sales tax developer API
