@@ -1,0 +1,56 @@
+created_at,package,version,author,license,size,summary
+2027-01-02T02:10:41Z,provagate,0.3.0,Provagate <hello@provagate.com>,LicenseRef-Proprietary,54895,"Checks your project for security mistakes on your own computer, with proven rules."
+2027-01-02T02:18:57Z,ModalModelAnalysis,0.1.0,,,64104,Modal Model Identification and Analysis.
+2027-01-02T02:20:10Z,llm-wallet-guard,0.3.0,,MIT,74869,"Pre-flight budget guard for LLM agents: hard budget stops before the call, Chinese + global model pricing, MCP server so agents can check their own wallet."
+2027-01-02T02:23:27Z,cpg-trace-dag,0.1.0,CPG Intelligence,Apache-2.0,11237,Deterministic ingredient-to-pallet DAG lineage traversal and recall blast-radius engine for CPG food and beverage operations.
+2027-01-02T02:26:27Z,palette-edit-prompts,0.1.0,Chloe Bennett <contact@nanobanana3-ai.org>,MIT,9645,Create a series of color-variation prompts while specifying which image details to preserve.
+2027-01-02T02:27:40Z,cpg-line-changeover,0.1.0,CPG Intelligence,Apache-2.0,11942,Deterministic sequence-dependent production line changeover scheduler with washdown downtime and allergen constraints for CPG food and beverage operations.
+2027-01-02T02:28:27Z,syzygy-oracle-hardening,1.0.0,"""Syzygy Holdings B.V."" <security@syzygy-pqc.eu>",Apache-2.0,33157,"Zero-dependency Python 3.12+ Apache-2.0 Oracle Database (11g R2–26ai x 20 Topologies) PQC-HNDL-RADAR, TOPO-GUARD compiler, 2026 CVE guard, AI-VECTOR-SHIELD, SARIF 2.1.0, CycloneDX 1.6 DB-CBOM & SHA-5…"
+2027-01-02T02:28:32Z,syzygy-cra-pqc-action,1.0.0,"""Syzygy Holdings B.V."" <security@syzygy-pqc.eu>",Apache-2.0,30019,"EU Cyber Resilience Act (Reg (EU) 2024/2847) & CNSA 2.0 fail-closed CI/CD scanner (CRA-PQC-001..010 + 9 PQC-safe rules), real FIPS 204 ML-DSA-87 signed verdicts, OASIS SARIF 2.1.0 & CycloneDX 1.6 CBO…"
+2027-01-02T02:28:36Z,syzygy-aegis-sigil,1.0.0,"""Syzygy Holdings B.V."" <security@syzygy-pqc.eu>",Apache-2.0,37174,"Zero-password Post-Quantum IAM SDK: syz-pq1.* FIPS 204 ML-DSA-87 + pure-Python FIPS 205 SLH-DSA-SHAKE-256s tokens, RFC 9449 PQ-DPoP with anti-replay jti/iat guards, bounded GF(256) Shamir Secret Shar…"
+2027-01-02T02:28:55Z,skillenai,0.3.0,,,49430,"Python client and command line for Skillenai public research, Data Products and app actions"
+2027-01-02T02:30:34Z,plastic-board-got-fingered,0.6.0,,GPL-3.0-or-later,1722353,"Version 6.0 (Plastic Board Got Fingered / PBGF): A 3D fingerboarding parody featuring The Tool Shed Guy & original cast, 6 skateparks + 7x9 Custom Park Builder, 5-Stop Story Career Tour, 4-Skater Cur…"
+2027-01-02T02:31:22Z,ofxstatement-bankfiles,0.1.0,,GPL-3.0-or-later,35528,"ofxstatement plugins for BAI2, CODA, Norma 43 and CFONB 120 bank statement files"
+2027-01-02T02:32:13Z,con-spectus,0.1.0,Cody Baker,MIT,105225,Records the GitHub Actions workflow runs of many repositories for con/spectus
+2027-01-02T02:33:09Z,mov-to-3d,0.5.0,Davi Soares,GPL-3.0-or-later,12753053,"Local 3D camera, object, body, hand, and face tracking plus 4D Gaussian Splatting from one video, for macOS, Windows, Blender, After Effects, Fusion, and AI agents (MCP)"
+2027-01-02T02:33:59Z,microgallery,0.0.1,media-toolbox contributors,AGPL-3.0-or-later,67896,A photo gallery that fits into a box.
+2027-01-02T02:34:43Z,cattypus,0.4.1,Steve Williams,MIT,566375,"A small, sturdy GitHub API client: REST, GraphQL, retries and rate limits"
+2027-01-02T02:34:43Z,elksharp,1.0.0,,EPL-2.0,254950,ElkSharp .NET assembly: a C# port of the Eclipse Layout Kernel's layered graph layout
+2027-01-02T02:35:02Z,warplib-cpu,2.1.0,,GPL-3.0-only,2994409,"Warp's managed WarpLib assemblies for .NET applications, without native code"
+2027-01-02T02:35:11Z,oneprice,0.1.0,OnePrice <hello@oneprice.io>,MIT,10423,"One Piece Card Game prices from completed sales: every version of every card, ungraded and graded, from the OnePrice API."
+2027-01-02T02:35:35Z,logitbench,0.1.0,,Apache-2.0,519122,"Load, probe, read and edit small open-weight language models."
+2027-01-02T02:36:21Z,sekkei2md,0.1.0,sekkei2md contributors,MIT,164759,Convert Japanese Excel 設計書 (grid-paper / 方眼紙 Excel) into clean Markdown and make git diff readable
+2027-01-02T02:36:38Z,solidworks-mcp-fcf147,0.24.2,Henk Jan Baard,MIT,602765,MCP server that drives a local SolidWorks instance over COM for parametric part modelling.
+2027-01-02T02:39:06Z,swishsold,0.1.0,SwishSold,MIT,9062,"Basketball card prices from completed sales, by exact parallel and grade, from the free SwishSold API."
+2027-01-02T02:41:02Z,jerlov-native,0.1.0,T. Ishibashi,Apache-2.0,1893482,"Optional C++ kernels for jerlov, the inherent optical properties of Jerlov water types"
+2027-01-02T02:44:30Z,pytest-castcheck,0.1.0,,MIT,63328,Check typing.cast calls at runtime during pytest runs.
+2027-01-02T02:45:35Z,hotfix-server,0.0.1a0,"""James A. Rolfsen"" <james@think.dev>","MIT License Copyright (c) 2026 James A. Rolfsen Permission is hereby granted, free of charge, to an…",110578,"Opt-in background server for Hotfix: Telegram chat, resource limits, and a local control API."
+2027-01-02T02:48:16Z,meg-cli,0.4.0,,MIT,145744,AI-powered FFmpeg assistant for the terminal
+2027-01-02T02:49:42Z,manhwa-translator,0.1.0,"Ethan Lin <hello@mangatranslate.com>, Kely Jian <hello@mangatranslate.com>, Richard Long <hello@man…",MIT,28733,"Deterministic Korean manhwa and vertical webtoon strip preprocessing toolkit: dynamic blank-seam strip slicer, cross-slice speech-bubble anti-bisection merger, vertical reading-order sorter, and bubb…"
+2027-01-02T02:49:54Z,geo-seo,0.1.0,Lucas Vance <research@showinai.com>,MIT,28507,"Zero-dependency Generative Engine Optimization (GEO) citation telemetry toolkit: URL canonicalization and source taxonomy, cross-engine Jaccard/RBO overlap and Top-1 consensus, citation gap diffing,…"
+2027-01-02T02:51:29Z,root-bricks,0.2.0,"Mulchand Chandravanshi <mulchandchandravanshi17@gmail.com>, Harshit Sahu <harshitsahu.hs66@gmail.co…",GPL-3.0-or-later,297311,"Initialise a full-stack project directory (frontend + backend + database) with templates, environment setup, logging and error handling in one place."
+2027-01-02T02:52:01Z,ckqts,0.1.0,,MIT-0,104876,"Cera's Query-Tree Syntax: an open-world, unification-based knowledge and query algebra."
+2027-01-02T02:52:52Z,pqcmap-cbom,0.2.0,Quashawn Ashley,Apache-2.0,581282,"Offline DuckDB CBOM correlation, HNDL risk tiering, NIST transition gating, CycloneDX 1.6/1.7 export, and AST call-graph analyzer for PQCMap."
+2027-01-02T02:53:34Z,spritelint,0.2.0,Yusufcan Küçük,MIT,73625,"Lint and fix sprite sheet animations: foot sliding, jitter, size drift, colour fringe, mirrored and repeated frames. CLI, Python library and MCP server."
+2027-01-02T02:53:46Z,doxcheck,0.2.0,Yusufcan Küçük,MIT,64861,"Check whether you are in it before you publish it: home paths, e-mail, hostname, servers, .env values, secrets, photo GPS and commit identity. Masked output. CLI and MCP server."
+2027-01-02T02:59:49Z,thrifty-search,0.1.0,Rohit Reddy Krishna,MIT,765716,Local MCP server for token-budgeted web search and product price search that refuses when it cannot confirm an offer.
+2027-01-02T02:59:53Z,scene2render,0.1.0,,MIT,225475,"Scene blocking in, verified shot bundles out: a deterministic spatial pre-flight, continuity compiler, and signed bundle exporter."
+2027-01-02T03:00:23Z,latchguard,0.1.0,Cieltan <support@appswharf.com>,MIT,58272,"Action ledger SDK for AI agents: idempotency, loop and budget breakers, and human approvals."
+2027-01-02T03:01:00Z,dop-burst,0.1.0,,MIT,495614,Remote execution and cloud-bursting runner for the Deterministic Orchestration Platform (dop)
+2027-01-02T03:01:01Z,dop-burst-gcp,0.1.0,,MIT,52261,Google Cloud Run Jobs backend plugin for dop-burst
+2027-01-02T03:01:02Z,dop-burst-local,0.1.0,,MIT,28025,Isolated local-directory backend plugin for dop-burst
+2027-01-02T03:01:03Z,dop-burst-rwx,0.1.0,,MIT,65599,RWX Cloud backend plugin for dop-burst
+2027-01-02T03:01:58Z,deity-informant-zil,0.1.0,,Apache-2.0,49642,ZIL emission from Deity Informant structured IR
+2027-01-02T03:03:18Z,project-structurer,0.1.0,,,6255,Structures files and directories for a project.
+2027-01-02T03:05:14Z,selenium-to-nodriver,0.1.1,Yasaka Hanini <yasakahanini@gmail.com>,MIT,32578,Line-by-line migration report from Selenium and undetected-chromedriver scripts to nodriver and zendriver
+2027-01-02T03:06:26Z,stoat-fpe-core,0.1.0,Fabio Tavares Leitão,LicenseRef-Proprietary,1349998,"FF1 format-preserving encryption core of Stealthy Stoat. Checked against NIST samples, not CAVP or FIPS validated."
+2027-01-02T03:06:28Z,ctxproof,2.1.0,Riv0Labs,MIT,469960,"The independent verification layer for AI-generated and human code: offline, deterministic, evidence-based change verification."
+2027-01-02T03:07:44Z,navenovation,1.0.0,Aman <founder@navenovation.in>,MIT,4127,Sub-Millisecond Fraud & Threat Intelligence SDK for Navenovation Sovereign Risk Engine
+2027-01-02T03:11:26Z,chuangzhou-mcp-demo,0.1.0,chuangzhou,,2675,Add your description here
+2027-01-02T03:12:15Z,agentqa-trace,0.5.0,,MIT,94803,Deterministic checks for AI tool executions
+2027-01-02T03:15:05Z,atheletebridge-sdk,2027.102.1,"""Vignesh T.V"" <contact@atheletebridge.com>",Copyright (c) 2025-2027 Algoshred Technologies Private Limited or its licensors. All rights reserve…,37552,Official Python SDK for AthleteBridge — thin shell over burdenoff-sdk-libs
+2027-01-02T03:15:48Z,polyfetch,0.1.0,Oaklight <oaklight@gmx.com>,MIT,261649,"URL fetching and web content extraction for LLM agents — readability, soup, markdown negotiation, optional browser and reader fallbacks"
+2027-01-02T03:16:32Z,finless,0.2.42,,MIT,1279998,"A small IEC 61131-3 Structured Text runtime with a block editor in the browser, for a PC and a Raspberry Pi"
+2027-01-02T03:16:49Z,cesop-xml,0.1.0,Everlasting Data Labs,MIT,53596,"Zero-dependency local-first EU CESOP Quarterly Cross-Border Payment XML (v4.03 / v5.00) validator, Article 243b >25 threshold calculator, and CSV/JSON-to-XML converter."
+2027-01-02T03:16:57Z,pulltrader-parp,0.2.0,,,10096,Pulltrader PARP client for external assets and hosted owner approvals
+2027-01-02T03:17:20Z,consigliere,0.1.1,,MIT OR Apache-2.0,1760022,The secrets broker client for Python

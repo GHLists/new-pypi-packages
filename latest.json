@@ -1,48 +1,34 @@
 {
   "list": {
-    "count": 68,
-    "from": "2027-01-02T01:18:42.799252Z",
-    "path": "data/new-packages-2027-01-02T02-18-41-931046Z.csv",
-    "to": "2027-01-02T02:18:41.931046Z"
+    "count": 55,
+    "from": "2027-01-02T02:18:41.931046Z",
+    "path": "data/new-packages-2027-01-02T03-19-46-884311Z.csv",
+    "to": "2027-01-02T03:19:46.884311Z"
   },
   "pending": [
     {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2027-01-02T02:04:42Z",
       "package": "fogwright",
       "since": "2027-01-02T01:18:42.799252Z",
       "version": null
     },
     {
-      "attempts": 4,
-      "created_at": "2027-01-01T22:49:15Z",
-      "package": "pashto-toolkit",
-      "since": "2027-01-01T22:19:43.657933Z",
-      "version": null
-    },
-    {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2027-01-02T01:41:17Z",
       "package": "pios-sdl",
       "since": "2027-01-02T01:18:42.799252Z",
       "version": "0.2.0"
     },
     {
-      "attempts": 1,
-      "created_at": "2027-01-02T02:10:41Z",
-      "package": "provagate",
-      "since": "2027-01-02T01:18:42.799252Z",
-      "version": null
-    },
-    {
-      "attempts": 1,
+      "attempts": 2,
       "created_at": "2027-01-02T01:37:42Z",
       "package": "tupleproof",
       "since": "2027-01-02T01:18:42.799252Z",
       "version": "0.1.2"
     }
   ],
-  "serial": 46117070,
+  "serial": 46118699,
   "source_truncated": false,
-  "window": "2027-01-02T02:18:41.931046Z"
+  "window": "2027-01-02T03:19:46.884311Z"
 }
