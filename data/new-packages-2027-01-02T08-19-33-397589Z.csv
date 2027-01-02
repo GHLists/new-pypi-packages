@@ -1,0 +1,32 @@
+created_at,package,version,author,license,size,summary
+2027-01-02T07:21:10Z,ftml-md,0.0.1,SuperHero2010,MIT,54252,Bidirectional converter between Markdown and Wikidot / Modern SCP FTML.
+2027-01-02T07:23:29Z,dotenvclinic,0.1.0,Judethadavus1111-sys,MIT,17067,"Zero-dependency CLI and library to lint, validate, and diff .env files against .env.example."
+2027-01-02T07:23:54Z,keepappup,0.2.3,,,690480,"Monitors deployed web apps, moves them between providers and restores stopped ones."
+2027-01-02T07:25:12Z,syncthing-mcp,0.1.0,Yashkumar Navadiya,MIT,17638,"Zero-dependency MCP server for Syncthing P2P sync status, folders, devices, events & OAuth+PKCE."
+2027-01-02T07:25:13Z,okta-mcp,0.1.0,Yashkumar Navadiya,MIT,17172,"Zero-dependency MCP server for Okta IAM users, groups, apps, MFA factors, policies, system logs & OAuth+PKCE."
+2027-01-02T07:25:17Z,sentinelone-mcp,0.1.0,Yashkumar Navadiya,MIT,17315,"Zero-dependency MCP server for SentinelOne Singularity XDR threats, agents, exclusions, Deep Visibility & OAuth+PKCE."
+2027-01-02T07:25:34Z,josna,1.2.0,Josna Technologies Ltd,MIT,4783271,জোছনা — বাংলায় লেখা যায় এমন পাইথন-ভিত্তিক প্রোগ্রামিং ভাষা
+2027-01-02T07:29:41Z,rug-guard,0.1.0,,MIT,21588,"Rug Guard client: free rug-pull / honeypot token checks on Solana + 12 EVM chains, plus paid full reports via x402 (USDC on Base or Solana)."
+2027-01-02T07:31:37Z,checkmarx-mcp,0.1.0,Yashkumar Navadiya,MIT,17032,"Zero-dependency MCP server for Checkmarx One SAST, SCA, IaC & API security scans, projects & OAuth+PKCE."
+2027-01-02T07:33:33Z,livekit-plugins-kanti,1.0.0,Kanti AI <desk@kantiai.com>,Apache-2.0,21685,"A voice for your LiveKit agent in 254 KB. Offline English text to speech, no API key."
+2027-01-02T07:33:35Z,llama-index-tools-kanti,1.0.0,Kanti AI <desk@kantiai.com>,Apache-2.0,17228,"Let your LlamaIndex agent speak. Offline English text to speech in 254 KB, no API key."
+2027-01-02T07:33:37Z,ovos-tts-plugin-kanti,1.0.0,Kanti AI <desk@kantiai.com>,Apache-2.0,16260,"A 254 KB English voice for OpenVoiceOS and Neon. Runs on the device, no API key."
+2027-01-02T07:33:39Z,pipecat-kanti,1.0.0,Kanti AI <desk@kantiai.com>,Apache-2.0,22774,"A voice for your Pipecat bot in 254 KB. Offline English text to speech, no API key."
+2027-01-02T07:37:12Z,peak-dca75,0.1.0,,MIT,83432,"A Peak Atlas DCA Pro (DCA75) semiconductor analyzer from Linux: tests, curves, firmware"
+2027-01-02T07:38:50Z,clickhouse-mcp,0.1.0,Yashkumar Navadiya,MIT,17665,"Zero-dependency MCP server for ClickHouse OLAP SQL queries, system tables, parts, merges & OAuth+PKCE."
+2027-01-02T07:44:33Z,oas-mcp-check,0.1.0,Purnanga Borah,Apache-2.0,98248,Offline validator: can an agent supply the inputs that a generated MCP tool's source REST API requires?
+2027-01-02T07:46:58Z,duckdb-studio-mcp,0.1.0,Yashkumar Navadiya,MIT,13722,"Zero-dependency MCP server for DuckDB analytical SQL over Parquet/CSV/JSON, schema profiling & extensions."
+2027-01-02T07:49:47Z,create-polytranspiler-app,0.1.0,,,8695,Create Python + JavaScript or TypeScript projects using PolyTranspiler
+2027-01-02T07:55:57Z,harbor-mcp,0.1.0,Yashkumar Navadiya,MIT,17098,"Zero-dependency MCP server for CNCF Harbor OCI registry projects, repos, Trivy CVE scans, robot accounts & OAuth+PKCE."
+2027-01-02T07:58:18Z,loopniverse,0.1.0,,Apache-2.0,119340,"Reusable robot tasks, embodiments, and simulation episode APIs"
+2027-01-02T07:59:16Z,appsec-skills-suite,2.8.0,VyxorDev,MIT,286875,"Zero-dependency AppSec, AI supply-chain, AST taint, CycloneDX 1.7 BOM, and MCP security platform"
+2027-01-02T07:59:26Z,sonnet-plugins,0.1.0,Wolfgang Miller <wolfgang.miller@petrarca-labs.com>,Apache-2.0,32873,"Plugins and hooks for Python applications: found, checked, ordered and loaded at startup, in a CLI, a worker or a server"
+2027-01-02T08:00:53Z,dynatrace-mcp,0.1.0,Yashkumar Navadiya,MIT,17001,"Zero-dependency MCP server for Dynatrace problems, entities, metrics, SLOs, Grail DQL & OAuth+PKCE."
+2027-01-02T08:04:10Z,climate-diary-mcp,0.1.0,,MIT,46389,A local MCP server for Climate Diary's published climate data.
+2027-01-02T08:04:17Z,ix100,1.2.0,Salvador Escobedo <svdrecbd@gmail.com>,Apache-2.0,118082032,"Physics-conditioned 3D organelle segmentation, Beer-Lambert dry-mass morphometry, and 3D contact graphs for multi-beamline cryo-soft X-ray tomography."
+2027-01-02T08:06:25Z,va-acc-engine,0.1.0,Lalithesh R V <lalitheshstar2426@gmail.com>,MIT,23256,"Volatility-Adaptive Asymmetric Conformal Calibration (VA-ACC) — Distribution-Free Online VaR, Prediction Intervals & Skewed Tail Risk in Python & Rust"
+2027-01-02T08:08:22Z,appdynamics-mcp,0.1.0,Yashkumar Navadiya,MIT,16901,"Zero-dependency MCP server for Cisco AppDynamics APM apps, BTs, health rules, snapshots & OAuth+PKCE."
+2027-01-02T08:13:28Z,langchain-hips,0.1.0,HIPS <engineering@hips.com>,BSD-2-Clause,19098,LangChain integration for HIPS: chat and embedding models
+2027-01-02T08:15:27Z,opsgenie-mcp,0.1.0,Yashkumar Navadiya,MIT,16671,"Zero-dependency MCP server for Atlassian Opsgenie alerts, incidents, on-call schedules, teams & OAuth+PKCE."
+2027-01-02T08:17:10Z,ghost-request,0.1.0b1,Ghost Request,MIT,30107,"Official Python SDK for Ghost Request telemetry, distributed tracing, and error monitoring."
+2027-01-02T08:18:18Z,pytgcore,0.1.0,nieisac,MIT,80243,"Unified async Telegram client wrapping Telethon, PyTgCalls, and opentele around StringSession."
